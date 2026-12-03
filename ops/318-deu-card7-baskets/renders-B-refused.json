@@ -1,61 +1,26 @@
 {
  "would": 0,
- "spent": 3974,
+ "spent": 4283,
  "refused": [
   {
    "id": "S0110L02U11",
-   "role": "known",
-   "status": 409,
-   "code": "EXISTS_IN_LANGUAGE",
-   "error": "\"after we finish we can talk\" is already recorded in eng — 6 clip(s): 5287d771-b756-494f-a7fd-139abb6fea9e (voice azure_en-GB-OllieMultilingualNeural, eng_for_jpn target2); e9c4b0d9-aa3a-4535-841a-5dbff4dab9eb (voice azure_en-GB-SoniaNeural, eng_for_jpn target1); 27f542d3-b2ff-4bfb-aba4-af3b1d5d060e"
+   "code": "REFUSED_EARLIER"
   },
   {
    "id": "S0110L02U12",
-   "role": "known",
-   "status": 409,
-   "code": "EXISTS_IN_LANGUAGE",
-   "error": "\"I want to go home after we finish\" is already recorded in eng — 5 clip(s): ed95cc3b-f182-45fd-8f78-711c8ef786ab (voice azure_en-GB-RyanNeural, eng_for_guj target2); a034b72a-1472-4f3f-abd8-75cb6c2dac33 (voice azure_en-GB-SoniaNeural, glg_for_eng known); 11311062-4911-4bad-834b-daad1d120a7c (voice x"
+   "code": "REFUSED_EARLIER"
   },
   {
    "id": "S0117L03U10",
-   "role": "known",
-   "status": 409,
-   "code": "EXISTS_IN_LANGUAGE",
-   "error": "\"I'm speaking better than last time\" is already recorded in eng — 1 clip(s): ed4b01af-199b-44dc-afd1-35d6e5773765 (voice azure_en-GB-SoniaNeural, eus_for_eng known). Recordings are per language: link an existing clip (POST /api/production/deu_for_eng/link-clip), or take the voice question to a perso"
+   "code": "REFUSED_EARLIER"
   },
   {
    "id": "S0117L03U11",
-   "role": "known",
-   "status": 409,
-   "code": "EXISTS_IN_LANGUAGE",
-   "error": "\"it was better than last time\" is already recorded in eng — 1 clip(s): b70b6bc2-86bd-4ccb-9b4e-3d9d71551edf (voice azure_en-GB-MiaNeural, ron_for_eng known). Recordings are per language: link an existing clip (POST /api/production/deu_for_eng/link-clip), or take the voice question to a person. A sec"
+   "code": "REFUSED_EARLIER"
   },
   {
    "id": "S0171L02U15",
-   "role": "known",
-   "status": 409,
-   "code": "EXISTS_IN_LANGUAGE",
-   "error": "\"she wants me to help you\" is already recorded in eng — 1 clip(s): 857fce2d-a788-4a32-8b48-d005af63d8ac (voice azure_en-GB-SoniaNeural, glg_for_eng known). Recordings are per language: link an existing clip (POST /api/production/deu_for_eng/link-clip), or take the voice question to a person. A secon"
-  },
-  {
-   "id": "S0647L01U08",
-   "code": "JOB_CHAR_CAP",
-   "rowCost": 89
-  },
-  {
-   "id": "S0649L01U08",
-   "code": "JOB_CHAR_CAP",
-   "rowCost": 88
-  },
-  {
-   "id": "S0651L01U08",
-   "code": "JOB_CHAR_CAP",
-   "rowCost": 94
-  },
-  {
-   "id": "S0659L01U08",
-   "code": "JOB_CHAR_CAP",
-   "rowCost": 89
+   "code": "REFUSED_EARLIER"
   }
  ]
 }

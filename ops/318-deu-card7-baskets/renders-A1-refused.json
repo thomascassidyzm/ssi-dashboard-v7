@@ -1,0 +1,27 @@
+{
+ "would": 0,
+ "spent": 1659,
+ "refused": [
+  {
+   "id": "S0388L02B02",
+   "role": "target1",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"ich kenne diese Person\" is already recorded in deu — 1 clip(s): 6910ca24-d9d8-401e-82d9-e68e0e9f46f2 (voice ara, deu_for_eng target1). Recordings are per language: link an existing clip (POST /api/production/deu_for_eng/link-clip), or take the voice question to a person. A second performance in car"
+  },
+  {
+   "id": "S0388L02B02",
+   "role": "target2",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"ich kenne diese Person\" is already recorded in deu — 1 clip(s): 8436338c-d5d2-4a31-ae6e-4da67637b75e (voice leo, deu_for_eng target2). Recordings are per language: link an existing clip (POST /api/production/deu_for_eng/link-clip), or take the voice question to a person. A second performance in car"
+  },
+  {
+   "id": "S0605L01U01",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"because we needed help yesterday\" is already recorded in eng — 2 clip(s): 1877528e-0495-4cd2-9abf-146b507a3661 (voice xai_bedd6226, eng_for_pan target1); 887d47e4-8b98-4590-a18b-d078b67885c6 (voice xai_gfzdpspr5fdp, eng_for_pan target2). Recordings are per language: link an existing clip (POST /api"
+  }
+ ]
+}

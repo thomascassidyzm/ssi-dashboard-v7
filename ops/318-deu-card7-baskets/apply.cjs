@@ -31,7 +31,7 @@ async function live() {
 const clipsF = path.join(D, 'clips.json'); const clips = fs.existsSync(clipsF) ? J('clips.json') : {}
 const key = (role, text) => `${role}|${text}`
 const EXIST = fs.existsSync(path.join(D, 'linked-existing.json')) ? J('linked-existing.json') : {}
-const opsOf = (part, only) => PLAN.ops.filter((o) => o.part === part && (!only || only.includes(o.id)))
+const opsOf = (part, only) => PLAN.ops.filter((o) => part.split('+').includes(o.part) && (!only || only.includes(o.id)))
 
 async function precheck() {
   const snap = JSON.parse(fs.readFileSync(process.env.SNAP, 'utf8')); const sm = new Map()
@@ -51,8 +51,12 @@ async function render(part, real) {
   const spentF = path.join(D, 'renders.jsonl')
   let spent = fs.existsSync(spentF) ? fs.readFileSync(spentF, 'utf8').trim().split('\n').filter(Boolean).reduce((a, l) => a + (JSON.parse(l).charsSpent || 0), 0) : 0
   const refused = []; let would = 0
+  // a refusal is the answer (never re-asked): every row with a non-cap refusal in any earlier real or dry run is skipped
+  const told = new Set(); for (const f of [...fs.readdirSync(D).filter((x) => /^renders-.*-refused\.json$/.test(x)).map((x) => path.join(D, x)), ...fs.readdirSync(path.join(D, 'dry')).filter((x) => /^renders-/.test(x)).map((x) => path.join(D, 'dry', x))]) {
+    const j = JSON.parse(fs.readFileSync(f, 'utf8')); for (const r of (Array.isArray(j) ? j : j.refused || [])) if (r.code && !/JOB_CHAR_CAP|BULK_DRY_RUN/.test(r.code)) told.add(r.id) }
   for (const o of opsOf(part)) {
     if (o.action === 'del') continue
+    if (told.has(o.id)) { refused.push({ id: o.id, code: 'REFUSED_EARLIER' }); continue }
     // budget per ROW (cs #318): a row whose remaining clips would take the job past CHAR_CAP is held whole, never half-recorded
     const rowCost = ROLES.filter((r) => !clips[key(r, r === 'known' ? o.known : o.target)]).reduce((a, r) => a + (r === 'known' ? o.known : o.target).length, 0)
     if (real && rowCost && spent + rowCost > CHAR_CAP) { refused.push({ id: o.id, code: 'JOB_CHAR_CAP', rowCost }); console.log(`HOLD ${o.id}: job cap (${spent}+${rowCost})`); continue }
@@ -86,6 +90,7 @@ async function batch(part, only, textOnly) {
       const p = m.get(o.id)
       ops.push({ op: 'phrase.update', phrase_id: `${COURSE}:${o.id}`, set: { known_text: o.known, target_text: o.target }, expect: { known_text: p.known_text, target_text: p.target_text } }, ...links)
     } else {
+      if (m.get(o.id)) { skip.push({ id: o.id, why: 'already live' }); continue }
       const mm = o.id.match(/^S(\d{4})L(\d{2})U(\d{2})$/); const lid = o.id.slice(0, 8)
       const sib = [...m.values()].filter((p) => p.id && p.id.startsWith(`${COURSE}:${lid}`) && p.phrase_role === 'use')
       const pos = (posNext[lid] ??= Math.max(0, ...[...m.values()].filter((p) => p.id && p.id.startsWith(`${COURSE}:${lid}`) && p.phrase_role !== 'component' && p.position < 900).map((p) => p.position)) + 1); posNext[lid]++
@@ -103,6 +108,7 @@ async function dry(f) { const b = J(f); const r = await post(`/api/production/${
 function apply(f) {
   const b = J(f); const tmp = path.join(process.env.CS_SCRATCH || '/tmp', 'b318.json'); fs.writeFileSync(tmp, JSON.stringify({ ...b, apply: true }))
   let out; try { out = execFileSync('node', [path.join(ROOT, 'tools/agent-admin/call.cjs'), '--key', 'kai', '--agent', AGENT, 'POST', `/api/admin/course-edit/${COURSE}/edit-batch`, '--body-file', tmp], { encoding: 'utf8', maxBuffer: 64 << 20 }) } catch (e) { out = String(e.stdout || '{}') }
+  fs.mkdirSync(path.join(D, 'applied'), { recursive: true }); fs.writeFileSync(path.join(D, f.replace('batch/', 'applied/') + '.raw'), out)
   const r = JSON.parse(out.slice(out.indexOf('{'))); W(f.replace('batch/', 'applied/'), r); console.log('apply ok=', r.ok, 'event', r.event_id, 'undo', r.undo_file, r.error || '')
 }
 async function readback() {

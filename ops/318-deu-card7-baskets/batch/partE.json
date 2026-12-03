@@ -1,0 +1,53 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0374L01U04",
+   "expect": {
+    "known_text": "she thought it was very old",
+    "target_text": "sie fand es sehr alt"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U06",
+   "expect": {
+    "known_text": "why did we have to stay?",
+    "target_text": "warum mussten wir bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04B03",
+   "expect": {
+    "known_text": "he wants to pay",
+    "target_text": "er will zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U02",
+   "expect": {
+    "known_text": "she hasn't found it anywhere",
+    "target_text": "sie hat es nirgendwo gefunden"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U01",
+   "expect": {
+    "known_text": "she wants help",
+    "target_text": "sie will Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01B03",
+   "expect": {
+    "known_text": "he also asked if you all could stay",
+    "target_text": "er hat auch gefragt, ob ihr bleiben könntet"
+   }
+  }
+ ],
+ "reason": "cs #318 deu_for_eng card 7 baskets (Kai YES 3 Dec 10:41Z, #310·AO plan d/1e29786c)"
+}

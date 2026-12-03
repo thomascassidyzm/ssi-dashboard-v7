@@ -1537,6 +1537,118 @@
    "known": "you all speak it now",
    "target": "ihr alle sprecht es jetzt",
    "part": "C"
+  },
+  {
+   "id": "S0117L03U15",
+   "action": "add",
+   "known": "you speak better than last time",
+   "target": "du sprichst besser als beim letzten Mal",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0171L02U18",
+   "action": "add",
+   "known": "do you know that I help you?",
+   "target": "weißt du, dass ich dir helfe?",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0171L02U19",
+   "action": "add",
+   "known": "she said that I help you",
+   "target": "sie hat gesagt, dass ich dir helfe",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0103L01U10",
+   "action": "add",
+   "known": "I'm learning many more words",
+   "target": "ich lerne viel mehr Wörter",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0103L01U11",
+   "action": "add",
+   "known": "I want to read many more words",
+   "target": "ich will viel mehr Wörter lesen",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0374L01U11",
+   "action": "add",
+   "known": "and I thought it was very beautiful",
+   "target": "und ich fand es sehr wunderschön",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0521L05U12",
+   "action": "add",
+   "known": "I know why we needed to stay here",
+   "target": "ich weiß, warum wir hier bleiben mussten",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0569L04U13",
+   "action": "add",
+   "known": "I believe that you are willing to pay",
+   "target": "ich glaube, dass du bereit bist zu zahlen",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0374L01U04",
+   "action": "del",
+   "known": null,
+   "target": null,
+   "part": "E",
+   "why": "0-char delete to reach 50% after held adds (Kai 10:48Z): person swap of U01 drill (sie fand es sehr alt)"
+  },
+  {
+   "id": "S0521L05U06",
+   "action": "del",
+   "known": null,
+   "target": null,
+   "part": "E",
+   "why": "0-char delete to reach 50% after held adds (Kai 10:48Z): near-variant of U02/B03"
+  },
+  {
+   "id": "S0569L04B03",
+   "action": "del",
+   "known": null,
+   "target": null,
+   "part": "E",
+   "why": "0-char delete to reach 50% after held adds (Kai 10:48Z): off-target (er will zahlen)"
+  },
+  {
+   "id": "S0603L03U02",
+   "action": "del",
+   "known": null,
+   "target": null,
+   "part": "E",
+   "why": "0-char delete to reach 50% after held adds (Kai 10:48Z): near-twin of B03"
+  },
+  {
+   "id": "S0605L01U01",
+   "action": "del",
+   "known": null,
+   "target": null,
+   "part": "E",
+   "why": "0-char delete to reach 50% after held adds (Kai 10:48Z): plain \"sie will Hilfe\" drill; its Part A rewrite was held"
+  },
+  {
+   "id": "S0659L01B03",
+   "action": "del",
+   "known": null,
+   "target": null,
+   "part": "E",
+   "why": "0-char delete to reach 50% after held adds (Kai 10:48Z): near-twin of B02"
   }
  ]
 }

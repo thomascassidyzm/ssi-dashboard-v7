@@ -1,0 +1,2896 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0103L01U03",
+   "expect": {
+    "known_text": "You did a lot today",
+    "target_text": "Du hast heute viel gemacht"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0103L01U04",
+   "expect": {
+    "known_text": "I'd like to learn a lot this week",
+    "target_text": "Ich möchte diese Woche viel lernen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0110L02U01",
+   "expect": {
+    "known_text": "I think I will feel better after I speak with my friends about it",
+    "target_text": "Ich denke ich werde mich besser fühlen nachdem ich mit meinen Freunden darüber spreche"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0110L02U05",
+   "expect": {
+    "known_text": "I know that I will understand this better after we talk about it",
+    "target_text": "Ich weiß dass ich das besser verstehen werde nachdem wir darüber reden"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03U03",
+   "expect": {
+    "known_text": "He tells me he will be at the talk",
+    "target_text": "Er sagt mir er wird beim Gespräch sein"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03U05",
+   "expect": {
+    "known_text": "My friend wanted to know if I was at the meeting",
+    "target_text": "Mein Freund wollte wissen ob ich beim Treffen war"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03B04",
+   "expect": {
+    "known_text": "My friend was at the talk",
+    "target_text": "Mein Freund war beim Gespräch"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0171L02B02",
+   "expect": {
+    "known_text": "I help my friend",
+    "target_text": "Ich helfe meinem Freund"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0232L02U16",
+   "expect": {
+    "known_text": "The woman who can help you is my friend",
+    "target_text": "Die Frau die dir helfen kann ist meine Freundin"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0232L02U17",
+   "expect": {
+    "known_text": "The woman I know speaks very good German",
+    "target_text": "Die Frau die ich kenne spricht sehr gut Deutsch"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0263L01U07",
+   "expect": {
+    "known_text": "Who did you see at the restaurant when you went out to eat?",
+    "target_text": "Wen hast du im Restaurant gesehen, als du ausgegangen bist, um zu essen?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0263L01U08",
+   "expect": {
+    "known_text": "Who did you meet on the bus this morning on your way to the office?",
+    "target_text": "Wen hast du heute Morgen im Bus auf dem Weg zum Büro getroffen?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0374L01U03",
+   "expect": {
+    "known_text": "I thought it was not ready yet",
+    "target_text": "ich fand es noch nicht bereit"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0374L01U05",
+   "expect": {
+    "known_text": "nobody told me that she had not thought it was okay",
+    "target_text": "niemand hat mir gesagt, dass sie es nicht okay fand"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0374L01U06",
+   "expect": {
+    "known_text": "I thought the road was very beautiful",
+    "target_text": "ich fand die Straße sehr wunderschön"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0501L05U02",
+   "expect": {
+    "known_text": "I could do that",
+    "target_text": "ich könnte das machen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0501L05U04",
+   "expect": {
+    "known_text": "she could do it",
+    "target_text": "sie könnte es machen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0501L05U05",
+   "expect": {
+    "known_text": "she could go without arguing",
+    "target_text": "sie könnte gehen, ohne zu streiten"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0501L05U06",
+   "expect": {
+    "known_text": "maybe she could stay here",
+    "target_text": "vielleicht könnte sie hier bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U03",
+   "expect": {
+    "known_text": "they had to stay here",
+    "target_text": "sie mussten hier bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U04",
+   "expect": {
+    "known_text": "we had to try",
+    "target_text": "wir mussten versuchen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U05",
+   "expect": {
+    "known_text": "we had to do that",
+    "target_text": "wir mussten das machen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U07",
+   "expect": {
+    "known_text": "did we have to stay?",
+    "target_text": "mussten wir bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0524L01U06",
+   "expect": {
+    "known_text": "she found you",
+    "target_text": "sie hat dich gefunden"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0524L01U07",
+   "expect": {
+    "known_text": "he wants you here",
+    "target_text": "er will dich hier"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0553L03U04",
+   "expect": {
+    "known_text": "I think that is ugly",
+    "target_text": "ich finde das hässlich"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0553L03U05",
+   "expect": {
+    "known_text": "I think that is very good",
+    "target_text": "ich finde das sehr gut"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0553L03U06",
+   "expect": {
+    "known_text": "I find it very bad",
+    "target_text": "ich finde das sehr schlecht"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0553L03U07",
+   "expect": {
+    "known_text": "I think she is very sad",
+    "target_text": "ich finde, sie ist sehr traurig"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0568L02U03",
+   "expect": {
+    "known_text": "I expect that next time",
+    "target_text": "ich erwarte das nächstes Mal"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0568L02U05",
+   "expect": {
+    "known_text": "she said next time",
+    "target_text": "sie hat gesagt, nächstes Mal"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0568L02U06",
+   "expect": {
+    "known_text": "she wants to try it next time",
+    "target_text": "sie will es nächstes Mal versuchen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U01",
+   "expect": {
+    "known_text": "she wants to pay",
+    "target_text": "sie will zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U05",
+   "expect": {
+    "known_text": "she can pay",
+    "target_text": "sie kann zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U06",
+   "expect": {
+    "known_text": "she said she is willing to pay",
+    "target_text": "sie hat gesagt, sie ist bereit zu zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U07",
+   "expect": {
+    "known_text": "she wants to pay more",
+    "target_text": "sie will mehr zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04B02",
+   "expect": {
+    "known_text": "in order to pay",
+    "target_text": "um zu zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03U02",
+   "expect": {
+    "known_text": "this thing is here",
+    "target_text": "diese Sache ist hier"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03U03",
+   "expect": {
+    "known_text": "she did this thing",
+    "target_text": "sie hat diese Sache gemacht"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03U05",
+   "expect": {
+    "known_text": "she wants this thing",
+    "target_text": "sie will diese Sache"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03U07",
+   "expect": {
+    "known_text": "she said this thing is good",
+    "target_text": "sie hat gesagt, diese Sache ist gut"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03B01",
+   "expect": {
+    "known_text": "she asked about that thing",
+    "target_text": "sie hat nach dieser Sache gefragt"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0587L04U02",
+   "expect": {
+    "known_text": "we always had eggs",
+    "target_text": "wir hatten immer Eier"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0587L04U05",
+   "expect": {
+    "known_text": "did we have eggs?",
+    "target_text": "hatten wir Eier?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0587L04U07",
+   "expect": {
+    "known_text": "we had the eggs",
+    "target_text": "wir hatten die Eier"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0599L02U01",
+   "expect": {
+    "known_text": "she is happy",
+    "target_text": "sie ist glücklich"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0599L02U03",
+   "expect": {
+    "known_text": "she wanted to be happy",
+    "target_text": "sie wollte glücklich sein"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0599L02U07",
+   "expect": {
+    "known_text": "she is also happy",
+    "target_text": "sie ist auch glücklich"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U01",
+   "expect": {
+    "known_text": "she was nowhere",
+    "target_text": "sie war nirgendwo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U04",
+   "expect": {
+    "known_text": "she said she was nowhere",
+    "target_text": "sie hat gesagt, sie war nirgendwo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U05",
+   "expect": {
+    "known_text": "she was tired and didn't find it anywhere",
+    "target_text": "sie war müde und hat es nirgendwo gefunden"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U06",
+   "expect": {
+    "known_text": "she was nowhere at the time",
+    "target_text": "sie war zu der Zeit nirgendwo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U02",
+   "expect": {
+    "known_text": "she said she wants help",
+    "target_text": "sie hat gesagt, sie will Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U03",
+   "expect": {
+    "known_text": "she has offered help",
+    "target_text": "sie hat Hilfe angeboten"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U04",
+   "expect": {
+    "known_text": "she also wants help",
+    "target_text": "sie will auch Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U06",
+   "expect": {
+    "known_text": "she said she also wants help",
+    "target_text": "sie hat gesagt, sie will auch Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U07",
+   "expect": {
+    "known_text": "she also wants more help",
+    "target_text": "sie will auch mehr Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01B03",
+   "expect": {
+    "known_text": "I also want help",
+    "target_text": "ich will auch Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U03",
+   "expect": {
+    "known_text": "she said she would like to be with you",
+    "target_text": "sie hat gesagt, sie möchte mit Ihnen sein"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U04",
+   "expect": {
+    "known_text": "she also wants to go with you",
+    "target_text": "sie will auch mit Ihnen gehen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U05",
+   "expect": {
+    "known_text": "she was also with you",
+    "target_text": "sie war auch mit Ihnen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U06",
+   "expect": {
+    "known_text": "she tried to stay with you",
+    "target_text": "sie hat versucht, mit Ihnen zu bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U07",
+   "expect": {
+    "known_text": "she also wants to be with you",
+    "target_text": "sie will auch mit Ihnen sein"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01B02",
+   "expect": {
+    "known_text": "we also want to stay",
+    "target_text": "wir wollen auch bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01U03",
+   "expect": {
+    "known_text": "they also want to stay",
+    "target_text": "sie wollen auch bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01U05",
+   "expect": {
+    "known_text": "they said you want to stay",
+    "target_text": "sie haben gesagt, Sie wollen bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01U06",
+   "expect": {
+    "known_text": "you want to do it",
+    "target_text": "Sie wollen das machen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01U07",
+   "expect": {
+    "known_text": "you also want that",
+    "target_text": "Sie wollen das auch"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U03",
+   "expect": {
+    "known_text": "could they stay?",
+    "target_text": "könnten sie bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U04",
+   "expect": {
+    "known_text": "she asked if they could do it",
+    "target_text": "sie hat gefragt, ob sie das machen könnten"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U05",
+   "expect": {
+    "known_text": "could they also stay?",
+    "target_text": "könnten sie auch bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U06",
+   "expect": {
+    "known_text": "she asked if you could stay",
+    "target_text": "sie hat gefragt, ob Sie bleiben könnten"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U07",
+   "expect": {
+    "known_text": "could you also do it?",
+    "target_text": "könnten Sie das auch machen?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U03",
+   "expect": {
+    "known_text": "she also needs to speak",
+    "target_text": "sie muss auch sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U04",
+   "expect": {
+    "known_text": "she said she wants to speak",
+    "target_text": "sie hat gesagt, sie will sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U05",
+   "expect": {
+    "known_text": "they tried to speak",
+    "target_text": "sie haben versucht zu sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U06",
+   "expect": {
+    "known_text": "she also wants to speak",
+    "target_text": "sie will auch sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U07",
+   "expect": {
+    "known_text": "she needs to speak",
+    "target_text": "sie muss sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U03",
+   "expect": {
+    "known_text": "are they also ready?",
+    "target_text": "sind sie auch bereit?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U04",
+   "expect": {
+    "known_text": "she asked if you are ready",
+    "target_text": "sie hat gefragt, ob Sie bereit sind"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U05",
+   "expect": {
+    "known_text": "are they here?",
+    "target_text": "sind sie hier?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U06",
+   "expect": {
+    "known_text": "she asked if you are here",
+    "target_text": "sie hat gefragt, ob Sie hier sind"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U07",
+   "expect": {
+    "known_text": "are you also here?",
+    "target_text": "sind Sie auch hier?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U03",
+   "expect": {
+    "known_text": "she also needs to think",
+    "target_text": "sie muss auch denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U04",
+   "expect": {
+    "known_text": "she tried to think",
+    "target_text": "sie hat versucht zu denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U05",
+   "expect": {
+    "known_text": "she wants to think",
+    "target_text": "sie will denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U06",
+   "expect": {
+    "known_text": "she said she needs to think",
+    "target_text": "sie hat gesagt, sie muss denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U07",
+   "expect": {
+    "known_text": "she also tried to think",
+    "target_text": "sie hat auch versucht zu denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U03",
+   "expect": {
+    "known_text": "could you all also do it?",
+    "target_text": "könntet ihr das auch machen?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U04",
+   "expect": {
+    "known_text": "she asked if you all could stay",
+    "target_text": "sie hat gefragt, ob ihr bleiben könntet"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U05",
+   "expect": {
+    "known_text": "could you all stay?",
+    "target_text": "könntet ihr bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U06",
+   "expect": {
+    "known_text": "she asked if you all could do it",
+    "target_text": "sie hat gefragt, ob ihr das machen könntet"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U07",
+   "expect": {
+    "known_text": "could you all also stay?",
+    "target_text": "könntet ihr auch bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0662L01U03",
+   "expect": {
+    "known_text": "do you all also speak it?",
+    "target_text": "sprecht ihr es auch?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0662L01U04",
+   "expect": {
+    "known_text": "she asked if you all speak it",
+    "target_text": "sie hat gefragt, ob ihr es sprecht"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0662L01U05",
+   "expect": {
+    "known_text": "do you all speak that?",
+    "target_text": "sprecht ihr das?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0662L01U06",
+   "expect": {
+    "known_text": "she asked if you all speak that",
+    "target_text": "sie hat gefragt, ob ihr das sprecht"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0662L01U07",
+   "expect": {
+    "known_text": "do you all also speak that?",
+    "target_text": "sprecht ihr das auch?"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0110L02U13",
+    "seed_number": 110,
+    "lego_index": 2,
+    "position": 14,
+    "known_text": "I will be happy after we finish",
+    "target_text": "ich werde glücklich sein, nachdem wir fertig sind",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 49,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U13",
+   "slot": "known",
+   "audio_id": "dd5e2be4-eb95-4b16-9be8-95a66f013365"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U13",
+   "slot": "target1",
+   "audio_id": "78d09428-b113-437b-a899-8605cfecf631"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U13",
+   "slot": "target2",
+   "audio_id": "fb861f3f-7205-4d53-b414-cfd437d33bac"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0110L02U14",
+    "seed_number": 110,
+    "lego_index": 2,
+    "position": 15,
+    "known_text": "after we finish we can speak German",
+    "target_text": "nachdem wir fertig sind, können wir Deutsch sprechen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 52,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U14",
+   "slot": "known",
+   "audio_id": "75fe359d-84dc-4881-a764-e247fa943a0d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U14",
+   "slot": "target1",
+   "audio_id": "973da949-c046-489f-b136-6af869927360"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U14",
+   "slot": "target2",
+   "audio_id": "e7dd6024-d654-4a9e-ab12-7e1b8108fa6f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0110L02U15",
+    "seed_number": 110,
+    "lego_index": 2,
+    "position": 16,
+    "known_text": "I want to read after we finish",
+    "target_text": "ich will lesen, nachdem wir fertig sind",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 39,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U15",
+   "slot": "known",
+   "audio_id": "e0bf03af-da29-40b8-82ef-0cc3e7fc0696"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U15",
+   "slot": "target1",
+   "audio_id": "1c29fc54-2f8e-4385-be70-0ae3737da6b5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0110L02U15",
+   "slot": "target2",
+   "audio_id": "42f81cda-17cf-4cb6-bee6-9deb2c500561"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0117L03U12",
+    "seed_number": 117,
+    "lego_index": 3,
+    "position": 13,
+    "known_text": "I understand more than last time",
+    "target_text": "ich verstehe mehr als beim letzten Mal",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 38,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U12",
+   "slot": "known",
+   "audio_id": "2c821b57-6b4e-409b-9577-cc9647485198"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U12",
+   "slot": "target1",
+   "audio_id": "dd809ea5-08e3-4490-b03c-594782b44099"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U12",
+   "slot": "target2",
+   "audio_id": "23b29463-fe58-4670-92d4-069ea2fc4d50"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0117L03U13",
+    "seed_number": 117,
+    "lego_index": 3,
+    "position": 14,
+    "known_text": "she speaks better than last time",
+    "target_text": "sie spricht besser als beim letzten Mal",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 39,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U13",
+   "slot": "known",
+   "audio_id": "4ce86a84-bd25-41f3-a2da-2d8717e29d96"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U13",
+   "slot": "target1",
+   "audio_id": "c1699569-15de-4539-bd05-58037db62d51"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U13",
+   "slot": "target2",
+   "audio_id": "5606395a-466f-4016-a0b1-ca5c76e310dd"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0117L03U14",
+    "seed_number": 117,
+    "lego_index": 3,
+    "position": 15,
+    "known_text": "we learned more than last time",
+    "target_text": "wir haben mehr gelernt als beim letzten Mal",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 43,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U14",
+   "slot": "known",
+   "audio_id": "b6e25b20-4f8d-419a-b814-fefd94b00292"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U14",
+   "slot": "target1",
+   "audio_id": "199a29de-ff0a-4b3a-b784-732e70e4bae7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0117L03U14",
+   "slot": "target2",
+   "audio_id": "392217ed-65ea-4e69-b419-3b3470b4ed56"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0171L02U17",
+    "seed_number": 171,
+    "lego_index": 2,
+    "position": 18,
+    "known_text": "it's important that I help you",
+    "target_text": "es ist wichtig, dass ich dir helfe",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 34,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0171L02U17",
+   "slot": "known",
+   "audio_id": "8839533c-1720-4a9f-a510-bbf66b188d19"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0171L02U17",
+   "slot": "target1",
+   "audio_id": "7b33334f-8442-4e07-a160-b49db8e86c1c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0171L02U17",
+   "slot": "target2",
+   "audio_id": "552bdc23-e614-495c-abbd-01c5f822fb83"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0232L02U20",
+    "seed_number": 232,
+    "lego_index": 2,
+    "position": 26,
+    "known_text": "there is a woman who can help you",
+    "target_text": "es gibt eine Frau, die dir helfen kann",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 38,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0232L02U20",
+   "slot": "known",
+   "audio_id": "c7485217-37cc-441b-90b6-2a801615b569"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0232L02U20",
+   "slot": "target1",
+   "audio_id": "18f8df31-72b3-4a24-8910-ffb2fc1c20a9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0232L02U20",
+   "slot": "target2",
+   "audio_id": "877d3f9d-d4a4-4051-83a2-16db533894fb"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0232L02U21",
+    "seed_number": 232,
+    "lego_index": 2,
+    "position": 27,
+    "known_text": "there is a woman who wants to learn German",
+    "target_text": "es gibt eine Frau, die Deutsch lernen will",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 42,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0232L02U21",
+   "slot": "known",
+   "audio_id": "0f27d212-0cdf-42ae-a078-654ac8fb26cf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0232L02U21",
+   "slot": "target1",
+   "audio_id": "cf734f9b-720e-4287-925a-bef290056cee"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0232L02U21",
+   "slot": "target2",
+   "audio_id": "5013e4a2-c76c-4817-aa81-27f25f6974aa"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0263L01U11",
+    "seed_number": 263,
+    "lego_index": 1,
+    "position": 14,
+    "known_text": "she doesn't know who you mean",
+    "target_text": "sie weiß nicht, wen du meinst",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 29,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0263L01U11",
+   "slot": "known",
+   "audio_id": "81117949-d455-440b-a4fa-9802e1b0e5ae"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0263L01U11",
+   "slot": "target1",
+   "audio_id": "048b1b14-d5c6-41c7-8ad4-f45c1da83e6e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0263L01U11",
+   "slot": "target2",
+   "audio_id": "e7c41afe-35b4-4875-8c1f-9bff6abe211b"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0263L01U12",
+    "seed_number": 263,
+    "lego_index": 1,
+    "position": 15,
+    "known_text": "now I know who you mean",
+    "target_text": "jetzt weiß ich, wen du meinst",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 29,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0263L01U12",
+   "slot": "known",
+   "audio_id": "33725d6d-a71f-4a4a-9823-80b0e0075433"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0263L01U12",
+   "slot": "target1",
+   "audio_id": "5511e267-5a73-4af6-b350-c46ea7d37fa0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0263L01U12",
+   "slot": "target2",
+   "audio_id": "7c4642e9-0c78-4993-a9b1-f0e3376c49ee"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0374L01U08",
+    "seed_number": 374,
+    "lego_index": 1,
+    "position": 11,
+    "known_text": "no, I thought it was very beautiful",
+    "target_text": "nein, ich fand es sehr wunderschön",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 34,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U08",
+   "slot": "known",
+   "audio_id": "dfbcf2e0-111b-4fda-8e4c-d26ca2adf48e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U08",
+   "slot": "target1",
+   "audio_id": "e41a80b1-a07d-416a-b680-82b150683c75"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U08",
+   "slot": "target2",
+   "audio_id": "dd99dc23-992d-47f8-b70d-75b18192d9ec"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0374L01U10",
+    "seed_number": 374,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "I thought it was very beautiful here",
+    "target_text": "ich fand es sehr wunderschön hier",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 33,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U10",
+   "slot": "known",
+   "audio_id": "a1e6d762-6757-46ea-9a15-b415b345a5a2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U10",
+   "slot": "target1",
+   "audio_id": "d8364ea7-7a7c-43d0-95ae-a9f9f8c2ebdc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U10",
+   "slot": "target2",
+   "audio_id": "b549d53d-4845-4dab-a25b-fe267c8dde12"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0501L05U09",
+    "seed_number": 501,
+    "lego_index": 5,
+    "position": 12,
+    "known_text": "if only I could trust you, we could play together",
+    "target_text": "wenn ich dir nur vertrauen könnte, könnten wir zusammen spielen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 63,
+    "lego_count": 10,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U09",
+   "slot": "known",
+   "audio_id": "5e5f978c-35f5-44cd-b096-02fe1cedc8cd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U09",
+   "slot": "target1",
+   "audio_id": "5ba657b5-6c59-4fc9-be23-3983319fe1db"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U09",
+   "slot": "target2",
+   "audio_id": "9e02c8ef-8b50-462f-90fa-c18963266ad2"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0501L05U10",
+    "seed_number": 501,
+    "lego_index": 5,
+    "position": 13,
+    "known_text": "if only I could trust you, I would stay here",
+    "target_text": "wenn ich dir nur vertrauen könnte, würde ich hier bleiben",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 57,
+    "lego_count": 10,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U10",
+   "slot": "known",
+   "audio_id": "1ab6ee35-966f-4768-9561-ae8b600925df"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U10",
+   "slot": "target1",
+   "audio_id": "ff2cfd38-af71-41a0-9a69-9920c97e7058"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U10",
+   "slot": "target2",
+   "audio_id": "fd3b05e4-a863-4c98-a73d-a98d7b0b3949"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0501L05U11",
+    "seed_number": 501,
+    "lego_index": 5,
+    "position": 14,
+    "known_text": "it would be good if only I could trust you",
+    "target_text": "es wäre gut, wenn ich dir nur vertrauen könnte",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 46,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U11",
+   "slot": "known",
+   "audio_id": "cb0ba101-4fbc-4a1c-8e42-8d75355cef4d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U11",
+   "slot": "target1",
+   "audio_id": "6ad2d2fe-a298-48ff-85a8-c49627ab39d0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0501L05U11",
+   "slot": "target2",
+   "audio_id": "274b9d5f-4e10-4ae8-bbbd-167dc30a37c9"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0521L05U09",
+    "seed_number": 521,
+    "lego_index": 5,
+    "position": 12,
+    "known_text": "she knows why we needed to stay here",
+    "target_text": "sie weiß, warum wir hier bleiben mussten",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 40,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U09",
+   "slot": "known",
+   "audio_id": "240ec5b4-57bc-44e8-8901-d348e3fd900b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U09",
+   "slot": "target1",
+   "audio_id": "5e56ce79-6470-4076-a333-e5973b4dc6be"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U09",
+   "slot": "target2",
+   "audio_id": "a7111b1b-0a05-48a5-a315-ea4e1b827bce"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0521L05U10",
+    "seed_number": 521,
+    "lego_index": 5,
+    "position": 13,
+    "known_text": "I asked why we needed to stay here",
+    "target_text": "ich habe gefragt, warum wir hier bleiben mussten",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 48,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U10",
+   "slot": "known",
+   "audio_id": "183a5a3f-e099-40c9-8cc5-4cbcc6934bcd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U10",
+   "slot": "target1",
+   "audio_id": "effc22b9-1772-4dec-86d7-ebc5bba7f2d4"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U10",
+   "slot": "target2",
+   "audio_id": "975bc34e-e46d-4ca2-86a6-11498d06b79e"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0553L03U09",
+    "seed_number": 553,
+    "lego_index": 3,
+    "position": 12,
+    "known_text": "I think the small church is very old",
+    "target_text": "ich finde die kleine Kirche sehr alt",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 36,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U09",
+   "slot": "known",
+   "audio_id": "5e08be50-1602-4771-a121-1001bf2ea925"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U09",
+   "slot": "target1",
+   "audio_id": "d7992e8d-bb91-4509-ac1f-6b398c5113a6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U09",
+   "slot": "target2",
+   "audio_id": "f3b6cb8a-4237-4764-bc26-bc0087c87556"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0553L03U10",
+    "seed_number": 553,
+    "lego_index": 3,
+    "position": 13,
+    "known_text": "I think the small church is very important",
+    "target_text": "ich finde die kleine Kirche sehr wichtig",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 40,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U10",
+   "slot": "known",
+   "audio_id": "d55462af-7137-432f-80e0-533ac2d01663"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U10",
+   "slot": "target1",
+   "audio_id": "ce7661ea-21a9-4740-b173-0a4a7583a153"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U10",
+   "slot": "target2",
+   "audio_id": "c457ab99-66db-4e5e-ad0d-5285fd8d2030"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0553L03U11",
+    "seed_number": 553,
+    "lego_index": 3,
+    "position": 14,
+    "known_text": "I don't think the small church is beautiful",
+    "target_text": "ich finde die kleine Kirche nicht schön",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 39,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U11",
+   "slot": "known",
+   "audio_id": "63d9cdd9-e106-4857-aabc-6ea8491f168e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U11",
+   "slot": "target1",
+   "audio_id": "d6d6cbb2-3d7f-47b4-95e7-39b9914d81b0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0553L03U11",
+   "slot": "target2",
+   "audio_id": "2ecfb543-c6cb-4a61-ae93-90740cb5ba52"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0568L02U09",
+    "seed_number": 568,
+    "lego_index": 2,
+    "position": 11,
+    "known_text": "she will come next month",
+    "target_text": "sie wird nächsten Monat kommen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 30,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0568L02U09",
+   "slot": "known",
+   "audio_id": "3d79d30c-9caa-4fd0-bf71-6c6bfb0e817b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0568L02U09",
+   "slot": "target1",
+   "audio_id": "b6c41d95-e425-4561-a581-31e25d174140"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0568L02U09",
+   "slot": "target2",
+   "audio_id": "910496d8-640e-4981-8627-21003c4d41af"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0568L02U10",
+    "seed_number": 568,
+    "lego_index": 2,
+    "position": 12,
+    "known_text": "I want to do it next month",
+    "target_text": "ich will es nächsten Monat machen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 33,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0568L02U10",
+   "slot": "known",
+   "audio_id": "1f120b68-2ab8-4bb9-9b5b-fde11ad7c963"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0568L02U10",
+   "slot": "target1",
+   "audio_id": "6ac59fee-b54e-4677-b590-06c9402b1bf1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0568L02U10",
+   "slot": "target2",
+   "audio_id": "1eb66f49-2886-4947-a948-4d9ed463cb0d"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0569L04U11",
+    "seed_number": 569,
+    "lego_index": 4,
+    "position": 13,
+    "known_text": "I think that you are willing to pay",
+    "target_text": "ich denke, dass du bereit bist zu zahlen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 40,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U11",
+   "slot": "known",
+   "audio_id": "725f1a32-63c2-420e-a1d3-46d846817c76"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U11",
+   "slot": "target1",
+   "audio_id": "d430b884-0bb8-4b80-a09a-df13a6c5f0d7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U11",
+   "slot": "target2",
+   "audio_id": "6b700dd4-72c5-4a67-b1c8-aae8e725878b"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0569L04U12",
+    "seed_number": 569,
+    "lego_index": 4,
+    "position": 14,
+    "known_text": "I want to know if you are willing to pay",
+    "target_text": "ich will wissen, ob du bereit bist zu zahlen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 44,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U12",
+   "slot": "known",
+   "audio_id": "451f454d-bd35-48a6-9492-ed29f77360f5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U12",
+   "slot": "target1",
+   "audio_id": "f778e5b4-df40-4997-86f0-a8a6b1418e19"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U12",
+   "slot": "target2",
+   "audio_id": "a270b6be-0d75-49c5-8fce-d627426be87b"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0573L03U10",
+    "seed_number": 573,
+    "lego_index": 3,
+    "position": 13,
+    "known_text": "is that the kind of thing you want?",
+    "target_text": "ist das die Art von Sache, die du willst?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 41,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U10",
+   "slot": "known",
+   "audio_id": "1471adf5-0574-4afc-833a-b033ab4382cf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U10",
+   "slot": "target1",
+   "audio_id": "615f86e5-d882-4ce5-b981-fa6c3a67fa98"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U10",
+   "slot": "target2",
+   "audio_id": "37d441b2-8bd8-451e-a0a7-e2bebe0e531b"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0573L03U11",
+    "seed_number": 573,
+    "lego_index": 3,
+    "position": 14,
+    "known_text": "that's the kind of thing he does",
+    "target_text": "das ist die Art von Sache, die er macht",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 39,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U11",
+   "slot": "known",
+   "audio_id": "b85703e7-3671-4658-a147-d60f5962fef7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U11",
+   "slot": "target1",
+   "audio_id": "db368c82-9d81-45f6-8d3d-6a3019399022"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U11",
+   "slot": "target2",
+   "audio_id": "bb3616aa-40fc-4147-8402-4ec01b8824b4"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0573L03U12",
+    "seed_number": 573,
+    "lego_index": 3,
+    "position": 15,
+    "known_text": "it was the kind of thing we wanted",
+    "target_text": "es war die Art von Sache, die wir wollten",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 41,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U12",
+   "slot": "known",
+   "audio_id": "feede3d4-9873-449b-ab55-6abb5bd6d336"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U12",
+   "slot": "target1",
+   "audio_id": "7148246e-a03b-46ee-ab8c-09e028d12b4e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0573L03U12",
+   "slot": "target2",
+   "audio_id": "c02fd87f-a70b-4a54-a6d1-09ba67508ad5"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0587L04U09",
+    "seed_number": 587,
+    "lego_index": 4,
+    "position": 12,
+    "known_text": "she said that we had eggs for supper",
+    "target_text": "sie hat gesagt, dass wir Eier zum Abendessen hatten",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 51,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0587L04U09",
+   "slot": "known",
+   "audio_id": "eb54c490-9c9c-4725-8f22-e59c1c79d60a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0587L04U09",
+   "slot": "target1",
+   "audio_id": "9051aff4-24ad-4fa4-8705-52138cdfad97"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0587L04U09",
+   "slot": "target2",
+   "audio_id": "111dadad-d458-46bd-934b-2b8092d1daae"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0587L04U10",
+    "seed_number": 587,
+    "lego_index": 4,
+    "position": 13,
+    "known_text": "I'm happy that we had eggs for supper",
+    "target_text": "ich bin glücklich, dass wir Eier zum Abendessen hatten",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 54,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0587L04U10",
+   "slot": "known",
+   "audio_id": "02fb9e5d-95ae-4697-b061-00b2b6856ae0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0587L04U10",
+   "slot": "target1",
+   "audio_id": "7a8add8b-1d64-4fde-8e31-7fe7b91df2b5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0587L04U10",
+   "slot": "target2",
+   "audio_id": "706633ba-64b5-4c82-9777-c312ff5b9950"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0599L02U08",
+    "seed_number": 599,
+    "lego_index": 2,
+    "position": 11,
+    "known_text": "he would have been happy",
+    "target_text": "er wäre glücklich gewesen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 25,
+    "lego_count": 4,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U08",
+   "slot": "known",
+   "audio_id": "243f06c6-1856-4856-9a63-2534208de410"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U08",
+   "slot": "target1",
+   "audio_id": "cb1f6956-e20b-4545-b36e-92fdf750b623"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U08",
+   "slot": "target2",
+   "audio_id": "aeff5093-1ed5-428e-90b8-d325199a7bb2"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0603L03U09",
+    "seed_number": 603,
+    "lego_index": 3,
+    "position": 12,
+    "known_text": "we don't have anywhere to live",
+    "target_text": "wir haben nirgendwo zu wohnen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 29,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0603L03U09",
+   "slot": "known",
+   "audio_id": "50cdf883-160c-4955-916b-60140c0a4eff"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0603L03U09",
+   "slot": "target1",
+   "audio_id": "70eaad9b-d42b-4e18-b0e4-8424b914fe69"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0603L03U09",
+   "slot": "target2",
+   "audio_id": "0fa1550e-4c31-4956-a6e3-b87b0f8b6c47"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0605L01U11",
+    "seed_number": 605,
+    "lego_index": 1,
+    "position": 13,
+    "known_text": "it was good, because we needed help",
+    "target_text": "es war gut, weil wir Hilfe gebraucht haben",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 42,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0605L01U11",
+   "slot": "known",
+   "audio_id": "2e528734-38d7-46c9-a447-23732e0541e7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0605L01U11",
+   "slot": "target1",
+   "audio_id": "943453a8-7cd6-4884-92ca-5fd327b416df"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0605L01U11",
+   "slot": "target2",
+   "audio_id": "f1dc5157-27b8-4a7c-9065-6ab3c2f8a50f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0639L01U10",
+    "seed_number": 639,
+    "lego_index": 1,
+    "position": 13,
+    "known_text": "no, with you sir",
+    "target_text": "nein, mit Ihnen, mein Herr",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 26,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U10",
+   "slot": "known",
+   "audio_id": "8fc8053f-b07a-4d19-ac05-42e436b373e3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U10",
+   "slot": "target1",
+   "audio_id": "f787bbec-f3d5-4664-a147-8d94ab37d4cc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U10",
+   "slot": "target2",
+   "audio_id": "88487a2c-24ea-439c-a44f-3d58771b54a0"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0639L01U11",
+    "seed_number": 639,
+    "lego_index": 1,
+    "position": 14,
+    "known_text": "she is speaking with you sir",
+    "target_text": "sie spricht mit Ihnen, mein Herr",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 32,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U11",
+   "slot": "known",
+   "audio_id": "24f05582-49d9-4506-bac0-2d2087eb700f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U11",
+   "slot": "target1",
+   "audio_id": "640ae416-e1be-45bf-b8f5-bfcee9764d4f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U11",
+   "slot": "target2",
+   "audio_id": "5ab4473f-a351-4b19-b7aa-8f7556ed1580"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0639L01U12",
+    "seed_number": 639,
+    "lego_index": 1,
+    "position": 15,
+    "known_text": "I'm learning German with you sir",
+    "target_text": "ich lerne Deutsch mit Ihnen, mein Herr",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 38,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U12",
+   "slot": "known",
+   "audio_id": "170522f3-5ab0-4276-bbf6-c102bc488fcb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U12",
+   "slot": "target1",
+   "audio_id": "c381a7d5-9ac6-4753-a4a9-92e4b20c7b55"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0639L01U12",
+   "slot": "target2",
+   "audio_id": "94987d92-a1c1-40ab-9fe7-6c014b43efc2"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0643L01U09",
+    "seed_number": 643,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "how much do you want sir?",
+    "target_text": "wie viel wollen Sie, mein Herr?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 31,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0643L01U09",
+   "slot": "known",
+   "audio_id": "14eb15cb-b229-4623-8182-ded87165fe3a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0643L01U09",
+   "slot": "target1",
+   "audio_id": "7aaa3c43-14d0-4618-9187-4dbeebade052"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0643L01U09",
+   "slot": "target2",
+   "audio_id": "0b52a083-dcaf-45ef-89a4-5d84f502a486"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0643L01U10",
+    "seed_number": 643,
+    "lego_index": 1,
+    "position": 13,
+    "known_text": "who do you want sir?",
+    "target_text": "wen wollen Sie, mein Herr?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 26,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0643L01U10",
+   "slot": "known",
+   "audio_id": "ccac6991-71e9-44dc-9bed-6662b32b9d6c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0643L01U10",
+   "slot": "target1",
+   "audio_id": "b2f72c9a-b7e1-441e-b246-e8d2bfe710c1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0643L01U10",
+   "slot": "target2",
+   "audio_id": "b957a959-f0bf-4aac-bee4-4906540a017e"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0644L01U09",
+    "seed_number": 644,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "and could you say that sir?",
+    "target_text": "und könnten Sie das sagen, mein Herr?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 37,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0644L01U09",
+   "slot": "known",
+   "audio_id": "6cdf306e-f392-4292-99ae-dff4e9fd68b6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0644L01U09",
+   "slot": "target1",
+   "audio_id": "f8d42582-de89-4712-a6a2-2490296333e9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0644L01U09",
+   "slot": "target2",
+   "audio_id": "15de62c4-ca05-45e7-a218-1c5654ca83ff"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0644L01U10",
+    "seed_number": 644,
+    "lego_index": 1,
+    "position": 13,
+    "known_text": "please, could you say that sir?",
+    "target_text": "bitte, könnten Sie das sagen, mein Herr?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 40,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0644L01U10",
+   "slot": "known",
+   "audio_id": "a29ffc37-7c35-4537-8d62-fd478207e4bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0644L01U10",
+   "slot": "target1",
+   "audio_id": "a657882a-992b-4158-afa5-d5655d7f8a77"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0644L01U10",
+   "slot": "target2",
+   "audio_id": "55316c82-efa5-477c-be15-4e2a0e5066fc"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0647L01U09",
+    "seed_number": 647,
+    "lego_index": 1,
+    "position": 11,
+    "known_text": "but you speak it madam",
+    "target_text": "aber Sie sprechen es, gnädige Frau",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 34,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0647L01U09",
+   "slot": "known",
+   "audio_id": "bc1ff042-3329-41f9-8190-5d25e4880f04"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0647L01U09",
+   "slot": "target1",
+   "audio_id": "f9cd6964-d63d-4f5c-9b8a-f66fe0954220"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0647L01U09",
+   "slot": "target2",
+   "audio_id": "04a3cd58-c251-4881-8a8f-2d74a94a4eaa"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0647L01U10",
+    "seed_number": 647,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "and you speak it madam",
+    "target_text": "und Sie sprechen es, gnädige Frau",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 33,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0647L01U10",
+   "slot": "known",
+   "audio_id": "fe417b57-19b3-40c3-aa77-bf7745103f9f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0647L01U10",
+   "slot": "target1",
+   "audio_id": "37eaff5f-c5cb-423e-8685-441148790fbf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0647L01U10",
+   "slot": "target2",
+   "audio_id": "65425259-ffa1-4174-a374-9db4b6279e83"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0649L01U09",
+    "seed_number": 649,
+    "lego_index": 1,
+    "position": 11,
+    "known_text": "so, are you ready sir?",
+    "target_text": "also, sind Sie bereit, mein Herr?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 33,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0649L01U09",
+   "slot": "known",
+   "audio_id": "b0e19563-b3ef-4f10-867d-c6a4ed2c66e8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0649L01U09",
+   "slot": "target1",
+   "audio_id": "b1da99d8-34df-4c1a-bfc7-d00e3819ffa2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0649L01U09",
+   "slot": "target2",
+   "audio_id": "cbab047d-7159-45bf-8987-5cc432d61818"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0649L01U10",
+    "seed_number": 649,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "and are you ready sir?",
+    "target_text": "und sind Sie bereit, mein Herr?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 31,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0649L01U10",
+   "slot": "known",
+   "audio_id": "d252a71f-9ad2-42ca-a5ed-dd56cb9717dc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0649L01U10",
+   "slot": "target1",
+   "audio_id": "b1fe52f3-4a78-459f-af09-70fde050a957"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0649L01U10",
+   "slot": "target2",
+   "audio_id": "bb6abf62-c950-4246-8e26-3d933a1c4c8c"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0651L01U09",
+    "seed_number": 651,
+    "lego_index": 1,
+    "position": 11,
+    "known_text": "so, what do you think madam?",
+    "target_text": "also, was denken Sie, gnädige Frau?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 35,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0651L01U09",
+   "slot": "known",
+   "audio_id": "45a03f61-c00d-42ed-ac9b-0a4d774fc495"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0651L01U09",
+   "slot": "target1",
+   "audio_id": "6c4108a9-75ab-4454-b0d6-778c47b5335f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0651L01U09",
+   "slot": "target2",
+   "audio_id": "37611eaa-ba7e-4aea-9e83-553593b0eef0"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0651L01U10",
+    "seed_number": 651,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "but what do you think madam?",
+    "target_text": "aber was denken Sie, gnädige Frau?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 34,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0651L01U10",
+   "slot": "known",
+   "audio_id": "c05336d8-29e0-4507-8934-b2bc59da4f20"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0651L01U10",
+   "slot": "target1",
+   "audio_id": "1d0a369d-4a4e-463e-8899-f61ca39bdc7b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0651L01U10",
+   "slot": "target2",
+   "audio_id": "49d14f7d-6c19-40a8-ba45-9beb5fb1f734"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0659L01U10",
+    "seed_number": 659,
+    "lego_index": 1,
+    "position": 11,
+    "known_text": "so, could you all say that?",
+    "target_text": "also, könntet ihr alle das sagen?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 33,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0659L01U10",
+   "slot": "known",
+   "audio_id": "d24f11e7-cb1c-4e56-8b2c-8a05d01684bb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0659L01U10",
+   "slot": "target1",
+   "audio_id": "3fdb153e-80c0-4920-bdcf-dd32dcb182bb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0659L01U10",
+   "slot": "target2",
+   "audio_id": "5c619fa9-24ff-4e95-beac-bdf686d3c204"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0662L01U09",
+    "seed_number": 662,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "and you all speak it",
+    "target_text": "und ihr alle sprecht es",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 23,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0662L01U09",
+   "slot": "known",
+   "audio_id": "8fd44ec0-4714-40bd-b038-2e6dac278738"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0662L01U09",
+   "slot": "target1",
+   "audio_id": "3b0444a7-649b-4aab-a41f-b00275980bef"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0662L01U09",
+   "slot": "target2",
+   "audio_id": "1f361e84-5386-449e-b10b-619cb7f7b502"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0662L01U10",
+    "seed_number": 662,
+    "lego_index": 1,
+    "position": 13,
+    "known_text": "you all speak it now",
+    "target_text": "ihr alle sprecht es jetzt",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 25,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #318 card 7 full-LEGO row (Kai YES 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0662L01U10",
+   "slot": "known",
+   "audio_id": "1ee4abb1-e06b-4886-a2e5-5a60dab06e7b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0662L01U10",
+   "slot": "target1",
+   "audio_id": "27ba7c62-22bb-4a57-86c0-828b074cffc2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0662L01U10",
+   "slot": "target2",
+   "audio_id": "476f7b59-8d52-4c6d-9a3d-6c852cf4a07c"
+  }
+ ],
+ "reason": "cs #318 deu_for_eng card 7 baskets (Kai YES 3 Dec 10:41Z, #310·AO plan d/1e29786c)"
+}

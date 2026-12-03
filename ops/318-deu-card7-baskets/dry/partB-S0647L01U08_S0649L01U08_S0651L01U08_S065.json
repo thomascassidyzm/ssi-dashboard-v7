@@ -1,0 +1,611 @@
+{
+ "status": 200,
+ "body": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0647L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0647L01U08",
+     "seed_number": 647,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, you speak it madam",
+     "target_text": "ja, Sie sprechen es, gnädige Frau",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0647L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0647L01U08",
+     "seed_number": 647,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "yes, you speak it madam",
+     "target_text": "ja, Sie sprechen es, gnädige Frau",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0647L01U08",
+     "seed_number": 647,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "99061837-65e8-4b94-95fe-8034bb3f690c",
+     "known_text": "yes, you speak it madam",
+     "target_text": "ja, Sie sprechen es, gnädige Frau",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0647L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0647L01U08",
+     "seed_number": 647,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "yes, you speak it madam",
+     "target_text": "ja, Sie sprechen es, gnädige Frau",
+     "known_audio_id": "99061837-65e8-4b94-95fe-8034bb3f690c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0647L01U08",
+     "seed_number": 647,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "4165d5d4-0ce1-4016-b354-76a4cb4c89fe",
+     "known_text": "yes, you speak it madam",
+     "target_text": "ja, Sie sprechen es, gnädige Frau",
+     "known_audio_id": "99061837-65e8-4b94-95fe-8034bb3f690c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0647L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0647L01U08",
+     "seed_number": 647,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "yes, you speak it madam",
+     "target_text": "ja, Sie sprechen es, gnädige Frau",
+     "known_audio_id": "99061837-65e8-4b94-95fe-8034bb3f690c",
+     "target1_audio_id": "4165d5d4-0ce1-4016-b354-76a4cb4c89fe",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0647L01U08",
+     "seed_number": 647,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "808e68e7-9d0b-47b5-b914-56d0e7a12394",
+     "known_text": "yes, you speak it madam",
+     "target_text": "ja, Sie sprechen es, gnädige Frau",
+     "known_audio_id": "99061837-65e8-4b94-95fe-8034bb3f690c",
+     "target1_audio_id": "4165d5d4-0ce1-4016-b354-76a4cb4c89fe",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0649L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0649L01U08",
+     "seed_number": 649,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "good, are you ready sir?",
+     "target_text": "gut, sind Sie bereit, mein Herr?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0649L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0649L01U08",
+     "seed_number": 649,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "good, are you ready sir?",
+     "target_text": "gut, sind Sie bereit, mein Herr?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0649L01U08",
+     "seed_number": 649,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4aafa351-beff-4d6e-95f1-2c1ad9b71216",
+     "known_text": "good, are you ready sir?",
+     "target_text": "gut, sind Sie bereit, mein Herr?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0649L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0649L01U08",
+     "seed_number": 649,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "good, are you ready sir?",
+     "target_text": "gut, sind Sie bereit, mein Herr?",
+     "known_audio_id": "4aafa351-beff-4d6e-95f1-2c1ad9b71216",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0649L01U08",
+     "seed_number": 649,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "aa587859-ceda-43e3-a2df-6b1e06075537",
+     "known_text": "good, are you ready sir?",
+     "target_text": "gut, sind Sie bereit, mein Herr?",
+     "known_audio_id": "4aafa351-beff-4d6e-95f1-2c1ad9b71216",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0649L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0649L01U08",
+     "seed_number": 649,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "good, are you ready sir?",
+     "target_text": "gut, sind Sie bereit, mein Herr?",
+     "known_audio_id": "4aafa351-beff-4d6e-95f1-2c1ad9b71216",
+     "target1_audio_id": "aa587859-ceda-43e3-a2df-6b1e06075537",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0649L01U08",
+     "seed_number": 649,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "9b3e04a6-c235-4137-ab01-3644b4bf6888",
+     "known_text": "good, are you ready sir?",
+     "target_text": "gut, sind Sie bereit, mein Herr?",
+     "known_audio_id": "4aafa351-beff-4d6e-95f1-2c1ad9b71216",
+     "target1_audio_id": "aa587859-ceda-43e3-a2df-6b1e06075537",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0651L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0651L01U08",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "and what do you think madam?",
+     "target_text": "und was denken Sie, gnädige Frau?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0651L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0651L01U08",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "and what do you think madam?",
+     "target_text": "und was denken Sie, gnädige Frau?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0651L01U08",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e77133eb-a4b2-477a-8919-0567455b1407",
+     "known_text": "and what do you think madam?",
+     "target_text": "und was denken Sie, gnädige Frau?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0651L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0651L01U08",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "and what do you think madam?",
+     "target_text": "und was denken Sie, gnädige Frau?",
+     "known_audio_id": "e77133eb-a4b2-477a-8919-0567455b1407",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0651L01U08",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "0a170643-6f8f-4be9-a7cf-c1c8282d41b4",
+     "known_text": "and what do you think madam?",
+     "target_text": "und was denken Sie, gnädige Frau?",
+     "known_audio_id": "e77133eb-a4b2-477a-8919-0567455b1407",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0651L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0651L01U08",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "and what do you think madam?",
+     "target_text": "und was denken Sie, gnädige Frau?",
+     "known_audio_id": "e77133eb-a4b2-477a-8919-0567455b1407",
+     "target1_audio_id": "0a170643-6f8f-4be9-a7cf-c1c8282d41b4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0651L01U08",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "61dd2172-916d-4212-9f01-a7dbe1d31000",
+     "known_text": "and what do you think madam?",
+     "target_text": "und was denken Sie, gnädige Frau?",
+     "known_audio_id": "e77133eb-a4b2-477a-8919-0567455b1407",
+     "target1_audio_id": "0a170643-6f8f-4be9-a7cf-c1c8282d41b4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0659L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0659L01U08",
+     "seed_number": 659,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "and could you all say that?",
+     "target_text": "und könntet ihr alle das sagen?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0659L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0659L01U08",
+     "seed_number": 659,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "and could you all say that?",
+     "target_text": "und könntet ihr alle das sagen?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0659L01U08",
+     "seed_number": 659,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c2b3432f-ddba-42b3-bcd3-cdb01a2b09dd",
+     "known_text": "and could you all say that?",
+     "target_text": "und könntet ihr alle das sagen?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0659L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0659L01U08",
+     "seed_number": 659,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "and could you all say that?",
+     "target_text": "und könntet ihr alle das sagen?",
+     "known_audio_id": "c2b3432f-ddba-42b3-bcd3-cdb01a2b09dd",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0659L01U08",
+     "seed_number": 659,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "b966fd7d-2c76-49f0-9fe5-8bcd7915a652",
+     "known_text": "and could you all say that?",
+     "target_text": "und könntet ihr alle das sagen?",
+     "known_audio_id": "c2b3432f-ddba-42b3-bcd3-cdb01a2b09dd",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0659L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0659L01U08",
+     "seed_number": 659,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "and could you all say that?",
+     "target_text": "und könntet ihr alle das sagen?",
+     "known_audio_id": "c2b3432f-ddba-42b3-bcd3-cdb01a2b09dd",
+     "target1_audio_id": "b966fd7d-2c76-49f0-9fe5-8bcd7915a652",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0659L01U08",
+     "seed_number": 659,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "1c9b31a8-0b68-42c8-9973-342ef335c57d",
+     "known_text": "and could you all say that?",
+     "target_text": "und könntet ihr alle das sagen?",
+     "known_audio_id": "c2b3432f-ddba-42b3-bcd3-cdb01a2b09dd",
+     "target1_audio_id": "b966fd7d-2c76-49f0-9fe5-8bcd7915a652",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0659L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0659L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0659L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0659L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0651L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0651L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0651L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0651L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0649L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0649L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0649L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0649L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0647L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0647L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0647L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0647L01U08",
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

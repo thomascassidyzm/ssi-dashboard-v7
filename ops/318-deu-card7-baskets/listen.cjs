@@ -9,9 +9,12 @@ const D = __dirname, COURSE = 'deu_for_eng', AGENT = 'kai-318-deu-card7'
 const VOICE = { known: 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9', target1: 'cartesia_b9de4a89-2257-424b-94c2-db18ba68c81a', target2: 'cartesia_afa425cf-5489-4a09-8a3f-d3cb1f82150d' }
 const PLAN = JSON.parse(fs.readFileSync(path.join(D, 'plan.json'), 'utf8'))
 const R = fs.readFileSync(path.join(D, 'renders.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l))
-const written = new Set(); for (const f of fs.readdirSync(path.join(D, 'applied'))) for (const o of JSON.parse(fs.readFileSync(path.join(D, 'applied', f), 'utf8')).results || []) if (o.op === 'audio.link' && o.after) written.add(o.key.id.split(':')[1])
 const dir = path.join(process.env.CS_SCRATCH, 'listen'); fs.mkdirSync(dir, { recursive: true })
 ;(async () => {
+  // rows this job wrote = plan edit/add rows live now with the planned text (read through Popty)
+  const S = await (await fetch(`http://localhost:3470/api/production/${COURSE}/seeds`, { headers: { 'x-agent-id': AGENT } })).json()
+  const live = new Map(); for (const s of S.seeds) for (const l of s.legos || []) for (const p of l.basket_phrases || []) live.set(p.id.split(':')[1], p)
+  const written = new Set(PLAN.ops.filter((o) => o.action !== 'del' && live.get(o.id) && live.get(o.id).target_text === o.target).map((o) => o.id))
   const clipsOut = []
   for (const o of PLAN.ops.filter((x) => x.action !== 'del' && written.has(x.id))) for (const role of ['target1', 'target2', 'known']) {
     const text = role === 'known' ? o.known : o.target

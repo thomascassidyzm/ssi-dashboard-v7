@@ -1,0 +1,765 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0103L01U03",
+   "expect": {
+    "known_text": "You did a lot today",
+    "target_text": "Du hast heute viel gemacht"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0103L01U04",
+   "expect": {
+    "known_text": "I'd like to learn a lot this week",
+    "target_text": "Ich möchte diese Woche viel lernen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0110L02U01",
+   "expect": {
+    "known_text": "I think I will feel better after I speak with my friends about it",
+    "target_text": "Ich denke ich werde mich besser fühlen nachdem ich mit meinen Freunden darüber spreche"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0110L02U05",
+   "expect": {
+    "known_text": "I know that I will understand this better after we talk about it",
+    "target_text": "Ich weiß dass ich das besser verstehen werde nachdem wir darüber reden"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03U03",
+   "expect": {
+    "known_text": "He tells me he will be at the talk",
+    "target_text": "Er sagt mir er wird beim Gespräch sein"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03U05",
+   "expect": {
+    "known_text": "My friend wanted to know if I was at the meeting",
+    "target_text": "Mein Freund wollte wissen ob ich beim Treffen war"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03B04",
+   "expect": {
+    "known_text": "My friend was at the talk",
+    "target_text": "Mein Freund war beim Gespräch"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0171L02B02",
+   "expect": {
+    "known_text": "I help my friend",
+    "target_text": "Ich helfe meinem Freund"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0232L02U16",
+   "expect": {
+    "known_text": "The woman who can help you is my friend",
+    "target_text": "Die Frau die dir helfen kann ist meine Freundin"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0232L02U17",
+   "expect": {
+    "known_text": "The woman I know speaks very good German",
+    "target_text": "Die Frau die ich kenne spricht sehr gut Deutsch"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0263L01U07",
+   "expect": {
+    "known_text": "Who did you see at the restaurant when you went out to eat?",
+    "target_text": "Wen hast du im Restaurant gesehen, als du ausgegangen bist, um zu essen?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0263L01U08",
+   "expect": {
+    "known_text": "Who did you meet on the bus this morning on your way to the office?",
+    "target_text": "Wen hast du heute Morgen im Bus auf dem Weg zum Büro getroffen?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0374L01U03",
+   "expect": {
+    "known_text": "I thought it was not ready yet",
+    "target_text": "ich fand es noch nicht bereit"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0374L01U05",
+   "expect": {
+    "known_text": "nobody told me that she had not thought it was okay",
+    "target_text": "niemand hat mir gesagt, dass sie es nicht okay fand"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0374L01U06",
+   "expect": {
+    "known_text": "I thought the road was very beautiful",
+    "target_text": "ich fand die Straße sehr wunderschön"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0501L05U02",
+   "expect": {
+    "known_text": "I could do that",
+    "target_text": "ich könnte das machen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0501L05U04",
+   "expect": {
+    "known_text": "she could do it",
+    "target_text": "sie könnte es machen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0501L05U05",
+   "expect": {
+    "known_text": "she could go without arguing",
+    "target_text": "sie könnte gehen, ohne zu streiten"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0501L05U06",
+   "expect": {
+    "known_text": "maybe she could stay here",
+    "target_text": "vielleicht könnte sie hier bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U03",
+   "expect": {
+    "known_text": "they had to stay here",
+    "target_text": "sie mussten hier bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U04",
+   "expect": {
+    "known_text": "we had to try",
+    "target_text": "wir mussten versuchen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U05",
+   "expect": {
+    "known_text": "we had to do that",
+    "target_text": "wir mussten das machen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U07",
+   "expect": {
+    "known_text": "did we have to stay?",
+    "target_text": "mussten wir bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0524L01U06",
+   "expect": {
+    "known_text": "she found you",
+    "target_text": "sie hat dich gefunden"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0524L01U07",
+   "expect": {
+    "known_text": "he wants you here",
+    "target_text": "er will dich hier"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0553L03U04",
+   "expect": {
+    "known_text": "I think that is ugly",
+    "target_text": "ich finde das hässlich"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0553L03U05",
+   "expect": {
+    "known_text": "I think that is very good",
+    "target_text": "ich finde das sehr gut"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0553L03U06",
+   "expect": {
+    "known_text": "I find it very bad",
+    "target_text": "ich finde das sehr schlecht"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0553L03U07",
+   "expect": {
+    "known_text": "I think she is very sad",
+    "target_text": "ich finde, sie ist sehr traurig"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0568L02U03",
+   "expect": {
+    "known_text": "I expect that next time",
+    "target_text": "ich erwarte das nächstes Mal"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0568L02U05",
+   "expect": {
+    "known_text": "she said next time",
+    "target_text": "sie hat gesagt, nächstes Mal"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0568L02U06",
+   "expect": {
+    "known_text": "she wants to try it next time",
+    "target_text": "sie will es nächstes Mal versuchen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U01",
+   "expect": {
+    "known_text": "she wants to pay",
+    "target_text": "sie will zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U05",
+   "expect": {
+    "known_text": "she can pay",
+    "target_text": "sie kann zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U06",
+   "expect": {
+    "known_text": "she said she is willing to pay",
+    "target_text": "sie hat gesagt, sie ist bereit zu zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U07",
+   "expect": {
+    "known_text": "she wants to pay more",
+    "target_text": "sie will mehr zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04B02",
+   "expect": {
+    "known_text": "in order to pay",
+    "target_text": "um zu zahlen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03U02",
+   "expect": {
+    "known_text": "this thing is here",
+    "target_text": "diese Sache ist hier"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03U03",
+   "expect": {
+    "known_text": "she did this thing",
+    "target_text": "sie hat diese Sache gemacht"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03U05",
+   "expect": {
+    "known_text": "she wants this thing",
+    "target_text": "sie will diese Sache"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03U07",
+   "expect": {
+    "known_text": "she said this thing is good",
+    "target_text": "sie hat gesagt, diese Sache ist gut"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0573L03B01",
+   "expect": {
+    "known_text": "she asked about that thing",
+    "target_text": "sie hat nach dieser Sache gefragt"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0587L04U02",
+   "expect": {
+    "known_text": "we always had eggs",
+    "target_text": "wir hatten immer Eier"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0587L04U05",
+   "expect": {
+    "known_text": "did we have eggs?",
+    "target_text": "hatten wir Eier?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0587L04U07",
+   "expect": {
+    "known_text": "we had the eggs",
+    "target_text": "wir hatten die Eier"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0599L02U01",
+   "expect": {
+    "known_text": "she is happy",
+    "target_text": "sie ist glücklich"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0599L02U03",
+   "expect": {
+    "known_text": "she wanted to be happy",
+    "target_text": "sie wollte glücklich sein"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0599L02U07",
+   "expect": {
+    "known_text": "she is also happy",
+    "target_text": "sie ist auch glücklich"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U01",
+   "expect": {
+    "known_text": "she was nowhere",
+    "target_text": "sie war nirgendwo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U04",
+   "expect": {
+    "known_text": "she said she was nowhere",
+    "target_text": "sie hat gesagt, sie war nirgendwo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U05",
+   "expect": {
+    "known_text": "she was tired and didn't find it anywhere",
+    "target_text": "sie war müde und hat es nirgendwo gefunden"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U06",
+   "expect": {
+    "known_text": "she was nowhere at the time",
+    "target_text": "sie war zu der Zeit nirgendwo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U02",
+   "expect": {
+    "known_text": "she said she wants help",
+    "target_text": "sie hat gesagt, sie will Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U03",
+   "expect": {
+    "known_text": "she has offered help",
+    "target_text": "sie hat Hilfe angeboten"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U04",
+   "expect": {
+    "known_text": "she also wants help",
+    "target_text": "sie will auch Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U06",
+   "expect": {
+    "known_text": "she said she also wants help",
+    "target_text": "sie hat gesagt, sie will auch Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01U07",
+   "expect": {
+    "known_text": "she also wants more help",
+    "target_text": "sie will auch mehr Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0605L01B03",
+   "expect": {
+    "known_text": "I also want help",
+    "target_text": "ich will auch Hilfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U03",
+   "expect": {
+    "known_text": "she said she would like to be with you",
+    "target_text": "sie hat gesagt, sie möchte mit Ihnen sein"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U04",
+   "expect": {
+    "known_text": "she also wants to go with you",
+    "target_text": "sie will auch mit Ihnen gehen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U05",
+   "expect": {
+    "known_text": "she was also with you",
+    "target_text": "sie war auch mit Ihnen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U06",
+   "expect": {
+    "known_text": "she tried to stay with you",
+    "target_text": "sie hat versucht, mit Ihnen zu bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0639L01U07",
+   "expect": {
+    "known_text": "she also wants to be with you",
+    "target_text": "sie will auch mit Ihnen sein"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01B02",
+   "expect": {
+    "known_text": "we also want to stay",
+    "target_text": "wir wollen auch bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01U03",
+   "expect": {
+    "known_text": "they also want to stay",
+    "target_text": "sie wollen auch bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01U05",
+   "expect": {
+    "known_text": "they said you want to stay",
+    "target_text": "sie haben gesagt, Sie wollen bleiben"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01U06",
+   "expect": {
+    "known_text": "you want to do it",
+    "target_text": "Sie wollen das machen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0643L01U07",
+   "expect": {
+    "known_text": "you also want that",
+    "target_text": "Sie wollen das auch"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U03",
+   "expect": {
+    "known_text": "could they stay?",
+    "target_text": "könnten sie bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U04",
+   "expect": {
+    "known_text": "she asked if they could do it",
+    "target_text": "sie hat gefragt, ob sie das machen könnten"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U05",
+   "expect": {
+    "known_text": "could they also stay?",
+    "target_text": "könnten sie auch bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U06",
+   "expect": {
+    "known_text": "she asked if you could stay",
+    "target_text": "sie hat gefragt, ob Sie bleiben könnten"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0644L01U07",
+   "expect": {
+    "known_text": "could you also do it?",
+    "target_text": "könnten Sie das auch machen?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U03",
+   "expect": {
+    "known_text": "she also needs to speak",
+    "target_text": "sie muss auch sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U04",
+   "expect": {
+    "known_text": "she said she wants to speak",
+    "target_text": "sie hat gesagt, sie will sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U05",
+   "expect": {
+    "known_text": "they tried to speak",
+    "target_text": "sie haben versucht zu sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U06",
+   "expect": {
+    "known_text": "she also wants to speak",
+    "target_text": "sie will auch sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0647L01U07",
+   "expect": {
+    "known_text": "she needs to speak",
+    "target_text": "sie muss sprechen"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U03",
+   "expect": {
+    "known_text": "are they also ready?",
+    "target_text": "sind sie auch bereit?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U04",
+   "expect": {
+    "known_text": "she asked if you are ready",
+    "target_text": "sie hat gefragt, ob Sie bereit sind"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U05",
+   "expect": {
+    "known_text": "are they here?",
+    "target_text": "sind sie hier?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U06",
+   "expect": {
+    "known_text": "she asked if you are here",
+    "target_text": "sie hat gefragt, ob Sie hier sind"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0649L01U07",
+   "expect": {
+    "known_text": "are you also here?",
+    "target_text": "sind Sie auch hier?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U03",
+   "expect": {
+    "known_text": "she also needs to think",
+    "target_text": "sie muss auch denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U04",
+   "expect": {
+    "known_text": "she tried to think",
+    "target_text": "sie hat versucht zu denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U05",
+   "expect": {
+    "known_text": "she wants to think",
+    "target_text": "sie will denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U06",
+   "expect": {
+    "known_text": "she said she needs to think",
+    "target_text": "sie hat gesagt, sie muss denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0651L01U07",
+   "expect": {
+    "known_text": "she also tried to think",
+    "target_text": "sie hat auch versucht zu denken"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U03",
+   "expect": {
+    "known_text": "could you all also do it?",
+    "target_text": "könntet ihr das auch machen?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U04",
+   "expect": {
+    "known_text": "she asked if you all could stay",
+    "target_text": "sie hat gefragt, ob ihr bleiben könntet"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U05",
+   "expect": {
+    "known_text": "could you all stay?",
+    "target_text": "könntet ihr bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U06",
+   "expect": {
+    "known_text": "she asked if you all could do it",
+    "target_text": "sie hat gefragt, ob ihr das machen könntet"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0659L01U07",
+   "expect": {
+    "known_text": "could you all also stay?",
+    "target_text": "könntet ihr auch bleiben?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0662L01U03",
+   "expect": {
+    "known_text": "do you all also speak it?",
+    "target_text": "sprecht ihr es auch?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0662L01U04",
+   "expect": {
+    "known_text": "she asked if you all speak it",
+    "target_text": "sie hat gefragt, ob ihr es sprecht"
+   }
+  }
+ ],
+ "reason": "cs #318 deu_for_eng card 7 Part C/D (Kai 10:47Z/10:48Z >=50% full-LEGO)"
+}

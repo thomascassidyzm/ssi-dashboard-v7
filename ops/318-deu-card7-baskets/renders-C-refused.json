@@ -1,0 +1,51 @@
+{
+ "would": 0,
+ "spent": 9533,
+ "refused": [
+  {
+   "id": "S0103L01U08",
+   "code": "REFUSED_EARLIER"
+  },
+  {
+   "id": "S0103L01U09",
+   "code": "REFUSED_EARLIER"
+  },
+  {
+   "id": "S0171L02U16",
+   "code": "REFUSED_EARLIER"
+  },
+  {
+   "id": "S0374L01U09",
+   "code": "REFUSED_EARLIER"
+  },
+  {
+   "id": "S0521L05U11",
+   "code": "REFUSED_EARLIER"
+  },
+  {
+   "id": "S0569L04U10",
+   "code": "REFUSED_EARLIER"
+  },
+  {
+   "id": "S0603L03U10",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"they didn't have anywhere to live\" is already recorded in eng — 6 clip(s): 21500526-a1a6-47ce-bdb9-38f8ed429b67 (voice xai_bedd6226, eng_for_kan target1); 121db468-2ec6-48f0-b095-0209880b61e2 (voice xai_gfzdpspr5fdp, eng_for_kan target2); 6079af27-11c2-46a3-9307-d923f11419c2 (voice xai_bedd6226, en"
+  },
+  {
+   "id": "S0605L01U10",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"we asked because we needed help\" is already recorded in eng — 2 clip(s): 394268e7-6f2d-4aa5-913b-1385c931284e (voice xai_bedd6226, eng_for_sin target1); b4c6dfbf-bb8f-40a7-bc50-26b914a746a7 (voice xai_gfzdpspr5fdp, eng_for_sin target2). Recordings are per language: link an existing clip (POST /api/"
+  },
+  {
+   "id": "S0659L01U09",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"could you all say that please?\" is already recorded in eng — 7 clip(s): 1f827cfe-43e1-4c57-9487-f0d4fa03d446 (voice azure_en-GB-SoniaNeural, ita_for_eng known); 1cfc3ec3-f39f-4cb8-bbf1-3c525a9c5c54 (voice xai_bedd6226, eng_for_kan target1); 082fad91-8c04-41d2-a16b-1e5a97b4e617 (voice xai_gfzdpspr5f"
+  }
+ ]
+}
