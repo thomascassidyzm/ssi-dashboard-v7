@@ -1,0 +1,503 @@
+{
+ "course": "ara_for_eng",
+ "ops": [
+  {
+   "action": "del",
+   "id": "S0152L03U03",
+   "expect": {
+    "known": "I think that wouldn't have happened if I had been ready",
+    "target": "أَظُنُّ أَنَّ ذٰلِكَ لَمْ يَحْدُث لَوْ كُنْتُ مُستَعِدّاً"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0490L01U01",
+   "expect": {
+    "known": "she said I will never trust anyone",
+    "target": "قالَتْ إِنَّني لَنْ أَثِقَ بِأَحَدٍ أَبَداً الآنَ"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0490L01U02",
+   "expect": {
+    "known": "I know I'll never trust anyone again",
+    "target": "أَعْرِفُ أَنَّني لَنْ أَثِقَ بِأَحَدٍ أَبَداً هُنا"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0091L02U02",
+   "known": "do you want to think quickly?",
+   "target": "هَلْ تُريدُ أَنْ تُفَكِّرَ بِسُرْعَةٍ؟",
+   "expect": {
+    "known": "if you were able to think in Arabic, that will be great",
+    "target": "إِذا اسْتَطَعْتَ أَنْ تُفَكِّرَ بِالعَرَبِيَّةِ فَذٰلِكَ سَيَكونُ رائِعاً"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0091L02U05",
+   "known": "it's important to think quickly",
+   "target": "مِنَ المُهِمِّ أَنْ تُفَكِّرَ بِسُرْعَةٍ",
+   "expect": {
+    "known": "it's important to think before you speak",
+    "target": "مِنَ المُهِمِّ أَنْ تُفَكِّرَ قَبْلَ أَنْ تَتَكَلَّمَ"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0091L02U06",
+   "lego": "S0091L02",
+   "known": "it's difficult to think quickly",
+   "target": "مِنَ الصَّعْبِ أَنْ تُفَكِّرَ بِسُرْعَةٍ"
+  },
+  {
+   "action": "add",
+   "id": "S0091L02U07",
+   "lego": "S0091L02",
+   "known": "it's useful to think quickly before you speak",
+   "target": "مِنَ المُفيدِ أَنْ تُفَكِّرَ بِسُرْعَةٍ قَبْلَ أَنْ تَتَكَلَّمَ"
+  },
+  {
+   "action": "edit",
+   "id": "S0152L03U01",
+   "known": "I would have been ready if I had known",
+   "target": "كُنْتُ سَأَكونُ مُستَعِدّاً لَوْ عَرَفْتُ",
+   "expect": {
+    "known": "if this had happened differently it would have been better",
+    "target": "لَوْ كانَ هٰذا بِشَكْلٍ مُخْتَلِفٍ كانَ سَيَكونُ أَفضَل"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0152L03U04",
+   "known": "I would have done it well if I had known",
+   "target": "كُنْتُ سَأَفْعَلُهُ جَيِّداً لَوْ عَرَفْتُ",
+   "expect": {
+    "known": "I would have done it well if I had been ready",
+    "target": "كُنْتُ سَأَفْعَلُهُ جَيِّداً لَوْ كُنْتُ مُستَعِدّاً"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0152L03U05",
+   "known": "I would have done it differently if I had known",
+   "target": "كُنْتُ سَأَفْعَلُهُ بِشَكْلٍ مُخْتَلِفٍ لَوْ عَرَفْتُ",
+   "expect": {
+    "known": "if that were different it would be good",
+    "target": "لَوْ كانَ ذٰلِك بِشَكْلٍ مُخْتَلِفٍ سَيَكونُ جَيِّداً"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0152L03U06",
+   "lego": "S0152L03",
+   "known": "I think I would have been better if I had known",
+   "target": "أَعتَقِدُ أَنَّني كُنْتُ سَأَكونُ أَفضَل لَوْ عَرَفْتُ"
+  },
+  {
+   "action": "del",
+   "id": "S0202L01U01",
+   "expect": {
+    "known": "is anyone here?",
+    "target": "هل هناك أحد هنا؟"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0202L01U02",
+   "known": "nobody was here",
+   "target": "لَمْ يَكُنْ أَحَدٌ هُنا",
+   "expect": {
+    "known": "nobody knows about this",
+    "target": "لم يعرف أحد عن هٰذا"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0202L01U05",
+   "known": "nobody was at the council",
+   "target": "لَمْ يَكُنْ أَحَدٌ في المَجْلِسِ",
+   "expect": {
+    "known": "does anyone know about the council?",
+    "target": "هل يعرف أحد عن المجلس؟"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0202L01U07",
+   "lego": "S0202L01",
+   "known": "I think nobody was at the office",
+   "target": "أَظُنُّ أَنَّهُ لَمْ يَكُنْ أَحَدٌ في المَكْتَبِ"
+  },
+  {
+   "action": "add",
+   "id": "S0202L01U08",
+   "lego": "S0202L01",
+   "known": "I know nobody was here",
+   "target": "أَعْرِفُ أَنَّهُ لَمْ يَكُنْ أَحَدٌ هُنا"
+  },
+  {
+   "action": "edit",
+   "id": "S0424L01U03",
+   "known": "they want everybody's time",
+   "target": "يُريدونَ وَقْتَ الجَميعِ",
+   "expect": {
+    "known": "they want to lead everybody",
+    "target": "يُريدونَ أَنْ يَقودوا الجَميعَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0424L01U04",
+   "known": "they say they want everybody's time",
+   "target": "يَقولونَ إِنَّهُمْ يُريدونَ وَقْتَ الجَميعِ",
+   "expect": {
+    "known": "they say they know everybody",
+    "target": "يَقولونَ إِنَّهُمْ يَعْرِفونَ الجَميعَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0424L01U05",
+   "known": "they need everybody's time",
+   "target": "يَحْتاجونَ إِلى وَقْتِ الجَميعِ",
+   "expect": {
+    "known": "they need to serve everybody",
+    "target": "يَحْتاجونَ أَنْ يَخْدِموا الجَميعَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0642L01U02",
+   "known": "she asked how do you feel madam",
+   "target": "سَأَلَتْ كَيْفَ تَشْعُرينَ سَيِّدَتي",
+   "expect": {
+    "known": "she asked how do you feel",
+    "target": "سَأَلَتْ كَيْفَ تَشْعُرينَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0642L01U03",
+   "known": "I want to know how you feel madam",
+   "target": "أُريدُ أَنْ أَعْرِفَ كَيْفَ تَشْعُرينَ سَيِّدَتي",
+   "expect": {
+    "known": "I want to know how you feel",
+    "target": "أُريدُ أَنْ أَعْرِفَ كَيْفَ تَشْعُرينَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0642L01U05",
+   "known": "she wants to know how you feel madam",
+   "target": "تُريدُ أَنْ تَعْرِفَ كَيْفَ تَشْعُرينَ سَيِّدَتي",
+   "expect": {
+    "known": "she said she wants to know how you feel",
+    "target": "قالَتْ إِنَّها تُريدُ أَنْ تَعْرِفَ كَيْفَ تَشْعُرينَ"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0642L01U07",
+   "lego": "S0642L01",
+   "known": "I need to know how you feel madam",
+   "target": "أَحْتاجُ أَنْ أَعْرِفَ كَيْفَ تَشْعُرينَ سَيِّدَتي"
+  },
+  {
+   "action": "edit",
+   "id": "S0644L01U03",
+   "known": "I think you can say that sir",
+   "target": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+   "expect": {
+    "known": "I think you can say that",
+    "target": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0644L01U04",
+   "known": "she asked if you could say that sir",
+   "target": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+   "expect": {
+    "known": "she asked if you could say that",
+    "target": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0644L01U06",
+   "lego": "S0644L01",
+   "known": "I know you can say that sir",
+   "target": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي"
+  },
+  {
+   "action": "add",
+   "id": "S0644L01U07",
+   "lego": "S0644L01",
+   "known": "she said you can say that sir",
+   "target": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي"
+  },
+  {
+   "action": "edit",
+   "id": "S0645L01U03",
+   "known": "I think I can help you madam",
+   "target": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+   "expect": {
+    "known": "I think I can help you",
+    "target": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0645L01U05",
+   "known": "I know I can help you madam",
+   "target": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+   "expect": {
+    "known": "she said she can help you",
+    "target": "قالَتْ إِنَّها تَسْتَطيعُ مُساعَدَتَكِ"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0645L01U06",
+   "lego": "S0645L01",
+   "known": "I said I can help you madam",
+   "target": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي"
+  },
+  {
+   "action": "add",
+   "id": "S0645L01U07",
+   "lego": "S0645L01",
+   "known": "she knows I can help you madam",
+   "target": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي"
+  },
+  {
+   "action": "edit",
+   "id": "S0646L01U03",
+   "known": "she said you're doing something sir",
+   "target": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+   "expect": {
+    "known": "she said you're doing something important",
+    "target": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً مُهِمّاً"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0646L01U04",
+   "known": "I think you're doing something sir",
+   "target": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+   "expect": {
+    "known": "I think you're doing something good",
+    "target": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً جَيِّداً"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0646L01U06",
+   "lego": "S0646L01",
+   "known": "I know you're doing something sir",
+   "target": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي"
+  },
+  {
+   "action": "add",
+   "id": "S0646L01U07",
+   "lego": "S0646L01",
+   "known": "are you doing something sir?",
+   "target": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟"
+  },
+  {
+   "action": "edit",
+   "id": "S0651L01U02",
+   "known": "I want to know what you think madam",
+   "target": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+   "expect": {
+    "known": "I want to know what you think",
+    "target": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0651L01U03",
+   "known": "she asked what you think madam",
+   "target": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+   "expect": {
+    "known": "she asked what you think",
+    "target": "سَأَلَتْ ماذا تَظُنّينَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0651L01U05",
+   "known": "can I know what you think madam?",
+   "target": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+   "expect": {
+    "known": "can I know what you think?",
+    "target": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ؟"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0659L01U02",
+   "known": "she said you all can say that",
+   "target": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+   "expect": {
+    "known": "she said you all can",
+    "target": "قالَتْ إِنَّهُ يُمْكِنُكُمْ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0659L01U03",
+   "known": "I think you all can say that",
+   "target": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+   "expect": {
+    "known": "he doesn't know if you all can",
+    "target": "هُوَ لا يَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0659L01U05",
+   "known": "she doesn't know if you all can say that",
+   "target": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+   "expect": {
+    "known": "she doesn't know if you all can",
+    "target": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0659L01U07",
+   "lego": "S0659L01",
+   "known": "yes, you all can say that",
+   "target": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ"
+  },
+  {
+   "action": "edit",
+   "id": "S0451L01U02",
+   "known": "she asked what they wanted",
+   "target": "سَأَلَتْ ما أَرادوا",
+   "expect": {
+    "known": "she asked what they know",
+    "target": "سَأَلَتْ ما يَعْرِفونَ"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0451L01U04",
+   "known": "they said what they wanted",
+   "target": "قالوا ما أَرادوا",
+   "expect": {
+    "known": "why ask what they want?",
+    "target": "لِماذا نَسْأَلُ ما يُريدونَ؟"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0451L01U05",
+   "known": "she wonders what they wanted",
+   "target": "تَسْأَلُ ما أَرادوا",
+   "expect": {
+    "known": "she wonders what they think",
+    "target": "تَسْأَلُ ما يَظُنّونَ"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0451L01U06",
+   "lego": "S0451L01",
+   "known": "I know what they wanted",
+   "target": "أَعْرِفُ ما أَرادوا"
+  },
+  {
+   "action": "add",
+   "id": "S0451L01U07",
+   "lego": "S0451L01",
+   "known": "she said what they wanted",
+   "target": "قالَتْ ما أَرادوا"
+  },
+  {
+   "action": "edit",
+   "id": "S0627L01U02",
+   "known": "he said your coffee is ready",
+   "target": "قالَ إِنَّ قَهْوَتَكَ جاهِزَةٌ",
+   "expect": {
+    "known": "he said it's not ready",
+    "target": "قالَ إِنَّها لَيْسَتْ جاهِزَةً"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0627L01U04",
+   "known": "do you know if your coffee is ready?",
+   "target": "هَلْ تَعْرِفُ إِنْ كانَتْ قَهْوَتُكَ جاهِزَةً؟",
+   "expect": {
+    "known": "do you know if it's ready?",
+    "target": "هَلْ تَعْرِفُ إِنْ كانَتْ جاهِزَةً؟"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0627L01U05",
+   "known": "I said your coffee is ready",
+   "target": "قُلْتُ إِنَّ قَهْوَتَكَ جاهِزَةٌ",
+   "expect": {
+    "known": "I said it was ready",
+    "target": "قُلْتُ إِنَّها جاهِزَةٌ"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0627L01U07",
+   "lego": "S0627L01",
+   "known": "is your coffee ready?",
+   "target": "هَلْ قَهْوَتُكَ جاهِزَةٌ؟"
+  },
+  {
+   "action": "edit",
+   "id": "S0630L01U01",
+   "known": "can I have your coffee?",
+   "target": "هَلْ يُمْكِنُني الحُصولُ عَلى قَهْوَتِكَ؟",
+   "expect": {
+    "known": "can I speak Arabic?",
+    "target": "هَلْ يُمْكِنُني أَنْ أَتَكَلَّمَ العَرَبِيَّةَ؟"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0630L01U03",
+   "known": "can I have more time?",
+   "target": "هَلْ يُمْكِنُني الحُصولُ عَلى وَقْتٍ أَكْثَرَ؟",
+   "expect": {
+    "known": "can I learn something?",
+    "target": "هَلْ يُمْكِنُني أَنْ أَتَعَلَّمَ شَيْئاً؟"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0630L01U04",
+   "known": "can I have a coffee?",
+   "target": "هَلْ يُمْكِنُني الحُصولُ عَلى قَهْوَةٍ؟",
+   "expect": {
+    "known": "she said can I try?",
+    "target": "قالَتْ هَلْ يُمْكِنُني أَنْ أُحاوِلَ؟"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0630L01U06",
+   "lego": "S0630L01",
+   "known": "can I have a coffee please?",
+   "target": "هَلْ يُمْكِنُني الحُصولُ عَلى قَهْوَةٍ مِنْ فَضْلِكَ؟"
+  },
+  {
+   "action": "add",
+   "id": "S0630L01U07",
+   "lego": "S0630L01",
+   "known": "I think I can have more time",
+   "target": "أَظُنُّ أَنَّهُ يُمْكِنُني الحُصولُ عَلى وَقْتٍ أَكْثَرَ"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+# cs #321 fra_for_eng: #310·AO plan section 5 + Kai's 50% full-form rule (3 Dec 10:48Z).
+# S0527L04U04 (plan: -> "guess who said that") is owned by #311·AO (card 8 rewords it) -> its text comes in as an ADDED row instead.
+P=[
+('del','S0472L01B03'),('del','S0472L01U01'),
+('del','S0481L01B01'),('del','S0481L01B03'),
+('edit','S0527L04U03','guess who is here','devine qui est ici'),
+('del','S0644L01B03'),
+('known','S0651L01B02','what do you think about this?'),
+('known','S0651L01U04','what do you think about this idea?'),
+# --- 50% top-ups
+('edit','S0431L03U02','I think they are not ready yet',"je pense qu'ils ne sont pas encore prêts"),
+('edit','S0431L03U04',"they're not ready to leave yet",'ils ne sont pas encore prêts à partir'),
+('add','S0431L03','she said they are not ready yet',"elle a dit qu'ils ne sont pas encore prêts"),
+('edit','S0472L01U04',"I think we don't know the facts","je pense qu'on ne connaît pas les faits"),
+('edit','S0472L01U05',"that is why we don't know the facts","c'est pour cela qu'on ne connaît pas les faits"),
+('edit','S0478L03U02','he has such a kind heart','il a un cœur si gentil'),
+('edit','S0478L03U03','you have such a kind heart','tu as un cœur si gentil'),
+('add','S0478L03','I think she has such a kind heart',"je pense qu'elle a un cœur si gentil"),
+('add','S0478L03','she said he has such a kind heart',"elle a dit qu'il a un cœur si gentil"),
+('edit','S0481L01U05',"it's the only real hope","c'est le seul vrai espoir"),
+('edit','S0481L01U02',"I think it's the only real hope","je pense que c'est le seul vrai espoir"),
+('add','S0481L01','the only real hope is here','le seul vrai espoir est ici'),
+('add','S0527L04','guess who said that','devine qui a dit ça'),
+('add','S0527L04','guess who wants to come','devine qui veut venir'),
+('add','S0527L04','guess who told me that',"devine qui m'a dit ça"),
+('add','S0527L04','guess who is trying to help me',"devine qui essaie de m'aider"),
+('edit','S0644L01U01',"I don't understand, could you say that sir?",'je ne comprends pas, pourriez-vous dire cela monsieur ?'),
+('edit','S0644L01U02','could you say that sir? I want to understand','pourriez-vous dire cela monsieur ? je veux comprendre'),
+('edit','S0644L01U05',"I don't know, could you say that sir?",'je ne sais pas, pourriez-vous dire cela monsieur ?'),
+('add','S0651L01','and you, what do you think madam?',"et vous, qu'en pensez-vous madame ?"),
+('add','S0651L01','what do you think madam? I want to know',"qu'en pensez-vous madame ? je veux savoir"),
+('add','S0651L01','I want to understand, what do you think madam?',"je veux comprendre, qu'en pensez-vous madame ?"),
+]

@@ -1,0 +1,492 @@
+{
+ "course": "spa_mx_for_eng",
+ "ops": [
+  {
+   "action": "edit",
+   "id": "S0138L02U02",
+   "known": "he knew where I was",
+   "target": "él sabía dónde estaba",
+   "expect": {
+    "known": "he knew where I was",
+    "target": "él sabía donde estaba"
+   }
+  },
+  {
+   "action": "lego",
+   "id": "S0209L03",
+   "known": "meeting as a group",
+   "target": "reuniéndose como grupo",
+   "expect": {
+    "known": "meeting as a group",
+    "target": "reuniéndose en grupo"
+   },
+   "components": null
+  },
+  {
+   "action": "del",
+   "id": "S0209L03U01",
+   "expect": {
+    "known": "meeting more time would be more useful",
+    "target": "reuniéndose más tiempo sería más útil"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0209L03U02",
+   "expect": {
+    "known": "meeting in the office is what they want",
+    "target": "reuniéndose en la oficina es lo que quieren"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0233L01U04",
+   "expect": {
+    "known": "he knows the answer",
+    "target": "conoce la respuesta"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0233L01U07",
+   "expect": {
+    "known": "she knows the answer to the question",
+    "target": "conoce la respuesta a la pregunta"
+   }
+  },
+  {
+   "action": "known",
+   "id": "S0233L01U06",
+   "known": "she knows that restaurant",
+   "target": "conoce ese restaurante",
+   "expect": {
+    "known": "she knows the restaurant",
+    "target": "conoce ese restaurante"
+   }
+  },
+  {
+   "action": "lego",
+   "id": "S0277L02",
+   "known": "early next week",
+   "target": "a principios de la semana que viene",
+   "expect": {
+    "known": "early next week",
+    "target": "a principios de la próxima semana"
+   },
+   "components": null
+  },
+  {
+   "action": "del",
+   "id": "S0277L02U04",
+   "expect": {
+    "known": "the work was at the beginning of last week",
+    "target": "el trabajo era a principios de la semana pasada"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0074L01U09",
+   "lego": "S0074L01",
+   "known": "thank you very much for helping",
+   "target": "muchas gracias por ayudar"
+  },
+  {
+   "action": "edit",
+   "id": "S0138L02U01",
+   "known": "where my friend wants to be",
+   "target": "donde mi amigo quiere estar",
+   "expect": {
+    "known": "where I want to be",
+    "target": "donde quiero estar"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0138L02U03",
+   "known": "where my friend was talking",
+   "target": "donde mi amigo estaba hablando",
+   "expect": {
+    "known": "where we were talking",
+    "target": "donde estábamos hablando"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0138L02U05",
+   "known": "of course this is where my friend wants to work",
+   "target": "claro que aquí es donde mi amigo quiere trabajar",
+   "expect": {
+    "known": "of course this is where you can work",
+    "target": "claro que aquí es donde puedes trabajar"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0138L02U07",
+   "known": "I think this is where my friend wants to be",
+   "target": "creo que aquí es donde mi amigo quiere estar",
+   "expect": {
+    "known": "I think this is where we should talk more often",
+    "target": "creo que aquí es donde tenemos que hablar más a menudo"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0138L02U08",
+   "lego": "S0138L02",
+   "known": "this is where my friend is going to be",
+   "target": "aquí es donde mi amigo va a estar"
+  },
+  {
+   "action": "add",
+   "id": "S0138L02U09",
+   "lego": "S0138L02",
+   "known": "this is where my friend wants to talk",
+   "target": "aquí es donde mi amigo quiere hablar"
+  },
+  {
+   "action": "edit",
+   "id": "S0171L01U02",
+   "known": "you want me to help you look for it later",
+   "target": "quieres que te ayude a buscarlo más tarde",
+   "expect": {
+    "known": "you want me to help you later",
+    "target": "quieres que te ayude más tarde"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0171L01U04",
+   "known": "I will be able to come so that I help you look for it on Sunday",
+   "target": "podré venir para que te ayude a buscarlo el domingo",
+   "expect": {
+    "known": "I will be able to come so that I help you on Sunday",
+    "target": "podré venir para que te ayude el domingo"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0171L01U05",
+   "known": "do you want me to help you look for it tomorrow morning?",
+   "target": "¿quieres que te ayude a buscarlo mañana por la mañana?",
+   "expect": {
+    "known": "do you want me to help you tomorrow morning?",
+    "target": "¿quieres que te ayude mañana por la mañana?"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0171L01U06",
+   "known": "I do not want him to help look for it",
+   "target": "no quiero que ayude a buscarlo",
+   "expect": {
+    "known": "so that I help you I need to know what you need",
+    "target": "para que te ayude necesito saber qué necesitas"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0171L01U08",
+   "lego": "S0171L01",
+   "known": "so that I help you look for it",
+   "target": "para que te ayude a buscarlo"
+  },
+  {
+   "action": "add",
+   "id": "S0171L01U09",
+   "lego": "S0171L01",
+   "known": "she wants me to help you look for it",
+   "target": "quiere que te ayude a buscarlo"
+  },
+  {
+   "action": "edit",
+   "id": "S0202L01U01",
+   "known": "nobody was sure of that",
+   "target": "nadie estaba seguro de eso",
+   "expect": {
+    "known": "my friend was there yesterday",
+    "target": "mi amigo estaba ahí ayer"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0202L01U03",
+   "known": "nobody was sure where she was",
+   "target": "nadie estaba seguro de dónde estaba",
+   "expect": {
+    "known": "she was in the office a while ago",
+    "target": "estaba en la oficina hace un rato"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0202L01U04",
+   "known": "nobody was sure where the money was",
+   "target": "nadie estaba seguro de dónde estaba el dinero",
+   "expect": {
+    "known": "was too busy to help",
+    "target": "estaba demasiado ocupado para ayudar"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0202L01U05",
+   "known": "nobody was sure what was going to happen",
+   "target": "nadie estaba seguro de lo que iba a pasar",
+   "expect": {
+    "known": "was not sure what was going to happen",
+    "target": "no estaba seguro de lo que iba a pasar"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0229L02U01",
+   "known": "that woman wants to help",
+   "target": "esa mujer quiere ayudar",
+   "expect": {
+    "known": "that question",
+    "target": "esa pregunta"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0229L02U02",
+   "known": "that woman wants to speak Spanish",
+   "target": "esa mujer quiere hablar español",
+   "expect": {
+    "known": "that response",
+    "target": "esa respuesta"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0229L02U03",
+   "known": "I need to talk with that woman",
+   "target": "necesito hablar con esa mujer",
+   "expect": {
+    "known": "that thing is difficult to achieve",
+    "target": "esa cosa es difícil de conseguir"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0229L02U08",
+   "lego": "S0229L02",
+   "known": "that woman was there",
+   "target": "esa mujer estaba ahí"
+  },
+  {
+   "action": "add",
+   "id": "S0229L02U09",
+   "lego": "S0229L02",
+   "known": "that woman is in the office",
+   "target": "esa mujer está en la oficina"
+  },
+  {
+   "action": "edit",
+   "id": "S0233L01U01",
+   "known": "my friend knows your sister",
+   "target": "mi amigo conoce a tu hermana",
+   "expect": {
+    "known": "she knows my friend",
+    "target": "conoce a mi amigo"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0233L01U02",
+   "known": "my mother knows your sister",
+   "target": "mi madre conoce a tu hermana",
+   "expect": {
+    "known": "she knows my mother",
+    "target": "conoce a mi madre"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0233L01U03",
+   "known": "nobody knows your sister",
+   "target": "nadie conoce a tu hermana",
+   "expect": {
+    "known": "nobody knows him",
+    "target": "no lo conoce nadie"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0233L01U08",
+   "lego": "S0233L01",
+   "known": "he doesn't know your sister",
+   "target": "no conoce a tu hermana"
+  },
+  {
+   "action": "add",
+   "id": "S0233L01U09",
+   "lego": "S0233L01",
+   "known": "that man knows your sister",
+   "target": "ese hombre conoce a tu hermana"
+  },
+  {
+   "action": "edit",
+   "id": "S0267L01U02",
+   "known": "have you had news about that?",
+   "target": "¿has tenido noticias de eso?",
+   "expect": {
+    "known": "have you had enough time?",
+    "target": "¿has tenido bastante tiempo?"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0267L01U04",
+   "known": "have you had news from my friend?",
+   "target": "¿has tenido noticias de mi amigo?",
+   "expect": {
+    "known": "I haven't had time to do it",
+    "target": "no he tenido tiempo para hacerlo"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0267L01U05",
+   "known": "I think you've had news",
+   "target": "creo que has tenido noticias",
+   "expect": {
+    "known": "I think I've had too much work",
+    "target": "creo que he tenido demasiado trabajo"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0267L01U06",
+   "lego": "S0267L01",
+   "known": "have you had news from your mother?",
+   "target": "¿has tenido noticias de tu madre?"
+  },
+  {
+   "action": "add",
+   "id": "S0267L01U07",
+   "lego": "S0267L01",
+   "known": "have you had news from that man?",
+   "target": "¿has tenido noticias de ese hombre?"
+  },
+  {
+   "action": "edit",
+   "id": "S0277L02U03",
+   "known": "the meeting is early next week",
+   "target": "la reunión es a principios de la semana que viene",
+   "expect": {
+    "known": "I'll be ready at the beginning of next month",
+    "target": "estaré listo a principios del mes que viene"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0277L02U05",
+   "known": "I would like to arrive early next week",
+   "target": "me gustaría llegar a principios de la semana que viene",
+   "expect": {
+    "known": "I would like to arrive early next month",
+    "target": "me gustaría llegar a principios del mes que viene"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0284L01U01",
+   "known": "do you know my sister?",
+   "target": "¿conoces a mi hermana?",
+   "expect": {
+    "known": "do you know that man?",
+    "target": "¿conoces a ese hombre?"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0284L01U02",
+   "known": "you don't know my sister",
+   "target": "no conoces a mi hermana",
+   "expect": {
+    "known": "you don't know my father",
+    "target": "no conoces a mi padre"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0284L01U05",
+   "known": "I think you know my sister",
+   "target": "creo que conoces a mi hermana",
+   "expect": {
+    "known": "I think you know that old man",
+    "target": "creo que conoces a ese hombre viejo"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0284L01U07",
+   "lego": "S0284L01",
+   "known": "of course you know my sister",
+   "target": "claro que conoces a mi hermana"
+  },
+  {
+   "action": "add",
+   "id": "S0284L01U08",
+   "lego": "S0284L01",
+   "known": "you know my sister and my father",
+   "target": "conoces a mi hermana y a mi padre"
+  },
+  {
+   "action": "edit",
+   "id": "S0289L02U01",
+   "known": "I don't want to go there this afternoon",
+   "target": "no quiero ir allí esta tarde",
+   "expect": {
+    "known": "I don't want to go there",
+    "target": "no quiero ir allí"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0289L02U02",
+   "known": "who is there this afternoon?",
+   "target": "¿quién está allí esta tarde?",
+   "expect": {
+    "known": "who is there now?",
+    "target": "¿quién está allí ahora?"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0289L02U03",
+   "known": "I would like to go there this afternoon",
+   "target": "me gustaría ir allí esta tarde",
+   "expect": {
+    "known": "I would like to go there next month",
+    "target": "me gustaría ir allí el mes que viene"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0289L02U07",
+   "lego": "S0289L02",
+   "known": "she is there this afternoon",
+   "target": "ella está allí esta tarde"
+  },
+  {
+   "action": "edit",
+   "id": "S0290L02U02",
+   "known": "do you think he knows the answer?",
+   "target": "¿crees que él sabe la respuesta?",
+   "expect": {
+    "known": "do you think he knows?",
+    "target": "¿crees que él sabe?"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0290L02U07",
+   "lego": "S0290L02",
+   "known": "I think he knows the answer",
+   "target": "creo que él sabe la respuesta"
+  }
+ ]
+}

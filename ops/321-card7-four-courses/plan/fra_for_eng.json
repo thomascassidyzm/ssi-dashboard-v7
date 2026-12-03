@@ -1,0 +1,262 @@
+{
+ "course": "fra_for_eng",
+ "ops": [
+  {
+   "action": "del",
+   "id": "S0472L01B03",
+   "expect": {
+    "known": "we don't know what is important",
+    "target": "on ne connaît pas ce qui est important"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0472L01U01",
+   "expect": {
+    "known": "we don't know what is possible",
+    "target": "on ne connaît pas ce qui est possible"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0481L01B01",
+   "expect": {
+    "known": "only that",
+    "target": "seul ça"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0481L01B03",
+   "expect": {
+    "known": "only here",
+    "target": "seul là"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0527L04U03",
+   "known": "guess who is here",
+   "target": "devine qui est ici",
+   "expect": {
+    "known": "guess already",
+    "target": "devine déjà"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0644L01B03",
+   "expect": {
+    "known": "yes that is what I want",
+    "target": "oui cela c'est ce que je veux"
+   }
+  },
+  {
+   "action": "known",
+   "id": "S0651L01B02",
+   "known": "what do you think about this?",
+   "target": "qu'en pensez-vous de cela ?",
+   "expect": {
+    "known": "what do you think about this madam?",
+    "target": "qu'en pensez-vous de cela ?"
+   }
+  },
+  {
+   "action": "known",
+   "id": "S0651L01U04",
+   "known": "what do you think about this idea?",
+   "target": "qu'en pensez-vous de cette idée ?",
+   "expect": {
+    "known": "what do you think about this idea madam?",
+    "target": "qu'en pensez-vous de cette idée ?"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0431L03U02",
+   "known": "I think they are not ready yet",
+   "target": "je pense qu'ils ne sont pas encore prêts",
+   "expect": {
+    "known": "they are not ready",
+    "target": "ils ne sont pas prêts"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0431L03U04",
+   "known": "they're not ready to leave yet",
+   "target": "ils ne sont pas encore prêts à partir",
+   "expect": {
+    "known": "they are ready to leave",
+    "target": "ils sont prêts à partir"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0431L03U05",
+   "lego": "S0431L03",
+   "known": "she said they are not ready yet",
+   "target": "elle a dit qu'ils ne sont pas encore prêts"
+  },
+  {
+   "action": "edit",
+   "id": "S0472L01U04",
+   "known": "I think we don't know the facts",
+   "target": "je pense qu'on ne connaît pas les faits",
+   "expect": {
+    "known": "we don't know the world",
+    "target": "on ne connaît pas le monde"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0472L01U05",
+   "known": "that is why we don't know the facts",
+   "target": "c'est pour cela qu'on ne connaît pas les faits",
+   "expect": {
+    "known": "we don't know the right moment",
+    "target": "on ne connaît pas le bon moment"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0478L03U02",
+   "known": "he has such a kind heart",
+   "target": "il a un cœur si gentil",
+   "expect": {
+    "known": "it's very kind",
+    "target": "c'est très gentil"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0478L03U03",
+   "known": "you have such a kind heart",
+   "target": "tu as un cœur si gentil",
+   "expect": {
+    "known": "he's so kind",
+    "target": "il est si gentil"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0478L03U07",
+   "lego": "S0478L03",
+   "known": "I think she has such a kind heart",
+   "target": "je pense qu'elle a un cœur si gentil"
+  },
+  {
+   "action": "add",
+   "id": "S0478L03U08",
+   "lego": "S0478L03",
+   "known": "she said he has such a kind heart",
+   "target": "elle a dit qu'il a un cœur si gentil"
+  },
+  {
+   "action": "edit",
+   "id": "S0481L01U05",
+   "known": "it's the only real hope",
+   "target": "c'est le seul vrai espoir",
+   "expect": {
+    "known": "the only work",
+    "target": "le seul travail"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0481L01U02",
+   "known": "I think it's the only real hope",
+   "target": "je pense que c'est le seul vrai espoir",
+   "expect": {
+    "known": "the only moment",
+    "target": "le seul moment"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0481L01U07",
+   "lego": "S0481L01",
+   "known": "the only real hope is here",
+   "target": "le seul vrai espoir est ici"
+  },
+  {
+   "action": "add",
+   "id": "S0527L04U06",
+   "lego": "S0527L04",
+   "known": "guess who said that",
+   "target": "devine qui a dit ça"
+  },
+  {
+   "action": "add",
+   "id": "S0527L04U07",
+   "lego": "S0527L04",
+   "known": "guess who wants to come",
+   "target": "devine qui veut venir"
+  },
+  {
+   "action": "add",
+   "id": "S0527L04U08",
+   "lego": "S0527L04",
+   "known": "guess who told me that",
+   "target": "devine qui m'a dit ça"
+  },
+  {
+   "action": "add",
+   "id": "S0527L04U09",
+   "lego": "S0527L04",
+   "known": "guess who is trying to help me",
+   "target": "devine qui essaie de m'aider"
+  },
+  {
+   "action": "edit",
+   "id": "S0644L01U01",
+   "known": "I don't understand, could you say that sir?",
+   "target": "je ne comprends pas, pourriez-vous dire cela monsieur ?",
+   "expect": {
+    "known": "I know that",
+    "target": "je sais cela"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0644L01U02",
+   "known": "could you say that sir? I want to understand",
+   "target": "pourriez-vous dire cela monsieur ? je veux comprendre",
+   "expect": {
+    "known": "I understand that",
+    "target": "je comprends cela"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0644L01U05",
+   "known": "I don't know, could you say that sir?",
+   "target": "je ne sais pas, pourriez-vous dire cela monsieur ?",
+   "expect": {
+    "known": "we all know that",
+    "target": "nous savons tous cela"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0651L01U05",
+   "lego": "S0651L01",
+   "known": "and you, what do you think madam?",
+   "target": "et vous, qu'en pensez-vous madame ?"
+  },
+  {
+   "action": "add",
+   "id": "S0651L01U06",
+   "lego": "S0651L01",
+   "known": "what do you think madam? I want to know",
+   "target": "qu'en pensez-vous madame ? je veux savoir"
+  },
+  {
+   "action": "add",
+   "id": "S0651L01U07",
+   "lego": "S0651L01",
+   "known": "I want to understand, what do you think madam?",
+   "target": "je veux comprendre, qu'en pensez-vous madame ?"
+  }
+ ]
+}

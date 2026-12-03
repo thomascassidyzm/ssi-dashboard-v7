@@ -1,0 +1,852 @@
+{
+ "course": "zho_for_eng",
+ "ops": [
+  {
+   "action": "del",
+   "id": "S0198L01B01",
+   "expect": {
+    "known": "city",
+    "target": "市"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0198L01B02",
+   "expect": {
+    "known": "the city",
+    "target": "这个市"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0198L01B03",
+   "known": "at the council",
+   "target": "在市政府",
+   "expect": {
+    "known": "in the city",
+    "target": "在市里"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0198L01U01",
+   "known": "I want to go to the council",
+   "target": "我想去市政府",
+   "expect": {
+    "known": "I want to go to the city",
+    "target": "我想去市里"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0198L01U02",
+   "known": "she wants to work for the council",
+   "target": "她想在市政府工作",
+   "expect": {
+    "known": "she works in the city",
+    "target": "她在市里工作"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0198L01U05",
+   "known": "I'm at the council now",
+   "target": "我现在在市政府",
+   "expect": {
+    "known": "I'm in the city now",
+    "target": "我现在在市里"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0198L01U07",
+   "known": "my friend works for the council",
+   "target": "我朋友在市政府工作",
+   "expect": {
+    "known": "my friend is in the city",
+    "target": "我朋友在市里"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0198L01U08",
+   "known": "where's the council?",
+   "target": "市政府在哪里？",
+   "expect": {
+    "known": "where's the city?",
+    "target": "市在哪里？"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0514L02B01",
+   "expect": {
+    "known": "a building",
+    "target": "所"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0514L02B02",
+   "known": "a house",
+   "target": "一所房子",
+   "expect": {
+    "known": "a house",
+    "target": "一所"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0514L02B03",
+   "known": "that perfect house",
+   "target": "那所完美的房子",
+   "expect": {
+    "known": "that building",
+    "target": "那所"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0514L02U01",
+   "known": "she bought a house",
+   "target": "她买了一所房子",
+   "expect": {
+    "known": "she bought one",
+    "target": "她买了一所"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0514L02U02",
+   "known": "that house is very good",
+   "target": "那所房子很好",
+   "expect": {
+    "known": "that's a good one",
+    "target": "那所很好"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0514L02U03",
+   "known": "I found that perfect house",
+   "target": "我找到了那所完美的房子",
+   "expect": {
+    "known": "I found that one",
+    "target": "我找到了那所"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0514L02U04",
+   "known": "I want that perfect house",
+   "target": "我想要那所完美的房子",
+   "expect": {
+    "known": "I want that house",
+    "target": "我想要那所"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0514L02U05",
+   "known": "she lives in that perfect house",
+   "target": "她住在那所完美的房子里",
+   "expect": {
+    "known": "she lives in that one",
+    "target": "她住在那所"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0514L02U06",
+   "known": "did you see that perfect house?",
+   "target": "你看到那所完美的房子了吗？",
+   "expect": {
+    "known": "did you see that one?",
+    "target": "你看到那所了吗？"
+   }
+  },
+  {
+   "action": "known",
+   "id": "S0623L03U04",
+   "known": "do you want this one or that one?",
+   "target": "你要这个还是那个？",
+   "expect": {
+    "known": "which one do you want?",
+    "target": "你要这个还是那个？"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0625L01B01",
+   "expect": {
+    "known": "a bit",
+    "target": "点"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0625L01U06",
+   "expect": {
+    "known": "give me a bit of that",
+    "target": "给我一点那个"
+   }
+  },
+  {
+   "action": "known",
+   "id": "S0651L01B03",
+   "known": "what does she think?",
+   "target": "她觉得怎么样？",
+   "expect": {
+    "known": "does she think it's good?",
+    "target": "她觉得怎么样？"
+   }
+  },
+  {
+   "action": "del",
+   "id": "S0229L02U06",
+   "expect": {
+    "known": "that woman will help you if she can",
+    "target": "那个女人能的话会帮你"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0229L02U01",
+   "known": "if you can, please help me",
+   "target": "如果能的话，请帮我",
+   "expect": {
+    "known": "if you can, please help me",
+    "target": "你能的话，请帮我"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0229L02U04",
+   "known": "if she can, she will tell you",
+   "target": "她如果能的话，会告诉你",
+   "expect": {
+    "known": "if she can, she will tell you",
+    "target": "她能的话，会告诉你"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0229L02U07",
+   "known": "if I can, I will give you an answer tomorrow",
+   "target": "我如果能的话，明天会给你答案",
+   "expect": {
+    "known": "if I can, I will give you an answer tomorrow",
+    "target": "我能的话，明天会给你答案"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0229L02U08",
+   "known": "if that man can, he will practise speaking",
+   "target": "那个男人如果能的话，会练习说话",
+   "expect": {
+    "known": "if that man can, he will practise speaking",
+    "target": "那个男人能的话，会练习说话"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0229L02U10",
+   "lego": "S0229L02",
+   "known": "if he can, he will come",
+   "target": "他如果能的话，会来"
+  },
+  {
+   "action": "edit",
+   "id": "S0230L01U01",
+   "known": "he knows a young man",
+   "target": "他认识一个年轻男人",
+   "expect": {
+    "known": "I know that man",
+    "target": "我认识那个男人"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0230L01U02",
+   "known": "do you know a young man?",
+   "target": "你认识一个年轻男人吗？",
+   "expect": {
+    "known": "do you know that woman?",
+    "target": "你认识那个女人吗？"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0230L01U04",
+   "known": "she knows a young man",
+   "target": "她认识一个年轻男人",
+   "expect": {
+    "known": "I'm trying to get to know him",
+    "target": "我在试试认识他"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0230L01U06",
+   "known": "my friend knows a young man",
+   "target": "我朋友认识一个年轻男人",
+   "expect": {
+    "known": "she doesn't know that man",
+    "target": "她不认识那个男人"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0230L01U07",
+   "known": "I know a young man who can help you",
+   "target": "我认识一个年轻男人，他能帮你",
+   "expect": {
+    "known": "I know a woman who can help you",
+    "target": "我认识一个女人，她能帮你"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0230L01U09",
+   "lego": "S0230L01",
+   "known": "I know a young man who wants to learn Chinese",
+   "target": "我认识一个年轻男人，他想学习中文"
+  },
+  {
+   "action": "edit",
+   "id": "S0404L01U01",
+   "known": "we shouldn't expect that",
+   "target": "我们不应该指望这个",
+   "expect": {
+    "known": "nobody can expect that",
+    "target": "没有人能指望这个"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0404L01U02",
+   "known": "I shouldn't expect her to do everything",
+   "target": "我不应该指望她做一切",
+   "expect": {
+    "known": "I can't expect her to do everything",
+    "target": "我不能指望她做一切"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0404L01U04",
+   "known": "you shouldn't expect too much",
+   "target": "你不应该指望太多",
+   "expect": {
+    "known": "don't expect too much",
+    "target": "不要指望太多"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0404L01U06",
+   "known": "I think we shouldn't expect too much",
+   "target": "我觉得我们不应该指望太多",
+   "expect": {
+    "known": "I wouldn't count on that",
+    "target": "我不会指望那个"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0426L01U01",
+   "known": "they love each other",
+   "target": "他们彼此相爱",
+   "expect": {
+    "known": "they know each other",
+    "target": "他们彼此了解"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0426L01U02",
+   "known": "she said they needed to love each other",
+   "target": "她说他们需要彼此相爱",
+   "expect": {
+    "known": "she said they needed to help each other",
+    "target": "她说他们需要彼此帮助"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0426L01U04",
+   "known": "everybody should love each other",
+   "target": "大家都应该彼此相爱",
+   "expect": {
+    "known": "everybody should care about each other",
+    "target": "大家都应该彼此在乎"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0426L01U05",
+   "known": "we love each other",
+   "target": "我们彼此相爱",
+   "expect": {
+    "known": "they know each other well",
+    "target": "他们彼此很了解"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0426L01U07",
+   "lego": "S0426L01",
+   "known": "I know they love each other",
+   "target": "我知道他们彼此相爱"
+  },
+  {
+   "action": "edit",
+   "id": "S0508L02U01",
+   "known": "I need to figure out how you're going to pay",
+   "target": "我需要弄清楚你怎么付钱",
+   "expect": {
+    "known": "I need to figure out how to pay",
+    "target": "我需要弄清楚怎么付钱"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0508L02U02",
+   "known": "how are you going to pay?",
+   "target": "你怎么付钱？",
+   "expect": {
+    "known": "I need to pay",
+    "target": "我需要付钱"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0508L02U03",
+   "known": "she asked how you're going to pay",
+   "target": "她问你怎么付钱",
+   "expect": {
+    "known": "she asked how to pay",
+    "target": "她问怎么付钱"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0508L02U05",
+   "known": "I don't know how you're going to pay",
+   "target": "我不知道你怎么付钱",
+   "expect": {
+    "known": "nobody wants to pay",
+    "target": "没有人想付钱"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0508L02U07",
+   "lego": "S0508L02",
+   "known": "don't worry about how you're going to pay",
+   "target": "不要担心你怎么付钱"
+  },
+  {
+   "action": "edit",
+   "id": "S0511L04U01",
+   "known": "everyone in the office knows",
+   "target": "办公室里的每个人都知道",
+   "expect": {
+    "known": "everyone knows",
+    "target": "每个人都知道"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0511L04U03",
+   "known": "everyone in the office wants to know",
+   "target": "办公室里的每个人都想知道",
+   "expect": {
+    "known": "everyone wants to know",
+    "target": "每个人都想知道"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0527L03U02",
+   "known": "she told me that funny story",
+   "target": "她给我讲了那个有趣的故事",
+   "expect": {
+    "known": "she told me a story",
+    "target": "她给我讲了一个故事"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0527L03U05",
+   "known": "my friend told me that funny story",
+   "target": "我朋友给我讲了那个有趣的故事",
+   "expect": {
+    "known": "nobody told me the story",
+    "target": "没有人给我讲那个故事"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0527L03U07",
+   "lego": "S0527L03",
+   "known": "he told me that funny story",
+   "target": "他给我讲了那个有趣的故事"
+  },
+  {
+   "action": "add",
+   "id": "S0527L03U08",
+   "lego": "S0527L03",
+   "known": "who told me that funny story?",
+   "target": "谁给我讲了那个有趣的故事？"
+  },
+  {
+   "action": "add",
+   "id": "S0527L03U09",
+   "lego": "S0527L03",
+   "known": "I think she told me that funny story",
+   "target": "我觉得她给我讲了那个有趣的故事"
+  },
+  {
+   "action": "edit",
+   "id": "S0589L01U01",
+   "known": "I just saw that man",
+   "target": "我刚看到那个男人",
+   "expect": {
+    "known": "she just arrived",
+    "target": "她刚到达了"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0589L01U02",
+   "known": "did you just see it?",
+   "target": "你刚看到了吗？",
+   "expect": {
+    "known": "I just decided",
+    "target": "我刚决定了"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0589L01U06",
+   "known": "she told me she just saw it",
+   "target": "她告诉我她刚看到了",
+   "expect": {
+    "known": "she just went outside",
+    "target": "她刚出去了"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0623L03U03",
+   "known": "do you want coffee or tea?",
+   "target": "你要咖啡还是茶？",
+   "expect": {
+    "known": "do you want to stay or leave?",
+    "target": "你想留下来还是走？"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0623L03U05",
+   "known": "is it coffee or tea?",
+   "target": "是咖啡还是茶？",
+   "expect": {
+    "known": "is she coming or not?",
+    "target": "她来还是不来？"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0623L03U06",
+   "known": "coffee or tea?",
+   "target": "咖啡还是茶？",
+   "expect": {
+    "known": "work or play?",
+    "target": "工作还是玩？"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0623L03U07",
+   "lego": "S0623L03",
+   "known": "what do you want, coffee or tea?",
+   "target": "你想要什么，咖啡还是茶？"
+  },
+  {
+   "action": "add",
+   "id": "S0623L03U08",
+   "lego": "S0623L03",
+   "known": "does she want coffee or tea?",
+   "target": "她要咖啡还是茶？"
+  },
+  {
+   "action": "add",
+   "id": "S0623L03U09",
+   "lego": "S0623L03",
+   "known": "do you like coffee or tea?",
+   "target": "你喜欢咖啡还是茶？"
+  },
+  {
+   "action": "edit",
+   "id": "S0624L01U01",
+   "known": "yes, that would be great, let's go",
+   "target": "好的，那太好了，我们走",
+   "expect": {
+    "known": "okay, let's go",
+    "target": "好的，我们走"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0624L01U03",
+   "known": "yes, that would be great, see you tomorrow",
+   "target": "好的，那太好了，明天见",
+   "expect": {
+    "known": "okay, see you tomorrow",
+    "target": "好的，明天见"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0624L01U04",
+   "known": "yes, that would be great, I'll try",
+   "target": "好的，那太好了，我试试",
+   "expect": {
+    "known": "alright, I'll try",
+    "target": "好的，我试试"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0624L01U07",
+   "lego": "S0624L01",
+   "known": "yes, that would be great, I'll do it",
+   "target": "好的，那太好了，我来做"
+  },
+  {
+   "action": "edit",
+   "id": "S0625L01U02",
+   "known": "she wants to drink something",
+   "target": "她想喝点什么",
+   "expect": {
+    "known": "eat a little",
+    "target": "吃一点"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0625L01U05",
+   "known": "he wants to drink something",
+   "target": "他想喝点什么",
+   "expect": {
+    "known": "he ate a bit",
+    "target": "他吃了一点"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0625L01U07",
+   "lego": "S0625L01",
+   "known": "I need to drink something",
+   "target": "我需要喝点什么"
+  },
+  {
+   "action": "edit",
+   "id": "S0627L01U02",
+   "known": "she said your coffee is ready",
+   "target": "她说你的咖啡好了",
+   "expect": {
+    "known": "everything is ready",
+    "target": "一切都好了"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0627L01U04",
+   "known": "is your coffee ready?",
+   "target": "你的咖啡好了吗？",
+   "expect": {
+    "known": "I'm all ready",
+    "target": "我准备好了"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0627L01U05",
+   "known": "I think your coffee is ready",
+   "target": "我觉得你的咖啡好了",
+   "expect": {
+    "known": "is it ready yet?",
+    "target": "好了吗？"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0642L01U02",
+   "known": "thank you, how do you feel madam?",
+   "target": "谢谢，您现在感觉怎么样，女士？",
+   "expect": {
+    "known": "thank you very much, sir",
+    "target": "先生，非常谢谢您"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0642L01U03",
+   "known": "hello, how do you feel madam?",
+   "target": "您好，您现在感觉怎么样，女士？",
+   "expect": {
+    "known": "how are you, madam?",
+    "target": "女士，您好吗？"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0642L01U04",
+   "known": "please sit down, how do you feel madam?",
+   "target": "您请坐，您现在感觉怎么样，女士？",
+   "expect": {
+    "known": "please sit down, sir",
+    "target": "先生，您请坐"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0642L01U06",
+   "known": "I'd like to know how you feel madam",
+   "target": "我想知道您现在感觉怎么样，女士",
+   "expect": {
+    "known": "I'd like to help you, madam",
+    "target": "女士，我想帮助您"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0642L01U07",
+   "lego": "S0642L01",
+   "known": "she asked how you feel madam",
+   "target": "她问您现在感觉怎么样，女士"
+  },
+  {
+   "action": "edit",
+   "id": "S0644L02U03",
+   "known": "could you say that sir? thank you",
+   "target": "先生，您能再说一遍吗？谢谢",
+   "expect": {
+    "known": "she said it three times",
+    "target": "她说了三遍"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0644L02U05",
+   "known": "could you say that sir? I don't understand",
+   "target": "先生，您能再说一遍吗？我不明白",
+   "expect": {
+    "known": "say it one more time",
+    "target": "再说一遍"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0644L02U06",
+   "known": "she asked, could you say that sir?",
+   "target": "她问：先生，您能再说一遍吗？",
+   "expect": {
+    "known": "she watched it twice",
+    "target": "她看了两遍"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0644L02U07",
+   "lego": "S0644L02",
+   "known": "could you say that sir? I want to learn",
+   "target": "先生，您能再说一遍吗？我想学"
+  },
+  {
+   "action": "edit",
+   "id": "S0649L01U02",
+   "known": "she asked, are you ready sir?",
+   "target": "她问：先生，您准备好了吗？",
+   "expect": {
+    "known": "I'm all ready",
+    "target": "我准备好了"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0649L01U04",
+   "known": "are you ready sir? the meal is ready",
+   "target": "先生，您准备好了吗？饭好了",
+   "expect": {
+    "known": "everything is prepared",
+    "target": "一切都准备好了"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0649L01U06",
+   "known": "are you ready sir? let's go",
+   "target": "先生，您准备好了吗？我们走",
+   "expect": {
+    "known": "she got ready very quickly",
+    "target": "她很快准备好了"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0649L01U07",
+   "lego": "S0649L01",
+   "known": "I want to know, are you ready sir?",
+   "target": "我想知道，先生，您准备好了吗？"
+  },
+  {
+   "action": "edit",
+   "id": "S0651L01U04",
+   "known": "everyone wants to know, what do you think madam?",
+   "target": "大家都想知道，女士，您觉得怎么样？",
+   "expect": {
+    "known": "he wants to know what you think",
+    "target": "他想知道你觉得怎么样"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0651L01U05",
+   "known": "what do you think madam? I'd love to know",
+   "target": "女士，您觉得怎么样？我很想知道",
+   "expect": {
+    "known": "I'd love to know what you think",
+    "target": "我很想知道你觉得怎么样"
+   }
+  },
+  {
+   "action": "edit",
+   "id": "S0651L01U06",
+   "known": "she asked, what do you think madam?",
+   "target": "她问：女士，您觉得怎么样？",
+   "expect": {
+    "known": "everyone wants to know how she feels",
+    "target": "大家都想知道她觉得怎么样"
+   }
+  },
+  {
+   "action": "add",
+   "id": "S0651L01U07",
+   "lego": "S0651L01",
+   "known": "thank you, what do you think madam?",
+   "target": "谢谢，女士，您觉得怎么样？"
+  },
+  {
+   "action": "add",
+   "id": "S0651L01U08",
+   "lego": "S0651L01",
+   "known": "I want to know, what do you think madam?",
+   "target": "我想知道，女士，您觉得怎么样？"
+  }
+ ]
+}
