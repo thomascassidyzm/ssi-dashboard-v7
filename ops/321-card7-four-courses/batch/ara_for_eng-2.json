@@ -1,0 +1,721 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U03",
+   "set": {
+    "known_text": "I think you can say that sir",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target_text_roman": "azunnu annahu yumkinuka an taqoola dhaalika sayyidee"
+   },
+   "expect": {
+    "known_text": "I think you can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U03",
+   "slot": "known",
+   "audio_id": "41dc80ad-1ffa-4e09-8afc-823bdb668eeb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U03",
+   "slot": "target1",
+   "audio_id": "5b8206e4-daa6-4ad6-a2e4-5d4cc18edd74"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U03",
+   "slot": "target2",
+   "audio_id": "9a760877-9231-4c0e-807c-9e71a1f66bbc"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U04",
+   "set": {
+    "known_text": "she asked if you could say that sir",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target_text_roman": "sa'alat hal yumkinuka an taqoola dhaalika sayyidee"
+   },
+   "expect": {
+    "known_text": "she asked if you could say that",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U04",
+   "slot": "known",
+   "audio_id": "1b53746f-506a-43f4-8277-39aab102efa2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U04",
+   "slot": "target1",
+   "audio_id": "d19b42c4-d5d8-43c2-903a-ff9bdad408a3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U04",
+   "slot": "target2",
+   "audio_id": "d5603e6a-a1a8-4e06-bd93-c8f6f578fcc4"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0644L01U06",
+    "seed_number": 644,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "I know you can say that sir",
+    "target_text": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "a'rifu annahu yumkinuka an taqoola dhaalika sayyidee",
+    "introduce": true,
+    "word_count": 53,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U06",
+   "slot": "known",
+   "audio_id": "b1d0e527-96f3-49ef-8641-e4f55048ec36"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U06",
+   "slot": "target1",
+   "audio_id": "98032589-ce4a-4d52-bb80-3ad1b97dbdde"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U06",
+   "slot": "target2",
+   "audio_id": "469c8f8e-5e32-4c19-9fe4-529285b23e4f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0644L01U07",
+    "seed_number": 644,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "she said you can say that sir",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "qaalat innahu yumkinuka an taqoola dhaalika sayyidee",
+    "introduce": true,
+    "word_count": 51,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U07",
+   "slot": "known",
+   "audio_id": "66272074-4392-446b-a2b0-beb0724dc0db"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U07",
+   "slot": "target1",
+   "audio_id": "7600093e-2f30-4ce8-a612-b5bcb85947a9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0644L01U07",
+   "slot": "target2",
+   "audio_id": "db514d42-b374-41f8-899e-982ee9f4015c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U03",
+   "set": {
+    "known_text": "I think I can help you madam",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target_text_roman": "azunnu annanee astatee'u musaa'adataki sayyidatee"
+   },
+   "expect": {
+    "known_text": "I think I can help you",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U03",
+   "slot": "known",
+   "audio_id": "2c068c8f-acb3-4804-a6d2-73785b2bbfec"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U03",
+   "slot": "target1",
+   "audio_id": "65c93113-7c5f-4db2-97ab-812bce638060"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U03",
+   "slot": "target2",
+   "audio_id": "ab843c2e-9c76-4fe0-a96f-221d81e76f1d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U05",
+   "set": {
+    "known_text": "I know I can help you madam",
+    "target_text": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target_text_roman": "a'rifu annanee astatee'u musaa'adataki sayyidatee"
+   },
+   "expect": {
+    "known_text": "she said she can help you",
+    "target_text": "قالَتْ إِنَّها تَسْتَطيعُ مُساعَدَتَكِ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U05",
+   "slot": "known",
+   "audio_id": "c3766566-edad-4dc2-b757-6a18be9be1c7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U05",
+   "slot": "target1",
+   "audio_id": "1718e790-c72b-4362-be12-27724552e1a3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U05",
+   "slot": "target2",
+   "audio_id": "9694df07-c7c7-4d9d-8b94-ef1611e72d25"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0645L01U06",
+    "seed_number": 645,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "I said I can help you madam",
+    "target_text": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "qultu innanee astatee'u musaa'adataki sayyidatee",
+    "introduce": true,
+    "word_count": 48,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U06",
+   "slot": "known",
+   "audio_id": "069a0da6-d81d-4973-8d60-d92b2624fe4f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U06",
+   "slot": "target1",
+   "audio_id": "02f4f63a-7cac-4baa-9418-706b31d9a2a5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U06",
+   "slot": "target2",
+   "audio_id": "9e81945f-54fe-4a8f-9028-29d20b0c4c5b"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0645L01U07",
+    "seed_number": 645,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "she knows I can help you madam",
+    "target_text": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "ta'rifu annanee astatee'u musaa'adataki sayyidatee",
+    "introduce": true,
+    "word_count": 50,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U07",
+   "slot": "known",
+   "audio_id": "740f1a7c-71d0-4576-af28-8a01614e51b1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U07",
+   "slot": "target1",
+   "audio_id": "e087f0b9-abcb-4ca5-9de5-803128a26740"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0645L01U07",
+   "slot": "target2",
+   "audio_id": "1271e4ac-70ef-4e93-81c6-d282b6262371"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U03",
+   "set": {
+    "known_text": "she said you're doing something sir",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target_text_roman": "qaalat innaka taf'alu shay'an sayyidee"
+   },
+   "expect": {
+    "known_text": "she said you're doing something important",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً مُهِمّاً"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U03",
+   "slot": "known",
+   "audio_id": "3666ea59-1975-4fce-9101-b2b111489b21"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U03",
+   "slot": "target1",
+   "audio_id": "91e59c80-2f8d-4bc2-accc-15a9febe229c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U03",
+   "slot": "target2",
+   "audio_id": "48889b73-6313-4a5c-94b3-7e78f08c1acc"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U04",
+   "set": {
+    "known_text": "I think you're doing something sir",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target_text_roman": "azunnu annaka taf'alu shay'an sayyidee"
+   },
+   "expect": {
+    "known_text": "I think you're doing something good",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً جَيِّداً"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U04",
+   "slot": "known",
+   "audio_id": "0f9794e1-1e2e-4e2f-9626-4fa250c9e13e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U04",
+   "slot": "target1",
+   "audio_id": "19703bfd-144e-409b-8dc7-26ecb6bc69de"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U04",
+   "slot": "target2",
+   "audio_id": "4f39a666-81a3-4d9b-af29-f737f8585805"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0646L01U06",
+    "seed_number": 646,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "I know you're doing something sir",
+    "target_text": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "a'rifu annaka taf'alu shay'an sayyidee",
+    "introduce": true,
+    "word_count": 41,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U06",
+   "slot": "known",
+   "audio_id": "8034ef71-b750-41da-9e22-7687524647b0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U06",
+   "slot": "target1",
+   "audio_id": "05bfacd9-0931-4b5d-901d-a356c40248eb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U06",
+   "slot": "target2",
+   "audio_id": "a392394b-0671-4c28-b7b6-507a7b0222ce"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0646L01U07",
+    "seed_number": 646,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "are you doing something sir?",
+    "target_text": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "hal taf'alu shay'an sayyidee?",
+    "introduce": true,
+    "word_count": 30,
+    "lego_count": 4,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U07",
+   "slot": "known",
+   "audio_id": "d773b691-551e-4eb4-9720-541799155ac9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U07",
+   "slot": "target1",
+   "audio_id": "e88b758b-f2a7-4195-9c61-01aee2420696"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0646L01U07",
+   "slot": "target2",
+   "audio_id": "6ff8830c-9983-4590-b41c-efe491aac928"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U02",
+   "set": {
+    "known_text": "I want to know what you think madam",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+    "target_text_roman": "ureedu an a'rifa maadhaa tazunneena sayyidatee"
+   },
+   "expect": {
+    "known_text": "I want to know what you think",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U02",
+   "slot": "known",
+   "audio_id": "9c3ff27a-43dc-4ff0-8197-0eb4cb990a0c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U02",
+   "slot": "target1",
+   "audio_id": "b20d76b1-ebc5-45fd-8686-67070c855c43"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U02",
+   "slot": "target2",
+   "audio_id": "816c471d-5bcf-48fc-9402-ddc1b16955eb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U03",
+   "set": {
+    "known_text": "she asked what you think madam",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+    "target_text_roman": "sa'alat maadhaa tazunneena sayyidatee"
+   },
+   "expect": {
+    "known_text": "she asked what you think",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U03",
+   "slot": "known",
+   "audio_id": "7f9da1a7-d7ad-4706-b137-96ff5a59f441"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U03",
+   "slot": "target1",
+   "audio_id": "ef65612a-f68c-40e7-8011-070aa0d3cc1c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U03",
+   "slot": "target2",
+   "audio_id": "9df7a3fe-659e-4bd6-baba-aa76fcab1bad"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U05",
+   "set": {
+    "known_text": "can I know what you think madam?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+    "target_text_roman": "hal yumkinunee an a'rifa maadhaa tazunneena sayyidatee?"
+   },
+   "expect": {
+    "known_text": "can I know what you think?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ؟"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U05",
+   "slot": "known",
+   "audio_id": "90894e92-2659-448b-9677-d6ad5a812d13"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U05",
+   "slot": "target1",
+   "audio_id": "11cda285-baed-4161-820e-d20cd1ac5df1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0651L01U05",
+   "slot": "target2",
+   "audio_id": "92c96326-066c-42e3-a9ef-654892e7312c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U02",
+   "set": {
+    "known_text": "she said you all can say that",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target_text_roman": "qaalat innahu yumkinukum an taqooloo dhaalika"
+   },
+   "expect": {
+    "known_text": "she said you all can",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U02",
+   "slot": "known",
+   "audio_id": "58e5f53b-7161-4c44-baf6-c7ad1721907e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U02",
+   "slot": "target1",
+   "audio_id": "598e4602-3aa1-42c1-9ece-2ad49bdc2513"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U02",
+   "slot": "target2",
+   "audio_id": "965089bd-6ceb-42d2-b772-83ebe19155e8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U03",
+   "set": {
+    "known_text": "I think you all can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target_text_roman": "azunnu annahu yumkinukum an taqooloo dhaalika"
+   },
+   "expect": {
+    "known_text": "he doesn't know if you all can",
+    "target_text": "هُوَ لا يَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U03",
+   "slot": "known",
+   "audio_id": "6f49cbc1-3071-45e2-9993-8fa3bdb748b3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U03",
+   "slot": "target1",
+   "audio_id": "fa6377c3-cfe4-428a-aa85-ce0dd0b38f81"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U03",
+   "slot": "target2",
+   "audio_id": "21d51a21-4e11-49cf-80b1-efe2aad99009"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U05",
+   "set": {
+    "known_text": "she doesn't know if you all can say that",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target_text_roman": "hiya laa ta'rifu in kaana yumkinukum an taqooloo dhaalika"
+   },
+   "expect": {
+    "known_text": "she doesn't know if you all can",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U05",
+   "slot": "known",
+   "audio_id": "95a9a9a0-8ae8-420f-91a5-4bf45403291c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U05",
+   "slot": "target1",
+   "audio_id": "90c36923-669f-4f45-971d-9d91b1eda4a1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U05",
+   "slot": "target2",
+   "audio_id": "315b198b-2d1a-4d3b-890c-f322e2128c45"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0659L01U07",
+    "seed_number": 659,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "yes, you all can say that",
+    "target_text": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "na'am, yumkinukum an taqooloo dhaalika",
+    "introduce": true,
+    "word_count": 39,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U07",
+   "slot": "known",
+   "audio_id": "632bf23e-985c-48c0-821c-ce5ea5ff487a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U07",
+   "slot": "target1",
+   "audio_id": "32cff69b-46e7-461e-8e8d-0b728aaf8477"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0659L01U07",
+   "slot": "target2",
+   "audio_id": "77f08064-784d-4a6b-9264-84812892990b"
+  }
+ ],
+ "reason": "cs #321 card 7 baskets + 50% full-form (Kai YES 3 Dec 10:48Z, #310·AO plan d/1e29786c)"
+}

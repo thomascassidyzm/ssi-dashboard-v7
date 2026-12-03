@@ -2,7 +2,7 @@
 # Prints per kept basket: played before/after, full-form after (>=50%?), floor; per new text: ZUT clash, twin, untaught tokens, owner.
 import sys,os,json,re,importlib.util
 sys.path.insert(0,os.path.dirname(__file__)); from ff import load,played,full,toks
-course,live=sys.argv[1],sys.argv[2]; S=os.environ['CS_SCRATCH']
+course,live=sys.argv[1],sys.argv[2]; S=os.path.join(os.path.dirname(os.path.abspath(__file__)),'own')
 spec=importlib.util.spec_from_file_location('p',os.path.join(os.path.dirname(__file__),'plan',course+'.py')); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 d,L,R=load(live)
 own={}

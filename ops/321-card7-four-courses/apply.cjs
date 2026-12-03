@@ -32,7 +32,10 @@ async function live(course) {
   return m
 }
 const plan = (c) => J(`plan/${c}.json`)
-const ownF = (c) => { const S = process.env.CS_SCRATCH || ''; const o = new Set(); if (S && fs.existsSync(S)) for (const f of fs.readdirSync(S)) if (f.startsWith('own') && f.endsWith(`.${c}.txt`)) for (const x of fs.readFileSync(path.join(S, f), 'utf8').split(/\s+/).filter(Boolean)) o.add(x); return o }
+// target_text_roman written by hand for every changed Arabic/Chinese target (the edit door refuses ROMAN_STALE otherwise)
+const ROMAN = {}; for (const f of ['roman-ara.tsv', 'roman-zho.tsv']) if (fs.existsSync(path.join(D, f))) for (const l of fs.readFileSync(path.join(D, f), 'utf8').split('\n').filter(Boolean)) { const [t, r] = l.split('\t'); ROMAN[t] = r }
+const romanFor = (c, t) => (/^(ara|zho)_/.test(c) ? (ROMAN[t] ?? (() => { throw new Error('no roman for ' + t) })()) : undefined)
+const ownF = (c) => { const S = path.join(D, 'own'); const o = new Set(); if (fs.existsSync(S)) for (const f of fs.readdirSync(S)) if (f.startsWith('own') && f.endsWith(`.${c}.txt`)) for (const x of fs.readFileSync(path.join(S, f), 'utf8').split(/\s+/).filter(Boolean)) o.add(x); return o }
 // which slots need a new clip for an op, and the text each says
 function slots(o) {
   const w = []
@@ -89,7 +92,7 @@ async function batch(c) {
     if (ids.some((x) => !x)) { skip.push({ id: o.id, why: 'clip missing (render held/refused) — text not written, slot would be silent' }); continue }
     const links = sl.map(([role], i) => o.action === 'lego' ? { op: 'audio.link', target: 'lego', lego_id: o.id, slot: role, audio_id: ids[i] } : { op: 'audio.link', target: 'phrase', phrase_id: pid, slot: role, audio_id: ids[i] })
     if (o.action === 'edit' || o.action === 'known') {
-      const p = m.get(o.id); const set = o.action === 'known' ? { known_text: o.known } : { known_text: o.known, target_text: o.target }
+      const p = m.get(o.id); const set = o.action === 'known' || o.target === p.target_text ? { known_text: o.known } : { known_text: o.known, target_text: o.target, ...(romanFor(c, o.target) !== undefined ? { target_text_roman: romanFor(c, o.target) } : {}) }
       ops.push({ op: 'phrase.update', phrase_id: pid, set, expect: { known_text: p.known_text, target_text: p.target_text } }, ...links)
     } else if (o.action === 'lego') {
       const l = m.get('LEGO:' + o.id)
@@ -100,18 +103,23 @@ async function batch(c) {
       const pos = (posNext[lid] ??= Math.max(0, ...[...m.values()].filter((p) => p.id && p.id.startsWith(`${c}:${lid}`) && p.phrase_role !== 'component' && p.position < 900).map((p) => p.position)) + 1); posNext[lid]++
       const t = sib[0] || {}
       ops.push({ op: 'phrase.insert', row: { id: pid, seed_number: +mm[1], lego_index: +mm[2], position: pos, known_text: o.known, target_text: o.target,
-        phrase_role: 'use', status: t.status || 'draft', introduce: true, word_count: o.target.length, lego_count: o.target.split(/\s+/).length,
+        phrase_role: 'use', status: t.status || 'draft', ...(romanFor(c, o.target) !== undefined ? { target_text_roman: romanFor(c, o.target) } : {}), introduce: true, word_count: o.target.length, lego_count: o.target.split(/\s+/).length,
         lego_position: 'middle', connected_lego_ids: [], metadata: { format: 'build_use', added_by: 'cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)' } } }, ...links)
     }
   }
-  W(`batch/${c}.json`, { ops, reason: PURPOSE }); W(`batch/${c}-skipped.json`, skip)
+  // the edit door takes <= 100 ops per request: chunk by LEGO basket, a row and its links always in the same chunk
+  const groups = []; for (const o of ops) { const id = (o.phrase_id || (o.row && o.row.id) || o.lego_id || '').split(':').pop(); const lid = id.slice(0, 8)
+    if (o.op === 'audio.link') groups[groups.length - 1].ops.push(o); else if (groups.length && groups[groups.length - 1].lid === lid) groups[groups.length - 1].ops.push(o); else groups.push({ lid, ops: [o] }) }
+  const chunks = [[]]; for (const g of groups) { if (chunks[chunks.length - 1].length + g.ops.length > 90) chunks.push([]); chunks[chunks.length - 1].push(...g.ops) }
+  chunks.forEach((ch, i) => W(`batch/${c}-${i + 1}.json`, { ops: ch, reason: PURPOSE })); W(`batch/${c}.chunks.json`, chunks.length); W(`batch/${c}-skipped.json`, skip)
   console.log(`${c}: ${ops.length} ops; skipped ${skip.length}`, skip.map((s) => s.id + ':' + s.why).join(' | '))
 }
-async function dry(c) { const b = J(`batch/${c}.json`); const r = await post(`/api/production/${c}/edit-batch`, b); W(`dry/${c}.json`, r); console.log('dry', r.status, r.body.ok, r.body.code || '', r.body.error || '', JSON.stringify(r.body.errors || r.body.problems || '').slice(0, 1500)) }
-function apply(c) {
-  const b = J(`batch/${c}.json`); const tmp = path.join(process.env.CS_SCRATCH || '/tmp', `b321-${c}.json`); fs.writeFileSync(tmp, JSON.stringify({ ...b, apply: true }))
+async function dry(c) { for (let i = 1; i <= J(`batch/${c}.chunks.json`); i++) { const b = J(`batch/${c}-${i}.json`); const r = await post(`/api/production/${c}/edit-batch`, b); W(`dry/${c}-${i}.json`, r); if (!(r.status === 200 && r.body.ok)) process.exitCode = 1; console.log('dry', i, b.ops.length, r.status, r.body.ok, r.body.code || '', r.body.error || '', JSON.stringify(r.body.errors || r.body.problems || '').slice(0, 1500)) } }
+function apply(c) { const n = J(`batch/${c}.chunks.json`); const only = process.argv[4] ? [+process.argv[4]] : [...Array(n).keys()].map((i) => i + 1); for (const i of only) applyOne(c, i) }
+function applyOne(c, i) {
+  const b = J(`batch/${c}-${i}.json`); const tmp = path.join(process.env.CS_SCRATCH || '/tmp', `b321-${c}-${i}.json`); fs.writeFileSync(tmp, JSON.stringify({ ...b, apply: true }))
   let out; try { out = execFileSync('node', [path.join(ROOT, 'tools/agent-admin/call.cjs'), '--key', 'kai', '--agent', AGENT, 'POST', `/api/admin/course-edit/${c}/edit-batch`, '--body-file', tmp], { encoding: 'utf8', maxBuffer: 64 << 20 }) } catch (e) { out = String(e.stdout || '{}') }
-  const r = JSON.parse(out.slice(out.indexOf('{'))); W(`applied/${c}.json`, r); console.log('apply ok=', r.ok, 'event', r.event_id, 'undo', r.undo_file, r.error || '')
+  const r = JSON.parse(out.slice(out.indexOf('{'))); W(`applied/${c}-${i}.json`, r); if (!r.ok) process.exitCode = 1; console.log('apply', i, 'ok=', r.ok, 'event', r.event_id, 'undo', r.undo_file, r.error || '')
 }
 async function readback(c) {
   const { execFileSync: ex } = require('child_process')

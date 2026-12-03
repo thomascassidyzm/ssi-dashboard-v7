@@ -1,0 +1,531 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0451L01U02",
+   "set": {
+    "known_text": "she asked what they wanted",
+    "target_text": "سَأَلَتْ ما أَرادوا",
+    "target_text_roman": "sa'alat maa araadoo"
+   },
+   "expect": {
+    "known_text": "she asked what they know",
+    "target_text": "سَأَلَتْ ما يَعْرِفونَ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U02",
+   "slot": "known",
+   "audio_id": "80c4ba9c-61db-4c9e-9907-433bf1d09efb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U02",
+   "slot": "target1",
+   "audio_id": "471548f0-8e00-4bd9-9ed4-8a0fdecfd906"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U02",
+   "slot": "target2",
+   "audio_id": "e9240fcb-c712-42b6-9b37-1f90846fdc5c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0451L01U04",
+   "set": {
+    "known_text": "they said what they wanted",
+    "target_text": "قالوا ما أَرادوا",
+    "target_text_roman": "qaaloo maa araadoo"
+   },
+   "expect": {
+    "known_text": "why ask what they want?",
+    "target_text": "لِماذا نَسْأَلُ ما يُريدونَ؟"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U04",
+   "slot": "known",
+   "audio_id": "f1412345-e8e5-4b46-9133-6f09a3ab3cc0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U04",
+   "slot": "target1",
+   "audio_id": "2cf08143-25b3-460a-9b8c-ae960a44e8d2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U04",
+   "slot": "target2",
+   "audio_id": "7f06534a-c40f-4bc2-b421-b957738df898"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0451L01U05",
+   "set": {
+    "known_text": "she wonders what they wanted",
+    "target_text": "تَسْأَلُ ما أَرادوا",
+    "target_text_roman": "tas'alu maa araadoo"
+   },
+   "expect": {
+    "known_text": "she wonders what they think",
+    "target_text": "تَسْأَلُ ما يَظُنّونَ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U05",
+   "slot": "known",
+   "audio_id": "cfccad26-2d18-41dc-9939-8a6ac68df562"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U05",
+   "slot": "target1",
+   "audio_id": "aede23bf-c2a9-4719-a1cd-cac53a642e33"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U05",
+   "slot": "target2",
+   "audio_id": "f7aa2c96-2cde-4b1f-b4c0-44c34d0d0d68"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0451L01U06",
+    "seed_number": 451,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "I know what they wanted",
+    "target_text": "أَعْرِفُ ما أَرادوا",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "a'rifu maa araadoo",
+    "introduce": true,
+    "word_count": 19,
+    "lego_count": 3,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U06",
+   "slot": "known",
+   "audio_id": "0a9c64f0-9d42-432d-8721-a892d8609e95"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U06",
+   "slot": "target1",
+   "audio_id": "bd847f9a-ef06-42e5-8641-3a4b9f7ba839"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U06",
+   "slot": "target2",
+   "audio_id": "86503b41-5f26-4768-baa5-6dbf9bee6520"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0451L01U07",
+    "seed_number": 451,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "she said what they wanted",
+    "target_text": "قالَتْ ما أَرادوا",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "qaalat maa araadoo",
+    "introduce": true,
+    "word_count": 17,
+    "lego_count": 3,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U07",
+   "slot": "known",
+   "audio_id": "bd467f03-e70b-40a4-a644-6165757b759c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U07",
+   "slot": "target1",
+   "audio_id": "28dd72a8-d775-482e-af01-04f8b875dfe6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0451L01U07",
+   "slot": "target2",
+   "audio_id": "f655f52a-1a5b-43f0-8635-3fea420d699b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0627L01U02",
+   "set": {
+    "known_text": "he said your coffee is ready",
+    "target_text": "قالَ إِنَّ قَهْوَتَكَ جاهِزَةٌ",
+    "target_text_roman": "qaala inna qahwataka jaahizatun"
+   },
+   "expect": {
+    "known_text": "he said it's not ready",
+    "target_text": "قالَ إِنَّها لَيْسَتْ جاهِزَةً"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U02",
+   "slot": "known",
+   "audio_id": "5594fdca-07f7-46f2-91de-261720e6133e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U02",
+   "slot": "target1",
+   "audio_id": "c35ccbb3-9349-4c90-bb1a-0b8ae5c589be"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U02",
+   "slot": "target2",
+   "audio_id": "01ad267a-c1d7-4b9a-9804-3fb94d40c5e0"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0627L01U04",
+   "set": {
+    "known_text": "do you know if your coffee is ready?",
+    "target_text": "هَلْ تَعْرِفُ إِنْ كانَتْ قَهْوَتُكَ جاهِزَةً؟",
+    "target_text_roman": "hal ta'rifu in kaanat qahwatuka jaahizatan?"
+   },
+   "expect": {
+    "known_text": "do you know if it's ready?",
+    "target_text": "هَلْ تَعْرِفُ إِنْ كانَتْ جاهِزَةً؟"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U04",
+   "slot": "known",
+   "audio_id": "fa1dae96-2c74-4217-b228-b5f9b0ebf428"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U04",
+   "slot": "target1",
+   "audio_id": "3896ab2f-8165-4532-bf4c-183337ed89c6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U04",
+   "slot": "target2",
+   "audio_id": "754f615b-e09d-4abe-a0e8-308fc27e0b2d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0627L01U05",
+   "set": {
+    "known_text": "I said your coffee is ready",
+    "target_text": "قُلْتُ إِنَّ قَهْوَتَكَ جاهِزَةٌ",
+    "target_text_roman": "qultu inna qahwataka jaahizatun"
+   },
+   "expect": {
+    "known_text": "I said it was ready",
+    "target_text": "قُلْتُ إِنَّها جاهِزَةٌ"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U05",
+   "slot": "known",
+   "audio_id": "c9565f72-2b19-47d7-803f-899a542591a9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U05",
+   "slot": "target1",
+   "audio_id": "5bc898b7-7681-4ace-ba61-b9f2c7db1ef1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U05",
+   "slot": "target2",
+   "audio_id": "f833093a-3078-463d-ba3e-b2383224fe06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0627L01U07",
+    "seed_number": 627,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "is your coffee ready?",
+    "target_text": "هَلْ قَهْوَتُكَ جاهِزَةٌ؟",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "hal qahwatuka jaahizatun?",
+    "introduce": true,
+    "word_count": 25,
+    "lego_count": 3,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U07",
+   "slot": "known",
+   "audio_id": "acf61006-50f0-4878-a47f-1b6618d430ad"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U07",
+   "slot": "target1",
+   "audio_id": "12a7ed01-c7d2-47b0-9fc7-9e13a5182073"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0627L01U07",
+   "slot": "target2",
+   "audio_id": "eacca665-801e-4638-a260-0b7321844bd6"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0630L01U01",
+   "set": {
+    "known_text": "can I have your coffee?",
+    "target_text": "هَلْ يُمْكِنُني الحُصولُ عَلى قَهْوَتِكَ؟",
+    "target_text_roman": "hal yumkinunee al-husoolu 'alaa qahwatika?"
+   },
+   "expect": {
+    "known_text": "can I speak Arabic?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَتَكَلَّمَ العَرَبِيَّةَ؟"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U01",
+   "slot": "known",
+   "audio_id": "dc3edab3-835b-4483-9787-b01863f518b3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U01",
+   "slot": "target1",
+   "audio_id": "8d63d9f9-6306-415d-833e-2f1b1e500e2b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U01",
+   "slot": "target2",
+   "audio_id": "5305964d-2f40-48e1-804b-3a84e7a9f110"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0630L01U03",
+   "set": {
+    "known_text": "can I have more time?",
+    "target_text": "هَلْ يُمْكِنُني الحُصولُ عَلى وَقْتٍ أَكْثَرَ؟",
+    "target_text_roman": "hal yumkinunee al-husoolu 'alaa waqtin akthara?"
+   },
+   "expect": {
+    "known_text": "can I learn something?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَتَعَلَّمَ شَيْئاً؟"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U03",
+   "slot": "known",
+   "audio_id": "b15e7689-4d27-483a-ac97-3d4b05f20480"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U03",
+   "slot": "target1",
+   "audio_id": "9b3bcbd9-3409-4b23-a18b-a14817e20bdc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U03",
+   "slot": "target2",
+   "audio_id": "7853c2f9-0022-4c1c-9412-d7e51ca043f7"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0630L01U04",
+   "set": {
+    "known_text": "can I have a coffee?",
+    "target_text": "هَلْ يُمْكِنُني الحُصولُ عَلى قَهْوَةٍ؟",
+    "target_text_roman": "hal yumkinunee al-husoolu 'alaa qahwatin?"
+   },
+   "expect": {
+    "known_text": "she said can I try?",
+    "target_text": "قالَتْ هَلْ يُمْكِنُني أَنْ أُحاوِلَ؟"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U04",
+   "slot": "known",
+   "audio_id": "4cbf6b77-57d1-4ef4-8e3c-0faf9b0726aa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U04",
+   "slot": "target1",
+   "audio_id": "dec7de0b-7702-4f04-b65c-3f2af1ce5d72"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U04",
+   "slot": "target2",
+   "audio_id": "7b9a7093-db14-49f1-9ea8-fca8e54148da"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0630L01U06",
+    "seed_number": 630,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "can I have a coffee please?",
+    "target_text": "هَلْ يُمْكِنُني الحُصولُ عَلى قَهْوَةٍ مِنْ فَضْلِكَ؟",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "hal yumkinunee al-husoolu 'alaa qahwatin min fadlika?",
+    "introduce": true,
+    "word_count": 53,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U06",
+   "slot": "known",
+   "audio_id": "9d0bbd8d-e0a4-448d-b6a1-56af189a5920"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U06",
+   "slot": "target1",
+   "audio_id": "39d36915-b1b0-45aa-b316-c035223a7013"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U06",
+   "slot": "target2",
+   "audio_id": "7a37e222-0779-4f7b-bd57-a7eed907da37"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0630L01U07",
+    "seed_number": 630,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "I think I can have more time",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُني الحُصولُ عَلى وَقْتٍ أَكْثَرَ",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "azunnu annahu yumkinunee al-husoolu 'alaa waqtin akthara",
+    "introduce": true,
+    "word_count": 56,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U07",
+   "slot": "known",
+   "audio_id": "85902bfc-c9d5-403f-ad79-3f7a0a9b2b65"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U07",
+   "slot": "target1",
+   "audio_id": "7e1327e3-d3d2-42a5-8969-4b6fe9597f79"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ara_for_eng:S0630L01U07",
+   "slot": "target2",
+   "audio_id": "e1e4331f-0031-43ae-bac1-18753b8ff6ea"
+  }
+ ],
+ "reason": "cs #321 card 7 baskets + 50% full-form (Kai YES 3 Dec 10:48Z, #310·AO plan d/1e29786c)"
+}
