@@ -27,6 +27,18 @@ RUN (from a Kai-seat conversation, in a Popty checkout; CS_CONV_TOKEN is that co
   APPROVAL='kai:2026-12-02:cym_n_for_eng health pod English re-voice after the #864 recast (Kai grant 12:32Z)' \\
     python3 ops/health-pod-english-revoice/revoice.py            # plan only: lines, voices, characters
   APPROVAL=... python3 ops/health-pod-english-revoice/revoice.py --go
+APPROVED REWORDINGS (cs #404·AO, 3 Dec): #917·AN applied the recast's Welsh words only. The 14 North English items Aran
+approved on /d/86119c23 cannot be applied by pod.line.text (WORDS_CHANGED) and pod.line.words needs a clip of the new words,
+so THIS run makes that clip. Pass them as --reworded <file>, a JSON list of {"id": "<pod line id>", "old": "<live English
+the item expects>", "new": "<approved English>"}. Per item: the live known_text must equal "old" (whitespace-trimmed) — any
+other text (already changed, or the item misread) is HELD, logged, and not rendered. A passing item renders "new" with
+podSentenceId (the route picks the character's stand-in voice; it does not check the words against the line), the
+answer's voiceId must be the stand-in, then edit-batch pod.line.words {set: {known_text: new}, clips: {known_audio_id}}
+is dry-run and applied (the door refuses CLIP_TEXT_MISMATCH / CLIP_VOICE_MISMATCH itself; the pod is HELD, which the
+op requires). --go REFUSES without --reworded: rendering those lines from the live text would spend characters on the
+OLD words. The ceiling is recomputed with the new words. Before every line the run reads Popty's DB load gate
+(GET :3470/health -> dbLoadGate.level) and waits while it is not green (bounded: --gate-wait-min, default 30, then stops).
+
 Log (one JSON line per line, resumable — a line already linked is skipped): $REVOICE_LOG or
   ~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/run.jsonl
 """
@@ -51,6 +63,8 @@ def arg(name, default=None):
 GO = '--go' in sys.argv
 MAX_CHARS = int(arg('--max-chars', 17500))
 DRY_N = min(int(arg('--dry', 30)), 60)
+REWORDED_FILE = arg('--reworded')
+GATE_WAIT_MIN = int(arg('--gate-wait-min', 30))
 TOKEN, APPROVAL = os.environ.get('CS_CONV_TOKEN', ''), os.environ.get('APPROVAL', '')
 
 def call(method, url, body=None, headers=None, timeout=180):
@@ -64,6 +78,18 @@ def call(method, url, body=None, headers=None, timeout=180):
         except Exception: return e.code, {}
 
 bare = lambda v: str(v or '').replace('cartesia_', '')
+norm = lambda t: ' '.join(str(t or '').split())
+
+def gate_ok():
+    """Popty's live-DB load gate: True when green; waits (bounded) while it is not; False = stop."""
+    waited = 0
+    while True:
+        st, h = call('GET', f'{POPTY}/health', timeout=30)
+        level = ((h or {}).get('dbLoadGate') or {}).get('level') if st == 200 else None
+        if level == 'green': return True
+        if waited >= GATE_WAIT_MIN * 60:
+            print(f'STOP: load gate {level!r} (http {st}) for {GATE_WAIT_MIN} min — nothing more sent'); return False
+        print(f'load gate {level!r} (http {st}) — waiting 30 s'); time.sleep(30); waited += 30
 
 def main():
     if not APPROVAL.startswith('kai:') or not TOKEN:
@@ -78,7 +104,26 @@ def main():
     if st != 200: sys.exit(f'pod read failed {st}: {pod}')
     lines = sorted(pod['sentences'], key=lambda x: x['global_order'])
     reworded = [x for x in lines if x['id'] in base and (x.get('known_text') or '') != (base[x['id']]['known_text'] or '')]
-    todo = [x for x in lines if x['speaker'] in RECAST or x in reworded]
+    if GO and not REWORDED_FILE:
+        sys.exit('REFUSED: --go needs --reworded <file> (the approved North English items); without it those lines render their OLD words.')
+    approved, held = {}, []
+    if REWORDED_FILE:
+        items = json.load(open(REWORDED_FILE))
+        by_id = {x['id']: x for x in lines}
+        for it in items:
+            x = by_id.get(it['id'])
+            if not it['id'].startswith(f'{COURSE}:{POD_SLUG}:'): held.append((it, 'not a North health line'))
+            elif x is None: held.append((it, 'no such live line'))
+            elif norm(x['known_text']) != norm(it['old']): held.append((it, f'live English is {x["known_text"]!r}, not the expected old words'))
+            elif not norm(it['new']) or norm(it['new']) == norm(it['old']): held.append((it, 'new words empty or unchanged'))
+            else: approved[it['id']] = it['new']
+        print(f'approved rewordings: {len(items)} in file, {len(approved)} pass the live pre-check, {len(held)} HELD')
+        for it, why in held: print(f'  HELD {it["id"]}: {why}')
+        for i, new in approved.items(): print(f'  NEW  {i}: {by_id[i]["known_text"]!r} -> {new!r}')
+        # the run renders the approved words; nothing else about the line changes
+        lines = [dict(x, known_text=approved[x['id']], old_known_text=x['known_text'], reworded=True) if x['id'] in approved else x for x in lines]
+    held_ids = {it['id'] for it, _ in held}
+    todo = [x for x in lines if x['id'] not in held_ids and (x['speaker'] in RECAST or x['id'] in {r['id'] for r in reworded} or x.get('reworded'))]
     unknown = [x for x in todo if x['speaker'] not in SEX]
     if unknown: sys.exit(f'speaker with no stand-in sex: {sorted({x["speaker"] for x in unknown})} — stop')
     done = set()
@@ -94,20 +139,22 @@ def main():
     print(f'characters (upper bound; a line whose words are already a clip in its voice is a free library link): {chars} total {total}')
     print(f'reworded since baseline ({len(reworded)}):')
     for x in reworded: print(f'  {x["id"]} {x["speaker"]}: {base[x["id"]]["known_text"]!r} -> {x["known_text"]!r}')
-    if len(reworded) == 0: print('  NONE — has #893·AN landed? Its reworded lines would render with their OLD words. Check before --go.')
+    if len(reworded) == 0 and not approved: print('  NONE — #917·AN applied Welsh only; pass the approved English as --reworded <file>.')
     if total > MAX_CHARS: sys.exit(f'STOP: {total} characters is over the {MAX_CHARS} grant ceiling. Nothing rendered.')
 
-    sample = [x for x in todo if x in reworded] + [x for x in todo if x not in reworded]
+    first = lambda x: x.get('reworded') or x['id'] in {r['id'] for r in reworded}
+    sample = [x for x in todo if first(x)] + [x for x in todo if not first(x)]
     picked, seen = [], {}
     for x in sample:  # reworded first, then a spread across both characters
         if len(picked) >= DRY_N: break
-        if x in reworded or seen.get(x['speaker'], 0) < DRY_N // 2:
+        if first(x) or seen.get(x['speaker'], 0) < DRY_N // 2:
             picked.append(x); seen[x['speaker']] = seen.get(x['speaker'], 0) + 1
     would = 0
     for x in picked:
         st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
                      'purpose': PURPOSE, 'approval': APPROVAL, 'dryRun': True}, auth)
         if st != 200 or not r.get('ok'): sys.exit(f'DRY RUN REFUSED on {x["id"]} ({st}): {json.dumps(r)[:600]} — stop, render nothing')
+        if r.get('voiceId') and bare(r.get('voiceId')) != bare(VOICE[SEX[x['speaker']]]): sys.exit(f'DRY RUN on {x["id"]} names voice {r.get("voiceId")}, expected {VOICE[SEX[x["speaker"]]]} — stop, render nothing')
         would += r.get('wouldSpendChars') or 0
     print(f'dry run ok on {len(picked)} lines, wouldSpendChars {would}')
     if not GO: print('plan only — add --go to render'); return
@@ -118,12 +165,31 @@ def main():
     for x in todo:
         want = VOICE[SEX[x['speaker']]]
         rec = {'id': x['id'], 'speaker': x['speaker'], 'text': x['known_text'], 'expectVoice': want, 'old': x.get('known_audio_id')}
+        if x.get('reworded'): rec.update({'reworded': True, 'oldText': x['old_known_text']})
+        if not gate_ok(): rec['stop'] = 'load gate'; log.write(json.dumps(rec) + '\n'); log.flush(); break
         st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
                      'purpose': PURPOSE, 'approval': APPROVAL, 'job': '#900·AN'}, auth)
         rec.update({'render_status': st, 'source': r.get('source'), 'charsSpent': r.get('charsSpent'), 'audioId': r.get('audioId'), 'code': r.get('code'), 'err': (r.get('error') or '')[:500]})
         if st != 200 or not r.get('ok') or not r.get('audioId'):
             log.write(json.dumps(rec) + '\n'); log.flush(); print('REFUSED — the answer, not retried:', json.dumps(r)); break
         spent[x['speaker']] = spent.get(x['speaker'], 0) + (r.get('charsSpent') or 0)
+        if x.get('reworded'):
+            # NEW WORDS: pod.line.words carries the clip of the new words onto the line (make before break).
+            if bare(r.get('voiceId')) != bare(want):
+                rec.update({'voiceId': r.get('voiceId'), 'stop': 'wrong or unknown voice — not linked'}); log.write(json.dumps(rec) + '\n'); log.flush()
+                print(f'STOP: {x["id"]} clip {r["audioId"]} is {r.get("voiceId")}, expected {want}; not linked'); break
+            op = {'op': 'pod.line.words', 'line_id': x['id'], 'set': {'known_text': x['known_text']}, 'clips': {'known_audio_id': r['audioId']}}
+            st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op]}, auth)
+            if st != 200 or d.get('error') or d.get('ok') is False:
+                rec.update({'link_status': st, 'words_dry': d, 'stop': 'pod.line.words dry run refused — not applied'}); log.write(json.dumps(rec, default=str) + '\n'); log.flush()
+                print(f'STOP: pod.line.words dry run refused on {x["id"]} ({st}): {json.dumps(d, default=str)[:600]}'); break
+            st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op], 'apply': True}, auth)
+            ok = st == 200 and d.get('applied') is True
+            rec.update({'link_status': st, 'linked': ok, 'voiceId': r.get('voiceId'), 'words_event': d.get('event_id') or d.get('eventId'), 'undo_file': d.get('undo_file'), 'link_err': (d.get('error') or '')[:300]})
+            log.write(json.dumps(rec, default=str) + '\n'); log.flush()
+            print(json.dumps({k: rec.get(k) for k in ('id', 'speaker', 'reworded', 'source', 'charsSpent', 'audioId', 'linked')}))
+            if not ok: print('pod.line.words APPLY FAILED — stop:', json.dumps(d, default=str)[:600]); break
+            time.sleep(0.2); continue
         link = {'podSentenceId': x['id'], 'role': 'known', 'audioId': r['audioId']}
         if x.get('known_audio_id'):
             if x['known_audio_id'] == r['audioId']: rec.update({'linked': True, 'note': 'already the slot clip'}); log.write(json.dumps(rec) + '\n'); log.flush(); continue
