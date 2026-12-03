@@ -18,3 +18,8 @@ Order (rows first, then audio — the record-after-rows rule, cs #56):
    `dryrun-1-azure-intro-refused.jsonl`: the first dry run (VOICE_NOT_CAST, then Popty restarted mid-run).
 6. `link.py dry|real` → /link-clip fill-only for known/target clips; intros bind themselves (legoId).
 Undo: post `undo_ops` from `undo/batch-*.apply.json` back to the same door; a link's undo is the same link with audioId null.
+7. `deliver.py table results.md` (published for Kai: d/8191145d) and `deliver.py listen <clipdir> <spec>` → `listening-spec.json`
+   → `clip-page.cjs` (d/8f2e5409, 38 rendered clips, UNHEARD). Plain page, not review mode: clip-page's review mode is refused
+   by /api/review-page since signed file urls start /k/… (3 Dec).
+Result 3 Dec: 941 chars, 38 recorded + 11 library, 29 intros bound, 20 slots linked (ev 36c1f932). Silent: S0041L01 known
+我感觉 and S0254L01 known 从早上 (EXISTS_IN_LANGUAGE — only Azure/xAI takes in zho; needs a re-record grant). Held: 1.l03.
