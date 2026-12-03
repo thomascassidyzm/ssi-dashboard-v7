@@ -2,6 +2,7 @@
 """READ-ONLY, files only (cs #304·AO). No database access: reads script-view dumps written by ../silent-fill-694/dump-course.py.
   plan.py plan <dumpdir> <out slots.json>      list card 1's empty slots (Kai YES 3 Dec 10:01Z, d/4555de7f)
   plan.py precheck <dumpdir> <slots.json>      re-read a FRESH dump before a write batch; hold what moved
+  plan.py hold <course> <slots.json> <reason> <row...>   hold named rows (card 3, Kai 3 Dec: reworded/deleted there)
 Why not ../silent-fill-694/plan.py: its course list is fixed (deu/zho/spa_for_eng are not in it) and it needs #447's reports.
 Played row = the #482/#694 definition (a new LEGO's lego_debut/build/use phrase) PLUS the rows card 1 names by id.
 Scope (the brief): target1/target2 empty slots; deu_for_eng seeds 1-300 only (seeds above are LISTED, held out_of_scope).
@@ -53,3 +54,8 @@ elif mode == 'precheck':
         else: continue
         n[x['held_job'][0]] += 1
     json.dump(slots, open(OUT, 'w'), ensure_ascii=False, indent=0); print('precheck: held now', dict(n) or 0)
+elif mode == 'hold':   # plan.py hold <course> <slots.json> <reason> <row...>: hold named rows (e.g. card 3 will reword/delete them)
+    course, reason, ids = D, sys.argv[4], set(sys.argv[5:]); slots = json.load(open(OUT)); n = 0
+    for x in slots:
+        if x['course'] == course and x['row'] in ids and not x['held_job']: x['held_job'] = [reason]; n += 1
+    json.dump(slots, open(OUT, 'w'), ensure_ascii=False, indent=0); print('held', n, 'slots')
