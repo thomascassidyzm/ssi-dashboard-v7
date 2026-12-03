@@ -1,0 +1,102 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0228L02",
+   "set": {
+    "is_new": true
+   },
+   "expect": {
+    "is_new": false,
+    "target_text": "يمارس",
+    "known_text": "he practises"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_for_eng:S0228L01U05",
+   "expect": {
+    "known_text": "that man has just started to practise speaking",
+    "target_text": "ذٰلك الرجل بدأ للتو يمارس التكلم",
+    "lego_index": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0228L02U05",
+    "seed_number": 228,
+    "lego_index": 2,
+    "position": 8,
+    "known_text": "that man has just started to practise speaking",
+    "target_text": "ذٰلك الرجل بدأ للتو يمارس التكلم",
+    "word_count": 32,
+    "lego_count": 8,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "why": "P26/P25: copy sat under a not-new LEGO, never played",
+     "format": "build_use",
+     "moved_by": "cs #316 card 6 untaught words (plan cs #309·AO d/c919d35c, Kai YES 3 Dec 10:40Z)",
+     "scored_at": "2026-02-25T01:36:37.899Z",
+     "moved_from": "S0228L01U05"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "fb678bf5-44b3-491f-aa5d-9e8731ee05d3",
+    "target1_audio_id": "7cb9a417-7119-40ad-ad90-e108279aadf2",
+    "target2_audio_id": "e552b653-4a7a-498d-95f5-980646e92a89",
+    "qa_checked": null,
+    "target1_duration_ms": 5136,
+    "target2_duration_ms": 4176,
+    "lego_id": "S0228L02",
+    "target_text_roman": "dhaalika ar-rajulu bada'a lillatww yumarrisu at-takalluma",
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ara_for_eng:S0228L01U06",
+    "course_code": "ara_for_eng",
+    "seed_number": 228,
+    "lego_index": 1,
+    "lego_id": "S0228L01",
+    "position": 10,
+    "known_text": "that man has just started here",
+    "target_text": "ذٰلِكَ الرَّجُلُ بَدَأَ لِلتَّوِّ هُنا",
+    "target_text_roman": "dhaalika ar-rajulu bada'a lit-tawwi hunaa",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #316 card 6 untaught words (plan cs #309·AO d/c919d35c, Kai YES 3 Dec 10:40Z)",
+     "keeps_floor_of": "S0228L01 after S0228L01U05 moved to S0228L02"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "word_count": 38,
+    "lego_count": 1
+   }
+  }
+ ],
+ "reason": "cs #316 card 6 untaught words (plan cs #309·AO d/c919d35c, Kai YES 3 Dec 10:40Z): B seed 228 debut of S0228L02 + seed-sentence move + one L01 row"
+}
