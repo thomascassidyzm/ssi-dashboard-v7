@@ -9,7 +9,11 @@ dry = sys.argv[1] == 'dry'
 links = []
 for line in open(os.path.join(HERE, 'renders.jsonl')):
     r = json.loads(line); it, res = r['item'], r['res']
-    if it['role'] == 'presentation' or not res.get('audioId'): continue
+    if it['role'] == 'presentation': continue
+    # EXISTS_IN_LANGUAGE target slots are NOT linked to the other courses' Azure takes: /link-clip refuses them VOICE_MISMATCH
+    # (the spa_for_zho target cast is Cartesia b738fa95 / 21c2f7ab; undo/link-dry-attempt1/). They stay empty and are reported;
+    # a Cartesia take needs a re-record grant (Kai's token from his own seat).
+    if not res.get('audioId'): continue
     k = {'legoId': it['legoId']} if it.get('legoId') else {'phraseId': 'spa_for_zho:' + it['phraseId']}
     links.append({**k, 'role': it['role'], 'audioId': res['audioId']})
 def gate_ok():

@@ -20,6 +20,7 @@ out = open(outp, 'a'); tot = 0
 for n, it in enumerate(items):
     k = (it.get('legoId') or it.get('phraseId'), it['role'])
     if k in done: continue
+    if not dry and tot > 16000: print('STOP: 16,000-char ceiling (priced ~15.5k)', flush=True); break
     if n % 25 == 0:
         for _ in range(60):
             if gate_ok(): break
