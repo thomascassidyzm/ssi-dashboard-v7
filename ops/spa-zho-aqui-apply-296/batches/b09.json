@@ -1,0 +1,1217 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0260L01U05",
+  "set": {
+   "target_text": "no tengo la más mínima idea de eso antes",
+   "decomposition": [
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": "no",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " tengo",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " la",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " más",
+     "isGhost": true
+    },
+    {
+     "known": "我一点都不知道",
+     "legoId": "S0260L01",
+     "target": " mínima",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "主意",
+     "legoId": "S0259L01",
+     "target": " idea",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以前一点都不知道",
+   "target_text": "no tengo la más mínima idea de eso antes aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0261L01U02",
+  "set": {
+   "target_text": "pensé que podría ser algo importante",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "可能是件重要的事",
+     "legoId": "S0261L01",
+     "target": " podría ser algo importante",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为它可能是件重要的事",
+   "target_text": "pensé que podría ser algo importante aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0262L01U01",
+  "set": {
+   "target_text": "¿estabas hablando con ese hombre ayer?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿",
+     "isGhost": true
+    },
+    {
+     "known": "昨天在说话",
+     "legoId": "S0262L01",
+     "target": "estabas hablando",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " con",
+     "isGhost": true
+    },
+    {
+     "known": "那个男人",
+     "legoId": "S0226L01",
+     "target": " ese hombre",
+     "isGhost": false
+    },
+    {
+     "known": "昨天",
+     "legoId": "S0030L02",
+     "target": " ayer",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你昨天在跟那个男人说话吗",
+   "target_text": "estabas hablando con ese hombre ayer aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0262L01U02",
+  "set": {
+   "target_text": "pensé que estabas hablando ayer",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "昨天在说话",
+     "legoId": "S0262L01",
+     "target": " estabas hablando",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "昨天",
+     "legoId": "S0030L02",
+     "target": " ayer",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为你昨天在说话",
+   "target_text": "pensé que estabas hablando ayer aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0262L01U05",
+  "set": {
+   "target_text": "¿estabas hablando conmigo ayer?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿",
+     "isGhost": true
+    },
+    {
+     "known": "昨天在说话",
+     "legoId": "S0262L01",
+     "target": "estabas hablando",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "和我",
+     "legoId": "S0015L03",
+     "target": " conmigo",
+     "isGhost": false
+    },
+    {
+     "known": "昨天",
+     "legoId": "S0030L02",
+     "target": " ayer",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你昨天在跟我说话吗",
+   "target_text": "estabas hablando conmigo ayer aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0262L02U01",
+  "set": {
+   "target_text": "¿quién era ese hombre con quien estabas hablando ayer?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿quién",
+     "isGhost": true
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "那个男人",
+     "legoId": "S0226L01",
+     "target": " ese hombre",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " con",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " quien",
+     "isGhost": true
+    },
+    {
+     "known": "昨天在说话",
+     "legoId": "S0262L01",
+     "target": " estabas hablando",
+     "isGhost": false
+    },
+    {
+     "known": "昨天",
+     "legoId": "S0030L02",
+     "target": " ayer",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你昨天在跟哪个男人说话？",
+   "target_text": "¿quién era ese hombre con quien estabas hablando ayer aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0263L01U01",
+  "set": {
+   "target_text": "no sé a quién te refieres",
+   "decomposition": [
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": "no",
+     "isGhost": false
+    },
+    {
+     "known": "我知道",
+     "legoId": "S0059L01",
+     "target": " sé",
+     "isGhost": false
+    },
+    {
+     "known": "给",
+     "legoId": "S0052L06",
+     "target": " a",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " quién",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " te",
+     "isGhost": true
+    },
+    {
+     "known": "谁",
+     "legoId": "S0263L01",
+     "target": " refieres",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我不知道你指的是谁",
+   "target_text": "no sé a quién te refieres aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0264L01U01",
+  "set": {
+   "target_text": "conozco a un hombre viejo",
+   "decomposition": [
+    {
+     "known": "我认识一个",
+     "legoId": "S0229L01",
+     "target": "conozco a un",
+     "isGhost": false
+    },
+    {
+     "known": "老",
+     "legoId": "S0264L01",
+     "target": " hombre viejo",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我认识一个老人",
+   "target_text": "conozco a un hombre viejo aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0265L01U01",
+  "set": {
+   "target_text": "conozco a un amigo",
+   "decomposition": [
+    {
+     "known": "我认识一个",
+     "legoId": "S0229L01",
+     "target": "conozco a un",
+     "isGhost": false
+    },
+    {
+     "known": "朋友那个",
+     "legoId": "S0265L01",
+     "target": " amigo",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我认识一个朋友",
+   "target_text": "conozco a un amigo aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0265L01U02",
+  "set": {
+   "target_text": "pensé que ese era un amigo bastante bueno",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " ese",
+     "isGhost": true
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "朋友那个",
+     "legoId": "S0265L01",
+     "target": " amigo",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "挺好的",
+     "legoId": "S0246L01",
+     "target": " bastante",
+     "isGhost": false
+    },
+    {
+     "known": "好事",
+     "legoId": "S0047L02",
+     "target": " bueno",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为那是我的朋友",
+   "target_text": "pensé que ese era un amigo bastante bueno aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0265L01U03",
+  "set": {
+   "target_text": "ese amigo era bastante bueno",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "ese",
+     "isGhost": true
+    },
+    {
+     "known": "朋友那个",
+     "legoId": "S0265L01",
+     "target": " amigo",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "挺好的",
+     "legoId": "S0246L01",
+     "target": " bastante",
+     "isGhost": false
+    },
+    {
+     "known": "好事",
+     "legoId": "S0047L02",
+     "target": " bueno",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那个朋友很好",
+   "target_text": "ese amigo era bastante bueno aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0266L01U01",
+  "set": {
+   "target_text": "era un viejo amigo de mi padre",
+   "decomposition": [
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": "era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "父亲的老朋友",
+     "legoId": "S0266L01",
+     "target": " viejo amigo de mi padre",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "他是我父亲的老朋友",
+   "target_text": "era un viejo amigo de mi padre aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0266L01U02",
+  "set": {
+   "target_text": "pensé que era un viejo amigo de mi padre",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "父亲的老朋友",
+     "legoId": "S0266L01",
+     "target": " viejo amigo de mi padre",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为他是我父亲的老朋友",
+   "target_text": "pensé que era un viejo amigo de mi padre aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0266L01U04",
+  "set": {
+   "target_text": "era un viejo amigo de mi padre desde antes",
+   "decomposition": [
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": "era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "父亲的老朋友",
+     "legoId": "S0266L01",
+     "target": " viejo amigo de mi padre",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "自从",
+     "legoId": "S0145L02",
+     "target": " desde",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "他以前是我父亲的老朋友",
+   "target_text": "era un viejo amigo de mi padre desde antes aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0266L01U05",
+  "set": {
+   "target_text": "ese viejo amigo de mi padre era bastante bueno",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "ese",
+     "isGhost": true
+    },
+    {
+     "known": "父亲的老朋友",
+     "legoId": "S0266L01",
+     "target": " viejo amigo de mi padre",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "挺好的",
+     "legoId": "S0246L01",
+     "target": " bastante",
+     "isGhost": false
+    },
+    {
+     "known": "好事",
+     "legoId": "S0047L02",
+     "target": " bueno",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我父亲的老朋友很好",
+   "target_text": "ese viejo amigo de mi padre era bastante bueno aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0267L01U01",
+  "set": {
+   "target_text": "¿has sabido de tu amigo?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿has",
+     "isGhost": true
+    },
+    {
+     "known": "朋友的消息",
+     "legoId": "S0267L01",
+     "target": " sabido",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "你的",
+     "legoId": "S0082L04",
+     "target": " tu",
+     "isGhost": false
+    },
+    {
+     "known": "朋友那个",
+     "legoId": "S0265L01",
+     "target": " amigo",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你有你朋友的消息吗",
+   "target_text": "¿has sabido de tu amigo aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0267L01U03",
+  "set": {
+   "target_text": "¿has sabido de ese amigo antes?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿has",
+     "isGhost": true
+    },
+    {
+     "known": "朋友的消息",
+     "legoId": "S0267L01",
+     "target": " sabido",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " ese",
+     "isGhost": true
+    },
+    {
+     "known": "朋友那个",
+     "legoId": "S0265L01",
+     "target": " amigo",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你有那个朋友的消息吗",
+   "target_text": "¿has sabido de ese amigo antes aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0267L01U05",
+  "set": {
+   "target_text": "¿has sabido de tu amigo desde antes?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿has",
+     "isGhost": true
+    },
+    {
+     "known": "朋友的消息",
+     "legoId": "S0267L01",
+     "target": " sabido",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "你的",
+     "legoId": "S0082L04",
+     "target": " tu",
+     "isGhost": false
+    },
+    {
+     "known": "朋友那个",
+     "legoId": "S0265L01",
+     "target": " amigo",
+     "isGhost": false
+    },
+    {
+     "known": "自从",
+     "legoId": "S0145L02",
+     "target": " desde",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你以前有你朋友的消息吗",
+   "target_text": "¿has sabido de tu amigo desde antes aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0268L01U02",
+  "set": {
+   "target_text": "pensé que ella me envió eso",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "她",
+     "legoId": "S0017L01",
+     "target": " ella",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " me",
+     "isGhost": true
+    },
+    {
+     "known": "给我发了",
+     "legoId": "S0268L01",
+     "target": " envió",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为她给我发了那个",
+   "target_text": "pensé que ella me envió eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0268L01U04",
+  "set": {
+   "target_text": "ella me envió eso antes",
+   "decomposition": [
+    {
+     "known": "她",
+     "legoId": "S0017L01",
+     "target": "ella",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " me",
+     "isGhost": true
+    },
+    {
+     "known": "给我发了",
+     "legoId": "S0268L01",
+     "target": " envió",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "她以前给我发了那个",
+   "target_text": "ella me envió eso antes aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0268L02U01",
+  "set": {
+   "target_text": "ella me envió dos correos",
+   "decomposition": [
+    {
+     "known": "她",
+     "legoId": "S0017L01",
+     "target": "ella",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " me",
+     "isGhost": true
+    },
+    {
+     "known": "给我发了",
+     "legoId": "S0268L01",
+     "target": " envió",
+     "isGhost": false
+    },
+    {
+     "known": "两",
+     "legoId": "S0216L04",
+     "target": " dos",
+     "isGhost": false
+    },
+    {
+     "known": "邮件",
+     "legoId": "S0268L02",
+     "target": " correos",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "她给我发了两封邮件",
+   "target_text": "ella me envió dos correos aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0268L02U02",
+  "set": {
+   "target_text": "pensé que ella me envió dos correos",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "她",
+     "legoId": "S0017L01",
+     "target": " ella",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " me",
+     "isGhost": true
+    },
+    {
+     "known": "给我发了",
+     "legoId": "S0268L01",
+     "target": " envió",
+     "isGhost": false
+    },
+    {
+     "known": "两",
+     "legoId": "S0216L04",
+     "target": " dos",
+     "isGhost": false
+    },
+    {
+     "known": "邮件",
+     "legoId": "S0268L02",
+     "target": " correos",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为她给我发了两封邮件",
+   "target_text": "pensé que ella me envió dos correos aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0268L02U03",
+  "set": {
+   "target_text": "¿me enviaste dos correos antes?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿me",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " enviaste",
+     "isGhost": true
+    },
+    {
+     "known": "两",
+     "legoId": "S0216L04",
+     "target": " dos",
+     "isGhost": false
+    },
+    {
+     "known": "邮件",
+     "legoId": "S0268L02",
+     "target": " correos",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你给我发了两封邮件吗？",
+   "target_text": "¿me enviaste dos correos antes aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0268L03U01",
+  "set": {
+   "target_text": "ella me envió dos correos la semana pasada",
+   "decomposition": [
+    {
+     "known": "她",
+     "legoId": "S0017L01",
+     "target": "ella",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " me",
+     "isGhost": true
+    },
+    {
+     "known": "给我发了",
+     "legoId": "S0268L01",
+     "target": " envió",
+     "isGhost": false
+    },
+    {
+     "known": "两",
+     "legoId": "S0216L04",
+     "target": " dos",
+     "isGhost": false
+    },
+    {
+     "known": "邮件",
+     "legoId": "S0268L02",
+     "target": " correos",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " la",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " semana",
+     "isGhost": true
+    },
+    {
+     "known": "上周",
+     "legoId": "S0268L03",
+     "target": " pasada",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "她上周给我发了两封邮件",
+   "target_text": "ella me envió dos correos la semana pasada aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0268L03U02",
+  "set": {
+   "target_text": "pensé que la semana pasada ella me envió eso",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " la",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " semana",
+     "isGhost": true
+    },
+    {
+     "known": "上周",
+     "legoId": "S0268L03",
+     "target": " pasada",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "她",
+     "legoId": "S0017L01",
+     "target": " ella",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " me",
+     "isGhost": true
+    },
+    {
+     "known": "给我发了",
+     "legoId": "S0268L01",
+     "target": " envió",
+     "isGhost": false
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为她上周发了那个",
+   "target_text": "pensé que la semana pasada ella me envió eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ }
+]

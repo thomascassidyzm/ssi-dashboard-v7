@@ -1,0 +1,189 @@
+[
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0196L01U03",
+  "expect": {
+   "known_text": "我儿子很好",
+   "target_text": "mi hijo es bueno aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0196L01B02"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0202L01U01",
+  "expect": {
+   "known_text": "你会怎么做?",
+   "target_text": "¿qué harías aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0202L01B02"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0202L02U02",
+  "expect": {
+   "known_text": "如果我请你那个",
+   "target_text": "si te pidiera eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0202L02B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0211L02B03",
+  "expect": {
+   "known_text": "他们想请人帮忙",
+   "target_text": "querían pedir ayuda aquí",
+   "phrase_role": "build"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0211L02U01"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0212L01U01",
+  "expect": {
+   "known_text": "我们不知道那个",
+   "target_text": "no sabemos eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0212L01B02"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0216L01U01",
+  "expect": {
+   "known_text": "我喝了那个",
+   "target_text": "tomé eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0216L01B02"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0217L01U03",
+  "expect": {
+   "known_text": "我昨晚没有做什么",
+   "target_text": "no hice mucho anoche aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0217L01B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0218L02B03",
+  "expect": {
+   "known_text": "放松一会儿很好",
+   "target_text": "fue agradable relajarse un rato aquí",
+   "phrase_role": "build"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0218L02U01"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0243L01B03",
+  "expect": {
+   "known_text": "我已经学了很多了",
+   "target_text": "ya he aprendido mucho aquí",
+   "phrase_role": "build"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0243L01U01"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0245L02U03",
+  "expect": {
+   "known_text": "她太忙了做那个",
+   "target_text": "estaba demasiado ocupada para hacer eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0245L02B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0246L01U03",
+  "expect": {
+   "known_text": "你觉得挺好的吗",
+   "target_text": "¿pensé que era bastante bueno antes aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": null
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0261L01U01",
+  "expect": {
+   "known_text": "我觉得它可能是件重要的事",
+   "target_text": "creo que podría ser algo importante aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0261L01B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0268L01U01",
+  "expect": {
+   "known_text": "她给我发了两封",
+   "target_text": "ella me envió dos aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0268L01B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0272L01U01",
+  "expect": {
+   "known_text": "那个听起来很好",
+   "target_text": "eso suena como una buena idea aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0272L01B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0287L01U03",
+  "expect": {
+   "known_text": "你认识多少人?",
+   "target_text": "¿cuántas personas conoces aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0287L01B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0298L01U01",
+  "expect": {
+   "known_text": "我没什么好说的了",
+   "target_text": "no me queda nada que decir aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0298L01B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "spa_for_zho:S0300L01U01",
+  "expect": {
+   "known_text": "她不想显得那个",
+   "target_text": "ella no quiere parecer así aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DELETE",
+  "_sibling": "spa_for_zho:S0300L01B03"
+ }
+]

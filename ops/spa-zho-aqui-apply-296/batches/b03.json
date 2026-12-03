@@ -1,0 +1,878 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0211L02U05",
+  "set": {
+   "target_text": "no necesitamos tu ayuda",
+   "decomposition": [
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": "no",
+     "isGhost": false
+    },
+    {
+     "known": "我们需要",
+     "legoId": "S0103L02",
+     "target": " necesitamos",
+     "isGhost": false
+    },
+    {
+     "known": "你的",
+     "legoId": "S0082L04",
+     "target": " tu",
+     "isGhost": false
+    },
+    {
+     "known": "帮忙",
+     "legoId": "S0211L02",
+     "target": " ayuda",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我们不需要你的帮忙",
+   "target_text": "no necesitamos tu ayuda aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0212L01U02",
+  "set": {
+   "target_text": "sabemos que es importante",
+   "decomposition": [
+    {
+     "known": "我们知道",
+     "legoId": "S0212L01",
+     "target": "sabemos",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " que",
+     "isGhost": true
+    },
+    {
+     "known": "很有用",
+     "legoId": "S0028L01",
+     "target": " es",
+     "isGhost": false
+    },
+    {
+     "known": "重要",
+     "legoId": "S0065L01",
+     "target": " importante",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我们知道那很重要",
+   "target_text": "sabemos que es importante aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0212L01U04",
+  "set": {
+   "target_text": "no sabemos cómo decirlo",
+   "decomposition": [
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": "no",
+     "isGhost": false
+    },
+    {
+     "known": "我们知道",
+     "legoId": "S0212L01",
+     "target": " sabemos",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "怎么",
+     "legoId": "S0003L01",
+     "target": " cómo",
+     "isGhost": false
+    },
+    {
+     "known": "怎么说那个",
+     "legoId": "S0207L01",
+     "target": " decirlo",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我们不知道怎么说那个",
+   "target_text": "no sabemos cómo decirlo aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0212L02U02",
+  "set": {
+   "target_text": "¿quieres lograr eso?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿quieres",
+     "isGhost": true
+    },
+    {
+     "known": "想做的",
+     "legoId": "S0212L02",
+     "target": " lograr",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你想做那个吗",
+   "target_text": "¿quieres lograr eso aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0213L01B03",
+  "set": {
+   "known_text": "你以前在这里过得开心吗"
+  },
+  "expect": {
+   "known_text": "你那里过得开心吗",
+   "target_text": "¿lo pasaste bien aquí antes?",
+   "phrase_role": "build"
+  },
+  "_cls": "THERE"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0213L01U01",
+  "set": {
+   "known_text": "你在这里过得开心吗"
+  },
+  "expect": {
+   "known_text": "你在那里过得开心吗",
+   "target_text": "¿lo pasaste bien aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "THERE"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0213L01U05",
+  "set": {
+   "target_text": "no sabía si lo pasaste bien",
+   "decomposition": [
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": "no",
+     "isGhost": false
+    },
+    {
+     "known": "知道",
+     "legoId": "S0104L02",
+     "target": " sabía",
+     "isGhost": false
+    },
+    {
+     "known": "确定",
+     "legoId": "S0010L03",
+     "target": " si",
+     "isGhost": false
+    },
+    {
+     "known": "它",
+     "legoId": "S0152L02",
+     "target": " lo",
+     "isGhost": false
+    },
+    {
+     "known": "过得开心",
+     "legoId": "S0213L01",
+     "target": " pasaste",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " bien",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我不知道你过得开心不开心",
+   "target_text": "no sabía si lo pasaste bien aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0213L02B03",
+  "set": {
+   "target_text": "¿lo pasaste bien el fin de semana?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿lo",
+     "isGhost": true
+    },
+    {
+     "known": "过得开心",
+     "legoId": "S0213L01",
+     "target": " pasaste",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " bien",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " el",
+     "isGhost": true
+    },
+    {
+     "known": "周末",
+     "legoId": "S0213L02",
+     "target": " fin de semana",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你在周末过得开心吗",
+   "target_text": "¿lo pasaste bien el fin de semana aquí?",
+   "phrase_role": "build"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0213L02U04",
+  "set": {
+   "known_text": "你周末在这里吗"
+  },
+  "expect": {
+   "known_text": "你周末在那里吗",
+   "target_text": "¿estás aquí el fin de semana?",
+   "phrase_role": "use"
+  },
+  "_cls": "THERE"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0214L01U02",
+  "set": {
+   "target_text": "salí esta noche",
+   "decomposition": [
+    {
+     "known": "出去了",
+     "legoId": "S0214L01",
+     "target": "salí",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "今天晚上",
+     "legoId": "S0018L03",
+     "target": " esta noche",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我今晚出去了",
+   "target_text": "salí esta noche aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0214L01U04",
+  "set": {
+   "target_text": "salí anoche",
+   "decomposition": [
+    {
+     "known": "出去了",
+     "legoId": "S0214L01",
+     "target": "salí",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "昨天晚上",
+     "legoId": "S0042L01",
+     "target": " anoche",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我昨晚出去了",
+   "target_text": "salí anoche aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0215L01U01",
+  "set": {
+   "target_text": "vi a unos amigos",
+   "decomposition": [
+    {
+     "known": "见了朋友",
+     "legoId": "S0215L01",
+     "target": "vi a",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " unos",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " amigos",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我见了几个朋友",
+   "target_text": "vi a unos amigos aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0215L01U05",
+  "set": {
+   "target_text": "vi a unos amigos anoche",
+   "decomposition": [
+    {
+     "known": "见了朋友",
+     "legoId": "S0215L01",
+     "target": "vi a",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " unos",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " amigos",
+     "isGhost": true
+    },
+    {
+     "known": "昨天晚上",
+     "legoId": "S0042L01",
+     "target": " anoche",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我昨晚见了朋友",
+   "target_text": "vi a unos amigos anoche aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L01U02",
+  "set": {
+   "target_text": "pensé que tomé eso",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "喝了",
+     "legoId": "S0216L01",
+     "target": " tomé",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为我喝了那个",
+   "target_text": "pensé que tomé eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L01U03",
+  "set": {
+   "target_text": "tomé eso anoche",
+   "decomposition": [
+    {
+     "known": "喝了",
+     "legoId": "S0216L01",
+     "target": "tomé",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "昨天晚上",
+     "legoId": "S0042L01",
+     "target": " anoche",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我昨晚喝了那个",
+   "target_text": "tomé eso anoche aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L01U04",
+  "set": {
+   "target_text": "¿tomaste eso?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿tomaste",
+     "isGhost": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你喝了吗？",
+   "target_text": "¿tomaste eso aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L01U05",
+  "set": {
+   "target_text": "tomé eso antes",
+   "decomposition": [
+    {
+     "known": "喝了",
+     "legoId": "S0216L01",
+     "target": "tomé",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以前也喝了那个",
+   "target_text": "tomé eso antes aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L02U01",
+  "set": {
+   "target_text": "tomé agua",
+   "decomposition": [
+    {
+     "known": "喝了",
+     "legoId": "S0216L01",
+     "target": "tomé",
+     "isGhost": false
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我喝了水",
+   "target_text": "tomé agua aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L02U02",
+  "set": {
+   "target_text": "es agua",
+   "decomposition": [
+    {
+     "known": "很有用",
+     "legoId": "S0028L01",
+     "target": "es",
+     "isGhost": false
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那是水",
+   "target_text": "es agua aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L02U03",
+  "set": {
+   "target_text": "¿quieres agua?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿quieres",
+     "isGhost": true
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你想要水吗",
+   "target_text": "¿quieres agua aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L02U04",
+  "set": {
+   "target_text": "necesito agua",
+   "decomposition": [
+    {
+     "known": "需要",
+     "legoId": "S0044L02",
+     "target": "necesito",
+     "isGhost": false
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我需要水",
+   "target_text": "necesito agua aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L03U01",
+  "set": {
+   "target_text": "tomé un vaso de agua",
+   "decomposition": [
+    {
+     "known": "喝了",
+     "legoId": "S0216L01",
+     "target": "tomé",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "一杯",
+     "legoId": "S0216L03",
+     "target": " vaso",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我喝了一杯水",
+   "target_text": "tomé un vaso de agua aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L03U02",
+  "set": {
+   "target_text": "es un vaso de agua",
+   "decomposition": [
+    {
+     "known": "很有用",
+     "legoId": "S0028L01",
+     "target": "es",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "一杯",
+     "legoId": "S0216L03",
+     "target": " vaso",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那是一杯水",
+   "target_text": "es un vaso de agua aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L03U04",
+  "set": {
+   "target_text": "quiero un vaso de agua",
+   "decomposition": [
+    {
+     "known": "想",
+     "legoId": "S0001L01",
+     "target": "quiero",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "一杯",
+     "legoId": "S0216L03",
+     "target": " vaso",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我想要一杯水",
+   "target_text": "quiero un vaso de agua aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L03U05",
+  "set": {
+   "target_text": "¿quieres un vaso de agua?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿quieres",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "一杯",
+     "legoId": "S0216L03",
+     "target": " vaso",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你要一杯水吗",
+   "target_text": "¿quieres un vaso de agua aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ }
+]

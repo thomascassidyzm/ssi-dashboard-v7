@@ -1,0 +1,900 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L04U02",
+  "set": {
+   "target_text": "tomé un vaso o dos de agua",
+   "decomposition": [
+    {
+     "known": "喝了",
+     "legoId": "S0216L01",
+     "target": "tomé",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " un",
+     "isGhost": true
+    },
+    {
+     "known": "一杯",
+     "legoId": "S0216L03",
+     "target": " vaso",
+     "isGhost": false
+    },
+    {
+     "known": "或者",
+     "legoId": "S0044L01",
+     "target": " o",
+     "isGhost": false
+    },
+    {
+     "known": "两",
+     "legoId": "S0216L04",
+     "target": " dos",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " de",
+     "isGhost": true
+    },
+    {
+     "known": "水",
+     "legoId": "S0216L02",
+     "target": " agua",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我喝了两杯水",
+   "target_text": "tomé un vaso o dos de agua aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L04U03",
+  "set": {
+   "target_text": "pensé que son dos",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "他们是",
+     "legoId": "S0086L01",
+     "target": " son",
+     "isGhost": false
+    },
+    {
+     "known": "两",
+     "legoId": "S0216L04",
+     "target": " dos",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为那是两个",
+   "target_text": "pensé que son dos aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0216L04U05",
+  "set": {
+   "target_text": "¿quieres dos?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿quieres",
+     "isGhost": true
+    },
+    {
+     "known": "两",
+     "legoId": "S0216L04",
+     "target": " dos",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你要两杯吗",
+   "target_text": "¿quieres dos aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0217L01U01",
+  "set": {
+   "target_text": "no hice mucho el domingo",
+   "decomposition": [
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": "no",
+     "isGhost": false
+    },
+    {
+     "known": "没做什么",
+     "legoId": "S0217L01",
+     "target": " hice",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "很多",
+     "legoId": "S0088L01",
+     "target": " mucho",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " el",
+     "isGhost": true
+    },
+    {
+     "known": "我星期天在哪",
+     "legoId": "S0217L02",
+     "target": " domingo",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我星期天没做什么",
+   "target_text": "no hice mucho el domingo aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0217L01U02",
+  "set": {
+   "target_text": "pensé que hice eso",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "没做什么",
+     "legoId": "S0217L01",
+     "target": " hice",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为我做了那个",
+   "target_text": "pensé que hice eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0217L01U05",
+  "set": {
+   "target_text": "no hice mucho antes",
+   "decomposition": [
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": "no",
+     "isGhost": false
+    },
+    {
+     "known": "没做什么",
+     "legoId": "S0217L01",
+     "target": " hice",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "很多",
+     "legoId": "S0088L01",
+     "target": " mucho",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以前也没有做什么",
+   "target_text": "no hice mucho antes aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0217L02U02",
+  "set": {
+   "target_text": "estaba en casa el domingo",
+   "decomposition": [
+    {
+     "known": "那时候",
+     "legoId": "S0042L02",
+     "target": "estaba",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " en",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " casa",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " el",
+     "isGhost": true
+    },
+    {
+     "known": "我星期天在哪",
+     "legoId": "S0217L02",
+     "target": " domingo",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我星期天在家",
+   "target_text": "estaba aquí el domingo",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0217L02U04",
+  "set": {
+   "known_text": "你星期天在这里吗"
+  },
+  "expect": {
+   "known_text": "你星期天在那里吗",
+   "target_text": "¿estás aquí el domingo?",
+   "phrase_role": "use"
+  },
+  "_cls": "THERE"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0218L01B03",
+  "set": {
+   "target_text": "fue agradable antes",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "fue",
+     "isGhost": true
+    },
+    {
+     "known": "那很好",
+     "legoId": "S0218L01",
+     "target": " agradable",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那次很好",
+   "target_text": "fue agradable aquí antes",
+   "phrase_role": "build"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0218L01U01",
+  "set": {
+   "target_text": "fue agradable",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "fue",
+     "isGhost": true
+    },
+    {
+     "known": "那很好",
+     "legoId": "S0218L01",
+     "target": " agradable",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那很好",
+   "target_text": "fue agradable aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0218L01U02",
+  "set": {
+   "target_text": "pensé que fue agradable",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " fue",
+     "isGhost": true
+    },
+    {
+     "known": "那很好",
+     "legoId": "S0218L01",
+     "target": " agradable",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为那很好",
+   "target_text": "pensé que fue agradable aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0218L01U03",
+  "set": {
+   "known_text": "在这里工作很好"
+  },
+  "expect": {
+   "known_text": "在那里工作很好",
+   "target_text": "fue agradable trabajar aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "THERE"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0218L01U04",
+  "set": {
+   "target_text": "fue agradable anoche",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "fue",
+     "isGhost": true
+    },
+    {
+     "known": "那很好",
+     "legoId": "S0218L01",
+     "target": " agradable",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "昨天晚上",
+     "legoId": "S0042L01",
+     "target": " anoche",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "昨晚很好",
+   "target_text": "fue agradable anoche aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0218L02U03",
+  "set": {
+   "target_text": "fue agradable relajarse",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "fue",
+     "isGhost": true
+    },
+    {
+     "known": "那很好",
+     "legoId": "S0218L01",
+     "target": " agradable",
+     "isGhost": false
+    },
+    {
+     "known": "放松一下",
+     "legoId": "S0218L02",
+     "target": " relajarse",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那很好能放松一下",
+   "target_text": "fue agradable relajarse aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0219L01U01",
+  "set": {
+   "target_text": "¿viste eso?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿",
+     "isGhost": true
+    },
+    {
+     "known": "看了",
+     "legoId": "S0219L01",
+     "target": "viste",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你看了那个吗",
+   "target_text": "¿viste eso aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0219L01U02",
+  "set": {
+   "target_text": "pensé que viste eso",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "看了",
+     "legoId": "S0219L01",
+     "target": " viste",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你以为你看了那个",
+   "target_text": "pensé que viste eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0219L01U03",
+  "set": {
+   "target_text": "¿viste eso anoche?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿",
+     "isGhost": true
+    },
+    {
+     "known": "看了",
+     "legoId": "S0219L01",
+     "target": "viste",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "昨天晚上",
+     "legoId": "S0042L01",
+     "target": " anoche",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你昨晚看了吗",
+   "target_text": "¿viste eso anoche aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0219L01U05",
+  "set": {
+   "target_text": "¿viste eso antes?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿",
+     "isGhost": true
+    },
+    {
+     "known": "看了",
+     "legoId": "S0219L01",
+     "target": "viste",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你以前看了吗",
+   "target_text": "¿viste eso antes aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0219L02B03",
+  "set": {
+   "target_text": "viste un poco de televisión",
+   "decomposition": [
+    {
+     "known": "看了",
+     "legoId": "S0219L01",
+     "target": "viste",
+     "isGhost": false
+    },
+    {
+     "known": "一点",
+     "legoId": "S0009L01",
+     "target": " un poco de",
+     "isGhost": false
+    },
+    {
+     "known": "电视",
+     "legoId": "S0219L02",
+     "target": " televisión",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "看了一点电视",
+   "target_text": "viste un poco de televisión aquí",
+   "phrase_role": "build"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0219L02U02",
+  "set": {
+   "target_text": "es la televisión",
+   "decomposition": [
+    {
+     "known": "很有用",
+     "legoId": "S0028L01",
+     "target": "es",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " la",
+     "isGhost": true
+    },
+    {
+     "known": "电视",
+     "legoId": "S0219L02",
+     "target": " televisión",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那是电视",
+   "target_text": "es televisión aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0219L02U03",
+  "set": {
+   "target_text": "pensé que viste televisión",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "看了",
+     "legoId": "S0219L01",
+     "target": " viste",
+     "isGhost": false
+    },
+    {
+     "known": "电视",
+     "legoId": "S0219L02",
+     "target": " televisión",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为你看了电视",
+   "target_text": "pensé que viste televisión aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0219L02U04",
+  "set": {
+   "target_text": "disfruto la televisión",
+   "decomposition": [
+    {
+     "known": "我喜欢",
+     "legoId": "S0051L05",
+     "target": "disfruto",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " la",
+     "isGhost": true
+    },
+    {
+     "known": "电视",
+     "legoId": "S0219L02",
+     "target": " televisión",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我喜欢看电视",
+   "target_text": "disfruto la televisión aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0220L01U02",
+  "set": {
+   "target_text": "es el fútbol",
+   "decomposition": [
+    {
+     "known": "很有用",
+     "legoId": "S0028L01",
+     "target": "es",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " el",
+     "isGhost": true
+    },
+    {
+     "known": "足球",
+     "legoId": "S0220L01",
+     "target": " fútbol",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那是足球",
+   "target_text": "es el fútbol aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0220L01U04",
+  "set": {
+   "target_text": "disfruto el fútbol",
+   "decomposition": [
+    {
+     "known": "我喜欢",
+     "legoId": "S0051L05",
+     "target": "disfruto",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " el",
+     "isGhost": true
+    },
+    {
+     "known": "足球",
+     "legoId": "S0220L01",
+     "target": " fútbol",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我喜欢看足球",
+   "target_text": "disfruto el fútbol aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0220L02U03",
+  "set": {
+   "target_text": "hice eso y luego salí",
+   "decomposition": [
+    {
+     "known": "没做什么",
+     "legoId": "S0217L01",
+     "target": "hice",
+     "isGhost": false
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "而且",
+     "legoId": "S0015L01",
+     "target": " y",
+     "isGhost": false
+    },
+    {
+     "known": "然后看了",
+     "legoId": "S0220L02",
+     "target": " luego",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "出去了",
+     "legoId": "S0214L01",
+     "target": " salí",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我做了那个然后出去",
+   "target_text": "hice eso y luego salí aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ }
+]

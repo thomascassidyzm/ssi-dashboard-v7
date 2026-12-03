@@ -1,0 +1,1194 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0269L01U01",
+  "set": {
+   "target_text": "¿por qué no quieres esperar a tu padre?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿por",
+     "isGhost": true
+    },
+    {
+     "known": "什么",
+     "legoId": "S0144L01",
+     "target": " qué",
+     "isGhost": false
+    },
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": " no",
+     "isGhost": false
+    },
+    {
+     "known": "你想",
+     "legoId": "S0020L04",
+     "target": " quieres",
+     "isGhost": false
+    },
+    {
+     "known": "等你爸爸",
+     "legoId": "S0269L01",
+     "target": " esperar a tu padre",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你为什么不想等你爸爸",
+   "target_text": "¿por qué no quieres esperar a tu padre aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0269L01U03",
+  "set": {
+   "target_text": "¿quieres esperar a tu padre?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿quieres",
+     "isGhost": true
+    },
+    {
+     "known": "等你爸爸",
+     "legoId": "S0269L01",
+     "target": " esperar a tu padre",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你想等你爸爸吗",
+   "target_text": "¿quieres esperar a tu padre aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0269L01U04",
+  "set": {
+   "target_text": "antes no querías esperar a tu padre",
+   "decomposition": [
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": "antes",
+     "isGhost": false
+    },
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": " no",
+     "isGhost": false
+    },
+    {
+     "known": "你今天晚上想",
+     "legoId": "S0031L01",
+     "target": " querías",
+     "isGhost": false
+    },
+    {
+     "known": "等你爸爸",
+     "legoId": "S0269L01",
+     "target": " esperar a tu padre",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你以前不想等你爸爸",
+   "target_text": "antes no querías esperar a tu padre aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0270L01U05",
+  "set": {
+   "target_text": "porque voy a llegar tarde",
+   "decomposition": [
+    {
+     "known": "因为",
+     "legoId": "S0022L01",
+     "target": "porque",
+     "isGhost": false
+    },
+    {
+     "known": "我要",
+     "legoId": "S0005L01",
+     "target": " voy a",
+     "isGhost": false
+    },
+    {
+     "known": "迟到",
+     "legoId": "S0270L01",
+     "target": " llegar",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " tarde",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "因为我会迟到那个",
+   "target_text": "porque voy a llegar tarde aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0271L01U01",
+  "set": {
+   "target_text": "¿te gustaría venir con nosotros el próximo mes?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿te",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " gustaría",
+     "isGhost": true
+    },
+    {
+     "known": "和我们一起去",
+     "legoId": "S0271L01",
+     "target": " venir con nosotros",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "下个月",
+     "legoId": "S0156L01",
+     "target": " el próximo mes",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你愿意下个月和我们一起去吗",
+   "target_text": "¿te gustaría venir con nosotros el próximo mes aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0271L01U02",
+  "set": {
+   "target_text": "pensé que te gustaría venir con nosotros",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " te",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " gustaría",
+     "isGhost": true
+    },
+    {
+     "known": "和我们一起去",
+     "legoId": "S0271L01",
+     "target": " venir con nosotros",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为你愿意和我们一起去",
+   "target_text": "pensé que te gustaría venir con nosotros aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0271L01U03",
+  "set": {
+   "target_text": "¿te gustaría venir con nosotros?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿te",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " gustaría",
+     "isGhost": true
+    },
+    {
+     "known": "和我们一起去",
+     "legoId": "S0271L01",
+     "target": " venir con nosotros",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你愿意和我们一起去吗",
+   "target_text": "¿te gustaría venir con nosotros aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0271L01U05",
+  "set": {
+   "target_text": "venir con nosotros sería bastante bueno",
+   "decomposition": [
+    {
+     "known": "和我们一起去",
+     "legoId": "S0271L01",
+     "target": "venir con nosotros",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " sería",
+     "isGhost": true
+    },
+    {
+     "known": "挺好的",
+     "legoId": "S0246L01",
+     "target": " bastante",
+     "isGhost": false
+    },
+    {
+     "known": "好事",
+     "legoId": "S0047L02",
+     "target": " bueno",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那个和我们一起去很好",
+   "target_text": "venir con nosotros sería bastante bueno aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0272L01U03",
+  "set": {
+   "target_text": "¿cómo te suena eso?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿cómo",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " te",
+     "isGhost": true
+    },
+    {
+     "known": "听起来",
+     "legoId": "S0272L01",
+     "target": " suena",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你觉得那个听起来怎么样？",
+   "target_text": "¿cómo te suena eso aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0272L01U05",
+  "set": {
+   "target_text": "eso suena como una buena idea desde antes",
+   "decomposition": [
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": "eso",
+     "isGhost": false
+    },
+    {
+     "known": "听起来",
+     "legoId": "S0272L01",
+     "target": " suena",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "就像",
+     "legoId": "S0127L02",
+     "target": " como",
+     "isGhost": false
+    },
+    {
+     "known": "好主意",
+     "legoId": "S0123L03",
+     "target": " una buena idea",
+     "isGhost": false
+    },
+    {
+     "known": "自从",
+     "legoId": "S0145L02",
+     "target": " desde",
+     "isGhost": false
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那个以前听起来很好",
+   "target_text": "eso suena como una buena idea desde antes aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0272L02U01",
+  "set": {
+   "target_text": "sí eso suena como una gran idea",
+   "decomposition": [
+    {
+     "known": "是",
+     "legoId": "S0096L01",
+     "target": "sí",
+     "isGhost": false
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "听起来",
+     "legoId": "S0272L01",
+     "target": " suena",
+     "isGhost": false
+    },
+    {
+     "known": "就像",
+     "legoId": "S0127L02",
+     "target": " como",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " una",
+     "isGhost": true
+    },
+    {
+     "known": "很棒",
+     "legoId": "S0272L02",
+     "target": " gran",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "主意",
+     "legoId": "S0259L01",
+     "target": " idea",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "好啊听起来很棒",
+   "target_text": "sí eso suena como una gran idea aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0272L02U02",
+  "set": {
+   "target_text": "pensé que era una gran idea",
+   "decomposition": [
+    {
+     "known": "我以为",
+     "legoId": "S0123L01",
+     "target": "pensé que",
+     "isGhost": false
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " una",
+     "isGhost": true
+    },
+    {
+     "known": "很棒",
+     "legoId": "S0272L02",
+     "target": " gran",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "主意",
+     "legoId": "S0259L01",
+     "target": " idea",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我以为那是个很棒的主意",
+   "target_text": "pensé que era una gran idea aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0272L02U03",
+  "set": {
+   "target_text": "eso era una gran idea",
+   "decomposition": [
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": "eso",
+     "isGhost": false
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " una",
+     "isGhost": true
+    },
+    {
+     "known": "很棒",
+     "legoId": "S0272L02",
+     "target": " gran",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "主意",
+     "legoId": "S0259L01",
+     "target": " idea",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那是个很棒的主意",
+   "target_text": "eso era una gran idea aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0272L02U04",
+  "set": {
+   "target_text": "¿crees que era una gran idea?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿crees",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " que",
+     "isGhost": true
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " una",
+     "isGhost": true
+    },
+    {
+     "known": "很棒",
+     "legoId": "S0272L02",
+     "target": " gran",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "主意",
+     "legoId": "S0259L01",
+     "target": " idea",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你觉得那是个很棒的主意吗？",
+   "target_text": "¿crees que era una gran idea aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0273L01U03",
+  "set": {
+   "target_text": "desafortunadamente no tengo tiempo para eso",
+   "decomposition": [
+    {
+     "known": "很遗憾工作太多",
+     "legoId": "S0273L01",
+     "target": "desafortunadamente",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": " no",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " tengo",
+     "isGhost": true
+    },
+    {
+     "known": "时间",
+     "legoId": "S0027L02",
+     "target": " tiempo",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " para",
+     "isGhost": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "很遗憾我没有时间",
+   "target_text": "desafortunadamente no tengo tiempo para eso aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0273L01U04",
+  "set": {
+   "target_text": "desafortunadamente eso no era posible antes",
+   "decomposition": [
+    {
+     "known": "很遗憾工作太多",
+     "legoId": "S0273L01",
+     "target": "desafortunadamente",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": " eso",
+     "isGhost": false
+    },
+    {
+     "known": "不",
+     "legoId": "S0010L01",
+     "target": " no",
+     "isGhost": false
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " posible",
+     "isGhost": true
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "很遗憾那个以前不行",
+   "target_text": "desafortunadamente eso no era posible antes aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0273L01U05",
+  "set": {
+   "target_text": "desafortunadamente no puedo ir",
+   "decomposition": [
+    {
+     "known": "很遗憾工作太多",
+     "legoId": "S0273L01",
+     "target": "desafortunadamente",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "不能",
+     "legoId": "S0057L01",
+     "target": " no puedo",
+     "isGhost": false
+    },
+    {
+     "known": "走",
+     "legoId": "S0092L01",
+     "target": " ir",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "很遗憾我不能去",
+   "target_text": "desafortunadamente no puedo ir aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0274L01U01",
+  "set": {
+   "target_text": "¿tienes que irte en unos días?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿",
+     "isGhost": true
+    },
+    {
+     "known": "你有",
+     "legoId": "S0074L01",
+     "target": "tienes",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " que",
+     "isGhost": true
+    },
+    {
+     "known": "离开",
+     "legoId": "S0255L02",
+     "target": " irte",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " en",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " unos",
+     "isGhost": true
+    },
+    {
+     "known": "几天",
+     "legoId": "S0274L01",
+     "target": " días",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你几天后就得走吗",
+   "target_text": "tienes que irte en unos días aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0274L01U03",
+  "set": {
+   "target_text": "¿puedes ayudarme en unos días?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿puedes",
+     "isGhost": true
+    },
+    {
+     "known": "帮我",
+     "legoId": "S0025L01",
+     "target": " ayudarme",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " en",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " unos",
+     "isGhost": true
+    },
+    {
+     "known": "几天",
+     "legoId": "S0274L01",
+     "target": " días",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你几天后能帮我吗?",
+   "target_text": "¿puedes ayudarme en unos días aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0275L01U04",
+  "set": {
+   "target_text": "eso era más largo que antes",
+   "decomposition": [
+    {
+     "known": "那个",
+     "legoId": "S0061L02",
+     "target": "eso",
+     "isGhost": false
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " más",
+     "isGhost": true
+    },
+    {
+     "known": "久",
+     "legoId": "S0275L01",
+     "target": " largo",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " que",
+     "isGhost": true
+    },
+    {
+     "known": "以前",
+     "legoId": "S0142L02",
+     "target": " antes",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那个更久",
+   "target_text": "eso era más largo que antes aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0276L01U01",
+  "set": {
+   "target_text": "puedo quedarme aquí un poco más",
+   "decomposition": [
+    {
+     "known": "能",
+     "legoId": "S0010L02",
+     "target": "puedo",
+     "isGhost": false
+    },
+    {
+     "known": "待一会儿",
+     "legoId": "S0276L01",
+     "target": " quedarme",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " aquí",
+     "isGhost": true
+    },
+    {
+     "known": "多一点",
+     "legoId": "S0054L02",
+     "target": " un poco más",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我还能在这里待一会儿",
+   "target_text": "puedo quedarme aquí un poco más aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "KEEP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0277L01U01",
+  "set": {
+   "target_text": "tengo una reunión importante temprano la próxima semana",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "tengo",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " una",
+     "isGhost": true
+    },
+    {
+     "known": "重要会议",
+     "legoId": "S0277L01",
+     "target": " reunión",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "重要",
+     "legoId": "S0065L01",
+     "target": " importante",
+     "isGhost": false
+    },
+    {
+     "known": "早",
+     "legoId": "S0138L01",
+     "target": " temprano",
+     "isGhost": false
+    },
+    {
+     "known": "下星期",
+     "legoId": "S0059L03",
+     "target": " la próxima semana",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我下周初有个重要会议",
+   "target_text": "tengo una reunión importante temprano la próxima semana aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0277L01U03",
+  "set": {
+   "target_text": "¿tienes una reunión importante?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿tienes",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " una",
+     "isGhost": true
+    },
+    {
+     "known": "重要会议",
+     "legoId": "S0277L01",
+     "target": " reunión",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "重要",
+     "legoId": "S0065L01",
+     "target": " importante",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你有个重要会议吗",
+   "target_text": "¿tienes una reunión importante aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0277L01U05",
+  "set": {
+   "target_text": "esa reunión importante era bastante buena",
+   "decomposition": [
+    {
+     "known": "那个",
+     "legoId": "S0228L02",
+     "target": "esa",
+     "isGhost": false
+    },
+    {
+     "known": "重要会议",
+     "legoId": "S0277L01",
+     "target": " reunión",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "重要",
+     "legoId": "S0065L01",
+     "target": " importante",
+     "isGhost": false
+    },
+    {
+     "known": "是",
+     "legoId": "S0123L02",
+     "target": " era",
+     "isGhost": false
+    },
+    {
+     "known": "挺好的",
+     "legoId": "S0246L01",
+     "target": " bastante",
+     "isGhost": false
+    },
+    {
+     "known": "主意",
+     "legoId": "S0122L02",
+     "target": " buena",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "那个重要会议很好",
+   "target_text": "esa reunión importante era bastante buena aquí",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_zho:S0278L01U01",
+  "set": {
+   "target_text": "¿tuviste que terminar todo anoche?",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "¿",
+     "isGhost": true
+    },
+    {
+     "known": "必须把完成",
+     "legoId": "S0278L01",
+     "target": "tuviste",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " que",
+     "isGhost": true
+    },
+    {
+     "known": "完成",
+     "legoId": "S0050L01",
+     "target": " terminar",
+     "isGhost": false
+    },
+    {
+     "known": "一切",
+     "legoId": "S0045L01",
+     "target": " todo",
+     "isGhost": false
+    },
+    {
+     "known": "昨天晚上",
+     "legoId": "S0042L01",
+     "target": " anoche",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "你昨晚必须把一切都完成吗",
+   "target_text": "¿tuviste que terminar todo anoche aquí?",
+   "phrase_role": "use"
+  },
+  "_cls": "DROP"
+ }
+]

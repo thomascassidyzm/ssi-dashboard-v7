@@ -1,0 +1,26 @@
+[
+ {
+  "op": "lego.update",
+  "lego_id": "S0051L03",
+  "set": {
+   "known_text": "朋友"
+  },
+  "expect": {
+   "known_text": "西班牙语",
+   "target_text": "amigo",
+   "is_new": true
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0122L02",
+  "set": {
+   "known_text": "好"
+  },
+  "expect": {
+   "known_text": "主意",
+   "target_text": "buena",
+   "is_new": true
+  }
+ }
+]

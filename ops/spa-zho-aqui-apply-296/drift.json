@@ -1,0 +1,2880 @@
+{
+ "apply_update": [
+  {
+   "id": "S0168L01U05",
+   "cls": "DROP",
+   "known": "你今天想让我做什么?",
+   "target": "¿qué quieres que haga hoy aquí?",
+   "role": "use",
+   "new_known": "你今天想让我做什么?",
+   "new_target": "¿qué quieres que haga hoy?"
+  },
+  {
+   "id": "S0174L01U02",
+   "cls": "DROP",
+   "known": "你今天想做什么",
+   "target": "¿qué quieres hacer aquí hoy?",
+   "role": "use",
+   "new_known": "你今天想做什么",
+   "new_target": "¿qué quieres hacer hoy?"
+  },
+  {
+   "id": "S0176L01U02",
+   "cls": "DROP",
+   "known": "你想去哪里",
+   "target": "¿adónde quieres ir aquí?",
+   "role": "use",
+   "new_known": "你想去哪里",
+   "new_target": "¿adónde quieres ir?"
+  },
+  {
+   "id": "S0177L02U02",
+   "cls": "DROP",
+   "known": "虽然我想来",
+   "target": "aunque quería venir aquí",
+   "role": "use",
+   "new_known": "虽然我想来",
+   "new_target": "aunque quería venir"
+  },
+  {
+   "id": "S0178L01U02",
+   "cls": "DROP",
+   "known": "你今天要做什么?",
+   "target": "¿qué vas a hacer hoy aquí?",
+   "role": "use",
+   "new_known": "你今天要做什么?",
+   "new_target": "¿qué vas a hacer hoy?"
+  },
+  {
+   "id": "S0178L01U05",
+   "cls": "DROP",
+   "known": "你要做别的事情吗",
+   "target": "¿vas a hacer otra cosa aquí?",
+   "role": "use",
+   "new_known": "你要做别的事情吗",
+   "new_target": "¿vas a hacer otra cosa?"
+  },
+  {
+   "id": "S0179L01U04",
+   "cls": "DROP",
+   "known": "你想看书吗",
+   "target": "¿quieres leer mi libro aquí?",
+   "role": "use",
+   "new_known": "你想看书吗",
+   "new_target": "¿quieres leer mi libro?"
+  },
+  {
+   "id": "S0180L01U01",
+   "cls": "DROP",
+   "known": "我妈妈想来",
+   "target": "mi madre quiere venir aquí",
+   "role": "use",
+   "new_known": "我妈妈想来",
+   "new_target": "mi madre quiere venir"
+  },
+  {
+   "id": "S0181L01U03",
+   "cls": "DROP",
+   "known": "我看见了那本书",
+   "target": "he visto ese libro aquí",
+   "role": "use",
+   "new_known": "我看见了那本书",
+   "new_target": "he visto ese libro"
+  },
+  {
+   "id": "S0181L04U01",
+   "cls": "DROP",
+   "known": "你有没有看到我的钥匙",
+   "target": "¿has visto mis llaves aquí?",
+   "role": "use",
+   "new_known": "你有没有看到我的钥匙",
+   "new_target": "¿has visto mis llaves?"
+  },
+  {
+   "id": "S0181L04U02",
+   "cls": "DROP",
+   "known": "我的钥匙不见了",
+   "target": "mis llaves no están aquí",
+   "role": "use",
+   "new_known": "我的钥匙不见了",
+   "new_target": "mis llaves no están"
+  },
+  {
+   "id": "S0181L05U02",
+   "cls": "DROP",
+   "known": "它在某处",
+   "target": "está en alguna parte aquí",
+   "role": "use",
+   "new_known": "它在某处",
+   "new_target": "está en alguna parte"
+  },
+  {
+   "id": "S0182L02U04",
+   "cls": "DROP",
+   "known": "我今天见过她们",
+   "target": "las he visto aquí",
+   "role": "use",
+   "new_known": "我今天见过她们",
+   "new_target": "las he visto"
+  },
+  {
+   "id": "S0191L01U02",
+   "cls": "DROP",
+   "known": "我今天很忙",
+   "target": "estoy ocupado hoy aquí",
+   "role": "use",
+   "new_known": "我今天很忙",
+   "new_target": "estoy ocupado hoy"
+  },
+  {
+   "id": "S0194L02U02",
+   "cls": "DROP",
+   "known": "那个钱在哪里？",
+   "target": "¿dónde está el dinero aquí?",
+   "role": "use",
+   "new_known": "那个钱在哪里？",
+   "new_target": "¿dónde está el dinero?"
+  },
+  {
+   "id": "S0194L02U05",
+   "cls": "DROP",
+   "known": "那个钱不见了",
+   "target": "el dinero no está aquí",
+   "role": "use",
+   "new_known": "那个钱不见了",
+   "new_target": "el dinero no está"
+  },
+  {
+   "id": "S0196L01B03",
+   "cls": "THERE",
+   "known": "我儿子在那里",
+   "target": "mi hijo está aquí",
+   "role": "build",
+   "new_known": "我儿子在这里",
+   "new_target": "mi hijo está aquí"
+  },
+  {
+   "id": "S0196L02B03",
+   "cls": "THERE",
+   "known": "我儿子在那里工作当",
+   "target": "mi hijo trabaja aquí",
+   "role": "build",
+   "new_known": "我儿子在这里工作当",
+   "new_target": "mi hijo trabaja aquí"
+  },
+  {
+   "id": "S0197L01B03",
+   "cls": "THERE",
+   "known": "我女儿在那里工作",
+   "target": "mi hija trabaja aquí",
+   "role": "build",
+   "new_known": "我女儿在这里工作",
+   "new_target": "mi hija trabaja aquí"
+  },
+  {
+   "id": "S0197L01U01",
+   "cls": "THERE",
+   "known": "我女儿今天在那里",
+   "target": "mi hija está aquí hoy",
+   "role": "use",
+   "new_known": "我女儿今天在这里",
+   "new_target": "mi hija está aquí hoy"
+  },
+  {
+   "id": "S0197L01U03",
+   "cls": "DROP",
+   "known": "我女儿很好",
+   "target": "mi hija es buena aquí",
+   "role": "use",
+   "new_known": "我女儿很好",
+   "new_target": "mi hija es buena"
+  },
+  {
+   "id": "S0198L01B02",
+   "cls": "THERE",
+   "known": "朋友以前在那里工作",
+   "target": "solía trabajar aquí",
+   "role": "build",
+   "new_known": "朋友以前在这里工作",
+   "new_target": "solía trabajar aquí"
+  },
+  {
+   "id": "S0198L01U02",
+   "cls": "THERE",
+   "known": "我朋友以前在那里工作",
+   "target": "mi amigo solía trabajar aquí",
+   "role": "use",
+   "new_known": "我朋友以前在这里工作",
+   "new_target": "mi amigo solía trabajar aquí"
+  },
+  {
+   "id": "S0199L01B03",
+   "cls": "THERE",
+   "known": "他们说今天在那里",
+   "target": "dicen que están aquí hoy",
+   "role": "build",
+   "new_known": "他们说今天在这里",
+   "new_target": "dicen que están aquí hoy"
+  },
+  {
+   "id": "S0199L01U04",
+   "cls": "DROP",
+   "known": "他们说那很有趣",
+   "target": "dicen que es interesante aquí",
+   "role": "use",
+   "new_known": "他们说那很有趣",
+   "new_target": "dicen que es interesante"
+  },
+  {
+   "id": "S0199L02U01",
+   "cls": "DROP",
+   "known": "他们想来帮忙",
+   "target": "quieren venir a ayudar aquí",
+   "role": "use",
+   "new_known": "他们想来帮忙",
+   "new_target": "quieren venir a ayudar"
+  },
+  {
+   "id": "S0199L02U02",
+   "cls": "DROP",
+   "known": "他们想知道那个",
+   "target": "quieren saber eso aquí",
+   "role": "use",
+   "new_known": "他们想知道那个",
+   "new_target": "quieren saber eso"
+  },
+  {
+   "id": "S0199L02U04",
+   "cls": "DROP",
+   "known": "他们说他们想帮忙",
+   "target": "dicen que quieren ayudar aquí",
+   "role": "use",
+   "new_known": "他们说他们想帮忙",
+   "new_target": "dicen que quieren ayudar"
+  },
+  {
+   "id": "S0202L01U05",
+   "cls": "DROP",
+   "known": "我不知道你会怎么做",
+   "target": "no sabía qué harías aquí",
+   "role": "use",
+   "new_known": "我不知道你会怎么做",
+   "new_target": "no sabía qué harías"
+  },
+  {
+   "id": "S0202L02U01",
+   "cls": "DROP",
+   "known": "如果我请你帮忙你会怎么做",
+   "target": "¿qué harías si te pidiera ayudar aquí?",
+   "role": "use",
+   "new_known": "如果我请你帮忙你会怎么做",
+   "new_target": "¿qué harías si te pidiera ayudar?"
+  },
+  {
+   "id": "S0203L01U01",
+   "cls": "DROP",
+   "known": "我想让她帮你处理那个",
+   "target": "quería que ella te ayudara a hacer eso aquí",
+   "role": "use",
+   "new_known": "我想让她帮你处理那个",
+   "new_target": "quería que ella te ayudara a hacer eso"
+  },
+  {
+   "id": "S0204L01U02",
+   "cls": "DROP",
+   "known": "我忘了你的名字",
+   "target": "he olvidado tu nombre aquí",
+   "role": "use",
+   "new_known": "我忘了你的名字",
+   "new_target": "he olvidado tu nombre"
+  },
+  {
+   "id": "S0205L01U02",
+   "cls": "DROP",
+   "known": "那是个好机会",
+   "target": "es una buena oportunidad aquí",
+   "role": "use",
+   "new_known": "那是个好机会",
+   "new_target": "es una buena oportunidad"
+  },
+  {
+   "id": "S0205L01U04",
+   "cls": "DROP",
+   "known": "这是个练习说话的机会",
+   "target": "es la oportunidad de practicar hablar aquí",
+   "role": "use",
+   "new_known": "这是个练习说话的机会",
+   "new_target": "es la oportunidad de practicar hablar"
+  },
+  {
+   "id": "S0206L01B03",
+   "cls": "DROP",
+   "known": "那就是你需要做的",
+   "target": "lo que necesitabas hacer aquí",
+   "role": "build",
+   "new_known": "那就是你需要做的",
+   "new_target": "lo que necesitabas hacer"
+  },
+  {
+   "id": "S0206L01U03",
+   "cls": "DROP",
+   "known": "你以为你需要做的是那个吗？",
+   "target": "¿es eso lo que necesitabas hacer aquí?",
+   "role": "use",
+   "new_known": "你以为你需要做的是那个吗？",
+   "new_target": "¿es eso lo que necesitabas hacer?"
+  },
+  {
+   "id": "S0206L01U05",
+   "cls": "DROP",
+   "known": "你完成了你需要做的吗",
+   "target": "¿has hecho lo que necesitabas aquí?",
+   "role": "use",
+   "new_known": "你完成了你需要做的吗",
+   "new_target": "¿has hecho lo que necesitabas?"
+  },
+  {
+   "id": "S0207L01U02",
+   "cls": "DROP",
+   "known": "我不知道怎么说那个",
+   "target": "no sabía cómo decirlo aquí",
+   "role": "use",
+   "new_known": "我不知道怎么说那个",
+   "new_target": "no sabía cómo decirlo"
+  },
+  {
+   "id": "S0207L01U04",
+   "cls": "DROP",
+   "known": "我想学怎么说那个",
+   "target": "quería aprender cómo decirlo aquí",
+   "role": "use",
+   "new_known": "我想学怎么说那个",
+   "new_target": "quería aprender cómo decirlo"
+  },
+  {
+   "id": "S0208L01U01",
+   "cls": "DROP",
+   "known": "他们想花更多时间开会",
+   "target": "quieren pasar más tiempo reuniéndose aquí",
+   "role": "use",
+   "new_known": "他们想花更多时间开会",
+   "new_target": "quieren pasar más tiempo reuniéndose"
+  },
+  {
+   "id": "S0210L01U01",
+   "cls": "DROP",
+   "known": "他们不想来帮忙",
+   "target": "no querían venir a ayudar aquí",
+   "role": "use",
+   "new_known": "他们不想来帮忙",
+   "new_target": "no querían venir a ayudar"
+  },
+  {
+   "id": "S0210L01U02",
+   "cls": "DROP",
+   "known": "我以为他们不想那个",
+   "target": "pensé que no querían eso aquí",
+   "role": "use",
+   "new_known": "我以为他们不想那个",
+   "new_target": "pensé que no querían eso"
+  },
+  {
+   "id": "S0210L01U05",
+   "cls": "DROP",
+   "known": "他们不想解释那个问题",
+   "target": "no querían explicar el problema aquí",
+   "role": "use",
+   "new_known": "他们不想解释那个问题",
+   "new_target": "no querían explicar el problema"
+  },
+  {
+   "id": "S0210L02U03",
+   "cls": "DROP",
+   "known": "我以为他们告诉我们那个",
+   "target": "pensé que nos dijeron eso aquí",
+   "role": "use",
+   "new_known": "我以为他们告诉我们那个",
+   "new_target": "pensé que nos dijeron eso"
+  },
+  {
+   "id": "S0210L02U04",
+   "cls": "DROP",
+   "known": "你知道他们告诉我们什么吗",
+   "target": "¿sabes lo que nos dijeron aquí?",
+   "role": "use",
+   "new_known": "你知道他们告诉我们什么吗",
+   "new_target": "¿sabes lo que nos dijeron?"
+  },
+  {
+   "id": "S0211L01U01",
+   "cls": "DROP",
+   "known": "他们想请人做那个",
+   "target": "querían pedir eso aquí",
+   "role": "use",
+   "new_known": "他们想请人做那个",
+   "new_target": "querían pedir eso"
+  },
+  {
+   "id": "S0211L01U04",
+   "cls": "DROP",
+   "known": "你需要请人帮那个吗",
+   "target": "¿necesitas pedir eso aquí?",
+   "role": "use",
+   "new_known": "你需要请人帮那个吗",
+   "new_target": "¿necesitas pedir eso?"
+  },
+  {
+   "id": "S0211L01U05",
+   "cls": "DROP",
+   "known": "我们需要请人那个",
+   "target": "necesitamos pedir eso aquí",
+   "role": "use",
+   "new_known": "我们需要请人那个",
+   "new_target": "necesitamos pedir eso"
+  },
+  {
+   "id": "S0211L02U02",
+   "cls": "DROP",
+   "known": "我需要你的帮忙",
+   "target": "necesito tu ayuda aquí",
+   "role": "use",
+   "new_known": "我需要你的帮忙",
+   "new_target": "necesito tu ayuda"
+  },
+  {
+   "id": "S0211L02U03",
+   "cls": "DROP",
+   "known": "谢谢你的帮忙",
+   "target": "gracias por tu ayuda aquí",
+   "role": "use",
+   "new_known": "谢谢你的帮忙",
+   "new_target": "gracias por tu ayuda"
+  },
+  {
+   "id": "S0211L02U05",
+   "cls": "DROP",
+   "known": "我们不需要你的帮忙",
+   "target": "no necesitamos tu ayuda aquí",
+   "role": "use",
+   "new_known": "我们不需要你的帮忙",
+   "new_target": "no necesitamos tu ayuda"
+  },
+  {
+   "id": "S0212L01U02",
+   "cls": "DROP",
+   "known": "我们知道那很重要",
+   "target": "sabemos que es importante aquí",
+   "role": "use",
+   "new_known": "我们知道那很重要",
+   "new_target": "sabemos que es importante"
+  },
+  {
+   "id": "S0212L01U04",
+   "cls": "DROP",
+   "known": "我们不知道怎么说那个",
+   "target": "no sabemos cómo decirlo aquí",
+   "role": "use",
+   "new_known": "我们不知道怎么说那个",
+   "new_target": "no sabemos cómo decirlo"
+  },
+  {
+   "id": "S0212L02U02",
+   "cls": "DROP",
+   "known": "你想做那个吗",
+   "target": "¿quieres lograr eso aquí?",
+   "role": "use",
+   "new_known": "你想做那个吗",
+   "new_target": "¿quieres lograr eso?"
+  },
+  {
+   "id": "S0213L01B03",
+   "cls": "THERE",
+   "known": "你那里过得开心吗",
+   "target": "¿lo pasaste bien aquí antes?",
+   "role": "build",
+   "new_known": "你以前在这里过得开心吗",
+   "new_target": "¿lo pasaste bien aquí antes?"
+  },
+  {
+   "id": "S0213L01U01",
+   "cls": "THERE",
+   "known": "你在那里过得开心吗",
+   "target": "¿lo pasaste bien aquí?",
+   "role": "use",
+   "new_known": "你在这里过得开心吗",
+   "new_target": "¿lo pasaste bien aquí?"
+  },
+  {
+   "id": "S0213L01U05",
+   "cls": "DROP",
+   "known": "我不知道你过得开心不开心",
+   "target": "no sabía si lo pasaste bien aquí",
+   "role": "use",
+   "new_known": "我不知道你过得开心不开心",
+   "new_target": "no sabía si lo pasaste bien"
+  },
+  {
+   "id": "S0213L02B03",
+   "cls": "DROP",
+   "known": "你在周末过得开心吗",
+   "target": "¿lo pasaste bien el fin de semana aquí?",
+   "role": "build",
+   "new_known": "你在周末过得开心吗",
+   "new_target": "¿lo pasaste bien el fin de semana?"
+  },
+  {
+   "id": "S0213L02U04",
+   "cls": "THERE",
+   "known": "你周末在那里吗",
+   "target": "¿estás aquí el fin de semana?",
+   "role": "use",
+   "new_known": "你周末在这里吗",
+   "new_target": "¿estás aquí el fin de semana?"
+  },
+  {
+   "id": "S0214L01U02",
+   "cls": "DROP",
+   "known": "我今晚出去了",
+   "target": "salí esta noche aquí",
+   "role": "use",
+   "new_known": "我今晚出去了",
+   "new_target": "salí esta noche"
+  },
+  {
+   "id": "S0214L01U04",
+   "cls": "DROP",
+   "known": "我昨晚出去了",
+   "target": "salí anoche aquí",
+   "role": "use",
+   "new_known": "我昨晚出去了",
+   "new_target": "salí anoche"
+  },
+  {
+   "id": "S0215L01U01",
+   "cls": "DROP",
+   "known": "我见了几个朋友",
+   "target": "vi a unos amigos aquí",
+   "role": "use",
+   "new_known": "我见了几个朋友",
+   "new_target": "vi a unos amigos"
+  },
+  {
+   "id": "S0215L01U05",
+   "cls": "DROP",
+   "known": "我昨晚见了朋友",
+   "target": "vi a unos amigos anoche aquí",
+   "role": "use",
+   "new_known": "我昨晚见了朋友",
+   "new_target": "vi a unos amigos anoche"
+  },
+  {
+   "id": "S0216L01U02",
+   "cls": "DROP",
+   "known": "我以为我喝了那个",
+   "target": "pensé que tomé eso aquí",
+   "role": "use",
+   "new_known": "我以为我喝了那个",
+   "new_target": "pensé que tomé eso"
+  },
+  {
+   "id": "S0216L01U03",
+   "cls": "DROP",
+   "known": "我昨晚喝了那个",
+   "target": "tomé eso anoche aquí",
+   "role": "use",
+   "new_known": "我昨晚喝了那个",
+   "new_target": "tomé eso anoche"
+  },
+  {
+   "id": "S0216L01U04",
+   "cls": "DROP",
+   "known": "你喝了吗？",
+   "target": "¿tomaste eso aquí?",
+   "role": "use",
+   "new_known": "你喝了吗？",
+   "new_target": "¿tomaste eso?"
+  },
+  {
+   "id": "S0216L01U05",
+   "cls": "DROP",
+   "known": "我以前也喝了那个",
+   "target": "tomé eso antes aquí",
+   "role": "use",
+   "new_known": "我以前也喝了那个",
+   "new_target": "tomé eso antes"
+  },
+  {
+   "id": "S0216L02U01",
+   "cls": "DROP",
+   "known": "我喝了水",
+   "target": "tomé agua aquí",
+   "role": "use",
+   "new_known": "我喝了水",
+   "new_target": "tomé agua"
+  },
+  {
+   "id": "S0216L02U02",
+   "cls": "DROP",
+   "known": "那是水",
+   "target": "es agua aquí",
+   "role": "use",
+   "new_known": "那是水",
+   "new_target": "es agua"
+  },
+  {
+   "id": "S0216L02U03",
+   "cls": "DROP",
+   "known": "你想要水吗",
+   "target": "¿quieres agua aquí?",
+   "role": "use",
+   "new_known": "你想要水吗",
+   "new_target": "¿quieres agua?"
+  },
+  {
+   "id": "S0216L02U04",
+   "cls": "DROP",
+   "known": "我需要水",
+   "target": "necesito agua aquí",
+   "role": "use",
+   "new_known": "我需要水",
+   "new_target": "necesito agua"
+  },
+  {
+   "id": "S0216L03U01",
+   "cls": "DROP",
+   "known": "我喝了一杯水",
+   "target": "tomé un vaso de agua aquí",
+   "role": "use",
+   "new_known": "我喝了一杯水",
+   "new_target": "tomé un vaso de agua"
+  },
+  {
+   "id": "S0216L03U02",
+   "cls": "DROP",
+   "known": "那是一杯水",
+   "target": "es un vaso de agua aquí",
+   "role": "use",
+   "new_known": "那是一杯水",
+   "new_target": "es un vaso de agua"
+  },
+  {
+   "id": "S0216L03U04",
+   "cls": "DROP",
+   "known": "我想要一杯水",
+   "target": "quiero un vaso de agua aquí",
+   "role": "use",
+   "new_known": "我想要一杯水",
+   "new_target": "quiero un vaso de agua"
+  },
+  {
+   "id": "S0216L03U05",
+   "cls": "DROP",
+   "known": "你要一杯水吗",
+   "target": "¿quieres un vaso de agua aquí?",
+   "role": "use",
+   "new_known": "你要一杯水吗",
+   "new_target": "¿quieres un vaso de agua?"
+  },
+  {
+   "id": "S0216L04U02",
+   "cls": "DROP",
+   "known": "我喝了两杯水",
+   "target": "tomé un vaso o dos de agua aquí",
+   "role": "use",
+   "new_known": "我喝了两杯水",
+   "new_target": "tomé un vaso o dos de agua"
+  },
+  {
+   "id": "S0216L04U03",
+   "cls": "DROP",
+   "known": "我以为那是两个",
+   "target": "pensé que son dos aquí",
+   "role": "use",
+   "new_known": "我以为那是两个",
+   "new_target": "pensé que son dos"
+  },
+  {
+   "id": "S0216L04U05",
+   "cls": "DROP",
+   "known": "你要两杯吗",
+   "target": "¿quieres dos aquí?",
+   "role": "use",
+   "new_known": "你要两杯吗",
+   "new_target": "¿quieres dos?"
+  },
+  {
+   "id": "S0217L01U01",
+   "cls": "DROP",
+   "known": "我星期天没做什么",
+   "target": "no hice mucho el domingo aquí",
+   "role": "use",
+   "new_known": "我星期天没做什么",
+   "new_target": "no hice mucho el domingo"
+  },
+  {
+   "id": "S0217L01U02",
+   "cls": "DROP",
+   "known": "我以为我做了那个",
+   "target": "pensé que hice eso aquí",
+   "role": "use",
+   "new_known": "我以为我做了那个",
+   "new_target": "pensé que hice eso"
+  },
+  {
+   "id": "S0217L01U05",
+   "cls": "DROP",
+   "known": "我以前也没有做什么",
+   "target": "no hice mucho antes aquí",
+   "role": "use",
+   "new_known": "我以前也没有做什么",
+   "new_target": "no hice mucho antes"
+  },
+  {
+   "id": "S0217L02U02",
+   "cls": "DROP",
+   "known": "我星期天在家",
+   "target": "estaba aquí el domingo",
+   "role": "use",
+   "new_known": "我星期天在家",
+   "new_target": "estaba en casa el domingo"
+  },
+  {
+   "id": "S0217L02U04",
+   "cls": "THERE",
+   "known": "你星期天在那里吗",
+   "target": "¿estás aquí el domingo?",
+   "role": "use",
+   "new_known": "你星期天在这里吗",
+   "new_target": "¿estás aquí el domingo?"
+  },
+  {
+   "id": "S0218L01B03",
+   "cls": "DROP",
+   "known": "那次很好",
+   "target": "fue agradable aquí antes",
+   "role": "build",
+   "new_known": "那次很好",
+   "new_target": "fue agradable antes"
+  },
+  {
+   "id": "S0218L01U01",
+   "cls": "DROP",
+   "known": "那很好",
+   "target": "fue agradable aquí",
+   "role": "use",
+   "new_known": "那很好",
+   "new_target": "fue agradable"
+  },
+  {
+   "id": "S0218L01U02",
+   "cls": "DROP",
+   "known": "我以为那很好",
+   "target": "pensé que fue agradable aquí",
+   "role": "use",
+   "new_known": "我以为那很好",
+   "new_target": "pensé que fue agradable"
+  },
+  {
+   "id": "S0218L01U03",
+   "cls": "THERE",
+   "known": "在那里工作很好",
+   "target": "fue agradable trabajar aquí",
+   "role": "use",
+   "new_known": "在这里工作很好",
+   "new_target": "fue agradable trabajar aquí"
+  },
+  {
+   "id": "S0218L01U04",
+   "cls": "DROP",
+   "known": "昨晚很好",
+   "target": "fue agradable anoche aquí",
+   "role": "use",
+   "new_known": "昨晚很好",
+   "new_target": "fue agradable anoche"
+  },
+  {
+   "id": "S0218L02U03",
+   "cls": "DROP",
+   "known": "那很好能放松一下",
+   "target": "fue agradable relajarse aquí",
+   "role": "use",
+   "new_known": "那很好能放松一下",
+   "new_target": "fue agradable relajarse"
+  },
+  {
+   "id": "S0219L01U01",
+   "cls": "DROP",
+   "known": "你看了那个吗",
+   "target": "¿viste eso aquí?",
+   "role": "use",
+   "new_known": "你看了那个吗",
+   "new_target": "¿viste eso?"
+  },
+  {
+   "id": "S0219L01U02",
+   "cls": "DROP",
+   "known": "你以为你看了那个",
+   "target": "pensé que viste eso aquí",
+   "role": "use",
+   "new_known": "你以为你看了那个",
+   "new_target": "pensé que viste eso"
+  },
+  {
+   "id": "S0219L01U03",
+   "cls": "DROP",
+   "known": "你昨晚看了吗",
+   "target": "¿viste eso anoche aquí?",
+   "role": "use",
+   "new_known": "你昨晚看了吗",
+   "new_target": "¿viste eso anoche?"
+  },
+  {
+   "id": "S0219L01U05",
+   "cls": "DROP",
+   "known": "你以前看了吗",
+   "target": "¿viste eso antes aquí?",
+   "role": "use",
+   "new_known": "你以前看了吗",
+   "new_target": "¿viste eso antes?"
+  },
+  {
+   "id": "S0219L02B03",
+   "cls": "DROP",
+   "known": "看了一点电视",
+   "target": "viste un poco de televisión aquí",
+   "role": "build",
+   "new_known": "看了一点电视",
+   "new_target": "viste un poco de televisión"
+  },
+  {
+   "id": "S0219L02U02",
+   "cls": "DROP",
+   "known": "那是电视",
+   "target": "es televisión aquí",
+   "role": "use",
+   "new_known": "那是电视",
+   "new_target": "es la televisión"
+  },
+  {
+   "id": "S0219L02U03",
+   "cls": "DROP",
+   "known": "我以为你看了电视",
+   "target": "pensé que viste televisión aquí",
+   "role": "use",
+   "new_known": "我以为你看了电视",
+   "new_target": "pensé que viste televisión"
+  },
+  {
+   "id": "S0219L02U04",
+   "cls": "DROP",
+   "known": "我喜欢看电视",
+   "target": "disfruto la televisión aquí",
+   "role": "use",
+   "new_known": "我喜欢看电视",
+   "new_target": "disfruto la televisión"
+  },
+  {
+   "id": "S0220L01U02",
+   "cls": "DROP",
+   "known": "那是足球",
+   "target": "es el fútbol aquí",
+   "role": "use",
+   "new_known": "那是足球",
+   "new_target": "es el fútbol"
+  },
+  {
+   "id": "S0220L01U04",
+   "cls": "DROP",
+   "known": "我喜欢看足球",
+   "target": "disfruto el fútbol aquí",
+   "role": "use",
+   "new_known": "我喜欢看足球",
+   "new_target": "disfruto el fútbol"
+  },
+  {
+   "id": "S0220L02U03",
+   "cls": "DROP",
+   "known": "我做了那个然后出去",
+   "target": "hice eso y luego salí aquí",
+   "role": "use",
+   "new_known": "我做了那个然后出去",
+   "new_target": "hice eso y luego salí"
+  },
+  {
+   "id": "S0220L03U02",
+   "cls": "DROP",
+   "known": "那是电影",
+   "target": "es una película aquí",
+   "role": "use",
+   "new_known": "那是电影",
+   "new_target": "es una película"
+  },
+  {
+   "id": "S0222L01U03",
+   "cls": "DROP",
+   "known": "你知道他会问你什么吗",
+   "target": "¿sabes qué te va a preguntar aquí?",
+   "role": "use",
+   "new_known": "你知道他会问你什么吗",
+   "new_target": "¿sabes qué te va a preguntar?"
+  },
+  {
+   "id": "S0222L01U04",
+   "cls": "DROP",
+   "known": "他今天会问你",
+   "target": "te va a preguntar hoy aquí",
+   "role": "use",
+   "new_known": "他今天会问你",
+   "new_target": "te va a preguntar hoy"
+  },
+  {
+   "id": "S0222L01U05",
+   "cls": "DROP",
+   "known": "她会问你那个",
+   "target": "te va a preguntar eso aquí",
+   "role": "use",
+   "new_known": "她会问你那个",
+   "new_target": "te va a preguntar eso"
+  },
+  {
+   "id": "S0223L01U03",
+   "cls": "DROP",
+   "known": "她刚开始学说话",
+   "target": "acaba de empezar a hablar aquí",
+   "role": "use",
+   "new_known": "她刚开始学说话",
+   "new_target": "acaba de empezar a hablar"
+  },
+  {
+   "id": "S0224L01U01",
+   "cls": "DROP",
+   "known": "他会给你那个",
+   "target": "te daría eso aquí",
+   "role": "use",
+   "new_known": "他会给你那个",
+   "new_target": "te daría eso"
+  },
+  {
+   "id": "S0224L01U02",
+   "cls": "DROP",
+   "known": "我以为他会给你那个",
+   "target": "pensé que te daría eso aquí",
+   "role": "use",
+   "new_known": "我以为他会给你那个",
+   "new_target": "pensé que te daría eso"
+  },
+  {
+   "id": "S0224L01U04",
+   "cls": "DROP",
+   "known": "如果你要他会给你那个",
+   "target": "te daría eso si quieres aquí",
+   "role": "use",
+   "new_known": "如果你要他会给你那个",
+   "new_target": "te daría eso si quieres"
+  },
+  {
+   "id": "S0224L01U05",
+   "cls": "DROP",
+   "known": "我以前会给你那个",
+   "target": "te daría eso antes aquí",
+   "role": "use",
+   "new_known": "我以前会给你那个",
+   "new_target": "te daría eso antes"
+  },
+  {
+   "id": "S0224L02U01",
+   "cls": "DROP",
+   "known": "他会给你一个答案",
+   "target": "te daría una respuesta aquí",
+   "role": "use",
+   "new_known": "他会给你一个答案",
+   "new_target": "te daría una respuesta"
+  },
+  {
+   "id": "S0224L02U02",
+   "cls": "DROP",
+   "known": "那是个好答案",
+   "target": "es una buena respuesta aquí",
+   "role": "use",
+   "new_known": "那是个好答案",
+   "new_target": "es una buena respuesta"
+  },
+  {
+   "id": "S0224L02U04",
+   "cls": "DROP",
+   "known": "你知道那个答案吗",
+   "target": "¿sabes la respuesta aquí?",
+   "role": "use",
+   "new_known": "你知道那个答案吗",
+   "new_target": "¿sabes la respuesta?"
+  },
+  {
+   "id": "S0224L02U05",
+   "cls": "DROP",
+   "known": "我需要一个答案",
+   "target": "necesito una respuesta aquí",
+   "role": "use",
+   "new_known": "我需要一个答案",
+   "new_target": "necesito una respuesta"
+  },
+  {
+   "id": "S0224L03B03",
+   "cls": "DROP",
+   "known": "他能的话他会给你答案",
+   "target": "daría una respuesta si pudiera aquí",
+   "role": "build",
+   "new_known": "他能的话他会给你答案",
+   "new_target": "daría una respuesta si pudiera"
+  },
+  {
+   "id": "S0224L03U03",
+   "cls": "DROP",
+   "known": "如果他能的话他会帮你",
+   "target": "te daría ayuda si pudiera aquí",
+   "role": "use",
+   "new_known": "如果他能的话他会帮你",
+   "new_target": "te daría ayuda si pudiera"
+  },
+  {
+   "id": "S0225L01U02",
+   "cls": "THERE",
+   "known": "那个男人在那里",
+   "target": "el hombre está aquí",
+   "role": "use",
+   "new_known": "那个男人在这里",
+   "new_target": "el hombre está aquí"
+  },
+  {
+   "id": "S0225L01U05",
+   "cls": "DROP",
+   "known": "那个男人是我的朋友",
+   "target": "el hombre es mi amigo aquí",
+   "role": "use",
+   "new_known": "那个男人是我的朋友",
+   "new_target": "el hombre es mi amigo"
+  },
+  {
+   "id": "S0227L01U04",
+   "cls": "DROP",
+   "known": "她刚开始练习那个",
+   "target": "acaba de empezar a practicar eso aquí",
+   "role": "use",
+   "new_known": "她刚开始练习那个",
+   "new_target": "acaba de empezar a practicar eso"
+  },
+  {
+   "id": "S0227L01U05",
+   "cls": "DROP",
+   "known": "我们想开始练习说话",
+   "target": "queremos empezar a practicar hablar aquí",
+   "role": "use",
+   "new_known": "我们想开始练习说话",
+   "new_target": "queremos empezar a practicar hablar"
+  },
+  {
+   "id": "S0228L01B03",
+   "cls": "THERE",
+   "known": "那女人在那里",
+   "target": "la mujer está aquí",
+   "role": "build",
+   "new_known": "那女人在这里",
+   "new_target": "la mujer está aquí"
+  },
+  {
+   "id": "S0228L01U01",
+   "cls": "THERE",
+   "known": "那个女人在那里工作",
+   "target": "la mujer trabaja aquí",
+   "role": "use",
+   "new_known": "那个女人在这里工作",
+   "new_target": "la mujer trabaja aquí"
+  },
+  {
+   "id": "S0228L01U03",
+   "cls": "DROP",
+   "known": "那个女人是我的朋友",
+   "target": "la mujer es mi amiga aquí",
+   "role": "use",
+   "new_known": "那个女人是我的朋友",
+   "new_target": "la mujer es mi amiga"
+  },
+  {
+   "id": "S0228L02B03",
+   "cls": "THERE",
+   "known": "那个女人在那里",
+   "target": "esa mujer está aquí",
+   "role": "build",
+   "new_known": "那个女人在这里",
+   "new_target": "esa mujer está aquí"
+  },
+  {
+   "id": "S0228L02U01",
+   "cls": "DROP",
+   "known": "那个女人会帮你",
+   "target": "esa mujer te ayuda aquí",
+   "role": "use",
+   "new_known": "那个女人会帮你",
+   "new_target": "esa mujer te ayuda"
+  },
+  {
+   "id": "S0228L02U02",
+   "cls": "DROP",
+   "known": "那个是好的",
+   "target": "esa es buena aquí",
+   "role": "use",
+   "new_known": "那个是好的",
+   "new_target": "esa es buena"
+  },
+  {
+   "id": "S0228L02U04",
+   "cls": "THERE",
+   "known": "那个女人在那里工作",
+   "target": "esa mujer trabaja aquí",
+   "role": "use",
+   "new_known": "那个女人在这里工作",
+   "new_target": "esa mujer trabaja aquí"
+  },
+  {
+   "id": "S0228L02U05",
+   "cls": "DROP",
+   "known": "那个女人是我的朋友",
+   "target": "esa mujer es mi amiga aquí",
+   "role": "use",
+   "new_known": "那个女人是我的朋友",
+   "new_target": "esa mujer es mi amiga"
+  },
+  {
+   "id": "S0228L03B03",
+   "cls": "DROP",
+   "known": "那个女人如果能的话会帮你",
+   "target": "esa mujer te ayudaría si pudiera aquí",
+   "role": "build",
+   "new_known": "那个女人如果能的话会帮你",
+   "new_target": "esa mujer te ayudaría si pudiera"
+  },
+  {
+   "id": "S0228L03U02",
+   "cls": "DROP",
+   "known": "我以为她会帮你",
+   "target": "pensé que te ayudaría aquí",
+   "role": "use",
+   "new_known": "我以为她会帮你",
+   "new_target": "pensé que te ayudaría"
+  },
+  {
+   "id": "S0228L03U03",
+   "cls": "DROP",
+   "known": "她以前会帮你",
+   "target": "te ayudaría antes aquí",
+   "role": "use",
+   "new_known": "她以前会帮你",
+   "new_target": "te ayudaría antes"
+  },
+  {
+   "id": "S0228L03U04",
+   "cls": "DROP",
+   "known": "她如果能的话会帮你",
+   "target": "te ayudaría si pudiera aquí",
+   "role": "use",
+   "new_known": "她如果能的话会帮你",
+   "new_target": "te ayudaría si pudiera"
+  },
+  {
+   "id": "S0229L01U02",
+   "cls": "THERE",
+   "known": "我认识一个人在那里工作",
+   "target": "conozco a un hombre que trabaja aquí",
+   "role": "use",
+   "new_known": "我认识一个人在这里工作",
+   "new_target": "conozco a un hombre que trabaja aquí"
+  },
+  {
+   "id": "S0229L01U04",
+   "cls": "DROP",
+   "known": "我认识一个人想帮忙",
+   "target": "conozco a un hombre que quiere ayudar aquí",
+   "role": "use",
+   "new_known": "我认识一个人想帮忙",
+   "new_target": "conozco a un hombre que quiere ayudar"
+  },
+  {
+   "id": "S0229L01U05",
+   "cls": "THERE",
+   "known": "我认识一个年轻人在那里",
+   "target": "conozco a un hombre joven aquí",
+   "role": "use",
+   "new_known": "我认识一个年轻人在这里",
+   "new_target": "conozco a un hombre joven aquí"
+  },
+  {
+   "id": "S0230L01U02",
+   "cls": "THERE",
+   "known": "那个老人在那里",
+   "target": "ese hombre viejo está aquí",
+   "role": "use",
+   "new_known": "那个老人在这里",
+   "new_target": "ese hombre viejo está aquí"
+  },
+  {
+   "id": "S0230L01U04",
+   "cls": "DROP",
+   "known": "那个老人是我的朋友",
+   "target": "ese hombre viejo es mi amigo aquí",
+   "role": "use",
+   "new_known": "那个老人是我的朋友",
+   "new_target": "ese hombre viejo es mi amigo"
+  },
+  {
+   "id": "S0233L01U01",
+   "cls": "THERE",
+   "known": "我昨晚见了一个在那里工作的人",
+   "target": "conocí a alguien anoche que trabaja aquí",
+   "role": "use",
+   "new_known": "我昨晚见了一个在这里工作的人",
+   "new_target": "conocí a alguien anoche que trabaja aquí"
+  },
+  {
+   "id": "S0233L01U02",
+   "cls": "DROP",
+   "known": "我昨晚见了一个人",
+   "target": "conocí a alguien anoche aquí",
+   "role": "use",
+   "new_known": "我昨晚见了一个人",
+   "new_target": "conocí a alguien anoche"
+  },
+  {
+   "id": "S0233L01U04",
+   "cls": "DROP",
+   "known": "我昨晚见了一个好人",
+   "target": "conocí a alguien bueno anoche aquí",
+   "role": "use",
+   "new_known": "我昨晚见了一个好人",
+   "new_target": "conocí a alguien bueno anoche"
+  },
+  {
+   "id": "S0233L02U02",
+   "cls": "DROP",
+   "known": "那是你哥哥吗?",
+   "target": "¿es tu hermano aquí?",
+   "role": "use",
+   "new_known": "那是你哥哥吗?",
+   "new_target": "¿es tu hermano?"
+  },
+  {
+   "id": "S0233L02U04",
+   "cls": "THERE",
+   "known": "你哥哥在那里吗?",
+   "target": "¿tu hermano está aquí?",
+   "role": "use",
+   "new_known": "你哥哥在这里吗?",
+   "new_target": "¿tu hermano está aquí?"
+  },
+  {
+   "id": "S0234L01U02",
+   "cls": "DROP",
+   "known": "我以为他想告诉你那个",
+   "target": "pensé que quería decirte eso aquí",
+   "role": "use",
+   "new_known": "我以为他想告诉你那个",
+   "new_target": "pensé que quería decirte eso"
+  },
+  {
+   "id": "S0234L01U04",
+   "cls": "DROP",
+   "known": "我不知道他想告诉你什么",
+   "target": "no sabemos lo que quería decirte aquí",
+   "role": "use",
+   "new_known": "我不知道他想告诉你什么",
+   "new_target": "no sabemos lo que quería decirte"
+  },
+  {
+   "id": "S0234L01U05",
+   "cls": "DROP",
+   "known": "他以前想告诉你那个",
+   "target": "quería decirte eso antes aquí",
+   "role": "use",
+   "new_known": "他以前想告诉你那个",
+   "new_target": "quería decirte eso antes"
+  },
+  {
+   "id": "S0235L01U02",
+   "cls": "DROP",
+   "known": "我以为她会试着帮忙",
+   "target": "pensé que iba a intentar ayudar aquí",
+   "role": "use",
+   "new_known": "我以为她会试着帮忙",
+   "new_target": "pensé que iba a intentar ayudar"
+  },
+  {
+   "id": "S0235L01U03",
+   "cls": "DROP",
+   "known": "她说她会试着来",
+   "target": "dijo que iba a intentar venir aquí",
+   "role": "use",
+   "new_known": "她说她会试着来",
+   "new_target": "dijo que iba a intentar venir"
+  },
+  {
+   "id": "S0236L01U01",
+   "cls": "DROP",
+   "known": "他想让我告诉你那个",
+   "target": "quería que te dijera eso aquí",
+   "role": "use",
+   "new_known": "他想让我告诉你那个",
+   "new_target": "quería que te dijera eso"
+  },
+  {
+   "id": "S0236L01U02",
+   "cls": "DROP",
+   "known": "我以为他想让我告诉你",
+   "target": "pensé que quería que te dijera aquí",
+   "role": "use",
+   "new_known": "我以为他想让我告诉你",
+   "new_target": "pensé que quería que te dijera"
+  },
+  {
+   "id": "S0236L01U04",
+   "cls": "DROP",
+   "known": "他想让我告诉你那个答案",
+   "target": "quería que te dijera la respuesta aquí",
+   "role": "use",
+   "new_known": "他想让我告诉你那个答案",
+   "new_target": "quería que te dijera la respuesta"
+  },
+  {
+   "id": "S0236L02U03",
+   "cls": "DROP",
+   "known": "我们想周末以前完成",
+   "target": "queremos terminar antes del fin de semana aquí",
+   "role": "use",
+   "new_known": "我们想周末以前完成",
+   "new_target": "queremos terminar antes del fin de semana"
+  },
+  {
+   "id": "S0238L01U03",
+   "cls": "THERE",
+   "known": "妈妈喜欢那里",
+   "target": "a mi madre le gusta aquí",
+   "role": "use",
+   "new_known": "妈妈喜欢这里",
+   "new_target": "a mi madre le gusta aquí"
+  },
+  {
+   "id": "S0238L01U05",
+   "cls": "DROP",
+   "known": "妈妈喜欢说话",
+   "target": "a mi madre le gusta hablar aquí",
+   "role": "use",
+   "new_known": "妈妈喜欢说话",
+   "new_target": "a mi madre le gusta hablar"
+  },
+  {
+   "id": "S0239L01U03",
+   "cls": "THERE",
+   "known": "爸爸不喜欢那里",
+   "target": "a mi padre no le gusta aquí",
+   "role": "use",
+   "new_known": "爸爸不喜欢这里",
+   "new_target": "a mi padre no le gusta aquí"
+  },
+  {
+   "id": "S0239L01U05",
+   "cls": "DROP",
+   "known": "爸爸不喜欢那个问题",
+   "target": "a mi padre no le gusta el problema aquí",
+   "role": "use",
+   "new_known": "爸爸不喜欢那个问题",
+   "new_target": "a mi padre no le gusta el problema"
+  },
+  {
+   "id": "S0240L01B03",
+   "cls": "DROP",
+   "known": "我不想给他那个",
+   "target": "no quiero dárselo aquí",
+   "role": "build",
+   "new_known": "我不想给他那个",
+   "new_target": "no quiero dárselo"
+  },
+  {
+   "id": "S0240L01U03",
+   "cls": "DROP",
+   "known": "你想给他吗",
+   "target": "¿quieres dárselo aquí?",
+   "role": "use",
+   "new_known": "你想给他吗",
+   "new_target": "¿quieres dárselo?"
+  },
+  {
+   "id": "S0241L01U03",
+   "cls": "DROP",
+   "known": "你想给她更多吗",
+   "target": "¿quieres darle más aquí?",
+   "role": "use",
+   "new_known": "你想给她更多吗",
+   "new_target": "¿quieres darle más?"
+  },
+  {
+   "id": "S0241L01U04",
+   "cls": "DROP",
+   "known": "我想给她那个答案",
+   "target": "quiero darle la respuesta aquí",
+   "role": "use",
+   "new_known": "我想给她那个答案",
+   "new_target": "quiero darle la respuesta"
+  },
+  {
+   "id": "S0241L01U05",
+   "cls": "DROP",
+   "known": "我们想给她帮忙",
+   "target": "quiero darle ayuda aquí",
+   "role": "use",
+   "new_known": "我们想给她帮忙",
+   "new_target": "quiero darle ayuda"
+  },
+  {
+   "id": "S0242L01U01",
+   "cls": "DROP",
+   "known": "我想吃那个",
+   "target": "quiero comer eso aquí",
+   "role": "use",
+   "new_known": "我想吃那个",
+   "new_target": "quiero comer eso"
+  },
+  {
+   "id": "S0242L01U03",
+   "cls": "DROP",
+   "known": "你想吃什么?",
+   "target": "¿qué quieres comer aquí?",
+   "role": "use",
+   "new_known": "你想吃什么?",
+   "new_target": "¿qué quieres comer?"
+  },
+  {
+   "id": "S0242L01U04",
+   "cls": "DROP",
+   "known": "我们需要吃那个",
+   "target": "necesitamos comer eso aquí",
+   "role": "use",
+   "new_known": "我们需要吃那个",
+   "new_target": "necesitamos comer eso"
+  },
+  {
+   "id": "S0242L02U04",
+   "cls": "DROP",
+   "known": "我会要帮忙",
+   "target": "voy a pedir ayuda aquí",
+   "role": "use",
+   "new_known": "我会要帮忙",
+   "new_target": "voy a pedir ayuda"
+  },
+  {
+   "id": "S0243L01U03",
+   "cls": "DROP",
+   "known": "你已经学了那个吗",
+   "target": "¿has aprendido eso aquí?",
+   "role": "use",
+   "new_known": "你已经学了那个吗",
+   "new_target": "¿has aprendido eso?"
+  },
+  {
+   "id": "S0243L01U05",
+   "cls": "DROP",
+   "known": "我以前已经学了那个",
+   "target": "ya he aprendido eso antes aquí",
+   "role": "use",
+   "new_known": "我以前已经学了那个",
+   "new_target": "ya he aprendido eso antes"
+  },
+  {
+   "id": "S0244L01U01",
+   "cls": "DROP",
+   "known": "我很高兴做了这么多",
+   "target": "estoy contento con cuánto he hecho aquí",
+   "role": "use",
+   "new_known": "我很高兴做了这么多",
+   "new_target": "estoy contento con cuánto he hecho"
+  },
+  {
+   "id": "S0244L01U04",
+   "cls": "DROP",
+   "known": "我已经做了这么多了",
+   "target": "ya he hecho mucho aquí",
+   "role": "use",
+   "new_known": "我已经做了这么多了",
+   "new_target": "ya he hecho mucho"
+  },
+  {
+   "id": "S0244L01U05",
+   "cls": "DROP",
+   "known": "我做了这么多在短时间内",
+   "target": "he hecho en poco tiempo aquí",
+   "role": "use",
+   "new_known": "我做了这么多在短时间内",
+   "new_target": "he hecho mucho en poco tiempo"
+  },
+  {
+   "id": "S0245L01U01",
+   "cls": "DROP",
+   "known": "我想让她帮你",
+   "target": "quería que te ayudara aquí",
+   "role": "use",
+   "new_known": "我想让她帮你",
+   "new_target": "quería que te ayudara"
+  },
+  {
+   "id": "S0245L01U02",
+   "cls": "DROP",
+   "known": "我以为我想让她帮你",
+   "target": "pensé que quería que te ayudara aquí",
+   "role": "use",
+   "new_known": "我以为我想让她帮你",
+   "new_target": "pensé que quería que te ayudara"
+  },
+  {
+   "id": "S0245L01U04",
+   "cls": "DROP",
+   "known": "我想让她帮你做那个",
+   "target": "quería que te ayudara con eso antes aquí",
+   "role": "use",
+   "new_known": "我想让她帮你做那个",
+   "new_target": "quería que te ayudara con eso antes"
+  },
+  {
+   "id": "S0245L02U01",
+   "cls": "DROP",
+   "known": "但是她太忙了",
+   "target": "pero estaba demasiado ocupada aquí",
+   "role": "use",
+   "new_known": "但是她太忙了",
+   "new_target": "pero estaba demasiado ocupada"
+  },
+  {
+   "id": "S0245L02U02",
+   "cls": "DROP",
+   "known": "我以为她太忙了",
+   "target": "pensé que estaba demasiado ocupada aquí",
+   "role": "use",
+   "new_known": "我以为她太忙了",
+   "new_target": "pensé que estaba demasiado ocupada"
+  },
+  {
+   "id": "S0245L02U04",
+   "cls": "DROP",
+   "known": "她以前太忙了",
+   "target": "estaba demasiado ocupada antes aquí",
+   "role": "use",
+   "new_known": "她以前太忙了",
+   "new_target": "estaba demasiado ocupada antes"
+  },
+  {
+   "id": "S0245L02U05",
+   "cls": "DROP",
+   "known": "她太忙了帮我",
+   "target": "estaba demasiado ocupada para ayudarme aquí",
+   "role": "use",
+   "new_known": "她太忙了帮我",
+   "new_target": "estaba demasiado ocupada para ayudarme"
+  },
+  {
+   "id": "S0246L01U02",
+   "cls": "DROP",
+   "known": "我以为那本书挺好的",
+   "target": "pensé que era bastante bueno aquí",
+   "role": "use",
+   "new_known": "我以为那本书挺好的",
+   "new_target": "pensé que era bastante bueno"
+  },
+  {
+   "id": "S0247L01U01",
+   "cls": "DROP",
+   "known": "我觉得那部电影很差",
+   "target": "pensé que la película era una basura total aquí",
+   "role": "use",
+   "new_known": "我觉得那部电影很差",
+   "new_target": "pensé que la película era una basura total"
+  },
+  {
+   "id": "S0247L01U02",
+   "cls": "DROP",
+   "known": "我以为那部电影很差",
+   "target": "pensé que la película era una basura total antes aquí",
+   "role": "use",
+   "new_known": "我以为那部电影很差",
+   "new_target": "pensé que la película era una basura total antes"
+  },
+  {
+   "id": "S0247L01U03",
+   "cls": "DROP",
+   "known": "那部电影很差",
+   "target": "la película era una basura total aquí",
+   "role": "use",
+   "new_known": "那部电影很差",
+   "new_target": "la película era una basura total"
+  },
+  {
+   "id": "S0247L02U01",
+   "cls": "DROP",
+   "known": "我想把钱要回来",
+   "target": "quiero que me devuelvan el dinero aquí",
+   "role": "use",
+   "new_known": "我想把钱要回来",
+   "new_target": "quiero que me devuelvan el dinero"
+  },
+  {
+   "id": "S0247L02U04",
+   "cls": "DROP",
+   "known": "我想把那个要回来",
+   "target": "quiero que me devuelvan eso aquí",
+   "role": "use",
+   "new_known": "我想把那个要回来",
+   "new_target": "quiero que me devuelvan eso"
+  },
+  {
+   "id": "S0248L01U01",
+   "cls": "DROP",
+   "known": "我想让你帮我",
+   "target": "quiero que me ayudes aquí",
+   "role": "use",
+   "new_known": "我想让你帮我",
+   "new_target": "quiero que me ayudes"
+  },
+  {
+   "id": "S0249L01U01",
+   "cls": "DROP",
+   "known": "你能在我回答以前告诉我吗?",
+   "target": "¿puedes decirme algo más antes de que responda aquí?",
+   "role": "use",
+   "new_known": "你能在我回答以前告诉我吗?",
+   "new_target": "¿puedes decirme algo más antes de que responda?"
+  },
+  {
+   "id": "S0249L01U03",
+   "cls": "DROP",
+   "known": "我回答以前你能帮我吗？",
+   "target": "¿puedes ayudarme antes de que responda aquí?",
+   "role": "use",
+   "new_known": "我回答以前你能帮我吗？",
+   "new_target": "¿puedes ayudarme antes de que responda?"
+  },
+  {
+   "id": "S0249L01U04",
+   "cls": "DROP",
+   "known": "在我回答以前我想知道那个",
+   "target": "antes de que responda quiero saber eso aquí",
+   "role": "use",
+   "new_known": "在我回答以前我想知道那个",
+   "new_target": "antes de que responda quiero saber eso"
+  },
+  {
+   "id": "S0249L01U05",
+   "cls": "DROP",
+   "known": "我回答以前我需要更多时间",
+   "target": "antes de que responda necesito más tiempo aquí",
+   "role": "use",
+   "new_known": "我回答以前我需要更多时间",
+   "new_target": "antes de que responda necesito más tiempo"
+  },
+  {
+   "id": "S0250L01U01",
+   "cls": "DROP",
+   "known": "我不想我们完成以前知道",
+   "target": "no quiero enterarme hasta después de que terminemos aquí",
+   "role": "use",
+   "new_known": "我不想我们完成以前知道",
+   "new_target": "no quiero enterarme hasta después de que terminemos"
+  },
+  {
+   "id": "S0252L01U01",
+   "cls": "DROP",
+   "known": "你什么时候准备好开始？",
+   "target": "¿cuándo estarás listo para empezar aquí?",
+   "role": "use",
+   "new_known": "你什么时候准备好开始？",
+   "new_target": "¿cuándo estarás listo para empezar?"
+  },
+  {
+   "id": "S0252L01U03",
+   "cls": "DROP",
+   "known": "你什么时候准备好那个?",
+   "target": "¿cuándo estarás listo para hacer eso aquí?",
+   "role": "use",
+   "new_known": "你什么时候准备好那个?",
+   "new_target": "¿cuándo estarás listo para hacer eso?"
+  },
+  {
+   "id": "S0252L01U04",
+   "cls": "DROP",
+   "known": "你什么时候准备好帮我？",
+   "target": "¿cuándo estarás listo para ayudarme aquí?",
+   "role": "use",
+   "new_known": "你什么时候准备好帮我？",
+   "new_target": "¿cuándo estarás listo para ayudarme?"
+  },
+  {
+   "id": "S0253L01U01",
+   "cls": "DROP",
+   "known": "我几分钟以后应该准备好",
+   "target": "debería estar listo en unos minutos aquí",
+   "role": "use",
+   "new_known": "我几分钟以后应该准备好",
+   "new_target": "debería estar listo en unos minutos"
+  },
+  {
+   "id": "S0254L01U01",
+   "cls": "DROP",
+   "known": "我从今天早上就准备好了",
+   "target": "he estado listo desde esta mañana aquí",
+   "role": "use",
+   "new_known": "我从今天早上就准备好了",
+   "new_target": "he estado listo desde esta mañana"
+  },
+  {
+   "id": "S0254L01U04",
+   "cls": "DROP",
+   "known": "我从早上准备好了那个",
+   "target": "he estado listo para hacer eso aquí",
+   "role": "use",
+   "new_known": "我从早上准备好了那个",
+   "new_target": "he estado listo para hacer eso"
+  },
+  {
+   "id": "S0256L01U01",
+   "cls": "DROP",
+   "known": "我觉得我不到一个小时就准备好",
+   "target": "creo que estaré listo en menos de una hora aquí",
+   "role": "use",
+   "new_known": "我觉得我不到一个小时就准备好",
+   "new_target": "creo que estaré listo en menos de una hora"
+  },
+  {
+   "id": "S0256L01U04",
+   "cls": "DROP",
+   "known": "我不到一个小时准备好那个",
+   "target": "creo que estaré listo para hacer eso aquí",
+   "role": "use",
+   "new_known": "我不到一个小时准备好那个",
+   "new_target": "creo que estaré listo para hacer eso"
+  },
+  {
+   "id": "S0257L01U01",
+   "cls": "DROP",
+   "known": "我喜欢那个蓝色的东西",
+   "target": "me gusta esa cosa azul aquí",
+   "role": "use",
+   "new_known": "我喜欢那个蓝色的东西",
+   "new_target": "me gusta esa cosa azul"
+  },
+  {
+   "id": "S0258L01U01",
+   "cls": "THERE",
+   "known": "那边那个蓝色的东西是什么",
+   "target": "¿qué es esa cosa azul de ahí aquí?",
+   "role": "use",
+   "new_known": "那边那个蓝色的东西是什么",
+   "new_target": "¿qué es esa cosa azul de ahí?"
+  },
+  {
+   "id": "S0260L01U01",
+   "cls": "DROP",
+   "known": "我一点都不知道那个",
+   "target": "no tengo la más mínima idea de eso aquí",
+   "role": "use",
+   "new_known": "我一点都不知道那个",
+   "new_target": "no tengo la más mínima idea de eso"
+  },
+  {
+   "id": "S0260L01U03",
+   "cls": "DROP",
+   "known": "你一点都不知道吗",
+   "target": "¿no tienes la más mínima idea aquí?",
+   "role": "use",
+   "new_known": "你一点都不知道吗",
+   "new_target": "¿no tienes la más mínima idea?"
+  },
+  {
+   "id": "S0260L01U04",
+   "cls": "DROP",
+   "known": "我一点都不知道怎么做那个",
+   "target": "no tengo la más mínima idea de cómo hacer eso aquí",
+   "role": "use",
+   "new_known": "我一点都不知道怎么做那个",
+   "new_target": "no tengo la más mínima idea de cómo hacer eso"
+  },
+  {
+   "id": "S0260L01U05",
+   "cls": "DROP",
+   "known": "我以前一点都不知道",
+   "target": "no tengo la más mínima idea de eso antes aquí",
+   "role": "use",
+   "new_known": "我以前一点都不知道",
+   "new_target": "no tengo la más mínima idea de eso antes"
+  },
+  {
+   "id": "S0261L01U02",
+   "cls": "DROP",
+   "known": "我以为它可能是件重要的事",
+   "target": "pensé que podría ser algo importante aquí",
+   "role": "use",
+   "new_known": "我以为它可能是件重要的事",
+   "new_target": "pensé que podría ser algo importante"
+  },
+  {
+   "id": "S0262L01U01",
+   "cls": "DROP",
+   "known": "你昨天在跟那个男人说话吗",
+   "target": "estabas hablando con ese hombre ayer aquí",
+   "role": "use",
+   "new_known": "你昨天在跟那个男人说话吗",
+   "new_target": "¿estabas hablando con ese hombre ayer?"
+  },
+  {
+   "id": "S0262L01U02",
+   "cls": "DROP",
+   "known": "我以为你昨天在说话",
+   "target": "pensé que estabas hablando ayer aquí",
+   "role": "use",
+   "new_known": "我以为你昨天在说话",
+   "new_target": "pensé que estabas hablando ayer"
+  },
+  {
+   "id": "S0262L01U05",
+   "cls": "DROP",
+   "known": "你昨天在跟我说话吗",
+   "target": "estabas hablando conmigo ayer aquí",
+   "role": "use",
+   "new_known": "你昨天在跟我说话吗",
+   "new_target": "¿estabas hablando conmigo ayer?"
+  },
+  {
+   "id": "S0262L02U01",
+   "cls": "DROP",
+   "known": "你昨天在跟哪个男人说话？",
+   "target": "¿quién era ese hombre con quien estabas hablando ayer aquí?",
+   "role": "use",
+   "new_known": "你昨天在跟哪个男人说话？",
+   "new_target": "¿quién era ese hombre con quien estabas hablando ayer?"
+  },
+  {
+   "id": "S0263L01U01",
+   "cls": "DROP",
+   "known": "我不知道你指的是谁",
+   "target": "no sé a quién te refieres aquí",
+   "role": "use",
+   "new_known": "我不知道你指的是谁",
+   "new_target": "no sé a quién te refieres"
+  },
+  {
+   "id": "S0264L01U01",
+   "cls": "DROP",
+   "known": "我认识一个老人",
+   "target": "conozco a un hombre viejo aquí",
+   "role": "use",
+   "new_known": "我认识一个老人",
+   "new_target": "conozco a un hombre viejo"
+  },
+  {
+   "id": "S0265L01U01",
+   "cls": "DROP",
+   "known": "我认识一个朋友",
+   "target": "conozco a un amigo aquí",
+   "role": "use",
+   "new_known": "我认识一个朋友",
+   "new_target": "conozco a un amigo"
+  },
+  {
+   "id": "S0265L01U02",
+   "cls": "DROP",
+   "known": "我以为那是我的朋友",
+   "target": "pensé que ese era un amigo bastante bueno aquí",
+   "role": "use",
+   "new_known": "我以为那是我的朋友",
+   "new_target": "pensé que ese era un amigo bastante bueno"
+  },
+  {
+   "id": "S0265L01U03",
+   "cls": "DROP",
+   "known": "那个朋友很好",
+   "target": "ese amigo era bastante bueno aquí",
+   "role": "use",
+   "new_known": "那个朋友很好",
+   "new_target": "ese amigo era bastante bueno"
+  },
+  {
+   "id": "S0266L01U01",
+   "cls": "DROP",
+   "known": "他是我父亲的老朋友",
+   "target": "era un viejo amigo de mi padre aquí",
+   "role": "use",
+   "new_known": "他是我父亲的老朋友",
+   "new_target": "era un viejo amigo de mi padre"
+  },
+  {
+   "id": "S0266L01U02",
+   "cls": "DROP",
+   "known": "我以为他是我父亲的老朋友",
+   "target": "pensé que era un viejo amigo de mi padre aquí",
+   "role": "use",
+   "new_known": "我以为他是我父亲的老朋友",
+   "new_target": "pensé que era un viejo amigo de mi padre"
+  },
+  {
+   "id": "S0266L01U04",
+   "cls": "DROP",
+   "known": "他以前是我父亲的老朋友",
+   "target": "era un viejo amigo de mi padre desde antes aquí",
+   "role": "use",
+   "new_known": "他以前是我父亲的老朋友",
+   "new_target": "era un viejo amigo de mi padre desde antes"
+  },
+  {
+   "id": "S0266L01U05",
+   "cls": "DROP",
+   "known": "我父亲的老朋友很好",
+   "target": "ese viejo amigo de mi padre era bastante bueno aquí",
+   "role": "use",
+   "new_known": "我父亲的老朋友很好",
+   "new_target": "ese viejo amigo de mi padre era bastante bueno"
+  },
+  {
+   "id": "S0267L01U01",
+   "cls": "DROP",
+   "known": "你有你朋友的消息吗",
+   "target": "¿has sabido de tu amigo aquí?",
+   "role": "use",
+   "new_known": "你有你朋友的消息吗",
+   "new_target": "¿has sabido de tu amigo?"
+  },
+  {
+   "id": "S0267L01U03",
+   "cls": "DROP",
+   "known": "你有那个朋友的消息吗",
+   "target": "¿has sabido de ese amigo antes aquí?",
+   "role": "use",
+   "new_known": "你有那个朋友的消息吗",
+   "new_target": "¿has sabido de ese amigo antes?"
+  },
+  {
+   "id": "S0267L01U05",
+   "cls": "DROP",
+   "known": "你以前有你朋友的消息吗",
+   "target": "¿has sabido de tu amigo desde antes aquí?",
+   "role": "use",
+   "new_known": "你以前有你朋友的消息吗",
+   "new_target": "¿has sabido de tu amigo desde antes?"
+  },
+  {
+   "id": "S0268L01U02",
+   "cls": "DROP",
+   "known": "我以为她给我发了那个",
+   "target": "pensé que ella me envió eso aquí",
+   "role": "use",
+   "new_known": "我以为她给我发了那个",
+   "new_target": "pensé que ella me envió eso"
+  },
+  {
+   "id": "S0268L01U04",
+   "cls": "DROP",
+   "known": "她以前给我发了那个",
+   "target": "ella me envió eso antes aquí",
+   "role": "use",
+   "new_known": "她以前给我发了那个",
+   "new_target": "ella me envió eso antes"
+  },
+  {
+   "id": "S0268L02U01",
+   "cls": "DROP",
+   "known": "她给我发了两封邮件",
+   "target": "ella me envió dos correos aquí",
+   "role": "use",
+   "new_known": "她给我发了两封邮件",
+   "new_target": "ella me envió dos correos"
+  },
+  {
+   "id": "S0268L02U02",
+   "cls": "DROP",
+   "known": "我以为她给我发了两封邮件",
+   "target": "pensé que ella me envió dos correos aquí",
+   "role": "use",
+   "new_known": "我以为她给我发了两封邮件",
+   "new_target": "pensé que ella me envió dos correos"
+  },
+  {
+   "id": "S0268L02U03",
+   "cls": "DROP",
+   "known": "你给我发了两封邮件吗？",
+   "target": "¿me enviaste dos correos antes aquí?",
+   "role": "use",
+   "new_known": "你给我发了两封邮件吗？",
+   "new_target": "¿me enviaste dos correos antes?"
+  },
+  {
+   "id": "S0268L03U01",
+   "cls": "DROP",
+   "known": "她上周给我发了两封邮件",
+   "target": "ella me envió dos correos la semana pasada aquí",
+   "role": "use",
+   "new_known": "她上周给我发了两封邮件",
+   "new_target": "ella me envió dos correos la semana pasada"
+  },
+  {
+   "id": "S0268L03U02",
+   "cls": "DROP",
+   "known": "我以为她上周发了那个",
+   "target": "pensé que la semana pasada ella me envió eso aquí",
+   "role": "use",
+   "new_known": "我以为她上周发了那个",
+   "new_target": "pensé que la semana pasada ella me envió eso"
+  },
+  {
+   "id": "S0269L01U01",
+   "cls": "DROP",
+   "known": "你为什么不想等你爸爸",
+   "target": "¿por qué no quieres esperar a tu padre aquí?",
+   "role": "use",
+   "new_known": "你为什么不想等你爸爸",
+   "new_target": "¿por qué no quieres esperar a tu padre?"
+  },
+  {
+   "id": "S0269L01U03",
+   "cls": "DROP",
+   "known": "你想等你爸爸吗",
+   "target": "¿quieres esperar a tu padre aquí?",
+   "role": "use",
+   "new_known": "你想等你爸爸吗",
+   "new_target": "¿quieres esperar a tu padre?"
+  },
+  {
+   "id": "S0269L01U04",
+   "cls": "DROP",
+   "known": "你以前不想等你爸爸",
+   "target": "antes no querías esperar a tu padre aquí",
+   "role": "use",
+   "new_known": "你以前不想等你爸爸",
+   "new_target": "antes no querías esperar a tu padre"
+  },
+  {
+   "id": "S0270L01U05",
+   "cls": "DROP",
+   "known": "因为我会迟到那个",
+   "target": "porque voy a llegar tarde aquí",
+   "role": "use",
+   "new_known": "因为我会迟到那个",
+   "new_target": "porque voy a llegar tarde"
+  },
+  {
+   "id": "S0271L01U01",
+   "cls": "DROP",
+   "known": "你愿意下个月和我们一起去吗",
+   "target": "¿te gustaría venir con nosotros el próximo mes aquí?",
+   "role": "use",
+   "new_known": "你愿意下个月和我们一起去吗",
+   "new_target": "¿te gustaría venir con nosotros el próximo mes?"
+  },
+  {
+   "id": "S0271L01U02",
+   "cls": "DROP",
+   "known": "我以为你愿意和我们一起去",
+   "target": "pensé que te gustaría venir con nosotros aquí",
+   "role": "use",
+   "new_known": "我以为你愿意和我们一起去",
+   "new_target": "pensé que te gustaría venir con nosotros"
+  },
+  {
+   "id": "S0271L01U03",
+   "cls": "DROP",
+   "known": "你愿意和我们一起去吗",
+   "target": "¿te gustaría venir con nosotros aquí?",
+   "role": "use",
+   "new_known": "你愿意和我们一起去吗",
+   "new_target": "¿te gustaría venir con nosotros?"
+  },
+  {
+   "id": "S0271L01U05",
+   "cls": "DROP",
+   "known": "那个和我们一起去很好",
+   "target": "venir con nosotros sería bastante bueno aquí",
+   "role": "use",
+   "new_known": "那个和我们一起去很好",
+   "new_target": "venir con nosotros sería bastante bueno"
+  },
+  {
+   "id": "S0272L01U03",
+   "cls": "DROP",
+   "known": "你觉得那个听起来怎么样？",
+   "target": "¿cómo te suena eso aquí?",
+   "role": "use",
+   "new_known": "你觉得那个听起来怎么样？",
+   "new_target": "¿cómo te suena eso?"
+  },
+  {
+   "id": "S0272L01U05",
+   "cls": "DROP",
+   "known": "那个以前听起来很好",
+   "target": "eso suena como una buena idea desde antes aquí",
+   "role": "use",
+   "new_known": "那个以前听起来很好",
+   "new_target": "eso suena como una buena idea desde antes"
+  },
+  {
+   "id": "S0272L02U01",
+   "cls": "DROP",
+   "known": "好啊听起来很棒",
+   "target": "sí eso suena como una gran idea aquí",
+   "role": "use",
+   "new_known": "好啊听起来很棒",
+   "new_target": "sí eso suena como una gran idea"
+  },
+  {
+   "id": "S0272L02U02",
+   "cls": "DROP",
+   "known": "我以为那是个很棒的主意",
+   "target": "pensé que era una gran idea aquí",
+   "role": "use",
+   "new_known": "我以为那是个很棒的主意",
+   "new_target": "pensé que era una gran idea"
+  },
+  {
+   "id": "S0272L02U03",
+   "cls": "DROP",
+   "known": "那是个很棒的主意",
+   "target": "eso era una gran idea aquí",
+   "role": "use",
+   "new_known": "那是个很棒的主意",
+   "new_target": "eso era una gran idea"
+  },
+  {
+   "id": "S0272L02U04",
+   "cls": "DROP",
+   "known": "你觉得那是个很棒的主意吗？",
+   "target": "¿crees que era una gran idea aquí?",
+   "role": "use",
+   "new_known": "你觉得那是个很棒的主意吗？",
+   "new_target": "¿crees que era una gran idea?"
+  },
+  {
+   "id": "S0273L01U03",
+   "cls": "DROP",
+   "known": "很遗憾我没有时间",
+   "target": "desafortunadamente no tengo tiempo para eso aquí",
+   "role": "use",
+   "new_known": "很遗憾我没有时间",
+   "new_target": "desafortunadamente no tengo tiempo para eso"
+  },
+  {
+   "id": "S0273L01U04",
+   "cls": "DROP",
+   "known": "很遗憾那个以前不行",
+   "target": "desafortunadamente eso no era posible antes aquí",
+   "role": "use",
+   "new_known": "很遗憾那个以前不行",
+   "new_target": "desafortunadamente eso no era posible antes"
+  },
+  {
+   "id": "S0273L01U05",
+   "cls": "DROP",
+   "known": "很遗憾我不能去",
+   "target": "desafortunadamente no puedo ir aquí",
+   "role": "use",
+   "new_known": "很遗憾我不能去",
+   "new_target": "desafortunadamente no puedo ir"
+  },
+  {
+   "id": "S0274L01U01",
+   "cls": "DROP",
+   "known": "你几天后就得走吗",
+   "target": "tienes que irte en unos días aquí",
+   "role": "use",
+   "new_known": "你几天后就得走吗",
+   "new_target": "¿tienes que irte en unos días?"
+  },
+  {
+   "id": "S0274L01U03",
+   "cls": "DROP",
+   "known": "你几天后能帮我吗?",
+   "target": "¿puedes ayudarme en unos días aquí?",
+   "role": "use",
+   "new_known": "你几天后能帮我吗?",
+   "new_target": "¿puedes ayudarme en unos días?"
+  },
+  {
+   "id": "S0275L01U04",
+   "cls": "DROP",
+   "known": "那个更久",
+   "target": "eso era más largo que antes aquí",
+   "role": "use",
+   "new_known": "那个更久",
+   "new_target": "eso era más largo que antes"
+  },
+  {
+   "id": "S0276L01U01",
+   "cls": "KEEP",
+   "known": "我还能在这里待一会儿",
+   "target": "puedo quedarme aquí un poco más aquí",
+   "role": "use",
+   "new_known": "我还能在这里待一会儿",
+   "new_target": "puedo quedarme aquí un poco más"
+  },
+  {
+   "id": "S0277L01U01",
+   "cls": "DROP",
+   "known": "我下周初有个重要会议",
+   "target": "tengo una reunión importante temprano la próxima semana aquí",
+   "role": "use",
+   "new_known": "我下周初有个重要会议",
+   "new_target": "tengo una reunión importante temprano la próxima semana"
+  },
+  {
+   "id": "S0277L01U03",
+   "cls": "DROP",
+   "known": "你有个重要会议吗",
+   "target": "¿tienes una reunión importante aquí?",
+   "role": "use",
+   "new_known": "你有个重要会议吗",
+   "new_target": "¿tienes una reunión importante?"
+  },
+  {
+   "id": "S0277L01U05",
+   "cls": "DROP",
+   "known": "那个重要会议很好",
+   "target": "esa reunión importante era bastante buena aquí",
+   "role": "use",
+   "new_known": "那个重要会议很好",
+   "new_target": "esa reunión importante era bastante buena"
+  },
+  {
+   "id": "S0278L01U01",
+   "cls": "DROP",
+   "known": "你昨晚必须把一切都完成吗",
+   "target": "¿tuviste que terminar todo anoche aquí?",
+   "role": "use",
+   "new_known": "你昨晚必须把一切都完成吗",
+   "new_target": "¿tuviste que terminar todo anoche?"
+  },
+  {
+   "id": "S0278L01U02",
+   "cls": "DROP",
+   "known": "我以为你必须把一切都完成",
+   "target": "pensé que tuviste que terminar todo aquí",
+   "role": "use",
+   "new_known": "我以为你必须把一切都完成",
+   "new_target": "pensé que tuviste que terminar todo"
+  },
+  {
+   "id": "S0278L01U03",
+   "cls": "DROP",
+   "known": "你昨晚必须完成吗",
+   "target": "¿tuviste que terminar eso anoche aquí?",
+   "role": "use",
+   "new_known": "你昨晚必须完成吗",
+   "new_target": "¿tuviste que terminar eso anoche?"
+  },
+  {
+   "id": "S0278L01U04",
+   "cls": "DROP",
+   "known": "你以前必须把一切都完成",
+   "target": "tuviste que terminar todo antes aquí",
+   "role": "use",
+   "new_known": "你以前必须把一切都完成",
+   "new_target": "tuviste que terminar todo antes"
+  },
+  {
+   "id": "S0279L01U01",
+   "cls": "DROP",
+   "known": "因为剩下的时间不多了",
+   "target": "porque no quedaba mucho tiempo aquí",
+   "role": "use",
+   "new_known": "因为剩下的时间不多了",
+   "new_target": "porque no quedaba mucho tiempo"
+  },
+  {
+   "id": "S0279L01U02",
+   "cls": "DROP",
+   "known": "我以为时间不多了",
+   "target": "pensé que no quedaba mucho tiempo aquí",
+   "role": "use",
+   "new_known": "我以为时间不多了",
+   "new_target": "pensé que no quedaba mucho tiempo"
+  },
+  {
+   "id": "S0279L01U03",
+   "cls": "DROP",
+   "known": "你觉得时间不多了吗？",
+   "target": "¿crees que no quedaba mucho tiempo aquí?",
+   "role": "use",
+   "new_known": "你觉得时间不多了吗？",
+   "new_target": "¿crees que no quedaba mucho tiempo?"
+  },
+  {
+   "id": "S0279L01U04",
+   "cls": "DROP",
+   "known": "那时候剩下的时间不多",
+   "target": "no quedaba mucho tiempo antes aquí",
+   "role": "use",
+   "new_known": "那时候剩下的时间不多",
+   "new_target": "no quedaba mucho tiempo antes"
+  },
+  {
+   "id": "S0279L01U05",
+   "cls": "DROP",
+   "known": "我以前觉得时间不多了",
+   "target": "pensé que no quedaba mucho tiempo desde antes aquí",
+   "role": "use",
+   "new_known": "我以前觉得时间不多了",
+   "new_target": "pensé que no quedaba mucho tiempo desde antes"
+  },
+  {
+   "id": "S0280L01U01",
+   "cls": "DROP",
+   "known": "我只需要做最重要的工作",
+   "target": "solo tuve que hacer el trabajo más importante aquí",
+   "role": "use",
+   "new_known": "我只需要做最重要的工作",
+   "new_target": "solo tuve que hacer el trabajo más importante"
+  },
+  {
+   "id": "S0280L01U02",
+   "cls": "DROP",
+   "known": "我以为只需要做最重要的工作",
+   "target": "pensé que solo tuve que hacer el trabajo más importante aquí",
+   "role": "use",
+   "new_known": "我以为只需要做最重要的工作",
+   "new_target": "pensé que solo tuve que hacer el trabajo más importante"
+  },
+  {
+   "id": "S0280L01U04",
+   "cls": "DROP",
+   "known": "那个最重要的工作是什么？",
+   "target": "¿cuál era el trabajo más importante aquí?",
+   "role": "use",
+   "new_known": "那个最重要的工作是什么？",
+   "new_target": "¿cuál era el trabajo más importante?"
+  },
+  {
+   "id": "S0280L01U05",
+   "cls": "DROP",
+   "known": "我以前只需要做最重要的工作",
+   "target": "solo tuve que hacer el trabajo más importante desde antes aquí",
+   "role": "use",
+   "new_known": "我以前只需要做最重要的工作",
+   "new_target": "solo tuve que hacer el trabajo más importante desde antes"
+  },
+  {
+   "id": "S0281L01U01",
+   "cls": "DROP",
+   "known": "¿你介意我喝完那个吗?",
+   "target": "¿te importa si termino eso aquí?",
+   "role": "use",
+   "new_known": "¿你介意我喝完那个吗?",
+   "new_target": "¿te importa si termino eso?"
+  },
+  {
+   "id": "S0281L01U03",
+   "cls": "DROP",
+   "known": "你介意我喝完吗",
+   "target": "¿te importa si termino algo aquí?",
+   "role": "use",
+   "new_known": "你介意我喝完吗",
+   "new_target": "¿te importa si termino algo?"
+  },
+  {
+   "id": "S0281L02U01",
+   "cls": "DROP",
+   "known": "你介意我喝完咖啡吗",
+   "target": "¿te importa si termino mi café aquí?",
+   "role": "use",
+   "new_known": "你介意我喝完咖啡吗",
+   "new_target": "¿te importa si termino mi café?"
+  },
+  {
+   "id": "S0281L03U01",
+   "cls": "DROP",
+   "known": "你介意我喝完咖啡你再开始吗",
+   "target": "¿te importa si termino mi café antes de que empieces aquí?",
+   "role": "use",
+   "new_known": "你介意我喝完咖啡你再开始吗",
+   "new_target": "¿te importa si termino mi café antes de que empieces?"
+  },
+  {
+   "id": "S0281L03U03",
+   "cls": "DROP",
+   "known": "我喝完咖啡你再开始",
+   "target": "termino mi café antes de que empieces aquí",
+   "role": "use",
+   "new_known": "我喝完咖啡你再开始",
+   "new_target": "termino mi café antes de que empieces"
+  },
+  {
+   "id": "S0282L01U03",
+   "cls": "DROP",
+   "known": "你觉得那没问题吗？",
+   "target": "¿crees que eso no es un problema aquí?",
+   "role": "use",
+   "new_known": "你觉得那没问题吗？",
+   "new_target": "¿crees que eso no es un problema?"
+  },
+  {
+   "id": "S0284L01U01",
+   "cls": "DROP",
+   "known": "你认识我妹妹的朋友吗",
+   "target": "¿conoces al amigo de mi hermana aquí?",
+   "role": "use",
+   "new_known": "你认识我妹妹的朋友吗",
+   "new_target": "¿conoces al amigo de mi hermana?"
+  },
+  {
+   "id": "S0285L01U05",
+   "cls": "DROP",
+   "known": "那个老朋友会说西班牙语吗?",
+   "target": "¿ese viejo amigo habla español aquí?",
+   "role": "use",
+   "new_known": "那个老朋友会说西班牙语吗?",
+   "new_target": "¿ese viejo amigo habla español?"
+  },
+  {
+   "id": "S0287L02U01",
+   "cls": "DROP",
+   "known": "你认识多少喜欢看电视的人？",
+   "target": "¿cuántas personas conoces a quienes les gusta ver la televisión aquí?",
+   "role": "use",
+   "new_known": "你认识多少喜欢看电视的人？",
+   "new_target": "¿cuántas personas conoces a quienes les gusta ver la televisión?"
+  },
+  {
+   "id": "S0287L02U03",
+   "cls": "DROP",
+   "known": "你认识喜欢看电视的人吗",
+   "target": "¿conoces a quienes les gusta ver la televisión aquí?",
+   "role": "use",
+   "new_known": "你认识喜欢看电视的人吗",
+   "new_target": "¿conoces a quienes les gusta ver la televisión?"
+  },
+  {
+   "id": "S0289L01U01",
+   "cls": "THERE",
+   "known": "我想知道她今天下午会不会在那里",
+   "target": "me pregunto si ella va a estar esta tarde aquí",
+   "role": "use",
+   "new_known": "我想知道她今天下午会不会在这里",
+   "new_target": "me pregunto si ella va a estar esta tarde aquí"
+  },
+  {
+   "id": "S0289L01U04",
+   "cls": "DROP",
+   "known": "我想知道他会不会帮我",
+   "target": "me pregunto si él va a ayudarme aquí",
+   "role": "use",
+   "new_known": "我想知道他会不会帮我",
+   "new_target": "me pregunto si él va a ayudarme"
+  },
+  {
+   "id": "S0290L01U01",
+   "cls": "DROP",
+   "known": "我想知道他知不知道答案",
+   "target": "me pregunto si él sabe la respuesta aquí",
+   "role": "use",
+   "new_known": "我想知道他知不知道答案",
+   "new_target": "me pregunto si él sabe la respuesta"
+  },
+  {
+   "id": "S0291L01U01",
+   "cls": "DROP",
+   "known": "我希望我很快就能说得更好",
+   "target": "espero poder hablar mejor pronto aquí",
+   "role": "use",
+   "new_known": "我希望我很快就能说得更好",
+   "new_target": "espero poder hablar mejor pronto"
+  },
+  {
+   "id": "S0294L01U01",
+   "cls": "DROP",
+   "known": "我今晚没足够时间",
+   "target": "no tengo suficiente tiempo esta noche aquí",
+   "role": "use",
+   "new_known": "我今晚没足够时间",
+   "new_target": "no tengo suficiente tiempo esta noche"
+  },
+  {
+   "id": "S0294L01U04",
+   "cls": "DROP",
+   "known": "我没足够时间那个",
+   "target": "no tengo suficiente tiempo para hacer eso aquí",
+   "role": "use",
+   "new_known": "我没足够时间那个",
+   "new_target": "no tengo suficiente tiempo para hacer eso"
+  },
+  {
+   "id": "S0294L02U01",
+   "cls": "DROP",
+   "known": "我今晚没足够时间给你打电话",
+   "target": "no tengo suficiente tiempo para llamarte esta noche aquí",
+   "role": "use",
+   "new_known": "我今晚没足够时间给你打电话",
+   "new_target": "no tengo suficiente tiempo para llamarte esta noche"
+  },
+  {
+   "id": "S0295L01U01",
+   "cls": "DROP",
+   "known": "我没说我想一天就完成",
+   "target": "no dije que quería terminar en un día aquí",
+   "role": "use",
+   "new_known": "我没说我想一天就完成",
+   "new_target": "no dije que quería terminar en un día"
+  },
+  {
+   "id": "S0295L01U02",
+   "cls": "DROP",
+   "known": "我以为我没说那个",
+   "target": "pensé que no dije eso aquí",
+   "role": "use",
+   "new_known": "我以为我没说那个",
+   "new_target": "pensé que no dije eso"
+  },
+  {
+   "id": "S0296L01U01",
+   "cls": "DROP",
+   "known": "我说我需要多一点时间",
+   "target": "dije que necesitaba un poco más de tiempo aquí",
+   "role": "use",
+   "new_known": "我说我需要多一点时间",
+   "new_target": "dije que necesitaba un poco más de tiempo"
+  },
+  {
+   "id": "S0296L01U02",
+   "cls": "DROP",
+   "known": "我以为我需要多一点时间",
+   "target": "pensé que necesitaba un poco más de tiempo aquí",
+   "role": "use",
+   "new_known": "我以为我需要多一点时间",
+   "new_target": "pensé que necesitaba un poco más de tiempo"
+  },
+  {
+   "id": "S0296L01U03",
+   "cls": "DROP",
+   "known": "你需要多一点时间吗？",
+   "target": "¿necesitas un poco más de tiempo aquí?",
+   "role": "use",
+   "new_known": "你需要多一点时间吗？",
+   "new_target": "¿necesitas un poco más de tiempo?"
+  },
+  {
+   "id": "S0296L01U04",
+   "cls": "DROP",
+   "known": "我以前需要多一点时间",
+   "target": "necesitaba un poco más de tiempo desde antes aquí",
+   "role": "use",
+   "new_known": "我以前需要多一点时间",
+   "new_target": "necesitaba un poco más de tiempo desde antes"
+  },
+  {
+   "id": "S0299L01U01",
+   "cls": "DROP",
+   "known": "他想付那个",
+   "target": "él quiere pagar eso aquí",
+   "role": "use",
+   "new_known": "他想付那个",
+   "new_target": "él quiere pagar eso"
+  },
+  {
+   "id": "S0299L01U03",
+   "cls": "DROP",
+   "known": "你想付多少？",
+   "target": "¿cuánto quieres pagar aquí?",
+   "role": "use",
+   "new_known": "你想付多少？",
+   "new_target": "¿cuánto quieres pagar?"
+  },
+  {
+   "id": "S0299L01U04",
+   "cls": "DROP",
+   "known": "他以前想付那个",
+   "target": "él quería pagar eso antes aquí",
+   "role": "use",
+   "new_known": "他以前想付那个",
+   "new_target": "él quería pagar eso antes"
+  },
+  {
+   "id": "S0299L01U05",
+   "cls": "DROP",
+   "known": "我想付那个",
+   "target": "yo quiero pagar eso aquí",
+   "role": "use",
+   "new_known": "我想付那个",
+   "new_target": "yo quiero pagar eso"
+  },
+  {
+   "id": "S0299L02U01",
+   "cls": "DROP",
+   "known": "他想付一半",
+   "target": "él quiere pagar la mitad aquí",
+   "role": "use",
+   "new_known": "他想付一半",
+   "new_target": "él quiere pagar la mitad"
+  },
+  {
+   "id": "S0299L02U03",
+   "cls": "DROP",
+   "known": "你想付一半吗",
+   "target": "¿quieres pagar la mitad aquí?",
+   "role": "use",
+   "new_known": "你想付一半吗",
+   "new_target": "¿quieres pagar la mitad?"
+  },
+  {
+   "id": "S0299L02U05",
+   "cls": "DROP",
+   "known": "他以前也想付一半",
+   "target": "él quería pagar la mitad antes aquí",
+   "role": "use",
+   "new_known": "他以前也想付一半",
+   "new_target": "él quería pagar la mitad antes"
+  },
+  {
+   "id": "S0300L01U03",
+   "cls": "DROP",
+   "known": "你不想显得那个吗",
+   "target": "¿no quieres parecer así aquí?",
+   "role": "use",
+   "new_known": "你不想显得那个吗",
+   "new_target": "¿no quieres parecer así?"
+  },
+  {
+   "id": "S0300L01U04",
+   "cls": "DROP",
+   "known": "她以前不想显得那个",
+   "target": "ella no quería parecer así antes aquí",
+   "role": "use",
+   "new_known": "她以前不想显得那个",
+   "new_target": "ella no quería parecer así antes"
+  },
+  {
+   "id": "S0300L01U05",
+   "cls": "DROP",
+   "known": "我不想显得那个",
+   "target": "yo no quiero parecer así aquí",
+   "role": "use",
+   "new_known": "我不想显得那个",
+   "new_target": "yo no quiero parecer así"
+  },
+  {
+   "id": "S0300L02U01",
+   "cls": "DROP",
+   "known": "她不想显得不友好",
+   "target": "ella no quiere parecer antipática aquí",
+   "role": "use",
+   "new_known": "她不想显得不友好",
+   "new_target": "ella no quiere parecer antipática"
+  },
+  {
+   "id": "S0300L02U04",
+   "cls": "DROP",
+   "known": "她以前不想显得不友好",
+   "target": "ella no quería parecer antipática antes aquí",
+   "role": "use",
+   "new_known": "她以前不想显得不友好",
+   "new_target": "ella no quería parecer antipática antes"
+  },
+  {
+   "id": "S0300L02U05",
+   "cls": "DROP",
+   "known": "我也不想显得不友好",
+   "target": "yo no quiero parecer antipática aquí",
+   "role": "use",
+   "new_known": "我也不想显得不友好",
+   "new_target": "yo no quiero parecer antipática"
+  }
+ ],
+ "apply_delete": [
+  {
+   "id": "S0181L02U01",
+   "cls": "DROP",
+   "known": "你有没有看到那个?",
+   "target": "¿has visto eso aquí?",
+   "role": "use",
+   "sibling": "spa_for_zho:S0181L02B02"
+  },
+  {
+   "id": "S0181L03U01",
+   "cls": "DROP",
+   "known": "你看到我的东西了吗",
+   "target": "¿has visto mis cosas aquí?",
+   "role": "use",
+   "sibling": "spa_for_zho:S0181L03B03"
+  },
+  {
+   "id": "S0196L01U03",
+   "cls": "DROP",
+   "known": "我儿子很好",
+   "target": "mi hijo es bueno aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0196L01B02"
+  },
+  {
+   "id": "S0202L01U01",
+   "cls": "DROP",
+   "known": "你会怎么做?",
+   "target": "¿qué harías aquí?",
+   "role": "use",
+   "sibling": "spa_for_zho:S0202L01B02"
+  },
+  {
+   "id": "S0202L02U02",
+   "cls": "DROP",
+   "known": "如果我请你那个",
+   "target": "si te pidiera eso aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0202L02B03"
+  },
+  {
+   "id": "S0211L02B03",
+   "cls": "DROP",
+   "known": "他们想请人帮忙",
+   "target": "querían pedir ayuda aquí",
+   "role": "build",
+   "sibling": "spa_for_zho:S0211L02U01"
+  },
+  {
+   "id": "S0212L01U01",
+   "cls": "DROP",
+   "known": "我们不知道那个",
+   "target": "no sabemos eso aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0212L01B02"
+  },
+  {
+   "id": "S0216L01U01",
+   "cls": "DROP",
+   "known": "我喝了那个",
+   "target": "tomé eso aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0216L01B02"
+  },
+  {
+   "id": "S0217L01U03",
+   "cls": "DROP",
+   "known": "我昨晚没有做什么",
+   "target": "no hice mucho anoche aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0217L01B03"
+  },
+  {
+   "id": "S0218L02B03",
+   "cls": "DROP",
+   "known": "放松一会儿很好",
+   "target": "fue agradable relajarse un rato aquí",
+   "role": "build",
+   "sibling": "spa_for_zho:S0218L02U01"
+  },
+  {
+   "id": "S0243L01B03",
+   "cls": "DROP",
+   "known": "我已经学了很多了",
+   "target": "ya he aprendido mucho aquí",
+   "role": "build",
+   "sibling": "spa_for_zho:S0243L01U01"
+  },
+  {
+   "id": "S0245L02U03",
+   "cls": "DROP",
+   "known": "她太忙了做那个",
+   "target": "estaba demasiado ocupada para hacer eso aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0245L02B03"
+  },
+  {
+   "id": "S0246L01U03",
+   "cls": "DROP",
+   "known": "你觉得挺好的吗",
+   "target": "¿pensé que era bastante bueno antes aquí?",
+   "role": "use"
+  },
+  {
+   "id": "S0261L01U01",
+   "cls": "DROP",
+   "known": "我觉得它可能是件重要的事",
+   "target": "creo que podría ser algo importante aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0261L01B03"
+  },
+  {
+   "id": "S0268L01U01",
+   "cls": "DROP",
+   "known": "她给我发了两封",
+   "target": "ella me envió dos aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0268L01B03"
+  },
+  {
+   "id": "S0272L01U01",
+   "cls": "DROP",
+   "known": "那个听起来很好",
+   "target": "eso suena como una buena idea aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0272L01B03"
+  },
+  {
+   "id": "S0287L01U03",
+   "cls": "DROP",
+   "known": "你认识多少人?",
+   "target": "¿cuántas personas conoces aquí?",
+   "role": "use",
+   "sibling": "spa_for_zho:S0287L01B03"
+  },
+  {
+   "id": "S0298L01U01",
+   "cls": "DROP",
+   "known": "我没什么好说的了",
+   "target": "no me queda nada que decir aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0298L01B03"
+  },
+  {
+   "id": "S0300L01U01",
+   "cls": "DROP",
+   "known": "她不想显得那个",
+   "target": "ella no quiere parecer así aquí",
+   "role": "use",
+   "sibling": "spa_for_zho:S0300L01B03"
+  }
+ ],
+ "apply_lego": [
+  {
+   "id": "S0051L03",
+   "known": "西班牙语",
+   "target": "amigo",
+   "is_new": true,
+   "new_known": "朋友"
+  },
+  {
+   "id": "S0122L02",
+   "known": "主意",
+   "target": "buena",
+   "is_new": true,
+   "new_known": "好"
+  }
+ ],
+ "held_ruling": [
+  {
+   "id": "S0156L01U02",
+   "why": "AMBIGUOUS 来/来了 — Kai: held for a later look"
+  },
+  {
+   "id": "S0156L01U04",
+   "why": "AMBIGUOUS 来/来了 — Kai: held for a later look"
+  },
+  {
+   "id": "S0181L03U05",
+   "why": "AMBIGUOUS 来/来了 — Kai: held for a later look"
+  },
+  {
+   "id": "S0196L01U01",
+   "why": "AMBIGUOUS 来/来了 — Kai: held for a later look"
+  }
+ ],
+ "held_drift": [],
+ "keep_nochange": 58,
+ "silent": {
+  "seeds": 365,
+  "legos": 0,
+  "phrases": 0
+ }
+}
