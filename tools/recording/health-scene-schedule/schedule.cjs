@@ -11,7 +11,7 @@ const here = (f) => path.join(__dirname, f);
 // --- settled by the plan (decisions Aran accepted) ---
 const REVISITS_PER_BUILD = 3;        // 3.4: each built sentence is revisited in the 3 blocks after its build
 const PAIR_DELAY = REVISITS_PER_BUILD + 1; // decision 4: a line's pair arrives the block after its LAST build's 3rd revisit
-const FINAL_STAGE = 8;               // decision 5: stage 8 (A 2x, B 2x) is final; live stage 9 unused
+const FINAL_STAGE = 8;               // decision 5: stage 8 (A 2x, B 2x) is final; live stage 9 unused; a pair drops out after its stage-8 block (Aran, 3 Dec)
 const BLOCKS_PER_STAGE = 1;          // decision 22: one stage per block
 const REMINDER = "You can practise earlier scenes in the listening mode"; // 3.8, after the outro in the drop-out block
 // --- choices the plan leaves unstated (listed at the top of the page so Aran can overrule) ---
@@ -109,14 +109,19 @@ function generate(approved, s1lines, s2lines, approved2) {
       if (rec && rec.block + PAIR_DELAY === blk) pairs.push({ L, arrive: blk });
     }
     // 3. listening: live pairs, older scene first, dialogue order (pairs list is already in that order)
-    const stageOf = (p) => Math.min(FINAL_STAGE, 1 + Math.floor((blk - p.arrive) / BLOCKS_PER_STAGE));
-    for (const p of pairs) block.listening.push({ L: p.L, stage: stageOf(p) });
-    // drop-out: a scene whose every pair is live and at the final stage
+    // PAIR DROP-OUT (Aran, 3 Dec 2026, review /d/370fab58, thread ww-0cd7dd69 msg 972: "a listening pair drops
+    // out of the health block once it reaches stage 8"): a pair plays its stage-8 block once and leaves; it no
+    // longer waits on stage 8 for its scene. Same rule as the learner app's healthBlock.ts (#374·AO).
+    // Uncapped: past FINAL_STAGE the pair has played its stage-8 block and has dropped out.
+    const stageOf = (p) => 1 + Math.floor((blk - p.arrive) / BLOCKS_PER_STAGE);
+    for (const p of pairs) if (stageOf(p) <= FINAL_STAGE) block.listening.push({ L: p.L, stage: stageOf(p) });
+    // a scene drops out (with the reminder) in the block its LAST pair plays stage 8: every pair has arrived
+    // and none is below stage 8 (the rest have already dropped out)
     for (const sc of [scene1, scene2]) {
-      const live = pairs.filter((p) => p.L.scene === sc[0].scene);
-      if (live.length === sc.length && live.every((p) => stageOf(p) === FINAL_STAGE)) {
+      if (sc[0].scene === 1 ? dropBlock : dropBlock2) continue;
+      const arrived = pairs.filter((p) => p.L.scene === sc[0].scene);
+      if (arrived.length === sc.length && arrived.every((p) => stageOf(p) >= FINAL_STAGE)) {
         block.drops.push(sc[0].scene); block.reminder = true;
-        for (const p of live) pairs.splice(pairs.indexOf(p), 1);
         if (sc[0].scene === 1) dropBlock = blk; else dropBlock2 = blk;
       }
     }
@@ -162,7 +167,7 @@ function render(approved, g, approved2) {
   o.push("4. The \"English for B\" in a pair is the pod line's own English. A is the whole recorded professional line, even where it was built in parts.");
   if (approved2) o.push("5. Scene 2's builds are the approved pieces in scene2-approved.json, not mechanical splits. A piece scene 1 already taught is not introduced again.");
   else o.push("5. Scene 2's placeholder builds are its professional lines split mechanically at full stops and question marks, as in the plan's 3.9. Its real splits will come from its own review page and will move scene 2's pair blocks.");
-  o.push("6. Nothing else is in a build: no review of other material inside it (plan 3.3). In the drop-out block, scene 1's last run-through is that block's own listening section, all at stage 8; nothing extra is added.", "");
+  o.push("6. Nothing else is in a build: no review of other material inside it (plan 3.3). A pair plays its stage-8 block once and then drops out of the listening (Aran, 3 Dec 2026); a scene drops out, with the reminder, in the block its last pair plays stage 8. Nothing extra is added.", "");
   o.push("## What a pair plays at each stage (plan 3.4)", "");
   for (let s = 1; s <= FINAL_STAGE; s++) o.push(`- Stage ${s}: ${STAGES[s].join(", ")}`);
   o.push("", "## The pairs", "");
