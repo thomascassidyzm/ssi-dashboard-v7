@@ -1,0 +1,632 @@
+{
+ "log": [
+  "  reword S0209L03B03: as a group | incontrandosi come gruppo  →  to learn by meeting as a group | imparare incontrandosi come gruppo",
+  "  reword S0209L03B04: meeting together | incontrandosi come gruppo  →  to work by meeting as a group | lavorare incontrandosi come gruppo",
+  "  reword S0209L03U05: I'd like to continue learning by meeting as a group | mi piacerebbe continuare a imparare incontrandosi come gruppo  →  they want to continue learning by meeting as a group | vogliono continuare a imparare incontrandosi come gruppo"
+ ],
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0209L03B03",
+   "set": {
+    "known_text": "to learn by meeting as a group",
+    "target_text": "imparare incontrandosi come gruppo",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "as a group",
+    "target_text": "incontrandosi come gruppo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03B03",
+   "slot": "known",
+   "audio_id": "059dce04-2c5e-4b12-a282-9f97c156bdc0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03B03",
+   "slot": "target1",
+   "audio_id": "cbce89b3-a637-4589-a165-743c3444a0de"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03B03",
+   "slot": "target2",
+   "audio_id": "be0eaab1-df7c-4475-b591-7c8af07b4b49"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0209L03B04",
+   "set": {
+    "known_text": "to work by meeting as a group",
+    "target_text": "lavorare incontrandosi come gruppo",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "meeting together",
+    "target_text": "incontrandosi come gruppo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03B04",
+   "slot": "known",
+   "audio_id": "f7bddd31-8253-4ba6-9964-9da62abc973b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03B04",
+   "slot": "target1",
+   "audio_id": "f72764a6-a65a-4a90-9fef-66b8aa0f8a86"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03B04",
+   "slot": "target2",
+   "audio_id": "748ccc2c-01f8-4f72-aba8-67b9998f5f2f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0209L03U05",
+   "set": {
+    "known_text": "they want to continue learning by meeting as a group",
+    "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "I'd like to continue learning by meeting as a group",
+    "target_text": "mi piacerebbe continuare a imparare incontrandosi come gruppo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03U05",
+   "slot": "known",
+   "audio_id": "12ec158b-6e46-4c8f-934d-2964c155866a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03U05",
+   "slot": "target1",
+   "audio_id": "6174bddc-0f77-4a24-a1e0-1d4e8adb3f2b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0209L03U05",
+   "slot": "target2",
+   "audio_id": "507b6f27-915b-4899-99d3-82e1e8c8a75c"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "67da2ccb-a3f7-499b-bc4a-f1890255b2e0",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03B03",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "as a group",
+     "target_text": "incontrandosi come gruppo",
+     "known_audio_id": "42840439-3a30-4a3c-9db9-9fe9518a9ab1",
+     "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+     "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03B03",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "to learn by meeting as a group",
+     "target_text": "imparare incontrandosi come gruppo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03B03",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "to learn by meeting as a group",
+     "target_text": "imparare incontrandosi come gruppo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03B03",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "059dce04-2c5e-4b12-a282-9f97c156bdc0",
+     "known_text": "to learn by meeting as a group",
+     "target_text": "imparare incontrandosi come gruppo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03B03",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "to learn by meeting as a group",
+     "target_text": "imparare incontrandosi come gruppo",
+     "known_audio_id": "059dce04-2c5e-4b12-a282-9f97c156bdc0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03B03",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "cbce89b3-a637-4589-a165-743c3444a0de",
+     "known_text": "to learn by meeting as a group",
+     "target_text": "imparare incontrandosi come gruppo",
+     "known_audio_id": "059dce04-2c5e-4b12-a282-9f97c156bdc0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03B03",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "to learn by meeting as a group",
+     "target_text": "imparare incontrandosi come gruppo",
+     "known_audio_id": "059dce04-2c5e-4b12-a282-9f97c156bdc0",
+     "target1_audio_id": "cbce89b3-a637-4589-a165-743c3444a0de",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03B03",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "be0eaab1-df7c-4475-b591-7c8af07b4b49",
+     "known_text": "to learn by meeting as a group",
+     "target_text": "imparare incontrandosi come gruppo",
+     "known_audio_id": "059dce04-2c5e-4b12-a282-9f97c156bdc0",
+     "target1_audio_id": "cbce89b3-a637-4589-a165-743c3444a0de",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03B04",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "meeting together",
+     "target_text": "incontrandosi come gruppo",
+     "known_audio_id": "aa93460a-3c16-4bbc-8d57-15a6ba468634",
+     "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+     "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03B04",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "to work by meeting as a group",
+     "target_text": "lavorare incontrandosi come gruppo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03B04",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "to work by meeting as a group",
+     "target_text": "lavorare incontrandosi come gruppo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03B04",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "f7bddd31-8253-4ba6-9964-9da62abc973b",
+     "known_text": "to work by meeting as a group",
+     "target_text": "lavorare incontrandosi come gruppo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03B04",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "to work by meeting as a group",
+     "target_text": "lavorare incontrandosi come gruppo",
+     "known_audio_id": "f7bddd31-8253-4ba6-9964-9da62abc973b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03B04",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "f72764a6-a65a-4a90-9fef-66b8aa0f8a86",
+     "known_text": "to work by meeting as a group",
+     "target_text": "lavorare incontrandosi come gruppo",
+     "known_audio_id": "f7bddd31-8253-4ba6-9964-9da62abc973b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03B04",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "to work by meeting as a group",
+     "target_text": "lavorare incontrandosi come gruppo",
+     "known_audio_id": "f7bddd31-8253-4ba6-9964-9da62abc973b",
+     "target1_audio_id": "f72764a6-a65a-4a90-9fef-66b8aa0f8a86",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03B04",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "748ccc2c-01f8-4f72-aba8-67b9998f5f2f",
+     "known_text": "to work by meeting as a group",
+     "target_text": "lavorare incontrandosi come gruppo",
+     "known_audio_id": "f7bddd31-8253-4ba6-9964-9da62abc973b",
+     "target1_audio_id": "f72764a6-a65a-4a90-9fef-66b8aa0f8a86",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03U05",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I'd like to continue learning by meeting as a group",
+     "target_text": "mi piacerebbe continuare a imparare incontrandosi come gruppo",
+     "known_audio_id": "adc3d095-f09a-475a-9640-06551ef6bfa7",
+     "target1_audio_id": "dccf78fe-bc00-4d0b-b031-077209348804",
+     "target2_audio_id": "b38cd79e-b261-44cc-9b98-fd34348af835",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03U05",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "they want to continue learning by meeting as a group",
+     "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03U05",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "they want to continue learning by meeting as a group",
+     "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03U05",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "12ec158b-6e46-4c8f-934d-2964c155866a",
+     "known_text": "they want to continue learning by meeting as a group",
+     "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03U05",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "they want to continue learning by meeting as a group",
+     "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+     "known_audio_id": "12ec158b-6e46-4c8f-934d-2964c155866a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03U05",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "6174bddc-0f77-4a24-a1e0-1d4e8adb3f2b",
+     "known_text": "they want to continue learning by meeting as a group",
+     "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+     "known_audio_id": "12ec158b-6e46-4c8f-934d-2964c155866a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0209L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0209L03U05",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "they want to continue learning by meeting as a group",
+     "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+     "known_audio_id": "12ec158b-6e46-4c8f-934d-2964c155866a",
+     "target1_audio_id": "6174bddc-0f77-4a24-a1e0-1d4e8adb3f2b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0209L03U05",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "507b6f27-915b-4899-99d3-82e1e8c8a75c",
+     "known_text": "they want to continue learning by meeting as a group",
+     "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+     "known_audio_id": "12ec158b-6e46-4c8f-934d-2964c155866a",
+     "target1_audio_id": "6174bddc-0f77-4a24-a1e0-1d4e8adb3f2b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03U05",
+    "set": {
+     "known_text": "I'd like to continue learning by meeting as a group",
+     "target_text": "mi piacerebbe continuare a imparare incontrandosi come gruppo",
+     "known_audio_id": "adc3d095-f09a-475a-9640-06551ef6bfa7",
+     "target1_audio_id": "dccf78fe-bc00-4d0b-b031-077209348804",
+     "target2_audio_id": "b38cd79e-b261-44cc-9b98-fd34348af835"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B04",
+    "set": {
+     "known_text": "meeting together",
+     "target_text": "incontrandosi come gruppo",
+     "known_audio_id": "aa93460a-3c16-4bbc-8d57-15a6ba468634",
+     "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+     "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B03",
+    "set": {
+     "known_text": "as a group",
+     "target_text": "incontrandosi come gruppo",
+     "known_audio_id": "42840439-3a30-4a3c-9db9-9fe9518a9ab1",
+     "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+     "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T14-51-35-378Z-67da2ccb-a3f7-499b-bc4a-f1890255b2e0.json"
+ }
+}

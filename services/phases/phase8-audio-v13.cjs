@@ -55,7 +55,7 @@ const { buildSourceIndex } = require('../shared/clone-copy-index.cjs')
 const createLogger = require('../shared/logger.cjs')
 const { identity: buildIdentity } = require('../shared/build-identity.cjs')
 const ttsService = require('../tts-service.cjs')
-const { toWordTimingsColumn } = require('../shared/word-timings.cjs')
+const { toWordTimingsColumn, shiftWordTimings } = require('../shared/word-timings.cjs')
 const { isRetiredPod } = require('../../tools/pods/serving-slug.cjs')
 // The language cast reader. phase8 does not go through loadVoiceConfig — it
 // reads course.voice_config off its own select — so it resolves explicitly.
@@ -2007,8 +2007,13 @@ async function masterAudio(audioBuffer, ttsText, opts = {}) {
     // The house call — same function, same tolerance and same pass ceiling as
     // the recording, splice, presentation and welcome/encouragement paths, so
     // the numbers cannot drift apart per path (audio-processor: HOUSE_LOUDNESS).
+    // LEAD-IN (cs #220·AO): only a caller that asks (opts.leadInMs — the re-record path) gets silence put in FRONT so the
+    // first sound sits where its neighbours' does. Adds only, fails open; see audioProcessor.padLeadIn.
+    const leadIn = opts.leadInMs ? await audioProcessor.padLeadIn(eosTail.path, path.join(tempDir, 'lead.wav'), opts.leadInMs) : null
+    if (leadIn && leadIn.refused) logger.warn(`masterAudio: lead-in pad refused — ${leadIn.refused}`)
+    else if (leadIn && leadIn.padded) logger.debug(`masterAudio: lead-in ${leadIn.leadMs}ms padded by ${leadIn.addedMs}ms`)
     const loudness = await audioProcessor.masterToHouseLoudness(
-      eosTail.path, masteredPath, targetLufs
+      leadIn && leadIn.padded ? leadIn.path : eosTail.path, masteredPath, targetLufs
     )
     if (loudness.converged) {
       logger.debug(`masterAudio: loudness ${loudness.inputLUFS} -> ${loudness.outputLUFS} LUFS in ${loudness.passes} pass(es)`)
@@ -2077,6 +2082,8 @@ async function masterAudio(audioBuffer, ttsText, opts = {}) {
         reason: loudness.reason,
       },
       loudnessVerdict,
+      // What the lead-in pad did, when one was asked for (cs #220·AO): a caller holding word timings shifts them by addedMs.
+      leadIn: leadIn ? { leadMs: leadIn.leadMs, addedMs: leadIn.addedMs } : null,
     }
   } finally {
     // Cleanup temp directory
@@ -5754,7 +5761,8 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         if (error) throw new RenderRequestError(`course_gender_expansions unreadable (${error.message}) — not rendered in the unprepared form`, 503, 'GENDER_PREP_MISSING')
         return (data || [])[0] || null
       },
-      ensureGender: ({ courseCode, text }) => genderHaikuService.ensureExpansionForText(courseCode, text, supabase),
+      ensureGender: ({ courseCode, text, knownTexts, holdWithoutKnown }) =>
+        genderHaikuService.ensureExpansionForText(courseCode, text, supabase, { knownTexts, holdWithoutKnown }),
       markerForm: ({ text, language, role }) => {
         if (!genderService.hasGenderMarker(text)) return null
         const m = genderService.analyzeAndExpand(text, language, role)
@@ -5951,7 +5959,9 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         let newKey = s3Key, durationMs = null
         const said = spokenText || text
         if (!newKey) {
-          const m = await masterAudio(audioBuffer, said, await voiceConfigService.masteringOptsFor(voiceId))
+          // A re-record starts like its neighbours (cs #220·AO): padded up to the house lead-in, its timings moved with it.
+          const m = await masterAudio(audioBuffer, said, { ...(await voiceConfigService.masteringOptsFor(voiceId)), leadInMs: audioProcessor.RERECORD_LEAD_IN_MS })
+          if (m.leadIn && m.leadIn.addedMs) wordTimings = shiftWordTimings(wordTimings, m.leadIn.addedMs / 1000)
           durationMs = m.durationMs
           newKey = `mastered/${uuidv4().toUpperCase()}.mp3`
           await s3.send(new PutObjectCommand({ Bucket: S3_BUCKET, Key: newKey, Body: m.buffer, ContentType: 'audio/mpeg', CacheControl: AUDIO_CACHE_CONTROL }))
@@ -5972,6 +5982,39 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         }
         // clip_index points at the row by audio_id, and the id never moves — nothing to re-index.
         return { audioId: replaceAudioId, s3Key: newKey, durationMs, revision: out.revision }
+      },
+      // PAD THE TAKE ALREADY SERVED (cs #220·AO): the row's current bytes with the house lead-in put in front. No provider call,
+      // nothing paid, the take is kept. Make before break like a re-record: new object uploaded and HEADed, then the row is
+      // swapped onto it at the next revision; the unpadded object stays in the bucket. The audio is decoded and encoded once
+      // more at the chain's own MP3 format, with no gain, limiter or trim applied. A clip that already has the lead-in is left
+      // exactly as it is (source 'lead-in-already', no new revision).
+      padLeadIn: async ({ row, requestedBy, purpose, dryRun }) => {
+        trialMode.assertNotTrial(row.id, row.s3_key)
+        const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'lead-in-'))
+        try {
+          const r = await s3.send(new GetObjectCommand({ Bucket: S3_BUCKET, Key: row.s3_key }))
+          const inF = path.join(dir, 'in.mp3'), wavF = path.join(dir, 'lead.wav'), outF = path.join(dir, 'out.mp3')
+          await fs.writeFile(inF, Buffer.from(await r.Body.transformToByteArray()))
+          const pad = await audioProcessor.padLeadIn(inF, wavF, audioProcessor.RERECORD_LEAD_IN_MS)
+          if (pad.refused) throw new RenderRequestError(`${row.id}: ${pad.refused}`, 409, 'LEAD_IN_UNMEASURED')
+          const base = { audioId: row.id, leadMs: pad.leadMs, addedMs: pad.addedMs, targetMs: audioProcessor.RERECORD_LEAD_IN_MS }
+          if (!pad.padded || dryRun) return { ...base, s3Key: row.s3_key, revision: null }
+          await audioProcessor.ffmpegFilterToLameMp3(wavF, outF)
+          const durationMs = Math.round((await audioProcessor.getAudioMetadata(outF)).duration * 1000)
+          const newKey = `mastered/${uuidv4().toUpperCase()}.mp3`
+          await s3.send(new PutObjectCommand({ Bucket: S3_BUCKET, Key: newKey, Body: await fs.readFile(outF), ContentType: 'audio/mpeg', CacheControl: AUDIO_CACHE_CONTROL }))
+          // The swap clears word_timings unless the patch brings them: the same take's timings, moved later by the pad.
+          const { data: cur, error: curErr } = await supabase.from('course_audio').select('word_timings').eq('id', row.id).maybeSingle()
+          if (curErr) throw new Error(`course_audio unreadable: ${curErr.message}`)
+          const out = await swapClipInPlace({
+            supabase, audioId: row.id, newS3Key: newKey, durationMs,
+            patch: { word_timings: shiftWordTimings(cur && cur.word_timings, pad.addedMs / 1000) },
+            source: 'audio-render-lead-in-pad', acceptedBy: `${requestedBy} via /api/audio/render`, reason: purpose,
+            verifyObject: async (k) => { try { await s3.send(new HeadObjectCommand({ Bucket: S3_BUCKET, Key: k })); return true } catch { return false } },
+            logger,
+          })
+          return { ...base, s3Key: newKey, durationMs, revision: out.revision }
+        } finally { await fs.remove(dir) }
       },
       // TRIAL (job #748): mastered like any clip, kept under trial/ with NO course_audio row and NO clip_index entry.
       // The render's Cartesia word timings are KEPT (job #577, Watson for Tom 2026-11-07): returned in the answer, and

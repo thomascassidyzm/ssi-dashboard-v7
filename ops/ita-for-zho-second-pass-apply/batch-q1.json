@@ -1,0 +1,573 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0151L02U04",
+  "set": {
+   "known_text": "那本来会发生的事很有趣。"
+  },
+  "expect": {
+   "known_text": "那会发生的事很有趣。",
+   "target_text": "era interessante quello che sarebbe successo",
+   "phrase_role": "use"
+  },
+  "_item": "1.02"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0151L02U03",
+  "set": {
+   "known_text": "我知道那本来不会发生。"
+  },
+  "expect": {
+   "known_text": "我知道那不会发生。",
+   "target_text": "so che non sarebbe successo",
+   "phrase_role": "use"
+  },
+  "_item": "1.02"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0151L02U02",
+  "expect": {
+   "known_text": "那现在不会发生。",
+   "target_text": "non sarebbe successo adesso",
+   "phrase_role": "use"
+  },
+  "_item": "1.02"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0151L02B03",
+  "expect": {
+   "known_text": "会发生得好",
+   "target_text": "sarebbe successo bene",
+   "phrase_role": "build"
+  },
+  "_item": "1.02"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0248L02",
+  "set": {
+   "known_text": "要回来"
+  },
+  "expect": {
+   "known_text": "回来",
+   "target_text": "indietro",
+   "is_new": true
+  },
+  "_item": "1.04"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0117L03U02",
+  "expect": {
+   "known_text": "我们做得好",
+   "target_text": "abbiamo fatto bene",
+   "phrase_role": "use"
+  },
+  "_item": "1.07"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0009L02U04",
+  "expect": {
+   "known_text": "我想和你说一点意大利语。",
+   "target_text": "voglio parlare un po’ italiano con te",
+   "phrase_role": "use"
+  },
+  "_item": "1.r01"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0009L02U01",
+  "expect": {
+   "known_text": "我想说一点意大利语。",
+   "target_text": "voglio parlare un po’ italiano",
+   "phrase_role": "use"
+  },
+  "_item": "1.r02"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0063L03U05",
+  "expect": {
+   "known_text": "你确定你不介意帮我吗？",
+   "target_text": "sei sicuro di non avere problemi a aiutarmi?",
+   "phrase_role": "use"
+  },
+  "_item": "1.r03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0065L03U02",
+  "expect": {
+   "known_text": "花时间测试自己很重要。",
+   "target_text": "prendersi del tempo per mettersi alla prova è importante",
+   "phrase_role": "use"
+  },
+  "_item": "1.r04"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0147L03U01",
+  "expect": {
+   "known_text": "她看到我紧张的时候对我很好。",
+   "target_text": "è stata molto gentile con me quando ha visto che ero nervoso",
+   "phrase_role": "use"
+  },
+  "_item": "1.r05"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0149L03U01",
+  "expect": {
+   "known_text": "这个不是很难所以我希望你会很快做完。",
+   "target_text": "non è molto difficile quindi spero che tu finisca presto",
+   "phrase_role": "use"
+  },
+  "_item": "1.r06"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0157L01U01",
+  "expect": {
+   "known_text": "我下个月不能在那里。",
+   "target_text": "non posso essere lì il mese prossimo",
+   "phrase_role": "use"
+  },
+  "_item": "1.r07"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0182L02U01",
+  "expect": {
+   "known_text": "你有没有看到我的钥匙？",
+   "target_text": "hai visto le mie chiavi?",
+   "phrase_role": "use"
+  },
+  "_item": "1.r08"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0187L01U01",
+  "expect": {
+   "known_text": "到目前为止我很高兴。",
+   "target_text": "finora sono molto felice",
+   "phrase_role": "use"
+  },
+  "_item": "1.r09"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0192L01U01",
+  "expect": {
+   "known_text": "我明天晚上很忙。",
+   "target_text": "domani sera sono molto occupato",
+   "phrase_role": "use"
+  },
+  "_item": "1.r10"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0193L01U01",
+  "expect": {
+   "known_text": "对不起，但是我今天太忙了。",
+   "target_text": "mi dispiace, ma sono troppo occupato oggi",
+   "phrase_role": "use"
+  },
+  "_item": "1.r11"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0199L01U01",
+  "expect": {
+   "known_text": "我朋友以前在办公室工作。",
+   "target_text": "il mio amico lavorava in ufficio",
+   "phrase_role": "use"
+  },
+  "_item": "1.r12"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0205L01U01",
+  "expect": {
+   "known_text": "我忘了我想说的词。",
+   "target_text": "ho dimenticato la parola che volevo dire",
+   "phrase_role": "use"
+  },
+  "_item": "1.r13"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0210L02U01",
+  "expect": {
+   "known_text": "他们觉得我们需要讨论这个问题。",
+   "target_text": "pensano che dobbiamo discutere di questo problema",
+   "phrase_role": "use"
+  },
+  "_item": "1.r14"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0216L01U02",
+  "expect": {
+   "known_text": "我昨天见了一个人。",
+   "target_text": "ho visto qualcuno ieri",
+   "phrase_role": "use"
+  },
+  "_item": "1.r15"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0215L01U02",
+  "expect": {
+   "known_text": "我今晚出去了。",
+   "target_text": "sono uscito questa sera",
+   "phrase_role": "use"
+  },
+  "_item": "1.r16"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0225L02U03",
+  "expect": {
+   "known_text": "他会给一个答案。",
+   "target_text": "lui darebbe una risposta",
+   "phrase_role": "use"
+  },
+  "_item": "1.r17"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0238L02U02",
+  "expect": {
+   "known_text": "你认识我吗？",
+   "target_text": "tu conosci me?",
+   "phrase_role": "use"
+  },
+  "_item": "1.r18"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0040L01B01",
+  "expect": {
+   "known_text": "感觉怎么样?",
+   "target_text": "come ti senti?",
+   "phrase_role": "build"
+  },
+  "_item": "1.r19"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0054L01B03",
+  "expect": {
+   "known_text": "我们之前想开始多学",
+   "target_text": "volevamo cominciare a imparare",
+   "phrase_role": "build"
+  },
+  "_item": "1.r20"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0091L01B02",
+  "expect": {
+   "known_text": "很难思考",
+   "target_text": "difficile pensare",
+   "phrase_role": "build"
+  },
+  "_item": "1.r21"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0103L01B01",
+  "expect": {
+   "known_text": "听很好",
+   "target_text": "sentire bene",
+   "phrase_role": "build"
+  },
+  "_item": "1.r22"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0106L01B01",
+  "expect": {
+   "known_text": "觉得开心很好",
+   "target_text": "sentirci felici bene",
+   "phrase_role": "build"
+  },
+  "_item": "1.r23"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0106L02B03",
+  "expect": {
+   "known_text": "努力很好",
+   "target_text": "lavorare duro bene",
+   "phrase_role": "build"
+  },
+  "_item": "1.r24"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0116L01B01",
+  "expect": {
+   "known_text": "最好的选择",
+   "target_text": "la scelta migliore",
+   "phrase_role": "build"
+  },
+  "_item": "1.r25"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0182L02B01",
+  "expect": {
+   "known_text": "钥匙。",
+   "target_text": "le chiavi",
+   "phrase_role": "build"
+  },
+  "_item": "1.r26"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0003L03U01",
+  "set": {
+   "known_text": "我在试着尽量多说意大利语。"
+  },
+  "expect": {
+   "known_text": "我在试着多说意大利语。",
+   "target_text": "sto cercando di parlare italiano il più spesso possibile",
+   "phrase_role": "use"
+  },
+  "_item": "1.d01"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0022L02U05",
+  "set": {
+   "known_text": "我想快点见别人。"
+  },
+  "expect": {
+   "known_text": "我想快点见人",
+   "target_text": "voglio incontrare qualcun altro in fretta",
+   "phrase_role": "use"
+  },
+  "_item": "1.d02"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0022L02U03",
+  "set": {
+   "known_text": "我在试着见别人。"
+  },
+  "expect": {
+   "known_text": "我在试着见一些人",
+   "target_text": "sto cercando di incontrare qualcun altro",
+   "phrase_role": "use"
+  },
+  "_item": "1.d03"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0033L02B01",
+  "set": {
+   "known_text": "你在学意大利语"
+  },
+  "expect": {
+   "known_text": "学意大利语",
+   "target_text": "stai imparando l'italiano",
+   "phrase_role": "build"
+  },
+  "_item": "1.d04"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0222L01U02",
+  "set": {
+   "known_text": "他在试着解释一些东西。"
+  },
+  "expect": {
+   "known_text": "他在试着解释。",
+   "target_text": "sta cercando di spiegare qualcosa",
+   "phrase_role": "use"
+  },
+  "_item": "1.d05"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0227L02U01",
+  "set": {
+   "known_text": "那个男人会告诉我一些东西。"
+  },
+  "expect": {
+   "known_text": "那个男人会告诉我。",
+   "target_text": "quell'uomo mi dirà qualcosa",
+   "phrase_role": "use"
+  },
+  "_item": "1.d06"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0139L01",
+  "set": {
+   "target_text": "mi dispiace"
+  },
+  "expect": {
+   "known_text": "对不起",
+   "target_text": "dispiace",
+   "is_new": true
+  },
+  "_item": "1.l01"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0139L01",
+  "slot": "target1",
+  "audio_id": "2735825c-c828-472a-bd63-6fa4ede71942",
+  "_item": "1.l01",
+  "_from": "S0139L01B01"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0139L01",
+  "slot": "target2",
+  "audio_id": "2b3ea9c4-4988-4a05-b0c2-302e76f0dbb5",
+  "_item": "1.l01",
+  "_from": "S0139L01B01"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0184L03",
+  "set": {
+   "target_text": "in ufficio"
+  },
+  "expect": {
+   "known_text": "在办公室",
+   "target_text": "ufficio",
+   "is_new": true
+  },
+  "_item": "1.l02"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0184L03",
+  "slot": "target1",
+  "audio_id": "4bce4fc4-a278-4932-acb5-42b7358a38de",
+  "_item": "1.l02",
+  "_from": "S0184L03B01"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0184L03",
+  "slot": "target2",
+  "audio_id": "94c5f249-4133-4663-84b7-233aadf878b7",
+  "_item": "1.l02",
+  "_from": "S0184L03B01"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0225L02",
+  "set": {
+   "target_text": "una risposta"
+  },
+  "expect": {
+   "known_text": "一个答案",
+   "target_text": "risposta",
+   "is_new": true
+  },
+  "_item": "1.l04"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0225L02",
+  "slot": "target1",
+  "audio_id": "9e030894-ac5e-414c-9daa-c2528f81e68c",
+  "_item": "1.l04",
+  "_from": "S0225L02B02"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0225L02",
+  "slot": "target2",
+  "audio_id": "b09ca077-dcb9-4d01-bc42-9b26190c3a42",
+  "_item": "1.l04",
+  "_from": "S0225L02B02"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0296L01",
+  "set": {
+   "target_text": "avevo bisogno"
+  },
+  "expect": {
+   "known_text": "我需要",
+   "target_text": "avevo",
+   "is_new": true
+  },
+  "_item": "1.l05"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0296L01",
+  "slot": "target1",
+  "audio_id": "699ddeb8-57c3-47c7-b060-977ff072cb54",
+  "_item": "1.l05",
+  "_from": "S0296L01B03"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0296L01",
+  "slot": "target2",
+  "audio_id": "04fc53bd-1255-4f95-b325-521b46d2ed26",
+  "_item": "1.l05",
+  "_from": "S0296L01B03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0296L01B02",
+  "expect": {
+   "known_text": "我过去有很多工作",
+   "target_text": "avevo molto lavoro",
+   "phrase_role": "build"
+  },
+  "_item": "1.l05"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0296L01U01",
+  "expect": {
+   "known_text": "我过去有时间。",
+   "target_text": "avevo tempo",
+   "phrase_role": "use"
+  },
+  "_item": "1.l05"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0296L01U02",
+  "expect": {
+   "known_text": "我过去有会议。",
+   "target_text": "avevo una riunione",
+   "phrase_role": "use"
+  },
+  "_item": "1.l05"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0296L01U05",
+  "expect": {
+   "known_text": "我过去有足够时间。",
+   "target_text": "avevo abbastanza tempo",
+   "phrase_role": "use"
+  },
+  "_item": "1.l05"
+ }
+]

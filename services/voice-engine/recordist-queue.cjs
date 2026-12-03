@@ -730,6 +730,9 @@ function castEntryFor(podCast, speaker, podId) {
  * that clip (propagate/swap below), so the line is recorded again the moment she records it.
  * A want with no grant behaves exactly as before.
  */
+/** The card of re-record wants marked `pin_top` (cs #65·AO): drawn first on the booth home. */
+const PINNED_KIND = 'pinned'
+
 function requeueGrant(want) {
   if (!want || typeof want !== 'object') return null
   const voiceId = typeof want.requeue_for === 'string' ? want.requeue_for.trim() : ''
@@ -2095,12 +2098,18 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
       duplicatesCollapsed += 1
       continue
     }
+    // PINNED TO THE TOP (Aran, 2026-12-02, cs #65·AO): a want carrying `pin_top: true` is a line a
+    // course is waiting on — the Welsh v2 slots where NEITHER voice has a human take, the last audio
+    // blockers before Wednesday's launch. It is the same re-record line (same clip id, same take route:
+    // recordRerecordClip regenerates the clip in place, make-before-break), drawn as its own
+    // 'pinned' card that the booth puts first. `known_text` on the want is the English shown beside it.
+    const pinned = w.rerecord_wanted.pin_top === true
     const line = {
       id: w.id,
       podId: null,
       order: Number.MAX_SAFE_INTEGER,   // after the pod lines, stably
       text,
-      knownText: null,
+      knownText: pinned && typeof w.rerecord_wanted.known_text === 'string' ? w.rerecord_wanted.known_text : null,
       speaker: null,
       courseCode: w.course_code,
       voiceId,
@@ -2108,7 +2117,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
       duplicateOf: [],
       // `kind` tells the surface how to READ this line. Narration text carries
       // <src>/<tgt> markup — it must be rendered, never read aloud as tags.
-      kind: 'rerecord',
+      kind: pinned ? PINNED_KIND : 'rerecord',
       role: w.role,
       rerecordWanted: true,
       rerecordReason: w.rerecord_wanted.reason || null,
@@ -3814,6 +3823,11 @@ function applyVoiceoverGrants(lines, clips, recordist) {
   const spellings = (recordist && (recordist.spellings || [recordist.voiceId])) || []
   const byKey = new Map()
   for (const c of clips || []) {
+    // A PINNED GRANT IS ASKED FOR ONCE, ON 'Record these first' (cs #80·AO, Aran 2 Dec 2026: his 12 built-in-mic
+    // Miliwn a Mwy Pod takes go to the top of his booth). A want with pin_top is already a pinned stand-alone line
+    // (buildLanguageLines PINNED_KIND) whose take regenerates this same clip row in place (recordRerecordClip), so
+    // the voiceover line leaves it alone: no re-open on its own card, no claim — otherwise it shows twice.
+    if (c.rerecord_wanted && c.rerecord_wanted.pin_top === true) continue
     const g = requeueGrant(c.rerecord_wanted)
     if (!g || !spellings.includes(g.voiceId)) continue
     const k = `${c.course_code}|${c.role}|${spokenWordsKey(c.text)}`

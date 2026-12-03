@@ -1,0 +1,262 @@
+{
+ "log": [
+  "S0091L02 → \"enough | abbastanza\" (new, keeps its rows); S0091L04 inserted not-new \"quickly | velocemente\" = S0020L03",
+  "  new S0091L02B05 build (bare LEGO): enough | abbastanza",
+  "  new S0091L02U09 use: I haven't got enough time | non ho abbastanza tempo",
+  "  new S0091L02U10 use: it's not enough | non è abbastanza"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0091L02",
+   "set": {
+    "known_text": "enough",
+    "target_text": "abbastanza",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "quickly enough",
+    "target_text": "abbastanza velocemente"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L02",
+   "slot": "known",
+   "audio_id": "a0034217-3465-4bf9-9c8f-491c50fc70bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L02",
+   "slot": "target1",
+   "audio_id": "41595bb3-93eb-4e01-a0fc-5ab54d1785b5"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L02",
+   "slot": "target2",
+   "audio_id": "f90d7732-e684-4224-aa9e-f8bb853a5162"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L02",
+   "slot": "presentation",
+   "audio_id": "a248fbb2-ee56-4b7d-8c98-59fa0807c30b"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 91,
+    "lego_index": 4,
+    "known_text": "quickly",
+    "target_text": "velocemente",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L04",
+   "slot": "known",
+   "audio_id": "73453dba-8d48-4dc3-8728-853e171f2c86"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L04",
+   "slot": "target1",
+   "audio_id": "6df51f47-e146-4bf1-abce-5484bb34cb9b"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L04",
+   "slot": "target2",
+   "audio_id": "b2b29ff5-c599-4df9-a81c-e20e09675582"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0091L02B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "enough",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 10,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 91,
+    "target_text": "abbastanza",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02B05",
+   "slot": "known",
+   "audio_id": "a0034217-3465-4bf9-9c8f-491c50fc70bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02B05",
+   "slot": "target1",
+   "audio_id": "41595bb3-93eb-4e01-a0fc-5ab54d1785b5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02B05",
+   "slot": "target2",
+   "audio_id": "f90d7732-e684-4224-aa9e-f8bb853a5162"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0091L02U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I haven't got enough time",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 23,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 91,
+    "target_text": "non ho abbastanza tempo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U09",
+   "slot": "known",
+   "audio_id": "ba7cb49e-6314-4d16-8145-d7c51e03df5d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U09",
+   "slot": "target1",
+   "audio_id": "27dc16dc-024e-4787-8d6b-a435a7df9a9a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U09",
+   "slot": "target2",
+   "audio_id": "19a0220e-e199-4c93-acb1-30ffa255bbac"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0091L02U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "it's not enough",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 16,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 91,
+    "target_text": "non è abbastanza",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U10",
+   "slot": "known",
+   "audio_id": "ccdc2a18-e031-4565-bee5-8873a3a4fa1f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U10",
+   "slot": "target1",
+   "audio_id": "19da8dce-9028-4721-a21b-fd80e5395bfe"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U10",
+   "slot": "target2",
+   "audio_id": "83cf157b-9c18-4962-877d-a08b366e23dc"
+  }
+ ],
+ "response": {
+  "ok": true
+ }
+}

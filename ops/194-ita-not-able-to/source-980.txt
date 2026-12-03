@@ -1,0 +1,307 @@
+// THE APP'S OWN FONT-SIZE SELECTOR (Tom, 2026-08-22: "the document will open. That's the thing
+// that I want to be bigger"). Same origin, same key, no new setting — cs_fontScale is written by
+// the A-/A+ buttons in the top bar (public/index.html applyFz()) and read here directly, in both
+// the standalone /d/ page and this page loaded inside the shell's iframe. Runs before the
+// body is parsed so .doc never paints small and jumps — one read, one property, before content.
+(function(){
+ function clampFz(v){ v=parseFloat(v); return (v>=0.8&&v<=2.2) ? v : 1; }
+ function apply(){ try{ document.documentElement.style.setProperty("--fz", clampFz(localStorage.getItem("cs_fontScale"))); }catch(e){} }
+ apply();
+ // a scale change while this doc is already open (the shelf's iframe, mid-review) re-applies live
+ try{ window.addEventListener("storage", function(e){ if(!e.key || e.key==="cs_fontScale") apply(); }); }catch(e){}
+})();
+// THE APP'S OWN DISPLAY MODE (Tom, 2026-08-29: "docs are ALWAYS in dark mode - they should
+// respect the current display mode, same as they respect global font size settings"). Same shape
+// as the font-scale script above it and for the same reasons: same origin, same key, no new
+// setting — cs_theme is written by the app (app/src/composables/useDeviceLook.js, and the boot
+// block in public/index.html) and only READ here. This page is a consumer of the theme, never an
+// author of it, so there is no seeding: a device that has never met the app reads as Light.
+// Runs before the body is parsed so a doc never paints dark and flips white.
+(function(){
+ function apply(){
+ try{
+ // three themes since 2026-11-09 (Light, Apple, OLED): read with the app's own mapping —
+ // "dark" is Apple, "auto" / nothing / unknown is Light. A reader only, so no write-back here.
+ var r=localStorage.getItem("cs_theme");
+ var t=r==="dark"?"apple":(r==="light"||r==="apple"||r==="oled")?r:"light";
+ var light = t==="light";
+ var c=document.documentElement.classList;
+ c.toggle("light",light);
+ c.toggle("oled",t==="oled");
+ c.toggle("apple",t==="apple");
+ // THE COLOUR TRIAL (#38): the app's candidate palette, read the same way (cs_pal: a | b | c; absent =
+ // today's look, and then nothing below DOC_PAL_CSS applies). A reader only.
+ var p=localStorage.getItem("cs_pal");
+ if(p==="a"||p==="b"||p==="c") document.documentElement.setAttribute("data-pal",p); else document.documentElement.removeAttribute("data-pal");
+ }catch(e){}
+ }
+ apply();
+ // a mode change while this doc is already open (the shelf's iframe, mid-read) re-applies live…
+ try{ window.addEventListener("storage", function(e){ if(!e.key || e.key==="cs_theme" || e.key==="cs_pal") apply(); }); }catch(e){}
+})();
+ ita_for_eng: does 'I'm not able to' work for non riesco? (read-only) 
+/* quiet on purpose — this is his calm room, not browser chrome: muted text, the surface's own
+ panel colour, no shadow, and it never moves or grows. Top-left and fixed, so it is in the same
+ place on every page he lands on, cold or otherwise. */
+.csback{position:fixed;top:calc(7px + env(safe-area-inset-top));left:calc(8px + env(safe-area-inset-left));z-index:20;
+ display:inline-flex;align-items:center;gap:6px;padding:8px 13px 8px 11px;border-radius:999px;
+ background:var(--csback-bg,rgba(30,36,47,.94));border:1px solid var(--csback-line,#3c4755);color:var(--csback-fg,#99a5b6);text-decoration:none;
+ font:12.5px/1 ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial;
+ -webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);-webkit-tap-highlight-color:transparent}
+.csback .arw{font-size:14px;line-height:1}
+.csback:active{background:var(--csback-abg,#2a323f);color:var(--csback-afg,#d9e0ea)}
+/* EVERY VALUE ABOVE IS var(--csback-*, ) ON PURPOSE, AND THE PREFIX IS THE
+ POINT. This same CSS is injected at serve time into the hand-written pages under
+ public/evidence/, which do NOT go through DOC_PAGE and so have neither the palettes nor the
+ theme script — there every fallback fires and the chip is byte-identical to what it was.
+ The first cut of this used the palette's own --line/--muted/--d2/--text, which is wrong for a
+ rule that gets injected into somebody else's page: 24 of the 59 evidence pages define those
+ very names in their own :root, and two of them are LIGHT pages defining --line:#dde3ea — the
+ chip would have taken a pale border onto its dark pill and lost its edge. A private prefix
+ nothing else can collide with is what makes "unchanged on evidence pages" a fact rather than a
+ hope. On a doc page DOC_PAGE defines all five per theme and the chip follows the mode, instead
+ of floating as a dark pill over a light page. */
+/* the room the link stands in — added by the script, so a page that drops the link (inside the
+ reader pane) does not keep a gap where it would have been */
+body.csback-on{padding-top:36px}
+/* THE THREE PALETTES, TAKEN VERBATIM FROM app/src/styles/tokens.css so this page and the app
+ can never drift apart on colour. The classes are the app's own (html.light / html.oled),
+ written by the boot script in the head above off cs_theme.
+ --code-text travels WITH --code, and .doc code/.doc pre code read it rather than inheriting
+ --text: that pairing is the whole fix tokens.css already paid for once — light theme's console
+ black painted black-on-black because pre's type lost to var(--text) (Tom's 16:19 screenshot,
+ 2026-08-13). A code block is a PANEL, not a console: in light it is paper with dark type on it.
+ --fail is here for one consumer, the recording mic, whose red used to be a hardcoded #ff6b6b. */
+:root{--void:#161c26;--d1:#1e242f;--d2:#2a323f;--line:#3c4755;--text:#d9e0ea;--muted:#99a5b6;--gold:#ffd24a;--code:#10151d;--code-text:#d9e0ea;--fail:#ff6b6b;--csback-bg:rgba(30,36,47,.94);--csback-line:#3c4755;--csback-fg:#99a5b6;--csback-abg:#2a323f;--csback-afg:#d9e0ea;--fz:1}
+html.light{--void:#eef1f5;--d1:#ffffff;--d2:#e7ebf1;--line:#c3cdda;--text:#1c2430;--muted:#47556a;--gold:#8a680f;--code:#f6f8fc;--code-text:#1c2430;--fail:#d64545;--csback-bg:rgba(255,255,255,.94);--csback-line:#c3cdda;--csback-fg:#47556a;--csback-abg:#e7ebf1;--csback-afg:#1c2430}
+html.oled{--void:#000000;--d1:#0b0e13;--d2:#141922;--line:#252d3a;--text:#b8c0cc;--muted:#828d9c;--code:#070a0f;--code-text:#b8c0cc;--csback-bg:rgba(11,14,19,.94);--csback-line:#252d3a;--csback-fg:#828d9c;--csback-abg:#141922;--csback-afg:#b8c0cc}
+html.apple{--void:#1c1c1e;--d1:#2c2c2e;--d2:#3a3a3c;--line:#38383a;--text:#f5f5f7;--muted:rgba(235,235,245,.6);--code:#141416;--code-text:#f5f5f7;--csback-bg:rgba(44,44,46,.94);--csback-line:#38383a;--csback-fg:rgba(235,235,245,.6);--csback-abg:#3a3a3c;--csback-afg:#f5f5f7}
+html.apple,html.apple body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",ui-sans-serif,"Segoe UI",Roboto,Helvetica,Arial;-webkit-font-smoothing:auto;font-weight:450}
+*{box-sizing:border-box}
+/* overflow-x:hidden earns its keep only here: zoom scales .doc's OWN box, not just its content —
+ at the 2.2 ceiling .doc's 100%-of-viewport width renders past the phone's actual width, and
+ without this a mobile browser silently WIDENS THE WHOLE LAYOUT VIEWPORT to fit it, which drags
+ the fixed reply bar hundreds of px down off-screen (measured live: barTop 1077 on an 844px
+ viewport — see doc-fontscale-probe.cjs). This clips that overflow instead of letting it resize
+ the page under the bar. */
+html,body{margin:0;overflow-x:hidden;background:var(--void);color:var(--text);font:15px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial;-webkit-font-smoothing:antialiased}
+/* zoom, not rem: the SAME mechanism applyFz() already uses on #rows/#boardBody/#threadsBody, so
+ the doc scales identically to the rest of the app and nothing has to be re-derived. zoom also
+ scales .doc's OWN padding-bottom (the 110px clearance for the reply bar) along with everything
+ else inside it — verified live, not assumed, see doc-fontscale-probe.cjs — so that clearance
+ does not need a second, separate scale-up here. */
+.doc{max-width:820px;margin:0 auto;padding:calc(16px + env(safe-area-inset-top)) 16px calc(84px + env(safe-area-inset-bottom));zoom:var(--fz,1)}
+.doc h1,.doc h2,.doc h3{line-height:1.3;color:var(--text)}
+.doc h1{font-size:22px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.doc h2{font-size:18px;margin-top:1.6em}
+.doc h3{font-size:15.5px;margin-top:1.4em}
+.doc p{margin:.8em 0}
+.doc a{color:var(--gold)}
+.doc code{background:var(--code);color:var(--code-text);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font:12.5px ui-monospace,Menlo,monospace}
+.doc pre{background:var(--code);color:var(--code-text);border:1px solid var(--line);border-radius:9px;padding:11px 12px;overflow-x:auto;margin:8px 0}
+.doc pre code{background:none;color:var(--code-text);border:none;padding:0;font-size:12px;line-height:1.5}
+.doc ul,.doc ol{padding-left:1.4em}
+.doc li{margin:.3em 0}
+.doc blockquote{margin:8px 0;padding:4px 12px;border-left:3px solid var(--line);color:var(--muted)}
+/* TAP TO COPY (#76·AI, Tom 2026-11-16: "Give me a copy button please for anything I need to paste"): the
+ room's own ⧉, added by DOC_COPY below to every fenced block and quote; text WRAPS on a phone, never scrolls sideways */
+.doc pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.doc pre code{white-space:inherit}
+.doc pre.cpw,.doc blockquote.cpw{position:relative;padding-right:46px;min-height:44px;overflow-wrap:anywhere}
+.doc .cpy{position:absolute;top:2px;right:2px;background:var(--d3,var(--d2));border:1px solid var(--line);border-radius:6px;color:var(--muted);cursor:pointer;min-width:38px;height:38px;padding:0 6px;display:flex;align-items:center;justify-content:center;opacity:.75;font-size:14px;-webkit-tap-highlight-color:transparent}
+.doc .cpy:hover,.doc .cpy:active{opacity:1;color:var(--gold)}
+.doc .cpy svg{width:1em;height:1em}
+.cptoast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:11;pointer-events:none;background:var(--d2);border:1px solid var(--line);border-radius:20px;color:var(--text);font-size:12px;font-weight:600;padding:6px 14px;white-space:nowrap}
+.doc .tblw{overflow-x:auto;margin:8px 0;-webkit-overflow-scrolling:touch}
+.doc table{border-collapse:collapse;font-size:12.5px;width:max-content}
+.doc th,.doc td{border:1px solid var(--line);padding:4px 8px;text-align:left;white-space:nowrap}
+.doc th{background:var(--code);color:var(--code-text);font-weight:700}
+.doc .fname{color:var(--muted);font-size:12px;margin-bottom:4px}
+.doc audio{display:block;width:100%;margin:10px 0}
+/* #77·AH (Tom 2026-11-11: "If I go to actual size, I have to scroll ... to see the bottom of the photo"):
+ on a desktop a photo was sized by width alone, so a phone screenshot at 788 px wide ran ~1700 px tall.
+ Fit it by the smaller of width and height: never taller than the window less room for the back pill,
+ a heading above and the reply bar below; width follows its own shape; never cropped (contain) and never
+ blown up (max-width/height only shrink). Divided by --fz because .doc is zoomed by the text-size control
+ and zoom scales vh too, so the cap holds at every A-/A+ step. Fine pointers only: the phone is untouched. */
+@media (hover:hover) and (pointer:fine){.doc img{max-height:calc((100vh - 170px) / var(--fz,1));width:auto;max-width:100%;object-fit:contain}}
+/* --kbd is the keyboard's own term, written by the script below and 0 everywhere else — see it
+ for why it exists and why it is inert inside the app. z-index because a reply bar the document
+ can paint over is the same complaint wearing a different coat. */
+/* font-size, not zoom: the bar is position:fixed and its keyboard lift (below) translates it by an
+ UNSCALED pixel measurement taken off visualViewport — a zoom here would land the bar off that
+ measurement over the keyboard. font-size scales the bar's own text and, through it, #rgo/#rmic/
+ #rsend (font:inherit) and #rtext (font-size:max(16px,1em), so 16px stays the floor at every
+ scale — the iOS no-focus-zoom rule below still holds).
+ CAPPED at 1.6, not the doc's full 2.2 — measured live on a 390px phone: at the true 2.2 the
+ "Go ahead" pill alone ate 205 of 390px and #rtext was squeezed to a 50px sliver, its placeholder
+ wrapping one letter per line (doc-fontscale-probe.cjs caught this by width, not just visibility).
+ The bar still honours the setting up to a full 60% bigger — it just doesn't chase the doc's
+ ceiling into breaking its own row on a narrow phone. */
+.respbar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--d1);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));font-size:calc(15px*min(var(--fz,1),1.6))}
+/* flex-end, not center: once the box grows the buttons stay on the bottom line beside the caret,
+ which is where the main composer puts them (2026-08-21) */
+.respbar .rrow{display:flex;gap:8px;max-width:820px;margin:0 auto;align-items:flex-end}
+.respbar button{font:inherit;border-radius:9px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.respbar #rgo{background:var(--d2);color:var(--gold);border:1px solid var(--line);padding:8px 14px;white-space:nowrap;font-weight:600}
+/* a TEXTAREA since 2026-08-21 — an cannot hold a second line, let alone grow to show it.
+ rows="1" is the resting height (CSS owns it, so nothing stale can be baked in); max-height is
+ the ceiling the main composer uses, after which it scrolls; 16px is the floor that stops iOS
+ zooming the page on focus. */
+.respbar #rtext{flex:1;min-width:0;font:inherit;font-size:max(16px,1em);font-family:inherit;line-height:1.4;resize:none;overflow-y:auto;max-height:140px;background:var(--void);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:8px 11px;outline:none}
+.respbar #rtext::placeholder{color:var(--muted)}
+.respbar #rsend{background:var(--d2);color:var(--text);border:1px solid var(--line);padding:8px 12px}
+/* 🎤 sits between the pill and the box, the same order the chat composer uses (📎 🎤 box ↑) and
+ the same quiet chip — the gold stays on the one action. States are the chat's states exactly:
+ arming breathes fast in the idle colour (an answer to the tap, not a lie that it is recording),
+ recording is red and breathing, transcribing is dim and inert. */
+.respbar #rmic{background:var(--d2);color:var(--muted);border:1px solid var(--line);padding:8px 11px;font-size:15px;line-height:1.4}
+.respbar #rmic.rec{color:var(--fail);border-color:var(--fail);animation:micpulse 1.3s ease-in-out infinite}
+.respbar #rmic.arming{animation:micpulse .55s ease-in-out infinite}
+.respbar #rmic.busy{opacity:.45;pointer-events:none}
+@keyframes micpulse{0%,100%{opacity:1}50%{opacity:.35}}
+.respbar .rstat{max-width:820px;margin:0 auto 6px;font-size:12.5px;color:var(--muted)}
+.respbar .rstat.err{color:var(--gold);cursor:pointer}
+/* THE LIFT, and it exists only while a keyboard does. Both the class and --kbd are written by the
+ script below, on this page's own top-level measurement — so nothing here applies on a desktop,
+ inside the app's iframe, or on any page that never sees a keyboard: no transform, no stacking
+ context, no padding change, not one property different from before.
+ The home-indicator gap is the keyboard's own once lifted; keeping it would sit the bar 34px off
+ the keys and read as a misplaced bar rather than a considered one. */
+.respbar.kbup{transform:translateY(calc(-1 * var(--kbd, 0px)));padding-bottom:8px}
+ html[data-pal="a"].light{ --accent:#1c2430; --accent-ink:#ffffff; --link:#17488a; --ok:#1b6e43; --warn:#855000; --danger:#b3302f; }
+html[data-pal="a"].apple{ --accent:#f5f5f7; --accent-ink:#1c1c1e; --link:#8fc0ff; --ok:#7fd1a6; --warn:#e6b566; --danger:#ff958c; }
+html[data-pal="a"].oled { --accent:#b8c0cc; --accent-ink:#000000; --link:#7fb0ee; --ok:#6dbb93; --warn:#cfa55c; --danger:#ee7f76; }
+html[data-pal="b"].light{ --accent:#214a82; --accent-ink:#ffffff; --link:#214a82; --ok:#1b6e43; --warn:#855000; --danger:#b3302f; }
+html[data-pal="b"].apple{ --accent:#9ec1ee; --accent-ink:#1c1c1e; --link:#9ec1ee; --ok:#7fd1a6; --warn:#e6b566; --danger:#ff958c; }
+html[data-pal="b"].oled { --accent:#86a9d8; --accent-ink:#000000; --link:#86a9d8; --ok:#6dbb93; --warn:#cfa55c; --danger:#ee7f76; }
+html[data-pal="c"].light{ --accent:#6b5a3c; --accent-ink:#ffffff; --link:#17488a; --ok:#1b6e43; --warn:#964c00; --danger:#b3302f; }
+html[data-pal="c"].apple{ --accent:#d6c7a4; --accent-ink:#1c1c1e; --link:#8fc0ff; --ok:#7fd1a6; --warn:#eda35e; --danger:#ff958c; }
+html[data-pal="c"].oled { --accent:#b5a787; --accent-ink:#000000; --link:#7fb0ee; --ok:#6dbb93; --warn:#d49556; --danger:#ee7f76; }
+html[data-pal] .doc a{color:var(--link)}
+html[data-pal] .respbar #rgo{color:var(--accent)}
+html[data-pal] .respbar .rstat.err{color:var(--warn)}
+html[data-pal] .respbar #rmic.rec{color:var(--danger);border-color:var(--danger)}
+ ← Command 
+(function(){
+ var a=document.getElementById("csback"); if(!a) return;
+ // INSIDE THE SURFACE'S OWN READER PANE there is already a ✕ that hands the box back, and the
+ // frame around this iframe is the surface — a second way out there is clutter, not rescue.
+ var top=false; try{ top = window.top===window.self; }catch(e){ top=false; }
+ if(!top){ a.parentNode.removeChild(a); return; }
+ document.body.classList.add("csback-on");
+ // BACK MEANS PROVENANCE: if he came from the surface (or from another doc on it), the honest
+ // way back is the entry he already has in history, restored exactly as he left it. A COLD open
+ // — a pasted link, a new tab, a push notification — has no such entry, and there the href is
+ // the whole point: it lands him in the room this doc was published from.
+ a.addEventListener("click",function(e){
+ var r=document.referrer||"";
+ if(history.length>1 && (r===location.origin+"/" || r.indexOf(location.origin+"/")===0)){
+ e.preventDefault(); history.back();
+ }
+ });
+})();
+ ita_for_eng: does 'I'm not able to' work for non riesco? (read-only) ita_for_eng: does "I'm not able to" work for non riesco ? (read-only) Verdict: works with 5 rewordings. "I'm not able to" sits naturally on 49 of the 55 present-tense non riesco a entries (seeds, LEGOs, components and phrases). Four questions read better as "why am I not able to…?", one row needs present tense, and one row ("I can't stop looking at your eyes") reads clinical whatever you do. No English prompt anywhere in the course already says "not able to", "unable" or "weren't able", so the change creates no new clash, and it clears the "I can't" clash with non posso . Read live on 2 Dec ~13:50Z through Popty's read routes ( /seeds , which carries every LEGO and basket row; /lego/:id/basket ; /presentation/:id ; /learning-journey/search ). Nothing was written and nothing was rendered. #973's two deletes (S0113L01U01, U05) are treated as already gone. S0059L03U08 is treated as already non posso : its English "I can't do it next week" stays as it is. Nothing proposed adds an "as in" explanation. 
+ Character count (English re-say, known voice only) block rows needing a new English clip chars (all rows) chars (distinct strings, which is what library-first actually renders) A. core (present non riesco a ) 53 2,118 1,876 (46 distinct) B. other persons/tenses (optional) 35 1,385 1,092 (28 new distinct) intros (presentation, no "as in") A: S0057L01 + S0113L01 = 87 · A+B: 5 intros = 218 A alone ≈ 2,205 chars (1,963 distinct). A+B ≈ 3,721 chars (3,186 distinct). The 6 LEGO-component entries (the …/c rows) are text only and have no clip. Two target-side items are not counted: S0399L01U04 below, and S0059L03U08, which is #973's. Clashes New clashes created: none. Once A+B is applied, no English prompt that says "able", "can't" or "couldn't" has two Italian answers. I checked every seed, LEGO and basket row. The only same-English/two-Italian pair left is the old one at 275/276, "unfortunately I can't stay longer than that" ( stare vs restare ). That is not one of these rows. Clashes already live today, fixed by block B. "I couldn't" is non potevo (LEGO S0384L01, and S0148L02 after K36). But S0518L04B02/B03/U01–U05 ("I couldn't imagine…" = non riuscivo a ) and S0596L02U02 ("I couldn't close my eyes" = non riuscivo a ) give the same English a second Italian. "I wasn't able to…" fixes all of them. S0489L04U02 "…I won't be able to work" = non riesco a lavorare . That collides with non potrò = "I won't be able to" (seed 24, about 20 rows). A changes it to "…I'm not able to work". S0526L03 : B02 and U06 have the same Italian but two different Englishes ("can't manage to guess" / "can't guess"). The component "you can't = tu non riesca " also sits against "you can't = non puoi ". In B, the whole family becomes "you're not able to". Flags only, not proposed: - "can you" is the component puoi (seed 150) and also the LEGO riesci (S0174L01). That clash is old. If Kai wants "able" to mean riuscire throughout, "are you able to…?" would be the matching change for the riesci rows, but nothing here proposes it.
+ - S0525L02B03 "are you able to finish today?" = sei riuscito a finire oggi? . The tense is wrong; it should be "have you been able to…?". Once "I'm not able to" means riesco , "are you able to" reads as riesci .
+ - S0140L01U07 "I don't know if I can see…" = non so se riesco , while "I don't know if I can…" = non so se posso at 136 and 645. It doesn't clash with any identical prompt. For consistency it could become "…if I'm able to see…".
+ - S0518L04: the LEGO's English is "I wasn't able to imagine" but its Italian is only non riuscivo a . That mismatch is old. B fixes the English to "I wasn't able to".
+ Known-side vocabulary. "able" first appears at seed 11 ("to be able to | poter"), well before the first non riesco (seed 57). So the controlled-English rule is not broken. One mapping is worth knowing about, though it is not a ZUT clash. Up to now "able" has meant potere (seed 11 poter , 24 non potrò , 168 potrò ) and later essere in grado di (445–447 "they will / won't be able to"). "I'm not able to" now becomes riuscire 's present tense. A learner who works from the words could say non posso or non sono in grado di for it. non sono in grado di does not occur in the course, and the course already uses "able" for riuscire at 518, 525 and 563. 
+ Stilted rows (no natural "not able to") S0486L01U07 "I can't stop looking at your eyes" → "I'm not able to stop looking at your eyes". "I can't stop…" is an idiom, and "not able" makes the compliment sound clinical. Either accept it or delete the row. The basket has other rows. S0399L01U04 "I can't waste any more time" = non riesco a perdere più tempo . The Italian is the problem: it says "I don't manage to waste more time". "I'm not able to waste…" would carry the same error. Suggestion: re-say the Italian as non posso perdere più tempo and keep the English. No other row says "I can't waste any more time", so there is no clash. This is a target-side change (t1+t2 ≈ 2×28 chars), not counted above. 
+ Rows handled elsewhere 
+ S0113L01U01 "I can't do it today" and S0113L01U05 "I can't think about it now": deleted by #973. S0059L03U08 "I can't do it next week": re-said as non posso by #973. Rows that already say "able" (S0563L01 + 10 rows, S0564L01U01/U04/U06, seeds 563/564, S0525L02) need no change. 
+ The table A. Core: present-tense non riesco a that says "I can't" (what Kai asked about) row Italian current English proposed English chars mark S0057 non riesco a ricordare come dire quello che volevo dire I can't remember how to say what I wanted to say I'm not able to remember how to say what I wanted to say 56 fine — seed; seed sentence S0057L01 non riesco a ricordare I can't remember I'm not able to remember 24 fine — LEGO; LEGO S0057L01/c ricordare remember I'm not able to — fine — LEGO component (text only, no clip); component of S0057L01 S0057L01B01 non riesco a ricordare I can't remember I'm not able to remember 24 fine S0057L01B03 non riesco a ricordare questo I can't remember this I'm not able to remember this 29 fine S0057L01B04 non riesco a ricordare come dire I can't remember how to say I'm not able to remember how to say 35 fine S0057L01C01 non riesco a I can't I'm not able to 15 fine — component row S0057L01U01 non riesco a ricordare questo I can't remember it I'm not able to remember it 27 fine S0057L01U02 non riesco a ricordare qual è la risposta I can't remember what the answer is I'm not able to remember what the answer is 43 fine S0057L01U03 non riesco a ricordare come dire questo I can't remember how to say this I'm not able to remember how to say this 40 fine S0057L01U04 non riesco a ricordare alcune parole I can't remember a few words I'm not able to remember a few words 36 fine S0057L01U05 non riesco a ricordare come dire alcune parole I can't remember how to say a few words I'm not able to remember how to say a few words 47 fine S0057L01U06 non riesco a ricordare altre cose I can't remember other things I'm not able to remember other things 37 fine S0057L01U07 non riesco a ricordare questo adesso I can't remember it now I'm not able to remember it now 31 fine S0057L01U08 non riesco a ricordare cose interessanti I can't remember interesting things I'm not able to remember interesting things 43 fine S0057L02U02 non riesco a dire quello che volevo dire I can't say what I wanted to say I'm not able to say what I wanted to say 40 fine S0057L02U05 non riesco a ricordare come dire quello che volevo dire I can't remember how to say what I wanted to say I'm not able to remember how to say what I wanted to say 56 fine — same text as seed 57 S0058L03U08 non riesco a ricordare abbastanza parole I can't remember enough words I'm not able to remember enough words 37 fine S0059L02U08 non riesco a ricordare quello che devo fare I can't remember what I have to do I'm not able to remember what I have to do 42 fine S0060L02U02 non riesco a fare questo ancora I can't do it yet I'm not able to do it yet 25 fine S0060L02U04 non riesco a parlare italiano ancora I can't speak Italian yet I'm not able to speak Italian yet 33 fine S0061L02U04 so quello che intendo, ma non riesco a dirlo I know what I mean, but I can't say it I know what I mean, but I'm not able to say it 46 fine S0066L02U04 non riesco a trovare la risposta I can’t find the answer I'm not able to find the answer 31 fine — also fixes curly apostrophe S0084L01U05 non riesco a capire quello che ha detto I can't understand what he said I'm not able to understand what he said 39 fine S0091L02U03 non riesco a capire abbastanza velocemente quando parlano I can't understand quickly enough when they speak I'm not able to understand quickly enough when they speak 57 fine S0091L02U08 non riesco a pensare abbastanza velocemente a questo I can't think quickly enough about this I'm not able to think quickly enough about this 47 fine S0098L04U07 volevo dire qualcos'altro, ma non riesco a ricordare I wanted to say something else, but I can't remember I wanted to say something else, but I'm not able to remember 60 fine S0113 perché non riesco a ricordare quello che hai detto? why can't I remember what you said? why am I not able to remember what you said? 44 reworded — seed; seed sentence; question form S0113L01 non riesco a I can't I'm not able to 15 fine — LEGO; LEGO S0113L01/c non riesco a I can't I'm not able to — fine — LEGO component (text only, no clip); component of S0113L01 S0113L01B01 non riesco a I can't I'm not able to 15 fine S0113L01B03 non riesco a ricordare I can't remember I'm not able to remember 24 fine — same text as S0057L01 (same Italian, so no clash) S0113L01B04 perché non riesco a ricordare? why can't I remember? why am I not able to remember? 30 reworded — question S0113L01U07 perché non riesco a farlo così? why can't I do it like this? why am I not able to do it like this? 37 reworded — question; a little heavy S0113L01U08 non riesco a parlare quando sono stanco I can't speak when I'm tired I'm not able to speak when I'm tired 36 fine S0113L01U09 perché non riesco a ricordare quello che hai detto? why can't I remember what you said? why am I not able to remember what you said? 44 reworded — question; seed row S0131L03U08 non riesco a pensare perché ho troppe parole in testa I can't think because I have too many words in my head I'm not able to think because I have too many words in my head 62 fine S0131L04U07 non riesco a pensare perché troppe cose mi girano in testa I can't think because too many things are going around in my head I'm not able to think because too many things are going around in my head 73 fine S0140 mi dispiace che non riesco a vedere quello che stai provando a mostrarmi I'm sorry that I can't see what you're trying to show me I'm sorry that I'm not able to see what you're trying to show me 64 fine — seed; seed sentence S0140L01U05 non riesco a vedere quello che stai provando a mostrarmi I can't see what you're trying to show me I'm not able to see what you're trying to show me 49 fine S0140L01U08 mi dispiace che non riesco a vedere quello che stai provando a mostrarmi I'm sorry that I can't see what you're trying to show me I'm sorry that I'm not able to see what you're trying to show me 64 fine — seed row S0150L02U08 non riesco a ricordare come ti chiami I can't remember what your name is I'm not able to remember what your name is 42 fine S0180L01U08 non riesco a trovare il mio libro I can't find my book I'm not able to find my book 28 fine S0182L01U04 non riesco a trovare le mie chiavi I can't find my keys I'm not able to find my keys 28 fine S0195L01U06 non riesco a trovare i soldi I can't find the money I'm not able to find the money 30 fine S0195L02U08 non riesco a ricordare dove ho lasciato i soldi I can't remember where I left the money I'm not able to remember where I left the money 47 fine S0195L03U06 non riesco a trovare quello che ho lasciato sul tavolo I can't find what I left on the table I'm not able to find what I left on the table 45 fine S0463L02U02 non riesco a trovare il numero della mia stanza I can't find the number of my room I'm not able to find the number of my room 42 fine S0486L01U07 non riesco a smettere di guardare i tuoi occhi I can't stop looking at your eyes I'm not able to stop looking at your eyes 41 stilted — "I can't stop looking" is an idiom; "not able to" makes a compliment sound clinical. Suggest: delete the row, or accept it S0489L04U02 se non mi fai un caffè non riesco a lavorare if you don't make me a coffee I won't be able to work if you don't make me a coffee I'm not able to work 50 reworded — now says "won't be able to", which is non potrò's English (seed 24); present matches the Italian S0559L02U03 non riesco a trovare il sentiero nel bosco I can't find the path through the wood I'm not able to find the path through the wood 46 fine S0563L02B03 non riesco a continuare ancora a lungo I can't keep going any longer I'm not able to keep going any longer 37 fine S0564L01U02 non riesco a farlo senza il tuo aiuto I can't do it without your help I'm not able to do it without your help 39 fine S0648L01U12 non riesco a ricordare quello che ha detto, signora I can't remember what you said madam I'm not able to remember what you said madam 44 fine S0663L01U09 non riesco a ricordare quello che avete detto I can't remember what you all said I'm not able to remember what you all said 42 fine B. Same split for the other persons and tenses (optional, recommended) row Italian current English proposed English chars mark S0399L01U04 non riesco a perdere più tempo I can't waste any more time (Italian change) non posso perdere più tempo — stilted — "non riesco a perdere più tempo" means "I don't manage to waste more time"; "I'm not able to waste any more time" says the wrong thing. Suggest re-saying the ITALIAN as non posso (English stays "I can't waste any more time"); target-side re-say, not counted in English chars S0433 non sono riusciti a scoprire quando iniziava il film they couldn't find out when the film started they weren't able to find out when the film started 51 reworded — seed; seed sentence S0433L01 non sono riusciti a they couldn't they weren't able to 20 reworded — LEGO; LEGO S0433L01/c a to they weren't able — reworded — LEGO component (text only, no clip); component; target "non sono riusciti" has no "a" S0433L01B01 non sono riusciti a they couldn’t manage to they weren't able to 20 reworded — was "they couldn't manage to" S0433L01B02 non sono riusciti a scoprire they couldn't find out they weren't able to find out 29 reworded S0433L01B03 non sono riusciti a chiedere they couldn't ask they weren't able to ask 24 reworded S0433L01C01 non sono riusciti they couldn't they weren't able 17 reworded — component row S0433L01U01 non sono riusciti a scoprire cosa they couldn't find out what they weren't able to find out what 34 reworded S0433L01U02 non sono riusciti a scoprire come funziona they couldn't find out how it works they weren't able to find out how it works 42 reworded S0433L01U03 non sono riusciti a capire che cosa voleva they couldn't understand what he wanted they weren't able to understand what he wanted 46 reworded S0433L01U04 non sono riusciti a trovare un tavolo per quattro they couldn't find a table for four they weren't able to find a table for four 42 reworded S0433L01U05 non sono riusciti a dirmi perché they couldn't tell me why they weren't able to tell me why 32 reworded S0433L03U01 non sono riusciti a scoprire quando iniziava il film they couldn't find out when the film started they weren't able to find out when the film started 51 reworded — seed row S0518 non riuscivo a immaginarmi con esattamente lo stesso problema I couldn't imagine myself having exactly the same problem I wasn't able to imagine myself having exactly the same problem 63 reworded — seed; seed sentence S0518L04 non riuscivo a I wasn't able to imagine I wasn't able to 16 reworded — LEGO; LEGO: known says "…imagine" but target is only "non riuscivo a" (an old mismatch); this makes the English match S0518L04B01 non riuscivo a I wasn't able to imagine I wasn't able to 16 reworded — same mismatch as the LEGO S0518L04B02 non riuscivo a immaginarmi I couldn't imagine I wasn't able to imagine 24 reworded — "I couldn't" = non potevo (S0384L01, S0148L02): live clash today S0518L04B03 non riuscivo a immaginarmi lo stesso problema I couldn't imagine the same problem I wasn't able to imagine the same problem 41 reworded — live clash today, as above S0518L04U01 non riuscivo a immaginarmi con esattamente lo stesso problema I couldn't imagine myself having exactly the same problem I wasn't able to imagine myself having exactly the same problem 63 reworded — seed row S0518L04U02 non riuscivo a immaginarmi quello che sarebbe successo I couldn't imagine what was going to happen I wasn't able to imagine what was going to happen 49 reworded S0518L04U03 non riuscivo a immaginarmi lo stesso problema di nuovo I couldn't imagine having the same problem again I wasn't able to imagine having the same problem again 54 reworded S0518L04U04 non riuscivo a immaginarmi che fosse esattamente lo stesso I couldn't imagine it was exactly the same I wasn't able to imagine it was exactly the same 48 reworded S0518L04U05 non riuscivo a immaginarmi che fosse lo stesso problema I couldn't imagine it was the same problem I wasn't able to imagine it was the same problem 48 reworded S0526 trovo difficile credere che tu non riesca a indovinare I'm finding it hard to believe that you can't guess I'm finding it hard to believe that you're not able to guess 60 reworded — seed; seed sentence S0526L03 che tu non riesca a that you can't manage to that you're not able to 23 reworded — LEGO; LEGO; was "that you can't manage to" S0526L03/c a manage to you're not able — reworded — LEGO component (text only, no clip); component (target "tu non riesca") S0526L03B01 che tu non riesca a that you can't manage to that you're not able to 23 reworded S0526L03B02 trovo difficile credere che tu non riesca a indovinare I'm finding it hard to believe that you can't manage to guess I'm finding it hard to believe that you're not able to guess 60 reworded — same Italian as U06; today B02 and U06 give one Italian two Englishes S0526L03B03 temo che tu non riesca a finire I'm afraid that you can't manage to finish I'm afraid that you're not able to finish 41 reworded S0526L03C01 che tu non riesca that you can't that you're not able 20 reworded — component row (target "che tu non riesca") S0526L03U01 trovo difficile credere che tu non riesca a capire I'm finding it hard to believe that you can't manage to understand I'm finding it hard to believe that you're not able to understand 65 reworded S0526L03U02 è difficile credere che tu non riesca a restare it's hard to believe that you can't manage to stay it's hard to believe that you're not able to stay 49 reworded S0526L03U03 credo che tu non riesca a indovinare I believe that you can't manage to guess I believe that you're not able to guess 39 reworded S0526L03U04 mi dispiace che tu non riesca a venire I'm sorry that you can't manage to come I'm sorry that you're not able to come 38 reworded S0526L03U05 non è possibile che tu non riesca a farlo it's not possible that you can't manage to do it it's not possible that you're not able to do it 47 reworded — two "not"s; acceptable S0526L03U06 trovo difficile credere che tu non riesca a indovinare I'm finding it hard to believe that you can't guess I'm finding it hard to believe that you're not able to guess 60 reworded — seed row; duplicate of B02 once aligned S0596L02U02 non riuscivo a chiudere gli occhi I couldn't close my eyes I wasn't able to close my eyes 30 reworded — "I couldn't" = non potevo: live clash today (function(){
+var I=' ',
+CP=I+' ',
+OK=I+' ',toast=null,tt=null;
+function put(s){
+ if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(s).then(function(){return true;},fb);
+ return Promise.resolve(fb());
+ function fb(){try{var ta=document.createElement("textarea");ta.value=s;ta.setAttribute("readonly","");ta.style.cssText="position:fixed;top:0;left:0;opacity:0";document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,s.length);var ok=document.execCommand("copy");document.body.removeChild(ta);return !!ok;}catch(e){return false;}}
+}
+function say(t){if(!toast){toast=document.createElement("div");toast.className="cptoast";toast.setAttribute("aria-live","polite");document.body.appendChild(toast);}toast.textContent=t;toast.hidden=false;clearTimeout(tt);tt=setTimeout(function(){toast.hidden=true;},1600);}
+document.querySelectorAll(".doc pre, .doc blockquote").forEach(function(el){
+ var b=document.createElement("button");b.type="button";b.className="cpy";b.title="copy";b.setAttribute("aria-label","Copy this");b.innerHTML=CP;
+ el.classList.add("cpw");el.insertBefore(b,el.firstChild);
+ b.addEventListener("click",function(){
+ var code=el.tagName==="PRE"&&el.querySelector("code"),s;
+ if(code)s=code.textContent.replace(/\n$/,"");
+ else s=el.innerText.replace(/^\s+|\s+$/g,""); // the button is an icon: it adds no text
+ put(s).then(function(ok){say(ok?(code?"Code copied":"Text copied"):"Couldn't copy");b.innerHTML=ok?OK:CP;setTimeout(function(){b.innerHTML=CP;},900);});
+ });
+});
+})(); 
+.doc .pabar{position:sticky;top:calc(6px + env(safe-area-inset-top));z-index:5;display:flex;gap:8px;align-items:center;margin:8px 0 12px;padding:8px 10px;background:var(--d1);border:1px solid var(--line);border-radius:12px}
+body.csback-on .doc .pabar{top:calc((44px + env(safe-area-inset-top)) / var(--fz,1))}
+.doc .pabar button{font:inherit;font-weight:600;border-radius:9px;border:1px solid var(--line);background:var(--d2);color:var(--text);padding:8px 13px;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap}
+.doc .pabar .pago{color:var(--gold)}
+.doc .pabar button[hidden]{display:none}
+.doc .pabar .pastat{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap}
+.doc .pa-on{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.doc p.pa-on,.doc .pa-lab.pa-on{background:var(--d2)}
+html[data-pal] .doc .pabar .pago{color:var(--accent)}
+html[data-pal] .doc .pa-on{outline-color:var(--accent)}
+ (function(){
+var doc=document.querySelector(".doc"); if(!doc) return;
+var A=[].slice.call(doc.querySelectorAll("audio")); if(A.length<2) return;
+var run=false, idx=-1, held=false, lit=[];
+var bar=document.createElement("div"); bar.className="pabar"; bar.setAttribute("role","group"); bar.setAttribute("aria-label","Play all clips");
+bar.innerHTML=' ▶ Play all ⏸ Pause ⏭ Skip '+A.length+' clips ';
+var fname=doc.querySelector(".fname"); doc.insertBefore(bar, fname ? fname.nextSibling : doc.firstChild);
+var go=bar.querySelector(".pago"), pz=bar.querySelector(".papause"), sk=bar.querySelector(".paskip"), st=bar.querySelector(".pastat");
+// the ROW is the player's own block plus the bold label above it (clip-page.cjs writes label, blank, player)
+function row(a){
+ var b=a; while(b.parentNode && b.parentNode!==doc) b=b.parentNode;
+ if(b.parentNode!==doc) b=a;
+ var r=[b], p=b.previousElementSibling;
+ if(p && p!==bar && !p.querySelector("audio") && /^(P|H[1-6])$/.test(p.tagName) && (p.textContent||"").length<300) r.unshift(p);
+ return r;
+}
+function light(i){
+ lit.forEach(function(e){ e.classList.remove("pa-on"); }); lit=[];
+ if(i<0) return;
+ lit=row(A[i]); lit.forEach(function(e){ e.classList.add("pa-on"); });
+ try{ lit[0].scrollIntoView({block:"center",behavior:"smooth"}); }catch(e){ lit[0].scrollIntoView(); }
+}
+function ui(){
+ go.hidden=run; pz.hidden=!run; sk.hidden=!run;
+ pz.textContent=held?"▶ Resume":"⏸ Pause";
+ st.textContent=run ? (idx+1)+" / "+A.length : A.length+" clips";
+}
+function only(a){ A.forEach(function(o){ if(o!==a && !o.paused) o.pause(); }); }
+// play() inside the tap removes WebKit's per-element restriction; pause() at once so nothing sounds
+function prime(from){
+ for(var j=from;j<A.length;j++){ var o=A[j]; if(o._paPrimed || o===A[idx]) continue; o._paPrimed=1;
+ try{ var p=o.play(); if(p&&p.catch) p.catch(function(){}); o.pause(); }catch(e){} }
+}
+function start(i, fromTop){
+ if(i>=A.length){ stop(); st.textContent="Done · "+A.length+" played"; return; }
+ idx=i; held=false; var a=A[i];
+ only(a);
+ if(fromTop){ try{ a.currentTime=0; }catch(e){} }
+ if(A[i+1] && A[i+1].preload==="none") A[i+1].preload="auto";
+ light(i); ui();
+ var p=a.play(); if(p&&p.catch) p.catch(function(){ if(run && idx===i){ held=true; ui(); st.textContent="Tap ▶ Resume to go on"; } });
+}
+function stop(){ run=false; held=false; idx=-1; light(-1); ui(); }
+go.addEventListener("click",function(){ run=true; idx=0; prime(0); start(0,true); });
+pz.addEventListener("click",function(){
+ if(!run) return; var a=A[idx];
+ if(held){ prime(idx+1); start(idx,false); } else { held=true; a.pause(); ui(); }
+});
+sk.addEventListener("click",function(){ if(!run) return; var n=idx+1; A[idx].pause(); prime(n); start(n,true); });
+A.forEach(function(a,i){
+ a.addEventListener("play",function(){
+ if(a.paused) return; // a primed element's echo, not a listener's tap
+ only(a); // never two clips at once, run or no run
+ if(run && i!==idx){ idx=i; held=false; light(i); ui(); } // a tap mid-run takes over from here
+ else if(run && held){ held=false; ui(); } // the native ▶ resumes the run
+ });
+ a.addEventListener("pause",function(){
+ if(!run || i!==idx || a.ended || held) return;
+ held=true; ui(); // pausing the current player pauses the run
+ });
+ a.addEventListener("ended",function(){ if(run && i===idx) start(i+1,true); });
+});
+ui();
+})(); 

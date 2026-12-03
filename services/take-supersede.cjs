@@ -151,4 +151,36 @@ async function supersedeEarlierTakes(supabase, {
   }
 }
 
-module.exports = { supersedeEarlierTakes, isSameSlot, parseContext }
+/**
+ * Mark ONE named take as superseded by `by` — the re-clean case (cs #74·AO).
+ *
+ * A re-clean replaces exactly the take it was made from, never "every earlier
+ * take of this line": a broader match could retire a later plugged-in take of
+ * the same line, and a built-in-mic take must never overrule one (Tom, 2 Dec).
+ * Same contract as supersedeEarlierTakes: additive (three keys), nothing
+ * deleted, never throws, and an existing supersede decision is left standing.
+ *
+ * @returns {{ superseded: string[], error: string|null, skipped: string|null, alreadyBy: string|null }}
+ */
+async function supersedeTakeBy(supabase, { audioUuid, by, reason = null, at = null }) {
+  const empty = { superseded: [], error: null, skipped: null, alreadyBy: null }
+  if (!supabase || !audioUuid || !by) return { ...empty, skipped: 'no identity' }
+  if (audioUuid === by) return { ...empty, skipped: 'self' }
+  try {
+    const { data, error } = await supabase
+      .from('recording_provenance').select('audio_uuid, quality_notes').eq('audio_uuid', audioUuid).maybeSingle()
+    if (error) return { ...empty, error: error.message }
+    const ctx = parseContext(data && data.quality_notes)
+    if (!ctx) return { ...empty, skipped: 'no take context' }
+    if (ctx.superseded_by) return { ...empty, skipped: 'already superseded', alreadyBy: ctx.superseded_by }
+    const next = { ...ctx, superseded_by: by, superseded_at: at || new Date().toISOString(), ...(reason ? { superseded_reason: reason } : {}) }
+    const { error: upErr } = await supabase
+      .from('recording_provenance').update({ quality_notes: JSON.stringify(next) }).eq('audio_uuid', audioUuid)
+    if (upErr) return { ...empty, error: upErr.message }
+    return { ...empty, superseded: [audioUuid] }
+  } catch (err) {
+    return { ...empty, error: err.message }
+  }
+}
+
+module.exports = { supersedeEarlierTakes, supersedeTakeBy, isSameSlot, parseContext }

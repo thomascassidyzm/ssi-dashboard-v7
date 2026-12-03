@@ -41,6 +41,8 @@
  *     batches 1..k, and every seed and LEGO up to there, is the cast voice's own take. Counted from batch 1, no gaps.
  *     The English (known) side is reported, not gated:
  *     Aran's clone stands in there by his own ruling (job #557).
+ *   - ONE-VOICE (readyOneVoice, Aran 2026-12-02): batch k is ready when every slot up to its end holds a human take on AT
+ *     LEAST ONE Welsh side; the slot then plays in that voice alone. Blockers are slots with no human take on either side.
  */
 'use strict'
 
@@ -279,8 +281,33 @@ async function main() {
         if (gaps.length && gaps[0].position <= end) break
         ready = b
       }
-      c.pass1BatchesReadyToPublish = { ready, readyCastOnly, of: nBatches, firstBlockers: gaps.slice(0, 8),
-        silentOrSyntheticWelshSlots: tally(gaps.map((g) => `${g.role}:${g.kind}:${g.state}`)) }
+      // ONE-VOICE reading (Aran, 2026-12-02: "Where we don't have two voices, at this stage we will just go with
+      // one voice"). A slot blocks only when NO cast Welsh voice holds a human take in it; a slot one voice has
+      // recorded plays in that voice alone. Same slots, same batch ends, same human test as `ready`.
+      const welshCast = WELSH_ROLES.filter((r) => cast[r])
+      const oneVoiceGaps = []
+      const singleVoice = {}
+      const checkSlot = (row, position, kind, extra) => {
+        const states = welshCast.map((role) => stateOf(row, role))
+        const ok = states.map(humanAny)
+        if (!ok.some(Boolean)) oneVoiceGaps.push({ position, kind, seed: row.seed_number, ...extra, states: Object.fromEntries(welshCast.map((r, i) => [r, states[i]])), text: row.target_text })
+        else if (!ok.every(Boolean)) { const only = welshCast[ok.indexOf(true)]; (singleVoice[only] ||= []).push(position) }
+      }
+      for (const s of served) checkSlot(s, s.__position, 'seed', {})
+      for (const l of servedLegos) checkSlot(l, l.__position, 'lego', { lego: l.lego_index })
+      for (const u of ordered) if (u.pass === 1) checkSlot(u.phrase, u.position, 'phrase', {})
+      oneVoiceGaps.sort((a, b) => a.position - b.position)
+      let readyOneVoice = 0
+      for (let b = 1; b <= nBatches; b += 1) {
+        if (oneVoiceGaps.length && oneVoiceGaps[0].position <= batchEnd(b)) break
+        readyOneVoice = b
+      }
+      const oneVoiceEnd = readyOneVoice ? batchEnd(readyOneVoice) : 0
+      c.pass1BatchesReadyToPublish = { ready, readyCastOnly, readyOneVoice, of: nBatches, firstBlockers: gaps.slice(0, 8),
+        silentOrSyntheticWelshSlots: tally(gaps.map((g) => `${g.role}:${g.kind}:${g.state}`)),
+        oneVoiceBlockers: oneVoiceGaps.slice(0, 40), oneVoiceBlockerCount: oneVoiceGaps.length,
+        // Slots up to the one-voice frontier that would play in ONE voice only: role -> count (the voice heard).
+        singleVoiceSlotsThroughOneVoiceReady: Object.fromEntries(Object.entries(singleVoice).map(([r, ps]) => [r, ps.filter((x) => x <= oneVoiceEnd).length])) }
       c.pass1BatchRanges = Object.fromEntries(Array.from({ length: nBatches }, (_, i) => [i + 1, { toPosition: batchEnd(i + 1) }]))
 
       // WHO holds the slots that are not the cast voice's take, so "another human" and "synthetic" can be checked by name.
@@ -316,7 +343,7 @@ async function main() {
       if (v.phrases) console.log(`    phrases ${JSON.stringify(v.phrases)}  batches fully human: pass1 ${JSON.stringify(v.phraseBatchesFullyHuman[1])} pass2 ${JSON.stringify(v.phraseBatchesFullyHuman[2])}`)
     }
     if (c.phraseSlots) for (const [role, s] of Object.entries(c.phraseSlots)) console.log(`  phrase slots ${role}: ${JSON.stringify(s)}`)
-    if (c.pass1BatchesReadyToPublish) console.log(`  pass-1 batches ready to publish: ${c.pass1BatchesReadyToPublish.ready} (cast voices only: ${c.pass1BatchesReadyToPublish.readyCastOnly}) of ${c.pass1BatchesReadyToPublish.of}  (phrase stats ${JSON.stringify(c.phraseStats)})`)
+    if (c.pass1BatchesReadyToPublish) console.log(`  pass-1 batches ready to publish: ${c.pass1BatchesReadyToPublish.ready} (cast voices only: ${c.pass1BatchesReadyToPublish.readyCastOnly}; one voice: ${c.pass1BatchesReadyToPublish.readyOneVoice}) of ${c.pass1BatchesReadyToPublish.of}  (phrase stats ${JSON.stringify(c.phraseStats)})`)
     if (c.pass1BatchesReadyToPublish) console.log(`  silent/synthetic Welsh slots: ${JSON.stringify(c.pass1BatchesReadyToPublish.silentOrSyntheticWelshSlots)}\n  first blockers: ${JSON.stringify(c.pass1BatchesReadyToPublish.firstBlockers.slice(0, 4))}`)
     if (c.otherHolders) for (const [role, h] of Object.entries(c.otherHolders)) console.log(`  not-the-cast-voice ${role}: ${JSON.stringify(h)}`)
   }

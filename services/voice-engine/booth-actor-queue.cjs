@@ -54,6 +54,11 @@ const POD_KINDS = new Set(['pod', 'takeg', 'podswap'])
 
 const ACTOR_QUEUES = {
   human_dan_cym_s: [
+    // Aran, 2026-12-02 (cs #65·AO): the South v2 lines where neither Dan nor Eleri has a human take — the last
+    // audio blockers before Wednesday's launch — FIRST. Each is a re-record want with pin_top on the old
+    // cym_s_for_eng TTS clip that the cym_sv2_for_eng slot shares (recordist-queue PINNED_KIND); his take replaces
+    // that clip in place. The step empties itself as he reads them (the take clears the want).
+    { key: 'pinned', title: 'Record these first', courseCode: 'cym_s_for_eng', kind: 'pinned' },
     { key: 'pod-1', title: 'Pod 1', courseCode: 'cym_s_for_eng', pod: 'pod-1' },
     // Kai, 2026-11-23 (cs #907): one live Southern practice phrase whose male slot is empty, named in
     // booth-wanted-phrases.cjs. A one-line step; it disappears from his queue once his take fills the slot.
@@ -68,6 +73,8 @@ const ACTOR_QUEUES = {
   ],
   // Pod 1, then cym_sv2 in its natural order, then the 206 cym_s seeds (job #467).
   human_eleri_cym_s: [
+    // The same pinned step as Dan's (cs #65·AO): empty unless a pin_top want names her.
+    { key: 'pinned', title: 'Record these first', courseCode: 'cym_s_for_eng', kind: 'pinned' },
     { key: 'pod-1', title: 'Pod 1', courseCode: 'cym_s_for_eng', pod: 'pod-1' },
     { key: 'sv2-seeds', title: 'New course: seed sentences', courseCode: 'cym_sv2_for_eng', kind: 'seed' },
     { key: 'sv2-legos', title: 'New course: LEGOs', courseCode: 'cym_sv2_for_eng', kind: 'lego' },

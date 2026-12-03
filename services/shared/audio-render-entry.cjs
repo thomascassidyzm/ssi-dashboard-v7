@@ -118,9 +118,16 @@ function validate(input) {
     // RE-RECORD ONLY (job #749): a deliberate second take of a row this same requester already re-recorded for this same
     // purpose within the day. Without it such a request is answered with the take already made (rerecord's idempotency).
     retake: input.retake === true,
+    // RE-RECORD ROW ONLY (cs #220·AO): no new take — the clip ALREADY served for replaceAudioId gets the house lead-in put in
+    // front of it (silence only, added only) and is re-served at the next revision. Nothing is rendered or paid for.
+    padLeadIn: input.padLeadIn === true,
     // What to SAY when it differs from the stored text (qualcos'altro-style
     // pronunciation fixes). The stored text is never changed by it.
     spokenText: input.spokenText ? String(input.spokenText) : null,
+    // TARGET SEATS ONLY (cs #199·AO): the English this target text is paired with (string or array, at most 10), for
+    // gender prep when the caller renders BEFORE writing its phrase/LEGO rows. Without it, and with no row yet, a text
+    // whose speaker word only the English can place is refused 409 GENDER_PREP_NO_KNOWN (shared/render-gender-prep.cjs).
+    knownTexts: [].concat(input.knownText == null ? [] : input.knownText).map(t => String(t).trim()).filter(Boolean).slice(0, 10).map(t => t.slice(0, 1000)),
     // The job this render belongs to ("#913"). It rides into the spend ledger, and a
     // job Tom has approved (tools/tts-cap.cjs approve) spends from its own
     // allowance up to the 3M ceiling instead of the automatic 1M cap (job #913; figures since 2026-10-07/12).
@@ -177,6 +184,7 @@ function validate(input) {
     if (!(out.paces.length >= 1 && out.paces.length <= 4) || !out.paces.every((x) => x >= TRIAL_SPEED_MIN && x <= standIn.STANDIN_MAX_PACE)) throw new RenderRequestError(`paces is a list of 1-4 numbers between ${TRIAL_SPEED_MIN} and ${standIn.STANDIN_MAX_PACE}`, 400, 'BAD_PACES')
   }
   if (out.job && !/#\d+/.test(out.job)) throw new RenderRequestError('job names the job the way the estate writes it, e.g. "#913"')
+  if (out.padLeadIn && (!out.replaceAudioId || out.spokenText || out.retake)) throw new RenderRequestError('padLeadIn pads the take a clip already serves — name replaceAudioId, and no spokenText or retake', 400, 'PAD_LEAD_IN_ALONE')
   if (out.spokenText && !out.replaceAudioId) throw new RenderRequestError('spokenText only applies to a re-record — name replaceAudioId')
   if (out.spokenText && out.spokenText.length > 1000) throw new RenderRequestError('spokenText longer than 1,000 characters — this is one clip, not a script')
   return out
@@ -484,6 +492,14 @@ async function rerecord(req, deps) {
   if (row.origin === 'human') throw new RenderRequestError(`${req.replaceAudioId} is a human recording — never re-rendered over`, 409, 'HUMAN_CLIP')
   if (req.role !== row.role) throw new RenderRequestError(`${req.replaceAudioId} is a ${row.role} clip, request said ${req.role}`, 409, 'WRONG_ROLE')
   if (req.voiceId && req.voiceId !== row.voice_id) throw new RenderRequestError(`a re-record keeps the clip's own voice (${row.voice_id}); voiceId ${req.voiceId} differs`, 409, 'VOICE_MISMATCH')
+  // PAD, DO NOT RE-RECORD (cs #220·AO): the take is kept; only its lead-in changes. Before gender prep, the door and the
+  // provider — none of them is asked, because no words are spoken.
+  if (req.padLeadIn) {
+    if (!deps.padLeadIn) throw new RenderRequestError('this service cannot pad a served clip', 501, 'NO_PAD_LEAD_IN')
+    const p = await deps.padLeadIn({ row, requestedBy: req.requestedBy, purpose: req.purpose, dryRun: req.dryRun })
+    return { ok: true, source: p.addedMs > 0 ? (req.dryRun ? 'would-pad-lead-in' : 'lead-in-padded') : 'lead-in-already', charsSpent: 0,
+      ...(req.dryRun ? { dryRun: true, wouldSpendChars: 0 } : {}), ...p, purpose: req.purpose, requestedBy: req.requestedBy, replaceAudioId: row.id }
+  }
   // SPEAKER-GENDER PREP (cs #989·AI): a target-seat re-record that names no spokenText says its seat's form — as if the
   // caller had sent it as spokenText (the #984/#142 method), so it leaves the same clip_spoken_text verdict below.
   const prep = await speakerFormOrRefuse(req, { language: row.language }, deps)

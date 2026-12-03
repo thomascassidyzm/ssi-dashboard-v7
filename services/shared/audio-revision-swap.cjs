@@ -33,6 +33,9 @@ const { audioKeyCandidates } = require('./text-normalize.cjs')
 require('./postgrest-in-quote.cjs')
 const { toWordTimingsColumn } = require('./word-timings.cjs')
 
+/** How many times a swap re-reads and re-claims when a concurrent swap moves the row under it. */
+const MAX_SWAP_ATTEMPTS = 5
+
 /**
  * Swap the bytes an existing course_audio row points at, versioned.
  *
@@ -77,14 +80,18 @@ async function swapClipInPlace ({
     if (!exists) throw new Error(`new object ${newS3Key} not in bucket — refusing to swap`)
   }
 
-  const { data: row, error: readErr } = await supabase
-    .from('course_audio')
-    .select('id, course_code, s3_key, duration_ms, audio_revision, text_normalized')
-    .eq('id', audioId)
-    .single()
-  if (readErr || !row) {
-    throw new Error(`swap target ${audioId} not readable: ${readErr?.message || 'no row'}`)
+  const readTarget = async () => {
+    const { data, error: readErr } = await supabase
+      .from('course_audio')
+      .select('id, course_code, s3_key, duration_ms, audio_revision, text_normalized')
+      .eq('id', audioId)
+      .single()
+    if (readErr || !data) {
+      throw new Error(`swap target ${audioId} not readable: ${readErr?.message || 'no row'}`)
+    }
+    return data
   }
+  let row = await readTarget()
 
   // A caller-supplied `text` is a RELABEL, never a re-identification. The
   // BEFORE UPDATE trigger trg_course_audio_normalize recomputes
@@ -105,38 +112,8 @@ async function swapClipInPlace ({
     }
   }
 
-  const previousRevision = row.audio_revision ?? 1
-  const revision = previousRevision + 1
-
-  // History first — a swap that is not recorded is worse than one that does not
-  // happen. This is the rollback ledger.
-  //
-  // UPSERT, not insert. The history write and the row update below are not
-  // atomic, so a run killed between them leaves a history row for revision N
-  // while course_audio still says N-1. Every retry then recomputes the same
-  // revision number and dies on the unique (audio_id, revision) constraint — a
-  // PERMANENT poison pill, not a transient: that clip could never be
-  // re-rendered again. Seen 2026-08-08, one clip per interrupted band.
-  // Re-writing the row is the correct repair: previous_s3_key is unchanged (the
-  // swap never landed), only the new render's details differ.
-  const { error: histErr } = await supabase
-    .from('course_audio_revisions')
-    .upsert({
-      audio_id: row.id,
-      course_code: row.course_code,
-      revision,
-      previous_revision: previousRevision,
-      previous_s3_key: row.s3_key,
-      new_s3_key: newS3Key,
-      previous_duration_ms: row.duration_ms,
-      new_duration_ms: durationMs,
-      source: source || null,
-      accepted_by: acceptedBy,
-      reason,
-    }, { onConflict: 'audio_id,revision' })
-  if (histErr) throw new Error(`writing revision history for ${row.id}: ${histErr.message}`)
-
-  const update = { ...patch, s3_key: newS3Key, audio_revision: revision }
+  // audio_revision is set per attempt in the claim loop below.
+  const update = { ...patch, s3_key: newS3Key }
   // WORD TIMINGS DESCRIBE BYTES, NOT THE ROW. `word_timings` was measured on
   // the render that lives under s3_key, so the moment s3_key moves the old
   // timings describe audio nobody hears any more — a human re-record replacing
@@ -169,20 +146,88 @@ async function swapClipInPlace ({
   delete update.id
   delete update.text_normalized
 
-  const { error: swapErr } = await supabase
-    .from('course_audio')
-    .update(update)
-    .eq('id', row.id)
-  if (swapErr) throw new Error(`swapping clip ${row.id}: ${swapErr.message}`)
+  // CONCURRENT SWAPS (cs #37, found by #28·AO / #31·AO). Two swaps of one clip
+  // used to read the same revision N, both compute N+1, both UPSERT the ledger
+  // row (audio_id, N+1) — the second overwriting the first, so one swap's
+  // previous_s3_key vanished from the rollback ledger — and both run an
+  // unconditional UPDATE, last writer wins, so two devices could hold `.v<N+1>`
+  // naming different bytes. Each attempt now:
+  //   1. CLAIMS a revision with a plain INSERT into the ledger, numbered past
+  //      BOTH the row's revision and every revision the ledger has ever held for
+  //      this clip. unique (audio_id, revision) makes the claim exclusive: a
+  //      concurrent claimer gets 23505 and starts again. A number is never
+  //      reused, so the orphan a run killed between ledger and row leaves behind
+  //      (the 2026-08-08 poison pill the old UPSERT papered over by overwriting)
+  //      is stepped over, and no ledger row is ever overwritten.
+  //   2. UPDATEs the row ONLY WHERE s3_key and audio_revision still hold what
+  //      this attempt read (compare-and-set). Zero rows back = another swap
+  //      landed in between: our ledger row describes a swap that never happened,
+  //      so it is withdrawn and the attempt starts again from a fresh read,
+  //      recording the winner's bytes as our previous. Both swaps stay in the
+  //      ledger, in order, each with the key it really superseded.
+  let revision, previousRevision, after
+  for (let attempt = 1; ; attempt++) {
+    if (attempt > MAX_SWAP_ATTEMPTS) {
+      throw new Error(`swapClipInPlace: ${row.id} kept moving across ${MAX_SWAP_ATTEMPTS} attempts (concurrent swaps) — refusing to force it`)
+    }
+    if (attempt > 1) row = await readTarget()
+
+    previousRevision = row.audio_revision ?? 1
+    const { data: ledger, error: ledgerErr } = await supabase
+      .from('course_audio_revisions')
+      .select('revision')
+      .eq('audio_id', row.id)
+    if (ledgerErr) throw new Error(`reading revision history for ${row.id}: ${ledgerErr.message}`)
+    const ledgerMax = (ledger || []).reduce((m, h) => Math.max(m, Number(h.revision) || 0), 0)
+    revision = Math.max(previousRevision, ledgerMax) + 1
+
+    // History first — a swap that is not recorded is worse than one that does
+    // not happen. This is the rollback ledger, and the INSERT is the claim.
+    const { error: histErr } = await supabase
+      .from('course_audio_revisions')
+      .insert({
+        audio_id: row.id,
+        course_code: row.course_code,
+        revision,
+        previous_revision: previousRevision,
+        previous_s3_key: row.s3_key,
+        new_s3_key: newS3Key,
+        previous_duration_ms: row.duration_ms,
+        new_duration_ms: durationMs,
+        source: source || null,
+        accepted_by: acceptedBy,
+        reason,
+      })
+    if (histErr) {
+      if (histErr.code === '23505') {
+        if (logger?.warn) logger.warn(`[RevisionSwap] ${row.id} revision ${revision} claimed concurrently — re-reading (attempt ${attempt})`)
+        continue
+      }
+      throw new Error(`writing revision history for ${row.id}: ${histErr.message}`)
+    }
+
+    let q = supabase
+      .from('course_audio')
+      .update({ ...update, audio_revision: revision })
+      .eq('id', row.id)
+      .eq('audio_revision', row.audio_revision)
+    q = (row.s3_key === null || row.s3_key === undefined) ? q.is('s3_key', null) : q.eq('s3_key', row.s3_key)
+    const { data: swapped, error: swapErr } = await q.select('id, s3_key, audio_revision')
+    if (swapErr) {
+      await withdrawClaim(row.id, revision)
+      throw new Error(`swapping clip ${row.id}: ${swapErr.message}`)
+    }
+    if (!swapped || swapped.length === 0) {
+      await withdrawClaim(row.id, revision)
+      if (logger?.warn) logger.warn(`[RevisionSwap] ${row.id} moved under the swap to ${newS3Key} — re-reading (attempt ${attempt})`)
+      continue
+    }
+    after = swapped[0]
+    break
+  }
 
   // The revision is the whole point of this function, so assert it took rather
   // than trusting the write. A silent no-op here reproduces the exact bug.
-  const { data: after, error: afterErr } = await supabase
-    .from('course_audio')
-    .select('id, s3_key, audio_revision')
-    .eq('id', row.id)
-    .single()
-  if (afterErr || !after) throw new Error(`post-swap read of ${row.id} failed: ${afterErr?.message || 'no row'}`)
   if (after.s3_key !== newS3Key) throw new Error(`s3_key did not take on ${row.id}`)
   if ((after.audio_revision ?? 1) !== revision) {
     throw new Error(`audio_revision is ${after.audio_revision} on ${row.id}, expected ${revision}`)
@@ -198,6 +243,16 @@ async function swapClipInPlace ({
     previousRevision,
     previousS3Key: row.s3_key,
     previousDurationMs: row.duration_ms,
+  }
+
+  // Remove the ledger row THIS call wrote for a swap that did not land. Scoped to
+  // our own claim (audio_id + revision + new_s3_key), so it can never touch a row
+  // another writer owns. If it fails the orphan is harmless: revisions are
+  // allocated past every ledger row, so it is stepped over, never reused.
+  async function withdrawClaim (id, rev) {
+    const { error } = await supabase.from('course_audio_revisions').delete()
+      .eq('audio_id', id).eq('revision', rev).eq('new_s3_key', newS3Key)
+    if (error && logger?.warn) logger.warn(`[RevisionSwap] could not withdraw unlanded ledger row ${id} r${rev}: ${error.message}`)
   }
 }
 

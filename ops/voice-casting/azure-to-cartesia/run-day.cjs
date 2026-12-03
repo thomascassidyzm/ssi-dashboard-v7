@@ -107,6 +107,7 @@ const APPROVAL = APPROVER === 'kai' && REASON ? `kai:${new Date().toISOString().
   : `${APPROVER}:${new Date().toISOString().slice(0, 10)}:${REASON}`
 const STOP_CODES = new Set(['DAILY_TOTAL_CAP', 'DAILY_CAP', 'POOL_SHARE', 'POOL_OVERAGE', 'PROVIDER_POOL', 'USAGE_UNREADABLE', 'LEDGER',
   'TRIPPED', 'STOPPED_BY_TOM', 'NOT_IN_CHAIN', 'APPROVAL_UNVERIFIED', 'RATE_CAPPED', 'IDENTITY_REQUIRED'])
+const OUTAGE_CODES = new Set(['APPROVAL_CHECK_UNAVAILABLE', 'POPTY_RESTARTING']) // nothing rendered: never a sent ask (cs #386·AN)
 const LIMIT_TEXT = /quota|credit|insufficient|payment|\b402\b|limit (reached|exceeded)|exceed/i
 const RENDER_TIMEOUT_MS = 120_000
 const LINK_TIMEOUT_MS = 60_000
@@ -339,7 +340,10 @@ async function main() {
   const own = fs.existsSync(LOG) ? fs.readFileSync(LOG, 'utf8').split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l)) : []
   // identity of a logged row: its own key, else (pre-cs #95 rows) the ask at that idx in the committed file order.
   const rowKey = (r) => r.key || (fileAsks[r.idx] ? askKey(fileAsks[r.idx]) : `idx:${r.idx}`)
-  const rendered = new Map(own.filter((r) => r.kind === 'render').map((r) => [rowKey(r), r]))
+  // cs #386·AN: APPROVAL_CHECK_UNAVAILABLE (503) means the surface could not be asked and NOTHING was rendered (approval-origin.cjs),
+  // so such a row is not a sent ask: a relaunch sends it again (2 Dec 23:34Z, a surface restart logged 5 jpn asks this way).
+  // Same for POPTY_RESTARTING (503 while Popty drains for a deploy: 'Nothing was rendered, applied or spent'; 3 Dec 00:29Z).
+  const rendered = new Map(own.filter((r) => r.kind === 'render' && !OUTAGE_CODES.has(r.code)).map((r) => [rowKey(r), r]))
   const linkedKey = new Set(own.filter((r) => r.kind === 'link').map(rowKey))
   const gapKey = new Set(own.filter((r) => r.kind === 'gap').map(rowKey))
   const start = tally()
@@ -404,6 +408,23 @@ async function main() {
     // Surface UP = a real seat refusal: stop as before. Never more than one extra send per ask.
     if (r.json && r.json.code === 'APPROVAL_UNVERIFIED' && await surfaceDown(r.json.error)) {
       append({ kind: 'surface-down', idx, at: new Date().toISOString(), error: String(r.json.error || '').slice(0, 300) })
+      await sleep(120_000)
+      r = await post(`${BASE}/api/audio/render`, body, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
+    }
+    // SURFACE-RESTART WAIT (cs #386·AN): APPROVAL_CHECK_UNAVAILABLE is an outage, not a verdict (nothing rendered). Wait until the
+    // surface answers again (<= 10 min, 15 s polls) plus the route's own 60 s, then send THAT ask once more; still down: it is logged
+    // with the code (which a relaunch re-sends) and the 5-in-a-row rule stops the run as before.
+    if (r.json && r.json.code === 'APPROVAL_CHECK_UNAVAILABLE') {
+      append({ kind: 'surface-down', idx, key, at: new Date().toISOString(), error: String(r.json.error || '').slice(0, 300) })
+      const end = Date.now() + 600_000
+      while (Date.now() < end && await surfaceDown('')) await sleep(15_000)
+      await sleep(60_000)
+      r = await post(`${BASE}/api/audio/render`, body, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
+    }
+    // DEPLOY DRAIN (cs #386·AN): POPTY_RESTARTING says 'send this same call again in about 2 min' and that nothing was spent.
+    // Do exactly that, every 2 min for up to 20 min; still draining after that, it is logged and the 5-in-a-row rule stops the run.
+    for (let k = 0; k < 10 && r.json && r.json.code === 'POPTY_RESTARTING'; k++) {
+      if (k === 0) append({ kind: 'popty-draining', idx, key, at: new Date().toISOString(), error: String(r.json.error || '').slice(0, 300) })
       await sleep(120_000)
       r = await post(`${BASE}/api/audio/render`, body, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
     }

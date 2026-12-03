@@ -1,0 +1,476 @@
+{
+ "ben_for_eng": [
+  {
+   "course": "ben_for_eng",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "ben_for_eng:S0068L01U05",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "What are you looking for?",
+    "তুমি কী খুঁজছো?"
+   ],
+   "kind": "respell",
+   "survivor": null
+  },
+  {
+   "course": "ben_for_eng",
+   "i": 1,
+   "op": "phrase.update",
+   "id": "ben_for_eng:S0068L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "what are you looking for",
+    "তুমি কী খুঁজছো"
+   ],
+   "survivor": [
+    "ben_for_eng:S0068L01U05",
+    "What are you looking for?",
+    "তুমি কী খুঁজছো?"
+   ]
+  }
+ ],
+ "cat_for_eng": [
+  {
+   "course": "cat_for_eng",
+   "i": 0,
+   "op": "phrase.delete",
+   "id": "cat_for_eng:S0038L03U04",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "how long have you been learning catalan",
+    "quant de temps fa que aprens català"
+   ],
+   "survivor": [
+    "cat_for_eng:S0038L03U07",
+    "how long have you been learning Catalan?",
+    "quant de temps fa que aprens català?"
+   ]
+  }
+ ],
+ "cat_for_spa": [
+  {
+   "course": "cat_for_spa",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "cat_for_spa:S0040L03U01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "¿Cómo te sientes en este momento?",
+    "com et sents en aquest moment?"
+   ],
+   "kind": "respell",
+   "survivor": null
+  },
+  {
+   "course": "cat_for_spa",
+   "i": 1,
+   "op": "phrase.delete",
+   "id": "cat_for_spa:S0040L03B04",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "cómo te sientes en este momento",
+    "com et sents en aquest moment"
+   ],
+   "survivor": [
+    "cat_for_spa:S0040L03U01",
+    "¿Cómo te sientes en este momento?",
+    "com et sents en aquest moment?"
+   ]
+  },
+  {
+   "course": "cat_for_spa",
+   "i": 2,
+   "op": "phrase.delete",
+   "id": "cat_for_spa:S0063L05B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "te importa",
+    "t'importa"
+   ],
+   "survivor": [
+    "cat_for_spa:S0063L05B04",
+    "¿te importa?",
+    "t'importa?"
+   ]
+  },
+  {
+   "course": "cat_for_spa",
+   "i": 3,
+   "op": "phrase.update",
+   "id": "cat_for_spa:S0063L05B02",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "te importa",
+    "t'importa"
+   ],
+   "survivor": [
+    "cat_for_spa:S0063L05B04",
+    "¿te importa?",
+    "t'importa?"
+   ]
+  },
+  {
+   "course": "cat_for_spa",
+   "i": 4,
+   "op": "phrase.update",
+   "id": "cat_for_spa:S0074L03B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "tienes",
+    "tens"
+   ],
+   "survivor": [
+    "cat_for_spa:S0074L03B03",
+    "¿tienes?",
+    "tens?"
+   ]
+  },
+  {
+   "course": "cat_for_spa",
+   "i": 5,
+   "op": "phrase.update",
+   "id": "cat_for_spa:S0078L03B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "cuándo",
+    "quan"
+   ],
+   "survivor": [
+    "cat_for_spa:S0078L03B02",
+    "¿cuándo?",
+    "quan?"
+   ]
+  }
+ ],
+ "fra_for_eng": [
+  {
+   "course": "fra_for_eng",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "fra_for_eng:S0067L02U01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "Why do you want to stop?",
+    "pourquoi veux-tu t'arrêter ?"
+   ],
+   "kind": "respell",
+   "survivor": null
+  },
+  {
+   "course": "fra_for_eng",
+   "i": 1,
+   "op": "phrase.update",
+   "id": "fra_for_eng:S0067L02B04",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "why do you want to stop",
+    "pourquoi veux-tu t'arrêter"
+   ],
+   "survivor": [
+    "fra_for_eng:S0067L02U01",
+    "Why do you want to stop?",
+    "pourquoi veux-tu t'arrêter ?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  }
+ ],
+ "gle_for_eng": [
+  {
+   "course": "gle_for_eng",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "gle_for_eng:S0221L02U02",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "Did you watch the football?",
+    "ar fhéach tú ar an bpeil?"
+   ],
+   "kind": "respell",
+   "survivor": null
+  },
+  {
+   "course": "gle_for_eng",
+   "i": 1,
+   "op": "phrase.update",
+   "id": "gle_for_eng:S0221L02B04",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "did you watch the football",
+    "ar fhéach tú ar an bpeil"
+   ],
+   "survivor": [
+    "gle_for_eng:S0221L02U02",
+    "Did you watch the football?",
+    "ar fhéach tú ar an bpeil?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  },
+  {
+   "course": "gle_for_eng",
+   "i": 2,
+   "op": "phrase.update",
+   "id": "gle_for_eng:S0221L03U03",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "Did you watch a film?",
+    "ar fhéach tú ar scannán?"
+   ],
+   "kind": "respell",
+   "survivor": null
+  },
+  {
+   "course": "gle_for_eng",
+   "i": 3,
+   "op": "phrase.update",
+   "id": "gle_for_eng:S0221L03B03",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "did you watch a film",
+    "ar fhéach tú ar scannán"
+   ],
+   "survivor": [
+    "gle_for_eng:S0221L03U03",
+    "Did you watch a film?",
+    "ar fhéach tú ar scannán?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  }
+ ],
+ "hrv_for_eng": [
+  {
+   "course": "hrv_for_eng",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "hrv_for_eng:S0150L02B02",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "can you tell me what your name is",
+    "Možeš li mi reći kako se zoveš"
+   ],
+   "survivor": [
+    "hrv_for_eng:S0150L02U01",
+    "can you tell me what your name is?",
+    "možeš li mi reći kako se zoveš?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  }
+ ],
+ "pol_for_eng": [
+  {
+   "course": "pol_for_eng",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "pol_for_eng:S0068L01U06",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "What are you looking for?",
+    "Czego szukasz?"
+   ],
+   "kind": "respell",
+   "survivor": null
+  },
+  {
+   "course": "pol_for_eng",
+   "i": 1,
+   "op": "phrase.update",
+   "id": "pol_for_eng:S0068L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "what are you looking for",
+    "czego szukasz"
+   ],
+   "survivor": [
+    "pol_for_eng:S0068L01U06",
+    "What are you looking for?",
+    "Czego szukasz?"
+   ]
+  }
+ ],
+ "spa_for_eng": [
+  {
+   "course": "spa_for_eng",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "spa_for_eng:S0079L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "when",
+    "Cuándo"
+   ],
+   "survivor": [
+    "spa_for_eng:S0079L01B02",
+    "When?",
+    "¿Cuándo?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  },
+  {
+   "course": "spa_for_eng",
+   "i": 1,
+   "op": "phrase.update",
+   "id": "spa_for_eng:S0258L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "What's that blue thing over there",
+    "Qué es esa cosa azul de allí"
+   ],
+   "survivor": [
+    "spa_for_eng:S0258L01U01",
+    "What's that blue thing over there?",
+    "¿Qué es esa cosa azul de allí?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  },
+  {
+   "course": "spa_for_eng",
+   "i": 2,
+   "op": "phrase.update",
+   "id": "spa_for_eng:S0494L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "what happens",
+    "qué pasa"
+   ],
+   "survivor": [
+    "spa_for_eng:S0494L01B02",
+    "what happens?",
+    "¿qué pasa?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  },
+  {
+   "course": "spa_for_eng",
+   "i": 3,
+   "op": "phrase.update",
+   "id": "spa_for_eng:S0569L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "have you decided",
+    "has decidido"
+   ],
+   "survivor": [
+    "spa_for_eng:S0569L01B02",
+    "have you decided",
+    "¿has decidido?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  },
+  {
+   "course": "spa_for_eng",
+   "i": 4,
+   "op": "phrase.update",
+   "id": "spa_for_eng:S0572L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "have you forgotten",
+    "has olvidado"
+   ],
+   "survivor": [
+    "spa_for_eng:S0572L01B02",
+    "have you forgotten",
+    "¿has olvidado?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  },
+  {
+   "course": "spa_for_eng",
+   "i": 5,
+   "op": "phrase.update",
+   "id": "spa_for_eng:S0637L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "where is her bag",
+    "dónde está su bolso"
+   ],
+   "survivor": [
+    "spa_for_eng:S0637L01U01",
+    "where is her bag?",
+    "¿dónde está su bolso?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  },
+  {
+   "course": "spa_for_eng",
+   "i": 6,
+   "op": "phrase.update",
+   "id": "spa_for_eng:S0637L01B02",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "where is her bag",
+    "dónde está su bolso"
+   ],
+   "survivor": [
+    "spa_for_eng:S0637L01U01",
+    "where is her bag?",
+    "¿dónde está su bolso?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  }
+ ],
+ "spa_for_zho": [
+  {
+   "course": "spa_for_zho",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "spa_for_zho:S0200L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "当时会发生什么",
+    "qué iba a pasar"
+   ],
+   "survivor": [
+    "spa_for_zho:S0200L01B02",
+    "当时会发生什么？",
+    "¿qué iba a pasar?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  }
+ ],
+ "spa_mx_for_eng": [
+  {
+   "course": "spa_mx_for_eng",
+   "i": 0,
+   "op": "phrase.update",
+   "id": "spa_mx_for_eng:S0385L01B01",
+   "verdict": "PASS",
+   "why": [],
+   "twin": [
+    "did you agree",
+    "estuviste de acuerdo"
+   ],
+   "survivor": [
+    "spa_mx_for_eng:S0385L01B02",
+    "did you agree?",
+    "¿estuviste de acuerdo?"
+   ],
+   "audio": "slot given survivor clips (no render)"
+  }
+ ]
+}

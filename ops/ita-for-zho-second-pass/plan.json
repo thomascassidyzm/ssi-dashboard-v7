@@ -1,0 +1,2228 @@
+{
+ "course": "ita_for_zho",
+ "job": "cs #954",
+ "status": "PLAN ONLY — nothing applied, 0 characters spent",
+ "live_read": "GET :3470/api/production/ita_for_zho/seeds at 2026-12-02T13:14:03Z (668 seeds, 300 with LEGOs, 644 LEGOs, 4,415 rows)",
+ "families": {
+  "1": [
+   {
+    "id": "1.01",
+    "what": "记住 = ricordare (S0006L01) and 记住 = ricorda (S0232L02). Chinese does not conjugate; the subject carries the person.",
+    "choice": "keep with context (K23): ricorda is the marked sense, prompted only with a third-person subject. All 4 cold USE rows already have one.",
+    "ops": [
+     {
+      "op": "intro.rerecord",
+      "lego": "S0232L02",
+      "text": "意大利语里。说别人的时候，「记住」。如「能记住」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 27,
+      "note": "说别人的时候，"
+     }
+    ]
+   },
+   {
+    "id": "1.02",
+    "what": "会发生(什么) = cosa succederà (S0012L02) but also sarebbe successo (S0151L02) / cosa sarebbe successo (S0201L01). Chinese has no tense; \"would have happened\" needs a cue.",
+    "choice": "keep with context (K23): sarebbe successo is marked, cued by 本来 (the cue #219 already uses for volevo). Two rows get the cue, two broken rows go. The two SEED sentences need the cue too: held H1.",
+    "ops": [
+     {
+      "op": "phrase.update.known",
+      "row": "S0151L02U04",
+      "expect": {
+       "known": "那会发生的事很有趣。",
+       "target": "era interessante quello che sarebbe successo",
+       "role": "use",
+       "lego": "S0151L02"
+      },
+      "new_known": "那本来会发生的事很有趣。",
+      "why": "add 本来 so the prompt can only mean \"would have\"",
+      "audio": "render Chinese; Italian clips kept",
+      "zh_chars": 12,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.update.known",
+      "row": "S0151L02U03",
+      "expect": {
+       "known": "我知道那不会发生。",
+       "target": "so che non sarebbe successo",
+       "role": "use",
+       "lego": "S0151L02"
+      },
+      "new_known": "我知道那本来不会发生。",
+      "why": "same",
+      "audio": "render Chinese; Italian clips kept",
+      "zh_chars": 11,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0151L02U02",
+      "expect": {
+       "known": "那现在不会发生。",
+       "target": "non sarebbe successo adesso",
+       "role": "use",
+       "lego": "S0151L02"
+      },
+      "why": "那现在不会发生 (\"it won't happen now\") cannot cue a past conditional; the Italian \"non sarebbe successo adesso\" is not a sentence anyone says",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0151L02B03",
+      "expect": {
+       "known": "会发生得好",
+       "target": "sarebbe successo bene",
+       "role": "build",
+       "lego": "S0151L02"
+      },
+      "why": "sarebbe successo bene is not Italian (K16)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0151L02",
+      "text": "意大利语里。说本来会发生的事时，「会发生」。如「不会发生」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 32,
+      "note": "说本来会发生的事时，"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0201L01",
+      "text": "意大利语里。说本来会发生的事时，「会发生什么」。如「我们想知道会发生什么」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 40,
+      "note": "说本来会发生的事时，"
+     }
+    ]
+   },
+   {
+    "id": "1.03",
+    "what": "好 = bene (S0013L02) and 好 = buono (S0135L02).",
+    "choice": "keep with context (K23): buono is marked (a thing or person is good: 那很好, 好主意, 好事). Read all 36 cold buono rows: every one carries that context; 0 row edits.",
+    "ops": [
+     {
+      "op": "intro.rerecord",
+      "lego": "S0135L02",
+      "text": "意大利语里。说东西好的时候，「好」。如「这很好」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 27,
+      "note": "说东西好的时候，"
+     }
+    ]
+   },
+   {
+    "id": "1.04",
+    "what": "回来 = tornare (S0016L02) and 回来 = indietro (S0248L02).",
+    "choice": "differentiate: the difference is real in Chinese (要回来 = get back, as in the seed 把钱要回来). Re-gloss S0248L02 to 要回来; its rows already say 想要…回来 / 要回来.",
+    "ops": [
+     {
+      "op": "lego.update.known",
+      "lego": "S0248L02",
+      "expect": {
+       "known": "回来",
+       "target": "indietro",
+       "is_new": true
+      },
+      "new_known": "要回来",
+      "why": "real Chinese distinction; 要 and 回来 are both in seed 248 (L26)",
+      "audio": "render Chinese",
+      "zh_chars": 3,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0248L02",
+      "text": "意大利语里。「要回来」。如「我想要它回来」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 24,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "1.05",
+    "what": "开始 = cominciare a (S0023L01) and 开始 = ho cominciato a (S0037L01).",
+    "choice": "keep with context (K23): ho cominciato a is marked (past, cued by 了). All 17 cold rows carry 了; 0 row edits.",
+    "ops": [
+     {
+      "op": "intro.rerecord",
+      "lego": "S0037L01",
+      "text": "意大利语里。说已经开始的时候，「开始」。如「开始学了」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 30,
+      "note": "说已经开始的时候，"
+     }
+    ]
+   },
+   {
+    "id": "1.06",
+    "what": "关于 = sul (S0083L02) and 关于 = su (S0101L01).",
+    "choice": "keep with context: sul = su + il, and the word after it decides (关于说话 → sul parlare; 关于这个 → su questo). Every row prompt is deterministic; only the bare LEGO pair clashes. Intro note only.",
+    "ops": [
+     {
+      "op": "intro.rerecord",
+      "lego": "S0083L02",
+      "text": "意大利语里。后面接动作的时候，「关于」。如「关于说话」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 30,
+      "note": "后面接动作的时候，"
+     }
+    ]
+   },
+   {
+    "id": "1.07",
+    "what": "我们 = abbiamo (S0117L03) and 我们 = noi (S0271L01).",
+    "choice": "keep with context (K23): abbiamo is marked (something we have done: 了 / 过 / 还没). One cold row has no cue and goes. (The LEGO is also glossed loosely against seed 117; a basket rebuild should re-cut it, not this pass.)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0117L03U02",
+      "expect": {
+       "known": "我们做得好",
+       "target": "abbiamo fatto bene",
+       "role": "use",
+       "lego": "S0117L03"
+      },
+      "why": "我们做得好 has no past cue, so \"facciamo bene\" is as right as \"abbiamo fatto bene\"",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0117L03",
+      "text": "意大利语里。说我们做过的事时，「我们」。如「我们做了一点」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 32,
+      "note": "说我们做过的事时，"
+     }
+    ]
+   },
+   {
+    "id": "1.08",
+    "what": "它 = ne (S0162L01) and 它 = lo (S0237L01).",
+    "choice": "keep with context (K23): ne is marked (觉得…怎么样, 关于…). No cold USE row prompts ne bare; intro note only. (它 is in neither seed, L26: out of scope here.)",
+    "ops": [
+     {
+      "op": "intro.rerecord",
+      "lego": "S0162L01",
+      "text": "意大利语里。问觉得怎么样的时候，「它」。如「你觉得那个怎么样」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 34,
+      "note": "问觉得怎么样的时候，"
+     }
+    ]
+   },
+   {
+    "id": "1.09",
+    "what": "工作 = lavora (S0197L02) and 工作 = lavoro (S0273L01): verb versus noun.",
+    "choice": "keep with context, both senses specific (K23f): lavora when someone works, lavoro when it is a thing (这个工作, 很多工作). Read the 21 detector hits: all carry that context; 0 row edits.",
+    "ops": [
+     {
+      "op": "intro.rerecord",
+      "lego": "S0197L02",
+      "text": "意大利语里。说某人工作的时候，「工作」。如「工作顺利」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 30,
+      "note": "说某人工作的时候，"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0273L01",
+      "text": "意大利语里。说一份工作的时候，「工作」。如「有很多工作要做」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 33,
+      "note": "说一份工作的时候，"
+     }
+    ]
+   },
+   {
+    "id": "1.r01",
+    "what": "S0009L02U04: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0009L02U04",
+      "expect": {
+       "known": "我想和你说一点意大利语。",
+       "target": "voglio parlare un po’ italiano con te",
+       "role": "use",
+       "lego": "S0009L02"
+      },
+      "why": "seed 9 says un po' l'italiano; S0009L03U03 has the same Chinese with the seed form",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r02",
+    "what": "S0009L02U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0009L02U01",
+      "expect": {
+       "known": "我想说一点意大利语。",
+       "target": "voglio parlare un po’ italiano",
+       "role": "use",
+       "lego": "S0009L02"
+      },
+      "why": "same: S0009L03B03 has the same Chinese with the seed form",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r03",
+    "what": "S0063L03U05: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0063L03U05",
+      "expect": {
+       "known": "你确定你不介意帮我吗？",
+       "target": "sei sicuro di non avere problemi a aiutarmi?",
+       "role": "use",
+       "lego": "S0063L03"
+      },
+      "why": "a aiutarmi vs the seed row's ad aiutarmi",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r04",
+    "what": "S0065L03U02: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0065L03U02",
+      "expect": {
+       "known": "花时间测试自己很重要。",
+       "target": "prendersi del tempo per mettersi alla prova è importante",
+       "role": "use",
+       "lego": "S0065L03"
+      },
+      "why": "word-order twin of the seed row S0065L03U06",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r05",
+    "what": "S0147L03U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0147L03U01",
+      "expect": {
+       "known": "她看到我紧张的时候对我很好。",
+       "target": "è stata molto gentile con me quando ha visto che ero nervoso",
+       "role": "use",
+       "lego": "S0147L03"
+      },
+      "why": "twin of the seed row S0147L03U05 with different Italian",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r06",
+    "what": "S0149L03U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0149L03U01",
+      "expect": {
+       "known": "这个不是很难所以我希望你会很快做完。",
+       "target": "non è molto difficile quindi spero che tu finisca presto",
+       "role": "use",
+       "lego": "S0149L03"
+      },
+      "why": "twin of seed row S0149L03U06",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r07",
+    "what": "S0157L01U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0157L01U01",
+      "expect": {
+       "known": "我下个月不能在那里。",
+       "target": "non posso essere lì il mese prossimo",
+       "role": "use",
+       "lego": "S0157L01"
+      },
+      "why": "non posso vs the seed's non riuscirò, same Chinese",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r08",
+    "what": "S0182L02U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0182L02U01",
+      "expect": {
+       "known": "你有没有看到我的钥匙？",
+       "target": "hai visto le mie chiavi?",
+       "role": "use",
+       "lego": "S0182L02"
+      },
+      "why": "twin of seed row S0182L01U06",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r09",
+    "what": "S0187L01U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0187L01U01",
+      "expect": {
+       "known": "到目前为止我很高兴。",
+       "target": "finora sono molto felice",
+       "role": "use",
+       "lego": "S0187L01"
+      },
+      "why": "finora sono molto felice vs the seed's sono contento finora, same Chinese",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r10",
+    "what": "S0192L01U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0192L01U01",
+      "expect": {
+       "known": "我明天晚上很忙。",
+       "target": "domani sera sono molto occupato",
+       "role": "use",
+       "lego": "S0192L01"
+      },
+      "why": "molto occupato vs the seed's occupato, same Chinese",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r11",
+    "what": "S0193L01U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0193L01U01",
+      "expect": {
+       "known": "对不起，但是我今天太忙了。",
+       "target": "mi dispiace, ma sono troppo occupato oggi",
+       "role": "use",
+       "lego": "S0193L01"
+      },
+      "why": "word-order twin of seed row S0193L01U06",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r12",
+    "what": "S0199L01U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0199L01U01",
+      "expect": {
+       "known": "我朋友以前在办公室工作。",
+       "target": "il mio amico lavorava in ufficio",
+       "role": "use",
+       "lego": "S0199L01"
+      },
+      "why": "in ufficio vs the seed's in un ufficio",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r13",
+    "what": "S0205L01U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0205L01U01",
+      "expect": {
+       "known": "我忘了我想说的词。",
+       "target": "ho dimenticato la parola che volevo dire",
+       "role": "use",
+       "lego": "S0205L01"
+      },
+      "why": "che volevo dire vs the seed's che stavo cercando di dire, same Chinese",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r14",
+    "what": "S0210L02U01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0210L02U01",
+      "expect": {
+       "known": "他们觉得我们需要讨论这个问题。",
+       "target": "pensano che dobbiamo discutere di questo problema",
+       "role": "use",
+       "lego": "S0210L02"
+      },
+      "why": "di questo problema vs the seed's il problema",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r15",
+    "what": "S0216L01U02: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0216L01U02",
+      "expect": {
+       "known": "我昨天见了一个人。",
+       "target": "ho visto qualcuno ieri",
+       "role": "use",
+       "lego": "S0216L01"
+      },
+      "why": "见了一个人 is ho incontrato at S0234L01U01; seeing vs meeting is not a real difference in Chinese 见, so merge",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r16",
+    "what": "S0215L01U02: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0215L01U02",
+      "expect": {
+       "known": "我今晚出去了。",
+       "target": "sono uscito questa sera",
+       "role": "use",
+       "lego": "S0215L01"
+      },
+      "why": "今晚 = questa sera here but stasera in its own BUILD row; stasera is the taught form (S0031L02)",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r17",
+    "what": "S0225L02U03: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0225L02U03",
+      "expect": {
+       "known": "他会给一个答案。",
+       "target": "lui darebbe una risposta",
+       "role": "use",
+       "lego": "S0225L02"
+      },
+      "why": "lui darebbe vs darebbe for the same Chinese in the same basket",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r18",
+    "what": "S0238L02U02: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0238L02U02",
+      "expect": {
+       "known": "你认识我吗？",
+       "target": "tu conosci me?",
+       "role": "use",
+       "lego": "S0238L02"
+      },
+      "why": "tu conosci me vs conosci me in the same basket",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r19",
+    "what": "S0040L01B01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0040L01B01",
+      "expect": {
+       "known": "感觉怎么样?",
+       "target": "come ti senti?",
+       "role": "build",
+       "lego": "S0040L01"
+      },
+      "why": "感觉怎么样 = come ti senti right after the LEGO teaches 感觉怎么样 = ti senti",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r20",
+    "what": "S0054L01B03: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0054L01B03",
+      "expect": {
+       "known": "我们之前想开始多学",
+       "target": "volevamo cominciare a imparare",
+       "role": "build",
+       "lego": "S0054L01"
+      },
+      "why": "drops the di più that 多学 asks for; U03 has it",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r21",
+    "what": "S0091L01B02: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0091L01B02",
+      "expect": {
+       "known": "很难思考",
+       "target": "difficile pensare",
+       "role": "build",
+       "lego": "S0091L01"
+      },
+      "why": "fragment difficile pensare vs U01 è difficile pensare",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r22",
+    "what": "S0103L01B01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0103L01B01",
+      "expect": {
+       "known": "听很好",
+       "target": "sentire bene",
+       "role": "build",
+       "lego": "S0103L01"
+      },
+      "why": "sentire bene vs U01 è bene sentire for 听很好",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r23",
+    "what": "S0106L01B01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0106L01B01",
+      "expect": {
+       "known": "觉得开心很好",
+       "target": "sentirci felici bene",
+       "role": "build",
+       "lego": "S0106L01"
+      },
+      "why": "sentirci felici bene is not Italian (K16)",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r24",
+    "what": "S0106L02B03: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0106L02B03",
+      "expect": {
+       "known": "努力很好",
+       "target": "lavorare duro bene",
+       "role": "build",
+       "lego": "S0106L02"
+      },
+      "why": "lavorare duro bene is not Italian (K16)",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r25",
+    "what": "S0116L01B01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0116L01B01",
+      "expect": {
+       "known": "最好的选择",
+       "target": "la scelta migliore",
+       "role": "build",
+       "lego": "S0116L01"
+      },
+      "why": "la scelta migliore right after the LEGO teaches scelta migliore",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.r26",
+    "what": "S0182L02B01: same Chinese as another played prompt, different Italian.",
+    "choice": "merge (delete the non-seed twin)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0182L02B01",
+      "expect": {
+       "known": "钥匙。",
+       "target": "le chiavi",
+       "role": "build",
+       "lego": "S0182L02"
+      },
+      "why": "le chiavi right after the LEGO teaches chiavi",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.d01",
+    "what": "S0003L03U01: same Chinese as another played prompt, but the Italian really says something more.",
+    "choice": "differentiate (the difference is real in Chinese)",
+    "ops": [
+     {
+      "op": "phrase.update.known",
+      "row": "S0003L03U01",
+      "expect": {
+       "known": "我在试着多说意大利语。",
+       "target": "sto cercando di parlare italiano il più spesso possibile",
+       "role": "use",
+       "lego": "S0003L03"
+      },
+      "new_known": "我在试着尽量多说意大利语。",
+      "why": "the LEGO is 尽量多 = il più spesso possibile; without 尽量 the prompt is S0003L02U02's (spesso)",
+      "audio": "render Chinese; Italian clips kept",
+      "zh_chars": 13,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.d02",
+    "what": "S0022L02U05: same Chinese as another played prompt, but the Italian really says something more.",
+    "choice": "differentiate (the difference is real in Chinese)",
+    "ops": [
+     {
+      "op": "phrase.update.known",
+      "row": "S0022L02U05",
+      "expect": {
+       "known": "我想快点见人",
+       "target": "voglio incontrare qualcun altro in fretta",
+       "role": "use",
+       "lego": "S0022L02"
+      },
+      "new_known": "我想快点见别人。",
+      "why": "qualcun altro is 别人 (S0005L03); 人 alone is persone (S0022L03U04)",
+      "audio": "render Chinese; Italian clips kept",
+      "zh_chars": 8,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.d03",
+    "what": "S0022L02U03: same Chinese as another played prompt, but the Italian really says something more.",
+    "choice": "differentiate (the difference is real in Chinese)",
+    "ops": [
+     {
+      "op": "phrase.update.known",
+      "row": "S0022L02U03",
+      "expect": {
+       "known": "我在试着见一些人",
+       "target": "sto cercando di incontrare qualcun altro",
+       "role": "use",
+       "lego": "S0022L02"
+      },
+      "new_known": "我在试着见别人。",
+      "why": "same, against S0022L03U02",
+      "audio": "render Chinese; Italian clips kept",
+      "zh_chars": 8,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.d04",
+    "what": "S0033L02B01: same Chinese as another played prompt, but the Italian really says something more.",
+    "choice": "differentiate (the difference is real in Chinese)",
+    "ops": [
+     {
+      "op": "phrase.update.known",
+      "row": "S0033L02B01",
+      "expect": {
+       "known": "学意大利语",
+       "target": "stai imparando l'italiano",
+       "role": "build",
+       "lego": "S0033L02"
+      },
+      "new_known": "你在学意大利语",
+      "why": "stai imparando: 你在 carries \"you are\"; bare 学意大利语 is the LEGO's own prompt",
+      "audio": "render Chinese; Italian clips kept",
+      "zh_chars": 7,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.d05",
+    "what": "S0222L01U02: same Chinese as another played prompt, but the Italian really says something more.",
+    "choice": "differentiate (the difference is real in Chinese)",
+    "ops": [
+     {
+      "op": "phrase.update.known",
+      "row": "S0222L01U02",
+      "expect": {
+       "known": "他在试着解释。",
+       "target": "sta cercando di spiegare qualcosa",
+       "role": "use",
+       "lego": "S0222L01"
+      },
+      "new_known": "他在试着解释一些东西。",
+      "why": "qualcosa is 一些东西 in this course; without it the prompt is B03's",
+      "audio": "render Chinese; Italian clips kept",
+      "zh_chars": 11,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.d06",
+    "what": "S0227L02U01: same Chinese as another played prompt, but the Italian really says something more.",
+    "choice": "differentiate (the difference is real in Chinese)",
+    "ops": [
+     {
+      "op": "phrase.update.known",
+      "row": "S0227L02U01",
+      "expect": {
+       "known": "那个男人会告诉我。",
+       "target": "quell'uomo mi dirà qualcosa",
+       "role": "use",
+       "lego": "S0227L02"
+      },
+      "new_known": "那个男人会告诉我一些东西。",
+      "why": "same, against B02",
+      "audio": "render Chinese; Italian clips kept",
+      "zh_chars": 13,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "1.l01",
+    "what": "S0139L01: the LEGO teaches 对不起 = dispiace, then its own BUILD row prompts the same Chinese for mi dispiace.",
+    "choice": "merge: the BUILD row's Italian is the seed's; the LEGO takes it (existing clips)",
+    "ops": [
+     {
+      "op": "lego.update.target",
+      "lego": "S0139L01",
+      "expect": {
+       "known": "对不起",
+       "target": "dispiace",
+       "is_new": true
+      },
+      "new_target": "mi dispiace",
+      "why": "对不起 is mi dispiace (seed 139 says Mi dispiace); every row says mi dispiace",
+      "audio": "link target1/target2 from S0139L01B01 (same words, existing clips)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0139L01",
+      "text": "意大利语里。「对不起」。如「对不起，进展不太好」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 27,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "1.l02",
+    "what": "S0184L03: the LEGO teaches 在办公室 = ufficio, then its own BUILD row prompts the same Chinese for in ufficio.",
+    "choice": "merge: the BUILD row's Italian is the seed's; the LEGO takes it (existing clips)",
+    "ops": [
+     {
+      "op": "lego.update.target",
+      "lego": "S0184L03",
+      "expect": {
+       "known": "在办公室",
+       "target": "ufficio",
+       "is_new": true
+      },
+      "new_target": "in ufficio",
+      "why": "在办公室 is in ufficio; every row contains in ufficio",
+      "audio": "link target1/target2 from S0184L03B01 (same words, existing clips)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0184L03",
+      "text": "意大利语里。「在办公室」。如「我在办公室」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 24,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "1.l03",
+    "what": "S0203L01: the LEGO teaches 你会怎么做 = faresti, then its own BUILD row prompts the same Chinese for cosa faresti?.",
+    "choice": "merge: the BUILD row's Italian is the seed's; the LEGO takes it (existing clips)",
+    "ops": [
+     {
+      "op": "lego.update.target",
+      "lego": "S0203L01",
+      "expect": {
+       "known": "你会怎么做",
+       "target": "faresti",
+       "is_new": true
+      },
+      "new_target": "cosa faresti",
+      "why": "怎么 is the cosa; seed 203 says Cosa faresti",
+      "audio": "link target1/target2 from S0203L01B01 (same words, existing clips)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0203L01U05",
+      "expect": {
+       "known": "你会怎么做，我想继续。",
+       "target": "faresti e voglio continuare",
+       "role": "use",
+       "lego": "S0203L01"
+      },
+      "why": "faresti e voglio continuare: filler, does not contain the re-cut LEGO (P25)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0203L01",
+      "text": "意大利语里。「你会怎么做」。如「如果我请你帮我，你会怎么做」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 33,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "1.l04",
+    "what": "S0225L02: the LEGO teaches 一个答案 = risposta, then its own BUILD row prompts the same Chinese for una risposta.",
+    "choice": "merge: the BUILD row's Italian is the seed's; the LEGO takes it (existing clips)",
+    "ops": [
+     {
+      "op": "lego.update.target",
+      "lego": "S0225L02",
+      "expect": {
+       "known": "一个答案",
+       "target": "risposta",
+       "is_new": true
+      },
+      "new_target": "una risposta",
+      "why": "一个 is the una; every row contains una risposta",
+      "audio": "link target1/target2 from S0225L02B02 (same words, existing clips)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0225L02",
+      "text": "意大利语里。「一个答案」。如「他会给一个答案」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 26,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "1.l05",
+    "what": "S0296L01: the LEGO teaches 我需要 = avevo, then its own BUILD row prompts the same Chinese for avevo bisogno.",
+    "choice": "merge: the BUILD row's Italian is the seed's; the LEGO takes it (existing clips) — and keep with context against 需要 = ho bisogno di (S0044L02): past is cued by 我说 / 过去",
+    "ops": [
+     {
+      "op": "lego.update.target",
+      "lego": "S0296L01",
+      "expect": {
+       "known": "我需要",
+       "target": "avevo",
+       "is_new": true
+      },
+      "new_target": "avevo bisogno",
+      "why": "我需要 is \"I needed\", not \"I had\" (seed 296: avevo bisogno di)",
+      "audio": "link target1/target2 from S0296L01B03 (same words, existing clips)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0296L01B02",
+      "expect": {
+       "known": "我过去有很多工作",
+       "target": "avevo molto lavoro",
+       "role": "build",
+       "lego": "S0296L01"
+      },
+      "why": "我过去有 = avevo (\"I had\") does not contain the re-cut LEGO, and avevo alone is taught nowhere (P25)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0296L01U01",
+      "expect": {
+       "known": "我过去有时间。",
+       "target": "avevo tempo",
+       "role": "use",
+       "lego": "S0296L01"
+      },
+      "why": "我过去有 = avevo (\"I had\") does not contain the re-cut LEGO, and avevo alone is taught nowhere (P25)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0296L01U02",
+      "expect": {
+       "known": "我过去有会议。",
+       "target": "avevo una riunione",
+       "role": "use",
+       "lego": "S0296L01"
+      },
+      "why": "我过去有 = avevo (\"I had\") does not contain the re-cut LEGO, and avevo alone is taught nowhere (P25)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0296L01U05",
+      "expect": {
+       "known": "我过去有足够时间。",
+       "target": "avevo abbastanza tempo",
+       "role": "use",
+       "lego": "S0296L01"
+      },
+      "why": "我过去有 = avevo (\"I had\") does not contain the re-cut LEGO, and avevo alone is taught nowhere (P25)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0296L01",
+      "text": "意大利语里。说过去需要的时候，「我需要」。如「我需要时间」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 32,
+      "note": "说过去需要的时候，"
+     }
+    ]
+   }
+  ],
+  "2": [
+   {
+    "id": "2.01",
+    "what": "S0029L03 尽快 = appena posso is not-new, but posso is first taught at seed 276. Only the seed-29 sentence uses it.",
+    "choice": "teach it: mark new (L17's grounds fail: it was never taught) + context note, since 尽快 = appena puoi is S0028L02",
+    "ops": [
+     {
+      "op": "lego.update.is_new",
+      "lego": "S0029L03",
+      "expect": {
+       "known": "尽快",
+       "target": "appena posso",
+       "is_new": false
+      },
+      "set": {
+       "is_new": true
+      },
+      "why": "never taught",
+      "zh_chars": 0,
+      "it_chars": 0,
+      "audio": "LEGO clips exist; basket rows already voiced; needs a presentation clip (intro op)"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0029L03",
+      "text": "意大利语里。说自己的时候，「尽快」。如「尽快开始说话」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 30,
+      "note": "说自己的时候，"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0028L02",
+      "text": "意大利语里。说对方的时候，「尽快」。如「尽快努力说话」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 30,
+      "note": "说对方的时候，"
+     }
+    ]
+   },
+   {
+    "id": "2.02",
+    "what": "S0041L01 感觉 = mi sento is not-new; sento is first taught at 114 and 5 rows use it before then. 感觉 is already S0026L02 = sentirmi.",
+    "choice": "re-gloss to 我感觉 (in seed 41) so it does not clash, and mark new",
+    "ops": [
+     {
+      "op": "lego.update.known",
+      "lego": "S0041L01",
+      "expect": {
+       "known": "感觉",
+       "target": "mi sento",
+       "is_new": false
+      },
+      "new_known": "我感觉",
+      "why": "我感觉 is in seed 41; bare 感觉 is sentirmi",
+      "audio": "render Chinese",
+      "zh_chars": 3,
+      "it_chars": 0
+     },
+     {
+      "op": "lego.update.is_new",
+      "lego": "S0041L01",
+      "expect": {
+       "known": "感觉",
+       "target": "mi sento",
+       "is_new": false
+      },
+      "set": {
+       "is_new": true
+      },
+      "why": "never taught before 114",
+      "zh_chars": 0,
+      "it_chars": 0,
+      "audio": "LEGO clips exist; basket rows already voiced; needs a presentation clip (intro op)"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0041L01",
+      "text": "意大利语里。「我感觉」。如「感觉好点了」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 23,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "2.03",
+    "what": "S0063L01 帮我 = aiutarmi is not-new and aiutarmi is taught nowhere; 14 played rows use it (seed 63 onwards). S0226L02 is its twin.",
+    "choice": "teach it at 63 (mark new); S0226L02 then really is a restatement and stays not-new. 帮我 = mi aiuterai (S0025L05) becomes the marked sense (你会…帮我)",
+    "ops": [
+     {
+      "op": "lego.update.is_new",
+      "lego": "S0063L01",
+      "expect": {
+       "known": "帮我",
+       "target": "aiutarmi",
+       "is_new": false
+      },
+      "set": {
+       "is_new": true
+      },
+      "why": "never taught",
+      "zh_chars": 0,
+      "it_chars": 0,
+      "audio": "LEGO clips exist; basket rows already voiced; needs a presentation clip (intro op)"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0063L01",
+      "text": "意大利语里。「帮我」。如「帮我说」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 20,
+      "note": null
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0025L05",
+      "text": "意大利语里。问对方会不会帮的时候，「帮我」。如「你明天会帮我吗?」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 36,
+      "note": "问对方会不会帮的时候，"
+     }
+    ]
+   },
+   {
+    "id": "2.04",
+    "what": "S0064L01 容易 = facile is not-new and facile is taught nowhere; 19 played rows use it.",
+    "choice": "teach it (mark new); 容易 = facilmente (S0024L02) is the marked sense",
+    "ops": [
+     {
+      "op": "lego.update.is_new",
+      "lego": "S0064L01",
+      "expect": {
+       "known": "容易",
+       "target": "facile",
+       "is_new": false
+      },
+      "set": {
+       "is_new": true
+      },
+      "why": "never taught",
+      "zh_chars": 0,
+      "it_chars": 0,
+      "audio": "LEGO clips exist; basket rows already voiced; needs a presentation clip (intro op)"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0064L01",
+      "text": "意大利语里。「容易」。如「容易学」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 20,
+      "note": null
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0024L02",
+      "text": "意大利语里。说怎么做的时候，「容易」。如「我能容易地学」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 31,
+      "note": "说怎么做的时候，"
+     }
+    ]
+   },
+   {
+    "id": "2.05",
+    "what": "S0137L01 是 = essere is not-new and essere is taught nowhere; 30 played rows use it. 是 is not even in seed 137, and 是 = è everywhere (K24: basic, early).",
+    "choice": "do NOT teach 是 = essere. Grow the seed's new LEGO instead (L27): S0137L02 完美的 = perfetti becomes 完美 = essere perfetti. Every row in its basket already says essere perfetti; the clip exists on B01.",
+    "ops": [
+     {
+      "op": "lego.update.known",
+      "lego": "S0137L02",
+      "expect": {
+       "known": "完美的",
+       "target": "perfetti",
+       "is_new": true
+      },
+      "new_known": "完美",
+      "why": "完美 is the seed's word; 的 belonged to nothing",
+      "audio": "render Chinese",
+      "zh_chars": 2,
+      "it_chars": 0
+     },
+     {
+      "op": "lego.update.target",
+      "lego": "S0137L02",
+      "expect": {
+       "known": "完美的",
+       "target": "perfetti",
+       "is_new": true
+      },
+      "new_target": "essere perfetti",
+      "why": "L27 grow: carries essere",
+      "audio": "link target1/target2 from S0137L02B01 (same words, existing clips)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0137L02",
+      "text": "意大利语里。「完美」。如「比完美更重要」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 23,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "2.06",
+    "what": "S0233L02 认识 = conosce is not-new and conosce is taught nowhere; 12 played rows use it. S0290L02 is its twin.",
+    "choice": "teach it at 233 (mark new) with a context note (conosce is someone else knowing; 认识 = conosco at S0085L01 is the default). S0290L02 stays not-new.",
+    "ops": [
+     {
+      "op": "lego.update.is_new",
+      "lego": "S0233L02",
+      "expect": {
+       "known": "认识",
+       "target": "conosce",
+       "is_new": false
+      },
+      "set": {
+       "is_new": true
+      },
+      "why": "never taught",
+      "zh_chars": 0,
+      "it_chars": 0,
+      "audio": "LEGO clips exist; basket rows already voiced; needs a presentation clip (intro op)"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0233L02",
+      "text": "意大利语里。说别人认识的时候，「认识」。如「他认识你」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 30,
+      "note": "说别人认识的时候，"
+     }
+    ]
+   },
+   {
+    "id": "2.07",
+    "what": "S0207L02 你需要 = dovevi sits in a seed with no new LEGO, and dovevi is taught nowhere, yet seed 278's own sentence \"Dovevi finire tutto ieri sera?\" and a BUILD row use it.",
+    "choice": "add a NEW LEGO for seed 278's uncovered piece (L27): 你必须 = dovevi, with S0278L01B02 moved under it as BUILD. Past is cued by 昨晚.",
+    "ops": [
+     {
+      "op": "lego.insert",
+      "lego": "S0278L02",
+      "known": "你必须",
+      "target": "dovevi",
+      "is_new": true,
+      "type": "A",
+      "why": "L27: dovevi in seed 278 is covered by no LEGO",
+      "audio": "render Chinese + 2 Italian",
+      "zh_chars": 3,
+      "it_chars": 12
+     },
+     {
+      "op": "phrase.move",
+      "row": "S0278L01B02",
+      "to": "S0278L02",
+      "role": "build",
+      "expect": {
+       "known": "你必须昨晚完成",
+       "target": "dovevi finire ieri sera",
+       "role": "build",
+       "lego": "S0278L01"
+      },
+      "why": "contains 你必须 = dovevi",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.insert",
+      "lego": "S0278L02",
+      "role": "build",
+      "known": "你必须",
+      "target": "dovevi",
+      "why": "echo, on the LEGO's own clips",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0278L02",
+      "text": "意大利语里。说过去必须的时候，「你必须」。如「你必须昨晚完成」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 34,
+      "note": "说过去必须的时候，"
+     }
+    ]
+   },
+   {
+    "id": "2.08",
+    "what": "#219 placed three dark seeds' sentences under early LEGOs that break P26's own condition (\"at whose seed every word is already taught\"): seed 93 \"È ora di andare adesso.\" under S0001L05 (seed 1; ora is taught nowhere), seed 207 under S0089L01 (dovevi taught nowhere), seed 250 under S0098L02 (risponda taught nowhere).",
+    "choice": "delete the three rows; seeds 93, 207, 250 go back on the listed-seeds list. (Seed 207's sentence can then sit under the new S0278L02 from 2.07: P26 \"earliest later\" — included.)",
+    "ops": [
+     {
+      "op": "phrase.delete",
+      "row": "S0001L05U03",
+      "expect": {
+       "known": "现在该走了。",
+       "target": "È ora di andare adesso.",
+       "role": "use",
+       "lego": "S0001L05"
+      },
+      "why": "seed 93 sentence at seed 1: ora / di / andare untaught there",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0094L01U02",
+      "expect": {
+       "known": "唯一的时间是现在。",
+       "target": "il solo momento è ora",
+       "role": "use",
+       "lego": "S0094L01"
+      },
+      "why": "il solo momento è ora: ora is taught nowhere",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0098L02U04",
+      "expect": {
+       "known": "我回答以前你能告诉我别的吗？",
+       "target": "Puoi dirmi qualcos'altro prima che risponda?",
+       "role": "use",
+       "lego": "S0098L02"
+      },
+      "why": "seed 250 sentence: risponda taught nowhere",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0089L01U06",
+      "expect": {
+       "known": "你做了你需要做的。",
+       "target": "Hai fatto quello che dovevi fare.",
+       "role": "use",
+       "lego": "S0089L01"
+      },
+      "why": "seed 207 sentence at seed 89: dovevi untaught there",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.insert",
+      "lego": "S0278L02",
+      "role": "use",
+      "known": "你做了你需要做的。",
+      "target": "Hai fatto quello che dovevi fare.",
+      "audio": "seed 207's own three clips",
+      "why": "P26 earliest later new LEGO whose pair it contains, once 2.07 lands",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0179L03U06",
+      "expect": {
+       "known": "如果做不完你要做什么？",
+       "target": "cosa farai se non riesci a finire?",
+       "role": "use",
+       "lego": "S0179L03"
+      },
+      "why": "cosa farai se non riesci a finire?: riesci is taught nowhere (S0174L01 is not-new)",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   }
+  ],
+  "3": [
+   {
+    "id": "3.01",
+    "what": "S0005L01C01: tile 我 = io, LEGO 我要 = vado a.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0005L01C01",
+      "expect": {
+       "known": "我",
+       "target": "io",
+       "role": "component",
+       "lego": "S0005L01"
+      },
+      "lego": "S0005L01",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.02",
+    "what": "S0008L03C01: tile 我 = io, LEGO cosa intendo.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0008L03C01",
+      "expect": {
+       "known": "我",
+       "target": "io",
+       "role": "component",
+       "lego": "S0008L03"
+      },
+      "lego": "S0008L03",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.03",
+    "what": "S0009L01C01: tile 我 = io, LEGO parlo.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0009L01C01",
+      "expect": {
+       "known": "我",
+       "target": "io",
+       "role": "component",
+       "lego": "S0009L01"
+      },
+      "lego": "S0009L01",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.04",
+    "what": "S0025L05C01: tile 帮 = aiutare, LEGO mi aiuterai.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0025L05C01",
+      "expect": {
+       "known": "帮",
+       "target": "aiutare",
+       "role": "component",
+       "lego": "S0025L05"
+      },
+      "lego": "S0025L05",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.05",
+    "what": "S0052L02C01: tile 过去 = a, LEGO voleva.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0052L02C01",
+      "expect": {
+       "known": "过去",
+       "target": "a",
+       "role": "component",
+       "lego": "S0052L02"
+      },
+      "lego": "S0052L02",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.06",
+    "what": "S0062L02C01: tile 同样的 = lo stesso, LEGO allo stesso tempo.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0062L02C01",
+      "expect": {
+       "known": "同样的",
+       "target": "lo stesso",
+       "role": "component",
+       "lego": "S0062L02"
+      },
+      "lego": "S0062L02",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.07",
+    "what": "S0063L03C01: tile 你 = tu, LEGO sei sicuro di.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0063L03C01",
+      "expect": {
+       "known": "你",
+       "target": "tu",
+       "role": "component",
+       "lego": "S0063L03"
+      },
+      "lego": "S0063L03",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.08",
+    "what": "S0069L02C01: tile 顾 = al, LEGO 照顾 = badare.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0069L02C01",
+      "expect": {
+       "known": "顾",
+       "target": "al",
+       "role": "component",
+       "lego": "S0069L02"
+      },
+      "lego": "S0069L02",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.09",
+    "what": "S0071L01C01: tile 我们 = noi, LEGO non volevamo.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0071L01C01",
+      "expect": {
+       "known": "我们",
+       "target": "noi",
+       "role": "component",
+       "lego": "S0071L01"
+      },
+      "lego": "S0071L01",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.10",
+    "what": "S0071L02C01: tile 真 = vera, LEGO la verità.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0071L02C01",
+      "expect": {
+       "known": "真",
+       "target": "vera",
+       "role": "component",
+       "lego": "S0071L02"
+      },
+      "lego": "S0071L02",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0248L01U04",
+      "expect": {
+       "known": "这件事真的是垃圾。",
+       "target": "questa cosa è una vera schifezza",
+       "role": "use",
+       "lego": "S0248L01"
+      },
+      "why": "una vera schifezza: vera is taught only by the deleted tile",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.11",
+    "what": "S0072L01C01: tile 我 = io, LEGO penso che.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0072L01C01",
+      "expect": {
+       "known": "我",
+       "target": "io",
+       "role": "component",
+       "lego": "S0072L01"
+      },
+      "lego": "S0072L01",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.12",
+    "what": "S0076L03C02: tile 多 = molto, LEGO quanto.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0076L03C02",
+      "expect": {
+       "known": "多",
+       "target": "molto",
+       "role": "component",
+       "lego": "S0076L03"
+      },
+      "lego": "S0076L03",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.13",
+    "what": "S0086L03C01: tile 很 = molto, LEGO purtroppo.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0086L03C01",
+      "expect": {
+       "known": "很",
+       "target": "molto",
+       "role": "component",
+       "lego": "S0086L03"
+      },
+      "lego": "S0086L03",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.14",
+    "what": "S0196L02C01: tile 最新 = l', LEGO l'ultima (pieces swapped).",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0196L02C01",
+      "expect": {
+       "known": "最新",
+       "target": "l'",
+       "role": "component",
+       "lego": "S0196L02"
+      },
+      "lego": "S0196L02",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.15",
+    "what": "S0196L02C02: tile 的 = ultima, LEGO l'ultima (pieces swapped).",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0196L02C02",
+      "expect": {
+       "known": "的",
+       "target": "ultima",
+       "role": "component",
+       "lego": "S0196L02"
+      },
+      "lego": "S0196L02",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.16",
+    "what": "S0211L01C01: tile 他们 = loro, LEGO non volevano.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0211L01C01",
+      "expect": {
+       "known": "他们",
+       "target": "loro",
+       "role": "component",
+       "lego": "S0211L01"
+      },
+      "lego": "S0211L01",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.17",
+    "what": "S0222L01C01: tile 他 = lui, LEGO sta cercando di.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0222L01C01",
+      "expect": {
+       "known": "他",
+       "target": "lui",
+       "role": "component",
+       "lego": "S0222L01"
+      },
+      "lego": "S0222L01",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.18",
+    "what": "S0223L01C01: tile 他 = lui, LEGO ti chiederà.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0223L01C01",
+      "expect": {
+       "known": "他",
+       "target": "lui",
+       "role": "component",
+       "lego": "S0223L01"
+      },
+      "lego": "S0223L01",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   },
+   {
+    "id": "3.19",
+    "what": "S0224L02C01: tile 他 = lui, LEGO ha cominciato a.",
+    "choice": "delete the tile (0 chars); its words are taught elsewhere before they are needed",
+    "ops": [
+     {
+      "op": "component.delete",
+      "row": "S0224L02C01",
+      "expect": {
+       "known": "他",
+       "target": "lui",
+       "role": "component",
+       "lego": "S0224L02"
+      },
+      "lego": "S0224L02",
+      "why": "the Italian is not a piece of the LEGO (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     }
+    ]
+   }
+  ],
+  "4": [
+   {
+    "id": "4.01",
+    "what": "S0053L02 在...里 = nella: a gapped prompt (L32: \"absolutely no gapped LEGOs\"); its tile 里 = borsa is also wrong.",
+    "choice": "re-cut to the whole chunk 在包里 = nella borsa (S0053L03 包 = borsa is the middle piece). Both clips exist on S0053L02B03.",
+    "ops": [
+     {
+      "op": "lego.update",
+      "lego": "S0053L02",
+      "expect": {
+       "known": "在...里",
+       "target": "nella",
+       "is_new": true
+      },
+      "set": {
+       "known_text": "在包里",
+       "target_text": "nella borsa",
+       "type": "A",
+       "components": null
+      },
+      "audio": "link all three clips from S0053L02B03",
+      "zh_chars": 0,
+      "it_chars": 0,
+      "why": "L32"
+     },
+     {
+      "op": "phrase.delete",
+      "row": "S0053L02B01",
+      "expect": {
+       "known": "在...里",
+       "target": "nella",
+       "role": "build",
+       "lego": "S0053L02"
+      },
+      "why": "the 在...里 echo",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "component.delete",
+      "row": "S0053L02C01",
+      "expect": {
+       "known": "里",
+       "target": "borsa",
+       "role": "component",
+       "lego": "S0053L02"
+      },
+      "lego": "S0053L02",
+      "why": "里 = borsa (L23)",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0053L02",
+      "text": "意大利语里。「在包里」。如「信在包里」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 22,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "4.02",
+    "what": "S0088L01 跟...人说话 = parlare con persone che: gapped Chinese; its tiles (跟 = con persone che, 人说话 = parlare) are wrong.",
+    "choice": "re-cut to 跟人说话 = parlare con persone (the whole seed chunk, 12 syllables, breaks L3). Every row contains parlare con persone.",
+    "ops": [
+     {
+      "op": "lego.update",
+      "lego": "S0088L01",
+      "expect": {
+       "known": "跟...人说话",
+       "target": "parlare con persone che",
+       "is_new": true
+      },
+      "set": {
+       "known_text": "跟人说话",
+       "target_text": "parlare con persone",
+       "type": "A",
+       "components": null
+      },
+      "audio": "render Chinese + 2 Italian",
+      "zh_chars": 4,
+      "it_chars": 38,
+      "why": "L32 + L3"
+     },
+     {
+      "op": "phrase.update",
+      "row": "S0088L01B01",
+      "expect": {
+       "known": "跟...人说话",
+       "target": "parlare con persone che",
+       "role": "build",
+       "lego": "S0088L01"
+      },
+      "set": {
+       "known_text": "跟人说话",
+       "target_text": "parlare con persone"
+      },
+      "audio": "the LEGO's new clips",
+      "zh_chars": 0,
+      "it_chars": 0,
+      "why": "echo"
+     },
+     {
+      "op": "component.delete",
+      "row": "S0088L01C01",
+      "expect": {
+       "known": "跟",
+       "target": "con persone che",
+       "role": "component",
+       "lego": "S0088L01"
+      },
+      "lego": "S0088L01",
+      "why": "跟 = con persone che",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "component.delete",
+      "row": "S0088L01C02",
+      "expect": {
+       "known": "人说话",
+       "target": "parlare",
+       "role": "component",
+       "lego": "S0088L01"
+      },
+      "lego": "S0088L01",
+      "why": "人说话 = parlare",
+      "then": "drop the entry from lego.components; if none left (or the one left equals the whole LEGO) set type A",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0088L01",
+      "text": "意大利语里。「跟人说话」。如「跟我不认识的人说话」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 28,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "4.03",
+    "what": "S0251L01 直到……之后 = fino a dopo: gapped (full-width …… which the 30 Nov scan did not detect).",
+    "choice": "drop the gap: 直到之后 = fino a dopo (\"until afterwards\"). Seed 251's Chinese says 以前 rather than 直到/之后 (L26): flagged, not fixed here.",
+    "ops": [
+     {
+      "op": "lego.update.known",
+      "lego": "S0251L01",
+      "expect": {
+       "known": "直到……之后",
+       "target": "fino a dopo",
+       "is_new": true
+      },
+      "new_known": "直到之后",
+      "why": "L32",
+      "audio": "render Chinese",
+      "zh_chars": 4,
+      "it_chars": 0
+     },
+     {
+      "op": "phrase.update.known",
+      "row": "S0251L01B01",
+      "expect": {
+       "known": "直到……之后",
+       "target": "fino a dopo",
+       "role": "build",
+       "lego": "S0251L01"
+      },
+      "new_known": "直到之后",
+      "audio": "the LEGO's new Chinese clip",
+      "zh_chars": 0,
+      "it_chars": 0,
+      "why": "echo"
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0251L01",
+      "text": "意大利语里。「直到之后」。如「我要等到之后」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 25,
+      "note": null
+     }
+    ]
+   },
+   {
+    "id": "4.04",
+    "what": "S0254L01 从……起 = dalla: gapped (full-width ……, missed by the scan); 起 is not in seed 254.",
+    "choice": "re-cut to 从早上 = dalla mattina (both in seed 254; mattina taught at S0175L01). Italian clips exist on S0254L01B01.",
+    "ops": [
+     {
+      "op": "lego.update.known",
+      "lego": "S0254L01",
+      "expect": {
+       "known": "从……起",
+       "target": "dalla",
+       "is_new": true
+      },
+      "new_known": "从早上",
+      "why": "L32 + L26",
+      "audio": "render Chinese",
+      "zh_chars": 3,
+      "it_chars": 0
+     },
+     {
+      "op": "lego.update.target",
+      "lego": "S0254L01",
+      "expect": {
+       "known": "从……起",
+       "target": "dalla",
+       "is_new": true
+      },
+      "new_target": "dalla mattina",
+      "why": "whole chunk",
+      "audio": "link target1/target2 from S0254L01B01 (same words, existing clips)",
+      "zh_chars": 0,
+      "it_chars": 0
+     },
+     {
+      "op": "intro.rerecord",
+      "lego": "S0254L01",
+      "text": "意大利语里。「从早上」。如「从早上起」。是：",
+      "text_status": "draft for the character estimate; the apply job writes the final line (O13, K23b: never name the sister word)",
+      "zh_chars": 22,
+      "note": null
+     }
+    ]
+   }
+  ],
+  "5": [
+   {
+    "id": "5.01",
+    "what": "Seed 174 你能了解我说的吗？ / Capisci quello che sto dicendo? and seed 265 一个朋友。 / Un amico. have no new LEGO, and no new LEGO anywhere has a pair both sentences contain, so P26 gives them no home.",
+    "choice": "leave both listed (P26). Every Italian word in them is taught and drilled elsewhere (capisci at 58, quello 57, dicendo 132; un 9, amico 52 / 84), so the learner loses nothing. The only way to play them is to mark S0174L01 / S0265L01 new, which P25 forbids. S0174L01's gloss (你能 = riesci, not in seed 174) is wrong but never played; its one played echo elsewhere is deleted in 2.08.",
+    "ops": []
+   }
+  ]
+ },
+ "held_for_kai": [
+  {
+   "id": "H1",
+   "what": "Seeds whose Chinese is present tense but whose Italian is past: 31 你今天晚上想和我说话 = Volevi parlare con me stasera (S0031L01 想 = volevi is never taught, and 你想 = vuoi is S0020L01); 151 那不是我希望会发生的事情 = …speravo sarebbe successo; 201 我们想知道会发生什么 = Volevamo sapere cosa sarebbe successo.",
+   "recommend": "add the past cue the course already uses: 31 → 你今天晚上本来想和我说话 (then S0031L01 becomes 本来想 = volevi, marked new); 151 → 那不是我当时希望会发生的事情; 201 → 我们当时想知道会发生什么. Seed edits are your call (S15 / L25 rung 2).",
+   "zh_chars": 65
+  },
+  {
+   "id": "H2",
+   "what": "Two Italian synonyms under one Chinese word, with no context that separates them: 高兴 = contento (S0076L01) and felice (S0129L01); 花时间 = prendersi del tempo (S0065L02) and trascorrere (S0209L03, not-new, never taught).",
+   "recommend": "高兴: change seed 129's Chinese 我很高兴 → 我很开心 (开心 already prompts felice in the course) and re-gloss S0129L01 to 开心 — a seed edit. 花时间: leave S0209L03 not-new and untaught; only seed 209's own sentence uses trascorrere.",
+   "zh_chars": 43
+  },
+  {
+   "id": "H3",
+   "what": "Seed 286 喜欢说意大利语的人。 = Persone a cui piace parlare italiano. S0286L02 对...来说喜欢的 = a cui is gapped, and its sister LEGOs are 喜欢 = persone and 喜欢 = piace. A Chinese relative clause (喜欢…的人) has no gap-free chunk that fits 8 syllables.",
+   "recommend": "re-cut with a seed change you choose, or leave seed 286 as is until its basket is rebuilt. 4 gapped BUILD rows (S0286L02B01–B04) stay until then.",
+   "zh_chars": 0
+  }
+ ],
+ "apply_notes": [
+  "Re-read the course live before applying; other Italian jobs ran on 2 Dec. Every op carries expect = the text read at 13:14Z: refuse on mismatch.",
+  "O13: every LEGO text change re-records its presentation clip in the same pass (intro ops listed).",
+  "Character figures: Chinese once (Cartesia f9a4b3a6 by the resolver), Italian twice (two target voices). Upper bounds: library-first may make some free."
+ ],
+ "totals": {
+  "family1": {
+   "items": 46,
+   "ops": 64,
+   "zh_chars": 567,
+   "it_chars": 0,
+   "total": 567,
+   "deletes": 34
+  },
+  "family2": {
+   "items": 8,
+   "ops": 27,
+   "zh_chars": 285,
+   "it_chars": 12,
+   "total": 297,
+   "deletes": 5
+  },
+  "family3": {
+   "items": 19,
+   "ops": 20,
+   "zh_chars": 0,
+   "it_chars": 0,
+   "total": 0,
+   "deletes": 20
+  },
+  "family4": {
+   "items": 4,
+   "ops": 15,
+   "zh_chars": 108,
+   "it_chars": 38,
+   "total": 146,
+   "deletes": 4
+  },
+  "family5": {
+   "items": 1,
+   "ops": 0,
+   "zh_chars": 0,
+   "it_chars": 0,
+   "total": 0,
+   "deletes": 0
+  },
+  "grand": {
+   "items": 78,
+   "ops": 126,
+   "zh_chars": 960,
+   "it_chars": 50,
+   "total": 1010,
+   "deletes": 63
+  }
+ }
+}

@@ -785,6 +785,60 @@ async function writeMonoWav(file, s, n) {
   await fs.writeFile(file, Buffer.concat([h, data]));
 }
 
+// ── LEAD-IN (cs #220·AO, Watson for Tom 2026-12-03) ──────────────────────────
+// A RE-RECORD MUST START LIKE ITS NEIGHBOURS. The player contributes no gap at
+// a seam (see EOS_DECAY_MS), so where a clip's first sound sits inside its file
+// is heard as timing. Measured with measureLeadIn below on clips of ita_for_eng
+// SEED 1: the first sound sits 45-230ms in, median ~150ms (the two takes being
+// replaced: 135ms and 215ms). The provider's re-records of 2026-12-03 came back
+// with 0ms, so they jumped in ahead of every neighbour. A re-record is therefore padded UP to this lead-in:
+// silence is only ever ADDED in front, never removed, and a take that already
+// has it is left alone. Mastering does not touch the head, so this is the one
+// place a clip's head is decided.
+const RERECORD_LEAD_IN_MS = 150;
+const LEAD_IN_MAX_ADD_MS = 400;   // bounds a detection failure, not normal operation
+
+/** Where the first sound of this clip sits, in ms from the start (the chain's own event detector). null = nothing audible found. */
+async function measureLeadIn(inputPath) {
+  const { s, n, peak } = await decodePcmMono(inputPath);
+  if (!n) return null;
+  const ev = eosEvents(eosEnvelope(s, n, peak));
+  if (!ev.length) return null;
+  return Math.round(ev[0].start / EOS_SR * 1000);
+}
+
+/**
+ * padLeadIn — put silence in front of a clip so its first sound sits at
+ * `targetMs`. ADDS ONLY, and FAILS OPEN: nothing audible found, a take that
+ * already has the lead-in, a nonsense target, or any thrown error leaves the
+ * clip as it was (`padded: false`, `path` = inputPath).
+ *
+ * @returns {Promise<{padded: boolean, path: string, leadMs: number|null, addedMs: number, refused: string|null}>}
+ *   outputPath (mono WAV, the same format trimToEndOfSpeech writes) only when padded.
+ */
+async function padLeadIn(inputPath, outputPath, targetMs = RERECORD_LEAD_IN_MS) {
+  const untouched = (refused, leadMs = null) => ({ padded: false, path: inputPath, leadMs, addedMs: 0, refused });
+  try {
+    const target = Number(targetMs);
+    if (!Number.isFinite(target) || target <= 0) return untouched(null);
+    const { s, n, peak } = await decodePcmMono(inputPath);
+    if (!n) return untouched('decoded to zero samples — left unpadded');
+    const ev = eosEvents(eosEnvelope(s, n, peak));
+    if (!ev.length) return untouched('nothing audible detected — left unpadded');
+    const leadMs = Math.round(ev[0].start / EOS_SR * 1000);
+    const addedMs = Math.round(target - leadMs);
+    if (addedMs <= 0) return untouched(null, leadMs);           // already has the lead-in — not a refusal
+    if (addedMs > LEAD_IN_MAX_ADD_MS) return untouched(`would add ${addedMs}ms (guard ${LEAD_IN_MAX_ADD_MS}ms) — left unpadded`, leadMs);
+    const add = Math.round(EOS_SR * addedMs / 1000);
+    const out = new Int16Array(add + n);                        // zero-filled: digital silence in front
+    out.set(s.subarray(0, n), add);
+    await writeMonoWav(outputPath, out, add + n);
+    return { padded: true, path: outputPath, leadMs, addedMs, refused: null };
+  } catch (error) {
+    return untouched(`lead-in detection failed (${error.message}) — left unpadded`);
+  }
+}
+
 /**
  * trimToEndOfSpeech — end a NEW render at end-of-speech + 250ms.
  *
@@ -1850,6 +1904,10 @@ module.exports = {
   // A-133 end-of-speech tail. The one sanctioned trim, render-time only, fails
   // open on every guard — read the block above trimToEndOfSpeech before reusing.
   trimToEndOfSpeech,
+  // The lead-in a re-record is padded up to (cs #220·AO) — read the block above padLeadIn.
+  RERECORD_LEAD_IN_MS,
+  measureLeadIn,
+  padLeadIn,
   endOfSpeech,
   endOfSpeechWithArtefacts,
   // Exported so a validation tool measures with the CHAIN'S detector rather

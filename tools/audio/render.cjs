@@ -6,6 +6,10 @@
  *
  *   RE-RECORD one clip in its own voice (make-before-break, old object kept, next audio_revision):
  *        node tools/audio/render.cjs --course C --role R --text STORED_TEXT --replace <course_audio id> [--spoken "what to say"] --purpose P
+ *   --known "ENGLISH": target seats in a gendered course — the row's known text, needed when you render before writing the row
+ *        (else a speaker word only the English can place, e.g. "se fossi", is refused 409 GENDER_PREP_NO_KNOWN).
+ *   PAD the take a clip already serves up to the house lead-in (cs #220·AO; no new take, nothing paid, next audio_revision):
+ *        node tools/audio/render.cjs --course C --role R --text STORED_TEXT --replace <course_audio id> --pad-lead-in --purpose P
  *   --voice-bound: answer only with a clip in this voice (a two-voice phrase's slots).
  *   --trial: TRIAL render (job #748; a standing lane since job #23, 2026-10-28): any voice, any text, no cast/voicing/rerecord gates; the
  *        clip is stored apart (id trial_<UUID>, answer carries playPath /api/audio/trial/<id>) and is NEVER connected to a course. The
@@ -39,7 +43,9 @@ const opt = f => { const i = argv.indexOf(f); return i >= 0 ? argv[i + 1] : unde
 const body = {
   courseCode: opt('--course'), role: opt('--role'), text: opt('--text'), purpose: opt('--purpose'),
   language: opt('--lang'), voiceId: opt('--voice'), legoId: opt('--lego'), dryRun: argv.includes('--dry-run'),
-  replaceAudioId: opt('--replace'), spokenText: opt('--spoken'), job: opt('--job'), approval: opt('--approval'), trial: argv.includes('--trial') || undefined,
+  // --known "English": the known text of the row this target clip is for, when the row is not written yet (cs #199·AO).
+  knownText: opt('--known'),
+  replaceAudioId: opt('--replace'), spokenText: opt('--spoken'), job: opt('--job'), approval: opt('--approval'), trial: argv.includes('--trial') || undefined, padLeadIn: argv.includes('--pad-lead-in') || undefined,
   sequence: opt('--sequence') == null ? undefined : Number(opt('--sequence')),
   startedBy: opt('--started-by'), model: opt('--model'), speed: opt('--speed') == null ? undefined : Number(opt('--speed')),
   voiceSettings: opt('--voice-settings') == null ? undefined : JSON.parse(opt('--voice-settings')),

@@ -28,3 +28,15 @@ lead-in noise profile fixes both.
   −45 dB must skip the profile and use tracking-only `afftdn=nr=20:nf=-60:tn=1`, else the profile eats the voice.
 - Replacement: a fresh `mastered/<new uuid>.mp3` per take, old object kept; repoint the clip row through Popty's
   regeneration path (the same make-before-break the booth's re-record uses), through the load governor. No raw writes.
+
+## Bulk run, 2 Dec 2026 (cs #12·AO) — Catrin's 1,754 takes, gentle
+Tool: `tools/audio/take-reclean.cjs`. Each cleaned WAV went through the booth's own re-record route
+(`POST /api/production/:course/recording/upload`, regeneration mode), so it was mastered, room-gated and swapped
+versioned (revision bump + course_audio_revisions); raw and old mastered objects untouched.
+A slot was replaced only while it still held that exact take (checked live before each write).
+- swapped: **1,723** (1,646 gentle, 77 tracking-only after the loud-lead-in guard)
+- refused by the booth gate, left as served: 21 (18 room_noise — 17 of them tracking-only — plus 3 boundary/double-read)
+- not replaced because the slot no longer held this take: 10 (7 no clip row on it, 3 moved before the write)
+- failures: 28 transient upload errors, every one retried and done in a later slice
+- spot-check after the swap, 20 random live slots: all served, speech-to-noise 43–62 dB (median ~55; as served before 39–43; Snowball reference 48.6)
+Logs: `run-2026-12-02/` (applied.jsonl is per take: chain, lead-in level, slot outcome).
