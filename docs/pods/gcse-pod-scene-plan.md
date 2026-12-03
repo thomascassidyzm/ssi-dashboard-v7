@@ -1,161 +1,169 @@
-# GCSE Pod: proposed scene list (v1, 2026-12-03)
+# GCSE Pod: proposed scene list, Welsh first (v2, 2026-12-03)
 
-Proposed for Aran. Text only: no audio, no booth cards, nothing in the database.
+Proposed for Aran. Text only: no audio, no booth cards, nothing in the database. Scene outlines are in English;
+the Welsh is written later in natural spoken register (no dictionary words), North and South.
 
-The pod works like the health pod: two named speakers per scene, about 9 turns each. It is written in English
-here so it fits any language. Speaker names are chosen per language (native names). Two characters run through
-the whole pod: **Teen** (the learner's character) and **Sam**, a new arrival who becomes Teen's friend. Teen
-speaks first in every scene, because Eduqas has the learner start the role play.
+## What the Welsh exam actually asks
 
-**Topic codes** (each board's own topic names):
-- **AQA** (8652): A1.1 Identity and relationships · A1.2 Healthy living and lifestyle · A1.3 Education and work ·
-  A2.1 Free-time activities · A2.2 Customs, festivals and celebrations · A2.3 Celebrity culture ·
-  A3.1 Travel and tourism, incl. places of interest · A3.2 Media and technology · A3.3 Environment and where people live
-- **Edexcel** (1FR1): E1 My personal world · E2 Lifestyle and wellbeing · E3 My neighbourhood ·
-  E4 Media and technology · E5 Studying and my future · E6 Travel and tourism
-- **Eduqas**: Q1 Identity · Q2 Everyday life · Q3 My future · Q4 Exploring · Q5 Global matters
-- **WJEC French** (made for Wales): WF1 Leisure and wellbeing · WF2 Travel · WF3 Study and work
-- **WJEC Welsh**: Core Cymraeg (current, first award 2027) C1 Cynefin · C2 Identity · C3 Culture;
-  legacy Second Language: WL1 Employment · WL2 Wales and the world · WL3 Youth
+GCSE Welsh is WJEC. **Core Cymraeg** is the current qualification (taught from 2025, first award 2027). The
+**legacy Welsh Second Language** qualification (taught from 2017) is kept here as a second column. Both
+speaking units are a **pair discussion** (6–8 minutes) or a discussion in a group of three. There is no role play
+and no teacher-examiner:
 
-**Task types:** RP-i = informal role play between friends (AQA) · RP-t = transactional role play (Edexcel:
-buy, book, ask advice, complain; WJEC French: report a problem) · PIC = talk about a photo, then an unprepared
-conversation (all boards; WJEC Welsh does this as a pair discussion of a visual) · CONV = general conversation ·
-3TF = past, present and future (required by Edexcel, used by Eduqas).
+- **Unit 1:** watch a clip of about 2 minutes, then discuss it, then a longer discussion on one of its themes.
+  In Core Cymraeg the clip has *three speakers discussing the themes*.
+- **Unit 2:** discuss a set of sources: a graph or chart, facts or statistics, and images.
+- Both units mark the same skills: give and justify opinions, ask and answer each other, listen and react,
+  use different tenses, and use the right register.
+
+So a two-speaker scene pod is very close to the exam itself. Every Welsh scene below is two people talking
+things through, with opinions, reasons, agreeing and disagreeing, and questions both ways.
+
+**Welsh themes** (the specs name themes only, with no sub-topics):
+- **Core Cymraeg:** Cyn = Cynefin · Id = Identity · Cul = Culture. The unit aims add three strands:
+  VC = the value of Cymraeg, socially and at work · WE = education and work experiences ·
+  DC = the diverse nature of Welsh citizenship, including Black, Asian and minority ethnic communities.
+- **Legacy Second Language:** Emp = Employment · W&W = Wales and the World · Yth = Youth.
+
+**Eduqas has no GCSE Welsh.** Its qualifications page lists French but no Welsh, and both WJEC Welsh specs
+say they are not available in England. So Eduqas sits with the later-language overlays below, not with Welsh.
+
+**Cast:** **Lowri** (Year 10, local) and **Sam** (moved to the area this year, from England; learning Welsh,
+so he is the learner's mirror). Plus two adults: Lowri's grandmother, and Gareth, a manager.
 
 ---
 
 ## (a) The scenes, simple to rich
 
-**1. The new neighbour.** At Teen's front door. *Teen · Sam*
-Sam's family has just moved in next door. They swap names, ages, family, pets, and what the house and street are
-like. Present tense only.
-Tasks: RP-i, CONV · Tags: A1.1 A3.3 · E1 E3 · Q1 · WF1 · C1 C2 WL3
+**1. New in Year 10.** The yard at break. *Lowri · Sam*
+Sam's first week. Names, family, where he's from, which languages they speak at home, and first impressions of
+school and the area. Present tense.
+Welsh: Id · DC · Yth. N/S: *rŵan/nawr, efo/gyda, hogyn/bachan*.
 
-**2. At the café.** Café counter. *Teen · server*
-Teen orders for two, asks what the server recommends and whether there's a vegetarian option, then politely
-says one item is wrong.
-Tasks: RP-t (buy, ask advice, complain) · Tags: A1.2 · E2 · Q2 · WF1
+**2. After school at the café.** On the high street. *Lowri · Sam*
+Choosing what to eat and paying, then healthy or not, sport, and how much sleep they get.
+Welsh: Yth · Cyn. N/S: *isio/moyn, llefrith/llaeth*.
 
-**3. First day at school.** School corridor. *Teen · Sam*
-Teen shows Sam round: subjects, teachers, timetable, rules, and what each of them likes and why.
-Tasks: RP-i, CONV (opinions with reasons) · Tags: A1.3 · E5 · Q2 · WF3 · WL3
+**3. Saturday plans.** On the phone. *Lowri · Sam*
+Rugby or football training, the Urdd or the Young Farmers, the cinema in town. They suggest, refuse, agree a
+time and say how they'll get there. First future.
+Welsh: Yth · Cul.
 
-**4. Weekend plans.** On the phone. *Teen · Sam*
-They suggest sport, a film or a concert, turn some down, then agree a time and place. First future
-("we're going to…").
-Tasks: RP-i (suggest, accept, refuse) · Tags: A2.1 · E2 · Q2 · WF1 · WL3
+**4. On the school bus.** *Lowri · Sam*
+Village versus town: what's there, what's missing, the bus once an hour. Comparisons, likes and dislikes.
+Welsh: Cyn · Yth.
 
-**5. At the leisure centre.** Ticket desk. *Teen · staff member*
-Teen buys swim and cinema tickets: times, prices, a student discount. Then Teen books a lesson for next week.
-Tasks: RP-t (buy, book) · Tags: A2.1 · E2 · Q2 · WF1
+**5. The Urdd Eisteddfod clip.** On Lowri's phone. *Lowri · Sam*
+Lowri shows a clip of herself competing: what she did, how she felt, the result. Would Sam have a go next year?
+The past tense enters. This rehearses Unit 1 (talk about a clip together).
+Welsh: Cul · Yth · Id.
 
-**6. Buying a present.** Clothes shop. *Teen · shop assistant*
-A birthday present for Sam: size, colour, price. Teen also returns something bought last week. First past
-("I bought…").
-Tasks: RP-t (buy, complain) · Tags: A2.2 · E1 · Q2 · WF1
+**6. The class survey.** A chart on the board. *Lowri · Sam*
+How many pupils use Welsh with friends, online and at home. They read the numbers, say why, and say what
+would help. This rehearses Unit 2 (chart and statistics).
+Welsh: Id · Cul · VC · Yth.
 
-**7. At the station.** Ticket office. *Teen · ticket clerk*
-A return ticket to the coast: times, platform, price. The train is delayed, so Teen asks the clerk what to do.
-Tasks: RP-t (buy, report a problem, ask advice) · Tags: A3.1 · E6 · Q4 · WF2
+**7. In Nain's kitchen** (South: Mamgu). *Lowri · her grandmother*
+Phones, social media and influencers, against Nain's heroes and life "when I was young". The imperfect tense
+and comparisons.
+Welsh: Id · Cul · Yth. N/S: *Nain/Mamgu, Taid/Tadcu*.
 
-**8. At the campsite.** Reception. *Teen · receptionist*
-Teen checks in to a booked pitch or room and reports a problem with it. Then Teen asks what is worth seeing and
-how to get there (this covers what a tourist office does).
-Tasks: RP-t (book, complain, ask information) · Tags: A3.1 A3.3 · E3 E6 · Q4 · WF2 · WL2
+**8. The Saturday job.** Interview at a holiday park café. *Sam · Gareth (manager)*
+Why Sam wants the job, his skills and availability, and why Welsh matters with customers. Formal *chi*
+register.
+Welsh: Emp · VC · WE.
 
-**9. Feeling ill on holiday.** Pharmacy. *Teen · pharmacist*
-Teen describes symptoms and since when, and what they ate yesterday. The pharmacist gives advice ("you must…",
-"you should…").
-Tasks: RP-t (explain, ask advice) · Tags: A1.2 · E2 · Q2 · WF1
+**9. Work experience week.** Lunchtime back at school. *Lowri · Sam*
+They compare placements (primary school, vet's, garage): what they did, what they liked, and sixth form,
+college or a job next.
+Welsh: Emp · WE · Yth.
 
-**10. The festival photos.** Scrolling through a phone. *Teen · Sam*
-Two photos from a local festival: who is in them, what was happening, what the weather was like, what they ate.
-Then what they will do next year. This is a rehearsal of the photo card task.
-Tasks: PIC, CONV, 3TF · Tags: A2.2 · E3 · Q4 · C3 WL2
+**10. Back from Urdd camp.** Glan-llyn in the North, Llangrannog in the South. *Lowri · Sam*
+Activities, the weather, the food, the best and worst moments, and where they'd like to go abroad. Past,
+present and future.
+Welsh: Yth · W&W.
 
-**11. Back from holiday.** Park bench. *Teen · Sam*
-Sam asks about Teen's trip: where, with whom, the best and worst moments. Teen says where they would go next time
-and why.
-Tasks: CONV, PIC, 3TF · Tags: A3.1 · E6 · Q4 · WF2 · WL2
+**11. Wales on the world stage.** Watching a Wales match. *Lowri · Sam*
+Supporting Wales, friends whose families come from elsewhere, the many languages spoken in Wales, and being
+Welsh and something else as well.
+Welsh: Id · W&W · DC.
 
-**12. Phones and famous people.** Kitchen table. *Teen · grandparent*
-Screen time, social media and online safety. An influencer Teen admires, compared with the grandparent's heroes
-"when I was young". Uses the imperfect and comparisons.
-Tasks: CONV (opinions, both sides), 3TF · Tags: A2.3 A3.2 · E4 · Q2 Q3 · WF1 · C2 WL3
+**12. Will we stay?** A beach or river clean-up. *Lowri · Sam*
+Litter and the environment, tourists and holiday homes, young people moving away for work. Would they stay in
+Wales, and what would they change? Opinions they justify and challenge, and the conditional. This is the
+richest scene, in the Unit 2 discussion style.
+Welsh: Cyn · W&W · Emp · Cul.
 
-**13. The part-time job.** Interview at the café from scene 2. *Teen · manager*
-Why Teen wants the job, skills, school subjects, availability. Then exam plans and the career Teen would like.
-Uses the conditional.
-Tasks: RP-t (formal register), CONV, 3TF · Tags: A1.3 · E5 · Q3 · WF3 · WL1
-
-**14. Clean-up day.** A litter-pick in the local park. *Teen · Sam*
-What is good and bad about their town, the environment and climate, and what is fair or unfair. What they would
-change, and where they would like to live one day. This is the Higher-tier scene.
-Tasks: CONV, PIC, 3TF (justified opinions, conditional) · Tags: A3.3 · E3 · Q5 · WF2 · C1 WL2
+**Order:** scenes 1–4 are the present tense, simple and everyday. The past tense enters at 5. Scene 6 adds
+opinions about data, 7 the imperfect, 8 the formal register, 9–10 all three time frames, and 11–12 full
+discussion. Length is the same as a health scene: about 9 turns each, which is about 2 minutes, close to the
+length of the Unit 1 clip.
 
 ---
 
-## (b) Coverage grid
+## (b) Coverage grids
 
-Rows are topic areas. Each board column gives that board's topic code (a dash means the board has no named
-topic there). The last column gives the scenes that cover the area. Every named topic on every board has at
-least one scene.
+**Welsh (primary).** Every Welsh theme and strand in both specs has at least two scenes.
 
-| Topic area | AQA | Edexcel | Eduqas | WJEC (Fr / Cy) | Scenes |
-|---|---|---|---|---|---|
-| Me, family, friends | A1.1 | E1 | Q1 | WF1 / C2 WL3 | 1, 3, 12 |
-| Home, street, routine | A3.3 | E1 | Q2 | WF1 / C1 | 1 |
-| School | A1.3 | E5 | Q2 | WF3 / WL3 | 3 |
-| Food, health, wellbeing | A1.2 | E2 | Q2 | WF1 / – | 2, 9 |
-| Free time, sport, film, music | A2.1 | E2 | Q2 | WF1 / WL3 | 4, 5 |
-| Shopping (role-play setting) | – | E1 | Q2 | WF1 / – | 2, 6 |
-| Customs, festivals, culture | A2.2 | E3 | Q4 | – / C3 WL2 | 6, 10 |
-| Famous people, role models | A2.3 | – | Q3 Q4 | – / – | 12 |
-| Media, phones, social media | A3.2 | E4 | Q2 | WF1 / C2 | 12 |
-| Travel, holidays, places of interest | A3.1 | E6 | Q4 | WF2 / WL2 | 7, 8, 11 |
-| Town, where people live | A3.3 | E3 | Q4 | WF2 / C1 | 1, 8, 14 |
-| Environment, global issues | A3.3 | – | Q5 | WF2 / C1 WL2 | 14 (partial for Q5) |
-| Future plans, study, jobs | A1.3 | E5 | Q3 | WF3 / WL1 | 13, 11 |
+| Theme / strand | Core Cymraeg | Legacy 2nd Lang | Eduqas | Scenes |
+|---|---|---|---|---|
+| Cynefin: place and belonging | Cyn | (W&W) | no Welsh GCSE | 2, 4, 12 |
+| Identity | Id | (Yth) | – | 1, 5, 6, 7, 11 |
+| Culture | Cul | (W&W) | – | 3, 5, 6, 7, 12 |
+| Value of Cymraeg | VC | – | – | 6, 8 |
+| Education and work | WE | Emp | – | 8, 9, 12 |
+| Diverse Welsh citizenship | DC | – | – | 1, 11 |
+| Wales and the World | – | W&W | – | 10, 11, 12 |
+| Youth | – | Yth | – | 1–7, 9, 10 |
+| **Unit 1** (pair talks about a clip) | ✓ | ✓ | – | 5, 7, 10, 11 |
+| **Unit 2** (pair talks about chart, stats, images) | ✓ | ✓ | – | 6, 12 |
 
-**Role-play settings named by the boards:** café 2 · shop 6 · leisure centre and cinema 5 · station 7 ·
-hotel or campsite 8 · tourist office 8 (receptionist) · pharmacy 9 · in the home 1 · in town 8, 14.
+**Later languages (overlay, French / Spanish / German).** The same scenes are tagged for the England boards and
+WJEC French. Board topic codes: AQA A1.1–A3.3 (9 topics) · Edexcel E1–E6 · Eduqas Q1–Q5 · WJEC French WF1–3.
+A cell shows which scenes cover that board's topic; ✗ marks a gap to fill when that language starts.
 
-**Task types:** informal role play (AQA) 1, 3, 4 · transactional role play (Edexcel, WJEC French) 2, 5–9, 13 ·
-photo then conversation 10, 11, 14 · three time frames 10–14 · pair discussion (WJEC Welsh) 10, 11, 12, 14,
-which are peer-to-peer scenes.
+| Topic area | AQA | Edexcel | Eduqas | WJEC Fr |
+|---|---|---|---|---|
+| Me, family, friends | A1.1: 1, 11 | E1: 1 | Q1: 1, 11 | WF1: 1 |
+| Food, health | A1.2: 2 | E2: 2 | Q2: 2 | WF1: 2 |
+| School, work, future | A1.3: 8, 9 | E5: 8, 9 | Q3: 8, 9 | WF3: 8, 9 |
+| Free time | A2.1: 3 | E2: 3 | Q2: 3 | WF1: 3 |
+| Customs, festivals | A2.2: 5 | E3: 5 | Q4: 5 | – |
+| Celebrity, role models | A2.3: 7 | – | Q3: 7 | – |
+| Travel and tourism | A3.1: 10 | E6: 10 | Q4: 10 | WF2: 10 |
+| Media and technology | A3.2: 7 | E4: 7 | Q2: 7 | – |
+| Town, environment | A3.3: 4, 12 | E3: 4, 12 | Q5: 12 | WF2: 4, 12 |
+| Read aloud (all four boards) | ✗ | ✗ | ✗ | ✗ |
+| Transactional role play (shop, station, hotel or campsite, pharmacy, tourist office) | – (AQA's is informal: 3) | ✗ | ✗ (social: 3) | ✗ |
 
 ---
 
 ## (c) Recommendation
 
-**14 scenes, in the order above.** Scenes 1–9 are Foundation and present-led: short, practical exchanges, with
-the past tense entering at scene 6. Scenes 10–14 are the rich end, with three time frames, opinions,
-comparisons and the conditional, and match the photo-card and conversation tasks. This is the fewest scenes
-that gives every named topic on all four boards a scene and every Edexcel and WJEC French role-play setting a
-scene. Same length as a health scene: about 9 turns each.
+**12 scenes for Welsh, in the order above.** This is the fewest scenes that gives every Core Cymraeg and legacy
+theme at least two scenes and rehearses both speaking units. Because the Welsh exam is a peer discussion,
+every scene is a discussion, and none is a service-counter role play.
+
+**When French, Spanish or German starts:** add a block of about 5 short transactional scenes (shop, station,
+campsite or hotel, pharmacy, café counter). Edexcel and WJEC French test these settings and Welsh does not.
+Everything else in the overlay grid is already covered by the 12.
 
 **Deliberately left out:**
-- **Read aloud.** Every board has it, but it is a reading-and-pronunciation task. An audio pod can't rehearse
-  it beyond modelling sound.
-- **Dictation, writing and translation.** These are not speaking tasks.
-- **WJEC French presentation.** It is on a topic the student picks. The scenes give the material, but no scene
-  is a monologue.
-- **The heavy end of Eduqas Global matters** (war and peace, prejudice, poverty, citizenship). Scene 14 touches
-  fairness only. These topics sit badly in a scripted teen chat, and Eduqas says themes are not named in its
-  tests. If schools ask, a 15th scene (volunteering at a food bank) would close it.
+- **Read aloud.** It is on the England boards and WJEC French, not on Welsh. It is a reading task, which a pod
+  can't rehearse.
+- **Core Cymraeg Units 3–4** (reading, writing, translation, literature). These are not speaking.
+- **The heavy end of Eduqas Global matters** (war, poverty). This only matters for the later languages.
 
-**Language: Welsh first** (Aran, 12-03). WJEC and Eduqas are the main boards, and AQA and Edexcel come later
-with other languages. The WJEC Welsh exam is a pair or group discussion of a visual, which is the closest exam
-format to a two-speaker pod. So for Welsh, write scenes 10–14 as real back-and-forth between equals.
-
-**One gap:** the source has no Eduqas Welsh specification. Its Eduqas column is Eduqas French (England). So
-for Welsh, the Eduqas tags are the Eduqas French themes, used as a guide. Check which Eduqas Welsh
-qualification, if any, schools in England sit.
+**For Aran:**
+1. **England schools.** Eduqas offers no GCSE Welsh, and neither WJEC Welsh spec is open to English centres.
+   Which Welsh qualification, if any, do your England schools sit?
+2. **Scene length and cast.** The Unit 1 clip has three speakers. I kept two per scene, as in the health pod.
+   Scenes 11 and 12 could become three-way scenes if you want them to mirror the exam clip.
 
 ---
 
-Sources: the GCSE languages page d/0a769b43 (job #429). Topic names were checked against the specifications
-that page cites: AQA 8652 v1.0 §3.1 (topic names), Eduqas French draft §1 (theme examples, learner starts the
-role play), WJEC French v3 (themes and role-play settings). Edexcel contexts and role-play functions, and the
-WJEC Welsh themes, come from that page only.
+Sources: the GCSE languages page d/0a769b43 (job #429). Welsh facts are from the specifications it cites:
+WJEC Core Cymraeg v3 (themes, unit aims, Units 1–2 formats, "three speakers") and WJEC Welsh Second Language
+v6 (themes, Units 1–2, "not available to centres in England"). Eduqas: its qualifications page, checked
+2026-12-03, has no Welsh entry. AQA, Eduqas French and WJEC French topic names are from their specs. Edexcel's
+come from the source page only.
