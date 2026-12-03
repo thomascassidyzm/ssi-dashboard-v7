@@ -1,0 +1,10 @@
+{"ops":[{"op":"phrase.update","phrase_id":"spa_for_zho:S0256L01U04",
+"set":{"known_text":"我觉得我会准备好做那个","decomposition":[
+{"known":"觉得","legoId":"S0047L01","target":"creo","isGhost":false},
+{"known":"","legoId":null,"target":" que","isGhost":true},
+{"known":"会准备好","legoId":"S0256L01","target":" estaré listo","isGhost":false,"isSalient":true},
+{"known":"","legoId":null,"target":" para","isGhost":true},
+{"known":"做","legoId":"S0059L02","target":" hacer","isGhost":false},
+{"known":"那个","legoId":"S0061L02","target":" eso","isGhost":false}]},
+"expect":{"known_text":"我不到一个小时准备好那个","target_text":"creo que estaré listo para hacer eso"}}],
+"kai_go":"Kai, 3 Dec 13:01Z: 'yes' to rewriting the Chinese of spa_for_zho S0256L01U04 to match the Spanish (cs #341)"}
