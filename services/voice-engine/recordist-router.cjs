@@ -579,7 +579,13 @@ module.exports = function createRecordistRouter({
         buildQueue(db(), recordist, { includeRecorded: true }),
         loadSetupRow(recordist.voiceId),
       ])
-      return { recordist, queue, setupRow }
+      const value = { recordist, queue, setupRow }
+      // THE RE-RECORD LIST IS PART OF THE BUILD (cs #409·AO): a new build only replaces the old one
+      // once its re-record list is ready, so a re-record batch read while it builds is answered from
+      // the old build's list at once (measured: 6.3 s when the list was computed on the reader's tap).
+      // A list that fails is not cached (rerecordListFor) and is tried again on the read.
+      await rerecordListFor(value).catch(() => {})
+      return value
     }, { allowStale })
     if (!got.value) { boothQueue.invalidateVoice(voiceIdParam); return null }
     return got
