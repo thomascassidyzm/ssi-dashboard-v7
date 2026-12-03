@@ -1,0 +1,117 @@
+{
+ "status": 200,
+ "request": {
+  "ops": [
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "fry_for_eng:S0023L01U01",
+    "slot": "known",
+    "audio_id": "79b6d841-1d01-41b0-8907-9500f66172fd"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "fry_for_eng:S0110L01B01",
+    "slot": "known",
+    "audio_id": "7c465f3b-8f1a-43b8-afe1-7ca200a92647"
+   }
+  ],
+  "apply": false,
+  "reason": "kai: link 2 silent known clips, Kai YES 3 Dec 10:41Z (cs #331)"
+ },
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fry_for_eng",
+     "id": "fry_for_eng:S0023L01U01"
+    },
+    "before": {
+     "id": "fry_for_eng:S0023L01U01",
+     "seed_number": 23,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "he wants to come back soon with everyone",
+     "target_text": "hy wol aanst mei eltsenien weromkomme",
+     "target1_audio_id": "cad971eb-8198-4fbb-83f5-f730a7f5d74b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fry_for_eng:S0023L01U01",
+     "seed_number": 23,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "79b6d841-1d01-41b0-8907-9500f66172fd",
+     "known_text": "he wants to come back soon with everyone",
+     "target_text": "hy wol aanst mei eltsenien weromkomme",
+     "target1_audio_id": "cad971eb-8198-4fbb-83f5-f730a7f5d74b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fry_for_eng",
+     "id": "fry_for_eng:S0110L01B01"
+    },
+    "before": {
+     "id": "fry_for_eng:S0110L01B01",
+     "seed_number": 110,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we're friends with everyone",
+     "target_text": "wy binne freonen mei eltsenien",
+     "target1_audio_id": "9149233b-b67f-417b-a412-8628f9703fb4",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fry_for_eng:S0110L01B01",
+     "seed_number": 110,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7c465f3b-8f1a-43b8-afe1-7ca200a92647",
+     "known_text": "we're friends with everyone",
+     "target_text": "wy binne freonen mei eltsenien",
+     "target1_audio_id": "9149233b-b67f-417b-a412-8628f9703fb4",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "fry_for_eng:S0110L01B01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fry_for_eng:S0023L01U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
