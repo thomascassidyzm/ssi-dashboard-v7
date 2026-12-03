@@ -139,8 +139,16 @@ def one_line(x, want, rec, auth, spent):
     links it: link-clip's dry run answers results[].voiceId = clip.voice_id (services/shared/link-clip.cjs), and pod.line.words'
     dry run answers sides[].clip_voice = course_audio.voice_id (services/shared/pod-edit-ops.cjs runLineWords). Each must be the
     stand-in of the speaker's sex, or the line is HELD before anything is written."""
-    st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
-                 'purpose': PURPOSE, 'approval': APPROVAL, 'job': JOB}, auth)
+    body = {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'], 'purpose': PURPOSE, 'approval': APPROVAL, 'job': JOB}
+    st, r = call('POST', f'{POPTY}/api/audio/render', body, auth)
+    if st == 503 and r.get('code') == 'POPTY_RESTARTING':
+        # A deploy drain answers "nothing was rendered, applied or spent: send this same call again" — not a refusal of the
+        # line. Wait (bounded, as the load gate) for Popty to be green again and send the call that never ran (cs #472·AO:
+        # the first North --go stopped here at 16:05Z when a push to main restarted Popty).
+        print(f'{x["id"]}: Popty restarting for a deploy — waiting for it, then sending the call that never ran')
+        time.sleep(60)
+        if not gate_ok(): rec['stop'] = 'Popty did not come back from a deploy restart'; return 'stop'
+        st, r = call('POST', f'{POPTY}/api/audio/render', body, auth)
     rec.update({'render_status': st, 'source': r.get('source'), 'charsSpent': r.get('charsSpent'), 'audioId': r.get('audioId'), 'code': r.get('code'), 'err': (r.get('error') or '')[:500]})
     if st != 200 or not r.get('ok') or not r.get('audioId'):
         why = f'render refused ({st} {r.get("code")}): {(r.get("error") or json.dumps(r))[:300]}'
