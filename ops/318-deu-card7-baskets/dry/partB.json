@@ -1,0 +1,3144 @@
+{
+ "status": 200,
+ "body": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0605L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I came because we needed help",
+     "target_text": "ich bin gekommen, weil wir Hilfe gebraucht haben",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0605L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I came because we needed help",
+     "target_text": "ich bin gekommen, weil wir Hilfe gebraucht haben",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d1fbf2bf-5855-474b-984e-8f8428debd03",
+     "known_text": "I came because we needed help",
+     "target_text": "ich bin gekommen, weil wir Hilfe gebraucht haben",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0605L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I came because we needed help",
+     "target_text": "ich bin gekommen, weil wir Hilfe gebraucht haben",
+     "known_audio_id": "d1fbf2bf-5855-474b-984e-8f8428debd03",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "53086030-be10-4929-a17b-97777b55817f",
+     "known_text": "I came because we needed help",
+     "target_text": "ich bin gekommen, weil wir Hilfe gebraucht haben",
+     "known_audio_id": "d1fbf2bf-5855-474b-984e-8f8428debd03",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0605L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I came because we needed help",
+     "target_text": "ich bin gekommen, weil wir Hilfe gebraucht haben",
+     "known_audio_id": "d1fbf2bf-5855-474b-984e-8f8428debd03",
+     "target1_audio_id": "53086030-be10-4929-a17b-97777b55817f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "60d13dab-a643-4817-be3a-b1db24ebc04d",
+     "known_text": "I came because we needed help",
+     "target_text": "ich bin gekommen, weil wir Hilfe gebraucht haben",
+     "known_audio_id": "d1fbf2bf-5855-474b-984e-8f8428debd03",
+     "target1_audio_id": "53086030-be10-4929-a17b-97777b55817f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0605L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she was here because we needed help",
+     "target_text": "sie war hier, weil wir Hilfe gebraucht haben",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0605L01U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she was here because we needed help",
+     "target_text": "sie war hier, weil wir Hilfe gebraucht haben",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4e004e5b-ab73-47d6-8aa6-9a72170efb06",
+     "known_text": "she was here because we needed help",
+     "target_text": "sie war hier, weil wir Hilfe gebraucht haben",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0605L01U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she was here because we needed help",
+     "target_text": "sie war hier, weil wir Hilfe gebraucht haben",
+     "known_audio_id": "4e004e5b-ab73-47d6-8aa6-9a72170efb06",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "6aae652e-55ac-4529-b02d-4fa89cba351c",
+     "known_text": "she was here because we needed help",
+     "target_text": "sie war hier, weil wir Hilfe gebraucht haben",
+     "known_audio_id": "4e004e5b-ab73-47d6-8aa6-9a72170efb06",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0605L01U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she was here because we needed help",
+     "target_text": "sie war hier, weil wir Hilfe gebraucht haben",
+     "known_audio_id": "4e004e5b-ab73-47d6-8aa6-9a72170efb06",
+     "target1_audio_id": "6aae652e-55ac-4529-b02d-4fa89cba351c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "34205740-d22c-439a-ad3e-32d550f92701",
+     "known_text": "she was here because we needed help",
+     "target_text": "sie war hier, weil wir Hilfe gebraucht haben",
+     "known_audio_id": "4e004e5b-ab73-47d6-8aa6-9a72170efb06",
+     "target1_audio_id": "6aae652e-55ac-4529-b02d-4fa89cba351c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0232L02U18"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0232L02U18",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she is a woman who speaks German",
+     "target_text": "sie ist eine Frau, die Deutsch spricht",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0232L02U18"
+    },
+    "before": {
+     "id": "deu_for_eng:S0232L02U18",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she is a woman who speaks German",
+     "target_text": "sie ist eine Frau, die Deutsch spricht",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0232L02U18",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5f54b028-ac2e-4042-a163-ba98283e34c1",
+     "known_text": "she is a woman who speaks German",
+     "target_text": "sie ist eine Frau, die Deutsch spricht",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0232L02U18"
+    },
+    "before": {
+     "id": "deu_for_eng:S0232L02U18",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she is a woman who speaks German",
+     "target_text": "sie ist eine Frau, die Deutsch spricht",
+     "known_audio_id": "5f54b028-ac2e-4042-a163-ba98283e34c1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0232L02U18",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "e6c1f821-b5cc-485e-ba80-eb1d775e5125",
+     "known_text": "she is a woman who speaks German",
+     "target_text": "sie ist eine Frau, die Deutsch spricht",
+     "known_audio_id": "5f54b028-ac2e-4042-a163-ba98283e34c1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0232L02U18"
+    },
+    "before": {
+     "id": "deu_for_eng:S0232L02U18",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she is a woman who speaks German",
+     "target_text": "sie ist eine Frau, die Deutsch spricht",
+     "known_audio_id": "5f54b028-ac2e-4042-a163-ba98283e34c1",
+     "target1_audio_id": "e6c1f821-b5cc-485e-ba80-eb1d775e5125",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0232L02U18",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "d22edb9e-19ef-45e1-8ead-7d82aa05693a",
+     "known_text": "she is a woman who speaks German",
+     "target_text": "sie ist eine Frau, die Deutsch spricht",
+     "known_audio_id": "5f54b028-ac2e-4042-a163-ba98283e34c1",
+     "target1_audio_id": "e6c1f821-b5cc-485e-ba80-eb1d775e5125",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0232L02U19"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0232L02U19",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know a woman who works here",
+     "target_text": "ich kenne eine Frau, die hier arbeitet",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0232L02U19"
+    },
+    "before": {
+     "id": "deu_for_eng:S0232L02U19",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know a woman who works here",
+     "target_text": "ich kenne eine Frau, die hier arbeitet",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0232L02U19",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d68d7f5a-3499-4fa2-90c6-79c19550f0c5",
+     "known_text": "I know a woman who works here",
+     "target_text": "ich kenne eine Frau, die hier arbeitet",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0232L02U19"
+    },
+    "before": {
+     "id": "deu_for_eng:S0232L02U19",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know a woman who works here",
+     "target_text": "ich kenne eine Frau, die hier arbeitet",
+     "known_audio_id": "d68d7f5a-3499-4fa2-90c6-79c19550f0c5",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0232L02U19",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "9d45672f-1f76-4eb4-9527-f1a6e497d14f",
+     "known_text": "I know a woman who works here",
+     "target_text": "ich kenne eine Frau, die hier arbeitet",
+     "known_audio_id": "d68d7f5a-3499-4fa2-90c6-79c19550f0c5",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0232L02U19"
+    },
+    "before": {
+     "id": "deu_for_eng:S0232L02U19",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know a woman who works here",
+     "target_text": "ich kenne eine Frau, die hier arbeitet",
+     "known_audio_id": "d68d7f5a-3499-4fa2-90c6-79c19550f0c5",
+     "target1_audio_id": "9d45672f-1f76-4eb4-9527-f1a6e497d14f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0232L02U19",
+     "seed_number": 232,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "0993ada8-79e8-4a12-8258-72b50e93fe77",
+     "known_text": "I know a woman who works here",
+     "target_text": "ich kenne eine Frau, die hier arbeitet",
+     "known_audio_id": "d68d7f5a-3499-4fa2-90c6-79c19550f0c5",
+     "target1_audio_id": "9d45672f-1f76-4eb4-9527-f1a6e497d14f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0569L04U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0569L04U08",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I know how much you are willing to pay",
+     "target_text": "ich weiß, wie viel du bereit bist zu zahlen",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0569L04U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0569L04U08",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know how much you are willing to pay",
+     "target_text": "ich weiß, wie viel du bereit bist zu zahlen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0569L04U08",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "dce161d3-d4ff-46ce-9ac1-521c8c860a63",
+     "known_text": "I know how much you are willing to pay",
+     "target_text": "ich weiß, wie viel du bereit bist zu zahlen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0569L04U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0569L04U08",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know how much you are willing to pay",
+     "target_text": "ich weiß, wie viel du bereit bist zu zahlen",
+     "known_audio_id": "dce161d3-d4ff-46ce-9ac1-521c8c860a63",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0569L04U08",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": "c30c64d3-55ae-4973-93d8-b5edc7f329ba",
+     "known_text": "I know how much you are willing to pay",
+     "target_text": "ich weiß, wie viel du bereit bist zu zahlen",
+     "known_audio_id": "dce161d3-d4ff-46ce-9ac1-521c8c860a63",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0569L04U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0569L04U08",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know how much you are willing to pay",
+     "target_text": "ich weiß, wie viel du bereit bist zu zahlen",
+     "known_audio_id": "dce161d3-d4ff-46ce-9ac1-521c8c860a63",
+     "target1_audio_id": "c30c64d3-55ae-4973-93d8-b5edc7f329ba",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0569L04U08",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": "a029957e-197f-4226-a33c-e371570ccec7",
+     "known_text": "I know how much you are willing to pay",
+     "target_text": "ich weiß, wie viel du bereit bist zu zahlen",
+     "known_audio_id": "dce161d3-d4ff-46ce-9ac1-521c8c860a63",
+     "target1_audio_id": "c30c64d3-55ae-4973-93d8-b5edc7f329ba",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0569L04U09"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0569L04U09",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "she asked if you are willing to pay",
+     "target_text": "sie hat gefragt, ob du bereit bist zu zahlen",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0569L04U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0569L04U09",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she asked if you are willing to pay",
+     "target_text": "sie hat gefragt, ob du bereit bist zu zahlen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0569L04U09",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "ee9ee5d0-288a-4259-ac2d-1b0d65a1bcff",
+     "known_text": "she asked if you are willing to pay",
+     "target_text": "sie hat gefragt, ob du bereit bist zu zahlen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0569L04U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0569L04U09",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she asked if you are willing to pay",
+     "target_text": "sie hat gefragt, ob du bereit bist zu zahlen",
+     "known_audio_id": "ee9ee5d0-288a-4259-ac2d-1b0d65a1bcff",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0569L04U09",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": "586c1a99-5043-4eb0-8d88-2631a74eda78",
+     "known_text": "she asked if you are willing to pay",
+     "target_text": "sie hat gefragt, ob du bereit bist zu zahlen",
+     "known_audio_id": "ee9ee5d0-288a-4259-ac2d-1b0d65a1bcff",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0569L04U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0569L04U09",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she asked if you are willing to pay",
+     "target_text": "sie hat gefragt, ob du bereit bist zu zahlen",
+     "known_audio_id": "ee9ee5d0-288a-4259-ac2d-1b0d65a1bcff",
+     "target1_audio_id": "586c1a99-5043-4eb0-8d88-2631a74eda78",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0569L04U09",
+     "seed_number": 569,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": "ad00bbc3-7191-4462-8264-a41812a5e2c3",
+     "known_text": "she asked if you are willing to pay",
+     "target_text": "sie hat gefragt, ob du bereit bist zu zahlen",
+     "known_audio_id": "ee9ee5d0-288a-4259-ac2d-1b0d65a1bcff",
+     "target1_audio_id": "586c1a99-5043-4eb0-8d88-2631a74eda78",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0573L03U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0573L03U08",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "that's the kind of thing I like",
+     "target_text": "das ist die Art von Sache, die ich mag",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0573L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0573L03U08",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "that's the kind of thing I like",
+     "target_text": "das ist die Art von Sache, die ich mag",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0573L03U08",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "14db3ab8-2af6-499f-82a2-a6b6a3d6a78e",
+     "known_text": "that's the kind of thing I like",
+     "target_text": "das ist die Art von Sache, die ich mag",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0573L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0573L03U08",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "that's the kind of thing I like",
+     "target_text": "das ist die Art von Sache, die ich mag",
+     "known_audio_id": "14db3ab8-2af6-499f-82a2-a6b6a3d6a78e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0573L03U08",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "ef2fe75a-2b92-4b6c-806b-44b6043e4e84",
+     "known_text": "that's the kind of thing I like",
+     "target_text": "das ist die Art von Sache, die ich mag",
+     "known_audio_id": "14db3ab8-2af6-499f-82a2-a6b6a3d6a78e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0573L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0573L03U08",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "that's the kind of thing I like",
+     "target_text": "das ist die Art von Sache, die ich mag",
+     "known_audio_id": "14db3ab8-2af6-499f-82a2-a6b6a3d6a78e",
+     "target1_audio_id": "ef2fe75a-2b92-4b6c-806b-44b6043e4e84",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0573L03U08",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "b0b9a743-247b-4d70-84e7-eb4921765eb6",
+     "known_text": "that's the kind of thing I like",
+     "target_text": "das ist die Art von Sache, die ich mag",
+     "known_audio_id": "14db3ab8-2af6-499f-82a2-a6b6a3d6a78e",
+     "target1_audio_id": "ef2fe75a-2b92-4b6c-806b-44b6043e4e84",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0573L03U09"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0573L03U09",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "it isn't the kind of thing I need",
+     "target_text": "es ist nicht die Art von Sache, die ich brauche",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0573L03U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0573L03U09",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "it isn't the kind of thing I need",
+     "target_text": "es ist nicht die Art von Sache, die ich brauche",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0573L03U09",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "b4f169aa-ceee-4dc2-ad7f-abb8169ba756",
+     "known_text": "it isn't the kind of thing I need",
+     "target_text": "es ist nicht die Art von Sache, die ich brauche",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0573L03U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0573L03U09",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "it isn't the kind of thing I need",
+     "target_text": "es ist nicht die Art von Sache, die ich brauche",
+     "known_audio_id": "b4f169aa-ceee-4dc2-ad7f-abb8169ba756",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0573L03U09",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "584fb7d6-61f4-4f6a-8de5-b7feab3736e2",
+     "known_text": "it isn't the kind of thing I need",
+     "target_text": "es ist nicht die Art von Sache, die ich brauche",
+     "known_audio_id": "b4f169aa-ceee-4dc2-ad7f-abb8169ba756",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0573L03U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0573L03U09",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "it isn't the kind of thing I need",
+     "target_text": "es ist nicht die Art von Sache, die ich brauche",
+     "known_audio_id": "b4f169aa-ceee-4dc2-ad7f-abb8169ba756",
+     "target1_audio_id": "584fb7d6-61f4-4f6a-8de5-b7feab3736e2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0573L03U09",
+     "seed_number": 573,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "118b8ec9-e367-49dc-82b2-d5967477c94f",
+     "known_text": "it isn't the kind of thing I need",
+     "target_text": "es ist nicht die Art von Sache, die ich brauche",
+     "known_audio_id": "b4f169aa-ceee-4dc2-ad7f-abb8169ba756",
+     "target1_audio_id": "584fb7d6-61f4-4f6a-8de5-b7feab3736e2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0103L01U07"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0103L01U07",
+     "seed_number": 103,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I want to learn many more words",
+     "target_text": "ich will viel mehr Wörter lernen",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0103L01U07"
+    },
+    "before": {
+     "id": "deu_for_eng:S0103L01U07",
+     "seed_number": 103,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I want to learn many more words",
+     "target_text": "ich will viel mehr Wörter lernen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0103L01U07",
+     "seed_number": 103,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1452d720-fe2d-4348-99ee-abdda0b01d66",
+     "known_text": "I want to learn many more words",
+     "target_text": "ich will viel mehr Wörter lernen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0103L01U07"
+    },
+    "before": {
+     "id": "deu_for_eng:S0103L01U07",
+     "seed_number": 103,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I want to learn many more words",
+     "target_text": "ich will viel mehr Wörter lernen",
+     "known_audio_id": "1452d720-fe2d-4348-99ee-abdda0b01d66",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0103L01U07",
+     "seed_number": 103,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "c9621fc7-1358-4806-b2e5-1094a5e08ce4",
+     "known_text": "I want to learn many more words",
+     "target_text": "ich will viel mehr Wörter lernen",
+     "known_audio_id": "1452d720-fe2d-4348-99ee-abdda0b01d66",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0103L01U07"
+    },
+    "before": {
+     "id": "deu_for_eng:S0103L01U07",
+     "seed_number": 103,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I want to learn many more words",
+     "target_text": "ich will viel mehr Wörter lernen",
+     "known_audio_id": "1452d720-fe2d-4348-99ee-abdda0b01d66",
+     "target1_audio_id": "c9621fc7-1358-4806-b2e5-1094a5e08ce4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0103L01U07",
+     "seed_number": 103,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "0d51f597-58ef-4182-9645-0abb2bcf6d7c",
+     "known_text": "I want to learn many more words",
+     "target_text": "ich will viel mehr Wörter lernen",
+     "known_audio_id": "1452d720-fe2d-4348-99ee-abdda0b01d66",
+     "target1_audio_id": "c9621fc7-1358-4806-b2e5-1094a5e08ce4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0263L01U10"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0263L01U10",
+     "seed_number": 263,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know who you mean",
+     "target_text": "ich weiß, wen du meinst",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0263L01U10"
+    },
+    "before": {
+     "id": "deu_for_eng:S0263L01U10",
+     "seed_number": 263,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know who you mean",
+     "target_text": "ich weiß, wen du meinst",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0263L01U10",
+     "seed_number": 263,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c1eb0be5-8148-40ef-b039-da062d51cb11",
+     "known_text": "I know who you mean",
+     "target_text": "ich weiß, wen du meinst",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0263L01U10"
+    },
+    "before": {
+     "id": "deu_for_eng:S0263L01U10",
+     "seed_number": 263,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know who you mean",
+     "target_text": "ich weiß, wen du meinst",
+     "known_audio_id": "c1eb0be5-8148-40ef-b039-da062d51cb11",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0263L01U10",
+     "seed_number": 263,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "4aa3e6aa-5f3f-43be-8da2-7e664bc1713d",
+     "known_text": "I know who you mean",
+     "target_text": "ich weiß, wen du meinst",
+     "known_audio_id": "c1eb0be5-8148-40ef-b039-da062d51cb11",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0263L01U10"
+    },
+    "before": {
+     "id": "deu_for_eng:S0263L01U10",
+     "seed_number": 263,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know who you mean",
+     "target_text": "ich weiß, wen du meinst",
+     "known_audio_id": "c1eb0be5-8148-40ef-b039-da062d51cb11",
+     "target1_audio_id": "4aa3e6aa-5f3f-43be-8da2-7e664bc1713d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0263L01U10",
+     "seed_number": 263,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "deec3959-3780-4a01-93d8-2ac2690c93b0",
+     "known_text": "I know who you mean",
+     "target_text": "ich weiß, wen du meinst",
+     "known_audio_id": "c1eb0be5-8148-40ef-b039-da062d51cb11",
+     "target1_audio_id": "4aa3e6aa-5f3f-43be-8da2-7e664bc1713d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0374L01U07"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0374L01U07",
+     "seed_number": 374,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I thought it was very beautiful but very old",
+     "target_text": "ich fand es sehr wunderschön, aber sehr alt",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0374L01U07"
+    },
+    "before": {
+     "id": "deu_for_eng:S0374L01U07",
+     "seed_number": 374,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I thought it was very beautiful but very old",
+     "target_text": "ich fand es sehr wunderschön, aber sehr alt",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0374L01U07",
+     "seed_number": 374,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d52b5ad2-3345-45a5-af16-6e45a21ff5cb",
+     "known_text": "I thought it was very beautiful but very old",
+     "target_text": "ich fand es sehr wunderschön, aber sehr alt",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0374L01U07"
+    },
+    "before": {
+     "id": "deu_for_eng:S0374L01U07",
+     "seed_number": 374,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I thought it was very beautiful but very old",
+     "target_text": "ich fand es sehr wunderschön, aber sehr alt",
+     "known_audio_id": "d52b5ad2-3345-45a5-af16-6e45a21ff5cb",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0374L01U07",
+     "seed_number": 374,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "dbabf1cc-4ea0-4c29-8305-ead8d9a4f55d",
+     "known_text": "I thought it was very beautiful but very old",
+     "target_text": "ich fand es sehr wunderschön, aber sehr alt",
+     "known_audio_id": "d52b5ad2-3345-45a5-af16-6e45a21ff5cb",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0374L01U07"
+    },
+    "before": {
+     "id": "deu_for_eng:S0374L01U07",
+     "seed_number": 374,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I thought it was very beautiful but very old",
+     "target_text": "ich fand es sehr wunderschön, aber sehr alt",
+     "known_audio_id": "d52b5ad2-3345-45a5-af16-6e45a21ff5cb",
+     "target1_audio_id": "dbabf1cc-4ea0-4c29-8305-ead8d9a4f55d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0374L01U07",
+     "seed_number": 374,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "849f191b-7557-4a8d-8c8e-bcd6539116a7",
+     "known_text": "I thought it was very beautiful but very old",
+     "target_text": "ich fand es sehr wunderschön, aber sehr alt",
+     "known_audio_id": "d52b5ad2-3345-45a5-af16-6e45a21ff5cb",
+     "target1_audio_id": "dbabf1cc-4ea0-4c29-8305-ead8d9a4f55d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0501L05U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0501L05U08",
+     "seed_number": 501,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_text": "if only I could trust you, I would be happy",
+     "target_text": "wenn ich dir nur vertrauen könnte, wäre ich glücklich",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0501L05U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0501L05U08",
+     "seed_number": 501,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "if only I could trust you, I would be happy",
+     "target_text": "wenn ich dir nur vertrauen könnte, wäre ich glücklich",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0501L05U08",
+     "seed_number": 501,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_audio_id": "024a76fb-835d-495c-b9d6-7d173504dd86",
+     "known_text": "if only I could trust you, I would be happy",
+     "target_text": "wenn ich dir nur vertrauen könnte, wäre ich glücklich",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0501L05U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0501L05U08",
+     "seed_number": 501,
+     "lego_index": 5,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "if only I could trust you, I would be happy",
+     "target_text": "wenn ich dir nur vertrauen könnte, wäre ich glücklich",
+     "known_audio_id": "024a76fb-835d-495c-b9d6-7d173504dd86",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0501L05U08",
+     "seed_number": 501,
+     "lego_index": 5,
+     "lego_id": null,
+     "target1_audio_id": "c39ba585-40ec-44d2-a6b8-175ac433bc00",
+     "known_text": "if only I could trust you, I would be happy",
+     "target_text": "wenn ich dir nur vertrauen könnte, wäre ich glücklich",
+     "known_audio_id": "024a76fb-835d-495c-b9d6-7d173504dd86",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0501L05U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0501L05U08",
+     "seed_number": 501,
+     "lego_index": 5,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "if only I could trust you, I would be happy",
+     "target_text": "wenn ich dir nur vertrauen könnte, wäre ich glücklich",
+     "known_audio_id": "024a76fb-835d-495c-b9d6-7d173504dd86",
+     "target1_audio_id": "c39ba585-40ec-44d2-a6b8-175ac433bc00",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0501L05U08",
+     "seed_number": 501,
+     "lego_index": 5,
+     "lego_id": null,
+     "target2_audio_id": "b6553ce8-cfaf-423f-a042-352a84cb2885",
+     "known_text": "if only I could trust you, I would be happy",
+     "target_text": "wenn ich dir nur vertrauen könnte, wäre ich glücklich",
+     "known_audio_id": "024a76fb-835d-495c-b9d6-7d173504dd86",
+     "target1_audio_id": "c39ba585-40ec-44d2-a6b8-175ac433bc00",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0521L05U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0521L05U08",
+     "seed_number": 521,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_text": "I don't know why we needed to stay here",
+     "target_text": "ich weiß nicht, warum wir hier bleiben mussten",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0521L05U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0521L05U08",
+     "seed_number": 521,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I don't know why we needed to stay here",
+     "target_text": "ich weiß nicht, warum wir hier bleiben mussten",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0521L05U08",
+     "seed_number": 521,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_audio_id": "8c1d0275-663d-43b7-a955-2430e631abff",
+     "known_text": "I don't know why we needed to stay here",
+     "target_text": "ich weiß nicht, warum wir hier bleiben mussten",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0521L05U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0521L05U08",
+     "seed_number": 521,
+     "lego_index": 5,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I don't know why we needed to stay here",
+     "target_text": "ich weiß nicht, warum wir hier bleiben mussten",
+     "known_audio_id": "8c1d0275-663d-43b7-a955-2430e631abff",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0521L05U08",
+     "seed_number": 521,
+     "lego_index": 5,
+     "lego_id": null,
+     "target1_audio_id": "dba24354-840a-43c4-86d1-3bc2b570a8b0",
+     "known_text": "I don't know why we needed to stay here",
+     "target_text": "ich weiß nicht, warum wir hier bleiben mussten",
+     "known_audio_id": "8c1d0275-663d-43b7-a955-2430e631abff",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0521L05U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0521L05U08",
+     "seed_number": 521,
+     "lego_index": 5,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I don't know why we needed to stay here",
+     "target_text": "ich weiß nicht, warum wir hier bleiben mussten",
+     "known_audio_id": "8c1d0275-663d-43b7-a955-2430e631abff",
+     "target1_audio_id": "dba24354-840a-43c4-86d1-3bc2b570a8b0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0521L05U08",
+     "seed_number": 521,
+     "lego_index": 5,
+     "lego_id": null,
+     "target2_audio_id": "49bd50d5-d049-40f1-9b43-4c2eafa5f592",
+     "known_text": "I don't know why we needed to stay here",
+     "target_text": "ich weiß nicht, warum wir hier bleiben mussten",
+     "known_audio_id": "8c1d0275-663d-43b7-a955-2430e631abff",
+     "target1_audio_id": "dba24354-840a-43c4-86d1-3bc2b570a8b0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0553L03U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0553L03U08",
+     "seed_number": 553,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I think the small church is very beautiful",
+     "target_text": "ich finde die kleine Kirche sehr wunderschön",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0553L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0553L03U08",
+     "seed_number": 553,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I think the small church is very beautiful",
+     "target_text": "ich finde die kleine Kirche sehr wunderschön",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0553L03U08",
+     "seed_number": 553,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "4f8a5cf9-9af7-4fca-a973-5d5daffe8444",
+     "known_text": "I think the small church is very beautiful",
+     "target_text": "ich finde die kleine Kirche sehr wunderschön",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0553L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0553L03U08",
+     "seed_number": 553,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I think the small church is very beautiful",
+     "target_text": "ich finde die kleine Kirche sehr wunderschön",
+     "known_audio_id": "4f8a5cf9-9af7-4fca-a973-5d5daffe8444",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0553L03U08",
+     "seed_number": 553,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "36f5355f-6a03-4001-87e1-286cb4080052",
+     "known_text": "I think the small church is very beautiful",
+     "target_text": "ich finde die kleine Kirche sehr wunderschön",
+     "known_audio_id": "4f8a5cf9-9af7-4fca-a973-5d5daffe8444",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0553L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0553L03U08",
+     "seed_number": 553,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I think the small church is very beautiful",
+     "target_text": "ich finde die kleine Kirche sehr wunderschön",
+     "known_audio_id": "4f8a5cf9-9af7-4fca-a973-5d5daffe8444",
+     "target1_audio_id": "36f5355f-6a03-4001-87e1-286cb4080052",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0553L03U08",
+     "seed_number": 553,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "dc5749d2-ed35-4612-a5fe-27b76b4ebdd9",
+     "known_text": "I think the small church is very beautiful",
+     "target_text": "ich finde die kleine Kirche sehr wunderschön",
+     "known_audio_id": "4f8a5cf9-9af7-4fca-a973-5d5daffe8444",
+     "target1_audio_id": "36f5355f-6a03-4001-87e1-286cb4080052",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0568L02U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0568L02U08",
+     "seed_number": 568,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she came the next day",
+     "target_text": "sie ist am nächsten Tag gekommen",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0568L02U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0568L02U08",
+     "seed_number": 568,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she came the next day",
+     "target_text": "sie ist am nächsten Tag gekommen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0568L02U08",
+     "seed_number": 568,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "fb9c63b5-59ea-4cb8-beb7-bc327f44a17b",
+     "known_text": "she came the next day",
+     "target_text": "sie ist am nächsten Tag gekommen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0568L02U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0568L02U08",
+     "seed_number": 568,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she came the next day",
+     "target_text": "sie ist am nächsten Tag gekommen",
+     "known_audio_id": "fb9c63b5-59ea-4cb8-beb7-bc327f44a17b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0568L02U08",
+     "seed_number": 568,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "cd4a3378-8e46-41e9-91d3-26d7f3a8115a",
+     "known_text": "she came the next day",
+     "target_text": "sie ist am nächsten Tag gekommen",
+     "known_audio_id": "fb9c63b5-59ea-4cb8-beb7-bc327f44a17b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0568L02U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0568L02U08",
+     "seed_number": 568,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she came the next day",
+     "target_text": "sie ist am nächsten Tag gekommen",
+     "known_audio_id": "fb9c63b5-59ea-4cb8-beb7-bc327f44a17b",
+     "target1_audio_id": "cd4a3378-8e46-41e9-91d3-26d7f3a8115a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0568L02U08",
+     "seed_number": 568,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "2d712dc9-242b-42e9-aa61-5927a13979f0",
+     "known_text": "she came the next day",
+     "target_text": "sie ist am nächsten Tag gekommen",
+     "known_audio_id": "fb9c63b5-59ea-4cb8-beb7-bc327f44a17b",
+     "target1_audio_id": "cd4a3378-8e46-41e9-91d3-26d7f3a8115a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0587L04U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0587L04U08",
+     "seed_number": 587,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I know that we had eggs for supper",
+     "target_text": "ich weiß, dass wir Eier zum Abendessen hatten",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0587L04U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0587L04U08",
+     "seed_number": 587,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know that we had eggs for supper",
+     "target_text": "ich weiß, dass wir Eier zum Abendessen hatten",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0587L04U08",
+     "seed_number": 587,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "9aae97ad-a8d1-4412-a33a-dc1dc054502c",
+     "known_text": "I know that we had eggs for supper",
+     "target_text": "ich weiß, dass wir Eier zum Abendessen hatten",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0587L04U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0587L04U08",
+     "seed_number": 587,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know that we had eggs for supper",
+     "target_text": "ich weiß, dass wir Eier zum Abendessen hatten",
+     "known_audio_id": "9aae97ad-a8d1-4412-a33a-dc1dc054502c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0587L04U08",
+     "seed_number": 587,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": "127b5d16-38fc-4e6d-b2d6-aaf232ae419e",
+     "known_text": "I know that we had eggs for supper",
+     "target_text": "ich weiß, dass wir Eier zum Abendessen hatten",
+     "known_audio_id": "9aae97ad-a8d1-4412-a33a-dc1dc054502c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0587L04U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0587L04U08",
+     "seed_number": 587,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know that we had eggs for supper",
+     "target_text": "ich weiß, dass wir Eier zum Abendessen hatten",
+     "known_audio_id": "9aae97ad-a8d1-4412-a33a-dc1dc054502c",
+     "target1_audio_id": "127b5d16-38fc-4e6d-b2d6-aaf232ae419e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0587L04U08",
+     "seed_number": 587,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": "075e543e-c23b-43b4-b71e-fc10f627b6f8",
+     "known_text": "I know that we had eggs for supper",
+     "target_text": "ich weiß, dass wir Eier zum Abendessen hatten",
+     "known_audio_id": "9aae97ad-a8d1-4412-a33a-dc1dc054502c",
+     "target1_audio_id": "127b5d16-38fc-4e6d-b2d6-aaf232ae419e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0603L03U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0603L03U08",
+     "seed_number": 603,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she didn't have anywhere to live",
+     "target_text": "sie hatte nirgendwo zu wohnen",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0603L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0603L03U08",
+     "seed_number": 603,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she didn't have anywhere to live",
+     "target_text": "sie hatte nirgendwo zu wohnen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0603L03U08",
+     "seed_number": 603,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "4f51e11e-afa4-4776-9203-bc8aca584f79",
+     "known_text": "she didn't have anywhere to live",
+     "target_text": "sie hatte nirgendwo zu wohnen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0603L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0603L03U08",
+     "seed_number": 603,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she didn't have anywhere to live",
+     "target_text": "sie hatte nirgendwo zu wohnen",
+     "known_audio_id": "4f51e11e-afa4-4776-9203-bc8aca584f79",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0603L03U08",
+     "seed_number": 603,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "9ac60864-fdde-44f7-9686-c6129ea7611b",
+     "known_text": "she didn't have anywhere to live",
+     "target_text": "sie hatte nirgendwo zu wohnen",
+     "known_audio_id": "4f51e11e-afa4-4776-9203-bc8aca584f79",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0603L03U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0603L03U08",
+     "seed_number": 603,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she didn't have anywhere to live",
+     "target_text": "sie hatte nirgendwo zu wohnen",
+     "known_audio_id": "4f51e11e-afa4-4776-9203-bc8aca584f79",
+     "target1_audio_id": "9ac60864-fdde-44f7-9686-c6129ea7611b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0603L03U08",
+     "seed_number": 603,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "7f0e23de-2ee9-4838-9154-afd40229dd13",
+     "known_text": "she didn't have anywhere to live",
+     "target_text": "sie hatte nirgendwo zu wohnen",
+     "known_audio_id": "4f51e11e-afa4-4776-9203-bc8aca584f79",
+     "target1_audio_id": "9ac60864-fdde-44f7-9686-c6129ea7611b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0639L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0639L01U09",
+     "seed_number": 639,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, with you sir",
+     "target_text": "ja, mit Ihnen, mein Herr",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0639L01U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0639L01U09",
+     "seed_number": 639,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "yes, with you sir",
+     "target_text": "ja, mit Ihnen, mein Herr",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0639L01U09",
+     "seed_number": 639,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "ef2424f6-41a4-48e9-83e5-12b9dc9bf7ca",
+     "known_text": "yes, with you sir",
+     "target_text": "ja, mit Ihnen, mein Herr",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0639L01U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0639L01U09",
+     "seed_number": 639,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "yes, with you sir",
+     "target_text": "ja, mit Ihnen, mein Herr",
+     "known_audio_id": "ef2424f6-41a4-48e9-83e5-12b9dc9bf7ca",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0639L01U09",
+     "seed_number": 639,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "51487eee-94e1-48ef-bb9c-a7cb91dd8676",
+     "known_text": "yes, with you sir",
+     "target_text": "ja, mit Ihnen, mein Herr",
+     "known_audio_id": "ef2424f6-41a4-48e9-83e5-12b9dc9bf7ca",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0639L01U09"
+    },
+    "before": {
+     "id": "deu_for_eng:S0639L01U09",
+     "seed_number": 639,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "yes, with you sir",
+     "target_text": "ja, mit Ihnen, mein Herr",
+     "known_audio_id": "ef2424f6-41a4-48e9-83e5-12b9dc9bf7ca",
+     "target1_audio_id": "51487eee-94e1-48ef-bb9c-a7cb91dd8676",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0639L01U09",
+     "seed_number": 639,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "6641c1ea-2b6d-4a42-b5f0-bf5442121e38",
+     "known_text": "yes, with you sir",
+     "target_text": "ja, mit Ihnen, mein Herr",
+     "known_audio_id": "ef2424f6-41a4-48e9-83e5-12b9dc9bf7ca",
+     "target1_audio_id": "51487eee-94e1-48ef-bb9c-a7cb91dd8676",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0643L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0643L01U08",
+     "seed_number": 643,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what do you want sir?",
+     "target_text": "was wollen Sie, mein Herr?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0643L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0643L01U08",
+     "seed_number": 643,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "what do you want sir?",
+     "target_text": "was wollen Sie, mein Herr?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0643L01U08",
+     "seed_number": 643,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "fab23e66-054f-4b3f-9df7-7380b0e84d39",
+     "known_text": "what do you want sir?",
+     "target_text": "was wollen Sie, mein Herr?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0643L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0643L01U08",
+     "seed_number": 643,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "what do you want sir?",
+     "target_text": "was wollen Sie, mein Herr?",
+     "known_audio_id": "fab23e66-054f-4b3f-9df7-7380b0e84d39",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0643L01U08",
+     "seed_number": 643,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "688a5dd3-18fe-4f37-be82-24f66ace57aa",
+     "known_text": "what do you want sir?",
+     "target_text": "was wollen Sie, mein Herr?",
+     "known_audio_id": "fab23e66-054f-4b3f-9df7-7380b0e84d39",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0643L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0643L01U08",
+     "seed_number": 643,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "what do you want sir?",
+     "target_text": "was wollen Sie, mein Herr?",
+     "known_audio_id": "fab23e66-054f-4b3f-9df7-7380b0e84d39",
+     "target1_audio_id": "688a5dd3-18fe-4f37-be82-24f66ace57aa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0643L01U08",
+     "seed_number": 643,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "bba37a3c-4f1c-4f6d-8858-3a3c30985e21",
+     "known_text": "what do you want sir?",
+     "target_text": "was wollen Sie, mein Herr?",
+     "known_audio_id": "fab23e66-054f-4b3f-9df7-7380b0e84d39",
+     "target1_audio_id": "688a5dd3-18fe-4f37-be82-24f66ace57aa",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0644L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0644L01U08",
+     "seed_number": 644,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "so, could you say that sir?",
+     "target_text": "also, könnten Sie das sagen, mein Herr?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0644L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0644L01U08",
+     "seed_number": 644,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "so, could you say that sir?",
+     "target_text": "also, könnten Sie das sagen, mein Herr?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0644L01U08",
+     "seed_number": 644,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3ca4abe6-d6d9-48e8-9d11-ec2f9735f826",
+     "known_text": "so, could you say that sir?",
+     "target_text": "also, könnten Sie das sagen, mein Herr?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0644L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0644L01U08",
+     "seed_number": 644,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "so, could you say that sir?",
+     "target_text": "also, könnten Sie das sagen, mein Herr?",
+     "known_audio_id": "3ca4abe6-d6d9-48e8-9d11-ec2f9735f826",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0644L01U08",
+     "seed_number": 644,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "3ad7e187-3ac4-4e41-bcc1-c2ea262bfe7f",
+     "known_text": "so, could you say that sir?",
+     "target_text": "also, könnten Sie das sagen, mein Herr?",
+     "known_audio_id": "3ca4abe6-d6d9-48e8-9d11-ec2f9735f826",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0644L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0644L01U08",
+     "seed_number": 644,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "so, could you say that sir?",
+     "target_text": "also, könnten Sie das sagen, mein Herr?",
+     "known_audio_id": "3ca4abe6-d6d9-48e8-9d11-ec2f9735f826",
+     "target1_audio_id": "3ad7e187-3ac4-4e41-bcc1-c2ea262bfe7f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0644L01U08",
+     "seed_number": 644,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "327fb669-93cc-485f-bca8-af626368cde7",
+     "known_text": "so, could you say that sir?",
+     "target_text": "also, könnten Sie das sagen, mein Herr?",
+     "known_audio_id": "3ca4abe6-d6d9-48e8-9d11-ec2f9735f826",
+     "target1_audio_id": "3ad7e187-3ac4-4e41-bcc1-c2ea262bfe7f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "phrase.insert",
+    "key": {
+     "id": "deu_for_eng:S0662L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "deu_for_eng:S0662L01U08",
+     "seed_number": 662,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you all speak it well",
+     "target_text": "ihr alle sprecht es gut",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0662L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0662L01U08",
+     "seed_number": 662,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "you all speak it well",
+     "target_text": "ihr alle sprecht es gut",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0662L01U08",
+     "seed_number": 662,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "27081843-479b-4d9e-94ad-365bf1ffb9ad",
+     "known_text": "you all speak it well",
+     "target_text": "ihr alle sprecht es gut",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0662L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0662L01U08",
+     "seed_number": 662,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "you all speak it well",
+     "target_text": "ihr alle sprecht es gut",
+     "known_audio_id": "27081843-479b-4d9e-94ad-365bf1ffb9ad",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0662L01U08",
+     "seed_number": 662,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "fb47f409-46e0-4c99-842b-d6bc59901f83",
+     "known_text": "you all speak it well",
+     "target_text": "ihr alle sprecht es gut",
+     "known_audio_id": "27081843-479b-4d9e-94ad-365bf1ffb9ad",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "audio.link",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0662L01U08"
+    },
+    "before": {
+     "id": "deu_for_eng:S0662L01U08",
+     "seed_number": 662,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "you all speak it well",
+     "target_text": "ihr alle sprecht es gut",
+     "known_audio_id": "27081843-479b-4d9e-94ad-365bf1ffb9ad",
+     "target1_audio_id": "fb47f409-46e0-4c99-842b-d6bc59901f83",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0662L01U08",
+     "seed_number": 662,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "cf555c69-3e89-4ef7-99fe-814edc40cbb6",
+     "known_text": "you all speak it well",
+     "target_text": "ihr alle sprecht es gut",
+     "known_audio_id": "27081843-479b-4d9e-94ad-365bf1ffb9ad",
+     "target1_audio_id": "fb47f409-46e0-4c99-842b-d6bc59901f83",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0662L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0662L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0662L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0662L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0644L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0644L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0644L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0644L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0643L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0643L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0643L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0643L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0639L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0639L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0639L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0639L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0603L03U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0603L03U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0603L03U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0603L03U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0587L04U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0587L04U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0587L04U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0587L04U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0568L02U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0568L02U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0568L02U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0568L02U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0553L03U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0553L03U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0553L03U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0553L03U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0521L05U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0521L05U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0521L05U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0521L05U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0501L05U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0501L05U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0501L05U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0501L05U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0374L01U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0374L01U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0374L01U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0374L01U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0263L01U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0263L01U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0263L01U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0263L01U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0103L01U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0103L01U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0103L01U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0103L01U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0573L03U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0573L03U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0573L03U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0573L03U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0573L03U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0573L03U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0573L03U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0573L03U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0569L04U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0569L04U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0569L04U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0569L04U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0569L04U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0569L04U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0569L04U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0569L04U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0232L02U19",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0232L02U19",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0232L02U19",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0232L02U19",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0232L02U18",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0232L02U18",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0232L02U18",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0232L02U18",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0605L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0605L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0605L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0605L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0605L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0605L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0605L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "deu_for_eng:S0605L01U08",
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

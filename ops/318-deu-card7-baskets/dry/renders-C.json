@@ -1,0 +1,601 @@
+{
+ "would": 3287,
+ "spent": 3974,
+ "refused": [
+  {
+   "id": "S0103L01U08",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"we need many more words\" is already recorded in eng — 1 clip(s): b45c3f62-06f4-4177-a127-93f5b6e07763 (voice gfzdpspr5fdp, kor_for_eng known). Recordings are per language: link an existing clip (POST /api/production/deu_for_eng/link-clip), or take the voice question to a person. A second performanc"
+  },
+  {
+   "id": "S0103L01U09",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"I know many more words\" is already recorded in eng — 2 clip(s): fff97436-5025-45a1-a64c-c57e34fc86a9 (voice xai_bedd6226, eng_for_kan target1); 2ed5ee7e-c1b4-4d2b-9019-68009c7dae21 (voice xai_gfzdpspr5fdp, eng_for_kan target2). Recordings are per language: link an existing clip (POST /api/productio"
+  },
+  {
+   "id": "S0171L02U16",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"he wants me to help you\" is already recorded in eng — 1 clip(s): f47ff470-46f2-42e2-b700-f3c63e7cc1a5 (voice azure_en-GB-SoniaNeural, glg_for_eng known). Recordings are per language: link an existing clip (POST /api/production/deu_for_eng/link-clip), or take the voice question to a person. A second"
+  },
+  {
+   "id": "S0374L01U09",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"but I thought it was very beautiful\" is already recorded in eng — 2 clip(s): 5087a805-ea16-4381-9717-ccd14926176d (voice xai_bedd6226, eng_for_guj target1); 8f0cdee4-1d8d-4e19-a009-ce0eff6367ef (voice xai_gfzdpspr5fdp, eng_for_guj target2). Recordings are per language: link an existing clip (POST /"
+  },
+  {
+   "id": "S0521L05U11",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"do you know why we needed to stay here?\" is already recorded in eng — 6 clip(s): f8c4c9cd-0683-4958-ae4b-e4bf5bb46c1c (voice cartesia_71a7ad14-091c-4e8e-a314-022ece01c121, eng_for_hin target1); 41ac452c-d128-4b41-b5e1-4809925131bd (voice cartesia_8fef4d59-0a7e-4ad2-a261-6a3bb50734d2, eng_for_hin ta"
+  },
+  {
+   "id": "S0569L04U10",
+   "role": "known",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"I don't know if you are willing to pay\" is already recorded in eng — 2 clip(s): ce55bd4a-cfdb-4fdf-baa1-f415652475eb (voice xai_bedd6226, eng_for_tel target1); 8495a469-5b4c-43af-a00c-c5854674e94a (voice xai_gfzdpspr5fdp, eng_for_tel target2). Recordings are per language: link an existing clip (POS"
+  },
+  {
+   "id": "S0573L03U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0573L03U11",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0573L03U11",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0573L03U11",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0573L03U12",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0573L03U12",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0573L03U12",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0587L04U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0587L04U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0587L04U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0587L04U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0587L04U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0587L04U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0599L02U08",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0599L02U08",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0599L02U08",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0603L03U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0603L03U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0603L03U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0603L03U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0603L03U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0603L03U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0605L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0605L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0605L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0605L01U11",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0605L01U11",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0605L01U11",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U11",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U11",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U11",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U12",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U12",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0639L01U12",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0643L01U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0643L01U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0643L01U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0643L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0643L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0643L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0644L01U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0644L01U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0644L01U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0644L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0644L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0644L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0647L01U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0647L01U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0647L01U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0647L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0647L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0647L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0649L01U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0649L01U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0649L01U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0649L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0649L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0649L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0651L01U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0651L01U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0651L01U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0651L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0651L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0651L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0659L01U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0659L01U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0659L01U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0659L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0659L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0659L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0662L01U09",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0662L01U09",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0662L01U09",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0662L01U10",
+   "role": "known",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0662L01U10",
+   "role": "target1",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  },
+  {
+   "id": "S0662L01U10",
+   "role": "target2",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-318-deu-card7: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real render"
+  }
+ ]
+}
