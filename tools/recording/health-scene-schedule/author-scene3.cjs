@@ -182,7 +182,7 @@ add("19", "SC03-F03-S05", "Mi ofynna i i'r doctor sgwennu rhywbeth i lawr, rhag 
    "Welsh says 'in case you will need it': the chain says 'in case you will', then 'in case you need it', as scene 1's 'maybe I will'."]);
 
 // The pod's English side of two patient lines was not recast with the Welsh (#917 made Gwen's partner her husband).
-flag("pod-text", "SC03-F02-S02", "Welsh now says 'Mae fy ngŵr i isio dod heno' (husband) but the English still says 'My wife wants to come this evening'. Proposed English: 'What time's visiting? My husband wants to come this evening.'");
-flag("pod-text", "SC03-F02-S04", "Welsh now says 'mi ddeuda i wrtho fo. Mae o'n gorffen gwaith' (him / he) but the English still says 'I'll tell her. She finishes work at five'. Proposed English: 'Two till eight, I'll tell him. He finishes work at five, so that's perfect.'");
+flag("gender-fixed", "SC03-F02-S02", "English 'My wife wants to come this evening' -> 'My husband wants to come this evening' (Gwen's husband; Welsh 'fy ngwraig' -> 'fy ngŵr'). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed.");
+flag("gender-fixed", "SC03-F02-S04", "English 'I'll tell her. She finishes work at five' -> 'I'll tell him. He finishes work at five' (Welsh 'wrthi hi. Mae hi'n' -> 'wrtho fo. Mae o'n'). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed.");
 
 module.exports = { out: A.main({ GLOSS, glossOffer, EXACT_INTROS: {} }, module) };

@@ -1,5 +1,6 @@
 {
  "scene": 6,
+ "track": "nurse",
  "podId": "cym_n_for_eng:health",
  "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
  "builtOn": [
@@ -23,9 +24,9 @@
    "text": "'ar-ôl-cinio' is hyphenated (copying the English 'after-lunch one'). Proposed: 'efo'r un ar ôl cinio' (same spoken words, no re-record); the build could then reuse 'ar ôl' + 'cinio'."
   },
   {
-   "kind": "pod-text",
+   "kind": "gender-fixed",
    "line": "SC06-F03-S04",
-   "text": "Gwen's line (listened to, not built): the Welsh says 'Gwenllian Hughes' but the English still says 'William Hughes'. Proposed English: 'Gwenllian Hughes, third of March, forty-one.'"
+   "text": "English 'William Hughes' -> 'Gwenllian Hughes' (Welsh likewise). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed."
   }
  ],
  "sentences": [

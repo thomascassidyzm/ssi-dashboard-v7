@@ -132,6 +132,6 @@ add("23", "SC10-F03-S05", "Mae'n well gen i ddeg peth bach nag un peth mawr wnae
      ["than one big thing", "than one big thing we missed"])],
   ["2 builds, before 'nag'."]);
 
-flag("pod-text", "SC10-F03-S06", "Welsh now says 'Dach chi'n hogyn clên' (lad) but the English still says 'You're a kind girl'. Proposed English: 'You're a kind lad. Thank you.'");
+flag("gender-fixed", "SC10-F03-S06", "English 'You're a kind girl' -> 'You're a kind lad' (Welsh 'hogan glên' -> 'hogyn clên'). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed.");
 
 module.exports = { out: A.main({ GLOSS, glossOffer, EXACT_INTROS: {} }, module) };

@@ -102,7 +102,7 @@
            While the mic is live it is words only: no link and no button near anything he reads
            (the ‹ and the sheet's opener go), and Stop here is the stage's way out. -->
       <header ref="whereRef" class="where" :class="{ live: phase === 'recording' }" data-test="where">
-        <button v-if="phase !== 'recording'" type="button" class="where-home" data-test="back-home" title="Back to home" aria-label="Back to home" @click="goHome">‹</button>
+        <button v-if="phase !== 'recording'" type="button" class="where-home" data-test="back-home" title="Back to all your cards" aria-label="Back to home" @click="goHome"><span aria-hidden="true">‹</span> <span class="wh-word">Home</span></button>
         <p class="where-words" :data-test="phase === 'recording' ? 'stage-where' : 'batch-where'">{{ whereWords }}</p>
         <button v-if="phase !== 'recording'" type="button" class="where-more" data-test="open-sheet" aria-label="Lines and settings" @click="openSheet()"><span class="wm-long">Lines &amp; settings</span><span class="wm-short" aria-hidden="true">☰</span></button>
       </header>
@@ -834,7 +834,11 @@ const addressQuery = computed(() => {
   void addressTick.value
   return Object.fromEntries(new URLSearchParams(window.location.search))
 })
+// A PRIVATE LINK'S KEY STAYS IN THE ADDRESS (Aran, 2026-12-03, cs #462): every move inside the
+// booth (home, a card, a batch) keeps ?k= so the address he copies or reloads still opens his booth.
 function goToAddress(query) {
+  const k = queryStr(addressQuery.value.k)
+  if (k && !query.k) query = { ...query, k }
   if (router) return router.push({ query })
   const qs = new URLSearchParams(query).toString()
   window.history.pushState({}, '', `${window.location.pathname}${qs ? `?${qs}` : ''}`)
@@ -4841,11 +4845,15 @@ kbd {
   padding: 0.3rem 0.75rem; min-height: 44px;
   background: var(--surface, #1e293b); border-bottom: 1px solid var(--line, #334155);
 }
+/* THE WAY BACK, IN WORDS (Aran, 2026-12-03, cs #462: a bare ‹ on the re-record page read as "no
+   way back to the overview"). A pill like Lines & settings, so it reads as a button on every batch. */
 .where-home {
-  flex: none; background: none; border: 0; cursor: pointer;
-  color: var(--accent-2, #34d399); font-weight: 800; font-size: 1.5rem; line-height: 1;
-  min-width: 40px; min-height: 40px; padding: 0 0.4rem 0.2rem 0.1rem;
+  flex: none; display: inline-flex; align-items: center; gap: 0.3rem; cursor: pointer;
+  background: none; border: 1px solid var(--line, #334155); border-radius: 999px;
+  color: var(--accent-2, #34d399); font: inherit; font-size: 0.85rem; font-weight: 700; line-height: 1;
+  min-height: 40px; padding: 0 0.8rem 0 0.6rem; white-space: nowrap;
 }
+.where-home > span[aria-hidden] { font-size: 1.3rem; font-weight: 800; margin-top: -0.1rem; }
 .where-words {
   flex: 1; min-width: 0; margin: 0;
   font-weight: 700; font-size: 0.875rem; color: var(--ink, #f1f5f9);
@@ -5121,6 +5129,7 @@ kbd {
 
 :root[data-theme="light"] .where { background: #eef4fb; border-bottom-color: #c9d8ea; }
 :root[data-theme="light"] .where-words { color: #1e293b; }
+:root[data-theme="light"] .where-home { color: #047857; border-color: #c9d8ea; background: #fff; }
 :root[data-theme="light"] .status, :root[data-theme="light"] .transport, :root[data-theme="light"] .sheet-head { background: #fff; }
 :root[data-theme="light"] .sheet { background: #f8fafc; color: #0f172a; border-color: #c9d8ea; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.22); }
 :root[data-theme="light"] .sheet-scrim { background: rgba(15, 23, 42, 0.35); }
@@ -5160,7 +5169,7 @@ kbd {
    e2e/booth-mobile/audit.mjs. Layout only: no button changes what it does. */
 
 /* EVERY TAP TARGET AT LEAST 44px (Apple's minimum, WCAG 2.5.5). These were 26–40px. */
-.where-home { min-width: 44px; min-height: 44px; }
+.where-home { min-height: 44px; }
 .where-more { min-height: 44px; }
 .hidden-toggle, .setline-change { min-height: 44px; padding-left: 0.35rem; padding-right: 0.35rem; }
 .ready-where .setline-change { min-height: 44px; }

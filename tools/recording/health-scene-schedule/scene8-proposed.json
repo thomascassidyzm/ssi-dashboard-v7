@@ -1,5 +1,6 @@
 {
  "scene": 8,
+ "track": "nurse",
  "podId": "cym_n_for_eng:health",
  "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
  "builtOn": [
@@ -15,9 +16,9 @@
  "status": "proposed",
  "flags": [
   {
-   "kind": "pod-text",
+   "kind": "gender-fixed",
    "line": "SC08-F01-S03",
-   "text": "English side still says 'You look like a pudding man to me' (old cast); the Welsh is right for Gwen ('dynes bwdin'). Proposed English: 'You look like a pudding woman to me.'"
+   "text": "English 'a pudding man' -> 'a pudding woman' (Welsh 'dyn pwdin' -> 'dynes bwdin'). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed."
   },
   {
    "kind": "pod-text",
@@ -25,9 +26,9 @@
    "text": "'Gadwch i mi' looks like the clipped form; scene 1 taught 'gadewch i ni'. Proposed: 'Gadewch i mi tsiecio'r cerdyn...'. If you change it, the 8.09 piece becomes 'gadewch i mi' (let me)."
   },
   {
-   "kind": "pod-text",
+   "kind": "gender-fixed",
    "line": "SC08-F03-S05",
-   "text": "'fel ei fod o'n gwybod' makes the doctor a man (English 'so they're aware'). If this is the female Doctor of scenes 13-23: 'fel ei bod hi'n gwybod'. The build keeps that bit as one piece, 'so they know', so either way only that piece changes."
+   "text": "Kept: 'fel ei fod o'n gwybod' is the ward doctor of scene 8, who is not the female Doctor of scenes 13-23 (a different person, uncast), so 'o' stands. No change."
   }
  ],
  "sentences": [

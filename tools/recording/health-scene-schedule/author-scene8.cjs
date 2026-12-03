@@ -58,7 +58,7 @@ add("05", "SC08-F01-S03", "Dach chi'n edrych fel dynes bwdin i mi.", "You look l
      [R("you are"), P("yn edrych fel", "look like", null, "said 'chi'n edrych fel'"), P("dynes bwdin", "a pudding woman", null, "contains its trigger: the feminine 'dynes' softens pwdin"), R("for me")],
      ["you look like", "you look like a pudding woman", "you look like a pudding woman to me"])],
   ["'i mi' is scene 1's 'for me'; the chain says the natural 'to me'.", "'yn edrych fel' kept whole: 'look' alone is scene 2's 'ylwch'."]);
-flag("pod-text", "SC08-F01-S03", "English side still says 'You look like a pudding man to me' (old cast); the Welsh is right for Gwen ('dynes bwdin'). Proposed English: 'You look like a pudding woman to me.'");
+flag("gender-fixed", "SC08-F01-S03", "English 'a pudding man' -> 'a pudding woman' (Welsh 'dyn pwdin' -> 'dynes bwdin'). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed.");
 
 add("06", "SC08-F01-S05", "Da iawn.", "Very good.",
   [B("Da iawn", "Very good", [R("good"), R("very")], ["very good"])],
@@ -165,6 +165,6 @@ add("20", "SC08-F03-S05", "Ac mi ro i wybod i'r doctor, jesd fel ei fod o'n gwyb
      [P("jesd", "just"), P("fel ei fod o'n gwybod", "so they know", null, "kept whole; see the pod-text flag")], ["just so they know"])],
   ["2 builds at the comma.", "The pod says 'jyst'; the build says 'jesd' (your ruling), as scene 2 did.",
    "'ac mi ro i wybod' is like scene 1's 'rhowch wybod i mi' (let me know): Welsh leaves 'them' out, so the piece's English says it."]);
-flag("pod-text", "SC08-F03-S05", "'fel ei fod o'n gwybod' makes the doctor a man (English 'so they're aware'). If this is the female Doctor of scenes 13-23: 'fel ei bod hi'n gwybod'. The build keeps that bit as one piece, 'so they know', so either way only that piece changes.");
+flag("gender-fixed", "SC08-F03-S05", "Kept: 'fel ei fod o'n gwybod' is the ward doctor of scene 8, who is not the female Doctor of scenes 13-23 (a different person, uncast), so 'o' stands. No change.");
 
 module.exports = { out: A.main({ GLOSS, glossOffer, EXACT_INTROS: {} }, module) };
