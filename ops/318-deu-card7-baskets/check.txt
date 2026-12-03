@@ -1,5 +1,5 @@
-S0117L03B02 DEL  live: When I was by the bus | Als ich beim Bus war
-S0117L03U09 DEL  live: She tells me she was by the bus | Sie sagt mir sie war beim Bus
+S0117L03B02 DEL  !! not live
+S0117L03U09 DEL  !! not live
 S0171L02U12 EDIT   87 do you want me to help you? | willst du, dass ich dir helfe?  
 S0388L02B01 EDIT   48 yes, that person | ja, diese Person  
 S0388L02B02 EDIT   62 I know that person | ich kenne diese Person  
@@ -16,15 +16,15 @@ S0524L01U01 EDIT   81 I'll call you back tomorrow | ich rufe dich morgen zurück
 S0524L01U02 EDIT   95 I'll call you back this evening | ich rufe dich heute Abend zurück  
 S0554L01B03 EDIT   66 this towel is here | dieses Handtuch ist hier  
 S0554L01U01 EDIT   74 this towel is ugly | dieses Handtuch ist hässlich  
-S0554L01U02 DEL  live: this is sad | dieses ist traurig
+S0554L01U02 DEL  !! not live
 S0554L01U03 EDIT   79 this towel is very good | dieses Handtuch ist sehr gut  
 S0554L01U04 EDIT   77 is this towel ugly? | ist dieses Handtuch hässlich?  
-S0554L01U05 DEL  live: this is good | dieses ist gut
-S0554L01U07 DEL  live: this is very good | dieses ist sehr gut
-S0568L02U01 DEL  live: the next time | das nächste Mal
+S0554L01U05 DEL  !! not live
+S0554L01U07 DEL  !! not live
+S0568L02U01 DEL  !! not live
 S0599L02U04 EDIT   75 I would have been happy | ich wäre glücklich gewesen  
 S0599L02U05 EDIT  118 she said she would have been happy | sie hat gesagt, sie wäre glücklich gewesen  
-S0603L03U03 DEL  live: she couldn't go anywhere | sie konnte nirgendwo gehen
+S0603L03U03 DEL  !! not live
 S0605L01U01 EDIT  108 because we needed help yesterday | weil wir gestern Hilfe gebraucht haben  no-full-LEGO
 S0605L01U05 EDIT   97 because we needed more help | weil wir mehr Hilfe gebraucht haben  no-full-LEGO
 S0605L01U08 ADD   125 I came because we needed help | ich bin gekommen, weil wir Hilfe gebraucht haben  
@@ -57,4 +57,160 @@ S0649L01U08 ADD    88 good, are you ready sir? | gut, sind Sie bereit, mein Herr
 S0651L01U08 ADD    94 and what do you think madam? | und was denken Sie, gnädige Frau?  
 S0659L01U08 ADD    89 and could you all say that? | und könntet ihr alle das sagen?  
 S0662L01U08 ADD    67 you all speak it well | ihr alle sprecht es gut  
-chars (all three clips, before library hits): 5120  flagged: 0
+S0103L01U03 DEL  live: You did a lot today | Du hast heute viel gemacht
+S0103L01U04 DEL  live: I'd like to learn a lot this week | Ich möchte diese Woche viel lernen
+S0110L02U01 DEL  live: I think I will feel better after I speak with my friends about it | Ich denke ich werde mich besser fühlen nachdem ich mit meinen Freunden darüber spreche
+S0110L02U05 DEL  live: I know that I will understand this better after we talk about it | Ich weiß dass ich das besser verstehen werde nachdem wir darüber reden
+S0117L03U03 DEL  live: He tells me he will be at the talk | Er sagt mir er wird beim Gespräch sein
+S0117L03U05 DEL  live: My friend wanted to know if I was at the meeting | Mein Freund wollte wissen ob ich beim Treffen war
+S0117L03B04 DEL  live: My friend was at the talk | Mein Freund war beim Gespräch
+S0171L02B02 DEL  live: I help my friend | Ich helfe meinem Freund
+S0232L02U16 DEL  live: The woman who can help you is my friend | Die Frau die dir helfen kann ist meine Freundin
+S0232L02U17 DEL  live: The woman I know speaks very good German | Die Frau die ich kenne spricht sehr gut Deutsch
+S0263L01U07 DEL  live: Who did you see at the restaurant when you went out to eat? | Wen hast du im Restaurant gesehen, als du ausgegangen bist, um zu essen?
+S0263L01U08 DEL  live: Who did you meet on the bus this morning on your way to the office? | Wen hast du heute Morgen im Bus auf dem Weg zum Büro getroffen?
+S0374L01U03 DEL  live: I thought it was not ready yet | ich fand es noch nicht bereit
+S0374L01U05 DEL  live: nobody told me that she had not thought it was okay | niemand hat mir gesagt, dass sie es nicht okay fand
+S0374L01U06 DEL  live: I thought the road was very beautiful | ich fand die Straße sehr wunderschön
+S0501L05U02 DEL  live: I could do that | ich könnte das machen
+S0501L05U04 DEL  live: she could do it | sie könnte es machen
+S0501L05U05 DEL  live: she could go without arguing | sie könnte gehen, ohne zu streiten
+S0501L05U06 DEL  live: maybe she could stay here | vielleicht könnte sie hier bleiben
+S0521L05U03 DEL  live: they had to stay here | sie mussten hier bleiben
+S0521L05U04 DEL  live: we had to try | wir mussten versuchen
+S0521L05U05 DEL  live: we had to do that | wir mussten das machen
+S0521L05U07 DEL  live: did we have to stay? | mussten wir bleiben?
+S0524L01U06 DEL  live: she found you | sie hat dich gefunden
+S0524L01U07 DEL  live: he wants you here | er will dich hier
+S0553L03U04 DEL  live: I think that is ugly | ich finde das hässlich
+S0553L03U05 DEL  live: I think that is very good | ich finde das sehr gut
+S0553L03U06 DEL  live: I find it very bad | ich finde das sehr schlecht
+S0553L03U07 DEL  live: I think she is very sad | ich finde, sie ist sehr traurig
+S0568L02U03 DEL  live: I expect that next time | ich erwarte das nächstes Mal
+S0568L02U05 DEL  live: she said next time | sie hat gesagt, nächstes Mal
+S0568L02U06 DEL  live: she wants to try it next time | sie will es nächstes Mal versuchen
+S0569L04U01 DEL  live: she wants to pay | sie will zahlen
+S0569L04U05 DEL  live: she can pay | sie kann zahlen
+S0569L04U06 DEL  live: she said she is willing to pay | sie hat gesagt, sie ist bereit zu zahlen
+S0569L04U07 DEL  live: she wants to pay more | sie will mehr zahlen
+S0569L04B02 DEL  live: in order to pay | um zu zahlen
+S0573L03U02 DEL  live: this thing is here | diese Sache ist hier
+S0573L03U03 DEL  live: she did this thing | sie hat diese Sache gemacht
+S0573L03U05 DEL  live: she wants this thing | sie will diese Sache
+S0573L03U07 DEL  live: she said this thing is good | sie hat gesagt, diese Sache ist gut
+S0573L03B01 DEL  live: she asked about that thing | sie hat nach dieser Sache gefragt
+S0587L04U02 DEL  live: we always had eggs | wir hatten immer Eier
+S0587L04U05 DEL  live: did we have eggs? | hatten wir Eier?
+S0587L04U07 DEL  live: we had the eggs | wir hatten die Eier
+S0599L02U01 DEL  live: she is happy | sie ist glücklich
+S0599L02U03 DEL  live: she wanted to be happy | sie wollte glücklich sein
+S0599L02U07 DEL  live: she is also happy | sie ist auch glücklich
+S0603L03U01 DEL  live: she was nowhere | sie war nirgendwo
+S0603L03U04 DEL  live: she said she was nowhere | sie hat gesagt, sie war nirgendwo
+S0603L03U05 DEL  live: she was tired and didn't find it anywhere | sie war müde und hat es nirgendwo gefunden
+S0603L03U06 DEL  live: she was nowhere at the time | sie war zu der Zeit nirgendwo
+S0605L01U02 DEL  live: she said she wants help | sie hat gesagt, sie will Hilfe
+S0605L01U03 DEL  live: she has offered help | sie hat Hilfe angeboten
+S0605L01U04 DEL  live: she also wants help | sie will auch Hilfe
+S0605L01U06 DEL  live: she said she also wants help | sie hat gesagt, sie will auch Hilfe
+S0605L01U07 DEL  live: she also wants more help | sie will auch mehr Hilfe
+S0605L01B03 DEL  live: I also want help | ich will auch Hilfe
+S0639L01U03 DEL  live: she said she would like to be with you | sie hat gesagt, sie möchte mit Ihnen sein
+S0639L01U04 DEL  live: she also wants to go with you | sie will auch mit Ihnen gehen
+S0639L01U05 DEL  live: she was also with you | sie war auch mit Ihnen
+S0639L01U06 DEL  live: she tried to stay with you | sie hat versucht, mit Ihnen zu bleiben
+S0639L01U07 DEL  live: she also wants to be with you | sie will auch mit Ihnen sein
+S0643L01B02 DEL  live: we also want to stay | wir wollen auch bleiben
+S0643L01U03 DEL  live: they also want to stay | sie wollen auch bleiben
+S0643L01U05 DEL  live: they said you want to stay | sie haben gesagt, Sie wollen bleiben
+S0643L01U06 DEL  live: you want to do it | Sie wollen das machen
+S0643L01U07 DEL  live: you also want that | Sie wollen das auch
+S0644L01U03 DEL  live: could they stay? | könnten sie bleiben?
+S0644L01U04 DEL  live: she asked if they could do it | sie hat gefragt, ob sie das machen könnten
+S0644L01U05 DEL  live: could they also stay? | könnten sie auch bleiben?
+S0644L01U06 DEL  live: she asked if you could stay | sie hat gefragt, ob Sie bleiben könnten
+S0644L01U07 DEL  live: could you also do it? | könnten Sie das auch machen?
+S0647L01U03 DEL  live: she also needs to speak | sie muss auch sprechen
+S0647L01U04 DEL  live: she said she wants to speak | sie hat gesagt, sie will sprechen
+S0647L01U05 DEL  live: they tried to speak | sie haben versucht zu sprechen
+S0647L01U06 DEL  live: she also wants to speak | sie will auch sprechen
+S0647L01U07 DEL  live: she needs to speak | sie muss sprechen
+S0649L01U03 DEL  live: are they also ready? | sind sie auch bereit?
+S0649L01U04 DEL  live: she asked if you are ready | sie hat gefragt, ob Sie bereit sind
+S0649L01U05 DEL  live: are they here? | sind sie hier?
+S0649L01U06 DEL  live: she asked if you are here | sie hat gefragt, ob Sie hier sind
+S0649L01U07 DEL  live: are you also here? | sind Sie auch hier?
+S0651L01U03 DEL  live: she also needs to think | sie muss auch denken
+S0651L01U04 DEL  live: she tried to think | sie hat versucht zu denken
+S0651L01U05 DEL  live: she wants to think | sie will denken
+S0651L01U06 DEL  live: she said she needs to think | sie hat gesagt, sie muss denken
+S0651L01U07 DEL  live: she also tried to think | sie hat auch versucht zu denken
+S0659L01U03 DEL  live: could you all also do it? | könntet ihr das auch machen?
+S0659L01U04 DEL  live: she asked if you all could stay | sie hat gefragt, ob ihr bleiben könntet
+S0659L01U05 DEL  live: could you all stay? | könntet ihr bleiben?
+S0659L01U06 DEL  live: she asked if you all could do it | sie hat gefragt, ob ihr das machen könntet
+S0659L01U07 DEL  live: could you all also stay? | könntet ihr auch bleiben?
+S0662L01U03 DEL  live: do you all also speak it? | sprecht ihr es auch?
+S0662L01U04 DEL  live: she asked if you all speak it | sie hat gefragt, ob ihr es sprecht
+S0662L01U05 DEL  live: do you all speak that? | sprecht ihr das?
+S0662L01U06 DEL  live: she asked if you all speak that | sie hat gefragt, ob ihr das sprecht
+S0662L01U07 DEL  live: do you all also speak that? | sprecht ihr das auch?
+S0103L01U08 ADD    81 we need many more words | wir brauchen viel mehr Wörter  
+S0103L01U09 ADD    74 I know many more words | ich kenne viel mehr Wörter  
+S0110L02U13 ADD   129 I will be happy after we finish | ich werde glücklich sein, nachdem wir fertig sind  
+S0110L02U14 ADD   139 after we finish we can speak German | nachdem wir fertig sind, können wir Deutsch sprechen  
+S0110L02U15 ADD   108 I want to read after we finish | ich will lesen, nachdem wir fertig sind  
+S0117L03U12 ADD   108 I understand more than last time | ich verstehe mehr als beim letzten Mal  
+S0117L03U13 ADD   110 she speaks better than last time | sie spricht besser als beim letzten Mal  
+S0117L03U14 ADD   116 we learned more than last time | wir haben mehr gelernt als beim letzten Mal  
+S0171L02U16 ADD    77 he wants me to help you | er will, dass ich dir helfe  
+S0171L02U17 ADD    98 it's important that I help you | es ist wichtig, dass ich dir helfe  
+S0232L02U20 ADD   109 there is a woman who can help you | es gibt eine Frau, die dir helfen kann  
+S0232L02U21 ADD   126 there is a woman who wants to learn German | es gibt eine Frau, die Deutsch lernen will  
+S0263L01U11 ADD    87 she doesn't know who you mean | sie weiß nicht, wen du meinst  
+S0263L01U12 ADD    81 now I know who you mean | jetzt weiß ich, wen du meinst  
+S0374L01U08 ADD   103 no, I thought it was very beautiful | nein, ich fand es sehr wunderschön  
+S0374L01U09 ADD   101 but I thought it was very beautiful | aber ich fand es sehr wunderschön  
+S0374L01U10 ADD   102 I thought it was very beautiful here | ich fand es sehr wunderschön hier  
+S0501L05U09 ADD   175 if only I could trust you, we could play together | wenn ich dir nur vertrauen könnte, könnten wir zusammen spielen  
+S0501L05U10 ADD   158 if only I could trust you, I would stay here | wenn ich dir nur vertrauen könnte, würde ich hier bleiben  
+S0501L05U11 ADD   134 it would be good if only I could trust you | es wäre gut, wenn ich dir nur vertrauen könnte  
+S0521L05U09 ADD   116 she knows why we needed to stay here | sie weiß, warum wir hier bleiben mussten  
+S0521L05U10 ADD   130 I asked why we needed to stay here | ich habe gefragt, warum wir hier bleiben mussten  
+S0521L05U11 ADD   121 do you know why we needed to stay here? | weißt du, warum wir hier bleiben mussten?  
+S0553L03U09 ADD   108 I think the small church is very old | ich finde die kleine Kirche sehr alt  
+S0553L03U10 ADD   122 I think the small church is very important | ich finde die kleine Kirche sehr wichtig  
+S0553L03U11 ADD   121 I don't think the small church is beautiful | ich finde die kleine Kirche nicht schön  
+S0568L02U09 ADD    84 she will come next month | sie wird nächsten Monat kommen  
+S0568L02U10 ADD    92 I want to do it next month | ich will es nächsten Monat machen  
+S0569L04U10 ADD   124 I don't know if you are willing to pay | ich weiß nicht, ob du bereit bist zu zahlen  
+S0569L04U11 ADD   115 I think that you are willing to pay | ich denke, dass du bereit bist zu zahlen  
+S0569L04U12 ADD   128 I want to know if you are willing to pay | ich will wissen, ob du bereit bist zu zahlen  
+S0573L03U10 ADD   117 is that the kind of thing you want? | ist das die Art von Sache, die du willst?  
+S0573L03U11 ADD   110 that's the kind of thing he does | das ist die Art von Sache, die er macht  
+S0573L03U12 ADD   116 it was the kind of thing we wanted | es war die Art von Sache, die wir wollten  
+S0587L04U09 ADD   138 she said that we had eggs for supper | sie hat gesagt, dass wir Eier zum Abendessen hatten  
+S0587L04U10 ADD   145 I'm happy that we had eggs for supper | ich bin glücklich, dass wir Eier zum Abendessen hatten  
+S0599L02U08 ADD    74 he would have been happy | er wäre glücklich gewesen  
+S0603L03U09 ADD    88 we don't have anywhere to live | wir haben nirgendwo zu wohnen  
+S0603L03U10 ADD    93 they didn't have anywhere to live | sie hatten nirgendwo zu wohnen  
+S0605L01U10 ADD   129 we asked because we needed help | wir haben gefragt, weil wir Hilfe gebraucht haben  
+S0605L01U11 ADD   119 it was good, because we needed help | es war gut, weil wir Hilfe gebraucht haben  
+S0639L01U10 ADD    68 no, with you sir | nein, mit Ihnen, mein Herr  
+S0639L01U11 ADD    92 she is speaking with you sir | sie spricht mit Ihnen, mein Herr  
+S0639L01U12 ADD   108 I'm learning German with you sir | ich lerne Deutsch mit Ihnen, mein Herr  
+S0643L01U09 ADD    87 how much do you want sir? | wie viel wollen Sie, mein Herr?  
+S0643L01U10 ADD    72 who do you want sir? | wen wollen Sie, mein Herr?  
+S0644L01U09 ADD   101 and could you say that sir? | und könnten Sie das sagen, mein Herr?  
+S0644L01U10 ADD   111 please, could you say that sir? | bitte, könnten Sie das sagen, mein Herr?  
+S0647L01U09 ADD    90 but you speak it madam | aber Sie sprechen es, gnädige Frau  
+S0647L01U10 ADD    88 and you speak it madam | und Sie sprechen es, gnädige Frau  
+S0649L01U09 ADD    88 so, are you ready sir? | also, sind Sie bereit, mein Herr?  
+S0649L01U10 ADD    84 and are you ready sir? | und sind Sie bereit, mein Herr?  
+S0651L01U09 ADD    98 so, what do you think madam? | also, was denken Sie, gnädige Frau?  
+S0651L01U10 ADD    96 but what do you think madam? | aber was denken Sie, gnädige Frau?  
+S0659L01U09 ADD    98 could you all say that please? | könntet ihr alle das sagen, bitte?  
+S0659L01U10 ADD    93 so, could you all say that? | also, könntet ihr alle das sagen?  
+S0662L01U09 ADD    66 and you all speak it | und ihr alle sprecht es  
+S0662L01U10 ADD    70 you all speak it now | ihr alle sprecht es jetzt  
+chars (all three clips, before library hits): 11236  flagged: 0

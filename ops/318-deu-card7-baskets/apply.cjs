@@ -15,7 +15,7 @@ const fs = require('fs'), path = require('path'), { execFileSync } = require('ch
 const D = __dirname, ROOT = path.resolve(D, '../..'), COURSE = 'deu_for_eng', AGENT = 'kai-318-deu-card7', POPTY = 'http://localhost:3470'
 const PURPOSE = 'cs #318 deu_for_eng card 7 baskets (Kai YES 3 Dec 10:41Z, #310·AO plan d/1e29786c)'
 const VOICE = { known: 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9', target1: 'cartesia_b9de4a89-2257-424b-94c2-db18ba68c81a', target2: 'cartesia_afa425cf-5489-4a09-8a3f-d3cb1f82150d' } // Tom-006 / Viktoria / Nico (voice-config/resolved 3 Dec)
-const CHAR_CAP = 4000
+const CHAR_CAP = 10000 // Kai 10:47Z: stop-and-report cap ~10,000 (was ~4,000)
 const OWNED = new Set(['S0110L02U10', 'S0171L02U11', 'S0263L01B01', 'S0263L01B02'])
 const OWNED_LEGO = /^S0313L0|^S0463L01/
 const J = (f) => JSON.parse(fs.readFileSync(path.join(D, f), 'utf8'))
