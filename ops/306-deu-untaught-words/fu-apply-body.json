@@ -1,0 +1,536 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0098L03",
+   "expect": {
+    "target_text": "etwas anderes"
+   },
+   "set": {
+    "is_new": true
+   }
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 657,
+    "lego_index": 3,
+    "known_text": "how do you all feel",
+    "target_text": "wie fühlt ihr euch",
+    "type": "M",
+    "is_new": true,
+    "components": [
+     {
+      "known": "how",
+      "target": "wie"
+     },
+     {
+      "known": "feel",
+      "target": "fühlt"
+     },
+     {
+      "known": "you all",
+      "target": "ihr"
+     },
+     {
+      "known": "yourselves",
+      "target": "euch"
+     }
+    ],
+    "status": "draft"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0098L02U11",
+   "expect": {
+    "known_text": "I should consider playing something else",
+    "target_text": "Ich sollte überlegen, etwas anderes zu spielen"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0098L03U01",
+    "seed_number": 98,
+    "lego_index": 3,
+    "position": 902,
+    "known_text": "I should consider playing something else",
+    "target_text": "Ich sollte überlegen, etwas anderes zu spielen",
+    "word_count": 46,
+    "lego_count": 7,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "job": "#358",
+     "why": "own last new LEGO",
+     "format": "build_use",
+     "source": "deu-italian-rules-apply-2026-10-02",
+     "seed_sentence_of": 98,
+     "moved_from": "S0098L02U11",
+     "moved_by": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-10-02T11:21:53.473Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "34c297ec-3c85-4eaf-9c25-6efbfb0b4079",
+    "target1_audio_id": "bf0fbdb4-0d9f-4e35-a363-d6b3caa9f392",
+    "target2_audio_id": "15fd6b46-c044-43cb-a580-827ac8f8fd9e",
+    "qa_checked": null,
+    "target1_duration_ms": 3312,
+    "target2_duration_ms": 3000,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null,
+    "last_edit_event_id": null
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0195L01U09",
+   "expect": {
+    "known_text": "I'm trying to find the money I left on the table",
+    "target_text": "Ich versuche, das Geld zu finden, das ich auf dem Tisch gelassen habe"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0195L02U09",
+    "seed_number": 195,
+    "lego_index": 2,
+    "position": 12,
+    "known_text": "I'm trying to find the money I left on the table",
+    "target_text": "Ich versuche, das Geld zu finden, das ich auf dem Tisch gelassen habe",
+    "word_count": 69,
+    "lego_count": 13,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "job": "#358",
+     "why": "own last new LEGO",
+     "format": "build_use",
+     "source": "deu-italian-rules-apply-2026-10-02",
+     "seed_sentence_of": 195,
+     "moved_from": "S0195L01U09",
+     "moved_by": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-10-02T11:21:53.473Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "a5a108a5-d788-4017-942c-9d55a224f495",
+    "target1_audio_id": "34b3f529-2042-4304-9ac3-d5e922a3fe2a",
+    "target2_audio_id": "b441c702-3ab8-4d1a-b919-554d335df73d",
+    "qa_checked": null,
+    "target1_duration_ms": 3096,
+    "target2_duration_ms": 3456,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null,
+    "last_edit_event_id": null
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0657L02U01",
+   "expect": {
+    "known_text": "how do you all feel?",
+    "target_text": "wie fühlt ihr euch alle?"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03U01",
+    "seed_number": 657,
+    "lego_index": 3,
+    "position": 1,
+    "known_text": "how do you all feel?",
+    "target_text": "wie fühlt ihr euch alle?",
+    "word_count": 24,
+    "lego_count": 5,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-06-18T00:22:25.341Z",
+     "moved_from": "S0657L02U01",
+     "moved_by": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-06-18T00:22:25.387Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "known_audio_id": "f863f61d-dd28-47d7-9f88-52aebee08c29",
+    "target1_audio_id": "0c57f5d3-9c17-4e02-ad0e-15e61e7db573",
+    "target2_audio_id": "24d8b2cf-43e0-41de-9f11-74e77dc610cf",
+    "qa_checked": null,
+    "target1_duration_ms": 1392,
+    "target2_duration_ms": 1344,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null,
+    "last_edit_event_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0657L01U01",
+   "set": {
+    "known_text": "do you all do it today?",
+    "target_text": "macht ihr das heute?",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "how do you all feel?",
+    "target_text": "wie fühlt ihr euch alle?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0657L01B03",
+   "set": {
+    "known_text": "I also asked if you all try it",
+    "target_text": "ich habe auch gefragt, ob ihr das versucht",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "I also asked if you all feel it",
+    "target_text": "ich habe auch gefragt, ob ihr das fühlt"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0098L03U02",
+    "course_code": "deu_for_eng",
+    "seed_number": 98,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 903,
+    "known_text": "I want to play something else",
+    "target_text": "Ich will etwas anderes spielen",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 30,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0098L03U03",
+    "course_code": "deu_for_eng",
+    "seed_number": 98,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 904,
+    "known_text": "we need something else today",
+    "target_text": "Wir brauchen heute etwas anderes",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 32,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0098L03U04",
+    "course_code": "deu_for_eng",
+    "seed_number": 98,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 905,
+    "known_text": "can you say something else?",
+    "target_text": "Kannst du etwas anderes sagen?",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 30,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0098L03U05",
+    "course_code": "deu_for_eng",
+    "seed_number": 98,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 906,
+    "known_text": "I want to do something else tomorrow",
+    "target_text": "Ich will morgen etwas anderes machen",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 36,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03B01",
+    "course_code": "deu_for_eng",
+    "seed_number": 657,
+    "lego_index": 3,
+    "phrase_role": "build",
+    "position": 2,
+    "known_text": "how do you all feel",
+    "target_text": "wie fühlt ihr euch",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 18,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03B02",
+    "course_code": "deu_for_eng",
+    "seed_number": 657,
+    "lego_index": 3,
+    "phrase_role": "build",
+    "position": 3,
+    "known_text": "how do you all feel today?",
+    "target_text": "wie fühlt ihr euch heute?",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 25,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03B03",
+    "course_code": "deu_for_eng",
+    "seed_number": 657,
+    "lego_index": 3,
+    "phrase_role": "build",
+    "position": 4,
+    "known_text": "how do you all feel now?",
+    "target_text": "wie fühlt ihr euch jetzt?",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 25,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03U02",
+    "course_code": "deu_for_eng",
+    "seed_number": 657,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 5,
+    "known_text": "I also asked how you all feel",
+    "target_text": "ich habe auch gefragt, wie ihr euch fühlt",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 41,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03U03",
+    "course_code": "deu_for_eng",
+    "seed_number": 657,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 6,
+    "known_text": "she asked how you all feel today",
+    "target_text": "sie hat gefragt, wie ihr euch heute fühlt",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 41,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03U04",
+    "course_code": "deu_for_eng",
+    "seed_number": 657,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 7,
+    "known_text": "how do you all feel after work?",
+    "target_text": "wie fühlt ihr euch nach der Arbeit?",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 35,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03U05",
+    "course_code": "deu_for_eng",
+    "seed_number": 657,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 8,
+    "known_text": "he wants to know how you all feel",
+    "target_text": "er will wissen, wie ihr euch fühlt",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 34,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0657L03U06",
+    "course_code": "deu_for_eng",
+    "seed_number": 657,
+    "lego_index": 3,
+    "phrase_role": "use",
+    "position": 9,
+    "known_text": "how do you all feel at home?",
+    "target_text": "wie fühlt ihr euch zu Hause?",
+    "introduce": true,
+    "status": "draft",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 28,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #306 seed-sentence follow-up (Kai rules 3 Dec: LEGO follows the seed; untaught word -> LEGO at earliest seed)"
+    }
+   }
+  }
+ ],
+ "apply": true,
+ "reason": "cs #306·AO seed-sentence follow-up: S0098L03 played, S0195/S0657 moves, S0657L03 new LEGO (Kai standing rules 3 Dec)"
+}
