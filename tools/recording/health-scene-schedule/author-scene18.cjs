@@ -55,7 +55,7 @@ add("04", "SC18-F01-S03", "Y newyddion da ydy y dylai o glirio'n llwyr efo trini
   [B("Y newyddion da ydy", "The good news is", [P("y newyddion da", "the good news"), R("is")], ["the good news is"]),
    B("y dylai o glirio'n llwyr efo triniaeth", "it should clear completely with treatment",
      [P("y dylai o", "it should"), P("glirio", "clear", "clirio", "met as 'glirio' after 'dylai o'; introduced unmutated as 'clirio'"),
-      P("yn llwyr", "completely", null, "said 'glirio'n llwyr'"), R("with"), P("triniaeth", "treatment")],
+      P("yn llwyr", "fully", null, "said 'glirio'n llwyr'; 'completely' is scene 11's 'yn hollol'"), R("with"), P("triniaeth", "treatment")],
      ["it should clear", "it should clear completely", "it should clear completely with", "it should clear completely with treatment"])],
   ["2 builds, split after 'ydy'."]);
 
@@ -108,7 +108,7 @@ add("10", "SC18-F02-S03", "Dyna sy'n achosi'r peswch a'r blinder.", "That's what
 
 add("11", "SC18-F02-S03", "Mi wneith y tabledi ladd y chwilen.", "The tablets will kill the bug.",
   [B("Mi wneith y tabledi ladd y chwilen", "The tablets will kill the bug",
-     [P("mi wneith", "will", null, "spoken; 'will be' is scene 7's 'mi fydd'"), R("the tablets"),
+     [P("mi wneith", "will (do)", null, "spoken 'will' before a verb ('will kill'); plain 'will' is scene 4's 'mi fydd'"), R("the tablets"),
       P("ladd", "kill", "lladd", "met as 'ladd' after the tablets; introduced unmutated as 'lladd'"),
       P("y chwilen", "the bug", null, "literally 'the beetle'; 'a bug' is 'byg' (18.09)")],
      ["the tablets will", "the tablets will kill", "the tablets will kill the bug"])],
@@ -123,7 +123,7 @@ add("13", "SC18-F02-S05", "Ydy'r gweddill yn gneud synnwyr?", "Does the rest mak
 
 add("14", "SC18-F02-S05", "Pa gwestiynau sy gynnoch chi i mi?", "What questions have you got for me?",
   [B("Pa gwestiynau sy gynnoch chi i mi?", "What questions have you got for me?",
-     [P("pa gwestiynau", "what questions", null, "contains its trigger: 'pa' softens cwestiynau"), P("sy gynnoch chi", "have you got"), R("for me")],
+     [P("pa gwestiynau", "what questions", null, "contains its trigger: 'pa' softens cwestiynau"), P("sy gynnoch chi", "you've got", null, "'sy' = that/which: 'questions that you've got'; the question 'have you got' is 'oes gynnoch chi' (scene 6)"), R("for me")],
      ["what questions have you got", "what questions have you got for me?"])]);
 
 // ---- F03 --------------------------------------------------------------------------------------------------------
@@ -140,7 +140,7 @@ add("16", "SC18-F03-S03", "Mae'ch calon chi'n iawn — dw i wedi gwrando arni hi
    B("dw i wedi gwrando arni hi", "I've listened to it", [R("I am"), P("wedi gwrando", "listened"), P("arni hi", "to it", null, "'ar' + 'hi': calon is feminine")],
      ["I've listened", "I've listened to it"]),
    B("ac mae hi'n gry ac yn gyson", "and it's strong and steady",
-     [P("ac mae hi", "and it's", null, "'hi' for the heart"), P("yn gry", "strong", null, "spoken 'cry' for cryf; contains its trigger"), R("and"), P("yn gyson", "steady", null, "contains its trigger: 'yn' softens cyson")],
+     [P("ac mae hi", "and it's", null, "'hi' for the heart"), P("yn gry", "strong", null, "spoken 'cry' for cryf; contains its trigger"), R("and"), P("yn gyson", "steady (regular)", null, "contains its trigger: 'yn' softens cyson; 'steady!' (take it easy) is scene 10's 'gan bwyll', 'regular' is scene 5's 'yn rheolaidd'")],
      ["and it's strong", "and it's strong and", "and it's strong and steady"])],
   ["3 builds at the dash and the comma."]);
 

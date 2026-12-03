@@ -32,7 +32,7 @@ const sleeve = () => B("Fedrwch chi dorchi'ch llawes i mi", "Can you roll up you
 add("01", "SC04-F01-S01", "Dw i jyst yn mynd i gymryd eich pwysau gwaed chi a'ch tymheredd chi.", "I'm just going to take your blood pressure and your temperature.",
   [bp("gymryd", "take"),
    B("a'ch tymheredd chi", "and your temperature",
-     [R("and", "a", "'a' before a consonant (the 'ac' of scene 3)"), R("your", "eich", "said 'a'ch'"), P("tymheredd chi", "temperature", null, "the chi goes with eich, as 'pwysau gwaed chi'")],
+     [R("and", "a", "'a' before a consonant (the 'ac' of scene 3)"), R("your", "eich", "said 'a'ch'"), P("tymheredd chi", "temperature", "tymheredd", "the chi goes with eich, as 'pwysau gwaed chi'; introduced as plain 'tymheredd'")],
      ["and your", "and your temperature"])],
   ["2 builds: the second starts at 'a'ch'.", "POD TEXT: the pod says 'jyst'; the build uses 'jesd' (your ruling). Same in 4.07, 4.14, 4.17.",
    "'yn mynd i' (going to) is new as one piece; scene 3 met 'yn mynd' (going) alone."]);

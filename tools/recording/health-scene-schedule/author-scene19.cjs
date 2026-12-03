@@ -35,7 +35,7 @@ add("01", "SC19-F01-S01", "Mi faswn i'n licio'ch anfon chi am brawf gwaed, jesd 
     "'mi faswn i' (I would) is scene 18's; 'yn licio' (like) is scene 8's."]);
 
 add("02", "SC19-F01-S01", "Mi wneith y nyrs o heddiw, ac mi ddylen ni gael canlyniadau erbyn dydd Gwener.", "The nurse will do it today, and we should have results by Friday.",
-  [B("Mi wneith y nyrs o heddiw", "The nurse will do it today", [R("will"), X.nurse, R("it"), R("today")],
+  [B("Mi wneith y nyrs o heddiw", "The nurse will do it today", [R("will (do)", "mi wneith"), X.nurse, R("it"), R("today")],
      ["the nurse will", "the nurse will do it", "the nurse will do it today"]),
    B("ac mi ddylen ni gael canlyniadau erbyn dydd Gwener", "and we should have results by Friday",
      [P("ac mi ddylen ni", "and we should"), P("gael", "have", "cael", "met as 'gael' after 'ddylen ni'; introduced unmutated as 'cael'"), X.results, R("by Friday")],
@@ -91,7 +91,7 @@ add("10", "SC19-F02-S05", "Mi fedar y nyrs ei neud o heddiw — ac mi wnawn ni d
      ["the nurse can", "the nurse can do it", "the nurse can do it today"]),
    B("ac mi wnawn ni decstio os ydy o'n normal", "and we'll text if it's normal",
      [P("ac mi wnawn ni", "and we'll"), P("decstio", "text", "tecstio", "met as 'decstio' after 'wnawn ni'; introduced unmutated as 'tecstio'"),
-      P("os ydy o", "if it's", null, "said 'os ydy o'n'"), R("normally", "yn normal")],
+      R("if it's", "os ydy o", "met as 'os ydy hi' (scene 12); 'o' here for the results"), R("normally", "yn normal")],
      ["and we'll text", "and we'll text if it's", "and we'll text if it's normal"]),
    B("neu ffonio os oes 'na rywbeth angen sgwrs", "or ring if anything needs a chat",
      [P("neu ffonio", "or ring", null, "kept whole: 'or' alone is scene 8's ''ta'"), R("if"), R("is there"), R("something", "rywbeth", "said 'rywbeth' after ''na'"), P("angen sgwrs", "needs a chat")],

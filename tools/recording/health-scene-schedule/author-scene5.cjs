@@ -13,7 +13,7 @@ const glossOffer = {};
 // shared scene 5 pieces (one object per piece, reused)
 const X = {
   sutMae: P("sut mae", "how's"),
-  poen: P("poen chi", "pain", null, "the chi at the end goes with eich, so it isn't said in English (as 'manylion chi')"),
+  poen: P("poen chi", "pain", "poen", "the chi at the end goes with eich, so it isn't said in English (as 'manylion chi')"),
   arRaddfa: P("ar raddfa", "on a scale", null, "contains its trigger: 'ar' softens graddfa to raddfa"),
   oDdim: P("o ddim", "of nought", null, "contains its trigger: 'o' softens dim to ddim"),
   iDdeg: P("i ddeg", "to ten", null, "contains its trigger: 'i' softens deg to ddeg"),

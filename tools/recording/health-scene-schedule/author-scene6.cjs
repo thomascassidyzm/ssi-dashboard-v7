@@ -18,7 +18,7 @@ const X = {
   dimOnd: P("dim ond", "only"),
   yDdau: P("y ddau", "the two", null, "contains its trigger: 'y' softens dau"),
   wyn: P("wyn", "white", "gwyn", "met as 'wyn' after 'dau'; introduced unmutated as 'gwyn'"),
-  ynFanna: P("yn fan'na", "there"),
+  ynFanna: R("there", "yn fan'na", "scene 3's 'fan'na' with yn, as spoken"),
   dimByd: P("dim byd", "nothing"),
 };
 

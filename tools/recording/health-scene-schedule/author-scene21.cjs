@@ -11,7 +11,7 @@ const GLOSS = {
 const glossOffer = { "111|111": "the number you ring, said un un un" };
 
 const X = {
-  eithO: P("eith o", "it gets", null, "literally 'it will go'; with 'yn waeth' it is 'it gets worse'"),
+  eithO: R("it gets", "eith o", "met as 'eith hi' (scene 5); 'o' here"),
   waeth: P("'n waeth", "worse", "yn waeth"),
   neu: P("neu", "or"),
   dachChiDechra: P("dach chi'n dechra", "you start"),
@@ -21,7 +21,7 @@ const X = {
   dwIIsio: P("dw i isio", "I want"),
   ddodYnOl: P("ddod yn ôl", "come back", "dod yn ôl", "met as 'ddod' after 'i chi'; introduced unmutated as 'dod yn ôl'"),
   ynSyth: P("yn syth", "straight away"),
-  ffonio: P("ffonio", "ring"),
+  ffonio: R("phone", "ffonio", "scene 12's 'ffoniwch', here the plain verb after 'dw i isio i chi'"),
   un11: P("111", "111", null, "said 'un un un'"),
   peidiwchAg: R("don't", "peidiwch ag", "'â' becomes 'ag' before a vowel"),
   aros: P("aros", "wait", null, "the same word as scene 1's 'aros' (stay); here it is 'wait'"),
@@ -35,7 +35,7 @@ const X = {
 };
 const os = () => R("if");
 const dewchYnOl = P("dewch yn ôl", "come back", "dod yn ôl", "the 'you' command form of 'dod yn ôl', met in 21.01d");
-const ffoniwch = P("ffoniwch", "ring", "ffonio", "the 'you' command form of 'ffonio', met in 21.01e");
+const ffoniwch = R("phone", "ffoniwch");
 const eithWaeth = () => B("Os eith o'n waeth", "If it gets worse", [os(), X.eithO, X.waeth], ["if it gets", "if it gets worse"]);
 const feelBreathless = () => B("neu os dach chi'n teimlo'n fyr eich gwynt", "or if you feel breathless", [X.neu, os(), X.dachChiTeimlo, X.fyrGwynt], ["or if", "or if you feel", "or if you feel breathless"]);
 const dynaBobDim = () => B("Dyna bob dim gen i", "That's everything from me", [X.dynaBobDim, X.genI], ["that's everything from me"]);
@@ -53,9 +53,9 @@ add("02", "SC21-F01-S01", "Peidiwch ag aros am eich apwyntiad.", "Don't wait for
 
 add("03", "SC21-F01-S03", "Da iawn.", "Very good.", [X.daIawn()], ["Pod English 'Good.'; 'da iawn' is 'very good'."]);
 add("04", "SC21-F01-S03", "A dw i o ddifri os bydd hi'n anodd anadlu — galwch yr un diwrnod efo honno, peidiwch byth aros i weld.", "And I mean it about if it's hard to breathe: call the same day with that, don't ever wait to see.",
-  [B("A dw i o ddifri", "And I mean it", [P("a", "and"), P("dw i o ddifri", "I mean it", null, "literally 'I am in earnest'")], ["and I mean it"]),
-   B("os bydd hi'n anodd anadlu", "if it's hard to breathe", [os(), P("bydd hi", "it'll be", null, "Welsh says 'if it will be' after os"), P("'n anodd", "hard", "yn anodd"), P("anadlu", "to breathe")], ["if it'll be", "if it'll be hard", "if it's hard to breathe"]),
-   B("galwch yr un diwrnod efo honno", "call the same day with that", [R("call", "galwch", "the 'you' command form of galw"), X.unDiwrnod, R("with"), P("honno", "that one", null, "feminine 'that'")], ["call the same day", "call the same day with", "call the same day with that"]),
+  [B("A dw i o ddifri", "And I mean it", [R("and", "a"), P("dw i o ddifri", "I mean it", null, "literally 'I am in earnest'")], ["and I mean it"]),
+   B("os bydd hi'n anodd anadlu", "if it's hard to breathe", [os(), P("bydd hi", "it'll be", null, "Welsh says 'if it will be' after os"), P("'n anodd", "difficult", "yn anodd", "'hard' is scene 7's 'yn galed'"), P("anadlu", "to breathe")], ["if it'll be", "if it'll be hard", "if it's hard to breathe"]),
+   B("galwch yr un diwrnod efo honno", "call the same day with that", [R("call", "galwch", "the 'you' command form of galw"), X.unDiwrnod, R("with"), R("that one", "honno", "feminine form of scene 7's 'hwnna'")], ["call the same day", "call the same day with", "call the same day with that"]),
    B("peidiwch byth aros i weld", "don't ever wait to see", [P("peidiwch byth", "don't ever"), X.aros, P("i weld", "to see", null, "contains its trigger: i softens gweld")], ["don't ever wait", "don't ever wait to see"])],
   ["4 builds, at the dash and the commas.", "'galwch' is scene 1's 'galw' (call) as a command, like 'gynta' / 'cynta'.", "Chain 2 says 'if it'll be' because Welsh puts 'bydd' (will be) after 'os'; the full build says 'if it's hard to breathe'."]);
 
@@ -74,7 +74,7 @@ add("07", "SC21-F02-S01", "Os eith o'n waeth, neu os dach chi'n teimlo'n fyr eic
 
 add("08", "SC21-F02-S03", "Tri pheth.", "Three things.", [B("Tri pheth", "Three things", [P("tri pheth", "three things", null, "contains its trigger: tri changes peth to pheth")], [])]);
 add("09", "SC21-F02-S03", "Yn fyr eich gwynt yn ista'n llonydd.", "Breathless sitting still.",
-  [B("Yn fyr eich gwynt yn ista'n llonydd", "Breathless sitting still", [{ ...X.fyrGwynt, cy: "yn fyr eich gwynt" }, P("yn ista", "sitting"), P("'n llonydd", "still", "yn llonydd")], ["breathless sitting", "breathless sitting still"])]);
+  [B("Yn fyr eich gwynt yn ista'n llonydd", "Breathless sitting still", [{ ...X.fyrGwynt, cy: "yn fyr eich gwynt" }, P("yn ista'n llonydd", "sitting still", null, "kept whole: 'still' alone is scene 6's 'yn dal i'")], ["breathless sitting still"])]);
 add("10", "SC21-F02-S03", "Pesychu gwaed.", "Coughing up blood.",
   [B("Pesychu gwaed", "Coughing up blood", [P("pesychu", "coughing up"), P("gwaed", "blood")], ["coughing up blood"])],
   ["'gwaed' alone is new; scene 1 had it only inside 'pwysau gwaed chi'."]);
@@ -115,7 +115,7 @@ add("18", "SC21-F03-S03", "Gaddewch i mi y gwnewch chi.", "Promise me you will."
 
 add("19", "SC21-F03-S05", "Da iawn — gadwch iddi hi wneud.", "Good, let her.",
   [X.daIawn(),
-   B("gadwch iddi hi wneud", "let her do it", [P("gadwch iddi hi", "let her"), P("wneud", "do it", "gwneud", "met as 'wneud' after 'iddi hi'; introduced unmutated as 'gwneud'")], ["let her do it"])]);
+   B("gadwch iddi hi wneud", "let her do it", [P("gadwch iddi hi", "let her"), R("do", "wneud", "met as 'wneud' after 'iddi hi'")], ["let her do it"])]);
 add("20", "SC21-F03-S05", "Dyna bob dim gen i.", "That's everything from me.", [dynaBobDim()]);
 add("21", "SC21-F03-S05", "Unrhyw gwestiynau ola?", "Any last questions?",
   [B("Unrhyw gwestiynau ola?", "Any last questions?", [R("any"), X.gwestiynau, X.ola], ["any questions", "any last questions?"])]);

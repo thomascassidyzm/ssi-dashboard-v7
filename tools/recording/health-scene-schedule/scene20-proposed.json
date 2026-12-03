@@ -5,8 +5,20 @@
  "builtOn": [
   "scene1-approved.json",
   "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
   "scene7-proposed.json",
   "scene8-proposed.json",
+  "scene9-proposed.json",
+  "scene10-proposed.json",
+  "scene11-proposed.json",
+  "scene12-proposed.json",
+  "scene13-proposed.json",
+  "scene14-proposed.json",
+  "scene15-proposed.json",
+  "scene16-proposed.json",
   "scene17-proposed.json",
   "scene18-proposed.json",
   "scene19-proposed.json"
@@ -44,15 +56,17 @@
        "cy": "yn mynd i",
        "en": "going to",
        "intro": "The Welsh for going to is yn mynd i. Yn mynd i.",
-       "revisitOf": "17.01a",
-       "revisitScene": 17
+       "revisitOf": "4.01a",
+       "revisitScene": 4
       },
       {
        "cy": "roi",
        "en": "give",
        "introCy": "rhoi",
-       "note": "met as 'roi' after 'mynd i'; introduced unmutated as 'rhoi'",
-       "intro": "The Welsh for give is rhoi. Rhoi."
+       "intro": "The Welsh for give is rhoi. Rhoi.",
+       "revisitOf": "6.17b",
+       "revisitScene": 6,
+       "note": "met as 'roi' after 'mynd i'; introduced unmutated as 'rhoi'"
       },
       {
        "cy": "cwrs",
@@ -185,8 +199,8 @@
        "cy": "yn teimlo",
        "en": "feeling",
        "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
-       "revisitOf": "18.02b",
-       "revisitScene": 18
+       "revisitOf": "14.12a",
+       "revisitScene": 14
       },
       {
        "cy": "yn well",
@@ -281,8 +295,9 @@
       },
       {
        "cy": "ffôn",
-       "en": "phone",
-       "intro": "The Welsh for phone is ffôn. Ffôn."
+       "en": "a phone",
+       "note": "the noun; 'phone' (the verb) is scene 12's 'ffoniwch'",
+       "intro": "The Welsh for a phone is ffôn. Ffôn."
       }
      ],
      "chains": [
@@ -299,9 +314,10 @@
       {
        "cy": "os ydy o",
        "en": "if it's",
-       "intro": "The Welsh for if it's is os ydy o. Os ydy o.",
-       "revisitOf": "19.10b",
-       "revisitScene": 19
+       "introCy": "os ydy hi",
+       "intro": "The Welsh for if it's is os ydy hi. Os ydy hi.",
+       "revisitOf": "12.21a",
+       "revisitScene": 12
       },
       {
        "cy": "yn helpu",
@@ -344,7 +360,7 @@
    ],
    "notes": [
     "3 builds, split before 'os' and at the dash.",
-    "'os ydy o' is scene 19's 'if it's'."
+    "'os ydy o' is a surface form of scene 12's 'if it's' (os ydy hi)."
    ]
   },
   {
@@ -419,14 +435,17 @@
        "cy": "o",
        "en": "it",
        "intro": "The Welsh for it is o. O.",
-       "revisitOf": "7.13b",
-       "revisitScene": 7
+       "revisitOf": "5.14b",
+       "revisitScene": 5
       },
       {
        "cy": "yn barod",
        "en": "ready",
-       "note": "same Welsh as scene 7's 'already'",
-       "intro": "The Welsh for ready is yn barod. Yn barod."
+       "introCy": "barod",
+       "intro": "The Welsh for ready is barod. Barod.",
+       "revisitOf": "9.08a",
+       "revisitScene": 9,
+       "note": "met as 'barod' (scene 9)"
       },
       {
        "cy": "o fewn",
@@ -491,7 +510,9 @@
       {
        "cy": "un",
        "en": "one",
-       "intro": "The Welsh for one is un. Un."
+       "intro": "The Welsh for one is un. Un.",
+       "revisitOf": "12.02a",
+       "revisitScene": 12
       },
       {
        "cy": "ddwywaith y dydd",
@@ -554,8 +575,8 @@
        "cy": "yn teimlo",
        "en": "feeling",
        "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
-       "revisitOf": "18.02b",
-       "revisitScene": 18
+       "revisitOf": "14.12a",
+       "revisitScene": 14
       },
       {
        "cy": "yn well",
@@ -638,7 +659,9 @@
       {
        "cy": "yn waeth",
        "en": "worse",
-       "intro": "The Welsh for worse is yn waeth. Yn waeth."
+       "intro": "The Welsh for worse is yn waeth. Yn waeth.",
+       "revisitOf": "5.07a",
+       "revisitScene": 5
       }
      ],
      "chains": [
@@ -669,10 +692,10 @@
       {
        "cy": "wneith",
        "en": "will",
-       "introCy": "mi wneith",
-       "intro": "The Welsh for will is mi wneith. Mi wneith.",
-       "revisitOf": "18.11a",
-       "revisitScene": 18,
+       "introCy": "mi fydd",
+       "intro": "The Welsh for will is mi fydd. Mi fydd.",
+       "revisitOf": "4.04a",
+       "revisitScene": 4,
        "note": "said without 'mi'"
       },
       {
@@ -852,7 +875,9 @@
       {
        "cy": "un",
        "en": "one",
-       "intro": "The Welsh for one is un. Un."
+       "intro": "The Welsh for one is un. Un.",
+       "revisitOf": "12.02a",
+       "revisitScene": 12
       },
       {
        "cy": "ddwywaith y dydd",
@@ -917,8 +942,8 @@
        "cy": "yn teimlo",
        "en": "feeling",
        "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
-       "revisitOf": "18.02b",
-       "revisitScene": 18
+       "revisitOf": "14.12a",
+       "revisitScene": 14
       },
       {
        "cy": "yn well",
@@ -957,8 +982,11 @@
       {
        "cy": "cymrwch nhw",
        "en": "take them",
-       "note": "kept whole: 'take' alone is scene 1's 'cymryd'",
-       "intro": "The Welsh for take them is cymrwch nhw. Cymrwch nhw."
+       "introCy": "yn eu cymryd nhw",
+       "intro": "The Welsh for take them is yn eu cymryd nhw. Yn eu cymryd nhw.",
+       "revisitOf": "6.05a",
+       "revisitScene": 6,
+       "note": "the command form of scene 6's 'yn eu cymryd nhw'"
       },
       {
        "cy": "efo",
@@ -970,7 +998,9 @@
       {
        "cy": "bwyd",
        "en": "food",
-       "intro": "The Welsh for food is bwyd. Bwyd."
+       "intro": "The Welsh for food is bwyd. Bwyd.",
+       "revisitOf": "12.02a",
+       "revisitScene": 12
       }
      ],
      "chains": [
@@ -1038,7 +1068,9 @@
       {
        "cy": "yn dal i",
        "en": "still",
-       "intro": "The Welsh for still is yn dal i. Yn dal i."
+       "intro": "The Welsh for still is yn dal i. Yn dal i.",
+       "revisitOf": "6.12b",
+       "revisitScene": 6
       },
       {
        "cy": "eich ypsetio chi",
@@ -1072,8 +1104,8 @@
        "cy": "jesd",
        "en": "just",
        "intro": "The Welsh for just is jesd. Jesd.",
-       "revisitOf": "8.20b",
-       "revisitScene": 8
+       "revisitOf": "3.03a",
+       "revisitScene": 3
       },
       {
        "cy": "stopio",
@@ -1235,8 +1267,8 @@
        "cy": "yn teimlo",
        "en": "feeling",
        "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
-       "revisitOf": "18.02b",
-       "revisitScene": 18
+       "revisitOf": "14.12a",
+       "revisitScene": 14
       },
       {
        "cy": "yn well",
@@ -1285,7 +1317,10 @@
       {
        "cy": "bob tro",
        "en": "every time",
-       "intro": "The Welsh for every time is bob tro. Bob tro."
+       "introCy": "pob tro",
+       "intro": "The Welsh for every time is pob tro. Pob tro.",
+       "revisitOf": "6.12b",
+       "revisitScene": 6
       }
      ],
      "chains": [

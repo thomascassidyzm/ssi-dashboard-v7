@@ -50,13 +50,13 @@ add("03", "SC20-F01-S03", "Dyna fo'n union.", "That's it exactly.",
 
 add("04", "SC20-F01-S03", "Gosodwch larwm ar eich ffôn os ydy o'n helpu — brecwast a swper ydy'r ffordd hawdd o gofio.",
   "Set an alarm on your phone if it helps, breakfast and supper is the easy way to remember.",
-  [B("Gosodwch larwm ar eich ffôn", "Set an alarm on your phone", [P("gosodwch larwm", "set an alarm"), R("on"), R("your"), P("ffôn", "phone")],
+  [B("Gosodwch larwm ar eich ffôn", "Set an alarm on your phone", [P("gosodwch larwm", "set an alarm"), R("on"), R("your"), P("ffôn", "a phone", null, "the noun; 'phone' (the verb) is scene 12's 'ffoniwch'")],
      ["set an alarm on", "set an alarm on your", "set an alarm on your phone"]),
-   B("os ydy o'n helpu", "if it helps", [R("if it's"), P("yn helpu", "helps", null, "'help you' is scene 2's 'eich helpu chi'")], ["if it helps"]),
+   B("os ydy o'n helpu", "if it helps", [R("if it's", "os ydy o"), P("yn helpu", "helps", null, "'help you' is scene 2's 'eich helpu chi'")], ["if it helps"]),
    B("brecwast a swper ydy'r ffordd hawdd o gofio", "breakfast and supper is the easy way to remember",
      [P("brecwast a swper", "breakfast and supper"), P("ydy'r ffordd hawdd", "is the easy way"), P("o gofio", "of remembering", null, "contains its trigger: 'o' softens cofio; 'to remember' is scene 2's 'i'w cofio'")],
      ["breakfast and supper is the easy way", "breakfast and supper is the easy way to remember"])],
-  ["3 builds, split before 'os' and at the dash.", "'os ydy o' is scene 19's 'if it's'."]);
+  ["3 builds, split before 'os' and at the dash.", "'os ydy o' is a surface form of scene 12's 'if it's' (os ydy hi)."]);
 
 add("05", "SC20-F01-S05", "Mae'r presgripsiwn wedi mynd yn electronig at eich fferyllydd chi — mi fydd o'n barod o fewn yr awr.",
   "The prescription's gone electronically to your chemist, it'll be ready within the hour.",
@@ -65,7 +65,7 @@ add("05", "SC20-F01-S05", "Mae'r presgripsiwn wedi mynd yn electronig at eich ff
       P("at", "to", null, "the 'at' of sending to someone"), R("your"), X.chemist],
      ["the prescription's gone", "the prescription's gone electronically", "the prescription's gone electronically to", "the prescription's gone electronically to your", "the prescription's gone electronically to your chemist"]),
    B("mi fydd o'n barod o fewn yr awr", "it'll be ready within the hour",
-     [R("will be"), R("it"), P("yn barod", "ready", null, "same Welsh as scene 7's 'already'"), R("within"), X.hour],
+     [R("will be"), R("it"), R("ready", "yn barod", "met as 'barod' (scene 9)"), R("within"), X.hour],
      ["it'll be", "it'll be ready", "it'll be ready within", "it'll be ready within the hour"])],
   ["2 builds at the dash.", "'yn barod' is taught as 'ready' here; scene 7 met it as 'already'."]);
 
@@ -104,7 +104,7 @@ add("11", "SC20-F03-S01", "Cwrs o wrthfiotigau — un ddwywaith y dydd, a gorffe
   courseLine(), ["20.06 word for word: all 4 builds are revisits."]);
 
 add("12", "SC20-F03-S03", "Cymrwch nhw efo bwyd — mae hynny'n gwarchod y stumog.", "Take them with food, that protects the stomach.",
-  [B("Cymrwch nhw efo bwyd", "Take them with food", [P("cymrwch nhw", "take them", null, "kept whole: 'take' alone is scene 1's 'cymryd'"), R("with"), P("bwyd", "food")],
+  [B("Cymrwch nhw efo bwyd", "Take them with food", [R("take them", "cymrwch nhw", "the command form of scene 6's 'yn eu cymryd nhw'"), R("with"), P("bwyd", "food")],
      ["take them with", "take them with food"]),
    B("mae hynny'n gwarchod y stumog", "that protects the stomach",
      [P("mae hynny", "that is", null, "said 'mae hynny'n'"), P("yn gwarchod", "protecting"), P("y stumog", "the stomach")],
@@ -135,7 +135,7 @@ add("14", "SC20-F03-S05", "Mae 'na lot o bobl yn gneud — dyna'r peth mwya natu
   ["2 builds at the dash."]);
 
 add("15", "SC20-F03-S05", "Ond y cwrs llawn, bob tro.", "But the full course, every time.",
-  [B("Ond y cwrs llawn, bob tro", "But the full course, every time", [R("but"), P("y cwrs llawn", "the full course"), P("bob tro", "every time")],
+  [B("Ond y cwrs llawn, bob tro", "But the full course, every time", [R("but"), P("y cwrs llawn", "the full course"), R("every time", "bob tro")],
      ["but the full course", "but the full course, every time"])]);
 
 add("16", "SC20-F03-S05", "Cytuno?", "Agreed?",

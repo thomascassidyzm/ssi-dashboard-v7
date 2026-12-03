@@ -6,7 +6,11 @@
   "scene1-approved.json",
   "scene2-approved.json",
   "scene3-proposed.json",
-  "scene4-proposed.json"
+  "scene4-proposed.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json"
  ],
  "practisedSpeaker": "Nyrs Rhys",
  "status": "proposed",
@@ -518,8 +522,10 @@
       {
        "cy": "am funud",
        "en": "for a minute",
-       "note": "contains its trigger: am softens munud",
-       "intro": "The Welsh for for a minute is am funud. Am funud."
+       "intro": "The Welsh for for a minute is am funud. Am funud.",
+       "revisitOf": "7.05a",
+       "revisitScene": 7,
+       "note": "contains its trigger: am softens munud"
       }
      ],
      "chains": [
@@ -565,8 +571,10 @@
        "cy": "fod",
        "en": "be",
        "introCy": "bod",
-       "note": "met as 'fod' after the subject; introduced unmutated",
-       "intro": "The Welsh for be is bod. Bod."
+       "intro": "The Welsh for be is bod. Bod.",
+       "revisitOf": "7.14a",
+       "revisitScene": 7,
+       "note": "met as 'fod' after the subject; introduced unmutated"
       },
       {
        "cy": "yn sgil",
@@ -576,7 +584,9 @@
       {
        "cy": "y tabledi",
        "en": "the tablets",
-       "intro": "The Welsh for the tablets is y tabledi. Y tabledi."
+       "intro": "The Welsh for the tablets is y tabledi. Y tabledi.",
+       "revisitOf": "7.12d",
+       "revisitScene": 7
       }
      ],
      "chains": [
@@ -1111,8 +1121,10 @@
       {
        "cy": "da iawn chi",
        "en": "well done",
-       "note": "kept whole: an idiom ('very good you')",
-       "intro": "The Welsh for well done is da iawn chi. Da iawn chi."
+       "intro": "The Welsh for well done is da iawn chi. Da iawn chi.",
+       "revisitOf": "7.02b",
+       "revisitScene": 7,
+       "note": "kept whole: an idiom ('very good you')"
       }
      ],
      "chains": []

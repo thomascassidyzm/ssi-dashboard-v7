@@ -7,6 +7,10 @@
   "scene2-approved.json",
   "scene3-proposed.json",
   "scene4-proposed.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json",
   "scene9-proposed.json",
   "scene10-proposed.json",
   "scene11-proposed.json"
@@ -61,8 +65,9 @@
       {
        "cy": "moddion chi",
        "en": "medicine",
-       "note": "the chi goes with eich, as 'siart chi' (scene 11)",
-       "intro": "The Welsh for medicine is moddion chi. Moddion chi."
+       "introCy": "moddion",
+       "note": "the chi goes with eich, as 'siart chi' (scene 11); introduced as plain 'moddion'",
+       "intro": "The Welsh for medicine is moddion. Moddion."
       },
       {
        "cy": "i fynd",
@@ -229,8 +234,10 @@
       {
        "cy": "cyn i chi",
        "en": "before you",
-       "note": "the twin of 'cyn i mi' (scene 10)",
-       "intro": "The Welsh for before you is cyn i chi. Cyn i chi."
+       "intro": "The Welsh for before you is cyn i chi. Cyn i chi.",
+       "revisitOf": "7.19b",
+       "revisitScene": 7,
+       "note": "the twin of 'cyn i mi' (scene 10)"
       },
       {
        "cy": "fynd",
@@ -526,8 +533,9 @@
       {
        "cy": "moddion chi",
        "en": "medicine",
-       "note": "the chi goes with eich, as 'siart chi' (scene 11)",
-       "intro": "The Welsh for medicine is moddion chi. Moddion chi."
+       "introCy": "moddion",
+       "note": "the chi goes with eich, as 'siart chi' (scene 11); introduced as plain 'moddion'",
+       "intro": "The Welsh for medicine is moddion. Moddion."
       }
      ],
      "chains": [
@@ -952,8 +960,9 @@
       {
        "cy": "moddion chi",
        "en": "medicine",
-       "note": "the chi goes with eich, as 'siart chi' (scene 11)",
-       "intro": "The Welsh for medicine is moddion chi. Moddion chi."
+       "introCy": "moddion",
+       "note": "the chi goes with eich, as 'siart chi' (scene 11); introduced as plain 'moddion'",
+       "intro": "The Welsh for medicine is moddion. Moddion."
       },
       {
        "cy": "a",
@@ -1021,8 +1030,10 @@
       {
        "cy": "cyn i chi",
        "en": "before you",
-       "note": "the twin of 'cyn i mi' (scene 10)",
-       "intro": "The Welsh for before you is cyn i chi. Cyn i chi."
+       "intro": "The Welsh for before you is cyn i chi. Cyn i chi.",
+       "revisitOf": "7.19b",
+       "revisitScene": 7,
+       "note": "the twin of 'cyn i mi' (scene 10)"
       },
       {
        "cy": "fynd",
@@ -1118,8 +1129,10 @@
       {
        "cy": "yn fan'ma",
        "en": "right here",
-       "note": "'here' alone is yma (scene 1); fan'ma is the spot pointed at, the twin of fan'na",
-       "intro": "The Welsh for right here is yn fan'ma. Yn fan'ma."
+       "intro": "The Welsh for right here is yn fan'ma. Yn fan'ma.",
+       "revisitOf": "8.07a",
+       "revisitScene": 8,
+       "note": "'here' alone is yma (scene 1); fan'ma is the spot pointed at, the twin of fan'na"
       }
      ],
      "chains": [

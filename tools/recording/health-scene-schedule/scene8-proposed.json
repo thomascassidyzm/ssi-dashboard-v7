@@ -5,6 +5,10 @@
  "builtOn": [
   "scene1-approved.json",
   "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
   "scene7-proposed.json"
  ],
  "practisedSpeaker": "Nyrs Rhys",
@@ -49,13 +53,17 @@
       {
        "cy": "fasach chi",
        "en": "would you",
-       "intro": "The Welsh for would you is fasach chi. Fasach chi."
+       "intro": "The Welsh for would you is fasach chi. Fasach chi.",
+       "revisitOf": "5.03a",
+       "revisitScene": 5
       },
       {
        "cy": "yn licio",
        "en": "like",
-       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'",
-       "intro": "The Welsh for like is yn licio. Yn licio."
+       "intro": "The Welsh for like is yn licio. Yn licio.",
+       "revisitOf": "5.03a",
+       "revisitScene": 5,
+       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'"
       },
       {
        "cy": "i ginio",
@@ -81,23 +89,13 @@
        "intro": "The Welsh for the chicken is y cyw iâr. Y cyw iâr."
       },
       {
-       "cy": "'ta",
-       "en": "or",
-       "note": "said ''ta'r cawl'",
-       "intro": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
-       "glossCall": {
-        "proposed": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
-        "why": "'ta was met as 'then' (scene 2); here it is the 'or' of a choice between two things"
-       }
-      },
-      {
-       "cy": "y cawl",
-       "en": "the soup",
-       "intro": "The Welsh for the soup is y cawl. Y cawl."
+       "cy": "'ta'r cawl",
+       "en": "or the soup",
+       "note": "kept whole: 'or' alone is scene 3's 'neu'; ''ta' (scene 2's 'then') is the 'or' of a choice between two things",
+       "intro": "The Welsh for or the soup is 'ta'r cawl. 'ta'r cawl."
       }
      ],
      "chains": [
-      "the chicken or",
       "the chicken or the soup?"
      ]
     }
@@ -248,7 +246,9 @@
       {
        "cy": "i lawr",
        "en": "down",
-       "intro": "The Welsh for down is i lawr. I lawr."
+       "intro": "The Welsh for down is i lawr. I lawr.",
+       "revisitOf": "3.19a",
+       "revisitScene": 3
       }
      ],
      "chains": [
@@ -488,13 +488,17 @@
       {
        "cy": "fasach chi",
        "en": "would you",
-       "intro": "The Welsh for would you is fasach chi. Fasach chi."
+       "intro": "The Welsh for would you is fasach chi. Fasach chi.",
+       "revisitOf": "5.03a",
+       "revisitScene": 5
       },
       {
        "cy": "yn licio",
        "en": "like",
-       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'",
-       "intro": "The Welsh for like is yn licio. Yn licio."
+       "intro": "The Welsh for like is yn licio. Yn licio.",
+       "revisitOf": "5.03a",
+       "revisitScene": 5,
+       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'"
       },
       {
        "cy": "i ginio",
@@ -522,23 +526,13 @@
        "intro": "The Welsh for the chicken is y cyw iâr. Y cyw iâr."
       },
       {
-       "cy": "'ta",
-       "en": "or",
-       "note": "said ''ta'r cawl'",
-       "intro": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
-       "glossCall": {
-        "proposed": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
-        "why": "'ta was met as 'then' (scene 2); here it is the 'or' of a choice between two things"
-       }
-      },
-      {
-       "cy": "y cawl",
-       "en": "the soup",
-       "intro": "The Welsh for the soup is y cawl. Y cawl."
+       "cy": "'ta'r cawl",
+       "en": "or the soup",
+       "note": "kept whole: 'or' alone is scene 3's 'neu'; ''ta' (scene 2's 'then') is the 'or' of a choice between two things",
+       "intro": "The Welsh for or the soup is 'ta'r cawl. 'ta'r cawl."
       }
      ],
      "chains": [
-      "the chicken or",
       "the chicken or the soup?"
      ],
      "duplicateOf": "8.01b",
@@ -564,7 +558,9 @@
       {
        "cy": "gadwch i mi",
        "en": "let me",
-       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi."
+       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi.",
+       "revisitOf": "4.16a",
+       "revisitScene": 4
       },
       {
        "cy": "tsiecio",
@@ -715,8 +711,8 @@
        "cy": "am",
        "en": "about",
        "intro": "The Welsh for about is am. Am.",
-       "revisitOf": "7.19a",
-       "revisitScene": 7
+       "revisitOf": "5.18c",
+       "revisitScene": 5
       },
       {
        "cy": "y llefrith",
@@ -926,13 +922,17 @@
       {
        "cy": "fasach chi",
        "en": "would you",
-       "intro": "The Welsh for would you is fasach chi. Fasach chi."
+       "intro": "The Welsh for would you is fasach chi. Fasach chi.",
+       "revisitOf": "5.03a",
+       "revisitScene": 5
       },
       {
        "cy": "yn licio",
        "en": "like",
-       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'",
-       "intro": "The Welsh for like is yn licio. Yn licio."
+       "intro": "The Welsh for like is yn licio. Yn licio.",
+       "revisitOf": "5.03a",
+       "revisitScene": 5,
+       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'"
       },
       {
        "cy": "i ginio",
@@ -960,23 +960,13 @@
        "intro": "The Welsh for the chicken is y cyw iâr. Y cyw iâr."
       },
       {
-       "cy": "'ta",
-       "en": "or",
-       "note": "said ''ta'r cawl'",
-       "intro": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
-       "glossCall": {
-        "proposed": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
-        "why": "'ta was met as 'then' (scene 2); here it is the 'or' of a choice between two things"
-       }
-      },
-      {
-       "cy": "y cawl",
-       "en": "the soup",
-       "intro": "The Welsh for the soup is y cawl. Y cawl."
+       "cy": "'ta'r cawl",
+       "en": "or the soup",
+       "note": "kept whole: 'or' alone is scene 3's 'neu'; ''ta' (scene 2's 'then') is the 'or' of a choice between two things",
+       "intro": "The Welsh for or the soup is 'ta'r cawl. 'ta'r cawl."
       }
      ],
      "chains": [
-      "the chicken or",
       "the chicken or the soup?"
      ],
      "duplicateOf": "8.01b",
@@ -1042,8 +1032,10 @@
        "cy": "ddechreuodd",
        "en": "started",
        "introCy": "dechreuodd",
-       "note": "met as 'ddechreuodd' after 'pryd'; introduced unmutated as 'dechreuodd'",
-       "intro": "The Welsh for started is dechreuodd. Dechreuodd."
+       "intro": "The Welsh for started is dechreuodd. Dechreuodd.",
+       "revisitOf": "6.10a",
+       "revisitScene": 6,
+       "note": "met as 'ddechreuodd' after 'pryd'; introduced unmutated as 'dechreuodd'"
       },
       {
        "cy": "y salwch",
@@ -1083,7 +1075,9 @@
       {
        "cy": "nôl",
        "en": "fetch",
-       "intro": "The Welsh for fetch is nôl. Nôl."
+       "intro": "The Welsh for fetch is nôl. Nôl.",
+       "revisitOf": "5.05a",
+       "revisitScene": 5
       },
       {
        "cy": "rhywbeth",
@@ -1212,7 +1206,9 @@
       {
        "cy": "wedyn",
        "en": "after that",
-       "intro": "The Welsh for after that is wedyn. Wedyn."
+       "intro": "The Welsh for after that is wedyn. Wedyn.",
+       "revisitOf": "4.04b",
+       "revisitScene": 4
       },
       {
        "cy": "y tost",
@@ -1266,7 +1262,9 @@
       {
        "cy": "jesd",
        "en": "just",
-       "intro": "The Welsh for just is jesd. Jesd."
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3
       },
       {
        "cy": "fel ei fod o'n gwybod",

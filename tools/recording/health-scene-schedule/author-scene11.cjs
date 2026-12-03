@@ -18,8 +18,8 @@ const nilByMouth = () => B("Dim byd i'w fwyta nac i'w yfed ar ôl hanner nos", "
   ["nothing to eat", "nothing to eat or", "nothing to eat or drink", "nothing to eat or drink after", "nothing to eat or drink after midnight"]);
 const fetchYou = () => B("Mi ddôn nhw i'ch nôl chi tua naw", "They'll come to fetch you about nine",
   [Q("mi ddôn nhw", "they'll come", null, "contains its trigger: mi softens dôn"), Q("i'ch nôl chi", "to fetch you", null, "scene 10's nôl (fetch); eich … chi wraps round it"),
-   Q("tua", "about", null, "'about it' is 'amdano fo' (scene 3); tua is about with a time or number"), Q("naw", "nine")],
-  ["they'll come to fetch you", "they'll come to fetch you about", "they'll come to fetch you about nine"]);
+   Q("tua naw", "about nine", null, "kept whole: 'about' alone is scene 5's 'am'; tua is 'about' with a time or number")],
+  ["they'll come to fetch you", "they'll come to fetch you about nine"]);
 const gown = () => Q("y ŵn 'ma", "this gown", "y gŵn 'ma", "met as 'r ŵn 'ma (gŵn softened after y); introduced as 'y gŵn 'ma'");
 const onYou = (cy) => { const p = Q("amdanoch", "on you", "amdanoch chi", "met without the chi first; introduced as 'amdanoch chi'"); return cy === p.cy ? p : { ...p, cy }; };
 const morning = () => Q("yn y bore", "in the morning");
@@ -62,7 +62,7 @@ add("07", "SC11-F01-S05", "Unrhyw bryderon yn y nos, canwch y gloch — mae'r st
      ["any worries", "any worries in the night", "any worries in the night, ring", "any worries in the night, ring the bell"]),
    B("mae'r staff nos yn gwybod y cwbl am fory", "the night staff know all about tomorrow",
      [Q("mae'r staff nos", "the night staff are", null, "kept whole like 'mae'r bobl' (the people are)"), Q("yn gwybod", "knowing"),
-      Q("y cwbl", "all", null, "'y cwbl': the whole lot"), Q("am fory", "about tomorrow", null, "contains its trigger: am softens yfory, said fory")],
+      Q("y cwbl", "the lot", null, "'all' alone is scene 8's 'i gyd'; 'y cwbl' is the whole lot"), Q("am fory", "about tomorrow", null, "contains its trigger: am softens yfory, said fory")],
      ["the night staff know", "the night staff know all", "the night staff know all about tomorrow"])],
   ["2 builds at the dash."]);
 
@@ -75,7 +75,7 @@ add("11", "SC11-F02-S03", "Mae rhai tabledi dach chi'n dal i'w cymryd efo llymai
   "Some tablets you still take with a little sip of water, and some we hold back.",
   [B("Mae rhai tabledi dach chi'n dal i'w cymryd", "Some tablets you still take",
      [Q("mae rhai tabledi", "some tablets", null, "kept whole like 'mae'r bobl': 'mae' has no English here"), R("you are"),
-      Q("yn dal", "still", null, "said 'chi'n dal'"), Q("i'w cymryd", "to take", null, "i'w (them) before cymryd (take)")],
+      R("still", "yn dal", "scene 6's 'yn dal i', here before i'w (to … them); said 'chi'n dal'"), Q("i'w cymryd", "to take", null, "i'w (them) before cymryd (take)")],
      ["some tablets you", "some tablets you still", "some tablets you still take"]),
    B("efo llymaid bach o ddŵr", "with a little sip of water",
      [R("with"), Q("llymaid bach", "a little sip"), Q("o ddŵr", "of water", null, "contains its trigger: o softens dŵr")],
@@ -91,7 +91,7 @@ add("12", "SC11-F02-S03", "Mi wna i tsiecio'ch siart chi efo'r doctor heno ac ys
       Q("efo'r doctor", "with the doctor"), R("tonight")],
      ["I'll check", "I'll check your", "I'll check your chart", "I'll check your chart with the doctor", "I'll check your chart with the doctor tonight"]),
    B("ac ysgrifennu'r cwbl i lawr i chi", "and write it all down for you",
-     [R("and"), R("write", "ysgrifennu", "the pod says 'ysgrifennu' here; scene 3 taught 'sgwennu' (see the pod-text flag)"), Q("y cwbl", "all"), R("down"), R("you")],
+     [R("and"), R("write", "ysgrifennu", "the pod says 'ysgrifennu' here; scene 3 taught 'sgwennu' (see the pod-text flag)"), Q("y cwbl", "the lot"), R("down"), R("you")],
      ["and write", "and write it all", "and write it all down", "and write it all down for you"]),
    B("fel nad oes 'na ddyfalu yn y bore", "so there's no guessing in the morning",
      [Q("fel nad oes 'na", "so there's no", null, "kept whole"), Q("ddyfalu", "guessing", "dyfalu", "met as 'ddyfalu' after 'na; introduced unmutated"), morning()],
@@ -118,7 +118,7 @@ add("14", "SC11-F03-S01", "Dim byd i'w fwyta nac i'w yfed ar ôl hanner nos, ac 
 
 add("15", "SC11-F03-S03", "Mi fyddwch chi'n cysgu drwy'r cwbl, ac mi fydd rhywun efo chi bob munud.", "You'll be asleep through it all, and someone will be with you every minute.",
   [B("Mi fyddwch chi'n cysgu drwy'r cwbl", "You'll be asleep through it all",
-     [youllBe(), Q("yn cysgu", "asleep", null, "said 'chi'n cysgu'; scene 3's cysgu (sleep)"), R("through"), Q("y cwbl", "all")],
+     [youllBe(), Q("yn cysgu", "asleep", null, "said 'chi'n cysgu'; scene 3's cysgu (sleep)"), R("through"), Q("y cwbl", "the lot")],
      ["you'll be asleep", "you'll be asleep through", "you'll be asleep through it all"]),
    B("ac mi fydd rhywun efo chi bob munud", "and someone will be with you every minute",
      [R("and"), Q("mi fydd rhywun", "someone will be", null, "kept whole: 'someone' alone is scene 1's 'ar rywun'"), R("with you"),

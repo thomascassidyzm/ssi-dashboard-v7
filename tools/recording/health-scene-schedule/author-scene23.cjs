@@ -18,7 +18,7 @@ const X = {
     ["if is", "if today's scan is", "if today's scan is clear"]),
   arhoswch: () => B("ac os arhoswch chi mor dda â hyn dros nos", "and if you stay this well overnight", [R("and if"), P("arhoswch chi", "you stay", "aros", "scene 1's 'aros' (stay), in its 'you will' form"), P("mor dda â hyn", "this well", null, "literally 'as good as this'"), P("dros nos", "overnight")],
     ["and if you stay", "and if you stay this well", "and if you stay this well overnight"]),
-  ddoI: () => B("Mi ddo i'n ôl atoch chi fy hun", "I'll come back to you myself", [P("mi ddo i'n ôl", "I'll come back"), P("atoch chi", "to you"), P("fy hun", "myself")], ["I'll come back to you", "I'll come back to you myself"]),
+  ddoI: () => B("Mi ddo i'n ôl atoch chi fy hun", "I'll come back to you myself", [P("mi ddo i'n ôl atoch chi", "I'll come back to you", null, "kept whole: 'to you' alone is scene 18's 'wrthach chi'"), P("fy hun", "myself")], ["I'll come back to you myself"]),
 };
 
 add("01", "SC23-F01-S01", "Bore da — sut dach chi'n teimlo heddiw?", "Good morning, how are you feeling today?",
@@ -28,7 +28,7 @@ add("02", "SC23-F01-S01", "Sut wnaethoch chi gysgu?", "How did you sleep?",
 add("03", "SC23-F01-S01", "Unrhyw boen dros nos?", "Any pain overnight?", [X.poen()]);
 
 add("04", "SC23-F01-S03", "Ardderchog — ac mae'ch brest chi'n swnio'n lot gwell hefyd.", "Excellent, and your chest sounds a lot better too.",
-  [B("Ardderchog", "Excellent", [P("ardderchog", "excellent")], []),
+  [B("Ardderchog", "Excellent", [P("ardderchog", "superb", null, "'excellent' is scene 3's 'campus'")], []),
    B("ac mae'ch brest chi'n swnio'n lot gwell hefyd", "and your chest sounds a lot better too", [R("and", "ac"), P("mae'ch brest chi", "your chest"), P("'n swnio", "sounds", "yn swnio"), P("'n lot gwell", "a lot better", "yn lot gwell"), P("hefyd", "too")],
     ["and your chest", "and your chest sounds", "and your chest sounds a lot better", "and your chest sounds a lot better too"])],
   ["2 builds at the dash."]);

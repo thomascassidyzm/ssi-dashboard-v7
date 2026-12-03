@@ -7,7 +7,6 @@ const A = require("./scene-lib.cjs").scene(8);
 const { P, R, B, add, flag } = A;
 
 const GLOSS = {
-  "or|'ta": ["when you're offering a choice", "'ta was met as 'then' (scene 2); here it is the 'or' of a choice between two things"],
 };
 const glossOffer = {};
 
@@ -16,15 +15,14 @@ const X = {
   like: P("yn licio", "like", null, "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'"),
   forLunch: P("i ginio", "for lunch", null, "contains its trigger: 'i' softens cinio"),
   theChicken: P("y cyw iâr", "the chicken"),
-  or: P("'ta", "or", null, "said ''ta'r cawl'"),
-  theSoup: P("y cawl", "the soup"),
+  orTheSoup: P("'ta'r cawl", "or the soup", null, "kept whole: 'or' alone is scene 3's 'neu'; ''ta' (scene 2's 'then') is the 'or' of a choice between two things"),
   chickenItIs: P("cyw iâr amdani", "chicken it is"),
   thatIts: P("ei fod o", "that it's"),
 };
 const lunchQ = () => [
   B("Be fasach chi'n licio i ginio", "What would you like for lunch", [R("what"), X.wouldYou, X.like, X.forLunch],
     ["what would you", "what would you like", "what would you like for lunch"]),
-  B("y cyw iâr 'ta'r cawl?", "the chicken or the soup?", [X.theChicken, X.or, X.theSoup], ["the chicken or", "the chicken or the soup?"]),
+  B("y cyw iâr 'ta'r cawl?", "the chicken or the soup?", [X.theChicken, X.orTheSoup], ["the chicken or the soup?"]),
 ];
 const lunchNotes = ["2 builds at the dash.",
   "'would you like' as one piece is scene 2's 'liciech chi'; this longer 'fasach chi'n licio' is taught as 'would you' + 'like' so no piece shares its English. The chain 'what would you like' can be answered either way, and both are right.",

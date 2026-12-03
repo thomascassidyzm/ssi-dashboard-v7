@@ -7,6 +7,10 @@
   "scene2-approved.json",
   "scene3-proposed.json",
   "scene4-proposed.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json",
   "scene9-proposed.json",
   "scene10-proposed.json"
  ],
@@ -108,20 +112,14 @@
        "intro": "The Welsh for to fetch you is i'ch nôl chi. I'ch nôl chi."
       },
       {
-       "cy": "tua",
-       "en": "about",
-       "note": "'about it' is 'amdano fo' (scene 3); tua is about with a time or number",
-       "intro": "The Welsh for about is tua. Tua."
-      },
-      {
-       "cy": "naw",
-       "en": "nine",
-       "intro": "The Welsh for nine is naw. Naw."
+       "cy": "tua naw",
+       "en": "about nine",
+       "note": "kept whole: 'about' alone is scene 5's 'am'; tua is 'about' with a time or number",
+       "intro": "The Welsh for about nine is tua naw. Tua naw."
       }
      ],
      "chains": [
       "they'll come to fetch you",
-      "they'll come to fetch you about",
       "they'll come to fetch you about nine"
      ]
     }
@@ -192,7 +190,9 @@
       {
        "cy": "rhoi",
        "en": "put",
-       "intro": "The Welsh for put is rhoi. Rhoi."
+       "intro": "The Welsh for put is rhoi. Rhoi.",
+       "revisitOf": "8.04a",
+       "revisitScene": 8
       },
       {
        "cy": "y ŵn 'ma",
@@ -469,9 +469,9 @@
       },
       {
        "cy": "y cwbl",
-       "en": "all",
-       "note": "'y cwbl': the whole lot",
-       "intro": "The Welsh for all is y cwbl. Y cwbl."
+       "en": "the lot",
+       "note": "'all' alone is scene 8's 'i gyd'; 'y cwbl' is the whole lot",
+       "intro": "The Welsh for the lot is y cwbl. Y cwbl."
       },
       {
        "cy": "am fory",
@@ -580,20 +580,14 @@
        "intro": "The Welsh for to fetch you is i'ch nôl chi. I'ch nôl chi."
       },
       {
-       "cy": "tua",
-       "en": "about",
-       "note": "'about it' is 'amdano fo' (scene 3); tua is about with a time or number",
-       "intro": "The Welsh for about is tua. Tua."
-      },
-      {
-       "cy": "naw",
-       "en": "nine",
-       "intro": "The Welsh for nine is naw. Naw."
+       "cy": "tua naw",
+       "en": "about nine",
+       "note": "kept whole: 'about' alone is scene 5's 'am'; tua is 'about' with a time or number",
+       "intro": "The Welsh for about nine is tua naw. Tua naw."
       }
      ],
      "chains": [
       "they'll come to fetch you",
-      "they'll come to fetch you about",
       "they'll come to fetch you about nine"
      ],
      "duplicateOf": "11.02a",
@@ -664,8 +658,11 @@
       {
        "cy": "yn dal",
        "en": "still",
-       "note": "said 'chi'n dal'",
-       "intro": "The Welsh for still is yn dal. Yn dal."
+       "introCy": "yn dal i",
+       "intro": "The Welsh for still is yn dal i. Yn dal i.",
+       "revisitOf": "6.12b",
+       "revisitScene": 6,
+       "note": "scene 6's 'yn dal i', here before i'w (to … them); said 'chi'n dal'"
       },
       {
        "cy": "i'w cymryd",
@@ -787,7 +784,9 @@
       {
        "cy": "efo'r doctor",
        "en": "with the doctor",
-       "intro": "The Welsh for with the doctor is efo'r doctor. Efo'r doctor."
+       "intro": "The Welsh for with the doctor is efo'r doctor. Efo'r doctor.",
+       "revisitOf": "5.18b",
+       "revisitScene": 5
       },
       {
        "cy": "heno",
@@ -828,9 +827,9 @@
       },
       {
        "cy": "y cwbl",
-       "en": "all",
-       "note": "'y cwbl': the whole lot",
-       "intro": "The Welsh for all is y cwbl. Y cwbl."
+       "en": "the lot",
+       "note": "'all' alone is scene 8's 'i gyd'; 'y cwbl' is the whole lot",
+       "intro": "The Welsh for the lot is y cwbl. Y cwbl."
       },
       {
        "cy": "i lawr",
@@ -1116,9 +1115,9 @@
       },
       {
        "cy": "y cwbl",
-       "en": "all",
-       "note": "'y cwbl': the whole lot",
-       "intro": "The Welsh for all is y cwbl. Y cwbl."
+       "en": "the lot",
+       "note": "'all' alone is scene 8's 'i gyd'; 'y cwbl' is the whole lot",
+       "intro": "The Welsh for the lot is y cwbl. Y cwbl."
       }
      ],
      "chains": [
@@ -1279,8 +1278,10 @@
       {
        "cy": "yn cadw golwg",
        "en": "keeping an eye",
-       "note": "kept whole: an idiom ('keeping a look')",
-       "intro": "The Welsh for keeping an eye is yn cadw golwg. Yn cadw golwg."
+       "intro": "The Welsh for keeping an eye is yn cadw golwg. Yn cadw golwg.",
+       "revisitOf": "7.14b",
+       "revisitScene": 7,
+       "note": "kept whole: an idiom ('keeping a look')"
       },
       {
        "cy": "arnoch chi",

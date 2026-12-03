@@ -4,7 +4,9 @@
  "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
  "builtOn": [
   "scene1-approved.json",
-  "scene2-approved.json"
+  "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json"
  ],
  "practisedSpeaker": "Nyrs Rhys",
  "status": "proposed",
@@ -44,8 +46,9 @@
       {
        "cy": "poen chi",
        "en": "pain",
+       "introCy": "poen",
        "note": "the chi at the end goes with eich, so it isn't said in English (as 'manylion chi')",
-       "intro": "The Welsh for pain is poen chi. Poen chi."
+       "intro": "The Welsh for pain is poen. Poen."
       },
       {
        "cy": "ar y funud",
@@ -358,8 +361,10 @@
       {
        "cy": "yn ôl",
        "en": "back",
-       "note": "said 'i'n ôl' after 'mi fydda i' (vowel + yn contracts)",
-       "intro": "The Welsh for back is yn ôl. Yn ôl."
+       "intro": "The Welsh for back is yn ôl. Yn ôl.",
+       "revisitOf": "4.12a",
+       "revisitScene": 4,
+       "note": "said 'i'n ôl' after 'mi fydda i' (vowel + yn contracts)"
       },
       {
        "cy": "mewn pum munud",
@@ -427,7 +432,9 @@
       {
        "cy": "cyn hynny",
        "en": "before then",
-       "intro": "The Welsh for before then is cyn hynny. Cyn hynny."
+       "intro": "The Welsh for before then is cyn hynny. Cyn hynny.",
+       "revisitOf": "3.13b",
+       "revisitScene": 3
       }
      ],
      "chains": [
@@ -444,13 +451,17 @@
       {
        "cy": "pwyswch",
        "en": "press",
-       "intro": "The Welsh for press is pwyswch. Pwyswch."
+       "intro": "The Welsh for press is pwyswch. Pwyswch.",
+       "revisitOf": "3.15a",
+       "revisitScene": 3
       },
       {
        "cy": "y gloch",
        "en": "the bell",
-       "note": "contains its trigger: 'y' softens cloch (feminine)",
-       "intro": "The Welsh for the bell is y gloch. Y gloch."
+       "intro": "The Welsh for the bell is y gloch. Y gloch.",
+       "revisitOf": "3.13b",
+       "revisitScene": 3,
+       "note": "contains its trigger: 'y' softens cloch (feminine)"
       },
       {
        "cy": "yn syth",
@@ -496,8 +507,9 @@
       {
        "cy": "poen chi",
        "en": "pain",
+       "introCy": "poen",
        "note": "the chi at the end goes with eich, so it isn't said in English (as 'manylion chi')",
-       "intro": "The Welsh for pain is poen chi. Poen chi."
+       "intro": "The Welsh for pain is poen. Poen."
       },
       {
        "cy": "rŵan",
@@ -626,7 +638,9 @@
       {
        "cy": "gadwch i mi",
        "en": "let me",
-       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi."
+       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi.",
+       "revisitOf": "4.16a",
+       "revisitScene": 4
       },
       {
        "cy": "ofyn",
@@ -936,8 +950,9 @@
       {
        "cy": "poen chi",
        "en": "pain",
+       "introCy": "poen",
        "note": "the chi at the end goes with eich, so it isn't said in English (as 'manylion chi')",
-       "intro": "The Welsh for pain is poen chi. Poen chi."
+       "intro": "The Welsh for pain is poen. Poen."
       },
       {
        "cy": "ar y funud",
@@ -1292,8 +1307,10 @@
       {
        "cy": "yn ôl",
        "en": "back",
-       "note": "said 'i'n ôl' after 'mi fydda i' (vowel + yn contracts)",
-       "intro": "The Welsh for back is yn ôl. Yn ôl."
+       "intro": "The Welsh for back is yn ôl. Yn ôl.",
+       "revisitOf": "4.12a",
+       "revisitScene": 4,
+       "note": "said 'i'n ôl' after 'mi fydda i' (vowel + yn contracts)"
       },
       {
        "cy": "toc",

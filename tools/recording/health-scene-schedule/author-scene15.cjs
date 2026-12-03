@@ -105,7 +105,7 @@ add("15", "SC15-F02-S05", "Oes 'na fod colli pwysau, unrhyw wres, chwysu yn y no
   [B("colli pwysau, unrhyw wres", "losing weight, any fever",
      [P("colli pwysau", "losing weight"), R("any"), P("wres", "fever", "gwres", "met as 'wres' after 'unrhyw'; introduced unmutated")],
      ["losing weight, any", "losing weight, any fever"]),
-   B("chwysu yn y nos", "sweating at night", [P("chwysu", "sweating"), P("yn y nos", "at night")], ["sweating at night"])],
+   B("chwysu yn y nos", "sweating at night", [P("chwysu", "sweating"), R("in the night")], ["sweating at night"])],
   ["2 builds at the second comma.", "'Oes 'na fod' is left out of the builds until the pod line is fixed (see the pod-text note)."]);
 flag("pod-text", "SC15-F02-S05", "'Oes 'na fod colli pwysau' doesn't read right (a word missing). Proposed: 'Ydach chi wedi colli pwysau, wedi cael unrhyw wres, chwysu yn y nos?' or 'Oes 'na golli pwysau wedi bod …'. Its builds leave 'Oes 'na fod' out until it is fixed; a fix needs a re-record.");
 

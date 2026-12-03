@@ -9,11 +9,11 @@ const GLOSS = {};
 const glossOffer = {};
 
 const X = {
-  bobDimNormal: () => B("Mae bob dim yn edrych yn normal", "Everything looks normal", [P("mae bob dim yn edrych", "everything looks", null, "'bob dim' is scene 1's pob dim, softened as spoken after mae"), P("yn normal", "normal")], ["everything looks normal"]),
-  siwgr: () => B("roedd eich siwgr gwaed chi braidd yn uchel", "your blood sugar was a bit high", [P("roedd", "was"), P("eich siwgr gwaed chi", "your blood sugar", null, "like scene 1's 'pwysau gwaed chi': eich … chi wraps the noun"), P("braidd", "a bit"), P("yn uchel", "high")],
+  bobDimNormal: () => B("Mae bob dim yn edrych yn normal", "Everything looks normal", [P("mae bob dim yn edrych", "everything looks", null, "'bob dim' is scene 1's pob dim, softened as spoken after mae"), R("normal", "yn normal")], ["everything looks normal"]),
+  siwgr: () => B("roedd eich siwgr gwaed chi braidd yn uchel", "your blood sugar was a bit high", [P("roedd", "was"), P("eich siwgr gwaed chi", "your blood sugar", null, "like scene 1's 'pwysau gwaed chi': eich … chi wraps the noun"), P("braidd", "rather", null, "'a bit' is scene 4's 'rhywfaint'"), P("yn uchel", "high")],
     ["your blood sugar was", "your blood sugar was a bit", "your blood sugar was a bit high"]),
   cadwGolwg: P("dewch i ni gadw golwg", "let's keep an eye", null, "kept whole: the pod says 'dewch i ni', and scene 1 teaches 'let's' alone as 'gadewch i ni' (see the flag); 'gadw' is cadw softened after 'i ni'"),
-  rhanFwya: () => B("mae'r rhan fwya o bobl ar y cam yma yn gneud", "most people at this stage do", [P("mae'r rhan fwya o bobl", "most people"), P("ar y cam yma", "at this stage"), P("yn gneud", "do", null, "short answer 'do', from gneud")],
+  rhanFwya: () => B("mae'r rhan fwya o bobl ar y cam yma yn gneud", "most people at this stage do", [P("mae'r rhan fwya o bobl", "most people"), P("ar y cam yma", "at this stage"), R("do", "yn gneud", "short answer 'do'")],
     ["most people at this stage", "most people at this stage do"]),
   torrwch: () => B("Torrwch y diodydd melys gynta", "Cut the sugary drinks first", [P("torrwch", "cut"), P("y diodydd melys", "the sugary drinks"), R("first", "gynta")], ["cut the sugary drinks", "cut the sugary drinks first"]),
   ailBrofi: () => B("ac mi wnawn ni ail-brofi ymhen tri mis", "and we'll re-test in three months", [R("and", "ac"), P("mi wnawn ni", "we'll"), P("ail-brofi", "re-test"), P("ymhen tri mis", "in three months", null, "ymhen = in (a time from now)")],
@@ -22,9 +22,9 @@ const X = {
 const ond = () => R("but");
 
 add("01", "SC22-F01-S01", "Mae'ch canlyniadau chi wedi dod yn ôl, ac mae'n dda gen i ddeud bod bob dim yn edrych yn normal.", "Your results have come back, and I'm pleased to say everything looks normal.",
-  [B("Mae'ch canlyniadau chi wedi dod yn ôl", "Your results have come back", [P("mae'ch canlyniadau chi", "your results"), P("wedi", "have", null, "wedi = have (done)"), P("dod yn ôl", "come back")], ["your results have", "your results have come back"]),
+  [B("Mae'ch canlyniadau chi wedi dod yn ôl", "Your results have come back", [P("mae'ch canlyniadau chi", "your results"), P("wedi dod yn ôl", "have come back", null, "kept whole: wedi = have (done)")], ["your results have come back"]),
    B("ac mae'n dda gen i ddeud", "and I'm pleased to say", [R("and", "ac"), P("mae'n dda gen i", "I'm pleased", null, "literally 'it is good with me'"), R("say", "ddeud", "deud softened after 'gen i'")], ["and I'm pleased", "and I'm pleased to say"]),
-   B("bod bob dim yn edrych yn normal", "that everything looks normal", [P("bod bob dim", "that everything"), P("yn edrych", "looks"), P("yn normal", "normal")], ["that everything looks", "that everything looks normal"])],
+   B("bod bob dim yn edrych yn normal", "that everything looks normal", [P("bod bob dim", "that everything"), P("yn edrych", "looks"), R("normal", "yn normal")], ["that everything looks", "that everything looks normal"])],
   ["3 builds, at the comma and after 'ddeud'."]);
 add("02", "SC22-F01-S01", "Roedd eich siwgr gwaed chi braidd yn uchel, felly dewch i ni gadw golwg ar hynny.", "Your blood sugar was a bit high, so let's keep an eye on that.",
   [X.siwgr(),
@@ -51,7 +51,7 @@ add("06", "SC22-F01-S05", "Torrwch y diodydd melys gynta — dyna'r fuddugoliaet
   ["3 builds, at each dash.", "'gynta' is scene 1's 'first' (cynta), met softened as in scene 1."]);
 
 add("07", "SC22-F02-S01", "Mae bob dim yn edrych yn normal, ond roedd eich siwgr gwaed chi braidd yn uchel.", "Everything looks normal, but your blood sugar was a bit high.",
-  [X.bobDimNormal(), B("ond roedd eich siwgr gwaed chi braidd yn uchel", "but your blood sugar was a bit high", [ond(), P("roedd", "was"), P("eich siwgr gwaed chi", "your blood sugar"), P("braidd", "a bit"), P("yn uchel", "high")], ["but was", "but your blood sugar was", "but your blood sugar was a bit", "but your blood sugar was a bit high"])]);
+  [X.bobDimNormal(), B("ond roedd eich siwgr gwaed chi braidd yn uchel", "but your blood sugar was a bit high", [ond(), P("roedd", "was"), P("eich siwgr gwaed chi", "your blood sugar"), P("braidd", "rather", null, "'a bit' is scene 4's 'rhywfaint'"), P("yn uchel", "high")], ["but was", "but your blood sugar was", "but your blood sugar was a bit", "but your blood sugar was a bit high"])]);
 
 add("08", "SC22-F02-S03", "Pedwar deg wyth oedd o.", "It was forty-eight.",
   [B("Pedwar deg wyth oedd o", "It was forty-eight", [P("pedwar deg wyth", "forty-eight"), P("oedd o", "it was")], ["it was forty-eight"])],
@@ -69,7 +69,7 @@ add("10", "SC22-F02-S03", "Sy'n gneud hwn yn union yr adeg i weithredu, tra mae 
 
 add("11", "SC22-F02-S05", "Mae'r rhan fwya o bobl ar y cam yma yn gneud.", "Most people at this stage do.", [X.rhanFwya()]);
 add("12", "SC22-F02-S05", "Mi wna i ofyn i'r nyrs eich bwcio chi i mewn i'r clinig ffordd o fyw — help ymarferol; does 'na neb yn mynd i bregethu wrthach chi.", "I'll ask the nurse to book you into the lifestyle clinic: practical help; nobody's going to lecture you.",
-  [B("Mi wna i ofyn i'r nyrs eich bwcio chi", "I'll ask the nurse to book you", [P("mi wna i", "I'll"), P("ofyn", "ask", "gofyn", "scene 1's 'gofyn', met as 'ofyn' after 'mi wna i'"), P("i'r nyrs", "the nurse"), P("eich bwcio chi", "to book you")], ["I'll ask", "I'll ask the nurse", "I'll ask the nurse to book you"]),
+  [B("Mi wna i ofyn i'r nyrs eich bwcio chi", "I'll ask the nurse to book you", [P("mi wna i", "I'll"), P("ofyn", "ask", "gofyn", "scene 1's 'gofyn', met as 'ofyn' after 'mi wna i'"), R("the nurse", "i'r nyrs", "gofyn i = ask (someone)"), P("eich bwcio chi", "to book you")], ["I'll ask", "I'll ask the nurse", "I'll ask the nurse to book you"]),
    B("i mewn i'r clinig ffordd o fyw", "into the lifestyle clinic", [P("i mewn i'r clinig", "into the clinic"), P("ffordd o fyw", "lifestyle", null, "literally 'way of living'")], ["into the lifestyle clinic"]),
    B("help ymarferol", "practical help", [P("help ymarferol", "practical help")], []),
    B("does 'na neb yn mynd i bregethu wrthach chi", "nobody's going to lecture you", [P("does 'na neb", "nobody", null, "literally 'there isn't anyone'"), P("yn mynd i", "going to"), P("bregethu wrthach chi", "lecture you", "pregethu wrthach chi", "met as 'bregethu' after 'i'; introduced unmutated; literally 'preach at you' (wrthach chi = wrth + chi, spoken)")],
@@ -77,7 +77,7 @@ add("12", "SC22-F02-S05", "Mi wna i ofyn i'r nyrs eich bwcio chi i mewn i'r clin
   ["4 builds, at the dash and the semicolon. 'ofyn' revisits scene 1's 'gofyn' (ask)."]);
 
 add("13", "SC22-F03-S01", "Mae bob dim yn edrych yn normal, ond roedd eich siwgr gwaed chi braidd yn uchel — dewch i ni gadw golwg arno fo.", "Everything looks normal, but your blood sugar was a bit high: let's keep an eye on it.",
-  [X.bobDimNormal(), B("ond roedd eich siwgr gwaed chi braidd yn uchel", "but your blood sugar was a bit high", [ond(), P("roedd", "was"), P("eich siwgr gwaed chi", "your blood sugar"), P("braidd", "a bit"), P("yn uchel", "high")], ["but was", "but your blood sugar was", "but your blood sugar was a bit", "but your blood sugar was a bit high"]),
+  [X.bobDimNormal(), B("ond roedd eich siwgr gwaed chi braidd yn uchel", "but your blood sugar was a bit high", [ond(), P("roedd", "was"), P("eich siwgr gwaed chi", "your blood sugar"), P("braidd", "rather", null, "'a bit' is scene 4's 'rhywfaint'"), P("yn uchel", "high")], ["but was", "but your blood sugar was", "but your blood sugar was a bit", "but your blood sugar was a bit high"]),
    B("dewch i ni gadw golwg arno fo", "let's keep an eye on it", [X.cadwGolwg, P("arno fo", "on it")], ["let's keep an eye on it"])],
   ["The first two builds repeat 22.07: revisits, not rebuilds."]);
 
@@ -87,9 +87,9 @@ add("14", "SC22-F03-S03", "Mae hanes teulu yn codi'r siawns, ydy — dach chi'n 
   ["2 builds at the dash."]);
 add("15", "SC22-F03-S03", "Ond mae be dach chi'n ei fwyta a sut dach chi'n symud yn cyfri mwy — ac mae newidiadau bach rŵan yn gneud gwahaniaeth go iawn.", "But what you eat and how you move count for more, and small changes now make a real difference.",
   [B("Ond mae be dach chi'n ei fwyta", "But what you eat", [ond(), P("mae be dach chi'n ei fwyta", "what you eat", null, "kept whole: 'be' is scene 2's 'what', and mae starts the Welsh sentence")], ["but what you eat"]),
-   B("a sut dach chi'n symud yn cyfri mwy", "and how you move count for more", [P("a", "and"), P("sut", "how"), P("dach chi'n symud", "you move"), P("yn cyfri mwy", "count for more")], ["and how", "and how you move", "and how you move count for more"]),
+   B("a sut dach chi'n symud yn cyfri mwy", "and how you move count for more", [R("and", "a"), P("sut", "how"), P("dach chi'n symud", "you move"), P("yn cyfri mwy", "count for more")], ["and how", "and how you move", "and how you move count for more"]),
    B("ac mae newidiadau bach rŵan", "and small changes now", [R("and", "ac"), P("mae newidiadau bach", "small changes"), R("now")], ["and small changes", "and small changes now"]),
-   B("yn gneud gwahaniaeth go iawn", "make a real difference", [P("yn gneud", "make"), P("gwahaniaeth", "a difference"), P("go iawn", "real")], ["make a difference", "make a real difference"])],
+   B("yn gneud gwahaniaeth go iawn", "make a real difference", [R("make", "yn gneud"), R("a difference", "gwahaniaeth"), P("go iawn", "real")], ["make a difference", "make a real difference"])],
   ["4 builds, at 'a sut', the dash and before 'yn gneud'."]);
 
 add("16", "SC22-F03-S05", "Mae gynnoch chi'r fantais na chafodd hi, 'ta.", "Then you've got the advantage she didn't have.",

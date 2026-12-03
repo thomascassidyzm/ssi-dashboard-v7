@@ -65,7 +65,7 @@ add("04", "SC17-F01-S01", "Rŵan mi wasga i ar eich bol chi — deudwch wrtha i 
    "'oes 'na rywbeth' is scene 1/2 pieces ('is there' + 'something'); the chain says 'anything'."]);
 
 add("05", "SC17-F01-S03", "Mae hynna'n berffaith.", "That's perfect.",
-  [B("Mae hynna'n berffaith", "That's perfect", [R("that's"), P("yn berffaith", "perfect", null, "contains its trigger: 'yn' softens perffaith")], ["that's perfect"])]);
+  [B("Mae hynna'n berffaith", "That's perfect", [R("that's"), R("perfect", "yn berffaith", "scene 3's 'perffaith', softened after yn")], ["that's perfect"])]);
 
 add("06", "SC17-F01-S03", "Mae'r frest yn braf a chlir, sef yn union be ro'n i'n gobeithio ei glywed.", "The chest's nice and clear, which is exactly what I was hoping to hear.",
   [B("Mae'r frest yn braf a chlir", "The chest's nice and clear",
@@ -111,7 +111,7 @@ add("12", "SC17-F02-S03", "ac ydy o'n brifo mwy pan dw i'n gwasgu i lawr, 'ta pa
   [B("ac ydy o'n brifo mwy", "and does it hurt more", [P("ac", "and"), X.doesIt, X.hurts, P("mwy", "more")],
      ["and does it", "and does it hurt", "and does it hurt more"]),
    B("pan dw i'n gwasgu i lawr", "when I press down", [X.whenI, P("yn gwasgu i lawr", "press down", null, "said 'dw i'n gwasgu'")], ["when I press down"]),
-   B("'ta pan dw i'n gollwng?", "or when I let go?", [R("or"), X.whenI, P("yn gollwng", "let go")], ["or when I", "or when I let go?"])],
+   B("'ta pan dw i'n gollwng?", "or when I let go?", [P("'ta pan dw i", "or when I", null, "''ta' is the 'or' of a choice, as scene 8's ''ta'r cawl'; plain 'or' is 'neu'"), R("let go", "yn gollwng", "scene 9's 'gollwng' with yn, said 'dw i'n gollwng'")], ["or when I let go?"])],
   ["3 builds at 'pan' and the comma.", "''ta' is scene 8's 'or'."]);
 
 add("13", "SC17-F02-S03", "Deudwch wrtha i'n union.", "Tell me exactly.",
@@ -145,7 +145,7 @@ add("18", "SC17-F03-S01", "Cymrwch anadl ddofn i mewn i mi... ac allan.", "Take 
 
 add("19", "SC17-F03-S03", "Mae hynny'n iawn — anadlwch yn normal, mi fedra i glywed be dw i ei angen.", "That's okay, just breathe normally, I can hear what I need.",
   [B("Mae hynny'n iawn", "That's okay", [R("that's okay")], []),
-   B("anadlwch yn normal", "breathe normally", [P("anadlwch", "breathe"), P("yn normal", "normally")], ["breathe normally"]),
+   B("anadlwch yn normal", "breathe normally", [R("breathe", "anadlwch", "the 'you' command form of scene 12's 'anadlu'"), P("yn normal", "normally")], ["breathe normally"]),
    B("mi fedra i glywed be dw i ei angen", "I can hear what I need",
      [R("I can"), R("hear", "glywed", "said 'glywed' after 'mi fedra i'"), P("be dw i ei angen", "what I need", null, "kept whole: 'I need' is scene 1's 'dw i angen'")],
      ["I can hear", "I can hear what I need"])],

@@ -5,6 +5,24 @@
  "builtOn": [
   "scene1-approved.json",
   "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json",
+  "scene9-proposed.json",
+  "scene10-proposed.json",
+  "scene11-proposed.json",
+  "scene12-proposed.json",
+  "scene13-proposed.json",
+  "scene14-proposed.json",
+  "scene15-proposed.json",
+  "scene16-proposed.json",
+  "scene17-proposed.json",
+  "scene18-proposed.json",
+  "scene19-proposed.json",
+  "scene20-proposed.json",
   "scene21-proposed.json",
   "scene22-proposed.json"
  ],
@@ -85,8 +103,10 @@
        "cy": "gysgu",
        "en": "sleep",
        "introCy": "cysgu",
-       "note": "met as 'gysgu' after 'wnaethoch chi'; introduced unmutated as 'cysgu'",
-       "intro": "The Welsh for sleep is cysgu. Cysgu."
+       "intro": "The Welsh for sleep is cysgu. Cysgu.",
+       "revisitOf": "3.17b",
+       "revisitScene": 3,
+       "note": "met as 'gysgu' after 'wnaethoch chi'; introduced unmutated as 'cysgu'"
       }
      ],
      "chains": [
@@ -119,8 +139,10 @@
        "cy": "boen",
        "en": "pain",
        "introCy": "poen",
-       "note": "met as 'boen' after 'unrhyw'; introduced unmutated as 'poen'",
-       "intro": "The Welsh for pain is poen. Poen."
+       "intro": "The Welsh for pain is poen. Poen.",
+       "revisitOf": "5.01a",
+       "revisitScene": 5,
+       "note": "met as 'boen' after 'unrhyw'; introduced unmutated as 'poen'"
       },
       {
        "cy": "dros nos",
@@ -150,8 +172,9 @@
      "pieces": [
       {
        "cy": "ardderchog",
-       "en": "excellent",
-       "intro": "The Welsh for excellent is ardderchog. Ardderchog."
+       "en": "superb",
+       "note": "'excellent' is scene 3's 'campus'",
+       "intro": "The Welsh for superb is ardderchog. Ardderchog."
       }
      ],
      "chains": []
@@ -164,10 +187,9 @@
       {
        "cy": "ac",
        "en": "and",
-       "introCy": "a",
-       "intro": "The Welsh for and is a. A.",
-       "revisitOf": "21.04a",
-       "revisitScene": 21
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
       },
       {
        "cy": "mae'ch brest chi",
@@ -250,10 +272,9 @@
       {
        "cy": "ac",
        "en": "and",
-       "introCy": "a",
-       "intro": "The Welsh for and is a. A.",
-       "revisitOf": "21.04a",
-       "revisitScene": 21
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
       },
       {
        "cy": "anelu at",
@@ -270,7 +291,9 @@
       {
        "cy": "fory",
        "en": "tomorrow",
-       "intro": "The Welsh for tomorrow is fory. Fory."
+       "intro": "The Welsh for tomorrow is fory. Fory.",
+       "revisitOf": "7.08b",
+       "revisitScene": 7
       }
      ],
      "chains": [
@@ -401,7 +424,9 @@
       {
        "cy": "fory",
        "en": "tomorrow",
-       "intro": "The Welsh for tomorrow is fory. Fory."
+       "intro": "The Welsh for tomorrow is fory. Fory.",
+       "revisitOf": "7.08b",
+       "revisitScene": 7
       },
       {
        "cy": "amdani",
@@ -481,8 +506,10 @@
        "cy": "boen",
        "en": "pain",
        "introCy": "poen",
-       "note": "met as 'boen' after 'unrhyw'; introduced unmutated as 'poen'",
-       "intro": "The Welsh for pain is poen. Poen."
+       "intro": "The Welsh for pain is poen. Poen.",
+       "revisitOf": "5.01a",
+       "revisitScene": 5,
+       "note": "met as 'boen' after 'unrhyw'; introduced unmutated as 'poen'"
       },
       {
        "cy": "dros nos",
@@ -669,7 +696,9 @@
       {
        "cy": "wna i ddim",
        "en": "I won't",
-       "intro": "The Welsh for I won't is wna i ddim. Wna i ddim."
+       "intro": "The Welsh for I won't is wna i ddim. Wna i ddim.",
+       "revisitOf": "9.14b",
+       "revisitScene": 9
       },
       {
        "cy": "gaddo",
@@ -792,16 +821,17 @@
       {
        "cy": "ac",
        "en": "and",
-       "introCy": "a",
-       "intro": "The Welsh for and is a. A.",
-       "revisitOf": "21.04a",
-       "revisitScene": 21
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
       },
       {
        "cy": "mi gymrwn ni hi",
        "en": "we'll take it",
-       "note": "scene 1's 'cymryd' (take), 'we will' form",
-       "intro": "The Welsh for we'll take it is mi gymrwn ni hi. Mi gymrwn ni hi."
+       "intro": "The Welsh for we'll take it is mi gymrwn ni hi. Mi gymrwn ni hi.",
+       "revisitOf": "9.14a",
+       "revisitScene": 9,
+       "note": "scene 1's 'cymryd' (take), 'we will' form"
       },
       {
        "cy": "o fan'na",
@@ -832,14 +862,10 @@
      "en": "I'll come back to you myself",
      "pieces": [
       {
-       "cy": "mi ddo i'n ôl",
-       "en": "I'll come back",
-       "intro": "The Welsh for I'll come back is mi ddo i'n ôl. Mi ddo i'n ôl."
-      },
-      {
-       "cy": "atoch chi",
-       "en": "to you",
-       "intro": "The Welsh for to you is atoch chi. Atoch chi."
+       "cy": "mi ddo i'n ôl atoch chi",
+       "en": "I'll come back to you",
+       "note": "kept whole: 'to you' alone is scene 18's 'wrthach chi'",
+       "intro": "The Welsh for I'll come back to you is mi ddo i'n ôl atoch chi. Mi ddo i'n ôl atoch chi."
       },
       {
        "cy": "fy hun",
@@ -848,7 +874,6 @@
       }
      ],
      "chains": [
-      "I'll come back to you",
       "I'll come back to you myself"
      ]
     },
@@ -953,8 +978,10 @@
        "cy": "boen",
        "en": "pain",
        "introCy": "poen",
-       "note": "met as 'boen' after 'unrhyw'; introduced unmutated as 'poen'",
-       "intro": "The Welsh for pain is poen. Poen."
+       "intro": "The Welsh for pain is poen. Poen.",
+       "revisitOf": "5.01a",
+       "revisitScene": 5,
+       "note": "met as 'boen' after 'unrhyw'; introduced unmutated as 'poen'"
       },
       {
        "cy": "dros nos",
@@ -995,8 +1022,10 @@
        "cy": "'n bwysig",
        "en": "important",
        "introCy": "yn bwysig",
-       "note": "scene 1's 'mae'n bwysig' (it's important) shares it",
-       "intro": "The Welsh for important is yn bwysig. Yn bwysig."
+       "intro": "The Welsh for important is yn bwysig. Yn bwysig.",
+       "revisitOf": "17.14a",
+       "revisitScene": 17,
+       "note": "scene 1's 'mae'n bwysig' (it's important) shares it"
       }
      ],
      "chains": [
@@ -1060,20 +1089,24 @@
       {
        "cy": "dangoswch i mi",
        "en": "show me",
-       "intro": "The Welsh for show me is dangoswch i mi. Dangoswch i mi."
+       "intro": "The Welsh for show me is dangoswch i mi. Dangoswch i mi.",
+       "revisitOf": "17.21a",
+       "revisitScene": 17
       },
       {
        "cy": "'n union",
        "en": "exactly",
        "introCy": "yn union",
        "intro": "The Welsh for exactly is yn union. Yn union.",
-       "revisitOf": "21.17c",
-       "revisitScene": 21
+       "revisitOf": "17.06b",
+       "revisitScene": 17
       },
       {
        "cy": "lle",
        "en": "where",
-       "intro": "The Welsh for where is lle. Lle."
+       "intro": "The Welsh for where is lle. Lle.",
+       "revisitOf": "17.21a",
+       "revisitScene": 17
       }
      ],
      "chains": [
@@ -1089,10 +1122,9 @@
       {
        "cy": "ac",
        "en": "and",
-       "introCy": "a",
-       "intro": "The Welsh for and is a. A.",
-       "revisitOf": "21.04a",
-       "revisitScene": 21
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
       },
       {
        "cy": "mi wna i'ch archwilio chi",
@@ -1103,7 +1135,9 @@
        "cy": "'n iawn",
        "en": "properly",
        "introCy": "yn iawn",
-       "intro": "The Welsh for properly is yn iawn. Yn iawn."
+       "intro": "The Welsh for properly is yn iawn. Yn iawn.",
+       "revisitOf": "8.14b",
+       "revisitScene": 8
       },
       {
        "cy": "rŵan",
@@ -1127,7 +1161,9 @@
       {
        "cy": "yn hytrach na",
        "en": "rather than",
-       "intro": "The Welsh for rather than is yn hytrach na. Yn hytrach na."
+       "intro": "The Welsh for rather than is yn hytrach na. Yn hytrach na.",
+       "revisitOf": "20.13b",
+       "revisitScene": 20
       },
       {
        "cy": "dyfalu",
@@ -1159,7 +1195,9 @@
       {
        "cy": "dyma",
        "en": "here's",
-       "intro": "The Welsh for here's is dyma. Dyma."
+       "intro": "The Welsh for here's is dyma. Dyma.",
+       "revisitOf": "3.02a",
+       "revisitScene": 3
       },
       {
        "cy": "be",
@@ -1171,7 +1209,9 @@
       {
        "cy": "sy'n digwydd",
        "en": "happens",
-       "intro": "The Welsh for happens is sy'n digwydd. Sy'n digwydd."
+       "intro": "The Welsh for happens is sy'n digwydd. Sy'n digwydd.",
+       "revisitOf": "16.13a",
+       "revisitScene": 16
       },
       {
        "cy": "nesa",
@@ -1222,8 +1262,8 @@
        "en": "blood",
        "introCy": "gwaed",
        "intro": "The Welsh for blood is gwaed. Gwaed.",
-       "revisitOf": "21.10a",
-       "revisitScene": 21,
+       "revisitOf": "7.01a",
+       "revisitScene": 7,
        "note": "scene 21's 'gwaed', softened after 'gymrwn ni'"
       }
      ],
@@ -1237,14 +1277,10 @@
      "en": "I'll come back to you myself",
      "pieces": [
       {
-       "cy": "mi ddo i'n ôl",
-       "en": "I'll come back",
-       "intro": "The Welsh for I'll come back is mi ddo i'n ôl. Mi ddo i'n ôl."
-      },
-      {
-       "cy": "atoch chi",
-       "en": "to you",
-       "intro": "The Welsh for to you is atoch chi. Atoch chi."
+       "cy": "mi ddo i'n ôl atoch chi",
+       "en": "I'll come back to you",
+       "note": "kept whole: 'to you' alone is scene 18's 'wrthach chi'",
+       "intro": "The Welsh for I'll come back to you is mi ddo i'n ôl atoch chi. Mi ddo i'n ôl atoch chi."
       },
       {
        "cy": "fy hun",
@@ -1253,7 +1289,6 @@
       }
      ],
      "chains": [
-      "I'll come back to you",
       "I'll come back to you myself"
      ],
      "duplicateOf": "23.14a",

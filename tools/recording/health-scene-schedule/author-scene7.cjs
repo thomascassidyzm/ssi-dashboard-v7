@@ -92,7 +92,7 @@ add("07", "SC07-F01-S05", "Mi gymra i'r ganmoliaeth.", "I'll take the compliment
 add("08", "SC07-F01-S05", "Dyna chi wedi gorffen — mi fydd y canlyniadau gan y doctor fory.", "That's you finished, the doctor will have the results tomorrow.",
   [B("Dyna chi wedi gorffen", "That's you finished", [P("dyna chi", "that's you"), X.finished], ["that's you finished"]),
    B("mi fydd y canlyniadau gan y doctor fory", "the doctor will have the results tomorrow",
-     [X.willBe, P("y canlyniadau", "the results"), P("gan y doctor", "with the doctor"), P("fory", "tomorrow")],
+     [X.willBe, P("y canlyniadau", "the results"), P("gan y doctor", "the doctor has", null, "gan = has (possession): 'the results with the doctor' = the doctor has the results; scene 5's 'efo'r doctor' is 'with the doctor' (company)"), P("fory", "tomorrow")],
      ["the results will be", "the results will be with the doctor", "the doctor will have the results tomorrow"])],
   ["2 builds at the dash.", "Welsh says 'will be the results with the doctor tomorrow', so the chain English is authored, not the pieces glued.",
    "'gan y doctor' is 'with the doctor' as one piece: plain 'with' is scene 1's 'efo'."]);

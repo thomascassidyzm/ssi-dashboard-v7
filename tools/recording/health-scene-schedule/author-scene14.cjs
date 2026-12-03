@@ -10,7 +10,7 @@ const GLOSS = {};
 const glossOffer = {};
 
 const X = {
-  dewch: P("dewch", "come"),
+  dewch: R("come", "dewch", "the 'you' command form of scene 10's 'dod'"),
   steddwch: P("steddwch", "take a seat"),
   chydigMwy: P("chydig mwy", "a little more"),
 };

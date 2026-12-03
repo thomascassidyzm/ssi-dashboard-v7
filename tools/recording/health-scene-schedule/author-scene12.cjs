@@ -12,7 +12,7 @@ const Q = (cy, en, introCy, note) => (M[`${en}|${introCy || cy}`] ||= P(cy, en, 
 const GLOSS = {};
 const glossOffer = {};
 
-const medicine = () => Q("moddion chi", "medicine", null, "the chi goes with eich, as 'siart chi' (scene 11)");
+const medicine = () => Q("moddion chi", "medicine", "moddion", "the chi goes with eich, as 'siart chi' (scene 11); introduced as plain 'moddion'");
 const yourMedicine = () => B("Dyma'ch moddion chi", "Here's your medicine", [R("here's"), R("your", "eich", "said 'Dyma'ch'"), medicine()], ["here's your", "here's your medicine"]);
 const doses = () => B("Un yn y bore, un gyda'r nos, efo bwyd", "One in the morning, one at night, with food",
   [Q("un", "one"), R("in the morning"), Q("un", "one"), Q("gyda'r nos", "at night", null, "'in the night' is 'yn y nos' (scene 11)"), R("with"), Q("bwyd", "food")],

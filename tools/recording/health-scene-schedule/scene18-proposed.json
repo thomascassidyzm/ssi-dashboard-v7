@@ -5,8 +5,20 @@
  "builtOn": [
   "scene1-approved.json",
   "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
   "scene7-proposed.json",
   "scene8-proposed.json",
+  "scene9-proposed.json",
+  "scene10-proposed.json",
+  "scene11-proposed.json",
+  "scene12-proposed.json",
+  "scene13-proposed.json",
+  "scene14-proposed.json",
+  "scene15-proposed.json",
+  "scene16-proposed.json",
   "scene17-proposed.json"
  ],
  "practisedSpeaker": "Doctor",
@@ -98,7 +110,9 @@
       {
        "cy": "wedi bod",
        "en": "been",
-       "intro": "The Welsh for been is wedi bod. Wedi bod."
+       "intro": "The Welsh for been is wedi bod. Wedi bod.",
+       "revisitOf": "14.12a",
+       "revisitScene": 14
       },
       {
        "cy": "yn pesychu",
@@ -123,13 +137,15 @@
        "cy": "ac",
        "en": "and",
        "intro": "The Welsh for and is ac. Ac.",
-       "revisitOf": "17.12a",
-       "revisitScene": 17
+       "revisitOf": "3.04b",
+       "revisitScene": 3
       },
       {
        "cy": "yn teimlo",
        "en": "feeling",
-       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo."
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
+       "revisitOf": "14.12a",
+       "revisitScene": 14
       },
       {
        "cy": "mor flinedig",
@@ -262,9 +278,9 @@
       },
       {
        "cy": "yn llwyr",
-       "en": "completely",
-       "note": "said 'glirio'n llwyr'",
-       "intro": "The Welsh for completely is yn llwyr. Yn llwyr."
+       "en": "fully",
+       "note": "said 'glirio'n llwyr'; 'completely' is scene 11's 'yn hollol'",
+       "intro": "The Welsh for fully is yn llwyr. Yn llwyr."
       },
       {
        "cy": "efo",
@@ -319,7 +335,9 @@
       {
        "cy": "yn teimlo",
        "en": "feeling",
-       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo."
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
+       "revisitOf": "14.12a",
+       "revisitScene": 14
       },
       {
        "cy": "lot",
@@ -441,7 +459,9 @@
       {
        "cy": "digon o",
        "en": "plenty of",
-       "intro": "The Welsh for plenty of is digon o. Digon o."
+       "intro": "The Welsh for plenty of is digon o. Digon o.",
+       "revisitOf": "3.10b",
+       "revisitScene": 3
       },
       {
        "cy": "orffwys",
@@ -627,7 +647,9 @@
        "revisitScene": 1
       }
      ],
-     "chains": []
+     "chains": [],
+     "duplicateOf": "10.05a",
+     "autoDuplicate": true
     }
    ],
    "notes": []
@@ -728,7 +750,9 @@
       {
        "cy": "y peswch",
        "en": "the cough",
-       "intro": "The Welsh for the cough is y peswch. Y peswch."
+       "intro": "The Welsh for the cough is y peswch. Y peswch.",
+       "revisitOf": "14.04b",
+       "revisitScene": 14
       },
       {
        "cy": "a'r blinder",
@@ -758,9 +782,9 @@
      "pieces": [
       {
        "cy": "mi wneith",
-       "en": "will",
-       "note": "spoken; 'will be' is scene 7's 'mi fydd'",
-       "intro": "The Welsh for will is mi wneith. Mi wneith."
+       "en": "will (do)",
+       "note": "spoken 'will' before a verb ('will kill'); plain 'will' is scene 4's 'mi fydd'",
+       "intro": "The Welsh for will (do) is mi wneith. Mi wneith."
       },
       {
        "cy": "y tabledi",
@@ -877,8 +901,9 @@
       },
       {
        "cy": "sy gynnoch chi",
-       "en": "have you got",
-       "intro": "The Welsh for have you got is sy gynnoch chi. Sy gynnoch chi."
+       "en": "you've got",
+       "note": "'sy' = that/which: 'questions that you've got'; the question 'have you got' is 'oes gynnoch chi' (scene 6)",
+       "intro": "The Welsh for you've got is sy gynnoch chi. Sy gynnoch chi."
       },
       {
        "cy": "i mi",
@@ -998,8 +1023,10 @@
       {
        "cy": "yn iawn",
        "en": "fine",
-       "note": "same Welsh as scene 8's 'properly'",
-       "intro": "The Welsh for fine is yn iawn. Yn iawn."
+       "intro": "The Welsh for fine is yn iawn. Yn iawn.",
+       "revisitOf": "4.03a",
+       "revisitScene": 4,
+       "note": "same Welsh as scene 8's 'properly'"
       }
      ],
      "chains": [
@@ -1056,14 +1083,14 @@
        "cy": "ac",
        "en": "and",
        "intro": "The Welsh for and is ac. Ac.",
-       "revisitOf": "17.12a",
-       "revisitScene": 17
+       "revisitOf": "3.04b",
+       "revisitScene": 3
       },
       {
        "cy": "yn gyson",
-       "en": "steady",
-       "note": "contains its trigger: 'yn' softens cyson",
-       "intro": "The Welsh for steady is yn gyson. Yn gyson."
+       "en": "steady (regular)",
+       "note": "contains its trigger: 'yn' softens cyson; 'steady!' (take it easy) is scene 10's 'gan bwyll', 'regular' is scene 5's 'yn rheolaidd'",
+       "intro": "The Welsh for steady (regular) is yn gyson. Yn gyson."
       }
      ],
      "chains": [
@@ -1168,8 +1195,8 @@
        "cy": "wrthach chi",
        "en": "to you",
        "intro": "The Welsh for to you is wrthach chi. Wrthach chi.",
-       "revisitOf": "17.09d",
-       "revisitScene": 17
+       "revisitOf": "3.16b",
+       "revisitScene": 3
       },
       {
        "cy": "yn blaen",

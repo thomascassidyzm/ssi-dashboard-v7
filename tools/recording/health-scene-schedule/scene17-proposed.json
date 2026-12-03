@@ -5,8 +5,20 @@
  "builtOn": [
   "scene1-approved.json",
   "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
   "scene7-proposed.json",
-  "scene8-proposed.json"
+  "scene8-proposed.json",
+  "scene9-proposed.json",
+  "scene10-proposed.json",
+  "scene11-proposed.json",
+  "scene12-proposed.json",
+  "scene13-proposed.json",
+  "scene14-proposed.json",
+  "scene15-proposed.json",
+  "scene16-proposed.json"
  ],
  "practisedSpeaker": "Doctor",
  "status": "proposed",
@@ -35,14 +47,16 @@
        "cy": "jesd",
        "en": "just",
        "intro": "The Welsh for just is jesd. Jesd.",
-       "revisitOf": "8.20b",
-       "revisitScene": 8
+       "revisitOf": "3.03a",
+       "revisitScene": 3
       },
       {
        "cy": "yn mynd i",
        "en": "going to",
-       "note": "said 'dw i'n mynd i'",
-       "intro": "The Welsh for going to is yn mynd i. Yn mynd i."
+       "intro": "The Welsh for going to is yn mynd i. Yn mynd i.",
+       "revisitOf": "4.01a",
+       "revisitScene": 4,
+       "note": "said 'dw i'n mynd i'"
       },
       {
        "cy": "wrando ar",
@@ -303,8 +317,11 @@
       {
        "cy": "yn berffaith",
        "en": "perfect",
-       "note": "contains its trigger: 'yn' softens perffaith",
-       "intro": "The Welsh for perfect is yn berffaith. Yn berffaith."
+       "introCy": "perffaith",
+       "intro": "The Welsh for perfect is perffaith. Perffaith.",
+       "revisitOf": "3.05a",
+       "revisitScene": 3,
+       "note": "scene 3's 'perffaith', softened after yn"
       }
      ],
      "chains": [
@@ -549,8 +566,10 @@
       {
        "cy": "wrthach chi",
        "en": "to you",
-       "note": "like scene 2's 'wrtha i' (to me)",
-       "intro": "The Welsh for to you is wrthach chi. Wrthach chi."
+       "intro": "The Welsh for to you is wrthach chi. Wrthach chi.",
+       "revisitOf": "3.16b",
+       "revisitScene": 3,
+       "note": "like scene 2's 'wrtha i' (to me)"
       },
       {
        "cy": "be",
@@ -609,8 +628,10 @@
       {
        "cy": "yn mynd i",
        "en": "going to",
-       "note": "said 'dw i'n mynd i'",
-       "intro": "The Welsh for going to is yn mynd i. Yn mynd i."
+       "intro": "The Welsh for going to is yn mynd i. Yn mynd i.",
+       "revisitOf": "4.01a",
+       "revisitScene": 4,
+       "note": "said 'dw i'n mynd i'"
       },
       {
        "cy": "wasgu ar",
@@ -718,8 +739,10 @@
       {
        "cy": "fan'na",
        "en": "there",
-       "note": "spoken 'there'; 'right here' is scene 8's 'yn fan'ma'",
-       "intro": "The Welsh for there is fan'na. Fan'na."
+       "intro": "The Welsh for there is fan'na. Fan'na.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3,
+       "note": "spoken 'there'; 'right here' is scene 8's 'yn fan'ma'"
       }
      ],
      "chains": [
@@ -746,7 +769,9 @@
       {
        "cy": "ac",
        "en": "and",
-       "intro": "The Welsh for and is ac. Ac."
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
       },
       {
        "cy": "ydy o",
@@ -763,7 +788,9 @@
       {
        "cy": "mwy",
        "en": "more",
-       "intro": "The Welsh for more is mwy. Mwy."
+       "intro": "The Welsh for more is mwy. Mwy.",
+       "revisitOf": "15.21a",
+       "revisitScene": 15
       }
      ],
      "chains": [
@@ -800,26 +827,22 @@
      "en": "or when I let go?",
      "pieces": [
       {
-       "cy": "'ta",
-       "en": "or",
-       "intro": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
-       "revisitOf": "8.01b",
-       "revisitScene": 8
-      },
-      {
-       "cy": "pan dw i",
-       "en": "when I",
-       "note": "said 'pan dw i'n'; plain 'when' is scene 8's 'pryd'",
-       "intro": "The Welsh for when I is pan dw i. Pan dw i."
+       "cy": "'ta pan dw i",
+       "en": "or when I",
+       "note": "''ta' is the 'or' of a choice, as scene 8's ''ta'r cawl'; plain 'or' is 'neu'",
+       "intro": "The Welsh for or when I is 'ta pan dw i. 'ta pan dw i."
       },
       {
        "cy": "yn gollwng",
        "en": "let go",
-       "intro": "The Welsh for let go is yn gollwng. Yn gollwng."
+       "introCy": "gollwng",
+       "intro": "The Welsh for let go is gollwng. Gollwng.",
+       "revisitOf": "9.18b",
+       "revisitScene": 9,
+       "note": "scene 9's 'gollwng' with yn, said 'dw i'n gollwng'"
       }
      ],
      "chains": [
-      "or when I",
       "or when I let go?"
      ]
     }
@@ -945,7 +968,9 @@
       {
        "cy": "tymheredd",
        "en": "temperature",
-       "intro": "The Welsh for temperature is tymheredd. Tymheredd."
+       "intro": "The Welsh for temperature is tymheredd. Tymheredd.",
+       "revisitOf": "4.01b",
+       "revisitScene": 4
       },
       {
        "cy": "ac ocsigen",
@@ -1023,8 +1048,10 @@
       {
        "cy": "yn mynd i",
        "en": "going to",
-       "note": "said 'dw i'n mynd i'",
-       "intro": "The Welsh for going to is yn mynd i. Yn mynd i."
+       "intro": "The Welsh for going to is yn mynd i. Yn mynd i.",
+       "revisitOf": "4.01a",
+       "revisitScene": 4,
+       "note": "said 'dw i'n mynd i'"
       },
       {
        "cy": "wrando ar",
@@ -1148,7 +1175,9 @@
        "revisitScene": 7
       }
      ],
-     "chains": []
+     "chains": [],
+     "duplicateOf": "16.18a",
+     "autoDuplicate": true
     },
     {
      "id": "17.19b",
@@ -1158,7 +1187,11 @@
       {
        "cy": "anadlwch",
        "en": "breathe",
-       "intro": "The Welsh for breathe is anadlwch. Anadlwch."
+       "introCy": "anadlu",
+       "intro": "The Welsh for breathe is anadlu. Anadlu.",
+       "revisitOf": "12.21b",
+       "revisitScene": 12,
+       "note": "the 'you' command form of scene 12's 'anadlu'"
       },
       {
        "cy": "yn normal",
@@ -1383,8 +1416,10 @@
       {
        "cy": "wrthach chi",
        "en": "to you",
-       "note": "like scene 2's 'wrtha i' (to me)",
-       "intro": "The Welsh for to you is wrthach chi. Wrthach chi."
+       "intro": "The Welsh for to you is wrthach chi. Wrthach chi.",
+       "revisitOf": "3.16b",
+       "revisitScene": 3,
+       "note": "like scene 2's 'wrtha i' (to me)"
       },
       {
        "cy": "be",

@@ -5,6 +5,8 @@
  "builtOn": [
   "scene1-approved.json",
   "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
   "scene5-proposed.json"
  ],
  "practisedSpeaker": "Nyrs Rhys",
@@ -113,7 +115,11 @@
       {
        "cy": "yn fan'na",
        "en": "there",
-       "intro": "The Welsh for there is yn fan'na. Yn fan'na."
+       "introCy": "fan'na",
+       "intro": "The Welsh for there is fan'na. Fan'na.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3,
+       "note": "scene 3's 'fan'na' with yn, as spoken"
       }
      ],
      "chains": [
@@ -183,12 +189,16 @@
       {
        "cy": "ar ôl",
        "en": "after",
-       "intro": "The Welsh for after is ar ôl. Ar ôl."
+       "intro": "The Welsh for after is ar ôl. Ar ôl.",
+       "revisitOf": "4.12a",
+       "revisitScene": 4
       },
       {
        "cy": "cinio",
        "en": "lunch",
-       "intro": "The Welsh for lunch is cinio. Cinio."
+       "intro": "The Welsh for lunch is cinio. Cinio.",
+       "revisitOf": "4.12a",
+       "revisitScene": 4
       }
      ],
      "chains": [
@@ -218,10 +228,14 @@
       {
        "cy": "perffaith",
        "en": "perfect",
-       "intro": "The Welsh for perfect is perffaith. Perffaith."
+       "intro": "The Welsh for perfect is perffaith. Perffaith.",
+       "revisitOf": "3.05a",
+       "revisitScene": 3
       }
      ],
-     "chains": []
+     "chains": [],
+     "duplicateOf": "3.05a",
+     "autoDuplicate": true
     }
    ],
    "notes": []
@@ -242,13 +256,15 @@
        "cy": "gadwch i mi",
        "en": "let me",
        "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi.",
-       "revisitOf": "5.10b",
-       "revisitScene": 5
+       "revisitOf": "4.16a",
+       "revisitScene": 4
       },
       {
        "cy": "jesd",
        "en": "just",
-       "intro": "The Welsh for just is jesd. Jesd."
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3
       },
       {
        "cy": "eich gwylio chi",
@@ -361,8 +377,8 @@
        "cy": "yn ôl",
        "en": "back",
        "intro": "The Welsh for back is yn ôl. Yn ôl.",
-       "revisitOf": "5.06a",
-       "revisitScene": 5
+       "revisitOf": "4.12a",
+       "revisitScene": 4
       },
       {
        "cy": "efo'r un",
@@ -413,7 +429,9 @@
       {
        "cy": "dim byd",
        "en": "nothing",
-       "intro": "The Welsh for nothing is dim byd. Dim byd."
+       "intro": "The Welsh for nothing is dim byd. Dim byd.",
+       "revisitOf": "4.09a",
+       "revisitScene": 4
       },
       {
        "cy": "yn y cyfamser",
@@ -535,12 +553,16 @@
       {
        "cy": "ar ôl",
        "en": "after",
-       "intro": "The Welsh for after is ar ôl. Ar ôl."
+       "intro": "The Welsh for after is ar ôl. Ar ôl.",
+       "revisitOf": "4.12a",
+       "revisitScene": 4
       },
       {
        "cy": "cinio",
        "en": "lunch",
-       "intro": "The Welsh for lunch is cinio. Cinio."
+       "intro": "The Welsh for lunch is cinio. Cinio.",
+       "revisitOf": "4.12a",
+       "revisitScene": 4
       }
      ],
      "chains": [
@@ -582,7 +604,9 @@
       {
        "cy": "y doctor",
        "en": "the doctor",
-       "intro": "The Welsh for the doctor is y doctor. Y doctor."
+       "intro": "The Welsh for the doctor is y doctor. Y doctor.",
+       "revisitOf": "4.06a",
+       "revisitScene": 4
       },
       {
        "cy": "ddoe",
@@ -904,7 +928,11 @@
       {
        "cy": "yn fan'na",
        "en": "there",
-       "intro": "The Welsh for there is yn fan'na. Yn fan'na."
+       "introCy": "fan'na",
+       "intro": "The Welsh for there is fan'na. Fan'na.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3,
+       "note": "scene 3's 'fan'na' with yn, as spoken"
       },
       {
        "cy": "'ta",
@@ -1168,7 +1196,9 @@
       {
        "cy": "dim byd",
        "en": "nothing",
-       "intro": "The Welsh for nothing is dim byd. Dim byd."
+       "intro": "The Welsh for nothing is dim byd. Dim byd.",
+       "revisitOf": "4.09a",
+       "revisitScene": 4
       },
       {
        "cy": "i chi",
@@ -1202,8 +1232,10 @@
       {
        "cy": "yn siŵr",
        "en": "sure",
-       "note": "said 'ni'n siŵr'",
-       "intro": "The Welsh for sure is yn siŵr. Yn siŵr."
+       "intro": "The Welsh for sure is yn siŵr. Yn siŵr.",
+       "revisitOf": "3.06a",
+       "revisitScene": 3,
+       "note": "said 'ni'n siŵr'"
       }
      ],
      "chains": [

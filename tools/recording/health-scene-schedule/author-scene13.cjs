@@ -14,7 +14,7 @@ const X = {
   basaWell: P("basa'n well gynnoch chi", "you'd prefer", null, "said whole: 'it would be better with you'"),
   ynSaesneg: P("yn Saesneg", "in English"),
   digio: P("digio", "take offence"),
-  neud: P("neud", "do", "gneud", "said 'fedra i neud'; introduced as 'gneud' (scene 2's 'i'w gneud')"),
+  neud: R("do", "neud", "scene 12's 'gwneud', said short and softened after 'fedra i'"),
   gair: P("gair", "word"),
   syWediDod: P("sy wedi dod â chi", "has brought you", null, "kept whole: 'is come with you'"),
   iMewn: P("i mewn", "in"),
@@ -91,7 +91,7 @@ add("08", "SC13-F02-S01", "Dw i'n dysgu Cymraeg, felly mi dria i aros yn y Gymra
      ["so I'll try", "so I'll try to stay", "so I'll try to stay in Welsh", "so I'll try to stay in Welsh if that's okay"]),
    B("ond deudwch wrtha i", "but tell me", [R("but"), R("tell me")], ["but tell me"]),
    B("os basa'n well gynnoch chi i ni siarad Saesneg", "if you'd prefer us to speak English",
-     [R("if"), X.basaWell, P("i ni", "us", null, "'i ni' before a verb: 'for us to'"), R("speak"), R("English")],
+     [R("if"), X.basaWell, P("i ni", "for us", null, "'i ni' before a verb: 'for us to'; 'us' alone is scene 3's 'ni'"), R("speak"), R("English")],
      ["if you'd prefer", "if you'd prefer us", "if you'd prefer us to speak", "if you'd prefer us to speak English"])],
   ["4 builds at the comma, the dash and before 'os'.", "Everything but 'i ni' met already (here or in scene 1)."]);
 
@@ -117,8 +117,8 @@ add("11", "SC13-F02-S05", "Dw i ddim wedi digio o gwbl — dach chi 'di gneud ff
   [B("Dw i ddim wedi digio o gwbl", "I haven't taken offence at all",
      [P("dw i ddim wedi", "I haven't"), X.digio, R("at all")], ["I haven't taken offence", "I haven't taken offence at all"]),
    B("dach chi 'di gneud ffafr â fi", "you've done me a favour",
-     [R("you are", null, "with ''di' it means 'you have'"), P("'di gneud", "done", null, "''di' is 'wedi' said short"), P("ffafr â fi", "me a favour")],
-     ["you've done", "you've done me a favour"])],
+     [R("you are", null, "with ''di' it means 'you have'"), P("'di gneud ffafr â fi", "done me a favour", null, "kept whole: 'done' alone is scene 7's 'wedi'i neud'; ''di' is 'wedi' said short")],
+     ["you've done me a favour"])],
   ["2 builds at the dash.", "'I'm not' is already 'dydw i ddim' (scene 2), so 'dw i ddim wedi' is 'I haven't'.",
    "Pod English 'None taken at all'."]);
 
@@ -214,7 +214,7 @@ add("23", "SC13-F04-S03", "Mae'n helpu i gael rhywun sy'n medru cofio'r cwbl efo
 // ---- SC13-F04-S05 ----
 add("24", "SC13-F04-S05", "Mi awn ni drwyddo fo'n ara bach 'ta — ni'n tri.", "We'll go through it slowly then, the three of us.",
   [B("Mi awn ni drwyddo fo'n ara bach 'ta", "We'll go through it slowly then",
-     [P("mi awn ni", "we'll go"), P("drwyddo fo", "through it"), P("yn ara bach", "slowly", null, "said 'fo'n ara bach'"), R("then")],
+     [P("mi awn ni", "we'll go"), P("drwyddo fo", "through it"), P("yn ara bach", "nice and slowly", null, "said 'fo'n ara bach'; plain 'slowly' is scene 9's 'yn ara deg'"), R("then")],
      ["we'll go through it", "we'll go through it slowly", "we'll go through it slowly then"]),
    B("ni'n tri", "the three of us", [P("ni'n tri", "the three of us", null, "read through #917's swap")], [])],
   ["2 builds at the dash.", "Read through #917's approved swap ('ni'n tri').", "Pod English 'all three of us'."]);

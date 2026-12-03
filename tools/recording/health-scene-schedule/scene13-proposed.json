@@ -5,8 +5,16 @@
  "builtOn": [
   "scene1-approved.json",
   "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
   "scene5-proposed.json",
-  "scene6-proposed.json"
+  "scene6-proposed.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json",
+  "scene9-proposed.json",
+  "scene10-proposed.json",
+  "scene11-proposed.json",
+  "scene12-proposed.json"
  ],
  "practisedSpeaker": "Doctor",
  "status": "proposed",
@@ -232,7 +240,9 @@
       {
        "cy": "neu",
        "en": "or",
-       "intro": "The Welsh for or is neu. Neu."
+       "intro": "The Welsh for or is neu. Neu.",
+       "revisitOf": "3.15b",
+       "revisitScene": 3
       },
       {
        "cy": "alw",
@@ -379,7 +389,9 @@
       {
        "cy": "neu",
        "en": "or",
-       "intro": "The Welsh for or is neu. Neu."
+       "intro": "The Welsh for or is neu. Neu.",
+       "revisitOf": "3.15b",
+       "revisitScene": 3
       },
       {
        "cy": "os",
@@ -442,7 +454,9 @@
       {
        "cy": "wna i ddim",
        "en": "I won't",
-       "intro": "The Welsh for I won't is wna i ddim. Wna i ddim."
+       "intro": "The Welsh for I won't is wna i ddim. Wna i ddim.",
+       "revisitOf": "9.14b",
+       "revisitScene": 9
       },
       {
        "cy": "digio",
@@ -545,9 +559,11 @@
       {
        "cy": "neud",
        "en": "do",
-       "introCy": "gneud",
-       "note": "said 'fedra i neud'; introduced as 'gneud' (scene 2's 'i'w gneud')",
-       "intro": "The Welsh for do is gneud. Gneud."
+       "introCy": "gwneud",
+       "intro": "The Welsh for do is gwneud. Gwneud.",
+       "revisitOf": "12.06b",
+       "revisitScene": 12,
+       "note": "scene 12's 'gwneud', said short and softened after 'fedra i'"
       },
       {
        "cy": "i chi",
@@ -701,9 +717,9 @@
       },
       {
        "cy": "i ni",
-       "en": "us",
-       "note": "'i ni' before a verb: 'for us to'",
-       "intro": "The Welsh for us is i ni. I ni."
+       "en": "for us",
+       "note": "'i ni' before a verb: 'for us to'; 'us' alone is scene 3's 'ni'",
+       "intro": "The Welsh for for us is i ni. I ni."
       },
       {
        "cy": "siarad",
@@ -900,19 +916,13 @@
        "note": "with ''di' it means 'you have'"
       },
       {
-       "cy": "'di gneud",
-       "en": "done",
-       "note": "''di' is 'wedi' said short",
-       "intro": "The Welsh for done is 'di gneud. 'di gneud."
-      },
-      {
-       "cy": "ffafr â fi",
-       "en": "me a favour",
-       "intro": "The Welsh for me a favour is ffafr â fi. Ffafr â fi."
+       "cy": "'di gneud ffafr â fi",
+       "en": "done me a favour",
+       "note": "kept whole: 'done' alone is scene 7's 'wedi'i neud'; ''di' is 'wedi' said short",
+       "intro": "The Welsh for done me a favour is 'di gneud ffafr â fi. 'di gneud ffafr â fi."
       }
      ],
      "chains": [
-      "you've done",
       "you've done me a favour"
      ]
     }
@@ -958,7 +968,9 @@
       {
        "cy": "i mewn",
        "en": "in",
-       "intro": "The Welsh for in is i mewn. I mewn."
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "4.17a",
+       "revisitScene": 4
       },
       {
        "cy": "heddiw",
@@ -1197,8 +1209,10 @@
        "cy": "y un peth",
        "en": "the same",
        "introCy": "yr un peth",
-       "note": "said 'wna i'r un peth'; introduced as 'yr un peth'",
-       "intro": "The Welsh for the same is yr un peth. Yr un peth."
+       "intro": "The Welsh for the same is yr un peth. Yr un peth.",
+       "revisitOf": "12.14a",
+       "revisitScene": 12,
+       "note": "said 'wna i'r un peth'; introduced as 'yr un peth'"
       }
      ],
      "chains": [
@@ -1373,7 +1387,9 @@
        "revisitScene": 1
       }
      ],
-     "chains": []
+     "chains": [],
+     "duplicateOf": "12.07a",
+     "autoDuplicate": true
     }
    ],
    "notes": [
@@ -1411,9 +1427,11 @@
       {
        "cy": "neud",
        "en": "do",
-       "introCy": "gneud",
-       "note": "said 'fedra i neud'; introduced as 'gneud' (scene 2's 'i'w gneud')",
-       "intro": "The Welsh for do is gneud. Gneud."
+       "introCy": "gwneud",
+       "intro": "The Welsh for do is gwneud. Gwneud.",
+       "revisitOf": "12.06b",
+       "revisitScene": 12,
+       "note": "scene 12's 'gwneud', said short and softened after 'fedra i'"
       },
       {
        "cy": "i chi",
@@ -1676,7 +1694,9 @@
       {
        "cy": "i mewn",
        "en": "in",
-       "intro": "The Welsh for in is i mewn. I mewn."
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "4.17a",
+       "revisitScene": 4
       }
      ],
      "chains": [
@@ -1772,7 +1792,9 @@
       {
        "cy": "mi awn ni",
        "en": "we'll go",
-       "intro": "The Welsh for we'll go is mi awn ni. Mi awn ni."
+       "intro": "The Welsh for we'll go is mi awn ni. Mi awn ni.",
+       "revisitOf": "9.19a",
+       "revisitScene": 9
       },
       {
        "cy": "drwyddo fo",
@@ -1781,9 +1803,9 @@
       },
       {
        "cy": "yn ara bach",
-       "en": "slowly",
-       "note": "said 'fo'n ara bach'",
-       "intro": "The Welsh for slowly is yn ara bach. Yn ara bach."
+       "en": "nice and slowly",
+       "note": "said 'fo'n ara bach'; plain 'slowly' is scene 9's 'yn ara deg'",
+       "intro": "The Welsh for nice and slowly is yn ara bach. Yn ara bach."
       },
       {
        "cy": "'ta",
@@ -1855,7 +1877,9 @@
       {
        "cy": "i mewn",
        "en": "in",
-       "intro": "The Welsh for in is i mewn. I mewn."
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "4.17a",
+       "revisitScene": 4
       }
      ],
      "chains": [
