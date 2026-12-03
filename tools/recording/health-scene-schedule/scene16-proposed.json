@@ -1,0 +1,1185 @@
+{
+ "scene": 16,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
+  "scene13-proposed.json",
+  "scene14-proposed.json",
+  "scene15-proposed.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC16-F01-S03",
+   "text": "'Dim traffarth efo hi?' spells it 'traffarth'; scene 1 has 'trafferth'. Built as the pod has it (a spoken form). If it should be 'trafferth', it is a text-only fix, the take is kept."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "16.01",
+   "line": "SC16-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Ydach chi'n cymryd unrhyw foddion ar y funud?",
+   "en": "Are you taking any medicine at the moment?",
+   "builds": [
+    {
+     "id": "16.01a",
+     "cy": "Ydach chi'n cymryd unrhyw foddion ar y funud?",
+     "en": "Are you taking any medicine at the moment?",
+     "pieces": [
+      {
+       "cy": "ydach chi",
+       "en": "are you",
+       "intro": "The Welsh for are you is ydach chi. Ydach chi.",
+       "revisitOf": "14.05a",
+       "revisitScene": 14
+      },
+      {
+       "cy": "yn cymryd",
+       "en": "taking",
+       "note": "said 'chi'n cymryd'",
+       "intro": "The Welsh for taking is yn cymryd. Yn cymryd."
+      },
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "foddion",
+       "en": "medicine",
+       "introCy": "moddion",
+       "note": "met as 'foddion' after 'unrhyw'; introduced unmutated",
+       "intro": "The Welsh for medicine is moddion. Moddion."
+      },
+      {
+       "cy": "ar y funud",
+       "en": "at the moment",
+       "intro": "The Welsh for at the moment is ar y funud. Ar y funud.",
+       "revisitOf": "s01a",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "are you taking",
+      "are you taking any",
+      "are you taking any medicine",
+      "are you taking any medicine at the moment?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 5.",
+    "Pod English 'medication'."
+   ]
+  },
+  {
+   "id": "16.02",
+   "line": "SC16-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Unrhyw beth dros y cownter?",
+   "en": "Anything over the counter?",
+   "builds": [
+    {
+     "id": "16.02a",
+     "cy": "Unrhyw beth dros y cownter?",
+     "en": "Anything over the counter?",
+     "pieces": [
+      {
+       "cy": "unrhyw beth",
+       "en": "anything",
+       "intro": "The Welsh for anything is unrhyw beth. Unrhyw beth."
+      },
+      {
+       "cy": "dros y cownter",
+       "en": "over the counter",
+       "intro": "The Welsh for over the counter is dros y cownter. Dros y cownter."
+      }
+     ],
+     "chains": [
+      "anything over the counter?"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "16.03",
+   "line": "SC16-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Unrhyw alergeddau dach chi'n gwybod amdanyn nhw?",
+   "en": "Any allergies you know about?",
+   "builds": [
+    {
+     "id": "16.03a",
+     "cy": "Unrhyw alergeddau dach chi'n gwybod amdanyn nhw?",
+     "en": "Any allergies you know about?",
+     "pieces": [
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "alergeddau",
+       "en": "allergies",
+       "intro": "The Welsh for allergies is alergeddau. Alergeddau."
+      },
+      {
+       "cy": "dach chi'n gwybod",
+       "en": "you know",
+       "note": "kept whole: 'dach chi' is 'you are', with 'yn gwybod' it is 'you know'",
+       "intro": "The Welsh for you know is dach chi'n gwybod. Dach chi'n gwybod."
+      },
+      {
+       "cy": "amdanyn nhw",
+       "en": "about them",
+       "intro": "The Welsh for about them is amdanyn nhw. Amdanyn nhw."
+      }
+     ],
+     "chains": [
+      "any allergies",
+      "any allergies you know",
+      "any allergies you know about?"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh says 'about them': the English drops it.",
+    "Pod English 'that you know of'."
+   ]
+  },
+  {
+   "id": "16.04",
+   "line": "SC16-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Amlodipine, dyna hi.",
+   "en": "Amlodipine, that's the one.",
+   "builds": [
+    {
+     "id": "16.04a",
+     "cy": "dyna hi",
+     "en": "that's the one",
+     "pieces": [
+      {
+       "cy": "dyna hi",
+       "en": "that's the one",
+       "note": "'hi' is the tablet (feminine)",
+       "intro": "The Welsh for that's the one is dyna hi. Dyna hi."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "The drug name is left out of the build (like a bare name)."
+   ]
+  },
+  {
+   "id": "16.05",
+   "line": "SC16-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Ac ydach chi'n ei chymryd hi bob dydd?",
+   "en": "And are you taking it every day?",
+   "builds": [
+    {
+     "id": "16.05a",
+     "cy": "Ac ydach chi'n ei chymryd hi bob dydd?",
+     "en": "And are you taking it every day?",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "intro": "The Welsh for and is ac. Ac."
+      },
+      {
+       "cy": "ydach chi",
+       "en": "are you",
+       "intro": "The Welsh for are you is ydach chi. Ydach chi.",
+       "revisitOf": "14.05a",
+       "revisitScene": 14
+      },
+      {
+       "cy": "yn ei chymryd hi",
+       "en": "taking it",
+       "note": "'hi' is the tablet; 'ei' before it changes cymryd to chymryd",
+       "intro": "The Welsh for taking it is yn ei chymryd hi. Yn ei chymryd hi."
+      },
+      {
+       "cy": "bob dydd",
+       "en": "every day",
+       "introCy": "pob dydd",
+       "intro": "The Welsh for every day is pob dydd. Pob dydd.",
+       "revisitOf": "s09",
+       "revisitScene": 1,
+       "note": "said 'bob dydd' (scene 1)"
+      }
+     ],
+     "chains": [
+      "and are you",
+      "and are you taking it",
+      "and are you taking it every day?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 4.",
+    "Pod English 'And you're taking it every day?'; the Welsh asks it as a question."
+   ]
+  },
+  {
+   "id": "16.06",
+   "line": "SC16-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Dim traffarth efo hi?",
+   "en": "No trouble with it?",
+   "builds": [
+    {
+     "id": "16.06a",
+     "cy": "Dim traffarth efo hi?",
+     "en": "No trouble with it?",
+     "pieces": [
+      {
+       "cy": "dim",
+       "en": "not",
+       "intro": "The Welsh for not is dim. Dim.",
+       "revisitOf": "s18a",
+       "revisitScene": 1,
+       "note": "here 'no'"
+      },
+      {
+       "cy": "traffarth",
+       "en": "trouble",
+       "introCy": "trafferth",
+       "intro": "The Welsh for trouble is trafferth. Trafferth.",
+       "revisitOf": "s18b",
+       "revisitScene": 1,
+       "note": "said 'traffarth', the spoken form of scene 1's 'trafferth'"
+      },
+      {
+       "cy": "efo hi",
+       "en": "with it",
+       "note": "'hi' is the tablet",
+       "intro": "The Welsh for with it is efo hi. Efo hi."
+      }
+     ],
+     "chains": [
+      "no trouble",
+      "no trouble with it?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 3.",
+    "The pod writes 'traffarth' (scene 1 taught 'trafferth'); built as the pod has it."
+   ]
+  },
+  {
+   "id": "16.07",
+   "line": "SC16-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Da iawn.",
+   "en": "Very good.",
+   "builds": [
+    {
+     "id": "16.07a",
+     "cy": "Da iawn",
+     "en": "Very good",
+     "pieces": [
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "very good"
+     ],
+     "duplicateOf": "s06",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Scene 1's 'Da iawn': a revisit."
+   ]
+  },
+  {
+   "id": "16.08",
+   "line": "SC16-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Reit — mae gen i bob dim dw i ei angen.",
+   "en": "Right, I've got everything I need.",
+   "builds": [
+    {
+     "id": "16.08a",
+     "cy": "Reit — mae gen i bob dim dw i ei angen",
+     "en": "Right, I've got everything I need",
+     "pieces": [
+      {
+       "cy": "reit",
+       "en": "right",
+       "intro": "The Welsh for right is reit. Reit.",
+       "revisitOf": "s12",
+       "revisitScene": 1
+      },
+      {
+       "cy": "mae gen i",
+       "en": "I've got",
+       "intro": "The Welsh for I've got is mae gen i. Mae gen i.",
+       "revisitOf": "t04a",
+       "revisitScene": 2
+      },
+      {
+       "cy": "bob dim",
+       "en": "everything",
+       "introCy": "pob dim",
+       "intro": "The Welsh for everything is pob dim. Pob dim.",
+       "revisitOf": "s19",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dw i ei angen",
+       "en": "I need",
+       "introCy": "dw i angen",
+       "intro": "The Welsh for I need is dw i angen. Dw i angen.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "with 'ei' (it): 'that I need'"
+      }
+     ],
+     "chains": [
+      "right, I've got",
+      "right, I've got everything",
+      "right, I've got everything I need"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 4, every piece met."
+   ]
+  },
+  {
+   "id": "16.09",
+   "line": "SC16-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Dewch i ni gael golwg arnoch chi.",
+   "en": "Let's have a look at you.",
+   "builds": [
+    {
+     "id": "16.09a",
+     "cy": "Dewch i ni gael golwg arnoch chi",
+     "en": "Let's have a look at you",
+     "pieces": [
+      {
+       "cy": "dewch i ni gael",
+       "en": "let's have",
+       "intro": "The Welsh for let's have is dewch i ni gael. Dewch i ni gael.",
+       "revisitOf": "s29",
+       "revisitScene": 1
+      },
+      {
+       "cy": "golwg",
+       "en": "a look",
+       "intro": "The Welsh for a look is golwg. Golwg.",
+       "revisitOf": "s29",
+       "revisitScene": 1
+      },
+      {
+       "cy": "arnoch chi",
+       "en": "at you",
+       "intro": "The Welsh for at you is arnoch chi. Arnoch chi.",
+       "revisitOf": "s29",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "let's have a look",
+      "let's have a look at you"
+     ]
+    }
+   ],
+   "notes": [
+    "Scene 1's 29 without 'Rŵan 'ta': its own build, every piece met."
+   ]
+  },
+  {
+   "id": "16.10",
+   "line": "SC16-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Unrhyw alergeddau dach chi'n gwybod amdanyn nhw?",
+   "en": "Any allergies you know about?",
+   "builds": [
+    {
+     "id": "16.10a",
+     "cy": "Unrhyw alergeddau dach chi'n gwybod amdanyn nhw?",
+     "en": "Any allergies you know about?",
+     "pieces": [
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "alergeddau",
+       "en": "allergies",
+       "intro": "The Welsh for allergies is alergeddau. Alergeddau."
+      },
+      {
+       "cy": "dach chi'n gwybod",
+       "en": "you know",
+       "note": "kept whole: 'dach chi' is 'you are', with 'yn gwybod' it is 'you know'",
+       "intro": "The Welsh for you know is dach chi'n gwybod. Dach chi'n gwybod."
+      },
+      {
+       "cy": "amdanyn nhw",
+       "en": "about them",
+       "intro": "The Welsh for about them is amdanyn nhw. Amdanyn nhw."
+      }
+     ],
+     "chains": [
+      "any allergies",
+      "any allergies you know",
+      "any allergies you know about?"
+     ],
+     "duplicateOf": "16.03a"
+    }
+   ],
+   "notes": [
+    "Word for word 3: a revisit."
+   ]
+  },
+  {
+   "id": "16.11",
+   "line": "SC16-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Unrhyw foddion dach chi'n eu cymryd?",
+   "en": "Any medicine you're taking?",
+   "builds": [
+    {
+     "id": "16.11a",
+     "cy": "Unrhyw foddion dach chi'n eu cymryd?",
+     "en": "Any medicine you're taking?",
+     "pieces": [
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "foddion",
+       "en": "medicine",
+       "introCy": "moddion",
+       "note": "met as 'foddion' after 'unrhyw'; introduced unmutated",
+       "intro": "The Welsh for medicine is moddion. Moddion."
+      },
+      {
+       "cy": "dach chi'n eu cymryd",
+       "en": "you're taking",
+       "note": "kept whole; 'eu' (them) is not said in English",
+       "intro": "The Welsh for you're taking is dach chi'n eu cymryd. Dach chi'n eu cymryd."
+      }
+     ],
+     "chains": [
+      "any medicine",
+      "any medicine you're taking?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 3, 'foddion' from 1."
+   ]
+  },
+  {
+   "id": "16.12",
+   "line": "SC16-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Brech penisilin — dw i'n rhoi hynny mewn llythrennau bras ar eich cofnod chi rŵan.",
+   "en": "Penicillin rash, I'm putting that in big letters on your record now.",
+   "builds": [
+    {
+     "id": "16.12a",
+     "cy": "Brech penisilin",
+     "en": "Penicillin rash",
+     "pieces": [
+      {
+       "cy": "brech",
+       "en": "rash",
+       "intro": "The Welsh for rash is brech. Brech."
+      },
+      {
+       "cy": "penisilin",
+       "en": "penicillin",
+       "intro": "The Welsh for penicillin is penisilin. Penisilin."
+      }
+     ],
+     "chains": [
+      "penicillin rash"
+     ]
+    },
+    {
+     "id": "16.12b",
+     "cy": "dw i'n rhoi hynny mewn llythrennau bras",
+     "en": "I'm putting that in big letters",
+     "pieces": [
+      {
+       "cy": "dw i'n rhoi hynny",
+       "en": "I'm putting that",
+       "note": "kept whole: 'that' alone is 'honno' (scene 15)",
+       "intro": "The Welsh for I'm putting that is dw i'n rhoi hynny. Dw i'n rhoi hynny."
+      },
+      {
+       "cy": "mewn llythrennau bras",
+       "en": "in big letters",
+       "intro": "The Welsh for in big letters is mewn llythrennau bras. Mewn llythrennau bras."
+      }
+     ],
+     "chains": [
+      "I'm putting that in big letters"
+     ]
+    },
+    {
+     "id": "16.12c",
+     "cy": "ar eich cofnod chi rŵan",
+     "en": "on your record now",
+     "pieces": [
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "cofnod chi",
+       "en": "record",
+       "note": "chi goes with eich, not said in English",
+       "intro": "The Welsh for record is cofnod chi. Cofnod chi."
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "on your",
+      "on your record",
+      "on your record now"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds at the dash and before 'ar'.",
+    "Welsh says 'rash penicillin': the English is 'penicillin rash'."
+   ]
+  },
+  {
+   "id": "16.13",
+   "line": "SC16-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Be'n union sy'n digwydd?",
+   "en": "What happens exactly?",
+   "builds": [
+    {
+     "id": "16.13a",
+     "cy": "Be'n union sy'n digwydd?",
+     "en": "What happens exactly?",
+     "pieces": [
+      {
+       "cy": "be'n union",
+       "en": "what exactly",
+       "intro": "The Welsh for what exactly is be'n union. Be'n union."
+      },
+      {
+       "cy": "sy'n digwydd",
+       "en": "happens",
+       "intro": "The Welsh for happens is sy'n digwydd. Sy'n digwydd."
+      }
+     ],
+     "chains": [
+      "what happens exactly?"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "16.14",
+   "line": "SC16-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Dim ond y frech, neu unrhyw chwyddo, unrhyw drafferth anadlu?",
+   "en": "Only the rash, or any swelling, any trouble breathing?",
+   "builds": [
+    {
+     "id": "16.14a",
+     "cy": "Dim ond y frech",
+     "en": "Only the rash",
+     "pieces": [
+      {
+       "cy": "dim ond",
+       "en": "only",
+       "intro": "The Welsh for only is dim ond. Dim ond.",
+       "revisitOf": "6.03a",
+       "revisitScene": 6
+      },
+      {
+       "cy": "y frech",
+       "en": "the rash",
+       "note": "contains its trigger: 'y' softens brech (a feminine word)",
+       "intro": "The Welsh for the rash is y frech. Y frech."
+      }
+     ],
+     "chains": [
+      "only the rash"
+     ]
+    },
+    {
+     "id": "16.14b",
+     "cy": "neu unrhyw chwyddo, unrhyw drafferth anadlu?",
+     "en": "or any swelling, any trouble breathing?",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu.",
+       "revisitOf": "13.02c",
+       "revisitScene": 13
+      },
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "chwyddo",
+       "en": "swelling",
+       "intro": "The Welsh for swelling is chwyddo. Chwyddo."
+      },
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "drafferth",
+       "en": "trouble",
+       "introCy": "trafferth",
+       "intro": "The Welsh for trouble is trafferth. Trafferth.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "anadlu",
+       "en": "breathing",
+       "intro": "The Welsh for breathing is anadlu. Anadlu."
+      }
+     ],
+     "chains": [
+      "or any",
+      "or any swelling",
+      "or any swelling, any",
+      "or any swelling, any trouble",
+      "or any swelling, any trouble breathing?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the first comma.",
+    "Pod English 'just the rash'; 'dim ond' is 'only' (scene 6)."
+   ]
+  },
+  {
+   "id": "16.15",
+   "line": "SC16-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Mae hynna wedi'i nodi.",
+   "en": "That's been noted.",
+   "builds": [
+    {
+     "id": "16.15a",
+     "cy": "Mae hynna wedi'i nodi",
+     "en": "That's been noted",
+     "pieces": [
+      {
+       "cy": "mae hynna",
+       "en": "that's",
+       "intro": "The Welsh for that's is mae hynna. Mae hynna.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wedi'i nodi",
+       "en": "been noted",
+       "intro": "The Welsh for been noted is wedi'i nodi. Wedi'i nodi."
+      }
+     ],
+     "chains": [
+      "that's been noted"
+     ]
+    }
+   ],
+   "notes": [
+    "Pod English 'That's noted'."
+   ]
+  },
+  {
+   "id": "16.16",
+   "line": "SC16-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Mae o'n golygu bod 'na un neu ddau wrthfiotig y byddwn ni'n eu hosgoi — a digon o rai eraill y medrwn ni eu defnyddio'n saff.",
+   "en": "It means there are one or two antibiotics that we'll avoid, and plenty of others we can use safely.",
+   "builds": [
+    {
+     "id": "16.16a",
+     "cy": "Mae o'n golygu",
+     "en": "It means",
+     "pieces": [
+      {
+       "cy": "mae o",
+       "en": "it's",
+       "intro": "The Welsh for it's is mae o. Mae o.",
+       "revisitOf": "t09",
+       "revisitScene": 2,
+       "note": "with 'yn golygu': 'it means'"
+      },
+      {
+       "cy": "yn golygu",
+       "en": "means",
+       "note": "said 'o'n golygu'",
+       "intro": "The Welsh for means is yn golygu. Yn golygu."
+      }
+     ],
+     "chains": [
+      "it means"
+     ]
+    },
+    {
+     "id": "16.16b",
+     "cy": "bod 'na un neu ddau wrthfiotig",
+     "en": "there are one or two antibiotics",
+     "pieces": [
+      {
+       "cy": "bod 'na",
+       "en": "there are",
+       "note": "after 'golygu': 'that there are'",
+       "intro": "The Welsh for there are is bod 'na. Bod 'na."
+      },
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un.",
+       "revisitOf": "15.04b",
+       "revisitScene": 15
+      },
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu.",
+       "revisitOf": "13.02c",
+       "revisitScene": 13
+      },
+      {
+       "cy": "ddau",
+       "en": "two",
+       "introCy": "dau",
+       "note": "met as 'ddau' after 'neu'; introduced unmutated",
+       "intro": "The Welsh for two is dau. Dau."
+      },
+      {
+       "cy": "wrthfiotig",
+       "en": "antibiotics",
+       "introCy": "gwrthfiotig",
+       "note": "met as 'wrthfiotig' after 'dau'; introduced unmutated (Welsh keeps it singular after a number)",
+       "intro": "The Welsh for antibiotics is gwrthfiotig. Gwrthfiotig."
+      }
+     ],
+     "chains": [
+      "there are one",
+      "there are one or",
+      "there are one or two",
+      "there are one or two antibiotics"
+     ]
+    },
+    {
+     "id": "16.16c",
+     "cy": "y byddwn ni'n eu hosgoi",
+     "en": "that we'll avoid",
+     "pieces": [
+      {
+       "cy": "y byddwn ni",
+       "en": "that we'll",
+       "intro": "The Welsh for that we'll is y byddwn ni. Y byddwn ni."
+      },
+      {
+       "cy": "yn eu hosgoi",
+       "en": "avoid",
+       "note": "said 'ni'n eu hosgoi'; 'eu' (them) before it adds the h",
+       "intro": "The Welsh for avoid is yn eu hosgoi. Yn eu hosgoi."
+      }
+     ],
+     "chains": [
+      "that we'll avoid"
+     ]
+    },
+    {
+     "id": "16.16d",
+     "cy": "a digon o rai eraill",
+     "en": "and plenty of others",
+     "pieces": [
+      {
+       "cy": "a digon o",
+       "en": "and plenty of",
+       "intro": "The Welsh for and plenty of is a digon o. A digon o."
+      },
+      {
+       "cy": "rai eraill",
+       "en": "others",
+       "introCy": "rhai eraill",
+       "note": "met as 'rai eraill' after 'o'; introduced unmutated",
+       "intro": "The Welsh for others is rhai eraill. Rhai eraill."
+      }
+     ],
+     "chains": [
+      "and plenty of others"
+     ]
+    },
+    {
+     "id": "16.16e",
+     "cy": "y medrwn ni eu defnyddio'n saff",
+     "en": "we can use safely",
+     "pieces": [
+      {
+       "cy": "y medrwn ni",
+       "en": "we can",
+       "intro": "The Welsh for we can is y medrwn ni. Y medrwn ni.",
+       "revisitOf": "5.18a",
+       "revisitScene": 5
+      },
+      {
+       "cy": "eu defnyddio",
+       "en": "use them",
+       "note": "'eu' before it is 'them'",
+       "intro": "The Welsh for use them is eu defnyddio. Eu defnyddio."
+      },
+      {
+       "cy": "yn saff",
+       "en": "safely",
+       "note": "said 'defnyddio'n saff'",
+       "intro": "The Welsh for safely is yn saff. Yn saff."
+      }
+     ],
+     "chains": [
+      "we can use them",
+      "we can use them safely"
+     ]
+    }
+   ],
+   "notes": [
+    "5 builds: after 'golygu', before each 'y' and at the dash.",
+    "Pod English 'antibiotics' (Welsh singular after 'dau')."
+   ]
+  },
+  {
+   "id": "16.17",
+   "line": "SC16-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Ydach chi'n cymryd unrhyw foddion ar y funud?",
+   "en": "Are you taking any medicine at the moment?",
+   "builds": [
+    {
+     "id": "16.17a",
+     "cy": "Ydach chi'n cymryd unrhyw foddion ar y funud?",
+     "en": "Are you taking any medicine at the moment?",
+     "pieces": [
+      {
+       "cy": "ydach chi",
+       "en": "are you",
+       "intro": "The Welsh for are you is ydach chi. Ydach chi.",
+       "revisitOf": "14.05a",
+       "revisitScene": 14
+      },
+      {
+       "cy": "yn cymryd",
+       "en": "taking",
+       "note": "said 'chi'n cymryd'",
+       "intro": "The Welsh for taking is yn cymryd. Yn cymryd."
+      },
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "foddion",
+       "en": "medicine",
+       "introCy": "moddion",
+       "note": "met as 'foddion' after 'unrhyw'; introduced unmutated",
+       "intro": "The Welsh for medicine is moddion. Moddion."
+      },
+      {
+       "cy": "ar y funud",
+       "en": "at the moment",
+       "intro": "The Welsh for at the moment is ar y funud. Ar y funud.",
+       "revisitOf": "s01a",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "are you taking",
+      "are you taking any",
+      "are you taking any medicine",
+      "are you taking any medicine at the moment?"
+     ],
+     "duplicateOf": "16.01a"
+    }
+   ],
+   "notes": [
+    "Word for word 1: a revisit."
+   ]
+  },
+  {
+   "id": "16.18",
+   "line": "SC16-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Mae hynny'n iawn — oes gynnoch chi'r rhestr ailadrodd efo chi?",
+   "en": "That's okay, have you got the repeat list with you?",
+   "builds": [
+    {
+     "id": "16.18a",
+     "cy": "Mae hynny'n iawn",
+     "en": "That's okay",
+     "pieces": [
+      {
+       "cy": "mae hynny'n iawn",
+       "en": "that's okay",
+       "note": "the statement form of scene 13's 'ydy hynny'n iawn'",
+       "intro": "The Welsh for that's okay is mae hynny'n iawn. Mae hynny'n iawn."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "16.18b",
+     "cy": "oes gynnoch chi'r rhestr ailadrodd efo chi?",
+     "en": "have you got the repeat list with you?",
+     "pieces": [
+      {
+       "cy": "oes gynnoch chi",
+       "en": "have you got",
+       "intro": "The Welsh for have you got is oes gynnoch chi. Oes gynnoch chi.",
+       "revisitOf": "6.02a",
+       "revisitScene": 6
+      },
+      {
+       "cy": "y rhestr ailadrodd",
+       "en": "the repeat list",
+       "note": "said 'gynnoch chi'r rhestr'",
+       "intro": "The Welsh for the repeat list is y rhestr ailadrodd. Y rhestr ailadrodd."
+      },
+      {
+       "cy": "efo chi",
+       "en": "with you",
+       "intro": "The Welsh for with you is efo chi. Efo chi.",
+       "revisitOf": "t04b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "have you got the repeat list",
+      "have you got the repeat list with you?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Pod English 'That's alright'."
+   ]
+  },
+  {
+   "id": "16.19",
+   "line": "SC16-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Mae'r rhestr yna'n aur — gadwch i mi ei chopïo hi i mewn.",
+   "en": "That list is gold, let me copy it in.",
+   "builds": [
+    {
+     "id": "16.19a",
+     "cy": "Mae'r rhestr yna'n aur",
+     "en": "That list is gold",
+     "pieces": [
+      {
+       "cy": "mae'r rhestr yna",
+       "en": "that list is",
+       "intro": "The Welsh for that list is is mae'r rhestr yna. Mae'r rhestr yna."
+      },
+      {
+       "cy": "yn aur",
+       "en": "gold",
+       "note": "said 'yna'n aur'",
+       "intro": "The Welsh for gold is yn aur. Yn aur."
+      }
+     ],
+     "chains": [
+      "that list is gold"
+     ]
+    },
+    {
+     "id": "16.19b",
+     "cy": "gadwch i mi ei chopïo hi i mewn",
+     "en": "let me copy it in",
+     "pieces": [
+      {
+       "cy": "gadwch i mi",
+       "en": "let me",
+       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi.",
+       "revisitOf": "5.10b",
+       "revisitScene": 5
+      },
+      {
+       "cy": "ei chopïo hi",
+       "en": "copy it",
+       "note": "'hi' is the list; 'ei' before it changes copïo to chopïo",
+       "intro": "The Welsh for copy it is ei chopïo hi. Ei chopïo hi."
+      },
+      {
+       "cy": "i mewn",
+       "en": "in",
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "13.12a",
+       "revisitScene": 13
+      }
+     ],
+     "chains": [
+      "let me copy it",
+      "let me copy it in"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "16.20",
+   "line": "SC16-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Wedyn mae gen i bob dim, ac mi fedrwn ni gael golwg arnoch chi.",
+   "en": "After that I've got everything, and we can have a look at you.",
+   "builds": [
+    {
+     "id": "16.20a",
+     "cy": "Wedyn mae gen i bob dim",
+     "en": "After that I've got everything",
+     "pieces": [
+      {
+       "cy": "wedyn",
+       "en": "after that",
+       "intro": "The Welsh for after that is wedyn. Wedyn.",
+       "revisitOf": "15.22b",
+       "revisitScene": 15
+      },
+      {
+       "cy": "mae gen i",
+       "en": "I've got",
+       "intro": "The Welsh for I've got is mae gen i. Mae gen i.",
+       "revisitOf": "t04a",
+       "revisitScene": 2
+      },
+      {
+       "cy": "bob dim",
+       "en": "everything",
+       "introCy": "pob dim",
+       "intro": "The Welsh for everything is pob dim. Pob dim.",
+       "revisitOf": "s19",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "after that, I've got",
+      "after that, I've got everything"
+     ]
+    },
+    {
+     "id": "16.20b",
+     "cy": "ac mi fedrwn ni gael golwg arnoch chi",
+     "en": "and we can have a look at you",
+     "pieces": [
+      {
+       "cy": "ac mi fedrwn ni",
+       "en": "and we can",
+       "intro": "The Welsh for and we can is ac mi fedrwn ni. Ac mi fedrwn ni."
+      },
+      {
+       "cy": "gael",
+       "en": "have",
+       "introCy": "cael",
+       "note": "met as 'gael' after 'fedrwn ni'; introduced unmutated",
+       "intro": "The Welsh for have is cael. Cael."
+      },
+      {
+       "cy": "golwg",
+       "en": "a look",
+       "intro": "The Welsh for a look is golwg. Golwg.",
+       "revisitOf": "s29",
+       "revisitScene": 1
+      },
+      {
+       "cy": "arnoch chi",
+       "en": "at you",
+       "intro": "The Welsh for at you is arnoch chi. Arnoch chi.",
+       "revisitOf": "s29",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "and we can have",
+      "and we can have a look",
+      "and we can have a look at you"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Pod English 'Then'; 'wedyn' is 'after that' (scene 15)."
+   ]
+  }
+ ]
+}
