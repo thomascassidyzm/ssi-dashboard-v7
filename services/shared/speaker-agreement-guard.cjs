@@ -418,7 +418,11 @@ function guardSpeakerForm({ language, original, variant, knownTexts = [] }) {
       continue
     }
     const why = ref.person === 'amb' ? `"${ref.via}" can be I or he/she and the known side does not say` : `undeterminable (${ref.why})`
-    out.reverted.push({ change, why }); out.flags.push({ change, why })
+    // needsKnown (cs #199·AO): a word only the known side can place. With NO known text at all this revert is not a
+    // reading but a missing input — the render route holds such a text instead of storing/speaking the masculine
+    // (render-gender-prep.cjs). 'shape-changed' / 'not-a-gender-change' / 'unguarded-language' are not marked: no
+    // English would change them.
+    out.reverted.push({ change, why }); out.flags.push({ change, why, needsKnown: true })
   }
   const form = result.join(' ')
   // rebuild with the original's own spacing where nothing changed

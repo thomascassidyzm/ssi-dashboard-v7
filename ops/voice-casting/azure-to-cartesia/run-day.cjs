@@ -107,6 +107,7 @@ const APPROVAL = APPROVER === 'kai' && REASON ? `kai:${new Date().toISOString().
   : `${APPROVER}:${new Date().toISOString().slice(0, 10)}:${REASON}`
 const STOP_CODES = new Set(['DAILY_TOTAL_CAP', 'DAILY_CAP', 'POOL_SHARE', 'POOL_OVERAGE', 'PROVIDER_POOL', 'USAGE_UNREADABLE', 'LEDGER',
   'TRIPPED', 'STOPPED_BY_TOM', 'NOT_IN_CHAIN', 'APPROVAL_UNVERIFIED', 'RATE_CAPPED', 'IDENTITY_REQUIRED'])
+const OUTAGE_CODES = new Set(['APPROVAL_CHECK_UNAVAILABLE', 'POPTY_RESTARTING']) // nothing rendered: never a sent ask (cs #386·AN)
 const LIMIT_TEXT = /quota|credit|insufficient|payment|\b402\b|limit (reached|exceeded)|exceed/i
 const RENDER_TIMEOUT_MS = 120_000
 const LINK_TIMEOUT_MS = 60_000
@@ -341,7 +342,8 @@ async function main() {
   const rowKey = (r) => r.key || (fileAsks[r.idx] ? askKey(fileAsks[r.idx]) : `idx:${r.idx}`)
   // cs #386·AN: APPROVAL_CHECK_UNAVAILABLE (503) means the surface could not be asked and NOTHING was rendered (approval-origin.cjs),
   // so such a row is not a sent ask: a relaunch sends it again (2 Dec 23:34Z, a surface restart logged 5 jpn asks this way).
-  const rendered = new Map(own.filter((r) => r.kind === 'render' && r.code !== 'APPROVAL_CHECK_UNAVAILABLE').map((r) => [rowKey(r), r]))
+  // Same for POPTY_RESTARTING (503 while Popty drains for a deploy: 'Nothing was rendered, applied or spent'; 3 Dec 00:29Z).
+  const rendered = new Map(own.filter((r) => r.kind === 'render' && !OUTAGE_CODES.has(r.code)).map((r) => [rowKey(r), r]))
   const linkedKey = new Set(own.filter((r) => r.kind === 'link').map(rowKey))
   const gapKey = new Set(own.filter((r) => r.kind === 'gap').map(rowKey))
   const start = tally()
@@ -417,6 +419,13 @@ async function main() {
       const end = Date.now() + 600_000
       while (Date.now() < end && await surfaceDown('')) await sleep(15_000)
       await sleep(60_000)
+      r = await post(`${BASE}/api/audio/render`, body, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
+    }
+    // DEPLOY DRAIN (cs #386·AN): POPTY_RESTARTING says 'send this same call again in about 2 min' and that nothing was spent.
+    // Do exactly that, every 2 min for up to 20 min; still draining after that, it is logged and the 5-in-a-row rule stops the run.
+    for (let k = 0; k < 10 && r.json && r.json.code === 'POPTY_RESTARTING'; k++) {
+      if (k === 0) append({ kind: 'popty-draining', idx, key, at: new Date().toISOString(), error: String(r.json.error || '').slice(0, 300) })
+      await sleep(120_000)
       r = await post(`${BASE}/api/audio/render`, body, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
     }
     // POPTY-RESTART RULE (header): connection-level failure → wait for green /health (≤10 min) → this ask once more.

@@ -183,12 +183,14 @@ const STRIP = ['_lego', 'known_audio_id', 'target1_audio_id', 'target2_audio_id'
 /** Pure: edit-batch ops + clip needs. clips = { "role|text": audioId }. */
 function build(id, D, clips) {
   const it = ITEMS[id]; const ops = [], need = [], log = [], holds = [];
-  const clip = (role, text) => { need.push({ role, text }); return clips[`${role}|${text}`] || null; };
+  // known: the English of the row this clip is for. Sent as knownText on target renders (cs #199·AO): the rows are written
+  // AFTER the renders, so gender prep cannot read the English from them ("come se fossi pronto a" went masculine in #988).
+  const clip = (role, text, known) => { need.push({ role, text, ...(known && role.startsWith('target') ? { known } : {}) }); return clips[`${role}|${text}`] || null; };
   const linkLego = (lid, slot, a) => ops.push({ op: 'audio.link', target: 'lego', lego_id: lid, slot, audio_id: a });
   const linkPhrase = (pid, slot, a) => ops.push({ op: 'audio.link', target: 'phrase', phrase_id: pid, slot, audio_id: a });
   const legoClips = (lid, h, slots = ['known', 'target1', 'target2', 'presentation']) => {
     const out = {};
-    for (const slot of slots) { const a = clip(slot, slot === 'presentation' ? h.intro : slot === 'known' ? h.known : h.target); out[slot] = a; if (a) linkLego(lid, slot, a); }
+    for (const slot of slots) { const a = clip(slot, slot === 'presentation' ? h.intro : slot === 'known' ? h.known : h.target, h.known); out[slot] = a; if (a) linkLego(lid, slot, a); }
     return out;
   };
   if (it.kind === 'rows' || it.kind === 'recut') {
@@ -202,7 +204,7 @@ function build(id, D, clips) {
       const pid = `${COURSE}:${r.id}`; const knownChanged = r.known !== r.from[0];
       const slots = knownChanged ? ['known', 'target1', 'target2'] : ['target1', 'target2'];
       ops.push({ op: 'phrase.update', phrase_id: pid, set: { known_text: r.known, target_text: r.target, ...Object.fromEntries(slots.map((s) => [`${s}_audio_id`, null])) }, expect: { known_text: r.from[0], target_text: r.from[1] } });
-      for (const s of slots) { const a = clip(s, s === 'known' ? r.known : r.target); if (a) linkPhrase(pid, s, a); }
+      for (const s of slots) { const a = clip(s, s === 'known' ? r.known : r.target, r.known); if (a) linkPhrase(pid, s, a); }
       log.push(`  reword ${r.id}: ${r.from[0]} | ${r.from[1]}  →  ${r.known} | ${r.target}`);
     }
     return { ops, need, log, holds };
@@ -253,7 +255,7 @@ function build(id, D, clips) {
     const row = { ...tmpl }; for (const c of [...STRIP, 'qa_checked', 'frame_mask']) delete row[c];
     Object.assign(row, { id: `${COURSE}:${nid}`, seed_number: it.seed, lego_index: idx, phrase_role: role, position: takePos(idx, position), known_text: known, target_text: target, introduce: true, status: 'draft', connected_lego_ids: [], lego_position: 'middle', word_count: target.length, lego_count: 1, metadata: { format: 'build_use', source: 'cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)', ...(bare ? { buildup: 'lego' } : {}) }, hand_edited_by: null, hand_edited_at: null, hand_order: null, hand_edit_held: null });
     ops.push({ op: 'phrase.insert', row });
-    const k = cl.known || clip('known', known), t1 = cl.target1 || clip('target1', target), t2 = cl.target2 || clip('target2', target);
+    const k = cl.known || clip('known', known), t1 = cl.target1 || clip('target1', target, known), t2 = cl.target2 || clip('target2', target, known);
     for (const [slot, a] of [['known', k], ['target1', t1], ['target2', t2]]) if (a) linkPhrase(row.id, slot, a);
     log.push(`  new ${nid} ${role}${bare ? ' (bare LEGO)' : ''}: ${known} | ${target}`);
   };
@@ -268,7 +270,9 @@ async function renderNeeds(id, need, real) {
   let chars = 0; const refused = []; const seen = new Set();
   for (const n of need) {
     const key = `${n.role}|${n.text}`; if (clips[key] || seen.has(key)) continue; seen.add(key);
-    let res = await post('/api/audio/render', { courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id}`, dryRun: !real });
+    // A target text two rows share with different English still gets ONE render (seen), so its knownText is the first row's.
+    const kt = n.known ? { knownText: n.known } : {};
+    let res = await post('/api/audio/render', { courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id}`, dryRun: !real, ...kt });
     let b = res.body || {};
     if (b.code === 'EXISTS_IN_LANGUAGE') {
       // cs #894 rule (Kai's room, 2 Dec): link an existing clip only when it is in this course's own voice for the slot,
@@ -283,7 +287,7 @@ async function renderNeeds(id, need, real) {
       }
       if (real && process.env.CS_CONV_TOKEN) {
         const r2 = await fetch(POPTY + '/api/audio/render', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT, 'x-cs-conv': process.env.CS_CONV_TOKEN },
-          body: JSON.stringify({ courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id} (course voice)`, approval: APPROVAL }) });
+          body: JSON.stringify({ courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id} (course voice)`, approval: APPROVAL, ...kt }) });
         res = { status: r2.status, body: await r2.json().catch(() => ({})) }; b = res.body || {};
         console.log(`  ${n.role} "${n.text}" → EXISTS_IN_LANGUAGE (other voices: ${cands.map((c) => c.voice).join(', ')}); course-voice re-record with Kai approval → ${res.status} ${b.source || b.code || ''}`);
       } else if (!real) { console.log(`  DRY ${n.role} "${n.text}" → EXISTS_IN_LANGUAGE, no course-voice clip; would re-record with Kai approval (${n.text.length})`); chars += n.text.length; continue; }

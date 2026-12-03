@@ -5754,7 +5754,8 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         if (error) throw new RenderRequestError(`course_gender_expansions unreadable (${error.message}) — not rendered in the unprepared form`, 503, 'GENDER_PREP_MISSING')
         return (data || [])[0] || null
       },
-      ensureGender: ({ courseCode, text }) => genderHaikuService.ensureExpansionForText(courseCode, text, supabase),
+      ensureGender: ({ courseCode, text, knownTexts, holdWithoutKnown }) =>
+        genderHaikuService.ensureExpansionForText(courseCode, text, supabase, { knownTexts, holdWithoutKnown }),
       markerForm: ({ text, language, role }) => {
         if (!genderService.hasGenderMarker(text)) return null
         const m = genderService.analyzeAndExpand(text, language, role)

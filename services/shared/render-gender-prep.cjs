@@ -57,7 +57,8 @@ function readingOf(row, role) {
  *   'marker'        — the "(a)" marker fallback
  *   'as-written'    — the course needs no prep, or the text has no speaker-gendered word
  * deps.genderRow({ courseCode, text }) → { expanded_f, expanded_m } | null          one row, text_side 'target'
- * deps.ensureGender({ courseCode, text }) → { status, row? }                         gender-haiku-service.ensureExpansionForText
+ * deps.ensureGender({ courseCode, text, knownTexts, holdWithoutKnown }) → { status, row?, flagged? }   gender-haiku-service.ensureExpansionForText
+ * Refuses 409 GENDER_PREP_NO_KNOWN when ensure answers 'needs-known' (no English for a word only English can place).
  * deps.markerForm({ text, language, role }) → string | null                          gender-expansion-service marker fallback
  */
 async function speakerForm(req, { language }, deps) {
@@ -68,15 +69,28 @@ async function speakerForm(req, { language }, deps) {
   if (row) return done(readingOf(row, req.role), 'stored')
   let ensured
   try {
-    ensured = deps.ensureGender ? await deps.ensureGender({ courseCode: req.courseCode, text }) : { status: 'skipped' }
+    // knownTexts: the caller's own English for this text (body knownText) — an apply tool renders BEFORE its rows exist,
+    // so the rows cannot supply it. holdWithoutKnown: see the 'needs-known' refusal below.
+    const ask = { courseCode: req.courseCode, text, knownTexts: req.knownTexts || [], holdWithoutKnown: true }
+    ensured = deps.ensureGender ? await deps.ensureGender(ask) : { status: 'skipped' }
     // ONE more ask when the model's answer did not parse (1 of 8 on the first live proof, 2026-11-19): a refusal here is
     // never re-sent by the night runners, so a slot would stay empty for a parse hiccup. A text model call, not a render.
-    if (ensured.status === 'llm-failed' && deps.ensureGender) ensured = await deps.ensureGender({ courseCode: req.courseCode, text })
+    if (ensured.status === 'llm-failed' && deps.ensureGender) ensured = await deps.ensureGender(ask)
   } catch (e) {
     throw new GenderPrepError(`gender prep for "${text.slice(0, 60)}" failed (${e.message}) — not rendered in the unprepared form; try again later`, 503, 'GENDER_PREP_MISSING')
   }
   if (ensured.status === 'llm-failed') {
     throw new GenderPrepError(`gender prep for "${text.slice(0, 60)}" could not be made (the expansion model failed) — not rendered in the unprepared form; try again later`, 503, 'GENDER_PREP_MISSING')
+  }
+  // HOLD, NEVER PIN THE MASCULINE (cs #199·AO; Kai 3 Dec). The text has a word only its English can place ("se fossi",
+  // "estaba": I or he?) and there is NO English — no phrase/LEGO/seed row carries this text yet and the caller sent no
+  // knownText. Rendering would speak the masculine AND the stored row would keep it forever (#988·AN rendered
+  // "come se fossi pronto a" masculine in the female voice; #56·AO re-recorded it by hand). Nothing is stored and
+  // nothing rendered; a dry run is refused the same way so a runner's plan shows the hold. Both seats hold: the row
+  // is shared, and target2 rendered now would leave target1's row unwritten-but-pinned by the same call.
+  if (ensured.status === 'needs-known') {
+    const words = (ensured.flagged || []).filter(f => f.needsKnown).map(f => f.change).join(', ')
+    throw new GenderPrepError(`gender prep for "${text.slice(0, 60)}" needs the English: ${words || 'a speaker word'} can be I or someone else and no row carries this text's known side yet — write the phrase/LEGO row first, or send knownText with the render; held, nothing stored or rendered`, 409, 'GENDER_PREP_NO_KNOWN')
   }
   if (ensured.status === 'written') return done(readingOf(ensured.row, req.role), 'ensured')
   if (ensured.status === 'exists') {          // written between our read and the ensure (an edit, Kai's room): read it
