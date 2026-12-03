@@ -33,12 +33,25 @@ in running order. 19 rows reuse an existing row's exact text and clips (linked, 
 
 ## Events
 Rows (Kai-signed admin edit door, agent kai-305-spa-eng-missing-legos): S0076L02 46fce432, S0076L04 538dc71e,
-S0111L03 f8ab0d2e, S0123L01 f32160d0, S0138L03 66329100. Links: see `applied/links.applied.json`.
+S0111L03 f8ab0d2e, S0123L01 f32160d0, S0138L03 66329100. Fresh-clip links: 66954039 (12 slots; the render route had
+already linked the other 22). Renders: 34 answers, 31 rendered + 3 library, **1,102 chars**, 0 refused (`renders.jsonl`).
+Readback (`readback.txt`): 5 LEGOs new, 33 rows, 0 silent, every intro linked.
+
+## Untaught-before count (mucho/buena/nosotros/nuevo/ya, nightly scanner unchanged, QA copy 3 Dec 03:30Z)
+Before: **253 rows** (262 word hits: mucho 120, buena 52, nosotros 43, nuevo 28, ya 19). Predicted after, by re-reading
+those hits with the five LEGOs in running order: **12 rows** (the same-seed rows below). Measured after = the 4 Dec
+night copy, not yet built.
+
+## Listening page (UNHEARD)
+https://watson.saysomethingin.app/k/zlsLG8X4DPaO4p8oJT2Vnp/d/34100440 — the 31 fresh clips (`listen-spec.json`).
 
 ## Undo
 Replay Popty's undo file per event, newest first:
 `POST :3470/api/admin/course-edit/spa_for_eng/edit-batch {"undo_file":"<name>","apply":true}` (signed, --key kai).
 Undo files: `applied/*.applied.json` → `undo_file`. Clips are never deleted.
+
+NOTE: `run-renders.sh` is the loop that ran; the first attempt (inline in systemd-run) failed on every call before reaching
+Popty (systemd expanded ${args[@]}), spending nothing.
 
 ## Left as found (reported, not edited)
 Rows inside the same seed that sit under an EARLIER LEGO than the new one stay one LEGO early: S0076L03 B04/U01/U04/U08
