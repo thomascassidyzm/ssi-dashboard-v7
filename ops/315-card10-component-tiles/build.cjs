@@ -36,7 +36,8 @@ for (const r of esRows.filter((r) => /creo/.test(r.lt) && /piens/i.test(r.t))) {
   es.push({ op: 'phrase.update', phrase_id: r.id, set: { target_text: t }, expect: { known_text: r.k, target_text: r.t, phrase_role: 'component' } })
   table.push({ course: 'spa_for_eng', lego: r.l, lego_pair: `${r.lk} | ${r.lt}`, row: r.id, was: `${r.k} | ${r.t}`, now: `${r.k} | ${t}`, best: null })
 }
-fs.writeFileSync(path.join(D, 'mx.batch.json'), JSON.stringify(mx, null, 1))
+const sn = (o) => +(o.phrase_id || o.lego_id).match(/S(\d{4})L/)[1]  // two batches: the door caps a request at 100 ops
+fs.writeFileSync(path.join(D, "mx1.batch.json"), JSON.stringify(mx.filter((o) => sn(o) <= 620), null, 1)); fs.writeFileSync(path.join(D, "mx2.batch.json"), JSON.stringify(mx.filter((o) => sn(o) > 620), null, 1))
 fs.writeFileSync(path.join(D, 'es.batch.json'), JSON.stringify(es, null, 1))
 fs.writeFileSync(path.join(D, 'tiles.json'), JSON.stringify(table, null, 1))
 const kn = [...new Set(table.filter((t) => t.course === 'spa_mx_for_eng').map((t) => t.now.split(' | ')[0]))]
