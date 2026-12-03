@@ -92,7 +92,7 @@ function englishPodKnownVoice({ courseCode = null, voiceId = null, gender = null
   const { STANDIN_VOICE, isPodStandInPod, podStandInVoice, podStandInSexOf, POD_STANDIN_RULING } = require('./aran-clone-standin.cjs')
   const refuse = (message) => ({ refuse: true, code: 'POD_ENGLISH_VOICE', message: `${courseCode || 'pod'} English known side: ${message} — ${ENGLISH_POD_RULING}` })
   const welsh = isWelshCourse(courseCode)
-  // THE STAND-IN PODS (job #334·AN, aran-clone-standin.cjs POD_STANDIN_PODS — today only cym_n_for_eng:health): Aran's YES of
+  // THE STAND-IN PODS (job #334·AN, aran-clone-standin.cjs POD_STANDIN_PODS — North health, North Pod 2, South health): Aran's YES of
   // 2026-12-01 casts the pair Aran PRO (a man's line) + Catrin's clone (a woman's line), by the character's sex. On these pods
   // a woman's synthetic English is Catrin's clone, NOT Charlotte; the clone of the other sex is refused. Every other pod: as below.
   if (welsh && isPodStandInPod(podId)) {

@@ -541,7 +541,11 @@ async function runLineWords(client, plan, courseCode, { fail }) {
     const cur = line[sd.clip] ? (await client.query(`SELECT voice_id FROM course_audio WHERE id = $1`, [line[sd.clip]])).rows[0] : null;
     const cast = castFor(line.speakers, line.speaker);
     const castVoice = cast && cast[sd.cast] && cast[sd.cast].voice_id;
-    const okVoices = [cur && cur.voice_id, castVoice].filter(Boolean).map(bareVoice);
+    // A STAND-IN POD's English (aran-clone-standin.cjs POD_STANDIN_PODS, cs #445·AO): the cast names the human reader, whose
+    // take may not exist yet, so the clone of the character's sex is that side's voice too — exactly what the render route
+    // speaks an empty line in. Never the other sex's clone.
+    const standIn = sd.cast === 'known' ? require('./aran-clone-standin.cjs').podStandInVoice({ podId: line.pod_id, gender: cast && cast.gender }) : null;
+    const okVoices = [cur && cur.voice_id, castVoice, standIn].filter(Boolean).map(bareVoice);
     if (!okVoices.includes(bareVoice(c.voice_id))) fail(plan.index, `${col}: clip ${newClipId} is voiced ${c.voice_id}; this line's ${sd.cast} side speaks ${okVoices.join(' / ') || '(nothing)'}`, 'CLIP_VOICE_MISMATCH');
     patch[col] = next; patch[sd.clip] = newClipId;
     for (const sc of sd.split) patch[sc] = null;

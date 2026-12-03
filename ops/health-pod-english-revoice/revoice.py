@@ -69,6 +69,12 @@ def arg(name, default=None):
     return a[a.index(name) + 1] if name in a else default
 
 GO = '--go' in sys.argv
+# --fill (cs #445·AO, South only): ALSO every line with NO English clip — rendered by the route (library first: words already
+# voiced in the character's stand-in voice are linked free) and linked fill-only (link-clip, no replace). Aran 2026-12-03 14:55Z Y.
+FILL = '--fill' in sys.argv
+# --spend-cap N: a LIVE stop — the run stops before any line whose words would take the characters actually spent past N (a
+# library link spends 0, so this caps what is rendered, not what is linked). Default off for North (its --max-chars governs).
+SPEND_CAP = int(arg('--spend-cap', 0)) or None
 MAX_CHARS = int(arg('--max-chars', 17500))
 DRY_N = min(int(arg('--dry', 30)), 60)
 REWORDED_FILE = arg('--reworded')
@@ -132,7 +138,9 @@ def main():
         # the run renders the approved words; nothing else about the line changes
         lines = [dict(x, known_text=approved[x['id']], old_known_text=x['known_text'], reworded=True) if x['id'] in approved else x for x in lines]
     held_ids = {it['id'] for it, _ in held}
-    todo = [x for x in lines if x['id'] not in held_ids and ((NORTH and x['speaker'] in RECAST) or x['id'] in {r['id'] for r in reworded} or x.get('reworded'))]
+    if FILL and NORTH: sys.exit('--fill is South only (cym_s_for_eng): North has its English clips')
+    todo = [x for x in lines if x['id'] not in held_ids and ((NORTH and x['speaker'] in RECAST) or x['id'] in {r['id'] for r in reworded} or x.get('reworded')
+            or (FILL and not x.get('known_audio_id')))]
     unknown = [x for x in todo if x['speaker'] not in SEX]
     if unknown: sys.exit(f'speaker with no stand-in sex: {sorted({x["speaker"] for x in unknown})} — stop')
     done = set()
@@ -182,6 +190,9 @@ def main():
         rec = {'id': x['id'], 'speaker': x['speaker'], 'text': x['known_text'], 'expectVoice': want, 'old': x.get('known_audio_id')}
         if x.get('reworded'): rec.update({'reworded': True, 'oldText': x['old_known_text']})
         if not gate_ok(): rec['stop'] = 'load gate'; log.write(json.dumps(rec) + '\n'); log.flush(); break
+        if SPEND_CAP and sum(spent.values()) + len(x['known_text'] or '') > SPEND_CAP:
+            rec['stop'] = f'spend cap {SPEND_CAP}'; log.write(json.dumps(rec) + '\n'); log.flush()
+            print(f'STOP: {sum(spent.values())} spent; {x["id"]} ({len(x["known_text"] or "")} chars) could pass the {SPEND_CAP} cap — nothing more sent'); break
         st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
                      'purpose': PURPOSE, 'approval': APPROVAL, 'job': JOB}, auth)
         rec.update({'render_status': st, 'source': r.get('source'), 'charsSpent': r.get('charsSpent'), 'audioId': r.get('audioId'), 'code': r.get('code'), 'err': (r.get('error') or '')[:500]})
