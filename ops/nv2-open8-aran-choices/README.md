@@ -14,3 +14,4 @@ Course cym_nv2_for_eng (launch Wed 9 Dec). The open rows came from #364's review
   "not a phrase" (their flags no longer show). `*-proof.open-before.json` / `*-proof.open-after.json`: 4 LEGO + 1 phrase
   open before; 0 LEGO + S1070L01B01 (left alone by choice) after.
 - Pins: services/voice-engine/booth-wanted-phrases.cjs NV2_384_PINS (30 phrase slots) + 3 PINNED_INTRO_LINES.
+- `booth-readback.jsonl`: GET /api/recording/voice/<id> after Popty served f93b4ca0d (2026-12-03 ~14:36Z): the pinned 'Record these first' lines per voice.
