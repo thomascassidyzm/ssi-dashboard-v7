@@ -1,0 +1,1247 @@
+{
+ "scene": 10,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
+  "scene9-proposed.json"
+ ],
+ "practisedSpeaker": "Nyrs Rhys",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC10-F03-S06",
+   "text": "Welsh now says 'Dach chi'n hogyn clên' (lad) but the English still says 'You're a kind girl'. Proposed English: 'You're a kind lad. Thank you.'"
+  }
+ ],
+ "sentences": [
+  {
+   "id": "10.01",
+   "line": "SC10-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Jyst picio i mewn i'ch gweld chi.",
+   "en": "Just popping in to see you.",
+   "builds": [
+    {
+     "id": "10.01a",
+     "cy": "Jesd picio i mewn i'ch gweld chi",
+     "en": "Just popping in to see you",
+     "pieces": [
+      {
+       "cy": "jesd",
+       "en": "just",
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "picio",
+       "en": "popping",
+       "note": "scene 4's 'mi bicia i' (I'll pop) is the same verb",
+       "intro": "The Welsh for popping is picio. Picio."
+      },
+      {
+       "cy": "i mewn",
+       "en": "in",
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "4.17a",
+       "revisitScene": 4
+      },
+      {
+       "cy": "i'ch gweld chi",
+       "en": "to see you",
+       "note": "eich … chi wraps round gweld (see)",
+       "intro": "The Welsh for to see you is i'ch gweld chi. I'ch gweld chi."
+      }
+     ],
+     "chains": [
+      "just popping",
+      "just popping in",
+      "just popping in to see you"
+     ]
+    }
+   ],
+   "notes": [
+    "POD TEXT: the pod says 'jyst'; the build uses 'jesd' (your ruling). Same in 10.10 and 10.16."
+   ]
+  },
+  {
+   "id": "10.02",
+   "line": "SC10-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dach chi'n gyfforddus?",
+   "en": "Are you comfortable?",
+   "builds": [
+    {
+     "id": "10.02a",
+     "cy": "Dach chi'n gyfforddus",
+     "en": "Are you comfortable",
+     "pieces": [
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn gyfforddus",
+       "en": "comfortable",
+       "intro": "The Welsh for comfortable is yn gyfforddus. Yn gyfforddus.",
+       "revisitOf": "3.01a",
+       "revisitScene": 3
+      }
+     ],
+     "chains": [
+      "are you comfortable"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "10.03",
+   "line": "SC10-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dach chi angen y tŷ bach?",
+   "en": "Do you need the toilet?",
+   "builds": [
+    {
+     "id": "10.03a",
+     "cy": "Dach chi angen y tŷ bach",
+     "en": "Do you need the toilet",
+     "pieces": [
+      {
+       "cy": "dach chi angen",
+       "en": "you need",
+       "intro": "The Welsh for you need is dach chi angen. Dach chi angen.",
+       "revisitOf": "t12b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "y tŷ bach",
+       "en": "the toilet",
+       "note": "kept whole: 'the little house'",
+       "intro": "The Welsh for the toilet is y tŷ bach. Y tŷ bach."
+      }
+     ],
+     "chains": [
+      "do you need the toilet"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "10.04",
+   "line": "SC10-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ga i nôl rhywbeth i chi cyn i mi fynd?",
+   "en": "Can I fetch you something before I go?",
+   "builds": [
+    {
+     "id": "10.04a",
+     "cy": "Ga i nôl rhywbeth i chi",
+     "en": "Can I fetch you something",
+     "pieces": [
+      {
+       "cy": "ga i",
+       "en": "can I",
+       "note": "contains its trigger: the question softens 'cael'",
+       "intro": "The Welsh for can I is ga i. Ga i."
+      },
+      {
+       "cy": "nôl",
+       "en": "fetch",
+       "intro": "The Welsh for fetch is nôl. Nôl."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "can I fetch",
+      "can I fetch something",
+      "can I fetch you something"
+     ]
+    },
+    {
+     "id": "10.04b",
+     "cy": "cyn i mi fynd",
+     "en": "before I go",
+     "pieces": [
+      {
+       "cy": "cyn i mi",
+       "en": "before I",
+       "note": "the twin of scene 1's 'cyn i ni' (before we)",
+       "intro": "The Welsh for before I is cyn i mi. Cyn i mi."
+      },
+      {
+       "cy": "fynd",
+       "en": "go",
+       "introCy": "mynd",
+       "intro": "The Welsh for go is mynd. Mynd.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
+      }
+     ],
+     "chains": [
+      "before I go"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds.",
+    "English 'fetch' (pod 'get'): nôl is fetch; 'get' would ask for cael."
+   ]
+  },
+  {
+   "id": "10.05",
+   "line": "SC10-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Wrth gwrs.",
+   "en": "Of course.",
+   "builds": [
+    {
+     "id": "10.05a",
+     "cy": "Wrth gwrs",
+     "en": "Of course",
+     "pieces": [
+      {
+       "cy": "wrth gwrs",
+       "en": "of course",
+       "intro": "The Welsh for of course is wrth gwrs. Wrth gwrs.",
+       "revisitOf": "s31",
+       "revisitScene": 1
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "10.06",
+   "line": "SC10-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dŵr gynta — a dewch i ni sortio'r clustog 'ma'n iawn tra dw i yma.",
+   "en": "Water first, and let's sort this pillow out properly while I'm here.",
+   "builds": [
+    {
+     "id": "10.06a",
+     "cy": "Dŵr gynta",
+     "en": "Water first",
+     "pieces": [
+      {
+       "cy": "dŵr",
+       "en": "water",
+       "intro": "The Welsh for water is dŵr. Dŵr.",
+       "revisitOf": "t13",
+       "revisitScene": 2
+      },
+      {
+       "cy": "gynta",
+       "en": "first",
+       "introCy": "cynta",
+       "intro": "The Welsh for first is cynta. Cynta.",
+       "revisitOf": "s17",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "water first"
+     ]
+    },
+    {
+     "id": "10.06b",
+     "cy": "a dewch i ni sortio'r clustog 'ma'n iawn",
+     "en": "and let's sort this pillow out properly",
+     "pieces": [
+      {
+       "cy": "a",
+       "en": "and",
+       "introCy": "ac",
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3,
+       "note": "'a' before a consonant"
+      },
+      {
+       "cy": "dewch i ni sortio",
+       "en": "let's sort",
+       "note": "kept whole like 'dewch i ni ddechra' (let's start)",
+       "intro": "The Welsh for let's sort is dewch i ni sortio. Dewch i ni sortio."
+      },
+      {
+       "cy": "y clustog 'ma",
+       "en": "this pillow",
+       "note": "said 'sortio'r clustog 'ma'; y … 'ma wraps round, as 'y gloch 'ma'",
+       "intro": "The Welsh for this pillow is y clustog 'ma. Y clustog 'ma."
+      },
+      {
+       "cy": "yn iawn",
+       "en": "fine",
+       "intro": "The Welsh for fine is yn iawn. Yn iawn.",
+       "revisitOf": "4.03a",
+       "revisitScene": 4,
+       "note": "said ''ma'n iawn'; here it means 'properly'"
+      }
+     ],
+     "chains": [
+      "and let's sort",
+      "and let's sort this pillow",
+      "and let's sort this pillow out properly"
+     ]
+    },
+    {
+     "id": "10.06c",
+     "cy": "tra dw i yma",
+     "en": "while I'm here",
+     "pieces": [
+      {
+       "cy": "tra",
+       "en": "while",
+       "intro": "The Welsh for while is tra. Tra."
+      },
+      {
+       "cy": "dw i",
+       "en": "I am",
+       "intro": "The Welsh for I am is dw i. Dw i.",
+       "revisitOf": "s26",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yma",
+       "en": "here",
+       "intro": "The Welsh for here is yma. Yma.",
+       "revisitOf": "s34",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "while I'm",
+      "while I'm here"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds, at the dash and before 'tra'.",
+    "'yn iawn' is scene 4's 'fine'; the chain says 'properly'."
+   ]
+  },
+  {
+   "id": "10.07",
+   "line": "SC10-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Pwyswch ymlaen i mi am eiliad.",
+   "en": "Lean forward for me a second.",
+   "builds": [
+    {
+     "id": "10.07a",
+     "cy": "Pwyswch ymlaen i mi am eiliad",
+     "en": "Lean forward for me a second",
+     "pieces": [
+      {
+       "cy": "pwyswch ymlaen",
+       "en": "lean forward",
+       "note": "kept whole: pwyswch alone is 'press' (scene 3)",
+       "intro": "The Welsh for lean forward is pwyswch ymlaen. Pwyswch ymlaen."
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      },
+      {
+       "cy": "am eiliad",
+       "en": "for a second",
+       "intro": "The Welsh for for a second is am eiliad. Am eiliad."
+      }
+     ],
+     "chains": [
+      "lean forward for me",
+      "lean forward for me a second"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "10.08",
+   "line": "SC10-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Reit — dach chi wedi'ch sortio.",
+   "en": "Right, you're sorted.",
+   "builds": [
+    {
+     "id": "10.08a",
+     "cy": "Reit — dach chi wedi'ch sortio",
+     "en": "Right, you're sorted",
+     "pieces": [
+      {
+       "cy": "reit",
+       "en": "right",
+       "intro": "The Welsh for right is reit. Reit.",
+       "revisitOf": "s12",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wedi'ch sortio",
+       "en": "sorted",
+       "note": "eich wraps round: 'you have your sorted'",
+       "intro": "The Welsh for sorted is wedi'ch sortio. Wedi'ch sortio."
+      }
+     ],
+     "chains": [
+      "right, you're",
+      "right, you're sorted"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'you're sorted' (pod 'you're all set'): it is what the Welsh says."
+   ]
+  },
+  {
+   "id": "10.09",
+   "line": "SC10-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi ddo i heibio eto mewn rhyw awr, beth bynnag.",
+   "en": "I'll come by again in an hour or so, anyway.",
+   "builds": [
+    {
+     "id": "10.09a",
+     "cy": "Mi ddo i heibio eto mewn rhyw awr, beth bynnag",
+     "en": "I'll come by again in an hour or so, anyway",
+     "pieces": [
+      {
+       "cy": "mi ddo i heibio",
+       "en": "I'll come by",
+       "note": "kept whole; contains its trigger",
+       "intro": "The Welsh for I'll come by is mi ddo i heibio. Mi ddo i heibio."
+      },
+      {
+       "cy": "eto",
+       "en": "again",
+       "note": "scene 1's 'o eto' is 'it again'",
+       "intro": "The Welsh for again is eto. Eto."
+      },
+      {
+       "cy": "mewn rhyw awr",
+       "en": "in an hour or so",
+       "note": "kept whole: rhyw is 'about', as 'rhyw flwyddyn'",
+       "intro": "The Welsh for in an hour or so is mewn rhyw awr. Mewn rhyw awr."
+      },
+      {
+       "cy": "beth bynnag",
+       "en": "anyway",
+       "intro": "The Welsh for anyway is beth bynnag. Beth bynnag."
+      }
+     ],
+     "chains": [
+      "I'll come by again",
+      "I'll come by again in an hour or so",
+      "I'll come by again in an hour or so, anyway"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'come by' (pod 'be past')."
+   ]
+  },
+  {
+   "id": "10.10",
+   "line": "SC10-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Jyst picio i mewn.",
+   "en": "Just popping in.",
+   "builds": [
+    {
+     "id": "10.10a",
+     "cy": "Jesd picio i mewn",
+     "en": "Just popping in",
+     "pieces": [
+      {
+       "cy": "jesd",
+       "en": "just",
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "picio",
+       "en": "popping",
+       "note": "scene 4's 'mi bicia i' (I'll pop) is the same verb",
+       "intro": "The Welsh for popping is picio. Picio."
+      },
+      {
+       "cy": "i mewn",
+       "en": "in",
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "4.17a",
+       "revisitScene": 4
+      }
+     ],
+     "chains": [
+      "just popping",
+      "just popping in"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "10.11",
+   "line": "SC10-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dach chi'n gyfforddus?",
+   "en": "Are you comfortable?",
+   "builds": [
+    {
+     "id": "10.11a",
+     "cy": "Dach chi'n gyfforddus",
+     "en": "Are you comfortable",
+     "pieces": [
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn gyfforddus",
+       "en": "comfortable",
+       "intro": "The Welsh for comfortable is yn gyfforddus. Yn gyfforddus.",
+       "revisitOf": "3.01a",
+       "revisitScene": 3
+      }
+     ],
+     "chains": [
+      "are you comfortable"
+     ],
+     "duplicateOf": "10.02a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Word for word 10.02: a revisit."
+   ]
+  },
+  {
+   "id": "10.12",
+   "line": "SC10-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Rhywbeth dach chi angen cyn i mi fynd?",
+   "en": "Something you need before I go?",
+   "builds": [
+    {
+     "id": "10.12a",
+     "cy": "Rhywbeth dach chi angen cyn i mi fynd",
+     "en": "Something you need before I go",
+     "pieces": [
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi angen",
+       "en": "you need",
+       "intro": "The Welsh for you need is dach chi angen. Dach chi angen.",
+       "revisitOf": "t12b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "cyn i mi",
+       "en": "before I",
+       "note": "the twin of scene 1's 'cyn i ni' (before we)",
+       "intro": "The Welsh for before I is cyn i mi. Cyn i mi."
+      },
+      {
+       "cy": "fynd",
+       "en": "go",
+       "introCy": "mynd",
+       "intro": "The Welsh for go is mynd. Mynd.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
+      }
+     ],
+     "chains": [
+      "something you need",
+      "something you need before I",
+      "something you need before I go"
+     ]
+    }
+   ],
+   "notes": [
+    "English keeps 'something' (pod 'Anything'): 'anything' is 'unrhyw beth' (scene 3)."
+   ]
+  },
+  {
+   "id": "10.13",
+   "line": "SC10-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae hi'n hanner awr wedi dau, felly dach chi ddim wedi colli dim byd — mae'r oriau ymweld ymlaen tan wyth.",
+   "en": "It's half past two, so you haven't missed anything, visiting hours are on till eight.",
+   "builds": [
+    {
+     "id": "10.13a",
+     "cy": "Mae hi'n hanner awr wedi dau",
+     "en": "It's half past two",
+     "pieces": [
+      {
+       "cy": "mae hi'n hanner awr wedi",
+       "en": "it's half past",
+       "note": "kept whole: hi is 'it' for the time; 'it's' alone is 'mae o' (scene 1)",
+       "intro": "The Welsh for it's half past is mae hi'n hanner awr wedi. Mae hi'n hanner awr wedi."
+      },
+      {
+       "cy": "dau",
+       "en": "two",
+       "intro": "The Welsh for two is dau. Dau.",
+       "revisitOf": "3.10a",
+       "revisitScene": 3
+      }
+     ],
+     "chains": [
+      "it's half past two"
+     ]
+    },
+    {
+     "id": "10.13b",
+     "cy": "felly dach chi ddim wedi colli dim byd",
+     "en": "so you haven't missed anything",
+     "pieces": [
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi ddim",
+       "en": "you're not",
+       "intro": "The Welsh for you're not is dach chi ddim. Dach chi ddim.",
+       "revisitOf": "3.06a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "wedi colli",
+       "en": "missed",
+       "intro": "The Welsh for missed is wedi colli. Wedi colli."
+      },
+      {
+       "cy": "dim byd",
+       "en": "nothing",
+       "intro": "The Welsh for nothing is dim byd. Dim byd.",
+       "revisitOf": "4.09a",
+       "revisitScene": 4
+      }
+     ],
+     "chains": [
+      "so you haven't",
+      "so you haven't missed",
+      "so you haven't missed anything"
+     ]
+    },
+    {
+     "id": "10.13c",
+     "cy": "mae'r oriau ymweld ymlaen tan wyth",
+     "en": "visiting hours are on till eight",
+     "pieces": [
+      {
+       "cy": "mae'r oriau ymweld",
+       "en": "visiting hours are",
+       "intro": "The Welsh for visiting hours are is mae'r oriau ymweld. Mae'r oriau ymweld.",
+       "revisitOf": "3.10a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "ymlaen",
+       "en": "going on",
+       "intro": "The Welsh for going on is ymlaen. Ymlaen.",
+       "glossCall": {
+        "proposed": "The Welsh for going on is ymlaen. Ymlaen.",
+        "why": "borderline: 'on' is 'ar' (scene 2), so ymlaen here (visiting is on till eight) is 'going on'. Left plain; gloss offered",
+        "offered": "The Welsh for going on, as in visiting's on till eight, is ymlaen. Ymlaen."
+       }
+      },
+      {
+       "cy": "tan",
+       "en": "till",
+       "intro": "The Welsh for till is tan. Tan.",
+       "revisitOf": "t16a",
+       "revisitScene": 2
+      },
+      {
+       "cy": "wyth",
+       "en": "eight",
+       "intro": "The Welsh for eight is wyth. Wyth.",
+       "revisitOf": "t16a",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "visiting hours are going on",
+      "visiting hours are on till",
+      "visiting hours are on till eight"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds, at the comma and the dash.",
+    "'dach chi ddim' is scene 3's 'you're not'; with 'wedi' the chain says 'you haven't'.",
+    "'dim byd' is scene 4's 'nothing'; after a negative the chain says 'anything'."
+   ]
+  },
+  {
+   "id": "10.14",
+   "line": "SC10-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Disgwyl rhywun neis?",
+   "en": "Expecting someone nice?",
+   "builds": [
+    {
+     "id": "10.14a",
+     "cy": "Disgwyl rhywun neis",
+     "en": "Expecting someone nice",
+     "pieces": [
+      {
+       "cy": "disgwyl",
+       "en": "expecting",
+       "intro": "The Welsh for expecting is disgwyl. Disgwyl."
+      },
+      {
+       "cy": "rhywun neis",
+       "en": "someone nice",
+       "note": "kept whole: 'someone' alone is scene 1's 'ar rywun'",
+       "intro": "The Welsh for someone nice is rhywun neis. Rhywun neis."
+      }
+     ],
+     "chains": [
+      "expecting someone nice"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "10.15",
+   "line": "SC10-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Rhywbeth i edrych ymlaen ato.",
+   "en": "Something to look forward to.",
+   "builds": [
+    {
+     "id": "10.15a",
+     "cy": "Rhywbeth i edrych ymlaen ato",
+     "en": "Something to look forward to",
+     "pieces": [
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i edrych ymlaen ato",
+       "en": "to look forward to",
+       "note": "kept whole: an idiom",
+       "intro": "The Welsh for to look forward to is i edrych ymlaen ato. I edrych ymlaen ato."
+      }
+     ],
+     "chains": [
+      "something to look forward to"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "10.16",
+   "line": "SC10-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Canwch y gloch os dach chi isio help llaw i dacluso cyn iddyn nhw ddod.",
+   "en": "Ring the bell if you want a hand tidying up before they come.",
+   "builds": [
+    {
+     "id": "10.16a",
+     "cy": "Canwch y gloch os dach chi isio help llaw",
+     "en": "Ring the bell if you want a hand",
+     "pieces": [
+      {
+       "cy": "canwch",
+       "en": "ring",
+       "intro": "The Welsh for ring is canwch. Canwch.",
+       "revisitOf": "3.13b",
+       "revisitScene": 3
+      },
+      {
+       "cy": "y gloch",
+       "en": "the bell",
+       "intro": "The Welsh for the bell is y gloch. Y gloch.",
+       "revisitOf": "3.13b",
+       "revisitScene": 3
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi isio",
+       "en": "you want",
+       "intro": "The Welsh for you want is dach chi isio. Dach chi isio."
+      },
+      {
+       "cy": "help llaw",
+       "en": "a hand",
+       "note": "kept whole: help, as in 'give me a hand'",
+       "intro": "The Welsh for a hand is help llaw. Help llaw."
+      }
+     ],
+     "chains": [
+      "ring the bell",
+      "ring the bell if",
+      "ring the bell if you want",
+      "ring the bell if you want a hand"
+     ]
+    },
+    {
+     "id": "10.16b",
+     "cy": "i dacluso cyn iddyn nhw ddod",
+     "en": "to tidy up before they come",
+     "pieces": [
+      {
+       "cy": "i dacluso",
+       "en": "to tidy up",
+       "note": "contains its trigger: i softens tacluso",
+       "intro": "The Welsh for to tidy up is i dacluso. I dacluso."
+      },
+      {
+       "cy": "cyn iddyn nhw",
+       "en": "before they",
+       "intro": "The Welsh for before they is cyn iddyn nhw. Cyn iddyn nhw."
+      },
+      {
+       "cy": "ddod",
+       "en": "come",
+       "introCy": "dod",
+       "note": "met as 'ddod' after 'iddyn nhw'; introduced unmutated",
+       "intro": "The Welsh for come is dod. Dod."
+      }
+     ],
+     "chains": [
+      "to tidy up before they",
+      "to tidy up before they come"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, before 'i dacluso'."
+   ]
+  },
+  {
+   "id": "10.17",
+   "line": "SC10-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Jyst picio i mewn i'ch gweld chi.",
+   "en": "Just popping in to see you.",
+   "builds": [
+    {
+     "id": "10.17a",
+     "cy": "Jesd picio i mewn i'ch gweld chi",
+     "en": "Just popping in to see you",
+     "pieces": [
+      {
+       "cy": "jesd",
+       "en": "just",
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "picio",
+       "en": "popping",
+       "note": "scene 4's 'mi bicia i' (I'll pop) is the same verb",
+       "intro": "The Welsh for popping is picio. Picio."
+      },
+      {
+       "cy": "i mewn",
+       "en": "in",
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "4.17a",
+       "revisitScene": 4
+      },
+      {
+       "cy": "i'ch gweld chi",
+       "en": "to see you",
+       "note": "eich … chi wraps round gweld (see)",
+       "intro": "The Welsh for to see you is i'ch gweld chi. I'ch gweld chi."
+      }
+     ],
+     "chains": [
+      "just popping",
+      "just popping in",
+      "just popping in to see you"
+     ],
+     "duplicateOf": "10.01a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Word for word 10.01: a revisit."
+   ]
+  },
+  {
+   "id": "10.18",
+   "line": "SC10-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dach chi angen y tŷ bach?",
+   "en": "Do you need the toilet?",
+   "builds": [
+    {
+     "id": "10.18a",
+     "cy": "Dach chi angen y tŷ bach",
+     "en": "Do you need the toilet",
+     "pieces": [
+      {
+       "cy": "dach chi angen",
+       "en": "you need",
+       "intro": "The Welsh for you need is dach chi angen. Dach chi angen.",
+       "revisitOf": "t12b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "y tŷ bach",
+       "en": "the toilet",
+       "note": "kept whole: 'the little house'",
+       "intro": "The Welsh for the toilet is y tŷ bach. Y tŷ bach."
+      }
+     ],
+     "chains": [
+      "do you need the toilet"
+     ],
+     "duplicateOf": "10.03a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Word for word 10.03: a revisit."
+   ]
+  },
+  {
+   "id": "10.19",
+   "line": "SC10-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ga i nôl rhywbeth i chi?",
+   "en": "Can I fetch you something?",
+   "builds": [
+    {
+     "id": "10.19a",
+     "cy": "Ga i nôl rhywbeth i chi",
+     "en": "Can I fetch you something",
+     "pieces": [
+      {
+       "cy": "ga i",
+       "en": "can I",
+       "note": "contains its trigger: the question softens 'cael'",
+       "intro": "The Welsh for can I is ga i. Ga i."
+      },
+      {
+       "cy": "nôl",
+       "en": "fetch",
+       "intro": "The Welsh for fetch is nôl. Nôl."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "can I fetch",
+      "can I fetch something",
+      "can I fetch you something"
+     ],
+     "duplicateOf": "10.04a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Word for word 10.04a: a revisit."
+   ]
+  },
+  {
+   "id": "10.20",
+   "line": "SC10-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Wrth gwrs — dim angen ymddiheuro.",
+   "en": "Of course, no need to apologise.",
+   "builds": [
+    {
+     "id": "10.20a",
+     "cy": "Wrth gwrs",
+     "en": "Of course",
+     "pieces": [
+      {
+       "cy": "wrth gwrs",
+       "en": "of course",
+       "intro": "The Welsh for of course is wrth gwrs. Wrth gwrs.",
+       "revisitOf": "s31",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [],
+     "duplicateOf": "10.05a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "10.20b",
+     "cy": "dim angen ymddiheuro",
+     "en": "no need to apologise",
+     "pieces": [
+      {
+       "cy": "dim angen",
+       "en": "no need",
+       "intro": "The Welsh for no need is dim angen. Dim angen."
+      },
+      {
+       "cy": "ymddiheuro",
+       "en": "apologise",
+       "intro": "The Welsh for apologise is ymddiheuro. Ymddiheuro."
+      }
+     ],
+     "chains": [
+      "no need to apologise"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "10.21",
+   "line": "SC10-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dewch i ni fynd gan bwyll — gafaelwch yn fy mraich i.",
+   "en": "Let's go steady, hold onto my arm.",
+   "builds": [
+    {
+     "id": "10.21a",
+     "cy": "Dewch i ni fynd gan bwyll",
+     "en": "Let's go steady",
+     "pieces": [
+      {
+       "cy": "dewch i ni fynd",
+       "en": "let's go",
+       "note": "kept whole like 'dewch i ni ddechra' (let's start)",
+       "intro": "The Welsh for let's go is dewch i ni fynd. Dewch i ni fynd."
+      },
+      {
+       "cy": "gan bwyll",
+       "en": "steady",
+       "note": "kept whole",
+       "intro": "The Welsh for steady is gan bwyll. Gan bwyll."
+      }
+     ],
+     "chains": [
+      "let's go steady"
+     ]
+    },
+    {
+     "id": "10.21b",
+     "cy": "gafaelwch yn fy mraich i",
+     "en": "hold onto my arm",
+     "pieces": [
+      {
+       "cy": "gafaelwch yn",
+       "en": "hold onto",
+       "intro": "The Welsh for hold onto is gafaelwch yn. Gafaelwch yn.",
+       "revisitOf": "9.03a",
+       "revisitScene": 9
+      },
+      {
+       "cy": "fy mraich i",
+       "en": "my arm",
+       "intro": "The Welsh for my arm is fy mraich i. Fy mraich i.",
+       "revisitOf": "9.03a",
+       "revisitScene": 9
+      }
+     ],
+     "chains": [
+      "hold onto my arm"
+     ],
+     "duplicateOf": "9.03a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "2 builds at the dash; the second is word for word scene 9's (a revisit)."
+   ]
+  },
+  {
+   "id": "10.22",
+   "line": "SC10-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Canwch chi faint fynnoch chi — dyna i be mae hi.",
+   "en": "Ring as much as you like, that's what it's for.",
+   "builds": [
+    {
+     "id": "10.22a",
+     "cy": "Canwch chi faint fynnoch chi",
+     "en": "Ring as much as you like",
+     "pieces": [
+      {
+       "cy": "canwch chi",
+       "en": "ring",
+       "introCy": "canwch",
+       "intro": "The Welsh for ring is canwch. Canwch.",
+       "revisitOf": "3.13b",
+       "revisitScene": 3,
+       "note": "with 'chi' for emphasis, as 'deudwch chi' (scene 3)"
+      },
+      {
+       "cy": "faint fynnoch chi",
+       "en": "as much as you like",
+       "note": "kept whole: an idiom",
+       "intro": "The Welsh for as much as you like is faint fynnoch chi. Faint fynnoch chi."
+      }
+     ],
+     "chains": [
+      "ring as much as you like"
+     ]
+    },
+    {
+     "id": "10.22b",
+     "cy": "dyna i be mae hi",
+     "en": "that's what it's for",
+     "pieces": [
+      {
+       "cy": "dyna i be mae hi",
+       "en": "that's what it's for",
+       "note": "kept whole, as 'dyna i be mae'r gloch' (scene 3); hi is the bell",
+       "intro": "The Welsh for that's what it's for is dyna i be mae hi. Dyna i be mae hi."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "10.23",
+   "line": "SC10-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae'n well gen i ddeg peth bach nag un peth mawr wnaethon ni ei fethu.",
+   "en": "I'd rather ten small things than one big thing we missed.",
+   "builds": [
+    {
+     "id": "10.23a",
+     "cy": "Mae'n well gen i ddeg peth bach",
+     "en": "I'd rather ten small things",
+     "pieces": [
+      {
+       "cy": "mae'n well gen i",
+       "en": "I'd rather",
+       "note": "kept whole: 'it's better with me'",
+       "intro": "The Welsh for I'd rather is mae'n well gen i. Mae'n well gen i."
+      },
+      {
+       "cy": "ddeg",
+       "en": "ten",
+       "introCy": "deg",
+       "note": "met as 'ddeg' after 'gen i'; introduced unmutated",
+       "intro": "The Welsh for ten is deg. Deg."
+      },
+      {
+       "cy": "peth bach",
+       "en": "small thing",
+       "note": "kept whole: a noun stays singular after a number",
+       "intro": "The Welsh for small thing is peth bach. Peth bach."
+      }
+     ],
+     "chains": [
+      "I'd rather ten",
+      "I'd rather ten small things"
+     ]
+    },
+    {
+     "id": "10.23b",
+     "cy": "nag un peth mawr wnaethon ni ei fethu",
+     "en": "than one big thing we missed",
+     "pieces": [
+      {
+       "cy": "nag un",
+       "en": "than one",
+       "intro": "The Welsh for than one is nag un. Nag un.",
+       "revisitOf": "s32",
+       "revisitScene": 1
+      },
+      {
+       "cy": "peth mawr",
+       "en": "big thing",
+       "intro": "The Welsh for big thing is peth mawr. Peth mawr."
+      },
+      {
+       "cy": "wnaethon ni ei fethu",
+       "en": "we missed",
+       "note": "kept whole: 'that we did miss it'",
+       "intro": "The Welsh for we missed is wnaethon ni ei fethu. Wnaethon ni ei fethu."
+      }
+     ],
+     "chains": [
+      "than one big thing",
+      "than one big thing we missed"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, before 'nag'."
+   ]
+  }
+ ]
+}
