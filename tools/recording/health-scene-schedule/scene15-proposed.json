@@ -1,0 +1,1182 @@
+{
+ "scene": 15,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
+  "scene13-proposed.json",
+  "scene14-proposed.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC15-F02-S05",
+   "text": "'Oes 'na fod colli pwysau' doesn't read right (a word missing). Proposed: 'Ydach chi wedi colli pwysau, wedi cael unrhyw wres, chwysu yn y nos?' or 'Oes 'na golli pwysau wedi bod …'. Its builds leave 'Oes 'na fod' out until it is fixed; a fix needs a re-record."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "15.01",
+   "line": "SC15-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Pryd ddechreuodd o?",
+   "en": "When did it start?",
+   "builds": [
+    {
+     "id": "15.01a",
+     "cy": "Pryd ddechreuodd o?",
+     "en": "When did it start?",
+     "pieces": [
+      {
+       "cy": "pryd",
+       "en": "when",
+       "intro": "The Welsh for when is pryd. Pryd."
+      },
+      {
+       "cy": "ddechreuodd",
+       "en": "started",
+       "introCy": "dechreuodd",
+       "intro": "The Welsh for started is dechreuodd. Dechreuodd.",
+       "revisitOf": "6.10a",
+       "revisitScene": 6
+      },
+      {
+       "cy": "o",
+       "en": "it",
+       "intro": "The Welsh for it is o. O.",
+       "revisitOf": "5.14b",
+       "revisitScene": 5
+      }
+     ],
+     "chains": [
+      "when started",
+      "when did it start?"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh says 'when started it', so the chain is authored English."
+   ]
+  },
+  {
+   "id": "15.02",
+   "line": "SC15-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Ydy o yna drwy'r amser, 'ta ydy o'n mynd ac yn dod?",
+   "en": "Is it there all the time, or is it coming and going?",
+   "builds": [
+    {
+     "id": "15.02a",
+     "cy": "Ydy o yna drwy'r amser",
+     "en": "Is it there all the time",
+     "pieces": [
+      {
+       "cy": "ydy o yna",
+       "en": "is it there",
+       "note": "kept whole: 'is it' alone is 'ydy hi' (scene 5)",
+       "intro": "The Welsh for is it there is ydy o yna. Ydy o yna."
+      },
+      {
+       "cy": "drwy'r amser",
+       "en": "all the time",
+       "intro": "The Welsh for all the time is drwy'r amser. Drwy'r amser."
+      }
+     ],
+     "chains": [
+      "is it there all the time"
+     ]
+    },
+    {
+     "id": "15.02b",
+     "cy": "'ta ydy o'n mynd ac yn dod?",
+     "en": "or is it coming and going?",
+     "pieces": [
+      {
+       "cy": "'ta ydy o",
+       "en": "or is it",
+       "note": "'ta here joins two questions; 'or' alone is 'neu' (scene 13)",
+       "intro": "The Welsh for or is it is 'ta ydy o. 'ta ydy o."
+      },
+      {
+       "cy": "yn mynd ac yn dod",
+       "en": "coming and going",
+       "note": "kept whole: Welsh says 'going and coming'",
+       "intro": "The Welsh for coming and going is yn mynd ac yn dod. Yn mynd ac yn dod."
+      }
+     ],
+     "chains": [
+      "or is it coming and going?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Pod English 'or does it come and go?'; the Welsh is 'or is it going and coming?'."
+   ]
+  },
+  {
+   "id": "15.03",
+   "line": "SC15-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Oes 'na rywbeth yn ei neud o'n well neu'n waeth?",
+   "en": "Is there anything making it better or worse?",
+   "builds": [
+    {
+     "id": "15.03a",
+     "cy": "Oes 'na rywbeth yn ei neud o'n well neu'n waeth?",
+     "en": "Is there anything making it better or worse?",
+     "pieces": [
+      {
+       "cy": "oes 'na",
+       "en": "is there",
+       "intro": "The Welsh for is there is oes 'na. Oes 'na.",
+       "revisitOf": "t12b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "rywbeth",
+       "en": "something",
+       "introCy": "rhywbeth",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1,
+       "note": "met as 'rywbeth' after 'oes 'na' (scene 2)"
+      },
+      {
+       "cy": "yn ei neud o",
+       "en": "making it",
+       "note": "said 'rywbeth yn ei neud o'",
+       "intro": "The Welsh for making it is yn ei neud o. Yn ei neud o."
+      },
+      {
+       "cy": "yn well",
+       "en": "better",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1,
+       "note": "said 'o'n well'"
+      },
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu.",
+       "revisitOf": "13.02c",
+       "revisitScene": 13
+      },
+      {
+       "cy": "yn waeth",
+       "en": "worse",
+       "intro": "The Welsh for worse is yn waeth. Yn waeth.",
+       "revisitOf": "5.07a",
+       "revisitScene": 5,
+       "note": "said 'neu'n waeth'"
+      }
+     ],
+     "chains": [
+      "is there anything",
+      "is there anything making it",
+      "is there anything making it better",
+      "is there anything making it better or",
+      "is there anything making it better or worse?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 6, every piece but 'yn ei neud o' met.",
+    "Pod English 'Does anything make it better or worse?'."
+   ]
+  },
+  {
+   "id": "15.04",
+   "line": "SC15-F01-S03",
+   "speaker": "Doctor",
+   "cy": "A phan mae o ar ei waetha, pa mor ddrwg — un i ddeg?",
+   "en": "And when it's at its worst, how bad, one to ten?",
+   "builds": [
+    {
+     "id": "15.04a",
+     "cy": "A phan mae o ar ei waetha",
+     "en": "And when it's at its worst",
+     "pieces": [
+      {
+       "cy": "a phan",
+       "en": "and when",
+       "note": "contains its trigger: 'a' changes pan to phan",
+       "intro": "The Welsh for and when is a phan. A phan."
+      },
+      {
+       "cy": "mae o",
+       "en": "it's",
+       "intro": "The Welsh for it's is mae o. Mae o.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "ar ei waetha",
+       "en": "at its worst",
+       "intro": "The Welsh for at its worst is ar ei waetha. Ar ei waetha."
+      }
+     ],
+     "chains": [
+      "and when it's",
+      "and when it's at its worst"
+     ]
+    },
+    {
+     "id": "15.04b",
+     "cy": "pa mor ddrwg — un i ddeg?",
+     "en": "how bad, one to ten?",
+     "pieces": [
+      {
+       "cy": "pa mor ddrwg",
+       "en": "how bad",
+       "intro": "The Welsh for how bad is pa mor ddrwg. Pa mor ddrwg."
+      },
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un."
+      },
+      {
+       "cy": "i ddeg",
+       "en": "to ten",
+       "intro": "The Welsh for to ten is i ddeg. I ddeg.",
+       "revisitOf": "5.02a",
+       "revisitScene": 5
+      }
+     ],
+     "chains": [
+      "how bad, one",
+      "how bad, one to ten?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma."
+   ]
+  },
+  {
+   "id": "15.05",
+   "line": "SC15-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Ydy o wedi'ch stopio chi rhag gneud rhywbeth?",
+   "en": "Has it stopped you from doing anything?",
+   "builds": [
+    {
+     "id": "15.05a",
+     "cy": "Ydy o wedi'ch stopio chi rhag gneud rhywbeth?",
+     "en": "Has it stopped you from doing anything?",
+     "pieces": [
+      {
+       "cy": "ydy o wedi",
+       "en": "has it",
+       "intro": "The Welsh for has it is ydy o wedi. Ydy o wedi."
+      },
+      {
+       "cy": "eich stopio chi",
+       "en": "stopped you",
+       "note": "said 'wedi'ch stopio chi'; Welsh wraps you round it",
+       "intro": "The Welsh for stopped you is eich stopio chi. Eich stopio chi."
+      },
+      {
+       "cy": "rhag gneud",
+       "en": "from doing",
+       "intro": "The Welsh for from doing is rhag gneud. Rhag gneud."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "has it stopped you",
+      "has it stopped you from doing",
+      "has it stopped you from doing anything?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 4.",
+    "'rhywbeth' is 'something'; in the question the English says 'anything'."
+   ]
+  },
+  {
+   "id": "15.06",
+   "line": "SC15-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Gwaith, cysgu, y grisiau?",
+   "en": "Work, sleep, the stairs?",
+   "builds": [
+    {
+     "id": "15.06a",
+     "cy": "Gwaith, cysgu, y grisiau?",
+     "en": "Work, sleep, the stairs?",
+     "pieces": [
+      {
+       "cy": "gwaith",
+       "en": "work",
+       "intro": "The Welsh for work is gwaith. Gwaith."
+      },
+      {
+       "cy": "cysgu",
+       "en": "sleep",
+       "intro": "The Welsh for sleep is cysgu. Cysgu."
+      },
+      {
+       "cy": "y grisiau",
+       "en": "the stairs",
+       "intro": "The Welsh for the stairs is y grisiau. Y grisiau."
+      }
+     ],
+     "chains": [
+      "work, sleep",
+      "work, sleep, the stairs?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 3."
+   ]
+  },
+  {
+   "id": "15.07",
+   "line": "SC15-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Mae hynna'n help mawr.",
+   "en": "That's a big help.",
+   "builds": [
+    {
+     "id": "15.07a",
+     "cy": "Mae hynna'n help mawr",
+     "en": "That's a big help",
+     "pieces": [
+      {
+       "cy": "mae hynna",
+       "en": "that's",
+       "intro": "The Welsh for that's is mae hynna. Mae hynna.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn help",
+       "en": "a help",
+       "note": "said 'hynna'n help'",
+       "intro": "The Welsh for a help is yn help. Yn help."
+      },
+      {
+       "cy": "mawr",
+       "en": "big",
+       "intro": "The Welsh for big is mawr. Mawr.",
+       "revisitOf": "s31",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "that's a help",
+      "that's a big help"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh says 'help big', so C2 is 'a big help'.",
+    "Pod English 'That's really helpful'."
+   ]
+  },
+  {
+   "id": "15.08",
+   "line": "SC15-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Un peth arall — ydach chi wedi cael rhywbeth fel hyn o'r blaen?",
+   "en": "One more thing, have you had anything like this before now?",
+   "builds": [
+    {
+     "id": "15.08a",
+     "cy": "Un peth arall",
+     "en": "One more thing",
+     "pieces": [
+      {
+       "cy": "un peth",
+       "en": "one thing",
+       "intro": "The Welsh for one thing is un peth. Un peth."
+      },
+      {
+       "cy": "arall",
+       "en": "another",
+       "intro": "The Welsh for another is arall. Arall.",
+       "revisitOf": "t13",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "one more thing"
+     ]
+    },
+    {
+     "id": "15.08b",
+     "cy": "ydach chi wedi cael rhywbeth fel hyn o'r blaen?",
+     "en": "have you had anything like this before now?",
+     "pieces": [
+      {
+       "cy": "ydach chi",
+       "en": "are you",
+       "intro": "The Welsh for are you is ydach chi. Ydach chi.",
+       "revisitOf": "14.05a",
+       "revisitScene": 14,
+       "note": "with 'wedi': 'have you'"
+      },
+      {
+       "cy": "wedi cael",
+       "en": "had",
+       "intro": "The Welsh for had is wedi cael. Wedi cael."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "fel hyn",
+       "en": "like this",
+       "intro": "The Welsh for like this is fel hyn. Fel hyn."
+      },
+      {
+       "cy": "o'r blaen",
+       "en": "before now",
+       "note": "'before' alone is 'cyn' (19)",
+       "intro": "The Welsh for before now is o'r blaen. O'r blaen."
+      }
+     ],
+     "chains": [
+      "have you had",
+      "have you had anything",
+      "have you had anything like this",
+      "have you had anything like this before now?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Welsh says 'one thing other': the English is 'one more thing'."
+   ]
+  },
+  {
+   "id": "15.09",
+   "line": "SC15-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Pryd ddechreuodd o?",
+   "en": "When did it start?",
+   "builds": [
+    {
+     "id": "15.09a",
+     "cy": "Pryd ddechreuodd o?",
+     "en": "When did it start?",
+     "pieces": [
+      {
+       "cy": "pryd",
+       "en": "when",
+       "intro": "The Welsh for when is pryd. Pryd."
+      },
+      {
+       "cy": "ddechreuodd",
+       "en": "started",
+       "introCy": "dechreuodd",
+       "intro": "The Welsh for started is dechreuodd. Dechreuodd.",
+       "revisitOf": "6.10a",
+       "revisitScene": 6
+      },
+      {
+       "cy": "o",
+       "en": "it",
+       "intro": "The Welsh for it is o. O.",
+       "revisitOf": "5.14b",
+       "revisitScene": 5
+      }
+     ],
+     "chains": [
+      "when started",
+      "when did it start?"
+     ],
+     "duplicateOf": "15.01a"
+    }
+   ],
+   "notes": [
+    "Word for word 1: a revisit."
+   ]
+  },
+  {
+   "id": "15.10",
+   "line": "SC15-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Oes 'na rywbeth yn ei neud o'n well neu'n waeth?",
+   "en": "Is there anything making it better or worse?",
+   "builds": [
+    {
+     "id": "15.10a",
+     "cy": "Oes 'na rywbeth yn ei neud o'n well neu'n waeth?",
+     "en": "Is there anything making it better or worse?",
+     "pieces": [
+      {
+       "cy": "oes 'na",
+       "en": "is there",
+       "intro": "The Welsh for is there is oes 'na. Oes 'na.",
+       "revisitOf": "t12b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "rywbeth",
+       "en": "something",
+       "introCy": "rhywbeth",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1,
+       "note": "met as 'rywbeth' after 'oes 'na' (scene 2)"
+      },
+      {
+       "cy": "yn ei neud o",
+       "en": "making it",
+       "note": "said 'rywbeth yn ei neud o'",
+       "intro": "The Welsh for making it is yn ei neud o. Yn ei neud o."
+      },
+      {
+       "cy": "yn well",
+       "en": "better",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1,
+       "note": "said 'o'n well'"
+      },
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu.",
+       "revisitOf": "13.02c",
+       "revisitScene": 13
+      },
+      {
+       "cy": "yn waeth",
+       "en": "worse",
+       "intro": "The Welsh for worse is yn waeth. Yn waeth.",
+       "revisitOf": "5.07a",
+       "revisitScene": 5,
+       "note": "said 'neu'n waeth'"
+      }
+     ],
+     "chains": [
+      "is there anything",
+      "is there anything making it",
+      "is there anything making it better",
+      "is there anything making it better or",
+      "is there anything making it better or worse?"
+     ],
+     "duplicateOf": "15.03a"
+    }
+   ],
+   "notes": [
+    "Word for word 3: a revisit."
+   ]
+  },
+  {
+   "id": "15.11",
+   "line": "SC15-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Pwynt da — dewch i ni eu cymryd nhw un ar y tro.",
+   "en": "Good point, let's take them one at a time.",
+   "builds": [
+    {
+     "id": "15.11a",
+     "cy": "Pwynt da",
+     "en": "Good point",
+     "pieces": [
+      {
+       "cy": "pwynt",
+       "en": "point",
+       "intro": "The Welsh for point is pwynt. Pwynt."
+      },
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "good point"
+     ]
+    },
+    {
+     "id": "15.11b",
+     "cy": "dewch i ni eu cymryd nhw un ar y tro",
+     "en": "let's take them one at a time",
+     "pieces": [
+      {
+       "cy": "dewch i ni eu cymryd nhw",
+       "en": "let's take them",
+       "note": "kept whole: 'let's' alone is 'gadewch i ni' (scene 1)",
+       "intro": "The Welsh for let's take them is dewch i ni eu cymryd nhw. Dewch i ni eu cymryd nhw."
+      },
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un."
+      },
+      {
+       "cy": "ar y tro",
+       "en": "at a time",
+       "intro": "The Welsh for at a time is ar y tro. Ar y tro."
+      }
+     ],
+     "chains": [
+      "let's take them one",
+      "let's take them one at a time"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Welsh says 'point good': the English is 'good point'."
+   ]
+  },
+  {
+   "id": "15.12",
+   "line": "SC15-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Y boen gynta.",
+   "en": "The pain first.",
+   "builds": [
+    {
+     "id": "15.12a",
+     "cy": "Y boen gynta",
+     "en": "The pain first",
+     "pieces": [
+      {
+       "cy": "y boen",
+       "en": "the pain",
+       "intro": "The Welsh for the pain is y boen. Y boen.",
+       "revisitOf": "14.17a",
+       "revisitScene": 14
+      },
+      {
+       "cy": "gynta",
+       "en": "first",
+       "introCy": "cynta",
+       "intro": "The Welsh for first is cynta. Cynta.",
+       "revisitOf": "s17",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "the pain first"
+     ]
+    }
+   ],
+   "notes": [
+    "Both pieces met."
+   ]
+  },
+  {
+   "id": "15.13",
+   "line": "SC15-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Pryd ddechreuodd honno?",
+   "en": "When did that start?",
+   "builds": [
+    {
+     "id": "15.13a",
+     "cy": "Pryd ddechreuodd honno?",
+     "en": "When did that start?",
+     "pieces": [
+      {
+       "cy": "pryd",
+       "en": "when",
+       "intro": "The Welsh for when is pryd. Pryd."
+      },
+      {
+       "cy": "ddechreuodd",
+       "en": "started",
+       "introCy": "dechreuodd",
+       "intro": "The Welsh for started is dechreuodd. Dechreuodd.",
+       "revisitOf": "6.10a",
+       "revisitScene": 6
+      },
+      {
+       "cy": "honno",
+       "en": "that",
+       "intro": "The Welsh for that, meaning a feminine thing, like the pain, is honno. Honno.",
+       "glossCall": {
+        "proposed": "The Welsh for that, meaning a feminine thing, like the pain, is honno. Honno.",
+        "why": "'that' has more than one Welsh form (hwnna, honno, hynny); this one points back to 'y boen'"
+       }
+      }
+     ],
+     "chains": [
+      "when started",
+      "when did that start?"
+     ]
+    }
+   ],
+   "notes": [
+    "'honno' is 'that' for a feminine thing (the pain): on the gloss list.",
+    "Pod English 'When did that begin?'."
+   ]
+  },
+  {
+   "id": "15.14",
+   "line": "SC15-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Mae hynna'n wahaniaeth defnyddiol.",
+   "en": "That's a useful difference.",
+   "builds": [
+    {
+     "id": "15.14a",
+     "cy": "Mae hynna'n wahaniaeth defnyddiol",
+     "en": "That's a useful difference",
+     "pieces": [
+      {
+       "cy": "mae hynna",
+       "en": "that's",
+       "intro": "The Welsh for that's is mae hynna. Mae hynna.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn wahaniaeth",
+       "en": "a difference",
+       "note": "contains its trigger: 'yn' softens gwahaniaeth",
+       "intro": "The Welsh for a difference is yn wahaniaeth. Yn wahaniaeth."
+      },
+      {
+       "cy": "defnyddiol",
+       "en": "useful",
+       "introCy": "yn ddefnyddiol",
+       "intro": "The Welsh for useful is yn ddefnyddiol. Yn ddefnyddiol.",
+       "revisitOf": "5.17a",
+       "revisitScene": 5,
+       "note": "after a noun, no 'yn'"
+      }
+     ],
+     "chains": [
+      "that's a difference",
+      "that's a useful difference"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh says 'difference useful', so C2 is 'a useful difference'.",
+    "Pod English 'distinction'."
+   ]
+  },
+  {
+   "id": "15.15",
+   "line": "SC15-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Oes 'na fod colli pwysau, unrhyw wres, chwysu yn y nos?",
+   "en": "Any weight loss, any fever, sweating at night?",
+   "builds": [
+    {
+     "id": "15.15a",
+     "cy": "colli pwysau, unrhyw wres",
+     "en": "losing weight, any fever",
+     "pieces": [
+      {
+       "cy": "colli pwysau",
+       "en": "losing weight",
+       "intro": "The Welsh for losing weight is colli pwysau. Colli pwysau."
+      },
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wres",
+       "en": "fever",
+       "introCy": "gwres",
+       "note": "met as 'wres' after 'unrhyw'; introduced unmutated",
+       "intro": "The Welsh for fever is gwres. Gwres."
+      }
+     ],
+     "chains": [
+      "losing weight, any",
+      "losing weight, any fever"
+     ]
+    },
+    {
+     "id": "15.15b",
+     "cy": "chwysu yn y nos",
+     "en": "sweating at night",
+     "pieces": [
+      {
+       "cy": "chwysu",
+       "en": "sweating",
+       "intro": "The Welsh for sweating is chwysu. Chwysu."
+      },
+      {
+       "cy": "yn y nos",
+       "en": "at night",
+       "intro": "The Welsh for at night is yn y nos. Yn y nos."
+      }
+     ],
+     "chains": [
+      "sweating at night"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the second comma.",
+    "'Oes 'na fod' is left out of the builds until the pod line is fixed (see the pod-text note)."
+   ]
+  },
+  {
+   "id": "15.16",
+   "line": "SC15-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Pryd ddechreuodd o?",
+   "en": "When did it start?",
+   "builds": [
+    {
+     "id": "15.16a",
+     "cy": "Pryd ddechreuodd o?",
+     "en": "When did it start?",
+     "pieces": [
+      {
+       "cy": "pryd",
+       "en": "when",
+       "intro": "The Welsh for when is pryd. Pryd."
+      },
+      {
+       "cy": "ddechreuodd",
+       "en": "started",
+       "introCy": "dechreuodd",
+       "intro": "The Welsh for started is dechreuodd. Dechreuodd.",
+       "revisitOf": "6.10a",
+       "revisitScene": 6
+      },
+      {
+       "cy": "o",
+       "en": "it",
+       "intro": "The Welsh for it is o. O.",
+       "revisitOf": "5.14b",
+       "revisitScene": 5
+      }
+     ],
+     "chains": [
+      "when started",
+      "when did it start?"
+     ],
+     "duplicateOf": "15.01a"
+    }
+   ],
+   "notes": [
+    "Word for word 1: a revisit."
+   ]
+  },
+  {
+   "id": "15.17",
+   "line": "SC15-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Ydy o yna drwy'r amser, 'ta ydy o'n mynd ac yn dod?",
+   "en": "Is it there all the time, or is it coming and going?",
+   "builds": [
+    {
+     "id": "15.17a",
+     "cy": "Ydy o yna drwy'r amser",
+     "en": "Is it there all the time",
+     "pieces": [
+      {
+       "cy": "ydy o yna",
+       "en": "is it there",
+       "note": "kept whole: 'is it' alone is 'ydy hi' (scene 5)",
+       "intro": "The Welsh for is it there is ydy o yna. Ydy o yna."
+      },
+      {
+       "cy": "drwy'r amser",
+       "en": "all the time",
+       "intro": "The Welsh for all the time is drwy'r amser. Drwy'r amser."
+      }
+     ],
+     "chains": [
+      "is it there all the time"
+     ],
+     "duplicateOf": "15.02a"
+    },
+    {
+     "id": "15.17b",
+     "cy": "'ta ydy o'n mynd ac yn dod?",
+     "en": "or is it coming and going?",
+     "pieces": [
+      {
+       "cy": "'ta ydy o",
+       "en": "or is it",
+       "note": "'ta here joins two questions; 'or' alone is 'neu' (scene 13)",
+       "intro": "The Welsh for or is it is 'ta ydy o. 'ta ydy o."
+      },
+      {
+       "cy": "yn mynd ac yn dod",
+       "en": "coming and going",
+       "note": "kept whole: Welsh says 'going and coming'",
+       "intro": "The Welsh for coming and going is yn mynd ac yn dod. Yn mynd ac yn dod."
+      }
+     ],
+     "chains": [
+      "or is it coming and going?"
+     ],
+     "duplicateOf": "15.02b"
+    }
+   ],
+   "notes": [
+    "Word for word 2: revisits."
+   ]
+  },
+  {
+   "id": "15.18",
+   "line": "SC15-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Mae bras yn iawn.",
+   "en": "Roughly is fine.",
+   "builds": [
+    {
+     "id": "15.18a",
+     "cy": "Mae bras yn iawn",
+     "en": "Roughly is fine",
+     "pieces": [
+      {
+       "cy": "mae bras",
+       "en": "roughly is",
+       "note": "'bras' is rough, approximate",
+       "intro": "The Welsh for roughly is is mae bras. Mae bras."
+      },
+      {
+       "cy": "yn iawn",
+       "en": "fine",
+       "intro": "The Welsh for fine is yn iawn. Yn iawn."
+      }
+     ],
+     "chains": [
+      "roughly is fine"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 2."
+   ]
+  },
+  {
+   "id": "15.19",
+   "line": "SC15-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Oedd o yna adeg y Nadolig, deudwch?",
+   "en": "Was it there at Christmas, say?",
+   "builds": [
+    {
+     "id": "15.19a",
+     "cy": "Oedd o yna adeg y Nadolig, deudwch?",
+     "en": "Was it there at Christmas, say?",
+     "pieces": [
+      {
+       "cy": "oedd o yna",
+       "en": "was it there",
+       "intro": "The Welsh for was it there is oedd o yna. Oedd o yna."
+      },
+      {
+       "cy": "adeg y Nadolig",
+       "en": "at Christmas",
+       "intro": "The Welsh for at Christmas is adeg y Nadolig. Adeg y Nadolig."
+      },
+      {
+       "cy": "deudwch",
+       "en": "tell",
+       "intro": "The Welsh for tell is deudwch. Deudwch.",
+       "revisitOf": "14.04a",
+       "revisitScene": 14,
+       "note": "scene 14's 'deudwch', here 'say'"
+      }
+     ],
+     "chains": [
+      "was it there at Christmas",
+      "was it there at Christmas, say?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 3."
+   ]
+  },
+  {
+   "id": "15.20",
+   "line": "SC15-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Cyn yr haf?",
+   "en": "Before the summer?",
+   "builds": [
+    {
+     "id": "15.20a",
+     "cy": "Cyn yr haf?",
+     "en": "Before the summer?",
+     "pieces": [
+      {
+       "cy": "cyn",
+       "en": "before",
+       "intro": "The Welsh for before is cyn. Cyn."
+      },
+      {
+       "cy": "yr haf",
+       "en": "the summer",
+       "intro": "The Welsh for the summer is yr haf. Yr haf."
+      }
+     ],
+     "chains": [
+      "before the summer?"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "15.21",
+   "line": "SC15-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Mae hynna'n fy helpu i fwy nag y basach chi'n feddwl.",
+   "en": "That helps me more than you'd think.",
+   "builds": [
+    {
+     "id": "15.21a",
+     "cy": "Mae hynna'n fy helpu i fwy nag y basach chi'n feddwl",
+     "en": "That helps me more than you'd think",
+     "pieces": [
+      {
+       "cy": "mae hynna",
+       "en": "that's",
+       "intro": "The Welsh for that's is mae hynna. Mae hynna.",
+       "revisitOf": "s03",
+       "revisitScene": 1,
+       "note": "with 'yn fy helpu i': 'that helps me'"
+      },
+      {
+       "cy": "yn fy helpu i",
+       "en": "helps me",
+       "note": "said 'hynna'n fy helpu i'",
+       "intro": "The Welsh for helps me is yn fy helpu i. Yn fy helpu i."
+      },
+      {
+       "cy": "fwy",
+       "en": "more",
+       "introCy": "mwy",
+       "note": "met as 'fwy' (softened as an adverb); introduced unmutated",
+       "intro": "The Welsh for more is mwy. Mwy."
+      },
+      {
+       "cy": "nag y basach chi'n feddwl",
+       "en": "than you'd think",
+       "note": "kept whole: 'than' alone is 'na' (scene 5)",
+       "intro": "The Welsh for than you'd think is nag y basach chi'n feddwl. Nag y basach chi'n feddwl."
+      }
+     ],
+     "chains": [
+      "that helps me",
+      "that helps me more",
+      "that helps me more than you'd think"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 4."
+   ]
+  },
+  {
+   "id": "15.22",
+   "line": "SC15-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Gadwch i mi ofyn chydig mwy, wedyn mi gymra i olwg iawn.",
+   "en": "Let me ask a little more, after that I'll take a proper look.",
+   "builds": [
+    {
+     "id": "15.22a",
+     "cy": "Gadwch i mi ofyn chydig mwy",
+     "en": "Let me ask a little more",
+     "pieces": [
+      {
+       "cy": "gadwch i mi",
+       "en": "let me",
+       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi.",
+       "revisitOf": "5.10b",
+       "revisitScene": 5
+      },
+      {
+       "cy": "ofyn",
+       "en": "ask",
+       "introCy": "gofyn",
+       "intro": "The Welsh for ask is gofyn. Gofyn.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      },
+      {
+       "cy": "chydig mwy",
+       "en": "a little more",
+       "intro": "The Welsh for a little more is chydig mwy. Chydig mwy.",
+       "revisitOf": "14.04a",
+       "revisitScene": 14
+      }
+     ],
+     "chains": [
+      "let me ask",
+      "let me ask a little more"
+     ]
+    },
+    {
+     "id": "15.22b",
+     "cy": "wedyn mi gymra i olwg iawn",
+     "en": "after that I'll take a proper look",
+     "pieces": [
+      {
+       "cy": "wedyn",
+       "en": "after that",
+       "intro": "The Welsh for after that is wedyn. Wedyn."
+      },
+      {
+       "cy": "mi gymra i",
+       "en": "I'll take",
+       "intro": "The Welsh for I'll take is mi gymra i. Mi gymra i."
+      },
+      {
+       "cy": "olwg",
+       "en": "a look",
+       "introCy": "golwg",
+       "intro": "The Welsh for a look is golwg. Golwg.",
+       "revisitOf": "s29",
+       "revisitScene": 1,
+       "note": "met as 'olwg' after 'gymra i'"
+      },
+      {
+       "cy": "iawn",
+       "en": "proper",
+       "note": "after a noun 'iawn' is 'proper'",
+       "intro": "The Welsh for proper is iawn. Iawn."
+      }
+     ],
+     "chains": [
+      "after that, I'll take",
+      "after that, I'll take a look",
+      "after that, I'll take a proper look"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Pod English 'a few more'; the Welsh 'chydig mwy' is 'a little more' (scene 14)."
+   ]
+  }
+ ]
+}

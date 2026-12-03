@@ -1,0 +1,1157 @@
+{
+ "scene": 14,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene5-proposed.json",
+  "scene6-proposed.json",
+  "scene13-proposed.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC14-F02-S04",
+   "text": "GP Patient's line (listened to, not built): 'Yna i fy hun?' looks like a typo for 'Yno' i fy hun?' (spoken 'in myself', answering the Doctor's 'ynoch chi'ch hun')."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "14.01",
+   "line": "SC14-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Helô — dewch i mewn, steddwch.",
+   "en": "Hello, come in, take a seat.",
+   "builds": [
+    {
+     "id": "14.01a",
+     "cy": "Helô — dewch i mewn",
+     "en": "Hello, come in",
+     "pieces": [
+      {
+       "cy": "helô",
+       "en": "hello",
+       "intro": "The Welsh for hello is helô. Helô.",
+       "revisitOf": "t01a",
+       "revisitScene": 2
+      },
+      {
+       "cy": "dewch",
+       "en": "come",
+       "intro": "The Welsh for come is dewch. Dewch."
+      },
+      {
+       "cy": "i mewn",
+       "en": "in",
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "13.12a",
+       "revisitScene": 13
+      }
+     ],
+     "chains": [
+      "hello, come",
+      "hello, come in"
+     ]
+    },
+    {
+     "id": "14.01b",
+     "cy": "steddwch",
+     "en": "take a seat",
+     "pieces": [
+      {
+       "cy": "steddwch",
+       "en": "take a seat",
+       "intro": "The Welsh for take a seat is steddwch. Steddwch."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "2 builds at the comma, so 'Helô — dewch i mewn' in F03 is a revisit.",
+    "'steddwch' is the spoken 'eisteddwch'; built as the pod has it."
+   ]
+  },
+  {
+   "id": "14.02",
+   "line": "SC14-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Be fedra i neud i chi heddiw?",
+   "en": "What can I do for you today?",
+   "builds": [
+    {
+     "id": "14.02a",
+     "cy": "Be fedra i neud i chi heddiw?",
+     "en": "What can I do for you today?",
+     "pieces": [
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "fedra i",
+       "en": "I can",
+       "introCy": "mi fedra i",
+       "intro": "The Welsh for I can is mi fedra i. Mi fedra i.",
+       "revisitOf": "s02a",
+       "revisitScene": 1,
+       "note": "said 'fedra i' after 'be'"
+      },
+      {
+       "cy": "neud",
+       "en": "do",
+       "introCy": "gneud",
+       "intro": "The Welsh for do is gneud. Gneud.",
+       "revisitOf": "13.07a",
+       "revisitScene": 13
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1,
+       "note": "here 'for you'"
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw.",
+       "revisitOf": "t01b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "what can I",
+      "what can I do",
+      "what can I do for you",
+      "what can I do for you today?"
+     ],
+     "duplicateOf": "13.19a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Scene 13's 19 word for word: a revisit."
+   ]
+  },
+  {
+   "id": "14.03",
+   "line": "SC14-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Mae tair wythnos yn dipyn o amser.",
+   "en": "Three weeks is a good while.",
+   "builds": [
+    {
+     "id": "14.03a",
+     "cy": "Mae tair wythnos yn dipyn o amser",
+     "en": "Three weeks is a good while",
+     "pieces": [
+      {
+       "cy": "mae tair wythnos",
+       "en": "three weeks is",
+       "intro": "The Welsh for three weeks is is mae tair wythnos. Mae tair wythnos."
+      },
+      {
+       "cy": "yn dipyn o amser",
+       "en": "a good while",
+       "note": "contains its trigger: 'yn' softens tipyn",
+       "intro": "The Welsh for a good while is yn dipyn o amser. Yn dipyn o amser."
+      }
+     ],
+     "chains": [
+      "three weeks is a good while"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 2."
+   ]
+  },
+  {
+   "id": "14.04",
+   "line": "SC14-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Deudwch chydig mwy wrtha i — sut beth ydy'r peswch?",
+   "en": "Tell me a little more, what's the cough like?",
+   "builds": [
+    {
+     "id": "14.04a",
+     "cy": "Deudwch chydig mwy wrtha i",
+     "en": "Tell me a little more",
+     "pieces": [
+      {
+       "cy": "deudwch",
+       "en": "tell",
+       "note": "scene 1's 'deudwch wrtha i' (tell me) with 'chydig mwy' in the middle",
+       "intro": "The Welsh for tell is deudwch. Deudwch."
+      },
+      {
+       "cy": "chydig mwy",
+       "en": "a little more",
+       "intro": "The Welsh for a little more is chydig mwy. Chydig mwy."
+      },
+      {
+       "cy": "wrtha i",
+       "en": "to me",
+       "intro": "The Welsh for to me is wrtha i. Wrtha i.",
+       "revisitOf": "t06",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "tell a little more",
+      "tell me a little more"
+     ]
+    },
+    {
+     "id": "14.04b",
+     "cy": "sut beth ydy'r peswch?",
+     "en": "what's the cough like?",
+     "pieces": [
+      {
+       "cy": "sut beth",
+       "en": "what kind of thing",
+       "note": "word for word 'how thing'",
+       "intro": "The Welsh for what kind of thing is sut beth. Sut beth."
+      },
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1,
+       "note": "said 'ydy'r' before 'y peswch'"
+      },
+      {
+       "cy": "y peswch",
+       "en": "the cough",
+       "intro": "The Welsh for the cough is y peswch. Y peswch."
+      }
+     ],
+     "chains": [
+      "what kind of thing is it",
+      "what's the cough like?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'tell me' (deudwch wrtha i) is split round 'chydig mwy', so 'deudwch' comes in as 'tell'.",
+    "Pod English 'what does the cough feel like?'; the Welsh is 'what kind of thing is the cough?'."
+   ]
+  },
+  {
+   "id": "14.05",
+   "line": "SC14-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Ydach chi'n codi rhywbeth?",
+   "en": "Are you bringing anything up?",
+   "builds": [
+    {
+     "id": "14.05a",
+     "cy": "Ydach chi'n codi rhywbeth?",
+     "en": "Are you bringing anything up?",
+     "pieces": [
+      {
+       "cy": "ydach chi",
+       "en": "are you",
+       "intro": "The Welsh for are you is ydach chi. Ydach chi."
+      },
+      {
+       "cy": "yn codi",
+       "en": "bringing up",
+       "note": "said 'chi'n codi'",
+       "intro": "The Welsh for bringing up is yn codi. Yn codi."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "are you bringing up",
+      "are you bringing anything up?"
+     ]
+    }
+   ],
+   "notes": [
+    "'rhywbeth' is 'something'; in the question the English says 'anything'."
+   ]
+  },
+  {
+   "id": "14.06",
+   "line": "SC14-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Iawn, mae hynna'n rhoi darlun da i mi.",
+   "en": "Alright, that gives me a good picture.",
+   "builds": [
+    {
+     "id": "14.06a",
+     "cy": "Iawn",
+     "en": "Alright",
+     "pieces": [
+      {
+       "cy": "iawn",
+       "en": "alright",
+       "note": "the same word as scene 1's 'very', at the start of a sentence",
+       "intro": "The Welsh for alright is iawn. Iawn."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "14.06b",
+     "cy": "mae hynna'n rhoi darlun da i mi",
+     "en": "that gives me a good picture",
+     "pieces": [
+      {
+       "cy": "mae hynna",
+       "en": "that's",
+       "intro": "The Welsh for that's is mae hynna. Mae hynna.",
+       "revisitOf": "s03",
+       "revisitScene": 1,
+       "note": "here with 'yn rhoi': 'that gives'"
+      },
+      {
+       "cy": "yn rhoi",
+       "en": "gives",
+       "note": "said 'hynna'n rhoi'",
+       "intro": "The Welsh for gives is yn rhoi. Yn rhoi."
+      },
+      {
+       "cy": "darlun",
+       "en": "picture",
+       "intro": "The Welsh for picture is darlun. Darlun."
+      },
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "that gives",
+      "that gives a picture",
+      "that gives a good picture",
+      "that gives me a good picture"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Welsh says 'gives picture good to me', so the chain is authored English."
+   ]
+  },
+  {
+   "id": "14.07",
+   "line": "SC14-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Gadwch i mi ofyn chydig mwy o gwestiynau, ac wedyn mi wna i'ch archwilio chi.",
+   "en": "Let me ask a few more questions, and then I'll examine you.",
+   "builds": [
+    {
+     "id": "14.07a",
+     "cy": "Gadwch i mi ofyn chydig mwy o gwestiynau",
+     "en": "Let me ask a few more questions",
+     "pieces": [
+      {
+       "cy": "gadwch i mi",
+       "en": "let me",
+       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi.",
+       "revisitOf": "5.10b",
+       "revisitScene": 5
+      },
+      {
+       "cy": "ofyn",
+       "en": "ask",
+       "introCy": "gofyn",
+       "intro": "The Welsh for ask is gofyn. Gofyn.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      },
+      {
+       "cy": "chydig mwy o",
+       "en": "a few more",
+       "intro": "The Welsh for a few more is chydig mwy o. Chydig mwy o."
+      },
+      {
+       "cy": "gwestiynau",
+       "en": "questions",
+       "introCy": "cwestiynau",
+       "note": "met as 'gwestiynau' after 'o'; introduced unmutated",
+       "intro": "The Welsh for questions is cwestiynau. Cwestiynau."
+      }
+     ],
+     "chains": [
+      "let me ask",
+      "let me ask a few more",
+      "let me ask a few more questions"
+     ]
+    },
+    {
+     "id": "14.07b",
+     "cy": "ac wedyn mi wna i'ch archwilio chi",
+     "en": "and then I'll examine you",
+     "pieces": [
+      {
+       "cy": "ac wedyn",
+       "en": "and then",
+       "intro": "The Welsh for and then is ac wedyn. Ac wedyn.",
+       "revisitOf": "6.05b",
+       "revisitScene": 6
+      },
+      {
+       "cy": "mi wna i",
+       "en": "I will",
+       "introCy": "y gwna i",
+       "intro": "The Welsh for I will is gwna i. Gwna i. If you're saying 'maybe I will', you'll hear 'efallai y gwna i'. 'Efallai y gwna i'.",
+       "revisitOf": "s14d",
+       "revisitScene": 1,
+       "note": "scene 1's 'y gwna i', said 'mi wna i' (as scene 6)"
+      },
+      {
+       "cy": "eich archwilio chi",
+       "en": "examine you",
+       "note": "said 'i'ch archwilio chi'; Welsh wraps you round it",
+       "intro": "The Welsh for examine you is eich archwilio chi. Eich archwilio chi."
+      }
+     ],
+     "chains": [
+      "and then I will",
+      "and then I'll examine you"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'gadwch i mi' as scenes 5 and 6 (see the SC05-F02-S03 pod-text note)."
+   ]
+  },
+  {
+   "id": "14.08",
+   "line": "SC14-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Helô — steddwch.",
+   "en": "Hello, take a seat.",
+   "builds": [
+    {
+     "id": "14.08a",
+     "cy": "Helô — steddwch",
+     "en": "Hello, take a seat",
+     "pieces": [
+      {
+       "cy": "helô",
+       "en": "hello",
+       "intro": "The Welsh for hello is helô. Helô.",
+       "revisitOf": "t01a",
+       "revisitScene": 2
+      },
+      {
+       "cy": "steddwch",
+       "en": "take a seat",
+       "intro": "The Welsh for take a seat is steddwch. Steddwch."
+      }
+     ],
+     "chains": [
+      "hello, take a seat"
+     ]
+    }
+   ],
+   "notes": [
+    "Every piece met in 1."
+   ]
+  },
+  {
+   "id": "14.09",
+   "line": "SC14-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Be fedra i neud i chi heddiw?",
+   "en": "What can I do for you today?",
+   "builds": [
+    {
+     "id": "14.09a",
+     "cy": "Be fedra i neud i chi heddiw?",
+     "en": "What can I do for you today?",
+     "pieces": [
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "fedra i",
+       "en": "I can",
+       "introCy": "mi fedra i",
+       "intro": "The Welsh for I can is mi fedra i. Mi fedra i.",
+       "revisitOf": "s02a",
+       "revisitScene": 1,
+       "note": "said 'fedra i' after 'be'"
+      },
+      {
+       "cy": "neud",
+       "en": "do",
+       "introCy": "gneud",
+       "intro": "The Welsh for do is gneud. Gneud.",
+       "revisitOf": "13.07a",
+       "revisitScene": 13
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1,
+       "note": "here 'for you'"
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw.",
+       "revisitOf": "t01b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "what can I",
+      "what can I do",
+      "what can I do for you",
+      "what can I do for you today?"
+     ],
+     "duplicateOf": "14.02a"
+    }
+   ],
+   "notes": [
+    "Word for word 2: a revisit."
+   ]
+  },
+  {
+   "id": "14.10",
+   "line": "SC14-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Dyna chi, mi wnes — a does 'na ddim byd i ddychryn amdano fo.",
+   "en": "That's right, I did, and there's nothing to be alarmed about.",
+   "builds": [
+    {
+     "id": "14.10a",
+     "cy": "Dyna chi, mi wnes",
+     "en": "That's right, I did",
+     "pieces": [
+      {
+       "cy": "dyna chi",
+       "en": "that's right",
+       "intro": "The Welsh for that's right is dyna chi. Dyna chi."
+      },
+      {
+       "cy": "mi wnes",
+       "en": "I did",
+       "intro": "The Welsh for I did is mi wnes. Mi wnes."
+      }
+     ],
+     "chains": [
+      "that's right, I did"
+     ]
+    },
+    {
+     "id": "14.10b",
+     "cy": "a does 'na ddim byd i ddychryn amdano fo",
+     "en": "and there's nothing to be alarmed about",
+     "pieces": [
+      {
+       "cy": "a does 'na ddim byd",
+       "en": "and there's nothing",
+       "intro": "The Welsh for and there's nothing is a does 'na ddim byd. A does 'na ddim byd."
+      },
+      {
+       "cy": "i ddychryn",
+       "en": "to be alarmed",
+       "note": "contains its trigger: 'i' softens dychryn",
+       "intro": "The Welsh for to be alarmed is i ddychryn. I ddychryn."
+      },
+      {
+       "cy": "amdano fo",
+       "en": "about it",
+       "intro": "The Welsh for about it is amdano fo. Amdano fo."
+      }
+     ],
+     "chains": [
+      "and there's nothing to be alarmed",
+      "and there's nothing to be alarmed about"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "14.11",
+   "line": "SC14-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Mi awn ni drwy'r cwbl rŵan.",
+   "en": "We'll go through it all now.",
+   "builds": [
+    {
+     "id": "14.11a",
+     "cy": "Mi awn ni drwy'r cwbl rŵan",
+     "en": "We'll go through it all now",
+     "pieces": [
+      {
+       "cy": "mi awn ni",
+       "en": "we'll go",
+       "intro": "The Welsh for we'll go is mi awn ni. Mi awn ni.",
+       "revisitOf": "13.24a",
+       "revisitScene": 13
+      },
+      {
+       "cy": "drwy",
+       "en": "through",
+       "intro": "The Welsh for through is drwy. Drwy."
+      },
+      {
+       "cy": "y cwbl",
+       "en": "it all",
+       "intro": "The Welsh for it all is y cwbl. Y cwbl.",
+       "revisitOf": "13.23b",
+       "revisitScene": 13,
+       "note": "said 'drwy'r cwbl'"
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "we'll go through",
+      "we'll go through it all",
+      "we'll go through it all now"
+     ]
+    }
+   ],
+   "notes": [
+    "'drwyddo fo' (scene 13) is 'through it'; plain 'drwy' is 'through'."
+   ]
+  },
+  {
+   "id": "14.12",
+   "line": "SC14-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Sut dach chi wedi bod yn teimlo ynoch chi'ch hun?",
+   "en": "How have you been feeling in yourself?",
+   "builds": [
+    {
+     "id": "14.12a",
+     "cy": "Sut dach chi wedi bod yn teimlo ynoch chi'ch hun?",
+     "en": "How have you been feeling in yourself?",
+     "pieces": [
+      {
+       "cy": "sut",
+       "en": "how",
+       "intro": "The Welsh for how is sut. Sut."
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1,
+       "note": "with 'wedi bod': 'you have been'"
+      },
+      {
+       "cy": "wedi bod",
+       "en": "been",
+       "intro": "The Welsh for been is wedi bod. Wedi bod."
+      },
+      {
+       "cy": "yn teimlo",
+       "en": "feeling",
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo."
+      },
+      {
+       "cy": "ynoch chi'ch hun",
+       "en": "in yourself",
+       "intro": "The Welsh for in yourself is ynoch chi'ch hun. Ynoch chi'ch hun."
+      }
+     ],
+     "chains": [
+      "how have you",
+      "how have you been",
+      "how have you been feeling",
+      "how have you been feeling in yourself?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 5."
+   ]
+  },
+  {
+   "id": "14.13",
+   "line": "SC14-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Gadwch i mi ofyn chydig mwy am y blinder yna, ac wedyn mi edrychwn ni ar y canlyniadau efo'n gilydd.",
+   "en": "Let me ask a little more about that tiredness, and then we'll look at the results together.",
+   "builds": [
+    {
+     "id": "14.13a",
+     "cy": "Gadwch i mi ofyn chydig mwy am y blinder yna",
+     "en": "Let me ask a little more about that tiredness",
+     "pieces": [
+      {
+       "cy": "gadwch i mi",
+       "en": "let me",
+       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi.",
+       "revisitOf": "5.10b",
+       "revisitScene": 5
+      },
+      {
+       "cy": "ofyn",
+       "en": "ask",
+       "introCy": "gofyn",
+       "intro": "The Welsh for ask is gofyn. Gofyn.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      },
+      {
+       "cy": "chydig mwy",
+       "en": "a little more",
+       "intro": "The Welsh for a little more is chydig mwy. Chydig mwy."
+      },
+      {
+       "cy": "am",
+       "en": "about",
+       "intro": "The Welsh for about is am. Am.",
+       "revisitOf": "5.18c",
+       "revisitScene": 5
+      },
+      {
+       "cy": "y blinder yna",
+       "en": "that tiredness",
+       "intro": "The Welsh for that tiredness is y blinder yna. Y blinder yna."
+      }
+     ],
+     "chains": [
+      "let me ask",
+      "let me ask a little more",
+      "let me ask a little more about",
+      "let me ask a little more about that tiredness"
+     ]
+    },
+    {
+     "id": "14.13b",
+     "cy": "ac wedyn mi edrychwn ni ar y canlyniadau efo'n gilydd",
+     "en": "and then we'll look at the results together",
+     "pieces": [
+      {
+       "cy": "ac wedyn",
+       "en": "and then",
+       "intro": "The Welsh for and then is ac wedyn. Ac wedyn.",
+       "revisitOf": "6.05b",
+       "revisitScene": 6
+      },
+      {
+       "cy": "mi edrychwn ni ar",
+       "en": "we'll look at",
+       "intro": "The Welsh for we'll look at is mi edrychwn ni ar. Mi edrychwn ni ar."
+      },
+      {
+       "cy": "y canlyniadau",
+       "en": "the results",
+       "intro": "The Welsh for the results is y canlyniadau. Y canlyniadau."
+      },
+      {
+       "cy": "efo'n gilydd",
+       "en": "together",
+       "intro": "The Welsh for together is efo'n gilydd. Efo'n gilydd."
+      }
+     ],
+     "chains": [
+      "and then we'll look at",
+      "and then we'll look at the results",
+      "and then we'll look at the results together"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Pod English 'a bit more'; 'a little more' is 4's 'chydig mwy'."
+   ]
+  },
+  {
+   "id": "14.14",
+   "line": "SC14-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Helô — dewch i mewn.",
+   "en": "Hello, come in.",
+   "builds": [
+    {
+     "id": "14.14a",
+     "cy": "Helô — dewch i mewn",
+     "en": "Hello, come in",
+     "pieces": [
+      {
+       "cy": "helô",
+       "en": "hello",
+       "intro": "The Welsh for hello is helô. Helô.",
+       "revisitOf": "t01a",
+       "revisitScene": 2
+      },
+      {
+       "cy": "dewch",
+       "en": "come",
+       "intro": "The Welsh for come is dewch. Dewch."
+      },
+      {
+       "cy": "i mewn",
+       "en": "in",
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "13.12a",
+       "revisitScene": 13
+      }
+     ],
+     "chains": [
+      "hello, come",
+      "hello, come in"
+     ],
+     "duplicateOf": "14.01a"
+    }
+   ],
+   "notes": [
+    "Word for word 1a: a revisit."
+   ]
+  },
+  {
+   "id": "14.15",
+   "line": "SC14-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Be sy wedi dod â chi i mewn heddiw?",
+   "en": "What's brought you in today?",
+   "builds": [
+    {
+     "id": "14.15a",
+     "cy": "Be sy wedi dod â chi i mewn heddiw?",
+     "en": "What's brought you in today?",
+     "pieces": [
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "sy wedi dod â chi",
+       "en": "has brought you",
+       "intro": "The Welsh for has brought you is sy wedi dod â chi. Sy wedi dod â chi.",
+       "revisitOf": "13.12a",
+       "revisitScene": 13
+      },
+      {
+       "cy": "i mewn",
+       "en": "in",
+       "intro": "The Welsh for in is i mewn. I mewn.",
+       "revisitOf": "13.12a",
+       "revisitScene": 13
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw.",
+       "revisitOf": "t01b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "what's brought you",
+      "what's brought you in",
+      "what's brought you in today?"
+     ]
+    }
+   ],
+   "notes": [
+    "Scene 13's 12 without 'felly': its own build, every piece met."
+   ]
+  },
+  {
+   "id": "14.16",
+   "line": "SC14-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Dach chi ddim yn gwastraffu fy amser i o gwbl — dyma'n union be dw i yma i'w neud.",
+   "en": "You're not wasting my time at all, this is exactly what I'm here to do.",
+   "builds": [
+    {
+     "id": "14.16a",
+     "cy": "Dach chi ddim yn gwastraffu fy amser i o gwbl",
+     "en": "You're not wasting my time at all",
+     "pieces": [
+      {
+       "cy": "dach chi ddim",
+       "en": "you're not",
+       "intro": "The Welsh for you're not is dach chi ddim. Dach chi ddim."
+      },
+      {
+       "cy": "yn gwastraffu",
+       "en": "wasting",
+       "intro": "The Welsh for wasting is yn gwastraffu. Yn gwastraffu."
+      },
+      {
+       "cy": "fy amser i",
+       "en": "my time",
+       "intro": "The Welsh for my time is fy amser i. Fy amser i."
+      },
+      {
+       "cy": "o gwbl",
+       "en": "at all",
+       "intro": "The Welsh for at all is o gwbl. O gwbl.",
+       "revisitOf": "s05",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "you're not wasting",
+      "you're not wasting my time",
+      "you're not wasting my time at all"
+     ]
+    },
+    {
+     "id": "14.16b",
+     "cy": "dyma'n union be dw i yma i'w neud",
+     "en": "this is exactly what I'm here to do",
+     "pieces": [
+      {
+       "cy": "dyma'n union",
+       "en": "this is exactly",
+       "intro": "The Welsh for this is exactly is dyma'n union. Dyma'n union.",
+       "revisitOf": "5.19b",
+       "revisitScene": 5
+      },
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "dw i",
+       "en": "I am",
+       "intro": "The Welsh for I am is dw i. Dw i.",
+       "revisitOf": "s26",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yma",
+       "en": "here",
+       "intro": "The Welsh for here is yma. Yma.",
+       "revisitOf": "s34",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i'w neud",
+       "en": "to do",
+       "introCy": "i'w gneud",
+       "intro": "The Welsh for to do is i'w gneud. I'w gneud.",
+       "revisitOf": "t04a",
+       "revisitScene": 2,
+       "note": "said 'i'w neud'"
+      }
+     ],
+     "chains": [
+      "this is exactly what",
+      "this is exactly what I am",
+      "this is exactly what I'm here",
+      "this is exactly what I'm here to do"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Pod English 'what I'm here for'; the Welsh is 'what I'm here to do'."
+   ]
+  },
+  {
+   "id": "14.17",
+   "line": "SC14-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Deudwch wrtha i am y boen.",
+   "en": "Tell me about the pain.",
+   "builds": [
+    {
+     "id": "14.17a",
+     "cy": "Deudwch wrtha i am y boen",
+     "en": "Tell me about the pain",
+     "pieces": [
+      {
+       "cy": "deudwch wrtha i",
+       "en": "tell me",
+       "intro": "The Welsh for tell me is deudwch wrtha i. Deudwch wrtha i.",
+       "revisitOf": "s24c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "am",
+       "en": "about",
+       "intro": "The Welsh for about is am. Am.",
+       "revisitOf": "5.18c",
+       "revisitScene": 5
+      },
+      {
+       "cy": "y boen",
+       "en": "the pain",
+       "intro": "The Welsh for the pain is y boen. Y boen."
+      }
+     ],
+     "chains": [
+      "tell me about",
+      "tell me about the pain"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "14.18",
+   "line": "SC14-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Mi wnawn ni'r prif beth yn iawn heddiw, ac mi drefna i ddyddiad arall ar gyfer y gweddill — fel'na does 'na ddim byd yn cael ei ruthro.",
+   "en": "We'll do the main thing properly today, and I'll arrange another date for the rest, that way nothing gets rushed.",
+   "builds": [
+    {
+     "id": "14.18a",
+     "cy": "Mi wnawn ni'r prif beth yn iawn heddiw",
+     "en": "We'll do the main thing properly today",
+     "pieces": [
+      {
+       "cy": "mi wnawn ni",
+       "en": "we'll do",
+       "intro": "The Welsh for we'll do is mi wnawn ni. Mi wnawn ni."
+      },
+      {
+       "cy": "y prif beth",
+       "en": "the main thing",
+       "note": "said 'wnawn ni'r prif beth'",
+       "intro": "The Welsh for the main thing is y prif beth. Y prif beth."
+      },
+      {
+       "cy": "yn iawn",
+       "en": "properly",
+       "intro": "The Welsh for properly is yn iawn. Yn iawn."
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw.",
+       "revisitOf": "t01b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "we'll do the main thing",
+      "we'll do the main thing properly",
+      "we'll do the main thing properly today"
+     ]
+    },
+    {
+     "id": "14.18b",
+     "cy": "ac mi drefna i ddyddiad arall",
+     "en": "and I'll arrange another date",
+     "pieces": [
+      {
+       "cy": "ac mi drefna i",
+       "en": "and I'll arrange",
+       "intro": "The Welsh for and I'll arrange is ac mi drefna i. Ac mi drefna i."
+      },
+      {
+       "cy": "ddyddiad",
+       "en": "date",
+       "introCy": "dyddiad",
+       "note": "met as 'ddyddiad' after 'drefna i'; introduced unmutated",
+       "intro": "The Welsh for date is dyddiad. Dyddiad."
+      },
+      {
+       "cy": "arall",
+       "en": "another",
+       "intro": "The Welsh for another is arall. Arall.",
+       "revisitOf": "t13",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "and I'll arrange a date",
+      "and I'll arrange another date"
+     ]
+    },
+    {
+     "id": "14.18c",
+     "cy": "ar gyfer y gweddill",
+     "en": "for the rest",
+     "pieces": [
+      {
+       "cy": "ar gyfer y gweddill",
+       "en": "for the rest",
+       "note": "kept whole: 'for' alone is 'ers' (scene 1)",
+       "intro": "The Welsh for for the rest is ar gyfer y gweddill. Ar gyfer y gweddill."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "14.18d",
+     "cy": "fel'na does 'na ddim byd yn cael ei ruthro",
+     "en": "that way nothing gets rushed",
+     "pieces": [
+      {
+       "cy": "fel'na",
+       "en": "like that",
+       "intro": "The Welsh for like that is fel'na. Fel'na.",
+       "revisitOf": "13.09b",
+       "revisitScene": 13,
+       "note": "here 'that way'"
+      },
+      {
+       "cy": "does 'na ddim byd",
+       "en": "there's nothing",
+       "intro": "The Welsh for there's nothing is does 'na ddim byd. Does 'na ddim byd."
+      },
+      {
+       "cy": "yn cael ei ruthro",
+       "en": "gets rushed",
+       "intro": "The Welsh for gets rushed is yn cael ei ruthro. Yn cael ei ruthro."
+      }
+     ],
+     "chains": [
+      "that way, there's nothing",
+      "that way nothing gets rushed"
+     ]
+    }
+   ],
+   "notes": [
+    "4 builds at the comma, before 'ar gyfer' and at the dash.",
+    "Welsh says 'another date' as 'date another', so C2 is authored."
+   ]
+  }
+ ]
+}

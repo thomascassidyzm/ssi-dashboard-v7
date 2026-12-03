@@ -1,0 +1,1313 @@
+{
+ "scene": 5,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json"
+ ],
+ "practisedSpeaker": "Nyrs Rhys",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC05-F02-S03",
+   "text": "'gadwch i mi' (spoken North for 'gadewch'); scene 1 taught 'gadewch i ni'. Built as the pod has it. If you'd rather it matched scene 1, the text would be 'gadewch i mi ofyn …' (a re-record). Same in SC06-F01-S03."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "5.01",
+   "line": "SC05-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Sut mae'ch poen chi ar y funud?",
+   "en": "How's your pain at the moment?",
+   "builds": [
+    {
+     "id": "5.01a",
+     "cy": "Sut mae'ch poen chi ar y funud?",
+     "en": "How's your pain at the moment?",
+     "pieces": [
+      {
+       "cy": "sut mae",
+       "en": "how's",
+       "intro": "The Welsh for how's is sut mae. Sut mae."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'mae'ch' (vowel + eich contracts)"
+      },
+      {
+       "cy": "poen chi",
+       "en": "pain",
+       "note": "the chi at the end goes with eich, so it isn't said in English (as 'manylion chi')",
+       "intro": "The Welsh for pain is poen chi. Poen chi."
+      },
+      {
+       "cy": "ar y funud",
+       "en": "at the moment",
+       "intro": "The Welsh for at the moment is ar y funud. Ar y funud.",
+       "revisitOf": "s01a",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "how's your",
+      "how's your pain",
+      "how's your pain at the moment?"
+     ]
+    }
+   ],
+   "notes": [
+    "'sut mae' (how's) is cut off from 'eich poen chi' so 'your' and 'at the moment' are revisits."
+   ]
+  },
+  {
+   "id": "5.02",
+   "line": "SC05-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ar raddfa o ddim i ddeg — a deg ydy'r gwaetha fedrwch chi ddychmygu?",
+   "en": "On a scale of nought to ten, and ten is the worst you can imagine?",
+   "builds": [
+    {
+     "id": "5.02a",
+     "cy": "Ar raddfa o ddim i ddeg",
+     "en": "On a scale of nought to ten",
+     "pieces": [
+      {
+       "cy": "ar raddfa",
+       "en": "on a scale",
+       "note": "contains its trigger: 'ar' softens graddfa to raddfa",
+       "intro": "The Welsh for on a scale is ar raddfa. Ar raddfa."
+      },
+      {
+       "cy": "o ddim",
+       "en": "of nought",
+       "note": "contains its trigger: 'o' softens dim to ddim",
+       "intro": "The Welsh for of nought is o ddim. O ddim."
+      },
+      {
+       "cy": "i ddeg",
+       "en": "to ten",
+       "note": "contains its trigger: 'i' softens deg to ddeg",
+       "intro": "The Welsh for to ten is i ddeg. I ddeg."
+      }
+     ],
+     "chains": [
+      "on a scale of nought",
+      "on a scale of nought to ten"
+     ]
+    },
+    {
+     "id": "5.02b",
+     "cy": "a deg ydy'r gwaetha fedrwch chi ddychmygu?",
+     "en": "and ten is the worst you can imagine?",
+     "pieces": [
+      {
+       "cy": "a deg",
+       "en": "and ten",
+       "intro": "The Welsh for and ten is a deg. A deg."
+      },
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1,
+       "note": "said 'ydy'r' before 'y gwaetha'"
+      },
+      {
+       "cy": "y gwaetha",
+       "en": "the worst",
+       "intro": "The Welsh for the worst is y gwaetha. Y gwaetha."
+      },
+      {
+       "cy": "fedrwch chi",
+       "en": "can you",
+       "intro": "The Welsh for can you is fedrwch chi. Fedrwch chi.",
+       "revisitOf": "s23",
+       "revisitScene": 1,
+       "note": "the same words as scene 1's 'can you'; here 'you can' after 'the worst'"
+      },
+      {
+       "cy": "ddychmygu",
+       "en": "imagine",
+       "introCy": "dychmygu",
+       "note": "met as 'ddychmygu' after 'fedrwch chi'; introduced unmutated as 'dychmygu'",
+       "intro": "The Welsh for imagine is dychmygu. Dychmygu."
+      }
+     ],
+     "chains": [
+      "and ten is",
+      "and ten is the worst",
+      "and ten is the worst you can",
+      "and ten is the worst you can imagine?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Build English 'and ten is the worst you can imagine' (pod 'with ten the worst'), which is what the Welsh says.",
+    "'fedrwch chi' is scene 1's 'can you' met again; it is the same two words, here meaning 'you can'. No new intro."
+   ]
+  },
+  {
+   "id": "5.03",
+   "line": "SC05-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Fasach chi'n licio rhywbeth at y boen?",
+   "en": "Would you like something for the pain?",
+   "builds": [
+    {
+     "id": "5.03a",
+     "cy": "Fasach chi'n licio rhywbeth at y boen?",
+     "en": "Would you like something for the pain?",
+     "pieces": [
+      {
+       "cy": "fasach chi",
+       "en": "would you",
+       "intro": "The Welsh for would you is fasach chi. Fasach chi."
+      },
+      {
+       "cy": "yn licio",
+       "en": "like",
+       "note": "said 'chi'n licio' after 'fasach chi' (vowel + yn contracts)",
+       "intro": "The Welsh for like is yn licio. Yn licio."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "at y boen",
+       "en": "for the pain",
+       "note": "contains its trigger: 'y' softens poen to boen (poen is feminine)",
+       "intro": "The Welsh for for the pain is at y boen. At y boen."
+      }
+     ],
+     "chains": [
+      "would you like",
+      "would you like something",
+      "would you like something for the pain?"
+     ]
+    }
+   ],
+   "notes": [
+    "'would you like' as one piece is already 'liciech chi' (scene 2), so this is cut as 'fasach chi' (would you) + 'yn licio' (like). The build English 'would you like …' is then the same words as scene 2's; both Welsh forms are right.",
+    "Build English 'for the pain' (pod 'for it'), which is what the Welsh says."
+   ]
+  },
+  {
+   "id": "5.04",
+   "line": "SC05-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae saith yn ormod i'w ddiodde.",
+   "en": "A seven is too much to put up with.",
+   "builds": [
+    {
+     "id": "5.04a",
+     "cy": "Mae saith yn ormod i'w ddiodde",
+     "en": "A seven is too much to put up with",
+     "pieces": [
+      {
+       "cy": "mae saith",
+       "en": "a seven is",
+       "intro": "The Welsh for a seven is is mae saith. Mae saith."
+      },
+      {
+       "cy": "yn ormod",
+       "en": "too much",
+       "note": "contains its trigger: 'yn' softens gormod to ormod",
+       "intro": "The Welsh for too much is yn ormod. Yn ormod."
+      },
+      {
+       "cy": "i'w ddiodde",
+       "en": "to put up with",
+       "note": "contains its trigger: i'w (its) softens diodde, like scene 1's 'i'w glywed'",
+       "intro": "The Welsh for to put up with is i'w ddiodde. I'w ddiodde."
+      }
+     ],
+     "chains": [
+      "a seven is too much",
+      "a seven is too much to put up with"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "5.05",
+   "line": "SC05-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi fedra i nôl rhywbeth i chi rŵan — mae hi'n amser iddo fo, felly mi gewch chi.",
+   "en": "I can fetch you something now, it's time for it, so you're allowed.",
+   "builds": [
+    {
+     "id": "5.05a",
+     "cy": "Mi fedra i nôl rhywbeth i chi rŵan",
+     "en": "I can fetch you something now",
+     "pieces": [
+      {
+       "cy": "mi fedra i",
+       "en": "I can",
+       "intro": "The Welsh for I can is mi fedra i. Mi fedra i.",
+       "revisitOf": "s02a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "nôl",
+       "en": "fetch",
+       "intro": "The Welsh for fetch is nôl. Nôl."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1,
+       "note": "Welsh says 'something for you'"
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "I can fetch",
+      "I can fetch something",
+      "I can fetch you something",
+      "I can fetch you something now"
+     ]
+    },
+    {
+     "id": "5.05b",
+     "cy": "mae hi'n amser iddo fo, felly mi gewch chi",
+     "en": "it's time for it, so you're allowed",
+     "pieces": [
+      {
+       "cy": "mae hi'n amser",
+       "en": "it's time",
+       "note": "'it's' alone is already 'mae o' (scene 2); this 'hi' is the time, so it stays with 'amser'",
+       "intro": "The Welsh for it's time is mae hi'n amser. Mae hi'n amser."
+      },
+      {
+       "cy": "iddo fo",
+       "en": "for it",
+       "intro": "The Welsh for for it is iddo fo. Iddo fo."
+      },
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "mi gewch chi",
+       "en": "you're allowed",
+       "intro": "The Welsh for you're allowed is mi gewch chi. Mi gewch chi."
+      }
+     ],
+     "chains": [
+      "it's time for it",
+      "it's time for it, so",
+      "it's time for it, so you're allowed"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'nôl' is 'fetch' ('get' would be heard as 'cael').",
+    "Build English 'it's time for it' (pod 'it's due') says what the Welsh says."
+   ]
+  },
+  {
+   "id": "5.06",
+   "line": "SC05-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi fydda i'n ôl mewn pum munud efo rhywbeth.",
+   "en": "I'll be back in five minutes with something.",
+   "builds": [
+    {
+     "id": "5.06a",
+     "cy": "Mi fydda i'n ôl mewn pum munud efo rhywbeth",
+     "en": "I'll be back in five minutes with something",
+     "pieces": [
+      {
+       "cy": "mi fydda i",
+       "en": "I'll be",
+       "intro": "The Welsh for I'll be is mi fydda i. Mi fydda i."
+      },
+      {
+       "cy": "yn ôl",
+       "en": "back",
+       "note": "said 'i'n ôl' after 'mi fydda i' (vowel + yn contracts)",
+       "intro": "The Welsh for back is yn ôl. Yn ôl."
+      },
+      {
+       "cy": "mewn pum munud",
+       "en": "in five minutes",
+       "intro": "The Welsh for in five minutes is mewn pum munud. Mewn pum munud."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "I'll be back",
+      "I'll be back in five minutes",
+      "I'll be back in five minutes with",
+      "I'll be back in five minutes with something"
+     ]
+    }
+   ],
+   "notes": [
+    "'mewn pum munud' kept whole: 'mewn' (in a) on its own would need explaining beside scene 1's 'yn'."
+   ]
+  },
+  {
+   "id": "5.07",
+   "line": "SC05-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ac os eith hi'n waeth cyn hynny, pwyswch y gloch yn syth.",
+   "en": "And if it gets worse before then, press the bell straight away.",
+   "builds": [
+    {
+     "id": "5.07a",
+     "cy": "Ac os eith hi'n waeth cyn hynny",
+     "en": "And if it gets worse before then",
+     "pieces": [
+      {
+       "cy": "ac os",
+       "en": "and if",
+       "intro": "The Welsh for and if is ac os. Ac os.",
+       "revisitOf": "s21a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "eith hi",
+       "en": "it gets",
+       "note": "Welsh says 'it goes worse'; 'hi' is the pain",
+       "intro": "The Welsh for it gets is eith hi. Eith hi."
+      },
+      {
+       "cy": "yn waeth",
+       "en": "worse",
+       "note": "contains its trigger: 'yn' softens gwaeth to waeth",
+       "intro": "The Welsh for worse is yn waeth. Yn waeth."
+      },
+      {
+       "cy": "cyn hynny",
+       "en": "before then",
+       "intro": "The Welsh for before then is cyn hynny. Cyn hynny."
+      }
+     ],
+     "chains": [
+      "and if it gets",
+      "and if it gets worse",
+      "and if it gets worse before then"
+     ]
+    },
+    {
+     "id": "5.07b",
+     "cy": "pwyswch y gloch yn syth",
+     "en": "press the bell straight away",
+     "pieces": [
+      {
+       "cy": "pwyswch",
+       "en": "press",
+       "intro": "The Welsh for press is pwyswch. Pwyswch."
+      },
+      {
+       "cy": "y gloch",
+       "en": "the bell",
+       "note": "contains its trigger: 'y' softens cloch (feminine)",
+       "intro": "The Welsh for the bell is y gloch. Y gloch."
+      },
+      {
+       "cy": "yn syth",
+       "en": "straight away",
+       "intro": "The Welsh for straight away is yn syth. Yn syth."
+      }
+     ],
+     "chains": [
+      "press the bell",
+      "press the bell straight away"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma."
+   ]
+  },
+  {
+   "id": "5.08",
+   "line": "SC05-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Sut mae'ch poen chi rŵan?",
+   "en": "How's your pain now?",
+   "builds": [
+    {
+     "id": "5.08a",
+     "cy": "Sut mae'ch poen chi rŵan?",
+     "en": "How's your pain now?",
+     "pieces": [
+      {
+       "cy": "sut mae",
+       "en": "how's",
+       "intro": "The Welsh for how's is sut mae. Sut mae."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'mae'ch'"
+      },
+      {
+       "cy": "poen chi",
+       "en": "pain",
+       "note": "the chi at the end goes with eich, so it isn't said in English (as 'manylion chi')",
+       "intro": "The Welsh for pain is poen chi. Poen chi."
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "how's your",
+      "how's your pain",
+      "how's your pain now?"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "5.09",
+   "line": "SC05-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dim i ddeg — a deg ydy'r gwaetha fedrwch chi ddychmygu?",
+   "en": "Nought to ten, and ten is the worst you can imagine?",
+   "builds": [
+    {
+     "id": "5.09a",
+     "cy": "Dim i ddeg",
+     "en": "Nought to ten",
+     "pieces": [
+      {
+       "cy": "dim",
+       "en": "nought",
+       "note": "the same word as scene 1's 'not'; here the number",
+       "intro": "The Welsh for nought is dim. Dim."
+      },
+      {
+       "cy": "i ddeg",
+       "en": "to ten",
+       "note": "contains its trigger: 'i' softens deg to ddeg",
+       "intro": "The Welsh for to ten is i ddeg. I ddeg."
+      }
+     ],
+     "chains": [
+      "nought to ten"
+     ]
+    },
+    {
+     "id": "5.09b",
+     "cy": "a deg ydy'r gwaetha fedrwch chi ddychmygu?",
+     "en": "and ten is the worst you can imagine?",
+     "pieces": [
+      {
+       "cy": "a deg",
+       "en": "and ten",
+       "intro": "The Welsh for and ten is a deg. A deg."
+      },
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1,
+       "note": "said 'ydy'r' before 'y gwaetha'"
+      },
+      {
+       "cy": "y gwaetha",
+       "en": "the worst",
+       "intro": "The Welsh for the worst is y gwaetha. Y gwaetha."
+      },
+      {
+       "cy": "fedrwch chi",
+       "en": "can you",
+       "intro": "The Welsh for can you is fedrwch chi. Fedrwch chi.",
+       "revisitOf": "s23",
+       "revisitScene": 1,
+       "note": "the same words as scene 1's 'can you'; here 'you can' after 'the worst'"
+      },
+      {
+       "cy": "ddychmygu",
+       "en": "imagine",
+       "introCy": "dychmygu",
+       "note": "met as 'ddychmygu' after 'fedrwch chi'; introduced unmutated as 'dychmygu'",
+       "intro": "The Welsh for imagine is dychmygu. Dychmygu."
+      }
+     ],
+     "chains": [
+      "and ten is",
+      "and ten is the worst",
+      "and ten is the worst you can",
+      "and ten is the worst you can imagine?"
+     ],
+     "duplicateOf": "5.02b"
+    }
+   ],
+   "notes": [
+    "9b is word for word 2b: a revisit, not a rebuild.",
+    "'dim' (nought) is the same word as scene 1's 'dim' (not); it gets its own intro as 'nought'."
+   ]
+  },
+  {
+   "id": "5.10",
+   "line": "SC05-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dim problem — gadwch i mi ofyn mewn ffordd arall.",
+   "en": "No problem, let me ask another way.",
+   "builds": [
+    {
+     "id": "5.10a",
+     "cy": "Dim problem",
+     "en": "No problem",
+     "pieces": [
+      {
+       "cy": "dim problem",
+       "en": "no problem",
+       "intro": "The Welsh for no problem is dim problem. Dim problem."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "5.10b",
+     "cy": "gadwch i mi ofyn mewn ffordd arall",
+     "en": "let me ask another way",
+     "pieces": [
+      {
+       "cy": "gadwch i mi",
+       "en": "let me",
+       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi."
+      },
+      {
+       "cy": "ofyn",
+       "en": "ask",
+       "introCy": "gofyn",
+       "intro": "The Welsh for ask is gofyn. Gofyn.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      },
+      {
+       "cy": "mewn ffordd",
+       "en": "in a way",
+       "intro": "The Welsh for in a way is mewn ffordd. Mewn ffordd."
+      },
+      {
+       "cy": "arall",
+       "en": "another",
+       "intro": "The Welsh for another is arall. Arall.",
+       "revisitOf": "t13",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "let me ask",
+      "let me ask in a way",
+      "let me ask another way"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Welsh puts 'arall' after 'ffordd', so C3 is 'in a way' and C4 'another way' (as 'clustog arall').",
+    "'gadwch i mi' is built as the pod says it (see the pod-text note)."
+   ]
+  },
+  {
+   "id": "5.11",
+   "line": "SC05-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ydy hi'n eich stopio chi rhag symud, neu gysgu?",
+   "en": "Is it stopping you from moving, or sleeping?",
+   "builds": [
+    {
+     "id": "5.11a",
+     "cy": "Ydy hi'n eich stopio chi rhag symud, neu gysgu?",
+     "en": "Is it stopping you from moving, or sleeping?",
+     "pieces": [
+      {
+       "cy": "ydy hi",
+       "en": "is it",
+       "note": "'hi' is the pain (poen is feminine), so 'it' here is 'hi'",
+       "intro": "The Welsh for is it is ydy hi. Ydy hi."
+      },
+      {
+       "cy": "yn eich stopio chi",
+       "en": "stopping you",
+       "note": "Welsh wraps you round it, eich before and chi after",
+       "intro": "The Welsh for stopping you is yn eich stopio chi. Yn eich stopio chi."
+      },
+      {
+       "cy": "rhag symud",
+       "en": "from moving",
+       "intro": "The Welsh for from moving is rhag symud. Rhag symud."
+      },
+      {
+       "cy": "neu gysgu",
+       "en": "or sleeping",
+       "note": "contains its trigger: 'neu' softens cysgu to gysgu",
+       "intro": "The Welsh for or sleeping is neu gysgu. Neu gysgu."
+      }
+     ],
+     "chains": [
+      "is it stopping you",
+      "is it stopping you from moving",
+      "is it stopping you from moving, or sleeping?"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 4. 'rhag symud' kept whole: 'rhag' (from, as in keeping from) would need a gloss beside 'o' (from)."
+   ]
+  },
+  {
+   "id": "5.12",
+   "line": "SC05-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ydy hi'n waeth na bore 'ma?",
+   "en": "Is it worse than this morning?",
+   "builds": [
+    {
+     "id": "5.12a",
+     "cy": "Ydy hi'n waeth na bore 'ma?",
+     "en": "Is it worse than this morning?",
+     "pieces": [
+      {
+       "cy": "ydy hi",
+       "en": "is it",
+       "note": "'hi' is the pain (poen is feminine), so 'it' here is 'hi'",
+       "intro": "The Welsh for is it is ydy hi. Ydy hi."
+      },
+      {
+       "cy": "yn waeth",
+       "en": "worse",
+       "note": "contains its trigger: 'yn' softens gwaeth to waeth",
+       "intro": "The Welsh for worse is yn waeth. Yn waeth."
+      },
+      {
+       "cy": "na",
+       "en": "than",
+       "intro": "The Welsh for than is na. Na."
+      },
+      {
+       "cy": "bore 'ma",
+       "en": "this morning",
+       "intro": "The Welsh for this morning is bore 'ma. Bore 'ma.",
+       "revisitOf": "t04b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "is it worse",
+      "is it worse than",
+      "is it worse than this morning?"
+     ]
+    }
+   ],
+   "notes": [
+    "'na' (than) on its own: scene 1 met it only inside 'na fi' and 'nag un'."
+   ]
+  },
+  {
+   "id": "5.13",
+   "line": "SC05-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dewch i ni gael y gorau arni hi 'ta.",
+   "en": "Let's get the better of it, then.",
+   "builds": [
+    {
+     "id": "5.13a",
+     "cy": "Dewch i ni gael y gorau arni hi 'ta",
+     "en": "Let's get the better of it, then",
+     "pieces": [
+      {
+       "cy": "dewch i ni gael",
+       "en": "let's have",
+       "intro": "The Welsh for let's have is dewch i ni gael. Dewch i ni gael.",
+       "revisitOf": "s29",
+       "revisitScene": 1
+      },
+      {
+       "cy": "y gorau arni hi",
+       "en": "the better of it",
+       "note": "'cael y gorau ar' is 'get the better of'; 'hi' is the pain",
+       "intro": "The Welsh for the better of it is y gorau arni hi. Y gorau arni hi."
+      },
+      {
+       "cy": "'ta",
+       "en": "then",
+       "intro": "The Welsh for then, if you're just tagging it on the end of a sentence as a casual throwaway, as in well then, is 'ta. 'Ta.",
+       "revisitOf": "t11",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "let's get the better of it",
+      "let's get the better of it, then"
+     ]
+    }
+   ],
+   "notes": [
+    "'dewch i ni gael' is scene 1's 'let's have' met again; chain English says 'let's get' because that is the English idiom. Pod English 'let's get on top of it'.",
+    "'y gorau arni hi' kept whole: cut up, 'arni hi' (on her) would need explaining."
+   ]
+  },
+  {
+   "id": "5.14",
+   "line": "SC05-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi ddo i â rhywbeth i chi rŵan, ac mi gadwn ni o'n rheolaidd fel nad ydy hi'n cronni eto.",
+   "en": "I'll bring you something now, and we'll keep it regular so it doesn't build up again.",
+   "builds": [
+    {
+     "id": "5.14a",
+     "cy": "Mi ddo i â rhywbeth i chi rŵan",
+     "en": "I'll bring you something now",
+     "pieces": [
+      {
+       "cy": "mi ddo i â",
+       "en": "I'll bring",
+       "note": "'dod â' (come with) is 'bring'",
+       "intro": "The Welsh for I'll bring is mi ddo i â. Mi ddo i â."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "I'll bring something",
+      "I'll bring you something",
+      "I'll bring you something now"
+     ]
+    },
+    {
+     "id": "5.14b",
+     "cy": "ac mi gadwn ni o'n rheolaidd",
+     "en": "and we'll keep it regular",
+     "pieces": [
+      {
+       "cy": "ac mi gadwn ni",
+       "en": "and we'll keep",
+       "note": "like scene 1's 'ac mi esbonia i'",
+       "intro": "The Welsh for and we'll keep is ac mi gadwn ni. Ac mi gadwn ni."
+      },
+      {
+       "cy": "o",
+       "en": "it",
+       "intro": "The Welsh for it is o. O."
+      },
+      {
+       "cy": "yn rheolaidd",
+       "en": "regular",
+       "note": "said 'o'n rheolaidd' (vowel + yn contracts)",
+       "intro": "The Welsh for regular is yn rheolaidd. Yn rheolaidd."
+      }
+     ],
+     "chains": [
+      "and we'll keep it",
+      "and we'll keep it regular"
+     ]
+    },
+    {
+     "id": "5.14c",
+     "cy": "fel nad ydy hi'n cronni eto",
+     "en": "so it doesn't build up again",
+     "pieces": [
+      {
+       "cy": "fel nad ydy hi",
+       "en": "so it doesn't",
+       "intro": "The Welsh for so it doesn't is fel nad ydy hi. Fel nad ydy hi."
+      },
+      {
+       "cy": "yn cronni",
+       "en": "build up",
+       "note": "said 'hi'n cronni'",
+       "intro": "The Welsh for build up is yn cronni. Yn cronni."
+      },
+      {
+       "cy": "eto",
+       "en": "again",
+       "intro": "The Welsh for again is eto. Eto."
+      }
+     ],
+     "chains": [
+      "so it doesn't build up",
+      "so it doesn't build up again"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds: at the comma and before 'fel nad'. One build would be 10 pieces.",
+    "'o' (it) gets its own intro: in 'ac mi gadwn ni o'n rheolaidd' it is the pain relief."
+   ]
+  },
+  {
+   "id": "5.15",
+   "line": "SC05-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Sut mae'ch poen chi ar y funud?",
+   "en": "How's your pain at the moment?",
+   "builds": [
+    {
+     "id": "5.15a",
+     "cy": "Sut mae'ch poen chi ar y funud?",
+     "en": "How's your pain at the moment?",
+     "pieces": [
+      {
+       "cy": "sut mae",
+       "en": "how's",
+       "intro": "The Welsh for how's is sut mae. Sut mae."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'mae'ch' (vowel + eich contracts)"
+      },
+      {
+       "cy": "poen chi",
+       "en": "pain",
+       "note": "the chi at the end goes with eich, so it isn't said in English (as 'manylion chi')",
+       "intro": "The Welsh for pain is poen chi. Poen chi."
+      },
+      {
+       "cy": "ar y funud",
+       "en": "at the moment",
+       "intro": "The Welsh for at the moment is ar y funud. Ar y funud.",
+       "revisitOf": "s01a",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "how's your",
+      "how's your pain",
+      "how's your pain at the moment?"
+     ],
+     "duplicateOf": "5.01a"
+    }
+   ],
+   "notes": [
+    "Word for word 1: a revisit, not a rebuild."
+   ]
+  },
+  {
+   "id": "5.16",
+   "line": "SC05-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Fasach chi'n licio rhywbeth at y boen?",
+   "en": "Would you like something for the pain?",
+   "builds": [
+    {
+     "id": "5.16a",
+     "cy": "Fasach chi'n licio rhywbeth at y boen?",
+     "en": "Would you like something for the pain?",
+     "pieces": [
+      {
+       "cy": "fasach chi",
+       "en": "would you",
+       "intro": "The Welsh for would you is fasach chi. Fasach chi."
+      },
+      {
+       "cy": "yn licio",
+       "en": "like",
+       "note": "said 'chi'n licio' after 'fasach chi' (vowel + yn contracts)",
+       "intro": "The Welsh for like is yn licio. Yn licio."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "at y boen",
+       "en": "for the pain",
+       "note": "contains its trigger: 'y' softens poen to boen (poen is feminine)",
+       "intro": "The Welsh for for the pain is at y boen. At y boen."
+      }
+     ],
+     "chains": [
+      "would you like",
+      "would you like something",
+      "would you like something for the pain?"
+     ],
+     "duplicateOf": "5.03a"
+    }
+   ],
+   "notes": [
+    "Word for word 3: a revisit, not a rebuild."
+   ]
+  },
+  {
+   "id": "5.17",
+   "line": "SC05-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae hynna'n ddefnyddiol iawn i'w wybod.",
+   "en": "That's very useful to know.",
+   "builds": [
+    {
+     "id": "5.17a",
+     "cy": "Mae hynna'n ddefnyddiol iawn i'w wybod",
+     "en": "That's very useful to know",
+     "pieces": [
+      {
+       "cy": "mae hynna",
+       "en": "that's",
+       "intro": "The Welsh for that's is mae hynna. Mae hynna.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn ddefnyddiol",
+       "en": "useful",
+       "note": "contains its trigger: 'yn' softens defnyddiol",
+       "intro": "The Welsh for useful is yn ddefnyddiol. Yn ddefnyddiol."
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i'w wybod",
+       "en": "to know",
+       "note": "contains its trigger: i'w (its) softens gwybod",
+       "intro": "The Welsh for to know is i'w wybod. I'w wybod."
+      }
+     ],
+     "chains": [
+      "that's useful",
+      "that's very useful",
+      "that's very useful to know"
+     ]
+    }
+   ],
+   "notes": [
+    "Same shape as scene 1's 'Mae hynna'n hyfryd i'w glywed'. Pod English 'really useful'; 'iawn' is 'very' (scene 1)."
+   ]
+  },
+  {
+   "id": "5.18",
+   "line": "SC05-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae 'na rai gwahanol y medrwn ni eu trio — mi siarada i efo'r doctor am rywbeth mwynach ar eich stumog chi.",
+   "en": "There are different ones we can try, I'll speak to the doctor about something gentler on your stomach.",
+   "builds": [
+    {
+     "id": "5.18a",
+     "cy": "Mae 'na rai gwahanol y medrwn ni eu trio",
+     "en": "There are different ones we can try",
+     "pieces": [
+      {
+       "cy": "mae 'na",
+       "en": "there's",
+       "intro": "The Welsh for there's is mae 'na. Mae 'na.",
+       "revisitOf": "t10b",
+       "revisitScene": 2,
+       "note": "here 'there are'"
+      },
+      {
+       "cy": "rai gwahanol",
+       "en": "different ones",
+       "introCy": "rhai gwahanol",
+       "note": "met as 'rai' after 'mae 'na'; introduced unmutated as 'rhai gwahanol'",
+       "intro": "The Welsh for different ones is rhai gwahanol. Rhai gwahanol."
+      },
+      {
+       "cy": "y medrwn ni",
+       "en": "we can",
+       "intro": "The Welsh for we can is y medrwn ni. Y medrwn ni."
+      },
+      {
+       "cy": "eu trio",
+       "en": "try",
+       "note": "'eu' (them) before trio isn't said in English",
+       "intro": "The Welsh for try is eu trio. Eu trio."
+      }
+     ],
+     "chains": [
+      "there are different ones",
+      "there are different ones we can",
+      "there are different ones we can try"
+     ]
+    },
+    {
+     "id": "5.18b",
+     "cy": "mi siarada i efo'r doctor",
+     "en": "I'll speak to the doctor",
+     "pieces": [
+      {
+       "cy": "mi siarada i",
+       "en": "I'll speak",
+       "intro": "The Welsh for I'll speak is mi siarada i. Mi siarada i."
+      },
+      {
+       "cy": "efo'r doctor",
+       "en": "with the doctor",
+       "note": "like scene 1's 'efo'r tywydd'",
+       "intro": "The Welsh for with the doctor is efo'r doctor. Efo'r doctor."
+      }
+     ],
+     "chains": [
+      "I'll speak to the doctor"
+     ]
+    },
+    {
+     "id": "5.18c",
+     "cy": "am rywbeth mwynach ar eich stumog chi",
+     "en": "about something gentler on your stomach",
+     "pieces": [
+      {
+       "cy": "am",
+       "en": "about",
+       "intro": "The Welsh for about is am. Am."
+      },
+      {
+       "cy": "rywbeth",
+       "en": "something",
+       "introCy": "rhywbeth",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1,
+       "note": "met as 'rywbeth' after 'am'"
+      },
+      {
+       "cy": "mwynach",
+       "en": "gentler",
+       "intro": "The Welsh for gentler is mwynach. Mwynach."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "stumog chi",
+       "en": "stomach",
+       "note": "chi goes with eich, not said in English",
+       "intro": "The Welsh for stomach is stumog chi. Stumog chi."
+      }
+     ],
+     "chains": [
+      "about something",
+      "about something gentler",
+      "about something gentler on",
+      "about something gentler on your",
+      "about something gentler on your stomach"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds: at the dash, and before 'am' (one build would be 8 pieces).",
+    "'am' is 'about' here; scene 1 met it inside 'am help' (for help). 'about' is free: scene 2 used 'around' for 'o gwmpas'.",
+    "'efo'r doctor' is 'with the doctor'; the chain says 'speak to the doctor' as natural English."
+   ]
+  },
+  {
+   "id": "5.19",
+   "line": "SC05-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dydy o'n ddim ffys o gwbl — dyma'n union be dan ni yma i'w neud.",
+   "en": "It's no fuss at all, this is exactly what we're here to do.",
+   "builds": [
+    {
+     "id": "5.19a",
+     "cy": "Dydy o'n ddim ffys o gwbl",
+     "en": "It's no fuss at all",
+     "pieces": [
+      {
+       "cy": "dydy o'n ddim",
+       "en": "it's nothing",
+       "intro": "The Welsh for it's nothing is dydy o'n ddim. Dydy o'n ddim."
+      },
+      {
+       "cy": "ffys",
+       "en": "fuss",
+       "intro": "The Welsh for fuss is ffys. Ffys."
+      },
+      {
+       "cy": "o gwbl",
+       "en": "at all",
+       "intro": "The Welsh for at all is o gwbl. O gwbl.",
+       "revisitOf": "s05",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "it's no fuss",
+      "it's no fuss at all"
+     ]
+    },
+    {
+     "id": "5.19b",
+     "cy": "dyma'n union be dan ni yma i'w neud",
+     "en": "this is exactly what we're here to do",
+     "pieces": [
+      {
+       "cy": "dyma'n union",
+       "en": "this is exactly",
+       "note": "kept whole so 'dyma' on its own stays free for scene 6's 'here are'",
+       "intro": "The Welsh for this is exactly is dyma'n union. Dyma'n union."
+      },
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "dan ni",
+       "en": "we are",
+       "intro": "The Welsh for we are is dan ni. Dan ni."
+      },
+      {
+       "cy": "yma",
+       "en": "here",
+       "intro": "The Welsh for here is yma. Yma.",
+       "revisitOf": "s34",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i'w neud",
+       "en": "to do",
+       "introCy": "i'w gneud",
+       "intro": "The Welsh for to do is i'w gneud. I'w gneud.",
+       "revisitOf": "t04a",
+       "revisitScene": 2,
+       "note": "said 'i'w neud', the shorter spoken form of scene 2's 'i'w gneud'"
+      }
+     ],
+     "chains": [
+      "this is exactly what",
+      "this is exactly what we are",
+      "this is exactly what we're here",
+      "this is exactly what we're here to do"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Build English 'what we're here to do' (pod 'what we're here for'), which is what the Welsh says."
+   ]
+  },
+  {
+   "id": "5.20",
+   "line": "SC05-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi fydda i'n ôl toc.",
+   "en": "I'll be back shortly.",
+   "builds": [
+    {
+     "id": "5.20a",
+     "cy": "Mi fydda i'n ôl toc",
+     "en": "I'll be back shortly",
+     "pieces": [
+      {
+       "cy": "mi fydda i",
+       "en": "I'll be",
+       "intro": "The Welsh for I'll be is mi fydda i. Mi fydda i."
+      },
+      {
+       "cy": "yn ôl",
+       "en": "back",
+       "note": "said 'i'n ôl' after 'mi fydda i' (vowel + yn contracts)",
+       "intro": "The Welsh for back is yn ôl. Yn ôl."
+      },
+      {
+       "cy": "toc",
+       "en": "shortly",
+       "intro": "The Welsh for shortly is toc. Toc."
+      }
+     ],
+     "chains": [
+      "I'll be back",
+      "I'll be back shortly"
+     ]
+    }
+   ],
+   "notes": []
+  }
+ ]
+}
