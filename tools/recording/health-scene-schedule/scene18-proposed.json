@@ -1,20 +1,9 @@
 {
  "scene": 18,
+ "track": "doctor",
  "podId": "cym_n_for_eng:health",
  "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
  "builtOn": [
-  "scene1-approved.json",
-  "scene2-approved.json",
-  "scene3-proposed.json",
-  "scene4-proposed.json",
-  "scene5-proposed.json",
-  "scene6-proposed.json",
-  "scene7-proposed.json",
-  "scene8-proposed.json",
-  "scene9-proposed.json",
-  "scene10-proposed.json",
-  "scene11-proposed.json",
-  "scene12-proposed.json",
   "scene13-proposed.json",
   "scene14-proposed.json",
   "scene15-proposed.json",
@@ -41,8 +30,8 @@
        "cy": "felly",
        "en": "so",
        "intro": "The Welsh for so is felly. Felly.",
-       "revisitOf": "s01b",
-       "revisitScene": 1
+       "revisitOf": "13.01c",
+       "revisitScene": 13
       },
       {
        "cy": "haint ar y frest",
@@ -104,8 +93,8 @@
        "cy": "dach chi",
        "en": "you are",
        "intro": "The Welsh for you are is dach chi. Dach chi.",
-       "revisitOf": "s15",
-       "revisitScene": 1
+       "revisitOf": "13.11b",
+       "revisitScene": 13
       },
       {
        "cy": "wedi bod",
@@ -137,8 +126,8 @@
        "cy": "ac",
        "en": "and",
        "intro": "The Welsh for and is ac. Ac.",
-       "revisitOf": "3.04b",
-       "revisitScene": 3
+       "revisitOf": "16.05a",
+       "revisitScene": 16
       },
       {
        "cy": "yn teimlo",
@@ -181,8 +170,8 @@
        "cy": "mae o",
        "en": "it's",
        "intro": "The Welsh for it's is mae o. Mae o.",
-       "revisitOf": "t09",
-       "revisitScene": 2
+       "revisitOf": "15.04a",
+       "revisitScene": 15
       },
       {
        "cy": "yn gyffredin",
@@ -195,8 +184,8 @@
        "cy": "iawn",
        "en": "very",
        "intro": "The Welsh for very is iawn. Iawn.",
-       "revisitOf": "s03",
-       "revisitScene": 1
+       "revisitOf": "13.06a",
+       "revisitScene": 13
       }
      ],
      "chains": [
@@ -251,8 +240,8 @@
        "cy": "ydy",
        "en": "is",
        "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
-       "revisitOf": "s18a",
-       "revisitScene": 1
+       "revisitOf": "13.13b",
+       "revisitScene": 13
       }
      ],
      "chains": [
@@ -286,8 +275,8 @@
        "cy": "efo",
        "en": "with",
        "intro": "The Welsh for with is efo. Efo.",
-       "revisitOf": "s22",
-       "revisitScene": 1
+       "carriedFrom": "s22",
+       "carriedScene": 1
       },
       {
        "cy": "triniaeth",
@@ -329,8 +318,8 @@
        "cy": "o bobl",
        "en": "of people",
        "intro": "The Welsh for of people is o bobl. O bobl.",
-       "revisitOf": "7.18b",
-       "revisitScene": 7
+       "carriedFrom": "7.18b",
+       "carriedScene": 7
       },
       {
        "cy": "yn teimlo",
@@ -343,15 +332,15 @@
        "cy": "lot",
        "en": "a lot",
        "intro": "The Welsh for a lot is lot. Lot.",
-       "revisitOf": "t10b",
-       "revisitScene": 2
+       "carriedFrom": "t10b",
+       "carriedScene": 2
       },
       {
        "cy": "yn well",
        "en": "better",
        "intro": "The Welsh for better is yn well. Yn well.",
-       "revisitOf": "s32",
-       "revisitScene": 1
+       "revisitOf": "15.03a",
+       "revisitScene": 15
       }
      ],
      "chains": [
@@ -417,8 +406,8 @@
        "cy": "felly",
        "en": "so",
        "intro": "The Welsh for so is felly. Felly.",
-       "revisitOf": "s01b",
-       "revisitScene": 1
+       "revisitOf": "13.01c",
+       "revisitScene": 13
       },
       {
        "cy": "dyma'r cynllun",
@@ -460,8 +449,8 @@
        "cy": "digon o",
        "en": "plenty of",
        "intro": "The Welsh for plenty of is digon o. Digon o.",
-       "revisitOf": "3.10b",
-       "revisitScene": 3
+       "carriedFrom": "3.10b",
+       "carriedScene": 3
       },
       {
        "cy": "orffwys",
@@ -495,15 +484,15 @@
        "cy": "clywed",
        "en": "hear",
        "intro": "The Welsh for hear is clywed. Clywed.",
-       "revisitOf": "8.16a",
-       "revisitScene": 8
+       "revisitOf": "17.19c",
+       "revisitScene": 17
       },
       {
        "cy": "gynnoch chi",
        "en": "from you",
        "intro": "The Welsh for from you is gynnoch chi. Gynnoch chi.",
-       "revisitOf": "7.01a",
-       "revisitScene": 7
+       "carriedFrom": "7.01a",
+       "carriedScene": 7
       }
      ],
      "chains": [
@@ -532,8 +521,8 @@
        "en": "better",
        "introCy": "yn well",
        "intro": "The Welsh for better is yn well. Yn well.",
-       "revisitOf": "s32",
-       "revisitScene": 1,
+       "revisitOf": "15.03a",
+       "revisitScene": 15,
        "note": "said 'amlwg well'"
       },
       {
@@ -643,13 +632,11 @@
        "cy": "wrth gwrs",
        "en": "of course",
        "intro": "The Welsh for of course is wrth gwrs. Wrth gwrs.",
-       "revisitOf": "s31",
-       "revisitScene": 1
+       "revisitOf": "13.22a",
+       "revisitScene": 13
       }
      ],
-     "chains": [],
-     "duplicateOf": "10.05a",
-     "autoDuplicate": true
+     "chains": []
     }
    ],
    "notes": []
@@ -670,8 +657,8 @@
        "cy": "mae 'na",
        "en": "there's",
        "intro": "The Welsh for there's is mae 'na. Mae 'na.",
-       "revisitOf": "t10b",
-       "revisitScene": 2
+       "carriedFrom": "t10b",
+       "carriedScene": 2
       },
       {
        "cy": "haint",
@@ -688,8 +675,8 @@
        "cy": "eich",
        "en": "your",
        "intro": "The Welsh for your is eich. Eich.",
-       "revisitOf": "s07",
-       "revisitScene": 1
+       "revisitOf": "16.12c",
+       "revisitScene": 16
       },
       {
        "cy": "ysgyfaint chi",
@@ -790,8 +777,8 @@
        "cy": "y tabledi",
        "en": "the tablets",
        "intro": "The Welsh for the tablets is y tabledi. Y tabledi.",
-       "revisitOf": "7.12d",
-       "revisitScene": 7
+       "carriedFrom": "7.12d",
+       "carriedScene": 7
       },
       {
        "cy": "ladd",
@@ -909,8 +896,8 @@
        "cy": "i mi",
        "en": "for me",
        "intro": "The Welsh for for me is i mi. I mi.",
-       "revisitOf": "s23",
-       "revisitScene": 1
+       "revisitOf": "14.06b",
+       "revisitScene": 14
       }
      ],
      "chains": [
@@ -1024,8 +1011,8 @@
        "cy": "yn iawn",
        "en": "fine",
        "intro": "The Welsh for fine is yn iawn. Yn iawn.",
-       "revisitOf": "4.03a",
-       "revisitScene": 4,
+       "revisitOf": "15.18a",
+       "revisitScene": 15,
        "note": "same Welsh as scene 8's 'properly'"
       }
      ],
@@ -1042,8 +1029,8 @@
        "cy": "dw i",
        "en": "I am",
        "intro": "The Welsh for I am is dw i. Dw i.",
-       "revisitOf": "s26",
-       "revisitScene": 1
+       "revisitOf": "14.16b",
+       "revisitScene": 14
       },
       {
        "cy": "wedi gwrando",
@@ -1083,8 +1070,8 @@
        "cy": "ac",
        "en": "and",
        "intro": "The Welsh for and is ac. Ac.",
-       "revisitOf": "3.04b",
-       "revisitScene": 3
+       "revisitOf": "16.05a",
+       "revisitScene": 16
       },
       {
        "cy": "yn gyson",
@@ -1125,8 +1112,8 @@
        "cy": "ydy",
        "en": "is",
        "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
-       "revisitOf": "s18a",
-       "revisitScene": 1
+       "revisitOf": "13.13b",
+       "revisitScene": 13
       },
       {
        "cy": "hyn",
@@ -1187,16 +1174,16 @@
        "en": "say",
        "introCy": "deud",
        "intro": "The Welsh for say is deud. Deud.",
-       "revisitOf": "t06",
-       "revisitScene": 2,
+       "carriedFrom": "t06",
+       "carriedScene": 2,
        "note": "said 'faswn i'n deud'"
       },
       {
        "cy": "wrthach chi",
        "en": "to you",
        "intro": "The Welsh for to you is wrthach chi. Wrthach chi.",
-       "revisitOf": "3.16b",
-       "revisitScene": 3
+       "revisitOf": "17.09d",
+       "revisitScene": 17
       },
       {
        "cy": "yn blaen",
@@ -1309,8 +1296,8 @@
        "cy": "yn well",
        "en": "better",
        "intro": "The Welsh for better is yn well. Yn well.",
-       "revisitOf": "s32",
-       "revisitScene": 1
+       "revisitOf": "15.03a",
+       "revisitScene": 15
       },
       {
        "cy": "erbyn dydd Gwener",

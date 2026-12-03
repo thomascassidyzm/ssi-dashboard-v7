@@ -150,8 +150,8 @@ add("23", "SC12-F03-S05", "Ac rydach chi wedi gneud yn dda iawn — ffwrdd â ch
      ["off you go home", "off you go home now"])],
   ["2 builds at the dash."]);
 
-flag("pod-text", "SC12-F01-S05", "The Welsh says 'Mrs Hughes' but the English says 'Mr Hughes'. Built as 'Mrs Hughes' (the name is left out of the builds); should the English say 'Mrs Hughes'?");
-flag("pod-text", "SC12-F03-S04", "Gwen's line (not practised): the Welsh says 'fy ngŵr i' (my husband) but the English says 'My wife'. Should the English say 'My husband'?");
+flag("gender-fixed", "SC12-F01-S05", "English 'Mr Hughes' -> 'Mrs Hughes' (Welsh likewise). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed.");
+flag("gender-fixed", "SC12-F03-S04", "English 'My wife will remember' -> 'My husband will remember' (Welsh 'fy ngwraig' -> 'fy ngŵr'). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed.");
 flag("other", "SC12-F03-S03", "111 and 999 are in figures in the pod, so they are left out of the builds; the rest of each sentence is built.");
 
 module.exports = { out: A.main({ GLOSS, glossOffer, EXACT_INTROS: {} }, module) };

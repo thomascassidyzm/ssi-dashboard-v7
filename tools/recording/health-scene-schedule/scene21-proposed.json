@@ -1,20 +1,9 @@
 {
  "scene": 21,
+ "track": "doctor",
  "podId": "cym_n_for_eng:health",
  "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
  "builtOn": [
-  "scene1-approved.json",
-  "scene2-approved.json",
-  "scene3-proposed.json",
-  "scene4-proposed.json",
-  "scene5-proposed.json",
-  "scene6-proposed.json",
-  "scene7-proposed.json",
-  "scene8-proposed.json",
-  "scene9-proposed.json",
-  "scene10-proposed.json",
-  "scene11-proposed.json",
-  "scene12-proposed.json",
   "scene13-proposed.json",
   "scene14-proposed.json",
   "scene15-proposed.json",
@@ -55,16 +44,16 @@
        "cy": "os",
        "en": "if",
        "intro": "The Welsh for if is os. Os.",
-       "revisitOf": "s01c",
-       "revisitScene": 1
+       "revisitOf": "13.02a",
+       "revisitScene": 13
       },
       {
        "cy": "eith o",
        "en": "it gets",
        "introCy": "eith hi",
        "intro": "The Welsh for it gets is eith hi. Eith hi.",
-       "revisitOf": "5.07a",
-       "revisitScene": 5,
+       "carriedFrom": "5.07a",
+       "carriedScene": 5,
        "note": "met as 'eith hi' (scene 5); 'o' here"
       },
       {
@@ -72,8 +61,8 @@
        "en": "worse",
        "introCy": "yn waeth",
        "intro": "The Welsh for worse is yn waeth. Yn waeth.",
-       "revisitOf": "5.07a",
-       "revisitScene": 5
+       "revisitOf": "15.03a",
+       "revisitScene": 15
       }
      ],
      "chains": [
@@ -90,15 +79,15 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "os",
        "en": "if",
        "intro": "The Welsh for if is os. Os.",
-       "revisitOf": "s01c",
-       "revisitScene": 1
+       "revisitOf": "13.02a",
+       "revisitScene": 13
       },
       {
        "cy": "dach chi'n dechra",
@@ -134,15 +123,15 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "efo",
        "en": "with",
        "intro": "The Welsh for with is efo. Efo.",
-       "revisitOf": "s22",
-       "revisitScene": 1
+       "revisitOf": "18.04b",
+       "revisitScene": 18
       },
       {
        "cy": "gwres",
@@ -169,24 +158,24 @@
        "cy": "i chi",
        "en": "you",
        "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
-       "revisitOf": "s01d",
-       "revisitScene": 1
+       "revisitOf": "13.02b",
+       "revisitScene": 13
       },
       {
        "cy": "ddod yn ôl",
        "en": "come back",
        "introCy": "dod yn ôl",
        "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl.",
-       "revisitOf": "8.07c",
-       "revisitScene": 8,
+       "revisitOf": "20.13d",
+       "revisitScene": 20,
        "note": "met as 'ddod' after 'i chi'; introduced unmutated as 'dod yn ôl'"
       },
       {
        "cy": "yn syth",
        "en": "straight away",
        "intro": "The Welsh for straight away is yn syth. Yn syth.",
-       "revisitOf": "5.07b",
-       "revisitScene": 5
+       "carriedFrom": "5.07b",
+       "carriedScene": 5
       }
      ],
      "chains": [
@@ -204,16 +193,16 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "ffonio",
        "en": "phone",
        "introCy": "ffoniwch",
        "intro": "The Welsh for phone is ffoniwch. Ffoniwch.",
-       "revisitOf": "12.16b",
-       "revisitScene": 12,
+       "carriedFrom": "12.16b",
+       "carriedScene": 12,
        "note": "scene 12's 'ffoniwch', here the plain verb after 'dw i isio i chi'"
       },
       {
@@ -257,8 +246,8 @@
        "en": "don't",
        "introCy": "peidiwch â",
        "intro": "The Welsh for don't is peidiwch â. Peidiwch â.",
-       "revisitOf": "t10a",
-       "revisitScene": 2,
+       "revisitOf": "19.06b",
+       "revisitScene": 19,
        "note": "'â' becomes 'ag' before a vowel"
       },
       {
@@ -298,21 +287,21 @@
        "cy": "da",
        "en": "good",
        "intro": "The Welsh for good is da. Da.",
-       "revisitOf": "s06",
-       "revisitScene": 1
+       "revisitOf": "14.06b",
+       "revisitScene": 14
       },
       {
        "cy": "iawn",
        "en": "very",
        "intro": "The Welsh for very is iawn. Iawn.",
-       "revisitOf": "s03",
-       "revisitScene": 1
+       "revisitOf": "13.06a",
+       "revisitScene": 13
       }
      ],
      "chains": [
       "very good"
      ],
-     "duplicateOf": "s06",
+     "duplicateOf": "16.07a",
      "autoDuplicate": true
     }
    ],
@@ -337,8 +326,8 @@
        "en": "and",
        "introCy": "ac",
        "intro": "The Welsh for and is ac. Ac.",
-       "revisitOf": "3.04b",
-       "revisitScene": 3
+       "revisitOf": "16.05a",
+       "revisitScene": 16
       },
       {
        "cy": "dw i o ddifri",
@@ -360,8 +349,8 @@
        "cy": "os",
        "en": "if",
        "intro": "The Welsh for if is os. Os.",
-       "revisitOf": "s01c",
-       "revisitScene": 1
+       "revisitOf": "13.02a",
+       "revisitScene": 13
       },
       {
        "cy": "bydd hi",
@@ -398,8 +387,8 @@
        "en": "call",
        "introCy": "galw",
        "intro": "The Welsh for call is galw. Galw.",
-       "revisitOf": "s02a",
-       "revisitScene": 1,
+       "revisitOf": "13.02c",
+       "revisitScene": 13,
        "note": "the 'you' command form of galw"
       },
       {
@@ -411,16 +400,16 @@
        "cy": "efo",
        "en": "with",
        "intro": "The Welsh for with is efo. Efo.",
-       "revisitOf": "s22",
-       "revisitScene": 1
+       "revisitOf": "18.04b",
+       "revisitScene": 18
       },
       {
        "cy": "honno",
        "en": "that one",
        "introCy": "hwnna",
        "intro": "The Welsh for that one is hwnna. Hwnna.",
-       "revisitOf": "7.03a",
-       "revisitScene": 7,
+       "carriedFrom": "7.03a",
+       "carriedScene": 7,
        "note": "feminine form of scene 7's 'hwnna'"
       }
      ],
@@ -515,16 +504,16 @@
        "cy": "unrhyw",
        "en": "any",
        "intro": "The Welsh for any is unrhyw. Unrhyw.",
-       "revisitOf": "s18b",
-       "revisitScene": 1
+       "revisitOf": "15.15a",
+       "revisitScene": 15
       },
       {
        "cy": "gwestiynau",
        "en": "questions",
        "introCy": "cwestiynau",
        "intro": "The Welsh for questions is cwestiynau. Cwestiynau.",
-       "revisitOf": "12.04a",
-       "revisitScene": 12,
+       "revisitOf": "14.07a",
+       "revisitScene": 14,
        "note": "met as 'gwestiynau' after 'unrhyw'; introduced unmutated as 'cwestiynau'"
       },
       {
@@ -536,16 +525,16 @@
        "cy": "cyn i chi",
        "en": "before you",
        "intro": "The Welsh for before you is cyn i chi. Cyn i chi.",
-       "revisitOf": "7.19b",
-       "revisitScene": 7
+       "revisitOf": "17.15a",
+       "revisitScene": 17
       },
       {
        "cy": "fynd",
        "en": "go",
        "introCy": "mynd",
        "intro": "The Welsh for go is mynd. Mynd.",
-       "revisitOf": "3.04b",
-       "revisitScene": 3,
+       "carriedFrom": "3.04b",
+       "carriedScene": 3,
        "note": "met as 'fynd' after 'cyn i chi'; introduced unmutated as 'mynd'"
       }
      ],
@@ -577,16 +566,16 @@
        "cy": "os",
        "en": "if",
        "intro": "The Welsh for if is os. Os.",
-       "revisitOf": "s01c",
-       "revisitScene": 1
+       "revisitOf": "13.02a",
+       "revisitScene": 13
       },
       {
        "cy": "eith o",
        "en": "it gets",
        "introCy": "eith hi",
        "intro": "The Welsh for it gets is eith hi. Eith hi.",
-       "revisitOf": "5.07a",
-       "revisitScene": 5,
+       "carriedFrom": "5.07a",
+       "carriedScene": 5,
        "note": "met as 'eith hi' (scene 5); 'o' here"
       },
       {
@@ -594,8 +583,8 @@
        "en": "worse",
        "introCy": "yn waeth",
        "intro": "The Welsh for worse is yn waeth. Yn waeth.",
-       "revisitOf": "5.07a",
-       "revisitScene": 5
+       "revisitOf": "15.03a",
+       "revisitScene": 15
       }
      ],
      "chains": [
@@ -614,15 +603,15 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "os",
        "en": "if",
        "intro": "The Welsh for if is os. Os.",
-       "revisitOf": "s01c",
-       "revisitScene": 1
+       "revisitOf": "13.02a",
+       "revisitScene": 13
       },
       {
        "cy": "dach chi'n teimlo",
@@ -652,8 +641,8 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "'n cael",
@@ -683,16 +672,16 @@
        "en": "come back",
        "introCy": "dod yn ôl",
        "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl.",
-       "revisitOf": "8.07c",
-       "revisitScene": 8,
+       "revisitOf": "20.13d",
+       "revisitScene": 20,
        "note": "the 'you' command form of 'dod yn ôl', met in 21.01d"
       },
       {
        "cy": "yn syth",
        "en": "straight away",
        "intro": "The Welsh for straight away is yn syth. Yn syth.",
-       "revisitOf": "5.07b",
-       "revisitScene": 5
+       "carriedFrom": "5.07b",
+       "carriedScene": 5
       }
      ],
      "chains": [
@@ -708,15 +697,15 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "ffoniwch",
        "en": "phone",
        "intro": "The Welsh for phone is ffoniwch. Ffoniwch.",
-       "revisitOf": "12.16b",
-       "revisitScene": 12
+       "carriedFrom": "12.16b",
+       "carriedScene": 12
       },
       {
        "cy": "111",
@@ -819,8 +808,8 @@
        "cy": "gwaed",
        "en": "blood",
        "intro": "The Welsh for blood is gwaed. Gwaed.",
-       "revisitOf": "7.01a",
-       "revisitScene": 7
+       "revisitOf": "19.11a",
+       "revisitScene": 19
       }
      ],
      "chains": [
@@ -848,8 +837,8 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "wres",
@@ -890,8 +879,8 @@
        "cy": "unrhyw un",
        "en": "any one",
        "intro": "The Welsh for any one is unrhyw un. Unrhyw un.",
-       "revisitOf": "t17b",
-       "revisitScene": 2
+       "carriedFrom": "t17b",
+       "carriedScene": 2
       },
       {
        "cy": "o'r rheiny",
@@ -944,21 +933,21 @@
        "cy": "da",
        "en": "good",
        "intro": "The Welsh for good is da. Da.",
-       "revisitOf": "s06",
-       "revisitScene": 1
+       "revisitOf": "14.06b",
+       "revisitScene": 14
       },
       {
        "cy": "iawn",
        "en": "very",
        "intro": "The Welsh for very is iawn. Iawn.",
-       "revisitOf": "s03",
-       "revisitScene": 1
+       "revisitOf": "13.06a",
+       "revisitScene": 13
       }
      ],
      "chains": [
       "very good"
      ],
-     "duplicateOf": "s06",
+     "duplicateOf": "16.07a",
      "autoDuplicate": true
     }
    ],
@@ -980,16 +969,16 @@
        "cy": "rŵan",
        "en": "now",
        "intro": "The Welsh for now is rŵan. Rŵan.",
-       "revisitOf": "s10",
-       "revisitScene": 1
+       "revisitOf": "13.25a",
+       "revisitScene": 13
       },
       {
        "cy": "deudwch",
        "en": "say",
        "introCy": "deud",
        "intro": "The Welsh for say is deud. Deud.",
-       "revisitOf": "t06",
-       "revisitScene": 2,
+       "revisitOf": "18.18b",
+       "revisitScene": 18,
        "note": "the 'you' command form of deud"
       },
       {
@@ -1001,15 +990,15 @@
        "cy": "yn ôl",
        "en": "back",
        "intro": "The Welsh for back is yn ôl. Yn ôl.",
-       "revisitOf": "4.12a",
-       "revisitScene": 4
+       "carriedFrom": "4.12a",
+       "carriedScene": 4
       },
       {
        "cy": "wrtha i",
        "en": "to me",
        "intro": "The Welsh for to me is wrtha i. Wrtha i.",
-       "revisitOf": "t06",
-       "revisitScene": 2
+       "revisitOf": "14.04a",
+       "revisitScene": 14
       }
      ],
      "chains": [
@@ -1075,8 +1064,8 @@
        "cy": "ond",
        "en": "but",
        "intro": "The Welsh for but is ond. Ond.",
-       "revisitOf": "s01c",
-       "revisitScene": 1
+       "revisitOf": "13.08c",
+       "revisitScene": 13
       },
       {
        "cy": "mae o'n glynu",
@@ -1088,8 +1077,8 @@
        "en": "better",
        "introCy": "yn well",
        "intro": "The Welsh for better is yn well. Yn well.",
-       "revisitOf": "s32",
-       "revisitScene": 1
+       "revisitOf": "15.03a",
+       "revisitScene": 15
       }
      ],
      "chains": [
@@ -1119,16 +1108,16 @@
        "cy": "os",
        "en": "if",
        "intro": "The Welsh for if is os. Os.",
-       "revisitOf": "s01c",
-       "revisitScene": 1
+       "revisitOf": "13.02a",
+       "revisitScene": 13
       },
       {
        "cy": "eith o",
        "en": "it gets",
        "introCy": "eith hi",
        "intro": "The Welsh for it gets is eith hi. Eith hi.",
-       "revisitOf": "5.07a",
-       "revisitScene": 5,
+       "carriedFrom": "5.07a",
+       "carriedScene": 5,
        "note": "met as 'eith hi' (scene 5); 'o' here"
       },
       {
@@ -1136,8 +1125,8 @@
        "en": "worse",
        "introCy": "yn waeth",
        "intro": "The Welsh for worse is yn waeth. Yn waeth.",
-       "revisitOf": "5.07a",
-       "revisitScene": 5
+       "revisitOf": "15.03a",
+       "revisitScene": 15
       }
      ],
      "chains": [
@@ -1156,15 +1145,15 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "os",
        "en": "if",
        "intro": "The Welsh for if is os. Os.",
-       "revisitOf": "s01c",
-       "revisitScene": 1
+       "revisitOf": "13.02a",
+       "revisitScene": 13
       },
       {
        "cy": "dach chi'n teimlo",
@@ -1196,8 +1185,8 @@
        "cy": "ffoniwch",
        "en": "phone",
        "intro": "The Welsh for phone is ffoniwch. Ffoniwch.",
-       "revisitOf": "12.16b",
-       "revisitScene": 12
+       "carriedFrom": "12.16b",
+       "carriedScene": 12
       },
       {
        "cy": "111",
@@ -1224,24 +1213,24 @@
        "cy": "neu",
        "en": "or",
        "intro": "The Welsh for or is neu. Neu.",
-       "revisitOf": "3.15b",
-       "revisitScene": 3
+       "revisitOf": "13.02c",
+       "revisitScene": 13
       },
       {
        "cy": "dewch yn ôl",
        "en": "come back",
        "introCy": "dod yn ôl",
        "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl.",
-       "revisitOf": "8.07c",
-       "revisitScene": 8,
+       "revisitOf": "20.13d",
+       "revisitScene": 20,
        "note": "the 'you' command form of 'dod yn ôl', met in 21.01d"
       },
       {
        "cy": "yn syth",
        "en": "straight away",
        "intro": "The Welsh for straight away is yn syth. Yn syth.",
-       "revisitOf": "5.07b",
-       "revisitScene": 5
+       "carriedFrom": "5.07b",
+       "carriedScene": 5
       }
      ],
      "chains": [
@@ -1271,8 +1260,8 @@
        "en": "don't",
        "introCy": "peidiwch â",
        "intro": "The Welsh for don't is peidiwch â. Peidiwch â.",
-       "revisitOf": "t10a",
-       "revisitScene": 2,
+       "revisitOf": "19.06b",
+       "revisitScene": 19,
        "note": "'â' becomes 'ag' before a vowel"
       },
       {
@@ -1350,8 +1339,8 @@
        "cy": "ydy",
        "en": "is",
        "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
-       "revisitOf": "s18a",
-       "revisitScene": 1
+       "revisitOf": "13.13b",
+       "revisitScene": 13
       },
       {
        "cy": "'n union",
@@ -1376,8 +1365,8 @@
        "en": "phone",
        "introCy": "ffoniwch",
        "intro": "The Welsh for phone is ffoniwch. Ffoniwch.",
-       "revisitOf": "12.16b",
-       "revisitScene": 12,
+       "carriedFrom": "12.16b",
+       "carriedScene": 12,
        "note": "scene 12's 'ffoniwch', here the plain verb after 'dw i isio i chi'"
       }
      ],
@@ -1441,21 +1430,21 @@
        "cy": "da",
        "en": "good",
        "intro": "The Welsh for good is da. Da.",
-       "revisitOf": "s06",
-       "revisitScene": 1
+       "revisitOf": "14.06b",
+       "revisitScene": 14
       },
       {
        "cy": "iawn",
        "en": "very",
        "intro": "The Welsh for very is iawn. Iawn.",
-       "revisitOf": "s03",
-       "revisitScene": 1
+       "revisitOf": "13.06a",
+       "revisitScene": 13
       }
      ],
      "chains": [
       "very good"
      ],
-     "duplicateOf": "s06",
+     "duplicateOf": "16.07a",
      "autoDuplicate": true
     },
     {
@@ -1473,8 +1462,8 @@
        "en": "do",
        "introCy": "gwneud",
        "intro": "The Welsh for do is gwneud. Gwneud.",
-       "revisitOf": "12.06b",
-       "revisitScene": 12,
+       "revisitOf": "13.07a",
+       "revisitScene": 13,
        "note": "met as 'wneud' after 'iddi hi'"
       }
      ],
@@ -1537,16 +1526,16 @@
        "cy": "unrhyw",
        "en": "any",
        "intro": "The Welsh for any is unrhyw. Unrhyw.",
-       "revisitOf": "s18b",
-       "revisitScene": 1
+       "revisitOf": "15.15a",
+       "revisitScene": 15
       },
       {
        "cy": "gwestiynau",
        "en": "questions",
        "introCy": "cwestiynau",
        "intro": "The Welsh for questions is cwestiynau. Cwestiynau.",
-       "revisitOf": "12.04a",
-       "revisitScene": 12,
+       "revisitOf": "14.07a",
+       "revisitScene": 14,
        "note": "met as 'gwestiynau' after 'unrhyw'; introduced unmutated as 'cwestiynau'"
       },
       {

@@ -45,14 +45,29 @@ Scenes 3 to 23 (#401, 2026-12-03; text only, status proposed, nothing approved y
   `scene3-pod-lines.json` … `scene23-pod-lines.json` (the 2026-12-03 snapshot, after the recast).
 - `scene-lib.cjs` — the shared authoring helpers (`P`, `R`, `B`, `add`, `flag`, `main`) and the stop-checks
   every `author-sceneN.cjs` runs: TILE (the pieces must tile the build), BUILD-NOT-IN-SENTENCE, ZUT (one
-  English, one introduced Welsh form across every earlier scene), REPEAT-INTRO (a met piece must be `R()`).
+  English, one introduced Welsh form across every earlier scene of its track), REPEAT-INTRO (a met piece must be `R()`).
   A word-for-word repeat build becomes a revisit by itself. `HEALTH_STRICT=1` fails if an earlier scene's file
   is missing.
 - `author-scene3.cjs` … `author-scene23.cjs` → `scene3-proposed.json` … `scene23-proposed.json`. Each scene is
   built on every earlier one, so after editing scene N rerun N..23 in order
   (`for n in $(seq N 23); do HEALTH_STRICT=1 node author-scene$n.cjs; done`): a failing scene does not rewrite
   its JSON.
-- `review-items-scenes.cjs` — scenes 3 to 23 → one review page (accept = keep; gloss calls and flags on top),
-  packed to the page's 500-item cap.
+- `review-items-scenes.cjs` — scenes 3 to 23 → one SHORT review page (#461; accept = keep): only the genuine
+  calls (gloss calls, the authors' Welsh doubts, the `ENGLISH_CALLS` wording choices), nurse first, then doctor;
+  everything not shown is approved in bulk. `node review-items-scenes.cjs out.json --links <nurseUrl> <doctorUrl>`.
+  Flags of kind `gender-fixed` are listed in its readme as done, not asked.
 - `node schedule.cjs --all` — every scene, block by block, with each scene's drop-out block and NEW Welsh /
   NEW intro counts; a repeat of a repeat counts as a repeat of the first real build.
+
+Two tracks (#461, Aran 2026-12-03): in speaking mode the health content is offered as TWO SEPARATE OPTIONS,
+**Health (nurse)** (scenes 1-12) and **Health (doctor)** (scenes 13-23). The speaking-mode integration itself is
+not built here.
+
+- `scene-lib.cjs` `TRACKS` / `trackOf(n)`: each scene belongs to one track. ZUT and REPEAT-INTRO see only the
+  scenes of the scene's own track. A doctor-scene piece the nurse scenes already taught is introduced fresh (a
+  "carried" piece: the nurse track's exact English, Welsh and intro, marked `carriedFrom`), so the doctor track
+  stands alone and still records the same words (the booth folds identical clips).
+- `node schedule.cjs --track nurse|doctor` (implies `--all`): one track's schedule, starting at its own block 1.
+- Gender references follow the cast (Nyrs Rhys m, Gwen Hughes f, the Doctor f, the GP patient m). Pod Welsh
+  changes go through the #917 `POD_TEXT_SWAPS` (taken when the booth take is filed); English through
+  `ops/health-pod-english-revoice/north-english-approved.json`.

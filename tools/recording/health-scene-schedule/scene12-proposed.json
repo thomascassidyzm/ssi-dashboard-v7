@@ -1,5 +1,6 @@
 {
  "scene": 12,
+ "track": "nurse",
  "podId": "cym_n_for_eng:health",
  "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
  "builtOn": [
@@ -19,14 +20,14 @@
  "status": "proposed",
  "flags": [
   {
-   "kind": "pod-text",
+   "kind": "gender-fixed",
    "line": "SC12-F01-S05",
-   "text": "The Welsh says 'Mrs Hughes' but the English says 'Mr Hughes'. Built as 'Mrs Hughes' (the name is left out of the builds); should the English say 'Mrs Hughes'?"
+   "text": "English 'Mr Hughes' -> 'Mrs Hughes' (Welsh likewise). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed."
   },
   {
-   "kind": "pod-text",
+   "kind": "gender-fixed",
    "line": "SC12-F03-S04",
-   "text": "Gwen's line (not practised): the Welsh says 'fy ngŵr i' (my husband) but the English says 'My wife'. Should the English say 'My husband'?"
+   "text": "English 'My wife will remember' -> 'My husband will remember' (Welsh 'fy ngwraig' -> 'fy ngŵr'). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed."
   },
   {
    "kind": "other",

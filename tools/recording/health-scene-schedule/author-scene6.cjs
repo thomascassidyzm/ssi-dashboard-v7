@@ -142,7 +142,7 @@ add("15", "SC06-F03-S03", "Fedrwch chi ddeud eich enw llawn a'ch dyddiad geni wr
      ["and your date of birth", "and your date of birth, to me?"])],
   ["2 builds, split before 'a'ch'; one build would be 8 pieces.", "Welsh puts 'llawn' after 'enw', so C4 is 'your full name'.",
    "Build b's English keeps the Welsh order ('… to me?'); scene 2's 'Fedrwch chi ddeud eich dyddiad geni wrtha i?' is the model."]);
-flag("pod-text", "SC06-F03-S04", "Gwen's line (listened to, not built): the Welsh says 'Gwenllian Hughes' but the English still says 'William Hughes'. Proposed English: 'Gwenllian Hughes, third of March, forty-one.'");
+flag("gender-fixed", "SC06-F03-S04", "English 'William Hughes' -> 'Gwenllian Hughes' (Welsh likewise). English queued for re-voicing (ops/health-pod-english-revoice/north-english-approved.json); the Welsh is #917's approved swap, taken when the booth take is filed.");
 
 // ---- SC06-F03-S05 ----
 add("16", "SC06-F03-S05", "Diolch am ddeud.", "Thank you for saying.",

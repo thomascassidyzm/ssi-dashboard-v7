@@ -2,7 +2,8 @@
 // It is author-scene2.cjs's helpers and stop-checks made CUMULATIVE: every scene is built ON everything before it.
 //
 //   const { scene } = require("./scene-lib.cjs");
-//   const A = scene(5);                 // loads scene1-approved, scene2-approved, then scene3..4 (approved, else proposed)
+//   const A = scene(5);                 // loads scene1-approved, scene2-approved, then scene3..4 (approved, else proposed);
+//                                       // scene(15) loads scenes 13..14 only: the doctor track stands alone (TRACKS)
 //   const { P, R, B, dupe, add, flag } = A;
 //   add("01", "SC05-F01-S01", "<Welsh sentence as in recast_text>", "<English>", [B(...), ...], ["note", ...]);
 //   A.finish({ GLOSS, glossOffer, EXACT_INTROS });   // checks; writes scene5-proposed.json when run as a script
@@ -31,13 +32,21 @@ const norm = (x) => x.toLowerCase().replace(/[—–,:;?.!"]/g, " ").replace(/'n
   .replace(/\bjyst\b/g, "jesd").replace(/\s+/g, " ").trim();
 const PRO = /^(Nyrs|Nurse|Doctor)/;
 
-/** The scenes before n, in order: [{scene, file, data}]. Scenes 1 and 2 are approved; later ones approved if present,
- *  else proposed. strict (default true when env HEALTH_STRICT=1): a missing earlier scene fails. */
-function priorScenes(n, { strict = process.env.HEALTH_STRICT === "1" } = {}) {
+// TWO TRACKS (Aran, 2026-12-03): speaking mode offers the pod as two separate options, Health (nurse) = scenes 1-12
+// and Health (doctor) = scenes 13-23. The doctor track stands alone: a doctor scene is built ONLY on the doctor
+// scenes before it (its ZUT, REPEAT-INTRO and repeat-build checks see nothing of the nurse track), and a piece the
+// nurse track taught is introduced FRESH in the doctor track with the nurse track's exact English, Welsh and intro.
+const TRACKS = { nurse: { first: 1, last: 12, label: "Health (nurse)" }, doctor: { first: 13, last: 23, label: "Health (doctor)" } };
+const trackOf = (n) => (n >= TRACKS.doctor.first ? "doctor" : "nurse");
+
+/** The scenes before n IN n's TRACK, in order: [{scene, file, data}]. Scenes 1 and 2 are approved; later ones approved
+ *  if present, else proposed. from: the first scene to load (default: the first scene of n's track).
+ *  strict (default true when env HEALTH_STRICT=1): a missing earlier scene fails. */
+function priorScenes(n, { strict = process.env.HEALTH_STRICT === "1", from = TRACKS[trackOf(Math.min(n, 23))].first } = {}) {
   const out = [];
-  for (let k = 1; k < n; k++) {
+  for (let k = from; k < n; k++) {
     const f = [`scene${k}-approved.json`, `scene${k}-proposed.json`].find((x) => fs.existsSync(here(x)));
-    if (!f) { if (strict || k <= 2) throw new Error(`scene ${k} has no approved or proposed file`); continue; }
+    if (!f) { if (strict || k <= 2 || k === from) throw new Error(`scene ${k} has no approved or proposed file`); continue; }
     out.push({ scene: k, file: f, data: JSON.parse(fs.readFileSync(here(f), "utf8")) });
   }
   return out;
@@ -56,11 +65,27 @@ function scene(n, opts = {}) {
       byEn.set(p.en, p); buildOfEn.set(p.en, p.revisitOf || b.id); sceneOfEn.set(p.en, k);
     }
   }
+  // the doctor track: the nurse track's pieces by English, so a piece it taught is introduced fresh here, the same way
+  const track = trackOf(n), carryEn = new Map();
+  if (track === "doctor") for (const { scene: k, data } of priorScenes(TRACKS.nurse.last + 1, { ...opts, from: TRACKS.nurse.first }))
+    for (const s of data.sentences) for (const b of s.builds) for (const p of b.pieces) if (!carryEn.has(p.en)) carryEn.set(p.en, { p, scene: k, build: p.revisitOf || b.id });
+  /** a nurse-track piece introduced fresh in the doctor track: same English, same Welsh, same intro */
+  const carried = (c, cyHere, note) => {
+    const out = { cy: cyHere || c.p.cy, en: c.p.en, introCy: welshOf(c.p), intro: c.p.intro, carriedFrom: c.build, carriedScene: c.scene };
+    if (out.introCy === out.cy) delete out.introCy;
+    if (c.p.exactIntro) out.exactIntro = true;
+    if (note) out.note = note;
+    return out;
+  };
   const errs = [], warns = [], flags = [];
   const revisitOfPrior = (en, cyHere, note) => {
     const p = byEn.get(en);
+    if (!p && carryEn.has(en)) return carried(carryEn.get(en), cyHere, note);
     if (!p) throw new Error(`scene ${n}: no earlier piece for '${en}'`);
-    const out = { cy: cyHere || p.cy, en: p.en, introCy: welshOf(p), intro: p.intro, revisitOf: buildOfEn.get(en), revisitScene: sceneOfEn.get(en) };
+    // a carried piece's first doctor-track sentence may hold it mutated ('olwg'); its default form stays the nurse
+    // track's first one, as when the doctor scenes were built on every earlier scene
+    const base = p.carriedFrom && carryEn.has(en) ? carryEn.get(en).p.cy : p.cy;
+    const out = { cy: cyHere || base, en: p.en, introCy: welshOf(p), intro: p.intro, revisitOf: buildOfEn.get(en), revisitScene: sceneOfEn.get(en) };
     if (out.introCy === out.cy) delete out.introCy;
     if (note) out.note = note;
     return out;
@@ -71,6 +96,8 @@ function scene(n, opts = {}) {
     const p = { cy, en, ...(introCy ? { introCy } : {}), ...(note ? { note } : {}) };
     const e = byEn.get(en);
     if (e && welshOf(e) === welshOf(p)) return revisitOfPrior(en, cy, note);
+    const c = !e && carryEn.get(en);
+    if (c && welshOf(c.p) === welshOf(p)) return carried(c, cy, note);
     return p;
   };
   /** an earlier scene's piece met again, optionally in a different (mutated / contracted) form here */
@@ -122,20 +149,20 @@ function scene(n, opts = {}) {
     // the same Welsh taught under two Englishes is allowed (ZUT is one English -> one Welsh) but worth a look
     for (const [w, v] of byWelsh) if (v.size > 1) warns.push(`same Welsh '${w}' under ${[...v].map(([e, at]) => `'${e}' (${at})`).join(" / ")}`);
     for (const s of S) for (const b of s.builds) for (const p of b.pieces) if (!p.revisitOf && byEn.has(p.en)) errs.push(`REPEAT-INTRO ${b.id} '${p.en}' was met in scene ${sceneOfEn.get(p.en)}: use R()`);
-    const used = (k) => S.some((s) => s.builds.some((b) => b.pieces.some((p) => !p.revisitOf && keyOf(p) === k)));
+    const used = (k) => S.some((s) => s.builds.some((b) => b.pieces.some((p) => !p.revisitOf && !p.carriedFrom && keyOf(p) === k)));
     for (const k of Object.keys(EXACT_INTROS)) if (!used(k)) errs.push(`EXACT ${k} matches no new piece`);
     for (const k of Object.keys(GLOSS)) if (!used(k)) errs.push(`GLOSS ${k} matches no new piece`);
     if (errs.length) { const e = new Error(`scene ${n}:\n` + errs.join("\n")); e.errs = errs; throw e; }
 
     for (const s of S) for (const b of s.builds) for (const p of b.pieces) {
-      if (p.revisitOf) continue;
+      if (p.revisitOf || p.carriedFrom) continue;
       const g = GLOSS[keyOf(p)];
       if (EXACT_INTROS[keyOf(p)]) { p.intro = EXACT_INTROS[keyOf(p)]; p.exactIntro = true; continue; }
       p.intro = g && g[0] ? `The Welsh for ${p.en}, ${g[0]}, is ${welshOf(p)}. ${cap(welshOf(p))}.` : plainIntro(p);
       if (g) p.glossCall = { proposed: p.intro, why: g[1], ...(g[0] ? {} : { offered: `The Welsh for ${p.en}, ${glossOffer[keyOf(p)]}, is ${welshOf(p)}. ${cap(welshOf(p))}.` }) };
     }
     const out = {
-      scene: n, podId: "cym_n_for_eng:health", readFrom: podLines.readFrom,
+      scene: n, track, podId: "cym_n_for_eng:health", readFrom: podLines.readFrom,
       builtOn: prior.map((x) => x.file),
       practisedSpeaker: [...new Set(S.map((s) => s.speaker))].join(", "),
       status: "proposed", flags, sentences: S,
@@ -156,7 +183,7 @@ function scene(n, opts = {}) {
     return r.out;
   }
 
-  return { n, prior, podLines, lineOf, P, R, B, dupe, add, flag, finish, main, byEn };
+  return { n, track, prior, podLines, lineOf, P, R, B, dupe, add, flag, finish, main, byEn };
 }
 
-module.exports = { scene, priorScenes, norm, welshOf, keyOf };
+module.exports = { scene, priorScenes, norm, welshOf, keyOf, TRACKS, trackOf };
