@@ -1,0 +1,215 @@
+{
+ "ops": [
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 138,
+    "lego_index": 3,
+    "known_text": "with us",
+    "target_text": "con nosotros",
+    "type": "M",
+    "is_new": true,
+    "components": [
+     {
+      "known": "with",
+      "target": "con"
+     },
+     {
+      "known": "us",
+      "target": "nosotros"
+     }
+    ],
+    "status": "released"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0138L03B01",
+    "course_code": "spa_for_eng",
+    "seed_number": 138,
+    "lego_index": 3,
+    "position": 1,
+    "known_text": "With us",
+    "target_text": "Con nosotros",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)",
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 12,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0138L03B02",
+    "course_code": "spa_for_eng",
+    "seed_number": 138,
+    "lego_index": 3,
+    "position": 2,
+    "known_text": "To speak Spanish with us",
+    "target_text": "Hablar español con nosotros",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 27,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0138L03U01",
+    "course_code": "spa_for_eng",
+    "seed_number": 138,
+    "lego_index": 3,
+    "position": 3,
+    "known_text": "Do you want to speak Spanish with us?",
+    "target_text": "¿Quieres hablar español con nosotros?",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 37,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0138L03U02",
+    "course_code": "spa_for_eng",
+    "seed_number": 138,
+    "lego_index": 3,
+    "position": 4,
+    "known_text": "She wants to learn Spanish with us",
+    "target_text": "Ella quiere aprender español con nosotros",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 41,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0138L03U03",
+    "course_code": "spa_for_eng",
+    "seed_number": 138,
+    "lego_index": 3,
+    "position": 5,
+    "known_text": "There's a friend who wanted to meet with us",
+    "target_text": "Hay un amigo que quería reunirse con nosotros",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 45,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0138L03",
+   "slot": "known",
+   "audio_id": "7582e354-5da7-4a3c-ac79-90215da15dff",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0138L03",
+   "slot": "target1",
+   "audio_id": "b058122e-d222-46be-bf21-0e41860c5e13",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0138L03",
+   "slot": "target2",
+   "audio_id": "3948f1cf-f149-4493-ac6e-da973f8596c1",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0138L03B01",
+   "slot": "known",
+   "audio_id": "7582e354-5da7-4a3c-ac79-90215da15dff",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0138L03B01",
+   "slot": "target1",
+   "audio_id": "b058122e-d222-46be-bf21-0e41860c5e13",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0138L03B01",
+   "slot": "target2",
+   "audio_id": "3948f1cf-f149-4493-ac6e-da973f8596c1",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0138L03U03",
+   "slot": "known",
+   "audio_id": "11e80fc9-b3d2-492f-961c-30ff5938c28f",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0138L03U03",
+   "slot": "target1",
+   "audio_id": "8701b14d-835a-4b15-92d1-01e6e7f35812",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0138L03U03",
+   "slot": "target2",
+   "audio_id": "4d9770a1-0c74-4d31-9ca1-9ec3dcbc6a0f",
+   "allow_text_mismatch": true
+  }
+ ],
+ "reason": "cs #305·AO spa_for_eng card 2 (Kai YES 3 Dec 10:04Z): L27 missing LEGO S0138L03 with us | con nosotros"
+}

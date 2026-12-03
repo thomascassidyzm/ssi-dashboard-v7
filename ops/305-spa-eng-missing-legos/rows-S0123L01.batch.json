@@ -1,0 +1,346 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0123L01",
+   "expect": {
+    "known_text": "good",
+    "target_text": "buena",
+    "is_new": false
+   },
+   "set": {
+    "known_text": "a good idea",
+    "target_text": "una buena idea",
+    "type": "M",
+    "components": [
+     {
+      "known": "a good",
+      "target": "una buena"
+     },
+     {
+      "known": "idea",
+      "target": "idea"
+     }
+    ],
+    "is_new": true,
+    "status": "released"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0123L01B01",
+    "course_code": "spa_for_eng",
+    "seed_number": 123,
+    "lego_index": 1,
+    "position": 1,
+    "known_text": "A good idea",
+    "target_text": "Una buena idea",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)",
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 14,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0123L01B02",
+    "course_code": "spa_for_eng",
+    "seed_number": 123,
+    "lego_index": 1,
+    "position": 2,
+    "known_text": "That is a good idea",
+    "target_text": "Eso es una buena idea",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 21,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0123L01B03",
+    "course_code": "spa_for_eng",
+    "seed_number": 123,
+    "lego_index": 1,
+    "position": 3,
+    "known_text": "Is it a good idea?",
+    "target_text": "¿Es una buena idea?",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 19,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0123L01U01",
+    "course_code": "spa_for_eng",
+    "seed_number": 123,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "I believe it's a good idea to talk with my friend today",
+    "target_text": "Creo que es una buena idea hablar con mi amigo hoy",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 50,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0123L01U02",
+    "course_code": "spa_for_eng",
+    "seed_number": 123,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "It was a good idea to talk with you",
+    "target_text": "Fue una buena idea hablar contigo",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 33,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0123L01U03",
+    "course_code": "spa_for_eng",
+    "seed_number": 123,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "I think that would be a good idea for tomorrow",
+    "target_text": "Creo que eso sería una buena idea para mañana",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 45,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0123L01",
+   "slot": "known",
+   "audio_id": "1746d937-1cf4-4486-957b-f50c951c86e6",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0123L01",
+   "slot": "target1",
+   "audio_id": "549c9768-e8fb-4413-8462-1cfd474a9bb7",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0123L01",
+   "slot": "target2",
+   "audio_id": "896466d9-f4ae-4917-9c60-abb40466d857",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0123L01",
+   "slot": "presentation",
+   "audio_id": "b22b5048-9b54-4a9c-929b-e655cd6afe82",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B01",
+   "slot": "known",
+   "audio_id": "1746d937-1cf4-4486-957b-f50c951c86e6",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B01",
+   "slot": "target1",
+   "audio_id": "549c9768-e8fb-4413-8462-1cfd474a9bb7",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B01",
+   "slot": "target2",
+   "audio_id": "896466d9-f4ae-4917-9c60-abb40466d857",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B02",
+   "slot": "known",
+   "audio_id": "9ed286b4-f6ba-48c4-90a1-b60fb8186cdc",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B02",
+   "slot": "target1",
+   "audio_id": "9a255113-0d8a-48cd-8ce4-0e05345d3198",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B02",
+   "slot": "target2",
+   "audio_id": "11a1b837-36c5-4692-acca-fdb558c81faf",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B03",
+   "slot": "known",
+   "audio_id": "82df6faf-1968-406d-934f-69d5aaeca179",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B03",
+   "slot": "target1",
+   "audio_id": "0066cea3-fb9a-40d1-b69f-77ae63ff7d5f",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01B03",
+   "slot": "target2",
+   "audio_id": "f484ad0b-145c-4d65-ba5d-1f8a41813eb3",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U01",
+   "slot": "known",
+   "audio_id": "697be19b-8dfd-436d-bc3b-06e2449e0d7d",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U01",
+   "slot": "target1",
+   "audio_id": "3e51e24e-0b9b-47fc-88e7-a3f26cbbf7c3",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U01",
+   "slot": "target2",
+   "audio_id": "8c9ebe12-f07a-40f1-9562-93b33ee13346",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U02",
+   "slot": "known",
+   "audio_id": "dda65f0f-b2a3-47c6-b4a7-8e2e24072aa8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U02",
+   "slot": "target1",
+   "audio_id": "80caa83e-7ea7-4de3-9e91-4e192b3968a0",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U02",
+   "slot": "target2",
+   "audio_id": "57028be7-e4e0-4507-a6cc-2c226be257b7",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U03",
+   "slot": "known",
+   "audio_id": "739898be-f3f2-4bea-803a-b5e20f415f97",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U03",
+   "slot": "target1",
+   "audio_id": "b5737a9e-4c88-4eab-94ad-feb024899a61",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0123L01U03",
+   "slot": "target2",
+   "audio_id": "ee466f44-a04c-46da-ab6f-7d6ff880560c",
+   "allow_text_mismatch": true
+  }
+ ],
+ "reason": "cs #305·AO spa_for_eng card 2 (Kai YES 3 Dec 10:04Z): L27 missing LEGO S0123L01 a good idea | una buena idea"
+}

@@ -1,0 +1,237 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0076L02",
+   "expect": {
+    "known_text": "how much",
+    "target_text": "lo mucho que",
+    "is_new": false
+   },
+   "set": {
+    "known_text": "how much",
+    "target_text": "lo mucho que",
+    "type": "M",
+    "components": [
+     {
+      "known": "how much",
+      "target": "lo mucho que"
+     }
+    ],
+    "is_new": true,
+    "status": "released"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L02B01",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 2,
+    "position": 1,
+    "known_text": "how much",
+    "target_text": "Lo mucho que",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)",
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 12,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L02B02",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 2,
+    "position": 2,
+    "known_text": "how much I want",
+    "target_text": "Lo mucho que quiero",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 19,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L02B03",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 2,
+    "position": 3,
+    "known_text": "how much I want to learn",
+    "target_text": "Lo mucho que quiero aprender",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 28,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L02U01",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 2,
+    "position": 4,
+    "known_text": "I know how much you want to learn",
+    "target_text": "Sé lo mucho que quieres aprender",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 32,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L02U02",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "I know how much she wants to learn Spanish",
+    "target_text": "Sé lo mucho que ella quiere aprender español",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 44,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L02U03",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "It's interesting how much I can understand",
+    "target_text": "Es interesante lo mucho que puedo entender",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 42,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L02U04",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 2,
+    "position": 7,
+    "known_text": "It's interesting how much you want to speak Spanish",
+    "target_text": "Es interesante lo mucho que quieres hablar español",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 50,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0076L02",
+   "slot": "known",
+   "audio_id": "33c745b7-48fa-4bea-a477-9969dddc89ba",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0076L02",
+   "slot": "target1",
+   "audio_id": "4adc859e-68af-4f37-bff1-dc9f59586b70",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0076L02",
+   "slot": "target2",
+   "audio_id": "e60d6171-2078-4e01-a545-0441f05fffc3",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L02B01",
+   "slot": "known",
+   "audio_id": "33c745b7-48fa-4bea-a477-9969dddc89ba",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L02B01",
+   "slot": "target1",
+   "audio_id": "4adc859e-68af-4f37-bff1-dc9f59586b70",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L02B01",
+   "slot": "target2",
+   "audio_id": "e60d6171-2078-4e01-a545-0441f05fffc3",
+   "allow_text_mismatch": true
+  }
+ ],
+ "reason": "cs #305·AO spa_for_eng card 2 (Kai YES 3 Dec 10:04Z): L27 missing LEGO S0076L02 how much | lo mucho que"
+}

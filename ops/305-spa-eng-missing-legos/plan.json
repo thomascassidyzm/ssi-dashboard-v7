@@ -1,0 +1,312 @@
+{
+ "course": "spa_for_eng",
+ "approval": "Kai YES 3 Dec 10:04Z (cs #301·AO card 2, d/4555de7f): add the missing LEGOs at seeds 76, 111, 123 and 138",
+ "legos": [
+  {
+   "lego_id": "S0076L02",
+   "seed": 76,
+   "idx": 2,
+   "type": "M",
+   "known": "how much",
+   "target": "lo mucho que",
+   "why": "ACTIVATE the seed's own draft LEGO (found live 3 Dec: status draft, is_new false, no phrases, clips + intro already those of S0245L02; #509 listed it as the not-new earlier twin of S0245L02). Index 2 sits before L03 'he aprendido', so L03's mucho rows (B03, B05, U01) become legal. Not grown from L03: that would force O12 edits to 13 L03 rows. Components re-cut from it|lo + much|mucho + that|que (lo is not 'it' here) to the S0245L02 shape how much|lo mucho que.",
+   "lego_clips": "S0245L02",
+   "intro": {
+    "keep": "871a8547-7427-415d-98a6-a108df12cc0b"
+   },
+   "rows": [
+    [
+     "B",
+     "how much",
+     "Lo mucho que",
+     "lego"
+    ],
+    [
+     "B",
+     "how much I want",
+     "Lo mucho que quiero"
+    ],
+    [
+     "B",
+     "how much I want to learn",
+     "Lo mucho que quiero aprender"
+    ],
+    [
+     "U",
+     "I know how much you want to learn",
+     "Sé lo mucho que quieres aprender"
+    ],
+    [
+     "U",
+     "I know how much she wants to learn Spanish",
+     "Sé lo mucho que ella quiere aprender español"
+    ],
+    [
+     "U",
+     "It's interesting how much I can understand",
+     "Es interesante lo mucho que puedo entender"
+    ],
+    [
+     "U",
+     "It's interesting how much you want to speak Spanish",
+     "Es interesante lo mucho que quieres hablar español"
+    ]
+   ],
+   "mode": "activate",
+   "expect": {
+    "known_text": "how much",
+    "target_text": "lo mucho que",
+    "is_new": false
+   },
+   "components": [
+    {
+     "known": "how much",
+     "target": "lo mucho que"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0076L04",
+   "seed": 76,
+   "idx": 4,
+   "type": "A",
+   "known": "already",
+   "target": "ya",
+   "why": "ACTIVATE the seed's own draft LEGO (status draft, is_new false, no phrases, clips of S0145L01, no intro). ya in seed 76 'he aprendido ya' = ALREADY (not 'any more' / 'now'). Index 4 is after L03, so the 4 L03 rows using ya (B04, U01, U04, U08) stay one LEGO early inside seed 76 (reported, not edited).",
+   "lego_clips": "S0145L01",
+   "intro": {
+    "link": "60c0d597-9a95-4489-99bb-60b46d9ff3ae"
+   },
+   "rows": [
+    [
+     "B",
+     "already",
+     "ya",
+     "lego"
+    ],
+    [
+     "B",
+     "I know already",
+     "Ya sé"
+    ],
+    [
+     "B",
+     "I have already learned",
+     "Ya he aprendido"
+    ],
+    [
+     "U",
+     "I already know how much I have learned",
+     "Ya sé lo mucho que he aprendido"
+    ],
+    [
+     "U",
+     "I already know what I want to say but I don't know how to say it in Spanish",
+     "Ya sé lo que quiero decir pero no sé cómo decir eso en español"
+    ],
+    [
+     "U",
+     "I can already speak a little Spanish and that is very good",
+     "Ya puedo hablar un poco de español y eso es muy bueno"
+    ],
+    [
+     "U",
+     "I think I already know what I need to do",
+     "Creo que ya sé lo que necesito hacer"
+    ]
+   ],
+   "mode": "activate",
+   "expect": {
+    "known_text": "already",
+    "target_text": "ya",
+    "is_new": false
+   }
+  },
+  {
+   "lego_id": "S0111L03",
+   "seed": 111,
+   "idx": 3,
+   "type": "M",
+   "known": "something new",
+   "target": "algo nuevo",
+   "components": [
+    {
+     "known": "something",
+     "target": "algo"
+    },
+    {
+     "known": "new",
+     "target": "nuevo"
+    }
+   ],
+   "why": "ACTIVATE the seed's own draft LEGO (status draft, is_new false, no phrases, clips of S0227L02, no intro). Index 3 sits before L04 'cuando aprendemos', so L04's nuevo rows become legal; S0111L02U05 stays one LEGO early.",
+   "lego_clips": "S0227L02",
+   "intro": {
+    "link": "54f654ce-8650-4dc8-9e2a-19170f645a00"
+   },
+   "rows": [
+    [
+     "B",
+     "Something new",
+     "Algo nuevo",
+     "lego"
+    ],
+    [
+     "B",
+     "I want something new",
+     "Quiero algo nuevo"
+    ],
+    [
+     "B",
+     "I want to learn something new about this language",
+     "Quiero aprender algo nuevo sobre este idioma"
+    ],
+    [
+     "U",
+     "It is interesting to discover something new about this language",
+     "Es interesante descubrir algo nuevo sobre este idioma"
+    ],
+    [
+     "U",
+     "I would like to learn something new about this language",
+     "Me gustaría aprender algo nuevo sobre este idioma"
+    ],
+    [
+     "U",
+     "I want to try something new this evening if I have time",
+     "Quiero intentar algo nuevo esta tarde si tengo tiempo"
+    ],
+    [
+     "U",
+     "I want to find something new to learn about this language",
+     "Quiero encontrar algo nuevo que aprender sobre este idioma"
+    ],
+    [
+     "U",
+     "Your time is very important when you are learning something new",
+     "Tu tiempo es muy importante cuando estás aprendiendo algo nuevo"
+    ]
+   ],
+   "mode": "activate",
+   "expect": {
+    "known_text": "something new",
+    "target_text": "algo nuevo",
+    "is_new": false
+   }
+  },
+  {
+   "lego_id": "S0123L01",
+   "seed": 123,
+   "idx": 1,
+   "type": "M",
+   "known": "a good idea",
+   "target": "una buena idea",
+   "components": [
+    {
+     "known": "a good",
+     "target": "una buena"
+    },
+    {
+     "known": "idea",
+     "target": "idea"
+    }
+   ],
+   "why": "RE-TEXTURE the seed's own draft LEGO 'good | buena' (status draft, is_new false, no phrases, own clips + intro a4a6c662, never played) to Kai's approved 'a good idea | una buena idea' (S0189L01 pair, its clips and intro linked; the old clips are unlinked, never deleted). Bare 'good | buena' would also clash with ZUT (good -> bueno/buena). Index 1 sits before L02 'idea', so all ten L02 rows using buena become legal. Not grown from L02: O12 would force edits to 6 L02 rows.",
+   "lego_clips": "S0189L01",
+   "intro": {
+    "link": "b22b5048-9b54-4a9c-929b-e655cd6afe82"
+   },
+   "rows": [
+    [
+     "B",
+     "A good idea",
+     "Una buena idea",
+     "lego"
+    ],
+    [
+     "B",
+     "That is a good idea",
+     "Eso es una buena idea"
+    ],
+    [
+     "B",
+     "Is it a good idea?",
+     "¿Es una buena idea?"
+    ],
+    [
+     "U",
+     "I believe it's a good idea to talk with my friend today",
+     "Creo que es una buena idea hablar con mi amigo hoy"
+    ],
+    [
+     "U",
+     "It was a good idea to talk with you",
+     "Fue una buena idea hablar contigo"
+    ],
+    [
+     "U",
+     "I think that would be a good idea for tomorrow",
+     "Creo que eso sería una buena idea para mañana"
+    ]
+   ],
+   "mode": "retexture",
+   "expect": {
+    "known_text": "good",
+    "target_text": "buena",
+    "is_new": false
+   }
+  },
+  {
+   "lego_id": "S0138L03",
+   "seed": 138,
+   "idx": 3,
+   "type": "M",
+   "known": "with us",
+   "target": "con nosotros",
+   "components": [
+    {
+     "known": "with",
+     "target": "con"
+    },
+    {
+     "known": "us",
+     "target": "nosotros"
+    }
+   ],
+   "why": "ADD, not grow: growing S0138L02 'reunirse' would force edits to its rows without con nosotros (B01, B03, U04, U06, U07; O12). L01/L02 are taken, so it sits at L03 (seed order); the 7 seed-138 rows under L01/L02 that use nosotros stay one LEGO early (reported).",
+   "lego_clips": "link:7582e354-5da7-4a3c-ac79-90215da15dff,b058122e-d222-46be-bf21-0e41860c5e13,3948f1cf-f149-4493-ac6e-da973f8596c1",
+   "intro": {
+    "render": "The Spanish for: 'with us', is: <break time=\"300ms\"/> <break time=\"10ms\"/>"
+   },
+   "rows": [
+    [
+     "B",
+     "With us",
+     "Con nosotros",
+     "lego"
+    ],
+    [
+     "B",
+     "To speak Spanish with us",
+     "Hablar español con nosotros"
+    ],
+    [
+     "U",
+     "Do you want to speak Spanish with us?",
+     "¿Quieres hablar español con nosotros?"
+    ],
+    [
+     "U",
+     "She wants to learn Spanish with us",
+     "Ella quiere aprender español con nosotros"
+    ],
+    [
+     "U",
+     "There's a friend who wanted to meet with us",
+     "Hay un amigo que quería reunirse con nosotros"
+    ]
+   ],
+   "mode": "insert"
+  }
+ ]
+}

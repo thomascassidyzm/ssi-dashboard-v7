@@ -1,0 +1,360 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0076L04",
+   "expect": {
+    "known_text": "already",
+    "target_text": "ya",
+    "is_new": false
+   },
+   "set": {
+    "known_text": "already",
+    "target_text": "ya",
+    "type": "A",
+    "components": null,
+    "is_new": true,
+    "status": "released"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L04B01",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 4,
+    "position": 1,
+    "known_text": "already",
+    "target_text": "ya",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)",
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 2,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L04B02",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 4,
+    "position": 2,
+    "known_text": "I know already",
+    "target_text": "Ya sé",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L04B03",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 4,
+    "position": 3,
+    "known_text": "I have already learned",
+    "target_text": "Ya he aprendido",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 15,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L04U01",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 4,
+    "position": 4,
+    "known_text": "I already know how much I have learned",
+    "target_text": "Ya sé lo mucho que he aprendido",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 31,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L04U02",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 4,
+    "position": 5,
+    "known_text": "I already know what I want to say but I don't know how to say it in Spanish",
+    "target_text": "Ya sé lo que quiero decir pero no sé cómo decir eso en español",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 62,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L04U03",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 4,
+    "position": 6,
+    "known_text": "I can already speak a little Spanish and that is very good",
+    "target_text": "Ya puedo hablar un poco de español y eso es muy bueno",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 53,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0076L04U04",
+    "course_code": "spa_for_eng",
+    "seed_number": 76,
+    "lego_index": 4,
+    "position": 7,
+    "known_text": "I think I already know what I need to do",
+    "target_text": "Creo que ya sé lo que necesito hacer",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #305·AO L27 missing LEGO (Kai YES 3 Dec 10:04Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 36,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0076L04",
+   "slot": "known",
+   "audio_id": "05ca60cc-467b-4344-8d5c-025f2598b054",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0076L04",
+   "slot": "target1",
+   "audio_id": "6e57a0d7-0d3e-439e-99dc-e91322ffe3be",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0076L04",
+   "slot": "target2",
+   "audio_id": "e2827f82-5276-4370-b8b5-130e2d2df2e5",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0076L04",
+   "slot": "presentation",
+   "audio_id": "60c0d597-9a95-4489-99bb-60b46d9ff3ae",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B01",
+   "slot": "known",
+   "audio_id": "05ca60cc-467b-4344-8d5c-025f2598b054",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B01",
+   "slot": "target1",
+   "audio_id": "6e57a0d7-0d3e-439e-99dc-e91322ffe3be",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B01",
+   "slot": "target2",
+   "audio_id": "e2827f82-5276-4370-b8b5-130e2d2df2e5",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B02",
+   "slot": "known",
+   "audio_id": "8106dce4-0042-4b25-a72c-98756a89d6b9",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B02",
+   "slot": "target1",
+   "audio_id": "210c2fd1-663b-4837-9cd9-99a8d3df52fd",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B02",
+   "slot": "target2",
+   "audio_id": "1cb44505-585a-47c8-8458-916dd9750bcd",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B03",
+   "slot": "known",
+   "audio_id": "34d2bdbc-e5c5-49dc-9d6d-2184fb0fff25",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B03",
+   "slot": "target1",
+   "audio_id": "2672eb94-32a4-4c80-bb91-f373679ce64d",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04B03",
+   "slot": "target2",
+   "audio_id": "de6a2596-7c6c-4972-bce3-0570ada8767b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U02",
+   "slot": "known",
+   "audio_id": "d0daa73a-e081-4afc-b2c1-da54e56fd404",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U02",
+   "slot": "target1",
+   "audio_id": "f8ac36ab-572f-4c5e-af1a-1443649b8452",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U02",
+   "slot": "target2",
+   "audio_id": "b0d1d960-e23b-46e4-8881-f8ca89eb9ee3",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U03",
+   "slot": "known",
+   "audio_id": "0d3aa9c7-4dba-466a-ae64-151144af0cbf",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U03",
+   "slot": "target1",
+   "audio_id": "7887ad2a-112e-43fe-8cd6-57e8ad1e912c",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U03",
+   "slot": "target2",
+   "audio_id": "209fb1fb-c8fc-426f-9da3-1d529ae62a50",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U04",
+   "slot": "known",
+   "audio_id": "e2cabec1-eb3a-4ff9-b8af-3f94292a3187",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U04",
+   "slot": "target1",
+   "audio_id": "59c4630e-4a03-4d87-9f69-e7782b66eaf6",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_for_eng:S0076L04U04",
+   "slot": "target2",
+   "audio_id": "ae9e6628-3159-4bf5-b4d3-241bcbda93c8",
+   "allow_text_mismatch": true
+  }
+ ],
+ "reason": "cs #305·AO spa_for_eng card 2 (Kai YES 3 Dec 10:04Z): L27 missing LEGO S0076L04 already | ya"
+}
