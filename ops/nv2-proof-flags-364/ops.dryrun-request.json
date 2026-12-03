@@ -1,0 +1,280 @@
+{
+  "ops": [
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0054L02U10",
+      "expect": {
+        "target_text": "ond dw i ’di anghofio fo",
+        "known_text": "but I’ve forgotten it"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "e0e56ec9-469e-4b20-802c-ce883b33ceb9",
+      "set": {
+        "text": "diolch yn fawr, ond pam?"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "01d71182-04d8-48c5-821c-9245d7dc66f4",
+      "set": {
+        "text": "diolch yn fawr, ond pam?"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "998793e1-b93f-4197-a878-2207b66aa125",
+      "set": {
+        "text": "diolch yn fawr, dw i’n mynd i ymarfer siarad cyn bo hir"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "779ca78b-6705-4859-a46e-2f7e2001b229",
+      "set": {
+        "text": "diolch yn fawr, dw i angen ymlacio cyn i mi orfod cyfarfod fy mam"
+      }
+    },
+    {
+      "op": "lego.update",
+      "lego_id": "S1615L02",
+      "set": {
+        "known_text": "that you were very brave"
+      },
+      "expect": {
+        "known_text": "you were very brave",
+        "target_text": "bo’ ti’n ddewr iawn"
+      }
+    },
+    {
+      "op": "lego.insert",
+      "row": {
+        "seed_number": 30,
+        "lego_index": 2,
+        "target_text": "diddorol",
+        "known_text": "interesting",
+        "type": "A",
+        "is_new": true
+      }
+    },
+    {
+      "op": "audio.link",
+      "target": "lego",
+      "lego_id": "S0030L02",
+      "slot": "target1",
+      "audio_id": "e487d3c2-1443-4f94-adf8-a9f15bc25f3f"
+    },
+    {
+      "op": "audio.link",
+      "target": "lego",
+      "lego_id": "S0030L02",
+      "slot": "target2",
+      "audio_id": "2c7f84f2-bb5d-4db0-8040-dd56a757ab9b"
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0046L01B04",
+      "set": {
+        "target_text": "mi fedri di ddeud rhywbeth",
+        "known_text": "you could say something"
+      },
+      "expect": {
+        "target_text": "mi fedri di ddeud o",
+        "known_text": "you could say it",
+        "known_audio_id": "3ad2ee0b-ebb6-4455-a13d-32f47bb37bf2",
+        "target1_audio_id": "b25f5164-16ef-4ea2-a2a5-fc395fdf4e1f",
+        "target2_audio_id": "a84f4364-9b99-4e53-a74f-de1359105eff"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0046L01B05",
+      "set": {
+        "target_text": "mi fedri di ddeud rhywbeth rŵan",
+        "known_text": "you could say something now"
+      },
+      "expect": {
+        "target_text": "mi fedri di ddeud o rŵan",
+        "known_text": "you could say it now",
+        "known_audio_id": "5c8aac2f-f1e9-4ec4-aa9f-6b883913e60e",
+        "target1_audio_id": "f04be0ab-6bc7-4e5b-8528-c0bd0747948c",
+        "target2_audio_id": "f2b56e46-7b00-46d7-9a6a-4359fdca8570"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0046L01B07",
+      "set": {
+        "target_text": "ond mi fedri di ddeud rhywbeth rŵan",
+        "known_text": "but you could say something now"
+      },
+      "expect": {
+        "target_text": "ond mi fedri di ddeud o rŵan",
+        "known_text": "but you could say it now",
+        "known_audio_id": "b0fdc970-f21e-44af-95a9-ab8a0bc6e05a",
+        "target1_audio_id": "d1c2bfd0-f99a-428d-be64-0309c0a279e6",
+        "target2_audio_id": "69aeca02-afd6-4148-b37d-fb7218c3eee8"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0073L04B04",
+      "set": {
+        "target_text": "dw i’n nabod rhywun sy’n nabod chdi"
+      },
+      "expect": {
+        "target_text": "dw i’n nabod rhywun sy’n dy nabod di",
+        "known_text": "I know someone who knows you",
+        "known_audio_id": "7dcb0933-1c47-4cb8-8878-4f15941684f8",
+        "target1_audio_id": "ecd10a08-a4ab-4167-9e9f-2a1e8e4b0680",
+        "target2_audio_id": "76dad379-e44d-49ab-b9a6-9a2d1ab5ffe0"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0073L04B05",
+      "set": {
+        "target_text": "dw i’n nabod rhywun sy’n nabod chdi yn dda iawn"
+      },
+      "expect": {
+        "target_text": "dw i’n nabod rhywun sy’n dy nabod di yn dda iawn",
+        "known_text": "I know someone who knows you very well",
+        "known_audio_id": "e2170562-5c83-4aa1-9141-5e33921910f6",
+        "target1_audio_id": "af57a0e4-f8e7-40aa-832f-f20bda390d07",
+        "target2_audio_id": "efa21bbd-117c-47b5-bcbe-20fd499f13e9"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0073L04B06",
+      "set": {
+        "target_text": "mae gen i ffrind sy’n nabod chdi"
+      },
+      "expect": {
+        "target_text": "mae gen i ffrind sy’n dy nabod di",
+        "known_text": "I’ve got a friend who knows you",
+        "known_audio_id": "f7e2f20c-ce8b-464b-9673-a34f88d8ebbd",
+        "target1_audio_id": "b8250f11-ca76-40e1-9caa-1ac74d409553",
+        "target2_audio_id": "0f108cc8-58ec-42a4-bbe5-204752e90fc8"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0073L04U03",
+      "set": {
+        "target_text": "rhywun neithiwr sy’n nabod chdi yn dda"
+      },
+      "expect": {
+        "target_text": "rhywun neithiwr sy’n dy nabod di yn dda",
+        "known_text": "someone last night who knows you well",
+        "known_audio_id": "2707e0f4-7de4-4b43-bf92-f4386c3f613c",
+        "target1_audio_id": "7c2e6345-bc9c-4460-ac01-cb4f306db21c",
+        "target2_audio_id": "f03f2668-9597-43cb-a129-55aabd462315"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0073L04U04",
+      "set": {
+        "target_text": "rhywun sy’n nabod chdi"
+      },
+      "expect": {
+        "target_text": "rhywun sy’n dy nabod di",
+        "known_text": "someone who knows you",
+        "known_audio_id": "1b2818c1-60d1-4980-a470-8468d81f8459",
+        "target1_audio_id": "afa001b7-21a1-4afd-80e9-83706af9f1c8",
+        "target2_audio_id": "f8076fbd-bfb6-4ce2-8755-1f8d63ddfa6f"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0105L01B06",
+      "set": {
+        "target_text": "wnes i ddim gwneud beth o’n i isio",
+        "known_text": "I didn’t do what I wanted"
+      },
+      "expect": {
+        "target_text": "wnes i ddim gwneud beth oeddet ti isio",
+        "known_text": "I didn’t do what you wanted",
+        "known_audio_id": "61565c9a-156b-4415-afe0-54687a22567b",
+        "target1_audio_id": "7834ec94-9bad-4688-861c-74dd9d98150e",
+        "target2_audio_id": "034e51f0-d40a-4955-89f9-aac7de869073"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0136L01B04",
+      "set": {
+        "target_text": "chlywes i ddim beth oedd o isio gwneud",
+        "known_text": "I didn’t hear what he wanted to do"
+      },
+      "expect": {
+        "target_text": "chlywes i ddim beth oeddet ti isio gwneud",
+        "known_text": "I didn’t hear what you wanted to do",
+        "known_audio_id": "5b295e9a-c8d7-4b61-85c0-66dab0a295e1",
+        "target1_audio_id": "37b475fb-4251-4629-83e2-a0d7d39e31dc",
+        "target2_audio_id": "fda958f5-465b-44c5-98fa-bd5d1d6a3dde"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S0123L01B04",
+      "set": {
+        "target_text": "wela i chdi penwythnos nesa’"
+      },
+      "expect": {
+        "target_text": "wela i chdi benwythnos nesa’",
+        "known_text": "I’ll see you next weekend",
+        "known_audio_id": "fab6435b-a921-4d8e-a781-3c42771610c8",
+        "target1_audio_id": "6bab7888-2b75-4769-a759-7c3ed49237b8",
+        "target2_audio_id": "4dfa360e-6e74-45ad-a6b3-2de67b1c2243"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1031L01U01",
+      "set": {
+        "target_text": "oeddat ti isio siarad ond chest ti ddim cyfle",
+        "known_text": "you wanted to speak but you didn’t get a chance"
+      },
+      "expect": {
+        "target_text": "oeddat ti isio siarad ond chest ti ddim y cyfle",
+        "known_text": "you wanted to speak but you didn’t get the chance",
+        "known_audio_id": "b06bf209-d94a-49d5-ac63-713d6ca3ef51",
+        "target1_audio_id": null,
+        "target2_audio_id": "2aa80d23-ee91-4442-9aff-721891b2b8c8"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1063L02B01",
+      "set": {
+        "known_text": "that you don’t mind making mistakes"
+      },
+      "expect": {
+        "target_text": "bod dim ots gen ti wneud camgymeriadau",
+        "known_text": "you don’t mind making mistakes",
+        "known_audio_id": "60a82e31-dbe3-4508-804c-edf9bdca3bb2",
+        "target1_audio_id": "fcdb7ef0-dc55-428b-ad76-c55a55b68a6f",
+        "target2_audio_id": "067796e2-1ec9-4747-ac98-490d60f50800"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1063L02B02",
+      "set": {
+        "known_text": "that you don’t mind if I’m tired"
+      },
+      "expect": {
+        "target_text": "bod dim ots gen ti os dw i wedi blino",
+        "known_text": "you don’t mind if I’m tired",
+        "known_audio_id": "8ea8f6f5-414e-4d58-b4f5-0f3002e57bf1",
+        "target1_audio_id": "44d90655-447e-4af6-9aec-ee9fb5fe8269",
+        "target2_audio_id": "247c65e0-0df6-4927-9561-2ffc2acd22e8"
+      }
+    }
+  ],
+  "apply": false,
+  "previewTiles": true
+}
