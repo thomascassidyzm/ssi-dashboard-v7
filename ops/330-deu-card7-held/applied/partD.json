@@ -1,0 +1,458 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "81e6e83a-1d95-401c-8410-8221a1d02b20",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.insert",
+   "key": {
+    "id": "deu_for_eng:S0374L01U11"
+   },
+   "before": null,
+   "after": {
+    "id": "deu_for_eng:S0374L01U11",
+    "seed_number": 374,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "and I thought it was very beautiful",
+    "target_text": "und ich fand es sehr wunderschön",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0374L01U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0374L01U11",
+    "seed_number": 374,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "and I thought it was very beautiful",
+    "target_text": "und ich fand es sehr wunderschön",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0374L01U11",
+    "seed_number": 374,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "c4d9202d-e0ca-4f99-8622-716c5a54b3a5",
+    "known_text": "and I thought it was very beautiful",
+    "target_text": "und ich fand es sehr wunderschön",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0374L01U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0374L01U11",
+    "seed_number": 374,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "and I thought it was very beautiful",
+    "target_text": "und ich fand es sehr wunderschön",
+    "known_audio_id": "c4d9202d-e0ca-4f99-8622-716c5a54b3a5",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0374L01U11",
+    "seed_number": 374,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "d49cf216-aeb0-433d-83d5-b9b2de83824c",
+    "known_text": "and I thought it was very beautiful",
+    "target_text": "und ich fand es sehr wunderschön",
+    "known_audio_id": "c4d9202d-e0ca-4f99-8622-716c5a54b3a5",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0374L01U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0374L01U11",
+    "seed_number": 374,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "and I thought it was very beautiful",
+    "target_text": "und ich fand es sehr wunderschön",
+    "known_audio_id": "c4d9202d-e0ca-4f99-8622-716c5a54b3a5",
+    "target1_audio_id": "d49cf216-aeb0-433d-83d5-b9b2de83824c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0374L01U11",
+    "seed_number": 374,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "95a5884d-51e1-4c87-82df-8da3efe4b10f",
+    "known_text": "and I thought it was very beautiful",
+    "target_text": "und ich fand es sehr wunderschön",
+    "known_audio_id": "c4d9202d-e0ca-4f99-8622-716c5a54b3a5",
+    "target1_audio_id": "d49cf216-aeb0-433d-83d5-b9b2de83824c",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.insert",
+   "key": {
+    "id": "deu_for_eng:S0521L05U12"
+   },
+   "before": null,
+   "after": {
+    "id": "deu_for_eng:S0521L05U12",
+    "seed_number": 521,
+    "lego_index": 5,
+    "lego_id": null,
+    "known_text": "I know why we needed to stay here",
+    "target_text": "ich weiß, warum wir hier bleiben mussten",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0521L05U12"
+   },
+   "before": {
+    "id": "deu_for_eng:S0521L05U12",
+    "seed_number": 521,
+    "lego_index": 5,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "I know why we needed to stay here",
+    "target_text": "ich weiß, warum wir hier bleiben mussten",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0521L05U12",
+    "seed_number": 521,
+    "lego_index": 5,
+    "lego_id": null,
+    "known_audio_id": "802ac0ec-13c3-469b-8c45-948ffb6e107b",
+    "known_text": "I know why we needed to stay here",
+    "target_text": "ich weiß, warum wir hier bleiben mussten",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0521L05U12"
+   },
+   "before": {
+    "id": "deu_for_eng:S0521L05U12",
+    "seed_number": 521,
+    "lego_index": 5,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I know why we needed to stay here",
+    "target_text": "ich weiß, warum wir hier bleiben mussten",
+    "known_audio_id": "802ac0ec-13c3-469b-8c45-948ffb6e107b",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0521L05U12",
+    "seed_number": 521,
+    "lego_index": 5,
+    "lego_id": null,
+    "target1_audio_id": "8a85192f-cc55-4e35-8b55-2196957af345",
+    "known_text": "I know why we needed to stay here",
+    "target_text": "ich weiß, warum wir hier bleiben mussten",
+    "known_audio_id": "802ac0ec-13c3-469b-8c45-948ffb6e107b",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0521L05U12"
+   },
+   "before": {
+    "id": "deu_for_eng:S0521L05U12",
+    "seed_number": 521,
+    "lego_index": 5,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I know why we needed to stay here",
+    "target_text": "ich weiß, warum wir hier bleiben mussten",
+    "known_audio_id": "802ac0ec-13c3-469b-8c45-948ffb6e107b",
+    "target1_audio_id": "8a85192f-cc55-4e35-8b55-2196957af345",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0521L05U12",
+    "seed_number": 521,
+    "lego_index": 5,
+    "lego_id": null,
+    "target2_audio_id": "7d23b95a-9d35-4f2a-aed6-e8a668292847",
+    "known_text": "I know why we needed to stay here",
+    "target_text": "ich weiß, warum wir hier bleiben mussten",
+    "known_audio_id": "802ac0ec-13c3-469b-8c45-948ffb6e107b",
+    "target1_audio_id": "8a85192f-cc55-4e35-8b55-2196957af345",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.insert",
+   "key": {
+    "id": "deu_for_eng:S0569L04U13"
+   },
+   "before": null,
+   "after": {
+    "id": "deu_for_eng:S0569L04U13",
+    "seed_number": 569,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "I believe that you are willing to pay",
+    "target_text": "ich glaube, dass du bereit bist zu zahlen",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0569L04U13"
+   },
+   "before": {
+    "id": "deu_for_eng:S0569L04U13",
+    "seed_number": 569,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "I believe that you are willing to pay",
+    "target_text": "ich glaube, dass du bereit bist zu zahlen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0569L04U13",
+    "seed_number": 569,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_audio_id": "473b292a-310f-49eb-9d4e-3ae1319aff32",
+    "known_text": "I believe that you are willing to pay",
+    "target_text": "ich glaube, dass du bereit bist zu zahlen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0569L04U13"
+   },
+   "before": {
+    "id": "deu_for_eng:S0569L04U13",
+    "seed_number": 569,
+    "lego_index": 4,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I believe that you are willing to pay",
+    "target_text": "ich glaube, dass du bereit bist zu zahlen",
+    "known_audio_id": "473b292a-310f-49eb-9d4e-3ae1319aff32",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0569L04U13",
+    "seed_number": 569,
+    "lego_index": 4,
+    "lego_id": null,
+    "target1_audio_id": "fc157024-d90d-4159-b1ad-d7bd5ddcbdaf",
+    "known_text": "I believe that you are willing to pay",
+    "target_text": "ich glaube, dass du bereit bist zu zahlen",
+    "known_audio_id": "473b292a-310f-49eb-9d4e-3ae1319aff32",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "audio.link",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0569L04U13"
+   },
+   "before": {
+    "id": "deu_for_eng:S0569L04U13",
+    "seed_number": 569,
+    "lego_index": 4,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I believe that you are willing to pay",
+    "target_text": "ich glaube, dass du bereit bist zu zahlen",
+    "known_audio_id": "473b292a-310f-49eb-9d4e-3ae1319aff32",
+    "target1_audio_id": "fc157024-d90d-4159-b1ad-d7bd5ddcbdaf",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0569L04U13",
+    "seed_number": 569,
+    "lego_index": 4,
+    "lego_id": null,
+    "target2_audio_id": "d2f03903-d089-44c1-b5fb-fbb7fca7bca4",
+    "known_text": "I believe that you are willing to pay",
+    "target_text": "ich glaube, dass du bereit bist zu zahlen",
+    "known_audio_id": "473b292a-310f-49eb-9d4e-3ae1319aff32",
+    "target1_audio_id": "fc157024-d90d-4159-b1ad-d7bd5ddcbdaf",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0569L04U13",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0569L04U13",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0569L04U13",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0569L04U13",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0521L05U12",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0521L05U12",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0521L05U12",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0521L05U12",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0374L01U11",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0374L01U11",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0374L01U11",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0374L01U11",
+   "restore": true
+  }
+ ],
+ "undo_file": "2026-12-03T12-33-32-042Z-81e6e83a-1d95-401c-8410-8221a1d02b20.json"
+}

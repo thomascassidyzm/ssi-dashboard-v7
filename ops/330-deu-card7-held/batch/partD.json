@@ -1,0 +1,134 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0374L01U11",
+    "seed_number": 374,
+    "lego_index": 1,
+    "position": 14,
+    "known_text": "and I thought it was very beautiful",
+    "target_text": "und ich fand es sehr wunderschön",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 32,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #330 card 7 held full-LEGO row (Kai grant 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U11",
+   "slot": "known",
+   "audio_id": "c4d9202d-e0ca-4f99-8622-716c5a54b3a5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U11",
+   "slot": "target1",
+   "audio_id": "d49cf216-aeb0-433d-83d5-b9b2de83824c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0374L01U11",
+   "slot": "target2",
+   "audio_id": "95a5884d-51e1-4c87-82df-8da3efe4b10f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0521L05U12",
+    "seed_number": 521,
+    "lego_index": 5,
+    "position": 15,
+    "known_text": "I know why we needed to stay here",
+    "target_text": "ich weiß, warum wir hier bleiben mussten",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 40,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #330 card 7 held full-LEGO row (Kai grant 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U12",
+   "slot": "known",
+   "audio_id": "802ac0ec-13c3-469b-8c45-948ffb6e107b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U12",
+   "slot": "target1",
+   "audio_id": "8a85192f-cc55-4e35-8b55-2196957af345"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0521L05U12",
+   "slot": "target2",
+   "audio_id": "7d23b95a-9d35-4f2a-aed6-e8a668292847"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0569L04U13",
+    "seed_number": 569,
+    "lego_index": 4,
+    "position": 16,
+    "known_text": "I believe that you are willing to pay",
+    "target_text": "ich glaube, dass du bereit bist zu zahlen",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 41,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #330 card 7 held full-LEGO row (Kai grant 3 Dec 10:41Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U13",
+   "slot": "known",
+   "audio_id": "473b292a-310f-49eb-9d4e-3ae1319aff32"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U13",
+   "slot": "target1",
+   "audio_id": "fc157024-d90d-4159-b1ad-d7bd5ddcbdaf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0569L04U13",
+   "slot": "target2",
+   "audio_id": "d2f03903-d089-44c1-b5fb-fbb7fca7bca4"
+  }
+ ],
+ "reason": "cs #330 deu_for_eng card 7 held rows (Kai grant 3 Dec 10:41Z; rows from cs #318 plan)"
+}

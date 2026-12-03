@@ -1,0 +1,139 @@
+{
+ "course": "deu_for_eng",
+ "ops": [
+  {
+   "id": "S0605L01U01",
+   "action": "edit",
+   "known": "because we needed help yesterday",
+   "target": "weil wir gestern Hilfe gebraucht haben",
+   "part": "A"
+  },
+  {
+   "id": "S0110L02U11",
+   "action": "add",
+   "known": "after we finish we can talk",
+   "target": "nachdem wir fertig sind, k\u00f6nnen wir reden",
+   "part": "B",
+   "full_before": 0
+  },
+  {
+   "id": "S0110L02U12",
+   "action": "add",
+   "known": "I want to go home after we finish",
+   "target": "ich will nach Hause gehen, nachdem wir fertig sind",
+   "part": "B",
+   "full_before": 0
+  },
+  {
+   "id": "S0117L03U10",
+   "action": "add",
+   "known": "I'm speaking better than last time",
+   "target": "ich spreche besser als beim letzten Mal",
+   "part": "B",
+   "full_before": 0
+  },
+  {
+   "id": "S0117L03U11",
+   "action": "add",
+   "known": "it was better than last time",
+   "target": "es war besser als beim letzten Mal",
+   "part": "B",
+   "full_before": 0
+  },
+  {
+   "id": "S0171L02U15",
+   "action": "add",
+   "known": "she wants me to help you",
+   "target": "sie will, dass ich dir helfe",
+   "part": "B",
+   "full_before": 1
+  },
+  {
+   "id": "S0103L01U08",
+   "action": "add",
+   "known": "we need many more words",
+   "target": "wir brauchen viel mehr W\u00f6rter",
+   "part": "C"
+  },
+  {
+   "id": "S0103L01U09",
+   "action": "add",
+   "known": "I know many more words",
+   "target": "ich kenne viel mehr W\u00f6rter",
+   "part": "C"
+  },
+  {
+   "id": "S0171L02U16",
+   "action": "add",
+   "known": "he wants me to help you",
+   "target": "er will, dass ich dir helfe",
+   "part": "C"
+  },
+  {
+   "id": "S0374L01U09",
+   "action": "add",
+   "known": "but I thought it was very beautiful",
+   "target": "aber ich fand es sehr wundersch\u00f6n",
+   "part": "C"
+  },
+  {
+   "id": "S0521L05U11",
+   "action": "add",
+   "known": "do you know why we needed to stay here?",
+   "target": "wei\u00dft du, warum wir hier bleiben mussten?",
+   "part": "C"
+  },
+  {
+   "id": "S0569L04U10",
+   "action": "add",
+   "known": "I don't know if you are willing to pay",
+   "target": "ich wei\u00df nicht, ob du bereit bist zu zahlen",
+   "part": "C"
+  },
+  {
+   "id": "S0603L03U10",
+   "action": "add",
+   "known": "they didn't have anywhere to live",
+   "target": "sie hatten nirgendwo zu wohnen",
+   "part": "C"
+  },
+  {
+   "id": "S0605L01U10",
+   "action": "add",
+   "known": "we asked because we needed help",
+   "target": "wir haben gefragt, weil wir Hilfe gebraucht haben",
+   "part": "C"
+  },
+  {
+   "id": "S0659L01U09",
+   "action": "add",
+   "known": "could you all say that please?",
+   "target": "k\u00f6nntet ihr alle das sagen, bitte?",
+   "part": "C"
+  },
+  {
+   "id": "S0374L01U11",
+   "action": "add",
+   "known": "and I thought it was very beautiful",
+   "target": "und ich fand es sehr wundersch\u00f6n",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0521L05U12",
+   "action": "add",
+   "known": "I know why we needed to stay here",
+   "target": "ich wei\u00df, warum wir hier bleiben mussten",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  },
+  {
+   "id": "S0569L04U13",
+   "action": "add",
+   "known": "I believe that you are willing to pay",
+   "target": "ich glaube, dass du bereit bist zu zahlen",
+   "part": "D",
+   "replaces": "rows held EXISTS_IN_LANGUAGE (English)"
+  }
+ ]
+}

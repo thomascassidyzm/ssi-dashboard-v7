@@ -7,7 +7,7 @@
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process')
 const D = __dirname, COURSE = 'deu_for_eng', AGENT = 'kai-330-deu-card7-held'
 const VOICE = { known: 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9', target1: 'cartesia_b9de4a89-2257-424b-94c2-db18ba68c81a', target2: 'cartesia_afa425cf-5489-4a09-8a3f-d3cb1f82150d' }
-const PLAN = JSON.parse(fs.readFileSync(path.join(D, 'plan-run.json'), 'utf8'))
+const PLAN = JSON.parse(fs.readFileSync(path.join(D, 'plan-all.json'), 'utf8'))
 const rd = (f) => fs.readFileSync(f, 'utf8').trim().split('\n').map((l) => JSON.parse(l))
 const R = [...rd(path.join(D, '../318-deu-card7-baskets/renders.jsonl')), ...rd(path.join(D, 'renders.jsonl'))]
 const dir = path.join(process.env.CS_SCRATCH, 'listen'); fs.mkdirSync(dir, { recursive: true })
@@ -30,7 +30,7 @@ const dir = path.join(process.env.CS_SCRATCH, 'listen'); fs.mkdirSync(dir, { rec
     if (!fs.existsSync(f)) { const res = await fetch(`https://ssi-audio-stage.s3.eu-west-1.amazonaws.com/${key}`); if (!res.ok) { console.log('fetch', res.status, key); continue } fs.writeFileSync(f, Buffer.from(await res.arrayBuffer())) }
     clipsOut.push({ label: `${o.id} ${role} — ${text} · clip ${r.audioId} · UNHEARD`, file: f })
   }
-  const spec = { title: `deu_for_eng card 7 held rows (cs #330) — ${clipsOut.length} new clips, UNHEARD`, intro: 'Every clip on the 15 held rows this job added. English = new, in the course voice; German = reused from cs #318 or rendered here. Nobody has listened yet.', clips: clipsOut }
+  const spec = { title: `deu_for_eng card 7 held rows (cs #330) — ${clipsOut.length} new clips, UNHEARD`, intro: 'Every clip on the 18 held rows this job added. English = new, in the course voice; German = reused from cs #318 or rendered here. Nobody has listened yet.', clips: clipsOut }
   fs.writeFileSync(path.join(D, 'listen-spec.json'), JSON.stringify({ ...spec, clips: spec.clips.map((c) => ({ ...c, file: path.basename(c.file) })) }, null, 1))
   const sf = path.join(dir, 'spec.json'); fs.writeFileSync(sf, JSON.stringify(spec))
   console.log(execFileSync('node', [path.join(process.env.HOME, 'command-surface/tools/clip-page.cjs'), sf], { encoding: 'utf8' }))
