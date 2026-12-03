@@ -548,9 +548,14 @@ export function useTapRecorder() {
   // and anything else opened is reopened on the wired one by exact id, and if that still fails the
   // session does not start. Labels only exist after permission, so the first open may be a default
   // one; the check after it is what holds.
-  async function openGuarded(audio, deviceId, preferredLabel) {
+  // `audioFor(kind)` gives the getUserMedia audio constraints for a mic of that kind ('wired',
+  // 'builtin', … or null when not known yet): the profile can depend on the mic (cs #415·AN, a plug-in
+  // mic on a laptop records raw), so it is asked for the mic the guard picks, and asked again for the
+  // mic the browser really opened. Returns { stream, kind }.
+  async function openGuarded(audioFor, deviceId, preferredLabel) {
     const opts = { preferredId: deviceId, preferredLabel, isIOS: ios }
     const before = chooseBoothMic(await listDevices(), opts)
+    let audio = audioFor(before ? before.kind : null)
     let s
     try { s = await openStream(audio, before ? before.deviceId : deviceId) } catch (err) {
       // A remembered mic that is no longer there: open what is, and let the check below decide.
@@ -563,6 +568,7 @@ export function useTapRecorder() {
       const pick = chooseBoothMic(list, opts)
       dropStream(s)
       s = null
+      audio = audioFor(pick.kind)
       try { s = await openStream(audio, pick.deviceId) } catch { /* said below */ }
       opened = s ? describeTrack(s.getAudioTracks()[0]) : null
       if (!s || openedMicViolates(opened, list, { isIOS: ios })) {
@@ -573,8 +579,17 @@ export function useTapRecorder() {
       }
     }
     const kind = classifyMic(opened.label, { isIOS: ios })
+    // The mic really opened wants different processing from the one it was opened with (labels were
+    // not readable before permission, or the browser opened another input): open it again, same
+    // device, right constraints. Chrome does not reliably change echo cancellation on a live track.
+    const want = audioFor(kind)
+    if (JSON.stringify(want) !== JSON.stringify(audio) && opened.deviceId) {
+      dropStream(s)
+      s = await openStream(want, opened.deviceId)
+      opened = describeTrack(s.getAudioTracks()[0])
+    }
     openedMic.value = { ...opened, label: realMicLabel(opened.label), kind }
-    return s
+    return { stream: s, kind }
   }
 
   async function onDeviceChange() {
@@ -602,20 +617,24 @@ export function useTapRecorder() {
     try { navigator.mediaDevices.removeEventListener('devicechange', onDeviceChange) } catch { /* never added */ }
   }
 
-  async function start(deviceId = null, profileName = null, { preferredLabel = null } = {}) {
+  // `profileForMic(kind)` names a profile a mic of that kind must use (or null for `profileName`):
+  // the booth passes mic-guard forcedProfileFor, so a plug-in mic on a laptop records raw (cs #415·AN).
+  async function start(deviceId = null, profileName = null, { preferredLabel = null, profileForMic = null } = {}) {
     error.value = null
     micTrip.value = null
     // No profile named means "whatever this device should have" — see
     // resolveCaptureProfile above. A named one is still honoured exactly.
     const fallback = resolveCaptureProfile()
-    const dsp = CAPTURE_PROFILES[profileName] || CAPTURE_PROFILES[fallback]
-    profile.value = CAPTURE_PROFILES[profileName] ? profileName : fallback
-    const audio = {
-      ...dsp,
-      channelCount: 1,
-      sampleRate: 48000,
+    const asked = CAPTURE_PROFILES[profileName] ? profileName : fallback
+    const nameFor = (kind) => {
+      const forced = profileForMic ? profileForMic(kind) : null
+      return CAPTURE_PROFILES[forced] ? forced : asked
     }
-    stream = await openGuarded(audio, deviceId, preferredLabel)
+    const audioFor = (kind) => ({ ...CAPTURE_PROFILES[nameFor(kind)], channelCount: 1, sampleRate: 48000 })
+    const opened = await openGuarded(audioFor, deviceId, preferredLabel)
+    stream = opened.stream
+    profile.value = nameFor(opened.kind)
+    const dsp = CAPTURE_PROFILES[profile.value]
     watchMic(stream)
 
     const track = stream.getAudioTracks()[0]

@@ -651,14 +651,15 @@
             </div>
 
             <div class="setup-pick" role="radiogroup" aria-label="Phone?">
-              <label class="toggle-row">
+              <label v-if="forcedProfile !== 'pro'" class="toggle-row">
                 <input type="radio" name="setup" value="phone" v-model="captureProfile" />
                 <span><strong>Phone?</strong>
                   <small>Hold at comfortable reading distance so you can clearly see the phone screen. About the distance you hold the phone when texting. iPhone 16 or later for best results.</small></span>
               </label>
-              <label v-if="!forcedProfile" class="toggle-row">
+              <label v-if="forcedProfile !== 'phone'" class="toggle-row">
                 <input type="radio" name="setup" value="pro" v-model="captureProfile" />
-                <span><strong>Recording with a professional plugged-in mic</strong></span>
+                <span><strong>Recording with a professional plugged-in mic</strong>
+                  <small v-if="forcedProfile === 'pro'">Your plug-in mic is connected, so it records raw: no echo cancelling, noise suppression or auto gain.</small></span>
               </label>
             </div>
           </section>
@@ -780,7 +781,7 @@ import { useTapRecorder, resolveCaptureProfile } from '@/composables/useTapRecor
 import { autoAdvanceDue, takeIsSilent, fileTakeOnAdvance, fileTakeOnStop } from '@/composables/boothTakePolicy'
 import { againReopensFiledLine } from '@/composables/boothAgainTarget'
 import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice } from './recordist/booth-settings.js'
-import { realMics, classifyMic, isIOSDevice, currentDeviceClass, forcedProfileFor } from './recordist/mic-guard.js'
+import { realMics, classifyMic, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor } from './recordist/mic-guard.js'
 import { useRecordistQueue, DURABLE_TAKES_FEATURE } from '@/composables/useRecordistQueue'
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
@@ -902,10 +903,17 @@ const recommendedProfile = resolveCaptureProfile()
 // WebKit echoCancellation is what selects the voice audio unit): no remembered 'pro' and no radio
 // can put a phone on the raw tap. A laptop or desktop keeps the artist's choice, and #13·AO's guard
 // still makes a plug-in mic win there. boothClass also keys the server's quality baseline.
+// AND A PLUG-IN MIC ON A LAPTOP OR DESKTOP RECORDS RAW (cs #415·AN): with a wired mic connected the
+// guard always records on it, so the setup is 'pro' and the phone choice is not offered. Decided again
+// on the mic actually opened (recorder.start profileForMic), so it never rests on a remembered tick.
+// With a plug-in mic connected the guard records only on plug-in mics (cs #13·AO); micOptionBlocked
+// greys the rest out of the menu.
+const pluggedMicPresent = computed(() => realMics(recorder.devices.value, { isIOS: isIOSDevice() }).some(m => m.kind === 'wired'))
 const boothClass = currentDeviceClass()
-const forcedProfile = forcedProfileFor(boothClass)
-const captureProfile = ref(forcedProfile || recommendedProfile)
-watch(captureProfile, (p) => { if (forcedProfile && p !== forcedProfile) captureProfile.value = forcedProfile })
+const forcedProfile = computed(() => forcedProfileFor(boothClass, pluggedMicPresent.value ? 'wired' : null))
+const captureProfile = ref(forcedProfileFor(boothClass) || recommendedProfile)
+watch(captureProfile, (p) => { if (forcedProfile.value && p !== forcedProfile.value) captureProfile.value = forcedProfile.value })
+watch(forcedProfile, (f) => { if (f && captureProfile.value !== f) captureProfile.value = f })
 try { localStorage.removeItem('recordist.captureProfile') } catch { /* private mode */ }
 // The mic this take was read into, and how it was asked for — the take's
 // provenance row. The profile belongs in it: two takes of the same line under
@@ -930,10 +938,10 @@ function micLabel() {
     : null
   // class:<phone|plugged_in> keys the take to this speaker's own baseline for that kind of device
   // (services/voice-engine/take-quality-drift.cjs, cs #21·AO). Before the UA, so the 300-char cap never cuts it.
-  return [mic, `capture:${captureProfile.value}`, got, `class:${boothClass}`].filter(Boolean).join(' · ')
+  // The profile the track was really opened with (it can be forced by the mic, cs #415·AN).
+  const prof = recorder.profile.value || captureProfile.value
+  return [mic, `capture:${prof}`, got, `class:${boothClass}`].filter(Boolean).join(' · ')
 }
-// Which menu entries the guard rules out: with a plug-in mic connected, only plug-in mics (cs #13·AO).
-const pluggedMicPresent = computed(() => realMics(recorder.devices.value, { isIOS: isIOSDevice() }).some(m => m.kind === 'wired'))
 function micOptionBlocked(d) {
   return pluggedMicPresent.value && classifyMic(d.label, { isIOS: isIOSDevice() }) !== 'wired'
 }
@@ -2825,7 +2833,12 @@ function previousMicLabel() {
   return previousMicKey && previousMicKey.startsWith('label:') ? previousMicKey.slice(6) : null
 }
 async function openMic() {
-  await recorder.start(selectedDeviceId.value || null, captureProfile.value, { preferredLabel: previousMicLabel() })
+  await recorder.start(selectedDeviceId.value || null, captureProfile.value, {
+    preferredLabel: previousMicLabel(),
+    profileForMic: (kind) => forcedProfileFor(boothClass, kind),
+  })
+  // The setup on screen says what the mic was really opened with.
+  if (recorder.profile.value && captureProfile.value !== recorder.profile.value) captureProfile.value = recorder.profile.value
   const m = recorder.openedMic.value
   // The menu shows the mic really in use, so a hand-picked built-in visibly loses to the plug-in mic.
   if (m && m.deviceId && selectedDeviceId.value !== m.deviceId) selectedDeviceId.value = m.deviceId
@@ -3913,6 +3926,15 @@ function rememberBoothSettings() {
 // Saved on every change rather than on leave: the booth is closed by shutting a
 // laptop lid at least as often as by navigating away.
 watch([captureProfile, autoAdvance, showRecorded, maxSeed], rememberBoothSettings)
+
+// THE MENU NAMES A MIC BEFORE START (cs #415·AN): with nothing picked the select was blank, so
+// the artist could not see which mic the booth would use. Show the guard's own choice; it is the
+// same mic Start would open (a wired one whenever one is connected).
+watch(() => recorder.devices.value, (list) => {
+  if (selectedDeviceId.value || !list || !list.length) return
+  const pick = chooseBoothMic(list, { preferredLabel: previousMicLabel(), isIOS: isIOSDevice() })
+  if (pick && pick.deviceId) selectedDeviceId.value = pick.deviceId
+}, { deep: true, immediate: true })
 
 // WHICH MIC, once the browser will say. Labels only exist after permission, so
 // this runs again when the list refreshes rather than only once.
