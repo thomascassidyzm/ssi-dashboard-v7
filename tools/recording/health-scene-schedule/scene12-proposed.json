@@ -1,0 +1,1381 @@
+{
+ "scene": 12,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene3-proposed.json",
+  "scene4-proposed.json",
+  "scene9-proposed.json",
+  "scene10-proposed.json",
+  "scene11-proposed.json"
+ ],
+ "practisedSpeaker": "Nyrs Rhys",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC12-F01-S05",
+   "text": "The Welsh says 'Mrs Hughes' but the English says 'Mr Hughes'. Built as 'Mrs Hughes' (the name is left out of the builds); should the English say 'Mrs Hughes'?"
+  },
+  {
+   "kind": "pod-text",
+   "line": "SC12-F03-S04",
+   "text": "Gwen's line (not practised): the Welsh says 'fy ngŵr i' (my husband) but the English says 'My wife'. Should the English say 'My husband'?"
+  },
+  {
+   "kind": "other",
+   "line": "SC12-F03-S03",
+   "text": "111 and 999 are in figures in the pod, so they are left out of the builds; the rest of each sentence is built."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "12.01",
+   "line": "SC12-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dyma'ch moddion chi i fynd adra.",
+   "en": "Here's your medicine to go home with.",
+   "builds": [
+    {
+     "id": "12.01a",
+     "cy": "Dyma'ch moddion chi i fynd adra",
+     "en": "Here's your medicine to go home with",
+     "pieces": [
+      {
+       "cy": "dyma",
+       "en": "here's",
+       "intro": "The Welsh for here's is dyma. Dyma.",
+       "revisitOf": "3.02a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'Dyma'ch'"
+      },
+      {
+       "cy": "moddion chi",
+       "en": "medicine",
+       "note": "the chi goes with eich, as 'siart chi' (scene 11)",
+       "intro": "The Welsh for medicine is moddion chi. Moddion chi."
+      },
+      {
+       "cy": "i fynd",
+       "en": "to go",
+       "intro": "The Welsh for to go is i fynd. I fynd.",
+       "revisitOf": "11.05c",
+       "revisitScene": 11
+      },
+      {
+       "cy": "adra",
+       "en": "home",
+       "intro": "The Welsh for home is adra. Adra.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
+      }
+     ],
+     "chains": [
+      "here's your",
+      "here's your medicine",
+      "here's your medicine, to go",
+      "here's your medicine to go home with"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'medicine' (pod 'medication'): moddion is medicine.",
+    "'i fynd adra' is 'to go home'; the chain says 'to go home with', as natural English."
+   ]
+  },
+  {
+   "id": "12.02",
+   "line": "SC12-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Un yn y bore, un gyda'r nos, efo bwyd.",
+   "en": "One in the morning, one at night, with food.",
+   "builds": [
+    {
+     "id": "12.02a",
+     "cy": "Un yn y bore, un gyda'r nos, efo bwyd",
+     "en": "One in the morning, one at night, with food",
+     "pieces": [
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un."
+      },
+      {
+       "cy": "yn y bore",
+       "en": "in the morning",
+       "intro": "The Welsh for in the morning is yn y bore. Yn y bore.",
+       "revisitOf": "11.12c",
+       "revisitScene": 11
+      },
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un."
+      },
+      {
+       "cy": "gyda'r nos",
+       "en": "at night",
+       "note": "'in the night' is 'yn y nos' (scene 11)",
+       "intro": "The Welsh for at night is gyda'r nos. Gyda'r nos."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "bwyd",
+       "en": "food",
+       "intro": "The Welsh for food is bwyd. Bwyd."
+      }
+     ],
+     "chains": [
+      "one in the morning",
+      "one in the morning, one",
+      "one in the morning, one at night",
+      "one in the morning, one at night, with",
+      "one in the morning, one at night, with food"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "12.03",
+   "line": "SC12-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi ddaw'ch llythyr dilynol chi drwy'r post.",
+   "en": "Your follow-up letter will come through the post.",
+   "builds": [
+    {
+     "id": "12.03a",
+     "cy": "Mi ddaw'ch llythyr dilynol chi drwy'r post",
+     "en": "Your follow-up letter will come through the post",
+     "pieces": [
+      {
+       "cy": "mi ddaw",
+       "en": "will come",
+       "note": "contains its trigger: mi softens daw; 'mi ddaw rhywun' (scene 11) cut short",
+       "intro": "The Welsh for will come is mi ddaw. Mi ddaw."
+      },
+      {
+       "cy": "eich llythyr dilynol chi",
+       "en": "your follow-up letter",
+       "note": "kept whole: eich … chi wraps round it; said 'ddaw'ch'",
+       "intro": "The Welsh for your follow-up letter is eich llythyr dilynol chi. Eich llythyr dilynol chi."
+      },
+      {
+       "cy": "drwy",
+       "en": "through",
+       "intro": "The Welsh for through is drwy. Drwy.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "y post",
+       "en": "the post",
+       "note": "said 'drwy'r post'",
+       "intro": "The Welsh for the post is y post. Y post."
+      }
+     ],
+     "chains": [
+      "your follow-up letter will come",
+      "your follow-up letter will come through",
+      "your follow-up letter will come through the post"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'through the post' (pod 'in the post'): drwy is through."
+   ]
+  },
+  {
+   "id": "12.04",
+   "line": "SC12-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Unrhyw gwestiynau cyn i chi fynd?",
+   "en": "Any questions before you go?",
+   "builds": [
+    {
+     "id": "12.04a",
+     "cy": "Unrhyw gwestiynau cyn i chi fynd",
+     "en": "Any questions before you go",
+     "pieces": [
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "gwestiynau",
+       "en": "questions",
+       "introCy": "cwestiynau",
+       "note": "met as 'gwestiynau' after unrhyw; introduced unmutated",
+       "intro": "The Welsh for questions is cwestiynau. Cwestiynau."
+      },
+      {
+       "cy": "cyn i chi",
+       "en": "before you",
+       "note": "the twin of 'cyn i mi' (scene 10)",
+       "intro": "The Welsh for before you is cyn i chi. Cyn i chi."
+      },
+      {
+       "cy": "fynd",
+       "en": "go",
+       "introCy": "mynd",
+       "intro": "The Welsh for go is mynd. Mynd.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3,
+       "note": "said 'fynd' after 'i chi'"
+      }
+     ],
+     "chains": [
+      "any questions",
+      "any questions before you",
+      "any questions before you go"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "12.05",
+   "line": "SC12-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Perffaith.",
+   "en": "Perfect.",
+   "builds": [
+    {
+     "id": "12.05a",
+     "cy": "Perffaith",
+     "en": "Perfect",
+     "pieces": [
+      {
+       "cy": "perffaith",
+       "en": "perfect",
+       "intro": "The Welsh for perfect is perffaith. Perffaith.",
+       "revisitOf": "3.05a",
+       "revisitScene": 3
+      }
+     ],
+     "chains": [],
+     "duplicateOf": "3.05a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Word for word scene 3's 3.05: a revisit."
+   ]
+  },
+  {
+   "id": "12.06",
+   "line": "SC12-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ac mi ddaw'r nyrs ardal ddydd Iau i tsiecio'r rhwymyn — does dim angen i chi wneud dim byd, mi ddaw hi i'r tŷ.",
+   "en": "And the district nurse will come on Thursday to check the dressing, you don't need to do anything, she'll come to the house.",
+   "builds": [
+    {
+     "id": "12.06a",
+     "cy": "mi ddaw'r nyrs ardal ddydd Iau i tsiecio'r rhwymyn",
+     "en": "the district nurse will come on Thursday to check the dressing",
+     "pieces": [
+      {
+       "cy": "mi ddaw",
+       "en": "will come",
+       "note": "contains its trigger: mi softens daw; 'mi ddaw rhywun' (scene 11) cut short",
+       "intro": "The Welsh for will come is mi ddaw. Mi ddaw."
+      },
+      {
+       "cy": "y nyrs ardal",
+       "en": "the district nurse",
+       "note": "said 'ddaw'r nyrs ardal'",
+       "intro": "The Welsh for the district nurse is y nyrs ardal. Y nyrs ardal."
+      },
+      {
+       "cy": "ddydd Iau",
+       "en": "on Thursday",
+       "introCy": "dydd Iau",
+       "note": "met softened ('on' a day); introduced unmutated",
+       "intro": "The Welsh for on Thursday is dydd Iau. Dydd Iau."
+      },
+      {
+       "cy": "i tsiecio",
+       "en": "to check",
+       "note": "scene 4's tsiecio (check) after i",
+       "intro": "The Welsh for to check is i tsiecio. I tsiecio."
+      },
+      {
+       "cy": "y rhwymyn",
+       "en": "the dressing",
+       "note": "said 'tsiecio'r rhwymyn'",
+       "intro": "The Welsh for the dressing is y rhwymyn. Y rhwymyn."
+      }
+     ],
+     "chains": [
+      "the district nurse will come",
+      "the district nurse will come on Thursday",
+      "the district nurse will come on Thursday to check",
+      "the district nurse will come on Thursday to check the dressing"
+     ]
+    },
+    {
+     "id": "12.06b",
+     "cy": "does dim angen i chi wneud dim byd",
+     "en": "you don't need to do anything",
+     "pieces": [
+      {
+       "cy": "does dim angen i chi",
+       "en": "you don't need",
+       "note": "kept whole: scene 10's 'dim angen' (no need) with 'does' and 'i chi'",
+       "intro": "The Welsh for you don't need is does dim angen i chi. Does dim angen i chi."
+      },
+      {
+       "cy": "wneud",
+       "en": "do",
+       "introCy": "gwneud",
+       "note": "met as 'wneud' after 'i chi'; introduced unmutated",
+       "intro": "The Welsh for do is gwneud. Gwneud."
+      },
+      {
+       "cy": "dim byd",
+       "en": "nothing",
+       "intro": "The Welsh for nothing is dim byd. Dim byd.",
+       "revisitOf": "4.09a",
+       "revisitScene": 4,
+       "note": "the chain says 'anything', after a negative"
+      }
+     ],
+     "chains": [
+      "you don't need to do",
+      "you don't need to do anything"
+     ]
+    },
+    {
+     "id": "12.06c",
+     "cy": "mi ddaw hi i'r tŷ",
+     "en": "she'll come to the house",
+     "pieces": [
+      {
+       "cy": "mi ddaw",
+       "en": "will come",
+       "note": "contains its trigger: mi softens daw; 'mi ddaw rhywun' (scene 11) cut short",
+       "intro": "The Welsh for will come is mi ddaw. Mi ddaw."
+      },
+      {
+       "cy": "hi",
+       "en": "she",
+       "intro": "The Welsh for she is hi. Hi."
+      },
+      {
+       "cy": "i'r tŷ",
+       "en": "to the house",
+       "intro": "The Welsh for to the house is i'r tŷ. I'r tŷ."
+      }
+     ],
+     "chains": [
+      "she'll come",
+      "she'll come to the house"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds at the dash and the comma.",
+    "'Ac' (and) is left out of the first build: the chain would start 'and will come'.",
+    "English 'will come' (pod 'will call') and 'she'll come' (pod 'she'll just come'): no 'jesd' in the Welsh."
+   ]
+  },
+  {
+   "id": "12.07",
+   "line": "SC12-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Reit 'ta, Mrs Hughes — cymrwch ofal ohonoch chi'ch hun.",
+   "en": "Right then, Mrs Hughes, take care of yourself.",
+   "builds": [
+    {
+     "id": "12.07a",
+     "cy": "Reit 'ta",
+     "en": "Right then",
+     "pieces": [
+      {
+       "cy": "reit 'ta",
+       "en": "right then",
+       "intro": "The Welsh for right then is reit 'ta. Reit 'ta.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "12.07b",
+     "cy": "cymrwch ofal ohonoch chi'ch hun",
+     "en": "take care of yourself",
+     "pieces": [
+      {
+       "cy": "cymrwch ofal ohonoch chi'ch hun",
+       "en": "take care of yourself",
+       "note": "kept whole: an idiom; 'cymrwch' stays inside it, as 'cymrwch eich amser' (scene 9)",
+       "intro": "The Welsh for take care of yourself is cymrwch ofal ohonoch chi'ch hun. Cymrwch ofal ohonoch chi'ch hun."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "The name 'Mrs Hughes' is left out of the builds.",
+    "2 builds either side of the name."
+   ]
+  },
+  {
+   "id": "12.08",
+   "line": "SC12-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "A dim cario dim byd trwm am bythefnos.",
+   "en": "And no carrying anything heavy for two weeks.",
+   "builds": [
+    {
+     "id": "12.08a",
+     "cy": "A dim cario dim byd trwm am bythefnos",
+     "en": "And no carrying anything heavy for two weeks",
+     "pieces": [
+      {
+       "cy": "a",
+       "en": "and",
+       "introCy": "ac",
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3,
+       "note": "'a' before a consonant"
+      },
+      {
+       "cy": "dim cario",
+       "en": "no carrying",
+       "note": "kept whole like 'dim gorwneud hi' (scene 9)",
+       "intro": "The Welsh for no carrying is dim cario. Dim cario."
+      },
+      {
+       "cy": "dim byd",
+       "en": "nothing",
+       "intro": "The Welsh for nothing is dim byd. Dim byd.",
+       "revisitOf": "4.09a",
+       "revisitScene": 4,
+       "note": "the chain says 'anything', after a negative"
+      },
+      {
+       "cy": "trwm",
+       "en": "heavy",
+       "intro": "The Welsh for heavy is trwm. Trwm."
+      },
+      {
+       "cy": "am bythefnos",
+       "en": "for two weeks",
+       "note": "contains its trigger: am softens pythefnos",
+       "intro": "The Welsh for for two weeks is am bythefnos. Am bythefnos."
+      }
+     ],
+     "chains": [
+      "and no carrying",
+      "and no carrying anything",
+      "and no carrying anything heavy",
+      "and no carrying anything heavy for two weeks"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "12.09",
+   "line": "SC12-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dyma'ch moddion chi.",
+   "en": "Here's your medicine.",
+   "builds": [
+    {
+     "id": "12.09a",
+     "cy": "Dyma'ch moddion chi",
+     "en": "Here's your medicine",
+     "pieces": [
+      {
+       "cy": "dyma",
+       "en": "here's",
+       "intro": "The Welsh for here's is dyma. Dyma.",
+       "revisitOf": "3.02a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'Dyma'ch'"
+      },
+      {
+       "cy": "moddion chi",
+       "en": "medicine",
+       "note": "the chi goes with eich, as 'siart chi' (scene 11)",
+       "intro": "The Welsh for medicine is moddion chi. Moddion chi."
+      }
+     ],
+     "chains": [
+      "here's your",
+      "here's your medicine"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "12.10",
+   "line": "SC12-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Un yn y bore, un gyda'r nos, efo bwyd.",
+   "en": "One in the morning, one at night, with food.",
+   "builds": [
+    {
+     "id": "12.10a",
+     "cy": "Un yn y bore, un gyda'r nos, efo bwyd",
+     "en": "One in the morning, one at night, with food",
+     "pieces": [
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un."
+      },
+      {
+       "cy": "yn y bore",
+       "en": "in the morning",
+       "intro": "The Welsh for in the morning is yn y bore. Yn y bore.",
+       "revisitOf": "11.12c",
+       "revisitScene": 11
+      },
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un."
+      },
+      {
+       "cy": "gyda'r nos",
+       "en": "at night",
+       "note": "'in the night' is 'yn y nos' (scene 11)",
+       "intro": "The Welsh for at night is gyda'r nos. Gyda'r nos."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "bwyd",
+       "en": "food",
+       "intro": "The Welsh for food is bwyd. Bwyd."
+      }
+     ],
+     "chains": [
+      "one in the morning",
+      "one in the morning, one",
+      "one in the morning, one at night",
+      "one in the morning, one at night, with",
+      "one in the morning, one at night, with food"
+     ],
+     "duplicateOf": "12.02a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Word for word 12.02: a revisit."
+   ]
+  },
+  {
+   "id": "12.11",
+   "line": "SC12-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Unrhyw gwestiynau?",
+   "en": "Any questions?",
+   "builds": [
+    {
+     "id": "12.11a",
+     "cy": "Unrhyw gwestiynau",
+     "en": "Any questions",
+     "pieces": [
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "gwestiynau",
+       "en": "questions",
+       "introCy": "cwestiynau",
+       "note": "met as 'gwestiynau' after unrhyw; introduced unmutated",
+       "intro": "The Welsh for questions is cwestiynau. Cwestiynau."
+      }
+     ],
+     "chains": [
+      "any questions"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "12.12",
+   "line": "SC12-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Os anghofiwch chi, cymrwch yr un nesa ar yr amser arferol.",
+   "en": "If you forget, take the next one at the usual time.",
+   "builds": [
+    {
+     "id": "12.12a",
+     "cy": "Os anghofiwch chi",
+     "en": "If you forget",
+     "pieces": [
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "anghofiwch chi",
+       "en": "you forget",
+       "note": "the 'os' form of anghofio (forget)",
+       "intro": "The Welsh for you forget is anghofiwch chi. Anghofiwch chi."
+      }
+     ],
+     "chains": [
+      "if you forget"
+     ]
+    },
+    {
+     "id": "12.12b",
+     "cy": "cymrwch yr un nesa ar yr amser arferol",
+     "en": "take the next one at the usual time",
+     "pieces": [
+      {
+       "cy": "cymrwch yr un nesa",
+       "en": "take the next one",
+       "note": "kept whole: 'take' alone is cymryd (scene 3)",
+       "intro": "The Welsh for take the next one is cymrwch yr un nesa. Cymrwch yr un nesa."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2,
+       "note": "the chain says 'at'"
+      },
+      {
+       "cy": "yr amser arferol",
+       "en": "the usual time",
+       "note": "kept whole: scene 3's amser (time) with arferol (usual)",
+       "intro": "The Welsh for the usual time is yr amser arferol. Yr amser arferol."
+      }
+     ],
+     "chains": [
+      "take the next one at",
+      "take the next one at the usual time"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "English 'the usual time' (pod 'the normal time'): arferol is usual; normal (scene 11) is normal."
+   ]
+  },
+  {
+   "id": "12.13",
+   "line": "SC12-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Peidiwch byth â dyblu.",
+   "en": "Never double up.",
+   "builds": [
+    {
+     "id": "12.13a",
+     "cy": "Peidiwch byth â dyblu",
+     "en": "Never double up",
+     "pieces": [
+      {
+       "cy": "peidiwch byth â",
+       "en": "never",
+       "note": "kept whole: scene 4's 'peidiwch â' (don't) with byth (ever) inside it",
+       "intro": "The Welsh for never is peidiwch byth â. Peidiwch byth â."
+      },
+      {
+       "cy": "dyblu",
+       "en": "double up",
+       "intro": "The Welsh for double up is dyblu. Dyblu."
+      }
+     ],
+     "chains": [
+      "never double up"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "12.14",
+   "line": "SC12-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae 'na daflen yn y bocs sy'n deud yr un peth.",
+   "en": "There's a leaflet in the box that says the same.",
+   "builds": [
+    {
+     "id": "12.14a",
+     "cy": "Mae 'na daflen yn y bocs sy'n deud yr un peth",
+     "en": "There's a leaflet in the box that says the same",
+     "pieces": [
+      {
+       "cy": "mae 'na",
+       "en": "there's",
+       "intro": "The Welsh for there's is mae 'na. Mae 'na.",
+       "revisitOf": "t10b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "daflen",
+       "en": "a leaflet",
+       "introCy": "taflen",
+       "note": "met as 'daflen' after 'mae 'na'; introduced unmutated",
+       "intro": "The Welsh for a leaflet is taflen. Taflen."
+      },
+      {
+       "cy": "yn y bocs",
+       "en": "in the box",
+       "intro": "The Welsh for in the box is yn y bocs. Yn y bocs."
+      },
+      {
+       "cy": "sy'n deud",
+       "en": "that says",
+       "note": "scene 1's deud (say) after sy'n",
+       "intro": "The Welsh for that says is sy'n deud. Sy'n deud."
+      },
+      {
+       "cy": "yr un peth",
+       "en": "the same",
+       "intro": "The Welsh for the same is yr un peth. Yr un peth."
+      }
+     ],
+     "chains": [
+      "there's a leaflet",
+      "there's a leaflet in the box",
+      "there's a leaflet in the box that says",
+      "there's a leaflet in the box that says the same"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'leaflet' all through the scene (pod 'leaflet' here, 'sheet' later): taflen is a leaflet."
+   ]
+  },
+  {
+   "id": "12.15",
+   "line": "SC12-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Da iawn.",
+   "en": "Very good.",
+   "builds": [
+    {
+     "id": "12.15a",
+     "cy": "Da iawn",
+     "en": "Very good",
+     "pieces": [
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "very good"
+     ],
+     "duplicateOf": "s06",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Word for word scene 9's 9.04: a revisit."
+   ]
+  },
+  {
+   "id": "12.16",
+   "line": "SC12-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ac mi ddaw'r llythyr dilynol drwy'r post — ffoniwch ni os nad ydy o yma o fewn pythefnos.",
+   "en": "And the follow-up letter will come through the post, phone us if it's not here within two weeks.",
+   "builds": [
+    {
+     "id": "12.16a",
+     "cy": "mi ddaw'r llythyr dilynol drwy'r post",
+     "en": "the follow-up letter will come through the post",
+     "pieces": [
+      {
+       "cy": "mi ddaw",
+       "en": "will come",
+       "note": "contains its trigger: mi softens daw; 'mi ddaw rhywun' (scene 11) cut short",
+       "intro": "The Welsh for will come is mi ddaw. Mi ddaw."
+      },
+      {
+       "cy": "y llythyr dilynol",
+       "en": "the follow-up letter",
+       "note": "said 'ddaw'r llythyr dilynol'",
+       "intro": "The Welsh for the follow-up letter is y llythyr dilynol. Y llythyr dilynol."
+      },
+      {
+       "cy": "drwy",
+       "en": "through",
+       "intro": "The Welsh for through is drwy. Drwy.",
+       "revisitOf": "3.03a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "y post",
+       "en": "the post",
+       "note": "said 'drwy'r post'",
+       "intro": "The Welsh for the post is y post. Y post."
+      }
+     ],
+     "chains": [
+      "the follow-up letter will come",
+      "the follow-up letter will come through",
+      "the follow-up letter will come through the post"
+     ]
+    },
+    {
+     "id": "12.16b",
+     "cy": "ffoniwch ni os nad ydy o yma o fewn pythefnos",
+     "en": "phone us if it's not here within two weeks",
+     "pieces": [
+      {
+       "cy": "ffoniwch",
+       "en": "phone",
+       "note": "'ring' is canwch, for the bell (scene 3); ffoniwch is to phone",
+       "intro": "The Welsh for phone is ffoniwch. Ffoniwch."
+      },
+      {
+       "cy": "ni",
+       "en": "us",
+       "intro": "The Welsh for us is ni. Ni.",
+       "revisitOf": "3.02b",
+       "revisitScene": 3
+      },
+      {
+       "cy": "os nad ydy o",
+       "en": "if not",
+       "intro": "The Welsh for if not is os nad ydy o. Os nad ydy o.",
+       "revisitOf": "s02a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yma",
+       "en": "here",
+       "intro": "The Welsh for here is yma. Yma.",
+       "revisitOf": "s34",
+       "revisitScene": 1
+      },
+      {
+       "cy": "o fewn pythefnos",
+       "en": "within two weeks",
+       "intro": "The Welsh for within two weeks is o fewn pythefnos. O fewn pythefnos."
+      }
+     ],
+     "chains": [
+      "phone us",
+      "phone us if it's not",
+      "phone us if it's not here",
+      "phone us if it's not here within two weeks"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'Ac' (and) is left out of the first build, as in 12.06.",
+    "English 'phone us' (pod 'ring us')."
+   ]
+  },
+  {
+   "id": "12.17",
+   "line": "SC12-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dyma'ch moddion chi a'ch taflen ryddhau.",
+   "en": "Here's your medicine and your discharge leaflet.",
+   "builds": [
+    {
+     "id": "12.17a",
+     "cy": "Dyma'ch moddion chi a'ch taflen ryddhau",
+     "en": "Here's your medicine and your discharge leaflet",
+     "pieces": [
+      {
+       "cy": "dyma",
+       "en": "here's",
+       "intro": "The Welsh for here's is dyma. Dyma.",
+       "revisitOf": "3.02a",
+       "revisitScene": 3
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'Dyma'ch'"
+      },
+      {
+       "cy": "moddion chi",
+       "en": "medicine",
+       "note": "the chi goes with eich, as 'siart chi' (scene 11)",
+       "intro": "The Welsh for medicine is moddion chi. Moddion chi."
+      },
+      {
+       "cy": "a",
+       "en": "and",
+       "introCy": "ac",
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3,
+       "note": "said 'a'ch'"
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'a'ch'"
+      },
+      {
+       "cy": "taflen ryddhau",
+       "en": "discharge leaflet",
+       "note": "taflen (leaflet) with rhyddhau (release), softened after it",
+       "intro": "The Welsh for discharge leaflet is taflen ryddhau. Taflen ryddhau."
+      }
+     ],
+     "chains": [
+      "here's your",
+      "here's your medicine",
+      "here's your medicine and",
+      "here's your medicine and your",
+      "here's your medicine and your discharge leaflet"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'discharge leaflet' (pod 'discharge sheet')."
+   ]
+  },
+  {
+   "id": "12.18",
+   "line": "SC12-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Unrhyw gwestiynau cyn i chi fynd?",
+   "en": "Any questions before you go?",
+   "builds": [
+    {
+     "id": "12.18a",
+     "cy": "Unrhyw gwestiynau cyn i chi fynd",
+     "en": "Any questions before you go",
+     "pieces": [
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "gwestiynau",
+       "en": "questions",
+       "introCy": "cwestiynau",
+       "note": "met as 'gwestiynau' after unrhyw; introduced unmutated",
+       "intro": "The Welsh for questions is cwestiynau. Cwestiynau."
+      },
+      {
+       "cy": "cyn i chi",
+       "en": "before you",
+       "note": "the twin of 'cyn i mi' (scene 10)",
+       "intro": "The Welsh for before you is cyn i chi. Cyn i chi."
+      },
+      {
+       "cy": "fynd",
+       "en": "go",
+       "introCy": "mynd",
+       "intro": "The Welsh for go is mynd. Mynd.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3,
+       "note": "said 'fynd' after 'i chi'"
+      }
+     ],
+     "chains": [
+      "any questions",
+      "any questions before you",
+      "any questions before you go"
+     ],
+     "duplicateOf": "12.04a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Word for word 12.04: a revisit."
+   ]
+  },
+  {
+   "id": "12.19",
+   "line": "SC12-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae'r cwbl ar y daflen 'ma, ylwch.",
+   "en": "It's all on this leaflet, look.",
+   "builds": [
+    {
+     "id": "12.19a",
+     "cy": "Mae'r cwbl ar y daflen 'ma, ylwch",
+     "en": "It's all on this leaflet, look",
+     "pieces": [
+      {
+       "cy": "mae'r cwbl",
+       "en": "it's all",
+       "note": "kept whole: scene 11's 'y cwbl' (all) with mae",
+       "intro": "The Welsh for it's all is mae'r cwbl. Mae'r cwbl."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "y daflen 'ma",
+       "en": "this leaflet",
+       "note": "contains its trigger: y softens taflen",
+       "intro": "The Welsh for this leaflet is y daflen 'ma. Y daflen 'ma."
+      },
+      {
+       "cy": "ylwch",
+       "en": "look",
+       "intro": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "it's all on",
+      "it's all on this leaflet",
+      "it's all on this leaflet, look"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'leaflet' (pod 'sheet')."
+   ]
+  },
+  {
+   "id": "12.20",
+   "line": "SC12-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae rhif y ward yn fan'ma, eich meddyg teulu chi, a 111 y tu allan i oriau.",
+   "en": "The ward number's right here, your GP, and 111 for out of hours.",
+   "builds": [
+    {
+     "id": "12.20a",
+     "cy": "Mae rhif y ward yn fan'ma",
+     "en": "The ward number's right here",
+     "pieces": [
+      {
+       "cy": "mae rhif y ward",
+       "en": "the ward number is",
+       "note": "kept whole like 'mae'r staff nos' (scene 11)",
+       "intro": "The Welsh for the ward number is is mae rhif y ward. Mae rhif y ward."
+      },
+      {
+       "cy": "yn fan'ma",
+       "en": "right here",
+       "note": "'here' alone is yma (scene 1); fan'ma is the spot pointed at, the twin of fan'na",
+       "intro": "The Welsh for right here is yn fan'ma. Yn fan'ma."
+      }
+     ],
+     "chains": [
+      "the ward number's right here"
+     ]
+    },
+    {
+     "id": "12.20b",
+     "cy": "eich meddyg teulu chi",
+     "en": "your GP",
+     "pieces": [
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "meddyg teulu chi",
+       "en": "GP",
+       "note": "the chi goes with eich",
+       "intro": "The Welsh for GP is meddyg teulu chi. Meddyg teulu chi."
+      }
+     ],
+     "chains": [
+      "your GP"
+     ]
+    },
+    {
+     "id": "12.20c",
+     "cy": "y tu allan i oriau",
+     "en": "out of hours",
+     "pieces": [
+      {
+       "cy": "y tu allan i oriau",
+       "en": "out of hours",
+       "note": "kept whole: a set phrase; contains its trigger",
+       "intro": "The Welsh for out of hours is y tu allan i oriau. Y tu allan i oriau."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "3 builds at the commas.",
+    "'a 111' is left out of the builds: the number is in figures (see the flag)."
+   ]
+  },
+  {
+   "id": "12.21",
+   "line": "SC12-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Os ydy hi'n boen yn y frest neu os fedrwch chi ddim anadlu, 999 amdani — dim oedi.",
+   "en": "If it's chest pain or you can't breathe, it's 999, no hesitating.",
+   "builds": [
+    {
+     "id": "12.21a",
+     "cy": "Os ydy hi'n boen yn y frest",
+     "en": "If it's chest pain",
+     "pieces": [
+      {
+       "cy": "os ydy hi",
+       "en": "if it's",
+       "note": "kept whole: 'it's' alone is 'mae o' (scene 3)",
+       "intro": "The Welsh for if it's is os ydy hi. Os ydy hi."
+      },
+      {
+       "cy": "yn boen yn y frest",
+       "en": "chest pain",
+       "note": "kept whole; contains its trigger: yn softens poen, y softens brest",
+       "intro": "The Welsh for chest pain is yn boen yn y frest. Yn boen yn y frest."
+      }
+     ],
+     "chains": [
+      "if it's chest pain"
+     ]
+    },
+    {
+     "id": "12.21b",
+     "cy": "neu os fedrwch chi ddim anadlu",
+     "en": "or if you can't breathe",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu.",
+       "revisitOf": "3.15b",
+       "revisitScene": 3
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "fedrwch chi ddim",
+       "en": "you can't",
+       "intro": "The Welsh for you can't is fedrwch chi ddim. Fedrwch chi ddim.",
+       "revisitOf": "3.17b",
+       "revisitScene": 3
+      },
+      {
+       "cy": "anadlu",
+       "en": "breathe",
+       "intro": "The Welsh for breathe is anadlu. Anadlu."
+      }
+     ],
+     "chains": [
+      "or if",
+      "or if you can't",
+      "or if you can't breathe"
+     ]
+    },
+    {
+     "id": "12.21c",
+     "cy": "dim oedi",
+     "en": "no hesitating",
+     "pieces": [
+      {
+       "cy": "dim oedi",
+       "en": "no hesitating",
+       "note": "kept whole like 'dim angen' (no need)",
+       "intro": "The Welsh for no hesitating is dim oedi. Dim oedi."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "3 builds.",
+    "'999 amdani' is left out of the builds: the number is in figures (see the flag)."
+   ]
+  },
+  {
+   "id": "12.22",
+   "line": "SC12-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Rhowch y daflen yn rhywle y gwelwch chi'ch dau hi.",
+   "en": "Put the leaflet somewhere you'll both see it.",
+   "builds": [
+    {
+     "id": "12.22a",
+     "cy": "Rhowch y daflen yn rhywle y gwelwch chi'ch dau hi",
+     "en": "Put the leaflet somewhere you'll both see it",
+     "pieces": [
+      {
+       "cy": "rhowch y daflen",
+       "en": "put the leaflet",
+       "note": "kept whole: 'put' alone is rhoi (scene 11); contains its trigger",
+       "intro": "The Welsh for put the leaflet is rhowch y daflen. Rhowch y daflen."
+      },
+      {
+       "cy": "yn rhywle",
+       "en": "somewhere",
+       "intro": "The Welsh for somewhere is yn rhywle. Yn rhywle."
+      },
+      {
+       "cy": "y gwelwch chi'ch dau hi",
+       "en": "you'll both see it",
+       "note": "kept whole: 'chi'ch dau' is 'you two'",
+       "intro": "The Welsh for you'll both see it is y gwelwch chi'ch dau hi. Y gwelwch chi'ch dau hi."
+      }
+     ],
+     "chains": [
+      "put the leaflet somewhere",
+      "put the leaflet somewhere you'll both see it"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'leaflet' (pod 'sheet')."
+   ]
+  },
+  {
+   "id": "12.23",
+   "line": "SC12-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ac rydach chi wedi gneud yn dda iawn — ffwrdd â chi adra rŵan.",
+   "en": "And you've done very well, off you go home now.",
+   "builds": [
+    {
+     "id": "12.23a",
+     "cy": "Ac rydach chi wedi gneud yn dda iawn",
+     "en": "And you've done very well",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
+      },
+      {
+       "cy": "rydach chi wedi gneud",
+       "en": "you've done",
+       "note": "kept whole; 'gneud' as the pod has it (spoken)",
+       "intro": "The Welsh for you've done is rydach chi wedi gneud. Rydach chi wedi gneud."
+      },
+      {
+       "cy": "yn dda",
+       "en": "well",
+       "note": "da (good) softened after yn",
+       "intro": "The Welsh for well is yn dda. Yn dda."
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "and you've done",
+      "and you've done well",
+      "and you've done very well"
+     ]
+    },
+    {
+     "id": "12.23b",
+     "cy": "ffwrdd â chi adra rŵan",
+     "en": "off you go home now",
+     "pieces": [
+      {
+       "cy": "ffwrdd â chi",
+       "en": "off you go",
+       "note": "the twin of scene 9's 'ffwrdd â ni' (off we go)",
+       "intro": "The Welsh for off you go is ffwrdd â chi. Ffwrdd â chi."
+      },
+      {
+       "cy": "adra",
+       "en": "home",
+       "intro": "The Welsh for home is adra. Adra.",
+       "revisitOf": "3.04b",
+       "revisitScene": 3
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "off you go home",
+      "off you go home now"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  }
+ ]
+}
