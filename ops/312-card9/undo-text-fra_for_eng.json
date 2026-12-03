@@ -1,0 +1,63 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "id": "74fe5a6e-6665-4bc2-938d-dc4c78b380e7",
+   "set": {
+    "components": [
+     {
+      "known": "until",
+      "target": "avant"
+     },
+     {
+      "known": "after",
+      "target": "qu'"
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0251L03C02",
+   "set": {
+    "known_text": "after",
+    "known_audio_id": "c5692e41-e21b-47b7-8957-1fc34841c957"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0251L03C01",
+   "set": {
+    "known_text": "until",
+    "known_audio_id": "89c224bd-50a4-4242-800d-e0098f9b7139"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0251L03U05",
+   "set": {
+    "known_text": "I'm going to wait until after we finish this conversation",
+    "target_text": "je vais attendre avant qu'on finisse cette conversation",
+    "known_audio_id": "e984b967-94f0-4f7d-9c7f-1239cd58167d",
+    "target1_audio_id": "7797b600-508c-45fc-ba7a-23c6fbdb608f",
+    "target2_audio_id": "ca754330-3ba7-4e52-84e5-3c2c45355e33"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0251L03B03",
+   "set": {
+    "known_text": "I'll wait until after we finish",
+    "target_text": "je vais attendre avant qu'on finisse",
+    "known_audio_id": "57604105-b2e7-413a-bb3b-e1362011c08f",
+    "target1_audio_id": "0314c0ef-0cf5-4b19-8701-a565a3519da3",
+    "target2_audio_id": "f50975c5-ae04-4227-a03d-3064b9190842"
+   },
+   "restore": true
+  }
+ ],
+ "event_id": "f1e0ec81-6826-4f49-8775-91e67c05a3df"
+}

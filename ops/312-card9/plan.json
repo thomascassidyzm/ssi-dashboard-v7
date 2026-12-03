@@ -1,0 +1,222 @@
+{
+ "job": "#312·AO",
+ "ruling": "Kai YES 3 Dec 10:22Z, card 9 of cs #301·AO d/4555de7f; Kai's LEGO rule verbatim: 'You can only change the lego if that's also what's in the seed. If the seed is the other one, the phrases need fixing'",
+ "precheck": "live GET /api/production/<course>/seeds 3 Dec ~10:24Z; expect = live text; seed 211 live = 'nos dijeron que no querían explicar', seed 251 = 'Je ne veux pas savoir avant qu'on finisse' / 'I don't want to find out until after we finish'",
+ "not_changed": {
+  "S0251L03 LEGO text": "'until after | avant qu'' kept: it is the seed 251 gloss (L11 match the seed); avant que = until only after a negative and the seed is negative",
+  "S0211L01 LEGO": "'told us | nos dijeron' kept: seed 211 says nos dijeron",
+  "negative S0251L03 rows": "B01 B02 B04 U04 U06 U07 U08 U09 U10 untouched (U10 = B04 duplicate, outside card 9)"
+ },
+ "courses": {
+  "fra_for_eng": [
+   {
+    "id": "fra_for_eng:S0251L03B03",
+    "why": "positive 'attendre avant qu'' = wait BEFORE, contradicts its English; rewritten as a negative (avant que = until only after a negative). partir taught S0025, peux S0007",
+    "expect": {
+     "known_text": "I'll wait until after we finish",
+     "target_text": "je vais attendre avant qu'on finisse"
+    },
+    "set": {
+     "known_text": "I can't leave until after we finish",
+     "target_text": "je ne peux pas partir avant qu'on finisse"
+    }
+   },
+   {
+    "id": "fra_for_eng:S0251L03U05",
+    "why": "same fault as B03; rewritten as a negative with a new verb for variety (manger taught S0243)",
+    "expect": {
+     "known_text": "I'm going to wait until after we finish this conversation",
+     "target_text": "je vais attendre avant qu'on finisse cette conversation"
+    },
+    "set": {
+     "known_text": "I'm not going to eat until after we finish this conversation",
+     "target_text": "je ne vais pas manger avant qu'on finisse cette conversation"
+    }
+   },
+   {
+    "id": "fra_for_eng:S0251L03C01",
+    "why": "component glossed literally (L11): avant = before, not until",
+    "expect": {
+     "known_text": "until",
+     "target_text": "avant"
+    },
+    "set": {
+     "known_text": "before"
+    }
+   },
+   {
+    "id": "fra_for_eng:S0251L03C02",
+    "why": "component glossed literally (L11): qu' = that, not after",
+    "expect": {
+     "known_text": "after",
+     "target_text": "qu'"
+    },
+    "set": {
+     "known_text": "that"
+    }
+   }
+  ],
+  "spa_mx_for_eng": [
+   {
+    "id": "spa_mx_for_eng:S0211L01B01",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere); B01 = the LEGO itself (L02B01 already says 'they told us | nos dijeron')",
+    "expect": {
+     "known_text": "he told us",
+     "target_text": "nos dijo"
+    },
+    "set": {
+     "known_text": "told us",
+     "target_text": "nos dijeron"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01B02",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere)",
+    "expect": {
+     "known_text": "he told us something",
+     "target_text": "nos dijo algo"
+    },
+    "set": {
+     "known_text": "they told us something",
+     "target_text": "nos dijeron algo"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01B03",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere)",
+    "expect": {
+     "known_text": "she told us everything",
+     "target_text": "nos dijo todo"
+    },
+    "set": {
+     "known_text": "they told us everything",
+     "target_text": "nos dijeron todo"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01U01",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere); 'nos dijeron ayer' already at S0211L02U02, so ya (S0076) for variety",
+    "expect": {
+     "known_text": "he told us yesterday",
+     "target_text": "nos dijo ayer"
+    },
+    "set": {
+     "known_text": "they already told us",
+     "target_text": "ya nos dijeron"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01U02",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere)",
+    "expect": {
+     "known_text": "he told us the truth",
+     "target_text": "nos dijo la verdad"
+    },
+    "set": {
+     "known_text": "they told us the truth",
+     "target_text": "nos dijeron la verdad"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01U03",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere); 'nos dijeron que era fácil' already at S0211L02U06, so importante (S0065)",
+    "expect": {
+     "known_text": "he told us that it was easy",
+     "target_text": "nos dijo que era fácil"
+    },
+    "set": {
+     "known_text": "they told us that it was important",
+     "target_text": "nos dijeron que era importante"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01U04",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere)",
+    "expect": {
+     "known_text": "he told us that it was better",
+     "target_text": "nos dijo que era mejor"
+    },
+    "set": {
+     "known_text": "they told us that it was better",
+     "target_text": "nos dijeron que era mejor"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01U05",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere); 'nos dijeron que era difícil' already at S0211L02U07, so negated",
+    "expect": {
+     "known_text": "he told us that it was difficult",
+     "target_text": "nos dijo que era difícil"
+    },
+    "set": {
+     "known_text": "they told us that it wasn't difficult",
+     "target_text": "nos dijeron que no era difícil"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01U06",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere)",
+    "expect": {
+     "known_text": "he told us that it was done",
+     "target_text": "nos dijo que estaba hecho"
+    },
+    "set": {
+     "known_text": "they told us that it was done",
+     "target_text": "nos dijeron que estaba hecho"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0211L01U07",
+    "why": "seed 211 says 'nos dijeron' (they told us): LEGO kept, row fixed to it (Kai 3 Dec 10:22Z; precedent cs #986 ita anywhere)",
+    "expect": {
+     "known_text": "she told us it was the same thing",
+     "target_text": "nos dijo que era lo mismo"
+    },
+    "set": {
+     "known_text": "they told us it was the same thing",
+     "target_text": "nos dijeron que era lo mismo"
+    }
+   },
+   {
+    "id": "spa_mx_for_eng:S0268L02U02",
+    "why": "known side left 'correos' untranslated; 'those' -> 'the' so the prompt maps to 'los correos' (esos would be 'those')",
+    "expect": {
+     "known_text": "who sent those correos?",
+     "target_text": "¿quién mandó los correos?"
+    },
+    "set": {
+     "known_text": "who sent the emails?"
+    }
+   }
+  ]
+ },
+ "lego_updates": [
+  {
+   "course": "fra_for_eng",
+   "lego_id": "S0251L03",
+   "why": "components JSON mirrors the component rows",
+   "expect_components": [
+    {
+     "known": "until",
+     "target": "avant"
+    },
+    {
+     "known": "after",
+     "target": "qu'"
+    }
+   ],
+   "set": {
+    "components": [
+     {
+      "known": "before",
+      "target": "avant"
+     },
+     {
+      "known": "that",
+      "target": "qu'"
+     }
+    ]
+   }
+  }
+ ]
+}
