@@ -39,6 +39,9 @@ def emit(bname, fam, item, o, out):
         if m:
             src = P[m.group(2)][2]
             for slot in (['target1', 'target2'] if m.group(1).startswith('target') else ['known', 'target1', 'target2']):
+                want = st.get('known_text' if slot == 'known' else 'target_text')
+                if want is not None and src['known_text' if slot == 'known' else 'target_text'] != want:
+                    continue   # e.g. S0203L01B01 'cosa faresti?' is a question take: the LEGO gets a fresh render instead
                 out.append({'op': 'audio.link', 'target': 'lego', 'lego_id': o['lego'], 'slot': slot, 'audio_id': src[f'{slot}_audio_id'], '_item': item, '_from': m.group(2)})
     elif op == 'component.delete':
         out.append({'op': 'phrase.delete', 'phrase_id': f"{C}:{o['row']}", 'expect': pexp(o['expect']), '_item': item, '_comp': (o['lego'], o['expect'])})
@@ -53,7 +56,7 @@ def emit(bname, fam, item, o, out):
         nid = f"{lid}{pre}{len(used) + 1:02d}"
         row = {'id': f'{C}:{nid}', 'seed_number': n, 'lego_index': idx, 'phrase_role': o['role'], 'status': 'draft', 'introduce': True,
                'metadata': {'format': 'build_use', 'added_by': 'cs #201·AO (#954 plan ' + item + ')'}}
-        if op == 'phrase.move':
+        if op == 'phrase.move':  # word_count (NOT NULL) = target length in characters, as the course's rows carry it
             s, l, p = P[o['row']]
             row.update(known_text=p['known_text'], target_text=p['target_text'], position=sum(q['op'] == 'phrase.insert' and q['row']['id'].startswith(f'{C}:{lid}') for q in out) + 1,
                        known_audio_id=p['known_audio_id'], target1_audio_id=p['target1_audio_id'], target2_audio_id=p['target2_audio_id'])
@@ -67,8 +70,12 @@ def emit(bname, fam, item, o, out):
     else:
         raise SystemExit(f'unhandled op {op} in {item}')
 
+# HELD at apply (refused by the database, not forced): 1.l03 — after its merge S0203L01 'cosa faresti' keeps only the bare
+# echo B01 'cosa faresti?' (U05 deleted), so the debut-practice guard (DEBUT_WITHOUT_PRACTICE) refuses it. Whole item held.
+HELD_AT_APPLY = {'1.l03': 'DEBUT_WITHOUT_PRACTICE: S0203L01 would keep only its bare echo'}
 for fam, bname in (('3', 'q3'), ('1', 'q1'), ('2', 'q2q4'), ('4', 'q2q4')):
     for it in plan['families'][fam]:
+        if it['id'] in HELD_AT_APPLY: continue
         # an echo insert goes before the moved row, so the echo is B01 (L13 order: the LEGO alone first)
         for o in sorted(it['ops'], key=lambda o: 0 if o['op'] == 'phrase.insert' else 1 if o['op'] == 'phrase.move' else -1):
             emit(bname, fam, it['id'], o, batches[bname])
@@ -95,6 +102,12 @@ for bname, ops in batches.items():
         if q['op'] == 'lego.update' and prev: prev['set'].update(q['set']); continue
         merged.append(q)
     ops[:] = merged
+    for q in ops:
+        if q['op'] == 'phrase.insert':
+            r = q['row']; r['word_count'] = len(r['target_text'])
+            # lego_count (NOT NULL): the moved row keeps its own; seed 207's sentence takes S0207L02U01's (same words); the echo is 1
+            r['lego_count'] = P[q['_moved_from']][2]['lego_count'] if q.get('_moved_from') else (
+                P['S0207L02U01'][2]['lego_count'] if r['target_text'].startswith('Hai fatto') else 1)
     json.dump(ops, open(f'batch-{bname}.json', 'w'), ensure_ascii=False, indent=1)
     print(bname, len(ops), dict(__import__('collections').Counter(q['op'] for q in ops)))
 json.dump(intros, open('intros.json', 'w'), ensure_ascii=False, indent=1)

@@ -470,47 +470,6 @@
  },
  {
   "op": "lego.update",
-  "lego_id": "S0203L01",
-  "set": {
-   "target_text": "cosa faresti"
-  },
-  "expect": {
-   "known_text": "你会怎么做",
-   "target_text": "faresti",
-   "is_new": true
-  },
-  "_item": "1.l03"
- },
- {
-  "op": "audio.link",
-  "target": "lego",
-  "lego_id": "S0203L01",
-  "slot": "target1",
-  "audio_id": "7e04115e-c4aa-459a-958b-d8abfb382885",
-  "_item": "1.l03",
-  "_from": "S0203L01B01"
- },
- {
-  "op": "audio.link",
-  "target": "lego",
-  "lego_id": "S0203L01",
-  "slot": "target2",
-  "audio_id": "3f866619-59e5-4671-bd54-6d2d422e19a4",
-  "_item": "1.l03",
-  "_from": "S0203L01B01"
- },
- {
-  "op": "phrase.delete",
-  "phrase_id": "ita_for_zho:S0203L01U05",
-  "expect": {
-   "known_text": "你会怎么做，我想继续。",
-   "target_text": "faresti e voglio continuare",
-   "phrase_role": "use"
-  },
-  "_item": "1.l03"
- },
- {
-  "op": "lego.update",
   "lego_id": "S0225L02",
   "set": {
    "target_text": "una risposta"
