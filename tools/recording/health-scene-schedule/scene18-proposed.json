@@ -1,0 +1,1307 @@
+{
+ "scene": 18,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json",
+  "scene17-proposed.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [],
+ "sentences": [
+  {
+   "id": "18.01",
+   "line": "SC18-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Felly haint ar y frest sy'n digwydd, dw i'n meddwl.",
+   "en": "So a chest infection is what's happening, I think.",
+   "builds": [
+    {
+     "id": "18.01a",
+     "cy": "Felly haint ar y frest sy'n digwydd",
+     "en": "So a chest infection is what's happening",
+     "pieces": [
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "haint ar y frest",
+       "en": "a chest infection",
+       "note": "kept whole: Welsh says 'an infection on the chest'",
+       "intro": "The Welsh for a chest infection is haint ar y frest. Haint ar y frest."
+      },
+      {
+       "cy": "sy'n digwydd",
+       "en": "that's happening",
+       "note": "like scene 1's 'sy'n siarad' (who speaks)",
+       "intro": "The Welsh for that's happening is sy'n digwydd. Sy'n digwydd."
+      }
+     ],
+     "chains": [
+      "so a chest infection",
+      "so a chest infection is what's happening"
+     ]
+    },
+    {
+     "id": "18.01b",
+     "cy": "dw i'n meddwl",
+     "en": "I think",
+     "pieces": [
+      {
+       "cy": "dw i'n meddwl",
+       "en": "I'm thinking",
+       "intro": "The Welsh for I'm thinking is dw i'n meddwl. Dw i'n meddwl.",
+       "revisitOf": "17.09d",
+       "revisitScene": 17
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'dw i'n meddwl' is scene 17's 'I'm thinking'; here the build says 'I think'."
+   ]
+  },
+  {
+   "id": "18.02",
+   "line": "SC18-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Dyna pam dach chi wedi bod yn pesychu ac yn teimlo mor flinedig.",
+   "en": "That's why you've been coughing and feeling so tired.",
+   "builds": [
+    {
+     "id": "18.02a",
+     "cy": "Dyna pam dach chi wedi bod yn pesychu",
+     "en": "That's why you've been coughing",
+     "pieces": [
+      {
+       "cy": "dyna pam",
+       "en": "that's why",
+       "intro": "The Welsh for that's why is dyna pam. Dyna pam."
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wedi bod",
+       "en": "been",
+       "intro": "The Welsh for been is wedi bod. Wedi bod."
+      },
+      {
+       "cy": "yn pesychu",
+       "en": "cough",
+       "intro": "The Welsh for cough is yn pesychu. Yn pesychu.",
+       "revisitOf": "17.20a",
+       "revisitScene": 17
+      }
+     ],
+     "chains": [
+      "that's why you're",
+      "that's why you've been",
+      "that's why you've been coughing"
+     ]
+    },
+    {
+     "id": "18.02b",
+     "cy": "ac yn teimlo mor flinedig",
+     "en": "and feeling so tired",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "17.12a",
+       "revisitScene": 17
+      },
+      {
+       "cy": "yn teimlo",
+       "en": "feeling",
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo."
+      },
+      {
+       "cy": "mor flinedig",
+       "en": "so tired",
+       "note": "contains its trigger: 'mor' softens blinedig",
+       "intro": "The Welsh for so tired is mor flinedig. Mor flinedig."
+      }
+     ],
+     "chains": [
+      "and feeling",
+      "and feeling so tired"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, split before 'ac'.",
+    "'yn pesychu' is scene 17's 'cough'; the chain says 'coughing'."
+   ]
+  },
+  {
+   "id": "18.03",
+   "line": "SC18-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Mae o'n gyffredin iawn yr adeg yma o'r flwyddyn.",
+   "en": "It's very common at this time of year.",
+   "builds": [
+    {
+     "id": "18.03a",
+     "cy": "Mae o'n gyffredin iawn",
+     "en": "It's very common",
+     "pieces": [
+      {
+       "cy": "mae o",
+       "en": "it's",
+       "intro": "The Welsh for it's is mae o. Mae o.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "yn gyffredin",
+       "en": "common",
+       "introCy": "cyffredin",
+       "note": "met as 'yn gyffredin'; introduced unmutated as 'cyffredin'",
+       "intro": "The Welsh for common is cyffredin. Cyffredin."
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "it's common",
+      "it's very common"
+     ]
+    },
+    {
+     "id": "18.03b",
+     "cy": "yr adeg yma o'r flwyddyn",
+     "en": "at this time of year",
+     "pieces": [
+      {
+       "cy": "yr adeg yma",
+       "en": "at this time",
+       "intro": "The Welsh for at this time is yr adeg yma. Yr adeg yma."
+      },
+      {
+       "cy": "o'r flwyddyn",
+       "en": "of year",
+       "note": "contains its trigger: 'y' softens the feminine blwyddyn",
+       "intro": "The Welsh for of year is o'r flwyddyn. O'r flwyddyn."
+      }
+     ],
+     "chains": [
+      "at this time of year"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, split before 'yr adeg'."
+   ]
+  },
+  {
+   "id": "18.04",
+   "line": "SC18-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Y newyddion da ydy y dylai o glirio'n llwyr efo triniaeth.",
+   "en": "The good news is it should clear completely with treatment.",
+   "builds": [
+    {
+     "id": "18.04a",
+     "cy": "Y newyddion da ydy",
+     "en": "The good news is",
+     "pieces": [
+      {
+       "cy": "y newyddion da",
+       "en": "the good news",
+       "intro": "The Welsh for the good news is y newyddion da. Y newyddion da."
+      },
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "the good news is"
+     ]
+    },
+    {
+     "id": "18.04b",
+     "cy": "y dylai o glirio'n llwyr efo triniaeth",
+     "en": "it should clear completely with treatment",
+     "pieces": [
+      {
+       "cy": "y dylai o",
+       "en": "it should",
+       "intro": "The Welsh for it should is y dylai o. Y dylai o."
+      },
+      {
+       "cy": "glirio",
+       "en": "clear",
+       "introCy": "clirio",
+       "note": "met as 'glirio' after 'dylai o'; introduced unmutated as 'clirio'",
+       "intro": "The Welsh for clear is clirio. Clirio."
+      },
+      {
+       "cy": "yn llwyr",
+       "en": "completely",
+       "note": "said 'glirio'n llwyr'",
+       "intro": "The Welsh for completely is yn llwyr. Yn llwyr."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "triniaeth",
+       "en": "treatment",
+       "intro": "The Welsh for treatment is triniaeth. Triniaeth."
+      }
+     ],
+     "chains": [
+      "it should clear",
+      "it should clear completely",
+      "it should clear completely with",
+      "it should clear completely with treatment"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, split after 'ydy'."
+   ]
+  },
+  {
+   "id": "18.05",
+   "line": "SC18-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Mae'r rhan fwya o bobl yn teimlo lot yn well o fewn tri neu bedwar diwrnod.",
+   "en": "Most people feel a lot better within three or four days.",
+   "builds": [
+    {
+     "id": "18.05a",
+     "cy": "Mae'r rhan fwya o bobl yn teimlo lot yn well",
+     "en": "Most people feel a lot better",
+     "pieces": [
+      {
+       "cy": "mae'r rhan fwya",
+       "en": "most",
+       "note": "kept whole: 'the most part (is)'",
+       "intro": "The Welsh for most is mae'r rhan fwya. Mae'r rhan fwya."
+      },
+      {
+       "cy": "o bobl",
+       "en": "of people",
+       "intro": "The Welsh for of people is o bobl. O bobl.",
+       "revisitOf": "7.18b",
+       "revisitScene": 7
+      },
+      {
+       "cy": "yn teimlo",
+       "en": "feeling",
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo."
+      },
+      {
+       "cy": "lot",
+       "en": "a lot",
+       "intro": "The Welsh for a lot is lot. Lot.",
+       "revisitOf": "t10b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "yn well",
+       "en": "better",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "most people",
+      "most people feel",
+      "most people feel a lot",
+      "most people feel a lot better"
+     ]
+    },
+    {
+     "id": "18.05b",
+     "cy": "o fewn tri neu bedwar diwrnod",
+     "en": "within three or four days",
+     "pieces": [
+      {
+       "cy": "o fewn",
+       "en": "within",
+       "intro": "The Welsh for within is o fewn. O fewn."
+      },
+      {
+       "cy": "tri",
+       "en": "three",
+       "intro": "The Welsh for three is tri. Tri."
+      },
+      {
+       "cy": "neu bedwar",
+       "en": "or four",
+       "note": "contains its trigger: 'neu' softens pedwar; 'or' alone is scene 8's ''ta'",
+       "intro": "The Welsh for or four is neu bedwar. Neu bedwar."
+      },
+      {
+       "cy": "diwrnod",
+       "en": "days",
+       "note": "Welsh counts with the singular",
+       "intro": "The Welsh for days is diwrnod. Diwrnod."
+      }
+     ],
+     "chains": [
+      "within three",
+      "within three or four",
+      "within three or four days"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, split before 'o fewn'.",
+    "'o bobl' is scene 7's 'of people'; the chain says 'most people'."
+   ]
+  },
+  {
+   "id": "18.06",
+   "line": "SC18-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Felly dyma'r cynllun: wythnos o wrthfiotigau, digon o orffwys a hylifau, a dw i isio clywed gynnoch chi os nad ydach chi'n amlwg well erbyn dydd Gwener.",
+   "en": "So here's the plan: a week of antibiotics, plenty of rest and fluids, and I want to hear from you if you're not obviously better by Friday.",
+   "builds": [
+    {
+     "id": "18.06a",
+     "cy": "Felly dyma'r cynllun",
+     "en": "So here's the plan",
+     "pieces": [
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dyma'r cynllun",
+       "en": "here's the plan",
+       "intro": "The Welsh for here's the plan is dyma'r cynllun. Dyma'r cynllun."
+      }
+     ],
+     "chains": [
+      "so here's the plan"
+     ]
+    },
+    {
+     "id": "18.06b",
+     "cy": "wythnos o wrthfiotigau",
+     "en": "a week of antibiotics",
+     "pieces": [
+      {
+       "cy": "wythnos",
+       "en": "a week",
+       "intro": "The Welsh for a week is wythnos. Wythnos."
+      },
+      {
+       "cy": "o wrthfiotigau",
+       "en": "of antibiotics",
+       "note": "contains its trigger: 'o' softens gwrthfiotigau",
+       "intro": "The Welsh for of antibiotics is o wrthfiotigau. O wrthfiotigau."
+      }
+     ],
+     "chains": [
+      "a week of antibiotics"
+     ]
+    },
+    {
+     "id": "18.06c",
+     "cy": "digon o orffwys a hylifau",
+     "en": "plenty of rest and fluids",
+     "pieces": [
+      {
+       "cy": "digon o",
+       "en": "plenty of",
+       "intro": "The Welsh for plenty of is digon o. Digon o."
+      },
+      {
+       "cy": "orffwys",
+       "en": "rest",
+       "introCy": "gorffwys",
+       "note": "met as 'orffwys' after 'digon o'; introduced unmutated as 'gorffwys'",
+       "intro": "The Welsh for rest is gorffwys. Gorffwys."
+      },
+      {
+       "cy": "a hylifau",
+       "en": "and fluids",
+       "intro": "The Welsh for and fluids is a hylifau. A hylifau."
+      }
+     ],
+     "chains": [
+      "plenty of rest",
+      "plenty of rest and fluids"
+     ]
+    },
+    {
+     "id": "18.06d",
+     "cy": "a dw i isio clywed gynnoch chi",
+     "en": "and I want to hear from you",
+     "pieces": [
+      {
+       "cy": "a dw i isio",
+       "en": "and I want",
+       "intro": "The Welsh for and I want is a dw i isio. A dw i isio."
+      },
+      {
+       "cy": "clywed",
+       "en": "hear",
+       "intro": "The Welsh for hear is clywed. Clywed.",
+       "revisitOf": "8.16a",
+       "revisitScene": 8
+      },
+      {
+       "cy": "gynnoch chi",
+       "en": "from you",
+       "intro": "The Welsh for from you is gynnoch chi. Gynnoch chi.",
+       "revisitOf": "7.01a",
+       "revisitScene": 7
+      }
+     ],
+     "chains": [
+      "and I want to hear",
+      "and I want to hear from you"
+     ]
+    },
+    {
+     "id": "18.06e",
+     "cy": "os nad ydach chi'n amlwg well erbyn dydd Gwener",
+     "en": "if you're not obviously better by Friday",
+     "pieces": [
+      {
+       "cy": "os nad ydach chi",
+       "en": "if you're not",
+       "note": "said 'os nad ydach chi'n'; scene 1's 'if not' is 'os nad ydy o'",
+       "intro": "The Welsh for if you're not is os nad ydach chi. Os nad ydach chi."
+      },
+      {
+       "cy": "yn amlwg",
+       "en": "obviously",
+       "intro": "The Welsh for obviously is yn amlwg. Yn amlwg."
+      },
+      {
+       "cy": "well",
+       "en": "better",
+       "introCy": "yn well",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1,
+       "note": "said 'amlwg well'"
+      },
+      {
+       "cy": "erbyn dydd Gwener",
+       "en": "by Friday",
+       "intro": "The Welsh for by Friday is erbyn dydd Gwener. Erbyn dydd Gwener."
+      }
+     ],
+     "chains": [
+      "if you're not obviously",
+      "if you're not obviously better",
+      "if you're not obviously better by Friday"
+     ]
+    }
+   ],
+   "notes": [
+    "5 builds at the colon and commas.",
+    "English 'obviously better' (pod 'clearly better'): 'clearly' is scene 1's 'yn glir'.",
+    "'gynnoch chi' is scene 7's 'from you'."
+   ]
+  },
+  {
+   "id": "18.07",
+   "line": "SC18-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Haint ar y frest sy'n digwydd, dw i'n meddwl — dyna'r peswch a'r blinder.",
+   "en": "A chest infection is what's happening, I think, that's the cough and the tiredness.",
+   "builds": [
+    {
+     "id": "18.07a",
+     "cy": "Haint ar y frest sy'n digwydd",
+     "en": "A chest infection is what's happening",
+     "pieces": [
+      {
+       "cy": "haint ar y frest",
+       "en": "a chest infection",
+       "note": "kept whole: Welsh says 'an infection on the chest'",
+       "intro": "The Welsh for a chest infection is haint ar y frest. Haint ar y frest."
+      },
+      {
+       "cy": "sy'n digwydd",
+       "en": "that's happening",
+       "note": "like scene 1's 'sy'n siarad' (who speaks)",
+       "intro": "The Welsh for that's happening is sy'n digwydd. Sy'n digwydd."
+      }
+     ],
+     "chains": [
+      "a chest infection is what's happening"
+     ]
+    },
+    {
+     "id": "18.07b",
+     "cy": "dw i'n meddwl",
+     "en": "I think",
+     "pieces": [
+      {
+       "cy": "dw i'n meddwl",
+       "en": "I'm thinking",
+       "intro": "The Welsh for I'm thinking is dw i'n meddwl. Dw i'n meddwl.",
+       "revisitOf": "17.09d",
+       "revisitScene": 17
+      }
+     ],
+     "chains": [],
+     "duplicateOf": "18.01b",
+     "autoDuplicate": true
+    },
+    {
+     "id": "18.07c",
+     "cy": "dyna'r peswch a'r blinder",
+     "en": "that's the cough and the tiredness",
+     "pieces": [
+      {
+       "cy": "dyna'r peswch",
+       "en": "that's the cough",
+       "note": "kept whole: 'that's' is scene 1's 'mae hynna'",
+       "intro": "The Welsh for that's the cough is dyna'r peswch. Dyna'r peswch."
+      },
+      {
+       "cy": "a'r blinder",
+       "en": "and the tiredness",
+       "intro": "The Welsh for and the tiredness is a'r blinder. A'r blinder."
+      }
+     ],
+     "chains": [
+      "that's the cough and the tiredness"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds; the second is 18.01's 'dw i'n meddwl' word for word."
+   ]
+  },
+  {
+   "id": "18.08",
+   "line": "SC18-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Wrth gwrs.",
+   "en": "Of course.",
+   "builds": [
+    {
+     "id": "18.08a",
+     "cy": "Wrth gwrs",
+     "en": "Of course",
+     "pieces": [
+      {
+       "cy": "wrth gwrs",
+       "en": "of course",
+       "intro": "The Welsh for of course is wrth gwrs. Wrth gwrs.",
+       "revisitOf": "s31",
+       "revisitScene": 1
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "18.09",
+   "line": "SC18-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Mae 'na haint yn nhiwbiau'ch ysgyfaint chi — byg, yn y bôn.",
+   "en": "There's an infection in the tubes of your lungs, a bug, basically.",
+   "builds": [
+    {
+     "id": "18.09a",
+     "cy": "Mae 'na haint yn nhiwbiau'ch ysgyfaint chi",
+     "en": "There's an infection in the tubes of your lungs",
+     "pieces": [
+      {
+       "cy": "mae 'na",
+       "en": "there's",
+       "intro": "The Welsh for there's is mae 'na. Mae 'na.",
+       "revisitOf": "t10b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "haint",
+       "en": "an infection",
+       "intro": "The Welsh for an infection is haint. Haint."
+      },
+      {
+       "cy": "yn nhiwbiau",
+       "en": "in the tubes",
+       "note": "contains its trigger: 'yn' nasal-mutates tiwbiau",
+       "intro": "The Welsh for in the tubes is yn nhiwbiau. Yn nhiwbiau."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "ysgyfaint chi",
+       "en": "lungs",
+       "note": "said 'nhiwbiau'ch ysgyfaint chi'; the chi goes with eich",
+       "intro": "The Welsh for lungs is ysgyfaint chi. Ysgyfaint chi."
+      }
+     ],
+     "chains": [
+      "there's an infection",
+      "there's an infection in the tubes",
+      "there's an infection in the tubes of your",
+      "there's an infection in the tubes of your lungs"
+     ]
+    },
+    {
+     "id": "18.09b",
+     "cy": "byg, yn y bôn",
+     "en": "a bug, basically",
+     "pieces": [
+      {
+       "cy": "byg",
+       "en": "a bug",
+       "intro": "The Welsh for a bug is byg. Byg."
+      },
+      {
+       "cy": "yn y bôn",
+       "en": "basically",
+       "intro": "The Welsh for basically is yn y bôn. Yn y bôn."
+      }
+     ],
+     "chains": [
+      "a bug, basically"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "18.10",
+   "line": "SC18-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Dyna sy'n achosi'r peswch a'r blinder.",
+   "en": "That's what's causing the cough and the tiredness.",
+   "builds": [
+    {
+     "id": "18.10a",
+     "cy": "Dyna sy'n achosi'r peswch a'r blinder",
+     "en": "That's what's causing the cough and the tiredness",
+     "pieces": [
+      {
+       "cy": "dyna sy'n achosi",
+       "en": "that's what's causing",
+       "intro": "The Welsh for that's what's causing is dyna sy'n achosi. Dyna sy'n achosi."
+      },
+      {
+       "cy": "y peswch",
+       "en": "the cough",
+       "intro": "The Welsh for the cough is y peswch. Y peswch."
+      },
+      {
+       "cy": "a'r blinder",
+       "en": "and the tiredness",
+       "intro": "The Welsh for and the tiredness is a'r blinder. A'r blinder."
+      }
+     ],
+     "chains": [
+      "that's what's causing the cough",
+      "that's what's causing the cough and the tiredness"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "18.11",
+   "line": "SC18-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Mi wneith y tabledi ladd y chwilen.",
+   "en": "The tablets will kill the bug.",
+   "builds": [
+    {
+     "id": "18.11a",
+     "cy": "Mi wneith y tabledi ladd y chwilen",
+     "en": "The tablets will kill the bug",
+     "pieces": [
+      {
+       "cy": "mi wneith",
+       "en": "will",
+       "note": "spoken; 'will be' is scene 7's 'mi fydd'",
+       "intro": "The Welsh for will is mi wneith. Mi wneith."
+      },
+      {
+       "cy": "y tabledi",
+       "en": "the tablets",
+       "intro": "The Welsh for the tablets is y tabledi. Y tabledi.",
+       "revisitOf": "7.12d",
+       "revisitScene": 7
+      },
+      {
+       "cy": "ladd",
+       "en": "kill",
+       "introCy": "lladd",
+       "note": "met as 'ladd' after the tablets; introduced unmutated as 'lladd'",
+       "intro": "The Welsh for kill is lladd. Lladd."
+      },
+      {
+       "cy": "y chwilen",
+       "en": "the bug",
+       "note": "literally 'the beetle'; 'a bug' is 'byg' (18.09)",
+       "intro": "The Welsh for the bug is y chwilen. Y chwilen."
+      }
+     ],
+     "chains": [
+      "the tablets will",
+      "the tablets will kill",
+      "the tablets will kill the bug"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh puts 'will' first ('will the tablets kill'); the chains are in English order."
+   ]
+  },
+  {
+   "id": "18.12",
+   "line": "SC18-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Dyna fo'n union.",
+   "en": "That's it exactly.",
+   "builds": [
+    {
+     "id": "18.12a",
+     "cy": "Dyna fo'n union",
+     "en": "That's it exactly",
+     "pieces": [
+      {
+       "cy": "dyna fo",
+       "en": "that's it",
+       "intro": "The Welsh for that's it is dyna fo. Dyna fo."
+      },
+      {
+       "cy": "'n union",
+       "en": "exactly",
+       "introCy": "yn union",
+       "intro": "The Welsh for exactly is yn union. Yn union.",
+       "revisitOf": "17.06b",
+       "revisitScene": 17
+      }
+     ],
+     "chains": [
+      "that's it exactly"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "18.13",
+   "line": "SC18-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Ydy'r gweddill yn gneud synnwyr?",
+   "en": "Does the rest make sense?",
+   "builds": [
+    {
+     "id": "18.13a",
+     "cy": "Ydy'r gweddill yn gneud synnwyr?",
+     "en": "Does the rest make sense?",
+     "pieces": [
+      {
+       "cy": "ydy'r gweddill",
+       "en": "does the rest",
+       "intro": "The Welsh for does the rest is ydy'r gweddill. Ydy'r gweddill."
+      },
+      {
+       "cy": "yn gneud synnwyr",
+       "en": "make sense",
+       "intro": "The Welsh for make sense is yn gneud synnwyr. Yn gneud synnwyr."
+      }
+     ],
+     "chains": [
+      "does the rest make sense?"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "18.14",
+   "line": "SC18-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Pa gwestiynau sy gynnoch chi i mi?",
+   "en": "What questions have you got for me?",
+   "builds": [
+    {
+     "id": "18.14a",
+     "cy": "Pa gwestiynau sy gynnoch chi i mi?",
+     "en": "What questions have you got for me?",
+     "pieces": [
+      {
+       "cy": "pa gwestiynau",
+       "en": "what questions",
+       "note": "contains its trigger: 'pa' softens cwestiynau",
+       "intro": "The Welsh for what questions is pa gwestiynau. Pa gwestiynau."
+      },
+      {
+       "cy": "sy gynnoch chi",
+       "en": "have you got",
+       "intro": "The Welsh for have you got is sy gynnoch chi. Sy gynnoch chi."
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "what questions have you got",
+      "what questions have you got for me?"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "18.15",
+   "line": "SC18-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Haint ar y frest sy'n digwydd, dw i'n meddwl — cyffredin yr adeg yma o'r flwyddyn.",
+   "en": "A chest infection is what's happening, I think, common at this time of year.",
+   "builds": [
+    {
+     "id": "18.15a",
+     "cy": "Haint ar y frest sy'n digwydd",
+     "en": "A chest infection is what's happening",
+     "pieces": [
+      {
+       "cy": "haint ar y frest",
+       "en": "a chest infection",
+       "note": "kept whole: Welsh says 'an infection on the chest'",
+       "intro": "The Welsh for a chest infection is haint ar y frest. Haint ar y frest."
+      },
+      {
+       "cy": "sy'n digwydd",
+       "en": "that's happening",
+       "note": "like scene 1's 'sy'n siarad' (who speaks)",
+       "intro": "The Welsh for that's happening is sy'n digwydd. Sy'n digwydd."
+      }
+     ],
+     "chains": [
+      "a chest infection is what's happening"
+     ],
+     "duplicateOf": "18.07a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "18.15b",
+     "cy": "dw i'n meddwl",
+     "en": "I think",
+     "pieces": [
+      {
+       "cy": "dw i'n meddwl",
+       "en": "I'm thinking",
+       "intro": "The Welsh for I'm thinking is dw i'n meddwl. Dw i'n meddwl.",
+       "revisitOf": "17.09d",
+       "revisitScene": 17
+      }
+     ],
+     "chains": [],
+     "duplicateOf": "18.01b",
+     "autoDuplicate": true
+    },
+    {
+     "id": "18.15c",
+     "cy": "cyffredin yr adeg yma o'r flwyddyn",
+     "en": "common at this time of year",
+     "pieces": [
+      {
+       "cy": "cyffredin",
+       "en": "common",
+       "note": "said bare here",
+       "intro": "The Welsh for common is cyffredin. Cyffredin."
+      },
+      {
+       "cy": "yr adeg yma",
+       "en": "at this time",
+       "intro": "The Welsh for at this time is yr adeg yma. Yr adeg yma."
+      },
+      {
+       "cy": "o'r flwyddyn",
+       "en": "of year",
+       "note": "contains its trigger: 'y' softens the feminine blwyddyn",
+       "intro": "The Welsh for of year is o'r flwyddyn. O'r flwyddyn."
+      }
+     ],
+     "chains": [
+      "common at this time",
+      "common at this time of year"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds; the first two are 18.07's word for word."
+   ]
+  },
+  {
+   "id": "18.16",
+   "line": "SC18-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Mae'ch calon chi'n iawn — dw i wedi gwrando arni hi, ac mae hi'n gry ac yn gyson.",
+   "en": "Your heart is fine, I've listened to it, and it's strong and steady.",
+   "builds": [
+    {
+     "id": "18.16a",
+     "cy": "Mae'ch calon chi'n iawn",
+     "en": "Your heart is fine",
+     "pieces": [
+      {
+       "cy": "mae'ch calon chi",
+       "en": "your heart is",
+       "note": "kept whole, like 17's 'mae'r frest'",
+       "intro": "The Welsh for your heart is is mae'ch calon chi. Mae'ch calon chi."
+      },
+      {
+       "cy": "yn iawn",
+       "en": "fine",
+       "note": "same Welsh as scene 8's 'properly'",
+       "intro": "The Welsh for fine is yn iawn. Yn iawn."
+      }
+     ],
+     "chains": [
+      "your heart is fine"
+     ]
+    },
+    {
+     "id": "18.16b",
+     "cy": "dw i wedi gwrando arni hi",
+     "en": "I've listened to it",
+     "pieces": [
+      {
+       "cy": "dw i",
+       "en": "I am",
+       "intro": "The Welsh for I am is dw i. Dw i.",
+       "revisitOf": "s26",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wedi gwrando",
+       "en": "listened",
+       "intro": "The Welsh for listened is wedi gwrando. Wedi gwrando."
+      },
+      {
+       "cy": "arni hi",
+       "en": "to it",
+       "note": "'ar' + 'hi': calon is feminine",
+       "intro": "The Welsh for to it is arni hi. Arni hi."
+      }
+     ],
+     "chains": [
+      "I've listened",
+      "I've listened to it"
+     ]
+    },
+    {
+     "id": "18.16c",
+     "cy": "ac mae hi'n gry ac yn gyson",
+     "en": "and it's strong and steady",
+     "pieces": [
+      {
+       "cy": "ac mae hi",
+       "en": "and it's",
+       "note": "'hi' for the heart",
+       "intro": "The Welsh for and it's is ac mae hi. Ac mae hi."
+      },
+      {
+       "cy": "yn gry",
+       "en": "strong",
+       "note": "spoken 'cry' for cryf; contains its trigger",
+       "intro": "The Welsh for strong is yn gry. Yn gry."
+      },
+      {
+       "cy": "ac",
+       "en": "and",
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "17.12a",
+       "revisitScene": 17
+      },
+      {
+       "cy": "yn gyson",
+       "en": "steady",
+       "note": "contains its trigger: 'yn' softens cyson",
+       "intro": "The Welsh for steady is yn gyson. Yn gyson."
+      }
+     ],
+     "chains": [
+      "and it's strong",
+      "and it's strong and",
+      "and it's strong and steady"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds at the dash and the comma."
+   ]
+  },
+  {
+   "id": "18.17",
+   "line": "SC18-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Yr ysgyfaint ydy hyn.",
+   "en": "This is the lungs.",
+   "builds": [
+    {
+     "id": "18.17a",
+     "cy": "Yr ysgyfaint ydy hyn",
+     "en": "This is the lungs",
+     "pieces": [
+      {
+       "cy": "yr ysgyfaint",
+       "en": "the lungs",
+       "intro": "The Welsh for the lungs is yr ysgyfaint. Yr ysgyfaint."
+      },
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "hyn",
+       "en": "this",
+       "intro": "The Welsh for this is hyn. Hyn."
+      }
+     ],
+     "chains": [
+      "the lungs is",
+      "this is the lungs"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh says 'the lungs is this'; the last chain is in English order."
+   ]
+  },
+  {
+   "id": "18.18",
+   "line": "SC18-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Taswn i'n poeni, mi faswn i'n deud wrthach chi'n blaen.",
+   "en": "If I were worried, I'd tell you straight.",
+   "builds": [
+    {
+     "id": "18.18a",
+     "cy": "Taswn i'n poeni",
+     "en": "If I were worried",
+     "pieces": [
+      {
+       "cy": "taswn i",
+       "en": "if I were",
+       "intro": "The Welsh for if I were is taswn i. Taswn i."
+      },
+      {
+       "cy": "yn poeni",
+       "en": "worried",
+       "note": "said 'taswn i'n poeni'; 'worry' is scene 2's 'poeni'",
+       "intro": "The Welsh for worried is yn poeni. Yn poeni."
+      }
+     ],
+     "chains": [
+      "if I were worried"
+     ]
+    },
+    {
+     "id": "18.18b",
+     "cy": "mi faswn i'n deud wrthach chi'n blaen",
+     "en": "I'd tell you straight",
+     "pieces": [
+      {
+       "cy": "mi faswn i",
+       "en": "I would",
+       "intro": "The Welsh for I would is mi faswn i. Mi faswn i."
+      },
+      {
+       "cy": "yn deud",
+       "en": "say",
+       "introCy": "deud",
+       "intro": "The Welsh for say is deud. Deud.",
+       "revisitOf": "t06",
+       "revisitScene": 2,
+       "note": "said 'faswn i'n deud'"
+      },
+      {
+       "cy": "wrthach chi",
+       "en": "to you",
+       "intro": "The Welsh for to you is wrthach chi. Wrthach chi.",
+       "revisitOf": "17.09d",
+       "revisitScene": 17
+      },
+      {
+       "cy": "yn blaen",
+       "en": "straight",
+       "note": "contains its trigger: 'yn' softens plaen",
+       "intro": "The Welsh for straight is yn blaen. Yn blaen."
+      }
+     ],
+     "chains": [
+      "I would say",
+      "I would tell you",
+      "I would tell you straight"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma."
+   ]
+  },
+  {
+   "id": "18.19",
+   "line": "SC18-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Bob amser.",
+   "en": "Always.",
+   "builds": [
+    {
+     "id": "18.19a",
+     "cy": "Bob amser",
+     "en": "Always",
+     "pieces": [
+      {
+       "cy": "bob amser",
+       "en": "always",
+       "intro": "The Welsh for always is bob amser. Bob amser."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "18.20",
+   "line": "SC18-F03-S05",
+   "speaker": "Doctor",
+   "cy": "wythnos o wrthfiotigau, gorffwys a hylifau, a ffoniwch fi os nad ydach chi'n well erbyn dydd Gwener.",
+   "en": "A week of antibiotics, rest and fluids, and ring me if you're not better by Friday.",
+   "builds": [
+    {
+     "id": "18.20a",
+     "cy": "wythnos o wrthfiotigau",
+     "en": "a week of antibiotics",
+     "pieces": [
+      {
+       "cy": "wythnos",
+       "en": "a week",
+       "intro": "The Welsh for a week is wythnos. Wythnos."
+      },
+      {
+       "cy": "o wrthfiotigau",
+       "en": "of antibiotics",
+       "note": "contains its trigger: 'o' softens gwrthfiotigau",
+       "intro": "The Welsh for of antibiotics is o wrthfiotigau. O wrthfiotigau."
+      }
+     ],
+     "chains": [
+      "a week of antibiotics"
+     ],
+     "duplicateOf": "18.06b",
+     "autoDuplicate": true
+    },
+    {
+     "id": "18.20b",
+     "cy": "gorffwys a hylifau",
+     "en": "rest and fluids",
+     "pieces": [
+      {
+       "cy": "gorffwys",
+       "en": "rest",
+       "intro": "The Welsh for rest is gorffwys. Gorffwys."
+      },
+      {
+       "cy": "a hylifau",
+       "en": "and fluids",
+       "intro": "The Welsh for and fluids is a hylifau. A hylifau."
+      }
+     ],
+     "chains": [
+      "rest and fluids"
+     ]
+    },
+    {
+     "id": "18.20c",
+     "cy": "a ffoniwch fi os nad ydach chi'n well erbyn dydd Gwener",
+     "en": "and ring me if you're not better by Friday",
+     "pieces": [
+      {
+       "cy": "a ffoniwch fi",
+       "en": "and ring me",
+       "intro": "The Welsh for and ring me is a ffoniwch fi. A ffoniwch fi."
+      },
+      {
+       "cy": "os nad ydach chi",
+       "en": "if you're not",
+       "note": "said 'os nad ydach chi'n'; scene 1's 'if not' is 'os nad ydy o'",
+       "intro": "The Welsh for if you're not is os nad ydach chi. Os nad ydach chi."
+      },
+      {
+       "cy": "yn well",
+       "en": "better",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1
+      },
+      {
+       "cy": "erbyn dydd Gwener",
+       "en": "by Friday",
+       "intro": "The Welsh for by Friday is erbyn dydd Gwener. Erbyn dydd Gwener."
+      }
+     ],
+     "chains": [
+      "and ring me if you're not",
+      "and ring me if you're not better",
+      "and ring me if you're not better by Friday"
+     ]
+    }
+   ],
+   "notes": [
+    "The opening 'Felly —' is left out as a filler.",
+    "3 builds; the first is 18.06's word for word."
+   ]
+  }
+ ]
+}

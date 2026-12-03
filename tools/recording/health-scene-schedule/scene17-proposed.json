@@ -1,0 +1,1419 @@
+{
+ "scene": 17,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [],
+ "sentences": [
+  {
+   "id": "17.01",
+   "line": "SC17-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Dw i jesd yn mynd i wrando ar eich brest chi.",
+   "en": "I'm just going to listen to your chest.",
+   "builds": [
+    {
+     "id": "17.01a",
+     "cy": "Dw i jesd yn mynd i wrando ar eich brest chi",
+     "en": "I'm just going to listen to your chest",
+     "pieces": [
+      {
+       "cy": "dw i",
+       "en": "I am",
+       "intro": "The Welsh for I am is dw i. Dw i.",
+       "revisitOf": "s26",
+       "revisitScene": 1
+      },
+      {
+       "cy": "jesd",
+       "en": "just",
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "8.20b",
+       "revisitScene": 8
+      },
+      {
+       "cy": "yn mynd i",
+       "en": "going to",
+       "note": "said 'dw i'n mynd i'",
+       "intro": "The Welsh for going to is yn mynd i. Yn mynd i."
+      },
+      {
+       "cy": "wrando ar",
+       "en": "listen to",
+       "introCy": "gwrando ar",
+       "note": "met as 'wrando' after 'mynd i'; introduced unmutated as 'gwrando ar'",
+       "intro": "The Welsh for listen to is gwrando ar. Gwrando ar."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "brest chi",
+       "en": "chest",
+       "note": "the chi goes with eich, as scene 8's 'prydau chi'",
+       "intro": "The Welsh for chest is brest chi. Brest chi."
+      }
+     ],
+     "chains": [
+      "I'm just",
+      "I'm just going to",
+      "I'm just going to listen to",
+      "I'm just going to listen to your",
+      "I'm just going to listen to your chest"
+     ]
+    }
+   ],
+   "notes": [
+    "The pod says 'jyst'; the build says 'jesd' (your ruling).",
+    "'gwrando ar' kept with its 'ar' as 'listen to'."
+   ]
+  },
+  {
+   "id": "17.02",
+   "line": "SC17-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Cymrwch anadl ddofn i mewn i mi... ac allan.",
+   "en": "Take a deep breath in for me... and out.",
+   "builds": [
+    {
+     "id": "17.02a",
+     "cy": "Cymrwch anadl ddofn i mewn i mi",
+     "en": "Take a deep breath in for me",
+     "pieces": [
+      {
+       "cy": "cymrwch anadl",
+       "en": "take a breath",
+       "note": "kept whole: 'take' alone is scene 1's 'cymryd'",
+       "intro": "The Welsh for take a breath is cymrwch anadl. Cymrwch anadl."
+      },
+      {
+       "cy": "ddofn",
+       "en": "deep",
+       "introCy": "dwfn",
+       "note": "met as 'ddofn' after the feminine 'anadl'; introduced as plain 'dwfn'",
+       "intro": "The Welsh for deep is dwfn. Dwfn."
+      },
+      {
+       "cy": "i mewn",
+       "en": "into",
+       "intro": "The Welsh for into is i mewn. I mewn.",
+       "revisitOf": "7.04b",
+       "revisitScene": 7,
+       "note": "the 'in' of breathing in"
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "take a deep breath",
+      "take a deep breath in",
+      "take a deep breath in for me"
+     ]
+    },
+    {
+     "id": "17.02b",
+     "cy": "ac allan",
+     "en": "and out",
+     "pieces": [
+      {
+       "cy": "ac allan",
+       "en": "and out",
+       "intro": "The Welsh for and out is ac allan. Ac allan."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "2 builds at the dots.",
+    "'i mewn' is scene 7's 'into'; the chain says 'in'.",
+    "'ac allan' kept whole as 'and out'."
+   ]
+  },
+  {
+   "id": "17.03",
+   "line": "SC17-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Ac eto.",
+   "en": "And again.",
+   "builds": [
+    {
+     "id": "17.03a",
+     "cy": "Ac eto",
+     "en": "And again",
+     "pieces": [
+      {
+       "cy": "ac eto",
+       "en": "and again",
+       "note": "'it again' is scene 1's 'o eto'",
+       "intro": "The Welsh for and again is ac eto. Ac eto."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "Kept whole."
+   ]
+  },
+  {
+   "id": "17.04",
+   "line": "SC17-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Rŵan mi wasga i ar eich bol chi — deudwch wrtha i os oes 'na rywbeth yn brifo.",
+   "en": "Now I'll press on your tummy, tell me if anything hurts.",
+   "builds": [
+    {
+     "id": "17.04a",
+     "cy": "Rŵan mi wasga i ar eich bol chi",
+     "en": "Now I'll press on your tummy",
+     "pieces": [
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      },
+      {
+       "cy": "mi wasga i",
+       "en": "I'll press",
+       "note": "contains its trigger: 'mi' softens gwasga",
+       "intro": "The Welsh for I'll press is mi wasga i. Mi wasga i."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "bol chi",
+       "en": "tummy",
+       "note": "the chi goes with eich",
+       "intro": "The Welsh for tummy is bol chi. Bol chi."
+      }
+     ],
+     "chains": [
+      "now I'll press",
+      "now I'll press on",
+      "now I'll press on your",
+      "now I'll press on your tummy"
+     ]
+    },
+    {
+     "id": "17.04b",
+     "cy": "deudwch wrtha i os oes 'na rywbeth yn brifo",
+     "en": "tell me if anything hurts",
+     "pieces": [
+      {
+       "cy": "deudwch wrtha i",
+       "en": "tell me",
+       "intro": "The Welsh for tell me is deudwch wrtha i. Deudwch wrtha i.",
+       "revisitOf": "s24c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "oes 'na",
+       "en": "is there",
+       "intro": "The Welsh for is there is oes 'na. Oes 'na.",
+       "revisitOf": "t12b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "rywbeth",
+       "en": "something",
+       "introCy": "rhywbeth",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1,
+       "note": "said 'rywbeth' after ''na'"
+      },
+      {
+       "cy": "yn brifo",
+       "en": "hurts",
+       "note": "said ''na rywbeth yn brifo' / 'o'n brifo'",
+       "intro": "The Welsh for hurts is yn brifo. Yn brifo."
+      }
+     ],
+     "chains": [
+      "tell me if",
+      "tell me if there's",
+      "tell me if there's something",
+      "tell me if anything hurts"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'press' alone is scene 7's 'pwyswch', so this is 'I'll press' whole.",
+    "'oes 'na rywbeth' is scene 1/2 pieces ('is there' + 'something'); the chain says 'anything'."
+   ]
+  },
+  {
+   "id": "17.05",
+   "line": "SC17-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Mae hynna'n berffaith.",
+   "en": "That's perfect.",
+   "builds": [
+    {
+     "id": "17.05a",
+     "cy": "Mae hynna'n berffaith",
+     "en": "That's perfect",
+     "pieces": [
+      {
+       "cy": "mae hynna",
+       "en": "that's",
+       "intro": "The Welsh for that's is mae hynna. Mae hynna.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn berffaith",
+       "en": "perfect",
+       "note": "contains its trigger: 'yn' softens perffaith",
+       "intro": "The Welsh for perfect is yn berffaith. Yn berffaith."
+      }
+     ],
+     "chains": [
+      "that's perfect"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "17.06",
+   "line": "SC17-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Mae'r frest yn braf a chlir, sef yn union be ro'n i'n gobeithio ei glywed.",
+   "en": "The chest's nice and clear, which is exactly what I was hoping to hear.",
+   "builds": [
+    {
+     "id": "17.06a",
+     "cy": "Mae'r frest yn braf a chlir",
+     "en": "The chest's nice and clear",
+     "pieces": [
+      {
+       "cy": "mae'r frest",
+       "en": "the chest is",
+       "note": "contains its trigger: 'y' softens the feminine brest",
+       "intro": "The Welsh for the chest is is mae'r frest. Mae'r frest."
+      },
+      {
+       "cy": "yn braf a chlir",
+       "en": "nice and clear",
+       "note": "kept whole: 'nice' is scene 1's 'yn glên'",
+       "intro": "The Welsh for nice and clear is yn braf a chlir. Yn braf a chlir."
+      }
+     ],
+     "chains": [
+      "the chest's nice and clear"
+     ]
+    },
+    {
+     "id": "17.06b",
+     "cy": "sef yn union be ro'n i'n gobeithio ei glywed",
+     "en": "which is exactly what I was hoping to hear",
+     "pieces": [
+      {
+       "cy": "sef",
+       "en": "which is",
+       "intro": "The Welsh for which is is sef. Sef."
+      },
+      {
+       "cy": "yn union",
+       "en": "exactly",
+       "intro": "The Welsh for exactly is yn union. Yn union."
+      },
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "ro'n i'n gobeithio",
+       "en": "I was hoping",
+       "intro": "The Welsh for I was hoping is ro'n i'n gobeithio. Ro'n i'n gobeithio."
+      },
+      {
+       "cy": "ei glywed",
+       "en": "hear it",
+       "note": "contains its trigger: 'ei' softens clywed",
+       "intro": "The Welsh for hear it is ei glywed. Ei glywed."
+      }
+     ],
+     "chains": [
+      "which is exactly",
+      "which is exactly what",
+      "which is exactly what I was hoping",
+      "which is exactly what I was hoping to hear"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'mae'r frest' as one piece, like scene 8's 'mae'r cyw iâr'.",
+    "'ei glywed' is 'hear it' ('to hear' is scene 1's 'i'w glywed'); the chain says 'to hear'."
+   ]
+  },
+  {
+   "id": "17.07",
+   "line": "SC17-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Rŵan — dewch i ni tsiecio'r bol.",
+   "en": "Now, let's check the tummy.",
+   "builds": [
+    {
+     "id": "17.07a",
+     "cy": "Rŵan dewch i ni tsiecio'r bol",
+     "en": "Now, let's check the tummy",
+     "pieces": [
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dewch i ni tsiecio",
+       "en": "let's check",
+       "note": "kept whole like scene 1's 'dewch i ni ddechra' (let's start)",
+       "intro": "The Welsh for let's check is dewch i ni tsiecio. Dewch i ni tsiecio."
+      },
+      {
+       "cy": "y bol",
+       "en": "the tummy",
+       "note": "said 'tsiecio'r bol'",
+       "intro": "The Welsh for the tummy is y bol. Y bol."
+      }
+     ],
+     "chains": [
+      "now, let's check",
+      "now, let's check the tummy"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "17.08",
+   "line": "SC17-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Ydy.",
+   "en": "It is.",
+   "builds": [
+    {
+     "id": "17.08a",
+     "cy": "Ydy",
+     "en": "It is",
+     "pieces": [
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "Scene 2's 'ydy' (is): a revisit. Keep it, or drop it as a one-word reply."
+   ]
+  },
+  {
+   "id": "17.09",
+   "line": "SC17-F01-S05",
+   "speaker": "Doctor",
+   "cy": "dyna bob dim — rhowch eich crys yn ôl amdanoch a dewch i ista, ac mi ddeuda i wrthach chi be dw i'n feddwl.",
+   "en": "That's everything, pop your shirt back on and come and sit, and I'll tell you what I'm thinking.",
+   "builds": [
+    {
+     "id": "17.09a",
+     "cy": "dyna bob dim",
+     "en": "That's everything",
+     "pieces": [
+      {
+       "cy": "dyna bob dim",
+       "en": "that's everything",
+       "note": "kept whole: 'that's' is scene 1's 'mae hynna'; contains its trigger ('dyna' softens pob)",
+       "intro": "The Welsh for that's everything is dyna bob dim. Dyna bob dim."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "17.09b",
+     "cy": "rhowch eich crys yn ôl amdanoch",
+     "en": "pop your shirt back on",
+     "pieces": [
+      {
+       "cy": "rhowch",
+       "en": "pop",
+       "note": "'put' is scene 8's 'rhoi'; this is the pod's own 'pop'",
+       "intro": "The Welsh for pop is rhowch. Rhowch."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "crys",
+       "en": "shirt",
+       "intro": "The Welsh for shirt is crys. Crys."
+      },
+      {
+       "cy": "yn ôl amdanoch",
+       "en": "back on",
+       "intro": "The Welsh for back on is yn ôl amdanoch. Yn ôl amdanoch."
+      }
+     ],
+     "chains": [
+      "pop your",
+      "pop your shirt",
+      "pop your shirt back on"
+     ]
+    },
+    {
+     "id": "17.09c",
+     "cy": "a dewch i ista",
+     "en": "and come and sit",
+     "pieces": [
+      {
+       "cy": "a dewch",
+       "en": "and come",
+       "intro": "The Welsh for and come is a dewch. A dewch."
+      },
+      {
+       "cy": "i ista",
+       "en": "to sit",
+       "intro": "The Welsh for to sit is i ista. I ista."
+      }
+     ],
+     "chains": [
+      "and come and sit"
+     ]
+    },
+    {
+     "id": "17.09d",
+     "cy": "ac mi ddeuda i wrthach chi be dw i'n feddwl",
+     "en": "and I'll tell you what I'm thinking",
+     "pieces": [
+      {
+       "cy": "ac mi ddeuda i",
+       "en": "and I'll say",
+       "intro": "The Welsh for and I'll say is ac mi ddeuda i. Ac mi ddeuda i.",
+       "revisitOf": "s21b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wrthach chi",
+       "en": "to you",
+       "note": "like scene 2's 'wrtha i' (to me)",
+       "intro": "The Welsh for to you is wrthach chi. Wrthach chi."
+      },
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "dw i'n feddwl",
+       "en": "I'm thinking",
+       "introCy": "dw i'n meddwl",
+       "note": "met as 'feddwl' after 'be'; introduced unmutated as 'dw i'n meddwl'",
+       "intro": "The Welsh for I'm thinking is dw i'n meddwl. Dw i'n meddwl."
+      }
+     ],
+     "chains": [
+      "and I'll tell you",
+      "and I'll tell you what",
+      "and I'll tell you what I'm thinking"
+     ]
+    }
+   ],
+   "notes": [
+    "The opening 'Iawn,' is left out as a filler.",
+    "4 builds: at the dash, before 'a dewch' and at the comma.",
+    "'ac mi ddeuda i' is scene 1's 'and I'll say'; the chain says 'tell you', as scene 8's kitchen build did."
+   ]
+  },
+  {
+   "id": "17.10",
+   "line": "SC17-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Rŵan dw i'n mynd i wasgu ar eich bol chi — deudwch wrtha i os oes 'na rywbeth yn brifo.",
+   "en": "Now I'm going to press on your tummy, tell me if anything hurts.",
+   "builds": [
+    {
+     "id": "17.10a",
+     "cy": "Rŵan dw i'n mynd i wasgu ar eich bol chi",
+     "en": "Now I'm going to press on your tummy",
+     "pieces": [
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dw i",
+       "en": "I am",
+       "intro": "The Welsh for I am is dw i. Dw i.",
+       "revisitOf": "s26",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn mynd i",
+       "en": "going to",
+       "note": "said 'dw i'n mynd i'",
+       "intro": "The Welsh for going to is yn mynd i. Yn mynd i."
+      },
+      {
+       "cy": "wasgu ar",
+       "en": "press on",
+       "introCy": "gwasgu ar",
+       "note": "met as 'wasgu' after 'mynd i'; introduced unmutated as 'gwasgu ar'",
+       "intro": "The Welsh for press on is gwasgu ar. Gwasgu ar."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "bol chi",
+       "en": "tummy",
+       "note": "the chi goes with eich",
+       "intro": "The Welsh for tummy is bol chi. Bol chi."
+      }
+     ],
+     "chains": [
+      "now I'm",
+      "now I'm going to",
+      "now I'm going to press on",
+      "now I'm going to press on your",
+      "now I'm going to press on your tummy"
+     ]
+    },
+    {
+     "id": "17.10b",
+     "cy": "deudwch wrtha i os oes 'na rywbeth yn brifo",
+     "en": "tell me if anything hurts",
+     "pieces": [
+      {
+       "cy": "deudwch wrtha i",
+       "en": "tell me",
+       "intro": "The Welsh for tell me is deudwch wrtha i. Deudwch wrtha i.",
+       "revisitOf": "s24c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "oes 'na",
+       "en": "is there",
+       "intro": "The Welsh for is there is oes 'na. Oes 'na.",
+       "revisitOf": "t12b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "rywbeth",
+       "en": "something",
+       "introCy": "rhywbeth",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1,
+       "note": "said 'rywbeth' after ''na'"
+      },
+      {
+       "cy": "yn brifo",
+       "en": "hurts",
+       "note": "said ''na rywbeth yn brifo' / 'o'n brifo'",
+       "intro": "The Welsh for hurts is yn brifo. Yn brifo."
+      }
+     ],
+     "chains": [
+      "tell me if",
+      "tell me if there's",
+      "tell me if there's something",
+      "tell me if anything hurts"
+     ],
+     "duplicateOf": "17.04b",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "2 builds at the dash; the second is 17.04's word for word.",
+    "'gwasgu ar' is 'press on' ('press' alone is scene 7's 'pwyswch')."
+   ]
+  },
+  {
+   "id": "17.11",
+   "line": "SC17-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Yn union fan'na",
+   "en": "Right there",
+   "builds": [
+    {
+     "id": "17.11a",
+     "cy": "Yn union fan'na",
+     "en": "Right there",
+     "pieces": [
+      {
+       "cy": "yn union",
+       "en": "exactly",
+       "intro": "The Welsh for exactly is yn union. Yn union."
+      },
+      {
+       "cy": "fan'na",
+       "en": "there",
+       "note": "spoken 'there'; 'right here' is scene 8's 'yn fan'ma'",
+       "intro": "The Welsh for there is fan'na. Fan'na."
+      }
+     ],
+     "chains": [
+      "right there"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'right there' (pod 'just there')."
+   ]
+  },
+  {
+   "id": "17.12",
+   "line": "SC17-F02-S03",
+   "speaker": "Doctor",
+   "cy": "ac ydy o'n brifo mwy pan dw i'n gwasgu i lawr, 'ta pan dw i'n gollwng?",
+   "en": "and does it hurt more when I press down, or when I let go?",
+   "builds": [
+    {
+     "id": "17.12a",
+     "cy": "ac ydy o'n brifo mwy",
+     "en": "and does it hurt more",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "intro": "The Welsh for and is ac. Ac."
+      },
+      {
+       "cy": "ydy o",
+       "en": "does it",
+       "note": "said 'ydy o'n'",
+       "intro": "The Welsh for does it is ydy o. Ydy o."
+      },
+      {
+       "cy": "yn brifo",
+       "en": "hurts",
+       "note": "said ''na rywbeth yn brifo' / 'o'n brifo'",
+       "intro": "The Welsh for hurts is yn brifo. Yn brifo."
+      },
+      {
+       "cy": "mwy",
+       "en": "more",
+       "intro": "The Welsh for more is mwy. Mwy."
+      }
+     ],
+     "chains": [
+      "and does it",
+      "and does it hurt",
+      "and does it hurt more"
+     ]
+    },
+    {
+     "id": "17.12b",
+     "cy": "pan dw i'n gwasgu i lawr",
+     "en": "when I press down",
+     "pieces": [
+      {
+       "cy": "pan dw i",
+       "en": "when I",
+       "note": "said 'pan dw i'n'; plain 'when' is scene 8's 'pryd'",
+       "intro": "The Welsh for when I is pan dw i. Pan dw i."
+      },
+      {
+       "cy": "yn gwasgu i lawr",
+       "en": "press down",
+       "note": "said 'dw i'n gwasgu'",
+       "intro": "The Welsh for press down is yn gwasgu i lawr. Yn gwasgu i lawr."
+      }
+     ],
+     "chains": [
+      "when I press down"
+     ]
+    },
+    {
+     "id": "17.12c",
+     "cy": "'ta pan dw i'n gollwng?",
+     "en": "or when I let go?",
+     "pieces": [
+      {
+       "cy": "'ta",
+       "en": "or",
+       "intro": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
+       "revisitOf": "8.01b",
+       "revisitScene": 8
+      },
+      {
+       "cy": "pan dw i",
+       "en": "when I",
+       "note": "said 'pan dw i'n'; plain 'when' is scene 8's 'pryd'",
+       "intro": "The Welsh for when I is pan dw i. Pan dw i."
+      },
+      {
+       "cy": "yn gollwng",
+       "en": "let go",
+       "intro": "The Welsh for let go is yn gollwng. Yn gollwng."
+      }
+     ],
+     "chains": [
+      "or when I",
+      "or when I let go?"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds at 'pan' and the comma.",
+    "''ta' is scene 8's 'or'."
+   ]
+  },
+  {
+   "id": "17.13",
+   "line": "SC17-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Deudwch wrtha i'n union.",
+   "en": "Tell me exactly.",
+   "builds": [
+    {
+     "id": "17.13a",
+     "cy": "Deudwch wrtha i'n union",
+     "en": "Tell me exactly",
+     "pieces": [
+      {
+       "cy": "deudwch wrtha i",
+       "en": "tell me",
+       "intro": "The Welsh for tell me is deudwch wrtha i. Deudwch wrtha i.",
+       "revisitOf": "s24c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn union",
+       "en": "exactly",
+       "intro": "The Welsh for exactly is yn union. Yn union."
+      }
+     ],
+     "chains": [
+      "tell me exactly"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "17.14",
+   "line": "SC17-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Mae hynna'n bwysig, diolch.",
+   "en": "That's important, thank you.",
+   "builds": [
+    {
+     "id": "17.14a",
+     "cy": "Mae hynna'n bwysig, diolch",
+     "en": "That's important, thank you",
+     "pieces": [
+      {
+       "cy": "mae hynna",
+       "en": "that's",
+       "intro": "The Welsh for that's is mae hynna. Mae hynna.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn bwysig",
+       "en": "important",
+       "note": "contains its trigger: 'yn' softens pwysig",
+       "intro": "The Welsh for important is yn bwysig. Yn bwysig."
+      },
+      {
+       "cy": "diolch",
+       "en": "thank you",
+       "intro": "The Welsh for thank you is diolch. Diolch.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "that's important",
+      "that's important, thank you"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "17.15",
+   "line": "SC17-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Un peth ola cyn i chi ista i lawr — tymheredd ac ocsigen.",
+   "en": "One last thing before you sit down, temperature and oxygen.",
+   "builds": [
+    {
+     "id": "17.15a",
+     "cy": "Un peth ola cyn i chi ista i lawr",
+     "en": "One last thing before you sit down",
+     "pieces": [
+      {
+       "cy": "un peth ola",
+       "en": "one last thing",
+       "intro": "The Welsh for one last thing is un peth ola. Un peth ola."
+      },
+      {
+       "cy": "cyn i chi",
+       "en": "before you",
+       "intro": "The Welsh for before you is cyn i chi. Cyn i chi.",
+       "revisitOf": "7.19b",
+       "revisitScene": 7
+      },
+      {
+       "cy": "ista i lawr",
+       "en": "sit down",
+       "intro": "The Welsh for sit down is ista i lawr. Ista i lawr."
+      }
+     ],
+     "chains": [
+      "one last thing before you",
+      "one last thing before you sit down"
+     ]
+    },
+    {
+     "id": "17.15b",
+     "cy": "tymheredd ac ocsigen",
+     "en": "temperature and oxygen",
+     "pieces": [
+      {
+       "cy": "tymheredd",
+       "en": "temperature",
+       "intro": "The Welsh for temperature is tymheredd. Tymheredd."
+      },
+      {
+       "cy": "ac ocsigen",
+       "en": "and oxygen",
+       "intro": "The Welsh for and oxygen is ac ocsigen. Ac ocsigen."
+      }
+     ],
+     "chains": [
+      "temperature and oxygen"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "17.16",
+   "line": "SC17-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Un bys yn y clip 'ma i mi.",
+   "en": "One finger in this clip for me.",
+   "builds": [
+    {
+     "id": "17.16a",
+     "cy": "Un bys yn y clip 'ma i mi",
+     "en": "One finger in this clip for me",
+     "pieces": [
+      {
+       "cy": "un bys",
+       "en": "one finger",
+       "intro": "The Welsh for one finger is un bys. Un bys."
+      },
+      {
+       "cy": "yn y clip 'ma",
+       "en": "in this clip",
+       "note": "kept whole, like scene 8's 'yn y cawl'",
+       "intro": "The Welsh for in this clip is yn y clip 'ma. Yn y clip 'ma."
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "one finger in this clip",
+      "one finger in this clip for me"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "17.17",
+   "line": "SC17-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Dw i'n mynd i wrando ar eich brest chi.",
+   "en": "I'm going to listen to your chest.",
+   "builds": [
+    {
+     "id": "17.17a",
+     "cy": "Dw i'n mynd i wrando ar eich brest chi",
+     "en": "I'm going to listen to your chest",
+     "pieces": [
+      {
+       "cy": "dw i",
+       "en": "I am",
+       "intro": "The Welsh for I am is dw i. Dw i.",
+       "revisitOf": "s26",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn mynd i",
+       "en": "going to",
+       "note": "said 'dw i'n mynd i'",
+       "intro": "The Welsh for going to is yn mynd i. Yn mynd i."
+      },
+      {
+       "cy": "wrando ar",
+       "en": "listen to",
+       "introCy": "gwrando ar",
+       "note": "met as 'wrando' after 'mynd i'; introduced unmutated as 'gwrando ar'",
+       "intro": "The Welsh for listen to is gwrando ar. Gwrando ar."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "brest chi",
+       "en": "chest",
+       "note": "the chi goes with eich, as scene 8's 'prydau chi'",
+       "intro": "The Welsh for chest is brest chi. Brest chi."
+      }
+     ],
+     "chains": [
+      "I'm going to",
+      "I'm going to listen to",
+      "I'm going to listen to your",
+      "I'm going to listen to your chest"
+     ]
+    }
+   ],
+   "notes": [
+    "17.01 without 'jesd'."
+   ]
+  },
+  {
+   "id": "17.18",
+   "line": "SC17-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Cymrwch anadl ddofn i mewn i mi... ac allan.",
+   "en": "Take a deep breath in for me... and out.",
+   "builds": [
+    {
+     "id": "17.18a",
+     "cy": "Cymrwch anadl ddofn i mewn i mi",
+     "en": "Take a deep breath in for me",
+     "pieces": [
+      {
+       "cy": "cymrwch anadl",
+       "en": "take a breath",
+       "note": "kept whole: 'take' alone is scene 1's 'cymryd'",
+       "intro": "The Welsh for take a breath is cymrwch anadl. Cymrwch anadl."
+      },
+      {
+       "cy": "ddofn",
+       "en": "deep",
+       "introCy": "dwfn",
+       "note": "met as 'ddofn' after the feminine 'anadl'; introduced as plain 'dwfn'",
+       "intro": "The Welsh for deep is dwfn. Dwfn."
+      },
+      {
+       "cy": "i mewn",
+       "en": "into",
+       "intro": "The Welsh for into is i mewn. I mewn.",
+       "revisitOf": "7.04b",
+       "revisitScene": 7,
+       "note": "the 'in' of breathing in"
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "take a deep breath",
+      "take a deep breath in",
+      "take a deep breath in for me"
+     ],
+     "duplicateOf": "17.02a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "17.18b",
+     "cy": "ac allan",
+     "en": "and out",
+     "pieces": [
+      {
+       "cy": "ac allan",
+       "en": "and out",
+       "intro": "The Welsh for and out is ac allan. Ac allan."
+      }
+     ],
+     "chains": [],
+     "duplicateOf": "17.02b",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "17.02 word for word: both builds are revisits."
+   ]
+  },
+  {
+   "id": "17.19",
+   "line": "SC17-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Mae hynny'n iawn — anadlwch yn normal, mi fedra i glywed be dw i ei angen.",
+   "en": "That's okay, just breathe normally, I can hear what I need.",
+   "builds": [
+    {
+     "id": "17.19a",
+     "cy": "Mae hynny'n iawn",
+     "en": "That's okay",
+     "pieces": [
+      {
+       "cy": "mae hynny'n iawn",
+       "en": "that's okay",
+       "intro": "The Welsh for that's okay is mae hynny'n iawn. Mae hynny'n iawn.",
+       "revisitOf": "7.18a",
+       "revisitScene": 7
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "17.19b",
+     "cy": "anadlwch yn normal",
+     "en": "breathe normally",
+     "pieces": [
+      {
+       "cy": "anadlwch",
+       "en": "breathe",
+       "intro": "The Welsh for breathe is anadlwch. Anadlwch."
+      },
+      {
+       "cy": "yn normal",
+       "en": "normally",
+       "intro": "The Welsh for normally is yn normal. Yn normal."
+      }
+     ],
+     "chains": [
+      "breathe normally"
+     ]
+    },
+    {
+     "id": "17.19c",
+     "cy": "mi fedra i glywed be dw i ei angen",
+     "en": "I can hear what I need",
+     "pieces": [
+      {
+       "cy": "mi fedra i",
+       "en": "I can",
+       "intro": "The Welsh for I can is mi fedra i. Mi fedra i.",
+       "revisitOf": "s02a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "glywed",
+       "en": "hear",
+       "introCy": "clywed",
+       "intro": "The Welsh for hear is clywed. Clywed.",
+       "revisitOf": "8.16a",
+       "revisitScene": 8,
+       "note": "said 'glywed' after 'mi fedra i'"
+      },
+      {
+       "cy": "be dw i ei angen",
+       "en": "what I need",
+       "note": "kept whole: 'I need' is scene 1's 'dw i angen'",
+       "intro": "The Welsh for what I need is be dw i ei angen. Be dw i ei angen."
+      }
+     ],
+     "chains": [
+      "I can hear",
+      "I can hear what I need"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds at the dash and the comma.",
+    "The pod English has 'just'; the Welsh has none, so the builds don't."
+   ]
+  },
+  {
+   "id": "17.20",
+   "line": "SC17-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Ydy o'n brifo pan dach chi'n pesychu?",
+   "en": "Does it hurt when you cough?",
+   "builds": [
+    {
+     "id": "17.20a",
+     "cy": "Ydy o'n brifo pan dach chi'n pesychu?",
+     "en": "Does it hurt when you cough?",
+     "pieces": [
+      {
+       "cy": "ydy o",
+       "en": "does it",
+       "note": "said 'ydy o'n'",
+       "intro": "The Welsh for does it is ydy o. Ydy o."
+      },
+      {
+       "cy": "yn brifo",
+       "en": "hurts",
+       "note": "said ''na rywbeth yn brifo' / 'o'n brifo'",
+       "intro": "The Welsh for hurts is yn brifo. Yn brifo."
+      },
+      {
+       "cy": "pan dach chi",
+       "en": "when you",
+       "note": "said 'pan dach chi'n'",
+       "intro": "The Welsh for when you is pan dach chi. Pan dach chi."
+      },
+      {
+       "cy": "yn pesychu",
+       "en": "cough",
+       "intro": "The Welsh for cough is yn pesychu. Yn pesychu."
+      }
+     ],
+     "chains": [
+      "does it hurt",
+      "does it hurt when you",
+      "does it hurt when you cough?"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "17.21",
+   "line": "SC17-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Dangoswch i mi lle.",
+   "en": "Show me where.",
+   "builds": [
+    {
+     "id": "17.21a",
+     "cy": "Dangoswch i mi lle",
+     "en": "Show me where",
+     "pieces": [
+      {
+       "cy": "dangoswch i mi",
+       "en": "show me",
+       "intro": "The Welsh for show me is dangoswch i mi. Dangoswch i mi."
+      },
+      {
+       "cy": "lle",
+       "en": "where",
+       "intro": "The Welsh for where is lle. Lle."
+      }
+     ],
+     "chains": [
+      "show me where"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "17.22",
+   "line": "SC17-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Wedi'i nodi.",
+   "en": "Noted.",
+   "builds": [
+    {
+     "id": "17.22a",
+     "cy": "Wedi'i nodi",
+     "en": "Noted",
+     "pieces": [
+      {
+       "cy": "wedi'i nodi",
+       "en": "been noted",
+       "intro": "The Welsh for been noted is wedi'i nodi. Wedi'i nodi.",
+       "revisitOf": "8.14b",
+       "revisitScene": 8
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "Scene 8's 'been noted': a revisit."
+   ]
+  },
+  {
+   "id": "17.23",
+   "line": "SC17-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Rhowch eich crys yn ôl amdanoch a steddwch, ac mi ddeuda i wrthach chi be dw i'n feddwl.",
+   "en": "Pop your shirt back on and have a seat, and I'll tell you what I'm thinking.",
+   "builds": [
+    {
+     "id": "17.23a",
+     "cy": "rhowch eich crys yn ôl amdanoch",
+     "en": "pop your shirt back on",
+     "pieces": [
+      {
+       "cy": "rhowch",
+       "en": "pop",
+       "note": "'put' is scene 8's 'rhoi'; this is the pod's own 'pop'",
+       "intro": "The Welsh for pop is rhowch. Rhowch."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "crys",
+       "en": "shirt",
+       "intro": "The Welsh for shirt is crys. Crys."
+      },
+      {
+       "cy": "yn ôl amdanoch",
+       "en": "back on",
+       "intro": "The Welsh for back on is yn ôl amdanoch. Yn ôl amdanoch."
+      }
+     ],
+     "chains": [
+      "pop your",
+      "pop your shirt",
+      "pop your shirt back on"
+     ],
+     "duplicateOf": "17.09b",
+     "autoDuplicate": true
+    },
+    {
+     "id": "17.23b",
+     "cy": "a steddwch",
+     "en": "and have a seat",
+     "pieces": [
+      {
+       "cy": "a steddwch",
+       "en": "and have a seat",
+       "intro": "The Welsh for and have a seat is a steddwch. A steddwch."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "17.23c",
+     "cy": "ac mi ddeuda i wrthach chi be dw i'n feddwl",
+     "en": "and I'll tell you what I'm thinking",
+     "pieces": [
+      {
+       "cy": "ac mi ddeuda i",
+       "en": "and I'll say",
+       "intro": "The Welsh for and I'll say is ac mi ddeuda i. Ac mi ddeuda i.",
+       "revisitOf": "s21b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wrthach chi",
+       "en": "to you",
+       "note": "like scene 2's 'wrtha i' (to me)",
+       "intro": "The Welsh for to you is wrthach chi. Wrthach chi."
+      },
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "dw i'n feddwl",
+       "en": "I'm thinking",
+       "introCy": "dw i'n meddwl",
+       "note": "met as 'feddwl' after 'be'; introduced unmutated as 'dw i'n meddwl'",
+       "intro": "The Welsh for I'm thinking is dw i'n meddwl. Dw i'n meddwl."
+      }
+     ],
+     "chains": [
+      "and I'll tell you",
+      "and I'll tell you what",
+      "and I'll tell you what I'm thinking"
+     ],
+     "duplicateOf": "17.09d",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "3 builds; the first and last are 17.09's word for word.",
+    "'a steddwch' kept whole as 'and have a seat'; 'sit down' is 'ista i lawr' (17.15)."
+   ]
+  }
+ ]
+}
