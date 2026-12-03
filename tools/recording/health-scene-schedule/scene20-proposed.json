@@ -1,0 +1,1325 @@
+{
+ "scene": 20,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json",
+  "scene17-proposed.json",
+  "scene18-proposed.json",
+  "scene19-proposed.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC20-F02-S05",
+   "text": "'efo eich fferyllydd chi' is uncontracted (reads written). Proposed spoken form: 'efo'ch fferyllydd chi'. The build is the same either way."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "20.01",
+   "line": "SC20-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Dw i'n mynd i roi cwrs o wrthfiotigau i chi.",
+   "en": "I'm going to give you a course of antibiotics.",
+   "builds": [
+    {
+     "id": "20.01a",
+     "cy": "Dw i'n mynd i roi cwrs o wrthfiotigau i chi",
+     "en": "I'm going to give you a course of antibiotics",
+     "pieces": [
+      {
+       "cy": "dw i",
+       "en": "I am",
+       "intro": "The Welsh for I am is dw i. Dw i.",
+       "revisitOf": "s26",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn mynd i",
+       "en": "going to",
+       "intro": "The Welsh for going to is yn mynd i. Yn mynd i.",
+       "revisitOf": "17.01a",
+       "revisitScene": 17
+      },
+      {
+       "cy": "roi",
+       "en": "give",
+       "introCy": "rhoi",
+       "note": "met as 'roi' after 'mynd i'; introduced unmutated as 'rhoi'",
+       "intro": "The Welsh for give is rhoi. Rhoi."
+      },
+      {
+       "cy": "cwrs",
+       "en": "a course",
+       "intro": "The Welsh for a course is cwrs. Cwrs."
+      },
+      {
+       "cy": "o wrthfiotigau",
+       "en": "of antibiotics",
+       "intro": "The Welsh for of antibiotics is o wrthfiotigau. O wrthfiotigau.",
+       "revisitOf": "18.06b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "I'm going to",
+      "I'm going to give",
+      "I'm going to give a course",
+      "I'm going to give a course of antibiotics",
+      "I'm going to give you a course of antibiotics"
+     ]
+    }
+   ],
+   "notes": [
+    "'rhoi' is scene 8's 'put'; here it is 'give', the same Welsh under a second English.",
+    "Welsh says 'give a course of antibiotics to you'; the last chain is in English order."
+   ]
+  },
+  {
+   "id": "20.02",
+   "line": "SC20-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Cymrwch un ddwywaith y dydd, bore a gyda'r nos, a gorffennwch y cwrs cyfan hyd yn oed os dach chi'n teimlo'n well.",
+   "en": "Take one twice a day, morning and evening, and finish the whole course even if you feel better.",
+   "builds": [
+    {
+     "id": "20.02a",
+     "cy": "Cymrwch un ddwywaith y dydd",
+     "en": "Take one twice a day",
+     "pieces": [
+      {
+       "cy": "cymrwch un",
+       "en": "take one",
+       "note": "kept whole: 'take' alone is scene 1's 'cymryd'",
+       "intro": "The Welsh for take one is cymrwch un. Cymrwch un."
+      },
+      {
+       "cy": "ddwywaith y dydd",
+       "en": "twice a day",
+       "note": "spoken 'ddwywaith' (softened as an adverb)",
+       "intro": "The Welsh for twice a day is ddwywaith y dydd. Ddwywaith y dydd."
+      }
+     ],
+     "chains": [
+      "take one twice a day"
+     ]
+    },
+    {
+     "id": "20.02b",
+     "cy": "bore a gyda'r nos",
+     "en": "morning and evening",
+     "pieces": [
+      {
+       "cy": "bore",
+       "en": "morning",
+       "intro": "The Welsh for morning is bore. Bore."
+      },
+      {
+       "cy": "a gyda'r nos",
+       "en": "and evening",
+       "intro": "The Welsh for and evening is a gyda'r nos. A gyda'r nos."
+      }
+     ],
+     "chains": [
+      "morning and evening"
+     ]
+    },
+    {
+     "id": "20.02c",
+     "cy": "a gorffennwch y cwrs cyfan",
+     "en": "and finish the whole course",
+     "pieces": [
+      {
+       "cy": "a gorffennwch",
+       "en": "and finish",
+       "intro": "The Welsh for and finish is a gorffennwch. A gorffennwch."
+      },
+      {
+       "cy": "y cwrs cyfan",
+       "en": "the whole course",
+       "intro": "The Welsh for the whole course is y cwrs cyfan. Y cwrs cyfan."
+      }
+     ],
+     "chains": [
+      "and finish the whole course"
+     ]
+    },
+    {
+     "id": "20.02d",
+     "cy": "hyd yn oed os dach chi'n teimlo'n well",
+     "en": "even if you feel better",
+     "pieces": [
+      {
+       "cy": "hyd yn oed",
+       "en": "even",
+       "intro": "The Welsh for even is hyd yn oed. Hyd yn oed."
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn teimlo",
+       "en": "feeling",
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
+       "revisitOf": "18.02b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yn well",
+       "en": "better",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "even if",
+      "even if you",
+      "even if you feel",
+      "even if you feel better"
+     ]
+    }
+   ],
+   "notes": [
+    "4 builds at the commas and before 'hyd yn oed'.",
+    "'yn teimlo' (feeling) and 'yn well' (better) are scene 18's; the chains say 'feel better'."
+   ]
+  },
+  {
+   "id": "20.03",
+   "line": "SC20-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Dyna fo'n union.",
+   "en": "That's it exactly.",
+   "builds": [
+    {
+     "id": "20.03a",
+     "cy": "Dyna fo'n union",
+     "en": "That's it exactly",
+     "pieces": [
+      {
+       "cy": "dyna fo",
+       "en": "that's it",
+       "intro": "The Welsh for that's it is dyna fo. Dyna fo.",
+       "revisitOf": "18.12a",
+       "revisitScene": 18
+      },
+      {
+       "cy": "'n union",
+       "en": "exactly",
+       "introCy": "yn union",
+       "intro": "The Welsh for exactly is yn union. Yn union.",
+       "revisitOf": "17.06b",
+       "revisitScene": 17
+      }
+     ],
+     "chains": [
+      "that's it exactly"
+     ],
+     "duplicateOf": "18.12a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Scene 18's 'Dyna fo'n union' word for word: a revisit."
+   ]
+  },
+  {
+   "id": "20.04",
+   "line": "SC20-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Gosodwch larwm ar eich ffôn os ydy o'n helpu — brecwast a swper ydy'r ffordd hawdd o gofio.",
+   "en": "Set an alarm on your phone if it helps, breakfast and supper is the easy way to remember.",
+   "builds": [
+    {
+     "id": "20.04a",
+     "cy": "Gosodwch larwm ar eich ffôn",
+     "en": "Set an alarm on your phone",
+     "pieces": [
+      {
+       "cy": "gosodwch larwm",
+       "en": "set an alarm",
+       "intro": "The Welsh for set an alarm is gosodwch larwm. Gosodwch larwm."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "ffôn",
+       "en": "phone",
+       "intro": "The Welsh for phone is ffôn. Ffôn."
+      }
+     ],
+     "chains": [
+      "set an alarm on",
+      "set an alarm on your",
+      "set an alarm on your phone"
+     ]
+    },
+    {
+     "id": "20.04b",
+     "cy": "os ydy o'n helpu",
+     "en": "if it helps",
+     "pieces": [
+      {
+       "cy": "os ydy o",
+       "en": "if it's",
+       "intro": "The Welsh for if it's is os ydy o. Os ydy o.",
+       "revisitOf": "19.10b",
+       "revisitScene": 19
+      },
+      {
+       "cy": "yn helpu",
+       "en": "helps",
+       "note": "'help you' is scene 2's 'eich helpu chi'",
+       "intro": "The Welsh for helps is yn helpu. Yn helpu."
+      }
+     ],
+     "chains": [
+      "if it helps"
+     ]
+    },
+    {
+     "id": "20.04c",
+     "cy": "brecwast a swper ydy'r ffordd hawdd o gofio",
+     "en": "breakfast and supper is the easy way to remember",
+     "pieces": [
+      {
+       "cy": "brecwast a swper",
+       "en": "breakfast and supper",
+       "intro": "The Welsh for breakfast and supper is brecwast a swper. Brecwast a swper."
+      },
+      {
+       "cy": "ydy'r ffordd hawdd",
+       "en": "is the easy way",
+       "intro": "The Welsh for is the easy way is ydy'r ffordd hawdd. Ydy'r ffordd hawdd."
+      },
+      {
+       "cy": "o gofio",
+       "en": "of remembering",
+       "note": "contains its trigger: 'o' softens cofio; 'to remember' is scene 2's 'i'w cofio'",
+       "intro": "The Welsh for of remembering is o gofio. O gofio."
+      }
+     ],
+     "chains": [
+      "breakfast and supper is the easy way",
+      "breakfast and supper is the easy way to remember"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds, split before 'os' and at the dash.",
+    "'os ydy o' is scene 19's 'if it's'."
+   ]
+  },
+  {
+   "id": "20.05",
+   "line": "SC20-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Mae'r presgripsiwn wedi mynd yn electronig at eich fferyllydd chi — mi fydd o'n barod o fewn yr awr.",
+   "en": "The prescription's gone electronically to your chemist, it'll be ready within the hour.",
+   "builds": [
+    {
+     "id": "20.05a",
+     "cy": "Mae'r presgripsiwn wedi mynd yn electronig at eich fferyllydd chi",
+     "en": "The prescription's gone electronically to your chemist",
+     "pieces": [
+      {
+       "cy": "mae'r presgripsiwn",
+       "en": "the prescription has",
+       "note": "kept whole, like scene 17's 'mae'r frest'",
+       "intro": "The Welsh for the prescription has is mae'r presgripsiwn. Mae'r presgripsiwn."
+      },
+      {
+       "cy": "wedi mynd",
+       "en": "gone",
+       "intro": "The Welsh for gone is wedi mynd. Wedi mynd."
+      },
+      {
+       "cy": "yn electronig",
+       "en": "electronically",
+       "intro": "The Welsh for electronically is yn electronig. Yn electronig."
+      },
+      {
+       "cy": "at",
+       "en": "to",
+       "note": "the 'at' of sending to someone",
+       "intro": "The Welsh for to is at. At."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "fferyllydd chi",
+       "en": "chemist",
+       "note": "the chi goes with eich",
+       "intro": "The Welsh for chemist is fferyllydd chi. Fferyllydd chi."
+      }
+     ],
+     "chains": [
+      "the prescription's gone",
+      "the prescription's gone electronically",
+      "the prescription's gone electronically to",
+      "the prescription's gone electronically to your",
+      "the prescription's gone electronically to your chemist"
+     ]
+    },
+    {
+     "id": "20.05b",
+     "cy": "mi fydd o'n barod o fewn yr awr",
+     "en": "it'll be ready within the hour",
+     "pieces": [
+      {
+       "cy": "mi fydd",
+       "en": "will be",
+       "intro": "The Welsh for will be is mi fydd. Mi fydd.",
+       "revisitOf": "7.08b",
+       "revisitScene": 7
+      },
+      {
+       "cy": "o",
+       "en": "it",
+       "intro": "The Welsh for it is o. O.",
+       "revisitOf": "7.13b",
+       "revisitScene": 7
+      },
+      {
+       "cy": "yn barod",
+       "en": "ready",
+       "note": "same Welsh as scene 7's 'already'",
+       "intro": "The Welsh for ready is yn barod. Yn barod."
+      },
+      {
+       "cy": "o fewn",
+       "en": "within",
+       "intro": "The Welsh for within is o fewn. O fewn.",
+       "revisitOf": "18.05b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yr awr",
+       "en": "the hour",
+       "intro": "The Welsh for the hour is yr awr. Yr awr."
+      }
+     ],
+     "chains": [
+      "it'll be",
+      "it'll be ready",
+      "it'll be ready within",
+      "it'll be ready within the hour"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'yn barod' is taught as 'ready' here; scene 7 met it as 'already'."
+   ]
+  },
+  {
+   "id": "20.06",
+   "line": "SC20-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Cwrs o wrthfiotigau — un ddwywaith y dydd, a gorffennwch y cwrs cyfan hyd yn oed os dach chi'n teimlo'n well.",
+   "en": "A course of antibiotics, one twice a day, and finish the whole course even if you feel better.",
+   "builds": [
+    {
+     "id": "20.06a",
+     "cy": "Cwrs o wrthfiotigau",
+     "en": "A course of antibiotics",
+     "pieces": [
+      {
+       "cy": "cwrs",
+       "en": "a course",
+       "intro": "The Welsh for a course is cwrs. Cwrs."
+      },
+      {
+       "cy": "o wrthfiotigau",
+       "en": "of antibiotics",
+       "intro": "The Welsh for of antibiotics is o wrthfiotigau. O wrthfiotigau.",
+       "revisitOf": "18.06b",
+       "revisitScene": 18
+      }
+     ],
+     "chains": [
+      "a course of antibiotics"
+     ]
+    },
+    {
+     "id": "20.06b",
+     "cy": "un ddwywaith y dydd",
+     "en": "one twice a day",
+     "pieces": [
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un."
+      },
+      {
+       "cy": "ddwywaith y dydd",
+       "en": "twice a day",
+       "note": "spoken 'ddwywaith' (softened as an adverb)",
+       "intro": "The Welsh for twice a day is ddwywaith y dydd. Ddwywaith y dydd."
+      }
+     ],
+     "chains": [
+      "one twice a day"
+     ]
+    },
+    {
+     "id": "20.06c",
+     "cy": "a gorffennwch y cwrs cyfan",
+     "en": "and finish the whole course",
+     "pieces": [
+      {
+       "cy": "a gorffennwch",
+       "en": "and finish",
+       "intro": "The Welsh for and finish is a gorffennwch. A gorffennwch."
+      },
+      {
+       "cy": "y cwrs cyfan",
+       "en": "the whole course",
+       "intro": "The Welsh for the whole course is y cwrs cyfan. Y cwrs cyfan."
+      }
+     ],
+     "chains": [
+      "and finish the whole course"
+     ],
+     "duplicateOf": "20.02c",
+     "autoDuplicate": true
+    },
+    {
+     "id": "20.06d",
+     "cy": "hyd yn oed os dach chi'n teimlo'n well",
+     "en": "even if you feel better",
+     "pieces": [
+      {
+       "cy": "hyd yn oed",
+       "en": "even",
+       "intro": "The Welsh for even is hyd yn oed. Hyd yn oed."
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn teimlo",
+       "en": "feeling",
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
+       "revisitOf": "18.02b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yn well",
+       "en": "better",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "even if",
+      "even if you",
+      "even if you feel",
+      "even if you feel better"
+     ],
+     "duplicateOf": "20.02d",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "4 builds; the last two are 20.02's word for word."
+   ]
+  },
+  {
+   "id": "20.07",
+   "line": "SC20-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Gwell peidio efo'r rhain — mi fedar alcohol neud y sgil-effeithiau'n waeth.",
+   "en": "Best not with these, alcohol can make the side effects worse.",
+   "builds": [
+    {
+     "id": "20.07a",
+     "cy": "Gwell peidio efo'r rhain",
+     "en": "Best not with these",
+     "pieces": [
+      {
+       "cy": "gwell peidio",
+       "en": "best not",
+       "intro": "The Welsh for best not is gwell peidio. Gwell peidio."
+      },
+      {
+       "cy": "efo'r rhain",
+       "en": "with these",
+       "intro": "The Welsh for with these is efo'r rhain. Efo'r rhain."
+      }
+     ],
+     "chains": [
+      "best not with these"
+     ]
+    },
+    {
+     "id": "20.07b",
+     "cy": "mi fedar alcohol neud y sgil-effeithiau'n waeth",
+     "en": "alcohol can make the side effects worse",
+     "pieces": [
+      {
+       "cy": "mi fedar",
+       "en": "can",
+       "intro": "The Welsh for can, as in someone can, is mi fedar. Mi fedar.",
+       "revisitOf": "t17b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "alcohol",
+       "en": "alcohol",
+       "intro": "The Welsh for alcohol is alcohol. Alcohol."
+      },
+      {
+       "cy": "neud",
+       "en": "make",
+       "introCy": "gneud",
+       "note": "met as 'neud' after the subject; introduced as 'gneud'",
+       "intro": "The Welsh for make is gneud. Gneud."
+      },
+      {
+       "cy": "y sgil-effeithiau",
+       "en": "the side effects",
+       "intro": "The Welsh for the side effects is y sgil-effeithiau. Y sgil-effeithiau."
+      },
+      {
+       "cy": "yn waeth",
+       "en": "worse",
+       "intro": "The Welsh for worse is yn waeth. Yn waeth."
+      }
+     ],
+     "chains": [
+      "alcohol can",
+      "alcohol can make",
+      "alcohol can make the side effects",
+      "alcohol can make the side effects worse"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Welsh puts 'can' first ('can alcohol make'); the chains are in English order."
+   ]
+  },
+  {
+   "id": "20.08",
+   "line": "SC20-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Wneith wythnos i ffwrdd ddim drwg.",
+   "en": "A week off won't do any harm.",
+   "builds": [
+    {
+     "id": "20.08a",
+     "cy": "Wneith wythnos i ffwrdd ddim drwg",
+     "en": "A week off won't do any harm",
+     "pieces": [
+      {
+       "cy": "wneith",
+       "en": "will",
+       "introCy": "mi wneith",
+       "intro": "The Welsh for will is mi wneith. Mi wneith.",
+       "revisitOf": "18.11a",
+       "revisitScene": 18,
+       "note": "said without 'mi'"
+      },
+      {
+       "cy": "wythnos",
+       "en": "a week",
+       "intro": "The Welsh for a week is wythnos. Wythnos.",
+       "revisitOf": "18.06b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "i ffwrdd",
+       "en": "off",
+       "intro": "The Welsh for off is i ffwrdd. I ffwrdd."
+      },
+      {
+       "cy": "ddim drwg",
+       "en": "no harm",
+       "intro": "The Welsh for no harm is ddim drwg. Ddim drwg."
+      }
+     ],
+     "chains": [
+      "a week will",
+      "a week off will",
+      "a week off won't do any harm"
+     ]
+    }
+   ],
+   "notes": [
+    "'mi wneith' (will) is scene 18's; Welsh says 'will a week off do no harm'."
+   ]
+  },
+  {
+   "id": "20.09",
+   "line": "SC20-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Dw i'n siŵr y bydd hi!",
+   "en": "I'm sure she will!",
+   "builds": [
+    {
+     "id": "20.09a",
+     "cy": "Dw i'n siŵr y bydd hi!",
+     "en": "I'm sure she will!",
+     "pieces": [
+      {
+       "cy": "dw i'n siŵr",
+       "en": "I'm sure",
+       "intro": "The Welsh for I'm sure is dw i'n siŵr. Dw i'n siŵr."
+      },
+      {
+       "cy": "y bydd hi",
+       "en": "she will",
+       "intro": "The Welsh for she will is y bydd hi. Y bydd hi."
+      }
+     ],
+     "chains": [
+      "I'm sure she will!"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "20.10",
+   "line": "SC20-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Mi fydd y presgripsiwn efo eich fferyllydd chi o fewn yr awr.",
+   "en": "The prescription will be with your chemist within the hour.",
+   "builds": [
+    {
+     "id": "20.10a",
+     "cy": "Mi fydd y presgripsiwn efo eich fferyllydd chi",
+     "en": "The prescription will be with your chemist",
+     "pieces": [
+      {
+       "cy": "mi fydd",
+       "en": "will be",
+       "intro": "The Welsh for will be is mi fydd. Mi fydd.",
+       "revisitOf": "7.08b",
+       "revisitScene": 7
+      },
+      {
+       "cy": "y presgripsiwn",
+       "en": "the prescription",
+       "intro": "The Welsh for the prescription is y presgripsiwn. Y presgripsiwn."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "fferyllydd chi",
+       "en": "chemist",
+       "note": "the chi goes with eich",
+       "intro": "The Welsh for chemist is fferyllydd chi. Fferyllydd chi."
+      }
+     ],
+     "chains": [
+      "the prescription will be",
+      "the prescription will be with",
+      "the prescription will be with your",
+      "the prescription will be with your chemist"
+     ]
+    },
+    {
+     "id": "20.10b",
+     "cy": "o fewn yr awr",
+     "en": "within the hour",
+     "pieces": [
+      {
+       "cy": "o fewn",
+       "en": "within",
+       "intro": "The Welsh for within is o fewn. O fewn.",
+       "revisitOf": "18.05b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yr awr",
+       "en": "the hour",
+       "intro": "The Welsh for the hour is yr awr. Yr awr."
+      }
+     ],
+     "chains": [
+      "within the hour"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, split before 'o fewn'."
+   ]
+  },
+  {
+   "id": "20.11",
+   "line": "SC20-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Cwrs o wrthfiotigau — un ddwywaith y dydd, a gorffennwch y cwrs cyfan hyd yn oed os dach chi'n teimlo'n well.",
+   "en": "A course of antibiotics, one twice a day, and finish the whole course even if you feel better.",
+   "builds": [
+    {
+     "id": "20.11a",
+     "cy": "Cwrs o wrthfiotigau",
+     "en": "A course of antibiotics",
+     "pieces": [
+      {
+       "cy": "cwrs",
+       "en": "a course",
+       "intro": "The Welsh for a course is cwrs. Cwrs."
+      },
+      {
+       "cy": "o wrthfiotigau",
+       "en": "of antibiotics",
+       "intro": "The Welsh for of antibiotics is o wrthfiotigau. O wrthfiotigau.",
+       "revisitOf": "18.06b",
+       "revisitScene": 18
+      }
+     ],
+     "chains": [
+      "a course of antibiotics"
+     ],
+     "duplicateOf": "20.06a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "20.11b",
+     "cy": "un ddwywaith y dydd",
+     "en": "one twice a day",
+     "pieces": [
+      {
+       "cy": "un",
+       "en": "one",
+       "intro": "The Welsh for one is un. Un."
+      },
+      {
+       "cy": "ddwywaith y dydd",
+       "en": "twice a day",
+       "note": "spoken 'ddwywaith' (softened as an adverb)",
+       "intro": "The Welsh for twice a day is ddwywaith y dydd. Ddwywaith y dydd."
+      }
+     ],
+     "chains": [
+      "one twice a day"
+     ],
+     "duplicateOf": "20.06b",
+     "autoDuplicate": true
+    },
+    {
+     "id": "20.11c",
+     "cy": "a gorffennwch y cwrs cyfan",
+     "en": "and finish the whole course",
+     "pieces": [
+      {
+       "cy": "a gorffennwch",
+       "en": "and finish",
+       "intro": "The Welsh for and finish is a gorffennwch. A gorffennwch."
+      },
+      {
+       "cy": "y cwrs cyfan",
+       "en": "the whole course",
+       "intro": "The Welsh for the whole course is y cwrs cyfan. Y cwrs cyfan."
+      }
+     ],
+     "chains": [
+      "and finish the whole course"
+     ],
+     "duplicateOf": "20.02c",
+     "autoDuplicate": true
+    },
+    {
+     "id": "20.11d",
+     "cy": "hyd yn oed os dach chi'n teimlo'n well",
+     "en": "even if you feel better",
+     "pieces": [
+      {
+       "cy": "hyd yn oed",
+       "en": "even",
+       "intro": "The Welsh for even is hyd yn oed. Hyd yn oed."
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn teimlo",
+       "en": "feeling",
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
+       "revisitOf": "18.02b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yn well",
+       "en": "better",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "even if",
+      "even if you",
+      "even if you feel",
+      "even if you feel better"
+     ],
+     "duplicateOf": "20.02d",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "20.06 word for word: all 4 builds are revisits."
+   ]
+  },
+  {
+   "id": "20.12",
+   "line": "SC20-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Cymrwch nhw efo bwyd — mae hynny'n gwarchod y stumog.",
+   "en": "Take them with food, that protects the stomach.",
+   "builds": [
+    {
+     "id": "20.12a",
+     "cy": "Cymrwch nhw efo bwyd",
+     "en": "Take them with food",
+     "pieces": [
+      {
+       "cy": "cymrwch nhw",
+       "en": "take them",
+       "note": "kept whole: 'take' alone is scene 1's 'cymryd'",
+       "intro": "The Welsh for take them is cymrwch nhw. Cymrwch nhw."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "bwyd",
+       "en": "food",
+       "intro": "The Welsh for food is bwyd. Bwyd."
+      }
+     ],
+     "chains": [
+      "take them with",
+      "take them with food"
+     ]
+    },
+    {
+     "id": "20.12b",
+     "cy": "mae hynny'n gwarchod y stumog",
+     "en": "that protects the stomach",
+     "pieces": [
+      {
+       "cy": "mae hynny",
+       "en": "that is",
+       "note": "said 'mae hynny'n'",
+       "intro": "The Welsh for that is is mae hynny. Mae hynny."
+      },
+      {
+       "cy": "yn gwarchod",
+       "en": "protecting",
+       "intro": "The Welsh for protecting is yn gwarchod. Yn gwarchod."
+      },
+      {
+       "cy": "y stumog",
+       "en": "the stomach",
+       "intro": "The Welsh for the stomach is y stumog. Y stumog."
+      }
+     ],
+     "chains": [
+      "that protects",
+      "that protects the stomach"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "20.13",
+   "line": "SC20-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Ac os ydyn nhw'n dal i'ch ypsetio chi, ffoniwch ni yn hytrach na jesd stopio — stopio hanner ffordd ydy sut mae heintiau'n dod yn ôl yn gryfach.",
+   "en": "And if they still upset you, ring us rather than just stopping, stopping halfway is how infections come back stronger.",
+   "builds": [
+    {
+     "id": "20.13a",
+     "cy": "Ac os ydyn nhw'n dal i'ch ypsetio chi",
+     "en": "And if they still upset you",
+     "pieces": [
+      {
+       "cy": "ac os",
+       "en": "and if",
+       "intro": "The Welsh for and if is ac os. Ac os.",
+       "revisitOf": "s21a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "ydyn nhw",
+       "en": "they",
+       "note": "said 'ydyn nhw'n'",
+       "intro": "The Welsh for they is ydyn nhw. Ydyn nhw."
+      },
+      {
+       "cy": "yn dal i",
+       "en": "still",
+       "intro": "The Welsh for still is yn dal i. Yn dal i."
+      },
+      {
+       "cy": "eich ypsetio chi",
+       "en": "upset you",
+       "note": "said 'i'ch ypsetio chi'",
+       "intro": "The Welsh for upset you is eich ypsetio chi. Eich ypsetio chi."
+      }
+     ],
+     "chains": [
+      "and if they",
+      "and if they still",
+      "and if they still upset you"
+     ]
+    },
+    {
+     "id": "20.13b",
+     "cy": "ffoniwch ni yn hytrach na jesd stopio",
+     "en": "ring us rather than just stopping",
+     "pieces": [
+      {
+       "cy": "ffoniwch ni",
+       "en": "ring us",
+       "intro": "The Welsh for ring us is ffoniwch ni. Ffoniwch ni."
+      },
+      {
+       "cy": "yn hytrach na",
+       "en": "rather than",
+       "intro": "The Welsh for rather than is yn hytrach na. Yn hytrach na."
+      },
+      {
+       "cy": "jesd",
+       "en": "just",
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "8.20b",
+       "revisitScene": 8
+      },
+      {
+       "cy": "stopio",
+       "en": "stop",
+       "intro": "The Welsh for stop is stopio. Stopio."
+      }
+     ],
+     "chains": [
+      "ring us rather than",
+      "ring us rather than just",
+      "ring us rather than just stopping"
+     ]
+    },
+    {
+     "id": "20.13c",
+     "cy": "stopio hanner ffordd",
+     "en": "stopping halfway",
+     "pieces": [
+      {
+       "cy": "stopio",
+       "en": "stop",
+       "intro": "The Welsh for stop is stopio. Stopio."
+      },
+      {
+       "cy": "hanner ffordd",
+       "en": "halfway",
+       "intro": "The Welsh for halfway is hanner ffordd. Hanner ffordd."
+      }
+     ],
+     "chains": [
+      "stopping halfway"
+     ]
+    },
+    {
+     "id": "20.13d",
+     "cy": "ydy sut mae heintiau'n dod yn ôl yn gryfach",
+     "en": "is how infections come back stronger",
+     "pieces": [
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "sut",
+       "en": "how",
+       "intro": "The Welsh for how is sut. Sut.",
+       "revisitOf": "7.12c",
+       "revisitScene": 7
+      },
+      {
+       "cy": "mae heintiau",
+       "en": "infections are",
+       "intro": "The Welsh for infections are is mae heintiau. Mae heintiau."
+      },
+      {
+       "cy": "yn dod yn ôl",
+       "en": "come back",
+       "introCy": "dod yn ôl",
+       "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl.",
+       "revisitOf": "8.07c",
+       "revisitScene": 8
+      },
+      {
+       "cy": "yn gryfach",
+       "en": "stronger",
+       "note": "contains its trigger: 'yn' softens cryfach",
+       "intro": "The Welsh for stronger is yn gryfach. Yn gryfach."
+      }
+     ],
+     "chains": [
+      "is how",
+      "is how infections",
+      "is how infections come back",
+      "is how infections come back stronger"
+     ]
+    }
+   ],
+   "notes": [
+    "4 builds at the comma and dash and before 'ydy'.",
+    "The pod says 'jyst'; the build says 'jesd' (your ruling).",
+    "'dod yn ôl' is scene 8's 'come back'."
+   ]
+  },
+  {
+   "id": "20.14",
+   "line": "SC20-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Mae 'na lot o bobl yn gneud — dyna'r peth mwya naturiol pan dach chi'n teimlo'n well.",
+   "en": "A lot of people do, it's the most natural thing when you feel better.",
+   "builds": [
+    {
+     "id": "20.14a",
+     "cy": "Mae 'na lot o bobl yn gneud",
+     "en": "A lot of people do",
+     "pieces": [
+      {
+       "cy": "mae 'na",
+       "en": "there's",
+       "intro": "The Welsh for there's is mae 'na. Mae 'na.",
+       "revisitOf": "t10b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "lot",
+       "en": "a lot",
+       "intro": "The Welsh for a lot is lot. Lot.",
+       "revisitOf": "t10b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "o bobl",
+       "en": "of people",
+       "intro": "The Welsh for of people is o bobl. O bobl.",
+       "revisitOf": "7.18b",
+       "revisitScene": 7
+      },
+      {
+       "cy": "yn gneud",
+       "en": "doing",
+       "intro": "The Welsh for doing is yn gneud. Yn gneud.",
+       "revisitOf": "7.12c",
+       "revisitScene": 7
+      }
+     ],
+     "chains": [
+      "there's a lot",
+      "there's a lot of people",
+      "a lot of people do"
+     ],
+     "duplicateOf": "7.18b",
+     "autoDuplicate": true
+    },
+    {
+     "id": "20.14b",
+     "cy": "dyna'r peth mwya naturiol pan dach chi'n teimlo'n well",
+     "en": "that's the most natural thing when you feel better",
+     "pieces": [
+      {
+       "cy": "dyna'r peth",
+       "en": "that's the thing",
+       "intro": "The Welsh for that's the thing is dyna'r peth. Dyna'r peth."
+      },
+      {
+       "cy": "mwya naturiol",
+       "en": "most natural",
+       "intro": "The Welsh for most natural is mwya naturiol. Mwya naturiol."
+      },
+      {
+       "cy": "pan dach chi",
+       "en": "when you",
+       "intro": "The Welsh for when you is pan dach chi. Pan dach chi.",
+       "revisitOf": "17.20a",
+       "revisitScene": 17
+      },
+      {
+       "cy": "yn teimlo",
+       "en": "feeling",
+       "intro": "The Welsh for feeling is yn teimlo. Yn teimlo.",
+       "revisitOf": "18.02b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yn well",
+       "en": "better",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "that's the most natural thing",
+      "that's the most natural thing when you",
+      "that's the most natural thing when you feel",
+      "that's the most natural thing when you feel better"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "20.15",
+   "line": "SC20-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Ond y cwrs llawn, bob tro.",
+   "en": "But the full course, every time.",
+   "builds": [
+    {
+     "id": "20.15a",
+     "cy": "Ond y cwrs llawn, bob tro",
+     "en": "But the full course, every time",
+     "pieces": [
+      {
+       "cy": "ond",
+       "en": "but",
+       "intro": "The Welsh for but is ond. Ond.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "y cwrs llawn",
+       "en": "the full course",
+       "intro": "The Welsh for the full course is y cwrs llawn. Y cwrs llawn."
+      },
+      {
+       "cy": "bob tro",
+       "en": "every time",
+       "intro": "The Welsh for every time is bob tro. Bob tro."
+      }
+     ],
+     "chains": [
+      "but the full course",
+      "but the full course, every time"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "20.16",
+   "line": "SC20-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Cytuno?",
+   "en": "Agreed?",
+   "builds": [
+    {
+     "id": "20.16a",
+     "cy": "Cytuno?",
+     "en": "Agreed?",
+     "pieces": [
+      {
+       "cy": "cytuno",
+       "en": "agreed",
+       "intro": "The Welsh for agreed is cytuno. Cytuno."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "English 'agreed?' (pod 'deal?')."
+   ]
+  }
+ ]
+}
