@@ -1,0 +1,86 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_eng:S0163L03C01",
+  "set": {
+   "target_text": "creo"
+  },
+  "expect": {
+   "known_text": "I think",
+   "target_text": "pienso",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_eng:S0047L01C01",
+  "set": {
+   "target_text": "creo"
+  },
+  "expect": {
+   "known_text": "I think",
+   "target_text": "pienso",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_eng:S0256L01C01",
+  "set": {
+   "target_text": "Creo que estaré listo"
+  },
+  "expect": {
+   "known_text": "I think I'll be ready",
+   "target_text": "Pienso que estaré listo",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_eng:S0303L02C01",
+  "set": {
+   "target_text": "creo que"
+  },
+  "expect": {
+   "known_text": "I think that",
+   "target_text": "pienso que",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_eng:S0304L03C01",
+  "set": {
+   "target_text": "creo que"
+  },
+  "expect": {
+   "known_text": "I think that",
+   "target_text": "pienso que",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_eng:S0328L01C02",
+  "set": {
+   "target_text": "creo que"
+  },
+  "expect": {
+   "known_text": "I think",
+   "target_text": "pienso que",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_for_eng:S0636L01C01",
+  "set": {
+   "target_text": "creo"
+  },
+  "expect": {
+   "known_text": "I think",
+   "target_text": "pienso",
+   "phrase_role": "component"
+  }
+ }
+]

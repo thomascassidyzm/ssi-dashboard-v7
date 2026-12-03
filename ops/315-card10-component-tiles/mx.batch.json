@@ -1,0 +1,2055 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0602L01C01",
+  "set": {
+   "known_text": "first"
+  },
+  "expect": {
+   "known_text": "primer",
+   "target_text": "primer",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0602L01C02",
+  "set": {
+   "known_text": "place"
+  },
+  "expect": {
+   "known_text": "lugar",
+   "target_text": "lugar",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0602L01",
+  "set": {
+   "components": [
+    {
+     "known": "first",
+     "target": "primer"
+    },
+    {
+     "known": "place",
+     "target": "lugar"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "in the first place",
+   "target_text": "en primer lugar",
+   "type": "M",
+   "components": [
+    {
+     "known": "primer",
+     "target": "primer"
+    },
+    {
+     "known": "lugar",
+     "target": "lugar"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0603L02C01",
+  "set": {
+   "known_text": "place"
+  },
+  "expect": {
+   "known_text": "lugar",
+   "target_text": "lugar",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0603L02C02",
+  "set": {
+   "known_text": "to live"
+  },
+  "expect": {
+   "known_text": "donde vivir",
+   "target_text": "donde vivir",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0603L02",
+  "set": {
+   "components": [
+    {
+     "known": "place",
+     "target": "lugar"
+    },
+    {
+     "known": "to live",
+     "target": "donde vivir"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "anywhere to live",
+   "target_text": "ningún lugar donde vivir",
+   "type": "M",
+   "components": [
+    {
+     "known": "lugar",
+     "target": "lugar"
+    },
+    {
+     "known": "donde vivir",
+     "target": "donde vivir"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0604L01C01",
+  "set": {
+   "known_text": "herself"
+  },
+  "expect": {
+   "known_text": "se",
+   "target_text": "se",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0604L01",
+  "set": {
+   "components": [
+    {
+     "known": "herself",
+     "target": "se"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "offered",
+   "target_text": "se ofreció",
+   "type": "M",
+   "components": [
+    {
+     "known": "se",
+     "target": "se"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0604L02C01",
+  "set": {
+   "known_text": "stay"
+  },
+  "expect": {
+   "known_text": "quedarnos",
+   "target_text": "quedarnos",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0604L02",
+  "set": {
+   "components": [
+    {
+     "known": "stay",
+     "target": "quedarnos"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "to let us stay",
+   "target_text": "a dejarnos quedarnos",
+   "type": "M",
+   "components": [
+    {
+     "known": "quedarnos",
+     "target": "quedarnos"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0605L01C02",
+  "set": {
+   "known_text": "we needed"
+  },
+  "expect": {
+   "known_text": "necesitábamos",
+   "target_text": "necesitábamos",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0605L01C03",
+  "set": {
+   "known_text": "help"
+  },
+  "expect": {
+   "known_text": "ayuda",
+   "target_text": "ayuda",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0605L01",
+  "set": {
+   "components": [
+    {
+     "known": "because",
+     "target": "porque"
+    },
+    {
+     "known": "we needed",
+     "target": "necesitábamos"
+    },
+    {
+     "known": "help",
+     "target": "ayuda"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "because we needed help",
+   "target_text": "porque necesitábamos ayuda",
+   "type": "M",
+   "components": [
+    {
+     "known": "porque",
+     "target": "porque"
+    },
+    {
+     "known": "necesitábamos",
+     "target": "necesitábamos"
+    },
+    {
+     "known": "ayuda",
+     "target": "ayuda"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0606L02C01",
+  "set": {
+   "known_text": "that"
+  },
+  "expect": {
+   "known_text": "lo",
+   "target_text": "lo",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0606L02C02",
+  "set": {
+   "known_text": "which"
+  },
+  "expect": {
+   "known_text": "que",
+   "target_text": "que",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0606L02C03",
+  "set": {
+   "known_text": "I know"
+  },
+  "expect": {
+   "known_text": "sé",
+   "target_text": "sé",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0606L02C04",
+  "set": {
+   "known_text": "now"
+  },
+  "expect": {
+   "known_text": "ahora",
+   "target_text": "ahora",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0606L02",
+  "set": {
+   "components": [
+    {
+     "known": "that",
+     "target": "lo"
+    },
+    {
+     "known": "which",
+     "target": "que"
+    },
+    {
+     "known": "I know",
+     "target": "sé"
+    },
+    {
+     "known": "now",
+     "target": "ahora"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "what I know now",
+   "target_text": "lo que sé ahora",
+   "type": "M",
+   "components": [
+    {
+     "known": "lo",
+     "target": "lo"
+    },
+    {
+     "known": "que",
+     "target": "que"
+    },
+    {
+     "known": "sé",
+     "target": "sé"
+    },
+    {
+     "known": "ahora",
+     "target": "ahora"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L01C01",
+  "set": {
+   "known_text": "it"
+  },
+  "expect": {
+   "known_text": "lo",
+   "target_text": "lo",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L01C02",
+  "set": {
+   "known_text": "I had"
+  },
+  "expect": {
+   "known_text": "hubiera",
+   "target_text": "hubiera",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L01C03",
+  "set": {
+   "known_text": "known"
+  },
+  "expect": {
+   "known_text": "sabido",
+   "target_text": "sabido",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0607L01",
+  "set": {
+   "components": [
+    {
+     "known": "it",
+     "target": "lo"
+    },
+    {
+     "known": "I had",
+     "target": "hubiera"
+    },
+    {
+     "known": "known",
+     "target": "sabido"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I had known it",
+   "target_text": "lo hubiera sabido",
+   "type": "M",
+   "components": [
+    {
+     "known": "lo",
+     "target": "lo"
+    },
+    {
+     "known": "hubiera",
+     "target": "hubiera"
+    },
+    {
+     "known": "sabido",
+     "target": "sabido"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L02C01",
+  "set": {
+   "known_text": "I would have"
+  },
+  "expect": {
+   "known_text": "habría",
+   "target_text": "habría",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L02C02",
+  "set": {
+   "known_text": "done"
+  },
+  "expect": {
+   "known_text": "hecho",
+   "target_text": "hecho",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L02C03",
+  "set": {
+   "known_text": "the"
+  },
+  "expect": {
+   "known_text": "las",
+   "target_text": "las",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0607L02",
+  "set": {
+   "components": [
+    {
+     "known": "I would have",
+     "target": "habría"
+    },
+    {
+     "known": "done",
+     "target": "hecho"
+    },
+    {
+     "known": "the",
+     "target": "las"
+    },
+    {
+     "known": "things",
+     "target": "cosas"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I would have done things",
+   "target_text": "habría hecho las cosas",
+   "type": "M",
+   "components": [
+    {
+     "known": "habría",
+     "target": "habría"
+    },
+    {
+     "known": "hecho",
+     "target": "hecho"
+    },
+    {
+     "known": "las",
+     "target": "las"
+    },
+    {
+     "known": "cosas",
+     "target": "cosas"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L03C01",
+  "set": {
+   "known_text": "in"
+  },
+  "expect": {
+   "known_text": "de",
+   "target_text": "de",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L03C02",
+  "set": {
+   "known_text": "another"
+  },
+  "expect": {
+   "known_text": "otra",
+   "target_text": "otra",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0607L03C03",
+  "set": {
+   "known_text": "way"
+  },
+  "expect": {
+   "known_text": "manera",
+   "target_text": "manera",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0607L03",
+  "set": {
+   "components": [
+    {
+     "known": "in",
+     "target": "de"
+    },
+    {
+     "known": "another",
+     "target": "otra"
+    },
+    {
+     "known": "way",
+     "target": "manera"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "in another way",
+   "target_text": "de otra manera",
+   "type": "M",
+   "components": [
+    {
+     "known": "de",
+     "target": "de"
+    },
+    {
+     "known": "otra",
+     "target": "otra"
+    },
+    {
+     "known": "manera",
+     "target": "manera"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0610L01C02",
+  "set": {
+   "known_text": "to look for"
+  },
+  "expect": {
+   "known_text": "buscar",
+   "target_text": "buscar",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0610L01C03",
+  "set": {
+   "known_text": "work"
+  },
+  "expect": {
+   "known_text": "trabajo",
+   "target_text": "trabajo",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0610L01",
+  "set": {
+   "components": [
+    {
+     "known": "needs",
+     "target": "necesita"
+    },
+    {
+     "known": "to look for",
+     "target": "buscar"
+    },
+    {
+     "known": "work",
+     "target": "trabajo"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "needs to look for work",
+   "target_text": "necesita buscar trabajo",
+   "type": "M",
+   "components": [
+    {
+     "known": "necesita",
+     "target": "necesita"
+    },
+    {
+     "known": "buscar",
+     "target": "buscar"
+    },
+    {
+     "known": "trabajo",
+     "target": "trabajo"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0611L03C01",
+  "set": {
+   "known_text": "to look"
+  },
+  "expect": {
+   "known_text": "buscar",
+   "target_text": "buscar",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0611L03C02",
+  "set": {
+   "known_text": "in"
+  },
+  "expect": {
+   "known_text": "en",
+   "target_text": "en",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0611L03C03",
+  "set": {
+   "known_text": "another"
+  },
+  "expect": {
+   "known_text": "otro",
+   "target_text": "otro",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0611L03C04",
+  "set": {
+   "known_text": "place"
+  },
+  "expect": {
+   "known_text": "lado",
+   "target_text": "lado",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0611L03",
+  "set": {
+   "components": [
+    {
+     "known": "to look",
+     "target": "buscar"
+    },
+    {
+     "known": "in",
+     "target": "en"
+    },
+    {
+     "known": "another",
+     "target": "otro"
+    },
+    {
+     "known": "place",
+     "target": "lado"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "to look somewhere else",
+   "target_text": "buscar en otro lado",
+   "type": "M",
+   "components": [
+    {
+     "known": "buscar",
+     "target": "buscar"
+    },
+    {
+     "known": "en",
+     "target": "en"
+    },
+    {
+     "known": "otro",
+     "target": "otro"
+    },
+    {
+     "known": "lado",
+     "target": "lado"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0617L01C01",
+  "set": {
+   "known_text": "that"
+  },
+  "expect": {
+   "known_text": "que",
+   "target_text": "que",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0617L01",
+  "set": {
+   "components": [
+    {
+     "known": "that",
+     "target": "que"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "you thought that",
+   "target_text": "pensaste que",
+   "type": "M",
+   "components": [
+    {
+     "known": "que",
+     "target": "que"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0618L01C01",
+  "set": {
+   "known_text": "it feels like"
+  },
+  "expect": {
+   "known_text": "parece",
+   "target_text": "parece",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0618L01C02",
+  "set": {
+   "known_text": "a long"
+  },
+  "expect": {
+   "known_text": "mucho",
+   "target_text": "mucho",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0618L01C03",
+  "set": {
+   "known_text": "time"
+  },
+  "expect": {
+   "known_text": "tiempo",
+   "target_text": "tiempo",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0618L01",
+  "set": {
+   "components": [
+    {
+     "known": "it feels like",
+     "target": "parece"
+    },
+    {
+     "known": "a long",
+     "target": "mucho"
+    },
+    {
+     "known": "time",
+     "target": "tiempo"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "it feels like a long time",
+   "target_text": "parece mucho tiempo",
+   "type": "M",
+   "components": [
+    {
+     "known": "parece",
+     "target": "parece"
+    },
+    {
+     "known": "mucho",
+     "target": "mucho"
+    },
+    {
+     "known": "tiempo",
+     "target": "tiempo"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0621L01C01",
+  "set": {
+   "known_text": "myself"
+  },
+  "expect": {
+   "known_text": "me",
+   "target_text": "me",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0621L01C02",
+  "set": {
+   "known_text": "I would have"
+  },
+  "expect": {
+   "known_text": "habría",
+   "target_text": "habría",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0621L01C03",
+  "set": {
+   "known_text": "dared"
+  },
+  "expect": {
+   "known_text": "atrevido",
+   "target_text": "atrevido",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0621L01",
+  "set": {
+   "components": [
+    {
+     "known": "myself",
+     "target": "me"
+    },
+    {
+     "known": "I would have",
+     "target": "habría"
+    },
+    {
+     "known": "dared",
+     "target": "atrevido"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I would have dared",
+   "target_text": "me habría atrevido",
+   "type": "M",
+   "components": [
+    {
+     "known": "me",
+     "target": "me"
+    },
+    {
+     "known": "habría",
+     "target": "habría"
+    },
+    {
+     "known": "atrevido",
+     "target": "atrevido"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0621L03C01",
+  "set": {
+   "known_text": "it was"
+  },
+  "expect": {
+   "known_text": "estaba",
+   "target_text": "estaba",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0621L03",
+  "set": {
+   "components": [
+    {
+     "known": "it was",
+     "target": "estaba"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "it was broken",
+   "target_text": "estaba roto",
+   "type": "M",
+   "components": [
+    {
+     "known": "estaba",
+     "target": "estaba"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0624L01C01",
+  "set": {
+   "known_text": "that"
+  },
+  "expect": {
+   "known_text": "eso",
+   "target_text": "eso",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0624L01C02",
+  "set": {
+   "known_text": "would be"
+  },
+  "expect": {
+   "known_text": "sería",
+   "target_text": "sería",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0624L01C03",
+  "set": {
+   "known_text": "great"
+  },
+  "expect": {
+   "known_text": "genial",
+   "target_text": "genial",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0624L01",
+  "set": {
+   "components": [
+    {
+     "known": "that",
+     "target": "eso"
+    },
+    {
+     "known": "would be",
+     "target": "sería"
+    },
+    {
+     "known": "great",
+     "target": "genial"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "that would be great",
+   "target_text": "eso sería genial",
+   "type": "M",
+   "components": [
+    {
+     "known": "eso",
+     "target": "eso"
+    },
+    {
+     "known": "sería",
+     "target": "sería"
+    },
+    {
+     "known": "genial",
+     "target": "genial"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0627L01C01",
+  "set": {
+   "known_text": "your"
+  },
+  "expect": {
+   "known_text": "tu",
+   "target_text": "tu",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0627L01C02",
+  "set": {
+   "known_text": "coffee"
+  },
+  "expect": {
+   "known_text": "café",
+   "target_text": "café",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0627L01C03",
+  "set": {
+   "known_text": "is"
+  },
+  "expect": {
+   "known_text": "está",
+   "target_text": "está",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0627L01C04",
+  "set": {
+   "known_text": "ready"
+  },
+  "expect": {
+   "known_text": "listo",
+   "target_text": "listo",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0627L01",
+  "set": {
+   "components": [
+    {
+     "known": "your",
+     "target": "tu"
+    },
+    {
+     "known": "coffee",
+     "target": "café"
+    },
+    {
+     "known": "is",
+     "target": "está"
+    },
+    {
+     "known": "ready",
+     "target": "listo"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "your coffee is ready",
+   "target_text": "tu café está listo",
+   "type": "M",
+   "components": [
+    {
+     "known": "tu",
+     "target": "tu"
+    },
+    {
+     "known": "café",
+     "target": "café"
+    },
+    {
+     "known": "está",
+     "target": "está"
+    },
+    {
+     "known": "listo",
+     "target": "listo"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0628L01C01",
+  "set": {
+   "known_text": "you"
+  },
+  "expect": {
+   "known_text": "te",
+   "target_text": "te",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0628L01C02",
+  "set": {
+   "known_text": "like"
+  },
+  "expect": {
+   "known_text": "gusta",
+   "target_text": "gusta",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0628L01",
+  "set": {
+   "components": [
+    {
+     "known": "you",
+     "target": "te"
+    },
+    {
+     "known": "like",
+     "target": "gusta"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "do you like",
+   "target_text": "te gusta",
+   "type": "M",
+   "components": [
+    {
+     "known": "te",
+     "target": "te"
+    },
+    {
+     "known": "gusta",
+     "target": "gusta"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0630L01C01",
+  "set": {
+   "known_text": "I can"
+  },
+  "expect": {
+   "known_text": "puedo",
+   "target_text": "puedo",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0630L01",
+  "set": {
+   "components": [
+    {
+     "known": "I can",
+     "target": "puedo"
+    },
+    {
+     "known": "have",
+     "target": "tomar"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I can have",
+   "target_text": "puedo tomar",
+   "type": "M",
+   "components": [
+    {
+     "known": "puedo",
+     "target": "puedo"
+    },
+    {
+     "known": "tomar",
+     "target": "tomar"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0631L01C01",
+  "set": {
+   "known_text": "what"
+  },
+  "expect": {
+   "known_text": "qué",
+   "target_text": "qué",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0631L01C03",
+  "set": {
+   "known_text": "would like"
+  },
+  "expect": {
+   "known_text": "gustaría",
+   "target_text": "gustaría",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0631L01",
+  "set": {
+   "components": [
+    {
+     "known": "what",
+     "target": "qué"
+    },
+    {
+     "known": "you",
+     "target": "te"
+    },
+    {
+     "known": "would like",
+     "target": "gustaría"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "what would you like",
+   "target_text": "qué te gustaría",
+   "type": "M",
+   "components": [
+    {
+     "known": "qué",
+     "target": "qué"
+    },
+    {
+     "known": "te",
+     "target": "te"
+    },
+    {
+     "known": "gustaría",
+     "target": "gustaría"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0632L01C01",
+  "set": {
+   "known_text": "a"
+  },
+  "expect": {
+   "known_text": "un",
+   "target_text": "un",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0632L01C02",
+  "set": {
+   "known_text": "glass"
+  },
+  "expect": {
+   "known_text": "vaso",
+   "target_text": "vaso",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0632L01C03",
+  "set": {
+   "known_text": "water"
+  },
+  "expect": {
+   "known_text": "agua",
+   "target_text": "agua",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0632L01",
+  "set": {
+   "components": [
+    {
+     "known": "a",
+     "target": "un"
+    },
+    {
+     "known": "glass",
+     "target": "vaso"
+    },
+    {
+     "known": "water",
+     "target": "agua"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "a glass of water",
+   "target_text": "un vaso de agua",
+   "type": "M",
+   "components": [
+    {
+     "known": "un",
+     "target": "un"
+    },
+    {
+     "known": "vaso",
+     "target": "vaso"
+    },
+    {
+     "known": "agua",
+     "target": "agua"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0633L01C01",
+  "set": {
+   "known_text": "fine"
+  },
+  "expect": {
+   "known_text": "bien",
+   "target_text": "bien",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0633L01",
+  "set": {
+   "components": [
+    {
+     "known": "fine",
+     "target": "bien"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "it would be fine",
+   "target_text": "estaría bien",
+   "type": "M",
+   "components": [
+    {
+     "known": "bien",
+     "target": "bien"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0634L02C01",
+  "set": {
+   "known_text": "of"
+  },
+  "expect": {
+   "known_text": "de",
+   "target_text": "de",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0634L02",
+  "set": {
+   "components": [
+    {
+     "known": "of",
+     "target": "de"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "of those",
+   "target_text": "de esos",
+   "type": "M",
+   "components": [
+    {
+     "known": "de",
+     "target": "de"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0635L01C01",
+  "set": {
+   "known_text": "that"
+  },
+  "expect": {
+   "known_text": "esa",
+   "target_text": "esa",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0635L01C02",
+  "set": {
+   "known_text": "is"
+  },
+  "expect": {
+   "known_text": "es",
+   "target_text": "es",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0635L01",
+  "set": {
+   "components": [
+    {
+     "known": "that",
+     "target": "esa"
+    },
+    {
+     "known": "is",
+     "target": "es"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "that is",
+   "target_text": "esa es",
+   "type": "M",
+   "components": [
+    {
+     "known": "esa",
+     "target": "esa"
+    },
+    {
+     "known": "es",
+     "target": "es"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0635L02C01",
+  "set": {
+   "known_text": "the"
+  },
+  "expect": {
+   "known_text": "la",
+   "target_text": "la",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0635L02",
+  "set": {
+   "components": [
+    {
+     "known": "the",
+     "target": "la"
+    },
+    {
+     "known": "bag",
+     "target": "bolsa"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "the bag",
+   "target_text": "la bolsa",
+   "type": "M",
+   "components": [
+    {
+     "known": "la",
+     "target": "la"
+    },
+    {
+     "known": "bolsa",
+     "target": "bolsa"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0637L01C01",
+  "set": {
+   "known_text": "where"
+  },
+  "expect": {
+   "known_text": "dónde",
+   "target_text": "dónde",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0637L01C02",
+  "set": {
+   "known_text": "is"
+  },
+  "expect": {
+   "known_text": "está",
+   "target_text": "está",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0637L01C03",
+  "set": {
+   "known_text": "her"
+  },
+  "expect": {
+   "known_text": "su",
+   "target_text": "su",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0637L01C04",
+  "set": {
+   "known_text": "bag"
+  },
+  "expect": {
+   "known_text": "bolsa",
+   "target_text": "bolsa",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0637L01",
+  "set": {
+   "components": [
+    {
+     "known": "where",
+     "target": "dónde"
+    },
+    {
+     "known": "is",
+     "target": "está"
+    },
+    {
+     "known": "her",
+     "target": "su"
+    },
+    {
+     "known": "bag",
+     "target": "bolsa"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "where is her bag",
+   "target_text": "dónde está su bolsa",
+   "type": "M",
+   "components": [
+    {
+     "known": "dónde",
+     "target": "dónde"
+    },
+    {
+     "known": "está",
+     "target": "está"
+    },
+    {
+     "known": "su",
+     "target": "su"
+    },
+    {
+     "known": "bolsa",
+     "target": "bolsa"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0638L01C01",
+  "set": {
+   "known_text": "I am"
+  },
+  "expect": {
+   "known_text": "estoy",
+   "target_text": "estoy",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0638L01C02",
+  "set": {
+   "known_text": "trying"
+  },
+  "expect": {
+   "known_text": "intentando",
+   "target_text": "intentando",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0638L01",
+  "set": {
+   "components": [
+    {
+     "known": "I am",
+     "target": "estoy"
+    },
+    {
+     "known": "trying",
+     "target": "intentando"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I am trying",
+   "target_text": "estoy intentando",
+   "type": "M",
+   "components": [
+    {
+     "known": "estoy",
+     "target": "estoy"
+    },
+    {
+     "known": "intentando",
+     "target": "intentando"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0639L02C01",
+  "set": {
+   "known_text": "with"
+  },
+  "expect": {
+   "known_text": "con",
+   "target_text": "con",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0639L02C02",
+  "set": {
+   "known_text": "sir"
+  },
+  "expect": {
+   "known_text": "señor",
+   "target_text": "señor",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0639L02",
+  "set": {
+   "components": [
+    {
+     "known": "with",
+     "target": "con"
+    },
+    {
+     "known": "sir",
+     "target": "señor"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "with you, sir",
+   "target_text": "con usted, señor",
+   "type": "M",
+   "components": [
+    {
+     "known": "con",
+     "target": "con"
+    },
+    {
+     "known": "señor",
+     "target": "señor"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0642L02C01",
+  "set": {
+   "known_text": "you"
+  },
+  "expect": {
+   "known_text": "se",
+   "target_text": "se",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0642L02",
+  "set": {
+   "components": [
+    {
+     "known": "you",
+     "target": "se"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "you feel, madam",
+   "target_text": "se siente",
+   "type": "M",
+   "components": [
+    {
+     "known": "se",
+     "target": "se"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0649L01C01",
+  "set": {
+   "known_text": "are you"
+  },
+  "expect": {
+   "known_text": "está",
+   "target_text": "está",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0649L01C02",
+  "set": {
+   "known_text": "ready"
+  },
+  "expect": {
+   "known_text": "listo",
+   "target_text": "listo",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0649L01",
+  "set": {
+   "components": [
+    {
+     "known": "are you",
+     "target": "está"
+    },
+    {
+     "known": "ready",
+     "target": "listo"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "are you ready",
+   "target_text": "está listo",
+   "type": "M",
+   "components": [
+    {
+     "known": "está",
+     "target": "está"
+    },
+    {
+     "known": "listo",
+     "target": "listo"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0652L01C01",
+  "set": {
+   "known_text": "what"
+  },
+  "expect": {
+   "known_text": "qué",
+   "target_text": "qué",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0652L01C02",
+  "set": {
+   "known_text": "need"
+  },
+  "expect": {
+   "known_text": "necesita",
+   "target_text": "necesita",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0652L01",
+  "set": {
+   "components": [
+    {
+     "known": "what",
+     "target": "qué"
+    },
+    {
+     "known": "need",
+     "target": "necesita"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "what does she need",
+   "target_text": "qué necesita",
+   "type": "M",
+   "components": [
+    {
+     "known": "qué",
+     "target": "qué"
+    },
+    {
+     "known": "necesita",
+     "target": "necesita"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0653L01C01",
+  "set": {
+   "known_text": "to her"
+  },
+  "expect": {
+   "known_text": "le",
+   "target_text": "le",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0653L01C02",
+  "set": {
+   "known_text": "matter"
+  },
+  "expect": {
+   "known_text": "importa",
+   "target_text": "importa",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0653L01",
+  "set": {
+   "components": [
+    {
+     "known": "to her",
+     "target": "le"
+    },
+    {
+     "known": "matter",
+     "target": "importa"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "does it matter to her",
+   "target_text": "le importa",
+   "type": "M",
+   "components": [
+    {
+     "known": "le",
+     "target": "le"
+    },
+    {
+     "known": "importa",
+     "target": "importa"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0657L01C01",
+  "set": {
+   "known_text": "themselves"
+  },
+  "expect": {
+   "known_text": "se",
+   "target_text": "se",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0657L01",
+  "set": {
+   "components": [
+    {
+     "known": "themselves",
+     "target": "se"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "they feel",
+   "target_text": "se sienten",
+   "type": "M",
+   "components": [
+    {
+     "known": "se",
+     "target": "se"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0665L01C01",
+  "set": {
+   "known_text": "they want"
+  },
+  "expect": {
+   "known_text": "quieren",
+   "target_text": "quieren",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0665L01C02",
+  "set": {
+   "known_text": "to go"
+  },
+  "expect": {
+   "known_text": "ir",
+   "target_text": "ir",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0665L01",
+  "set": {
+   "components": [
+    {
+     "known": "they want",
+     "target": "quieren"
+    },
+    {
+     "known": "to go",
+     "target": "ir"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "they want to go",
+   "target_text": "quieren ir",
+   "type": "M",
+   "components": [
+    {
+     "known": "quieren",
+     "target": "quieren"
+    },
+    {
+     "known": "ir",
+     "target": "ir"
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "spa_mx_for_eng:S0667L01C01",
+  "set": {
+   "known_text": "matter"
+  },
+  "expect": {
+   "known_text": "importa",
+   "target_text": "importa",
+   "phrase_role": "component"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0667L01",
+  "set": {
+   "components": [
+    {
+     "known": "matter",
+     "target": "importa"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "does it matter to them",
+   "target_text": "les importa",
+   "type": "M",
+   "components": [
+    {
+     "known": "importa",
+     "target": "importa"
+    }
+   ]
+  }
+ }
+]
