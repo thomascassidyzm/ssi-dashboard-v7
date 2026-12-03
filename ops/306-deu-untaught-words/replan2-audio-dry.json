@@ -1,0 +1,402 @@
+{
+ "chars": 0,
+ "needs": 66,
+ "refused": [
+  {
+   "key": "target1|Es ist gut, wenn du weißt, wie man es auf Deutsch sagt",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Es ist gut, wenn du weißt, wie man es auf Deutsch sagt",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|it's good if you know how to say it in German",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Ich dachte, es war nicht so schwierig",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Ich dachte, es war nicht so schwierig",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|I thought it was not so difficult",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Ich habe heute zu viele Ideen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Ich habe heute zu viele Ideen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|I have too many ideas today",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|es macht mir nichts aus, mit dir zu arbeiten",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|es macht mir nichts aus, mit dir zu arbeiten",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|I don't mind working with you",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|am Sonntagmorgen will ich in ein Restaurant gehen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|am Sonntagmorgen will ich in ein Restaurant gehen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|on Sunday morning I want to go to a restaurant",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Das ist eine gute Idee, also sage ich ja",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Das ist eine gute Idee, also sage ich ja",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|That is a good idea, so I am saying yes",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Das ist etwas anderes, was ich schon lange machen wollte",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Das ist etwas anderes, was ich schon lange machen wollte",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|This is something else that I have wanted to do for a long time",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Ich weiß, wir haben über viele Sachen geredet, aber das ist die wichtigste",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Ich weiß, wir haben über viele Sachen geredet, aber das ist die wichtigste",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|I know we talked about many things, but this is the most important one",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|nach der Arbeit will ich zur Party gehen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|nach der Arbeit will ich zur Party gehen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|after work I want to go to the party",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|ich wusste, dass wir die Zeit von allen nicht verschwenden sollten",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|ich wusste, dass wir die Zeit von allen nicht verschwenden sollten",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|I knew we should not waste everyone's time",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|ich habe heute nicht vor zu verlieren",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|ich habe heute nicht vor zu verlieren",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|I'm not planning to lose today",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Meine Freundin will Deutsch mit mir lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Meine Freundin will Deutsch mit mir lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|My friend wants to learn German with me",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Der Mann will Deutsch lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Der Mann will Deutsch lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|The man wants to learn German",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Der Mann will zu Hause Deutsch mit Freunden lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Der Mann will zu Hause Deutsch mit Freunden lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|The man wants to learn German at home with friends",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Dieser Mann will Deutsch lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Dieser Mann will Deutsch lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|That man wants to learn German",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Dieser Mann will zu Hause Deutsch mit seinen Freunden lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Dieser Mann will zu Hause Deutsch mit seinen Freunden lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|That man wants to learn German at home with his friends",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Dieser Mann war gestern Abend im Restaurant mit seinen Freunden",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Dieser Mann war gestern Abend im Restaurant mit seinen Freunden",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|That man was at the restaurant yesterday evening with his friends",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Diese Frau will Deutsch lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Diese Frau will Deutsch lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|That woman wants to learn German",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Diese Frau will zu Hause Deutsch mit ihren Freunden lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Diese Frau will zu Hause Deutsch mit ihren Freunden lernen",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|That woman wants to learn German at home with her friends",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Diese Frau war gestern Abend im Restaurant mit ihren Freunden",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Diese Frau war gestern Abend im Restaurant mit ihren Freunden",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|That woman was at the restaurant yesterday evening with her friends",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Ich will heute Abend früh nach Hause gehen, weil ich müde bin",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Ich will heute Abend früh nach Hause gehen, weil ich müde bin",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|I want to go home early tonight because I am tired",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target1|Viele Leute wissen das",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "target2|Viele Leute wissen das",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  },
+  {
+   "key": "known|Many people know that",
+   "status": 429,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-306-deu-untaught: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/audio/plan-first-render.cjs), then send only the real ren"
+  }
+ ]
+}
