@@ -1,0 +1,462 @@
+{
+ "status": 200,
+ "body": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.insert",
+    "key": {
+     "id": "fra_for_eng:S0651L01U05"
+    },
+    "before": null,
+    "after": {
+     "id": "fra_for_eng:S0651L01U05",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "and you, what do you think madam?",
+     "target_text": "et vous, qu'en pensez-vous madame ?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U05"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U05",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "and you, what do you think madam?",
+     "target_text": "et vous, qu'en pensez-vous madame ?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U05",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "32c6face-22d3-4ea0-a23a-ebcdb2d1d0a3",
+     "known_text": "and you, what do you think madam?",
+     "target_text": "et vous, qu'en pensez-vous madame ?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U05"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U05",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "and you, what do you think madam?",
+     "target_text": "et vous, qu'en pensez-vous madame ?",
+     "known_audio_id": "32c6face-22d3-4ea0-a23a-ebcdb2d1d0a3",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U05",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "7095634c-05a8-4869-8be5-d1865f8623f3",
+     "known_text": "and you, what do you think madam?",
+     "target_text": "et vous, qu'en pensez-vous madame ?",
+     "known_audio_id": "32c6face-22d3-4ea0-a23a-ebcdb2d1d0a3",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U05"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U05",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "and you, what do you think madam?",
+     "target_text": "et vous, qu'en pensez-vous madame ?",
+     "known_audio_id": "32c6face-22d3-4ea0-a23a-ebcdb2d1d0a3",
+     "target1_audio_id": "7095634c-05a8-4869-8be5-d1865f8623f3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U05",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "455a2a87-9911-4f02-bb9d-a3a29fa174b9",
+     "known_text": "and you, what do you think madam?",
+     "target_text": "et vous, qu'en pensez-vous madame ?",
+     "known_audio_id": "32c6face-22d3-4ea0-a23a-ebcdb2d1d0a3",
+     "target1_audio_id": "7095634c-05a8-4869-8be5-d1865f8623f3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.insert",
+    "key": {
+     "id": "fra_for_eng:S0651L01U06"
+    },
+    "before": null,
+    "after": {
+     "id": "fra_for_eng:S0651L01U06",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what do you think madam? I want to know",
+     "target_text": "qu'en pensez-vous madame ? je veux savoir",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U06"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U06",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "what do you think madam? I want to know",
+     "target_text": "qu'en pensez-vous madame ? je veux savoir",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U06",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7328847e-5f60-4a57-8fb6-13d19e1f693d",
+     "known_text": "what do you think madam? I want to know",
+     "target_text": "qu'en pensez-vous madame ? je veux savoir",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U06"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U06",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "what do you think madam? I want to know",
+     "target_text": "qu'en pensez-vous madame ? je veux savoir",
+     "known_audio_id": "7328847e-5f60-4a57-8fb6-13d19e1f693d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U06",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "0af064f6-6d54-4a40-bc82-0c93943a31ae",
+     "known_text": "what do you think madam? I want to know",
+     "target_text": "qu'en pensez-vous madame ? je veux savoir",
+     "known_audio_id": "7328847e-5f60-4a57-8fb6-13d19e1f693d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U06"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U06",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "what do you think madam? I want to know",
+     "target_text": "qu'en pensez-vous madame ? je veux savoir",
+     "known_audio_id": "7328847e-5f60-4a57-8fb6-13d19e1f693d",
+     "target1_audio_id": "0af064f6-6d54-4a40-bc82-0c93943a31ae",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U06",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "f8b61964-f91a-4d93-b06d-e5899177eb66",
+     "known_text": "what do you think madam? I want to know",
+     "target_text": "qu'en pensez-vous madame ? je veux savoir",
+     "known_audio_id": "7328847e-5f60-4a57-8fb6-13d19e1f693d",
+     "target1_audio_id": "0af064f6-6d54-4a40-bc82-0c93943a31ae",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.insert",
+    "key": {
+     "id": "fra_for_eng:S0651L01U07"
+    },
+    "before": null,
+    "after": {
+     "id": "fra_for_eng:S0651L01U07",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I want to understand, what do you think madam?",
+     "target_text": "je veux comprendre, qu'en pensez-vous madame ?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U07"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U07",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I want to understand, what do you think madam?",
+     "target_text": "je veux comprendre, qu'en pensez-vous madame ?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U07",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "fb991cbe-7ba4-4e76-93ce-306e33df83c3",
+     "known_text": "I want to understand, what do you think madam?",
+     "target_text": "je veux comprendre, qu'en pensez-vous madame ?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U07"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U07",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I want to understand, what do you think madam?",
+     "target_text": "je veux comprendre, qu'en pensez-vous madame ?",
+     "known_audio_id": "fb991cbe-7ba4-4e76-93ce-306e33df83c3",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U07",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "40a7c4c7-a539-40a5-8c5d-799dbc3beb34",
+     "known_text": "I want to understand, what do you think madam?",
+     "target_text": "je veux comprendre, qu'en pensez-vous madame ?",
+     "known_audio_id": "fb991cbe-7ba4-4e76-93ce-306e33df83c3",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0651L01U07"
+    },
+    "before": {
+     "id": "fra_for_eng:S0651L01U07",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I want to understand, what do you think madam?",
+     "target_text": "je veux comprendre, qu'en pensez-vous madame ?",
+     "known_audio_id": "fb991cbe-7ba4-4e76-93ce-306e33df83c3",
+     "target1_audio_id": "40a7c4c7-a539-40a5-8c5d-799dbc3beb34",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0651L01U07",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "c6bc0b74-f7a6-45d2-aeca-c5d49279afbd",
+     "known_text": "I want to understand, what do you think madam?",
+     "target_text": "je veux comprendre, qu'en pensez-vous madame ?",
+     "known_audio_id": "fb991cbe-7ba4-4e76-93ce-306e33df83c3",
+     "target1_audio_id": "40a7c4c7-a539-40a5-8c5d-799dbc3beb34",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "fra_for_eng:S0651L01U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "fra_for_eng:S0651L01U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0651L01U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "fra_for_eng:S0651L01U05",
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

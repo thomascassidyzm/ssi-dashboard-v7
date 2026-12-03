@@ -32,18 +32,18 @@ P=[
 ('edit','S0230L01U04','she knows a young man','她认识一个年轻男人'),
 ('edit','S0230L01U06','my friend knows a young man','我朋友认识一个年轻男人'),
 ('edit','S0230L01U07','I know a young man who can help you','我认识一个年轻男人，他能帮你'),
-('add','S0230L01','I know a young man who wants to learn Chinese','我认识一个年轻男人，他想学习中文'),
+('add','S0230L01','I know a young man who wants to work','我认识一个年轻男人，他想工作'),  # first text EXISTS_IN_LANGUAGE (xAI only)
 ('edit','S0404L01U01',"we shouldn't expect that",'我们不应该指望这个'),
 ('edit','S0404L01U02',"I shouldn't expect her to do everything",'我不应该指望她做一切'),
 ('edit','S0404L01U04',"you shouldn't expect too much",'你不应该指望太多'),
 ('edit','S0404L01U06',"I think we shouldn't expect too much",'我觉得我们不应该指望太多'),
-('edit','S0426L01U01','they love each other','他们彼此相爱'),
+('edit','S0426L01U01','they want to love each other','他们想彼此相爱'),  # first text EXISTS_IN_LANGUAGE (xAI only)
 ('edit','S0426L01U02','she said they needed to love each other','她说他们需要彼此相爱'),
 ('edit','S0426L01U04','everybody should love each other','大家都应该彼此相爱'),
 ('edit','S0426L01U05','we love each other','我们彼此相爱'),
 ('add','S0426L01','I know they love each other','我知道他们彼此相爱'),
 ('edit','S0508L02U01',"I need to figure out how you're going to pay",'我需要弄清楚你怎么付钱'),
-('edit','S0508L02U02',"how are you going to pay?",'你怎么付钱？'),
+('edit','S0508L02U02',"so how are you going to pay?",'那你怎么付钱？'),  # first text EXISTS_IN_LANGUAGE (xAI only)
 ('edit','S0508L02U03',"she asked how you're going to pay",'她问你怎么付钱'),
 ('edit','S0508L02U05',"I don't know how you're going to pay",'我不知道你怎么付钱'),
 ('add','S0508L02',"don't worry about how you're going to pay",'不要担心你怎么付钱'),
@@ -57,12 +57,12 @@ P=[
 ('edit','S0589L01U01','I just saw that man','我刚看到那个男人'),
 ('edit','S0589L01U02','did you just see it?','你刚看到了吗？'),
 ('edit','S0589L01U06','she told me she just saw it','她告诉我她刚看到了'),
-('edit','S0623L03U03','do you want coffee or tea?','你要咖啡还是茶？'),
+('edit','S0623L03U03','do you want coffee or tea now?','你现在要咖啡还是茶？'),  # first text EXISTS_IN_LANGUAGE (xAI only)
 ('edit','S0623L03U05','is it coffee or tea?','是咖啡还是茶？'),
 ('edit','S0623L03U06','coffee or tea?','咖啡还是茶？'),
 ('add','S0623L03','what do you want, coffee or tea?','你想要什么，咖啡还是茶？'),
 ('add','S0623L03','does she want coffee or tea?','她要咖啡还是茶？'),
-('add','S0623L03','do you like coffee or tea?','你喜欢咖啡还是茶？'),
+('add','S0623L03','would she like coffee or tea?','她想要咖啡还是茶？'),  # first text EXISTS_IN_LANGUAGE (xAI only)
 ('edit','S0624L01U01',"yes, that would be great, let's go",'好的，那太好了，我们走'),
 ('edit','S0624L01U03','yes, that would be great, see you tomorrow','好的，那太好了，明天见'),
 ('edit','S0624L01U04',"yes, that would be great, I'll try",'好的，那太好了，我试试'),

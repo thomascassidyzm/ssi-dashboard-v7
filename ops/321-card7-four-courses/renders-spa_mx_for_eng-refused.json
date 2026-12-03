@@ -1,0 +1,34 @@
+{
+ "would": 0,
+ "spent": 9692,
+ "refused": [
+  {
+   "id": "S0209L03",
+   "role": "target1",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"reuniéndose como grupo\" is already recorded in spa — 1 clip(s): 26d7efa9-19cc-4afd-8293-b96f4e36df41 (voice azure_es-MX-CarlotaNeural, spa_mx_for_eng target1). Recordings are per language: link an existing clip (POST /api/production/spa_mx_for_eng/link-clip), or take the voice question to a person."
+  },
+  {
+   "id": "S0209L03",
+   "role": "target2",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"reuniéndose como grupo\" is already recorded in spa — 1 clip(s): 5166f706-f494-4173-bd8c-d5519681ff48 (voice azure_es-MX-LucianoNeural, spa_mx_for_eng target2). Recordings are per language: link an existing clip (POST /api/production/spa_mx_for_eng/link-clip), or take the voice question to a person."
+  },
+  {
+   "id": "S0277L02",
+   "role": "target1",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"a principios de la semana que viene\" is already recorded in spa — 1 clip(s): 0b4945fb-7b8b-4bf1-9acf-1af316bc3c36 (voice azure_es-MX-CarlotaNeural, spa_mx_for_eng target1). Recordings are per language: link an existing clip (POST /api/production/spa_mx_for_eng/link-clip), or take the voice question"
+  },
+  {
+   "id": "S0277L02",
+   "role": "target2",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"a principios de la semana que viene\" is already recorded in spa — 1 clip(s): b8ddec32-70cb-4d39-8b4c-fcdd7a6d39a6 (voice azure_es-MX-LucianoNeural, spa_mx_for_eng target2). Recordings are per language: link an existing clip (POST /api/production/spa_mx_for_eng/link-clip), or take the voice question"
+  }
+ ]
+}

@@ -117,7 +117,7 @@ async function batch(c) {
 async function dry(c) { for (let i = 1; i <= J(`batch/${c}.chunks.json`); i++) { const b = J(`batch/${c}-${i}.json`); const r = await post(`/api/production/${c}/edit-batch`, b); W(`dry/${c}-${i}.json`, r); if (!(r.status === 200 && r.body.ok)) process.exitCode = 1; console.log('dry', i, b.ops.length, r.status, r.body.ok, r.body.code || '', r.body.error || '', JSON.stringify(r.body.errors || r.body.problems || '').slice(0, 1500)) } }
 function apply(c) { const n = J(`batch/${c}.chunks.json`); const only = process.argv[4] ? [+process.argv[4]] : [...Array(n).keys()].map((i) => i + 1); for (const i of only) applyOne(c, i) }
 function applyOne(c, i) {
-  const b = J(`batch/${c}-${i}.json`); const tmp = path.join(process.env.CS_SCRATCH || '/tmp', `b321-${c}-${i}.json`); fs.writeFileSync(tmp, JSON.stringify({ ...b, apply: true }))
+  const b = J(`batch/${c}-${i}.json`); const tmp = path.join(fs.mkdirSync(path.join(D, '.tmp'), { recursive: true }) || path.join(D, '.tmp'), `b321-${c}-${i}.json`); fs.writeFileSync(tmp, JSON.stringify({ ...b, apply: true }))
   let out; try { out = execFileSync('node', [path.join(ROOT, 'tools/agent-admin/call.cjs'), '--key', 'kai', '--agent', AGENT, 'POST', `/api/admin/course-edit/${c}/edit-batch`, '--body-file', tmp], { encoding: 'utf8', maxBuffer: 64 << 20 }) } catch (e) { out = String(e.stdout || '{}') }
   const r = JSON.parse(out.slice(out.indexOf('{'))); W(`applied/${c}-${i}.json`, r); if (!r.ok) process.exitCode = 1; console.log('apply', i, 'ok=', r.ok, 'event', r.event_id, 'undo', r.undo_file, r.error || '')
 }
@@ -131,7 +131,7 @@ async function readback(c) {
     else lines.push(`${o.id} ${o.action}: ${!p ? 'NOT LIVE' : (p.known_text === o.known && p.target_text === o.target ? 'text ok' : 'TEXT DIFFERS ' + p.known_text + ' / ' + p.target_text)}${p ? ' silent=' + (ROLES.filter((r) => !p[r + '_audio_id']).join(',') || '0') : ''}${h}`)
   }
   // basket view (full-form, floor, silent) through the same matcher as the plan checker
-  const tmp = path.join(process.env.CS_SCRATCH || '/tmp', `rb-${c}.json`)
+  const tmp = path.join(fs.mkdirSync(path.join(D, '.tmp'), { recursive: true }) || path.join(D, '.tmp'), `rb-${c}.json`)
   const S = { seeds: [] }; const bySeed = new Map()
   for (const [k, v] of m) if (k.startsWith('LEGO:')) { const sn = v.seed_number; if (!bySeed.has(sn)) bySeed.set(sn, { seed_number: sn, known_text: '', target_text: '', legos: [] }); bySeed.get(sn).legos.push(v) }
   S.seeds = [...bySeed.values()]; fs.writeFileSync(tmp, JSON.stringify(S))

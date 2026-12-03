@@ -1,0 +1,3010 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "005f8d55-341a-44a8-b640-747a43816f95",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U03",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think you can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ",
+    "target_text_roman": "azunnu annahu yumkinuka an taqoola dhaalika",
+    "known_audio_id": "db58265a-3b73-42e8-9fd7-575bd97a37cf",
+    "target1_audio_id": "5bd40860-c02c-45c5-906c-3f3324760655",
+    "target2_audio_id": "d637269c-b0c3-4cc7-b07e-831d2dfb1d1e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U03",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think you can say that sir",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target_text_roman": "azunnu annahu yumkinuka an taqoola dhaalika sayyidee",
+    "known_audio_id": "41dc80ad-1ffa-4e09-8afc-823bdb668eeb",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U03",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "41dc80ad-1ffa-4e09-8afc-823bdb668eeb",
+    "known_text": "I think you can say that sir",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U03",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "41dc80ad-1ffa-4e09-8afc-823bdb668eeb",
+    "known_text": "I think you can say that sir",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 2,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U03",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I think you can say that sir",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "41dc80ad-1ffa-4e09-8afc-823bdb668eeb",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U03",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "5b8206e4-daa6-4ad6-a2e4-5d4cc18edd74",
+    "known_text": "I think you can say that sir",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "41dc80ad-1ffa-4e09-8afc-823bdb668eeb",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U03",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I think you can say that sir",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "41dc80ad-1ffa-4e09-8afc-823bdb668eeb",
+    "target1_audio_id": "5b8206e4-daa6-4ad6-a2e4-5d4cc18edd74",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U03",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "9a760877-9231-4c0e-807c-9e71a1f66bbc",
+    "known_text": "I think you can say that sir",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "41dc80ad-1ffa-4e09-8afc-823bdb668eeb",
+    "target1_audio_id": "5b8206e4-daa6-4ad6-a2e4-5d4cc18edd74",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U04"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U04",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she asked if you could say that",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ",
+    "target_text_roman": "sa'alat hal yumkinuka an taqoola dhaalika",
+    "known_audio_id": "fd80e35a-9912-4ad1-acfd-9282fc0e03ec",
+    "target1_audio_id": "76632900-9ac6-42a1-9904-e557f8cbde9f",
+    "target2_audio_id": "f217a2ee-bb29-41b2-86a5-e1a83570565e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U04",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she asked if you could say that sir",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target_text_roman": "sa'alat hal yumkinuka an taqoola dhaalika sayyidee",
+    "known_audio_id": "1b53746f-506a-43f4-8277-39aab102efa2",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U04"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U04",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "1b53746f-506a-43f4-8277-39aab102efa2",
+    "known_text": "she asked if you could say that sir",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U04",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "1b53746f-506a-43f4-8277-39aab102efa2",
+    "known_text": "she asked if you could say that sir",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 6,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U04"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U04",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "she asked if you could say that sir",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "1b53746f-506a-43f4-8277-39aab102efa2",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U04",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "d19b42c4-d5d8-43c2-903a-ff9bdad408a3",
+    "known_text": "she asked if you could say that sir",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "1b53746f-506a-43f4-8277-39aab102efa2",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U04"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U04",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "she asked if you could say that sir",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "1b53746f-506a-43f4-8277-39aab102efa2",
+    "target1_audio_id": "d19b42c4-d5d8-43c2-903a-ff9bdad408a3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U04",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "d5603e6a-a1a8-4e06-bd93-c8f6f578fcc4",
+    "known_text": "she asked if you could say that sir",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "1b53746f-506a-43f4-8277-39aab102efa2",
+    "target1_audio_id": "d19b42c4-d5d8-43c2-903a-ff9bdad408a3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ara_for_eng:S0644L01U06"
+   },
+   "before": null,
+   "after": {
+    "id": "ara_for_eng:S0644L01U06",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I know you can say that sir",
+    "target_text": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U06",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "I know you can say that sir",
+    "target_text": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U06",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "b1d0e527-96f3-49ef-8641-e4f55048ec36",
+    "known_text": "I know you can say that sir",
+    "target_text": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U06",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I know you can say that sir",
+    "target_text": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "b1d0e527-96f3-49ef-8641-e4f55048ec36",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U06",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "98032589-ce4a-4d52-bb80-3ad1b97dbdde",
+    "known_text": "I know you can say that sir",
+    "target_text": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "b1d0e527-96f3-49ef-8641-e4f55048ec36",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U06",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I know you can say that sir",
+    "target_text": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "b1d0e527-96f3-49ef-8641-e4f55048ec36",
+    "target1_audio_id": "98032589-ce4a-4d52-bb80-3ad1b97dbdde",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U06",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "469c8f8e-5e32-4c19-9fe4-529285b23e4f",
+    "known_text": "I know you can say that sir",
+    "target_text": "أَعْرِفُ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "b1d0e527-96f3-49ef-8641-e4f55048ec36",
+    "target1_audio_id": "98032589-ce4a-4d52-bb80-3ad1b97dbdde",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ara_for_eng:S0644L01U07"
+   },
+   "before": null,
+   "after": {
+    "id": "ara_for_eng:S0644L01U07",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she said you can say that sir",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U07",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "she said you can say that sir",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U07",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "66272074-4392-446b-a2b0-beb0724dc0db",
+    "known_text": "she said you can say that sir",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U07",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "she said you can say that sir",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "66272074-4392-446b-a2b0-beb0724dc0db",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U07",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "7600093e-2f30-4ce8-a612-b5bcb85947a9",
+    "known_text": "she said you can say that sir",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "66272074-4392-446b-a2b0-beb0724dc0db",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0644L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0644L01U07",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "she said you can say that sir",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "66272074-4392-446b-a2b0-beb0724dc0db",
+    "target1_audio_id": "7600093e-2f30-4ce8-a612-b5bcb85947a9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0644L01U07",
+    "seed_number": 644,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "db514d42-b374-41f8-899e-982ee9f4015c",
+    "known_text": "she said you can say that sir",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ سَيِّدي",
+    "known_audio_id": "66272074-4392-446b-a2b0-beb0724dc0db",
+    "target1_audio_id": "7600093e-2f30-4ce8-a612-b5bcb85947a9",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U03",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think I can help you",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ",
+    "target_text_roman": "azunnu annanee astatee'u musaa'adataki",
+    "known_audio_id": "6cb5aa86-ee65-478c-84a8-7c6d1138da65",
+    "target1_audio_id": "0edca4db-f018-4bf5-bf3b-9adea4b8e507",
+    "target2_audio_id": "49a80259-919b-4336-bc59-47a2b5081c82",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U03",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think I can help you madam",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target_text_roman": "azunnu annanee astatee'u musaa'adataki sayyidatee",
+    "known_audio_id": "2c068c8f-acb3-4804-a6d2-73785b2bbfec",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U03",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "2c068c8f-acb3-4804-a6d2-73785b2bbfec",
+    "known_text": "I think I can help you madam",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U03",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "2c068c8f-acb3-4804-a6d2-73785b2bbfec",
+    "known_text": "I think I can help you madam",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 18,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U03",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I think I can help you madam",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "2c068c8f-acb3-4804-a6d2-73785b2bbfec",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U03",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "65c93113-7c5f-4db2-97ab-812bce638060",
+    "known_text": "I think I can help you madam",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "2c068c8f-acb3-4804-a6d2-73785b2bbfec",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U03",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I think I can help you madam",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "2c068c8f-acb3-4804-a6d2-73785b2bbfec",
+    "target1_audio_id": "65c93113-7c5f-4db2-97ab-812bce638060",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U03",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "ab843c2e-9c76-4fe0-a96f-221d81e76f1d",
+    "known_text": "I think I can help you madam",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "2c068c8f-acb3-4804-a6d2-73785b2bbfec",
+    "target1_audio_id": "65c93113-7c5f-4db2-97ab-812bce638060",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U05",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she said she can help you",
+    "target_text": "قالَتْ إِنَّها تَسْتَطيعُ مُساعَدَتَكِ",
+    "target_text_roman": "qaalat innahaa tastatee'u musaa'adataki",
+    "known_audio_id": "61184ce3-e9d2-42b4-b0b8-4e4a4efaeac2",
+    "target1_audio_id": "0da8495d-6cee-4368-88d5-ce7064c74da7",
+    "target2_audio_id": "744a301b-b88a-4d56-a834-952ec51efb23",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U05",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I know I can help you madam",
+    "target_text": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target_text_roman": "a'rifu annanee astatee'u musaa'adataki sayyidatee",
+    "known_audio_id": "c3766566-edad-4dc2-b757-6a18be9be1c7",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U05",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "c3766566-edad-4dc2-b757-6a18be9be1c7",
+    "known_text": "I know I can help you madam",
+    "target_text": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U05",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "c3766566-edad-4dc2-b757-6a18be9be1c7",
+    "known_text": "I know I can help you madam",
+    "target_text": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 22,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U05",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I know I can help you madam",
+    "target_text": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "c3766566-edad-4dc2-b757-6a18be9be1c7",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U05",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "1718e790-c72b-4362-be12-27724552e1a3",
+    "known_text": "I know I can help you madam",
+    "target_text": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "c3766566-edad-4dc2-b757-6a18be9be1c7",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U05",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I know I can help you madam",
+    "target_text": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "c3766566-edad-4dc2-b757-6a18be9be1c7",
+    "target1_audio_id": "1718e790-c72b-4362-be12-27724552e1a3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U05",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "9694df07-c7c7-4d9d-8b94-ef1611e72d25",
+    "known_text": "I know I can help you madam",
+    "target_text": "أَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "c3766566-edad-4dc2-b757-6a18be9be1c7",
+    "target1_audio_id": "1718e790-c72b-4362-be12-27724552e1a3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ara_for_eng:S0645L01U06"
+   },
+   "before": null,
+   "after": {
+    "id": "ara_for_eng:S0645L01U06",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I said I can help you madam",
+    "target_text": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U06",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "I said I can help you madam",
+    "target_text": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U06",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "069a0da6-d81d-4973-8d60-d92b2624fe4f",
+    "known_text": "I said I can help you madam",
+    "target_text": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U06",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I said I can help you madam",
+    "target_text": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "069a0da6-d81d-4973-8d60-d92b2624fe4f",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U06",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "02f4f63a-7cac-4baa-9418-706b31d9a2a5",
+    "known_text": "I said I can help you madam",
+    "target_text": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "069a0da6-d81d-4973-8d60-d92b2624fe4f",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U06",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I said I can help you madam",
+    "target_text": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "069a0da6-d81d-4973-8d60-d92b2624fe4f",
+    "target1_audio_id": "02f4f63a-7cac-4baa-9418-706b31d9a2a5",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U06",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "9e81945f-54fe-4a8f-9028-29d20b0c4c5b",
+    "known_text": "I said I can help you madam",
+    "target_text": "قُلْتُ إِنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "069a0da6-d81d-4973-8d60-d92b2624fe4f",
+    "target1_audio_id": "02f4f63a-7cac-4baa-9418-706b31d9a2a5",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ara_for_eng:S0645L01U07"
+   },
+   "before": null,
+   "after": {
+    "id": "ara_for_eng:S0645L01U07",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she knows I can help you madam",
+    "target_text": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U07",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "she knows I can help you madam",
+    "target_text": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U07",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "740f1a7c-71d0-4576-af28-8a01614e51b1",
+    "known_text": "she knows I can help you madam",
+    "target_text": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 30,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U07",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "she knows I can help you madam",
+    "target_text": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "740f1a7c-71d0-4576-af28-8a01614e51b1",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U07",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "e087f0b9-abcb-4ca5-9de5-803128a26740",
+    "known_text": "she knows I can help you madam",
+    "target_text": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "740f1a7c-71d0-4576-af28-8a01614e51b1",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 31,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0645L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0645L01U07",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "she knows I can help you madam",
+    "target_text": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "740f1a7c-71d0-4576-af28-8a01614e51b1",
+    "target1_audio_id": "e087f0b9-abcb-4ca5-9de5-803128a26740",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0645L01U07",
+    "seed_number": 645,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "1271e4ac-70ef-4e93-81c6-d282b6262371",
+    "known_text": "she knows I can help you madam",
+    "target_text": "تَعْرِفُ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ سَيِّدَتي",
+    "known_audio_id": "740f1a7c-71d0-4576-af28-8a01614e51b1",
+    "target1_audio_id": "e087f0b9-abcb-4ca5-9de5-803128a26740",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 32,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U03",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she said you're doing something important",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً مُهِمّاً",
+    "target_text_roman": "qaalat innaka taf'alu shay'an muhimman",
+    "known_audio_id": "c10d82d8-6798-440d-a381-b07946b6ff83",
+    "target1_audio_id": "9f149eae-f0b7-4f00-a1dc-b2cf63613218",
+    "target2_audio_id": "0a9af6ed-415a-4520-b62c-c3fcc70a235f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U03",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she said you're doing something sir",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target_text_roman": "qaalat innaka taf'alu shay'an sayyidee",
+    "known_audio_id": "3666ea59-1975-4fce-9101-b2b111489b21",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 33,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U03",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "3666ea59-1975-4fce-9101-b2b111489b21",
+    "known_text": "she said you're doing something sir",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U03",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "3666ea59-1975-4fce-9101-b2b111489b21",
+    "known_text": "she said you're doing something sir",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 34,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U03",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "she said you're doing something sir",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "3666ea59-1975-4fce-9101-b2b111489b21",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U03",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "91e59c80-2f8d-4bc2-accc-15a9febe229c",
+    "known_text": "she said you're doing something sir",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "3666ea59-1975-4fce-9101-b2b111489b21",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 35,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U03",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "she said you're doing something sir",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "3666ea59-1975-4fce-9101-b2b111489b21",
+    "target1_audio_id": "91e59c80-2f8d-4bc2-accc-15a9febe229c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U03",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "48889b73-6313-4a5c-94b3-7e78f08c1acc",
+    "known_text": "she said you're doing something sir",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "3666ea59-1975-4fce-9101-b2b111489b21",
+    "target1_audio_id": "91e59c80-2f8d-4bc2-accc-15a9febe229c",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 36,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U04"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U04",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think you're doing something good",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً جَيِّداً",
+    "target_text_roman": "azunnu annaka taf'alu shay'an jayyidan",
+    "known_audio_id": "fc7f599c-90e3-4bf3-a5ca-13d86694c315",
+    "target1_audio_id": "d00ac728-4759-43b3-a7f6-58a388cb490b",
+    "target2_audio_id": "e60a2abc-959c-4823-b6fb-ef4db4c4059e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U04",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think you're doing something sir",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target_text_roman": "azunnu annaka taf'alu shay'an sayyidee",
+    "known_audio_id": "0f9794e1-1e2e-4e2f-9626-4fa250c9e13e",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 37,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U04"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U04",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "0f9794e1-1e2e-4e2f-9626-4fa250c9e13e",
+    "known_text": "I think you're doing something sir",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U04",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "0f9794e1-1e2e-4e2f-9626-4fa250c9e13e",
+    "known_text": "I think you're doing something sir",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 38,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U04"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U04",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I think you're doing something sir",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "0f9794e1-1e2e-4e2f-9626-4fa250c9e13e",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U04",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "19703bfd-144e-409b-8dc7-26ecb6bc69de",
+    "known_text": "I think you're doing something sir",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "0f9794e1-1e2e-4e2f-9626-4fa250c9e13e",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 39,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U04"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U04",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I think you're doing something sir",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "0f9794e1-1e2e-4e2f-9626-4fa250c9e13e",
+    "target1_audio_id": "19703bfd-144e-409b-8dc7-26ecb6bc69de",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U04",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "4f39a666-81a3-4d9b-af29-f737f8585805",
+    "known_text": "I think you're doing something sir",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "0f9794e1-1e2e-4e2f-9626-4fa250c9e13e",
+    "target1_audio_id": "19703bfd-144e-409b-8dc7-26ecb6bc69de",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 40,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ara_for_eng:S0646L01U06"
+   },
+   "before": null,
+   "after": {
+    "id": "ara_for_eng:S0646L01U06",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I know you're doing something sir",
+    "target_text": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 41,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U06",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "I know you're doing something sir",
+    "target_text": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U06",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "8034ef71-b750-41da-9e22-7687524647b0",
+    "known_text": "I know you're doing something sir",
+    "target_text": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 42,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U06",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I know you're doing something sir",
+    "target_text": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "8034ef71-b750-41da-9e22-7687524647b0",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U06",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "05bfacd9-0931-4b5d-901d-a356c40248eb",
+    "known_text": "I know you're doing something sir",
+    "target_text": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "8034ef71-b750-41da-9e22-7687524647b0",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 43,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U06"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U06",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I know you're doing something sir",
+    "target_text": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "8034ef71-b750-41da-9e22-7687524647b0",
+    "target1_audio_id": "05bfacd9-0931-4b5d-901d-a356c40248eb",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U06",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "a392394b-0671-4c28-b7b6-507a7b0222ce",
+    "known_text": "I know you're doing something sir",
+    "target_text": "أَعْرِفُ أَنَّكَ تَفْعَلُ شَيْئاً سَيِّدي",
+    "known_audio_id": "8034ef71-b750-41da-9e22-7687524647b0",
+    "target1_audio_id": "05bfacd9-0931-4b5d-901d-a356c40248eb",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 44,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ara_for_eng:S0646L01U07"
+   },
+   "before": null,
+   "after": {
+    "id": "ara_for_eng:S0646L01U07",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "are you doing something sir?",
+    "target_text": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 45,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U07",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "are you doing something sir?",
+    "target_text": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U07",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "d773b691-551e-4eb4-9720-541799155ac9",
+    "known_text": "are you doing something sir?",
+    "target_text": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 46,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U07",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "are you doing something sir?",
+    "target_text": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟",
+    "known_audio_id": "d773b691-551e-4eb4-9720-541799155ac9",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U07",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "e88b758b-f2a7-4195-9c61-01aee2420696",
+    "known_text": "are you doing something sir?",
+    "target_text": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟",
+    "known_audio_id": "d773b691-551e-4eb4-9720-541799155ac9",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 47,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0646L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0646L01U07",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "are you doing something sir?",
+    "target_text": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟",
+    "known_audio_id": "d773b691-551e-4eb4-9720-541799155ac9",
+    "target1_audio_id": "e88b758b-f2a7-4195-9c61-01aee2420696",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0646L01U07",
+    "seed_number": 646,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "6ff8830c-9983-4590-b41c-efe491aac928",
+    "known_text": "are you doing something sir?",
+    "target_text": "هَلْ تَفْعَلُ شَيْئاً سَيِّدي؟",
+    "known_audio_id": "d773b691-551e-4eb4-9720-541799155ac9",
+    "target1_audio_id": "e88b758b-f2a7-4195-9c61-01aee2420696",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 48,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U02"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U02",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I want to know what you think",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ",
+    "target_text_roman": "ureedu an a'rifa maadhaa tazunneena",
+    "known_audio_id": "bc6b6382-6c44-4643-87be-53bc2f7d4ab5",
+    "target1_audio_id": "b65c902c-7114-4437-9208-4b69ecfe635b",
+    "target2_audio_id": "2264051c-28d8-488e-85ae-88677dc20610",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U02",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I want to know what you think madam",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+    "target_text_roman": "ureedu an a'rifa maadhaa tazunneena sayyidatee",
+    "known_audio_id": "9c3ff27a-43dc-4ff0-8197-0eb4cb990a0c",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 49,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U02"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U02",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "9c3ff27a-43dc-4ff0-8197-0eb4cb990a0c",
+    "known_text": "I want to know what you think madam",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U02",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "9c3ff27a-43dc-4ff0-8197-0eb4cb990a0c",
+    "known_text": "I want to know what you think madam",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 50,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U02"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U02",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I want to know what you think madam",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+    "known_audio_id": "9c3ff27a-43dc-4ff0-8197-0eb4cb990a0c",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U02",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "b20d76b1-ebc5-45fd-8686-67070c855c43",
+    "known_text": "I want to know what you think madam",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+    "known_audio_id": "9c3ff27a-43dc-4ff0-8197-0eb4cb990a0c",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 51,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U02"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U02",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I want to know what you think madam",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+    "known_audio_id": "9c3ff27a-43dc-4ff0-8197-0eb4cb990a0c",
+    "target1_audio_id": "b20d76b1-ebc5-45fd-8686-67070c855c43",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U02",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "816c471d-5bcf-48fc-9402-ddc1b16955eb",
+    "known_text": "I want to know what you think madam",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي",
+    "known_audio_id": "9c3ff27a-43dc-4ff0-8197-0eb4cb990a0c",
+    "target1_audio_id": "b20d76b1-ebc5-45fd-8686-67070c855c43",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 52,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U03",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she asked what you think",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ",
+    "target_text_roman": "sa'alat maadhaa tazunneena",
+    "known_audio_id": "17380be4-f3c9-4af8-95b0-f7827eef27f9",
+    "target1_audio_id": "9180eefb-d479-49e8-94ff-541c111b07f9",
+    "target2_audio_id": "e5e4e50b-82d2-44de-abef-d9319f370a62",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U03",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she asked what you think madam",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+    "target_text_roman": "sa'alat maadhaa tazunneena sayyidatee",
+    "known_audio_id": "7f9da1a7-d7ad-4706-b137-96ff5a59f441",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 53,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U03",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "7f9da1a7-d7ad-4706-b137-96ff5a59f441",
+    "known_text": "she asked what you think madam",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U03",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "7f9da1a7-d7ad-4706-b137-96ff5a59f441",
+    "known_text": "she asked what you think madam",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 54,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U03",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "she asked what you think madam",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+    "known_audio_id": "7f9da1a7-d7ad-4706-b137-96ff5a59f441",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U03",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "ef65612a-f68c-40e7-8011-070aa0d3cc1c",
+    "known_text": "she asked what you think madam",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+    "known_audio_id": "7f9da1a7-d7ad-4706-b137-96ff5a59f441",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 55,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U03",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "she asked what you think madam",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+    "known_audio_id": "7f9da1a7-d7ad-4706-b137-96ff5a59f441",
+    "target1_audio_id": "ef65612a-f68c-40e7-8011-070aa0d3cc1c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U03",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "9df7a3fe-659e-4bd6-baba-aa76fcab1bad",
+    "known_text": "she asked what you think madam",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ سَيِّدَتي",
+    "known_audio_id": "7f9da1a7-d7ad-4706-b137-96ff5a59f441",
+    "target1_audio_id": "ef65612a-f68c-40e7-8011-070aa0d3cc1c",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 56,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "can I know what you think?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ؟",
+    "target_text_roman": "hal yumkinunee an a'rifa maadhaa tazunneena?",
+    "known_audio_id": "da1bd354-77c7-4a10-8322-79af1bf530bd",
+    "target1_audio_id": "63deed6a-830e-4f74-8a2b-1a1c8643437f",
+    "target2_audio_id": "4cac0f78-284c-4dc5-8858-8a29be6ae6ba",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "can I know what you think madam?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+    "target_text_roman": "hal yumkinunee an a'rifa maadhaa tazunneena sayyidatee?",
+    "known_audio_id": "90894e92-2659-448b-9677-d6ad5a812d13",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 57,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "90894e92-2659-448b-9677-d6ad5a812d13",
+    "known_text": "can I know what you think madam?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "90894e92-2659-448b-9677-d6ad5a812d13",
+    "known_text": "can I know what you think madam?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 58,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "can I know what you think madam?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+    "known_audio_id": "90894e92-2659-448b-9677-d6ad5a812d13",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "11cda285-baed-4161-820e-d20cd1ac5df1",
+    "known_text": "can I know what you think madam?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+    "known_audio_id": "90894e92-2659-448b-9677-d6ad5a812d13",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 59,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0651L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "can I know what you think madam?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+    "known_audio_id": "90894e92-2659-448b-9677-d6ad5a812d13",
+    "target1_audio_id": "11cda285-baed-4161-820e-d20cd1ac5df1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "92c96326-066c-42e3-a9ef-654892e7312c",
+    "known_text": "can I know what you think madam?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ سَيِّدَتي؟",
+    "known_audio_id": "90894e92-2659-448b-9677-d6ad5a812d13",
+    "target1_audio_id": "11cda285-baed-4161-820e-d20cd1ac5df1",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 60,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U02"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U02",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she said you all can",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ",
+    "target_text_roman": "qaalat innahu yumkinukum",
+    "known_audio_id": "3773591c-720e-4b06-aa29-c99f04a4694f",
+    "target1_audio_id": "cc2dab04-56b7-4c31-a995-deae206c83a8",
+    "target2_audio_id": "47aea20a-c74d-4e96-8396-cb42c6f0a87f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U02",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she said you all can say that",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target_text_roman": "qaalat innahu yumkinukum an taqooloo dhaalika",
+    "known_audio_id": "58e5f53b-7161-4c44-baf6-c7ad1721907e",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 61,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U02"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U02",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "58e5f53b-7161-4c44-baf6-c7ad1721907e",
+    "known_text": "she said you all can say that",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U02",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "58e5f53b-7161-4c44-baf6-c7ad1721907e",
+    "known_text": "she said you all can say that",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 62,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U02"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U02",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "she said you all can say that",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "58e5f53b-7161-4c44-baf6-c7ad1721907e",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U02",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "598e4602-3aa1-42c1-9ece-2ad49bdc2513",
+    "known_text": "she said you all can say that",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "58e5f53b-7161-4c44-baf6-c7ad1721907e",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 63,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U02"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U02",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "she said you all can say that",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "58e5f53b-7161-4c44-baf6-c7ad1721907e",
+    "target1_audio_id": "598e4602-3aa1-42c1-9ece-2ad49bdc2513",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U02",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "965089bd-6ceb-42d2-b772-83ebe19155e8",
+    "known_text": "she said you all can say that",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "58e5f53b-7161-4c44-baf6-c7ad1721907e",
+    "target1_audio_id": "598e4602-3aa1-42c1-9ece-2ad49bdc2513",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 64,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U03",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he doesn't know if you all can",
+    "target_text": "هُوَ لا يَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ",
+    "target_text_roman": "huwa laa ya'rifu in kaana yumkinukum",
+    "known_audio_id": "036fdf40-41b3-4b82-9981-dc0922525fb8",
+    "target1_audio_id": "fd960ce7-d7e6-4c41-b300-4f58f50b54b7",
+    "target2_audio_id": "054882c4-1104-4a0f-819f-1f9a5df52c20",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U03",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think you all can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target_text_roman": "azunnu annahu yumkinukum an taqooloo dhaalika",
+    "known_audio_id": "6f49cbc1-3071-45e2-9993-8fa3bdb748b3",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 65,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U03",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "6f49cbc1-3071-45e2-9993-8fa3bdb748b3",
+    "known_text": "I think you all can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U03",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "6f49cbc1-3071-45e2-9993-8fa3bdb748b3",
+    "known_text": "I think you all can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 66,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U03",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I think you all can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "6f49cbc1-3071-45e2-9993-8fa3bdb748b3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U03",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "fa6377c3-cfe4-428a-aa85-ce0dd0b38f81",
+    "known_text": "I think you all can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "6f49cbc1-3071-45e2-9993-8fa3bdb748b3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 67,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U03"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U03",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I think you all can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "6f49cbc1-3071-45e2-9993-8fa3bdb748b3",
+    "target1_audio_id": "fa6377c3-cfe4-428a-aa85-ce0dd0b38f81",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U03",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "21d51a21-4e11-49cf-80b1-efe2aad99009",
+    "known_text": "I think you all can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "6f49cbc1-3071-45e2-9993-8fa3bdb748b3",
+    "target1_audio_id": "fa6377c3-cfe4-428a-aa85-ce0dd0b38f81",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 68,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U05",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she doesn't know if you all can",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ",
+    "target_text_roman": "hiya laa ta'rifu in kaana yumkinukum",
+    "known_audio_id": "89e17906-c095-4ce7-b8a1-a3b613ca1890",
+    "target1_audio_id": "10523f3f-7c57-44ac-84f7-1f48635623ed",
+    "target2_audio_id": "d61ff4b3-e653-45ba-9380-67974adc0cfc",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U05",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she doesn't know if you all can say that",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target_text_roman": "hiya laa ta'rifu in kaana yumkinukum an taqooloo dhaalika",
+    "known_audio_id": "95a9a9a0-8ae8-420f-91a5-4bf45403291c",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 69,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U05",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "95a9a9a0-8ae8-420f-91a5-4bf45403291c",
+    "known_text": "she doesn't know if you all can say that",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U05",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "95a9a9a0-8ae8-420f-91a5-4bf45403291c",
+    "known_text": "she doesn't know if you all can say that",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 70,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U05",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "she doesn't know if you all can say that",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "95a9a9a0-8ae8-420f-91a5-4bf45403291c",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U05",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "90c36923-669f-4f45-971d-9d91b1eda4a1",
+    "known_text": "she doesn't know if you all can say that",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "95a9a9a0-8ae8-420f-91a5-4bf45403291c",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 71,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U05"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U05",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "she doesn't know if you all can say that",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "95a9a9a0-8ae8-420f-91a5-4bf45403291c",
+    "target1_audio_id": "90c36923-669f-4f45-971d-9d91b1eda4a1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U05",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "315b198b-2d1a-4d3b-890c-f322e2128c45",
+    "known_text": "she doesn't know if you all can say that",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "95a9a9a0-8ae8-420f-91a5-4bf45403291c",
+    "target1_audio_id": "90c36923-669f-4f45-971d-9d91b1eda4a1",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 72,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ara_for_eng:S0659L01U07"
+   },
+   "before": null,
+   "after": {
+    "id": "ara_for_eng:S0659L01U07",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "yes, you all can say that",
+    "target_text": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 73,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U07",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "yes, you all can say that",
+    "target_text": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U07",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "632bf23e-985c-48c0-821c-ce5ea5ff487a",
+    "known_text": "yes, you all can say that",
+    "target_text": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 74,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U07",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "yes, you all can say that",
+    "target_text": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "632bf23e-985c-48c0-821c-ce5ea5ff487a",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U07",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "32cff69b-46e7-461e-8e8d-0b728aaf8477",
+    "known_text": "yes, you all can say that",
+    "target_text": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "632bf23e-985c-48c0-821c-ce5ea5ff487a",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 75,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ara_for_eng",
+    "id": "ara_for_eng:S0659L01U07"
+   },
+   "before": {
+    "id": "ara_for_eng:S0659L01U07",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "yes, you all can say that",
+    "target_text": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "632bf23e-985c-48c0-821c-ce5ea5ff487a",
+    "target1_audio_id": "32cff69b-46e7-461e-8e8d-0b728aaf8477",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ara_for_eng:S0659L01U07",
+    "seed_number": 659,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "77f08064-784d-4a6b-9264-84812892990b",
+    "known_text": "yes, you all can say that",
+    "target_text": "نَعَمْ، يُمْكِنُكُمْ أَنْ تَقولوا ذلِكَ",
+    "known_audio_id": "632bf23e-985c-48c0-821c-ce5ea5ff487a",
+    "target1_audio_id": "32cff69b-46e7-461e-8e8d-0b728aaf8477",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U07",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U07",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U07",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_for_eng:S0659L01U07",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U05",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U05",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U05",
+   "set": {
+    "known_text": "she doesn't know if you all can",
+    "target_text": "هِيَ لا تَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ",
+    "known_audio_id": "89e17906-c095-4ce7-b8a1-a3b613ca1890",
+    "target1_audio_id": "10523f3f-7c57-44ac-84f7-1f48635623ed",
+    "target2_audio_id": "d61ff4b3-e653-45ba-9380-67974adc0cfc",
+    "target_text_roman": "hiya laa ta'rifu in kaana yumkinukum"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U03",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U03",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U03",
+   "set": {
+    "known_text": "he doesn't know if you all can",
+    "target_text": "هُوَ لا يَعْرِفُ إِنْ كانَ يُمْكِنُكُمْ",
+    "known_audio_id": "036fdf40-41b3-4b82-9981-dc0922525fb8",
+    "target1_audio_id": "fd960ce7-d7e6-4c41-b300-4f58f50b54b7",
+    "target2_audio_id": "054882c4-1104-4a0f-819f-1f9a5df52c20",
+    "target_text_roman": "huwa laa ya'rifu in kaana yumkinukum"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U02",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U02",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0659L01U02",
+   "set": {
+    "known_text": "she said you all can",
+    "target_text": "قالَتْ إِنَّهُ يُمْكِنُكُمْ",
+    "known_audio_id": "3773591c-720e-4b06-aa29-c99f04a4694f",
+    "target1_audio_id": "cc2dab04-56b7-4c31-a995-deae206c83a8",
+    "target2_audio_id": "47aea20a-c74d-4e96-8396-cb42c6f0a87f",
+    "target_text_roman": "qaalat innahu yumkinukum"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U05",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U05",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U05",
+   "set": {
+    "known_text": "can I know what you think?",
+    "target_text": "هَلْ يُمْكِنُني أَنْ أَعْرِفَ ماذا تَظُنّينَ؟",
+    "known_audio_id": "da1bd354-77c7-4a10-8322-79af1bf530bd",
+    "target1_audio_id": "63deed6a-830e-4f74-8a2b-1a1c8643437f",
+    "target2_audio_id": "4cac0f78-284c-4dc5-8858-8a29be6ae6ba",
+    "target_text_roman": "hal yumkinunee an a'rifa maadhaa tazunneena?"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U03",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U03",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U03",
+   "set": {
+    "known_text": "she asked what you think",
+    "target_text": "سَأَلَتْ ماذا تَظُنّينَ",
+    "known_audio_id": "17380be4-f3c9-4af8-95b0-f7827eef27f9",
+    "target1_audio_id": "9180eefb-d479-49e8-94ff-541c111b07f9",
+    "target2_audio_id": "e5e4e50b-82d2-44de-abef-d9319f370a62",
+    "target_text_roman": "sa'alat maadhaa tazunneena"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U02",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U02",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0651L01U02",
+   "set": {
+    "known_text": "I want to know what you think",
+    "target_text": "أُريدُ أَنْ أَعْرِفَ ماذا تَظُنّينَ",
+    "known_audio_id": "bc6b6382-6c44-4643-87be-53bc2f7d4ab5",
+    "target1_audio_id": "b65c902c-7114-4437-9208-4b69ecfe635b",
+    "target2_audio_id": "2264051c-28d8-488e-85ae-88677dc20610",
+    "target_text_roman": "ureedu an a'rifa maadhaa tazunneena"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U07",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U07",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U07",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_for_eng:S0646L01U07",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U06",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U06",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U06",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_for_eng:S0646L01U06",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U04",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U04",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U04",
+   "set": {
+    "known_text": "I think you're doing something good",
+    "target_text": "أَظُنُّ أَنَّكَ تَفْعَلُ شَيْئاً جَيِّداً",
+    "known_audio_id": "fc7f599c-90e3-4bf3-a5ca-13d86694c315",
+    "target1_audio_id": "d00ac728-4759-43b3-a7f6-58a388cb490b",
+    "target2_audio_id": "e60a2abc-959c-4823-b6fb-ef4db4c4059e",
+    "target_text_roman": "azunnu annaka taf'alu shay'an jayyidan"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U03",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U03",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0646L01U03",
+   "set": {
+    "known_text": "she said you're doing something important",
+    "target_text": "قالَتْ إِنَّكَ تَفْعَلُ شَيْئاً مُهِمّاً",
+    "known_audio_id": "c10d82d8-6798-440d-a381-b07946b6ff83",
+    "target1_audio_id": "9f149eae-f0b7-4f00-a1dc-b2cf63613218",
+    "target2_audio_id": "0a9af6ed-415a-4520-b62c-c3fcc70a235f",
+    "target_text_roman": "qaalat innaka taf'alu shay'an muhimman"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U07",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U07",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U07",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_for_eng:S0645L01U07",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U06",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U06",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U06",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_for_eng:S0645L01U06",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U05",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U05",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U05",
+   "set": {
+    "known_text": "she said she can help you",
+    "target_text": "قالَتْ إِنَّها تَسْتَطيعُ مُساعَدَتَكِ",
+    "known_audio_id": "61184ce3-e9d2-42b4-b0b8-4e4a4efaeac2",
+    "target1_audio_id": "0da8495d-6cee-4368-88d5-ce7064c74da7",
+    "target2_audio_id": "744a301b-b88a-4d56-a834-952ec51efb23",
+    "target_text_roman": "qaalat innahaa tastatee'u musaa'adataki"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U03",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U03",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0645L01U03",
+   "set": {
+    "known_text": "I think I can help you",
+    "target_text": "أَظُنُّ أَنَّني أَسْتَطيعُ مُساعَدَتَكِ",
+    "known_audio_id": "6cb5aa86-ee65-478c-84a8-7c6d1138da65",
+    "target1_audio_id": "0edca4db-f018-4bf5-bf3b-9adea4b8e507",
+    "target2_audio_id": "49a80259-919b-4336-bc59-47a2b5081c82",
+    "target_text_roman": "azunnu annanee astatee'u musaa'adataki"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U07",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U07",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U07",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_for_eng:S0644L01U07",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U06",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U06",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U06",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_for_eng:S0644L01U06",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U04",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U04",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U04",
+   "set": {
+    "known_text": "she asked if you could say that",
+    "target_text": "سَأَلَتْ هَلْ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ",
+    "known_audio_id": "fd80e35a-9912-4ad1-acfd-9282fc0e03ec",
+    "target1_audio_id": "76632900-9ac6-42a1-9904-e557f8cbde9f",
+    "target2_audio_id": "f217a2ee-bb29-41b2-86a5-e1a83570565e",
+    "target_text_roman": "sa'alat hal yumkinuka an taqoola dhaalika"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U03",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U03",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0644L01U03",
+   "set": {
+    "known_text": "I think you can say that",
+    "target_text": "أَظُنُّ أَنَّهُ يُمْكِنُكَ أَنْ تَقولَ ذلِكَ",
+    "known_audio_id": "db58265a-3b73-42e8-9fd7-575bd97a37cf",
+    "target1_audio_id": "5bd40860-c02c-45c5-906c-3f3324760655",
+    "target2_audio_id": "d637269c-b0c3-4cc7-b07e-831d2dfb1d1e",
+    "target_text_roman": "azunnu annahu yumkinuka an taqoola dhaalika"
+   },
+   "restore": true
+  }
+ ],
+ "undo_file": "2026-12-03T13-11-09-555Z-005f8d55-341a-44a8-b640-747a43816f95.json"
+}

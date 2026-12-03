@@ -1,0 +1,223 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0289L02U01",
+   "set": {
+    "known_text": "I don't want to go there this afternoon",
+    "target_text": "no quiero ir allí esta tarde"
+   },
+   "expect": {
+    "known_text": "I don't want to go there",
+    "target_text": "no quiero ir allí"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U01",
+   "slot": "known",
+   "audio_id": "1684cbc7-1979-46ef-99de-9182d88c24c3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U01",
+   "slot": "target1",
+   "audio_id": "eca4dbd5-5b75-4284-9138-36357a689f6c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U01",
+   "slot": "target2",
+   "audio_id": "047e4499-c27c-444b-9987-424335c69234"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0289L02U02",
+   "set": {
+    "known_text": "who is there this afternoon?",
+    "target_text": "¿quién está allí esta tarde?"
+   },
+   "expect": {
+    "known_text": "who is there now?",
+    "target_text": "¿quién está allí ahora?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U02",
+   "slot": "known",
+   "audio_id": "f7f0b222-2dae-430e-ad06-8069d30de900"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U02",
+   "slot": "target1",
+   "audio_id": "e3885608-c895-46b8-a720-c0e845011f8f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U02",
+   "slot": "target2",
+   "audio_id": "1551d8a5-6a9c-4ee1-b2cb-659387da53aa"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0289L02U03",
+   "set": {
+    "known_text": "I would like to go there this afternoon",
+    "target_text": "me gustaría ir allí esta tarde"
+   },
+   "expect": {
+    "known_text": "I would like to go there next month",
+    "target_text": "me gustaría ir allí el mes que viene"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U03",
+   "slot": "known",
+   "audio_id": "3765ffd0-c07a-40a8-a3a5-693a70074868"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U03",
+   "slot": "target1",
+   "audio_id": "dd91f9f3-91dc-43bb-831f-b7710a504d75"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U03",
+   "slot": "target2",
+   "audio_id": "3e95f719-d8d1-4220-9e52-d0eeaafeb2e2"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0289L02U07",
+    "seed_number": 289,
+    "lego_index": 2,
+    "position": 10,
+    "known_text": "she is there this afternoon",
+    "target_text": "ella está allí esta tarde",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 25,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U07",
+   "slot": "known",
+   "audio_id": "1d5673ba-7dd8-43d2-9803-a80b9092ab59"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U07",
+   "slot": "target1",
+   "audio_id": "bcd00fb5-0585-49fe-87fe-55b018627c78"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0289L02U07",
+   "slot": "target2",
+   "audio_id": "0cf3f669-0a58-4f13-9a40-cdad35bb6df6"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0290L02U02",
+   "set": {
+    "known_text": "do you think he knows the answer?",
+    "target_text": "¿crees que él sabe la respuesta?"
+   },
+   "expect": {
+    "known_text": "do you think he knows?",
+    "target_text": "¿crees que él sabe?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0290L02U02",
+   "slot": "known",
+   "audio_id": "bb3825b9-3a21-4623-bb9f-1718267297c2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0290L02U02",
+   "slot": "target1",
+   "audio_id": "3abc21b7-5ed5-4c1f-bd94-74c899aa7d3b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0290L02U02",
+   "slot": "target2",
+   "audio_id": "70e65834-ab99-4c42-9e9e-65733132b424"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0290L02U07",
+    "seed_number": 290,
+    "lego_index": 2,
+    "position": 10,
+    "known_text": "I think he knows the answer",
+    "target_text": "creo que él sabe la respuesta",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 29,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0290L02U07",
+   "slot": "known",
+   "audio_id": "e4d7f339-8087-4cbc-aab7-5230db6dc760"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0290L02U07",
+   "slot": "target1",
+   "audio_id": "ebf81938-a152-4f4f-86be-38434086afdd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "spa_mx_for_eng:S0290L02U07",
+   "slot": "target2",
+   "audio_id": "22600567-8b42-41d7-8819-489ab6691816"
+  }
+ ],
+ "reason": "cs #321 card 7 baskets + 50% full-form (Kai YES 3 Dec 10:48Z, #310·AO plan d/1e29786c)"
+}

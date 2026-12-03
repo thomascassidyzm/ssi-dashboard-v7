@@ -1,0 +1,2812 @@
+{
+ "status": 200,
+ "body": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know that man",
+     "target_text": "我认识那个男人",
+     "target_text_roman": "wǒ rènshi nàge nánrén。",
+     "known_audio_id": "e84cae0f-0247-4081-8939-c581bde758f7",
+     "target1_audio_id": "dcaad8e0-8a76-4b10-b2a7-59ae30842bd5",
+     "target2_audio_id": "5b358359-a502-48f6-b30d-11c872b7fe68",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he knows a young man",
+     "target_text": "他认识一个年轻男人",
+     "target_text_roman": "tā rènshi yí gè niánqīng nánrén",
+     "known_audio_id": "9dbcc0f6-f28c-4296-a903-98e902cd2b34",
+     "target1_audio_id": "dee4ccbc-4aed-486a-8e7d-9a6225ba66e1",
+     "target2_audio_id": "8a70e12d-ad4e-49c2-8c2d-7369af19023d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9dbcc0f6-f28c-4296-a903-98e902cd2b34",
+     "known_text": "he knows a young man",
+     "target_text": "他认识一个年轻男人",
+     "target1_audio_id": "dee4ccbc-4aed-486a-8e7d-9a6225ba66e1",
+     "target2_audio_id": "8a70e12d-ad4e-49c2-8c2d-7369af19023d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9dbcc0f6-f28c-4296-a903-98e902cd2b34",
+     "known_text": "he knows a young man",
+     "target_text": "他认识一个年轻男人",
+     "target1_audio_id": "dee4ccbc-4aed-486a-8e7d-9a6225ba66e1",
+     "target2_audio_id": "8a70e12d-ad4e-49c2-8c2d-7369af19023d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "dee4ccbc-4aed-486a-8e7d-9a6225ba66e1",
+     "known_text": "he knows a young man",
+     "target_text": "他认识一个年轻男人",
+     "known_audio_id": "9dbcc0f6-f28c-4296-a903-98e902cd2b34",
+     "target2_audio_id": "8a70e12d-ad4e-49c2-8c2d-7369af19023d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "dee4ccbc-4aed-486a-8e7d-9a6225ba66e1",
+     "known_text": "he knows a young man",
+     "target_text": "他认识一个年轻男人",
+     "known_audio_id": "9dbcc0f6-f28c-4296-a903-98e902cd2b34",
+     "target2_audio_id": "8a70e12d-ad4e-49c2-8c2d-7369af19023d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "8a70e12d-ad4e-49c2-8c2d-7369af19023d",
+     "known_text": "he knows a young man",
+     "target_text": "他认识一个年轻男人",
+     "known_audio_id": "9dbcc0f6-f28c-4296-a903-98e902cd2b34",
+     "target1_audio_id": "dee4ccbc-4aed-486a-8e7d-9a6225ba66e1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "8a70e12d-ad4e-49c2-8c2d-7369af19023d",
+     "known_text": "he knows a young man",
+     "target_text": "他认识一个年轻男人",
+     "known_audio_id": "9dbcc0f6-f28c-4296-a903-98e902cd2b34",
+     "target1_audio_id": "dee4ccbc-4aed-486a-8e7d-9a6225ba66e1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you know that woman?",
+     "target_text": "你认识那个女人吗？",
+     "target_text_roman": "nǐ rènshi nàge nǚrén ma？",
+     "known_audio_id": "4f8e5625-e00f-4c32-a539-371ad2cd244f",
+     "target1_audio_id": "f2705b6f-5475-4be3-8393-98111da2f285",
+     "target2_audio_id": "ff83167f-0cbc-49ce-8088-784943edc60b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you know a young man?",
+     "target_text": "你认识一个年轻男人吗？",
+     "target_text_roman": "nǐ rènshi yí gè niánqīng nánrén ma？",
+     "known_audio_id": "db57a552-1dd4-4f4f-9eb1-e99861ee021f",
+     "target1_audio_id": "af97c295-ad2f-4a0d-b61a-ce72c66b997f",
+     "target2_audio_id": "0eadd241-71e6-48b4-892c-431df7ff1d72",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "db57a552-1dd4-4f4f-9eb1-e99861ee021f",
+     "known_text": "do you know a young man?",
+     "target_text": "你认识一个年轻男人吗？",
+     "target1_audio_id": "af97c295-ad2f-4a0d-b61a-ce72c66b997f",
+     "target2_audio_id": "0eadd241-71e6-48b4-892c-431df7ff1d72",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "db57a552-1dd4-4f4f-9eb1-e99861ee021f",
+     "known_text": "do you know a young man?",
+     "target_text": "你认识一个年轻男人吗？",
+     "target1_audio_id": "af97c295-ad2f-4a0d-b61a-ce72c66b997f",
+     "target2_audio_id": "0eadd241-71e6-48b4-892c-431df7ff1d72",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "af97c295-ad2f-4a0d-b61a-ce72c66b997f",
+     "known_text": "do you know a young man?",
+     "target_text": "你认识一个年轻男人吗？",
+     "known_audio_id": "db57a552-1dd4-4f4f-9eb1-e99861ee021f",
+     "target2_audio_id": "0eadd241-71e6-48b4-892c-431df7ff1d72",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "af97c295-ad2f-4a0d-b61a-ce72c66b997f",
+     "known_text": "do you know a young man?",
+     "target_text": "你认识一个年轻男人吗？",
+     "known_audio_id": "db57a552-1dd4-4f4f-9eb1-e99861ee021f",
+     "target2_audio_id": "0eadd241-71e6-48b4-892c-431df7ff1d72",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "0eadd241-71e6-48b4-892c-431df7ff1d72",
+     "known_text": "do you know a young man?",
+     "target_text": "你认识一个年轻男人吗？",
+     "known_audio_id": "db57a552-1dd4-4f4f-9eb1-e99861ee021f",
+     "target1_audio_id": "af97c295-ad2f-4a0d-b61a-ce72c66b997f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "0eadd241-71e6-48b4-892c-431df7ff1d72",
+     "known_text": "do you know a young man?",
+     "target_text": "你认识一个年轻男人吗？",
+     "known_audio_id": "db57a552-1dd4-4f4f-9eb1-e99861ee021f",
+     "target1_audio_id": "af97c295-ad2f-4a0d-b61a-ce72c66b997f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm trying to get to know him",
+     "target_text": "我在试试认识他",
+     "target_text_roman": "wǒ zài shìshi rènshi tā。",
+     "known_audio_id": "e8d51452-8738-40f4-a0b1-1e1bfdd41189",
+     "target1_audio_id": "555b16d9-5e76-47df-8340-44e6661bd109",
+     "target2_audio_id": "a1f236be-cd83-465a-a678-5956d4aaba1b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she knows a young man",
+     "target_text": "她认识一个年轻男人",
+     "target_text_roman": "tā rènshi yí gè niánqīng nánrén",
+     "known_audio_id": "6d691589-07ea-4dbd-9f17-0afc5874aa28",
+     "target1_audio_id": "ad9f1c9b-59be-4a8d-866d-95d6f5acc67c",
+     "target2_audio_id": "39b78e8e-be8e-4615-b056-962ab737ac3c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6d691589-07ea-4dbd-9f17-0afc5874aa28",
+     "known_text": "she knows a young man",
+     "target_text": "她认识一个年轻男人",
+     "target1_audio_id": "ad9f1c9b-59be-4a8d-866d-95d6f5acc67c",
+     "target2_audio_id": "39b78e8e-be8e-4615-b056-962ab737ac3c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6d691589-07ea-4dbd-9f17-0afc5874aa28",
+     "known_text": "she knows a young man",
+     "target_text": "她认识一个年轻男人",
+     "target1_audio_id": "ad9f1c9b-59be-4a8d-866d-95d6f5acc67c",
+     "target2_audio_id": "39b78e8e-be8e-4615-b056-962ab737ac3c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "ad9f1c9b-59be-4a8d-866d-95d6f5acc67c",
+     "known_text": "she knows a young man",
+     "target_text": "她认识一个年轻男人",
+     "known_audio_id": "6d691589-07ea-4dbd-9f17-0afc5874aa28",
+     "target2_audio_id": "39b78e8e-be8e-4615-b056-962ab737ac3c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "ad9f1c9b-59be-4a8d-866d-95d6f5acc67c",
+     "known_text": "she knows a young man",
+     "target_text": "她认识一个年轻男人",
+     "known_audio_id": "6d691589-07ea-4dbd-9f17-0afc5874aa28",
+     "target2_audio_id": "39b78e8e-be8e-4615-b056-962ab737ac3c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "39b78e8e-be8e-4615-b056-962ab737ac3c",
+     "known_text": "she knows a young man",
+     "target_text": "她认识一个年轻男人",
+     "known_audio_id": "6d691589-07ea-4dbd-9f17-0afc5874aa28",
+     "target1_audio_id": "ad9f1c9b-59be-4a8d-866d-95d6f5acc67c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "39b78e8e-be8e-4615-b056-962ab737ac3c",
+     "known_text": "she knows a young man",
+     "target_text": "她认识一个年轻男人",
+     "known_audio_id": "6d691589-07ea-4dbd-9f17-0afc5874aa28",
+     "target1_audio_id": "ad9f1c9b-59be-4a8d-866d-95d6f5acc67c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she doesn't know that man",
+     "target_text": "她不认识那个男人",
+     "target_text_roman": "tā bù rènshi nàge nánrén.",
+     "known_audio_id": "8d309b52-8a87-4c07-9ff6-68ef2b2cdb3e",
+     "target1_audio_id": "65f41f9c-8065-49b9-bef6-6a733e2813a7",
+     "target2_audio_id": "cfb2f957-0111-4959-8b98-ac3064716789",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "my friend knows a young man",
+     "target_text": "我朋友认识一个年轻男人",
+     "target_text_roman": "wǒ péngyou rènshi yí gè niánqīng nánrén",
+     "known_audio_id": "d908eb47-f0c0-4ad5-8600-c26e3b6f021a",
+     "target1_audio_id": "40b6367c-a872-4dd0-8ac7-a4dc55fd8f4c",
+     "target2_audio_id": "a8ae3c88-a0cc-47c3-bf76-0be1e18decd1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d908eb47-f0c0-4ad5-8600-c26e3b6f021a",
+     "known_text": "my friend knows a young man",
+     "target_text": "我朋友认识一个年轻男人",
+     "target1_audio_id": "40b6367c-a872-4dd0-8ac7-a4dc55fd8f4c",
+     "target2_audio_id": "a8ae3c88-a0cc-47c3-bf76-0be1e18decd1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d908eb47-f0c0-4ad5-8600-c26e3b6f021a",
+     "known_text": "my friend knows a young man",
+     "target_text": "我朋友认识一个年轻男人",
+     "target1_audio_id": "40b6367c-a872-4dd0-8ac7-a4dc55fd8f4c",
+     "target2_audio_id": "a8ae3c88-a0cc-47c3-bf76-0be1e18decd1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "40b6367c-a872-4dd0-8ac7-a4dc55fd8f4c",
+     "known_text": "my friend knows a young man",
+     "target_text": "我朋友认识一个年轻男人",
+     "known_audio_id": "d908eb47-f0c0-4ad5-8600-c26e3b6f021a",
+     "target2_audio_id": "a8ae3c88-a0cc-47c3-bf76-0be1e18decd1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "40b6367c-a872-4dd0-8ac7-a4dc55fd8f4c",
+     "known_text": "my friend knows a young man",
+     "target_text": "我朋友认识一个年轻男人",
+     "known_audio_id": "d908eb47-f0c0-4ad5-8600-c26e3b6f021a",
+     "target2_audio_id": "a8ae3c88-a0cc-47c3-bf76-0be1e18decd1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "a8ae3c88-a0cc-47c3-bf76-0be1e18decd1",
+     "known_text": "my friend knows a young man",
+     "target_text": "我朋友认识一个年轻男人",
+     "known_audio_id": "d908eb47-f0c0-4ad5-8600-c26e3b6f021a",
+     "target1_audio_id": "40b6367c-a872-4dd0-8ac7-a4dc55fd8f4c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "a8ae3c88-a0cc-47c3-bf76-0be1e18decd1",
+     "known_text": "my friend knows a young man",
+     "target_text": "我朋友认识一个年轻男人",
+     "known_audio_id": "d908eb47-f0c0-4ad5-8600-c26e3b6f021a",
+     "target1_audio_id": "40b6367c-a872-4dd0-8ac7-a4dc55fd8f4c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U07",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know a woman who can help you",
+     "target_text": "我认识一个女人，她能帮你",
+     "target_text_roman": "wǒ rènshi yīgè nǚrén，tā néng bāng nǐ。",
+     "known_audio_id": "576e9712-3db7-434c-be6c-6c87d44fcffd",
+     "target1_audio_id": "cd482049-b723-46bc-ab74-1f8d987fc20d",
+     "target2_audio_id": "17a1b0d8-ca9f-4f3a-9000-0f6eeeb118b2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U07",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know a young man who can help you",
+     "target_text": "我认识一个年轻男人，他能帮你",
+     "target_text_roman": "wǒ rènshi yí gè niánqīng nánrén, tā néng bāng nǐ",
+     "known_audio_id": "b4c4686a-ebab-49d9-894c-321e84084df4",
+     "target1_audio_id": "a664fdda-c3fc-424d-a02a-79a3459a92cb",
+     "target2_audio_id": "24cd4976-f1fe-4e7a-bd27-e8a4f8f81ab7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U07",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b4c4686a-ebab-49d9-894c-321e84084df4",
+     "known_text": "I know a young man who can help you",
+     "target_text": "我认识一个年轻男人，他能帮你",
+     "target1_audio_id": "a664fdda-c3fc-424d-a02a-79a3459a92cb",
+     "target2_audio_id": "24cd4976-f1fe-4e7a-bd27-e8a4f8f81ab7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U07",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b4c4686a-ebab-49d9-894c-321e84084df4",
+     "known_text": "I know a young man who can help you",
+     "target_text": "我认识一个年轻男人，他能帮你",
+     "target1_audio_id": "a664fdda-c3fc-424d-a02a-79a3459a92cb",
+     "target2_audio_id": "24cd4976-f1fe-4e7a-bd27-e8a4f8f81ab7",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U07",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "a664fdda-c3fc-424d-a02a-79a3459a92cb",
+     "known_text": "I know a young man who can help you",
+     "target_text": "我认识一个年轻男人，他能帮你",
+     "known_audio_id": "b4c4686a-ebab-49d9-894c-321e84084df4",
+     "target2_audio_id": "24cd4976-f1fe-4e7a-bd27-e8a4f8f81ab7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U07",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "a664fdda-c3fc-424d-a02a-79a3459a92cb",
+     "known_text": "I know a young man who can help you",
+     "target_text": "我认识一个年轻男人，他能帮你",
+     "known_audio_id": "b4c4686a-ebab-49d9-894c-321e84084df4",
+     "target2_audio_id": "24cd4976-f1fe-4e7a-bd27-e8a4f8f81ab7",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0230L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0230L01U07",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "24cd4976-f1fe-4e7a-bd27-e8a4f8f81ab7",
+     "known_text": "I know a young man who can help you",
+     "target_text": "我认识一个年轻男人，他能帮你",
+     "known_audio_id": "b4c4686a-ebab-49d9-894c-321e84084df4",
+     "target1_audio_id": "a664fdda-c3fc-424d-a02a-79a3459a92cb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0230L01U07",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "24cd4976-f1fe-4e7a-bd27-e8a4f8f81ab7",
+     "known_text": "I know a young man who can help you",
+     "target_text": "我认识一个年轻男人，他能帮你",
+     "known_audio_id": "b4c4686a-ebab-49d9-894c-321e84084df4",
+     "target1_audio_id": "a664fdda-c3fc-424d-a02a-79a3459a92cb",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U01",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "nobody can expect that",
+     "target_text": "没有人能指望这个",
+     "target_text_roman": "méiyǒu rén néng zhǐwàng zhège",
+     "known_audio_id": "ca765087-dce9-43b6-ab8c-f07c03a492d7",
+     "target1_audio_id": "e891b7c9-9b65-4a55-8192-ef6dd8f6afd7",
+     "target2_audio_id": "ef53fb11-f8a3-42c8-a3e0-8f1f376e6438",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U01",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we shouldn't expect that",
+     "target_text": "我们不应该指望这个",
+     "target_text_roman": "wǒmen bù yīnggāi zhǐwàng zhège",
+     "known_audio_id": "e225ad35-87c5-4baf-88de-3a0a9ab75f99",
+     "target1_audio_id": "838362a8-4f99-4373-b833-13c793739c48",
+     "target2_audio_id": "7050299d-72c5-40e1-b2e9-a1cad4a8ed54",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U01",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e225ad35-87c5-4baf-88de-3a0a9ab75f99",
+     "known_text": "we shouldn't expect that",
+     "target_text": "我们不应该指望这个",
+     "target1_audio_id": "838362a8-4f99-4373-b833-13c793739c48",
+     "target2_audio_id": "7050299d-72c5-40e1-b2e9-a1cad4a8ed54",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U01",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e225ad35-87c5-4baf-88de-3a0a9ab75f99",
+     "known_text": "we shouldn't expect that",
+     "target_text": "我们不应该指望这个",
+     "target1_audio_id": "838362a8-4f99-4373-b833-13c793739c48",
+     "target2_audio_id": "7050299d-72c5-40e1-b2e9-a1cad4a8ed54",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U01",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "838362a8-4f99-4373-b833-13c793739c48",
+     "known_text": "we shouldn't expect that",
+     "target_text": "我们不应该指望这个",
+     "known_audio_id": "e225ad35-87c5-4baf-88de-3a0a9ab75f99",
+     "target2_audio_id": "7050299d-72c5-40e1-b2e9-a1cad4a8ed54",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U01",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "838362a8-4f99-4373-b833-13c793739c48",
+     "known_text": "we shouldn't expect that",
+     "target_text": "我们不应该指望这个",
+     "known_audio_id": "e225ad35-87c5-4baf-88de-3a0a9ab75f99",
+     "target2_audio_id": "7050299d-72c5-40e1-b2e9-a1cad4a8ed54",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U01",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "7050299d-72c5-40e1-b2e9-a1cad4a8ed54",
+     "known_text": "we shouldn't expect that",
+     "target_text": "我们不应该指望这个",
+     "known_audio_id": "e225ad35-87c5-4baf-88de-3a0a9ab75f99",
+     "target1_audio_id": "838362a8-4f99-4373-b833-13c793739c48",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U01",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "7050299d-72c5-40e1-b2e9-a1cad4a8ed54",
+     "known_text": "we shouldn't expect that",
+     "target_text": "我们不应该指望这个",
+     "known_audio_id": "e225ad35-87c5-4baf-88de-3a0a9ab75f99",
+     "target1_audio_id": "838362a8-4f99-4373-b833-13c793739c48",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U02",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I can't expect her to do everything",
+     "target_text": "我不能指望她做一切",
+     "target_text_roman": "wǒ bù néng zhǐwàng tā zuò yīqiè",
+     "known_audio_id": "7906ab17-c7ee-4ec9-96ac-fadcb7487b26",
+     "target1_audio_id": "1ea5310c-63ba-47fa-9e1d-9374091954f4",
+     "target2_audio_id": "b7e15ee3-7350-438f-9cae-fc069e30c88b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U02",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I shouldn't expect her to do everything",
+     "target_text": "我不应该指望她做一切",
+     "target_text_roman": "wǒ bù yīnggāi zhǐwàng tā zuò yíqiè",
+     "known_audio_id": "437568ca-529c-4415-b06a-32b0feb3e4f9",
+     "target1_audio_id": "13003d2f-13ab-491e-8d85-f37b4a803b9e",
+     "target2_audio_id": "c1632ba8-b4cb-4dea-9591-e7308c366c14",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U02",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "437568ca-529c-4415-b06a-32b0feb3e4f9",
+     "known_text": "I shouldn't expect her to do everything",
+     "target_text": "我不应该指望她做一切",
+     "target1_audio_id": "13003d2f-13ab-491e-8d85-f37b4a803b9e",
+     "target2_audio_id": "c1632ba8-b4cb-4dea-9591-e7308c366c14",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U02",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "437568ca-529c-4415-b06a-32b0feb3e4f9",
+     "known_text": "I shouldn't expect her to do everything",
+     "target_text": "我不应该指望她做一切",
+     "target1_audio_id": "13003d2f-13ab-491e-8d85-f37b4a803b9e",
+     "target2_audio_id": "c1632ba8-b4cb-4dea-9591-e7308c366c14",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U02",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "13003d2f-13ab-491e-8d85-f37b4a803b9e",
+     "known_text": "I shouldn't expect her to do everything",
+     "target_text": "我不应该指望她做一切",
+     "known_audio_id": "437568ca-529c-4415-b06a-32b0feb3e4f9",
+     "target2_audio_id": "c1632ba8-b4cb-4dea-9591-e7308c366c14",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U02",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "13003d2f-13ab-491e-8d85-f37b4a803b9e",
+     "known_text": "I shouldn't expect her to do everything",
+     "target_text": "我不应该指望她做一切",
+     "known_audio_id": "437568ca-529c-4415-b06a-32b0feb3e4f9",
+     "target2_audio_id": "c1632ba8-b4cb-4dea-9591-e7308c366c14",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U02",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "c1632ba8-b4cb-4dea-9591-e7308c366c14",
+     "known_text": "I shouldn't expect her to do everything",
+     "target_text": "我不应该指望她做一切",
+     "known_audio_id": "437568ca-529c-4415-b06a-32b0feb3e4f9",
+     "target1_audio_id": "13003d2f-13ab-491e-8d85-f37b4a803b9e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U02",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "c1632ba8-b4cb-4dea-9591-e7308c366c14",
+     "known_text": "I shouldn't expect her to do everything",
+     "target_text": "我不应该指望她做一切",
+     "known_audio_id": "437568ca-529c-4415-b06a-32b0feb3e4f9",
+     "target1_audio_id": "13003d2f-13ab-491e-8d85-f37b4a803b9e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U04",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "don't expect too much",
+     "target_text": "不要指望太多",
+     "target_text_roman": "bùyào zhǐwàng tài duō",
+     "known_audio_id": "cf329356-1938-48fe-88a3-dda408534099",
+     "target1_audio_id": "52b05e49-ad60-4118-a0a7-83088ebf4282",
+     "target2_audio_id": "dc3cfbda-371d-4069-b04c-8f5767b0e282",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U04",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you shouldn't expect too much",
+     "target_text": "你不应该指望太多",
+     "target_text_roman": "nǐ bù yīnggāi zhǐwàng tài duō",
+     "known_audio_id": "c86294c1-dd3c-45d0-9ca1-5ed8cba22709",
+     "target1_audio_id": "9af909ae-b3e0-4511-a157-77a269a9eb8a",
+     "target2_audio_id": "b5e58c3e-7abc-4a62-ada1-67aaeb7c10cd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U04",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c86294c1-dd3c-45d0-9ca1-5ed8cba22709",
+     "known_text": "you shouldn't expect too much",
+     "target_text": "你不应该指望太多",
+     "target1_audio_id": "9af909ae-b3e0-4511-a157-77a269a9eb8a",
+     "target2_audio_id": "b5e58c3e-7abc-4a62-ada1-67aaeb7c10cd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U04",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c86294c1-dd3c-45d0-9ca1-5ed8cba22709",
+     "known_text": "you shouldn't expect too much",
+     "target_text": "你不应该指望太多",
+     "target1_audio_id": "9af909ae-b3e0-4511-a157-77a269a9eb8a",
+     "target2_audio_id": "b5e58c3e-7abc-4a62-ada1-67aaeb7c10cd",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U04",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "9af909ae-b3e0-4511-a157-77a269a9eb8a",
+     "known_text": "you shouldn't expect too much",
+     "target_text": "你不应该指望太多",
+     "known_audio_id": "c86294c1-dd3c-45d0-9ca1-5ed8cba22709",
+     "target2_audio_id": "b5e58c3e-7abc-4a62-ada1-67aaeb7c10cd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U04",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "9af909ae-b3e0-4511-a157-77a269a9eb8a",
+     "known_text": "you shouldn't expect too much",
+     "target_text": "你不应该指望太多",
+     "known_audio_id": "c86294c1-dd3c-45d0-9ca1-5ed8cba22709",
+     "target2_audio_id": "b5e58c3e-7abc-4a62-ada1-67aaeb7c10cd",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U04",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "b5e58c3e-7abc-4a62-ada1-67aaeb7c10cd",
+     "known_text": "you shouldn't expect too much",
+     "target_text": "你不应该指望太多",
+     "known_audio_id": "c86294c1-dd3c-45d0-9ca1-5ed8cba22709",
+     "target1_audio_id": "9af909ae-b3e0-4511-a157-77a269a9eb8a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U04",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "b5e58c3e-7abc-4a62-ada1-67aaeb7c10cd",
+     "known_text": "you shouldn't expect too much",
+     "target_text": "你不应该指望太多",
+     "known_audio_id": "c86294c1-dd3c-45d0-9ca1-5ed8cba22709",
+     "target1_audio_id": "9af909ae-b3e0-4511-a157-77a269a9eb8a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U06",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I wouldn't count on that",
+     "target_text": "我不会指望那个",
+     "target_text_roman": "wǒ bù huì zhǐwàng nàge",
+     "known_audio_id": "34da5c49-7467-463f-b23c-b3c241e30dbb",
+     "target1_audio_id": "253907f6-a9ea-4f2d-a076-e11b64c8a167",
+     "target2_audio_id": "1b1552e7-8c4d-41e2-8de5-eb7815150c98",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U06",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think we shouldn't expect too much",
+     "target_text": "我觉得我们不应该指望太多",
+     "target_text_roman": "wǒ juéde wǒmen bù yīnggāi zhǐwàng tài duō",
+     "known_audio_id": "a04394c1-a9a8-4705-abd5-3f282d7d2d7d",
+     "target1_audio_id": "feefccf7-c67b-46ef-a4fe-3fdacbb3f0d3",
+     "target2_audio_id": "1b77d651-2840-48c1-965c-812e70f38d68",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U06",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a04394c1-a9a8-4705-abd5-3f282d7d2d7d",
+     "known_text": "I think we shouldn't expect too much",
+     "target_text": "我觉得我们不应该指望太多",
+     "target1_audio_id": "feefccf7-c67b-46ef-a4fe-3fdacbb3f0d3",
+     "target2_audio_id": "1b77d651-2840-48c1-965c-812e70f38d68",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U06",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a04394c1-a9a8-4705-abd5-3f282d7d2d7d",
+     "known_text": "I think we shouldn't expect too much",
+     "target_text": "我觉得我们不应该指望太多",
+     "target1_audio_id": "feefccf7-c67b-46ef-a4fe-3fdacbb3f0d3",
+     "target2_audio_id": "1b77d651-2840-48c1-965c-812e70f38d68",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U06",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "feefccf7-c67b-46ef-a4fe-3fdacbb3f0d3",
+     "known_text": "I think we shouldn't expect too much",
+     "target_text": "我觉得我们不应该指望太多",
+     "known_audio_id": "a04394c1-a9a8-4705-abd5-3f282d7d2d7d",
+     "target2_audio_id": "1b77d651-2840-48c1-965c-812e70f38d68",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U06",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "feefccf7-c67b-46ef-a4fe-3fdacbb3f0d3",
+     "known_text": "I think we shouldn't expect too much",
+     "target_text": "我觉得我们不应该指望太多",
+     "known_audio_id": "a04394c1-a9a8-4705-abd5-3f282d7d2d7d",
+     "target2_audio_id": "1b77d651-2840-48c1-965c-812e70f38d68",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0404L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0404L01U06",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "1b77d651-2840-48c1-965c-812e70f38d68",
+     "known_text": "I think we shouldn't expect too much",
+     "target_text": "我觉得我们不应该指望太多",
+     "known_audio_id": "a04394c1-a9a8-4705-abd5-3f282d7d2d7d",
+     "target1_audio_id": "feefccf7-c67b-46ef-a4fe-3fdacbb3f0d3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0404L01U06",
+     "seed_number": 404,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "1b77d651-2840-48c1-965c-812e70f38d68",
+     "known_text": "I think we shouldn't expect too much",
+     "target_text": "我觉得我们不应该指望太多",
+     "known_audio_id": "a04394c1-a9a8-4705-abd5-3f282d7d2d7d",
+     "target1_audio_id": "feefccf7-c67b-46ef-a4fe-3fdacbb3f0d3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 36,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U02",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she said they needed to help each other",
+     "target_text": "她说他们需要彼此帮助",
+     "target_text_roman": "tā shuō tāmen xūyào bǐcǐ bāngzhù",
+     "known_audio_id": "35f9b6d8-0393-4009-942c-44b3d87de179",
+     "target1_audio_id": "29507f55-2231-472c-a7c7-91835328acb6",
+     "target2_audio_id": "26e46c79-d74f-4a84-a879-eaff9a57c36c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U02",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she said they needed to love each other",
+     "target_text": "她说他们需要彼此相爱",
+     "target_text_roman": "tā shuō tāmen xūyào bǐcǐ xiāng'ài",
+     "known_audio_id": "57ed132c-27be-4ee1-89a3-3b62b8cc0bad",
+     "target1_audio_id": "7042ba06-49b9-4ca1-b987-7cb6f0c279f4",
+     "target2_audio_id": "b69b4026-bf47-499b-b924-24d0df8b7a18",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U02",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "57ed132c-27be-4ee1-89a3-3b62b8cc0bad",
+     "known_text": "she said they needed to love each other",
+     "target_text": "她说他们需要彼此相爱",
+     "target1_audio_id": "7042ba06-49b9-4ca1-b987-7cb6f0c279f4",
+     "target2_audio_id": "b69b4026-bf47-499b-b924-24d0df8b7a18",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U02",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "57ed132c-27be-4ee1-89a3-3b62b8cc0bad",
+     "known_text": "she said they needed to love each other",
+     "target_text": "她说他们需要彼此相爱",
+     "target1_audio_id": "7042ba06-49b9-4ca1-b987-7cb6f0c279f4",
+     "target2_audio_id": "b69b4026-bf47-499b-b924-24d0df8b7a18",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 38,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U02",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "7042ba06-49b9-4ca1-b987-7cb6f0c279f4",
+     "known_text": "she said they needed to love each other",
+     "target_text": "她说他们需要彼此相爱",
+     "known_audio_id": "57ed132c-27be-4ee1-89a3-3b62b8cc0bad",
+     "target2_audio_id": "b69b4026-bf47-499b-b924-24d0df8b7a18",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U02",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "7042ba06-49b9-4ca1-b987-7cb6f0c279f4",
+     "known_text": "she said they needed to love each other",
+     "target_text": "她说他们需要彼此相爱",
+     "known_audio_id": "57ed132c-27be-4ee1-89a3-3b62b8cc0bad",
+     "target2_audio_id": "b69b4026-bf47-499b-b924-24d0df8b7a18",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U02",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "b69b4026-bf47-499b-b924-24d0df8b7a18",
+     "known_text": "she said they needed to love each other",
+     "target_text": "她说他们需要彼此相爱",
+     "known_audio_id": "57ed132c-27be-4ee1-89a3-3b62b8cc0bad",
+     "target1_audio_id": "7042ba06-49b9-4ca1-b987-7cb6f0c279f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U02",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "b69b4026-bf47-499b-b924-24d0df8b7a18",
+     "known_text": "she said they needed to love each other",
+     "target_text": "她说他们需要彼此相爱",
+     "known_audio_id": "57ed132c-27be-4ee1-89a3-3b62b8cc0bad",
+     "target1_audio_id": "7042ba06-49b9-4ca1-b987-7cb6f0c279f4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 40,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U04",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "everybody should care about each other",
+     "target_text": "大家都应该彼此在乎",
+     "target_text_roman": "dàjiā dōu yīnggāi bǐcǐ zàihu",
+     "known_audio_id": "a0076d9b-da1a-4752-a1dd-2b168239735f",
+     "target1_audio_id": "9e8c5120-0fc7-4afa-a20c-c78311e1737a",
+     "target2_audio_id": "03fad479-ba3b-4dfb-8df4-94c300858222",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U04",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "everybody should love each other",
+     "target_text": "大家都应该彼此相爱",
+     "target_text_roman": "dàjiā dōu yīnggāi bǐcǐ xiāng'ài",
+     "known_audio_id": "bf4db343-75b7-494f-8c0f-c556dcc1bb9f",
+     "target1_audio_id": "c0db5fe6-38af-47e3-b4f4-7f4bea5d081a",
+     "target2_audio_id": "983c8ed1-e0a5-428d-8a52-c3fbadbb861a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U04",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bf4db343-75b7-494f-8c0f-c556dcc1bb9f",
+     "known_text": "everybody should love each other",
+     "target_text": "大家都应该彼此相爱",
+     "target1_audio_id": "c0db5fe6-38af-47e3-b4f4-7f4bea5d081a",
+     "target2_audio_id": "983c8ed1-e0a5-428d-8a52-c3fbadbb861a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U04",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bf4db343-75b7-494f-8c0f-c556dcc1bb9f",
+     "known_text": "everybody should love each other",
+     "target_text": "大家都应该彼此相爱",
+     "target1_audio_id": "c0db5fe6-38af-47e3-b4f4-7f4bea5d081a",
+     "target2_audio_id": "983c8ed1-e0a5-428d-8a52-c3fbadbb861a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 42,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U04",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "c0db5fe6-38af-47e3-b4f4-7f4bea5d081a",
+     "known_text": "everybody should love each other",
+     "target_text": "大家都应该彼此相爱",
+     "known_audio_id": "bf4db343-75b7-494f-8c0f-c556dcc1bb9f",
+     "target2_audio_id": "983c8ed1-e0a5-428d-8a52-c3fbadbb861a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U04",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "c0db5fe6-38af-47e3-b4f4-7f4bea5d081a",
+     "known_text": "everybody should love each other",
+     "target_text": "大家都应该彼此相爱",
+     "known_audio_id": "bf4db343-75b7-494f-8c0f-c556dcc1bb9f",
+     "target2_audio_id": "983c8ed1-e0a5-428d-8a52-c3fbadbb861a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U04",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "983c8ed1-e0a5-428d-8a52-c3fbadbb861a",
+     "known_text": "everybody should love each other",
+     "target_text": "大家都应该彼此相爱",
+     "known_audio_id": "bf4db343-75b7-494f-8c0f-c556dcc1bb9f",
+     "target1_audio_id": "c0db5fe6-38af-47e3-b4f4-7f4bea5d081a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U04",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "983c8ed1-e0a5-428d-8a52-c3fbadbb861a",
+     "known_text": "everybody should love each other",
+     "target_text": "大家都应该彼此相爱",
+     "known_audio_id": "bf4db343-75b7-494f-8c0f-c556dcc1bb9f",
+     "target1_audio_id": "c0db5fe6-38af-47e3-b4f4-7f4bea5d081a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 44,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U05",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they know each other well",
+     "target_text": "他们彼此很了解",
+     "target_text_roman": "tāmen bǐcǐ hěn liǎojiě",
+     "known_audio_id": "2a34bb91-94dd-4233-873c-6efcd8b5faa8",
+     "target1_audio_id": "826b4c00-85b2-493e-abda-6d33a723acb8",
+     "target2_audio_id": "71085a34-a54f-45b9-b8b8-f9fbda15e14c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U05",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we love each other",
+     "target_text": "我们彼此相爱",
+     "target_text_roman": "wǒmen bǐcǐ xiāng'ài",
+     "known_audio_id": "1e3d8743-5448-424a-8d8e-8abaa7b503b6",
+     "target1_audio_id": "244d1f1c-7789-473a-8ff8-3b73ca05cf21",
+     "target2_audio_id": "3d52f4d9-789d-47e4-a2fb-8b93abdcd8a3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U05",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1e3d8743-5448-424a-8d8e-8abaa7b503b6",
+     "known_text": "we love each other",
+     "target_text": "我们彼此相爱",
+     "target1_audio_id": "244d1f1c-7789-473a-8ff8-3b73ca05cf21",
+     "target2_audio_id": "3d52f4d9-789d-47e4-a2fb-8b93abdcd8a3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U05",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1e3d8743-5448-424a-8d8e-8abaa7b503b6",
+     "known_text": "we love each other",
+     "target_text": "我们彼此相爱",
+     "target1_audio_id": "244d1f1c-7789-473a-8ff8-3b73ca05cf21",
+     "target2_audio_id": "3d52f4d9-789d-47e4-a2fb-8b93abdcd8a3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 46,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U05",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "244d1f1c-7789-473a-8ff8-3b73ca05cf21",
+     "known_text": "we love each other",
+     "target_text": "我们彼此相爱",
+     "known_audio_id": "1e3d8743-5448-424a-8d8e-8abaa7b503b6",
+     "target2_audio_id": "3d52f4d9-789d-47e4-a2fb-8b93abdcd8a3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U05",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "244d1f1c-7789-473a-8ff8-3b73ca05cf21",
+     "known_text": "we love each other",
+     "target_text": "我们彼此相爱",
+     "known_audio_id": "1e3d8743-5448-424a-8d8e-8abaa7b503b6",
+     "target2_audio_id": "3d52f4d9-789d-47e4-a2fb-8b93abdcd8a3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 47,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U05",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "3d52f4d9-789d-47e4-a2fb-8b93abdcd8a3",
+     "known_text": "we love each other",
+     "target_text": "我们彼此相爱",
+     "known_audio_id": "1e3d8743-5448-424a-8d8e-8abaa7b503b6",
+     "target1_audio_id": "244d1f1c-7789-473a-8ff8-3b73ca05cf21",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U05",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "3d52f4d9-789d-47e4-a2fb-8b93abdcd8a3",
+     "known_text": "we love each other",
+     "target_text": "我们彼此相爱",
+     "known_audio_id": "1e3d8743-5448-424a-8d8e-8abaa7b503b6",
+     "target1_audio_id": "244d1f1c-7789-473a-8ff8-3b73ca05cf21",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 48,
+    "op": "phrase.insert",
+    "key": {
+     "id": "zho_for_eng:S0426L01U07"
+    },
+    "before": null,
+    "after": {
+     "id": "zho_for_eng:S0426L01U07",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know they love each other",
+     "target_text": "我知道他们彼此相爱",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U07",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know they love each other",
+     "target_text": "我知道他们彼此相爱",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U07",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2a9b624e-69e5-452c-b0ce-2061bf55065d",
+     "known_text": "I know they love each other",
+     "target_text": "我知道他们彼此相爱",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U07",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know they love each other",
+     "target_text": "我知道他们彼此相爱",
+     "known_audio_id": "2a9b624e-69e5-452c-b0ce-2061bf55065d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U07",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "1b58c951-f034-4566-99b9-7ead7a7b9a98",
+     "known_text": "I know they love each other",
+     "target_text": "我知道他们彼此相爱",
+     "known_audio_id": "2a9b624e-69e5-452c-b0ce-2061bf55065d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0426L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0426L01U07",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know they love each other",
+     "target_text": "我知道他们彼此相爱",
+     "known_audio_id": "2a9b624e-69e5-452c-b0ce-2061bf55065d",
+     "target1_audio_id": "1b58c951-f034-4566-99b9-7ead7a7b9a98",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0426L01U07",
+     "seed_number": 426,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "19f9fe8a-63fc-4e82-bde8-960b460cd2b8",
+     "known_text": "I know they love each other",
+     "target_text": "我知道他们彼此相爱",
+     "known_audio_id": "2a9b624e-69e5-452c-b0ce-2061bf55065d",
+     "target1_audio_id": "1b58c951-f034-4566-99b9-7ead7a7b9a98",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to figure out how to pay",
+     "target_text": "我需要弄清楚怎么付钱",
+     "target_text_roman": "wǒ xūyào nòng qīngchǔ zěnme fùqián",
+     "known_audio_id": "307b3a20-7112-4841-909b-2c330cbdf01b",
+     "target1_audio_id": "8660b55e-f1c2-4491-9b49-4c8f3c49e7c3",
+     "target2_audio_id": "074907c3-3d58-40ea-9374-d26b2acd2675",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to figure out how you're going to pay",
+     "target_text": "我需要弄清楚你怎么付钱",
+     "target_text_roman": "wǒ xūyào nòng qīngchu nǐ zěnme fù qián",
+     "known_audio_id": "807add3b-d030-46d3-bafb-b079be1dacd7",
+     "target1_audio_id": "4b1f0def-45bb-4e7b-a673-547bff6405bf",
+     "target2_audio_id": "66a457aa-2a25-4395-bc7c-ef6b7dbda119",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "807add3b-d030-46d3-bafb-b079be1dacd7",
+     "known_text": "I need to figure out how you're going to pay",
+     "target_text": "我需要弄清楚你怎么付钱",
+     "target1_audio_id": "4b1f0def-45bb-4e7b-a673-547bff6405bf",
+     "target2_audio_id": "66a457aa-2a25-4395-bc7c-ef6b7dbda119",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "807add3b-d030-46d3-bafb-b079be1dacd7",
+     "known_text": "I need to figure out how you're going to pay",
+     "target_text": "我需要弄清楚你怎么付钱",
+     "target1_audio_id": "4b1f0def-45bb-4e7b-a673-547bff6405bf",
+     "target2_audio_id": "66a457aa-2a25-4395-bc7c-ef6b7dbda119",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 54,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "4b1f0def-45bb-4e7b-a673-547bff6405bf",
+     "known_text": "I need to figure out how you're going to pay",
+     "target_text": "我需要弄清楚你怎么付钱",
+     "known_audio_id": "807add3b-d030-46d3-bafb-b079be1dacd7",
+     "target2_audio_id": "66a457aa-2a25-4395-bc7c-ef6b7dbda119",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "4b1f0def-45bb-4e7b-a673-547bff6405bf",
+     "known_text": "I need to figure out how you're going to pay",
+     "target_text": "我需要弄清楚你怎么付钱",
+     "known_audio_id": "807add3b-d030-46d3-bafb-b079be1dacd7",
+     "target2_audio_id": "66a457aa-2a25-4395-bc7c-ef6b7dbda119",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "66a457aa-2a25-4395-bc7c-ef6b7dbda119",
+     "known_text": "I need to figure out how you're going to pay",
+     "target_text": "我需要弄清楚你怎么付钱",
+     "known_audio_id": "807add3b-d030-46d3-bafb-b079be1dacd7",
+     "target1_audio_id": "4b1f0def-45bb-4e7b-a673-547bff6405bf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "66a457aa-2a25-4395-bc7c-ef6b7dbda119",
+     "known_text": "I need to figure out how you're going to pay",
+     "target_text": "我需要弄清楚你怎么付钱",
+     "known_audio_id": "807add3b-d030-46d3-bafb-b079be1dacd7",
+     "target1_audio_id": "4b1f0def-45bb-4e7b-a673-547bff6405bf",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 56,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U03",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she asked how to pay",
+     "target_text": "她问怎么付钱",
+     "target_text_roman": "tā wèn zěnme fùqián",
+     "known_audio_id": "f03c216f-5c48-4eee-9609-50e00273603f",
+     "target1_audio_id": "e9a99123-30f8-40cc-9139-0adebc9210d6",
+     "target2_audio_id": "15a5a8f2-72be-49dc-bebd-42c08a33da98",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U03",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she asked how you're going to pay",
+     "target_text": "她问你怎么付钱",
+     "target_text_roman": "tā wèn nǐ zěnme fù qián",
+     "known_audio_id": "f8cc08e2-ed67-4c9d-9ccb-96836d92455a",
+     "target1_audio_id": "083310bb-023f-45d8-942e-d5073d5dcb99",
+     "target2_audio_id": "3eacea06-1817-4b93-82b6-a3d8ddb112b2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U03",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f8cc08e2-ed67-4c9d-9ccb-96836d92455a",
+     "known_text": "she asked how you're going to pay",
+     "target_text": "她问你怎么付钱",
+     "target1_audio_id": "083310bb-023f-45d8-942e-d5073d5dcb99",
+     "target2_audio_id": "3eacea06-1817-4b93-82b6-a3d8ddb112b2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U03",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f8cc08e2-ed67-4c9d-9ccb-96836d92455a",
+     "known_text": "she asked how you're going to pay",
+     "target_text": "她问你怎么付钱",
+     "target1_audio_id": "083310bb-023f-45d8-942e-d5073d5dcb99",
+     "target2_audio_id": "3eacea06-1817-4b93-82b6-a3d8ddb112b2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U03",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "083310bb-023f-45d8-942e-d5073d5dcb99",
+     "known_text": "she asked how you're going to pay",
+     "target_text": "她问你怎么付钱",
+     "known_audio_id": "f8cc08e2-ed67-4c9d-9ccb-96836d92455a",
+     "target2_audio_id": "3eacea06-1817-4b93-82b6-a3d8ddb112b2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U03",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "083310bb-023f-45d8-942e-d5073d5dcb99",
+     "known_text": "she asked how you're going to pay",
+     "target_text": "她问你怎么付钱",
+     "known_audio_id": "f8cc08e2-ed67-4c9d-9ccb-96836d92455a",
+     "target2_audio_id": "3eacea06-1817-4b93-82b6-a3d8ddb112b2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U03",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "3eacea06-1817-4b93-82b6-a3d8ddb112b2",
+     "known_text": "she asked how you're going to pay",
+     "target_text": "她问你怎么付钱",
+     "known_audio_id": "f8cc08e2-ed67-4c9d-9ccb-96836d92455a",
+     "target1_audio_id": "083310bb-023f-45d8-942e-d5073d5dcb99",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U03",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "3eacea06-1817-4b93-82b6-a3d8ddb112b2",
+     "known_text": "she asked how you're going to pay",
+     "target_text": "她问你怎么付钱",
+     "known_audio_id": "f8cc08e2-ed67-4c9d-9ccb-96836d92455a",
+     "target1_audio_id": "083310bb-023f-45d8-942e-d5073d5dcb99",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 60,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U05",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "nobody wants to pay",
+     "target_text": "没有人想付钱",
+     "target_text_roman": "méiyǒu rén xiǎng fùqián",
+     "known_audio_id": "85325cd7-50e4-497b-a387-ef8ca6d1025a",
+     "target1_audio_id": "7fac29c8-b2d1-4c4c-b0f3-2eb3d44736ed",
+     "target2_audio_id": "1ff878ca-0265-4c58-8355-35b3f461dab4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U05",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I don't know how you're going to pay",
+     "target_text": "我不知道你怎么付钱",
+     "target_text_roman": "wǒ bù zhīdào nǐ zěnme fù qián",
+     "known_audio_id": "0a601cbc-1c44-45da-aa16-4e2d7f51ca17",
+     "target1_audio_id": "38ace8a5-15a8-4ded-b6da-70d81f7139f4",
+     "target2_audio_id": "ce921c8f-c0b6-4da7-926a-a5d521e41e69",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U05",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0a601cbc-1c44-45da-aa16-4e2d7f51ca17",
+     "known_text": "I don't know how you're going to pay",
+     "target_text": "我不知道你怎么付钱",
+     "target1_audio_id": "38ace8a5-15a8-4ded-b6da-70d81f7139f4",
+     "target2_audio_id": "ce921c8f-c0b6-4da7-926a-a5d521e41e69",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U05",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0a601cbc-1c44-45da-aa16-4e2d7f51ca17",
+     "known_text": "I don't know how you're going to pay",
+     "target_text": "我不知道你怎么付钱",
+     "target1_audio_id": "38ace8a5-15a8-4ded-b6da-70d81f7139f4",
+     "target2_audio_id": "ce921c8f-c0b6-4da7-926a-a5d521e41e69",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 62,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U05",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "38ace8a5-15a8-4ded-b6da-70d81f7139f4",
+     "known_text": "I don't know how you're going to pay",
+     "target_text": "我不知道你怎么付钱",
+     "known_audio_id": "0a601cbc-1c44-45da-aa16-4e2d7f51ca17",
+     "target2_audio_id": "ce921c8f-c0b6-4da7-926a-a5d521e41e69",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U05",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "38ace8a5-15a8-4ded-b6da-70d81f7139f4",
+     "known_text": "I don't know how you're going to pay",
+     "target_text": "我不知道你怎么付钱",
+     "known_audio_id": "0a601cbc-1c44-45da-aa16-4e2d7f51ca17",
+     "target2_audio_id": "ce921c8f-c0b6-4da7-926a-a5d521e41e69",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U05",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "ce921c8f-c0b6-4da7-926a-a5d521e41e69",
+     "known_text": "I don't know how you're going to pay",
+     "target_text": "我不知道你怎么付钱",
+     "known_audio_id": "0a601cbc-1c44-45da-aa16-4e2d7f51ca17",
+     "target1_audio_id": "38ace8a5-15a8-4ded-b6da-70d81f7139f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U05",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "ce921c8f-c0b6-4da7-926a-a5d521e41e69",
+     "known_text": "I don't know how you're going to pay",
+     "target_text": "我不知道你怎么付钱",
+     "known_audio_id": "0a601cbc-1c44-45da-aa16-4e2d7f51ca17",
+     "target1_audio_id": "38ace8a5-15a8-4ded-b6da-70d81f7139f4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 64,
+    "op": "phrase.insert",
+    "key": {
+     "id": "zho_for_eng:S0508L02U07"
+    },
+    "before": null,
+    "after": {
+     "id": "zho_for_eng:S0508L02U07",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "don't worry about how you're going to pay",
+     "target_text": "不要担心你怎么付钱",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U07",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "don't worry about how you're going to pay",
+     "target_text": "不要担心你怎么付钱",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U07",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0614bcc5-4c58-4b61-8f31-61fcb24a96f4",
+     "known_text": "don't worry about how you're going to pay",
+     "target_text": "不要担心你怎么付钱",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U07",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "don't worry about how you're going to pay",
+     "target_text": "不要担心你怎么付钱",
+     "known_audio_id": "0614bcc5-4c58-4b61-8f31-61fcb24a96f4",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U07",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "971651a4-4535-4c12-943d-f5794d0a56ec",
+     "known_text": "don't worry about how you're going to pay",
+     "target_text": "不要担心你怎么付钱",
+     "known_audio_id": "0614bcc5-4c58-4b61-8f31-61fcb24a96f4",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0508L02U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0508L02U07",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "don't worry about how you're going to pay",
+     "target_text": "不要担心你怎么付钱",
+     "known_audio_id": "0614bcc5-4c58-4b61-8f31-61fcb24a96f4",
+     "target1_audio_id": "971651a4-4535-4c12-943d-f5794d0a56ec",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0508L02U07",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "87e1a413-489a-4957-8abf-bdf78e1428d0",
+     "known_text": "don't worry about how you're going to pay",
+     "target_text": "不要担心你怎么付钱",
+     "known_audio_id": "0614bcc5-4c58-4b61-8f31-61fcb24a96f4",
+     "target1_audio_id": "971651a4-4535-4c12-943d-f5794d0a56ec",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0511L04U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0511L04U01",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "everyone knows",
+     "target_text": "每个人都知道",
+     "target_text_roman": "měi gè rén dōu zhīdào",
+     "known_audio_id": "a518054c-c2aa-4615-9bc5-1d8372b46dd4",
+     "target1_audio_id": "7e2c0410-07ed-4d47-8a4b-d5a9bf0036da",
+     "target2_audio_id": "7acc935e-9fa6-4a61-9e99-e408ae2b7cfd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0511L04U01",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "everyone in the office knows",
+     "target_text": "办公室里的每个人都知道",
+     "target_text_roman": "bàngōngshì lǐ de měi gè rén dōu zhīdào",
+     "known_audio_id": "23c40be2-4177-4963-be25-6951ca4ece1d",
+     "target1_audio_id": "89434241-7f18-4ad1-ac67-b99cc5133bec",
+     "target2_audio_id": "bffef724-ff27-4572-b3c1-b687d487b52f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0511L04U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0511L04U01",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "23c40be2-4177-4963-be25-6951ca4ece1d",
+     "known_text": "everyone in the office knows",
+     "target_text": "办公室里的每个人都知道",
+     "target1_audio_id": "89434241-7f18-4ad1-ac67-b99cc5133bec",
+     "target2_audio_id": "bffef724-ff27-4572-b3c1-b687d487b52f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0511L04U01",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "23c40be2-4177-4963-be25-6951ca4ece1d",
+     "known_text": "everyone in the office knows",
+     "target_text": "办公室里的每个人都知道",
+     "target1_audio_id": "89434241-7f18-4ad1-ac67-b99cc5133bec",
+     "target2_audio_id": "bffef724-ff27-4572-b3c1-b687d487b52f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0511L04U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0511L04U01",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": "89434241-7f18-4ad1-ac67-b99cc5133bec",
+     "known_text": "everyone in the office knows",
+     "target_text": "办公室里的每个人都知道",
+     "known_audio_id": "23c40be2-4177-4963-be25-6951ca4ece1d",
+     "target2_audio_id": "bffef724-ff27-4572-b3c1-b687d487b52f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0511L04U01",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": "89434241-7f18-4ad1-ac67-b99cc5133bec",
+     "known_text": "everyone in the office knows",
+     "target_text": "办公室里的每个人都知道",
+     "known_audio_id": "23c40be2-4177-4963-be25-6951ca4ece1d",
+     "target2_audio_id": "bffef724-ff27-4572-b3c1-b687d487b52f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 71,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0511L04U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0511L04U01",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": "bffef724-ff27-4572-b3c1-b687d487b52f",
+     "known_text": "everyone in the office knows",
+     "target_text": "办公室里的每个人都知道",
+     "known_audio_id": "23c40be2-4177-4963-be25-6951ca4ece1d",
+     "target1_audio_id": "89434241-7f18-4ad1-ac67-b99cc5133bec",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0511L04U01",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": "bffef724-ff27-4572-b3c1-b687d487b52f",
+     "known_text": "everyone in the office knows",
+     "target_text": "办公室里的每个人都知道",
+     "known_audio_id": "23c40be2-4177-4963-be25-6951ca4ece1d",
+     "target1_audio_id": "89434241-7f18-4ad1-ac67-b99cc5133bec",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 72,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0511L04U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0511L04U03",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "everyone wants to know",
+     "target_text": "每个人都想知道",
+     "target_text_roman": "měi gè rén dōu xiǎng zhīdào",
+     "known_audio_id": "15fc900f-5c66-485e-9577-e154a5d2c1df",
+     "target1_audio_id": "0d82dea9-de41-44ac-87e8-b8e6525804b2",
+     "target2_audio_id": "93ae3891-3a2c-4f47-a35d-8de0425f1b34",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0511L04U03",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "everyone in the office wants to know",
+     "target_text": "办公室里的每个人都想知道",
+     "target_text_roman": "bàngōngshì lǐ de měi gè rén dōu xiǎng zhīdào",
+     "known_audio_id": "1dab478b-c7f4-48ad-95c5-195a6dccd083",
+     "target1_audio_id": "b162b7bc-d5d0-47b1-a098-05aab6443aeb",
+     "target2_audio_id": "61892545-d847-4e1c-b575-02e86cd89cc1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0511L04U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0511L04U03",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "1dab478b-c7f4-48ad-95c5-195a6dccd083",
+     "known_text": "everyone in the office wants to know",
+     "target_text": "办公室里的每个人都想知道",
+     "target1_audio_id": "b162b7bc-d5d0-47b1-a098-05aab6443aeb",
+     "target2_audio_id": "61892545-d847-4e1c-b575-02e86cd89cc1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0511L04U03",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "1dab478b-c7f4-48ad-95c5-195a6dccd083",
+     "known_text": "everyone in the office wants to know",
+     "target_text": "办公室里的每个人都想知道",
+     "target1_audio_id": "b162b7bc-d5d0-47b1-a098-05aab6443aeb",
+     "target2_audio_id": "61892545-d847-4e1c-b575-02e86cd89cc1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 74,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0511L04U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0511L04U03",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": "b162b7bc-d5d0-47b1-a098-05aab6443aeb",
+     "known_text": "everyone in the office wants to know",
+     "target_text": "办公室里的每个人都想知道",
+     "known_audio_id": "1dab478b-c7f4-48ad-95c5-195a6dccd083",
+     "target2_audio_id": "61892545-d847-4e1c-b575-02e86cd89cc1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0511L04U03",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "target1_audio_id": "b162b7bc-d5d0-47b1-a098-05aab6443aeb",
+     "known_text": "everyone in the office wants to know",
+     "target_text": "办公室里的每个人都想知道",
+     "known_audio_id": "1dab478b-c7f4-48ad-95c5-195a6dccd083",
+     "target2_audio_id": "61892545-d847-4e1c-b575-02e86cd89cc1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 75,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0511L04U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0511L04U03",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": "61892545-d847-4e1c-b575-02e86cd89cc1",
+     "known_text": "everyone in the office wants to know",
+     "target_text": "办公室里的每个人都想知道",
+     "known_audio_id": "1dab478b-c7f4-48ad-95c5-195a6dccd083",
+     "target1_audio_id": "b162b7bc-d5d0-47b1-a098-05aab6443aeb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0511L04U03",
+     "seed_number": 511,
+     "lego_index": 4,
+     "lego_id": null,
+     "target2_audio_id": "61892545-d847-4e1c-b575-02e86cd89cc1",
+     "known_text": "everyone in the office wants to know",
+     "target_text": "办公室里的每个人都想知道",
+     "known_audio_id": "1dab478b-c7f4-48ad-95c5-195a6dccd083",
+     "target1_audio_id": "b162b7bc-d5d0-47b1-a098-05aab6443aeb",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0511L04U03",
+    "set": {
+     "known_text": "everyone wants to know",
+     "target_text": "每个人都想知道",
+     "known_audio_id": "15fc900f-5c66-485e-9577-e154a5d2c1df",
+     "target1_audio_id": "0d82dea9-de41-44ac-87e8-b8e6525804b2",
+     "target2_audio_id": "93ae3891-3a2c-4f47-a35d-8de0425f1b34",
+     "target_text_roman": "měi gè rén dōu xiǎng zhīdào"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0511L04U01",
+    "set": {
+     "known_text": "everyone knows",
+     "target_text": "每个人都知道",
+     "known_audio_id": "a518054c-c2aa-4615-9bc5-1d8372b46dd4",
+     "target1_audio_id": "7e2c0410-07ed-4d47-8a4b-d5a9bf0036da",
+     "target2_audio_id": "7acc935e-9fa6-4a61-9e99-e408ae2b7cfd",
+     "target_text_roman": "měi gè rén dōu zhīdào"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0508L02U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0508L02U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0508L02U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "zho_for_eng:S0508L02U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0508L02U05",
+    "set": {
+     "known_text": "nobody wants to pay",
+     "target_text": "没有人想付钱",
+     "known_audio_id": "85325cd7-50e4-497b-a387-ef8ca6d1025a",
+     "target1_audio_id": "7fac29c8-b2d1-4c4c-b0f3-2eb3d44736ed",
+     "target2_audio_id": "1ff878ca-0265-4c58-8355-35b3f461dab4",
+     "target_text_roman": "méiyǒu rén xiǎng fùqián"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0508L02U03",
+    "set": {
+     "known_text": "she asked how to pay",
+     "target_text": "她问怎么付钱",
+     "known_audio_id": "f03c216f-5c48-4eee-9609-50e00273603f",
+     "target1_audio_id": "e9a99123-30f8-40cc-9139-0adebc9210d6",
+     "target2_audio_id": "15a5a8f2-72be-49dc-bebd-42c08a33da98",
+     "target_text_roman": "tā wèn zěnme fùqián"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0508L02U01",
+    "set": {
+     "known_text": "I need to figure out how to pay",
+     "target_text": "我需要弄清楚怎么付钱",
+     "known_audio_id": "307b3a20-7112-4841-909b-2c330cbdf01b",
+     "target1_audio_id": "8660b55e-f1c2-4491-9b49-4c8f3c49e7c3",
+     "target2_audio_id": "074907c3-3d58-40ea-9374-d26b2acd2675",
+     "target_text_roman": "wǒ xūyào nòng qīngchǔ zěnme fùqián"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0426L01U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0426L01U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0426L01U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "zho_for_eng:S0426L01U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0426L01U05",
+    "set": {
+     "known_text": "they know each other well",
+     "target_text": "他们彼此很了解",
+     "known_audio_id": "2a34bb91-94dd-4233-873c-6efcd8b5faa8",
+     "target1_audio_id": "826b4c00-85b2-493e-abda-6d33a723acb8",
+     "target2_audio_id": "71085a34-a54f-45b9-b8b8-f9fbda15e14c",
+     "target_text_roman": "tāmen bǐcǐ hěn liǎojiě"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0426L01U04",
+    "set": {
+     "known_text": "everybody should care about each other",
+     "target_text": "大家都应该彼此在乎",
+     "known_audio_id": "a0076d9b-da1a-4752-a1dd-2b168239735f",
+     "target1_audio_id": "9e8c5120-0fc7-4afa-a20c-c78311e1737a",
+     "target2_audio_id": "03fad479-ba3b-4dfb-8df4-94c300858222",
+     "target_text_roman": "dàjiā dōu yīnggāi bǐcǐ zàihu"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0426L01U02",
+    "set": {
+     "known_text": "she said they needed to help each other",
+     "target_text": "她说他们需要彼此帮助",
+     "known_audio_id": "35f9b6d8-0393-4009-942c-44b3d87de179",
+     "target1_audio_id": "29507f55-2231-472c-a7c7-91835328acb6",
+     "target2_audio_id": "26e46c79-d74f-4a84-a879-eaff9a57c36c",
+     "target_text_roman": "tā shuō tāmen xūyào bǐcǐ bāngzhù"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0404L01U06",
+    "set": {
+     "known_text": "I wouldn't count on that",
+     "target_text": "我不会指望那个",
+     "known_audio_id": "34da5c49-7467-463f-b23c-b3c241e30dbb",
+     "target1_audio_id": "253907f6-a9ea-4f2d-a076-e11b64c8a167",
+     "target2_audio_id": "1b1552e7-8c4d-41e2-8de5-eb7815150c98",
+     "target_text_roman": "wǒ bù huì zhǐwàng nàge"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0404L01U04",
+    "set": {
+     "known_text": "don't expect too much",
+     "target_text": "不要指望太多",
+     "known_audio_id": "cf329356-1938-48fe-88a3-dda408534099",
+     "target1_audio_id": "52b05e49-ad60-4118-a0a7-83088ebf4282",
+     "target2_audio_id": "dc3cfbda-371d-4069-b04c-8f5767b0e282",
+     "target_text_roman": "bùyào zhǐwàng tài duō"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0404L01U02",
+    "set": {
+     "known_text": "I can't expect her to do everything",
+     "target_text": "我不能指望她做一切",
+     "known_audio_id": "7906ab17-c7ee-4ec9-96ac-fadcb7487b26",
+     "target1_audio_id": "1ea5310c-63ba-47fa-9e1d-9374091954f4",
+     "target2_audio_id": "b7e15ee3-7350-438f-9cae-fc069e30c88b",
+     "target_text_roman": "wǒ bù néng zhǐwàng tā zuò yīqiè"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0404L01U01",
+    "set": {
+     "known_text": "nobody can expect that",
+     "target_text": "没有人能指望这个",
+     "known_audio_id": "ca765087-dce9-43b6-ab8c-f07c03a492d7",
+     "target1_audio_id": "e891b7c9-9b65-4a55-8192-ef6dd8f6afd7",
+     "target2_audio_id": "ef53fb11-f8a3-42c8-a3e0-8f1f376e6438",
+     "target_text_roman": "méiyǒu rén néng zhǐwàng zhège"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0230L01U07",
+    "set": {
+     "known_text": "I know a woman who can help you",
+     "target_text": "我认识一个女人，她能帮你",
+     "known_audio_id": "576e9712-3db7-434c-be6c-6c87d44fcffd",
+     "target1_audio_id": "cd482049-b723-46bc-ab74-1f8d987fc20d",
+     "target2_audio_id": "17a1b0d8-ca9f-4f3a-9000-0f6eeeb118b2",
+     "target_text_roman": "wǒ rènshi yīgè nǚrén，tā néng bāng nǐ。"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0230L01U06",
+    "set": {
+     "known_text": "she doesn't know that man",
+     "target_text": "她不认识那个男人",
+     "known_audio_id": "8d309b52-8a87-4c07-9ff6-68ef2b2cdb3e",
+     "target1_audio_id": "65f41f9c-8065-49b9-bef6-6a733e2813a7",
+     "target2_audio_id": "cfb2f957-0111-4959-8b98-ac3064716789",
+     "target_text_roman": "tā bù rènshi nàge nánrén."
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0230L01U04",
+    "set": {
+     "known_text": "I'm trying to get to know him",
+     "target_text": "我在试试认识他",
+     "known_audio_id": "e8d51452-8738-40f4-a0b1-1e1bfdd41189",
+     "target1_audio_id": "555b16d9-5e76-47df-8340-44e6661bd109",
+     "target2_audio_id": "a1f236be-cd83-465a-a678-5956d4aaba1b",
+     "target_text_roman": "wǒ zài shìshi rènshi tā。"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0230L01U02",
+    "set": {
+     "known_text": "do you know that woman?",
+     "target_text": "你认识那个女人吗？",
+     "known_audio_id": "4f8e5625-e00f-4c32-a539-371ad2cd244f",
+     "target1_audio_id": "f2705b6f-5475-4be3-8393-98111da2f285",
+     "target2_audio_id": "ff83167f-0cbc-49ce-8088-784943edc60b",
+     "target_text_roman": "nǐ rènshi nàge nǚrén ma？"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0230L01U01",
+    "set": {
+     "known_text": "I know that man",
+     "target_text": "我认识那个男人",
+     "known_audio_id": "e84cae0f-0247-4081-8939-c581bde758f7",
+     "target1_audio_id": "dcaad8e0-8a76-4b10-b2a7-59ae30842bd5",
+     "target2_audio_id": "5b358359-a502-48f6-b30d-11c872b7fe68",
+     "target_text_roman": "wǒ rènshi nàge nánrén。"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

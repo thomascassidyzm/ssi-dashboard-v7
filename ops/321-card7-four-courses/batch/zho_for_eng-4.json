@@ -1,0 +1,667 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0642L01U02",
+   "set": {
+    "known_text": "thank you, how do you feel madam?",
+    "target_text": "谢谢，您现在感觉怎么样，女士？",
+    "target_text_roman": "xièxie, nín xiànzài gǎnjué zěnmeyàng, nǚshì？"
+   },
+   "expect": {
+    "known_text": "thank you very much, sir",
+    "target_text": "先生，非常谢谢您"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U02",
+   "slot": "known",
+   "audio_id": "afad3f85-3e34-4bb2-a625-27099abcf7fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U02",
+   "slot": "target1",
+   "audio_id": "f98c59dc-d9d7-42e4-bd4f-0738f56f430e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U02",
+   "slot": "target2",
+   "audio_id": "d6716805-2a64-4dd9-a0c5-eff173245c56"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0642L01U03",
+   "set": {
+    "known_text": "hello, how do you feel madam?",
+    "target_text": "您好，您现在感觉怎么样，女士？",
+    "target_text_roman": "nín hǎo, nín xiànzài gǎnjué zěnmeyàng, nǚshì？"
+   },
+   "expect": {
+    "known_text": "how are you, madam?",
+    "target_text": "女士，您好吗？"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U03",
+   "slot": "known",
+   "audio_id": "f8761f2e-5ebb-4b17-a960-61e92fe449fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U03",
+   "slot": "target1",
+   "audio_id": "db6726e1-dc78-427e-a7cd-22a577929f20"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U03",
+   "slot": "target2",
+   "audio_id": "d14a131a-047c-4a60-945b-5a000339f7eb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0642L01U04",
+   "set": {
+    "known_text": "please sit down, how do you feel madam?",
+    "target_text": "您请坐，您现在感觉怎么样，女士？",
+    "target_text_roman": "nín qǐng zuò, nín xiànzài gǎnjué zěnmeyàng, nǚshì？"
+   },
+   "expect": {
+    "known_text": "please sit down, sir",
+    "target_text": "先生，您请坐"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U04",
+   "slot": "known",
+   "audio_id": "775daad2-fc65-48ff-9cc1-92ca23dd14a9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U04",
+   "slot": "target1",
+   "audio_id": "c2fc6c7f-c058-4dfd-802d-ed1ca6ae7d28"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U04",
+   "slot": "target2",
+   "audio_id": "9a3a3ad7-f72b-4d94-b5df-13338314c6ad"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0642L01U06",
+   "set": {
+    "known_text": "I'd like to know how you feel madam",
+    "target_text": "我想知道您现在感觉怎么样，女士",
+    "target_text_roman": "wǒ xiǎng zhīdào nín xiànzài gǎnjué zěnmeyàng, nǚshì"
+   },
+   "expect": {
+    "known_text": "I'd like to help you, madam",
+    "target_text": "女士，我想帮助您"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U06",
+   "slot": "known",
+   "audio_id": "d9cf77ce-ccdd-47ec-9bce-f976bd772392"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U06",
+   "slot": "target1",
+   "audio_id": "ffe6d682-2383-4d25-a6bb-26b83ff0c8bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U06",
+   "slot": "target2",
+   "audio_id": "7207507b-3616-4a44-89cc-f66545c67463"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0642L01U07",
+    "seed_number": 642,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "she asked how you feel madam",
+    "target_text": "她问您现在感觉怎么样，女士",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "tā wèn nín xiànzài gǎnjué zěnmeyàng, nǚshì",
+    "introduce": true,
+    "word_count": 13,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U07",
+   "slot": "known",
+   "audio_id": "4df48533-8911-4843-a008-bc595992cf13"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U07",
+   "slot": "target1",
+   "audio_id": "ecfcb7a9-ac72-4fc7-928e-8ae75fd6dc45"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0642L01U07",
+   "slot": "target2",
+   "audio_id": "77758bbd-184f-4976-b2cb-6c0d89d9f483"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0644L02U03",
+   "set": {
+    "known_text": "could you say that sir? thank you",
+    "target_text": "先生，您能再说一遍吗？谢谢",
+    "target_text_roman": "xiānsheng, nín néng zài shuō yí biàn ma？ xièxie"
+   },
+   "expect": {
+    "known_text": "she said it three times",
+    "target_text": "她说了三遍"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U03",
+   "slot": "known",
+   "audio_id": "ebd59709-f468-44dd-b7cb-15dbd815ad94"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U03",
+   "slot": "target1",
+   "audio_id": "35d047a0-6895-495c-81c8-4d1774afbd97"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U03",
+   "slot": "target2",
+   "audio_id": "c01aa309-d7fe-4162-be0e-97517314de41"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0644L02U05",
+   "set": {
+    "known_text": "could you say that sir? I don't understand",
+    "target_text": "先生，您能再说一遍吗？我不明白",
+    "target_text_roman": "xiānsheng, nín néng zài shuō yí biàn ma？ wǒ bù míngbai"
+   },
+   "expect": {
+    "known_text": "say it one more time",
+    "target_text": "再说一遍"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U05",
+   "slot": "known",
+   "audio_id": "5d24aca8-2007-42b1-8eb2-0fa6674bacd6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U05",
+   "slot": "target1",
+   "audio_id": "3d115003-6955-4041-955f-a12029fd9860"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U05",
+   "slot": "target2",
+   "audio_id": "15f5620f-3331-4981-867e-8538acf51a50"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0644L02U06",
+   "set": {
+    "known_text": "she asked, could you say that sir?",
+    "target_text": "她问：先生，您能再说一遍吗？",
+    "target_text_roman": "tā wèn: xiānsheng, nín néng zài shuō yí biàn ma？"
+   },
+   "expect": {
+    "known_text": "she watched it twice",
+    "target_text": "她看了两遍"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U06",
+   "slot": "known",
+   "audio_id": "e9af0b28-cb82-4edc-b747-4fdda21fbfe9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U06",
+   "slot": "target1",
+   "audio_id": "8ff2ea00-745f-4cb4-8a2e-104d70b5389b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U06",
+   "slot": "target2",
+   "audio_id": "6394a389-9088-47c6-ae53-10d35e223627"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0644L02U07",
+    "seed_number": 644,
+    "lego_index": 2,
+    "position": 10,
+    "known_text": "could you say that sir? I want to learn",
+    "target_text": "先生，您能再说一遍吗？我想学",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "xiānsheng, nín néng zài shuō yí biàn ma？ wǒ xiǎng xué",
+    "introduce": true,
+    "word_count": 14,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U07",
+   "slot": "known",
+   "audio_id": "d57df156-ba4d-4070-be5c-974fc8939c56"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U07",
+   "slot": "target1",
+   "audio_id": "2872eb61-b2e4-4b38-ab1a-c98c0f88836e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0644L02U07",
+   "slot": "target2",
+   "audio_id": "b56319f8-a2be-431e-9bff-d8673699744a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0649L01U02",
+   "set": {
+    "known_text": "she asked, are you ready sir?",
+    "target_text": "她问：先生，您准备好了吗？",
+    "target_text_roman": "tā wèn: xiānsheng, nín zhǔnbèi hǎo le ma？"
+   },
+   "expect": {
+    "known_text": "I'm all ready",
+    "target_text": "我准备好了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U02",
+   "slot": "known",
+   "audio_id": "70989a9e-6fac-46be-a014-161f0fef0502"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U02",
+   "slot": "target1",
+   "audio_id": "38e5dc75-a096-418d-b3c3-bab9b2bd886a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U02",
+   "slot": "target2",
+   "audio_id": "14e394e1-c5f3-4f9a-942d-8926cc8a7fdd"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0649L01U04",
+   "set": {
+    "known_text": "are you ready sir? the meal is ready",
+    "target_text": "先生，您准备好了吗？饭好了",
+    "target_text_roman": "xiānsheng, nín zhǔnbèi hǎo le ma？ fàn hǎo le"
+   },
+   "expect": {
+    "known_text": "everything is prepared",
+    "target_text": "一切都准备好了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U04",
+   "slot": "known",
+   "audio_id": "cc2a7937-2576-43c4-8591-902c0e85c56b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U04",
+   "slot": "target1",
+   "audio_id": "fdc2839b-1bbf-44b8-a13b-cc0b2615099e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U04",
+   "slot": "target2",
+   "audio_id": "ff8ba08d-5bfa-4e2d-8158-ba5c218db83e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0649L01U06",
+   "set": {
+    "known_text": "are you ready sir? let's go",
+    "target_text": "先生，您准备好了吗？我们走",
+    "target_text_roman": "xiānsheng, nín zhǔnbèi hǎo le ma？ wǒmen zǒu"
+   },
+   "expect": {
+    "known_text": "she got ready very quickly",
+    "target_text": "她很快准备好了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U06",
+   "slot": "known",
+   "audio_id": "92c8a7a8-318b-4961-83c5-84e160d074b0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U06",
+   "slot": "target1",
+   "audio_id": "e538de63-116f-47fa-a29b-b3d3a1d0ecc7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U06",
+   "slot": "target2",
+   "audio_id": "86cb9270-c2bb-4f02-915d-2db5b03eea8f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0649L01U07",
+    "seed_number": 649,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "I want to know, are you ready sir?",
+    "target_text": "我想知道，先生，您准备好了吗？",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "wǒ xiǎng zhīdào, xiānsheng, nín zhǔnbèi hǎo le ma？",
+    "introduce": true,
+    "word_count": 15,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U07",
+   "slot": "known",
+   "audio_id": "dfb78f88-5ae1-4506-a83e-cf9c1d00fce9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U07",
+   "slot": "target1",
+   "audio_id": "5fcf19b4-8347-4134-9eba-a92d735fa46d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0649L01U07",
+   "slot": "target2",
+   "audio_id": "5703a3fa-a653-4903-b295-8187d73e85d2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0651L01U04",
+   "set": {
+    "known_text": "everyone wants to know, what do you think madam?",
+    "target_text": "大家都想知道，女士，您觉得怎么样？",
+    "target_text_roman": "dàjiā dōu xiǎng zhīdào, nǚshì, nín juéde zěnmeyàng？"
+   },
+   "expect": {
+    "known_text": "he wants to know what you think",
+    "target_text": "他想知道你觉得怎么样"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U04",
+   "slot": "known",
+   "audio_id": "c0b76b46-6b07-4457-81dc-bdc8e5ea2e1d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U04",
+   "slot": "target1",
+   "audio_id": "a4cdcf1d-928a-4bca-98f7-f721fee5722b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U04",
+   "slot": "target2",
+   "audio_id": "31e95ec5-e2a1-47f3-b9f7-de6b9faa3b56"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0651L01U05",
+   "set": {
+    "known_text": "what do you think madam? I'd love to know",
+    "target_text": "女士，您觉得怎么样？我很想知道",
+    "target_text_roman": "nǚshì, nín juéde zěnmeyàng？ wǒ hěn xiǎng zhīdào"
+   },
+   "expect": {
+    "known_text": "I'd love to know what you think",
+    "target_text": "我很想知道你觉得怎么样"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U05",
+   "slot": "known",
+   "audio_id": "101d7a8c-35d1-49e8-b5fb-e5bb0cdc75d6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U05",
+   "slot": "target1",
+   "audio_id": "2347935b-ffe9-4258-86f2-bfccf0d1a47f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U05",
+   "slot": "target2",
+   "audio_id": "12b79868-5e37-4e8c-9c4b-9f2f4861e621"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0651L01U06",
+   "set": {
+    "known_text": "she asked, what do you think madam?",
+    "target_text": "她问：女士，您觉得怎么样？",
+    "target_text_roman": "tā wèn: nǚshì, nín juéde zěnmeyàng？"
+   },
+   "expect": {
+    "known_text": "everyone wants to know how she feels",
+    "target_text": "大家都想知道她觉得怎么样"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U06",
+   "slot": "known",
+   "audio_id": "a7cc18e0-ebe4-489e-a8ed-0c697ba87b6f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U06",
+   "slot": "target1",
+   "audio_id": "cbe610e6-3d44-4478-ad88-4aa8ed4ddaaa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U06",
+   "slot": "target2",
+   "audio_id": "55279db0-1d8d-4cd8-a3e4-f05ff0a1a9b1"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0651L01U07",
+    "seed_number": 651,
+    "lego_index": 1,
+    "position": 13,
+    "known_text": "thank you, what do you think madam?",
+    "target_text": "谢谢，女士，您觉得怎么样？",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "xièxie, nǚshì, nín juéde zěnmeyàng？",
+    "introduce": true,
+    "word_count": 13,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U07",
+   "slot": "known",
+   "audio_id": "1082019a-3080-4440-b355-f30cef586ae9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U07",
+   "slot": "target1",
+   "audio_id": "f2784692-cc21-4a19-beb6-777132be1f65"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U07",
+   "slot": "target2",
+   "audio_id": "6f3c08ab-6cb5-41d0-bb1f-70ae3476bfc3"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0651L01U08",
+    "seed_number": 651,
+    "lego_index": 1,
+    "position": 14,
+    "known_text": "I want to know, what do you think madam?",
+    "target_text": "我想知道，女士，您觉得怎么样？",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "wǒ xiǎng zhīdào, nǚshì, nín juéde zěnmeyàng？",
+    "introduce": true,
+    "word_count": 15,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U08",
+   "slot": "known",
+   "audio_id": "3589a294-5389-44d3-bd5a-6b686a5eeb04"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U08",
+   "slot": "target1",
+   "audio_id": "37eeee7b-f667-44d9-93a0-b909560e4412"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0651L01U08",
+   "slot": "target2",
+   "audio_id": "0c5ceedd-b4f2-43aa-9b8c-3feb72beae3a"
+  }
+ ],
+ "reason": "cs #321 card 7 baskets + 50% full-form (Kai YES 3 Dec 10:48Z, #310·AO plan d/1e29786c)"
+}

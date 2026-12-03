@@ -1,0 +1,76 @@
+{
+ "would": 0,
+ "spent": 15327,
+ "refused": [
+  {
+   "id": "S0230L01U09",
+   "role": "target1",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"我认识一个年轻男人，他想学习中文\" is already recorded in zho — 2 clip(s): ba33681c-c187-407b-a091-2ea82e0f307a (voice xai_ara, zho_for_hin target1); 96430878-6e40-4f1e-bd1a-2f9f69ae6c7e (voice xai_leo, zho_for_hin target2). Recordings are per language: link an existing clip (POST /api/production/zho_for_eng/link-c"
+  },
+  {
+   "id": "S0230L01U09",
+   "role": "target2",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"我认识一个年轻男人，他想学习中文\" is already recorded in zho — 2 clip(s): ba33681c-c187-407b-a091-2ea82e0f307a (voice xai_ara, zho_for_hin target1); 96430878-6e40-4f1e-bd1a-2f9f69ae6c7e (voice xai_leo, zho_for_hin target2). Recordings are per language: link an existing clip (POST /api/production/zho_for_eng/link-c"
+  },
+  {
+   "id": "S0426L01U01",
+   "role": "target1",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"他们彼此相爱\" is already recorded in zho — 2 clip(s): 98757010-647b-422e-bd51-c4867ec792a1 (voice xai_ara, zho_for_tam target1); 3ff11848-aa9b-4fd2-ad75-cbe5ee9086ef (voice xai_leo, zho_for_tam target2). Recordings are per language: link an existing clip (POST /api/production/zho_for_eng/link-clip), or t"
+  },
+  {
+   "id": "S0426L01U01",
+   "role": "target2",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"他们彼此相爱\" is already recorded in zho — 2 clip(s): 98757010-647b-422e-bd51-c4867ec792a1 (voice xai_ara, zho_for_tam target1); 3ff11848-aa9b-4fd2-ad75-cbe5ee9086ef (voice xai_leo, zho_for_tam target2). Recordings are per language: link an existing clip (POST /api/production/zho_for_eng/link-clip), or t"
+  },
+  {
+   "id": "S0508L02U02",
+   "role": "target1",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"你怎么付钱？\" is already recorded in zho — 4 clip(s): 9c6c53c0-acd9-4f47-ac75-7c1f6743130f (voice xai_ara, zho_for_tam target1); 78013767-3d27-4161-967a-12949c1b7e80 (voice xai_leo, zho_for_hin target2); d50fc9e0-e5de-4c9e-9280-13c2ddc00d82 (voice xai_leo, zho_for_tam target2); ff84b716-5749-4ebf-baad-f5"
+  },
+  {
+   "id": "S0508L02U02",
+   "role": "target2",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"你怎么付钱？\" is already recorded in zho — 4 clip(s): 9c6c53c0-acd9-4f47-ac75-7c1f6743130f (voice xai_ara, zho_for_tam target1); 78013767-3d27-4161-967a-12949c1b7e80 (voice xai_leo, zho_for_hin target2); d50fc9e0-e5de-4c9e-9280-13c2ddc00d82 (voice xai_leo, zho_for_tam target2); ff84b716-5749-4ebf-baad-f5"
+  },
+  {
+   "id": "S0623L03U03",
+   "role": "target1",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"你要咖啡还是茶？\" is already recorded in zho — 2 clip(s): d3528378-cb2e-4b95-a263-4841e6faf8ff (voice xai_ara, zho_for_hin target1); b9872bf6-9d3d-4fd7-bd03-c1285e028095 (voice xai_leo, zho_for_hin target2). Recordings are per language: link an existing clip (POST /api/production/zho_for_eng/link-clip), or"
+  },
+  {
+   "id": "S0623L03U03",
+   "role": "target2",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"你要咖啡还是茶？\" is already recorded in zho — 2 clip(s): d3528378-cb2e-4b95-a263-4841e6faf8ff (voice xai_ara, zho_for_hin target1); b9872bf6-9d3d-4fd7-bd03-c1285e028095 (voice xai_leo, zho_for_hin target2). Recordings are per language: link an existing clip (POST /api/production/zho_for_eng/link-clip), or"
+  },
+  {
+   "id": "S0623L03U09",
+   "role": "target1",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"你喜欢咖啡还是茶？\" is already recorded in zho — 2 clip(s): 1a78b9f7-9242-4df6-95d6-38d02da661d3 (voice xai_ara, zho_for_hin target1); 1c9d2bc5-d575-4b07-811a-a45d5a121ea5 (voice xai_leo, zho_for_hin target2). Recordings are per language: link an existing clip (POST /api/production/zho_for_eng/link-clip), o"
+  },
+  {
+   "id": "S0623L03U09",
+   "role": "target2",
+   "status": 409,
+   "code": "EXISTS_IN_LANGUAGE",
+   "error": "\"你喜欢咖啡还是茶？\" is already recorded in zho — 2 clip(s): 1a78b9f7-9242-4df6-95d6-38d02da661d3 (voice xai_ara, zho_for_hin target1); 1c9d2bc5-d575-4b07-811a-a45d5a121ea5 (voice xai_leo, zho_for_hin target2). Recordings are per language: link an existing clip (POST /api/production/zho_for_eng/link-clip), o"
+  }
+ ]
+}

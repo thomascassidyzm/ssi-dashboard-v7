@@ -1,0 +1,3287 @@
+{
+ "status": 200,
+ "body": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01B01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01B01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "city",
+     "target_text": "市",
+     "known_audio_id": "66f480fd-1926-4288-81c8-e3933f0f4e9d",
+     "target1_audio_id": "0c77308b-7ef5-47dd-86c1-5e0d1791cd52",
+     "target2_audio_id": "c3ed2680-ddc8-4e33-bf7c-8bc05b49cbf0",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01B02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01B02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "the city",
+     "target_text": "这个市",
+     "known_audio_id": "061beb92-ef6a-42fa-ac69-0a79788fa4fe",
+     "target1_audio_id": "728264e8-7866-4bd6-8fc3-2d95d6bace99",
+     "target2_audio_id": "e5c69e7a-3b30-49cf-8c74-b32fabb3d09b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01B03",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "in the city",
+     "target_text": "在市里",
+     "target_text_roman": "zài shì lǐ",
+     "known_audio_id": "3a0448a4-f21a-489e-9b81-4dc39c25a428",
+     "target1_audio_id": "ee1012f8-4925-46cb-b90a-38c8500bf477",
+     "target2_audio_id": "d67a667e-3326-45b6-bdb7-d3c61c89fc50",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01B03",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "at the council",
+     "target_text": "在市政府",
+     "target_text_roman": "zài shìzhèngfǔ",
+     "known_audio_id": "9e8c4815-67a1-493d-8d40-f35c08d1edf7",
+     "target1_audio_id": "ff125a0d-39b3-49c0-9e3a-fe7c77f635db",
+     "target2_audio_id": "73a7fdc3-1912-45dd-a93d-21ec4994c9ca",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01B03",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9e8c4815-67a1-493d-8d40-f35c08d1edf7",
+     "known_text": "at the council",
+     "target_text": "在市政府",
+     "target1_audio_id": "ff125a0d-39b3-49c0-9e3a-fe7c77f635db",
+     "target2_audio_id": "73a7fdc3-1912-45dd-a93d-21ec4994c9ca",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01B03",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9e8c4815-67a1-493d-8d40-f35c08d1edf7",
+     "known_text": "at the council",
+     "target_text": "在市政府",
+     "target1_audio_id": "ff125a0d-39b3-49c0-9e3a-fe7c77f635db",
+     "target2_audio_id": "73a7fdc3-1912-45dd-a93d-21ec4994c9ca",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01B03",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "ff125a0d-39b3-49c0-9e3a-fe7c77f635db",
+     "known_text": "at the council",
+     "target_text": "在市政府",
+     "known_audio_id": "9e8c4815-67a1-493d-8d40-f35c08d1edf7",
+     "target2_audio_id": "73a7fdc3-1912-45dd-a93d-21ec4994c9ca",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01B03",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "ff125a0d-39b3-49c0-9e3a-fe7c77f635db",
+     "known_text": "at the council",
+     "target_text": "在市政府",
+     "known_audio_id": "9e8c4815-67a1-493d-8d40-f35c08d1edf7",
+     "target2_audio_id": "73a7fdc3-1912-45dd-a93d-21ec4994c9ca",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01B03",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "73a7fdc3-1912-45dd-a93d-21ec4994c9ca",
+     "known_text": "at the council",
+     "target_text": "在市政府",
+     "known_audio_id": "9e8c4815-67a1-493d-8d40-f35c08d1edf7",
+     "target1_audio_id": "ff125a0d-39b3-49c0-9e3a-fe7c77f635db",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01B03",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "73a7fdc3-1912-45dd-a93d-21ec4994c9ca",
+     "known_text": "at the council",
+     "target_text": "在市政府",
+     "known_audio_id": "9e8c4815-67a1-493d-8d40-f35c08d1edf7",
+     "target1_audio_id": "ff125a0d-39b3-49c0-9e3a-fe7c77f635db",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I want to go to the city",
+     "target_text": "我想去市里",
+     "target_text_roman": "wǒ xiǎng qù shì lǐ。",
+     "known_audio_id": "95e29b46-70e0-456e-88ff-1b0655da87d1",
+     "target1_audio_id": "9342cd19-ee6d-478a-a4be-b9b4cca8e862",
+     "target2_audio_id": "7f300c3a-b9ae-44e3-b359-77b9cdaa79b1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I want to go to the council",
+     "target_text": "我想去市政府",
+     "target_text_roman": "wǒ xiǎng qù shìzhèngfǔ",
+     "known_audio_id": "0a602b45-d90b-4d7f-8430-8bb35fd2a563",
+     "target1_audio_id": "81bf20c0-250c-4632-bf3c-6e2ac752d571",
+     "target2_audio_id": "475d11ea-ecfc-4140-a96a-8b6bca768ea5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0a602b45-d90b-4d7f-8430-8bb35fd2a563",
+     "known_text": "I want to go to the council",
+     "target_text": "我想去市政府",
+     "target1_audio_id": "81bf20c0-250c-4632-bf3c-6e2ac752d571",
+     "target2_audio_id": "475d11ea-ecfc-4140-a96a-8b6bca768ea5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0a602b45-d90b-4d7f-8430-8bb35fd2a563",
+     "known_text": "I want to go to the council",
+     "target_text": "我想去市政府",
+     "target1_audio_id": "81bf20c0-250c-4632-bf3c-6e2ac752d571",
+     "target2_audio_id": "475d11ea-ecfc-4140-a96a-8b6bca768ea5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "81bf20c0-250c-4632-bf3c-6e2ac752d571",
+     "known_text": "I want to go to the council",
+     "target_text": "我想去市政府",
+     "known_audio_id": "0a602b45-d90b-4d7f-8430-8bb35fd2a563",
+     "target2_audio_id": "475d11ea-ecfc-4140-a96a-8b6bca768ea5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "81bf20c0-250c-4632-bf3c-6e2ac752d571",
+     "known_text": "I want to go to the council",
+     "target_text": "我想去市政府",
+     "known_audio_id": "0a602b45-d90b-4d7f-8430-8bb35fd2a563",
+     "target2_audio_id": "475d11ea-ecfc-4140-a96a-8b6bca768ea5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "475d11ea-ecfc-4140-a96a-8b6bca768ea5",
+     "known_text": "I want to go to the council",
+     "target_text": "我想去市政府",
+     "known_audio_id": "0a602b45-d90b-4d7f-8430-8bb35fd2a563",
+     "target1_audio_id": "81bf20c0-250c-4632-bf3c-6e2ac752d571",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "475d11ea-ecfc-4140-a96a-8b6bca768ea5",
+     "known_text": "I want to go to the council",
+     "target_text": "我想去市政府",
+     "known_audio_id": "0a602b45-d90b-4d7f-8430-8bb35fd2a563",
+     "target1_audio_id": "81bf20c0-250c-4632-bf3c-6e2ac752d571",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she works in the city",
+     "target_text": "她在市里工作",
+     "target_text_roman": "tā zài shì lǐ gōngzuò。",
+     "known_audio_id": "358867b1-68ed-4df1-8278-39303d334b96",
+     "target1_audio_id": "ce324a0d-0efe-4374-bc38-0b2f86e76a09",
+     "target2_audio_id": "435ca07d-48f3-4c08-af7e-7c05ef64513c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she wants to work for the council",
+     "target_text": "她想在市政府工作",
+     "target_text_roman": "tā xiǎng zài shìzhèngfǔ gōngzuò",
+     "known_audio_id": "dece18a1-1c01-4bc2-afdd-3cae5853d784",
+     "target1_audio_id": "6bcf4421-4601-4c1c-b87f-a362953287ce",
+     "target2_audio_id": "6d1336e9-712d-436c-a977-45095a98f774",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "dece18a1-1c01-4bc2-afdd-3cae5853d784",
+     "known_text": "she wants to work for the council",
+     "target_text": "她想在市政府工作",
+     "target1_audio_id": "6bcf4421-4601-4c1c-b87f-a362953287ce",
+     "target2_audio_id": "6d1336e9-712d-436c-a977-45095a98f774",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "dece18a1-1c01-4bc2-afdd-3cae5853d784",
+     "known_text": "she wants to work for the council",
+     "target_text": "她想在市政府工作",
+     "target1_audio_id": "6bcf4421-4601-4c1c-b87f-a362953287ce",
+     "target2_audio_id": "6d1336e9-712d-436c-a977-45095a98f774",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "6bcf4421-4601-4c1c-b87f-a362953287ce",
+     "known_text": "she wants to work for the council",
+     "target_text": "她想在市政府工作",
+     "known_audio_id": "dece18a1-1c01-4bc2-afdd-3cae5853d784",
+     "target2_audio_id": "6d1336e9-712d-436c-a977-45095a98f774",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "6bcf4421-4601-4c1c-b87f-a362953287ce",
+     "known_text": "she wants to work for the council",
+     "target_text": "她想在市政府工作",
+     "known_audio_id": "dece18a1-1c01-4bc2-afdd-3cae5853d784",
+     "target2_audio_id": "6d1336e9-712d-436c-a977-45095a98f774",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "6d1336e9-712d-436c-a977-45095a98f774",
+     "known_text": "she wants to work for the council",
+     "target_text": "她想在市政府工作",
+     "known_audio_id": "dece18a1-1c01-4bc2-afdd-3cae5853d784",
+     "target1_audio_id": "6bcf4421-4601-4c1c-b87f-a362953287ce",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "6d1336e9-712d-436c-a977-45095a98f774",
+     "known_text": "she wants to work for the council",
+     "target_text": "她想在市政府工作",
+     "known_audio_id": "dece18a1-1c01-4bc2-afdd-3cae5853d784",
+     "target1_audio_id": "6bcf4421-4601-4c1c-b87f-a362953287ce",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U05",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm in the city now",
+     "target_text": "我现在在市里",
+     "target_text_roman": "wǒ xiànzài zài shì lǐ。",
+     "known_audio_id": "62c1bcf9-4eb5-406a-8fde-52056d7eca57",
+     "target1_audio_id": "a3a4cf86-2044-4152-817d-b995f8986267",
+     "target2_audio_id": "16dd5e72-f82c-4caf-b120-e1a251859a6b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U05",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm at the council now",
+     "target_text": "我现在在市政府",
+     "target_text_roman": "wǒ xiànzài zài shìzhèngfǔ",
+     "known_audio_id": "5878300e-f4b8-48f7-9f5c-8948e032e7b4",
+     "target1_audio_id": "887f1d7e-a6d6-4048-a27a-d20ae06ec5a3",
+     "target2_audio_id": "f9b2c866-64cc-431c-a771-4609c92c1c67",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U05",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5878300e-f4b8-48f7-9f5c-8948e032e7b4",
+     "known_text": "I'm at the council now",
+     "target_text": "我现在在市政府",
+     "target1_audio_id": "887f1d7e-a6d6-4048-a27a-d20ae06ec5a3",
+     "target2_audio_id": "f9b2c866-64cc-431c-a771-4609c92c1c67",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U05",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5878300e-f4b8-48f7-9f5c-8948e032e7b4",
+     "known_text": "I'm at the council now",
+     "target_text": "我现在在市政府",
+     "target1_audio_id": "887f1d7e-a6d6-4048-a27a-d20ae06ec5a3",
+     "target2_audio_id": "f9b2c866-64cc-431c-a771-4609c92c1c67",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U05",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "887f1d7e-a6d6-4048-a27a-d20ae06ec5a3",
+     "known_text": "I'm at the council now",
+     "target_text": "我现在在市政府",
+     "known_audio_id": "5878300e-f4b8-48f7-9f5c-8948e032e7b4",
+     "target2_audio_id": "f9b2c866-64cc-431c-a771-4609c92c1c67",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U05",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "887f1d7e-a6d6-4048-a27a-d20ae06ec5a3",
+     "known_text": "I'm at the council now",
+     "target_text": "我现在在市政府",
+     "known_audio_id": "5878300e-f4b8-48f7-9f5c-8948e032e7b4",
+     "target2_audio_id": "f9b2c866-64cc-431c-a771-4609c92c1c67",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U05",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "f9b2c866-64cc-431c-a771-4609c92c1c67",
+     "known_text": "I'm at the council now",
+     "target_text": "我现在在市政府",
+     "known_audio_id": "5878300e-f4b8-48f7-9f5c-8948e032e7b4",
+     "target1_audio_id": "887f1d7e-a6d6-4048-a27a-d20ae06ec5a3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U05",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "f9b2c866-64cc-431c-a771-4609c92c1c67",
+     "known_text": "I'm at the council now",
+     "target_text": "我现在在市政府",
+     "known_audio_id": "5878300e-f4b8-48f7-9f5c-8948e032e7b4",
+     "target1_audio_id": "887f1d7e-a6d6-4048-a27a-d20ae06ec5a3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U07",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "my friend is in the city",
+     "target_text": "我朋友在市里",
+     "target_text_roman": "wǒ péngyou zài shì lǐ.",
+     "known_audio_id": "900434e0-12fb-4b0f-b02d-4efe2f9a1f9a",
+     "target1_audio_id": "9ccdfc33-5c14-4792-9005-37d00e20849f",
+     "target2_audio_id": "af54b459-3bc6-4104-9a44-4c611f871be7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U07",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "my friend works for the council",
+     "target_text": "我朋友在市政府工作",
+     "target_text_roman": "wǒ péngyou zài shìzhèngfǔ gōngzuò",
+     "known_audio_id": "94060eef-2c42-4204-8d7b-75c6dc0f2768",
+     "target1_audio_id": "1e11cd02-149e-4ccb-aaa5-ce0c0429caed",
+     "target2_audio_id": "1ead3a62-b957-4e0c-ab24-9558c48142e2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U07",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "94060eef-2c42-4204-8d7b-75c6dc0f2768",
+     "known_text": "my friend works for the council",
+     "target_text": "我朋友在市政府工作",
+     "target1_audio_id": "1e11cd02-149e-4ccb-aaa5-ce0c0429caed",
+     "target2_audio_id": "1ead3a62-b957-4e0c-ab24-9558c48142e2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U07",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "94060eef-2c42-4204-8d7b-75c6dc0f2768",
+     "known_text": "my friend works for the council",
+     "target_text": "我朋友在市政府工作",
+     "target1_audio_id": "1e11cd02-149e-4ccb-aaa5-ce0c0429caed",
+     "target2_audio_id": "1ead3a62-b957-4e0c-ab24-9558c48142e2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U07",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "1e11cd02-149e-4ccb-aaa5-ce0c0429caed",
+     "known_text": "my friend works for the council",
+     "target_text": "我朋友在市政府工作",
+     "known_audio_id": "94060eef-2c42-4204-8d7b-75c6dc0f2768",
+     "target2_audio_id": "1ead3a62-b957-4e0c-ab24-9558c48142e2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U07",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "1e11cd02-149e-4ccb-aaa5-ce0c0429caed",
+     "known_text": "my friend works for the council",
+     "target_text": "我朋友在市政府工作",
+     "known_audio_id": "94060eef-2c42-4204-8d7b-75c6dc0f2768",
+     "target2_audio_id": "1ead3a62-b957-4e0c-ab24-9558c48142e2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U07",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "1ead3a62-b957-4e0c-ab24-9558c48142e2",
+     "known_text": "my friend works for the council",
+     "target_text": "我朋友在市政府工作",
+     "known_audio_id": "94060eef-2c42-4204-8d7b-75c6dc0f2768",
+     "target1_audio_id": "1e11cd02-149e-4ccb-aaa5-ce0c0429caed",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U07",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "1ead3a62-b957-4e0c-ab24-9558c48142e2",
+     "known_text": "my friend works for the council",
+     "target_text": "我朋友在市政府工作",
+     "known_audio_id": "94060eef-2c42-4204-8d7b-75c6dc0f2768",
+     "target1_audio_id": "1e11cd02-149e-4ccb-aaa5-ce0c0429caed",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U08"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U08",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "where's the city?",
+     "target_text": "市在哪里？",
+     "target_text_roman": "shì zài nǎlǐ？",
+     "known_audio_id": "23e32e34-fd26-48dd-989d-cc1bd54caee4",
+     "target1_audio_id": "87552f79-0a00-4038-91de-d8499fb328a6",
+     "target2_audio_id": "5cf8adff-cde5-4a2d-8ab0-3287e0e2f0d8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U08",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "where's the council?",
+     "target_text": "市政府在哪里？",
+     "target_text_roman": "shìzhèngfǔ zài nǎlǐ？",
+     "known_audio_id": "e5f7aae3-e3c4-4dac-8ab6-194d99be0134",
+     "target1_audio_id": "3a55a6e8-3f19-446c-8dd9-7799e653e2ea",
+     "target2_audio_id": "e9358820-18d7-42cc-bc13-4a7df8604313",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U08"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U08",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e5f7aae3-e3c4-4dac-8ab6-194d99be0134",
+     "known_text": "where's the council?",
+     "target_text": "市政府在哪里？",
+     "target1_audio_id": "3a55a6e8-3f19-446c-8dd9-7799e653e2ea",
+     "target2_audio_id": "e9358820-18d7-42cc-bc13-4a7df8604313",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U08",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e5f7aae3-e3c4-4dac-8ab6-194d99be0134",
+     "known_text": "where's the council?",
+     "target_text": "市政府在哪里？",
+     "target1_audio_id": "3a55a6e8-3f19-446c-8dd9-7799e653e2ea",
+     "target2_audio_id": "e9358820-18d7-42cc-bc13-4a7df8604313",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U08"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U08",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "3a55a6e8-3f19-446c-8dd9-7799e653e2ea",
+     "known_text": "where's the council?",
+     "target_text": "市政府在哪里？",
+     "known_audio_id": "e5f7aae3-e3c4-4dac-8ab6-194d99be0134",
+     "target2_audio_id": "e9358820-18d7-42cc-bc13-4a7df8604313",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U08",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "3a55a6e8-3f19-446c-8dd9-7799e653e2ea",
+     "known_text": "where's the council?",
+     "target_text": "市政府在哪里？",
+     "known_audio_id": "e5f7aae3-e3c4-4dac-8ab6-194d99be0134",
+     "target2_audio_id": "e9358820-18d7-42cc-bc13-4a7df8604313",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0198L01U08"
+    },
+    "before": {
+     "id": "zho_for_eng:S0198L01U08",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "e9358820-18d7-42cc-bc13-4a7df8604313",
+     "known_text": "where's the council?",
+     "target_text": "市政府在哪里？",
+     "known_audio_id": "e5f7aae3-e3c4-4dac-8ab6-194d99be0134",
+     "target1_audio_id": "3a55a6e8-3f19-446c-8dd9-7799e653e2ea",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0198L01U08",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "e9358820-18d7-42cc-bc13-4a7df8604313",
+     "known_text": "where's the council?",
+     "target_text": "市政府在哪里？",
+     "known_audio_id": "e5f7aae3-e3c4-4dac-8ab6-194d99be0134",
+     "target1_audio_id": "3a55a6e8-3f19-446c-8dd9-7799e653e2ea",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02B01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02B01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "a building",
+     "target_text": "所",
+     "known_audio_id": "f2a61988-ecb0-41b2-8004-0cc3862f7c67",
+     "target1_audio_id": "00c9f456-7fde-4502-b1a3-965ea7a3b073",
+     "target2_audio_id": "7823d9ec-7bfd-4322-af68-e7248738ffa0",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02B02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02B02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "a house",
+     "target_text": "一所",
+     "target_text_roman": "yī suǒ",
+     "known_audio_id": "ddce846a-e766-4116-97f6-3fabe711b12f",
+     "target1_audio_id": "2f9b8f4f-fa5d-4fa6-b1f9-d5d9473e487f",
+     "target2_audio_id": "b81db52b-f78b-4427-85a5-50823d9e03a2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02B02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "a house",
+     "target_text": "一所房子",
+     "target_text_roman": "yì suǒ fángzi",
+     "known_audio_id": "ddce846a-e766-4116-97f6-3fabe711b12f",
+     "target1_audio_id": "a060f269-dc70-48f8-b9be-b59571514ede",
+     "target2_audio_id": "22096357-f0b4-47d7-a273-ca1debb9ad77",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02B02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02B02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "a060f269-dc70-48f8-b9be-b59571514ede",
+     "known_text": "a house",
+     "target_text": "一所房子",
+     "known_audio_id": "ddce846a-e766-4116-97f6-3fabe711b12f",
+     "target2_audio_id": "22096357-f0b4-47d7-a273-ca1debb9ad77",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02B02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "a060f269-dc70-48f8-b9be-b59571514ede",
+     "known_text": "a house",
+     "target_text": "一所房子",
+     "known_audio_id": "ddce846a-e766-4116-97f6-3fabe711b12f",
+     "target2_audio_id": "22096357-f0b4-47d7-a273-ca1debb9ad77",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02B02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02B02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "22096357-f0b4-47d7-a273-ca1debb9ad77",
+     "known_text": "a house",
+     "target_text": "一所房子",
+     "known_audio_id": "ddce846a-e766-4116-97f6-3fabe711b12f",
+     "target1_audio_id": "a060f269-dc70-48f8-b9be-b59571514ede",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02B02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "22096357-f0b4-47d7-a273-ca1debb9ad77",
+     "known_text": "a house",
+     "target_text": "一所房子",
+     "known_audio_id": "ddce846a-e766-4116-97f6-3fabe711b12f",
+     "target1_audio_id": "a060f269-dc70-48f8-b9be-b59571514ede",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02B03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that building",
+     "target_text": "那所",
+     "target_text_roman": "nà suǒ",
+     "known_audio_id": "90c6968b-5b98-450d-83f6-ef58cb09bcc3",
+     "target1_audio_id": "924a4869-4226-427c-b62e-bf50bf4a79a2",
+     "target2_audio_id": "d1fcc6da-68af-4545-b1eb-c1687be0ffe4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02B03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that perfect house",
+     "target_text": "那所完美的房子",
+     "target_text_roman": "nà suǒ wánměi de fángzi",
+     "known_audio_id": "16d4ea8f-22b3-435d-8dea-f9b8b4a8867d",
+     "target1_audio_id": "baebacbe-29f9-45a8-803b-c8707f38f7e2",
+     "target2_audio_id": "971448ce-dabf-4bce-a5e1-6e57a834dd8f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02B03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "16d4ea8f-22b3-435d-8dea-f9b8b4a8867d",
+     "known_text": "that perfect house",
+     "target_text": "那所完美的房子",
+     "target1_audio_id": "baebacbe-29f9-45a8-803b-c8707f38f7e2",
+     "target2_audio_id": "971448ce-dabf-4bce-a5e1-6e57a834dd8f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02B03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "16d4ea8f-22b3-435d-8dea-f9b8b4a8867d",
+     "known_text": "that perfect house",
+     "target_text": "那所完美的房子",
+     "target1_audio_id": "baebacbe-29f9-45a8-803b-c8707f38f7e2",
+     "target2_audio_id": "971448ce-dabf-4bce-a5e1-6e57a834dd8f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02B03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "baebacbe-29f9-45a8-803b-c8707f38f7e2",
+     "known_text": "that perfect house",
+     "target_text": "那所完美的房子",
+     "known_audio_id": "16d4ea8f-22b3-435d-8dea-f9b8b4a8867d",
+     "target2_audio_id": "971448ce-dabf-4bce-a5e1-6e57a834dd8f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02B03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "baebacbe-29f9-45a8-803b-c8707f38f7e2",
+     "known_text": "that perfect house",
+     "target_text": "那所完美的房子",
+     "known_audio_id": "16d4ea8f-22b3-435d-8dea-f9b8b4a8867d",
+     "target2_audio_id": "971448ce-dabf-4bce-a5e1-6e57a834dd8f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02B03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "971448ce-dabf-4bce-a5e1-6e57a834dd8f",
+     "known_text": "that perfect house",
+     "target_text": "那所完美的房子",
+     "known_audio_id": "16d4ea8f-22b3-435d-8dea-f9b8b4a8867d",
+     "target1_audio_id": "baebacbe-29f9-45a8-803b-c8707f38f7e2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02B03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "971448ce-dabf-4bce-a5e1-6e57a834dd8f",
+     "known_text": "that perfect house",
+     "target_text": "那所完美的房子",
+     "known_audio_id": "16d4ea8f-22b3-435d-8dea-f9b8b4a8867d",
+     "target1_audio_id": "baebacbe-29f9-45a8-803b-c8707f38f7e2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she bought one",
+     "target_text": "她买了一所",
+     "target_text_roman": "tā mǎi le yī suǒ",
+     "known_audio_id": "5ac795bb-2e36-49e2-9db7-b0f8d334cdc1",
+     "target1_audio_id": "c6e1b04f-ce94-4584-8f8e-e416ddb1f769",
+     "target2_audio_id": "7d39f7f9-c342-4f1a-8db5-97e1687e6aae",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she bought a house",
+     "target_text": "她买了一所房子",
+     "target_text_roman": "tā mǎi le yì suǒ fángzi",
+     "known_audio_id": "6c7cdee0-45b4-46a6-b32d-f03f7aafec54",
+     "target1_audio_id": "999165bb-5f30-434f-9f3c-1cefe00320fd",
+     "target2_audio_id": "4ffaba7f-631c-4ee1-9112-b3be30975a3d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "6c7cdee0-45b4-46a6-b32d-f03f7aafec54",
+     "known_text": "she bought a house",
+     "target_text": "她买了一所房子",
+     "target1_audio_id": "999165bb-5f30-434f-9f3c-1cefe00320fd",
+     "target2_audio_id": "4ffaba7f-631c-4ee1-9112-b3be30975a3d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "6c7cdee0-45b4-46a6-b32d-f03f7aafec54",
+     "known_text": "she bought a house",
+     "target_text": "她买了一所房子",
+     "target1_audio_id": "999165bb-5f30-434f-9f3c-1cefe00320fd",
+     "target2_audio_id": "4ffaba7f-631c-4ee1-9112-b3be30975a3d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 36,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "999165bb-5f30-434f-9f3c-1cefe00320fd",
+     "known_text": "she bought a house",
+     "target_text": "她买了一所房子",
+     "known_audio_id": "6c7cdee0-45b4-46a6-b32d-f03f7aafec54",
+     "target2_audio_id": "4ffaba7f-631c-4ee1-9112-b3be30975a3d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "999165bb-5f30-434f-9f3c-1cefe00320fd",
+     "known_text": "she bought a house",
+     "target_text": "她买了一所房子",
+     "known_audio_id": "6c7cdee0-45b4-46a6-b32d-f03f7aafec54",
+     "target2_audio_id": "4ffaba7f-631c-4ee1-9112-b3be30975a3d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "4ffaba7f-631c-4ee1-9112-b3be30975a3d",
+     "known_text": "she bought a house",
+     "target_text": "她买了一所房子",
+     "known_audio_id": "6c7cdee0-45b4-46a6-b32d-f03f7aafec54",
+     "target1_audio_id": "999165bb-5f30-434f-9f3c-1cefe00320fd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "4ffaba7f-631c-4ee1-9112-b3be30975a3d",
+     "known_text": "she bought a house",
+     "target_text": "她买了一所房子",
+     "known_audio_id": "6c7cdee0-45b4-46a6-b32d-f03f7aafec54",
+     "target1_audio_id": "999165bb-5f30-434f-9f3c-1cefe00320fd",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 38,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that's a good one",
+     "target_text": "那所很好",
+     "target_text_roman": "nà suǒ hěn hǎo",
+     "known_audio_id": "f47fefd4-269b-42b1-b1ce-d246d265253b",
+     "target1_audio_id": "bfa709e5-98a0-4ba8-8ebb-13f0cab885d6",
+     "target2_audio_id": "cb30f4dd-c3c8-4aa2-9c92-5e788505819f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that house is very good",
+     "target_text": "那所房子很好",
+     "target_text_roman": "nà suǒ fángzi hěn hǎo",
+     "known_audio_id": "1934458b-0fb3-4901-851d-13300590b09e",
+     "target1_audio_id": "3692ffb3-f19c-4df9-b462-d26c5d19846b",
+     "target2_audio_id": "cbe291aa-17cd-44e2-837e-36f6ca3964e0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1934458b-0fb3-4901-851d-13300590b09e",
+     "known_text": "that house is very good",
+     "target_text": "那所房子很好",
+     "target1_audio_id": "3692ffb3-f19c-4df9-b462-d26c5d19846b",
+     "target2_audio_id": "cbe291aa-17cd-44e2-837e-36f6ca3964e0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1934458b-0fb3-4901-851d-13300590b09e",
+     "known_text": "that house is very good",
+     "target_text": "那所房子很好",
+     "target1_audio_id": "3692ffb3-f19c-4df9-b462-d26c5d19846b",
+     "target2_audio_id": "cbe291aa-17cd-44e2-837e-36f6ca3964e0",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 40,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "3692ffb3-f19c-4df9-b462-d26c5d19846b",
+     "known_text": "that house is very good",
+     "target_text": "那所房子很好",
+     "known_audio_id": "1934458b-0fb3-4901-851d-13300590b09e",
+     "target2_audio_id": "cbe291aa-17cd-44e2-837e-36f6ca3964e0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "3692ffb3-f19c-4df9-b462-d26c5d19846b",
+     "known_text": "that house is very good",
+     "target_text": "那所房子很好",
+     "known_audio_id": "1934458b-0fb3-4901-851d-13300590b09e",
+     "target2_audio_id": "cbe291aa-17cd-44e2-837e-36f6ca3964e0",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "cbe291aa-17cd-44e2-837e-36f6ca3964e0",
+     "known_text": "that house is very good",
+     "target_text": "那所房子很好",
+     "known_audio_id": "1934458b-0fb3-4901-851d-13300590b09e",
+     "target1_audio_id": "3692ffb3-f19c-4df9-b462-d26c5d19846b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U02",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "cbe291aa-17cd-44e2-837e-36f6ca3964e0",
+     "known_text": "that house is very good",
+     "target_text": "那所房子很好",
+     "known_audio_id": "1934458b-0fb3-4901-851d-13300590b09e",
+     "target1_audio_id": "3692ffb3-f19c-4df9-b462-d26c5d19846b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 42,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I found that one",
+     "target_text": "我找到了那所",
+     "target_text_roman": "wǒ zhǎodào le nà suǒ",
+     "known_audio_id": "2750742c-9857-4777-9c0b-c9a35a11aef5",
+     "target1_audio_id": "cd273a2e-34fe-49ea-86b7-14c764d18ed4",
+     "target2_audio_id": "a4dac214-7d84-455b-aea7-60fac6933d90",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I found that perfect house",
+     "target_text": "我找到了那所完美的房子",
+     "target_text_roman": "wǒ zhǎodào le nà suǒ wánměi de fángzi",
+     "known_audio_id": "8f46e451-b053-47bb-b1cf-0ec6ce07200f",
+     "target1_audio_id": "379d0eb4-6e2f-4960-8140-96ac5c7259ae",
+     "target2_audio_id": "7c0df7bd-ba53-46b6-9bc9-15b4289be5b5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8f46e451-b053-47bb-b1cf-0ec6ce07200f",
+     "known_text": "I found that perfect house",
+     "target_text": "我找到了那所完美的房子",
+     "target1_audio_id": "379d0eb4-6e2f-4960-8140-96ac5c7259ae",
+     "target2_audio_id": "7c0df7bd-ba53-46b6-9bc9-15b4289be5b5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8f46e451-b053-47bb-b1cf-0ec6ce07200f",
+     "known_text": "I found that perfect house",
+     "target_text": "我找到了那所完美的房子",
+     "target1_audio_id": "379d0eb4-6e2f-4960-8140-96ac5c7259ae",
+     "target2_audio_id": "7c0df7bd-ba53-46b6-9bc9-15b4289be5b5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 44,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "379d0eb4-6e2f-4960-8140-96ac5c7259ae",
+     "known_text": "I found that perfect house",
+     "target_text": "我找到了那所完美的房子",
+     "known_audio_id": "8f46e451-b053-47bb-b1cf-0ec6ce07200f",
+     "target2_audio_id": "7c0df7bd-ba53-46b6-9bc9-15b4289be5b5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "379d0eb4-6e2f-4960-8140-96ac5c7259ae",
+     "known_text": "I found that perfect house",
+     "target_text": "我找到了那所完美的房子",
+     "known_audio_id": "8f46e451-b053-47bb-b1cf-0ec6ce07200f",
+     "target2_audio_id": "7c0df7bd-ba53-46b6-9bc9-15b4289be5b5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "7c0df7bd-ba53-46b6-9bc9-15b4289be5b5",
+     "known_text": "I found that perfect house",
+     "target_text": "我找到了那所完美的房子",
+     "known_audio_id": "8f46e451-b053-47bb-b1cf-0ec6ce07200f",
+     "target1_audio_id": "379d0eb4-6e2f-4960-8140-96ac5c7259ae",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U03",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "7c0df7bd-ba53-46b6-9bc9-15b4289be5b5",
+     "known_text": "I found that perfect house",
+     "target_text": "我找到了那所完美的房子",
+     "known_audio_id": "8f46e451-b053-47bb-b1cf-0ec6ce07200f",
+     "target1_audio_id": "379d0eb4-6e2f-4960-8140-96ac5c7259ae",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 46,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U04",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want that house",
+     "target_text": "我想要那所",
+     "target_text_roman": "wǒ xiǎng yào nà suǒ",
+     "known_audio_id": "8a63030b-e4f1-4e9c-b24b-71e41fc37054",
+     "target1_audio_id": "e6a70032-3bf5-464a-8f54-48b17ff8fb15",
+     "target2_audio_id": "1b6e20d2-45be-42aa-9dba-334c8c4215dc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U04",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want that perfect house",
+     "target_text": "我想要那所完美的房子",
+     "target_text_roman": "wǒ xiǎng yào nà suǒ wánměi de fángzi",
+     "known_audio_id": "91d42677-0ffc-4966-9e11-028e2362ea4b",
+     "target1_audio_id": "a41b20f6-7a2d-4918-be4d-62af98c5dcf2",
+     "target2_audio_id": "e386c6e9-3be8-480e-b160-4600d86d25d5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U04",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "91d42677-0ffc-4966-9e11-028e2362ea4b",
+     "known_text": "I want that perfect house",
+     "target_text": "我想要那所完美的房子",
+     "target1_audio_id": "a41b20f6-7a2d-4918-be4d-62af98c5dcf2",
+     "target2_audio_id": "e386c6e9-3be8-480e-b160-4600d86d25d5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U04",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "91d42677-0ffc-4966-9e11-028e2362ea4b",
+     "known_text": "I want that perfect house",
+     "target_text": "我想要那所完美的房子",
+     "target1_audio_id": "a41b20f6-7a2d-4918-be4d-62af98c5dcf2",
+     "target2_audio_id": "e386c6e9-3be8-480e-b160-4600d86d25d5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 48,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U04",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "a41b20f6-7a2d-4918-be4d-62af98c5dcf2",
+     "known_text": "I want that perfect house",
+     "target_text": "我想要那所完美的房子",
+     "known_audio_id": "91d42677-0ffc-4966-9e11-028e2362ea4b",
+     "target2_audio_id": "e386c6e9-3be8-480e-b160-4600d86d25d5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U04",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "a41b20f6-7a2d-4918-be4d-62af98c5dcf2",
+     "known_text": "I want that perfect house",
+     "target_text": "我想要那所完美的房子",
+     "known_audio_id": "91d42677-0ffc-4966-9e11-028e2362ea4b",
+     "target2_audio_id": "e386c6e9-3be8-480e-b160-4600d86d25d5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U04",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "e386c6e9-3be8-480e-b160-4600d86d25d5",
+     "known_text": "I want that perfect house",
+     "target_text": "我想要那所完美的房子",
+     "known_audio_id": "91d42677-0ffc-4966-9e11-028e2362ea4b",
+     "target1_audio_id": "a41b20f6-7a2d-4918-be4d-62af98c5dcf2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U04",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "e386c6e9-3be8-480e-b160-4600d86d25d5",
+     "known_text": "I want that perfect house",
+     "target_text": "我想要那所完美的房子",
+     "known_audio_id": "91d42677-0ffc-4966-9e11-028e2362ea4b",
+     "target1_audio_id": "a41b20f6-7a2d-4918-be4d-62af98c5dcf2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 50,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U05",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she lives in that one",
+     "target_text": "她住在那所",
+     "target_text_roman": "tā zhù zài nà suǒ",
+     "known_audio_id": "56c216a2-aff3-49a8-ad4f-36b1b47ac2a7",
+     "target1_audio_id": "9b4a6001-e04d-4284-b2b0-6d9909be1b94",
+     "target2_audio_id": "7ce8e01e-a9b5-485d-ad49-19df607f5a2c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U05",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she lives in that perfect house",
+     "target_text": "她住在那所完美的房子里",
+     "target_text_roman": "tā zhù zài nà suǒ wánměi de fángzi lǐ",
+     "known_audio_id": "14f69feb-5d9e-4a04-bd9e-8224b1fd764b",
+     "target1_audio_id": "cf385860-781c-480b-a49e-2ee8d619e103",
+     "target2_audio_id": "c84d8d68-763e-4090-94a9-f8acf09b5461",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U05",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "14f69feb-5d9e-4a04-bd9e-8224b1fd764b",
+     "known_text": "she lives in that perfect house",
+     "target_text": "她住在那所完美的房子里",
+     "target1_audio_id": "cf385860-781c-480b-a49e-2ee8d619e103",
+     "target2_audio_id": "c84d8d68-763e-4090-94a9-f8acf09b5461",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U05",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "14f69feb-5d9e-4a04-bd9e-8224b1fd764b",
+     "known_text": "she lives in that perfect house",
+     "target_text": "她住在那所完美的房子里",
+     "target1_audio_id": "cf385860-781c-480b-a49e-2ee8d619e103",
+     "target2_audio_id": "c84d8d68-763e-4090-94a9-f8acf09b5461",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 52,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U05",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "cf385860-781c-480b-a49e-2ee8d619e103",
+     "known_text": "she lives in that perfect house",
+     "target_text": "她住在那所完美的房子里",
+     "known_audio_id": "14f69feb-5d9e-4a04-bd9e-8224b1fd764b",
+     "target2_audio_id": "c84d8d68-763e-4090-94a9-f8acf09b5461",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U05",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "cf385860-781c-480b-a49e-2ee8d619e103",
+     "known_text": "she lives in that perfect house",
+     "target_text": "她住在那所完美的房子里",
+     "known_audio_id": "14f69feb-5d9e-4a04-bd9e-8224b1fd764b",
+     "target2_audio_id": "c84d8d68-763e-4090-94a9-f8acf09b5461",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U05",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "c84d8d68-763e-4090-94a9-f8acf09b5461",
+     "known_text": "she lives in that perfect house",
+     "target_text": "她住在那所完美的房子里",
+     "known_audio_id": "14f69feb-5d9e-4a04-bd9e-8224b1fd764b",
+     "target1_audio_id": "cf385860-781c-480b-a49e-2ee8d619e103",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U05",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "c84d8d68-763e-4090-94a9-f8acf09b5461",
+     "known_text": "she lives in that perfect house",
+     "target_text": "她住在那所完美的房子里",
+     "known_audio_id": "14f69feb-5d9e-4a04-bd9e-8224b1fd764b",
+     "target1_audio_id": "cf385860-781c-480b-a49e-2ee8d619e103",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 54,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U06",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "did you see that one?",
+     "target_text": "你看到那所了吗？",
+     "target_text_roman": "nǐ kàndào nà suǒ le ma?",
+     "known_audio_id": "6d307119-b4f0-46fc-ae69-707a09e5018c",
+     "target1_audio_id": "f5387f6c-8c3b-40cb-b7ba-ccff83f0710a",
+     "target2_audio_id": "d4596ba9-308f-4eae-bc6b-9c5abbee1537",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U06",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "did you see that perfect house?",
+     "target_text": "你看到那所完美的房子了吗？",
+     "target_text_roman": "nǐ kàndào nà suǒ wánměi de fángzi le ma？",
+     "known_audio_id": "12b3e529-8c52-4ba1-a66b-c4dc084bce78",
+     "target1_audio_id": "68061837-e509-415b-9a0c-f423c9bd167c",
+     "target2_audio_id": "0bea1ee6-c5ab-4b9e-a181-feb4d04d24c8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U06",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "12b3e529-8c52-4ba1-a66b-c4dc084bce78",
+     "known_text": "did you see that perfect house?",
+     "target_text": "你看到那所完美的房子了吗？",
+     "target1_audio_id": "68061837-e509-415b-9a0c-f423c9bd167c",
+     "target2_audio_id": "0bea1ee6-c5ab-4b9e-a181-feb4d04d24c8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U06",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "12b3e529-8c52-4ba1-a66b-c4dc084bce78",
+     "known_text": "did you see that perfect house?",
+     "target_text": "你看到那所完美的房子了吗？",
+     "target1_audio_id": "68061837-e509-415b-9a0c-f423c9bd167c",
+     "target2_audio_id": "0bea1ee6-c5ab-4b9e-a181-feb4d04d24c8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 56,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U06",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "68061837-e509-415b-9a0c-f423c9bd167c",
+     "known_text": "did you see that perfect house?",
+     "target_text": "你看到那所完美的房子了吗？",
+     "known_audio_id": "12b3e529-8c52-4ba1-a66b-c4dc084bce78",
+     "target2_audio_id": "0bea1ee6-c5ab-4b9e-a181-feb4d04d24c8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U06",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "68061837-e509-415b-9a0c-f423c9bd167c",
+     "known_text": "did you see that perfect house?",
+     "target_text": "你看到那所完美的房子了吗？",
+     "known_audio_id": "12b3e529-8c52-4ba1-a66b-c4dc084bce78",
+     "target2_audio_id": "0bea1ee6-c5ab-4b9e-a181-feb4d04d24c8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 57,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0514L02U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0514L02U06",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "0bea1ee6-c5ab-4b9e-a181-feb4d04d24c8",
+     "known_text": "did you see that perfect house?",
+     "target_text": "你看到那所完美的房子了吗？",
+     "known_audio_id": "12b3e529-8c52-4ba1-a66b-c4dc084bce78",
+     "target1_audio_id": "68061837-e509-415b-9a0c-f423c9bd167c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0514L02U06",
+     "seed_number": 514,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "0bea1ee6-c5ab-4b9e-a181-feb4d04d24c8",
+     "known_text": "did you see that perfect house?",
+     "target_text": "你看到那所完美的房子了吗？",
+     "known_audio_id": "12b3e529-8c52-4ba1-a66b-c4dc084bce78",
+     "target1_audio_id": "68061837-e509-415b-9a0c-f423c9bd167c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 58,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0623L03U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0623L03U04",
+     "seed_number": 623,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "which one do you want?",
+     "target_text": "你要这个还是那个？",
+     "known_audio_id": "155575b2-bcef-48f3-87d9-c6bed2be0af3",
+     "target1_audio_id": "0858e6db-b2f1-43bd-9a6b-2f78ee4b1e88",
+     "target2_audio_id": "dfb6e3c4-e0f8-427a-88ab-6302935d2ab4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0623L03U04",
+     "seed_number": 623,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "do you want this one or that one?",
+     "target_text": "你要这个还是那个？",
+     "known_audio_id": "868b1e14-002f-4f76-8ab6-eaab6fd60f0d",
+     "target1_audio_id": "0858e6db-b2f1-43bd-9a6b-2f78ee4b1e88",
+     "target2_audio_id": "dfb6e3c4-e0f8-427a-88ab-6302935d2ab4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0623L03U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0623L03U04",
+     "seed_number": 623,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "868b1e14-002f-4f76-8ab6-eaab6fd60f0d",
+     "known_text": "do you want this one or that one?",
+     "target_text": "你要这个还是那个？",
+     "target1_audio_id": "0858e6db-b2f1-43bd-9a6b-2f78ee4b1e88",
+     "target2_audio_id": "dfb6e3c4-e0f8-427a-88ab-6302935d2ab4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0623L03U04",
+     "seed_number": 623,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "868b1e14-002f-4f76-8ab6-eaab6fd60f0d",
+     "known_text": "do you want this one or that one?",
+     "target_text": "你要这个还是那个？",
+     "target1_audio_id": "0858e6db-b2f1-43bd-9a6b-2f78ee4b1e88",
+     "target2_audio_id": "dfb6e3c4-e0f8-427a-88ab-6302935d2ab4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 60,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0625L01B01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0625L01B01",
+     "seed_number": 625,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a bit",
+     "target_text": "点",
+     "known_audio_id": "2372cdde-1dc5-4bec-aee2-52944d734528",
+     "target1_audio_id": "e4ed4ada-43aa-411d-8b68-5ded7d3c4b7a",
+     "target2_audio_id": "f9cd5524-a6c5-438d-a2a1-1a1388065be5",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0625L01U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0625L01U06",
+     "seed_number": 625,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "give me a bit of that",
+     "target_text": "给我一点那个",
+     "known_audio_id": "d0de4941-e123-46d1-aa5d-9d27d8e3c19b",
+     "target1_audio_id": "943a31f6-a041-417a-afac-225603d7d3da",
+     "target2_audio_id": "b376bd2c-1ad1-49e8-9b56-5dc9a284a8e0",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0651L01B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0651L01B03",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "does she think it's good?",
+     "target_text": "她觉得怎么样？",
+     "known_audio_id": "5caf3c5f-d2bd-4c28-b062-9e1e17535494",
+     "target1_audio_id": "885ebb3e-5963-463d-9eab-2da35fbf94a4",
+     "target2_audio_id": "272533f2-2d37-4cb5-bd09-0ece53a9ad4e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0651L01B03",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what does she think?",
+     "target_text": "她觉得怎么样？",
+     "known_audio_id": "a03e9888-e7bd-463c-af43-0aaedcfc2c7b",
+     "target1_audio_id": "885ebb3e-5963-463d-9eab-2da35fbf94a4",
+     "target2_audio_id": "272533f2-2d37-4cb5-bd09-0ece53a9ad4e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0651L01B03"
+    },
+    "before": {
+     "id": "zho_for_eng:S0651L01B03",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a03e9888-e7bd-463c-af43-0aaedcfc2c7b",
+     "known_text": "what does she think?",
+     "target_text": "她觉得怎么样？",
+     "target1_audio_id": "885ebb3e-5963-463d-9eab-2da35fbf94a4",
+     "target2_audio_id": "272533f2-2d37-4cb5-bd09-0ece53a9ad4e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0651L01B03",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a03e9888-e7bd-463c-af43-0aaedcfc2c7b",
+     "known_text": "what does she think?",
+     "target_text": "她觉得怎么样？",
+     "target1_audio_id": "885ebb3e-5963-463d-9eab-2da35fbf94a4",
+     "target2_audio_id": "272533f2-2d37-4cb5-bd09-0ece53a9ad4e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 64,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U06"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U06",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that woman will help you if she can",
+     "target_text": "那个女人能的话会帮你",
+     "known_audio_id": "bad29281-d096-4378-b42d-0a39dffed98b",
+     "target1_audio_id": "31293911-4151-4d40-82e9-77575f909727",
+     "target2_audio_id": "571f0acc-5fe4-45ec-845b-a08c6a03300f",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U01",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if you can, please help me",
+     "target_text": "你能的话，请帮我",
+     "target_text_roman": "nǐ néng de huà qǐng bāng wǒ",
+     "known_audio_id": "ab3a643f-4223-47d6-bf3f-55da857ab501",
+     "target1_audio_id": "9b49c295-bafd-4613-a404-5c6b3120603d",
+     "target2_audio_id": "0d20d4cb-c7a8-4f45-94c3-55d205ff970e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U01",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if you can, please help me",
+     "target_text": "如果能的话，请帮我",
+     "target_text_roman": "rúguǒ néng de huà, qǐng bāng wǒ",
+     "known_audio_id": "ab3a643f-4223-47d6-bf3f-55da857ab501",
+     "target1_audio_id": "6d215cd1-09f9-42eb-83aa-ab0d602a6bde",
+     "target2_audio_id": "55c13051-d479-4214-b043-5e472c107280",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U01",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "6d215cd1-09f9-42eb-83aa-ab0d602a6bde",
+     "known_text": "if you can, please help me",
+     "target_text": "如果能的话，请帮我",
+     "known_audio_id": "ab3a643f-4223-47d6-bf3f-55da857ab501",
+     "target2_audio_id": "55c13051-d479-4214-b043-5e472c107280",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U01",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "6d215cd1-09f9-42eb-83aa-ab0d602a6bde",
+     "known_text": "if you can, please help me",
+     "target_text": "如果能的话，请帮我",
+     "known_audio_id": "ab3a643f-4223-47d6-bf3f-55da857ab501",
+     "target2_audio_id": "55c13051-d479-4214-b043-5e472c107280",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 67,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U01"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U01",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "55c13051-d479-4214-b043-5e472c107280",
+     "known_text": "if you can, please help me",
+     "target_text": "如果能的话，请帮我",
+     "known_audio_id": "ab3a643f-4223-47d6-bf3f-55da857ab501",
+     "target1_audio_id": "6d215cd1-09f9-42eb-83aa-ab0d602a6bde",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U01",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "55c13051-d479-4214-b043-5e472c107280",
+     "known_text": "if you can, please help me",
+     "target_text": "如果能的话，请帮我",
+     "known_audio_id": "ab3a643f-4223-47d6-bf3f-55da857ab501",
+     "target1_audio_id": "6d215cd1-09f9-42eb-83aa-ab0d602a6bde",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 68,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U04",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if she can, she will tell you",
+     "target_text": "她能的话，会告诉你",
+     "target_text_roman": "tā néng de huà，huì gàosù nǐ。",
+     "known_audio_id": "88797594-727b-41aa-bec7-2d951cd9213c",
+     "target1_audio_id": "6ad057cc-251c-4ebb-8232-66621effea44",
+     "target2_audio_id": "7b1879ef-ea6d-48df-90be-42081102720a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U04",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if she can, she will tell you",
+     "target_text": "她如果能的话，会告诉你",
+     "target_text_roman": "tā rúguǒ néng de huà, huì gàosu nǐ",
+     "known_audio_id": "88797594-727b-41aa-bec7-2d951cd9213c",
+     "target1_audio_id": "12503149-8f4d-45b8-a22d-f55a0c90cf23",
+     "target2_audio_id": "62bb0120-2620-47f4-b8bc-797f9ac196a5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U04",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "12503149-8f4d-45b8-a22d-f55a0c90cf23",
+     "known_text": "if she can, she will tell you",
+     "target_text": "她如果能的话，会告诉你",
+     "known_audio_id": "88797594-727b-41aa-bec7-2d951cd9213c",
+     "target2_audio_id": "62bb0120-2620-47f4-b8bc-797f9ac196a5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U04",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "12503149-8f4d-45b8-a22d-f55a0c90cf23",
+     "known_text": "if she can, she will tell you",
+     "target_text": "她如果能的话，会告诉你",
+     "known_audio_id": "88797594-727b-41aa-bec7-2d951cd9213c",
+     "target2_audio_id": "62bb0120-2620-47f4-b8bc-797f9ac196a5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U04",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "62bb0120-2620-47f4-b8bc-797f9ac196a5",
+     "known_text": "if she can, she will tell you",
+     "target_text": "她如果能的话，会告诉你",
+     "known_audio_id": "88797594-727b-41aa-bec7-2d951cd9213c",
+     "target1_audio_id": "12503149-8f4d-45b8-a22d-f55a0c90cf23",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U04",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "62bb0120-2620-47f4-b8bc-797f9ac196a5",
+     "known_text": "if she can, she will tell you",
+     "target_text": "她如果能的话，会告诉你",
+     "known_audio_id": "88797594-727b-41aa-bec7-2d951cd9213c",
+     "target1_audio_id": "12503149-8f4d-45b8-a22d-f55a0c90cf23",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 71,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U07",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if I can, I will give you an answer tomorrow",
+     "target_text": "我能的话，明天会给你答案",
+     "target_text_roman": "wǒ néng de huà，míngtiān huì gěi nǐ dá'àn。",
+     "known_audio_id": "40565431-3b7f-4986-a75c-50e4bd81b18a",
+     "target1_audio_id": "0bf9f54c-086a-4f1f-88f2-286f37d31755",
+     "target2_audio_id": "6b2c0830-80a8-444c-ab31-02a80e04e63f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U07",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if I can, I will give you an answer tomorrow",
+     "target_text": "我如果能的话，明天会给你答案",
+     "target_text_roman": "wǒ rúguǒ néng de huà, míngtiān huì gěi nǐ dá'àn",
+     "known_audio_id": "40565431-3b7f-4986-a75c-50e4bd81b18a",
+     "target1_audio_id": "d6f3cdc5-24af-4d91-964a-e6b9f1da35b0",
+     "target2_audio_id": "979eef5f-d775-4cc8-881c-e898848d5f77",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U07",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "d6f3cdc5-24af-4d91-964a-e6b9f1da35b0",
+     "known_text": "if I can, I will give you an answer tomorrow",
+     "target_text": "我如果能的话，明天会给你答案",
+     "known_audio_id": "40565431-3b7f-4986-a75c-50e4bd81b18a",
+     "target2_audio_id": "979eef5f-d775-4cc8-881c-e898848d5f77",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U07",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "d6f3cdc5-24af-4d91-964a-e6b9f1da35b0",
+     "known_text": "if I can, I will give you an answer tomorrow",
+     "target_text": "我如果能的话，明天会给你答案",
+     "known_audio_id": "40565431-3b7f-4986-a75c-50e4bd81b18a",
+     "target2_audio_id": "979eef5f-d775-4cc8-881c-e898848d5f77",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U07"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U07",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "979eef5f-d775-4cc8-881c-e898848d5f77",
+     "known_text": "if I can, I will give you an answer tomorrow",
+     "target_text": "我如果能的话，明天会给你答案",
+     "known_audio_id": "40565431-3b7f-4986-a75c-50e4bd81b18a",
+     "target1_audio_id": "d6f3cdc5-24af-4d91-964a-e6b9f1da35b0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U07",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "979eef5f-d775-4cc8-881c-e898848d5f77",
+     "known_text": "if I can, I will give you an answer tomorrow",
+     "target_text": "我如果能的话，明天会给你答案",
+     "known_audio_id": "40565431-3b7f-4986-a75c-50e4bd81b18a",
+     "target1_audio_id": "d6f3cdc5-24af-4d91-964a-e6b9f1da35b0",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 74,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U08"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U08",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if that man can, he will practise speaking",
+     "target_text": "那个男人能的话，会练习说话",
+     "target_text_roman": "nàge nánrén néng de huà，huì liànxí shuōhuà。",
+     "known_audio_id": "a93764d1-64cf-4626-9423-e2304eb44598",
+     "target1_audio_id": "07dee063-ae01-4581-be2a-02a9b1b99ca3",
+     "target2_audio_id": "bf1e304d-38a3-4f22-b778-a7ebc76bb712",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U08",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if that man can, he will practise speaking",
+     "target_text": "那个男人如果能的话，会练习说话",
+     "target_text_roman": "nàge nánrén rúguǒ néng de huà, huì liànxí shuōhuà",
+     "known_audio_id": "a93764d1-64cf-4626-9423-e2304eb44598",
+     "target1_audio_id": "b03284be-9c6b-4a9a-a4fd-1a331072d49e",
+     "target2_audio_id": "5e068010-f326-4e59-a3d1-0beed1ddf495",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U08"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U08",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "b03284be-9c6b-4a9a-a4fd-1a331072d49e",
+     "known_text": "if that man can, he will practise speaking",
+     "target_text": "那个男人如果能的话，会练习说话",
+     "known_audio_id": "a93764d1-64cf-4626-9423-e2304eb44598",
+     "target2_audio_id": "5e068010-f326-4e59-a3d1-0beed1ddf495",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U08",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "b03284be-9c6b-4a9a-a4fd-1a331072d49e",
+     "known_text": "if that man can, he will practise speaking",
+     "target_text": "那个男人如果能的话，会练习说话",
+     "known_audio_id": "a93764d1-64cf-4626-9423-e2304eb44598",
+     "target2_audio_id": "5e068010-f326-4e59-a3d1-0beed1ddf495",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 76,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U08"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U08",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "5e068010-f326-4e59-a3d1-0beed1ddf495",
+     "known_text": "if that man can, he will practise speaking",
+     "target_text": "那个男人如果能的话，会练习说话",
+     "known_audio_id": "a93764d1-64cf-4626-9423-e2304eb44598",
+     "target1_audio_id": "b03284be-9c6b-4a9a-a4fd-1a331072d49e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U08",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "5e068010-f326-4e59-a3d1-0beed1ddf495",
+     "known_text": "if that man can, he will practise speaking",
+     "target_text": "那个男人如果能的话，会练习说话",
+     "known_audio_id": "a93764d1-64cf-4626-9423-e2304eb44598",
+     "target1_audio_id": "b03284be-9c6b-4a9a-a4fd-1a331072d49e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 77,
+    "op": "phrase.insert",
+    "key": {
+     "id": "zho_for_eng:S0229L02U10"
+    },
+    "before": null,
+    "after": {
+     "id": "zho_for_eng:S0229L02U10",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if he can, he will come",
+     "target_text": "他如果能的话，会来",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U10"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U10",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "if he can, he will come",
+     "target_text": "他如果能的话，会来",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U10",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "44610cdd-0438-4843-b284-b5e6ee10c36d",
+     "known_text": "if he can, he will come",
+     "target_text": "他如果能的话，会来",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U10"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U10",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "if he can, he will come",
+     "target_text": "他如果能的话，会来",
+     "known_audio_id": "44610cdd-0438-4843-b284-b5e6ee10c36d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U10",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "09b88b59-c7b7-4f1d-bb32-074d8c0df1ed",
+     "known_text": "if he can, he will come",
+     "target_text": "他如果能的话，会来",
+     "known_audio_id": "44610cdd-0438-4843-b284-b5e6ee10c36d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0229L02U10"
+    },
+    "before": {
+     "id": "zho_for_eng:S0229L02U10",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "if he can, he will come",
+     "target_text": "他如果能的话，会来",
+     "known_audio_id": "44610cdd-0438-4843-b284-b5e6ee10c36d",
+     "target1_audio_id": "09b88b59-c7b7-4f1d-bb32-074d8c0df1ed",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0229L02U10",
+     "seed_number": 229,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "aa0318d3-5bdd-44b9-b2cd-4960f0bd5152",
+     "known_text": "if he can, he will come",
+     "target_text": "他如果能的话，会来",
+     "known_audio_id": "44610cdd-0438-4843-b284-b5e6ee10c36d",
+     "target1_audio_id": "09b88b59-c7b7-4f1d-bb32-074d8c0df1ed",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0229L02U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0229L02U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0229L02U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "zho_for_eng:S0229L02U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0229L02U08",
+    "set": {
+     "target_text": "那个男人能的话，会练习说话",
+     "target1_audio_id": "07dee063-ae01-4581-be2a-02a9b1b99ca3",
+     "target2_audio_id": "bf1e304d-38a3-4f22-b778-a7ebc76bb712",
+     "target_text_roman": "nàge nánrén néng de huà，huì liànxí shuōhuà。"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0229L02U07",
+    "set": {
+     "target_text": "我能的话，明天会给你答案",
+     "target1_audio_id": "0bf9f54c-086a-4f1f-88f2-286f37d31755",
+     "target2_audio_id": "6b2c0830-80a8-444c-ab31-02a80e04e63f",
+     "target_text_roman": "wǒ néng de huà，míngtiān huì gěi nǐ dá'àn。"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0229L02U04",
+    "set": {
+     "target_text": "她能的话，会告诉你",
+     "target1_audio_id": "6ad057cc-251c-4ebb-8232-66621effea44",
+     "target2_audio_id": "7b1879ef-ea6d-48df-90be-42081102720a",
+     "target_text_roman": "tā néng de huà，huì gàosù nǐ。"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0229L02U01",
+    "set": {
+     "target_text": "你能的话，请帮我",
+     "target1_audio_id": "9b49c295-bafd-4613-a404-5c6b3120603d",
+     "target2_audio_id": "0d20d4cb-c7a8-4f45-94c3-55d205ff970e",
+     "target_text_roman": "nǐ néng de huà qǐng bāng wǒ"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "zho_for_eng:S0229L02U06",
+     "seed_number": 229,
+     "lego_index": 2,
+     "position": 12,
+     "known_text": "that woman will help you if she can",
+     "target_text": "那个女人能的话会帮你",
+     "word_count": 11,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-02-11T13:20:33.115Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T13:20:33.169Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "bad29281-d096-4378-b42d-0a39dffed98b",
+     "target1_audio_id": "31293911-4151-4d40-82e9-77575f909727",
+     "target2_audio_id": "571f0acc-5fe4-45ec-845b-a08c6a03300f",
+     "qa_checked": "2026-02-11T13:30:48.743Z",
+     "target1_duration_ms": 1872,
+     "target2_duration_ms": 2040,
+     "lego_id": null,
+     "target_text_roman": "nà ge nǚrén néng de huà huì bāng nǐ.",
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "that",
+       "legoId": "S0069L01",
+       "target": "那",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "个",
+       "isGhost": true
+      },
+      {
+       "known": "woman; female",
+       "legoId": "S0229L01",
+       "target": "女人",
+       "isGhost": false
+      },
+      {
+       "known": "able to",
+       "legoId": "S0011L03",
+       "target": "能",
+       "isGhost": false
+      },
+      {
+       "known": "if",
+       "legoId": "S0229L02",
+       "target": "的话",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "can",
+       "legoId": "S0009L01",
+       "target": "会",
+       "isGhost": false
+      },
+      {
+       "known": "to help",
+       "legoId": "S0025L04",
+       "target": "帮",
+       "isGhost": false
+      },
+      {
+       "known": "you",
+       "legoId": "S0020L01",
+       "target": "你",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 8200,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0651L01B03",
+    "set": {
+     "known_text": "does she think it's good?",
+     "known_audio_id": "5caf3c5f-d2bd-4c28-b062-9e1e17535494"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "zho_for_eng:S0625L01U06",
+     "seed_number": 625,
+     "lego_index": 1,
+     "position": 9,
+     "known_text": "give me a bit of that",
+     "target_text": "给我一点那个",
+     "word_count": 7,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-06-09T00:05:42.962Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:05:42.999Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "d0de4941-e123-46d1-aa5d-9d27d8e3c19b",
+     "target1_audio_id": "943a31f6-a041-417a-afac-225603d7d3da",
+     "target2_audio_id": "b376bd2c-1ad1-49e8-9b56-5dc9a284a8e0",
+     "qa_checked": null,
+     "target1_duration_ms": 1224,
+     "target2_duration_ms": 1152,
+     "lego_id": null,
+     "target_text_roman": "gěi wǒ yīdiǎn nàge",
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 33554432,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "zho_for_eng:S0625L01B01",
+     "seed_number": 625,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "a bit",
+     "target_text": "点",
+     "word_count": 1,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:05:42.999Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "2372cdde-1dc5-4bec-aee2-52944d734528",
+     "target1_audio_id": "e4ed4ada-43aa-411d-8b68-5ded7d3c4b7a",
+     "target2_audio_id": "f9cd5524-a6c5-438d-a2a1-1a1388065be5",
+     "qa_checked": null,
+     "target1_duration_ms": 600,
+     "target2_duration_ms": 600,
+     "lego_id": null,
+     "target_text_roman": "diǎn",
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0623L03U04",
+    "set": {
+     "known_text": "which one do you want?",
+     "known_audio_id": "155575b2-bcef-48f3-87d9-c6bed2be0af3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0514L02U06",
+    "set": {
+     "known_text": "did you see that one?",
+     "target_text": "你看到那所了吗？",
+     "known_audio_id": "6d307119-b4f0-46fc-ae69-707a09e5018c",
+     "target1_audio_id": "f5387f6c-8c3b-40cb-b7ba-ccff83f0710a",
+     "target2_audio_id": "d4596ba9-308f-4eae-bc6b-9c5abbee1537",
+     "target_text_roman": "nǐ kàndào nà suǒ le ma?"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0514L02U05",
+    "set": {
+     "known_text": "she lives in that one",
+     "target_text": "她住在那所",
+     "known_audio_id": "56c216a2-aff3-49a8-ad4f-36b1b47ac2a7",
+     "target1_audio_id": "9b4a6001-e04d-4284-b2b0-6d9909be1b94",
+     "target2_audio_id": "7ce8e01e-a9b5-485d-ad49-19df607f5a2c",
+     "target_text_roman": "tā zhù zài nà suǒ"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0514L02U04",
+    "set": {
+     "known_text": "I want that house",
+     "target_text": "我想要那所",
+     "known_audio_id": "8a63030b-e4f1-4e9c-b24b-71e41fc37054",
+     "target1_audio_id": "e6a70032-3bf5-464a-8f54-48b17ff8fb15",
+     "target2_audio_id": "1b6e20d2-45be-42aa-9dba-334c8c4215dc",
+     "target_text_roman": "wǒ xiǎng yào nà suǒ"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0514L02U03",
+    "set": {
+     "known_text": "I found that one",
+     "target_text": "我找到了那所",
+     "known_audio_id": "2750742c-9857-4777-9c0b-c9a35a11aef5",
+     "target1_audio_id": "cd273a2e-34fe-49ea-86b7-14c764d18ed4",
+     "target2_audio_id": "a4dac214-7d84-455b-aea7-60fac6933d90",
+     "target_text_roman": "wǒ zhǎodào le nà suǒ"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0514L02U02",
+    "set": {
+     "known_text": "that's a good one",
+     "target_text": "那所很好",
+     "known_audio_id": "f47fefd4-269b-42b1-b1ce-d246d265253b",
+     "target1_audio_id": "bfa709e5-98a0-4ba8-8ebb-13f0cab885d6",
+     "target2_audio_id": "cb30f4dd-c3c8-4aa2-9c92-5e788505819f",
+     "target_text_roman": "nà suǒ hěn hǎo"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0514L02U01",
+    "set": {
+     "known_text": "she bought one",
+     "target_text": "她买了一所",
+     "known_audio_id": "5ac795bb-2e36-49e2-9db7-b0f8d334cdc1",
+     "target1_audio_id": "c6e1b04f-ce94-4584-8f8e-e416ddb1f769",
+     "target2_audio_id": "7d39f7f9-c342-4f1a-8db5-97e1687e6aae",
+     "target_text_roman": "tā mǎi le yī suǒ"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0514L02B03",
+    "set": {
+     "known_text": "that building",
+     "target_text": "那所",
+     "known_audio_id": "90c6968b-5b98-450d-83f6-ef58cb09bcc3",
+     "target1_audio_id": "924a4869-4226-427c-b62e-bf50bf4a79a2",
+     "target2_audio_id": "d1fcc6da-68af-4545-b1eb-c1687be0ffe4",
+     "target_text_roman": "nà suǒ"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0514L02B02",
+    "set": {
+     "target_text": "一所",
+     "target1_audio_id": "2f9b8f4f-fa5d-4fa6-b1f9-d5d9473e487f",
+     "target2_audio_id": "b81db52b-f78b-4427-85a5-50823d9e03a2",
+     "target_text_roman": "yī suǒ"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "zho_for_eng:S0514L02B01",
+     "seed_number": 514,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "a building",
+     "target_text": "所",
+     "word_count": 1,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-08T23:10:34.104Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "f2a61988-ecb0-41b2-8004-0cc3862f7c67",
+     "target1_audio_id": "00c9f456-7fde-4502-b1a3-965ea7a3b073",
+     "target2_audio_id": "7823d9ec-7bfd-4322-af68-e7248738ffa0",
+     "qa_checked": null,
+     "target1_duration_ms": 640,
+     "target2_duration_ms": 720,
+     "lego_id": null,
+     "target_text_roman": "suǒ",
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0198L01U08",
+    "set": {
+     "known_text": "where's the city?",
+     "target_text": "市在哪里？",
+     "known_audio_id": "23e32e34-fd26-48dd-989d-cc1bd54caee4",
+     "target1_audio_id": "87552f79-0a00-4038-91de-d8499fb328a6",
+     "target2_audio_id": "5cf8adff-cde5-4a2d-8ab0-3287e0e2f0d8",
+     "target_text_roman": "shì zài nǎlǐ？"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0198L01U07",
+    "set": {
+     "known_text": "my friend is in the city",
+     "target_text": "我朋友在市里",
+     "known_audio_id": "900434e0-12fb-4b0f-b02d-4efe2f9a1f9a",
+     "target1_audio_id": "9ccdfc33-5c14-4792-9005-37d00e20849f",
+     "target2_audio_id": "af54b459-3bc6-4104-9a44-4c611f871be7",
+     "target_text_roman": "wǒ péngyou zài shì lǐ."
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0198L01U05",
+    "set": {
+     "known_text": "I'm in the city now",
+     "target_text": "我现在在市里",
+     "known_audio_id": "62c1bcf9-4eb5-406a-8fde-52056d7eca57",
+     "target1_audio_id": "a3a4cf86-2044-4152-817d-b995f8986267",
+     "target2_audio_id": "16dd5e72-f82c-4caf-b120-e1a251859a6b",
+     "target_text_roman": "wǒ xiànzài zài shì lǐ。"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0198L01U02",
+    "set": {
+     "known_text": "she works in the city",
+     "target_text": "她在市里工作",
+     "known_audio_id": "358867b1-68ed-4df1-8278-39303d334b96",
+     "target1_audio_id": "ce324a0d-0efe-4374-bc38-0b2f86e76a09",
+     "target2_audio_id": "435ca07d-48f3-4c08-af7e-7c05ef64513c",
+     "target_text_roman": "tā zài shì lǐ gōngzuò。"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0198L01U01",
+    "set": {
+     "known_text": "I want to go to the city",
+     "target_text": "我想去市里",
+     "known_audio_id": "95e29b46-70e0-456e-88ff-1b0655da87d1",
+     "target1_audio_id": "9342cd19-ee6d-478a-a4be-b9b4cca8e862",
+     "target2_audio_id": "7f300c3a-b9ae-44e3-b359-77b9cdaa79b1",
+     "target_text_roman": "wǒ xiǎng qù shì lǐ。"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0198L01B03",
+    "set": {
+     "known_text": "in the city",
+     "target_text": "在市里",
+     "known_audio_id": "3a0448a4-f21a-489e-9b81-4dc39c25a428",
+     "target1_audio_id": "ee1012f8-4925-46cb-b90a-38c8500bf477",
+     "target2_audio_id": "d67a667e-3326-45b6-bdb7-d3c61c89fc50",
+     "target_text_roman": "zài shì lǐ"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "zho_for_eng:S0198L01B02",
+     "seed_number": 198,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "the city",
+     "target_text": "这个市",
+     "word_count": 3,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T13:20:25.156Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "061beb92-ef6a-42fa-ac69-0a79788fa4fe",
+     "target1_audio_id": "728264e8-7866-4bd6-8fc3-2d95d6bace99",
+     "target2_audio_id": "e5c69e7a-3b30-49cf-8c74-b32fabb3d09b",
+     "qa_checked": "2026-02-11T13:31:11.338Z",
+     "target1_duration_ms": 840,
+     "target2_duration_ms": 840,
+     "lego_id": null,
+     "target_text_roman": "zhège shì",
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "this",
+       "legoId": "S0036L01",
+       "target": "这个",
+       "isGhost": false
+      },
+      {
+       "known": "city",
+       "legoId": "S0198L01",
+       "target": "市",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "zho_for_eng:S0198L01B01",
+     "seed_number": 198,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "city",
+     "target_text": "市",
+     "word_count": 1,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T13:20:25.156Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "66f480fd-1926-4288-81c8-e3933f0f4e9d",
+     "target1_audio_id": "0c77308b-7ef5-47dd-86c1-5e0d1791cd52",
+     "target2_audio_id": "c3ed2680-ddc8-4e33-bf7c-8bc05b49cbf0",
+     "qa_checked": "2026-02-11T13:31:11.338Z",
+     "target1_duration_ms": 744,
+     "target2_duration_ms": 672,
+     "lego_id": null,
+     "target_text_roman": "shì",
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "city",
+       "legoId": "S0198L01",
+       "target": "市",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

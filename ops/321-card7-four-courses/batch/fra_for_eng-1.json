@@ -1,0 +1,821 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "fra_for_eng:S0472L01B03",
+   "expect": {
+    "known_text": "we don't know what is important",
+    "target_text": "on ne connaît pas ce qui est important"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "fra_for_eng:S0472L01U01",
+   "expect": {
+    "known_text": "we don't know what is possible",
+    "target_text": "on ne connaît pas ce qui est possible"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "fra_for_eng:S0481L01B01",
+   "expect": {
+    "known_text": "only that",
+    "target_text": "seul ça"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "fra_for_eng:S0481L01B03",
+   "expect": {
+    "known_text": "only here",
+    "target_text": "seul là"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0527L04U03",
+   "set": {
+    "known_text": "guess who is here",
+    "target_text": "devine qui est ici"
+   },
+   "expect": {
+    "known_text": "guess already",
+    "target_text": "devine déjà"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U03",
+   "slot": "known",
+   "audio_id": "493fd124-68c2-4a86-acd5-8b8248943210"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U03",
+   "slot": "target1",
+   "audio_id": "8a0c0d42-1f3b-49af-814f-121d252b4d17"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U03",
+   "slot": "target2",
+   "audio_id": "854cf20e-ac42-4dfe-85f9-0897cefd3f91"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "fra_for_eng:S0644L01B03",
+   "expect": {
+    "known_text": "yes that is what I want",
+    "target_text": "oui cela c'est ce que je veux"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0651L01B02",
+   "set": {
+    "known_text": "what do you think about this?"
+   },
+   "expect": {
+    "known_text": "what do you think about this madam?",
+    "target_text": "qu'en pensez-vous de cela ?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01B02",
+   "slot": "known",
+   "audio_id": "07e70b6c-c83e-47d2-a6fd-22e925b555dd"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0651L01U04",
+   "set": {
+    "known_text": "what do you think about this idea?"
+   },
+   "expect": {
+    "known_text": "what do you think about this idea madam?",
+    "target_text": "qu'en pensez-vous de cette idée ?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U04",
+   "slot": "known",
+   "audio_id": "3baf013f-52f8-4d1a-b03e-47461fa90c67"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0431L03U02",
+   "set": {
+    "known_text": "I think they are not ready yet",
+    "target_text": "je pense qu'ils ne sont pas encore prêts"
+   },
+   "expect": {
+    "known_text": "they are not ready",
+    "target_text": "ils ne sont pas prêts"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U02",
+   "slot": "known",
+   "audio_id": "63fd29c7-7fbd-42df-9f0f-d3e025fa9681"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U02",
+   "slot": "target1",
+   "audio_id": "efa2b41a-e819-47fe-a8af-bf47063adf22"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U02",
+   "slot": "target2",
+   "audio_id": "b353cb70-9cbf-4baa-884c-305d3a2901cd"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0431L03U04",
+   "set": {
+    "known_text": "they're not ready to leave yet",
+    "target_text": "ils ne sont pas encore prêts à partir"
+   },
+   "expect": {
+    "known_text": "they are ready to leave",
+    "target_text": "ils sont prêts à partir"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U04",
+   "slot": "known",
+   "audio_id": "b542cd8a-4e86-4957-b7c1-6bd24e837b2b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U04",
+   "slot": "target1",
+   "audio_id": "e9bbd5fe-5916-4524-ab11-8cdd80e3a25d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U04",
+   "slot": "target2",
+   "audio_id": "ae503832-1834-48dd-9915-69c3049f201b"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0431L03U05",
+    "seed_number": 431,
+    "lego_index": 3,
+    "position": 8,
+    "known_text": "she said they are not ready yet",
+    "target_text": "elle a dit qu'ils ne sont pas encore prêts",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 42,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U05",
+   "slot": "known",
+   "audio_id": "7c0c5efa-f263-460d-ace5-97f1fe4aa36a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U05",
+   "slot": "target1",
+   "audio_id": "94d3a16f-2a9d-4f7c-8e21-e8fe5169404b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0431L03U05",
+   "slot": "target2",
+   "audio_id": "913786bc-b3aa-4ede-b299-299329413e3e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0472L01U04",
+   "set": {
+    "known_text": "I think we don't know the facts",
+    "target_text": "je pense qu'on ne connaît pas les faits"
+   },
+   "expect": {
+    "known_text": "we don't know the world",
+    "target_text": "on ne connaît pas le monde"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0472L01U04",
+   "slot": "known",
+   "audio_id": "f1b79d78-fd00-49b9-9a51-108dbbfe911a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0472L01U04",
+   "slot": "target1",
+   "audio_id": "3a25a6cd-9269-4ee6-90e3-037e9091ec0a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0472L01U04",
+   "slot": "target2",
+   "audio_id": "cdf3a998-60e2-4ec2-a52c-e56b0a8f982b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0472L01U05",
+   "set": {
+    "known_text": "that is why we don't know the facts",
+    "target_text": "c'est pour cela qu'on ne connaît pas les faits"
+   },
+   "expect": {
+    "known_text": "we don't know the right moment",
+    "target_text": "on ne connaît pas le bon moment"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0472L01U05",
+   "slot": "known",
+   "audio_id": "da870234-6a3c-4be8-a01d-0d8cbda023dd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0472L01U05",
+   "slot": "target1",
+   "audio_id": "5dcc8fec-07ee-4fb6-b9e1-70f3b38a038c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0472L01U05",
+   "slot": "target2",
+   "audio_id": "2159d84f-c486-4051-b063-a963f1242502"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0478L03U02",
+   "set": {
+    "known_text": "he has such a kind heart",
+    "target_text": "il a un cœur si gentil"
+   },
+   "expect": {
+    "known_text": "it's very kind",
+    "target_text": "c'est très gentil"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U02",
+   "slot": "known",
+   "audio_id": "68a964d9-c6a8-4569-9c7e-667a0043883c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U02",
+   "slot": "target1",
+   "audio_id": "05d7570b-7b6f-42b7-818a-0634ea1c00d3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U02",
+   "slot": "target2",
+   "audio_id": "30eb7b46-1bf0-4df2-9688-1d40bb8f92f4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0478L03U03",
+   "set": {
+    "known_text": "you have such a kind heart",
+    "target_text": "tu as un cœur si gentil"
+   },
+   "expect": {
+    "known_text": "he's so kind",
+    "target_text": "il est si gentil"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U03",
+   "slot": "known",
+   "audio_id": "7dc83d4c-137d-4e57-b55e-6d0b9c332dad"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U03",
+   "slot": "target1",
+   "audio_id": "5b7dcf1a-b8fe-4bb1-be53-92eb31da65cf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U03",
+   "slot": "target2",
+   "audio_id": "293d5d36-d38b-48af-8201-c386919eb8eb"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0478L03U07",
+    "seed_number": 478,
+    "lego_index": 3,
+    "position": 10,
+    "known_text": "I think she has such a kind heart",
+    "target_text": "je pense qu'elle a un cœur si gentil",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 36,
+    "lego_count": 8,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U07",
+   "slot": "known",
+   "audio_id": "ffb6002a-ca69-402c-8851-f89adf960b3c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U07",
+   "slot": "target1",
+   "audio_id": "cb0d2b85-d1d6-4fb7-8a6d-16120b44f481"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U07",
+   "slot": "target2",
+   "audio_id": "7055c7ea-3eb6-41c7-b602-b5fabb4bd8d1"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0478L03U08",
+    "seed_number": 478,
+    "lego_index": 3,
+    "position": 11,
+    "known_text": "she said he has such a kind heart",
+    "target_text": "elle a dit qu'il a un cœur si gentil",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 36,
+    "lego_count": 9,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U08",
+   "slot": "known",
+   "audio_id": "8262a3cd-5012-414c-be4b-339c7da3bf77"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U08",
+   "slot": "target1",
+   "audio_id": "3cef67b4-e182-44af-959a-3dde7eca2fad"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0478L03U08",
+   "slot": "target2",
+   "audio_id": "2aa1ebf5-82b1-45d8-8c50-e7d852d55be4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0481L01U05",
+   "set": {
+    "known_text": "it's the only real hope",
+    "target_text": "c'est le seul vrai espoir"
+   },
+   "expect": {
+    "known_text": "the only work",
+    "target_text": "le seul travail"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U05",
+   "slot": "known",
+   "audio_id": "3ea52fc1-fe8c-4013-8899-9e0e916b6c9f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U05",
+   "slot": "target1",
+   "audio_id": "36f5bfd5-8a22-416c-a010-b1220ef57984"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U05",
+   "slot": "target2",
+   "audio_id": "9b0c3333-b495-4b67-b892-65fd21ee0e7e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0481L01U02",
+   "set": {
+    "known_text": "I think it's the only real hope",
+    "target_text": "je pense que c'est le seul vrai espoir"
+   },
+   "expect": {
+    "known_text": "the only moment",
+    "target_text": "le seul moment"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U02",
+   "slot": "known",
+   "audio_id": "34d56b76-2225-4fa5-9469-ded2f12f770f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U02",
+   "slot": "target1",
+   "audio_id": "8d9bad7c-046f-4741-8b8f-232346658f45"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U02",
+   "slot": "target2",
+   "audio_id": "151ab245-7651-4de1-9d0e-8aaeceee5079"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0481L01U07",
+    "seed_number": 481,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "the only real hope is here",
+    "target_text": "le seul vrai espoir est ici",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 27,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U07",
+   "slot": "known",
+   "audio_id": "00ee8382-cb49-4c63-8b3f-d10b7024051e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U07",
+   "slot": "target1",
+   "audio_id": "6e40bf7f-f832-485f-9dab-d2f28b780dc9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0481L01U07",
+   "slot": "target2",
+   "audio_id": "749e0577-e1fa-4a24-81e4-564104ef66be"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0527L04U06",
+    "seed_number": 527,
+    "lego_index": 4,
+    "position": 9,
+    "known_text": "guess who said that",
+    "target_text": "devine qui a dit ça",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 19,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U06",
+   "slot": "known",
+   "audio_id": "c542f2ec-98fa-4bb7-94d9-770b908c3d88"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U06",
+   "slot": "target1",
+   "audio_id": "4ba18f3d-44da-4b07-a8c8-2bf5a7c7efaa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U06",
+   "slot": "target2",
+   "audio_id": "73e006aa-85fa-4935-bc3a-02bd2a6aa7ed"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0527L04U07",
+    "seed_number": 527,
+    "lego_index": 4,
+    "position": 10,
+    "known_text": "guess who wants to come",
+    "target_text": "devine qui veut venir",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 21,
+    "lego_count": 4,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U07",
+   "slot": "known",
+   "audio_id": "4ead7ea9-8844-49a9-ab1b-9dbd24912237"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U07",
+   "slot": "target1",
+   "audio_id": "2cb10a83-b593-4e9f-a82f-b92e9feef72f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U07",
+   "slot": "target2",
+   "audio_id": "82ef207c-b01b-4448-8409-b55914b0f668"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0527L04U08",
+    "seed_number": 527,
+    "lego_index": 4,
+    "position": 11,
+    "known_text": "guess who told me that",
+    "target_text": "devine qui m'a dit ça",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 21,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U08",
+   "slot": "known",
+   "audio_id": "1b64a2c2-dd86-47e5-a1de-480c8e92466d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U08",
+   "slot": "target1",
+   "audio_id": "b00b2b36-7280-4644-9a7a-6f36d13a7159"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U08",
+   "slot": "target2",
+   "audio_id": "ace33b9e-83eb-462a-957e-b93f951f3304"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0527L04U09",
+    "seed_number": 527,
+    "lego_index": 4,
+    "position": 12,
+    "known_text": "guess who is trying to help me",
+    "target_text": "devine qui essaie de m'aider",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 28,
+    "lego_count": 5,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U09",
+   "slot": "known",
+   "audio_id": "0a4ae1fd-ff6a-4044-9bd6-cb0c7141bf57"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U09",
+   "slot": "target1",
+   "audio_id": "62235344-ae18-43cf-ad84-c14e4eabc570"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0527L04U09",
+   "slot": "target2",
+   "audio_id": "c6ccbc1f-8598-4cae-8355-f9f11f1580c4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0644L01U01",
+   "set": {
+    "known_text": "I don't understand, could you say that sir?",
+    "target_text": "je ne comprends pas, pourriez-vous dire cela monsieur ?"
+   },
+   "expect": {
+    "known_text": "I know that",
+    "target_text": "je sais cela"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U01",
+   "slot": "known",
+   "audio_id": "c823a458-461c-4bce-bbba-83f1c7f1eb2c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U01",
+   "slot": "target1",
+   "audio_id": "96493ca8-5c72-4cb3-853d-0ae9d9c19311"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U01",
+   "slot": "target2",
+   "audio_id": "a979d1bc-7447-4d26-a1ae-9fbc0822fd05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0644L01U02",
+   "set": {
+    "known_text": "could you say that sir? I want to understand",
+    "target_text": "pourriez-vous dire cela monsieur ? je veux comprendre"
+   },
+   "expect": {
+    "known_text": "I understand that",
+    "target_text": "je comprends cela"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U02",
+   "slot": "known",
+   "audio_id": "54fb9f15-b9cb-4a7d-afe8-e62ad8d0d13c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U02",
+   "slot": "target1",
+   "audio_id": "303b5880-e8ac-4549-b903-087cb34cf642"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U02",
+   "slot": "target2",
+   "audio_id": "76bea4fd-8f9d-4c8d-9028-a742c6a1f13b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0644L01U05",
+   "set": {
+    "known_text": "I don't know, could you say that sir?",
+    "target_text": "je ne sais pas, pourriez-vous dire cela monsieur ?"
+   },
+   "expect": {
+    "known_text": "we all know that",
+    "target_text": "nous savons tous cela"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U05",
+   "slot": "known",
+   "audio_id": "6c68318e-b7e7-49b5-b002-3860e5d5636e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U05",
+   "slot": "target1",
+   "audio_id": "ab7c1174-0c08-42df-9864-449b1db023d5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0644L01U05",
+   "slot": "target2",
+   "audio_id": "65a9becf-362c-43cd-9372-6406d5a21bf0"
+  }
+ ],
+ "reason": "cs #321 card 7 baskets + 50% full-form (Kai YES 3 Dec 10:48Z, #310·AO plan d/1e29786c)"
+}

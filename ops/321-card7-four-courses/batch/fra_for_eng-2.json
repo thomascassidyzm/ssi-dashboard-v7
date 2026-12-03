@@ -1,0 +1,134 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0651L01U05",
+    "seed_number": 651,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "and you, what do you think madam?",
+    "target_text": "et vous, qu'en pensez-vous madame ?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 35,
+    "lego_count": 6,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U05",
+   "slot": "known",
+   "audio_id": "32c6face-22d3-4ea0-a23a-ebcdb2d1d0a3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U05",
+   "slot": "target1",
+   "audio_id": "7095634c-05a8-4869-8be5-d1865f8623f3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U05",
+   "slot": "target2",
+   "audio_id": "455a2a87-9911-4f02-bb9d-a3a29fa174b9"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0651L01U06",
+    "seed_number": 651,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "what do you think madam? I want to know",
+    "target_text": "qu'en pensez-vous madame ? je veux savoir",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 41,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U06",
+   "slot": "known",
+   "audio_id": "7328847e-5f60-4a57-8fb6-13d19e1f693d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U06",
+   "slot": "target1",
+   "audio_id": "0af064f6-6d54-4a40-bc82-0c93943a31ae"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U06",
+   "slot": "target2",
+   "audio_id": "f8b61964-f91a-4d93-b06d-e5899177eb66"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0651L01U07",
+    "seed_number": 651,
+    "lego_index": 1,
+    "position": 11,
+    "known_text": "I want to understand, what do you think madam?",
+    "target_text": "je veux comprendre, qu'en pensez-vous madame ?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "word_count": 46,
+    "lego_count": 7,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U07",
+   "slot": "known",
+   "audio_id": "fb991cbe-7ba4-4e76-93ce-306e33df83c3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U07",
+   "slot": "target1",
+   "audio_id": "40a7c4c7-a539-40a5-8c5d-799dbc3beb34"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0651L01U07",
+   "slot": "target2",
+   "audio_id": "c6bc0b74-f7a6-45d2-aeca-c5d49279afbd"
+  }
+ ],
+ "reason": "cs #321 card 7 baskets + 50% full-form (Kai YES 3 Dec 10:48Z, #310·AO plan d/1e29786c)"
+}

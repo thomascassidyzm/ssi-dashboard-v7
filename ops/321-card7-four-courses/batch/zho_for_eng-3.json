@@ -1,0 +1,823 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0527L03U02",
+   "set": {
+    "known_text": "she told me that funny story",
+    "target_text": "她给我讲了那个有趣的故事",
+    "target_text_roman": "tā gěi wǒ jiǎng le nàge yǒuqù de gùshi"
+   },
+   "expect": {
+    "known_text": "she told me a story",
+    "target_text": "她给我讲了一个故事"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U02",
+   "slot": "known",
+   "audio_id": "5dedc4d3-136f-40dc-b646-bf01ddff6f8e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U02",
+   "slot": "target1",
+   "audio_id": "d66b3340-16b5-406b-9653-3eb4368acdbb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U02",
+   "slot": "target2",
+   "audio_id": "d8f7e240-9a02-495f-9ee1-9fb5c4e10ada"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0527L03U05",
+   "set": {
+    "known_text": "my friend told me that funny story",
+    "target_text": "我朋友给我讲了那个有趣的故事",
+    "target_text_roman": "wǒ péngyou gěi wǒ jiǎng le nàge yǒuqù de gùshi"
+   },
+   "expect": {
+    "known_text": "nobody told me the story",
+    "target_text": "没有人给我讲那个故事"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U05",
+   "slot": "known",
+   "audio_id": "fa641fed-dc28-4be8-9e74-cec5d6456ab0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U05",
+   "slot": "target1",
+   "audio_id": "94109a23-481a-48fc-901e-40e3eaba70c9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U05",
+   "slot": "target2",
+   "audio_id": "87bceaa1-806a-4ed7-915a-cd74f881cf39"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0527L03U07",
+    "seed_number": 527,
+    "lego_index": 3,
+    "position": 10,
+    "known_text": "he told me that funny story",
+    "target_text": "他给我讲了那个有趣的故事",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "tā gěi wǒ jiǎng le nàge yǒuqù de gùshi",
+    "introduce": true,
+    "word_count": 12,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U07",
+   "slot": "known",
+   "audio_id": "6a7301b6-86d9-49a8-8416-35103e3f1fe0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U07",
+   "slot": "target1",
+   "audio_id": "f072982c-d208-4273-aaa7-0aebd0fdbfa1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U07",
+   "slot": "target2",
+   "audio_id": "9cf3e50b-da9a-40b5-ba6d-401c3fe0d69c"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0527L03U08",
+    "seed_number": 527,
+    "lego_index": 3,
+    "position": 11,
+    "known_text": "who told me that funny story?",
+    "target_text": "谁给我讲了那个有趣的故事？",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "shéi gěi wǒ jiǎng le nàge yǒuqù de gùshi？",
+    "introduce": true,
+    "word_count": 13,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U08",
+   "slot": "known",
+   "audio_id": "e513dd37-5582-42d4-8f09-47d2534c91cb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U08",
+   "slot": "target1",
+   "audio_id": "f17cd1b6-0a21-437d-8bee-10a36c578b8a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U08",
+   "slot": "target2",
+   "audio_id": "71244d7b-7a17-42f4-8c75-adcac2e492d5"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0527L03U09",
+    "seed_number": 527,
+    "lego_index": 3,
+    "position": 12,
+    "known_text": "I think she told me that funny story",
+    "target_text": "我觉得她给我讲了那个有趣的故事",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "wǒ juéde tā gěi wǒ jiǎng le nàge yǒuqù de gùshi",
+    "introduce": true,
+    "word_count": 15,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U09",
+   "slot": "known",
+   "audio_id": "bfcf4aa2-88d7-44c5-9ded-c32254a1ad52"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U09",
+   "slot": "target1",
+   "audio_id": "f5d399be-10c7-4864-a16a-b056e5c6fd3d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0527L03U09",
+   "slot": "target2",
+   "audio_id": "f05106e2-17f2-4dbb-8ad2-8af05bd408a5"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0589L01U01",
+   "set": {
+    "known_text": "I just saw that man",
+    "target_text": "我刚看到那个男人",
+    "target_text_roman": "wǒ gāng kàndào nàge nánrén"
+   },
+   "expect": {
+    "known_text": "she just arrived",
+    "target_text": "她刚到达了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U01",
+   "slot": "known",
+   "audio_id": "abb03d81-d810-4a29-93ba-414aafdf22a1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U01",
+   "slot": "target1",
+   "audio_id": "0ace7b0b-d9ea-43ba-8416-b5f2cacb9fa8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U01",
+   "slot": "target2",
+   "audio_id": "ce695c0e-d068-485b-9f79-f4277391aa1f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0589L01U02",
+   "set": {
+    "known_text": "did you just see it?",
+    "target_text": "你刚看到了吗？",
+    "target_text_roman": "nǐ gāng kàndào le ma？"
+   },
+   "expect": {
+    "known_text": "I just decided",
+    "target_text": "我刚决定了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U02",
+   "slot": "known",
+   "audio_id": "fc758996-2d42-4ede-a2c6-1841acd14c9e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U02",
+   "slot": "target1",
+   "audio_id": "fe9ad2d8-2a6b-45c8-908c-51e5b3bdb0d2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U02",
+   "slot": "target2",
+   "audio_id": "ed9dcca4-b4d9-41cb-b2c6-cc75601b4f32"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0589L01U06",
+   "set": {
+    "known_text": "she told me she just saw it",
+    "target_text": "她告诉我她刚看到了",
+    "target_text_roman": "tā gàosu wǒ tā gāng kàndào le"
+   },
+   "expect": {
+    "known_text": "she just went outside",
+    "target_text": "她刚出去了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U06",
+   "slot": "known",
+   "audio_id": "025d00e6-f272-468c-8fce-7e5b1344633f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U06",
+   "slot": "target1",
+   "audio_id": "eb4a0945-ec33-4b2c-ac8d-500a06221969"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0589L01U06",
+   "slot": "target2",
+   "audio_id": "4db59899-5e88-4bad-9bea-36bd12843e03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0623L03U05",
+   "set": {
+    "known_text": "is it coffee or tea?",
+    "target_text": "是咖啡还是茶？",
+    "target_text_roman": "shì kāfēi háishi chá？"
+   },
+   "expect": {
+    "known_text": "is she coming or not?",
+    "target_text": "她来还是不来？"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U05",
+   "slot": "known",
+   "audio_id": "44d79e9e-471d-481e-809a-744f21c0367d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U05",
+   "slot": "target1",
+   "audio_id": "8de48130-d128-43c8-8c22-8dc15058768e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U05",
+   "slot": "target2",
+   "audio_id": "865ebda4-0bc9-4c2c-b7f3-3b4d459313ae"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0623L03U06",
+   "set": {
+    "known_text": "coffee or tea?",
+    "target_text": "咖啡还是茶？",
+    "target_text_roman": "kāfēi háishi chá？"
+   },
+   "expect": {
+    "known_text": "work or play?",
+    "target_text": "工作还是玩？"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U06",
+   "slot": "known",
+   "audio_id": "2adb61ee-a649-481b-9153-23ccaba9ad69"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U06",
+   "slot": "target1",
+   "audio_id": "9edf7fc1-9aa6-4779-9eb7-56a16a2710ec"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U06",
+   "slot": "target2",
+   "audio_id": "b1a514ff-dd25-49f5-99ae-b1a1c630727a"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0623L03U07",
+    "seed_number": 623,
+    "lego_index": 3,
+    "position": 12,
+    "known_text": "what do you want, coffee or tea?",
+    "target_text": "你想要什么，咖啡还是茶？",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "nǐ xiǎng yào shénme, kāfēi háishi chá？",
+    "introduce": true,
+    "word_count": 12,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U07",
+   "slot": "known",
+   "audio_id": "6d01dd68-b4bf-4737-9873-a69b79f1a981"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U07",
+   "slot": "target1",
+   "audio_id": "c156c8c3-b293-4fb5-b077-a9e4a1490a29"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U07",
+   "slot": "target2",
+   "audio_id": "0d69463f-ce3b-4f2a-b05e-5e1406fe8927"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0623L03U08",
+    "seed_number": 623,
+    "lego_index": 3,
+    "position": 13,
+    "known_text": "does she want coffee or tea?",
+    "target_text": "她要咖啡还是茶？",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "tā yào kāfēi háishi chá？",
+    "introduce": true,
+    "word_count": 8,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U08",
+   "slot": "known",
+   "audio_id": "3d84070e-32af-46fa-bcb1-f19f4991fd5f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U08",
+   "slot": "target1",
+   "audio_id": "f74de7be-458a-49bf-9c6b-e953aeb2f0f3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U08",
+   "slot": "target2",
+   "audio_id": "82edd101-1acd-4ee3-899c-79e31baf3c71"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0624L01U01",
+   "set": {
+    "known_text": "yes, that would be great, let's go",
+    "target_text": "好的，那太好了，我们走",
+    "target_text_roman": "hǎo de, nà tài hǎo le, wǒmen zǒu"
+   },
+   "expect": {
+    "known_text": "okay, let's go",
+    "target_text": "好的，我们走"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U01",
+   "slot": "known",
+   "audio_id": "b7d8ff52-42ea-477b-84b0-0e5dd2876b43"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U01",
+   "slot": "target1",
+   "audio_id": "1ec74bf0-9007-459a-962d-4502adabcfb5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U01",
+   "slot": "target2",
+   "audio_id": "d3e9b7de-c91b-42bb-b31d-7c0abefd7434"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0624L01U03",
+   "set": {
+    "known_text": "yes, that would be great, see you tomorrow",
+    "target_text": "好的，那太好了，明天见",
+    "target_text_roman": "hǎo de, nà tài hǎo le, míngtiān jiàn"
+   },
+   "expect": {
+    "known_text": "okay, see you tomorrow",
+    "target_text": "好的，明天见"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U03",
+   "slot": "known",
+   "audio_id": "42c134ed-0cc5-4dd2-b371-cc89ff2026c2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U03",
+   "slot": "target1",
+   "audio_id": "17cd39d2-e5ae-48da-9004-06f1fd3cd6fa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U03",
+   "slot": "target2",
+   "audio_id": "9b61d1c5-e220-4d2c-8863-45134837a69d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0624L01U04",
+   "set": {
+    "known_text": "yes, that would be great, I'll try",
+    "target_text": "好的，那太好了，我试试",
+    "target_text_roman": "hǎo de, nà tài hǎo le, wǒ shìshi"
+   },
+   "expect": {
+    "known_text": "alright, I'll try",
+    "target_text": "好的，我试试"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U04",
+   "slot": "known",
+   "audio_id": "e033538a-29e0-477b-ba8b-f53860604b86"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U04",
+   "slot": "target1",
+   "audio_id": "329882b7-be41-4d55-891d-73844d3bb6fc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U04",
+   "slot": "target2",
+   "audio_id": "030dbfe5-f002-47e8-96e2-853560422696"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0624L01U07",
+    "seed_number": 624,
+    "lego_index": 1,
+    "position": 11,
+    "known_text": "yes, that would be great, I'll do it",
+    "target_text": "好的，那太好了，我来做",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "hǎo de, nà tài hǎo le, wǒ lái zuò",
+    "introduce": true,
+    "word_count": 11,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U07",
+   "slot": "known",
+   "audio_id": "0a41ff87-a682-4bca-b4dc-5c774787d633"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U07",
+   "slot": "target1",
+   "audio_id": "410f9dda-00c8-423b-a2de-c6bed3634030"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0624L01U07",
+   "slot": "target2",
+   "audio_id": "a6799bf1-21a7-40df-9d26-9915469be13c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0625L01U02",
+   "set": {
+    "known_text": "she wants to drink something",
+    "target_text": "她想喝点什么",
+    "target_text_roman": "tā xiǎng hē diǎn shénme"
+   },
+   "expect": {
+    "known_text": "eat a little",
+    "target_text": "吃一点"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U02",
+   "slot": "known",
+   "audio_id": "e274a207-8d87-41fe-994b-c835bf1c7834"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U02",
+   "slot": "target1",
+   "audio_id": "fc5cd0d0-730a-42dd-9d3e-a7f748db1458"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U02",
+   "slot": "target2",
+   "audio_id": "2bac993b-be35-40fc-8347-1b7b527a64d4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0625L01U05",
+   "set": {
+    "known_text": "he wants to drink something",
+    "target_text": "他想喝点什么",
+    "target_text_roman": "tā xiǎng hē diǎn shénme"
+   },
+   "expect": {
+    "known_text": "he ate a bit",
+    "target_text": "他吃了一点"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U05",
+   "slot": "known",
+   "audio_id": "4732b25e-6ac9-4482-b356-8626635cb9b3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U05",
+   "slot": "target1",
+   "audio_id": "310a805c-6924-4cda-bc5b-1c1a91059f97"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U05",
+   "slot": "target2",
+   "audio_id": "54ca43f3-edbf-426c-badc-1a6a1e9ff6b9"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0625L01U07",
+    "seed_number": 625,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "I need to drink something",
+    "target_text": "我需要喝点什么",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "wǒ xūyào hē diǎn shénme",
+    "introduce": true,
+    "word_count": 7,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U07",
+   "slot": "known",
+   "audio_id": "0cba6001-80d0-4508-85b7-ff3ffaadf143"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U07",
+   "slot": "target1",
+   "audio_id": "bc3543f4-2c48-446b-9bbb-0af123a06d92"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0625L01U07",
+   "slot": "target2",
+   "audio_id": "2310189a-5f3c-408e-b5f6-74ad9af2e5bc"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0627L01U02",
+   "set": {
+    "known_text": "she said your coffee is ready",
+    "target_text": "她说你的咖啡好了",
+    "target_text_roman": "tā shuō nǐ de kāfēi hǎo le"
+   },
+   "expect": {
+    "known_text": "everything is ready",
+    "target_text": "一切都好了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U02",
+   "slot": "known",
+   "audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U02",
+   "slot": "target1",
+   "audio_id": "6651a896-f56f-4851-9924-37797699c353"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U02",
+   "slot": "target2",
+   "audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0627L01U04",
+   "set": {
+    "known_text": "is your coffee ready?",
+    "target_text": "你的咖啡好了吗？",
+    "target_text_roman": "nǐ de kāfēi hǎo le ma？"
+   },
+   "expect": {
+    "known_text": "I'm all ready",
+    "target_text": "我准备好了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U04",
+   "slot": "known",
+   "audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U04",
+   "slot": "target1",
+   "audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U04",
+   "slot": "target2",
+   "audio_id": "857a379f-8338-4755-a111-cf1928771132"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0627L01U05",
+   "set": {
+    "known_text": "I think your coffee is ready",
+    "target_text": "我觉得你的咖啡好了",
+    "target_text_roman": "wǒ juéde nǐ de kāfēi hǎo le"
+   },
+   "expect": {
+    "known_text": "is it ready yet?",
+    "target_text": "好了吗？"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U05",
+   "slot": "known",
+   "audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U05",
+   "slot": "target1",
+   "audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U05",
+   "slot": "target2",
+   "audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c"
+  }
+ ],
+ "reason": "cs #321 card 7 baskets + 50% full-form (Kai YES 3 Dec 10:48Z, #310·AO plan d/1e29786c)"
+}

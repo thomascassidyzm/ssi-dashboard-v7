@@ -1,0 +1,3649 @@
+{
+ "status": 200,
+ "body": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U02",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "he knew where I was",
+     "target_text": "él sabía donde estaba",
+     "known_audio_id": "52485bf8-274e-434f-928c-91ec7fab953a",
+     "target1_audio_id": "75250336-d986-4a18-bc3e-2ff3aeb308b4",
+     "target2_audio_id": "2b19a1d2-a6c8-4fc4-ab73-a50b64a2d29f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U02",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "he knew where I was",
+     "target_text": "él sabía dónde estaba",
+     "known_audio_id": "52485bf8-274e-434f-928c-91ec7fab953a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U02",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "he knew where I was",
+     "target_text": "él sabía dónde estaba",
+     "known_audio_id": "52485bf8-274e-434f-928c-91ec7fab953a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U02",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "12050a54-b7fd-4216-8a4d-d2360704064d",
+     "known_text": "he knew where I was",
+     "target_text": "él sabía dónde estaba",
+     "known_audio_id": "52485bf8-274e-434f-928c-91ec7fab953a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U02",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "he knew where I was",
+     "target_text": "él sabía dónde estaba",
+     "known_audio_id": "52485bf8-274e-434f-928c-91ec7fab953a",
+     "target1_audio_id": "12050a54-b7fd-4216-8a4d-d2360704064d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U02",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "37f2c49f-0159-4f19-9442-01ce9492e9ce",
+     "known_text": "he knew where I was",
+     "target_text": "él sabía dónde estaba",
+     "known_audio_id": "52485bf8-274e-434f-928c-91ec7fab953a",
+     "target1_audio_id": "12050a54-b7fd-4216-8a4d-d2360704064d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "lego.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "lego_id": "S0209L03"
+    },
+    "before": {
+     "id": "415af509-1db3-425d-b066-01c74fcaad91",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": "S0209L03",
+     "known_text": "meeting as a group",
+     "target_text": "reuniéndose en grupo",
+     "known_audio_id": "bad758c7-d66c-4d39-86e2-1cb02ebcd7fa",
+     "target1_audio_id": "3ca9a59c-6fb9-4ada-9789-cf2725d6ee15",
+     "target2_audio_id": "d6651e86-c7db-416c-a1da-97d471c0829b",
+     "presentation_audio_id": "93de34ed-76dc-4af9-8bdc-71af50c71a44"
+    },
+    "after": {
+     "id": "415af509-1db3-425d-b066-01c74fcaad91",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": "S0209L03",
+     "known_text": "meeting as a group",
+     "target_text": "reuniéndose como grupo",
+     "known_audio_id": "bad758c7-d66c-4d39-86e2-1cb02ebcd7fa",
+     "target1_audio_id": "26d7efa9-19cc-4afd-8293-b96f4e36df41",
+     "target2_audio_id": "5166f706-f494-4173-bd8c-d5519681ff48",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "lego_id": "S0209L03"
+    },
+    "before": {
+     "id": "415af509-1db3-425d-b066-01c74fcaad91",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": "S0209L03",
+     "target1_audio_id": "26d7efa9-19cc-4afd-8293-b96f4e36df41",
+     "known_text": "meeting as a group",
+     "target_text": "reuniéndose como grupo",
+     "known_audio_id": "bad758c7-d66c-4d39-86e2-1cb02ebcd7fa",
+     "target2_audio_id": "5166f706-f494-4173-bd8c-d5519681ff48",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "415af509-1db3-425d-b066-01c74fcaad91",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": "S0209L03",
+     "target1_audio_id": "26d7efa9-19cc-4afd-8293-b96f4e36df41",
+     "known_text": "meeting as a group",
+     "target_text": "reuniéndose como grupo",
+     "known_audio_id": "bad758c7-d66c-4d39-86e2-1cb02ebcd7fa",
+     "target2_audio_id": "5166f706-f494-4173-bd8c-d5519681ff48",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "lego_id": "S0209L03"
+    },
+    "before": {
+     "id": "415af509-1db3-425d-b066-01c74fcaad91",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": "S0209L03",
+     "target2_audio_id": "5166f706-f494-4173-bd8c-d5519681ff48",
+     "known_text": "meeting as a group",
+     "target_text": "reuniéndose como grupo",
+     "known_audio_id": "bad758c7-d66c-4d39-86e2-1cb02ebcd7fa",
+     "target1_audio_id": "26d7efa9-19cc-4afd-8293-b96f4e36df41",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "415af509-1db3-425d-b066-01c74fcaad91",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": "S0209L03",
+     "target2_audio_id": "5166f706-f494-4173-bd8c-d5519681ff48",
+     "known_text": "meeting as a group",
+     "target_text": "reuniéndose como grupo",
+     "known_audio_id": "bad758c7-d66c-4d39-86e2-1cb02ebcd7fa",
+     "target1_audio_id": "26d7efa9-19cc-4afd-8293-b96f4e36df41",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0209L03U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0209L03U01",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "meeting more time would be more useful",
+     "target_text": "reuniéndose más tiempo sería más útil",
+     "known_audio_id": "14045229-4f2d-4444-9aab-7faa20810c25",
+     "target1_audio_id": "e662ccb4-5220-4f20-a9bf-1d56149e71bc",
+     "target2_audio_id": "0eba3587-0e7f-4edd-890a-fb15fcf15469",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0209L03U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0209L03U02",
+     "seed_number": 209,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "meeting in the office is what they want",
+     "target_text": "reuniéndose en la oficina es lo que quieren",
+     "known_audio_id": "f700cbe0-c1f7-4371-8408-78ba9392e233",
+     "target1_audio_id": "4a79604b-6aa7-4d4e-b29e-8f16f769f505",
+     "target2_audio_id": "d7469e25-04b5-4655-922c-71f723a249c1",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0233L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0233L01U04",
+     "seed_number": 233,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he knows the answer",
+     "target_text": "conoce la respuesta",
+     "known_audio_id": "561aa994-b3de-44b3-875c-d88b77847700",
+     "target1_audio_id": "4c036050-8ddd-4ad9-80e0-55672a6743ae",
+     "target2_audio_id": "75c32db1-3f68-45dc-8d83-3785a0ee25e9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0233L01U07"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0233L01U07",
+     "seed_number": 233,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she knows the answer to the question",
+     "target_text": "conoce la respuesta a la pregunta",
+     "known_audio_id": "54b9f6e0-e2c3-4d9b-b514-53a8f32b1bbe",
+     "target1_audio_id": "8d14bbca-1b8e-4ebe-9347-fea64afb39c2",
+     "target2_audio_id": "819ed3e1-7312-4f49-a031-18e8e66bf825",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0233L01U06"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0233L01U06",
+     "seed_number": 233,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she knows the restaurant",
+     "target_text": "conoce ese restaurante",
+     "known_audio_id": "1c4e71bf-5463-42e1-a842-3cf90606c7ec",
+     "target1_audio_id": "e2e8b315-ec2a-4308-92dd-5ab7ccf9bfaa",
+     "target2_audio_id": "a232804a-00f0-4032-85ee-98a0763ca175",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0233L01U06",
+     "seed_number": 233,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she knows that restaurant",
+     "target_text": "conoce ese restaurante",
+     "known_audio_id": "a85a2f87-8d1a-4497-bd71-4581fce81d48",
+     "target1_audio_id": "e2e8b315-ec2a-4308-92dd-5ab7ccf9bfaa",
+     "target2_audio_id": "a232804a-00f0-4032-85ee-98a0763ca175",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0233L01U06"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0233L01U06",
+     "seed_number": 233,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a85a2f87-8d1a-4497-bd71-4581fce81d48",
+     "known_text": "she knows that restaurant",
+     "target_text": "conoce ese restaurante",
+     "target1_audio_id": "e2e8b315-ec2a-4308-92dd-5ab7ccf9bfaa",
+     "target2_audio_id": "a232804a-00f0-4032-85ee-98a0763ca175",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0233L01U06",
+     "seed_number": 233,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a85a2f87-8d1a-4497-bd71-4581fce81d48",
+     "known_text": "she knows that restaurant",
+     "target_text": "conoce ese restaurante",
+     "target1_audio_id": "e2e8b315-ec2a-4308-92dd-5ab7ccf9bfaa",
+     "target2_audio_id": "a232804a-00f0-4032-85ee-98a0763ca175",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "lego.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "lego_id": "S0277L02"
+    },
+    "before": {
+     "id": "bd271f90-21ba-4b8d-8ce9-035891b12404",
+     "seed_number": 277,
+     "lego_index": 2,
+     "lego_id": "S0277L02",
+     "known_text": "early next week",
+     "target_text": "a principios de la próxima semana",
+     "known_audio_id": "1e6ff6e8-04ae-4d0d-9fc6-d8b3e236cefd",
+     "target1_audio_id": "f5078af2-5683-42a8-98be-dc357b83c6bf",
+     "target2_audio_id": "d398e856-3f06-4818-869c-f429ad7c2ea9",
+     "presentation_audio_id": "c846e1ea-e36a-490e-9c62-d0c4ee7e4d5d"
+    },
+    "after": {
+     "id": "bd271f90-21ba-4b8d-8ce9-035891b12404",
+     "seed_number": 277,
+     "lego_index": 2,
+     "lego_id": "S0277L02",
+     "known_text": "early next week",
+     "target_text": "a principios de la semana que viene",
+     "known_audio_id": "1e6ff6e8-04ae-4d0d-9fc6-d8b3e236cefd",
+     "target1_audio_id": "0b4945fb-7b8b-4bf1-9acf-1af316bc3c36",
+     "target2_audio_id": "b8ddec32-70cb-4d39-8b4c-fcdd7a6d39a6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "lego_id": "S0277L02"
+    },
+    "before": {
+     "id": "bd271f90-21ba-4b8d-8ce9-035891b12404",
+     "seed_number": 277,
+     "lego_index": 2,
+     "lego_id": "S0277L02",
+     "target1_audio_id": "0b4945fb-7b8b-4bf1-9acf-1af316bc3c36",
+     "known_text": "early next week",
+     "target_text": "a principios de la semana que viene",
+     "known_audio_id": "1e6ff6e8-04ae-4d0d-9fc6-d8b3e236cefd",
+     "target2_audio_id": "b8ddec32-70cb-4d39-8b4c-fcdd7a6d39a6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "bd271f90-21ba-4b8d-8ce9-035891b12404",
+     "seed_number": 277,
+     "lego_index": 2,
+     "lego_id": "S0277L02",
+     "target1_audio_id": "0b4945fb-7b8b-4bf1-9acf-1af316bc3c36",
+     "known_text": "early next week",
+     "target_text": "a principios de la semana que viene",
+     "known_audio_id": "1e6ff6e8-04ae-4d0d-9fc6-d8b3e236cefd",
+     "target2_audio_id": "b8ddec32-70cb-4d39-8b4c-fcdd7a6d39a6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "lego_id": "S0277L02"
+    },
+    "before": {
+     "id": "bd271f90-21ba-4b8d-8ce9-035891b12404",
+     "seed_number": 277,
+     "lego_index": 2,
+     "lego_id": "S0277L02",
+     "target2_audio_id": "b8ddec32-70cb-4d39-8b4c-fcdd7a6d39a6",
+     "known_text": "early next week",
+     "target_text": "a principios de la semana que viene",
+     "known_audio_id": "1e6ff6e8-04ae-4d0d-9fc6-d8b3e236cefd",
+     "target1_audio_id": "0b4945fb-7b8b-4bf1-9acf-1af316bc3c36",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "bd271f90-21ba-4b8d-8ce9-035891b12404",
+     "seed_number": 277,
+     "lego_index": 2,
+     "lego_id": "S0277L02",
+     "target2_audio_id": "b8ddec32-70cb-4d39-8b4c-fcdd7a6d39a6",
+     "known_text": "early next week",
+     "target_text": "a principios de la semana que viene",
+     "known_audio_id": "1e6ff6e8-04ae-4d0d-9fc6-d8b3e236cefd",
+     "target1_audio_id": "0b4945fb-7b8b-4bf1-9acf-1af316bc3c36",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 15,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0277L02U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0277L02U04",
+     "seed_number": 277,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the work was at the beginning of last week",
+     "target_text": "el trabajo era a principios de la semana pasada",
+     "known_audio_id": "cf637749-fefc-4c61-9f80-2462c3600a5f",
+     "target1_audio_id": "8aa44b3b-e64e-40dc-8f35-60fbcdd1a928",
+     "target2_audio_id": "9b0edc8c-2f10-46df-a179-3d28f65b4c8b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "phrase.insert",
+    "key": {
+     "id": "spa_mx_for_eng:S0074L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "spa_mx_for_eng:S0074L01U09",
+     "seed_number": 74,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "thank you very much for helping",
+     "target_text": "muchas gracias por ayudar",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0074L01U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0074L01U09",
+     "seed_number": 74,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "thank you very much for helping",
+     "target_text": "muchas gracias por ayudar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0074L01U09",
+     "seed_number": 74,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3f9ecb8f-97de-43dc-954e-9c68ebc37a22",
+     "known_text": "thank you very much for helping",
+     "target_text": "muchas gracias por ayudar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0074L01U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0074L01U09",
+     "seed_number": 74,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "thank you very much for helping",
+     "target_text": "muchas gracias por ayudar",
+     "known_audio_id": "3f9ecb8f-97de-43dc-954e-9c68ebc37a22",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0074L01U09",
+     "seed_number": 74,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "ac27a6b8-4b03-4d6a-a997-73569be98ce6",
+     "known_text": "thank you very much for helping",
+     "target_text": "muchas gracias por ayudar",
+     "known_audio_id": "3f9ecb8f-97de-43dc-954e-9c68ebc37a22",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0074L01U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0074L01U09",
+     "seed_number": 74,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "thank you very much for helping",
+     "target_text": "muchas gracias por ayudar",
+     "known_audio_id": "3f9ecb8f-97de-43dc-954e-9c68ebc37a22",
+     "target1_audio_id": "ac27a6b8-4b03-4d6a-a997-73569be98ce6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0074L01U09",
+     "seed_number": 74,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "f5c03e70-8f1d-4aa3-9796-628e824acb93",
+     "known_text": "thank you very much for helping",
+     "target_text": "muchas gracias por ayudar",
+     "known_audio_id": "3f9ecb8f-97de-43dc-954e-9c68ebc37a22",
+     "target1_audio_id": "ac27a6b8-4b03-4d6a-a997-73569be98ce6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U01",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "where I want to be",
+     "target_text": "donde quiero estar",
+     "known_audio_id": "52303e7a-e327-4844-8a30-c190000a7f4d",
+     "target1_audio_id": "d4a351f3-de0d-4055-8104-7960b88fcb6a",
+     "target2_audio_id": "291232c0-ee59-42e4-baef-6bcdc44d7ac6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U01",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "where my friend wants to be",
+     "target_text": "donde mi amigo quiere estar",
+     "known_audio_id": "0a9bb3fc-ae8d-4141-9ff2-983e052c42b7",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U01",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0a9bb3fc-ae8d-4141-9ff2-983e052c42b7",
+     "known_text": "where my friend wants to be",
+     "target_text": "donde mi amigo quiere estar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U01",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0a9bb3fc-ae8d-4141-9ff2-983e052c42b7",
+     "known_text": "where my friend wants to be",
+     "target_text": "donde mi amigo quiere estar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U01",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "where my friend wants to be",
+     "target_text": "donde mi amigo quiere estar",
+     "known_audio_id": "0a9bb3fc-ae8d-4141-9ff2-983e052c42b7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U01",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "76082532-c5f5-49b4-a18e-de894dbea034",
+     "known_text": "where my friend wants to be",
+     "target_text": "donde mi amigo quiere estar",
+     "known_audio_id": "0a9bb3fc-ae8d-4141-9ff2-983e052c42b7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U01",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "where my friend wants to be",
+     "target_text": "donde mi amigo quiere estar",
+     "known_audio_id": "0a9bb3fc-ae8d-4141-9ff2-983e052c42b7",
+     "target1_audio_id": "76082532-c5f5-49b4-a18e-de894dbea034",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U01",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "8e24cbc2-60f8-4db7-b367-7b37f48a8f82",
+     "known_text": "where my friend wants to be",
+     "target_text": "donde mi amigo quiere estar",
+     "known_audio_id": "0a9bb3fc-ae8d-4141-9ff2-983e052c42b7",
+     "target1_audio_id": "76082532-c5f5-49b4-a18e-de894dbea034",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U03",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "where we were talking",
+     "target_text": "donde estábamos hablando",
+     "known_audio_id": "abf10d30-6f6e-4c63-875d-ca7328d50f6a",
+     "target1_audio_id": "522c4ad1-8500-4b01-8e85-1cfad3878194",
+     "target2_audio_id": "a74aa292-1409-4f6a-82d8-1b3708540474",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U03",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "where my friend was talking",
+     "target_text": "donde mi amigo estaba hablando",
+     "known_audio_id": "9e9f2130-e5b4-4f45-854d-2b7929490040",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U03",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "9e9f2130-e5b4-4f45-854d-2b7929490040",
+     "known_text": "where my friend was talking",
+     "target_text": "donde mi amigo estaba hablando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U03",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "9e9f2130-e5b4-4f45-854d-2b7929490040",
+     "known_text": "where my friend was talking",
+     "target_text": "donde mi amigo estaba hablando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U03",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "where my friend was talking",
+     "target_text": "donde mi amigo estaba hablando",
+     "known_audio_id": "9e9f2130-e5b4-4f45-854d-2b7929490040",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U03",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "702e5f23-a4de-4596-b872-000ebaaf9d02",
+     "known_text": "where my friend was talking",
+     "target_text": "donde mi amigo estaba hablando",
+     "known_audio_id": "9e9f2130-e5b4-4f45-854d-2b7929490040",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U03",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "where my friend was talking",
+     "target_text": "donde mi amigo estaba hablando",
+     "known_audio_id": "9e9f2130-e5b4-4f45-854d-2b7929490040",
+     "target1_audio_id": "702e5f23-a4de-4596-b872-000ebaaf9d02",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U03",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "bf5126fd-8931-4f21-ba85-c5f1358a0d7e",
+     "known_text": "where my friend was talking",
+     "target_text": "donde mi amigo estaba hablando",
+     "known_audio_id": "9e9f2130-e5b4-4f45-854d-2b7929490040",
+     "target1_audio_id": "702e5f23-a4de-4596-b872-000ebaaf9d02",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U05",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "of course this is where you can work",
+     "target_text": "claro que aquí es donde puedes trabajar",
+     "known_audio_id": "6d510a1d-9f31-46b4-bae6-adec2f1d8631",
+     "target1_audio_id": "f5dc1d1b-781e-4c6e-bfb3-a4c197926166",
+     "target2_audio_id": "e2279f36-de19-4730-84b5-7242c3d7eb8b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U05",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "of course this is where my friend wants to work",
+     "target_text": "claro que aquí es donde mi amigo quiere trabajar",
+     "known_audio_id": "a6af5a45-4ce0-41fb-a76b-40e386988077",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U05",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "a6af5a45-4ce0-41fb-a76b-40e386988077",
+     "known_text": "of course this is where my friend wants to work",
+     "target_text": "claro que aquí es donde mi amigo quiere trabajar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U05",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "a6af5a45-4ce0-41fb-a76b-40e386988077",
+     "known_text": "of course this is where my friend wants to work",
+     "target_text": "claro que aquí es donde mi amigo quiere trabajar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U05",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "of course this is where my friend wants to work",
+     "target_text": "claro que aquí es donde mi amigo quiere trabajar",
+     "known_audio_id": "a6af5a45-4ce0-41fb-a76b-40e386988077",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U05",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "53dd3604-2d86-42f7-a2f3-4a6a426432ca",
+     "known_text": "of course this is where my friend wants to work",
+     "target_text": "claro que aquí es donde mi amigo quiere trabajar",
+     "known_audio_id": "a6af5a45-4ce0-41fb-a76b-40e386988077",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U05",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "of course this is where my friend wants to work",
+     "target_text": "claro que aquí es donde mi amigo quiere trabajar",
+     "known_audio_id": "a6af5a45-4ce0-41fb-a76b-40e386988077",
+     "target1_audio_id": "53dd3604-2d86-42f7-a2f3-4a6a426432ca",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U05",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "587677bd-9660-4b15-b0c4-810610a433f4",
+     "known_text": "of course this is where my friend wants to work",
+     "target_text": "claro que aquí es donde mi amigo quiere trabajar",
+     "known_audio_id": "a6af5a45-4ce0-41fb-a76b-40e386988077",
+     "target1_audio_id": "53dd3604-2d86-42f7-a2f3-4a6a426432ca",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U07"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U07",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think this is where we should talk more often",
+     "target_text": "creo que aquí es donde tenemos que hablar más a menudo",
+     "known_audio_id": "4b5f6bc0-ba42-4c59-8102-2e01722853f5",
+     "target1_audio_id": "150da952-bcf3-4716-a3a3-0af6dd0c1441",
+     "target2_audio_id": "136064b9-2956-461f-9948-7b0b923226e8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U07",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think this is where my friend wants to be",
+     "target_text": "creo que aquí es donde mi amigo quiere estar",
+     "known_audio_id": "488a8341-cb27-403d-ad04-089281683deb",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U07"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U07",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "488a8341-cb27-403d-ad04-089281683deb",
+     "known_text": "I think this is where my friend wants to be",
+     "target_text": "creo que aquí es donde mi amigo quiere estar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U07",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "488a8341-cb27-403d-ad04-089281683deb",
+     "known_text": "I think this is where my friend wants to be",
+     "target_text": "creo que aquí es donde mi amigo quiere estar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U07"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U07",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I think this is where my friend wants to be",
+     "target_text": "creo que aquí es donde mi amigo quiere estar",
+     "known_audio_id": "488a8341-cb27-403d-ad04-089281683deb",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U07",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "8bed3688-5a57-49d6-9c04-9456e3f3b55e",
+     "known_text": "I think this is where my friend wants to be",
+     "target_text": "creo que aquí es donde mi amigo quiere estar",
+     "known_audio_id": "488a8341-cb27-403d-ad04-089281683deb",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U07"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U07",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I think this is where my friend wants to be",
+     "target_text": "creo que aquí es donde mi amigo quiere estar",
+     "known_audio_id": "488a8341-cb27-403d-ad04-089281683deb",
+     "target1_audio_id": "8bed3688-5a57-49d6-9c04-9456e3f3b55e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U07",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "f752f782-17ff-4c34-880a-57722ef871e2",
+     "known_text": "I think this is where my friend wants to be",
+     "target_text": "creo que aquí es donde mi amigo quiere estar",
+     "known_audio_id": "488a8341-cb27-403d-ad04-089281683deb",
+     "target1_audio_id": "8bed3688-5a57-49d6-9c04-9456e3f3b55e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "phrase.insert",
+    "key": {
+     "id": "spa_mx_for_eng:S0138L02U08"
+    },
+    "before": null,
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U08",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "this is where my friend is going to be",
+     "target_text": "aquí es donde mi amigo va a estar",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U08"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U08",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "this is where my friend is going to be",
+     "target_text": "aquí es donde mi amigo va a estar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U08",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "163fe141-477b-4bb8-b459-3813e68b1959",
+     "known_text": "this is where my friend is going to be",
+     "target_text": "aquí es donde mi amigo va a estar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U08"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U08",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "this is where my friend is going to be",
+     "target_text": "aquí es donde mi amigo va a estar",
+     "known_audio_id": "163fe141-477b-4bb8-b459-3813e68b1959",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U08",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "f1955ed9-2841-4f5f-946a-ccb18a7ccaac",
+     "known_text": "this is where my friend is going to be",
+     "target_text": "aquí es donde mi amigo va a estar",
+     "known_audio_id": "163fe141-477b-4bb8-b459-3813e68b1959",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U08"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U08",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "this is where my friend is going to be",
+     "target_text": "aquí es donde mi amigo va a estar",
+     "known_audio_id": "163fe141-477b-4bb8-b459-3813e68b1959",
+     "target1_audio_id": "f1955ed9-2841-4f5f-946a-ccb18a7ccaac",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U08",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "e1830500-84df-4835-8166-4f9b1a5959d3",
+     "known_text": "this is where my friend is going to be",
+     "target_text": "aquí es donde mi amigo va a estar",
+     "known_audio_id": "163fe141-477b-4bb8-b459-3813e68b1959",
+     "target1_audio_id": "f1955ed9-2841-4f5f-946a-ccb18a7ccaac",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "phrase.insert",
+    "key": {
+     "id": "spa_mx_for_eng:S0138L02U09"
+    },
+    "before": null,
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U09",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "this is where my friend wants to talk",
+     "target_text": "aquí es donde mi amigo quiere hablar",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U09",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "this is where my friend wants to talk",
+     "target_text": "aquí es donde mi amigo quiere hablar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U09",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1216df62-bdc0-4593-9063-1a95eacd5e96",
+     "known_text": "this is where my friend wants to talk",
+     "target_text": "aquí es donde mi amigo quiere hablar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U09",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "this is where my friend wants to talk",
+     "target_text": "aquí es donde mi amigo quiere hablar",
+     "known_audio_id": "1216df62-bdc0-4593-9063-1a95eacd5e96",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U09",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "dc6a5da3-3ead-4e0c-ac1a-ab9daf5c03d0",
+     "known_text": "this is where my friend wants to talk",
+     "target_text": "aquí es donde mi amigo quiere hablar",
+     "known_audio_id": "1216df62-bdc0-4593-9063-1a95eacd5e96",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0138L02U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0138L02U09",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "this is where my friend wants to talk",
+     "target_text": "aquí es donde mi amigo quiere hablar",
+     "known_audio_id": "1216df62-bdc0-4593-9063-1a95eacd5e96",
+     "target1_audio_id": "dc6a5da3-3ead-4e0c-ac1a-ab9daf5c03d0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0138L02U09",
+     "seed_number": 138,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "fc31be29-1d19-49ab-8ec2-6c7a77bd2a65",
+     "known_text": "this is where my friend wants to talk",
+     "target_text": "aquí es donde mi amigo quiere hablar",
+     "known_audio_id": "1216df62-bdc0-4593-9063-1a95eacd5e96",
+     "target1_audio_id": "dc6a5da3-3ead-4e0c-ac1a-ab9daf5c03d0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U02",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you want me to help you later",
+     "target_text": "quieres que te ayude más tarde",
+     "known_audio_id": "ad87a7db-f43f-4ce5-9ede-26b16a6f5df4",
+     "target1_audio_id": "0a473216-fccb-464d-b8d5-5a49fb155538",
+     "target2_audio_id": "f761f1a2-9e48-4130-8c54-4cf7c7cd5691",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U02",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you want me to help you look for it later",
+     "target_text": "quieres que te ayude a buscarlo más tarde",
+     "known_audio_id": "8df679a8-5aed-4afa-8990-657b1c56b247",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U02",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8df679a8-5aed-4afa-8990-657b1c56b247",
+     "known_text": "you want me to help you look for it later",
+     "target_text": "quieres que te ayude a buscarlo más tarde",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U02",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8df679a8-5aed-4afa-8990-657b1c56b247",
+     "known_text": "you want me to help you look for it later",
+     "target_text": "quieres que te ayude a buscarlo más tarde",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 46,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U02",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "you want me to help you look for it later",
+     "target_text": "quieres que te ayude a buscarlo más tarde",
+     "known_audio_id": "8df679a8-5aed-4afa-8990-657b1c56b247",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U02",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "2a84c136-4cd4-4d5f-8d0b-b007ff655612",
+     "known_text": "you want me to help you look for it later",
+     "target_text": "quieres que te ayude a buscarlo más tarde",
+     "known_audio_id": "8df679a8-5aed-4afa-8990-657b1c56b247",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U02",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "you want me to help you look for it later",
+     "target_text": "quieres que te ayude a buscarlo más tarde",
+     "known_audio_id": "8df679a8-5aed-4afa-8990-657b1c56b247",
+     "target1_audio_id": "2a84c136-4cd4-4d5f-8d0b-b007ff655612",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U02",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "3423d36c-cf30-4c2c-a630-7b7b8a941e73",
+     "known_text": "you want me to help you look for it later",
+     "target_text": "quieres que te ayude a buscarlo más tarde",
+     "known_audio_id": "8df679a8-5aed-4afa-8990-657b1c56b247",
+     "target1_audio_id": "2a84c136-4cd4-4d5f-8d0b-b007ff655612",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U04",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I will be able to come so that I help you on Sunday",
+     "target_text": "podré venir para que te ayude el domingo",
+     "known_audio_id": "da6418fd-04b9-43cc-8056-9d779cc7d653",
+     "target1_audio_id": "031e3e1c-3c1a-45c9-b476-9e251046517b",
+     "target2_audio_id": "22a197a9-b93a-4f74-91f4-a5d8cfdd4750",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U04",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I will be able to come so that I help you look for it on Sunday",
+     "target_text": "podré venir para que te ayude a buscarlo el domingo",
+     "known_audio_id": "54da9fb7-0275-4dc7-a464-553a2c36ceb8",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U04",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "54da9fb7-0275-4dc7-a464-553a2c36ceb8",
+     "known_text": "I will be able to come so that I help you look for it on Sunday",
+     "target_text": "podré venir para que te ayude a buscarlo el domingo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U04",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "54da9fb7-0275-4dc7-a464-553a2c36ceb8",
+     "known_text": "I will be able to come so that I help you look for it on Sunday",
+     "target_text": "podré venir para que te ayude a buscarlo el domingo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 50,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U04",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I will be able to come so that I help you look for it on Sunday",
+     "target_text": "podré venir para que te ayude a buscarlo el domingo",
+     "known_audio_id": "54da9fb7-0275-4dc7-a464-553a2c36ceb8",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U04",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "8a85487b-c377-4cbf-8bd6-1ed3fa7ac0d8",
+     "known_text": "I will be able to come so that I help you look for it on Sunday",
+     "target_text": "podré venir para que te ayude a buscarlo el domingo",
+     "known_audio_id": "54da9fb7-0275-4dc7-a464-553a2c36ceb8",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U04",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I will be able to come so that I help you look for it on Sunday",
+     "target_text": "podré venir para que te ayude a buscarlo el domingo",
+     "known_audio_id": "54da9fb7-0275-4dc7-a464-553a2c36ceb8",
+     "target1_audio_id": "8a85487b-c377-4cbf-8bd6-1ed3fa7ac0d8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U04",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "cba22b6a-c4e9-4173-9d8f-f82a76c6c585",
+     "known_text": "I will be able to come so that I help you look for it on Sunday",
+     "target_text": "podré venir para que te ayude a buscarlo el domingo",
+     "known_audio_id": "54da9fb7-0275-4dc7-a464-553a2c36ceb8",
+     "target1_audio_id": "8a85487b-c377-4cbf-8bd6-1ed3fa7ac0d8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U05",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you want me to help you tomorrow morning?",
+     "target_text": "¿quieres que te ayude mañana por la mañana?",
+     "known_audio_id": "e515ce10-3f28-43fb-9597-ec9929cf8b28",
+     "target1_audio_id": "c8bad616-1259-4204-8863-98b38c90ed1f",
+     "target2_audio_id": "ba055146-8bbb-469f-ba4b-750769a51486",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U05",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you want me to help you look for it tomorrow morning?",
+     "target_text": "¿quieres que te ayude a buscarlo mañana por la mañana?",
+     "known_audio_id": "3b5244b1-e9f1-43ca-a002-1a7bd4711c3a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U05",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3b5244b1-e9f1-43ca-a002-1a7bd4711c3a",
+     "known_text": "do you want me to help you look for it tomorrow morning?",
+     "target_text": "¿quieres que te ayude a buscarlo mañana por la mañana?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U05",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3b5244b1-e9f1-43ca-a002-1a7bd4711c3a",
+     "known_text": "do you want me to help you look for it tomorrow morning?",
+     "target_text": "¿quieres que te ayude a buscarlo mañana por la mañana?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 54,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U05",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "do you want me to help you look for it tomorrow morning?",
+     "target_text": "¿quieres que te ayude a buscarlo mañana por la mañana?",
+     "known_audio_id": "3b5244b1-e9f1-43ca-a002-1a7bd4711c3a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U05",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "4bf936fb-0b6a-4759-b45e-34e76b8c90d0",
+     "known_text": "do you want me to help you look for it tomorrow morning?",
+     "target_text": "¿quieres que te ayude a buscarlo mañana por la mañana?",
+     "known_audio_id": "3b5244b1-e9f1-43ca-a002-1a7bd4711c3a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U05",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "do you want me to help you look for it tomorrow morning?",
+     "target_text": "¿quieres que te ayude a buscarlo mañana por la mañana?",
+     "known_audio_id": "3b5244b1-e9f1-43ca-a002-1a7bd4711c3a",
+     "target1_audio_id": "4bf936fb-0b6a-4759-b45e-34e76b8c90d0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U05",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "ea257e9b-3aad-4610-8236-a346b1c222bc",
+     "known_text": "do you want me to help you look for it tomorrow morning?",
+     "target_text": "¿quieres que te ayude a buscarlo mañana por la mañana?",
+     "known_audio_id": "3b5244b1-e9f1-43ca-a002-1a7bd4711c3a",
+     "target1_audio_id": "4bf936fb-0b6a-4759-b45e-34e76b8c90d0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U06"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U06",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "so that I help you I need to know what you need",
+     "target_text": "para que te ayude necesito saber qué necesitas",
+     "known_audio_id": "cd75ce75-21d2-474a-87d4-cd3eade308e3",
+     "target1_audio_id": "47f67594-003c-4cf1-9df4-fd2e1a4ff8cd",
+     "target2_audio_id": "315bc5f3-1773-4a61-b242-a40d90612ced",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U06",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I do not want him to help look for it",
+     "target_text": "no quiero que ayude a buscarlo",
+     "known_audio_id": "97528bf1-7f17-4c78-a825-67bf74dc1fb0",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U06"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U06",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "97528bf1-7f17-4c78-a825-67bf74dc1fb0",
+     "known_text": "I do not want him to help look for it",
+     "target_text": "no quiero que ayude a buscarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U06",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "97528bf1-7f17-4c78-a825-67bf74dc1fb0",
+     "known_text": "I do not want him to help look for it",
+     "target_text": "no quiero que ayude a buscarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U06"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U06",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I do not want him to help look for it",
+     "target_text": "no quiero que ayude a buscarlo",
+     "known_audio_id": "97528bf1-7f17-4c78-a825-67bf74dc1fb0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U06",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "477c91db-d2e4-4bac-a457-0f890b63d2b0",
+     "known_text": "I do not want him to help look for it",
+     "target_text": "no quiero que ayude a buscarlo",
+     "known_audio_id": "97528bf1-7f17-4c78-a825-67bf74dc1fb0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U06"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U06",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I do not want him to help look for it",
+     "target_text": "no quiero que ayude a buscarlo",
+     "known_audio_id": "97528bf1-7f17-4c78-a825-67bf74dc1fb0",
+     "target1_audio_id": "477c91db-d2e4-4bac-a457-0f890b63d2b0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U06",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "0da8891b-b597-48be-a9dc-e79d0034e48e",
+     "known_text": "I do not want him to help look for it",
+     "target_text": "no quiero que ayude a buscarlo",
+     "known_audio_id": "97528bf1-7f17-4c78-a825-67bf74dc1fb0",
+     "target1_audio_id": "477c91db-d2e4-4bac-a457-0f890b63d2b0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "phrase.insert",
+    "key": {
+     "id": "spa_mx_for_eng:S0171L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U08",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "so that I help you look for it",
+     "target_text": "para que te ayude a buscarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U08"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U08",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "so that I help you look for it",
+     "target_text": "para que te ayude a buscarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U08",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "edec817e-95d1-409c-b47e-12f6e0727485",
+     "known_text": "so that I help you look for it",
+     "target_text": "para que te ayude a buscarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U08"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U08",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "so that I help you look for it",
+     "target_text": "para que te ayude a buscarlo",
+     "known_audio_id": "edec817e-95d1-409c-b47e-12f6e0727485",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U08",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "32a24382-79e0-4411-bcdd-6364ae8840cd",
+     "known_text": "so that I help you look for it",
+     "target_text": "para que te ayude a buscarlo",
+     "known_audio_id": "edec817e-95d1-409c-b47e-12f6e0727485",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U08"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U08",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "so that I help you look for it",
+     "target_text": "para que te ayude a buscarlo",
+     "known_audio_id": "edec817e-95d1-409c-b47e-12f6e0727485",
+     "target1_audio_id": "32a24382-79e0-4411-bcdd-6364ae8840cd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U08",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "8947d049-c460-4c3e-b3f0-bd628f4f342a",
+     "known_text": "so that I help you look for it",
+     "target_text": "para que te ayude a buscarlo",
+     "known_audio_id": "edec817e-95d1-409c-b47e-12f6e0727485",
+     "target1_audio_id": "32a24382-79e0-4411-bcdd-6364ae8840cd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "phrase.insert",
+    "key": {
+     "id": "spa_mx_for_eng:S0171L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U09",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she wants me to help you look for it",
+     "target_text": "quiere que te ayude a buscarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U09",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she wants me to help you look for it",
+     "target_text": "quiere que te ayude a buscarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U09",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a93a9d3b-da1b-44e3-9743-87689c0fdc4b",
+     "known_text": "she wants me to help you look for it",
+     "target_text": "quiere que te ayude a buscarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U09",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she wants me to help you look for it",
+     "target_text": "quiere que te ayude a buscarlo",
+     "known_audio_id": "a93a9d3b-da1b-44e3-9743-87689c0fdc4b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U09",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "c2cc813f-eacc-4daf-8b55-470e16fc0d31",
+     "known_text": "she wants me to help you look for it",
+     "target_text": "quiere que te ayude a buscarlo",
+     "known_audio_id": "a93a9d3b-da1b-44e3-9743-87689c0fdc4b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0171L01U09"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0171L01U09",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she wants me to help you look for it",
+     "target_text": "quiere que te ayude a buscarlo",
+     "known_audio_id": "a93a9d3b-da1b-44e3-9743-87689c0fdc4b",
+     "target1_audio_id": "c2cc813f-eacc-4daf-8b55-470e16fc0d31",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0171L01U09",
+     "seed_number": 171,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "295257a8-cd7b-4749-8092-4c405c863441",
+     "known_text": "she wants me to help you look for it",
+     "target_text": "quiere que te ayude a buscarlo",
+     "known_audio_id": "a93a9d3b-da1b-44e3-9743-87689c0fdc4b",
+     "target1_audio_id": "c2cc813f-eacc-4daf-8b55-470e16fc0d31",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U01",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "my friend was there yesterday",
+     "target_text": "mi amigo estaba ahí ayer",
+     "known_audio_id": "bc6d85b7-0c15-4c76-b7e8-deae7aa9fbd3",
+     "target1_audio_id": "f496abb1-4333-4e4f-8c2e-d20f67e3338b",
+     "target2_audio_id": "aec8b51f-5db6-4a50-9f76-4f684dc3e47a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U01",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "nobody was sure of that",
+     "target_text": "nadie estaba seguro de eso",
+     "known_audio_id": "524b8a92-98c2-4427-886a-b3b92b8ce09e",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U01",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "524b8a92-98c2-4427-886a-b3b92b8ce09e",
+     "known_text": "nobody was sure of that",
+     "target_text": "nadie estaba seguro de eso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U01",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "524b8a92-98c2-4427-886a-b3b92b8ce09e",
+     "known_text": "nobody was sure of that",
+     "target_text": "nadie estaba seguro de eso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U01",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "nobody was sure of that",
+     "target_text": "nadie estaba seguro de eso",
+     "known_audio_id": "524b8a92-98c2-4427-886a-b3b92b8ce09e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U01",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "fd230686-30c9-4f2b-9214-347eb6835b99",
+     "known_text": "nobody was sure of that",
+     "target_text": "nadie estaba seguro de eso",
+     "known_audio_id": "524b8a92-98c2-4427-886a-b3b92b8ce09e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U01",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "nobody was sure of that",
+     "target_text": "nadie estaba seguro de eso",
+     "known_audio_id": "524b8a92-98c2-4427-886a-b3b92b8ce09e",
+     "target1_audio_id": "fd230686-30c9-4f2b-9214-347eb6835b99",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U01",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "d607a516-48f2-4d53-a7b4-8beeaf45fcfc",
+     "known_text": "nobody was sure of that",
+     "target_text": "nadie estaba seguro de eso",
+     "known_audio_id": "524b8a92-98c2-4427-886a-b3b92b8ce09e",
+     "target1_audio_id": "fd230686-30c9-4f2b-9214-347eb6835b99",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U03",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she was in the office a while ago",
+     "target_text": "estaba en la oficina hace un rato",
+     "known_audio_id": "e211778d-3664-4742-aff3-5cd2cb53556b",
+     "target1_audio_id": "795ccb3f-3837-467f-9d33-3ddd5c27c87b",
+     "target2_audio_id": "1736cda0-01ba-43d5-9e0a-bfe696bcddf4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U03",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "nobody was sure where she was",
+     "target_text": "nadie estaba seguro de dónde estaba",
+     "known_audio_id": "5a92fcdf-ca39-4bcb-b125-227d9645e9f9",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U03",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5a92fcdf-ca39-4bcb-b125-227d9645e9f9",
+     "known_text": "nobody was sure where she was",
+     "target_text": "nadie estaba seguro de dónde estaba",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U03",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5a92fcdf-ca39-4bcb-b125-227d9645e9f9",
+     "known_text": "nobody was sure where she was",
+     "target_text": "nadie estaba seguro de dónde estaba",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 74,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U03",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "nobody was sure where she was",
+     "target_text": "nadie estaba seguro de dónde estaba",
+     "known_audio_id": "5a92fcdf-ca39-4bcb-b125-227d9645e9f9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U03",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "eb9a3ed1-9360-4f4b-a256-4c5dcf7900af",
+     "known_text": "nobody was sure where she was",
+     "target_text": "nadie estaba seguro de dónde estaba",
+     "known_audio_id": "5a92fcdf-ca39-4bcb-b125-227d9645e9f9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U03",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "nobody was sure where she was",
+     "target_text": "nadie estaba seguro de dónde estaba",
+     "known_audio_id": "5a92fcdf-ca39-4bcb-b125-227d9645e9f9",
+     "target1_audio_id": "eb9a3ed1-9360-4f4b-a256-4c5dcf7900af",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U03",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "50b10f37-a78a-402e-90d3-ddede3589c37",
+     "known_text": "nobody was sure where she was",
+     "target_text": "nadie estaba seguro de dónde estaba",
+     "known_audio_id": "5a92fcdf-ca39-4bcb-b125-227d9645e9f9",
+     "target1_audio_id": "eb9a3ed1-9360-4f4b-a256-4c5dcf7900af",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U04",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "was too busy to help",
+     "target_text": "estaba demasiado ocupado para ayudar",
+     "known_audio_id": "25fd35e1-d49b-47cb-9018-5f877de36209",
+     "target1_audio_id": "ba4d5b7e-e703-47ac-9571-cb50a62e45ab",
+     "target2_audio_id": "ac11ea99-d02c-484c-9904-0ac40d0629c2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U04",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "nobody was sure where the money was",
+     "target_text": "nadie estaba seguro de dónde estaba el dinero",
+     "known_audio_id": "8fe63798-39d5-4ea3-9c25-2576130dd57e",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U04",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8fe63798-39d5-4ea3-9c25-2576130dd57e",
+     "known_text": "nobody was sure where the money was",
+     "target_text": "nadie estaba seguro de dónde estaba el dinero",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U04",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8fe63798-39d5-4ea3-9c25-2576130dd57e",
+     "known_text": "nobody was sure where the money was",
+     "target_text": "nadie estaba seguro de dónde estaba el dinero",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 78,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U04",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "nobody was sure where the money was",
+     "target_text": "nadie estaba seguro de dónde estaba el dinero",
+     "known_audio_id": "8fe63798-39d5-4ea3-9c25-2576130dd57e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U04",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "ddfa26ae-f5e8-4f10-b811-b5ffa47f1dbb",
+     "known_text": "nobody was sure where the money was",
+     "target_text": "nadie estaba seguro de dónde estaba el dinero",
+     "known_audio_id": "8fe63798-39d5-4ea3-9c25-2576130dd57e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U04"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U04",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "nobody was sure where the money was",
+     "target_text": "nadie estaba seguro de dónde estaba el dinero",
+     "known_audio_id": "8fe63798-39d5-4ea3-9c25-2576130dd57e",
+     "target1_audio_id": "ddfa26ae-f5e8-4f10-b811-b5ffa47f1dbb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U04",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "fe549908-f95d-4124-8c60-d866a5bcb898",
+     "known_text": "nobody was sure where the money was",
+     "target_text": "nadie estaba seguro de dónde estaba el dinero",
+     "known_audio_id": "8fe63798-39d5-4ea3-9c25-2576130dd57e",
+     "target1_audio_id": "ddfa26ae-f5e8-4f10-b811-b5ffa47f1dbb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U05",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "was not sure what was going to happen",
+     "target_text": "no estaba seguro de lo que iba a pasar",
+     "known_audio_id": "3ef49a32-7cac-4da4-9eec-c616bdf3f6e9",
+     "target1_audio_id": "30d50210-cfb6-4d21-96ce-0a13b2b5a79d",
+     "target2_audio_id": "a762d804-33d3-4451-944c-dbdfe0cead60",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U05",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "nobody was sure what was going to happen",
+     "target_text": "nadie estaba seguro de lo que iba a pasar",
+     "known_audio_id": "fd2dffd8-9b3a-47e1-9e5f-f834311c94fc",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U05",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "fd2dffd8-9b3a-47e1-9e5f-f834311c94fc",
+     "known_text": "nobody was sure what was going to happen",
+     "target_text": "nadie estaba seguro de lo que iba a pasar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U05",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "fd2dffd8-9b3a-47e1-9e5f-f834311c94fc",
+     "known_text": "nobody was sure what was going to happen",
+     "target_text": "nadie estaba seguro de lo que iba a pasar",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 82,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U05",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "nobody was sure what was going to happen",
+     "target_text": "nadie estaba seguro de lo que iba a pasar",
+     "known_audio_id": "fd2dffd8-9b3a-47e1-9e5f-f834311c94fc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U05",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "46a6667d-57e7-4d9e-b9c6-dd3bc776f504",
+     "known_text": "nobody was sure what was going to happen",
+     "target_text": "nadie estaba seguro de lo que iba a pasar",
+     "known_audio_id": "fd2dffd8-9b3a-47e1-9e5f-f834311c94fc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0202L01U05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0202L01U05",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "nobody was sure what was going to happen",
+     "target_text": "nadie estaba seguro de lo que iba a pasar",
+     "known_audio_id": "fd2dffd8-9b3a-47e1-9e5f-f834311c94fc",
+     "target1_audio_id": "46a6667d-57e7-4d9e-b9c6-dd3bc776f504",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0202L01U05",
+     "seed_number": 202,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "388b4cae-5cb1-47b2-9ac2-f57d4590eb83",
+     "known_text": "nobody was sure what was going to happen",
+     "target_text": "nadie estaba seguro de lo que iba a pasar",
+     "known_audio_id": "fd2dffd8-9b3a-47e1-9e5f-f834311c94fc",
+     "target1_audio_id": "46a6667d-57e7-4d9e-b9c6-dd3bc776f504",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0209L03",
+      "S0277L02"
+     ]
+    },
+    "skipped": true,
+    "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U05",
+    "set": {
+     "known_text": "was not sure what was going to happen",
+     "target_text": "no estaba seguro de lo que iba a pasar",
+     "known_audio_id": "3ef49a32-7cac-4da4-9eec-c616bdf3f6e9",
+     "target1_audio_id": "30d50210-cfb6-4d21-96ce-0a13b2b5a79d",
+     "target2_audio_id": "a762d804-33d3-4451-944c-dbdfe0cead60"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U04",
+    "set": {
+     "known_text": "was too busy to help",
+     "target_text": "estaba demasiado ocupado para ayudar",
+     "known_audio_id": "25fd35e1-d49b-47cb-9018-5f877de36209",
+     "target1_audio_id": "ba4d5b7e-e703-47ac-9571-cb50a62e45ab",
+     "target2_audio_id": "ac11ea99-d02c-484c-9904-0ac40d0629c2"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U03",
+    "set": {
+     "known_text": "she was in the office a while ago",
+     "target_text": "estaba en la oficina hace un rato",
+     "known_audio_id": "e211778d-3664-4742-aff3-5cd2cb53556b",
+     "target1_audio_id": "795ccb3f-3837-467f-9d33-3ddd5c27c87b",
+     "target2_audio_id": "1736cda0-01ba-43d5-9e0a-bfe696bcddf4"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0202L01U01",
+    "set": {
+     "known_text": "my friend was there yesterday",
+     "target_text": "mi amigo estaba ahí ayer",
+     "known_audio_id": "bc6d85b7-0c15-4c76-b7e8-deae7aa9fbd3",
+     "target1_audio_id": "f496abb1-4333-4e4f-8c2e-d20f67e3338b",
+     "target2_audio_id": "aec8b51f-5db6-4a50-9f76-4f684dc3e47a"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "spa_mx_for_eng:S0171L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "spa_mx_for_eng:S0171L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U06",
+    "set": {
+     "known_text": "so that I help you I need to know what you need",
+     "target_text": "para que te ayude necesito saber qué necesitas",
+     "known_audio_id": "cd75ce75-21d2-474a-87d4-cd3eade308e3",
+     "target1_audio_id": "47f67594-003c-4cf1-9df4-fd2e1a4ff8cd",
+     "target2_audio_id": "315bc5f3-1773-4a61-b242-a40d90612ced"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U05",
+    "set": {
+     "known_text": "do you want me to help you tomorrow morning?",
+     "target_text": "¿quieres que te ayude mañana por la mañana?",
+     "known_audio_id": "e515ce10-3f28-43fb-9597-ec9929cf8b28",
+     "target1_audio_id": "c8bad616-1259-4204-8863-98b38c90ed1f",
+     "target2_audio_id": "ba055146-8bbb-469f-ba4b-750769a51486"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U04",
+    "set": {
+     "known_text": "I will be able to come so that I help you on Sunday",
+     "target_text": "podré venir para que te ayude el domingo",
+     "known_audio_id": "da6418fd-04b9-43cc-8056-9d779cc7d653",
+     "target1_audio_id": "031e3e1c-3c1a-45c9-b476-9e251046517b",
+     "target2_audio_id": "22a197a9-b93a-4f74-91f4-a5d8cfdd4750"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0171L01U02",
+    "set": {
+     "known_text": "you want me to help you later",
+     "target_text": "quieres que te ayude más tarde",
+     "known_audio_id": "ad87a7db-f43f-4ce5-9ede-26b16a6f5df4",
+     "target1_audio_id": "0a473216-fccb-464d-b8d5-5a49fb155538",
+     "target2_audio_id": "f761f1a2-9e48-4130-8c54-4cf7c7cd5691"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "spa_mx_for_eng:S0138L02U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "spa_mx_for_eng:S0138L02U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U07",
+    "set": {
+     "known_text": "I think this is where we should talk more often",
+     "target_text": "creo que aquí es donde tenemos que hablar más a menudo",
+     "known_audio_id": "4b5f6bc0-ba42-4c59-8102-2e01722853f5",
+     "target1_audio_id": "150da952-bcf3-4716-a3a3-0af6dd0c1441",
+     "target2_audio_id": "136064b9-2956-461f-9948-7b0b923226e8"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U05",
+    "set": {
+     "known_text": "of course this is where you can work",
+     "target_text": "claro que aquí es donde puedes trabajar",
+     "known_audio_id": "6d510a1d-9f31-46b4-bae6-adec2f1d8631",
+     "target1_audio_id": "f5dc1d1b-781e-4c6e-bfb3-a4c197926166",
+     "target2_audio_id": "e2279f36-de19-4730-84b5-7242c3d7eb8b"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U03",
+    "set": {
+     "known_text": "where we were talking",
+     "target_text": "donde estábamos hablando",
+     "known_audio_id": "abf10d30-6f6e-4c63-875d-ca7328d50f6a",
+     "target1_audio_id": "522c4ad1-8500-4b01-8e85-1cfad3878194",
+     "target2_audio_id": "a74aa292-1409-4f6a-82d8-1b3708540474"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U01",
+    "set": {
+     "known_text": "where I want to be",
+     "target_text": "donde quiero estar",
+     "known_audio_id": "52303e7a-e327-4844-8a30-c190000a7f4d",
+     "target1_audio_id": "d4a351f3-de0d-4055-8104-7960b88fcb6a",
+     "target2_audio_id": "291232c0-ee59-42e4-baef-6bcdc44d7ac6"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0074L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0074L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0074L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "spa_mx_for_eng:S0074L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "spa_mx_for_eng:S0277L02U04",
+     "seed_number": 277,
+     "lego_index": 2,
+     "position": 7,
+     "known_text": "the work was at the beginning of last week",
+     "target_text": "el trabajo era a principios de la semana pasada",
+     "word_count": 47,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 6,
+      "format": "build_use",
+      "scored_at": "2026-03-10T19:59:56.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-10T19:59:56.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "cf637749-fefc-4c61-9f80-2462c3600a5f",
+     "target1_audio_id": "8aa44b3b-e64e-40dc-8f35-60fbcdd1a928",
+     "target2_audio_id": "9b0edc8c-2f10-46df-a179-3d28f65b4c8b",
+     "qa_checked": null,
+     "target1_duration_ms": 4704,
+     "target2_duration_ms": 4968,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "el",
+       "isGhost": true
+      },
+      {
+       "known": "work",
+       "legoId": "S0126L01",
+       "target": " trabajo",
+       "isGhost": false
+      },
+      {
+       "known": "was",
+       "legoId": "S0124L02",
+       "target": " era",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " a",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " principios",
+       "isGhost": true
+      },
+      {
+       "known": "of",
+       "legoId": "S0186L01",
+       "target": " de",
+       "isGhost": false
+      },
+      {
+       "known": "last week",
+       "legoId": "S0052L04",
+       "target": " la semana pasada",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "bd271f90-21ba-4b8d-8ce9-035891b12404",
+    "set": {
+     "target_text": "a principios de la próxima semana",
+     "target1_audio_id": "f5078af2-5683-42a8-98be-dc357b83c6bf",
+     "target2_audio_id": "d398e856-3f06-4818-869c-f429ad7c2ea9",
+     "presentation_audio_id": "c846e1ea-e36a-490e-9c62-d0c4ee7e4d5d"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0233L01U06",
+    "set": {
+     "known_text": "she knows the restaurant",
+     "known_audio_id": "1c4e71bf-5463-42e1-a842-3cf90606c7ec"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "spa_mx_for_eng:S0233L01U07",
+     "seed_number": 233,
+     "lego_index": 1,
+     "position": 10,
+     "known_text": "she knows the answer to the question",
+     "target_text": "conoce la respuesta a la pregunta",
+     "word_count": 33,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-03-10T19:37:51.981Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-10T19:37:52.039Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "54b9f6e0-e2c3-4d9b-b514-53a8f32b1bbe",
+     "target1_audio_id": "8d14bbca-1b8e-4ebe-9347-fea64afb39c2",
+     "target2_audio_id": "819ed3e1-7312-4f49-a031-18e8e66bf825",
+     "qa_checked": null,
+     "target1_duration_ms": 3816,
+     "target2_duration_ms": 3912,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conoce",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "answer",
+       "legoId": "S0225L03",
+       "target": " respuesta",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " a",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "question",
+       "legoId": "S0202L03",
+       "target": " pregunta",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "spa_mx_for_eng:S0233L01U04",
+     "seed_number": 233,
+     "lego_index": 1,
+     "position": 7,
+     "known_text": "he knows the answer",
+     "target_text": "conoce la respuesta",
+     "word_count": 19,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use",
+      "scored_at": "2026-03-10T19:37:51.981Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-10T19:37:52.039Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "561aa994-b3de-44b3-875c-d88b77847700",
+     "target1_audio_id": "4c036050-8ddd-4ad9-80e0-55672a6743ae",
+     "target2_audio_id": "75c32db1-3f68-45dc-8d83-3785a0ee25e9",
+     "qa_checked": null,
+     "target1_duration_ms": 2952,
+     "target2_duration_ms": 3048,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conoce",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "answer",
+       "legoId": "S0225L03",
+       "target": " respuesta",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "spa_mx_for_eng:S0209L03U02",
+     "seed_number": 209,
+     "lego_index": 3,
+     "position": 5,
+     "known_text": "meeting in the office is what they want",
+     "target_text": "reuniéndose en la oficina es lo que quieren",
+     "word_count": 43,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-03-10T19:19:15.733Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-10T19:19:15.784Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "f700cbe0-c1f7-4371-8408-78ba9392e233",
+     "target1_audio_id": "4a79604b-6aa7-4d4e-b29e-8f16f769f505",
+     "target2_audio_id": "d7469e25-04b5-4655-922c-71f723a249c1",
+     "qa_checked": null,
+     "target1_duration_ms": 4248,
+     "target2_duration_ms": 4344,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "reuniéndose",
+       "isGhost": true
+      },
+      {
+       "known": "in",
+       "legoId": "S0004L03",
+       "target": " en",
+       "isGhost": false
+      },
+      {
+       "known": "the office",
+       "legoId": "S0184L02",
+       "target": " la oficina",
+       "isGhost": false
+      },
+      {
+       "known": "is",
+       "legoId": "S0189L01",
+       "target": " es",
+       "isGhost": false
+      },
+      {
+       "known": "it",
+       "legoId": "S0072L02",
+       "target": " lo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " que",
+       "isGhost": true
+      },
+      {
+       "known": "they want",
+       "legoId": "S0200L02",
+       "target": " quieren",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "spa_mx_for_eng:S0209L03U01",
+     "seed_number": 209,
+     "lego_index": 3,
+     "position": 4,
+     "known_text": "meeting more time would be more useful",
+     "target_text": "reuniéndose más tiempo sería más útil",
+     "word_count": 37,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-03-10T19:19:15.733Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-10T19:19:15.784Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "14045229-4f2d-4444-9aab-7faa20810c25",
+     "target1_audio_id": "e662ccb4-5220-4f20-a9bf-1d56149e71bc",
+     "target2_audio_id": "0eba3587-0e7f-4edd-890a-fb15fcf15469",
+     "qa_checked": null,
+     "target1_duration_ms": 4320,
+     "target2_duration_ms": 4200,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "reuniéndose",
+       "isGhost": true
+      },
+      {
+       "known": "more",
+       "legoId": "S0090L02",
+       "target": " más",
+       "isGhost": false
+      },
+      {
+       "known": "time",
+       "legoId": "S0096L04",
+       "target": " tiempo",
+       "isGhost": false
+      },
+      {
+       "known": "it would be",
+       "legoId": "S0090L03",
+       "target": " sería",
+       "isGhost": false
+      },
+      {
+       "known": "more",
+       "legoId": "S0090L02",
+       "target": " más",
+       "isGhost": false
+      },
+      {
+       "known": "useful",
+       "legoId": "S0172L01",
+       "target": " útil",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "415af509-1db3-425d-b066-01c74fcaad91",
+    "set": {
+     "target_text": "reuniéndose en grupo",
+     "target1_audio_id": "3ca9a59c-6fb9-4ada-9789-cf2725d6ee15",
+     "target2_audio_id": "d6651e86-c7db-416c-a1da-97d471c0829b",
+     "presentation_audio_id": "93de34ed-76dc-4af9-8bdc-71af50c71a44"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0138L02U02",
+    "set": {
+     "target_text": "él sabía donde estaba",
+     "target1_audio_id": "75250336-d986-4a18-bc3e-2ff3aeb308b4",
+     "target2_audio_id": "2b19a1d2-a6c8-4fc4-ab73-a50b64a2d29f"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
