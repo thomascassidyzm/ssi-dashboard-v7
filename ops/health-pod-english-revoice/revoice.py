@@ -15,8 +15,9 @@ WHAT IT DOES — Popty routes only, no database code, no provider key:
      (a reworded Doctor / GP Patient line); prints the reworded ones; refuses if the total is over --max-chars (17,500)
   3. PLAN PASS ONLY (never with --go, cs #443·AO): spot-check DRY RUN (POST :3470/api/audio/render dryRun) of at most --dry lines — the route allows 100 dry runs an hour
      per caller (agent-rate-cap.cjs), so a full 234-line dry run is not possible; the voice is checked per line at step 4
-  4. per line: ONE real render (no retries; any refusal stops the run and is printed verbatim), then link-clip DRY to read the
-     voice the slot would hold — a voice that is not the character's stand-in stops the run BEFORE linking — then link-clip for
+  4. per line: ONE real render (no retries), then link-clip DRY to read the clip's STORED voice (course_audio.voice_id) — a
+     voice that is not the character's stand-in HOLDS that line BEFORE linking and the run carries on (cs #472·AO; only a
+     caller/day refusal, the load gate or a run of --max-hold-streak holds stops the run) — then link-clip for
      real, replace:true + expectCurrent (make-before-break; the old clone clip stays in course_audio, nothing is deleted)
   The voice is never named: the route resolves it from the pod line's character (pod-character-voice.cjs, #864's declared
   cast). Stand-in voices: men (Nyrs Rhys, GP Patient) cartesia_5b7a17f4 = Aran PRO; women (Gwen Hughes, Doctor)
@@ -90,6 +91,8 @@ def call(method, url, body=None, headers=None, timeout=180):
     except urllib.error.HTTPError as e:
         try: return e.code, json.loads(e.read() or b'{}')
         except Exception: return e.code, {}
+    except Exception as e:  # no answer at all (timeout, refused): status 0, which stops the run
+        return 0, {'error': f'{type(e).__name__}: {e}'}
 
 def clip_voices(d):
     """Every clip_voice in an edit-batch answer (pod.line.words reports one per changed side)."""
@@ -118,6 +121,62 @@ def gate_ok():
         if waited >= GATE_WAIT_MIN * 60:
             print(f'STOP: load gate {level!r} (http {st}) for {GATE_WAIT_MIN} min — nothing more sent'); return False
         print(f'load gate {level!r} (http {st}) — waiting 30 s'); time.sleep(30); waited += 30
+
+# A refusal with one of these codes (or HTTP 402/429/5xx / no answer) is about the CALLER or the day, not the line: the whole
+# run stops. Any other single-line failure (a per-line refusal, a clip whose stored voice is not the stand-in, a door that
+# refuses one line) HOLDS that line — logged with its reason, not linked, never retried — and the run carries on, so one bad
+# line never leaves the pod half-switched again (cs #472·AO, 3 Dec: #443·AO's --go stopped at line 37 of 234).
+GLOBAL_STOP = {'DAILY_TOTAL_CAP', 'DAILY_CAP', 'LEDGER', 'STOPPED_BY_TOM', 'TOM_STOP', 'TRIPPED', 'RATE_CAPPED', 'BULK_DRY_RUN_ON_LIVE',
+               'JOB_RESERVATION_GONE', 'JOB_RESERVATION_EXPIRED', 'JOB_RESERVATION_EXCEEDED', 'JOB_HOLD_LIVE', 'POOL_SHARE',
+               'APPROVAL_UNVERIFIED', 'NOT_IN_CHAIN', 'THREW'}
+MAX_HOLD_STREAK = int(arg('--max-hold-streak', 8))
+
+def one_line(x, want, rec, auth, spent):
+    """Render, PROVE THE VOICE FROM THE STORED ROW, link. Returns 'ok' | 'hold' | 'stop'; fills rec.
+
+    The voice proof never reads the render answer (it carries no voiceId: audio-render-entry spreads the stored row without
+    it — #443·AO and #445·AO both stopped on voiceId None). It is course_audio.voice_id of the clip, as read by the door that
+    links it: link-clip's dry run answers results[].voiceId = clip.voice_id (services/shared/link-clip.cjs), and pod.line.words'
+    dry run answers sides[].clip_voice = course_audio.voice_id (services/shared/pod-edit-ops.cjs runLineWords). Each must be the
+    stand-in of the speaker's sex, or the line is HELD before anything is written."""
+    st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
+                 'purpose': PURPOSE, 'approval': APPROVAL, 'job': JOB}, auth)
+    rec.update({'render_status': st, 'source': r.get('source'), 'charsSpent': r.get('charsSpent'), 'audioId': r.get('audioId'), 'code': r.get('code'), 'err': (r.get('error') or '')[:500]})
+    if st != 200 or not r.get('ok') or not r.get('audioId'):
+        why = f'render refused ({st} {r.get("code")}): {(r.get("error") or json.dumps(r))[:300]}'
+        if r.get('code') in GLOBAL_STOP or st in (0, 402, 429) or st >= 500: rec['stop'] = why; return 'stop'
+        rec['hold'] = why; return 'hold'
+    spent[x['speaker']] = spent.get(x['speaker'], 0) + (r.get('charsSpent') or 0)
+    rec['renderVoice'] = r.get('voiceId')
+    if x.get('reworded'):
+        # NEW WORDS: pod.line.words carries the clip of the new words onto the line (make before break).
+        op = {'op': 'pod.line.words', 'line_id': x['id'], 'set': {'known_text': x['known_text']}, 'clips': {'known_audio_id': r['audioId']}}
+        st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op]}, auth)
+        if st != 200 or d.get('error') or d.get('ok') is False:
+            rec.update({'link_status': st, 'words_dry': d}); rec['hold'] = f'pod.line.words dry run refused ({st}): {json.dumps(d, default=str)[:300]}'; return 'hold'
+        cv = clip_voices(d)
+        rec['voiceId'] = cv[0] if len(cv) == 1 else cv
+        if not cv or any(bare(v) != bare(want) for v in cv):
+            rec['words_dry'] = d; rec['hold'] = f'clip {r["audioId"]} stored voice {cv or "(none)"}, expected {want}'; return 'hold'
+        st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op], 'apply': True}, auth)
+        ok = st == 200 and d.get('applied') is True
+        rec.update({'link_status': st, 'linked': ok, 'words_event': d.get('event_id') or d.get('eventId'), 'undo_file': d.get('undo_file'), 'link_err': (d.get('error') or '')[:300]})
+        if not ok: rec['hold'] = f'pod.line.words apply failed ({st}): {json.dumps(d, default=str)[:300]}'; return 'hold'
+        return 'ok'
+    link = {'podSentenceId': x['id'], 'role': 'known', 'audioId': r['audioId']}
+    if x.get('known_audio_id'): link.update({'replace': True, 'expectCurrent': x['known_audio_id']})
+    st, d = call('POST', f'{POPTY}/api/production/{COURSE}/link-clip', {'links': [link], 'dryRun': True}, auth)
+    res = (d.get('results') or [{}])[0]
+    rec['voiceId'] = res.get('voiceId')
+    if bare(res.get('voiceId')) != bare(want):
+        rec.update({'link_status': st, 'link_dry': res}); rec['hold'] = f'clip {r["audioId"]} stored voice {res.get("voiceId")} ({res.get("code")}), expected {want}'; return 'hold'
+    if x.get('known_audio_id') == r['audioId']:
+        rec.update({'linked': True, 'note': 'already the slot clip, stored voice proven'}); return 'ok'
+    st, d = call('POST', f'{POPTY}/api/production/{COURSE}/link-clip', {'links': [link]}, auth)
+    res = (d.get('results') or [{}])[0]
+    rec.update({'link_status': st, 'linked': bool(d.get('linked')), 'link_code': res.get('code'), 'link_err': (res.get('error') or d.get('error') or '')[:300]})
+    if not rec['linked']: rec['hold'] = f'link-clip failed ({st} {res.get("code")}): {rec["link_err"]}'; return 'hold'
+    return 'ok'
 
 def main():
     seat = APPROVAL.split(':', 1)[0]
@@ -198,7 +257,7 @@ def main():
 
     os.makedirs(os.path.dirname(LOG), exist_ok=True)
     log = open(LOG, 'a')
-    spent = {}
+    spent, holds, streak = {}, [], 0
     for x in todo:
         want = VOICE[SEX[x['speaker']]]
         rec = {'id': x['id'], 'speaker': x['speaker'], 'text': x['known_text'], 'expectVoice': want, 'old': x.get('known_audio_id')}
@@ -207,53 +266,21 @@ def main():
         if SPEND_CAP and sum(spent.values()) + len(x['known_text'] or '') > SPEND_CAP:
             rec['stop'] = f'spend cap {SPEND_CAP}'; log.write(json.dumps(rec) + '\n'); log.flush()
             print(f'STOP: {sum(spent.values())} spent; {x["id"]} ({len(x["known_text"] or "")} chars) could pass the {SPEND_CAP} cap — nothing more sent'); break
-        st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
-                     'purpose': PURPOSE, 'approval': APPROVAL, 'job': JOB}, auth)
-        rec.update({'render_status': st, 'source': r.get('source'), 'charsSpent': r.get('charsSpent'), 'audioId': r.get('audioId'), 'code': r.get('code'), 'err': (r.get('error') or '')[:500]})
-        if st != 200 or not r.get('ok') or not r.get('audioId'):
-            log.write(json.dumps(rec) + '\n'); log.flush(); print('REFUSED — the answer, not retried:', json.dumps(r)); break
-        spent[x['speaker']] = spent.get(x['speaker'], 0) + (r.get('charsSpent') or 0)
-        rec['renderVoice'] = r.get('voiceId')
-        if r.get('voiceId') and bare(r.get('voiceId')) != bare(want):
-            rec['stop'] = 'render answered the wrong voice — not linked'; log.write(json.dumps(rec) + '\n'); log.flush()
-            print(f'STOP: {x["id"]} render answered voice {r.get("voiceId")}, expected {want}; not linked'); break
-        if x.get('reworded'):
-            # NEW WORDS: pod.line.words carries the clip of the new words onto the line (make before break).
-            # The render answer carries no voiceId (audio-render-entry 'rendered' spreads the stored row only, cs #445·AO
-            # 2026-12-03: the first South reworded line stopped on voiceId None), so the clip's voice is read from the
-            # pod.line.words DRY RUN (sides[].clip_voice, read from course_audio) and must be the stand-in of the speaker's sex.
-            op = {'op': 'pod.line.words', 'line_id': x['id'], 'set': {'known_text': x['known_text']}, 'clips': {'known_audio_id': r['audioId']}}
-            st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op]}, auth)
-            if st != 200 or d.get('error') or d.get('ok') is False:
-                rec.update({'link_status': st, 'words_dry': d, 'stop': 'pod.line.words dry run refused — not applied'}); log.write(json.dumps(rec, default=str) + '\n'); log.flush()
-                print(f'STOP: pod.line.words dry run refused on {x["id"]} ({st}): {json.dumps(d, default=str)[:600]}'); break
-            cv = clip_voices(d)
-            if not cv or any(bare(v) != bare(want) for v in cv):
-                rec.update({'voiceId': cv, 'words_dry': d, 'stop': 'wrong or unknown voice — not linked'}); log.write(json.dumps(rec, default=str) + '\n'); log.flush()
-                print(f'STOP: {x["id"]} clip {r["audioId"]} is {cv}, expected {want}; not linked'); break
-            st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op], 'apply': True}, auth)
-            ok = st == 200 and d.get('applied') is True
-            rec.update({'link_status': st, 'linked': ok, 'voiceId': cv[0], 'words_event': d.get('event_id') or d.get('eventId'), 'undo_file': d.get('undo_file'), 'link_err': (d.get('error') or '')[:300]})
-            log.write(json.dumps(rec, default=str) + '\n'); log.flush()
-            print(json.dumps({k: rec.get(k) for k in ('id', 'speaker', 'reworded', 'source', 'charsSpent', 'audioId', 'linked')}))
-            if not ok: print('pod.line.words APPLY FAILED — stop:', json.dumps(d, default=str)[:600]); break
-            time.sleep(0.2); continue
-        link = {'podSentenceId': x['id'], 'role': 'known', 'audioId': r['audioId']}
-        if x.get('known_audio_id'):
-            if x['known_audio_id'] == r['audioId']: rec.update({'linked': True, 'note': 'already the slot clip'}); log.write(json.dumps(rec) + '\n'); log.flush(); continue
-            link.update({'replace': True, 'expectCurrent': x['known_audio_id']})
-        st, d = call('POST', f'{POPTY}/api/production/{COURSE}/link-clip', {'links': [link], 'dryRun': True}, auth)
-        res = (d.get('results') or [{}])[0]
-        if bare(res.get('voiceId')) != bare(want):
-            rec.update({'link_status': st, 'link_dry': res, 'stop': 'wrong or unknown voice — not linked'}); log.write(json.dumps(rec) + '\n'); log.flush()
-            print(f'STOP: {x["id"]} clip {r["audioId"]} is {res.get("voiceId")}, expected {want}; not linked'); break
-        st, d = call('POST', f'{POPTY}/api/production/{COURSE}/link-clip', {'links': [link]}, auth)
-        res = (d.get('results') or [{}])[0]
-        rec.update({'link_status': st, 'linked': bool(d.get('linked')), 'voiceId': res.get('voiceId'), 'link_code': res.get('code'), 'link_err': (res.get('error') or d.get('error') or '')[:300]})
-        log.write(json.dumps(rec) + '\n'); log.flush()
-        print(json.dumps({k: rec.get(k) for k in ('id', 'speaker', 'source', 'charsSpent', 'audioId', 'linked')}))
-        if not rec['linked']: print('LINK FAILED — stop:', json.dumps(d)[:600]); break
+        outcome = one_line(x, want, rec, auth, spent)
+        log.write(json.dumps(rec, default=str) + '\n'); log.flush()
+        if outcome == 'stop':
+            print(f'STOP on {x["id"]}: {rec.get("stop")} — nothing more sent'); break
+        if outcome == 'hold':
+            holds.append((x['id'], rec.get('hold'))); streak += 1
+            print(f'HELD {x["id"]}: {rec.get("hold")} — not linked, the run carries on')
+            if streak >= MAX_HOLD_STREAK:
+                print(f'STOP: {streak} lines held in a row — something is systemic, nothing more sent'); break
+        else:
+            streak = 0
+            print(json.dumps({k: rec.get(k) for k in ('id', 'speaker', 'reworded', 'source', 'charsSpent', 'audioId', 'voiceId', 'linked')}))
         time.sleep(0.2)
+    print(f'held {len(holds)}:')
+    for i, why in holds: print(f'  HELD {i}: {why}')
     print(f'charsSpent by speaker: {spent} total {sum(spent.values())}; log {LOG}')
 
 if __name__ == '__main__':
