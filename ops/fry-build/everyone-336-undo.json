@@ -1,0 +1,797 @@
+{
+ "job": "cs #336",
+ "event_id": "53aa1458-05de-4d54-8406-ca22a802036f",
+ "undo_file_on_popty": "2026-12-03T12-50-42-500Z-53aa1458-05de-4d54-8406-ca22a802036f.json",
+ "how_to_undo": "POST /api/production/fry_for_eng/edit-batch {\"ops\": <undo_ops>, \"apply\": true}",
+ "rows": [
+  {
+   "key": "LEGO:S0016L04",
+   "kind": "lego",
+   "seed": 16,
+   "old": "mei eltsenien",
+   "new": "mei elkenien",
+   "known": "with everyone",
+   "target1_before": "6aeeb80a-fef3-4c4b-82e4-364ebf16f90d",
+   "presentation_before": "eda6a695-5f15-40f4-ab6e-de0b8bc35096",
+   "known_audio_before": "af12ed05-e446-4f67-b6b1-2b7efa3f4e64"
+  },
+  {
+   "key": "S0016L04B01",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "mei eltsenien prate",
+   "new": "mei elkenien prate",
+   "known": "to speak with everyone",
+   "target1_before": "a871f6a3-6805-4286-8c8d-2972078cb941",
+   "presentation_before": null,
+   "known_audio_before": "afded040-0be6-41a5-aa18-2b002cf7cf3d"
+  },
+  {
+   "key": "S0016L04B02",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "hjoed mei eltsenien oefenje",
+   "new": "hjoed mei elkenien oefenje",
+   "known": "to practise with everyone today",
+   "target1_before": "89488cab-4247-4a7f-a978-723fbdc26547",
+   "presentation_before": null,
+   "known_audio_before": "c954de94-0705-4f26-88e1-cffb13c64c4e"
+  },
+  {
+   "key": "S0016L04B03",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "ik sil mei eltsenien prate",
+   "new": "ik sil mei elkenien prate",
+   "known": "I'm going to speak with everyone",
+   "target1_before": "f5c6665b-40e6-434b-8c0b-f164afb1e79e",
+   "presentation_before": null,
+   "known_audio_before": "14a49889-cef7-4767-91ea-887f73a33262"
+  },
+  {
+   "key": "S0016L04B04",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "ik kin mei eltsenien oefenje",
+   "new": "ik kin mei elkenien oefenje",
+   "known": "I can practise with everyone",
+   "target1_before": "56695b3b-70ca-4173-8f69-7946361b9c80",
+   "presentation_before": null,
+   "known_audio_before": "195d1f90-71f8-49b2-9b8e-a9ea3908e3d2"
+  },
+  {
+   "key": "S0016L04C02",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "eltsenien",
+   "new": "elkenien",
+   "known": "everyone",
+   "target1_before": null,
+   "presentation_before": null,
+   "known_audio_before": "971c637d-4f7d-4b49-aacb-410825cf5509"
+  },
+  {
+   "key": "S0016L04U01",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "ik wol mei eltsenien Frysk prate",
+   "new": "ik wol mei elkenien Frysk prate",
+   "known": "I want to speak Frisian with everyone",
+   "target1_before": "5c6f4004-fb00-4eea-ae93-d470a9e2d4a4",
+   "presentation_before": null,
+   "known_audio_before": "180daa74-f959-4164-b10d-a9be2d716be1"
+  },
+  {
+   "key": "S0016L04U02",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "praatstû Frysk mei eltsenien?",
+   "new": "praatstû Frysk mei elkenien?",
+   "known": "do you speak Frisian with everyone?",
+   "target1_before": "9d6b7e01-d6b8-439b-88db-9fed535d4f95",
+   "presentation_before": null,
+   "known_audio_before": "a50e40f8-b7f5-4ea6-8c73-7d6d8ac97af8"
+  },
+  {
+   "key": "S0016L04U03",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "ik bin der net wis fan oft ik mei eltsenien prate kin",
+   "new": "ik bin der net wis fan oft ik mei elkenien prate kin",
+   "known": "I'm not sure if I can speak with everyone",
+   "target1_before": "03f23f3a-f987-4c46-8ce1-57024420c3fa",
+   "presentation_before": null,
+   "known_audio_before": "054a7f17-8155-4221-9e50-ace167195036"
+  },
+  {
+   "key": "S0016L04U04",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "ik soe net graach mei eltsenien prate wolle",
+   "new": "ik soe net graach mei elkenien prate wolle",
+   "known": "I wouldn't like to speak with everyone",
+   "target1_before": "07e40975-9bed-4565-9fd0-f74c124f7712",
+   "presentation_before": null,
+   "known_audio_before": "515b18d9-fa2a-4284-a9a8-52a09feb138d"
+  },
+  {
+   "key": "S0016L04U05",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "ik wol graach mei eltsenien prate nei'tstû útpraat bist",
+   "new": "ik wol graach mei elkenien prate nei'tstû útpraat bist",
+   "known": "I'd like to speak with everyone after you finish talking",
+   "target1_before": null,
+   "presentation_before": null,
+   "known_audio_before": "b2affd30-f4c8-47cc-95a3-23d43e645775"
+  },
+  {
+   "key": "S0016L04U06",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "ik wol safolle mooglik mei eltsenien oefenje",
+   "new": "ik wol safolle mooglik mei elkenien oefenje",
+   "known": "I want to practise with everyone as much as possible",
+   "target1_before": "df20f059-125b-4e2d-8746-05266c4c2bd4",
+   "presentation_before": null,
+   "known_audio_before": "595cab28-55da-43d9-8f43-82b76317e920"
+  },
+  {
+   "key": "S0016L04U07",
+   "kind": "phrase",
+   "seed": 16,
+   "old": "ik praat de hiele dei mei eltsenien Frysk",
+   "new": "ik praat de hiele dei mei elkenien Frysk",
+   "known": "I speak Frisian with everyone all day",
+   "target1_before": "6c4ec1ec-3abd-40e0-a4a2-26c7da8b0ca7",
+   "presentation_before": null,
+   "known_audio_before": "0f82a6df-e055-48f5-ab28-4c0ac539604e"
+  },
+  {
+   "key": "SEED16",
+   "kind": "seed",
+   "seed": 16,
+   "old": "Hy wol letter mei eltsenien weromkomme.",
+   "new": "Hy wol letter mei elkenien weromkomme.",
+   "known": "He wants to come back with everyone later on.",
+   "target1_before": "e18b64d4-cbc4-4f0d-ae79-92d42899433b",
+   "presentation_before": null,
+   "known_audio_before": "b2a60c4a-b86c-4491-948e-971648028548"
+  },
+  {
+   "key": "S0018L01U01",
+   "kind": "phrase",
+   "seed": 18,
+   "old": "wy wolle de hiele dei mei eltsenien Frysk prate",
+   "new": "wy wolle de hiele dei mei elkenien Frysk prate",
+   "known": "we want to speak Frisian with everyone all day",
+   "target1_before": "84f872fd-2676-4d33-806b-7251c3d06b28",
+   "presentation_before": null,
+   "known_audio_before": "20902a51-94a4-4f80-bc99-4b6eb0cc6724"
+  },
+  {
+   "key": "S0018L02B01",
+   "kind": "phrase",
+   "seed": 18,
+   "old": "eltsenien moetsje",
+   "new": "elkenien moetsje",
+   "known": "to meet everyone",
+   "target1_before": "6e71d1ab-4543-4f7d-9378-cf494dc71515",
+   "presentation_before": null,
+   "known_audio_before": "c7fa18bf-2475-481a-a16f-209c0d155bdf"
+  },
+  {
+   "key": "S0018L02U02",
+   "kind": "phrase",
+   "seed": 18,
+   "old": "ik sil moarn eltsenien moetsje",
+   "new": "ik sil moarn elkenien moetsje",
+   "known": "I'm going to meet everyone tomorrow",
+   "target1_before": "55985748-2098-4c22-adb4-08f7e0a9b233",
+   "presentation_before": null,
+   "known_audio_before": "43db003b-4809-4944-9f2e-b5bc05208ed9"
+  },
+  {
+   "key": "S0018L02U04",
+   "kind": "phrase",
+   "seed": 18,
+   "old": "ik wol eltsenien moetsje nei'tstû útpraat bist",
+   "new": "ik wol elkenien moetsje nei'tstû útpraat bist",
+   "known": "I want to meet everyone after you finish talking",
+   "target1_before": null,
+   "presentation_before": null,
+   "known_audio_before": "f06a3b68-0e8a-4750-b6c7-68ed382e06b8"
+  },
+  {
+   "key": "S0018L05U01",
+   "kind": "phrase",
+   "seed": 18,
+   "old": "hy wol om seis oere mei eltsenien prate",
+   "new": "hy wol om seis oere mei elkenien prate",
+   "known": "he wants to speak with everyone at six o'clock",
+   "target1_before": "c002c77c-b762-4bec-a85d-4f30584d38c2",
+   "presentation_before": null,
+   "known_audio_before": "7b500a41-ccb1-4549-b782-c7996f5ed3c4"
+  },
+  {
+   "key": "S0019L01U02",
+   "kind": "phrase",
+   "seed": 19,
+   "old": "hy wol letter weromkomme mar net mei eltsenien",
+   "new": "hy wol letter weromkomme mar net mei elkenien",
+   "known": "he wants to come back later on but not with everyone",
+   "target1_before": "b2d3c98e-1186-4ac0-bc11-adecb6effa23",
+   "presentation_before": null,
+   "known_audio_before": "31b7f10e-3e81-4cc6-8e31-ae0900a52429"
+  },
+  {
+   "key": "S0020L01U06",
+   "kind": "phrase",
+   "seed": 20,
+   "old": "dû wolst mei eltsenien Frysk prate",
+   "new": "dû wolst mei elkenien Frysk prate",
+   "known": "you want to speak Frisian with everyone",
+   "target1_before": "153e7ec9-f1bb-4422-9598-015f171bdda7",
+   "presentation_before": null,
+   "known_audio_before": "8c60e9dd-b4a8-409f-b9dc-3561fab678a4"
+  },
+  {
+   "key": "S0021L02U03",
+   "kind": "phrase",
+   "seed": 21,
+   "old": "learstû moarn Frysk mei eltsenien?",
+   "new": "learstû moarn Frysk mei elkenien?",
+   "known": "are you learning Frisian with everyone tomorrow?",
+   "target1_before": "26c1e147-d074-4e6a-939a-759debb380dd",
+   "presentation_before": null,
+   "known_audio_before": "b8fb96dd-e375-4bc1-8b82-f6e35967c991"
+  },
+  {
+   "key": "S0023L01U01",
+   "kind": "phrase",
+   "seed": 23,
+   "old": "hy wol aanst mei eltsenien weromkomme",
+   "new": "hy wol aanst mei elkenien weromkomme",
+   "known": "he wants to come back soon with everyone",
+   "target1_before": "cad971eb-8198-4fbb-83f5-f730a7f5d74b",
+   "presentation_before": null,
+   "known_audio_before": "79b6d841-1d01-41b0-8907-9500f66172fd"
+  },
+  {
+   "key": "S0023L02U05",
+   "kind": "phrase",
+   "seed": 23,
+   "old": "ik begjin moarn mei eltsenien",
+   "new": "ik begjin moarn mei elkenien",
+   "known": "I'm going to start tomorrow with everyone",
+   "target1_before": "52d5dfcf-f02d-446c-b307-0fb04d3131b8",
+   "presentation_before": null,
+   "known_audio_before": "53425e8b-9c27-4423-bd53-462ca7410da1"
+  },
+  {
+   "key": "S0025L03U03",
+   "kind": "phrase",
+   "seed": 25,
+   "old": "sy wol fan 'e jûn mei eltsenien gean",
+   "new": "sy wol fan 'e jûn mei elkenien gean",
+   "known": "she wants to go with everyone this evening",
+   "target1_before": "ff83f420-bddc-4451-87c1-48d62882bdaa",
+   "presentation_before": null,
+   "known_audio_before": "ec129adb-aaae-429e-bd68-af55987664c6"
+  },
+  {
+   "key": "S0028L01U03",
+   "kind": "phrase",
+   "seed": 28,
+   "old": "hy wol letter weromkomme en it is nuttich om mei eltsenien te praten",
+   "new": "hy wol letter weromkomme en it is nuttich om mei elkenien te praten",
+   "known": "he wants to come back later on and it's useful to talk with everyone",
+   "target1_before": "480e1ff0-da25-4fc4-9b93-328fd1f5f2d1",
+   "presentation_before": null,
+   "known_audio_before": "f731ab14-0a29-470c-8845-c0e2f48b35b1"
+  },
+  {
+   "key": "S0029L02U02",
+   "kind": "phrase",
+   "seed": 29,
+   "old": "wy wolle inoar fan 'e jûn moetsje en ik sjoch dernei út om mei eltsenien te praten",
+   "new": "wy wolle inoar fan 'e jûn moetsje en ik sjoch dernei út om mei elkenien te praten",
+   "known": "we want to meet each other this evening and I'm looking forward to talking with everyone",
+   "target1_before": "9e3330dd-2430-475e-a7cd-6a33b16d5950",
+   "presentation_before": null,
+   "known_audio_before": "b70c9519-30e3-41c9-9788-94efa0dbef4f"
+  },
+  {
+   "key": "S0033L02U06",
+   "kind": "phrase",
+   "seed": 33,
+   "old": "hoe lang learstû al Frysk mei eltsenien?",
+   "new": "hoe lang learstû al Frysk mei elkenien?",
+   "known": "how long have you been learning Frisian with everyone?",
+   "target1_before": "3edbf03e-a3c0-4e4b-ac62-8fc2e6ad9f53",
+   "presentation_before": null,
+   "known_audio_before": "7e261908-85c0-4d40-a247-6a9860c0859e"
+  },
+  {
+   "key": "S0035L02U08",
+   "kind": "phrase",
+   "seed": 35,
+   "old": "wy wolle moarn mei eltsenien lêze",
+   "new": "wy wolle moarn mei elkenien lêze",
+   "known": "we want to read with everyone tomorrow",
+   "target1_before": "991d218b-dd9c-49ea-8c97-61afc25d7b63",
+   "presentation_before": null,
+   "known_audio_before": "d8d01bc0-5f5f-4b9b-9e60-67671f79501b"
+  },
+  {
+   "key": "S0051L01U03",
+   "kind": "phrase",
+   "seed": 51,
+   "old": "it sit sa, ik hâld derfan om mei eltsenien te praten",
+   "new": "it sit sa, ik hâld derfan om mei elkenien te praten",
+   "known": "it's like this, I enjoy talking with everyone",
+   "target1_before": "6deac714-ec0a-4467-8cfe-2e5f64f28af5",
+   "presentation_before": null,
+   "known_audio_before": "3e9f7760-7ae3-492a-8200-3402086eed65"
+  },
+  {
+   "key": "S0082L01U04",
+   "kind": "phrase",
+   "seed": 82,
+   "old": "sy woe mei eltsenien op dy wachtsje",
+   "new": "sy woe mei elkenien op dy wachtsje",
+   "known": "she wanted to wait for you with everyone",
+   "target1_before": "a3dee01a-2b8d-47e5-8c87-59e530af32a9",
+   "presentation_before": null,
+   "known_audio_before": "41f2bf74-52c7-42e0-bb91-7540492c4685"
+  },
+  {
+   "key": "S0088L02B04",
+   "kind": "phrase",
+   "seed": 88,
+   "old": "sy is hast klear om te praten mei eltsenien",
+   "new": "sy is hast klear om te praten mei elkenien",
+   "known": "she is nearly ready to talk with everyone",
+   "target1_before": "5f68b176-8561-4db6-aaef-cff6d6f0bf27",
+   "presentation_before": null,
+   "known_audio_before": "9bd87093-d1cf-4421-bf6c-2965022785a4"
+  },
+  {
+   "key": "S0110L01B01",
+   "kind": "phrase",
+   "seed": 110,
+   "old": "wy binne freonen mei eltsenien",
+   "new": "wy binne freonen mei elkenien",
+   "known": "we're friends with everyone",
+   "target1_before": "9149233b-b67f-417b-a412-8628f9703fb4",
+   "presentation_before": null,
+   "known_audio_before": "7c465f3b-8f1a-43b8-afe1-7ca200a92647"
+  },
+  {
+   "key": "S0110L01U02",
+   "kind": "phrase",
+   "seed": 110,
+   "old": "ik ken dy minsken net mar wy binne freonen mei eltsenien",
+   "new": "ik ken dy minsken net mar wy binne freonen mei elkenien",
+   "known": "I don't know those people but we're friends with everyone",
+   "target1_before": "3e088190-a093-4067-a0c4-10dc84081857",
+   "presentation_before": null,
+   "known_audio_before": "5b845c19-d35c-40b6-ac15-85cccbfd4399"
+  },
+  {
+   "key": "S0156L01U07",
+   "kind": "phrase",
+   "seed": 156,
+   "old": "hy wol mei eltsenien nei in restaurant gean",
+   "new": "hy wol mei elkenien nei in restaurant gean",
+   "known": "he wants to go to a restaurant with everyone",
+   "target1_before": "00676148-c1be-4c3f-a851-4f0f26db277f",
+   "presentation_before": null,
+   "known_audio_before": "b99ec1ea-818f-494a-a021-155a4953c5cd"
+  },
+  {
+   "key": "S0156L02U05",
+   "kind": "phrase",
+   "seed": 156,
+   "old": "sy wol mei eltsenien nei in restaurant gean",
+   "new": "sy wol mei elkenien nei in restaurant gean",
+   "known": "she wants to go to a restaurant with everyone",
+   "target1_before": "0b3ca5d2-2418-447c-88c6-d9f807bdfd0c",
+   "presentation_before": null,
+   "known_audio_before": "17983ce7-ccd6-4bab-b4a4-000e391fbd88"
+  },
+  {
+   "key": "S0167L01U06",
+   "kind": "phrase",
+   "seed": 167,
+   "old": "hy wol moarntemiddei mei eltsenien weromkomme",
+   "new": "hy wol moarntemiddei mei elkenien weromkomme",
+   "known": "he wants to come back tomorrow afternoon with everyone",
+   "target1_before": "e809ef54-4ebe-4249-9387-81655d97c05b",
+   "presentation_before": null,
+   "known_audio_before": "978a1708-5d76-45fc-beee-456266ba89ac"
+  },
+  {
+   "key": "S0168L02B03",
+   "kind": "phrase",
+   "seed": 168,
+   "old": "mei eltsenien komme en helpe kinne",
+   "new": "mei elkenien komme en helpe kinne",
+   "known": "to be able to come and help with everyone",
+   "target1_before": "eccfff48-51c9-4c7c-a237-13f7972a883c",
+   "presentation_before": null,
+   "known_audio_before": "a878c0e7-59de-4a92-b440-4ae8ffff11fb"
+  },
+  {
+   "key": "S0168L03U01",
+   "kind": "phrase",
+   "seed": 168,
+   "old": "en dan sil ik letter mei eltsenien weromkomme",
+   "new": "en dan sil ik letter mei elkenien weromkomme",
+   "known": "and then I'll come back later on with everyone",
+   "target1_before": "67a38bb0-a39c-4e50-90dc-af6d295866c3",
+   "presentation_before": null,
+   "known_audio_before": "f5bd5ce4-628b-401c-a68b-ed5cde4bbc84"
+  },
+  {
+   "key": "S0237L01B03",
+   "kind": "phrase",
+   "seed": 237,
+   "old": "foar it wykein mei eltsenien weromkomme",
+   "new": "foar it wykein mei elkenien weromkomme",
+   "known": "to come back before the weekend with everyone",
+   "target1_before": "941a4677-0006-4999-973e-3cc489dea409",
+   "presentation_before": null,
+   "known_audio_before": "5435c5d6-781b-45f9-9c9d-b47654998022"
+  },
+  {
+   "key": "S0237L01U02",
+   "kind": "phrase",
+   "seed": 237,
+   "old": "wolstû foar it wykein mei eltsenien weromkomme?",
+   "new": "wolstû foar it wykein mei elkenien weromkomme?",
+   "known": "do you want to come back before the weekend with everyone?",
+   "target1_before": "4b7784c6-2050-4a86-bbc8-2642c09302f1",
+   "presentation_before": null,
+   "known_audio_before": "868efec4-5afc-44c0-9b2b-c72b7040542d"
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0237L01U02",
+   "set": {
+    "target_text": "wolstû foar it wykein mei eltsenien weromkomme?"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0237L01B03",
+   "set": {
+    "target_text": "foar it wykein mei eltsenien weromkomme"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0168L03U01",
+   "set": {
+    "target_text": "en dan sil ik letter mei eltsenien weromkomme"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0168L02B03",
+   "set": {
+    "target_text": "mei eltsenien komme en helpe kinne"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0167L01U06",
+   "set": {
+    "target_text": "hy wol moarntemiddei mei eltsenien weromkomme"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0156L02U05",
+   "set": {
+    "target_text": "sy wol mei eltsenien nei in restaurant gean"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0156L01U07",
+   "set": {
+    "target_text": "hy wol mei eltsenien nei in restaurant gean"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0110L01U02",
+   "set": {
+    "target_text": "ik ken dy minsken net mar wy binne freonen mei eltsenien"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0110L01B01",
+   "set": {
+    "target_text": "wy binne freonen mei eltsenien"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0088L02B04",
+   "set": {
+    "target_text": "sy is hast klear om te praten mei eltsenien"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0082L01U04",
+   "set": {
+    "target_text": "sy woe mei eltsenien op dy wachtsje"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0051L01U03",
+   "set": {
+    "target_text": "it sit sa, ik hâld derfan om mei eltsenien te praten"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0035L02U08",
+   "set": {
+    "target_text": "wy wolle moarn mei eltsenien lêze"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0033L02U06",
+   "set": {
+    "target_text": "hoe lang learstû al Frysk mei eltsenien?"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0029L02U02",
+   "set": {
+    "target_text": "wy wolle inoar fan 'e jûn moetsje en ik sjoch dernei út om mei eltsenien te praten"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0028L01U03",
+   "set": {
+    "target_text": "hy wol letter weromkomme en it is nuttich om mei eltsenien te praten"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0025L03U03",
+   "set": {
+    "target_text": "sy wol fan 'e jûn mei eltsenien gean"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0023L02U05",
+   "set": {
+    "target_text": "ik begjin moarn mei eltsenien"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0023L01U01",
+   "set": {
+    "target_text": "hy wol aanst mei eltsenien weromkomme"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0021L02U03",
+   "set": {
+    "target_text": "learstû moarn Frysk mei eltsenien?"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0020L01U06",
+   "set": {
+    "target_text": "dû wolst mei eltsenien Frysk prate"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0019L01U02",
+   "set": {
+    "target_text": "hy wol letter weromkomme mar net mei eltsenien"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L05U01",
+   "set": {
+    "target_text": "hy wol om seis oere mei eltsenien prate"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L02U04",
+   "set": {
+    "target_text": "ik wol eltsenien moetsje nei'tstû útpraat bist"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L02U02",
+   "set": {
+    "target_text": "ik sil moarn eltsenien moetsje"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L02B01",
+   "set": {
+    "target_text": "eltsenien moetsje"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L01U01",
+   "set": {
+    "target_text": "wy wolle de hiele dei mei eltsenien Frysk prate"
+   },
+   "restore": true
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 16,
+   "set": {
+    "target_text": "Hy wol letter mei eltsenien weromkomme."
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U07",
+   "set": {
+    "target_text": "ik praat de hiele dei mei eltsenien Frysk"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U06",
+   "set": {
+    "target_text": "ik wol safolle mooglik mei eltsenien oefenje"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U05",
+   "set": {
+    "target_text": "ik wol graach mei eltsenien prate nei'tstû útpraat bist"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U04",
+   "set": {
+    "target_text": "ik soe net graach mei eltsenien prate wolle"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U03",
+   "set": {
+    "target_text": "ik bin der net wis fan oft ik mei eltsenien prate kin"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U02",
+   "set": {
+    "target_text": "praatstû Frysk mei eltsenien?"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U01",
+   "set": {
+    "target_text": "ik wol mei eltsenien Frysk prate"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04C02",
+   "set": {
+    "target_text": "eltsenien"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04B04",
+   "set": {
+    "target_text": "ik kin mei eltsenien oefenje"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04B03",
+   "set": {
+    "target_text": "ik sil mei eltsenien prate"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04B02",
+   "set": {
+    "target_text": "hjoed mei eltsenien oefenje"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04B01",
+   "set": {
+    "target_text": "mei eltsenien prate"
+   },
+   "restore": true
+  },
+  {
+   "op": "lego.update",
+   "id": "cb3ac045-57f2-4223-aa3a-5a2ae3818954",
+   "set": {
+    "target_text": "mei eltsenien",
+    "components": [
+     {
+      "known": "with",
+      "target": "mei"
+     },
+     {
+      "known": "everyone",
+      "target": "eltsenien"
+     }
+    ]
+   }
+  }
+ ]
+}
