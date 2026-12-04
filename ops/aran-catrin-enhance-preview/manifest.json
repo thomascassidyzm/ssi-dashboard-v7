@@ -1,0 +1,3540 @@
+{
+  "job": "23·AP",
+  "createdAt": "2026-12-04T18:17:21.194Z",
+  "evidenceRoot": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview",
+  "runtime": {
+    "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+    "wrapperSha256": "3ab1b1a2d03e0acf3ec2ea7717ea5f17e081f5ab311e46328a5d2c7f41f1c1c1"
+  },
+  "sourceFiles": {
+    "tools/audio/post-trim-enhance-probe.cjs": "96ed60cfe1241a2d552fac794e0ac192040862728e5e6c3d180b1783984c4a36",
+    "tools/audio/post-trim-enhance-preview.cjs": "3b0477dd198a5449d8973d3e0a1ac6f788ccbf7bbe616bda2e095d09c8c2db2d",
+    "services/audio-processor.cjs": "6b0d5cd43e2ceb850a45ddcfa1ee6f3e9f7d36418da03e60452f472f723b3ba8",
+    "services/shared/post-trim-enhance.cjs": "ac27c45787b4c718dfd42e7488288697a312918feaac0d5427ba63d23d2bb986",
+    "services/s3-production-service.cjs": "3a796f609acd76490db6cc77eed266a70e35e55c0ba6e96423041385833fa989",
+    "tools/agent-admin/call.cjs": "53ba5be243cc47b55b50c0590573723f790e80b59c05aa4788f6e412c81a5391",
+    "tools/audio/take-capture-record.cjs": "77ae0a3c20f479da6e4eae77a1f789a16d8f1aa6aa92f4a596c89445e9fb0e84"
+  },
+  "captureLookup": {
+    "tool": "tools/audio/take-capture-record.cjs (committed, unchanged)",
+    "arguments": "--who aran / catrin --from 2026-12-04 --to 2026-12-05 --rows",
+    "result": "0 rows each. Guard routed reads to nightly QA copy ssi_copy_20261204t033000z, before these recordings.",
+    "conclusion": "Device unavailable through the permitted sources for this run; no session/device inference."
+  },
+  "selectorContext": "productionSelection records the unchanged selector during a local master calculation with available metadata and no existing-master reference; it is not a live eligibility decision. Its returned audio is never used for these players.",
+  "playbackVerified": true,
+  "auditoryJudgement": "Not made; this is Tom’s listening gate.",
+  "voices": [
+    {
+      "job": "23·AP",
+      "name": "Aran",
+      "voiceId": "human_aran_cym_n",
+      "createdAt": "2026-12-04T18:05:47.953Z",
+      "baseCommit": "20a37c21faf13a5ea3be4e9f79ca29f8c56f1cce",
+      "apiPath": "/api/recording/voice/human_aran_cym_n/latest-takes?limit=10",
+      "selection": "10 latest takes, no selection by enhancement outcome",
+      "settings": {
+        "package": "resemble-enhance",
+        "version": "0.0.1",
+        "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+        "operation": "enhance",
+        "device": "cpu",
+        "threads": 8,
+        "lambd": 1,
+        "tau": 0.5,
+        "solver": "midpoint",
+        "nfe": 64,
+        "seed": 0
+      },
+      "chain": "production trim callback WAV -> original A / Resemble Enhance full B -> constant gain -> MP3",
+      "noWriteProvenance": {
+        "ssiDatabaseWrites": false,
+        "courseAudioWrites": false,
+        "revisionWrites": false,
+        "castingWrites": false,
+        "optInChanges": false,
+        "s3Writes": false,
+        "reads": [
+          "Popty latest-takes GET",
+          "committed S3 resolveRawKey/getRawTakeBuffer/getAudioSignedUrl",
+          "signed S3 metadata GET"
+        ],
+        "writes": [
+          "local evidence files only; separate clip-page publication to Command Surface"
+        ]
+      },
+      "plan": [
+        {
+          "audioId": "bb0a328e-c67e-42ae-9056-501cf7a9c651",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Diolch, mae hynna'n glên iawn",
+          "recordedAt": "2026-12-04T14:34:33.470682+00:00",
+          "masteredKey": "mastered/9D4841C2-D83B-4E63-8A0F-8FDD0D338AAC.mp3"
+        },
+        {
+          "audioId": "f576b7dd-6b3c-4e62-a01b-e31a3a17ed7c",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Diolch mae hynna yn glên",
+          "recordedAt": "2026-12-04T14:34:25.882532+00:00",
+          "masteredKey": "mastered/E2403C5A-F9D7-4F3B-95E8-E5B68D2127C2.mp3"
+        },
+        {
+          "audioId": "225ebe0b-82e6-4101-bae5-15eaaac74531",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Yn glên",
+          "recordedAt": "2026-12-04T14:34:22.434111+00:00",
+          "masteredKey": "mastered/72DBC327-4E02-423D-9672-646B24671B2A.mp3"
+        },
+        {
+          "audioId": "82fb424a-269b-4bce-9673-67fb02133fb6",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Diolch mae hynna",
+          "recordedAt": "2026-12-04T14:34:17.912494+00:00",
+          "masteredKey": "mastered/AB18A792-C823-4186-A183-8823CDC2A872.mp3"
+        },
+        {
+          "audioId": "2fc3405c-fe87-4c94-84b9-91d22f3d6cda",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Mae hynna",
+          "recordedAt": "2026-12-04T14:34:14.10893+00:00",
+          "masteredKey": "mastered/5340725F-EAEB-4A70-82A5-EB88C5089E21.mp3"
+        },
+        {
+          "audioId": "4af2cd19-346c-4ef3-a13d-156018db053c",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Sy'n siarad Cymraeg yn fwy hyderus na fi",
+          "recordedAt": "2026-12-04T14:29:09.304461+00:00",
+          "masteredKey": "mastered/1ABA9F7C-16D2-454B-86DA-C643D6293F7D.mp3"
+        },
+        {
+          "audioId": "f096bc80-d863-4452-9ddc-76dba7f9d8c3",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Sy'n siarad Cymraeg yn fwy hyderus",
+          "recordedAt": "2026-12-04T14:29:00.056546+00:00",
+          "masteredKey": "mastered/7D8B43FD-3E67-4306-9BA7-FE712531AEE5.mp3"
+        },
+        {
+          "audioId": "310d5cfd-5573-4f56-99b4-7cf10f63406d",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Na fi",
+          "recordedAt": "2026-12-04T14:28:59.885432+00:00",
+          "masteredKey": "mastered/A9B4857A-11D9-40FB-B958-D4EF63A7B0D4.mp3"
+        },
+        {
+          "audioId": "ad28135e-ed74-4512-a5cc-d67ccc5254d5",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Yn fwy hyderus",
+          "recordedAt": "2026-12-04T14:28:53.718333+00:00",
+          "masteredKey": "mastered/C48A10FA-E939-4B6F-909B-F33CE468B9F0.mp3"
+        },
+        {
+          "audioId": "261b4512-37a1-49a5-9031-e58d80c79c8d",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Sy'n siarad Cymraeg",
+          "recordedAt": "2026-12-04T14:28:53.541921+00:00",
+          "masteredKey": "mastered/BE9472A2-74AA-4EC0-AFD7-ECCAB77244F4.mp3"
+        }
+      ],
+      "samples": [
+        {
+          "number": 1,
+          "audioId": "bb0a328e-c67e-42ae-9056-501cf7a9c651",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Diolch, mae hynna'n glên iawn",
+          "recordedAt": "2026-12-04T14:34:33.470682+00:00",
+          "masteredKey": "mastered/9D4841C2-D83B-4E63-8A0F-8FDD0D338AAC.mp3",
+          "rawKey": "raw/9D4841C2-D83B-4E63-8A0F-8FDD0D338AAC.webm",
+          "rawSha256": "be06c3ef7c6faeb780a76f654ab5011e1ea84a325c00fdcd682a6eb694d5f8e3",
+          "rawBytes": 169784,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":2778,\"inputFormat\":\"webm\",\"inputSize\":169784,\"outputSize\":45556,\"inputPeakDb\":-14.2,\"inputMeanDb\":-33.5,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-30.1,\"loudnessOutLufs\":-17.1,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":13.5,\"inputTruePeakDbtp\":-14,\"maxGainDb\":13.5,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.902813,\"trimReadEndSec\":3.980979,\"trimMarginSec\":0.35,\"trimLeadMargin",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/9D4841C2-D83B-4E63-8A0F-8FDD0D338AAC.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:34:31.354Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.902813,
+            "trimReadEndSec": 3.980979,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 21597,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -17.1,
+            "plainLufs": -17.1,
+            "candidateLufs": -17,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 21597,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "01-raw.webm",
+            "trimmed": "01-trimmed.wav",
+            "enhanced": "01-enhanced.wav",
+            "players": [
+              {
+                "file": "01-A-trimmed.mp3",
+                "sha256": "8fe66a7ea86e38165e0b8b221ed89ee490ce81754e6b7c0c5088d4d8b7202101",
+                "truePeakDbtp": -7.7
+              },
+              {
+                "file": "01-B-enhanced.mp3",
+                "sha256": "48617fd242043ef6b2acf2601919d7aba133a26b5a44060bf9e52c7063d0f13b",
+                "truePeakDbtp": -8.9
+              }
+            ]
+          },
+          "trimmedSha256": "b59c30186d566cdaed48d85c10d5aec8884cc72c5f927c364d5311a334aa30e5",
+          "enhancedSha256": "cdc5cee6c10ac68fd79d04f606c44b0a65f6c68e5fa5e3593305d5d47623c61d",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.001454437615176829,
+            "before": [
+              {
+                "speechDbfs": -26.769382046756817,
+                "peakDbfs": -14.21719910689809,
+                "rmsDbfs": -30.675019834964125,
+                "durationSeconds": 2.778,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.000093616341026,
+                "peakDbfs": -15.681289248093488,
+                "rmsDbfs": -30.882370048920123,
+                "durationSeconds": 2.7780045351473923,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              6.769382046756817,
+              7.000093616341026
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.26296135363856,
+                "peakDbfs": -7.739265285712918,
+                "rmsDbfs": -24.16900497998246,
+                "durationSeconds": 2.7780045351473923,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264415791253736,
+                "peakDbfs": -8.945134293743385,
+                "rmsDbfs": -24.146967195902768,
+                "durationSeconds": 2.7780045351473923,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "9D4841C2-D83B-4E63-8A0F-8FDD0D338AAC",
+          "trimBounds": {
+            "detectedStartSec": 1.902813,
+            "detectedEndSec": 3.980979,
+            "renderedStartSec": 1.553,
+            "renderedDurationSeconds": 2.778,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 4.3309999999999995
+          }
+        },
+        {
+          "number": 2,
+          "audioId": "f576b7dd-6b3c-4e62-a01b-e31a3a17ed7c",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Diolch mae hynna yn glên",
+          "recordedAt": "2026-12-04T14:34:25.882532+00:00",
+          "masteredKey": "mastered/E2403C5A-F9D7-4F3B-95E8-E5B68D2127C2.mp3",
+          "rawKey": "raw/E2403C5A-F9D7-4F3B-95E8-E5B68D2127C2.webm",
+          "rawSha256": "1e3bf85c458bfa731064f43b75b6b08893deab59e0f9d63a5584963f2be5b5a7",
+          "rawBytes": 181340,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":2289,\"inputFormat\":\"webm\",\"inputSize\":181340,\"outputSize\":37615,\"inputPeakDb\":-11.9,\"inputMeanDb\":-34.5,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-30.6,\"loudnessOutLufs\":-19.4,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":11.8,\"inputTruePeakDbtp\":-12.3,\"maxGainDb\":11.8,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.917479,\"trimReadEndSec\":3.506187,\"trimMarginSec\":0.35,\"trimLeadMarg",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/E2403C5A-F9D7-4F3B-95E8-E5B68D2127C2.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:34:23.948Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.917479,
+            "trimReadEndSec": 3.506187,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 69211,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -19.4,
+            "plainLufs": -19.4,
+            "candidateLufs": -19.8,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 69211,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "02-raw.webm",
+            "trimmed": "02-trimmed.wav",
+            "enhanced": "02-enhanced.wav",
+            "players": [
+              {
+                "file": "02-A-trimmed.mp3",
+                "sha256": "3e368a90cc3f293e03a18d091f29cc219bcc143a34f4e5dd45bac36e9bc51ef6",
+                "truePeakDbtp": -4.7
+              },
+              {
+                "file": "02-B-enhanced.mp3",
+                "sha256": "f13386deaaddb9bcb73c2de69287484d6a6ce157fd02fedb87b4fe6f44c77dae",
+                "truePeakDbtp": -6.1
+              }
+            ]
+          },
+          "trimmedSha256": "7944fc4d8136bdedccc5d47e2fc29f9b20b66f236f2bc9c77c52bff58e44c120",
+          "enhancedSha256": "889191fda6c9ba5b0010e65a7dd132c42270c4632b5b966b093203207139b1f7",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.00002864869182417351,
+            "before": [
+              {
+                "speechDbfs": -27.394074549005154,
+                "peakDbfs": -11.880626381370794,
+                "rmsDbfs": -31.476217107667424,
+                "durationSeconds": 2.289,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.198286089443215,
+                "peakDbfs": -13.039213697538115,
+                "rmsDbfs": -31.2903229738573,
+                "durationSeconds": 2.289002267573696,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              7.394074549005154,
+              7.198286089443215
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.263656437916087,
+                "peakDbfs": -4.717535574444946,
+                "rmsDbfs": -24.345922429439494,
+                "durationSeconds": 2.289002267573696,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.263627789224262,
+                "peakDbfs": -6.0982257230772055,
+                "rmsDbfs": -24.35663509920923,
+                "durationSeconds": 2.289002267573696,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "E2403C5A-F9D7-4F3B-95E8-E5B68D2127C2",
+          "trimBounds": {
+            "detectedStartSec": 1.917479,
+            "detectedEndSec": 3.506187,
+            "renderedStartSec": 1.567,
+            "renderedDurationSeconds": 2.289,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 3.856
+          }
+        },
+        {
+          "number": 3,
+          "audioId": "225ebe0b-82e6-4101-bae5-15eaaac74531",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Yn glên",
+          "recordedAt": "2026-12-04T14:34:22.434111+00:00",
+          "masteredKey": "mastered/72DBC327-4E02-423D-9672-646B24671B2A.mp3",
+          "rawKey": "raw/72DBC327-4E02-423D-9672-646B24671B2A.webm",
+          "rawSha256": "17408110b858fa7797809ac8fc75f172340ead0c6dde97046dd1d7f44ed42c16",
+          "rawBytes": 160154,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":1519,\"inputFormat\":\"webm\",\"inputSize\":160154,\"outputSize\":25494,\"inputPeakDb\":-13,\"inputMeanDb\":-36.8,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-31.1,\"loudnessOutLufs\":-18.9,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":12.7,\"inputTruePeakDbtp\":-13.2,\"maxGainDb\":12.7,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.967125,\"trimReadEndSec\":2.785833,\"trimMarginSec\":0.35,\"trimLeadMargin",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/72DBC327-4E02-423D-9672-646B24671B2A.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:34:20.652Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.967125,
+            "trimReadEndSec": 2.785833,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 24180,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -18.9,
+            "plainLufs": -18.9,
+            "candidateLufs": -17.3,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 24180,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "03-raw.webm",
+            "trimmed": "03-trimmed.wav",
+            "enhanced": "03-enhanced.wav",
+            "players": [
+              {
+                "file": "03-A-trimmed.mp3",
+                "sha256": "baea38e576475af69920bded8ca76fae82ddb4efaa1e9fce0b4f1cda82d458e6",
+                "truePeakDbtp": -5.2
+              },
+              {
+                "file": "03-B-enhanced.mp3",
+                "sha256": "c382518a25729b03de7bc7f55e74b8ad836c41093fd8dbe0b4feb8a4437ef355",
+                "truePeakDbtp": -8.8
+              }
+            ]
+          },
+          "trimmedSha256": "a3158bd329ca9f63558e68b329866e3c68b51cb5fc66b8d7e31313ac69f5cb91",
+          "enhancedSha256": "451570b99d266694f5d855ec366a4190a8aa464dad69cafff3c68b0671fa925c",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0003301512103703885,
+            "before": [
+              {
+                "speechDbfs": -28.030647142836635,
+                "peakDbfs": -13.013001870408655,
+                "rmsDbfs": -32.66166658927988,
+                "durationSeconds": 1.519,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -26.90571408406737,
+                "peakDbfs": -15.474214893991272,
+                "rmsDbfs": -31.605444877938318,
+                "durationSeconds": 1.519002267573696,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              8.030647142836635,
+              6.90571408406737
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.263849817894226,
+                "peakDbfs": -5.23052461860937,
+                "rmsDbfs": -24.895654739190718,
+                "durationSeconds": 1.519002267573696,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264179969104596,
+                "peakDbfs": -8.80144592905945,
+                "rmsDbfs": -24.964386340225424,
+                "durationSeconds": 1.519002267573696,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "72DBC327-4E02-423D-9672-646B24671B2A",
+          "trimBounds": {
+            "detectedStartSec": 1.967125,
+            "detectedEndSec": 2.785833,
+            "renderedStartSec": 1.617,
+            "renderedDurationSeconds": 1.519,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 3.136
+          }
+        },
+        {
+          "number": 4,
+          "audioId": "82fb424a-269b-4bce-9673-67fb02133fb6",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Diolch mae hynna",
+          "recordedAt": "2026-12-04T14:34:17.912494+00:00",
+          "masteredKey": "mastered/AB18A792-C823-4186-A183-8823CDC2A872.mp3",
+          "rawKey": "raw/AB18A792-C823-4186-A183-8823CDC2A872.webm",
+          "rawSha256": "974e0bbbe1ea2d87395318849bf81fae7b17495234cbe1ec5481040cf9e3258e",
+          "rawBytes": 169784,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":1856,\"inputFormat\":\"webm\",\"inputSize\":169784,\"outputSize\":30928,\"inputPeakDb\":-14.1,\"inputMeanDb\":-36.9,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-32.1,\"loudnessOutLufs\":-18.5,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":14.1,\"inputTruePeakDbtp\":-14.6,\"maxGainDb\":14.1,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.926063,\"trimReadEndSec\":3.081812,\"trimMarginSec\":0.35,\"trimLeadMarg",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/AB18A792-C823-4186-A183-8823CDC2A872.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:34:14.785Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.926063,
+            "trimReadEndSec": 3.081812,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 19312,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -18.5,
+            "plainLufs": -18.5,
+            "candidateLufs": -17.9,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 19312,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "04-raw.webm",
+            "trimmed": "04-trimmed.wav",
+            "enhanced": "04-enhanced.wav",
+            "players": [
+              {
+                "file": "04-A-trimmed.mp3",
+                "sha256": "30e8e90c8cd6fa7496cb7121fb27b90b22aeb86c10984e6d1477b7001317b80f",
+                "truePeakDbtp": -7
+              },
+              {
+                "file": "04-B-enhanced.mp3",
+                "sha256": "dc43ea838ecfc6b0e86c19d2255db26dd7945c44944a0ecf3ed6c59c753085ea",
+                "truePeakDbtp": -6.6
+              }
+            ]
+          },
+          "trimmedSha256": "a6068eb501569652e356540ea75f2f73d52957ed8ca935f287d01b0cfd2b8bf0",
+          "enhancedSha256": "2c12fdea1b5635d0a844e5fd78af6c18abe3ea59e725c7c35d9b00beae0276b6",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0008422708666735446,
+            "before": [
+              {
+                "speechDbfs": -28.69369445580796,
+                "peakDbfs": -15.433162354390799,
+                "rmsDbfs": -32.85678957764467,
+                "durationSeconds": 1.856,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -29.306139230403513,
+                "peakDbfs": -15.654082894693474,
+                "rmsDbfs": -33.44537511046495,
+                "durationSeconds": 1.8560090702947847,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              8.693694455807961,
+              9.306139230403513
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.265294252071516,
+                "peakDbfs": -7.013454121853636,
+                "rmsDbfs": -24.428185077013417,
+                "durationSeconds": 1.8559863945578232,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.26613652293819,
+                "peakDbfs": -6.625403673095603,
+                "rmsDbfs": -24.4054432760517,
+                "durationSeconds": 1.8560090702947847,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "AB18A792-C823-4186-A183-8823CDC2A872",
+          "trimBounds": {
+            "detectedStartSec": 1.926063,
+            "detectedEndSec": 3.081812,
+            "renderedStartSec": 1.576,
+            "renderedDurationSeconds": 1.856,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 3.4320000000000004
+          }
+        },
+        {
+          "number": 5,
+          "audioId": "2fc3405c-fe87-4c94-84b9-91d22f3d6cda",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Mae hynna",
+          "recordedAt": "2026-12-04T14:34:14.10893+00:00",
+          "masteredKey": "mastered/5340725F-EAEB-4A70-82A5-EB88C5089E21.mp3",
+          "rawKey": "raw/5340725F-EAEB-4A70-82A5-EB88C5089E21.webm",
+          "rawSha256": "b1083d83d40345e986ea9365bb831b0ef1354fec2b9087195384a15adf77cd52",
+          "rawBytes": 140894,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":1507,\"inputFormat\":\"webm\",\"inputSize\":140894,\"outputSize\":25076,\"inputPeakDb\":-14.5,\"inputMeanDb\":-35.7,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-30.1,\"loudnessOutLufs\":-17.6,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":13.1,\"inputTruePeakDbtp\":-13.6,\"maxGainDb\":13.1,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.428833,\"trimReadEndSec\":2.235646,\"trimMarginSec\":0.35,\"trimLeadMarg",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/5340725F-EAEB-4A70-82A5-EB88C5089E21.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:34:12.359Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.428833,
+            "trimReadEndSec": 2.235646,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 43441,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -17.6,
+            "plainLufs": -17.6,
+            "candidateLufs": -16.4,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 43441,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "05-raw.webm",
+            "trimmed": "05-trimmed.wav",
+            "enhanced": "05-enhanced.wav",
+            "players": [
+              {
+                "file": "05-A-trimmed.mp3",
+                "sha256": "8346e99874afaf5f024df6cbd09a77096b2f009fabd5b9237bc6af9fffd45625",
+                "truePeakDbtp": -7.9
+              },
+              {
+                "file": "05-B-enhanced.mp3",
+                "sha256": "47f67970bb99921ca0931f1699a3a8b8ad49f79afc690bfb055602578e85e4c2",
+                "truePeakDbtp": -9.1
+              }
+            ]
+          },
+          "trimmedSha256": "f3af0324aca67ccbf3e6855e37c74af361b28b9f499450213d3f773a805d9fa8",
+          "enhancedSha256": "894ac995215ef1887030443f3d5f28444d564882c586e1510fd70f482bd482b3",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0011150248394002915,
+            "before": [
+              {
+                "speechDbfs": -26.83835739150546,
+                "peakDbfs": -14.528813490418624,
+                "rmsDbfs": -31.232410987018206,
+                "durationSeconds": 1.5065,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.66667411822241,
+                "peakDbfs": -16.541700857816135,
+                "rmsDbfs": -31.819627063235806,
+                "durationSeconds": 1.5065079365079366,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              6.838357391505461,
+              7.66667411822241
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.263776953661676,
+                "peakDbfs": -7.9655271757060575,
+                "rmsDbfs": -24.657784315781303,
+                "durationSeconds": 1.5065079365079366,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264891978501076,
+                "peakDbfs": -9.13935126241062,
+                "rmsDbfs": -24.417905695026256,
+                "durationSeconds": 1.5065079365079366,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "5340725F-EAEB-4A70-82A5-EB88C5089E21",
+          "trimBounds": {
+            "detectedStartSec": 1.428833,
+            "detectedEndSec": 2.235646,
+            "renderedStartSec": 1.079,
+            "renderedDurationSeconds": 1.5065,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 2.5854999999999997
+          }
+        },
+        {
+          "number": 6,
+          "audioId": "4af2cd19-346c-4ef3-a13d-156018db053c",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Sy'n siarad Cymraeg yn fwy hyderus na fi",
+          "recordedAt": "2026-12-04T14:29:09.304461+00:00",
+          "masteredKey": "mastered/1ABA9F7C-16D2-454B-86DA-C643D6293F7D.mp3",
+          "rawKey": "raw/1ABA9F7C-16D2-454B-86DA-C643D6293F7D.webm",
+          "rawSha256": "d19b9b9401660589b2ce7b37e6a6d8288fcbb97c1850e5e1039b5443e32544f8",
+          "rawBytes": 227564,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":4134,\"inputFormat\":\"webm\",\"inputSize\":227564,\"outputSize\":67290,\"inputPeakDb\":-9,\"inputMeanDb\":-29.2,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-26.1,\"loudnessOutLufs\":-19.6,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":7,\"inputTruePeakDbtp\":-7.5,\"maxGainDb\":7,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.444354,\"trimReadEndSec\":4.878125,\"trimMarginSec\":0.35,\"trimLeadMarginSec\":0.3",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/1ABA9F7C-16D2-454B-86DA-C643D6293F7D.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:29:07.581Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.444354,
+            "trimReadEndSec": 4.878125,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 32242,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -19.6,
+            "plainLufs": -19.6,
+            "candidateLufs": -19.2,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 32242,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "06-raw.webm",
+            "trimmed": "06-trimmed.wav",
+            "enhanced": "06-enhanced.wav",
+            "players": [
+              {
+                "file": "06-A-trimmed.mp3",
+                "sha256": "eb4f168c428850a2bb56f2435efa3bd9450b2a562274e6bfc3e41ca37f12269a",
+                "truePeakDbtp": -6.9
+              },
+              {
+                "file": "06-B-enhanced.mp3",
+                "sha256": "0f8e70e6bce041cb095cc13e6f61c6fa2787bc98755123957a9c61e2d4a3c826",
+                "truePeakDbtp": -6
+              }
+            ]
+          },
+          "trimmedSha256": "0882267520a50de748ed81b085b9935f7bfe8075a162c43edca1e93caf968840",
+          "enhancedSha256": "106ab28cc9e523385521beccf03e8ab259f732c0166d69d1efb686cebb18d798",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0007149531908545725,
+            "before": [
+              {
+                "speechDbfs": -22.44012393237831,
+                "peakDbfs": -9.036534396843683,
+                "rmsDbfs": -26.91448980974026,
+                "durationSeconds": 4.134,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -23.341811123914724,
+                "peakDbfs": -9.087956518580127,
+                "rmsDbfs": -27.757384628077,
+                "durationSeconds": 4.134013605442177,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              2.4401239323783095,
+              3.3418111239147237
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264499313552765,
+                "peakDbfs": -6.854062949304865,
+                "rmsDbfs": -24.738853146336318,
+                "durationSeconds": 4.134013605442177,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.26521426674362,
+                "peakDbfs": -6.021265725902978,
+                "rmsDbfs": -24.68079553672821,
+                "durationSeconds": 4.134013605442177,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "1ABA9F7C-16D2-454B-86DA-C643D6293F7D",
+          "trimBounds": {
+            "detectedStartSec": 1.444354,
+            "detectedEndSec": 4.878125,
+            "renderedStartSec": 1.094,
+            "renderedDurationSeconds": 4.134,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 5.228000000000001
+          }
+        },
+        {
+          "number": 7,
+          "audioId": "f096bc80-d863-4452-9ddc-76dba7f9d8c3",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Sy'n siarad Cymraeg yn fwy hyderus",
+          "recordedAt": "2026-12-04T14:29:00.056546+00:00",
+          "masteredKey": "mastered/7D8B43FD-3E67-4306-9BA7-FE712531AEE5.mp3",
+          "rawKey": "raw/7D8B43FD-3E67-4306-9BA7-FE712531AEE5.webm",
+          "rawSha256": "d4203c595e321284c02315c5d77b9b507c34983eddac354ac74c91111b42f4f0",
+          "rawBytes": 212156,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":4960,\"inputFormat\":\"webm\",\"inputSize\":212156,\"outputSize\":80247,\"inputPeakDb\":-9,\"inputMeanDb\":-29.6,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-26.2,\"loudnessOutLufs\":-19,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":7.7,\"inputTruePeakDbtp\":-8.2,\"maxGainDb\":7.7,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.980333,\"trimReadEndSec\":6.59,\"trimMarginSec\":0.35,\"trimLeadMarginSec\":0.35,",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/7D8B43FD-3E67-4306-9BA7-FE712531AEE5.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:28:58.595Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.980333,
+            "trimReadEndSec": 6.59,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 64046,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -19,
+            "plainLufs": -19,
+            "candidateLufs": -18,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 64046,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "07-raw.webm",
+            "trimmed": "07-trimmed.wav",
+            "enhanced": "07-enhanced.wav",
+            "players": [
+              {
+                "file": "07-A-trimmed.mp3",
+                "sha256": "c286b17c0268e5f0c05a4c5f7d3963cea4ab8d2a3d2e717754e277a5af709ea8",
+                "truePeakDbtp": -5.8
+              },
+              {
+                "file": "07-B-enhanced.mp3",
+                "sha256": "56c8a7641205e96f928fde376cd1c7962ce7f099744d4474740aee302e0357e7",
+                "truePeakDbtp": -7
+              }
+            ]
+          },
+          "trimmedSha256": "9b2fb502d7047a792d5c5dceff26c5fdaadc9cbb0ac772c1095f8cfb9c4a1bf6",
+          "enhancedSha256": "7a085c4e95474c0ccc2ef4106fdc896cb8a08cc153a8c0ef1211388b7e83f5e1",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0006351340254227011,
+            "before": [
+              {
+                "speechDbfs": -23.431188020721066,
+                "peakDbfs": -8.958534855250784,
+                "rmsDbfs": -28.373558864211915,
+                "durationSeconds": 4.96,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -23.72763911535162,
+                "peakDbfs": -10.490807470970436,
+                "rmsDbfs": -28.725931232666582,
+                "durationSeconds": 4.96,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              3.4311880207210663,
+              3.7276391153516215
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264977324204835,
+                "peakDbfs": -5.787253883946186,
+                "rmsDbfs": -25.207461654761815,
+                "durationSeconds": 4.96,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264342190179413,
+                "peakDbfs": -7.024642400344052,
+                "rmsDbfs": -25.262796061727997,
+                "durationSeconds": 4.96,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "7D8B43FD-3E67-4306-9BA7-FE712531AEE5",
+          "trimBounds": {
+            "detectedStartSec": 1.980333,
+            "detectedEndSec": 6.59,
+            "renderedStartSec": 1.63,
+            "renderedDurationSeconds": 4.96,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0,
+            "renderedEndSec": 6.59
+          }
+        },
+        {
+          "number": 8,
+          "audioId": "310d5cfd-5573-4f56-99b4-7cf10f63406d",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Na fi",
+          "recordedAt": "2026-12-04T14:28:59.885432+00:00",
+          "masteredKey": "mastered/A9B4857A-11D9-40FB-B958-D4EF63A7B0D4.mp3",
+          "rawKey": "raw/A9B4857A-11D9-40FB-B958-D4EF63A7B0D4.webm",
+          "rawSha256": "86ee210a7dd6b4bd2283bd5fef6ee6598eee1b3f6341be5f4506f45272f9149a",
+          "rawBytes": 164006,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":3713,\"inputFormat\":\"webm\",\"inputSize\":164006,\"outputSize\":60603,\"inputPeakDb\":-8.4,\"inputMeanDb\":-31.2,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-26.4,\"loudnessOutLufs\":-18.4,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":8.7,\"inputTruePeakDbtp\":-9.2,\"maxGainDb\":8.7,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.726521,\"trimReadEndSec\":5.09,\"trimMarginSec\":0.35,\"trimLeadMarginSec\":0",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/A9B4857A-11D9-40FB-B958-D4EF63A7B0D4.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:28:58.291Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.726521,
+            "trimReadEndSec": 5.09,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": false,
+            "wallMs": 48080,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -18.4,
+            "plainLufs": -18.4,
+            "candidateLufs": -19.2,
+            "reason": "quieter-at-safe-peak-cap"
+          },
+          "enhancement": {
+            "wallMs": 48080,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "08-raw.webm",
+            "trimmed": "08-trimmed.wav",
+            "enhanced": "08-enhanced.wav",
+            "players": [
+              {
+                "file": "08-A-trimmed.mp3",
+                "sha256": "3a21107a7254d21d8f0c6ec744be34116fd9d366294d6df04fcb93efd2a3e33c",
+                "truePeakDbtp": -3.8
+              },
+              {
+                "file": "08-B-enhanced.mp3",
+                "sha256": "4840eeaa39b19b6f60a1c2ca143c8339ed414bdd76c2435a1934f838c79e5717",
+                "truePeakDbtp": -4.8
+              }
+            ]
+          },
+          "trimmedSha256": "04675a795ac38905a8f140e65b35a60126e41ebdbf344ca4d484cc56dad08bbd",
+          "enhancedSha256": "74fe1db1acc024e66d58d36f010e56c340f7c2bd353cd7ad4cd71939c62ed5d2",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0001348419748694596,
+            "before": [
+              {
+                "speechDbfs": -24.956517877722423,
+                "peakDbfs": -8.448241461097924,
+                "rmsDbfs": -29.883478155005147,
+                "durationSeconds": 3.713,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -25.5421887455281,
+                "peakDbfs": -10.157161657617479,
+                "rmsDbfs": -30.549981865892445,
+                "durationSeconds": 3.713015873015873,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              4.956517877722423,
+              5.542188745528101
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.26453458577678,
+                "peakDbfs": -3.771840907944667,
+                "rmsDbfs": -25.191608666234874,
+                "durationSeconds": 3.713015873015873,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.26439974380191,
+                "peakDbfs": -4.886219562413286,
+                "rmsDbfs": -25.27225645185844,
+                "durationSeconds": 3.713015873015873,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "A9B4857A-11D9-40FB-B958-D4EF63A7B0D4",
+          "trimBounds": {
+            "detectedStartSec": 1.726521,
+            "detectedEndSec": 5.09,
+            "renderedStartSec": 1.377,
+            "renderedDurationSeconds": 3.713,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0,
+            "renderedEndSec": 5.09
+          }
+        },
+        {
+          "number": 9,
+          "audioId": "ad28135e-ed74-4512-a5cc-d67ccc5254d5",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Yn fwy hyderus",
+          "recordedAt": "2026-12-04T14:28:53.718333+00:00",
+          "masteredKey": "mastered/C48A10FA-E939-4B6F-909B-F33CE468B9F0.mp3",
+          "rawKey": "raw/C48A10FA-E939-4B6F-909B-F33CE468B9F0.webm",
+          "rawSha256": "70bd0812052adbe517b98d47f3956e0dc8f4f7b1bb180daa164f1f5423dac9c5",
+          "rawBytes": 179414,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":3754,\"inputFormat\":\"webm\",\"inputSize\":179414,\"outputSize\":61021,\"inputPeakDb\":-9.4,\"inputMeanDb\":-30.1,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-25.4,\"loudnessOutLufs\":-18.1,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":7.8,\"inputTruePeakDbtp\":-8.3,\"maxGainDb\":7.8,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":0,\"trimReadEndSec\":3.403417,\"trimMarginSec\":0.35,\"trimLeadMarginSec\":0,\"t",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/C48A10FA-E939-4B6F-909B-F33CE468B9F0.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:28:52.256Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 0,
+            "trimReadEndSec": 3.403417,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 30728,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -18.1,
+            "plainLufs": -18.1,
+            "candidateLufs": -16.5,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 30728,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "09-raw.webm",
+            "trimmed": "09-trimmed.wav",
+            "enhanced": "09-enhanced.wav",
+            "players": [
+              {
+                "file": "09-A-trimmed.mp3",
+                "sha256": "c562c467372c040d031c214a6032123cdc7e58e59abba6a53699f2f836414295",
+                "truePeakDbtp": -6.4
+              },
+              {
+                "file": "09-B-enhanced.mp3",
+                "sha256": "5e4164196e391fe93a7efa1d5b2f42082a6159bc5f04fbeb547317b61da8b332",
+                "truePeakDbtp": -7.3
+              }
+            ]
+          },
+          "trimmedSha256": "5b8133014f5675639a3c964bb1bfb5dd36d8bcb6f8b30d7c1333b7119da275bb",
+          "enhancedSha256": "d4f9d4c939c9a1d783f218b03203cc05846dae2f70c20e5af9ffc9a9d9df9961",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0006464590544297266,
+            "before": [
+              {
+                "speechDbfs": -23.340569168727097,
+                "peakDbfs": -9.432528053434135,
+                "rmsDbfs": -28.45478016998946,
+                "durationSeconds": 3.7535,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -23.957838166732266,
+                "peakDbfs": -11.00019549067075,
+                "rmsDbfs": -29.06695700127406,
+                "durationSeconds": 3.753514739229025,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              3.3405691687270966,
+              3.957838166732266
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.263887569618035,
+                "peakDbfs": -6.40081934130442,
+                "rmsDbfs": -25.37811809769039,
+                "durationSeconds": 3.753514739229025,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264534028672465,
+                "peakDbfs": -7.314796351424835,
+                "rmsDbfs": -25.373620733477857,
+                "durationSeconds": 3.753514739229025,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "C48A10FA-E939-4B6F-909B-F33CE468B9F0",
+          "trimBounds": {
+            "detectedStartSec": 0,
+            "detectedEndSec": 3.403417,
+            "renderedStartSec": 0,
+            "renderedDurationSeconds": 3.7535,
+            "leadMarginSec": 0,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 3.7535
+          }
+        },
+        {
+          "number": 10,
+          "audioId": "261b4512-37a1-49a5-9031-e58d80c79c8d",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Sy'n siarad Cymraeg",
+          "recordedAt": "2026-12-04T14:28:53.541921+00:00",
+          "masteredKey": "mastered/BE9472A2-74AA-4EC0-AFD7-ECCAB77244F4.mp3",
+          "rawKey": "raw/BE9472A2-74AA-4EC0-AFD7-ECCAB77244F4.webm",
+          "rawSha256": "c083d4d9854eed4173fa47a733609a0e18d775c1fa5f45f26e5b85befd2fb61e",
+          "rawBytes": 169784,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":2919,\"inputFormat\":\"webm\",\"inputSize\":169784,\"outputSize\":47646,\"inputPeakDb\":-7.2,\"inputMeanDb\":-30.8,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-25.8,\"loudnessOutLufs\":-19.9,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":6.4,\"inputTruePeakDbtp\":-6.9,\"maxGainDb\":6.4,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.681937,\"trimReadEndSec\":3.901062,\"trimMarginSec\":0.35,\"trimLeadMarginSe",
+            "cadence": "natural",
+            "coursecode": "cym_n_for_eng",
+            "kind": "voiceover",
+            "mode": "script",
+            "rawkey": "raw/BE9472A2-74AA-4EC0-AFD7-ECCAB77244F4.webm",
+            "recordedby": "human",
+            "role": "target1",
+            "uploadedat": "2026-12-04T14:28:50.510Z",
+            "via": "recording",
+            "voiceid": "human_aran_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.681937,
+            "trimReadEndSec": 3.901062,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 53441,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -19.9,
+            "plainLufs": -19.9,
+            "candidateLufs": -18.6,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 53441,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "10-raw.webm",
+            "trimmed": "10-trimmed.wav",
+            "enhanced": "10-enhanced.wav",
+            "players": [
+              {
+                "file": "10-A-trimmed.mp3",
+                "sha256": "9af3e6261f3ef201674d67cf4fd4c3f0b9d0426d02cd9c4f93ac6d6f15f52040",
+                "truePeakDbtp": -4.2
+              },
+              {
+                "file": "10-B-enhanced.mp3",
+                "sha256": "244b04d9c54df7afbbd52002bdd76f0964aaf1a6c84edc09f811f0c4cd30081a",
+                "truePeakDbtp": -6.5
+              }
+            ]
+          },
+          "trimmedSha256": "8d11b8bfc92b2059458e9616692667dd00b7016c673c2ad084156d3cf5a39abf",
+          "enhancedSha256": "587bdebe271857044cd0a76e858c64f9f1e7f9a6a6e12313d509d1bef64f84e8",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0002652410313928044,
+            "before": [
+              {
+                "speechDbfs": -23.34743906548843,
+                "peakDbfs": -7.245060450220121,
+                "rmsDbfs": -28.343056970496015,
+                "durationSeconds": 2.9185,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -23.94196486786196,
+                "peakDbfs": -10.168370729360273,
+                "rmsDbfs": -28.940775454577686,
+                "durationSeconds": 2.918503401360544,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              3.3474390654884303,
+              3.9419648678619588
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264110751795048,
+                "peakDbfs": -4.161446626257026,
+                "rmsDbfs": -25.259798669119103,
+                "durationSeconds": 2.918503401360544,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.26437599282644,
+                "peakDbfs": -6.490823325951363,
+                "rmsDbfs": -25.263491284513094,
+                "durationSeconds": 2.918503401360544,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "BE9472A2-74AA-4EC0-AFD7-ECCAB77244F4",
+          "trimBounds": {
+            "detectedStartSec": 1.681937,
+            "detectedEndSec": 3.901062,
+            "renderedStartSec": 1.332,
+            "renderedDurationSeconds": 2.9185,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 4.2505
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "audioId": "bb0a328e-c67e-42ae-9056-501cf7a9c651",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "f576b7dd-6b3c-4e62-a01b-e31a3a17ed7c",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "225ebe0b-82e6-4101-bae5-15eaaac74531",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "82fb424a-269b-4bce-9673-67fb02133fb6",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "2fc3405c-fe87-4c94-84b9-91d22f3d6cda",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "4af2cd19-346c-4ef3-a13d-156018db053c",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "f096bc80-d863-4452-9ddc-76dba7f9d8c3",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "310d5cfd-5573-4f56-99b4-7cf10f63406d",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "ad28135e-ed74-4512-a5cc-d67ccc5254d5",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "261b4512-37a1-49a5-9031-e58d80c79c8d",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        }
+      ],
+      "completedAt": "2026-12-04T18:13:04.898Z"
+    },
+    {
+      "job": "23·AP",
+      "name": "Catrin",
+      "voiceId": "human_catrinlliar_cym_n",
+      "createdAt": "2026-12-04T18:05:56.308Z",
+      "baseCommit": "20a37c21faf13a5ea3be4e9f79ca29f8c56f1cce",
+      "apiPath": "/api/recording/voice/human_catrinlliar_cym_n/latest-takes?limit=10",
+      "selection": "10 latest takes, no selection by enhancement outcome",
+      "settings": {
+        "package": "resemble-enhance",
+        "version": "0.0.1",
+        "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+        "operation": "enhance",
+        "device": "cpu",
+        "threads": 8,
+        "lambd": 1,
+        "tau": 0.5,
+        "solver": "midpoint",
+        "nfe": 64,
+        "seed": 0
+      },
+      "chain": "production trim callback WAV -> original A / Resemble Enhance full B -> constant gain -> MP3",
+      "noWriteProvenance": {
+        "ssiDatabaseWrites": false,
+        "courseAudioWrites": false,
+        "revisionWrites": false,
+        "castingWrites": false,
+        "optInChanges": false,
+        "s3Writes": false,
+        "reads": [
+          "Popty latest-takes GET",
+          "committed S3 resolveRawKey/getRawTakeBuffer/getAudioSignedUrl",
+          "signed S3 metadata GET"
+        ],
+        "writes": [
+          "local evidence files only; separate clip-page publication to Command Surface"
+        ]
+      },
+      "plan": [
+        {
+          "audioId": "b03df6f9-08fd-4de7-9d4c-4ada547aa4e7",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Yn f'oed i, ti'n dysgu bod rhaid i drefi newid neu farw. Dw i jesd yn cadw'r hawl i rwgnach am y peth tra mae o'n digwydd.",
+          "recordedAt": "2026-12-04T16:30:46.782243+00:00",
+          "masteredKey": "mastered/6AA78383-1749-4975-B057-5A6288A55850.mp3"
+        },
+        {
+          "audioId": "c84679ae-040c-421c-9161-870ec279e473",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Wel dos, 'ta, a phaid â theimlo'n euog. Mi fydd y lle yma o hyd, hyd yn oed os ydy o'n edrych chydig yn wahanol.",
+          "recordedAt": "2026-12-04T16:30:33.858955+00:00",
+          "masteredKey": "mastered/A3B36573-4D57-4073-92C6-4CB207A278FA.mp3"
+        },
+        {
+          "audioId": "3422fb0f-0402-4f8d-999f-09b7c688cd6f",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Mi arhosais i. Mi faswn i'n licio deud mai bod yn driw i'r lle oedd o, ond a deud y gwir, wnes i jesd byth fynd ati i adael, ac wedyn un diwrnod mi sylwais i nad o'n i isio.",
+          "recordedAt": "2026-12-04T16:30:09.808388+00:00",
+          "masteredKey": "mastered/8AF760BC-C39C-4F99-B4CC-E2F62402EF2A.mp3"
+        },
+        {
+          "audioId": "26caa1f6-f3c7-4ced-a1b9-578d43c7ae04",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Roedd digon ohonon ni'n teimlo 'run fath. Mi adawodd hanner fy nosbarth i gynta medren nhw, a fedra i ddim deud mod i'n eu beio nhw.",
+          "recordedAt": "2026-12-04T16:29:52.471641+00:00",
+          "masteredKey": "mastered/D67C62E3-048A-4D4B-8829-88CEA78A2765.mp3"
+        },
+        {
+          "audioId": "8858a48b-8a2f-423e-9ade-52d59aec6aac",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Ddim yn well, na. Roeddan ni'n oerach ac yn dlotach, a doedd 'na ddim byd i'w neud ar ddydd Sul. Ond roeddat ti'n nabod pawb, er gwell neu er gwaeth.",
+          "recordedAt": "2026-12-04T16:29:38.425138+00:00",
+          "masteredKey": "mastered/ABB5AECF-1DBA-4622-B240-1B9E50223811.mp3"
+        },
+        {
+          "audioId": "8991f1ba-3046-4f3a-80ab-39602e20da49",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Ella dy fod ti'n iawn. Ond eto, bob tro mae rwbath fel 'na'n mynd, mae darn bach o'r dre o'n i'n ei nabod yn mynd efo fo.",
+          "recordedAt": "2026-12-04T16:29:23.260405+00:00",
+          "masteredKey": "mastered/BD37931E-82EB-42D3-95E7-60CE52DF3782.mp3"
+        },
+        {
+          "audioId": "9498031d-62e7-4e26-a4fa-5a3428675d80",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Do. Mi ges i fy nêt cynta yn y sinema 'na, yn ôl yn oes yr arth a'r blaidd.",
+          "recordedAt": "2026-12-04T16:29:12.220113+00:00",
+          "masteredKey": "mastered/EF1B482E-18FD-4635-98E3-242F22ECAD20.mp3"
+        },
+        {
+          "audioId": "85340a92-ac11-4319-bc98-11b8b1fd7f3e",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Mi ddalia i di at dy air. Rŵan, wyt ti'n mynd i brynu coffi i mi, 'ta ai'r ymddiheuriad ydy'r cwbl dw i'n ei gael?",
+          "recordedAt": "2026-12-04T16:29:01.869032+00:00",
+          "masteredKey": "mastered/DB64E1F0-901F-4663-8EB1-2C02814328ED.mp3"
+        },
+        {
+          "audioId": "60a1786d-e681-4db3-96cb-66570d72d30d",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Wel, ti yma rŵan, ac mi fasa'n well gen i gael y sgwrs yma na cholli ffrind ugain mlynedd.",
+          "recordedAt": "2026-12-04T16:28:47.672259+00:00",
+          "masteredKey": "mastered/C7BD9C85-5862-4ADA-AE81-FB62E3F3DF60.mp3"
+        },
+        {
+          "audioId": "27380a8b-3f6d-421a-9f4e-bfa50d7b6b33",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Be frifodd fwya oedd na wnest ti ffonio. Tair wythnos, a dim gair.",
+          "recordedAt": "2026-12-04T16:28:37.602989+00:00",
+          "masteredKey": "mastered/5ED8891D-34A1-4CC8-A305-317DB640971A.mp3"
+        }
+      ],
+      "samples": [
+        {
+          "number": 1,
+          "audioId": "b03df6f9-08fd-4de7-9d4c-4ada547aa4e7",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Yn f'oed i, ti'n dysgu bod rhaid i drefi newid neu farw. Dw i jesd yn cadw'r hawl i rwgnach am y peth tra mae o'n digwydd.",
+          "recordedAt": "2026-12-04T16:30:46.782243+00:00",
+          "masteredKey": "mastered/6AA78383-1749-4975-B057-5A6288A55850.mp3",
+          "rawKey": "raw/6AA78383-1749-4975-B057-5A6288A55850.webm",
+          "rawSha256": "bc6dfc2b0a049260ca84ae50ca744963dededd15abfcd9f98444a6535f53a564",
+          "rawBytes": 433646,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":10848,\"inputFormat\":\"webm\",\"inputSize\":433646,\"outputSize\":174706,\"inputPeakDb\":-14.7,\"inputMeanDb\":-32.8,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-31.2,\"loudnessOutLufs\":-18.7,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":12.9,\"inputTruePeakDbtp\":-13.4,\"maxGainDb\":12.9,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.576104,\"trimReadEndSec\":11.725479,\"trimMarginSec\":0.35,\"trimLeadM",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/6AA78383-1749-4975-B057-5A6288A55850.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S10-14",
+            "uploadedat": "2026-12-04T16:30:46.106Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.576104,
+            "trimReadEndSec": 11.725479,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 116232,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -18.7,
+            "plainLufs": -18.7,
+            "candidateLufs": -18,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 116232,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "01-raw.webm",
+            "trimmed": "01-trimmed.wav",
+            "enhanced": "01-enhanced.wav",
+            "players": [
+              {
+                "file": "01-A-trimmed.mp3",
+                "sha256": "00473d8f5f81090537e3351d8a1b7299b8e7652813cf2cb654aa32845574158c",
+                "truePeakDbtp": -7.2
+              },
+              {
+                "file": "01-B-enhanced.mp3",
+                "sha256": "be51c7c0ef5f1ea172257ffeb33c7068ec6c698cf18bb6bcf577ab8587a6f929",
+                "truePeakDbtp": -7.4
+              }
+            ]
+          },
+          "trimmedSha256": "e7c6a022d2276f03a6fb3bb214661bc5a450fb8a523405b2e248d5e74cbe54ed",
+          "enhancedSha256": "f5c68ad4bf2cd9fd9253722f9685021529bde2030b08a246cf925db6f573863f",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0008542274603620115,
+            "before": [
+              {
+                "speechDbfs": -27.62297708152407,
+                "peakDbfs": -14.654193229950103,
+                "rmsDbfs": -31.88433887890556,
+                "durationSeconds": 10.848,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.882973819602665,
+                "peakDbfs": -15.065573302558889,
+                "rmsDbfs": -32.24869482992503,
+                "durationSeconds": 10.848004535147393,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              7.62297708152407,
+              7.882973819602665
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264966388844407,
+                "peakDbfs": -7.253570932184196,
+                "rmsDbfs": -24.526445120825777,
+                "durationSeconds": 10.848004535147393,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264112161384045,
+                "peakDbfs": -7.429411307438494,
+                "rmsDbfs": -24.6300231156377,
+                "durationSeconds": 10.848004535147393,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "6AA78383-1749-4975-B057-5A6288A55850",
+          "trimBounds": {
+            "detectedStartSec": 1.576104,
+            "detectedEndSec": 11.725479,
+            "renderedStartSec": 1.226,
+            "renderedDurationSeconds": 10.848,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 12.074000000000002
+          }
+        },
+        {
+          "number": 2,
+          "audioId": "c84679ae-040c-421c-9161-870ec279e473",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Wel dos, 'ta, a phaid â theimlo'n euog. Mi fydd y lle yma o hyd, hyd yn oed os ydy o'n edrych chydig yn wahanol.",
+          "recordedAt": "2026-12-04T16:30:33.858955+00:00",
+          "masteredKey": "mastered/A3B36573-4D57-4073-92C6-4CB207A278FA.mp3",
+          "rawKey": "raw/A3B36573-4D57-4073-92C6-4CB207A278FA.webm",
+          "rawSha256": "86a79d3c79f2617086614d9c64ca36d5f351e9e08351ebe491101a13ecc514d5",
+          "rawBytes": 412460,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":9379,\"inputFormat\":\"webm\",\"inputSize\":412460,\"outputSize\":151300,\"inputPeakDb\":-13.2,\"inputMeanDb\":-33.5,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-31.4,\"loudnessOutLufs\":-20.1,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":11.7,\"inputTruePeakDbtp\":-12.2,\"maxGainDb\":11.7,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":2.088938,\"trimReadEndSec\":10.767542,\"trimMarginSec\":0.35,\"trimLeadMa",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/A3B36573-4D57-4073-92C6-4CB207A278FA.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S10-12",
+            "uploadedat": "2026-12-04T16:30:33.135Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 2.088938,
+            "trimReadEndSec": 10.767542,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 87718,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -20.1,
+            "plainLufs": -20.1,
+            "candidateLufs": -19.3,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 87718,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "02-raw.webm",
+            "trimmed": "02-trimmed.wav",
+            "enhanced": "02-enhanced.wav",
+            "players": [
+              {
+                "file": "02-A-trimmed.mp3",
+                "sha256": "07d2c0f626d602bc069e749d418821017c8331a611393d08afe1d0a8e95ea4df",
+                "truePeakDbtp": -5.6
+              },
+              {
+                "file": "02-B-enhanced.mp3",
+                "sha256": "503a0e46a2d39671f7535a6ea09c2f01b97499f653f793711c8ff06001468977",
+                "truePeakDbtp": -6.6
+              }
+            ]
+          },
+          "trimmedSha256": "a90e5d1e74dafc94bc0d7b780c25f70fc73b4ff0723f832f63b0c899cb87ea11",
+          "enhancedSha256": "6e1272330fc60a87d6fe6063f0b3d9fceab364f9f6c3ef8c51a3f0f87c28df19",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.000325810222662426,
+            "before": [
+              {
+                "speechDbfs": -27.862394876853966,
+                "peakDbfs": -13.184086549712921,
+                "rmsDbfs": -32.1176456817802,
+                "durationSeconds": 9.379,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.65329078536148,
+                "peakDbfs": -14.120721760344345,
+                "rmsDbfs": -31.903337492361686,
+                "durationSeconds": 9.379002267573696,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              7.8623948768539655,
+              7.653290785361481
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264336627869305,
+                "peakDbfs": -5.601419798192983,
+                "rmsDbfs": -24.519535559778944,
+                "durationSeconds": 9.379024943310657,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264662438091968,
+                "peakDbfs": -6.72780052401423,
+                "rmsDbfs": -24.51484091663186,
+                "durationSeconds": 9.379024943310657,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "A3B36573-4D57-4073-92C6-4CB207A278FA",
+          "trimBounds": {
+            "detectedStartSec": 2.088938,
+            "detectedEndSec": 10.767542,
+            "renderedStartSec": 1.739,
+            "renderedDurationSeconds": 9.379,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 11.118
+          }
+        },
+        {
+          "number": 3,
+          "audioId": "3422fb0f-0402-4f8d-999f-09b7c688cd6f",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Mi arhosais i. Mi faswn i'n licio deud mai bod yn driw i'r lle oedd o, ond a deud y gwir, wnes i jesd byth fynd ati i adael, ac wedyn un diwrnod mi sylwais i nad o'n i isio.",
+          "recordedAt": "2026-12-04T16:30:09.808388+00:00",
+          "masteredKey": "mastered/8AF760BC-C39C-4F99-B4CC-E2F62402EF2A.mp3",
+          "rawKey": "raw/8AF760BC-C39C-4F99-B4CC-E2F62402EF2A.webm",
+          "rawSha256": "1df9181949b3c8e9e5ebf631502316afccbe40495dc59d2dcaaada659297c2bd",
+          "rawBytes": 556910,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":14807,\"inputFormat\":\"webm\",\"inputSize\":556910,\"outputSize\":237817,\"inputPeakDb\":-14.7,\"inputMeanDb\":-31.7,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-30,\"loudnessOutLufs\":-17,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":13.5,\"inputTruePeakDbtp\":-14,\"maxGainDb\":13.5,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":0.999146,\"trimReadEndSec\":15.105937,\"trimMarginSec\":0.35,\"trimLeadMarginS",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/8AF760BC-C39C-4F99-B4CC-E2F62402EF2A.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S10-10",
+            "uploadedat": "2026-12-04T16:30:08.769Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 0.999146,
+            "trimReadEndSec": 15.105937,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 137808,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -17,
+            "plainLufs": -17,
+            "candidateLufs": -16.5,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 137808,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "03-raw.webm",
+            "trimmed": "03-trimmed.wav",
+            "enhanced": "03-enhanced.wav",
+            "players": [
+              {
+                "file": "03-A-trimmed.mp3",
+                "sha256": "ba223626255cb65202e5c1be22d16421cee814ed9fd18bb57b7fac1ff69c9b3f",
+                "truePeakDbtp": -7.6
+              },
+              {
+                "file": "03-B-enhanced.mp3",
+                "sha256": "37b04b5f26d56213e0be4ece4364c9563e40e3a281ff4530c3dd36f303f6ceef",
+                "truePeakDbtp": -7.9
+              }
+            ]
+          },
+          "trimmedSha256": "2350f5d1501c218938e0d6adfcaa4427557ad043d62a6ea5da55157857ed4b49",
+          "enhancedSha256": "e1eaa5826f8e17cd06011abfff9289f78f3b92b321d7342d246725fec8500c3e",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.000044160234097034845,
+            "before": [
+              {
+                "speechDbfs": -27.161055065350716,
+                "peakDbfs": -14.71540286498266,
+                "rmsDbfs": -30.98261644959606,
+                "durationSeconds": 14.807,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.638270042861702,
+                "peakDbfs": -15.248410480664072,
+                "rmsDbfs": -31.592646763806624,
+                "durationSeconds": 14.807006802721089,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              7.161055065350716,
+              7.638270042861702
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264634760915612,
+                "peakDbfs": -7.959626492853681,
+                "rmsDbfs": -24.086189172788217,
+                "durationSeconds": 14.807006802721089,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264590600681515,
+                "peakDbfs": -7.878458370086783,
+                "rmsDbfs": -24.218888056441333,
+                "durationSeconds": 14.807006802721089,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "8AF760BC-C39C-4F99-B4CC-E2F62402EF2A",
+          "trimBounds": {
+            "detectedStartSec": 0.999146,
+            "detectedEndSec": 15.105937,
+            "renderedStartSec": 0.649,
+            "renderedDurationSeconds": 14.807,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 15.456
+          }
+        },
+        {
+          "number": 4,
+          "audioId": "26caa1f6-f3c7-4ced-a1b9-578d43c7ae04",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Roedd digon ohonon ni'n teimlo 'run fath. Mi adawodd hanner fy nosbarth i gynta medren nhw, a fedra i ddim deud mod i'n eu beio nhw.",
+          "recordedAt": "2026-12-04T16:29:52.471641+00:00",
+          "masteredKey": "mastered/D67C62E3-048A-4D4B-8829-88CEA78A2765.mp3",
+          "rawKey": "raw/D67C62E3-048A-4D4B-8829-88CEA78A2765.webm",
+          "rawSha256": "a946fb2c56829f70214378a89658b8ec955be25a15e0340b1d6a76667db433f9",
+          "rawBytes": 485648,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":10873,\"inputFormat\":\"webm\",\"inputSize\":485648,\"outputSize\":175123,\"inputPeakDb\":-12.3,\"inputMeanDb\":-32.2,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-29.9,\"loudnessOutLufs\":-19.1,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":11.3,\"inputTruePeakDbtp\":-11.8,\"maxGainDb\":11.3,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":2.340833,\"trimReadEndSec\":12.514437,\"trimMarginSec\":0.35,\"trimLeadM",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/D67C62E3-048A-4D4B-8829-88CEA78A2765.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S10-08",
+            "uploadedat": "2026-12-04T16:29:51.779Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 2.340833,
+            "trimReadEndSec": 12.514437,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 87051,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -19.1,
+            "plainLufs": -19.1,
+            "candidateLufs": -18.5,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 87051,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "04-raw.webm",
+            "trimmed": "04-trimmed.wav",
+            "enhanced": "04-enhanced.wav",
+            "players": [
+              {
+                "file": "04-A-trimmed.mp3",
+                "sha256": "9470b7241efa135c62dfc804ff6f5fc403495ac71860ad08ee9cff302f3095c1",
+                "truePeakDbtp": -5.9
+              },
+              {
+                "file": "04-B-enhanced.mp3",
+                "sha256": "731be073891ef9fe3c9586c275b67d24959673d0a5b1251bd50f32b09494e49b",
+                "truePeakDbtp": -6.9
+              }
+            ]
+          },
+          "trimmedSha256": "62f122c9b2061eb4d09b2bc77f8ef4b031d1d189f3ace71c7e3873cb97001453",
+          "enhancedSha256": "38a2394542d66b67f86a540f4c8a03447fc0807ab28838e859befdfd6ef98a0c",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0007258450766123303,
+            "before": [
+              {
+                "speechDbfs": -26.726363888021286,
+                "peakDbfs": -12.318003421903661,
+                "rmsDbfs": -30.724750046189172,
+                "durationSeconds": 10.873,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -26.67956575726805,
+                "peakDbfs": -13.358410659084425,
+                "rmsDbfs": -30.73270128951501,
+                "durationSeconds": 10.873015873015873,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              6.726363888021286,
+              6.679565757268051
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.26472651338544,
+                "peakDbfs": -6.302449432632891,
+                "rmsDbfs": -24.2628815235823,
+                "durationSeconds": 10.873015873015873,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264000668308828,
+                "peakDbfs": -6.94066277488359,
+                "rmsDbfs": -24.316926554824757,
+                "durationSeconds": 10.873015873015873,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "D67C62E3-048A-4D4B-8829-88CEA78A2765",
+          "trimBounds": {
+            "detectedStartSec": 2.340833,
+            "detectedEndSec": 12.514437,
+            "renderedStartSec": 1.991,
+            "renderedDurationSeconds": 10.873,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 12.863999999999999
+          }
+        },
+        {
+          "number": 5,
+          "audioId": "8858a48b-8a2f-423e-9ade-52d59aec6aac",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Ddim yn well, na. Roeddan ni'n oerach ac yn dlotach, a doedd 'na ddim byd i'w neud ar ddydd Sul. Ond roeddat ti'n nabod pawb, er gwell neu er gwaeth.",
+          "recordedAt": "2026-12-04T16:29:38.425138+00:00",
+          "masteredKey": "mastered/ABB5AECF-1DBA-4622-B240-1B9E50223811.mp3",
+          "rawKey": "raw/ABB5AECF-1DBA-4622-B240-1B9E50223811.webm",
+          "rawSha256": "43b97b8407d0875a54fe057cc43c1e8c3298b7d3b0db9f234205b8ee169b2799",
+          "rawBytes": 499130,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":12811,\"inputFormat\":\"webm\",\"inputSize\":499130,\"outputSize\":206052,\"inputPeakDb\":-14,\"inputMeanDb\":-32.1,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-30.3,\"loudnessOutLufs\":-17.8,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":12.9,\"inputTruePeakDbtp\":-13.4,\"maxGainDb\":12.9,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.220708,\"trimReadEndSec\":13.332167,\"trimMarginSec\":0.35,\"trimLeadMar",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/ABB5AECF-1DBA-4622-B240-1B9E50223811.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S10-06",
+            "uploadedat": "2026-12-04T16:29:37.778Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.220708,
+            "trimReadEndSec": 13.332167,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 51776,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -17.8,
+            "plainLufs": -17.8,
+            "candidateLufs": -17.9,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 51776,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "05-raw.webm",
+            "trimmed": "05-trimmed.wav",
+            "enhanced": "05-enhanced.wav",
+            "players": [
+              {
+                "file": "05-A-trimmed.mp3",
+                "sha256": "f8c31f69c2644870b229705883739997555c6939a8e2137b251a819fca827586",
+                "truePeakDbtp": -7.2
+              },
+              {
+                "file": "05-B-enhanced.mp3",
+                "sha256": "6ba3de8c15bd28365dfbaf8fb63783b6ebb15b957fe3ea74cc622ac7d225816b",
+                "truePeakDbtp": -7.5
+              }
+            ]
+          },
+          "trimmedSha256": "d341a30ba82ea6938f36eb65b72681f09636cbda6570e9b3a2bca18fc4350d57",
+          "enhancedSha256": "3499a1d5e186ee617c115573ef2ddda6d80c432ee3b698e7222600ccd1357aec",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.00013435867917621636,
+            "before": [
+              {
+                "speechDbfs": -26.937764831493407,
+                "peakDbfs": -13.954937251948401,
+                "rmsDbfs": -31.26346960874997,
+                "durationSeconds": 12.811,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.278589726234003,
+                "peakDbfs": -14.621483816042087,
+                "rmsDbfs": -31.632598336711904,
+                "durationSeconds": 12.811020408163266,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              6.937764831493407,
+              7.278589726234003
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.263651541308995,
+                "peakDbfs": -7.231918098477644,
+                "rmsDbfs": -24.589403881757942,
+                "durationSeconds": 12.811020408163266,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.26378589998817,
+                "peakDbfs": -7.618297486142134,
+                "rmsDbfs": -24.61805225057343,
+                "durationSeconds": 12.811020408163266,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "ABB5AECF-1DBA-4622-B240-1B9E50223811",
+          "trimBounds": {
+            "detectedStartSec": 1.220708,
+            "detectedEndSec": 13.332167,
+            "renderedStartSec": 0.871,
+            "renderedDurationSeconds": 12.811,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 13.682
+          }
+        },
+        {
+          "number": 6,
+          "audioId": "8991f1ba-3046-4f3a-80ab-39602e20da49",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Ella dy fod ti'n iawn. Ond eto, bob tro mae rwbath fel 'na'n mynd, mae darn bach o'r dre o'n i'n ei nabod yn mynd efo fo.",
+          "recordedAt": "2026-12-04T16:29:23.260405+00:00",
+          "masteredKey": "mastered/BD37931E-82EB-42D3-95E7-60CE52DF3782.mp3",
+          "rawKey": "raw/BD37931E-82EB-42D3-95E7-60CE52DF3782.webm",
+          "rawSha256": "b71ebc142ff2e3c771e483abdbc67117c77aa08047688e81f5702080a90efc8a",
+          "rawBytes": 400904,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":9749,\"inputFormat\":\"webm\",\"inputSize\":400904,\"outputSize\":157151,\"inputPeakDb\":-13.7,\"inputMeanDb\":-32.1,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-30.2,\"loudnessOutLufs\":-18.4,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":12.2,\"inputTruePeakDbtp\":-12.7,\"maxGainDb\":12.2,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.020896,\"trimReadEndSec\":10.068792,\"trimMarginSec\":0.35,\"trimLeadMa",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/BD37931E-82EB-42D3-95E7-60CE52DF3782.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S10-04",
+            "uploadedat": "2026-12-04T16:29:22.567Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.020896,
+            "trimReadEndSec": 10.068792,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 38106,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -18.4,
+            "plainLufs": -18.4,
+            "candidateLufs": -17.6,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 38106,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "06-raw.webm",
+            "trimmed": "06-trimmed.wav",
+            "enhanced": "06-enhanced.wav",
+            "players": [
+              {
+                "file": "06-A-trimmed.mp3",
+                "sha256": "9eeeedb59ea10d15f56d04f194bdbfc558fe070e9fb8a2ad45c69f79752ce290",
+                "truePeakDbtp": -7.1
+              },
+              {
+                "file": "06-B-enhanced.mp3",
+                "sha256": "5a19ed9bd74329460237d20dd5b8a581e0da3b6d3862096aae98f50cf092fbe5",
+                "truePeakDbtp": -8
+              }
+            ]
+          },
+          "trimmedSha256": "efb3064b39eb405d7ad1b3afb8ec5aa875fc60401ab146a8ae74881ce7d8ec92",
+          "enhancedSha256": "f54241b90628c667938cd3c4d0e5629fd00d3887c31a08af09fa04cc892b2078",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.001174917645062834,
+            "before": [
+              {
+                "speechDbfs": -26.87478394732601,
+                "peakDbfs": -13.701285757088682,
+                "rmsDbfs": -30.99856833825219,
+                "durationSeconds": 9.7485,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.043000727617223,
+                "peakDbfs": -14.856959735785297,
+                "rmsDbfs": -31.18317198317282,
+                "durationSeconds": 9.748503401360544,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              6.874783947326009,
+              7.043000727617223
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264537857853533,
+                "peakDbfs": -7.0967151512776265,
+                "rmsDbfs": -24.38825703851016,
+                "durationSeconds": 9.748503401360544,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.26336294020847,
+                "peakDbfs": -8.085884367235131,
+                "rmsDbfs": -24.40423181321478,
+                "durationSeconds": 9.748503401360544,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "BD37931E-82EB-42D3-95E7-60CE52DF3782",
+          "trimBounds": {
+            "detectedStartSec": 1.020896,
+            "detectedEndSec": 10.068792,
+            "renderedStartSec": 0.671,
+            "renderedDurationSeconds": 9.7485,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 10.4195
+          }
+        },
+        {
+          "number": 7,
+          "audioId": "9498031d-62e7-4e26-a4fa-5a3428675d80",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Do. Mi ges i fy nêt cynta yn y sinema 'na, yn ôl yn oes yr arth a'r blaidd.",
+          "recordedAt": "2026-12-04T16:29:12.220113+00:00",
+          "masteredKey": "mastered/EF1B482E-18FD-4635-98E3-242F22ECAD20.mp3",
+          "rawKey": "raw/EF1B482E-18FD-4635-98E3-242F22ECAD20.webm",
+          "rawSha256": "b3edaf40287fe4836d5db230e1b4bba147c7c1d534c8fe6d1e9b7195a0c48a8d",
+          "rawBytes": 381644,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":7302,\"inputFormat\":\"webm\",\"inputSize\":381644,\"outputSize\":117863,\"inputPeakDb\":-15,\"inputMeanDb\":-33.2,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-30.2,\"loudnessOutLufs\":-16.5,\"loudnessConverged\":true,\"loudnessPasses\":1,\"loudnessGainDb\":14.1,\"inputTruePeakDbtp\":-14.6,\"maxGainDb\":14.1,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":2.810354,\"trimReadEndSec\":9.411604,\"trimMarginSec\":0.35,\"trimLeadMargin",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/EF1B482E-18FD-4635-98E3-242F22ECAD20.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S10-02",
+            "uploadedat": "2026-12-04T16:29:11.564Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 2.810354,
+            "trimReadEndSec": 9.411604,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 31139,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -16.5,
+            "plainLufs": -16.5,
+            "candidateLufs": -16.5,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 31139,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "07-raw.webm",
+            "trimmed": "07-trimmed.wav",
+            "enhanced": "07-enhanced.wav",
+            "players": [
+              {
+                "file": "07-A-trimmed.mp3",
+                "sha256": "1b89fafb36fa45e8ec868f0de19c0936c8d0c5f5aa95177f0c2cca9217e5de76",
+                "truePeakDbtp": -8
+              },
+              {
+                "file": "07-B-enhanced.mp3",
+                "sha256": "5fd84dfe228ff5256c930606edec767c34682d226c58ff7085fcffb150f571ac",
+                "truePeakDbtp": -7.9
+              }
+            ]
+          },
+          "trimmedSha256": "1288994fa8651d94511a3c1d412aff0fde31d6890135817c28082a7c6e7647e2",
+          "enhancedSha256": "0a50c04e7ddab4578df1a525addfc19015472aa357b0c780dc79e05b12e27930",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.000609336984993547,
+            "before": [
+              {
+                "speechDbfs": -27.335640171552726,
+                "peakDbfs": -15.039392495143655,
+                "rmsDbfs": -31.20941092719206,
+                "durationSeconds": 7.302,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.752006662987696,
+                "peakDbfs": -15.361457542411285,
+                "rmsDbfs": -31.70394704778904,
+                "durationSeconds": 7.302018140589569,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              7.3356401715527255,
+              7.7520066629876965
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264356656787275,
+                "peakDbfs": -8.089994888994589,
+                "rmsDbfs": -24.138269137756016,
+                "durationSeconds": 7.302018140589569,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.26374731980228,
+                "peakDbfs": -7.891539532619088,
+                "rmsDbfs": -24.21584611628915,
+                "durationSeconds": 7.302018140589569,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "EF1B482E-18FD-4635-98E3-242F22ECAD20",
+          "trimBounds": {
+            "detectedStartSec": 2.810354,
+            "detectedEndSec": 9.411604,
+            "renderedStartSec": 2.46,
+            "renderedDurationSeconds": 7.302,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 9.762
+          }
+        },
+        {
+          "number": 8,
+          "audioId": "85340a92-ac11-4319-bc98-11b8b1fd7f3e",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Mi ddalia i di at dy air. Rŵan, wyt ti'n mynd i brynu coffi i mi, 'ta ai'r ymddiheuriad ydy'r cwbl dw i'n ei gael?",
+          "recordedAt": "2026-12-04T16:29:01.869032+00:00",
+          "masteredKey": "mastered/DB64E1F0-901F-4663-8EB1-2C02814328ED.mp3",
+          "rawKey": "raw/DB64E1F0-901F-4663-8EB1-2C02814328ED.webm",
+          "rawSha256": "0174ceecbf8cecdeca5d3029bbe7d7b5f2eb6ffde8035ede8cc48d89af385671",
+          "rawBytes": 391274,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":9181,\"inputFormat\":\"webm\",\"inputSize\":391274,\"outputSize\":147956,\"inputPeakDb\":-13.5,\"inputMeanDb\":-32.2,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-30.3,\"loudnessOutLufs\":-18.7,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":12,\"inputTruePeakDbtp\":-12.5,\"maxGainDb\":12,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.553813,\"trimReadEndSec\":10.035229,\"trimMarginSec\":0.35,\"trimLeadMargin",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/DB64E1F0-901F-4663-8EB1-2C02814328ED.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S9-14",
+            "uploadedat": "2026-12-04T16:29:01.243Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.553813,
+            "trimReadEndSec": 10.035229,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 38669,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -18.7,
+            "plainLufs": -18.7,
+            "candidateLufs": -17.4,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 38669,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "08-raw.webm",
+            "trimmed": "08-trimmed.wav",
+            "enhanced": "08-enhanced.wav",
+            "players": [
+              {
+                "file": "08-A-trimmed.mp3",
+                "sha256": "f0a049be6ba14494be0221087643cba39d88f71d8c6729d01fc03aa7dca1f947",
+                "truePeakDbtp": -7
+              },
+              {
+                "file": "08-B-enhanced.mp3",
+                "sha256": "71b3f02191c7fa64446261295da0893dca8b7bf75ed1c48b46bbe72aab6438a0",
+                "truePeakDbtp": -8.5
+              }
+            ]
+          },
+          "trimmedSha256": "ea0fea74acea41215b3470b04aad68e3b65a3c534adcff6cc8ed4ca5348a0a90",
+          "enhancedSha256": "feda1823055c66f832a448c0d111d225495a6b0828acf7f419c0fd977fdc7ee3",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0006565227335073587,
+            "before": [
+              {
+                "speechDbfs": -26.69934707294989,
+                "peakDbfs": -13.481323465088494,
+                "rmsDbfs": -30.996885568123144,
+                "durationSeconds": 9.181,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -27.122687551006347,
+                "peakDbfs": -15.33688179919122,
+                "rmsDbfs": -31.35244115058633,
+                "durationSeconds": 9.181020408163265,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              6.699347072949891,
+              7.122687551006347
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.265083695419005,
+                "peakDbfs": -7.046582766656577,
+                "rmsDbfs": -24.5624568009459,
+                "durationSeconds": 9.181020408163265,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.264427172685497,
+                "peakDbfs": -8.476854708574349,
+                "rmsDbfs": -24.4942233156726,
+                "durationSeconds": 9.181020408163265,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "DB64E1F0-901F-4663-8EB1-2C02814328ED",
+          "trimBounds": {
+            "detectedStartSec": 1.553813,
+            "detectedEndSec": 10.035229,
+            "renderedStartSec": 1.204,
+            "renderedDurationSeconds": 9.181,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 10.385
+          }
+        },
+        {
+          "number": 9,
+          "audioId": "60a1786d-e681-4db3-96cb-66570d72d30d",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Wel, ti yma rŵan, ac mi fasa'n well gen i gael y sgwrs yma na cholli ffrind ugain mlynedd.",
+          "recordedAt": "2026-12-04T16:28:47.672259+00:00",
+          "masteredKey": "mastered/C7BD9C85-5862-4ADA-AE81-FB62E3F3DF60.mp3",
+          "rawKey": "raw/C7BD9C85-5862-4ADA-AE81-FB62E3F3DF60.webm",
+          "rawSha256": "e75bb56a111e6128a0fe3a4d6afefb01fafdd7b6ae406a2b0d18fa8ad90709f8",
+          "rawBytes": 368162,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":7463,\"inputFormat\":\"webm\",\"inputSize\":368162,\"outputSize\":120371,\"inputPeakDb\":-13.5,\"inputMeanDb\":-33,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-29.8,\"loudnessOutLufs\":-17.8,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":12.5,\"inputTruePeakDbtp\":-13,\"maxGainDb\":12.5,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":2.229062,\"trimReadEndSec\":8.990521,\"trimMarginSec\":0.35,\"trimLeadMarginS",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/C7BD9C85-5862-4ADA-AE81-FB62E3F3DF60.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S9-12",
+            "uploadedat": "2026-12-04T16:28:47.026Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 2.229062,
+            "trimReadEndSec": 8.990521,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 31309,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -17.8,
+            "plainLufs": -17.8,
+            "candidateLufs": -17.5,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 31309,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "09-raw.webm",
+            "trimmed": "09-trimmed.wav",
+            "enhanced": "09-enhanced.wav",
+            "players": [
+              {
+                "file": "09-A-trimmed.mp3",
+                "sha256": "695b25499466c3cb780d73965f46ad2e9de47eb6608554612eddb5c3d7db2fee",
+                "truePeakDbtp": -6.9
+              },
+              {
+                "file": "09-B-enhanced.mp3",
+                "sha256": "fd7e734c0b0bc35c084cafbd60c05a88b96f2e2f657d219bae357cb624e9aae4",
+                "truePeakDbtp": -7.2
+              }
+            ]
+          },
+          "trimmedSha256": "9254491ff77ff69306551ada7fd97464a161863ff3c4e1be6a279eeefae313a8",
+          "enhancedSha256": "091833aa141313dec4bea7963c916ad0b768d05a924094426bc528f6d9cd010a",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.00015889252333423087,
+            "before": [
+              {
+                "speechDbfs": -26.69159292684698,
+                "peakDbfs": -13.45571164171048,
+                "rmsDbfs": -31.099936774219948,
+                "durationSeconds": 7.4625,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -26.714535718880793,
+                "peakDbfs": -13.707480317703615,
+                "rmsDbfs": -31.12226908832642,
+                "durationSeconds": 7.462517006802721,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              6.69159292684698,
+              6.714535718880793
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264790595044886,
+                "peakDbfs": -6.979797997470491,
+                "rmsDbfs": -24.673125654381927,
+                "durationSeconds": 7.462517006802721,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.26463170252155,
+                "peakDbfs": -7.268536669509977,
+                "rmsDbfs": -24.67241886287745,
+                "durationSeconds": 7.462517006802721,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "C7BD9C85-5862-4ADA-AE81-FB62E3F3DF60",
+          "trimBounds": {
+            "detectedStartSec": 2.229062,
+            "detectedEndSec": 8.990521,
+            "renderedStartSec": 1.879,
+            "renderedDurationSeconds": 7.4625,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 9.3415
+          }
+        },
+        {
+          "number": 10,
+          "audioId": "27380a8b-3f6d-421a-9f4e-bfa50d7b6b33",
+          "courseCode": "cym_n_for_eng",
+          "role": "target1",
+          "text": "Be frifodd fwya oedd na wnest ti ffonio. Tair wythnos, a dim gair.",
+          "recordedAt": "2026-12-04T16:28:37.602989+00:00",
+          "masteredKey": "mastered/5ED8891D-34A1-4CC8-A305-317DB640971A.mp3",
+          "rawKey": "raw/5ED8891D-34A1-4CC8-A305-317DB640971A.webm",
+          "rawSha256": "30cbcd255c01605b3d1762bdfd3f6b7399d86ecf393eac4773bb17561117e908",
+          "rawBytes": 291122,
+          "recordingDevice": null,
+          "deviceSource": null,
+          "deviceGap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone.",
+          "readStyle": "natural",
+          "sourceMetadata": {
+            "audioprocessing": "{\"processed\":true,\"format\":\"mp3\",\"sampleRate\":44100,\"channels\":1,\"bitrate\":128000,\"durationMs\":6378,\"inputFormat\":\"webm\",\"inputSize\":291122,\"outputSize\":103234,\"inputPeakDb\":-15.9,\"inputMeanDb\":-34.1,\"inputAudible\":true,\"keptWhole\":false,\"loudnessInLufs\":-31.7,\"loudnessOutLufs\":-17.5,\"loudnessConverged\":false,\"loudnessPasses\":1,\"loudnessGainDb\":14.7,\"inputTruePeakDbtp\":-15.2,\"maxGainDb\":14.7,\"filters\":{\"trimSilence\":true,\"trimReadStartSec\":1.256062,\"trimReadEndSec\":6.9335,\"trimMarginSec\":0.35,\"trimLeadMargi",
+            "coursecode": "cym_n_for_eng",
+            "kind": "target",
+            "mode": "pod",
+            "podid": "cym_n_for_eng:pod-3",
+            "rawkey": "raw/5ED8891D-34A1-4CC8-A305-317DB640971A.webm",
+            "recordedby": "human",
+            "sentenceid": "cym_n_for_eng:pod-3:S9-10",
+            "uploadedat": "2026-12-04T16:28:36.919Z",
+            "via": "recording",
+            "voiceid": "human_catrinlliar_cym_n"
+          },
+          "trim": {
+            "trimSilence": true,
+            "trimReadStartSec": 1.256062,
+            "trimReadEndSec": 6.9335,
+            "trimMarginSec": 0.35,
+            "trimLeadMarginSec": 0.35,
+            "trimTailMarginSec": 0.35,
+            "trimFoundRead": true,
+            "normalize": true,
+            "masteringPreset": null,
+            "equalization": null,
+            "targetLUFS": -16,
+            "highpassHz": 80
+          },
+          "productionSelection": {
+            "applied": true,
+            "wallMs": 28473,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            },
+            "referenceLufs": -17.5,
+            "plainLufs": -17.5,
+            "candidateLufs": -17.7,
+            "reason": "level-preserved"
+          },
+          "enhancement": {
+            "wallMs": 28473,
+            "settings": {
+              "package": "resemble-enhance",
+              "version": "0.0.1",
+              "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+              "operation": "enhance",
+              "device": "cpu",
+              "threads": 8,
+              "lambd": 1,
+              "tau": 0.5,
+              "solver": "midpoint",
+              "nfe": 64,
+              "seed": 0
+            }
+          },
+          "files": {
+            "raw": "10-raw.webm",
+            "trimmed": "10-trimmed.wav",
+            "enhanced": "10-enhanced.wav",
+            "players": [
+              {
+                "file": "10-A-trimmed.mp3",
+                "sha256": "c10a610892e301cc623666e416a6c1bd0afa7ab3748bcec820263bff4afd3720",
+                "truePeakDbtp": -7.7
+              },
+              {
+                "file": "10-B-enhanced.mp3",
+                "sha256": "7c777e1ed2803a7f526a4ad87b4a705c8619b371ac4223b5943045bb7acea5ac",
+                "truePeakDbtp": -7.4
+              }
+            ]
+          },
+          "trimmedSha256": "49cb1b36feb857642a4fc66556fc85db62158df67c599115a94faab4b04e912f",
+          "enhancedSha256": "6c48c5fba853a8182c21fe577980acd5a826d740444b938bd13f1dc94da7dc05",
+          "listeningMatch": {
+            "method": "RMS of loudest 30% of complete 50 ms frames; constant gain only; measured final MP3",
+            "commonTargetDbfs": -20,
+            "differenceDb": 0.0010950789653669801,
+            "before": [
+              {
+                "speechDbfs": -28.44839485768364,
+                "peakDbfs": -15.925105050423403,
+                "rmsDbfs": -32.602960458331,
+                "durationSeconds": 6.3775,
+                "sampleRate": 48000,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              },
+              {
+                "speechDbfs": -28.828586083730553,
+                "peakDbfs": -16.01199434648423,
+                "rmsDbfs": -33.01308877116212,
+                "durationSeconds": 6.377505668934241,
+                "sampleRate": 44100,
+                "codec": "pcm_f32le",
+                "container": "wav"
+              }
+            ],
+            "appliedGainDb": [
+              8.448394857683638,
+              8.828586083730553
+            ],
+            "after": [
+              {
+                "speechDbfs": -20.264610373941725,
+                "peakDbfs": -7.7531532809888795,
+                "rmsDbfs": -24.418908234371834,
+                "durationSeconds": 6.377505668934241,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              },
+              {
+                "speechDbfs": -20.263515294976358,
+                "peakDbfs": -7.42120498550359,
+                "rmsDbfs": -24.447634531158737,
+                "durationSeconds": 6.377505668934241,
+                "sampleRate": 44100,
+                "codec": "mp3",
+                "container": "mp3"
+              }
+            ]
+          },
+          "takeUuid": "5ED8891D-34A1-4CC8-A305-317DB640971A",
+          "trimBounds": {
+            "detectedStartSec": 1.256062,
+            "detectedEndSec": 6.9335,
+            "renderedStartSec": 0.906,
+            "renderedDurationSeconds": 6.3775,
+            "leadMarginSec": 0.35,
+            "tailMarginSec": 0.35,
+            "renderedEndSec": 7.2835
+          }
+        }
+      ],
+      "gaps": [
+        {
+          "audioId": "b03df6f9-08fd-4de7-9d4c-4ada547aa4e7",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "c84679ae-040c-421c-9161-870ec279e473",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "3422fb0f-0402-4f8d-999f-09b7c688cd6f",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "26caa1f6-f3c7-4ced-a1b9-578d43c7ae04",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "8858a48b-8a2f-423e-9ade-52d59aec6aac",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "8991f1ba-3046-4f3a-80ab-39602e20da49",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "9498031d-62e7-4e26-a4fa-5a3428675d80",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "85340a92-ac11-4319-bc98-11b8b1fd7f3e",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "60a1786d-e681-4db3-96cb-66570d72d30d",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        },
+        {
+          "audioId": "27380a8b-3f6d-421a-9f4e-bfa50d7b6b33",
+          "gap": "No device metadata on mastered object; today’s capture record is absent from the nightly QA copy. Capture is unknown, not assumed phone."
+        }
+      ],
+      "completedAt": "2026-12-04T18:17:20.243Z"
+    }
+  ],
+  "summary": {
+    "pairs": 20,
+    "players": 40,
+    "missingDeviceMetadata": 20,
+    "maxPairDifferenceDb": 0.001454437615176829,
+    "highestTruePeakDbtp": -3.8,
+    "productionFallbacks": 1,
+    "enhancedSeconds": 128.217,
+    "enhanceWallSeconds": 1054.559
+  },
+  "publication": {
+    "listeningUrl": "https://watson-1.tail4968cb.ts.net/d/f2f9e8f0",
+    "publisherUrl": "https://watson.saysomethingin.app/k/Gd50cXdTGHGx6gQ0rxLD6L/d/f2f9e8f0",
+    "publisher": "node /home/tomcassidy/command-surface/tools/clip-page.cjs spec.json",
+    "players": 40,
+    "playbackEvidence": "playback.json",
+    "playbackEvidenceSha256": "923bc8afd6bc51e2ca9f75641ddcda5684f6ba5839679b2168f1197dafa09da3",
+    "specSha256": "9bb50d5ecb7e9da216e82f9767ed43d080c03aa9a03171a1c68ff6d64764a39a"
+  }
+}

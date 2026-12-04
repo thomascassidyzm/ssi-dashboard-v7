@@ -1,0 +1,62 @@
+23·AP — Aran + Catrin listening-only preview, 4 December 2026
+
+Listening page: https://watson-1.tail4968cb.ts.net/d/f2f9e8f0
+Publisher URL: https://watson.saysomethingin.app/k/Gd50cXdTGHGx6gQ0rxLD6L/d/f2f9e8f0
+
+Completed: 10 Aran pairs and 10 Catrin pairs, 40 MP3 players. Latest ten
+takes per speaker from Popty's signed latest-takes API, without selecting
+by enhancement outcome. Aran's examples are short phrases; Catrin's are
+longer dialogue. The API's recordedAt field is a filing timestamp.
+
+A is the isolated original WAV from the production trim callback.
+B is that identical trimmed input through Resemble Enhance (full).
+The callback saves B before the unchanged production selector runs.
+Neither player uses the returned mastered buffer. No downstream high-pass,
+EQ, compression or house mastering is present in the listening files.
+Both sides receive constant gain and one MP3 encode for listening.
+
+Final decoded MP3 speech-level difference: maximum 0.001454437615176829 dB,
+using the RMS of the loudest 30% of complete 50 ms frames. Final true peak:
+maximum -3.8 dBTP. One offline mastered candidate (Aran 08) was rejected by
+the unchanged selector; its B player nevertheless contains the actual
+enhanced candidate. This is not a live eligibility decision.
+
+EXPLICIT GAP: device metadata is unavailable for all 20 takes. S3 mastered
+objects omit it. The committed, unchanged take-capture-record.cjs lookup
+was routed by the guard to ssi_copy_20261204t033000z and returned no rows
+for today's Aran/Catrin captures. No bypass or handwritten database query
+was attempted. All players say capture unknown; no phone assumption or
+device-specific EQ was used. Takes with limited lead/tail room are labelled.
+No auditory quality verdict is claimed: this is Tom's listening gate.
+
+No shared SSi database, course audio, revision, casting, S3 or live opt-in
+writes. Production services, selector, peak cap and committed read tools
+are byte-for-byte unchanged from base 20a37c21f. The only external writes
+are the explicitly requested Command Surface listening-page publication.
+
+Evidence: manifest.json records raw hashes, raw take UUIDs, course clip IDs,
+S3 keys, source metadata, trim bounds, settings, actual measurements and
+no-write provenance. spec.json is the exact clip-page input. playback.json
+records verification of the published files. verify-page.cjs is that
+operational playback check, not a test suite. Syntax checks passed; no
+test suites were run. The installed model's SHA-256 and seeded wrapper
+were checked against the pinned committed configuration.
+
+Raw bytes, intermediate WAVs, MP3s and render logs are retained outside the
+disposable worktree at:
+/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview
+The published MP3 attachments are separate durable copies. Binary evidence
+is deliberately outside git; the evidence manifest and publication receipt
+are committed here.
+
+Rendering command (run once per speaker, count capped at ten):
+node tools/audio/post-trim-enhance-probe.cjs --offline-preview --voice human_aran_cym_n --name Aran --count 10 --out /home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran
+node tools/audio/post-trim-enhance-probe.cjs --offline-preview --voice human_catrinlliar_cym_n --name Catrin --count 10 --out /home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin
+
+Assemble local evidence and spec:
+node tools/audio/post-trim-enhance-preview-page.cjs /home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview ops/aran-catrin-enhance-preview
+
+Publication (completed; do not rerun merely to view the page):
+node /home/tomcassidy/command-surface/tools/clip-page.cjs ops/aran-catrin-enhance-preview/spec.json
+
+Landing: cs/23-popty-aran-catrin-10-each-trimme. Not merged or deployed.

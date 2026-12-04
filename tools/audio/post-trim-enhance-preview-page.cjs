@@ -38,16 +38,20 @@ async function main() {
     const check = (file, expected) => { if (sha(path.join(dir, file)) !== expected) throw new Error(`hash mismatch: ${file}`) }
     check(s.files.raw, s.rawSha256); check(s.files.trimmed, s.trimmedSha256); check(s.files.enhanced, s.enhancedSha256)
     if (s.trimmedSha256 === s.enhancedSha256) throw new Error('identical A/B')
+    s.takeUuid = path.basename(s.rawKey, path.extname(s.rawKey))
     s.trimBounds = { detectedStartSec: s.trim.trimReadStartSec, detectedEndSec: s.trim.trimReadEndSec,
       renderedStartSec: Number(Math.max(0, s.trim.trimReadStartSec - s.trim.trimMarginSec).toFixed(3)),
       renderedDurationSeconds: s.listeningMatch.before[0].durationSeconds,
       leadMarginSec: s.trim.trimLeadMarginSec, tailMarginSec: s.trim.trimTailMarginSec }
+    s.trimBounds.renderedEndSec = s.trimBounds.renderedStartSec + s.trimBounds.renderedDurationSeconds
+    const shortRoom = s.trim.trimLeadMarginSec < 0.35 || s.trim.trimTailMarginSec < 0.35
+      ? ` · Original room: ${Math.round(s.trim.trimLeadMarginSec * 1000)} ms before / ${Math.round(s.trim.trimTailMarginSec * 1000)} ms after detected speech` : ''
     for (const [i, p] of s.files.players.entries()) {
       check(p.file, p.sha256)
       p.truePeakDbtp = await measureTruePeak(path.join(dir, p.file))
       if (!Number.isFinite(p.truePeakDbtp) || p.truePeakDbtp > -1) throw new Error(`unsafe preview true peak: ${p.file}`)
-      const variant = i === 0 ? 'A — Trimmed original' : 'B — Same trim + Resemble Enhance (full)'
-      clips.push({ label: `${m.name} ${String(s.number).padStart(2, '0')}${i === 0 ? 'A' : 'B'} · ${variant} · ${s.text} · Capture: ${s.recordingDevice || 'unknown (metadata unavailable)'} · Take ${s.audioId}`, file: path.join(dir, p.file) })
+      const variant = i === 0 ? 'Trimmed original' : 'Same trim + Resemble Enhance (full)'
+      clips.push({ label: `${m.name} ${String(s.number).padStart(2, '0')}${i === 0 ? 'A' : 'B'} · ${variant} · ${s.text} · Capture: ${s.recordingDevice || 'unknown (metadata unavailable)'}${shortRoom} · Take ${s.takeUuid}`, file: path.join(dir, p.file) })
     }
   }
   const all = manifests.flatMap(m => m.samples)
@@ -58,9 +62,10 @@ async function main() {
     productionFallbacks: all.filter(s => !s.productionSelection.applied).length,
     enhancedSeconds: all.reduce((n, s) => n + s.listeningMatch.before[0].durationSeconds, 0),
     enhanceWallSeconds: all.reduce((n, s) => n + s.enhancement.wallMs / 1000, 0) }
+  const displayedDifference = (Math.ceil(evidence.summary.maxPairDifferenceDb * 1000) / 1000).toFixed(3)
   const spec = { title: 'Aran + Catrin: trimmed original versus Resemble Enhance — 10 takes each',
     intro: `20 pairs from today’s latest retained takes: 10 Aran short phrases, then 10 Catrin dialogue clips. In each pair, A is the trimmed original and B is the same trimmed phrase processed with Resemble Enhance (full). Both have only constant gain for listening, followed by MP3 encoding. No downstream mastering or device EQ is included.\n\n` +
-      `The final MP3 pairs match within ${evidence.summary.maxPairDifferenceDb.toFixed(3)} dB using the RMS of the loudest 30% of 50 ms frames. This is a speech-level match, not a claim of identical perceived loudness. Every B is the actual enhanced candidate, even if the unchanged selector rejects its master during this offline run.\n\n` +
+      `The final MP3 pairs match within ${displayedDifference} dB using the RMS of the loudest 30% of 50 ms frames. This is a speech-level match, not a claim of identical perceived loudness. Every B is the actual enhanced candidate, even if the unchanged selector rejects its master during this offline run.\n\n` +
       `Capture provenance gap: ${evidence.summary.missingDeviceMetadata}/20 takes have no device metadata on the S3 object. The permitted capture-record tool reads the overnight QA copy, before today’s takes. Their devices are unknown; neither speaker is assumed to be using a phone. The dates returned by latest-takes are filing timestamps, not independently verified capture times.\n\n` +
       `Listening experiment only. No course audio, recording revisions, casting or SSi database writes; no live enhancement opt-in for Aran or Catrin. Resemble Enhance 0.0.1, full enhancement, lambda 1, tau 0.5, midpoint, 64 evaluations, seed 0.\n\nListen for room noise, clarity, consonants and whether the voice still sounds natural.`, clips }
   write(path.join(report, 'manifest.json'), evidence)

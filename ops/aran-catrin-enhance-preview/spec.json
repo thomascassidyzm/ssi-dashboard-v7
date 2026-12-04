@@ -1,0 +1,166 @@
+{
+  "title": "Aran + Catrin: trimmed original versus Resemble Enhance — 10 takes each",
+  "intro": "20 pairs from today’s latest retained takes: 10 Aran short phrases, then 10 Catrin dialogue clips. In each pair, A is the trimmed original and B is the same trimmed phrase processed with Resemble Enhance (full). Both have only constant gain for listening, followed by MP3 encoding. No downstream mastering or device EQ is included.\n\nThe final MP3 pairs match within 0.002 dB using the RMS of the loudest 30% of 50 ms frames. This is a speech-level match, not a claim of identical perceived loudness. Every B is the actual enhanced candidate, even if the unchanged selector rejects its master during this offline run.\n\nCapture provenance gap: 20/20 takes have no device metadata on the S3 object. The permitted capture-record tool reads the overnight QA copy, before today’s takes. Their devices are unknown; neither speaker is assumed to be using a phone. The dates returned by latest-takes are filing timestamps, not independently verified capture times.\n\nListening experiment only. No course audio, recording revisions, casting or SSi database writes; no live enhancement opt-in for Aran or Catrin. Resemble Enhance 0.0.1, full enhancement, lambda 1, tau 0.5, midpoint, 64 evaluations, seed 0.\n\nListen for room noise, clarity, consonants and whether the voice still sounds natural.",
+  "clips": [
+    {
+      "label": "Aran 01A · Trimmed original · Diolch, mae hynna'n glên iawn · Capture: unknown (metadata unavailable) · Take 9D4841C2-D83B-4E63-8A0F-8FDD0D338AAC",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/01-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 01B · Same trim + Resemble Enhance (full) · Diolch, mae hynna'n glên iawn · Capture: unknown (metadata unavailable) · Take 9D4841C2-D83B-4E63-8A0F-8FDD0D338AAC",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/01-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 02A · Trimmed original · Diolch mae hynna yn glên · Capture: unknown (metadata unavailable) · Take E2403C5A-F9D7-4F3B-95E8-E5B68D2127C2",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/02-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 02B · Same trim + Resemble Enhance (full) · Diolch mae hynna yn glên · Capture: unknown (metadata unavailable) · Take E2403C5A-F9D7-4F3B-95E8-E5B68D2127C2",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/02-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 03A · Trimmed original · Yn glên · Capture: unknown (metadata unavailable) · Take 72DBC327-4E02-423D-9672-646B24671B2A",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/03-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 03B · Same trim + Resemble Enhance (full) · Yn glên · Capture: unknown (metadata unavailable) · Take 72DBC327-4E02-423D-9672-646B24671B2A",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/03-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 04A · Trimmed original · Diolch mae hynna · Capture: unknown (metadata unavailable) · Take AB18A792-C823-4186-A183-8823CDC2A872",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/04-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 04B · Same trim + Resemble Enhance (full) · Diolch mae hynna · Capture: unknown (metadata unavailable) · Take AB18A792-C823-4186-A183-8823CDC2A872",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/04-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 05A · Trimmed original · Mae hynna · Capture: unknown (metadata unavailable) · Take 5340725F-EAEB-4A70-82A5-EB88C5089E21",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/05-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 05B · Same trim + Resemble Enhance (full) · Mae hynna · Capture: unknown (metadata unavailable) · Take 5340725F-EAEB-4A70-82A5-EB88C5089E21",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/05-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 06A · Trimmed original · Sy'n siarad Cymraeg yn fwy hyderus na fi · Capture: unknown (metadata unavailable) · Take 1ABA9F7C-16D2-454B-86DA-C643D6293F7D",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/06-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 06B · Same trim + Resemble Enhance (full) · Sy'n siarad Cymraeg yn fwy hyderus na fi · Capture: unknown (metadata unavailable) · Take 1ABA9F7C-16D2-454B-86DA-C643D6293F7D",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/06-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 07A · Trimmed original · Sy'n siarad Cymraeg yn fwy hyderus · Capture: unknown (metadata unavailable) · Original room: 350 ms before / 0 ms after detected speech · Take 7D8B43FD-3E67-4306-9BA7-FE712531AEE5",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/07-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 07B · Same trim + Resemble Enhance (full) · Sy'n siarad Cymraeg yn fwy hyderus · Capture: unknown (metadata unavailable) · Original room: 350 ms before / 0 ms after detected speech · Take 7D8B43FD-3E67-4306-9BA7-FE712531AEE5",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/07-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 08A · Trimmed original · Na fi · Capture: unknown (metadata unavailable) · Original room: 350 ms before / 0 ms after detected speech · Take A9B4857A-11D9-40FB-B958-D4EF63A7B0D4",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/08-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 08B · Same trim + Resemble Enhance (full) · Na fi · Capture: unknown (metadata unavailable) · Original room: 350 ms before / 0 ms after detected speech · Take A9B4857A-11D9-40FB-B958-D4EF63A7B0D4",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/08-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 09A · Trimmed original · Yn fwy hyderus · Capture: unknown (metadata unavailable) · Original room: 0 ms before / 350 ms after detected speech · Take C48A10FA-E939-4B6F-909B-F33CE468B9F0",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/09-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 09B · Same trim + Resemble Enhance (full) · Yn fwy hyderus · Capture: unknown (metadata unavailable) · Original room: 0 ms before / 350 ms after detected speech · Take C48A10FA-E939-4B6F-909B-F33CE468B9F0",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/09-B-enhanced.mp3"
+    },
+    {
+      "label": "Aran 10A · Trimmed original · Sy'n siarad Cymraeg · Capture: unknown (metadata unavailable) · Take BE9472A2-74AA-4EC0-AFD7-ECCAB77244F4",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/10-A-trimmed.mp3"
+    },
+    {
+      "label": "Aran 10B · Same trim + Resemble Enhance (full) · Sy'n siarad Cymraeg · Capture: unknown (metadata unavailable) · Take BE9472A2-74AA-4EC0-AFD7-ECCAB77244F4",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/aran/10-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 01A · Trimmed original · Yn f'oed i, ti'n dysgu bod rhaid i drefi newid neu farw. Dw i jesd yn cadw'r hawl i rwgnach am y peth tra mae o'n digwydd. · Capture: unknown (metadata unavailable) · Take 6AA78383-1749-4975-B057-5A6288A55850",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/01-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 01B · Same trim + Resemble Enhance (full) · Yn f'oed i, ti'n dysgu bod rhaid i drefi newid neu farw. Dw i jesd yn cadw'r hawl i rwgnach am y peth tra mae o'n digwydd. · Capture: unknown (metadata unavailable) · Take 6AA78383-1749-4975-B057-5A6288A55850",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/01-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 02A · Trimmed original · Wel dos, 'ta, a phaid â theimlo'n euog. Mi fydd y lle yma o hyd, hyd yn oed os ydy o'n edrych chydig yn wahanol. · Capture: unknown (metadata unavailable) · Take A3B36573-4D57-4073-92C6-4CB207A278FA",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/02-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 02B · Same trim + Resemble Enhance (full) · Wel dos, 'ta, a phaid â theimlo'n euog. Mi fydd y lle yma o hyd, hyd yn oed os ydy o'n edrych chydig yn wahanol. · Capture: unknown (metadata unavailable) · Take A3B36573-4D57-4073-92C6-4CB207A278FA",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/02-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 03A · Trimmed original · Mi arhosais i. Mi faswn i'n licio deud mai bod yn driw i'r lle oedd o, ond a deud y gwir, wnes i jesd byth fynd ati i adael, ac wedyn un diwrnod mi sylwais i nad o'n i isio. · Capture: unknown (metadata unavailable) · Take 8AF760BC-C39C-4F99-B4CC-E2F62402EF2A",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/03-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 03B · Same trim + Resemble Enhance (full) · Mi arhosais i. Mi faswn i'n licio deud mai bod yn driw i'r lle oedd o, ond a deud y gwir, wnes i jesd byth fynd ati i adael, ac wedyn un diwrnod mi sylwais i nad o'n i isio. · Capture: unknown (metadata unavailable) · Take 8AF760BC-C39C-4F99-B4CC-E2F62402EF2A",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/03-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 04A · Trimmed original · Roedd digon ohonon ni'n teimlo 'run fath. Mi adawodd hanner fy nosbarth i gynta medren nhw, a fedra i ddim deud mod i'n eu beio nhw. · Capture: unknown (metadata unavailable) · Take D67C62E3-048A-4D4B-8829-88CEA78A2765",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/04-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 04B · Same trim + Resemble Enhance (full) · Roedd digon ohonon ni'n teimlo 'run fath. Mi adawodd hanner fy nosbarth i gynta medren nhw, a fedra i ddim deud mod i'n eu beio nhw. · Capture: unknown (metadata unavailable) · Take D67C62E3-048A-4D4B-8829-88CEA78A2765",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/04-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 05A · Trimmed original · Ddim yn well, na. Roeddan ni'n oerach ac yn dlotach, a doedd 'na ddim byd i'w neud ar ddydd Sul. Ond roeddat ti'n nabod pawb, er gwell neu er gwaeth. · Capture: unknown (metadata unavailable) · Take ABB5AECF-1DBA-4622-B240-1B9E50223811",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/05-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 05B · Same trim + Resemble Enhance (full) · Ddim yn well, na. Roeddan ni'n oerach ac yn dlotach, a doedd 'na ddim byd i'w neud ar ddydd Sul. Ond roeddat ti'n nabod pawb, er gwell neu er gwaeth. · Capture: unknown (metadata unavailable) · Take ABB5AECF-1DBA-4622-B240-1B9E50223811",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/05-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 06A · Trimmed original · Ella dy fod ti'n iawn. Ond eto, bob tro mae rwbath fel 'na'n mynd, mae darn bach o'r dre o'n i'n ei nabod yn mynd efo fo. · Capture: unknown (metadata unavailable) · Take BD37931E-82EB-42D3-95E7-60CE52DF3782",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/06-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 06B · Same trim + Resemble Enhance (full) · Ella dy fod ti'n iawn. Ond eto, bob tro mae rwbath fel 'na'n mynd, mae darn bach o'r dre o'n i'n ei nabod yn mynd efo fo. · Capture: unknown (metadata unavailable) · Take BD37931E-82EB-42D3-95E7-60CE52DF3782",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/06-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 07A · Trimmed original · Do. Mi ges i fy nêt cynta yn y sinema 'na, yn ôl yn oes yr arth a'r blaidd. · Capture: unknown (metadata unavailable) · Take EF1B482E-18FD-4635-98E3-242F22ECAD20",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/07-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 07B · Same trim + Resemble Enhance (full) · Do. Mi ges i fy nêt cynta yn y sinema 'na, yn ôl yn oes yr arth a'r blaidd. · Capture: unknown (metadata unavailable) · Take EF1B482E-18FD-4635-98E3-242F22ECAD20",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/07-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 08A · Trimmed original · Mi ddalia i di at dy air. Rŵan, wyt ti'n mynd i brynu coffi i mi, 'ta ai'r ymddiheuriad ydy'r cwbl dw i'n ei gael? · Capture: unknown (metadata unavailable) · Take DB64E1F0-901F-4663-8EB1-2C02814328ED",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/08-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 08B · Same trim + Resemble Enhance (full) · Mi ddalia i di at dy air. Rŵan, wyt ti'n mynd i brynu coffi i mi, 'ta ai'r ymddiheuriad ydy'r cwbl dw i'n ei gael? · Capture: unknown (metadata unavailable) · Take DB64E1F0-901F-4663-8EB1-2C02814328ED",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/08-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 09A · Trimmed original · Wel, ti yma rŵan, ac mi fasa'n well gen i gael y sgwrs yma na cholli ffrind ugain mlynedd. · Capture: unknown (metadata unavailable) · Take C7BD9C85-5862-4ADA-AE81-FB62E3F3DF60",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/09-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 09B · Same trim + Resemble Enhance (full) · Wel, ti yma rŵan, ac mi fasa'n well gen i gael y sgwrs yma na cholli ffrind ugain mlynedd. · Capture: unknown (metadata unavailable) · Take C7BD9C85-5862-4ADA-AE81-FB62E3F3DF60",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/09-B-enhanced.mp3"
+    },
+    {
+      "label": "Catrin 10A · Trimmed original · Be frifodd fwya oedd na wnest ti ffonio. Tair wythnos, a dim gair. · Capture: unknown (metadata unavailable) · Take 5ED8891D-34A1-4CC8-A305-317DB640971A",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/10-A-trimmed.mp3"
+    },
+    {
+      "label": "Catrin 10B · Same trim + Resemble Enhance (full) · Be frifodd fwya oedd na wnest ti ffonio. Tair wythnos, a dim gair. · Capture: unknown (metadata unavailable) · Take 5ED8891D-34A1-4CC8-A305-317DB640971A",
+      "file": "/home/tomcassidy/ssi-evidence/ssi-dashboard-v7/ops/aran-catrin-enhance-preview/catrin/10-B-enhanced.mp3"
+    }
+  ]
+}
