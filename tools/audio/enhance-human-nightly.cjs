@@ -17,8 +17,14 @@ const reportFile = () => path.join(os.homedir(), '.local/state/popty-enhancement
 async function call(method, route, body) {
   const args = [CALL, '--key', 'kai', '--agent', 'kai-popty-125ap-nightly', method, `/api/recording/enhancement${route}`]
   if (body) args.push(JSON.stringify(body))
-  const { stdout } = await run(process.execPath, args, { timeout: 20 * 60 * 1000, maxBuffer: 8 * 1024 * 1024 })
-  return JSON.parse(stdout)
+  try {
+    const { stdout } = await run(process.execPath, args, { timeout: 20 * 60 * 1000, maxBuffer: 8 * 1024 * 1024 })
+    return JSON.parse(stdout)
+  } catch (error) {
+    let answer
+    try { answer = JSON.parse(error.stdout) } catch {}
+    throw new Error(answer?.error || answer?.paused || error.message)
+  }
 }
 function morningLine(status) {
   if (!status?.createdAt) return 'Popty Dan + Eleri rebuild: GAP — no cohort has been saved.'

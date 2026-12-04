@@ -27,4 +27,13 @@ function refusal(s) {
   if (s.load > Math.max(1, s.cpus - 2) * 0.75) return 'cpu-headroom'
   return null
 }
-module.exports = { GiB, offPeak, snapshot, refusal }
+// Model startup briefly faults checkpoint pages in. Abort sustained pressure, not one sample
+// from that expected burst; hard RAM/swap/tmp floors still abort on the first sample.
+function runningPressure(s, consecutive = 0) {
+  const hard = s.available < 3 * GiB ? 'ram reserve below 3 GiB' :
+    s.swapTotal && s.swapFree < GiB ? 'swap reserve below 1 GiB' :
+    s.tmpFree < 0.25 * GiB ? 'temporary disk reserve below 256 MiB' : null
+  const strikes = s.memoryPressure > 5 ? consecutive + 1 : 0
+  return { strikes, reason: hard || (strikes >= 3 ? 'memory pressure above 5% for 15 seconds' : null) }
+}
+module.exports = { GiB, offPeak, snapshot, refusal, runningPressure }

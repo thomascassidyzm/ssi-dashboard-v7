@@ -158,3 +158,14 @@ test('morning line says done, held and left without turning holds into success',
   assert.match(morningLine({ createdAt: 'today', done: 3, held: 4, left: 7 }), /3 done \/ 4 held \/ 7 left/)
   assert.match(morningLine(null), /GAP/)
 })
+
+test('running memory guard tolerates checkpoint startup but aborts sustained pressure or a hard floor immediately', () => {
+  const { runningPressure } = require('../shared/enhancement-headroom.cjs')
+  assert.equal(runningPressure({ ...good, memoryPressure: 3 }).reason, null)
+  assert.equal(runningPressure({ ...good, memoryPressure: 6 }, 0).reason, null)
+  assert.equal(runningPressure({ ...good, memoryPressure: 6 }, 1).reason, null)
+  assert.match(runningPressure({ ...good, memoryPressure: 6 }, 2).reason, /15 seconds/)
+  assert.equal(runningPressure(good, 2).strikes, 0)
+  assert.match(runningPressure({ ...good, available: GiB }).reason, /ram/)
+  assert.match(runningPressure({ ...good, swapFree: 0 }).reason, /swap/)
+})

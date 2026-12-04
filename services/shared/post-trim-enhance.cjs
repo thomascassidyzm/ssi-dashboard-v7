@@ -100,12 +100,14 @@ async function enhanceWav(inputPath, outputPath, { env = process.env, background
     const command = background ? '/usr/bin/nice' : bin;
     const args = background ? ['-n', '19', '/usr/bin/ionice', '-c', '3', bin, ...enhanceArgs(inDir, outDir)] : enhanceArgs(inDir, outDir);
     const controller = new AbortController();
+    let pressureStrikes = 0, abortReason = null;
     if (background) monitor = setInterval(() => {
       try {
-        const { snapshot, GiB } = require('./enhancement-headroom.cjs');
-        const s = snapshot();
-        if (s.available < 3 * GiB || (s.swapTotal && s.swapFree < GiB) || s.memoryPressure > 2 || s.tmpFree < 0.25 * GiB) controller.abort();
-      } catch { controller.abort(); }
+        const { snapshot, runningPressure } = require('./enhancement-headroom.cjs');
+        const state = runningPressure(snapshot(), pressureStrikes);
+        pressureStrikes = state.strikes;
+        if (state.reason) { abortReason = state.reason; controller.abort(); }
+      } catch { abortReason = 'headroom measurement unavailable'; controller.abort(); }
     }, 5000);
     await run(command, args, {
       signal: controller.signal,
@@ -113,6 +115,9 @@ async function enhanceWav(inputPath, outputPath, { env = process.env, background
         OMP_NUM_THREADS: threads, MKL_NUM_THREADS: threads, TORCH_NUM_THREADS: threads },
       maxBuffer: 1 << 24,
       timeout: 15 * 60 * 1000,
+    }).catch(error => {
+      if (abortReason) throw new Error(`Background enhancement yielded: ${abortReason}`);
+      throw error;
     });
     const wallMs = Date.now() - t0;
     const produced = path.join(outDir, 'take.wav');
