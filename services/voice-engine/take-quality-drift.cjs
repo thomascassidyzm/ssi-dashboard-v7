@@ -212,14 +212,27 @@ function createTakeQualityDrift({ s3, notify = defaultNotify, now = () => Date.n
     if (!voiceId || !measures) return Promise.resolve(null)
     const speaker = speakerKeyFor(voiceId)
     const deviceClass = deviceClassOf(device)
-    return serial(speaker, async () => {
+    // The verdict is answered BEFORE the baseline is saved (cs #938): the save is an S3 round trip
+    // the take never needed to wait on. It still runs inside this speaker's serial chain, so two
+    // takes' saves cannot overtake each other.
+    let answer
+    const answered = new Promise((resolve) => { answer = resolve })
+    serial(speaker, async () => {
       const rec = await load(speaker)
       const baseline = baselineFrom(rec, speaker, deviceClass)
       const verdict = judgeTake(measures, baseline)
-      if (joinsBaseline(device, deviceClass) && !(verdict && verdict.flagged)) {
+      const saveBaseline = joinsBaseline(device, deviceClass) && !(verdict && verdict.flagged)
+      if (saveBaseline) {
         rec.byClass[deviceClass] = [{ at: new Date(now()).toISOString(), floorDb: measures.floorDb, cleanSnrDb: measures.cleanSnrDb, device: String(device).split(' · ')[0] }, ...rec.byClass[deviceClass]].slice(0, BASELINE_KEEP)
+      }
+      answer(verdictBody(verdict, baseline))
+      if (saveBaseline) {
         try { if (s3 && typeof s3.putJsonObject === 'function') await s3.putJsonObject(keyFor(speaker), rec) } catch (e) { logger.warn(`[TakeQuality] could not save ${speaker}: ${e.message}`) }
       }
+    }).catch((e) => { logger.warn(`[TakeQuality] check failed for ${voiceId}: ${e && e.message}`); answer(null) })
+    return answered
+
+    function verdictBody(verdict, baseline) {
       if (!verdict || !verdict.flagged) return null
       const qualityDrop = {
         message: speakerMessage(verdict, device, deviceClass),
@@ -244,7 +257,7 @@ function createTakeQualityDrift({ s3, notify = defaultNotify, now = () => Date.n
         lastAlert.set(speaker, last)
       }
       return qualityDrop
-    }).catch((e) => { logger.warn(`[TakeQuality] check failed for ${voiceId}: ${e && e.message}`); return null })
+    }
   }
 
   /**

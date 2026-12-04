@@ -263,26 +263,38 @@ async function retainAndProcessTake({
   const { inputFormat, extension, contentType } = resolveRawFormat(mimeType)
   const candidateRawKey = buildRawTakeKey(s3KeyUuid, extension)
 
-  // 1. Archive the original FIRST — before processing, before any refusal.
-  let rawKey = null
-  let rawError = null
-  try {
-    await retainRaw({ rawKey: candidateRawKey, buffer: rawBuffer, contentType })
-    rawKey = candidateRawKey
-    logger.log(`[Upload] Raw take retained at ${candidateRawKey} (${rawBuffer.length} bytes, ${contentType})`)
-  } catch (err) {
-    rawError = err?.message || String(err)
-    logger.error(`[Upload] RAW RETENTION FAILED for ${audioId || s3KeyUuid} at ${candidateRawKey}: ${rawError} — take continues, but this original is NOT archived`)
-  }
+  // 1+2. Archive the original WHILE processing runs (cs #938: the archive PUT used to sit in
+  // front of mastering, a whole S3 round trip on every take's wait). The archive is still
+  // settled before this returns, before any refusal, and before a processing throw escapes —
+  // so every take, refused or crashed, still has its original kept.
+  const archived = (async () => {
+    try {
+      await retainRaw({ rawKey: candidateRawKey, buffer: rawBuffer, contentType })
+      logger.log(`[Upload] Raw take retained at ${candidateRawKey} (${rawBuffer.length} bytes, ${contentType})`)
+      return { rawKey: candidateRawKey, rawError: null }
+    } catch (err) {
+      const rawError = err?.message || String(err)
+      logger.error(`[Upload] RAW RETENTION FAILED for ${audioId || s3KeyUuid} at ${candidateRawKey}: ${rawError} — take continues, but this original is NOT archived`)
+      return { rawKey: null, rawError }
+    }
+  })()
 
-  // 2. Process: convert to MP3, normalise, trim silence.
-  const { buffer: processedBuffer, metadata: audioMeta } = await processRecording(rawBuffer, {
-    inputFormat,
-    trimSilence: true,
-    normalize: true,
-    targetLUFS: -16,
-    readStyle
-  })
+  // Process: convert to MP3, normalise, trim silence.
+  let processedOut
+  try {
+    processedOut = await processRecording(rawBuffer, {
+      inputFormat,
+      trimSilence: true,
+      normalize: true,
+      targetLUFS: -16,
+      readStyle
+    })
+  } catch (err) {
+    await archived
+    throw err
+  }
+  const { rawKey, rawError } = await archived
+  const { buffer: processedBuffer, metadata: audioMeta } = processedOut
 
   // 3. The two pre-existing refusals, unchanged and still before the mastered PUT.
   if (!audioMeta.processed) {
