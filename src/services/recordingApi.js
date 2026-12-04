@@ -27,6 +27,7 @@
 //
 // Import this. Do not write another one.
 
+import { ref } from 'vue'
 import { getApiUrl } from '@/services/api'
 import { PREVIEW_API } from '@/services/machineEnvironment'
 
@@ -84,13 +85,25 @@ export function boothKeyId(voiceId) {
   return v.startsWith(SETUP_PACK_PREFIX) ? v.slice(SETUP_PACK_PREFIX.length) : v
 }
 
+// THE KEY IS REACTIVE (cs #911): a render or computed that builds a URL through boothKey() reads
+// this, so when /tabs hands a signed-in visitor their key a moment after the booth is drawn, every
+// clip src already on screen is rebuilt with ?k=. That is what lets the booth show its lines at
+// once instead of waiting for /tabs first (RecordistBooth, cs #809).
+export const boothKeyVersion = ref(0)
+
 export function rememberBoothKey(voiceId, key) {
   if (!voiceId || !key || typeof localStorage === 'undefined') return
-  try { localStorage.setItem(BOOTH_KEY_STORE + boothKeyId(voiceId), key) } catch { /* private mode: the URL still carries it */ }
+  try {
+    const at = BOOTH_KEY_STORE + boothKeyId(voiceId)
+    if (localStorage.getItem(at) === key) return
+    localStorage.setItem(at, key)
+    boothKeyVersion.value++
+  } catch { /* private mode: the URL still carries it */ }
 }
 
 /** The key for this voice's booth: the page URL's ?k= (remembered), else the remembered one. */
 export function boothKey(voiceId) {
+  void boothKeyVersion.value // tracked: a key remembered later rebuilds whatever read this one
   if (!voiceId) return null
   if (typeof window !== 'undefined' && window.location) {
     const m = window.location.pathname.match(/^\/r\/([^/?#]+)/)

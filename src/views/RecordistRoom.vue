@@ -796,6 +796,7 @@ import { useSectionCollapse } from './recordist/section-collapse'
 import { recordistClipUrl, diagnoseRecordistClip } from '@/composables/useStoredClip'
 import { createAdvanceLock } from './recordist/advance-lock'
 import { cursorScopeKey, loadCursor, saveCursor, clearCursor } from './recordist/booth-cursor.js'
+import { loadBatchLines, saveBatchLines } from './recordist/batch-lines-cache.js'
 import { takeTargetAt, resolveTakeTarget } from './recordist/take-target.js'
 import { twinKey, saidTwinKeys } from './recordist/spoken-words.js'
 import { recordedSections } from './recordist/recorded-sections.js'
@@ -3221,7 +3222,9 @@ async function load({ quiet = false } = {}) {
     const readUrl = withBoothKey(`${apiBase()}/api/recording/voice/${encodeURIComponent(props.voiceId)}?includeRecorded=1${seedParam}${courseParam}${podParam}${stepParam}${batchParam}`, props.voiceId)
     // THE NEXT BATCH, ALREADY READ (cs #299): a preload of exactly this batch is shown at once,
     // and the batch is then read again, fresh, behind it (reconcilePreloaded).
-    const pre = !quiet && b && !seedParam && !courseParam && !podParam && !stepParam ? takePreload(preloadKey(b.track, b.batch)) : null
+    const plainBatch = !!(b && !seedParam && !courseParam && !podParam && !stepParam)
+    // ...or, failing that, the lines this device last read for this batch (cs #911), on the same terms.
+    const pre = !quiet && plainBatch ? (takePreload(preloadKey(b.track, b.batch)) || keptBatch(b)) : null
     const { res, data: body } = pre ? { res: { ok: true, status: 200 }, data: pre.data } : await fetchWithTimeoutRetry(
       readUrl,
       { headers: {} },
@@ -3237,6 +3240,7 @@ async function load({ quiet = false } = {}) {
     if (!res.ok) throw new Error(loadFailureMessage(res, body))
     applyQueueAnswer(body, b)
     lastQueueRead = Date.now()
+    if (plainBatch && !pre) saveBatchLines(props.voiceId, b.track, b.batch, body)
     if (quiet) {
       if (b && body && body.fresh === false) reconcilePreloaded(gen, `${readUrl}&fresh=1`, b)
       else schedulePreload()
@@ -3351,6 +3355,15 @@ function takePreload(key) {
   if (entry.data.lines.some(l => queue.isUnsent(l.id))) return null
   return entry
 }
+// The lines this device last read for batch `b` (batch-lines-cache.js), shown at once and read
+// again fresh behind (reconcilePreloaded). Same guard as a preload: never one whose line has a take
+// still on this device and not yet on the server.
+function keptBatch(b) {
+  const data = loadBatchLines(props.voiceId, b.track, b.batch)
+  if (!data) return null
+  if (data.lines.some(l => queue.isUnsent(l.id))) return null
+  return { data }
+}
 function schedulePreload() {
   clearTimeout(preloadTimer)
   preloadTimer = setTimeout(startPreload, 1500)
@@ -3404,6 +3417,7 @@ async function reconcilePreloaded(gen, url, b, attempt = 0) {
   }
   pendingReconcile = null
   lastQueueRead = Date.now()
+  if (b && Number(data.batch) === Number(b.batch) && data.track === b.track) saveBatchLines(props.voiceId, b.track, b.batch, data)
   const untouched = phase.value === 'ready' && sessionIds.value.length === 0 && !editingId.value && !busy.value
   if (untouched) { applyQueueAnswer(data, b); schedulePreload(); return }
   const ticks = freshTicks(lines.value, data.lines)

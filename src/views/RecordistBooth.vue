@@ -42,7 +42,6 @@ import { ref, reactive, computed, watch, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import RecordistRoom from './RecordistRoom.vue'
 import { recordingApiBase as apiBase, withBoothKey, rememberBoothKey, boothKey } from '@/services/recordingApi'
-import { supabase } from '@/services/supabase'
 import { boothMicLive } from '@/nav/boothMic'
 import { tabLabel, heldKeysHeader, loadTabsSnapshot, saveTabsSnapshot } from './recordist/booth-tabs.js'
 
@@ -64,21 +63,17 @@ onUnmounted(() => { boothMicLive.value = false })
 /** voiceId → the query it was last on, so a tab comes back where you left it. */
 const placeOf = {}
 
-// THE KEY BEFORE THE FIRST CLIP (cs #809). A take plays through an <audio src>, which cannot carry
-// the sign-in header, so it needs ?k=. A signed-in God admin or artist with no key on this device
-// gets it from /tabs (booth-tabs.cjs); until that answer lands the booth is not shown, so no clip
-// src is ever built without the key. Bounded: a slow /tabs never holds the booth past KEY_WAIT_MS.
-// A visitor already holding a key (?k= or remembered), or not signed in, is shown it at once.
-const KEY_WAIT_MS = 5000
-const keyReady = ref(!!boothKey(props.voiceId))
-async function signedIn() {
-  try { return !!(supabase && (await supabase.auth.getSession()).data?.session) } catch { return false }
-}
-async function openBooth(voiceId) {
-  const tabsLoad = loadTabs(voiceId)
-  if (boothKey(voiceId) || !(await signedIn())) { keyReady.value = true; return }
-  await Promise.race([tabsLoad, new Promise((r) => setTimeout(r, KEY_WAIT_MS))])
-  keyReady.value = true
+// THE KEY BEFORE THE FIRST CLIP (cs #809), WITHOUT HOLDING THE LINES (cs #911). A take plays
+// through an <audio src>, which cannot carry the sign-in header, so it needs ?k=. A signed-in God
+// admin or artist with no key on this device gets it from /tabs (booth-tabs.cjs). The booth used to
+// stay hidden until that answer landed (up to 5 s; /tabs alone measured ~1 s on 2026-12-04), so
+// "Getting your lines…" waited on it although the lines read passes by sign-in. Now the booth is
+// shown at once: the key is reactive (recordingApi boothKeyVersion), so a clip src drawn before
+// /tabs answers is rebuilt with ?k= the moment the key is remembered, and a play button builds its
+// URL when tapped.
+const keyReady = ref(true)
+function openBooth(voiceId) {
+  loadTabs(voiceId)
 }
 
 async function loadTabs(voiceId) {
