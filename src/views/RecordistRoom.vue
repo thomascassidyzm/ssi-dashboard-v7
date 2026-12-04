@@ -3908,13 +3908,20 @@ async function enter() {
   stopPlayback()
   if (isDoorLink()) return load()
   if (batchScope.value) {
-    // The batch's own name comes from the summary; fetched alongside, never waited on.
+    // The batch's own name comes from the summary; never waited on. With a kept snapshot the name
+    // is already on screen, so the fresh summary is asked AFTER the lines land (cs #910·AO, Aran
+    // 2026-12-04: "getting your lines" sat for a while) — fired together they share the API and
+    // the lines read measured 0.35 s alone vs up to 1.1 s beside it. No snapshot: asked alongside.
+    let summaryAfter = false
     if (!homeSummary.value) {
       const kept = loadSummarySnapshot(props.voiceId)
       if (kept) applySummary(kept)
-      fetchSummary().then(d => { if (d) applySummary(d) }).catch(() => {})
+      summaryAfter = !!kept
+      if (!kept) fetchSummary().then(d => { if (d) applySummary(d) }).catch(() => {})
     }
-    await load()
+    try { await load() } finally {
+      if (summaryAfter) fetchSummary().then(d => { if (d) applySummary(d) }).catch(() => {})
+    }
     // A DEEP LINK TO ONE LINE (?line=<id>, from a refused take on the home page): open that line.
     const want = queryStr(addressQuery.value.line)
     if (want && mine === entering && phase.value === 'ready') {
