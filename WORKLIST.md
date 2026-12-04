@@ -67,7 +67,7 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-953 12-04 **Booth microphone choice (cs #953·AO)** — Explicit mic selection, USB-first defaults, exact-track checks and full per-take settings shipped to popty.app (073468ad2). 66 tests pass; served Chromium check reproduces the disabled input before deployment and passes afterwards (simulated microphones, mocked API). Physical NEOM hardware not available to this worker.
 
-- [~] @codex-995 12-04 **Catrin good takes stay recorded (cs #995·AO)** — build on #988/#992; verify the live redo queue and protect saved takes through slow queue builds and restarts.
+- [!] @codex-995 12-04 **Catrin good takes stay recorded (cs #995·AO)** — #988's live redo queue verified empty, Health 217/217 saved; restart/slow-build fixes tested on cs/995-popty-stop-catrin-human-catrinll (73ce74797). Staging API disabled; runtime deployment outstanding.
 
 ## 🤔 Areas to think through   (open design — link the think-piece)
 
