@@ -88,14 +88,31 @@ const REACHED_DENSITY = 0.5
  * THE SKIPS of one batch: unrecorded lines before the furthest line he reached — the furthest
  * recorded line at which at least REACHED_DENSITY of the batch so far is recorded. A batch with
  * nothing recorded has not been started and has no skips.
+ *
+ * ONLY A LINE READ IN ITS PLACE MARKS HOW FAR SHE GOT (cs #988, Catrin 2026-12-04): the Health
+ * card's first section holds the pod's "new words" (podswap) lines at their pod positions, and
+ * the booth offers them FIRST. Her podswap takes at SC10/SC12/SC13 were taken as her furthest
+ * line, so 30 lines she simply had not reached yet (SC09-F02-S04 … SC12-F03-S06) went on the
+ * yellow re-record card as "skipped", and each was then read again. So a podswap line never
+ * counts as reached, and neither does a recorded line standing alone (the line before it
+ * unrecorded: a same-words fill or a line read out of order); a real skip is still found, because
+ * the lines she read after it are recorded one after another.
  */
+function readInPlace(batchLines, i) {
+  const l = batchLines[i]
+  if ((l.kind || 'pod') === 'podswap') return false
+  if (i === 0) return true
+  const prev = batchLines[i - 1]
+  return !!prev.recorded && (prev.kind || 'pod') !== 'podswap'
+}
+
 function skippedIn(batchLines) {
   let furthest = -1
   let recorded = 0
   batchLines.forEach((l, i) => {
     if (!l.recorded) return
     recorded += 1
-    if (recorded / (i + 1) >= REACHED_DENSITY) furthest = i
+    if (recorded / (i + 1) >= REACHED_DENSITY && readInPlace(batchLines, i)) furthest = i
   })
   return batchLines.slice(0, Math.max(furthest, 0)).filter((l) => !l.recorded)
 }

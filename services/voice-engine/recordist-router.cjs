@@ -577,6 +577,34 @@ module.exports = function createRecordistRouter({
     }
     next()
   })
+  // A SAVED TAKE IS RECORDED AT ONCE, WHATEVER BUILD IS SERVED (cs #988, Catrin 2026-12-04): a
+  // stale build is served while a new one is made (cs #409·AO), and one made at 14:46:22 was still
+  // what her Health batch was cut from at 15:03 — four "new words" lines she had saved at
+  // 14:46-14:47 came back as unrecorded and she read them again at 15:15. So every take the server
+  // saved (2xx) is remembered here, and a line taken after the build being served (with a margin
+  // for a take landing while it built) is served as recorded and is never on the re-record card.
+  const takenLines = new Map() // voiceId -> Map(lineId -> savedAtMs)
+  const TAKEN_MARGIN_MS = 60_000
+  const TAKEN_KEEP_MS = 13 * 60 * 60 * 1000 // longer than any stale build is served (booth-queue-cache STALE_MS)
+  function noteTaken(voiceId, lineId) {
+    if (!voiceId || !lineId) return
+    const t = Date.now()
+    if (!takenLines.has(voiceId)) takenLines.set(voiceId, new Map())
+    const m = takenLines.get(voiceId)
+    m.delete(lineId); m.set(lineId, t)
+    for (const [id, at] of m) { if (t - at > TAKEN_KEEP_MS || m.size > 5000) m.delete(id); else break }
+  }
+  /** Line ids taken since the build `got` was made, over every spelling of the voice. */
+  function takenSinceBuild(got, ...voiceIds) {
+    const out = new Set()
+    if (!got || !got.value) return out
+    const since = Date.now() - (got.ageMs || 0) - TAKEN_MARGIN_MS
+    const r = got.value.recordist || {}
+    for (const v of new Set([...voiceIds, r.voiceId, ...(r.spellings || [])].filter(Boolean))) {
+      for (const [id, at] of takenLines.get(v) || []) if (at >= since) out.add(id)
+    }
+    return out
+  }
   /** {value: {recordist, queue, setupRow}, fresh, ageMs}, or null for an unknown voice. */
   async function homeQueueFor(voiceIdParam, { allowStale = false } = {}) {
     const t0 = Date.now()
@@ -791,12 +819,16 @@ module.exports = function createRecordistRouter({
       const tl = Date.now()
       const list = await rerecordListFor(cached.value)
       logLines('rerecord', req.params.voiceId, cached, t0, `listMs=${Date.now() - tl}`)
+      // A line saved since this build is off the card (cs #988).
+      const taken = takenSinceBuild(cached, req.params.voiceId)
+      const items = taken.size ? list.items.filter((i) => !taken.has(i.lineId)) : list.items
+      const also = idList(req.query.also)
       res.json({
         voiceId: cached.value.recordist.voiceId,
         fresh: cached.fresh,
-        total: list.items.length,
-        items: list.items,
-        recordedAlso: boothRerecord.recordedAmong(list, idList(req.query.also)),
+        total: items.length,
+        items,
+        recordedAlso: [...new Set([...boothRerecord.recordedAmong(list, also), ...also.filter((id) => taken.has(id))])],
         goneAlso: boothRerecord.goneAmong(list, idList(req.query.also)),
       })
     } catch (err) {
@@ -995,9 +1027,14 @@ module.exports = function createRecordistRouter({
       const rerecordLines = trackScope === boothRerecord.RERECORD_TRACK && cachedHome && cachedHome.value.queue === builtQueue
         ? boothRerecord.rerecordBatchLines(await rerecordListFor(cachedHome.value), idList(req.query.also))
         : null
-      const lines = rerecordLines ? inScope(rerecordLines) : trackScope
+      const linesBuilt = rerecordLines ? inScope(rerecordLines) : trackScope
         ? (openedPhrase ? openedPhrase.lines : boothHome.selectBatch(inScope(queue.lines), trackScope, batchN, phraseCtx))
         : inScope(queue.lines)
+      // A line saved since the cached build is served recorded (cs #988), and the re-record batch drops it.
+      const takenNow = fromCache ? takenSinceBuild(cachedHome, req.params.voiceId) : new Set()
+      const lines = !takenNow.size ? linesBuilt
+        : rerecordLines ? linesBuilt.filter((l) => !takenNow.has(l.id))
+          : linesBuilt.map((l) => (takenNow.has(l.id) && !l.recorded ? { ...l, recorded: true } : l))
       // Scoped counts are counted over the lines on the wire (the booth always
       // asks includeRecorded=1, so they are the scope's whole tally there).
       const narrowed = Boolean(scoped || podScope || stepAsked || trackScope)
@@ -2618,7 +2655,8 @@ module.exports = function createRecordistRouter({
     req.boothMarks = (name) => { stageMarks.push(`${name}:${Date.now() - tookStart}`) }
     if (typeof res.on === 'function') {
       res.on('finish', () => {
-        logger.log(`[BoothTake] ${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''}`)
+        if (res.statusCode >= 200 && res.statusCode < 300 && logLine !== '?') noteTaken(req.params.voiceId, logLine) // cs #988
+        logger.log(`[BoothTake]${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''}`)
       })
     }
     try {

@@ -32,6 +32,16 @@ describe('skipped lines', () => {
     expect(skippedIn(untouched)).toEqual([])
   })
 
+  it('pod "new words" lines read first are not how far she got (cs #988, Catrin)', () => {
+    // A Health section: she read the podswap lines at 30 and 40 first, then lines 0-19 in order.
+    const pod = Array.from({ length: 50 }, (_, i) => ({
+      id: `pod:${i}`, kind: [30, 40].includes(i) ? 'podswap' : 'pod', podSlug: 'health', text: `llinell ${i}`, recorded: i < 20 || [30, 40].includes(i),
+    }))
+    expect(skippedIn(pod)).toEqual([])
+    // A real skip is still found: she missed line 7 and read on.
+    expect(skippedIn(pod.map((l, i) => (i === 7 ? { ...l, recorded: false } : l))).map((l) => l.id)).toEqual(['pod:7'])
+  })
+
   it('an item drops off as soon as a good take saves', () => {
     const fixed = batch4.map((l) => (l.seedNumber === 1374 ? { ...l, recorded: true } : l))
     const { items } = buildRerecordList(queueOf([...lead, ...fixed, ...later]))
