@@ -78,6 +78,8 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 ## 🚧 In flight / don't collide
 
+- [~] @codex-120ap 12-04 — **Eleri Resemble opt-in (#120·AP)** — add Eleri to Dan's protected post-trim phone enhancement; dispatch the rebuild/listening comparison separately.
+
 - **`course-optimization`** (@claude-local) — reorder-pilot detailed worklist + data artifacts (order, rehoming map, suppression decisions, parked IDs). Not yet merged to main.
 - **Pod lanes** — active work now lands directly on `main` via `feat/pod-lab`. `feat/pod-tts-resilience` and `feat/pod-explainer-audio` remotes exist but show no commits since 06-04 — status unclear, check before building on them. (`pods/casting`, `pods/dialogue-autocue`, `pods/registration` no longer exist — stale names, removed from this list.)
 
