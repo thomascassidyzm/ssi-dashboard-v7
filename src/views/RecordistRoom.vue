@@ -136,7 +136,7 @@
           <span class="mic-word">{{ micSignal.word }}</span>
           <span class="meter" :class="{ clip: recorder.clipping.value && !micHeld, held: micHeld }"><canvas ref="waveCanvas" class="wave"></canvas></span>
         </span>
-        <MicNow :name="activeMicName" :processing="activeMicProcessing" :devices="recorder.devices.value" :model-value="selectedDeviceId" :disabled="micSwapping" :blocked="micOptionBlocked" @choose="chooseMic" />
+        <MicNow :name="activeMicName" :processing="activeMicProcessing" :devices="micInputs" :model-value="selectedDeviceId" :disabled="micSwapping || sampleHeld" @choose="chooseMic" />
       </div>
       <!-- THE TAKE THAT SOUNDS WORSE THAN HIS USUAL (cs #13·AO): the server compares each take with this
            speaker's own recent plug-in-mic takes and says so on the very next answer. On the done screen
@@ -246,7 +246,7 @@
               </template>
             </template>
             <p v-if="micError" class="note error">{{ micError }}</p>
-            <MicNow :name="activeMicName" :processing="activeMicProcessing" :devices="recorder.devices.value" :model-value="selectedDeviceId" :disabled="micSwapping" :blocked="micOptionBlocked" @choose="chooseMic" />
+            <MicNow :name="activeMicName" :processing="activeMicProcessing" :devices="micInputs" :model-value="selectedDeviceId" :disabled="micSwapping || sampleHeld" @choose="chooseMic" />
           </div>
           <!-- ONE COUNT AND ONE BAR, said once (it used to be said three ways). -->
           <div class="meta">
@@ -658,12 +658,12 @@
                 <small>On = just read, and keep reading. Turn it off in a noisy room and use Next instead.</small></span>
             </label>
 
-            <div v-if="recorder.devices.value.length > 1" class="mic-pick">
+            <div v-if="micInputs.length" class="mic-pick">
               <label class="mic-label">Microphone</label>
-              <select v-model="selectedDeviceId" class="mic-select">
-                <option v-for="(d, i) in recorder.devices.value" :key="d.deviceId" :value="d.deviceId" :disabled="micOptionBlocked(d)">{{ d.label || `Microphone ${i + 1}` }}</option>
+              <select :value="selectedDeviceId" :disabled="micSwapping || sampleHeld" class="mic-select" @change="chooseMic($event.target.value)">
+                <option v-for="(d, i) in micInputs" :key="d.deviceId" :value="d.deviceId">{{ d.label || `Microphone ${i + 1}` }}</option>
               </select>
-              <small v-if="pluggedMicPresent" class="mic-note">A plug-in mic is connected, so the booth always records on it.</small>
+              <small class="mic-note">USB is chosen automatically unless you choose another microphone. Your choice is saved on this device.</small>
             </div>
 
             <div class="setup-pick" role="radiogroup" aria-label="Phone?">
@@ -796,9 +796,9 @@ import { useTapRecorder, resolveCaptureProfile } from '@/composables/useTapRecor
 // the sample gate's recorder hash covers them and not this screen (job #575).
 import { autoAdvanceDue, takeIsSilent, fileTakeOnAdvance, fileTakeOnStop } from '@/composables/boothTakePolicy'
 import { againReopensFiledLine } from '@/composables/boothAgainTarget'
-import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice, rememberedMicDeviceId, rememberMicDeviceId } from './recordist/booth-settings.js'
+import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice, rememberedMicDeviceId, rememberMicDeviceId, rememberedMicChoice, rememberMicChoice } from './recordist/booth-settings.js'
 import MicNow from './recordist/MicNow.vue'
-import { realMics, classifyMic, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor, realMicLabel, micProcessingWords } from './recordist/mic-guard.js'
+import { realMics, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor, realMicLabel, micProcessingWords } from './recordist/mic-guard.js'
 import { useRecordistQueue, DURABLE_TAKES_FEATURE } from '@/composables/useRecordistQueue'
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
@@ -892,6 +892,7 @@ const lines = ref([])
 // wanted to hear a take back had to change how his session would be served to
 // get at it. Remembered with the rest of the booth's settings.
 const showRecorded = ref(false)
+const explicitMicChoice = ref(rememberedMicChoice())
 const selectedDeviceId = ref(null)
 // Which mic profile to ask for. Voice-processed by default — on a phone that
 // is what makes a take sound like a voice note rather than like a raw tap held
@@ -924,16 +925,16 @@ const recommendedProfile = resolveCaptureProfile()
 // A PHONE KEEPS ITS VOICE PROCESSING ON (cs #21·AO, Tom 2 Dec: "some people are recording on iPhones,
 // which do need the voice processing to be reasonable"). On a phone the setup is always 'phone' (on
 // WebKit echoCancellation is what selects the voice audio unit): no remembered 'pro' and no radio
-// can put a phone on the raw tap. A laptop or desktop keeps the artist's choice, and #13·AO's guard
-// still makes a plug-in mic win there. boothClass also keys the server's quality baseline.
-// AND A PLUG-IN MIC ON A LAPTOP OR DESKTOP RECORDS RAW (cs #415·AN): with a wired mic connected the
-// guard always records on it, so the setup is 'pro' and the phone choice is not offered. Decided again
-// on the mic actually opened (recorder.start profileForMic), so it never rests on a remembered tick.
-// With a plug-in mic connected the guard records only on plug-in mics (cs #13·AO); micOptionBlocked
-// greys the rest out of the menu.
-const pluggedMicPresent = computed(() => realMics(recorder.devices.value, { isIOS: isIOSDevice() }).some(m => m.kind === 'wired'))
+// can put a phone on the raw tap. On a laptop the selected mic decides the forced setup.
+// boothClass also keys the server's quality baseline.
+// Processing follows the selected mic, even while another USB input remains connected.
+const micInputs = computed(() => realMics(recorder.devices.value, { isIOS: isIOSDevice() }))
 const boothClass = currentDeviceClass()
-const forcedProfile = computed(() => forcedProfileFor(boothClass, pluggedMicPresent.value ? 'wired' : null))
+const selectedMicKind = computed(() => {
+  const chosen = micInputs.value.find(m => m.deviceId === selectedDeviceId.value)
+  return chosen?.kind || recorder.openedMic.value?.kind || null
+})
+const forcedProfile = computed(() => forcedProfileFor(boothClass, selectedMicKind.value))
 const captureProfile = ref(forcedProfileFor(boothClass) || recommendedProfile)
 watch(captureProfile, (p) => { if (forcedProfile.value && p !== forcedProfile.value) captureProfile.value = forcedProfile.value })
 watch(forcedProfile, (f) => { if (f && captureProfile.value !== f) captureProfile.value = f })
@@ -964,9 +965,6 @@ function micLabel() {
   // The profile the track was really opened with (it can be forced by the mic, cs #415·AN).
   const prof = recorder.profile.value || captureProfile.value
   return [mic, `capture:${prof}`, got, `class:${boothClass}`].filter(Boolean).join(' · ')
-}
-function micOptionBlocked(d) {
-  return pluggedMicPresent.value && classifyMic(d.label, { isIOS: isIOSDevice() }) !== 'wired'
 }
 // The server's word on the latest take, when it sounds a lot worse than this speaker's usual.
 const qualityNotice = computed(() => {
@@ -2522,7 +2520,10 @@ function backDebounced() {
 
 // `target` is the line as it was when the take was CLOSED (take-target.js), never
 // a position: the cursor may be six lines away by the time the blob lands.
-function commit(target, blob, hadSpeech, advance = null) {
+function takeProvenance() {
+  return { micLabel: micLabel(), capture: recorder.captureDetails() }
+}
+function commit(target, blob, hadSpeech, advance = null, provenance = takeProvenance()) {
   const found = resolveTakeTarget(target, lines.value)
   // THE WRONG-LINE GUARD. The line is gone or its words changed under the tail:
   // this audio belongs to nothing on the screen, so it is filed under nothing.
@@ -2540,9 +2541,9 @@ function commit(target, blob, hadSpeech, advance = null) {
   // already refuses to list it twice; this is the last of the three counts that
   // was still double-counting a re-read.
   const firstTakeOfThisLine = !sessionIds.value.includes(line.id)
-  const takeMic = micLabel()
+  const takeMic = provenance.micLabel
   takeMicLabels.set(line.id, takeMic) // the sample review judges this take on the mic it was read on (cs #918)
-  queue.queueTake({ voiceId: props.voiceId, lineId: line.id, text: line.text, blob, micLabel: takeMic, advance })
+  queue.queueTake({ voiceId: props.voiceId, lineId: line.id, text: line.text, blob, micLabel: takeMic, capture: provenance.capture, advance })
   noteTakeForPreload(line) // a preloaded next batch with these words is read fresh instead (cs #299)
   rememberLocalTake(line.id, blob)
   doneIds.value.add(line.id)
@@ -2678,6 +2679,7 @@ async function onNext(source = 'tap', to = 'next') {
     // already guaranteed. The screen moves now; the take files itself when the
     // tail is done.
     const target = takeTargetAt(lines.value, i)
+    const provenance = takeProvenance()
     const pending = recorder.endLine()
     // The words he has just said are said: their twins leave the flow BEFORE the next line is
     // picked (job #198), not when the take lands a tail-length later.
@@ -2686,7 +2688,7 @@ async function onNext(source = 'tap', to = 'next') {
     const filed = pending.then(blob => {
       // Walking over a line never files room tone over saved work (boothTakePolicy.fileTakeOnAdvance).
       if (!fileTakeOnAdvance(hadSpeech, () => !!target && lines.value.some(l => l.id === target.id && (isRecorded(l) || isPending(l.id))))) return
-      commit(target, blob, hadSpeech, advance)
+      commit(target, blob, hadSpeech, advance, provenance)
     }).finally(() => {
       if (closingTakes.get(target?.id) === filed) closingTakes.delete(target?.id)
       // The take has landed (its line is now settled on its own) or was refused (its twins are
@@ -2894,14 +2896,15 @@ function previousMicLabel() {
   return previousMicKey && previousMicKey.startsWith('label:') ? previousMicKey.slice(6) : null
 }
 async function openMic() {
-  await recorder.start(selectedDeviceId.value || rememberedMicDeviceId() || null, captureProfile.value, {
-    preferredLabel: previousMicLabel(),
+  await recorder.start(explicitMicChoice.value?.deviceId || selectedDeviceId.value || rememberedMicDeviceId() || null, captureProfile.value, {
+    preferredLabel: explicitMicChoice.value?.label || previousMicLabel(),
+    explicitSelection: !!explicitMicChoice.value,
     profileForMic: (kind) => forcedProfileFor(boothClass, kind),
   })
   // The setup on screen says what the mic was really opened with.
   if (recorder.profile.value && captureProfile.value !== recorder.profile.value) captureProfile.value = recorder.profile.value
   const m = recorder.openedMic.value
-  // The menu shows the mic really in use, so a hand-picked built-in visibly loses to the plug-in mic.
+  // The menu names the actual open track after the recorder verifies the choice.
   if (m && m.deviceId && selectedDeviceId.value !== m.deviceId) selectedDeviceId.value = m.deviceId
   // This browser opens the same mic next time even if its label changes again (cs #463·AO).
   if (m && m.deviceId) rememberMicDeviceId(m.deviceId)
@@ -2924,8 +2927,15 @@ const activeMicProcessing = computed(() => {
 // A mic picked by hand on the recording screen. Before Start it only sets what Start opens; mid-session
 // the line being read is thrown away (as a pulled mic does) and the session waits on Resume, on the new mic.
 async function chooseMic(deviceId) {
-  if (!deviceId) return
+  if (!deviceId || micSwapping.value || sampleHeld.value) return
+  const choice = micInputs.value.find(m => m.deviceId === deviceId)
+  if (!choice) return
+  explicitMicChoice.value = { deviceId, label: choice.label }
+  rememberMicChoice(choice)
   selectedDeviceId.value = deviceId
+  // Do not carry the USB's forced raw profile onto a newly chosen laptop/phone mic.
+  const own = loadBoothSettings(props.voiceId, micKeyFor(choice))
+  captureProfile.value = forcedProfileFor(boothClass, choice.kind) || (own?.source === 'device' ? own.captureProfile : null) || recommendedProfile
   rememberMicDeviceId(deviceId)
   if (phase.value !== 'recording' || !recorder.isOpen() || micSwapping.value || sampleHeld.value) return
   const m = recorder.openedMic.value
@@ -3059,9 +3069,10 @@ async function onFinish() {
     const target = takeTargetAt(lines.value, i)
     // Where the next visit opens, judged on the line as he found it (fresh or a redo), before its take is filed.
     const after = hadSpeech === true ? stepFrom(i) : i
+    const provenance = takeProvenance()
     const blob = await recorder.endLine()
     // Stop on a line nobody read ends the session, files nothing (boothTakePolicy.fileTakeOnStop).
-    if (fileTakeOnStop(hadSpeech)) commit(target, blob, hadSpeech, advance)
+    if (fileTakeOnStop(hadSpeech)) commit(target, blob, hadSpeech, advance, provenance)
     // Stopped after reading this line: the next visit opens on the line after it.
     if (hadSpeech === true && after !== -1) pinCursor(lines.value[after].id)
     await finish(after)
@@ -4053,10 +4064,11 @@ watch([captureProfile, autoAdvance, showRecorded, maxSeed], rememberBoothSetting
 
 // THE MENU NAMES A MIC BEFORE START (cs #415·AN): with nothing picked the select was blank, so
 // the artist could not see which mic the booth would use. Show the guard's own choice; it is the
-// same mic Start would open (a wired one whenever one is connected).
+// same mic Start would open (USB first unless the artist has explicitly chosen another).
 watch(() => recorder.devices.value, (list) => {
-  if (selectedDeviceId.value || !list || !list.length) return
-  const pick = chooseBoothMic(list, { preferredId: rememberedMicDeviceId(), preferredLabel: previousMicLabel(), isIOS: isIOSDevice() })
+  if (recorder.isOpen() || !list || !list.length) return
+  const choice = explicitMicChoice.value
+  const pick = chooseBoothMic(list, { preferredId: choice?.deviceId || selectedDeviceId.value || rememberedMicDeviceId(), preferredLabel: choice?.label || previousMicLabel(), explicitSelection: !!choice, isIOS: isIOSDevice() })
   if (pick && pick.deviceId) selectedDeviceId.value = pick.deviceId
 }, { deep: true, immediate: true })
 
@@ -4076,6 +4088,7 @@ watch([() => recorder.devices.value, selectedDeviceId, () => recorder.openedMic.
   // has just made with his own hands.
   const own = loadBoothSettings(props.voiceId, key)
   if (own && own.source === 'device') applyBoothSettings(own)
+  else captureProfile.value = forcedProfile.value || recommendedProfile
   rememberBoothSettings()
 }, { deep: true })
 

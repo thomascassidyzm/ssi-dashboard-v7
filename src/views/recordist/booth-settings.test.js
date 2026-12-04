@@ -8,7 +8,7 @@
  * was what pinned a whole browser to a stale 'dry' profile on 2026-09-02.
  */
 import { describe, it, expect, beforeEach } from 'vitest'
-import { loadBoothSettings, saveBoothSettings, clearBoothSettings, micKeyFor, lastMicKey } from './booth-settings.js'
+import { loadBoothSettings, saveBoothSettings, clearBoothSettings, micKeyFor, lastMicKey, rememberMicDeviceId, rememberedMicChoice, rememberMicChoice } from './booth-settings.js'
 
 const TOM = 'human_tom_zzz'
 const BUILT_IN = micKeyFor({ label: 'MacBook Air Microphone (Built-in)', deviceId: 'abc' })
@@ -78,5 +78,23 @@ describe('booth settings', () => {
     expect(() => saveBoothSettings(TOM, BUILT_IN, { captureProfile: 'voice' })).not.toThrow()
     expect(loadBoothSettings(TOM)).toBe(null)
     Object.defineProperty(window, 'localStorage', real)
+  })
+})
+
+
+describe('explicit mic choice stays on this browser (#953)', () => {
+  beforeEach(() => localStorage.clear())
+  it('does not turn a historic automatic pick into an explicit override', () => {
+    rememberMicDeviceId('internal')
+    expect(rememberedMicChoice()).toBeNull()
+  })
+  it('remembers both the selected ID and label across voice links', () => {
+    rememberMicChoice({ deviceId: 'internal', label: 'MacBook Microphone' })
+    rememberMicDeviceId('snowball')
+    expect(rememberedMicChoice()).toEqual({ deviceId: 'internal', label: 'MacBook Microphone' })
+  })
+  it('ignores a damaged saved choice', () => {
+    localStorage.setItem('recordist.micChoice', '{broken')
+    expect(rememberedMicChoice()).toBeNull()
   })
 })

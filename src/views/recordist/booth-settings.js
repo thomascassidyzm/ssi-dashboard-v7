@@ -173,3 +173,18 @@ export function rememberMicDeviceId(deviceId) {
   if (!deviceId || deviceId === 'default' || deviceId === 'communications') return
   try { localStorage.setItem(MIC_ID_KEY, deviceId) } catch { /* private mode: the guard still picks */ }
 }
+
+// A deliberate menu choice, separate from the last automatically opened mic. Local to this
+// browser/device, shared by its voice links. Never migrate the old automatic memory into an override.
+const MIC_CHOICE_KEY = 'recordist.micChoice'
+export function rememberedMicChoice() {
+  try {
+    const choice = JSON.parse(localStorage.getItem(MIC_CHOICE_KEY))
+    return choice && typeof choice.deviceId === 'string' && choice.deviceId
+      ? { deviceId: choice.deviceId, label: typeof choice.label === 'string' ? choice.label : '' } : null
+  } catch { return null }
+}
+export function rememberMicChoice(device) {
+  if (!device?.deviceId || ['default', 'communications'].includes(device.deviceId)) return
+  try { localStorage.setItem(MIC_CHOICE_KEY, JSON.stringify({ deviceId: device.deviceId, label: device.label || '' })) } catch { /* private mode */ }
+}

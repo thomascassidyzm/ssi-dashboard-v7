@@ -441,7 +441,7 @@ export function useTapRecorder() {
       const all = await navigator.mediaDevices.enumerateDevices()
       // The label stays as the browser gave it, empty included: the mic guard reads it, and a made-up
       // 'Microphone' would read as a plugged-in mic (src/views/recordist/mic-guard.js).
-      devices.value = all.filter(d => d.kind === 'audioinput')
+      devices.value = all.filter(d => d.kind === 'audioinput' && !['default', 'communications'].includes(d.deviceId))
         .map(d => ({ deviceId: d.deviceId, label: d.label || '' }))
     } catch { /* needs permission first */ }
     return devices.value
@@ -543,6 +543,7 @@ export function useTapRecorder() {
   // The booth answers it (RecordistRoom onMicTrip); the recorder never switches mics by itself mid-line.
   const micTrip = ref(null)
   let guardTrack = null
+  let selectionOptions = {}
   const ios = isIOSDevice()
 
   function describeTrack(track) {
@@ -567,8 +568,9 @@ export function useTapRecorder() {
   // 'builtin', … or null when not known yet): the profile can depend on the mic (cs #415·AN, a plug-in
   // mic on a laptop records raw), so it is asked for the mic the guard picks, and asked again for the
   // mic the browser really opened. Returns { stream, kind }.
-  async function openGuarded(audioFor, deviceId, preferredLabel) {
-    const opts = { preferredId: deviceId, preferredLabel, isIOS: ios }
+  async function openGuarded(audioFor, deviceId, preferredLabel, explicitSelection) {
+    const opts = { preferredId: deviceId, preferredLabel, isIOS: ios, explicitSelection }
+    selectionOptions = opts
     const before = chooseBoothMic(await listDevices(), opts)
     let audio = audioFor(before ? before.kind : null)
     let s
@@ -590,7 +592,7 @@ export function useTapRecorder() {
       // a physical device. Pin it by exact ID even if the default happened to be
       // that mic, and verify again after the raw-profile reopen.
       if ((pick && requestedId !== pick.deviceId) || !openedMicMatches(opened, pick)
-          || openedMicViolates(opened, list, { isIOS: ios })
+          || openedMicViolates(opened, list, opts)
           || JSON.stringify(want) !== JSON.stringify(audio)) {
         const exactId = pick?.deviceId || opened?.deviceId
         if (exactId) {
@@ -600,7 +602,7 @@ export function useTapRecorder() {
           opened = describeTrack(s.getAudioTracks()[0])
         }
       }
-      if (!openedMicMatches(opened, pick) || openedMicViolates(opened, list, { isIOS: ios })) {
+      if (!openedMicMatches(opened, pick) || openedMicViolates(opened, list, opts)) {
         const e = new Error(`The browser opened ${realMicLabel(opened?.label) || 'a different microphone'} instead of ${realMicLabel(pick?.label) || 'the selected microphone'}. Nothing was recorded. Check the microphone connection, choose it in the mic menu, then tap Start again.`)
         e.name = 'SelectedMicRefused'
         throw e
@@ -616,10 +618,10 @@ export function useTapRecorder() {
   }
 
   async function onDeviceChange() {
-    if (!stream || !openedMic.value) return
     const list = await listDevices()
+    if (!stream || !openedMic.value) return
     const ended = !guardTrack || guardTrack.readyState === 'ended'
-    const verdict = micChangeVerdict(openedMic.value, list, { trackEnded: ended, isIOS: ios })
+    const verdict = micChangeVerdict(openedMic.value, list, { ...selectionOptions, trackEnded: ended })
     if (!verdict) return
     const pick = chooseBoothMic(list, { isIOS: ios })
     micTrip.value = { kind: verdict, label: verdict === 'arrived' ? realMicLabel(pick && pick.label) : openedMic.value.label, at: Date.now() }
@@ -642,7 +644,7 @@ export function useTapRecorder() {
 
   // `profileForMic(kind)` names a profile a mic of that kind must use (or null for `profileName`):
   // the booth passes mic-guard forcedProfileFor, so a plug-in mic on a laptop records raw (cs #415·AN).
-  async function start(deviceId = null, profileName = null, { preferredLabel = null, profileForMic = null } = {}) {
+  async function start(deviceId = null, profileName = null, { preferredLabel = null, profileForMic = null, explicitSelection = false } = {}) {
     error.value = null
     micTrip.value = null
     // No profile named means "whatever this device should have" — see
@@ -654,7 +656,7 @@ export function useTapRecorder() {
       return CAPTURE_PROFILES[forced] ? forced : asked
     }
     const audioFor = (kind) => ({ ...CAPTURE_PROFILES[nameFor(kind)], channelCount: 1, sampleRate: 48000 })
-    const opened = await openGuarded(audioFor, deviceId, preferredLabel)
+    const opened = await openGuarded(audioFor, deviceId, preferredLabel, explicitSelection)
     stream = opened.stream
     profile.value = nameFor(opened.kind)
     const dsp = CAPTURE_PROFILES[profile.value]
@@ -677,6 +679,7 @@ export function useTapRecorder() {
     const gotNs = typeof s.noiseSuppression === 'boolean' ? s.noiseSuppression : !!dsp.noiseSuppression
     rawCapture = !gotEc && !gotNs
     appliedSettings.value = {
+      ...s,
       profile: profile.value,
       echoCancellation: s.echoCancellation, noiseSuppression: s.noiseSuppression,
       autoGainControl: s.autoGainControl, sampleRate: s.sampleRate,
@@ -976,6 +979,11 @@ export function useTapRecorder() {
   return {
     isRecording, level, clipping, devices, appliedSettings, profile, error, openedMic, micTrip,
     isOpen: () => !!stream,
+    // Snapshot synchronously with the take. Queue retries must retain this track, even after a switch.
+    captureDetails: () => {
+      const track = stream?.getAudioTracks()[0]
+      return track ? { label: track.label || '', settings: { ...(track.getSettings?.() || {}) } } : null
+    },
     lineHasSpeech, quietMs, voicedMs, meterTrusted, inputPeak, roomTone,
     listDevices, start, beginLine, endLine, discardLine, stop,
     activeAgeMs, awaitLeadIn, advanceSnapshot,

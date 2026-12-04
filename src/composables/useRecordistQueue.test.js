@@ -329,3 +329,22 @@ describe('the take carries how its line moved on', () => {
     expect(calls[0].init.body.has('advanceBy')).toBe(false)
   })
 })
+
+
+describe('applied microphone provenance (#953)', () => {
+  it('keeps the complete capture snapshot through persistence and upload, beyond the old 300-char cap', async () => {
+    const { calls } = respond([ok()])
+    const q = queueOn()
+    await q.attach('v1')
+    const capture = { label: 'NEOM USB', settings: { deviceId: 'neom', sampleRate: 48000, channelCount: 1, echoCancellation: false, latency: 0.02 } }
+    const expected = JSON.parse(JSON.stringify(capture))
+    const pending = q.queueTake({ voiceId: 'v1', lineId: 'L1', blob: blob(), micLabel: 'NEOM USB · capture:pro · class:plugged_in · ' + 'x'.repeat(300), capture })
+    capture.label = 'Internal Mic'
+    capture.settings.deviceId = 'internal'
+    await pending
+    await settle(q, () => calls.length > 0)
+    const device = calls[0].init.body.get('device')
+    expect(device).toContain('class:plugged_in')
+    expect(JSON.parse(device.split(' · track:')[1])).toEqual(expected)
+  })
+})

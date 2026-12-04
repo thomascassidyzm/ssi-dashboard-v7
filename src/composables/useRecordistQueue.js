@@ -140,9 +140,12 @@ export function useRecordistQueue(options = {}) {
   // clipping was being diagnosed, so the question "which device, which browser"
   // could only be answered by guessing from the blob's mime string. It is one
   // field on a form that is already being posted.
-  function describeDevice(micLabel) {
+  function describeDevice(micLabel, capture) {
     const ua = (typeof navigator !== 'undefined' && navigator.userAgent) || ''
-    return [micLabel || 'default mic', ua].filter(Boolean).join(' · ').slice(0, 300)
+    const legacy = [micLabel || 'default mic', ua].filter(Boolean).join(' · ').slice(0, 300)
+    // The existing provenance field is persisted by every booth upload path. Keep its searchable
+    // prefix, then the full applied track settings: no truncation and no guessed false values.
+    return capture ? `${legacy} · track:${JSON.stringify(capture)}` : legacy
   }
 
   async function refreshCounts() {
@@ -199,7 +202,8 @@ export function useRecordistQueue(options = {}) {
    * between "the artist read it" and "it is on the shelf" is the only window in
    * which audio can still be lost.
    */
-  function queueTake({ voiceId: vid, lineId, text, blob, micLabel, advance }) {
+  function queueTake({ voiceId: vid, lineId, text, blob, micLabel, capture, advance }) {
+    const device = describeDevice(micLabel, capture)
     if (vid) voiceId = vid
     failed.delete(lineId)
     saved.delete(lineId)
@@ -207,7 +211,7 @@ export function useRecordistQueue(options = {}) {
     unsentLines.add(lineId)
     pendingCount.value = unsentLines.size
     return ensureStore()
-      .then(s => s.put({ voiceId: vid || voiceId, lineId, text, blob, device: describeDevice(micLabel), advance }))
+      .then(s => s.put({ voiceId: vid || voiceId, lineId, text, blob, device, advance }))
       .then(async () => { await refreshCounts(); drain() })
       .catch(async err => {
         // The shelf itself refused the take — out of quota, most likely. Never
@@ -223,7 +227,7 @@ export function useRecordistQueue(options = {}) {
           mem.available = false
           store = createTakeStore(mem)
           storePromise = Promise.resolve(store)
-          await store.put({ voiceId: vid || voiceId, lineId, text, blob, device: describeDevice(micLabel), advance })
+          await store.put({ voiceId: vid || voiceId, lineId, text, blob, device, advance })
           await refreshCounts()
         } catch { /* the blob is beyond saving; the words above are all we have */ }
         drain()

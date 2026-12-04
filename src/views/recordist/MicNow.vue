@@ -7,13 +7,13 @@
   <div class="mic-now" data-test="mic-now">
     <span class="mic-now-name" data-test="mic-now-name">
       <span class="mic-now-k">Mic</span>
-      <strong>{{ name || 'chosen when you tap Start' }}</strong>
+      <strong :title="name">{{ name || 'chosen when you tap Start' }}</strong>
       <span v-if="processing" class="mic-now-proc" :class="{ raw: processing === 'raw' }" data-test="mic-now-processing">· {{ processing }}</span>
     </span>
-    <label v-if="devices.length > 1" class="mic-now-pick">
+    <label v-if="devices.length" class="mic-now-pick">
       <span class="sr-only">Change microphone</span>
       <select :value="modelValue" :disabled="disabled" data-test="mic-now-select" @change="$emit('choose', $event.target.value)">
-        <option v-for="(d, i) in devices" :key="d.deviceId" :value="d.deviceId" :disabled="blocked(d)">{{ d.label || `Microphone ${i + 1}` }}</option>
+        <option v-for="(d, i) in devices" :key="d.deviceId" :value="d.deviceId">{{ d.label || `Microphone ${i + 1}` }}</option>
       </select>
     </label>
   </div>
@@ -26,7 +26,6 @@ defineProps({
   devices: { type: Array, default: () => [] },
   modelValue: { type: String, default: null },
   disabled: { type: Boolean, default: false },
-  blocked: { type: Function, default: () => false },
 })
 defineEmits(['choose'])
 </script>

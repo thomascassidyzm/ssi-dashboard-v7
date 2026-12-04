@@ -24,8 +24,9 @@ class MediaRecorder {
   start() { this.state = 'recording' }
   stop() { this.state = 'inactive'; this.onstop?.() }
 }
-const start = (id = null) => recorder.start(id, 'phone', {
+const start = (id = null, opts = {}) => recorder.start(id, 'phone', {
   profileForMic: kind => forcedProfileFor('plugged_in', kind),
+  ...opts,
 })
 beforeEach(() => {
   devices = [builtin, usb]; streams = []; captures = []
@@ -44,10 +45,10 @@ beforeEach(() => {
 afterEach(async () => { await recorder.stop(); vi.unstubAllGlobals() })
 
 describe('the booth records only the chosen physical microphone', () => {
-  it('prefers USB over a remembered built-in and opens it exact and raw', async () => {
+  it('prefers USB over an automatic remembered built-in and opens it exact with the USB profile', async () => {
     await start('internal')
     expect(gum).toHaveBeenCalledTimes(1)
-    expect(gum.mock.calls[0][0].audio).toMatchObject({ deviceId: { exact: 'snowball' }, echoCancellation: false, noiseSuppression: false, autoGainControl: false })
+    expect(gum.mock.calls[0][0].audio).toMatchObject({ deviceId: { exact: 'snowball' }, echoCancellation: false, noiseSuppression: true, autoGainControl: false })
     expect(recorder.openedMic.value).toMatchObject({ deviceId: 'snowball', label: usb.label, kind: 'wired' })
   })
   it('honours the chosen USB ID among multiple USB microphones', async () => {
@@ -128,5 +129,55 @@ describe('the booth records only the chosen physical microphone', () => {
     expect(openedMicMatches({ label: usb.label }, usb)).toBe(true)
     expect(openedMicMatches({ label: other.label }, usb)).toBe(false)
     expect(openedMicMatches({ label: '' }, usb)).toBe(false)
+  })
+})
+
+
+describe('explicit booth choices override USB-first defaults (#953)', () => {
+  it('opens the deliberately selected built-in with processing while USB remains connected', async () => {
+    await start('internal', { explicitSelection: true })
+    expect(gum).toHaveBeenCalledTimes(1)
+    expect(gum.mock.calls[0][0].audio).toMatchObject({ deviceId: { exact: 'internal' }, echoCancellation: true })
+    expect(recorder.openedMic.value.label).toBe(builtin.label)
+    expect(recorder.profile.value).toBe('phone')
+    await change()
+    expect(recorder.micTrip.value).toBeNull()
+  })
+  it('restores a deliberate choice by label when browser IDs rotate', async () => {
+    await start('old-internal', { explicitSelection: true, preferredLabel: builtin.label })
+    expect(recorder.openedMic.value.deviceId).toBe('internal')
+  })
+  it('honours a wireless input while USB remains connected', async () => {
+    devices.push({ deviceId: 'airpods', kind: 'audioinput', label: 'AirPods' })
+    await start('airpods', { explicitSelection: true })
+    expect(recorder.openedMic.value.deviceId).toBe('airpods')
+  })
+  it('does not silently use USB when the browser ignores the explicit built-in choice', async () => {
+    gum.mockImplementation(async () => streamFor(usb))
+    await expect(start('internal', { explicitSelection: true })).rejects.toMatchObject({ name: 'SelectedMicRefused' })
+    expect(captures).toHaveLength(0)
+  })
+  it('still stops when the deliberately chosen input disappears', async () => {
+    await start('internal', { explicitSelection: true })
+    devices = [usb]
+    await change()
+    expect(recorder.micTrip.value.kind).toBe('lost')
+  })
+  it('returns to USB-first when the saved choice is unavailable', async () => {
+    await start('unplugged', { explicitSelection: true, preferredLabel: 'Missing Mic' })
+    expect(recorder.openedMic.value.deviceId).toBe('snowball')
+  })
+  it('snapshots all applied settings, including browser overrides, without inventing missing values', async () => {
+    gum.mockImplementation(async () => streamFor(usb, { echoCancellation: true, channelCount: 2, latency: 0.02, groupId: 'group' }))
+    await start()
+    const capture = recorder.captureDetails()
+    expect(capture).toEqual({ label: usb.label, settings: {
+      deviceId: 'snowball', sampleRate: 48000, echoCancellation: true, channelCount: 2, latency: 0.02, groupId: 'group',
+    } })
+    await recorder.stop()
+    gum.mockImplementation(async () => streamFor(builtin))
+    await start('internal', { explicitSelection: true })
+    expect(capture.label).toBe(usb.label)
+    expect(capture.settings).not.toHaveProperty('noiseSuppression')
   })
 })

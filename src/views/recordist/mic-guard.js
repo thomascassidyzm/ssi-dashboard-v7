@@ -1,24 +1,6 @@
-// A PLUGGED-IN MIC ALWAYS WINS (Tom, 2 Dec 2026, cs #13·AO: "we can NEVER allow a built in mic to
-// overrule a plugged in mic - that's a complete disaster - that cannot be something we allow to sneak
-// through").
-//
-// What happened: Catrin's 1,754 takes of 24 Nov and Aran's of 1 Dec were recorded on "Default -
-// Internal Mic" with the Blue Snowball they had used for every earlier session still on the desk
-// (cs #969, tools/audio/take-capture-record.cjs). The booth asked getUserMedia for no device at all, so
-// the browser opened its DEFAULT, and on ChromeOS the default is the lid's mic. #969 only added a
-// notice before Start. This file decides the mic instead, and useTapRecorder enforces it on the track
-// the browser actually opened, at Start and whenever a mic is plugged in or pulled out.
-//
-// THE ORDER, best first:
-//   1. wired   — anything plugged in: USB, a jack, an interface. ALWAYS chosen when present.
-//   2. builtin — the device's own mic. Fine on its own (r-2026-10-31: the booth must work on a plain
-//                phone or laptop mic, no pro mic required), never while a wired mic is connected.
-//   3. wireless — AirPods, Bluetooth headsets, an iPhone lent to a Mac by Continuity. Last, below even
-//                the built-in: a Bluetooth mic in use drops to the headset profile (narrowband, ~16 kHz),
-//                and the house review of #7·AO caught that "anything not built-in" let AirPods beat a
-//                USB mic. Still selectable by hand when no wired mic is present.
-//
-// Pure: no browser objects are touched here, so the rules can be read in one place.
+// USB-first is the automatic default. An explicit choice in the booth wins across all inputs
+// (Tom, cs #953: NEOM being plugged in must not prevent choosing another mic).
+// Keep the physical-track checks from #933: choosing a mic never permits a silent fallback.
 
 const BUILT_IN = /\b(internal|built-?in|macbook|imac|front mic|rear mic|back mic|bottom mic|top mic|microphone array|speakerphone|earpiece)\b/i
 const WIRELESS = /\b(airpods|bluetooth|hands-?free|buds|beats|bose|jabra|plantronics|wh-|wf-|bt)\b/i
@@ -57,17 +39,19 @@ export function realMics(devices, opts = {}) {
 
 /**
  * Which mic the booth records on. `preferredId` is the artist's own pick (the Microphone menu) and
- * `preferredLabel` the mic they used last time; either is honoured only when it is in the best class
- * present, so a hand-picked built-in never wins while a wired mic is connected.
+ * `preferredLabel` the mic they used last time. Automatic memories stay within the best class;
+ * `explicitSelection` honours the artist's deliberate choice across all classes.
  * Returns { deviceId, label, kind, wiredPresent } or null when no mic is labelled yet (no permission).
  */
-export function chooseBoothMic(devices, { preferredId = null, preferredLabel = null, isIOS = false } = {}) {
+export function chooseBoothMic(devices, { preferredId = null, preferredLabel = null, isIOS = false, explicitSelection = false } = {}) {
   const mics = realMics(devices, { isIOS })
   if (!mics.length || mics.every(m => m.kind === 'unknown')) return null
   const best = Math.min(...mics.map(m => RANK[m.kind]))
   const top = mics.filter(m => RANK[m.kind] === best)
   const wantLabel = realMicLabel(preferredLabel)
-  const pick = top.find(m => preferredId && m.deviceId === preferredId)
+  const explicit = explicitSelection && (mics.find(m => preferredId && m.deviceId === preferredId)
+    || mics.find(m => wantLabel && realMicLabel(m.label) === wantLabel))
+  const pick = explicit || top.find(m => preferredId && m.deviceId === preferredId)
     || top.find(m => wantLabel && realMicLabel(m.label) === wantLabel)
     || top.find(m => m.kind === 'wired' && SURELY_PLUGGED.test(m.label))
     || top[0]
@@ -81,6 +65,9 @@ export function chooseBoothMic(devices, { preferredId = null, preferredLabel = n
  */
 export function openedMicViolates(opened, devices, opts = {}) {
   const mics = realMics(devices, opts)
+  const chosen = opts.explicitSelection ? chooseBoothMic(devices, opts) : null
+  if (chosen && openedMicMatches(opened, chosen)
+      && classifyMic(opened?.label, opts) === chosen.kind) return false
   if (!mics.some(m => m.kind === 'wired')) return false
   const byId = opened && opened.deviceId ? mics.find(m => m.deviceId === opened.deviceId) : null
   // The track's own label wins over enumeration: a stale device list must not

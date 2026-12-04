@@ -218,3 +218,77 @@ describe('a line moves on 1.2 s after the read, whenever the upload queue emptie
     await settleUploads(server)
   })
 })
+
+
+// The same real recorder + durable uploader, with two independently selectable microphones.
+describe('the booth microphone picker (#953)', () => {
+  const inputs = [
+    { kind: 'audioinput', deviceId: 'internal', label: 'MacBook Microphone' },
+    { kind: 'audioinput', deviceId: 'usb', label: 'NEOM USB' },
+  ]
+  let w, server, gum
+  async function mountReady() {
+    w = mount(RecordistRoom, { props: { voiceId: VOICE }, global: { stubs: { RouterLink: { template: '<a><slot/></a>' } } } })
+    for (let i = 0; i < 200 && !w.find('.btn-begin').exists(); i++) { vi.advanceTimersByTime(10); await flushPromises() }
+    await flushPromises()
+  }
+  async function begin() {
+    await w.find('.btn-begin').trigger('click')
+    await flushPromises()
+    for (let i = 0; i < 200 && !w.find('.ctl-next').exists(); i++) await frame(ROOM(i))
+    await room(1000)
+  }
+  beforeEach(async () => {
+    vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout', 'setInterval', 'clearInterval', 'Date'] })
+    localStorage.clear()
+    shelf.backend = createMemoryBackend()
+    server = fakeServer()
+    rafQueue = []
+    vi.stubGlobal('requestAnimationFrame', cb => { rafQueue.push(cb); return rafQueue.length })
+    vi.stubGlobal('cancelAnimationFrame', () => {})
+    vi.stubGlobal('MediaRecorder', FakeMediaRecorder)
+    window.AudioContext = FakeAudioContext
+    gum = vi.fn(async constraints => {
+      const device = inputs.find(d => d.deviceId === constraints.audio.deviceId?.exact) || inputs[0]
+      const settings = { deviceId: device.deviceId, sampleRate: 48000, channelCount: 1, echoCancellation: constraints.audio.echoCancellation, noiseSuppression: constraints.audio.noiseSuppression, autoGainControl: false }
+      const t = { label: device.label, getSettings: () => settings, applyConstraints: async () => {}, stop: vi.fn() }
+      return { getAudioTracks: () => [t], getTracks: () => [t] }
+    })
+    Object.defineProperty(navigator, 'mediaDevices', { configurable: true, value: {
+      getUserMedia: gum, enumerateDevices: async () => [{ ...inputs[0], deviceId: 'default' }, ...inputs],
+    } })
+    await mountReady()
+  })
+  afterEach(async () => { await settleUploads(server); w.unmount(); vi.useRealTimers(); vi.unstubAllGlobals() })
+
+  it('defaults to USB, allows every physical input, remembers an explicit choice and uploads its applied settings', async () => {
+    const picker = w.find('[data-test="mic-now-select"]')
+    expect(picker.element.value).toBe('usb')
+    expect(picker.findAll('option').map(o => o.element.disabled)).toEqual([false, false])
+    await picker.setValue('internal')
+    w.unmount()
+    rafQueue = []
+    await mountReady()
+    expect(w.find('[data-test="mic-now-select"]').element.value).toBe('internal')
+    await begin()
+    expect(gum.mock.calls.at(-1)[0].audio).toMatchObject({ deviceId: { exact: 'internal' }, echoCancellation: true })
+    expect(w.find('[data-test="mic-now-name"]').text()).toContain('MacBook Microphone')
+    await read(1500)
+    await quietUntilAdvance(w)
+    for (let i = 0; i < 100 && !server.forms.length; i++) await frame(ROOM(i))
+    const capture = JSON.parse(server.forms[0].get('device').split(' · track:')[1])
+    expect(capture).toMatchObject({ label: 'MacBook Microphone', settings: { deviceId: 'internal', echoCancellation: true, sampleRate: 48000 } })
+  })
+
+  it('changing mic during recording pauses the current line and shows the new actual track', async () => {
+    await begin()
+    expect(w.find('[data-test="mic-now-name"]').text()).toContain('NEOM USB')
+    await read(700)
+    await w.find('[data-test="mic-now-select"]').setValue('internal')
+    await flushPromises()
+    expect(w.find('.ctl-pause').text()).toContain('Resume')
+    expect(w.find('[data-test="mic-now-name"]').text()).toContain('MacBook Microphone')
+    expect(server.forms).toHaveLength(0)
+    expect(gum.mock.calls.at(-1)[0].audio).toMatchObject({ deviceId: { exact: 'internal' }, echoCancellation: true })
+  })
+})

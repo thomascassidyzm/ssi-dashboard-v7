@@ -65,7 +65,7 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 - [~] @claude-vadlab-breadth 07-29 **VAD Lab breadth + clean xAI clips (four founder rulings 07-29): language search/filter in Browse; tour broadened across languages; Record Yourself featured langs = spa/fra/ita/zho (Basque stays available, not default face); lab data re-sampled for real spa/fra/ita/zho breadth; xAI VAD-Lab clips re-mastered without the acompressor hiss (additive clean variant, Kai's pipeline untouched).** → `docs/course-optimization/prosody-lab-poc.md`
 - [~] @claude-948-booth-flag 12-04 **Booth Problem flag (cs #948·AO)** — every booth line gets a one-tap Problem flag with an optional note; one Problems list for Tom, Aran and Kai where the words are fixed and the line comes back through the computed re-record path.
 
-- [~] @codex-953 12-04 **Booth microphone choice (cs #953·AO)** — honour a remembered explicit mic selection, retain USB-first defaults and exact-track checks, send applied settings with each take; hotfix and verify popty.app.
+- [~] @codex-953 12-04 **Booth microphone choice (cs #953·AO)** — Explicit mic selection, USB-first defaults, exact-track checks and full per-take settings implemented; 66 tests pass. Hotfix deployment and served verification pending.
 
 ## 🤔 Areas to think through   (open design — link the think-piece)
 
