@@ -37,6 +37,9 @@ describe('phone enhancement opt-in and level floor', () => {
       expect(selectEnhancedMaster(master(-18.5), candidate).buffer).toBe(candidate.buffer)
     }
     expect(selectEnhancedMaster(master(-18.5), master(-19.1, true)).metadata.enhance.applied).toBe(false)
+    // Older masters may predate the capped chain and be louder than today's plain rebuild.
+    expect(selectEnhancedMaster(master(-18.5), master(-18, true), -16).metadata.enhance.applied).toBe(false)
+    expect(selectEnhancedMaster(master(-18.5), master(-16.4, true), -16).metadata.enhance.applied).toBe(true)
   })
   it('falls back byte-for-byte when a real rendered enhancement grows a tall peak', async () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'enhance-test-'))

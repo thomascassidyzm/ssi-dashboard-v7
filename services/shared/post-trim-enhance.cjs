@@ -59,8 +59,10 @@ function enhancerForTake({ voiceId, recordingDevice, readStyle = 'natural' }, en
 }
 
 /** Preserve the original master if reconstruction cannot match its level under the human peak cap. */
-function selectEnhancedMaster(plain, candidate) {
-  const referenceLufs = plain.metadata.loudnessOutLufs;
+function selectEnhancedMaster(plain, candidate, existingMasterLufs = null) {
+  const plainLufs = plain.metadata.loudnessOutLufs;
+  const referenceLufs = Number.isFinite(existingMasterLufs) && Number.isFinite(plainLufs)
+    ? Math.max(existingMasterLufs, plainLufs) : plainLufs;
   const candidateLufs = candidate.metadata.loudnessOutLufs;
   const applied = candidate.metadata.processed && candidate.metadata.enhance?.applied === true;
   const measured = Number.isFinite(referenceLufs) && Number.isFinite(candidateLufs);
@@ -68,7 +70,7 @@ function selectEnhancedMaster(plain, candidate) {
   const chosen = accepted ? candidate : plain;
   return { ...chosen, metadata: { ...chosen.metadata, enhance: {
     ...candidate.metadata.enhance, applied: !!accepted,
-    referenceLufs, candidateLufs,
+    referenceLufs, plainLufs, candidateLufs,
     reason: accepted ? 'level-preserved' : !applied ? 'enhancer-unavailable-or-no-read' :
       !measured ? 'unmeasured-level' : 'quieter-at-safe-peak-cap',
   } } };

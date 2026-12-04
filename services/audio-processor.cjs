@@ -1641,7 +1641,7 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
   const plain = await processRecordingPass(inputBuffer, { ...options, enhanceTrimmed: null });
   if (!plain.metadata.processed) return plain;
   const candidate = await processRecordingPass(inputBuffer, options);
-  return require('./shared/post-trim-enhance.cjs').selectEnhancedMaster(plain, candidate);
+  return require('./shared/post-trim-enhance.cjs').selectEnhancedMaster(plain, candidate, options.enhanceReferenceLufs);
 }
 
 async function processRecordingPass(inputBuffer, options = {}) {

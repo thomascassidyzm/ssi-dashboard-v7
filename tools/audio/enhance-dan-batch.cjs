@@ -43,6 +43,7 @@ async function main() {
   require('dotenv').config({ path: path.join(__dirname, '../..', '.env') })
   const s3 = require('../../services/s3-production-service.cjs')
   const ap = require('../../services/audio-processor.cjs')
+  const { measure } = require('../../services/audio-intelligence/tiers/loudness.cjs')
   const { enhanceWav, ENHANCE_SETTINGS, enhancerForTake } = require('../../services/shared/post-trim-enhance.cjs')
   const call = (method, route) => JSON.parse(execFileSync(process.execPath,
     [path.join(__dirname, '../agent-admin/call.cjs'), '--agent', AGENT, method, route], { encoding: 'utf8' }))
@@ -77,13 +78,15 @@ async function main() {
     const rawFile = `${t.number}-raw.${path.extname(resolved.rawKey).slice(1)}`
     fs.writeFileSync(path.join(out, rawFile), raw.buffer)
     fs.writeFileSync(path.join(out, `${t.number}-before.mp3`), before)
-    const options = { inputFormat: path.extname(resolved.rawKey).slice(1), recordingDevice }
+    const beforeLevel = await measure(before)
+    if (!beforeLevel.measured) throw new Error(`${t.audioId}: cannot measure previous master`)
+    const options = { inputFormat: path.extname(resolved.rawKey).slice(1), recordingDevice, enhanceReferenceLufs: beforeLevel.lufs }
     const result = await ap.processRecordingBuffer(raw.buffer, { ...options, enhanceTrimmed: enhanceWav })
     if (!result.metadata.processed) throw new Error(`${t.audioId}: processing failed`)
     fs.writeFileSync(path.join(out, `${t.number}-selected.mp3`), result.buffer)
     manifest.samples.push({ ...t, rawKey: resolved.rawKey, rawFile, mimeType: raw.mimeType, recordingDevice,
       rawSha256: crypto.createHash('sha256').update(raw.buffer).digest('hex'), enhance: result.metadata.enhance,
-      loudnessOutLufs: result.metadata.loudnessOutLufs, metadata: result.metadata })
+      beforeLevel, loudnessOutLufs: result.metadata.loudnessOutLufs, metadata: result.metadata })
     save()
     console.log(`${t.number}/${manifest.plan.length} ${result.metadata.enhance.reason}: ${t.text}`)
   }

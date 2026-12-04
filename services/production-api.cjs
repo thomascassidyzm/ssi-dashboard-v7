@@ -5932,6 +5932,14 @@ async function handleRecordingUpload(req, res) {
     }))) {
       return res.status(409).json({ error: 'enhancement rebuild needs an eligible take revision and the enabled runtime', reason: 'enhancement_not_enabled' })
     }
+    let enhanceReferenceLufs = null
+    if (provenance.enhance_rebuild) {
+      const previous = await fetch(await s3Service.getAudioSignedUrl(null, 3600, { s3Key: existingRow.s3_key }))
+      if (!previous.ok) return res.status(503).json({ error: 'cannot read the previous master for the volume comparison' })
+      const measured = await require('./audio-intelligence/tiers/loudness.cjs').measure(Buffer.from(await previous.arrayBuffer()))
+      if (!measured.measured) return res.status(503).json({ error: 'cannot measure the previous master for the volume comparison' })
+      enhanceReferenceLufs = measured.lufs
+    }
     const rawBuffer = Buffer.from(audioData, 'base64')
     logger.log(`[Upload] Received ${rawBuffer.length} bytes for ${audioId}${isScriptMode ? ' (script mode, server-minted)' : ''}`)
 
@@ -5981,7 +5989,7 @@ async function handleRecordingUpload(req, res) {
       readStyle: readStyleForTake(metadata),
       recordingDevice: provenance.recording_device || provenance.recordingDevice || null,
       voiceId: req.recordistVoiceId || podContext?.voiceId || existingRow?.voice_id || null,
-      processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, options)
+      processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, { ...options, enhanceReferenceLufs })
     })
 
     const rawKey = take.rawKey
