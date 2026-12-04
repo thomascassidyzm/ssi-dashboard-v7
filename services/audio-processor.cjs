@@ -337,6 +337,42 @@ async function measureIntegratedLoudness(inputPath, preFilter) {
   return parseFloat(match.match(/(-?[\d.]+)/)[1]);
 }
 
+/** True peak (dBTP) of a file, from ffmpeg's ebur128 summary. Null when unmeasurable. */
+async function measureTruePeak(inputPath) {
+  const { stdout, stderr } = await execAsync(
+    `ffmpeg -i "${inputPath}" -af "ebur128=peak=true:framelog=quiet" -f null - 2>&1 || true`,
+    { shell: '/bin/bash' }
+  ).catch(e => ({ stdout: e.stdout || '', stderr: e.stderr || '' }));
+  const match = (`${stdout}${stderr}`.match(/Peak:\s*(-?[\d.]+|-inf)\s*dBFS/g) || []).pop();
+  if (!match) return null;
+  const v = parseFloat(match.match(/(-?[\d.]+)/)?.[1]);
+  return Number.isFinite(v) ? v : null;
+}
+
+// THE LIMITER MAY TRIM A HUMAN TAKE, NEVER SQUASH IT (cs #967, Tom 4 Dec 2026: "the raw recording
+// was quiet but good and the processed recording was terrible").
+//
+// MEASURED on his 12 round-2/3 takes (~/ssi-evidence/tom-mic-offline-952): a raw read sits at about
+// -30 to -39 LUFS with peaks 18-21 dB above its loudness. The gain to -16 LUFS is +13 to +23 dB, which
+// pushes those peaks 3-10 dB past TRUE_PEAK_LIMIT's -1.5 dBTP ceiling — so the 1 ms brickwall was
+// holding more than 1 dB of gain reduction through 15-25% of every take's speech, and 7-10 dB on its
+// peaks. Nothing else in the chain moved the sound: highpass, the pre-gain limiter (idle on a quiet
+// take) and the encode measured within ~1 dB of the raw per band. There is no denoise on this path.
+//
+// So the gain is capped where the limiter would start working harder than HUMAN_TAKE_LIMIT_ALLOWANCE_DB:
+// a peaky read lands below -16 LUFS (measured -17 to -23) instead of being crushed to it. The trade is
+// level for sound, and it is the right way round — loudness can be evened out at playback (r-2026-10-12,
+// the player levels every clip), squashed peaks can never be put back. TTS paths are untouched: they
+// never pass a ceiling. Compression is NOT the alternative: Tom ruled it out on 2026-07-29.
+const HUMAN_TAKE_CEILING_DBTP = -1.5;
+const HUMAN_TAKE_LIMIT_ALLOWANCE_DB = 1.0;
+
+/** The most gain a human take may get before the true-peak limiter does real work. Pure. */
+function humanTakeMaxGainDb(truePeakDbtp) {
+  if (!Number.isFinite(truePeakDbtp)) return undefined;
+  return Math.round((HUMAN_TAKE_CEILING_DBTP - truePeakDbtp + HUMAN_TAKE_LIMIT_ALLOWANCE_DB) * 100) / 100;
+}
+
 /**
  * Detect an isolated click/thump transient in a clip's tail — a short burst of
  * energy that arrives AFTER the speech has decayed (mouth click, breath pop
@@ -1109,6 +1145,9 @@ async function convergeLoudness ({ inputLufs, targetLufs, renderAtGain, measureO
   const maxGainDb = Number.isFinite(opts.maxGainDb) ? opts.maxGainDb : 20
 
   let gainDb = Math.round((targetLufs - inputLufs) * 100) / 100
+  // A caller that NAMES a ceiling (the human-take path) gets it from the first pass, not only the
+  // retries; callers on the default keep their old first pass exactly.
+  if (Number.isFinite(opts.maxGainDb) && gainDb > opts.maxGainDb) gainDb = opts.maxGainDb
   const history = []
   let best = null
 
@@ -1172,11 +1211,12 @@ const HOUSE_LOUDNESS = Object.freeze({ targetLufs: -16.0, toleranceDb: 0.5, maxP
  * @param {number} [targetLUFS] override for a caller that genuinely wants
  *   another level (VOICELAB's Play-mode slider); defaults to the house number.
  */
-function masterToHouseLoudness (inputPath, outputPath, targetLUFS = HOUSE_LOUDNESS.targetLufs, encode = null) {
+function masterToHouseLoudness (inputPath, outputPath, targetLUFS = HOUSE_LOUDNESS.targetLufs, encode = null, maxGainDb = undefined) {
   return normalizeAudioConverging(inputPath, outputPath, targetLUFS, {
     toleranceDb: HOUSE_LOUDNESS.toleranceDb,
     maxPasses: HOUSE_LOUDNESS.maxPasses,
     ...(encode ? { encode } : {}),
+    ...(Number.isFinite(maxGainDb) ? { maxGainDb } : {}),
   })
 }
 
@@ -1639,6 +1679,9 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
     // a take that could not reach target is visible in the row rather than only
     // in a log line nobody reads.
     let loudness = null;
+    // The take's true peak before gain, and the gain ceiling it sets (humanTakeMaxGainDb, cs #967).
+    let shapedTruePeak = null;
+    let humanMaxGainDb;
 
     // 1. Trim to the read, leaving a margin of room at each end.
     //
@@ -1786,7 +1829,8 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
     // it; and it is a different process from the one every course and pod clip
     // goes through, so a human take and the clip beside it were never levelled
     // the same way. masterToHouseLoudness measures the render and corrects the
-    // gain until it is inside ±0.5 dB. Gain only — no compressor, no EQ, no
+    // gain until it is inside ±0.5 dB — or, on a peaky take, stops at
+    // humanTakeMaxGainDb (cs #967) rather than squash the read to get there. Gain only — no compressor, no EQ, no
     // tilt: Tom's 2026-08-24 ruling on the >500 Hz lift is permanent.
     //
     // The trim/highpass/limiter chain now renders to WAV and the loudness stage
@@ -1797,10 +1841,14 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
       await execAsync(
         `ffmpeg -y -hide_banner -loglevel error -i "${inputPath}" -filter:a "${filterChain}" -ac 1 -ar 44100 "${shapedPath}"`
       );
+      shapedTruePeak = await measureTruePeak(shapedPath);
+      humanMaxGainDb = humanTakeMaxGainDb(shapedTruePeak);
       loudness = await masterToHouseLoudness(shapedPath, outputPath, targetLUFS, {
         bitrate: 128, sampleRate: 44100, channels: 1
-      });
-      if (!loudness.converged) {
+      }, humanMaxGainDb);
+      if (!loudness.converged && Number.isFinite(humanMaxGainDb) && loudness.gainDb >= humanMaxGainDb) {
+        console.log(`[AudioProcessor] peaky take held at +${loudness.gainDb} dB (true peak ${shapedTruePeak} dBTP) — lands ${loudness.outputLUFS} LUFS rather than be squashed to ${targetLUFS} (cs #967)`);
+      } else if (!loudness.converged) {
         console.warn(`[AudioProcessor] take could not reach ${targetLUFS} LUFS — ${loudness.inputLUFS} -> ${loudness.outputLUFS} after ${loudness.passes} pass(es): ${loudness.reason}`);
       }
     } else {
@@ -1850,6 +1898,9 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
         loudnessOutLufs: loudness ? loudness.outputLUFS : null,
         loudnessConverged: loudness ? loudness.converged : null,
         loudnessPasses: loudness ? loudness.passes : null,
+        loudnessGainDb: loudness ? loudness.gainDb : null,
+        inputTruePeakDbtp: shapedTruePeak,
+        maxGainDb: Number.isFinite(humanMaxGainDb) ? humanMaxGainDb : null,
         filters: {
           trimSilence: trimSilence && !keptWhole,
           // The gate this take was actually cut at, and the room left in front
@@ -1944,5 +1995,7 @@ module.exports = {
   processBatch,
   concatenateAudio,
   getAudioMetadata,
-  processRecordingBuffer
+  processRecordingBuffer,
+  humanTakeMaxGainDb,
+  measureTruePeak
 };
