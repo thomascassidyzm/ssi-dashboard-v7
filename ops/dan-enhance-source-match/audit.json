@@ -1,0 +1,430 @@
+{
+  "job": "22·AP",
+  "builtOn": [
+    "9·AP",
+    "14·AP"
+  ],
+  "completedAt": "2026-12-04T18:02:21.858945+00:00",
+  "processorSha256": "dda28e5c5e476067a932e8d59c7f4129ec1eb5c8358df5c304be10f77a6dcc18",
+  "sourceCommits": [
+    "9cfc7daab2d305041f71ee7e5a2d699394122efa",
+    "499cb2355c06af7d9dcec278d5e74e1a4193a6fc"
+  ],
+  "evidenceDirectories": [
+    "/home/tomcassidy/ssi-evidence/cs-22ap-source-match",
+    "/home/tomcassidy/ssi-evidence/cs-22ap-source-match-server-rejections"
+  ],
+  "originalMeaning": "Same trimmed phrase before enhancement and before highpass/limiter/EQ/mastering",
+  "summary": {
+    "replayed": 13,
+    "sourceMatched": 13,
+    "accepted": 0,
+    "rejected": 13,
+    "maxSourceMatchErrorDb": 0.0,
+    "liveWrites": 0,
+    "rawHashesVerified": 13,
+    "currentOriginalKeysVerified": 13,
+    "candidateDeficitRangeDb": [
+      0.6,
+      4.9
+    ]
+  },
+  "validation": {
+    "syntax": "passed for changed production modules and offline replay; regression file parsed as ESM, as used by Vitest",
+    "testSuitesRun": false,
+    "reason": "r-2026-11-03 all tests off"
+  },
+  "gap": "Source loudness matching does not remove the increased peak-to-loudness gap. All 13 still fail the final check. No revised masters applied and no deployment performed.",
+  "samples": [
+    {
+      "number": 2,
+      "audioId": "f63e532a-e667-4670-bfaa-aa4d9c9ea6c3",
+      "text": "cwpla popeth heddiw",
+      "rawSha256": "aa4d2bba8da32bcc304f57d799fd5d32e931796eb02b90650d2a2e15ce6f0b4c",
+      "rawHashMatches": true,
+      "beforeSha256": "7aca7929b6fc06d87da8f2e594d268ab6b0329c23b6d6fde655cbf473708220c",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.4,
+        "truePeakDbtp": -1.9,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -21.4,
+      "sourceMatch": {
+        "referenceLufs": -20.4,
+        "inputLufs": -23.9,
+        "gainDb": 3.5,
+        "outputLufs": -20.4
+      },
+      "candidateLufs": -21.3,
+      "referenceLufs": -16.4,
+      "plainLufs": -18.5,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 4.9,
+      "selectedPlainSha256": "ed9d07aee24ea4f8f7c59e876f7c4e7358c68c63ce8dcd99cd3e17436bcce7db",
+      "wallMs": 16188
+    },
+    {
+      "number": 3,
+      "audioId": "a627a13d-6342-4c87-abdb-38214472d22d",
+      "text": "dw i’n trio cwpla",
+      "rawSha256": "28610f8595bb96a8c46ffa8fdde02233673d85796d944da29b7f89d421a81a8c",
+      "rawHashMatches": true,
+      "beforeSha256": "851e077ed624717a24f8ad7ece520c76c02786a93e4d1d2b4b59eb084fbbe186",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.2,
+        "truePeakDbtp": -1.6,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -18,
+      "sourceMatch": {
+        "referenceLufs": -20,
+        "inputLufs": -22.9,
+        "gainDb": 2.9,
+        "outputLufs": -20
+      },
+      "candidateLufs": -18,
+      "referenceLufs": -16.2,
+      "plainLufs": -16.6,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 1.8,
+      "selectedPlainSha256": "5233f40dcbbc5bd1548681aace1670a6ab17cfe6fdac4b243a4ae4415dec4588",
+      "wallMs": 15280
+    },
+    {
+      "number": 4,
+      "audioId": "578775db-2cfa-42fa-a4a7-7f6fcc84142a",
+      "text": "dw i ddim yn trio stopo achos dw i’n trio gwella",
+      "rawSha256": "ffd77e2608212915d53146058dc7d375a7e66ccd9dd73ecbeff68261fdb92693",
+      "rawHashMatches": true,
+      "beforeSha256": "48ba21164025b08b8dd42cd472ed61e02ac890e668106562c7a49b5373fddb18",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16,
+        "truePeakDbtp": -1.8,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -19.1,
+      "sourceMatch": {
+        "referenceLufs": -19.1,
+        "inputLufs": -21.5,
+        "gainDb": 2.4,
+        "outputLufs": -19.1
+      },
+      "candidateLufs": -18.7,
+      "referenceLufs": -16,
+      "plainLufs": -16.5,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 2.7,
+      "selectedPlainSha256": "8487b16fe209ee10e2567dd286ceeb400011f28912dcd6a1d527604000f21803",
+      "wallMs": 19000
+    },
+    {
+      "number": 5,
+      "audioId": "cab4a77b-fbeb-49df-bc32-8f1030130b9e",
+      "text": "dw i ddim yn trio esbonio popeth nawr",
+      "rawSha256": "bc729b4e8b4131645c94b43c854ff52b8ab573d59a6ed53fb154b9fb89d460a8",
+      "rawHashMatches": true,
+      "beforeSha256": "4f6e607d5e5959d3e2471f01c3d187009d4a47ab4f5e1cabe1be825dd14a5812",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.1,
+        "truePeakDbtp": -1.9,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -17.3,
+      "sourceMatch": {
+        "referenceLufs": -18.6,
+        "inputLufs": -20.9,
+        "gainDb": 2.3,
+        "outputLufs": -18.6
+      },
+      "candidateLufs": -17.3,
+      "referenceLufs": -16.1,
+      "plainLufs": -16.5,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 1.2,
+      "selectedPlainSha256": "043dbe31d2387bdc8e54a4feea926879470a5bb7df4aa2b62945e6ede49584e5",
+      "wallMs": 17663
+    },
+    {
+      "number": 6,
+      "audioId": "2bc3dc11-cdcb-44bc-8a4f-c8580c6dc596",
+      "text": "heddiw dw i ddim yn trio gwybod popeth",
+      "rawSha256": "ecaf35747ebe34fce7150b8ecc5f2e531867d39528395c134b9cb73c7e75007a",
+      "rawHashMatches": true,
+      "beforeSha256": "ed4227d0718be71152d4b8b153bc5e894c27bd441c0ca4fbd6ca99203c4426c9",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.2,
+        "truePeakDbtp": -1.9,
+        "lra": 20,
+        "error": null
+      },
+      "oldCandidateLufs": -19.4,
+      "sourceMatch": {
+        "referenceLufs": -20.7,
+        "inputLufs": -21.2,
+        "gainDb": 0.5,
+        "outputLufs": -20.7
+      },
+      "candidateLufs": -19.4,
+      "referenceLufs": -16.2,
+      "plainLufs": -18.8,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 3.2,
+      "selectedPlainSha256": "fbdb34dfde3a25176730e34eef6cc9814f78ea6802229e87e4dd7493e67dde13",
+      "wallMs": 21429
+    },
+    {
+      "number": 8,
+      "audioId": "8f401778-7d23-4ce8-8c96-b225e6f0b216",
+      "text": "ar hyn o bryd dw i ddim yn trio cofio",
+      "rawSha256": "3cf128ba91e0feaec486c140d73f153240052e25141179dddc5365381c7b944e",
+      "rawHashMatches": true,
+      "beforeSha256": "22f3065cd4122e33bf1950ca7c8050cb3a4cdf8d61ad23a96ee626ecb26aa7dd",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.5,
+        "truePeakDbtp": -1.9,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -17.3,
+      "sourceMatch": {
+        "referenceLufs": -19.4,
+        "inputLufs": -21.8,
+        "gainDb": 2.4,
+        "outputLufs": -19.4
+      },
+      "candidateLufs": -17.3,
+      "referenceLufs": -16.5,
+      "plainLufs": -16.5,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 0.8,
+      "selectedPlainSha256": "8b89c7f4ca8c0cd480b4475826ad6e3d54386afc30bb158ff7e9b22e2258c6c2",
+      "wallMs": 17913
+    },
+    {
+      "number": 9,
+      "audioId": "37154d41-e8d1-4cdc-a3a1-1fe29c741362",
+      "text": "dw i ddim yn trio torri ar draws",
+      "rawSha256": "a33d07843d3d4801dd95beea2a7068cc67eefaf9c40e496246066d6206cc4b3d",
+      "rawHashMatches": true,
+      "beforeSha256": "9afd1ce849b3c685cf149c5f0555a41eea15919409e3f3e88a64e4a29c73a5e7",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16,
+        "truePeakDbtp": -2,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -16.6,
+      "sourceMatch": {
+        "referenceLufs": -19.2,
+        "inputLufs": -21.1,
+        "gainDb": 1.9,
+        "outputLufs": -19.2
+      },
+      "candidateLufs": -16.6,
+      "referenceLufs": -16,
+      "plainLufs": -16.9,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 0.6,
+      "selectedPlainSha256": "a0f1b068aa8bc94c14d276ff02c7294a6387d7fe91cd1304aacbcf541c94af3f",
+      "wallMs": 27704
+    },
+    {
+      "number": 12,
+      "audioId": "29d6b0e0-b173-45f5-847f-f32c2edd3b4c",
+      "text": "ti’n gwybod beth sy’n mynd i ddigwydd ’fory",
+      "rawSha256": "0315251e36af38efc1e0e3f24c9fd5bec693e6f5f3c74b3f7d77f1194a876c2f",
+      "rawHashMatches": true,
+      "beforeSha256": "09f57d62d0b6e3a2a5f7e69a3687257475f54a7c33bdeab92855d5aefa072280",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.5,
+        "truePeakDbtp": -1.9,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -17.8,
+      "sourceMatch": {
+        "referenceLufs": -17.5,
+        "inputLufs": -18.9,
+        "gainDb": 1.4,
+        "outputLufs": -17.5
+      },
+      "candidateLufs": -17.8,
+      "referenceLufs": -16.5,
+      "plainLufs": -16.5,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 1.3,
+      "selectedPlainSha256": "55d6381692eb08d2ccf119616c617bdc46f1c1cd637579bfdd82b00ae353635b",
+      "wallMs": 19709
+    },
+    {
+      "number": 14,
+      "audioId": "5f5f54e0-facc-42fd-b4d4-4bb598cb40d5",
+      "text": "ti’n gwybod fod e’n beth da",
+      "rawSha256": "d53b177f0f21a8688f98ff64294220960dc3433a5a6eba1a05357c871a287cea",
+      "rawHashMatches": true,
+      "beforeSha256": "64b321bbe7ec3fb1978181cac3806e4f01d785baadc2d20645158709a8a1c579",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.1,
+        "truePeakDbtp": -1.9,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -18,
+      "sourceMatch": {
+        "referenceLufs": -19.2,
+        "inputLufs": -21.2,
+        "gainDb": 2,
+        "outputLufs": -19.2
+      },
+      "candidateLufs": -18,
+      "referenceLufs": -16.1,
+      "plainLufs": -16.6,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 1.9,
+      "selectedPlainSha256": "fb1ac020f776b314b04ea50cc57cc5112fa51ea4af416d701d5d754dadd4b450",
+      "wallMs": 18013
+    },
+    {
+      "number": 15,
+      "audioId": "7dd3ed82-1cd2-4316-8958-c9d5724c22e1",
+      "text": "ti’n gwybod beth dw i’n ei olygu",
+      "rawSha256": "b3b168819350699b82a48738825bf16bc3c114070f2a20477d64d2f55d7264fe",
+      "rawHashMatches": true,
+      "beforeSha256": "a3695074df447b0f6e25b1f8251ff75c66ebd76719a062674d5387c18f800bc2",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.1,
+        "truePeakDbtp": -1.7,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -18.3,
+      "sourceMatch": {
+        "referenceLufs": -17.9,
+        "inputLufs": -19.1,
+        "gainDb": 1.2,
+        "outputLufs": -17.9
+      },
+      "candidateLufs": -18.3,
+      "referenceLufs": -16.1,
+      "plainLufs": -17.1,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 2.2,
+      "selectedPlainSha256": "77391d1dd03144a97457289a13ab1c6dcb8fa14ddfc5dac29183446cf34b227a",
+      "wallMs": 25121
+    },
+    {
+      "number": 16,
+      "audioId": "2455df84-1e7f-4da6-b883-a451ad2c612a",
+      "text": "os ti’n gwybod ei enw fe",
+      "rawSha256": "1342d9b13bf9691e37a5b10dc1a2aa2b6035f5d7eba61838f354bdd1c3593005",
+      "rawHashMatches": true,
+      "beforeSha256": "8d77ff7ba18b507d684958b9a686212e58df028080c623aa83cc5079be80c48a",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.1,
+        "truePeakDbtp": -1.9,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -18.3,
+      "sourceMatch": {
+        "referenceLufs": -18.2,
+        "inputLufs": -19,
+        "gainDb": 0.8,
+        "outputLufs": -18.2
+      },
+      "candidateLufs": -18.3,
+      "referenceLufs": -16.1,
+      "plainLufs": -16.5,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 2.2,
+      "selectedPlainSha256": "fb4bb1a6929e567d60303706709a10c1af8f5ff5ab9b52c0ec50aafc6fe3db9e",
+      "wallMs": 21615
+    },
+    {
+      "number": 18,
+      "audioId": "df4fd0b1-db5e-4fc3-88e8-dafb3c5d5112",
+      "text": "os ti’n gwybod",
+      "rawSha256": "b15a3c3cd57af1cd13b803df216371fb86bcd2db1e0c620b9d299b214fe56375",
+      "rawHashMatches": true,
+      "beforeSha256": "7cd909b39f7bb66eba730073ddb3c2434c3afa2d2a0d510cff2b80213649c3ab",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.1,
+        "truePeakDbtp": -1.7,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -18,
+      "sourceMatch": {
+        "referenceLufs": -18.2,
+        "inputLufs": -19.6,
+        "gainDb": 1.4,
+        "outputLufs": -18.2
+      },
+      "candidateLufs": -18,
+      "referenceLufs": -16.1,
+      "plainLufs": -16.5,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 1.9,
+      "selectedPlainSha256": "b9756b9ee5ffec1d9bbdcc121d0281f1751327ead46148b26c4fc5bd996382e2",
+      "wallMs": 24717
+    },
+    {
+      "number": 20,
+      "audioId": "7ed812dc-5bd7-41c3-bb54-1ae1859ca7be",
+      "text": "dw i ddim yn siŵr ond ma fe fel hyn heddiw",
+      "rawSha256": "ff3b1eb51193ea1e5be09ab29afbd0b98270be12eb7c472977f1dbbc751ee770",
+      "rawHashMatches": true,
+      "beforeSha256": "10831fdd7a2726dc155a961760d380971a7c0724f2f9c483f4a34d41d9692e9b",
+      "beforeLevel": {
+        "measured": true,
+        "lufs": -16.1,
+        "truePeakDbtp": -1.9,
+        "lra": 0,
+        "error": null
+      },
+      "oldCandidateLufs": -16.9,
+      "sourceMatch": {
+        "referenceLufs": -18.8,
+        "inputLufs": -19.6,
+        "gainDb": 0.8,
+        "outputLufs": -18.8
+      },
+      "candidateLufs": -16.9,
+      "referenceLufs": -16.1,
+      "plainLufs": -16.9,
+      "applied": false,
+      "reason": "quieter-at-safe-peak-cap",
+      "belowPreviousMasterDb": 0.8,
+      "selectedPlainSha256": "d99d30d4d9f500d1d0463721554adf02542b1ee4e5d4be8d676f8ea2dc6cd274",
+      "wallMs": 33187
+    }
+  ]
+}

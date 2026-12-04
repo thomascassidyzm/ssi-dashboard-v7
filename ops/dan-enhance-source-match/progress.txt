@@ -1,9 +1,10 @@
-#22·AP — first item: source loudness match and replay the 13 rejected Dan takes.
+#22·AP — first item complete as an implementation and offline replay; requested rescue remains a gap.
 Built on #9·AP and #14·AP already present on origin/main (20a37c21f).
-Source matching added after enhancement and before highpass/limiter/EQ/peak cap.
-Assumption: original means the same isolated, unprocessed phrase; matching to an already mastered clip before limiting would silently drive the first limiter harder.
-The final peak cap and old-master comparison remain. Constant gain cannot remove a crest-factor change.
-Replay: pending, from retained local raw bytes with SHA-256 verification; no database access or live writes.
-Tests: not run, per r-2026-11-03. Syntax and operational 13-take replay only.
-Second item: dispatch Aran + Catrin listening-only comparison as a new Surface job as the final action.
-Landing: branch only; no explicit main/deployment route is named in this brief.
+Source matching added after enhancement and before highpass/limiter/EQ/peak cap; float WAV, constant gain, measured again. Original means the same isolated, unprocessed phrase.
+Replayed exactly the 13 rejected takes from saved raw bytes: 11 preview rejections and 2 server-only rejections (#9 and #20). All hashes verified. All 13 source levels matched exactly at the meter's 0.1 LU resolution. All 13 STILL REJECTED, 0.6–4.9 dB below the previous master. No live revisions written. All 13 current API keys still point to the retained originals.
+The premise is incomplete: gain cannot change peak-to-loudness ratio. Example #2: original 17.5 dB, reconstructed 20.9 dB. Raising gain also raises peaks; the unchanged cap then removes the gain again. Do not remove the fallback or drive a limiter harder merely to make the count pass.
+Evidence: audit.json, live-key-check.json; audio and full replay manifests in /home/tomcassidy/ssi-evidence/cs-22ap-source-match and cs-22ap-source-match-server-rejections. Neither run accessed the database or S3. Live key read used unchanged tools/agent-admin/call.cjs against Popty API.
+Validation: syntax passed. Regression case added but not run, per r-2026-11-03. Actual 13-take operational replay completed.
+Separate second item: next-job.json contains the Aran + Catrin ~10 each listening-only brief, to be dispatched to the original parent room as the last action. No bulk or live writes authorised.
+Landing: cs/22-popty-following-14-ap-resemble-l only; not merged or deployed. Shared live checkout untouched.
+EXPLICIT GAP: requested 13 loudness-preserving rebuilt masters not achieved. The Aran/Catrin listening page belongs to the dispatched successor and is not delivered in this job.
