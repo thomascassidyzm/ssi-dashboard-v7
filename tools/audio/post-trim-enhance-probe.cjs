@@ -11,6 +11,10 @@
  *
  *   node tools/audio/post-trim-enhance-probe.cjs --voice human_dan_cym_s --ids <audioId,...> \
  *     [--device '<recording device string>'] [--whole-raw <audioId>] [--out <dir>]
+ *
+ * Listening-only, pre-mastering A/B (no device overrides, at most ten takes):
+ *   node tools/audio/post-trim-enhance-probe.cjs --offline-preview --voice human_aran_cym_n \
+ *     --name Aran --count 10 --out /absolute/evidence/directory
  */
 'use strict'
 
@@ -144,4 +148,9 @@ async function main() {
   console.log('manifest:', path.join(out, 'manifest.json'))
 }
 
-main().catch((e) => { console.error(e.stack || e.message); process.exit(1) })
+// Explicit offline experiment: save the callback's actual pre-mastering WAVs, even when
+// the unchanged production selector subsequently rejects the mastered candidate.
+const run = process.argv.includes('--offline-preview')
+  ? () => require('./post-trim-enhance-preview.cjs').main()
+  : main
+run().catch((e) => { console.error(e.stack || e.message); process.exit(1) })
