@@ -10,10 +10,18 @@ LOG=$SET${DRY:+.dry}.log; touch $LOG
 while IFS= read -r body; do
   sid=$(printf '%s' "$body" | node -pe 'JSON.parse(require("fs").readFileSync(0)).podSentenceId')
   course=${sid%%:*}
+  [ -n "$ONLY" ] && [ "${sid##*:}" != "$ONLY" ] && continue
   grep -q "^OK $sid " $LOG && continue
   [ -z "$DRY" ] && grep -q "^HOLD $sid " $LOG && continue
   [ -n "$DRY" ] && body=$(printf '%s' "$body" | node -pe 'JSON.stringify({...JSON.parse(require("fs").readFileSync(0)),dryRun:true})')
+  # GRANT (cs #966): ONLY=S8-05 plus GRANT_APPROVAL=aran:... adds the approval field to that one body; origin is checked from the
+  # x-cs-conv header (read from env CS_CONV_TOKEN, never on argv). Without both, nothing extra is sent.
+  if [ -n "$GRANT_APPROVAL" ] && [ -n "$ONLY" ]; then
+    body=$(printf '%s' "$body" | A="$GRANT_APPROVAL" node -pe 'JSON.stringify({...JSON.parse(require("fs").readFileSync(0)),approval:process.env.A})')
+    r=$(printf '%s' "$body" | curl -s -m 300 -X POST http://localhost:3470/api/audio/render -H 'Content-Type: application/json' -H 'x-agent-id: cs-947-pod3' -H @<(printf 'x-cs-conv: %s' "$CS_CONV_TOKEN") --data-binary @-)
+  else
   r=$(printf '%s' "$body" | curl -s -m 300 -X POST http://localhost:3470/api/audio/render -H 'Content-Type: application/json' -H 'x-agent-id: cs-947-pod3' --data-binary @-)
+  fi
   if [ -n "$DRY" ]; then
     ok=$(printf '%s' "$r" | node -pe 'const j=JSON.parse(require("fs").readFileSync(0));j.ok?"OK":""' 2>/dev/null)
     if [ -z "$ok" ]; then echo "STOP dry $sid $r" >> $LOG; exit 1; fi
