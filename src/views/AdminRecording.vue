@@ -3,6 +3,9 @@
     <h1>Human recording</h1>
     <p class="lede">Which languages we record with people instead of TTS, how far each one has got, and the link to send the recordist.</p>
 
+    <!-- The lines speakers flagged while recording (cs #948). -->
+    <router-link class="problems-btn" to="/admin/recording/problems" data-test="problems-link">Problems flagged in the booth</router-link>
+
     <BoothArtistsOverview />
 
     <BoothPrivateLinks :voices="linkVoices" @links="privateKeys = $event" />
@@ -308,6 +311,10 @@ h1 { font-family: 'Josefin Sans', sans-serif; font-size: 1.6rem; margin: 0 0 0.3
 }
 .open-btn:hover { background: rgba(6, 255, 165, 0.12); }
 :root[data-theme="light"] .open-btn { color: #065f46; border-color: #047857; }
+.problems-btn {
+  display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.1rem; margin: 0 0 1.2rem;
+  border-radius: 10px; background: #6d28d9; color: #fff; font-weight: 700; font-size: 1rem; text-decoration: none;
+}
 
 :root[data-theme="light"] .lang, :root[data-theme="light"] .bar { border-color: var(--line); }
 :root[data-theme="light"] .ar-error { color: var(--danger); }

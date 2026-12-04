@@ -100,6 +100,13 @@ const routes = [
     component: () => import('../views/RecordistTools.vue'),
     meta: { title: 'Voice artist tools - Admin' }
   },
+  // The lines speakers flagged in the booth, on one list (cs #948). God admins; the server decides.
+  {
+    path: '/admin/recording/problems',
+    name: 'BoothProblems',
+    component: () => import('../views/BoothProblems.vue'),
+    meta: { title: 'Problems - Recording' }
+  },
   {
     path: '/admin/recording',
     name: 'AdminRecording',

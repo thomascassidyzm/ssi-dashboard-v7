@@ -708,6 +708,17 @@ app.use('/api/recording/admin/line-edit',
     },
   }))
 
+// The booth's "Problem" flag and its one list (Aran, 2026-12-04, cs #948). Its own mount, NOT under
+// /api/recording/voice/…: a flag must never throw away a booth queue cache or stand in a take's way.
+app.use('/api/recording/problems',
+  require('./voice-engine/booth-problems-router.cjs')({
+    getDb: () => (supabaseClient.isInitialized() ? supabaseClient.getClient() : null),
+    logger,
+    requireAdmin,
+    requireAdminOrAgent,
+    boothKeyGate,
+  }))
+
 app.use('/api/recording/admin',
   require('./voice-engine/booth-artists-router.cjs')({
     getDb: () => (supabaseClient.isInitialized() ? supabaseClient.getClient() : null),

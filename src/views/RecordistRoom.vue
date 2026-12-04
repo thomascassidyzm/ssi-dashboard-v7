@@ -45,7 +45,11 @@
       @home="goHome"
       @tick="setTick"
     >
-      <template #top><RerecordCard :rows="rerecordRows" :old-ids="oldRefusedList" @open="openRerecord" @play="playRefused" @clear-old="clearOldRefused" /></template>
+      <template #top>
+        <!-- THE PROBLEMS LIST (cs #948), from the booth, for the three who can open it. -->
+        <router-link v-if="lineEditor" class="problems-link" to="/admin/recording/problems" data-test="problems-link">Problems flagged in the booth →</router-link>
+        <RerecordCard :rows="rerecordRows" :old-ids="oldRefusedList" @open="openRerecord" @play="playRefused" @clear-old="clearOldRefused" />
+      </template>
     </BoothHome>
 
     <!-- The line editor (job #709) is never open while the mic is live. -->
@@ -360,6 +364,24 @@
               <button type="button" class="setline-change" @click="queue.dismissQualityDrop()">OK</button>
             </p>
             <p v-if="savedNote" class="saved-note">{{ savedNote }}</p>
+            <!-- THE PROBLEM NOTE (cs #948): optional, over the foot of the stage like every other
+                 notice, so the line being read does not move. Nothing in it is focused for him: the
+                 keys still drive the take until he chooses to tap the box. -->
+            <div v-if="problemPanelOpen" class="problem-panel" data-test="problem-panel" role="group" aria-label="Problem note">
+              <p class="pp-head">
+                <span><strong>Flagged.</strong> Add a note if you like, or just carry on.</span>
+                <button type="button" class="pp-close" data-test="problem-close" aria-label="Close the note" @click="closeProblemPanel">✕</button>
+              </p>
+              <div class="pp-chips">
+                <button v-for="q in QUICK_NOTES" :key="q" type="button" class="pp-chip" :class="{ on: problemNote === q }" @click="saveProblemNote(q)">{{ q }}</button>
+              </div>
+              <form class="pp-form" @submit.prevent="saveProblemNote(problemNote)">
+                <input v-model="problemNote" class="pp-input" type="text" maxlength="300" placeholder="Or type a short note" aria-label="Short note" data-test="problem-note" enterkeyhint="done" autocomplete="off" />
+                <button type="submit" class="pp-save" data-test="problem-save">Save</button>
+              </form>
+              <button type="button" class="pp-remove" data-test="problem-remove" @click="removeProblemFlag">Remove flag</button>
+            </div>
+            <p v-if="problemError" class="note error" data-test="problem-error">{{ problemError }}</p>
             <p v-if="failedNote" class="note error">{{ failedNote }}</p>
             <p v-if="playbackError" class="note error">{{ playbackError }}</p>
           </div>
@@ -476,7 +498,7 @@
              PAUSE THROWS THE ATTEMPT AWAY (Aran, 2026-09-03): it discards the open capture and
              stops the microphone being a witness to whatever happens next; Resume re-opens the
              SAME line clean. It is the booth's existing hold (`micHeld`); `paused` says which. -->
-        <div class="sp-row" data-test="stop-pause">
+        <div class="sp-row" :class="{ three: problemsOn }" data-test="stop-pause">
           <button class="btn-finish" type="button" data-test="stop" aria-label="Stop recording" :disabled="busy || arming || !!editingId" @click="onFinish">Stop</button>
           <button
             class="ctl-pause"
@@ -486,6 +508,22 @@
             data-test="pause"
             @click="togglePause"
           >{{ paused ? 'Resume' : 'Pause' }}</button>
+          <!-- PROBLEM (Aran, 2026-12-04, cs #948): the speaker proofs the words while recording
+               them. One tap flags the line being read; it is as big and as loud as Stop and Pause
+               and sits beside them, never an icon and never in a menu. It is NEVER disabled by a
+               take, an upload or the advance, and it changes none of them: the mic, the take and
+               the queue do not know it was tapped. -->
+          <button
+            v-if="problemsOn"
+            class="ctl-problem"
+            :class="{ flagged: currentFlagged }"
+            type="button"
+            data-test="problem"
+            :aria-pressed="currentFlagged ? 'true' : 'false'"
+            :aria-label="currentFlagged ? 'This line is flagged as a problem. Tap to add a note or remove the flag' : 'Flag a problem with this line'"
+            :disabled="!current"
+            @click="onProblemTap"
+          >{{ currentFlagged ? 'Flagged' : 'Problem' }}</button>
         </div>
         <!-- ‹ AND › SIDE BY SIDE, ONE LINE EACH WAY (Aran, 2026-10-15). › files what he read on
              this line and lands on the next one; ‹ throws the open capture away and goes one back.
@@ -806,6 +844,7 @@ import RawVsProcessed from '@/components/production/autocue/RawVsProcessed.vue'
 import RecordistRoster from './recordist/RecordistRoster.vue'
 import BoothLineEditor from './recordist/BoothLineEditor.vue'
 import { canEditLines, isRowLine } from './recordist/line-edit-api.js'
+import { loadFlags as loadProblemFlags, setFlag as setProblemFlag, QUICK_NOTES } from './recordist/problems-api.js'
 import { useSectionCollapse } from './recordist/section-collapse'
 import { recordistClipUrl, diagnoseRecordistClip } from '@/composables/useStoredClip'
 import { createAdvanceLock } from './recordist/advance-lock'
@@ -4106,6 +4145,105 @@ function openLineEditor(lineOrId) {
   if (!l || phase.value === 'recording') return
   lineEditorFor.value = l
 }
+// ── THE PROBLEM FLAG (Aran, 2026-12-04, cs #948) ──────────────────────────────────────────────
+// The speaker proofs the words while recording them: one tap on the line being read says "these
+// words need looking at", an optional short note says why. The flag lives beside the booth, not in
+// it (booth-problems.cjs): it never touches a take, the queue or the advance, and a failed save
+// only puts the button back. Not on a setup-check pack: those lines are not course content.
+const problemsOn = computed(() => !!voice.value && !voice.value.pack && !voice.value.setupCheck)
+const problemFlags = ref({})
+const problemPanelFor = ref(null)
+const problemNote = ref('')
+const problemError = ref('')
+let problemErrorTimer = null
+const currentFlagged = computed(() => !!(current.value && problemFlags.value[current.value.id]))
+const problemPanelOpen = computed(() => phase.value === 'recording' && !!current.value && problemPanelFor.value === current.value.id && currentFlagged.value)
+function problemFailed(err) {
+  problemError.value = `The problem flag did not save. ${(err && err.message) || ''}`.trim()
+  clearTimeout(problemErrorTimer)
+  problemErrorTimer = setTimeout(() => { problemError.value = '' }, 6000)
+}
+function setLocalFlag(lineId, flag) {
+  const next = { ...problemFlags.value }
+  if (flag) next[lineId] = flag
+  else delete next[lineId]
+  problemFlags.value = next
+}
+/** What the list shows for this line: the words as the speaker saw them, and where they were. */
+function problemSnapshot(l) {
+  const known = l.role === 'known'
+  return {
+    text: plainText(known ? (l.knownText || '') : (l.text || '')),
+    knownText: plainText(known ? (l.text || '') : (l.knownText || '')),
+    where: kindWordsFor(l) || '',
+    courseCode: l.courseCode || '',
+  }
+}
+async function onProblemTap(ev) {
+  // The keys (Space, R, P…) must go on driving the take: the button never keeps the focus.
+  if (ev && ev.currentTarget && ev.currentTarget.blur) ev.currentTarget.blur()
+  const l = current.value
+  if (!l) return
+  if (problemFlags.value[l.id]) {
+    // Already flagged: the tap opens (or closes) its note, it never silently un-flags.
+    problemNote.value = problemFlags.value[l.id].note || ''
+    problemPanelFor.value = problemPanelFor.value === l.id ? null : l.id
+    return
+  }
+  // Flag first, on the screen, then tell the server: he is mid-take and must not wait on it.
+  setLocalFlag(l.id, { note: '', at: new Date().toISOString() })
+  problemNote.value = ''
+  problemPanelFor.value = l.id
+  try {
+    await setProblemFlag(props.voiceId, l.id, { flagged: true, note: '', ...problemSnapshot(l) })
+  } catch (err) {
+    // A note typed meanwhile is saved by its own call; only an untouched flag is put back.
+    if (problemFlags.value[l.id] && !problemFlags.value[l.id].note) {
+      setLocalFlag(l.id, null)
+      if (problemPanelFor.value === l.id) problemPanelFor.value = null
+    }
+    problemFailed(err)
+  }
+}
+async function saveProblemNote(note) {
+  const l = lines.value.find(x => x.id === problemPanelFor.value)
+  if (!l) return
+  const words = String(note || '').trim().slice(0, 300)
+  const before = problemFlags.value[l.id] || null
+  setLocalFlag(l.id, { note: words, at: (before && before.at) || new Date().toISOString() })
+  problemNote.value = words
+  problemPanelFor.value = null
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur()
+  try {
+    await setProblemFlag(props.voiceId, l.id, { flagged: true, note: words, ...problemSnapshot(l) })
+  } catch (err) {
+    setLocalFlag(l.id, before)
+    problemFailed(err)
+  }
+}
+async function removeProblemFlag() {
+  const lineId = problemPanelFor.value
+  if (!lineId) return
+  const before = problemFlags.value[lineId] || null
+  setLocalFlag(lineId, null)
+  problemPanelFor.value = null
+  try {
+    await setProblemFlag(props.voiceId, lineId, { flagged: false })
+  } catch (err) {
+    setLocalFlag(lineId, before)
+    problemFailed(err)
+  }
+}
+function closeProblemPanel() {
+  problemPanelFor.value = null
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur()
+}
+// The note belongs to the line it was opened on: moving on closes it (the flag stays).
+watch(() => (current.value ? current.value.id : null), () => { problemPanelFor.value = null })
+function loadProblems() {
+  loadProblemFlags(props.voiceId).then((f) => { problemFlags.value = { ...f, ...problemFlags.value } }).catch(() => {})
+}
+
 function onLineEdited({ lineId, targetText, knownText, recordings }) {
   const l = lines.value.find(x => x.id === lineId)
   if (!l) return
@@ -4290,6 +4428,7 @@ async function redoSample() {
 
 onMounted(() => {
   canEditLines().then((ok) => { lineEditor.value = !!ok })
+  loadProblems()
   document.addEventListener('visibilitychange', refreshOnReturn)
   window.addEventListener('focus', refreshOnReturn)
   window.addEventListener('keydown', onKey)
@@ -4984,6 +5123,60 @@ kbd {
 }
 /* Fixed green, not --accent-2: that variable is mint (#34d399) in dark mode, and white on it is 1.9:1 (job #681). */
 .sp-row .ctl-pause { background: #047857; }
+/* PROBLEM (cs #948): the third button of the row, the same size as Stop and Pause. Violet, the one
+   colour the row does not already use (Stop red, Pause green, Resume amber); white on it is 7:1.
+   Flagged: yellow with dark words, so a flagged line is seen at a glance. */
+.sp-row.three { grid-template-columns: 1fr 1fr 1fr; }
+.problems-link {
+  display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 1rem; margin: 0 0 0.75rem;
+  border-radius: 10px; background: #6d28d9; color: #fff; font-weight: 700; font-size: 1rem; text-decoration: none;
+}
+.sp-row .ctl-problem {
+  width: 100%; min-height: 52px; padding: 0 0.6rem; margin: 0;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
+  font-family: inherit; font-size: 1rem; font-weight: 700; border-radius: 12px; cursor: pointer;
+  color: #fff; background: #6d28d9; border: 0; white-space: nowrap;
+}
+.sp-row .ctl-problem::before { content: '\2691'; font-size: 1.05em; }
+.sp-row .ctl-problem.flagged { background: #facc15; color: #1f2937; }
+.sp-row .ctl-problem:disabled { opacity: 0.45; }
+.problem-panel {
+  padding: 0.6rem 0.75rem 0.7rem; border-radius: 12px; background: var(--surface, #1e293b);
+  border: 2px solid #facc15; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  display: flex; flex-direction: column; gap: 0.5rem; color: var(--color-paper, #f8fafc);
+}
+.pp-head { margin: 0; display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; line-height: 1.3; }
+.pp-close {
+  margin-left: auto; flex: 0 0 auto; width: 44px; height: 44px; border-radius: 10px; cursor: pointer;
+  background: transparent; color: inherit; border: 1px solid var(--line, #334155); font-size: 1rem;
+}
+.pp-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.pp-chip {
+  min-height: 44px; padding: 0 0.8rem; border-radius: 999px; cursor: pointer;
+  font-family: inherit; font-size: 0.92rem; font-weight: 600;
+  background: transparent; color: inherit; border: 1px solid var(--line, #475569);
+}
+.pp-chip.on { background: #facc15; color: #1f2937; border-color: #facc15; }
+.pp-form { display: flex; gap: 0.4rem; }
+.pp-input {
+  flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0 0.7rem; border-radius: 10px;
+  font-family: inherit; font-size: 1rem; /* 16px: iOS zooms the page on anything smaller */
+  background: var(--color-void, #0f172a); color: inherit; border: 1px solid var(--line, #475569);
+}
+.pp-save {
+  flex: 0 0 auto; min-height: 44px; padding: 0 1rem; border-radius: 10px; cursor: pointer;
+  font-family: inherit; font-size: 0.95rem; font-weight: 700; background: #6d28d9; color: #fff; border: 0;
+}
+.pp-remove {
+  align-self: flex-start; min-height: 44px; padding: 0 0.2rem; cursor: pointer;
+  font-family: inherit; font-size: 0.9rem; background: transparent; border: 0;
+  color: var(--color-paper-dim, #c1c1bb); text-decoration: underline;
+}
+:root[data-theme="light"] .problem-panel { background: #fff; color: #111827; }
+:root[data-theme="light"] .pp-close, :root[data-theme="light"] .pp-chip { border-color: #d1d5db; }
+:root[data-theme="light"] .pp-chip.on { border-color: #facc15; }
+:root[data-theme="light"] .pp-input { background: #fff; border-color: #9ca3af; color: #111827; }
+:root[data-theme="light"] .pp-remove { color: #4b5563; }
 .sp-row .btn-finish { background: #b91c1c; }
 .sp-row .ctl-pause::before { content: '\23F8'; font-size: 1.1em; }
 .sp-row .btn-finish::before { content: '\25A0'; font-size: 0.9em; }
@@ -5249,6 +5442,8 @@ kbd {
   .mic-row { padding: 0.3rem 0.5rem 0; }
   .status { gap: 0.35rem; padding: 0.4rem 0.5rem; }
   .sp-row .btn-finish, .sp-row .ctl-pause { padding: 0 0.7rem; font-size: 0.95rem; }
+  .sp-row.three { gap: 0.4rem; }
+  .sp-row.three .btn-finish, .sp-row.three .ctl-pause, .sp-row .ctl-problem { padding: 0 0.3rem; font-size: 0.92rem; gap: 0.25rem; }
   .where-more { padding: 0; width: 40px; min-height: 40px; }
   .wm-long { display: none; }
   .wm-short { display: inline; }
@@ -5338,7 +5533,7 @@ kbd {
   .recordist.fit .mic .meter { height: 30px; }
   .recordist.fit .mic-row { padding-top: 0.25rem; }
   .recordist.fit .sp-row { margin-bottom: 0.45rem; }
-  .recordist.fit .sp-row .btn-finish, .recordist.fit .sp-row .ctl-pause { min-height: 44px; }
+  .recordist.fit .sp-row .btn-finish, .recordist.fit .sp-row .ctl-pause, .recordist.fit .sp-row .ctl-problem { min-height: 44px; }
   .recordist.fit .transport .ctl-back, .recordist.fit .transport .ctl-again, .recordist.fit .transport .ctl-next { min-height: 48px; }
   .recordist.fit .ctl-jump { margin-top: 0.4rem; }
   .recordist.fit .transport { padding-top: 0.45rem; }
@@ -5378,6 +5573,10 @@ kbd {
   .recordist.fit:not(.live) > .transport { grid-row: 1 / -1; }
   .recordist.fit .transport .sp-row, .recordist.fit .transport .transport-in, .recordist.fit .transport .ctl-jump { width: 100%; }
   .recordist.fit .kbd-hint { display: none; }
+  /* Three buttons in the narrow right-hand column: words only, a touch smaller, so none is clipped. */
+  .recordist.fit .sp-row.three { gap: 0.35rem; }
+  .recordist.fit .sp-row.three .btn-finish, .recordist.fit .sp-row.three .ctl-pause, .recordist.fit .sp-row .ctl-problem { padding: 0 0.2rem; font-size: 0.88rem; gap: 0.2rem; }
+  .recordist.fit .sp-row.three .btn-finish::before, .recordist.fit .sp-row.three .ctl-pause::before, .recordist.fit .sp-row .ctl-problem::before { content: none; }
   /* A wide phone on its side (932x430) is past the desktop width: no rail column there either. */
   .rail-wrap { display: none; }
   .recordist.fit.has-rail { padding-left: 0; }
