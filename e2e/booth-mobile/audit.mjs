@@ -117,7 +117,7 @@ function transport() {
   const line = document.querySelector('.line-target, .ready-line')
   const lr = line && line.getBoundingClientRect()
   return {
-    stop: q('[data-test="stop"]'), pause: q('[data-test="pause"]'), back: q('.ctl-back'), again: q('.ctl-again'), next: q('.ctl-next'),
+    stop: q('[data-test="stop"]'), pause: q('[data-test="pause"]'), problem: q('[data-test="problem"]'), note: { panel: q('[data-test="problem-panel"]'), box: q('[data-test="problem-note"]'), save: q('[data-test="problem-save"]'), remove: q('[data-test="problem-remove"]'), close: q('[data-test="problem-close"]') }, back: q('.ctl-back'), again: q('.ctl-again'), next: q('.ctl-next'),
     start: q('.btn-begin'), jump: q('[data-test="jump-unrecorded"]'), wave: q('.wave, [data-test="wave"], canvas'),
     line: lr && (() => {
       // How much of the line being read is actually on screen: inside the viewport AND inside the
@@ -148,7 +148,14 @@ async function fakeMic(page) {
       o.connect(g).connect(d); o.start(); lfo.start()
       // A generated track has no echo-cancel/AGC to switch: WebKit rejects the booth's
       // applyConstraints on it ("Invalid constraint"), a real mic accepts it. Accept it here.
-      for (const t of d.stream.getAudioTracks()) t.applyConstraints = async () => {}
+      for (const t of d.stream.getAudioTracks()) {
+        t.applyConstraints = async () => {}
+        // The booth checks that the track it was handed IS the mic it chose, by label and ID
+        // (cs #933), and refuses to record otherwise. The generated track answers as "Fake mic".
+        const settings = t.getSettings.bind(t)
+        t.getSettings = () => ({ ...settings(), deviceId: 'fake' })
+        Object.defineProperty(t, 'label', { get: () => 'Fake mic' })
+      }
       return d.stream
     }
     navigator.mediaDevices.getUserMedia = gum
@@ -704,7 +711,103 @@ if (ONLY !== 'sample' && !existsSync(join(OUT, '..', 'fixtures-summary.json'))) 
   writeFileSync(join(OUT, '..', 'fixtures-queue.json'), JSON.stringify(q))
 }
 
-const SCEN = { sample: scenarioSample, real: scenarioReal, stress: scenarioStress, done: scenarioDone, nextbatch: scenarioNextBatch, team: scenarioTeam, artist: (b, e, s) => scenarioTeam(b, e, s, 'recorder'), editor: scenarioEditor }
+// THE PROBLEM FLAG (Aran, 2026-12-04, cs #948). The booth half is Tom's test voice as served, with
+// the flag's PUT answered IN THE BROWSER (it never leaves the machine), so the flagged button and
+// its note box can be drawn. The list half is a made-up God admin session and fixtures throughout.
+async function scenarioProblem(browser, engine, size) {
+  const P = '/api/recording/problems'
+  const flags = {}
+  const answer = async (req, url, route) => {
+    if (!ours(url)) return false
+    const p = url.pathname.replace(/^\/staging(?=\/api\/)/, '')
+    // Tom's test voice has read this batch to the end; hand its lines back unread (in flight, here only)
+    if (req.method() === 'GET' && p === `/api/recording/voice/${VOICE}`) {
+      const u = new URL(req.url()); u.searchParams.set('includeRecorded', '1')
+      const r = await route.fetch({ url: u.toString() }); const q = await r.json()
+      q.lines.forEach((l) => { l.recorded = false; l.clipUrl = null })
+      await route.fulfill({ response: r, json: { ...q, recorded: 0, remaining: q.lines.length } }); return true
+    }
+    if (!p.startsWith(`${P}/voice/`)) return false
+    if (req.method() === 'GET') { await route.fulfill({ json: { flags } }); return true }
+    if (req.method() !== 'PUT') return false
+    const id = decodeURIComponent(p.split('/line/')[1] || '')
+    const b = req.postDataJSON() || {}
+    if (b.flagged === false) delete flags[id]
+    else flags[id] = { note: b.note || '', at: '2026-12-04T13:30:00Z' }
+    await route.fulfill({ json: { flag: flags[id] || null } }); return true
+  }
+  {
+    const { ctx, page } = await newPage(browser, engine, size, { answer })
+    try {
+      await page.goto(`${BASE}/r/${VOICE}?track=pod.pod-1&batch=1`, { waitUntil: 'domcontentloaded' })
+      await page.waitForSelector('[data-test="ready"]', { timeout: 60000 })
+      await page.getByRole('button', { name: 'Start recording' }).click()
+      await page.waitForSelector('[data-test="problem"]', { timeout: 20000 })
+      await page.waitForTimeout(1500)
+      await snap(page, engine, size, '50-problem-live-flag-off')
+      await page.click('[data-test="problem"]')
+      await page.waitForSelector('[data-test="problem-panel"]', { timeout: 10000 })
+      await snap(page, engine, size, '51-problem-live-flagged-note-box')
+      await page.fill('[data-test="problem-note"]', "Should be 'fyddan', not 'byddan'")
+      await snap(page, engine, size, '52-problem-live-flagged-with-note')
+      await page.click('[data-test="problem-save"]')
+      await page.waitForTimeout(600)
+      const pressed = await page.getAttribute('[data-test="problem"]', 'aria-pressed')
+      const err = await page.locator('[data-test="problem-error"]').count()
+      await snap(page, engine, size, '53-problem-live-flagged-saved', { problemPressed: pressed, problemError: err, problemSaved: Object.values(flags).map((f) => f.note) })
+      // the flag never stops the take: Next still moves on, and the next line is not flagged
+      await page.click('.ctl-next')
+      await page.waitForTimeout(1500)
+      const after = await page.getAttribute('[data-test="problem"]', 'aria-pressed')
+      await snap(page, engine, size, '54-problem-live-next-line', { problemPressed: after, wantUnflagged: true })
+    } catch (e) { errors.push(`${engine} ${size} problem: ${e.message.split('\n')[0]}`); console.log(`  ${engine} ${size} problem: ${e.message.split('\n')[0]}`); await page.screenshot({ path: join(OUT, `${engine}-${size.join('x')}-ERR-problem.png`) }).catch(() => {}) }
+    await ctx.close()
+  }
+  // ── the list ──
+  const env = readFileSync(new URL('../../.env', import.meta.url), 'utf8')
+  const authUrl = (env.match(/^VITE_SUPABASE_URL=(.*)$/m) || [])[1]?.trim()
+  const authHost = authUrl ? new URL(authUrl).hostname : 'x'
+  const exp = Math.floor(Date.now() / 1000) + 7200
+  const b64 = (o) => Buffer.from(JSON.stringify(o)).toString('base64url')
+  const user = { id: '00000000-0000-0000-0000-000000000000', email: 'audit@example.invalid', aud: 'authenticated', role: 'authenticated', app_metadata: {}, user_metadata: {} }
+  const session = { access_token: `${b64({ alg: 'HS256' })}.${b64({ sub: user.id, exp })}.sig`, refresh_token: 'fake', token_type: 'bearer', expires_in: 7200, expires_at: exp, user }
+  const rows = [
+    { key: 'booth_problem:human_catrin_cym_n:pod:pod-3:12', voiceId: 'human_catrin_cym_n', lineId: 'pod:pod-3:12', kind: 'pod', text: "Pryd byddan nhw'n cyrraedd, wyt ti'n meddwl?", knownText: 'When will they arrive, do you think?', note: "Should be 'fyddan', not 'byddan'", where: 'Pod 3 · line 12', speaker: 'Catrin', flaggedAt: '2026-12-04T13:30:00Z' },
+    { key: 'booth_problem:human_dan_cym_s:pod:pod-3:40', voiceId: 'human_dan_cym_s', lineId: 'pod:pod-3:40', kind: 'pod', text: LONG_CY[0], knownText: "I've been thinking about going to the National Eisteddfod this year with my friends from Caernarfon, but I'm not sure yet when we'll leave.", note: 'Sounds unnatural', where: 'Pod 3 · line 40', speaker: 'Dan', flaggedAt: '2026-12-04T11:05:00Z' },
+    { key: 'booth_problem:human_aran_cym_n:seed:cym_n_v2_for_eng:214', voiceId: 'human_aran_cym_n', lineId: 'seed:cym_n_v2_for_eng:214', kind: 'seed', courseCode: 'cym_n_v2_for_eng', seedNumber: 214, text: "Dw i isio gwybod os wyt ti'n barod", knownText: "I want to know if you're ready", note: '', where: 'Welsh (North) · seed 214', speaker: 'Aran', flaggedAt: '2026-12-03T16:42:00Z' },
+  ]
+  const answer2 = async (req, url, route) => {
+    const p = url.pathname.replace(/^\/staging(?=\/api\/)/, '')
+    if (url.hostname === authHost) { await route.fulfill({ json: p.endsWith('/user') ? user : p.endsWith('/dashboard_users') ? [{ email: user.email, name: 'Aran', role: 'admin', courses: '*' }] : [] }); return true }
+    if (p === `${P}/list`) { await route.fulfill({ json: { problems: rows } }); return true }
+    if (p === `${P}/pod-line`) { await route.fulfill({ json: { targetText: rows[0].text, knownText: rows[0].knownText } }); return true }
+    if (p === `${P}/pod-line/edit`) {
+      const b = req.postDataJSON() || {}
+      if (b.apply) return false // Save is never pressed here; if it were, it is aborted like every write
+      await route.fulfill({ json: { sides: [{ side: 'target', before: rows[0].text, after: b.targetText, textOnly: false, fate: 'requeued', words: 'The spoken words change, so this line goes back to Catrin to record again. Her old take is kept, not deleted.' }] } }); return true
+    }
+    if (req.method() !== 'GET') return false
+    if (p.endsWith('/api/auth/me')) { await route.fulfill({ json: { email: user.email, name: 'Aran', role: 'admin', courses: '*' } }); return true }
+    if (p.startsWith('/api/')) { await route.fulfill({ status: 404, json: {} }); return true }
+    return false
+  }
+  const { ctx, page } = await newPage(browser, engine, size, { answer: answer2, storage: { [`sb-${authHost.split('.')[0]}-auth-token`]: JSON.stringify(session), popty_dashboard_user: JSON.stringify({ email: user.email, name: 'Aran', role: 'admin', courses: '*' }) } })
+  try {
+    await page.goto(`${BASE}/admin/recording/problems`, { waitUntil: 'domcontentloaded' })
+    await page.waitForSelector('[data-test="bp-row"]', { timeout: 60000 })
+    await snap(page, engine, size, '55-problems-list')
+    await page.locator('[data-test="bp-edit"]').first().click()
+    await page.waitForSelector('[data-test="bp-pod-target"]', { timeout: 20000 })
+    await snap(page, engine, size, '56-problems-edit-words')
+    await page.fill('[data-test="bp-pod-target"]', rows[0].text.replace('byddan', 'fyddan'))
+    await page.click('[data-test="bp-check"]')
+    await page.waitForSelector('[data-test="bp-plan"]', { timeout: 20000 })
+    await snap(page, engine, size, '57-problems-edit-checked')
+  } catch (e) { errors.push(`${engine} ${size} problems list: ${e.message.split('\n')[0]}`); console.log(`  ${engine} ${size} problems list: ${e.message.split('\n')[0]}`); await page.screenshot({ path: join(OUT, `${engine}-${size.join('x')}-ERR-problems.png`) }).catch(() => {}) }
+  await ctx.close()
+}
+
+const SCEN = { problem: scenarioProblem, sample: scenarioSample, real: scenarioReal, stress: scenarioStress, done: scenarioDone, nextbatch: scenarioNextBatch, team: scenarioTeam, artist: (b, e, s) => scenarioTeam(b, e, s, 'recorder'), editor: scenarioEditor }
 // The editor is only on builds that carry job #709; it is run when asked for (--only editor).
 if (!ONLY) delete SCEN.editor
 for (const engine of ENGINES) {
@@ -729,13 +832,38 @@ for (const r of results) {
   const at = `${r.engine} ${r.size} ${r.scenario}`
   if (r.hScroll) fails.push(`${at}: page scrolls sideways (${r.hScroll}px wide)`)
   for (const o of r.offside) fails.push(`${at}: off the side: ${o}`)
-  for (const t of r.smallTaps) fails.push(`${at}: tap target under 44px: ${t}`)
+  // the Problems list sits inside Popty's admin chrome (nav tabs, course picker), which is not the booth's and not judged here
+  for (const t of r.smallTaps) if (!/problems-/.test(r.scenario) || /bp-/.test(t)) fails.push(`${at}: tap target under 44px: ${t}`)
   for (const f of r.fixedOff) fails.push(`${at}: fixed bar below the screen: ${f}`)
   const T = r.transport || {}
   // with the sheet open the page under it is meant to be covered
-  for (const k of ['stop', 'pause', 'back', 'again', 'next', 'start']) if (!/sheet/.test(r.scenario) && T[k] && (!T[k].hit || T[k].bottom > r.vh || T[k].top < 0)) fails.push(`${at}: ${k} not reachable (${JSON.stringify(T[k])})`)
+  for (const k of ['stop', 'pause', 'problem', 'back', 'again', 'next', 'start']) if (!/sheet/.test(r.scenario) && T[k] && (!T[k].hit || T[k].bottom > r.vh || T[k].top < 0)) fails.push(`${at}: ${k} not reachable (${JSON.stringify(T[k])})`)
+  // THE PROBLEM BUTTON (Aran, 2026-12-04, cs #948): "nice and big and obvious — a full-size, clearly
+  // coloured button, visible without scrolling beside the record controls on every phone size.
+  // Never a small icon." So: on every screen that has Stop it is there, in Stop's row, as tall as
+  // Stop and at least a quarter of the screen wide.
+  if (/problem/.test(r.scenario) && !/list|edit/.test(r.scenario) && !T.problem) fails.push(`${at}: no Problem button`)
+  if (T.problem && T.stop) {
+    if (Math.abs(T.problem.top - T.stop.top) > 4) fails.push(`${at}: Problem is not beside Stop (tops ${T.problem.top} / ${T.stop.top})`)
+    if (T.problem.h < 44 || T.problem.h < T.stop.h - 2) fails.push(`${at}: Problem is smaller than Stop (${T.problem.h}px / ${T.stop.h}px tall)`)
+    // As wide as Stop, its neighbour: in landscape the whole row is one narrow column.
+    if (T.problem.w < T.stop.w - 2) fails.push(`${at}: Problem is narrower than Stop (${T.problem.w}px / ${T.stop.w}px)`)
+  }
+  // The note, when it is open, is all on screen and every part of it can be tapped: it was once cut
+  // by the notice layer's room, with its head and "Remove flag" out of sight.
+  if (T.note && T.note.panel) {
+    for (const k of ['box', 'save', 'remove', 'close']) {
+      const n = T.note[k]
+      if (!n) fails.push(`${at}: the Problem note has no ${k}`)
+      else if (n.top < 0 || n.bottom > r.vh + 1 || n.left < 0 || n.right > r.vw + 1 || !n.hit) fails.push(`${at}: the Problem note's ${k} is off screen or covered (${n.left},${n.top} to ${n.right},${n.bottom})`)
+    }
+    if (T.problem && !T.problem.hit) fails.push(`${at}: the Problem note covers the Problem button`)
+    if (T.stop && !T.stop.hit) fails.push(`${at}: the Problem note covers Stop`)
+  }
   if (T.line && /live|ready/.test(r.scenario) && T.line.visiblePx < 30) fails.push(`${at}: the line being read is not on screen (${T.line.visiblePx}px visible)`)
   if (T.line && T.line.wider) fails.push(`${at}: the line being read is wider than its box`)
+  if (/problem-live-flagged/.test(r.scenario) && (r.problemPressed === 'false' || r.problemError)) fails.push(`${at}: the flag did not stay on (${JSON.stringify({ pressed: r.problemPressed, error: r.problemError })})`)
+  if (r.wantUnflagged && r.problemPressed !== 'false') fails.push(`${at}: the next line came up already flagged`)
   if (r.sheetClose && !(r.sheetClose.closedByX && r.sheetClose.closedByScrim)) fails.push(`${at}: sheet did not close (${JSON.stringify(r.sheetClose)})`)
   if (r.rail) {
     const R = r.rail

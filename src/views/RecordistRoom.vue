@@ -364,26 +364,28 @@
               <button type="button" class="setline-change" @click="queue.dismissQualityDrop()">OK</button>
             </p>
             <p v-if="savedNote" class="saved-note">{{ savedNote }}</p>
-            <!-- THE PROBLEM NOTE (cs #948): optional, over the foot of the stage like every other
-                 notice, so the line being read does not move. Nothing in it is focused for him: the
-                 keys still drive the take until he chooses to tap the box. -->
-            <div v-if="problemPanelOpen" class="problem-panel" data-test="problem-panel" role="group" aria-label="Problem note">
-              <p class="pp-head">
-                <span><strong>Flagged.</strong> Add a note if you like, or just carry on.</span>
-                <button type="button" class="pp-close" data-test="problem-close" aria-label="Close the note" @click="closeProblemPanel">✕</button>
-              </p>
-              <div class="pp-chips">
-                <button v-for="q in QUICK_NOTES" :key="q" type="button" class="pp-chip" :class="{ on: problemNote === q }" @click="saveProblemNote(q)">{{ q }}</button>
-              </div>
-              <form class="pp-form" @submit.prevent="saveProblemNote(problemNote)">
-                <input v-model="problemNote" class="pp-input" type="text" maxlength="300" placeholder="Or type a short note" aria-label="Short note" data-test="problem-note" enterkeyhint="done" autocomplete="off" />
-                <button type="submit" class="pp-save" data-test="problem-save">Save</button>
-              </form>
-              <button type="button" class="pp-remove" data-test="problem-remove" @click="removeProblemFlag">Remove flag</button>
-            </div>
             <p v-if="problemError" class="note error" data-test="problem-error">{{ problemError }}</p>
             <p v-if="failedNote" class="note error">{{ failedNote }}</p>
             <p v-if="playbackError" class="note error">{{ playbackError }}</p>
+          </div>
+          <!-- THE PROBLEM NOTE (cs #948). Its own layer, pinned to the foot of the stage and never
+               cut by the notice layer's room (the audit found its head and "Remove flag" clipped on
+               every phone): it may lie over the line while it is open, and closes on ✕, on Save, on a
+               quick note, or when the line moves on. Nothing in it is focused for him: the keys still
+               drive the take until he chooses to tap the box. -->
+          <div v-if="problemPanelOpen" class="problem-panel" data-test="problem-panel" role="group" aria-label="Problem note" :style="problemPanelBox">
+            <p class="pp-head">
+              <span><strong>Flagged.</strong> Add a note if you like.</span>
+              <button type="button" class="pp-remove" data-test="problem-remove" @click="removeProblemFlag">Remove flag</button>
+              <button type="button" class="pp-close" data-test="problem-close" aria-label="Close the note" @click="closeProblemPanel">✕</button>
+            </p>
+            <div class="pp-chips">
+              <button v-for="q in QUICK_NOTES" :key="q" type="button" class="pp-chip" :class="{ on: problemNote === q }" @click="saveProblemNote(q)">{{ q }}</button>
+            </div>
+            <form class="pp-form" @submit.prevent="saveProblemNote(problemNote)">
+              <input v-model="problemNote" class="pp-input" type="text" maxlength="300" placeholder="Or type a short note" aria-label="Short note" data-test="problem-note" enterkeyhint="done" autocomplete="off" />
+              <button type="submit" class="pp-save" data-test="problem-save">Save</button>
+            </form>
           </div>
         </main>
 
@@ -4162,6 +4164,19 @@ const problemError = ref('')
 let problemErrorTimer = null
 const currentFlagged = computed(() => !!(current.value && problemFlags.value[current.value.id]))
 const problemPanelOpen = computed(() => phase.value === 'recording' && !!current.value && problemPanelFor.value === current.value.id && currentFlagged.value)
+// Where the note sits: over the foot of the stage (its own column in landscape), as tall as it
+// needs and never taller than the screen above the stage's foot. Measured when it opens and when
+// the screen turns, because the stage's box is the only thing that knows where the buttons start.
+const problemPanelBox = ref(null)
+function placeProblemPanel() {
+  const el = liveStageEl.value
+  if (!el || !problemPanelOpen.value) { problemPanelBox.value = null; return }
+  const r = el.getBoundingClientRect()
+  problemPanelBox.value = { left: `${Math.round(r.left)}px`, width: `${Math.round(r.width)}px`, bottom: `${Math.max(0, Math.round(window.innerHeight - r.bottom))}px`, maxHeight: `${Math.max(120, Math.round(r.bottom) - 8)}px` }
+}
+watch(problemPanelOpen, () => nextTick(placeProblemPanel), { flush: 'post' })
+onMounted(() => window.addEventListener('resize', placeProblemPanel))
+onBeforeUnmount(() => window.removeEventListener('resize', placeProblemPanel))
 function problemFailed(err) {
   problemError.value = `The problem flag did not save. ${(err && err.message) || ''}`.trim()
   clearTimeout(problemErrorTimer)
@@ -5145,16 +5160,21 @@ kbd {
 .sp-row .ctl-problem.flagged { background: #facc15; color: #1f2937; }
 .sp-row .ctl-problem:disabled { opacity: 0.45; }
 .problem-panel {
-  padding: 0.6rem 0.75rem 0.7rem; border-radius: 12px; background: var(--surface, #1e293b);
-  border: 2px solid #facc15; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
-  display: flex; flex-direction: column; gap: 0.5rem; color: var(--color-paper, #f8fafc);
+  position: fixed; z-index: 20; box-sizing: border-box; overflow-y: auto;
+  padding: 0.5rem 0.75rem 0.6rem; border-radius: 12px 12px 0 0; background: var(--surface, #1e293b);
+  border: 2px solid #facc15; border-bottom: 0; box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.25);
+  display: flex; flex-direction: column; gap: 0.45rem; color: var(--color-paper, #f8fafc);
 }
-.pp-head { margin: 0; display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; line-height: 1.3; }
+.pp-head { margin: 0; display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; line-height: 1.25; }
+.pp-head > span { flex: 1 1 auto; min-width: 0; }
 .pp-close {
-  margin-left: auto; flex: 0 0 auto; width: 44px; height: 44px; border-radius: 10px; cursor: pointer;
+  flex: 0 0 auto; width: 44px; height: 44px; border-radius: 10px; cursor: pointer;
   background: transparent; color: inherit; border: 1px solid var(--line, #334155); font-size: 1rem;
 }
-.pp-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+/* One row that slides sideways, so the note covers as little of the line as it can. */
+.pp-chips { display: flex; flex-wrap: nowrap; gap: 0.4rem; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; flex: 0 0 auto; }
+.pp-chips::-webkit-scrollbar { display: none; }
+.pp-chip { flex: 0 0 auto; white-space: nowrap; }
 .pp-chip {
   min-height: 44px; padding: 0 0.8rem; border-radius: 999px; cursor: pointer;
   font-family: inherit; font-size: 0.92rem; font-weight: 600;
@@ -5172,7 +5192,7 @@ kbd {
   font-family: inherit; font-size: 0.95rem; font-weight: 700; background: #6d28d9; color: #fff; border: 0;
 }
 .pp-remove {
-  align-self: flex-start; min-height: 44px; padding: 0 0.2rem; cursor: pointer;
+  flex: 0 0 auto; min-height: 44px; padding: 0 0.2rem; cursor: pointer; white-space: nowrap;
   font-family: inherit; font-size: 0.9rem; background: transparent; border: 0;
   color: var(--color-paper-dim, #c1c1bb); text-decoration: underline;
 }
