@@ -45,7 +45,11 @@
       @home="goHome"
       @tick="setTick"
     >
-      <template #top><RerecordCard :rows="rerecordRows" :old-ids="oldRefusedList" @open="openRerecord" @play="playRefused" @clear-old="clearOldRefused" /></template>
+      <template #top>
+        <!-- THE PROBLEMS LIST (cs #948), from the booth, for the three who can open it. -->
+        <router-link v-if="lineEditor" class="problems-link" to="/admin/recording/problems" data-test="problems-link">Problems flagged in the booth →</router-link>
+        <RerecordCard :rows="rerecordRows" :old-ids="oldRefusedList" @open="openRerecord" @play="playRefused" @clear-old="clearOldRefused" />
+      </template>
     </BoothHome>
 
     <!-- The line editor (job #709) is never open while the mic is live. -->
@@ -5110,6 +5114,10 @@ kbd {
    colour the row does not already use (Stop red, Pause green, Resume amber); white on it is 7:1.
    Flagged: yellow with dark words, so a flagged line is seen at a glance. */
 .sp-row.three { grid-template-columns: 1fr 1fr 1fr; }
+.problems-link {
+  display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 1rem; margin: 0 0 0.75rem;
+  border-radius: 10px; background: #6d28d9; color: #fff; font-weight: 700; font-size: 1rem; text-decoration: none;
+}
 .sp-row .ctl-problem {
   width: 100%; min-height: 52px; padding: 0 0.6rem; margin: 0;
   display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
