@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 'use strict';
-// node tools/audio/take-capture-record.cjs --who <recorded_by substring> [--from YYYY-MM-DD] [--to YYYY-MM-DD] [--rows]
+// node tools/audio/take-capture-record.cjs --who <recorded_by substring> [--from YYYY-MM-DD] [--to YYYY-MM-DD] [--rows | --json]
 //
 // READ-ONLY (cs #969). What each human take was captured WITH, from the take's own stored record:
 // recording_provenance.recording_device, which the booth writes per take (src/views/RecordistRoom.vue
@@ -50,6 +50,17 @@ function notes(q) {
   try { return JSON.parse(q || 'null') || {}; } catch { return {}; }
 }
 
+// Batch rebuilds need the exact capture string and immutable keys, not a session-wide device guess.
+// This is an export of the selected connection (which may be the nightly copy), not a live check.
+function captureRecords(rows) {
+  return rows.map(r => {
+    const n = notes(r.quality_notes);
+    return { audioUuid: r.audio_uuid, recordedAt: r.recorded_at, recordingDevice: r.recording_device || null,
+      voiceId: n.voice_id || null, courseCode: n.course_code || null, masteredKey: n.s3_key || null,
+      rawKey: n.raw_s3_key || null, cadence: n.cadence || null };
+  });
+}
+
 /** Group rows by UTC day + capture record. Pure. */
 function summarise(rows) {
   const groups = new Map();
@@ -88,6 +99,11 @@ async function main() {
         ORDER BY recorded_at`,
       [`%${who}%`, from, to],
     );
+    if (process.argv.includes('--json')) {
+      console.log(JSON.stringify({ source: 'recording_provenance', exportedAt: new Date().toISOString(),
+        who, from, to, records: captureRecords(rows) }, null, 2));
+      return;
+    }
     if (process.argv.includes('--rows')) {
       for (const r of rows) {
         const d = parseDevice(r.recording_device);
@@ -103,5 +119,5 @@ async function main() {
   } finally { await pg.end(); }
 }
 
-module.exports = { parseDevice, summarise, uaShort };
+module.exports = { parseDevice, summarise, uaShort, captureRecords };
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });
