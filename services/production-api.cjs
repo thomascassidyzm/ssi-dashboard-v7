@@ -5887,7 +5887,7 @@ async function handleRecordingUpload(req, res) {
     if (!isScriptMode && !isPodMode && supabaseClient.isInitialized()) {
       const { data: row, error: rowError } = await supabaseClient.getClient()
         .from('course_audio')
-        .select('id, s3_key, origin')
+        .select('id, s3_key, origin, voice_id')
         .eq('id', uuid)
         .eq('course_code', courseCode)
         .maybeSingle()
@@ -5925,6 +5925,13 @@ async function handleRecordingUpload(req, res) {
     }
 
     // Decode base64 audio data
+    if (provenance.enhance_rebuild && (!recleanSource || !require('./shared/post-trim-enhance.cjs').enhancerForTake({
+      voiceId: existingRow?.voice_id,
+      recordingDevice: provenance.recording_device || provenance.recordingDevice,
+      readStyle: readStyleForTake(metadata)
+    }))) {
+      return res.status(409).json({ error: 'enhancement rebuild needs an eligible take revision and the enabled runtime', reason: 'enhancement_not_enabled' })
+    }
     const rawBuffer = Buffer.from(audioData, 'base64')
     logger.log(`[Upload] Received ${rawBuffer.length} bytes for ${audioId}${isScriptMode ? ' (script mode, server-minted)' : ''}`)
 
@@ -5973,11 +5980,19 @@ async function handleRecordingUpload(req, res) {
       // A GAPPED take is protected in the middle (readStyleForTake, recording-upload-helpers.cjs).
       readStyle: readStyleForTake(metadata),
       recordingDevice: provenance.recording_device || provenance.recordingDevice || null,
+      voiceId: req.recordistVoiceId || podContext?.voiceId || existingRow?.voice_id || null,
       processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, options)
     })
 
     const rawKey = take.rawKey
     const { audioMeta } = take
+
+    // A rebuild that cannot improve this take leaves its existing revision in place.
+    // A fresh recording still saves normally through the plain-master fallback.
+    if (recleanSource && audioMeta.enhance && !audioMeta.enhance.applied) {
+      return res.json({ success: true, skipped: true, reason: audioMeta.enhance.reason,
+        audioId, audioProcessing: audioMeta, s3Key: existingRow.s3_key })
+    }
 
     // Both refusals are the pre-existing ones, verbatim: unprocessable audio (500)
     // and a take that trimmed down to nothing (422). They still fire BEFORE the
@@ -6415,7 +6430,9 @@ async function handleRecordingUpload(req, res) {
       audioProcessing: audioMeta.processed ? {
         durationMs: audioMeta.durationMs,
         format: audioMeta.format,
-        sizeReduction: audioMeta.inputSize - audioMeta.outputSize
+        sizeReduction: audioMeta.inputSize - audioMeta.outputSize,
+        enhance: audioMeta.enhance || null,
+        loudnessOutLufs: audioMeta.loudnessOutLufs
       } : null
     })
   } catch (error) {

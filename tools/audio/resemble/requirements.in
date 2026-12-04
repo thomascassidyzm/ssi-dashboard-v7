@@ -1,0 +1,20 @@
+# CPU inference; Resemble's published requirements include training/UI dependencies.
+# Install the model package separately with --no-deps, and resolve this supported runtime.
+torch==2.1.1+cpu
+torchaudio==2.1.1+cpu
+numpy==1.26.4
+librosa==0.11.0
+matplotlib==3.11.2
+pandas==3.0.6
+omegaconf==2.4.0
+ptflops==0.7.5
+rich==15.0.0
+resampy==0.4.3
+scipy==1.17.1
+soundfile==0.14.0
+tabulate==0.10.0
+tqdm==4.70.1
+celluloid==0.2.0
+requests==2.34.2
+deepspeed==0.12.6
+pydantic==1.10.26

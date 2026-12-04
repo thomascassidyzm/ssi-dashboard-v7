@@ -32,6 +32,8 @@ ExecStart=/usr/bin/node services/production-api.cjs
 Environment=PRODUCTION_API_PORT=3470
 Environment=AUDIT_ARCHIVE_CRON=off
 Environment=TAIL_REPAIR_MODE=flag
+# cs #14·AP: managed CPU runtime; eligibility is Dan + natural phone capture.
+Environment=POPTY_POST_TRIM_ENHANCE=on
 Restart=always
 RestartSec=5
 KillMode=process

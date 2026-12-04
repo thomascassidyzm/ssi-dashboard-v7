@@ -45,7 +45,8 @@ describe('recorder build hash covers the whole recording chain (job #433)', () =
       expect(gate.computeRecorderBuild(root)).not.toBe(base)
       fs.writeFileSync(path.join(root, f), 'x')
     }
-    expect(gate.RECORDER_BUILD_FILES).toEqual(expect.arrayContaining(['src/views/RecordistRoom.vue', 'services/audio-processor.cjs']))
+    expect(gate.RECORDER_BUILD_FILES).toEqual(expect.arrayContaining(['services/audio-processor.cjs', 'services/shared/post-trim-enhance.cjs', 'tools/audio/resemble/run.py']))
+    expect(gate.RECORDER_BUILD_FILES).not.toContain('src/views/RecordistRoom.vue')
     fs.writeFileSync(path.join(root, 'other.js'), 'z')
     expect(gate.computeRecorderBuild(root)).toBe(base)
   })

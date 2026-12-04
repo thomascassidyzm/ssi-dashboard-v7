@@ -1635,6 +1635,16 @@ async function detectReadBounds(inputPath, { minSpeechSec = TRIM_MIN_SPEECH_SEC 
 }
 
 async function processRecordingBuffer(inputBuffer, options = {}) {
+  if (typeof options.enhanceTrimmed !== 'function') return processRecordingPass(inputBuffer, options);
+  // Both masters start from the same raw bytes. The cap remains intact; an enhancement
+  // that loses volume is never substituted for the original master (cs #14·AP).
+  const plain = await processRecordingPass(inputBuffer, { ...options, enhanceTrimmed: null });
+  if (!plain.metadata.processed) return plain;
+  const candidate = await processRecordingPass(inputBuffer, options);
+  return require('./shared/post-trim-enhance.cjs').selectEnhancedMaster(plain, candidate);
+}
+
+async function processRecordingPass(inputBuffer, options = {}) {
   const {
     inputFormat = 'webm',
     trimSilence = true,

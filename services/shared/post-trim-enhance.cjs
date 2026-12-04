@@ -9,12 +9,10 @@
 // mastered sound; the enhancer re-synthesises the band the EQ shapes, so EQ-then-enhance would hand it a
 // coloured input and undo the colour.
 //
-// GATED TWICE, OFF BY DEFAULT. A voice must be on ENHANCE_OPT_IN (a weaker human take is an explicit list, not
-// a detector) AND the process must run with POPTY_POST_TRIM_ENHANCE=on. Nothing in the live upload path sets
-// either today: the step is proven offline first (tools/audio/post-trim-enhance-probe.cjs) and Tom's ear
-// decides any bulk use. It writes no course audio.
+// Enabled explicitly by POPTY_POST_TRIM_ENHANCE=on, for Dan's natural phone takes only (cs #14·AP).
+// Every candidate is compared with the same take's plain master before it can replace it.
 //
-// Local CPU only: resemble-enhance 0.0.1 from the #976·AO install. No API, no provider key, not TTS.
+// Local CPU only: pinned managed install in tools/audio/resemble. No provider, not TTS.
 
 const fs = require('fs');
 const os = require('os');
@@ -36,12 +34,13 @@ const ENHANCE_SETTINGS = Object.freeze({
   tau: 0.5,
   solver: 'midpoint',
   nfe: 64,
+  seed: 0,
 });
 
 // Voices whose takes are enhanced after trim. Dan first (Tom, 2026-12-04).
 const ENHANCE_OPT_IN = Object.freeze(new Set(['human_dan_cym_s']));
 
-const DEFAULT_BIN = path.join(os.homedir(), '.tmpbig', '976-enhance', 'rese', 'bin', 'resemble-enhance');
+const DEFAULT_BIN = path.join(os.homedir(), '.local', 'share', 'popty', 'resemble-enhance', '0.0.1-cpu-v1', 'bin', 'resemble-enhance');
 
 function enhancerBin(env = process.env) {
   return env.RESEMBLE_ENHANCE_BIN || DEFAULT_BIN;
@@ -50,6 +49,29 @@ function enhancerBin(env = process.env) {
 /** Pure: does this voice's take get the post-trim enhance in this process? */
 function shouldEnhance(voiceId, env = process.env) {
   return env.POPTY_POST_TRIM_ENHANCE === 'on' && ENHANCE_OPT_IN.has(String(voiceId || ''));
+}
+
+// The opt-in is the weaker phone capture, not every recording by this speaker.
+// Minimal-phrase-set gaps are data; those takes retain their existing processing.
+function enhancerForTake({ voiceId, recordingDevice, readStyle = 'natural' }, env = process.env) {
+  return shouldEnhance(voiceId, env) && readStyle === 'natural' &&
+    require('./phone-mastering.cjs').isPhoneCapture(recordingDevice) ? enhanceWav : null;
+}
+
+/** Preserve the original master if reconstruction cannot match its level under the human peak cap. */
+function selectEnhancedMaster(plain, candidate) {
+  const referenceLufs = plain.metadata.loudnessOutLufs;
+  const candidateLufs = candidate.metadata.loudnessOutLufs;
+  const applied = candidate.metadata.processed && candidate.metadata.enhance?.applied === true;
+  const measured = Number.isFinite(referenceLufs) && Number.isFinite(candidateLufs);
+  const accepted = applied && measured && candidateLufs >= referenceLufs - 0.5;
+  const chosen = accepted ? candidate : plain;
+  return { ...chosen, metadata: { ...chosen.metadata, enhance: {
+    ...candidate.metadata.enhance, applied: !!accepted,
+    referenceLufs, candidateLufs,
+    reason: accepted ? 'level-preserved' : !applied ? 'enhancer-unavailable-or-no-read' :
+      !measured ? 'unmeasured-level' : 'quieter-at-safe-peak-cap',
+  } } };
 }
 
 /** The CLI argv for one directory, from the pinned settings. Pure. */
@@ -75,7 +97,8 @@ async function enhanceWav(inputPath, outputPath, { env = process.env } = {}) {
     const threads = String(ENHANCE_SETTINGS.threads);
     const t0 = Date.now();
     await run(bin, enhanceArgs(inDir, outDir), {
-      env: { ...env, OMP_NUM_THREADS: threads, MKL_NUM_THREADS: threads, TORCH_NUM_THREADS: threads },
+      env: { ...env, MPLCONFIGDIR: path.join(work, 'matplotlib'),
+        OMP_NUM_THREADS: threads, MKL_NUM_THREADS: threads, TORCH_NUM_THREADS: threads },
       maxBuffer: 1 << 24,
       timeout: 15 * 60 * 1000,
     });
@@ -89,4 +112,4 @@ async function enhanceWav(inputPath, outputPath, { env = process.env } = {}) {
   }
 }
 
-module.exports = { ENHANCE_SETTINGS, ENHANCE_OPT_IN, enhancerBin, shouldEnhance, enhanceArgs, enhanceWav };
+module.exports = { ENHANCE_SETTINGS, ENHANCE_OPT_IN, enhancerBin, shouldEnhance, enhancerForTake, selectEnhancedMaster, enhanceArgs, enhanceWav };
