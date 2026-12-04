@@ -1642,7 +1642,11 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
     targetLUFS = -16,
     // 'natural' (everything else) or 'gapped' (the minimal phrase set).
     readStyle = 'natural',
-    recordingDevice = null
+    recordingDevice = null,
+    // cs #9·AP: async (trimmedWav, enhancedWav) => meta. When given AND the read was found, the trimmed
+    // phrase alone is enhanced and the rest of the chain masters the enhanced audio. Callers gate it with
+    // shared/post-trim-enhance.cjs shouldEnhance; absent (every live path today) the chain is unchanged.
+    enhanceTrimmed = null
   } = options;
   const { PHONE_EQ, isPhoneCapture } = require('./shared/phone-mastering.cjs');
   const phoneEq = isPhoneCapture(recordingDevice) ? PHONE_EQ : null;
@@ -1814,6 +1818,30 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
       }
     }
 
+    // 1b. Post-trim enhance (cs #9·AP): only the isolated phrase goes through the enhancer, never the raw
+    // take. The trim is rendered on its own (float WAV, no other processing), enhanced, and then becomes the
+    // source the remaining filters read — so the trim filters are taken back out of the chain. A failed
+    // enhance falls back to the plain chain on the original input and says so in the metadata.
+    let sourcePath = inputPath;
+    let enhance = null;
+    if (typeof enhanceTrimmed === 'function' && trimBounds) {
+      const trimmedPath = path.join(tempDir, `trimmed_${tempId}.wav`);
+      const enhancedPath = path.join(tempDir, `enhanced_${tempId}.wav`);
+      try {
+        await execAsync(
+          `ffmpeg -y -hide_banner -loglevel error -i "${inputPath}" -filter:a "${filters.join(',')}" -ac 1 -c:a pcm_f32le "${trimmedPath}"`
+        );
+        const t0 = Date.now();
+        const meta = await enhanceTrimmed(trimmedPath, enhancedPath);
+        enhance = { applied: true, wallMs: Date.now() - t0, ...(meta || {}) };
+        sourcePath = enhancedPath;
+        filters.length = 0;
+      } catch (err) {
+        console.warn(`[AudioProcessor] post-trim enhance failed (${err.message}) — mastered without it`);
+        enhance = { applied: false, error: err.message };
+      }
+    }
+
     // 2. High-pass filter to remove low-frequency rumble (AC hum, handling noise)
     filters.push('highpass=f=80');
 
@@ -1848,7 +1876,7 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
       await execAsync(
         // Float preserves EQ peaks above 0 dBFS until #967 measures and reduces
         // the gain; integer PCM would clip them before the limiter could act.
-        `ffmpeg -y -hide_banner -loglevel error -i "${inputPath}" -filter:a "${filterChain}" -ac 1 -ar 44100 ${phoneEq ? '-c:a pcm_f32le ' : ''}"${shapedPath}"`
+        `ffmpeg -y -hide_banner -loglevel error -i "${sourcePath}" -filter:a "${filterChain}" -ac 1 -ar 44100 ${phoneEq ? '-c:a pcm_f32le ' : ''}"${shapedPath}"`
       );
       shapedTruePeak = await measureTruePeak(shapedPath);
       humanMaxGainDb = humanTakeMaxGainDb(shapedTruePeak);
@@ -1862,7 +1890,7 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
       }
     } else {
       // Convert WebM → MP3 via ffmpeg→lame pipe (ffmpeg's MP3 muxer breaks iOS playback)
-      await ffmpegFilterToLameMp3(inputPath, outputPath, {
+      await ffmpegFilterToLameMp3(sourcePath, outputPath, {
         filterChain,
         bitrate: 128,
         sampleRate: 44100,
@@ -1901,6 +1929,8 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
         inputMeanDb: input ? input.meanDb : null,
         inputAudible,
         keptWhole,
+        // cs #9·AP post-trim enhance: null when not asked for.
+        enhance,
         // The achieved loudness, measured on the bytes that are about to be
         // stored — the same closed loop masterAudio runs on TTS clips.
         loudnessInLufs: loudness ? loudness.inputLUFS : null,
