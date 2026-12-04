@@ -1,0 +1,9 @@
+#22·AP — first item: source loudness match and replay the 13 rejected Dan takes.
+Built on #9·AP and #14·AP already present on origin/main (20a37c21f).
+Source matching added after enhancement and before highpass/limiter/EQ/peak cap.
+Assumption: original means the same isolated, unprocessed phrase; matching to an already mastered clip before limiting would silently drive the first limiter harder.
+The final peak cap and old-master comparison remain. Constant gain cannot remove a crest-factor change.
+Replay: pending, from retained local raw bytes with SHA-256 verification; no database access or live writes.
+Tests: not run, per r-2026-11-03. Syntax and operational 13-take replay only.
+Second item: dispatch Aran + Catrin listening-only comparison as a new Surface job as the final action.
+Landing: branch only; no explicit main/deployment route is named in this brief.

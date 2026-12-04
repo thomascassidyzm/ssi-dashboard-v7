@@ -1843,8 +1843,28 @@ async function processRecordingPass(inputBuffer, options = {}) {
         );
         const t0 = Date.now();
         const meta = await enhanceTrimmed(trimmedPath, enhancedPath);
-        enhance = { applied: true, wallMs: Date.now() - t0, ...(meta || {}) };
-        sourcePath = enhancedPath;
+        // Resemble chooses its own output amplitude. Restore the isolated original's
+        // level BEFORE the highpass/limiter/EQ and the human peak-cap measurement.
+        // Float WAV preserves peaks: this is constant gain, never clipping or compression.
+        // Matching amplitude cannot repair a changed crest factor, so keep the final
+        // comparison with the plain/previous master as well (cs #22·AP).
+        const referenceLufs = await measureIntegratedLoudness(trimmedPath, 'anull');
+        const inputLufs = await measureIntegratedLoudness(enhancedPath, 'anull');
+        if (![referenceLufs, inputLufs].every(v => Number.isFinite(v) && v > -70)) {
+          throw new Error('Cannot loudness-match an unmeasurable or silent enhanced phrase');
+        }
+        const gainDb = Math.round((referenceLufs - inputLufs) * 100) / 100;
+        const matchedPath = path.join(tempDir, `enhanced_matched_${tempId}.wav`);
+        await execAsync(
+          `ffmpeg -y -hide_banner -loglevel error -i "${enhancedPath}" -af "volume=${gainDb}dB" -c:a pcm_f32le "${matchedPath}"`
+        );
+        const outputLufs = await measureIntegratedLoudness(matchedPath, 'anull');
+        if (!Number.isFinite(outputLufs) || Math.abs(outputLufs - referenceLufs) > 0.2) {
+          throw new Error('Enhanced phrase did not reach the original loudness');
+        }
+        enhance = { ...(meta || {}), applied: true, wallMs: Date.now() - t0,
+          sourceMatch: { referenceLufs, inputLufs, gainDb, outputLufs } };
+        sourcePath = matchedPath;
         filters.length = 0;
       } catch (err) {
         console.warn(`[AudioProcessor] post-trim enhance failed (${err.message}) — mastered without it`);
