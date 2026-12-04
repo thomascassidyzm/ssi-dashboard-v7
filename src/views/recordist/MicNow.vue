@@ -32,12 +32,15 @@ defineEmits(['choose'])
 </script>
 
 <style scoped>
-.mic-now { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.6rem; max-width: 900px; margin: 0.35rem auto 0; font-size: 0.85rem; line-height: 1.3; }
+/* ONE ROW, ONE HEIGHT (cs #919): the picker arrives once the browser lists its mics; wrapping it onto
+   a second row then pushed the line being read down. The name ellipsizes instead. */
+.mic-now { display: flex; flex-wrap: nowrap; align-items: center; gap: 0.35rem 0.6rem; max-width: 900px; min-height: 32px; margin: 0.35rem auto 0; font-size: 0.85rem; line-height: 1.3; }
 .mic-now-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mic-now-k { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.7rem; opacity: 0.7; margin-right: 0.35rem; }
 .mic-now-proc { opacity: 0.8; margin-left: 0.25rem; }
 .mic-now-proc.raw { color: var(--color-green, #16a34a); opacity: 1; }
-.mic-now-pick select { max-width: 14rem; padding: 0.3rem 0.4rem; border-radius: 6px; font-size: 0.8rem; min-height: 32px;
+.mic-now-pick { flex: 0 1 auto; min-width: 0; max-width: 50%; }
+.mic-now-pick select { max-width: 14rem; width: 100%; padding: 0.3rem 0.4rem; border-radius: 6px; font-size: 0.8rem; min-height: 32px;
   background: var(--color-void, #0f172a); color: var(--color-paper, #f7f7f2); border: 1px solid var(--color-graphite, #475569); }
 :root[data-theme="light"] .mic-now-pick select { background: #fff; color: #111827; border-color: #94a3b8; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

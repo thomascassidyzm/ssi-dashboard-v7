@@ -7,7 +7,7 @@
          that had already been thrown away after three failed tries, and Aran
          finished a ~250-line session unable to tell. The three states below are
          genuinely different things and they must never be worded the same. -->
-    <div class="safety-banner" :class="[safetyBanner.cls, { slim: phase === 'home' && (safetyBanner.cls === 'waiting' || safetyBanner.cls === 'done') }]" data-test="safety-banner">
+    <div class="safety-banner" :class="[safetyBanner.cls, { slim: phase === 'home' && (safetyBanner.cls === 'waiting' || safetyBanner.cls === 'done'), 'live-tall': phase === 'recording' && !queue.persistent.value }]" data-test="safety-banner">
       <strong :title="safetyBanner.detail">{{ safetyBanner.head }}</strong>
       <span>{{ safetyBanner.detail }}</span>
     </div>
@@ -138,18 +138,18 @@
         </span>
         <MicNow :name="activeMicName" :processing="activeMicProcessing" :devices="recorder.devices.value" :model-value="selectedDeviceId" :disabled="micSwapping" :blocked="micOptionBlocked" @choose="chooseMic" />
       </div>
-      <!-- THE MIC GUARD (cs #13·AO): a mic plugged in or pulled out mid-session, said where he is looking. -->
-      <p v-if="phase === 'recording' && micNotice" class="mic-changed mid" role="alert" data-test="mic-guard-notice">{{ micNotice }}</p>
       <!-- THE TAKE THAT SOUNDS WORSE THAN HIS USUAL (cs #13·AO): the server compares each take with this
-           speaker's own recent plug-in-mic takes and says so on the very next answer. -->
-      <p v-if="(phase === 'recording' || phase === 'done') && qualityNotice" class="mic-changed mid" role="alert" data-test="take-quality-notice">
+           speaker's own recent plug-in-mic takes and says so on the very next answer. On the done screen
+           it sits here in flow; while the mic is live it is in the stage's notice layer with the mic
+           guard (cs #919: up here it pushed the line he was reading down and back up). -->
+      <p v-if="phase === 'done' && qualityNotice" class="mic-changed mid" role="alert" data-test="take-quality-notice">
         {{ qualityNotice }}
         <button type="button" class="setline-change" @click="queue.dismissQualityDrop()">OK</button>
       </p>
       <!-- THE AUTO-ADVANCE SWITCH, WHERE HE CAN REACH IT MID-SESSION (Aran, 2026-09-10: "if I
            pause for thought, it starts flicking through items"). At the top, far from Again and
            Next. Silent on a gapped read, where auto-advance is off by construction. -->
-      <label v-if="phase === 'recording' && !isGappedLine" class="stage-auto">
+      <label v-if="phase === 'recording'" class="stage-auto" :class="{ 'slot-hidden': isGappedLine }" :aria-hidden="isGappedLine ? 'true' : null">
         <input type="checkbox" v-model="autoAdvance" />
         <span>{{ !autoAdvance ? 'Waiting for you — tap Next' : (hasNext ? 'Moving on by itself when you stop' : 'Last line — tap Done when you have finished') }}</span>
       </label>
@@ -256,47 +256,30 @@
         </main>
 
         <!-- ── Recording: ONE line, big ────────────────────────────────────────────────── -->
-        <main v-else-if="phase === 'recording'" class="stage centre" :class="{ 'is-paused': paused }">
-          <!-- REFUSED LINES COME UP IN THE NORMAL FLOW (Aran, 2026-10-15, live: "The actual phrases
-               should be coming up as normal in the recording tool"). A refused line is simply a line
-               still to read: red on the rail, "refused" in the status row, reached by › or by Jump to
-               next unrecorded, and shown like any other line with one small reason under it. The only
-               thing up here is this ONE slim bar, and it never sits over the line. It replaced a
-               stack of red notices, one per refused take, that hid the line being read (#679). -->
-          <p v-if="refusedInBatch.length" class="refused-summary" :class="{ quiet: refusedAllNoSpeech }" role="status" data-test="refused-summary">
-            <span v-if="refusedAllNoSpeech">No speech heard on {{ refusedInBatch.length === 1 ? '1 line' : refusedInBatch.length + ' lines' }}</span>
-            <span v-else>{{ refusedInBatch.length }} {{ refusedInBatch.length === 1 ? 'line needs' : 'lines need' }} re-recording</span>
-            <template v-if="firstRefusedIndex !== index">
-              ·
-              <button type="button" class="refused-go" data-test="refused-go-first"
-                      :disabled="busy || arming || !!editingId" @click="goToLine(firstRefusedIndex)">Go to first</button>
-            </template>
-          </p>
+        <main v-else-if="phase === 'recording'" ref="liveStageEl" class="stage centre" :class="{ 'is-paused': paused }">
           <div class="centre-line">
-            <p v-if="paused" class="pnote">Paused — nothing is being recorded. That attempt was thrown away.</p>
-            <!-- THE CROSSING (Aran, 2026-09-10): drawn in flow above the line, interrupts nothing,
-                 gone as soon as he moves on. -->
-            <p v-if="!arming && crossingNote" class="crossing">
-              You've crossed from <strong>{{ crossingNote.from }}</strong> into <strong>{{ crossingNote.to }}</strong>.
-            </p>
-            <!-- THE LINE BEFORE THIS ONE, whoever says it. Greyed, small, nothing to touch. -->
-            <ul v-if="!arming && cueBefore.length" class="cue cue-before" data-surface="cue-lines">
-              <li v-for="(c, i) in cueBefore" :key="'b' + i" class="cue-line">
-                <span v-if="c.speaker" class="cue-speaker">{{ c.speaker }}</span>
-                <span class="cue-text">{{ plainText(c.text) }}</span>
-              </li>
-            </ul>
-            <!-- THE LINE IS HELD BACK WHILE THE RECORDER FILLS (COLD_START_SETTLE_MS in
-                 useTapRecorder): the mic opens first and the line follows. -->
-            <div v-if="arming" class="line-well arming-well">
-              <p class="arming-words">Getting ready…</p>
-            </div>
-            <!-- REWRITING THE LINE BEING READ happens INSIDE this well, replacing the words and
-                 nothing else (Tom, 2026-09-03). `canEditText` is the server's word, per line. -->
-            <div v-else class="line-well" :class="{ editing: editingId === current?.id }">
+            <!-- THE LINE NEVER MOVES (Aran, 2026-12-04, cs #919: "the recording page is jumping about").
+                 Its top sits at a fixed share of the stage: what is said above it lives in this box,
+                 bottom-aligned and clipped, so a cue or a kind label of any length never pushes it. -->
+            <div class="line-above" :class="{ 'slot-hidden': arming }">
+              <!-- THE LINE BEFORE THIS ONE, whoever says it. Greyed, small, nothing to touch. -->
+              <ul v-if="cueBefore.length" class="cue cue-before" data-surface="cue-lines">
+                <li v-for="(c, i) in cueBefore" :key="'b' + i" class="cue-line">
+                  <span v-if="c.speaker" class="cue-speaker">{{ c.speaker }}</span>
+                  <span class="cue-text">{{ plainText(c.text) }}</span>
+                </li>
+              </ul>
               <!-- WHAT KIND OF LINE THIS IS, in words: a seed sentence reads exactly like a pod
                    line and files somewhere completely different. -->
               <p v-if="lineKindWords" class="line-kind">{{ lineKindWords }}</p>
+            </div>
+            <!-- REWRITING THE LINE BEING READ happens INSIDE this well, replacing the words and
+                 nothing else (Tom, 2026-09-03). `canEditText` is the server's word, per line.
+                 THE LINE IS HELD BACK WHILE THE RECORDER FILLS (COLD_START_SETTLE_MS in
+                 useTapRecorder): the mic opens first and the line follows. The words keep their
+                 place, hidden, under "Getting ready…" (cs #919: swapping the well moved them). -->
+            <div ref="lineWellEl" class="line-well" :class="{ editing: editingId === current?.id, 'arming-well': arming }">
+              <p v-if="arming" class="arming-words">Getting ready…</p>
               <!-- Narration markup (<src>/<tgt>) is parsed into spans, never v-html. TAP IS THE
                    ONLY AFFORDANCE: the line is the control on a test course. -->
               <textarea
@@ -330,13 +313,12 @@
                  :title="queue.failed.get(current.id) || null">{{ currentRefusedWhy }}</p>
             </div>
             <!-- AND THE LINE AFTER IT. Same rules. -->
-            <ul v-if="!arming && cueAfter.length" class="cue cue-after" data-surface="cue-lines">
+            <ul v-if="cueAfter.length" class="cue cue-after" :class="{ 'slot-hidden': arming }" data-surface="cue-lines">
               <li v-for="(c, i) in cueAfter" :key="'a' + i" class="cue-line">
                 <span v-if="c.speaker" class="cue-speaker">{{ c.speaker }}</span>
                 <span class="cue-text">{{ plainText(c.text) }}</span>
               </li>
             </ul>
-            <p v-if="savedNote" class="saved-note">{{ savedNote }}</p>
             <!-- WHAT IS COMING, dimmed and small: one line on a phone, three on a desktop. -->
             <!-- The count stays on the last line too: › ends the run there, and any line still owed
                  behind him is one tap away on "Jump to next unrecorded". -->
@@ -347,8 +329,40 @@
               </ol>
             </div>
           </div>
-          <p v-if="failedNote" class="note error">{{ failedNote }}</p>
-          <p v-if="playbackError" class="note error">{{ playbackError }}</p>
+          <!-- THE NOTICE LAYER (cs #919): everything that comes and goes during a take — paused, a
+               crossing, the refused count, the mic guard, the take-quality warning, a failed upload,
+               a saved edit — is drawn OVER the foot of the stage, never in flow, so the line he is
+               reading never moves when one appears or goes. -->
+          <div class="stage-notices" data-test="stage-notices" :style="noticeRoom != null ? { maxHeight: noticeRoom + 'px' } : null">
+            <!-- REFUSED LINES COME UP IN THE NORMAL FLOW (Aran, 2026-10-15, live: "The actual phrases
+                 should be coming up as normal in the recording tool"). A refused line is simply a line
+                 still to read: red on the rail, "refused" in the status row, reached by › or by Jump to
+                 next unrecorded, and shown like any other line with one small reason under it. The only
+                 thing for it on the stage is this ONE slim bar, and it never sits over the line. It replaced a
+                 stack of red notices, one per refused take, that hid the line being read (#679). -->
+            <p v-if="refusedInBatch.length" class="refused-summary" :class="{ quiet: refusedAllNoSpeech }" role="status" data-test="refused-summary">
+              <span v-if="refusedAllNoSpeech">No speech heard on {{ refusedInBatch.length === 1 ? '1 line' : refusedInBatch.length + ' lines' }}</span>
+              <span v-else>{{ refusedInBatch.length }} {{ refusedInBatch.length === 1 ? 'line needs' : 'lines need' }} re-recording</span>
+              <template v-if="firstRefusedIndex !== index">
+                ·
+                <button type="button" class="refused-go" data-test="refused-go-first"
+                        :disabled="busy || arming || !!editingId" @click="goToLine(firstRefusedIndex)">Go to first</button>
+              </template>
+            </p>
+            <p v-if="paused" class="pnote">Paused — nothing is being recorded. That attempt was thrown away.</p>
+            <!-- THE CROSSING (Aran, 2026-09-10): interrupts nothing, gone as soon as he moves on. -->
+            <p v-if="!arming && crossingNote" class="crossing">
+              You've crossed from <strong>{{ crossingNote.from }}</strong> into <strong>{{ crossingNote.to }}</strong>.
+            </p>
+            <p v-if="micNotice" class="mic-changed mid" role="alert" data-test="mic-guard-notice">{{ micNotice }}</p>
+            <p v-if="qualityNotice" class="mic-changed mid" role="alert" data-test="take-quality-notice">
+              {{ qualityNotice }}
+              <button type="button" class="setline-change" @click="queue.dismissQualityDrop()">OK</button>
+            </p>
+            <p v-if="savedNote" class="saved-note">{{ savedNote }}</p>
+            <p v-if="failedNote" class="note error">{{ failedNote }}</p>
+            <p v-if="playbackError" class="note error">{{ playbackError }}</p>
+          </div>
         </main>
 
         <!-- ── Done: C's mic-off check, a list of this session's takes ─────────────────── -->
@@ -1870,6 +1884,26 @@ watch(railWrapRef, (el, old) => {
 watch(() => shownRows.value.length, () => nextTick(measureRail))
 watch([index, readyIndex], () => { if (railFit.value.scroll) nextTick(measureRail) })
 onBeforeUnmount(() => { if (railObserver) railObserver.disconnect() })
+// THE NOTICE LAYER NEVER COVERS THE LINE (cs #919). It sits over the foot of the stage; on a short
+// phone a stack of notices would reach up over the words being read, so it may only use the room
+// under the line well (the line, its English, the refusal reason). More than that scrolls inside it.
+const liveStageEl = ref(null)
+const lineWellEl = ref(null)
+const noticeRoom = ref(null)
+function measureNoticeRoom() {
+  const stage = liveStageEl.value, well = lineWellEl.value
+  if (!stage || !well) { noticeRoom.value = null; return }
+  const room = Math.max(0, Math.floor(stage.getBoundingClientRect().bottom - well.getBoundingClientRect().bottom - 6))
+  if (room !== noticeRoom.value) noticeRoom.value = room
+}
+let noticeObserver = null
+watch([liveStageEl, lineWellEl], (els, olds) => {
+  if (noticeObserver) for (const o of olds || []) if (o) noticeObserver.unobserve(o)
+  if (!noticeObserver && typeof ResizeObserver !== 'undefined') noticeObserver = new ResizeObserver(() => measureNoticeRoom())
+  for (const el of els) if (el && noticeObserver) noticeObserver.observe(el)
+  nextTick(measureNoticeRoom)
+})
+onBeforeUnmount(() => { if (noticeObserver) noticeObserver.disconnect() })
 function railClass(l, i) {
   return {
     now: phase.value === 'recording' ? i === index.value : i === readyIndex.value,
@@ -4515,8 +4549,11 @@ kbd {
   color: var(--color-paper-dim, #c1c1bb);
   border-color: var(--color-graphite, #475569);
 }
-.arming-well { display: flex; align-items: center; justify-content: center; }
-.arming-words { font-size: 1.1rem; color: var(--color-paper-dim, #c1c1bb); margin: 0; }
+/* ARMING KEEPS THE WELL (cs #919): the line is drawn, hidden, so it has its full height before the
+   mic is ready; "Getting ready…" sits over the place the words will appear. */
+.arming-well { position: relative; }
+.arming-well > :not(.arming-words) { visibility: hidden; }
+.arming-words { position: absolute; left: 0; top: 0; font-size: 1.1rem; color: var(--color-paper-dim, #c1c1bb); margin: 0; }
 /* Tall enough for a trace to have a shape, and no taller — it sits in the row
    the 10px bar sat in, between ON AIR and the dB tag. */
 .meter {
@@ -4862,6 +4899,11 @@ kbd {
 .recordist.fit.live > .safety-banner.done { flex-direction: row; align-items: center; padding: 0.3rem 0.75rem; height: 2.2rem; }
 .recordist.fit.live > .safety-banner.waiting span,
 .recordist.fit.live > .safety-banner.done span { display: none; }
+/* A BROWSER THAT WILL NOT KEEP TAKES flips between "not saved on this device" (whole sentence) and
+   "all uploaded" after every take: there the live banner keeps the tall box in every state, so the
+   stage under it never moves (cs #919). */
+.recordist.fit.live > .safety-banner.live-tall { flex-direction: column; align-items: stretch; padding: 0.45rem 0.75rem; height: 4.6rem; }
+.recordist.fit.live > .safety-banner.live-tall span { display: -webkit-box; }
 /* On the home page the uploading notice is ONE slim line (Aran, 2026-10-15, job #806); the detail stays in the title. */
 .safety-banner.slim { flex-direction: row; align-items: center; padding: 0.3rem 0.75rem; height: 2.2rem; }
 .safety-banner.slim span { display: none; }
@@ -4955,6 +4997,43 @@ kbd {
    auto margins centre a short block and collapse to nothing for a tall one. */
 .recordist.fit .centre .centre-line > :first-child { margin-top: auto; }
 .recordist.fit .centre .centre-line > :last-child { margin-bottom: auto; }
+/* THE LIVE LINE DOES NOT CENTRE (Aran, 2026-12-04, cs #919): centring moved it by half of anything
+   that came or went. Its top sits under a fixed 30% box (cue before + kind label, bottom-aligned,
+   clipped at its top), so the words start at the same height on every line and every take; what is
+   under the line only grows downward. */
+.recordist.fit .stage { position: relative; }
+.recordist.fit .stage .centre-line > .line-above {
+  flex: 0 0 30%; min-height: 0; margin-top: 0; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end;
+}
+.recordist.fit .stage .centre-line > .line-above > :last-child { margin-bottom: 0.6rem; }
+.recordist.fit .stage .line-above .cue-before { margin-bottom: 0.5rem; }
+.slot-hidden { visibility: hidden; }
+/* THE NOTICE LAYER (cs #919): over the foot of the stage, above the transport, never in flow. Each
+   notice is an opaque card so it reads over the "coming up" list it covers. */
+.stage-notices {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 5;
+  display: flex; flex-direction: column; gap: 0.35rem;
+  width: 100%; max-width: 900px; max-height: 60%; margin: 0 auto; padding: 0 1.25rem 0.5rem; box-sizing: border-box;
+  overflow-y: auto; pointer-events: none;
+}
+.stage-notices > * { pointer-events: auto; margin: 0 !important; max-width: none; box-sizing: border-box; }
+.stage-notices > .mic-changed, .stage-notices > .crossing,
+.stage-notices > .saved-note, .stage-notices > .note {
+  max-width: none; padding: 0.5rem 0.75rem; border-radius: 10px; background: var(--surface, #1e293b);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+.stage-notices > .note { border: 1px solid rgba(248, 113, 113, 0.55); }
+.stage-notices > .refused-summary { width: auto; align-self: center; flex: 0 0 auto; }
+.stage-notices > .refused-summary.quiet { background: var(--surface, #1e293b); border-color: rgba(148, 163, 184, 0.35); }
+:root[data-theme="light"] .stage-notices > .refused-summary.quiet { background: #fff; border-color: #e5e7eb; }
+.stage-notices > * { flex-shrink: 0; }
+:root[data-theme="light"] .stage-notices > .mic-changed,
+:root[data-theme="light"] .stage-notices > .crossing,
+:root[data-theme="light"] .stage-notices > .saved-note,
+:root[data-theme="light"] .stage-notices > .note { background: #fff; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.12); }
+:root[data-theme="light"] .stage-notices > .mic-changed { background: #fffbeb; color: #78350f; }
+:root[data-theme="light"] .stage-notices > .note.error { color: #b91c1c; border-color: #fca5a5; }
 .recordist.fit .line-well {
   min-height: 0; padding: 0; border-radius: 12px; background: transparent; box-shadow: none;
 }
