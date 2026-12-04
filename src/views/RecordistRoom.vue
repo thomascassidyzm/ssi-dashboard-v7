@@ -809,6 +809,7 @@ import { canEditLines, isRowLine } from './recordist/line-edit-api.js'
 import { useSectionCollapse } from './recordist/section-collapse'
 import { recordistClipUrl, diagnoseRecordistClip } from '@/composables/useStoredClip'
 import { createAdvanceLock } from './recordist/advance-lock'
+import { nextStepAfterRedo } from '@/composables/boothNextStep'
 import { cursorScopeKey, loadCursor, saveCursor, clearCursor } from './recordist/booth-cursor.js'
 import { loadBatchLines, saveBatchLines } from './recordist/batch-lines-cache.js'
 import { takeTargetAt, resolveTakeTarget } from './recordist/take-target.js'
@@ -1710,8 +1711,20 @@ function nextIndexFrom(i) {
   }
   return -1
 }
+// THE STEP › AND AUTO-ADVANCE TAKE (cs #934, Aran 2026-12-04: "it then carries me on to the next
+// green one ... it should only move me through the red ones"). From a fresh line it is one line along
+// the flow, as ever. From a line he went back to (red, or already saved) it is the next line still
+// owed a take — red first, then not recorded yet — never a saved or uploading one (boothNextStep.js).
+function owedState(l) {
+  if (isSettled(l)) return 'saved'
+  return hasFailed(l.id) ? 'red' : 'empty'
+}
+function stepFrom(i) {
+  const r = nextStepAfterRedo(lines.value.map(owedState), i)
+  return r === null ? nextFlowFrom(i) : r
+}
 // › goes to the next line in the reading flow; on the last one it is Done.
-const hasNext = computed(() => nextFlowFrom(index.value) !== -1)
+const hasNext = computed(() => stepFrom(index.value) !== -1)
 // The one control that skips: to the next line still owed, wrapping round.
 const nextUnrecordedIndex = computed(() => nextIndexFrom(index.value))
 
@@ -2687,12 +2700,12 @@ async function onNext(source = 'tap', to = 'next') {
     if (sampleGate.value.gated && new Set([...sampleIds.value, ...closingTakes.keys()]).size >= sampleGate.value.size) {
       await Promise.all([...closingTakes.values()])
       if (sampleIds.value.length >= sampleGate.value.size) {
-        await holdSample(to === 'unrecorded' ? nextIndexFrom(i) : nextFlowFrom(i))
+        await holdSample(to === 'unrecorded' ? nextIndexFrom(i) : stepFrom(i))
         return
       }
     }
     // ONE LINE ON, never a scan (THE ONE CURSOR). On the last line this is Done.
-    const n = to === 'unrecorded' ? nextIndexFrom(i) : nextFlowFrom(i)
+    const n = to === 'unrecorded' ? nextIndexFrom(i) : stepFrom(i)
     // Remember an AUTOMATIC step, so an Again that follows it can mean the
     // line just filed (boothAgainTarget.js). A tapped Next forgets it.
     lastAuto = (source === 'auto' && n !== -1) ? { from: i, to: n, at: Date.now() } : null
@@ -3043,16 +3056,18 @@ async function onFinish() {
     const hadSpeech = speechVerdict()
     const advance = advanceInfo('stop')
     const target = takeTargetAt(lines.value, i)
+    // Where the next visit opens, judged on the line as he found it (fresh or a redo), before its take is filed.
+    const after = hadSpeech === true ? stepFrom(i) : i
     const blob = await recorder.endLine()
     // Stop on a line nobody read ends the session, files nothing (boothTakePolicy.fileTakeOnStop).
     if (fileTakeOnStop(hadSpeech)) commit(target, blob, hadSpeech, advance)
     // Stopped after reading this line: the next visit opens on the line after it.
-    if (hadSpeech === true && nextFlowFrom(i) !== -1) pinCursor(lines.value[nextFlowFrom(i)].id)
-    await finish(hadSpeech === true ? nextFlowFrom(i) : i)
+    if (hadSpeech === true && after !== -1) pinCursor(lines.value[after].id)
+    await finish(after)
   } finally { busy.value = false }
 }
 
-async function finish(next = nextFlowFrom(index.value)) {
+async function finish(next = stepFrom(index.value)) {
   lastAuto = null
   await Promise.all([...closingTakes.values()])
   if (sampleGate.value.gated && sampleIds.value.length) {
