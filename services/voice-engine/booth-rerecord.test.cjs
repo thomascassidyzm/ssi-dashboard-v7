@@ -48,6 +48,11 @@ describe('skipped lines', () => {
     expect(items.map((i) => i.seedNumber)).toEqual([1379])
   })
 
+  it('an isolated saved pod line does not turn unread neighbours into skips', () => {
+    const pod = Array.from({ length: 10 }, (_, i) => ({ id: `pod:${i}`, kind: 'pod', recorded: i < 4 || i === 6 }))
+    expect(skippedIn(pod)).toEqual([])
+  })
+
   it('finds skips in every phrase batch he has started, not only the served one', () => {
     const ph = (id, batch, recorded, seedNumber) => ({ id: `phrase:${id}:target1`, kind: 'phrase', phrasePass: 1, phraseBatch: batch, courseCode: C, seedNumber, role: 'target1', text: `ymadrodd ${id} hir`, recorded })
     const all = [ph('a', 1, true, 1), ph('b', 1, false, 1), ph('c', 1, true, 2), ph('d', 2, true, 3), ph('e', 2, false, 3), ph('f', 2, false, 4)]

@@ -112,7 +112,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     const missed = !hit || !hit.value ? 'none' : (allowStale ? `too-old:${t - hit.at}` : 'fresh-only')
     const entry = joined ? hit : start(key, build)
     const value = await entry.promise
-    return { value, fresh: true, ageMs: 0, how: joined ? 'joined' : 'built', missed }
+    return { value, fresh: !entry.dirty && !entry.dirtyOnArrival, ageMs: 0, how: joined ? 'joined' : 'built', missed }
   }
 
   /**

@@ -49,7 +49,7 @@ function toSaved(key, value, at, list) {
   }
   return {
     v: VERSION, key, at,
-    recordist: value.recordist, setupRow: value.setupRow || null, queue: q,
+    recordist: value.recordist, setupRow: value.setupRow || null, queue: q, readStartedAt: value.readStartedAt,
     allPhraseLines: typeof q.allPhraseLines === 'function' ? q.allPhraseLines() : null,
     phraseOpen,
     rerecord: list ? { items: list.items, pool: [...list.pool], firstIndex: [...list.firstIndex] } : null,
@@ -72,7 +72,7 @@ function fromSaved(s) {
     })
   }
   const list = s.rerecord ? { items: s.rerecord.items, pool: new Map(s.rerecord.pool), firstIndex: new Map(s.rerecord.firstIndex) } : null
-  return { key: s.key, at: s.at, value: { recordist: s.recordist, queue, setupRow: s.setupRow }, list }
+  return { key: s.key, at: s.at, value: { recordist: s.recordist, queue, setupRow: s.setupRow, readStartedAt: s.readStartedAt }, list }
 }
 
 function createSavedQueues({ dir = defaultDir(), logger = console, now = () => Date.now(), saveEveryMs = SAVE_EVERY_MS } = {}) {

@@ -86,17 +86,17 @@ test('a take that says how its line moved on puts it on the [BoothTake] line', a
   const line = await takeLogLine({ advanceBy: 'auto', advanceGapMs: '1253', thrSpeech: '-41.6', thrQuiet: '-45.2' })
   assert.ok(line, 'one [BoothTake] line is logged')
   assert.match(line, /status=200 /)
-  assert.match(line, / advance=auto gapMs=1253 thrSpeech=-41\.6 thrQuiet=-45\.2$/)
+  assert.match(line, / advance=auto gapMs=1253 thrSpeech=-41\.6 thrQuiet=-45\.2(?= stages=|$)/)
 })
 
 test('a tap with no speech heard yet logs gapMs=?', async () => {
   const line = await takeLogLine({ advanceBy: 'tap', thrSpeech: '-40', thrQuiet: '-44' })
-  assert.match(line, / advance=tap gapMs=\? thrSpeech=-40 thrQuiet=-44$/)
+  assert.match(line, / advance=tap gapMs=\? thrSpeech=-40 thrQuiet=-44(?= stages=|$)/)
 })
 
-test('an older booth that sends nothing logs exactly the old line', async () => {
+test('an older booth that sends nothing logs no advance fields', async () => {
   const line = await takeLogLine({})
-  assert.match(line, / inFlight=\d+$/)
+  assert.match(line, / inFlight=\d+(?= stages=|$)/)
   assert.doesNotMatch(line, /advance=/)
 })
 
@@ -109,6 +109,6 @@ test('client words never reach the log raw', () => {
 // voicedMs (job #915): how much of the line the meter called speech rides on the same line.
 test('a take that says how much of it was voiced logs voicedMs', async () => {
   const line = await takeLogLine({ advanceBy: 'auto', advanceGapMs: '1216', thrSpeech: '-34', thrQuiet: '-34', voicedMs: '2384' })
-  assert.match(line, / advance=auto gapMs=1216 thrSpeech=-34 thrQuiet=-34 voicedMs=2384$/)
+  assert.match(line, / advance=auto gapMs=1216 thrSpeech=-34 thrQuiet=-34 voicedMs=2384(?= stages=|$)/)
   assert.equal(createRecordistRouter.boothAdvanceLogFields({ advanceBy: 'tap', voicedMs: '32 x' }), ' advance=tap gapMs=? thrSpeech=? thrQuiet=? voicedMs=?')
 })

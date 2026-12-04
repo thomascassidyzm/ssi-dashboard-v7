@@ -160,6 +160,7 @@ export default defineConfig({
       'services/voice-engine/recordist-queue-scene-wire.test.cjs',
       'services/voice-engine/intro-sentence-take.test.cjs',
       'services/voice-engine/booth-queue-cache.test.cjs',
+      'services/voice-engine/booth-taken-lines.test.cjs',
       'services/voice-engine/booth-tabs.test.cjs',
       'services/voice-engine/booth-line-edit-router.test.cjs',
       'tools/audio-regen-probe/*.test.cjs',
