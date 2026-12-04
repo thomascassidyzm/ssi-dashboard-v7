@@ -86,3 +86,12 @@ STATUS 4 Dec 2026 ~04:00Z (cs #497): STEP 3 RAN ON THE 4 DEC COPY (ssi_copy_2026
   have no stored word timings, so no cut. wire-staging.cjs would shrink cym_n_for_eng from 877 to 448 pieces and REFUSED (guard working);
   --allow-shrink NOT used; nothing committed to ops/pod-drill, nothing wired, live Drill unchanged (old pieces still point at the old clips' cuts).
   NEEDS A DECISION: get word timings for the re-voiced English clips (new timings pass or re-render with timings = spends chars, needs grant) before re-running.
+
+STATUS 4 Dec 2026 ~04:15Z (cs #856, Kai seat): WORD TIMINGS FIXED ON LIVE - Drill re-cut still owed (next QA copy, 5 Dec 03:30Z).
+  Cause: the cutter reads course_audio.word_timings (Cartesia timestamps stored at render only; no backfill route exists, and
+  transcription alignment is barred). All 202 untimed turns (201 clips: Rhys 104, Gwen 97 distinct) were LIBRARY clips the
+  re-voice linked; renders and Doctor/GP lines were timed.
+  Fix: retime.py re-recorded the 201 clips IN PLACE via /api/audio/render replaceAudioId (same id, revision 2, same voice):
+  201/201 fresh renders, 0 held, stored voice proven per clip (link-clip dry run), 15,191 chars (grant total now 15,374 of
+  ~17,200), 1 render dry run (probe). Log ~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/retime-856.jsonl.
+  Pod rows unchanged (same clip ids). NEXT: step 3 on the 5 Dec copy; wire only if pieces >= 877.
