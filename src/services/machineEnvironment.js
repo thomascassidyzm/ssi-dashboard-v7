@@ -11,11 +11,26 @@
 // empty on popty.app and on every other build.
 export const PREVIEW_API = typeof __POPTY_PREVIEW_API__ !== 'undefined' ? __POPTY_PREVIEW_API__ : ''
 
+// POPTY'S PUBLIC API DOOR (cs #944): the watson-1 Cloudflare Tunnel → production-api :3470.
+// It replaced Tailscale Funnel (:8443) because the Funnel path is the upload bottleneck: a 3 MB
+// body through popty.app's proxy to the Funnel took 124 s then 502'd, the same body through the
+// tunnel 0.1-0.7 s. The name resolves to public Cloudflare addresses on every device, so the
+// browser's local-address-space block (why recordingApi.js used a same-origin proxy) never fires.
+// Requests arrive carrying X-Forwarded-For, so the control-plane gate treats them as remote (401).
+export const POPTY_PUBLIC_API = 'https://popty-api.saysomethingin.app'
+// The old door, kept up as a fallback: Cloudflare cuts a proxied request at 100 s, Funnel does not.
+export const POPTY_FUNNEL_API = 'https://watson-1.tail4968cb.ts.net:8443'
+
 export const ENVIRONMENTS = {
   watson: {
     name: 'SSi Machine (Cloud)',
-    url: 'https://watson-1.tail4968cb.ts.net:8443',  // Tailscale Funnel → production-api :3470 on watson-1
+    url: POPTY_PUBLIC_API,  // Cloudflare Tunnel → production-api :3470 on watson-1 (cs #944)
     machineProfile: 'default'  // watson-1 has 15GB RAM — matches the 16GB 'default' profile
+  },
+  funnel: {
+    name: 'SSi Machine (Funnel fallback)',
+    url: POPTY_FUNNEL_API,  // the same API over Tailscale Funnel — no 100 s cap, slow uploads
+    machineProfile: 'default'
   },
   api: {
     name: 'API Server',

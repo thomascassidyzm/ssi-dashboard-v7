@@ -29,7 +29,7 @@
 
 import { ref } from 'vue'
 import { getApiUrl } from '@/services/api'
-import { PREVIEW_API } from '@/services/machineEnvironment'
+import { PREVIEW_API, POPTY_PUBLIC_API } from '@/services/machineEnvironment'
 
 export function recordingApiBase() {
   // ON popty.app THE PROXY ALWAYS WINS — checked BEFORE the pin, deliberately.
@@ -55,7 +55,10 @@ export function recordingApiBase() {
   if (PREVIEW_API) return PREVIEW_API
   if (typeof window !== 'undefined') {
     const host = window.location.hostname
-    if (host === 'popty.app' || host.endsWith('.vercel.app')) return ''
+    // cs #944: straight to the tunnel, no longer the same-origin proxy. The proxy existed only
+    // because the Funnel name resolves to a tailnet address on Tailscale devices; the tunnel's
+    // name is public everywhere, and dropping the Vercel→Funnel hop is the upload fix.
+    if (host === 'popty.app' || host.endsWith('.vercel.app')) return POPTY_PUBLIC_API
   }
   if (typeof localStorage !== 'undefined') {
     const pinned = localStorage.getItem('api_base_url')

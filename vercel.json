@@ -83,15 +83,15 @@
   "rewrites": [
     {
       "source": "/api/admin/voice-coverage",
-      "destination": "https://watson-1.tail4968cb.ts.net:8443/api/admin/voice-coverage"
+      "destination": "https://popty-api.saysomethingin.app/api/admin/voice-coverage"
     },
     {
       "source": "/api/recording/:path*",
-      "destination": "https://watson-1.tail4968cb.ts.net:8443/api/recording/:path*"
+      "destination": "https://popty-api.saysomethingin.app/api/recording/:path*"
     },
     {
       "source": "/evidence-audio/:id",
-      "destination": "https://watson-1.tail4968cb.ts.net:8443/api/production/audio/:id/stream"
+      "destination": "https://popty-api.saysomethingin.app/api/production/audio/:id/stream"
     },
     {
       "source": "/((?!vfs|assets/).*)",

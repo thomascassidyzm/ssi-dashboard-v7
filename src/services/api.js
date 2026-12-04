@@ -2,6 +2,7 @@ import axios from 'axios'
 import { getCachedCourse, setCachedCourse, clearCourseCache, isCacheValid, clearAllCache, getCacheStats, cleanupExpiredCache } from './courseCache.js'
 import { getStorageConfig, STORAGE_CONFIG } from '../config/storage.js'
 import { supabase, isConfigured as isSupabaseConfigured, getAllCourses } from './supabase.js'
+import { POPTY_PUBLIC_API } from './machineEnvironment.js'
 
 // Build version for cache busting (set by Vite at build time)
 export const BUILD_VERSION = typeof __GIT_COMMIT__ !== 'undefined' ? __GIT_COMMIT__ : 'dev'
@@ -31,7 +32,7 @@ export function getApiUrl() {
   // 4. popty.app (Vercel) - default to watson-1, the always-on cloud machine.
   // Override via EnvironmentSwitcher to point at a dev box.
   if (typeof window !== 'undefined' && window.location.hostname === 'popty.app') {
-    return 'https://watson-1.tail4968cb.ts.net:8443'
+    return POPTY_PUBLIC_API
   }
 
   // 5. Other static hosting - requires EnvironmentSwitcher

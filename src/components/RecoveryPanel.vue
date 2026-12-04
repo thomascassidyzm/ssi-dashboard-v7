@@ -77,6 +77,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted, h } from 'vue'
 import { getApiUrl } from '../services/api'
+import { POPTY_PUBLIC_API } from '../services/machineEnvironment'
 
 // Small inline component for a monospace command row with a copy button.
 const CopyLine = {
@@ -105,7 +106,7 @@ const lastCheckedAt = ref(null)
 const lastCheckedLabel = ref('')
 
 const healthUrl = (() => {
-  const base = getApiUrl() || 'https://watson-1.tail4968cb.ts.net:8443'
+  const base = getApiUrl() || POPTY_PUBLIC_API
   return `${base.replace(/\/$/, '')}/health`
 })()
 

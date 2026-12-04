@@ -8,6 +8,7 @@
         class="env-select"
       >
         <option value="watson">SSi Machine (Cloud)</option>
+        <option value="funnel">SSi Machine (Funnel fallback)</option>
         <option value="api">API Server</option>
         <option v-if="ENVIRONMENTS.preview" value="preview">Preview backend</option>
       </select>

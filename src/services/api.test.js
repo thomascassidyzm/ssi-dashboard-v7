@@ -34,8 +34,8 @@ describe('getApiBaseUrl: one resolution chain', () => {
 
   it('popty.app defaults to watson-1, unless the caller asked for the hosted fence', () => {
     setHost('popty.app')
-    expect(getApiUrl()).toBe('https://watson-1.tail4968cb.ts.net:8443')
-    expect(getApiBaseUrl()).toBe('https://watson-1.tail4968cb.ts.net:8443')
+    expect(getApiUrl()).toBe('https://popty-api.saysomethingin.app')
+    expect(getApiBaseUrl()).toBe('https://popty-api.saysomethingin.app')
     expect(getApiBaseUrl({ nullOnHosted: true })).toBeNull()
   })
 

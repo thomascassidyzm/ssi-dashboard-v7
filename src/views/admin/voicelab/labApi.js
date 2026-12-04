@@ -19,7 +19,8 @@ import { getApiUrl } from '../../../services/api'
 import { useAuth } from '../../../composables/useAuth'
 
 /** The Environment Switcher's "SSi Machine (Cloud)" entry, verbatim. */
-export const CLOUD_BACKEND = 'https://watson-1.tail4968cb.ts.net:8443'
+import { POPTY_PUBLIC_API } from '@/services/machineEnvironment'
+export const CLOUD_BACKEND = POPTY_PUBLIC_API
 
 export function labBase () {
   return getApiUrl() || ''
