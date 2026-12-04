@@ -39,6 +39,9 @@
 
 const path = require('path')
 const { spokenWordsKey } = require('../shared/spoken-words.cjs')
+// A piece said ON ITS OWN is said unmutated (Aran, cs #973: "Mutations should only happen when the previous word causing
+// the mutation is present"): 'Gofyn', never 'Ofyn'. The in-sentence form stays in the chains and builds.
+const { standaloneCy } = require('../../tools/recording/health-scene-schedule/mutation-guard.cjs')
 
 const HEALTH_TRACK = 'health'
 const HEALTH_CARD_TITLE = 'Health'
@@ -116,7 +119,7 @@ function sceneLinesOf(approved) {
         const intro = String(pk.intro || '').trim()
         const ik = spokenWordsKey(intro)
         if (ik && !introSeen.has(ik)) { introSeen.add(ik); intros.push({ key: ik, text: intro, en: pk.en || null, build: b.id }) }
-        addWelsh(pk.cy, pk.en, n === 1 ? 'build' : 'piece')
+        addWelsh(n === 1 ? pk.cy : standaloneCy(pk), pk.en, n === 1 ? 'build' : 'piece')
         for (let j = 2; j <= k; j++) addWelsh(chainCy(j), chainEn(j), j === n ? 'build' : 'chain')
       }
     }

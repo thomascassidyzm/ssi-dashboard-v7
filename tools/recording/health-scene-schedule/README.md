@@ -48,6 +48,12 @@ Scenes 3 to 23 (#401, 2026-12-03; text only, status proposed, nothing approved y
   English, one introduced Welsh form across every earlier scene of its track), REPEAT-INTRO (a met piece must be `R()`).
   A word-for-word repeat build becomes a revisit by itself. `HEALTH_STRICT=1` fails if an earlier scene's file
   is missing.
+- `mutation-guard.cjs` (cs #973, Aran: a mutation only with its trigger in the same item) — `standaloneCy(piece)`
+  is the form a piece is said in ON ITS OWN (schedule.cjs and the booth's Health card both use it: 'Gofyn', never
+  'Ofyn'); `mutatedStandaloneErrors` is scene-lib's MUTATED-STANDALONE stop-check; `PENDING_ARAN` holds the
+  dropped-trigger openers on Aran's review page. Test beside it.
+- `node sweep-mutated-openers.cjs [--south south.json] [--json out.json]` — every scene piece, build and pod line
+  (North; South from a saved `GET /api/pods/cym_s_for_eng/health`) opening on a mutation with no trigger.
 - `author-scene3.cjs` … `author-scene23.cjs` → `scene3-proposed.json` … `scene23-proposed.json`. Each scene is
   built on every earlier one, so after editing scene N rerun N..23 in order
   (`for n in $(seq N 23); do HEALTH_STRICT=1 node author-scene$n.cjs; done`): a failing scene does not rewrite

@@ -8,6 +8,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
+const { standaloneCy } = require("./mutation-guard.cjs");
 const here = (f) => path.join(__dirname, f);
 
 // --- settled by the plan (decisions Aran accepted) ---
@@ -49,8 +50,10 @@ function buildLines(b, seen = new Set()) {
     const key = (pk.introCy || pk.cy) + "|" + pk.en;
     if (REPLAY_INTRO_FOR_REPEATED_PIECE || !seen.has(key)) out.push({ kind: "intro", text: pk.intro });
     seen.add(key);
-    out.push({ kind: "line", text: line(pk.en, pk.cy) }, { kind: "line", text: line(pk.en, pk.cy) });
-    for (let j = k - 1; j >= 1; j--) out.push({ kind: "line", text: line(p[j - 1].en, p[j - 1].cy) });
+    // a piece said on its own is said unmutated (Aran, cs #973: a mutation only with its trigger present): 'gofyn', not 'ofyn'
+    const alone = (x) => (n === 1 ? x.cy : standaloneCy(x));
+    out.push({ kind: "line", text: line(pk.en, alone(pk)) }, { kind: "line", text: line(pk.en, alone(pk)) });
+    for (let j = k - 1; j >= 1; j--) out.push({ kind: "line", text: line(p[j - 1].en, alone(p[j - 1])) });
     for (let j = 2; j <= k; j++) { const c = C(j); out.push({ kind: "line", text: line(c.en, c.cy) }); }
     if (k >= 2 && k < n) { const c = C(k); out.push({ kind: "line", text: line(c.en, c.cy) }); }
   }

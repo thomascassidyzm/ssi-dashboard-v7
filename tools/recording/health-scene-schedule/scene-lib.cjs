@@ -16,12 +16,14 @@
 //  - ZUT, cumulative: one English prompt -> one Welsh form (as introduced) across scene 1 .. this scene. A clash fails.
 //  - A build whose Welsh repeats an earlier build word for word (any scene) is a revisit (duplicateOf), not a rebuild.
 //  - Intros plain ("The Welsh for X is Y. Y.", plain-intros.cjs); a short gloss only for GLOSS keys, listed for Aran.
-//  - Standalone pieces unmutated: a piece met mutated carries introCy (its standalone form).
+//  - Standalone pieces unmutated: a piece met mutated carries introCy (its standalone form); MUTATED-STANDALONE
+//    (mutation-guard.cjs, cs #973) fails a piece or build that would be said alone opening on a mutation.
 //  - Every build must tile (pieces in order = the build) and sit inside its pod line's recast_text.
 "use strict";
 const fs = require("fs");
 const path = require("path");
 const { plainIntro } = require("./plain-intros.cjs");
+const { mutatedStandaloneErrors } = require("./mutation-guard.cjs");
 
 const here = (f) => path.join(__dirname, f);
 const welshOf = (p) => p.introCy || p.cy;
@@ -152,6 +154,10 @@ function scene(n, opts = {}) {
     const used = (k) => S.some((s) => s.builds.some((b) => b.pieces.some((p) => !p.revisitOf && !p.carriedFrom && keyOf(p) === k)));
     for (const k of Object.keys(EXACT_INTROS)) if (!used(k)) errs.push(`EXACT ${k} matches no new piece`);
     for (const k of Object.keys(GLOSS)) if (!used(k)) errs.push(`GLOSS ${k} matches no new piece`);
+    // MUTATED-STANDALONE (Aran, cs #973: a mutation only with its trigger in the same item): a piece said alone, or a
+    // build, may not open on a mutated word with no trigger. Give the piece its radical as introCy (P(..., introCy)).
+    const lexTexts = [...prior.flatMap(({ data }) => data.sentences), ...S].flatMap((s) => [s.cy, ...s.builds.flatMap((b) => b.pieces.flatMap((p) => [p.cy, p.introCy]))]);
+    errs.push(...mutatedStandaloneErrors(S, lexTexts.concat(podLines.lines.map((l) => l.recast_text || l.target_text))));
     if (errs.length) { const e = new Error(`scene ${n}:\n` + errs.join("\n")); e.errs = errs; throw e; }
 
     for (const s of S) for (const b of s.builds) for (const p of b.pieces) {
