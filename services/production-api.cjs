@@ -5938,6 +5938,7 @@ async function handleRecordingUpload(req, res) {
     // A failed archive write does NOT fail the take (retainAndProcessTake swallows
     // and logs it) — losing the upload because the archive PUT failed would be
     // worse than the problem being solved.
+    if (req.boothMarks) req.boothMarks('pre')
     logger.log(`[Upload] Retaining raw take + processing (mimeType: ${mimeType})...`)
     const take = await retainAndProcessTake({
       rawBuffer,
@@ -5981,6 +5982,7 @@ async function handleRecordingUpload(req, res) {
     // an UNCHECKED result logged and let through.
     const gateText = takeGateText(metadata, podContext)
     let roomMeasures = null
+    if (req.boothMarks) req.boothMarks('archive+master')
     let gateRefusal = await refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, rawBuffer, mimeType, device: provenance.recording_device || provenance.recordingDevice || null, logger, onMeasured: (m) => { roomMeasures = m } })
     // A CUT-OFF SOMEBODY HAS ALREADY HEARD AND ACCEPTED (cs #207·AI, Kai 16 Nov on the June angry-eyes
     // takes: "They mostly cut off at the end. I think you can use them for now"). Only the in-tray
@@ -6001,6 +6003,7 @@ async function handleRecordingUpload(req, res) {
     if (gateRefusal) {
       return res.status(gateRefusal.status).json(gateRefusal.body)
     }
+    if (req.boothMarks) req.boothMarks('gate')
     // A TAKE FAR BELOW THIS SPEAKER'S USUAL (cs #13·AO): saved, but flagged to the booth on this very
     // answer and to the owner's Watson. Booth takes only (req.recordistVoiceId). Never refuses.
     let qualityDrop = null
@@ -6011,6 +6014,7 @@ async function handleRecordingUpload(req, res) {
       })
     }
 
+    if (req.boothMarks) req.boothMarks('drift')
     // No speech-to-text on a human recording, ever (Tom, 2026-11-07,
     // r-2026-11-07-whisper-is-never-used-to-check). The gates above measure the take and refuse it
     // instantly; whether it says the right words is a person's ear.
@@ -6057,6 +6061,7 @@ async function handleRecordingUpload(req, res) {
       logger.log(`[Upload] course_audio ${uuid} repointed ${existingRow.s3_key} -> ${s3Key} (origin=human, revision ${swap.previousRevision} -> ${swap.revision})`)
     }
 
+    if (req.boothMarks) req.boothMarks('s3')
     // Pod mode: register the human take (course_audio upsert, origin='human',
     // role per kind — recon §1) and re-point the sentence's audio FK explicitly
     // (recon §2: the autolink trigger never touches listening_pod_sentences).

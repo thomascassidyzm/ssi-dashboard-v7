@@ -2525,9 +2525,13 @@ module.exports = function createRecordistRouter({
     let lockWaitMs = 0
     let logLine = '?'
     let advanceFields = null
+    // Where the time goes (cs #938): each mark is ms since the take arrived; 'parse' is the body
+    // arriving over the network, the rest are server steps. Logged on the [BoothTake] line.
+    const stageMarks = []
+    req.boothMarks = (name) => { stageMarks.push(`${name}:${Date.now() - tookStart}`) }
     if (typeof res.on === 'function') {
       res.on('finish', () => {
-        logger.log(`[BoothTake] ${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}`)
+        logger.log(`[BoothTake] ${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''}`)
       })
     }
     try {
@@ -2579,6 +2583,7 @@ module.exports = function createRecordistRouter({
       }
       if (!lineId) return res.status(400).json({ error: 'lineId required' })
       logLine = String(lineId)
+      req.boothMarks('parse')
 
       // Same line or same words, one at a time, whoever sent them (booth-upload-concurrency.cjs).
       const lockStart = Date.now()
@@ -2774,6 +2779,7 @@ module.exports = function createRecordistRouter({
         recordistVoiceId: recordist.voiceId,
         // which booth line this take is for: its script check reports back to that line (job #842)
         recordistLineId: lineId,
+        boothMarks: req.boothMarks,
         body: {
           audioData: audioBase64,
           mimeType,
