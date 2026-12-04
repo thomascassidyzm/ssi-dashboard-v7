@@ -79,3 +79,10 @@ SOUTH (cym_s_for_eng:health), cs #445·AO, Aran Y 2026-12-03 14:55Z — DONE 3 D
   GP Patient 98, Nyrs Rhys 2, Gwen 1), 235 rendered (Rhys 115, Gwen 116, GP Patient 4), 17,317 chars; all 14 reworded via
   pod.line.words, voice proven from the stored clip (f9000792e). Voices: Rhys + GP Patient Aran PRO, Gwen + Doctor Catrin's clone.
   Pod still visibility=held. OWED: South Drill re-cut (step 3 equivalent) after the next 03:30Z QA copy — not run.
+
+STATUS 4 Dec 2026 ~04:00Z (cs #497): STEP 3 RAN ON THE 4 DEC COPY (ssi_copy_20261204t033000z, built 03:40Z) AND WAS NOT WIRED - Drill re-cut NOT DONE.
+  Spot-check ok: SC02-F01-S01 knownAudioId d12df9e2-311a-40c4-b105-45723745a63a in whole-turns.mjs output. Both cutters ran (0 renders, 0 chars).
+  human-take-pieces.cjs cut only 154 of 376 turns (was 327): 202 turns "english_timings (0 timed words, N in text)" - the re-voiced English clips
+  have no stored word timings, so no cut. wire-staging.cjs would shrink cym_n_for_eng from 877 to 448 pieces and REFUSED (guard working);
+  --allow-shrink NOT used; nothing committed to ops/pod-drill, nothing wired, live Drill unchanged (old pieces still point at the old clips' cuts).
+  NEEDS A DECISION: get word timings for the re-voiced English clips (new timings pass or re-render with timings = spends chars, needs grant) before re-running.
