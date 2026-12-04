@@ -4,7 +4,8 @@
 // I propose only rebuilding the part of the clip we use rather than the whole of the raw audio".
 //
 // So the enhancer sees ONLY the phrase that processRecordingBuffer has already isolated (detectReadBounds +
-// atrim), never the raw take. The chain becomes: trim -> enhance -> highpass/limiter -> phone warmth EQ (#974)
+// atrim), never the raw take. The chain becomes: trim -> enhance -> match original phrase loudness
+// -> highpass/limiter -> phone warmth EQ (#974)
 // -> capped house loudness (#967). Enhance sits BEFORE the warmth EQ because the EQ was approved by ear on the
 // mastered sound; the enhancer re-synthesises the band the EQ shapes, so EQ-then-enhance would hand it a
 // coloured input and undo the colour.

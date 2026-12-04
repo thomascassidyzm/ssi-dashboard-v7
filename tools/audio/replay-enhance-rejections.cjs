@@ -2,7 +2,7 @@
 'use strict'
 // Offline replay of #14·AP's rejected previews. Reads saved evidence only: no API,
 // credentials, database or S3. Never applies a revision. Uses the real current chain.
-// node tools/audio/replay-enhance-rejections.cjs --from <batch-dir> --out <new-dir>
+// node tools/audio/replay-enhance-rejections.cjs --from <batch-dir> --out <new-dir> [--numbers 9,20]
 const fs = require('fs')
 const path = require('path')
 const crypto = require('crypto')
@@ -16,7 +16,10 @@ async function main() {
   const from = arg('from'), out = arg('out')
   if (!from || !out) throw new Error('--from and --out required')
   const previous = JSON.parse(fs.readFileSync(path.join(from, 'manifest.json'), 'utf8'))
-  const cohort = previous.samples.filter(t => t.enhance?.reason === 'quieter-at-safe-peak-cap')
+  const numbers = arg('numbers')?.split(',').map(Number)
+  const cohort = previous.samples.filter(t =>
+    (t.apply?.reason || t.enhance?.reason) === 'quieter-at-safe-peak-cap' &&
+    (!numbers || numbers.includes(t.number)))
   if (!cohort.length) throw new Error('No volume rejections in the saved manifest')
   // Refuse to overwrite an earlier run: each report describes exactly one source revision.
   fs.mkdirSync(out, { recursive: false })

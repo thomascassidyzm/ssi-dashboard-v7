@@ -1655,7 +1655,7 @@ async function processRecordingPass(inputBuffer, options = {}) {
     recordingDevice = null,
     // cs #9·AP: async (trimmedWav, enhancedWav) => meta. When given AND the read was found, the trimmed
     // phrase alone is enhanced and the rest of the chain masters the enhanced audio. Callers gate it with
-    // shared/post-trim-enhance.cjs shouldEnhance; absent (every live path today) the chain is unchanged.
+    // shared/post-trim-enhance.cjs enhancerForTake; absent, the chain is unchanged.
     enhanceTrimmed = null
   } = options;
   const { PHONE_EQ, isPhoneCapture } = require('./shared/phone-mastering.cjs');
