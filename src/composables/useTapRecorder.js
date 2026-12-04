@@ -108,7 +108,7 @@
 // independent of it, so a quiet meter never means lost audio).
 
 import { ref } from 'vue'
-import { chooseBoothMic, openedMicViolates, micChangeVerdict, classifyMic, realMicLabel, isIOSDevice } from '../views/recordist/mic-guard.js'
+import { chooseBoothMic, openedMicViolates, openedMicMatches, micChangeVerdict, classifyMic, realMicLabel, isIOSDevice } from '../views/recordist/mic-guard.js'
 
 function pickMime() {
   const opts = [
@@ -568,39 +568,47 @@ export function useTapRecorder() {
     const before = chooseBoothMic(await listDevices(), opts)
     let audio = audioFor(before ? before.kind : null)
     let s
-    try { s = await openStream(audio, before ? before.deviceId : deviceId) } catch (err) {
-      // A remembered mic that is no longer there: open what is, and let the check below decide.
-      if (!err || (err.name !== 'OverconstrainedError' && err.name !== 'NotFoundError') || !(before || deviceId)) throw err
-      s = await openStream(audio, null)
-    }
-    let opened = describeTrack(s.getAudioTracks()[0])
-    const list = await listDevices()
-    if (openedMicViolates(opened, list, { isIOS: ios })) {
-      const pick = chooseBoothMic(list, opts)
-      dropStream(s)
-      s = null
-      audio = audioFor(pick.kind)
-      try { s = await openStream(audio, pick.deviceId) } catch { /* said below */ }
-      opened = s ? describeTrack(s.getAudioTracks()[0]) : null
-      if (!s || openedMicViolates(opened, list, { isIOS: ios })) {
-        dropStream(s)
-        const e = new Error(`${realMicLabel(pick.label) || 'A plugged-in mic'} is connected, but the browser would not record from it, so nothing will be recorded on the computer's own mic instead. Unplug it, plug it back in, then tap Start again.`)
-        e.name = 'PluggedMicRefused'
+    let requestedId = before ? before.deviceId : deviceId
+    try {
+      try { s = await openStream(audio, requestedId) } catch (err) {
+        // Only a stale remembered ID, before labels are available, may bootstrap
+        // permission via the default. A known selected mic failing must stop here.
+        if (before || !requestedId || !['OverconstrainedError', 'NotFoundError'].includes(err?.name)) throw err
+        requestedId = null
+        s = await openStream(audio, null)
+      }
+      let opened = describeTrack(s.getAudioTracks()[0])
+      const list = await listDevices()
+      const pick = chooseBoothMic(list, opts) || before
+      let kind = classifyMic(opened?.label, { isIOS: ios })
+      const want = audioFor(pick ? pick.kind : kind)
+      // A permission-only stream is never the recording stream when we can name
+      // a physical device. Pin it by exact ID even if the default happened to be
+      // that mic, and verify again after the raw-profile reopen.
+      if ((pick && requestedId !== pick.deviceId) || !openedMicMatches(opened, pick)
+          || openedMicViolates(opened, list, { isIOS: ios })
+          || JSON.stringify(want) !== JSON.stringify(audio)) {
+        const exactId = pick?.deviceId || opened?.deviceId
+        if (exactId) {
+          dropStream(s)
+          s = null
+          s = await openStream(want, exactId)
+          opened = describeTrack(s.getAudioTracks()[0])
+        }
+      }
+      if (!openedMicMatches(opened, pick) || openedMicViolates(opened, list, { isIOS: ios })) {
+        const e = new Error(`The browser opened ${realMicLabel(opened?.label) || 'a different microphone'} instead of ${realMicLabel(pick?.label) || 'the selected microphone'}. Nothing was recorded. Check the microphone connection, choose it in the mic menu, then tap Start again.`)
+        e.name = 'SelectedMicRefused'
         throw e
       }
-    }
-    const kind = classifyMic(opened.label, { isIOS: ios })
-    // The mic really opened wants different processing from the one it was opened with (labels were
-    // not readable before permission, or the browser opened another input): open it again, same
-    // device, right constraints. Chrome does not reliably change echo cancellation on a live track.
-    const want = audioFor(kind)
-    if (JSON.stringify(want) !== JSON.stringify(audio) && opened.deviceId) {
+      kind = classifyMic(opened?.label, { isIOS: ios })
+      openedMic.value = { ...opened, label: realMicLabel(opened?.label), kind }
+      return { stream: s, kind }
+    } catch (err) {
       dropStream(s)
-      s = await openStream(want, opened.deviceId)
-      opened = describeTrack(s.getAudioTracks()[0])
+      openedMic.value = null
+      throw err
     }
-    openedMic.value = { ...opened, label: realMicLabel(opened.label), kind }
-    return { stream: s, kind }
   }
 
   async function onDeviceChange() {

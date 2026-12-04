@@ -2880,7 +2880,7 @@ function previousMicLabel() {
   return previousMicKey && previousMicKey.startsWith('label:') ? previousMicKey.slice(6) : null
 }
 async function openMic() {
-  await recorder.start(selectedDeviceId.value || null, captureProfile.value, {
+  await recorder.start(selectedDeviceId.value || rememberedMicDeviceId() || null, captureProfile.value, {
     preferredLabel: previousMicLabel(),
     profileForMic: (kind) => forcedProfileFor(boothClass, kind),
   })

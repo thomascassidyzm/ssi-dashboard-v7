@@ -32,17 +32,18 @@ import { resolveCaptureProfile } from '@/composables/useTapRecorder'
 // and batch (booth-cursor.js), and one test's cursor must not open the next test's Start.
 beforeEach(() => { if (typeof localStorage === 'undefined') return; for (const k of Object.keys(localStorage)) if (k.startsWith('recordist.cursor.')) localStorage.removeItem(k) })
 
-vi.mock('@/composables/useTapRecorder', async () => {
+vi.mock('@/composables/useTapRecorder', async (importOriginal) => {
   const { ref } = await import('vue')
   return {
     DEFAULT_CAPTURE_PROFILE: 'phone',
     // The real one, deliberately: what the room opens on IS this function's
     // answer, so mocking it out would leave the assertions below testing
     // nothing at all.
-    resolveCaptureProfile: (await import('@/composables/useTapRecorder')).resolveCaptureProfile,
+    resolveCaptureProfile: (await importOriginal()).resolveCaptureProfile,
     useTapRecorder: () => ({
       isRecording: ref(false), level: ref(0), clipping: ref(false), devices: ref([]),
       appliedSettings: ref({}), profile: ref('phone'), error: ref(null),
+      openedMic: ref(null), micTrip: ref(null), isOpen: () => false,
       lineHasSpeech: ref(false), quietMs: ref(0), meterTrusted: ref(true),
       inputPeak: ref(0), roomTone: ref(0),
       listDevices: vi.fn(), start: vi.fn(), beginLine: vi.fn(), endLine: vi.fn(),
@@ -50,7 +51,7 @@ vi.mock('@/composables/useTapRecorder', async () => {
     }),
   }
 })
-vi.mock('vue-router', () => ({ useRoute: () => ({ params: { voiceId: 'human_tom_zzz' } }), useRouter: () => ({ push: vi.fn() }) }))
+vi.mock('vue-router', async (importOriginal) => ({ ...(await importOriginal()), useRoute: () => ({ params: { voiceId: 'human_tom_zzz' } }), useRouter: () => ({ push: vi.fn() }) }))
 
 let RecordistRoom
 beforeEach(async () => {

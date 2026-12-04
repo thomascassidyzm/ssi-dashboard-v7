@@ -83,8 +83,19 @@ export function openedMicViolates(opened, devices, opts = {}) {
   const mics = realMics(devices, opts)
   if (!mics.some(m => m.kind === 'wired')) return false
   const byId = opened && opened.deviceId ? mics.find(m => m.deviceId === opened.deviceId) : null
-  const kind = byId ? byId.kind : classifyMic(opened && opened.label, opts)
+  // The track's own label wins over enumeration: a stale device list must not
+  // disguise a built-in track as the USB device we asked for.
+  const kind = opened && opened.label ? classifyMic(opened.label, opts) : byId ? byId.kind : 'unknown'
   return kind !== 'wired'
+}
+
+/** Verify the chosen physical input, not merely another mic in the same class. */
+export function openedMicMatches(opened, chosen) {
+  if (!opened) return false
+  if (!chosen) return true // no labelled device available yet
+  if (opened.deviceId) return opened.deviceId === chosen.deviceId
+  // Some browsers omit deviceId in settings. Require the exact real label then.
+  return !!realMicLabel(opened.label) && realMicLabel(opened.label) === realMicLabel(chosen.label)
 }
 
 /**
