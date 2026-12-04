@@ -144,7 +144,11 @@ export const CAPTURE_PROFILES = {
   // and no echo canceller colouring the tone (and on WebKit, echo cancellation
   // true would swap in the voice unit and resample it). Everything off is the
   // dry capture the server then masters.
-  pro: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
+  // EXCEPT NOISE SUPPRESSION, ON (cs #938, 4 Dec 2026): raw USB mics on laptops (Tom's NEOM, Aran's
+  // Snowball) carry steady broadband hiss ~12 dB above the October floor, and house mastering is
+  // gain-only to -16 LUFS, so it lifts that hiss with the voice. NS cleans it at capture; echo cancel
+  // and auto gain stay off (ec1 cost Aran ~14 dB, cs #415).
+  pro: { echoCancellation: false, noiseSuppression: true, autoGainControl: false },
   // Apple's voice chain (VoiceProcessingIO): echo cancel, noise suppression,
   // and the gain staging that makes a phone at reading distance land at a
   // usable level. What a voice note effectively gets.
