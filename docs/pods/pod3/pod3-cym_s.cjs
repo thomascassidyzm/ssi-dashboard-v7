@@ -1,12 +1,12 @@
 // Pod 3 listening models, South Welsh (cym_s) — Aran's English source (pod3-english-source-2026-12-01.md)
-// translated by cs #378 on 2026-12-01. STATUS: DRAFT awaiting Aran's marks (review page "Pod 3 South Welsh — accept = keep").
+// translated by cs #378 on 2026-12-01. STATUS: APPROVED by Aran 2026-12-04 13:00Z after reading /d/fa75f8eb ("the pod3 Welsh looks fine"); further fixes come through booth flags while recording (cs #947·AO).
 // Phase 2 of #378 applies his marks here and the pod-3 writer reads this file. English is the source verbatim except that
 // speaker names are Welsh (Aran 2026-12-01: first-language speakers carry common Welsh names); english_source keeps the original line.
 'use strict'
 module.exports = {
  "course": "cym_s_for_eng",
  "target_lang": "cym_s",
- "status": "draft-awaiting-aran",
+ "status": "approved-aran-2026-12-04",
  "names": {
   "Laura": "Lowri",
   "David": "Dafydd",
