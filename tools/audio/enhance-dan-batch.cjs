@@ -28,11 +28,16 @@ function uploadBody(t, raw) {
       recorded_by: AGENT, recording_device: t.recordingDevice } }
 }
 function clipsFor(manifest, out) {
-  return manifest.samples.flatMap(t => [
-    { label: `${t.number}. ${t.text} — previous master`, file: path.join(out, `${t.number}-before.mp3`) },
-    { label: `${t.number}. ${t.text} — ${t.apply?.action === 'applied' ? 'rebuilt, live' : t.enhance.applied && t.apply?.action !== 'retained' ? 'rebuilt preview' : 'original retained (peak protection)'}`,
-      file: path.join(out, `${t.number}-${t.apply?.action === 'applied' ? 'live' : !t.enhance.applied || t.apply?.action === 'retained' ? 'before' : 'selected'}.mp3`) }
-  ])
+  return manifest.samples.flatMap(t => {
+    const retained = !t.enhance.applied || t.apply?.action === 'retained'
+    if (retained) return [{ label: `${t.number}. ${t.text} — original retained (${t.metadata?.filters?.trimFoundRead === false ? 'no isolated read' : 'volume protection'})`, file: path.join(out, `${t.number}-before.mp3`) }]
+    const applied = t.apply?.action === 'applied'
+    return [
+      { label: `${t.number}. ${t.text} — previous master`, file: path.join(out, `${t.number}-before.mp3`) },
+      { label: `${t.number}. ${t.text} — ${applied ? 'rebuilt, live' : 'rebuilt preview'}`,
+        file: path.join(out, `${t.number}-${applied ? 'live' : 'selected'}.mp3`) }
+    ]
+  })
 }
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(`--${n}`); return i < 0 ? d : process.argv[i + 1] }
@@ -118,8 +123,8 @@ async function main() {
     retained: manifest.samples.filter(t => !t.enhance.applied || t.apply?.action === 'retained').length,
     applied: manifest.samples.filter(t => t.apply?.action === 'applied').length }
   save()
-  fs.writeFileSync(path.join(out, 'listening.json'), JSON.stringify({ title: 'Dan: first 20 phone takes through the protected rebuild',
-    intro: `${manifest.summary.considered} takes from 29 November. ${manifest.summary.applied} rebuilt revisions filed; ${manifest.summary.retained} originals retained because the rebuilt version could not match the plain master’s volume within 0.5 dB under the existing peak cap. Each previous master is followed by the result. These are the actual MP3s, with no listening-only gain adjustment.`,
+  fs.writeFileSync(path.join(out, 'listening.json'), JSON.stringify({ title: `Dan: first ${manifest.samples.length} phone takes through the protected rebuild`,
+    intro: `${manifest.summary.considered} takes from 29 November. ${manifest.summary.applied} rebuilt revisions filed; ${manifest.summary.retained} originals retained where reconstruction failed the volume check or no read could be isolated. A rebuilt revision must match both the previous live master and today’s plain master within 0.5 dB under the existing peak cap. Rebuilt takes have a before/after pair; retained takes have one player. These are the actual MP3s, with no listening-only gain adjustment.`,
     clips: clipsFor(manifest, out) }, null, 2) + '\n')
   console.log(JSON.stringify(manifest.summary))
 }

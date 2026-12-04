@@ -30,7 +30,8 @@ describe('revision-aware Dan batch', () => {
     ]
     const clips = clipsFor({ samples }, '/evidence')
     expect(clips[1].file).toBe('/evidence/1-live.mp3')
-    expect(clips[3].file).toBe('/evidence/2-before.mp3')
-    expect(clips[5].file).toBe('/evidence/3-before.mp3')
+    expect(clips[2].file).toBe('/evidence/2-before.mp3')
+    expect(clips[3].file).toBe('/evidence/3-before.mp3')
+    expect(clips).toHaveLength(4)
   })
 })
