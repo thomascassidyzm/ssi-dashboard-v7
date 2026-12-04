@@ -468,6 +468,11 @@ function linesForVoice(language, recordist) {
 async function voicesForEmail(db, email) {
   const norm = String(email || '').trim().toLowerCase()
   if (!norm) return []
+  // ONE READ PER TABLE PER CALL (cs #910·AO): every candidate voice used to re-read the policy
+  // table and the whole course list (voice_config included) one after another, so a login holding
+  // several voices waited several full round-trips before the navbar could show its Recording
+  // link. A per-call cache (memoRead) lives exactly as long as this call — never a stale row later.
+  const cache = new Map()
 
   /** voiceId (as written) → { login, policy, podCast: Set<courseCode> } */
   const candidates = new Map()
@@ -484,7 +489,7 @@ async function voicesForEmail(db, email) {
   for (const row of rows || []) if (row.voice_id) tag(row.voice_id).login = true
 
   // 2. every policy voice that names this person.
-  for (const policy of await loadPolicies(db)) {
+  for (const policy of await loadPolicies(db, { cache })) {
     const voices = policy.voices || {}
     for (const slot of Object.keys(voices)) {
       const entry = voices[slot] || {}
@@ -504,7 +509,8 @@ async function voicesForEmail(db, email) {
   //    COURSES ONLY (castCourses), exactly as the link (/r/:voiceId) does:
   //    the two doors cannot disagree. Tagged with the course, because that
   //    is the only course this entry speaks for.
-  const { data: courses, error: cErr } = await db.from('courses').select('course_code, voice_config')
+  const { data: courses, error: cErr } = await memoRead(cache, 'courses:voiceConfig',
+    () => db.from('courses').select('course_code, voice_config'))
   if (cErr) throw new Error(`course list failed: ${cErr.message}`)
   for (const c of courses || []) {
     const podCast = c.voice_config && c.voice_config.podCast
@@ -516,8 +522,10 @@ async function voicesForEmail(db, email) {
 
   const out = []
   const byVoice = new Map()
-  for (const [voiceId, via] of candidates) {
-    const recordist = await resolveRecordist(db, voiceId)
+  const entries = [...candidates]
+  const resolved = await Promise.all(entries.map(([voiceId]) => resolveRecordist(db, voiceId, { cache })))
+  for (const [i, [, via]] of entries.entries()) {
+    const recordist = resolved[i]
     if (!recordist) continue
     // An alias spelling and its canonical voice are ONE voice: merge the tags.
     let held = byVoice.get(recordist.voiceId)
