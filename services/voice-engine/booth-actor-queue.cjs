@@ -60,6 +60,8 @@ const ACTOR_QUEUES = {
     // that clip in place. The step empties itself as he reads them (the take clears the want).
     { key: 'pinned', title: 'Record these first', courseCode: 'cym_s_for_eng', kind: 'pinned' },
     { key: 'pod-1', title: 'Pod 1', courseCode: 'cym_s_for_eng', pod: 'pod-1' },
+    // Pod 3 South (cs #947·AO, Aran 2026-12-04): declared cast in pod-declared-cast.cjs, so his/her lines only.
+    { key: 'pod-3', title: 'Pod 3', courseCode: 'cym_s_for_eng', pod: 'pod-3' },
     // Kai, 2026-11-23 (cs #907): one live Southern practice phrase whose male slot is empty, named in
     // booth-wanted-phrases.cjs. A one-line step; it disappears from his queue once his take fills the slot.
     { key: 'wanted', title: 'One phrase for the live course', courseCode: 'cym_s_for_eng', kind: 'wantedphrase' },
@@ -79,6 +81,8 @@ const ACTOR_QUEUES = {
     // pinned by booth-wanted-phrases PINNED_PHRASE_LINES; her take fills her target2 slot (recordPhraseTake).
     { key: 'pinned-sv2', title: 'Record these first', courseCode: 'cym_sv2_for_eng', kind: 'pinned' },
     { key: 'pod-1', title: 'Pod 1', courseCode: 'cym_s_for_eng', pod: 'pod-1' },
+    // Pod 3 South (cs #947·AO, Aran 2026-12-04): declared cast in pod-declared-cast.cjs, so his/her lines only.
+    { key: 'pod-3', title: 'Pod 3', courseCode: 'cym_s_for_eng', pod: 'pod-3' },
     { key: 'sv2-seeds', title: 'New course: seed sentences', courseCode: 'cym_sv2_for_eng', kind: 'seed' },
     { key: 'sv2-legos', title: 'New course: LEGOs', courseCode: 'cym_sv2_for_eng', kind: 'lego' },
     { key: 'sv2-phrases', title: 'New course: practice phrases', courseCode: 'cym_sv2_for_eng', kind: 'phrase' },
