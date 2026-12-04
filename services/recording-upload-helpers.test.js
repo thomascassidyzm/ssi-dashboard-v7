@@ -358,6 +358,20 @@ describe('retainAndProcessTake', () => {
     expect(out.processedBuffer.toString()).toBe('MASTERED')
   })
 
+  it('passes the per-take capture record into mastering after retaining the raw', async () => {
+    const t = makeTake()
+    const recordingDevice = 'iPhone Microphone · capture:phone · class:phone'
+    let received
+    const process = t.args.processRecording
+    t.args.processRecording = async (buffer, options) => {
+      received = options.recordingDevice
+      return process(buffer, options)
+    }
+    await retainAndProcessTake({ ...t.args, recordingDevice })
+    expect(received).toBe(recordingDevice)
+    expect(t.calls.map(c => c.step)).toEqual(['retainRaw', 'process'])
+  })
+
   it('archives the bytes UNTOUCHED — the buffer handed to S3 is the one the client sent', async () => {
     let archived = null
     const t = makeTake({ retainRaw: async ({ buffer }) => { archived = buffer } })

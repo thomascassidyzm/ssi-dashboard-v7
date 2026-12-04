@@ -1641,8 +1641,11 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
     normalize = true,
     targetLUFS = -16,
     // 'natural' (everything else) or 'gapped' (the minimal phrase set).
-    readStyle = 'natural'
+    readStyle = 'natural',
+    recordingDevice = null
   } = options;
+  const { PHONE_EQ, isPhoneCapture } = require('./shared/phone-mastering.cjs');
+  const phoneEq = isPhoneCapture(recordingDevice) ? PHONE_EQ : null;
   const gapped = readStyle === 'gapped';
 
   // Check FFmpeg
@@ -1817,6 +1820,10 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
     // 3. Gentle limiter to catch any peaks
     filters.push('alimiter=limit=0.95:attack=5:release=50');
 
+    // Approved phone colour, before loudness AND the #967 true-peak measurement,
+    // so the gain ceiling accounts for the EQ's boost. Other captures are unchanged.
+    if (phoneEq) filters.push(phoneEq);
+
     const filterChain = filters.join(',');
 
     // 4. Loudness — the SAME closed loop, and the same target, as every other
@@ -1830,8 +1837,8 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
     // goes through, so a human take and the clip beside it were never levelled
     // the same way. masterToHouseLoudness measures the render and corrects the
     // gain until it is inside ±0.5 dB — or, on a peaky take, stops at
-    // humanTakeMaxGainDb (cs #967) rather than squash the read to get there. Gain only — no compressor, no EQ, no
-    // tilt: Tom's 2026-08-24 ruling on the >500 Hz lift is permanent.
+    // humanTakeMaxGainDb (cs #967) rather than squash the read to get there. The
+    // loudness stage remains gain-only; phone EQ is applied once above (cs #974).
     //
     // The trim/highpass/limiter chain now renders to WAV and the loudness stage
     // writes the MP3, so the take is still lame-encoded EXACTLY ONCE at the same
@@ -1839,7 +1846,9 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
     const shapedPath = normalize ? path.join(tempDir, `shaped_${tempId}.wav`) : outputPath;
     if (normalize) {
       await execAsync(
-        `ffmpeg -y -hide_banner -loglevel error -i "${inputPath}" -filter:a "${filterChain}" -ac 1 -ar 44100 "${shapedPath}"`
+        // Float preserves EQ peaks above 0 dBFS until #967 measures and reduces
+        // the gain; integer PCM would clip them before the limiter could act.
+        `ffmpeg -y -hide_banner -loglevel error -i "${inputPath}" -filter:a "${filterChain}" -ac 1 -ar 44100 ${phoneEq ? '-c:a pcm_f32le ' : ''}"${shapedPath}"`
       );
       shapedTruePeak = await measureTruePeak(shapedPath);
       humanMaxGainDb = humanTakeMaxGainDb(shapedTruePeak);
@@ -1918,6 +1927,8 @@ async function processRecordingBuffer(inputBuffer, options = {}) {
           trimTailMarginSec: achievedTailSec,
           trimFoundRead: trimSilence ? trimBounds !== null : null,
           normalize,
+          masteringPreset: phoneEq ? 'phone-warm-v1' : null,
+          equalization: phoneEq,
           targetLUFS,
           highpassHz: 80
         }

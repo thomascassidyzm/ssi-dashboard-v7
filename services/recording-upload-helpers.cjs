@@ -258,6 +258,7 @@ async function retainAndProcessTake({
   // data, and the processor must not treat a short word as a click. Passed
   // straight through — this helper makes no decision about it.
   readStyle = 'natural',
+  recordingDevice = null,
   logger = console
 }) {
   const { inputFormat, extension, contentType } = resolveRawFormat(mimeType)
@@ -281,7 +282,8 @@ async function retainAndProcessTake({
     trimSilence: true,
     normalize: true,
     targetLUFS: -16,
-    readStyle
+    readStyle,
+    recordingDevice
   })
 
   // 3. The two pre-existing refusals, unchanged and still before the mastered PUT.

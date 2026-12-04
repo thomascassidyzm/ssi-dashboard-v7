@@ -5972,6 +5972,7 @@ async function handleRecordingUpload(req, res) {
       }),
       // A GAPPED take is protected in the middle (readStyleForTake, recording-upload-helpers.cjs).
       readStyle: readStyleForTake(metadata),
+      recordingDevice: provenance.recording_device || provenance.recordingDevice || null,
       processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, options)
     })
 
