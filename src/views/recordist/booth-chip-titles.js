@@ -35,6 +35,9 @@ export const BOOTH_POD_TITLES = {
   'cym_s_for_eng/health': { title: 'Health pod', dialect: 'South' },
   // Pod 2 North on Aran's and Catrin's Welsh booths (job #387·AN).
   'cym_n_for_eng/pod-2': { title: 'Pod 2', dialect: 'North' },
+  // Pod 3 on Aran's and Catrin's (North) and Dan's and Eleri's (South) Welsh booths (cs #947·AO).
+  'cym_n_for_eng/pod-3': { title: 'Pod 3', dialect: 'North' },
+  'cym_s_for_eng/pod-3': { title: 'Pod 3', dialect: 'South' },
 }
 
 // Pods named by slug alone, whichever course holds them (no dialect to add).

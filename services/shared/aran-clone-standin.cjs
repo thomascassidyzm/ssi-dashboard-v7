@@ -210,7 +210,8 @@ const CATRIN_ENGLISH_CLONE = 'cartesia_130629d3-320c-441b-85a7-cecbd8ad8987' // 
 // Pod 2 North (job #387·AN, Aran 2026-12-01 brief): the same pair, the same rule — character sex decides, a same-sex take replaces.
 // South health (cs #445·AO, Aran 2026-12-03 14:55Z "Y": "give the SOUTH health pod English side the same clone voices as North"):
 // the same pair by the character's sex; its English cast (pod.cast.set, event 6a001b35) names Aran's / Catrin's English booth voices.
-const POD_STANDIN_PODS = Object.freeze(['cym_n_for_eng:health', 'cym_n_for_eng:pod-2', 'cym_s_for_eng:health'])
+// Pod 3 North + South (cs #947·AO, Aran's 2026-12-04 brief; Catrin's clone for women's English, Aran YES 12-02): the same pair, the same rule.
+const POD_STANDIN_PODS = Object.freeze(['cym_n_for_eng:health', 'cym_n_for_eng:pod-2', 'cym_s_for_eng:health', 'cym_n_for_eng:pod-3', 'cym_s_for_eng:pod-3'])
 const POD_STANDIN_RULING = 'Aran 2026-12-01 Y ("Fill the health English with the clones now (Catrin\'s for Siân, yours for the rest)"), job #334·AN; pair = Aran PRO + Catrin clone (Tom, human-voice-courses.cjs)'
 const POD_STANDIN_VOICE = Object.freeze({ m: STANDIN_VOICE, f: CATRIN_ENGLISH_CLONE })
 

@@ -1235,7 +1235,8 @@ const POD_SECTIONS = {
 // Pods whose Welsh card is headed scene by scene and names scene + speaker on each line (job #348·AN).
 // Pod 2 North (job #387·AN) the same way: "POD 2 · SCENE 4", "Pod 2 · scene 4 · Newsreader".
 // The North health pod too (cs #851): it is the 'Health pod' section of each North voice's Health card.
-const SCENE_SECTION_PODS = new Set(['cym_s_for_eng/health', 'cym_n_for_eng/health', 'cym_n_for_eng/pod-2'])
+// Pod 3 North + South (cs #947·AO) the same way.
+const SCENE_SECTION_PODS = new Set(['cym_s_for_eng/health', 'cym_n_for_eng/health', 'cym_n_for_eng/pod-2', 'cym_n_for_eng/pod-3', 'cym_s_for_eng/pod-3'])
 function podSectionFor(row) {
   // The booth's own pod names (Aran, 2026-10-13) win over every other heading,
   // so the section reads the same as its nav chip. Display only.
@@ -1388,7 +1389,7 @@ const handedOnNotes = computed(() => handedOn.value
 // so the map's headings and the stage's own words cannot drift apart.
 // THE NAME OF A POD ENGLISH CARD that is not Pod 1 (job #330·AN): the health pod is "Health pod English" (Aran's
 // words); any later pod is named by its own title.
-const PODKNOWN_TITLES = { health: 'Health pod English', 'pod-2': 'Pod 2 English' }
+const PODKNOWN_TITLES = { health: 'Health pod English', 'pod-2': 'Pod 2 English', 'pod-3': 'Pod 3 English' }
 function podKnownTitle(podSlug, podTitle) {
   return PODKNOWN_TITLES[podSlug] || `${podTitle || 'Pod'} English`
 }

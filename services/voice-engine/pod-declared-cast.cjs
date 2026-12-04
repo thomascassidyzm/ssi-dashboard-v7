@@ -41,6 +41,17 @@ const DECLARED_POD_CASTS = {
     Anna: 'f', Beth: 'f', Newsreader: 'f', Villager: 'f', Councillor: 'f', Resident: 'f',
     James: 'm', Presenter: 'm', Forecaster: 'm', Reporter: 'm', 'Shop Owner': 'm', Narrator: 'm',
   },
+  // POD 3, NORTH AND SOUTH (cs #947·AO): ten two-person scenes, one woman and one man in each (Aran's English source
+  // 2026-12-01, Welsh names by #378·AN; Sam became Huw). Text approved by Aran 2026-12-04 13:00Z. f → Catrin, m → Aran on
+  // North; f → Eleri, m → Dan on South (the course dialect decides). Anna and James keep their names and their Pod 1 cast.
+  'cym_n_for_eng:pod-3': {
+    Lowri: 'f', Nia: 'f', Heledd: 'f', Elin: 'f', Cerys: 'f', Mared: 'f', Gwen: 'f', Anna: 'f', Sioned: 'f', Mair: 'f',
+    Dafydd: 'm', Gareth: 'm', Huw: 'm', Rhys: 'm', Ifan: 'm', Owain: 'm', Meirion: 'm', James: 'm', Dewi: 'm', Iwan: 'm',
+  },
+  'cym_s_for_eng:pod-3': {
+    Lowri: 'f', Nia: 'f', Heledd: 'f', Elin: 'f', Cerys: 'f', Mared: 'f', Gwen: 'f', Anna: 'f', Sioned: 'f', Mair: 'f',
+    Dafydd: 'm', Gareth: 'm', Huw: 'm', Rhys: 'm', Ifan: 'm', Owain: 'm', Meirion: 'm', James: 'm', Dewi: 'm', Iwan: 'm',
+  },
   // THE HEALTH PODS, RECAST (cs #864·AN). Aran, 2026-12-02: "Let's make the nurse a man, and the doctor a woman - that's
   // less stereotyped", then "Y" to "Make the patient Wil a woman too (Gwen Hughes), with the nurse Nyrs Rhys?". So scenes
   // 1-12 are Nyrs Rhys (m) and Gwen Hughes (f), scenes 13-23 the Doctor (f) and the GP Patient (m): one man and one woman
