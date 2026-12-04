@@ -142,7 +142,12 @@ function createSavedQueues({ dir = defaultDir(), logger = console, now = () => D
     return out
   }
 
-  return { save, loadAll, flush }
+  /** Is there a copy on disk for this voice? (cs #956·AO: such a reader waits for the load, never builds cold.) */
+  function has(key) {
+    try { return fs.existsSync(fileOf(dir, key)) } catch { return false }
+  }
+
+  return { save, loadAll, flush, has }
 }
 
 module.exports = { createSavedQueues, toSaved, fromSaved, KEEP_MS }

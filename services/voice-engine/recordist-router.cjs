@@ -582,7 +582,12 @@ module.exports = function createRecordistRouter({
     const t0 = Date.now()
     if (savedLoad) {
       let timer
-      await Promise.race([savedLoad, new Promise((r) => { timer = setTimeout(r, SAVED_LOAD_WAIT_MS) })])
+      // A voice WITH a copy on disk waits for the whole load (cs #956·AO): the load was measured at
+      // 3.2 s on 2026-12-04, past the 3 s cap, and a reader that gave up built cold (2.5-28 s). The
+      // longer cap is only a safety net; a voice with no copy keeps the short wait.
+      const hasCopy = !!(savedBoothQueues && savedBoothQueues.has && savedBoothQueues.has(voiceIdParam))
+      const waitMs = hasCopy ? SAVED_LOAD_WAIT_WITH_COPY_MS : SAVED_LOAD_WAIT_MS
+      await Promise.race([savedLoad, new Promise((r) => { timer = setTimeout(r, waitMs) })])
       clearTimeout(timer)
     }
     const savedWaitMs = Date.now() - t0
@@ -651,6 +656,7 @@ module.exports = function createRecordistRouter({
   // waits for this, at most SAVED_LOAD_WAIT_MS, before it asks the cache.
   let savedLoad = null
   const SAVED_LOAD_WAIT_MS = 3000
+  const SAVED_LOAD_WAIT_WITH_COPY_MS = 20_000
   if (savedBoothQueues) {
     const t0 = Date.now()
     savedLoad = savedBoothQueues.loadAll().then((saved) => {
