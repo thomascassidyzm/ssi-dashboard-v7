@@ -86,19 +86,26 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
   async function get(key, build, { allowStale = false } = {}) {
     const hit = entries.get(key)
     const t = now()
-    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at }
+    // `how` says which of the paths below answered (cs #956·AO, the booth lines log): fresh, stale
+    // (served at once, rebuild behind it), joined (waited on a build already running) or built
+    // (waited on a build this call started — the cold read a reader sees as "Getting your lines").
+    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at, how: 'fresh' }
     if (hit && hit.value && allowStale && t - hit.at < (hit.saved ? savedStaleMs : staleMs)) {
       if (!hit.building) start(key, build).promise.catch(() => {})
-      return { value: hit.value, fresh: false, ageMs: t - hit.at, saved: !!hit.saved }
+      return { value: hit.value, fresh: false, ageMs: t - hit.at, saved: !!hit.saved, how: hit.saved ? 'stale-saved' : 'stale' }
     }
     // A fresh caller never joins a build that a write has overtaken (dirtyOnArrival): it would be
     // handed counts missing the take it just made. It starts its own; the old one is not stored.
     // Nor does a PERSON join a background build (the boot warm runs from a timer, so the database
     // governor holds its reads back: cs #409·AO measured 121 s for one voice's warm just after a
     // restart) — `inHuman` is the db load gate's reading of the request context.
-    const entry = hit && hit.building && !hit.dirtyOnArrival && (hit.human || !inHuman()) ? hit : start(key, build)
+    const joined = !!(hit && hit.building && !hit.dirtyOnArrival && (hit.human || !inHuman()))
+    // Why it was not served from what was held, for the log: nothing held, held but too old for
+    // this caller, or a fresh-only caller.
+    const missed = !hit || !hit.value ? 'none' : (allowStale ? `too-old:${t - hit.at}` : 'fresh-only')
+    const entry = joined ? hit : start(key, build)
     const value = await entry.promise
-    return { value, fresh: true, ageMs: 0 }
+    return { value, fresh: true, ageMs: 0, how: joined ? 'joined' : 'built', missed }
   }
 
   /**
@@ -110,7 +117,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
   function peekFresh(key) {
     const hit = entries.get(key)
     const t = now()
-    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at }
+    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at, how: 'fresh' }
     return null
   }
 

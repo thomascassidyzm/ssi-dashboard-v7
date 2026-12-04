@@ -579,11 +579,13 @@ module.exports = function createRecordistRouter({
   })
   /** {value: {recordist, queue, setupRow}, fresh, ageMs}, or null for an unknown voice. */
   async function homeQueueFor(voiceIdParam, { allowStale = false } = {}) {
+    const t0 = Date.now()
     if (savedLoad) {
       let timer
       await Promise.race([savedLoad, new Promise((r) => { timer = setTimeout(r, SAVED_LOAD_WAIT_MS) })])
       clearTimeout(timer)
     }
+    const savedWaitMs = Date.now() - t0
     const got = await boothQueue.get(voiceIdParam, async () => {
       const recordist = await resolveRecordist(db(), voiceIdParam, {})
       if (!recordist) return null
@@ -600,7 +602,26 @@ module.exports = function createRecordistRouter({
       return value
     }, { allowStale })
     if (!got.value) { boothQueue.invalidateVoice(voiceIdParam); return null }
+    got.savedWaitMs = savedWaitMs
+    got.cacheMs = Date.now() - t0 - savedWaitMs
     return got
+  }
+
+  // THE BOOTH LINES LOG (cs #956·AO): one line per read the booth's "Getting your lines…" waits on,
+  // so a slow one is caught in the act — when, which voice and language, how the cache answered
+  // (fresh / stale / stale-saved / joined / built / none = not a cached read), why a cached copy was
+  // not used (missed), how long the saved-copy load and the cache took, and the whole route.
+  const bootAt = Date.now()
+  function logLines(route, voiceId, got, t0, extra = '') {
+    const ms = Date.now() - t0
+    const lang = got && got.value && got.value.recordist ? got.value.recordist.language : '-'
+    const how = got ? (got.how || '?') : 'none'
+    const parts = [`[BoothLines] ${new Date().toISOString()} route=${route} voice=${voiceId} lang=${lang} cache=${how}`]
+    if (got && got.missed) parts.push(`missed=${got.missed}`)
+    if (got) parts.push(`ageMs=${got.ageMs || 0} savedWaitMs=${got.savedWaitMs || 0} cacheMs=${got.cacheMs || 0}`)
+    if (extra) parts.push(extra)
+    parts.push(`ms=${ms} upS=${Math.round((Date.now() - bootAt) / 1000)}`)
+    ;(ms >= 1500 ? logger.warn : logger.info).call(logger, parts.join(' '))
   }
 
   // THE RE-RECORD LIST (Aran, 2026-10-15, job #788), built once per cached queue: the skips and
@@ -706,11 +727,14 @@ module.exports = function createRecordistRouter({
   // Read-only and not an arrival: it is fetched beside /summary, which already counts one.
   router.get('/voice/:voiceId/rerecord', async (req, res) => {
     try {
+      const t0 = Date.now()
       const pack = await resolveAnyPack(req.params.voiceId)
       if (pack) return res.json({ voiceId: req.params.voiceId, total: 0, items: [], recordedAlso: [] })
       const cached = await homeQueueFor(req.params.voiceId, { allowStale: true })
       if (!cached) return res.status(404).json({ error: `No recording voice ${req.params.voiceId}.` })
+      const tl = Date.now()
       const list = await rerecordListFor(cached.value)
+      logLines('rerecord', req.params.voiceId, cached, t0, `listMs=${Date.now() - tl}`)
       res.json({
         voiceId: cached.value.recordist.voiceId,
         fresh: cached.fresh,
@@ -735,6 +759,7 @@ module.exports = function createRecordistRouter({
   const lastHomeTracks = new Map()
   router.get('/voice/:voiceId/summary', async (req, res) => {
     try {
+      const t0 = Date.now()
       const pack = await resolveAnyPack(req.params.voiceId)
       if (pack) return res.json({ home: false, reason: 'pack' })
       // FROM THE VOICE'S QUEUE CACHE (job #378): a stale entry is served at once and
@@ -760,6 +785,7 @@ module.exports = function createRecordistRouter({
       let tracks = boothHome.buildHomeTracks(queue.lines, queue.phrases, queue.phraseBatches)
       if (partial.length) tracks = boothHome.withLastKnownSections(tracks, partial, lastHomeTracks.get(recordist.voiceId))
       else lastHomeTracks.set(recordist.voiceId, tracks)
+      logLines('summary', req.params.voiceId, cached, t0)
       res.json({
         home: true,
         fresh: cached.fresh,
@@ -788,6 +814,7 @@ module.exports = function createRecordistRouter({
 
   router.get('/voice/:voiceId', async (req, res) => {
     try {
+      const tRoute = Date.now()
       // A BACKGROUND PRELOAD OF THE NEXT BATCH (cs #299, Catrin: Done then Next batch waited 17.3 s,
       // over a minute under load). The booth asks for the batch after the one on screen with
       // ?preload=1 while she reads, and shows it the moment she presses Next batch. Answered ONLY
@@ -837,9 +864,12 @@ module.exports = function createRecordistRouter({
       const fromCache = !!(cachedHome && cachedHome.value.recordist.voiceId === recordist.voiceId)
       if (fromCache && !preload) noteBoothVoice(recordist.voiceId)
       if (preload && !fromCache) return res.status(204).end() // never a build behind a preload
+      const tBuild = Date.now()
       const builtQueue = fromCache
         ? cachedHome.value.queue
         : await buildQueue(db(), recordist, { includeRecorded, quarryMaxSeed })
+      const linesLog = () => logLines(preload ? 'preload' : 'batch', req.params.voiceId, fromCache ? cachedHome : { value: { recordist }, how: 'none' }, tRoute,
+        `track=${req.query.track || '-'} batch=${req.query.batch || '-'} fresh=${wantFresh ? 1 : 0}${fromCache ? '' : ` buildMs=${Date.now() - tBuild}`}`)
       // AN ACTOR WITH A CONTROLLED QUEUE (Kai and Aran, 2026-10-16, job #247): every read of this
       // booth is cut to the steps we put in it, in our order (booth-actor-queue.cjs). Nothing
       // outside it is drawn, counted or offered. Any other voice: the queue as built.
@@ -947,6 +977,7 @@ module.exports = function createRecordistRouter({
           logger.warn(`[booth] next pod not worked out for ${recordist.voiceId}: ${err.message}`)
         }
       }
+      linesLog()
       res.json({
         // Present while the full script is locked behind the setup check; the
         // booth swaps Start for a card that opens it. Absent once approved.
