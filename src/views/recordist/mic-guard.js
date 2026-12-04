@@ -145,6 +145,16 @@ export function forcedProfileFor(deviceClass, micKind = null) {
   return null
 }
 
+// NS ON vs OFF A/B TEST SLOT (cs #955): `?ns=off` on Tom's test voice in a zzz_ test course opens a
+// plugged-in mic fully dry (the 'dry' profile: EC, NS and AGC all off) instead of 'pro' (NS on). Every
+// other voice, course and mic ignores it, so the live booth default is unchanged. The take's provenance
+// "got:" part and the on-screen "raw" words prove which one was really recorded. Pure.
+export function nsTestProfile({ ns, voiceId, course } = {}, micKind = null) {
+  if (String(ns || '').toLowerCase() !== 'off') return null
+  if (!/^human_tom/.test(String(voiceId || '')) || !/^zzz_/.test(String(course || ''))) return null
+  return micKind === 'wired' ? 'dry' : null
+}
+
 // WHAT THE MIC IS DOING, IN WORDS (cs #463·AO): the recording screen names the mic and says whether
 // the browser is processing it, from the track's own getSettings() answer (the same facts the take's
 // provenance "got:" part records). Null when nothing has been opened yet. Pure.

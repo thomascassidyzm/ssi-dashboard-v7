@@ -836,7 +836,7 @@ import { autoAdvanceDue, takeIsSilent, fileTakeOnAdvance, fileTakeOnStop } from 
 import { againReopensFiledLine } from '@/composables/boothAgainTarget'
 import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice, rememberedMicDeviceId, rememberMicDeviceId, rememberedMicChoice, rememberMicChoice } from './recordist/booth-settings.js'
 import MicNow from './recordist/MicNow.vue'
-import { realMics, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor, realMicLabel, micProcessingWords } from './recordist/mic-guard.js'
+import { realMics, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor, nsTestProfile, realMicLabel, micProcessingWords } from './recordist/mic-guard.js'
 import { useRecordistQueue, DURABLE_TAKES_FEATURE } from '@/composables/useRecordistQueue'
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
@@ -894,6 +894,8 @@ const addressQuery = computed(() => {
 function goToAddress(query) {
   const k = queryStr(addressQuery.value.k)
   if (k && !query.k) query = { ...query, k }
+  const ns = queryStr(addressQuery.value.ns) // the cs #955 NS test flag survives moves inside the booth too
+  if (ns && !query.ns) query = { ...query, ns }
   if (router) return router.push({ query })
   const qs = new URLSearchParams(query).toString()
   window.history.pushState({}, '', `${window.location.pathname}${qs ? `?${qs}` : ''}`)
@@ -2938,7 +2940,9 @@ async function openMic() {
   await recorder.start(explicitMicChoice.value?.deviceId || selectedDeviceId.value || rememberedMicDeviceId() || null, captureProfile.value, {
     preferredLabel: explicitMicChoice.value?.label || previousMicLabel(),
     explicitSelection: !!explicitMicChoice.value,
-    profileForMic: (kind) => forcedProfileFor(boothClass, kind),
+    profileForMic: (kind) => nsTestProfile({
+      ns: queryStr(addressQuery.value.ns), voiceId: props.voiceId, course: queryStr(addressQuery.value.course),
+    }, kind) || forcedProfileFor(boothClass, kind),
   })
   // The setup on screen says what the mic was really opened with.
   if (recorder.profile.value && captureProfile.value !== recorder.profile.value) captureProfile.value = recorder.profile.value
