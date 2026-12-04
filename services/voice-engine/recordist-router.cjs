@@ -73,7 +73,7 @@ const {
   invalidateIntroSentenceInputs,
 } = require('./recordist-queue.cjs')
 const { seedTextGrant, seedTextGrantApplies, applySeedTextGrant } = require('./seed-text-grant.cjs')
-const { enableRewarmAfterInvalidate, onLanguageQueueInvalidated, inHumanRequest } = require('./recordist-queue-cache.cjs')
+const { asBackgroundWarm, enableRewarmAfterInvalidate, onLanguageQueueInvalidated, inHumanRequest } = require('./recordist-queue-cache.cjs')
 const { invalidateArtistSummaries } = require('./booth-artists-summary-cache.cjs')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
@@ -673,20 +673,70 @@ module.exports = function createRecordistRouter({
       })
     })
   }
-  if (recentBoothVoices) {
-    const w = setTimeout(async () => {
-      for (const voiceId of recentBoothVoices.list()) {
-        const t0 = Date.now()
+  // EVERY CAST VOICE, KEPT WARM (cs #956·AO, Aran 2026-12-04: "Getting your lines" for 2-10 s now
+  // and then). The boot warm above covered only voices read in the last 12 h, so a cast voice nobody
+  // had opened lately (Kai's Welsh 2.5 s, Frisian 27.9 s, measured 2026-12-04) built cold on its
+  // first read. Now every active voice of language_recording_policy (the cast — retired slots are
+  // already dropped by loadPolicies; the zzz test language is left out unless recently used), plus
+  // the recently used ones, is (re)built one at a time, in the background:
+  //   - at boot (20 s in), skipping a voice whose saved copy is younger than WARM_REFRESH_MS, so a
+  //     deploy restart costs the database nothing for voices already current;
+  //   - then every WARM_TICK_MS, for any voice whose held copy is older than WARM_REFRESH_MS.
+  // Behind the database governor (a timer is never a person's request) and inside asBackgroundWarm,
+  // so it never renews the per-language keep-warm and never holds up a person's read: a person is
+  // served the held copy at once (STALE_MS in booth-queue-cache) or reads for themselves.
+  // Takes and text edits still mark a copy dirty and rebuild it behind the next read (#409·AO); this
+  // only decides that a copy exists, and how old it can get while nobody records.
+  const WARM_REFRESH_MS = 60 * 60_000
+  const WARM_TICK_MS = 5 * 60_000
+  async function warmVoiceIds() {
+    const ids = recentBoothVoices ? [...recentBoothVoices.list()] : []
+    for (const policy of await readPolicies()) {
+      if (!policy || !policy.language || policy.language === 'zzz') continue
+      for (const entry of Object.values(policy.voices || {})) {
+        if (entry && typeof entry.voiceId === 'string' && entry.voiceId && !ids.includes(entry.voiceId)) ids.push(entry.voiceId)
+      }
+    }
+    return ids
+  }
+  let warming = false
+  async function warmBooths(reason) {
+    if (warming) return
+    warming = true
+    const t0 = Date.now()
+    let built = 0
+    let skipped = 0
+    try {
+      for (const voiceId of await warmVoiceIds()) {
+        const held = boothQueue.ageOf(voiceId)
+        if (held && (held.building || held.ageMs < WARM_REFRESH_MS)) { skipped += 1; continue }
+        const t1 = Date.now()
         try {
-          const got = await homeQueueFor(voiceId)
-          if (got && got.value) await rerecordListFor(got.value)
-          logger.info(`[Recordist] booth warm ${voiceId}: ${Date.now() - t0} ms`)
+          await asBackgroundWarm(async () => {
+            const got = await homeQueueFor(voiceId)
+            if (got && got.value) await rerecordListFor(got.value)
+          })
+          built += 1
+          logger.info(`[Recordist] booth warm ${voiceId} (${reason}${held ? `, copy ${Math.round(held.ageMs / 60000)} min old` : ', no copy'}): ${Date.now() - t1} ms`)
         } catch (e) {
           logger.warn(`[Recordist] booth warm ${voiceId} failed: ${e.message}`)
         }
       }
+    } catch (e) {
+      logger.warn(`[Recordist] booth warm (${reason}) skipped: ${e.message}`)
+    } finally {
+      warming = false
+    }
+    if (built) logger.info(`[Recordist] booth warm (${reason}) done: ${built} built, ${skipped} current, ${Date.now() - t0} ms`)
+  }
+  if (recentBoothVoices) {
+    const w = setTimeout(() => {
+      if (savedLoad) savedLoad.then(() => warmBooths('boot'), () => warmBooths('boot'))
+      else warmBooths('boot')
     }, 20_000)
     if (typeof w.unref === 'function') w.unref()
+    const tick = setInterval(() => { warmBooths('keep-warm') }, WARM_TICK_MS)
+    if (typeof tick.unref === 'function') tick.unref()
   }
 
   // WHO CHANGED THE WORDS (job #261): each text-change row's content row, its last_edit_event_id,

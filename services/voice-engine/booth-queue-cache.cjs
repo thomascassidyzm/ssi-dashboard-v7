@@ -35,7 +35,14 @@
 'use strict'
 
 const FRESH_MS = 60_000
-const STALE_MS = 15 * 60_000
+// HOW LONG A HELD COPY IS SHOWN AT ONCE to an allowStale caller (cs #956·AO). It was 15 minutes, so
+// the first reader after a quiet spell of more than 15 minutes waited for a whole cold rebuild on
+// "Getting your lines…" (2-28 s measured 2026-12-04; Frisian 27.9 s). Every allowStale caller reads
+// again behind a stale answer (the batch with ?fresh=1 at once, the home screen and re-record card
+// 4 s later), so how old the copy is decides only what shows for those seconds, never a write: it is
+// now as long as a saved copy's, and the booth keep-warm (recordist-router) rebuilds every cast
+// voice's copy well inside it.
+const STALE_MS = 12 * 60 * 60_000
 const MAX_ENTRIES = 64
 // A copy loaded from disk after a restart is served stale for longer than STALE_MS (cs #455·AO):
 // it is the only copy there is, the page reads again behind it, and the boot warm rebuilds it.
@@ -156,7 +163,14 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     for (const [key, e] of [...entries]) if (!language || !e.language || e.language === language) markDirty(key, e)
   }
 
-  return { get, peekFresh, invalidateVoice, invalidateLanguage, seed, size: () => entries.size }
+  /** How old the held copy is (ms) and whether a build is running, or null — the keep-warm's question. */
+  function ageOf(key) {
+    const hit = entries.get(key)
+    if (!hit || !hit.value) return hit && hit.building ? { ageMs: Infinity, building: true } : null
+    return { ageMs: now() - hit.at, building: !!hit.building, dirty: !!hit.dirty }
+  }
+
+  return { get, peekFresh, invalidateVoice, invalidateLanguage, seed, ageOf, size: () => entries.size }
 }
 
 module.exports = { createBoothQueueCache, FRESH_MS, STALE_MS, SAVED_STALE_MS }

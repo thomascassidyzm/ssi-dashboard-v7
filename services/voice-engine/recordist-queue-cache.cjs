@@ -105,6 +105,15 @@ function backgroundEntry(promise) {
   return entry
 }
 
+// THE BOOTH KEEP-WARM IS NOT A REQUEST EITHER (cs #956·AO). recordist-router rebuilds every cast
+// voice's booth copy in the background, and each build reads its language through
+// cachedLanguageLines below. Counted as a request, that would renew lastAskedAt forever and keep the
+// once-a-minute language re-read above running around the clock for every language — the cost rule 1
+// exists to stop. Work run inside asBackgroundWarm() reads through the cache but never renews it.
+const { AsyncLocalStorage } = require('async_hooks')
+const backgroundWarmCtx = new AsyncLocalStorage()
+function asBackgroundWarm(fn) { return backgroundWarmCtx.run(true, fn) }
+
 function languageLinesCacheKey(language, quarryMaxSeed) {
   return `${language}::${quarryMaxSeed == null ? 'default' : quarryMaxSeed}`
 }
@@ -149,9 +158,11 @@ function cachedLanguageLines(db, language, quarryMaxSeed, read) {
   const key = languageLinesCacheKey(language, quarryMaxSeed)
   const now = Date.now()
   // A REAL request: this, and only this, keeps the language warm.
-  const warm = WARM.get(key)
-  if (warm) { warm.db = db; warm.read = read; warm.lastAskedAt = now }
-  else { WARM.set(key, { db, read, lastAskedAt: now, timer: null }); scheduleWarm(key) }
+  if (!backgroundWarmCtx.getStore()) {
+    const warm = WARM.get(key)
+    if (warm) { warm.db = db; warm.read = read; warm.lastAskedAt = now }
+    else { WARM.set(key, { db, read, lastAskedAt: now, timer: null }); scheduleWarm(key) }
+  }
   const hit = forDb.get(key)
   const human = inHumanRequest()
   // A PERSON NEVER WAITS BEHIND A HELD-BACK READ (cs #409·AO, 2026-12-03): the keep-warm and
@@ -207,4 +218,4 @@ function scheduleRewarm(language) {
   REWARM_TIMERS.set(language, timer)
 }
 
-module.exports = { inHumanRequest, onLanguageQueueInvalidated, enableRewarmAfterInvalidate, invalidateLanguageQueueCache, cachedLanguageLines, stopAllWarming, LANGUAGE_LINES_TTL_MS, KEEP_WARM_LEAD_MS, KEEP_WARM_IDLE_MS }
+module.exports = { asBackgroundWarm, inHumanRequest, onLanguageQueueInvalidated, enableRewarmAfterInvalidate, invalidateLanguageQueueCache, cachedLanguageLines, stopAllWarming, LANGUAGE_LINES_TTL_MS, KEEP_WARM_LEAD_MS, KEEP_WARM_IDLE_MS }
