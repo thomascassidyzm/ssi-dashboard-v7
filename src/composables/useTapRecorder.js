@@ -345,6 +345,15 @@ const ROOM_CEIL_FALL = 0.002
 // that ordinary room-tone wander does not keep restarting the timer, and still
 // well under the ~12dB that makes something speech.
 const QUIET_ROOM_MULT = 1.6
+// RAW CAPTURE LETS QUIET FOLLOW THE ROOM PAST FLOOR_PEAK (Aran, 2026-12-04, cs #907).
+// A plug-in mic recording raw (echo cancel and noise suppression off, cs #415) hands the meter
+// its hiss untouched. His Blue Snowball session at 11:22Z logged thrSpeech -26.3 / thrQuiet
+// -34: troughs at about -38 dBFS peak, so the -34 cap sat within ~4 dB of them, the room's own
+// wander kept restarting the 1.2 s quiet clock, and the line ran 22 s past his last word until he
+// tapped Stop (the server then refused the 26.7 s take as catching the room). For raw capture
+// the quiet threshold is the measured room edge + 4 dB (roomCeil x QUIET_ROOM_MULT) up to
+// SPEECH_PEAK, instead of stopping at -34. Processed capture keeps FLOOR_PEAK exactly.
+const RAW_QUIET_CAP = SPEECH_PEAK
 
 export function useTapRecorder() {
   const isRecording = ref(false) // a line is actively capturing
@@ -405,6 +414,8 @@ export function useTapRecorder() {
   // The loud edge of that same room: how high a frame gets when nobody is
   // speaking. Followed the opposite way round — see ROOM_CEIL_RISE / FALL.
   let roomCeil = 0
+  // True while the open mic records raw (cs #907): quiet may then follow the room past FLOOR_PEAK.
+  let rawCapture = false
   // Instantaneous peak from the most recent meter frame — the decayed `level`
   // is for the eye, this is for the timing decisions.
   let peak = 0
@@ -635,6 +646,7 @@ export function useTapRecorder() {
     stream = opened.stream
     profile.value = nameFor(opened.kind)
     const dsp = CAPTURE_PROFILES[profile.value]
+    rawCapture = !dsp.echoCancellation && !dsp.noiseSuppression
     watchMic(stream)
 
     const track = stream.getAudioTracks()[0]
@@ -757,7 +769,7 @@ export function useTapRecorder() {
   // is now kept from the other side: speechFloor() is lifted to this floor.
   function quietFloor() {
     const tf = troughFloor()
-    return Math.min(FLOOR_PEAK, Math.max(tf * QUIET_PEAK_RATIO, roomCeil * QUIET_ROOM_MULT))
+    return Math.min(rawCapture ? RAW_QUIET_CAP : FLOOR_PEAK, Math.max(tf * QUIET_PEAK_RATIO, roomCeil * QUIET_ROOM_MULT))
   }
 
   // ADVANCE TELEMETRY (Aran, 2026-10-26): what the booth knew at the instant a
