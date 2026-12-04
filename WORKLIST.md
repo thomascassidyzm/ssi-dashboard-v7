@@ -63,6 +63,7 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 - [x] @claude-vadlab-v2 07-29 **VAD Lab v2 (founder-commissioned): live contour view w/ playhead + syllable ticks; record-yourself flow (Safari/iOS) w/ tagged calibration corpus (S3 via /api/vad-recordings, chunked); experimental normalised pitch-shape track; remove human-v-TTS tempo framing (founder ruling); utterance-unit constraint into the doc. JS/python extractor parity verified; e2e chromium 3/3 (fake-mic record flow) + webkit 2/2.** → `docs/course-optimization/prosody-lab-poc.md`
 
 - [~] @claude-vadlab-breadth 07-29 **VAD Lab breadth + clean xAI clips (four founder rulings 07-29): language search/filter in Browse; tour broadened across languages; Record Yourself featured langs = spa/fra/ita/zho (Basque stays available, not default face); lab data re-sampled for real spa/fra/ita/zho breadth; xAI VAD-Lab clips re-mastered without the acompressor hiss (additive clean variant, Kai's pipeline untouched).** → `docs/course-optimization/prosody-lab-poc.md`
+- [~] @claude-948-booth-flag 12-04 **Booth Problem flag (cs #948·AO)** — every booth line gets a one-tap Problem flag with an optional note; one Problems list for Tom, Aran and Kai where the words are fixed and the line comes back through the computed re-record path.
 
 ## 🤔 Areas to think through   (open design — link the think-piece)
 
