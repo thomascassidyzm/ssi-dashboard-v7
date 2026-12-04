@@ -9,7 +9,7 @@
 // mastered sound; the enhancer re-synthesises the band the EQ shapes, so EQ-then-enhance would hand it a
 // coloured input and undo the colour.
 //
-// Enabled explicitly by POPTY_POST_TRIM_ENHANCE=on, for Dan's natural phone takes only (cs #14·AP).
+// Enabled explicitly by POPTY_POST_TRIM_ENHANCE=on, for Dan's and Eleri's natural phone takes (cs #14·AP/#120·AP).
 // Every candidate is compared with the same take's plain master before it can replace it.
 //
 // Local CPU only: pinned managed install in tools/audio/resemble. No provider, not TTS.
@@ -37,8 +37,8 @@ const ENHANCE_SETTINGS = Object.freeze({
   seed: 0,
 });
 
-// Voices whose takes are enhanced after trim. Dan first (Tom, 2026-12-04).
-const ENHANCE_OPT_IN = Object.freeze(new Set(['human_dan_cym_s']));
+// Voices whose takes are enhanced after trim. Tom, 2026-12-04: "Eleri as well" (#120·AP).
+const ENHANCE_OPT_IN = Object.freeze(new Set(['human_dan_cym_s', 'human_eleri_cym_s']));
 
 const DEFAULT_BIN = path.join(os.homedir(), '.local', 'share', 'popty', 'resemble-enhance', '0.0.1-cpu-v1', 'bin', 'resemble-enhance');
 

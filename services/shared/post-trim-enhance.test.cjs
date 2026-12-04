@@ -10,10 +10,11 @@ const master = (lufs, enhanced = false) => ({ buffer: Buffer.from(enhanced ? 'en
   metadata: { processed: true, loudnessOutLufs: lufs, enhance: enhanced ? { applied: true } : null } })
 
 describe('phone enhancement opt-in and level floor', () => {
-  it('requires the switch, Dan, a phone capture, and natural read style', () => {
-    const take = { voiceId: 'human_dan_cym_s', recordingDevice: 'iPhone Microphone' }
+  it.each(['human_dan_cym_s', 'human_eleri_cym_s'])('requires the switch, phone capture and natural read style for %s', (voiceId) => {
+    const take = { voiceId, recordingDevice: 'iPhone Microphone' }
     expect(enhancerForTake(take, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeTypeOf('function')
-    for (const change of [{ voiceId: 'human_eleri_cym_s' }, { recordingDevice: 'Blue Snowball' },
+    for (const change of [{ voiceId: 'human_aran_cym_n' }, { voiceId: 'human_catrin_cym_n' },
+      { voiceId: null }, { recordingDevice: 'Blue Snowball' },
       { recordingDevice: null }, { readStyle: 'gapped' }]) {
       expect(enhancerForTake({ ...take, ...change }, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeNull()
     }
