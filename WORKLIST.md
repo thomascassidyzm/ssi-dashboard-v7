@@ -67,7 +67,7 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-953 12-04 **Booth microphone choice (cs #953·AO)** — Explicit mic selection, USB-first defaults, exact-track checks and full per-take settings shipped to popty.app (073468ad2). 66 tests pass; served Chromium check reproduces the disabled input before deployment and passes afterwards (simulated microphones, mocked API). Physical NEOM hardware not available to this worker.
 
-- [~] @codex-122ap 12-04 **Eleri protected rebuild and listening evidence (cs #122·AP)** — generalise the pinned Dan batch; verify live eligibility and capture provenance before revisions; first ~20 before/after players. Depends on unlanded #120·AP.
+- [!] @codex-122ap 12-04 **Eleri protected rebuild and listening evidence (cs #122·AP)** — tested voice-pinned tooling prepared (885944817); 20 previous masters preserved. Blocked on house landing/deploy of #120·AP and this tooling; no rebuild/upload or listening page published. Evidence: ~/ssi-evidence/cs-122ap-eleri-rebuild/progress.txt.
 
 ## 🤔 Areas to think through   (open design — link the think-piece)
 
