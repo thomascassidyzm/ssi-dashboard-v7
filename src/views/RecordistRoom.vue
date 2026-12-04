@@ -715,7 +715,7 @@
               <label v-if="forcedProfile !== 'phone'" class="toggle-row">
                 <input type="radio" name="setup" value="pro" v-model="captureProfile" />
                 <span><strong>Recording with a professional plugged-in mic</strong>
-                  <small v-if="forcedProfile === 'pro'">Your plug-in mic is connected, so it records with noise suppression only: no echo cancelling or auto gain.</small></span>
+                  <small v-if="forcedProfile === 'pro'">Your plug-in mic is connected, so it records raw: no echo cancelling, noise suppression or auto gain.</small></span>
               </label>
             </div>
           </section>
@@ -2967,7 +2967,7 @@ const activeMicProcessing = computed(() => {
   if (recorder.isOpen() && recorder.openedMic.value) return micProcessingWords(recorder.appliedSettings.value)
   if (!activeMicName.value) return null
   const p = forcedProfile.value || captureProfile.value
-  return p === 'pro' ? 'noise suppression on' : null
+  return p === 'pro' ? 'raw' : null
 })
 // A mic picked by hand on the recording screen. Before Start it only sets what Start opens; mid-session
 // the line being read is thrown away (as a pulled mic does) and the session waits on Resume, on the new mic.

@@ -148,7 +148,9 @@ export const CAPTURE_PROFILES = {
   // Snowball) carry steady broadband hiss ~12 dB above the October floor, and house mastering is
   // gain-only to -16 LUFS, so it lifts that hiss with the voice. NS cleans it at capture; echo cancel
   // and auto gain stay off (ec1 cost Aran ~14 dB, cs #415).
-  pro: { echoCancellation: false, noiseSuppression: true, autoGainControl: false },
+  // REVERTED (cs #962, 4 Dec 2026, Tom: "fix it"): NS-on takes sounded far worse than a phone. Back to
+  // exactly what the booth used on 26 Oct (Aran's good 22-28 Oct sessions, capture:pro ec0): all off.
+  pro: { echoCancellation: false, noiseSuppression: false, autoGainControl: false },
   // Apple's voice chain (VoiceProcessingIO): echo cancel, noise suppression,
   // and the gain staging that makes a phone at reading distance land at a
   // usable level. What a voice note effectively gets.
