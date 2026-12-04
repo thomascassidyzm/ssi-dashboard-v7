@@ -1,0 +1,446 @@
+{
+  "job": "9·AP",
+  "voiceId": "human_dan_cym_s",
+  "builtAt": "2026-12-04T17:06:49.658Z",
+  "host": "watson-1",
+  "cpuCount": 16,
+  "settings": {
+    "package": "resemble-enhance",
+    "version": "0.0.1",
+    "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+    "operation": "enhance",
+    "device": "cpu",
+    "threads": 8,
+    "lambd": 1,
+    "tau": 0.5,
+    "solver": "midpoint",
+    "nfe": 64
+  },
+  "chain": "trim (detectReadBounds+atrim) -> Resemble Enhance (full) -> highpass 80 / limiter -> phone warmth EQ (#974) -> capped house loudness (#967)",
+  "listeningMatch": {
+    "targetSpeechDbfs": -20,
+    "peakCapDbfs": -1,
+    "method": "constant gain, RMS of loudest 30% of 50 ms frames (#2·AP)"
+  },
+  "costPerClip": "local CPU on watson-1; £0 API spend",
+  "courseAudioWritten": false,
+  "samples": [
+    {
+      "number": 1,
+      "audioId": "dbf76909-64d4-4b7e-947f-f9ff74051f1a",
+      "text": "dw i ddim angen cwpla",
+      "recordedAt": "2026-11-29T18:46:25.279603+00:00",
+      "masteredKey": "mastered/75E43610-70AE-4488-8E43-D5294CC0CED3.mp3",
+      "rawKey": "raw/75E43610-70AE-4488-8E43-D5294CC0CED3.webm",
+      "rawSha256": "c38acde6e1c7ad2fc25526a3569b523fff7fdb1409341547bfaaf8abc4592604",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 2.384146,
+        "readEndSec": 3.447792,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 1.764,
+      "enhanceWallSeconds": 17.61,
+      "realTimeFactor": 9.98,
+      "wholeChainWallSeconds": 18.49,
+      "loudness": {
+        "plain": -16.5,
+        "enhanced": -16.4
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -13.25,
+          "appliedGainDb": -6.75,
+          "peakOutDbfs": -9.42,
+          "durationSeconds": 1.764
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -12.74,
+          "appliedGainDb": -7.26,
+          "peakOutDbfs": -9.36,
+          "durationSeconds": 1.764
+        }
+      }
+    },
+    {
+      "number": 2,
+      "audioId": "f63e532a-e667-4670-bfaa-aa4d9c9ea6c3",
+      "text": "cwpla popeth heddiw",
+      "recordedAt": "2026-11-29T18:46:17.888232+00:00",
+      "masteredKey": "mastered/D2D65625-A304-43E6-9498-A299D148AF28.mp3",
+      "rawKey": "raw/D2D65625-A304-43E6-9498-A299D148AF28.webm",
+      "rawSha256": "aa4d2bba8da32bcc304f57d799fd5d32e931796eb02b90650d2a2e15ce6f0b4c",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 1.87325,
+        "readEndSec": 3.107937,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 1.935,
+      "enhanceWallSeconds": 16,
+      "realTimeFactor": 8.27,
+      "wholeChainWallSeconds": 16.89,
+      "loudness": {
+        "plain": -18.5,
+        "enhanced": -21.3
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -15.09,
+          "appliedGainDb": -4.91,
+          "peakOutDbfs": -6.85,
+          "durationSeconds": 1.935
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -17.26,
+          "appliedGainDb": -2.74,
+          "peakOutDbfs": -4.7,
+          "durationSeconds": 1.935
+        }
+      }
+    },
+    {
+      "number": 3,
+      "audioId": "a627a13d-6342-4c87-abdb-38214472d22d",
+      "text": "dw i’n trio cwpla",
+      "recordedAt": "2026-11-29T18:46:14.228973+00:00",
+      "masteredKey": "mastered/F4BB88E1-24F8-463C-A219-132416974D60.mp3",
+      "rawKey": "raw/F4BB88E1-24F8-463C-A219-132416974D60.webm",
+      "rawSha256": "28610f8595bb96a8c46ffa8fdde02233673d85796d944da29b7f89d421a81a8c",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 1.979292,
+        "readEndSec": 2.883917,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 1.605,
+      "enhanceWallSeconds": 12.11,
+      "realTimeFactor": 7.55,
+      "wholeChainWallSeconds": 12.95,
+      "loudness": {
+        "plain": -16.6,
+        "enhanced": -20.2
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -13.63,
+          "appliedGainDb": -6.37,
+          "peakOutDbfs": -8.32,
+          "durationSeconds": 1.605
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -16.49,
+          "appliedGainDb": -3.51,
+          "peakOutDbfs": -5.37,
+          "durationSeconds": 1.605
+        }
+      }
+    },
+    {
+      "number": 4,
+      "audioId": "578775db-2cfa-42fa-a4a7-7f6fcc84142a",
+      "text": "dw i ddim yn trio stopo achos dw i’n trio gwella",
+      "recordedAt": "2026-11-29T18:46:11.922012+00:00",
+      "masteredKey": "mastered/D2500BAE-1906-44F0-96D8-00C4183D0BCD.mp3",
+      "rawKey": "raw/D2500BAE-1906-44F0-96D8-00C4183D0BCD.webm",
+      "rawSha256": "ffd77e2608212915d53146058dc7d375a7e66ccd9dd73ecbeff68261fdb92693",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 2.047125,
+        "readEndSec": 4.168292,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 2.821,
+      "enhanceWallSeconds": 17.81,
+      "realTimeFactor": 6.31,
+      "wholeChainWallSeconds": 18.8,
+      "loudness": {
+        "plain": -16.5,
+        "enhanced": -17.8
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -13.37,
+          "appliedGainDb": -6.63,
+          "peakOutDbfs": -8.64,
+          "durationSeconds": 2.821
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -13.71,
+          "appliedGainDb": -6.29,
+          "peakOutDbfs": -8.08,
+          "durationSeconds": 2.821
+        }
+      }
+    },
+    {
+      "number": 5,
+      "audioId": "cab4a77b-fbeb-49df-bc32-8f1030130b9e",
+      "text": "dw i ddim yn trio esbonio popeth nawr",
+      "recordedAt": "2026-11-29T18:46:08.203963+00:00",
+      "masteredKey": "mastered/7EE83A0F-8B70-4116-9B14-3FAC7495E0B5.mp3",
+      "rawKey": "raw/7EE83A0F-8B70-4116-9B14-3FAC7495E0B5.webm",
+      "rawSha256": "bc729b4e8b4131645c94b43c854ff52b8ab573d59a6ed53fb154b9fb89d460a8",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 1.938896,
+        "readEndSec": 3.719667,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 2.481,
+      "enhanceWallSeconds": 15.32,
+      "realTimeFactor": 6.18,
+      "wholeChainWallSeconds": 16.17,
+      "loudness": {
+        "plain": -16.5,
+        "enhanced": -17.7
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -13.54,
+          "appliedGainDb": -6.46,
+          "peakOutDbfs": -8.24,
+          "durationSeconds": 2.481
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -13.94,
+          "appliedGainDb": -6.06,
+          "peakOutDbfs": -7.97,
+          "durationSeconds": 2.481
+        }
+      }
+    },
+    {
+      "number": 6,
+      "audioId": "2bc3dc11-cdcb-44bc-8a4f-c8580c6dc596",
+      "text": "heddiw dw i ddim yn trio gwybod popeth",
+      "recordedAt": "2026-11-29T18:45:55.099032+00:00",
+      "masteredKey": "mastered/B664EF5B-F959-492C-B281-C891E7F61722.mp3",
+      "rawKey": "raw/B664EF5B-F959-492C-B281-C891E7F61722.webm",
+      "rawSha256": "ecaf35747ebe34fce7150b8ecc5f2e531867d39528395c134b9cb73c7e75007a",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 1.995271,
+        "readEndSec": 4.369042,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 3.074,
+      "enhanceWallSeconds": 20.56,
+      "realTimeFactor": 6.69,
+      "wholeChainWallSeconds": 21.51,
+      "loudness": {
+        "plain": -18.8,
+        "enhanced": -19.8
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -15.22,
+          "appliedGainDb": -4.78,
+          "peakOutDbfs": -6.69,
+          "durationSeconds": 3.074
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -15.62,
+          "appliedGainDb": -4.38,
+          "peakOutDbfs": -6.3,
+          "durationSeconds": 3.074
+        }
+      }
+    },
+    {
+      "number": 7,
+      "audioId": "aea7a109-87d0-4631-8708-d2b1c56bfb23",
+      "text": "achos dw i ddim yn trio ymarfer siarad",
+      "recordedAt": "2026-11-29T18:45:52.892487+00:00",
+      "masteredKey": "mastered/F1CEA380-2932-485B-B158-B0D797E73B38.mp3",
+      "rawKey": "raw/F1CEA380-2932-485B-B158-B0D797E73B38.webm",
+      "rawSha256": "e6d031bb2ab57086c5310212baa66f8eca6415ed4e4bcac1a9333d822419575a",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 2.110979,
+        "readEndSec": 3.942583,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 2.532,
+      "enhanceWallSeconds": 16.19,
+      "realTimeFactor": 6.39,
+      "wholeChainWallSeconds": 17.06,
+      "loudness": {
+        "plain": -16.4,
+        "enhanced": -16.5
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -14.47,
+          "appliedGainDb": -5.53,
+          "peakOutDbfs": -8.81,
+          "durationSeconds": 2.532
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -13.61,
+          "appliedGainDb": -6.39,
+          "peakOutDbfs": -8.34,
+          "durationSeconds": 2.532
+        }
+      }
+    },
+    {
+      "number": 8,
+      "audioId": "8f401778-7d23-4ce8-8c96-b225e6f0b216",
+      "text": "ar hyn o bryd dw i ddim yn trio cofio",
+      "recordedAt": "2026-11-29T18:45:48.714728+00:00",
+      "masteredKey": "mastered/C468DF91-D1F4-412B-8274-DD95D79DC0C0.mp3",
+      "rawKey": "raw/C468DF91-D1F4-412B-8274-DD95D79DC0C0.webm",
+      "rawSha256": "3cf128ba91e0feaec486c140d73f153240052e25141179dddc5365381c7b944e",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 0.953083,
+        "readEndSec": 2.704687,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 2.453,
+      "enhanceWallSeconds": 18.13,
+      "realTimeFactor": 7.39,
+      "wholeChainWallSeconds": 19.02,
+      "loudness": {
+        "plain": -16.5,
+        "enhanced": -16.7
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -13.06,
+          "appliedGainDb": -6.94,
+          "peakOutDbfs": -8.88,
+          "durationSeconds": 2.453
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -12.88,
+          "appliedGainDb": -7.12,
+          "peakOutDbfs": -9.05,
+          "durationSeconds": 2.453
+        }
+      }
+    },
+    {
+      "number": 9,
+      "audioId": "37154d41-e8d1-4cdc-a3a1-1fe29c741362",
+      "text": "dw i ddim yn trio torri ar draws",
+      "recordedAt": "2026-11-29T18:45:38.228494+00:00",
+      "masteredKey": "mastered/BCA1714B-C67D-4735-AE2C-06892335367D.mp3",
+      "rawKey": "raw/BCA1714B-C67D-4735-AE2C-06892335367D.webm",
+      "rawSha256": "a33d07843d3d4801dd95beea2a7068cc67eefaf9c40e496246066d6206cc4b3d",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 2.006708,
+        "readEndSec": 3.553333,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 2.246,
+      "enhanceWallSeconds": 16.1,
+      "realTimeFactor": 7.17,
+      "wholeChainWallSeconds": 16.87,
+      "loudness": {
+        "plain": -16.9,
+        "enhanced": -16.5
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -14.27,
+          "appliedGainDb": -5.73,
+          "peakOutDbfs": -7.88,
+          "durationSeconds": 2.246
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -12.76,
+          "appliedGainDb": -7.24,
+          "peakOutDbfs": -9.15,
+          "durationSeconds": 2.246
+        }
+      }
+    },
+    {
+      "number": 10,
+      "audioId": "c89bc150-e657-4c77-9513-3750eb13800b",
+      "text": "ond dw i ddim yn trio gwella",
+      "recordedAt": "2026-11-29T18:45:34.970538+00:00",
+      "masteredKey": "mastered/84C66F37-314E-4D99-9A3B-55FD4746AF6C.mp3",
+      "rawKey": "raw/84C66F37-314E-4D99-9A3B-55FD4746AF6C.webm",
+      "rawSha256": "f248a2a2eb0c8b2202bc276f83fd46e972c97d91bbf6b6c34a3afc72a93587fb",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "masteringPreset": "phone-warm-v1",
+      "trim": {
+        "readStartSec": 1.627917,
+        "readEndSec": 2.960417,
+        "leadMarginSec": 0.35,
+        "tailMarginSec": 0.35,
+        "keptWhole": false
+      },
+      "phraseSeconds": 2.032,
+      "enhanceWallSeconds": 14.9,
+      "realTimeFactor": 7.33,
+      "wholeChainWallSeconds": 15.71,
+      "loudness": {
+        "plain": -16.5,
+        "enhanced": -16.5
+      },
+      "listeningMatch": {
+        "trimmed": {
+          "speechLevelInDbfs": -12.33,
+          "appliedGainDb": -7.67,
+          "peakOutDbfs": -9.63,
+          "durationSeconds": 2.032
+        },
+        "enhanced": {
+          "speechLevelInDbfs": -12.32,
+          "appliedGainDb": -7.68,
+          "peakOutDbfs": -9.65,
+          "durationSeconds": 2.032
+        }
+      }
+    }
+  ],
+  "wholeRawComparison": {
+    "number": 4,
+    "audioId": "578775db-2cfa-42fa-a4a7-7f6fcc84142a",
+    "rawSeconds": 6.322,
+    "enhanceWallSeconds": 33.04,
+    "realTimeFactor": 5.23,
+    "trimmedPhraseSeconds": 2.821,
+    "trimmedEnhanceWallSeconds": 17.81
+  },
+  "summary": {
+    "pairs": 10,
+    "totalEnhanceWallSeconds": 164.7,
+    "meanEnhanceWallSeconds": 16.47,
+    "meanRealTimeFactor": 7.33
+  },
+  "listeningPage": "https://watson.saysomethingin.app/k/bij9Qlcg9Bld4ooYr3HCqd/d/d07d2227",
+  "evidenceDir": "~/ssi-evidence/ssi-dashboard-v7/ops/dan-enhance-post-trim/2026-12-04"
+}
