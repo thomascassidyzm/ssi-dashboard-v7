@@ -183,6 +183,12 @@ export function isSandboxCourse(code) {
 export async function loadLanguageNames() {
   if (apiNamesLoaded) return
   if (typeof window === 'undefined') return
+  // popty.app (and its Vercel previews) cannot reach this: getApiUrl() there is
+  // watson-1 on the tailnet, which a public page is refused before CORS, and
+  // vercel.json proxies only /api/recording/*. Curated + Intl names cover every
+  // course we ship, so the fetch is skipped rather than proxied (cs #939).
+  const host = window.location?.hostname || ''
+  if (host === 'popty.app' || host.endsWith('.vercel.app')) return
   try {
     const { getApiUrl } = await import('../services/api')
     const res = await fetch(`${getApiUrl()}/api/languages?format=legacy`)
