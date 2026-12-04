@@ -2165,6 +2165,9 @@ function storedUrlFor(lineId) {
 // the upload has not failed. Never offered once stored (the stored bytes are the
 // truth) and never for a failed take (the button must say NOT SAVED).
 const localTakeUrls = new Map()
+// lineId -> the mic record (micLabel) at the moment that take was read (cs #918), so a take measured later is
+// never described by whatever mic is open now.
+const takeMicLabels = new Map()
 const localTakeVersion = ref(0)
 function localUrlFor(lineId) {
   localTakeVersion.value // reactive dependency: a new take re-evaluates this
@@ -2489,7 +2492,9 @@ function commit(target, blob, hadSpeech, advance = null) {
   // already refuses to list it twice; this is the last of the three counts that
   // was still double-counting a re-read.
   const firstTakeOfThisLine = !sessionIds.value.includes(line.id)
-  queue.queueTake({ voiceId: props.voiceId, lineId: line.id, text: line.text, blob, micLabel: micLabel(), advance })
+  const takeMic = micLabel()
+  takeMicLabels.set(line.id, takeMic) // the sample review judges this take on the mic it was read on (cs #918)
+  queue.queueTake({ voiceId: props.voiceId, lineId: line.id, text: line.text, blob, micLabel: takeMic, advance })
   noteTakeForPreload(line) // a preloaded next batch with these words is read fresh instead (cs #299)
   rememberLocalTake(line.id, blob)
   doneIds.value.add(line.id)
@@ -4130,7 +4135,7 @@ watch(sampleHeld, async (held) => {
     if (sampleChecks.value[id]) continue
     sampleChecks.value = { ...sampleChecks.value, [id]: { measuring: true } }
     const url = localTakeUrls.get(id) || storedUrlFor(id)
-    const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, deviceClass: boothClass, device: micLabel(), withKey: withBoothKey })
+    const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, deviceClass: boothClass, device: takeMicLabels.get(id) || micLabel(), withKey: withBoothKey })
     sampleChecks.value = { ...sampleChecks.value, [id]: r ? { measured: !!r.measured, hints: r.hints || [] } : { measured: false, hints: [] } }
   }
 })

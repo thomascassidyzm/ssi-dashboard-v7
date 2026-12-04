@@ -646,7 +646,7 @@ export function useTapRecorder() {
     stream = opened.stream
     profile.value = nameFor(opened.kind)
     const dsp = CAPTURE_PROFILES[profile.value]
-    rawCapture = !dsp.echoCancellation && !dsp.noiseSuppression
+    rawCapture = !dsp.echoCancellation && !dsp.noiseSuppression // refined from the track's settings below
     watchMic(stream)
 
     const track = stream.getAudioTracks()[0]
@@ -659,6 +659,11 @@ export function useTapRecorder() {
       await track.applyConstraints({ ...dsp })
     } catch { /* hints only */ }
     const s = track && track.getSettings ? track.getSettings() : {}
+    // Raw by what the browser actually opened, not what was asked (cs #918): a browser that ignored the
+    // constraint keeps its DSP, and the quiet line must follow that. Unreported settings fall back to the ask.
+    const gotEc = typeof s.echoCancellation === 'boolean' ? s.echoCancellation : !!dsp.echoCancellation
+    const gotNs = typeof s.noiseSuppression === 'boolean' ? s.noiseSuppression : !!dsp.noiseSuppression
+    rawCapture = !gotEc && !gotNs
     appliedSettings.value = {
       profile: profile.value,
       echoCancellation: s.echoCancellation, noiseSuppression: s.noiseSuppression,

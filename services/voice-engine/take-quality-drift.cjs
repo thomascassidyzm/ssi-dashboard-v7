@@ -10,7 +10,8 @@
  *
  * So every take the room gate measures is ALSO compared with this speaker's own recent takes on a
  * plug-in mic: the median clean SNR (speech over floor) and the median floor of the last BASELINE_KEEP
- * such takes. A take more than DROP_DB worse on either is FLAGGED: it still saves (the room gate is
+ * such takes. A take whose clean SNR is more than DROP_DB worse (or whose floor alone rose past
+ * FLOOR_ALONE_DB, cs #918) is FLAGGED: it still saves (the room gate is
  * the refusal; this is a warning, never a second gate), the booth says so on that take's answer, and
  * the owner's Watson is told once per speaker per ALERT_EVERY_MS.
  *
@@ -50,6 +51,13 @@
 const { isRawCapture } = require('./recordist-setup-check.cjs')
 
 const DROP_DB = 8
+// A FLOOR THAT ROSE WHILE THE SPEECH ROSE WITH IT IS A LEVEL CHANGE, NOT A WORSE TAKE (cs #918, Aran 4 Dec
+// 11:32Z). His raw Snowball takes that morning (cardioid, raw forced by #415) read floor -48 against the raw
+// seed's -59.8 (+12 dB) with clean SNR 29.7-31.5 against 36.1 (-5 dB): the speech came up as far as the room
+// did, so the take is as clean as ever, and all five of his sample takes were held. Clean SNR is the quality;
+// a floor rise alone flags only past FLOOR_ALONE_DB. A wrong mic still drops the SNR (Catrin's 24 Nov
+// built-in takes: 51 against 74) and a hiss-only or speechless take has next to none, so both are still caught.
+const FLOOR_ALONE_DB = 2 * DROP_DB
 const BASELINE_KEEP = 30
 const MIN_BASELINE = 5
 const ALERT_EVERY_MS = 30 * 60 * 1000
@@ -147,7 +155,7 @@ function judgeTake(measures, baseline, dropDb = DROP_DB) {
   const r1 = (n) => Math.round(n * 10) / 10
   const snrDropDb = r1(baseline.cleanSnrDb - measures.cleanSnrDb)
   const floorRiseDb = r1(measures.floorDb - baseline.floorDb)
-  return { flagged: snrDropDb > dropDb || floorRiseDb > dropDb, snrDropDb, floorRiseDb }
+  return { flagged: snrDropDb > dropDb || floorRiseDb > 2 * dropDb, snrDropDb, floorRiseDb }
 }
 
 function speakerMessage(verdict, device, deviceClass = 'plugged_in') {
@@ -280,7 +288,7 @@ function sharedTakeQualityDrift(opts = {}) {
 }
 
 module.exports = {
-  DROP_DB, BASELINE_KEEP, MIN_BASELINE, SEED_BASELINES, SEED_RAW_BASELINES, DEVICE_CLASSES,
+  DROP_DB, FLOOR_ALONE_DB, BASELINE_KEEP, MIN_BASELINE, SEED_BASELINES, SEED_RAW_BASELINES, DEVICE_CLASSES,
   speakerKeyFor, isPluggedDevice, deviceClassOf, joinsBaseline, takesFor, baselineFrom, judgeTake, speakerMessage, ownerFor,
   createTakeQualityDrift, sharedTakeQualityDrift,
 }
