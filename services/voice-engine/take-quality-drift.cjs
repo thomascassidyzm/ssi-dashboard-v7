@@ -58,6 +58,13 @@ const DROP_DB = 8
 // a floor rise alone flags only past FLOOR_ALONE_DB. A wrong mic still drops the SNR (Catrin's 24 Nov
 // built-in takes: 51 against 74) and a hiss-only or speechless take has next to none, so both are still caught.
 const FLOOR_ALONE_DB = 2 * DROP_DB
+// A RAW PLUG-IN MIC MOVES MORE WITH DISTANCE (cs #929, Aran 4 Dec 12:13Z). Opened raw there is no gain
+// control, so a few cm further from the Snowball lowers the speech and the clean SNR with it. His raw takes
+// that lunchtime read clean SNR 26.5-28 against the Oct raw seed's 36.1 (drop 8.1-9.6) on floor -48, every
+// one inside the raw setup lines (SNR >= 24, floor <= -46), and the sample review held 3 of 5. Raw is judged
+// on a 12 dB drop: the seed less 12 is the raw setup line itself, so a hiss-only take (SNR near 0) and a
+// wrong mic (a built-in mic is never the raw plug-in class) are still caught.
+const RAW_DROP_DB = 12
 const BASELINE_KEEP = 30
 const MIN_BASELINE = 5
 const ALERT_EVERY_MS = 30 * 60 * 1000
@@ -150,12 +157,12 @@ function baselineFrom(record, speaker, deviceClass = 'plugged_in') {
  * Judge one take against a baseline. Pure.
  * Returns { flagged, snrDropDb, floorRiseDb } (numbers rounded to 0.1 dB), or null if it cannot be judged.
  */
-function judgeTake(measures, baseline, dropDb = DROP_DB) {
+function judgeTake(measures, baseline, dropDb = (baseline && baseline.deviceClass === 'plugged_in_raw') ? RAW_DROP_DB : DROP_DB) {
   if (!measures || !baseline || !Number.isFinite(measures.cleanSnrDb) || !Number.isFinite(measures.floorDb)) return null
   const r1 = (n) => Math.round(n * 10) / 10
   const snrDropDb = r1(baseline.cleanSnrDb - measures.cleanSnrDb)
   const floorRiseDb = r1(measures.floorDb - baseline.floorDb)
-  return { flagged: snrDropDb > dropDb || floorRiseDb > 2 * dropDb, snrDropDb, floorRiseDb }
+  return { flagged: snrDropDb > dropDb || floorRiseDb > FLOOR_ALONE_DB, snrDropDb, floorRiseDb }
 }
 
 function speakerMessage(verdict, device, deviceClass = 'plugged_in') {

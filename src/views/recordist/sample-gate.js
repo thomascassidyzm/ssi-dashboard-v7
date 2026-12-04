@@ -134,10 +134,24 @@ export async function measureSampleTake({ base, voiceId, url, deviceClass = null
 // one, so a single cough or a door never holds a session (the setup check's RECURS_MIN_TAKES).
 export const SAMPLE_BLOCK_MIN_FLAGGED = 2
 
+/** Is this check flagged only against the speaker's own baseline (no setup-check line crossed)? Pure. */
+export function ownBaselineOnly(check) {
+  const flags = check && Array.isArray(check.flags) ? check.flags : null
+  return !!flags && flags.length > 0 && flags.every((f) => f === 'below_usual')
+}
+
+/** Does any measured take carry a warning (shown, never blocking on its own)? Pure. */
+export function sampleHasWarnings(checks) {
+  return Object.values(checks || {}).some((c) => c && c.measured && Array.isArray(c.hints) && c.hints.length)
+}
+
 /** Why the series may not start, in plain words, or null. Pure. checks: { [id]: { measured, hints } } */
 export function sampleBlockReason(checks, total) {
   const measured = Object.values(checks || {}).filter((c) => c && c.measured)
-  const flagged = measured.filter((c) => Array.isArray(c.hints) && c.hints.length)
+  // Only the setup check's own lines hold the series. A take flagged ONLY against the speaker's own
+  // usual sound (below_usual) is a warning, never a wall (cs #929, Aran 4 Dec 12:13Z: three raw Snowball
+  // takes held his session with no way on): the review shows it and offers "Carry on anyway".
+  const flagged = measured.filter((c) => Array.isArray(c.hints) && c.hints.length && !ownBaselineOnly(c))
   if (flagged.length < SAMPLE_BLOCK_MIN_FLAGGED) return null
   const counts = new Map()
   for (const c of flagged) for (const h of c.hints) counts.set(h, (counts.get(h) || 0) + 1)

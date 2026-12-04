@@ -91,7 +91,7 @@
             <p v-if="sampleBlock" class="note error" data-test="sample-blocked">{{ sampleBlock }}</p>
             <div class="sample-actions">
               <button class="btn-ghost" type="button" data-test="sample-redo" :disabled="sampleApproving || busy" @click="redoSample">Redo these</button>
-              <button v-if="!sampleBlock" class="btn-begin" type="button" data-test="sample-approve" :disabled="sampleApproving || busy" @click="approveSample">{{ sampleApproving ? 'Saving…' : 'Sounds right — carry on' }}</button>
+              <button v-if="!sampleBlock" class="btn-begin" type="button" data-test="sample-approve" :disabled="sampleApproving || busy" @click="approveSample">{{ sampleApproving ? 'Saving…' : (sampleWarned ? 'Carry on anyway' : 'Sounds right — carry on') }}</button>
             </div>
           </div>
           <p v-if="sampleNote" class="note" data-test="sample-note">{{ sampleNote }}</p>
@@ -832,7 +832,7 @@ import { loadFailureMessage } from './recordist/load-failure-message.js'
 import { shouldRefreshQueue } from './recordist/queue-refresh.js'
 import { stripBreakdownMarkers } from '@/utils/breakdownMarkers'
 import { fitRail } from './recordist/rail-fit.js'
-import { readSampleGate, approveSampleGate, approveSampleGateOnUnload, releaseWhenSettled, measureSampleTake, sampleBlockReason, SAMPLE_SIZE } from './recordist/sample-gate.js'
+import { readSampleGate, approveSampleGate, approveSampleGateOnUnload, releaseWhenSettled, measureSampleTake, sampleBlockReason, sampleHasWarnings, SAMPLE_SIZE } from './recordist/sample-gate.js'
 
 const props = defineProps({ voiceId: { type: String, required: true } })
 // The page around a booth with language tabs (RecordistBooth.vue) holds the other tabs still mid-take.
@@ -4170,11 +4170,12 @@ watch(sampleHeld, async (held) => {
     sampleChecks.value = { ...sampleChecks.value, [id]: { measuring: true } }
     const url = localTakeUrls.get(id) || storedUrlFor(id)
     const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, deviceClass: boothClass, device: takeMicLabels.get(id) || micLabel(), withKey: withBoothKey })
-    sampleChecks.value = { ...sampleChecks.value, [id]: r ? { measured: !!r.measured, hints: r.hints || [] } : { measured: false, hints: [] } }
+    sampleChecks.value = { ...sampleChecks.value, [id]: r ? { measured: !!r.measured, hints: r.hints || [], flags: r.flags || [] } : { measured: false, hints: [] } }
   }
 })
 // Measured, not only heard (cs #21·AO): enough flagged takes and the series does not start.
 const sampleBlock = computed(() => sampleBlockReason(sampleChecks.value, sampleIds.value.length))
+const sampleWarned = computed(() => sampleHasWarnings(sampleChecks.value))
 function sampleCheckWords(id) {
   const c = sampleChecks.value[id]
   if (!c || c.measuring) return 'checking…'

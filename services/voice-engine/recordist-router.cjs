@@ -3657,6 +3657,14 @@ module.exports = function createRecordistRouter({
           ? 'Much noisier than your usual phone recordings: move somewhere quieter and hold the phone at reading distance.'
           : "Much noisier than your usual recordings: check your plug-in mic is connected and chosen, and you're close to it.")
       }
+      // One line per measured sample take (cs #929): the review said nothing to the log, so a held five
+      // could not be told apart from a wrong class, a wrong baseline or a real bad take.
+      const b = own && own.baseline
+      logger.log(`[SampleGate] measure voice=${req.params.voiceId} class=${deviceClass || 'none'} sent=${parsed.fields.deviceClass || 'none'} ` +
+        `snr=${measures.cleanSnrDb} floor=${measures.floorDb} ` +
+        `baseline=${b ? `${b.cleanSnrDb}/${b.floorDb} n=${b.n} (${b.basis})` : 'none'} ` +
+        `drop=${own && own.checked ? own.snrDropDb : '-'} rise=${own && own.checked ? own.floorRiseDb : '-'} ` +
+        `flags=${flags.join(',') || 'none'} device=${device ? device.split(' · ').slice(0, 3).join(' · ') : 'none'}`)
       res.json({ measured: true, measures, flags, hints, ownBaseline: own })
     } catch (err) {
       logger.error(`[Recordist] sample-gate measure: ${err.message}`)
