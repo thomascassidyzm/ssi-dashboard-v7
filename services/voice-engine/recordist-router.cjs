@@ -3742,8 +3742,17 @@ module.exports = function createRecordistRouter({
       // THE PREVIEW IS HELD TO THE SPEAKER'S OWN SOUND ON THIS KIND OF DEVICE TOO (cs #21·AO). Catrin
       // passed her five because "they sounded ok on her speakers"; these numbers would not have.
       const sentClass = parsed.fields.deviceClass === 'phone' || parsed.fields.deviceClass === 'plugged_in' ? parsed.fields.deviceClass : null
-      const deviceClass = sentClass === 'plugged_in' && setupCheck.isRawCapture(device) ? 'plugged_in_raw' : sentClass
+      const deviceClass = sentClass === 'plugged_in' ? (setupCheck.plugInCaptureClass(device) || sentClass) : sentClass
       const own = deviceClass ? await takeQualityDrift.judgeSample({ voiceId: req.params.voiceId, measures, deviceClass }) : { checked: false }
+      // A PLUG-IN MIC IS JUDGED ON ITS OWN SOUND (cs #965·AO, Aran 4 Dec 14:12 UK). When the speaker's own
+      // baseline for this mic and capture says this take is as clean as usual, the fixed room line's 'noise'
+      // flag goes: it is his room on his mic as it always sounds. Phones, built-in and wireless mics never get
+      // here (plugInCaptureClass is null for them), and with no baseline the fixed line stands.
+      if (/^plugged_in_raw/.test(deviceClass || '') && own.checked && !own.flagged && flags.includes('noise')) {
+        flags.splice(flags.indexOf('noise'), 1)
+        const h = hints.indexOf(setupCheck.SETUP_HINTS.noise)
+        if (h !== -1) hints.splice(h, 1)
+      }
       if (own.checked && own.flagged) {
         flags.push('below_usual')
         hints.push(deviceClass === 'phone'

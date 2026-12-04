@@ -95,7 +95,8 @@
             <p v-if="sampleBlock" class="note error" data-test="sample-blocked">{{ sampleBlock }}</p>
             <div class="sample-actions">
               <button class="btn-ghost" type="button" data-test="sample-redo" :disabled="sampleApproving || busy" @click="redoSample">Redo these</button>
-              <button v-if="!sampleBlock" class="btn-begin" type="button" data-test="sample-approve" :disabled="sampleApproving || busy" @click="approveSample">{{ sampleApproving ? 'Saving…' : (sampleWarned ? 'Carry on anyway' : 'Sounds right — carry on') }}</button>
+              <!-- ALWAYS OFFERED (cs #965·AO, Aran 4 Dec 14:12 UK): the warnings and the block note stay on screen; the wall goes. -->
+              <button class="btn-begin" type="button" data-test="sample-approve" :disabled="sampleApproving || busy" @click="approveSample">{{ sampleApproving ? 'Saving…' : ((sampleWarned || sampleBlock) ? 'Carry on anyway' : 'Sounds right — carry on') }}</button>
             </div>
           </div>
           <p v-if="sampleNote" class="note" data-test="sample-note">{{ sampleNote }}</p>
@@ -4372,7 +4373,7 @@ function sampleCheckWords(id) {
 // the bulk. If the store is down the booth carries on anyway (never stranded); this tab remembers
 // the pass, so a reload here does not ask again (sample-gate.js approveSampleGate).
 async function approveSample() {
-  if (sampleApproving.value || sampleBlock.value) return
+  if (sampleApproving.value) return
   sampleApproving.value = true
   stopPlayback()
   // Reopen the mic while the review still holds reloads. If permission fails, leave the

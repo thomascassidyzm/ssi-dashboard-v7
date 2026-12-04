@@ -48,7 +48,7 @@
 
 'use strict'
 
-const { isRawCapture } = require('./recordist-setup-check.cjs')
+const { plugInCaptureClass } = require('./recordist-setup-check.cjs')
 
 const DROP_DB = 8
 // A FLOOR THAT ROSE WHILE THE SPEECH ROSE WITH IT IS A LEVEL CHANGE, NOT A WORSE TAKE (cs #918, Aran 4 Dec
@@ -106,7 +106,9 @@ function isPluggedDevice(device) {
 // plugged_in_raw (cs #907): a plug-in mic opened raw (recordist-setup-check isRawCapture) reads ~20 dB
 // noisier than the same mic processed, so it keeps its own baseline: judged against the speaker's own raw
 // takes, never the processed Snowball seed (every raw take would read as a bad week and none would join).
-const DEVICE_CLASSES = Object.freeze(['plugged_in', 'phone', 'plugged_in_raw'])
+// plugged_in_raw_ns (cs #965·AO): the same plug-in mic with the browser's noise suppression on (EC, AGC off)
+// keeps a baseline of its own -- cleaner than raw, noisier than the old processed seed -- built from its own takes.
+const DEVICE_CLASSES = Object.freeze(['plugged_in', 'phone', 'plugged_in_raw', 'plugged_in_raw_ns'])
 const PHONE_UA = /\b(iPhone|iPad|iPod|Android|Mobile)\b/
 const WIRELESS = /\b(airpods|bluetooth|hands-?free)\b/i
 
@@ -115,7 +117,7 @@ function deviceClassOf(device) {
   const d = String(device || '')
   const token = /\bclass:(phone|plugged_in)\b/.exec(d)
   const base = token ? token[1] : (PHONE_UA.test(d) ? 'phone' : 'plugged_in')
-  return base === 'plugged_in' && isRawCapture(d) ? 'plugged_in_raw' : base
+  return base === 'plugged_in' ? (plugInCaptureClass(d) || base) : base
 }
 
 /** May a take that was not flagged join its class's baseline? Pure. */
@@ -157,7 +159,7 @@ function baselineFrom(record, speaker, deviceClass = 'plugged_in') {
  * Judge one take against a baseline. Pure.
  * Returns { flagged, snrDropDb, floorRiseDb } (numbers rounded to 0.1 dB), or null if it cannot be judged.
  */
-function judgeTake(measures, baseline, dropDb = (baseline && baseline.deviceClass === 'plugged_in_raw') ? RAW_DROP_DB : DROP_DB) {
+function judgeTake(measures, baseline, dropDb = (baseline && /^plugged_in_raw/.test(baseline.deviceClass || '')) ? RAW_DROP_DB : DROP_DB) {
   if (!measures || !baseline || !Number.isFinite(measures.cleanSnrDb) || !Number.isFinite(measures.floorDb)) return null
   const r1 = (n) => Math.round(n * 10) / 10
   const snrDropDb = r1(baseline.cleanSnrDb - measures.cleanSnrDb)

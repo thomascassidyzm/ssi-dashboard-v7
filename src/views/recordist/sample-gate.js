@@ -156,5 +156,6 @@ export function sampleBlockReason(checks, total) {
   const counts = new Map()
   for (const c of flagged) for (const h of c.hints) counts.set(h, (counts.get(h) || 0) + 1)
   const top = [...counts.entries()].sort((a, b) => b[1] - a[1])[0][0]
-  return `${flagged.length} of your ${total || measured.length} takes don't sound right yet, so the rest of the session waits. ${top} Then tap Redo these.`
+  // Advice, never a wall (cs #965·AO): "Carry on anyway" is always beside Redo these.
+  return `${flagged.length} of your ${total || measured.length} takes don't sound right yet. ${top} Then tap Redo these, or Carry on anyway if you're happy with how they sound.`
 }

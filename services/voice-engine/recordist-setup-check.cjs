@@ -196,16 +196,30 @@ const RAW_SETUP_VERDICT = Object.freeze({
 })
 
 // The take's provenance string (RecordistRoom micLabel): "<mic label> · capture:<p> · got:ec#ns#agc#@#k · class:<c> · <UA>".
-const RAW_GOT = /(^| · )got:ec0ns0agc0@/
+// A PLUG-IN MIC IS KNOWN BY WHAT IT IS, NOT BY ONE PROCESSING BIT (cs #965·AO, Aran 4 Dec 14:12 UK). The
+// capture settings are Tom's side and move (cs #962 took noise suppression off, bc64d04b4 put it back on
+// 4 Dec 13:55 UK); when RAW_GOT matched only ns0, Aran's Snowball takes (got:ec0ns1agc0) fell back to the
+// processed lines and the 8 Oct processed seed and three of his five were held. So: a plug-in label, not a
+// phone, not a built-in/wireless mic, echo cancel off and AGC off, whatever the noise-suppression bit says.
+// The ns bit only picks the baseline it is judged against (plugInCaptureClass), so ns-on takes and raw
+// takes never share a yardstick.
+const RAW_GOT = /(^| · )got:ec0ns([01])agc0@/
 const NOT_PLUG_IN_MIC = /\b(internal|built-in|builtin|macbook|imac|iphone|microphone array|airpods|bluetooth|hands-?free)\b/i
 const PHONE_DEVICE = /\bclass:phone\b|\b(iPhone|iPad|iPod|Android|Mobile)\b/
 
-/** Did this take come off a plug-in mic with the browser's processing all off (raw)? Pure. */
-function isRawCapture(device) {
+/** 'plugged_in_raw' (ns off) | 'plugged_in_raw_ns' (ns on) for a plug-in mic opened with EC and AGC off, else null. Pure. */
+function plugInCaptureClass(device) {
   const d = String(device || '')
-  if (!RAW_GOT.test(d) || PHONE_DEVICE.test(d)) return false
+  const m = RAW_GOT.exec(d)
+  if (!m || PHONE_DEVICE.test(d)) return null
   const label = d.split(' · ')[0].replace(/^\s*(default|communications)\s*-\s*/i, '').trim()
-  return !!label && !NOT_PLUG_IN_MIC.test(label)
+  if (!label || NOT_PLUG_IN_MIC.test(label)) return null
+  return m[2] === '1' ? 'plugged_in_raw_ns' : 'plugged_in_raw'
+}
+
+/** Did this take come off a plug-in mic with echo cancel and AGC off (any ns)? Pure. */
+function isRawCapture(device) {
+  return plugInCaptureClass(device) !== null
 }
 
 /** The verdict lines for one take, from its provenance string. Pure. */
@@ -390,6 +404,7 @@ module.exports = {
   SETUP_VERDICT,
   RAW_SETUP_VERDICT,
   isRawCapture,
+  plugInCaptureClass,
   verdictThresholdsFor,
   SETUP_HINTS,
   MEASURE_VERSION,
