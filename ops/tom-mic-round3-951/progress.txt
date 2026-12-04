@@ -1,0 +1,10 @@
+2026-12-04 — #951·AO. Item 1 only: round-3 recording pod. Item 2 (offline enhancement comparison) is separable and will be dispatched as a new job at handoff.
+Read prior #6·AO report and /d/9fd5ee52, /d/bea7217c. Reuse that rescue work in item 2; no repeat rescue or live-chain edits here.
+Existing round-1 and round-2 pods verified via Popty API. No round-3 pod exists before this job.
+GAP: at 13:08 UTC, round-2 scoped booth queue reports 10 unrecorded lines, and latest-takes lists round-1 wording. Do not equate the recent chat statement about ten takes with round-2 recordings without checking the take history.
+DONE: created held pod zzz_test2_for_eng:tom-english-mic-20261204-r3 via create-authored; set solo_readers=[human_tom_zzz] via existing API. Request body in create.json remains dry-run by default. No direct database code.
+VERIFIED: local and public Popty booth API both return total=10, remaining=10, recorded=0, notReady=[]; all queue text matches the request. Public booth page HTTP 200. No browser interaction or Mac microphone capture was tested from this machine.
+LINK: https://popty.app/r/human_tom_zzz?course=zzz_test2_for_eng&pod=tom-english-mic-20261204-r3
+No live recorder or mastering code changed. Pod content is live through existing API; git branch is not merged or deployed.
+NEXT: dispatch continuation.txt as a separate job after pushing this branch. Comparison awaits actual round-3 takes and verified NEOM reference identity.
+Evidence: /home/tomcassidy/ssi-evidence/tom-mic-round3-951/ (API request/result and queue snapshot).
