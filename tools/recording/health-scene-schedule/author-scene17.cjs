@@ -15,7 +15,7 @@ const X = {
   chest: P("brest chi", "chest", null, "the chi goes with eich, as scene 8's 'prydau chi'"),
   tummy: P("bol chi", "tummy", null, "the chi goes with eich"),
   breath: P("cymrwch anadl", "take a breath", null, "kept whole: 'take' alone is scene 1's 'cymryd'"),
-  deep: P("ddofn", "deep", "dwfn", "met as 'ddofn' after the feminine 'anadl'; introduced as plain 'dwfn'"),
+  deep: P("ddofn", "deep", "dofn", "met as 'ddofn' after the feminine 'anadl'; said alone and introduced as 'dofn', the feminine form unmutated (Aran, 2026-12-04, cs #987)"),
   andOut: P("ac allan", "and out"),
   hurts: P("yn brifo", "hurts", null, "said ''na rywbeth yn brifo' / 'o'n brifo'"),
   exactly: P("yn union", "exactly"),

@@ -47,14 +47,16 @@ const KNOWN_RADICALS = ["gwneith", "gwnaiff", "gwnes", "gwnaeth", "gwnewch", "gw
   "medra", "medrwch", "medrith", "daw", "caiff", "cewch", "cawn", "cael", "basach", "basa", "glas", "gwyn", "dwfn", "galla", "gallwch"];
 
 /**
- * DROPPED-TRIGGER OPENERS AWAITING ARAN (cs #973 review page): spoken forms whose trigger is dropped in speech
- * ("wna i ddim", "fydd o ddim", "fasach chi", "wnewch chi", "chewch chi", "fedra i ddim") and adverbial mutations
- * ("ddwywaith y dydd", "ddydd neu nos", "gynta,"). Aran rules on them on the review page; until then the
- * MUTATED-STANDALONE stop-check lets these openers through rather than auto-correcting them (ambiguous goes to
- * Aran, never to an auto-fix). When he rules, move the word to KEEP_AS_SPOKEN (keep) or give the pieces introCy (fix).
+ * ARAN'S 2026-12-04 RULING on the cs #973 review page (/d/6d5bfbd9), his "Y" to: "Keep 'bob amser' and 'ddwywaith y
+ * dydd' mutated, change 'fwya un' and 'ddofn', and take the worker's advice on the rest?" These openers are the
+ * spoken form itself when said alone: dropped-trigger questions ('Fedrwch chi?', 'Wnewch chi', 'Fasach chi') and
+ * negatives ('Wna i ddim', 'Fydd o ddim', 'Chewch chi mo...'), 'Gynta,' with 'yn' dropped, and adverbial mutations
+ * ('bob amser', 'Bob cam', 'ddwywaith y dydd', 'ddydd neu nos'). The MUTATED-STANDALONE stop-check lets them through.
+ * NOT on it, so refused alone: 'fwya' (22.06b says 'mwya un' alone) and 'ddofn' (17.02a says 'dofn' alone).
+ * (Was PENDING_ARAN until the ruling; cs #987.)
  */
-const PENDING_ARAN = new Set(["wna", "wnewch", "wnawn", "wneith", "fydd", "fasach", "fedra", "fedrwch", "chewch", "ddwywaith", "ddydd",
-  "fwya", "gynta", "bob", "ddofn"]);
+const ARAN_KEPT_1204 = new Set(["wna", "wnewch", "wnawn", "wneith", "fydd", "fasach", "fedra", "fedrwch", "chewch", "gynta",
+  "bob", "ddwywaith", "ddydd"]);
 
 // nasal / aspirate digraphs -> radical initial
 const NASAL = [["ngh", "c"], ["mh", "p"], ["nh", "t"], ["ng", "g"]];
@@ -124,7 +126,7 @@ function standaloneCy(p) {
  */
 function mutatedStandaloneErrors(sentences, lexTexts) {
   const lex = lexiconOf(lexTexts), errs = [];
-  const hit = (text) => { const m = mutatedOpener(text, lex); return m && !PENDING_ARAN.has(m.word) ? m : null; };
+  const hit = (text) => { const m = mutatedOpener(text, lex); return m && !ARAN_KEPT_1204.has(m.word) ? m : null; };
   for (const s of sentences) for (const b of s.builds) {
     if (b.duplicateOf) continue;
     const mb = hit(b.cy);
@@ -139,4 +141,4 @@ function mutatedStandaloneErrors(sentences, lexTexts) {
   return errs;
 }
 
-module.exports = { mutatedStandaloneErrors, KEEP_AS_SPOKEN, KNOWN_RADICALS, PENDING_ARAN, radicalCandidates, lexiconOf, mutatedOpener, standaloneCy, firstWord, normWord };
+module.exports = { mutatedStandaloneErrors, KEEP_AS_SPOKEN, KNOWN_RADICALS, ARAN_KEPT_1204, radicalCandidates, lexiconOf, mutatedOpener, standaloneCy, firstWord, normWord };

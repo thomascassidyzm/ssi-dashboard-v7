@@ -46,7 +46,7 @@ add("05", "SC22-F01-S05", "Mi fedrwch, yn hollol — mae'r rhan fwya o bobl ar y
   ["2 builds at the dash."]);
 add("06", "SC22-F01-S05", "Torrwch y diodydd melys gynta — dyna'r fuddugoliaeth fwya un — ac mi wnawn ni ail-brofi ymhen tri mis.", "Cut the sugary drinks first, that's the single biggest win, and we'll re-test in three months.",
   [X.torrwch(),
-   B("dyna'r fuddugoliaeth fwya un", "that's the single biggest win", [P("dyna'r", "that's the"), P("fuddugoliaeth", "win", "buddugoliaeth", "met as 'fuddugoliaeth' after 'y' (a feminine noun); introduced unmutated as 'buddugoliaeth'"), P("fwya un", "single biggest")], ["that's the win", "that's the single biggest win"]),
+   B("dyna'r fuddugoliaeth fwya un", "that's the single biggest win", [P("dyna'r", "that's the"), P("fuddugoliaeth", "win", "buddugoliaeth", "met as 'fuddugoliaeth' after 'y' (a feminine noun); introduced unmutated as 'buddugoliaeth'"), P("fwya un", "single biggest", "mwya un", "met as 'fwya un' after the feminine 'buddugoliaeth'; said alone unmutated as 'mwya un' (Aran, 2026-12-04, cs #987)")], ["that's the win", "that's the single biggest win"]),
    X.ailBrofi()],
   ["3 builds, at each dash.", "'gynta' is scene 1's 'first' (cynta), met softened as in scene 1."]);
 

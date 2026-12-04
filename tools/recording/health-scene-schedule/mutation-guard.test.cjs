@@ -30,9 +30,32 @@ test("MUTATED-STANDALONE refuses a mutated piece said alone, passes one with its
   const S = [{ builds: [
     { id: "x1", cy: "isio ofyn", pieces: [{ cy: "isio" }, { cy: "ofyn" }] },
     { id: "x2", cy: "isio ofyn", pieces: [{ cy: "isio" }, { cy: "ofyn", introCy: "gofyn" }] },
-    { id: "x3", cy: "Wna i ddim", pieces: [{ cy: "Wna i ddim" }] }, // PENDING_ARAN: the review page decides
+    { id: "x3", cy: "Wna i ddim", pieces: [{ cy: "Wna i ddim" }] }, // ARAN_KEPT_1204: said as spoken
   ] }];
   const errs = g.mutatedStandaloneErrors(S, ["gofyn isio"]);
   assert.strictEqual(errs.length, 1);
   assert.match(errs[0], /^MUTATED-STANDALONE x1#2 /);
+});
+
+test("Aran 2026-12-04: his kept spoken forms pass alone; 'fwya un' and 'ddofn' are refused alone", () => {
+  const lexT = ["gwna gwnewch medrwch cynta pob amser dwywaith dydd mwya dofn dwfn cymrwch anadl buddugoliaeth y i mewn mi"];
+  const alone = (id, cy, introCy) => ({ id, cy: "x " + cy, pieces: [{ cy: "x" }, { cy, ...(introCy ? { introCy } : {}) }] });
+  const kept = ["bob amser", "ddwywaith y dydd", "Wna i ddim", "Fedrwch chi?", "Gynta", "Bob cam", "ddydd neu nos", "Wnewch chi"];
+  assert.deepStrictEqual(g.mutatedStandaloneErrors([{ builds: kept.map((k, i) => alone("k" + i, k)) }], lexT), []);
+  for (const k of kept) assert.strictEqual(g.mutatedStandaloneErrors([{ builds: [{ id: "b", cy: k, pieces: [{ cy: k }] }] }], lexT).length, 0, k);
+  const errs = g.mutatedStandaloneErrors([{ builds: [alone("f", "fwya un"), alone("d", "ddofn")] }], lexT);
+  assert.strictEqual(errs.length, 2);
+  assert.match(errs[0], /f#2 .*'fwya'/);
+  assert.match(errs[1], /d#2 .*'ddofn'/);
+  assert.ok(!g.ARAN_KEPT_1204.has("fwya") && !g.ARAN_KEPT_1204.has("ddofn"));
+});
+
+test("Aran 2026-12-04: 'fwya un' -> 'mwya un' and 'ddofn' -> 'dofn' when said alone, and then pass", () => {
+  assert.strictEqual(g.standaloneCy({ cy: "fwya un", introCy: "mwya un" }), "mwya un");
+  assert.strictEqual(g.standaloneCy({ cy: "ddofn", introCy: "dofn" }), "dofn");
+  const S = [{ builds: [
+    { id: "f", cy: "x fwya un", pieces: [{ cy: "x" }, { cy: "fwya un", introCy: "mwya un" }] },
+    { id: "d", cy: "x ddofn", pieces: [{ cy: "x" }, { cy: "ddofn", introCy: "dofn" }] },
+  ] }];
+  assert.deepStrictEqual(g.mutatedStandaloneErrors(S, ["mwya dofn"]), []);
 });
