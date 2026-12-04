@@ -4109,7 +4109,7 @@ watch(sampleHeld, async (held) => {
     if (sampleChecks.value[id]) continue
     sampleChecks.value = { ...sampleChecks.value, [id]: { measuring: true } }
     const url = localTakeUrls.get(id) || storedUrlFor(id)
-    const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, deviceClass: boothClass, withKey: withBoothKey })
+    const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, deviceClass: boothClass, device: micLabel(), withKey: withBoothKey })
     sampleChecks.value = { ...sampleChecks.value, [id]: r ? { measured: !!r.measured, hints: r.hints || [] } : { measured: false, hints: [] } }
   }
 })

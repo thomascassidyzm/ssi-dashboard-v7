@@ -3640,12 +3640,16 @@ module.exports = function createRecordistRouter({
       if (!parsed.buffer || !parsed.buffer.length) return res.status(400).json({ error: 'no audio part in the upload' })
       const measures = await setupCheck.measureTake(parsed.buffer, parsed.fields.mimeType || parsed.mimeType || DEFAULT_TAKE_MIME)
       if (!measures) return res.json({ measured: false, flags: [], hints: [] })
-      const judged = setupCheck.judgeSetupCheck([{ id: 'take', ...measures }])
+      // The take's mic record (RecordistRoom micLabel), when the booth sends it: a plug-in mic opened raw is
+      // held to the raw lines and its own raw baseline, as the room gate holds the same take (cs #907).
+      const device = typeof parsed.fields.device === 'string' ? parsed.fields.device.slice(0, 400) : null
+      const judged = setupCheck.judgeSetupCheck([{ id: 'take', ...measures }], setupCheck.verdictThresholdsFor(device))
       const flags = (judged.perTake[0] && judged.perTake[0].flags) || []
       const hints = flags.map((f) => setupCheck.SETUP_HINTS[f]).filter(Boolean)
       // THE PREVIEW IS HELD TO THE SPEAKER'S OWN SOUND ON THIS KIND OF DEVICE TOO (cs #21·AO). Catrin
       // passed her five because "they sounded ok on her speakers"; these numbers would not have.
-      const deviceClass = parsed.fields.deviceClass === 'phone' || parsed.fields.deviceClass === 'plugged_in' ? parsed.fields.deviceClass : null
+      const sentClass = parsed.fields.deviceClass === 'phone' || parsed.fields.deviceClass === 'plugged_in' ? parsed.fields.deviceClass : null
+      const deviceClass = sentClass === 'plugged_in' && setupCheck.isRawCapture(device) ? 'plugged_in_raw' : sentClass
       const own = deviceClass ? await takeQualityDrift.judgeSample({ voiceId: req.params.voiceId, measures, deviceClass }) : { checked: false }
       if (own.checked && own.flagged) {
         flags.push('below_usual')

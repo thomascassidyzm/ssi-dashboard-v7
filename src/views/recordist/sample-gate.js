@@ -110,7 +110,7 @@ export function approveSampleGateOnUnload({ base, voiceId, build = RECORDER_BUIL
  * The advisory sound check on ONE saved take (the bytes already on this device). Null when it
  * cannot say — an unmeasured take is shown unmeasured, never failed, and never blocks anything.
  */
-export async function measureSampleTake({ base, voiceId, url, deviceClass = null, withKey = (u) => u, fetchImpl = fetch }) {
+export async function measureSampleTake({ base, voiceId, url, deviceClass = null, device = null, withKey = (u) => u, fetchImpl = fetch }) {
   if (!url) return null
   try {
     const blob = await (await fetchImpl(url)).blob()
@@ -118,6 +118,8 @@ export async function measureSampleTake({ base, voiceId, url, deviceClass = null
     form.append('mimeType', blob.type || 'audio/webm')
     // The speaker's own baseline is kept per kind of device (cs #21·AO): say which this is.
     if (deviceClass) form.append('deviceClass', deviceClass)
+    // The mic record (micLabel): a plug-in mic opened raw is judged on the raw lines (cs #907).
+    if (device) form.append('device', device)
     form.append('audio', blob, 'take')
     const res = await fetchImpl(withKey(`${base}/api/recording/voice/${encodeURIComponent(voiceId)}/sample-gate/measure`, voiceId), { method: 'POST', body: form })
     if (!res.ok) return null

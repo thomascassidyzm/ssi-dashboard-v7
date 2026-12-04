@@ -47,6 +47,8 @@
 
 'use strict'
 
+const { isRawCapture } = require('./recordist-setup-check.cjs')
+
 const DROP_DB = 8
 const BASELINE_KEEP = 30
 const MIN_BASELINE = 5
@@ -56,6 +58,12 @@ const FLAG_KEEP_MS = 10 * 60 * 1000
 // The same words the server's room gate uses for a laptop's own mic (recording-upload-helpers BUILT_IN_MIC),
 // plus phones' own mics: a take on one of these is compared, never learned from.
 const NOT_PLUGGED = /\b(internal mic|internal|built-in|builtin|macbook|imac|iphone microphone|microphone array|airpods|bluetooth|hands-?free)\b/i
+
+// Raw plug-in-mic seed (cs #907): measureTake on the raw bytes of 90 of Aran's accepted 21-28 Oct cym_n
+// takes, Blue Snowball, capture:pro ec0 ns0 agc0 -- median floor -59.8, clean SNR 36.1.
+const SEED_RAW_BASELINES = Object.freeze({
+  aran: Object.freeze({ floorDb: -59.8, cleanSnrDb: 36.1, n: 90, basis: 'raw Blue Snowball takes 21-28 Oct 2026 (cs #907)' }),
+})
 
 const SEED_BASELINES = Object.freeze({
   aran: Object.freeze({ floorDb: -83, cleanSnrDb: 67, n: 13, basis: 'recordist-setup-check calibration 2026-10-08, Blue Snowball USB' }),
@@ -80,7 +88,10 @@ function isPluggedDevice(device) {
   return !!label && !NOT_PLUGGED.test(label)
 }
 
-const DEVICE_CLASSES = Object.freeze(['plugged_in', 'phone'])
+// plugged_in_raw (cs #907): a plug-in mic opened raw (recordist-setup-check isRawCapture) reads ~20 dB
+// noisier than the same mic processed, so it keeps its own baseline: judged against the speaker's own raw
+// takes, never the processed Snowball seed (every raw take would read as a bad week and none would join).
+const DEVICE_CLASSES = Object.freeze(['plugged_in', 'phone', 'plugged_in_raw'])
 const PHONE_UA = /\b(iPhone|iPad|iPod|Android|Mobile)\b/
 const WIRELESS = /\b(airpods|bluetooth|hands-?free)\b/i
 
@@ -88,8 +99,8 @@ const WIRELESS = /\b(airpods|bluetooth|hands-?free)\b/i
 function deviceClassOf(device) {
   const d = String(device || '')
   const token = /\bclass:(phone|plugged_in)\b/.exec(d)
-  if (token) return token[1]
-  return PHONE_UA.test(d) ? 'phone' : 'plugged_in'
+  const base = token ? token[1] : (PHONE_UA.test(d) ? 'phone' : 'plugged_in')
+  return base === 'plugged_in' && isRawCapture(d) ? 'plugged_in_raw' : base
 }
 
 /** May a take that was not flagged join its class's baseline? Pure. */
@@ -123,6 +134,7 @@ function baselineFrom(record, speaker, deviceClass = 'plugged_in') {
     return { floorDb: median(takes.map(t => t.floorDb)), cleanSnrDb: median(takes.map(t => t.cleanSnrDb)), n: takes.length, basis: deviceClass === 'phone' ? 'own recent phone takes' : 'own recent plug-in-mic takes', deviceClass }
   }
   // The seeds are Snowball calibrations: plug-in only, never a phone's yardstick.
+  if (deviceClass === 'plugged_in_raw') return SEED_RAW_BASELINES[speaker] ? { ...SEED_RAW_BASELINES[speaker], deviceClass } : null
   return deviceClass === 'plugged_in' && SEED_BASELINES[speaker] ? { ...SEED_BASELINES[speaker], deviceClass } : null
 }
 
@@ -268,7 +280,7 @@ function sharedTakeQualityDrift(opts = {}) {
 }
 
 module.exports = {
-  DROP_DB, BASELINE_KEEP, MIN_BASELINE, SEED_BASELINES, DEVICE_CLASSES,
+  DROP_DB, BASELINE_KEEP, MIN_BASELINE, SEED_BASELINES, SEED_RAW_BASELINES, DEVICE_CLASSES,
   speakerKeyFor, isPluggedDevice, deviceClassOf, joinsBaseline, takesFor, baselineFrom, judgeTake, speakerMessage, ownerFor,
   createTakeQualityDrift, sharedTakeQualityDrift,
 }

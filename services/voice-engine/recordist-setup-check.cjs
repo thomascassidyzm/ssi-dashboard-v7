@@ -176,6 +176,43 @@ const SETUP_VERDICT = Object.freeze({
   RECURS_SHARE: 0.3,
   RECURS_MIN_TAKES: 2,
 })
+// RAW CAPTURE ON A PLUG-IN MIC (cs #907, Aran YES 4 Dec 2026). SETUP_VERDICT above was calibrated on
+// takes the browser had PROCESSED (noise suppression / echo cancel on, opus gating the gaps), whose quiet
+// floor reads -80 or lower. A plug-in mic opened raw (#415: got:ec0ns0agc0) shows the room and the mic's
+// own hiss as they are, so the same room reads ~20 dB higher. Measured with measureTake on the RAW stored
+// bytes of 90 of Aran's own accepted cym_n takes, 21-28 Oct 2026, Blue Snowball, capture:pro ec0 ns0 agc0
+// (the sessions he and Tom treat as his good sound): floor -69.2 / -59.8 / -50.5, speech -28.4 worst,
+// clean SNR 27.8 / 36.1 / 46.7 (min / median / max), clipping 0. His five refused 3 Dec raw takes:
+// floor -64.8..-62.4, SNR 37.4..39.8 -- inside that spread. So raw takes are judged on their own lines,
+// set clear of the worst accepted raw take as SETUP_VERDICT's are; speech level and clipping are unchanged
+// (raw does not move them). A floor above -46 dBFS or SNR under 24 on a raw plug-in mic is still a noisy
+// room and is still refused. Phones and built-in mics never qualify: they keep SETUP_VERDICT.
+const RAW_SETUP_VERDICT = Object.freeze({
+  ...SETUP_VERDICT,
+  /** Worst accepted raw: -50.5. */
+  NOISE_FLOOR_MAX_DB: -46,
+  /** Worst accepted raw: 27.8. */
+  CLEAN_SNR_MIN_DB: 24,
+})
+
+// The take's provenance string (RecordistRoom micLabel): "<mic label> · capture:<p> · got:ec#ns#agc#@#k · class:<c> · <UA>".
+const RAW_GOT = /(^| · )got:ec0ns0agc0@/
+const NOT_PLUG_IN_MIC = /\b(internal|built-in|builtin|macbook|imac|iphone|microphone array|airpods|bluetooth|hands-?free)\b/i
+const PHONE_DEVICE = /\bclass:phone\b|\b(iPhone|iPad|iPod|Android|Mobile)\b/
+
+/** Did this take come off a plug-in mic with the browser's processing all off (raw)? Pure. */
+function isRawCapture(device) {
+  const d = String(device || '')
+  if (!RAW_GOT.test(d) || PHONE_DEVICE.test(d)) return false
+  const label = d.split(' · ')[0].replace(/^\s*(default|communications)\s*-\s*/i, '').trim()
+  return !!label && !NOT_PLUG_IN_MIC.test(label)
+}
+
+/** The verdict lines for one take, from its provenance string. Pure. */
+function verdictThresholdsFor(device) {
+  return isRawCapture(device) ? RAW_SETUP_VERDICT : SETUP_VERDICT
+}
+
 // 3: clipFracPct stored unrounded (job #443); v2 takes kept the rounded value, so they must be remeasured.
 const MEASURE_VERSION = 3
 
@@ -351,6 +388,9 @@ module.exports = {
   isMeasuredVerdict,
   judgeSetupCheck,
   SETUP_VERDICT,
+  RAW_SETUP_VERDICT,
+  isRawCapture,
+  verdictThresholdsFor,
   SETUP_HINTS,
   MEASURE_VERSION,
 }

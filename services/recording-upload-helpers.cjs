@@ -448,9 +448,14 @@ function roomMessage(flag, device = null) {
 }
 
 /** The room verdict on one take's measures (recordist-setup-check measureTake). Pure. */
-function roomVerdict(measures, setupCheck) {
+// A take off a plug-in mic opened RAW is held to the raw lines (cs #907: recordist-setup-check RAW_SETUP_VERDICT).
+function roomThresholds(setupCheck, device) {
+  return typeof setupCheck.verdictThresholdsFor === 'function' ? setupCheck.verdictThresholdsFor(device) : setupCheck.SETUP_VERDICT
+}
+
+function roomVerdict(measures, setupCheck, device = null) {
   if (!measures || !Number.isFinite(measures.speechDb) || !Number.isFinite(measures.floorDb)) return { checked: false, flags: [] }
-  const judged = setupCheck.judgeSetupCheck([{ id: 'take', ...measures }])
+  const judged = setupCheck.judgeSetupCheck([{ id: 'take', ...measures }], roomThresholds(setupCheck, device))
   const flags = (judged.perTake[0] && judged.perTake[0].flags) || []
   return { checked: true, flags, pass: flags.length === 0 }
 }
@@ -461,7 +466,7 @@ async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device 
     return null
   }
   const measures = await setupCheck.measureTake(rawBuffer, mimeType).catch(() => null)
-  const verdict = roomVerdict(measures, setupCheck)
+  const verdict = roomVerdict(measures, setupCheck, device)
   // The measures of a take that PASSES go to the caller too: the per-speaker comparison (cs #13·AO,
   // voice-engine/take-quality-drift.cjs) reads the room gate's own numbers rather than measuring again.
   if (verdict.checked && verdict.pass && typeof onMeasured === 'function') {
@@ -472,7 +477,7 @@ async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device 
     return null
   }
   if (verdict.pass) return null
-  const detail = { flags: verdict.flags, device: device || null, floorDb: measures.floorDb, speechDb: measures.speechDb, cleanSnrDb: measures.cleanSnrDb, clipFracPct: measures.clipFracPct, thresholds: setupCheck.SETUP_VERDICT }
+  const detail = { flags: verdict.flags, device: device || null, floorDb: measures.floorDb, speechDb: measures.speechDb, cleanSnrDb: measures.cleanSnrDb, clipFracPct: measures.clipFracPct, thresholds: roomThresholds(setupCheck, device) }
   logger.error(`[Upload] REFUSED room-quality take ${audioId} (raw ${rawKey || 'not retained'}): ${verdict.flags.join(',')} ${JSON.stringify(detail)}`)
   return { status: 422, body: {
     error: roomMessage(verdict.flags[0], device),
