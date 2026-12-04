@@ -1,0 +1,420 @@
+{
+  "voiceId": "human_dan_cym_s",
+  "builtAt": "2026-12-04T16:43:50.456Z",
+  "url": "https://watson.saysomethingin.app/k/no0Cy71Oe3vJMuq68Q6nuS/d/28baeafd",
+  "previousAttempt": {
+    "job": "1·AP",
+    "sourceCommit": "01ad3e5277da1aa35e5354c1335fe87b59f0ff6b",
+    "page": "https://watson-1.tail4968cb.ts.net/d/0fc50184",
+    "reuse": "same five selected takes and independently re-fetched raw captures, verified against earlier SHA-256 values"
+  },
+  "reference": {
+    "job": "976·AO",
+    "page": "https://watson-1.tail4968cb.ts.net/d/197d75bf",
+    "reuse": "existing model installation, checkpoint, CLI defaults and gain-only listening match"
+  },
+  "processing": {
+    "package": "resemble-enhance",
+    "version": "0.0.1",
+    "checkpointSha256": "f9d035f318de3e6d919bc70cf7ad7d32b4fe92ec5cbe0b30029a27f5db07d9d6",
+    "operation": "enhance (not denoise_only)",
+    "device": "cpu",
+    "threads": 8,
+    "lambd": 1,
+    "tau": 0.5,
+    "solver": "midpoint",
+    "nfe": 64,
+    "trim": false,
+    "eq": false,
+    "listeningMatch": {
+      "targetSpeechDbfs": -20,
+      "peakCapDbfs": -1,
+      "method": "constant gain using RMS of loudest 30% of 50 ms frames; same as Eleri"
+    },
+    "delivery": "plain MP3 at 192 kbit/s mono via existing clip-page.cjs",
+    "sharedDatabaseAccess": "none",
+    "courseClipsReplaced": false
+  },
+  "samples": [
+    {
+      "number": 1,
+      "audioId": "dbf76909-64d4-4b7e-947f-f9ff74051f1a",
+      "text": "dw i ddim angen cwpla",
+      "recordedAt": "2026-11-29T18:46:25.279603+00:00",
+      "takeUuid": "75E43610-70AE-4488-8E43-D5294CC0CED3",
+      "rawKey": "raw/75E43610-70AE-4488-8E43-D5294CC0CED3.webm",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "rawSha256": "c38acde6e1c7ad2fc25526a3569b523fff7fdb1409341547bfaaf8abc4592604",
+      "sourceHashMatchesPrior": true,
+      "rawProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm"
+        }
+      },
+      "fullEnhanceSha256": "ce55b4aef1c5b2e3528ac1cf66bad3a1f912f3c51fb0fafeab69f88ef1a80249",
+      "fullEnhanceProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_f32le",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "5.640000"
+        }
+      },
+      "listeningMatch": [
+        {
+          "file": "1-raw.wav",
+          "sampleRate": 48000,
+          "durationSeconds": 5.64,
+          "speechLevelInDbfs": -20.085940999808773,
+          "speechLevelOutDbfs": -20,
+          "appliedGainDb": 0.08594099980877143,
+          "peakOutDbfs": -3.840103374285956
+        },
+        {
+          "file": "1-enhanced.wav",
+          "sampleRate": 44100,
+          "durationSeconds": 5.64,
+          "speechLevelInDbfs": -20.85139481955307,
+          "speechLevelOutDbfs": -19.999999999999996,
+          "appliedGainDb": 0.8513948195530752,
+          "peakOutDbfs": -3.1481872578068137
+        }
+      ],
+      "clips": [
+        {
+          "label": "Dan take 1: “dw i ddim angen cwpla” — raw phone recording",
+          "url": "https://watson.saysomethingin.app/k/_DlbD0vUcI56OunKgAwETc/d/ac31b499/file",
+          "durationSeconds": 5.664
+        },
+        {
+          "label": "Dan take 1: “dw i ddim angen cwpla” — Resemble Enhance (full)",
+          "url": "https://watson.saysomethingin.app/k/uoArovVkrdI9s5Fsp9Bp-U/d/aa265d70/file",
+          "durationSeconds": 5.668571428
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "audioId": "f63e532a-e667-4670-bfaa-aa4d9c9ea6c3",
+      "text": "cwpla popeth heddiw",
+      "recordedAt": "2026-11-29T18:46:17.888232+00:00",
+      "takeUuid": "D2D65625-A304-43E6-9498-A299D148AF28",
+      "rawKey": "raw/D2D65625-A304-43E6-9498-A299D148AF28.webm",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "rawSha256": "aa4d2bba8da32bcc304f57d799fd5d32e931796eb02b90650d2a2e15ce6f0b4c",
+      "sourceHashMatchesPrior": true,
+      "rawProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm"
+        }
+      },
+      "fullEnhanceSha256": "228d9a92fe4d49d1622daca22e6e6b9c65daf65b419bde954276a646cc8209ad",
+      "fullEnhanceProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_f32le",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "5.127506"
+        }
+      },
+      "listeningMatch": [
+        {
+          "file": "2-raw.wav",
+          "sampleRate": 48000,
+          "durationSeconds": 5.1275,
+          "speechLevelInDbfs": -20.788042458291287,
+          "speechLevelOutDbfs": -19.999999999999996,
+          "appliedGainDb": 0.7880424582912866,
+          "peakOutDbfs": -2.086303133233974
+        },
+        {
+          "file": "2-enhanced.wav",
+          "sampleRate": 44100,
+          "durationSeconds": 5.127505668934241,
+          "speechLevelInDbfs": -22.846704182753633,
+          "speechLevelOutDbfs": -20.39777210358671,
+          "appliedGainDb": 2.4489320791669273,
+          "peakOutDbfs": -0.9999999999999998
+        }
+      ],
+      "clips": [
+        {
+          "label": "Dan take 2: “cwpla popeth heddiw” — raw phone recording",
+          "url": "https://watson.saysomethingin.app/k/DCeaDxmIfP2YItln9wC9QD/d/aab33dd0/file",
+          "durationSeconds": 5.16
+        },
+        {
+          "label": "Dan take 2: “cwpla popeth heddiw” — Resemble Enhance (full)",
+          "url": "https://watson.saysomethingin.app/k/jwoHfQyyJ_OaVkvr9SlSzI/d/f73aa890/file",
+          "durationSeconds": 5.172244897
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "audioId": "a627a13d-6342-4c87-abdb-38214472d22d",
+      "text": "dw i’n trio cwpla",
+      "recordedAt": "2026-11-29T18:46:14.228973+00:00",
+      "takeUuid": "F4BB88E1-24F8-463C-A219-132416974D60",
+      "rawKey": "raw/F4BB88E1-24F8-463C-A219-132416974D60.webm",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "rawSha256": "28610f8595bb96a8c46ffa8fdde02233673d85796d944da29b7f89d421a81a8c",
+      "sourceHashMatchesPrior": true,
+      "rawProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm"
+        }
+      },
+      "fullEnhanceSha256": "aaff3f1553e75262f66ae0c7a9d80fe0f718810754d24804b90f02561230395c",
+      "fullEnhanceProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_f32le",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "4.935011"
+        }
+      },
+      "listeningMatch": [
+        {
+          "file": "3-raw.wav",
+          "sampleRate": 48000,
+          "durationSeconds": 4.935,
+          "speechLevelInDbfs": -21.930095955059564,
+          "speechLevelOutDbfs": -20,
+          "appliedGainDb": 1.930095955059565,
+          "peakOutDbfs": -2.2401139009639968
+        },
+        {
+          "file": "3-enhanced.wav",
+          "sampleRate": 44100,
+          "durationSeconds": 4.935011337868481,
+          "speechLevelInDbfs": -24.827345164829083,
+          "speechLevelOutDbfs": -20.580621905721625,
+          "appliedGainDb": 4.246723259107457,
+          "peakOutDbfs": -0.9999999999999998
+        }
+      ],
+      "clips": [
+        {
+          "label": "Dan take 3: “dw i’n trio cwpla” — raw phone recording",
+          "url": "https://watson.saysomethingin.app/k/b73leJVEYjgdiS3_DYfR-A/d/c186c780/file",
+          "durationSeconds": 4.968
+        },
+        {
+          "label": "Dan take 3: “dw i’n trio cwpla” — Resemble Enhance (full)",
+          "url": "https://watson.saysomethingin.app/k/_leG2BAEWu9fQsLpAVgOyw/d/934233ac/file",
+          "durationSeconds": 4.963265306
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "audioId": "578775db-2cfa-42fa-a4a7-7f6fcc84142a",
+      "text": "dw i ddim yn trio stopo achos dw i’n trio gwella",
+      "recordedAt": "2026-11-29T18:46:11.922012+00:00",
+      "takeUuid": "D2500BAE-1906-44F0-96D8-00C4183D0BCD",
+      "rawKey": "raw/D2500BAE-1906-44F0-96D8-00C4183D0BCD.webm",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "rawSha256": "ffd77e2608212915d53146058dc7d375a7e66ccd9dd73ecbeff68261fdb92693",
+      "sourceHashMatchesPrior": true,
+      "rawProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm"
+        }
+      },
+      "fullEnhanceSha256": "6b40740a2f0a9803085a00ed84f886b879dec57d4eb6d35876c4a90308a79920",
+      "fullEnhanceProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_f32le",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "6.322517"
+        }
+      },
+      "listeningMatch": [
+        {
+          "file": "4-raw.wav",
+          "sampleRate": 48000,
+          "durationSeconds": 6.3225,
+          "speechLevelInDbfs": -18.575956019061863,
+          "speechLevelOutDbfs": -19.999999999999996,
+          "appliedGainDb": -1.4240439809381356,
+          "peakOutDbfs": -4.090899963751981
+        },
+        {
+          "file": "4-enhanced.wav",
+          "sampleRate": 44100,
+          "durationSeconds": 6.322517006802721,
+          "speechLevelInDbfs": -20.58121335796558,
+          "speechLevelOutDbfs": -19.999999999999996,
+          "appliedGainDb": 0.5812133579655829,
+          "peakOutDbfs": -2.661611054641005
+        }
+      ],
+      "clips": [
+        {
+          "label": "Dan take 4: “dw i ddim yn trio stopo achos dw i’n trio gwella” — raw phone recording",
+          "url": "https://watson.saysomethingin.app/k/DDJmglcPC_a6I9h6P5bDwn/d/5c42160a/file",
+          "durationSeconds": 6.36
+        },
+        {
+          "label": "Dan take 4: “dw i ddim yn trio stopo achos dw i’n trio gwella” — Resemble Enhance (full)",
+          "url": "https://watson.saysomethingin.app/k/bkKGYJxtf5xEcLvwUk4N6S/d/9d80aa9f/file",
+          "durationSeconds": 6.373877551
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "audioId": "cab4a77b-fbeb-49df-bc32-8f1030130b9e",
+      "text": "dw i ddim yn trio esbonio popeth nawr",
+      "recordedAt": "2026-11-29T18:46:08.203963+00:00",
+      "takeUuid": "7EE83A0F-8B70-4116-9B14-3FAC7495E0B5",
+      "rawKey": "raw/7EE83A0F-8B70-4116-9B14-3FAC7495E0B5.webm",
+      "recordingDevice": "iPhone Microphone · capture:phone · got:ec1ns0agc0@48k · iPhone/Safari",
+      "rawSha256": "bc729b4e8b4131645c94b43c854ff52b8ab573d59a6ed53fb154b9fb89d460a8",
+      "sourceHashMatchesPrior": true,
+      "rawProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm"
+        }
+      },
+      "fullEnhanceSha256": "04941dfe1bb8ab5edc525612e6d48ee6d8e09698f8824d8d6f20526cbf08fb2d",
+      "fullEnhanceProbe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_f32le",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "5.852517"
+        }
+      },
+      "listeningMatch": [
+        {
+          "file": "5-raw.wav",
+          "sampleRate": 48000,
+          "durationSeconds": 5.8525,
+          "speechLevelInDbfs": -18.959372474042212,
+          "speechLevelOutDbfs": -19.999999999999996,
+          "appliedGainDb": -1.0406275259577893,
+          "peakOutDbfs": -3.5041309937133125
+        },
+        {
+          "file": "5-enhanced.wav",
+          "sampleRate": 44100,
+          "durationSeconds": 5.852517006802721,
+          "speechLevelInDbfs": -19.68380520866094,
+          "speechLevelOutDbfs": -20,
+          "appliedGainDb": -0.3161947913390575,
+          "peakOutDbfs": -4.739208282399502
+        }
+      ],
+      "clips": [
+        {
+          "label": "Dan take 5: “dw i ddim yn trio esbonio popeth nawr” — raw phone recording",
+          "url": "https://watson.saysomethingin.app/k/2G70WtBsX34MYOcLy1aNbB/d/d425b25f/file",
+          "durationSeconds": 5.88
+        },
+        {
+          "label": "Dan take 5: “dw i ddim yn trio esbonio popeth nawr” — Resemble Enhance (full)",
+          "url": "https://watson.saysomethingin.app/k/UJwWsWJKfoQuzkLXeK6HnO/d/6bdee97a/file",
+          "durationSeconds": 5.903673469
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "before": "The same verify.cjs check failed against #1 AP page: zero full Resemble Enhance labels, expected five.",
+    "after": "All ten players decode and advance in WebKit and Chromium at 390 px; Play all, Skip and Pause respond.",
+    "physicalPhone": "not checked"
+  }
+}
