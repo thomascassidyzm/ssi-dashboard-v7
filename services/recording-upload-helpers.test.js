@@ -341,7 +341,7 @@ describe('buildRawTakeKey', () => {
 })
 
 describe('retainAndProcessTake', () => {
-  it('enhances only the enabled server-resolved Dan phone take, after raw retention', async () => {
+  it('enhances enabled server-resolved human voices after raw retention', async () => {
     const previous = process.env.POPTY_POST_TRIM_ENHANCE
     process.env.POPTY_POST_TRIM_ENHANCE = 'on'
     try {
@@ -351,7 +351,7 @@ describe('retainAndProcessTake', () => {
         const original = t.args.processRecording
         t.args.processRecording = (buffer, options) => { hook = options.enhanceTrimmed; return original(buffer, options) }
         await retainAndProcessTake({ ...t.args, voiceId, recordingDevice: 'iPhone Microphone' })
-        expect(typeof hook).toBe(voiceId === 'human_dan_cym_s' ? 'function' : 'undefined')
+        expect(typeof hook).toBe(voiceId ? 'function' : 'undefined')
         expect(t.calls.map(c => c.step)).toEqual(['retainRaw', 'process'])
       }
     } finally {

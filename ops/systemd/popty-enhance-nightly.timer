@@ -1,0 +1,11 @@
+[Unit]
+Description=Popty raw rebuild at 00:30 London, stops starting takes at 05:15
+
+[Timer]
+OnCalendar=*-*-* 00:30:00 Europe/London
+Persistent=true
+AccuracySec=1min
+Unit=popty-enhance-nightly.service
+
+[Install]
+WantedBy=timers.target

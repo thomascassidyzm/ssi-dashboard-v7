@@ -60,12 +60,13 @@ const MAX_SWAP_ATTEMPTS = 5
  *                                   when supplied, the row is not pointed at the
  *                                   new key until this says the object is really
  *                                   in the bucket.
+ * @param {string}   [o.expectedS3Key] Rebuild source key; refuse if it moves, including during a CAS retry.
  * @param {object}   [o.logger]
  * @returns {Promise<{audioId, revision, previousRevision, previousS3Key, previousDurationMs}>}
  */
 async function swapClipInPlace ({
   supabase, audioId, newS3Key, durationMs = null, fileSizeBytes = null,
-  patch = {}, source, acceptedBy, reason = null, verifyObject = null, logger = null,
+  patch = {}, source, acceptedBy, reason = null, verifyObject = null, logger = null, expectedS3Key,
 }) {
   if (!supabase) throw new Error('swapClipInPlace: supabase client is required')
   if (!audioId) throw new Error('swapClipInPlace: audioId is required')
@@ -172,6 +173,12 @@ async function swapClipInPlace ({
     }
     if (attempt > 1) row = await readTarget()
 
+    // A rebuild is only a revision of the take it processed, never of a newer recording.
+    if (expectedS3Key !== undefined && row.s3_key !== expectedS3Key) {
+      const error = new Error('rebuild source changed while processing; newer take retained')
+      error.code = 'REBUILD_SOURCE_CHANGED'
+      throw error
+    }
     previousRevision = row.audio_revision ?? 1
     const { data: ledger, error: ledgerErr } = await supabase
       .from('course_audio_revisions')

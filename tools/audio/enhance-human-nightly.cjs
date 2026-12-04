@@ -1,0 +1,74 @@
+#!/usr/bin/env node
+'use strict'
+// API only: no database credentials or audio files. Inference runs on the server at nice 19,
+// idle I/O, two threads. The server independently checks clock, RAM, swap, disk and load per take.
+// --once: initialise/read the cohort and attempt one take (night window still applies).
+// --interactive: one admin smoke take now, with all resource/volume guards intact.
+// --report [--publish]: the 07:00 London counts; --publish sends the one requested line to Tom.
+const os = require('os')
+const path = require('path')
+const { execFile } = require('child_process')
+const run = require('util').promisify(execFile)
+const { offPeak } = require('../../services/shared/enhancement-headroom.cjs')
+const { readJson, writeJson } = require('../../services/shared/human-enhancement-options.cjs')
+const { readDraining, drainState } = require('../../services/shared/work-stamp.cjs')
+const CALL = path.join(__dirname, '../agent-admin/call.cjs')
+const reportFile = () => path.join(os.homedir(), '.local/state/popty-enhancement-report.json')
+async function call(method, route, body) {
+  const args = [CALL, '--key', 'kai', '--agent', 'kai-popty-125ap-nightly', method, `/api/recording/enhancement${route}`]
+  if (body) args.push(JSON.stringify(body))
+  const { stdout } = await run(process.execPath, args, { timeout: 20 * 60 * 1000, maxBuffer: 8 * 1024 * 1024 })
+  return JSON.parse(stdout)
+}
+function morningLine(status) {
+  if (!status?.createdAt) return 'Popty Dan + Eleri rebuild: GAP — no cohort has been saved.'
+  return `Popty Dan + Eleri rebuild: ${status.done} done / ${status.held} held / ${status.left} left` +
+    (status.paused ? ` — paused: ${status.paused}` : '') +
+    (status.held ? `; held: ${Object.entries(status.heldReasons || {}).map(([why, n]) => `${n} ${why}`).join(', ')}` : '') + '.'
+}
+async function report(publish) {
+  const status = await call('GET', '/batch')
+  const line = morningLine(status)
+  console.log(line)
+  if (!publish) return
+  const date = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date())
+  const previous = readJson(reportFile(), {})
+  if (previous.date === date) return
+  const base = process.env.CS_SURFACE || 'http://localhost:4317'
+  const headers = require(path.join(os.homedir(), 'command-surface/ops/cs-cron-identity.js')).identityHeaders(base)
+  const response = await fetch(`${base}/api/surface-notice`, { method: 'POST',
+    headers: { ...headers, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ toPerson: 'Tom', text: line, relay: 'popty-human-enhancement' }) })
+  const body = await response.json()
+  if (!response.ok || body.ok === false) throw new Error(`morning line delivery failed: ${response.status}`)
+  writeJson(reportFile(), { date, line })
+  // The final morning line closes the scheduled work. Held originals stay listed for review.
+  if (status.createdAt && status.left === 0) await run('systemctl', ['--user', 'disable', '--now',
+    'popty-enhance-nightly.timer', 'popty-enhance-report.timer'])
+}
+async function main(args = process.argv.slice(2)) {
+  if (args.includes('--report')) return report(args.includes('--publish'))
+  const interactive = args.includes('--interactive'), once = interactive || args.includes('--once')
+  const planned = await call('POST', '/batch/plan', {})
+  console.log(morningLine(planned))
+  if (!planned.left) return
+  do {
+    if (!interactive && !offPeak()) return
+    // Foreground work and pending deploys take precedence, including the booth's quiet window.
+    // Our own completed take must not impose a five-minute wait on the next batch take.
+    const drain = drainState({ foregroundOnly: true })
+    let waitMs = 60_000
+    if (readDraining() || drain.busy) {
+      console.log('Yielding to foreground work or deployment')
+    } else {
+      const status = await call('POST', '/batch/next', interactive ? { interactive: true } : {})
+      console.log(morningLine(status))
+      if (!status.left || status.paused === 'voice-option-disabled') return
+      if (!status.deferred) waitMs = 1000
+    }
+    if (once) return
+    await new Promise(resolve => setTimeout(resolve, waitMs))
+  } while (offPeak())
+}
+module.exports = { morningLine, call, main }
+if (require.main === module) main().catch(e => { console.error(e.message); process.exitCode = 1 })

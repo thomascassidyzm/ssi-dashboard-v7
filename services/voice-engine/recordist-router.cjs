@@ -228,6 +228,7 @@ module.exports = function createRecordistRouter({
   takeQuality = null,
 }) {
   const router = express.Router()
+  router.use('/enhancement', require('./human-enhancement-router.cjs')({ getDb, requireAdminOrAgent, handleRecordingUpload, s3 }))
   const takeQualityDrift = takeQuality || sharedTakeQualityDrift({ s3, logger })
   const uploadSetting = boothUpload || boothUploadConcurrency.createConcurrencySetting()
   const lineLock = takeLineLock || boothUploadConcurrency.createKeyedLock({

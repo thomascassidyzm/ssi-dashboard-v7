@@ -5989,6 +5989,7 @@ async function handleRecordingUpload(req, res) {
       readStyle: readStyleForTake(metadata),
       recordingDevice: provenance.recording_device || provenance.recordingDevice || null,
       voiceId: req.recordistVoiceId || podContext?.voiceId || existingRow?.voice_id || null,
+      enhanceBackground: req.enhanceBackground === true,
       processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, { ...options, enhanceReferenceLufs })
     })
 
@@ -6089,6 +6090,7 @@ async function handleRecordingUpload(req, res) {
         durationMs: (audioMeta.processed && audioMeta.durationMs) ? audioMeta.durationMs : null,
         fileSizeBytes: (audioMeta.processed && audioMeta.durationMs) ? processedBuffer.length : null,
         patch: { origin: 'human' },
+        expectedS3Key: recleanSource ? existingRow.s3_key : undefined,
         source: 'recordist-retake',
         acceptedBy: 'production-api /upload (recording)',
         reason: 'human retake replacing an existing clip',
@@ -6309,6 +6311,7 @@ async function handleRecordingUpload(req, res) {
           replacedAudioId: podResult ? podResult.replacedAudioId : podContext.replacedAudioId
         } : null
       })
+      if (audioMeta.enhance) provenanceContext.enhance = audioMeta.enhance
       try {
         // The revision's who/when/consent are the SOURCE take's: it is still that person's read.
         const src = recleanSource ? recleanSource.row : null

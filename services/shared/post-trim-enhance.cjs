@@ -9,7 +9,7 @@
 // mastered sound; the enhancer re-synthesises the band the EQ shapes, so EQ-then-enhance would hand it a
 // coloured input and undo the colour.
 //
-// Enabled explicitly by POPTY_POST_TRIM_ENHANCE=on, for Dan's natural phone takes only (cs #14·AP).
+// POPTY_POST_TRIM_ENHANCE=on enables the runtime; each human voice has its own saved option.
 // Every candidate is compared with the same take's plain master before it can replace it.
 //
 // Local CPU only: pinned managed install in tools/audio/resemble. No provider, not TTS.
@@ -37,8 +37,7 @@ const ENHANCE_SETTINGS = Object.freeze({
   seed: 0,
 });
 
-// Voices whose takes are enhanced after trim. Dan first (Tom, 2026-12-04).
-const ENHANCE_OPT_IN = Object.freeze(new Set(['human_dan_cym_s']));
+const { isEnabled } = require('./human-enhancement-options.cjs');
 
 const DEFAULT_BIN = path.join(os.homedir(), '.local', 'share', 'popty', 'resemble-enhance', '0.0.1-cpu-v1', 'bin', 'resemble-enhance');
 
@@ -48,14 +47,12 @@ function enhancerBin(env = process.env) {
 
 /** Pure: does this voice's take get the post-trim enhance in this process? */
 function shouldEnhance(voiceId, env = process.env) {
-  return env.POPTY_POST_TRIM_ENHANCE === 'on' && ENHANCE_OPT_IN.has(String(voiceId || ''));
+  return env.POPTY_POST_TRIM_ENHANCE === 'on' && isEnabled(String(voiceId || ''));
 }
 
-// The opt-in is the weaker phone capture, not every recording by this speaker.
-// Minimal-phrase-set gaps are data; those takes retain their existing processing.
+// Every microphone is eligible. Minimal-phrase-set gaps are data and retain their processing.
 function enhancerForTake({ voiceId, recordingDevice, readStyle = 'natural' }, env = process.env) {
-  return shouldEnhance(voiceId, env) && readStyle === 'natural' &&
-    require('./phone-mastering.cjs').isPhoneCapture(recordingDevice) ? enhanceWav : null;
+  return shouldEnhance(voiceId, env) && readStyle === 'natural' ? enhanceWav : null;
 }
 
 /** Preserve the original master if reconstruction cannot match its level under the human peak cap. */
@@ -87,18 +84,31 @@ function enhanceArgs(inDir, outDir, s = ENHANCE_SETTINGS) {
  * Returns { wallMs, settings }. Throws if the enhancer is missing or fails — the caller decides whether a
  * failed enhance falls back to the plain chain.
  */
-async function enhanceWav(inputPath, outputPath, { env = process.env } = {}) {
+async function enhanceWav(inputPath, outputPath, { env = process.env, background = false } = {}) {
   const bin = enhancerBin(env);
   if (!fs.existsSync(bin)) throw new Error(`resemble-enhance not installed at ${bin} (set RESEMBLE_ENHANCE_BIN)`);
   const work = fs.mkdtempSync(path.join(os.tmpdir(), 'post-trim-enhance-'));
+  let monitor;
   try {
     const inDir = path.join(work, 'in');
     const outDir = path.join(work, 'out');
     fs.mkdirSync(inDir);
     fs.copyFileSync(inputPath, path.join(inDir, 'take.wav'));
-    const threads = String(ENHANCE_SETTINGS.threads);
+    const threads = String(background ? 2 : ENHANCE_SETTINGS.threads);
     const t0 = Date.now();
-    await run(bin, enhanceArgs(inDir, outDir), {
+    // The expensive inference inherits these priorities even when requested through the API.
+    const command = background ? '/usr/bin/nice' : bin;
+    const args = background ? ['-n', '19', '/usr/bin/ionice', '-c', '3', bin, ...enhanceArgs(inDir, outDir)] : enhanceArgs(inDir, outDir);
+    const controller = new AbortController();
+    if (background) monitor = setInterval(() => {
+      try {
+        const { snapshot, GiB } = require('./enhancement-headroom.cjs');
+        const s = snapshot();
+        if (s.available < 3 * GiB || (s.swapTotal && s.swapFree < GiB) || s.memoryPressure > 2 || s.tmpFree < 0.25 * GiB) controller.abort();
+      } catch { controller.abort(); }
+    }, 5000);
+    await run(command, args, {
+      signal: controller.signal,
       env: { ...env, MPLCONFIGDIR: path.join(work, 'matplotlib'),
         OMP_NUM_THREADS: threads, MKL_NUM_THREADS: threads, TORCH_NUM_THREADS: threads },
       maxBuffer: 1 << 24,
@@ -108,10 +118,11 @@ async function enhanceWav(inputPath, outputPath, { env = process.env } = {}) {
     const produced = path.join(outDir, 'take.wav');
     if (!fs.existsSync(produced)) throw new Error('resemble-enhance produced no output');
     fs.copyFileSync(produced, outputPath);
-    return { wallMs, settings: ENHANCE_SETTINGS };
+    return { wallMs, settings: { ...ENHANCE_SETTINGS, threads: Number(threads) }, background };
   } finally {
+    clearInterval(monitor);
     fs.rmSync(work, { recursive: true, force: true });
   }
 }
 
-module.exports = { ENHANCE_SETTINGS, ENHANCE_OPT_IN, enhancerBin, shouldEnhance, enhancerForTake, selectEnhancedMaster, enhanceArgs, enhanceWav };
+module.exports = { ENHANCE_SETTINGS, enhancerBin, shouldEnhance, enhancerForTake, selectEnhancedMaster, enhanceArgs, enhanceWav };

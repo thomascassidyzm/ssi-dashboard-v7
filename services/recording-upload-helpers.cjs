@@ -260,6 +260,7 @@ async function retainAndProcessTake({
   readStyle = 'natural',
   recordingDevice = null,
   voiceId = null,
+  enhanceBackground = false,
   logger = console
 }) {
   const { inputFormat, extension, contentType } = resolveRawFormat(mimeType)
@@ -286,7 +287,7 @@ async function retainAndProcessTake({
     readStyle,
     recordingDevice,
     ...(require('./shared/post-trim-enhance.cjs').enhancerForTake({ voiceId, recordingDevice, readStyle })
-      ? { enhanceTrimmed: require('./shared/post-trim-enhance.cjs').enhanceWav } : {})
+      ? { enhanceTrimmed: (input, output) => require('./shared/post-trim-enhance.cjs').enhanceWav(input, output, { background: enhanceBackground }) } : {})
   })
 
   // 3. The two pre-existing refusals, unchanged and still before the mastered PUT.

@@ -811,3 +811,36 @@ test('S1. STATIC GUARD — no in-place s3_key writer may skip the revision bump'
 
   console.log('S1. All six writers versioned, and no unversioned in-place s3_key write remains in either file.')
 })
+
+test('a raw rebuild refuses to replace a newer take and does not claim a revision', async () => {
+  const db = await r.createRouteFixture()
+  try {
+    const id = await oneClip(db, { s3Key: 'mastered/newer-take.mp3' })
+    await assert.rejects(swapClipInPlace({ supabase: supabaseOver(db), audioId: id,
+      newS3Key: NEW_GOOD, expectedS3Key: OLD_BAD, acceptedBy: 'nightly-rebuild-test' }),
+    { code: 'REBUILD_SOURCE_CHANGED' })
+    assert.equal((await clip(db, id)).s3_key, 'mastered/newer-take.mp3')
+    assert.equal((await history(db, id)).length, 0)
+  } finally { await db.close() }
+})
+
+test('a newer take arriving after the rebuild read wins the compare-and-set race too', async () => {
+  const db = await r.createRouteFixture()
+  try {
+    const id = await oneClip(db)
+    let raced = false
+    const connection = { query: async (sql, params) => {
+      if (!raced && sql.startsWith('UPDATE course_audio SET')) {
+        raced = true
+        await db.query('UPDATE course_audio SET s3_key=$1, audio_revision=2 WHERE id=$2', ['mastered/newer-take.mp3', id])
+      }
+      return db.query(sql, params)
+    } }
+    await assert.rejects(swapClipInPlace({ supabase: supabaseOver(connection), audioId: id,
+      newS3Key: NEW_GOOD, expectedS3Key: OLD_BAD, acceptedBy: 'nightly-rebuild-test' }),
+    { code: 'REBUILD_SOURCE_CHANGED' })
+    assert.equal(raced, true)
+    assert.equal((await clip(db, id)).s3_key, 'mastered/newer-take.mp3')
+    assert.equal((await history(db, id)).length, 0, 'the failed compare-and-set withdraws its revision claim')
+  } finally { await db.close() }
+})

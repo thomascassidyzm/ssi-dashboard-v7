@@ -10,6 +10,8 @@
 
     <BoothPrivateLinks :voices="linkVoices" @links="privateKeys = $event" />
 
+    <p v-if="enhancementError" class="ar-error">{{ enhancementError }}</p>
+    <p class="lede">Resemble Enhance processes the isolated phrase before mastering. Quieter results keep the original; gapped phrase sets retain their existing processing. Changes apply to new takes.</p>
     <div v-if="loading" class="ar-spinner"></div>
     <p v-else-if="error" class="ar-error">{{ error }}</p>
 
@@ -61,6 +63,12 @@
             <span class="voice-name">{{ v.name || v.voiceId }}</span>
             <span class="voice-gender">{{ v.gender }}<template v-if="v.dialect && v.dialect !== 'standard'"> · {{ v.dialect }}</template></span>
             <span class="voice-count">{{ taken(v) }} of {{ v.total }}</span>
+            <label class="human-toggle">
+              <input type="checkbox" :checked="enhancement[v.voiceId] === true"
+                :disabled="enhancementLoading || enhancementSaving === v.voiceId"
+                @change="setEnhancement(v.voiceId, $event.target.checked)" />
+              <span>Resemble Enhance</span>
+            </label>
             <button class="copy-btn" @click="copyLink(v.voiceId)">
               {{ copied === v.voiceId ? 'Copied' : 'Copy link' }}
             </button>
@@ -127,6 +135,40 @@ const saving = ref(null)
 const copied = ref(null)
 // voiceId -> { loading, error, items } while its latest-takes list is open.
 const takes = ref({})
+const enhancement = ref({})
+const enhancementLoading = ref(true)
+const enhancementSaving = ref(null)
+const enhancementError = ref(null)
+async function loadEnhancement() {
+  try {
+    const res = await fetch(`${apiBase()}/api/recording/enhancement/options`, { headers: await authHeaders() })
+    if (!res.ok) throw new Error(`Could not load enhancement settings (${res.status})`)
+    const data = await res.json()
+    enhancement.value = data.voices
+    if (!data.runtimeEnabled) enhancementError.value = 'Enhancement is paused on the server. Your voice settings are saved.'
+  } catch (e) { enhancementError.value = e.message }
+  finally { enhancementLoading.value = false }
+}
+async function setEnhancement(voiceId, enabled) {
+  const previous = enhancement.value[voiceId] === true
+  enhancement.value = { ...enhancement.value, [voiceId]: enabled }
+  enhancementSaving.value = voiceId
+  enhancementError.value = null
+  try {
+    const res = await fetch(`${apiBase()}/api/recording/enhancement/options`, {
+      method: 'PUT', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ voiceId, enabled })
+    })
+    if (!res.ok) throw new Error(`Could not save enhancement setting (${res.status})`)
+    enhancement.value = (await res.json()).voices
+  } catch (e) {
+    enhancement.value = { ...enhancement.value, [voiceId]: previous }
+    enhancementError.value = e.message
+    await loadEnhancement()
+  }
+  finally { enhancementSaving.value = null }
+}
+onMounted(loadEnhancement)
 
 
 // The estate authorises /api/* off a Supabase bearer token, not a cookie —
