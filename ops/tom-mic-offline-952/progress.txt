@@ -1,0 +1,68 @@
+2026-12-04 — #952·AO — offline audition, PARTIAL pending round-3 recordings.
+
+PLAYABLE: https://watson.saysomethingin.app/k/3A5lY8RqqTHq5QaJTG2ssC/d/3e07fdf8
+Report/reply destination: 3cfbf37f-6b5e-4ff0-b1c6-b20ae374a039.
+
+Resolved original identity gap: all ten genuine round-2 sentences now point to takes recorded
+13:10:29–13:11:42 UTC. The earlier latest-takes entries (fresh bread, blue boat, etc.) belong to
+round-1 wording and are excluded. recent-takes.json preserves the live latest-takes evidence without
+expiring URLs. No round-1 takes were relabelled; neither test pod was created or changed by this job.
+
+At the final 13:18 UTC live check, round 3 has only p02 and p03, recorded at 13:13:10 and 13:13:52.
+EXPLICIT GAP — missing round-3 set (all with null target_audio_id):
+p01 The brown paper parcel arrived this morning.
+p04 I can hear the wind moving through the trees.
+p05 She chose the green jacket with the silver buttons.
+p06 We should reach the village before it gets dark.
+p07 Put the empty glass next to the wooden bowl.
+p08 Is there enough space for everyone to sit down?
+p09 My favourite part was the quiet walk home.
+p10 That finishes the third microphone test for today.
+
+EXPLICIT GAP — actual microphone label, capture profile and browser-applied EC/NS/AGC are not exposed
+by the existing live pod/clip/latest-takes APIs. The unchanged committed take-capture-record tool is
+redirected to ssi_copy_20261204t033000z and cannot see today's takes. S3 headers were inspected; they
+contain raw/master linkage and processing metadata, not the microphone record. No guard was bypassed,
+no database code was written, and no QA-copy absence was represented as a live absence. Full provenance
+history is unavailable through these routes. NEOM and Mac are intended microphones, not verified facts.
+
+DONE — offline audition.cjs downloads raw and actual served masters through existing Popty GET APIs;
+derives an enhanced copy using the prior Catrin FFT/profile guard plus restrained warmth/presence,
+de-essing and compression; invokes the unchanged DB-free processRecordingBuffer locally; and measures
+all final encoded players. It cannot upload or change any live audio. Raw downloads are never overwritten.
+Each derivative cache is keyed to the raw SHA-256, full chain and audio-processor source SHA-256.
+
+MEASURED — 36 variants from 12 real takes. Common listening target −23.19 LUFS protects raw transients;
+maximum encoded deviation 0.03 LU, highest encoded true peak −1.99 dBTP. Original raw mean LUFS:
+round 2 −30.67, the two round-3 takes −33.38 (2.71 dB quieter; small sample, different words).
+Mean mastered speech/quiet frame contrast: round 2 current 58.79 → enhanced 61.68 dB;
+round 3 current 52.52 → enhanced 52.70 dB. This is a pause-sensitive proxy, NOT calibrated SNR or an
+ear judgement. The small round-3 contrast change does not establish a useful de-hiss benefit.
+The enhanced version remains unheard by Tom. I would choose processing by ear and defer any hardware
+ranking until microphone/capture provenance is verified and the same utterances can be compared.
+
+VERIFIED — three tests pass (speech-profile guard, common peak-safe gain, known frame contrast).
+The unchanged estate clip-page.cjs published 36 players. The public page was fetched; all 36 linked
+audio/mpeg files downloaded with curl and matched the measured local MP3 SHA-256 hashes exactly.
+All 12 untouched raw hashes still match. No browser/device listening test was performed.
+An initial urllib fetch was refused 403; ordinary curl successfully retrieved and verified every file.
+
+FILES — manifest.json holds source IDs/keys/hashes, exact filter strings, per-file before/after metrics
+and raw/master/listening paths. page-spec.json is the input to the estate's unchanged clip-page tool.
+verification.json records the 36 served audio hashes. Original evidence and audio are durable outside
+the worktree at /home/tomcassidy/ssi-evidence/tom-mic-offline-952/ (not committed binary files).
+
+WAIT — supported Surface unit cs-wake-952-mac-takes.service is active. It checks the existing round-3
+pod GET once a minute for all ten non-null pointers, bounded to two hours, then sends a wake or timeout
+to this worker via the existing cs-wake-send.cjs. It does no processing or database access.
+
+RESUME after wake:
+1. Recheck live pod identity; never substitute missing audio or assume microphones from titles.
+2. node ops/tom-mic-offline-952/audition.cjs /home/tomcassidy/ssi-evidence/tom-mic-offline-952/render
+3. node ops/tom-mic-offline-952/page.cjs /home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/manifest.json
+4. CS_CONV_ID=3cfbf37f-6b5e-4ff0-b1c6-b20ae374a039 node /home/tomcassidy/command-surface/tools/clip-page.cjs /home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/page-spec.json
+5. Verify the returned public page and every linked MP3 against the manifest; refresh committed evidence,
+commit and push this branch; report the new page to the originating conversation. Preserve any remaining
+capture-metadata gap. No merge, service restart, production deployment or live audio replacement authorised.
+
+LANDING — cs/952-popty-mic-comparison-item-2-offl. Offline page published; code not merged or deployed.

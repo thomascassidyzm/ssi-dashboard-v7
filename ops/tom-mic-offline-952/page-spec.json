@@ -1,0 +1,150 @@
+{
+  "title": "Tom round 2 and round 3 offline voice audition — partial",
+  "intro": "Compare **raw / current master / enhanced** for each sentence below. Start with the same sentence to judge the processing; then compare the rounds to judge the overall recording sound. Enhancement is a candidate for your ear, not a selected replacement.\n\n**Identity checked 2026-12-04T13:16:26.554Z.** Round 2: 10/10 stored takes; Round 3: 2/10 stored takes. These are the exact round-2 and round-3 pod sentence IDs. No round-1 takes have been substituted. Round 2 was genuinely recorded after the earlier 13:08 UTC missing-takes check.\n\n**Microphone provenance GAP:** round 2 was intended for NEOM; round 3 was intended for the Mac built-in with NEOM unplugged. Microphone label and browser-applied EC/NS/AGC unavailable through these APIs. take-capture-record reads the 03:30 UTC nightly copy, before these takes. NEOM and Mac are intended microphones, not verified provenance. The #946 check established requested NS on, EC off and AGC off for pro capture, not what these tracks actually applied. Capture-processing differences therefore remain unknown.\n\n**Different sentences and different performances:** this is not a controlled same-utterance microphone A/B. It can guide a preference, but cannot isolate microphone quality. A decisive hardware test needs the same words, position and room, plus verified applied capture settings.\n\n**Matched listening:** all players target -23.2 LUFS, within 0.2 LU, with true peaks at or below −1.5 dBTP. One quieter common target protects the most transient raw; playback uses only a constant gain, never dynamic loudness normalisation. Keep your volume fixed. Raw players are level-matched MP3 audition copies of the untouched browser originals; they retain their lead-in/tail and any browser processing. Masters retain Popty's trimming. The unmodified raw files and their SHA-256 hashes are preserved separately.\n\n**Offline enhancement:** 80 Hz high-pass → gentle FFT de-hiss (8 dB maximum reduction) → gain-only working level towards −23 LUFS with 6 dB peak headroom → +1.5 dB low shelf at 180 Hz → +1.5 dB presence at 3.8 kHz, one-octave width → gentle de-esser (intensity 0.15, maximum 0.25, normalised frequency 0.5) → soft-knee 1.6:1 compression at −24 dBFS, 15 ms attack / 120 ms release, no makeup → existing local Popty mastering → common playback gain. The de-esser frequency is the FFmpeg normalised parameter, not 0.5 kHz.\n\nThis reuses the Catrin rescue’s FFT denoiser and guarded 0.02–0.35 s noise profile: learn only if every 50 ms lead-in frame stays at or below −45 dBFS; otherwise use tracking only. Reduction is restrained to 8 dB rather than Catrin’s 24 dB. Her corrective EQ was specific to her recordings and is not copied onto Tom. [Earlier audition](https://watson-1.tail4968cb.ts.net/d/9fd5ee52); [chosen Catrin result](https://watson-1.tail4968cb.ts.net/d/bea7217c). No rescue was repeated.\n\n**Measurements:** LUFS and true peak are measured from the actual encoded files. Contrast is the mean RMS of the loudest 30% minus the quietest 10% of 50 ms frames, following the prior rescue measurement. It is a speech/quiet proxy, not a calibrated signal-to-noise ratio: pauses, breaths and trimming affect it. Larger contrast alone does not establish a better voice.\n\n| Round | Version (takes) | Before playback gain, LUFS range | Player LUFS range | Highest player dBTP | Mean contrast dB |\n|---|---|---:|---:|---:|---:|\n| 2 | Raw (10) | -33.1 to -28.8 | -23.2 to -23.2 | -2.0 | 58.8 |\n| 2 | Current master (10) | -16.9 to -16.1 | -23.2 to -23.2 | -8.2 | 58.8 |\n| 2 | Enhanced (10) | -16.6 to -16.1 | -23.2 to -23.2 | -8.4 | 61.7 |\n| 3 | Raw (2) | -33.4 to -33.3 | -23.2 to -23.2 | -2.6 | 51.3 |\n| 3 | Current master (2) | -17.8 to -16.9 | -23.2 to -23.2 | -7.3 | 52.5 |\n| 3 | Enhanced (2) | -16.5 to -16.2 | -23.2 to -23.2 | -8.4 | 52.7 |\n\n**Missing takes — no substitute audio:**\n\n- Round 3, p01: The brown paper parcel arrived this morning.\n- Round 3, p04: I can hear the wind moving through the trees.\n- Round 3, p05: She chose the green jacket with the silver buttons.\n- Round 3, p06: We should reach the village before it gets dark.\n- Round 3, p07: Put the empty glass next to the wooden bowl.\n- Round 3, p08: Is there enough space for everyone to sit down?\n- Round 3, p09: My favourite part was the quiet walk home.\n- Round 3, p10: That finishes the third microphone test for today.\n\n**Selection:** listen for warmth without boom, consonants without sharpness, and quiet gaps without watery artefacts. A listening judgement remains unheard until Tom auditions it. No live capture code, mastering code, stored originals or learner audio has been changed.",
+  "clips": [
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p01/raw-matched.mp3",
+      "label": "Round 2, line 1 — Raw — “Our neighbour keeps three hens in the back garden.” · -23.2 LUFS · -4.8 dBTP · quiet -80.0 dBFS · contrast 59.2 dB · 7.1 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p01/processed-matched.mp3",
+      "label": "Round 2, line 1 — Current master — “Our neighbour keeps three hens in the back garden.” · -23.2 LUFS · -8.2 dBTP · quiet -77.8 dBFS · contrast 59.3 dB · 3.8 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p01/enhanced-matched.mp3",
+      "label": "Round 2, line 1 — Enhanced — “Our neighbour keeps three hens in the back garden.” · -23.2 LUFS · -8.4 dBTP · quiet -82.2 dBFS · contrast 63.3 dB · 3.8 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p02/raw-matched.mp3",
+      "label": "Round 2, line 2 — Raw — “Could you pass me the salt and pepper?” · -23.2 LUFS · -3.7 dBTP · quiet -77.8 dBFS · contrast 56.2 dB · 5.1 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p02/processed-matched.mp3",
+      "label": "Round 2, line 2 — Current master — “Could you pass me the salt and pepper?” · -23.2 LUFS · -8.7 dBTP · quiet -77.1 dBFS · contrast 57.9 dB · 2.6 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p02/enhanced-matched.mp3",
+      "label": "Round 2, line 2 — Enhanced — “Could you pass me the salt and pepper?” · -23.2 LUFS · -8.9 dBTP · quiet -79.5 dBFS · contrast 60.0 dB · 2.6 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r3-p02/raw-matched.mp3",
+      "label": "Round 3, line 2 — Raw — “Six small boats were resting beside the shore.” · -23.2 LUFS · -2.6 dBTP · quiet -73.2 dBFS · contrast 50.6 dB · 6.5 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r3-p02/processed-matched.mp3",
+      "label": "Round 3, line 2 — Current master — “Six small boats were resting beside the shore.” · -23.2 LUFS · -7.3 dBTP · quiet -70.3 dBFS · contrast 50.2 dB · 3.7 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r3-p02/enhanced-matched.mp3",
+      "label": "Round 3, line 2 — Enhanced — “Six small boats were resting beside the shore.” · -23.2 LUFS · -8.4 dBTP · quiet -71.0 dBFS · contrast 51.0 dB · 3.7 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p03/raw-matched.mp3",
+      "label": "Round 2, line 3 — Raw — “The rain stopped just before the match began.” · -23.2 LUFS · -3.3 dBTP · quiet -79.1 dBFS · contrast 57.9 dB · 7.1 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p03/processed-matched.mp3",
+      "label": "Round 2, line 3 — Current master — “The rain stopped just before the match began.” · -23.2 LUFS · -8.3 dBTP · quiet -77.2 dBFS · contrast 58.4 dB · 3.6 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p03/enhanced-matched.mp3",
+      "label": "Round 2, line 3 — Enhanced — “The rain stopped just before the match began.” · -23.2 LUFS · -8.6 dBTP · quiet -82.8 dBFS · contrast 63.6 dB · 3.7 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r3-p03/raw-matched.mp3",
+      "label": "Round 3, line 3 — Raw — “Would you bring another blanket from upstairs?” · -23.2 LUFS · -5.2 dBTP · quiet -73.3 dBFS · contrast 52.0 dB · 6.3 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r3-p03/processed-matched.mp3",
+      "label": "Round 3, line 3 — Current master — “Would you bring another blanket from upstairs?” · -23.2 LUFS · -8.1 dBTP · quiet -73.9 dBFS · contrast 54.8 dB · 3.2 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r3-p03/enhanced-matched.mp3",
+      "label": "Round 3, line 3 — Enhanced — “Would you bring another blanket from upstairs?” · -23.2 LUFS · -8.8 dBTP · quiet -73.8 dBFS · contrast 54.4 dB · 3.2 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p04/raw-matched.mp3",
+      "label": "Round 2, line 4 — Raw — “I left my keys on the shelf by the door.” · -23.2 LUFS · -5.1 dBTP · quiet -82.1 dBFS · contrast 59.5 dB · 6.7 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p04/processed-matched.mp3",
+      "label": "Round 2, line 4 — Current master — “I left my keys on the shelf by the door.” · -23.2 LUFS · -8.8 dBTP · quiet -80.9 dBFS · contrast 61.7 dB · 3.0 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p04/enhanced-matched.mp3",
+      "label": "Round 2, line 4 — Enhanced — “I left my keys on the shelf by the door.” · -23.2 LUFS · -9.0 dBTP · quiet -82.8 dBFS · contrast 63.3 dB · 3.0 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p05/raw-matched.mp3",
+      "label": "Round 2, line 5 — Raw — “He always whistles when he is making coffee.” · -23.2 LUFS · -5.2 dBTP · quiet -79.9 dBFS · contrast 58.2 dB · 5.6 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p05/processed-matched.mp3",
+      "label": "Round 2, line 5 — Current master — “He always whistles when he is making coffee.” · -23.2 LUFS · -8.8 dBTP · quiet -77.8 dBFS · contrast 58.7 dB · 2.8 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p05/enhanced-matched.mp3",
+      "label": "Round 2, line 5 — Enhanced — “He always whistles when he is making coffee.” · -23.2 LUFS · -9.1 dBTP · quiet -81.5 dBFS · contrast 62.2 dB · 2.8 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p06/raw-matched.mp3",
+      "label": "Round 2, line 6 — Raw — “Let's meet outside the library at half past four.” · -23.2 LUFS · -3.2 dBTP · quiet -80.9 dBFS · contrast 60.6 dB · 6.5 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p06/processed-matched.mp3",
+      "label": "Round 2, line 6 — Current master — “Let's meet outside the library at half past four.” · -23.2 LUFS · -8.6 dBTP · quiet -74.6 dBFS · contrast 55.4 dB · 3.8 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p06/enhanced-matched.mp3",
+      "label": "Round 2, line 6 — Enhanced — “Let's meet outside the library at half past four.” · -23.2 LUFS · -8.8 dBTP · quiet -78.8 dBFS · contrast 59.3 dB · 3.8 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p07/raw-matched.mp3",
+      "label": "Round 2, line 7 — Raw — “The children painted the fence a bright yellow.” · -23.2 LUFS · -4.8 dBTP · quiet -81.5 dBFS · contrast 59.7 dB · 6.8 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p07/processed-matched.mp3",
+      "label": "Round 2, line 7 — Current master — “The children painted the fence a bright yellow.” · -23.2 LUFS · -8.8 dBTP · quiet -80.4 dBFS · contrast 61.1 dB · 3.2 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p07/enhanced-matched.mp3",
+      "label": "Round 2, line 7 — Enhanced — “The children painted the fence a bright yellow.” · -23.2 LUFS · -8.5 dBTP · quiet -80.9 dBFS · contrast 61.2 dB · 3.2 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p08/raw-matched.mp3",
+      "label": "Round 2, line 8 — Raw — “Have you ever seen the sea in the middle of winter?” · -23.2 LUFS · -5.6 dBTP · quiet -80.9 dBFS · contrast 59.6 dB · 6.2 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p08/processed-matched.mp3",
+      "label": "Round 2, line 8 — Current master — “Have you ever seen the sea in the middle of winter?” · -23.2 LUFS · -8.9 dBTP · quiet -80.2 dBFS · contrast 59.9 dB · 3.0 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p08/enhanced-matched.mp3",
+      "label": "Round 2, line 8 — Enhanced — “Have you ever seen the sea in the middle of winter?” · -23.2 LUFS · -8.6 dBTP · quiet -82.0 dBFS · contrast 61.4 dB · 3.0 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p09/raw-matched.mp3",
+      "label": "Round 2, line 9 — Raw — “She bought a warm coat for the long journey north.” · -23.2 LUFS · -6.1 dBTP · quiet -82.3 dBFS · contrast 61.6 dB · 6.7 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p09/processed-matched.mp3",
+      "label": "Round 2, line 9 — Current master — “She bought a warm coat for the long journey north.” · -23.2 LUFS · -8.6 dBTP · quiet -77.8 dBFS · contrast 58.7 dB · 3.8 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p09/enhanced-matched.mp3",
+      "label": "Round 2, line 9 — Enhanced — “She bought a warm coat for the long journey north.” · -23.2 LUFS · -8.6 dBTP · quiet -81.6 dBFS · contrast 62.1 dB · 3.9 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p10/raw-matched.mp3",
+      "label": "Round 2, line 10 — Raw — “Thanks for listening, that was the second test.” · -23.2 LUFS · -2.0 dBTP · quiet -79.7 dBFS · contrast 54.9 dB · 7.6 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p10/processed-matched.mp3",
+      "label": "Round 2, line 10 — Current master — “Thanks for listening, that was the second test.” · -23.2 LUFS · -8.8 dBTP · quiet -76.8 dBFS · contrast 56.7 dB · 3.1 s"
+    },
+    {
+      "file": "/home/tomcassidy/ssi-evidence/tom-mic-offline-952/render/r2-p10/enhanced-matched.mp3",
+      "label": "Round 2, line 10 — Enhanced — “Thanks for listening, that was the second test.” · -23.2 LUFS · -8.6 dBTP · quiet -80.7 dBFS · contrast 60.5 dB · 3.1 s"
+    }
+  ]
+}
