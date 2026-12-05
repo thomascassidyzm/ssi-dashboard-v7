@@ -248,8 +248,12 @@ const DETECTOR = {
 
 // cs #214: a separate fingerprint from the historical cut-and-zero-pad shape:
 // sustained speech at the physical EOF. It observes, never trims or pads.
-// Initial measurement boundary; calibrate on café + 100 unique Tom-006 recordings
-// before enabling any render gate. Other voices have not been calibrated.
+// Calibrated 2026-12-05, #214: café + 100 deterministic unique Tom-006 controls.
+// Café delta -0.213 dB; highest control -25.066 dB; median -46.730 dB.
+// -3 dB is deliberately near speech level, far above every sampled control.
+// Evidence: ~/ssi-evidence/ssi-dashboard-v7/214-tail/calibration/{summary.json,measurements.jsonl}.
+// Controls are unlabelled, not ear-certified clean. One positive is no precision estimate.
+// Only Tom-006 is calibrated. Padded/faded amputations can evade this fingerprint.
 const END_ENERGY = Object.freeze({ version: '214-v1', tailMs: 50, deltaDb: -3, minTailDbfs: -35, speechFloorBelowPeakDb: 35 })
 function measureEndEnergy(samples, options = {}) {
   const cfg = { ...END_ENERGY, ...options }
