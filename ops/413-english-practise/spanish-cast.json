@@ -1,0 +1,223 @@
+{
+  "checkedAt": "2026-12-05T14:08:24.997Z",
+  "url": "http://localhost:3470/api/courses/spa_for_eng/voice-config/resolved",
+  "status": 200,
+  "body": {
+    "success": true,
+    "stored": {
+      "version": "1.0",
+      "courseCode": "spa_for_eng",
+      "voices": {
+        "known": {
+          "name": "Tom-006",
+          "gender": "m",
+          "voiceId": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+          "language": "en-GB",
+          "provider": "cartesia",
+          "settings": {
+            "speed": 1
+          },
+          "castRuling": "Tom 2026-10-25: Tom-006 is the default voice for all English known languages (job #948; replaces stale known voice)",
+          "overrideLanguageCast": true
+        },
+        "target1": {
+          "name": "Maite",
+          "voiceId": "b738fa95-b787-4529-9170-34be41e95b95",
+          "language": "es-ES",
+          "provider": "cartesia",
+          "settings": {
+            "speed": 1
+          },
+          "castRuling": "Tom 2026-10-12 01:22Z: re-voice seeds 1-100 in the new cast (job #641)"
+        },
+        "target2": {
+          "name": "Thiago",
+          "voiceId": "21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+          "language": "es-ES",
+          "provider": "cartesia",
+          "settings": {
+            "speed": 1
+          },
+          "castRuling": "Tom 2026-10-12 01:22Z: re-voice seeds 1-100 in the new cast (job #641)"
+        },
+        "presentation": {
+          "name": "Charlotte",
+          "voiceId": "71a7ad14-091c-4e8e-a314-022ece01c121",
+          "language": "en-GB",
+          "provider": "cartesia"
+        }
+      },
+      "cadenceProfiles": {
+        "fast": {
+          "pauseMs": 0,
+          "description": "Slightly faster pace",
+          "speedMultiplier": 1.2
+        },
+        "slow": {
+          "pauseMs": 500,
+          "description": "Slower pace for learning",
+          "speedMultiplier": 0.75
+        },
+        "natural": {
+          "pauseMs": 0,
+          "description": "Normal speaking pace",
+          "speedMultiplier": 1
+        }
+      },
+      "providers": {
+        "azure": {
+          "enabled": true,
+          "apiKeyEnvVar": "AZURE_SPEECH_KEY",
+          "regionEnvVar": "AZURE_SPEECH_REGION"
+        }
+      },
+      "createdAt": "2026-02-16T18:08:09.931Z",
+      "updatedAt": "2026-10-25T15:25:07.903Z"
+    },
+    "resolved": {
+      "version": "1.0",
+      "courseCode": "spa_for_eng",
+      "voices": {
+        "known": {
+          "name": "Tom-006",
+          "gender": "m",
+          "voiceId": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+          "language": "en-GB",
+          "provider": "cartesia",
+          "settings": {
+            "speed": 1
+          },
+          "castRuling": "Tom 2026-10-25: Tom-006 is the default voice for all English known languages (job #948; replaces stale known voice)",
+          "overrideLanguageCast": true
+        },
+        "target1": {
+          "name": "Maite",
+          "voiceId": "b738fa95-b787-4529-9170-34be41e95b95",
+          "language": "es-ES",
+          "provider": "cartesia",
+          "settings": {
+            "speed": 1
+          },
+          "castRuling": "Tom 2026-10-12 01:22Z: re-voice seeds 1-100 in the new cast (job #641)"
+        },
+        "target2": {
+          "name": "Thiago",
+          "voiceId": "21c2f7ab-dacb-4847-a593-3cd20668c4b3",
+          "language": "es-ES",
+          "provider": "cartesia",
+          "settings": {
+            "speed": 1
+          },
+          "castRuling": "Tom 2026-10-12 01:22Z: re-voice seeds 1-100 in the new cast (job #641)"
+        },
+        "presentation": {
+          "name": "Charlotte",
+          "voiceId": "71a7ad14-091c-4e8e-a314-022ece01c121",
+          "language": "en-GB",
+          "provider": "cartesia"
+        },
+        "instruction": {
+          "voiceId": "cartesia_33890587-a29f-4416-ba61-2615c74f92fe",
+          "provider": "cartesia",
+          "name": "aran_english_003",
+          "settings": {
+            "speed": 1
+          },
+          "castFrom": {
+            "slot": "guide",
+            "language": "eng",
+            "gender": null,
+            "rank": 0
+          }
+        },
+        "encouragement": {
+          "voiceId": "cartesia_33890587-a29f-4416-ba61-2615c74f92fe",
+          "provider": "cartesia",
+          "name": "aran_english_003",
+          "settings": {
+            "speed": 1
+          },
+          "castFrom": {
+            "slot": "guide",
+            "language": "eng",
+            "gender": null,
+            "rank": 0
+          }
+        }
+      },
+      "cadenceProfiles": {
+        "fast": {
+          "pauseMs": 0,
+          "description": "Slightly faster pace",
+          "speedMultiplier": 1.2
+        },
+        "slow": {
+          "pauseMs": 500,
+          "description": "Slower pace for learning",
+          "speedMultiplier": 0.75
+        },
+        "natural": {
+          "pauseMs": 0,
+          "description": "Normal speaking pace",
+          "speedMultiplier": 1
+        }
+      },
+      "providers": {
+        "azure": {
+          "enabled": true,
+          "apiKeyEnvVar": "AZURE_SPEECH_KEY",
+          "regionEnvVar": "AZURE_SPEECH_REGION"
+        }
+      },
+      "createdAt": "2026-02-16T18:08:09.931Z",
+      "updatedAt": "2026-10-25T15:25:07.903Z"
+    },
+    "decisions": [
+      {
+        "role": "known",
+        "source": "course-override",
+        "voiceId": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+      },
+      {
+        "role": "target1",
+        "source": "cast-same",
+        "slot": "phrase",
+        "language": "spa",
+        "gender": "f",
+        "rank": 0,
+        "voiceId": "b738fa95-b787-4529-9170-34be41e95b95"
+      },
+      {
+        "role": "target2",
+        "source": "cast-same",
+        "slot": "phrase",
+        "language": "spa",
+        "gender": "m",
+        "rank": 0,
+        "voiceId": "21c2f7ab-dacb-4847-a593-3cd20668c4b3"
+      },
+      {
+        "role": "instruction",
+        "source": "language-cast",
+        "slot": "guide",
+        "language": "eng",
+        "gender": null,
+        "rank": 0,
+        "voiceId": "cartesia_33890587-a29f-4416-ba61-2615c74f92fe",
+        "replaced": null
+      },
+      {
+        "role": "encouragement",
+        "source": "language-cast",
+        "slot": "guide",
+        "language": "eng",
+        "gender": null,
+        "rank": 0,
+        "voiceId": "cartesia_33890587-a29f-4416-ba61-2615c74f92fe",
+        "replaced": null
+      }
+    ],
+    "changed": true,
+    "castRowCount": 231
+  }
+}

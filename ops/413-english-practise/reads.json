@@ -1,0 +1,80 @@
+{
+  "job": "#413",
+  "recordedAt": "2026-12-05T14:08:45.445Z",
+  "method": "GET through Popty only; file mtime records response file completion, not a server snapshot timestamp",
+  "initialFailures": [
+    {
+      "course": "spa_for_eng",
+      "httpStatus": 500,
+      "body": {
+        "error": "canceling statement due to statement timeout"
+      },
+      "note": "One later sequential GET succeeded; this was a read retry, not a TTS retry."
+    },
+    {
+      "course": "spa_mx_for_eng",
+      "httpStatus": 500,
+      "body": {
+        "error": "canceling statement due to statement timeout"
+      },
+      "note": "One later sequential GET succeeded; this was a read retry, not a TTS retry."
+    }
+  ],
+  "reads": [
+    {
+      "course": "spa_for_eng",
+      "url": "http://localhost:3470/api/production/spa_for_eng/seeds",
+      "httpStatus": 200,
+      "responseFileCompletedAt": "2026-12-05T14:06:59.313Z",
+      "bytes": 28495822,
+      "sha256": "18b102587a3d20ee51cc8b186a579070c0eda35121404365cca11249651ffaff",
+      "responseSeedCount": 668,
+      "matchingSlotsSavedIn": "inventory.json",
+      "rawResponseRetained": false
+    },
+    {
+      "course": "spa_mx_for_eng",
+      "url": "http://localhost:3470/api/production/spa_mx_for_eng/seeds",
+      "httpStatus": 200,
+      "responseFileCompletedAt": "2026-12-05T14:07:50.204Z",
+      "bytes": 21406857,
+      "sha256": "93d18763f9a9a13f12f0c7151f6fc08a17a1c7ec8eda73581c658f6f9badf704",
+      "responseSeedCount": 668,
+      "matchingSlotsSavedIn": "inventory.json",
+      "rawResponseRetained": false
+    },
+    {
+      "course": "deu_for_eng",
+      "url": "http://localhost:3470/api/production/deu_for_eng/seeds",
+      "httpStatus": 200,
+      "responseFileCompletedAt": "2026-12-05T14:06:35.811Z",
+      "bytes": 22613484,
+      "sha256": "a004cdbbd66c5fe2ac0e3e630d1b696c35a0bf36906e42784c12753caef48c49",
+      "responseSeedCount": 668,
+      "matchingSlotsSavedIn": "inventory.json",
+      "rawResponseRetained": false
+    },
+    {
+      "course": "cym_nv2_for_eng",
+      "url": "http://localhost:3470/api/production/cym_nv2_for_eng/seeds",
+      "httpStatus": 200,
+      "responseFileCompletedAt": "2026-12-05T14:06:32.788Z",
+      "bytes": 26053299,
+      "sha256": "ad92754ab527f239785929a8a749003cf331d8e6747672e3220c9f48505b1aab",
+      "responseSeedCount": 984,
+      "matchingSlotsSavedIn": "inventory.json",
+      "rawResponseRetained": false
+    },
+    {
+      "course": "cym_sv2_for_eng",
+      "url": "http://localhost:3470/api/production/cym_sv2_for_eng/seeds",
+      "httpStatus": 200,
+      "responseFileCompletedAt": "2026-12-05T14:06:32.226Z",
+      "bytes": 30934317,
+      "sha256": "a15a390231b6e052b3318e20053203d6607c533f42269dc1f12c951f612b57c1",
+      "responseSeedCount": 1002,
+      "matchingSlotsSavedIn": "inventory.json",
+      "rawResponseRetained": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-05T14:08:16.288Z",
+  "url": "http://localhost:3470/health",
+  "status": 200,
+  "body": {
+    "status": "ok",
+    "service": "Production API",
+    "port": "3470",
+    "timestamp": "2026-12-05T14:08:16.287Z",
+    "supabase": "connected",
+    "dbLoadGate": {
+      "installed": true,
+      "governed": true,
+      "governor": "v3",
+      "writer": "popty-production-api",
+      "level": "amber",
+      "measured": true,
+      "measuredAt": "2026-12-05T14:08:13.787Z",
+      "rate": "0.2/s",
+      "inflight": 0,
+      "inflightMax": 1,
+      "signal": {
+        "at": 1796479690323,
+        "source": "recorder",
+        "ok": true,
+        "learnerActive": 0,
+        "learnerWaiting": 0,
+        "allWaiting": 0,
+        "learnerMaxSecs": 0,
+        "learnerSlow": 0
+      },
+      "ownLatencyMs": 5000,
+      "baselineMs": 1452,
+      "humanBypassed": 364594
+    },
+    "build": {
+      "root": "/home/tomcassidy/SSi/ssi-dashboard-v7-clean-prod",
+      "commit": "a14630859f33ed7a0da1fa804e5cd1ed052caa84",
+      "commitShort": "a1463085",
+      "branch": "main",
+      "dirtyAtStart": false,
+      "startedAt": "2026-12-05T00:21:54.644Z",
+      "pid": 2596084
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "recordedAt": "2026-12-05T14:10:38.019Z",
+  "route": "GET /api/audio/repair/spa_for_eng/cef87ada-80ba-40ad-9cbb-6a590a1e4de6/preview",
+  "attempts": [
+    {
+      "identity": "x-agent-id: cs-413-practise",
+      "response": {
+        "error": "Authentication required"
+      }
+    },
+    {
+      "identity": "unchanged committed tools/agent-admin/call.cjs --agent cs-413-practise GET <route>, default key",
+      "exit": 1,
+      "response": {
+        "error": "Authentication required"
+      }
+    }
+  ],
+  "gap": "No clip voice/provider/owner/revision metadata obtained. No alternative identity or database access used."
+}
