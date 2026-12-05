@@ -1,3 +1,55 @@
+## 2026-12-05 — Tom-006 café replaced; measured EOF gate and wider scan (cs #214·AP)
+
+Supersedes the **no generator change / no re-render** outcome of #208 below. Its finding that the original
+cutting stage is unknown still stands. This is a measured rejection gate, not a claim to have found that cause.
+
+The live Popty basket confirmed `por_for_eng:S0151L02U01` still used
+`d1bc9030-574d-4e65-b50b-45a0c0123131`. Its streamed bytes matched #208's SHA-256. One new Tom-006 take
+cost 36 characters through `/api/audio/render`, after a successful dry run. It was prepared, measured and
+published before the route's revision swap: the same audio id is now **revision 2**, pointing at
+`mastered/69DCE9B2-D265-46CC-BC09-52FC016B375F.mp3`. The old object remains. Live streamed bytes match the
+prepared take exactly. The stable id is intentional: the revision changes the learner's cache address.
+
+[Café before/after](https://watson.saysomethingin.app/k/xy0O0iQ3VVzoS2FRb52vSa/d/f029f884) was seen rendering;
+both audio players loaded without errors. The original decodes to 2.000 s; the replacement to 2.675 s.
+Its final 50 ms is **−44.620 dB relative to speech RMS**, against **−0.213 dB** for the original. Tom has
+not yet judged the replacement by ear. No transcript was used to assess it.
+
+`tools/audio/clip-tail-energy-audit.cjs` extends the canonical edge-shape tier with a separate sustained-EOF
+measurement, reusing its 16 kHz mono PCM convention. Speech RMS excludes 10 ms frames below the louder of
+−60 dBFS and 35 dB below the strongest frame; whole-file RMS is also recorded. Flag when the final 50 ms
+is at least **−3 dB relative to speech RMS** and **−35 dBFS absolute**. Café plus 100 deterministic unique
+Tom-006 controls calibrated that boundary: closest control −25.066 dB, median −46.730 dB. All controls
+were unlabelled; this is not a precision estimate. Other voices are uncalibrated. Padding, a fade or a
+missing quiet consonant can evade this fingerprint. A flag is not proof of a missing word.
+[Calibration listening page](https://watson.saysomethingin.app/k/wQafgnfsyCMBr_0ZVQuaIP/d/c4cdabe0).
+
+`masterAudio` now checks newly mastered Tom-006 bytes before storage/swap. The single render route retries
+one measured `TAIL_ENERGY_TRUNCATED` failure through the ordinary provider/spend door, then refuses a
+second failure. Provider and spend refusals are never retried. An unmeasurable ending refuses as
+`TAIL_ENERGY_UNMEASURED`. Failed provider bytes, mastered bytes and the actual trim decision survive under
+`~/ssi-evidence/ssi-dashboard-v7/214-tail/failed/`; a failure to save evidence retains the scratch directory.
+Prepared repairs use `--prepare-replacement`, then `--accept-replacement ID` on the same CLI/route. Acceptance
+checks the uploaded bytes and the expected old key, and uses the existing revision swap. It makes no provider call.
+The public API used by popty.app reported the new guard live at `bc18cfb39` on 5 December at 00:16 UTC.
+
+**Explicit gap: the whole-voice scan is still running.** #208's 4 December QA export has 244,872 rows but
+221,587 distinct object keys. At 00:18:35 UTC, 3,400 had been measured, zero were unmeasured, and café was
+the sole flag. No other clips have been rendered or queued; the final flag count and remaining repairs are
+outstanding. `cs-long-tom006-tail.service` runs in `cs-workers.slice`, with four decoders, a two-core CPU
+ceiling and a 2 GiB memory ceiling. It checkpoints every recording, backs off through service restarts and
+reuses the calibration measurements from the same QA snapshot. This is an overnight scan at the observed rate.
+
+Evidence: `~/ssi-evidence/ssi-dashboard-v7/214-tail/`. `full/summary.json` is the current count;
+`full/measurements.jsonl` contains measured keys, aliases, verdicts and retained suspect files. A stopped
+pass resumes with `node tools/audio/clip-tail-energy-audit.cjs --run full --concurrency 4 --retry-errors
+--seed-run calibration` in that same long-run unit. Finish the scan and inspect/listen to flagged candidates
+before selecting further paid repairs; use the same prepared replacement path and publish candidates before swaps.
+
+Regression files cover measurement, retry limits, refusal propagation, spend accounting, failed-byte retention
+and candidate identity. They were written but not run, as commissioned. Changed JavaScript passed syntax checks.
+The static TTS door check reports 18 findings in four files unchanged from the starting commit; none is introduced here.
+
 ## 2026-12-05 — Tom-006 café: stored spans cannot certify complete endings (cs #208·AP)
 
 The reported Portuguese prompt is `por_for_eng:S0151L02U01`, pointing in the 4 December QA copy to
