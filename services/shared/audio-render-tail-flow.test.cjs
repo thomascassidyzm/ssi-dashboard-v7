@@ -35,3 +35,12 @@ test('a spend refusal is returned unchanged without mastering or replacement', a
   const h = harness({ refusal }); await assert.rejects(renderClip(request, h.deps), e => e === refusal);
   assert.deepEqual(h.counts(), { paid: 0, writes: 0, masters: 0 });
 });
+test('preparing the same repair after acceptance returns the live revision without paying again', async () => {
+  const h = harness();
+  h.deps.preparedReplacement = async () => null;
+  h.deps.lastRerecord = async () => ({ source: 'audio-render-rerecord', new_s3_key: 'old', revision: 2,
+    accepted_by: 'test via /api/audio/render', reason: 'repair', created_at: new Date().toISOString() });
+  const out = await renderClip({ ...request, prepareReplacement: true }, h.deps);
+  assert.equal(out.source, 'already-rerecorded'); assert.equal(out.revision, 2);
+  assert.deepEqual(h.counts(), { paid: 0, writes: 0, masters: 0 });
+});
