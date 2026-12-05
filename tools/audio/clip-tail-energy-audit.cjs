@@ -73,6 +73,21 @@ async function main(args) {
     fs.writeFileSync(checkpoint, results.map(r => JSON.stringify(r) + '\n').join(''));
   }
   if (results.some(r => r.measurement && r.measurement.thresholds && r.measurement.thresholds.version !== END_ENERGY.version)) throw new Error('detector version changed; use a new run name');
+  if (arg('--seed-run')) {
+    const seed = arg('--seed-run');
+    if (!/^[a-z0-9-]+$/.test(seed) || seed === name) throw new Error('invalid seed run');
+    const seedDir = path.dirname(evidencePath(`214-tail/${seed}/manifest.json`));
+    const seedManifest = JSON.parse(fs.readFileSync(path.join(seedDir, 'manifest.json')));
+    if (seedManifest.database !== manifest.database || seedManifest.sourceAt !== manifest.sourceAt) throw new Error('seed run must use the same QA snapshot');
+    const known = new Set(results.map(r => r.s3_key));
+    const selected = new Map(manifest.rows.map(r => [r.s3_key, r]));
+    const seeds = fs.readFileSync(path.join(seedDir, 'measurements.jsonl'), 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse);
+    for (const r of seeds) {
+      if (known.has(r.s3_key) || !selected.has(r.s3_key) || !r.sha256 || r.measurement?.flagged == null || r.measurement.thresholds.version !== END_ENERGY.version) continue;
+      const imported = { ...r, ids: selected.get(r.s3_key).ids, seededFrom: seed };
+      fs.appendFileSync(checkpoint, JSON.stringify(imported) + '\n'); results.push(imported); known.add(r.s3_key);
+    }
+  }
   const done = new Set(results.map(r => r.s3_key));
   const todo = manifest.rows.filter(r => !done.has(r.s3_key));
   const base = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '');
@@ -126,6 +141,7 @@ async function main(args) {
       if (results.length % 100 === 0) summary();
     }
   }
+  summary();
   await Promise.all(Array.from({ length: concurrency }, worker)); summary();
 }
 module.exports = { dedupe, sampleRows };
