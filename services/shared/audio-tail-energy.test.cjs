@@ -24,3 +24,20 @@ test('gate applies only to calibrated Tom-006', () => {
   assert.equal(isTom006('cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9'), true);
   assert.equal(isTom006('other'), false);
 });
+test('a failed post-master verdict preserves unchanged provider bytes and the trim decision', async () => {
+  const fs = require('fs/promises'), path = require('path'), os = require('os');
+  const { checkMaster } = require('./audio-tail-energy.cjs');
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'tail-retention-test-'));
+  try {
+    const rawPath = path.join(dir, 'raw'), masteredPath = path.join(dir, 'mastered');
+    const raw = Buffer.from([0, 255, 1, 128]);
+    await fs.writeFile(rawPath, raw); await fs.writeFile(masteredPath, Buffer.from('mastered'));
+    let failure;
+    try { await checkMaster({ rawPath, masteredPath, text: 'café', voiceId: 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9',
+      eosTail: { trimmed: false, removedMs: 0, refused: 'kept original' }, evidenceRoot: path.join(dir, 'evidence'), measure: async () => ({ flagged: true, deltaDb: 0 }) }); }
+    catch (e) { failure = e; }
+    assert.equal(failure.code, 'TAIL_ENERGY_TRUNCATED');
+    assert.deepEqual(await fs.readFile(path.join(failure.evidence, 'provider.bin')), raw);
+    assert.equal(JSON.parse(await fs.readFile(path.join(failure.evidence, 'decision.json'))).eosTail.refused, 'kept original');
+  } finally { await fs.rm(dir, { recursive: true, force: true }); }
+});

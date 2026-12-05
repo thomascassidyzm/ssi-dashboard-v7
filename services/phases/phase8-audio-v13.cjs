@@ -2187,6 +2187,7 @@ app.get('/health', (req, res) => {
     status: 'healthy',
     service: 'phase8-audio-v13',
     port: PORT,
+    endEnergyGate: { voice: 'Tom-006', ...require('../shared/audio-tail-energy.cjs').END_ENERGY, retries: 1, retainsFailedProviderBytes: true },
     tail_repair_mode: audioProcessor.TAIL_REPAIR_MODE,
     // A-137 cross-course reuse, process-lifetime. `errors` is the number that
     // matters: a lookup failure used to be swallowed into a paid render and was

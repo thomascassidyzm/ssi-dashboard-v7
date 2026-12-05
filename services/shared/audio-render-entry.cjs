@@ -19,9 +19,9 @@
  *                     the provider call a ticket; the guard then enforces the
  *                     50k-chars/day total cap, the repeat cap, provider trips
  *                     and Tom-signed exemptions (services/shared/tts-spend-guard.cjs).
- *   3. RENDER ONCE    one provider attempt (maxRetries 1). A refusal or a
- *                     failure is returned to the caller as it is; nothing here
- *                     re-rolls, and the guard never re-rolls a refusal either.
+ *   3. RENDER         one provider attempt (maxRetries 1). A measured Tom-006
+ *                     post-master tail failure gets ONE new guarded attempt
+ *                     (cs #214). Every provider/spend refusal is final.
  *   4. WRITE BACK     master, S3, the course_audio row, the clip_index entry.
  *
  * Every step that touches the outside world is a dep, so the chain is testable

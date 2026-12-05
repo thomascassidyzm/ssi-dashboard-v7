@@ -15,14 +15,14 @@ async function measureFile(file) {
   for (let i = 0; i < samples.length; i++) samples[i] = stdout.readInt16LE(i * 2);
   return measureEndEnergy(samples);
 }
-async function checkMaster({ rawPath, masteredPath, text, voiceId, eosTail, leadIn, loudness }) {
+async function checkMaster({ rawPath, masteredPath, text, voiceId, eosTail, leadIn, loudness, measure = measureFile, evidenceRoot }) {
   if (!isTom006(voiceId)) return null;
   const fs = require('fs/promises'), path = require('path'), os = require('os');
   let measurement;
-  try { measurement = await measureFile(masteredPath); }
+  try { measurement = await measure(masteredPath); }
   catch (e) { measurement = { flagged: null, error: e.message }; }
   if (measurement.flagged === false) return measurement;
-  const root = path.join(process.env.SSI_EVIDENCE_ROOT || path.join(os.homedir(), 'ssi-evidence', 'ssi-dashboard-v7'), '214-tail', 'failed');
+  const root = evidenceRoot || path.join(process.env.SSI_EVIDENCE_ROOT || path.join(os.homedir(), 'ssi-evidence', 'ssi-dashboard-v7'), '214-tail', 'failed');
   await fs.mkdir(root, { recursive: true });
   const evidence = await fs.mkdtemp(path.join(root, new Date().toISOString().replace(/[:.]/g, '-') + '-'));
   // This finishes before masterAudio's finally removes its scratch directory.
