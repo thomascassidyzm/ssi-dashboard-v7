@@ -246,4 +246,27 @@ const DETECTOR = {
   calibration: 'docs/audio-truncation-detector-2026-08-06.md, docs/audio-intelligence/edge-detector-tuning-2026-08-06.md',
 }
 
-module.exports = { SAMPLE_RATE, THRESHOLDS, DETECTOR, envelopeDb, measure, verdict, check }
+// cs #214: a separate fingerprint from the historical cut-and-zero-pad shape:
+// sustained speech at the physical EOF. It observes, never trims or pads.
+// Initial measurement boundary; calibrate on café + 100 unique Tom-006 recordings
+// before enabling any render gate. Other voices have not been calibrated.
+const END_ENERGY = Object.freeze({ version: '214-v1', tailMs: 50, deltaDb: -3, minTailDbfs: -35, speechFloorBelowPeakDb: 35 })
+function measureEndEnergy(samples, options = {}) {
+  const cfg = { ...END_ENERGY, ...options }
+  const tailN = Math.round(SAMPLE_RATE * cfg.tailMs / 1000)
+  if (!samples || samples.length < tailN * 2) return { flagged: null, error: 'less than 100ms of decoded audio' }
+  const power = (a, b) => { let sum = 0; for (let i = a; i < b; i++) sum += (samples[i] / 32768) ** 2; return sum / (b - a) }
+  const db = p => 10 * Math.log10(Math.max(p, 1e-12))
+  const frames = []
+  for (let i = 0; i < samples.length; i += 160) frames.push({ n: Math.min(160, samples.length - i), p: power(i, Math.min(i + 160, samples.length)) })
+  const peak = frames.reduce((m, f) => Math.max(m, f.p), 0)
+  if (db(peak) < -60) return { flagged: null, error: 'no measurable speech', durationMs: samples.length / 16 }
+  const active = frames.filter(f => db(f.p) >= Math.max(-60, db(peak) - cfg.speechFloorBelowPeakDb))
+  const speechRmsDbfs = db(active.reduce((s, f) => s + f.n * f.p, 0) / active.reduce((s, f) => s + f.n, 0))
+  const overallRmsDbfs = db(power(0, samples.length))
+  const tailRmsDbfs = db(power(samples.length - tailN, samples.length))
+  const deltaDb = tailRmsDbfs - speechRmsDbfs
+  return { flagged: deltaDb >= cfg.deltaDb && tailRmsDbfs >= cfg.minTailDbfs, durationMs: samples.length / 16,
+    overallRmsDbfs, speechRmsDbfs, tailRmsDbfs, deltaDb, tailMinusOverallDb: tailRmsDbfs - overallRmsDbfs, thresholds: cfg }
+}
+module.exports = { SAMPLE_RATE, THRESHOLDS, DETECTOR, envelopeDb, measure, verdict, check, END_ENERGY, measureEndEnergy }
