@@ -1,0 +1,20 @@
+{
+  "job": "#411·AP",
+  "course": "spa_for_eng",
+  "sourceReadAt": "2026-12-05T14:02:00Z",
+  "source": "GET /api/production/spa_for_eng/seeds",
+  "voices": [
+    { "name": "Tom-006", "id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9" },
+    { "name": "Charlotte", "id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121" }
+  ],
+  "variants": [
+    { "letter": "A", "method": "Cartesia IPA", "practise": "<<ˈ|p|ɹ|æ|k|t|ɪ|s>>", "practising": "<<ˈ|p|ɹ|æ|k|t|ɪ|s|ɪ|ŋ>>" },
+    { "letter": "B", "method": "US spelling in the provider transcript only", "practise": "practice", "practising": "practicing" },
+    { "letter": "C", "method": "Phonetic respelling", "practise": "prak-tiss", "practising": "prak-tiss-ing" }
+  ],
+  "lines": [
+    { "number": 1, "kind": "LEGO", "ref": "S0005L01", "rowId": "511de453-e843-42af-aed7-af186ceed961", "text": "to practise", "audioId": "cef87ada-80ba-40ad-9cbb-6a590a1e4de6" },
+    { "number": 2, "kind": "seed", "ref": "S0005", "rowId": "554d4fcb-6cb6-47d4-9ba6-d6dd3e4f3cbd", "text": "I'm going to practise speaking with someone else", "audioId": "c3bf97e5-020d-48ac-8c7c-274841414126" },
+    { "number": 3, "kind": "phrase", "ref": "S0026L01B02", "rowId": "spa_for_eng:S0026L01B02", "text": "I like practising with another person", "audioId": "2c7bd4c4-e395-41d7-b54b-2dff9b3744c8" }
+  ]
+}

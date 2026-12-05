@@ -1,0 +1,4452 @@
+{
+  "readDate": "2026-12-05",
+  "source": "Popty GET /api/production/:course/seeds",
+  "meaning": "Matching live text slots and linked IDs; not confirmed pronunciation faults, voice/provider not established by the seeds response.",
+  "courses": {
+    "spa_for_eng": {
+      "slots": 422,
+      "linkedClips": 419,
+      "silentSlots": 0,
+      "rows": [
+        {
+          "kind": "seed",
+          "ref": "S0005",
+          "rowId": "554d4fcb-6cb6-47d4-9ba6-d6dd3e4f3cbd",
+          "text": "I'm going to practise speaking with someone else",
+          "audioId": "c3bf97e5-020d-48ac-8c7c-274841414126"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L03B03",
+          "rowId": "spa_for_eng:S0005L03B03",
+          "text": "I'm going to practise speaking",
+          "audioId": "ba6df9aa-a301-4616-bf30-639b9b46a63f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L03B02",
+          "rowId": "spa_for_eng:S0005L03B02",
+          "text": "To practise speaking",
+          "audioId": "4a86b252-e74d-4614-9f34-bad00fa0d6cc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L03U01",
+          "rowId": "spa_for_eng:S0005L03U01",
+          "text": "I'm going to practise speaking now",
+          "audioId": "0285f8ae-ee1d-440b-845c-9ab72c401861"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L03U04",
+          "rowId": "spa_for_eng:S0005L03U04",
+          "text": "I want to practise speaking Spanish with you",
+          "audioId": "fbadc565-3a0a-4a90-aad7-83abfc8edb8d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L03U03",
+          "rowId": "spa_for_eng:S0005L03U03",
+          "text": "I want to practise speaking with you",
+          "audioId": "bb7edae4-316b-4a54-80ef-0a8a40c5c981"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L03U02",
+          "rowId": "spa_for_eng:S0005L03U02",
+          "text": "I'm going to practise speaking Spanish",
+          "audioId": "50e208be-c537-49e6-8ccd-6e560e998a36"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L03U05",
+          "rowId": "spa_for_eng:S0005L03U05",
+          "text": "I'm trying to practise speaking as frequently as possible",
+          "audioId": "af36d452-9075-41d9-8d27-7f02f496d67a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L02B04",
+          "rowId": "spa_for_eng:S0005L02B04",
+          "text": "I'm going to practise",
+          "audioId": "1ae15a52-a6e4-4121-bb46-866afe4fa474"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L02U06",
+          "rowId": "spa_for_eng:S0005L02U06",
+          "text": "I'm going to practise as frequently as possible",
+          "audioId": "26334fe2-2cbc-4228-92be-a1047d442cd5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L02U04",
+          "rowId": "spa_for_eng:S0005L02U04",
+          "text": "I'm going to practise Spanish with you now",
+          "audioId": "4f1995da-6c3f-4040-848b-acca0c40634f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L02U01",
+          "rowId": "spa_for_eng:S0005L02U01",
+          "text": "I'm going to practise Spanish",
+          "audioId": "345ade36-0b69-4977-8a8f-ddfca73195c1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L04B03",
+          "rowId": "spa_for_eng:S0005L04B03",
+          "text": "To practise with someone else",
+          "audioId": "8036f719-3a2d-49da-a523-bdbca17eb285"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L04U04",
+          "rowId": "spa_for_eng:S0005L04U04",
+          "text": "I want to practise speaking with someone else",
+          "audioId": "39c6bc22-f6e7-4191-8c41-043ec707e7a2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L04U02",
+          "rowId": "spa_for_eng:S0005L04U02",
+          "text": "I'm going to practise with someone else now",
+          "audioId": "3146e5e7-b5c3-489c-901e-d6701f211664"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L04U06",
+          "rowId": "spa_for_eng:S0005L04U06",
+          "text": "I'm going to practise speaking with someone else",
+          "audioId": "c3bf97e5-020d-48ac-8c7c-274841414126"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L04U05",
+          "rowId": "spa_for_eng:S0005L04U05",
+          "text": "I want to practise speaking with someone else now",
+          "audioId": "b4133f42-0732-4267-8ace-f62c6698c80c"
+        },
+        {
+          "kind": "lego",
+          "ref": "S0005L01",
+          "rowId": "511de453-e843-42af-aed7-af186ceed961",
+          "text": "to practise",
+          "audioId": "cef87ada-80ba-40ad-9cbb-6a590a1e4de6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L01B01",
+          "rowId": "spa_for_eng:S0005L01B01",
+          "text": "I want to practise",
+          "audioId": "669a6a3b-ec23-477f-8256-10754e4f5d32"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L01B03",
+          "rowId": "spa_for_eng:S0005L01B03",
+          "text": "I want to practise Spanish",
+          "audioId": "b04ff98a-c3e6-4338-ad50-f6ee5c8bb65b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L01B02",
+          "rowId": "spa_for_eng:S0005L01B02",
+          "text": "To practise Spanish",
+          "audioId": "abf5321a-69ef-40e4-86dd-a2741e4a32e1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L01U02",
+          "rowId": "spa_for_eng:S0005L01U02",
+          "text": "I'm trying to practise now",
+          "audioId": "312dd7d3-3c6c-4fcd-8c28-347d87b16b50"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L01U05",
+          "rowId": "spa_for_eng:S0005L01U05",
+          "text": "I'm trying to practise as frequently as possible",
+          "audioId": "7437787b-4aa5-4a79-b5c5-b2bdd43250e9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L01U04",
+          "rowId": "spa_for_eng:S0005L01U04",
+          "text": "I want to practise something in Spanish",
+          "audioId": "228e8b86-d0ee-44b8-8f3e-06e8786a3d5b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L01U01",
+          "rowId": "spa_for_eng:S0005L01U01",
+          "text": "I'm trying to practise",
+          "audioId": "0322a30f-ccdc-493c-8eff-52dd2601102e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0005L01U03",
+          "rowId": "spa_for_eng:S0005L01U03",
+          "text": "I want to practise Spanish with you",
+          "audioId": "11e972b6-95df-4ea9-9fa4-7dc8c8ca5192"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0007L01U03",
+          "rowId": "spa_for_eng:S0007L01U03",
+          "text": "I want to try to practise speaking",
+          "audioId": "7dc1fb6a-7b84-4cfa-b56d-0e19baf0f164"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0007L02B01",
+          "rowId": "spa_for_eng:S0007L02B01",
+          "text": "To practise today",
+          "audioId": "d515ae7b-6dd7-4f1a-a513-546b5a9ced64"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0007L02U02",
+          "rowId": "spa_for_eng:S0007L02U02",
+          "text": "I want to practise Spanish today",
+          "audioId": "f69bad9e-354d-47e8-94b6-c637c501254b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0007L03B03",
+          "rowId": "spa_for_eng:S0007L03B03",
+          "text": "To practise as hard as I can",
+          "audioId": "3425562d-6c64-4211-bb92-79c648456f3f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0007L03U03",
+          "rowId": "spa_for_eng:S0007L03U03",
+          "text": "I want to practise as hard as I can today",
+          "audioId": "1f2217b0-7c2d-430e-8115-e821289569cb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0010L03U02",
+          "rowId": "spa_for_eng:S0010L03U02",
+          "text": "I'm not sure if I can practise today",
+          "audioId": "b5c96d7e-4a0f-4c03-b45f-a4deb9595892"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0010L01U03",
+          "rowId": "spa_for_eng:S0010L01U03",
+          "text": "I can practise speaking with you today",
+          "audioId": "da058618-2b08-4f70-a96e-080538f6444a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0011L03B04",
+          "rowId": "spa_for_eng:S0011L03B04",
+          "text": "I'd like to practise after you finish",
+          "audioId": "6cd5dd70-7ddb-4a7b-bdaf-eb711a522fe3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0011L03U08",
+          "rowId": "spa_for_eng:S0011L03U08",
+          "text": "I'd like to practise speaking as frequently as possible after you finish",
+          "audioId": "01b054de-7f47-40f4-9114-414a467a7f17"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0011L03U06",
+          "rowId": "spa_for_eng:S0011L03U06",
+          "text": "I'd like to be able to practise speaking with you after you finish",
+          "audioId": "622127fc-2369-4326-b38f-6f9f7c75200c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0011L01B04",
+          "rowId": "spa_for_eng:S0011L01B04",
+          "text": "I'd like to practise speaking",
+          "audioId": "cb5e4d28-e297-46ea-b0db-79ef4eeab962"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0011L01U07",
+          "rowId": "spa_for_eng:S0011L01U07",
+          "text": "I'd like to practise speaking as frequently as possible",
+          "audioId": "7479cd9e-cd2e-4089-afc3-20899ff49231"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0011L01U03",
+          "rowId": "spa_for_eng:S0011L01U03",
+          "text": "I'd like to practise speaking with another person",
+          "audioId": "538c1376-e631-4643-a0b8-e88b111c737b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0011L02U05",
+          "rowId": "spa_for_eng:S0011L02U05",
+          "text": "I want to be able to practise speaking with another person today",
+          "audioId": "2961d06a-05d1-4fa3-bbcc-ab34b8735d99"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0011L02U08",
+          "rowId": "spa_for_eng:S0011L02U08",
+          "text": "I'd like to be able to practise speaking as frequently as possible",
+          "audioId": "ec661587-bd48-4158-9e74-b0f7868de155"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0012L01B03",
+          "rowId": "spa_for_eng:S0012L01B03",
+          "text": "I want to practise speaking tomorrow",
+          "audioId": "243faa5e-87d4-4b6d-8ec8-5d58d6459b9e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0012L01U03",
+          "rowId": "spa_for_eng:S0012L01U03",
+          "text": "I'm going to practise speaking with another person tomorrow",
+          "audioId": "429648f8-5ade-4940-be18-c5a06e314795"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0012L01U07",
+          "rowId": "spa_for_eng:S0012L01U07",
+          "text": "I'd like to practise speaking a little Spanish tomorrow",
+          "audioId": "e3449661-501b-495c-9a70-ea4f3ac30c9f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0012L04U05",
+          "rowId": "spa_for_eng:S0012L04U05",
+          "text": "I wouldn't like to practise speaking with another person tomorrow",
+          "audioId": "0b951f50-0b8c-460b-97d4-cf1f6c05287f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0013L02U06",
+          "rowId": "spa_for_eng:S0013L02U06",
+          "text": "You speak very well — I'm going to try to practise tomorrow",
+          "audioId": "91c77aa0-62b8-4a69-bc99-3d0d82205f01"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0013L02U08",
+          "rowId": "spa_for_eng:S0013L02U08",
+          "text": "You speak Spanish very well — I want to practise speaking with you",
+          "audioId": "069944e1-99ac-4db2-b208-c2defb0ebf70"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0013L01U05",
+          "rowId": "spa_for_eng:S0013L01U05",
+          "text": "I'd like to practise speaking with you very well today",
+          "audioId": "b7c81384-fb9a-4cd3-966d-91e10ff206ae"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0013L01U03",
+          "rowId": "spa_for_eng:S0013L01U03",
+          "text": "I want to be able to practise speaking very well tomorrow",
+          "audioId": "a414d3e2-7552-4b3a-9460-a59ab616eba4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0014L01U05",
+          "rowId": "spa_for_eng:S0014L01U05",
+          "text": "I'm trying to practise speaking all day",
+          "audioId": "549a6344-5aed-41fd-8835-09f6024cd83e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0014L01U03",
+          "rowId": "spa_for_eng:S0014L01U03",
+          "text": "I'm going to practise speaking all day tomorrow",
+          "audioId": "63a0a282-4f37-441f-aa1c-efc6ebdbb5f3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0014L01U06",
+          "rowId": "spa_for_eng:S0014L01U06",
+          "text": "I'd like to be able to practise speaking all day",
+          "audioId": "090ae168-35ff-4315-b2bb-c3da5310ee94"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0015L01U03",
+          "rowId": "spa_for_eng:S0015L01U03",
+          "text": "You speak very well with me, I'm going to practise all day",
+          "audioId": "8aceb7bd-2af7-40da-b7d0-08b505fde6a3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0015L01U07",
+          "rowId": "spa_for_eng:S0015L01U07",
+          "text": "You speak with me all day — I'd like to practise",
+          "audioId": "cf61fbb0-ee22-44bd-ae69-ec88beb02efa"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0015L02U04",
+          "rowId": "spa_for_eng:S0015L02U04",
+          "text": "I want you to speak with me today — I'm going to practise",
+          "audioId": "cabb4329-0a9c-4669-be01-9dd598c66870"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0015L03B03",
+          "rowId": "spa_for_eng:S0015L03B03",
+          "text": "And I'd like to practise",
+          "audioId": "b8420db8-ed8f-4ed4-a537-a2e51707af47"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0015L03U08",
+          "rowId": "spa_for_eng:S0015L03U08",
+          "text": "And I'd like to learn — I'm going to practise speaking all day",
+          "audioId": "084ac0a6-131b-4305-9a32-a3e74c4107f2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L04B04",
+          "rowId": "spa_for_eng:S0016L04B04",
+          "text": "I want to practise with everyone else later on",
+          "audioId": "8c09593e-0483-4bfd-b98d-4aadd323fa1b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L04U04",
+          "rowId": "spa_for_eng:S0016L04U04",
+          "text": "I want to practise Spanish with everyone else later on",
+          "audioId": "36cb1fd1-a72c-4ebf-bf67-6238a3e7de1c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L04U07",
+          "rowId": "spa_for_eng:S0016L04U07",
+          "text": "He wants to practise speaking with everyone else later on today",
+          "audioId": "28f0c8fa-36a5-420f-9aa5-761257efd859"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L01B05",
+          "rowId": "spa_for_eng:S0016L01B05",
+          "text": "He wants to practise",
+          "audioId": "05a0fb47-58af-4b99-82e0-f1e11e093e98"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L01U03",
+          "rowId": "spa_for_eng:S0016L01U03",
+          "text": "He wants to practise speaking with someone else",
+          "audioId": "618845a2-82a5-4aad-a2a8-46e7fc421382"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L01U07",
+          "rowId": "spa_for_eng:S0016L01U07",
+          "text": "He wants to practise speaking as often as possible",
+          "audioId": "3163d572-d8cf-4d2b-ac38-64006a55241a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L03B04",
+          "rowId": "spa_for_eng:S0016L03B04",
+          "text": "I want to practise with everyone else",
+          "audioId": "ebe7b019-e939-4377-8ad1-56a6b0902fe3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L03U06",
+          "rowId": "spa_for_eng:S0016L03U06",
+          "text": "He wants to practise speaking with everyone else today",
+          "audioId": "19e42203-1a2c-4d90-b682-99538ebd4f3f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L03U08",
+          "rowId": "spa_for_eng:S0016L03U08",
+          "text": "He wants to practise Spanish with everyone else as often as possible",
+          "audioId": "5d65630e-a26a-41a4-90eb-3596fde995cb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0016L03U02",
+          "rowId": "spa_for_eng:S0016L03U02",
+          "text": "I want to practise Spanish with everyone else today",
+          "audioId": "1985745f-912d-4bca-9f00-5250583deea8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0017L01U04",
+          "rowId": "spa_for_eng:S0017L01U04",
+          "text": "She wants to practise speaking with someone else",
+          "audioId": "d200f5f1-0218-43d2-b35b-1f6be3e83c67"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0017L01U07",
+          "rowId": "spa_for_eng:S0017L01U07",
+          "text": "She wants to practise Spanish as often as possible",
+          "audioId": "a18634ef-b981-4f6c-bd56-b7a5c366c559"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0018L01U05",
+          "rowId": "spa_for_eng:S0018L01U05",
+          "text": "We want to practise speaking with someone else",
+          "audioId": "d8a4fd7a-8031-4a6f-84ae-847bae64ebcc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0019L02U06",
+          "rowId": "spa_for_eng:S0019L02U06",
+          "text": "But I don't want to practise speaking as often as possible",
+          "audioId": "05e7009d-e460-4068-831b-b1b746222362"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0019L02U02",
+          "rowId": "spa_for_eng:S0019L02U02",
+          "text": "I don't want to practise speaking today",
+          "audioId": "b4119c40-46c4-4485-8917-09aadb0d3841"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0019L01U05",
+          "rowId": "spa_for_eng:S0019L01U05",
+          "text": "But I want to practise speaking today",
+          "audioId": "e204046b-0cdf-4929-b876-ef2f7ec10eed"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0020L01U05",
+          "rowId": "spa_for_eng:S0020L01U05",
+          "text": "You want to practise speaking with someone else",
+          "audioId": "638621ba-5ffd-43cd-aeee-ff8132eb43fd"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0020L03U08",
+          "rowId": "spa_for_eng:S0020L03U08",
+          "text": "He wants to practise speaking quickly as often as possible",
+          "audioId": "3912d1d6-2b51-4cbc-8a23-1554f70f04de"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0021L01B02",
+          "rowId": "spa_for_eng:S0021L01B02",
+          "text": "Why try to practise speaking?",
+          "audioId": "8ca85444-6e3c-4cff-b113-015a34b28e5e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0021L01U03",
+          "rowId": "spa_for_eng:S0021L01U03",
+          "text": "Why try to practise speaking with another person?",
+          "audioId": "959a9994-3b14-4118-92e4-afe06093af18"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0021L01U06",
+          "rowId": "spa_for_eng:S0021L01U06",
+          "text": "Why try to practise speaking today?",
+          "audioId": "7364b88a-c648-4810-a141-8246e3eeb505"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0022L01B03",
+          "rowId": "spa_for_eng:S0022L01B03",
+          "text": "Because I would like to practise speaking",
+          "audioId": "445bd40d-0e20-45a5-9233-d8c4ced0a5da"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0022L01U08",
+          "rowId": "spa_for_eng:S0022L01U08",
+          "text": "Because I am going to practise speaking with another person",
+          "audioId": "c19ccbf9-eb5a-494d-acb5-accfecfc53e5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0022L01U03",
+          "rowId": "spa_for_eng:S0022L01U03",
+          "text": "Because I would like to practise speaking with another person",
+          "audioId": "766f7f1d-9e4b-4760-852f-33a911edca65"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0023L02B03",
+          "rowId": "spa_for_eng:S0023L02B03",
+          "text": "I am going to practise speaking more soon",
+          "audioId": "96bf2f07-7998-42df-8616-674dbf55d6b4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0023L02U04",
+          "rowId": "spa_for_eng:S0023L02U04",
+          "text": "I would like to practise speaking more soon",
+          "audioId": "05dd31b7-41a6-4cfe-ac27-2d94962ca2f0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0024L01B04",
+          "rowId": "spa_for_eng:S0024L01B04",
+          "text": "I am not going to be able to practise speaking today",
+          "audioId": "f538f19c-fb8a-40b9-b961-f3f319caf683"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0024L01U06",
+          "rowId": "spa_for_eng:S0024L01U06",
+          "text": "I am not going to be able to practise speaking with another person today",
+          "audioId": "cf6ade68-5655-4b27-bb82-d0f82841d9be"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0025L03B03",
+          "rowId": "spa_for_eng:S0025L03B03",
+          "text": "Are you going to practise speaking before I have to go?",
+          "audioId": "e981bdea-fd1d-4e20-89bb-79d69d8e7a16"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0025L03U02",
+          "rowId": "spa_for_eng:S0025L03U02",
+          "text": "He wants to practise speaking with you before I have to go",
+          "audioId": "538d5c14-f770-4a6e-ab78-b43669820fa6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0025L03U08",
+          "rowId": "spa_for_eng:S0025L03U08",
+          "text": "I want to practise speaking more before I have to go",
+          "audioId": "2c905d4c-cab4-4339-ba52-2c46b40aeba2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0025L01U01",
+          "rowId": "spa_for_eng:S0025L01U01",
+          "text": "Are you going to practise speaking with another person today?",
+          "audioId": "ce515f0c-2d3d-460c-9b36-52c72bad8331"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0025L02U05",
+          "rowId": "spa_for_eng:S0025L02U05",
+          "text": "Are you going to help me practise speaking more frequently?",
+          "audioId": "871d61b1-5302-43b7-bd8f-13551b627920"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0026L01B02",
+          "rowId": "spa_for_eng:S0026L01B02",
+          "text": "I like practising with another person",
+          "audioId": "2c7bd4c4-e395-41d7-b54b-2dff9b3744c8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0026L01U06",
+          "rowId": "spa_for_eng:S0026L01U06",
+          "text": "I like practising with another person today",
+          "audioId": "c9b2ca0f-2e53-49a8-9d4c-63a43125d578"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0026L01U02",
+          "rowId": "spa_for_eng:S0026L01U02",
+          "text": "I like practising as frequently as possible",
+          "audioId": "0fa0f78e-5490-4ad2-992c-3ed17ecbc480"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0027L01B02",
+          "rowId": "spa_for_eng:S0027L01B02",
+          "text": "She wants to practise too much today",
+          "audioId": "5fd29606-eb90-4b68-b258-0df02f5d24de"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0027L01U01",
+          "rowId": "spa_for_eng:S0027L01U01",
+          "text": "I don't like practising too much with another person",
+          "audioId": "ac51bcbc-0b88-4df9-9fb0-e21fc6baee4c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0027L04U01",
+          "rowId": "spa_for_eng:S0027L04U01",
+          "text": "I don't like practising with another person today",
+          "audioId": "607d3263-1be4-4e86-aede-a739c6be9968"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0028L01B01",
+          "rowId": "spa_for_eng:S0028L01B01",
+          "text": "It's useful to practise as frequently as possible",
+          "audioId": "ba164259-e58d-4c16-b8b4-b0fd9ce3be8a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0028L01U02",
+          "rowId": "spa_for_eng:S0028L01U02",
+          "text": "It's useful to practise with another person today",
+          "audioId": "a0dcacce-1264-44b1-a1bd-c8bf4b58faaf"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0028L02B03",
+          "rowId": "spa_for_eng:S0028L02B03",
+          "text": "I want to practise as soon as possible",
+          "audioId": "8acff6ab-32e4-4c69-8f18-9e2f098c9706"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0028L02U03",
+          "rowId": "spa_for_eng:S0028L02U03",
+          "text": "It's useful to practise as soon as possible today",
+          "audioId": "8a2d6d72-7336-4910-8506-5e46783352ad"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0029L01U06",
+          "rowId": "spa_for_eng:S0029L01U06",
+          "text": "I am going to practise speaking better as soon as possible",
+          "audioId": "4c376842-889f-464c-a215-58da89b47f29"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0029L02B04",
+          "rowId": "spa_for_eng:S0029L02B04",
+          "text": "I'm looking forward to practising with another person",
+          "audioId": "5a872140-42f3-44e5-9954-255b6af218bb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0030L01B02",
+          "rowId": "spa_for_eng:S0030L01B02",
+          "text": "I wanted to practise with you",
+          "audioId": "14145978-721f-4609-8b12-99cbc8a15284"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0030L01U03",
+          "rowId": "spa_for_eng:S0030L01U03",
+          "text": "I wanted to practise speaking with another person",
+          "audioId": "bf2b9ab0-410c-4aa3-9101-6a8b187d057a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0030L03B03",
+          "rowId": "spa_for_eng:S0030L03B03",
+          "text": "I wanted to practise yesterday",
+          "audioId": "6da6db9f-d04c-4c85-a7a1-27b60ec832c0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0030L03U02",
+          "rowId": "spa_for_eng:S0030L03U02",
+          "text": "I wanted to practise speaking with another person yesterday",
+          "audioId": "bd6fc434-b902-4a64-ba39-cd4be622019b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L01B03",
+          "rowId": "spa_for_eng:S0031L01B03",
+          "text": "You wanted to practise",
+          "audioId": "ae9bce47-6af9-4d36-a68a-e4583b3fdb1a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L01U02",
+          "rowId": "spa_for_eng:S0031L01U02",
+          "text": "You wanted to practise speaking Spanish",
+          "audioId": "3b6bb95b-ff09-40df-810f-af1755494114"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L01U08",
+          "rowId": "spa_for_eng:S0031L01U08",
+          "text": "You wanted to practise speaking frequently",
+          "audioId": "b4d84014-3fbc-4b74-ad2f-d494ea9be8a3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L01U05",
+          "rowId": "spa_for_eng:S0031L01U05",
+          "text": "You wanted to practise speaking as frequently as possible",
+          "audioId": "38b360a3-5566-4143-a37d-be280f59822a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L03U04",
+          "rowId": "spa_for_eng:S0031L03U04",
+          "text": "You wanted to practise with me tonight",
+          "audioId": "6a237603-9dae-43df-9c50-41932462202b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L03U06",
+          "rowId": "spa_for_eng:S0031L03U06",
+          "text": "She wants to practise speaking tonight",
+          "audioId": "12ee0433-d2cf-4240-93db-d8c1e0d620ff"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L03U02",
+          "rowId": "spa_for_eng:S0031L03U02",
+          "text": "I want to practise speaking Spanish tonight",
+          "audioId": "bb34526f-48b3-4243-8337-9e23414e5f08"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L02U07",
+          "rowId": "spa_for_eng:S0031L02U07",
+          "text": "She wants to practise speaking with me today",
+          "audioId": "8ec805e8-5db2-432a-a0a3-ad848fb1358c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L02U02",
+          "rowId": "spa_for_eng:S0031L02U02",
+          "text": "You wanted to practise with me today",
+          "audioId": "c30ddc9d-df70-41f1-994d-fc15fcbc2a62"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0031L02U04",
+          "rowId": "spa_for_eng:S0031L02U04",
+          "text": "He wants to practise with me",
+          "audioId": "7ce8083a-dfab-4974-9931-9df57a496791"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0033L01B03",
+          "rowId": "spa_for_eng:S0033L01B03",
+          "text": "How long to practise?",
+          "audioId": "7ff1b5f4-b870-4e42-9b0b-90131e183a71"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0033L01U02",
+          "rowId": "spa_for_eng:S0033L01U02",
+          "text": "How long are you going to practise today?",
+          "audioId": "73824253-27b4-4357-af50-87433fe9beb6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0033L01U03",
+          "rowId": "spa_for_eng:S0033L01U03",
+          "text": "How long are you going to practise with someone else?",
+          "audioId": "56e512fc-338e-426d-950f-0dc85618d197"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0034L03U03",
+          "rowId": "spa_for_eng:S0034L03U03",
+          "text": "He wants to practise when other people are here",
+          "audioId": "86365f79-c63c-4d02-8ded-b3758dba8abd"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0034L03U06",
+          "rowId": "spa_for_eng:S0034L03U06",
+          "text": "I want to practise speaking when other people are here",
+          "audioId": "c78fe7a3-4e50-42cb-8350-4dc7c57d7be7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0034L01B03",
+          "rowId": "spa_for_eng:S0034L01B03",
+          "text": "He doesn't want to practise",
+          "audioId": "330ca50f-7aa4-44c5-a38c-0e2cfce8a6f4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0034L01U06",
+          "rowId": "spa_for_eng:S0034L01U06",
+          "text": "He doesn't want to practise speaking frequently",
+          "audioId": "a7031262-d12a-4796-bc6c-30b082e33d5d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0034L01U02",
+          "rowId": "spa_for_eng:S0034L01U02",
+          "text": "He doesn't want to practise speaking Spanish now",
+          "audioId": "2194b266-8fdb-4c7f-8602-1678f1a7c39f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0035L04U02",
+          "rowId": "spa_for_eng:S0035L04U02",
+          "text": "I want to practise speaking this afternoon",
+          "audioId": "20430014-f6c2-4dc3-8d1f-b34c23214cd0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0035L01B04",
+          "rowId": "spa_for_eng:S0035L01B04",
+          "text": "She doesn't want to practise",
+          "audioId": "a3aa1160-2cba-49f3-beb3-e6bcd7869034"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0035L01U02",
+          "rowId": "spa_for_eng:S0035L01U02",
+          "text": "She doesn't want to practise speaking as frequently as possible",
+          "audioId": "fccf4181-0620-4cc1-aedd-bb805b20375e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0036L01B04",
+          "rowId": "spa_for_eng:S0036L01B04",
+          "text": "We don't want to practise",
+          "audioId": "d726cf22-5004-423e-a986-2eec355c1d92"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0036L01U03",
+          "rowId": "spa_for_eng:S0036L01U03",
+          "text": "We don't want to practise with another person",
+          "audioId": "f52efb0c-abc4-4833-961d-44fa2a13139f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0036L01U08",
+          "rowId": "spa_for_eng:S0036L01U08",
+          "text": "We don't want to practise speaking today",
+          "audioId": "7684e8a2-c158-4b30-8515-d01ef42421db"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0037L03U05",
+          "rowId": "spa_for_eng:S0037L03U05",
+          "text": "I started to practise speaking carefully",
+          "audioId": "e7f7486f-92d9-43a7-a89c-e2352542eaf6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0037L04B04",
+          "rowId": "spa_for_eng:S0037L04B04",
+          "text": "I started to practise carefully last month",
+          "audioId": "013d413c-5326-4eab-b9c7-f7c367cbdfa8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0037L04U04",
+          "rowId": "spa_for_eng:S0037L04U04",
+          "text": "I started to practise with another person last month",
+          "audioId": "7ff827f9-615d-4408-b6cd-baa8bffefeb3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0037L04U02",
+          "rowId": "spa_for_eng:S0037L04U02",
+          "text": "I started to practise speaking last month",
+          "audioId": "29d50d83-0896-4c82-9634-1e568b80f6ca"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0037L01B04",
+          "rowId": "spa_for_eng:S0037L01B04",
+          "text": "I started to practise",
+          "audioId": "1bd57863-46c6-4128-8271-66f0d4a316d3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0037L01U02",
+          "rowId": "spa_for_eng:S0037L01U02",
+          "text": "I started to practise speaking today",
+          "audioId": "6a58ce3d-76a0-4fe4-b71a-c5f548eb3a26"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0037L01U05",
+          "rowId": "spa_for_eng:S0037L01U05",
+          "text": "I started to practise with another person",
+          "audioId": "e20f1a7c-5913-48a4-94ec-c62cdd345d4f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0038L01U04",
+          "rowId": "spa_for_eng:S0038L01U04",
+          "text": "I've been learning to practise Spanish all day",
+          "audioId": "b807c81c-b52c-475c-a4d7-df4fbbcb6686"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0038L02B04",
+          "rowId": "spa_for_eng:S0038L02B04",
+          "text": "To practise more or less all day",
+          "audioId": "950a21fe-4f75-4923-b756-838d3f963d36"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0038L02U05",
+          "rowId": "spa_for_eng:S0038L02U05",
+          "text": "I'm trying to practise more or less all day",
+          "audioId": "51f1c8c9-e315-4194-b08f-766850b8d798"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0039L01B04",
+          "rowId": "spa_for_eng:S0039L01B04",
+          "text": "But I'm trying to practise",
+          "audioId": "0970c9e0-3659-49bb-933a-74418287a3d5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0039L02U01",
+          "rowId": "spa_for_eng:S0039L02U01",
+          "text": "I'm a little tired today but I want to practise",
+          "audioId": "13085d5e-1311-4b3d-ba11-df5822bc9b95"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0039L03B03",
+          "rowId": "spa_for_eng:S0039L03B03",
+          "text": "I want to practise this morning",
+          "audioId": "7011787a-fa42-4705-b3d2-6ffa775bef2d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0039L03U02",
+          "rowId": "spa_for_eng:S0039L03U02",
+          "text": "I want to practise speaking this morning",
+          "audioId": "aa80901f-91d5-4fe2-83f7-95b571210d51"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0040L02U06",
+          "rowId": "spa_for_eng:S0040L02U06",
+          "text": "I want to practise at the moment",
+          "audioId": "de0ffffb-61d7-4447-846d-6719ca89ddef"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0041L02U01",
+          "rowId": "spa_for_eng:S0041L02U01",
+          "text": "I feel tired but I want to practise speaking",
+          "audioId": "b4056bab-64f8-47ce-b00a-3f089551787d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0041L01U08",
+          "rowId": "spa_for_eng:S0041L01U08",
+          "text": "I feel well, I want to practise speaking with another person",
+          "audioId": "452e7dcd-273a-42a5-ae70-dd769f4ad2c4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0041L01U06",
+          "rowId": "spa_for_eng:S0041L01U06",
+          "text": "I don't feel well today but I want to practise",
+          "audioId": "eb952ca3-acfd-4c12-bfd2-4300c55683b2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0041L03B04",
+          "rowId": "spa_for_eng:S0041L03B04",
+          "text": "I'm starting to practise",
+          "audioId": "92c8bf19-2a9a-4b0e-8095-46372e8435a6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0041L03U04",
+          "rowId": "spa_for_eng:S0041L03U04",
+          "text": "I'm starting to practise speaking with another person",
+          "audioId": "f83e6ac9-77f7-4d01-80e1-1aa6ea21ace7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0041L04U02",
+          "rowId": "spa_for_eng:S0041L04U02",
+          "text": "I'm starting to feel tired but I want to practise",
+          "audioId": "667bb8e4-bc74-4d77-b035-feaa1ccb5170"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0042L03U02",
+          "rowId": "spa_for_eng:S0042L03U02",
+          "text": "I was starting to practise speaking last night",
+          "audioId": "ab29192b-8488-4062-80c4-2b84794f943c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0042L01B04",
+          "rowId": "spa_for_eng:S0042L01B04",
+          "text": "I was starting to practise",
+          "audioId": "dc74e8da-6fef-450d-87f5-3c7c40abcb7f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0042L01U05",
+          "rowId": "spa_for_eng:S0042L01U05",
+          "text": "I was starting to practise speaking with another person",
+          "audioId": "da69dfa8-be38-41f7-b3b2-5f669e3bb3f2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0044L01U08",
+          "rowId": "spa_for_eng:S0044L01U08",
+          "text": "I can practise or learn more frequently",
+          "audioId": "f463deb9-7934-4b0c-9cee-d0518875ea69"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0044L01U02",
+          "rowId": "spa_for_eng:S0044L01U02",
+          "text": "I can learn or practise now",
+          "audioId": "52d4e1a1-0e86-4f2e-948d-c522ec274c8d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0044L01U07",
+          "rowId": "spa_for_eng:S0044L01U07",
+          "text": "I can speak in Spanish or practise speaking",
+          "audioId": "1849e521-574e-490c-b075-6d9c23bb6642"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0044L02B03",
+          "rowId": "spa_for_eng:S0044L02B03",
+          "text": "I need to practise speaking",
+          "audioId": "326899fc-7838-419f-bfcc-a5978e63a787"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0044L02U07",
+          "rowId": "spa_for_eng:S0044L02U07",
+          "text": "I need to practise or learn more",
+          "audioId": "4d9e6e6c-8434-4701-a393-45b7d3a5f908"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0046L01B04",
+          "rowId": "spa_for_eng:S0046L01B04",
+          "text": "I don't worry about practising now",
+          "audioId": "9d00baf0-915d-4bc4-9b2a-97894ce89b16"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0046L01U03",
+          "rowId": "spa_for_eng:S0046L01U03",
+          "text": "I don't worry about practising with another person today",
+          "audioId": "b8b699e4-19ad-4f11-944e-18d21461f88b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0046L02U06",
+          "rowId": "spa_for_eng:S0046L02U06",
+          "text": "I'm going to practise speaking with another person, I don't worry about making mistakes",
+          "audioId": "17a6e6c8-f9d2-481b-8e7c-de83cdef464c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0046L02U03",
+          "rowId": "spa_for_eng:S0046L02U03",
+          "text": "I can make mistakes, I don't worry about practising speaking",
+          "audioId": "cab8a2ca-8f25-4ec3-8754-f72fb254047e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0047L02B02",
+          "rowId": "spa_for_eng:S0047L02B02",
+          "text": "It's good to practise",
+          "audioId": "a2c34799-3377-4104-9f16-28e42362e3ea"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0047L02U01",
+          "rowId": "spa_for_eng:S0047L02U01",
+          "text": "I think that it's good to practise speaking with another person",
+          "audioId": "33333ca4-9f87-447c-a74a-7faac7ca7aa8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0047L02U05",
+          "rowId": "spa_for_eng:S0047L02U05",
+          "text": "It's good to practise speaking Spanish now",
+          "audioId": "a5c54bb8-2545-4c00-8858-c0f1492bbb96"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0047L02U06",
+          "rowId": "spa_for_eng:S0047L02U06",
+          "text": "I think that it's good to go back to practise more",
+          "audioId": "6aeee31f-ddfb-4084-a0b1-7eac6c9641a1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0047L01B03",
+          "rowId": "spa_for_eng:S0047L01B03",
+          "text": "I think that I want to practise",
+          "audioId": "d0761e45-4b7f-4ba4-ab94-c40e4b91628c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0047L01U02",
+          "rowId": "spa_for_eng:S0047L01U02",
+          "text": "I think that I want to practise speaking with another person",
+          "audioId": "c1036236-e782-4114-90f3-19d91e816ce6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0047L01U06",
+          "rowId": "spa_for_eng:S0047L01U06",
+          "text": "I think that I want to go back and practise speaking more",
+          "audioId": "1e3afdb9-4466-45bc-ae29-79921bbc6511"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0048L01U02",
+          "rowId": "spa_for_eng:S0048L01U02",
+          "text": "I don't care about practising with you right now",
+          "audioId": "bc86e433-6493-44c4-8277-dc5f54a9c0f1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0048L01U07",
+          "rowId": "spa_for_eng:S0048L01U07",
+          "text": "I don't care about going back to practise more",
+          "audioId": "c1123fd0-9d50-4d27-9e33-195eb5ee74d7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0050L01U06",
+          "rowId": "spa_for_eng:S0050L01U06",
+          "text": "I don't worry about finishing, I want to practise",
+          "audioId": "78939dfb-b7b7-4335-8e4e-6bb1e5e2d4a0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0051L03U03",
+          "rowId": "spa_for_eng:S0051L03U03",
+          "text": "I like to practise speaking with my friends",
+          "audioId": "6c0076f2-074d-4ce9-90b5-b4d210bc81ea"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0056L01U12",
+          "rowId": "spa_for_eng:S0056L01U12",
+          "text": "I want to practise how to say a few words in Spanish today",
+          "audioId": "3a5db503-1e3c-4652-ab66-7b2e2dee727d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0058L03B07",
+          "rowId": "spa_for_eng:S0058L03B07",
+          "text": "Enough words to practise",
+          "audioId": "4e3dea4d-ac9c-4b17-8d76-3226d16b50b3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0058L03U14",
+          "rowId": "spa_for_eng:S0058L03U14",
+          "text": "She wants to remember enough words to practise speaking with you",
+          "audioId": "8e819a69-b14f-47bb-987f-bbbf97aa9fa2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0058L03U02",
+          "rowId": "spa_for_eng:S0058L03U02",
+          "text": "He wants to learn enough words to practise in Spanish",
+          "audioId": "e37e750b-f874-4d69-af00-18bace7e50f7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0058L03U07",
+          "rowId": "spa_for_eng:S0058L03U07",
+          "text": "She wants to learn enough words to practise speaking Spanish",
+          "audioId": "3a1980ef-ec86-4044-8121-2d57c19ba68b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0058L03U13",
+          "rowId": "spa_for_eng:S0058L03U13",
+          "text": "I can't remember enough words to practise Spanish",
+          "audioId": "400c92e2-4c20-404b-af0b-51291669f333"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0059L01U07",
+          "rowId": "spa_for_eng:S0059L01U07",
+          "text": "I know how to practise",
+          "audioId": "f0300f80-1f55-48f8-9175-e2f06155f67b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0059L03U03",
+          "rowId": "spa_for_eng:S0059L03U03",
+          "text": "I want to practise next week",
+          "audioId": "21b03c96-5dec-46ec-94a4-3d24550d68a3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0060L01U11",
+          "rowId": "spa_for_eng:S0060L01U11",
+          "text": "I need to practise saying different words when I speak Spanish",
+          "audioId": "ebf4ec54-b9ba-4e5d-84e4-65578c384233"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0061L02U13",
+          "rowId": "spa_for_eng:S0061L02U13",
+          "text": "We want to practise, could you explain that?",
+          "audioId": "e7cb1986-2836-4274-98d4-6e61aa635d49"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0061L02U10",
+          "rowId": "spa_for_eng:S0061L02U10",
+          "text": "I need to practise how to say that in Spanish",
+          "audioId": "4930b515-c9e2-436c-b6f6-14025eae53f4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0061L01U09",
+          "rowId": "spa_for_eng:S0061L01U09",
+          "text": "Could you explain why it is good to practise?",
+          "audioId": "e1f8b5b7-3c07-4945-8d9a-fac64b0affb5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0062L01U04",
+          "rowId": "spa_for_eng:S0062L01U04",
+          "text": "I need to practise and I want to help you at the same time",
+          "audioId": "9ed2230e-473e-497d-b5dd-f1cf867a13db"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0062L01U07",
+          "rowId": "spa_for_eng:S0062L01U07",
+          "text": "I need to practise Spanish and help you at the same time",
+          "audioId": "bd81f7af-88cf-4a36-82e0-e772aea01ad3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0064L01U15",
+          "rowId": "spa_for_eng:S0064L01U15",
+          "text": "Could you show me something easy in Spanish to practise?",
+          "audioId": "65a7a4fc-4678-4f32-9d59-2b917dd96aea"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0064L01U13",
+          "rowId": "spa_for_eng:S0064L01U13",
+          "text": "I think that it's easy to speak Spanish when I am trying to practise",
+          "audioId": "2d48564c-f0e9-4882-b851-5ff611202766"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0064L01U11",
+          "rowId": "spa_for_eng:S0064L01U11",
+          "text": "I need to practise something easy today",
+          "audioId": "d5db161d-5cac-46dd-8c83-351dcf7daec2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0064L02U05",
+          "rowId": "spa_for_eng:S0064L02U05",
+          "text": "Practising with another person is very fun",
+          "audioId": "9b191528-278a-4b91-a016-38d481798a9c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0064L02U10",
+          "rowId": "spa_for_eng:S0064L02U10",
+          "text": "It's very fun to practise with another person",
+          "audioId": "3ef5e77a-ea28-443b-baf8-4820c6af1ea7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0066L02U03",
+          "rowId": "spa_for_eng:S0066L02U03",
+          "text": "I'd like to find the time to practise",
+          "audioId": "5e5ded65-89eb-4e25-97a6-1d4702b7a12e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0066L02U07",
+          "rowId": "spa_for_eng:S0066L02U07",
+          "text": "He wants to find another person to practise with",
+          "audioId": "5d87b5cf-c277-4ac0-9b51-a21aa693769b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0071L01U01",
+          "rowId": "spa_for_eng:S0071L01U01",
+          "text": "We wanted to give you a little more time to practise speaking Spanish",
+          "audioId": "1117e41f-70a7-499f-8e42-0e50560546c9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0073L01U05",
+          "rowId": "spa_for_eng:S0073L01U05",
+          "text": "Thank you very much but I want to practise",
+          "audioId": "d498271b-9265-412f-86e8-12b291247ff4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0076L03U05",
+          "rowId": "spa_for_eng:S0076L03U05",
+          "text": "I have learned that it is important to practise as much as possible",
+          "audioId": "e2a00cac-22b8-43f1-ab99-ad51485fbfce"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0079L02U04",
+          "rowId": "spa_for_eng:S0079L02U04",
+          "text": "When did you start to practise?",
+          "audioId": "661d0dcc-1a10-448c-8d50-59df90a80745"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0079L01U07",
+          "rowId": "spa_for_eng:S0079L01U07",
+          "text": "When do you want to practise?",
+          "audioId": "b4b17b19-be65-4903-9b84-6370ab422ad5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0084L02U06",
+          "rowId": "spa_for_eng:S0084L02U06",
+          "text": "I want to practise talking with my friend as often as possible",
+          "audioId": "058485c9-84c3-4f97-be5f-0ea8fc561841"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0090L04U03",
+          "rowId": "spa_for_eng:S0090L04U03",
+          "text": "It would be good to be able to practise with another person",
+          "audioId": "d889f392-9fc0-4e40-b26c-4e7752344874"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0090L04U06",
+          "rowId": "spa_for_eng:S0090L04U06",
+          "text": "It would be important to practise talking with another person",
+          "audioId": "6ff96cb5-c866-40b8-9ceb-940bbaf1261a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0090L05U04",
+          "rowId": "spa_for_eng:S0090L05U04",
+          "text": "That's great because I can practise with another person",
+          "audioId": "0a515dd1-3875-40a8-b8ab-128063d1b345"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0090L05U10",
+          "rowId": "spa_for_eng:S0090L05U10",
+          "text": "That's great because now I can practise with you",
+          "audioId": "9c0b3156-35d0-4fc6-b43b-0bbba72285b4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0092L03U06",
+          "rowId": "spa_for_eng:S0092L03U06",
+          "text": "I want to practise for a while",
+          "audioId": "57476595-8b4a-421b-b6e3-35792f41ffdd"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0093L01U08",
+          "rowId": "spa_for_eng:S0093L01U08",
+          "text": "It's time to go now but I want to come back tomorrow to practise more",
+          "audioId": "5d611b28-c6b5-4590-9412-ec1d9ac925c6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0094L02U06",
+          "rowId": "spa_for_eng:S0094L02U06",
+          "text": "I think practising like this will work",
+          "audioId": "df114b79-d840-4f36-a1d3-addcdfbc1497"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0094L01B04",
+          "rowId": "spa_for_eng:S0094L01B04",
+          "text": "The only way to practise",
+          "audioId": "34d80cb7-3f85-4fa7-91bd-cb40ec12905c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0094L01U07",
+          "rowId": "spa_for_eng:S0094L01U07",
+          "text": "I think practising with another person is the only way to improve",
+          "audioId": "05290f5d-ca36-40ef-a409-6fe66c81cd45"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0094L01U06",
+          "rowId": "spa_for_eng:S0094L01U06",
+          "text": "Practising like this is the only way to get better",
+          "audioId": "04528ef8-7307-4ce3-b48e-d53173da272d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0094L01U03",
+          "rowId": "spa_for_eng:S0094L01U03",
+          "text": "I think this is the only way to practise",
+          "audioId": "0fe544e8-f565-4d7d-81f0-3c41099d8c96"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0096L01U09",
+          "rowId": "spa_for_eng:S0096L01U09",
+          "text": "I still want to practise a little more",
+          "audioId": "ba7d1825-f959-4857-8e55-f925b87e2a21"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0096L02U03",
+          "rowId": "spa_for_eng:S0096L02U03",
+          "text": "I need a little more time to practise",
+          "audioId": "368dda24-8506-413d-9ecb-87d343e2ef14"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0096L02U07",
+          "rowId": "spa_for_eng:S0096L02U07",
+          "text": "I would like a little more time to practise",
+          "audioId": "55c8d8d4-71be-42ad-955a-5576c4c816d0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0097L02U08",
+          "rowId": "spa_for_eng:S0097L02U08",
+          "text": "I'd like to practise whenever you want",
+          "audioId": "766c1079-c51a-4a68-b8af-fadf5366c9c5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0098L01B06",
+          "rowId": "spa_for_eng:S0098L01B06",
+          "text": "I think I should practise",
+          "audioId": "96efab96-285b-4ad9-b601-262ec0858493"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0098L01B04",
+          "rowId": "spa_for_eng:S0098L01B04",
+          "text": "I should practise",
+          "audioId": "d9933656-29aa-4d3f-94e1-1c5d5a02cd54"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0098L01U13",
+          "rowId": "spa_for_eng:S0098L01U13",
+          "text": "I think I should practise speaking with another person",
+          "audioId": "b7a6cc5d-2d09-480e-b275-e3f081f6d528"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0098L01U01",
+          "rowId": "spa_for_eng:S0098L01U01",
+          "text": "I think I should practise more",
+          "audioId": "742dd065-4938-493a-aaeb-7e4f05b6bac3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0098L01U09",
+          "rowId": "spa_for_eng:S0098L01U09",
+          "text": "I think I should practise as often as possible",
+          "audioId": "5eedc369-4934-4dfc-a6f2-a993848aacc1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0099L01U08",
+          "rowId": "spa_for_eng:S0099L01U08",
+          "text": "You should practise speaking with other people",
+          "audioId": "c786ef89-2bdc-4928-9b72-182a29e94fce"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0099L01U15",
+          "rowId": "spa_for_eng:S0099L01U15",
+          "text": "You should try to practise speaking with another person today",
+          "audioId": "f2f7c5d3-9c5d-4258-9170-2b5f10fe750f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0099L01U03",
+          "rowId": "spa_for_eng:S0099L01U03",
+          "text": "I think you should practise speaking Spanish more frequently",
+          "audioId": "2bbdd736-4639-4815-95b0-3548a8522a31"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0100L01U12",
+          "rowId": "spa_for_eng:S0100L01U12",
+          "text": "The most important thing is to practise and not worry about making mistakes",
+          "audioId": "7123acce-5f14-4442-823f-2ac22e07f025"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0102L02U02",
+          "rowId": "spa_for_eng:S0102L02U02",
+          "text": "We are trying to say that it is important to practise",
+          "audioId": "9b87364d-b0f9-4c23-8227-43c351bad3d6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0103L03U10",
+          "rowId": "spa_for_eng:S0103L03U10",
+          "text": "The most important thing is to practise the words you already know",
+          "audioId": "c1c48650-4538-45b9-979d-d0d9f10479f6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0104L01B05",
+          "rowId": "spa_for_eng:S0104L01B05",
+          "text": "We need to practise",
+          "audioId": "34b6c16c-3294-495f-9ac9-318e48b47214"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0104L01U02",
+          "rowId": "spa_for_eng:S0104L01U02",
+          "text": "We need to practise speaking with another person",
+          "audioId": "4e21b4b8-d2b8-4580-bf9f-1555c4e3d7b0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0106L04U12",
+          "rowId": "spa_for_eng:S0106L04U12",
+          "text": "It is hard to practise speaking with another person as often as possible",
+          "audioId": "49feff1a-3b08-449f-b2a4-9b7a01ff3a90"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0106L02U02",
+          "rowId": "spa_for_eng:S0106L02U02",
+          "text": "We just need to practise speaking as soon as possible",
+          "audioId": "bde282aa-2670-4349-900c-c750a00cbbbb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0106L01U06",
+          "rowId": "spa_for_eng:S0106L01U06",
+          "text": "We need to feel happy to practise speaking with another person",
+          "audioId": "c0e802b4-d1d4-4bc6-95fe-7b16ff5b06f2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0107L01U05",
+          "rowId": "spa_for_eng:S0107L01U05",
+          "text": "We were hoping to practise speaking with another person",
+          "audioId": "34569a50-d476-477c-8858-5e85eb609b86"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0108L02U04",
+          "rowId": "spa_for_eng:S0108L02U04",
+          "text": "It is not good to stop in the middle of practising something different",
+          "audioId": "b93016cd-c63d-4ce6-b656-0a8c057e4241"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0109L02U03",
+          "rowId": "spa_for_eng:S0109L02U03",
+          "text": "I think the best way to learn new words is to practise speaking with people as much as possible",
+          "audioId": "2e87a99f-145e-489d-a576-4cdbe7b1bec8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0109L01B05",
+          "rowId": "spa_for_eng:S0109L01B05",
+          "text": "We have to practise",
+          "audioId": "2290f6e6-59f7-4919-951d-6077bdf9b92b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0109L01U04",
+          "rowId": "spa_for_eng:S0109L01U04",
+          "text": "We must find a way to practise speaking with people as much as possible",
+          "audioId": "d916f6f1-0daa-4c45-9695-46503377fd07"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0109L01U10",
+          "rowId": "spa_for_eng:S0109L01U10",
+          "text": "We must remember that the best way to learn to speak is to practise as much as possible",
+          "audioId": "694d570b-4a52-45b8-ad23-b53d73a0f04f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0110L03U06",
+          "rowId": "spa_for_eng:S0110L03U06",
+          "text": "I want to relax a little now and then I'm going to try to practise speaking again later",
+          "audioId": "f6032d72-8b90-4f02-9e3f-6a7e669507d1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0115L03U10",
+          "rowId": "spa_for_eng:S0115L03U10",
+          "text": "I feel like I need to have a conversation to practise what I know",
+          "audioId": "51b6c5f8-d85d-403e-96ae-3adbd64fe673"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0115L01U09",
+          "rowId": "spa_for_eng:S0115L01U09",
+          "text": "I should have more time to practise speaking with my friends",
+          "audioId": "3f74a959-42a2-4ee2-a39d-e67689bc0f3c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0116L03U11",
+          "rowId": "spa_for_eng:S0116L03U11",
+          "text": "I think I could choose to practise more",
+          "audioId": "c961e789-de38-451a-9603-7bbbf1f97fca"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0116L01U10",
+          "rowId": "spa_for_eng:S0116L01U10",
+          "text": "I need a different option for how to practise",
+          "audioId": "2c2bf129-0d7f-4d62-a1bc-623ee5e414b6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0117L02U13",
+          "rowId": "spa_for_eng:S0117L02U13",
+          "text": "I want to practise more to speak better than the last time",
+          "audioId": "050f6906-3a9c-4e76-8b76-5a2c1dd3884a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0117L01U11",
+          "rowId": "spa_for_eng:S0117L01U11",
+          "text": "I definitely think practising is the best thing I can do",
+          "audioId": "5f30e0cd-2570-4261-9b68-6d509feb6e21"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0117L01U14",
+          "rowId": "spa_for_eng:S0117L01U14",
+          "text": "I definitely need to practise speaking more before I feel ready",
+          "audioId": "2b2077c7-7b35-4aed-a60b-f2d3b6133aa6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0120L03U08",
+          "rowId": "spa_for_eng:S0120L03U08",
+          "text": "It is great that you like practising with me",
+          "audioId": "7faaf074-8652-451c-b3de-b6168d9208b9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0120L04U12",
+          "rowId": "spa_for_eng:S0120L04U12",
+          "text": "It is interesting that you like to go by bus to practise Spanish",
+          "audioId": "be8d3981-5da9-49d9-b5e6-388a3c65b3e3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0121L01U03",
+          "rowId": "spa_for_eng:S0121L01U03",
+          "text": "I think it is unusual that you do not want to practise more",
+          "audioId": "d54cc1ff-862e-497e-9ad7-285cc9333e62"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0121L02U02",
+          "rowId": "spa_for_eng:S0121L02U02",
+          "text": "I think it is unusual that you do not like to practise Spanish with me",
+          "audioId": "71119d32-163e-49ae-886d-da9fef130580"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0121L02U09",
+          "rowId": "spa_for_eng:S0121L02U09",
+          "text": "I think it is unusual that you do not like to practise more to improve",
+          "audioId": "5a5017fe-59cf-47f2-960a-33388fccb08b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0121L02U16",
+          "rowId": "spa_for_eng:S0121L02U16",
+          "text": "I think it is a bit unusual that you do not like to practise with your friend",
+          "audioId": "07ef9e10-de7f-4319-85d9-1f2524d4c337"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0121L03U18",
+          "rowId": "spa_for_eng:S0121L03U18",
+          "text": "I think it is very good to use your time to practise speaking Spanish",
+          "audioId": "8da07b14-d53b-4830-8414-ece01f7df714"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0121L03U16",
+          "rowId": "spa_for_eng:S0121L03U16",
+          "text": "You want to use your time well to practise Spanish",
+          "audioId": "1312ede6-2831-40db-bec4-41343d5e8d23"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0123L02U12",
+          "rowId": "spa_for_eng:S0123L02U12",
+          "text": "I think the idea of practising with you is very good",
+          "audioId": "a739ab69-0094-4945-be8f-2bd743d2c9cc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0123L02U14",
+          "rowId": "spa_for_eng:S0123L02U14",
+          "text": "It would be a good idea to find a different way to practise Spanish",
+          "audioId": "34df12a2-c070-4b08-b548-1e0e03ec4579"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0123L02U01",
+          "rowId": "spa_for_eng:S0123L02U01",
+          "text": "I think it's a good idea to practise Spanish here",
+          "audioId": "3894c0f6-0d9d-4a71-9adc-f7464863ba2b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0124L01U03",
+          "rowId": "spa_for_eng:S0124L01U03",
+          "text": "I thought about practising more with you",
+          "audioId": "93ac8724-bcba-4929-a49b-7917e60ab6f6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0124L02U16",
+          "rowId": "spa_for_eng:S0124L02U16",
+          "text": "I thought it was a good idea to practise Spanish here",
+          "audioId": "47575d1e-5361-4c09-b3b5-7753f9972e60"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0124L02U02",
+          "rowId": "spa_for_eng:S0124L02U02",
+          "text": "I thought it was a good idea to practise more here",
+          "audioId": "9739d0ae-6e16-4984-b41e-6584406f7540"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0124L02U08",
+          "rowId": "spa_for_eng:S0124L02U08",
+          "text": "It was a good idea to start practising as soon as possible",
+          "audioId": "9cdaee72-b6a2-4fd9-b6cd-a20fa72591c7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0126L05U22",
+          "rowId": "spa_for_eng:S0126L05U22",
+          "text": "Practising is changing the shape of my brain and I like it",
+          "audioId": "76075370-acf7-47bc-b338-f4bf11786652"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0126L05U06",
+          "rowId": "spa_for_eng:S0126L05U06",
+          "text": "The way we practise is very good",
+          "audioId": "7473cfa9-54ec-466a-b867-75a1382a6ee4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0127L01U03",
+          "rowId": "spa_for_eng:S0127L01U03",
+          "text": "For now, I want to practise this a little more",
+          "audioId": "0b2c5ab8-4488-466c-8318-acf84f6c533f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0128L03U11",
+          "rowId": "spa_for_eng:S0128L03U11",
+          "text": "I want to practise with someone I know",
+          "audioId": "d5d83d47-ec9a-4a66-8295-74b2bb4585c7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0128L03U08",
+          "rowId": "spa_for_eng:S0128L03U08",
+          "text": "I know someone who is very good at Spanish and I would like to practise with them",
+          "audioId": "0eb452ed-853a-4ed2-afee-8c43818930f0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0128L03U09",
+          "rowId": "spa_for_eng:S0128L03U09",
+          "text": "I know someone here who wants to practise Spanish with you",
+          "audioId": "6ea7ddcc-6187-4e8e-844d-6df5cbfbdf16"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0128L03U06",
+          "rowId": "spa_for_eng:S0128L03U06",
+          "text": "I want to find someone to practise Spanish with",
+          "audioId": "cada34c0-f3cd-452e-838e-be75494083a7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0128L01U03",
+          "rowId": "spa_for_eng:S0128L01U03",
+          "text": "You are very good at Spanish and I want to practise with you",
+          "audioId": "27577b30-6bba-45b5-8082-1f2524a2aa15"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0128L05U07",
+          "rowId": "spa_for_eng:S0128L05U07",
+          "text": "I want to practise a little more before I try to speak with another person",
+          "audioId": "e0fd1545-7280-45a6-8498-6b612f9564bd"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0128L05U04",
+          "rowId": "spa_for_eng:S0128L05U04",
+          "text": "I know I need to practise this before I can say it well",
+          "audioId": "02a5dc7d-e675-409b-baa8-3058a85d4297"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0129L01U07",
+          "rowId": "spa_for_eng:S0129L01U07",
+          "text": "Before today I did not know it was so good to practise this way",
+          "audioId": "4d830e22-0823-48e4-be2c-f597b45d64a3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0135L03B05",
+          "rowId": "spa_for_eng:S0135L03B05",
+          "text": "It's so good to practise",
+          "audioId": "1cbccd06-cd84-4987-a3d6-6c438e7d4104"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0135L03U13",
+          "rowId": "spa_for_eng:S0135L03U13",
+          "text": "I'm definitely doing better because it's so good to practise",
+          "audioId": "07c3cd82-3358-4010-b143-486559ab1ff1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0135L03U05",
+          "rowId": "spa_for_eng:S0135L03U05",
+          "text": "It's so good to practise talking with another person",
+          "audioId": "81ca97f2-6282-4721-a7f1-ded829522683"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0136L01U02",
+          "rowId": "spa_for_eng:S0136L01U02",
+          "text": "Of course it's important to practise",
+          "audioId": "3a1ebe3c-f293-4598-bdef-44d1b40ef091"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0136L02U21",
+          "rowId": "spa_for_eng:S0136L02U21",
+          "text": "Of course you can practise more if you want to get better quickly",
+          "audioId": "6980501f-9b52-47c2-a847-42b1c8f93d71"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0136L02U15",
+          "rowId": "spa_for_eng:S0136L02U15",
+          "text": "You can practise more if you want to improve more quickly",
+          "audioId": "1ab83307-e8c2-441c-b1cb-97481b1230ac"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0137L02U02",
+          "rowId": "spa_for_eng:S0137L02U02",
+          "text": "I think you should try to practise more often if you want to improve",
+          "audioId": "6a6e3554-adc3-41e1-996b-163245547200"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0137L02U06",
+          "rowId": "spa_for_eng:S0137L02U06",
+          "text": "I want to talk with you more often because it's so good to practise",
+          "audioId": "a438faa0-027a-4f0f-bff0-117b16fa1ce4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0137L03U14",
+          "rowId": "spa_for_eng:S0137L03U14",
+          "text": "I think it's more important to practise speaking than to be perfect",
+          "audioId": "15937234-77b2-4bdb-8b46-82bd7da9ab8d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0137L03U03",
+          "rowId": "spa_for_eng:S0137L03U03",
+          "text": "It's more important to practise than to be perfect when you're learning",
+          "audioId": "40086299-40b9-49e5-a9ba-8034b1f95e71"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0137L03U06",
+          "rowId": "spa_for_eng:S0137L03U06",
+          "text": "I don't mind making mistakes because it's more important to practise than to be perfect",
+          "audioId": "3bf472e5-d97a-4d37-bb3c-ebdd1ca2d1f2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0139L02U05",
+          "rowId": "spa_for_eng:S0139L02U05",
+          "text": "I'm sorry, I can't practise with you today",
+          "audioId": "71a93efc-ce1d-405a-bfea-ea859ba74ff9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0139L03U05",
+          "rowId": "spa_for_eng:S0139L03U05",
+          "text": "I want to practise Spanish early tomorrow",
+          "audioId": "abbcaee3-bcce-498a-9b1f-b52c83a8952a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0144L01U06",
+          "rowId": "spa_for_eng:S0144L01U06",
+          "text": "I woke up this morning with the idea that I want to practise more",
+          "audioId": "4aba7199-5b8a-45c5-987b-32e84cf58a81"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0146L03U13",
+          "rowId": "spa_for_eng:S0146L03U13",
+          "text": "Since I started I know how important it is to practise",
+          "audioId": "552991ae-d2bf-4c3e-9c44-b11c54a71fa9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0146L03U11",
+          "rowId": "spa_for_eng:S0146L03U11",
+          "text": "Since I started practising I am much happier with my Spanish",
+          "audioId": "1debdb94-c275-40b7-8603-e404d4cd2901"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0151L02U12",
+          "rowId": "spa_for_eng:S0151L02U12",
+          "text": "That wasn't the best way to practise Spanish",
+          "audioId": "a10a1b34-7689-4308-a889-9aa07c1ff227"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0154L02B04",
+          "rowId": "spa_for_eng:S0154L02B04",
+          "text": "To practise at night",
+          "audioId": "f8d012a9-3a79-42c4-9bcd-0542cd16e106"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0154L02U02",
+          "rowId": "spa_for_eng:S0154L02U02",
+          "text": "I started practising Spanish at night last week",
+          "audioId": "c8456bda-4d60-44cd-8fa5-c9acc21237e8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0154L02U04",
+          "rowId": "spa_for_eng:S0154L02U04",
+          "text": "It's interesting to practise Spanish at night",
+          "audioId": "db438f41-b0b0-43a3-a971-bc3526ce1d62"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0154L01B03",
+          "rowId": "spa_for_eng:S0154L01B03",
+          "text": "To practise on Saturday",
+          "audioId": "72f7f89c-dae0-4975-9e09-3b2a18fc6377"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0157L02B06",
+          "rowId": "spa_for_eng:S0157L02B06",
+          "text": "I think I'm going to practise more next month",
+          "audioId": "64f0fd9b-91a5-4e57-8098-6a0a13db4578"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0157L02U14",
+          "rowId": "spa_for_eng:S0157L02U14",
+          "text": "So I'm going to practise talking with another person next month as often as possible",
+          "audioId": "a247b951-1e03-49f9-b781-3b5edb997757"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0157L02U06",
+          "rowId": "spa_for_eng:S0157L02U06",
+          "text": "Next month I'm going to practise talking with another person",
+          "audioId": "b96f390c-ae06-472c-bcf8-112be4856fbb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0158L01U04",
+          "rowId": "spa_for_eng:S0158L01U04",
+          "text": "Let's talk in Spanish because I want to practise",
+          "audioId": "ea83635c-172c-48ef-a035-79b4fa15fea9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0161L01U07",
+          "rowId": "spa_for_eng:S0161L01U07",
+          "text": "Can you keep doing this for a while because it's useful to practise?",
+          "audioId": "54b4bd56-00e7-4b58-9621-9b05e540d1f4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0161L01U04",
+          "rowId": "spa_for_eng:S0161L01U04",
+          "text": "Can you speak Spanish with me tomorrow because I want to practise?",
+          "audioId": "23e39f20-a3d0-42dc-ac2a-865b458bc382"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0161L04U08",
+          "rowId": "spa_for_eng:S0161L04U08",
+          "text": "Can you give me that book on Sunday because I need it to practise?",
+          "audioId": "5a8c3c92-47e0-42db-a4db-e9092bafc81f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0161L04U03",
+          "rowId": "spa_for_eng:S0161L04U03",
+          "text": "On Sunday I'm going to practise talking with another person",
+          "audioId": "b3a8808b-80d9-46ad-8904-d357cc0a2378"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0161L05U14",
+          "rowId": "spa_for_eng:S0161L05U14",
+          "text": "On Sunday morning I think it's useful to practise talking with another person",
+          "audioId": "89ce1a3c-8d74-4229-acdd-685af125db3c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0161L05U03",
+          "rowId": "spa_for_eng:S0161L05U03",
+          "text": "On Sunday morning I'm going to practise talking with another person",
+          "audioId": "fa9fa3ec-dec1-49a4-9944-2f371eb227c5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0163L01U01",
+          "rowId": "spa_for_eng:S0163L01U01",
+          "text": "I think that it's very important to practise talking as frequently as possible",
+          "audioId": "9f503f39-ed72-439c-96d6-94d20c632ae2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0163L01U03",
+          "rowId": "spa_for_eng:S0163L01U03",
+          "text": "I want you to speak Spanish with me tomorrow because I want to practise",
+          "audioId": "77dd69f5-fa28-4019-bf61-037790034407"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0163L03B06",
+          "rowId": "spa_for_eng:S0163L03B06",
+          "text": "I think that it is interesting to practise",
+          "audioId": "0bae01d0-ffd3-4d99-9ed9-bce51d76b331"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0163L03U05",
+          "rowId": "spa_for_eng:S0163L03U05",
+          "text": "I think that it is interesting to practise talking with them",
+          "audioId": "121652cf-eb1a-4191-a593-54703303fb53"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0164L01U13",
+          "rowId": "spa_for_eng:S0164L01U13",
+          "text": "Reading an interesting book is as important as practising",
+          "audioId": "67be35e0-951b-4cf8-935b-7cd10375d61c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0167L01U07",
+          "rowId": "spa_for_eng:S0167L01U07",
+          "text": "I think that what you need is to practise more",
+          "audioId": "a83039f9-5a59-4b5f-88d2-94b7038a7f2c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0167L02U04",
+          "rowId": "spa_for_eng:S0167L02U04",
+          "text": "I think that what you need to do is practise more",
+          "audioId": "dc98952d-0c70-46b7-9422-4cc119addbf4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0167L03U04",
+          "rowId": "spa_for_eng:S0167L03U04",
+          "text": "I think that what you need to do tomorrow afternoon is practise",
+          "audioId": "6b097039-29a9-4948-a599-3cef64b84b83"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0167L03U09",
+          "rowId": "spa_for_eng:S0167L03U09",
+          "text": "I would like to try to practise tomorrow afternoon",
+          "audioId": "03b8b94e-a20a-42a8-8000-93478dab4625"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0168L03U09",
+          "rowId": "spa_for_eng:S0168L03U09",
+          "text": "I want to help my friend practise this language",
+          "audioId": "1245ef14-06ef-4b48-8835-4b76b1865124"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0172L03U14",
+          "rowId": "spa_for_eng:S0172L03U14",
+          "text": "That would be the perfect time to practise speaking",
+          "audioId": "475341e4-83ef-4000-ad0f-54ba15f3d6c7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0172L03U01",
+          "rowId": "spa_for_eng:S0172L03U01",
+          "text": "It would be good to practise this often",
+          "audioId": "1957a1dd-914d-489b-9c58-eebddfbac7ed"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0172L04U01",
+          "rowId": "spa_for_eng:S0172L04U01",
+          "text": "It's very helpful to practise speaking as often as possible",
+          "audioId": "e0bf35bf-cadf-4e16-aa7a-fa42777906a7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0172L04U10",
+          "rowId": "spa_for_eng:S0172L04U10",
+          "text": "She told me it was helpful to practise often",
+          "audioId": "4d5842e1-1d62-4396-b2c9-07cc5047e9fb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0172L04U14",
+          "rowId": "spa_for_eng:S0172L04U14",
+          "text": "It's helpful to speak with someone to practise",
+          "audioId": "791eea98-e03e-403f-aaf7-749dcfb95083"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0173L03U03",
+          "rowId": "spa_for_eng:S0173L03U03",
+          "text": "I think I need to practise on my own when I have time",
+          "audioId": "fad95bad-71ba-427b-bccf-d59f616be1da"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0178L01U02",
+          "rowId": "spa_for_eng:S0178L01U02",
+          "text": "I didn't have time to practise",
+          "audioId": "213cf680-655a-41e9-86dd-625a5f65f6fa"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0179L01B04",
+          "rowId": "spa_for_eng:S0179L01B04",
+          "text": "I am going to practise on Sunday afternoon",
+          "audioId": "d23a9ea0-df12-4c45-875d-d3bb15336af1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0179L01U03",
+          "rowId": "spa_for_eng:S0179L01U03",
+          "text": "I want to practise Spanish on Sunday afternoon",
+          "audioId": "36b49895-51c4-4385-b2cb-55175ab3c299"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0182L04U02",
+          "rowId": "spa_for_eng:S0182L04U02",
+          "text": "We need to meet somewhere before we start practising together",
+          "audioId": "9c1dc202-4288-4f9e-8b49-f2fade95f58f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0192L01U07",
+          "rowId": "spa_for_eng:S0192L01U07",
+          "text": "I was very busy yesterday and didn't have time to practise",
+          "audioId": "a7344826-e8ff-421f-a902-539f6971c1f5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0192L01U11",
+          "rowId": "spa_for_eng:S0192L01U11",
+          "text": "I'm going to be very busy this week so I need to practise now",
+          "audioId": "9e69cdd3-b52b-4862-90d5-79ed02eddca6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0192L02U06",
+          "rowId": "spa_for_eng:S0192L02U06",
+          "text": "I think it's better to practise speaking at night when it's quiet",
+          "audioId": "7c40c105-d769-4a5e-8354-c874d5049d6e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0192L02U03",
+          "rowId": "spa_for_eng:S0192L02U03",
+          "text": "Where do you want to meet on Saturday night to practise?",
+          "audioId": "98a6fe95-009c-434d-9aa2-73365f582b2d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0200L01U03",
+          "rowId": "spa_for_eng:S0200L01U03",
+          "text": "They say that what you need is more time to practise",
+          "audioId": "da36451d-7c78-4a1f-98ef-2459200e7de5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0200L02U10",
+          "rowId": "spa_for_eng:S0200L02U10",
+          "text": "They want to practise speaking and I think that is very interesting",
+          "audioId": "650a4be1-bd24-4333-bc20-3b4f023cfe4e"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0206",
+          "rowId": "09fa9fb4-ac97-4ac5-9faa-18dfcc51735c",
+          "text": "I enjoy the chance to practise speaking with you",
+          "audioId": "ecd5cecc-7f3d-49c5-8ff0-072d98508bdf"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02B04",
+          "rowId": "spa_for_eng:S0206L02B04",
+          "text": "I enjoy this opportunity to practise",
+          "audioId": "ba59cfc6-47a5-4750-a7cb-7a79fbef1c9e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02B03",
+          "rowId": "spa_for_eng:S0206L02B03",
+          "text": "I enjoy the opportunity to practise talking with you",
+          "audioId": "12b3b5dd-71e2-464e-8cc6-44a1483f21c4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02B05",
+          "rowId": "spa_for_eng:S0206L02B05",
+          "text": "This is a good opportunity to practise",
+          "audioId": "7df26e14-48ba-469c-a3e7-16ceecbd90af"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U07",
+          "rowId": "spa_for_eng:S0206L02U07",
+          "text": "I really enjoy the opportunity to practise here because it is very useful",
+          "audioId": "3724faa7-59a8-41f4-8cdf-d2b9c0731188"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U06",
+          "rowId": "spa_for_eng:S0206L02U06",
+          "text": "I had a good opportunity to practise talking with other people today",
+          "audioId": "df5c8ecc-62d1-4929-ad73-0032f791851d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U09",
+          "rowId": "spa_for_eng:S0206L02U09",
+          "text": "I enjoy having this opportunity to practise even when it is difficult sometimes",
+          "audioId": "364ea86c-a9df-43a5-a002-cc0c75ea410b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U01",
+          "rowId": "spa_for_eng:S0206L02U01",
+          "text": "I enjoy the opportunity to practise talking with you as often as possible",
+          "audioId": "9d5a1a6a-fd99-43c7-9b79-1374adeeb67f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U16",
+          "rowId": "spa_for_eng:S0206L02U16",
+          "text": "I enjoy the chance to practise speaking with you",
+          "audioId": "ecd5cecc-7f3d-49c5-8ff0-072d98508bdf"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U05",
+          "rowId": "spa_for_eng:S0206L02U05",
+          "text": "I enjoy the opportunity to practise here because it is very interesting",
+          "audioId": "4d06c8e1-e16a-4975-822c-db2e18081950"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U13",
+          "rowId": "spa_for_eng:S0206L02U13",
+          "text": "I enjoy the opportunity to practise with you because you are very kind to me",
+          "audioId": "9b7d2b49-780f-4db1-ac44-4c2e2dbb7fe4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U12",
+          "rowId": "spa_for_eng:S0206L02U12",
+          "text": "She told me this is a good opportunity to practise before tomorrow",
+          "audioId": "ea95a37d-3e1e-468d-b557-c323eedbf719"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0206L02U02",
+          "rowId": "spa_for_eng:S0206L02U02",
+          "text": "This is a good opportunity to practise speaking Spanish before we start",
+          "audioId": "11efe20d-febb-4d75-af3e-f4c88a302b86"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0207L01U14",
+          "rowId": "spa_for_eng:S0207L01U14",
+          "text": "She said she knew you needed more time to practise before speaking",
+          "audioId": "66375963-41dc-41d6-8635-3339ca511148"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0209L02U08",
+          "rowId": "spa_for_eng:S0209L02U08",
+          "text": "They want to practise as a group",
+          "audioId": "e33ea165-22d1-463e-b18f-1ac635ae65c0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0212L01U15",
+          "rowId": "spa_for_eng:S0212L01U15",
+          "text": "They wanted to practise more to speak better",
+          "audioId": "a077bb89-6569-4923-a258-12290115d259"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0212L01U11",
+          "rowId": "spa_for_eng:S0212L01U11",
+          "text": "They didn't want to start before practising",
+          "audioId": "855065fe-4d4b-4ce9-a690-d2d7cb383ab5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0212L01U05",
+          "rowId": "spa_for_eng:S0212L01U05",
+          "text": "They wanted to practise speaking as soon as possible",
+          "audioId": "493a4de1-464b-477d-a6e1-31e50ed5bf52"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0217L01U13",
+          "rowId": "spa_for_eng:S0217L01U13",
+          "text": "I took some time at the weekend to practise speaking and it went well",
+          "audioId": "ef828817-ea11-44b9-ac6f-2f917b00d181"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0219L02U03",
+          "rowId": "spa_for_eng:S0219L02U03",
+          "text": "It would be nice to practise speaking with you here",
+          "audioId": "9415a2bc-697c-47e0-8935-d2472d7d7cef"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0219L02U13",
+          "rowId": "spa_for_eng:S0219L02U13",
+          "text": "It's nice to practise speaking when you work with someone",
+          "audioId": "1c8a645f-0a87-47bc-95e6-d756c75e45a9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0220L02U13",
+          "rowId": "spa_for_eng:S0220L02U13",
+          "text": "I know I should practise but I just want to watch a bit of television now",
+          "audioId": "1c7a44f7-1c00-4439-af7a-b758169780b1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0220L02U04",
+          "rowId": "spa_for_eng:S0220L02U04",
+          "text": "I know I should practise but I watched a bit of television",
+          "audioId": "4aada668-be36-4ddc-b760-20a6222aba07"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0220L02U15",
+          "rowId": "spa_for_eng:S0220L02U15",
+          "text": "I want to watch a bit of television before trying to practise this afternoon",
+          "audioId": "312558fa-1bca-4f01-b699-576dc5aa360d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0220L02U01",
+          "rowId": "spa_for_eng:S0220L02U01",
+          "text": "I think watching a bit of television in Spanish is a good way to practise",
+          "audioId": "f3a1ae6b-2755-48ed-aaea-f6b82df59d45"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0222L01U10",
+          "rowId": "spa_for_eng:S0222L01U10",
+          "text": "She is trying to practise with someone else",
+          "audioId": "351a4605-3bc5-4719-8cf0-89d14fb3c94c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0223L01U14",
+          "rowId": "spa_for_eng:S0223L01U14",
+          "text": "I think he is going to practise more this afternoon",
+          "audioId": "668a57be-0b71-4689-9de7-27e572abbd58"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0228",
+          "rowId": "4c1be283-b251-477b-9dcd-5cab97c10bb5",
+          "text": "that man has just started to practise speaking",
+          "audioId": "fb678bf5-44b3-491f-aa5d-9e8731ee05d3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0228L01U16",
+          "rowId": "spa_for_eng:S0228L01U16",
+          "text": "that man has just started to practise speaking",
+          "audioId": "fb678bf5-44b3-491f-aa5d-9e8731ee05d3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0229L02U04",
+          "rowId": "spa_for_eng:S0229L02U04",
+          "text": "She said that talking to you more often would help her to practise",
+          "audioId": "50a707be-504a-405f-8668-9b4876938252"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0229L02U13",
+          "rowId": "spa_for_eng:S0229L02U13",
+          "text": "That would help you to practise what you need to speak well",
+          "audioId": "7b3ad9f4-abe7-4822-bd30-fd08f0dc9ca9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0244L02U15",
+          "rowId": "spa_for_eng:S0244L02U15",
+          "text": "I need to practise a lot more before I feel ready to speak well",
+          "audioId": "188b4f45-4b9e-49b8-b533-c4b298036abe"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0244L02U11",
+          "rowId": "spa_for_eng:S0244L02U11",
+          "text": "I think there's a lot to say about practising as often as possible",
+          "audioId": "b959f4ef-9021-42ef-ad26-2f1c7c50c8a8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0244L01U05",
+          "rowId": "spa_for_eng:S0244L01U05",
+          "text": "I've learnt that it's important to practise as often as possible",
+          "audioId": "13156308-ca74-45ff-a23c-ecb100c4cb35"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0244L03U13",
+          "rowId": "spa_for_eng:S0244L03U13",
+          "text": "I already know how important it is to practise speaking as often as possible",
+          "audioId": "85f6c911-5aea-4803-a7e2-96660f290ae8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0247L01U14",
+          "rowId": "spa_for_eng:S0247L01U14",
+          "text": "I think it's fairly important to practise speaking as often as possible",
+          "audioId": "e2f4313a-244a-4a97-bb71-4daedee3e7d5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0259L01U05",
+          "rowId": "spa_for_eng:S0259L01U05",
+          "text": "An idea would be to practise speaking as often as possible",
+          "audioId": "61bc122a-189b-4364-9b1f-9e5059504ac7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0259L01U17",
+          "rowId": "spa_for_eng:S0259L01U17",
+          "text": "An idea would be to practise speaking with you tomorrow",
+          "audioId": "58e0cb7c-f609-4a9c-bf92-53ef4f9da7fa"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0262L02U02",
+          "rowId": "spa_for_eng:S0262L02U02",
+          "text": "That man has just started practising speaking",
+          "audioId": "0e8ace6f-11e1-413a-84d8-50c09db277f0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0269L01U15",
+          "rowId": "spa_for_eng:S0269L01U15",
+          "text": "Although I have to wait for your father I'm going to practise",
+          "audioId": "ee144fc1-fe72-4dea-aaa2-b3466add0c01"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0275L01U06",
+          "rowId": "spa_for_eng:S0275L01U06",
+          "text": "I think we need longer to practise before we try to speak to others",
+          "audioId": "d5872d28-0f2b-484b-99f7-b2e60b7e9ca3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0281L02U07",
+          "rowId": "spa_for_eng:S0281L02U07",
+          "text": "If I finish this I want to practise speaking Spanish",
+          "audioId": "5662a84f-06dc-4ec1-9b5e-4072edf1b6e6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0284L02U06",
+          "rowId": "spa_for_eng:S0284L02U06",
+          "text": "I would like to practise with your friend",
+          "audioId": "9f6f01d9-89e9-4a32-a57b-44002fcc0cf7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0284L02U05",
+          "rowId": "spa_for_eng:S0284L02U05",
+          "text": "My friend is here already, so you can practise with her",
+          "audioId": "aa300229-e29f-4cb8-a968-aa6750e161c3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0285L01U09",
+          "rowId": "spa_for_eng:S0285L01U09",
+          "text": "She speaks about learning and how important it is to practise often",
+          "audioId": "9c03468c-eb38-493f-b3b5-357fd063f983"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0285L01U13",
+          "rowId": "spa_for_eng:S0285L01U13",
+          "text": "She speaks Spanish with me often and wants to practise more",
+          "audioId": "a0ee9f88-1e43-411a-9b84-ce5e22165508"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0285L01U03",
+          "rowId": "spa_for_eng:S0285L01U03",
+          "text": "She speaks with me often because she wants to practise",
+          "audioId": "e9b298e5-11a9-430b-b097-8e8d170d6f8c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0285L01U11",
+          "rowId": "spa_for_eng:S0285L01U11",
+          "text": "She speaks with my friends when they are here to practise",
+          "audioId": "1d633cb7-0083-4119-b54e-d5428c3d9932"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0285L01U01",
+          "rowId": "spa_for_eng:S0285L01U01",
+          "text": "She speaks Spanish very well and wants to practise often",
+          "audioId": "d3119bfa-5111-47ef-aad4-55085f33be97"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0286L01B06",
+          "rowId": "spa_for_eng:S0286L01B06",
+          "text": "Who like to practise",
+          "audioId": "7cc07ad5-0ef3-45b3-ac90-6efc2332485a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0286L01U06",
+          "rowId": "spa_for_eng:S0286L01U06",
+          "text": "There are many people who like to practise often",
+          "audioId": "5b38e07f-4c19-4eb4-85d2-9aa4fd580e76"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0286L01U03",
+          "rowId": "spa_for_eng:S0286L01U03",
+          "text": "My friend knows people who like to practise often",
+          "audioId": "f727258e-400a-4d70-ac57-7ba23c59e857"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0286L01U01",
+          "rowId": "spa_for_eng:S0286L01U01",
+          "text": "People who like to speak Spanish and want to practise every day",
+          "audioId": "015b6334-3191-45be-bf14-cd5900d6d543"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0286L01U12",
+          "rowId": "spa_for_eng:S0286L01U12",
+          "text": "Which of your friends are people who like to practise?",
+          "audioId": "81614c7b-d0be-4934-8ba4-cd14b2c9e3bb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0287L02U07",
+          "rowId": "spa_for_eng:S0287L02U07",
+          "text": "I know many people who like practising",
+          "audioId": "fff92512-d5da-42cf-a03c-c735f0b126ef"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0288L03U11",
+          "rowId": "spa_for_eng:S0288L03U11",
+          "text": "My friend wants to meet people who like watching television and practise",
+          "audioId": "542975bd-9158-47d7-8878-fc6c851cad46"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0288L01U15",
+          "rowId": "spa_for_eng:S0288L01U15",
+          "text": "Most of my friends already speak Spanish and want to practise more",
+          "audioId": "21d48b04-4fea-4c23-8c3d-68db7de20205"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0288L01U05",
+          "rowId": "spa_for_eng:S0288L01U05",
+          "text": "Most of my friends think it is important to practise often",
+          "audioId": "6d83467e-8d13-4034-b48b-1ff042ac9b7b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0288L01U03",
+          "rowId": "spa_for_eng:S0288L01U03",
+          "text": "Most of my friends want to practise often",
+          "audioId": "741d4694-fa69-415e-8fef-2dcde6914984"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0289L02U14",
+          "rowId": "spa_for_eng:S0289L02U14",
+          "text": "It is going to be good to practise with people who want to help",
+          "audioId": "e56ee0e4-ef2f-45ff-ad05-a2ed5502e1f8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0289L02U11",
+          "rowId": "spa_for_eng:S0289L02U11",
+          "text": "She is going to be there this afternoon and wants to practise with you",
+          "audioId": "bc01e357-3868-4300-80eb-d55e8248b748"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0289L01U08",
+          "rowId": "spa_for_eng:S0289L01U08",
+          "text": "I wonder if it is going to work if we try to practise together",
+          "audioId": "d884e252-75dc-4402-9ac9-1ff8e77eddd8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0289L01U14",
+          "rowId": "spa_for_eng:S0289L01U14",
+          "text": "I wonder where the best place to practise is here",
+          "audioId": "32003ebf-6ea5-45f6-9cfa-b752123278ba"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0291L01U09",
+          "rowId": "spa_for_eng:S0291L01U09",
+          "text": "I hope most people want to practise often",
+          "audioId": "70a5f761-e2e4-488d-b163-d747b2aad454"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0291L02U06",
+          "rowId": "spa_for_eng:S0291L02U06",
+          "text": "It is not easy to be able to speak better soon but it is possible to practise often",
+          "audioId": "1dd985cc-053e-4b07-b082-db6fe72f4450"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0294L01U02",
+          "rowId": "spa_for_eng:S0294L01U02",
+          "text": "We don't have enough time to practise",
+          "audioId": "aa941b29-2015-4a4f-93e3-57256cb79c8f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0295L02U12",
+          "rowId": "spa_for_eng:S0295L02U12",
+          "text": "She wanted to practise for a whole day before speaking",
+          "audioId": "22d848da-5f95-48b9-84d7-bc114b6015bf"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0295L01U09",
+          "rowId": "spa_for_eng:S0295L01U09",
+          "text": "I said that I wanted to practise talking with other people",
+          "audioId": "d864d0a8-f273-46c5-a035-f1d7fbb3eb7d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0296L01B05",
+          "rowId": "spa_for_eng:S0296L01B05",
+          "text": "I needed to practise more",
+          "audioId": "b925a2f3-b78e-47cc-9f89-25985e3bb5f7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0296L01U04",
+          "rowId": "spa_for_eng:S0296L01U04",
+          "text": "I said I needed more time to practise speaking Spanish",
+          "audioId": "9e10db33-b4cf-4871-9340-810a532303fd"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0296L01U06",
+          "rowId": "spa_for_eng:S0296L01U06",
+          "text": "I knew I needed to practise more before I could speak well",
+          "audioId": "10e27603-0ab6-48a0-a5e7-c9da0e82ef81"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0296L02B05",
+          "rowId": "spa_for_eng:S0296L02B05",
+          "text": "I said that I needed a little more time to practise",
+          "audioId": "f574ad48-fa5b-4ca7-82cb-f7955c6dab91"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0296L02U03",
+          "rowId": "spa_for_eng:S0296L02U03",
+          "text": "I said that I needed a little more time to practise before speaking",
+          "audioId": "59ce908c-3e0f-4efe-85bf-ead371c38ec5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0296L02U11",
+          "rowId": "spa_for_eng:S0296L02U11",
+          "text": "I said that I needed a little more time to practise speaking with other people",
+          "audioId": "bbd20f75-bea2-4c9d-8e43-67da2d344cf0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0297L03U03",
+          "rowId": "spa_for_eng:S0297L03U03",
+          "text": "Do you know people who speak Spanish and want to practise?",
+          "audioId": "a560a3a0-0bdf-4206-8724-02e0fb878db6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0297L03U15",
+          "rowId": "spa_for_eng:S0297L03U15",
+          "text": "I'm trying to find people who speak Spanish so I can practise with them",
+          "audioId": "a39f7bc0-ada0-4cd1-9d32-47f23e617c63"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0297L03U13",
+          "rowId": "spa_for_eng:S0297L03U13",
+          "text": "Do you know anyone who speaks Spanish who could help me practise?",
+          "audioId": "f08217a2-15be-4175-9949-abf7b412c1a3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0297L04B06",
+          "rowId": "spa_for_eng:S0297L04B06",
+          "text": "I don't know many people who speak Spanish so it's difficult to practise",
+          "audioId": "1abe3ac2-5259-459d-a4bb-5db74630b1cf"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0297L04U04",
+          "rowId": "spa_for_eng:S0297L04U04",
+          "text": "I don't know many people who speak Spanish so I need to practise more",
+          "audioId": "37ce6118-2979-4b69-b0a8-3de54b9f1ab6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0297L04U10",
+          "rowId": "spa_for_eng:S0297L04U10",
+          "text": "I don't know many people who speak Spanish and I need to practise more",
+          "audioId": "4535f99d-1353-45de-a163-762aa673334c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0298L01U06",
+          "rowId": "spa_for_eng:S0298L01U06",
+          "text": "There is still a little time left so I'm going to practise more",
+          "audioId": "e64bcecb-9f71-4f5a-ad1c-7e9bbaeb58ef"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0298L01U13",
+          "rowId": "spa_for_eng:S0298L01U13",
+          "text": "There is still a little time left to practise before you go",
+          "audioId": "58df6090-5de1-420d-b455-e6e3b1fc5267"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0301L02U03",
+          "rowId": "spa_for_eng:S0301L02U03",
+          "text": "he said that he wants to practise speaking",
+          "audioId": "b569bd52-2a56-4c3c-a497-b5b417de5fd4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0302L03U04",
+          "rowId": "spa_for_eng:S0302L03U04",
+          "text": "she said that she doesn't want to practise today",
+          "audioId": "f27cf513-504f-445b-8da0-2371e1f79122"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0310L01U03",
+          "rowId": "spa_for_eng:S0310L01U03",
+          "text": "she could practise here",
+          "audioId": "ad8ce38b-dbb4-4aa8-9b9a-e5e2b6960bdc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0311L01U04",
+          "rowId": "spa_for_eng:S0311L01U04",
+          "text": "she couldn't practise here",
+          "audioId": "05e060a9-a536-4a7a-aa6c-492b97ab6c82"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0312L01U01",
+          "rowId": "spa_for_eng:S0312L01U01",
+          "text": "she could practise in the room",
+          "audioId": "1764cf64-24b6-4a59-a3bc-417b8e8484a8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0318L01U05",
+          "rowId": "spa_for_eng:S0318L01U05",
+          "text": "I don't think she could practise here",
+          "audioId": "161763d8-2fe3-4c79-8270-8a5afcb943ac"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0318L02U05",
+          "rowId": "spa_for_eng:S0318L02U05",
+          "text": "another time she could practise here",
+          "audioId": "5e977955-5419-4200-9f24-0a145d395e33"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0319L01U01",
+          "rowId": "spa_for_eng:S0319L01U01",
+          "text": "she needs to practise with someone else",
+          "audioId": "82bb98b5-1672-418d-91f4-f3d4595faf6b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0413L01U02",
+          "rowId": "spa_for_eng:S0413L01U02",
+          "text": "we could practise together",
+          "audioId": "1c5ab082-6259-4de1-9939-7fe7bd03a00b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0502L03U02",
+          "rowId": "spa_for_eng:S0502L03U02",
+          "text": "I want to practise speaking instead of writing",
+          "audioId": "85692cb2-ebc2-48fa-9d6e-ac4be07e0719"
+        },
+        {
+          "kind": "phrase",
+          "ref": "spa_for_eng:S0502L03U01",
+          "rowId": "spa_for_eng:S0502L03U01",
+          "text": "instead of going home I want to practise",
+          "audioId": "99f8f73b-42b8-4448-bcd0-00a05d579914"
+        }
+      ]
+    },
+    "cym_nv2_for_eng": {
+      "slots": 211,
+      "linkedClips": 211,
+      "silentSlots": 0,
+      "rows": [
+        {
+          "kind": "seed",
+          "ref": "S0004",
+          "rowId": "7911b772-eb75-40f0-80f9-7bf773ea571e",
+          "text": "I’m going to try to practise",
+          "audioId": "97c0b60f-27fc-4a2e-bc27-f4fb4378cc02"
+        },
+        {
+          "kind": "lego",
+          "ref": "S0004L01",
+          "rowId": "cb13b48b-daf4-4ece-bc22-a4818909ed01",
+          "text": "to practise",
+          "audioId": "b52ff886-0109-44fb-a55f-a3a946d9a7f1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0004L01B03",
+          "rowId": "cym_nv2_for_eng:S0004L01B03",
+          "text": "I’m going to practise",
+          "audioId": "08660b65-ec6b-403a-8ad9-8cb2b85b6e31"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0004L01B04",
+          "rowId": "cym_nv2_for_eng:S0004L01B04",
+          "text": "I’m trying to practise",
+          "audioId": "cb140e6d-7ba2-4da0-bf20-15e36353d720"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0004L01B01",
+          "rowId": "cym_nv2_for_eng:S0004L01B01",
+          "text": "I want to learn to practise",
+          "audioId": "4ed981c2-553c-471c-927a-657387fc536a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0004L01B05",
+          "rowId": "cym_nv2_for_eng:S0004L01B05",
+          "text": "to try to practise",
+          "audioId": "3af4b7ac-ed79-40d2-b68e-8f69901c03e1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0004L01B02",
+          "rowId": "cym_nv2_for_eng:S0004L01B02",
+          "text": "I want to practise",
+          "audioId": "b55a6d0b-c638-438a-bcbc-33971fb252b7"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0005",
+          "rowId": "a5070a5a-13cf-4164-afdb-76b30487e90d",
+          "text": "I want to try to practise speaking Welsh",
+          "audioId": "cfff2438-56a3-45dc-b2a9-3d59c1d72d67"
+        },
+        {
+          "kind": "lego",
+          "ref": "S0005L01",
+          "rowId": "5fcc6ab0-ac62-4833-ad2e-0cf4d5665766",
+          "text": "to practise speaking",
+          "audioId": "de4aa389-0653-4bbe-8f86-6bf1340cc7d7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0005L01B03",
+          "rowId": "cym_nv2_for_eng:S0005L01B03",
+          "text": "I’m going to practise speaking",
+          "audioId": "a671668c-c713-4442-b759-8f1f722f8aff"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0005L01B04",
+          "rowId": "cym_nv2_for_eng:S0005L01B04",
+          "text": "I’m trying to practise speaking",
+          "audioId": "d0b3d254-a48a-46ef-8942-199dde6a8f7c"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0005L01B01",
+          "rowId": "cym_nv2_for_eng:S0005L01B01",
+          "text": "I want to try to practise speaking",
+          "audioId": "37a60f2b-d48f-43f1-b617-4017bd511ca3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0005L01B05",
+          "rowId": "cym_nv2_for_eng:S0005L01B05",
+          "text": "to try to practise speaking",
+          "audioId": "6cda0dc2-f2cd-4a2b-8bfa-5998c09ab4ab"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0005L01B02",
+          "rowId": "cym_nv2_for_eng:S0005L01B02",
+          "text": "I want to practise speaking",
+          "audioId": "45c16003-5c12-4861-bc81-234c628a808d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0006L01B07",
+          "rowId": "cym_nv2_for_eng:S0006L01B07",
+          "text": "I can’t practise speaking Welsh",
+          "audioId": "d2b7e4da-7103-4af4-b1ed-1c6edb261108"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0006L01B05",
+          "rowId": "cym_nv2_for_eng:S0006L01B05",
+          "text": "I can’t practise",
+          "audioId": "26736376-00fa-43c7-9694-21a27cc126a0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0006L01B06",
+          "rowId": "cym_nv2_for_eng:S0006L01B06",
+          "text": "I can’t practise speaking",
+          "audioId": "7b0f52d9-5a1b-4766-910e-26869e311930"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0007",
+          "rowId": "823e5058-f920-4045-8667-6eec80160bf3",
+          "text": "I still need to practise speaking Welsh",
+          "audioId": "d5fd618b-3ff8-4d1b-b856-d793f9ac2492"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0007L02B05",
+          "rowId": "cym_nv2_for_eng:S0007L02B05",
+          "text": "I still need to practise",
+          "audioId": "831311dc-14b6-4cd4-8ecf-d6e2fec1a408"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0007L01U02",
+          "rowId": "cym_nv2_for_eng:S0007L01U02",
+          "text": "I can’t remember how to practise",
+          "audioId": "7a832b12-41c4-410a-8d33-b51c2c395578"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0007L01U03",
+          "rowId": "cym_nv2_for_eng:S0007L01U03",
+          "text": "I can’t remember how to practise speaking",
+          "audioId": "216785c0-ae88-4212-b341-db8301739493"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0008L01B03",
+          "rowId": "cym_nv2_for_eng:S0008L01B03",
+          "text": "I still need to remember how to practise",
+          "audioId": "38de1e84-a518-47e4-89b1-dcce4303e97a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0008L01U02",
+          "rowId": "cym_nv2_for_eng:S0008L01U02",
+          "text": "I still want to practise speaking Welsh",
+          "audioId": "c9aa97dc-5ff5-4229-879d-03aeeedf8cf1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0008L01U01",
+          "rowId": "cym_nv2_for_eng:S0008L01U01",
+          "text": "I still want to practise",
+          "audioId": "2f4c34a5-bd4f-4176-8d4b-62732c6af4d0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0008L02B02",
+          "rowId": "cym_nv2_for_eng:S0008L02B02",
+          "text": "I need to practise speaking",
+          "audioId": "322cec76-a254-479c-8876-ae694f970ceb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0008L02B04",
+          "rowId": "cym_nv2_for_eng:S0008L02B04",
+          "text": "I still need to practise speaking",
+          "audioId": "7dbec02a-74d1-4e75-b60c-400910e3d293"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0010L01B02",
+          "rowId": "cym_nv2_for_eng:S0010L01B02",
+          "text": "what I need to practise",
+          "audioId": "d7b00dea-e879-4a94-b07c-2ee5103fc1e9"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0011",
+          "rowId": "3e0744d1-1e78-48d6-9b82-20c8eb1c8954",
+          "text": "but I’d better practise speaking Welsh now",
+          "audioId": "38b2b867-c864-4553-861d-a585a6ddbc24"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0011L02B01",
+          "rowId": "cym_nv2_for_eng:S0011L02B01",
+          "text": "I need to practise speaking Welsh now",
+          "audioId": "28c24d88-e4aa-414c-8c9d-e9e5e99b5f81"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0011L01B04",
+          "rowId": "cym_nv2_for_eng:S0011L01B04",
+          "text": "but I want to practise speaking",
+          "audioId": "1d957526-7067-42fd-8ce2-abc1fbd94c3b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0012L02B02",
+          "rowId": "cym_nv2_for_eng:S0012L02B02",
+          "text": "and I still need to practise speaking",
+          "audioId": "e8f1f23a-82a9-4d71-a300-7686abc67477"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0012L01B04",
+          "rowId": "cym_nv2_for_eng:S0012L01B04",
+          "text": "I’m going to practise speaking Welsh",
+          "audioId": "418fd067-e73a-4d4b-91c1-7030395dc329"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0012L01U06",
+          "rowId": "cym_nv2_for_eng:S0012L01U06",
+          "text": "I wanted to practise speaking",
+          "audioId": "44ad73a6-12f6-4060-97cd-899e28dbb21e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0013L01B03",
+          "rowId": "cym_nv2_for_eng:S0013L01B03",
+          "text": "I still want to practise speaking Welsh now",
+          "audioId": "e0580d43-f7fb-427b-9331-3090a3d096f8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0013L01U02",
+          "rowId": "cym_nv2_for_eng:S0013L01U02",
+          "text": "I can’t practise yet",
+          "audioId": "8742d786-fe83-4e92-b152-70fcd87a73d7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0013L01U03",
+          "rowId": "cym_nv2_for_eng:S0013L01U03",
+          "text": "I can’t practise speaking Welsh yet",
+          "audioId": "dcc10e27-d227-47c2-9b49-3e3aaec0c572"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0014L01B10",
+          "rowId": "cym_nv2_for_eng:S0014L01B10",
+          "text": "I’ve started to practise speaking",
+          "audioId": "4c8d7aea-06a5-46d2-ba2e-0fb5094f3692"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0014L01B09",
+          "rowId": "cym_nv2_for_eng:S0014L01B09",
+          "text": "I’ve started to practise",
+          "audioId": "450f3610-394d-4804-82b4-000588a4d10e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0016L01U01",
+          "rowId": "cym_nv2_for_eng:S0016L01U01",
+          "text": "I’ve forgotten how to practise",
+          "audioId": "fb7dbc2b-8f21-4f58-abce-31746887bc10"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0018L02B03",
+          "rowId": "cym_nv2_for_eng:S0018L02B03",
+          "text": "I still need to practise for about a month",
+          "audioId": "1ce93723-029c-4d87-8aea-71bafcce28ab"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0018L02U08",
+          "rowId": "cym_nv2_for_eng:S0018L02U08",
+          "text": "I’d better practise speaking for about a month",
+          "audioId": "de73d496-e2bc-4937-a4c0-94fe71741c3f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0018L02U04",
+          "rowId": "cym_nv2_for_eng:S0018L02U04",
+          "text": "but I still need to practise",
+          "audioId": "682535b2-0744-4b2e-9309-fbf0b8f400c4"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0019",
+          "rowId": "59aa820b-6c86-4875-a88f-494de2db1150",
+          "text": "I was trying to say that I need to practise",
+          "audioId": "910cc32d-1872-4f25-b40a-3ebd9577dca9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0019L02U05",
+          "rowId": "cym_nv2_for_eng:S0019L02U05",
+          "text": "I’ve forgotten how to practise speaking",
+          "audioId": "c7ecd354-9ccb-4818-ae29-20d730420031"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0020",
+          "rowId": "82410838-b231-4d72-b817-447b3ca0487a",
+          "text": "I must practise speaking more",
+          "audioId": "86d14276-460f-4827-bb49-4a65e196e4d2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0020L02B07",
+          "rowId": "cym_nv2_for_eng:S0020L02B07",
+          "text": "I’d better practise more",
+          "audioId": "de92a1d6-6270-468e-8426-5f67f85f65ae"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0020L02U01",
+          "rowId": "cym_nv2_for_eng:S0020L02U01",
+          "text": "to practise speaking more",
+          "audioId": "b42ef82a-a2b9-4867-9a1c-55cbe9a11dc2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0020L01B02",
+          "rowId": "cym_nv2_for_eng:S0020L01B02",
+          "text": "but I must practise speaking",
+          "audioId": "ab877e20-7b06-4784-bd72-ebc1bcd92867"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0021L01B03",
+          "rowId": "cym_nv2_for_eng:S0021L01B03",
+          "text": "I still must practise more",
+          "audioId": "68a712a9-a222-49a1-aa0a-b64556774807"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0021L01B04",
+          "rowId": "cym_nv2_for_eng:S0021L01B04",
+          "text": "I still must practise speaking more",
+          "audioId": "d2dd4bec-f02a-4258-abb8-cff97a390729"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0022L01B07",
+          "rowId": "cym_nv2_for_eng:S0022L01B07",
+          "text": "I’ve got more to practise",
+          "audioId": "92bd42a8-93e1-4b72-af3f-26d7c11bb760"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0022L01B04",
+          "rowId": "cym_nv2_for_eng:S0022L01B04",
+          "text": "I’ve still got more to practise",
+          "audioId": "0a36d699-e4db-4220-ae45-13c1c56a0191"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0023L01U09",
+          "rowId": "cym_nv2_for_eng:S0023L01U09",
+          "text": "I wanted to say that I enjoy trying to practise Welsh",
+          "audioId": "ac7aac5d-c9be-426e-ba7e-49a55db6df53"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0024",
+          "rowId": "070f8911-0678-40d7-b56d-8bb8b3d1d034",
+          "text": "I think that I need the chance to practise",
+          "audioId": "2b637073-f4f2-48eb-8954-e85ddf450630"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L02B06",
+          "rowId": "cym_nv2_for_eng:S0024L02B06",
+          "text": "I think that I still must practise more",
+          "audioId": "7718d48e-3186-4869-a6e4-406bc0146634"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L02U04",
+          "rowId": "cym_nv2_for_eng:S0024L02U04",
+          "text": "I think that I need the chance to practise more",
+          "audioId": "161773b6-776a-4390-b4f6-a6371821b9ae"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L02U05",
+          "rowId": "cym_nv2_for_eng:S0024L02U05",
+          "text": "I think that I need the chance to practise speaking more",
+          "audioId": "d55f00ce-bc3c-429a-bab8-63eb5617ee57"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L02U10",
+          "rowId": "cym_nv2_for_eng:S0024L02U10",
+          "text": "but I enjoy the chance to practise",
+          "audioId": "ff7d00f9-8a30-4dc7-a32b-b294b24bd9fb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L02U09",
+          "rowId": "cym_nv2_for_eng:S0024L02U09",
+          "text": "but I enjoy trying to practise",
+          "audioId": "75e3d537-c82b-4243-8d4c-55a37d6c194f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L01B07",
+          "rowId": "cym_nv2_for_eng:S0024L01B07",
+          "text": "the chance to practise",
+          "audioId": "0667eee5-1f76-4225-b5be-bb4a5421cf97"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L01B04",
+          "rowId": "cym_nv2_for_eng:S0024L01B04",
+          "text": "I enjoy the chance to practise speaking Welsh",
+          "audioId": "6f5564f6-060a-41e7-9c42-6b2581154975"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L01B03",
+          "rowId": "cym_nv2_for_eng:S0024L01B03",
+          "text": "I enjoy the chance to practise",
+          "audioId": "5eeb90ab-d4b6-4f1b-bc7e-f88c00f87e48"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0024L01U01",
+          "rowId": "cym_nv2_for_eng:S0024L01U01",
+          "text": "the chance to practise speaking Welsh",
+          "audioId": "459233a1-4c31-4f57-8152-48fdaea36ea3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0025L02U02",
+          "rowId": "cym_nv2_for_eng:S0025L02U02",
+          "text": "I’d like to practise speaking with you",
+          "audioId": "204dfaac-ecfc-430d-9626-be474f5328ab"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0025L02U01",
+          "rowId": "cym_nv2_for_eng:S0025L02U01",
+          "text": "I’d like to practise speaking Welsh with you",
+          "audioId": "8e6cd364-afa8-41cc-9659-ab6b1de79b44"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0027L01B06",
+          "rowId": "cym_nv2_for_eng:S0027L01B06",
+          "text": "if I can practise for about a month",
+          "audioId": "25283651-8b66-4afc-a133-0717608ff169"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0029L01B03",
+          "rowId": "cym_nv2_for_eng:S0029L01B03",
+          "text": "I want to practise more",
+          "audioId": "71cf5a69-4747-4424-9982-bb244e024a0b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0031L04B07",
+          "rowId": "cym_nv2_for_eng:S0031L04B07",
+          "text": "I want to practise more because I think it’s interesting",
+          "audioId": "a08ce0a2-7c59-4995-925a-83b0ab1eb04e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0031L04U02",
+          "rowId": "cym_nv2_for_eng:S0031L04U02",
+          "text": "I’m going to practise more because I want to improve",
+          "audioId": "49c2e3ad-6fd9-4ac6-97f1-b7ce6b8d8a3a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0031L03U01",
+          "rowId": "cym_nv2_for_eng:S0031L03U01",
+          "text": "I don’t want the chance to practise",
+          "audioId": "66148233-5ef5-42b6-9649-835a27b4325b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0031L01B01",
+          "rowId": "cym_nv2_for_eng:S0031L01B01",
+          "text": "because I still want to practise more",
+          "audioId": "8ec30b14-cd24-49d1-b330-ca6e23253e14"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0031L01U02",
+          "rowId": "cym_nv2_for_eng:S0031L01U02",
+          "text": "I must practise more because it’s interesting",
+          "audioId": "f7a3f219-a37a-4745-857e-b536c53438dc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0036L01B06",
+          "rowId": "cym_nv2_for_eng:S0036L01B06",
+          "text": "you need to practise speaking",
+          "audioId": "450d2336-0f30-4737-a838-0369f1820d55"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0037L01U03",
+          "rowId": "cym_nv2_for_eng:S0037L01U03",
+          "text": "I want to practise for about a month",
+          "audioId": "c0639415-2abe-411a-bc9e-09f7b63413b7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0037L01U12",
+          "rowId": "cym_nv2_for_eng:S0037L01U12",
+          "text": "I must practise speaking Welsh",
+          "audioId": "2d5a5313-761a-4a93-8e40-0bbb1da5aba9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0038L01U11",
+          "rowId": "cym_nv2_for_eng:S0038L01U11",
+          "text": "but I enjoy the chance to practise again",
+          "audioId": "42b3bba5-1382-42ac-a67c-fcb41fbdec87"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0041L02B03",
+          "rowId": "cym_nv2_for_eng:S0041L02B03",
+          "text": "you said that you need to practise",
+          "audioId": "46eafac7-b5c8-429e-8f97-0ecaf56d0a7b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0041L02U02",
+          "rowId": "cym_nv2_for_eng:S0041L02U02",
+          "text": "I need to practise speaking more",
+          "audioId": "596b5e9a-0b4b-4c62-a920-2133db016dbc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0042L01B06",
+          "rowId": "cym_nv2_for_eng:S0042L01B06",
+          "text": "you started to practise",
+          "audioId": "e229a0fb-5fbe-4f06-a558-0e50d3b1d563"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0042L02B06",
+          "rowId": "cym_nv2_for_eng:S0042L02B06",
+          "text": "you started to practise a week ago",
+          "audioId": "dd6260af-967b-492f-84df-d603ad5b113b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0043L01B06",
+          "rowId": "cym_nv2_for_eng:S0043L01B06",
+          "text": "did you start to practise a week ago?",
+          "audioId": "e2b3109c-8fe5-4c3a-9382-4ed8fcd830fa"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0043L01B07",
+          "rowId": "cym_nv2_for_eng:S0043L01B07",
+          "text": "did you start to practise?",
+          "audioId": "6c2ac7d8-5ecd-4e53-98c7-1e9e1cf9d3dd"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0045L01B06",
+          "rowId": "cym_nv2_for_eng:S0045L01B06",
+          "text": "when did you start to practise?",
+          "audioId": "6cbca7ab-1ab2-4c40-90ce-660193c31682"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0048L01B05",
+          "rowId": "cym_nv2_for_eng:S0048L01B05",
+          "text": "you want to practise more",
+          "audioId": "713461bb-eaab-4b92-af96-3a8d0022ca5a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0049L02U11",
+          "rowId": "cym_nv2_for_eng:S0049L02U11",
+          "text": "I’ve got a chance to practise",
+          "audioId": "d6f3111a-94a3-49ea-8285-6ff8befc7927"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0049L02U09",
+          "rowId": "cym_nv2_for_eng:S0049L02U09",
+          "text": "where do you want to practise speaking?",
+          "audioId": "0e36b883-bdad-4fd7-9d62-5c589acb0eee"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0049L02U19",
+          "rowId": "cym_nv2_for_eng:S0049L02U19",
+          "text": "do you want to practise speaking?",
+          "audioId": "af4703db-c79d-4a3c-b84c-f97102e60215"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0049L02U16",
+          "rowId": "cym_nv2_for_eng:S0049L02U16",
+          "text": "I must practise more",
+          "audioId": "6bbba9d1-2524-4890-8dbc-82d99241f671"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0049L02U10",
+          "rowId": "cym_nv2_for_eng:S0049L02U10",
+          "text": "where do you want to practise?",
+          "audioId": "6bc3caff-8210-4a46-94c8-e36280293601"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0050L01U01",
+          "rowId": "cym_nv2_for_eng:S0050L01U01",
+          "text": "I’m going to practise speaking a little more slowly",
+          "audioId": "b556be7b-7107-457a-8456-ec15516a40b3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0051L01B07",
+          "rowId": "cym_nv2_for_eng:S0051L01B07",
+          "text": "you’ve learnt that you need to practise",
+          "audioId": "9a21f0de-8e47-439a-93fa-cc1f102bd549"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0051L01U01",
+          "rowId": "cym_nv2_for_eng:S0051L01U01",
+          "text": "you’ve learnt that you need to practise speaking",
+          "audioId": "2693542e-f25c-4803-93f1-02f46a0741c2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0053L01B04",
+          "rowId": "cym_nv2_for_eng:S0053L01B04",
+          "text": "do you need to know how to practise?",
+          "audioId": "ee82b49b-977c-4fb8-ba1d-648718a1ac8e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0053L01U01",
+          "rowId": "cym_nv2_for_eng:S0053L01U01",
+          "text": "do you need to practise anything else?",
+          "audioId": "87bae01c-ab55-4cb0-999c-fc3eb876798a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0054L01B06",
+          "rowId": "cym_nv2_for_eng:S0054L01B06",
+          "text": "I didn’t understand how to practise",
+          "audioId": "40cc839d-532d-41e1-a820-bc5e7ac22d54"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0054L01B07",
+          "rowId": "cym_nv2_for_eng:S0054L01B07",
+          "text": "I didn’t understand how to practise speaking Welsh",
+          "audioId": "3c215cd7-fbee-4f69-96fc-9986bc4ae88a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0054L02B02",
+          "rowId": "cym_nv2_for_eng:S0054L02B02",
+          "text": "I still need to try to practise",
+          "audioId": "4da94604-31fb-402b-b9c6-0e183c38c3be"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0054L02B07",
+          "rowId": "cym_nv2_for_eng:S0054L02B07",
+          "text": "I’m going to practise for about a week",
+          "audioId": "03660315-4ecb-4c85-adf6-60d8b3beb0aa"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0054L02U14",
+          "rowId": "cym_nv2_for_eng:S0054L02U14",
+          "text": "you’ve learnt to practise speaking",
+          "audioId": "22023396-4426-4993-8e7a-2891c6322094"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0054L02U01",
+          "rowId": "cym_nv2_for_eng:S0054L02U01",
+          "text": "I’m going to practise speaking for about a week",
+          "audioId": "6bdeb968-d1cf-49c5-b32a-34f22de00c35"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0057L02U08",
+          "rowId": "cym_nv2_for_eng:S0057L02U08",
+          "text": "when are you starting to practise?",
+          "audioId": "4f9bdd17-800b-4a53-a140-2e4c9f1db24f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0076L01B02",
+          "rowId": "cym_nv2_for_eng:S0076L01B02",
+          "text": "he wanted to practise speaking Welsh",
+          "audioId": "d3ad3a3f-2b4f-47fc-9e5f-4145d9f2edc2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0076L01U02",
+          "rowId": "cym_nv2_for_eng:S0076L01U02",
+          "text": "she wanted to stop but he wanted to practise",
+          "audioId": "3bc86018-0443-4399-a0dc-82f813fe4dd3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0079L02U03",
+          "rowId": "cym_nv2_for_eng:S0079L02U03",
+          "text": "he wants to practise more in the restaurant",
+          "audioId": "5ff3002c-0a91-43a3-8eec-d8ad10b088ba"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0102L01B03",
+          "rowId": "cym_nv2_for_eng:S0102L01B03",
+          "text": "I feel that I still need to practise more",
+          "audioId": "fd8cb936-228d-426b-89ab-7458372234c0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0102L01B02",
+          "rowId": "cym_nv2_for_eng:S0102L01B02",
+          "text": "I feel that I need to practise a lot more",
+          "audioId": "66a3c7f0-6848-4234-a220-6ac389824b2a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0106L03B03",
+          "rowId": "cym_nv2_for_eng:S0106L03B03",
+          "text": "I enjoy the chance to practise speaking",
+          "audioId": "3dc05588-8b27-4df7-b51d-14e6a21d37f4"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0106L02B01",
+          "rowId": "cym_nv2_for_eng:S0106L02B01",
+          "text": "I still want to practise for a while",
+          "audioId": "e6233a1f-ccde-431e-8030-74382c5e977d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0112L02U11",
+          "rowId": "cym_nv2_for_eng:S0112L02U11",
+          "text": "you need to practise speaking more",
+          "audioId": "0e484814-24fe-4f7c-844b-e542745a3078"
+        },
+        {
+          "kind": "seed",
+          "ref": "S0116",
+          "rowId": "66351f08-18c2-4218-892e-db53ff2c3e46",
+          "text": "everyone needs to practise sometimes",
+          "audioId": "b7056995-77ee-4410-86d4-8dff86a736a2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0116L01B01",
+          "rowId": "cym_nv2_for_eng:S0116L01B01",
+          "text": "I still need to practise sometimes",
+          "audioId": "e355f5e8-854d-4e5f-b7b4-f7bb34bd85ac"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0123L04B04",
+          "rowId": "cym_nv2_for_eng:S0123L04B04",
+          "text": "I’d like to practise speaking Welsh if you’re ready to help",
+          "audioId": "efab574f-c48c-4bc1-96b8-1ede97562b11"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0124L01U02",
+          "rowId": "cym_nv2_for_eng:S0124L01U02",
+          "text": "are you ready to practise speaking?",
+          "audioId": "f0c5e74c-3029-47e8-919a-3ff0a90ae5de"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0127L01U03",
+          "rowId": "cym_nv2_for_eng:S0127L01U03",
+          "text": "it’s important to practise speaking",
+          "audioId": "c162fd43-72e6-4ae6-8448-7498f2467533"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0135L01U27",
+          "rowId": "cym_nv2_for_eng:S0135L01U27",
+          "text": "do you need to practise?",
+          "audioId": "48701ae1-9d00-4486-9ac7-4b020006d582"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0135L01U05",
+          "rowId": "cym_nv2_for_eng:S0135L01U05",
+          "text": "I still must practise speaking",
+          "audioId": "d1f05d87-d68b-4d0f-b9d8-9fa7b441dd2b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0190L03B01",
+          "rowId": "cym_nv2_for_eng:S0190L03B01",
+          "text": "we’d like to find a better way to practise",
+          "audioId": "a4706752-3e85-4e86-ba6f-663eae38bf5f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0214L03U06",
+          "rowId": "cym_nv2_for_eng:S0214L03U06",
+          "text": "when did you start to practise speaking?",
+          "audioId": "9b6b8e77-f7ad-4065-bf12-180d7aee96f7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0214L03U05",
+          "rowId": "cym_nv2_for_eng:S0214L03U05",
+          "text": "I’ve got a chance to practise, and I enjoy that",
+          "audioId": "e3e190e5-163b-4469-8dcf-6e33cf51557b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0221L01B06",
+          "rowId": "cym_nv2_for_eng:S0221L01B06",
+          "text": "you know that I’m always ready to practise",
+          "audioId": "0380add5-ff54-403f-97a4-a4195f1f97c6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0261L01B06",
+          "rowId": "cym_nv2_for_eng:S0261L01B06",
+          "text": "let me practise remembering what her name is",
+          "audioId": "16143e4b-1424-4ec5-8489-2f0bcba66961"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0262L04B05",
+          "rowId": "cym_nv2_for_eng:S0262L04B05",
+          "text": "that we can’t practise",
+          "audioId": "8ed6b0fa-8e00-4248-9537-37ec3cb9df01"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0262L04B06",
+          "rowId": "cym_nv2_for_eng:S0262L04B06",
+          "text": "that we can’t practise speaking",
+          "audioId": "84eda0ea-5079-44cc-aa5f-925249f4f191"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0262L04B02",
+          "rowId": "cym_nv2_for_eng:S0262L04B02",
+          "text": "that doesn’t mean we can’t practise",
+          "audioId": "9ab3da1c-53b4-4e7b-97ff-4806a95400b5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0268L02B05",
+          "rowId": "cym_nv2_for_eng:S0268L02B05",
+          "text": "there are many reasons for her to practise since the holidays",
+          "audioId": "a64f752b-ebd3-4cd2-86d7-aea5376d329f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0284L05B05",
+          "rowId": "cym_nv2_for_eng:S0284L05B05",
+          "text": "instead of practising speaking",
+          "audioId": "2aa65e51-f0f6-4a65-9b5e-45d93e53c0a3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0284L05B06",
+          "rowId": "cym_nv2_for_eng:S0284L05B06",
+          "text": "instead of practising speaking Welsh",
+          "audioId": "67ee9567-b9a8-4a09-8ba7-66a98a810c87"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0284L05B04",
+          "rowId": "cym_nv2_for_eng:S0284L05B04",
+          "text": "instead of practising",
+          "audioId": "f611ab3f-ee81-4074-bc56-4bed20412c52"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0287L01B06",
+          "rowId": "cym_nv2_for_eng:S0287L01B06",
+          "text": "I used to speak instead of practising",
+          "audioId": "509d9b1d-a5cb-4070-9b75-782aeafe5007"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S0303L03B07",
+          "rowId": "cym_nv2_for_eng:S0303L03B07",
+          "text": "so I can practise speaking",
+          "audioId": "183e318a-f9e9-43c3-81c8-abf9ce089350"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1003L03B03",
+          "rowId": "cym_nv2_for_eng:S1003L03B03",
+          "text": "to practise as often as possible now",
+          "audioId": "b7b5846f-fa87-45d0-a4bd-501e2fd5d746"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1003L03U05",
+          "rowId": "cym_nv2_for_eng:S1003L03U05",
+          "text": "I must practise speaking as often as possible tonight",
+          "audioId": "0e75863d-5adb-4a8f-9725-69f82b7a480f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1003L03U02",
+          "rowId": "cym_nv2_for_eng:S1003L03U02",
+          "text": "I'm trying to practise as often as possible because I want to improve",
+          "audioId": "91774b96-afe9-4271-9e46-21fd15e19b8d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1003L03U04",
+          "rowId": "cym_nv2_for_eng:S1003L03U04",
+          "text": "thank you, I'm going to practise as often as possible",
+          "audioId": "99fd9b31-e10d-495c-8b55-cee7dabdc89a"
+        },
+        {
+          "kind": "seed",
+          "ref": "S1005",
+          "rowId": "1c120019-10d3-4e69-8b02-16617dc23eca",
+          "text": "I'm going to practise speaking with someone else",
+          "audioId": "cd2201a2-dffa-41cd-87e3-97a1f86eba0f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1007L02B03",
+          "rowId": "cym_nv2_for_eng:S1007L02B03",
+          "text": "to practise as hard as I can",
+          "audioId": "78e390b4-83df-4dda-a370-47018195eaf2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1007L02U01",
+          "rowId": "cym_nv2_for_eng:S1007L02U01",
+          "text": "I’m going to practise speaking as hard as I can tonight",
+          "audioId": "5879fd88-d8dd-4d0a-abff-6e6c91ee32dc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1007L02U07",
+          "rowId": "cym_nv2_for_eng:S1007L02U07",
+          "text": "I’d better practise as hard as I can tomorrow",
+          "audioId": "44a136cf-0243-479b-a2c4-d378286ed6cf"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1007L02U03",
+          "rowId": "cym_nv2_for_eng:S1007L02U03",
+          "text": "I must practise as hard as I can",
+          "audioId": "ebb41812-c8da-4a9e-ba71-7641e3348315"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1009L01U06",
+          "rowId": "cym_nv2_for_eng:S1009L01U06",
+          "text": "I still want to practise speaking a little Welsh",
+          "audioId": "2bc10c8f-ff73-431a-8757-f4ac82c0f6ae"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1011L01U03",
+          "rowId": "cym_nv2_for_eng:S1011L01U03",
+          "text": "I think I’d like to be able to practise speaking tomorrow",
+          "audioId": "9e96dc01-f76e-43d8-a3c9-2c3cf9112a68"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1011L01U05",
+          "rowId": "cym_nv2_for_eng:S1011L01U05",
+          "text": "I’m going to practise today because I’d like to be able to speak in Welsh",
+          "audioId": "bc87307e-d1e5-4d99-9178-d1a5653a7145"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1011L03U07",
+          "rowId": "cym_nv2_for_eng:S1011L03U07",
+          "text": "I must practise speaking after you finish",
+          "audioId": "656e5ac7-88b2-4be7-869e-bff98484a00e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1014L03B03",
+          "rowId": "cym_nv2_for_eng:S1014L03B03",
+          "text": "I want to practise all day",
+          "audioId": "fe36847a-da07-48c8-8a13-1e7e2d2c85e0"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1014L03U01",
+          "rowId": "cym_nv2_for_eng:S1014L03U01",
+          "text": "I’m going to practise speaking all day tomorrow",
+          "audioId": "da44d764-56ee-4311-a40a-c08ceca44ee2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1014L03U05",
+          "rowId": "cym_nv2_for_eng:S1014L03U05",
+          "text": "I’ve been learning all day but I still need to practise",
+          "audioId": "18229dde-ceb6-4bef-bcea-86fcd790afaa"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1014L03U06",
+          "rowId": "cym_nv2_for_eng:S1014L03U06",
+          "text": "she wants to practise all day",
+          "audioId": "2cc30220-9ef6-405a-9da1-f3b6eea57237"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1018L01U04",
+          "rowId": "cym_nv2_for_eng:S1018L01U04",
+          "text": "she wants to relax but we want to practise speaking",
+          "audioId": "d6441b25-36f9-433f-af30-1c6900ebcf2b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1023L03U07",
+          "rowId": "cym_nv2_for_eng:S1023L03U07",
+          "text": "thank you, I’m going to practise speaking soon",
+          "audioId": "dd0daa98-12b6-4ab2-9192-2a71ad85b9af"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1024L02U03",
+          "rowId": "cym_nv2_for_eng:S1024L02U03",
+          "text": "she wants to remember easily but she doesn’t like to practise",
+          "audioId": "071b1f83-1b3a-4419-b6ca-d2d79d9856dd"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1024L01U07",
+          "rowId": "cym_nv2_for_eng:S1024L01U07",
+          "text": "I’m not going to practise speaking all day",
+          "audioId": "f67b82ba-5ada-4b72-8288-cf305a71aaac"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1025L01B03",
+          "rowId": "cym_nv2_for_eng:S1025L01B03",
+          "text": "to practise before I have to speak",
+          "audioId": "d4395e15-eabf-49ff-a237-d56b6159fed5"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1025L01U05",
+          "rowId": "cym_nv2_for_eng:S1025L01U05",
+          "text": "it's important to practise speaking before I have to explain",
+          "audioId": "8b9e86f3-b22d-4392-a80d-525760359792"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1028L01U02",
+          "rowId": "cym_nv2_for_eng:S1028L01U02",
+          "text": "it’s useful to practise speaking with you",
+          "audioId": "5489204a-4546-455c-bf00-eeccd0360fcc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1028L02B04",
+          "rowId": "cym_nv2_for_eng:S1028L02B04",
+          "text": "it’s useful to practise as soon as you can",
+          "audioId": "0aeac631-fcd3-4e53-a9af-7d441eeadb62"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1028L02U03",
+          "rowId": "cym_nv2_for_eng:S1028L02U03",
+          "text": "it’s useful to practise speaking as soon as you can",
+          "audioId": "6147968f-2c15-42cb-a63c-f423fbb764db"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1029L02B04",
+          "rowId": "cym_nv2_for_eng:S1029L02B04",
+          "text": "I’m going to practise speaking better",
+          "audioId": "02b65502-8b10-426e-b74d-4f7209bbf398"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1029L02U07",
+          "rowId": "cym_nv2_for_eng:S1029L02U07",
+          "text": "thank you, I’m going to practise speaking better soon",
+          "audioId": "c86d64f7-5e1e-41ec-ba1f-3d1a1d2d1576"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1034L04U03",
+          "rowId": "cym_nv2_for_eng:S1034L04U03",
+          "text": "other people are here but I want to practise speaking",
+          "audioId": "c16228db-1c49-419e-834a-e66ae743ea61"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1037L01B01",
+          "rowId": "cym_nv2_for_eng:S1037L01B01",
+          "text": "I started to practise",
+          "audioId": "2bfbe25f-6e8d-462e-8590-aa8af4a78a98"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1037L01U01",
+          "rowId": "cym_nv2_for_eng:S1037L01U01",
+          "text": "I started to practise speaking last weekend",
+          "audioId": "daaa1e1a-081e-46ea-b38e-000511965dd9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1037L01U07",
+          "rowId": "cym_nv2_for_eng:S1037L01U07",
+          "text": "I started to improve but I still need to practise",
+          "audioId": "d211f66c-189b-4944-9ab4-e97d21126d96"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1037L03U04",
+          "rowId": "cym_nv2_for_eng:S1037L03U04",
+          "text": "last month I was trying to practise",
+          "audioId": "47280e38-b18d-4584-af21-a7f8b989cb46"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1051L02U06",
+          "rowId": "cym_nv2_for_eng:S1051L02U06",
+          "text": "she wants to practise things like this as often as possible",
+          "audioId": "17e664a2-ae27-4710-9aad-ff408d913e7d"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1056L01B04",
+          "rowId": "cym_nv2_for_eng:S1056L01B04",
+          "text": "I’m trying to practise speaking so I can remember everything",
+          "audioId": "2c4e1b64-b1a6-4efb-aae8-152013019700"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1056L01U07",
+          "rowId": "cym_nv2_for_eng:S1056L01U07",
+          "text": "I want to practise speaking as often as possible so I can remember everything",
+          "audioId": "649d2a84-a4ea-422c-bb63-94aa969d31e7"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1056L01U04",
+          "rowId": "cym_nv2_for_eng:S1056L01U04",
+          "text": "I must practise speaking so I can remember everything",
+          "audioId": "56324d78-b9b3-4486-8ed4-ef9fbecd7036"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1056L01U05",
+          "rowId": "cym_nv2_for_eng:S1056L01U05",
+          "text": "thank you, I’m going to practise so I can remember",
+          "audioId": "ff6d14f4-a01d-4e25-b4a6-2f1fb6c2c9f1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1056L04U06",
+          "rowId": "cym_nv2_for_eng:S1056L04U06",
+          "text": "I need to practise a few words",
+          "audioId": "4fd5b235-26a2-4deb-8ae2-4da1f80574e8"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1059L03U01",
+          "rowId": "cym_nv2_for_eng:S1059L03U01",
+          "text": "next week I’m going to practise",
+          "audioId": "ff76891d-43c0-489a-8a01-fb9cea896ace"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1062L04U06",
+          "rowId": "cym_nv2_for_eng:S1062L04U06",
+          "text": "I’m trying to practise at the same time because I want to improve",
+          "audioId": "78657c4b-cc55-4b72-84c3-c8bc53b1f720"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1064L05U01",
+          "rowId": "cym_nv2_for_eng:S1064L05U01",
+          "text": "it is fun to practise speaking now",
+          "audioId": "37b67df1-0184-4048-9f16-2a0a0815d38f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1099L01U04",
+          "rowId": "cym_nv2_for_eng:S1099L01U04",
+          "text": "you should practise speaking as often as possible",
+          "audioId": "f1c11b63-3963-402e-a73d-8db2fcd97031"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02B04",
+          "rowId": "cym_nv2_for_eng:S1101L02B04",
+          "text": "she wants to practise this language today",
+          "audioId": "7d2aa4c6-9a8a-4a69-85ea-e599a7e50921"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02B03",
+          "rowId": "cym_nv2_for_eng:S1101L02B03",
+          "text": "I need to practise this language",
+          "audioId": "b593b0e6-21eb-4366-b2e2-d4a9a79d2016"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02U05",
+          "rowId": "cym_nv2_for_eng:S1101L02U05",
+          "text": "why practise this language now?",
+          "audioId": "119ad520-37da-469d-bbb4-c2756adfaabc"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02U07",
+          "rowId": "cym_nv2_for_eng:S1101L02U07",
+          "text": "we want to practise this language next week",
+          "audioId": "1e7b979f-7e43-4bb6-aa51-b21f6cd53d0b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02U02",
+          "rowId": "cym_nv2_for_eng:S1101L02U02",
+          "text": "I can’t practise this language tonight",
+          "audioId": "4e274a90-652b-460e-b878-9b9d2876403f"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02U06",
+          "rowId": "cym_nv2_for_eng:S1101L02U06",
+          "text": "I’m trying to practise this language as often as possible",
+          "audioId": "3c48b43a-843e-42af-8c5e-cb524f535774"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02U08",
+          "rowId": "cym_nv2_for_eng:S1101L02U08",
+          "text": "I’m tired but I want to practise this language",
+          "audioId": "f17b6a1b-9168-4281-bf84-9e9fa7a41a48"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02U01",
+          "rowId": "cym_nv2_for_eng:S1101L02U01",
+          "text": "thank you, I want to practise this language now",
+          "audioId": "31c99699-5dc0-410c-88e4-13179d889bc1"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02U03",
+          "rowId": "cym_nv2_for_eng:S1101L02U03",
+          "text": "I’m not sure if I need to practise this language",
+          "audioId": "1625614d-e0b2-4467-8720-ca8cf1ac4b8e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1101L02U04",
+          "rowId": "cym_nv2_for_eng:S1101L02U04",
+          "text": "I’m going to practise this language after you finish",
+          "audioId": "554f2c60-89b6-4464-ad98-f6bb6318b642"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1102L01U03",
+          "rowId": "cym_nv2_for_eng:S1102L01U03",
+          "text": "we’re trying to practise speaking as often as possible",
+          "audioId": "bfafef8b-85dc-4eef-b867-f03f61c3680a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1106L01B03",
+          "rowId": "cym_nv2_for_eng:S1106L01B03",
+          "text": "but we just need to practise",
+          "audioId": "3f4f8d99-99d5-42bb-85a3-8fd3e37c318a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1106L01U07",
+          "rowId": "cym_nv2_for_eng:S1106L01U07",
+          "text": "we just need to practise speaking as often as possible",
+          "audioId": "44599053-468e-4164-804d-a5ddd06270e2"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1108L01B04",
+          "rowId": "cym_nv2_for_eng:S1108L01B04",
+          "text": "I’m going to practise in the middle of the night",
+          "audioId": "8262e09e-5955-4a34-8ee4-9d6294443c48"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1108L01U05",
+          "rowId": "cym_nv2_for_eng:S1108L01U05",
+          "text": "I’m not sure if I want to practise in the middle of the night",
+          "audioId": "37af1a79-3a67-4fb1-bffe-4cb5b05570d3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1109L01B01",
+          "rowId": "cym_nv2_for_eng:S1109L01B01",
+          "text": "we must practise",
+          "audioId": "d27da95a-9efc-4624-ad1e-c0826d8ae223"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1109L01U05",
+          "rowId": "cym_nv2_for_eng:S1109L01U05",
+          "text": "we must practise speaking as often as possible",
+          "audioId": "e77739c1-ccb4-4d37-ac4c-471b2cafed44"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1117L06B03",
+          "rowId": "cym_nv2_for_eng:S1117L06B03",
+          "text": "to practise speaking to each other now",
+          "audioId": "cb8c9ef9-e88e-4c8d-b724-dedfa49e80b9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1117L06U01",
+          "rowId": "cym_nv2_for_eng:S1117L06U01",
+          "text": "we must practise speaking to each other",
+          "audioId": "5187a669-3c5a-4baf-920a-a246def0829e"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1117L06U02",
+          "rowId": "cym_nv2_for_eng:S1117L06U02",
+          "text": "we just need to practise speaking to each other",
+          "audioId": "5adc0709-4ea5-4952-997f-1a846b964590"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1117L06U04",
+          "rowId": "cym_nv2_for_eng:S1117L06U04",
+          "text": "we’re trying to practise speaking to each other as often as possible",
+          "audioId": "c1174e6a-46b6-4fd2-b4ba-9800e9f9e932"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1117L06U03",
+          "rowId": "cym_nv2_for_eng:S1117L06U03",
+          "text": "we didn’t want to practise speaking to each other in Welsh",
+          "audioId": "67ca6610-0bcc-48d3-bce7-e386b22a1907"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1117L06U05",
+          "rowId": "cym_nv2_for_eng:S1117L06U05",
+          "text": "we want to practise speaking to each other after we finish",
+          "audioId": "76f6903e-7753-46df-94e5-d2c8c0db46a3"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1122L03U05",
+          "rowId": "cym_nv2_for_eng:S1122L03U05",
+          "text": "I’m excited about this language because I want to practise speaking",
+          "audioId": "ae7191a3-6d39-41f9-949b-f446a70d410a"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1137L01U02",
+          "rowId": "cym_nv2_for_eng:S1137L01U02",
+          "text": "he doesn’t want to stop because it’s more important to practise tonight",
+          "audioId": "fd10082c-d5c8-459c-9122-b5666f8416a6"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1137L01U01",
+          "rowId": "cym_nv2_for_eng:S1137L01U01",
+          "text": "of course, it’s more important to practise speaking as often as possible",
+          "audioId": "5a579ac6-c6a1-4617-9aa6-f9548f342e74"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1144L01U04",
+          "rowId": "cym_nv2_for_eng:S1144L01U04",
+          "text": "I woke earlier because I wanted to practise",
+          "audioId": "3bf61da2-50dd-4189-be7a-12505043800b"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1157L01U06",
+          "rowId": "cym_nv2_for_eng:S1157L01U06",
+          "text": "I won’t be able to practise speaking next week",
+          "audioId": "8f6e948d-f08e-4857-9e18-fe882674eedb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1158L01U07",
+          "rowId": "cym_nv2_for_eng:S1158L01U07",
+          "text": "let’s practise speaking this afternoon",
+          "audioId": "afe22cc1-e1db-4076-995e-327e642360fb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1167L02U07",
+          "rowId": "cym_nv2_for_eng:S1167L02U07",
+          "text": "we must practise speaking tomorrow afternoon",
+          "audioId": "e40676a5-944d-4abd-bd41-dd50857bc1bb"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1168L01U01",
+          "rowId": "cym_nv2_for_eng:S1168L01U01",
+          "text": "I need to practise and then I want to relax",
+          "audioId": "4d467035-2b45-4753-9574-08ea88a7c9d9"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1176L03B03",
+          "rowId": "cym_nv2_for_eng:S1176L03B03",
+          "text": "to practise speaking next year",
+          "audioId": "fe53dd8c-017c-4fca-95e8-e0725d098775"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1176L03U03",
+          "rowId": "cym_nv2_for_eng:S1176L03U03",
+          "text": "I’m going to practise speaking next year and then I’d like to relax",
+          "audioId": "3b60a59f-cd50-46a6-8bee-35582850ad75"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1178L02U02",
+          "rowId": "cym_nv2_for_eng:S1178L02U02",
+          "text": "although I want to stop I’m going to practise tonight",
+          "audioId": "ecc8e64f-c81b-49be-8f74-9a611927423c"
+        },
+        {
+          "kind": "seed",
+          "ref": "S1206",
+          "rowId": "ae2eec26-0600-4ecb-8151-1e2b770b25ba",
+          "text": "I enjoy the chance to practise speaking with you",
+          "audioId": "35ae2889-4c43-4545-8984-673f3e67aed6"
+        },
+        {
+          "kind": "seed",
+          "ref": "S1228",
+          "rowId": "735d3ff5-6147-4dbd-819e-b0a5067e32fc",
+          "text": "that man has just started to practise speaking",
+          "audioId": "a45a57f4-d040-4789-a570-1fbe0068bced"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1497L02U04",
+          "rowId": "cym_nv2_for_eng:S1497L02U04",
+          "text": "as though you need to practise more",
+          "audioId": "44bc0a63-32f1-4658-bd07-9d83001b87ba"
+        },
+        {
+          "kind": "phrase",
+          "ref": "cym_nv2_for_eng:S1497L02U03",
+          "rowId": "cym_nv2_for_eng:S1497L02U03",
+          "text": "as though you need to practise",
+          "audioId": "5465cb23-ba89-4acc-83d4-f212491bd515"
+        }
+      ]
+    }
+  }
+}
