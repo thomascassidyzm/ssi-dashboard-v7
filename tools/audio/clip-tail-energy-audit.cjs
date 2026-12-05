@@ -66,7 +66,12 @@ async function main(args) {
   // A killed append may leave a partial final line: discard only that incomplete line.
   let saved = fs.existsSync(checkpoint) ? fs.readFileSync(checkpoint, 'utf8') : '';
   if (saved && !saved.endsWith('\n')) { saved = saved.slice(0, saved.lastIndexOf('\n') + 1); fs.writeFileSync(checkpoint, saved); }
-  const results = saved.trim() ? saved.trim().split('\n').map(s => JSON.parse(s)) : [];
+  let results = saved.trim() ? saved.trim().split('\n').map(s => JSON.parse(s)) : [];
+  if (args.includes('--retry-errors')) {
+    fs.appendFileSync(path.join(dir, 'previous-errors.jsonl'), results.filter(r => r.error).map(r => JSON.stringify(r) + '\n').join(''));
+    results = results.filter(r => !r.error);
+    fs.writeFileSync(checkpoint, results.map(r => JSON.stringify(r) + '\n').join(''));
+  }
   if (results.some(r => r.measurement && r.measurement.thresholds && r.measurement.thresholds.version !== END_ENERGY.version)) throw new Error('detector version changed; use a new run name');
   const done = new Set(results.map(r => r.s3_key));
   const todo = manifest.rows.filter(r => !done.has(r.s3_key));
@@ -92,7 +97,20 @@ async function main(args) {
       const file = path.join(dir, row.id + '.mp3');
       const result = { ...row, at: new Date().toISOString() };
       try {
-        const response = await fetch(`${base}/api/production/audio/${row.id}/stream`, { signal: AbortSignal.timeout(30000) });
+        let response;
+        // A service restart is not thousands of missing recordings. Back off
+        // on transport/5xx failures; real missing/moved objects remain gaps.
+        for (let attempt = 0; attempt < 8; attempt++) {
+          try {
+            response = await fetch(`${base}/api/production/audio/${row.id}/stream`, { signal: AbortSignal.timeout(30000) });
+            if (response.status < 500) break;
+            await response.body?.cancel();
+            throw new Error(`stream HTTP ${response.status}`);
+          } catch (e) {
+            if (attempt === 7) throw e;
+            await new Promise(resolve => setTimeout(resolve, Math.min(30000, 1000 * 2 ** attempt)));
+          }
+        }
         if (!response.ok) throw new Error(`stream HTTP ${response.status}`);
         // Signed redirect identifies the object actually measured; never label moved bytes as the QA object.
         const servedPath = decodeURIComponent(new URL(response.url).pathname);

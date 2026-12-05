@@ -7133,6 +7133,16 @@ app.get('/api/audio/trial/:id', async (req, res) => {
   } catch (e) { res.status(503).json({ ok: false, error: e.message }) }
 })
 
+// A replacement can be heard before its course pointer moves (cs #214).
+app.get('/api/audio/render-candidate/:id', async (req, res) => {
+  try {
+    const r = await fetch(`${process.env.PHASE8_URL || 'http://localhost:3465'}/render-candidate/${encodeURIComponent(req.params.id)}`)
+    if (!r.ok) return res.status(r.status).json({ ok: false, error: 'replacement candidate not available' })
+    res.set('Content-Type', 'audio/mpeg'); res.set('Cache-Control', 'no-store')
+    res.send(Buffer.from(await r.arrayBuffer()))
+  } catch (e) { res.status(503).json({ ok: false, error: e.message }) }
+})
+
 // THE IN-TRAY of the same chain (job #703, Tom 2026-09-29): a human recording is added
 // to the library as a NAMED voice — artist, language/dialect, gender, text — through the
 // booth's own take path, then indexed (services/shared/audio-intake-entry.cjs).

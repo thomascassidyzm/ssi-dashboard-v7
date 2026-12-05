@@ -1938,6 +1938,7 @@ async function masterAudio(audioBuffer, ttsText, opts = {}) {
   const tempDir = await fs.mkdtemp(path.join(os.tmpdir(), 'audio-master-'))
   const rawPath = path.join(tempDir, 'raw.mp3')
   const masteredPath = path.join(tempDir, 'mastered.mp3')
+  let retainTemp = false
 
   try {
     // Write raw audio to temp file
@@ -2048,6 +2049,19 @@ async function masterAudio(audioBuffer, ttsText, opts = {}) {
     // Read mastered audio back
     const masteredBuffer = await fs.readFile(masteredPath)
 
+    // cs #214: the calibrated EOF check is a render gate for Tom-006. A failed
+    // take's unchanged provider bytes and exact trim decision survive cleanup.
+    const tailEnergy = require('../shared/audio-tail-energy.cjs')
+    let endEnergy
+    try {
+      endEnergy = await tailEnergy.checkMaster({ rawPath, masteredPath, text: ttsText, voiceId: opts.tailEnergyVoice, eosTail, leadIn, loudness })
+    } catch (e) {
+      if (e instanceof tailEnergy.TailEnergyError) throw e
+      // A failure to retain evidence must not erase the only provider input.
+      retainTemp = true
+      throw new tailEnergy.TailEnergyError('TAIL_EVIDENCE_WRITE_FAILED', `failed to retain tail evidence: ${e.message}; scratch retained at ${tempDir}`, tempDir)
+    }
+
     logger.debug(`Mastered audio: ${durationMs}ms, ${masteredBuffer.length} bytes`)
 
     // THE MEASUREMENT IS NO LONGER THROWN AWAY (Tom 2026-08-24). The loudness
@@ -2082,12 +2096,14 @@ async function masterAudio(audioBuffer, ttsText, opts = {}) {
         reason: loudness.reason,
       },
       loudnessVerdict,
+      endEnergy,
+      eosTail,
       // What the lead-in pad did, when one was asked for (cs #220·AO): a caller holding word timings shifts them by addedMs.
       leadIn: leadIn ? { leadMs: leadIn.leadMs, addedMs: leadIn.addedMs } : null,
     }
   } finally {
     // Cleanup temp directory
-    await fs.remove(tempDir)
+    if (!retainTemp) await fs.remove(tempDir)
   }
 }
 
@@ -5954,20 +5970,30 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         return data
       },
       // Make before break: new object uploaded and HEADed alive BEFORE the row points at it; the old object is retained.
-      replace: async ({ replaceAudioId, courseCode, text, spokenText, language, voiceId, s3Key, audioBuffer, wordBoundaries, wordTimings, requestedBy, purpose, spokenVerdict }) => {
+      replace: async ({ replaceAudioId, courseCode, role, text, spokenText, language, voiceId, s3Key, audioBuffer, wordBoundaries, wordTimings, requestedBy, purpose, spokenVerdict, prepareReplacement, expectedS3Key }) => {
         trialMode.assertNotTrial(replaceAudioId, s3Key)
-        let newKey = s3Key, durationMs = null
+        let newKey = s3Key, durationMs = null, mastered = null
         const said = spokenText || text
         if (!newKey) {
           // A re-record starts like its neighbours (cs #220·AO): padded up to the house lead-in, its timings moved with it.
           const m = await masterAudio(audioBuffer, said, { ...(await voiceConfigService.masteringOptsFor(voiceId)), leadInMs: audioProcessor.RERECORD_LEAD_IN_MS })
+          mastered = m
           if (m.leadIn && m.leadIn.addedMs) wordTimings = shiftWordTimings(wordTimings, m.leadIn.addedMs / 1000)
           durationMs = m.durationMs
           newKey = `mastered/${uuidv4().toUpperCase()}.mp3`
           await s3.send(new PutObjectCommand({ Bucket: S3_BUCKET, Key: newKey, Body: m.buffer, ContentType: 'audio/mpeg', CacheControl: AUDIO_CACHE_CONTROL }))
         }
+        if (prepareReplacement) {
+          const candidates = require('../shared/render-candidate.cjs')
+          const fields = { replaceAudioId, courseCode, role, text, requestedBy, purpose }
+          const candidate = { ...fields, id: candidates.idFor(fields, expectedS3Key), at: new Date().toISOString(),
+            previousS3Key: expectedS3Key, s3Key: newKey, durationMs, voiceId, wordBoundaries, wordTimings, spokenVerdict,
+            endEnergy: mastered && mastered.endEnergy, eosTail: mastered && mastered.eosTail }
+          await candidates.save(candidate, mastered.buffer)
+          return candidates.receipt(candidate)
+        }
         const out = await swapClipInPlace({
-          supabase, audioId: replaceAudioId, newS3Key: newKey, durationMs,
+          supabase, audioId: replaceAudioId, newS3Key: newKey, durationMs, expectedS3Key,
           patch: rerecordPatch({ voiceId, wordBoundaries, wordTimings }),
           source: 'audio-render-rerecord', acceptedBy: `${requestedBy} via /api/audio/render`, reason: purpose,
           verifyObject: async (k) => { try { await s3.send(new HeadObjectCommand({ Bucket: S3_BUCKET, Key: k })); return true } catch { return false } },
@@ -5982,6 +6008,34 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         }
         // clip_index points at the row by audio_id, and the id never moves — nothing to re-index.
         return { audioId: replaceAudioId, s3Key: newKey, durationMs, revision: out.revision }
+      },
+      preparedReplacement: async (req, row) => {
+        if (req.text !== row.text) throw new RenderRequestError('prepared replacement must keep the stored words', 409, 'CANDIDATE_TEXT_MISMATCH')
+        const candidates = require('../shared/render-candidate.cjs')
+        const candidate = await candidates.read(candidates.idFor(req, row.s3_key))
+        if (!candidate) return null
+        candidates.assertMatches(candidate, req)
+        return candidates.receipt(candidate)
+      },
+      acceptReplacement: async (req, row) => {
+        const candidates = require('../shared/render-candidate.cjs')
+        const candidate = await candidates.read(req.acceptReplacement)
+        candidates.assertMatches(candidate, req)
+        if (row.s3_key !== candidate.previousS3Key && row.s3_key !== candidate.s3Key) throw new RenderRequestError('clip moved since this candidate was prepared', 409, 'CANDIDATE_STALE')
+        if (req.dryRun) return { ok: true, dryRun: true, source: 'would-accept-replacement', charsSpent: 0, wouldSpendChars: 0, candidateId: candidate.id, audioId: row.id }
+        if (row.s3_key === candidate.s3Key) {
+          const last = await deps.lastRerecord(row.id)
+          return { ok: true, source: 'already-rerecorded', audioId: row.id, s3Key: row.s3_key, revision: last && last.revision, charsSpent: 0 }
+        }
+        // Verify the uploaded bytes, not just their existence, before the CAS.
+        const object = await s3.send(new GetObjectCommand({ Bucket: S3_BUCKET, Key: candidate.s3Key }))
+        const objectBytes = Buffer.from(await object.Body.transformToByteArray())
+        if (!objectBytes.equals(await candidates.bytes(candidate.id))) throw new RenderRequestError('candidate object changed since measurement', 409, 'CANDIDATE_BYTES_CHANGED')
+        const out = await swapClipInPlace({ supabase, audioId: row.id, newS3Key: candidate.s3Key, expectedS3Key: candidate.previousS3Key,
+          durationMs: candidate.durationMs, patch: rerecordPatch(candidate), source: 'audio-render-rerecord',
+          acceptedBy: `${req.requestedBy} via /api/audio/render`, reason: req.purpose, logger })
+        return { ok: true, source: 'replacement-accepted', audioId: row.id, s3Key: candidate.s3Key, revision: out.revision,
+          durationMs: candidate.durationMs, charsSpent: 0, candidateId: candidate.id, endEnergy: candidate.endEnergy }
       },
       // PAD THE TAKE ALREADY SERVED (cs #220·AO): the row's current bytes with the house lead-in put in front. No provider call,
       // nothing paid, the take is kept. Make before break like a re-record: new object uploaded and HEADed, then the row is
@@ -6231,6 +6285,15 @@ app.get('/trial-audio/:id', async (req, res) => {
   } catch (e) { res.status(e.name === 'NoSuchKey' ? 404 : 500).json({ ok: false, error: e.message }) }
 })
 
+app.get('/render-candidate/:id', async (req, res) => {
+  try {
+    const candidates = require('../shared/render-candidate.cjs')
+    if (!await candidates.read(req.params.id)) return res.status(404).json({ ok: false, code: 'NO_CANDIDATE' })
+    res.set('Content-Type', 'audio/mpeg'); res.set('Cache-Control', 'no-store')
+    res.send(await candidates.bytes(req.params.id))
+  } catch (e) { res.status(e.status || 500).json({ ok: false, code: e.code, error: e.message }) }
+})
+
 // RATE CAP ON THIS PORT TOO (job #706): production-api's POST /api/audio/render is capped (#699), but this
 // port is reachable directly on loopback and one committed tool posted here — so the same limiter
 // (services/shared/agent-rate-cap.cjs, one instance per process) guards it. Identity: x-agent-id /
@@ -6265,6 +6328,8 @@ app.post('/render', async (req, res) => {
     res.json(out)
   } catch (error) {
     if (error instanceof RenderRequestError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, ...(error.waitingOn ? { waitingOn: error.waitingOn } : {}), ...(error.expected ? { expected: error.expected } : {}), ...(error.existing ? { existing: error.existing } : {}) })
+    if (error instanceof require('../shared/audio-tail-energy.cjs').TailEnergyError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, evidence: error.evidence })
+    if (error && /^(?:BAD_CANDIDATE|NO_CANDIDATE|CANDIDATE_)/.test(error.code || '')) return res.status(error.status || 409).json({ ok: false, code: error.code, error: error.message })
     if (error && error.name === 'TrialRefusal') return res.status(error.status).json({ ok: false, code: error.code, error: error.message })
     if (error && error.code === 'RERECORD_NOT_PERMITTED') return res.status(403).json({ ok: false, code: error.code, error: error.message })
     // APPROVAL_UNVERIFIED (403) is final; APPROVAL_CHECK_UNAVAILABLE (503 + Retry-After) means the surface was down: ask again.

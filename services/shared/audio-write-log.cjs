@@ -30,6 +30,7 @@ async function record(supabase, { service, courseCode, surface, operation, scope
 function renderWroteCourse(req, out) {
   if (!out || out.dryRun || req.dryRun || req.trial || !req.courseCode) return false
   if (out.source === 'already-rerecorded') return false // a repeated re-record answered with the take already made (job #749)
+  if (out.source === 'replacement-prepared') return false // bytes exist, no course pointer has moved
   return !!(out.audioId || out.spliced || out.legoLinked)
 }
 

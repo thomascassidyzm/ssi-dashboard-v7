@@ -115,6 +115,9 @@ function validate(input) {
     // RE-RECORD: replace this course_audio row's bytes in place (same id, next
     // audio_revision). The library is never asked to answer it.
     replaceAudioId: input.replaceAudioId ? String(input.replaceAudioId) : null,
+    // Render and measure first; accept this persisted candidate in a later request.
+    prepareReplacement: input.prepareReplacement === true,
+    acceptReplacement: input.acceptReplacement ? String(input.acceptReplacement) : null,
     // RE-RECORD ONLY (job #749): a deliberate second take of a row this same requester already re-recorded for this same
     // purpose within the day. Without it such a request is answered with the take already made (rerecord's idempotency).
     retake: input.retake === true,
@@ -185,6 +188,8 @@ function validate(input) {
   }
   if (out.job && !/#\d+/.test(out.job)) throw new RenderRequestError('job names the job the way the estate writes it, e.g. "#913"')
   if (out.padLeadIn && (!out.replaceAudioId || out.spokenText || out.retake)) throw new RenderRequestError('padLeadIn pads the take a clip already serves — name replaceAudioId, and no spokenText or retake', 400, 'PAD_LEAD_IN_ALONE')
+  if ((out.prepareReplacement || out.acceptReplacement) && (!out.replaceAudioId || out.padLeadIn || out.trial || out.retake || out.spokenText || out.adoptS3Key || (out.prepareReplacement && out.acceptReplacement))) throw new RenderRequestError('prepared replacement needs replaceAudioId alone; no alternate spoken text, trial, pad or retake', 400, 'BAD_PREPARED_REPLACEMENT')
+  if (out.acceptReplacement && !/^[a-f0-9]{64}$/.test(out.acceptReplacement)) throw new RenderRequestError('invalid replacement candidate id', 400, 'BAD_CANDIDATE')
   if (out.spokenText && !out.replaceAudioId) throw new RenderRequestError('spokenText only applies to a re-record — name replaceAudioId')
   if (out.spokenText && out.spokenText.length > 1000) throw new RenderRequestError('spokenText longer than 1,000 characters — this is one clip, not a script')
   return out
@@ -253,6 +258,21 @@ async function speakerFormOrRefuse(req, where, deps) {
 }
 
 async function renderClip(input, deps) {
+  return require('./render-candidate.cjs').serialise(input, () => renderClipWithTailRetry(input, deps));
+}
+
+async function renderClipWithTailRetry(input, deps) {
+  let charsSpent = 0, retried = false;
+  const counted = { ...deps, speak: async (...args) => {
+    const out = await deps.speak(...args); charsSpent += out.charsSpent || 0; return out;
+  } };
+  const out = await require('./audio-tail-energy.cjs').retryTailOnce(
+    () => renderClipOnce(input, counted), () => { retried = true; }
+  );
+  return retried ? { ...out, charsSpent, tailEnergyRetried: true } : out;
+}
+
+async function renderClipOnce(input, deps) {
   const req = validate(input)
   return chain.run(`render:${req.requestedBy}`, async () => {
     if (req.trial) return trialRender(req, deps)
@@ -491,6 +511,12 @@ async function rerecord(req, deps) {
   if (row.course_code !== req.courseCode) throw new RenderRequestError(`${req.replaceAudioId} belongs to ${row.course_code}, not ${req.courseCode}`, 409, 'WRONG_COURSE')
   if (row.origin === 'human') throw new RenderRequestError(`${req.replaceAudioId} is a human recording — never re-rendered over`, 409, 'HUMAN_CLIP')
   if (req.role !== row.role) throw new RenderRequestError(`${req.replaceAudioId} is a ${row.role} clip, request said ${req.role}`, 409, 'WRONG_ROLE')
+  if (req.acceptReplacement) return deps.acceptReplacement(req, row)
+  if (req.prepareReplacement) {
+    if (!require('./audio-tail-energy.cjs').isTom006(row.voice_id)) throw new RenderRequestError('prepared end-energy replacements are calibrated for Tom-006 only', 400, 'UNCALIBRATED_VOICE')
+    const prepared = await deps.preparedReplacement(req, row)
+    if (prepared) return { ok: true, charsSpent: 0, ...(req.dryRun ? { dryRun: true, wouldSpendChars: 0 } : {}), ...prepared }
+  }
   if (req.voiceId && req.voiceId !== row.voice_id) throw new RenderRequestError(`a re-record keeps the clip's own voice (${row.voice_id}); voiceId ${req.voiceId} differs`, 409, 'VOICE_MISMATCH')
   // PAD, DO NOT RE-RECORD (cs #220·AO): the take is kept; only its lead-in changes. Before gender prep, the door and the
   // provider — none of them is asked, because no words are spoken.
@@ -511,6 +537,7 @@ async function rerecord(req, deps) {
   // re-records) leaves a clip_spoken_text verdict, so no reuse path ever answers the stored text with it. A pronunciation
   // override's respelling is the SAME words and leaves none (shared/clip-spoken-words.cjs spokenVerdictFor).
   const spokenVerdict = spokenWords.spokenVerdictFor({ text: req.text, explicitSpoken: req.spokenText, overrideSpoken })
+  if (req.prepareReplacement && spokenVerdict) throw new RenderRequestError('prepared replacements keep the stored spoken words', 400, 'CANDIDATE_SPOKEN_MISMATCH')
   const said = req.spokenText || overrideSpoken || req.text
   if (said !== req.text && !req.spokenText) req.spokenText = said
   // A RE-RECORD IS IDEMPOTENT (job #749). The door below is told to EXCLUDE the row's current clip (`replacing`), so a
@@ -519,7 +546,7 @@ async function rerecord(req, deps) {
   // render and swap, the caller (#641's runner) re-sent the same ask, and one 5-character word was paid for five times
   // (revisions 2-6) before the spend guard's REPEAT refused it. So when the row's current clip IS the take this requester
   // made for this purpose within the day, answer with it and render nothing. A deliberate new take says retake: true.
-  if (!req.retake && deps.lastRerecord) {
+  if (!req.retake && !req.prepareReplacement && deps.lastRerecord) {
     const last = await deps.lastRerecord(row.id)
     if (sameRerecordAsk(last, row, req)) {
       return { ok: true, source: 'already-rerecorded', charsSpent: 0, ...(req.dryRun ? { dryRun: true, wouldSpendChars: 0 } : {}),
@@ -540,6 +567,7 @@ async function rerecord(req, deps) {
   // voiceBound + replacing: the door can only answer with a same-voice clip other than the one being replaced.
   // forceRerecord: this IS a re-record whatever words are spoken (spokenText) — one named clip is an INDIVIDUAL re-record, always allowed (Tom 2026-10-16); the permission gate is for batch runs.
   const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: true, replacing: [row.id, row.s3_key], forceRerecord: true, individual: true, job: req.job, podLine: !!req.podSentenceId } }
+  if (req.prepareReplacement) cfg.door.skipLibrary = true
   // podLine (job #776): a re-record of a POD line is voiced by the pod's cast for its speaker (deps.resolve checked it against the
   // line, podSentenceId), exactly as a fresh pod render is (podLine above) — never by the course-slot english-known rule. Without
   // it, Charlotte's female pod lines could not be re-recorded at all (Tom 2026-11-08 10:16Z: pods are Tom-006 and Charlotte).
@@ -550,7 +578,7 @@ async function rerecord(req, deps) {
   if (req.dryRun) return { ok: true, source: out.existingClip ? 'library' : 'would-render', dryRun: true, wouldSpendChars: out.wouldSpendChars || 0, charsSpent: 0, ...echo }
   const swapped = out.existingClip
     ? await deps.replace({ ...ident, replaceAudioId: row.id, spokenVerdict, s3Key: out.existingClip.s3_key, wordBoundaries: out.wordBoundaries || null, wordTimings: out.wordTimings || null })   // the row now points at the library clip's bytes, so it takes that clip's timings with it
-    : await deps.replace({ ...ident, replaceAudioId: row.id, spokenVerdict, audioBuffer: out.audioBuffer, wordBoundaries: out.wordBoundaries, wordTimings: out.wordTimings || null })
+    : await deps.replace({ ...ident, replaceAudioId: row.id, expectedS3Key: row.s3_key, spokenVerdict, audioBuffer: out.audioBuffer, wordBoundaries: out.wordBoundaries, wordTimings: out.wordTimings || null })
   return { ok: true, source: out.existingClip ? 'library' : 'rendered', charsSpent: out.charsSpent, ...swapped, ...echo }
 }
 

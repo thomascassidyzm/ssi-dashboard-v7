@@ -278,8 +278,9 @@ async function loadCast() {
 async function masteringOptsFor(voiceId, provider = null) {
   const { voices } = await loadCast();
   const offset = voiceLoudness.loudnessOffsetDb(voices, voiceId, provider);
-  if (!offset) return {};
-  return { targetLufs: voiceLoudness.masteringTargetLufs(offset), loudnessOffsetDb: offset };
+  const tail = require('./shared/audio-tail-energy.cjs').isTom006(voiceId) ? { tailEnergyVoice: voiceId } : {};
+  if (!offset) return tail;
+  return { ...tail, targetLufs: voiceLoudness.masteringTargetLufs(offset), loudnessOffsetDb: offset };
 }
 
 function _clearCastCache() { castCache = { at: 0, roles: [], voices: [], humanRows: [], dialects: new Map() }; }
