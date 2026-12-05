@@ -6022,6 +6022,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         const candidates = require('../shared/render-candidate.cjs')
         const candidate = await candidates.read(req.acceptReplacement)
         candidates.assertMatches(candidate, req)
+        if (row.voice_id !== candidate.voiceId || row.text !== candidate.text) throw new RenderRequestError('clip voice or words changed since this candidate was prepared', 409, 'CANDIDATE_STALE')
         if (row.s3_key !== candidate.previousS3Key && row.s3_key !== candidate.s3Key) throw new RenderRequestError('clip moved since this candidate was prepared', 409, 'CANDIDATE_STALE')
         if (req.dryRun) return { ok: true, dryRun: true, source: 'would-accept-replacement', charsSpent: 0, wouldSpendChars: 0, candidateId: candidate.id, audioId: row.id }
         if (row.s3_key === candidate.s3Key) {

@@ -546,7 +546,7 @@ async function rerecord(req, deps) {
   // render and swap, the caller (#641's runner) re-sent the same ask, and one 5-character word was paid for five times
   // (revisions 2-6) before the spend guard's REPEAT refused it. So when the row's current clip IS the take this requester
   // made for this purpose within the day, answer with it and render nothing. A deliberate new take says retake: true.
-  if (!req.retake && !req.prepareReplacement && deps.lastRerecord) {
+  if (!req.retake && deps.lastRerecord) {
     const last = await deps.lastRerecord(row.id)
     if (sameRerecordAsk(last, row, req)) {
       return { ok: true, source: 'already-rerecorded', charsSpent: 0, ...(req.dryRun ? { dryRun: true, wouldSpendChars: 0 } : {}),
