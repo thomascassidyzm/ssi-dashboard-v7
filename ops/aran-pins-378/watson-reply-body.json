@@ -1,0 +1,5 @@
+{
+  "toWatson": "Aran",
+  "thread": "ww-0cd7dd69",
+  "text": "cs #378·AP: Applied the exact nine audio.update operations committed in Popty main 12685ab74 by #375·AP, via the admin:all signing key, after a successful transactional dry run. Event 7b1dd6de-3fcb-4e62-a76a-43052b3c1c06; all nine changed, only rerecord_wanted changed, existing clips remain serving. Read-back dry run shows all nine pinned grants persisted and zero further changes. GAP: the requested top-of-booth result is false. At https://popty.app/r/human_aran_cym_n the live booth shows Pod 1 with 2 left and SENEDD with 7 left; Record these first still contains the six pre-existing lines (plus 28 on the separate v2 card). Fresh API queue confirms these nine remain kind pod, not pinned. The existing pod deduplication branch appears to consume their wants before pin_top handling. This job applied the commissioned payload; it has not changed or deployed queue code."
+}

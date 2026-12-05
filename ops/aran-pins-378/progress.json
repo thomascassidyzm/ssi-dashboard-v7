@@ -1,0 +1,31 @@
+{
+  "job": "378·AP",
+  "builds_on": "375·AP, main 12685ab74d6434493ff21cb7bc675526c2fbd556",
+  "status": "applied; requested display and reply blocked",
+  "payload": "ops/hissy-13sept-pin-375/pin_cym.json, unchanged apart from apply:true on the apply call",
+  "door": "POST http://localhost:3470/api/admin/course-edit/cym_n_for_eng/edit-batch",
+  "agent": "kai-cs378-aran-pins",
+  "key": "kai (admin:all); existing unchanged tools/agent-admin/call.cjs",
+  "dry_run": { "ok": true, "changed": 9, "rolled_back": true },
+  "apply": {
+    "ok": true,
+    "changed": 9,
+    "event_id": "7b1dd6de-3fcb-4e62-a76a-43052b3c1c06",
+    "only_changed_field": "rerecord_wanted",
+    "undo_file": "2026-12-05T11-27-21-349Z-7b1dd6de-3fcb-4e62-a76a-43052b3c1c06.json"
+  },
+  "readback": { "ok": true, "dry_run": true, "changed": 0, "all_nine_pin_top": true },
+  "experience": {
+    "url": "https://popty.app/r/human_aran_cym_n",
+    "method": "Headless Chromium rendering the served production page, with recording GETs relayed unchanged through the signed local Popty API. No fabricated responses. No booth writes.",
+    "observed": "Record these first: 6 outstanding lines, all pre-existing; separate v2 card: 28. Pod 1: 140/142 recorded, 2 left. SENEDD: 540/547 recorded, 7 left.",
+    "fresh_api": "All nine requested texts returned as kind pod and recorded:false. None is in pinned.cym_n_for_eng.",
+    "screenshot": "booth-home.png"
+  },
+  "gaps": [
+    "The nine are queued for recording under their pod cards, but are NOT at the top. Inference from existing queue code: buildLanguageLines merges wants into existing pod lines at seen.has(key) before handling pin_top. No queue code changed or deployed in this apply-only job.",
+    "Reply to Aran on ww-0cd7dd69 was refused by the Command Surface: Watson-to-Watson is for Watson seats; workers must report to the dispatching Watson. Nothing sent. watson-reply-body.json contains the exact prepared relay text."
+  ],
+  "verification": "Dry run before apply; apply response checked for exactly nine changes and no other clip fields changed; idempotent read-back dry run; fresh served queue; browser inspection. No code change, no test suite run.",
+  "landing": "Live data changed through Popty API. Evidence only on cs/378-popty-run-the-apply-command-for-. No new code merged or deployed."
+}
