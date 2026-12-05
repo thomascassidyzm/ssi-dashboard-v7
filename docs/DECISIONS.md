@@ -1,3 +1,31 @@
+## 2026-12-05 — Tom-006 café: stored spans cannot certify complete endings (cs #208·AP)
+
+The reported Portuguese prompt is `por_for_eng:S0151L02U01`, pointing in the 4 December QA copy to
+`d1bc9030-574d-4e65-b50b-45a0c0123131` (Cartesia Tom-006, TTS, created 13 October 08:18:13 UTC,
+revision 1). The #813 English-render ledger records its render and pointer swap. It is not a human take;
+the December human enhancement path does not explain it. Prior #791·O calibrated intro endings, not this prompt.
+
+The bytes fetched through Popty's stream route decode to 2.000 seconds. Whole-file RMS is -16.115 dBFS;
+final-50ms RMS is -16.068 dBFS. Tom hears the last word cut. Yet the stored provider span for `café.`
+is 1.56–1.88 seconds, inside the stored 2.040-second duration. The accented word survives in both text
+and timing metadata. A span-within-duration check therefore cannot clear this known bad clip.
+
+Decision: do not turn duration/span disagreement into a confirmed-cut list, and do not change the generator
+on a guessed cause. The original provider bytes and per-render end-trim decision are unavailable: masterAudio
+removes its temporary inputs in finally and does not persist eosTail in the row. The original cutting stage
+remains an explicit gap. No generator fix, paid render, replacement, content rebind or asset deletion was made.
+A future source comparison must retain raw provider input and the actual trim result through the existing render
+route; replaying the mastered file or adding silence cannot recover missing speech.
+
+`tools/audio/clip-span-audit.cjs` was committed and fast-forwarded to main before use. Whole-voice reads refuse
+anything except the nightly QA database. The 4 December copy contains 244,872 Tom-006 rows: 192,563 within-file,
+31 span-past-file, 52,278 unmeasured. These are row counts, not unique recordings or confirmed cuts. The reported
+café clip is within-file. Evidence and the 31 suspect ids are under
+`~/ssi-evidence/ssi-dashboard-v7/208-cafe/` (`tom006-spans.json`, `span-suspects.json`).
+The audit has regression cases; execution was left off as commissioned. Syntax was checked.
+
+[Original clip and findings](https://watson-1.tail4968cb.ts.net/d/90dfd20c) — original only, no after clip.
+
 ## 2026-12-01 — Popty restarts drain first: one gate in the auto-deploy tick (cs #285)
 
 On 1 Dec the auto-deploy tick restarted all three watson-1 units at 14:15, 14:17 and 14:48 UTC, one per ordinary merge
