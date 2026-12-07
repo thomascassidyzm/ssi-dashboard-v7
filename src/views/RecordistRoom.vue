@@ -2314,6 +2314,12 @@ const safetyBanner = computed(() => {
   }
   // Never null (Aran, job #340): the line is always on screen, so uploads catching up changes its
   // words and colour but never its height — nothing below it jumps.
+  // THE BANNER NEVER CONTRADICTS THE CARD (cs #622·AQ, Aran 2026-12-07): while the re-record card
+  // lists takes the server confirmed did not save, the banner does not say "All takes uploaded".
+  const notSaved = rerecordRows.value.filter(r => r.why === 'refused').length
+  if (notSaved > 0) {
+    return { cls: 'done', head: 'Nothing waiting to upload', detail: `${notSaved} ${notSaved === 1 ? "take didn't" : "takes didn't"} save: ${notSaved === 1 ? 'it is' : 'they are'} on the Re-record card below.` }
+  }
   return { cls: 'done', head: 'All takes uploaded, brilliant work!', detail: 'Everything you have recorded is safely on the server.' }
 })
 
@@ -3824,6 +3830,7 @@ const rerecordRows = computed(() => rerecordReadyFor.value !== props.voiceId ? [
   saved: queue.saved,
 }))
 let rerecordFor = null
+let rerecordRetries = 0
 async function refreshRerecord() {
   const voiceId = props.voiceId
   const also = alsoIds(queue.refusedTakes && queue.refusedTakes.value)
@@ -3838,13 +3845,23 @@ async function refreshRerecord() {
       rerecordFor = voiceId
       rerecordServer.value = { items: data.items, recordedAlso: Array.isArray(data.recordedAlso) ? data.recordedAlso : [], goneAlso: Array.isArray(data.goneAlso) ? data.goneAlso : [] }
       if (data.fresh === false) setTimeout(() => { if (phase.value === 'home') refreshRerecord() }, 4000)
+      // Answered: the card may draw now.
+      rerecordReadyFor.value = voiceId
+      rerecordRetries = 0
+      return
     }
-  } catch { /* the card waits for the next visit home; nothing else depends on it */ }
-  // Answered or failed, the card may draw now: a failed read falls back to this device's own list.
-  if (voiceId === props.voiceId) rerecordReadyFor.value = voiceId
+  } catch { /* falls through to the quiet retry below */ }
+  // FAILED: NO ALARM (cs #622·AQ, Aran 2026-12-07). A failed read never falls back to this device's own
+  // refused copies drawn as "didn't save" — those were the false 6. The card stays undrawn and the
+  // read is tried again quietly (three times, then on the next visit home).
+  if (voiceId === props.voiceId && rerecordRetries < 3) {
+    rerecordRetries += 1
+    setTimeout(() => { if (phase.value === 'home' && props.voiceId === voiceId) refreshRerecord() }, 5000)
+  }
 }
 watch([phase, () => props.voiceId], () => {
   if (rerecordFor !== props.voiceId) { rerecordServer.value = { items: [], recordedAlso: [], goneAlso: [] }; rerecordReadyFor.value = null }
+  rerecordRetries = 0
   if (phase.value === 'home') refreshRerecord()
 }, { immediate: true })
 function openRerecord() { goToAddress({ track: RERECORD_TRACK, batch: '1' }) }
