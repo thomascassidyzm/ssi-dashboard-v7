@@ -1,0 +1,85 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0630L01",
+   "set": {
+    "known_text": "can I have?",
+    "target_text": "¿puedo tomar?",
+    "components": [
+     {
+      "known": "can I",
+      "target": "puedo"
+     },
+     {
+      "known": "have",
+      "target": "tomar"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "I can have",
+    "target_text": "puedo tomar"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0630L01C01",
+   "set": {
+    "known_text": "can I"
+   },
+   "expect": {
+    "known_text": "I can",
+    "target_text": "puedo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0630L01B01",
+   "set": {
+    "known_text": "can I have?",
+    "target_text": "¿puedo tomar?"
+   },
+   "expect": {
+    "known_text": "I can have",
+    "target_text": "puedo tomar"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0630L01U02",
+   "set": {
+    "known_text": "do you think I can have something to drink?",
+    "target_text": "¿crees que puedo tomar algo de beber?"
+   },
+   "expect": {
+    "known_text": "I believe I can have something to drink",
+    "target_text": "creo que puedo tomar algo de beber"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0630L01U03",
+   "set": {
+    "known_text": "can't I have anything to drink?",
+    "target_text": "¿no puedo tomar nada de beber?"
+   },
+   "expect": {
+    "known_text": "I can't have anything to drink",
+    "target_text": "no puedo tomar nada de beber"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0630L01U04",
+   "set": {
+    "known_text": "can I have a coffee now?",
+    "target_text": "¿puedo tomar un café ahora?"
+   },
+   "expect": {
+    "known_text": "yes, I can have something to drink",
+    "target_text": "sí, puedo tomar algo de beber"
+   }
+  }
+ ]
+}
