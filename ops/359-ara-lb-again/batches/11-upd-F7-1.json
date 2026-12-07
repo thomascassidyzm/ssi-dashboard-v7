@@ -1,0 +1,27 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0567L06U05",
+   "set": {
+    "known_text": "they're playing outdoors again now"
+   },
+   "expect": {
+    "known_text": "they're playing outdoors now too",
+    "target_text": "يلعبوا برا هلق تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0630L02U05",
+   "set": {
+    "known_text": "I think I'll drink it again"
+   },
+   "expect": {
+    "known_text": "I think I'll drink it too",
+    "target_text": "بفكر أشرب إياه تاني"
+   }
+  }
+ ],
+ "previewTiles": true
+}

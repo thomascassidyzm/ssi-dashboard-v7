@@ -1,0 +1,805 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0584L01B02",
+   "expect": {
+    "known_text": "a dawn again",
+    "target_text": "صبح تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0584L02B03",
+   "expect": {
+    "known_text": "you wake up again",
+    "target_text": "تصحى تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0584L02U04",
+   "expect": {
+    "known_text": "you wake up every morning again",
+    "target_text": "تصحى كل صبح تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0584L03U03",
+   "expect": {
+    "known_text": "you see it again now",
+    "target_text": "تشوف إياه تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0584L05B03",
+   "expect": {
+    "known_text": "the mountains again",
+    "target_text": "الجبال تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0585L02B03",
+   "expect": {
+    "known_text": "window again",
+    "target_text": "شباك تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0585L02U03",
+   "expect": {
+    "known_text": "I saw a window again",
+    "target_text": "شفت شباك تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0586L01B03",
+   "expect": {
+    "known_text": "egg again",
+    "target_text": "بيضة تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0586L01U04",
+   "expect": {
+    "known_text": "I want an egg again",
+    "target_text": "بدي بيضة تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0586L02B03",
+   "expect": {
+    "known_text": "twenty again",
+    "target_text": "عشرين تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0586L03B03",
+   "expect": {
+    "known_text": "boiled again",
+    "target_text": "مسلوقة تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0587L01B03",
+   "expect": {
+    "known_text": "eggs again",
+    "target_text": "بيض تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0587L01U04",
+   "expect": {
+    "known_text": "I want eggs again",
+    "target_text": "بدي بيض تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0587L02B02",
+   "expect": {
+    "known_text": "she insists again",
+    "target_text": "تصر تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0587L03B03",
+   "expect": {
+    "known_text": "we'd eat again",
+    "target_text": "ناكل تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0587L05B03",
+   "expect": {
+    "known_text": "always again",
+    "target_text": "دايماً تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0587L05U04",
+   "expect": {
+    "known_text": "she always insists again",
+    "target_text": "دايماً تصر تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0587L06B03",
+   "expect": {
+    "known_text": "for supper again",
+    "target_text": "عالعشا تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0588L01B03",
+   "expect": {
+    "known_text": "I grow up again",
+    "target_text": "أكبر تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0588L02B03",
+   "expect": {
+    "known_text": "I head out again",
+    "target_text": "أطلع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0588L03B03",
+   "expect": {
+    "known_text": "and I leave again",
+    "target_text": "وأطلع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0588L03U04",
+   "expect": {
+    "known_text": "I want to grow up and leave again",
+    "target_text": "بدي أكبر وأطلع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0589L01B03",
+   "expect": {
+    "known_text": "bus again",
+    "target_text": "باص تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0589L02U04",
+   "expect": {
+    "known_text": "she saw the last bus again",
+    "target_text": "شافت آخر باص تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0590L01B03",
+   "expect": {
+    "known_text": "it leaves again",
+    "target_text": "يطلع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0590L01U04",
+   "expect": {
+    "known_text": "I think it was leaving again",
+    "target_text": "بفكر عم يطلع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0590L02B03",
+   "expect": {
+    "known_text": "the station again",
+    "target_text": "المحطة تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0591L03B03",
+   "expect": {
+    "known_text": "to the shops again",
+    "target_text": "عالدكاكين تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0592L01B02",
+   "expect": {
+    "known_text": "and along again",
+    "target_text": "وعلى تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0592L01U04",
+   "expect": {
+    "known_text": "she came and along here again",
+    "target_text": "جات وعلى هون تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0592L02B03",
+   "expect": {
+    "known_text": "the road again",
+    "target_text": "الشارع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0592L02U04",
+   "expect": {
+    "known_text": "she came and along the road again",
+    "target_text": "جات وعلى الشارع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0592L03B03",
+   "expect": {
+    "known_text": "main again",
+    "target_text": "الرئيسي تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0592L03U03",
+   "expect": {
+    "known_text": "she came and along the main road again",
+    "target_text": "جات وعلى الشارع الرئيسي تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0593L01B02",
+   "expect": {
+    "known_text": "however much again",
+    "target_text": "مهما تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0593L02B03",
+   "expect": {
+    "known_text": "I share again",
+    "target_text": "أشارك تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0593L02U01",
+   "expect": {
+    "known_text": "I still had to share again",
+    "target_text": "كان لازم أشارك تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0593L03B03",
+   "expect": {
+    "known_text": "I argued again",
+    "target_text": "تشاجرت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0594L01B03",
+   "expect": {
+    "known_text": "my toys again",
+    "target_text": "لعبي تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0594L02B03",
+   "expect": {
+    "known_text": "my sister again",
+    "target_text": "أختي تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0595L01B03",
+   "expect": {
+    "known_text": "I lie down again",
+    "target_text": "أستلقي تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0596L01B03",
+   "expect": {
+    "known_text": "my eyes again",
+    "target_text": "عيني تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0596L02B03",
+   "expect": {
+    "known_text": "I close again",
+    "target_text": "أغمض تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0596L03B03",
+   "expect": {
+    "known_text": "and I need again",
+    "target_text": "ولازم تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0596L03U03",
+   "expect": {
+    "known_text": "and I need to close my eyes again",
+    "target_text": "ولازم أغمض عيني تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0597L01B02",
+   "expect": {
+    "known_text": "I suspect again",
+    "target_text": "بشك تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0597L02B03",
+   "expect": {
+    "known_text": "he heard again",
+    "target_text": "سمع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0597L03B03",
+   "expect": {
+    "known_text": "hundred again",
+    "target_text": "ميت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0597L03U02",
+   "expect": {
+    "known_text": "because he heard a hundred again",
+    "target_text": "لأنو سمع ميت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0597L03U03",
+   "expect": {
+    "known_text": "he heard a hundred again now",
+    "target_text": "سمع ميت تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0597L04B03",
+   "expect": {
+    "known_text": "story again",
+    "target_text": "قصة تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0597L05B04",
+   "expect": {
+    "known_text": "of it again",
+    "target_text": "عنها تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0598L01B03",
+   "expect": {
+    "known_text": "thousand again",
+    "target_text": "ألف تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0598L01U02",
+   "expect": {
+    "known_text": "because he heard a thousand again",
+    "target_text": "لأنو سمع ألف تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0598L01U03",
+   "expect": {
+    "known_text": "he heard a thousand again now",
+    "target_text": "سمع ألف تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0598L03B03",
+   "expect": {
+    "known_text": "they were doing again",
+    "target_text": "يعملوا تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0599L01B03",
+   "expect": {
+    "known_text": "I drive again",
+    "target_text": "أسوق تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0599L02B03",
+   "expect": {
+    "known_text": "I'd be happy again",
+    "target_text": "أنبسط تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0599L02U05",
+   "expect": {
+    "known_text": "I think I'd be happy again now",
+    "target_text": "بفكر أنبسط تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0600L01B02",
+   "expect": {
+    "known_text": "how tired you were again",
+    "target_text": "قديش كنت تعبان تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0601L01U03",
+   "expect": {
+    "known_text": "I think it started late again",
+    "target_text": "بفكر بدأ متأخر تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0601L01U05",
+   "expect": {
+    "known_text": "I think it started here again",
+    "target_text": "بفكر بدأ هون تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0602L01B03",
+   "expect": {
+    "known_text": "the first place again",
+    "target_text": "الأساس تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0602L01U03",
+   "expect": {
+    "known_text": "it started in the first place again",
+    "target_text": "بدأ من الأساس تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0603L02B02",
+   "expect": {
+    "known_text": "wherein again",
+    "target_text": "فيه تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0603L02U03",
+   "expect": {
+    "known_text": "I want in it again now",
+    "target_text": "بدي فيه تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0603L03B03",
+   "expect": {
+    "known_text": "we live again",
+    "target_text": "نسكن تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0603L03U03",
+   "expect": {
+    "known_text": "we live in it again",
+    "target_text": "نسكن فيه تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0603L05B02",
+   "expect": {
+    "known_text": "at the time again",
+    "target_text": "وقتها تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0603L05U04",
+   "expect": {
+    "known_text": "we have any place at that time again",
+    "target_text": "عندنا أي مطرح وقتها تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0604L01B02",
+   "expect": {
+    "known_text": "we stay again",
+    "target_text": "نضل تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0604L02B02",
+   "expect": {
+    "known_text": "offered again",
+    "target_text": "عرضت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0604L03B04",
+   "expect": {
+    "known_text": "at her place again",
+    "target_text": "عندها تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0605L01B03",
+   "expect": {
+    "known_text": "needed again",
+    "target_text": "محتاجين تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0606L03B03",
+   "expect": {
+    "known_text": "I waited again",
+    "target_text": "انتظرت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0606L03U04",
+   "expect": {
+    "known_text": "I'd have waited again",
+    "target_text": "كنت انتظرت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0607L01B03",
+   "expect": {
+    "known_text": "I acted again",
+    "target_text": "تصرفت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0607L01U04",
+   "expect": {
+    "known_text": "I'd have acted again",
+    "target_text": "كنت تصرفت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0607L02B03",
+   "expect": {
+    "known_text": "differently again",
+    "target_text": "بطريقة تانية تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0607L02U04",
+   "expect": {
+    "known_text": "I'd have acted differently again",
+    "target_text": "كنت تصرفت بطريقة تانية تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0608L02B03",
+   "expect": {
+    "known_text": "the sensible thing again",
+    "target_text": "الأحكى تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0608L02U04",
+   "expect": {
+    "known_text": "it was the sensible thing again",
+    "target_text": "كان الأحكى تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0609L01B03",
+   "expect": {
+    "known_text": "he asks again",
+    "target_text": "يسأل تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0610L01B03",
+   "expect": {
+    "known_text": "work again",
+    "target_text": "شغل تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0610L02B03",
+   "expect": {
+    "known_text": "he looks for again",
+    "target_text": "يدور تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0610L02U04",
+   "expect": {
+    "known_text": "he looks for work again",
+    "target_text": "يدور على شغل تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0611L01B03",
+   "expect": {
+    "known_text": "I be again",
+    "target_text": "كون تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0611L02B03",
+   "expect": {
+    "known_text": "I look again",
+    "target_text": "دور تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0612L01B03",
+   "expect": {
+    "known_text": "we buy again",
+    "target_text": "نشتري تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0612L02B02",
+   "expect": {
+    "known_text": "a thing again",
+    "target_text": "إشي تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0613L01B03",
+   "expect": {
+    "known_text": "there again",
+    "target_text": "هونيك تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0613L02B03",
+   "expect": {
+    "known_text": "most likely again",
+    "target_text": "على الأغلب تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0614L03B02",
+   "expect": {
+    "known_text": "she's nearby again",
+    "target_text": "قريبة تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0614L04B03",
+   "expect": {
+    "known_text": "she lives again",
+    "target_text": "عايشة تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0614L05B03",
+   "expect": {
+    "known_text": "your family again",
+    "target_text": "عيلتك تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0615L01B03",
+   "expect": {
+    "known_text": "that you again",
+    "target_text": "إنك تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0615L02B03",
+   "expect": {
+    "known_text": "just as it was again",
+    "target_text": "لما تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0615L03B03",
+   "expect": {
+    "known_text": "you said again",
+    "target_text": "قلت تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0615L05B03",
+   "expect": {
+    "known_text": "brave again",
+    "target_text": "شجاع تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0616L01B03",
+   "expect": {
+    "known_text": "that you thought again",
+    "target_text": "إنك فكرت تاني"
+   }
+  }
+ ],
+ "previewTiles": true
+}
