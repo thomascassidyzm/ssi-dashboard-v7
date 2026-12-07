@@ -5,7 +5,7 @@
  */
 
 const { isChinese, getTargetLang, getCharThresholds, getGoldenSeedCount, CHARS_PER_SYLLABLE, PREPOSITIONS } = require('./language-config.cjs');
-const { extractVocab, normalizeForZUT, normalizeForStorage, normalizeForContainment, checkWordContainment } = require('./text-normalization.cjs');
+const { extractVocab, normalizeForZUT, normalizeForStorage, normalizeForContainment, checkWordContainment, SCRIPT_SENTENCE_PUNCT_G } = require('./text-normalization.cjs');
 const { isWelshTarget, welshExpandYn, welshExpandEin } = require('./welsh-mutation.cjs');
 const { augmentVocabForSeparables, separableTilingPieces, phraseContainsLego } = require('./separable-verbs.cjs');
 // KNOWN-side mirror of the target-side lego_containment check: a BUILD phrase must contain the
@@ -197,6 +197,7 @@ function checkPhraseComplexity(phrases, courseCode, seedNumber = 999) {
   for (const phrase of phrases) {
     const length = phrase.target
       .replace(/[\s\u3000。，！？、：；""''.,!?;:'"()-]/g, '')
+      .replace(SCRIPT_SENTENCE_PUNCT_G, '')
       .length;
 
     if (length >= thresholds.LONG.min) {
@@ -927,7 +928,7 @@ function phraseFrameSignature(target, legoTarget) {
     return s;
   }
   // space-separated (latin etc.): token-based — slot out the LEGO token-span, collapse pronoun WORDS
-  const norm = x => x.toLowerCase().replace(/[.,!?;:'"¿¡()«»]/g, '').trim();
+  const norm = x => x.toLowerCase().replace(/[.,!?;:'"¿¡()«»]/g, '').replace(SCRIPT_SENTENCE_PUNCT_G, '').trim();
   const toks = t.split(/\s+/).map(norm).filter(Boolean);
   const ltoks = lg.split(/\s+/).map(norm).filter(Boolean);
   if (!ltoks.length) return null;

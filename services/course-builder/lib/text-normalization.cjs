@@ -16,6 +16,18 @@ function normalizePhrase(text) {
 }
 
 /**
+ * Sentence punctuation of non-Latin scripts, stripped wherever '.', '?' and ',' are (cs #439·AQ:
+ * ben_for_eng seeds ending "বলছে।" were refused by tiling because the danda stayed on the word).
+ *   । ॥  Devanagari/Bengali danda, double danda (U+0964-0965)
+ *   ۔    Urdu full stop (U+06D4)
+ *   ։ ՝ ՞ ՜  Armenian full stop, comma, question, exclamation (U+0589, U+055D, U+055E, U+055C)
+ *   ። ፣ ፤ ፥ ፦ ፧ ፨  Ethiopic full stop .. paragraph (U+1362-1368); NOT ፡ U+1361, the wordspace
+ *   ． ， ！ ？ ： ；  fullwidth forms (U+FF0E, FF0C, FF01, FF1F, FF1A, FF1B)
+ */
+const SCRIPT_SENTENCE_PUNCT = '\u0964\u0965\u06D4\u0589\u055D\u055E\u055C\u1362-\u1368\uFF0E\uFF0C\uFF01\uFF1F\uFF1A\uFF1B';
+const SCRIPT_SENTENCE_PUNCT_G = new RegExp(`[${SCRIPT_SENTENCE_PUNCT}]`, 'g');
+
+/**
  * Normalize text for LEGO containment checks (phonetic matching for TTS).
  *
  * KEEPS (phonetically significant):
@@ -32,6 +44,7 @@ function normalizeForContainment(text) {
     .toLowerCase()
     .replace(/[\u064B-\u0652]/g, '')     // Strip Arabic tashkeel (vowel marks, tanwin, shadda, sukun)
     .replace(/[.,!?;:¿¡«»""''。，！？؟،؛、：；]/g, '')  // Strip all punctuation incl. Arabic comma/semicolon
+    .replace(SCRIPT_SENTENCE_PUNCT_G, '')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -69,6 +82,7 @@ function normalizeForZUT(text, chinese = false) {
     .replace(/[\u0300-\u036f]/g, '')     // Strip Latin combining diacritics
     .replace(/[\u064B-\u0652]/g, '')     // Strip Arabic tashkeel
     .replace(/[¿¡.,;:!?؟،؛«»""。，！？、：；""\u0589]/g, '')  // \u0589 = Armenian full stop ։
+    .replace(SCRIPT_SENTENCE_PUNCT_G, '')
     .trim();
   if (!chinese) {
     normalized = normalized.replace(/\s+/g, ' ');
@@ -87,6 +101,7 @@ function normalizeForStorage(text, chinese = false) {
     .toLowerCase()
     .replace(/[\u064B-\u0652]/g, '')     // Strip Arabic tashkeel
     .replace(/[¿¡.,;:!?؟،؛«»""。，！？、：；""\u0589]/g, '')  // \u0589 = Armenian full stop ։
+    .replace(SCRIPT_SENTENCE_PUNCT_G, '')
     .trim();
   if (!chinese) {
     normalized = normalized.replace(/\s+/g, ' ');
@@ -114,7 +129,8 @@ function extractVocab(text, chinese = false) {
 }
 
 // Punctuation that can hang off either end of a word token.
-const WORD_EDGE_PUNCT = /^[.,!?;:¿¡«»""''„“”‘’(){}\[\]…—–-]+|[.,!?;:¿¡«»""''„“”‘’(){}\[\]…—–-]+$/g;
+const _EDGE = `.,!?;:¿¡«»""''„“”‘’(){}\\[\\]…—–\\-${SCRIPT_SENTENCE_PUNCT}؟،؛。、`;
+const WORD_EDGE_PUNCT = new RegExp(`^[${_EDGE}]+|[${_EDGE}]+$`, 'g');
 // Apostrophes that attach a clitic to a stem: I'm, l'homme, dwi'n.
 const APOSTROPHE = /['’‘`´]/;
 
@@ -263,6 +279,8 @@ function normalizeSubmissionCasing(legos, opts = {}) {
 }
 
 module.exports = {
+  SCRIPT_SENTENCE_PUNCT,
+  SCRIPT_SENTENCE_PUNCT_G,
   normalizePhrase,
   normalizeForContainment,
   checkWordContainment,
