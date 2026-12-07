@@ -48,7 +48,10 @@
           <!-- ABOVE UP NEXT: the re-record card (job #788), handed in by the room. -->
           <!-- PINNED (Kai, job #843): while a controlled-queue actor's started pod has lines left,
                the re-record card and every other card wait behind "After <pod>" below. -->
-          <slot v-if="!pinned || laterOpen" name="top" />
+          <!-- "RECORD THESE FIRST" IS FIRST (cs #617·AQ, Aran 2026-12-07): when Up next is the pinned
+               card, the re-record card waits UNDER it. Above it, the 15-line tŷ bwyta card was all he
+               saw; he finished it and thought the booth was done while 28 pinned lines waited below. -->
+          <slot v-if="(!pinned || laterOpen) && !pinnedFirst" name="top" />
           <!-- UP NEXT (Option B): the first ticked batch with lines still to read, new
                sentences before practice phrases. -->
           <!-- A POD HE HAS STARTED (Kai, 2026-10-28, job #8·AA) is Up next before anything else, and
@@ -86,6 +89,8 @@
             <h2 class="bh-h2">Nothing ticked is waiting</h2>
             <p class="bh-sub">Everything you have ticked is recorded. Tick more on the list to have it offered here.</p>
           </div>
+
+          <slot v-if="(!pinned || laterOpen) && pinnedFirst" name="top" />
 
           <!-- THE TICKS on a phone sit here, under Up next, folded until opened. -->
           <button type="button" class="bh-plan-toggle" :aria-expanded="planOpen ? 'true' : 'false'" @click="planOpen = !planOpen">
@@ -208,6 +213,7 @@ const resumeWords = computed(() => {
   return `Starts at ${where}line ${n(f.at)} of ${n(next.value.batch.total)}.`
 })
 const pinned = computed(() => props.pinStartedPod && priorityPod.value)
+const pinnedFirst = computed(() => !!next.value && next.value.track.kind === 'pinned')
 const laterOpen = ref(false)
 const groups = computed(() => ({
   main: layout.value.main.map(withLock),
