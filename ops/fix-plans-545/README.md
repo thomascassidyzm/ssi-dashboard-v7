@@ -32,6 +32,6 @@ READ-ONLY. Nothing here is applied, rendered or written to any database. One pub
 | course | plan url | items | rows | chars |
 |---|---|---|---|---|
 | hin_for_eng | https://watson.saysomethingin.app/k/E6zwM4oa-6VP7SnfzjiSRE/d/70a71385 | 240 | 506 (+252 knock-on) | 6,514 (≤ 17,644 with knock-on) |
-| pol_for_eng | not made: worker cancelled 7 Dec by #555·AQ (Tom paused heavy database scans) | | | |
-| glg_for_eng | not made: worker cancelled 7 Dec by #555·AQ (Tom paused heavy database scans) | | | |
-| hrv_for_eng | not made: worker cancelled 7 Dec by #555·AQ (Tom paused heavy database scans) | | | |
+| pol_for_eng | https://watson.saysomethingin.app/k/woPoBNsdZMFOMuBTAPCkXC/d/73687569 | 181 | 232 (+9 knock-on) | 2,942 (≤ 3,824 with knock-on) |
+| glg_for_eng | not made yet: #545 stopped at the link-length limit, and the load hold (Tom 7 Dec 15:19Z) allows no successor job. Resume: dump from the QA copy with tools/course-optimization/course-dump-readonly-2026-10-14.cjs, then run tools/chk2.py → write dec_<c>.tsv + cfg_<c>.json (format: pol/) → tools/calc2.py → tools/gen2.py | | | |
+| hrv_for_eng | not made yet: #545 stopped at the link-length limit, and the load hold (Tom 7 Dec 15:19Z) allows no successor job. Resume: dump from the QA copy with tools/course-optimization/course-dump-readonly-2026-10-14.cjs, then run tools/chk2.py → write dec_<c>.tsv + cfg_<c>.json (format: pol/) → tools/calc2.py → tools/gen2.py | | | |
