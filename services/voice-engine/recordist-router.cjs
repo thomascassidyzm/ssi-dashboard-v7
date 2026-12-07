@@ -858,7 +858,24 @@ module.exports = function createRecordistRouter({
       const { recordist, setupRow } = cached.value
       noteBoothVoice(recordist.voiceId)
       // AN ACTOR WITH A CONTROLLED QUEUE (job #247) is shown only its steps' lines.
-      const queue = boothActorQueue.scopeQueue(recordist.voiceId, cached.value.queue)
+      const scopedQueue = boothActorQueue.scopeQueue(recordist.voiceId, cached.value.queue)
+      // A TAKE SAVED SINCE THE SERVED BUILD COUNTS ON THE HOME SCREEN TOO (cs #312, Aran 2026-12-07:
+      // "whenever I go back to home ... 'record these first' ... always has a new number of 'lines
+      // left' - however many I did in the previous round"). The batch and re-record reads already
+      // served such lines as recorded (cs #988), but this summary drew the stale build as it was:
+      // his 6 pinned North takes at 10:39:21-10:39:57 were saved, the page's uploading credit went
+      // with the upload, and the stale summary (fresh only at 10:41:41) showed all 6 as left again.
+      const takenHome = takenSinceBuild(cached, req.params.voiceId)
+      let newlyTaken = 0
+      const queue = !takenHome.size ? scopedQueue : {
+        ...scopedQueue,
+        lines: (scopedQueue.lines || []).map((l) => {
+          if (!takenHome.has(l.id) || l.recorded) return l
+          newlyTaken++
+          return { ...l, recorded: true }
+        }),
+      }
+      if (newlyTaken) queue.recorded = (scopedQueue.recorded || 0) + newlyTaken
       // The home screen is where he now ARRIVES, so the arrival is counted here
       // too, exactly as the full-queue and batch reads count it (#365 found it
       // skipped). Unscoped, so nothing is refused: the queue is his own courses.
