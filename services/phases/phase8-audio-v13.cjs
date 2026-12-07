@@ -6345,18 +6345,19 @@ app.post('/render', async (req, res) => {
     const out = await auditWriteLog.renderWithEditLog({ renderFn: renderClip, input: req.body || {}, deps: buildRenderDeps({ verifiedApproval }), supabase, logger })
     res.json(out)
   } catch (error) {
-    if (error instanceof RenderRequestError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, ...(error.waitingOn ? { waitingOn: error.waitingOn } : {}), ...(error.expected ? { expected: error.expected } : {}), ...(error.existing ? { existing: error.existing } : {}), ...(error.textMismatch ? { textMismatch: error.textMismatch } : {}) })
-    if (error instanceof require('../shared/audio-tail-energy.cjs').TailEnergyError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, evidence: error.evidence })
-    if (error && /^(?:BAD_CANDIDATE|NO_CANDIDATE|CANDIDATE_)/.test(error.code || '')) return res.status(error.status || 409).json({ ok: false, code: error.code, error: error.message })
-    if (error && error.name === 'TrialRefusal') return res.status(error.status).json({ ok: false, code: error.code, error: error.message })
-    if (error && error.code === 'RERECORD_NOT_PERMITTED') return res.status(403).json({ ok: false, code: error.code, error: error.message })
+    const tm = error && error.textMismatch ? { textMismatch: error.textMismatch } : {}   // cs #484·AQ: every refusal carries the warning it noticed
+    if (error instanceof RenderRequestError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, ...(error.waitingOn ? { waitingOn: error.waitingOn } : {}), ...(error.expected ? { expected: error.expected } : {}), ...(error.existing ? { existing: error.existing } : {}), ...tm })
+    if (error instanceof require('../shared/audio-tail-energy.cjs').TailEnergyError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, evidence: error.evidence, ...tm })
+    if (error && /^(?:BAD_CANDIDATE|NO_CANDIDATE|CANDIDATE_)/.test(error.code || '')) return res.status(error.status || 409).json({ ok: false, code: error.code, error: error.message, ...tm })
+    if (error && error.name === 'TrialRefusal') return res.status(error.status).json({ ok: false, code: error.code, error: error.message, ...tm })
+    if (error && error.code === 'RERECORD_NOT_PERMITTED') return res.status(403).json({ ok: false, code: error.code, error: error.message, ...tm })
     // APPROVAL_UNVERIFIED (403) is final; APPROVAL_CHECK_UNAVAILABLE (503 + Retry-After) means the surface was down: ask again.
     const ao = approvalOrigin.approvalErrorResponse(error)
-    if (ao) { logger.warn(`[approval-origin] ${error.code}: ${error.message.slice(0, 200)}`); return res.status(ao.status).set(ao.headers).json(ao.json) }
+    if (ao) { logger.warn(`[approval-origin] ${error.code}: ${error.message.slice(0, 200)}`); return res.status(ao.status).set(ao.headers).json({ ...ao.json, ...tm }) }
     // A spend-guard refusal is a 402 carrying its own code; anything else is a 500.
     const refused = /\(402\)/.test(error.message)
     logger.error('Render error:', error)
-    res.status(refused ? 402 : 500).json({ ok: false, code: error.code || (refused ? 'REFUSED' : 'RENDER_FAILED'), error: error.message })
+    res.status(refused ? 402 : 500).json({ ok: false, code: error.code || (refused ? 'REFUSED' : 'RENDER_FAILED'), error: error.message, ...tm })
   }
 })
 
