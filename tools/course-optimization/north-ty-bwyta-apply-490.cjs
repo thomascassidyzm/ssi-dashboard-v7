@@ -8,7 +8,7 @@
 // The spoken words change, so this is a PLAIN row edit: the text-change trigger unlinks the clip and the
 // booth Re-record card computes the old take as an orphan. Nothing is queued by hand, no TTS.
 // Seed S1156's own sentence and the C02 component row are NOT here: they go to Aran for a one-word OK.
-//   node north-ty-bwyta-apply-490.cjs --out <dir> [--apply]
+//   node north-ty-bwyta-apply-490.cjs --out <dir> [--tiles] [--apply]
 const fs = require('fs');
 const path = require('path');
 const BASE = process.env.POPTY_URL || 'http://localhost:3470';
@@ -52,7 +52,16 @@ function opsFor() {
   ];
 }
 
-module.exports = { COURSE, LEGO, PHRASES, onlyRestaurantChanged, opsFor };
+// A GHOST tile (legoId null) is not recomputed by the LEGO tile refresh, so S1162L02U05 kept ' fwyty'
+// after its text changed. --tiles sends only this follow-up op (expect = the whole stale decomposition).
+function ghostTileOps(decomposition) {
+  const before = decomposition;
+  const after = before.map((t) => (t.isGhost && t.legoId == null && t.target === ' fwyty' ? { ...t, target: ' dŷ bwyta' } : t));
+  if (JSON.stringify(after) === JSON.stringify(before)) return [];
+  return [{ op: 'phrase.update', phrase_id: P('S1162L02U05'), set: { decomposition: after }, expect: { decomposition: before } }];
+}
+
+module.exports = { COURSE, LEGO, PHRASES, onlyRestaurantChanged, opsFor, ghostTileOps };
 
 if (require.main === module) {
   const argv = process.argv.slice(2);
@@ -61,11 +70,16 @@ if (require.main === module) {
   const out = arg('--out');
   if (!out) { console.error('usage: --out <dir> [--apply]'); process.exit(2); }
   (async () => {
-    const ops = opsFor();
+    let ops = opsFor();
+    if (argv.includes('--tiles')) {
+      const d = await (await fetch(`${BASE}/api/production/${COURSE}/seeds?status=all`, { headers: { 'x-agent-id': AGENT } })).json();
+      const ph = d.seeds.flatMap((s) => (s.legos || []).flatMap((l) => l.basket_phrases || [])).find((x) => x.id === P('S1162L02U05'));
+      ops = ghostTileOps(ph.decomposition);
+    }
     fs.mkdirSync(out, { recursive: true });
     const r = await fetch(`${BASE}/api/production/${COURSE}/edit-batch`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-agent-id': AGENT }, body: JSON.stringify({ ops, apply }) });
     const json = await r.json();
-    fs.writeFileSync(path.join(out, `${COURSE}.${apply ? 'applied' : 'dryrun'}.json`), JSON.stringify(json, null, 1));
+    fs.writeFileSync(path.join(out, `${COURSE}${argv.includes('--tiles') ? '.tiles' : ''}.${apply ? 'applied' : 'dryrun'}.json`), JSON.stringify(json, null, 1));
     console.log(JSON.stringify({ course: COURSE, ops: ops.length, ok: json.ok, applied: json.applied, results: (json.results || []).length, undo_file: json.undo_file || null, err: json.ok ? undefined : JSON.stringify(json).slice(0, 800) }));
     if (!json.ok) process.exit(1);
   })().catch((e) => { console.error(e); process.exit(1); });

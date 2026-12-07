@@ -1,0 +1,129 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "b74f437e-6d4b-4b97-a4ce-0fd00d0bbadc",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1162L02U05"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1162L02U05",
+    "seed_number": 1162,
+    "lego_index": 2,
+    "lego_id": null,
+    "decomposition": [
+     {
+      "known": "so",
+      "legoId": "S0160L01",
+      "target": "felly",
+      "isGhost": false
+     },
+     {
+      "known": "what do you think about",
+      "legoId": "S1162L02",
+      "target": " be’ ti’n meddwl am",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " fwyty",
+      "isGhost": true
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ],
+    "known_text": "so what do you think about a restaurant tonight?",
+    "target_text": "felly be’ ti’n meddwl am dŷ bwyta heno?",
+    "known_audio_id": "8baa8011-766e-4c5b-b990-ac4cf3754f4e",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1162L02U05",
+    "seed_number": 1162,
+    "lego_index": 2,
+    "lego_id": null,
+    "decomposition": [
+     {
+      "known": "so",
+      "legoId": "S0160L01",
+      "target": "felly",
+      "isGhost": false
+     },
+     {
+      "known": "what do you think about",
+      "legoId": "S1162L02",
+      "target": " be’ ti’n meddwl am",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " dŷ bwyta",
+      "isGhost": true
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ],
+    "known_text": "so what do you think about a restaurant tonight?",
+    "target_text": "felly be’ ti’n meddwl am dŷ bwyta heno?",
+    "known_audio_id": "8baa8011-766e-4c5b-b990-ac4cf3754f4e",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1162L02U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "so",
+      "legoId": "S0160L01",
+      "target": "felly",
+      "isGhost": false
+     },
+     {
+      "known": "what do you think about",
+      "legoId": "S1162L02",
+      "target": " be’ ti’n meddwl am",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " fwyty",
+      "isGhost": true
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  }
+ ],
+ "undo_file": "2026-12-07T14-20-57-876Z-b74f437e-6d4b-4b97-a4ce-0fd00d0bbadc.json"
+}

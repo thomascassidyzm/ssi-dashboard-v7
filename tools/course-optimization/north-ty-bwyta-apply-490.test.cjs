@@ -14,3 +14,11 @@ test('every op carries expect so a drifted row is refused', () => {
   assert.strictEqual(ops.length, 14);
   for (const o of ops) assert.ok(o.expect && o.expect.target_text);
 });
+test('ghost tile fwyty is rewritten, LEGO tiles left alone', () => {
+  const { ghostTileOps } = require('./north-ty-bwyta-apply-490.cjs');
+  const d = [{ known: 'so', legoId: 'S0160L01', target: 'felly', isGhost: false }, { known: '', legoId: null, target: ' fwyty', isGhost: true }];
+  const [op] = ghostTileOps(d);
+  assert.strictEqual(op.set.decomposition[1].target, ' dŷ bwyta');
+  assert.deepStrictEqual(op.expect.decomposition, d);
+  assert.deepStrictEqual(ghostTileOps(op.set.decomposition), []);
+});
