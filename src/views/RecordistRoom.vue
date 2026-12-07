@@ -3779,6 +3779,11 @@ watch([phase, () => (queue.refusedTakes ? queue.refusedTakes.value.length : 0), 
 // The server's skips and text changes (/rerecord), with this device's refused takes merged in
 // and anything still uploading or saved since taken off (recordist/rerecord-list.js).
 const rerecordServer = ref({ items: [], recordedAlso: [], goneAlso: [] })
+// NO "DIDN'T SAVE" BEFORE THE SERVER HAS ANSWERED (cs #617·AQ, Aran 2026-12-07 17:05 UK): on open the
+// card drew this device's 6 refused copies as "6 didn't save" under "All takes uploaded", and ~6 s
+// later the /rerecord answer showed their lines were recorded since or no longer his ("Clear old
+// ones (4)"). The card waits for that answer (or its failure) before it draws anything.
+const rerecordReadyFor = ref(null)
 // Refused takes whose line the full queue no longer holds: old, not misses.
 const goneRefusedIds = computed(() => goneRefusedLineIds({
   // The batch's own server answer first (it is what the batch will open), the full queue second.
@@ -3788,7 +3793,7 @@ const goneRefusedIds = computed(() => goneRefusedLineIds({
   batchLines: lines.value,
   placed: places.value,
 }))
-const oldRefusedList = computed(() => oldRefusedIds({
+const oldRefusedList = computed(() => rerecordReadyFor.value !== props.voiceId ? [] : oldRefusedIds({
   serverItems: rerecordServer.value.items,
   recordedAlso: rerecordServer.value.recordedAlso,
   refusedTakes: (queue.refusedTakes && queue.refusedTakes.value) || [],
@@ -3810,7 +3815,7 @@ async function playRefused(lineId) {
   refusedPlayer = new Audio(URL.createObjectURL(blob))
   refusedPlayer.play().catch(() => {})
 }
-const rerecordRows = computed(() => mergeRerecord({
+const rerecordRows = computed(() => rerecordReadyFor.value !== props.voiceId ? [] : mergeRerecord({
   goneIds: goneRefusedIds.value,
   serverItems: rerecordServer.value.items,
   recordedAlso: rerecordServer.value.recordedAlso,
@@ -3835,9 +3840,11 @@ async function refreshRerecord() {
       if (data.fresh === false) setTimeout(() => { if (phase.value === 'home') refreshRerecord() }, 4000)
     }
   } catch { /* the card waits for the next visit home; nothing else depends on it */ }
+  // Answered or failed, the card may draw now: a failed read falls back to this device's own list.
+  if (voiceId === props.voiceId) rerecordReadyFor.value = voiceId
 }
 watch([phase, () => props.voiceId], () => {
-  if (rerecordFor !== props.voiceId) rerecordServer.value = { items: [], recordedAlso: [], goneAlso: [] }
+  if (rerecordFor !== props.voiceId) { rerecordServer.value = { items: [], recordedAlso: [], goneAlso: [] }; rerecordReadyFor.value = null }
   if (phase.value === 'home') refreshRerecord()
 }, { immediate: true })
 function openRerecord() { goToAddress({ track: RERECORD_TRACK, batch: '1' }) }
