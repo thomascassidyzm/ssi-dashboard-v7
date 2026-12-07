@@ -1,0 +1,523 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0292L01U02",
+   "expect": {
+    "target_text": "vorrei andare alla festa ma sono troppo stanco",
+    "known_text": "I'd like to go to the party but I'm too tired",
+    "target1_audio_id": "b8868b5b-5fa1-491e-8f33-770f98b217f0",
+    "target2_audio_id": "a0a255d4-d336-48f8-852b-894f744ba6c0"
+   },
+   "set": {
+    "target_text": "mi piacerebbe andare alla festa ma sono troppo stanco",
+    "decomposition": [
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": "mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "to go",
+      "legoId": "S0025L03",
+      "target": " andare",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " alla",
+      "isGhost": true
+     },
+     {
+      "known": "party",
+      "legoId": "S0292L01",
+      "target": " festa",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0019L01",
+      "target": " ma",
+      "isGhost": false
+     },
+     {
+      "known": "I've been",
+      "legoId": "S0254L01",
+      "target": " sono",
+      "isGhost": false
+     },
+     {
+      "known": "too much",
+      "legoId": "S0273L02",
+      "target": " troppo",
+      "isGhost": false
+     },
+     {
+      "known": "tired",
+      "legoId": "S0039L03",
+      "target": " stanco",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0292L01U07",
+   "expect": {
+    "target_text": "spero di poter venire alla festa perché vorrei vederti",
+    "known_text": "I hope to be able to come to the party because I'd like to see you",
+    "target1_audio_id": "eada68e8-6c49-49e4-992c-e618162a6a2c",
+    "target2_audio_id": "d513759b-985c-4220-9a6a-64d28c1ef9ee"
+   },
+   "set": {
+    "target_text": "spero di poter venire alla festa perché mi piacerebbe vederti",
+    "decomposition": [
+     {
+      "known": "I hope",
+      "legoId": "S0291L01",
+      "target": "spero",
+      "isGhost": false
+     },
+     {
+      "known": "than",
+      "legoId": "S0042L02",
+      "target": " di",
+      "isGhost": false
+     },
+     {
+      "known": "to be able to",
+      "legoId": "S0011L02",
+      "target": " poter",
+      "isGhost": false
+     },
+     {
+      "known": "to come",
+      "legoId": "S0168L03",
+      "target": " venire",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " alla",
+      "isGhost": true
+     },
+     {
+      "known": "party",
+      "legoId": "S0292L01",
+      "target": " festa",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "why",
+      "legoId": "S0021L01",
+      "target": " perché",
+      "isGhost": false
+     },
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": " mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "to see you",
+      "legoId": "S0127L01",
+      "target": " vederti",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0588L02U03",
+   "expect": {
+    "target_text": "vorrei lasciare casa",
+    "known_text": "I'd like to leave home",
+    "target1_audio_id": "e0823ab7-e9dc-475d-ae04-967fda0ce31c",
+    "target2_audio_id": "a462e892-1a93-45bc-acdc-a3dc54214ab6"
+   },
+   "set": {
+    "target_text": "mi piacerebbe lasciare casa",
+    "decomposition": [
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": "mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "to leave home",
+      "legoId": "S0588L02",
+      "target": " lasciare casa",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0593L02U05",
+   "expect": {
+    "target_text": "vorrei condividere qualcosa",
+    "known_text": "I'd like to share something",
+    "target1_audio_id": "15ba4904-32c8-4c11-b732-cb5882b5eea4",
+    "target2_audio_id": "32d047f4-5387-4177-9d89-6cc4140625ac"
+   },
+   "set": {
+    "target_text": "mi piacerebbe condividere qualcosa",
+    "decomposition": [
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": "mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "to share",
+      "legoId": "S0593L02",
+      "target": " condividere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "something",
+      "legoId": "S0004L01",
+      "target": " qualcosa",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0639L02U03",
+   "expect": {
+    "target_text": "vorrei stare con lei, signore",
+    "known_text": "I'd like to be with you sir",
+    "target1_audio_id": "63d37bf6-7259-486b-9503-a1df5c6c74b9",
+    "target2_audio_id": "5ae58005-686c-4a91-9b22-5c9f550ccf09"
+   },
+   "set": {
+    "target_text": "mi piacerebbe stare con lei, signore",
+    "decomposition": [
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": "mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " stare",
+      "isGhost": true
+     },
+     {
+      "known": "with you sir",
+      "legoId": "S0639L02",
+      "target": " con lei, signore",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0642L01U05",
+   "expect": {
+    "target_text": "vorrei parlare con lei, signora",
+    "known_text": "I'd like to speak with you madam",
+    "target1_audio_id": "c6eab100-661c-426f-b4e1-b4a214a28c09",
+    "target2_audio_id": "9cbdfdb9-9ca0-4902-86ab-e157d7800364"
+   },
+   "set": {
+    "target_text": "mi piacerebbe parlare con lei, signora",
+    "decomposition": [
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": "mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "to talk to",
+      "legoId": "S0088L01",
+      "target": " parlare con",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " lei,",
+      "isGhost": true
+     },
+     {
+      "known": "madam",
+      "legoId": "S0642L01",
+      "target": " signora",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0654L01U03",
+   "expect": {
+    "target_text": "vorrei poterla aiutare, signore",
+    "known_text": "I'd like to be able to help you sir",
+    "target1_audio_id": "647f97bf-8474-4932-967f-470cb92d0bea",
+    "target2_audio_id": "84b3fb3d-24fd-41ab-a1e7-3ea1ffc8122b"
+   },
+   "set": {
+    "target_text": "mi piacerebbe poterla aiutare, signore",
+    "decomposition": [
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": "mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "I can help you",
+      "legoId": "S0654L01",
+      "target": " poterla aiutare",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "sir",
+      "legoId": "S0639L01",
+      "target": " signore",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0656L02U02",
+   "expect": {
+    "target_text": "vorrei parlare con voi tutti",
+    "known_text": "I'd like to speak with you all",
+    "target1_audio_id": "35921b87-1165-4fbd-89d9-6cf38b5d677b",
+    "target2_audio_id": "6e787ecb-7ecc-4006-8feb-6fb88575bde7"
+   },
+   "set": {
+    "target_text": "mi piacerebbe parlare con voi tutti",
+    "decomposition": [
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": "mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "to speak",
+      "legoId": "S0001L02",
+      "target": " parlare",
+      "isGhost": false
+     },
+     {
+      "known": "with you all",
+      "legoId": "S0656L02",
+      "target": " con voi tutti",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0656L02U05",
+   "expect": {
+    "target_text": "la prossima volta vorrei venire con voi tutti",
+    "known_text": "next time I'd like to come with you all",
+    "target1_audio_id": "82186b90-e481-459d-aed4-33c2b5a74ee2",
+    "target2_audio_id": "74734b68-0d81-4ebd-b444-6639b1c12e03"
+   },
+   "set": {
+    "target_text": "la prossima volta mi piacerebbe venire con voi tutti",
+    "decomposition": [
+     {
+      "known": "next time",
+      "legoId": "S0465L01",
+      "target": "la prossima volta",
+      "isGhost": false
+     },
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": " mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "to come",
+      "legoId": "S0168L03",
+      "target": " venire",
+      "isGhost": false
+     },
+     {
+      "known": "with you all",
+      "legoId": "S0656L02",
+      "target": " con voi tutti",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0660L01U04",
+   "expect": {
+    "target_text": "vorrei aiutarvi oggi",
+    "known_text": "I'd like to help you all today",
+    "target1_audio_id": "7537d3ff-6879-4f62-912d-421a0b23ffea",
+    "target2_audio_id": "d2493e38-d96f-4ae9-94f0-6ce041b13da6"
+   },
+   "set": {
+    "target_text": "mi piacerebbe aiutarvi oggi",
+    "decomposition": [
+     {
+      "known": "I'd like",
+      "legoId": "S0011L01",
+      "target": "mi piacerebbe",
+      "isGhost": false
+     },
+     {
+      "known": "to help you all",
+      "legoId": "S0660L01",
+      "target": " aiutarvi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "today",
+      "legoId": "S0007L03",
+      "target": " oggi",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "spero di poter venire alla festa perché mi piacerebbe vederti",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe lasciare casa",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe condividere qualcosa",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe stare con lei, signore",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe parlare con lei, signora",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe poterla aiutare, signore",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe parlare con voi tutti",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "la prossima volta mi piacerebbe venire con voi tutti",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe aiutarvi oggi",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  }
+ ],
+ "reason": "cs #485·AQ: Kai Q23 ruling 2 Dec 13:25Z (room 01a8304d, audit d/db923b9c) — vorrei + a verb -> mi piacerebbe, the 10 rows; vorrei + a thing stays. Tiles: mi piacerebbe = S0011L01. Gender null rows so the new texts are not feminised.",
+ "apply": true
+}
