@@ -1,0 +1,500 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "a8bf11e6-0145-480d-ad6f-0f2af761f9e0",
+  "actor": "deborah-watson-commas-1207-pm",
+  "created_at": "2026-12-07T15:08:58.611Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-07T15-08-58-610Z-a8bf11e6-0145-480d-ad6f-0f2af761f9e0.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1168L03U03",
+      "set": {
+        "known_text": "if you want to come and help that would be great",
+        "target_text": "os ti isio dod i helpu fyddai hynna’n wych"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1168L02U04",
+      "set": {
+        "known_text": "if it’s true I’ll be able to change everything",
+        "target_text": "os ydy o’n wir mi fydda i’n medru newid popeth"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1165L04U05",
+      "set": {
+        "known_text": "if it’s true that would be great",
+        "target_text": "os ydy o’n wir fyddai hynna’n wych"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1165L04U04",
+      "set": {
+        "known_text": "if it’s true we must find out why",
+        "target_text": "os ydy o’n wir rhaid i ni ffeindio allan pam"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1165L04U02",
+      "set": {
+        "known_text": "if it’s true I’m sorry",
+        "target_text": "os ydy o’n wir mae’n ddrwg gen i"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1165L04B04",
+      "set": {
+        "known_text": "if it’s true I’m so happy",
+        "target_text": "os ydy o’n wir dw i mor hapus"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1621L01U07",
+      "set": {
+        "known_text": "if I had known I wouldn’t have dared",
+        "target_text": "’swn i wedi gwybod fyswn i ddim wedi meiddio"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1617L02U06",
+      "set": {
+        "known_text": "if I had known I’d have thought it was a mistake",
+        "target_text": "’swn i wedi gwybod fyswn i wedi meddwl fod o’n gamgymeriad"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1612L01U03",
+      "set": {
+        "known_text": "if I had known at the time we would have bought a perfect house",
+        "target_text": "’swn i wedi gwybod ar y pryd fysen ni wedi prynu tŷ perffaith"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1612L01B03",
+      "set": {
+        "known_text": "if I had known we would have bought",
+        "target_text": "’swn i wedi gwybod fysen ni wedi prynu"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1606L02U01",
+      "set": {
+        "known_text": "if I had known then I’d have thought about it more carefully",
+        "target_text": "’swn i wedi gwybod bryd hynny fyswn i wedi meddwl amdano fo’n fwy gofalus"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1152L03U10",
+      "set": {
+        "known_text": "if I had known what you were doing I would have done it differently",
+        "target_text": "’swn i wedi gwybod be’ oeddat ti’n gwneud fyswn i wedi gwneud o’n wahanol"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1152L03U08",
+      "set": {
+        "known_text": "if I had known I would have done it differently",
+        "target_text": "’swn i wedi gwybod fyswn i wedi gwneud o’n wahanol"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1152L03U06",
+      "set": {
+        "known_text": "if I had known what she was saying I would have done it",
+        "target_text": "’swn i wedi gwybod be’ oedd hi’n deud fyswn i wedi gwneud o"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1152L03U04",
+      "set": {
+        "known_text": "I’m sorry, if I had known I would have done it",
+        "target_text": "mae’n ddrwg gen i, ’swn i wedi gwybod fyswn i wedi gwneud o"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1152L03U03",
+      "set": {
+        "known_text": "no problem, if I had known I would have done it",
+        "target_text": "dim problem, ’swn i wedi gwybod fyswn i wedi gwneud o"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1152L03U01",
+      "set": {
+        "known_text": "if I had known I would have done it",
+        "target_text": "’swn i wedi gwybod fyswn i wedi gwneud o"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1151L01U04",
+      "set": {
+        "known_text": "if that wasn’t what you said I’m sorry",
+        "target_text": "os dim hynna ddudest ti mae’n ddrwg gen i"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "3f083c4b-c561-49dd-a9db-f04cce95d4cd",
+      "set": {
+        "text": "os ti isio dod i helpu fyddai hynna’n wych"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "f1fb1658-dfe3-4206-a465-a7140ce4ae81",
+      "set": {
+        "text": "os ti isio dod i helpu fyddai hynna’n wych"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "93b409cc-020d-4d21-b211-9db0f019fe7f",
+      "set": {
+        "text": "if you want to come and help that would be great"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "eb486e55-cd6c-4cee-81b4-c84a3ac854c3",
+      "set": {
+        "text": "os ydy o’n wir mi fydda i’n medru newid popeth"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "cae46175-604b-4514-958b-07ec5f6b4689",
+      "set": {
+        "text": "os ydy o’n wir mi fydda i’n medru newid popeth"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "4142cac0-e5ac-4aef-8a44-3b4b4ba15ae1",
+      "set": {
+        "text": "if it’s true I’ll be able to change everything"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "6df8ac84-ee8f-4f51-aaa8-4284f1257e18",
+      "set": {
+        "text": "os ydy o’n wir fyddai hynna’n wych"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "d39e844a-3068-423a-aa21-f7ceefc9b09f",
+      "set": {
+        "text": "os ydy o’n wir fyddai hynna’n wych"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "ebc41da5-e711-4b0a-b842-8a41d7cc768e",
+      "set": {
+        "text": "if it’s true that would be great"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "2b3201fe-4ca6-4259-9c8d-4dbdf46e77b5",
+      "set": {
+        "text": "os ydy o’n wir rhaid i ni ffeindio allan pam"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "a9110601-5cb8-4235-be1c-982ccafb2d72",
+      "set": {
+        "text": "os ydy o’n wir rhaid i ni ffeindio allan pam"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "329f6778-60c5-447c-8a71-8fc349a095b5",
+      "set": {
+        "text": "if it’s true we must find out why"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "c9158ad9-0d30-4706-add5-f90a2e726272",
+      "set": {
+        "text": "os ydy o’n wir mae’n ddrwg gen i"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "4f8408f9-7d19-4d72-b6f9-631ae2670827",
+      "set": {
+        "text": "os ydy o’n wir mae’n ddrwg gen i"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "eaf79842-2b11-4e09-9562-ef64822a5326",
+      "set": {
+        "text": "if it’s true I’m sorry"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "a522d416-b49b-4651-8003-81afc462ee6a",
+      "set": {
+        "text": "os ydy o’n wir dw i mor hapus"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "d80ae38a-63e3-4e54-9d6f-5de2693924ed",
+      "set": {
+        "text": "os ydy o’n wir dw i mor hapus"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1bf70072-c01c-4125-8087-7f897cbe2ff0",
+      "set": {
+        "text": "if it’s true I’m so happy"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1efb492f-934d-4925-ae8a-c030db3c23ac",
+      "set": {
+        "text": "’swn i wedi gwybod fyswn i ddim wedi meiddio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "9733e3a9-290f-477d-a1a0-e325164561c4",
+      "set": {
+        "text": "’swn i wedi gwybod fyswn i ddim wedi meiddio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1fc7e3a5-8205-4c28-9ce5-6db888b2ab8c",
+      "set": {
+        "text": "if I had known I wouldn’t have dared"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0f6c1252-dc3f-429e-999a-d5da6abe4406",
+      "set": {
+        "text": "if I had known I’d have thought it was a mistake"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "9c12c3bd-0854-4800-9e6a-62fccb922b91",
+      "set": {
+        "text": "if I had known at the time we would have bought a perfect house"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "9cf27929-241a-405f-a2c3-7cb345c8653e",
+      "set": {
+        "text": "’swn i wedi gwybod fysen ni wedi prynu"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7ad3e377-88e5-4c2d-bc26-3bae52c90701",
+      "set": {
+        "text": "’swn i wedi gwybod fysen ni wedi prynu"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "cb6d0313-7e31-4336-9e32-9dc4e378ebf1",
+      "set": {
+        "text": "if I had known we would have bought"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "3aac5713-ea71-46ea-bd22-79aa2da94caf",
+      "set": {
+        "text": "if I had known then I’d have thought about it more carefully"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "f700543b-8e05-447a-b3be-4ec633943e6d",
+      "set": {
+        "text": "’swn i wedi gwybod be’ oeddat ti’n gwneud fyswn i wedi gwneud o’n wahanol"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "547c5ed5-653c-4859-aeb5-faccd65328c3",
+      "set": {
+        "text": "’swn i wedi gwybod be’ oeddat ti’n gwneud fyswn i wedi gwneud o’n wahanol"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "46aa0100-f7ba-4180-8424-b72729bfa821",
+      "set": {
+        "text": "if I had known what you were doing I would have done it differently"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "73fbe46e-990f-4813-8106-a87cb39791d6",
+      "set": {
+        "text": "’swn i wedi gwybod fyswn i wedi gwneud o’n wahanol"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "ae56cb24-426f-42a0-a20b-4394d8b98387",
+      "set": {
+        "text": "’swn i wedi gwybod fyswn i wedi gwneud o’n wahanol"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "ba779e24-e441-4e82-8501-7cfa344d9d3b",
+      "set": {
+        "text": "’swn i wedi gwybod be’ oedd hi’n deud fyswn i wedi gwneud o"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0f3c8ced-7bcf-4f49-a024-f1b72d703a00",
+      "set": {
+        "text": "’swn i wedi gwybod be’ oedd hi’n deud fyswn i wedi gwneud o"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "04896604-3209-4254-a02f-3b32cd9612ba",
+      "set": {
+        "text": "if I had known what she was saying I would have done it"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "92daedff-d8d8-4ce1-b51c-f61ba7546f99",
+      "set": {
+        "text": "mae’n ddrwg gen i, ’swn i wedi gwybod fyswn i wedi gwneud o"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1bebdd24-3428-4813-84fa-7541eefe4080",
+      "set": {
+        "text": "mae’n ddrwg gen i, ’swn i wedi gwybod fyswn i wedi gwneud o"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "c5990c31-cba4-4302-8572-b889b11d0502",
+      "set": {
+        "text": "I’m sorry, if I had known I would have done it"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "a19054f8-e172-4a4c-a57a-06dff42bbe01",
+      "set": {
+        "text": "dim problem, ’swn i wedi gwybod fyswn i wedi gwneud o"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "4ec7d905-ae92-4e97-a231-fd654beb3ca7",
+      "set": {
+        "text": "dim problem, ’swn i wedi gwybod fyswn i wedi gwneud o"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7a7843ed-7d5f-4e98-a695-6f1312fca659",
+      "set": {
+        "text": "no problem, if I had known I would have done it"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "f82b2671-78b1-4d33-8f47-a7f76dc99579",
+      "set": {
+        "text": "’swn i wedi gwybod fyswn i wedi gwneud o"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1007b629-3731-4c0d-8159-989660b69d68",
+      "set": {
+        "text": "’swn i wedi gwybod fyswn i wedi gwneud o"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "f13a4a5d-7ba5-49b7-84ed-694ebe9916a8",
+      "set": {
+        "text": "if I had known I would have done it"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "988b15a4-f0c0-4baf-846c-d35b609a5414",
+      "set": {
+        "text": "os dim hynna ddudest ti mae’n ddrwg gen i"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7fa6b8c3-16fb-4193-a4df-7dc7b89a3377",
+      "set": {
+        "text": "os dim hynna ddudest ti mae’n ddrwg gen i"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0e9d8502-3668-4f7d-a71e-f28d1fa4195a",
+      "set": {
+        "text": "if that wasn’t what you said I’m sorry"
+      }
+    }
+  ]
+}
