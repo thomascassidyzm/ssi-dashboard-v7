@@ -1,0 +1,39 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "de77e7ac-a2a7-4505-ab4c-74e2c1e1a131",
+  "actor": "deborah-watson-commas-1207",
+  "created_at": "2026-12-07T10:56:03.437Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-07T10-56-03-437Z-de77e7ac-a2a7-4505-ab4c-74e2c1e1a131.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1110L02U05",
+      "set": {
+        "known_text": "because after we finish we must go home",
+        "target_text": "achos ar ôl i ni orffen rhaid i ni fynd adre"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1abdba66-f468-43c9-84c9-d39fbddcc615",
+      "set": {
+        "text": "achos ar ôl i ni orffen rhaid i ni fynd adre"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "2d20475c-0828-45e9-86f8-4b7fb3f97ddb",
+      "set": {
+        "text": "achos ar ôl i ni orffen rhaid i ni fynd adre"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "51beb0cb-de54-429f-84d1-ec951fa23c49",
+      "set": {
+        "text": "because after we finish we must go home"
+      }
+    }
+  ]
+}
