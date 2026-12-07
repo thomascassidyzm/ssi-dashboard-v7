@@ -37,6 +37,8 @@ const ROWS = {
     ['S1110L02U05', 3034, 'orffen', 'finish', 'achos ar ôl i ni orffen, rhaid i ni fynd adre'],
     // already applied by #321 as event 0eb8a7bd; listed here only for --verify --only S1136L02U03
     ['S1136L02U03', 3483, 'broblem', 'problem', 'dydy hi ddim yn broblem, gei di ofyn iddi hi cyn i ti adael'],
+    // Added later on 7 Dec (Deborah): Welsh only, English already 'but no problem, I want to help you'
+    ['S1141L01U06', 3547, 'problem', null, 'ond dim problem, dw i isio helpu chdi'],
   ],
 };
 // Deborah's expected English where she quoted it (compared the same way).
