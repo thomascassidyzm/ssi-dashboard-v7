@@ -1,0 +1,347 @@
+{
+ "rows": [
+  {
+   "kind": "phrase",
+   "id": "cym_sv2_for_eng:S1086L02B03",
+   "n": 3126,
+   "known": "but unfortunately I can’t remember",
+   "target": "ond yn anffodus alla i ddim cofio",
+   "newKnown": "but unfortunately, I can’t remember",
+   "newTarget": "ond yn anffodus, alla i ddim cofio",
+   "audio": {
+    "known": "6324271e-680c-46ff-baf9-cbd19e9ffa0e",
+    "target1": "4670549f-c848-43ba-9df6-e533c5058093",
+    "target2": "67779a21-a717-4af0-a15c-226b4a9fe229"
+   },
+   "presentation": null
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_sv2_for_eng:S1086L02U02",
+   "n": 3129,
+   "known": "but unfortunately I can’t remember his name",
+   "target": "ond yn anffodus alla i ddim cofio ei enw fe",
+   "newKnown": "but unfortunately, I can’t remember his name",
+   "newTarget": "ond yn anffodus, alla i ddim cofio ei enw fe",
+   "audio": {
+    "known": "fb9dfb04-0847-4f09-a0fa-376852c1096c",
+    "target1": "414037c8-5f4e-4621-8d8e-02c18c3cfa97",
+    "target2": "e4653c6c-2813-4518-afd8-14fae98205b0"
+   },
+   "presentation": null
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_sv2_for_eng:S1086L02U03",
+   "n": 3130,
+   "known": "we wanted a little more time but unfortunately it wasn’t possible",
+   "target": "o’n ni’n moyn ychydig mwy o amser ond yn anffodus doedd e ddim yn bosib",
+   "newKnown": "we wanted a little more time but unfortunately, it wasn’t possible",
+   "newTarget": "o’n ni’n moyn ychydig mwy o amser ond yn anffodus, doedd e ddim yn bosib",
+   "audio": {
+    "known": "7840c093-163d-4d2f-bb44-70f7de0ee7a5",
+    "target1": null,
+    "target2": "4515f658-11d7-482b-ad9b-ba5fb92a4fe0"
+   },
+   "presentation": null
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_sv2_for_eng:S1086L02U06",
+   "n": 3133,
+   "known": "I’m going to practise speaking because unfortunately I don’t know enough words",
+   "target": "dw i’n mynd i ymarfer siarad achos yn anffodus dw i ddim yn gwybod digon o eiriau",
+   "newKnown": "I’m going to practise speaking because unfortunately, I don’t know enough words",
+   "newTarget": "dw i’n mynd i ymarfer siarad achos yn anffodus, dw i ddim yn gwybod digon o eiriau",
+   "audio": {
+    "known": "31ae6924-4fe0-4f38-bb93-98e3c0bd28ae",
+    "target1": null,
+    "target2": "c7d534a4-c6a5-444f-bd47-0d9fd276f4df"
+   },
+   "presentation": null
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_sv2_for_eng:S1142L02U01",
+   "n": 4471,
+   "known": "it’s very kind of you unfortunately I’m not ready",
+   "target": "mae’n garedig iawn ohonot ti yn anffodus dw i ddim yn barod",
+   "newKnown": "it’s very kind of you unfortunately, I’m not ready",
+   "newTarget": "mae’n garedig iawn ohonot ti yn anffodus, dw i ddim yn barod",
+   "audio": {
+    "known": "3b2cd78f-342a-463c-b2f6-1dd42af55c97",
+    "target1": null,
+    "target2": "70c82939-07af-404d-8a87-93d841ff247c"
+   },
+   "presentation": null
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_sv2_for_eng:S1439L01U01",
+   "n": 9631,
+   "known": "they could if they wanted but unfortunately they don’t want",
+   "target": "gallen nhw ’sen nhw’n moyn ond yn anffodus so nhw’n moyn",
+   "newKnown": "they could if they wanted but unfortunately, they don’t want",
+   "newTarget": "gallen nhw ’sen nhw’n moyn ond yn anffodus, so nhw’n moyn",
+   "audio": {
+    "known": "2eb8169b-c586-4b1f-b71a-58f75be8d9d5",
+    "target1": null,
+    "target2": "c6495612-4678-48c2-9f7f-27c91f7f7626"
+   },
+   "presentation": null
+  }
+ ],
+ "skipped": [],
+ "holds": [],
+ "unknownClips": [],
+ "ops": [
+  {
+   "op": "audio.update",
+   "audio_id": "6324271e-680c-46ff-baf9-cbd19e9ffa0e",
+   "set": {
+    "text": "but unfortunately, I can’t remember"
+   },
+   "expect": {
+    "text": "but unfortunately I can’t remember"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "4670549f-c848-43ba-9df6-e533c5058093",
+   "set": {
+    "text": "ond yn anffodus, alla i ddim cofio"
+   },
+   "expect": {
+    "text": "ond yn anffodus alla i ddim cofio"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "67779a21-a717-4af0-a15c-226b4a9fe229",
+   "set": {
+    "text": "ond yn anffodus, alla i ddim cofio"
+   },
+   "expect": {
+    "text": "ond yn anffodus alla i ddim cofio"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "fb9dfb04-0847-4f09-a0fa-376852c1096c",
+   "set": {
+    "text": "but unfortunately, I can’t remember his name"
+   },
+   "expect": {
+    "text": "but unfortunately I can’t remember his name"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "414037c8-5f4e-4621-8d8e-02c18c3cfa97",
+   "set": {
+    "text": "ond yn anffodus, alla i ddim cofio ei enw fe"
+   },
+   "expect": {
+    "text": "ond yn anffodus alla i ddim cofio ei enw fe"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "e4653c6c-2813-4518-afd8-14fae98205b0",
+   "set": {
+    "text": "ond yn anffodus, alla i ddim cofio ei enw fe"
+   },
+   "expect": {
+    "text": "ond yn anffodus alla i ddim cofio ei enw fe"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "7840c093-163d-4d2f-bb44-70f7de0ee7a5",
+   "set": {
+    "text": "we wanted a little more time but unfortunately, it wasn’t possible"
+   },
+   "expect": {
+    "text": "we wanted a little more time but unfortunately it wasn’t possible"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "4515f658-11d7-482b-ad9b-ba5fb92a4fe0",
+   "set": {
+    "text": "o’n ni’n moyn ychydig mwy o amser ond yn anffodus, doedd e ddim yn bosib"
+   },
+   "expect": {
+    "text": "o’n ni’n moyn ychydig mwy o amser ond yn anffodus doedd e ddim yn bosib"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "31ae6924-4fe0-4f38-bb93-98e3c0bd28ae",
+   "set": {
+    "text": "I’m going to practise speaking because unfortunately, I don’t know enough words"
+   },
+   "expect": {
+    "text": "I’m going to practise speaking because unfortunately I don’t know enough words"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "c7d534a4-c6a5-444f-bd47-0d9fd276f4df",
+   "set": {
+    "text": "dw i’n mynd i ymarfer siarad achos yn anffodus, dw i ddim yn gwybod digon o eiriau"
+   },
+   "expect": {
+    "text": "dw i’n mynd i ymarfer siarad achos yn anffodus dw i ddim yn gwybod digon o eiriau"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "3b2cd78f-342a-463c-b2f6-1dd42af55c97",
+   "set": {
+    "text": "it’s very kind of you unfortunately, I’m not ready"
+   },
+   "expect": {
+    "text": "it’s very kind of you unfortunately I’m not ready"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "70c82939-07af-404d-8a87-93d841ff247c",
+   "set": {
+    "text": "mae’n garedig iawn ohonot ti yn anffodus, dw i ddim yn barod"
+   },
+   "expect": {
+    "text": "mae’n garedig iawn ohonot ti yn anffodus dw i ddim yn barod"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "2eb8169b-c586-4b1f-b71a-58f75be8d9d5",
+   "set": {
+    "text": "they could if they wanted but unfortunately, they don’t want"
+   },
+   "expect": {
+    "text": "they could if they wanted but unfortunately they don’t want"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "c6495612-4678-48c2-9f7f-27c91f7f7626",
+   "set": {
+    "text": "gallen nhw ’sen nhw’n moyn ond yn anffodus, so nhw’n moyn"
+   },
+   "expect": {
+    "text": "gallen nhw ’sen nhw’n moyn ond yn anffodus so nhw’n moyn"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1086L02B03",
+   "set": {
+    "known_text": "but unfortunately, I can’t remember",
+    "target_text": "ond yn anffodus, alla i ddim cofio",
+    "known_audio_id": "6324271e-680c-46ff-baf9-cbd19e9ffa0e",
+    "target1_audio_id": "4670549f-c848-43ba-9df6-e533c5058093",
+    "target2_audio_id": "67779a21-a717-4af0-a15c-226b4a9fe229"
+   },
+   "expect": {
+    "known_text": "but unfortunately I can’t remember",
+    "target_text": "ond yn anffodus alla i ddim cofio",
+    "known_audio_id": "6324271e-680c-46ff-baf9-cbd19e9ffa0e",
+    "target1_audio_id": "4670549f-c848-43ba-9df6-e533c5058093",
+    "target2_audio_id": "67779a21-a717-4af0-a15c-226b4a9fe229"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1086L02U02",
+   "set": {
+    "known_text": "but unfortunately, I can’t remember his name",
+    "target_text": "ond yn anffodus, alla i ddim cofio ei enw fe",
+    "known_audio_id": "fb9dfb04-0847-4f09-a0fa-376852c1096c",
+    "target1_audio_id": "414037c8-5f4e-4621-8d8e-02c18c3cfa97",
+    "target2_audio_id": "e4653c6c-2813-4518-afd8-14fae98205b0"
+   },
+   "expect": {
+    "known_text": "but unfortunately I can’t remember his name",
+    "target_text": "ond yn anffodus alla i ddim cofio ei enw fe",
+    "known_audio_id": "fb9dfb04-0847-4f09-a0fa-376852c1096c",
+    "target1_audio_id": "414037c8-5f4e-4621-8d8e-02c18c3cfa97",
+    "target2_audio_id": "e4653c6c-2813-4518-afd8-14fae98205b0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1086L02U03",
+   "set": {
+    "known_text": "we wanted a little more time but unfortunately, it wasn’t possible",
+    "target_text": "o’n ni’n moyn ychydig mwy o amser ond yn anffodus, doedd e ddim yn bosib",
+    "known_audio_id": "7840c093-163d-4d2f-bb44-70f7de0ee7a5",
+    "target1_audio_id": null,
+    "target2_audio_id": "4515f658-11d7-482b-ad9b-ba5fb92a4fe0"
+   },
+   "expect": {
+    "known_text": "we wanted a little more time but unfortunately it wasn’t possible",
+    "target_text": "o’n ni’n moyn ychydig mwy o amser ond yn anffodus doedd e ddim yn bosib",
+    "known_audio_id": "7840c093-163d-4d2f-bb44-70f7de0ee7a5",
+    "target1_audio_id": null,
+    "target2_audio_id": "4515f658-11d7-482b-ad9b-ba5fb92a4fe0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1086L02U06",
+   "set": {
+    "known_text": "I’m going to practise speaking because unfortunately, I don’t know enough words",
+    "target_text": "dw i’n mynd i ymarfer siarad achos yn anffodus, dw i ddim yn gwybod digon o eiriau",
+    "known_audio_id": "31ae6924-4fe0-4f38-bb93-98e3c0bd28ae",
+    "target1_audio_id": null,
+    "target2_audio_id": "c7d534a4-c6a5-444f-bd47-0d9fd276f4df"
+   },
+   "expect": {
+    "known_text": "I’m going to practise speaking because unfortunately I don’t know enough words",
+    "target_text": "dw i’n mynd i ymarfer siarad achos yn anffodus dw i ddim yn gwybod digon o eiriau",
+    "known_audio_id": "31ae6924-4fe0-4f38-bb93-98e3c0bd28ae",
+    "target1_audio_id": null,
+    "target2_audio_id": "c7d534a4-c6a5-444f-bd47-0d9fd276f4df"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1142L02U01",
+   "set": {
+    "known_text": "it’s very kind of you unfortunately, I’m not ready",
+    "target_text": "mae’n garedig iawn ohonot ti yn anffodus, dw i ddim yn barod",
+    "known_audio_id": "3b2cd78f-342a-463c-b2f6-1dd42af55c97",
+    "target1_audio_id": null,
+    "target2_audio_id": "70c82939-07af-404d-8a87-93d841ff247c"
+   },
+   "expect": {
+    "known_text": "it’s very kind of you unfortunately I’m not ready",
+    "target_text": "mae’n garedig iawn ohonot ti yn anffodus dw i ddim yn barod",
+    "known_audio_id": "3b2cd78f-342a-463c-b2f6-1dd42af55c97",
+    "target1_audio_id": null,
+    "target2_audio_id": "70c82939-07af-404d-8a87-93d841ff247c"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1439L01U01",
+   "set": {
+    "known_text": "they could if they wanted but unfortunately, they don’t want",
+    "target_text": "gallen nhw ’sen nhw’n moyn ond yn anffodus, so nhw’n moyn",
+    "known_audio_id": "2eb8169b-c586-4b1f-b71a-58f75be8d9d5",
+    "target1_audio_id": null,
+    "target2_audio_id": "c6495612-4678-48c2-9f7f-27c91f7f7626"
+   },
+   "expect": {
+    "known_text": "they could if they wanted but unfortunately they don’t want",
+    "target_text": "gallen nhw ’sen nhw’n moyn ond yn anffodus so nhw’n moyn",
+    "known_audio_id": "2eb8169b-c586-4b1f-b71a-58f75be8d9d5",
+    "target1_audio_id": null,
+    "target2_audio_id": "c6495612-4678-48c2-9f7f-27c91f7f7626"
+   }
+  }
+ ]
+}
