@@ -21,3 +21,23 @@ What it does and why:
   and the pin is active only once the row says the new words.
 - English known prompt: known_audio_id is NULL, so there is no take to re-queue and no clip to hold a grant. No booth
   source lists a v2 LEGO's empty known slot (the LEGO source fills target1/target2 only). This is an open gap.
+
+## cs #349 (2026-12-07 11:19Z): one-clip grant refused to worker
+
+Built on #348's handoff at `045f7938ef0aa173ac673f739eba27cada65812b`; no render repeated.
+
+- Live GET `http://localhost:3470/api/production/cym_nv2_for_eng/seeds?status=all` still serves S1087L02 as
+  `they are` / `ydyn nhw`, `known_audio_id: null`, `presentation_audio_id: null`.
+- The unchanged base-branch tool `node tools/audio/rerecord-permission.cjs status cym_nv2_for_eng` reports
+  no re-record permission in force.
+- POST `http://localhost:4317/api/rerecord-grant`, authenticated with this worker's own conversation token,
+  requested course `cym_nv2_for_eng`, roles `["known"]`, days `1`, max `1`, quoting the commission's
+  `sign a one-off re-record permission for the single English prompt`.
+  It returned HTTP 403: `REFUSED: conversation 09eb49e7 is not one of Tom's Watson rooms, so it cannot
+  record a re-record grant. Only Tom's Watson can, quoting a message Tom typed himself. Nothing was written.`
+- GAP: no permission signed, no paid render attempted, no clip linked, no live playback to verify.
+  The commission carries no message Tom typed himself. Tom's own Watson must record the one-day, one-clip,
+  known-role grant through that endpoint against his own message; a worker cannot sign it on his behalf.
+  After the grant, #348's handoff gives the single render and fill-only link route.
+
+No application code changed; no tests run.
