@@ -21,3 +21,16 @@ What it does and why:
   and the pin is active only once the row says the new words.
 - English known prompt: known_audio_id is NULL, so there is no take to re-queue and no clip to hold a grant. No booth
   source lists a v2 LEGO's empty known slot (the LEGO source fills target1/target2 only). This is an open gap.
+
+## cs #348 (2026-12-07 ~11:17Z): state after Tom's Watson applied the relabel
+
+- Live read (GET /api/production/cym_nv2_for_eng/seeds?status=all): S1087L02 = 'they are' / 'ydyn nhw', target1/2 still
+  acbc3d08/231d88aa, known_audio_id NULL, presentation_audio_id NULL.
+- Intro: GET /api/recording/voice/human_aran_eng serves `introsentence:17cc6bba-…` as kind 'pinned' (Record these first),
+  text 'The Welsh for <src>they are</src> is <tgt>ydyn nhw</tgt>.', recorded:false. No write was needed: the pin above went live with the row.
+- English known prompt: the clone render was REFUSED by the render door with the dry run (POST /api/audio/render, cym_nv2_for_eng,
+  role known, 'they are', seedPosition 1087): `EXISTS_IN_LANGUAGE`. 'they are' is already recorded in English in 65 clips
+  (e.g. 342cae6b-9ee4-4643-916e-81bdbc0a92e3, voice legacy_import, cym_s_for_eng known). Not retried. The slot stays empty until one of these:
+  (a) a re-record grant for cym_nv2_for_eng known (a Tom-signed tts_rerecord_permissions row), then one clone render plus
+      POST /api/production/cym_nv2_for_eng/link-clip `{"links":[{"legoId":"S1087L02","role":"known","audioId":"<new id>"}]}`; or
+  (b) a person picks one of the existing English clips and links it with the same link-clip body.
