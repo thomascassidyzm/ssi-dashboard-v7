@@ -1,0 +1,473 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "set": {
+    "known_text": "how do you all feel?",
+    "target_text": "여러분 기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "sir knows you all",
+    "target_text": "교회가 선생님을 여러분 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "slot": "known",
+   "audio_id": "95c51883-9a46-4633-9cb4-3e22b5179f18"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "slot": "target1",
+   "audio_id": "18fb318b-8c5e-4d0c-9414-e12c3e48c931"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "slot": "target2",
+   "audio_id": "4cad70c4-375b-419e-b79c-1eb9991b27fb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "set": {
+    "known_text": "are you okay, madam?",
+    "target_text": "여사님 괜찮으세요?"
+   },
+   "expect": {
+    "known_text": "she asked if he's okay",
+    "target_text": "교회가 그가 괜찮으세요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "slot": "known",
+   "audio_id": "bf6303ae-c27c-4235-b008-eff54fab3314"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "slot": "target1",
+   "audio_id": "d15683b2-b33f-411a-ba72-7510fc6f78f6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "slot": "target2",
+   "audio_id": "730b5b7b-8d33-46ce-9d3f-91ba7227d6c5"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L02B03",
+   "expect": {
+    "known_text": "they checked if it's okay",
+    "target_text": "교회가 지금 괜찮으세요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "set": {
+    "known_text": "I'm not sure, sir",
+    "target_text": "선생님 모르겠어요"
+   },
+   "expect": {
+    "known_text": "sir is not sure",
+    "target_text": "선생님을 모르겠어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "slot": "known",
+   "audio_id": "1c232589-27ca-4674-afb4-e9d6d6103d98"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "slot": "target1",
+   "audio_id": "7030696a-d804-4ce0-8f00-429f80e81af1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "slot": "target2",
+   "audio_id": "8edb27f3-e5c9-4c80-99af-b247c0697f92"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "set": {
+    "known_text": "I think you're doing well, sir",
+    "target_text": "선생님 잘 하고 계신 것 같아요"
+   },
+   "expect": {
+    "known_text": "sir is doing well I think",
+    "target_text": "선생님을 잘 하고 계신 것 같아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "slot": "known",
+   "audio_id": "972f44da-4d4f-4924-a371-4789171bad18"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "slot": "target1",
+   "audio_id": "8616b88a-5911-474a-be58-dfc84f9231cd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "slot": "target2",
+   "audio_id": "7ca0d0d5-4c3b-48db-9bb9-87d9d092fb71"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "set": {
+    "known_text": "do you feel good, sir?",
+    "target_text": "선생님 기분이 좋아요?"
+   },
+   "expect": {
+    "known_text": "sir knows the feeling",
+    "target_text": "선생님을 기분이 알아요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "slot": "known",
+   "audio_id": "d5c6de52-cecd-4904-8729-a07a880f31c6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "slot": "target1",
+   "audio_id": "e9adbe63-28f3-40eb-b971-258671bf5e96"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "slot": "target2",
+   "audio_id": "9c6a84d1-08b9-4b6e-b9ce-0eaf49e96f37"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "set": {
+    "known_text": "how do you feel, sir?",
+    "target_text": "선생님 기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "how does sir feel?",
+    "target_text": "선생님을 기분이 어때요?",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "slot": "known",
+   "audio_id": "d5cc1c1a-f3f0-408f-b6dc-8b56197ccc2d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "slot": "target1",
+   "audio_id": "82b0a360-93a4-482f-93ea-f5d474b7216c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "slot": "target2",
+   "audio_id": "787f32c0-3445-4402-a695-f4d8c5c74021"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "set": {
+    "known_text": "do you want it, madam?",
+    "target_text": "여사님 원하세요?"
+   },
+   "expect": {
+    "known_text": "sir asked the madam if she wants it",
+    "target_text": "선생님을 여사님이 원하세요?",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "slot": "known",
+   "audio_id": "9eedff7b-15f3-4461-84f6-265408a3143b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "slot": "target1",
+   "audio_id": "a31f8292-4e91-4e9b-92e2-780e307e52de"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "slot": "target2",
+   "audio_id": "d936507e-33ea-4668-80ae-0c201291a8e6"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "set": {
+    "known_text": "I can help the madam",
+    "target_text": "여사님을 도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "sir can help everyone",
+    "target_text": "선생님을 여러분을 도와드릴 수 있어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "slot": "known",
+   "audio_id": "04e14978-37e5-4cab-b53b-4bb7ea1276b7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "slot": "target1",
+   "audio_id": "a219b354-eeb5-4d66-b88e-9daf9dbf03ec"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "slot": "target2",
+   "audio_id": "f5bd34aa-6776-4ec9-8d37-ae6f83b23775"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "set": {
+    "known_text": "you're doing something, sir",
+    "target_text": "선생님 뭔가 하고 계세요"
+   },
+   "expect": {
+    "known_text": "sir is doing something",
+    "target_text": "선생님을 뭔가 하고 계세요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "slot": "known",
+   "audio_id": "fef9c2e5-4032-4a00-b019-e1d249c2c85d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "slot": "target1",
+   "audio_id": "98691098-6a3a-4686-b3a5-dd63e9996890"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "slot": "target2",
+   "audio_id": "88c1fe1e-d678-43ee-85b6-08424dbcf431"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "set": {
+    "known_text": "do you speak it, sir?",
+    "target_text": "선생님 그거 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks it",
+    "target_text": "선생님을 그걸 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "slot": "known",
+   "audio_id": "0adaee84-d527-4d44-8948-705854c04dcc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "slot": "target1",
+   "audio_id": "f4f4d2aa-5fd9-43a8-bd23-79232df1cc7b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "slot": "target2",
+   "audio_id": "2c2fce29-5f98-4f79-a968-acc096c3250d"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01U02",
+   "expect": {
+    "known_text": "sir knows everyone",
+    "target_text": "선생님을 여러분이 있어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "set": {
+    "known_text": "do you all speak Korean?",
+    "target_text": "여러분은 한국어를 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks to everyone",
+    "target_text": "선생님을 여러분은 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "slot": "known",
+   "audio_id": "975f12a0-344c-4f80-b8a7-595f78b45e4a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "slot": "target1",
+   "audio_id": "d23fcea8-01ca-4faa-b7fc-33e4f80b32fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "slot": "target2",
+   "audio_id": "15615174-5003-4e76-8e6f-083227288b96"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "set": {
+    "known_text": "do you all speak it?",
+    "target_text": "여러분 다 그거 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks to you all",
+    "target_text": "선생님을 여러분 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "slot": "known",
+   "audio_id": "27a1afa2-fc2b-4197-a952-4c1d1cb213ff"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "slot": "target1",
+   "audio_id": "c868e583-f5cd-4a3f-92f4-f2409c6319dd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "slot": "target2",
+   "audio_id": "a703f79e-e75c-4f7c-9185-d08a20c8731f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "set": {
+    "known_text": "I'm not sure if I can help you, madam",
+    "target_text": "여사님 도와드릴 수 있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she wonders if she can help sir",
+    "target_text": "선생님을 도와드릴 수 있을지 알아요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "slot": "known",
+   "audio_id": "d3735d1d-d734-4cf3-88eb-d991bae708c8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "slot": "target1",
+   "audio_id": "f7a9500e-687c-4371-be2e-5305a8483c22"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "slot": "target2",
+   "audio_id": "51cc7ae2-c2ad-445a-9a6b-79f698409885"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0654L03U06",
+   "expect": {
+    "known_text": "she told sir if she can help",
+    "target_text": "선생님을 도와드릴 수 있을지 말하세요",
+    "phrase_role": "use"
+   }
+  }
+ ]
+}

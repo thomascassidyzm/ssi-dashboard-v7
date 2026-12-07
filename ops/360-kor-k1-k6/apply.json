@@ -1,0 +1,2044 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "set": {
+    "known_text": "I'll do it next time",
+    "target_text": "다음에 할 거예요"
+   },
+   "expect": {
+    "known_text": "it'll happen next time",
+    "target_text": "교회가 다음에",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "set": {
+    "known_text": "I'm looking forward to the holiday",
+    "target_text": "휴가를 기대해요"
+   },
+   "expect": {
+    "known_text": "for the holiday",
+    "target_text": "교회가 휴가를",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "set": {
+    "known_text": "the holidays are good",
+    "target_text": "휴가는 좋아요"
+   },
+   "expect": {
+    "known_text": "holidays are good",
+    "target_text": "교회가 휴가는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0578L01B03",
+   "expect": {
+    "known_text": "it is warmer",
+    "target_text": "교회가 더 따뜻한",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "set": {
+    "known_text": "I found the children",
+    "target_text": "아이들을 찾았어요"
+   },
+   "expect": {
+    "known_text": "the children go",
+    "target_text": "교회가 아이들을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0582L03B03",
+   "expect": {
+    "known_text": "what's it like around here?",
+    "target_text": "교회가 여기서 어때요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "set": {
+    "known_text": "I'm tired every morning",
+    "target_text": "매일 아침 피곤해요"
+   },
+   "expect": {
+    "known_text": "every morning here",
+    "target_text": "교회가 매일 아침",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0584L03B03",
+   "expect": {
+    "known_text": "mountains every morning",
+    "target_text": "교회가 산을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "set": {
+    "known_text": "she is tired",
+    "target_text": "그녀는 피곤해요"
+   },
+   "expect": {
+    "known_text": "she insisted",
+    "target_text": "교회가 그녀는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0588L01B02",
+   "set": {
+    "target_text": "그래서 그녀는 갔어요"
+   },
+   "expect": {
+    "known_text": "so she went",
+    "target_text": "교회가 그래서",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "set": {
+    "known_text": "I found the road",
+    "target_text": "길을 찾았어요"
+   },
+   "expect": {
+    "known_text": "along the main road",
+    "target_text": "교회가 길을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "set": {
+    "known_text": "I'm still tired",
+    "target_text": "아직도 피곤해요"
+   },
+   "expect": {
+    "known_text": "still she went",
+    "target_text": "교회가 아직도",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "set": {
+    "known_text": "he asked",
+    "target_text": "그가 물어봤어요"
+   },
+   "expect": {
+    "known_text": "he went",
+    "target_text": "교회가 그가",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "set": {
+    "known_text": "I asked about it",
+    "target_text": "그것에 대해 물어봤어요"
+   },
+   "expect": {
+    "known_text": "stories about it",
+    "target_text": "교회가 그것에 대해",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "set": {
+    "known_text": "I think he must have heard about it",
+    "target_text": "그가 그것에 대해 들었을 거라고 생각해요"
+   },
+   "expect": {
+    "known_text": "he must have heard about it I think",
+    "target_text": "교회가 들었을 거라고 생각해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "set": {
+    "known_text": "he's tired",
+    "target_text": "그는 피곤해요"
+   },
+   "expect": {
+    "known_text": "he heard",
+    "target_text": "교회가 그는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "set": {
+    "known_text": "what he was doing",
+    "target_text": "그가 뭘 하고 있었는지에"
+   },
+   "expect": {
+    "known_text": "she was doing",
+    "target_text": "교회가 하고 있었는지에",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "set": {
+    "known_text": "stories about what they were doing",
+    "target_text": "그들이 뭘 하고 있었는지에 대한 이야기를"
+   },
+   "expect": {
+    "known_text": "about that",
+    "target_text": "교회가 대한",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0599L03B03",
+   "expect": {
+    "known_text": "if told gladly would have driven",
+    "target_text": "교회가 말해 줬으면 기꺼이 운전했을 거예요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "set": {
+    "known_text": "I'm not sure how it all started",
+    "target_text": "어떻게 다 시작됐는지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she knew how all started",
+    "target_text": "교회가 다 시작됐는지",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "set": {
+    "known_text": "I asked then",
+    "target_text": "그때 물어봤어요"
+   },
+   "expect": {
+    "known_text": "back then",
+    "target_text": "교회가 그때",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0604L02B03",
+   "expect": {
+    "known_text": "she may stay",
+    "target_text": "교회가 있어도",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "set": {
+    "known_text": "that you think so",
+    "target_text": "그렇게 생각한다고"
+   },
+   "expect": {
+    "known_text": "she said she thought that",
+    "target_text": "교회가 생각한다고",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "set": {
+    "known_text": "that's not a problem",
+    "target_text": "그건 문제가 안 돼요"
+   },
+   "expect": {
+    "known_text": "that it was",
+    "target_text": "교회가 그건",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "set": {
+    "known_text": "I asked for the last time",
+    "target_text": "마지막으로 물어봤어요"
+   },
+   "expect": {
+    "known_text": "last saw",
+    "target_text": "교회가 마지막으로",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "set": {
+    "known_text": "it's useful",
+    "target_text": "그것이 도움이 돼요"
+   },
+   "expect": {
+    "known_text": "she knew that",
+    "target_text": "교회가 그것이",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "set": {
+    "known_text": "the children are tired",
+    "target_text": "아이들이 피곤해요"
+   },
+   "expect": {
+    "known_text": "the children were there",
+    "target_text": "교회가 아이들이",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0634L03B03",
+   "set": {
+    "known_text": "she wants one",
+    "target_text": "그녀는 하나 원해요"
+   },
+   "expect": {
+    "known_text": "she'd like one",
+    "target_text": "교회가 하나",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0635L01B02",
+   "expect": {
+    "known_text": "jane's thing",
+    "target_text": "교회가 제인의",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0636L01B02",
+   "set": {
+    "known_text": "that one over there is good",
+    "target_text": "저건 좋아요"
+   },
+   "expect": {
+    "known_text": "that's it over there",
+    "target_text": "교회가 저건",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0644L02B02",
+   "set": {
+    "known_text": "can you say that?",
+    "target_text": "그거 말해 줄 수 있어요?"
+   },
+   "expect": {
+    "known_text": "sir said that",
+    "target_text": "교회가 선생님 그거 했어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0645L02B03",
+   "set": {
+    "known_text": "I can help you, sir",
+    "target_text": "선생님 도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "sir knows he can help",
+    "target_text": "교회가 도와드릴 수 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0645L03B02",
+   "set": {
+    "known_text": "I can help",
+    "target_text": "도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "she can do it",
+    "target_text": "교회가 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0646L02B02",
+   "expect": {
+    "known_text": "she thinks about something",
+    "target_text": "교회가 뭔가를 생각하려고 해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0646L02B03",
+   "set": {
+    "known_text": "do you want something?",
+    "target_text": "뭔가를 원하세요?"
+   },
+   "expect": {
+    "known_text": "she wants something",
+    "target_text": "교회가 뭔가를 원하세요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0648L02B02",
+   "set": {
+    "known_text": "what you said, sir",
+    "target_text": "선생님 말씀하신 것"
+   },
+   "expect": {
+    "known_text": "sir knows what was said",
+    "target_text": "교회가 선생님 말씀하신 것 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0648L02B03",
+   "expect": {
+    "known_text": "she remembers what was said",
+    "target_text": "교회가 말씀하신 것 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0651L02B02",
+   "set": {
+    "known_text": "how did you find it?",
+    "target_text": "어떻게 찾았어요?"
+   },
+   "expect": {
+    "known_text": "how does sir know?",
+    "target_text": "교회가 선생님 어떻게 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0651L02B03",
+   "set": {
+    "known_text": "how it all started",
+    "target_text": "어떻게 다 시작됐는지"
+   },
+   "expect": {
+    "known_text": "how does it feel?",
+    "target_text": "교회가 기분이 어떻게 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0652L03B03",
+   "set": {
+    "known_text": "what do you need, sir?",
+    "target_text": "선생님 뭐가 필요하세요?"
+   },
+   "expect": {
+    "known_text": "she knows she needs it",
+    "target_text": "교회가 무엇이 필요하세요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L02B03",
+   "set": {
+    "known_text": "I'm not sure if I can help you, sir",
+    "target_text": "선생님 도와드릴 수 있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she wonders if she can help",
+    "target_text": "교회가 선생님을 도와드릴 수 있을지",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L03B03",
+   "set": {
+    "known_text": "whether I can help you, sir",
+    "target_text": "선생님 도와드릴 수 있을지"
+   },
+   "expect": {
+    "known_text": "she wonders if she can help",
+    "target_text": "교회가 도와드릴 수 있을지 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0654L04B02",
+   "expect": {
+    "known_text": "she's not sure about helping",
+    "target_text": "교회가 도와드릴 수 있을지 모르겠어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L04B03",
+   "set": {
+    "known_text": "I'm not sure if I can",
+    "target_text": "있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she's not sure about it",
+    "target_text": "교회가 있을지 모르겠어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L03B03",
+   "set": {
+    "known_text": "how do you feel, madam?",
+    "target_text": "여사님 기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "how does sir feel?",
+    "target_text": "교회가 선생님을 어때요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02B03",
+   "expect": {
+    "known_text": "she knows what everyone wants",
+    "target_text": "교회가 여러분 원하세요 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0660L02B03",
+   "set": {
+    "known_text": "I can help you, sir",
+    "target_text": "선생님 도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "sir can help everyone",
+    "target_text": "교회가 선생님을 여러분을 도와드릴 수",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0660L03B01",
+   "set": {
+    "known_text": "can do",
+    "target_text": "있어요"
+   },
+   "expect": {
+    "known_text": "she can",
+    "target_text": "교회가 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0661L03B02",
+   "set": {
+    "known_text": "you're doing something, madam",
+    "target_text": "여사님 뭔가 하고 계세요"
+   },
+   "expect": {
+    "known_text": "the madam is doing something",
+    "target_text": "교회가 여사님이 뭔가 하고 계세요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0661L03B03",
+   "expect": {
+    "known_text": "together they're doing something",
+    "target_text": "교회가 같이 뭔가 하고 계세요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0662L03B02",
+   "set": {
+    "known_text": "you all speak it",
+    "target_text": "여러분 다 그거 말해요"
+   },
+   "expect": {
+    "known_text": "everyone says it",
+    "target_text": "교회가 여러분 그걸 말해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0662L03B03",
+   "set": {
+    "known_text": "she speaks Korean",
+    "target_text": "그녀는 한국어를 말해요"
+   },
+   "expect": {
+    "known_text": "she said it",
+    "target_text": "교회가 그걸 말해요 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01B03",
+   "expect": {
+    "known_text": "sir knows everyone",
+    "target_text": "교회가 선생님을 여러분이 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0666L01B02",
+   "set": {
+    "known_text": "are you all okay?",
+    "target_text": "여러분은 괜찮아요?"
+   },
+   "expect": {
+    "known_text": "sir told everyone",
+    "target_text": "교회가 선생님을 여러분은 말해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0666L01B03",
+   "expect": {
+    "known_text": "everyone is here",
+    "target_text": "교회가 여러분은 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L01B02",
+   "set": {
+    "known_text": "do you all want to go?",
+    "target_text": "여러분 다 가고 싶어요?"
+   },
+   "expect": {
+    "known_text": "you all are here",
+    "target_text": "교회가 여러분 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "set": {
+    "known_text": "how do you all feel?",
+    "target_text": "여러분 기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "sir knows you all",
+    "target_text": "교회가 선생님을 여러분 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "set": {
+    "known_text": "are you okay, madam?",
+    "target_text": "여사님 괜찮으세요?"
+   },
+   "expect": {
+    "known_text": "she asked if he's okay",
+    "target_text": "교회가 그가 괜찮으세요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L02B03",
+   "expect": {
+    "known_text": "they checked if it's okay",
+    "target_text": "교회가 지금 괜찮으세요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "set": {
+    "known_text": "I'm not sure, sir",
+    "target_text": "선생님 모르겠어요"
+   },
+   "expect": {
+    "known_text": "sir is not sure",
+    "target_text": "선생님을 모르겠어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "set": {
+    "known_text": "I think you're doing well, sir",
+    "target_text": "선생님 잘 하고 계신 것 같아요"
+   },
+   "expect": {
+    "known_text": "sir is doing well I think",
+    "target_text": "선생님을 잘 하고 계신 것 같아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "set": {
+    "known_text": "do you feel good, sir?",
+    "target_text": "선생님 기분이 좋아요?"
+   },
+   "expect": {
+    "known_text": "sir knows the feeling",
+    "target_text": "선생님을 기분이 알아요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "set": {
+    "known_text": "how do you feel, sir?",
+    "target_text": "선생님 기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "how does sir feel?",
+    "target_text": "선생님을 기분이 어때요?",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "set": {
+    "known_text": "do you want it, madam?",
+    "target_text": "여사님 원하세요?"
+   },
+   "expect": {
+    "known_text": "sir asked the madam if she wants it",
+    "target_text": "선생님을 여사님이 원하세요?",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "set": {
+    "known_text": "I can help the madam",
+    "target_text": "여사님을 도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "sir can help everyone",
+    "target_text": "선생님을 여러분을 도와드릴 수 있어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "set": {
+    "known_text": "you're doing something, sir",
+    "target_text": "선생님 뭔가 하고 계세요"
+   },
+   "expect": {
+    "known_text": "sir is doing something",
+    "target_text": "선생님을 뭔가 하고 계세요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "set": {
+    "known_text": "do you speak it, sir?",
+    "target_text": "선생님 그거 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks it",
+    "target_text": "선생님을 그걸 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01U02",
+   "expect": {
+    "known_text": "sir knows everyone",
+    "target_text": "선생님을 여러분이 있어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "set": {
+    "known_text": "do you all speak Korean?",
+    "target_text": "여러분은 한국어를 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks to everyone",
+    "target_text": "선생님을 여러분은 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "set": {
+    "known_text": "do you all speak it?",
+    "target_text": "여러분 다 그거 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks to you all",
+    "target_text": "선생님을 여러분 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "set": {
+    "known_text": "I'm not sure if I can help you, madam",
+    "target_text": "여사님 도와드릴 수 있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she wonders if she can help sir",
+    "target_text": "선생님을 도와드릴 수 있을지 알아요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0654L03U06",
+   "expect": {
+    "known_text": "she told sir if she can help",
+    "target_text": "선생님을 도와드릴 수 있을지 말하세요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "slot": "known",
+   "audio_id": "7ff8dd31-b3fc-4598-a1c6-855e849c5b78"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "slot": "target1",
+   "audio_id": "54c04534-0749-4325-a36e-1cf279327964"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "slot": "target2",
+   "audio_id": "948acd28-bc39-472b-a714-378da705833e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "slot": "known",
+   "audio_id": "a127c69d-ae33-4663-a055-65579e31d944"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "slot": "target1",
+   "audio_id": "04d6b7a0-69e0-4406-82b3-914af56282b7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "slot": "target2",
+   "audio_id": "02b8589a-71f6-4fdb-b6d2-0c23e1a12c88"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "slot": "known",
+   "audio_id": "0edcd3bf-cfc0-4943-b557-db6926b95195"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "slot": "target1",
+   "audio_id": "16bdc3c5-feac-425f-9bd4-2b57c3801efd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "slot": "target2",
+   "audio_id": "48aaa258-b384-4b65-9b7b-8cf93ae1bab4"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "slot": "known",
+   "audio_id": "25e0e7e4-f556-44a9-b536-6d79dc5f766a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "slot": "target1",
+   "audio_id": "5224a38b-1490-45d9-9efb-25a59c855ac3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "slot": "target2",
+   "audio_id": "7636c3c9-3848-4102-b7af-819e96b6934c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "slot": "known",
+   "audio_id": "c6bea0f4-496d-49a4-b359-29d2f659ac2e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "slot": "target1",
+   "audio_id": "7f3501d7-9ea4-42a6-b1ce-0a1ae404a5a8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "slot": "target2",
+   "audio_id": "ce0ab3d5-3004-4244-91d6-f3f85b3559e0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "slot": "known",
+   "audio_id": "877b5a5d-37b6-4813-9b35-e343369242c8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "slot": "target1",
+   "audio_id": "358fd1b5-d393-4baa-8c82-345baf7e280b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "slot": "target2",
+   "audio_id": "1ce3f56f-04f3-4377-885e-42ed0eafcdfe"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0588L01B02",
+   "slot": "target1",
+   "audio_id": "716437b4-fd1c-4ce0-bc08-9fa384cb4b41"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0588L01B02",
+   "slot": "target2",
+   "audio_id": "9b47117b-c1c2-4e55-a80f-aba509f93b9c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "slot": "known",
+   "audio_id": "893c1069-c00e-4d8d-88fc-7e83ae4ecdb5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "slot": "target1",
+   "audio_id": "efc4b51e-b6e2-4926-add4-816de3e2f833"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "slot": "target2",
+   "audio_id": "259a3efe-730e-415c-9a01-a6bc81e4e300"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "slot": "known",
+   "audio_id": "c912b15b-aa33-4379-9040-7a3c446fbe44"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "slot": "target1",
+   "audio_id": "d4e521d2-6b49-47cb-8397-628806c810bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "slot": "target2",
+   "audio_id": "a5293c13-a1c0-4821-90c5-89860e5fc937"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "slot": "known",
+   "audio_id": "40153550-326a-4a04-999f-03396176455a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "slot": "target1",
+   "audio_id": "d4fa600c-4a87-43fa-bfdd-8cbf7ada5b75"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "slot": "target2",
+   "audio_id": "a981af59-3e98-4368-81ea-3388dc71b259"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "slot": "known",
+   "audio_id": "6cd2ec81-9014-4bbb-ac77-7a266ef676f1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "slot": "target1",
+   "audio_id": "b5e0a203-dfb5-4d21-9dec-82a2c9e2d75f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "slot": "target2",
+   "audio_id": "3aa3eacc-e82f-46f8-8c2f-ba963bff84d0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "slot": "known",
+   "audio_id": "46cad48d-8fbc-47a9-b54e-ab2596fbcba9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "slot": "target1",
+   "audio_id": "edc3ddcd-7f8f-451f-a39d-147a3199c1a3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "slot": "target2",
+   "audio_id": "def5618f-0c32-4c10-81e0-2cd17e343e53"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "slot": "known",
+   "audio_id": "ca953836-99c3-4983-9adc-b57cd8672add"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "slot": "target1",
+   "audio_id": "05550a07-ff6a-4480-a9af-2d060f03436c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "slot": "target2",
+   "audio_id": "4377136a-108e-45f1-b77a-0f9cb7babab3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "slot": "known",
+   "audio_id": "e9b94709-5936-4320-b6a8-5cf5c42079ea"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "slot": "target1",
+   "audio_id": "874fcade-e033-4e22-b223-fcd9a33060b0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "slot": "target2",
+   "audio_id": "48d427be-fc96-440e-b963-71ae95dc4b8b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "slot": "known",
+   "audio_id": "58a26957-2eb0-4758-b273-586d1325ff4c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "slot": "target1",
+   "audio_id": "de5c0af8-b62b-484c-af17-7fe8a58ff101"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "slot": "target2",
+   "audio_id": "3114a912-4b0c-4efb-8e96-684dd16faa17"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "slot": "known",
+   "audio_id": "8d7c5d3c-d6e2-48d0-ac0e-20b8538330ad"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "slot": "target1",
+   "audio_id": "40bf7615-c10b-4edf-9f5d-49cb4fc3e4d8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "slot": "target2",
+   "audio_id": "e15578fa-ef85-4825-b847-4472cd93af5e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "slot": "known",
+   "audio_id": "b48fc548-914b-45d0-b286-a8f1bd6ca399"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "slot": "target1",
+   "audio_id": "aea6b5fe-a398-4d79-b85a-be5c47b782c5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "slot": "target2",
+   "audio_id": "3ec65e96-06c3-4aac-adc4-9429b5b19418"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "slot": "known",
+   "audio_id": "47456f9a-870e-4c85-9bb8-51bb2588935d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "slot": "target1",
+   "audio_id": "931a6e5d-ca85-4601-8604-eb8bca373647"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "slot": "target2",
+   "audio_id": "25f2ea44-618f-4fb2-a746-8f93eed7e710"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "slot": "known",
+   "audio_id": "f15ad662-41ae-42fa-9650-9bf60266a7b3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "slot": "target1",
+   "audio_id": "780f585d-e791-411c-8230-84d08bab014b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "slot": "target2",
+   "audio_id": "cf629e1f-bcd1-43b1-b0cb-804a109313ac"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "slot": "known",
+   "audio_id": "452f1783-389d-41c1-8673-2474a389cf19"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "slot": "target1",
+   "audio_id": "4bc639b8-5d27-4a41-b4c3-52e9eea52302"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "slot": "target2",
+   "audio_id": "889651d5-5146-4333-b2d2-29c14ad9d215"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "slot": "known",
+   "audio_id": "cecbceb4-a7c9-44f4-9566-b9ce39da828c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "slot": "target1",
+   "audio_id": "31905594-f6a2-4225-a082-d95cf37c8322"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "slot": "target2",
+   "audio_id": "d62bc519-2f0a-4e99-b815-f20d64f37bba"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "slot": "known",
+   "audio_id": "45ec79ca-f292-4a83-a75e-a0618f9fd7af"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "slot": "target1",
+   "audio_id": "a49c4dd3-2af1-4a63-9035-298554a6503d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "slot": "target2",
+   "audio_id": "df265f91-a0b1-4a8c-9a80-f3395d39bb5d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0634L03B03",
+   "slot": "known",
+   "audio_id": "0eb57ad7-d3fd-47cc-ba52-ae33fcb5904b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0634L03B03",
+   "slot": "target1",
+   "audio_id": "355b0a28-9622-4369-90da-474398556496"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0634L03B03",
+   "slot": "target2",
+   "audio_id": "25907942-c284-4df4-8db5-338496aa682b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0636L01B02",
+   "slot": "known",
+   "audio_id": "5c1c9e78-33f5-4615-b530-2e12495771ac"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0636L01B02",
+   "slot": "target1",
+   "audio_id": "44a5c5fa-749c-4cbf-ad38-b8addb341234"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0636L01B02",
+   "slot": "target2",
+   "audio_id": "17e31737-a587-493c-b44c-65f960d2ed4d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0644L02B02",
+   "slot": "known",
+   "audio_id": "a91d11f9-267d-40f3-80fa-6ed32aca77d3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0644L02B02",
+   "slot": "target1",
+   "audio_id": "23248a98-de1a-424b-b1dc-55b5b3cb5f4e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0644L02B02",
+   "slot": "target2",
+   "audio_id": "8f1658e3-7b12-47bc-9bdf-2f3faf8921cf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0645L02B03",
+   "slot": "known",
+   "audio_id": "024e6931-867e-48b4-bb69-6a6d2f49fc2e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0645L02B03",
+   "slot": "target1",
+   "audio_id": "0d4def00-0125-40b5-a620-b3b215df82c1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0645L02B03",
+   "slot": "target2",
+   "audio_id": "ffc6dd74-36c1-43b8-b853-dc54d05237a0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0645L03B02",
+   "slot": "known",
+   "audio_id": "4c249130-894f-4d4c-bd2e-0d13df2bf21d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0645L03B02",
+   "slot": "target1",
+   "audio_id": "f5e26e1a-002f-40d7-9397-37f37546b5a9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0645L03B02",
+   "slot": "target2",
+   "audio_id": "e5ccddb8-94ca-46e8-88ef-3e4c76ab330c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0646L02B03",
+   "slot": "known",
+   "audio_id": "57ca0edc-0e47-4734-ab42-e52cf7682318"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0646L02B03",
+   "slot": "target1",
+   "audio_id": "e04e814e-0a03-414b-80a0-c25ac53b948e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0646L02B03",
+   "slot": "target2",
+   "audio_id": "3d9027b2-c98b-43c3-8772-1fa0e8d99771"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0648L02B02",
+   "slot": "known",
+   "audio_id": "ff6193bc-646d-4387-80eb-0a8ba1755296"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0648L02B02",
+   "slot": "target1",
+   "audio_id": "808d8a8c-5521-49e5-8d21-4118cd18a15f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0648L02B02",
+   "slot": "target2",
+   "audio_id": "a503d820-4504-4aa9-b10d-1aef45fac23c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0651L02B02",
+   "slot": "known",
+   "audio_id": "a2a95689-74dc-482c-99b6-3e2467b81e3d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0651L02B02",
+   "slot": "target1",
+   "audio_id": "b6de219a-9eaf-4117-b6fa-163c4322c233"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0651L02B02",
+   "slot": "target2",
+   "audio_id": "a40354c8-d2e1-4a51-b824-c3d6cd04b850"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0651L02B03",
+   "slot": "known",
+   "audio_id": "6bde687d-16f5-4b5a-8c56-5335b65adae3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0651L02B03",
+   "slot": "target1",
+   "audio_id": "2013d7d4-274c-40b4-96bb-4f9e9ea0bf24"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0651L02B03",
+   "slot": "target2",
+   "audio_id": "08a1115d-a15d-4036-9e8d-01b34d25277e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0652L03B03",
+   "slot": "known",
+   "audio_id": "41998b4e-b736-4482-b8d3-bda659a8e5f6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0652L03B03",
+   "slot": "target1",
+   "audio_id": "8b75f572-6840-45f9-b2c1-b4401cc3997a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0652L03B03",
+   "slot": "target2",
+   "audio_id": "540f905d-0e35-4cbd-b28d-b16ae3cad65b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L02B03",
+   "slot": "known",
+   "audio_id": "d4f3740c-a79f-4fe8-8bfa-097ff5a8b3c8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L02B03",
+   "slot": "target1",
+   "audio_id": "a9f97497-a985-4d42-9286-14aef9f00a74"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L02B03",
+   "slot": "target2",
+   "audio_id": "cd9d7f83-254f-4208-8994-bcf82124f0b4"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03B03",
+   "slot": "known",
+   "audio_id": "b4bfd2e9-6b06-4f68-bc63-715230bcb04c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03B03",
+   "slot": "target1",
+   "audio_id": "41c1abf1-6b8d-47cd-92b3-b8619738b8ce"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03B03",
+   "slot": "target2",
+   "audio_id": "067e2ce6-8b52-4ed2-b4ed-a3ee661bf1f6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04B03",
+   "slot": "known",
+   "audio_id": "d4d2a4ce-db95-4882-9fbe-f7e1f0a9480f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04B03",
+   "slot": "target1",
+   "audio_id": "8728acae-6e43-4155-bbf8-7efb21f123fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04B03",
+   "slot": "target2",
+   "audio_id": "1c3cf320-a649-4504-9a3c-543e31781c29"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03B03",
+   "slot": "known",
+   "audio_id": "cc6823b0-748a-4655-b0f6-beea48f72a15"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03B03",
+   "slot": "target1",
+   "audio_id": "640961ef-3942-4f2a-b457-11e9da63027f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03B03",
+   "slot": "target2",
+   "audio_id": "54bad88e-4957-426c-9185-6b9d70b656c7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02B03",
+   "slot": "known",
+   "audio_id": "024e6931-867e-48b4-bb69-6a6d2f49fc2e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02B03",
+   "slot": "target1",
+   "audio_id": "0d4def00-0125-40b5-a620-b3b215df82c1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02B03",
+   "slot": "target2",
+   "audio_id": "ffc6dd74-36c1-43b8-b853-dc54d05237a0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L03B01",
+   "slot": "known",
+   "audio_id": "5f1e0984-5a7e-4ee9-a1d4-613cee1aba85"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L03B01",
+   "slot": "target1",
+   "audio_id": "8e9c29f0-bf20-4360-a782-09d4fa76e540"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L03B01",
+   "slot": "target2",
+   "audio_id": "c532a2dc-ca82-4df7-969a-c435a8c0addf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03B02",
+   "slot": "known",
+   "audio_id": "28c32b2a-23cf-4e4d-a952-6d4f2a3311a9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03B02",
+   "slot": "target1",
+   "audio_id": "bc8c2d27-6f0d-408d-9186-1dcbd5e6f38a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03B02",
+   "slot": "target2",
+   "audio_id": "52333fff-84e4-4fa8-88c1-76b3e6e7db25"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03B02",
+   "slot": "known",
+   "audio_id": "a604eb2b-12b4-43d5-91c9-deaf763604bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03B02",
+   "slot": "target1",
+   "audio_id": "cea9b13a-1c62-4e77-ae5d-85148cafaa00"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03B02",
+   "slot": "target2",
+   "audio_id": "b07a9a09-59c6-48dd-ae56-108e39ea482b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03B03",
+   "slot": "known",
+   "audio_id": "a3690b80-fdf9-4ada-baa4-66059afebc29"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03B03",
+   "slot": "target1",
+   "audio_id": "7a6aae9f-aa0f-43a7-b02f-8179ed085007"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03B03",
+   "slot": "target2",
+   "audio_id": "2d84259f-c936-46a3-b97d-a398fc642c59"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01B02",
+   "slot": "known",
+   "audio_id": "ab777825-5548-4720-8cca-c1231d17818e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01B02",
+   "slot": "target1",
+   "audio_id": "ddf6bdc8-35a1-480f-ba5a-e6532d54c74d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01B02",
+   "slot": "target2",
+   "audio_id": "71ccacdf-9ecd-4550-b87e-9facd5ef6e5d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B02",
+   "slot": "known",
+   "audio_id": "3ea02f9c-1ebe-42fb-b4d7-61c6fc025023"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B02",
+   "slot": "target1",
+   "audio_id": "16be6480-8ba5-41a4-bb7c-a6b44c5f31b5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B02",
+   "slot": "target2",
+   "audio_id": "52f2eedc-17ad-4169-a314-db5c86100790"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "slot": "known",
+   "audio_id": "95c51883-9a46-4633-9cb4-3e22b5179f18"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "slot": "target1",
+   "audio_id": "18fb318b-8c5e-4d0c-9414-e12c3e48c931"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "slot": "target2",
+   "audio_id": "4cad70c4-375b-419e-b79c-1eb9991b27fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "slot": "known",
+   "audio_id": "bf6303ae-c27c-4235-b008-eff54fab3314"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "slot": "target1",
+   "audio_id": "d15683b2-b33f-411a-ba72-7510fc6f78f6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "slot": "target2",
+   "audio_id": "730b5b7b-8d33-46ce-9d3f-91ba7227d6c5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "slot": "known",
+   "audio_id": "1c232589-27ca-4674-afb4-e9d6d6103d98"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "slot": "target1",
+   "audio_id": "7030696a-d804-4ce0-8f00-429f80e81af1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "slot": "target2",
+   "audio_id": "8edb27f3-e5c9-4c80-99af-b247c0697f92"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "slot": "known",
+   "audio_id": "972f44da-4d4f-4924-a371-4789171bad18"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "slot": "target1",
+   "audio_id": "8616b88a-5911-474a-be58-dfc84f9231cd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "slot": "target2",
+   "audio_id": "7ca0d0d5-4c3b-48db-9bb9-87d9d092fb71"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "slot": "known",
+   "audio_id": "d5c6de52-cecd-4904-8729-a07a880f31c6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "slot": "target1",
+   "audio_id": "e9adbe63-28f3-40eb-b971-258671bf5e96"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "slot": "target2",
+   "audio_id": "9c6a84d1-08b9-4b6e-b9ce-0eaf49e96f37"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "slot": "known",
+   "audio_id": "d5cc1c1a-f3f0-408f-b6dc-8b56197ccc2d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "slot": "target1",
+   "audio_id": "82b0a360-93a4-482f-93ea-f5d474b7216c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "slot": "target2",
+   "audio_id": "787f32c0-3445-4402-a695-f4d8c5c74021"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "slot": "known",
+   "audio_id": "9eedff7b-15f3-4461-84f6-265408a3143b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "slot": "target1",
+   "audio_id": "a31f8292-4e91-4e9b-92e2-780e307e52de"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "slot": "target2",
+   "audio_id": "d936507e-33ea-4668-80ae-0c201291a8e6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "slot": "known",
+   "audio_id": "04e14978-37e5-4cab-b53b-4bb7ea1276b7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "slot": "target1",
+   "audio_id": "a219b354-eeb5-4d66-b88e-9daf9dbf03ec"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "slot": "target2",
+   "audio_id": "f5bd34aa-6776-4ec9-8d37-ae6f83b23775"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "slot": "known",
+   "audio_id": "fef9c2e5-4032-4a00-b019-e1d249c2c85d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "slot": "target1",
+   "audio_id": "98691098-6a3a-4686-b3a5-dd63e9996890"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "slot": "target2",
+   "audio_id": "88c1fe1e-d678-43ee-85b6-08424dbcf431"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "slot": "known",
+   "audio_id": "0adaee84-d527-4d44-8948-705854c04dcc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "slot": "target1",
+   "audio_id": "f4f4d2aa-5fd9-43a8-bd23-79232df1cc7b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "slot": "target2",
+   "audio_id": "2c2fce29-5f98-4f79-a968-acc096c3250d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "slot": "known",
+   "audio_id": "975f12a0-344c-4f80-b8a7-595f78b45e4a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "slot": "target1",
+   "audio_id": "d23fcea8-01ca-4faa-b7fc-33e4f80b32fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "slot": "target2",
+   "audio_id": "15615174-5003-4e76-8e6f-083227288b96"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "slot": "known",
+   "audio_id": "27a1afa2-fc2b-4197-a952-4c1d1cb213ff"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "slot": "target1",
+   "audio_id": "c868e583-f5cd-4a3f-92f4-f2409c6319dd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "slot": "target2",
+   "audio_id": "a703f79e-e75c-4f7c-9185-d08a20c8731f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "slot": "known",
+   "audio_id": "d3735d1d-d734-4cf3-88eb-d991bae708c8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "slot": "target1",
+   "audio_id": "f7a9500e-687c-4371-be2e-5305a8483c22"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "slot": "target2",
+   "audio_id": "51cc7ae2-c2ad-445a-9a6b-79f698409885"
+  }
+ ]
+}

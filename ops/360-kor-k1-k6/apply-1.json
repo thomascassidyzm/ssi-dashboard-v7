@@ -1,0 +1,789 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "set": {
+    "known_text": "I'll do it next time",
+    "target_text": "다음에 할 거예요"
+   },
+   "expect": {
+    "known_text": "it'll happen next time",
+    "target_text": "교회가 다음에",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "slot": "known",
+   "audio_id": "7ff8dd31-b3fc-4598-a1c6-855e849c5b78"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "slot": "target1",
+   "audio_id": "54c04534-0749-4325-a36e-1cf279327964"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "slot": "target2",
+   "audio_id": "948acd28-bc39-472b-a714-378da705833e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "set": {
+    "known_text": "I'm looking forward to the holiday",
+    "target_text": "휴가를 기대해요"
+   },
+   "expect": {
+    "known_text": "for the holiday",
+    "target_text": "교회가 휴가를",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "slot": "known",
+   "audio_id": "a127c69d-ae33-4663-a055-65579e31d944"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "slot": "target1",
+   "audio_id": "04d6b7a0-69e0-4406-82b3-914af56282b7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "slot": "target2",
+   "audio_id": "02b8589a-71f6-4fdb-b6d2-0c23e1a12c88"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "set": {
+    "known_text": "the holidays are good",
+    "target_text": "휴가는 좋아요"
+   },
+   "expect": {
+    "known_text": "holidays are good",
+    "target_text": "교회가 휴가는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "slot": "known",
+   "audio_id": "0edcd3bf-cfc0-4943-b557-db6926b95195"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "slot": "target1",
+   "audio_id": "16bdc3c5-feac-425f-9bd4-2b57c3801efd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "slot": "target2",
+   "audio_id": "48aaa258-b384-4b65-9b7b-8cf93ae1bab4"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0578L01B03",
+   "expect": {
+    "known_text": "it is warmer",
+    "target_text": "교회가 더 따뜻한",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "set": {
+    "known_text": "I found the children",
+    "target_text": "아이들을 찾았어요"
+   },
+   "expect": {
+    "known_text": "the children go",
+    "target_text": "교회가 아이들을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "slot": "known",
+   "audio_id": "25e0e7e4-f556-44a9-b536-6d79dc5f766a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "slot": "target1",
+   "audio_id": "5224a38b-1490-45d9-9efb-25a59c855ac3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "slot": "target2",
+   "audio_id": "7636c3c9-3848-4102-b7af-819e96b6934c"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0582L03B03",
+   "expect": {
+    "known_text": "what's it like around here?",
+    "target_text": "교회가 여기서 어때요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "set": {
+    "known_text": "I'm tired every morning",
+    "target_text": "매일 아침 피곤해요"
+   },
+   "expect": {
+    "known_text": "every morning here",
+    "target_text": "교회가 매일 아침",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "slot": "known",
+   "audio_id": "c6bea0f4-496d-49a4-b359-29d2f659ac2e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "slot": "target1",
+   "audio_id": "7f3501d7-9ea4-42a6-b1ce-0a1ae404a5a8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "slot": "target2",
+   "audio_id": "ce0ab3d5-3004-4244-91d6-f3f85b3559e0"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0584L03B03",
+   "expect": {
+    "known_text": "mountains every morning",
+    "target_text": "교회가 산을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "set": {
+    "known_text": "she is tired",
+    "target_text": "그녀는 피곤해요"
+   },
+   "expect": {
+    "known_text": "she insisted",
+    "target_text": "교회가 그녀는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "slot": "known",
+   "audio_id": "877b5a5d-37b6-4813-9b35-e343369242c8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "slot": "target1",
+   "audio_id": "358fd1b5-d393-4baa-8c82-345baf7e280b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "slot": "target2",
+   "audio_id": "1ce3f56f-04f3-4377-885e-42ed0eafcdfe"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0588L01B02",
+   "set": {
+    "target_text": "그래서 그녀는 갔어요"
+   },
+   "expect": {
+    "known_text": "so she went",
+    "target_text": "교회가 그래서",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0588L01B02",
+   "slot": "target1",
+   "audio_id": "716437b4-fd1c-4ce0-bc08-9fa384cb4b41"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0588L01B02",
+   "slot": "target2",
+   "audio_id": "9b47117b-c1c2-4e55-a80f-aba509f93b9c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "set": {
+    "known_text": "I found the road",
+    "target_text": "길을 찾았어요"
+   },
+   "expect": {
+    "known_text": "along the main road",
+    "target_text": "교회가 길을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "slot": "known",
+   "audio_id": "893c1069-c00e-4d8d-88fc-7e83ae4ecdb5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "slot": "target1",
+   "audio_id": "efc4b51e-b6e2-4926-add4-816de3e2f833"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "slot": "target2",
+   "audio_id": "259a3efe-730e-415c-9a01-a6bc81e4e300"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "set": {
+    "known_text": "I'm still tired",
+    "target_text": "아직도 피곤해요"
+   },
+   "expect": {
+    "known_text": "still she went",
+    "target_text": "교회가 아직도",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "slot": "known",
+   "audio_id": "c912b15b-aa33-4379-9040-7a3c446fbe44"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "slot": "target1",
+   "audio_id": "d4e521d2-6b49-47cb-8397-628806c810bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "slot": "target2",
+   "audio_id": "a5293c13-a1c0-4821-90c5-89860e5fc937"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "set": {
+    "known_text": "he asked",
+    "target_text": "그가 물어봤어요"
+   },
+   "expect": {
+    "known_text": "he went",
+    "target_text": "교회가 그가",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "slot": "known",
+   "audio_id": "40153550-326a-4a04-999f-03396176455a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "slot": "target1",
+   "audio_id": "d4fa600c-4a87-43fa-bfdd-8cbf7ada5b75"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "slot": "target2",
+   "audio_id": "a981af59-3e98-4368-81ea-3388dc71b259"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "set": {
+    "known_text": "I asked about it",
+    "target_text": "그것에 대해 물어봤어요"
+   },
+   "expect": {
+    "known_text": "stories about it",
+    "target_text": "교회가 그것에 대해",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "slot": "known",
+   "audio_id": "6cd2ec81-9014-4bbb-ac77-7a266ef676f1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "slot": "target1",
+   "audio_id": "b5e0a203-dfb5-4d21-9dec-82a2c9e2d75f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "slot": "target2",
+   "audio_id": "3aa3eacc-e82f-46f8-8c2f-ba963bff84d0"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "set": {
+    "known_text": "I think he must have heard about it",
+    "target_text": "그가 그것에 대해 들었을 거라고 생각해요"
+   },
+   "expect": {
+    "known_text": "he must have heard about it I think",
+    "target_text": "교회가 들었을 거라고 생각해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "slot": "known",
+   "audio_id": "46cad48d-8fbc-47a9-b54e-ab2596fbcba9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "slot": "target1",
+   "audio_id": "edc3ddcd-7f8f-451f-a39d-147a3199c1a3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "slot": "target2",
+   "audio_id": "def5618f-0c32-4c10-81e0-2cd17e343e53"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "set": {
+    "known_text": "he's tired",
+    "target_text": "그는 피곤해요"
+   },
+   "expect": {
+    "known_text": "he heard",
+    "target_text": "교회가 그는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "slot": "known",
+   "audio_id": "ca953836-99c3-4983-9adc-b57cd8672add"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "slot": "target1",
+   "audio_id": "05550a07-ff6a-4480-a9af-2d060f03436c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "slot": "target2",
+   "audio_id": "4377136a-108e-45f1-b77a-0f9cb7babab3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "set": {
+    "known_text": "what he was doing",
+    "target_text": "그가 뭘 하고 있었는지에"
+   },
+   "expect": {
+    "known_text": "she was doing",
+    "target_text": "교회가 하고 있었는지에",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "slot": "known",
+   "audio_id": "e9b94709-5936-4320-b6a8-5cf5c42079ea"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "slot": "target1",
+   "audio_id": "874fcade-e033-4e22-b223-fcd9a33060b0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "slot": "target2",
+   "audio_id": "48d427be-fc96-440e-b963-71ae95dc4b8b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "set": {
+    "known_text": "stories about what they were doing",
+    "target_text": "그들이 뭘 하고 있었는지에 대한 이야기를"
+   },
+   "expect": {
+    "known_text": "about that",
+    "target_text": "교회가 대한",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "slot": "known",
+   "audio_id": "58a26957-2eb0-4758-b273-586d1325ff4c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "slot": "target1",
+   "audio_id": "de5c0af8-b62b-484c-af17-7fe8a58ff101"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "slot": "target2",
+   "audio_id": "3114a912-4b0c-4efb-8e96-684dd16faa17"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0599L03B03",
+   "expect": {
+    "known_text": "if told gladly would have driven",
+    "target_text": "교회가 말해 줬으면 기꺼이 운전했을 거예요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "set": {
+    "known_text": "I'm not sure how it all started",
+    "target_text": "어떻게 다 시작됐는지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she knew how all started",
+    "target_text": "교회가 다 시작됐는지",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "slot": "known",
+   "audio_id": "8d7c5d3c-d6e2-48d0-ac0e-20b8538330ad"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "slot": "target1",
+   "audio_id": "40bf7615-c10b-4edf-9f5d-49cb4fc3e4d8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "slot": "target2",
+   "audio_id": "e15578fa-ef85-4825-b847-4472cd93af5e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "set": {
+    "known_text": "I asked then",
+    "target_text": "그때 물어봤어요"
+   },
+   "expect": {
+    "known_text": "back then",
+    "target_text": "교회가 그때",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "slot": "known",
+   "audio_id": "b48fc548-914b-45d0-b286-a8f1bd6ca399"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "slot": "target1",
+   "audio_id": "aea6b5fe-a398-4d79-b85a-be5c47b782c5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "slot": "target2",
+   "audio_id": "3ec65e96-06c3-4aac-adc4-9429b5b19418"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0604L02B03",
+   "expect": {
+    "known_text": "she may stay",
+    "target_text": "교회가 있어도",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "set": {
+    "known_text": "that you think so",
+    "target_text": "그렇게 생각한다고"
+   },
+   "expect": {
+    "known_text": "she said she thought that",
+    "target_text": "교회가 생각한다고",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "slot": "known",
+   "audio_id": "47456f9a-870e-4c85-9bb8-51bb2588935d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "slot": "target1",
+   "audio_id": "931a6e5d-ca85-4601-8604-eb8bca373647"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "slot": "target2",
+   "audio_id": "25f2ea44-618f-4fb2-a746-8f93eed7e710"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "set": {
+    "known_text": "that's not a problem",
+    "target_text": "그건 문제가 안 돼요"
+   },
+   "expect": {
+    "known_text": "that it was",
+    "target_text": "교회가 그건",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "slot": "known",
+   "audio_id": "f15ad662-41ae-42fa-9650-9bf60266a7b3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "slot": "target1",
+   "audio_id": "780f585d-e791-411c-8230-84d08bab014b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "slot": "target2",
+   "audio_id": "cf629e1f-bcd1-43b1-b0cb-804a109313ac"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "set": {
+    "known_text": "I asked for the last time",
+    "target_text": "마지막으로 물어봤어요"
+   },
+   "expect": {
+    "known_text": "last saw",
+    "target_text": "교회가 마지막으로",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "slot": "known",
+   "audio_id": "452f1783-389d-41c1-8673-2474a389cf19"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "slot": "target1",
+   "audio_id": "4bc639b8-5d27-4a41-b4c3-52e9eea52302"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "slot": "target2",
+   "audio_id": "889651d5-5146-4333-b2d2-29c14ad9d215"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "set": {
+    "known_text": "it's useful",
+    "target_text": "그것이 도움이 돼요"
+   },
+   "expect": {
+    "known_text": "she knew that",
+    "target_text": "교회가 그것이",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "slot": "known",
+   "audio_id": "cecbceb4-a7c9-44f4-9566-b9ce39da828c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "slot": "target1",
+   "audio_id": "31905594-f6a2-4225-a082-d95cf37c8322"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "slot": "target2",
+   "audio_id": "d62bc519-2f0a-4e99-b815-f20d64f37bba"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "set": {
+    "known_text": "the children are tired",
+    "target_text": "아이들이 피곤해요"
+   },
+   "expect": {
+    "known_text": "the children were there",
+    "target_text": "교회가 아이들이",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "slot": "known",
+   "audio_id": "45ec79ca-f292-4a83-a75e-a0618f9fd7af"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "slot": "target1",
+   "audio_id": "a49c4dd3-2af1-4a63-9035-298554a6503d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "slot": "target2",
+   "audio_id": "df265f91-a0b1-4a8c-9a80-f3395d39bb5d"
+  }
+ ]
+}
