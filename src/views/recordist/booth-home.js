@@ -156,6 +156,20 @@ export function orderedTracks(tracks) {
   return tracks.map((t, i) => ({ t, i })).sort((a, b) => (rank(a.t) - rank(b.t)) || (a.i - b.i)).map((x) => x.t)
 }
 
+/**
+ * WHY A PINNED LINE IS BACK (Aran, 2026-12-07, cs #633·AQ): one short line under a 'Record these first' line —
+ * "<reason> · <D Mon>", the date in UK time ("Built-in mic, Tom judged unusable · 2 Dec"). No reason: null, and
+ * the booth draws nothing — no placeholder, no guess. A reason with no usable date is the reason alone.
+ */
+export function pinWhy(line) {
+  const reason = line && typeof line.pinReason === 'string' ? line.pinReason.trim() : ''
+  if (!reason) return null
+  const at = line.pinnedAt ? new Date(/^\d{4}-\d{2}-\d{2}$/.test(line.pinnedAt) ? `${line.pinnedAt}T12:00:00Z` : line.pinnedAt) : null
+  if (!at || Number.isNaN(at.getTime())) return reason
+  const day = at.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'Europe/London' })
+  return `${reason} · ${day}`
+}
+
 /** The three groups on the page: new work, other scripts, finished. Empty tracks are dropped. */
 export function groupTracks(tracks) {
   const live = tracks.filter((t) => t.total > 0)

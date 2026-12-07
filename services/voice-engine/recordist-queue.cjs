@@ -741,6 +741,17 @@ function castEntryFor(podCast, speaker, podId) {
 /** The card of re-record wants marked `pin_top` (cs #65·AO): drawn first on the booth home. */
 const PINNED_KIND = 'pinned'
 
+/** A pin's reason, as the booth shows it under the line: the want's own `reason`, trimmed, or null (cs #633·AQ). */
+function pinReasonOf(want) {
+  const r = want && typeof want.reason === 'string' ? want.reason.trim() : ''
+  return r || null
+}
+/** A pin's date: the want's `pinned_at` when it is a real ISO date, else null — never guessed from another key. */
+function pinnedAtOf(want) {
+  const d = want && typeof want.pinned_at === 'string' ? want.pinned_at.trim() : ''
+  return d && /^\d{4}-\d{2}-\d{2}/.test(d) && !Number.isNaN(Date.parse(d)) ? d : null
+}
+
 function requeueGrant(want) {
   if (!want || typeof want !== 'object') return null
   const voiceId = typeof want.requeue_for === 'string' ? want.requeue_for.trim() : ''
@@ -2129,6 +2140,10 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
       role: w.role,
       rerecordWanted: true,
       rerecordReason: w.rerecord_wanted.reason || null,
+      // WHY IT IS PINNED (Aran, 2026-12-07, cs #633·AQ): the pin's own reason and date, drawn under the line on
+      // 'Record these first'. Null when the pin carries none; the booth then says nothing, never a guess.
+      pinReason: pinned ? pinReasonOf(w.rerecord_wanted) : null,
+      pinnedAt: pinned ? pinnedAtOf(w.rerecord_wanted) : null,
       // The same NAMED RE-QUEUE GRANT a pod line takes (requeueGrant), for a clip that is already
       // this reader's take: Kai 16 Nov (cs #207·AI) linked Aran's June angry-eyes takes as stopgaps
       // and wants them read again, so they stay on his list until his new take clears the want.
@@ -3995,6 +4010,11 @@ async function finishQueue(db, recordist, mine, language, { includeRecorded = fa
         scene: line.scene == null ? null : line.scene,
         role: line.role || null,
         rerecordReason: masked ? null : (line.rerecordReason || null),
+        // WHY A PINNED LINE IS BACK (Aran, 2026-12-07, cs #633·AQ: "Y"). Unlike rerecordReason this is NOT
+        // masked on the artist's wire: Tom's 2026-09-02 mask hides a verdict on a take in passing, but a pin is
+        // a deliberate ask to read the line again, and Aran ruled that the reader is told why. Pinned lines only.
+        pinReason: line.kind === PINNED_KIND ? (line.pinReason || null) : null,
+        pinnedAt: line.kind === PINNED_KIND ? (line.pinnedAt || null) : null,
         // Which seed sentence this is, for the surface to say so in words. Null
         // on every other kind of line.
         seedNumber: line.seedNumber || null,

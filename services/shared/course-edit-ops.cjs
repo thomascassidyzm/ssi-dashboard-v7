@@ -116,7 +116,8 @@ const OP_HELP = {
   'audio.link':    { key: 'target: seed|lego|phrase + seed_number|lego_id|phrase_id', slot: SLOTS,
                      audio_id: 'course_audio id, or null to unlink',
                      note: 'refused unless the clip speaks the row\'s words (normalize_text); allow_text_mismatch:true overrides. presentation is exempt.' },
-  'audio.update':  { key: 'audio_id', set: UPDATABLE.course_audio },
+  'audio.update':  { key: 'audio_id', set: UPDATABLE.course_audio,
+                     pin: 'a rerecord_wanted with pin_top:true (\'Record these first\') is refused without reason: one short line (max 80) the reader sees under the line; longer account in reason_detail; pinned_at (ISO date) stamped today when absent (cs #633·AQ)' },
   'audio.spoken':  { key: 'audio_id', spoken_text: 'the words the clip SAYS where they differ from its text (or null to remove)', basis: 'the evidence', note: 'clip_spoken_text, pinned to the clip\'s current audio_revision; every reuse path then refuses the clip for its text (cs #160·AI)' },
   'gender.update': { key: 'id', set: UPDATABLE.course_gender_expansions },
   'gender.insert': { row: 'course_gender_expansions row (id optional)' },
@@ -125,6 +126,26 @@ const OP_HELP = {
   ...podEditOps.POD_OP_HELP,
   common: { expect: '{column: value} before-state assertion; drift aborts the whole request' },
 };
+
+/**
+ * A PIN CARRIES ITS REASON (Aran, 2026-12-07, cs #633·AQ: "Y" to showing why a line is back on 'Record these
+ * first'). A re-record want with `pin_top: true` puts a line at the top of a reader's booth; the booth draws
+ * `reason` under it as "<reason> · <D Mon>" so a pinned line never looks like a bug (#627·AQ found 12 deliberate
+ * pins with nothing saying why). So a pin is refused without a short plain `reason` (the booth line; a longer
+ * account goes in `reason_detail`), and is stamped `pinned_at` (ISO date, today UTC) when it carries none.
+ * An undo (restore:true) puts a want back exactly as it was and is never checked. Returns the want to write.
+ */
+const PIN_REASON_MAX = 80;
+function checkPin(want, index, today = new Date().toISOString().slice(0, 10)) {
+  if (!want || typeof want !== 'object' || want.pin_top !== true) return want;
+  const reason = typeof want.reason === 'string' ? want.reason.trim() : '';
+  if (!reason) throw new EditOpError(index, 'a pin (rerecord_wanted.pin_top) needs rerecord_wanted.reason: one short plain line the reader sees under the pinned line, e.g. "Built-in mic, Tom judged unusable"', 'PIN_NEEDS_REASON');
+  if (reason.length > PIN_REASON_MAX) throw new EditOpError(index, `a pin's reason is the one line the reader sees (max ${PIN_REASON_MAX} characters, this is ${reason.length}); put the longer account in rerecord_wanted.reason_detail`, 'PIN_REASON_TOO_LONG');
+  if (want.pinned_at != null && !(typeof want.pinned_at === 'string' && /^\d{4}-\d{2}-\d{2}/.test(want.pinned_at) && !Number.isNaN(Date.parse(want.pinned_at)))) {
+    throw new EditOpError(index, 'rerecord_wanted.pinned_at must be an ISO date (2026-12-02) when given', 'PIN_BAD_DATE');
+  }
+  return { ...want, reason, pinned_at: want.pinned_at || today };
+}
 
 /** Resolve one op into { table, kind, where, set|row, ... }. Pure; throws EditOpError. */
 function planOp(op, index, courseCode) {
@@ -267,7 +288,9 @@ function planOp(op, index, courseCode) {
     }
     case 'audio.update': {
       if (!UUID_RE.test(String(op.audio_id || ''))) throw new EditOpError(index, 'audio.update needs audio_id (uuid)');
-      return { ...base, table: 'course_audio', kind: 'update', where: { course_code: courseCode, id: op.audio_id }, set: needSet('course_audio') };
+      const set = needSet('course_audio');
+      if (!base.restore && set.rerecord_wanted) set.rerecord_wanted = checkPin(set.rerecord_wanted, index);
+      return { ...base, table: 'course_audio', kind: 'update', where: { course_code: courseCode, id: op.audio_id }, set };
     }
     case 'audio.spoken': {
       // The words a clip SAYS where they are not its label (clip_spoken_text; cs #160·AI, shared/clip-spoken-words.cjs).
@@ -436,7 +459,8 @@ function undoFor(plan, before, after, opName) {
     if (!same(before[c], after[c])) set[c] = before[c] instanceof Date ? before[c].toISOString() : before[c];
   }
   if (!Object.keys(set).length) return null;
-  return { op: updOp, ...keyOf(after), set };
+  // An audio undo puts a want back exactly as it was, an old pin with no reason included (checkPin skips a restore).
+  return { op: updOp, ...keyOf(after), set, ...(plan.table === 'course_audio' ? { restore: true } : {}) };
 }
 
 /**
@@ -747,7 +771,7 @@ function summarise(row, plan) {
 
 const { triggerApprovalFor, approverOf } = require('./human-take-guard.cjs');
 
-module.exports = { planOp, planOps, runPlans, undoFor, OP_HELP, UPDATABLE, EditOpError, MAX_OPS };
+module.exports = { planOp, planOps, runPlans, undoFor, checkPin, OP_HELP, UPDATABLE, EditOpError, MAX_OPS };
 
 /**
  * The live-course gate for STRUCTURAL ops (lego.insert, lego.delete, lego.reorder). They move the

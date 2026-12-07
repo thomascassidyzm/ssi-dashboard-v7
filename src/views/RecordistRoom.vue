@@ -235,6 +235,7 @@
                 <p v-if="startKindWords" class="line-kind">{{ startKindWords }}</p>
                 <p class="ready-line" data-test="ready-line">{{ plainText(startLine.text) }}</p>
                 <p v-if="startLine.knownText" class="line-known">{{ plainText(startLine.knownText) }}</p>
+                <p v-if="pinWhy(startLine)" class="pin-why" data-test="pin-why">{{ pinWhy(startLine) }}</p>
                 <!-- EDIT THIS LINE (Aran, 2026-10-15, job #709): Tom, Aran and Kai only — the server
                      decides (lineEditor), and it is never on the stage while the mic is live. -->
                 <button v-if="lineEditor && isRowLine(startLine)" type="button" class="ble-open" data-test="admin-edit-line" @click="openLineEditor(startLine)">Edit this line</button>
@@ -310,6 +311,8 @@
               </p>
               <p v-if="editError" class="note error">{{ editError }}</p>
               <p v-if="current?.knownText" class="line-known">{{ plainText(current.knownText) }}</p>
+              <!-- WHY A PINNED LINE IS BACK (Aran, 2026-12-07, cs #633·AQ): "<reason> · <D Mon>", nothing when no reason. -->
+              <p v-if="pinWhy(current)" class="pin-why" data-test="pin-why">{{ pinWhy(current) }}</p>
               <!-- The line being read never carries a VERDICT on an earlier take of it (Tom,
                    2026-09-02). A refusal is not a verdict on a stored take — nothing was stored —
                    so a refused line says why in one small line, under the words, never over them
@@ -599,6 +602,7 @@
                   <span class="bl-words">
                     <span class="bl-text">{{ plainText(l.text) }}</span>
                     <span v-if="l.knownText" class="bl-known">{{ plainText(l.knownText) }}</span>
+                    <span v-if="pinWhy(l)" class="bl-pin-why" data-test="batch-pin-why">{{ pinWhy(l) }}</span>
                   </span>
                 </button>
                 <button v-if="hasTake(l)" type="button" class="bl-play" :class="{ on: playingId === l.id }"
@@ -866,7 +870,7 @@ import { mergeRerecord, oldRefusedIds, alsoIds } from './recordist/rerecord-list
 // The re-record card's batch (job #788): services/voice-engine/booth-rerecord.cjs RERECORD_TRACK.
 const RERECORD_TRACK = 'rerecord'
 import { allowIdleReload, holdReload } from '@/router/versionReload'
-import { loadUnticked, saveUnticked, loadSummarySnapshot, saveSummarySnapshot, keepListedSections, withDeviceTakes, loadPlaces, savePlaces, placeFromEntry, creditLoadedBatch, nextBatchAfter } from './recordist/booth-home.js'
+import { loadUnticked, saveUnticked, loadSummarySnapshot, saveSummarySnapshot, keepListedSections, withDeviceTakes, loadPlaces, savePlaces, placeFromEntry, creditLoadedBatch, nextBatchAfter, pinWhy } from './recordist/booth-home.js'
 import { headerLanguage } from './recordist/booth-tabs.js'
 import { micSignal as micSignalFor } from './recordist/mic-signal.js'
 import { fetchWithTimeoutRetry, LoadTimeoutError } from './recordist/fetch-with-timeout.js'
@@ -4604,6 +4608,11 @@ onDeactivated(() => {
 .refused-go { background: none; border: 0; padding: 0; font: inherit; font-weight: 700; color: inherit; text-decoration: underline; cursor: pointer; }
 .refused-go:disabled { opacity: 0.5; cursor: default; }
 .refused-why { margin: 0.5rem 0 0; font-size: 0.85rem; color: #fca5a5; }
+/* WHY A PINNED LINE IS BACK (cs #633·AQ): one small muted line under the words; wraps, never pushes the controls sideways. */
+.pin-why { margin: 0.5rem 0 0; font-size: 0.85rem; line-height: 1.35; color: #a3a3a3; overflow-wrap: anywhere; }
+:root[data-theme="light"] .pin-why { color: #475569; }
+.bl-pin-why { display: block; font-size: 0.75rem; line-height: 1.25; color: #a3a3a3; overflow-wrap: anywhere; }
+:root[data-theme="light"] .bl-pin-why { color: #475569; }
 :root[data-theme="light"] .refused-summary { color: #991b1b; background: #fef2f2; border-color: #fca5a5; }
 :root[data-theme="light"] .refused-why { color: #b91c1c; }
 /* No speech heard (job #915): plain small grey text, no pill, no red — in either theme. */
