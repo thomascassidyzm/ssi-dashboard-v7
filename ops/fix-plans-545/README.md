@@ -22,10 +22,16 @@ READ-ONLY. Nothing here is applied, rendered or written to any database. One pub
   same English for two target words decided per pair (merge / differentiate / keep+context), never invent English by
   default; "?" twins merge only if both sides match; no native-speaker holds, cite online sources per fix.
 
+## Lessons from hin (apply to every course)
+- The scan dump walks practice ROWS: a LEGO with zero rows is invisible to it ("never taught" may be a LEGO with no rows -
+  hin S0001L01). Confirm on the full dump (course_legos) before planning a new LEGO.
+- Intro clips SAY the known gloss ("The Hindi for: 'yest' …"): a known re-gloss costs the whole new intro text too.
+- Knock-on: rows that still use a word a re-cut/delete removes, counted only before the next LEGO that teaches it.
+
 ## Plans
 | course | plan url | items | rows | chars |
 |---|---|---|---|---|
-| hin_for_eng | (pending) | | | |
+| hin_for_eng | https://watson.saysomethingin.app/k/E6zwM4oa-6VP7SnfzjiSRE/d/70a71385 | 240 | 506 (+252 knock-on) | 6,514 (≤ 17,644 with knock-on) |
 | pol_for_eng | (pending) | | | |
 | glg_for_eng | (pending) | | | |
 | hrv_for_eng | (pending) | | | |
