@@ -5788,6 +5788,22 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
       // Per-language stop (job #352): every recording of these words in this language, any course / side / voice, and the
       // route's existing re-record authority that may let a second performance past it.
       clipsInLanguage: (want) => require('../shared/clip-library.cjs').existingClipsInLanguage(want),
+      // TEXT-MISMATCH WARNING (cs #484·AQ, shared/render-text-mismatch.cjs) — read-only, never a refusal. A named LEGO answers
+      // its own side's text; no slot named = does ANY lego / phrase / seed of the course hold these words on that side?
+      slotText: async ({ courseCode, role, legoId, text }) => {
+        const side = role === 'known' ? 'known_text' : 'target_text'
+        if (legoId) {
+          const { data, error } = await supabase.from('course_legos').select('known_text, target_text').eq('course_code', courseCode).eq('lego_id', legoId).maybeSingle()
+          if (error) throw new Error(`course_legos unreadable: ${error.message}`)
+          return data ? { found: true, stored: data[side], slot: `lego ${legoId}` } : { found: false, stored: null, slot: `lego ${legoId}` }
+        }
+        for (const table of ['course_legos', 'course_practice_phrases', 'course_seeds']) {
+          const { data, error } = await supabase.from(table).select(side).eq('course_code', courseCode).eq(side, text).limit(1)
+          if (error) throw new Error(`${table} unreadable: ${error.message}`)
+          if (data && data.length) return { found: true, stored: text, slot: table }
+        }
+        return { found: false, stored: null }
+      },
       rerecordGranted: (want) => require('../shared/rerecord-gate.cjs').rerecordGranted(want),
       resolve: async ({ courseCode, role, language, voiceId, trial, text, legoId, podSentenceId, podRecast, podCast, podSide }) => {
         // A human-voice course is refused whole, except its English known slot: Tom 2026-11-08 (r-2026-11-08-welsh-courses-

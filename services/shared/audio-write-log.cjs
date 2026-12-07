@@ -44,7 +44,7 @@ async function renderWithEditLog({ renderFn, input, deps, supabase, recorder, lo
   const { eventId, editLogError } = await record(supabase, {
     service: RENDER_SERVICE, courseCode: req.courseCode, surface: 'phase8:POST /render', operation: 'insert',
     scope: { audio_ids: [out.audioId].filter(Boolean), lego_ids: req.legoId ? [req.legoId] : [], rows: 1 },
-    detail: { role: req.role, source: out.source || null, voiceId: out.voiceId || null, charsSpent: out.charsSpent || 0, requestedBy: req.requestedBy || null, purpose: req.purpose || null, job: req.job || null },
+    detail: { role: req.role, source: out.source || null, voiceId: out.voiceId || null, charsSpent: out.charsSpent || 0, requestedBy: req.requestedBy || null, purpose: req.purpose || null, job: req.job || null, ...(out.textMismatch ? { textMismatch: out.textMismatch } : {}) },
     recorder, logger,
   })
   return { ...out, editEventId: eventId, ...(editLogError ? { editLogError } : {}) }

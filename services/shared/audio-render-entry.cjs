@@ -39,6 +39,7 @@ const standIn = require('./aran-clone-standin.cjs')
 const pronunciation = require('./pronunciation-overrides.cjs')
 const { sameVoice } = require('./resolve-voice.cjs')
 const genderPrep = require('./render-gender-prep.cjs')
+const textCheck = require('./render-text-mismatch.cjs')
 
 const REQUIRED = ['courseCode', 'role', 'purpose', 'requestedBy']
 
@@ -274,6 +275,14 @@ async function renderClipWithTailRetry(input, deps) {
 
 async function renderClipOnce(input, deps) {
   const req = validate(input)
+  // TEXT-MISMATCH WARNING (cs #484·AQ, shared/render-text-mismatch.cjs): read before anything runs, echoed on the answer
+  // (dry run and real), never a refusal — the chain below is untouched by it.
+  const textMismatch = await textCheck.textMismatchFor(req, input, deps)
+  const out = await renderClipChain(req, deps)
+  return textMismatch && out && typeof out === 'object' ? { ...out, textMismatch } : out
+}
+
+async function renderClipChain(req, deps) {
   return chain.run(`render:${req.requestedBy}`, async () => {
     if (req.trial) return trialRender(req, deps)
     if (req.adoptS3Key) return adoptPaid(req, deps)
