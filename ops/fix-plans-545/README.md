@@ -32,6 +32,6 @@ READ-ONLY. Nothing here is applied, rendered or written to any database. One pub
 | course | plan url | items | rows | chars |
 |---|---|---|---|---|
 | hin_for_eng | https://watson.saysomethingin.app/k/E6zwM4oa-6VP7SnfzjiSRE/d/70a71385 | 240 | 506 (+252 knock-on) | 6,514 (≤ 17,644 with knock-on) |
-| pol_for_eng | (pending) | | | |
-| glg_for_eng | (pending) | | | |
-| hrv_for_eng | (pending) | | | |
+| pol_for_eng | not made: worker cancelled 7 Dec by #555·AQ (Tom paused heavy database scans) | | | |
+| glg_for_eng | not made: worker cancelled 7 Dec by #555·AQ (Tom paused heavy database scans) | | | |
+| hrv_for_eng | not made: worker cancelled 7 Dec by #555·AQ (Tom paused heavy database scans) | | | |
