@@ -280,7 +280,7 @@ Re-index the remaining LEGOs so idx values are sequential (1, 2, 3...). Do NOT t
 ${seedSections.join('\n\n')}
 
 ## Submitting
-Submit each fixed seed: curl -s -X POST "http://localhost:3471/api/seed/complete?draft=true" -H "Content-Type: application/json" --data-binary @/tmp/seed{N}.json
+Submit each fixed seed: curl -s -X POST "http://localhost:3471/api/seed/complete?draft=true" -H "Content-Type: application/json" --data-binary @/tmp/${courseCode}/seed{N}.json
 
 ## AUTONOMY: You are running unattended. NEVER ask questions. Fix every seed. If rejected, read the error, fix, retry.`
           });
