@@ -6345,7 +6345,7 @@ app.post('/render', async (req, res) => {
     const out = await auditWriteLog.renderWithEditLog({ renderFn: renderClip, input: req.body || {}, deps: buildRenderDeps({ verifiedApproval }), supabase, logger })
     res.json(out)
   } catch (error) {
-    if (error instanceof RenderRequestError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, ...(error.waitingOn ? { waitingOn: error.waitingOn } : {}), ...(error.expected ? { expected: error.expected } : {}), ...(error.existing ? { existing: error.existing } : {}) })
+    if (error instanceof RenderRequestError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, ...(error.waitingOn ? { waitingOn: error.waitingOn } : {}), ...(error.expected ? { expected: error.expected } : {}), ...(error.existing ? { existing: error.existing } : {}), ...(error.textMismatch ? { textMismatch: error.textMismatch } : {}) })
     if (error instanceof require('../shared/audio-tail-energy.cjs').TailEnergyError) return res.status(error.status).json({ ok: false, code: error.code, error: error.message, evidence: error.evidence })
     if (error && /^(?:BAD_CANDIDATE|NO_CANDIDATE|CANDIDATE_)/.test(error.code || '')) return res.status(error.status || 409).json({ ok: false, code: error.code, error: error.message })
     if (error && error.name === 'TrialRefusal') return res.status(error.status).json({ ok: false, code: error.code, error: error.message })

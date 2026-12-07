@@ -278,7 +278,11 @@ async function renderClipOnce(input, deps) {
   // TEXT-MISMATCH WARNING (cs #484·AQ, shared/render-text-mismatch.cjs): read before anything runs, echoed on the answer
   // (dry run and real), never a refusal — the chain below is untouched by it.
   const textMismatch = await textCheck.textMismatchFor(req, input, deps)
-  const out = await renderClipChain(req, deps)
+  let out
+  try { out = await renderClipChain(req, deps) } catch (e) {
+    if (textMismatch && e && typeof e === 'object') e.textMismatch = textMismatch   // a refusal still says what it noticed
+    throw e
+  }
   return textMismatch && out && typeof out === 'object' ? { ...out, textMismatch } : out
 }
 
