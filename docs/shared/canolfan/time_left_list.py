@@ -2,7 +2,8 @@
 """Canolfan 'time left' list (cs #427): old-app Canolfan learners who joined from 1 Sep 2026.
 
 Joiners = hashed email codes present in a later monthly snapshot (reports_raw/report-pawb-01.{10,11,12}.2026.csv)
-and absent from the 1 Sep baseline (report-pawb-01.09.2026.csv). The 726 codes as of the 1 Dec snapshot are
+and absent from the 1 Sep baseline (report-pawb-01.09.2026.csv): 726 as of 1 Dec. Kai leeway (7 Dec): the 86
+added between the 1 Aug and 1 Sep snapshots are included too (join date unclear at the edge) = 812 codes,
 in joiners_since_2026-09-01_codes.txt (codes only: sha256(lower(trim(email)))[:12], same as anonymize.py).
 
 The snapshots hold no plaintext email, so turning codes into addresses needs the RAW SSiW admin downloads
