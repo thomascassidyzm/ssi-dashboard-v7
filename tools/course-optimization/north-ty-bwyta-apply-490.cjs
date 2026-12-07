@@ -8,7 +8,7 @@
 // The spoken words change, so this is a PLAIN row edit: the text-change trigger unlinks the clip and the
 // booth Re-record card computes the old take as an orphan. Nothing is queued by hand, no TTS.
 // Seed S1156's own sentence and the C02 component row are NOT here: they go to Aran for a one-word OK.
-//   node north-ty-bwyta-apply-490.cjs --out <dir> [--tiles] [--apply]
+//   node north-ty-bwyta-apply-490.cjs --out <dir> [--tiles | --round2] [--apply]
 const fs = require('fs');
 const path = require('path');
 const BASE = process.env.POPTY_URL || 'http://localhost:3470';
@@ -61,7 +61,25 @@ function ghostTileOps(decomposition) {
   return [{ op: 'phrase.update', phrase_id: P('S1162L02U05'), set: { decomposition: after }, expect: { decomposition: before } }];
 }
 
-module.exports = { COURSE, LEGO, PHRASES, onlyRestaurantChanged, opsFor, ghostTileOps };
+// ROUND 2 (Aran's Watson, 12-07: both held items are covered by "throughout"): the seed sentence changes
+// (spoken words: re-record), and the STANDALONE component reads radical 'tŷ bwyta' (Aran 10-23: components
+// unmutated, mutated only with the trigger) — both the LEGO's components[] entry and the C02 component row.
+const SEED = { seed_number: 1156, before: 'wyt ti isio mynd i fwyty heno?', after: 'wyt ti isio mynd i dŷ bwyta heno?' };
+const COMPONENTS_RADICAL = [{ known: 'to', target: 'i' }, { known: 'restaurant', target: 'tŷ bwyta' }];
+const C02 = { id: P('S1156L02C02'), before: 'fwyty', after: 'tŷ bwyta' };
+
+function round2Ops(c02Decomposition) {
+  if (!onlyRestaurantChanged(SEED.before, SEED.after)) throw new Error('seed pair changes more than the restaurant word');
+  const decAfter = (c02Decomposition || []).map((t) => (t.target === 'fwyty' ? { ...t, target: 'tŷ bwyta' } : t));
+  return [
+    { op: 'seed.update', seed_number: SEED.seed_number, set: { target_text: SEED.after }, expect: { target_text: SEED.before } },
+    { op: 'lego.update', lego_id: LEGO.lego_id, set: { components: COMPONENTS_RADICAL }, expect: { target_text: LEGO.after.target_text, components: LEGO.after.components } },
+    { op: 'phrase.update', phrase_id: C02.id, set: { target_text: C02.after, ...(c02Decomposition ? { decomposition: decAfter } : {}) },
+      expect: { target_text: C02.before, ...(c02Decomposition ? { decomposition: c02Decomposition } : {}) } },
+  ];
+}
+
+module.exports = { COURSE, LEGO, PHRASES, SEED, C02, COMPONENTS_RADICAL, onlyRestaurantChanged, opsFor, ghostTileOps, round2Ops };
 
 if (require.main === module) {
   const argv = process.argv.slice(2);
@@ -76,10 +94,15 @@ if (require.main === module) {
       const ph = d.seeds.flatMap((s) => (s.legos || []).flatMap((l) => l.basket_phrases || [])).find((x) => x.id === P('S1162L02U05'));
       ops = ghostTileOps(ph.decomposition);
     }
+    if (argv.includes('--round2')) {
+      const d = await (await fetch(`${BASE}/api/production/${COURSE}/seeds?status=all`, { headers: { 'x-agent-id': AGENT } })).json();
+      const ph = d.seeds.flatMap((s) => (s.legos || []).flatMap((l) => l.basket_phrases || [])).find((x) => x.id === C02.id);
+      ops = round2Ops(ph && Array.isArray(ph.decomposition) ? ph.decomposition : null);
+    }
     fs.mkdirSync(out, { recursive: true });
     const r = await fetch(`${BASE}/api/production/${COURSE}/edit-batch`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-agent-id': AGENT }, body: JSON.stringify({ ops, apply }) });
     const json = await r.json();
-    fs.writeFileSync(path.join(out, `${COURSE}${argv.includes('--tiles') ? '.tiles' : ''}.${apply ? 'applied' : 'dryrun'}.json`), JSON.stringify(json, null, 1));
+    fs.writeFileSync(path.join(out, `${COURSE}${argv.includes('--tiles') ? '.tiles' : ''}${argv.includes('--round2') ? '.round2' : ''}.${apply ? 'applied' : 'dryrun'}.json`), JSON.stringify(json, null, 1));
     console.log(JSON.stringify({ course: COURSE, ops: ops.length, ok: json.ok, applied: json.applied, results: (json.results || []).length, undo_file: json.undo_file || null, err: json.ok ? undefined : JSON.stringify(json).slice(0, 800) }));
     if (!json.ok) process.exit(1);
   })().catch((e) => { console.error(e); process.exit(1); });

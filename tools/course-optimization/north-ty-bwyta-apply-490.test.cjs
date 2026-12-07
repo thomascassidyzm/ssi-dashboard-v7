@@ -22,3 +22,11 @@ test('ghost tile fwyty is rewritten, LEGO tiles left alone', () => {
   assert.deepStrictEqual(op.expect.decomposition, d);
   assert.deepStrictEqual(ghostTileOps(op.set.decomposition), []);
 });
+test('round 2: seed mutated in context, standalone component radical', () => {
+  const { round2Ops } = require('./north-ty-bwyta-apply-490.cjs');
+  const [seed, lego, c02] = round2Ops([{ known: '', legoId: null, target: 'fwyty', isGhost: true }]);
+  assert.strictEqual(seed.set.target_text, 'wyt ti isio mynd i dŷ bwyta heno?');
+  assert.strictEqual(lego.set.components[1].target, 'tŷ bwyta');
+  assert.strictEqual(c02.set.target_text, 'tŷ bwyta');
+  assert.strictEqual(c02.set.decomposition[0].target, 'tŷ bwyta');
+});

@@ -1,0 +1,181 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "255af431-6ccb-4190-b3bf-ea4d939ef466",
+ "results": [
+  {
+   "index": 0,
+   "op": "seed.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1156
+   },
+   "before": {
+    "id": "1f00b2a3-da59-4908-a4db-79bebdc7b5dc",
+    "seed_number": 1156,
+    "target_text": "wyt ti isio mynd i fwyty heno?",
+    "known_text": "do you want to go to a restaurant tonight?",
+    "known_audio_id": "9481363d-4a2d-42bf-8d56-870ab54935d5",
+    "target1_audio_id": "27ed8e4c-220a-44da-91f6-b22193cd4a91",
+    "target2_audio_id": "53f49a29-07cd-411b-9ba7-20c625d552e3"
+   },
+   "after": {
+    "id": "1f00b2a3-da59-4908-a4db-79bebdc7b5dc",
+    "seed_number": 1156,
+    "target_text": "wyt ti isio mynd i dŷ bwyta heno?",
+    "known_text": "do you want to go to a restaurant tonight?",
+    "known_audio_id": "9481363d-4a2d-42bf-8d56-870ab54935d5",
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1156L02"
+   },
+   "before": {
+    "id": "e2ee94f6-2f7b-45e2-b37d-2696ba87d1f4",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": "S1156L02",
+    "components": [
+     {
+      "known": "to",
+      "target": "i"
+     },
+     {
+      "known": "restaurant",
+      "target": "dŷ bwyta"
+     }
+    ],
+    "known_text": "to a restaurant",
+    "target_text": "i dŷ bwyta",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "e2ee94f6-2f7b-45e2-b37d-2696ba87d1f4",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": "S1156L02",
+    "components": [
+     {
+      "known": "to",
+      "target": "i"
+     },
+     {
+      "known": "restaurant",
+      "target": "tŷ bwyta"
+     }
+    ],
+    "known_text": "to a restaurant",
+    "target_text": "i dŷ bwyta",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02C02"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02C02",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "fwyty",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "fwyty",
+      "isGhost": true
+     }
+    ],
+    "known_text": "restaurant",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02C02",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "tŷ bwyta",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "tŷ bwyta",
+      "isGhost": true
+     }
+    ],
+    "known_text": "restaurant",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02C02",
+   "set": {
+    "target_text": "fwyty",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "fwyty",
+      "isGhost": true
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "lego.update",
+   "id": "e2ee94f6-2f7b-45e2-b37d-2696ba87d1f4",
+   "set": {
+    "components": [
+     {
+      "known": "to",
+      "target": "i"
+     },
+     {
+      "known": "restaurant",
+      "target": "dŷ bwyta"
+     }
+    ]
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 1156,
+   "set": {
+    "target_text": "wyt ti isio mynd i fwyty heno?",
+    "target1_audio_id": "27ed8e4c-220a-44da-91f6-b22193cd4a91",
+    "target2_audio_id": "53f49a29-07cd-411b-9ba7-20c625d552e3"
+   }
+  }
+ ],
+ "undo_file": "2026-12-07T14-22-57-544Z-255af431-6ccb-4190-b3bf-ea4d939ef466.json"
+}
