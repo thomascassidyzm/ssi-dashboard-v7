@@ -86,6 +86,9 @@ async function page() {
   const rank = (f) => { const i = PRIORITY.indexOf(f); return i < 0 ? 99 : i }
   const keys = [...by.keys()].sort((a, b) => rank(a.split('|')[1]) - rank(b.split('|')[1]) || a.localeCompare(b))
   const items = [], gaps = []
+  const ledgerFile = path.join(dir, 'published.json')   // clip id -> /d/<id>/file, so a re-run never republishes
+  const ledger = fs.existsSync(ledgerFile) ? JSON.parse(fs.readFileSync(ledgerFile, 'utf8')) : {}
+  const retry = async (fn) => { let last; for (let i = 0; i < 3; i++) { try { return await fn() } catch (e) { last = e; await new Promise((r) => setTimeout(r, 800 * (i + 1))) } } throw last }
   for (const k of keys) {
     const pool = by.get(k)
     // spread across courses: one per course first
@@ -96,17 +99,20 @@ async function page() {
     for (const r of ordered) {
       if (got >= per) break
       try {
-        const u = await (await fetch(`${POPTY}/api/production/${r.course}/audio/${r.id}/url`, { headers: { 'x-agent-id': 'cs373-word-form-census' } })).json()
-        if (!u.url) throw new Error(`no url ${JSON.stringify(u).slice(0, 100)}`)
-        const f = path.join(clipsDir, `${r.id}.mp3`)
-        if (!fs.existsSync(f) || !fs.statSync(f).size) {
-          const d = await fetch(u.url); if (!d.ok) throw new Error(`download ${d.status}`)
-          fs.writeFileSync(f, Buffer.from(await d.arrayBuffer()))
+        let audio = ledger[r.id]
+        if (!audio) {
+          const f = path.join(clipsDir, `${r.id}.mp3`)
+          if (!fs.existsSync(f) || !fs.statSync(f).size) {
+            const u = await retry(async () => (await fetch(`${POPTY}/api/production/${r.course}/audio/${r.id}/url`, { headers: { 'x-agent-id': 'cs373-word-form-census' } })).json())
+            if (!u.url) throw new Error(`no url ${JSON.stringify(u).slice(0, 100)}`)
+            await retry(async () => { const d = await fetch(u.url); if (!d.ok) throw new Error(`download ${d.status}`); fs.writeFileSync(f, Buffer.from(await d.arrayBuffer())) })
+          }
+          const j = await retry(async () => (await fetch(`${SURFACE}/api/publish-doc`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-cs-conv': token }, body: JSON.stringify({ file: f, title: `practise census ${r.id}`, conv_id: conv, internal: true }) })).json())
+          if (!j.url) throw new Error(`publish refused ${JSON.stringify(j).slice(0, 120)}`)
+          const m = /\/d\/[0-9a-f]{8}/.exec(new URL(j.url, SURFACE).pathname); if (!m) throw new Error(`odd url ${j.url}`)
+          audio = `${m[0]}/file`; ledger[r.id] = audio; fs.writeFileSync(ledgerFile, JSON.stringify(ledger))
         }
-        const p = await fetch(`${SURFACE}/api/publish-doc`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-cs-conv': token }, body: JSON.stringify({ file: f, title: `practise census ${r.id}`, conv_id: conv, internal: true }) })
-        const j = await p.json(); if (!j.url) throw new Error(`publish refused ${JSON.stringify(j).slice(0, 120)}`)
-        const m = /\/d\/[0-9a-f]{8}/.exec(new URL(j.url, SURFACE).pathname); if (!m) throw new Error(`odd url ${j.url}`)
-        items.push({ id: `${items.length + 1}`, source: `${r.form.toUpperCase()} · ${r.course} · ${r.role} · voice ${r.voice_id} · clip ${r.id}`, proposed: r.text, note: 'Accept = says the word right · Reject = mispronounced (say how in own wording).', options: ['right', 'wrong (-eyes / pract-eye-zing)', 'other fault'], audio: `${m[0]}/file` })
+        items.push({ id: `${items.length + 1}`, source: `${r.form.toUpperCase()} · ${r.course} · ${r.role} · voice ${r.voice_id} · clip ${r.id}`, proposed: r.text, note: 'Accept = says the word right · Reject = mispronounced (say how in own wording).', options: ['right', 'wrong (-eyes / pract-eye-zing)', 'other fault'], audio })
         got++
       } catch (e) { gaps.push(`${r.course} ${r.id} ${r.voice_id} ${r.form}: ${e.message}`) }
     }
