@@ -1,0 +1,953 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0568L01B03",
+   "set": {
+    "known_text": "I'll do it next time",
+    "target_text": "다음에 할 거예요"
+   },
+   "expect": {
+    "known_text": "it'll happen next time",
+    "target_text": "교회가 다음에",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0573L01B03",
+   "set": {
+    "known_text": "I'm looking forward to the holiday",
+    "target_text": "휴가를 기대해요"
+   },
+   "expect": {
+    "known_text": "for the holiday",
+    "target_text": "교회가 휴가를",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0574L01B03",
+   "set": {
+    "known_text": "the holidays are good",
+    "target_text": "휴가는 좋아요"
+   },
+   "expect": {
+    "known_text": "holidays are good",
+    "target_text": "교회가 휴가는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0578L01B03",
+   "expect": {
+    "known_text": "it is warmer",
+    "target_text": "교회가 더 따뜻한",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0580L01B03",
+   "set": {
+    "known_text": "I found the children",
+    "target_text": "아이들을 찾았어요"
+   },
+   "expect": {
+    "known_text": "the children go",
+    "target_text": "교회가 아이들을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0582L03B03",
+   "expect": {
+    "known_text": "what's it like around here?",
+    "target_text": "교회가 여기서 어때요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0584L01B03",
+   "set": {
+    "known_text": "I'm tired every morning",
+    "target_text": "매일 아침 피곤해요"
+   },
+   "expect": {
+    "known_text": "every morning here",
+    "target_text": "교회가 매일 아침",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0584L03B03",
+   "expect": {
+    "known_text": "mountains every morning",
+    "target_text": "교회가 산을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0587L01B02",
+   "set": {
+    "known_text": "she is tired",
+    "target_text": "그녀는 피곤해요"
+   },
+   "expect": {
+    "known_text": "she insisted",
+    "target_text": "교회가 그녀는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0588L01B02",
+   "set": {
+    "target_text": "그래서 그녀는 갔어요"
+   },
+   "expect": {
+    "known_text": "so she went",
+    "target_text": "교회가 그래서",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0592L03B03",
+   "set": {
+    "known_text": "I found the road",
+    "target_text": "길을 찾았어요"
+   },
+   "expect": {
+    "known_text": "along the main road",
+    "target_text": "교회가 길을",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0593L03B02",
+   "set": {
+    "known_text": "I'm still tired",
+    "target_text": "아직도 피곤해요"
+   },
+   "expect": {
+    "known_text": "still she went",
+    "target_text": "교회가 아직도",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L01B02",
+   "set": {
+    "known_text": "he asked",
+    "target_text": "그가 물어봤어요"
+   },
+   "expect": {
+    "known_text": "he went",
+    "target_text": "교회가 그가",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L02B03",
+   "set": {
+    "known_text": "I asked about it",
+    "target_text": "그것에 대해 물어봤어요"
+   },
+   "expect": {
+    "known_text": "stories about it",
+    "target_text": "교회가 그것에 대해",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0597L06B03",
+   "set": {
+    "known_text": "I think he must have heard about it",
+    "target_text": "그가 그것에 대해 들었을 거라고 생각해요"
+   },
+   "expect": {
+    "known_text": "he must have heard about it I think",
+    "target_text": "교회가 들었을 거라고 생각해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L01B02",
+   "set": {
+    "known_text": "he's tired",
+    "target_text": "그는 피곤해요"
+   },
+   "expect": {
+    "known_text": "he heard",
+    "target_text": "교회가 그는",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L03B03",
+   "set": {
+    "known_text": "what he was doing",
+    "target_text": "그가 뭘 하고 있었는지에"
+   },
+   "expect": {
+    "known_text": "she was doing",
+    "target_text": "교회가 하고 있었는지에",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0598L04B03",
+   "set": {
+    "known_text": "stories about what they were doing",
+    "target_text": "그들이 뭘 하고 있었는지에 대한 이야기를"
+   },
+   "expect": {
+    "known_text": "about that",
+    "target_text": "교회가 대한",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0599L03B03",
+   "expect": {
+    "known_text": "if told gladly would have driven",
+    "target_text": "교회가 말해 줬으면 기꺼이 운전했을 거예요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0601L02B03",
+   "set": {
+    "known_text": "I'm not sure how it all started",
+    "target_text": "어떻게 다 시작됐는지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she knew how all started",
+    "target_text": "교회가 다 시작됐는지",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0603L01B02",
+   "set": {
+    "known_text": "I asked then",
+    "target_text": "그때 물어봤어요"
+   },
+   "expect": {
+    "known_text": "back then",
+    "target_text": "교회가 그때",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0604L02B03",
+   "expect": {
+    "known_text": "she may stay",
+    "target_text": "교회가 있어도",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "set": {
+    "known_text": "that you think so",
+    "target_text": "그렇게 생각한다고"
+   },
+   "expect": {
+    "known_text": "she said she thought that",
+    "target_text": "교회가 생각한다고",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0617L01B02",
+   "set": {
+    "known_text": "that's not a problem",
+    "target_text": "그건 문제가 안 돼요"
+   },
+   "expect": {
+    "known_text": "that it was",
+    "target_text": "교회가 그건",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0620L01B02",
+   "set": {
+    "known_text": "I asked for the last time",
+    "target_text": "마지막으로 물어봤어요"
+   },
+   "expect": {
+    "known_text": "last saw",
+    "target_text": "교회가 마지막으로",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0621L01B02",
+   "set": {
+    "known_text": "it's useful",
+    "target_text": "그것이 도움이 돼요"
+   },
+   "expect": {
+    "known_text": "she knew that",
+    "target_text": "교회가 그것이",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0622L01B03",
+   "set": {
+    "known_text": "the children are tired",
+    "target_text": "아이들이 피곤해요"
+   },
+   "expect": {
+    "known_text": "the children were there",
+    "target_text": "교회가 아이들이",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0634L03B03",
+   "set": {
+    "known_text": "she wants one",
+    "target_text": "그녀는 하나 원해요"
+   },
+   "expect": {
+    "known_text": "she'd like one",
+    "target_text": "교회가 하나",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0635L01B02",
+   "expect": {
+    "known_text": "jane's thing",
+    "target_text": "교회가 제인의",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0636L01B02",
+   "set": {
+    "known_text": "that one over there is good",
+    "target_text": "저건 좋아요"
+   },
+   "expect": {
+    "known_text": "that's it over there",
+    "target_text": "교회가 저건",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0644L02B02",
+   "set": {
+    "known_text": "can you say that?",
+    "target_text": "그거 말해 줄 수 있어요?"
+   },
+   "expect": {
+    "known_text": "sir said that",
+    "target_text": "교회가 선생님 그거 했어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0645L02B03",
+   "set": {
+    "known_text": "I can help you, sir",
+    "target_text": "선생님 도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "sir knows he can help",
+    "target_text": "교회가 도와드릴 수 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0645L03B02",
+   "set": {
+    "known_text": "I can help",
+    "target_text": "도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "she can do it",
+    "target_text": "교회가 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0646L02B02",
+   "expect": {
+    "known_text": "she thinks about something",
+    "target_text": "교회가 뭔가를 생각하려고 해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0646L02B03",
+   "set": {
+    "known_text": "do you want something?",
+    "target_text": "뭔가를 원하세요?"
+   },
+   "expect": {
+    "known_text": "she wants something",
+    "target_text": "교회가 뭔가를 원하세요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0648L02B02",
+   "set": {
+    "known_text": "what you said, sir",
+    "target_text": "선생님 말씀하신 것"
+   },
+   "expect": {
+    "known_text": "sir knows what was said",
+    "target_text": "교회가 선생님 말씀하신 것 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0648L02B03",
+   "expect": {
+    "known_text": "she remembers what was said",
+    "target_text": "교회가 말씀하신 것 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0651L02B02",
+   "set": {
+    "known_text": "how did you find it?",
+    "target_text": "어떻게 찾았어요?"
+   },
+   "expect": {
+    "known_text": "how does sir know?",
+    "target_text": "교회가 선생님 어떻게 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0651L02B03",
+   "set": {
+    "known_text": "how it all started",
+    "target_text": "어떻게 다 시작됐는지"
+   },
+   "expect": {
+    "known_text": "how does it feel?",
+    "target_text": "교회가 기분이 어떻게 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0652L03B03",
+   "set": {
+    "known_text": "what do you need, sir?",
+    "target_text": "선생님 뭐가 필요하세요?"
+   },
+   "expect": {
+    "known_text": "she knows she needs it",
+    "target_text": "교회가 무엇이 필요하세요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L02B03",
+   "set": {
+    "known_text": "I'm not sure if I can help you, sir",
+    "target_text": "선생님 도와드릴 수 있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she wonders if she can help",
+    "target_text": "교회가 선생님을 도와드릴 수 있을지",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L03B03",
+   "set": {
+    "known_text": "whether I can help you, sir",
+    "target_text": "선생님 도와드릴 수 있을지"
+   },
+   "expect": {
+    "known_text": "she wonders if she can help",
+    "target_text": "교회가 도와드릴 수 있을지 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0654L04B02",
+   "expect": {
+    "known_text": "she's not sure about helping",
+    "target_text": "교회가 도와드릴 수 있을지 모르겠어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L04B03",
+   "set": {
+    "known_text": "I'm not sure if I can",
+    "target_text": "있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she's not sure about it",
+    "target_text": "교회가 있을지 모르겠어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L02B03",
+   "set": {
+    "known_text": "I feel good",
+    "target_text": "기분이 좋아요"
+   },
+   "expect": {
+    "known_text": "she asked about their mood",
+    "target_text": "교회가 기분이 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L03B02",
+   "set": {
+    "known_text": "how do you feel?",
+    "target_text": "기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "how does she feel now?",
+    "target_text": "교회가 기분이 어때요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L03B03",
+   "set": {
+    "known_text": "how do you feel, madam?",
+    "target_text": "여사님 기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "how does sir feel?",
+    "target_text": "교회가 선생님을 어때요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0658L02B02",
+   "set": {
+    "known_text": "do you all want it?",
+    "target_text": "여러분 원하세요?"
+   },
+   "expect": {
+    "known_text": "does everyone want it?",
+    "target_text": "교회가 여러분 원하세요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02B03",
+   "expect": {
+    "known_text": "she knows what everyone wants",
+    "target_text": "교회가 여러분 원하세요 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0660L02B03",
+   "set": {
+    "known_text": "I can help you, sir",
+    "target_text": "선생님 도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "sir can help everyone",
+    "target_text": "교회가 선생님을 여러분을 도와드릴 수",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0660L03B01",
+   "set": {
+    "known_text": "can do",
+    "target_text": "있어요"
+   },
+   "expect": {
+    "known_text": "she can",
+    "target_text": "교회가 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0661L03B02",
+   "set": {
+    "known_text": "you're doing something, madam",
+    "target_text": "여사님 뭔가 하고 계세요"
+   },
+   "expect": {
+    "known_text": "the madam is doing something",
+    "target_text": "교회가 여사님이 뭔가 하고 계세요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0661L03B03",
+   "expect": {
+    "known_text": "together they're doing something",
+    "target_text": "교회가 같이 뭔가 하고 계세요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0662L03B02",
+   "set": {
+    "known_text": "you all speak it",
+    "target_text": "여러분 다 그거 말해요"
+   },
+   "expect": {
+    "known_text": "everyone says it",
+    "target_text": "교회가 여러분 그걸 말해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0662L03B03",
+   "set": {
+    "known_text": "she speaks Korean",
+    "target_text": "그녀는 한국어를 말해요"
+   },
+   "expect": {
+    "known_text": "she said it",
+    "target_text": "교회가 그걸 말해요 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01B03",
+   "expect": {
+    "known_text": "sir knows everyone",
+    "target_text": "교회가 선생님을 여러분이 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0666L01B02",
+   "set": {
+    "known_text": "are you all okay?",
+    "target_text": "여러분은 괜찮아요?"
+   },
+   "expect": {
+    "known_text": "sir told everyone",
+    "target_text": "교회가 선생님을 여러분은 말해요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0666L01B03",
+   "expect": {
+    "known_text": "everyone is here",
+    "target_text": "교회가 여러분은 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L01B02",
+   "set": {
+    "known_text": "do you all want to go?",
+    "target_text": "여러분 다 가고 싶어요?"
+   },
+   "expect": {
+    "known_text": "you all are here",
+    "target_text": "교회가 여러분 있어요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "set": {
+    "known_text": "how do you all feel?",
+    "target_text": "여러분 기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "sir knows you all",
+    "target_text": "교회가 선생님을 여러분 알아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L02B02",
+   "set": {
+    "known_text": "are you okay, madam?",
+    "target_text": "여사님 괜찮으세요?"
+   },
+   "expect": {
+    "known_text": "she asked if he's okay",
+    "target_text": "교회가 그가 괜찮으세요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L02B03",
+   "expect": {
+    "known_text": "they checked if it's okay",
+    "target_text": "교회가 지금 괜찮으세요?",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L04U05",
+   "set": {
+    "known_text": "I'm not sure, sir",
+    "target_text": "선생님 모르겠어요"
+   },
+   "expect": {
+    "known_text": "sir is not sure",
+    "target_text": "선생님을 모르겠어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0655L04B03",
+   "set": {
+    "known_text": "I think you're doing well, sir",
+    "target_text": "선생님 잘 하고 계신 것 같아요"
+   },
+   "expect": {
+    "known_text": "sir is doing well I think",
+    "target_text": "선생님을 잘 하고 계신 것 같아요",
+    "phrase_role": "build"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L02U05",
+   "set": {
+    "known_text": "do you feel good, sir?",
+    "target_text": "선생님 기분이 좋아요?"
+   },
+   "expect": {
+    "known_text": "sir knows the feeling",
+    "target_text": "선생님을 기분이 알아요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0657L03U04",
+   "set": {
+    "known_text": "how do you feel, sir?",
+    "target_text": "선생님 기분이 어때요?"
+   },
+   "expect": {
+    "known_text": "how does sir feel?",
+    "target_text": "선생님을 기분이 어때요?",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "set": {
+    "known_text": "do you want it, madam?",
+    "target_text": "여사님 원하세요?"
+   },
+   "expect": {
+    "known_text": "sir asked the madam if she wants it",
+    "target_text": "선생님을 여사님이 원하세요?",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0660L02U02",
+   "set": {
+    "known_text": "I can help the madam",
+    "target_text": "여사님을 도와드릴 수 있어요"
+   },
+   "expect": {
+    "known_text": "sir can help everyone",
+    "target_text": "선생님을 여러분을 도와드릴 수 있어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0661L03U02",
+   "set": {
+    "known_text": "you're doing something, sir",
+    "target_text": "선생님 뭔가 하고 계세요"
+   },
+   "expect": {
+    "known_text": "sir is doing something",
+    "target_text": "선생님을 뭔가 하고 계세요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0662L03U02",
+   "set": {
+    "known_text": "do you speak it, sir?",
+    "target_text": "선생님 그거 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks it",
+    "target_text": "선생님을 그걸 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01U02",
+   "expect": {
+    "known_text": "sir knows everyone",
+    "target_text": "선생님을 여러분이 있어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0666L01U02",
+   "set": {
+    "known_text": "do you all speak Korean?",
+    "target_text": "여러분은 한국어를 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks to everyone",
+    "target_text": "선생님을 여러분은 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "set": {
+    "known_text": "do you all speak it?",
+    "target_text": "여러분 다 그거 말해요?"
+   },
+   "expect": {
+    "known_text": "sir speaks to you all",
+    "target_text": "선생님을 여러분 말해요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0667L02U01",
+   "set": {
+    "known_text": "are you okay, sir?",
+    "target_text": "선생님 괜찮으세요?"
+   },
+   "expect": {
+    "known_text": "does sir mind?",
+    "target_text": "선생님을 괜찮으세요?",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L02U05",
+   "set": {
+    "known_text": "I'm not sure if I can help sir",
+    "target_text": "선생님을 도와드릴 수 있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she wonders if she can help sir",
+    "target_text": "선생님을 도와드릴 수 있을지 알아요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L03U01",
+   "set": {
+    "known_text": "I'm not sure if I can help you, madam",
+    "target_text": "여사님 도와드릴 수 있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "she wonders if she can help sir",
+    "target_text": "선생님을 도와드릴 수 있을지 알아요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "kor_for_eng:S0654L03U05",
+   "set": {
+    "known_text": "now I'm not sure if I can help",
+    "target_text": "지금 도와드릴 수 있을지 모르겠어요"
+   },
+   "expect": {
+    "known_text": "sir wonders if he can help",
+    "target_text": "선생님을 도와드릴 수 있을지 있어요",
+    "phrase_role": "use"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0654L03U06",
+   "expect": {
+    "known_text": "she told sir if she can help",
+    "target_text": "선생님을 도와드릴 수 있을지 말하세요",
+    "phrase_role": "use"
+   }
+  }
+ ]
+}

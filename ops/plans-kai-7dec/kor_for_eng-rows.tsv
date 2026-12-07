@@ -1,0 +1,84 @@
+K2	S0568L01B03	REWORD	I'll do it next time	다음에 할 거예요	stripped = B01 dup; 할 거예요 S0005L01 taught (P1, P3)
+K2	S0573L01B03	REWORD	I'm looking forward to the holiday	휴가를 기대해요	stripped = B01 dup; 기대해요 S0568L02 taught; object 를 fits (P3)
+K2	S0574L01B03	REWORD	the holidays are good	휴가는 좋아요	stripped = B01 dup; 좋아요 S0026L01 taught (P3)
+K3	S0578L01B03	DELETE			stripped = B01 dup; "it is warmer" needs 더 따뜻해요, untaught (P1/K14); basket keeps B01–B02 (P18 accept gap)
+K2	S0580L01B03	REWORD	I found the children	아이들을 찾았어요	stripped = B01 dup; 찾았어요 S0559L03 taught (P3)
+K3	S0582L03B03	DELETE			stripped = U06 (여기서 어때요?) and the fuller form = U01; basket keeps B01–B02 (P18 accept gap)
+K2	S0584L01B03	REWORD	I'm tired every morning	매일 아침 피곤해요	stripped = B01 dup; 피곤해요 S0039L03 taught (P3)
+K3	S0584L03B03	DELETE			stripped = B01 dup; seeing (보는 건) is L04, later; 봤어요 standalone untaught (P1); P18 accept gap
+K2	S0587L01B02	REWORD	she is tired	그녀는 피곤해요	insisted (고집했었어요) is L06, later (P1); 피곤해요 S0039L03 taught
+K2	S0588L01B02	REWORD	so she went	그래서 그녀는 갔어요	English kept; 그녀는 S0017L01 + 갔어요 S0371L02 taught (P3)
+K2	S0592L03B03	REWORD	I found the road	길을 찾았어요	along (따라) is L04, later; B02 already 큰 길을; 찾았어요 S0559L03 taught
+K2	S0593L03B02	REWORD	I'm still tired	아직도 피곤해요	"still she went" garbled; 피곤해요 S0039L03 taught (P3)
+K2	S0597L01B02	REWORD	he asked	그가 물어봤어요	"he went" is already U01; 물어봤어요 S0380L03 taught
+K2	S0597L02B03	REWORD	I asked about it	그것에 대해 물어봤어요	stories (이야기를) is L04, later; 물어봤어요 S0380L03 taught
+K1	S0597L06B03	FIX	I think he must have heard about it	그가 그것에 대해 들었을 거라고 생각해요	strip 교회가; L01, L02, L05, L06 of the seed itself — matches the English (ZUT, P17)
+K2	S0598L01B02	REWORD	he's tired	그는 피곤해요	heard (들었어요) is L07, later (P1); 피곤해요 S0039L03 taught
+K2	S0598L03B03	REWORD	what he was doing	그가 뭘 하고 있었는지에	stripped = B01 dup; 그가 S0597L01, 뭘 S0631L01 taught; mirrors B02 with he
+K2	S0598L04B03	REWORD	stories about what they were doing	그들이 뭘 하고 있었는지에 대한 이야기를	대한 needs a noun; 이야기를 S0597L04 taught; seed chunk (LEGO follows seed)
+K3	S0599L03B03	DELETE			stripped = U01 (the seed); without 기꺼이 = U02; basket keeps B01–B02 (P18)
+K2	S0601L02B03	REWORD	I'm not sure how it all started	어떻게 다 시작됐는지 모르겠어요	stripped dup of B01; knew (알았어요) is S0622, later; 모르겠어요 S0062L01 taught
+K2	S0603L01B02	REWORD	I asked then	그때 물어봤어요	stripped = B01 dup; "I went then" is already U01; 물어봤어요 S0380L03 taught
+K3	S0604L02B03	DELETE			있어도 needs 돼요, taught only inside other LEGOs (K14); stripped = B01 dup; basket keeps B01–B02 (P18)
+K2	S0616L01B03	REWORD	that you think so	그렇게 생각한다고	stripped = B01 dup; 그렇게 S0615L01 taught; seed chunk (P7 fragment OK in BUILD)
+K2	S0617L01B02	REWORD	that's not a problem	그건 문제가 안 돼요	stripped = B01 dup; 문제가 안 돼요 S0134L01 taught
+K2	S0620L01B02	REWORD	I asked for the last time	마지막으로 물어봤어요	saw (본/봤어요) untaught standalone (P1); 물어봤어요 S0380L03 taught
+K2	S0621L01B02	REWORD	it's useful	그것이 도움이 돼요	stripped = B01 dup; 도움이 돼요 S0028L01 taught
+K2	S0622L01B03	REWORD	the children are tired	아이들이 피곤해요	stripped = B01 dup; 피곤해요 S0039L03 taught
+K2	S0634L03B03	REWORD	she wants one	그녀는 하나 원해요	주세요 is L04, later; 그녀는 S0017L01 + 원해요 S0586L05 taught
+K3	S0635L01B02	DELETE			stripped = B01 dup; "thing" untaught; 가방이에요 is L02, later; P18 accept gap
+K2	S0636L01B02	REWORD	that one over there is good	저건 좋아요	stripped = B01 dup; 좋아요 S0026L01 taught
+K2	S0644L02B02	REWORD	can you say that?	그거 말해 줄 수 있어요?	했어요 = "did", not "said" (ZUT); 말해 줄 수 있어요 S0150L01 taught
+K2	S0645L02B03	REWORD	I can help you, sir	선생님 도와드릴 수 있어요	알아요 standalone untaught; 선생님 S0643L01 vocative; L01 is the whole seed
+K2	S0645L03B02	REWORD	I can help	도와드릴 수 있어요	"she can do it" garbled; L02 + L03 of the seed (LEGO follows seed)
+K3	S0646L02B02	DELETE			생각하려고 해요 untaught (P1); basket keeps B01, B04, B05 = 3 builds (P5)
+K1	S0646L02B03	FIX	do you want something?	뭔가를 원하세요?	strip 교회가; 원하세요 S0643L02 taught; English fixed (ZUT)
+K2	S0648L02B02	REWORD	what you said, sir	선생님 말씀하신 것	알아요 standalone untaught; vocative 선생님 S0643L01, mirrors seed 648
+K3	S0648L02B03	DELETE			있어요 ≠ "remembers" (ZUT); no taught "remember" fits; P18 accept gap
+K2	S0651L02B02	REWORD	how did you find it?	어떻게 찾았어요?	알아요 standalone untaught; 찾았어요 S0559L03 taught
+K2	S0651L02B03	REWORD	how it all started	어떻게 다 시작됐는지	기분이 어떻게 있어요 is not Korean; S0601 chunk, taught
+K2	S0652L03B03	REWORD	what do you need, sir?	선생님 뭐가 필요하세요?	stripped = B02 dup; = L02 (whole seed), taught before L03
+K2	S0654L02B03	REWORD	I'm not sure if I can help you, sir	선생님 도와드릴 수 있을지 모르겠어요	stripped = S0654L03B02 dup; = L01 (whole seed), taught first
+K2	S0654L03B03	REWORD	whether I can help you, sir	선생님 도와드릴 수 있을지	알아요 standalone untaught; seed chunk with vocative 선생님
+K3	S0654L04B02	DELETE			stripped = U06 dup (도와드릴 수 있을지 모르겠어요); basket keeps B01, B03 (P18 accept gap)
+K1	S0654L04B03	FIX	I'm not sure if I can	있을지 모르겠어요	strip 교회가; L03 + L04 (P7 fragment OK in BUILD)
+K2	S0657L02B03	REWORD	I feel good	기분이 좋아요	알아요 standalone untaught; 좋아요 S0026L01 taught
+K1	S0657L03B02	FIX	how do you feel?	기분이 어때요?	strip 교회가; = S0040L02, taught; English fixed (no "she"/"now" in the Korean)
+K2	S0657L03B03	REWORD	how do you feel, madam?	여사님 기분이 어때요?	선생님을 as subject (K4 family); 여사님 S0647L01 vocative; 선생님 version goes to S0657L03U04
+K1	S0658L02B02	FIX	do you all want it?	여러분 원하세요?	strip 교회가; basket is built on 원하세요 (B01) though the LEGO says 원해요 — flagged in K7
+K3	S0658L02B03	DELETE			알아요 standalone untaught; would duplicate B02 after the fix
+K2	S0660L02B03	REWORD	I can help you, sir	선생님 도와드릴 수 있어요	선생님을 as subject garbled; vocative 선생님 + seed-645 chunk, taught
+K1	S0660L03B01	FIX	can do	있어요	B01 must be the LEGO itself (P3); strip 교회가, English back to the LEGO's
+K2	S0661L03B02	REWORD	you're doing something, madam	여사님 뭔가 하고 계세요	vocative 여사님 S0647L01 (여사님이 is not a tile); mirrors seed 646
+K3	S0661L03B03	DELETE			stripped = U06 dup (같이 뭔가 하고 계세요); basket keeps B01–B02 (P18)
+K2	S0662L03B02	REWORD	you all speak it	여러분 다 그거 말해요	= seed 662 (L01–L03), taught; 그걸 replaced by the taught 그거 S0644L02
+K2	S0662L03B03	REWORD	she speaks Korean	그녀는 한국어를 말해요	알아요 standalone untaught; = S0285L01, taught
+K3	S0663L01B03	DELETE			선생님을 as subject + 있어요 ≠ "knows" (ZUT); no taught "know" fits; basket keeps B01–B02 (P18)
+K2	S0666L01B02	REWORD	are you all okay?	여러분은 괜찮아요?	"told everyone" needs 여러분한테, untaught; 괜찮아요 S0041L01 taught
+K3	S0666L01B03	DELETE			"is here" needs 여기 있어요; 여기 only taught as 여기가/여기서 (K14); P18 accept gap
+K2	S0667L01B02	REWORD	do you all want to go?	여러분 다 가고 싶어요?	"are here" garbled; = S0665L02, taught
+K2	S0667L01B03	REWORD	how do you all feel?	여러분 기분이 어때요?	알아요 standalone untaught; = S0657L01, taught
+K2	S0667L02B02	REWORD	are you okay, madam?	여사님 괜찮으세요?	"asked if he's okay" not in Korean (ZUT); vocative 여사님 S0647L01
+K3	S0667L02B03	DELETE			stripped = U03 dup (지금 괜찮으세요?); basket keeps B01–B02 (P18)
+K4	S0654L04U05	FIX	I'm not sure, sir	선생님 모르겠어요	선생님을 as subject → bare vocative 선생님 (S0643L01, as seed 654)
+K4	S0655L04B03	FIX	I think you're doing well, sir	선생님 잘 하고 계신 것 같아요	drop 을 → vocative, as seed 655 (여사님 …)
+K4	S0657L02U05	REWORD	do you feel good, sir?	선생님 기분이 좋아요?	"sir knows the feeling" garbled; 알아요 standalone untaught; vocative + taught tiles
+K4	S0657L03U04	FIX	how do you feel, sir?	선생님 기분이 어때요?	drop 을 → vocative; English kept in sense
+K4	S0658L02U03	REWORD	do you want it, madam?	여사님 원하세요?	two vocatives, one garbled; 원하세요 S0643L02 taught
+K4	S0660L02U02	REWORD	I can help the madam	여사님을 도와드릴 수 있어요	선생님을 + 여러분을 = two objects; 여사님을 도와드릴 수 is S0645L02B02, taught
+K4	S0661L03U02	FIX	you're doing something, sir	선생님 뭔가 하고 계세요	drop 을 → vocative; = seed 646
+K4	S0662L03U02	FIX	do you speak it, sir?	선생님 그거 말해요?	drop 을 → vocative; 그걸 → taught 그거 S0644L02
+K4	S0663L01U02	DELETE			"sir knows everyone": 있어요 ≠ knows, 아세요/알아요 untaught standalone (P1/ZUT); P18 accept gap
+K4	S0666L01U02	REWORD	do you all speak Korean?	여러분은 한국어를 말해요?	"speaks to everyone" needs 여러분한테, untaught; 한국어를 S0009L03 + 말해요 S0009L01
+K4	S0667L01U02	REWORD	do you all speak it?	여러분 다 그거 말해요?	"speaks to you all" needs a dative, untaught; = seed 662, taught
+K4	S0667L02U01	FIX	are you okay, sir?	선생님 괜찮으세요?	drop 을 → vocative; 괜찮으세요 is L02 itself
+K5	S0654L02U05	REWORD	I'm not sure if I can help sir	선생님을 도와드릴 수 있을지 모르겠어요	object 을 is correct; 알아요 ≠ "wonders" (ZUT); 모르겠어요 S0062L01 taught
+K5	S0654L03U01	REWORD	I'm not sure if I can help you, madam	여사님 도와드릴 수 있을지 모르겠어요	same garble as L02U05; vocative 여사님 S0647L01
+K4	S0654L03U05	REWORD	now I'm not sure if I can help	지금 도와드릴 수 있을지 모르겠어요	있을지 있어요 is not Korean; 지금 S0001L02 taught
+K5	S0654L03U06	DELETE			말하세요 = "please speak"; "told sir" needs 선생님께/한테, untaught (P1/ZUT)
+K6	S0654L02B02	KEEP			선생님을 is the object of 도와드릴 — correct Korean
+K6	S0654L02U01	KEEP			object 을 correct; English "she" is pro-drop, allowed
+K6	S0654L02U02	KEEP			object 을 correct
+K6	S0654L02U03	KEEP			object 을 correct
+K6	S0654L02U04	KEEP			object 을 correct
+K6	S0654L03B02	KEEP			object 을 correct
