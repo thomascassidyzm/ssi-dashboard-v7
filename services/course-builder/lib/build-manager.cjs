@@ -251,7 +251,10 @@ async function stopBuild(ctx, courseCode, { by = null } = {}) {
     ctx.activeBuilds.delete(courseCode);
     ctx.courseActivity.delete(courseCode);
     ctx.agentHeartbeats.delete(courseCode);
-    if (ctx.activeBuilds.size === 0) stopBuildManager();
+    // Never stop the manager loop here (cs #311·AQ): nothing populates ctx.activeBuilds any more
+    // (team-start tracks builds in build_jobs), so "size === 0" was always true and one Stop on any
+    // course switched off the 30s progress/completion loop for EVERY running build until Popty
+    // restarted. checkBuilds already returns early when no build_jobs row is running.
 
     if (!stopped.length && !cancelled.length) return { ok: false, error: 'No active build for this course' };
     const legacy = stopped.filter((s) => !s.pid_known).length;
