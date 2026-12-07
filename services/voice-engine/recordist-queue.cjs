@@ -3040,7 +3040,8 @@ function fillOrReplaceStandIn(update, col, copy) {
  * Point every EMPTY slot of this phrase line's copies at a new take. FILL-EMPTY
  * ONLY, by a conditional update (`slot IS NULL`), so a slot that gained a clip
  * since the plan was read — anybody's — is never overwritten. Nothing is deleted.
- * The one exception is a stand-in clone clip (fillOrReplaceStandIn), replaced on that exact clip only.
+ * The exceptions are a stand-in clone clip (fillOrReplaceStandIn) and a clip carrying this reader's
+ * own re-queue grant (cs #703·AQ), each replaced on that exact clip only.
  * The copies come from the server's own plan, never from the client.
  */
 async function linkPhraseTake({ db, recordist, phraseId, role, audioId, logger = console }) {
@@ -3051,11 +3052,21 @@ async function linkPhraseTake({ db, recordist, phraseId, role, audioId, logger =
   const line = mine.find((l) => l.role === role && l.copies.some((c) => c.phraseId === phraseId))
   const copies = line ? line.copies : [{ phraseId }]
   const col = `${role}_audio_id`
+  // A SLOT WHOSE CLIP CARRIES A RE-QUEUE GRANT FOR THIS READER asked for this take (cs #703·AQ, Auke 7 Dec):
+  // replace exactly that clip, as linkSeedTake / the LEGO linker already do (cs #896·AK). Fill-empty only left
+  // the granted clip in the slot whenever the new take filed as its own row (the words had changed since,
+  // e.g. the 1 Dec fry commas), so retireRequeueGrants kept the grant and the line was served again for ever:
+  // 16 of Auke's lines, re-read up to 7 times. Make-before-break holds: the take is filed before this runs.
+  let granted = new Set()
+  try { granted = await clipsGrantedTo(db, copies.map((c) => c.clipId).filter((id) => id && id !== audioId), recordist) } catch (e) { logger.error(`[Recordist] phrase grant read failed (fill-empty only): ${e.message}`) }
   for (const c of copies) {
-    const { data, error } = await fillOrReplaceStandIn(db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId), col, c)
+    if (c.clipId && c.clipId === audioId) continue
+    const asked = !!c.clipId && granted.has(c.clipId)
+    const update = db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId)
+    const { data, error } = await (asked ? update.eq(col, c.clipId) : fillOrReplaceStandIn(update, col, c))
       .select('id, course_code')
     if (error) { logger.error(`[Recordist] phrase link failed for ${c.phraseId}: ${error.message}`); continue }
-    for (const row of data || []) out.linked.push({ phraseId: row.id, courseCode: row.course_code, ...(c.standIn ? { replaced: c.standIn } : {}) })
+    for (const row of data || []) out.linked.push({ phraseId: row.id, courseCode: row.course_code, ...(c.standIn ? { replaced: c.standIn } : {}), ...(asked ? { replaced: c.clipId } : {}) })
   }
   phraseTakeLanded(db)
   return out
