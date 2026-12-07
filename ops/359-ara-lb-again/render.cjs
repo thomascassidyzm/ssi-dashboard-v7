@@ -8,7 +8,7 @@
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process')
 const D = __dirname, ROOT = path.join(D, '..', '..'), C = 'ara_lb_for_eng', mode = process.argv[2]
 const DRY = mode === 'dry' || process.argv.includes('--dry-run') // #390·AQ: `real needs.json --dry-run` prices the readback's needs first
-const PURPOSE = 'cs #359·AQ (Kai YES 7 Dec 11:30Z): ara_lb_for_eng again/تاني plan d/0a5cf499'
+const PURPOSE = process.env.PURPOSE || 'cs #359·AQ (Kai YES 7 Dec 11:30Z): ara_lb_for_eng again/تاني plan d/0a5cf499' // cs #435: a later job names itself
 let slots = []
 if (mode === 'dry') {
   slots.push({ id: 'S0490L04', role: 'known', text: 'again' }, ...['target1', 'target2'].map((role) => ({ id: 'S0490L04', role, text: 'تاني', known: 'again' })))
@@ -24,7 +24,7 @@ else { console.error('usage: render.cjs dry|real [needs.json]|intro'); process.e
 const nf = process.argv[3] && process.argv[3] !== '--dry-run' ? path.basename(process.argv[3], '.json') : 'needs'
 const out = path.join(D, `renders-${mode}${nf !== 'needs' && mode === 'real' ? '-' + nf : ''}${DRY && mode !== 'dry' ? '-dry' : ''}.jsonl`); fs.writeFileSync(out, '')
 let chars = 0
-const CAP = 6700 - Number(process.env.CHARS_USED || 0) // #390·AQ: Kai's budget for this pass; a real run stops before a slot whose text could push the total past it
+const CAP = Number(process.env.CAP || 6700) - Number(process.env.CHARS_USED || 0) // #390·AQ: Kai's budget for this pass; a real run stops before a slot whose text could push the total past it
 for (const s of slots) {
   if (!DRY && chars + s.text.length > CAP) { fs.appendFileSync(out, JSON.stringify({ ...s, ok: false, code: 'BUDGET_STOP', chars }) + '\n'); console.log(s.id, s.role, 'BUDGET_STOP at', chars); continue }
   const a = [path.join(ROOT, 'tools/audio/render.cjs'), '--course', C, '--role', s.role, '--text', s.text, '--job', '#359', '--purpose', `${PURPOSE} — ${s.id.split(':').pop()} ${s.role}`]
