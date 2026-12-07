@@ -178,6 +178,10 @@ const PINNED_INTRO_LINES = Object.freeze([
   Object.freeze({ lineId: 'introsentence:eda78575-eff2-440c-83b6-599a52fae3a2', voiceId: 'human_aran_eng', text: 'The Welsh for <src>later</src> is <tgt>yn nes ymlaen</tgt>.' }),
   Object.freeze({ lineId: 'introsentence:d1339fe7-b713-423f-a9eb-b47b8ac1962d', voiceId: 'human_aran_eng', text: 'The Welsh for <src>to give it to him</src> is <tgt>rhoi fo iddo fo</tgt>.' }),
   Object.freeze({ lineId: 'introsentence:8faf22c0-8239-4aa4-a4c4-5c83bbaa8e11', voiceId: 'human_aran_eng', text: 'The Welsh for <src>to make the holidays very special</src> is <tgt>gwneud y gwyliau’n arbennig iawn</tgt>.' }),
+  // cs #305 (Aran 12-07, Deborah's North v2 proofread): S1087L02 relabelled 'ydyn nhw?'/'are they?' -> 'ydyn nhw'/'they
+  // are' (the question is taught at S0141L01; its phrases are fronted statements). Inert until the row says these words
+  // (ops/relabel-s1087l02-305/edit.json, applied by an admin:all holder); the intro never had a take.
+  Object.freeze({ lineId: 'introsentence:17cc6bba-0ce2-4db7-8aee-95e96c36a599', voiceId: 'human_aran_eng', text: 'The Welsh for <src>they are</src> is <tgt>ydyn nhw</tgt>.' }),
 ])
 
 /** Is this Introductions line (`{id, kind:'introsentence', text}`) pinned for this reader? */
