@@ -12,6 +12,7 @@
 //   node commas.cjs --course <code>            dry run: writes <code>.dryrun.json + <code>.plan.json
 //   node commas.cjs --course <code> --apply    applies, writes <code>.applied.json (undo_file named inside)
 //   node commas.cjs --course <code> --verify   re-reads live: text and the same clip ids per slot
+//   add --only <S-code> to any of these to run one row alone
 const fs = require('fs');
 const path = require('path');
 const { buildOps, clipRefs, probeClips, linksKept } = require('../../tools/course-optimization/welsh-question-marks-apply.cjs');
@@ -23,6 +24,9 @@ const arg = (k) => (process.argv.includes(k) ? process.argv[process.argv.indexOf
 const C = arg('--course');
 const apply = process.argv.includes('--apply');
 const verify = process.argv.includes('--verify');
+// --only <S-code>: one row alone (a row added after its course was applied); files get the S-code in their name.
+const ONLY = arg('--only');
+const PFX = ONLY ? `${C}.${ONLY}` : C;
 
 // [S-code, proofreading #, Welsh anchor (comma after it; '^wrth gwrs' = comma BEFORE final 'wrth gwrs'),
 //  English anchor (null = English unchanged), Deborah's quoted Welsh with comma (null = rule-only row)]
@@ -48,6 +52,8 @@ const ROWS = {
     ['S1136L01B04', 3468, '^wrth gwrs', null, 'yndw, dw i’n barod, wrth gwrs'],
     ['S1136L01U02', 3470, '^wrth gwrs', null, 'mae’n bosib, wrth gwrs'],
     ['S1136L01U04', 3472, '^wrth gwrs', null, 'dw i’n cytuno efo be’ ddudest ti, wrth gwrs'],
+    // Added later on 7 Dec (Deborah): run alone with --only S1136L02U03
+    ['S1136L02U03', 3483, 'broblem', 'problem', 'dydy hi ddim yn broblem, gei di ofyn iddi hi cyn i ti adael'],
   ],
   cym_sv2_for_eng: [
     ['S1086L02B03', 3126, 'yn anffodus', 'unfortunately', null],
@@ -63,6 +69,7 @@ const KNOWN_QUOTE = {
   S1086L02B02: 'but unfortunately, I’m tired',
   S1110L01U04: 'we’re friends, that is why I want to help you',
   S1116L01U07: 'if this isn’t worse, I’d like to relax',
+  S1136L02U03: 'it’s not a problem, you can ask her before you leave',
 };
 
 const loose = (s) => s.replace(/[’‘]/g, "'").replace(/…$/, '');
@@ -97,12 +104,13 @@ const audio = (r) => ({ known: r.known_audio_id || null, target1: r.target1_audi
 
 (async () => {
   if (!ROWS[C]) throw new Error('--course cym_nv2_for_eng|cym_sv2_for_eng');
+  if (ONLY && !ROWS[C].some((r) => r[0] === ONLY)) throw new Error(`--only ${ONLY}: not on the ${C} list`);
   const data = await getJson(`${BASE}/api/production/${C}/seeds?status=all`);
   const live = new Map();
   for (const s of data.seeds) for (const l of s.legos || []) for (const p of l.basket_phrases || []) live.set(p.id, p);
 
   if (verify) {
-    const plan = JSON.parse(fs.readFileSync(`${OUT}/${C}.plan.json`, 'utf8'));
+    const plan = JSON.parse(fs.readFileSync(`${OUT}/${PFX}.plan.json`, 'utf8'));
     const bad = [], rows = [];
     for (const r of plan.rows) {
       const p = live.get(r.id);
@@ -114,13 +122,13 @@ const audio = (r) => ({ known: r.known_audio_id || null, target1: r.target1_audi
       rows.push({ id: r.id, n: r.n, target: p.target_text, known: p.known_text, clips: audio(p) });
     }
     const v = { course: C, at: new Date().toISOString(), rows, bad };
-    fs.writeFileSync(`${OUT}/${C}.verify.json`, JSON.stringify(v, null, 1));
+    fs.writeFileSync(`${OUT}/${PFX}.verify.json`, JSON.stringify(v, null, 1));
     console.log(JSON.stringify({ rows: rows.length, bad }, null, 1));
     process.exit(bad.length ? 2 : 0);
   }
 
   const chg = [], skipped = [];
-  for (const [sfx, n, wa, ea, quote] of ROWS[C]) {
+  for (const [sfx, n, wa, ea, quote] of ROWS[C].filter((r) => !ONLY || r[0] === ONLY)) {
     const id = `${C}:${sfx}`, p = live.get(id);
     if (!p) { skipped.push({ id, n, why: 'not found live' }); continue; }
     const nt = commaAfter(p.target_text, wa);
@@ -147,13 +155,13 @@ const audio = (r) => ({ known: r.known_audio_id || null, target1: r.target1_audi
   }
   const held = new Set(plan.holds.map((h) => h.id));
   const rows = chg.filter((c) => !held.has(c.id));
-  fs.writeFileSync(`${OUT}/${C}.plan.json`, JSON.stringify({ rows, skipped, holds: plan.holds, unknownClips: unknown, ops: plan.ops }, null, 1));
+  fs.writeFileSync(`${OUT}/${PFX}.plan.json`, JSON.stringify({ rows, skipped, holds: plan.holds, unknownClips: unknown, ops: plan.ops }, null, 1));
   if (plan.ops.length > 100) throw new Error(`${plan.ops.length} ops, over the door's 100`);
   if (apply && plan.holds.length) throw new Error(`refusing to apply with ${plan.holds.length} holds`);
   const r = await post({ ops: plan.ops, apply });
   const lost = r.results ? linksKept(r.results) : null;
   if (apply && lost && lost.length) console.error('LINKS LOST on apply', lost);
-  fs.writeFileSync(`${OUT}/${C}.${apply ? 'applied' : 'dryrun'}.json`, JSON.stringify({ linksLost: lost, skipped, holds: plan.holds, response: r }, null, 1));
+  fs.writeFileSync(`${OUT}/${PFX}.${apply ? 'applied' : 'dryrun'}.json`, JSON.stringify({ linksLost: lost, skipped, holds: plan.holds, response: r }, null, 1));
   console.log(JSON.stringify({ ok: r.ok, error: r.error, applied: r.applied, event_id: r.event_id, undo_file: r.undo_file, ops: plan.ops.length,
     rows: rows.length, relabels: plan.relabelCount, relinks: plan.relinkCount, holds: plan.holds, skipped, unknownClips: unknown, linksLost: lost }, null, 1));
   for (const c of rows) console.log(' ', c.id.split(':')[1], `#${c.n}`, JSON.stringify(c.newTarget), '|', JSON.stringify(c.newKnown || c.known));
