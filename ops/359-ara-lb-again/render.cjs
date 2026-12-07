@@ -19,7 +19,7 @@ if (mode === 'dry') {
       if (o.set.target_text) for (const role of ['target1', 'target2']) slots.push({ id: o.phrase_id, role, text: o.set.target_text, known })
     }
 } else if (mode === 'real') slots = JSON.parse(fs.readFileSync(process.argv[3] && process.argv[3] !== '--dry-run' ? process.argv[3] : path.join(D, 'needs.json'), 'utf8'))
-else if (mode === 'intro') slots = [{ id: 'S0490L04', role: 'presentation', text: "The Arabic for: 'again', is: <break time=\"300ms\"/>", lego: 'S0490L04' }]
+else if (mode === 'intro') slots = [{ id: 'S0490L04', role: 'presentation', text: "The Arabic for: 'again', is:", lego: 'S0490L04' }]
 else { console.error('usage: render.cjs dry|real [needs.json]|intro'); process.exit(1) }
 const nf = process.argv[3] && process.argv[3] !== '--dry-run' ? path.basename(process.argv[3], '.json') : 'needs'
 const out = path.join(D, `renders-${mode}${nf !== 'needs' && mode === 'real' ? '-' + nf : ''}${DRY && mode !== 'dry' ? '-dry' : ''}.jsonl`); fs.writeFileSync(out, '')

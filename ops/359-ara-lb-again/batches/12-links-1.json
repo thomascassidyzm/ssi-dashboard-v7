@@ -2,6 +2,27 @@
  "ops": [
   {
    "op": "audio.link",
+   "slot": "known",
+   "audio_id": "293a3791-004f-4527-b90f-5c05ae9122ce",
+   "target": "lego",
+   "lego_id": "S0490L04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "3a03ba1f-cda2-4689-9c0f-d327b98a9d7e",
+   "target": "lego",
+   "lego_id": "S0490L04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "9a680799-d32b-4197-804b-02fe483637e7",
+   "target": "lego",
+   "lego_id": "S0490L04"
+  },
+  {
+   "op": "audio.link",
    "slot": "target1",
    "audio_id": "47b47afb-e848-44ff-b553-d8265b4a9fca",
    "target": "phrase",
@@ -17,688 +38,667 @@
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "b3573922-6117-416a-8d67-a014f82fb425",
+   "audio_id": "9c2f1d9d-a9db-44b5-a944-b281c4431d9f",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0492L01B02"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "03cd5c37-0c4f-4cbe-952d-ca692936d63a",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0494L01U05"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "5688fcc9-4d28-4674-805a-eeb678ac0a70",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0497L02B03"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "31d793ab-f94d-48af-b82f-b9fbebf6c473",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0499L02B03"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "d0339e2e-689f-4b1d-bbc1-1282372f93cd",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0502L04U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "61be5017-e2d9-4cc3-acd3-7687bde1ac57",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0503L02U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "5fad9563-3de5-4a72-a12d-19f08461c602",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0509L01U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "631e1a1d-5ad8-4d9f-bdc3-134fca829cf7",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0510L02U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "de3c81bc-4cc8-4509-a0c1-48addc8153b1",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0511L05U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "80725e28-6f1c-42c6-9d16-978c5622dd19",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0512L01U05"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "728d5d15-4e09-48bd-b418-905cab99c2b8",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0512L04U05"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "f737b3c2-53bd-427c-b492-b3f31bef987a",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0513L02B03"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "f6c6107f-fa9a-4d5e-b219-49231c56c342",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0513L03U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "7e1d103c-74f2-4fc7-b345-0e7456e0621c",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0514L01U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "66f98b94-c1d0-4a47-9041-ca11230cde16",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0518L02U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "f9ecc36b-62b4-4420-8c2a-1c0ad21a7368",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0523L01U05"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "8aa0c919-f470-404f-b1a2-73c2c35cf30a",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0525L02U05"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "482a178b-9407-46e7-856c-41218cd083ec",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0526L01B03"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "c74a3594-f196-49b6-90df-5375f7231691",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0526L02U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "dc019129-75bf-435d-a076-6bc2d05d7105",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0528L02U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "32f6cce5-c37c-44a9-a49e-3ce22ad95552",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0529L03U03"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "bcfd41b6-6f34-49f3-810d-8857f275e944",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0533L01U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "7723ccd5-9b4f-40c6-b338-498d9df4200d",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0533L02U03"
+   "phrase_id": "ara_lb_for_eng:S0577L03U04"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "f88cb16c-b4db-4419-9da9-6872780b1070",
+   "audio_id": "e40de103-25e0-431c-ac12-7b5bb52dc65a",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0533L02U03"
+   "phrase_id": "ara_lb_for_eng:S0577L03U04"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "ab88bdd8-5f6d-4a61-acbe-cb281d7bac67",
+   "audio_id": "89b2eae2-a6e7-4d05-aaef-1b276599bed6",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0533L02U03"
+   "phrase_id": "ara_lb_for_eng:S0577L03U04"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "ea381e96-792f-4e35-8e45-c8d7658d84e5",
+   "audio_id": "4907a420-496f-4874-a8e7-3fa5ef50509c",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0535L01U03"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "457a8e8d-28f0-4dc1-b56d-225d67e4caa1",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0548L01U03"
+   "phrase_id": "ara_lb_for_eng:S0578L02U01"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "ea2508b4-118b-4071-93f3-3c8c64e8ab2d",
+   "audio_id": "4b4b2bda-7a99-44d8-bbdd-3b3a33928889",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0548L01U03"
+   "phrase_id": "ara_lb_for_eng:S0578L02U01"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "2ec05656-6767-49a3-8c08-c01504c74d8d",
+   "audio_id": "f1f0a927-8a5a-494f-b5ec-d000bd9fde1a",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0548L01U03"
+   "phrase_id": "ara_lb_for_eng:S0578L02U01"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "fca610e5-d489-4075-8731-d0ceb4459eb3",
+   "audio_id": "3df6df85-6d55-4235-be2b-550f5a93b653",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0549L01U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "d10bd4dd-8c97-4cf2-989f-2e318986e544",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0551L01U05"
+   "phrase_id": "ara_lb_for_eng:S0578L02U04"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "18320a77-aaee-48fd-b647-05ff2794e9a9",
+   "audio_id": "cb3a25ff-a444-4a8e-9139-5fa17fd3b0ea",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0551L01U05"
+   "phrase_id": "ara_lb_for_eng:S0578L02U04"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "a39ab5f7-2558-4790-a3af-d040f032aea3",
+   "audio_id": "2d2985c8-7609-433f-9c85-1cb6f8536ebb",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0551L01U05"
+   "phrase_id": "ara_lb_for_eng:S0578L02U04"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "f3a1deef-20b3-44d1-92f4-346c5582819d",
+   "audio_id": "b7cde636-be64-41eb-b9ce-fc8b65e563ef",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0553L01U05"
+   "phrase_id": "ara_lb_for_eng:S0581L05U04"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "e1087de8-a7f2-4221-a7ac-ab9cb12135ad",
+   "audio_id": "51c729e9-b8ca-4a03-b294-4dcfb73354dd",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0553L01U05"
+   "phrase_id": "ara_lb_for_eng:S0581L05U04"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "233d628c-f405-436b-a9aa-2a7632367377",
+   "audio_id": "3ec1fadc-8770-46e2-badb-396a837ba0a4",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0553L01U05"
+   "phrase_id": "ara_lb_for_eng:S0581L05U04"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "b8fd4cc3-3ca8-40ae-9ebd-48c733c7cc3d",
+   "audio_id": "c83db434-b1a3-4beb-aa93-ebcedcd2f84c",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0556L02U02"
+   "phrase_id": "ara_lb_for_eng:S0582L01U04"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "c5e37226-a719-4754-9b1d-1d681387f949",
+   "audio_id": "6c969f0d-dc23-4d39-a38e-1e23f3bb5fff",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0556L02U02"
+   "phrase_id": "ara_lb_for_eng:S0582L01U04"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "5b61d32a-daac-44b6-b326-bb74a0bdbd63",
+   "audio_id": "58c5d278-0f52-4fd4-913c-02439027e3e3",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0556L02U02"
+   "phrase_id": "ara_lb_for_eng:S0582L01U04"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "88094ea3-f19d-43b1-95e2-eb72cebccf8d",
+   "audio_id": "c26703aa-2097-49d7-970e-a48693280650",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0556L02U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "50601977-3a46-46bd-bfc2-f3b45678a9a2",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0556L03U04"
+   "phrase_id": "ara_lb_for_eng:S0583L02U04"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "8c3ed342-34a6-4c28-ab5b-4a924e671945",
+   "audio_id": "ff9cdf63-bc73-42c5-9ec4-48f9b0ac10c6",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0556L03U04"
+   "phrase_id": "ara_lb_for_eng:S0583L02U04"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "c491d7cd-3324-49a7-aad9-e674cfd62506",
+   "audio_id": "a75f286f-1bd3-41ba-8bd7-593e4a4d3dcb",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0556L03U04"
+   "phrase_id": "ara_lb_for_eng:S0583L02U04"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "55f597ca-599c-42d9-baf5-0d01e190c5cb",
+   "audio_id": "b99cf1da-aed4-4b7e-8792-077f7bc38b73",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0557L04U05"
+   "phrase_id": "ara_lb_for_eng:S0584L01U01"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "e2dc5e97-46e1-41ed-9b7f-b16af8579b10",
+   "audio_id": "fb44d764-da03-4b69-a1fa-9d0999cdc652",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0557L04U05"
+   "phrase_id": "ara_lb_for_eng:S0584L01U01"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "727155ca-d35e-4b08-aabc-a246cf53e79a",
+   "audio_id": "82677375-6883-4372-83c9-d8e7055e9a66",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0557L04U05"
+   "phrase_id": "ara_lb_for_eng:S0584L01U01"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "09ef37ac-d30f-4041-8955-ee60350149e7",
+   "audio_id": "44e1b9d9-5db4-4ec5-8f6a-5980a74d5735",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0558L01U03"
+   "phrase_id": "ara_lb_for_eng:S0584L01U02"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "08c2b5cc-c7a8-42cd-a302-3d10fe6df2d2",
+   "audio_id": "aaec7bab-b334-4ac0-a50e-71f97f1e0179",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0558L01U03"
+   "phrase_id": "ara_lb_for_eng:S0584L01U02"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "fa4aa746-d06b-482a-aac5-81af3138d862",
+   "audio_id": "e4014b8e-5809-421d-afd9-cb8f59857b8f",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0558L01U03"
+   "phrase_id": "ara_lb_for_eng:S0584L01U02"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "1ae60c1a-d8da-4164-8532-1506b1067e31",
+   "audio_id": "02022acf-5a0b-43b9-b722-47e62f03b66b",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L01U04"
+   "phrase_id": "ara_lb_for_eng:S0584L01U03"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "a67b9d31-407c-4f84-be68-a83e2ec9d729",
+   "audio_id": "562bce79-35a2-4564-8d75-e8d29f725155",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L01U04"
+   "phrase_id": "ara_lb_for_eng:S0584L01U03"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "90f8a6fb-5877-42d7-ba1e-3607057373b0",
+   "audio_id": "57e2d825-1ad1-4cc7-8970-cd0589570a72",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L01U04"
+   "phrase_id": "ara_lb_for_eng:S0584L01U03"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "c14fc37e-97ba-4fb1-805a-a78d39b30288",
+   "audio_id": "ef12d656-5939-410c-bdce-fc09f80942b7",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L02U04"
+   "phrase_id": "ara_lb_for_eng:S0584L01U05"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "e291483c-76ee-4e6d-9305-100f0550dc48",
+   "audio_id": "761d048f-548c-4cf1-a1ed-764f39f04ea7",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L02U04"
+   "phrase_id": "ara_lb_for_eng:S0584L01U05"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "d2bb2f07-9a0b-458e-b07f-81b0641676d1",
+   "audio_id": "d29c7e1a-3bb3-40c9-a2b5-e8cdcf12a473",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L02U04"
+   "phrase_id": "ara_lb_for_eng:S0584L01U05"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "ea25be6c-5ea0-4343-89d4-b945d200e10d",
+   "audio_id": "04e5f925-176c-45ca-ad6b-5811ffd5f68e",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L04U04"
+   "phrase_id": "ara_lb_for_eng:S0584L03U05"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "552dd7b6-2ae8-4cd5-82e2-31fa2e839f0f",
+   "audio_id": "8f8956ee-87ce-46d8-85c3-4ef1b95d9669",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L04U04"
+   "phrase_id": "ara_lb_for_eng:S0584L03U05"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "b95616fb-6f53-4058-82ff-16f058a92fb4",
+   "audio_id": "fc759078-cb67-464a-a9f0-712faf74b5aa",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0559L04U04"
+   "phrase_id": "ara_lb_for_eng:S0584L03U05"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "b4b041a2-9e8c-48a4-8be4-582956637575",
+   "audio_id": "640fea6a-cf2c-4801-899a-2cbac92540e3",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0560L01U04"
+   "phrase_id": "ara_lb_for_eng:S0586L02U03"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "1a45a38e-8c62-423c-8dd4-462095818bf0",
+   "audio_id": "26742e1c-fc9b-4faf-9c9b-04c2b0da6811",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0560L01U04"
+   "phrase_id": "ara_lb_for_eng:S0586L02U03"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "0dcb3045-53fc-4567-b8ce-0f3f05bb1884",
+   "audio_id": "fea8a660-9601-4b64-b592-c2ea2ba0ba14",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0560L01U04"
+   "phrase_id": "ara_lb_for_eng:S0586L02U03"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "0ab6ed7c-0e9c-4bd6-87ed-11b16ed0c9b5",
+   "audio_id": "47ee9597-e70c-4442-97cb-191dacdeb2ad",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0561L03U05"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "82f58480-5a82-4c52-86f9-bea7e0d51b0b",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0561L04U04"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "50d70ff3-cf66-463c-a43a-9dc4a1cc630a",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0562L02U04"
+   "phrase_id": "ara_lb_for_eng:S0586L03U04"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "cf905d61-09b3-4e38-ae8a-e96c0025ff59",
+   "audio_id": "b22b7937-d2d7-49c1-b77b-8035077b8373",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0562L02U04"
+   "phrase_id": "ara_lb_for_eng:S0586L03U04"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "52c9889c-7801-4c3f-9b92-e5399c90349e",
+   "audio_id": "67c57979-a0fd-4ded-a9ef-fdddb575826a",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0562L02U04"
+   "phrase_id": "ara_lb_for_eng:S0586L03U04"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "58ef2339-6df5-436a-bdf0-97219201b3fc",
+   "audio_id": "558caad7-098b-45a1-8157-b6ccc2a7166f",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0562L03U04"
+   "phrase_id": "ara_lb_for_eng:S0587L02U02"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "ec78fb3c-2bbc-4687-9924-615c9257d6d1",
+   "audio_id": "c809709a-fe69-43a8-8c8b-e68a88637769",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0562L03U04"
+   "phrase_id": "ara_lb_for_eng:S0587L02U02"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "2492d891-2864-485c-8b37-d69ea22e28ce",
+   "audio_id": "d37b9a67-ea52-4737-9a6c-ca05cf907ada",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0562L03U04"
+   "phrase_id": "ara_lb_for_eng:S0587L02U02"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "0cb8b2b0-5a7c-4957-9385-f3504f0bdfc9",
+   "audio_id": "feadc152-4dfb-4039-9e7f-6b02f26323c0",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0563L04U03"
+   "phrase_id": "ara_lb_for_eng:S0587L02U03"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "eccfbf97-e468-4658-9010-9304097bbd0b",
+   "audio_id": "740698fe-8bb3-4104-b5bb-b77b3f14c07d",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0563L04U03"
+   "phrase_id": "ara_lb_for_eng:S0587L02U03"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "3a59b509-d1c4-44cb-b1e2-66f98c5826d7",
+   "audio_id": "a78bc788-49ef-4178-bf90-c3e76a819388",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0563L04U03"
+   "phrase_id": "ara_lb_for_eng:S0587L02U03"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "949da77b-d3d0-4745-a269-fc90c5143489",
+   "audio_id": "1ba3982e-d256-49b5-8263-ee74a1abf4d6",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0563L04U05"
+   "phrase_id": "ara_lb_for_eng:S0587L02U05"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "6fd2efac-19d2-4267-81ae-bdfa625ac008",
+   "audio_id": "ef081038-1986-4e5e-966d-33bceb057776",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0563L04U05"
+   "phrase_id": "ara_lb_for_eng:S0587L02U05"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "6dc5e1e2-c91e-4b9f-900e-bc56c92bf4e1",
+   "audio_id": "fc9da32a-3330-45da-a76a-0c34b52be123",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0563L04U05"
+   "phrase_id": "ara_lb_for_eng:S0587L02U05"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "14bfc086-aba5-4bc6-9d87-55199f73eeff",
+   "audio_id": "71744060-d147-401c-bf58-ceb9c4118d8b",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0565L01U02"
+   "phrase_id": "ara_lb_for_eng:S0587L03U03"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "3aa5876f-8b50-4640-a1b7-05bfb24265b8",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0587L06U04"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "ac138c23-1252-49a3-86fb-c0e84ad78a31",
+   "audio_id": "45fc97e7-59d9-4d8d-8ada-09c8eeb95dbd",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0565L01U02"
+   "phrase_id": "ara_lb_for_eng:S0587L06U04"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "8f3f19b4-9a53-4e66-8f8a-9ef9d45b5b52",
+   "audio_id": "1d23db7e-64f4-4e1e-83ae-525c0a2624d3",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0565L01U02"
+   "phrase_id": "ara_lb_for_eng:S0587L06U04"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "5e20c1b1-ca61-40e9-ae61-98bf03c1122c",
+   "audio_id": "5f2ffcd0-9e61-4a0b-b9ff-820b3183362a",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0565L01U03"
+   "phrase_id": "ara_lb_for_eng:S0588L01U04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "742066c0-1f26-4650-97a0-a590485bbfb9",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0589L04U02"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "069e3678-9388-4317-ba09-2aa09d85c40d",
+   "audio_id": "1dfefb5a-ca19-4998-a278-6a656d1a7a44",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0565L01U03"
+   "phrase_id": "ara_lb_for_eng:S0589L04U02"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "9205218e-ba38-4799-9286-4d93694c8fc9",
+   "audio_id": "37abb4f7-3e20-48e8-88ce-658e28a536d0",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0565L01U03"
+   "phrase_id": "ara_lb_for_eng:S0589L04U02"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "bb792c21-b5c1-43b4-a0c1-5bc27aa8f117",
+   "audio_id": "d7d18a52-0155-4074-9f32-553c97ce1b44",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U01"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "7451d660-baf0-48c1-b1b4-9596d02dd254",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U03"
+   "phrase_id": "ara_lb_for_eng:S0589L04U03"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "e8de3a50-387f-441b-bf2b-1badeb0572c2",
+   "audio_id": "ad6403b0-4a5d-46d1-863a-cf85ed59f1be",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U03"
+   "phrase_id": "ara_lb_for_eng:S0589L04U03"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "b36eddc7-8ec5-43be-b486-203699577d0c",
+   "audio_id": "dc489326-283a-4f36-81d2-e77b98f3341c",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U03"
+   "phrase_id": "ara_lb_for_eng:S0589L04U03"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "30854a41-840a-47b6-87e4-f3d0f2cea8b8",
+   "audio_id": "c3453186-a9e4-4861-818e-db4bb7a9a576",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U04"
+   "phrase_id": "ara_lb_for_eng:S0589L04U04"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "3467de21-c80d-402f-99ab-caae8ffe3e9a",
+   "audio_id": "541a5cf0-6baa-4c6d-8824-b27eba801da1",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U04"
+   "phrase_id": "ara_lb_for_eng:S0589L04U04"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "7f31d534-dcbb-432f-bbdb-a5beaee9cfe3",
+   "audio_id": "fad686c8-1e39-4601-b958-447616d91a7c",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U04"
+   "phrase_id": "ara_lb_for_eng:S0589L04U04"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "90d64edd-476c-4391-aa44-7085ebc80266",
+   "audio_id": "a21666de-34bc-423e-a12b-dac4bb65dc53",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U05"
+   "phrase_id": "ara_lb_for_eng:S0589L04U05"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "95d193ff-8d9b-47f4-b564-586549cee2c6",
+   "audio_id": "593dc11f-6d0f-4f44-a691-21d123ce79dd",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U05"
+   "phrase_id": "ara_lb_for_eng:S0589L04U05"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "d385081c-7d3f-4427-9ff6-0c0528746d93",
+   "audio_id": "a0afba83-ecb6-48b2-a02f-83be1eb42b91",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L01U05"
+   "phrase_id": "ara_lb_for_eng:S0589L04U05"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "2da1fe10-a5d7-433f-be4a-1284113773ef",
+   "audio_id": "8ff3f93a-33cf-4221-a307-1e98f17446dd",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L03B03"
-  },
-  {
-   "op": "audio.link",
-   "slot": "known",
-   "audio_id": "2635c9e9-486a-4c54-a83b-bc4d29495642",
-   "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L04U01"
+   "phrase_id": "ara_lb_for_eng:S0590L01U03"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "545085ca-bd29-416e-9304-620f77651b6c",
+   "audio_id": "906db74e-825e-441e-8436-33f948ef8bc7",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L04U01"
+   "phrase_id": "ara_lb_for_eng:S0590L01U03"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "da612a60-7288-46cf-b7e3-fd9277321a6b",
+   "audio_id": "8aed2f00-2a86-4ef6-9c4e-0245689e3147",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L04U01"
+   "phrase_id": "ara_lb_for_eng:S0590L01U03"
   },
   {
    "op": "audio.link",
    "slot": "known",
-   "audio_id": "87eb865a-a2ba-4122-97d3-b505a3c1eb7e",
+   "audio_id": "7b11a821-baeb-48fe-a358-54913b30f43b",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L04U03"
+   "phrase_id": "ara_lb_for_eng:S0591L01U02"
   },
   {
    "op": "audio.link",
    "slot": "target1",
-   "audio_id": "666f500c-b535-4c38-976c-446dd9fc34ad",
+   "audio_id": "df21886e-4908-4bad-8699-ce55846a1d94",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L04U03"
+   "phrase_id": "ara_lb_for_eng:S0591L01U02"
   },
   {
    "op": "audio.link",
    "slot": "target2",
-   "audio_id": "f3d8f8e2-6039-43b5-9677-1b664105337a",
+   "audio_id": "7fcbaeb5-582a-4f65-aa26-c0f77568ca83",
    "target": "phrase",
-   "phrase_id": "ara_lb_for_eng:S0567L04U03"
+   "phrase_id": "ara_lb_for_eng:S0591L01U02"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "ce1d83cb-ca1e-4d27-b746-9f3eb96b0884",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0591L01U04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "08a32c8d-2bc4-4f12-92fa-932997a61c45",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0591L01U04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "176cf12c-564a-41a1-b079-b1eeeef8a5d0",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0591L01U04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "2bc59241-ad94-49f3-af86-9d580be24fc8",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L01U03"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "8ea41a15-6e31-4458-9c2d-ae6f4af58c36",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L01U03"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "14c2b366-c839-4436-81ea-091524aec5be",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L01U03"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "937eda49-1c96-473c-a394-8526219627c3",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L01U05"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "4eb6e85d-8203-48e1-9b95-fe7437602c35",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L01U05"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "3b342883-414e-45d9-bae3-95a80e925829",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L01U05"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "a5072357-bcab-4b37-91ce-0ddf01c5b66d",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L03U04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "b18df026-06b0-48e3-bef4-271323939233",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L03U04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "b134019c-8701-4a08-9477-ffbea29ca12f",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0593L03U04"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "49d3d8d9-dcfe-4e38-a574-47d808871ee0",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0596L01U03"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "33f49df4-6707-4e1e-8c5d-ef8d7011f005",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0596L01U03"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "823ca9e4-8d89-4fb0-9120-fd02e8f2b992",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0596L01U03"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "2a26ce40-0593-43ef-a468-47e19cd47f74",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L01U01"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "ab6ef97c-dc16-4fdb-8bd4-b5b04c74b282",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L01U01"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "87f6c2b8-f8bb-4503-883d-75a130f53ed1",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L01U01"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "cc36a2ee-5c0e-469d-a30e-c3584baeaf4a",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L01U02"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "076fb9a5-e664-41ff-9597-bc2e4a269231",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L01U02"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "8063a26c-e601-4304-b599-9b4c9c60de9f",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L01U02"
+  },
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "e7c2cd94-4568-4399-b483-c5662311c1ac",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L02U02"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "c6e32017-9e0d-4a64-a052-9c24f4363d5d",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L02U02"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "886f12cc-a00c-47d0-82f3-41bd1fb1ba90",
+   "target": "phrase",
+   "phrase_id": "ara_lb_for_eng:S0597L02U02"
   }
  ]
 }

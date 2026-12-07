@@ -5,7 +5,11 @@
 import json,os
 D=os.path.dirname(os.path.abspath(__file__));ops=[];held=[]
 import glob
+last={}  # later files answer the same slot again (resumed runs): a success wins over an earlier refusal
 for x in (json.loads(l) for f in sorted(glob.glob(D+'/renders-real*.jsonl')) if not f.endswith('-dry.jsonl') for l in open(f)):
+  k=(x['id'],x['role'])
+  if k not in last or not last[k].get('ok'): last[k]=x
+for x in last.values():
   if not x.get('ok') and not x.get('code') and str(x.get('error','')).lstrip().startswith('{'):
     try: x={**x,**json.loads(x['error'])}  # a refusal exits non-zero: its JSON answer arrives as the error text
     except Exception: pass
