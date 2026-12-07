@@ -1,0 +1,1744 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "253aaf63-e92e-4bc6-a85f-3910ccaa87ca",
+ "results": [
+  {
+   "index": 0,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1156L02"
+   },
+   "before": {
+    "id": "e2ee94f6-2f7b-45e2-b37d-2696ba87d1f4",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": "S1156L02",
+    "target_text": "i fwyty",
+    "components": [
+     {
+      "known": "to",
+      "target": "i"
+     },
+     {
+      "known": "restaurant",
+      "target": "fwyty"
+     }
+    ],
+    "known_text": "to a restaurant",
+    "known_audio_id": null,
+    "target1_audio_id": "37a40efc-98df-47ca-91e2-75d3c212b1c8",
+    "target2_audio_id": "01d26e31-342c-4af7-8323-a96947ba6824",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "e2ee94f6-2f7b-45e2-b37d-2696ba87d1f4",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": "S1156L02",
+    "target_text": "i dŷ bwyta",
+    "components": [
+     {
+      "known": "to",
+      "target": "i"
+     },
+     {
+      "known": "restaurant",
+      "target": "dŷ bwyta"
+     }
+    ],
+    "known_text": "to a restaurant",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02B01"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02B01",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "i fwyty heno",
+    "known_text": "to a restaurant tonight",
+    "known_audio_id": "ddc08044-ce5e-4464-bbe9-5d9c8783a749",
+    "target1_audio_id": "ebebfbf3-93a7-499c-a086-ba532f6828b9",
+    "target2_audio_id": "6869ceb8-c70f-4a01-8f1b-cad0dfd8bda7",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02B01",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "i dŷ bwyta heno",
+    "known_text": "to a restaurant tonight",
+    "known_audio_id": "ddc08044-ce5e-4464-bbe9-5d9c8783a749",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02B02"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02B02",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dod yn ôl i fwyty fel hyn",
+    "known_text": "to come back to a restaurant like this",
+    "known_audio_id": "bd7f8475-53e3-4f18-b099-87d70c70ea4c",
+    "target1_audio_id": "0beb4b57-6171-4ea9-a213-cf630c951da5",
+    "target2_audio_id": "62649c16-eb24-406a-a17a-9f16d254a78e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02B02",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dod yn ôl i dŷ bwyta fel hyn",
+    "known_text": "to come back to a restaurant like this",
+    "known_audio_id": "bd7f8475-53e3-4f18-b099-87d70c70ea4c",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02B03"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02B03",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dod yn ôl nes ymlaen i fwyty",
+    "known_text": "to come back later to a restaurant",
+    "known_audio_id": "8be9c9ec-445c-4563-a1fe-fc0762ba3852",
+    "target1_audio_id": "fbb2aa37-65df-4bd0-a8fd-c32676a93a5b",
+    "target2_audio_id": "c1ff5025-13ff-4e82-ae65-fd5d262392b6",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02B03",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dod yn ôl nes ymlaen i dŷ bwyta",
+    "known_text": "to come back later to a restaurant",
+    "known_audio_id": "8be9c9ec-445c-4563-a1fe-fc0762ba3852",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02B04"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02B04",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "mae’n amser mynd i fwyty",
+    "known_text": "it’s time to go to a restaurant",
+    "known_audio_id": "1aa2288a-27cb-4fa2-abe9-8fd9699b7006",
+    "target1_audio_id": "3e0dd5c9-9192-49b0-b15c-09f55571ccee",
+    "target2_audio_id": "c0c01885-69a9-4ce4-b0ef-3ef85c2db78a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02B04",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "mae’n amser mynd i dŷ bwyta",
+    "known_text": "it’s time to go to a restaurant",
+    "known_audio_id": "1aa2288a-27cb-4fa2-abe9-8fd9699b7006",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02U01"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02U01",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dw i isio dod yn ôl i fwyty fel hyn",
+    "known_text": "I want to come back to a restaurant like this",
+    "known_audio_id": "cc015b10-20a0-4274-9600-61457a02c34a",
+    "target1_audio_id": "cbb515cb-4cd4-4584-85f2-7b4f52d032c6",
+    "target2_audio_id": "4cfacd03-2199-4f7f-86b4-9debe5df5202",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02U01",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dw i isio dod yn ôl i dŷ bwyta fel hyn",
+    "known_text": "I want to come back to a restaurant like this",
+    "known_audio_id": "cc015b10-20a0-4274-9600-61457a02c34a",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02U02"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02U02",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dydy o ddim isio dod yn ôl i fwyty heno",
+    "known_text": "he doesn’t want to come back to a restaurant tonight",
+    "known_audio_id": "8f5d432b-a611-4632-9985-b2995f35edbc",
+    "target1_audio_id": "279f0b65-0aa8-4470-9051-7e96506c8742",
+    "target2_audio_id": "1de35cda-d03a-4499-a77b-037a4214f0db",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02U02",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dydy o ddim isio dod yn ôl i dŷ bwyta heno",
+    "known_text": "he doesn’t want to come back to a restaurant tonight",
+    "known_audio_id": "8f5d432b-a611-4632-9985-b2995f35edbc",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02U03"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02U03",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "mae’n amser mynd i fwyty rŵan",
+    "known_text": "it’s time to go to a restaurant now",
+    "known_audio_id": "d728372d-26d4-4561-8a80-751ca7a6b822",
+    "target1_audio_id": "09cb34a5-dc62-43aa-a07a-eea0f3482799",
+    "target2_audio_id": "98a58e90-8e12-4430-bc78-434e1641cd15",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02U03",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "mae’n amser mynd i dŷ bwyta rŵan",
+    "known_text": "it’s time to go to a restaurant now",
+    "known_audio_id": "d728372d-26d4-4561-8a80-751ca7a6b822",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02U04"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02U04",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dw i’n gobeithio dod yn ôl i fwyty wythnos nesa’",
+    "known_text": "I hope to come back to a restaurant next week",
+    "known_audio_id": "e0c72e2c-e177-4bb1-8e6a-6b096b20c1a0",
+    "target1_audio_id": "320e6435-4d0e-450a-82c0-5d87d921d4f3",
+    "target2_audio_id": "1693ed39-d458-4d1b-aade-a0ac850f5417",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02U04",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dw i’n gobeithio dod yn ôl i dŷ bwyta wythnos nesa’",
+    "known_text": "I hope to come back to a restaurant next week",
+    "known_audio_id": "e0c72e2c-e177-4bb1-8e6a-6b096b20c1a0",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02U05"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02U05",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dan ni isio dod yn ôl i fwyty ar ôl i ni orffen",
+    "known_text": "we want to come back to a restaurant after we finish",
+    "known_audio_id": "e8d5d4c9-2dc7-4b6c-932f-26e4157e9fce",
+    "target1_audio_id": "a474ffae-0811-4e3f-bfd5-c34e90b0bc54",
+    "target2_audio_id": "4fc5167a-7cf0-480b-9a71-62fda89a5af0",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02U05",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "dan ni isio dod yn ôl i dŷ bwyta ar ôl i ni orffen",
+    "known_text": "we want to come back to a restaurant after we finish",
+    "known_audio_id": "e8d5d4c9-2dc7-4b6c-932f-26e4157e9fce",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1156L02U06"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1156L02U06",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "diolch yn fawr, ond dw i ddim isio dod yn ôl i fwyty yfory",
+    "known_text": "thank you, but I don’t want to come back to a restaurant tomorrow",
+    "known_audio_id": "bb27e5dd-03d8-4aec-9e5d-ce358a834b74",
+    "target1_audio_id": "4391c28b-4795-4e8a-a784-550d11b78ab3",
+    "target2_audio_id": "4fd9d735-52e9-4013-9cc1-68d0c780e427",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1156L02U06",
+    "seed_number": 1156,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "diolch yn fawr, ond dw i ddim isio dod yn ôl i dŷ bwyta yfory",
+    "known_text": "thank you, but I don’t want to come back to a restaurant tomorrow",
+    "known_audio_id": "bb27e5dd-03d8-4aec-9e5d-ce358a834b74",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1162L02U05"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1162L02U05",
+    "seed_number": 1162,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "felly be’ ti’n meddwl am fwyty heno?",
+    "known_text": "so what do you think about a restaurant tonight?",
+    "known_audio_id": "8baa8011-766e-4c5b-b990-ac4cf3754f4e",
+    "target1_audio_id": "27571fa9-d14f-4038-b6d7-84b60ffba492",
+    "target2_audio_id": "9fd0841b-f25b-4a80-9a21-3390d624ee55",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1162L02U05",
+    "seed_number": 1162,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "felly be’ ti’n meddwl am dŷ bwyta heno?",
+    "known_text": "so what do you think about a restaurant tonight?",
+    "known_audio_id": "8baa8011-766e-4c5b-b990-ac4cf3754f4e",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1181L02U01"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1181L02U01",
+    "seed_number": 1181,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "nos Sadwrn rhaid i mi fynd â ffrind i fwyty",
+    "known_text": "on Saturday night I have to take a friend to a restaurant",
+    "known_audio_id": "842ea874-a034-4218-905a-a2bbc6084fc5",
+    "target1_audio_id": "1ef7be4c-a3d1-41e7-b9b6-cf1502c1eca1",
+    "target2_audio_id": "48fc2c02-f321-435c-b814-a2a8e5479350",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1181L02U01",
+    "seed_number": 1181,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "nos Sadwrn rhaid i mi fynd â ffrind i dŷ bwyta",
+    "known_text": "on Saturday night I have to take a friend to a restaurant",
+    "known_audio_id": "842ea874-a034-4218-905a-a2bbc6084fc5",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1181L02U02"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1181L02U02",
+    "seed_number": 1181,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "fydda i ddim yn medru cyfarfod heno achos rhaid i mi fynd â fy mam i fwyty",
+    "known_text": "I won’t be able to meet tonight because I have to take my mother to a restaurant",
+    "known_audio_id": "235bc455-b928-4049-828e-76a0da7586dd",
+    "target1_audio_id": "a8fb6836-c41d-457f-8bcc-a510e7a42177",
+    "target2_audio_id": "258b1415-80d1-4f24-b03c-2f46057aae14",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1181L02U02",
+    "seed_number": 1181,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "fydda i ddim yn medru cyfarfod heno achos rhaid i mi fynd â fy mam i dŷ bwyta",
+    "known_text": "I won’t be able to meet tonight because I have to take my mother to a restaurant",
+    "known_audio_id": "235bc455-b928-4049-828e-76a0da7586dd",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": null,
+   "op": "tiles.refresh",
+   "key": {
+    "lego_ids": [
+     "S1156L02"
+    ]
+   },
+   "considered": 12,
+   "rewritten": [
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02B03",
+     "before": [
+      {
+       "known": "to come back",
+       "legoId": "S1016L02",
+       "target": "dod yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "later",
+       "legoId": "S1016L04",
+       "target": " nes ymlaen",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1016L02",
+       "target": "dod yn ôl",
+       "known": "to come back",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1016L04",
+       "target": " nes ymlaen",
+       "known": "later",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02U01",
+     "before": [
+      {
+       "known": "I want",
+       "legoId": "S0001L01",
+       "target": "dw i isio",
+       "isGhost": false
+      },
+      {
+       "known": "to come back",
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      },
+      {
+       "known": "like",
+       "legoId": "S0140L02",
+       "target": " fel",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " hyn",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0001L01",
+       "target": "dw i isio",
+       "known": "I want",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "known": "to come back",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0140L02",
+       "target": " fel",
+       "known": "like",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " hyn",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02U02",
+     "before": [
+      {
+       "known": "he doesn’t want",
+       "legoId": "S0248L02",
+       "target": "dydy o ddim isio",
+       "isGhost": false
+      },
+      {
+       "known": "to come back",
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0089L02",
+       "target": " heno",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0248L02",
+       "target": "dydy o ddim isio",
+       "known": "he doesn’t want",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "known": "to come back",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0089L02",
+       "target": " heno",
+       "known": "tonight",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02U03",
+     "before": [
+      {
+       "known": "it’s time to go",
+       "legoId": "S1093L01",
+       "target": "mae’n amser mynd",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      },
+      {
+       "known": "now",
+       "legoId": "S0011L02",
+       "target": " rŵan",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1093L01",
+       "target": "mae’n amser mynd",
+       "known": "it’s time to go",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0011L02",
+       "target": " rŵan",
+       "known": "now",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02U04",
+     "before": [
+      {
+       "known": "I hope",
+       "legoId": "S1149L03",
+       "target": "dw i’n gobeithio",
+       "isGhost": false
+      },
+      {
+       "known": "to come back",
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      },
+      {
+       "known": "next week",
+       "legoId": "S0212L03",
+       "target": " wythnos nesa’",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1149L03",
+       "target": "dw i’n gobeithio",
+       "known": "I hope",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "known": "to come back",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0212L03",
+       "target": " wythnos nesa’",
+       "known": "next week",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02U05",
+     "before": [
+      {
+       "known": "we want",
+       "legoId": "S1018L01",
+       "target": "dan ni isio",
+       "isGhost": false
+      },
+      {
+       "known": "to come back",
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      },
+      {
+       "known": "after we finish",
+       "legoId": "S0247L01",
+       "target": " ar ôl i ni orffen",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1018L01",
+       "target": "dan ni isio",
+       "known": "we want",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "known": "to come back",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0247L01",
+       "target": " ar ôl i ni orffen",
+       "known": "after we finish",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02U06",
+     "before": [
+      {
+       "known": "thank you",
+       "legoId": "S0057L01",
+       "target": "diolch yn fawr",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0307L03",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "I don’t want",
+       "legoId": "S0031L03",
+       "target": " dw i ddim isio",
+       "isGhost": false
+      },
+      {
+       "known": "to come back",
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      },
+      {
+       "known": "tomorrow",
+       "legoId": "S0113L01",
+       "target": " yfory",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0057L01",
+       "target": "diolch yn fawr",
+       "known": "thank you",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0011L01",
+       "target": " ond",
+       "known": "but",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0031L03",
+       "target": " dw i ddim isio",
+       "known": "I don’t want",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "known": "to come back",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0113L01",
+       "target": " yfory",
+       "known": "tomorrow",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1181L02U02",
+     "before": [
+      {
+       "known": "I won’t be able to",
+       "legoId": "S1157L01",
+       "target": "fydda i ddim yn medru",
+       "isGhost": false
+      },
+      {
+       "known": "to meet",
+       "legoId": "S1018L02",
+       "target": " cyfarfod",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0089L02",
+       "target": " heno",
+       "isGhost": false
+      },
+      {
+       "known": "because",
+       "legoId": "S0313L03",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "I have to take",
+       "legoId": "S1181L02",
+       "target": " rhaid i mi fynd â",
+       "isGhost": false
+      },
+      {
+       "known": "my mother",
+       "legoId": "S0114L03",
+       "target": " fy mam",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1157L01",
+       "target": "fydda i ddim yn medru",
+       "known": "I won’t be able to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1018L02",
+       "target": " cyfarfod",
+       "known": "to meet",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0089L02",
+       "target": " heno",
+       "known": "tonight",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0031L01",
+       "target": " achos",
+       "known": "because",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1181L02",
+       "target": " rhaid i mi fynd â",
+       "known": "I have to take",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0114L03",
+       "target": " fy mam",
+       "known": "my mother",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02B04",
+     "before": [
+      {
+       "known": "it’s time to go",
+       "legoId": "S1093L01",
+       "target": "mae’n amser mynd",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1093L01",
+       "target": "mae’n amser mynd",
+       "known": "it’s time to go",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1181L02U01",
+     "before": [
+      {
+       "known": "on Saturday night",
+       "legoId": "S0095L01",
+       "target": "nos Sadwrn",
+       "isGhost": false
+      },
+      {
+       "known": "I have to take",
+       "legoId": "S1181L02",
+       "target": " rhaid i mi fynd â",
+       "isGhost": false
+      },
+      {
+       "known": "a friend",
+       "legoId": "S0068L01",
+       "target": " ffrind",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0095L01",
+       "target": "nos Sadwrn",
+       "known": "on Saturday night",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1181L02",
+       "target": " rhaid i mi fynd â",
+       "known": "I have to take",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0068L01",
+       "target": " ffrind",
+       "known": "a friend",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02B02",
+     "before": [
+      {
+       "known": "to come back",
+       "legoId": "S1016L02",
+       "target": "dod yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": " i fwyty",
+       "isGhost": false
+      },
+      {
+       "known": "like",
+       "legoId": "S0140L02",
+       "target": " fel",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " hyn",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1016L02",
+       "target": "dod yn ôl",
+       "known": "to come back",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1156L02",
+       "target": " i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0140L02",
+       "target": " fel",
+       "known": "like",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " hyn",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_nv2_for_eng:S1156L02B01",
+     "before": [
+      {
+       "known": "to a restaurant",
+       "legoId": "S1156L02",
+       "target": "i fwyty",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0089L02",
+       "target": " heno",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1156L02",
+       "target": "i dŷ bwyta",
+       "known": "to a restaurant",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0089L02",
+       "target": " heno",
+       "known": "tonight",
+       "isGhost": false
+      }
+     ]
+    }
+   ],
+   "needs_a_person": [],
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": "i fwyty",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "to come back",
+      "legoId": "S1016L02",
+      "target": "dod yn ôl",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     },
+     {
+      "known": "like",
+      "legoId": "S0140L02",
+      "target": " fel",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " hyn",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1181L02U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "on Saturday night",
+      "legoId": "S0095L01",
+      "target": "nos Sadwrn",
+      "isGhost": false
+     },
+     {
+      "known": "I have to take",
+      "legoId": "S1181L02",
+      "target": " rhaid i mi fynd â",
+      "isGhost": false
+     },
+     {
+      "known": "a friend",
+      "legoId": "S0068L01",
+      "target": " ffrind",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02B04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "it’s time to go",
+      "legoId": "S1093L01",
+      "target": "mae’n amser mynd",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1181L02U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I won’t be able to",
+      "legoId": "S1157L01",
+      "target": "fydda i ddim yn medru",
+      "isGhost": false
+     },
+     {
+      "known": "to meet",
+      "legoId": "S1018L02",
+      "target": " cyfarfod",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     },
+     {
+      "known": "because",
+      "legoId": "S0313L03",
+      "target": " achos",
+      "isGhost": false
+     },
+     {
+      "known": "I have to take",
+      "legoId": "S1181L02",
+      "target": " rhaid i mi fynd â",
+      "isGhost": false
+     },
+     {
+      "known": "my mother",
+      "legoId": "S0114L03",
+      "target": " fy mam",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U06",
+   "set": {
+    "decomposition": [
+     {
+      "known": "thank you",
+      "legoId": "S0057L01",
+      "target": "diolch yn fawr",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0307L03",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "I don’t want",
+      "legoId": "S0031L03",
+      "target": " dw i ddim isio",
+      "isGhost": false
+     },
+     {
+      "known": "to come back",
+      "legoId": "S1016L02",
+      "target": " dod yn ôl",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     },
+     {
+      "known": "tomorrow",
+      "legoId": "S0113L01",
+      "target": " yfory",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "we want",
+      "legoId": "S1018L01",
+      "target": "dan ni isio",
+      "isGhost": false
+     },
+     {
+      "known": "to come back",
+      "legoId": "S1016L02",
+      "target": " dod yn ôl",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     },
+     {
+      "known": "after we finish",
+      "legoId": "S0247L01",
+      "target": " ar ôl i ni orffen",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I hope",
+      "legoId": "S1149L03",
+      "target": "dw i’n gobeithio",
+      "isGhost": false
+     },
+     {
+      "known": "to come back",
+      "legoId": "S1016L02",
+      "target": " dod yn ôl",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     },
+     {
+      "known": "next week",
+      "legoId": "S0212L03",
+      "target": " wythnos nesa’",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "it’s time to go",
+      "legoId": "S1093L01",
+      "target": "mae’n amser mynd",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     },
+     {
+      "known": "now",
+      "legoId": "S0011L02",
+      "target": " rŵan",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "he doesn’t want",
+      "legoId": "S0248L02",
+      "target": "dydy o ddim isio",
+      "isGhost": false
+     },
+     {
+      "known": "to come back",
+      "legoId": "S1016L02",
+      "target": " dod yn ôl",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I want",
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "isGhost": false
+     },
+     {
+      "known": "to come back",
+      "legoId": "S1016L02",
+      "target": " dod yn ôl",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false
+     },
+     {
+      "known": "like",
+      "legoId": "S0140L02",
+      "target": " fel",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " hyn",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2186
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "to come back",
+      "legoId": "S1016L02",
+      "target": "dod yn ôl",
+      "isGhost": false
+     },
+     {
+      "known": "later",
+      "legoId": "S1016L04",
+      "target": " nes ymlaen",
+      "isGhost": false
+     },
+     {
+      "known": "to a restaurant",
+      "legoId": "S1156L02",
+      "target": " i fwyty",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": 2418
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1181L02U02",
+   "set": {
+    "target_text": "fydda i ddim yn medru cyfarfod heno achos rhaid i mi fynd â fy mam i fwyty",
+    "target1_audio_id": "a8fb6836-c41d-457f-8bcc-a510e7a42177",
+    "target2_audio_id": "258b1415-80d1-4f24-b03c-2f46057aae14"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1181L02U01",
+   "set": {
+    "target_text": "nos Sadwrn rhaid i mi fynd â ffrind i fwyty",
+    "target1_audio_id": "1ef7be4c-a3d1-41e7-b9b6-cf1502c1eca1",
+    "target2_audio_id": "48fc2c02-f321-435c-b814-a2a8e5479350"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1162L02U05",
+   "set": {
+    "target_text": "felly be’ ti’n meddwl am fwyty heno?",
+    "target1_audio_id": "27571fa9-d14f-4038-b6d7-84b60ffba492",
+    "target2_audio_id": "9fd0841b-f25b-4a80-9a21-3390d624ee55"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U06",
+   "set": {
+    "target_text": "diolch yn fawr, ond dw i ddim isio dod yn ôl i fwyty yfory",
+    "target1_audio_id": "4391c28b-4795-4e8a-a784-550d11b78ab3",
+    "target2_audio_id": "4fd9d735-52e9-4013-9cc1-68d0c780e427"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U05",
+   "set": {
+    "target_text": "dan ni isio dod yn ôl i fwyty ar ôl i ni orffen",
+    "target1_audio_id": "a474ffae-0811-4e3f-bfd5-c34e90b0bc54",
+    "target2_audio_id": "4fc5167a-7cf0-480b-9a71-62fda89a5af0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U04",
+   "set": {
+    "target_text": "dw i’n gobeithio dod yn ôl i fwyty wythnos nesa’",
+    "target1_audio_id": "320e6435-4d0e-450a-82c0-5d87d921d4f3",
+    "target2_audio_id": "1693ed39-d458-4d1b-aade-a0ac850f5417"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U03",
+   "set": {
+    "target_text": "mae’n amser mynd i fwyty rŵan",
+    "target1_audio_id": "09cb34a5-dc62-43aa-a07a-eea0f3482799",
+    "target2_audio_id": "98a58e90-8e12-4430-bc78-434e1641cd15"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U02",
+   "set": {
+    "target_text": "dydy o ddim isio dod yn ôl i fwyty heno",
+    "target1_audio_id": "279f0b65-0aa8-4470-9051-7e96506c8742",
+    "target2_audio_id": "1de35cda-d03a-4499-a77b-037a4214f0db"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02U01",
+   "set": {
+    "target_text": "dw i isio dod yn ôl i fwyty fel hyn",
+    "target1_audio_id": "cbb515cb-4cd4-4584-85f2-7b4f52d032c6",
+    "target2_audio_id": "4cfacd03-2199-4f7f-86b4-9debe5df5202"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02B04",
+   "set": {
+    "target_text": "mae’n amser mynd i fwyty",
+    "target1_audio_id": "3e0dd5c9-9192-49b0-b15c-09f55571ccee",
+    "target2_audio_id": "c0c01885-69a9-4ce4-b0ef-3ef85c2db78a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02B03",
+   "set": {
+    "target_text": "dod yn ôl nes ymlaen i fwyty",
+    "target1_audio_id": "fbb2aa37-65df-4bd0-a8fd-c32676a93a5b",
+    "target2_audio_id": "c1ff5025-13ff-4e82-ae65-fd5d262392b6"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02B02",
+   "set": {
+    "target_text": "dod yn ôl i fwyty fel hyn",
+    "target1_audio_id": "0beb4b57-6171-4ea9-a213-cf630c951da5",
+    "target2_audio_id": "62649c16-eb24-406a-a17a-9f16d254a78e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1156L02B01",
+   "set": {
+    "target_text": "i fwyty heno",
+    "target1_audio_id": "ebebfbf3-93a7-499c-a086-ba532f6828b9",
+    "target2_audio_id": "6869ceb8-c70f-4a01-8f1b-cad0dfd8bda7"
+   },
+   "restore": true
+  },
+  {
+   "op": "lego.update",
+   "id": "e2ee94f6-2f7b-45e2-b37d-2696ba87d1f4",
+   "set": {
+    "target_text": "i fwyty",
+    "components": [
+     {
+      "known": "to",
+      "target": "i"
+     },
+     {
+      "known": "restaurant",
+      "target": "fwyty"
+     }
+    ],
+    "target1_audio_id": "37a40efc-98df-47ca-91e2-75d3c212b1c8",
+    "target2_audio_id": "01d26e31-342c-4af7-8323-a96947ba6824"
+   }
+  }
+ ],
+ "undo_file": "2026-12-07T14-15-47-844Z-253aaf63-e92e-4bc6-a85f-3910ccaa87ca.json"
+}
