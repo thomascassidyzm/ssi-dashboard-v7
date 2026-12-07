@@ -12,3 +12,4 @@ c6410f65 8e8f9f38 c0da7406 6c4420d2 11113dc9. Cartesia chars 6,697 + intro 12 (s
 the intro text must be the bare `The Arabic for: 'again', is:`; a `<break>` tag stops the splice parse and the route refuses it).
 Final readback (`readback-final.json`): 212/212 text, 0 deleted rows live, 46 silent slots = exactly `links-held.json`
 (679 chars, over budget, Kai Y/N). The other 64 course-silent slots pre-date this job and sit outside its rows.
+- Listen (UNHEARD, cs #423): `listen_spec.py` → `listen-spec.json` → clip-page; 474 clips (434 rendered, 26 library, 13 existing eng EXISTS_IN_LANGUAGE, 1 spliced intro), url in `listen-page.url`.
