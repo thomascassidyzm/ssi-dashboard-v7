@@ -1,3 +1,13 @@
+## 2026-12-07 — Course quality is the LEGO check; the nightly scan is retired (cs #571·AQ)
+
+Tom's premise (d/7b225f34, #567·AQ): learning a language is almost all inference; SSi is explicit about LEGO only, so
+the only thing a course can get wrong is a LEGO. Tom ruled: paying courses only; three questions — Heard, One thing,
+Parts add up; the nightly backup copy only; one course at a time. `tools/lego-check/lego-check.cjs` does exactly that
+with three existing detectors. The nightly scan and its judge (42 families, ~96% outside the premise) are deleted, not
+paused; its timers were already off (#555·AQ). The undecided #494·AQ / #545·AQ fix plans are dropped: any LEGO rows in
+them come back through the LEGO check the next time that course changes. The design's fourth question (LEGO absent from
+its own debut) is not in Tom's list and is not run.
+
 ## 2026-12-05 — Tom-006 café replaced; measured EOF gate and wider scan (cs #214·AP)
 
 Supersedes the **no generator change / no re-render** outcome of #208 below. Its finding that the original
