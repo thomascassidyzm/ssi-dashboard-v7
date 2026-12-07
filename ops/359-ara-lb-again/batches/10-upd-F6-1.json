@@ -1,0 +1,317 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0044L01U03",
+   "set": {
+    "known_text": "or maybe I should try",
+    "target_text": "أو ممكن أحاول",
+    "target_text_roman": "aw mumkin ahaawil"
+   },
+   "expect": {
+    "known_text": "or maybe I should try again",
+    "target_text": "أو ممكن أحاول تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0044L02U05",
+   "set": {
+    "known_text": "I need to try or explain",
+    "target_text": "لازم أحاول أو أشرح",
+    "target_text_roman": "laazim ahaawil aw ashreh"
+   },
+   "expect": {
+    "known_text": "I need to try again or explain",
+    "target_text": "لازم أحاول تاني أو أشرح"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0063L02U03",
+   "set": {
+    "known_text": "it doesn't bother you to repeat",
+    "target_text": "ما بيضايقك تعيد",
+    "target_text_roman": "maa biydhaa'i'ak t'iid"
+   },
+   "expect": {
+    "known_text": "it doesn't bother you to repeat again",
+    "target_text": "ما بيضايقك تعيد تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0176L03U04",
+   "set": {
+    "known_text": "I'll try next year",
+    "target_text": "رح أحاول السنة الجاية",
+    "target_text_roman": "rah a-haa-wil al-san-a al-jaa-yye"
+   },
+   "expect": {
+    "known_text": "I'll try again next year",
+    "target_text": "رح أحاول مرة تاني السنة الجاية"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0371L01U04",
+   "set": {
+    "known_text": "I went there",
+    "target_text": "رحت هونيك",
+    "target_text_roman": "rihit hooniik"
+   },
+   "expect": {
+    "known_text": "I went there again",
+    "target_text": "رحت هونيك تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0371L01U05",
+   "set": {
+    "known_text": "I went to the house today",
+    "target_text": "رحت عالبيت اليوم",
+    "target_text_roman": "rihit 'al-beet al-yoom"
+   },
+   "expect": {
+    "known_text": "I went to the house again today",
+    "target_text": "رحت عالبيت تاني اليوم"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0379L03U03",
+   "set": {
+    "known_text": "I'm going to travel",
+    "target_text": "رح أسافر",
+    "target_text_roman": "rah saafir"
+   },
+   "expect": {
+    "known_text": "I'm going to travel again",
+    "target_text": "رح أسافر تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0379L04U03",
+   "set": {
+    "known_text": "I'm going to travel to Africa",
+    "target_text": "رح أسافر عأفريقيا",
+    "target_text_roman": "rah saafir 'a-afriqya"
+   },
+   "expect": {
+    "known_text": "I'm going to travel to Africa again",
+    "target_text": "رح أسافر عأفريقيا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0403L01B02",
+   "set": {
+    "known_text": "we remain",
+    "target_text": "نضل",
+    "target_text_roman": "nidall"
+   },
+   "expect": {
+    "known_text": "we remain again",
+    "target_text": "نضل تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0426L03B03",
+   "set": {
+    "known_text": "all unhappy",
+    "target_text": "مش مبسوطين",
+    "target_text_roman": "mish mabsutiin"
+   },
+   "expect": {
+    "known_text": "all unhappy again",
+    "target_text": "مش مبسوطين تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0433L02U04",
+   "set": {
+    "known_text": "they know the community",
+    "target_text": "يعرفوا المجتمع",
+    "target_text_roman": "ya'rfu al-mujtama'"
+   },
+   "expect": {
+    "known_text": "they know the community again",
+    "target_text": "يعرفوا المجتمع تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0436L02U05",
+   "set": {
+    "known_text": "they maintain it",
+    "target_text": "يحافظوا",
+    "target_text_roman": "yhaafzu"
+   },
+   "expect": {
+    "known_text": "they maintain it again",
+    "target_text": "يحافظوا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0437L01U05",
+   "set": {
+    "known_text": "they raise it",
+    "target_text": "يجمعوا",
+    "target_text_roman": "yijma'u"
+   },
+   "expect": {
+    "known_text": "they raise it again",
+    "target_text": "يجمعوا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0438L03U05",
+   "set": {
+    "known_text": "he does it",
+    "target_text": "يعمل",
+    "target_text_roman": "ya'mil"
+   },
+   "expect": {
+    "known_text": "he does it again",
+    "target_text": "يعمل تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0442L01U04",
+   "set": {
+    "known_text": "they develop it",
+    "target_text": "يطوروا",
+    "target_text_roman": "ytawwru"
+   },
+   "expect": {
+    "known_text": "they develop it again",
+    "target_text": "يطوروا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0446L01U05",
+   "set": {
+    "known_text": "they break it",
+    "target_text": "يكسروا",
+    "target_text_roman": "yiksru"
+   },
+   "expect": {
+    "known_text": "they break it again",
+    "target_text": "يكسروا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0450L01U05",
+   "set": {
+    "known_text": "they must take it",
+    "target_text": "ياخدوا",
+    "target_text_roman": "yaakhdu"
+   },
+   "expect": {
+    "known_text": "they must take it again",
+    "target_text": "ياخدوا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0451L01U05",
+   "set": {
+    "known_text": "they do it",
+    "target_text": "يعملوا",
+    "target_text_roman": "ya'mlu"
+   },
+   "expect": {
+    "known_text": "they do it again",
+    "target_text": "يعملوا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0454L02U05",
+   "set": {
+    "known_text": "they came",
+    "target_text": "جوا",
+    "target_text_roman": "ju"
+   },
+   "expect": {
+    "known_text": "they came again",
+    "target_text": "جوا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0464L02B02",
+   "set": {
+    "known_text": "she forgot it",
+    "target_text": "نسيته",
+    "target_text_roman": "nisyito"
+   },
+   "expect": {
+    "known_text": "she forgot it again",
+    "target_text": "نسيته تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0465L02U04",
+   "set": {
+    "known_text": "I'll ask her",
+    "target_text": "رح أسألها",
+    "target_text_roman": "rah is'alha"
+   },
+   "expect": {
+    "known_text": "I'll ask her again",
+    "target_text": "رح أسألها تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0470L02U02",
+   "set": {
+    "known_text": "do you want to climb?",
+    "target_text": "بدك تطلع؟",
+    "target_text_roman": "biddak titla'?"
+   },
+   "expect": {
+    "known_text": "do you want to climb again?",
+    "target_text": "بدك تطلع تاني؟"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0478L01U04",
+   "set": {
+    "known_text": "she's here",
+    "target_text": "هي هون",
+    "target_text_roman": "hiyye hoon"
+   },
+   "expect": {
+    "known_text": "she's here again",
+    "target_text": "هي هون تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0485L01U03",
+   "set": {
+    "known_text": "that makes me happy",
+    "target_text": "يبسطني",
+    "target_text_roman": "yibsitni"
+   },
+   "expect": {
+    "known_text": "that makes me happy again",
+    "target_text": "يبسطني تاني"
+   }
+  }
+ ],
+ "previewTiles": true
+}

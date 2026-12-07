@@ -1,0 +1,21 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0508L01B03",
+   "expect": {
+    "known_text": "there's no point at all",
+    "target_text": "ما في فايدة تاني"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ara_lb_for_eng:S0640L02U05",
+   "expect": {
+    "known_text": "I think it's the red one too",
+    "target_text": "بفكر هو الأحمر تاني"
+   }
+  }
+ ],
+ "previewTiles": true
+}

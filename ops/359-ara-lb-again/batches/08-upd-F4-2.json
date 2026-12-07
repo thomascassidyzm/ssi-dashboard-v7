@@ -1,0 +1,993 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0589L04U02",
+   "set": {
+    "known_text": "I think she told me",
+    "target_text": "بفكر قالتلي",
+    "target_text_roman": "bfakkir 'aalitli"
+   },
+   "expect": {
+    "known_text": "I think she told me again",
+    "target_text": "بفكر قالتلي تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0589L04U03",
+   "set": {
+    "known_text": "because she told me now",
+    "target_text": "لأنو قالتلي هلق",
+    "target_text_roman": "la'anno 'aalitli halla'"
+   },
+   "expect": {
+    "known_text": "because she told me again now",
+    "target_text": "لأنو قالتلي تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0589L04U04",
+   "set": {
+    "known_text": "I think she told me now",
+    "target_text": "بفكر قالتلي هلق",
+    "target_text_roman": "bfakkir 'aalitli halla'"
+   },
+   "expect": {
+    "known_text": "I think she told me again now",
+    "target_text": "بفكر قالتلي تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0589L04U05",
+   "set": {
+    "known_text": "I think she told me here",
+    "target_text": "بفكر قالتلي هون",
+    "target_text_roman": "bfakkir 'aalitli hoon"
+   },
+   "expect": {
+    "known_text": "I think she told me here again",
+    "target_text": "بفكر قالتلي هون تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0590L01U03",
+   "set": {
+    "known_text": "because it was leaving",
+    "target_text": "لأنو عم يطلع",
+    "target_text_roman": "la'anno 'am yitla'"
+   },
+   "expect": {
+    "known_text": "because it was leaving again",
+    "target_text": "لأنو عم يطلع تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0591L01U02",
+   "set": {
+    "known_text": "because she came now",
+    "target_text": "لأنو جات هلق",
+    "target_text_roman": "la'anno jit halla'"
+   },
+   "expect": {
+    "known_text": "because she came again now",
+    "target_text": "لأنو جات تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0591L01U04",
+   "set": {
+    "known_text": "I think she came here",
+    "target_text": "بفكر جات هون",
+    "target_text_roman": "bfakkir jit hoon"
+   },
+   "expect": {
+    "known_text": "I think she came here again",
+    "target_text": "بفكر جات هون تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0593L01U03",
+   "set": {
+    "known_text": "however much it was late",
+    "target_text": "مهما كان متأخر",
+    "target_text_roman": "mahma kaan mit'akhkhar"
+   },
+   "expect": {
+    "known_text": "however much it was late again",
+    "target_text": "مهما كان متأخر تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0593L01U05",
+   "set": {
+    "known_text": "however much it was lovely",
+    "target_text": "مهما كان حلو",
+    "target_text_roman": "mahma kaan hilu"
+   },
+   "expect": {
+    "known_text": "however much it was lovely again",
+    "target_text": "مهما كان حلو تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0593L03U04",
+   "set": {
+    "known_text": "I argued a lot",
+    "target_text": "تشاجرت كتير",
+    "target_text_roman": "tshaajart ktiir"
+   },
+   "expect": {
+    "known_text": "I argued a lot again",
+    "target_text": "تشاجرت كتير تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0596L01U03",
+   "set": {
+    "known_text": "I saw my eyes",
+    "target_text": "شفت عيني",
+    "target_text_roman": "shift 'eeni"
+   },
+   "expect": {
+    "known_text": "I saw my eyes again",
+    "target_text": "شفت عيني تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0597L01U01",
+   "set": {
+    "known_text": "I suspect it was late",
+    "target_text": "بشك كان متأخر",
+    "target_text_roman": "bshukk kaan mit'akhkhar"
+   },
+   "expect": {
+    "known_text": "I suspect it was late again",
+    "target_text": "بشك كان متأخر تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0597L01U02",
+   "set": {
+    "known_text": "because I suspect it",
+    "target_text": "لأنو بشك إياه",
+    "target_text_roman": "la'anno bshukk iyyaa"
+   },
+   "expect": {
+    "known_text": "because I suspect it again",
+    "target_text": "لأنو بشك إياه تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0597L02U02",
+   "set": {
+    "known_text": "because he heard it",
+    "target_text": "لأنو سمع إياه",
+    "target_text_roman": "la'anno simi' iyyaa"
+   },
+   "expect": {
+    "known_text": "because he heard it again",
+    "target_text": "لأنو سمع إياه تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0597L02U03",
+   "set": {
+    "known_text": "he heard it now",
+    "target_text": "سمع إياه هلق",
+    "target_text_roman": "simi' iyyaa halla'"
+   },
+   "expect": {
+    "known_text": "he heard it again now",
+    "target_text": "سمع إياه تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0597L04U03",
+   "set": {
+    "known_text": "he heard a hundred stories",
+    "target_text": "سمع ميت قصة",
+    "target_text_roman": "simi' miit 'issa"
+   },
+   "expect": {
+    "known_text": "he heard a hundred stories again",
+    "target_text": "سمع ميت قصة تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0597L05U04",
+   "set": {
+    "known_text": "he heard stories about it",
+    "target_text": "سمع قصة عنها",
+    "target_text_roman": "simi' 'issa 'anha"
+   },
+   "expect": {
+    "known_text": "he heard stories about it again",
+    "target_text": "سمع قصة عنها تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0599L01U02",
+   "set": {
+    "known_text": "because I'll drive",
+    "target_text": "لأنو رح أسوق",
+    "target_text_roman": "la'anno rah suu'"
+   },
+   "expect": {
+    "known_text": "because I'll drive again",
+    "target_text": "لأنو رح أسوق تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0599L01U03",
+   "set": {
+    "known_text": "I'll drive now",
+    "target_text": "رح أسوق هلق",
+    "target_text_roman": "rah suu' halla'"
+   },
+   "expect": {
+    "known_text": "I'll drive again now",
+    "target_text": "رح أسوق تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0599L02U02",
+   "set": {
+    "known_text": "because I'd be happy now",
+    "target_text": "لأنو أنبسط هلق",
+    "target_text_roman": "la'anno inbisit halla'"
+   },
+   "expect": {
+    "known_text": "because I'd be happy again now",
+    "target_text": "لأنو أنبسط تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0599L03U02",
+   "set": {
+    "known_text": "I think you told me",
+    "target_text": "بفكر قلتلي",
+    "target_text_roman": "bfakkir 'iltilli"
+   },
+   "expect": {
+    "known_text": "I think you told me again",
+    "target_text": "بفكر قلتلي تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0599L03U03",
+   "set": {
+    "known_text": "because you told me now",
+    "target_text": "لأنو قلتلي هلق",
+    "target_text_roman": "la'anno 'iltilli halla'"
+   },
+   "expect": {
+    "known_text": "because you told me again now",
+    "target_text": "لأنو قلتلي تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0599L03U04",
+   "set": {
+    "known_text": "I think you told me now",
+    "target_text": "بفكر قلتلي هلق",
+    "target_text_roman": "bfakkir 'iltilli halla'"
+   },
+   "expect": {
+    "known_text": "I think you told me again now",
+    "target_text": "بفكر قلتلي تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0600L01U05",
+   "set": {
+    "known_text": "I asked how tired you were",
+    "target_text": "قلتلي قديش كنت تعبان",
+    "target_text_roman": "'iltilli 'addeesh kunt ta'baan"
+   },
+   "expect": {
+    "known_text": "I asked how tired you were again",
+    "target_text": "قلتلي قديش كنت تعبان تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0601L01U02",
+   "set": {
+    "known_text": "because it started late",
+    "target_text": "لأنو بدأ متأخر",
+    "target_text_roman": "la'anno bada' mit'akhkhar"
+   },
+   "expect": {
+    "known_text": "because it started late again",
+    "target_text": "لأنو بدأ متأخر تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0604L02U02",
+   "set": {
+    "known_text": "I think she offered",
+    "target_text": "بفكر عرضت",
+    "target_text_roman": "bfakkir 'aradit"
+   },
+   "expect": {
+    "known_text": "I think she offered again",
+    "target_text": "بفكر عرضت تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0604L02U03",
+   "set": {
+    "known_text": "because she offered now",
+    "target_text": "لأنو عرضت هلق",
+    "target_text_roman": "la'anno 'aradit halla'"
+   },
+   "expect": {
+    "known_text": "because she offered again now",
+    "target_text": "لأنو عرضت تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0604L02U04",
+   "set": {
+    "known_text": "I think she offered now",
+    "target_text": "بفكر عرضت هلق",
+    "target_text_roman": "bfakkir 'aradit halla'"
+   },
+   "expect": {
+    "known_text": "I think she offered again now",
+    "target_text": "بفكر عرضت تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0609L01U04",
+   "set": {
+    "known_text": "he asks a lot",
+    "target_text": "يسأل كتير",
+    "target_text_roman": "yis'al ktiir"
+   },
+   "expect": {
+    "known_text": "he asks a lot again",
+    "target_text": "يسأل كتير تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0611L02U01",
+   "set": {
+    "known_text": "I think I'll look",
+    "target_text": "بفكر رح دور",
+    "target_text_roman": "bfakkir rah dawwir"
+   },
+   "expect": {
+    "known_text": "I think I'll look again",
+    "target_text": "بفكر رح دور تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0611L02U02",
+   "set": {
+    "known_text": "because I'll look now",
+    "target_text": "لأنو رح دور هلق",
+    "target_text_roman": "la'anno rah dawwir halla'"
+   },
+   "expect": {
+    "known_text": "because I'll look again now",
+    "target_text": "لأنو رح دور تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0611L02U03",
+   "set": {
+    "known_text": "I think I'll look now",
+    "target_text": "بفكر رح دور هلق",
+    "target_text_roman": "bfakkir rah dawwir halla'"
+   },
+   "expect": {
+    "known_text": "I think I'll look again now",
+    "target_text": "بفكر رح دور تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0613L02U04",
+   "set": {
+    "known_text": "we most likely saw the house",
+    "target_text": "على الأغلب شفت البيت",
+    "target_text_roman": "'ala al-aghlab shift al-beet"
+   },
+   "expect": {
+    "known_text": "we most likely saw the house again",
+    "target_text": "على الأغلب شفت البيت تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0614L03U03",
+   "set": {
+    "known_text": "the car is nearby",
+    "target_text": "السيارة قريبة",
+    "target_text_roman": "al-sayyaara 'ariibe"
+   },
+   "expect": {
+    "known_text": "the car is nearby again",
+    "target_text": "السيارة قريبة تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0615L01U03",
+   "set": {
+    "known_text": "that you were tired",
+    "target_text": "إنك كنت تعبان",
+    "target_text_roman": "innak kunt ta'baan"
+   },
+   "expect": {
+    "known_text": "that you were tired again",
+    "target_text": "إنك كنت تعبان تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0615L02U03",
+   "set": {
+    "known_text": "when it was late",
+    "target_text": "لما كان متأخر",
+    "target_text_roman": "lamma kaan mit'akhkhar"
+   },
+   "expect": {
+    "known_text": "when it was late again",
+    "target_text": "لما كان متأخر تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0615L03U02",
+   "set": {
+    "known_text": "because you said that",
+    "target_text": "لأنو قلت هيك",
+    "target_text_roman": "la'anno 'ilt hiik"
+   },
+   "expect": {
+    "known_text": "because you said that again",
+    "target_text": "لأنو قلت هيك تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0615L03U03",
+   "set": {
+    "known_text": "you said that now",
+    "target_text": "قلت هيك هلق",
+    "target_text_roman": "'ilt hiik halla'"
+   },
+   "expect": {
+    "known_text": "you said that again now",
+    "target_text": "قلت هيك تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0617L01U01",
+   "set": {
+    "known_text": "because it was a slip",
+    "target_text": "لأنو كان غلطة",
+    "target_text_roman": "la'anno kaan ghalta"
+   },
+   "expect": {
+    "known_text": "because it was a slip again",
+    "target_text": "لأنو كان غلطة تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0617L01U02",
+   "set": {
+    "known_text": "it was a slip now",
+    "target_text": "كان غلطة هلق",
+    "target_text_roman": "kaan ghalta halla'"
+   },
+   "expect": {
+    "known_text": "it was a slip again now",
+    "target_text": "كان غلطة تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0618L01U04",
+   "set": {
+    "known_text": "it's a long time",
+    "target_text": "وقت طويل",
+    "target_text_roman": "wa't tawiil"
+   },
+   "expect": {
+    "known_text": "it's a long time again",
+    "target_text": "وقت طويل تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0619L02U03",
+   "set": {
+    "known_text": "because we saw each other",
+    "target_text": "لأنو شفنا بعض",
+    "target_text_roman": "la'anno shifna ba'd"
+   },
+   "expect": {
+    "known_text": "because we saw each other again",
+    "target_text": "لأنو شفنا بعض تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0619L02U04",
+   "set": {
+    "known_text": "we saw each other now",
+    "target_text": "شفنا بعض هلق",
+    "target_text_roman": "shifna ba'd halla'"
+   },
+   "expect": {
+    "known_text": "we saw each other again now",
+    "target_text": "شفنا بعض تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0621L02U02",
+   "set": {
+    "known_text": "because I'll tell her",
+    "target_text": "لأنو رح أقلها",
+    "target_text_roman": "la'anno rah 'illa"
+   },
+   "expect": {
+    "known_text": "because I'll tell her again",
+    "target_text": "لأنو رح أقلها تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0624L02U03",
+   "set": {
+    "known_text": "that would be great, thanks",
+    "target_text": "هيدا رح يكون حلو، شكراً",
+    "target_text_roman": "hayda rah ykuun hilu, shukran"
+   },
+   "expect": {
+    "known_text": "that would be great again, thanks",
+    "target_text": "هيدا رح يكون حلو تاني، شكراً"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0625L01U04",
+   "set": {
+    "known_text": "you drink a lot",
+    "target_text": "تشرب كتير",
+    "target_text_roman": "tishrab ktiir"
+   },
+   "expect": {
+    "known_text": "you drink a lot again",
+    "target_text": "تشرب كتير تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0629L01U04",
+   "set": {
+    "known_text": "I want sugar",
+    "target_text": "بدي سكر",
+    "target_text_roman": "biddi sikkar"
+   },
+   "expect": {
+    "known_text": "I want sugar again",
+    "target_text": "بدي سكر تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0629L02U02",
+   "set": {
+    "known_text": "because I like it now",
+    "target_text": "لأنو بحبو هلق",
+    "target_text_roman": "la'anno bhibbo halla'"
+   },
+   "expect": {
+    "known_text": "because I like it again now",
+    "target_text": "لأنو بحبو تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0629L02U03",
+   "set": {
+    "known_text": "I think I like it now",
+    "target_text": "بفكر بحبو هلق",
+    "target_text_roman": "bfakkir bhibbo halla'"
+   },
+   "expect": {
+    "known_text": "I think I like it again now",
+    "target_text": "بفكر بحبو تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0630L03U02",
+   "set": {
+    "known_text": "because if you'll allow it",
+    "target_text": "لأنو لو سمحت",
+    "target_text_roman": "la'anno law samaht"
+   },
+   "expect": {
+    "known_text": "because if you'll allow it again",
+    "target_text": "لأنو لو سمحت تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0630L03U03",
+   "set": {
+    "known_text": "if you'll allow it now",
+    "target_text": "لو سمحت هلق",
+    "target_text_roman": "law samaht halla'"
+   },
+   "expect": {
+    "known_text": "if you'll allow it again now",
+    "target_text": "لو سمحت تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0633L02U03",
+   "set": {
+    "known_text": "the car is large",
+    "target_text": "السيارة كبيرة",
+    "target_text_roman": "al-sayyaara kbiire"
+   },
+   "expect": {
+    "known_text": "the car is large again",
+    "target_text": "السيارة كبيرة تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0634L02U04",
+   "set": {
+    "known_text": "I saw those",
+    "target_text": "شفت هودي",
+    "target_text_roman": "shift hawdi"
+   },
+   "expect": {
+    "known_text": "I saw those again",
+    "target_text": "شفت هودي تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0638L02U02",
+   "set": {
+    "known_text": "because I'm trying",
+    "target_text": "لأنو عم حاول",
+    "target_text_roman": "la'anno 'am haawil"
+   },
+   "expect": {
+    "known_text": "because I'm trying again",
+    "target_text": "لأنو عم حاول تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0639L02U02",
+   "set": {
+    "known_text": "sir, it was lovely",
+    "target_text": "يا أستاذ، كان حلو",
+    "target_text_roman": "ya ustaaz, kaan hilu"
+   },
+   "expect": {
+    "known_text": "sir, it was lovely again",
+    "target_text": "يا أستاذ، كان حلو تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0641L02U04",
+   "set": {
+    "known_text": "I saw the chair",
+    "target_text": "شفت الكرسي",
+    "target_text_roman": "shift al-kirsi"
+   },
+   "expect": {
+    "known_text": "I saw the chair again",
+    "target_text": "شفت الكرسي تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0642L01U03",
+   "set": {
+    "known_text": "madam, it was lovely",
+    "target_text": "يا مدام، كان حلو",
+    "target_text_roman": "ya madaam, kaan hilu"
+   },
+   "expect": {
+    "known_text": "madam, it was lovely again",
+    "target_text": "يا مدام، كان حلو تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0644L01U03",
+   "set": {
+    "known_text": "could you drink it?",
+    "target_text": "فيك تشرب إياه؟",
+    "target_text_roman": "fiik tishrab iyyaa?"
+   },
+   "expect": {
+    "known_text": "could you drink it again?",
+    "target_text": "فيك تشرب إياه تاني؟"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0644L02U02",
+   "set": {
+    "known_text": "because you'd say that",
+    "target_text": "لأنو تقول هيك",
+    "target_text_roman": "la'anno t'uul hiik"
+   },
+   "expect": {
+    "known_text": "because you'd say that again",
+    "target_text": "لأنو تقول هيك تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0644L02U03",
+   "set": {
+    "known_text": "you'd say that now",
+    "target_text": "تقول هيك هلق",
+    "target_text_roman": "t'uul hiik halla'"
+   },
+   "expect": {
+    "known_text": "you'd say that again now",
+    "target_text": "تقول هيك تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0647L01U03",
+   "set": {
+    "known_text": "because you speak it now",
+    "target_text": "لأنو بتحكيها هلق",
+    "target_text_roman": "la'anno btihkiiha halla'"
+   },
+   "expect": {
+    "known_text": "because you speak it again now",
+    "target_text": "لأنو بتحكيها تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0647L01U04",
+   "set": {
+    "known_text": "I think you speak it",
+    "target_text": "بفكر بتحكيها",
+    "target_text_roman": "bfakkir btihkiiha"
+   },
+   "expect": {
+    "known_text": "I think you speak it again",
+    "target_text": "بفكر بتحكيها تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0648L01U02",
+   "set": {
+    "known_text": "because you said it now",
+    "target_text": "لأنو قلتيه هلق",
+    "target_text_roman": "la'anno 'iltii halla'"
+   },
+   "expect": {
+    "known_text": "because you said it again now",
+    "target_text": "لأنو قلتيه تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0652L01U02",
+   "set": {
+    "known_text": "because you need it",
+    "target_text": "لأنو محتاج إياه",
+    "target_text_roman": "la'anno mihtaaj iyyaa"
+   },
+   "expect": {
+    "known_text": "because you need it again",
+    "target_text": "لأنو محتاج إياه تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0652L01U03",
+   "set": {
+    "known_text": "you need it now",
+    "target_text": "محتاج إياه هلق",
+    "target_text_roman": "mihtaaj iyyaa halla'"
+   },
+   "expect": {
+    "known_text": "you need it again now",
+    "target_text": "محتاج إياه تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0654L01U04",
+   "set": {
+    "known_text": "I'm not sure if I can aid you",
+    "target_text": "مش متأكد إذا فيني ساعدك",
+    "target_text_roman": "mish mit'akkid iza fiini saa'dak"
+   },
+   "expect": {
+    "known_text": "I'm not sure if I can aid you again",
+    "target_text": "مش متأكد إذا فيني ساعدك تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0656L02U04",
+   "set": {
+    "known_text": "with you all it was lovely",
+    "target_text": "معكون كان حلو",
+    "target_text_roman": "ma'kun kaan hilu"
+   },
+   "expect": {
+    "known_text": "with you all it was lovely again",
+    "target_text": "معكون كان حلو تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0661L01U05",
+   "set": {
+    "known_text": "I think you all do it",
+    "target_text": "بفكر تعملوا إياه",
+    "target_text_roman": "bfakkir ta'mlu iyyaa"
+   },
+   "expect": {
+    "known_text": "I think you all do it again",
+    "target_text": "بفكر تعملوا إياه تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0662L01U02",
+   "set": {
+    "known_text": "because you all speak it now",
+    "target_text": "لأنو بتحكوها هلق",
+    "target_text_roman": "la'anno btihkuuha halla'"
+   },
+   "expect": {
+    "known_text": "because you all speak it again now",
+    "target_text": "لأنو بتحكوها تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0662L01U03",
+   "set": {
+    "known_text": "I think you all speak it",
+    "target_text": "بفكر بتحكوها",
+    "target_text_roman": "bfakkir btihkuuha"
+   },
+   "expect": {
+    "known_text": "I think you all speak it again",
+    "target_text": "بفكر بتحكوها تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0663L01U02",
+   "set": {
+    "known_text": "because you all said it now",
+    "target_text": "لأنو قلتوه هلق",
+    "target_text_roman": "la'anno 'iltuu halla'"
+   },
+   "expect": {
+    "known_text": "because you all said it again now",
+    "target_text": "لأنو قلتوه تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0664L01U02",
+   "set": {
+    "known_text": "because you all are ready",
+    "target_text": "لأنو مستعدين",
+    "target_text_roman": "la'anno musta'iddiin"
+   },
+   "expect": {
+    "known_text": "because you all are ready again",
+    "target_text": "لأنو مستعدين تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0664L01U03",
+   "set": {
+    "known_text": "I think you all are ready",
+    "target_text": "بفكر مستعدين",
+    "target_text_roman": "bfakkir musta'iddiin"
+   },
+   "expect": {
+    "known_text": "I think you all are ready again",
+    "target_text": "بفكر مستعدين تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0665L01U02",
+   "set": {
+    "known_text": "because you all go now",
+    "target_text": "لأنو تروحوا هلق",
+    "target_text_roman": "la'anno truuhu halla'"
+   },
+   "expect": {
+    "known_text": "because you all go again now",
+    "target_text": "لأنو تروحوا تاني هلق"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0665L01U03",
+   "set": {
+    "known_text": "I think you all go",
+    "target_text": "بفكر تروحوا",
+    "target_text_roman": "bfakkir truuhu"
+   },
+   "expect": {
+    "known_text": "I think you all go again",
+    "target_text": "بفكر تروحوا تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0666L01U03",
+   "set": {
+    "known_text": "what's your all's view now?",
+    "target_text": "شو رأيكون هلق؟",
+    "target_text_roman": "shu ra'yukun halla'?"
+   },
+   "expect": {
+    "known_text": "what's your all's view again now?",
+    "target_text": "شو رأيكون تاني هلق؟"
+   }
+  }
+ ],
+ "previewTiles": true
+}

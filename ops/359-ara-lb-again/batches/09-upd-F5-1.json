@@ -1,0 +1,125 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0489L02B02",
+   "set": {
+    "known_text": "another cup"
+   },
+   "expect": {
+    "known_text": "a cup again",
+    "target_text": "فنجان تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0523L02B02",
+   "set": {
+    "known_text": "another excuse"
+   },
+   "expect": {
+    "known_text": "an excuse again",
+    "target_text": "عذر تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0555L03U04",
+   "set": {
+    "known_text": "I want another one later",
+    "target_text": "بدي واحدة تانية بعدين",
+    "target_text_roman": "biddi waahde taanye ba'deen"
+   },
+   "expect": {
+    "known_text": "I want one again later",
+    "target_text": "بدي واحدة تاني بعدين"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0589L01U04",
+   "set": {
+    "known_text": "I saw another bus"
+   },
+   "expect": {
+    "known_text": "I saw a bus again",
+    "target_text": "شفت باص تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0610L01U04",
+   "set": {
+    "known_text": "I want another job"
+   },
+   "expect": {
+    "known_text": "I want work again",
+    "target_text": "بدي شغل تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0612L02U04",
+   "set": {
+    "known_text": "we'll buy another thing"
+   },
+   "expect": {
+    "known_text": "we'll buy a thing again",
+    "target_text": "رح نشتري إشي تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0632L02U03",
+   "set": {
+    "known_text": "I want another glass of water",
+    "target_text": "بدي كاسة مي تانية",
+    "target_text_roman": "biddi kaasit mayy taanye"
+   },
+   "expect": {
+    "known_text": "I want a glass of water again",
+    "target_text": "بدي كاسة مي تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0634L01U04",
+   "set": {
+    "known_text": "I want another one",
+    "target_text": "بدي وحدة تانية",
+    "target_text_roman": "biddi wahde taanye"
+   },
+   "expect": {
+    "known_text": "I want a single one again",
+    "target_text": "بدي وحدة تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0635L02U04",
+   "set": {
+    "known_text": "I want another bag",
+    "target_text": "بدي شنطة تانية",
+    "target_text_roman": "biddi shanta taanye"
+   },
+   "expect": {
+    "known_text": "I want a bag again",
+    "target_text": "بدي شنطة تاني"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_lb_for_eng:S0635L02U05",
+   "set": {
+    "known_text": "this is another bag",
+    "target_text": "هيدي شنطة تانية",
+    "target_text_roman": "haydi shanta taanye"
+   },
+   "expect": {
+    "known_text": "this here is a bag again",
+    "target_text": "هيدي شنطة تاني"
+   }
+  }
+ ],
+ "previewTiles": true
+}
