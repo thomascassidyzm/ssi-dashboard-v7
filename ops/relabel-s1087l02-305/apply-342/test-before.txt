@@ -1,0 +1,32 @@
+✖ S1087L02 is relabelled with its takes retained and surrounding content unchanged (1.546355ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 58.829608
+
+✖ failing tests:
+
+test at ops/relabel-s1087l02-305/apply-342/readback.test.cjs:9:1
+✖ S1087L02 is relabelled with its takes retained and surrounding content unchanged (1.546355ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'are they?'
+  - 'they are'
+  
+      at TestContext.<anonymous> (/home/tomcassidy/.cs-worktrees/ssi-dashboard-v7-clean/342-apply-aran-s1087l02-relabel-ops-/ops/relabel-s1087l02-305/apply-342/readback.test.cjs:14:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1325:25)
+      at Test.start (node:internal/test_runner/test:1191:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'are they?',
+    expected: 'they are',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
