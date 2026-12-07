@@ -38,6 +38,7 @@ const ENHANCE_SETTINGS = Object.freeze({
 });
 
 const { isEnabled } = require('./human-enhancement-options.cjs');
+const { YIELD_PREFIX } = require('./enhancement-headroom.cjs');
 
 const DEFAULT_BIN = path.join(os.homedir(), '.local', 'share', 'popty', 'resemble-enhance', '0.0.1-cpu-v1', 'bin', 'resemble-enhance');
 
@@ -116,7 +117,7 @@ async function enhanceWav(inputPath, outputPath, { env = process.env, background
       maxBuffer: 1 << 24,
       timeout: 15 * 60 * 1000,
     }).catch(error => {
-      if (abortReason) throw new Error(`Background enhancement yielded: ${abortReason}`);
+      if (abortReason) throw new Error(`${YIELD_PREFIX}${abortReason}`);
       throw error;
     });
     const wallMs = Date.now() - t0;

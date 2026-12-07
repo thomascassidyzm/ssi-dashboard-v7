@@ -151,6 +151,9 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, handleRecor
       // Transient failures remain left, never become successes or permanent holds. Re-read the live
       // revision on the next attempt, so a response lost after filing cannot apply the old raw twice.
       if (state) { if (item) item.status = 'pending'; state.paused = e.message; save(state) }
+      // A capacity yield is a pause, not a failed job. The nightly client waits a minute on
+      // deferred and rechecks headroom before retrying this durable pending take (#328·AQ).
+      if (e.message.startsWith(resources.YIELD_PREFIX)) return res.json({ ...summary(state), deferred: true })
       res.status(503).json({ error: e.message, ...summary(state) })
     } finally { busy = false }
   })
