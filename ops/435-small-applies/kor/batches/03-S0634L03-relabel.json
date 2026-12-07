@@ -1,0 +1,5 @@
+{"ops":[
+ {"op":"lego.update","lego_id":"S0634L03","expect":{"known_text":"one one","target_text":"하나"},"set":{"known_text":"one"}},
+ {"op":"audio.link","target":"lego","lego_id":"S0634L03","slot":"known","audio_id":"1997ac2f-67d6-47dc-8861-77cfd24e6196"},
+ {"op":"audio.link","target":"lego","lego_id":"S0634L03","slot":"presentation","audio_id":"736c20d5-8c29-4e3a-959f-557cc051658a"}
+]}
