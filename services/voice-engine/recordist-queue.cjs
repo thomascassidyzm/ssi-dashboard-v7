@@ -2425,7 +2425,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
           const rep = legoSeen.get(key)
           if (requeue && !rep.requeueFor) Object.assign(rep, requeue)
           rep.duplicateOf.push({ legoRowId: lego.id, courseCode: lego.course_code, role })
-          if (held) legoFills.get(rep).fills.push(heldBy); else legoFills.get(rep).empty += 1
+          if (held) legoFills.get(rep).fills.push(heldBy); else { legoFills.get(rep).empty += 1; if (!clip) legoFills.get(rep).silent += 1 }
           duplicatesCollapsed += 1
           continue
         }
@@ -2454,12 +2454,12 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
           ...(requeue || {}),
         }
         legoSeen.set(key, line)
-        legoFills.set(line, held ? { fills: [heldBy], empty: 0 } : { fills: [], empty: 1 })
+        legoFills.set(line, held ? { fills: [heldBy], empty: 0, silent: 0 } : { fills: [], empty: 1, silent: clip ? 0 : 1 })
         if (!byBucket.has(bucket)) byBucket.set(bucket, [])
         byBucket.get(bucket).push(line)
       }
     }
-    for (const [line, { fills, empty }] of legoFills) line.slotFilledBy = empty ? [] : fills
+    for (const [line, { fills, empty, silent }] of legoFills) { line.slotFilledBy = empty ? [] : fills; if (silent) line.slotSilent = true }
     // A granted clip now stands on its seed / LEGO line; the second source's stand-alone
     // 're-record' line for the same clip would be the same work listed twice.
     if (requeuedClips.size) {
@@ -2927,6 +2927,8 @@ function phraseWireLine(line, recordist, primary = null) {
     podTitle: null,
     role: line.role,
     rerecordReason: null,
+    // RECORDED BY WORDS, SILENT IN THE COURSE (cs #661): see unlinkedSlot.
+    unlinked: !!line.recorded && SEED_TARGET_ROLES.includes(line.role) && line.copies.some((c) => !c.holder && !c.standIn),
     seedNumber: line.seedNumber || null,
     seedExisting: null,
     readStyle: 'natural',
@@ -3928,6 +3930,22 @@ async function warmLanguageQueues(db) {
 }
 
 /**
+ * A TARGET LINE COUNTED RECORDED WHOSE OWN SLOT IS EMPTY (cs #661, Kai 2026-12-07). isLineRecorded
+ * counts a line recorded when a take of its spoken words exists anywhere ("one recording for the
+ * same words", job #198), but the learner hears only the slot. fry_for_eng S0056L02U04 lost its
+ * link in cs #596·AQ (event f67b3bdb); Auke's take of the words is stored without the comma, so the
+ * booth called the line done while the course would play nothing. The re-record card lists such a
+ * line as 'no_recording' (booth-rerecord.cjs NO_RECORDING_COURSES). Empty means NO clip in the
+ * slot: a slot holding another voice or other words is a different fact and is not this.
+ */
+function unlinkedSlot(line) {
+  if (!line || !SEED_TARGET_ROLES.includes(line.role)) return false
+  if (line.kind === 'seed') return Array.isArray(line.seedFilledBy) && line.seedFilledBy.some((v) => !v)
+  if (line.kind === 'lego') return !!line.slotSilent
+  return false
+}
+
+/**
  * Score a gender's lines against what this recordist has already recorded, and
  * shape them for the wire. Split out so buildQueue and buildCoverage share one
  * definition of `recorded`.
@@ -4010,6 +4028,8 @@ async function finishQueue(db, recordist, mine, language, { includeRecorded = fa
         scene: line.scene == null ? null : line.scene,
         role: line.role || null,
         rerecordReason: masked ? null : (line.rerecordReason || null),
+        // RECORDED BY WORDS, SILENT IN THE COURSE (cs #661): see unlinkedSlot.
+        unlinked: isRecorded && unlinkedSlot(line),
         // WHY A PINNED LINE IS BACK (Aran, 2026-12-07, cs #633·AQ: "Y"). Unlike rerecordReason this is NOT
         // masked on the artist's wire: Tom's 2026-09-02 mask hides a verdict on a take in passing, but a pin is
         // a deliberate ask to read the line again, and Aran ruled that the reader is told why. Pinned lines only.

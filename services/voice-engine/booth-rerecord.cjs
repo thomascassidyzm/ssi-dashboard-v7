@@ -17,7 +17,12 @@
  *                     of his (an "orphan" take). See pairTextChanges for how a take is matched
  *                     to the line it used to be.
  *
- * The third reason, a take the server REFUSED ("no audible speech"), is never stored — the bytes
+ *   'no_recording'  — a target line the queue counts recorded only because a take of its spoken
+ *                     words exists, while the line's own slot in the course is EMPTY: the learner
+ *                     hears nothing (cs #661; the wire flag is recordist-queue unlinkedSlot). Only
+ *                     for the courses in NO_RECORDING_COURSES.
+ *
+ * The fourth reason, a take the server REFUSED ("no audible speech"), is never stored — the bytes
  * stay on the reader's device — so it is merged in by the page (src/views/recordist/rerecord-list.js),
  * which is also where a line with a take STILL UPLOADING is taken off the list: a take on its way
  * up is not a miss, and only the device knows it is there.
@@ -34,6 +39,16 @@ const { normalizeForAudio } = require('../shared/text-normalize.cjs')
 // Audio keys + spoken-words key (job #198): a take whose words differ from a live line only by
 // case or punctuation is that line's take, never an orphan offered as a "text change".
 const { wordKeys } = require('./take-selection.cjs')
+
+/**
+ * THE COURSES WHOSE CARD LISTS 'no_recording' (cs #661, Kai 2026-12-07: "keep it to the recorder's
+ * own course"). fry_for_eng: S0056L02U04 lost its take in cs #596·AQ (event f67b3bdb) and Auke's take
+ * of the words lacks the comma, so the booth hid it; three more fry phrase lines are the same
+ * (S0171L02U09, S0174L02U05, S0255L03U08). Other human voices have such slots too (on 7 Dec: Aran
+ * cym_nnew_for_eng target2 165, Catrin cym 6, Eleri cym_s 6) — adding a course here puts them on
+ * that reader's card, which is a course builder's call, not a default.
+ */
+const NO_RECORDING_COURSES = new Set(['fry_for_eng'])
 
 /** The track key of the re-record batch itself (`?track=rerecord&batch=1`). */
 const RERECORD_TRACK = 'rerecord'
@@ -321,6 +336,10 @@ function buildRerecordList(queue, takes = [], idx = indexQueue(queue)) {
       ...(paired.shared && paired.shared.has(id) ? { shared: true, was: why.get(id) || null } : {}),
     })
   }
+  for (const { line: l } of pool.values()) {
+    if (!l.unlinked || !NO_RECORDING_COURSES.has(l.courseCode) || l.kind === 'pinned' || why.has(l.id)) continue
+    why.set(l.id, { why: 'no_recording' })
+  }
   const lines = courseOrder([...why.keys()].map((id) => pool.get(id).line), firstIndex)
   const items = lines.map((l) => {
     const p = pool.get(l.id)
@@ -359,6 +378,8 @@ function rerecordBatchLines(list, alsoIds = []) {
     const w = want.get(l.id)
     return {
       ...l,
+      // No take in the course: the screen asks for one, and offers no "hear it" of a clip that is not there.
+      ...(w.why === 'no_recording' ? { recorded: false, clipUrl: null } : {}),
       rerecordWhy: w.why,
       rerecordOldText: w.oldText || null,
     }
@@ -419,7 +440,7 @@ function withEditors(list, editors = new Map()) {
 module.exports = {
   editRowOf, withEditors, couldBeEditOf, SHARED_KEEP,
   goneAmong,
-  RERECORD_TRACK, REACHED_DENSITY, MATCH_SAME_SEED, MATCH_TEXT_ONLY,
+  RERECORD_TRACK, REACHED_DENSITY, NO_RECORDING_COURSES, MATCH_SAME_SEED, MATCH_TEXT_ONLY,
   batchesOf, skippedIn, similarity, pairTextChanges, courseOrder, indexQueue, isOrphanTake,
   buildRerecordList, rerecordBatchLines, recordedAmong,
 }
