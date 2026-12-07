@@ -149,10 +149,11 @@ test('night window follows London summer time and reserves 15 minutes before mor
   assert.equal(offPeak(new Date('2026-06-05T23:30Z')), true)
   assert.equal(offPeak(new Date('2026-06-05T04:15Z')), false)
 })
-test('RAM, swap, disk, temporary storage, pressure and CPU all independently pause the batch', () => {
+test('RAM, disk, temporary storage, pressure and CPU independently pause the batch; swap occupancy does not', () => {
   assert.equal(refusal(good), null)
-  for (const change of [{ available: GiB }, { swapFree: GiB }, { diskFree: 10 * GiB }, { tmpFree: 0 },
-    { memoryPressure: 3 }, { ioPressure: 10 }, { load: 15 }, { available: NaN }]) assert.ok(refusal({ ...good, ...change }))
+  for (const change of [{ available: GiB }, { diskFree: 10 * GiB }, { tmpFree: 0 },
+    { memoryPressure: 3 }, { ioPressure: 10 }, { load: 15 }, { available: NaN }, { available: undefined }]) assert.ok(refusal({ ...good, ...change }))
+  for (const swapTotal of [0, 8 * GiB]) assert.equal(refusal({ ...good, swapTotal, swapFree: 0 }), null)
 })
 test('morning line says done, held and left without turning holds into success', () => {
   assert.match(morningLine({ createdAt: 'today', done: 3, held: 4, left: 7 }), /3 done \/ 4 held \/ 7 left/)
@@ -167,5 +168,56 @@ test('running memory guard tolerates checkpoint startup but aborts sustained pre
   assert.match(runningPressure({ ...good, memoryPressure: 6 }, 2).reason, /15 seconds/)
   assert.equal(runningPressure(good, 2).strikes, 0)
   assert.match(runningPressure({ ...good, available: GiB }).reason, /ram/)
-  assert.match(runningPressure({ ...good, swapFree: 0 }).reason, /swap/)
+  for (const swapTotal of [0, 8 * GiB]) {
+    const clearing = { ...good, swapTotal, swapFree: 0 }
+    assert.equal(runningPressure(clearing).reason, null)
+    assert.match(runningPressure({ ...clearing, available: GiB }).reason, /ram/)
+    assert.match(runningPressure({ ...clearing, memoryPressure: 6 }, 2).reason, /15 seconds/)
+  }
+  assert.match(runningPressure({ ...good, tmpFree: 0 }).reason, /temporary disk/)
+  assert.match(runningPressure({ ...good, memoryPressure: NaN }).reason, /measurement unavailable/)
+  assert.match(runningPressure({ ...good, available: undefined }).reason, /measurement unavailable/)
+})
+
+test('swap clearing alone allows the next take without losing or holding a clip', async () => {
+  for (const swapTotal of [0, 8 * GiB]) await fixture(async ({ api, calls }) => {
+    await api('POST', '/batch/plan', {})
+    const r = await api('POST', '/batch/next', {})
+    assert.equal(r.status, 200); assert.equal(r.body.done, 1); assert.equal(r.body.left, 0)
+    assert.equal(r.body.held, 0); assert.equal(calls(), 1)
+  }, { pressure: { ...good, swapTotal, swapFree: 0 } })
+})
+
+test('capacity yield stays pending, defers while pressured and resumes the same take once calm', async () => {
+  // Both paths exist: an exception, and enhancer error text serialised by the upload pipeline.
+  for (const serialised of [false, true]) {
+    const pressure = { ...good }
+    let attempts = 0
+    await fixture(async ({ api, calls, dir }) => {
+      await api('POST', '/batch/plan', {})
+      let r = await api('POST', '/batch/next', {})
+      assert.equal(r.status, 200); assert.equal(r.body.deferred, true)
+      assert.equal(r.body.left, 1); assert.equal(r.body.done, 0); assert.equal(r.body.held, 0)
+      const saved = JSON.parse(fs.readFileSync(path.join(dir, 'batch.json'), 'utf8'))
+      assert.equal(saved.items[0].audioId, uuid(1)); assert.equal(saved.items[0].status, 'pending')
+      assert.match(saved.paused, /Background enhancement yielded:/)
+      pressure.available = GiB
+      r = await api('POST', '/batch/next', {})
+      assert.equal(r.body.deferred, true); assert.equal(r.body.paused, 'ram-headroom')
+      assert.equal(calls(), 1)
+      Object.assign(pressure, good)
+      r = await api('POST', '/batch/next', {})
+      assert.equal(r.body.item.audioId, uuid(1)); assert.equal(r.body.done, 1)
+      assert.equal(r.body.left, 0); assert.equal(r.body.paused, null); assert.equal(calls(), 2)
+      await api('POST', '/batch/next', {}); assert.equal(calls(), 2)
+    }, { pressure, upload: async (_req, res) => {
+      if (++attempts === 1) {
+        const error = 'Background enhancement yielded: memory pressure above 5% for 15 seconds'
+        if (serialised) return res.json({ success: true, skipped: true,
+          reason: 'enhancer-unavailable-or-no-read', audioProcessing: { enhance: { applied: false, error } } })
+        throw new Error(error)
+      }
+      return res.json({ success: true, s3Key: 'mastered/new.mp3', audioProcessing: { enhance: { applied: true } } })
+    } })
+  }
 })

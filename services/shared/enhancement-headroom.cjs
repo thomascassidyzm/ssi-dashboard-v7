@@ -1,9 +1,11 @@
 'use strict'
 const fs = require('fs')
 const os = require('os')
-// Leave 6 GiB RAM (model peaks plus Popty), 2 GiB swap, 20 GiB/10% disk and two CPUs free.
+// Leave 6 GiB RAM (model peaks plus Popty), 20 GiB/10% disk and two CPUs free.
 // This limits resource use, never the number of takes that may complete in a night.
 const GiB = 1024 ** 3
+// The upload pipeline serialises enhancer errors as text, so keep one recognisable capacity signal.
+const YIELD_PREFIX = 'Background enhancement yielded: '
 function offPeak(now = new Date()) {
   const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(now)
   const minutes = Number(parts.find(p => p.type === 'hour').value) * 60 + Number(parts.find(p => p.type === 'minute').value)
@@ -19,21 +21,24 @@ function snapshot(dir = os.homedir()) {
     ioPressure: pressure('/proc/pressure/io'), load: os.loadavg()[0], cpus: os.cpus().length }
 }
 function refusal(s) {
-  if (!Object.values(s).every(Number.isFinite)) return 'headroom-unmeasured'
+  if (!['available', 'diskFree', 'diskTotal', 'tmpFree', 'memoryPressure', 'ioPressure', 'load', 'cpus']
+    .every(key => Number.isFinite(s[key]))) return 'headroom-unmeasured'
   if (s.available < 6 * GiB) return 'ram-headroom'
-  if (s.swapTotal && s.swapFree < 2 * GiB) return 'swap-headroom'
+  // cs-swap-clear temporarily removes swap devices. Occupancy alone says nothing about
+  // capacity: RAM and PSI below still protect us during a clear, or with swap truly full.
   if (s.diskFree < Math.max(20 * GiB, s.diskTotal * 0.1) || s.tmpFree < GiB) return 'disk-headroom'
   if (s.memoryPressure > 0.5 || s.ioPressure > 5) return 'memory-or-io-pressure'
   if (s.load > Math.max(1, s.cpus - 2) * 0.75) return 'cpu-headroom'
   return null
 }
 // Model startup briefly faults checkpoint pages in. Abort sustained pressure, not one sample
-// from that expected burst; hard RAM/swap/tmp floors still abort on the first sample.
+// from that expected burst; hard RAM/tmp floors still abort on the first sample.
 function runningPressure(s, consecutive = 0) {
+  if (!['available', 'tmpFree', 'memoryPressure'].every(key => Number.isFinite(s[key])))
+    return { strikes: 0, reason: 'headroom measurement unavailable' }
   const hard = s.available < 3 * GiB ? 'ram reserve below 3 GiB' :
-    s.swapTotal && s.swapFree < GiB ? 'swap reserve below 1 GiB' :
     s.tmpFree < 0.25 * GiB ? 'temporary disk reserve below 256 MiB' : null
   const strikes = s.memoryPressure > 5 ? consecutive + 1 : 0
   return { strikes, reason: hard || (strikes >= 3 ? 'memory pressure above 5% for 15 seconds' : null) }
 }
-module.exports = { GiB, offPeak, snapshot, refusal, runningPressure }
+module.exports = { GiB, YIELD_PREFIX, offPeak, snapshot, refusal, runningPressure }

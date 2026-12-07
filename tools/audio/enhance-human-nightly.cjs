@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict'
 // API only: no database credentials or audio files. Inference runs on the server at nice 19,
-// idle I/O, two threads. The server independently checks clock, RAM, swap, disk and load per take.
+// idle I/O, two threads. The server independently checks clock, RAM, pressure, disk and load per take.
 // --once: initialise/read the cohort and attempt one take (night window still applies).
 // --interactive: one admin smoke take now, with all resource/volume guards intact.
 // --report [--publish]: the 07:00 London counts; --publish sends the one requested line to Tom.
@@ -52,29 +52,32 @@ async function report(publish) {
   if (status.createdAt && status.left === 0) await run('systemctl', ['--user', 'disable', '--now',
     'popty-enhance-nightly.timer', 'popty-enhance-report.timer'])
 }
-async function main(args = process.argv.slice(2)) {
+async function main(args = process.argv.slice(2), {
+  request = call, inWindow = offPeak,
+  foregroundBusy = () => readDraining() || drainState({ foregroundOnly: true }).busy,
+  wait = ms => new Promise(resolve => setTimeout(resolve, ms)),
+} = {}) {
   if (args.includes('--report')) return report(args.includes('--publish'))
   const interactive = args.includes('--interactive'), once = interactive || args.includes('--once')
-  const planned = await call('POST', '/batch/plan', {})
+  const planned = await request('POST', '/batch/plan', {})
   console.log(morningLine(planned))
   if (!planned.left) return
   do {
-    if (!interactive && !offPeak()) return
+    if (!interactive && !inWindow()) return
     // Foreground work and pending deploys take precedence, including the booth's quiet window.
     // Our own completed take must not impose a five-minute wait on the next batch take.
-    const drain = drainState({ foregroundOnly: true })
     let waitMs = 60_000
-    if (readDraining() || drain.busy) {
+    if (foregroundBusy()) {
       console.log('Yielding to foreground work or deployment')
     } else {
-      const status = await call('POST', '/batch/next', interactive ? { interactive: true } : {})
+      const status = await request('POST', '/batch/next', interactive ? { interactive: true } : {})
       console.log(morningLine(status))
       if (!status.left || status.paused === 'voice-option-disabled') return
       if (!status.deferred) waitMs = 1000
     }
     if (once) return
-    await new Promise(resolve => setTimeout(resolve, waitMs))
-  } while (offPeak())
+    await wait(waitMs)
+  } while (inWindow())
 }
 module.exports = { morningLine, call, main }
 if (require.main === module) main().catch(e => { console.error(e.message); process.exitCode = 1 })
