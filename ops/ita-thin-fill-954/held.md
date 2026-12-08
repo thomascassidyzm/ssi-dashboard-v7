@@ -17,3 +17,19 @@ Plan's 292 thin baskets re-counted on the live read after the apply against the 
 S0001L02 (plan: no fill, carried by its seed's later USE rows), S0053L02 (plan gap: no place word taught before S0053L04),
 S0654L01 (held above). The plan predicted 2. This is a re-count against the plan's targets, not the scan analyser
 (retired from main by #571·AQ).
+
+## ita_for_jpn — applied 8 Dec 22:49–22:52Z (cs #293·AS)
+
+Applied 200/200 ops through the edit door (200 new BUILD/USE rows in 134 baskets; the one jpn fix-edit, S0237L01, was
+already in fill.json); 0 drift, 0 refused, 0 already. Pre-check against the live read held nothing (no basket, LEGO or
+seed changed since the 7 Dec copy; no target already live). Live readback: 200/200 inserts present; live phrases
+5,295 → 5,495. Text only: no audio rendered or queued. Two earlier runs that night wrote nothing (first: unit stopped
+mid-dry-run; second: Popty draining for the 7d54ac97f deploy, 503 on batch 1, empty ledger).
+
+| basket | row | what the plan expected | what live holds | why held |
+|---|---|---|---|---|
+| — | — | — | — | nothing held |
+
+Plan's 134 thin baskets re-counted on the live read after the apply against the plan's own targets (b+needB, u+needU):
+1 still short — S0126L04 (B 3/3, U 4/5), the plan gap (3rd USE not written). This is a re-count against the plan's
+targets, not the scan analyser (retired from main by #571·AQ).
