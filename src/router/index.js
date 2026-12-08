@@ -462,13 +462,6 @@ const routes = [
   // whole gate — no roles, no allowlist, no download tokens. The APK itself
   // lives on public object storage, so nothing here carries a 22 MB payload.
   {
-    // Kai's works manager (cs #794·AR): one phone page — each queued course, step X of N, why it is parked.
-    path: '/works',
-    name: 'KaiWorks',
-    component: () => import('../views/KaiWorks.vue'),
-    meta: { title: "Kai's works", requiresAuth: true }
-  },
-  {
     path: '/builds',
     name: 'AppBuilds',
     component: () => import('../views/AppBuilds.vue'),
