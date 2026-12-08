@@ -25,7 +25,7 @@ const GAP_MS = 10 * 60 * 1000 // a tick gap longer than this is a freeze or an o
 async function http(method, path, body) {
   const res = await fetch(CB + path, {
     method, headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT, 'x-stopped-by': AGENT },
-    body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(60000),
+    body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(150000), // course-builder answers status in 5-60 s while builds run
   })
   let json = null; try { json = await res.json() } catch {}
   return { status: res.status, body: json }
@@ -44,16 +44,18 @@ async function tick(now = Date.now()) {
   st.lastTickAt = now
   for (const r of S.drainInbox(st, now)) S.note(st, now, r.course, r.result.ok ? null : `${r.op} refused: ${r.result.why}`)
 
-  // Freeze tolerance: if Popty cannot answer, decide NOTHING (no clock moves, no restart counted).
-  const statuses = {}
-  try {
-    for (const it of st.items) {
+  // Freeze tolerance: a course whose status does not answer is SKIPPED this tick (nothing decided for it, no
+  // restart counted). Only when NOTHING answers (the 02:00Z vacuum freeze, an outage) is the whole tick frozen.
+  const statuses = {}, unseen = []
+  for (const it of st.items) {
+    try {
       const r = await http('GET', `/api/build/status/${it.course}`)
-      if (r.status !== 200 || !r.body?.progress) throw new Error(`status ${it.course} answered ${r.status}`)
+      if (r.status !== 200 || !r.body?.progress) throw new Error(`answered ${r.status}`)
       statuses[it.course] = r.body
-    }
-  } catch (e) {
-    st.lastTickError = `Popty did not answer (${e.message}); nothing decided this tick`
+    } catch (e) { unseen.push(`${it.course} (${e.message})`) }
+  }
+  if (st.items.length && unseen.length === st.items.length) {
+    st.lastTickError = `Popty did not answer for any course; nothing decided this tick`
     S.save(st); console.log(st.lastTickError); return st
   }
   // The gap since the last good tick was not observed: it never counts towards a stall or a backoff.
@@ -66,6 +68,7 @@ async function tick(now = Date.now()) {
   st.pace = p
   let running = st.items.filter((i) => i.state === 'running').length
   for (let k = 0; k < st.items.length; k++) {
+    if (!statuses[st.items[k].course]) continue
     const obs = { status: statuses[st.items[k].course] }
     let d = decide(st.items[k], obs, { now, slotFree: running < p.wanted })
     if (d.action === 'look') {
@@ -87,7 +90,7 @@ async function tick(now = Date.now()) {
     if (before !== 'running' && d.item.state === 'running') running++
     if (before === 'running' && d.item.state !== 'running') running--
   }
-  st.lastTickOkAt = now; st.lastTickError = null
+  st.lastTickOkAt = now; st.lastTickError = unseen.length ? `no answer this check for ${unseen.join(', ')}; skipped, nothing decided for it` : null
   S.save(st)
   return st
 }
