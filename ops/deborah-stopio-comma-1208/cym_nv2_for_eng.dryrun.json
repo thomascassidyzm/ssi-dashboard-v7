@@ -1,0 +1,366 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "ecc8e64f-c81b-49be-8f74-9a611927423c"
+    },
+    "before": {
+     "id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+     "course_code": "cym_nv2_for_eng",
+     "text": "although I want to stop I’m going to practise tonight",
+     "text_normalized": "although i want to stop i’m going to practise tonight",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/4F2DD7ED-5469-4385-89C6-1CAC07A37DAD.mp3",
+     "duration_ms": 3166,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T14:34:52.899Z",
+     "lego_id": null,
+     "text_stripped": "although i want to stop i’m going to practise tonight",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.48,
+       0.544,
+       0.8,
+       0.928,
+       1.312,
+       1.568,
+       1.952,
+       2.08,
+       2.592,
+       3.104
+      ],
+      "words": [
+       "although",
+       "I",
+       "want",
+       "to",
+       "stop",
+       "I’m",
+       "going",
+       "to",
+       "practise",
+       "tonight"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.544,
+       0.544,
+       0.864,
+       0.992,
+       1.375,
+       1.632,
+       1.952,
+       2.144,
+       2.592
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+     "course_code": "cym_nv2_for_eng",
+     "text": "although I want to stop, I’m going to practise tonight",
+     "text_normalized": "although i want to stop, i’m going to practise tonight",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/4F2DD7ED-5469-4385-89C6-1CAC07A37DAD.mp3",
+     "duration_ms": 3166,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T14:34:52.899Z",
+     "lego_id": null,
+     "text_stripped": "although i want to stop i’m going to practise tonight",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.48,
+       0.544,
+       0.8,
+       0.928,
+       1.312,
+       1.568,
+       1.952,
+       2.08,
+       2.592,
+       3.104
+      ],
+      "words": [
+       "although",
+       "I",
+       "want",
+       "to",
+       "stop",
+       "I’m",
+       "going",
+       "to",
+       "practise",
+       "tonight"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.544,
+       0.544,
+       0.864,
+       0.992,
+       1.375,
+       1.632,
+       1.952,
+       2.144,
+       2.592
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "2bd134cb-e22c-47aa-8989-289389091133"
+    },
+    "before": {
+     "id": "2bd134cb-e22c-47aa-8989-289389091133",
+     "course_code": "cym_nv2_for_eng",
+     "text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "text_normalized": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/35ED41DC-EC41-4136-BC8A-53204EBDEDCB.mp3",
+     "duration_ms": 4664,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T12:55:39.858Z",
+     "lego_id": null,
+     "text_stripped": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "2bd134cb-e22c-47aa-8989-289389091133",
+     "course_code": "cym_nv2_for_eng",
+     "text": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno",
+     "text_normalized": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/35ED41DC-EC41-4136-BC8A-53204EBDEDCB.mp3",
+     "duration_ms": 4664,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T12:55:39.858Z",
+     "lego_id": null,
+     "text_stripped": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380"
+    },
+    "before": {
+     "id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380",
+     "course_code": "cym_nv2_for_eng",
+     "text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "text_normalized": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/81747E21-1A76-4CB5-90A3-67AEF35BB40F.mp3",
+     "duration_ms": 3854,
+     "file_size_bytes": null,
+     "created_at": "2026-10-21T09:41:13.156Z",
+     "lego_id": null,
+     "text_stripped": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380",
+     "course_code": "cym_nv2_for_eng",
+     "text": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno",
+     "text_normalized": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/81747E21-1A76-4CB5-90A3-67AEF35BB40F.mp3",
+     "duration_ms": 3854,
+     "file_size_bytes": null,
+     "created_at": "2026-10-21T09:41:13.156Z",
+     "lego_id": null,
+     "text_stripped": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1178L02U02"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1178L02U02",
+     "seed_number": 1178,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "although I want to stop I’m going to practise tonight",
+     "target_text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+     "known_audio_id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+     "target1_audio_id": "2bd134cb-e22c-47aa-8989-289389091133",
+     "target2_audio_id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1178L02U02",
+     "seed_number": 1178,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "although I want to stop, I’m going to practise tonight",
+     "target_text": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno",
+     "known_audio_id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+     "target1_audio_id": "2bd134cb-e22c-47aa-8989-289389091133",
+     "target2_audio_id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1178L02U02",
+    "set": {
+     "known_text": "although I want to stop I’m going to practise tonight",
+     "target_text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380",
+    "set": {
+     "text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "2bd134cb-e22c-47aa-8989-289389091133",
+    "set": {
+     "text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+    "set": {
+     "text": "although I want to stop I’m going to practise tonight"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

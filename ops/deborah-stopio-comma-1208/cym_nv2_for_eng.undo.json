@@ -1,0 +1,42 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "9afa64ec-f8c1-43bf-9785-1961bd30a1f6",
+  "actor": "deborah-watson-stopio-comma-1208",
+  "created_at": "2026-12-08T07:51:31.647Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-08T07-51-31-647Z-9afa64ec-f8c1-43bf-9785-1961bd30a1f6.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1178L02U02",
+      "set": {
+        "known_text": "although I want to stop I’m going to practise tonight",
+        "target_text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380",
+      "set": {
+        "text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "2bd134cb-e22c-47aa-8989-289389091133",
+      "set": {
+        "text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+      "set": {
+        "text": "although I want to stop I’m going to practise tonight"
+      },
+      "restore": true
+    }
+  ]
+}

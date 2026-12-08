@@ -1,0 +1,72 @@
+{
+ "rows": [
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1178L02U02",
+   "n": 4073,
+   "known": "although I want to stop I’m going to practise tonight",
+   "target": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+   "newKnown": "although I want to stop, I’m going to practise tonight",
+   "newTarget": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno",
+   "audio": {
+    "known": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+    "target1": "2bd134cb-e22c-47aa-8989-289389091133",
+    "target2": "963d4aff-cadf-4344-9dc2-9aa48a5c5380"
+   },
+   "presentation": null
+  }
+ ],
+ "skipped": [],
+ "holds": [],
+ "unknownClips": [],
+ "ops": [
+  {
+   "op": "audio.update",
+   "audio_id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+   "set": {
+    "text": "although I want to stop, I’m going to practise tonight"
+   },
+   "expect": {
+    "text": "although I want to stop I’m going to practise tonight"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "2bd134cb-e22c-47aa-8989-289389091133",
+   "set": {
+    "text": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno"
+   },
+   "expect": {
+    "text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380",
+   "set": {
+    "text": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno"
+   },
+   "expect": {
+    "text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1178L02U02",
+   "set": {
+    "known_text": "although I want to stop, I’m going to practise tonight",
+    "target_text": "er bo’ fi isio stopio, dw i’n mynd i ymarfer heno",
+    "known_audio_id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+    "target1_audio_id": "2bd134cb-e22c-47aa-8989-289389091133",
+    "target2_audio_id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380"
+   },
+   "expect": {
+    "known_text": "although I want to stop I’m going to practise tonight",
+    "target_text": "er bo’ fi isio stopio dw i’n mynd i ymarfer heno",
+    "known_audio_id": "ecc8e64f-c81b-49be-8f74-9a611927423c",
+    "target1_audio_id": "2bd134cb-e22c-47aa-8989-289389091133",
+    "target2_audio_id": "963d4aff-cadf-4344-9dc2-9aa48a5c5380"
+   }
+  }
+ ]
+}
