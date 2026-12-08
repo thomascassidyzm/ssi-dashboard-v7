@@ -753,6 +753,10 @@ app.use('/api/builds', require('./builds-router.cjs')({ logger }))
 app.use('/api/kai-loop', require('./kai-loop/router.cjs').createKaiLoopRouter({
   requireAdmin, kaiGoFromRequest: agentAdminIdentity.kaiGoFromRequest }))
 
+// Kai's works manager (cs #794·AR): the queue page's read and its add/remove/try-again requests. The tick
+// (popty-works.timer, tools/works/works.cjs) does the work; this only reads its state and leaves requests.
+app.use('/api/works', require('./works/router.cjs').createWorksRouter({ requireAdmin }))
+
 // POST /api/auth/login — login with email + code
 app.post('/api/auth/login', async (req, res) => {
   const { email, code } = req.body

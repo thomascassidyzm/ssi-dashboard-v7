@@ -1,0 +1,13 @@
+# Kai's works manager tick (cs #794·AR): one pass over the works queue — services/works, tools/works/works.cjs.
+# Runs from the PROD checkout (auto-deployed from main), as a user unit in cs-workers.slice. flock: one tick at a time.
+# Install: cp ops/systemd/popty-works.{service,timer} ~/.config/systemd/user/ && systemctl --user daemon-reload && systemctl --user enable --now popty-works.timer
+[Unit]
+Description=Popty works manager tick (Kai's course queue)
+
+[Service]
+Type=oneshot
+Slice=cs-workers.slice
+WorkingDirectory=/home/tomcassidy/SSi/ssi-dashboard-v7-clean-prod
+Environment=WORKS_BY=works-manager
+ExecStart=/usr/bin/flock -n %t/popty-works.lock /usr/bin/node tools/works/works.cjs tick
+Nice=5

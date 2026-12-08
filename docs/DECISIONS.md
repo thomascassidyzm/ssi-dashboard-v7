@@ -1,3 +1,21 @@
+## 2026-12-08 — Kai's works manager lives in Popty: one queue, a 2-minute tick, one page (cs #794·AR)
+
+Kai: "Every time I've tried it keeps getting blocked, or it just runs super slowly and does almost nothing if I
+don't check in." Tom: "Long running things will work better in Popty." Popty's auto-resume already restarts a
+usage-limit stop and a mid-course stop that made progress; nothing noticed a builder alive but stuck, nothing
+restarted a zero-progress exit, nothing fed the next course, and nothing said in words why a course had stopped.
+Slovak sat at 665/668 "Press Start" for a day because every seed left was a phrase set held for review — a restart
+could not move it, and nobody was told. The works manager is a timer tick (`popty-works.timer`, every 2 min,
+cs-workers.slice, prod checkout) running `tools/works/works.cjs tick`: it reads course-builder's HTTP status only
+(never the DB), starts and stops through team-start / stop (the one lane gate, so it can never exceed the box's
+build lanes), restarts a dead builder with backoff (2/10/30 min), stops and restarts one with no new seed for 2 h
+of OBSERVED time (gaps between ticks — a Popty restart, the 02:00Z vacuum — are bridged, never counted), parks
+after 3 restarts that add nothing, and parks in words when every seed left is held (un-parking itself when one is
+not). Pacing reads kai-gmail from the surface's usage file through claude-config's own helpers: behind pace → 4
+courses, on pace → 2, ahead → 1, never 0. State is one JSON file with one writer (the tick); the page's buttons
+leave requests in an inbox. Page: `/works`. Better (no babysitting; a stop has a cause), simpler (one queue over
+the existing start/stop/status doors, no new build logic), cheaper (a few HTTP reads per tick; no LLM).
+
 ## 2026-12-08 — Every claudeChat call runs lean: no tools, no transcript, no harness (cs #749)
 
 Tom: "No wonder we're spanking through so many tokens these days. Fix this immediately." Popty made ~8,250 `claude
