@@ -1,0 +1,137 @@
+{
+ "rows": [
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1250L04U02",
+   "n": 4785,
+   "known": "can I ask why before I answer?",
+   "target": "ga i ofyn pam cyn i mi ateb?",
+   "newKnown": "can I ask why, before I answer?",
+   "newTarget": "ga i ofyn pam, cyn i mi ateb?",
+   "audio": {
+    "known": "97314a85-4ca7-4a9b-995d-f17a6f8a8aa4",
+    "target1": "67819d62-1e66-4b2a-b9fe-341bfa4cc45a",
+    "target2": "bfd90a45-69cd-4db2-ba19-155fc3f8dcba"
+   },
+   "presentation": null,
+   "tilesBefore": []
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1250L04U03",
+   "n": 4786,
+   "known": "before I answer I want to explain what I mean",
+   "target": "cyn i mi ateb dw i isio esbonio be’ dw i’n ei olygu",
+   "newKnown": "before I answer, I want to explain what I mean",
+   "newTarget": "cyn i mi ateb, dw i isio esbonio be’ dw i’n ei olygu",
+   "audio": {
+    "known": "ad3cdebe-c4df-4618-93d7-9ea429b52c9d",
+    "target1": "f0100ebd-9ddd-4156-87f4-9883aa2bdb27",
+    "target2": "7b7cf215-318d-4712-b75c-f0a89f8ef497"
+   },
+   "presentation": null,
+   "tilesBefore": []
+  }
+ ],
+ "skipped": [],
+ "holds": [],
+ "unknownClips": [],
+ "ops": [
+  {
+   "op": "audio.update",
+   "audio_id": "97314a85-4ca7-4a9b-995d-f17a6f8a8aa4",
+   "set": {
+    "text": "can I ask why, before I answer?"
+   },
+   "expect": {
+    "text": "can I ask why before I answer?"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "67819d62-1e66-4b2a-b9fe-341bfa4cc45a",
+   "set": {
+    "text": "ga i ofyn pam, cyn i mi ateb?"
+   },
+   "expect": {
+    "text": "ga i ofyn pam cyn i mi ateb?"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "bfd90a45-69cd-4db2-ba19-155fc3f8dcba",
+   "set": {
+    "text": "ga i ofyn pam, cyn i mi ateb?"
+   },
+   "expect": {
+    "text": "ga i ofyn pam cyn i mi ateb?"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "ad3cdebe-c4df-4618-93d7-9ea429b52c9d",
+   "set": {
+    "text": "before I answer, I want to explain what I mean"
+   },
+   "expect": {
+    "text": "before I answer I want to explain what I mean"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "f0100ebd-9ddd-4156-87f4-9883aa2bdb27",
+   "set": {
+    "text": "cyn i mi ateb, dw i isio esbonio be’ dw i’n ei olygu"
+   },
+   "expect": {
+    "text": "cyn i mi ateb dw i isio esbonio be’ dw i’n ei olygu"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "7b7cf215-318d-4712-b75c-f0a89f8ef497",
+   "set": {
+    "text": "cyn i mi ateb, dw i isio esbonio be’ dw i’n ei olygu"
+   },
+   "expect": {
+    "text": "cyn i mi ateb dw i isio esbonio be’ dw i’n ei olygu"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1250L04U02",
+   "set": {
+    "known_text": "can I ask why, before I answer?",
+    "target_text": "ga i ofyn pam, cyn i mi ateb?",
+    "known_audio_id": "97314a85-4ca7-4a9b-995d-f17a6f8a8aa4",
+    "target1_audio_id": "67819d62-1e66-4b2a-b9fe-341bfa4cc45a",
+    "target2_audio_id": "bfd90a45-69cd-4db2-ba19-155fc3f8dcba"
+   },
+   "expect": {
+    "known_text": "can I ask why before I answer?",
+    "target_text": "ga i ofyn pam cyn i mi ateb?",
+    "known_audio_id": "97314a85-4ca7-4a9b-995d-f17a6f8a8aa4",
+    "target1_audio_id": "67819d62-1e66-4b2a-b9fe-341bfa4cc45a",
+    "target2_audio_id": "bfd90a45-69cd-4db2-ba19-155fc3f8dcba"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1250L04U03",
+   "set": {
+    "known_text": "before I answer, I want to explain what I mean",
+    "target_text": "cyn i mi ateb, dw i isio esbonio be’ dw i’n ei olygu",
+    "known_audio_id": "ad3cdebe-c4df-4618-93d7-9ea429b52c9d",
+    "target1_audio_id": "f0100ebd-9ddd-4156-87f4-9883aa2bdb27",
+    "target2_audio_id": "7b7cf215-318d-4712-b75c-f0a89f8ef497"
+   },
+   "expect": {
+    "known_text": "before I answer I want to explain what I mean",
+    "target_text": "cyn i mi ateb dw i isio esbonio be’ dw i’n ei olygu",
+    "known_audio_id": "ad3cdebe-c4df-4618-93d7-9ea429b52c9d",
+    "target1_audio_id": "f0100ebd-9ddd-4156-87f4-9883aa2bdb27",
+    "target2_audio_id": "7b7cf215-318d-4712-b75c-f0a89f8ef497"
+   }
+  }
+ ]
+}
