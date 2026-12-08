@@ -38,6 +38,12 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 ## 🔨 To build   (claimable — one line, link the plan)
 
+- [ ] **Range rebuild of a live course, make-before-break** (cs #794 gap 2) — stage: course-builder :3471. `POST /build/rebuild/:course` only WIPES seeds N–M (break-before-make, no spawn); it needs a build-into-shadow-then-swap entry so a live range is never empty. Replaces Kai's ad-hoc range runs.
+- [ ] **Pod recast across many courses** (cs #794 gap 3) — stage: pods cast-write route, under `docs/pods/pod-migration-protocol.md` (never edit a live pod in place). Today it is a per-course hand run.
+- [ ] **Silent-slot fill as a queue policy** (cs #794 gap 4) — stage: audio queue, `tools/course-optimization/queue-audio-pass.cjs` → the ONE audio route. Needs a read-only census of silent slots per course that feeds `--append` passes; check first whether the audio worker already fills every missing slot in a queued pass.
+- [ ] **Phrase top-up of a live course against existing LEGOs** (cs #794 gap 5) — stage: generate, `POST /phrases/v3/generate/:course` (per LEGO today, honours holds). Needs a course-wide driver that only calls it for LEGOs under the floors (≥4 BUILD + ≥5 USE), and is idempotent and resumable through the supervisor.
+- [ ] **Allowance pacing for the build supervisor** (cs #794 gap 1 remainder) — stage: `currentMaxBuilds()` in course-builder. The retired works layer paced by weekly allowance (behind 4 / on pace 2 / ahead 1); concurrency now rests on the box load gate only.
+
 - [x] @codex-328aq 12-07 **Dan/Eleri rebuild survives swap clearing** — `cs/328-enhancement-swap-clear`: RAM/PSI guards, retryable capacity pauses and recovery tests; landing/restart still pending.
 
 - [x] @claude-ara-gaps 08-06 **ara_lb_for_eng: the 12 audio gaps inside seeds 1–300 are filled** — 32 clips, $0.013, 0 deletions. Whole shipped zone (rounds 1–638, 14,231 items) now delivers; rounds 500–519 went 450/452 → 452/452. Also fixed `/regenerate-phrase` storing an unprefixed `voice_id` (`9f3dbea1`, deployed to watson-1). Open for a human ear: whisper reads Lebanese `رح يلتقي` in the Layla voice at CER 0.3–0.7 — on audio live since May, not on anything this run made. → `docs/ara-lb-seed-1-300-gap-fill-2026-08-06.md`
