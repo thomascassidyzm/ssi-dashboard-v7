@@ -123,6 +123,8 @@ function pickCast(cast, key, gender) {
  * @param {{roles:object[], voices?:object[]}|null} cast  voice_language_roles (+ voices) rows; null = cast not loaded
  */
 function resolveVoice(slot = {}, cast = null) {
+  // The render door checks the stored bookend role as well as the route's known-slot resolution.
+  slot = { ...slot, role: require('./listening-bookend-roles.cjs').knownSlotForBookend(slot.role) }
   const res = resolveVoiceUnguarded(slot, cast)
   // Tom 2026-10-13: a Welsh course never speaks in a Tom clone, whatever the rules below would say.
   if (res.status === 'voice' && isWelshCourse(slot.course) && isTomCloneVoice(res.voiceId)) {

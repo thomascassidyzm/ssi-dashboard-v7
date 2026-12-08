@@ -23,6 +23,9 @@
  *
  *   SHARED AUDIO (job #464): --role welcome (the course welcome; --text may be left out, the course's welcome script is said),
  *        --role encouragement | instruction [--sequence N] (shared by every course of that known language, in its presentation voice).
+ *        --role bookend_listen_intro | bookend_listen_outro --text T (one per course and role, in its known voice;
+ *        existing role is reused, --replace names a re-record). Standard English lines: "Now just listen for a while" /
+ *        "Now start talking in the gaps again". The existing per-language recording and approval guards apply.
  *
  *   node tools/audio/render.cjs --course ita_for_eng --role target1 \
  *        --text "ha detto qualcos'altro?" --purpose "kai: seed 376 fix" [--voice <id>] [--lang ita] [--dry-run]

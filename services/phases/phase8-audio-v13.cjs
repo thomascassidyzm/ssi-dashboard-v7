@@ -5711,6 +5711,13 @@ function sharedAudioDeps() {
       if (error) throw new Error(`courses unreadable: ${error.message}`)
       return welcomeScriptFor(course)
     },
+    courseBookend: async (courseCode, role) => {
+      const { data, error } = await supabase.from('course_audio').select('id, s3_key, voice_id, duration_ms, text')
+        .eq('course_code', courseCode).eq('role', role).not('s3_key', 'like', 'pending/%').limit(1)
+      if (error) throw new Error(`course_audio unreadable (${role}): ${error.message}`)
+      const row = (data || [])[0]
+      return row && row.s3_key ? { audioId: row.id, s3Key: row.s3_key, voiceId: row.voice_id, durationMs: row.duration_ms, text: row.text } : null
+    },
     courseWelcome: async (courseCode) => {
       const { data, error } = await supabase.from('course_audio').select('id, s3_key, voice_id, duration_ms')
         .eq('course_code', courseCode).eq('role', 'welcome').not('s3_key', 'like', 'pending/%').limit(1)

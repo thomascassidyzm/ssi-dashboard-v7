@@ -40,6 +40,7 @@ const pronunciation = require('./pronunciation-overrides.cjs')
 const { sameVoice } = require('./resolve-voice.cjs')
 const genderPrep = require('./render-gender-prep.cjs')
 const textCheck = require('./render-text-mismatch.cjs')
+const { LISTENING_BOOKEND_ROLES, isListeningBookend, knownSlotForBookend } = require('./listening-bookend-roles.cjs')
 
 const REQUIRED = ['courseCode', 'role', 'purpose', 'requestedBy']
 
@@ -47,18 +48,20 @@ const REQUIRED = ['courseCode', 'role', 'purpose', 'requestedBy']
  * SHARED AUDIO (job #464, Kai; Tom's Watson 2026-10-27: one route for audio, r-2026-09-29): the known-language narration
  * that is not a LEGO slot — the course WELCOME, and the guide lines (ENCOURAGEMENT, INSTRUCTION) every course of one known
  * language shares. They take the same chain as a target clip: library first, spend guard, one render, write back.
- *   - spoken in the course's PRESENTATION voice (the known-side narrator; the old welcome-service rule), resolved for that slot;
+ *   - welcome / encouragement / instruction speak in the course's PRESENTATION voice;
+ *   - listening bookends speak in the KNOWN voice, with required text and one course_audio row per (course, role).
+ *     An existing bookend is the answer; a new take must name replaceAudioId. The per-language recording guard applies;
  *   - welcome: one per course, a course_audio row role 'welcome' (what the player reads). Its text defaults to the course's
  *     welcome script (services/shared/welcome-script.cjs). A course that already has a welcome is answered with it — a new
  *     one is a re-record (replaceAudioId), never a second row;
  *   - encouragement / instruction: one per (words, known language) in shared_audio (what the player reads), never per course;
  *     the courseCode only names whose narrator speaks it.
  */
-const SHARED_ROLES = ['welcome', 'encouragement', 'instruction']
+const SHARED_ROLES = ['welcome', 'encouragement', 'instruction', ...LISTENING_BOOKEND_ROLES]
 const LANGUAGE_SHARED_ROLES = ['encouragement', 'instruction']
 const isSharedRole = (role) => SHARED_ROLES.includes(role)
-/** The course slot whose voice a role speaks in: a shared role borrows the presentation narrator's. */
-const voiceSlotFor = (role) => (isSharedRole(role) ? 'presentation' : role)
+/** Bookends borrow the known slot; the other shared roles borrow the presentation narrator. */
+const voiceSlotFor = (role) => isListeningBookend(role) ? knownSlotForBookend(role) : (isSharedRole(role) ? 'presentation' : role)
 
 /** Trial renders may slow a read natively (job #751, Tom 2026-10-12): 0.7-1.0 of the voice's pace. */
 const TRIAL_SPEED_MIN = 0.7, TRIAL_SPEED_MAX = 1.0
@@ -152,6 +155,7 @@ function validate(input) {
   if (out.sequence != null && (out.role !== 'instruction' || !Number.isInteger(out.sequence) || out.sequence < 0)) throw new RenderRequestError('sequence is a non-negative integer, for an instruction only', 400, 'BAD_SEQUENCE')
   if (out.text == null && (out.trial || out.adoptS3Key || out.replaceAudioId)) throw new RenderRequestError('trial, adoptS3Key and replaceAudioId name the words — send text', 400, 'TEXT_REQUIRED')
   if (isSharedRole(out.role) && (out.trial || out.legoId)) throw new RenderRequestError(`a ${out.role} is no LEGO's and no trial's — legoId and trial do not apply`, 400, 'SHARED_ROLE_ALONE')
+  if (isListeningBookend(out.role) && out.podSentenceId) throw new RenderRequestError('a listening bookend uses the course known voice, not a pod speaker — podSentenceId does not apply', 400, 'SHARED_ROLE_ALONE')
   if (LANGUAGE_SHARED_ROLES.includes(out.role) && (out.replaceAudioId || out.adoptS3Key)) throw new RenderRequestError(`a ${out.role} lives in shared_audio — replaceAudioId and adoptS3Key file course_audio rows`, 400, 'SHARED_ROLE_ALONE')
   if (out.adoptS3Key) {
     // ONE-OFF EXCEPTION (r-2026-10-28 deu_at Tamara 732, services/shared/adopt-exception.cjs): a listed trial key, for its
@@ -368,15 +372,22 @@ async function renderClipChain(req, deps) {
 }
 
 /**
- * A WELCOME, ENCOURAGEMENT or INSTRUCTION (job #464, see SHARED_ROLES). The same four steps as renderClip's main path:
+ * A WELCOME, ENCOURAGEMENT, INSTRUCTION or listening bookend (see SHARED_ROLES). The same four steps as renderClip's main path:
  * no intro splice, no drill cut, no LEGO. deps (beyond renderClip's):
  *   welcomeScript(courseCode) → string | null                  the course's welcome words, when the caller sent none
  *   courseWelcome(courseCode) → { audioId, s3Key, voiceId, durationMs } | null   the course's welcome, if it has one
+ *   courseBookend(courseCode, role) → { audioId, s3Key, voiceId, durationMs, text } | null   the course's listening bookend
  *   linkShared({ text, language, role }) → { audioId, s3Key, voiceId, durationMs } | null   the shared_audio row for these words
  *   storeShared({ ...ident, audioBuffer?, s3Key?, sequence }) → { audioId, s3Key, durationMs }   master + S3 (unless s3Key) + shared_audio row
  */
 async function renderShared(req, deps) {
   const echo = () => ({ purpose: req.purpose, requestedBy: req.requestedBy, role: req.role })
+  if (isListeningBookend(req.role)) {
+    if (!deps.courseBookend) throw new RenderRequestError('this service cannot look up course listening bookends', 501, 'NO_BOOKEND_LOOKUP')
+    const has = await deps.courseBookend(req.courseCode, req.role)
+    if (has) return { ok: true, source: 'library', existing: true, ...(req.dryRun ? { dryRun: true } : {}), charsSpent: 0, ...has, ...echo(),
+      note: `${req.courseCode} already has a ${req.role} (${has.audioId}) — a new one is a re-record: send replaceAudioId` }
+  }
   if (req.role === 'welcome') {
     if (!req.text) {
       req.text = deps.welcomeScript ? await deps.welcomeScript(req.courseCode) : null
@@ -391,12 +402,23 @@ async function renderShared(req, deps) {
   if (shared && (!deps.linkShared || !deps.storeShared)) throw new RenderRequestError(`this service cannot file a ${req.role}`, 501, 'NO_SHARED_STORE')
   const r = await deps.resolve({ ...req, role: voiceSlotFor(req.role) })
   const ident = { ...req, language: r.language, voiceId: r.voiceId }
-  const said = req.role === 'welcome' ? { text: req.text } : {}
+  const said = req.role === 'welcome' || isListeningBookend(req.role) ? { text: req.text } : {}
 
   // 1. library first: a guide line is one row per words and language whoever speaks it; a welcome is a clip like any other.
   const findLinked = () => (shared ? deps.linkShared(ident) : deps.link(ident))
   const linked = await findLinked()
   if (linked) return { ok: true, source: 'library', ...(req.dryRun ? { dryRun: true } : {}), charsSpent: 0, ...linked, ...echo(), ...said }
+
+  // Bookends take the same per-language stop as a known clip, with their own role for the existing approval authority.
+  // Keep the older shared roles' behaviour unchanged; no exemption is added to exists-in-language-guard.cjs.
+  if (isListeningBookend(req.role) && deps.clipsInLanguage && existsInLanguage.guardsSlot(req.role)) {
+    const found = await deps.clipsInLanguage({ language: r.language, text: req.text, courseCode: req.courseCode })
+    const refusal = existsInLanguage.existsInLanguageRefusal(found, { voiceId: r.voiceId, courseCode: req.courseCode, role: req.role, language: r.language, text: req.text })
+    if (refusal) {
+      const grant = deps.rerecordGranted ? await deps.rerecordGranted({ courseCode: req.courseCode, role: req.role, approval: req.approval, podLine: false }) : null
+      if (!grant) throw Object.assign(new RenderRequestError(refusal.message, refusal.status, refusal.code), { existing: refusal.existing })
+    }
+  }
 
   // 2 + 3. the door → guard → one provider attempt. slotRole is the shared role itself: the voicing policy governs slots only.
   const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: req.voiceBound, slotRole: req.role, job: req.job, approval: req.approval } }
