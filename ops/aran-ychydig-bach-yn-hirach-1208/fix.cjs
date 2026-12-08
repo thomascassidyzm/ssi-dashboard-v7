@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 'use strict';
 // Aran 8 Dec 2026 (cs #506·AR): North v2 'ychydig bach hirach' -> 'ychydig bach yn hirach', before the 9 Dec launch,
-// matching the taught LEGO 'yn hirach'. English unchanged. Leftover of #919 (ops/am-yn-hirach-919), which did
+// matching the taught 'yn hirach' (S1275L01 'hirach' tiled ' yn hirach', and #5058). English unchanged. Leftover of #919 (ops/am-yn-hirach-919), which did
 // 'am hirach' -> 'am yn hirach' and deliberately left this one. Model: ops/deborah-aran-rulings-1208/rulings.cjs.
 //
 // Rows are FOUND, not listed: every phrase, LEGO (text + components) and seed in Popty's live seeds read is scanned.
 // Phrases go through the edit door as phrase.update (text + tiles); the text-change trigger nulls each Welsh slot,
 // so the old take is an orphan on the voice's computed re-record card. Nothing rendered, no clip deleted.
-// A LEGO or seed match is NOT edited here (it would break its intro): listed in plan.json as a gap for Aran.
+// A LEGO or seed match is NOT edited here (it would null its Welsh clips and break its intro): listed in plan.json
+// as a gap for Aran. Live 8 Dec: LEGO S1276L02 'ychydig bach hirach' and seed 1276 carry it.
 //
 // STOP RULE: `expect` pins the live text, tiles and clip ids read in the same run; anything odd is SKIPPED and listed.
 //
@@ -68,23 +69,15 @@ function scan(seeds) {
   return { phrases, legos, seeds: seedHits };
 }
 
-// New tiles: the tile holding 'hirach' (alone, or inside 'ychydig bach hirach') is split so ' yn hirach' is its own
-// tile on the taught LEGO; the rest of that tile keeps its own link. Must re-tile the new text exactly or the row skips.
-function newTiles(dec, text, taught) {
+// New tiles: the tile that holds the pattern (the phrase's own LEGO S1276L02 'ychydig bach hirach') keeps its link and
+// takes the 'yn' inside it, exactly as #5058 S1276L02B01 is stored live ('S1276L02: ychydig bach yn hirach'). Splitting
+// a separate ' yn hirach' tile onto S1275L01 would cut these basket phrases off the LEGO they practise. Must re-tile
+// the new text exactly or the row skips.
+function newTiles(dec, text) {
   if (!dec.length) return { tiles: null };
-  const i = dec.findIndex((d) => /hirach/i.test(d.target || ''));
-  if (i < 0) return { error: 'no tile holds hirach' };
-  const d = dec[i];
-  const m = /^(.*?)([\s ]*)(hirach)(.*)$/isu.exec(d.target);
-  const head = m[1], sp = m[2] || ' ', tail = m[4];
-  if (tail.trim()) return { error: `tile '${d.target}' carries words after hirach` };
-  const out = [];
-  for (let k = 0; k < dec.length; k++) {
-    if (k !== i) { out.push(dec[k]); continue; }
-    if (d.legoId === taught.lego_id) { out.push({ ...d, target: `${head}${sp}yn hirach${tail}` }); continue; }
-    if (head.trim()) out.push({ ...d, target: head });
-    out.push({ known: taught.known_text, legoId: taught.lego_id, target: `${head.trim() || k ? sp : ''}yn hirach${tail}`, isGhost: false });
-  }
+  const hit = dec.map((d, k) => (RX.test(d.target || '') ? k : -1)).filter((k) => k >= 0);
+  if (hit.length !== 1) return { error: `${hit.length} tiles hold the pattern` };
+  const out = dec.map((d, k) => (k === hit[0] ? { ...d, target: swap(d.target) } : d));
   if (out.map((t) => t.target).join('') !== text) return { error: `tiles '${out.map((t) => t.target).join('|')}' do not spell the new text` };
   return { tiles: out };
 }
@@ -159,9 +152,9 @@ function newTiles(dec, text, taught) {
   const proof = await getJson(`${BASE}/api/production/${C}/phrase-proof`);
   const nOf = new Map(proof.phrases.map((p) => [`${C}:${p.id}`, p]));
   const allLegos = seeds.flatMap((s) => s.legos || []);
-  const taughtAll = allLegos.filter((l) => /^\s*yn hirach\s*$/i.test(l.target_text || ''));
-  const taught = taughtAll.find((l) => l.is_new) || taughtAll[0];
-  if (!taught) throw new Error(`no taught LEGO 'yn hirach' in North; LEGOs with hirach: ${JSON.stringify(allLegos.filter((l) => /hirach/i.test(l.target_text || '')).map((l) => [l.lego_id, l.target_text, l.known_text, l.is_new]))}`);
+  // There is no 'yn hirach' LEGO in North: 'yn hirach' is taught as S1275L01 'hirach' tiled ' yn hirach' (#5053-#5056).
+  const taughtAll = allLegos.filter((l) => /^\s*hirach\s*$/i.test(l.target_text || ''));
+  const taught = taughtAll[0] || {};
 
   const hits = scan(seeds);
   const rows = [], skipped = [], ops = [], before = {}, findings = [];
@@ -172,7 +165,7 @@ function newTiles(dec, text, taught) {
     if (HELD.some((h) => h.test(p.id))) { skipped.push({ ...base, why: 'held by #485·AR for Aran' }); continue; }
     if (pr && pr.flagged) { skipped.push({ ...base, why: `open proof flag: ${pr.note || ''}` }); continue; }
     const nt = swap(p.target_text);
-    const t = newTiles(p.decomposition || [], nt, taught);
+    const t = newTiles(p.decomposition || [], nt);
     if (t.error) { skipped.push({ ...base, why: t.error }); continue; }
     before[p.id] = tiles(p);
     const set = { target_text: nt };
