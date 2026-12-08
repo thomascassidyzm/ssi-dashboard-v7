@@ -79,52 +79,14 @@ function readBoxGate({ now = Date.now(), env = process.env } = {}) {
   return _gateInflight;
 }
 
-/**
- * ALLOWANCE PACING (cs #794·AR link C, Tom's brief: "it paces itself to kai-gmail's weekly allowance").
- * Builds bill the first account (claude-config FIRST_EMAIL, Kai's). Compare its weekly percent used with its
- * pro-rata share of the week (weeklyShare), with PACE_SLACK_PCT points either side:
- *   behind (used < share − slack) → the box gate's number, unchanged
- *   on pace (within ± slack)      → min(box, 2)
- *   ahead (used > share + slack)  → 1
- *   unreadable                    → the box number
- * Never 0: pace alone never pauses the builds, it only thins them. Pure; build-lanes applies it.
- */
-function allowanceCap(box, usage, { now = Date.now() } = {}) {
-  const cc = require('../../shared/claude-config.cjs');
-  const g = usage ? usage[cc.FIRST_EMAIL] : null;
-  const pct = cc.weeklyPct(g);
-  const share = cc.weeklyShare(g, now);
-  const reset = g && g.weekly_all_resets_at ? g.weekly_all_resets_at : null;
-  const base = { account: cc.FIRST_EMAIL, used_pct: pct, share_pct: share === null ? null : Math.round(share * 10) / 10, left_pct: pct === null ? null : Math.max(0, 100 - pct), resets_at: reset, slack: cc.PACE_SLACK_PCT, box };
-  if (pct === null || share === null) return { ...base, pace: 'unknown', lanes: box };
-  if (pct < share - cc.PACE_SLACK_PCT) return { ...base, pace: 'behind', lanes: box };
-  if (pct <= share + cc.PACE_SLACK_PCT) return { ...base, pace: 'on pace', lanes: Math.max(1, Math.min(box, 2)) };
-  return { ...base, pace: 'ahead', lanes: 1 };
-}
-
-let _allowance = null;
-
-/** The allowance reading, read fresh each call (a small local file). Never throws. */
-function readAllowance(box, now = Date.now()) {
-  let usage = null;
-  try { usage = require('../../shared/claude-config.cjs').readUsage(); } catch { usage = null; }
-  _allowance = { ...allowanceCap(box, usage, { now }), at: new Date(now).toISOString() };
-  return _allowance;
-}
-
-function lastAllowance() { return _allowance; }
-
-/** Live lane count: follows the load gate, capped by Kai's weekly allowance pace. Never below 1. */
+/** Live lane count: follows the load gate. */
 async function currentMaxBuilds(env = process.env) {
-  const box = lanesFor(await readBoxGate({ env }), env);
-  if (env.BUILD_ALLOWANCE_PACING === '0') return box;
-  return readAllowance(box).lanes;
+  return lanesFor(await readBoxGate({ env }), env);
 }
 
 /** Last known lane count without waiting (status displays); floor until the gate has been read once. */
 function lastMaxBuilds(env = process.env) {
-  const box = lanesFor(_gate, env);
-  return _allowance && env.BUILD_ALLOWANCE_PACING !== '0' ? Math.min(box, _allowance.lanes) : box;
+  return lanesFor(_gate, env);
 }
 
 function lastBoxGate() { return _gate; }
@@ -173,4 +135,4 @@ function describeQueued({ courseCode, position, lanesHeld, max }) {
   return `${courseCode} is queued (place ${position}): ${lanesHeld} of ${max} build lanes are in use. It starts by itself when a lane frees.`;
 }
 
-module.exports = { DEFAULT_MAX_CONCURRENT_BUILDS, DEFAULT_MAX_CONCURRENT_BUILDS_GREEN, maxConcurrentBuilds, lanesFor, readBoxGate, currentMaxBuilds, lastMaxBuilds, lastBoxGate, allowanceCap, readAllowance, lastAllowance, holdsLane, queueOrder, laneDecision, toPromote, describeQueued };
+module.exports = { DEFAULT_MAX_CONCURRENT_BUILDS, DEFAULT_MAX_CONCURRENT_BUILDS_GREEN, maxConcurrentBuilds, lanesFor, readBoxGate, currentMaxBuilds, lastMaxBuilds, lastBoxGate, holdsLane, queueOrder, laneDecision, toPromote, describeQueued };

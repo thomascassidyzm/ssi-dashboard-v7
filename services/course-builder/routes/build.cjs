@@ -18,7 +18,7 @@ const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
 const { finalizeJob, isProcessAlive, ownsPid, liveBuildersByJobId, builderGone, killProcessTree } = require('../lib/build-job-runtime.cjs');
 const { cancelScheduledResumes } = require('../lib/build-manager.cjs');
 const { alternativeAccount } = require('../../shared/claude-config.cjs');
-const { currentMaxBuilds, lanesFor, lastBoxGate, readAllowance, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
+const { currentMaxBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
 const { phraseHolds } = require('../lib/phrase-holds.cjs');
 const supervisor = require('../lib/build-supervisor.cjs');
 
@@ -177,26 +177,6 @@ module.exports = function (ctx) {
   router.get('/build/status/:courseCode', async (req, res) => {
     try {
       res.json(await getBuildStatus(ctx, req.params.courseCode));
-    } catch (err) {
-      res.status(500).json({ ok: false, error: err.message });
-    }
-  });
-
-  // GET /build/supervisor — read-only, for the Activity page's Held stage and allowance line (cs #794·AR link C).
-  // build_jobs has RLS on and no anon policy, so the page cannot read it with the anon key; this route reads it
-  // with the service key and returns only what the page shows: recent build-team rows (newest first) and the
-  // allowance pacing reading that currentMaxBuilds() applies.
-  router.get('/build/supervisor', async (req, res) => {
-    try {
-      const { data, error } = await ctx.supabase
-        .from('build_jobs')
-        .select('course_code, status, seeds_completed, total_seeds, completed_at, created_at, metadata')
-        .eq('pass', 'build-team')
-        .order('created_at', { ascending: false })
-        .limit(200);
-      if (error) throw error;
-      const rows = (data || []).map((r) => ({ ...r, metadata: { auto_resume: r.metadata?.auto_resume || null, seeds_at_stop: r.metadata?.seeds_at_stop ?? null } }));
-      res.json({ ok: true, rows, allowance: readAllowance(lanesFor(lastBoxGate())) });
     } catch (err) {
       res.status(500).json({ ok: false, error: err.message });
     }
