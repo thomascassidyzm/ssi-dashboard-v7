@@ -1,0 +1,114 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "64839784-383d-4f3d-b916-4ea255c31747",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1498L04U06"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1498L04U06",
+    "seed_number": 1498,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "he’s standing inside the bus over there",
+    "target_text": "mae o’n sefyll o fewn y bws draw acw",
+    "known_audio_id": "103c4a66-ec4a-4c40-8673-07d493d4c38f",
+    "target1_audio_id": "2b1dee39-5e98-411d-84dd-520557bb838f",
+    "target2_audio_id": "8dc778ef-0007-4996-bb91-9dd1e3680026",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1498L04U06",
+    "seed_number": 1498,
+    "lego_index": 4,
+    "position": 10,
+    "known_text": "he’s standing inside the bus over there",
+    "target_text": "mae o’n sefyll o fewn y bws draw acw",
+    "word_count": 36,
+    "lego_count": 7,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use",
+     "pipeline": "v2",
+     "scored_at": "2026-10-08T14:55:48.985Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-10-08T14:55:49.040Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "103c4a66-ec4a-4c40-8673-07d493d4c38f",
+    "target1_audio_id": "2b1dee39-5e98-411d-84dd-520557bb838f",
+    "target2_audio_id": "8dc778ef-0007-4996-bb91-9dd1e3680026",
+    "qa_checked": null,
+    "target1_duration_ms": 3545,
+    "target2_duration_ms": 3144,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "he’s standing",
+      "legoId": "S0280L01",
+      "target": "mae o’n sefyll",
+      "isGhost": false
+     },
+     {
+      "known": "inside",
+      "legoId": "S0280L04",
+      "target": " o fewn",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " y",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " bws",
+      "isGhost": true
+     },
+     {
+      "known": "over there",
+      "legoId": "S0280L03",
+      "target": " draw acw",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2186,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  }
+ ],
+ "undo_file": "2026-12-08T14-58-26-038Z-64839784-383d-4f3d-b916-4ea255c31747.json"
+}
