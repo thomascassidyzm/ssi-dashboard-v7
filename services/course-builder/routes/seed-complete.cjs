@@ -2208,6 +2208,26 @@ module.exports = function seedCompleteRoutes(ctx) {
         if (allPhraseRows.length > 0) {
           allPhraseRows.forEach(r => { r.last_edit_event_id = eventId; });
           writtenPositions.set(lego.idx, new Set(allPhraseRows.map(r => r.position)));
+          // REPLACE MODE, ID CLEARANCE: the upsert resolves on position, but the pkey is the deterministic id
+          // (makePhraseId: seed/lego/role/role-count). When a rebuild shifts roles — one more component, one fewer
+          // BUILD — an id this submission writes can already sit on an old row at a DIFFERENT position, and the
+          // upsert dies on course_practice_phrases_pkey (link 5c: ita S1 attempt 1). Such a row is this seed's own
+          // superseded row (the prune below would drop it anyway), so it goes first; a borrowed row stays.
+          if (replaceMode) {
+            const newPosById = new Map(allPhraseRows.map(r => [r.id, r.position]));
+            const { data: clash, error: clashErr } = await ctx.supabase
+              .from('course_practice_phrases')
+              .select('id, position, metadata')
+              .in('id', [...newPosById.keys()]);
+            if (clashErr) throw new Error(`Replace id clearance read failed: ${clashErr.message}`);
+            const superseded = (clash || []).filter(r => r.position !== newPosById.get(r.id)
+              && !(r.metadata && r.metadata.source_seed != null && Number(r.metadata.source_seed) !== Number(seed_number)));
+            if (superseded.length) {
+              const { error: clrErr } = await ctx.supabase.from('course_practice_phrases').delete().in('id', superseded.map(r => r.id));
+              if (clrErr) throw new Error(`Replace id clearance failed: ${clrErr.message}`);
+              console.log(`    ${legoId}: replace cleared ${superseded.length} superseded row(s) holding ids this rebuild writes`);
+            }
+          }
           const { error: phraseError } = await ctx.supabase
             .from('course_practice_phrases')
             .upsert(allPhraseRows, { onConflict: 'course_code,seed_number,lego_index,position' });

@@ -26,7 +26,7 @@ const { getLanguageName, getKnownLang } = require('./language-config.cjs')
 const { phraseFloor } = require('./phrase-structure.cjs')
 
 const STAGE_VERSION = { translate: 1, decompose: 1 }
-const PROMPT_VERSION = { translate: 't1', decompose: 'd3' }
+const PROMPT_VERSION = { translate: 't1', decompose: 'd4' }
 const API = process.env.COURSE_BUILDER_URL || 'http://localhost:3471/api'
 const IDENTITY = { 'x-agent-id': 'course-pipeline', 'x-agent-role': 'checker', 'content-type': 'application/json' }
 const MAX_RETRIES = 2
@@ -123,6 +123,7 @@ async function translateSeed(course, seed, english, opts = {}) {
 // words and one-word-swap twins and was refused three times on both shadow courses. The count now reads the validator's own
 // ramp (phrase-structure.cjs phraseFloor): seeds 1-3 write only the distinct phrases their tiny vocabulary allows, never
 // fewer than the floor; seed 4 on keeps 4 BUILD + 5 USE (Tom's floor, 2026-06-16).
+// d4: the prompt carries the opening LEGOs (promptInventory) and names the recombining-BUILD count the gate holds.
 // d3: duplicates ignore punctuation (a BUILD "Can you" + USE "Can you?" refused zho S1 three times); the seed is the last LEGO's USE.
 function phraseCountLine(seedNumber) {
   if (seedNumber > 3) return 'For EACH LEGO write at least 4 BUILD and at least 5 USE phrases ({known, target}):'
@@ -149,6 +150,8 @@ function decomposePrompt(course, seed, inventory, extra, errors) {
     '- known glosses name a producible intention, never a grammar label; no parentheses anywhere.',
     phraseCountLine(seed.seed_number),
     '- BUILD = the new LEGO plus already-introduced LEGOs; may be a fragment but must extend naturally into a full sentence.',
+    `- The API counts it: for every LEGO except LEGO 1 of seed 1, at least ${seed.seed_number > 3 ? 2 : 1} BUILD phrase(s) must add a word from an EARLIER`,
+    '  LEGO (an earlier LEGO of this seed, or the list below) to the new LEGO. A BUILD made only of the new LEGO\'s own words counts as none.',
     '- USE = complete sentences with zero grammar errors in BOTH languages; a little formal is fine, wrong is never fine.',
     '- Phrases use only this seed\'s LEGOs up to that one and the inventory below; whole chunks, never re-conjugated.',
     '- Every phrase contains its LEGO\'s exact target text.',
@@ -209,9 +212,29 @@ function relevantInventory(seed, inventory) {
   })
 }
 
+/**
+ * The course's opening LEGOs (the first OPENING_LEGOS in running order) — always in the prompt, beside the relevant
+ * slice. d4 (link 5c): relevantInventory alone showed S2 "(none — this is the first seed)" when it shared no word with
+ * S1, so no BUILD could combine its LEGOs with anything earlier and the anti-template gate (checkBuildRecombination:
+ * 1 recombining BUILD per LEGO on S1-S3, 2 from S4) refused every LEGO. The opening LEGOs are the course's commonest
+ * stock and change only when the foundation itself is rebuilt — which re-keys the course anyway — so invalidation
+ * stays exact for every other change.
+ */
+const OPENING_LEGOS = 12
+function promptInventory(seed, inventory) {
+  const rel = new Set(relevantInventory(seed, inventory).map((l) => `${l.known_text}\u0000${l.target_text}`))
+  const seen = new Set()
+  return inventory.filter((l, i) => {
+    const k = `${l.known_text}\u0000${l.target_text}`
+    if (seen.has(k) || !(i < OPENING_LEGOS || rel.has(k))) return false
+    seen.add(k)
+    return true
+  })
+}
+
 function decomposeSpec(course, seed, inventory, opts, extra, errors, attempt) {
   const hooks = opts.hooks || {}
-  const inv = relevantInventory(seed, inventory)
+  const inv = promptInventory(seed, inventory)
   return {
     stage: 'decompose', stageVersion: STAGE_VERSION.decompose, promptVersion: PROMPT_VERSION.decompose,
     model: opts.model || 'opus',
@@ -275,5 +298,5 @@ async function buildSeed(course, seed, inventory, opts = {}) {
   return { seed_number: seed.seed_number, status: 'failed', errors, keys, hits, trail }
 }
 
-module.exports = { STAGE_VERSION, PROMPT_VERSION, api, translateSeed, buildSeed, decomposeKey, relevantInventory, tokens,
+module.exports = { STAGE_VERSION, PROMPT_VERSION, api, translateSeed, buildSeed, decomposeKey, relevantInventory, promptInventory, tokens,
   decomposePrompt, translatePrompt, parseJson, sides, fillTarget }
