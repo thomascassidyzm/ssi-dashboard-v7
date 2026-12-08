@@ -17,6 +17,22 @@
 //   node fix.cjs --verify  re-reads live -> verify.json + tiles-after.json; exit 2 on any mismatch
 //   node fix.cjs --scan    read-only: every 'hirach' phrase/LEGO/seed in North with its running n and tiles -> scan.json
 //   node fix.cjs --cards   reads the North Welsh voices' computed re-record cards -> cards.json (read-only)
+//
+// --taught (cs #544·AR, Aran Y 12-08: "change LEGO S1276L02 and seed 1276 too, so the taught form matches"):
+//   node fix.cjs --taught            dry run (previewTiles) -> taught-plan.json, taught-dryrun.json
+//   node fix.cjs --taught --apply    -> taught-applied.json
+//   node fix.cjs --taught --verify   -> taught-verify.json; exit 2 on any mismatch
+//   node fix.cjs --taught --cards    -> taught-cards.json (LEGO, seed, component, intro lines on the North cards)
+// Ops, each with `expect` on the live text, components and clip ids:
+//   lego.update S1276L02  'ychydig bach hirach' -> 'ychydig bach yn hirach'; components 'ychydig bach' + 'yn hirach'
+//     (English 'a little' + 'longer' unchanged). The split mirrors how North teaches it: S1275L01 'hirach' is tiled
+//     ' yn hirach' (#5053-#5056) and S1563L02 keeps the particle in its second component ('’n hirach' | 'any longer').
+//   seed.update 1276      '... am ychydig bach hirach' -> '... am ychydig bach yn hirach' (English unchanged)
+//   phrase.update S1276L02C02 (the component row, which mirrors components[1]) 'hirach' -> 'yn hirach', its one
+//     S1275L01 tile following (S1275L01 is tiled 'yn hirach' wherever the particle is spoken, #5053).
+// The LEGO intro: presentation_audio_id is empty on S1276L02, and the Introductions card line on Aran's English booth
+// (#587) is computed from target_text (intro-sentence-lines.cjs introTextOf), so it follows the edit with no write.
+// The database triggers null the Welsh slots of the LEGO, seed and component on a text change; known clips stay.
 const fs = require('fs');
 const path = require('path');
 
@@ -26,6 +42,7 @@ const C = 'cym_nv2_for_eng';
 const S = 'cym_sv2_for_eng';
 const OUT = path.dirname(__filename);
 const mode = ['--apply', '--verify', '--cards', '--scan'].find((a) => process.argv.includes(a)) || 'dry';
+const TAUGHT = process.argv.includes('--taught');
 // Held by #485·AR for Aran: never touched here.
 const HELD = [/^cym_nv2_for_eng:S1151L02/];
 const VOICES = ['human_catrinlliar_cym_n', 'human_aran_cym_n'];
@@ -87,7 +104,118 @@ function newTiles(dec, text) {
   return { tiles: out };
 }
 
+const LEGO = 'S1276L02', SEED = 1276, COMP = `${C}:S1276L02C02`;
+const OLD = { lego: 'ychydig bach hirach', comps: [{ known: 'a little', target: 'ychydig bach' }, { known: 'longer', target: 'hirach' }], comp: 'hirach' };
+const NEW = { lego: 'ychydig bach yn hirach', comps: [{ known: 'a little', target: 'ychydig bach' }, { known: 'longer', target: 'yn hirach' }], comp: 'yn hirach' };
+const slots = (r) => ({ ...audio(r), presentation: r.presentation_audio_id || null });
+const fold = (t) => String(t || '').replace(/[’‘]/g, "'").replace(/[^\p{L}' ]/gu, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
+
+async function taught() {
+  const tag = (n) => `taught-${n}`;
+  if (mode === '--cards') {
+    const plan = JSON.parse(fs.readFileSync(`${OUT}/${C}.${tag('plan')}.json`, 'utf8'));
+    const ids = [plan.lego.row_id, LEGO, `seed:${SEED}`, String(SEED), 'S1276L02C02'].filter(Boolean);
+    const cards = {};
+    for (const v of [...VOICES, 'human_aran_eng']) {
+      let r; try { r = await getJson(`${BASE}/api/recording/voice/${v}/rerecord`); } catch (e) { cards[v] = { error: e.message }; continue; }
+      const items = (r.items || []).filter((i) => { const j = JSON.stringify(i); return ids.some((w) => j.includes(w)) || /ychydig bach (yn )?hirach|aros yma am/i.test(`${i.oldText || ''} ${i.text || ''}`); });
+      cards[v] = { total: r.total, fresh: r.fresh, ours: items.length, items };
+    }
+    write(tag('cards'), { at: new Date().toISOString(), cards });
+    for (const [v, c] of Object.entries(cards)) console.log(v, c.error || `card total ${c.total} fresh ${c.fresh} ours ${c.ours}`, (c.items || []).map((i) => `${i.kind || i.role || ''}:${i.text || ''}`).join(' | '));
+    return;
+  }
+  const seeds = await seedsOf(C);
+  const seed = seeds.find((s) => s.seed_number === SEED);
+  const lego = (seed && seed.legos || []).find((l) => l.lego_id === LEGO);
+  const comp = lego && (lego.basket_phrases || []).find((p) => p.id === COMP);
+  if (!seed || !lego || !comp) throw new Error(`missing: seed ${!!seed} lego ${!!lego} component ${!!comp}`);
+  const own = (p) => (p.decomposition || []).filter((d) => d.legoId === LEGO);
+  const practising = seeds.flatMap((s) => (s.legos || []).flatMap((l) => l.basket_phrases || [])).filter((p) => own(p).length);
+
+  if (mode === '--verify') {
+    const plan = JSON.parse(fs.readFileSync(`${OUT}/${C}.${tag('plan')}.json`, 'utf8'));
+    const bad = [];
+    const L = slots(lego), Sd = audio(seed), P = audio(comp);
+    if (lego.target_text !== NEW.lego) bad.push(`LEGO target '${lego.target_text}'`);
+    if (lego.known_text !== plan.lego.known) bad.push(`LEGO known '${lego.known_text}'`);
+    if (JSON.stringify(lego.components) !== JSON.stringify(NEW.comps)) bad.push(`LEGO components ${JSON.stringify(lego.components)}`);
+    if (L.known !== plan.lego.slots.known) bad.push('LEGO known clip moved');
+    for (const k of ['target1', 'target2']) if (L[k]) bad.push(`LEGO ${k} still has a clip`);
+    if (seed.target_text !== plan.seed.newTarget) bad.push(`seed target '${seed.target_text}'`);
+    if (seed.known_text !== plan.seed.known) bad.push(`seed known '${seed.known_text}'`);
+    if (Sd.known !== plan.seed.slots.known) bad.push('seed known clip moved');
+    for (const k of ['target1', 'target2']) if (Sd[k]) bad.push(`seed ${k} still has a clip`);
+    if (comp.target_text !== NEW.comp || comp.known_text !== plan.component.known) bad.push(`component '${comp.target_text}' | '${comp.known_text}'`);
+    if ((comp.decomposition || []).map((d) => d.target).join('') !== comp.target_text) bad.push('component tiles do not spell it');
+    for (const k of ['target1', 'target2']) if (P[k]) bad.push(`component ${k} still has a clip`);
+    const tilesAfter = {};
+    for (const p of practising) {
+      const t = (p.decomposition || []).map((d) => d.target).join('');
+      tilesAfter[p.id] = tiles(p);
+      if (t !== p.target_text) bad.push(`${p.id} tiles '${t}' do not spell '${p.target_text}'`);
+      if (own(p).some((d) => fold(d.target) !== fold(NEW.lego))) bad.push(`${p.id} LEGO tile '${own(p).map((d) => d.target).join('|')}'`);
+    }
+    const left = [];
+    for (const s of seeds) {
+      if (WIDE.test(s.target_text || '')) left.push(`seed ${s.seed_number}`);
+      for (const l of s.legos || []) {
+        if (WIDE.test(legoFields(l))) left.push(`lego ${l.lego_id}`);
+        for (const p of l.basket_phrases || []) if (WIDE.test(p.target_text || '') || WIDE.test(JSON.stringify(p.decomposition || []))) left.push(p.id);
+      }
+    }
+    for (const x of left) bad.push(`still 'bach hirach': ${x}`);
+    const out = { at: new Date().toISOString(), lego: { target: lego.target_text, known: lego.known_text, components: lego.components, slotsBefore: plan.lego.slots, slotsAfter: L },
+      seed: { target: seed.target_text, known: seed.known_text, slotsBefore: plan.seed.slots, slotsAfter: Sd },
+      component: { id: comp.id, target: comp.target_text, known: comp.known_text, tiles: tiles(comp), slotsBefore: plan.component.slots, slotsAfter: P },
+      practising: practising.length, tilesAfter, stillMatching: left, bad };
+    write(tag('verify'), out);
+    console.log(JSON.stringify({ lego: out.lego.target, seed: out.seed.target, component: out.component.target, practising: practising.length, stillMatching: left.length, bad }, null, 1));
+    process.exit(bad.length ? 2 : 0);
+  }
+
+  // Stop rule: the live rows must be exactly what Aran's Y was given.
+  const odd = [];
+  if (lego.target_text !== OLD.lego) odd.push(`LEGO target '${lego.target_text}'`);
+  if (JSON.stringify(lego.components) !== JSON.stringify(OLD.comps)) odd.push(`LEGO components ${JSON.stringify(lego.components)}`);
+  if (!RX.test(seed.target_text || '')) odd.push(`seed '${seed.target_text}'`);
+  if (comp.target_text !== OLD.comp || (comp.decomposition || []).length !== 1 || comp.decomposition[0].legoId !== 'S1275L01') odd.push(`component '${comp.target_text}' ${JSON.stringify(comp.decomposition)}`);
+  if (odd.length) throw new Error(`STOP, live is not as briefed: ${odd.join('; ')}`);
+  const newSeed = swap(seed.target_text);
+  // Any phrase that holds the seed sentence (its words after the opening 'na,') — would need the same change.
+  const seedCore = fold(seed.target_text.replace(/^na,\s*/i, ''));
+  const holdsSeed = seeds.flatMap((s) => (s.legos || []).flatMap((l) => l.basket_phrases || [])).filter((p) => fold(p.target_text).includes(seedCore) || fold(p.target_text).includes(fold(newSeed.replace(/^na,\s*/i, '')))).map((p) => ({ id: p.id, target: p.target_text }));
+  const compTiles = [{ ...comp.decomposition[0], target: NEW.comp }];
+  const ops = [
+    { op: 'lego.update', lego_id: LEGO, set: { target_text: NEW.lego, components: NEW.comps },
+      expect: { target_text: lego.target_text, known_text: lego.known_text, components: lego.components,
+        known_audio_id: lego.known_audio_id, target1_audio_id: lego.target1_audio_id, target2_audio_id: lego.target2_audio_id, presentation_audio_id: lego.presentation_audio_id } },
+    { op: 'seed.update', seed_number: SEED, set: { target_text: newSeed },
+      expect: { target_text: seed.target_text, known_text: seed.known_text, known_audio_id: seed.known_audio_id, target1_audio_id: seed.target1_audio_id, target2_audio_id: seed.target2_audio_id } },
+    { op: 'phrase.update', phrase_id: COMP, set: { target_text: NEW.comp, decomposition: compTiles },
+      expect: { target_text: comp.target_text, known_text: comp.known_text, decomposition: comp.decomposition,
+        known_audio_id: comp.known_audio_id, target1_audio_id: comp.target1_audio_id, target2_audio_id: comp.target2_audio_id } },
+  ];
+  const plan = { at: new Date().toISOString(),
+    lego: { id: LEGO, row_id: lego.id, target: lego.target_text, newTarget: NEW.lego, known: lego.known_text, components: lego.components, newComponents: NEW.comps, slots: slots(lego), hand: lego.hand_edited_by || null },
+    seed: { n: SEED, target: seed.target_text, newTarget: newSeed, known: seed.known_text, slots: audio(seed) },
+    component: { id: COMP, target: comp.target_text, newTarget: NEW.comp, known: comp.known_text, tiles: tiles(comp), newTiles: compTiles, slots: audio(comp) },
+    practising: practising.map((p) => ({ id: p.id, target: p.target_text, legoTiles: own(p).map((d) => d.target) })),
+    holdsSeed, ops };
+  write(tag('plan'), plan);
+  const r = await post({ ops, apply: mode === '--apply', previewTiles: true });
+  write(tag(mode === '--apply' ? 'applied' : 'dryrun'), r);
+  console.log(JSON.stringify({ ok: r.ok, error: r.error, applied: r.applied, event_id: r.event_id, undo_file: r.undo_file, holdsSeed, practising: practising.length }, null, 1));
+  for (const x of r.results || []) {
+    const a = x.after || {}, b = x.before || {};
+    console.log(x.op, b.lego_id || b.seed_number || b.id || '', x.skipped ? 'skipped' : '', JSON.stringify(b.target_text), '->', JSON.stringify(a.target_text),
+      ['known_audio_id', 'target1_audio_id', 'target2_audio_id', 'presentation_audio_id'].filter((k) => k in b || k in a).map((k) => `${k.split('_')[0]}:${b[k] ? 'clip' : '-'}=>${a[k] ? (a[k] === b[k] ? 'same' : 'NEW') : '-'}`).join(' '),
+      x.op === 'tiles.refresh' ? JSON.stringify(x).slice(0, 400) : '');
+  }
+}
+
 (async () => {
+  if (TAUGHT) return taught();
   if (mode === '--cards') {
     const plan = JSON.parse(fs.readFileSync(`${OUT}/${C}.plan.json`, 'utf8'));
     const want = new Set(plan.rows.map((r) => r.id.split(':')[1]));
