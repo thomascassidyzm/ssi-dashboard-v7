@@ -1,0 +1,102 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1189L01U04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "yes, that’s",
+      "legoId": "S1189L01",
+      "target": "ia, mae hynna’n",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "a good idea",
+      "legoId": "S0310L01",
+      "target": " syniad da",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "can I ask",
+      "legoId": "S1119L01",
+      "target": " ga i ofyn",
+      "isGhost": false
+     },
+     {
+      "known": "why",
+      "legoId": "S0282L01",
+      "target": " pam",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "decomposition": [
+     {
+      "known": "yes, that’s",
+      "legoId": "S1189L01",
+      "target": "ia, mae hynna’n",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "a good idea",
+      "legoId": "S0310L01",
+      "target": " syniad da",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ga",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " i",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ofyn",
+      "isGhost": true
+     },
+     {
+      "known": "why",
+      "legoId": "S0282L01",
+      "target": " pam",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ]
+   }
+  }
+ ]
+}

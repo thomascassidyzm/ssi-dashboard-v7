@@ -96,7 +96,7 @@ class EditOpError extends Error {
 const OP_HELP = {
   'seed.update':   { key: 'seed_number', set: UPDATABLE.course_seeds },
   'lego.update':   { key: 'lego_id (S0001L02) or id (uuid)', set: UPDATABLE.course_legos,
-                     tiles: 'when known_text or target_text changes, every phrase tile in the course naming this slot is recomputed in the same transaction (results[] op "tiles.refresh"; the undo restores them). Same for lego.insert and lego.delete. A DRY RUN SKIPS the refresh (tiles.refresh skipped:true) unless the body carries "previewTiles": true; an apply always refreshes.' },
+                     tiles: 'when target_text changes, every phrase tile in the course naming this slot is recomputed in the same transaction (results[] op "tiles.refresh"; the undo restores them). When ONLY known_text changes, nothing is re-tiled: the English gloss on blocks naming this slot is updated (op "tiles.gloss"). Same for lego.insert and lego.delete. A DRY RUN SKIPS the refresh (tiles.refresh skipped:true) unless the body carries "previewTiles": true; an apply always refreshes.' },
   'phrase.update': { key: 'phrase_id', set: UPDATABLE.course_practice_phrases },
   'phrase.insert': { row: 'full course_practice_phrases row; id must start "<course>:"',
                      copy_of: 'optional {course, id}: a verbatim copy of that course\'s phrase; may carry its empty side, refused unless seed_number/lego_index/role/texts match it' },
@@ -484,6 +484,8 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
   // Tiles follow the LEGO (cs #937): slots whose LEGO this batch changed (text edit, delete, insert),
   // and phrases whose decomposition the batch set itself or deleted (never second-guessed).
   const changedSlots = new Set();
+  const retiled = new Set();
+  const glossSlots = new Map(); // slot -> {from, to}: English-only LEGO edits (gloss refresh, no re-tile)
   const twinChecks = []; // cs #273: phrases to judge for question twins once every op of the batch has run
   const decompositionDecided = new Set();
   let committed = false;
@@ -668,8 +670,15 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
       const row = after || before;
       if (plan.table === 'course_legos') {
         const slot = row.lego_id || legoIdOf(row.seed_number, row.lego_index);
-        const textMoved = !before || !after || !same(before.target_text, after.target_text) || !same(before.known_text, after.known_text);
-        if (textMoved) changedSlots.add(slot);
+        // WELSH TILES FOLLOW THE WELSH (job #298·AQ, event 70a926b2): tiling segments and links a phrase by TARGET
+        // text only; known_text is never matched, only copied into each block's `known` gloss (phrase-decomposer
+        // decompose()). So an English-only LEGO edit (Deborah's comma "yes that's" -> "yes, that's") must NOT
+        // re-tile: a from-scratch recompute re-resolved 10 of 34 North phrases with today's decomposer and lost a
+        // correct link (S1189L01U04 "ga i ofyn" -> S1119L01). An insert, delete or Welsh change re-tiles fully;
+        // an English-only change only rewrites the gloss on the blocks that name this slot.
+        const targetMoved = !before || !after || !same(before.target_text, after.target_text);
+        if (targetMoved) changedSlots.add(slot);
+        else if (!same(before.known_text, after.known_text)) glossSlots.set(slot, { from: before.known_text, to: after.known_text });
       }
       if (plan.table === 'course_practice_phrases' && (!after || (plan.set && 'decomposition' in plan.set))) decompositionDecided.add(row.id);
       if (row.seed_number) touched.seed_numbers.add(row.seed_number);
@@ -707,12 +716,30 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
       const r = await decompositionRefresh.refreshTilesForSlots(client, courseCode, [...changedSlots],
         { skipPhraseIds: decompositionDecided, eventId: evId });
       for (const w of r.rewritten) {
-        touched.phrase_ids.add(w.id);
+        touched.phrase_ids.add(w.id); retiled.add(w.id);
         undo.unshift({ op: 'phrase.update', phrase_id: w.id, set: { decomposition: w.before, decomposition_course_version: w.beforeVersion } });
       }
       results.push({ index: null, op: 'tiles.refresh', key: { lego_ids: [...changedSlots] }, considered: r.considered,
         rewritten: r.rewritten.map(w => ({ phrase_id: w.id, before: w.before, after: w.after })),
         needs_a_person: r.unlocatable, changed: r.rewritten.length > 0 });
+    }
+
+    // English-only LEGO edits: the gloss on each block naming the slot follows the new English; Welsh segments and
+    // links stay exactly as stored. Same dry-run gate as the re-tile above. A phrase this batch already re-tiled
+    // or set explicitly is left alone (its tiles were just computed with the current English).
+    for (const s of changedSlots) glossSlots.delete(s);
+    if (glossSlots.size && !apply && !previewTiles) {
+      results.push({ index: null, op: 'tiles.gloss', key: { lego_ids: [...glossSlots.keys()] }, skipped: true,
+        note: 'dry run: gloss refresh not previewed; send "previewTiles": true to preview it. An apply always refreshes.', changed: false });
+    } else if (glossSlots.size) {
+      const skip = new Set([...decompositionDecided, ...retiled]);
+      const r = await decompositionRefresh.refreshGlossesForSlots(client, courseCode, glossSlots, { skipPhraseIds: skip, eventId: evId });
+      for (const w of r.rewritten) {
+        touched.phrase_ids.add(w.id);
+        undo.unshift({ op: 'phrase.update', phrase_id: w.id, set: { decomposition: w.before } });
+      }
+      results.push({ index: null, op: 'tiles.gloss', key: { lego_ids: [...glossSlots.keys()] }, considered: r.considered,
+        rewritten: r.rewritten.map(w => ({ phrase_id: w.id, before: w.before, after: w.after })), changed: r.rewritten.length > 0 });
     }
 
     if (apply) { await client.query('COMMIT'); committed = true; }

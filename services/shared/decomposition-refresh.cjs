@@ -184,4 +184,51 @@ async function refreshTilesForSlots(client, courseCode, slotIds, { skipPhraseIds
   return out;
 }
 
-module.exports = { planRecompute, refreshTilesForSlots, staleBlocks, canon, legoIdOf };
+/**
+ * ENGLISH-ONLY LEGO EDIT -> GLOSS ONLY, NEVER A RE-TILE (job #298·AQ). Pure. For each phrase, every block naming a
+ * slot in `glossBySlot` whose stored `known` equals that LEGO's OLD English (whitespace/case-loose) gets the NEW
+ * English; empty glosses (the later legs of a split anchor) and hand-varied glosses are left as they are. Target,
+ * legoId, isGhost and isSalient are never touched, so Welsh segments and links cannot move.
+ * @param {Array} phrases  rows with id, decomposition
+ * @param {Map<string,{from:string,to:string}>} glossBySlot
+ * @returns {Array<{id, before, after}>} only the phrases whose decomposition changes
+ */
+function planGlossRefresh(phrases, glossBySlot) {
+  const out = [];
+  for (const p of phrases) {
+    if (!Array.isArray(p.decomposition)) continue;
+    let moved = false;
+    const after = p.decomposition.map((b) => {
+      const g = b && b.legoId ? glossBySlot.get(b.legoId) : null;
+      if (!g || !b.known || norm(b.known) !== norm(g.from) || b.known === g.to) return b;
+      moved = true;
+      return { ...b, known: g.to };
+    });
+    if (moved) out.push({ id: p.id, before: p.decomposition, after });
+  }
+  return out;
+}
+
+/** Reads the phrases naming any slot in `glossBySlot` and writes planGlossRefresh's result, in the caller's transaction. */
+async function refreshGlossesForSlots(client, courseCode, glossBySlot, { skipPhraseIds = new Set(), eventId = null } = {}) {
+  const out = { rewritten: [], considered: 0 };
+  if (!glossBySlot || !glossBySlot.size) return out;
+  const probes = [...glossBySlot.keys()].map((id) => JSON.stringify([{ legoId: id }]));
+  const { rows } = await client.query(
+    `SELECT id, decomposition FROM course_practice_phrases WHERE course_code = $1 AND decomposition @> ANY($2::jsonb[])`,
+    [courseCode, probes]);
+  const candidates = rows.filter((p) => !skipPhraseIds.has(p.id));
+  out.considered = candidates.length;
+  const plan = planGlossRefresh(candidates, glossBySlot);
+  if (!plan.length) return out;
+  const params = [JSON.stringify(plan.map((w) => ({ id: w.id, decomposition: w.after })))];
+  if (eventId) params.push(eventId);
+  await client.query(
+    `UPDATE "course_practice_phrases" AS p SET "decomposition" = v.decomposition${eventId ? ', "last_edit_event_id" = $2' : ''}
+       FROM jsonb_to_recordset($1::jsonb) AS v(id text, decomposition jsonb) WHERE p.id = v.id`,
+    params);
+  out.rewritten = plan;
+  return out;
+}
+
+module.exports = { planRecompute, refreshTilesForSlots, planGlossRefresh, refreshGlossesForSlots, staleBlocks, canon, legoIdOf };
