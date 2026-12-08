@@ -1,0 +1,380 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "ea1561ce-79dd-4fae-9f24-9eb32992a7a6"
+    },
+    "before": {
+     "id": "ea1561ce-79dd-4fae-9f24-9eb32992a7a6",
+     "course_code": "cym_nv2_for_eng",
+     "text": "if he could come back what would you do?",
+     "text_normalized": "if he could come back what would you do?",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/A870EB27-15DB-49E9-BA5C-7DFB7B87E831.mp3",
+     "duration_ms": 2973,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T15:06:25.662Z",
+     "lego_id": null,
+     "text_stripped": "if he could come back what would you do",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.352,
+       0.48,
+       0.864,
+       1.12,
+       1.568,
+       2.016,
+       2.336,
+       2.528,
+       2.912
+      ],
+      "words": [
+       "if",
+       "he",
+       "could",
+       "come",
+       "back",
+       "what",
+       "would",
+       "you",
+       "do?"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.416,
+       0.48,
+       0.928,
+       1.12,
+       1.625,
+       2.08,
+       2.4,
+       2.528
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "ea1561ce-79dd-4fae-9f24-9eb32992a7a6",
+     "course_code": "cym_nv2_for_eng",
+     "text": "if he could come back, what would you do?",
+     "text_normalized": "if he could come back, what would you do?",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/A870EB27-15DB-49E9-BA5C-7DFB7B87E831.mp3",
+     "duration_ms": 2973,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T15:06:25.662Z",
+     "lego_id": null,
+     "text_stripped": "if he could come back what would you do",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.352,
+       0.48,
+       0.864,
+       1.12,
+       1.568,
+       2.016,
+       2.336,
+       2.528,
+       2.912
+      ],
+      "words": [
+       "if",
+       "he",
+       "could",
+       "come",
+       "back",
+       "what",
+       "would",
+       "you",
+       "do?"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.416,
+       0.48,
+       0.928,
+       1.12,
+       1.625,
+       2.08,
+       2.4,
+       2.528
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cdf514ca-cc95-4652-8571-4e9c2efa4f6d"
+    },
+    "before": {
+     "id": "cdf514ca-cc95-4652-8571-4e9c2efa4f6d",
+     "course_code": "cym_nv2_for_eng",
+     "text": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud?",
+     "text_normalized": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud?",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/EAC65416-0866-4CDB-8F0F-FF1A30C4D326.mp3",
+     "duration_ms": 4235,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T13:57:17.710Z",
+     "lego_id": null,
+     "text_stripped": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "cdf514ca-cc95-4652-8571-4e9c2efa4f6d",
+     "course_code": "cym_nv2_for_eng",
+     "text": "tasai fo’n medru dod yn ôl, be’ fyddet ti’n gwneud?",
+     "text_normalized": "tasai fo’n medru dod yn ôl, be’ fyddet ti’n gwneud?",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/EAC65416-0866-4CDB-8F0F-FF1A30C4D326.mp3",
+     "duration_ms": 4235,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T13:57:17.710Z",
+     "lego_id": null,
+     "text_stripped": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "d2860e78-633d-4ad2-b2be-3001663d4629"
+    },
+    "before": {
+     "id": "d2860e78-633d-4ad2-b2be-3001663d4629",
+     "course_code": "cym_nv2_for_eng",
+     "text": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud?",
+     "text_normalized": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud?",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/592A3DCB-BECA-492F-8E39-416A0EEBFB61.mp3",
+     "duration_ms": 3475,
+     "file_size_bytes": null,
+     "created_at": "2026-10-21T10:36:17.924Z",
+     "lego_id": null,
+     "text_stripped": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "d2860e78-633d-4ad2-b2be-3001663d4629",
+     "course_code": "cym_nv2_for_eng",
+     "text": "tasai fo’n medru dod yn ôl, be’ fyddet ti’n gwneud?",
+     "text_normalized": "tasai fo’n medru dod yn ôl, be’ fyddet ti’n gwneud?",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/592A3DCB-BECA-492F-8E39-416A0EEBFB61.mp3",
+     "duration_ms": 3475,
+     "file_size_bytes": null,
+     "created_at": "2026-10-21T10:36:17.924Z",
+     "lego_id": null,
+     "text_stripped": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1225L02U02"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1225L02U02",
+     "seed_number": 1225,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if he could come back what would you do?",
+     "target_text": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud?",
+     "known_audio_id": "ea1561ce-79dd-4fae-9f24-9eb32992a7a6",
+     "target1_audio_id": "cdf514ca-cc95-4652-8571-4e9c2efa4f6d",
+     "target2_audio_id": "d2860e78-633d-4ad2-b2be-3001663d4629",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1225L02U02",
+     "seed_number": 1225,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if he could come back, what would you do?",
+     "target_text": "tasai fo’n medru dod yn ôl, be’ fyddet ti’n gwneud?",
+     "known_audio_id": "ea1561ce-79dd-4fae-9f24-9eb32992a7a6",
+     "target1_audio_id": "cdf514ca-cc95-4652-8571-4e9c2efa4f6d",
+     "target2_audio_id": "d2860e78-633d-4ad2-b2be-3001663d4629",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1225L02U02",
+    "set": {
+     "known_text": "if he could come back what would you do?",
+     "target_text": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud?",
+     "decomposition": [
+      {
+       "known": "if he could",
+       "legoId": "S1225L02",
+       "target": "tasai fo’n medru",
+       "isGhost": false
+      },
+      {
+       "known": "to come back",
+       "legoId": "S1016L02",
+       "target": " dod yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "what would you do?",
+       "legoId": "S0231L01",
+       "target": " be’ fyddet ti’n gwneud?",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "d2860e78-633d-4ad2-b2be-3001663d4629",
+    "set": {
+     "text": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud?"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "cdf514ca-cc95-4652-8571-4e9c2efa4f6d",
+    "set": {
+     "text": "tasai fo’n medru dod yn ôl be’ fyddet ti’n gwneud?"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "ea1561ce-79dd-4fae-9f24-9eb32992a7a6",
+    "set": {
+     "text": "if he could come back what would you do?"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
