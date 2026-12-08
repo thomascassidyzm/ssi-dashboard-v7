@@ -14,3 +14,6 @@ Aran 2026-12-08: "Add "that" to all 32 … do it now, not after launch". Source 
   by the worker bulk-read guard). Render/link logs live there.
 - Booth: `services/voice-engine/booth-wanted-phrases.cjs` NV2_658_PINS (160 phrase lines) + 2 PINNED_INTRO_LINES put the
   changed lines on Aran's English booth 'Record these first'.
+- Clone fill (2026-12-08): 147 rows clipped (142 rendered, 5 library), 6,134 characters; 32 rows left silent on
+  EXISTS_IN_LANGUAGE (already recorded in English in another voice). The 9 silent LEGO known slots get no booth take.
+  `doc.cjs` writes the before/after doc (published d/f3c186c6).
