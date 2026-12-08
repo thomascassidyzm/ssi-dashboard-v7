@@ -70,6 +70,8 @@ async function translateSeed(course, seed, english, opts = {}) {
   const out = {}
   for (const [side, lang] of missing) {
     if (lang === 'eng') { out[`${side}_text`] = english; continue }
+    // A seed authored in the known language (seed-sequence known path) keeps the learner's own sentence.
+    if (side === 'known' && opts.knownText) { out.known_text = opts.knownText; continue }
     const prompt = translatePrompt(course, english, side)
     const { text } = await stageCache.cachedCall({
       stage: 'translate', stageVersion: STAGE_VERSION.translate, promptVersion: PROMPT_VERSION.translate,

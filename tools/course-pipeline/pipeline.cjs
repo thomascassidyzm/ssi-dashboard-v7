@@ -6,8 +6,8 @@
  *   node tools/course-pipeline/pipeline.cjs build <course> --seeds 1-30 [--dry-run] [--refresh] [--model opus]
  *   node tools/course-pipeline/pipeline.cjs stale <course>|--all          what a rebuild would re-run, and why
  *   node tools/course-pipeline/pipeline.cjs fingerprint <course> [--seeds a-b]
- *   node tools/course-pipeline/pipeline.cjs profile <course>|--active [--write-contract] [--refresh]   L1 profile (link 3)
- *   node tools/course-pipeline/pipeline.cjs sequence <course> [--load] [--refresh]                     seed order (link 3)
+ *   node tools/course-pipeline/pipeline.cjs profile <course>|--active [--write-contract] [--refresh]   known + pair L1 profiles (link 3)
+ *   node tools/course-pipeline/pipeline.cjs sequence <course> [--load] [--refresh]   known-language path + pair order (link 3)
  *
  * Build is content-addressed: every model call is a stage-cache key, every write a replace-mode upsert on Popty's
  * deterministic ids. Running build twice gives the same fingerprint. Each build records a manifest per course
@@ -55,7 +55,8 @@ async function build(course) {
   const out = []
   for (const s0 of seeds.filter((s) => s.seed_number >= a)) {
     const english = canon.get(s0.seed_number)
-    const tr = await S.translateSeed(course, s0, english, opts)
+    // A known-path seed keeps the learner's own sentence as its known side (it was authored in the known language).
+    const tr = await S.translateSeed(course, s0, english, { ...opts, knownText: Q.knownOriginal(S.sides(course).known, english) })
     const seed = tr.seed
     const r = await S.buildSeed(course, seed, inv, opts)
     out.push(r)
@@ -116,64 +117,98 @@ async function activeCourses() {
 }
 
 const GENERATED_MARK = 'GENERATED from services/course-builder/l1-profiles/'
+/** Courses this chain never writes for (brief constraint). */
+const PROTECTED = ['ita_for_eng', 'ara_eg_for_eng', 'fra_for_zho']
+const { loadPairContract } = require('../../services/course-builder/lib/validation.cjs')
 async function profile(course) {
   const courses = course === '--active' ? await activeCourses() : [course]
   const refresh = !!flag('--refresh'), model = flag('--model') || 'opus'
   const renderDir = path.join(P.PROFILE_DIR, 'contracts')
   fs.mkdirSync(renderDir, { recursive: true })
+  // Known profiles first, once per known language (shared by every target taught from it), then the pair adjustments.
+  const knowns = [...new Set(courses.map((c) => S.sides(c).known))].sort()
   let next = 0
+  await Promise.all(Array.from({ length: Math.min(10, knowns.length) }, async () => {
+    while (next < knowns.length) {
+      const k = knowns[next++]
+      try {
+        const kp = (!refresh && P.loadKnownProfile(k)) || await P.generateKnownProfile(k, { refresh, model })
+        console.log(`known ${k}: profile ${kp.version} — ${kp.habits.length} habits (L0 ${kp.habits.filter((h) => h.level === 0).length}, L1 ${kp.habits.filter((h) => h.level === 1).length}, L2 ${kp.habits.filter((h) => h.level === 2).length})`)
+      } catch (e) { console.log(`known ${k}: FAILED ${e.message}`); process.exitCode = 1 }
+    }
+  }))
+  next = 0
   const done = []
-  const worker = async () => {
+  await Promise.all(Array.from({ length: Math.min(10, courses.length) }, async () => {
     while (next < courses.length) {
       const c = courses[next++]
       try {
+        if (!P.loadKnownProfile(S.sides(c).known)) throw new Error('no known profile')
         const p = await P.generateProfile(c, { refresh, model })
         // Every profile renders its contract; the rendered file is committed beside the profile.
         fs.writeFileSync(path.join(renderDir, `${c}.contract.cjs`), P.renderContract(p))
         let installed = 'rendered'
         if (flag('--write-contract')) {
-          // Install into docs/pair-contracts only where it governs nothing hand-made: no file yet, or a generated one.
+          // Install into docs/pair-contracts only where it displaces nothing hand-made: the pair resolves to NO
+          // contract today (not even the _default_eng / _known_* fallbacks loadPairContract lends), or its own file is
+          // a generated one. Never for the protected courses. Everywhere else it stays rendered beside the profile.
           const live = path.join(__dirname, '..', '..', 'docs', 'pair-contracts', `${c}.contract.cjs`)
-          if (!fs.existsSync(live) || fs.readFileSync(live, 'utf8').includes(GENERATED_MARK)) { P.writeContract(p); installed = 'installed' }
+          const ownGenerated = fs.existsSync(live) && fs.readFileSync(live, 'utf8').includes(GENERATED_MARK)
+          if (PROTECTED.includes(c)) installed = 'rendered (protected course)'
+          else if (ownGenerated || !loadPairContract(c)) { P.writeContract(p); installed = 'installed' }
           else installed = 'rendered (hand-made contract kept)'
         }
         done.push(c)
-        console.log(`${c}: profile ${p.version} — ${p.understanding_hazards.length} understanding + ${p.pronunciation_hazards.length} pronunciation hazards; contract ${installed}`)
+        console.log(`${c}: pair ${p.version} (known ${p.known.version}) — ${p.pragmatic_map.length} pragmatic maps, ${p.understanding_hazards.length} understanding + ${p.pronunciation_hazards.length} pronunciation hazards; contract ${installed}`)
       } catch (e) { console.log(`${c}: FAILED ${e.message}`); process.exitCode = 1 }
     }
-  }
-  await Promise.all(Array.from({ length: Math.min(10, courses.length) }, worker))
-  console.log(`\n${done.length}/${courses.length} profiles; model calls ${stageCache.stats.misses}, cache hits ${stageCache.stats.hits}`)
+  }))
+  console.log(`\n${knowns.length} known profiles, ${done.length}/${courses.length} pair profiles; model calls ${stageCache.stats.misses}, cache hits ${stageCache.stats.hits}`)
 }
 
 // ── sequence (link 3) ───────────────────────────────────────────────────────────────────────────────────────
 async function sequence(course) {
   const prof = P.loadProfile(course)
   if (!prof) throw new Error(`no L1 profile for ${course} — run: pipeline.cjs profile ${course}`)
-  const pool = (await get('/seeds?limit=2000')).seeds // the shared English pool, never a course's own list
-  const { tags, fails } = await Q.tagPool(course, prof, pool, { refresh: !!flag('--refresh'), model: flag('--model') || 'opus' })
+  const refresh = !!flag('--refresh'), model = flag('--model') || 'opus'
+  const pool = (await get('/seeds?limit=2000')).seeds // the shared canonical pool = the destination, never a course's own list
+  const known = prof.known_lang
+  // The known path is shared by every target from this known language: reuse it while its known profile is current.
+  let kpath = Q.loadKnownPath(known)
+  if (!kpath || kpath.known_profile_version !== prof.known.version || refresh) kpath = await Q.generateKnownPath(known, prof.known, pool, { refresh, model })
+  const { tags, fails } = await Q.tagPool(course, prof, Q.tagItems(pool, kpath), { refresh, model })
   if (fails.length) throw new Error(`tagging failed for ${fails.length} batch(es): ${JSON.stringify(fails).slice(0, 400)}`)
-  const result = Q.optimise(course, prof, pool, tags)
-  const orderSha = stageCache.sha(JSON.stringify(result.order.map((o) => o.pool_seed))).slice(0, 8)
-  const out = { course, profile_version: prof.version, tag_prompt: Q.PROMPT_VERSION, optimiser: Q.OPTIMISER_VERSION, order_sha: orderSha,
-    cliffs: result.cliffs, uncovered_cliffs: result.uncovered_cliffs, dropped: result.dropped, order: result.order }
+  const result = Q.optimise(course, prof, kpath, pool, tags)
+  const orderSha = stageCache.sha(JSON.stringify(result.order.map((o) => [o.id, o.english]))).slice(0, 8)
+  const out = { course, known_lang: known, known_path_version: kpath.version, profile_version: prof.version, tag_prompt: Q.PROMPT_VERSION,
+    optimiser: Q.OPTIMISER_VERSION, order_sha: orderSha, level_sizes: kpath.level_sizes, coverage: result.coverage, cliffs: result.cliffs,
+    uncovered_cliffs: result.uncovered_cliffs, replaced: result.replaced, dropped: result.dropped, order: result.order }
   const full = evidencePath(`popty-only-chain/sequence/${course}.${orderSha}.json`)
   fs.mkdirSync(path.dirname(full), { recursive: true })
   fs.writeFileSync(full, JSON.stringify({ ...out, tags }, null, 1))
-  // The committed record: the order and its per-position reasons, compact.
+  // The committed record: per position the source (path seed id or destination seed number), the canonical English
+  // when it is not the destination's own text, the cost and its main reasons.
   const committed = path.join(P.PROFILE_DIR, `${course}.sequence.json`)
-  fs.writeFileSync(committed, JSON.stringify({ ...out, order: result.order.map((o) => [o.pos, o.pool_seed, o.cost,
-    [o.new_words.length, o.new_hazards.join('+') || '-', o.new_cliffs.join('+') || '-', o.new_slots.join('+') || '-']]) }) + '\n')
-  console.log(`${course}: ${result.order.length} ordered, ${result.dropped.length} dropped; cliffs at ${JSON.stringify(result.cliffs)}; order ${orderSha}`)
-  console.log(`first 30: ${result.order.slice(0, 30).map((o) => o.pool_seed).join(' ')}`)
+  fs.writeFileSync(committed, JSON.stringify({ ...out, order: result.order.map((o) => [o.pos, o.id, o.kind === 'destination' && !o.repaired ? null : o.english,
+    o.cost, [o.new_words.length, o.new_hazards.join('+') || '-', o.new_cliffs.join('+') || '-', o.new_slots.join('+') || '-']]) }, null, 0) + '\n')
+  const cov = result.coverage
+  console.log(`${course}: ${result.order.length} on the path (levels ${JSON.stringify(kpath.level_sizes)}), ${result.replaced.length} destination seeds replaced in-cell, ${result.order.filter((o) => o.repaired).length} repaired, ${result.dropped.length} dropped; coverage ${cov.held ? 'HELD' : 'DEFICIT ' + JSON.stringify(cov.deficits)}; cliffs at ${JSON.stringify(result.cliffs)}; order ${orderSha}`)
+  console.log('first 30:\n' + result.order.slice(0, 30).map((o) => `  ${o.pos}. [${o.id}] ${o.text}${o.known ? '  ← ' + o.known : ''}`).join('\n'))
   console.log(`evidence ${full}\ncommitted ${committed}`)
   if (flag('--load')) {
     const slug = `seq-${course.replace(/_/g, '-')}-${orderSha}`
-    const r = await S.api('POST', '/canonical-lists', { slug, name: `${course} sequenced order ${orderSha}`,
-      description: `Sequence stage: profile ${prof.version}, tags ${Q.PROMPT_VERSION}, optimiser ${Q.OPTIMISER_VERSION}; seed N = pool seed order[N-1]; ${result.dropped.length} pool seeds dropped (see ${path.basename(committed)}). Not assigned.`,
-      seeds: result.order.map((o) => ({ seed_number: o.pos, source_text: pool.find((p) => p.seed_number === o.pool_seed).source_text })) })
+    const r = await S.api('POST', '/canonical-lists', { slug, name: `${course} path ${orderSha}`,
+      description: `Sequence stage: known path ${known} ${kpath.version} (levels ${JSON.stringify(kpath.level_sizes)}), pair ${prof.version}, tags ${Q.PROMPT_VERSION}, optimiser ${Q.OPTIMISER_VERSION}; coverage ${cov.held ? 'held' : 'deficit'}; known-language originals of path seeds in l1-profiles/known/${known}.path.json; per-position reasons in ${path.basename(committed)}.`,
+      seeds: result.order.map((o) => ({ seed_number: o.pos, source_text: o.english })) })
     if (r.status >= 300) throw new Error(`list load failed: ${r.status} ${JSON.stringify(r.json).slice(0, 300)}`)
-    console.log(`loaded canonical list ${slug} (${r.json.count} seeds, id ${r.json.list_id}) — not assigned to any course`)
+    console.log(`loaded canonical list ${slug} (${r.json.count} seeds, id ${r.json.list_id})`)
+    // Assign only a course with no course_seeds (never allow_live: a live order is never re-pointed from here).
+    const built = (await get(`/seeds/${course}?limit=1`)).seeds.length
+    if (built) console.log(`NOT assigned: ${course} already has course_seeds — assigning would re-point its running order`)
+    else {
+      const a = await S.api('POST', `/canonical-lists/${slug}/assign`, { course_code: course })
+      console.log(a.status < 300 ? `assigned ${slug} → ${course}` : `assign refused: ${a.status} ${JSON.stringify(a.json).slice(0, 200)}`)
+    }
   }
 }
 
