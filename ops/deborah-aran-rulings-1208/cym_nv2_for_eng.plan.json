@@ -1,0 +1,144 @@
+{
+ "rows": [
+  {
+   "id": "cym_nv2_for_eng:S1211L01U02",
+   "n": 4558,
+   "target": "ia, ddudon nhw fod o’n beth da",
+   "known": "yes, they said that it’s a good thing",
+   "newTarget": "do, ddudon nhw fod o’n beth da",
+   "newKnown": "yes, they said that it’s a good thing",
+   "newTiles": null,
+   "audio": {
+    "known": "bedd7c7e-e0e7-4a89-9f90-2c16ae584815",
+    "target1": "2459482a-5722-4111-a42f-167f6e87741e",
+    "target2": "ccfb6c8c-91cd-498c-8608-f0cc816d0b15"
+   },
+   "tilesBefore": []
+  },
+  {
+   "id": "cym_nv2_for_eng:S1183L02B01",
+   "n": 4141,
+   "target": "bo’ fi heb eu gweld nhw hyd yn hyn",
+   "known": "I haven’t seen them yet",
+   "newTarget": "bo’ fi heb eu gweld nhw hyd yn hyn",
+   "newKnown": "that I haven’t seen them yet",
+   "newTiles": null,
+   "audio": {
+    "known": "5da5c909-e247-40b7-9d30-65960046f188",
+    "target1": "3bd4c27c-531d-4df1-99f5-0b73656044e1",
+    "target2": "42e44c17-f0f7-427d-a9e5-b9dc6d787941"
+   },
+   "tilesBefore": [
+    {
+     "lego": "S1183L02",
+     "target": "bo’ fi heb eu gweld nhw",
+     "known": "I haven’t seen them"
+    },
+    {
+     "lego": "S0013L01",
+     "target": " hyd yn hyn",
+     "known": "yet"
+    }
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1146L03B01",
+   "n": 3653,
+   "target": "achos i ni drio’i drwsio fo",
+   "known": "because we tried to fix it",
+   "newTarget": "ar ôl i ni drio’i drwsio fo",
+   "newKnown": "after we tried to fix it",
+   "newTiles": [
+    {
+     "known": "after",
+     "legoId": "S0277L02",
+     "target": "ar ôl",
+     "isGhost": false
+    },
+    {
+     "known": "we tried to fix it",
+     "legoId": "S1146L03",
+     "target": " i ni drio’i drwsio fo",
+     "isGhost": false
+    }
+   ],
+   "audio": {
+    "known": "22d504b1-98c4-4773-baea-40d2a68d977e",
+    "target1": "d939b754-d34b-4d5f-aca6-5323d22771d4",
+    "target2": "59c3c606-0297-49b9-8a02-d117d5856845"
+   },
+   "tilesBefore": [
+    {
+     "lego": "S0031L01",
+     "target": "achos",
+     "known": "because"
+    },
+    {
+     "lego": "S1146L03",
+     "target": " i ni drio’i drwsio fo",
+     "known": "we tried to fix it"
+    }
+   ]
+  }
+ ],
+ "skipped": [],
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1211L01U02",
+   "set": {
+    "target_text": "do, ddudon nhw fod o’n beth da"
+   },
+   "expect": {
+    "target_text": "ia, ddudon nhw fod o’n beth da",
+    "known_text": "yes, they said that it’s a good thing",
+    "known_audio_id": "bedd7c7e-e0e7-4a89-9f90-2c16ae584815",
+    "target1_audio_id": "2459482a-5722-4111-a42f-167f6e87741e",
+    "target2_audio_id": "ccfb6c8c-91cd-498c-8608-f0cc816d0b15"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1183L02B01",
+   "set": {
+    "known_text": "that I haven’t seen them yet"
+   },
+   "expect": {
+    "target_text": "bo’ fi heb eu gweld nhw hyd yn hyn",
+    "known_text": "I haven’t seen them yet",
+    "known_audio_id": "5da5c909-e247-40b7-9d30-65960046f188",
+    "target1_audio_id": "3bd4c27c-531d-4df1-99f5-0b73656044e1",
+    "target2_audio_id": "42e44c17-f0f7-427d-a9e5-b9dc6d787941"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1146L03B01",
+   "set": {
+    "target_text": "ar ôl i ni drio’i drwsio fo",
+    "known_text": "after we tried to fix it",
+    "decomposition": [
+     {
+      "known": "after",
+      "legoId": "S0277L02",
+      "target": "ar ôl",
+      "isGhost": false
+     },
+     {
+      "known": "we tried to fix it",
+      "legoId": "S1146L03",
+      "target": " i ni drio’i drwsio fo",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "achos i ni drio’i drwsio fo",
+    "known_text": "because we tried to fix it",
+    "known_audio_id": "22d504b1-98c4-4773-baea-40d2a68d977e",
+    "target1_audio_id": "d939b754-d34b-4d5f-aca6-5323d22771d4",
+    "target2_audio_id": "59c3c606-0297-49b9-8a02-d117d5856845"
+   }
+  }
+ ]
+}

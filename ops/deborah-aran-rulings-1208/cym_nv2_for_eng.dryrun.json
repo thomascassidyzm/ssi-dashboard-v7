@@ -1,0 +1,187 @@
+{
+ "skipped": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1211L01U02"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1211L01U02",
+     "seed_number": 1211,
+     "lego_index": 1,
+     "lego_id": null,
+     "target_text": "ia, ddudon nhw fod o’n beth da",
+     "known_text": "yes, they said that it’s a good thing",
+     "known_audio_id": "bedd7c7e-e0e7-4a89-9f90-2c16ae584815",
+     "target1_audio_id": "2459482a-5722-4111-a42f-167f6e87741e",
+     "target2_audio_id": "ccfb6c8c-91cd-498c-8608-f0cc816d0b15",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1211L01U02",
+     "seed_number": 1211,
+     "lego_index": 1,
+     "lego_id": null,
+     "target_text": "do, ddudon nhw fod o’n beth da",
+     "known_text": "yes, they said that it’s a good thing",
+     "known_audio_id": "bedd7c7e-e0e7-4a89-9f90-2c16ae584815",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1183L02B01"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1183L02B01",
+     "seed_number": 1183,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I haven’t seen them yet",
+     "target_text": "bo’ fi heb eu gweld nhw hyd yn hyn",
+     "known_audio_id": "5da5c909-e247-40b7-9d30-65960046f188",
+     "target1_audio_id": "3bd4c27c-531d-4df1-99f5-0b73656044e1",
+     "target2_audio_id": "42e44c17-f0f7-427d-a9e5-b9dc6d787941",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1183L02B01",
+     "seed_number": 1183,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that I haven’t seen them yet",
+     "target_text": "bo’ fi heb eu gweld nhw hyd yn hyn",
+     "known_audio_id": null,
+     "target1_audio_id": "3bd4c27c-531d-4df1-99f5-0b73656044e1",
+     "target2_audio_id": "42e44c17-f0f7-427d-a9e5-b9dc6d787941",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1146L03B01"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1146L03B01",
+     "seed_number": 1146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target_text": "achos i ni drio’i drwsio fo",
+     "known_text": "because we tried to fix it",
+     "decomposition": [
+      {
+       "known": "because",
+       "legoId": "S0031L01",
+       "target": "achos",
+       "isGhost": false
+      },
+      {
+       "known": "we tried to fix it",
+       "legoId": "S1146L03",
+       "target": " i ni drio’i drwsio fo",
+       "isGhost": false
+      }
+     ],
+     "known_audio_id": "22d504b1-98c4-4773-baea-40d2a68d977e",
+     "target1_audio_id": "d939b754-d34b-4d5f-aca6-5323d22771d4",
+     "target2_audio_id": "59c3c606-0297-49b9-8a02-d117d5856845",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1146L03B01",
+     "seed_number": 1146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target_text": "ar ôl i ni drio’i drwsio fo",
+     "known_text": "after we tried to fix it",
+     "decomposition": [
+      {
+       "known": "after",
+       "legoId": "S0277L02",
+       "target": "ar ôl",
+       "isGhost": false
+      },
+      {
+       "known": "we tried to fix it",
+       "legoId": "S1146L03",
+       "target": " i ni drio’i drwsio fo",
+       "isGhost": false
+      }
+     ],
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1146L03B01",
+    "set": {
+     "known_text": "because we tried to fix it",
+     "target_text": "achos i ni drio’i drwsio fo",
+     "known_audio_id": "22d504b1-98c4-4773-baea-40d2a68d977e",
+     "target1_audio_id": "d939b754-d34b-4d5f-aca6-5323d22771d4",
+     "target2_audio_id": "59c3c606-0297-49b9-8a02-d117d5856845",
+     "decomposition": [
+      {
+       "known": "because",
+       "legoId": "S0031L01",
+       "target": "achos",
+       "isGhost": false
+      },
+      {
+       "known": "we tried to fix it",
+       "legoId": "S1146L03",
+       "target": " i ni drio’i drwsio fo",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1183L02B01",
+    "set": {
+     "known_text": "I haven’t seen them yet",
+     "known_audio_id": "5da5c909-e247-40b7-9d30-65960046f188"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1211L01U02",
+    "set": {
+     "target_text": "ia, ddudon nhw fod o’n beth da",
+     "target1_audio_id": "2459482a-5722-4111-a42f-167f6e87741e",
+     "target2_audio_id": "ccfb6c8c-91cd-498c-8608-f0cc816d0b15"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
