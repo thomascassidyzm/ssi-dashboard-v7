@@ -14,6 +14,7 @@
 //   node fix.cjs           scan + dry run: plan.json, dryrun.json, tiles-before.json, south-findings.json
 //   node fix.cjs --apply   applies, applied.json (event + undo_file inside)
 //   node fix.cjs --verify  re-reads live -> verify.json + tiles-after.json; exit 2 on any mismatch
+//   node fix.cjs --scan    read-only: every 'hirach' phrase/LEGO/seed in North with its running n and tiles -> scan.json
 //   node fix.cjs --cards   reads the North Welsh voices' computed re-record cards -> cards.json (read-only)
 const fs = require('fs');
 const path = require('path');
@@ -23,7 +24,7 @@ const AGENT = 'aran-ychydig-yn-hirach-1208';
 const C = 'cym_nv2_for_eng';
 const S = 'cym_sv2_for_eng';
 const OUT = path.dirname(__filename);
-const mode = ['--apply', '--verify', '--cards'].find((a) => process.argv.includes(a)) || 'dry';
+const mode = ['--apply', '--verify', '--cards', '--scan'].find((a) => process.argv.includes(a)) || 'dry';
 // Held by #485·AR for Aran: never touched here.
 const HELD = [/^cym_nv2_for_eng:S1151L02/];
 const VOICES = ['human_catrinlliar_cym_n', 'human_aran_cym_n'];
@@ -129,6 +130,29 @@ function newTiles(dec, text, taught) {
     write('verify', { course: C, at: new Date().toISOString(), rows, stillMatching: left.map((p) => p.id), bad });
     console.log(JSON.stringify({ rows: rows.map((r) => [r.id, r.awaitingTake]), stillMatching: left.length, bad }, null, 1));
     process.exit(bad.length ? 2 : 0);
+  }
+
+  if (mode === '--scan') {
+    const proof = await getJson(`${BASE}/api/production/${C}/phrase-proof`);
+    const nOf = new Map(proof.phrases.map((p) => [`${C}:${p.id}`, p]));
+    const H = /hirach/iu, out = { legos: [], seeds: [], phrases: [] };
+    for (const s of seeds) {
+      if (H.test(s.target_text || '')) out.seeds.push({ seed: s.seed_number, target: s.target_text, known: s.known_text });
+      for (const l of s.legos || []) {
+        if (H.test(legoFields(l))) out.legos.push({ lego: l.lego_id, target: l.target_text, known: l.known_text, is_new: l.is_new, components: l.components || null,
+          audio: { ...audio(l), presentation: l.presentation_audio_id || null } });
+        for (const p of l.basket_phrases || []) if (H.test(p.target_text || '')) {
+          const pr = nOf.get(p.id);
+          out.phrases.push({ id: p.id, n: pr ? pr.n : null, flagged: pr ? !!pr.flagged : null, role: p.phrase_role, target: p.target_text, known: p.known_text, tiles: tiles(p), audio: audio(p) });
+        }
+      }
+    }
+    out.phrases.sort((a, b) => (a.n || 1e9) - (b.n || 1e9));
+    write('scan', out);
+    for (const l of out.legos) console.log('LEGO', l.lego, JSON.stringify(l.target), '|', l.known, 'new', l.is_new, JSON.stringify(l.components), JSON.stringify(l.audio));
+    for (const s of out.seeds) console.log('SEED', s.seed, JSON.stringify(s.target), '|', s.known);
+    for (const p of out.phrases) console.log(p.n, p.id.split(':')[1], p.role, JSON.stringify(p.target), '|', p.known, '|', p.tiles.map((t) => `${t.lego}:${t.target}`).join(' + '), JSON.stringify(p.audio));
+    return;
   }
 
   // Running numbers as Aran and Deborah read them (the phrase proof page's `n`), and any open flag.
