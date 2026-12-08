@@ -1,0 +1,58 @@
+== Tue Dec  8 10:03:11 PM UTC 2026 live read 1
+load gate: green
+live read 668 seeds 13582 phrases
+== build
+{"course":"ita_for_eng","changeset":"/home/tomcassidy/.cs-worktrees/ssi-dashboard-v7-clean/966-apply-ita-for-eng-thin-basket-fi/ops/ita-thin-fill-954/ita_for_eng.changeset.jsonl","ops":371,"inserts":361,"deletes":7,"updates":3,"held":1,"held_baskets":1,"fill_rows":362,"fill_ops":9}
+[language-code-service] Loaded 496 language codes from CSV
+[language-code-service] TTS configured: 84 Azure, 75 ElevenLabs, 79 Google
+[language-code-service] Legacy mappings: 108 total (111 from CSV)
+check OK: 371 op(s) for ita_for_eng parse against the edit door's planner (no DB touched)
+== dry run
+load gate: green
+apply-changeset: ita_for_eng-2026-12-08T22-03-15-673Z (ita_for_eng) — 371 op(s), 0 already in the ledger, 371 to send in batches of 25 (DRY RUN: rolled back, no ledger)
+db-load-governor[changeset:ita_for_eng-2026-12-08T22-03-15-673Z]: red → green (recorder: learner active 2, learner waiting 0, all waiting 0, longest learner stmt 0.2 s, learner stmts past 3 s 0) — rate 2/s, 3 in flight
+  batch 1: 25 op(s) pass dry run — governor green 2/s
+  batch 2: 25 op(s) pass dry run — governor green 3/s
+  batch 3: 25 op(s) pass dry run — governor green 4/s
+  batch 4: 25 op(s) pass dry run — governor green 5/s
+  batch 5: 25 op(s) pass dry run — governor green 6/s
+  batch 6: 25 op(s) pass dry run — governor green unlimited
+  batch 7: 25 op(s) pass dry run — governor green unlimited
+  batch 8: 25 op(s) pass dry run — governor green unlimited
+  batch 9: 25 op(s) pass dry run — governor green unlimited
+  batch 10: 25 op(s) pass dry run — governor green unlimited
+  batch 11: 25 op(s) pass dry run — governor green unlimited
+  batch 12: 25 op(s) pass dry run — governor green unlimited
+  batch 13: 25 op(s) pass dry run — governor green unlimited
+  batch 14: 25 op(s) pass dry run — governor green unlimited
+  batch 15: 21 op(s) pass dry run — governor green unlimited
+apply-changeset: ita_for_eng-2026-12-08T22-03-15-673Z finished — {"applied":0,"already":0,"drift":0,"refused":0,"dry_ok":371}
+dry-run exit 0
+== apply
+load gate: green
+apply-changeset: ita_for_eng-2026-12-08T22-03-15-673Z (ita_for_eng) — 371 op(s), 0 already in the ledger, 371 to send in batches of 25
+db-load-governor[changeset:ita_for_eng-2026-12-08T22-03-15-673Z]: red → green (recorder: learner active 0, learner waiting 0, all waiting 0, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 2/s, 3 in flight
+  batch 1: 25 op(s) applied (event ce6ba23f-f743-416e-8552-bb3920bc421c, undo 2026-12-08T22-04-45-269Z-ce6ba23f-f743-416e-8552-bb3920bc421c.json) — governor green 2/s
+  batch 2: 25 op(s) applied (event 54646c70-4750-4f3d-a458-35a72c14d883, undo 2026-12-08T22-04-50-571Z-54646c70-4750-4f3d-a458-35a72c14d883.json) — governor green 3/s
+  batch 3: 25 op(s) applied (event b9e90bb5-cdc4-4510-9cbb-6e0842f77ef4, undo 2026-12-08T22-04-55-477Z-b9e90bb5-cdc4-4510-9cbb-6e0842f77ef4.json) — governor green 4/s
+  batch 4: 25 op(s) applied (event ac5e09a4-4f63-4bfd-b5b6-e4fe2499bc3d, undo 2026-12-08T22-05-01-495Z-ac5e09a4-4f63-4bfd-b5b6-e4fe2499bc3d.json) — governor green 5/s
+  batch 5: 25 op(s) applied (event df91e5c1-fd78-452b-b758-ba3234991d40, undo 2026-12-08T22-05-06-895Z-df91e5c1-fd78-452b-b758-ba3234991d40.json) — governor green 6/s
+  batch 6: 25 op(s) applied (event 8578964a-466c-45ae-95c4-82842f91693e, undo 2026-12-08T22-05-22-978Z-8578964a-466c-45ae-95c4-82842f91693e.json) — governor green unlimited
+  batch 7: 25 op(s) applied (event 2128ddbd-198d-4721-a523-011990cbd8d5, undo 2026-12-08T22-05-30-265Z-2128ddbd-198d-4721-a523-011990cbd8d5.json) — governor green unlimited
+  batch 8: 25 op(s) applied (event 538d6f55-def4-4840-bd85-51626c6cfa91, undo 2026-12-08T22-05-38-379Z-538d6f55-def4-4840-bd85-51626c6cfa91.json) — governor green unlimited
+db-load-governor[changeset:ita_for_eng-2026-12-08T22-03-15-673Z]: green → amber (recorder: learner active 1, learner waiting 1, all waiting 1, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 0.2/s, 1 in flight
+  batch 9: 25 op(s) applied (event 925f89d3-72d4-45f8-a1ff-1c73f7378652, undo 2026-12-08T22-05-58-023Z-925f89d3-72d4-45f8-a1ff-1c73f7378652.json) — governor amber 0.2/s
+db-load-governor[changeset:ita_for_eng-2026-12-08T22-03-15-673Z]: amber → green (recorder: learner active 0, learner waiting 0, all waiting 0, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 1.2/s, 2 in flight
+  batch 10: 25 op(s) applied (event 16ac0cc7-c3f4-449a-8bc4-6736cac71f51, undo 2026-12-08T22-06-03-839Z-16ac0cc7-c3f4-449a-8bc4-6736cac71f51.json) — governor green 1.2/s
+  batch 11: 25 op(s) applied (event 94f6b978-b6e1-41c9-b587-47a3fc992d3d, undo 2026-12-08T22-06-09-240Z-94f6b978-b6e1-41c9-b587-47a3fc992d3d.json) — governor green 2.2/s
+  batch 12: 25 op(s) applied (event 65f6e1ad-5330-4e82-a8b8-f53308612bfb, undo 2026-12-08T22-06-14-977Z-65f6e1ad-5330-4e82-a8b8-f53308612bfb.json) — governor green 3.2/s
+  batch 13: 25 op(s) applied (event 866f02cb-e8fd-40b3-a948-e29c7429e1e5, undo 2026-12-08T22-06-38-940Z-866f02cb-e8fd-40b3-a948-e29c7429e1e5.json) — governor green 4.2/s
+  batch 14: 25 op(s) applied (event ba29d34d-ca27-41fe-9734-de5e27031f10, undo 2026-12-08T22-07-04-519Z-ba29d34d-ca27-41fe-9734-de5e27031f10.json) — governor green 5.2/s
+  batch 15: 21 op(s) applied (event 878e39e7-6354-4c48-afde-faf752b2ee87, undo 2026-12-08T22-07-13-917Z-878e39e7-6354-4c48-afde-faf752b2ee87.json) — governor green unlimited
+apply-changeset: ita_for_eng-2026-12-08T22-03-15-673Z finished — {"applied":371,"already":0,"drift":0,"refused":0,"dry_ok":0}; ledger /home/tomcassidy/.cs-worktrees/ssi-dashboard-v7-clean/966-apply-ita-for-eng-thin-basket-fi/ops/ita-thin-fill-954/ita_for_eng.changeset.jsonl.applied.jsonl
+apply exit 0
+== Tue Dec  8 10:07:13 PM UTC 2026 live read 2
+load gate: green
+live read 668 seeds 13936 phrases
+{"course":"ita_for_eng","insert_present":361,"insert_missing":[],"delete_gone":7,"delete_still_there":[],"update_set":3,"update_not_set":[]}
+== done apply-exit 0
