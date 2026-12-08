@@ -1,0 +1,1019 @@
+{"format":"ssi-changeset/1","id":"ara_eg_for_eng-2026-12-08T16-27-13-413Z","course":"ara_eg_for_eng","job":"#967·AR (plan #518·AQ d/39e905a4)","why":"apply ara_eg_for_eng fix plan d/39e905a4 against the 7 Dec 03:40Z copy","computed_from":"nightly copy (~/ssi-restore)","created_at":"2026-12-08T16:27:13.414Z","ops":1018}
+{"op":"lego.update","lego_id":"S0082L02","set":{"known_text":"no"},"expect":{"known_text":"no","target_text":"لأ"},"guard":"insert F7:1554"}
+{"op":"seed.update","seed_number":82,"set":{"known_text":"I'm not going to wait for you. Why not?"},"expect":{"known_text":"I'm not going to wait for you. Why not?","target_text":"أنا مش حاستناك. ليه لأ؟"},"guard":"insert F7:1554"}
+{"op":"lego.update","lego_id":"S0093L01","set":{"known_text":"we go"},"expect":{"known_text":"we go","target_text":"نمشي"},"guard":"insert F7:1557"}
+{"op":"seed.update","seed_number":93,"set":{"known_text":"It's time to go now."},"expect":{"known_text":"It's time to go now.","target_text":"الوقت إن نمشي دلوقتي."},"guard":"insert F7:1557"}
+{"op":"lego.update","lego_id":"S0101L01","set":{"known_text":"the language"},"expect":{"known_text":"the language","target_text":"اللغة"},"guard":"insert F7:1558"}
+{"op":"seed.update","seed_number":101,"set":{"known_text":"I'm enjoying finding out more about this language."},"expect":{"known_text":"I'm enjoying finding out more about this language.","target_text":"أنا بستمتع إني أعرف أكتر على اللغة دي."},"guard":"insert F7:1558"}
+{"op":"lego.update","lego_id":"S0135L02","set":{"known_text":"you reckon"},"expect":{"known_text":"you reckon","target_text":"بتفكر"},"guard":"insert F7:1564"}
+{"op":"seed.update","seed_number":135,"set":{"known_text":"I don't know why you think that it's so good."},"expect":{"known_text":"I don't know why you think that it's so good.","target_text":"أنا مش عارف ليه بتفكر إنه كويس قوي."},"guard":"insert F7:1564"}
+{"op":"lego.update","lego_id":"S0144L01","set":{"known_text":"I woke up"},"expect":{"known_text":"I woke up","target_text":"صحيت"},"guard":"insert F7:1565"}
+{"op":"seed.update","seed_number":144,"set":{"known_text":"I woke earlier than I wanted to this morning."},"expect":{"known_text":"I woke earlier than I wanted to this morning.","target_text":"أنا صحيت بدري من اللي كنت عايز الصبح."},"guard":"insert F7:1565"}
+{"op":"lego.update","lego_id":"S0145L01","set":{"known_text":"done"},"expect":{"known_text":"done","target_text":"خلاص"},"guard":"insert F7:1566"}
+{"op":"seed.update","seed_number":145,"set":{"known_text":"Why are you not happy any more?"},"expect":{"known_text":"Why are you not happy any more?","target_text":"ليه إنت مش مبسوط خلاص؟"},"guard":"insert F7:1566"}
+{"op":"lego.update","lego_id":"S0160L02","set":{"known_text":"the word"},"expect":{"known_text":"the word","target_text":"الكلمة"},"guard":"insert F7:1568"}
+{"op":"seed.update","seed_number":160,"set":{"known_text":"How do you say this word in Arabic?"},"expect":{"known_text":"How do you say this word in Arabic?","target_text":"إزاي بتقول الكلمة دي بالعربي؟"},"guard":"insert F7:1568"}
+{"op":"lego.update","lego_id":"S0170L01","set":{"known_text":"need it"},"expect":{"known_text":"need it","target_text":"محتاجه"},"guard":"insert F7:1570"}
+{"op":"seed.update","seed_number":170,"set":{"known_text":"I'd like you to tell me what you need."},"expect":{"known_text":"I'd like you to tell me what you need.","target_text":"أنا حابب تقول لي اللي محتاجه."},"guard":"insert F7:1570"}
+{"op":"lego.update","lego_id":"S0251L01","set":{"known_text":"until after"},"expect":{"known_text":"until after","target_text":"لحد بعد ما"},"guard":"insert F7:1577"}
+{"op":"seed.update","seed_number":251,"set":{"known_text":"I don't want to find out until after we finish."},"expect":{"known_text":"I don't want to find out until after we finish.","target_text":"أنا مش عايز أعرف لحد ما نخلص."},"guard":"insert F7:1577"}
+{"op":"lego.update","lego_id":"S0253L02","set":{"known_text":"I should be"},"expect":{"known_text":"I should be","target_text":"المفروض أبقى"},"guard":"insert F7:1578"}
+{"op":"seed.update","seed_number":253,"set":{"known_text":"I should be ready in a few minutes."},"expect":{"known_text":"I should be ready in a few minutes.","target_text":"المفروض أكون جاهز في كم دقيقة."},"guard":"insert F7:1578"}
+{"op":"lego.update","lego_id":"S0273L02","set":{"known_text":"too much work"},"expect":{"known_text":"too much work","target_text":"شغل كتير أوي"},"guard":"insert F7:1583"}
+{"op":"seed.update","seed_number":273,"set":{"known_text":"No unfortunately I've got too much work."},"expect":{"known_text":"No unfortunately I've got too much work.","target_text":"لأ للأسف عندي شغل كتير قوي."},"guard":"insert F7:1583"}
+{"op":"lego.update","lego_id":"S0287L03","set":{"known_text":"the television"},"expect":{"known_text":"the television","target_text":"التلفزيون"},"guard":"insert F7:1588"}
+{"op":"seed.update","seed_number":287,"set":{"known_text":"How many people do you know who like watching television?"},"expect":{"known_text":"How many people do you know who like watching television?","target_text":"كام واحد إنت تعرف بيحب يتفرج على التلفزيون؟"},"guard":"insert F7:1588"}
+{"op":"lego.update","lego_id":"S0314L01","set":{"known_text":"she puts it"},"expect":{"known_text":"she puts it","target_text":"تحطها"},"guard":"insert F7:1595"}
+{"op":"seed.update","seed_number":314,"set":{"known_text":"I think that she could put it on the table."},"expect":{"known_text":"I think that she could put it on the table.","target_text":"أنا بفكر إنها تقدر تحطها على الترابيزة."},"guard":"insert F7:1595"}
+{"op":"lego.update","lego_id":"S0453L01","set":{"known_text":"they saw him"},"expect":{"known_text":"they saw him","target_text":"شافوه"},"guard":"insert F7:1599"}
+{"op":"seed.update","seed_number":453,"set":{"known_text":"Did they say who they saw last night?"},"expect":{"known_text":"Did they say who they saw last night?","target_text":"هم قالوا مين اللي شافوه إمبارح بالليل؟"},"guard":"insert F7:1599"}
+{"op":"lego.update","lego_id":"S0479L01","set":{"known_text":"I do it"},"expect":{"known_text":"I do it","target_text":"أعملها"},"guard":"insert F7:1600"}
+{"op":"seed.update","seed_number":479,"set":{"known_text":"It's the least I could do."},"expect":{"known_text":"It's the least I could do.","target_text":"ده أقل حاجة أقدر أعملها."},"guard":"insert F7:1600"}
+{"op":"lego.update","lego_id":"S0076L03","set":{"known_text":"already"},"expect":{"known_text":"already","target_text":"خلاص"},"guard":"insert F1:815"}
+{"op":"lego.update","lego_id":"S0077L02","set":{"known_text":"how"},"expect":{"known_text":"how","target_text":"إزاي"},"guard":"insert F1:816"}
+{"op":"lego.update","lego_id":"S0086L01","set":{"known_text":"sadly"},"expect":{"known_text":"sadly","target_text":"للأسف"},"guard":"insert F1:817"}
+{"op":"lego.update","lego_id":"S0090L02","set":{"known_text":"fine"},"expect":{"known_text":"fine","target_text":"تمام"},"guard":"insert F1:818"}
+{"op":"lego.update","lego_id":"S0094L01","set":{"known_text":"the way"},"expect":{"known_text":"the way","target_text":"الطريقة"},"guard":"insert F1:819"}
+{"op":"lego.update","lego_id":"S0094L03","set":{"known_text":"it will work"},"expect":{"known_text":"it will work","target_text":"حاتنفع"},"guard":"insert F1:820"}
+{"op":"lego.update","lego_id":"S0095L04","set":{"known_text":"coming"},"expect":{"known_text":"coming","target_text":"جاي"},"guard":"insert F1:821"}
+{"op":"lego.update","lego_id":"S0097L01","set":{"known_text":"yes"},"expect":{"known_text":"yes","target_text":"آه"},"guard":"insert F1:822"}
+{"op":"lego.update","lego_id":"S0098L01","set":{"known_text":"I should"},"expect":{"known_text":"I should","target_text":"المفروض"},"guard":"insert F1:823"}
+{"op":"lego.update","lego_id":"S0099L01","set":{"known_text":"you ask"},"expect":{"known_text":"you ask","target_text":"تسأل"},"guard":"insert F1:824"}
+{"op":"lego.update","lego_id":"S0100L01","set":{"known_text":"you worry"},"expect":{"known_text":"you worry","target_text":"تقلق"},"guard":"insert F1:825"}
+{"op":"lego.update","lego_id":"S0100L02","set":{"known_text":"like it"},"expect":{"known_text":"like it","target_text":"شبهها"},"guard":"insert F1:826"}
+{"op":"lego.update","lego_id":"S0102L01","set":{"known_text":"we're trying"},"expect":{"known_text":"we're trying","target_text":"بنحاول"},"guard":"insert F1:828"}
+{"op":"lego.update","lego_id":"S0102L02","set":{"known_text":"we say"},"expect":{"known_text":"we say","target_text":"نقول"},"guard":"insert F1:829"}
+{"op":"lego.update","lego_id":"S0102L03","set":{"known_text":"that it"},"expect":{"known_text":"that it","target_text":"إنه"},"guard":"insert F1:830"}
+{"op":"lego.update","lego_id":"S0103L01","set":{"known_text":"we hear"},"expect":{"known_text":"we hear","target_text":"نسمع"},"guard":"insert F1:831"}
+{"op":"lego.update","lego_id":"S0104L01","set":{"known_text":"we need"},"expect":{"known_text":"we need","target_text":"محتاجين"},"guard":"insert F1:832"}
+{"op":"lego.update","lego_id":"S0104L02","set":{"known_text":"we change"},"expect":{"known_text":"we change","target_text":"نغير"},"guard":"insert F1:833"}
+{"op":"lego.update","lego_id":"S0104L03","set":{"known_text":"we're doing it"},"expect":{"known_text":"we're doing it","target_text":"بنعمله"},"guard":"insert F1:834"}
+{"op":"lego.update","lego_id":"S0105L01","set":{"known_text":"the reason"},"expect":{"known_text":"the reason","target_text":"السبب"},"guard":"insert F1:835"}
+{"op":"lego.update","lego_id":"S0107L01","set":{"known_text":"we hoped"},"expect":{"known_text":"we hoped","target_text":"اتمنينا"},"guard":"insert F1:836"}
+{"op":"lego.update","lego_id":"S0107L02","set":{"known_text":"we see"},"expect":{"known_text":"we see","target_text":"نشوف"},"guard":"insert F1:837"}
+{"op":"lego.update","lego_id":"S0107L03","set":{"known_text":"doing it"},"expect":{"known_text":"doing it","target_text":"بتعمله"},"guard":"insert F1:838"}
+{"op":"lego.update","lego_id":"S0110L01","set":{"known_text":"friends"},"expect":{"known_text":"friends","target_text":"أصحاب"},"guard":"insert F1:839"}
+{"op":"lego.update","lego_id":"S0110L02","set":{"known_text":"we finish"},"expect":{"known_text":"we finish","target_text":"نخلص"},"guard":"insert F1:840"}
+{"op":"lego.update","lego_id":"S0110L03","set":{"known_text":"we relax"},"expect":{"known_text":"we relax","target_text":"نرتاح"},"guard":"insert F1:841"}
+{"op":"lego.update","lego_id":"S0111L01","set":{"known_text":"it changes"},"expect":{"known_text":"it changes","target_text":"بتغير"},"guard":"insert F1:842"}
+{"op":"lego.update","lego_id":"S0111L02","set":{"known_text":"our brain"},"expect":{"known_text":"our brain","target_text":"مخنا"},"guard":"insert F1:843"}
+{"op":"lego.update","lego_id":"S0114L01","set":{"known_text":"I'm doing"},"expect":{"known_text":"I'm doing","target_text":"بعمل"},"guard":"insert F1:844"}
+{"op":"lego.update","lego_id":"S0114L02","set":{"known_text":"worse"},"expect":{"known_text":"worse","target_text":"أوحش"},"guard":"insert F1:845"}
+{"op":"lego.update","lego_id":"S0115L01","set":{"known_text":"conversation"},"expect":{"known_text":"conversation","target_text":"محادثة"},"guard":"insert F1:846"}
+{"op":"lego.update","lego_id":"S0116L01","set":{"known_text":"choice"},"expect":{"known_text":"choice","target_text":"اختيار"},"guard":"insert F1:847"}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0028L01B04","expect":{"known_text":"useful now","target_text":"مفيد دلوقتي"},"fam":"F1","line":60}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0032L01B03","expect":{"known_text":"show me now","target_text":"توريني دلوقتي"},"fam":"F1","line":61}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0036L02B02","expect":{"known_text":"the story here","target_text":"القصة هنا"},"fam":"F1","line":62}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0062L02B03","expect":{"known_text":"the time now","target_text":"الوقت دلوقتي"},"fam":"F1","line":67}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0065L01B03","expect":{"known_text":"key today","target_text":"مهم النهارده"},"fam":"F1","line":68}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0076L01B01","expect":{"known_text":"happy before","target_text":"مبسوط قبل"},"fam":"F1","line":69}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0076L03B01","expect":{"known_text":"already before","target_text":"خلاص قبل"},"fam":"F1","line":71}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0076L03B02","expect":{"known_text":"done now","target_text":"خلاص دلوقتي"},"fam":"F1","line":72}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0076L03B03","expect":{"known_text":"already done today","target_text":"خلاص النهارده كده"},"fam":"F1","line":73}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0077L01B01","expect":{"known_text":"surprised before","target_text":"متفاجئ قبل"},"fam":"F1","line":74}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0077L02B01","expect":{"known_text":"how before","target_text":"إزاي قبل"},"fam":"F1","line":75}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0077L02B02","expect":{"known_text":"how here","target_text":"إزاي هنا"},"fam":"F1","line":76}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0077L02B03","expect":{"known_text":"how today","target_text":"إزاي النهارده"},"fam":"F1","line":77}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0077L04B01","expect":{"known_text":"I started before","target_text":"بدأت قبل"},"fam":"F1","line":78}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0078L01B01","expect":{"known_text":"understanding before","target_text":"فاهم قبل"},"fam":"F1","line":81}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0078L01B03","expect":{"known_text":"understanding today","target_text":"فاهم النهارده كده"},"fam":"F1","line":82}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0078L02B01","expect":{"known_text":"you said it before","target_text":"قلته قبل"},"fam":"F1","line":83}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0079L01B01","expect":{"known_text":"when question before","target_text":"إمتى قبل كده"},"fam":"F1","line":85}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0080L01B01","expect":{"known_text":"sure before","target_text":"متأكد قبل"},"fam":"F1","line":86}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0080L02B01","expect":{"known_text":"I'll be before","target_text":"حاكون قبل"},"fam":"F1","line":87}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0082L01B01","expect":{"known_text":"I'll wait for you before","target_text":"حاستناك قبل"},"fam":"F1","line":89}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0082L02B01","expect":{"known_text":"no before","target_text":"لأ قبل"},"fam":"F1","line":92}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0082L02B02","expect":{"known_text":"no here","target_text":"لأ هنا"},"fam":"F1","line":93}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0083L02B01","expect":{"known_text":"your friend before","target_text":"صاحبك قبل"},"fam":"F1","line":94}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0083L02U03","expect":{"known_text":"your friend today","target_text":"صاحبك النهارده"},"fam":"F1","line":96}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0084L01B01","expect":{"known_text":"he said it before","target_text":"قاله قبل"},"fam":"F1","line":97}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0084L01B03","expect":{"known_text":"he said it today","target_text":"قاله النهارده كده"},"fam":"F1","line":98}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0084L02B01","expect":{"known_text":"my friend before","target_text":"صاحبي قبل"},"fam":"F1","line":100}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0084L02B02","expect":{"known_text":"my friend from before","target_text":"صاحبي من قبل"},"fam":"F1","line":101}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0084L02U03","expect":{"known_text":"my friend today","target_text":"صاحبي النهارده"},"fam":"F1","line":103}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0086L01B01","expect":{"known_text":"sadly before","target_text":"للأسف قبل"},"fam":"F1","line":104}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0086L01B02","expect":{"known_text":"sadly today","target_text":"للأسف النهارده"},"fam":"F1","line":105}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0086L01B03","expect":{"known_text":"sadly here","target_text":"للأسف هنا كده"},"fam":"F1","line":106}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0087L01B01","expect":{"known_text":"they before","target_text":"هم قبل"},"fam":"F1","line":107}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0087L01B03","expect":{"known_text":"they today","target_text":"هم النهارده كده"},"fam":"F1","line":108}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0087L02B01","expect":{"known_text":"I know them before","target_text":"أعرفهم قبل"},"fam":"F1","line":110}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0087L02U04","expect":{"known_text":"I know them today","target_text":"أعرفهم النهارده"},"fam":"F1","line":112}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0088L01B02","expect":{"known_text":"talk with before","target_text":"أتكلم مع قبل"},"fam":"F1","line":113}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0088L01B03","expect":{"known_text":"talk with here","target_text":"أتكلم مع هنا"},"fam":"F1","line":114}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0088L01B04","expect":{"known_text":"talk with today","target_text":"أتكلم مع النهارده كده"},"fam":"F1","line":115}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0089L01B01","expect":{"known_text":"I did before","target_text":"عملت قبل"},"fam":"F1","line":116}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0089L01B02","expect":{"known_text":"I did from before","target_text":"عملت من قبل"},"fam":"F1","line":117}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0089L01U02","expect":{"known_text":"I did it today","target_text":"عملت النهارده"},"fam":"F1","line":118}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0089L01U03","expect":{"known_text":"I did it before","target_text":"عملت قبل كده"},"fam":"F1","line":119}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0089L02B01","expect":{"known_text":"short before","target_text":"قصير قبل"},"fam":"F1","line":120}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0089L02B02","expect":{"known_text":"short here","target_text":"قصير هنا"},"fam":"F1","line":121}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0090L01B01","expect":{"known_text":"it would be before","target_text":"يبقى قبل"},"fam":"F1","line":122}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0090L01B02","expect":{"known_text":"it would be from before","target_text":"يبقى من قبل"},"fam":"F1","line":123}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0090L02B01","expect":{"known_text":"fine before","target_text":"تمام قبل"},"fam":"F1","line":124}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0090L02B02","expect":{"known_text":"fine here","target_text":"تمام هنا"},"fam":"F1","line":125}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0090L02B03","expect":{"known_text":"fine today","target_text":"تمام النهارده كده"},"fam":"F1","line":126}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0090L02U04","expect":{"known_text":"great today","target_text":"تمام النهارده"},"fam":"F1","line":127}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0091L01B01","expect":{"known_text":"you think before","target_text":"تفكر قبل"},"fam":"F1","line":128}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0091L01B02","expect":{"known_text":"you think here","target_text":"تفكر هنا"},"fam":"F1","line":129}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0091L02B01","expect":{"known_text":"you answer before","target_text":"ترد قبل"},"fam":"F1","line":130}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0091L02B02","expect":{"known_text":"you answer from before","target_text":"ترد من قبل"},"fam":"F1","line":131}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0091L02U05","expect":{"known_text":"you answer today","target_text":"ترد النهارده"},"fam":"F1","line":132}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0093L01B01","expect":{"known_text":"we go before","target_text":"نمشي قبل"},"fam":"F1","line":133}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0093L01B02","expect":{"known_text":"we go here","target_text":"نمشي هنا"},"fam":"F1","line":134}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0093L01U05","expect":{"known_text":"we go today","target_text":"نمشي النهارده"},"fam":"F1","line":136}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L01B01","expect":{"known_text":"the way before","target_text":"الطريقة قبل"},"fam":"F1","line":137}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L01B02","expect":{"known_text":"the way from before","target_text":"الطريقة من قبل"},"fam":"F1","line":138}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L01B03","expect":{"known_text":"the way today","target_text":"الطريقة النهارده كده"},"fam":"F1","line":139}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L01U04","expect":{"known_text":"the way here","target_text":"الطريقة هنا"},"fam":"F1","line":140}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L01U05","expect":{"known_text":"the way today","target_text":"الطريقة النهارده"},"fam":"F1","line":141}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L02B01","expect":{"known_text":"the only before","target_text":"الوحيدة قبل"},"fam":"F1","line":142}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L02B02","expect":{"known_text":"the only here","target_text":"الوحيدة هنا"},"fam":"F1","line":143}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L03B01","expect":{"known_text":"it will work before","target_text":"حاتنفع قبل"},"fam":"F1","line":144}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L03B02","expect":{"known_text":"it will work from before","target_text":"حاتنفع من قبل"},"fam":"F1","line":145}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0094L03B03","expect":{"known_text":"it will work today","target_text":"حاتنفع النهارده كده"},"fam":"F1","line":146}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L01B01","expect":{"known_text":"you go back before","target_text":"ترجع قبل"},"fam":"F1","line":149}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L01B02","expect":{"known_text":"you go back from before","target_text":"ترجع من قبل"},"fam":"F1","line":150}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L01U02","expect":{"known_text":"you go back today","target_text":"ترجع النهارده"},"fam":"F1","line":151}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L01U05","expect":{"known_text":"you go back now","target_text":"ترجع دلوقتي"},"fam":"F1","line":152}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L02B01","expect":{"known_text":"the house before","target_text":"البيت قبل"},"fam":"F1","line":153}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L02U04","expect":{"known_text":"the house today","target_text":"البيت النهارده"},"fam":"F1","line":155}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L03B01","expect":{"known_text":"the bus before","target_text":"الأوتوبيس قبل"},"fam":"F1","line":156}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L03B02","expect":{"known_text":"the bus from before","target_text":"الأوتوبيس من قبل"},"fam":"F1","line":157}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L03U03","expect":{"known_text":"the bus today","target_text":"الأوتوبيس النهارده"},"fam":"F1","line":158}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L03U05","expect":{"known_text":"the bus here","target_text":"الأوتوبيس هنا"},"fam":"F1","line":159}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L04B01","expect":{"known_text":"coming before","target_text":"جاي قبل"},"fam":"F1","line":160}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L04B02","expect":{"known_text":"coming from before","target_text":"جاي من قبل"},"fam":"F1","line":161}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L04B03","expect":{"known_text":"coming today","target_text":"جاي النهارده كده"},"fam":"F1","line":162}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0096L01B02","expect":{"known_text":"I need a little before","target_text":"محتاج شوية قبل"},"fam":"F1","line":163}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0096L01B03","expect":{"known_text":"I need a little from before","target_text":"محتاج شوية من قبل"},"fam":"F1","line":164}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0097L01B01","expect":{"known_text":"yes before","target_text":"آه قبل"},"fam":"F1","line":165}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0097L01B02","expect":{"known_text":"yes here","target_text":"آه هنا"},"fam":"F1","line":166}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0097L01B03","expect":{"known_text":"yes today","target_text":"آه النهارده كده"},"fam":"F1","line":167}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0097L01U04","expect":{"known_text":"yes today","target_text":"آه النهارده"},"fam":"F1","line":168}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0098L01B01","expect":{"known_text":"I should before","target_text":"المفروض قبل"},"fam":"F1","line":169}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0098L01B02","expect":{"known_text":"I should here","target_text":"المفروض هنا"},"fam":"F1","line":170}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0098L01B03","expect":{"known_text":"I should today","target_text":"المفروض النهارده كده"},"fam":"F1","line":171}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0098L02B01","expect":{"known_text":"I play before","target_text":"ألعب قبل"},"fam":"F1","line":172}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0098L02B02","expect":{"known_text":"I play from before","target_text":"ألعب من قبل"},"fam":"F1","line":173}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0098L02U02","expect":{"known_text":"I play today","target_text":"ألعب النهارده"},"fam":"F1","line":174}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0098L02U03","expect":{"known_text":"I play here","target_text":"ألعب هنا"},"fam":"F1","line":175}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0099L01B01","expect":{"known_text":"you ask before","target_text":"تسأل قبل"},"fam":"F1","line":176}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0099L01B02","expect":{"known_text":"you ask here","target_text":"تسأل هنا"},"fam":"F1","line":177}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0099L01B03","expect":{"known_text":"you ask today","target_text":"تسأل النهارده كده"},"fam":"F1","line":178}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0099L01U03","expect":{"known_text":"you ask today","target_text":"تسأل النهارده"},"fam":"F1","line":179}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0099L02B01","expect":{"known_text":"it works before","target_text":"بتنفع قبل"},"fam":"F1","line":180}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0099L02B03","expect":{"known_text":"it works today","target_text":"بتنفع النهارده كده"},"fam":"F1","line":182}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0100L01B01","expect":{"known_text":"you worry before","target_text":"تقلق قبل"},"fam":"F1","line":184}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0100L01B02","expect":{"known_text":"you worry here","target_text":"تقلق هنا"},"fam":"F1","line":185}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0100L01B03","expect":{"known_text":"you worry today","target_text":"تقلق النهارده كده"},"fam":"F1","line":186}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0100L01U03","expect":{"known_text":"you worry today","target_text":"تقلق النهارده"},"fam":"F1","line":187}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0100L02B01","expect":{"known_text":"like it before","target_text":"شبهها قبل"},"fam":"F1","line":188}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0100L02B02","expect":{"known_text":"like it here","target_text":"شبهها هنا"},"fam":"F1","line":189}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0100L02B03","expect":{"known_text":"like it today","target_text":"شبهها النهارده كده"},"fam":"F1","line":190}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0101L01B01","expect":{"known_text":"the language before","target_text":"اللغة قبل"},"fam":"F1","line":191}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0101L01B02","expect":{"known_text":"the language here","target_text":"اللغة هنا"},"fam":"F1","line":192}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0101L01B03","expect":{"known_text":"the language today","target_text":"اللغة النهارده كده"},"fam":"F1","line":193}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0101L01U04","expect":{"known_text":"the language today","target_text":"اللغة النهارده"},"fam":"F1","line":194}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L01B01","expect":{"known_text":"we're trying before","target_text":"بنحاول قبل"},"fam":"F1","line":195}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L01B02","expect":{"known_text":"we're trying from before","target_text":"بنحاول من قبل"},"fam":"F1","line":196}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L01B03","expect":{"known_text":"we're trying today","target_text":"بنحاول النهارده كده"},"fam":"F1","line":197}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L02B01","expect":{"known_text":"we say before","target_text":"نقول قبل"},"fam":"F1","line":199}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L02B02","expect":{"known_text":"we say from before","target_text":"نقول من قبل"},"fam":"F1","line":200}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L02B03","expect":{"known_text":"we say today","target_text":"نقول النهارده كده"},"fam":"F1","line":201}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L02U03","expect":{"known_text":"we say today","target_text":"نقول النهارده"},"fam":"F1","line":202}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L02U04","expect":{"known_text":"we say here","target_text":"نقول هنا"},"fam":"F1","line":203}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L03B01","expect":{"known_text":"that it before","target_text":"إنه قبل"},"fam":"F1","line":204}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L03B02","expect":{"known_text":"that it from before","target_text":"إنه من قبل"},"fam":"F1","line":205}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L03B03","expect":{"known_text":"that it today","target_text":"إنه النهارده كده"},"fam":"F1","line":206}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0102L03U04","expect":{"known_text":"that it's here","target_text":"إنه هنا"},"fam":"F1","line":207}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0103L01B01","expect":{"known_text":"we hear before","target_text":"نسمع قبل"},"fam":"F1","line":208}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0103L01B02","expect":{"known_text":"we hear here","target_text":"نسمع هنا"},"fam":"F1","line":209}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0103L01B03","expect":{"known_text":"we hear today","target_text":"نسمع النهارده كده"},"fam":"F1","line":210}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0103L01U03","expect":{"known_text":"we hear today","target_text":"نسمع النهارده"},"fam":"F1","line":211}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L01B01","expect":{"known_text":"we need before","target_text":"محتاجين قبل"},"fam":"F1","line":212}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L01B02","expect":{"known_text":"we need here","target_text":"محتاجين هنا"},"fam":"F1","line":213}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L01B03","expect":{"known_text":"we need today","target_text":"محتاجين النهارده كده"},"fam":"F1","line":214}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L02B01","expect":{"known_text":"we change before","target_text":"نغير قبل"},"fam":"F1","line":215}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L02B02","expect":{"known_text":"we change here","target_text":"نغير هنا"},"fam":"F1","line":216}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L02B03","expect":{"known_text":"we change today","target_text":"نغير النهارده كده"},"fam":"F1","line":217}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L02U02","expect":{"known_text":"we change today","target_text":"نغير النهارده"},"fam":"F1","line":218}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L03B01","expect":{"known_text":"we're doing it before","target_text":"بنعمله قبل"},"fam":"F1","line":219}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L03B02","expect":{"known_text":"we're doing it from before","target_text":"بنعمله من قبل"},"fam":"F1","line":220}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0104L03B03","expect":{"known_text":"we're doing it today","target_text":"بنعمله النهارده كده"},"fam":"F1","line":221}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0105L01B01","expect":{"known_text":"the reason before","target_text":"السبب قبل"},"fam":"F1","line":224}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0105L01B02","expect":{"known_text":"the reason from before","target_text":"السبب من قبل"},"fam":"F1","line":225}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0105L01B03","expect":{"known_text":"the reason today","target_text":"السبب النهارده كده"},"fam":"F1","line":226}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0105L01U02","expect":{"known_text":"the reason here","target_text":"السبب هنا"},"fam":"F1","line":227}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0105L01U03","expect":{"known_text":"the reason today","target_text":"السبب النهارده"},"fam":"F1","line":228}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L01B01","expect":{"known_text":"we hoped before","target_text":"اتمنينا قبل"},"fam":"F1","line":229}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L01B02","expect":{"known_text":"we hoped from before","target_text":"اتمنينا من قبل"},"fam":"F1","line":230}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L01B03","expect":{"known_text":"we hoped today","target_text":"اتمنينا النهارده كده"},"fam":"F1","line":231}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L01U03","expect":{"known_text":"we hoped today","target_text":"اتمنينا النهارده"},"fam":"F1","line":232}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L02B01","expect":{"known_text":"we see before","target_text":"نشوف قبل"},"fam":"F1","line":233}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L02B02","expect":{"known_text":"we see from before","target_text":"نشوف من قبل"},"fam":"F1","line":234}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L02B03","expect":{"known_text":"we see today","target_text":"نشوف النهارده كده"},"fam":"F1","line":235}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L02U02","expect":{"known_text":"we see today","target_text":"نشوف النهارده"},"fam":"F1","line":236}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L02U03","expect":{"known_text":"we see here","target_text":"نشوف هنا"},"fam":"F1","line":237}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L03B01","expect":{"known_text":"doing it before","target_text":"بتعمله قبل"},"fam":"F1","line":238}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L03B02","expect":{"known_text":"doing it from before","target_text":"بتعمله من قبل"},"fam":"F1","line":239}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L03B03","expect":{"known_text":"doing it today","target_text":"بتعمله النهارده كده"},"fam":"F1","line":240}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0107L03U04","expect":{"known_text":"doing it today","target_text":"بتعمله النهارده"},"fam":"F1","line":241}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L01B01","expect":{"known_text":"friends before","target_text":"أصحاب قبل"},"fam":"F1","line":242}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L01B02","expect":{"known_text":"friends from before","target_text":"أصحاب من قبل"},"fam":"F1","line":243}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L01B03","expect":{"known_text":"friends today","target_text":"أصحاب النهارده كده"},"fam":"F1","line":244}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L01U02","expect":{"known_text":"friends here","target_text":"أصحاب هنا"},"fam":"F1","line":245}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L01U03","expect":{"known_text":"friends today","target_text":"أصحاب النهارده"},"fam":"F1","line":246}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L02B01","expect":{"known_text":"we finish before","target_text":"نخلص قبل"},"fam":"F1","line":247}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L02B02","expect":{"known_text":"we finish from before","target_text":"نخلص من قبل"},"fam":"F1","line":248}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L02B03","expect":{"known_text":"we finish today","target_text":"نخلص النهارده كده"},"fam":"F1","line":249}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L02U02","expect":{"known_text":"we finish today","target_text":"نخلص النهارده"},"fam":"F1","line":250}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L02U03","expect":{"known_text":"we finish here","target_text":"نخلص هنا"},"fam":"F1","line":251}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L03B01","expect":{"known_text":"we relax before","target_text":"نرتاح قبل"},"fam":"F1","line":252}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L03B02","expect":{"known_text":"we relax from before","target_text":"نرتاح من قبل"},"fam":"F1","line":253}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L03B03","expect":{"known_text":"we relax today","target_text":"نرتاح النهارده كده"},"fam":"F1","line":254}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L03U04","expect":{"known_text":"we relax today","target_text":"نرتاح النهارده"},"fam":"F1","line":255}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0110L03U05","expect":{"known_text":"we relax here","target_text":"نرتاح هنا"},"fam":"F1","line":256}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0111L01B01","expect":{"known_text":"it changes before","target_text":"بتغير قبل"},"fam":"F1","line":257}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0111L01B02","expect":{"known_text":"it changes here","target_text":"بتغير هنا"},"fam":"F1","line":258}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0111L01B03","expect":{"known_text":"it changes today","target_text":"بتغير النهارده كده"},"fam":"F1","line":259}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0111L01U02","expect":{"known_text":"it changes today","target_text":"بتغير النهارده"},"fam":"F1","line":260}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0111L02B01","expect":{"known_text":"our brain before","target_text":"مخنا قبل"},"fam":"F1","line":261}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0111L02B02","expect":{"known_text":"our brain here","target_text":"مخنا هنا"},"fam":"F1","line":262}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0111L02B03","expect":{"known_text":"our brain today","target_text":"مخنا النهارده كده"},"fam":"F1","line":263}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0111L02U04","expect":{"known_text":"our brain today","target_text":"مخنا النهارده"},"fam":"F1","line":264}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0112L01B01","expect":{"known_text":"expecting before","target_text":"متوقع قبل"},"fam":"F1","line":265}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0112L01B03","expect":{"known_text":"expecting today","target_text":"متوقع النهارده كده"},"fam":"F1","line":266}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0113L01B02","expect":{"known_text":"I can't remember before","target_text":"ما أقدرش أفتكر قبل"},"fam":"F1","line":267}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0113L01B03","expect":{"known_text":"I can't remember from before","target_text":"ما أقدرش أفتكر من قبل"},"fam":"F1","line":268}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0113L01B04","expect":{"known_text":"I can't remember today","target_text":"ما أقدرش أفتكر النهارده كده"},"fam":"F1","line":269}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0113L01U02","expect":{"known_text":"I can't remember today","target_text":"ما أقدرش أفتكر النهارده"},"fam":"F1","line":270}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0114L01B01","expect":{"known_text":"I'm doing before","target_text":"بعمل قبل"},"fam":"F1","line":271}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0114L01B02","expect":{"known_text":"I'm doing from before","target_text":"بعمل من قبل"},"fam":"F1","line":272}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0114L01B03","expect":{"known_text":"I'm doing today","target_text":"بعمل النهارده كده"},"fam":"F1","line":273}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0114L01U02","expect":{"known_text":"I'm doing today","target_text":"بعمل النهارده"},"fam":"F1","line":274}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0114L01U04","expect":{"known_text":"I'm doing here","target_text":"بعمل هنا"},"fam":"F1","line":275}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0114L02B01","expect":{"known_text":"worse before","target_text":"أوحش قبل"},"fam":"F1","line":276}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0114L02B02","expect":{"known_text":"worse here","target_text":"أوحش هنا"},"fam":"F1","line":277}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0114L02B03","expect":{"known_text":"worse today","target_text":"أوحش النهارده كده"},"fam":"F1","line":278}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0115L01B01","expect":{"known_text":"conversation before","target_text":"محادثة قبل"},"fam":"F1","line":280}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0115L01B02","expect":{"known_text":"conversation here","target_text":"محادثة هنا"},"fam":"F1","line":281}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0115L01B03","expect":{"known_text":"conversation today","target_text":"محادثة النهارده كده"},"fam":"F1","line":282}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0115L01U04","expect":{"known_text":"conversation today","target_text":"محادثة النهارده"},"fam":"F1","line":283}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0116L01B01","expect":{"known_text":"choice before","target_text":"اختيار قبل"},"fam":"F1","line":284}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0116L01B02","expect":{"known_text":"choice here","target_text":"اختيار هنا"},"fam":"F1","line":285}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0116L01B03","expect":{"known_text":"choice today","target_text":"اختيار النهارده كده"},"fam":"F1","line":286}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0116L01U04","expect":{"known_text":"choice today","target_text":"اختيار النهارده"},"fam":"F1","line":287}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0118L01B02","expect":{"known_text":"I felt before","target_text":"حسيت من قبل"},"fam":"F1","line":288}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0118L01B03","expect":{"known_text":"I felt today","target_text":"حسيت النهارده كده"},"fam":"F1","line":289}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0118L02B02","expect":{"known_text":"with it before","target_text":"بيه من قبل"},"fam":"F1","line":290}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0118L02U02","expect":{"known_text":"with it today","target_text":"بيه النهارده"},"fam":"F1","line":291}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0118L03B02","expect":{"known_text":"the pub before","target_text":"البار من قبل"},"fam":"F1","line":292}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0118L03B03","expect":{"known_text":"the pub today","target_text":"البار النهارده كده"},"fam":"F1","line":293}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0118L03U04","expect":{"known_text":"the pub today","target_text":"البار النهارده"},"fam":"F1","line":294}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0119L01B02","expect":{"known_text":"I can before","target_text":"أقدر من قبل"},"fam":"F1","line":295}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0119L01B03","expect":{"known_text":"I can today","target_text":"أقدر النهارده كده"},"fam":"F1","line":296}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0119L04B03","expect":{"known_text":"before you leave today","target_text":"قبل ما تمشي النهارده كده"},"fam":"F1","line":297}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L01B02","expect":{"known_text":"fun before","target_text":"ممتع من قبل"},"fam":"F1","line":298}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L01B03","expect":{"known_text":"fun today","target_text":"ممتع النهارده كده"},"fam":"F1","line":299}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L03B02","expect":{"known_text":"you like before","target_text":"بتحب من قبل"},"fam":"F1","line":300}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L03B03","expect":{"known_text":"you like today","target_text":"بتحب النهارده كده"},"fam":"F1","line":301}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L04B02","expect":{"known_text":"you go before","target_text":"تروح من قبل"},"fam":"F1","line":302}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L04B03","expect":{"known_text":"you go today","target_text":"تروح النهارده كده"},"fam":"F1","line":303}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L04U05","expect":{"known_text":"you go here","target_text":"تروح هنا"},"fam":"F1","line":304}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L05B02","expect":{"known_text":"by bus before","target_text":"بالأوتوبيس من قبل"},"fam":"F1","line":305}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0120L05B03","expect":{"known_text":"by bus today","target_text":"بالأوتوبيس النهارده كده"},"fam":"F1","line":306}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L01B02","expect":{"known_text":"strange before","target_text":"غريب من قبل"},"fam":"F1","line":307}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L01B03","expect":{"known_text":"strange today","target_text":"غريب النهارده كده"},"fam":"F1","line":308}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L01U04","expect":{"known_text":"strange today","target_text":"غريب النهارده"},"fam":"F1","line":309}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L02B02","expect":{"known_text":"not before","target_text":"مش من قبل"},"fam":"F1","line":310}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L02B03","expect":{"known_text":"not today","target_text":"مش النهارده كده"},"fam":"F1","line":311}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L03B02","expect":{"known_text":"you use before","target_text":"تستخدم من قبل"},"fam":"F1","line":313}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L03B03","expect":{"known_text":"you use today","target_text":"تستخدم النهارده كده"},"fam":"F1","line":314}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L04B02","expect":{"known_text":"your car before","target_text":"عربيتك من قبل"},"fam":"F1","line":315}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0121L04B03","expect":{"known_text":"your car today","target_text":"عربيتك النهارده كده"},"fam":"F1","line":316}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L01B02","expect":{"known_text":"began before","target_text":"بدأ من قبل"},"fam":"F1","line":317}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L01B03","expect":{"known_text":"began today","target_text":"بدأ النهارده كده"},"fam":"F1","line":318}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L01U02","expect":{"known_text":"began today","target_text":"بدأ النهارده"},"fam":"F1","line":319}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L02B02","expect":{"known_text":"seems before","target_text":"يبان من قبل"},"fam":"F1","line":321}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L02B03","expect":{"known_text":"seems today","target_text":"يبان النهارده كده"},"fam":"F1","line":322}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L02U04","expect":{"known_text":"it seems today","target_text":"يبان النهارده"},"fam":"F1","line":323}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L03B02","expect":{"known_text":"easier before","target_text":"أسهل من قبل"},"fam":"F1","line":324}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L03B03","expect":{"known_text":"easier today","target_text":"أسهل النهارده كده"},"fam":"F1","line":325}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L03U04","expect":{"known_text":"easier today","target_text":"أسهل النهارده"},"fam":"F1","line":327}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L04B02","expect":{"known_text":"excited before","target_text":"متحمس من قبل"},"fam":"F1","line":328}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L04B03","expect":{"known_text":"excited today","target_text":"متحمس النهارده كده"},"fam":"F1","line":329}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L06B02","expect":{"known_text":"going before","target_text":"ماشي من قبل"},"fam":"F1","line":330}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L06B03","expect":{"known_text":"going today","target_text":"ماشي النهارده كده"},"fam":"F1","line":331}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L06U04","expect":{"known_text":"going today","target_text":"ماشي النهارده"},"fam":"F1","line":332}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0124L01B02","expect":{"known_text":"I thought before","target_text":"فكرت من قبل"},"fam":"F1","line":333}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0124L01B03","expect":{"known_text":"I thought today","target_text":"فكرت النهارده كده"},"fam":"F1","line":334}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0124L01U04","expect":{"known_text":"I thought here","target_text":"فكرت هنا"},"fam":"F1","line":335}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L01B02","expect":{"known_text":"work before","target_text":"الشغل من قبل"},"fam":"F1","line":336}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L01B03","expect":{"known_text":"work today","target_text":"الشغل النهارده كده"},"fam":"F1","line":337}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L01U04","expect":{"known_text":"the work today","target_text":"الشغل النهارده"},"fam":"F1","line":338}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L01U05","expect":{"known_text":"the work here","target_text":"الشغل هنا"},"fam":"F1","line":339}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L02B02","expect":{"known_text":"changes before","target_text":"بيغير من قبل"},"fam":"F1","line":340}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L02B03","expect":{"known_text":"changes today","target_text":"بيغير النهارده كده"},"fam":"F1","line":341}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L02U04","expect":{"known_text":"it changes today","target_text":"بيغير النهارده"},"fam":"F1","line":342}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L03B02","expect":{"known_text":"shape before","target_text":"شكل من قبل"},"fam":"F1","line":343}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L03B03","expect":{"known_text":"shape today","target_text":"شكل النهارده كده"},"fam":"F1","line":344}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L03U04","expect":{"known_text":"shape today","target_text":"شكل النهارده"},"fam":"F1","line":345}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L04B02","expect":{"known_text":"brain before","target_text":"مخي من قبل"},"fam":"F1","line":346}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L04B03","expect":{"known_text":"brain today","target_text":"مخي النهارده كده"},"fam":"F1","line":347}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0126L04U01","expect":{"known_text":"my brain today","target_text":"مخي النهارده"},"fam":"F1","line":348}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0128L01B02","expect":{"known_text":"like before","target_text":"زي من قبل"},"fam":"F1","line":349}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0128L01B03","expect":{"known_text":"like today","target_text":"زي النهارده كده"},"fam":"F1","line":350}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0128L01U05","expect":{"known_text":"like today","target_text":"زي النهارده"},"fam":"F1","line":351}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0128L03B02","expect":{"known_text":"knew him before","target_text":"أعرفه من قبل"},"fam":"F1","line":352}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0128L03B03","expect":{"known_text":"knew him today","target_text":"أعرفه النهارده كده"},"fam":"F1","line":353}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0129L01B02","expect":{"known_text":"you do before","target_text":"بتعمل من قبل"},"fam":"F1","line":354}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0129L01B03","expect":{"known_text":"you do today","target_text":"بتعمل النهارده كده"},"fam":"F1","line":355}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0129L01U03","expect":{"known_text":"you do today","target_text":"بتعمل النهارده"},"fam":"F1","line":356}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0130L01B02","expect":{"known_text":"surprise before","target_text":"مفاجأة من قبل"},"fam":"F1","line":357}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0130L01B03","expect":{"known_text":"surprise today","target_text":"مفاجأة النهارده كده"},"fam":"F1","line":358}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0130L01U04","expect":{"known_text":"surprise today","target_text":"مفاجأة النهارده"},"fam":"F1","line":359}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0130L02B02","expect":{"known_text":"because before","target_text":"علشان من قبل"},"fam":"F1","line":360}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0130L02B03","expect":{"known_text":"because today","target_text":"علشان النهارده كده"},"fam":"F1","line":361}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0130L02U04","expect":{"known_text":"because today","target_text":"علشان النهارده"},"fam":"F1","line":362}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0130L02U05","expect":{"known_text":"because it's here","target_text":"علشان هنا"},"fam":"F1","line":363}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L01B02","expect":{"known_text":"ideas before","target_text":"أفكار من قبل"},"fam":"F1","line":364}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L01B03","expect":{"known_text":"ideas today","target_text":"أفكار النهارده كده"},"fam":"F1","line":365}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L01U04","expect":{"known_text":"ideas today","target_text":"أفكار النهارده"},"fam":"F1","line":366}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L01U05","expect":{"known_text":"ideas here","target_text":"أفكار هنا"},"fam":"F1","line":367}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L02B02","expect":{"known_text":"spins before","target_text":"بتلف من قبل"},"fam":"F1","line":368}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L02B03","expect":{"known_text":"spins today","target_text":"بتلف النهارده كده"},"fam":"F1","line":369}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L02U02","expect":{"known_text":"spins today","target_text":"بتلف النهارده"},"fam":"F1","line":370}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L02U04","expect":{"known_text":"spins here","target_text":"بتلف هنا"},"fam":"F1","line":371}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L03B02","expect":{"known_text":"my head before","target_text":"دماغي من قبل"},"fam":"F1","line":372}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L03B03","expect":{"known_text":"my head today","target_text":"دماغي النهارده كده"},"fam":"F1","line":373}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0131L03U05","expect":{"known_text":"my head today","target_text":"دماغي النهارده"},"fam":"F1","line":374}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L01B02","expect":{"known_text":"less before","target_text":"أقل من قبل"},"fam":"F1","line":375}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L01B03","expect":{"known_text":"less today","target_text":"أقل النهارده كده"},"fam":"F1","line":376}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L01U02","expect":{"known_text":"less today","target_text":"أقل النهارده"},"fam":"F1","line":377}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L01U05","expect":{"known_text":"less here","target_text":"أقل هنا"},"fam":"F1","line":378}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L02B02","expect":{"known_text":"excitement before","target_text":"حماس من قبل"},"fam":"F1","line":379}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L02B03","expect":{"known_text":"excitement today","target_text":"حماس النهارده كده"},"fam":"F1","line":380}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L02U03","expect":{"known_text":"excitement today","target_text":"حماس النهارده"},"fam":"F1","line":381}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L02U05","expect":{"known_text":"excitement here","target_text":"حماس هنا"},"fam":"F1","line":382}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L03B02","expect":{"known_text":"she before","target_text":"هي من قبل"},"fam":"F1","line":383}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L03B03","expect":{"known_text":"she today","target_text":"هي النهارده كده"},"fam":"F1","line":384}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L03U04","expect":{"known_text":"she today","target_text":"هي النهارده"},"fam":"F1","line":386}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L04B02","expect":{"known_text":"was saying it before","target_text":"بتقوله من قبل"},"fam":"F1","line":387}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L04B03","expect":{"known_text":"was saying it today","target_text":"بتقوله النهارده كده"},"fam":"F1","line":388}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L04U04","expect":{"known_text":"was saying it today","target_text":"بتقوله النهارده"},"fam":"F1","line":389}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0132L04U05","expect":{"known_text":"was saying it here","target_text":"بتقوله هنا"},"fam":"F1","line":390}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L01B02","expect":{"known_text":"you get to know before","target_text":"بتتعرف من قبل"},"fam":"F1","line":391}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L01B03","expect":{"known_text":"you get to know today","target_text":"بتتعرف النهارده كده"},"fam":"F1","line":392}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L01U04","expect":{"known_text":"you get to know today","target_text":"بتتعرف النهارده"},"fam":"F1","line":393}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L01U05","expect":{"known_text":"you get to know here","target_text":"بتتعرف هنا"},"fam":"F1","line":394}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L02B02","expect":{"known_text":"on before","target_text":"على من قبل"},"fam":"F1","line":395}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L02B03","expect":{"known_text":"on today","target_text":"على النهارده كده"},"fam":"F1","line":396}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L02U04","expect":{"known_text":"on today","target_text":"على النهارده"},"fam":"F1","line":397}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L03B02","expect":{"known_text":"you work before","target_text":"تشتغل من قبل"},"fam":"F1","line":398}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L03B03","expect":{"known_text":"you work today","target_text":"تشتغل النهارده كده"},"fam":"F1","line":399}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L03U02","expect":{"known_text":"you work here","target_text":"تشتغل هنا"},"fam":"F1","line":400}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L04B02","expect":{"known_text":"with him before","target_text":"معاه من قبل"},"fam":"F1","line":401}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L04B03","expect":{"known_text":"with him today","target_text":"معاه النهارده كده"},"fam":"F1","line":402}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L04U04","expect":{"known_text":"with him today","target_text":"معاه النهارده"},"fam":"F1","line":403}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L04U05","expect":{"known_text":"with him here","target_text":"معاه هنا"},"fam":"F1","line":404}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L05B02","expect":{"known_text":"jointly before","target_text":"سوا من قبل"},"fam":"F1","line":405}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L05B03","expect":{"known_text":"jointly today","target_text":"سوا النهارده كده"},"fam":"F1","line":406}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L05U04","expect":{"known_text":"jointly today","target_text":"سوا النهارده"},"fam":"F1","line":407}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L05U05","expect":{"known_text":"jointly here","target_text":"سوا هنا"},"fam":"F1","line":408}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L01B02","expect":{"known_text":"problem before","target_text":"مشكلة من قبل"},"fam":"F1","line":409}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L01B03","expect":{"known_text":"problem today","target_text":"مشكلة النهارده كده"},"fam":"F1","line":410}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L01U03","expect":{"known_text":"problem today","target_text":"مشكلة النهارده"},"fam":"F1","line":411}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L02B02","expect":{"known_text":"difficult before","target_text":"صعبة من قبل"},"fam":"F1","line":412}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L02B03","expect":{"known_text":"difficult today","target_text":"صعبة النهارده كده"},"fam":"F1","line":413}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L02U02","expect":{"known_text":"difficult today","target_text":"صعبة النهارده"},"fam":"F1","line":414}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L03B02","expect":{"known_text":"with them before","target_text":"معاهم من قبل"},"fam":"F1","line":415}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L03B03","expect":{"known_text":"with them today","target_text":"معاهم النهارده كده"},"fam":"F1","line":416}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0134L03U04","expect":{"known_text":"with them today","target_text":"معاهم النهارده"},"fam":"F1","line":417}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0135L02B02","expect":{"known_text":"you reckon before","target_text":"بتفكر من قبل"},"fam":"F1","line":418}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0135L02B03","expect":{"known_text":"you reckon today","target_text":"بتفكر النهارده كده"},"fam":"F1","line":419}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0135L02U04","expect":{"known_text":"you reckon today","target_text":"بتفكر النهارده"},"fam":"F1","line":420}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0135L02U05","expect":{"known_text":"you reckon here","target_text":"بتفكر هنا"},"fam":"F1","line":421}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L01B02","expect":{"known_text":"of course before","target_text":"طبعًا من قبل"},"fam":"F1","line":422}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L01B03","expect":{"known_text":"of course today","target_text":"طبعًا النهارده كده"},"fam":"F1","line":423}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L01U01","expect":{"known_text":"of course today","target_text":"طبعًا النهارده"},"fam":"F1","line":424}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L01U05","expect":{"known_text":"of course here","target_text":"طبعًا هنا"},"fam":"F1","line":425}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L03B02","expect":{"known_text":"ask her before","target_text":"تسألها من قبل"},"fam":"F1","line":426}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L03B03","expect":{"known_text":"ask her today","target_text":"تسألها النهارده كده"},"fam":"F1","line":427}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L03U03","expect":{"known_text":"ask her today","target_text":"تسألها النهارده"},"fam":"F1","line":428}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L03U05","expect":{"known_text":"you ask her here","target_text":"تسألها هنا"},"fam":"F1","line":429}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L04B02","expect":{"known_text":"my friend before","target_text":"صاحبتي من قبل"},"fam":"F1","line":430}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L04B03","expect":{"known_text":"my friend today","target_text":"صاحبتي النهارده كده"},"fam":"F1","line":431}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L04U03","expect":{"known_text":"my friend today","target_text":"صاحبتي النهارده"},"fam":"F1","line":432}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0136L04U05","expect":{"known_text":"my friend here","target_text":"صاحبتي هنا"},"fam":"F1","line":433}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L01B02","expect":{"known_text":"tops before","target_text":"أهم من قبل"},"fam":"F1","line":434}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L01B03","expect":{"known_text":"tops today","target_text":"أهم النهارده كده"},"fam":"F1","line":435}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L01U01","expect":{"known_text":"tops today","target_text":"أهم النهارده"},"fam":"F1","line":436}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L01U05","expect":{"known_text":"tops here","target_text":"أهم هنا"},"fam":"F1","line":437}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L02B02","expect":{"known_text":"you talk before","target_text":"تتكلم من قبل"},"fam":"F1","line":438}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L02B03","expect":{"known_text":"you talk today","target_text":"تتكلم النهارده كده"},"fam":"F1","line":439}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L02U03","expect":{"known_text":"you talk today","target_text":"تتكلم النهارده"},"fam":"F1","line":440}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L02U05","expect":{"known_text":"you talk here","target_text":"تتكلم هنا"},"fam":"F1","line":441}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L03B02","expect":{"known_text":"you be before","target_text":"تكون من قبل"},"fam":"F1","line":442}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L03B03","expect":{"known_text":"you be today","target_text":"تكون النهارده كده"},"fam":"F1","line":443}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L03U03","expect":{"known_text":"you be today","target_text":"تكون النهارده"},"fam":"F1","line":444}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L03U05","expect":{"known_text":"you be here","target_text":"تكون هنا"},"fam":"F1","line":445}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L04B02","expect":{"known_text":"perfect before","target_text":"كامل من قبل"},"fam":"F1","line":446}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L04B03","expect":{"known_text":"perfect today","target_text":"كامل النهارده كده"},"fam":"F1","line":447}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L04U03","expect":{"known_text":"perfect today","target_text":"كامل النهارده"},"fam":"F1","line":448}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0137L04U05","expect":{"known_text":"perfect here","target_text":"كامل هنا"},"fam":"F1","line":449}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L02B02","expect":{"known_text":"he was before","target_text":"كان من قبل"},"fam":"F1","line":450}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L02B03","expect":{"known_text":"he was today","target_text":"كان النهارده كده"},"fam":"F1","line":451}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L02U04","expect":{"known_text":"he was today","target_text":"كان النهارده"},"fam":"F1","line":453}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L03B02","expect":{"known_text":"wanted us before","target_text":"عايزنا من قبل"},"fam":"F1","line":454}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L03B03","expect":{"known_text":"wanted us today","target_text":"عايزنا النهارده كده"},"fam":"F1","line":455}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L03U02","expect":{"known_text":"he wanted us today","target_text":"عايزنا النهارده"},"fam":"F1","line":456}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L03U03","expect":{"known_text":"wanted us here","target_text":"عايزنا هنا"},"fam":"F1","line":457}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L04B02","expect":{"known_text":"we meet before","target_text":"نتقابل من قبل"},"fam":"F1","line":458}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L04B03","expect":{"known_text":"we meet today","target_text":"نتقابل النهارده كده"},"fam":"F1","line":459}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L04U04","expect":{"known_text":"we meet today","target_text":"نتقابل النهارده"},"fam":"F1","line":460}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0138L04U05","expect":{"known_text":"we meet here","target_text":"نتقابل هنا"},"fam":"F1","line":461}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L01B02","expect":{"known_text":"sorry before","target_text":"آسف من قبل"},"fam":"F1","line":462}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L01B03","expect":{"known_text":"sorry today","target_text":"آسف النهارده كده"},"fam":"F1","line":463}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L02B02","expect":{"known_text":"that I before","target_text":"إني من قبل"},"fam":"F1","line":464}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L02B03","expect":{"known_text":"that I today","target_text":"إني النهارده كده"},"fam":"F1","line":465}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L02U02","expect":{"known_text":"that I am here","target_text":"إني هنا"},"fam":"F1","line":466}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L02U05","expect":{"known_text":"that I today","target_text":"إني النهارده"},"fam":"F1","line":467}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L03B02","expect":{"known_text":"I need before","target_text":"محتاج من قبل"},"fam":"F1","line":468}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L03B03","expect":{"known_text":"I need today","target_text":"محتاج النهارده كده"},"fam":"F1","line":469}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L03U03","expect":{"known_text":"I need today","target_text":"محتاج النهارده"},"fam":"F1","line":470}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L03U04","expect":{"known_text":"I need here","target_text":"محتاج هنا"},"fam":"F1","line":471}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L04B02","expect":{"known_text":"I leave before","target_text":"أمشي من قبل"},"fam":"F1","line":472}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L04B03","expect":{"known_text":"I leave today","target_text":"أمشي النهارده كده"},"fam":"F1","line":473}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L04U03","expect":{"known_text":"I leave today","target_text":"أمشي النهارده"},"fam":"F1","line":474}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L04U04","expect":{"known_text":"I leave here","target_text":"أمشي هنا"},"fam":"F1","line":475}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L05B02","expect":{"known_text":"early before","target_text":"بدري من قبل"},"fam":"F1","line":476}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L05B03","expect":{"known_text":"early today","target_text":"بدري النهارده كده"},"fam":"F1","line":477}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0139L05U05","expect":{"known_text":"early today","target_text":"بدري النهارده"},"fam":"F1","line":478}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L01B02","expect":{"known_text":"I can't before","target_text":"ما أقدرش من قبل"},"fam":"F1","line":479}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L01B03","expect":{"known_text":"I can't today","target_text":"ما أقدرش النهارده كده"},"fam":"F1","line":480}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L01U02","expect":{"known_text":"I can't today","target_text":"ما أقدرش النهارده"},"fam":"F1","line":481}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L01U04","expect":{"known_text":"I can't here","target_text":"ما أقدرش هنا"},"fam":"F1","line":482}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L02B02","expect":{"known_text":"I see before","target_text":"أشوف من قبل"},"fam":"F1","line":483}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L02B03","expect":{"known_text":"I see today","target_text":"أشوف النهارده كده"},"fam":"F1","line":484}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L02U03","expect":{"known_text":"I see today","target_text":"أشوف النهارده"},"fam":"F1","line":485}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L02U04","expect":{"known_text":"I see here","target_text":"أشوف هنا"},"fam":"F1","line":486}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L03B02","expect":{"known_text":"you try before","target_text":"بتحاول من قبل"},"fam":"F1","line":487}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L03B03","expect":{"known_text":"you try today","target_text":"بتحاول النهارده كده"},"fam":"F1","line":488}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L03U02","expect":{"known_text":"you try today","target_text":"بتحاول النهارده"},"fam":"F1","line":489}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0140L03U04","expect":{"known_text":"you try here","target_text":"بتحاول هنا"},"fam":"F1","line":490}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L01B02","expect":{"known_text":"there's no before","target_text":"مفيش من قبل"},"fam":"F1","line":491}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L01B03","expect":{"known_text":"there's no today","target_text":"مفيش النهارده كده"},"fam":"F1","line":492}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L01U04","expect":{"known_text":"there's no today","target_text":"مفيش النهارده"},"fam":"F1","line":493}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L01U05","expect":{"known_text":"there's no here","target_text":"مفيش هنا"},"fam":"F1","line":494}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L02B02","expect":{"known_text":"all before","target_text":"كل من قبل"},"fam":"F1","line":495}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L02B03","expect":{"known_text":"all today","target_text":"كل النهارده كده"},"fam":"F1","line":496}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L02U03","expect":{"known_text":"all today","target_text":"كل النهارده"},"fam":"F1","line":497}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L02U05","expect":{"known_text":"all here","target_text":"كل هنا"},"fam":"F1","line":498}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L03B02","expect":{"known_text":"okay before","target_text":"تمام من قبل"},"fam":"F1","line":499}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L03B03","expect":{"known_text":"okay today","target_text":"تمام النهارده كده"},"fam":"F1","line":500}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L03U03","expect":{"known_text":"it's okay today","target_text":"تمام النهارده"},"fam":"F1","line":501}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L03U05","expect":{"known_text":"okay here","target_text":"تمام هنا"},"fam":"F1","line":502}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L01B02","expect":{"known_text":"kind before","target_text":"طيب من قبل"},"fam":"F1","line":503}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L01B03","expect":{"known_text":"kind today","target_text":"طيب النهارده كده"},"fam":"F1","line":504}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L01U04","expect":{"known_text":"kind today","target_text":"طيب النهارده"},"fam":"F1","line":505}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L01U05","expect":{"known_text":"kind here","target_text":"طيب هنا"},"fam":"F1","line":506}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L02B02","expect":{"known_text":"of you before","target_text":"منك من قبل"},"fam":"F1","line":507}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L02B03","expect":{"known_text":"of you today","target_text":"منك النهارده كده"},"fam":"F1","line":508}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L02U03","expect":{"known_text":"of you today","target_text":"منك النهارده"},"fam":"F1","line":509}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L02U04","expect":{"known_text":"of you here","target_text":"منك هنا"},"fam":"F1","line":510}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L03B02","expect":{"known_text":"grateful before","target_text":"ممتن من قبل"},"fam":"F1","line":511}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L03B03","expect":{"known_text":"grateful today","target_text":"ممتن النهارده كده"},"fam":"F1","line":512}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L04B02","expect":{"known_text":"to you before","target_text":"ليك من قبل"},"fam":"F1","line":513}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L04B03","expect":{"known_text":"to you today","target_text":"ليك النهارده كده"},"fam":"F1","line":514}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L04U03","expect":{"known_text":"to you today","target_text":"ليك النهارده"},"fam":"F1","line":515}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0142L04U04","expect":{"known_text":"to you here","target_text":"ليك هنا"},"fam":"F1","line":516}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L01B02","expect":{"known_text":"same before","target_text":"نفس من قبل"},"fam":"F1","line":517}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L01B03","expect":{"known_text":"same today","target_text":"نفس النهارده كده"},"fam":"F1","line":518}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L01U02","expect":{"known_text":"same today","target_text":"نفس النهارده"},"fam":"F1","line":519}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L01U03","expect":{"known_text":"same here","target_text":"نفس هنا"},"fam":"F1","line":520}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L02B02","expect":{"known_text":"the thing before","target_text":"الحاجة من قبل"},"fam":"F1","line":521}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L02B03","expect":{"known_text":"the thing today","target_text":"الحاجة النهارده كده"},"fam":"F1","line":522}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L02U03","expect":{"known_text":"the thing today","target_text":"الحاجة النهارده"},"fam":"F1","line":523}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L04B02","expect":{"known_text":"talking before","target_text":"بنتكلم من قبل"},"fam":"F1","line":524}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L04B03","expect":{"known_text":"talking today","target_text":"بنتكلم النهارده كده"},"fam":"F1","line":525}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L04U02","expect":{"known_text":"were talking today","target_text":"بنتكلم النهارده"},"fam":"F1","line":526}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L05B02","expect":{"known_text":"about her before","target_text":"عنها من قبل"},"fam":"F1","line":527}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L05B03","expect":{"known_text":"about her today","target_text":"عنها النهارده كده"},"fam":"F1","line":528}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L05U05","expect":{"known_text":"about her today","target_text":"عنها النهارده"},"fam":"F1","line":529}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0144L01B02","expect":{"known_text":"I woke up before","target_text":"صحيت من قبل"},"fam":"F1","line":530}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0144L01B03","expect":{"known_text":"I woke up today","target_text":"صحيت النهارده كده"},"fam":"F1","line":531}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0145L01B02","expect":{"known_text":"done before","target_text":"خلاص من قبل"},"fam":"F1","line":534}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0145L01B03","expect":{"known_text":"done today","target_text":"خلاص النهارده كده"},"fam":"F1","line":535}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0145L01U02","expect":{"known_text":"it's done today","target_text":"خلاص النهارده"},"fam":"F1","line":536}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0145L01U03","expect":{"known_text":"it's done here","target_text":"خلاص هنا"},"fam":"F1","line":537}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L01B02","expect":{"known_text":"he wasn't before","target_text":"ماكانش من قبل"},"fam":"F1","line":540}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L01B03","expect":{"known_text":"he wasn't today","target_text":"ماكانش النهارده كده"},"fam":"F1","line":541}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L01U03","expect":{"known_text":"he wasn't today","target_text":"هو ماكانش النهارده"},"fam":"F1","line":543}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L02B02","expect":{"known_text":"patient before","target_text":"صبور من قبل"},"fam":"F1","line":544}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L02B03","expect":{"known_text":"patient today","target_text":"صبور النهارده كده"},"fam":"F1","line":545}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L02U04","expect":{"known_text":"patient today","target_text":"صبور النهارده"},"fam":"F1","line":546}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L02U05","expect":{"known_text":"patient here","target_text":"صبور هنا"},"fam":"F1","line":547}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L03B02","expect":{"known_text":"I couldn't before","target_text":"ما قدرتش من قبل"},"fam":"F1","line":548}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L03B03","expect":{"known_text":"I couldn't today","target_text":"ما قدرتش النهارده كده"},"fam":"F1","line":549}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L03U02","expect":{"known_text":"I couldn't today","target_text":"ما قدرتش النهارده"},"fam":"F1","line":550}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L03U03","expect":{"known_text":"I couldn't here","target_text":"ما قدرتش هنا"},"fam":"F1","line":551}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L04B02","expect":{"known_text":"reply before","target_text":"أرد من قبل"},"fam":"F1","line":552}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L04B03","expect":{"known_text":"reply today","target_text":"أرد النهارده كده"},"fam":"F1","line":553}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L04U04","expect":{"known_text":"reply today","target_text":"أرد النهارده"},"fam":"F1","line":554}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0148L04U05","expect":{"known_text":"reply here","target_text":"أرد هنا"},"fam":"F1","line":555}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0149L01B02","expect":{"known_text":"hard before","target_text":"صعب من قبل"},"fam":"F1","line":556}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0149L01B03","expect":{"known_text":"hard today","target_text":"صعب النهارده كده"},"fam":"F1","line":557}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0149L01U04","expect":{"known_text":"hard today","target_text":"صعب النهارده"},"fam":"F1","line":558}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0149L01U05","expect":{"known_text":"hard here","target_text":"صعب هنا"},"fam":"F1","line":559}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0149L03B02","expect":{"known_text":"you'll finish before","target_text":"حاتخلص من قبل"},"fam":"F1","line":560}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0149L03B03","expect":{"known_text":"you'll finish today","target_text":"حاتخلص النهارده كده"},"fam":"F1","line":561}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L01B02","expect":{"known_text":"may before","target_text":"ممكن من قبل"},"fam":"F1","line":564}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L01B03","expect":{"known_text":"may today","target_text":"ممكن النهارده كده"},"fam":"F1","line":565}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L01U04","expect":{"known_text":"may today","target_text":"ممكن النهارده"},"fam":"F1","line":566}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L02B02","expect":{"known_text":"you say before","target_text":"تقول من قبل"},"fam":"F1","line":567}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L02B03","expect":{"known_text":"you say today","target_text":"تقول النهارده كده"},"fam":"F1","line":568}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L02U03","expect":{"known_text":"you say today","target_text":"تقول النهارده"},"fam":"F1","line":569}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L02U04","expect":{"known_text":"you say here","target_text":"تقول هنا"},"fam":"F1","line":570}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L04B02","expect":{"known_text":"your name before","target_text":"اسمك من قبل"},"fam":"F1","line":571}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L04B03","expect":{"known_text":"your name today","target_text":"اسمك النهارده كده"},"fam":"F1","line":572}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L04U05","expect":{"known_text":"your name today","target_text":"اسمك النهارده"},"fam":"F1","line":573}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0151L01B02","expect":{"known_text":"happens before","target_text":"يحصل من قبل"},"fam":"F1","line":574}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0151L01B03","expect":{"known_text":"happens today","target_text":"يحصل النهارده كده"},"fam":"F1","line":575}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0151L01U04","expect":{"known_text":"happens today","target_text":"يحصل النهارده"},"fam":"F1","line":576}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L01B02","expect":{"known_text":"I did it before","target_text":"عملته من قبل"},"fam":"F1","line":577}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L01B03","expect":{"known_text":"I did it today","target_text":"عملته النهارده كده"},"fam":"F1","line":578}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L02B02","expect":{"known_text":"in a way before","target_text":"بطريقة من قبل"},"fam":"F1","line":581}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L02B03","expect":{"known_text":"in a way today","target_text":"بطريقة النهارده كده"},"fam":"F1","line":582}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L02U03","expect":{"known_text":"in a way today","target_text":"بطريقة النهارده"},"fam":"F1","line":583}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L02U05","expect":{"known_text":"in a way here","target_text":"بطريقة هنا"},"fam":"F1","line":584}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L03B02","expect":{"known_text":"different before","target_text":"تانية من قبل"},"fam":"F1","line":585}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L03B03","expect":{"known_text":"different today","target_text":"تانية النهارده كده"},"fam":"F1","line":586}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L03U03","expect":{"known_text":"different today","target_text":"تانية النهارده"},"fam":"F1","line":587}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L03U04","expect":{"known_text":"different here","target_text":"تانية هنا"},"fam":"F1","line":588}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L05B02","expect":{"known_text":"I knew before","target_text":"عرفت من قبل"},"fam":"F1","line":589}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L05B03","expect":{"known_text":"I knew today","target_text":"عرفت النهارده كده"},"fam":"F1","line":590}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L05U02","expect":{"known_text":"I knew today","target_text":"عرفت النهارده"},"fam":"F1","line":591}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L05U03","expect":{"known_text":"I knew here","target_text":"عرفت هنا"},"fam":"F1","line":592}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L06B02","expect":{"known_text":"wanted it before","target_text":"عايزه من قبل"},"fam":"F1","line":593}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L06B03","expect":{"known_text":"wanted it today","target_text":"عايزه النهارده كده"},"fam":"F1","line":594}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0152L06U05","expect":{"known_text":"wanted it today","target_text":"عايزه النهارده"},"fam":"F1","line":595}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L01B02","expect":{"known_text":"I'll say it before","target_text":"حاقوله من قبل"},"fam":"F1","line":596}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L01B03","expect":{"known_text":"I'll say it today","target_text":"حاقوله النهارده كده"},"fam":"F1","line":597}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L02B02","expect":{"known_text":"likewise before","target_text":"بنفس من قبل"},"fam":"F1","line":600}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L02B03","expect":{"known_text":"likewise today","target_text":"بنفس النهارده كده"},"fam":"F1","line":601}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L02U03","expect":{"known_text":"likewise today","target_text":"بنفس النهارده"},"fam":"F1","line":602}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L02U04","expect":{"known_text":"likewise here","target_text":"بنفس هنا"},"fam":"F1","line":603}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L04B02","expect":{"known_text":"exactly before","target_text":"بالظبط من قبل"},"fam":"F1","line":604}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L04B03","expect":{"known_text":"exactly today","target_text":"بالظبط النهارده كده"},"fam":"F1","line":605}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L04U03","expect":{"known_text":"exactly today","target_text":"بالظبط النهارده"},"fam":"F1","line":606}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0153L04U04","expect":{"known_text":"exactly here","target_text":"بالظبط هنا"},"fam":"F1","line":607}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0154L01B02","expect":{"known_text":"saturday before","target_text":"السبت من قبل"},"fam":"F1","line":608}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0154L01B03","expect":{"known_text":"saturday today","target_text":"السبت النهارده كده"},"fam":"F1","line":609}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0154L01U03","expect":{"known_text":"saturday here","target_text":"السبت هنا"},"fam":"F1","line":610}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L01B02","expect":{"known_text":"I don't mind before","target_text":"ما عنديش مانع من قبل"},"fam":"F1","line":611}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L01B03","expect":{"known_text":"I don't mind today","target_text":"ما عنديش مانع النهارده كده"},"fam":"F1","line":612}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L01U01","expect":{"known_text":"I don't mind today","target_text":"ما عنديش مانع النهارده"},"fam":"F1","line":613}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L01U02","expect":{"known_text":"I don't mind here","target_text":"ما عنديش مانع هنا"},"fam":"F1","line":614}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L02B02","expect":{"known_text":"I wait before","target_text":"أستنى من قبل"},"fam":"F1","line":615}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L02B03","expect":{"known_text":"I wait today","target_text":"أستنى النهارده كده"},"fam":"F1","line":616}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L02U02","expect":{"known_text":"I wait today","target_text":"أستنى النهارده"},"fam":"F1","line":617}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L02U03","expect":{"known_text":"I wait here","target_text":"أستنى هنا"},"fam":"F1","line":618}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L03B02","expect":{"known_text":"a few before","target_text":"كم من قبل"},"fam":"F1","line":619}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L03B03","expect":{"known_text":"a few today","target_text":"كم النهارده كده"},"fam":"F1","line":620}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L03U02","expect":{"known_text":"a few today","target_text":"كم النهارده"},"fam":"F1","line":621}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L03U03","expect":{"known_text":"a few here","target_text":"كم هنا"},"fam":"F1","line":622}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L04B02","expect":{"known_text":"minute before","target_text":"دقيقة من قبل"},"fam":"F1","line":623}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L04B03","expect":{"known_text":"minute today","target_text":"دقيقة النهارده كده"},"fam":"F1","line":624}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L04U03","expect":{"known_text":"minute today","target_text":"دقيقة النهارده"},"fam":"F1","line":625}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0155L04U04","expect":{"known_text":"minute here","target_text":"دقيقة هنا"},"fam":"F1","line":626}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0156L01B02","expect":{"known_text":"restaurant before","target_text":"مطعم من قبل"},"fam":"F1","line":627}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0156L01B03","expect":{"known_text":"restaurant today","target_text":"مطعم النهارده كده"},"fam":"F1","line":628}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0156L01U03","expect":{"known_text":"a restaurant today","target_text":"مطعم النهارده"},"fam":"F1","line":629}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0156L01U05","expect":{"known_text":"a restaurant here","target_text":"مطعم هنا"},"fam":"F1","line":630}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0156L02B02","expect":{"known_text":"tonight before","target_text":"الليلة من قبل"},"fam":"F1","line":631}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0156L02B03","expect":{"known_text":"tonight today","target_text":"الليلة النهارده كده"},"fam":"F1","line":632}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0156L02U04","expect":{"known_text":"tonight here","target_text":"الليلة هنا"},"fam":"F1","line":633}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L01B02","expect":{"known_text":"I'll be able before","target_text":"حاقدر من قبل"},"fam":"F1","line":634}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L01B03","expect":{"known_text":"I'll be able today","target_text":"حاقدر النهارده كده"},"fam":"F1","line":635}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L01U02","expect":{"known_text":"I'll be able today","target_text":"حاقدر النهارده"},"fam":"F1","line":636}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L01U03","expect":{"known_text":"I'll be able here","target_text":"حاقدر هنا"},"fam":"F1","line":637}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L02B02","expect":{"known_text":"I be before","target_text":"أكون من قبل"},"fam":"F1","line":638}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L02B03","expect":{"known_text":"I be today","target_text":"أكون النهارده كده"},"fam":"F1","line":639}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L02U03","expect":{"known_text":"I be today","target_text":"أكون النهارده"},"fam":"F1","line":640}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L02U04","expect":{"known_text":"I be here","target_text":"أكون هنا"},"fam":"F1","line":641}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L03B02","expect":{"known_text":"there before","target_text":"هناك من قبل"},"fam":"F1","line":642}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L03B03","expect":{"known_text":"there today","target_text":"هناك النهارده كده"},"fam":"F1","line":643}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L03U03","expect":{"known_text":"there today","target_text":"هناك النهارده"},"fam":"F1","line":644}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L03U04","expect":{"known_text":"there here","target_text":"هناك هنا"},"fam":"F1","line":645}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L04B02","expect":{"known_text":"the month before","target_text":"الشهر من قبل"},"fam":"F1","line":646}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L04B03","expect":{"known_text":"the month today","target_text":"الشهر النهارده كده"},"fam":"F1","line":647}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L04U02","expect":{"known_text":"the month today","target_text":"الشهر النهارده"},"fam":"F1","line":648}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L04U03","expect":{"known_text":"the month here","target_text":"الشهر هنا"},"fam":"F1","line":649}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L05B02","expect":{"known_text":"next before","target_text":"الجاي من قبل"},"fam":"F1","line":650}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L05B03","expect":{"known_text":"next today","target_text":"الجاي النهارده كده"},"fam":"F1","line":651}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L05U03","expect":{"known_text":"next today","target_text":"الجاي النهارده"},"fam":"F1","line":652}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0157L05U04","expect":{"known_text":"next here","target_text":"الجاي هنا"},"fam":"F1","line":653}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L01B02","expect":{"known_text":"let's before","target_text":"خلينا من قبل"},"fam":"F1","line":654}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L01B03","expect":{"known_text":"let's today","target_text":"خلينا النهارده كده"},"fam":"F1","line":655}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L01U03","expect":{"known_text":"let's today","target_text":"خلينا النهارده"},"fam":"F1","line":656}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L01U04","expect":{"known_text":"let's here","target_text":"خلينا هنا"},"fam":"F1","line":657}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L02B02","expect":{"known_text":"we talk before","target_text":"نتكلم من قبل"},"fam":"F1","line":658}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L02B03","expect":{"known_text":"we talk today","target_text":"نتكلم النهارده كده"},"fam":"F1","line":659}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L02U02","expect":{"known_text":"we talk today","target_text":"نتكلم النهارده"},"fam":"F1","line":660}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L02U03","expect":{"known_text":"we talk here","target_text":"نتكلم هنا"},"fam":"F1","line":661}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L03B02","expect":{"known_text":"about before","target_text":"عن من قبل"},"fam":"F1","line":662}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L03B03","expect":{"known_text":"about today","target_text":"عن النهارده كده"},"fam":"F1","line":663}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0158L03U05","expect":{"known_text":"about today","target_text":"عن النهارده"},"fam":"F1","line":664}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0159L01B02","expect":{"known_text":"I try before","target_text":"بحاول من قبل"},"fam":"F1","line":665}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0159L01B03","expect":{"known_text":"I try today","target_text":"بحاول النهارده كده"},"fam":"F1","line":666}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0159L01U02","expect":{"known_text":"I try today","target_text":"بحاول النهارده"},"fam":"F1","line":667}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0159L01U03","expect":{"known_text":"I try here","target_text":"بحاول هنا"},"fam":"F1","line":668}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0159L02B02","expect":{"known_text":"I say it before","target_text":"أقوله من قبل"},"fam":"F1","line":669}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0159L02B03","expect":{"known_text":"I say it today","target_text":"أقوله النهارده كده"},"fam":"F1","line":670}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0159L02U04","expect":{"known_text":"I say it today","target_text":"أقوله النهارده"},"fam":"F1","line":671}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0159L02U05","expect":{"known_text":"I say it here","target_text":"أقوله هنا"},"fam":"F1","line":672}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0160L01B02","expect":{"known_text":"saying before","target_text":"بتقول من قبل"},"fam":"F1","line":673}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0160L01B03","expect":{"known_text":"saying today","target_text":"بتقول النهارده كده"},"fam":"F1","line":674}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0160L01U03","expect":{"known_text":"saying today","target_text":"بتقول النهارده"},"fam":"F1","line":675}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0160L01U04","expect":{"known_text":"saying here","target_text":"بتقول هنا"},"fam":"F1","line":676}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0160L02B02","expect":{"known_text":"the word before","target_text":"الكلمة من قبل"},"fam":"F1","line":677}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0160L02B03","expect":{"known_text":"the word today","target_text":"الكلمة النهارده كده"},"fam":"F1","line":678}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0160L02U03","expect":{"known_text":"the word today","target_text":"الكلمة النهارده"},"fam":"F1","line":679}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0160L02U04","expect":{"known_text":"the word here","target_text":"الكلمة هنا"},"fam":"F1","line":680}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L01B02","expect":{"known_text":"give me before","target_text":"تديني من قبل"},"fam":"F1","line":681}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L01B03","expect":{"known_text":"give me today","target_text":"تديني النهارده كده"},"fam":"F1","line":682}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L01U03","expect":{"known_text":"give me today","target_text":"تديني النهارده"},"fam":"F1","line":683}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L01U04","expect":{"known_text":"give me here","target_text":"تديني هنا"},"fam":"F1","line":684}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L02B02","expect":{"known_text":"the book before","target_text":"الكتاب من قبل"},"fam":"F1","line":685}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L02B03","expect":{"known_text":"the book today","target_text":"الكتاب النهارده كده"},"fam":"F1","line":686}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L02U04","expect":{"known_text":"the book today","target_text":"الكتاب النهارده"},"fam":"F1","line":687}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L02U05","expect":{"known_text":"the book here","target_text":"الكتاب هنا"},"fam":"F1","line":688}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L03B02","expect":{"known_text":"sunday before","target_text":"الأحد من قبل"},"fam":"F1","line":689}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L03B03","expect":{"known_text":"sunday today","target_text":"الأحد النهارده كده"},"fam":"F1","line":690}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0161L03U05","expect":{"known_text":"sunday here","target_text":"الأحد هنا"},"fam":"F1","line":691}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0162L01B02","expect":{"known_text":"your view before","target_text":"رأيك من قبل"},"fam":"F1","line":692}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0162L01B03","expect":{"known_text":"your view today","target_text":"رأيك النهارده كده"},"fam":"F1","line":693}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0162L01U02","expect":{"known_text":"your view today","target_text":"رأيك النهارده"},"fam":"F1","line":694}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0162L01U03","expect":{"known_text":"your view here","target_text":"رأيك هنا"},"fam":"F1","line":695}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0162L02B02","expect":{"known_text":"in before","target_text":"في من قبل"},"fam":"F1","line":696}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0162L02B03","expect":{"known_text":"in today","target_text":"في النهارده كده"},"fam":"F1","line":697}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0162L02U04","expect":{"known_text":"in today","target_text":"في النهارده"},"fam":"F1","line":698}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0162L02U05","expect":{"known_text":"in here","target_text":"في هنا"},"fam":"F1","line":699}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0163L01B02","expect":{"known_text":"I think that it's fun before","target_text":"بفكر إنه ممتع من قبل"},"fam":"F1","line":700}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0163L01B03","expect":{"known_text":"I think that it's fun today","target_text":"بفكر إنه ممتع النهارده كده"},"fam":"F1","line":701}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0164L01B02","expect":{"known_text":"book before","target_text":"كتاب من قبل"},"fam":"F1","line":704}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0164L01B03","expect":{"known_text":"book today","target_text":"كتاب النهارده كده"},"fam":"F1","line":705}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0164L01U04","expect":{"known_text":"book today","target_text":"كتاب النهارده"},"fam":"F1","line":706}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0164L01U05","expect":{"known_text":"book here","target_text":"كتاب هنا"},"fam":"F1","line":707}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0165L03B02","expect":{"known_text":"true before","target_text":"حقيقي من قبل"},"fam":"F1","line":708}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0165L03B03","expect":{"known_text":"true today","target_text":"حقيقي النهارده كده"},"fam":"F1","line":709}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0165L03U05","expect":{"known_text":"true today","target_text":"حقيقي النهارده"},"fam":"F1","line":710}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0166L01B02","expect":{"known_text":"my name before","target_text":"اسمي من قبل"},"fam":"F1","line":711}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0166L01B03","expect":{"known_text":"my name today","target_text":"اسمي النهارده كده"},"fam":"F1","line":712}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0166L01U04","expect":{"known_text":"my name today","target_text":"اسمي النهارده"},"fam":"F1","line":713}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0166L01U05","expect":{"known_text":"my name here","target_text":"اسمي هنا"},"fam":"F1","line":714}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L01B02","expect":{"known_text":"you make before","target_text":"تعمل من قبل"},"fam":"F1","line":715}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L01B03","expect":{"known_text":"you make today","target_text":"تعمل النهارده كده"},"fam":"F1","line":716}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L01U03","expect":{"known_text":"you make today","target_text":"تعمل النهارده"},"fam":"F1","line":717}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L01U04","expect":{"known_text":"you make here","target_text":"تعمل هنا"},"fam":"F1","line":718}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L02B02","expect":{"known_text":"after before","target_text":"بعد من قبل"},"fam":"F1","line":719}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L02B03","expect":{"known_text":"after today","target_text":"بعد النهارده كده"},"fam":"F1","line":720}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L02U04","expect":{"known_text":"after here","target_text":"بعد هنا"},"fam":"F1","line":722}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L03B02","expect":{"known_text":"noon before","target_text":"الضهر من قبل"},"fam":"F1","line":723}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L03B03","expect":{"known_text":"noon today","target_text":"الضهر النهارده كده"},"fam":"F1","line":724}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L03U04","expect":{"known_text":"noon today","target_text":"الضهر النهارده"},"fam":"F1","line":725}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0167L03U05","expect":{"known_text":"noon here","target_text":"الضهر هنا"},"fam":"F1","line":726}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L01B02","expect":{"known_text":"then before","target_text":"بعدين من قبل"},"fam":"F1","line":727}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L01B03","expect":{"known_text":"then today","target_text":"بعدين النهارده كده"},"fam":"F1","line":728}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L01U02","expect":{"known_text":"then today","target_text":"بعدين النهارده"},"fam":"F1","line":729}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L01U03","expect":{"known_text":"then here","target_text":"بعدين هنا"},"fam":"F1","line":730}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L02B02","expect":{"known_text":"I come before","target_text":"آجي من قبل"},"fam":"F1","line":731}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L02B03","expect":{"known_text":"I come today","target_text":"آجي النهارده كده"},"fam":"F1","line":732}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L02U02","expect":{"known_text":"I come today","target_text":"آجي النهارده"},"fam":"F1","line":733}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L02U03","expect":{"known_text":"I come here","target_text":"آجي هنا"},"fam":"F1","line":734}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L03B02","expect":{"known_text":"I help before","target_text":"أساعد من قبل"},"fam":"F1","line":735}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L03B03","expect":{"known_text":"I help today","target_text":"أساعد النهارده كده"},"fam":"F1","line":736}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L03U03","expect":{"known_text":"I help today","target_text":"أساعد النهارده"},"fam":"F1","line":737}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0168L03U04","expect":{"known_text":"I help here","target_text":"أساعد هنا"},"fam":"F1","line":738}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0232L03U06","expect":{"known_text":"she remembers today","target_text":"بتفتكر النهارده"},"fam":"F1","line":754}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0233L01B03","expect":{"known_text":"a woman here","target_text":"ست هنا"},"fam":"F1","line":755}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0244L02B03","expect":{"known_text":"I've learnt today","target_text":"اتعلمت النهارده"},"fam":"F1","line":761}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0245L02B02","expect":{"known_text":"done today","target_text":"اتعملت النهارده"},"fam":"F1","line":762}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0254L01B03","expect":{"known_text":"since today","target_text":"من النهارده"},"fam":"F1","line":763}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0257L02U04","expect":{"known_text":"I like it today","target_text":"بحب النهارده"},"fam":"F1","line":764}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0277L02U03","expect":{"known_text":"vital today","target_text":"مهم النهارده"},"fam":"F1","line":769}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0277L02U05","expect":{"known_text":"vital here","target_text":"مهم هنا"},"fam":"F1","line":770}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0279L02B02","expect":{"known_text":"no time left here","target_text":"ماكانش في وقت كتير فاضل هنا"},"fam":"F1","line":771}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0281L02B02","expect":{"known_text":"my coffee here","target_text":"قهوتي هنا"},"fam":"F1","line":776}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0283L01U03","expect":{"known_text":"which of them is here?","target_text":"أنهي هنا؟"},"fam":"F1","line":777}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0283L02B03","expect":{"known_text":"your friends today","target_text":"صحابك النهارده"},"fam":"F1","line":778}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0284L01B02","expect":{"known_text":"my sister here","target_text":"أختي هنا"},"fam":"F1","line":779}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0286L02U05","expect":{"known_text":"they like to speak Arabic today","target_text":"بيحبوا يتكلموا عربي النهارده"},"fam":"F1","line":784}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0293L02U02","expect":{"known_text":"where will he meet me here?","target_text":"فين حيتقابل معايا هنا؟"},"fam":"F1","line":785}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0294L01B02","expect":{"known_text":"no time here","target_text":"معيش هنا"},"fam":"F1","line":787}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0294L01B03","expect":{"known_text":"no time today","target_text":"معيش النهارده"},"fam":"F1","line":788}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0294L01U02","expect":{"known_text":"no time here","target_text":"معيش وقت هنا"},"fam":"F1","line":790}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0294L03B03","expect":{"known_text":"I call here","target_text":"أتصل هنا"},"fam":"F1","line":792}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0295L01U04","expect":{"known_text":"I didn't say here","target_text":"ما قلتش هنا"},"fam":"F1","line":793}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0295L02U03","expect":{"known_text":"I want to finish in a day here","target_text":"إني عايز أخلص في يوم هنا"},"fam":"F1","line":794}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0295L02U04","expect":{"known_text":"I want to finish in a day today","target_text":"إني عايز أخلص في يوم النهارده"},"fam":"F1","line":795}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0297L01U04","set":{"known_text":"many people here speak Arabic"},"expect":{"known_text":"most people here speak Arabic","target_text":"ناس كتير بيتكلموا عربي هنا"},"fam":"F1","line":796}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0298L01B03","expect":{"known_text":"remaining here","target_text":"فاضلة هنا"},"fam":"F1","line":797}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0342L01B03","expect":{"known_text":"he said something now","target_text":"قال حاجة دلوقتي"},"fam":"F1","line":799}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0505L01B03","expect":{"known_text":"I don't stay here","target_text":"ما أبقاش هنا"},"fam":"F1","line":801}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0536L01B03","expect":{"known_text":"my being here","target_text":"كوني هنا"},"fam":"F1","line":808}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0605L01U03","expect":{"known_text":"we needed it here","target_text":"كنا محتاجين هنا"},"fam":"F1","line":814}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0073L02B01","set":{"known_text":"I've got something"},"expect":{"known_text":"I have something","target_text":"عندي حاجة"},"fam":"F2","line":983}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0092L02B02","expect":{"known_text":"speaking for a bit","target_text":"لمدة شوية"},"fam":"F2","line":984}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0146L04B03","set":{"known_text":"we tried to fix it but nothing seems to be working"},"expect":{"known_text":"we tried but nothing seems to work","target_text":"حاولنا نصلحها بس ولا حاجة تبان شغالة"},"fam":"F2","line":985}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0179L01B03","set":{"known_text":"you're going to do that"},"expect":{"known_text":"you'll do that","target_text":"حاتعمل ده"},"fam":"F2","line":986}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0213L01U01","set":{"known_text":"we don't know what's going to happen"},"expect":{"known_text":"we're not sure what's going to happen","target_text":"مش عارفين إيه اللي حيحصل"},"fam":"F2","line":987}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0279L02B03","expect":{"known_text":"today no time left","target_text":"النهارده ماكانش في وقت كتير فاضل"},"fam":"F2","line":988}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0286L02B03","set":{"known_text":"a lot of people who like speaking Arabic"},"expect":{"known_text":"a lot of people who like Arabic","target_text":"ناس كتير بيحبوا يتكلموا عربي"},"fam":"F2","line":989}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0286L02U04","expect":{"known_text":"all people who like Arabic","target_text":"كل ناس بيحبوا يتكلموا عربي"},"fam":"F2","line":990}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0293L02B03","set":{"known_text":"I have to find out where he's going to meet me"},"expect":{"known_text":"I have to find out","target_text":"لازم أعرف فين حيتقابل معايا"},"fam":"F2","line":991}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0295L02U05","expect":{"known_text":"finish in a day from here","target_text":"إني عايز أخلص في يوم من هنا"},"fam":"F2","line":992}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0411L01U02","expect":{"known_text":"for a long time we've wanted to reserve","target_text":"من زمان إحنا حابين نحجز"},"fam":"F2","line":993}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0489L01U01","expect":{"known_text":"I think you're not doing well","target_text":"أنا بفكر إن ما تعمليش كويس"},"fam":"F2","line":994}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0489L01U02","set":{"known_text":"because you don't make anything"},"expect":{"known_text":"because you don't do anything","target_text":"علشان ما تعمليش حاجة"},"fam":"F2","line":995}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0489L01U04","expect":{"known_text":"but you don't do a lot","target_text":"بس ما تعمليش كتير"},"fam":"F2","line":996}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0489L01U05","expect":{"known_text":"honestly you don't do it right","target_text":"بجد ما تعمليش صح"},"fam":"F2","line":997}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0492L03U02","expect":{"known_text":"because this is the best","target_text":"علشان ده الأكتر كويس"},"fam":"F2","line":998}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0492L03U05","expect":{"known_text":"this is really the best","target_text":"بجد ده الأكتر كويس"},"fam":"F2","line":999}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0534L01U03","expect":{"known_text":"I'm not sure if not going out is better","target_text":"مش متأكد لو ما نطلعش أحسن"},"fam":"F2","line":1000}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0579L01U01","set":{"known_text":"honestly we've often tried"},"expect":{"known_text":"honestly we've tried so many times","target_text":"بجد حاولنا كتير"},"fam":"F2","line":1001}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0618L01B02","set":{"known_text":"a long time"},"expect":{"known_text":"quite a while","target_text":"وقت طويل"},"fam":"F2","line":1002}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0646L01U01","expect":{"known_text":"she asked what you're doing","target_text":"هي سألت إنت بتعمل حاجة"},"fam":"F2","line":1003}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0264L01B01","expect":{"known_text":"old","target_text":"عجوز"},"fam":"F2","line":1004}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0264L01B02","expect":{"known_text":"very old","target_text":"عجوز جداً"},"fam":"F2","line":1005}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0264L01B03","expect":{"known_text":"old and good","target_text":"عجوز كويس"},"fam":"F2","line":1006}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0266L01B01","expect":{"known_text":"old","target_text":"قديم"},"fam":"F2","line":1007}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0266L01B02","expect":{"known_text":"an old friend today","target_text":"صاحب قديم النهارده"},"fam":"F2","line":1008}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0266L01U05","expect":{"known_text":"he was an old friend today","target_text":"هو كان صاحب قديم النهارده"},"fam":"F2","line":1009}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0106L05B01","expect":{"known_text":"hard","target_text":"بجد"},"fam":"F2","line":1010}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0090L02U01","set":{"known_text":"if you can speak more slowly that would be fine"},"expect":{"known_text":"if you can speak more slowly that would be great","target_text":"لو تقدر تتكلم بالراحة شوية ده يبقى تمام"},"fam":"F2","line":1011}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0090L02U02","set":{"known_text":"fine"},"expect":{"known_text":"great","target_text":"تمام"},"fam":"F2","line":1012}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0090L02U03","set":{"known_text":"that's fine"},"expect":{"known_text":"that's great","target_text":"ده تمام"},"fam":"F2","line":1013}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0090L02U05","set":{"known_text":"you're fine"},"expect":{"known_text":"you're great","target_text":"إنت تمام"},"fam":"F2","line":1014}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0492L04U01","set":{"known_text":"I think this is the most exciting"},"expect":{"known_text":"I think this is the most interesting","target_text":"أنا بفكر إن ده الأكتر إثارة"},"fam":"F2","line":1015}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0492L04U02","set":{"known_text":"because this is the most exciting"},"expect":{"known_text":"because this is the most interesting","target_text":"علشان ده الأكتر إثارة"},"fam":"F2","line":1016}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0492L04U03","set":{"known_text":"I'm not sure if this is the most exciting"},"expect":{"known_text":"I'm not sure if this is the most interesting","target_text":"مش متأكد لو ده الأكتر إثارة"},"fam":"F2","line":1017}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0492L04U04","set":{"known_text":"but this is the most exciting"},"expect":{"known_text":"but this is the most interesting","target_text":"بس ده الأكتر إثارة"},"fam":"F2","line":1018}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0492L04U05","set":{"known_text":"this is really the most exciting"},"expect":{"known_text":"this is really the most interesting","target_text":"بجد ده الأكتر إثارة قوي"},"fam":"F2","line":1019}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0217L02U05","set":{"known_text":"it could be a glass of water"},"expect":{"known_text":"maybe a glass of water","target_text":"ممكن كباية مية"},"fam":"F2","line":1048}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0217L03U04","set":{"known_text":"it could be two glasses of water"},"expect":{"known_text":"maybe two glasses of water","target_text":"ممكن اتنين كباية مية"},"fam":"F2","line":1049}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0667L01U07","set":{"target_text":"يمكن ما عندكوش وقت"},"expect":{"known_text":"Maybe you all don't have time","target_text":"ممكن ما عندكوش وقت"},"fam":"F2","line":1050}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0232L02B02","set":{"known_text":"an old woman"},"expect":{"known_text":"an old lady","target_text":"ست كبيرة"},"fam":"F2","line":1051}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0232L02B03","set":{"known_text":"I know an old woman"},"expect":{"known_text":"I know an old lady","target_text":"أعرف ست كبيرة"},"fam":"F2","line":1052}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0232L02U01","set":{"known_text":"I know an old woman who wants something"},"expect":{"known_text":"I know an old lady who wants something","target_text":"أعرف ست كبيرة عايزة حاجة"},"fam":"F2","line":1053}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0232L02U02","set":{"known_text":"she is an old woman"},"expect":{"known_text":"she is an old lady","target_text":"دي ست كبيرة"},"fam":"F2","line":1054}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0444L01U11","set":{"known_text":"they thought it was old"},"expect":{"known_text":"they thought it was long-standing","target_text":"فكروا إنه قديم"},"fam":"F2","line":1055}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0277L03U05","set":{"known_text":"an important meeting early next week"},"expect":{"known_text":"a vital meeting early next week","target_text":"اجتماع مهم في أول الأسبوع الجاي"},"fam":"F2","line":1056}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0522L01U13","set":{"known_text":"we agree it's perfect"},"expect":{"known_text":"we agree it's spot on","target_text":"نتفق إنه مظبوط"},"fam":"F2","line":1057}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0444L03B02","set":{"known_text":"be done more efficiently"},"expect":{"known_text":"gets done more efficiently","target_text":"يتعمل بطريقة أكفأ"},"fam":"F2","line":1058}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0522L01U10","set":{"known_text":"we agree it's easy"},"expect":{"known_text":"we agree it's simple","target_text":"نتفق إنها سهلة"},"fam":"F2","line":1059}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0522L01U11","set":{"known_text":"we agree it's beautiful"},"expect":{"known_text":"we agree it's gorgeous","target_text":"نتفق إنها جميلة"},"fam":"F2","line":1060}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0490L02B03","set":{"known_text":"then I'll never trust anyone ever again"},"expect":{"known_text":"at that point I'll never trust anyone ever again","target_text":"ساعتها أنا عمري ما حاثق في حد تاني"},"fam":"F2","line":1061}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0590L01B04","set":{"known_text":"the children playing near the station"},"expect":{"known_text":"the kids playing near the station","target_text":"العيال بتلعب جنب المحطة"},"fam":"F2","line":1062}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0232L02U03","expect":{"known_text":"I know an old lady here","target_text":"أعرف ست كبيرة هنا"},"fam":"F2","line":1063}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0232L02U04","set":{"known_text":"an old woman who can help you"},"expect":{"known_text":"an old lady who can help you","target_text":"ست كبيرة تساعدك"},"fam":"F2","line":1064}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0232L02U06","expect":{"known_text":"I know an old lady with you","target_text":"أعرف ست كبيرة معاك"},"fam":"F2","line":1065}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0011L01U04","expect":{"known_text":"I'd like to be able to speak Arabic","target_text":"أنا حابب أقدر أتكلم عربي"},"fam":"F3","line":1168}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0013L01U02","expect":{"known_text":"do you speak Arabic today?","target_text":"إنت بتتكلم عربي النهارده؟"},"fam":"F3","line":1169}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0023L02U05","expect":{"known_text":"I want to talk more this evening","target_text":"أنا عايز أتكلم أكتر الليلة"},"fam":"F3","line":1170}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0026L02U03","expect":{"known_text":"I like to feel that I'm learning more","target_text":"أنا بحب أحس إني بتعلم أكتر"},"fam":"F3","line":1171}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0031L01U04","expect":{"known_text":"you wanted to know what the answer was","target_text":"إنت كنت عايز تعرف إيه كانت الإجابة"},"fam":"F3","line":1172}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0034L01U04","set":{"known_text":"he wants to come back with other people"},"expect":{"known_text":"he wants to return with other people","target_text":"هو عايز يرجع مع ناس تانية"},"fam":"F3","line":1173}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0034L02U01","set":{"known_text":"he wants to come back here"},"expect":{"known_text":"he wants to return here","target_text":"هو عايز يرجع هنا"},"fam":"F3","line":1174}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0034L03U05","set":{"known_text":"he wants to come back when people are here"},"expect":{"known_text":"he wants to return when people are here","target_text":"هو عايز يرجع لما ناس هنا"},"fam":"F3","line":1175}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0035L03U03","set":{"known_text":"he wants to come back here this afternoon"},"expect":{"known_text":"he wants to return here this afternoon","target_text":"هو عايز يرجع هنا بعد الضهر"},"fam":"F3","line":1176}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0037L02U05","expect":{"known_text":"I am waiting to think carefully before I answer","target_text":"أنا مستني أفكر كويس قبل ما أرد"},"fam":"F3","line":1177}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0039L01U05","set":{"known_text":"he's a little tired but he wants to come back"},"expect":{"known_text":"he's a little tired but he wants to return","target_text":"هو تعبان شوية بس عايز يرجع"},"fam":"F3","line":1178}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0042L02U04","set":{"known_text":"he wants to come back at night"},"expect":{"known_text":"he wants to return at night","target_text":"هو عايز يرجع بالليل"},"fam":"F3","line":1179}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0044L01U01","expect":{"known_text":"I want to speak or respond","target_text":"أنا عايز أتكلم أو أرد"},"fam":"F3","line":1180}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0048L01U03","expect":{"known_text":"I wasn't interested in it","target_text":"أنا ماكنتش مهتم فيها"},"fam":"F3","line":1181}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0048L01U04","expect":{"known_text":"I'm not interested in making mistakes here","target_text":"أنا مش مهتم إني أعمل غلطات هنا"},"fam":"F3","line":1182}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0067L01U06","expect":{"known_text":"could you stop for a minute?","target_text":"ممكن تبطل شوية؟"},"fam":"F3","line":1183}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0069L01U03","expect":{"known_text":"he didn't want to write a reply to his friend","target_text":"هو ماكانش عايز يكتب جواب لصاحبه"},"fam":"F3","line":1184}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0070L01U02","expect":{"known_text":"she didn't want to read anything after noon","target_text":"هي ماكانتش عايزة تقرا أي حاجة بعد الضهر"},"fam":"F3","line":1185}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0071L01U01","expect":{"known_text":"we didn't want to cut the story short","target_text":"إحنا ماكناش عايزين نقطع القصة"},"fam":"F3","line":1186}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0076L02U02","expect":{"known_text":"I've already learnt it","target_text":"اتعلمته خلاص"},"fam":"F3","line":1187}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0095L04U03","expect":{"known_text":"the next one","target_text":"اللي جاي"},"fam":"F3","line":1188}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0108L02U01","expect":{"known_text":"we want to wake up early tomorrow morning","target_text":"إحنا عايزين نصحى الصبح بكرة"},"fam":"F3","line":1189}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0130L01U03","expect":{"known_text":"real surprise","target_text":"مفاجأة حقيقية"},"fam":"F3","line":1190}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0141L01U02","expect":{"known_text":"there's nothing","target_text":"مفيش حاجة"},"fam":"F3","line":1191}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0146L01B02","expect":{"known_text":"not a single thing here","target_text":"ولا حاجة هنا"},"fam":"F3","line":1192}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0183L01B03","expect":{"known_text":"I'm afraid I haven't seen them","target_text":"للأسف ما شفتهمش"},"fam":"F3","line":1193}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0184L01U01","expect":{"known_text":"I saw them a while ago","target_text":"أنا شفتهم من شوية"},"fam":"F3","line":1194}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0191L02U05","expect":{"known_text":"that's completely fine","target_text":"ده كويس خالص"},"fam":"F3","line":1195}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0209L02U01","expect":{"known_text":"they want to meet every week","target_text":"هم عايزين يتقابلوا كل أسبوع"},"fam":"F3","line":1196}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0214L01B02","set":{"known_text":"I'm happy you had fun"},"expect":{"known_text":"I'm glad you had fun","target_text":"مبسوط إنك اتبسطت"},"fam":"F3","line":1197}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0214L01U01","set":{"known_text":"I'm happy you had a good time"},"expect":{"known_text":"I'm glad you had a good time","target_text":"مبسوط إنك اتبسطت كتير"},"fam":"F3","line":1198}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0220L01U01","expect":{"known_text":"I want to watch television","target_text":"عايز أشوف تلفزيون"},"fam":"F3","line":1199}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0225L02B03","set":{"known_text":"he could come back"},"expect":{"known_text":"he could return","target_text":"قدر يرجع"},"fam":"F3","line":1200}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0236L02U05","set":{"known_text":"I'm happy she was going to try"},"expect":{"known_text":"I'm glad she was going to try","target_text":"أنا مبسوط إنها كانت حاتحاول"},"fam":"F3","line":1201}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0239L01U04","expect":{"known_text":"my mother likes to read a lot","target_text":"أمي بتحب تقرا كتير"},"fam":"F3","line":1202}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0249L02U03","set":{"known_text":"I want you to come back"},"expect":{"known_text":"I want you to return","target_text":"عايزك ترجع"},"fam":"F3","line":1203}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0261L01U03","expect":{"known_text":"might be important","target_text":"ممكن تكون مهمة"},"fam":"F3","line":1204}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0287L03U05","expect":{"known_text":"I don't like watching television alone","target_text":"أنا مش بحب أتفرج على التلفزيون لوحدي"},"fam":"F3","line":1205}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0315L02B03","expect":{"known_text":"he couldn't afford the car","target_text":"ما قدرش يدفع تمن العربية"},"fam":"F3","line":1206}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0315L02U03","expect":{"known_text":"he said he couldn't afford the car","target_text":"هو قال إنه ما قدرش يدفع تمن العربية"},"fam":"F3","line":1207}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0354L01B02","expect":{"known_text":"he appears angry","target_text":"يبان زعلان"},"fam":"F3","line":1208}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0431L01U02","expect":{"known_text":"they're really quite ready","target_text":"بجد هم جاهزين كتير"},"fam":"F3","line":1209}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0436L01B02","expect":{"known_text":"a minimum they need it","target_text":"أدنى محتاجينه"},"fam":"F3","line":1210}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0443L02U04","expect":{"known_text":"they're still doing it every day","target_text":"لسه هم يعملوه كل يوم"},"fam":"F3","line":1211}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0444L01U01","set":{"known_text":"I think they thought right"},"expect":{"known_text":"I think they thought correctly","target_text":"أنا بفكر إنهم فكروا صح"},"fam":"F3","line":1212}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0444L01U05","set":{"known_text":"I'm not sure if they thought right"},"expect":{"known_text":"I'm not sure if they thought correctly","target_text":"مش متأكد لو فكروا صح"},"fam":"F3","line":1213}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0447L01U02","expect":{"known_text":"they really drive us every time","target_text":"بجد يوصلونا كل مرة"},"fam":"F3","line":1214}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0451L01U02","set":{"known_text":"what they wanted is still not obvious"},"expect":{"known_text":"what they wanted is still not clear","target_text":"لسه اللي كانوا عايزين مش واضح"},"fam":"F3","line":1215}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0452L01U05","set":{"known_text":"because they didn't say right"},"expect":{"known_text":"because they didn't say correctly","target_text":"علشان ما قالوش صح"},"fam":"F3","line":1216}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0457L01U01","set":{"known_text":"I think part of the problem is obvious"},"expect":{"known_text":"I think part of the problem is clear","target_text":"أنا بفكر إن جزء من المشكلة واضح"},"fam":"F3","line":1217}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0457L01U02","set":{"known_text":"a big part is still not obvious"},"expect":{"known_text":"a big part is still not clear","target_text":"لسه جزء كبير مش واضح"},"fam":"F3","line":1218}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0457L01U05","set":{"known_text":"because part of this isn't obvious"},"expect":{"known_text":"because part of this isn't clear","target_text":"علشان جزء من ده مش واضح"},"fam":"F3","line":1219}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0458L01U05","expect":{"known_text":"because this is much bigger","target_text":"علشان ده كبير بكتير"},"fam":"F3","line":1220}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0462L02U03","set":{"known_text":"I'm not sure if he fought right"},"expect":{"known_text":"I'm not sure if he fought correctly","target_text":"مش متأكد لو حارب صح"},"fam":"F3","line":1221}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0462L04B02","expect":{"known_text":"during the war","target_text":"في الحرب"},"fam":"F3","line":1222}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0462L04B03","expect":{"known_text":"grandpa fought in Italy during the war","target_text":"جدي حارب في إيطاليا في الحرب"},"fam":"F3","line":1223}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0470L01U05","expect":{"known_text":"because you climb strongly","target_text":"علشان تطلع قوي"},"fam":"F3","line":1224}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0476L01U03","set":{"known_text":"I'm not sure if I'm waiting right"},"expect":{"known_text":"I'm not sure if I'm waiting correctly","target_text":"مش متأكد لو بستنى صح"},"fam":"F3","line":1225}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0488L02U01","set":{"known_text":"I think this line is obvious"},"expect":{"known_text":"I think this line is clear","target_text":"أنا بفكر إن الخط ده واضح"},"fam":"F3","line":1226}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0488L02U05","set":{"known_text":"this line is really very obvious"},"expect":{"known_text":"this line is really very clear","target_text":"بجد الخط ده واضح قوي"},"fam":"F3","line":1227}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0496L01U03","set":{"known_text":"I'm not sure if I plan right"},"expect":{"known_text":"I'm not sure if I plan correctly","target_text":"مش متأكد لو بخطط صح"},"fam":"F3","line":1228}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0501L02U03","set":{"known_text":"I'm not sure if I trust right"},"expect":{"known_text":"I'm not sure if I trust correctly","target_text":"مش متأكد لو أثق صح"},"fam":"F3","line":1229}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0501L06U02","expect":{"known_text":"because you all fight every day","target_text":"علشان تتخانقوا كل يوم"},"fam":"F3","line":1230}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0502L02U03","set":{"known_text":"I'm not sure if she turned right"},"expect":{"known_text":"I'm not sure if she turned correctly","target_text":"مش متأكد لو خشت صح"},"fam":"F3","line":1231}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0502L04U03","expect":{"known_text":"I'm not sure if rightward is correct","target_text":"مش متأكد لو يمين صح"},"fam":"F3","line":1232}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0503L01B02","expect":{"known_text":"I hate making trouble","target_text":"بكره أعمل مشاكل"},"fam":"F3","line":1233}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0504L02B02","expect":{"known_text":"across the grass","target_text":"على النجيلة"},"fam":"F3","line":1234}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0506L01U02","expect":{"known_text":"because he lives nearby","target_text":"علشان ساكن قريب"},"fam":"F3","line":1235}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0507L01U01","set":{"known_text":"I think we moved right"},"expect":{"known_text":"I think we moved correctly","target_text":"أنا بفكر إننا انتقلنا صح"},"fam":"F3","line":1236}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0507L01U02","expect":{"known_text":"because we moved nearby","target_text":"علشان انتقلنا قريب"},"fam":"F3","line":1237}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0507L02U03","set":{"known_text":"I'm not sure if we moved to the city right"},"expect":{"known_text":"I'm not sure if we moved to the city correctly","target_text":"مش متأكد لو انتقلنا للمدينة صح"},"fam":"F3","line":1238}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0510L03U03","set":{"known_text":"I'm not sure if she parks right"},"expect":{"known_text":"I'm not sure if she parks correctly","target_text":"مش متأكد لو تركن صح"},"fam":"F3","line":1239}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0510L04U02","expect":{"known_text":"because she parks in it every day","target_text":"علشان تركن فيه كل يوم"},"fam":"F3","line":1240}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0511L02U03","set":{"known_text":"I'm not sure if he took this right"},"expect":{"known_text":"I'm not sure if he took this correctly","target_text":"مش متأكد لو خد ده صح"},"fam":"F3","line":1241}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0512L01U05","expect":{"known_text":"it's really quite open","target_text":"بجد مفتوح قوي"},"fam":"F3","line":1242}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0513L01U04","expect":{"known_text":"but it hurts me every day","target_text":"بس بتوجعني كل يوم"},"fam":"F3","line":1243}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0513L02U03","set":{"known_text":"I'm not sure if I move right"},"expect":{"known_text":"I'm not sure if I move correctly","target_text":"مش متأكد لو أحرك صح"},"fam":"F3","line":1244}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0514L01U03","set":{"known_text":"I'm not sure if I found right"},"expect":{"known_text":"I'm not sure if I found correctly","target_text":"مش متأكد لو لاقيت صح"},"fam":"F3","line":1245}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0518L01U03","set":{"known_text":"I'm not sure if I imagine right"},"expect":{"known_text":"I'm not sure if I imagine correctly","target_text":"مش متأكد لو أتخيل صح"},"fam":"F3","line":1246}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0520L01U03","set":{"known_text":"I'm not sure if it happened right"},"expect":{"known_text":"I'm not sure if it happened correctly","target_text":"مش متأكد لو حصل صح"},"fam":"F3","line":1247}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0522L01U15","expect":{"known_text":"we agree he's quitting","target_text":"نتفق إنه بيبطل"},"fam":"F3","line":1248}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0528L02U03","set":{"known_text":"I'm not sure if I put right"},"expect":{"known_text":"I'm not sure if I put correctly","target_text":"مش متأكد لو أحط صح"},"fam":"F3","line":1249}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0529L02U03","set":{"known_text":"I'm not sure if you all raise right"},"expect":{"known_text":"I'm not sure if you all raise correctly","target_text":"مش متأكد لو ترفعوا صح"},"fam":"F3","line":1250}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0530L01U03","set":{"known_text":"I'm not sure if I count them right"},"expect":{"known_text":"I'm not sure if I count them correctly","target_text":"مش متأكد لو أعدهم صح"},"fam":"F3","line":1251}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0530L01U05","expect":{"known_text":"I really count them every day","target_text":"بجد أعدهم كل يوم"},"fam":"F3","line":1252}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0532L01U05","expect":{"known_text":"really unless they have luck","target_text":"بجد إلا لو عندهم حظ"},"fam":"F3","line":1253}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0533L02U03","set":{"known_text":"I'm not sure if you say it right"},"expect":{"known_text":"I'm not sure if you say it correctly","target_text":"مش متأكد لو بتقولها صح"},"fam":"F3","line":1254}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0534L04U03","expect":{"known_text":"I'm not sure if the bad one is correct","target_text":"مش متأكد لو الوحش ده صح"},"fam":"F3","line":1255}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L01B02","set":{"known_text":"he made a promise that"},"expect":{"known_text":"he promised that","target_text":"وعد إنه"},"fam":"F3","line":1256}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L01B03","set":{"known_text":"he made a promise her"},"expect":{"known_text":"he promised her","target_text":"وعد لها"},"fam":"F3","line":1257}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L01U01","set":{"known_text":"I think he made a promise"},"expect":{"known_text":"I think he promised","target_text":"أنا بفكر إنه وعد"},"fam":"F3","line":1258}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L01U02","set":{"known_text":"because he really made a promise"},"expect":{"known_text":"because he really promised","target_text":"علشان وعد بجد"},"fam":"F3","line":1259}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L01U03","set":{"known_text":"I'm not sure if he made a promise right"},"expect":{"known_text":"I'm not sure if he promised correctly","target_text":"مش متأكد لو وعد صح"},"fam":"F3","line":1260}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L01U04","set":{"known_text":"but he made a promise now"},"expect":{"known_text":"but he promised now","target_text":"بس وعد دلوقتي"},"fam":"F3","line":1261}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L01U05","set":{"known_text":"he really made a promise a lot"},"expect":{"known_text":"he really promised a lot","target_text":"بجد وعد كتير"},"fam":"F3","line":1262}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L02B02","set":{"known_text":"he made a promise that he wouldn't choose"},"expect":{"known_text":"he promised that he wouldn't choose","target_text":"وعد إنه ما يختارش"},"fam":"F3","line":1263}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0535L04U01","set":{"known_text":"I think the wrong one is obvious"},"expect":{"known_text":"I think the wrong one is clear","target_text":"أنا بفكر إن الغلط ده واضح"},"fam":"F3","line":1264}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0540L01U03","expect":{"known_text":"I'm not sure about minus the luck","target_text":"مش متأكد لو من غير حظ"},"fam":"F3","line":1265}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0541L01U02","expect":{"known_text":"because it's necessary that you try","target_text":"علشان لازم تحاول"},"fam":"F3","line":1266}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0541L02U03","set":{"known_text":"I'm not sure if you breathe right"},"expect":{"known_text":"I'm not sure if you breathe correctly","target_text":"مش متأكد لو تتنفس صح"},"fam":"F3","line":1267}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0542L01B02","expect":{"known_text":"whenever you sense it","target_text":"كل ما تحس"},"fam":"F3","line":1268}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0542L01B03","expect":{"known_text":"whenever you sense that you're angry","target_text":"كل ما تحس إنك زعلان"},"fam":"F3","line":1269}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0548L01B03","expect":{"known_text":"honestly feeling quite glum","target_text":"بجد حاسس بزعل قوي"},"fam":"F3","line":1270}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0557L01B02","expect":{"known_text":"I wish they wouldn't play","target_text":"ياريت هم ما يشغلوش"},"fam":"F3","line":1271}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0559L01B02","expect":{"known_text":"through the wood","target_text":"في الغابة"},"fam":"F3","line":1272}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0562L01U04","set":{"known_text":"I'm not sure if I arrive right"},"expect":{"known_text":"I'm not sure if I arrive correctly","target_text":"مش متأكد لو أوصل صح"},"fam":"F3","line":1273}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0567L02B03","set":{"known_text":"I watch on the children"},"expect":{"known_text":"I watch on the kids","target_text":"أتفرج على العيال"},"fam":"F3","line":1274}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0567L02U01","set":{"known_text":"honestly I watch on the children"},"expect":{"known_text":"honestly I watch on the kids","target_text":"بجد أتفرج على العيال"},"fam":"F3","line":1275}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0567L02U02","set":{"known_text":"who said I watch on the children"},"expect":{"known_text":"who said I watch on the kids","target_text":"مين قال إني أتفرج على العيال"},"fam":"F3","line":1276}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0567L02U03","set":{"known_text":"maybe I'll watch on the children"},"expect":{"known_text":"maybe I'll watch on the kids","target_text":"يمكن أتفرج على العيال"},"fam":"F3","line":1277}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0567L02U04","set":{"known_text":"because I watch on the children"},"expect":{"known_text":"because I watch on the kids","target_text":"علشان أتفرج على العيال"},"fam":"F3","line":1278}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0567L02U05","set":{"known_text":"I really watch on the children"},"expect":{"known_text":"I really watch on the kids","target_text":"أتفرج على العيال بجد"},"fam":"F3","line":1279}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0593L01B02","expect":{"known_text":"however much I argued","target_text":"مهما اتخانقت"},"fam":"F3","line":1280}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0597L01U02","expect":{"known_text":"because I'm suspicious","target_text":"علشان متشكك"},"fam":"F3","line":1281}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0597L01U03","expect":{"known_text":"I'm still quite suspicious","target_text":"لسه متشكك قوي"},"fam":"F3","line":1282}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0597L01U04","expect":{"known_text":"I'm really suspicious now","target_text":"متشكك فعلا دلوقتي"},"fam":"F3","line":1283}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0597L02B02","expect":{"known_text":"learned a hundred stories","target_text":"سمع مية قصة"},"fam":"F3","line":1284}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0026L03U02","expect":{"known_text":"I like feeling that I'm learning","target_text":"أنا بحب أحس إني بتعلم"},"fam":"F4","line":1321}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0029L01U05","expect":{"known_text":"I'm really looking forward to speaking arabic","target_text":"أنا مستني أتكلم عربي أوي"},"fam":"F4","line":1323}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0033L01U03","expect":{"known_text":"how long have you been wanting to show me something?","target_text":"بقالك قد إيه عايز توريني حاجة؟"},"fam":"F4","line":1325}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0035L02U04","expect":{"known_text":"I don't want to ask anything","target_text":"أنا مش عايز أسأل أي حاجة"},"fam":"F4","line":1327}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0058L01U02","expect":{"known_text":"learning is really fun","target_text":"التعلم ممتع جدا"},"fam":"F4","line":1336}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0076L03U01","expect":{"known_text":"I'm very happy with how much I've already learnt","target_text":"أنا مبسوط جدا بقد إيه اللي اتعلمته خلاص"},"fam":"F4","line":1343}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0122L04U03","expect":{"known_text":"I'm excited about this","target_text":"أنا متحمس لده"},"fam":"F4","line":1348}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0124L01U01","expect":{"known_text":"I thought it was good","target_text":"افتكرت إنه كويس"},"fam":"F4","line":1349}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L02U02","expect":{"known_text":"to you","target_text":"عليك"},"fam":"F4","line":1357}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0133L04U03","expect":{"known_text":"get to know him","target_text":"تتعرف عليه"},"fam":"F4","line":1359}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0202L03U06","expect":{"known_text":"what is the best way to answer this question?","target_text":"إيه أحسن طريقة يرد على السؤال ده؟"},"fam":"F4","line":1375}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0311L04U01","expect":{"known_text":"I know three facts","target_text":"أنا أعرف تلات حقايق"},"fam":"F4","line":1381}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0311L04U02","expect":{"known_text":"she wants to know three facts","target_text":"هي عايزة تعرف تلات حقايق"},"fam":"F4","line":1382}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0311L04U03","expect":{"known_text":"I think she knows three facts","target_text":"أنا بفكر إنها بتعرف تلات حقايق"},"fam":"F4","line":1383}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0311L04U04","expect":{"known_text":"he couldn't believe three facts","target_text":"هو ما قدرش يصدق تلات حقايق"},"fam":"F4","line":1384}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0313L02U02","expect":{"known_text":"he wants to watch five games","target_text":"هو عايز يتفرج على خمس مباريات"},"fam":"F4","line":1386}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0313L02U03","expect":{"known_text":"he couldn't watch five games","target_text":"هو ما قدرش يتفرج على خمس مباريات"},"fam":"F4","line":1387}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0313L02U05","expect":{"known_text":"that young man watches five games","target_text":"الراجل الشاب ده يتفرج على خمس مباريات"},"fam":"F4","line":1388}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0332L01U03","expect":{"known_text":"she said he's able to watch five games","target_text":"هي قالت إنه يقدر يتفرج على خمس مباريات"},"fam":"F4","line":1396}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0371L01B03","expect":{"known_text":"I went to school","target_text":"رحت المدرسة"},"fam":"F4","line":1399}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0376L01B03","expect":{"known_text":"I didn't go to school","target_text":"ما رحتش المدرسة"},"fam":"F4","line":1400}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0474L02B02","expect":{"known_text":"a free gift","target_text":"هدية مجانية"},"fam":"F4","line":1404}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0474L02U01","expect":{"known_text":"I think a free gift is good","target_text":"أنا بفكر إن هدية مجانية كويسة"},"fam":"F4","line":1405}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0474L02U02","expect":{"known_text":"we still need a free gift","target_text":"لسه محتاجين هدية مجانية"},"fam":"F4","line":1406}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0474L02U03","expect":{"known_text":"I'm not sure if a free gift is enough","target_text":"مش متأكد لو هدية مجانية كفاية"},"fam":"F4","line":1407}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0123L01U03","set":{"known_text":"I was thinking that was a good idea"},"expect":{"known_text":"I thought that was a good idea","target_text":"أنا كنت بفكر إن دي فكرة كويسة"},"fam":"F5","line":1452}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0205L02U03","set":{"known_text":"I want to learn how to say it in Arabic"},"expect":{"known_text":"I want to learn how to say it","target_text":"عايز أتعلم إزاي أقولها بالعربي"},"fam":"F5","line":1453}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0128L01U01","set":{"known_text":"like this one"},"expect":{"known_text":"like this","target_text":"زي ده"},"fam":"F5","line":1454}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0191L02U04","expect":{"known_text":"I'm very happy","target_text":"أنا مبسوط خالص"},"fam":"F5","line":1456}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0269L02U04","expect":{"known_text":"wait a few minutes","target_text":"تستنى دقايق"},"fam":"F5","line":1457}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0105L01U01","expect":{"known_text":"that is why","target_text":"علشان كده"},"fam":"F10","line":1681}
+{"op":"phrase.update","phrase_id":"ara_eg_for_eng:S0105L01U05","set":{"target_text":"ده السبب ليه ماكانش عارف الإجابة"},"expect":{"known_text":"that is why he didn't know the answer","target_text":"علشان كده ماكانش عارف الإجابة"},"fam":"F10","line":1682}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0143L01U05","expect":{"known_text":"same as before","target_text":"زي قبل كده"},"fam":"F10","line":1693}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0150L01U01","expect":{"known_text":"can you","target_text":"تقدر"},"fam":"F10","line":1694}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0501L01U03","expect":{"known_text":"I'm not sure if if only that's right","target_text":"مش متأكد لو ياريت صح"},"fam":"F11","line":1701}
+{"op":"phrase.delete","phrase_id":"ara_eg_for_eng:S0273L01U02","expect":{"known_text":"that is such a shame","target_text":"ده لسف كتير"},"fam":"F11","line":1702}
+{"op":"lego.update","lego_id":"S0019L04","set":{"known_text":"talking"},"expect":{"known_text":"speech","target_text":"كلام"},"fam":"F2","line":853}
+{"op":"lego.update","lego_id":"S0027L03","set":{"known_text":"too much"},"expect":{"known_text":"a lot","target_text":"كتير"},"fam":"F2","line":854}
+{"op":"lego.update","lego_id":"S0054L03","set":{"known_text":"more"},"expect":{"known_text":"extra","target_text":"زيادة"},"fam":"F2","line":860}
+{"op":"lego.update","lego_id":"S0058L02","set":{"known_text":"you understand"},"expect":{"known_text":"get it","target_text":"تفهم"},"fam":"F2","line":861}
+{"op":"lego.update","lego_id":"S0061L01","set":{"known_text":"could"},"expect":{"known_text":"maybe","target_text":"ممكن"},"fam":"F2","line":863}
+{"op":"seed.update","seed_number":90,"set":{"known_text":"If you can speak more slowly that would be fine."},"expect":{"known_text":"If you can speak more slowly that would be great.","target_text":"لو تقدر تتكلم بالراحة شوية ده يبقى تمام."},"fam":"F2","line":868}
+{"op":"lego.update","lego_id":"S0095L02","set":{"known_text":"home"},"expect":{"known_text":"the house","target_text":"البيت"},"fam":"F2","line":870}
+{"op":"lego.update","lego_id":"S0095L04","set":{"known_text":"next"},"expect":{"known_text":"coming","target_text":"جاي"},"fam":"F2","line":871}
+{"op":"lego.update","lego_id":"S0100L02","set":{"known_text":"similar"},"expect":{"known_text":"like it","target_text":"شبهها"},"fam":"F2","line":872}
+{"op":"lego.update","lego_id":"S0106L05","set":{"known_text":"hard"},"expect":{"known_text":"seriously","target_text":"بجد"},"fam":"F2","line":873}
+{"op":"lego.update","lego_id":"S0127L02","set":{"known_text":"why"},"expect":{"known_text":"because of it","target_text":"علشانه"},"fam":"F2","line":874}
+{"op":"lego.update","lego_id":"S0132L02","set":{"known_text":"exciting"},"expect":{"known_text":"excitement","target_text":"حماس"},"fam":"F2","line":875}
+{"op":"lego.update","lego_id":"S0145L01","set":{"known_text":"any more"},"expect":{"known_text":"done","target_text":"خلاص"},"fam":"F2","line":876}
+{"op":"lego.update","lego_id":"S0146L03","set":{"known_text":"since"},"expect":{"known_text":"ever since","target_text":"من ساعة ما"},"fam":"F2","line":878}
+{"op":"lego.update","lego_id":"S0150L01","set":{"known_text":"can"},"expect":{"known_text":"may","target_text":"ممكن"},"fam":"F2","line":880}
+{"op":"lego.update","lego_id":"S0152L03","set":{"known_text":"different"},"expect":{"known_text":"another","target_text":"تانية"},"fam":"F2","line":882}
+{"op":"lego.update","lego_id":"S0163L01","set":{"known_text":"I think that it's interesting"},"expect":{"known_text":"I think that it's fun","target_text":"بفكر إنه ممتع"},"fam":"F2","line":883}
+{"op":"lego.update","lego_id":"S0191L01","set":{"known_text":"I don't mind"},"expect":{"known_text":"I've not got","target_text":"عنديش"},"fam":"F2","line":887}
+{"op":"lego.update","lego_id":"S0197L03","set":{"known_text":"works"},"expect":{"known_text":"employed","target_text":"شغال"},"fam":"F2","line":888}
+{"op":"lego.update","lego_id":"S0206L02","set":{"known_text":"practise"},"expect":{"known_text":"I practice","target_text":"أتدرب"},"fam":"F2","line":889}
+{"op":"lego.update","lego_id":"S0214L01","set":{"known_text":"you had a good time"},"expect":{"known_text":"you had fun","target_text":"اتبسطت"},"fam":"F2","line":891}
+{"op":"lego.update","lego_id":"S0217L04","set":{"known_text":"I had"},"expect":{"known_text":"I drank","target_text":"شربت"},"fam":"F2","line":892}
+{"op":"lego.update","lego_id":"S0219L02","set":{"known_text":"to relax"},"expect":{"known_text":"to rest","target_text":"أرتاح"},"fam":"F2","line":893}
+{"op":"lego.update","lego_id":"S0222L02","set":{"known_text":"to tell"},"expect":{"known_text":"to say","target_text":"يقول"},"fam":"F2","line":894}
+{"op":"lego.update","lego_id":"S0232L01","set":{"known_text":"woman"},"expect":{"known_text":"lady","target_text":"ست"},"fam":"F2","line":895}
+{"op":"lego.update","lego_id":"S0264L01","set":{"known_text":"old"},"expect":{"known_text":"elderly","target_text":"عجوز"},"fam":"F2","line":899}
+{"op":"lego.update","lego_id":"S0266L01","set":{"known_text":"old"},"expect":{"known_text":"long-standing","target_text":"قديم"},"fam":"F2","line":900}
+{"op":"lego.update","lego_id":"S0274L01","set":{"known_text":"you leave"},"expect":{"known_text":"to leave behind","target_text":"تسيب"},"fam":"F2","line":901}
+{"op":"lego.update","lego_id":"S0277L02","set":{"known_text":"important"},"expect":{"known_text":"vital","target_text":"مهم"},"fam":"F2","line":903}
+{"op":"lego.update","lego_id":"S0350L03","set":{"known_text":"old"},"expect":{"known_text":"from way back","target_text":"من زمان"},"fam":"F2","line":911}
+{"op":"lego.update","lego_id":"S0359L02","set":{"known_text":"left"},"expect":{"known_text":"leftward","target_text":"شمال"},"fam":"F2","line":912}
+{"op":"lego.update","lego_id":"S0377L02","set":{"known_text":"last"},"expect":{"known_text":"went by","target_text":"فاتت"},"fam":"F2","line":913}
+{"op":"lego.update","lego_id":"S0395L03","set":{"known_text":"next"},"expect":{"known_text":"that is coming","target_text":"اللي جاية"},"fam":"F2","line":914}
+{"op":"lego.update","lego_id":"S0401L01","set":{"known_text":"we go"},"expect":{"known_text":"we head","target_text":"نروح"},"fam":"F2","line":915}
+{"op":"lego.update","lego_id":"S0401L02","set":{"known_text":"straight"},"expect":{"known_text":"straight away","target_text":"على طول"},"fam":"F2","line":916}
+{"op":"lego.update","lego_id":"S0421L01","set":{"known_text":"he's getting weak"},"expect":{"known_text":"he weakens","target_text":"بيضعف"},"fam":"F2","line":920}
+{"op":"lego.update","lego_id":"S0429L01","set":{"known_text":"perfect"},"expect":{"known_text":"spot on","target_text":"مظبوط"},"fam":"F2","line":921}
+{"op":"lego.update","lego_id":"S0444L02","set":{"known_text":"be done"},"expect":{"known_text":"gets done","target_text":"يتعمل"},"fam":"F2","line":924}
+{"op":"lego.update","lego_id":"S0458L01","set":{"known_text":"much"},"expect":{"known_text":"much more","target_text":"بكتير"},"fam":"F2","line":925}
+{"op":"lego.update","lego_id":"S0459L01","set":{"known_text":"in front of"},"expect":{"known_text":"facing","target_text":"قدام"},"fam":"F2","line":926}
+{"op":"lego.update","lego_id":"S0463L01","set":{"known_text":"number"},"expect":{"known_text":"numeral","target_text":"رقم"},"fam":"F2","line":927}
+{"op":"lego.update","lego_id":"S0470L02","set":{"known_text":"high"},"expect":{"known_text":"upward","target_text":"لفوق"},"fam":"F2","line":928}
+{"op":"lego.update","lego_id":"S0475L03","set":{"known_text":"to consider"},"expect":{"known_text":"makes you think","target_text":"تخليك تفكر"},"fam":"F2","line":929}
+{"op":"lego.update","lego_id":"S0476L03","set":{"known_text":"the half"},"expect":{"known_text":"the period","target_text":"الشوط"},"fam":"F2","line":930}
+{"op":"lego.update","lego_id":"S0481L02","set":{"known_text":"the only"},"expect":{"known_text":"the sole","target_text":"الوحيد"},"fam":"F2","line":931}
+{"op":"lego.update","lego_id":"S0483L02","set":{"known_text":"easy"},"expect":{"known_text":"simple","target_text":"سهلة"},"fam":"F2","line":932}
+{"op":"lego.update","lego_id":"S0486L02","set":{"known_text":"beautiful"},"expect":{"known_text":"gorgeous","target_text":"جميلة"},"fam":"F2","line":933}
+{"op":"lego.update","lego_id":"S0490L01","set":{"known_text":"then"},"expect":{"known_text":"at that point","target_text":"ساعتها"},"fam":"F2","line":935}
+{"op":"lego.update","lego_id":"S0492L01","set":{"known_text":"place"},"expect":{"known_text":"location","target_text":"مكان"},"fam":"F2","line":937}
+{"op":"seed.update","seed_number":492,"set":{"known_text":"Which of those places do you think is the most exciting?"},"expect":{"known_text":"Which of those places do you think is the most interesting?","target_text":"أنهي مكان من الأماكن دي إنت بتفكر إنه الأكتر إثارة؟"},"fam":"F2","line":939}
+{"op":"lego.update","lego_id":"S0496L03","set":{"known_text":"really"},"expect":{"known_text":"actually","target_text":"فعلًا"},"fam":"F2","line":940}
+{"op":"lego.update","lego_id":"S0499L01","set":{"known_text":"maybe"},"expect":{"known_text":"perhaps","target_text":"يمكن"},"fam":"F2","line":941}
+{"op":"lego.update","lego_id":"S0501L06","set":{"known_text":"you all argue"},"expect":{"known_text":"you all fight","target_text":"تتخانقوا"},"fam":"F2","line":942}
+{"op":"lego.update","lego_id":"S0513L03","set":{"known_text":"my head"},"expect":{"known_text":"my noggin","target_text":"راسي"},"fam":"F2","line":944}
+{"op":"lego.update","lego_id":"S0518L02","set":{"known_text":"will happen"},"expect":{"known_text":"truly happens","target_text":"حاتحصل"},"fam":"F2","line":946}
+{"op":"lego.update","lego_id":"S0520L01","set":{"known_text":"happened"},"expect":{"known_text":"befell","target_text":"حصل"},"fam":"F2","line":947}
+{"op":"lego.update","lego_id":"S0522L02","set":{"known_text":"stupid"},"expect":{"known_text":"stupidity","target_text":"غباء"},"fam":"F2","line":948}
+{"op":"lego.update","lego_id":"S0534L04","set":{"known_text":"dreadful"},"expect":{"known_text":"the bad one","target_text":"الوحش"},"fam":"F2","line":950}
+{"op":"lego.update","lego_id":"S0535L01","set":{"known_text":"made a promise"},"expect":{"known_text":"vowed","target_text":"وعد"},"fam":"F2","line":951}
+{"op":"lego.update","lego_id":"S0536L03","set":{"known_text":"bad"},"expect":{"known_text":"awful","target_text":"وحشة"},"fam":"F2","line":952}
+{"op":"lego.update","lego_id":"S0539L01","set":{"known_text":"it's getting late"},"expect":{"known_text":"runs late","target_text":"بيتأخر"},"fam":"F2","line":953}
+{"op":"lego.update","lego_id":"S0542L01","set":{"known_text":"you feel"},"expect":{"known_text":"sense","target_text":"تحس"},"fam":"F2","line":954}
+{"op":"lego.update","lego_id":"S0548L01","set":{"known_text":"sad"},"expect":{"known_text":"glum","target_text":"بزعل"},"fam":"F2","line":955}
+{"op":"lego.update","lego_id":"S0560L02","set":{"known_text":"to the beach"},"expect":{"known_text":"beachward","target_text":"للشط"},"fam":"F2","line":956}
+{"op":"lego.update","lego_id":"S0563L01","set":{"known_text":"keep going"},"expect":{"known_text":"I continue","target_text":"أكمل"},"fam":"F2","line":957}
+{"op":"lego.update","lego_id":"S0567L03","set":{"known_text":"the children play"},"expect":{"known_text":"the kids playing","target_text":"العيال بتلعب"},"fam":"F2","line":958}
+{"op":"lego.update","lego_id":"S0568L01","set":{"known_text":"improvement"},"expect":{"known_text":"progress","target_text":"تحسن"},"fam":"F2","line":959}
+{"op":"lego.update","lego_id":"S0573L01","set":{"known_text":"kind"},"expect":{"known_text":"sort","target_text":"نوع"},"fam":"F2","line":960}
+{"op":"lego.update","lego_id":"S0580L02","set":{"known_text":"somewhere"},"expect":{"known_text":"to a place","target_text":"لمكان"},"fam":"F2","line":963}
+{"op":"lego.update","lego_id":"S0581L02","set":{"known_text":"a little more"},"expect":{"known_text":"a touch more","target_text":"شوية أكتر"},"fam":"F2","line":964}
+{"op":"lego.update","lego_id":"S0597L02","set":{"known_text":"he's heard"},"expect":{"known_text":"learned","target_text":"سمع"},"fam":"F2","line":967}
+{"op":"lego.update","lego_id":"S0610L01","set":{"known_text":"look for"},"expect":{"known_text":"seeks","target_text":"يدور"},"fam":"F2","line":968}
+{"op":"lego.update","lego_id":"S0611L01","set":{"known_text":"look"},"expect":{"known_text":"I search","target_text":"أدور"},"fam":"F2","line":969}
+{"op":"lego.update","lego_id":"S0615L02","set":{"known_text":"very"},"expect":{"known_text":"extremely","target_text":"جدًا"},"fam":"F2","line":970}
+{"op":"lego.update","lego_id":"S0624L01","set":{"known_text":"great"},"expect":{"known_text":"splendid","target_text":"عظيم"},"fam":"F2","line":972}
+{"op":"lego.update","lego_id":"S0626L01","set":{"known_text":"no, I'm not"},"expect":{"known_text":"nope, I'm not","target_text":"لا، أنا مش"},"fam":"F2","line":973}
+{"op":"lego.update","lego_id":"S0627L02","set":{"known_text":"ready"},"expect":{"known_text":"all set","target_text":"جاهزة"},"fam":"F2","line":974}
+{"op":"lego.update","lego_id":"S0663L01","set":{"known_text":"you all said it"},"expect":{"known_text":"yall said it","target_text":"قلتوه"},"fam":"F2","line":981}
+{"op":"lego.update","lego_id":"S0666L01","set":{"known_text":"you all think"},"expect":{"known_text":"yalls view","target_text":"رأيكم"},"fam":"F2","line":982}
+{"op":"lego.update","lego_id":"S0065L01","set":{"known_text":"important"},"expect":{"known_text":"key","target_text":"مهم"},"fam":"F3","line":1084}
+{"op":"lego.update","lego_id":"S0133L05","set":{"known_text":"together"},"expect":{"known_text":"jointly","target_text":"سوا"},"fam":"F3","line":1095}
+{"op":"lego.update","lego_id":"S0020L01","set":{"known_text":"you learn"},"expect":{"known_text":"to learn","target_text":"تتعلم"},"fam":"F5","line":1433}
+{"op":"lego.update","lego_id":"S0018L02","set":{"known_text":"we meet"},"expect":{"known_text":"to meet","target_text":"نتقابل"},"fam":"F5","line":1434}
+{"op":"lego.update","lego_id":"S0045L01","set":{"known_text":"to know"},"expect":{"known_text":"I know","target_text":"أعرف"},"fam":"F5","line":1435}
+{"op":"lego.update","lego_id":"S0204L02","set":{"known_text":"she helps you"},"expect":{"known_text":"help you","target_text":"تساعدك"},"fam":"F5","line":1436}
+{"op":"lego.update","lego_id":"S0404L01","set":{"known_text":"to expect"},"expect":{"known_text":"we expect","target_text":"نتوقع"},"fam":"F5","line":1440}
