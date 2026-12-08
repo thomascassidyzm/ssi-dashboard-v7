@@ -37,6 +37,8 @@
 const { spokenWordsKey } = require('../shared/spoken-words.cjs')
 
 const WANTED_KIND = 'wantedphrase'
+/** Same string as recordist-queue PINNED_KIND: the 'Record these first' card. */
+const PINNED_KIND = 'pinned'
 
 const WANTED_PHRASE_SLOTS = Object.freeze([
   Object.freeze({
@@ -47,6 +49,20 @@ const WANTED_PHRASE_SLOTS = Object.freeze([
     text: 'wnest ti wylio’r ffilm ’na?',
     why: 'Kai 2026-11-23 18:02Z: Dan records it (forum t/42492/183; slot emptied by #899·AK; cs #907)',
   }),
+  // COMPONENT S1276L02C02 'yn hirach' (Aran 2026-12-08, cs #544·AR event 422edea6; #572·AR): the re-cut LEGO's second
+  // component. The text change emptied both Welsh slots; no exact take exists for either voice (same-words planner, 0
+  // matches) and the row has no clip, so a pin_top want cannot hang off it. Components are not in the phrase plan, so
+  // this list is the only way to put it on a booth. `pinReason` draws it on 'Record these first' while the slot is empty.
+  ...[['target1', 'human_catrinlliar_cym_n'], ['target2', 'human_aran_cym_n']].map(([role, voiceId]) => Object.freeze({
+    phraseId: 'cym_nv2_for_eng:S1276L02C02',
+    courseCode: 'cym_nv2_for_eng',
+    role,
+    voiceId,
+    text: 'yn hirach',
+    pinReason: 'yn hirach — needed for launch',
+    pinnedAt: '2026-12-08',
+    why: 'Aran 2026-12-08: needed for the North v2 launch Wed 9 Dec (cs #544·AR, #572·AR)',
+  })),
 ])
 
 /**
@@ -238,7 +254,11 @@ function wantedPhraseLinesFor(recordist, { rowsById = new Map(), voiceOfClip = n
       courseCode: w.courseCode,
       voiceId: recordist.voiceId,
       duplicateOf: [],
-      kind: WANTED_KIND,
+      // A PINNED want (pinReason set) is drawn on 'Record these first' with its reason while the slot is EMPTY; once
+      // this voice's take fills it, it is a plain wanted line again (recorded), off the pinned card.
+      kind: (w.pinReason && !holder) ? PINNED_KIND : WANTED_KIND,
+      pinReason: (w.pinReason && !holder) ? w.pinReason : null,
+      pinnedAt: (w.pinReason && !holder) ? (w.pinnedAt || null) : null,
       role: w.role,
       seedNumber: row.seed_number || null,
       // Recorded by THIS SLOT only: a take of the words that never reached the slot is not done.
