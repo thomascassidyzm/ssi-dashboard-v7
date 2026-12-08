@@ -1,3 +1,29 @@
+## 2026-12-08 — Link 3 reshaped to Tom's rulings: per-known profile, levels 0/1/2, authored path, coverage held (popty-only chain link 3, plan d/45f826b6)
+
+Landed 9dcff1616, b44cc52af, 31869eb67 (+ the eng_for_zho sequence commit). Pilot: eng_for_zho vs eng_for_ita first 30 share 1 sentence; both hold coverage. Forks taken:
+- The artefact is keyed per KNOWN language: `l1-profiles/known/{known}.json` (level 0/1/2 pragmatic habits, first
+  thoughts, known side) and `known/{known}.path.json` (teacher-authored level 0/1/2 seeds in the known language +
+  want scores), shared by every target from that known; the per-pair file carries only the pragmatic map (habit →
+  target form with least load) and target understanding/pronunciation hazards.
+- Destination fixed = the 668-seed set's metagraph layer × Q/R/S cell counts (speakability tags.json). An authored
+  seed may replace at most one destination seed, 1:1 in the SAME cell, so coverage holds by construction and the
+  optimiser re-checks it (`coverage.held`).
+- A pool seed that fails the pair's bar is repaired (tagger's `repair`), dropped only when no repair comes back.
+- Pair terms weigh 0.5 against known-language terms (PAIR_WEIGHT): the path is the known language's, adjusted lightly.
+- The known-language original of an authored seed lives in the committed path file; `translateSeed` takes it as
+  `knownText` instead of translating back from English. No schema column (would need a Watson card).
+- The whole-profile call answered level 0 only for 11/21 known languages: an under-covered level (<4 habits) now gets
+  its own cached call, and a thin profile is regenerated, never used.
+- Contracts are RENDERED only (`l1-profiles/contracts/`). Installing one into docs/pair-contracts switches on the
+  BLOCKING known-vocab check in routes/seed-complete.cjs whatever `ratified` says, so installing is its own flag
+  (`--install-contract`) and a deliberate promotion; none is installed. Supersedes the link-3-partial install rule.
+- Sequence lists load UNASSIGNED wherever the course has course_seeds (eng_for_zho, eng_for_ita both do); never
+  `allow_live`.
+- Gap named for link 4: phrase-pool-first (r-2026-10-12, job #67·P design study) is not wired — no selector draws
+  BUILD/USE from the existing phrase pool before generating.
+- Gap: authored known originals keep the canonical `{target}` placeholder (e.g. "Sto imparando il {target}"); the
+  build must fill it with the target's name in the known language (link 5's shadow build).
+
 ## 2026-12-08 — L1 profile stage + sequence stage, per-course canonical lists (popty-only chain link 3, plan d/45f826b6)
 
 Landed (ab463a511): `lib/l1-profile.cjs` (cached model call → committed `l1-profiles/{course}.json`, versioned by

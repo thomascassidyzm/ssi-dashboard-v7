@@ -1,0 +1,5116 @@
+{
+ "known_lang": "zho",
+ "known_profile_version": "aa3bfb5a08fb",
+ "author_key": "a7dccf148f2752a3ff6e1c0d7cd2e3f76b24e137ed5abfcb8b78aab820bbdfe0",
+ "author_prompt": "a1",
+ "want_prompt": "w1",
+ "level_sizes": {
+  "0": 25,
+  "1": 30,
+  "2": 30
+ },
+ "size_reasons": {
+  "0": "Breakdown phrases are used in every exchange, so this level gets about 24 short survival lines before any content.",
+  "1": "About 28 seeds cover pointing, price, where, have, can-I and want, which are this learner's daily transactions.",
+  "2": "About 28 seeds, because this learner reacts constantly with tiny particles and tags and needs many short ways to join in."
+ },
+ "authored": [
+  {
+   "id": "L0.01",
+   "level": 0,
+   "known": "我不知道。",
+   "english": "I don't know.",
+   "qrs": "S",
+   "habits": [
+    "bu_zhidao"
+   ],
+   "replaces": null,
+   "why": "The most frequent admission, and the shortest possible start."
+  },
+  {
+   "id": "L0.02",
+   "level": 0,
+   "known": "我听不懂。",
+   "english": "I don't understand.",
+   "qrs": "S",
+   "habits": [
+    "ting_bu_dong"
+   ],
+   "replaces": null,
+   "why": "The core rescue line for a listener who did not follow."
+  },
+  {
+   "id": "L0.03",
+   "level": 0,
+   "known": "不好意思，你说什么？",
+   "english": "Sorry, what did you say?",
+   "qrs": "Q",
+   "habits": [
+    "zai_shuo_yibian",
+    "bu_hao_yisi"
+   ],
+   "replaces": null,
+   "why": "A softened 啊？/什么？ that politely asks for a repeat."
+  },
+  {
+   "id": "L0.04",
+   "level": 0,
+   "known": "能再说一遍吗？",
+   "english": "Could you say that again?",
+   "qrs": "Q",
+   "habits": [
+    "zai_shuo_yibian"
+   ],
+   "replaces": null,
+   "why": "An explicit repeat request built from a yes/no frame."
+  },
+  {
+   "id": "L0.05",
+   "level": 0,
+   "known": "能说慢一点吗？",
+   "english": "Could you speak more slowly?",
+   "qrs": "Q",
+   "habits": [
+    "man_yidian"
+   ],
+   "replaces": null,
+   "why": "Reuses the 能…吗 frame and adds 'slowly'."
+  },
+  {
+   "id": "L0.06",
+   "level": 0,
+   "known": "能再慢一点说一遍吗？",
+   "english": "Could you say that again a little more slowly?",
+   "qrs": "Q",
+   "habits": [
+    "zai_shuo_yibian",
+    "man_yidian"
+   ],
+   "replaces": 61,
+   "why": "Combines the two previous requests."
+  },
+  {
+   "id": "L0.07",
+   "level": 0,
+   "known": "我在学{target}。",
+   "english": "I'm learning {target}.",
+   "qrs": "S",
+   "habits": [
+    "wo_zai_xue"
+   ],
+   "replaces": 2,
+   "why": "Signals learner status straight away."
+  },
+  {
+   "id": "L0.08",
+   "level": 0,
+   "known": "我刚开始学。",
+   "english": "I've only just started learning.",
+   "qrs": "S",
+   "habits": [
+    "wo_zai_xue"
+   ],
+   "replaces": null,
+   "why": "Lowers expectations by recycling 'learn'."
+  },
+  {
+   "id": "L0.09",
+   "level": 0,
+   "known": "我会说一点{target}。",
+   "english": "I speak a little {target}.",
+   "qrs": "S",
+   "habits": [
+    "wo_zai_xue"
+   ],
+   "replaces": 9,
+   "why": "A modest claim of ability."
+  },
+  {
+   "id": "L0.10",
+   "level": 0,
+   "known": "我的{target}不太好。",
+   "english": "My {target} isn't very good.",
+   "qrs": "S",
+   "habits": [
+    "wo_zai_xue"
+   ],
+   "replaces": null,
+   "why": "The habitual self-deprecating softener."
+  },
+  {
+   "id": "L0.11",
+   "level": 0,
+   "known": "这个用{target}怎么说？",
+   "english": "How do you say this in {target}?",
+   "qrs": "Q",
+   "habits": [
+    "zenme_shuo"
+   ],
+   "replaces": 160,
+   "why": "The learner's main tool for getting new words."
+  },
+  {
+   "id": "L0.12",
+   "level": 0,
+   "known": "这是什么意思？",
+   "english": "What does this mean?",
+   "qrs": "Q",
+   "habits": [
+    "shenme_yisi"
+   ],
+   "replaces": null,
+   "why": "Asks for meaning and recycles 这."
+  },
+  {
+   "id": "L0.13",
+   "level": 0,
+   "known": "你说的是什么意思？",
+   "english": "What do you mean?",
+   "qrs": "Q",
+   "habits": [
+    "shenme_yisi"
+   ],
+   "replaces": null,
+   "why": "Asks for the meaning of a whole remark."
+  },
+  {
+   "id": "L0.14",
+   "level": 0,
+   "known": "我说得对吗？",
+   "english": "Did I say that right?",
+   "qrs": "Q",
+   "habits": [
+    "dui_ma_check"
+   ],
+   "replaces": null,
+   "why": "The constant 对吗 check on one's own accuracy."
+  },
+  {
+   "id": "L0.15",
+   "level": 0,
+   "known": "你听得懂我说的话吗？",
+   "english": "Can you understand what I'm saying?",
+   "qrs": "Q",
+   "habits": [
+    "dui_ma_check",
+    "ting_bu_dong"
+   ],
+   "replaces": 174,
+   "why": "Checks whether one has been understood."
+  },
+  {
+   "id": "L0.16",
+   "level": 0,
+   "known": "我没听懂你说的话。",
+   "english": "I didn't understand what you said.",
+   "qrs": "S",
+   "habits": [
+    "ting_bu_dong"
+   ],
+   "replaces": 78,
+   "why": "Extends 听不懂 with 'what you said'."
+  },
+  {
+   "id": "L0.17",
+   "level": 0,
+   "known": "这个我看不懂。",
+   "english": "I can't understand what this says.",
+   "qrs": "S",
+   "habits": [
+    "ting_bu_dong"
+   ],
+   "replaces": null,
+   "why": "The reading version of not understanding."
+  },
+  {
+   "id": "L0.18",
+   "level": 0,
+   "known": "我也不太清楚。",
+   "english": "I'm not really sure either.",
+   "qrs": "S",
+   "habits": [
+    "bu_zhidao"
+   ],
+   "replaces": null,
+   "why": "Not knowing, softened with 也 and 不太."
+  },
+  {
+   "id": "L0.19",
+   "level": 0,
+   "known": "我不知道你说的是谁。",
+   "english": "I don't know who you mean.",
+   "qrs": "S",
+   "habits": [
+    "bu_zhidao"
+   ],
+   "replaces": 263,
+   "why": "Recycles 'I don't know' and 'what you said'."
+  },
+  {
+   "id": "L0.20",
+   "level": 0,
+   "known": "嗯，我想想怎么说。",
+   "english": "Hmm, let me think how to say it.",
+   "qrs": "S",
+   "habits": [
+    "tianci_filler"
+   ],
+   "replaces": null,
+   "why": "Holds the floor the way 那个…怎么说呢 does."
+  },
+  {
+   "id": "L0.21",
+   "level": 0,
+   "known": "我忘了我想说的那个词。",
+   "english": "I've forgotten the word I was trying to say.",
+   "qrs": "S",
+   "habits": [
+    "tianci_filler"
+   ],
+   "replaces": 205,
+   "why": "Explains a word search."
+  },
+  {
+   "id": "L0.22",
+   "level": 0,
+   "known": "对不起，我说错了。",
+   "english": "Sorry, I said that wrong.",
+   "qrs": "S",
+   "habits": [
+    "lianxi_cuowu",
+    "bu_hao_yisi"
+   ],
+   "replaces": null,
+   "why": "Self-correction with an apology."
+  },
+  {
+   "id": "L0.23",
+   "level": 0,
+   "known": "不是，我不是这个意思。",
+   "english": "No, that's not what I mean.",
+   "qrs": "S",
+   "habits": [
+    "lianxi_cuowu"
+   ],
+   "replaces": 159,
+   "why": "Rephrases after being misunderstood."
+  },
+  {
+   "id": "L0.24",
+   "level": 0,
+   "known": "我想跟你说{target}。",
+   "english": "I want to speak {target} with you.",
+   "qrs": "S",
+   "habits": [
+    "wo_zai_xue"
+   ],
+   "replaces": 1,
+   "why": "Asks to keep the conversation in the target language."
+  },
+  {
+   "id": "L0.25",
+   "level": 0,
+   "known": "你能说慢一点就太好了。",
+   "english": "If you can speak more slowly, that would be great.",
+   "qrs": "Q",
+   "habits": [
+    "man_yidian",
+    "bu_hao_yisi"
+   ],
+   "replaces": 90,
+   "why": "A warmer version of the slow-down request."
+  },
+  {
+   "id": "L1.01",
+   "level": 1,
+   "known": "我要这个。",
+   "english": "I want this one.",
+   "qrs": "S",
+   "habits": [
+    "yao_want_order",
+    "zhege_nage_pointing"
+   ],
+   "replaces": null,
+   "why": "A direct order made by pointing, the most common need."
+  },
+  {
+   "id": "L1.02",
+   "level": 1,
+   "known": "这个多少钱？",
+   "english": "How much is this?",
+   "qrs": "Q",
+   "habits": [
+    "duoshao_qian_cost",
+    "zhege_nage_pointing"
+   ],
+   "replaces": null,
+   "why": "A price question that recycles 这个."
+  },
+  {
+   "id": "L1.03",
+   "level": 1,
+   "known": "那个多少钱？",
+   "english": "How much is that one?",
+   "qrs": "Q",
+   "habits": [
+    "duoshao_qian_cost",
+    "zhege_nage_pointing"
+   ],
+   "replaces": null,
+   "why": "Swaps in 'that'."
+  },
+  {
+   "id": "L1.04",
+   "level": 1,
+   "known": "有水吗？",
+   "english": "Do you have any water?",
+   "qrs": "Q",
+   "habits": [
+    "you_meiyou_have",
+    "ma_ne_particle_questions"
+   ],
+   "replaces": null,
+   "why": "An availability question with 有…吗."
+  },
+  {
+   "id": "L1.05",
+   "level": 1,
+   "known": "没有了。",
+   "english": "There isn't any left.",
+   "qrs": "R",
+   "habits": [
+    "you_meiyou_have"
+   ],
+   "replaces": null,
+   "why": "Understands and gives the common answer."
+  },
+  {
+   "id": "L1.06",
+   "level": 1,
+   "known": "厕所在哪儿？",
+   "english": "Where is the toilet?",
+   "qrs": "Q",
+   "habits": [
+    "zai_nali_where"
+   ],
+   "replaces": null,
+   "why": "The most urgent 'where' question."
+  },
+  {
+   "id": "L1.07",
+   "level": 1,
+   "known": "不好意思，地铁站在哪儿？",
+   "english": "Excuse me, where is the subway station?",
+   "qrs": "Q",
+   "habits": [
+    "zai_nali_where",
+    "qing_ma_fan_politeness"
+   ],
+   "replaces": null,
+   "why": "Adds a polite attention-getter."
+  },
+  {
+   "id": "L1.08",
+   "level": 1,
+   "known": "地铁站怎么走？",
+   "english": "How do I get to the subway station?",
+   "qrs": "Q",
+   "habits": [
+    "zai_nali_where"
+   ],
+   "replaces": null,
+   "why": "Asks for the route with 怎么走."
+  },
+  {
+   "id": "L1.09",
+   "level": 1,
+   "known": "她的包在哪儿？",
+   "english": "Where is her bag?",
+   "qrs": "Q",
+   "habits": [
+    "zai_nali_where"
+   ],
+   "replaces": 637,
+   "why": "Recycles 在哪儿 with a possessive."
+  },
+  {
+   "id": "L1.10",
+   "level": 1,
+   "known": "我可以用这个吗？",
+   "english": "Can I use this?",
+   "qrs": "Q",
+   "habits": [
+    "keyi_ma_permission",
+    "zhege_nage_pointing"
+   ],
+   "replaces": null,
+   "why": "A permission request with 可以…吗."
+  },
+  {
+   "id": "L1.11",
+   "level": 1,
+   "known": "我可以试一下吗？",
+   "english": "Can I try it?",
+   "qrs": "Q",
+   "habits": [
+    "keyi_ma_permission"
+   ],
+   "replaces": null,
+   "why": "Reuses the frame for shopping."
+  },
+  {
+   "id": "L1.12",
+   "level": 1,
+   "known": "有没有大一点的？",
+   "english": "Do you have a bigger one?",
+   "qrs": "Q",
+   "habits": [
+    "you_meiyou_have"
+   ],
+   "replaces": null,
+   "why": "Uses the 有没有 alternative."
+  },
+  {
+   "id": "L1.13",
+   "level": 1,
+   "known": "可以给我一个那个吗？",
+   "english": "Can I have one of those?",
+   "qrs": "Q",
+   "habits": [
+    "keyi_ma_permission",
+    "zhege_nage_pointing"
+   ],
+   "replaces": 634,
+   "why": "Combines pointing with a request."
+  },
+  {
+   "id": "L1.14",
+   "level": 1,
+   "known": "我要一杯水。",
+   "english": "I'd like a glass of water.",
+   "qrs": "S",
+   "habits": [
+    "yao_want_order"
+   ],
+   "replaces": 632,
+   "why": "An order made with 要."
+  },
+  {
+   "id": "L1.15",
+   "level": 1,
+   "known": "我可以喝点东西吗？",
+   "english": "Can I have something to drink, please?",
+   "qrs": "Q",
+   "habits": [
+    "keyi_ma_permission"
+   ],
+   "replaces": 630,
+   "why": "Recycles 可以…吗."
+  },
+  {
+   "id": "L1.16",
+   "level": 1,
+   "known": "你要咖啡还是茶？",
+   "english": "Do you want coffee or tea?",
+   "qrs": "Q",
+   "habits": [
+    "yao_want_order"
+   ],
+   "replaces": 623,
+   "why": "Offers a choice."
+  },
+  {
+   "id": "L1.17",
+   "level": 1,
+   "known": "好啊，谢谢！",
+   "english": "Yes please, that would be great.",
+   "qrs": "R",
+   "habits": [
+    "xie_xie_bu_yong_close"
+   ],
+   "replaces": 624,
+   "why": "Accepts an offer."
+  },
+  {
+   "id": "L1.18",
+   "level": 1,
+   "known": "没事，谢谢。",
+   "english": "It's OK, thanks.",
+   "qrs": "R",
+   "habits": [
+    "xie_xie_bu_yong_close"
+   ],
+   "replaces": null,
+   "why": "Declines or closes an exchange politely."
+  },
+  {
+   "id": "L1.19",
+   "level": 1,
+   "known": "我不要了。",
+   "english": "I don't want it.",
+   "qrs": "S",
+   "habits": [
+    "yao_want_order",
+    "bare_verb_no_tense"
+   ],
+   "replaces": 473,
+   "why": "The negative of 要."
+  },
+  {
+   "id": "L1.20",
+   "level": 1,
+   "known": "这两个一共多少钱？",
+   "english": "How much are these two altogether?",
+   "qrs": "Q",
+   "habits": [
+    "duoshao_qian_cost"
+   ],
+   "replaces": null,
+   "why": "Extends the price question."
+  },
+  {
+   "id": "L1.21",
+   "level": 1,
+   "known": "怎么了？",
+   "english": "What's wrong?",
+   "qrs": "Q",
+   "habits": [
+    "zenme_le_whats_up"
+   ],
+   "replaces": null,
+   "why": "Asks what is going on."
+  },
+  {
+   "id": "L1.22",
+   "level": 1,
+   "known": "你在干什么？",
+   "english": "What are you doing?",
+   "qrs": "Q",
+   "habits": [
+    "zenme_le_whats_up"
+   ],
+   "replaces": null,
+   "why": "Asks about the current activity."
+  },
+  {
+   "id": "L1.23",
+   "level": 1,
+   "known": "你在找什么？",
+   "english": "What are you looking for?",
+   "qrs": "Q",
+   "habits": [
+    "zenme_le_whats_up"
+   ],
+   "replaces": 68,
+   "why": "Recycles 你在…什么."
+  },
+  {
+   "id": "L1.24",
+   "level": 1,
+   "known": "我要去机场。",
+   "english": "I need to go to the airport.",
+   "qrs": "S",
+   "habits": [
+    "bare_verb_no_tense",
+    "yao_want_order"
+   ],
+   "replaces": null,
+   "why": "States a need with 要去."
+  },
+  {
+   "id": "L1.25",
+   "level": 1,
+   "known": "麻烦你帮我一下，好吗？",
+   "english": "Could you help me, please?",
+   "qrs": "Q",
+   "habits": [
+    "qing_ma_fan_politeness",
+    "keyi_ma_permission"
+   ],
+   "replaces": null,
+   "why": "A polite opener plus 好吗."
+  },
+  {
+   "id": "L1.26",
+   "level": 1,
+   "known": "你想让我做什么？",
+   "english": "What do you want me to do?",
+   "qrs": "Q",
+   "habits": [
+    "zenme_le_whats_up"
+   ],
+   "replaces": 169,
+   "why": "Offers help."
+  },
+  {
+   "id": "L1.27",
+   "level": 1,
+   "known": "该走了。",
+   "english": "It's time to go now.",
+   "qrs": "S",
+   "habits": [
+    "bare_verb_no_tense"
+   ],
+   "replaces": 93,
+   "why": "A bare-verb plan with 了."
+  },
+  {
+   "id": "L1.28",
+   "level": 1,
+   "known": "那边那个蓝色的东西是什么？",
+   "english": "What's that blue thing over there?",
+   "qrs": "Q",
+   "habits": [
+    "zhege_nage_pointing"
+   ],
+   "replaces": 258,
+   "why": "Points at an unknown thing."
+  },
+  {
+   "id": "L1.29",
+   "level": 1,
+   "known": "我想在酒店附近找一家商店。",
+   "english": "I want to find a shop near the hotel.",
+   "qrs": "S",
+   "habits": [
+    "yao_want_order",
+    "bare_verb_no_tense"
+   ],
+   "replaces": 460,
+   "why": "Combines want, find and place."
+  },
+  {
+   "id": "L1.30",
+   "level": 1,
+   "known": "我们想订今晚四个人的桌子，可以吗？",
+   "english": "Could we book a table for four tonight?",
+   "qrs": "Q",
+   "habits": [
+    "keyi_ma_permission"
+   ],
+   "replaces": 411,
+   "why": "A booking request with a 可以吗 tag."
+  },
+  {
+   "id": "L2.01",
+   "level": 2,
+   "known": "对。",
+   "english": "That's right.",
+   "qrs": "R",
+   "habits": [
+    "agree_dui_shi"
+   ],
+   "replaces": null,
+   "why": "The most frequent agreement word."
+  },
+  {
+   "id": "L2.02",
+   "level": 2,
+   "known": "真的吗？",
+   "english": "Really?",
+   "qrs": "Q",
+   "habits": [
+    "exclamatory_reaction"
+   ],
+   "replaces": null,
+   "why": "An instant surprise reaction."
+  },
+  {
+   "id": "L2.03",
+   "level": 2,
+   "known": "哇，好厉害！",
+   "english": "Wow, that's amazing!",
+   "qrs": "R",
+   "habits": [
+    "exclamatory_reaction",
+    "evaluative_reaction_hao"
+   ],
+   "replaces": null,
+   "why": "Gives a positive evaluation."
+  },
+  {
+   "id": "L2.04",
+   "level": 2,
+   "known": "太好了！",
+   "english": "That's great!",
+   "qrs": "R",
+   "habits": [
+    "evaluative_reaction_hao"
+   ],
+   "replaces": null,
+   "why": "Reacts to good news."
+  },
+  {
+   "id": "L2.05",
+   "level": 2,
+   "known": "太惨了。",
+   "english": "That's awful.",
+   "qrs": "R",
+   "habits": [
+    "evaluative_reaction_hao"
+   ],
+   "replaces": null,
+   "why": "Reacts to bad news by recycling 太."
+  },
+  {
+   "id": "L2.06",
+   "level": 2,
+   "known": "这样啊。",
+   "english": "Oh, I see.",
+   "qrs": "R",
+   "habits": [
+    "backchannel_en_ou"
+   ],
+   "replaces": null,
+   "why": "A listening signal."
+  },
+  {
+   "id": "L2.07",
+   "level": 2,
+   "known": "我也是。",
+   "english": "Me too.",
+   "qrs": "R",
+   "habits": [
+    "add_thought_erqie"
+   ],
+   "replaces": null,
+   "why": "Aligns oneself with the speaker."
+  },
+  {
+   "id": "L2.08",
+   "level": 2,
+   "known": "你呢？",
+   "english": "What about you?",
+   "qrs": "Q",
+   "habits": [
+    "invite_reply_ni_ne"
+   ],
+   "replaces": null,
+   "why": "Hands the floor back."
+  },
+  {
+   "id": "L2.09",
+   "level": 2,
+   "known": "不会吧！",
+   "english": "No way!",
+   "qrs": "R",
+   "habits": [
+    "exclamatory_reaction"
+   ],
+   "replaces": null,
+   "why": "Reacts with disbelief."
+  },
+  {
+   "id": "L2.10",
+   "level": 2,
+   "known": "我觉得挺好的。",
+   "english": "I think it's pretty good.",
+   "qrs": "S",
+   "habits": [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ],
+   "replaces": null,
+   "why": "A personal view framed with 我觉得."
+  },
+  {
+   "id": "L2.11",
+   "level": 2,
+   "known": "你觉得呢？",
+   "english": "What do you think?",
+   "qrs": "Q",
+   "habits": [
+    "invite_reply_ni_ne",
+    "opinion_wo_juede"
+   ],
+   "replaces": null,
+   "why": "Recycles 觉得 to invite a view."
+  },
+  {
+   "id": "L2.12",
+   "level": 2,
+   "known": "今天很冷，是吧？",
+   "english": "It's cold today, isn't it?",
+   "qrs": "Q",
+   "habits": [
+    "sentence_final_ba_tag"
+   ],
+   "replaces": null,
+   "why": "A tag that invites confirmation."
+  },
+  {
+   "id": "L2.13",
+   "level": 2,
+   "known": "我也这么觉得。",
+   "english": "I think so too.",
+   "qrs": "R",
+   "habits": [
+    "add_thought_erqie",
+    "opinion_wo_juede"
+   ],
+   "replaces": null,
+   "why": "Agrees by recycling 也 and 觉得."
+  },
+  {
+   "id": "L2.14",
+   "level": 2,
+   "known": "对对对，就是这样。",
+   "english": "Yes, exactly, that's it.",
+   "qrs": "R",
+   "habits": [
+    "agree_dui_shi"
+   ],
+   "replaces": null,
+   "why": "Rapid repeated agreement."
+  },
+  {
+   "id": "L2.15",
+   "level": 2,
+   "known": "也是，有道理。",
+   "english": "True, that makes sense.",
+   "qrs": "R",
+   "habits": [
+    "concede_ye_shi"
+   ],
+   "replaces": null,
+   "why": "Concedes a point."
+  },
+  {
+   "id": "L2.16",
+   "level": 2,
+   "known": "不过，也不一定。",
+   "english": "Maybe, but not necessarily.",
+   "qrs": "R",
+   "habits": [
+    "polite_disagree_keshi"
+   ],
+   "replaces": null,
+   "why": "Disagrees gently."
+  },
+  {
+   "id": "L2.17",
+   "level": 2,
+   "known": "而且，我觉得很有意思。",
+   "english": "And I think it's really interesting.",
+   "qrs": "S",
+   "habits": [
+    "add_thought_erqie",
+    "opinion_wo_juede"
+   ],
+   "replaces": null,
+   "why": "Adds one's own point."
+  },
+  {
+   "id": "L2.18",
+   "level": 2,
+   "known": "嗯，就是，我很喜欢。",
+   "english": "Well, I mean, I really like it.",
+   "qrs": "S",
+   "habits": [
+    "filler_nage_jiushi"
+   ],
+   "replaces": null,
+   "why": "Holds the floor before contributing."
+  },
+  {
+   "id": "L2.19",
+   "level": 2,
+   "known": "没问题。",
+   "english": "No problem.",
+   "qrs": "R",
+   "habits": [
+    "agree_dui_shi"
+   ],
+   "replaces": 282,
+   "why": "An easy reassuring reply."
+  },
+  {
+   "id": "L2.20",
+   "level": 2,
+   "known": "好主意！",
+   "english": "That's a good idea!",
+   "qrs": "R",
+   "habits": [
+    "evaluative_reaction_hao"
+   ],
+   "replaces": 189,
+   "why": "Reacts to a suggestion."
+  },
+  {
+   "id": "L2.21",
+   "level": 2,
+   "known": "我同意你说的。",
+   "english": "I agree with what you said.",
+   "qrs": "R",
+   "habits": [
+    "agree_dui_shi"
+   ],
+   "replaces": 83,
+   "why": "Explicit agreement."
+  },
+  {
+   "id": "L2.22",
+   "level": 2,
+   "known": "我不同意他说的。",
+   "english": "I don't agree with what he said.",
+   "qrs": "R",
+   "habits": [
+    "polite_disagree_keshi"
+   ],
+   "replaces": 84,
+   "why": "Negates the previous seed."
+  },
+  {
+   "id": "L2.23",
+   "level": 2,
+   "known": "她说得对。",
+   "english": "She was right.",
+   "qrs": "S",
+   "habits": [
+    "agree_dui_shi"
+   ],
+   "replaces": 543,
+   "why": "Recycles 对 for a third person."
+  },
+  {
+   "id": "L2.24",
+   "level": 2,
+   "known": "我可以问你一个问题吗？",
+   "english": "Can I ask you a question?",
+   "qrs": "Q",
+   "habits": [
+    "invite_reply_ni_ne"
+   ],
+   "replaces": 190,
+   "why": "Joins in with a question."
+  },
+  {
+   "id": "L2.25",
+   "level": 2,
+   "known": "我觉得你做得很好。",
+   "english": "I think you're doing very well.",
+   "qrs": "S",
+   "habits": [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ],
+   "replaces": 72,
+   "why": "Praises someone with 我觉得."
+  },
+  {
+   "id": "L2.26",
+   "level": 2,
+   "known": "谢谢，不过我还要多学。",
+   "english": "Thank you very much, but I've still got more to learn.",
+   "qrs": "R",
+   "habits": [
+    "polite_disagree_keshi"
+   ],
+   "replaces": 73,
+   "why": "Deflects praise modestly."
+  },
+  {
+   "id": "L2.27",
+   "level": 2,
+   "known": "我们聊点别的吧。",
+   "english": "Let's talk about something else.",
+   "qrs": "Q",
+   "habits": [
+    "sentence_final_ba_tag"
+   ],
+   "replaces": 158,
+   "why": "Steers the topic with 吧."
+  },
+  {
+   "id": "L2.28",
+   "level": 2,
+   "known": "你周末过得怎么样？",
+   "english": "How was your weekend?",
+   "qrs": "Q",
+   "habits": [
+    "invite_reply_ni_ne"
+   ],
+   "replaces": 214,
+   "why": "Opens a chat with 怎么样."
+  },
+  {
+   "id": "L2.29",
+   "level": 2,
+   "known": "好久不见了！",
+   "english": "It's been a long time since we saw each other.",
+   "qrs": "S",
+   "habits": [
+    "particle_softeners_a_ne"
+   ],
+   "replaces": 619,
+   "why": "A warm reunion opener."
+  },
+  {
+   "id": "L2.30",
+   "level": 2,
+   "known": "那倒是，不过我觉得还可以。",
+   "english": "That's true, but I think it's OK.",
+   "qrs": "R",
+   "habits": [
+    "concede_ye_shi",
+    "polite_disagree_keshi",
+    "opinion_wo_juede"
+   ],
+   "replaces": null,
+   "why": "Concedes, then qualifies with one's own view."
+  }
+ ],
+ "want": {
+  "1": [
+   5,
+   [
+    "wo_zai_xue",
+    "yao_want_order"
+   ]
+  ],
+  "2": [
+   5,
+   [
+    "wo_zai_xue",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "3": [
+   2,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "4": [
+   5,
+   [
+    "zenme_shuo"
+   ]
+  ],
+  "5": [
+   3,
+   [
+    "wo_zai_xue",
+    "lianxi_cuowu"
+   ]
+  ],
+  "6": [
+   4,
+   [
+    "zenme_shuo",
+    "filler_nage_jiushi",
+    "tianci_filler"
+   ]
+  ],
+  "7": [
+   2,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "8": [
+   4,
+   [
+    "shenme_yisi",
+    "filler_nage_jiushi"
+   ]
+  ],
+  "9": [
+   5,
+   [
+    "wo_zai_xue",
+    "bu_hao_yisi"
+   ]
+  ],
+  "10": [
+   3,
+   [
+    "bu_hao_yisi",
+    "man_yidian"
+   ]
+  ],
+  "11": [
+   3,
+   [
+    "keyi_ma_permission",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "12": [
+   1,
+   [
+    "bu_zhidao"
+   ]
+  ],
+  "13": [
+   4,
+   [
+    "exclamatory_reaction",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "14": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "15": [
+   3,
+   [
+    "yao_want_order",
+    "add_thought_erqie"
+   ]
+  ],
+  "16": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "17": [
+   2,
+   [
+    "yao_want_order",
+    "bu_zhidao"
+   ]
+  ],
+  "18": [
+   3,
+   [
+    "yao_want_order",
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "19": [
+   3,
+   [
+    "polite_disagree_keshi",
+    "yao_want_order"
+   ]
+  ],
+  "20": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "21": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "22": [
+   4,
+   [
+    "wo_zai_xue",
+    "yao_want_order"
+   ]
+  ],
+  "23": [
+   3,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "24": [
+   2,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "25": [
+   4,
+   [
+    "qing_ma_fan_politeness",
+    "keyi_ma_permission",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "26": [
+   2,
+   []
+  ],
+  "27": [
+   3,
+   [
+    "man_yidian"
+   ]
+  ],
+  "28": [
+   3,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "29": [
+   3,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "30": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "31": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "32": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "33": [
+   4,
+   [
+    "wo_zai_xue",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "34": [
+   1,
+   []
+  ],
+  "35": [
+   2,
+   []
+  ],
+  "36": [
+   2,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "37": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "38": [
+   5,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "39": [
+   3,
+   [
+    "polite_disagree_keshi",
+    "particle_softeners_a_ne"
+   ]
+  ],
+  "40": [
+   4,
+   [
+    "zenme_le_whats_up",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "41": [
+   4,
+   [
+    "evaluative_reaction_hao",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "42": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "43": [
+   2,
+   [
+    "zenme_shuo"
+   ]
+  ],
+  "44": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "45": [
+   3,
+   [
+    "bu_zhidao",
+    "concede_ye_shi"
+   ]
+  ],
+  "46": [
+   3,
+   [
+    "lianxi_cuowu",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "47": [
+   3,
+   [
+    "lianxi_cuowu",
+    "opinion_wo_juede"
+   ]
+  ],
+  "48": [
+   3,
+   [
+    "lianxi_cuowu"
+   ]
+  ],
+  "49": [
+   4,
+   [
+    "filler_nage_jiushi",
+    "shenme_yisi",
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "50": [
+   2,
+   [
+    "man_yidian"
+   ]
+  ],
+  "51": [
+   3,
+   []
+  ],
+  "52": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "53": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "54": [
+   2,
+   [
+    "man_yidian",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "55": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "56": [
+   3,
+   [
+    "zenme_shuo",
+    "wo_zai_xue"
+   ]
+  ],
+  "57": [
+   5,
+   [
+    "zenme_shuo",
+    "bu_zhidao",
+    "bu_hao_yisi"
+   ]
+  ],
+  "58": [
+   3,
+   [
+    "wo_zai_xue",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "59": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "60": [
+   4,
+   [
+    "bu_zhidao",
+    "zenme_shuo",
+    "wo_zai_xue"
+   ]
+  ],
+  "61": [
+   5,
+   [
+    "zai_shuo_yibian",
+    "man_yidian",
+    "keyi_ma_permission",
+    "qing_ma_fan_politeness",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "62": [
+   2,
+   [
+    "bu_zhidao",
+    "bu_hao_yisi"
+   ]
+  ],
+  "63": [
+   3,
+   [
+    "bu_hao_yisi",
+    "qing_ma_fan_politeness",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "64": [
+   4,
+   [
+    "wo_zai_xue",
+    "polite_disagree_keshi",
+    "evaluative_reaction_hao",
+    "opinion_wo_juede"
+   ]
+  ],
+  "65": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "66": [
+   2,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "67": [
+   3,
+   [
+    "zenme_le_whats_up",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "68": [
+   4,
+   [
+    "zenme_le_whats_up",
+    "zai_nali_where",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "69": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "70": [
+   2,
+   [
+    "zai_nali_where",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "71": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "72": [
+   4,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "73": [
+   4,
+   [
+    "xie_xie_bu_yong_close",
+    "wo_zai_xue",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "74": [
+   4,
+   [
+    "xie_xie_bu_yong_close",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "75": [
+   2,
+   [
+    "invite_reply_ni_ne",
+    "you_meiyou_have",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "76": [
+   3,
+   [
+    "wo_zai_xue",
+    "exclamatory_reaction",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "77": [
+   3,
+   [
+    "wo_zai_xue",
+    "exclamatory_reaction"
+   ]
+  ],
+  "78": [
+   5,
+   [
+    "ting_bu_dong",
+    "zai_shuo_yibian"
+   ]
+  ],
+  "79": [
+   3,
+   [
+    "wo_zai_xue",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "80": [
+   2,
+   [
+    "bu_zhidao"
+   ]
+  ],
+  "81": [
+   3,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "82": [
+   2,
+   [
+    "zenme_le_whats_up"
+   ]
+  ],
+  "83": [
+   3,
+   [
+    "agree_dui_shi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "84": [
+   2,
+   [
+    "polite_disagree_keshi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "85": [
+   3,
+   [
+    "bu_zhidao",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "86": [
+   2,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "87": [
+   2,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "88": [
+   2,
+   [
+    "wo_zai_xue",
+    "bu_hao_yisi"
+   ]
+  ],
+  "89": [
+   3,
+   [
+    "opinion_wo_juede",
+    "wo_zai_xue"
+   ]
+  ],
+  "90": [
+   5,
+   [
+    "man_yidian",
+    "qing_ma_fan_politeness",
+    "ting_bu_dong"
+   ]
+  ],
+  "91": [
+   3,
+   [
+    "wo_zai_xue",
+    "man_yidian"
+   ]
+  ],
+  "92": [
+   3,
+   [
+    "yao_want_order",
+    "wo_zai_xue"
+   ]
+  ],
+  "93": [
+   4,
+   [
+    "sentence_final_ba_tag",
+    "xie_xie_bu_yong_close"
+   ]
+  ],
+  "94": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "95": [
+   3,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "96": [
+   4,
+   [
+    "agree_dui_shi",
+    "man_yidian"
+   ]
+  ],
+  "97": [
+   4,
+   [
+    "agree_dui_shi"
+   ]
+  ],
+  "98": [
+   1,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "99": [
+   1,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "100": [
+   2,
+   [
+    "opinion_wo_juede",
+    "particle_softeners_a_ne"
+   ]
+  ],
+  "101": [
+   3,
+   [
+    "wo_zai_xue",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "102": [
+   2,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "103": [
+   1,
+   []
+  ],
+  "104": [
+   2,
+   []
+  ],
+  "105": [
+   2,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "106": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "107": [
+   2,
+   []
+  ],
+  "108": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "109": [
+   3,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "110": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "111": [
+   2,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "112": [
+   3,
+   [
+    "exclamatory_reaction",
+    "evaluative_reaction_hao",
+    "add_thought_erqie"
+   ]
+  ],
+  "113": [
+   3,
+   [
+    "lianxi_cuowu",
+    "zai_shuo_yibian"
+   ]
+  ],
+  "114": [
+   3,
+   [
+    "opinion_wo_juede",
+    "lianxi_cuowu"
+   ]
+  ],
+  "115": [
+   3,
+   [
+    "opinion_wo_juede",
+    "bu_hao_yisi",
+    "wo_zai_xue"
+   ]
+  ],
+  "116": [
+   2,
+   [
+    "opinion_wo_juede",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "117": [
+   3,
+   [
+    "opinion_wo_juede",
+    "wo_zai_xue"
+   ]
+  ],
+  "118": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "119": [
+   4,
+   [
+    "keyi_ma_permission",
+    "ma_ne_particle_questions",
+    "bu_hao_yisi"
+   ]
+  ],
+  "120": [
+   2,
+   [
+    "evaluative_reaction_hao",
+    "exclamatory_reaction"
+   ]
+  ],
+  "121": [
+   2,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "122": [
+   3,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao",
+    "add_thought_erqie",
+    "wo_zai_xue"
+   ]
+  ],
+  "123": [
+   5,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao",
+    "agree_dui_shi",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "124": [
+   3,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "125": [
+   3,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "126": [
+   2,
+   [
+    "wo_zai_xue",
+    "exclamatory_reaction"
+   ]
+  ],
+  "127": [
+   2,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "128": [
+   2,
+   []
+  ],
+  "129": [
+   4,
+   [
+    "evaluative_reaction_hao",
+    "exclamatory_reaction"
+   ]
+  ],
+  "130": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "131": [
+   3,
+   [
+    "wo_zai_xue",
+    "tianci_filler"
+   ]
+  ],
+  "132": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "133": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "134": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "135": [
+   3,
+   [
+    "bu_zhidao",
+    "polite_disagree_keshi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "136": [
+   3,
+   [
+    "keyi_ma_permission",
+    "agree_dui_shi"
+   ]
+  ],
+  "137": [
+   3,
+   [
+    "lianxi_cuowu",
+    "wo_zai_xue",
+    "opinion_wo_juede"
+   ]
+  ],
+  "138": [
+   3,
+   [
+    "zai_nali_where",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "139": [
+   4,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "140": [
+   3,
+   [
+    "bu_hao_yisi",
+    "ting_bu_dong"
+   ]
+  ],
+  "141": [
+   5,
+   [
+    "xie_xie_bu_yong_close",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "142": [
+   5,
+   [
+    "qing_ma_fan_politeness",
+    "xie_xie_bu_yong_close"
+   ]
+  ],
+  "143": [
+   3,
+   [
+    "zhege_nage_pointing",
+    "agree_dui_shi"
+   ]
+  ],
+  "144": [
+   2,
+   []
+  ],
+  "145": [
+   3,
+   [
+    "zenme_le_whats_up",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "146": [
+   2,
+   [
+    "zenme_le_whats_up"
+   ]
+  ],
+  "147": [
+   2,
+   []
+  ],
+  "148": [
+   2,
+   []
+  ],
+  "149": [
+   2,
+   [
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "150": [
+   5,
+   [
+    "qing_ma_fan_politeness",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "151": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "152": [
+   1,
+   []
+  ],
+  "153": [
+   2,
+   [
+    "polite_disagree_keshi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "154": [
+   3,
+   [
+    "zai_nali_where",
+    "yao_want_order"
+   ]
+  ],
+  "155": [
+   2,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "156": [
+   4,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "157": [
+   2,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "158": [
+   3,
+   [
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "159": [
+   4,
+   [
+    "shenme_yisi",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "160": [
+   5,
+   [
+    "zenme_shuo",
+    "zhege_nage_pointing",
+    "wo_zai_xue"
+   ]
+  ],
+  "161": [
+   2,
+   [
+    "keyi_ma_permission",
+    "zhege_nage_pointing",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "162": [
+   4,
+   [
+    "invite_reply_ni_ne",
+    "opinion_wo_juede"
+   ]
+  ],
+  "163": [
+   4,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "164": [
+   2,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "165": [
+   4,
+   [
+    "polite_disagree_keshi",
+    "bu_zhidao",
+    "concede_ye_shi"
+   ]
+  ],
+  "166": [
+   2,
+   []
+  ],
+  "167": [
+   3,
+   [
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "168": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "169": [
+   4,
+   [
+    "yao_want_order",
+    "zenme_le_whats_up"
+   ]
+  ],
+  "170": [
+   3,
+   [
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "171": [
+   4,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "172": [
+   4,
+   [
+    "xie_xie_bu_yong_close",
+    "agree_dui_shi",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "173": [
+   4,
+   [
+    "xie_xie_bu_yong_close",
+    "bu_hao_yisi"
+   ]
+  ],
+  "174": [
+   5,
+   [
+    "ting_bu_dong",
+    "dui_ma_check",
+    "wo_zai_xue",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "175": [
+   3,
+   [
+    "invite_reply_ni_ne",
+    "yao_want_order"
+   ]
+  ],
+  "176": [
+   2,
+   []
+  ],
+  "177": [
+   2,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "178": [
+   3,
+   [
+    "bu_hao_yisi",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "179": [
+   4,
+   [
+    "ma_ne_particle_questions",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "180": [
+   3,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "181": [
+   3,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "182": [
+   4,
+   [
+    "ma_ne_particle_questions",
+    "you_meiyou_have"
+   ]
+  ],
+  "183": [
+   4,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "184": [
+   3,
+   [
+    "agree_dui_shi"
+   ]
+  ],
+  "185": [
+   3,
+   [
+    "opinion_wo_juede",
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "186": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "187": [
+   3,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "188": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "189": [
+   5,
+   [
+    "agree_dui_shi",
+    "evaluative_reaction_hao",
+    "exclamatory_reaction"
+   ]
+  ],
+  "190": [
+   4,
+   [
+    "keyi_ma_permission",
+    "qing_ma_fan_politeness",
+    "bu_hao_yisi"
+   ]
+  ],
+  "191": [
+   4,
+   [
+    "xie_xie_bu_yong_close"
+   ]
+  ],
+  "192": [
+   3,
+   []
+  ],
+  "193": [
+   4,
+   [
+    "bu_hao_yisi",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "194": [
+   3,
+   [
+    "zenme_le_whats_up",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "195": [
+   2,
+   []
+  ],
+  "196": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "197": [
+   3,
+   []
+  ],
+  "198": [
+   2,
+   []
+  ],
+  "199": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "200": [
+   1,
+   []
+  ],
+  "201": [
+   2,
+   []
+  ],
+  "202": [
+   2,
+   [
+    "bu_zhidao"
+   ]
+  ],
+  "203": [
+   3,
+   [
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "204": [
+   1,
+   []
+  ],
+  "205": [
+   4,
+   [
+    "zenme_shuo",
+    "bu_hao_yisi"
+   ]
+  ],
+  "206": [
+   4,
+   [
+    "wo_zai_xue",
+    "lianxi_cuowu",
+    "xie_xie_bu_yong_close"
+   ]
+  ],
+  "207": [
+   2,
+   []
+  ],
+  "208": [
+   2,
+   [
+    "zenme_shuo",
+    "bu_hao_yisi"
+   ]
+  ],
+  "209": [
+   1,
+   []
+  ],
+  "210": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "211": [
+   1,
+   []
+  ],
+  "212": [
+   2,
+   []
+  ],
+  "213": [
+   2,
+   [
+    "bu_zhidao"
+   ]
+  ],
+  "214": [
+   4,
+   [
+    "ma_ne_particle_questions",
+    "zenme_le_whats_up"
+   ]
+  ],
+  "215": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "216": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "217": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "218": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "219": [
+   3,
+   [
+    "evaluative_reaction_hao",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "220": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "221": [
+   3,
+   [
+    "bare_verb_no_tense",
+    "add_thought_erqie"
+   ]
+  ],
+  "222": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "223": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "224": [
+   3,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "225": [
+   2,
+   []
+  ],
+  "226": [
+   2,
+   []
+  ],
+  "227": [
+   2,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "228": [
+   2,
+   [
+    "zhege_nage_pointing",
+    "wo_zai_xue"
+   ]
+  ],
+  "229": [
+   2,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "230": [
+   2,
+   []
+  ],
+  "231": [
+   1,
+   []
+  ],
+  "232": [
+   1,
+   []
+  ],
+  "233": [
+   2,
+   []
+  ],
+  "234": [
+   2,
+   []
+  ],
+  "235": [
+   2,
+   []
+  ],
+  "236": [
+   1,
+   []
+  ],
+  "237": [
+   2,
+   []
+  ],
+  "238": [
+   2,
+   []
+  ],
+  "239": [
+   3,
+   []
+  ],
+  "240": [
+   2,
+   []
+  ],
+  "241": [
+   3,
+   []
+  ],
+  "242": [
+   2,
+   []
+  ],
+  "243": [
+   4,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "244": [
+   4,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "245": [
+   3,
+   [
+    "wo_zai_xue",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "246": [
+   2,
+   []
+  ],
+  "247": [
+   3,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "248": [
+   3,
+   [
+    "opinion_wo_juede",
+    "exclamatory_reaction"
+   ]
+  ],
+  "249": [
+   3,
+   [
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "250": [
+   3,
+   [
+    "keyi_ma_permission",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "251": [
+   2,
+   []
+  ],
+  "252": [
+   3,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "253": [
+   3,
+   []
+  ],
+  "254": [
+   2,
+   []
+  ],
+  "255": [
+   3,
+   [
+    "opinion_wo_juede",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "256": [
+   3,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "257": [
+   3,
+   [
+    "zhege_nage_pointing",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "258": [
+   4,
+   [
+    "zhege_nage_pointing",
+    "zai_nali_where"
+   ]
+  ],
+  "259": [
+   2,
+   []
+  ],
+  "260": [
+   3,
+   [
+    "bu_zhidao"
+   ]
+  ],
+  "261": [
+   3,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "262": [
+   3,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "263": [
+   4,
+   [
+    "ting_bu_dong",
+    "bu_zhidao",
+    "shenme_yisi"
+   ]
+  ],
+  "264": [
+   2,
+   []
+  ],
+  "265": [
+   3,
+   []
+  ],
+  "266": [
+   2,
+   []
+  ],
+  "267": [
+   3,
+   [
+    "you_meiyou_have",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "268": [
+   3,
+   [
+    "agree_dui_shi"
+   ]
+  ],
+  "269": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "270": [
+   3,
+   []
+  ],
+  "271": [
+   4,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "272": [
+   5,
+   [
+    "agree_dui_shi",
+    "evaluative_reaction_hao",
+    "exclamatory_reaction"
+   ]
+  ],
+  "273": [
+   4,
+   [
+    "polite_disagree_keshi",
+    "bu_hao_yisi"
+   ]
+  ],
+  "274": [
+   3,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "275": [
+   2,
+   []
+  ],
+  "276": [
+   3,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "277": [
+   3,
+   [
+    "agree_dui_shi",
+    "you_meiyou_have"
+   ]
+  ],
+  "278": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "279": [
+   3,
+   [
+    "agree_dui_shi"
+   ]
+  ],
+  "280": [
+   2,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "281": [
+   3,
+   [
+    "keyi_ma_permission",
+    "bu_hao_yisi",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "282": [
+   5,
+   [
+    "xie_xie_bu_yong_close",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "283": [
+   3,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "284": [
+   3,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "285": [
+   3,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "286": [
+   2,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "287": [
+   2,
+   []
+  ],
+  "288": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "289": [
+   3,
+   [
+    "particle_softeners_a_ne"
+   ]
+  ],
+  "290": [
+   2,
+   [
+    "particle_softeners_a_ne"
+   ]
+  ],
+  "291": [
+   4,
+   [
+    "wo_zai_xue",
+    "lianxi_cuowu"
+   ]
+  ],
+  "292": [
+   4,
+   [
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "293": [
+   3,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "294": [
+   3,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "295": [
+   2,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "296": [
+   3,
+   [
+    "polite_disagree_keshi",
+    "man_yidian"
+   ]
+  ],
+  "297": [
+   3,
+   [
+    "wo_zai_xue"
+   ]
+  ],
+  "298": [
+   2,
+   []
+  ],
+  "299": [
+   2,
+   [
+    "duoshao_qian_cost"
+   ]
+  ],
+  "300": [
+   2,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "301": [
+   2,
+   []
+  ],
+  "302": [
+   2,
+   []
+  ],
+  "303": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "304": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "305": [
+   2,
+   []
+  ],
+  "306": [
+   2,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "307": [
+   2,
+   [
+    "zhege_nage_pointing",
+    "zai_nali_where"
+   ]
+  ],
+  "308": [
+   3,
+   [
+    "agree_dui_shi"
+   ]
+  ],
+  "309": [
+   3,
+   []
+  ],
+  "310": [
+   1,
+   []
+  ],
+  "311": [
+   1,
+   []
+  ],
+  "312": [
+   1,
+   [
+    "keyi_ma_permission"
+   ]
+  ],
+  "313": [
+   1,
+   []
+  ],
+  "314": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "315": [
+   1,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "316": [
+   2,
+   [
+    "opinion_wo_juede",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "317": [
+   2,
+   [
+    "agree_dui_shi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "318": [
+   2,
+   [
+    "opinion_wo_juede",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "319": [
+   2,
+   []
+  ],
+  "320": [
+   1,
+   []
+  ],
+  "321": [
+   3,
+   []
+  ],
+  "322": [
+   1,
+   []
+  ],
+  "323": [
+   1,
+   []
+  ],
+  "324": [
+   1,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "325": [
+   1,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "326": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "327": [
+   2,
+   [
+    "opinion_wo_juede",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "328": [
+   3,
+   [
+    "agree_dui_shi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "329": [
+   4,
+   [
+    "evaluative_reaction_hao",
+    "exclamatory_reaction"
+   ]
+  ],
+  "330": [
+   3,
+   [
+    "opinion_wo_juede",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "331": [
+   2,
+   []
+  ],
+  "332": [
+   2,
+   []
+  ],
+  "333": [
+   2,
+   []
+  ],
+  "334": [
+   2,
+   [
+    "keyi_ma_permission"
+   ]
+  ],
+  "335": [
+   3,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "336": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "337": [
+   3,
+   [
+    "opinion_wo_juede",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "338": [
+   2,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "339": [
+   2,
+   [
+    "opinion_wo_juede",
+    "zenme_le_whats_up"
+   ]
+  ],
+  "340": [
+   3,
+   [
+    "agree_dui_shi",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "341": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "342": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "343": [
+   2,
+   []
+  ],
+  "344": [
+   2,
+   []
+  ],
+  "345": [
+   2,
+   []
+  ],
+  "346": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "347": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "348": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "349": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "350": [
+   3,
+   [
+    "agree_dui_shi",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "351": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "352": [
+   2,
+   [
+    "concede_ye_shi"
+   ]
+  ],
+  "353": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "354": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "355": [
+   2,
+   [
+    "ma_ne_particle_questions",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "356": [
+   2,
+   [
+    "agree_dui_shi",
+    "you_meiyou_have"
+   ]
+  ],
+  "357": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "358": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "359": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "360": [
+   3,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "361": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "362": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "363": [
+   2,
+   [
+    "agree_dui_shi"
+   ]
+  ],
+  "364": [
+   3,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "365": [
+   3,
+   [
+    "ting_bu_dong",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "366": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "367": [
+   3,
+   [
+    "bu_zhidao"
+   ]
+  ],
+  "368": [
+   2,
+   [
+    "agree_dui_shi"
+   ]
+  ],
+  "369": [
+   2,
+   [
+    "you_meiyou_have"
+   ]
+  ],
+  "370": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "371": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "372": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "373": [
+   4,
+   [
+    "exclamatory_reaction",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "374": [
+   4,
+   [
+    "agree_dui_shi",
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "375": [
+   3,
+   [
+    "bu_zhidao"
+   ]
+  ],
+  "376": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "377": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "378": [
+   3,
+   [
+    "you_meiyou_have",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "379": [
+   3,
+   [
+    "agree_dui_shi",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "380": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "381": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "382": [
+   2,
+   [
+    "zai_nali_where",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "383": [
+   2,
+   [
+    "agree_dui_shi",
+    "zai_nali_where"
+   ]
+  ],
+  "384": [
+   3,
+   [
+    "polite_disagree_keshi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "385": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "agree_dui_shi"
+   ]
+  ],
+  "386": [
+   3,
+   [
+    "agree_dui_shi"
+   ]
+  ],
+  "387": [
+   3,
+   [
+    "opinion_wo_juede",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "388": [
+   3,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "389": [
+   4,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "390": [
+   3,
+   [
+    "zhege_nage_pointing",
+    "zai_nali_where"
+   ]
+  ],
+  "391": [
+   3,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "392": [
+   2,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "393": [
+   3,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "394": [
+   3,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "395": [
+   4,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "396": [
+   2,
+   []
+  ],
+  "397": [
+   3,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "398": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "399": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "400": [
+   4,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions",
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "401": [
+   3,
+   [
+    "polite_disagree_keshi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "402": [
+   4,
+   [
+    "agree_dui_shi",
+    "evaluative_reaction_hao",
+    "yao_want_order"
+   ]
+  ],
+  "403": [
+   2,
+   [
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "404": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "405": [
+   3,
+   [
+    "keyi_ma_permission",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "406": [
+   4,
+   [
+    "polite_disagree_keshi",
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "407": [
+   2,
+   [
+    "sentence_final_ba_tag",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "408": [
+   2,
+   [
+    "agree_dui_shi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "409": [
+   3,
+   [
+    "concede_ye_shi",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "410": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "411": [
+   5,
+   [
+    "yao_want_order",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "412": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "413": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "414": [
+   5,
+   [
+    "yao_want_order",
+    "keyi_ma_permission",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "415": [
+   3,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "416": [
+   2,
+   []
+  ],
+  "417": [
+   1,
+   [
+    "ma_ne_particle_questions",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "418": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "419": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "420": [
+   2,
+   []
+  ],
+  "421": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "422": [
+   4,
+   [
+    "zenme_shuo",
+    "shenme_yisi"
+   ]
+  ],
+  "423": [
+   2,
+   [
+    "ma_ne_particle_questions",
+    "exclamatory_reaction"
+   ]
+  ],
+  "424": [
+   2,
+   [
+    "polite_disagree_keshi",
+    "exclamatory_reaction"
+   ]
+  ],
+  "425": [
+   3,
+   [
+    "agree_dui_shi",
+    "ting_bu_dong"
+   ]
+  ],
+  "426": [
+   1,
+   []
+  ],
+  "427": [
+   1,
+   []
+  ],
+  "428": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "429": [
+   3,
+   [
+    "agree_dui_shi",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "430": [
+   3,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "431": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "432": [
+   1,
+   [
+    "shenme_yisi"
+   ]
+  ],
+  "433": [
+   2,
+   [
+    "bu_zhidao"
+   ]
+  ],
+  "434": [
+   1,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "435": [
+   2,
+   [
+    "agree_dui_shi",
+    "concede_ye_shi"
+   ]
+  ],
+  "436": [
+   1,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "437": [
+   1,
+   []
+  ],
+  "438": [
+   1,
+   []
+  ],
+  "439": [
+   1,
+   []
+  ],
+  "440": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "441": [
+   1,
+   []
+  ],
+  "442": [
+   1,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "443": [
+   1,
+   []
+  ],
+  "444": [
+   2,
+   [
+    "agree_dui_shi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "445": [
+   2,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "446": [
+   1,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "447": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "qing_ma_fan_politeness",
+    "keyi_ma_permission"
+   ]
+  ],
+  "448": [
+   3,
+   [
+    "agree_dui_shi",
+    "xie_xie_bu_yong_close"
+   ]
+  ],
+  "449": [
+   2,
+   []
+  ],
+  "450": [
+   2,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "451": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "452": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "453": [
+   2,
+   [
+    "ma_ne_particle_questions",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "454": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "455": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "456": [
+   3,
+   [
+    "opinion_wo_juede",
+    "concede_ye_shi"
+   ]
+  ],
+  "457": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "458": [
+   3,
+   [
+    "evaluative_reaction_hao",
+    "bare_verb_no_tense"
+   ]
+  ],
+  "459": [
+   2,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "460": [
+   4,
+   [
+    "yao_want_order",
+    "zai_nali_where"
+   ]
+  ],
+  "461": [
+   4,
+   [
+    "yao_want_order",
+    "zai_nali_where"
+   ]
+  ],
+  "462": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "463": [
+   4,
+   []
+  ],
+  "464": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "465": [
+   3,
+   []
+  ],
+  "466": [
+   1,
+   [
+    "keyi_ma_permission",
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "467": [
+   4,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "468": [
+   2,
+   [
+    "exclamatory_reaction",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "469": [
+   3,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "470": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "471": [
+   4,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "472": [
+   3,
+   [
+    "opinion_wo_juede",
+    "bu_zhidao"
+   ]
+  ],
+  "473": [
+   5,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "474": [
+   2,
+   [
+    "yao_want_order",
+    "exclamatory_reaction"
+   ]
+  ],
+  "475": [
+   2,
+   [
+    "opinion_wo_juede",
+    "add_thought_erqie"
+   ]
+  ],
+  "476": [
+   2,
+   []
+  ],
+  "477": [
+   2,
+   []
+  ],
+  "478": [
+   3,
+   [
+    "exclamatory_reaction",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "479": [
+   3,
+   [
+    "xie_xie_bu_yong_close",
+    "bu_hao_yisi"
+   ]
+  ],
+  "480": [
+   1,
+   []
+  ],
+  "481": [
+   2,
+   []
+  ],
+  "482": [
+   1,
+   []
+  ],
+  "483": [
+   3,
+   [
+    "concede_ye_shi",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "484": [
+   2,
+   []
+  ],
+  "485": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "486": [
+   3,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "487": [
+   4,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "488": [
+   3,
+   [
+    "zai_nali_where",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "489": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "490": [
+   1,
+   []
+  ],
+  "491": [
+   3,
+   [
+    "evaluative_reaction_hao",
+    "xie_xie_bu_yong_close"
+   ]
+  ],
+  "492": [
+   3,
+   [
+    "opinion_wo_juede",
+    "invite_reply_ni_ne",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "493": [
+   3,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "494": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "495": [
+   1,
+   []
+  ],
+  "496": [
+   1,
+   []
+  ],
+  "497": [
+   3,
+   [
+    "opinion_wo_juede",
+    "zenme_le_whats_up",
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "498": [
+   3,
+   [
+    "zai_nali_where",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "499": [
+   3,
+   [
+    "sentence_final_ba_tag",
+    "keyi_ma_permission"
+   ]
+  ],
+  "500": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "501": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "502": [
+   2,
+   []
+  ],
+  "503": [
+   3,
+   [
+    "bu_hao_yisi",
+    "zhege_nage_pointing",
+    "polite_disagree_keshi",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "504": [
+   2,
+   []
+  ],
+  "505": [
+   2,
+   []
+  ],
+  "506": [
+   3,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "507": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "508": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "509": [
+   2,
+   [
+    "ma_ne_particle_questions",
+    "dui_ma_check"
+   ]
+  ],
+  "510": [
+   2,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "511": [
+   1,
+   []
+  ],
+  "512": [
+   4,
+   [
+    "keyi_ma_permission",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "513": [
+   3,
+   []
+  ],
+  "514": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "515": [
+   2,
+   []
+  ],
+  "516": [
+   2,
+   []
+  ],
+  "517": [
+   2,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "518": [
+   1,
+   []
+  ],
+  "519": [
+   3,
+   [
+    "you_meiyou_have"
+   ]
+  ],
+  "520": [
+   1,
+   []
+  ],
+  "521": [
+   1,
+   []
+  ],
+  "522": [
+   1,
+   [
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "523": [
+   2,
+   []
+  ],
+  "524": [
+   4,
+   []
+  ],
+  "525": [
+   2,
+   [
+    "dui_ma_check"
+   ]
+  ],
+  "526": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "527": [
+   3,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "528": [
+   2,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "529": [
+   2,
+   [
+    "keyi_ma_permission",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "530": [
+   2,
+   []
+  ],
+  "531": [
+   2,
+   [
+    "opinion_wo_juede",
+    "polite_disagree_keshi"
+   ]
+  ],
+  "532": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "533": [
+   2,
+   []
+  ],
+  "534": [
+   3,
+   [
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "535": [
+   1,
+   []
+  ],
+  "536": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "537": [
+   3,
+   [
+    "polite_disagree_keshi",
+    "concede_ye_shi"
+   ]
+  ],
+  "538": [
+   3,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "539": [
+   4,
+   [
+    "polite_disagree_keshi",
+    "bu_hao_yisi"
+   ]
+  ],
+  "540": [
+   2,
+   [
+    "keyi_ma_permission"
+   ]
+  ],
+  "541": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "542": [
+   2,
+   []
+  ],
+  "543": [
+   4,
+   [
+    "agree_dui_shi",
+    "concede_ye_shi"
+   ]
+  ],
+  "544": [
+   3,
+   [
+    "agree_dui_shi",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "545": [
+   2,
+   []
+  ],
+  "546": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "547": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "548": [
+   3,
+   []
+  ],
+  "549": [
+   1,
+   []
+  ],
+  "550": [
+   1,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "551": [
+   2,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "552": [
+   1,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "553": [
+   2,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "554": [
+   3,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "555": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "556": [
+   2,
+   []
+  ],
+  "557": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "558": [
+   3,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "559": [
+   2,
+   [
+    "zai_nali_where",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "560": [
+   2,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "561": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "562": [
+   3,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "563": [
+   2,
+   []
+  ],
+  "564": [
+   3,
+   [
+    "xie_xie_bu_yong_close",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "565": [
+   2,
+   []
+  ],
+  "566": [
+   1,
+   []
+  ],
+  "567": [
+   3,
+   [
+    "evaluative_reaction_hao",
+    "exclamatory_reaction"
+   ]
+  ],
+  "568": [
+   2,
+   []
+  ],
+  "569": [
+   3,
+   [
+    "duoshao_qian_cost",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "570": [
+   3,
+   [
+    "duoshao_qian_cost"
+   ]
+  ],
+  "571": [
+   3,
+   [
+    "polite_disagree_keshi",
+    "opinion_wo_juede"
+   ]
+  ],
+  "572": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "573": [
+   2,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "574": [
+   2,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "575": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "576": [
+   2,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "577": [
+   3,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "578": [
+   2,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "579": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "580": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "581": [
+   2,
+   [
+    "particle_softeners_a_ne"
+   ]
+  ],
+  "582": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "583": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "584": [
+   2,
+   [
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "585": [
+   2,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "586": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "587": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "588": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "589": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "590": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "591": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "592": [
+   2,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "593": [
+   1,
+   [
+    "polite_disagree_keshi"
+   ]
+  ],
+  "594": [
+   2,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "595": [
+   2,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "596": [
+   2,
+   [
+    "add_thought_erqie"
+   ]
+  ],
+  "597": [
+   1,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "598": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "599": [
+   2,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "600": [
+   2,
+   [
+    "bu_hao_yisi"
+   ]
+  ],
+  "601": [
+   2,
+   []
+  ],
+  "602": [
+   2,
+   []
+  ],
+  "603": [
+   2,
+   []
+  ],
+  "604": [
+   2,
+   []
+  ],
+  "605": [
+   3,
+   []
+  ],
+  "606": [
+   2,
+   []
+  ],
+  "607": [
+   2,
+   []
+  ],
+  "608": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "609": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "610": [
+   3,
+   []
+  ],
+  "611": [
+   1,
+   []
+  ],
+  "612": [
+   2,
+   []
+  ],
+  "613": [
+   2,
+   []
+  ],
+  "614": [
+   3,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "615": [
+   2,
+   [
+    "evaluative_reaction_hao",
+    "opinion_wo_juede"
+   ]
+  ],
+  "616": [
+   2,
+   [
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "617": [
+   3,
+   [
+    "opinion_wo_juede",
+    "dui_ma_check"
+   ]
+  ],
+  "618": [
+   2,
+   [
+    "opinion_wo_juede"
+   ]
+  ],
+  "619": [
+   4,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "620": [
+   3,
+   [
+    "exclamatory_reaction"
+   ]
+  ],
+  "621": [
+   1,
+   []
+  ],
+  "622": [
+   2,
+   []
+  ],
+  "623": [
+   5,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "624": [
+   5,
+   [
+    "agree_dui_shi",
+    "qing_ma_fan_politeness",
+    "xie_xie_bu_yong_close",
+    "evaluative_reaction_hao"
+   ]
+  ],
+  "625": [
+   5,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "626": [
+   4,
+   [
+    "xie_xie_bu_yong_close",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "627": [
+   3,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "628": [
+   4,
+   [
+    "ma_ne_particle_questions",
+    "yao_want_order"
+   ]
+  ],
+  "629": [
+   3,
+   [
+    "yao_want_order",
+    "add_thought_erqie"
+   ]
+  ],
+  "630": [
+   5,
+   [
+    "keyi_ma_permission",
+    "yao_want_order",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "631": [
+   4,
+   [
+    "yao_want_order",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "632": [
+   5,
+   [
+    "yao_want_order"
+   ]
+  ],
+  "633": [
+   3,
+   [
+    "yao_want_order",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "634": [
+   5,
+   [
+    "yao_want_order",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "635": [
+   3,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "636": [
+   3,
+   [
+    "opinion_wo_juede",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "637": [
+   4,
+   [
+    "zai_nali_where"
+   ]
+  ],
+  "638": [
+   4,
+   [
+    "filler_nage_jiushi",
+    "tianci_filler"
+   ]
+  ],
+  "639": [
+   1,
+   [
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "640": [
+   3,
+   [
+    "zhege_nage_pointing"
+   ]
+  ],
+  "641": [
+   3,
+   [
+    "opinion_wo_juede",
+    "zhege_nage_pointing"
+   ]
+  ],
+  "642": [
+   2,
+   [
+    "zenme_le_whats_up",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "643": [
+   1,
+   [
+    "yao_want_order",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "644": [
+   3,
+   [
+    "zai_shuo_yibian",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "645": [
+   2,
+   [
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "646": [
+   1,
+   []
+  ],
+  "647": [
+   1,
+   [
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "648": [
+   1,
+   [
+    "shenme_yisi"
+   ]
+  ],
+  "649": [
+   2,
+   [
+    "ma_ne_particle_questions",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "650": [
+   2,
+   [
+    "ma_ne_particle_questions",
+    "yao_want_order",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "651": [
+   3,
+   [
+    "opinion_wo_juede",
+    "invite_reply_ni_ne",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "652": [
+   3,
+   [
+    "yao_want_order",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "653": [
+   3,
+   [
+    "keyi_ma_permission",
+    "bu_hao_yisi",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "654": [
+   3,
+   [
+    "bu_zhidao",
+    "bu_hao_yisi",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "655": [
+   2,
+   [
+    "opinion_wo_juede",
+    "evaluative_reaction_hao",
+    "qing_ma_fan_politeness"
+   ]
+  ],
+  "656": [
+   2,
+   []
+  ],
+  "657": [
+   2,
+   [
+    "invite_reply_ni_ne",
+    "zenme_le_whats_up"
+   ]
+  ],
+  "658": [
+   2,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "659": [
+   2,
+   [
+    "zai_shuo_yibian",
+    "keyi_ma_permission",
+    "ma_ne_particle_questions"
+   ]
+  ],
+  "660": [
+   2,
+   []
+  ],
+  "661": [
+   1,
+   [
+    "bare_verb_no_tense"
+   ]
+  ],
+  "662": [
+   2,
+   []
+  ],
+  "663": [
+   2,
+   [
+    "shenme_yisi"
+   ]
+  ],
+  "664": [
+   3,
+   [
+    "ma_ne_particle_questions",
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "665": [
+   3,
+   [
+    "yao_want_order",
+    "ma_ne_particle_questions",
+    "sentence_final_ba_tag"
+   ]
+  ],
+  "666": [
+   3,
+   [
+    "opinion_wo_juede",
+    "invite_reply_ni_ne"
+   ]
+  ],
+  "667": [
+   2,
+   [
+    "keyi_ma_permission",
+    "bu_hao_yisi"
+   ]
+  ],
+  "668": [
+   2,
+   [
+    "particle_softeners_a_ne"
+   ]
+  ]
+ },
+ "version": "6dc107e8edb2"
+}

@@ -65,3 +65,17 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
   seeds with six-layer coverage (speakability tags: services/shared/metagraph/speakability/tags.json). Continuation
   link reshapes on top of these modules.
 - Gap: phrase-pool-first (r-2026-10-12) not wired.
+
+## Link 3 (reshaped) — landed on main (9dcff1616, b44cc52af, 31869eb67 + sequence commit)
+- Known-language profiles: services/course-builder/l1-profiles/known/{known}.json — 21 known languages, every level 0/1/2
+  ≥8 habits (a thin level gets its own cached call). Pair profiles: l1-profiles/{course}.json — 86/86 live+beta.
+- Rendered contracts: l1-profiles/contracts/{course}.contract.cjs (86). NONE installed: a file in docs/pair-contracts
+  turns on the BLOCKING known-vocab check, so installing is `pipeline.cjs profile <c> --install-contract`, a deliberate step.
+- Known paths (teacher-authored level 0/1/2 seeds in the known language + want scores): l1-profiles/known/{zho,ita}.path.json
+- Sequences: l1-profiles/eng_for_zho.sequence.json (718 on path, levels 25/30/30, 35 replaced in-cell, 49 repaired,
+  coverage HELD, order ac52977d) and eng_for_ita.sequence.json (726, levels 24/33/30, 29 replaced, 51 repaired, HELD,
+  order 8fb1a616). First 30 sentences share 1 of 30 between them. Full evidence: ~/ssi-evidence/ssi-dashboard-v7/popty-only-chain/sequence/
+- Canonical lists loaded UNASSIGNED (both courses have course_seeds): seq-eng-for-zho-ac52977d, seq-eng-for-ita-8fb1a616.
+  Link 5's shadow course assigns one (GET /canonical-lists/:slug; POST /canonical-lists/:slug/assign on a seedless course).
+- Gaps for link 4/5: phrase-pool-first (r-2026-10-12, #67·P) not wired; authored known originals keep the `{target}`
+  placeholder — the build must fill it with the target's name in the known language.
