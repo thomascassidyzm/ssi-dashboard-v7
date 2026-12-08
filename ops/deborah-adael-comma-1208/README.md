@@ -1,1 +1,2 @@
 Deborah’s 8 Dec 08:17Z ruling, Welsh v2 North: “4218 - comma after ‘adael’”. Proof #4218 is S1190L01B03, “cyn i ti adael oes ots gen ti os” / “before you leave do you mind if”; English gets its comma after “leave”. Punctuation only, every clip kept. Copy of ../deborah-stopio-comma-1208/commas.cjs; editor `deborah-watson-adael-comma-1208`; run `node commas.cjs --course cym_nv2_for_eng [--apply|--verify]`.
+Applied 8 Dec 08:20Z as edit event 5291a31f. 1 row, 3 clips relabelled, 0 relinks, 0 links lost, 0 skipped. --verify clean.

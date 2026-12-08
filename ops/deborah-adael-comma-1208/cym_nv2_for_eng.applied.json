@@ -1,0 +1,347 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "5291a31f-1dce-466a-a559-27a4fb821024",
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "57e47733-39b7-4f79-9226-e5b5532207ec"
+    },
+    "before": {
+     "id": "57e47733-39b7-4f79-9226-e5b5532207ec",
+     "course_code": "cym_nv2_for_eng",
+     "text": "before you leave do you mind if",
+     "text_normalized": "before you leave do you mind if",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/D22369AF-95B3-4D05-B39F-9E4ADF736D82.mp3",
+     "duration_ms": 2187,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T14:42:18.802Z",
+     "lego_id": null,
+     "text_stripped": "before you leave do you mind if",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.416,
+       0.544,
+       0.928,
+       1.12,
+       1.248,
+       1.696,
+       2.08
+      ],
+      "words": [
+       "before",
+       "you",
+       "leave",
+       "do",
+       "you",
+       "mind",
+       "if"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.48,
+       0.544,
+       0.995,
+       1.184,
+       1.248,
+       1.697
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "57e47733-39b7-4f79-9226-e5b5532207ec",
+     "course_code": "cym_nv2_for_eng",
+     "text": "before you leave, do you mind if",
+     "text_normalized": "before you leave, do you mind if",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/D22369AF-95B3-4D05-B39F-9E4ADF736D82.mp3",
+     "duration_ms": 2187,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T14:42:18.802Z",
+     "lego_id": null,
+     "text_stripped": "before you leave do you mind if",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.416,
+       0.544,
+       0.928,
+       1.12,
+       1.248,
+       1.696,
+       2.08
+      ],
+      "words": [
+       "before",
+       "you",
+       "leave",
+       "do",
+       "you",
+       "mind",
+       "if"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.48,
+       0.544,
+       0.995,
+       1.184,
+       1.248,
+       1.697
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "5cda00eb-0a90-415c-8924-61cc2d5242f6"
+    },
+    "before": {
+     "id": "5cda00eb-0a90-415c-8924-61cc2d5242f6",
+     "course_code": "cym_nv2_for_eng",
+     "text": "cyn i ti adael oes ots gen ti os",
+     "text_normalized": "cyn i ti adael oes ots gen ti os",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/5A5D5F39-E8FB-41D8-8118-5E094586F172.mp3",
+     "duration_ms": 4365,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T13:06:42.861Z",
+     "lego_id": null,
+     "text_stripped": "cyn i ti adael oes ots gen ti os",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "5cda00eb-0a90-415c-8924-61cc2d5242f6",
+     "course_code": "cym_nv2_for_eng",
+     "text": "cyn i ti adael, oes ots gen ti os",
+     "text_normalized": "cyn i ti adael, oes ots gen ti os",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/5A5D5F39-E8FB-41D8-8118-5E094586F172.mp3",
+     "duration_ms": 4365,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T13:06:42.861Z",
+     "lego_id": null,
+     "text_stripped": "cyn i ti adael oes ots gen ti os",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "b0923b4a-fb85-454d-b568-f3a5e515de7d"
+    },
+    "before": {
+     "id": "b0923b4a-fb85-454d-b568-f3a5e515de7d",
+     "course_code": "cym_nv2_for_eng",
+     "text": "cyn i ti adael oes ots gen ti os",
+     "text_normalized": "cyn i ti adael oes ots gen ti os",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/69B44C10-6245-4770-92FD-5E89831ECDE0.mp3",
+     "duration_ms": 3246,
+     "file_size_bytes": null,
+     "created_at": "2026-10-21T09:49:15.308Z",
+     "lego_id": null,
+     "text_stripped": "cyn i ti adael oes ots gen ti os",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "b0923b4a-fb85-454d-b568-f3a5e515de7d",
+     "course_code": "cym_nv2_for_eng",
+     "text": "cyn i ti adael, oes ots gen ti os",
+     "text_normalized": "cyn i ti adael, oes ots gen ti os",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/69B44C10-6245-4770-92FD-5E89831ECDE0.mp3",
+     "duration_ms": 3246,
+     "file_size_bytes": null,
+     "created_at": "2026-10-21T09:49:15.308Z",
+     "lego_id": null,
+     "text_stripped": "cyn i ti adael oes ots gen ti os",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1190L01B03"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1190L01B03",
+     "seed_number": 1190,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "before you leave do you mind if",
+     "target_text": "cyn i ti adael oes ots gen ti os",
+     "known_audio_id": "57e47733-39b7-4f79-9226-e5b5532207ec",
+     "target1_audio_id": "5cda00eb-0a90-415c-8924-61cc2d5242f6",
+     "target2_audio_id": "b0923b4a-fb85-454d-b568-f3a5e515de7d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1190L01B03",
+     "seed_number": 1190,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "before you leave, do you mind if",
+     "target_text": "cyn i ti adael, oes ots gen ti os",
+     "known_audio_id": "57e47733-39b7-4f79-9226-e5b5532207ec",
+     "target1_audio_id": "5cda00eb-0a90-415c-8924-61cc2d5242f6",
+     "target2_audio_id": "b0923b4a-fb85-454d-b568-f3a5e515de7d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1190L01B03",
+    "set": {
+     "known_text": "before you leave do you mind if",
+     "target_text": "cyn i ti adael oes ots gen ti os"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "b0923b4a-fb85-454d-b568-f3a5e515de7d",
+    "set": {
+     "text": "cyn i ti adael oes ots gen ti os"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "5cda00eb-0a90-415c-8924-61cc2d5242f6",
+    "set": {
+     "text": "cyn i ti adael oes ots gen ti os"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "57e47733-39b7-4f79-9226-e5b5532207ec",
+    "set": {
+     "text": "before you leave do you mind if"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-08T08-20-47-615Z-5291a31f-1dce-466a-a559-27a4fb821024.json"
+ }
+}
