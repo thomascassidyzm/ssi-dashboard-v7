@@ -2,9 +2,10 @@
 Description=Popty works manager tick every 2 minutes (cs #794·AR)
 
 [Timer]
-# A calendar beat, not OnUnitInactiveSec: a failed tick must never stop the next one being scheduled.
-OnCalendar=*:0/2:30
+OnBootSec=3min
+OnUnitInactiveSec=2min
 AccuracySec=15s
+Persistent=false
 
 [Install]
 WantedBy=timers.target
