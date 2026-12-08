@@ -662,6 +662,13 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
           for (const [c, v] of Object.entries(plan.set)) (AUDIO_COLS.includes(c) ? audioSet : textSet)[c] = v;
           const stamp = evId && 'last_edit_event_id' in before ? { last_edit_event_id: evId } : {};
           await updateRow(client, t, plan.table, where, { ...textSet, ...stamp });
+          // Punctuation-only Welsh edit: re-fit the stored tiles so they still spell the phrase (cs #368·AR);
+          // links untouched, a word change leaves them as stored. Read back into `after`, so the undo carries it.
+          if (plan.table === 'course_practice_phrases' && 'target_text' in textSet && !('decomposition' in plan.set)
+              && !same(before.target_text, textSet.target_text)) {
+            const refit = decompositionRefresh.refitTilesToPunctuation(before.decomposition, textSet.target_text);
+            if (refit) await updateRow(client, t, plan.table, where, { decomposition: refit });
+          }
           await updateRow(client, t, plan.table, where, audioSet);
           after = (await selectRow(client, plan.table, where))[0];
         }
