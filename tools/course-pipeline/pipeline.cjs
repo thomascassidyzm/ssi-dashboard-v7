@@ -8,6 +8,8 @@
  *   node tools/course-pipeline/pipeline.cjs fingerprint <course> [--seeds a-b]
  *   node tools/course-pipeline/pipeline.cjs profile <course>|--active [--install-contract] [--refresh]   known + pair L1 profiles (link 3)
  *   node tools/course-pipeline/pipeline.cjs sequence <course> [--load] [--refresh]   known-language path + pair order (link 3)
+ *   node tools/course-pipeline/pipeline.cjs shadow <base> --code <base>_vN --list <slug>   a seedless shadow course (link 5)
+ *   node tools/course-pipeline/pipeline.cjs report <course> [<course> …]      measures from the recorded build runs (link 5)
  *
  * Build is content-addressed: every model call is a stage-cache key, every write a replace-mode upsert on Popty's
  * deterministic ids. Running build twice gives the same fingerprint. Each build records a manifest per course
@@ -58,6 +60,7 @@ async function build(course) {
   const m = readManifest(course)
   const t0 = Date.now()
   const out = []
+  const record = { course, seeds: [a, b], started: new Date(t0).toISOString(), dryRun: opts.dryRun, hooks: opts.hooks.version || null, results: [] }
   for (const s0 of seeds.filter((s) => s.seed_number >= a)) {
     const english = canon.get(s0.seed_number)
     // A known-path seed keeps the learner's own sentence as its known side (it was authored in the known language).
@@ -65,6 +68,7 @@ async function build(course) {
     const tr = await S.translateSeed(course, s0, english, { ...opts, knownText })
     let seed = tr.seed
     let r = await S.buildSeed(course, seed, inv, opts)
+    const translateRepairs = []
     // Ease jury refused the seed sentence itself: repair UPSTREAM by re-running the translate stage for the side it
     // wrote, with the faults in its prompt (new key). Canonical English and the authored known-path original are not
     // this stage's to rewrite — the build stops and names them.
@@ -76,7 +80,9 @@ async function build(course) {
       if (fixable) {
         for (const side of faultSides) {
           const errs = r.seedFaults.filter((f) => f.side === side || f.side === 'both').map((f) => f.why)
+          const before = seed[`${side}_text`]
           seed = (await S.translateSeed(course, seed, english, { ...opts, repair: { side, errors: errs } })).seed
+          translateRepairs.push({ side, errors: errs, before, after: seed[`${side}_text`], trail: r.trail })
         }
         r = await S.buildSeed(course, seed, inv, opts)
       } else {
@@ -84,6 +90,9 @@ async function build(course) {
       }
     }
     out.push(r)
+    record.results.push({ seed_number: seed.seed_number, english, known: seed.known_text, target: seed.target_text, status: r.status,
+      attempts: r.attempts || null, hits: r.hits, keys: r.keys.length, trail: r.trail || [], translateRepairs, errors: r.errors || null,
+      legos: (r.legos || []).length })
     console.log(`S${String(seed.seed_number).padStart(4, '0')} ${r.status} attempts=${r.attempts || '-'} cache-hits=${r.hits}/${r.keys.length}${r.errors ? ' :: ' + r.errors.slice(0, 3).join(' | ') : ''}`)
     if (r.status === 'built') {
       m.seeds[seed.seed_number] = { canonical: stageCache.sha(String(english || '')), known: seed.known_text, target: seed.target_text,
@@ -96,7 +105,17 @@ async function build(course) {
   }
   const built = out.filter((r) => r.status === 'built' || r.status === 'dry-run').length
   console.log(`\n${course}: ${built}/${out.length} seeds ok in ${Math.round((Date.now() - t0) / 1000)}s; cache hits ${stageCache.stats.hits}, model calls ${stageCache.stats.misses}`)
-  if (!opts.dryRun) console.log(`fingerprint ${(await get(`/course/${course}/fingerprint?seed_min=${a}&seed_max=${b}`)).total}`)
+  record.seconds = Math.round((Date.now() - t0) / 1000)
+  record.cache = { hits: stageCache.stats.hits, calls: stageCache.stats.misses }
+  if (!opts.dryRun) {
+    record.fingerprint = (await get(`/course/${course}/fingerprint?seed_min=${a}&seed_max=${b}`)).total
+    console.log(`fingerprint ${record.fingerprint}`)
+  }
+  // The run record: what `report` reads for the measures (one file per run, never overwritten).
+  const runFile = evidencePath(`popty-only-chain/runs/${course}.${record.started.replace(/[:.]/g, '-')}.json`)
+  fs.mkdirSync(path.dirname(runFile), { recursive: true })
+  fs.writeFileSync(runFile, JSON.stringify(record, null, 1))
+  console.log(`run record ${runFile}`)
   process.exitCode = built === out.length ? 0 : 1
 }
 
@@ -239,7 +258,107 @@ async function sequence(course) {
   }
 }
 
+// ── shadow (link 5) ─────────────────────────────────────────────────────────────────────────────────────────
+/**
+ * A shadow course: a NEW, seedless course code `<base>_vN` that runs a canonical list end to end without touching
+ * the base course, its rows or its learners. Everything through Popty's routes:
+ *   POST :3470/api/courses/create (status draft; new_app_status untouched, so no app lists it)
+ *   POST /canonical-lists/:slug/assign (refused by the route once the course has course_seeds; never allow_live)
+ *   GET  /course/:code/translate (lays down the course_seeds skeleton from the assigned list)
+ * The `_vN` suffix is read as the base pair everywhere (language-config baseCourseCode), and the profile/contract
+ * lookups already strip it, so the shadow builds with the base pair's L1 profile.
+ */
+async function shadow(base) {
+  const code = flag('--code'), slug = flag('--list')
+  if (typeof code !== 'string' || !new RegExp(`^${base}_v\\d+$`).test(code)) throw new Error(`--code must be ${base}_vN`)
+  if (typeof slug !== 'string') throw new Error('--list <canonical list slug> required')
+  if (PROTECTED.includes(base)) throw new Error(`${base} is protected: this pipeline never writes it`)
+  const list = await get(`/canonical-lists/${slug}`)
+  const courses = (await (await fetch(`${POPTY}/courses`)).json()).courses
+  const have = courses.find((c) => c.code === code)
+  const baseRow = courses.find((c) => c.code === base)
+  if (!baseRow) throw new Error(`no base course ${base}`)
+  if (have && ['live', 'beta'].includes(have.new_app_status)) throw new Error(`${code} is ${have.new_app_status} in the app — not a shadow`)
+  if (!have) {
+    const [target, known] = base.split('_for_')
+    const r = await fetch(`${POPTY}/courses/create`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-agent-id': 'course-pipeline' },
+      body: JSON.stringify({ courseCode: code, knownLanguage: known, targetLanguage: target.split('_')[0], seedCount: list.count,
+        displayName: `${baseRow.display_name || base} (shadow ${code.split('_').pop()})` }) })
+    const j = await r.json()
+    if (!r.ok) throw new Error(`create ${code}: ${r.status} ${JSON.stringify(j).slice(0, 300)}`)
+    console.log(`created ${code}: ${j.displayName}`)
+  } else console.log(`${code} exists (status ${have.status}, app ${have.new_app_status})`)
+  const assigned = (list.assigned || []).map((x) => x.course_code)
+  if (!assigned.includes(code)) {
+    const a = await S.api('POST', `/canonical-lists/${slug}/assign`, { course_code: code })
+    if (a.status >= 300) throw new Error(`assign ${slug} → ${code}: ${a.status} ${JSON.stringify(a.json).slice(0, 300)}`)
+    console.log(`assigned ${slug} → ${code}`)
+  } else console.log(`${slug} already assigned to ${code}`)
+  const init = await S.api('GET', `/course/${code}/translate`)
+  if (init.status >= 300) throw new Error(`seed skeleton for ${code}: ${init.status} ${JSON.stringify(init.json).slice(0, 300)}`)
+  const seeds = await courseSeeds(code)
+  console.log(`${code}: ${seeds.length} course_seeds (${seeds.filter((s) => s.known_text).length} with known, ${seeds.filter((s) => s.target_text).length} with target); first 3:`)
+  for (const s of seeds.slice(0, 3)) console.log(`  ${s.seed_number}. ${s.known_text || '—'} → ${s.target_text || '—'}`)
+}
+
+// ── report (link 5) ─────────────────────────────────────────────────────────────────────────────────────────
+/** Measures from the run records: per course, the first full run and the latest rebuild. Markdown on stdout. */
+async function report() {
+  const courses = args.slice(1).filter((x) => !x.startsWith('--'))
+  const dir = evidencePath('popty-only-chain/runs')
+  const runsOf = (c) => (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => f.startsWith(c + '.') && f.endsWith('.json')).sort()
+    .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))).filter((r) => !r.dryRun)
+  const out = []
+  const first30 = {}
+  for (const c of courses) {
+    const runs = runsOf(c)
+    if (!runs.length) { out.push(`## ${c}\n\nNo run recorded.\n`); continue }
+    // The build run = the latest run that made model calls; the rebuild = the latest run after it.
+    const buildIdx = runs.map((r) => r.cache.calls > 0).lastIndexOf(true)
+    const b = runs[buildIdx >= 0 ? buildIdx : 0], rb = runs.length > 1 ? runs[runs.length - 1] : null
+    const res = b.results
+    const n = (st) => res.filter((r) => r.status === st).length
+    const fam = {}, byStage = { decompose_retry: 0, translate_repair: 0 }
+    let retries = 0
+    for (const r of res) {
+      const trails = [...r.translateRepairs.map((t) => t.trail || []), r.trail]
+      for (const t of trails) for (const step of t) {
+        if (step.outcome && step.outcome !== 'ok' && step.outcome !== 'seed_fault') retries++
+        for (const f of (step.jury && step.jury.faults) || []) {
+          const k = `${f.family}/${f.kind}/${f.side}`; fam[k] = (fam[k] || 0) + 1
+          if (f.kind === 'seed') byStage.translate_repair++; else byStage.decompose_retry++
+        }
+      }
+    }
+    first30[c] = res.slice(0, 30).map((r) => String(r.english || '').trim().toLowerCase())
+    out.push(`## ${c}`, '', `Build run ${b.started}: seeds ${b.seeds.join('–')}, ${res.length} attempted in ${b.seconds}s, model calls ${b.cache.calls}, cache hits ${b.cache.hits}.`, '',
+      '| measure | value |', '|---|---|',
+      `| built | ${n('built')} |`, `| seed_fault | ${n('seed_fault')} |`, `| failed | ${n('failed')} |`,
+      `| decompose retries (json + jury + api refusals) | ${retries} |`,
+      `| jury faults → decompose retry (LEGO/BUILD/USE rows) | ${byStage.decompose_retry} |`,
+      `| jury faults → translate repair (seed sentence) | ${byStage.translate_repair} |`,
+      `| translate repairs run | ${res.reduce((s, r) => s + r.translateRepairs.length, 0)} |`,
+      `| fingerprint (build) | \`${(b.fingerprint || '').slice(0, 16)}\` |`,
+      rb && rb !== b ? `| rebuild ${rb.started} | model calls ${rb.cache.calls}, cache hits ${rb.cache.hits}, fingerprint \`${(rb.fingerprint || '').slice(0, 16)}\` — ${rb.fingerprint === b.fingerprint ? 'EQUAL' : 'DIFFERENT'} |` : '| rebuild | not run |',
+      '', 'Jury faults by family / row kind / side:', '',
+      ...(Object.keys(fam).length ? Object.entries(fam).sort((x, y) => y[1] - x[1]).map(([k, v]) => `- ${k}: ${v}`) : ['- none']), '')
+    const bad = res.filter((r) => r.status !== 'built')
+    if (bad.length) out.push('Not built:', '', ...bad.map((r) => `- S${r.seed_number} ${r.status}: ${(r.errors || []).slice(0, 3).join(' | ')}`), '')
+    const shown = res.flatMap((r) => [...r.translateRepairs.flatMap((t) => t.trail || []), ...r.trail].flatMap((s) => ((s.jury && s.jury.faults) || []).map((f) => ({ n: r.seed_number, ...f })))).slice(0, 12)
+    if (shown.length) out.push('First jury faults (read for jury calibration):', '', ...shown.map((f) => `- S${f.n} ${f.id} ${f.family} (${f.side}): "${f.known}" / "${f.target}" — ${f.why}`), '')
+    const rep = res.flatMap((r) => r.translateRepairs.map((t) => ({ n: r.seed_number, ...t })))
+    if (rep.length) out.push('Translate repairs:', '', ...rep.map((t) => `- S${t.n} ${t.side}: "${t.before}" → "${t.after}"`), '')
+  }
+  const cs = Object.keys(first30)
+  if (cs.length === 2) {
+    const [x, y] = cs.map((c) => first30[c])
+    const shared = x.filter((e) => y.includes(e))
+    out.push('## First-30 sentence overlap', '', `${cs[0]} vs ${cs[1]}: ${shared.length} of ${Math.min(x.length, y.length)} canonical English sentences shared${shared.length ? ': ' + shared.map((e) => `"${e}"`).join(', ') : ''}.`, '')
+  }
+  console.log(out.join('\n'))
+}
+
 const [cmd, course] = args
-const run = { build, stale, fingerprint, profile, sequence }[cmd]
+const run = { build, stale, fingerprint, profile, sequence, shadow, report }[cmd]
 if (!run || !course) { console.error('usage: pipeline.cjs build <course> --seeds a-b [--dry-run] | stale <course>|--all | fingerprint <course> [--seeds a-b] | profile <course>|--active [--install-contract] | sequence <course> [--load]'); process.exit(2) }
 run(course).catch((e) => { console.error(e.message); process.exit(1) })

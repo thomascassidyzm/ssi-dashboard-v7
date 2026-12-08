@@ -132,7 +132,7 @@ const KEEP_CAP_WORDS = new Set([
  * Mutates in place for efficiency.
  */
 function normalizeLegoTexts(legos, courseCode) {
-  const parts = (courseCode || '').split('_for_');
+  const parts = baseCourseCode(courseCode).split('_for_');
   normalizeSubmissionCasing(legos, {
     skipTarget: NO_CAP_TARGET_LANGS.has(parts[0] || ''),
     skipKnown: NO_CAP_TARGET_LANGS.has(parts[1] || ''),

@@ -29,7 +29,7 @@ module.exports = function (ctx) {
   // unattributed skeleton row is honest, an invented editor is not.
   async function initializeCourseSeeds(courseCode, req = null) {
     // Parse course code: target_for_known (e.g., zho_for_eng)
-    const parts = courseCode.split('_for_');
+    const parts = courseCode.replace(/_v\d+$/, '').split('_for_');
     const targetLang = parts[0] || '';
     const knownLang = parts[1] || '';
 
@@ -163,7 +163,7 @@ module.exports = function (ctx) {
     const offset = parseInt(req.query.offset) || 0;
 
     // Parse course type
-    const parts = courseCode.split('_for_');
+    const parts = courseCode.replace(/_v\d+$/, '').split('_for_');
     const targetLang = parts[0] || '';
     const knownLang = parts[1] || '';
     const knownIsEng = knownLang === 'eng';
@@ -254,7 +254,7 @@ module.exports = function (ctx) {
     const search = (req.query.search || '').trim().toLowerCase();
 
     // Parse course type for target language name
-    const parts = courseCode.split('_for_');
+    const parts = courseCode.replace(/_v\d+$/, '').split('_for_');
     const targetLang = parts[0] || '';
     const targetLangName = getLanguageName(courseCode);
 
@@ -384,7 +384,7 @@ module.exports = function (ctx) {
     }
 
     // Parse course type
-    const parts = courseCode.split('_for_');
+    const parts = courseCode.replace(/_v\d+$/, '').split('_for_');
     const knownLang = parts[1] || '';
     const knownIsEng = knownLang === 'eng';
 

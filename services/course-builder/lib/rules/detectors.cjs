@@ -233,7 +233,7 @@ const GLOSS_IGNORE = new Set([...STOP_EN, ...'there here who whom which what whe
 
 function run(D) {
   const course = D.course
-  const [tgt, known] = course.split('_for_'); const tlang = tgt.split('_')[0]
+  const [tgt, known] = course.replace(/_v\d+$/, '').split('_for_'); const tlang = tgt.split('_')[0]
   const welsh = tlang === 'cym'
   const spaceless = isChinese(course) || SPACELESS_EXTRA.has(tlang)
   const englishKnown = known === 'eng'

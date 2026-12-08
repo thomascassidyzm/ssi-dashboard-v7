@@ -103,8 +103,11 @@ function getTargetLang(courseCode) {
 /**
  * Extract known language code from course_code (e.g., "fra_for_eng" → "eng")
  */
+// A trailing "_vN" marks a versioned/shadow rebuild (eng_for_zho_v5): its own DB partition, the base pair's languages.
+const baseCourseCode = (c) => String(c || '').replace(/_v\d+$/, '');
+
 function getKnownLang(courseCode) {
-  const parts = courseCode.split('_for_');
+  const parts = baseCourseCode(courseCode).split('_for_');
   return parts[1] || 'eng';
 }
 
@@ -248,6 +251,7 @@ module.exports = {
   CHARS_PER_SYLLABLE,
   getTargetLang,
   getKnownLang,
+  baseCourseCode,
   getLanguageName,
   getLangFamily,
   isChinese,

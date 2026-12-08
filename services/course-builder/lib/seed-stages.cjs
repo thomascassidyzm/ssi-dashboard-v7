@@ -220,32 +220,41 @@ async function buildSeed(course, seed, inventory, opts = {}) {
   const keys = []
   let hits = 0
   let errors = []
+  // trail: one entry per decompose attempt — what refused it (json | jury | api) or ok — the measures' raw record.
+  const trail = []
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
     const res = await stageCache.cachedCall(decomposeSpec(course, seed, inventory, opts, extra, errors, attempt),
       { chat: opts.chat, refresh: opts.refresh && attempt === 0 })
     keys.push(res.key); if (res.hit) hits++
+    const step = { attempt, hit: !!res.hit }
+    trail.push(step)
     let body
-    try { body = parseJson(res.text) } catch (e) { errors = [`Answer was not valid JSON: ${e.message}`]; continue }
+    try { body = parseJson(res.text) } catch (e) { errors = [`Answer was not valid JSON: ${e.message}`]; step.outcome = 'json'; continue }
     body = { course_code: course, seed_number: seed.seed_number, known_text: seed.known_text, target_text: seed.target_text, legos: body.legos || [], replace: true }
     if (hooks.jury) {
       const verdict = await hooks.jury(course, seed, body)
+      if (verdict && verdict.verdict) {
+        step.jury = { hit: !!verdict.verdict.hit, faults: verdict.verdict.faults.map((f) => ({ id: f.id, kind: f.kind, family: f.family, side: f.side, why: f.why, known: f.known, target: f.target })) }
+      }
       if (verdict && verdict.seedFaults && verdict.seedFaults.length) {
         // The seed sentence itself is wrong: a decompose retry cannot fix it. Hand it back to the stage that wrote it.
-        return { seed_number: seed.seed_number, status: 'seed_fault', attempts: attempt + 1, keys, hits, seedFaults: verdict.seedFaults,
+        step.outcome = 'seed_fault'
+        return { seed_number: seed.seed_number, status: 'seed_fault', attempts: attempt + 1, keys, hits, trail, seedFaults: verdict.seedFaults,
           errors: verdict.seedFaults.map((f) => `${f.id} ${f.family} (${f.side}): ${f.why}`) }
       }
-      if (verdict && !verdict.ok) { errors = verdict.errors && verdict.errors.length ? verdict.errors : ['jury refused']; continue }
+      if (verdict && !verdict.ok) { errors = verdict.errors && verdict.errors.length ? verdict.errors : ['jury refused']; step.outcome = 'jury'; continue }
       // Passed. The write gate's jury slot is NOT asked again (body.jury stays off): the route normalises the rows and
       // appends the seed as a USE row, so its key would differ and it would make a second, slower call inside the request.
     }
-    if (opts.dryRun) return { seed_number: seed.seed_number, status: 'dry-run', attempts: attempt + 1, keys, hits, legos: body.legos }
+    if (opts.dryRun) { step.outcome = 'ok'; return { seed_number: seed.seed_number, status: 'dry-run', attempts: attempt + 1, keys, hits, trail, legos: body.legos } }
     const r = await api('POST', `/seed/complete?replace=1`, body)
-    if (r.status < 300) return { seed_number: seed.seed_number, status: 'built', attempts: attempt + 1, keys, hits, legos: body.legos }
+    if (r.status < 300) { step.outcome = 'ok'; return { seed_number: seed.seed_number, status: 'built', attempts: attempt + 1, keys, hits, trail, legos: body.legos } }
     errors = errorsOf(r.json)
     if (!errors.length) errors = [`HTTP ${r.status}: ${JSON.stringify(r.json).slice(0, 400)}`]
+    step.outcome = 'api'; step.status = r.status; step.errors = errors.slice(0, 20)
     if (r.status >= 500) break
   }
-  return { seed_number: seed.seed_number, status: 'failed', errors, keys, hits }
+  return { seed_number: seed.seed_number, status: 'failed', errors, keys, hits, trail }
 }
 
 module.exports = { STAGE_VERSION, PROMPT_VERSION, api, translateSeed, buildSeed, decomposeKey, relevantInventory, tokens,
