@@ -1,0 +1,439 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "b12fdf4f-7b0c-4717-9f53-ad76f46e8629",
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "33f8f0e3-688e-4c14-8476-9cc116503bd7"
+    },
+    "before": {
+     "id": "33f8f0e3-688e-4c14-8476-9cc116503bd7",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, but even if he wanted to I’m sure that he couldn’t afford the car",
+     "text_normalized": "yes, but even if he wanted to i’m sure that he couldn’t afford the car",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/04AF9DBD-5EAD-4747-B31F-605E4E6A6A16.mp3",
+     "duration_ms": 5174,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T01:38:24.682Z",
+     "lego_id": null,
+     "text_stripped": "yes but even if he wanted to i’m sure that he couldn’t afford the car",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.736,
+       1.312,
+       1.76,
+       1.824,
+       1.952,
+       2.4,
+       2.848,
+       3.104,
+       3.488,
+       3.616,
+       3.744,
+       4.192,
+       4.576,
+       4.704,
+       5.088
+      ],
+      "words": [
+       "yes",
+       "but",
+       "even",
+       "if",
+       "he",
+       "wanted",
+       "to",
+       "I’m",
+       "sure",
+       "that",
+       "he",
+       "couldn’t",
+       "afford",
+       "the",
+       "car"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.741,
+       1.38,
+       1.824,
+       1.888,
+       1.952,
+       2.4,
+       2.913,
+       3.104,
+       3.552,
+       3.68,
+       3.744,
+       4.256,
+       4.64,
+       4.704
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "33f8f0e3-688e-4c14-8476-9cc116503bd7",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, but even if he wanted to, I’m sure that he couldn’t afford the car",
+     "text_normalized": "yes, but even if he wanted to, i’m sure that he couldn’t afford the car",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/04AF9DBD-5EAD-4747-B31F-605E4E6A6A16.mp3",
+     "duration_ms": 5174,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T01:38:24.682Z",
+     "lego_id": null,
+     "text_stripped": "yes but even if he wanted to i’m sure that he couldn’t afford the car",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.736,
+       1.312,
+       1.76,
+       1.824,
+       1.952,
+       2.4,
+       2.848,
+       3.104,
+       3.488,
+       3.616,
+       3.744,
+       4.192,
+       4.576,
+       4.704,
+       5.088
+      ],
+      "words": [
+       "yes",
+       "but",
+       "even",
+       "if",
+       "he",
+       "wanted",
+       "to",
+       "I’m",
+       "sure",
+       "that",
+       "he",
+       "couldn’t",
+       "afford",
+       "the",
+       "car"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.741,
+       1.38,
+       1.824,
+       1.888,
+       1.952,
+       2.4,
+       2.913,
+       3.104,
+       3.552,
+       3.68,
+       3.744,
+       4.256,
+       4.64,
+       4.704
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "4577834b-9222-4529-863f-d72547c94bb3"
+    },
+    "before": {
+     "id": "4577834b-9222-4529-863f-d72547c94bb3",
+     "course_code": "cym_nv2_for_eng",
+     "text": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "text_normalized": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/E12B5106-7416-4DE4-8064-DEEDF052443D.mp3",
+     "duration_ms": 5650,
+     "file_size_bytes": null,
+     "created_at": "2026-12-05T14:42:33.269Z",
+     "lego_id": null,
+     "text_stripped": "ia ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "4577834b-9222-4529-863f-d72547c94bb3",
+     "course_code": "cym_nv2_for_eng",
+     "text": "ia, ond hyd yn oed tasai fo isio, dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "text_normalized": "ia, ond hyd yn oed tasai fo isio, dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/E12B5106-7416-4DE4-8064-DEEDF052443D.mp3",
+     "duration_ms": 5650,
+     "file_size_bytes": null,
+     "created_at": "2026-12-05T14:42:33.269Z",
+     "lego_id": null,
+     "text_stripped": "ia ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "aa57f450-0984-496c-90d3-8f7da942c428"
+    },
+    "before": {
+     "id": "aa57f450-0984-496c-90d3-8f7da942c428",
+     "course_code": "cym_nv2_for_eng",
+     "text": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "text_normalized": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/826D1516-B8A6-4947-848D-A88685CDF909.mp3",
+     "duration_ms": 5820,
+     "file_size_bytes": null,
+     "created_at": "2026-10-28T13:25:07.555Z",
+     "lego_id": null,
+     "text_stripped": "ia ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "aa57f450-0984-496c-90d3-8f7da942c428",
+     "course_code": "cym_nv2_for_eng",
+     "text": "ia, ond hyd yn oed tasai fo isio, dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "text_normalized": "ia, ond hyd yn oed tasai fo isio, dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/826D1516-B8A6-4947-848D-A88685CDF909.mp3",
+     "duration_ms": 5820,
+     "file_size_bytes": null,
+     "created_at": "2026-10-28T13:25:07.555Z",
+     "lego_id": null,
+     "text_stripped": "ia ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1352L01U06"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1352L01U06",
+     "seed_number": 1352,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, but even if he wanted to I’m sure that he couldn’t afford the car",
+     "target_text": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "known_audio_id": "33f8f0e3-688e-4c14-8476-9cc116503bd7",
+     "target1_audio_id": "4577834b-9222-4529-863f-d72547c94bb3",
+     "target2_audio_id": "aa57f450-0984-496c-90d3-8f7da942c428",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1352L01U06",
+     "seed_number": 1352,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, but even if he wanted to, I’m sure that he couldn’t afford the car",
+     "target_text": "ia, ond hyd yn oed tasai fo isio, dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "known_audio_id": "33f8f0e3-688e-4c14-8476-9cc116503bd7",
+     "target1_audio_id": "4577834b-9222-4529-863f-d72547c94bb3",
+     "target2_audio_id": "aa57f450-0984-496c-90d3-8f7da942c428",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1352L01U06",
+    "set": {
+     "known_text": "yes, but even if he wanted to I’m sure that he couldn’t afford the car",
+     "target_text": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ia",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0307L03",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "even if he wanted to",
+       "legoId": "S1352L01",
+       "target": " hyd yn oed tasai fo isio",
+       "isGhost": false
+      },
+      {
+       "known": "I’m sure",
+       "legoId": "S1340L01",
+       "target": " dw i’n siŵr",
+       "isGhost": false
+      },
+      {
+       "known": "that he couldn’t",
+       "legoId": "S1313L01",
+       "target": " na fyddai fo’n medru",
+       "isGhost": false
+      },
+      {
+       "known": "afford the car",
+       "legoId": "S1315L03",
+       "target": " fforddio’r car",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "aa57f450-0984-496c-90d3-8f7da942c428",
+    "set": {
+     "text": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "4577834b-9222-4529-863f-d72547c94bb3",
+    "set": {
+     "text": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "33f8f0e3-688e-4c14-8476-9cc116503bd7",
+    "set": {
+     "text": "yes, but even if he wanted to I’m sure that he couldn’t afford the car"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-08T11-48-54-387Z-b12fdf4f-7b0c-4717-9f53-ad76f46e8629.json"
+ }
+}
