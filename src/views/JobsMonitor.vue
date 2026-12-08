@@ -32,34 +32,6 @@
     </header>
 
     <main class="am-content">
-      <!-- Held: the supervisor has stopped restarting these, and says why (cs #794·AR) -->
-      <section v-if="heldCourses.length > 0" class="section">
-        <h2 class="section-title">Held</h2>
-        <router-link
-          v-for="course in heldCourses"
-          :key="course.code"
-          :to="`/production/${course.code}/text`"
-          class="course-row held"
-        >
-          <div class="course-row-inner">
-            <div class="course-info">
-              <span class="course-name">{{ getCourseName(course.code) }}</span>
-              <span class="course-code">{{ course.code }}</span>
-            </div>
-
-            <div class="course-held">
-              <span class="held-badge">{{ course.on === 'holds' ? 'Waiting on review' : 'Not progressing' }}</span>
-              <span class="held-cause">{{ course.cause }}</span>
-            </div>
-
-            <div class="course-activity">
-              <span v-if="course.seeds !== null" class="recent-time">seed {{ course.seeds }}{{ course.total ? ` of ${course.total}` : '' }}</span>
-              <span class="recent-time">{{ formatRecentTime(course.since) }}</span>
-            </div>
-          </div>
-        </router-link>
-      </section>
-
       <!-- Current -->
       <section v-if="activeCourses.length > 0" class="section">
         <h2 class="section-title">Current</h2>
@@ -158,7 +130,6 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { supabase, getCourseStats } from '@/services/supabase'
-import { heldBuilds } from '@/services/build-status-view'
 import { useCourses } from '@/composables/useCourses'
 
 const { getCourseName, loadCourses } = useCourses()
@@ -169,8 +140,6 @@ const realtimeConnected = ref(false)
 const loadingRecent = ref(true)
 let pollTimer = null
 let subscriptions = []
-// Courses the build supervisor has parked, with its own words (cs #794·AR)
-const heldCourses = ref([])
 
 // Active = changed in last 10 minutes
 const TEN_MINUTES = 10 * 60 * 1000
@@ -439,37 +408,16 @@ function teardownRealtime() {
   realtimeConnected.value = false
 }
 
-/**
- * The Held stage (cs #794·AR): one read of the recent build-team rows, newest first, and the
- * supervisor's own park words taken off the row it parked. This is what the standalone works
- * page showed, which kept a second timer and a state file to say the same thing.
- */
-async function loadHeldBuilds() {
-  if (!supabase) return
-  try {
-    const { data, error } = await supabase
-      .from('build_jobs')
-      .select('course_code, status, seeds_completed, total_seeds, completed_at, created_at, metadata')
-      .eq('pass', 'build-team')
-      .order('created_at', { ascending: false })
-      .limit(200)
-    if (error) throw error
-    heldCourses.value = heldBuilds(data || [])
-  } catch (err) {
-    console.warn('[Activity] Could not read held builds:', err.message)
-  }
-}
-
 // Force re-render of timeAgo every 5 seconds
 const tick = ref(0)
 let tickTimer = null
 
 onMounted(async () => {
   await loadCourses()
-  await Promise.all([detectRecentActivity(), loadRecentCourses(), loadHeldBuilds()])
+  await Promise.all([detectRecentActivity(), loadRecentCourses()])
   setupRealtime()
   // Poll DB stats every 30s as fallback
-  pollTimer = setInterval(() => { refreshKnownCourses(); loadHeldBuilds() }, 30000)
+  pollTimer = setInterval(refreshKnownCourses, 30000)
   // Tick for timeAgo refresh
   tickTimer = setInterval(() => { tick.value++ }, 5000)
 })
@@ -834,36 +782,6 @@ onUnmounted(() => {
   color: #38bdf8;
   font-family: var(--font-mono, 'IBM Plex Mono', monospace);
   font-weight: 500;
-}
-
-/* Held rows (cs #794·AR): the cause is the point, so it gets the width the stats have elsewhere */
-.course-row.held::before {
-  background: #f59e0b;
-}
-
-.course-held {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  min-width: 0;
-}
-
-.held-badge {
-  font-size: 0.6875rem;
-  color: #f59e0b;
-  font-family: var(--font-mono, 'IBM Plex Mono', monospace);
-  font-weight: 500;
-}
-
-.held-cause {
-  font-size: 0.8125rem;
-  color: var(--muted, #94a3b8);
-  line-height: 1.35;
-}
-
-:root[data-theme="light"] .held-badge {
-  color: #b45309;
 }
 
 /* Light-mode: darken hardcoded status hues for AA contrast on white rows */

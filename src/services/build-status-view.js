@@ -45,28 +45,3 @@ export function statusBadgeText(jobStatus) {
     default: return ''
   }
 }
-
-/**
- * The HELD stage for the Activity page (cs #794·AR): courses the supervisor has stopped
- * restarting, with the words it parked them on. `rows` are recent build-team build_jobs rows,
- * NEWEST FIRST. A course counts as held only when its newest row carries the park, so one that
- * has since been started again (newest row running, pending, or a later stop) never shows here.
- */
-export function heldBuilds(rows = []) {
-  const newest = new Map()
-  for (const r of rows) if (r && r.course_code && !newest.has(r.course_code)) newest.set(r.course_code, r)
-  const held = []
-  for (const r of newest.values()) {
-    const ar = r.metadata?.auto_resume
-    if (!ar || ar.state !== 'parked') continue
-    held.push({
-      code: r.course_code,
-      on: ar.parked_on || null,
-      cause: ar.cause || 'the builder is not making progress',
-      since: ar.parked_at || r.completed_at || null,
-      seeds: r.metadata?.seeds_at_stop ?? r.seeds_completed ?? null,
-      total: r.total_seeds || null,
-    })
-  }
-  return held.sort((a, b) => Date.parse(b.since || 0) - Date.parse(a.since || 0))
-}
