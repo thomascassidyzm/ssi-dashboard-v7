@@ -71,6 +71,8 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-125ap 12-04 **Per-human-voice Resemble option and protected nightly Dan/Eleri raw rebuild** — deployed; Dan/Eleri on, 17,558-clip cohort, guarded 00:30 London batch and 07:00 counts; live smoke 1 rebuilt / 1 held.
 
+- [~] @codex-352 12-08 **Listening bookends through Popty's audio route** — known-slot voice, per-course role reuse and unchanged approval/spend guards; parent #340·AS.
+
 ## 🤔 Areas to think through   (open design — link the think-piece)
 
 - [ ] **Big-10 semi-builds** — `X_for_eng` + `eng_for_X` for the top combinations, parallelised across agents (more tokens, not more days). What's the right fan-out + cost ceiling? → `docs/course-optimization/WORKLIST.md`
