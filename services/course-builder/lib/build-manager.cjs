@@ -404,6 +404,10 @@ async function readBuildStatus(ctx, courseCode) {
     last_stop: lastStop,
     queued,
     paused: !!(lastStop && lastStop.auto_resume && ['scheduled', 'starting'].includes(lastStop.auto_resume.state)),
+    // Parked (cs #794·AR): the supervisor has stopped restarting this course and lastStop.message says why.
+    parked: lastStop && lastStop.auto_resume?.state === 'parked'
+      ? { on: lastStop.auto_resume.parked_on || null, cause: lastStop.auto_resume.cause || null, at: lastStop.auto_resume.parked_at || null }
+      : null,
   };
 }
 

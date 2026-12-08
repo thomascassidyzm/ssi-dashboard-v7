@@ -175,7 +175,7 @@ function ownsPid(ctx, job) {
 // Stops the service may restart by itself. usage_limit / weekly_pace wait for their reset; the
 // mid-course exits (a builder that ended on held seeds, was reaped, or vanished) restart only
 // when the run itself built seeds — decideBuildResume (routes/build.cjs) holds that rule (cs #558).
-const RESUMABLE_STOPS = new Set(['usage_limit', 'weekly_pace', 'ended_early', 'background_kill', 'process_gone']);
+const RESUMABLE_STOPS = new Set(['usage_limit', 'weekly_pace', 'ended_early', 'background_kill', 'process_gone', 'stuck']);
 
 async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reasonIfSilent = null, decideResume = null } = {}) {
   if (!job || !['running', 'stalled'].includes(job.status)) return { ok: true, already: job?.status };

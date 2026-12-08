@@ -75,7 +75,7 @@ function restartDecision(job, outcome, now = new Date()) {
   const base = { switch_account: false, exclude: [], reason: outcome.stop_reason, fruitless, decided_at: now.toISOString() }
   if (madeProgress) return { ...base, state: 'scheduled', at: new Date(now.getTime() + MIN).toISOString() }
   if (fruitless > MAX_FRUITLESS_RESTARTS) {
-    const why = outcome.detail || outcome.stop_reason || 'the builder keeps stopping'
+    const why = m.stall_cause || outcome.detail || outcome.stop_reason || 'the builder keeps stopping'
     const at = m.seeds_at_stop ?? 0
     return { ...base, state: 'parked', parked_on: 'restarts', parked_at: now.toISOString(),
       cause: `${MAX_FRUITLESS_RESTARTS} restarts in a row added no seed (stuck at ${at}${job.total_seeds ? ` of ${job.total_seeds}` : ''}). Last stop: ${why}` }
