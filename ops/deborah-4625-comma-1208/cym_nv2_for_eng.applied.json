@@ -1,0 +1,391 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "482a1c59-fb9b-423e-8013-d54052ea4578",
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "87585fdf-b6b6-4cbe-9171-9b95329024f4"
+    },
+    "before": {
+     "id": "87585fdf-b6b6-4cbe-9171-9b95329024f4",
+     "course_code": "cym_nv2_for_eng",
+     "text": "if he could answer the question that would be great",
+     "text_normalized": "if he could answer the question that would be great",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/882FCCF6-2756-423A-9902-A93E1FCE7538.mp3",
+     "duration_ms": 3184,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T00:57:34.707Z",
+     "lego_id": null,
+     "text_stripped": "if he could answer the question that would be great",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.288,
+       0.48,
+       0.672,
+       0.992,
+       1.056,
+       1.632,
+       2.144,
+       2.528,
+       2.656,
+       3.104
+      ],
+      "words": [
+       "if",
+       "he",
+       "could",
+       "answer",
+       "the",
+       "question",
+       "that",
+       "would",
+       "be",
+       "great"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.544,
+       0.672,
+       1.056,
+       1.056,
+       1.694,
+       2.209,
+       2.529,
+       2.72
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "87585fdf-b6b6-4cbe-9171-9b95329024f4",
+     "course_code": "cym_nv2_for_eng",
+     "text": "if he could answer the question, that would be great",
+     "text_normalized": "if he could answer the question, that would be great",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/882FCCF6-2756-423A-9902-A93E1FCE7538.mp3",
+     "duration_ms": 3184,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T00:57:34.707Z",
+     "lego_id": null,
+     "text_stripped": "if he could answer the question that would be great",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.288,
+       0.48,
+       0.672,
+       0.992,
+       1.056,
+       1.632,
+       2.144,
+       2.528,
+       2.656,
+       3.104
+      ],
+      "words": [
+       "if",
+       "he",
+       "could",
+       "answer",
+       "the",
+       "question",
+       "that",
+       "would",
+       "be",
+       "great"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.544,
+       0.672,
+       1.056,
+       1.056,
+       1.694,
+       2.209,
+       2.529,
+       2.72
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "256549c7-0e2b-49dd-9dde-6dcfe9e6b5f2"
+    },
+    "before": {
+     "id": "256549c7-0e2b-49dd-9dde-6dcfe9e6b5f2",
+     "course_code": "cym_nv2_for_eng",
+     "text": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "text_normalized": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/4268CD0D-C9B5-4B27-8634-FECA8D2D65BF.mp3",
+     "duration_ms": 4217,
+     "file_size_bytes": null,
+     "created_at": "2026-12-05T13:44:35.309Z",
+     "lego_id": null,
+     "text_stripped": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "256549c7-0e2b-49dd-9dde-6dcfe9e6b5f2",
+     "course_code": "cym_nv2_for_eng",
+     "text": "tasai fo’n medru ateb y cwestiwn, fyddai hynna’n wych",
+     "text_normalized": "tasai fo’n medru ateb y cwestiwn, fyddai hynna’n wych",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/4268CD0D-C9B5-4B27-8634-FECA8D2D65BF.mp3",
+     "duration_ms": 4217,
+     "file_size_bytes": null,
+     "created_at": "2026-12-05T13:44:35.309Z",
+     "lego_id": null,
+     "text_stripped": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "ebd76de5-b839-4188-9c28-0d209327af8a"
+    },
+    "before": {
+     "id": "ebd76de5-b839-4188-9c28-0d209327af8a",
+     "course_code": "cym_nv2_for_eng",
+     "text": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "text_normalized": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/F688C9D7-CE36-4E3F-8A4A-59E986B2AE08.mp3",
+     "duration_ms": 3445,
+     "file_size_bytes": null,
+     "created_at": "2026-10-28T12:35:29.312Z",
+     "lego_id": null,
+     "text_stripped": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "ebd76de5-b839-4188-9c28-0d209327af8a",
+     "course_code": "cym_nv2_for_eng",
+     "text": "tasai fo’n medru ateb y cwestiwn, fyddai hynna’n wych",
+     "text_normalized": "tasai fo’n medru ateb y cwestiwn, fyddai hynna’n wych",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/F688C9D7-CE36-4E3F-8A4A-59E986B2AE08.mp3",
+     "duration_ms": 3445,
+     "file_size_bytes": null,
+     "created_at": "2026-10-28T12:35:29.312Z",
+     "lego_id": null,
+     "text_stripped": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1225L02U04"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1225L02U04",
+     "seed_number": 1225,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if he could answer the question that would be great",
+     "target_text": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "known_audio_id": "87585fdf-b6b6-4cbe-9171-9b95329024f4",
+     "target1_audio_id": "256549c7-0e2b-49dd-9dde-6dcfe9e6b5f2",
+     "target2_audio_id": "ebd76de5-b839-4188-9c28-0d209327af8a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1225L02U04",
+     "seed_number": 1225,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if he could answer the question, that would be great",
+     "target_text": "tasai fo’n medru ateb y cwestiwn, fyddai hynna’n wych",
+     "known_audio_id": "87585fdf-b6b6-4cbe-9171-9b95329024f4",
+     "target1_audio_id": "256549c7-0e2b-49dd-9dde-6dcfe9e6b5f2",
+     "target2_audio_id": "ebd76de5-b839-4188-9c28-0d209327af8a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1225L02U04",
+    "set": {
+     "known_text": "if he could answer the question that would be great",
+     "target_text": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych",
+     "decomposition": [
+      {
+       "known": "if he could",
+       "legoId": "S1225L02",
+       "target": "tasai fo’n medru",
+       "isGhost": false
+      },
+      {
+       "known": "to answer",
+       "legoId": "S1027L04",
+       "target": " ateb",
+       "isGhost": false
+      },
+      {
+       "known": "the question",
+       "legoId": "S0252L03",
+       "target": " y cwestiwn",
+       "isGhost": false
+      },
+      {
+       "known": "that would be great",
+       "legoId": "S1090L02",
+       "target": " fyddai hynna’n wych",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "ebd76de5-b839-4188-9c28-0d209327af8a",
+    "set": {
+     "text": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "256549c7-0e2b-49dd-9dde-6dcfe9e6b5f2",
+    "set": {
+     "text": "tasai fo’n medru ateb y cwestiwn fyddai hynna’n wych"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "87585fdf-b6b6-4cbe-9171-9b95329024f4",
+    "set": {
+     "text": "if he could answer the question that would be great"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-08T09-39-58-100Z-482a1c59-fb9b-423e-8013-d54052ea4578.json"
+ }
+}
