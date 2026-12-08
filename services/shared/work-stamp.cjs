@@ -33,8 +33,9 @@
  * reader stops waiting for a quiet window: only requests already in flight hold
  * the restart. The tick clears the file after the restart, so work resumes on
  * the new code; a tick that stops holding for any reason stops touching it and
- * the gate reopens by itself. Holds (a recordist) never close the gate: they can
- * last hours. Dry runs never count as work and are never refused.
+ * the gate reopens by itself. Holds and active booth uploads defer the deploy
+ * with the gate OPEN: they can last hours. Dry runs never count as work and are
+ * never refused.
  *
  * ONLY CALLS THAT RUN COUNT (2026-12-01, after 525e008): a dry run is read by each route's OWN default (some
  * routes are dry unless dryRun:false or apply:true), and the quiet window opens only on a call that answered
@@ -61,13 +62,14 @@ const WORK_ROUTE = [
 
 // A BOOTH TAKE UPLOAD (cs #459·AO; Aran's standing rule: never restart while someone may be uploading takes).
 // Counted in flight like a render, so a drained restart waits for it — but NEVER refused by the drain gate: a
-// reader mid-session would watch their takes fail for minutes. Instead a take that finished within TAKE_QUIET_MS
-// holds the restart even after the gate shuts (the reader is mid-session; one every ~10 s), for at most
-// TAKE_HOLD_MAX_MS from drain start, after which only an upload actually in flight holds it.
+// reader mid-session would watch their takes fail for minutes. Defer the DEPLOY, with the render/apply gate
+// open, while a take is in flight or a successful take finished within TAKE_QUIET_MS. On 2026-12-08 (#304 AS),
+// Dan's successive 20-25 s takes held a closed drain for 40 min: every 2-min tick found another upload in
+// flight. A 10-min cap on the BETWEEN-takes quiet window could never bound that wait. Never expire a real
+// upload to force a restart: preserve its partial work, and let unrelated applies run while it finishes.
 function TAKE_ROUTE_RE () { return /^\/api\/recording\/voice\/[^/]+\/take$/; }
 const TAKE_ROUTE = TAKE_ROUTE_RE();
 const TAKE_QUIET_MS = 90 * 1000;
-const TAKE_HOLD_MAX_MS = 10 * 60 * 1000;
 
 // Routes that are a DRY RUN unless the caller opts in (their own defaults, production-api.cjs): the stamp must read
 // a call exactly as the route will, or a default dry run holds a restart (cs #433 follow-up, 2026-12-01).
@@ -117,7 +119,8 @@ function middleware (unit, { dir = STAMP_DIR } = {}) {
   const file = path.join(dir, `${unit}.json`);
   // lastWorkEnd: the end of the last call that RAN (answered < 400). Only it opens the quiet window: a call the
   // route refused (rate cap, spend cap, no identity, bad body) did nothing, so it must not hold a restart.
-  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastWorkEnd: null, lastForegroundEnd: null, lastTakeEnd: null, lastRoute: null, lastWho: null };
+  const state = { pid: process.pid, inFlight: 0, takesInFlight: 0, oldestTakeStart: null, lastStart: null, lastEnd: null, lastWorkEnd: null, lastForegroundEnd: null, lastTakeEnd: null, lastRoute: null, lastWho: null };
+  const takes = new Map();
   const save = () => { try { writeJson(file, state); } catch { /* never break a request over a stamp */ } };
   return (req, res, next) => {
     const p = (req.originalUrl || req.url || '').split('?')[0];
@@ -129,19 +132,30 @@ function middleware (unit, { dir = STAMP_DIR } = {}) {
       return res.status(503).json({ ok: false, code: 'POPTY_RESTARTING', retryAfterS: RETRY_AFTER_S, error: `Popty is restarting for a deploy (draining since ${draining.since}). Nothing was rendered, applied or spent: send this same call again in about ${Math.round(RETRY_AFTER_S / 60)} min.` });
     }
     const who = req.headers && (req.headers['x-agent-id'] || req.headers['x-service-name']);
-    state.inFlight++; state.lastStart = new Date().toISOString(); state.lastRoute = p; state.lastWho = who ? String(who).slice(0, 80) : null; save();
+    state.inFlight++; state.lastStart = new Date().toISOString(); state.lastRoute = p; state.lastWho = who ? String(who).slice(0, 80) : null;
+    if (isTake) {
+      takes.set(req, state.lastStart);
+      state.takesInFlight = takes.size;
+      state.oldestTakeStart = takes.values().next().value;
+    }
+    save();
     let done = false;
-    const end = () => {
+    const end = (finished = false) => {
       if (done) return; done = true;
       state.inFlight = Math.max(0, state.inFlight - 1); state.lastEnd = new Date().toISOString();
       if (res.statusCode < 400) {
         state.lastWorkEnd = state.lastEnd;
         if (p !== '/api/recording/enhancement/batch/next') state.lastForegroundEnd = state.lastEnd;
       }
-      if (isTake) state.lastTakeEnd = state.lastEnd;
+      if (isTake) {
+        takes.delete(req);
+        state.takesInFlight = takes.size;
+        state.oldestTakeStart = takes.values().next().value || null;
+        if (finished && res.statusCode < 400) state.lastTakeEnd = state.lastEnd;
+      }
       save();
     };
-    res.on('finish', end); res.on('close', end);
+    res.on('finish', () => end(true)); res.on('close', () => end(false));
     next();
   };
 }
@@ -157,20 +171,23 @@ function pidAlive (pid) {
 function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = pidAlive, unitActive = () => false, draining = null, foregroundOnly = false }) {
   const reasons = [];
   let holdActive = false;
+  let boothActive = false;
   // Gate shut long enough that nothing admitted before it can still be on its way in: only in-flight work counts.
   const gateShut = !!(draining && draining.since && now - (Date.parse(draining.since) || now) >= DRAIN_SETTLE_MS);
   for (const s of stamps) {
     const live = s.pid && alive(s.pid);
     const by = s.lastWho ? ` by ${s.lastWho}` : '';
-    if (live && s.inFlight > 0) { reasons.push(`${s.unit}: ${s.inFlight} render/apply/take request(s) in flight (${s.lastRoute}${by})`); continue; }
     const ts = (v) => (v ? Date.parse(v) || 0 : 0);
-    if (gateShut) {
-      // A reader mid-session in the booth (cs #459·AO): held for a bounded while after the gate shuts.
-      const takeAgo = now - ts(s.lastTakeEnd);
-      const drainAge = now - (Date.parse(draining.since) || now);
-      if (s.lastTakeEnd && takeAgo < TAKE_QUIET_MS && drainAge < TAKE_HOLD_MAX_MS) reasons.push(`${s.unit}: booth take uploaded ${Math.round(takeAgo / 1000)} s ago (recording session; held up to ${Math.round(TAKE_HOLD_MAX_MS / 60000)} min of drain)`);
-      continue;
+    // Old running processes have no per-kind count. Their last route is only a conservative fallback;
+    // new stamps keep takes distinct even when a render/apply starts after the upload.
+    const takesInFlight = 'takesInFlight' in s ? s.takesInFlight : (TAKE_ROUTE.test(s.lastRoute || '') ? s.inFlight : 0);
+    const recentTake = s.lastTakeEnd && now - ts(s.lastTakeEnd) < TAKE_QUIET_MS;
+    if (live && (takesInFlight > 0 || recentTake)) {
+      boothActive = true;
+      reasons.push(`${s.unit}: booth active (${takesInFlight > 0 ? `${takesInFlight} take(s) in flight${s.oldestTakeStart ? `; oldest started ${s.oldestTakeStart}` : ''}` : `take uploaded ${Math.round((now - ts(s.lastTakeEnd)) / 1000)} s ago`}); deploy deferred, render/apply gate stays open`);
     }
+    if (live && s.inFlight > 0) { reasons.push(`${s.unit}: ${s.inFlight} render/apply/take request(s) in flight (${s.lastRoute}${by})`); continue; }
+    if (gateShut) continue;
     // A stamp written by this code carries lastWorkEnd (null until a call has run); an older process's stamp does not.
     const last = foregroundOnly && 'lastForegroundEnd' in s ? ts(s.lastForegroundEnd) :
       'lastWorkEnd' in s ? ts(s.lastWorkEnd) : Math.max(ts(s.lastEnd), ts(s.lastStart));
@@ -183,7 +200,8 @@ function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = p
     holdActive = true;
     reasons.push(`hold "${h.name}": ${h.reason || 'no reason given'}${h.unit ? ` (while ${h.unit} runs)` : ''}${until ? ` until ${new Date(until).toISOString()}` : ''}`);
   }
-  return { busy: reasons.length > 0, reasons, holdActive, gateShut };
+  // auto-deploy already clears draining.json for a hold. Reuse that same deferral path for the booth.
+  return { busy: reasons.length > 0, reasons, holdActive: holdActive || boothActive, boothActive, gateShut };
 }
 
 function readDirJson (dir) {
@@ -201,4 +219,4 @@ function drainState ({ dir = STAMP_DIR, now = Date.now(), quietMs = QUIET_MS, un
   return judge({ stamps, holds, now, quietMs, unitActive, foregroundOnly, draining: readDraining({ dir, now }) });
 }
 
-module.exports = { middleware, drainState, judge, isWorkRequest, isDryRun, writeJson, readDraining, markDraining, clearDraining, STAMP_DIR, QUIET_MS, WORK_ROUTE, TAKE_ROUTE, TAKE_QUIET_MS, TAKE_HOLD_MAX_MS, RETRY_AFTER_S };
+module.exports = { middleware, drainState, judge, isWorkRequest, isDryRun, writeJson, readDraining, markDraining, clearDraining, STAMP_DIR, QUIET_MS, WORK_ROUTE, TAKE_ROUTE, TAKE_QUIET_MS, RETRY_AFTER_S };
