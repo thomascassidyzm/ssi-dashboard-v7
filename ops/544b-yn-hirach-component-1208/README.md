@@ -15,3 +15,11 @@ are empty: target1 for Catrin (human_catrinlliar_cym_n) and target2 for Aran (hu
   change, and nobody has checked that it shows on Aran's or Catrin's booth, so it has not been built.
 - **Verify:** ops/aran-ychydig-bach-yn-hirach-1208/fix.cjs --taught --cards was run unchanged. Catrin has 13
   matching lines and Aran has 13 (11 phrases + seed 1276 + LEGO S1276L02). S1276L02C02 is on neither card.
+
+## Follow-up (Tom Y, 12-08): carded via WANTED_PHRASE_SLOTS (f815ba507)
+
+The component is now in booth-wanted-phrases.cjs with a `pinReason`. It goes on 'Record these first' with the reason
+'yn hirach — needed for launch' while its slot is empty: target1 for Catrin, target2 for Aran. A take there fills
+only the empty slot (linkPhraseTake). booth-check.sh reads both booths through Popty's booth route. When it ran
+after the deploy, both voices were served `phrase:cym_nv2_for_eng:S1276L02C02:<role>` as kind 'pinned', unrecorded,
+and each booth home listed a `pinned.cym_nv2_for_eng` card at 0/1. The raw reads are in booth-*.json.
