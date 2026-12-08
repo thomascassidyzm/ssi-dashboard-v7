@@ -1,0 +1,597 @@
+{
+  "known_lang": "hin",
+  "known_name": "Hindi",
+  "habits": [
+    {
+      "id": "pata_nahi",
+      "level": 0,
+      "l1_forms": [
+        "पता नहीं",
+        "मुझे नहीं पता",
+        "मालूम नहीं",
+        "पता नहीं यार"
+      ],
+      "job": "Says you don't know, often with a shrug, to close a question.",
+      "frequency": 5,
+      "transfer_risk": "The subjectless dative pattern 'to-me not known' gives 'Not know' or 'To me not known', and the bare form can sound dismissive."
+    },
+    {
+      "id": "samajh_nahi_aaya",
+      "level": 0,
+      "l1_forms": [
+        "समझ नहीं आया",
+        "समझ में नहीं आया",
+        "हैं?",
+        "क्या?",
+        "जी?"
+      ],
+      "job": "Signals you didn't understand and asks for repair.",
+      "frequency": 5,
+      "transfer_risk": "A bare 'What?' or 'Huh?' carries over and sounds rude. The experiencer construction ('understanding didn't come') gets calqued."
+    },
+    {
+      "id": "phir_se_boliye",
+      "level": 0,
+      "l1_forms": [
+        "फिर से बोलिए",
+        "एक बार और",
+        "दोबारा बोलना",
+        "क्या बोला?"
+      ],
+      "job": "Asks the speaker to repeat.",
+      "frequency": 4,
+      "transfer_risk": "Politeness lives in the -इए verb ending, so learners drop 'please' and produce bare commands like 'Again speak'."
+    },
+    {
+      "id": "dheere_boliye",
+      "level": 0,
+      "l1_forms": [
+        "थोड़ा धीरे बोलिए",
+        "धीरे-धीरे",
+        "आराम से"
+      ],
+      "job": "Asks the speaker to slow down.",
+      "frequency": 3,
+      "transfer_risk": "Reduplication gives 'slowly-slowly', and 'आराम से' gets calqued as 'with rest'."
+    },
+    {
+      "id": "seekh_raha_hoon",
+      "level": 0,
+      "l1_forms": [
+        "मैं सीख रहा हूँ",
+        "मैं सीख रही हूँ",
+        "अभी सीख रहा हूँ",
+        "नया हूँ"
+      ],
+      "job": "Excuses mistakes by saying you are a learner.",
+      "frequency": 3,
+      "transfer_risk": "Learners expect the verb to mark the speaker's gender and hunt for that form, and they misuse the progressive ('I am learning' for 'I'm a learner')."
+    },
+    {
+      "id": "samjhe_check",
+      "level": 0,
+      "l1_forms": [
+        "समझे?",
+        "समझ गए?",
+        "ठीक है?",
+        "है ना?",
+        "पता चला?"
+      ],
+      "job": "Checks that you were understood.",
+      "frequency": 4,
+      "transfer_risk": "A bare 'Understood?' sounds bossy or teacherly in many languages."
+    },
+    {
+      "id": "kya_kahte_hain",
+      "level": 0,
+      "l1_forms": [
+        "... को क्या कहते हैं?",
+        "इसका मतलब क्या है?",
+        "क्या कहते हैं उसे"
+      ],
+      "job": "Asks for a word or a meaning, and doubles as a filler while searching.",
+      "frequency": 4,
+      "transfer_risk": "The calque 'This-to what they-say?' keeps SOV order and an impersonal 'they'."
+    },
+    {
+      "id": "matlab_filler",
+      "level": 0,
+      "l1_forms": [
+        "मतलब",
+        "यानी",
+        "वो क्या है ना",
+        "वो...",
+        "हाँ तो"
+      ],
+      "job": "Holds the turn while you think or rephrase.",
+      "frequency": 5,
+      "transfer_risk": "Learners overuse 'means' or 'that what is no' as fillers, or switch into English mid-sentence."
+    },
+    {
+      "id": "haan_ji_backchannel",
+      "level": 0,
+      "l1_forms": [
+        "हाँ जी",
+        "जी",
+        "हम्म",
+        "अच्छा",
+        "हाँ हाँ"
+      ],
+      "job": "Shows you are listening.",
+      "frequency": 5,
+      "transfer_risk": "The listening 'yes' is taken as agreement or consent, and 'अच्छा' gets rendered as 'good'."
+    },
+    {
+      "id": "mujhe_chahiye",
+      "level": 1,
+      "l1_forms": [
+        "मुझे ... चाहिए",
+        "... दे दीजिए",
+        "... देना",
+        "एक ... दीजिए"
+      ],
+      "job": "Asks for something you want.",
+      "frequency": 5,
+      "transfer_risk": "The dative 'to-me ... is-needed' gives 'Me need', and the polite imperative without 'please' comes across as an order."
+    },
+    {
+      "id": "kahan_hai",
+      "level": 1,
+      "l1_forms": [
+        "... कहाँ है?",
+        "... किधर है?",
+        "... कहाँ मिलेगा?"
+      ],
+      "job": "Asks where something is.",
+      "frequency": 5,
+      "transfer_risk": "SOV order produces 'Toilet where is?', and 'where will I get' gets calqued."
+    },
+    {
+      "id": "kitne_ka",
+      "level": 1,
+      "l1_forms": [
+        "कितने का है?",
+        "कितना हुआ?",
+        "कितने में?",
+        "कितने का दोगे?"
+      ],
+      "job": "Asks the price and opens bargaining.",
+      "frequency": 5,
+      "transfer_risk": "The genitive price frame gives 'How-much of is?', and haggling continues where it is inappropriate."
+    },
+    {
+      "id": "kya_hua",
+      "level": 1,
+      "l1_forms": [
+        "क्या हुआ?",
+        "क्या हो रहा है?",
+        "क्या चल रहा है?",
+        "क्या बात है?"
+      ],
+      "job": "Asks what is going on.",
+      "frequency": 4,
+      "transfer_risk": "'What happened?' gets used for every situation, and 'What is running?' and 'What thing is?' get calqued."
+    },
+    {
+      "id": "kar_sakta_hoon",
+      "level": 1,
+      "l1_forms": [
+        "क्या मैं ... सकता हूँ?",
+        "... कर लूँ?",
+        "... ले लूँ?",
+        "चलेगा?"
+      ],
+      "job": "Asks permission or whether something is OK.",
+      "frequency": 5,
+      "transfer_risk": "The subjunctive 'कर लूँ?' has no direct equivalent, so learners say 'I do?', and 'चलेगा?' becomes 'Will it walk?'."
+    },
+    {
+      "id": "zara_softener",
+      "level": 1,
+      "l1_forms": [
+        "ज़रा",
+        "थोड़ा",
+        "प्लीज़",
+        "भैया",
+        "दीदी"
+      ],
+      "job": "Softens a request and builds rapport.",
+      "frequency": 5,
+      "transfer_risk": "Learners address strangers as 'brother'/'sister', and use 'a little' as a softener where the target needs 'please' or a conditional."
+    },
+    {
+      "id": "aap_tum",
+      "level": 1,
+      "l1_forms": [
+        "आप",
+        "तुम",
+        "तू",
+        "-इए",
+        "-ओ"
+      ],
+      "job": "Sets the politeness register through pronoun and verb ending.",
+      "frequency": 5,
+      "transfer_risk": "Learners look for a three-way formal/informal split that the target may not have, and miss politeness that the target marks with words instead."
+    },
+    {
+      "id": "hai_kya",
+      "level": 1,
+      "l1_forms": [
+        "... है क्या?",
+        "... मिलेगा?",
+        "... है?"
+      ],
+      "job": "Asks whether something is available.",
+      "frequency": 4,
+      "transfer_risk": "A tag-final 'what' ('Water is what?') and 'Will I get?' replace 'Do you have'."
+    },
+    {
+      "id": "chalo_chalein",
+      "level": 1,
+      "l1_forms": [
+        "चलो",
+        "चलें?",
+        "चलते हैं",
+        "चलिए"
+      ],
+      "job": "Proposes moving or leaving.",
+      "frequency": 4,
+      "transfer_risk": "'चलो' doubles as 'OK then', so learners say 'Let's go' where they mean 'fine'."
+    },
+    {
+      "id": "hai_na_tag",
+      "level": 2,
+      "l1_forms": [
+        "है ना?",
+        "ना",
+        "न?",
+        "हैं ना"
+      ],
+      "job": "Tags a remark to invite agreement.",
+      "frequency": 5,
+      "transfer_risk": "Learners attach 'no?' to every sentence in the target."
+    },
+    {
+      "id": "accha_reaction",
+      "level": 2,
+      "l1_forms": [
+        "अच्छा",
+        "अच्छा?",
+        "अच्छा जी",
+        "ओह अच्छा"
+      ],
+      "job": "Reacts to new information with surprise or acknowledgement.",
+      "frequency": 5,
+      "transfer_risk": "Learners render it as 'good' even when the news is bad, which sounds callous."
+    },
+    {
+      "id": "sahi_hai",
+      "level": 2,
+      "l1_forms": [
+        "सही है",
+        "सही बात है",
+        "बिल्कुल",
+        "एकदम",
+        "हाँ यार"
+      ],
+      "job": "Agrees.",
+      "frequency": 5,
+      "transfer_risk": "Learners calque 'Right is' and overuse 'exactly'."
+    },
+    {
+      "id": "yaar_address",
+      "level": 2,
+      "l1_forms": [
+        "यार",
+        "अरे",
+        "भाई",
+        "बॉस"
+      ],
+      "job": "Adds intimacy and emphasis to a turn.",
+      "frequency": 5,
+      "transfer_risk": "The address term gets sprinkled into every sentence, which sounds over-familiar."
+    },
+    {
+      "id": "wah_kya_baat",
+      "level": 2,
+      "l1_forms": [
+        "अरे वाह!",
+        "क्या बात है!",
+        "सच में?",
+        "सच्ची?",
+        "कमाल है"
+      ],
+      "job": "Shows enthusiastic reaction or disbelief.",
+      "frequency": 4,
+      "transfer_risk": "'What thing is!' and 'In truth?' get calqued."
+    },
+    {
+      "id": "mujhe_lagta_hai",
+      "level": 2,
+      "l1_forms": [
+        "मुझे लगता है",
+        "मेरे ख़्याल से",
+        "वैसे",
+        "और हाँ"
+      ],
+      "job": "Adds an opinion or extra thought.",
+      "frequency": 5,
+      "transfer_risk": "The dative 'to-me it-seems' gives 'Me seems', and 'वैसे' gets misplaced."
+    },
+    {
+      "id": "aap_batao",
+      "level": 2,
+      "l1_forms": [
+        "आप बताइए",
+        "और आप?",
+        "तुम्हारा क्या?",
+        "क्या ख़्याल है?"
+      ],
+      "job": "Invites the other person to reply.",
+      "frequency": 4,
+      "transfer_risk": "'You tell' sounds like a command."
+    },
+    {
+      "id": "to_phir",
+      "level": 2,
+      "l1_forms": [
+        "तो",
+        "फिर",
+        "तो फिर",
+        "और"
+      ],
+      "job": "Links turns and moves the conversation on.",
+      "frequency": 5,
+      "transfer_risk": "Learners overuse 'so' and 'then' at the start of every turn."
+    },
+    {
+      "id": "koi_baat_nahi",
+      "level": 2,
+      "l1_forms": [
+        "कोई बात नहीं",
+        "चलो ठीक है",
+        "छोड़ो",
+        "जाने दो"
+      ],
+      "job": "Dismisses a problem and smooths things over.",
+      "frequency": 4,
+      "transfer_risk": "Learners calque 'No matter is' and 'Leave it', which can sound dismissive."
+    },
+    {
+      "id": "main_bhi",
+      "level": 2,
+      "l1_forms": [
+        "मैं भी",
+        "मुझे भी",
+        "हम भी"
+      ],
+      "job": "Aligns with someone ('me too').",
+      "frequency": 4,
+      "transfer_risk": "Learners mix up nominative and dative 'me too' and pick the wrong target pronoun case."
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "मुझे नहीं पता",
+      "en": "I don't know"
+    },
+    {
+      "level": 0,
+      "l1": "समझ नहीं आया",
+      "en": "I didn't understand"
+    },
+    {
+      "level": 0,
+      "l1": "फिर से बोलिए",
+      "en": "Say it again, please"
+    },
+    {
+      "level": 0,
+      "l1": "थोड़ा धीरे बोलिए",
+      "en": "Speak a bit slower"
+    },
+    {
+      "level": 0,
+      "l1": "मैं सीख रहा हूँ",
+      "en": "I'm learning"
+    },
+    {
+      "level": 0,
+      "l1": "इसको क्या कहते हैं?",
+      "en": "What do you call this?"
+    },
+    {
+      "level": 0,
+      "l1": "इसका मतलब क्या है?",
+      "en": "What does this mean?"
+    },
+    {
+      "level": 0,
+      "l1": "आप समझे?",
+      "en": "Did you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "क्या आप हिंदी बोलते हैं?",
+      "en": "Do you speak Hindi?"
+    },
+    {
+      "level": 0,
+      "l1": "मुझे थोड़ी-थोड़ी आती है",
+      "en": "I know a little"
+    },
+    {
+      "level": 1,
+      "l1": "मुझे पानी चाहिए",
+      "en": "I want water"
+    },
+    {
+      "level": 1,
+      "l1": "टॉयलेट कहाँ है?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "यह कितने का है?",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "क्या हुआ?",
+      "en": "What happened?"
+    },
+    {
+      "level": 1,
+      "l1": "क्या मैं बैठ सकता हूँ?",
+      "en": "Can I sit?"
+    },
+    {
+      "level": 1,
+      "l1": "एक चाय दीजिए",
+      "en": "One tea, please"
+    },
+    {
+      "level": 1,
+      "l1": "क्या चाय है?",
+      "en": "Is there tea?"
+    },
+    {
+      "level": 1,
+      "l1": "मुझे भूख लगी है",
+      "en": "I'm hungry"
+    },
+    {
+      "level": 1,
+      "l1": "चलें?",
+      "en": "Shall we go?"
+    },
+    {
+      "level": 1,
+      "l1": "बहुत महँगा है",
+      "en": "It's too expensive"
+    },
+    {
+      "level": 2,
+      "l1": "हाँ, सही है",
+      "en": "Yes, that's right"
+    },
+    {
+      "level": 2,
+      "l1": "अच्छा?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "मैं भी",
+      "en": "Me too"
+    },
+    {
+      "level": 2,
+      "l1": "मुझे लगता है...",
+      "en": "I think..."
+    },
+    {
+      "level": 2,
+      "l1": "और आप?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "अरे वाह!",
+      "en": "Oh wow!"
+    },
+    {
+      "level": 2,
+      "l1": "कोई बात नहीं",
+      "en": "No problem"
+    },
+    {
+      "level": 2,
+      "l1": "बढ़िया है, है ना?",
+      "en": "It's great, isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "मुझे पसंद है",
+      "en": "I like it"
+    },
+    {
+      "level": 2,
+      "l1": "आपका क्या ख़्याल है?",
+      "en": "What do you think?"
+    }
+  ],
+  "known_side": {
+    "script": "devanagari",
+    "freeGlue": [
+      "मैं",
+      "मुझे",
+      "मेरा",
+      "तुम",
+      "आप",
+      "आपका",
+      "वह",
+      "यह",
+      "हम",
+      "है",
+      "हैं",
+      "हूँ",
+      "था",
+      "थी",
+      "का",
+      "की",
+      "के",
+      "को",
+      "में",
+      "से",
+      "पर",
+      "और",
+      "भी",
+      "तो",
+      "ही",
+      "ने",
+      "क्या",
+      "एक",
+      "हाँ",
+      "जी",
+      "कि",
+      "या"
+    ],
+    "negationWords": [
+      "नहीं",
+      "न",
+      "ना",
+      "मत"
+    ],
+    "npiTokens": [
+      "ज़रा भी",
+      "एक भी",
+      "बिल्कुल भी",
+      "कतई",
+      "हरगिज़",
+      "रत्ती भर",
+      "अभी तक",
+      "कभी भी"
+    ],
+    "glossRules": {
+      "register": "Use आप and the polite -इए verb forms by default; use तुम only when the target chunk is explicitly informal.",
+      "gender": "Use masculine first-person agreement (रहा/सकता) consistently so one thought gives one prompt.",
+      "word_order": "Write natural SOV Hindi; never mirror the target word order.",
+      "experiencer": "Keep idiomatic dative constructions (मुझे चाहिए, मुझे लगता है) rather than literal subject-verb renderings.",
+      "yes_no_questions": "Always start a yes/no question with क्या so it is unambiguous as a prompt.",
+      "no_hinglish": "Avoid English loanwords unless they are the everyday Hindi word (टॉयलेट, बस, फ़ोन).",
+      "nukta": "Spell with nukta consistently (ज़रा, ख़्याल).",
+      "one_to_one": "Each target chunk gets exactly one fixed Hindi gloss, reused verbatim every time.",
+      "particles": "Gloss target tags with Hindi tags (है ना?, अच्छा?), not with explanations.",
+      "numbers": "Write numbers as Hindi words, not digits."
+    }
+  },
+  "version": "7a2f26e2c2f7",
+  "generated": {
+    "stage_key": "82bde83e4db32a19cf41662d05f0bc67106d3d7755f20b517fdb28a1426df2fb",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

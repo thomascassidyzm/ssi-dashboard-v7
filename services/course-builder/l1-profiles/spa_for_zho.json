@@ -1,0 +1,606 @@
+{
+  "course_code": "spa_for_zho",
+  "target_lang": "spa",
+  "known_lang": "zho",
+  "known_profile_version": "aa3bfb5a08fb",
+  "pragmatic_map": [
+    {
+      "id": "ting_bu_dong",
+      "target_forms": [
+        "No entiendo.",
+        "No le entiendo.",
+        "No te entiendo."
+      ],
+      "example_known": "我听不懂。",
+      "example_target": "No entiendo.",
+      "why": "One verb covers failing to hear or to read, so the complement drops out and one fixed phrase does the job."
+    },
+    {
+      "id": "bu_zhidao",
+      "target_forms": [
+        "No sé.",
+        "No estoy seguro.",
+        "No estoy segura.",
+        "No sé muy bien."
+      ],
+      "example_known": "我不太确定。",
+      "example_target": "No estoy seguro.",
+      "why": "'No sé' is a fixed chunk, and 'no estoy seguro' carries the 不太 softening without needing a degree adverb."
+    },
+    {
+      "id": "zai_shuo_yibian",
+      "target_forms": [
+        "¿Cómo?",
+        "Otra vez, por favor.",
+        "¿Puede repetir, por favor?"
+      ],
+      "example_known": "能再说一次吗？",
+      "example_target": "¿Puede repetir, por favor?",
+      "why": "'¿Cómo?' replaces 啊？/什么？, which would sound rude if rendered as a bare '¿Qué?'."
+    },
+    {
+      "id": "man_yidian",
+      "target_forms": [
+        "Más despacio, por favor.",
+        "¿Puede hablar más despacio?"
+      ],
+      "example_known": "请说慢一点儿。",
+      "example_target": "Más despacio, por favor.",
+      "why": "'Más despacio' maps directly onto 慢一点, so no verb is needed."
+    },
+    {
+      "id": "zenme_shuo",
+      "target_forms": [
+        "¿Cómo se dice … en español?",
+        "¿Cómo se dice esto?",
+        "¿Cómo se llama esto?"
+      ],
+      "example_known": "这个用西班牙语怎么说？",
+      "example_target": "¿Cómo se dice esto en español?",
+      "why": "It is one frozen frame, but the question word comes first rather than last."
+    },
+    {
+      "id": "shenme_yisi",
+      "target_forms": [
+        "¿Qué significa …?",
+        "¿Qué quiere decir …?",
+        "¿Quiere decir que …?"
+      ],
+      "example_known": "这个是什么意思？",
+      "example_target": "¿Qué significa esto?",
+      "why": "It is a fixed frame with the question word fronted, and the item slots in at the end."
+    },
+    {
+      "id": "wo_zai_xue",
+      "target_forms": [
+        "Estoy aprendiendo español.",
+        "Hablo un poco de español.",
+        "Mi español no es muy bueno."
+      ],
+      "example_known": "我刚开始学西班牙语。",
+      "example_target": "Estoy aprendiendo español.",
+      "why": "'Estoy aprendiendo' matches 在学 directly and lowers expectations the same way."
+    },
+    {
+      "id": "dui_ma_check",
+      "target_forms": [
+        "¿Está bien?",
+        "¿Se dice así?",
+        "¿Me entiende?"
+      ],
+      "example_known": "这样说对吗？",
+      "example_target": "¿Se dice así?",
+      "why": "Spanish has no 吗, so one frozen check phrase replaces the particle."
+    },
+    {
+      "id": "tianci_filler",
+      "target_forms": [
+        "Este…",
+        "Eh…",
+        "Pues…",
+        "Bueno…",
+        "¿Cómo se dice?"
+      ],
+      "example_known": "那个……",
+      "example_target": "Este…",
+      "why": "'Este…' is literally 这个 used as a hesitation word, a perfect match."
+    },
+    {
+      "id": "bu_hao_yisi",
+      "target_forms": [
+        "Perdón.",
+        "Perdone.",
+        "Disculpe."
+      ],
+      "example_known": "不好意思，麻烦你……",
+      "example_target": "Perdone…",
+      "why": "One word does both the apology and the attention-getting job of 不好意思."
+    },
+    {
+      "id": "lianxi_cuowu",
+      "target_forms": [
+        "Perdón, quiero decir…",
+        "No, quiero decir…"
+      ],
+      "example_known": "不是，我的意思是……",
+      "example_target": "No, quiero decir…",
+      "why": "'Quiero decir' is a fixed repair frame for 我是说."
+    },
+    {
+      "id": "yao_want_order",
+      "target_forms": [
+        "… por favor.",
+        "¿Me da …?",
+        "Quiero …, por favor."
+      ],
+      "example_known": "来一个咖啡。",
+      "example_target": "Un café, por favor.",
+      "why": "Noun plus 'por favor' orders politely with no verb, while a bare 'quiero' sounds blunt."
+    },
+    {
+      "id": "zai_nali_where",
+      "target_forms": [
+        "¿Dónde está …?",
+        "¿Dónde está el baño?",
+        "¿Cómo voy a …?"
+      ],
+      "example_known": "洗手间在哪儿？",
+      "example_target": "¿Dónde está el baño?",
+      "why": "The question word moves to the front; 'está' is 在."
+    },
+    {
+      "id": "duoshao_qian_cost",
+      "target_forms": [
+        "¿Cuánto es?",
+        "¿Cuánto cuesta?",
+        "¿Cuánto cuesta esto?"
+      ],
+      "example_known": "这个多少钱？",
+      "example_target": "¿Cuánto cuesta esto?",
+      "why": "It is a fixed phrase like 多少钱, but it goes first instead of being tacked on."
+    },
+    {
+      "id": "keyi_ma_permission",
+      "target_forms": [
+        "¿Puedo …?",
+        "¿Se puede …?",
+        "¿Me puede …?"
+      ],
+      "example_known": "我可以进来吗？",
+      "example_target": "¿Puedo entrar?",
+      "why": "'¿Puedo + infinitive?' is 可以…吗, and rising intonation replaces 吗."
+    },
+    {
+      "id": "ma_ne_particle_questions",
+      "target_forms": [
+        "rising intonation ¿…?",
+        "¿Y …?",
+        "…, ¿no?"
+      ],
+      "example_known": "你是老师吗？",
+      "example_target": "¿Eres profesor?",
+      "why": "Saying the statement with a rising voice replaces 吗, and '¿Y…?' replaces 呢."
+    },
+    {
+      "id": "you_meiyou_have",
+      "target_forms": [
+        "¿Hay …?",
+        "¿Tiene …?",
+        "No hay.",
+        "Sí, hay."
+      ],
+      "example_known": "有咖啡吗？",
+      "example_target": "¿Hay café?",
+      "why": "'Hay' is invariant like 有, so availability needs no conjugation."
+    },
+    {
+      "id": "zenme_le_whats_up",
+      "target_forms": [
+        "¿Qué pasa?",
+        "¿Qué pasó?",
+        "¿Qué haces?"
+      ],
+      "example_known": "怎么了？",
+      "example_target": "¿Qué pasa?",
+      "why": "One fixed chunk covers 怎么了 and 什么事."
+    },
+    {
+      "id": "zhege_nage_pointing",
+      "target_forms": [
+        "esto",
+        "eso",
+        "Esto, por favor.",
+        "Quiero eso."
+      ],
+      "example_known": "要这个。",
+      "example_target": "Esto, por favor.",
+      "why": "Neuter 'esto/eso' avoids both gender agreement and classifiers."
+    },
+    {
+      "id": "bare_verb_no_tense",
+      "target_forms": [
+        "Voy a + infinitivo",
+        "Quiero + infinitivo",
+        "Tengo que + infinitivo"
+      ],
+      "example_known": "我要去超市。",
+      "example_target": "Voy a ir al supermercado.",
+      "why": "One conjugated helper plus an unchanging infinitive works like 要 + verb and sidesteps tense endings."
+    },
+    {
+      "id": "qing_ma_fan_politeness",
+      "target_forms": [
+        "Por favor, …",
+        "Perdone, …",
+        "Disculpe, …"
+      ],
+      "example_known": "麻烦你，请问……",
+      "example_target": "Disculpe, …",
+      "why": "'Disculpe' opens the request, and 'por favor' can trail at the end."
+    },
+    {
+      "id": "xie_xie_bu_yong_close",
+      "target_forms": [
+        "Gracias.",
+        "Vale.",
+        "De acuerdo.",
+        "No pasa nada.",
+        "Muy bien."
+      ],
+      "example_known": "好的，谢谢。",
+      "example_target": "Vale, gracias.",
+      "why": "'Vale' maps to 好的/行 as a one-word acknowledgement."
+    },
+    {
+      "id": "agree_dui_shi",
+      "target_forms": [
+        "Sí.",
+        "Sí, sí.",
+        "Claro.",
+        "Exacto.",
+        "Eso es."
+      ],
+      "example_known": "对对对！",
+      "example_target": "Sí, sí, claro.",
+      "why": "Repeated 'sí' does the same rapid back-channel agreement."
+    },
+    {
+      "id": "sentence_final_ba_tag",
+      "target_forms": [
+        "…, ¿no?",
+        "…, ¿verdad?"
+      ],
+      "example_known": "你是中国人吧？",
+      "example_target": "Eres chino, ¿no?",
+      "why": "A final '¿no?' sits exactly where 吧 sits, so the habit transfers intact."
+    },
+    {
+      "id": "exclamatory_reaction",
+      "target_forms": [
+        "¿En serio?",
+        "¡No me digas!",
+        "¡Vaya!",
+        "¡Dios mío!"
+      ],
+      "example_known": "真的假的？",
+      "example_target": "¿En serio?",
+      "why": "These are fixed chunks with no grammar to build."
+    },
+    {
+      "id": "evaluative_reaction_hao",
+      "target_forms": [
+        "¡Qué bien!",
+        "¡Genial!",
+        "¡Qué pena!",
+        "¡Qué mal!"
+      ],
+      "example_known": "太好了！",
+      "example_target": "¡Qué bien!",
+      "why": "'¡Qué + word!' is one productive frame for 好/太/真 reactions."
+    },
+    {
+      "id": "add_thought_erqie",
+      "target_forms": [
+        "Y además…",
+        "También…",
+        "Yo también.",
+        "Yo también lo creo."
+      ],
+      "example_known": "我也是。",
+      "example_target": "Yo también.",
+      "why": "'Yo también' is a fixed alignment chunk and needs no verb."
+    },
+    {
+      "id": "opinion_wo_juede",
+      "target_forms": [
+        "Creo que …",
+        "Para mí, …"
+      ],
+      "example_known": "我觉得很好。",
+      "example_target": "Creo que está bien.",
+      "why": "'Creo que' plus a clause mirrors 我觉得 directly, and 'para mí' avoids even that."
+    },
+    {
+      "id": "particle_softeners_a_ne",
+      "target_forms": [
+        "Pues …",
+        "¡Claro!",
+        "…, ¿eh?",
+        "warm intonation"
+      ],
+      "example_known": "当然啦！",
+      "example_target": "¡Pues claro!",
+      "why": "Spanish carries this warmth with 'pues' and intonation rather than final particles."
+    },
+    {
+      "id": "invite_reply_ni_ne",
+      "target_forms": [
+        "¿Y tú?",
+        "¿Y usted?",
+        "¿Qué te parece?"
+      ],
+      "example_known": "你呢？",
+      "example_target": "¿Y tú?",
+      "why": "'¿Y tú?' is 你呢 with the particle moved to the front as 'y'."
+    },
+    {
+      "id": "filler_nage_jiushi",
+      "target_forms": [
+        "Bueno…",
+        "Pues…",
+        "Y luego…",
+        "O sea…"
+      ],
+      "example_known": "然后……",
+      "example_target": "Y luego…",
+      "why": "'Y luego' chains narration like 然后, and 'o sea' works like 就是."
+    },
+    {
+      "id": "backchannel_en_ou",
+      "target_forms": [
+        "Ah.",
+        "Ya.",
+        "Vale.",
+        "Ah, ¿sí?",
+        "Ya veo."
+      ],
+      "example_known": "哦，这样啊。",
+      "example_target": "Ah, ya veo.",
+      "why": "Short interjections do the same listening work, so '嗯嗯' becomes 'ya, ya'."
+    },
+    {
+      "id": "polite_disagree_keshi",
+      "target_forms": [
+        "Pero…",
+        "Bueno, pero…",
+        "Depende.",
+        "No siempre."
+      ],
+      "example_known": "也不一定。",
+      "example_target": "Depende.",
+      "why": "'Depende' is a one-word soft hedge like 也不一定."
+    },
+    {
+      "id": "concede_ye_shi",
+      "target_forms": [
+        "Es verdad.",
+        "Tienes razón.",
+        "Eso también es verdad."
+      ],
+      "example_known": "说得也是。",
+      "example_target": "Es verdad.",
+      "why": "'Es verdad' is a fixed concession chunk."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "person_endings",
+      "label": "Verb person endings / pro-drop",
+      "weight": 5,
+      "cue": "\\b\\w+(amos|emos|imos|as|es|an|en)\\b",
+      "example": "Hablamos mañana.",
+      "why": "Chinese verbs never change, so the subject hidden in the ending is missed or not produced."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "Grammatical gender and agreement",
+      "weight": 4,
+      "cue": "\\b(el|la|los|las|un|una)\\b",
+      "example": "la casa blanca",
+      "why": "Chinese has no gender, so article and adjective agreement must be built from nothing."
+    },
+    {
+      "id": "ser_estar",
+      "label": "Ser vs estar",
+      "weight": 4,
+      "cue": "\\b(soy|eres|es|somos|son|estoy|estamos)\\b|\\best(á|ás|án)",
+      "example": "Es alto, pero está cansado.",
+      "why": "Both map to 是 (or to nothing), so the split is invisible to the learner."
+    },
+    {
+      "id": "preverbal_clitics",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "\\b(lo|la|los|las|le|les|me|te|nos)\\s+\\w+",
+      "example": "Lo quiero.",
+      "why": "Chinese objects follow the verb, so 'lo quiero' is misheard as having a subject 'lo'."
+    },
+    {
+      "id": "gustar_reversal",
+      "label": "Gustar construction",
+      "weight": 4,
+      "cue": "\\bgust(a|an)\\b",
+      "example": "Me gustan los gatos.",
+      "why": "我喜欢 has the liker as subject, so the reversed experiencer pattern gets mis-mapped."
+    },
+    {
+      "id": "tu_usted",
+      "label": "Tú vs usted",
+      "weight": 3,
+      "cue": "\\b(usted|ustedes)\\b",
+      "example": "¿Usted habla inglés?",
+      "why": "您 is optional, but usted changes the verb ending to third person and confuses who is meant."
+    },
+    {
+      "id": "preterite_imperfect",
+      "label": "Preterite vs imperfect",
+      "weight": 3,
+      "cue": "\\b\\w+(aba|abas|aban|ía|ías|ían)",
+      "example": "Comía cuando llamaste.",
+      "why": "了 and 过 don't divide the past this way, so both tenses blur into one."
+    },
+    {
+      "id": "postnominal_adjective",
+      "label": "Adjective after noun",
+      "weight": 2,
+      "cue": "\\b(el|la|un|una)\\s+\\w+\\s+(grande|pequeñ[oa]|bonit[oa]|nuev[oa]|blanc[oa]|roj[oa])\\b",
+      "example": "un coche nuevo",
+      "why": "Chinese modifiers precede the noun (新车), so the order flips."
+    },
+    {
+      "id": "plural_marking",
+      "label": "Obligatory plural -s",
+      "weight": 2,
+      "cue": "\\b(los|las|unos|unas)\\b",
+      "example": "los libros nuevos",
+      "why": "Chinese marks number only optionally, so plural -s is dropped on nouns and adjectives."
+    },
+    {
+      "id": "negative_concord",
+      "label": "Double negation",
+      "weight": 2,
+      "cue": "\\bno\\b.*\\b(nada|nadie|nunca)\\b",
+      "example": "No veo nada.",
+      "why": "'No … nada' looks like a double negative cancelling out."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "trill_rr",
+      "label": "Trilled rr",
+      "weight": 5,
+      "cue": "rr|^r|\\sr",
+      "example": "perro",
+      "why": "Mandarin has no trill, so it comes out as retroflex r or l."
+    },
+    {
+      "id": "tap_r",
+      "label": "Tap r between vowels",
+      "weight": 3,
+      "cue": "[aeiou]r[aeiou]",
+      "example": "pero",
+      "why": "It is replaced by Mandarin r [ɻ] or by l."
+    },
+    {
+      "id": "l_r_confusion",
+      "label": "l vs r",
+      "weight": 3,
+      "cue": "l[aeiou]r|r[aeiou]l",
+      "example": "claro",
+      "why": "The contrast is weak for many speakers, and southern speakers merge l/n/r."
+    },
+    {
+      "id": "onset_clusters",
+      "label": "Consonant + r/l clusters",
+      "weight": 4,
+      "cue": "[bpdtcgf][rl]",
+      "example": "tres",
+      "why": "Mandarin allows no clusters, so a vowel gets inserted (te-res)."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Word-final s, l, r, d, z",
+      "weight": 4,
+      "cue": "[slrdz]\\b",
+      "example": "español",
+      "why": "Mandarin syllables end only in n/ng, so final consonants are dropped or get an added vowel."
+    },
+    {
+      "id": "s_clusters",
+      "label": "s before consonant",
+      "weight": 3,
+      "cue": "s[bcdfgklmnpqt]",
+      "example": "estos",
+      "why": "The coda s plus a following onset gets broken up with an inserted vowel."
+    },
+    {
+      "id": "unaspirated_voiceless",
+      "label": "Unaspirated p/t/k vs b/d/g",
+      "weight": 3,
+      "cue": "\\b(p|t|ca|co|cu|qu)",
+      "example": "tomate",
+      "why": "Mandarin contrasts aspiration, not voicing, so Spanish p is heard as b and Spanish b is not voiced."
+    },
+    {
+      "id": "soft_bdg",
+      "label": "Spirantized b/d/g between vowels",
+      "weight": 2,
+      "cue": "[aeiou][bdgv][aeiou]",
+      "example": "nada",
+      "why": "Intervocalic d [ð] and b [β] have no Mandarin match and come out as hard stops."
+    },
+    {
+      "id": "stress_no_tones",
+      "label": "Lexical stress and rhythm",
+      "weight": 3,
+      "cue": "[áéíóú]",
+      "example": "teléfono",
+      "why": "Learners impose tones on each syllable instead of a single stressed syllable."
+    },
+    {
+      "id": "pure_e_o",
+      "label": "Pure e and o vowels",
+      "weight": 2,
+      "cue": "e|o",
+      "example": "leche",
+      "why": "Pinyin e [ɤ] and the diphthongized ou/ei distort Spanish pure vowels."
+    },
+    {
+      "id": "linking",
+      "label": "Linking across words",
+      "weight": 2,
+      "cue": "[nsl]\\s[aeiou]",
+      "example": "los amigos",
+      "why": "Mandarin separates syllables crisply, so the resyllabified 'lo-sa-mi-gos' is not produced."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 1,
+      "cue": "\\bno\\b",
+      "note": "'no' before the verb maps cleanly onto 不/没; only double negation adds load."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "¿",
+      "note": "There is no 吗 particle; rising intonation alone does the work, which feels incomplete at first."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "\\b(soy|eres|es|somos|son|estoy|estamos)\\b|\\best(á|ás|án)",
+      "note": "Spanish requires a verb before adjectives (unlike 很好) and splits ser/estar, both with person endings."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b\\w+(aste|iste|aron|ieron|aba|aban|ía|ían)|\\w+(é|ó)\\b",
+      "note": "了 is an aspect marker, while Spanish inflects past tense for person and also splits preterite from imperfect."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "\\bhay\\b",
+      "note": "'Hay' is an invariant 有 and is easily transferred."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\best(á|án|oy|ás|amos)|\\ben\\b",
+      "note": "在 splits into estar + en with person endings, and hay vs está (definite vs indefinite) adds a choice."
+    }
+  },
+  "version": "1cb3823e1f40",
+  "generated": {
+    "stage_key": "37faaf55ec9aa49e12844ed08cde010a42619fe954129c0e8564515a1ed5e04a",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

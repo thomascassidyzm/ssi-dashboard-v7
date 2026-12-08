@@ -1,0 +1,536 @@
+{
+  "course_code": "glg_for_eng",
+  "target_lang": "glg",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Non sei",
+        "Non o sei",
+        "Non estou seguro",
+        "Non estou segura",
+        "Nin idea"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Non sei.",
+      "why": "Galician puts 'non' in front of the verb and drops 'I', so this is just two short words."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Perdoa?",
+        "Como?",
+        "Non entendo",
+        "Non o collín"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Perdoa, non entendo.",
+      "why": "'Como?' does the job of 'pardon?/what?'. 'Non entendo' is the fixed repair line."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Podes repetir?",
+        "Podes repetilo, por favor?",
+        "Outra vez?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Podes repetir, por favor?",
+      "why": "'Podes' plus an infinitive covers 'could you…?' with no extra modal or auxiliary."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Máis amodo, por favor",
+        "Podes falar máis amodo?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Máis amodo, por favor.",
+      "why": "'Máis amodo' is a fixed chunk for 'slower' and needs no verb."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Estou aprendendo",
+        "Aínda estou aprendendo",
+        "Falo un pouco de galego",
+        "O meu galego non é moi bo"
+      ],
+      "example_known": "I'm still learning.",
+      "example_target": "Aínda estou aprendendo.",
+      "why": "'Estou' plus a gerund maps directly onto 'I'm …-ing'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Como se di…?",
+        "Como se chama isto?"
+      ],
+      "example_known": "How do you say 'bridge'?",
+      "example_target": "Como se di 'bridge'?",
+      "why": "One frame with impersonal 'se' replaces the whole family of English variants."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Sabes?",
+        "Entendes?",
+        "Non?",
+        "Vale?"
+      ],
+      "example_known": "It's near, you know?",
+      "example_target": "Está preto, sabes?",
+      "why": "A one-word tag goes at the end, the same as English 'you know?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "eh…",
+        "pois…",
+        "a ver…",
+        "bo…"
+      ],
+      "example_known": "Um… well… I think so.",
+      "example_target": "Eh… pois… creo que si.",
+      "why": "'Pois' and 'a ver' are the native turn-holders. English 'um' sounds foreign."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Que significa?",
+        "Que significa iso?",
+        "Que é iso?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Que significa iso?",
+      "why": "There is no 'does' auxiliary. The verb carries the question directly."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Quería…",
+        "Podes darme…?",
+        "… por favor"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Quería un café, por favor.",
+      "why": "The past form 'quería' is the standard polite 'I'd like', so no conditional is needed."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Onde está…?",
+        "Hai un… por aquí?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Onde está a estación?",
+      "why": "Location always takes 'está', and 'hai' covers 'is there'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Canto é?",
+        "Canto custa?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Canto é?",
+      "why": "Two words do the whole job."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Podo…?",
+        "Pódese…?",
+        "Importa se…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Podo sentar aquí?",
+      "why": "'Podo' plus an infinitive covers can, may and is-it-OK."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Que pasa?",
+        "Que está pasando?",
+        "Que tal?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Que pasa?",
+      "why": "'Que pasa?' covers both 'what's happening' and 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "por favor",
+        "grazas",
+        "moitas grazas",
+        "de nada",
+        "non pasa nada"
+      ],
+      "example_known": "Thanks a lot.",
+      "example_target": "Moitas grazas.",
+      "why": "These are fixed tokens. 'Non pasa nada' does the job of 'no worries'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Necesito…",
+        "Teño que…"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Teño que marchar.",
+      "why": "'Teño que' plus an infinitive mirrors 'I have to'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "A que hora…?",
+        "Cando…?",
+        "Canto tempo…?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "A que hora abre?",
+      "why": "Galician says 'at what hour' and needs no 'does'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Si",
+        "Claro",
+        "Exacto",
+        "Iso é",
+        "Vale"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Si, exacto.",
+      "why": "These are invariable words. Natives often echo the verb instead, but 'si/claro' is the low-load option."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Si",
+        "Xa",
+        "Ah, si?",
+        "Vale",
+        "Claro"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Ah, si?",
+      "why": "'Xa' is the native 'right / I see', and 'Ah, si?' does the job of 'oh really?'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Que ben!",
+        "Vaia!",
+        "Que pena!",
+        "En serio?",
+        "Ostras!"
+      ],
+      "example_known": "Oh no, what a shame!",
+      "example_target": "Vaia, que pena!",
+      "why": "'Que' plus an adjective or noun is one productive frame for all reactions."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "non?",
+        "verdade?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Fai frío, non?",
+      "why": "One invariable tag replaces every English auxiliary-plus-pronoun tag."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Creo que…",
+        "Coido que…",
+        "Para min…"
+      ],
+      "example_known": "I think it's fine.",
+      "example_target": "Creo que está ben.",
+      "why": "'Creo que' plus a clause matches 'I think' directly."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Eu tamén",
+        "Eu tampouco"
+      ],
+      "example_known": "Me neither.",
+      "example_target": "Eu tampouco.",
+      "why": "There are two fixed chunks, with no 'so do I' inversion."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "un pouco",
+        "un pouquiño",
+        "se cadra",
+        "quizais",
+        "máis ou menos"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "É un pouco caro.",
+      "why": "'Se cadra' is the native 'maybe', and the diminutive '-iño' softens further."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "E ti?",
+        "E vostede?",
+        "Que pensas ti?"
+      ],
+      "example_known": "And you?",
+      "example_target": "E ti?",
+      "why": "Two words hand the turn back. 'Vostede' is the polite version."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Non sei…",
+        "Si, pero…",
+        "Se cadra, pero…",
+        "Non moito"
+      ],
+      "example_known": "Yeah, but…",
+      "example_target": "Si, pero…",
+      "why": "The 'yes, but' and 'I don't know…' frames carry over directly."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "pois",
+        "entón",
+        "por certo",
+        "de feito",
+        "ah"
+      ],
+      "example_known": "By the way, where's Ana?",
+      "example_target": "Por certo, onde está Ana?",
+      "why": "'De feito' is the word for 'actually'. 'Actualmente' means 'currently'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "ser_estar",
+      "label": "two verbs for 'be'",
+      "weight": 5,
+      "cue": "(^|[^a-záéíóúñ])(é|son|está|están|estou|estás)([^a-záéíóúñ]|$)",
+      "example": "É alto pero está canso.",
+      "why": "English 'be' splits into ser (identity) and estar (state or location)."
+    },
+    {
+      "id": "article_contractions",
+      "label": "preposition+article fusions",
+      "weight": 4,
+      "cue": "\\b(no|na|nos|nas|do|da|dos|das|ao|coa|co|polo|pola|nun|nunha|dun|dunha)\\b",
+      "example": "Está na casa do meu irmán.",
+      "why": "Here 'no' means 'in the', not 'no', and 'da' means 'of the'. English speakers misparse these."
+    },
+    {
+      "id": "enclitic_pronouns",
+      "label": "pronouns glued to verbs",
+      "weight": 4,
+      "cue": "(ilo|alo|elo|ila|ala|ela|cho|cha|llo|lla|chelo)\\b",
+      "example": "Podes repetilo? Dígocho.",
+      "why": "Object pronouns fuse onto the verb, and '-r' drops before '-lo', so the words become unrecognisable."
+    },
+    {
+      "id": "pronoun_placement",
+      "label": "proclisis after non/que",
+      "weight": 3,
+      "cue": "\\bnon (o|a|os|as|me|te|lle|che|se)\\b",
+      "example": "Non o sei. / Seino.",
+      "why": "The pronoun jumps before the verb after negation and question words, which has no English model."
+    },
+    {
+      "id": "no_perfect_tense",
+      "label": "simple past covers 'have done'",
+      "weight": 3,
+      "cue": "(ín|ei|ou|ches|aron|eron|iron)\\b",
+      "example": "Xa comín.",
+      "why": "Galician has no 'have + participle', so 'comín' means both 'I ate' and 'I've eaten'."
+    },
+    {
+      "id": "double_negation",
+      "label": "negative concord",
+      "weight": 3,
+      "cue": "\\bnon\\b.*\\b(nada|ninguén|nunca|ningún|ningunha)\\b",
+      "example": "Non vin a ninguén.",
+      "why": "Two negatives make one negation, which English schooling marks as wrong."
+    },
+    {
+      "id": "dropped_subject",
+      "label": "no subject pronoun",
+      "weight": 2,
+      "cue": "^(teño|son|estou|vou|quero|podo|sei|falo)\\b",
+      "example": "Teño fame.",
+      "why": "The verb ending carries the person, so learners hunt for a missing 'I'."
+    },
+    {
+      "id": "ter_states",
+      "label": "'have' for bodily states",
+      "weight": 2,
+      "cue": "\\b(teño|tes|ten) (fame|sede|frío|sono|medo)\\b",
+      "example": "Teño frío.",
+      "why": "English says 'I am hungry' or 'I am cold', but Galician says 'I have'."
+    },
+    {
+      "id": "solidarity_dative",
+      "label": "'che' of involvement",
+      "weight": 2,
+      "cue": "\\w(che|vos)\\b",
+      "example": "Estache moi ben.",
+      "why": "An extra 'to you' pronoun adds friendliness, not meaning, and it puzzles literal parsing."
+    },
+    {
+      "id": "false_friends",
+      "label": "false friends",
+      "weight": 2,
+      "cue": "actualmente|libraría|constipad|realizar",
+      "example": "Actualmente vivo en Vigo.",
+      "why": "'Actualmente' means 'currently' and 'constipado' means 'a cold', so they get mis-mapped to English look-alikes."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "trilled_r",
+      "label": "trilled rr / initial r",
+      "weight": 4,
+      "cue": "rr|\\br",
+      "example": "carro, rúa",
+      "why": "English has no trill, and the tap/trill contrast (caro/carro) separates words."
+    },
+    {
+      "id": "x_sh",
+      "label": "x = 'sh'",
+      "weight": 3,
+      "cue": "x",
+      "example": "xente, xa",
+      "why": "English readers say /ks/ or /z/, but Galician x is the English 'sh' sound."
+    },
+    {
+      "id": "theta_z",
+      "label": "z and ce/ci as 'th'",
+      "weight": 3,
+      "cue": "z|c[ei]",
+      "example": "grazas",
+      "why": "English speakers voice it as /z/. In standard Galician it is a voiceless 'th' (or /s/ in western Galician)."
+    },
+    {
+      "id": "palatal_ll",
+      "label": "ll as 'lli'",
+      "weight": 3,
+      "cue": "ll",
+      "example": "lle, collín",
+      "why": "/ʎ/ is not an English sound. Learners say plain /l/ or 'y'."
+    },
+    {
+      "id": "velar_nh",
+      "label": "unha / velar n",
+      "weight": 3,
+      "cue": "nh|n\\b",
+      "example": "unha, non",
+      "why": "'nh' is /ŋ/ as in 'singer' with no h, and final -n is velar too. Learners read it as 'n-h'."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "no vowel gliding",
+      "weight": 2,
+      "cue": "[aeo]\\b",
+      "example": "non, que",
+      "why": "English glides 'o' into 'ou' and 'e' into 'ei'. Galician vowels stay steady."
+    },
+    {
+      "id": "open_close_vowels",
+      "label": "open vs closed e/o",
+      "weight": 2,
+      "cue": "[eéoó]",
+      "example": "óso / oso, pé",
+      "why": "Seven vowels where the spelling mostly does not mark the open/closed contrast."
+    },
+    {
+      "id": "falling_diphthongs",
+      "label": "ou / ei / oi",
+      "weight": 2,
+      "cue": "ou|ei|oi",
+      "example": "moito, sei, falou",
+      "why": "Learners flatten these into English vowels or split them into two syllables."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "unaspirated p t c",
+      "weight": 2,
+      "cue": "\\b[ptc][aeiouáéíóú]",
+      "example": "pan, tempo, casa",
+      "why": "English puffs air after initial p/t/k, which makes them sound foreign."
+    },
+    {
+      "id": "soft_bdg",
+      "label": "soft intervocalic b d g",
+      "weight": 2,
+      "cue": "[aeiou][bdg][aeiou]",
+      "example": "cada, auga",
+      "why": "Between vowels these sounds weaken to approximants. English speakers keep them hard stops."
+    },
+    {
+      "id": "silent_h",
+      "label": "silent h",
+      "weight": 1,
+      "cue": "\\bh",
+      "example": "hai, hora",
+      "why": "English speakers pronounce h, but in Galician it is silent."
+    },
+    {
+      "id": "written_stress",
+      "label": "stress and accent marks",
+      "weight": 2,
+      "cue": "[áéíóú]",
+      "example": "está, estación",
+      "why": "An accent mark moves the stress, and English speakers default to stressing the first syllable."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\bnon\\b",
+      "note": "'Non' goes before the verb with no 'do'-support. That is easy, but negative concord and the pronoun moving after 'non' add friction."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?",
+      "note": "Yes/no questions are formed by intonation alone, with no inversion or 'do', so they are easier than English."
+    },
+    "copula": {
+      "weight": 5,
+      "cue": "(^|[^a-záéíóúñ])(é|son|está|están|estou|estás|es)([^a-záéíóúñ]|$)",
+      "note": "The ser/estar split has no English counterpart and runs through every description."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(ín|ei|ou|ches|aron|eron|iron|aba|ía)\\b",
+      "note": "The preterite/imperfect split, irregular stems, and no 'have done' form."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "\\bhai\\b",
+      "note": "'Hai' is one invariable word for 'there is/are'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "onde|(^|[^a-záéíóúñ])(está|están)([^a-záéíóúñ]|$)|\\b(no|na|nos|nas)\\b",
+      "note": "Location requires 'estar', even for fixed places, plus the 'en+article' contractions no/na."
+    }
+  },
+  "version": "b0b2a82690f9",
+  "generated": {
+    "stage_key": "1c6630d5ae17b9825efdf42f384cd761f32292853352864b50cdc72dea67adfb",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

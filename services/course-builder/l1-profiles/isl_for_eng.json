@@ -1,0 +1,525 @@
+{
+  "course_code": "isl_for_eng",
+  "target_lang": "isl",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Ég veit það ekki",
+        "Veit ekki",
+        "Ég er ekki viss"
+      ],
+      "example_known": "I don't know, sorry.",
+      "example_target": "Ég veit það ekki, fyrirgefðu.",
+      "why": "'Ég veit það ekki' is the fixed everyday chunk, and 'veit ekki' is the shrug version; learn both whole."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Ha?",
+        "Fyrirgefðu?",
+        "Ég skil ekki"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Fyrirgefðu? Ég skil ekki.",
+      "why": "'Ha?' is short and normal in Icelandic, and 'Ég skil ekki' needs no object."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Aftur?",
+        "Geturðu sagt þetta aftur?",
+        "Einu sinni enn?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Geturðu sagt þetta aftur?",
+      "why": "'Aftur?' alone does the job, and 'Geturðu…?' is a reusable frame for any request."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Hægar, takk",
+        "Geturðu talað hægar?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Hægar, takk.",
+      "why": "Icelandic puts 'takk' after a bare request, so 'Hægar, takk' copies English 'slower, please'."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Ég er að læra íslensku",
+        "Ég tala bara smá íslensku"
+      ],
+      "example_known": "I'm still learning, I only speak a little Icelandic.",
+      "example_target": "Ég er enn að læra, ég tala bara smá íslensku.",
+      "why": "'Ég er að + verb' maps directly onto English 'I'm …-ing', and Icelanders often switch to English unless warned."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Hvernig segir maður …?",
+        "Hvað heitir þetta?",
+        "Hvað er … á íslensku?"
+      ],
+      "example_known": "How do you say 'spoon'?",
+      "example_target": "Hvernig segir maður 'spoon'?",
+      "why": "'Hvernig segir maður' uses the generic 'maður', just like English generic 'you'."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Skilurðu?",
+        "Skilurðu hvað ég meina?",
+        "Er þetta rétt?"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "Skilurðu hvað ég meina?",
+      "why": "One verb, 'skilja', covers both 'understand' and 'get it', and the -rðu ending fuses 'you' onto it."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "sko",
+        "hérna",
+        "bara",
+        "þú veist",
+        "nú"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Sko… hérna… ég meina…",
+      "why": "'Sko' and 'hérna' are the native turn-holders, and they sound far more natural than 'um'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Hvað þýðir það?",
+        "Hvað þýðir …?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Hvað þýðir það?",
+      "why": "It is a one-chunk question with no 'does' support."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Ég ætla að fá …",
+        "Má ég fá …?",
+        "Gæti ég fengið …?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Ég ætla að fá kaffi, takk.",
+      "why": "'Ég ætla að fá' is how people actually order and avoids subjunctive forms; the noun after 'fá' stays accusative, which is usually the dictionary form."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Hvar er …?",
+        "Er … hérna nálægt?"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "Hvar er klósettið?",
+      "why": "Word order matches English, but the 'the' is a suffix on the noun."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Hvað kostar þetta?",
+        "Hvað kostar …?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Hvað kostar þetta?",
+      "why": "Icelandic asks 'what costs this', with one verb and no 'much'."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Má ég …?",
+        "Er í lagi að …?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Má ég sitja hér?",
+      "why": "'Má ég' plus a bare infinitive is the single all-purpose permission frame."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Hvað er að gerast?",
+        "Hvað er í gangi?",
+        "Hvað segirðu?"
+      ],
+      "example_known": "What's up?",
+      "example_target": "Hvað segirðu?",
+      "why": "As a greeting, 'what's up' is 'what do you say', while 'Hvað er í gangi?' asks about an actual situation."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "takk",
+        "takk fyrir",
+        "takk kærlega",
+        "ekkert mál",
+        "gjörðu svo vel"
+      ],
+      "example_known": "Thanks a lot! — No worries.",
+      "example_target": "Takk kærlega! — Ekkert mál.",
+      "why": "Icelandic has no everyday 'please' word, so 'takk' after the request covers it; 'gjörðu svo vel' means 'here you go'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Ég þarf að …",
+        "Ég þarf …",
+        "Ég verð að …"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Ég þarf að fara.",
+      "why": "'Þarf að + verb' covers 'need to', 'have to' and 'got to' with one frame."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Hvenær …?",
+        "Klukkan hvað …?",
+        "Hvað tekur það langan tíma?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "Klukkan hvað opnar það?",
+      "why": "'Klukkan hvað' literally means 'clock what' and is fixed, with no 'does' support."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "já",
+        "jú",
+        "einmitt",
+        "alveg",
+        "akkúrat"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Já, einmitt.",
+      "why": "'Einmitt' is the go-to 'exactly', and 'jú' replaces 'já' when contradicting a negative question."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "já",
+        "jahá",
+        "einmitt",
+        "nú?",
+        "ég skil"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "Nú? Ég skil.",
+      "why": "'Nú?' is the Icelandic 'oh really?', and Icelanders also say 'já' on an in-breath as a backchannel."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Vá!",
+        "Æ nei!",
+        "Flott!",
+        "Frábært!",
+        "Í alvöru?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Vá, frábært!",
+      "why": "These are short invariant exclamations, and 'Æ' is the native 'oh no' sound."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "er það ekki?",
+        "ekki satt?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Það er kalt, er það ekki?",
+      "why": "One invariant tag does the job, so there is no need to match verb and pronoun as in English."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Ég held að …",
+        "Mér finnst …",
+        "Að mínu mati"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Mér finnst það gott.",
+      "why": "'Mér finnst' is used for opinions and tastes and is memorized whole, even though 'mér' is dative; 'ég held að' is used for beliefs about facts."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Ég líka",
+        "Ég ekki heldur",
+        "Mér líka"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Ég líka. / Ég ekki heldur.",
+      "why": "These map word-for-word onto English; use 'mér líka' after a 'mér finnst' statement."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "svolítið",
+        "frekar",
+        "kannski",
+        "bara",
+        "eiginlega"
+      ],
+      "example_known": "It's a bit expensive, maybe.",
+      "example_target": "Það er svolítið dýrt, kannski.",
+      "why": "These are adverbs that slot in where English puts its hedges and never inflect."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "En þú?",
+        "Hvað með þig?",
+        "Hvað finnst þér?"
+      ],
+      "example_known": "And you?",
+      "example_target": "En þú?",
+      "why": "'En þú?' is the shortest turn-passer, while 'Hvað finnst þér?' asks for an opinion."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Ekki beint",
+        "Ekki alveg",
+        "Já, en …",
+        "Ég veit það ekki…"
+      ],
+      "example_known": "Yeah, but… not really.",
+      "example_target": "Já, en… ekki beint.",
+      "why": "'Ekki' plus an adverb softens a disagreement without any new structure."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "jæja",
+        "sko",
+        "annars",
+        "reyndar",
+        "heyrðu",
+        "nú"
+      ],
+      "example_known": "Anyway, by the way, actually…",
+      "example_target": "Jæja, heyrðu, reyndar…",
+      "why": "'Jæja' shifts or closes a topic, 'heyrðu' opens a new one, and 'reyndar' means 'actually'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "suffixed_article",
+      "label": "Definite article as suffix",
+      "weight": 4,
+      "cue": "(inn|in|ið|num|nni|nu|ins|nar|unum|anna)$",
+      "example": "hesturinn",
+      "why": "'The' is glued to the end of the noun, so English speakers miss definiteness or fail to recognise the word."
+    },
+    {
+      "id": "case_endings",
+      "label": "Four-case noun inflection",
+      "weight": 5,
+      "cue": "(i|ar|um|a|ur)(\\s|$)",
+      "example": "á Íslandi / til Íslands",
+      "why": "The same noun changes form with prepositions and verbs, so learners fail to recognise known words."
+    },
+    {
+      "id": "dative_subject",
+      "label": "Dative/accusative experiencer subjects",
+      "weight": 4,
+      "cue": "(^|\\s)(mér|þér|honum|henni|okkur|mig|þig) (finnst|er kalt|er heitt|langar|vantar|líkar)",
+      "example": "Mér er kalt",
+      "why": "English 'I am cold' becomes 'to-me is cold', so learners say 'ég er kaldur' wrongly."
+    },
+    {
+      "id": "v2_order",
+      "label": "Verb-second inversion",
+      "weight": 3,
+      "cue": "^(í dag|á morgun|núna|svo|þá|hér) \\S+ (ég|þú|hann|hún|við|þeir)",
+      "example": "Í dag fer ég heim",
+      "why": "After a fronted adverb the verb jumps before the subject, which English speakers resist."
+    },
+    {
+      "id": "ja_ju",
+      "label": "Jú vs já",
+      "weight": 2,
+      "cue": "(^|\\s)jú(\\s|,|!|$)",
+      "example": "Talarðu ekki ensku? — Jú!",
+      "why": "'Jú' contradicts a negative question; using 'já' there sounds like agreement with the negative."
+    },
+    {
+      "id": "gendered_numbers",
+      "label": "Numbers 1–4 inflect for gender",
+      "weight": 3,
+      "cue": "(^|\\s)(einn|ein|eitt|tveir|tvær|tvö|þrír|þrjár|þrjú|fjórir|fjórar|fjögur)(\\s|$)",
+      "example": "tvö kaffi, tveir bjórar",
+      "why": "English has one 'two', but Icelandic counting depends on the gender of the noun."
+    },
+    {
+      "id": "gendered_it",
+      "label": "Hann/hún for objects",
+      "weight": 2,
+      "cue": "(^|\\s)(hann|hún) er",
+      "example": "Bíllinn? Hann er bilaður.",
+      "why": "Things are 'he' or 'she' by grammatical gender, so learners think a person is meant."
+    },
+    {
+      "id": "middle_voice",
+      "label": "-st middle verbs",
+      "weight": 3,
+      "cue": "st(\\s|$)",
+      "example": "Mér finnst / við sjáumst",
+      "why": "The -st ending changes meaning (reciprocal, passive, idiomatic), and learners read it as an unknown verb."
+    },
+    {
+      "id": "progressive_vera_ad",
+      "label": "Vera að + infinitive",
+      "weight": 2,
+      "cue": "(er|ert|eru|var|erum) að \\S+",
+      "example": "Ég er að borða",
+      "why": "'Að' marks the infinitive, but here it creates a progressive, unlike English 'to'."
+    },
+    {
+      "id": "etla_future",
+      "label": "Ætla að as future",
+      "weight": 2,
+      "cue": "(ætla|ætlar|ætlum|ætlið|ætla) að",
+      "example": "Ég ætla að fara á morgun",
+      "why": "Icelandic has no 'will' auxiliary for everyday futures, so learners hunt for one or use the present tense."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "preaspiration",
+      "label": "Pre-aspirated pp/tt/kk",
+      "weight": 4,
+      "cue": "(pp|tt|kk)",
+      "example": "takk",
+      "why": "An [h] comes before the stop ('tahk'), the reverse of English aspiration."
+    },
+    {
+      "id": "ll_tl",
+      "label": "ll as [tl]",
+      "weight": 5,
+      "cue": "ll",
+      "example": "allt, Eyjafjallajökull",
+      "why": "'ll' is a stop plus a voiceless l, unlike anything spelt or heard in English."
+    },
+    {
+      "id": "nn_tn",
+      "label": "nn after long vowel as [tn]",
+      "weight": 4,
+      "cue": "(á|é|í|ó|ú|ý|ei|ey|au)nn",
+      "example": "steinn",
+      "why": "A hidden [t] appears, so spelling misleads English readers."
+    },
+    {
+      "id": "thorn_eth",
+      "label": "Þ and ð",
+      "weight": 2,
+      "cue": "[þð]",
+      "example": "það, góðan daginn",
+      "why": "The sounds exist in English as 'th', but the letters are unfamiliar, and ð is never word-initial."
+    },
+    {
+      "id": "voiceless_sonorants",
+      "label": "Voiceless hl/hr/hn",
+      "weight": 4,
+      "cue": "(^|\\s)h[lrnj]",
+      "example": "hlaupa, hrafn",
+      "why": "Voiceless l, r and n do not exist in English, so learners insert a vowel or drop the h."
+    },
+    {
+      "id": "hv_kv",
+      "label": "hv pronounced [kv]",
+      "weight": 2,
+      "cue": "(^|\\s)hv",
+      "example": "hvar, hvað",
+      "why": "English readers say 'wh' or 'h-v' instead of 'kv' in all the question words."
+    },
+    {
+      "id": "vowel_letters",
+      "label": "Accented vowels are diphthongs",
+      "weight": 3,
+      "cue": "(á|ó|æ|au|ei|ey)",
+      "example": "sól, ást, æ",
+      "why": "á, ó, æ and au are diphthongs ([au], [ou], [ai], [øy]), not long versions of a, o or e."
+    },
+    {
+      "id": "unaspirated_bdg",
+      "label": "b/d/g are unaspirated voiceless",
+      "weight": 3,
+      "cue": "(^|\\s)[bdg]",
+      "example": "bara vs para",
+      "why": "English speakers voice b/d/g, while Icelandic distinguishes them from p/t/k by aspiration only."
+    },
+    {
+      "id": "rolled_r",
+      "label": "Trilled/tapped r",
+      "weight": 3,
+      "cue": "r",
+      "example": "rétt, Reykjavík",
+      "why": "Icelandic r is trilled or tapped, never the English approximant, and it is often voiceless before stops."
+    },
+    {
+      "id": "first_syllable_stress",
+      "label": "Fixed initial stress",
+      "weight": 2,
+      "cue": "[a-záéíóúýþæöð]{8,}",
+      "example": "Reykjavík, Akureyri",
+      "why": "Long compounds always take stress on the first syllable, but English speakers stress the middle."
+    },
+    {
+      "id": "fn_fl_pn",
+      "label": "fn/fl as [pn]/[pl]",
+      "weight": 3,
+      "cue": "f[nl]",
+      "example": "nafn, Keflavík",
+      "why": "An f before n or l becomes a p-sound, which spelling hides."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)ekki(\\s|$|\\?|\\.)",
+      "note": "'Ekki' goes after the finite verb with no do-support ('Ég tala ekki'), which is easy once the verb-second habit is set."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "^\\S+(rðu|ðu|tu|du)\\s.*\\?$|^\\S+ (þú|hann|hún|við|þið|þeir|það)\\s.*\\?$",
+      "note": "Yes/no questions use simple verb–subject inversion with no 'do', and 'þú' fuses to -ðu ('Talarðu ensku?')."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "(^|\\s)(er|ert|erum|eruð|eru|var|varst|vorum|voruð|voru)(\\s|$)",
+      "note": "The forms of 'vera' parallel English 'be' closely, but adjective complements agree in gender and number."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(aði|uðu|aðir|ði|di|ti)(\\s|$)|(^|\\s)(var|fór|kom|sá|fékk|tók|gaf)(\\s|$)",
+      "note": "Common verbs are strong with vowel changes (fara→fór), and weak verbs have several endings, which is a large inventory to learn."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "(^|\\s)það (er|eru|var|voru)(\\s|$)|(^|\\s)er til(\\s|$)",
+      "note": "'Það er/eru' works like 'there is/are', but 'er til' (exists) and 'fá' (be available) also cover it, and the verb agrees with the noun."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "(^|\\s)(í|á|hjá|við|heima|hérna|þarna)(\\s|$)",
+      "note": "The choice between í and á is idiomatic (á Íslandi, í Reykjavík), and location takes the dative while motion takes the accusative."
+    }
+  },
+  "version": "c3d1487a78d8",
+  "generated": {
+    "stage_key": "b32a35e94f4d68a0f0efcb1e131fdd2309e7cde88865af39fbcec1d67d2777c2",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

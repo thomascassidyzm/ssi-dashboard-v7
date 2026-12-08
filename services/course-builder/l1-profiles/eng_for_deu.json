@@ -1,0 +1,571 @@
+{
+  "course_code": "eng_for_deu",
+  "target_lang": "eng",
+  "known_lang": "deu",
+  "known_profile_version": "b9ec9c463887",
+  "pragmatic_map": [
+    {
+      "id": "wie_bitte_not_understanding",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "I don't understand."
+      ],
+      "example_known": "Wie bitte? Ich verstehe nicht.",
+      "example_target": "Sorry? I don't understand.",
+      "why": "A rising 'Sorry?' does the job of 'Wie bitte?'; a bare 'What?' sounds rude in English."
+    },
+    {
+      "id": "ask_repeat",
+      "target_forms": [
+        "Again, please.",
+        "Can you say that again?"
+      ],
+      "example_known": "Können Sie das wiederholen?",
+      "example_target": "Can you say that again?",
+      "why": "'Say that again' is shorter and more natural than 'repeat'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Slowly, please.",
+        "More slowly, please.",
+        "Can you speak more slowly?"
+      ],
+      "example_known": "Langsamer, bitte.",
+      "example_target": "More slowly, please.",
+      "why": "This maps directly onto 'Langsamer, bitte'; the learner adds only 'more'."
+    },
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "I don't know.",
+        "No idea."
+      ],
+      "example_known": "Keine Ahnung.",
+      "example_target": "No idea.",
+      "why": "'No idea' mirrors 'Keine Ahnung' exactly, and 'I don't know' is one fixed chunk."
+    },
+    {
+      "id": "saying_learning",
+      "target_forms": [
+        "I'm still learning.",
+        "My English isn't very good.",
+        "I'm a beginner."
+      ],
+      "example_known": "Ich lerne noch.",
+      "example_target": "I'm still learning.",
+      "why": "English needs the -ing form for 'lerne noch', so it is taught as one chunk."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "How do you say ...?",
+        "What's the word for ...?",
+        "the thing"
+      ],
+      "example_known": "Wie sagt man 'Schlüssel'?",
+      "example_target": "How do you say 'Schlüssel'?",
+      "why": "'Wie sagt man' becomes 'How do you say', which needs do-support; 'thing' replaces 'Dings'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "um",
+        "er",
+        "well",
+        "like",
+        "you know"
+      ],
+      "example_known": "Also, äh, ich weiß nicht.",
+      "example_target": "Well, um, I don't know.",
+      "why": "'Well' fills the slot of 'also'; English 'also' means 'auch' and should be avoided as a filler."
+    },
+    {
+      "id": "check_understood",
+      "target_forms": [
+        "You know?",
+        "OK?",
+        "Do you understand?"
+      ],
+      "example_known": "Verstehst du?",
+      "example_target": "You know?",
+      "why": "English has no 'ne'; 'OK?' or 'you know?' at the end does the same job."
+    },
+    {
+      "id": "ack_understanding",
+      "target_forms": [
+        "Oh, I see.",
+        "Ah, OK.",
+        "Got it."
+      ],
+      "example_known": "Ach so!",
+      "example_target": "Oh, I see!",
+      "why": "'Oh, I see' is the fixed English equivalent of 'Ach so'."
+    },
+    {
+      "id": "ask_meaning",
+      "target_forms": [
+        "What does ... mean?",
+        "What's ...?"
+      ],
+      "example_known": "Was bedeutet 'Wellies'?",
+      "example_target": "What does 'wellies' mean?",
+      "why": "Do-support plus 'mean' at the end; 'What is ...?' is the easy fallback."
+    },
+    {
+      "id": "wanting_ordering",
+      "target_forms": [
+        "I'd like ...",
+        "Can I have ...?",
+        "... please."
+      ],
+      "example_known": "Ich hätte gern einen Kaffee.",
+      "example_target": "I'd like a coffee, please.",
+      "why": "'I'd like' fits 'hätte gern'; 'I will' must never stand in for 'ich will'."
+    },
+    {
+      "id": "can_i_permission",
+      "target_forms": [
+        "Can I ...?",
+        "Is that OK?"
+      ],
+      "example_known": "Kann ich hier sitzen?",
+      "example_target": "Can I sit here?",
+      "why": "The structure is identical to German, and 'Can I' covers both 'kann' and 'darf'."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Where is ...?",
+        "Where's ...?",
+        "Is there a ... near here?"
+      ],
+      "example_known": "Wo ist hier eine Apotheke?",
+      "example_target": "Is there a pharmacy near here?",
+      "why": "'Wo ist hier eine...' becomes 'Is there a ... near here?'; learners must not say 'where is here'."
+    },
+    {
+      "id": "asking_price",
+      "target_forms": [
+        "How much is it?",
+        "How much is ...?",
+        "Can I pay, please?",
+        "The bill, please."
+      ],
+      "example_known": "Was kostet das?",
+      "example_target": "How much is it?",
+      "why": "'How much is it' avoids do-support; 'Was' must not be rendered as 'What costs'."
+    },
+    {
+      "id": "whats_going_on",
+      "target_forms": [
+        "What's wrong?",
+        "What's happening?",
+        "What's that?"
+      ],
+      "example_known": "Was ist los?",
+      "example_target": "What's wrong?",
+      "why": "'Was ist los' cannot be translated literally; 'What's wrong / What's up' are chunks."
+    },
+    {
+      "id": "need_must",
+      "target_forms": [
+        "I need ...",
+        "I have to ...",
+        "I need the toilet.",
+        "I don't have to ..."
+      ],
+      "example_known": "Ich muss nicht gehen.",
+      "example_target": "I don't have to go.",
+      "why": "'Muss nicht' is 'don't have to'; 'must not' means 'darf nicht'."
+    },
+    {
+      "id": "bitte_danke",
+      "target_forms": [
+        "please",
+        "thank you",
+        "thanks",
+        "here you are",
+        "you're welcome"
+      ],
+      "example_known": "Bitte schön. — Danke. — Bitte.",
+      "example_target": "Here you are. — Thanks. — You're welcome.",
+      "why": "'Bitte' splits into three English forms by job, and each job needs its own form."
+    },
+    {
+      "id": "softener_mal",
+      "target_forms": [
+        "Can you ...?",
+        "just",
+        "Could you ...?"
+      ],
+      "example_known": "Kannst du mal die Tür zumachen?",
+      "example_target": "Can you close the door?",
+      "why": "English softens through a question frame rather than particles; 'mal' is simply dropped."
+    },
+    {
+      "id": "wait_moment",
+      "target_forms": [
+        "Wait a moment.",
+        "One moment, please.",
+        "Just a second."
+      ],
+      "example_known": "Einen Moment, bitte.",
+      "example_target": "One moment, please.",
+      "why": "This is a near-literal match and needs no new grammar."
+    },
+    {
+      "id": "getting_attention_help",
+      "target_forms": [
+        "Excuse me,",
+        "Sorry,",
+        "Can you help me?"
+      ],
+      "example_known": "Entschuldigung, können Sie mir helfen?",
+      "example_target": "Excuse me, can you help me?",
+      "why": "'Excuse me' opens and 'sorry' apologises; German uses 'Entschuldigung' for both."
+    },
+    {
+      "id": "asking_time",
+      "target_forms": [
+        "When ...?",
+        "What time is it?",
+        "What time ...?",
+        "How long ...?"
+      ],
+      "example_known": "Um wie viel Uhr fährt der Zug?",
+      "example_target": "What time does the train leave?",
+      "why": "'What time' replaces 'wie spät / um wie viel Uhr'; 'wann' is 'when', not 'when'='wenn'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Yes.",
+        "Exactly.",
+        "That's right.",
+        "Sure."
+      ],
+      "example_known": "Genau, stimmt.",
+      "example_target": "Exactly, that's right.",
+      "why": "'That's right' does the work of 'stimmt' as a single chunk."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Mhm.",
+        "Yeah.",
+        "Oh really?",
+        "OK."
+      ],
+      "example_known": "Ach ja?",
+      "example_target": "Oh really?",
+      "why": "'Oh really?' covers 'Ach ja?'; 'Mhm' and 'OK' transfer unchanged."
+    },
+    {
+      "id": "tag_ne_oder",
+      "target_forms": [
+        "..., right?",
+        "..., yeah?"
+      ],
+      "example_known": "Du kommst morgen, oder?",
+      "example_target": "You're coming tomorrow, right?",
+      "why": "'Right?' is invariant and avoids English tag questions like 'aren't you'."
+    },
+    {
+      "id": "positive_reaction",
+      "target_forms": [
+        "Great!",
+        "Cool!",
+        "Nice!",
+        "Not bad."
+      ],
+      "example_known": "Super! Nicht schlecht.",
+      "example_target": "Great! Not bad.",
+      "why": "'Super' sounds dated in English; 'Great' is the safe equivalent."
+    },
+    {
+      "id": "surprise_reaction",
+      "target_forms": [
+        "Really?",
+        "Seriously?",
+        "Wow!",
+        "What?!"
+      ],
+      "example_known": "Echt? Krass!",
+      "example_target": "Really? Wow!",
+      "why": "'Really?' maps onto both 'Echt' and 'Wirklich'."
+    },
+    {
+      "id": "sympathy_disappointment",
+      "target_forms": [
+        "What a shame.",
+        "Oh no!",
+        "Damn!",
+        "I'm sorry."
+      ],
+      "example_known": "Schade. Tut mir leid.",
+      "example_target": "What a shame. I'm sorry.",
+      "why": "'What a shame' is the chunk for 'Schade'; 'I'm sorry' expresses sympathy as well as apology."
+    },
+    {
+      "id": "disagreeing_doch",
+      "target_forms": [
+        "No.",
+        "Yes, I do! / Yes, it is!",
+        "Well ...",
+        "Not really."
+      ],
+      "example_known": "Du magst das nicht. — Doch!",
+      "example_target": "You don't like it. — Yes, I do!",
+      "why": "English has no 'doch'; a stressed 'yes' plus an echoed auxiliary contradicts a negative."
+    },
+    {
+      "id": "giving_opinion",
+      "target_forms": [
+        "I think ...",
+        "In my opinion ..."
+      ],
+      "example_known": "Ich finde, das ist zu teuer.",
+      "example_target": "I think it's too expensive.",
+      "why": "'I think' covers finde, glaube and denke; 'I find' sounds odd for opinions."
+    },
+    {
+      "id": "adding_thought",
+      "target_forms": [
+        "And ...",
+        "By the way ...",
+        "Also ..."
+      ],
+      "example_known": "Übrigens, ich komme morgen.",
+      "example_target": "By the way, I'm coming tomorrow.",
+      "why": "'By the way' fits 'übrigens'; English 'also' means 'außerdem', not 'also'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "And you?",
+        "What about you?",
+        "What do you think?"
+      ],
+      "example_known": "Und du? Was meinst du?",
+      "example_target": "And you? What do you think?",
+      "why": "'And you' covers both du and Sie; 'What do you think' is one chunk."
+    },
+    {
+      "id": "hedging_particles",
+      "target_forms": [
+        "actually",
+        "kind of",
+        "just",
+        "really"
+      ],
+      "example_known": "Das ist eigentlich ganz gut.",
+      "example_target": "It's actually quite good.",
+      "why": "'Actually' fits 'eigentlich'; most other particles are simply dropped."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "do_support",
+      "label": "do/does/did auxiliaries",
+      "weight": 4,
+      "cue": "\\b(do|does|did|don't|doesn't|didn't)\\b",
+      "example": "Do you like it?",
+      "why": "German inverts the main verb, so 'Like you it?' comes out."
+    },
+    {
+      "id": "progressive_aspect",
+      "label": "be + -ing present",
+      "weight": 3,
+      "cue": "\\b(am|is|are|'m|'re|'s) \\w+ing\\b",
+      "example": "I'm working now.",
+      "why": "German has no progressive, so learners say 'I work now'."
+    },
+    {
+      "id": "present_perfect_vs_past",
+      "label": "perfect vs simple past",
+      "weight": 4,
+      "cue": "\\b(have|has|'ve) \\w+(ed|en)\\b",
+      "example": "I saw him yesterday.",
+      "why": "The German Perfekt maps onto 'I have seen him yesterday'."
+    },
+    {
+      "id": "since_for_seit",
+      "label": "seit + present",
+      "weight": 3,
+      "cue": "\\b(since|for)\\b",
+      "example": "I've lived here for two years.",
+      "why": "'Ich wohne seit' gets transferred as 'I live here since'."
+    },
+    {
+      "id": "must_not_false_friend",
+      "label": "must not ≠ muss nicht",
+      "weight": 4,
+      "cue": "\\b(mustn't|must not|don't have to)\\b",
+      "example": "You don't have to pay.",
+      "why": "'Must not' means a prohibition, but German speakers read it as 'no need'."
+    },
+    {
+      "id": "will_false_friend",
+      "label": "will ≠ wollen",
+      "weight": 4,
+      "cue": "\\b(will|'ll|want)\\b",
+      "example": "I want a coffee.",
+      "why": "'Ich will' slips into 'I will', which signals the future."
+    },
+    {
+      "id": "become_false_friend",
+      "label": "become ≠ bekommen",
+      "weight": 3,
+      "cue": "\\b(become|get|got)\\b",
+      "example": "I get a lot of emails.",
+      "why": "'Bekommen' is wrongly mapped onto 'become'."
+    },
+    {
+      "id": "actually_false_friend",
+      "label": "actual/eventually",
+      "weight": 2,
+      "cue": "\\b(actually|actual|eventually|currently)\\b",
+      "example": "It's currently closed.",
+      "why": "'Aktuell' and 'eventuell' get mapped onto the wrong English words."
+    },
+    {
+      "id": "where_who_wo_wer",
+      "label": "where/who vs wo/wer",
+      "weight": 3,
+      "cue": "\\b(where|who|when)\\b",
+      "example": "Who is that?",
+      "why": "Wer, wo and wenn look like 'where', 'who' and 'when' but mean different things."
+    },
+    {
+      "id": "svo_word_order",
+      "label": "fixed SVO, no V2",
+      "weight": 3,
+      "cue": "^(today|yesterday|tomorrow|then|now)\\b",
+      "example": "Today I am working.",
+      "why": "V2 transfer produces 'Today am I working'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "th_sounds",
+      "label": "th /θ ð/",
+      "weight": 4,
+      "cue": "th",
+      "example": "I think this is the thing.",
+      "why": "German has no dental fricative, so it comes out as s, z or d."
+    },
+    {
+      "id": "w_vs_v",
+      "label": "w vs v",
+      "weight": 4,
+      "cue": "\\bw|v",
+      "example": "We have a van.",
+      "why": "German 'w' is /v/, so 'we' is pronounced 've'."
+    },
+    {
+      "id": "final_devoicing",
+      "label": "voiced final consonants",
+      "weight": 3,
+      "cue": "[bdgvz]\\b",
+      "example": "bad dog, his",
+      "why": "German Auslautverhärtung makes 'bad' sound like 'bat'."
+    },
+    {
+      "id": "ae_vs_e",
+      "label": "/æ/ vs /e/",
+      "weight": 3,
+      "cue": "\\b\\w*a[^aeiouy\\s]\\b",
+      "example": "bad bed, man men",
+      "why": "German has no /æ/, so the vowel pairs merge."
+    },
+    {
+      "id": "initial_s_voicing",
+      "label": "initial voiceless s",
+      "weight": 2,
+      "cue": "\\bs[aeiou]",
+      "example": "See you soon.",
+      "why": "German pre-vocalic s is /z/, giving 'zee you zoon'."
+    },
+    {
+      "id": "english_r",
+      "label": "approximant r",
+      "weight": 2,
+      "cue": "r",
+      "example": "Really right.",
+      "why": "The uvular German r carries over."
+    },
+    {
+      "id": "weak_forms_schwa",
+      "label": "weak forms & reduction",
+      "weight": 3,
+      "cue": "\\b(to|of|and|can|a|the|for)\\b",
+      "example": "a cup of tea",
+      "why": "German speakers give function words full vowels and flatten the stress-timing."
+    },
+    {
+      "id": "dark_l",
+      "label": "dark l",
+      "weight": 1,
+      "cue": "l\\b|l[^aeiouy]",
+      "example": "feel, milk",
+      "why": "German uses a clear l in every position."
+    },
+    {
+      "id": "ng_no_g",
+      "label": "/ŋ/ without g",
+      "weight": 1,
+      "cue": "ng",
+      "example": "singer vs finger",
+      "why": "Spelling tempts an added /g/ or /k/."
+    },
+    {
+      "id": "diphthong_ou",
+      "label": "/əʊ/ diphthong",
+      "weight": 2,
+      "cue": "o[aw]?\\b|oa",
+      "example": "Go home.",
+      "why": "German long /o:/ replaces the English diphthong."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(don't|doesn't|didn't|not|n't)\\b",
+      "note": "Do-support is required; German 'Ich mag nicht' gets transferred as 'I like not'."
+    },
+    "yn_question": {
+      "weight": 3,
+      "cue": "^(do|does|did|are|is|can|have)\\b",
+      "note": "Learners must insert do/does; verb inversion only works with be and modals."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "\\b(am|is|are|'m|'re|'s)\\b",
+      "note": "This maps directly onto sein."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(\\w+ed|went|was|were|did|had)\\b",
+      "note": "Learners overuse the Perfekt-style present perfect, and irregular forms need to be memorised."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bthere (is|are|'s)\\b",
+      "note": "'Es gibt' gets transferred as 'it gives'; 'there is' plus number agreement must be learnt."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(in|at|on)\\b",
+      "note": "The choice between in, at and on differs from in, an, auf and bei, as in 'at home' and 'on the bus'."
+    }
+  },
+  "version": "4b117a2d7688",
+  "generated": {
+    "stage_key": "14156fa577623469dd56460681911236eb24814e74a43a680065cf7855eb26b8",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

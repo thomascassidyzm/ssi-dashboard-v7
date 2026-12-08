@@ -1,0 +1,541 @@
+{
+  "course_code": "zho_for_eng",
+  "target_lang": "zho",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "我不知道",
+        "不知道",
+        "我不太清楚"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "我不知道。",
+      "why": "One fixed chunk, 不 + 知道, covers 'no idea', 'dunno' and 'not sure'."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "我听不懂",
+        "什么？",
+        "不好意思？"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "不好意思，我听不懂。",
+      "why": "听不懂 means 'hear but can't understand', the natural repair signal in conversation."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "请再说一遍",
+        "再说一遍？"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "请再说一遍。",
+      "why": "A single 'please again say one time' chunk, with no modal or question form needed."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "请说慢一点",
+        "慢一点"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "请说慢一点。",
+      "why": "慢一点 ('a bit slower') does the job even on its own."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "我在学中文",
+        "我的中文不太好",
+        "一点点"
+      ],
+      "example_known": "I'm learning, my Chinese isn't very good.",
+      "example_target": "我在学中文，我的中文不太好。",
+      "why": "不太好 is the modest, expected way to frame errors in advance."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "……用中文怎么说？",
+        "这个叫什么？"
+      ],
+      "example_known": "How do you say this in Chinese?",
+      "example_target": "这个用中文怎么说？",
+      "why": "The item comes first, then 用中文怎么说 as a reusable frame, so the learner can point and ask."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "对吧？",
+        "明白吗？",
+        "你懂我的意思吗？"
+      ],
+      "example_known": "It's this one, right?",
+      "example_target": "是这个，对吧？",
+      "why": "对吧 can be tacked onto any statement, much like English 'right?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "嗯",
+        "那个",
+        "就是",
+        "然后"
+      ],
+      "example_known": "Um... that... the station.",
+      "example_target": "嗯……那个……车站。",
+      "why": "那个 is the standard filler for holding the turn and is easy to stretch while planning."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "……是什么意思？",
+        "什么意思？"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "这是什么意思？",
+      "why": "The question word stays in place, so the frame is simply X + 是什么意思."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "我要……",
+        "我想要……",
+        "请给我……"
+      ],
+      "example_known": "I'd like a coffee.",
+      "example_target": "我要一杯咖啡。",
+      "why": "Plain 我要 is polite enough in service settings, so no conditional is needed."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "……在哪儿？",
+        "这儿有……吗？"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "厕所在哪儿？",
+      "why": "The thing goes first and 在哪儿 last, with the question word left in place."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "多少钱？",
+        "这个多少钱？"
+      ],
+      "example_known": "How much is this?",
+      "example_target": "这个多少钱？",
+      "why": "多少钱 is one fixed chunk with no verb required."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "我可以……吗？",
+        "可以吗？"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "我可以坐这儿吗？",
+      "why": "可以 + verb + 吗 covers every 'can I / may I / is it OK' variant."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "怎么了？",
+        "发生什么事了？"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "怎么了？",
+      "why": "怎么了 is short, all-purpose, and used for 'what's wrong' too."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "谢谢",
+        "请",
+        "麻烦你",
+        "不客气",
+        "没关系"
+      ],
+      "example_known": "Thanks!",
+      "example_target": "谢谢！",
+      "why": "谢谢 does most of the work, and 请 or 麻烦你 can open a request without being overused like 'please'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "我得……",
+        "我需要……",
+        "我要……"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "我得走了。",
+      "why": "得 + verb is the everyday 'have to' form, and 需要 is used with nouns."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "几点……？",
+        "什么时候……？",
+        "多长时间？"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "几点开始？",
+      "why": "The time question goes before the verb, in the same slot as the answer."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "对",
+        "是的",
+        "好",
+        "没错",
+        "对对对"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "对，没错。",
+      "why": "There is no single word for 'yes'; 对 means 'correct' and covers most agreement."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "嗯",
+        "对",
+        "哦",
+        "是吗？",
+        "这样啊"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "是吗？这样啊。",
+      "why": "Short tokens like 嗯 and 对, plus 是吗, mirror English listening noises."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "哇",
+        "真的吗？",
+        "太好了",
+        "不错",
+        "糟糕"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "哇，太好了！",
+      "why": "太……了 is a reusable frame for enthusiastic reactions."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "……，对吧？",
+        "……，是不是？"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "很冷，对吧？",
+      "why": "One invariant tag replaces all the English auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "我觉得……"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "我觉得很好。",
+      "why": "我觉得 covers think, reckon, guess and 'in my opinion'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "我也是",
+        "我也……",
+        "我也不……"
+      ],
+      "example_known": "Me too.",
+      "example_target": "我也是。",
+      "why": "也 goes before the verb, and 我也是 is the all-purpose 'same here'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "有点儿",
+        "一点儿",
+        "可能",
+        "……吧"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "有点儿贵。",
+      "why": "有点儿 before an adjective, plus a final 吧, does the hedging work."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "你呢？",
+        "你觉得呢？"
+      ],
+      "example_known": "And you?",
+      "example_target": "你呢？",
+      "why": "呢 after any noun means 'what about X?', which makes it a minimal turn-passer."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "不一定",
+        "也不是",
+        "可能吧",
+        "对，可是……"
+      ],
+      "example_known": "Yeah, but it's expensive.",
+      "example_target": "对，可是很贵。",
+      "why": "Agreeing first, then adding 可是, avoids a bald 不."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "那",
+        "所以",
+        "其实",
+        "对了",
+        "哦"
+      ],
+      "example_known": "By the way, what's your name?",
+      "example_target": "对了，你叫什么名字？",
+      "why": "对了 shifts topic, 那 links ('so then'), and 其实 means 'actually'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "measure_words",
+      "label": "Classifiers between number and noun",
+      "weight": 4,
+      "cue": "[一两三四五六七八九十几这那每][个杯本张只位件条瓶块]",
+      "example": "一杯咖啡",
+      "why": "English has no classifier slot, so learners drop it or wrongly use 个 everywhere."
+    },
+    {
+      "id": "le_not_past",
+      "label": "了 is aspect, not past tense",
+      "weight": 4,
+      "cue": "了",
+      "example": "我走了。",
+      "why": "Learners map 了 to '-ed' and misuse it with past habits or for change of state."
+    },
+    {
+      "id": "no_copula_adjectives",
+      "label": "Adjectives take 很, not 是",
+      "weight": 4,
+      "cue": "很",
+      "example": "我很累。",
+      "why": "English 'be' leads to the error 我是累, and 很 is misread as 'very'."
+    },
+    {
+      "id": "bu_vs_mei",
+      "label": "Two negators, 不 vs 没",
+      "weight": 4,
+      "cue": "没有?|不",
+      "example": "我没去。",
+      "why": "English 'not' has to be split by aspect and verb, and 有 always takes 没."
+    },
+    {
+      "id": "locative_before_verb",
+      "label": "Place phrase precedes the verb",
+      "weight": 3,
+      "cue": "在.{1,6}(工作|学习|住|吃|买|看)",
+      "example": "我在北京工作。",
+      "why": "English puts the place at the end of the clause, so the order is reversed."
+    },
+    {
+      "id": "modifier_de",
+      "label": "Modifiers and relative clauses precede the noun with 的",
+      "weight": 3,
+      "cue": "的",
+      "example": "我昨天买的书",
+      "why": "English relative clauses follow the noun, so long pre-nominal chunks are hard to parse."
+    },
+    {
+      "id": "wh_in_situ",
+      "label": "Question words stay in place",
+      "weight": 3,
+      "cue": "什么|哪儿|哪里|谁|几",
+      "example": "你去哪儿？",
+      "why": "English fronts question words, so learners move them and garble the sentence."
+    },
+    {
+      "id": "a_not_a",
+      "label": "A-not-A questions",
+      "weight": 3,
+      "cue": "(.)[不没]\\1",
+      "example": "你去不去？",
+      "why": "Verb–不–verb sounds like a contradiction to English ears."
+    },
+    {
+      "id": "time_before_verb",
+      "label": "Time expressions precede the verb",
+      "weight": 2,
+      "cue": "(明天|昨天|今天|现在|晚上|上午|下午).{0,4}[去来吃买走]",
+      "example": "我明天去。",
+      "why": "English tends to put time at the end of the clause."
+    },
+    {
+      "id": "particle_ba",
+      "label": "吧 as softener or suggestion",
+      "weight": 2,
+      "cue": "吧",
+      "example": "走吧。",
+      "why": "There is no English particle like it, so the suggestion or softening force is missed."
+    },
+    {
+      "id": "er_vs_liang",
+      "label": "二 vs 两",
+      "weight": 2,
+      "cue": "两|二",
+      "example": "两个人",
+      "why": "There are two words for 'two', and 两 must be used before classifiers."
+    },
+    {
+      "id": "ma_particle",
+      "label": "吗 turns statement into a question",
+      "weight": 1,
+      "cue": "吗",
+      "example": "你好吗？",
+      "why": "Learners try English-style inversion or rising intonation instead of adding 吗."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "lexical_tones",
+      "label": "Four lexical tones",
+      "weight": 5,
+      "cue": "[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]",
+      "example": "mǎi 买 / mài 卖",
+      "why": "English uses pitch only for intonation, so wrong tones change words."
+    },
+    {
+      "id": "intonation_override",
+      "label": "Question/emotion intonation flattening tones",
+      "weight": 3,
+      "cue": "[？?！!]",
+      "example": "Nǐ qù ma? 你去吗？",
+      "why": "English speakers raise pitch at the end of questions and overwrite falling tones."
+    },
+    {
+      "id": "third_tone_sandhi",
+      "label": "Third-tone sandhi",
+      "weight": 3,
+      "cue": "[ǎěǐǒǔǚ]\\S*\\s+\\S*[ǎěǐǒǔǚ]",
+      "example": "nǐ hǎo 你好",
+      "why": "A third tone before another third tone changes to second, a rule with no parallel in English."
+    },
+    {
+      "id": "retroflexes",
+      "label": "zh ch sh r",
+      "weight": 4,
+      "cue": "(^|\\s)(zh|ch|sh|r)",
+      "example": "zhīdào 知道",
+      "why": "The curled-tongue sounds get flattened to English j/ch/sh, and r gets rounded."
+    },
+    {
+      "id": "alveolopalatals",
+      "label": "j q x",
+      "weight": 4,
+      "cue": "(^|\\s)[jqx]",
+      "example": "xièxie 谢谢",
+      "why": "These have no English equivalent, and the spelling tempts English j, kw and ks."
+    },
+    {
+      "id": "u_umlaut",
+      "label": "ü vowel",
+      "weight": 3,
+      "cue": "ü|[ǖǘǚǜ]|(^|\\s)[jqxy]u",
+      "example": "qù 去",
+      "why": "English has no front rounded vowel, and spellings like 'qu' hide it."
+    },
+    {
+      "id": "c_and_z",
+      "label": "c = aspirated ts, z = ts",
+      "weight": 3,
+      "cue": "(^|\\s)[cz][^h]",
+      "example": "cài 菜",
+      "why": "The English letter values (k/s, z) are wrong here."
+    },
+    {
+      "id": "aspiration_contrast",
+      "label": "Aspirated vs unaspirated stops",
+      "weight": 3,
+      "cue": "(^|\\s)[bdgptk]",
+      "example": "dà 大 / tā 他",
+      "why": "b/d/g are voiceless unaspirated, so English listeners hear them as p/t/k."
+    },
+    {
+      "id": "apical_i",
+      "label": "Buzzing -i after z c s zh ch sh r",
+      "weight": 3,
+      "cue": "(z|c|s|zh|ch|sh|r)[iīíǐì](\\s|$)",
+      "example": "shì 是",
+      "why": "Here the letter i is not 'ee', so learners say 'shee' for 是."
+    },
+    {
+      "id": "e_vowel",
+      "label": "Unrounded back e [ɤ]",
+      "weight": 3,
+      "cue": "[gkhdtlnzcsr][eēéěè](\\s|$)",
+      "example": "hē 喝",
+      "why": "This vowel is missing in English and is often said as 'eh' or 'uh'."
+    },
+    {
+      "id": "n_ng_finals",
+      "label": "-n vs -ng finals",
+      "weight": 2,
+      "cue": "[aeiouāáǎàēéěèīíǐìōóǒòūúǔù]ng?(\\s|$)",
+      "example": "fàn 饭 / fàng 放",
+      "why": "The finals carry minimal pairs that English speakers blur."
+    },
+    {
+      "id": "neutral_tone",
+      "label": "Neutral-tone particles",
+      "weight": 2,
+      "cue": "(^|\\s)(le|ma|ne|ba|de)(\\s|[。？！,，]|$)",
+      "example": "hǎo ma 好吗",
+      "why": "Learners stress or tone these particles instead of saying them light and short."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "不|没",
+      "note": "Simple preverbal placement, but the 不/没 split by aspect and with 有 trips English speakers."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "吗|(.)[不没]\\1",
+      "note": "Just add 吗 to a statement; there is no inversion or do-support."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "是|很",
+      "note": "是 links only nouns; adjectives take 很, and 我是累 is the classic error."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "了|过|没",
+      "note": "There is no tense; 了, 过 and time words do the job, and 了 is not a one-to-one '-ed'."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "有|没有",
+      "note": "有 serves as 'there is' with the place first (这儿有…), and its negation is always 没有."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "在",
+      "note": "在 means 'be at', and the location phrase comes before the main verb, the opposite of English."
+    }
+  },
+  "version": "722d464a15aa",
+  "generated": {
+    "stage_key": "617870d6f35762320c4bb1d5916f65a2fbce71d08f58238566b66e97c5be5dde",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

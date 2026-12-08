@@ -1,0 +1,535 @@
+{
+  "course_code": "bul_for_eng",
+  "target_lang": "bul",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Не знам.",
+        "Нямам представа.",
+        "Не съм сигурен.",
+        "Не съм сигурна."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Не знам.",
+      "why": "Не знам is one fixed chunk that works everywhere. The 'not sure' form changes with gender (-ен / -на)."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Моля?",
+        "Не разбирам.",
+        "Какво?"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Моля? Не разбирам.",
+      "why": "Моля? with rising intonation is the polite 'pardon?'. Какво? is blunt, like 'what?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Може ли още веднъж?",
+        "Повторете, моля.",
+        "Още веднъж, моля."
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Може ли още веднъж?",
+      "why": "Може ли + 'once more' avoids any verb conjugation."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "По-бавно, моля.",
+        "Може ли по-бавно?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "По-бавно, моля.",
+      "why": "The comparative prefix по- plus моля is a two-word fix with no verb needed."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Още уча.",
+        "Уча български.",
+        "Българският ми не е много добър.",
+        "Малко."
+      ],
+      "example_known": "I'm still learning.",
+      "example_target": "Още уча.",
+      "why": "This is a short present-tense verb with the subject dropped, so the learner can say it before making any errors."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Как се казва ...?",
+        "Как се казва ... на български?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Как се казва 'fork' на български?",
+      "why": "Use one frame and slot in the English word. Bulgarians readily supply the missing word."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Нали?",
+        "Разбираш ли?",
+        "Ясно ли е?"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "Разбираш ли?",
+      "why": "Нали? is invariant and covers 'right? / you know?'. Разбираш ли? is the fuller check."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ами",
+        "ъъ",
+        "значи",
+        "така",
+        "нали"
+      ],
+      "example_known": "Well, I don't know.",
+      "example_target": "Ами, не знам.",
+      "why": "Ами is the native turn-holder that does the job of 'well/um'. Using English 'um' sounds foreign."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Какво значи това?",
+        "Какво значи ...?",
+        "Какво е това?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Какво значи това?",
+      "why": "One fixed frame, and the unknown word can be slotted in."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Може ли ...?",
+        "Искам ...",
+        "Бих искал ...",
+        "Бих искала ..."
+      ],
+      "example_known": "Can I have a coffee?",
+      "example_target": "Може ли едно кафе?",
+      "why": "Може ли + noun is the everyday polite order. Bare искам can sound demanding."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Къде е ...?",
+        "Има ли ... наблизо?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Къде е гарата?",
+      "why": "Къде е + noun with its definite suffix (-та/-ът) is all that's needed."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Колко струва?",
+        "Колко е?",
+        "Колко струват?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Колко струва?",
+      "why": "This is a fixed chunk. Use the plural струват for several items."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Може ли да ...?",
+        "Може ли?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Може ли да седна тук?",
+      "why": "Може ли is impersonal, so 'can I' never needs conjugating. Bare Може ли? plus a gesture works alone."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Какво става?",
+        "Какво има?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Какво става?",
+      "why": "It is both a greeting and a real question, the same as 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "моля",
+        "благодаря",
+        "мерси",
+        "няма защо",
+        "няма проблем"
+      ],
+      "example_known": "Thanks! No worries.",
+      "example_target": "Мерси! Няма проблем.",
+      "why": "Моля does both 'please' and 'you're welcome'. Мерси is the casual 'thanks'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Трябва ми ...",
+        "Трябва да ..."
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Трябва да тръгвам.",
+      "why": "Трябва never changes form. Use трябва ми + noun for things and трябва да + verb for actions."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Кога ...?",
+        "В колко часа ...?",
+        "Колко време ...?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "В колко часа отваря?",
+      "why": "These three fixed openers cover when, what time and how long."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Да.",
+        "Точно така.",
+        "Разбира се.",
+        "Абсолютно."
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Да, точно така.",
+      "why": "Say it rather than nod: a Bulgarian head-shake means yes."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Аха.",
+        "Да.",
+        "Ясно.",
+        "Така ли?",
+        "Наистина ли?"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Така ли?",
+      "why": "Така ли? ('is that so?') is the natural surprised backchannel, and Ясно means 'I see'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Леле!",
+        "Уау!",
+        "Супер!",
+        "Страхотно!",
+        "Жалко.",
+        "Брей!"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Леле, страхотно!",
+      "why": "Леле covers both 'wow' and 'oh no', with tone deciding which. Single words, nothing to conjugate."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "..., нали?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Студено е, нали?",
+      "why": "Нали replaces every English tag. There is no auxiliary matching."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Мисля, че ...",
+        "Според мен ...",
+        "Струва ми се, че ..."
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Мисля, че е хубаво.",
+      "why": "Мисля, че + a plain clause. Според мен needs no verb at all."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "И аз.",
+        "И аз не.",
+        "И на мен."
+      ],
+      "example_known": "Me too.",
+      "example_target": "И аз.",
+      "why": "'And I' replaces the so-do-I/neither-do-I system. Add не for 'me neither'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "малко",
+        "може би",
+        "някак",
+        "просто",
+        "горе-долу"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Малко е скъпо.",
+      "why": "Малко goes in front of the adjective and works as 'a bit/kind of'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "А ти?",
+        "А вие?",
+        "Ти какво мислиш?"
+      ],
+      "example_known": "And you?",
+      "example_target": "А ти?",
+      "why": "Use А ти? with friends and А вие? to be polite; both are two words."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Не точно.",
+        "Не знам...",
+        "Може би, но...",
+        "Да, ама..."
+      ],
+      "example_known": "Yeah, but...",
+      "example_target": "Да, ама...",
+      "why": "Да, ама is the colloquial soft 'yeah, but'. Не точно is a gentle 'not really'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "значи",
+        "така",
+        "всъщност",
+        "между другото",
+        "ами",
+        "ох"
+      ],
+      "example_known": "By the way, actually...",
+      "example_target": "Между другото, всъщност...",
+      "why": "These map closely onto the English markers and go at the start of the sentence."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "suffixed_article",
+      "label": "Definite article as suffix",
+      "weight": 4,
+      "cue": "[а-я](ът|ят|та|то|те)(?![а-я])",
+      "example": "гарата",
+      "why": "'The' is glued to the end of the word (гара → гарата), so learners miss it or look for a separate word."
+    },
+    {
+      "id": "clitic_pronouns",
+      "label": "Short object pronouns and their order",
+      "weight": 4,
+      "cue": "(^|\\s)(ми|ти|му|ни|ви|им|го|я|ги|ме)\\s",
+      "example": "Не го знам.",
+      "why": "Tiny unstressed pronouns cluster before the verb and move around не, which reverses English order."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "Like/need with dative 'to me'",
+      "weight": 3,
+      "cue": "(харесва|трябва|липсва) (ми|ти|му|ни|ви|им)",
+      "example": "Харесва ми.",
+      "why": "'It pleases me' replaces 'I like', so English speakers produce *Аз харесвам for everything or confuse who likes whom."
+    },
+    {
+      "id": "no_infinitive_da",
+      "label": "да + conjugated verb instead of 'to'",
+      "weight": 4,
+      "cue": "(^|\\s)да\\s[а-я]+",
+      "example": "Искам да ям.",
+      "why": "There is no infinitive, so the second verb must be conjugated too (искам да ям, 'I want that I eat')."
+    },
+    {
+      "id": "aspect_pairs",
+      "label": "Perfective/imperfective verb pairs",
+      "weight": 4,
+      "cue": "(напиш|прочет|направ|изпи|изяд|купя|купи|седна)",
+      "example": "Може ли да седна?",
+      "why": "Every verb comes in two forms with no English equivalent, so learners don't know which to use after да."
+    },
+    {
+      "id": "future_shte",
+      "label": "Future particle ще",
+      "weight": 2,
+      "cue": "(^|\\s)ще\\s",
+      "example": "Ще дойда.",
+      "why": "The invariant particle is easy, but its clitic ordering (ще го видя) and the negative няма да surprise learners."
+    },
+    {
+      "id": "renarrative",
+      "label": "Reported/evidential -л forms",
+      "weight": 3,
+      "cue": "(^|\\s)(бил|била|било|били)(?![а-я])",
+      "example": "Бил болен.",
+      "why": "Verb forms mark hearsay ('apparently he was'), which English expresses with words, so learners miss the nuance."
+    },
+    {
+      "id": "double_negation",
+      "label": "Negative concord",
+      "weight": 3,
+      "cue": "(никой|нищо|никога|никъде)\\s+не",
+      "example": "Нищо не знам.",
+      "why": "'Nothing' still needs не on the verb, which English speakers find ungrammatical and drop."
+    },
+    {
+      "id": "polite_vie",
+      "label": "Polite plural вие",
+      "weight": 2,
+      "cue": "(^|\\s)(вие|вас|ви)(?![а-я])",
+      "example": "Как сте?",
+      "why": "Formal 'you' takes plural verbs and is hard to tell apart from genuinely plural 'you'."
+    },
+    {
+      "id": "count_form",
+      "label": "Count form after numbers",
+      "weight": 2,
+      "cue": "(два|три|четири|пет|шест)\\s[а-я]+а(?![а-я])",
+      "example": "два стола",
+      "why": "Masculine nouns after numerals take a special -а ending that looks like the article or the feminine."
+    },
+    {
+      "id": "head_gestures",
+      "label": "Reversed yes/no head gestures",
+      "weight": 3,
+      "cue": "(^|\\s)(да|не)[,.!?]",
+      "example": "Да.",
+      "why": "Bulgarians shake the head for yes and nod for no, so speech and gesture seem to contradict each other."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "schwa__",
+      "label": "Stressed ъ vowel",
+      "weight": 3,
+      "cue": "ъ",
+      "example": "път",
+      "why": "English has schwa only in unstressed syllables. A stressed, full ъ feels unnatural and gets replaced by 'u' or 'a'."
+    },
+    {
+      "id": "free_stress",
+      "label": "Unpredictable word stress",
+      "weight": 4,
+      "cue": "[аеиоуъюя][^аеиоуъюя\\s]*[аеиоуъюя]",
+      "example": "градът",
+      "why": "Stress is lexical and shifts between forms, and spelling never shows it, so learners guess and are misheard."
+    },
+    {
+      "id": "vowel_reduction",
+      "label": "Unstressed а/о reduction",
+      "weight": 2,
+      "cue": "[а-я][оа](?![а-я])",
+      "example": "много",
+      "why": "Unstressed о sounds like у and а like ъ, so spelling misleads and learners over-pronounce."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Tapped/trilled р",
+      "weight": 3,
+      "cue": "р",
+      "example": "добре",
+      "why": "English r is an approximant, and the tap is needed especially in clusters like др and пр."
+    },
+    {
+      "id": "velar_h",
+      "label": "Velar fricative х",
+      "weight": 2,
+      "cue": "х",
+      "example": "хляб",
+      "why": "English has no [x], so learners say a weak 'h' or a 'k'."
+    },
+    {
+      "id": "shta_cluster",
+      "label": "щ = [ʃt]",
+      "weight": 2,
+      "cue": "щ",
+      "example": "още",
+      "why": "One letter stands for 'sht', and learners read it as 'shch' or 'sh'."
+    },
+    {
+      "id": "palatalised",
+      "label": "Soft consonants before ю/я/ьо",
+      "weight": 3,
+      "cue": "[бвгдзклмнпрстфхц](ю|я|ьо)",
+      "example": "ляво",
+      "why": "Palatalised consonants such as л' and н' are unfamiliar, and learners split them into two syllables."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "Word-initial consonant clusters",
+      "weight": 3,
+      "cue": "(^|\\s)(вз|вл|вс|вк|мн|здр|сгр|пт|тк|дн|вч)",
+      "example": "вкъщи",
+      "why": "Onsets like вк-, мн- and здр- don't exist in English, so learners insert vowels."
+    },
+    {
+      "id": "final_devoicing",
+      "label": "Final devoicing",
+      "weight": 2,
+      "cue": "[бвгджз](?![а-я])",
+      "example": "хляб",
+      "why": "Final б, д and г are said as п, т and к, but learners follow the spelling."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated п/т/к",
+      "weight": 2,
+      "cue": "(^|\\s)[птк]",
+      "example": "тук",
+      "why": "English aspirates initial p, t and k, which sounds foreign and can blur them with б, д and г."
+    },
+    {
+      "id": "clear_l",
+      "label": "Hard л before back vowels",
+      "weight": 1,
+      "cue": "л[аоуъ]",
+      "example": "малко",
+      "why": "Bulgarian л is velarised before back vowels and soft before е and и, while learners use one English l throughout."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)не\\s",
+      "note": "Не goes before the verb with no do-support. Clitics follow не (Не го знам), and the future negative is няма да."
+    },
+    "yn_question": {
+      "weight": 3,
+      "cue": "\\sли(?![а-я])",
+      "note": "The particle ли follows the word being asked about (Имаш ли...? Тук ли е?). It has no English equivalent and its position is easy to misplace."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(^|\\s)(съм|си|е|сме|сте|са)(?![а-я])",
+      "note": "Съм forms are clitics and can't open a sentence (Уморен съм, not *Съм уморен). The adjective agrees in gender and number."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "[а-я](х|ше|хме|хте|ха)(?![а-я])",
+      "note": "Aorist vs imperfect vs perfect, multiplied by aspect, with stem changes, is the biggest production barrier."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "(^|\\s)(има|няма)(?![а-я])",
+      "note": "Invariant има / няма means 'there is / there isn't'. It is one easy pair."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "(^|\\s)(в|във|на|тук|там|къде)(?![а-я])",
+      "note": "Къде е + в/на works simply. The в vs на choice is idiomatic (на гарата, в града), and във is used before в/ф."
+    }
+  },
+  "version": "dbba2e034ed1",
+  "generated": {
+    "stage_key": "d9e159c2ff02b86d699d5aebe290c3a8c98ec6daaba083514bb5a7a1e504ce8e",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

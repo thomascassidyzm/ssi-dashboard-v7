@@ -1,0 +1,535 @@
+{
+  "course_code": "rus_for_eng",
+  "target_lang": "rus",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Не знаю.",
+        "Понятия не имею.",
+        "Не уверен.",
+        "Не уверена."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Не знаю.",
+      "why": "Russian drops the 'I' and says 'not know', the most frequent and invariable way to admit ignorance."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Простите?",
+        "Что?",
+        "Я не понимаю.",
+        "Не понял.",
+        "Не поняла."
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Простите, я не понимаю.",
+      "why": "'Простите?' does the job of 'pardon?', and 'не понимаю' covers 'I don't get it' without gender."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Повторите, пожалуйста.",
+        "Ещё раз, пожалуйста.",
+        "Можно ещё раз?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Повторите, пожалуйста.",
+      "why": "A bare imperative plus 'пожалуйста' is polite in Russian, so no modal frame is needed."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Медленнее, пожалуйста.",
+        "Можно помедленнее?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Медленнее, пожалуйста.",
+      "why": "One comparative word plus 'please' does the whole job."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Я учу русский.",
+        "Я плохо говорю по-русски.",
+        "Чуть-чуть.",
+        "Я ещё учусь."
+      ],
+      "example_known": "I'm learning, my Russian isn't very good.",
+      "example_target": "Я учу русский, я плохо говорю по-русски.",
+      "why": "Russians say 'I speak badly in Russian' directly, with no possessive 'my Russian'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Как сказать…?",
+        "Как по-русски…?",
+        "Как это называется?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Как по-русски 'fork'?",
+      "why": "'How in-Russian X?' is a ready-made frame with no verb to conjugate."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Понимаете?",
+        "Понятно?",
+        "Да?",
+        "Правильно?"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "Понятно?",
+      "why": "A single impersonal word, 'clear?', covers 'does that make sense / you know?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "Ну…",
+        "Э-э…",
+        "Так…",
+        "В общем…",
+        "Короче…"
+      ],
+      "example_known": "Well, um, I mean…",
+      "example_target": "Ну, э-э, в общем…",
+      "why": "'Ну' is the all-purpose 'well/so' that holds the turn; English 'um' sounds foreign, 'э-э' sounds native."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Что это значит?",
+        "Что значит…?",
+        "Что это?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Что это значит?",
+      "why": "The structure matches English word for word, with no auxiliary 'does'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Можно…?",
+        "Дайте, пожалуйста, …",
+        "Я хочу…"
+      ],
+      "example_known": "Can I have a coffee?",
+      "example_target": "Можно кофе?",
+      "why": "'Можно + noun?' is the standard polite order and avoids the gendered 'я бы хотел(а)'."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Где…?",
+        "Где здесь…?",
+        "Здесь есть…?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Где вокзал?",
+      "why": "No verb 'is' is used, only 'where + noun'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Сколько стоит?",
+        "Сколько?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Сколько это стоит?",
+      "why": "A fixed chunk, 'how-much costs', with no 'is'."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Можно…?",
+        "Можно?"
+      ],
+      "example_known": "Can I come in?",
+      "example_target": "Можно войти?",
+      "why": "'Можно' plus an infinitive covers every 'can I / may I / is it OK if I' with zero conjugation."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Что происходит?",
+        "Что случилось?",
+        "Как дела?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Что происходит?",
+      "why": "'Что случилось?' is for 'what happened', and greeting-style 'what's up' is 'Как дела?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "Пожалуйста.",
+        "Спасибо.",
+        "Спасибо большое.",
+        "Не за что.",
+        "Ничего страшного."
+      ],
+      "example_known": "Thanks! – No worries.",
+      "example_target": "Спасибо! – Не за что.",
+      "why": "'Пожалуйста' also means 'you're welcome', and 'не за что' is the 'no worries' reply to thanks."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Мне нужно…",
+        "Мне надо…"
+      ],
+      "example_known": "I need to go.",
+      "example_target": "Мне нужно идти.",
+      "why": "The dative frame 'to-me needed' plus an infinitive avoids the gendered 'должен/должна'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Когда?",
+        "Во сколько?",
+        "Сколько времени?",
+        "Как долго?"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "Во сколько начало?",
+      "why": "'Во сколько' asks clock time, 'когда' asks 'when', and 'как долго' asks duration."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Да.",
+        "Точно.",
+        "Именно.",
+        "Конечно.",
+        "Ага."
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Да, точно.",
+      "why": "These are invariable words; 'согласен/согласна' would need gender."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Угу.",
+        "Ага.",
+        "Да-да.",
+        "Понятно.",
+        "Правда?"
+      ],
+      "example_known": "Mm-hm, I see.",
+      "example_target": "Угу, понятно.",
+      "why": "'Понятно' is the 'I see', and 'угу' is the nasal 'mm-hm'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Ого!",
+        "Ой!",
+        "Класс!",
+        "Здорово!",
+        "Как жаль!",
+        "Правда?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Ого, здорово!",
+      "why": "These are single-word exclamations with no 'that's'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        ", да?",
+        ", правда?",
+        ", нет?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Холодно, да?",
+      "why": "One invariable tag replaces English's matching auxiliary-plus-pronoun tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Я думаю, …",
+        "По-моему, …",
+        "Мне кажется, …"
+      ],
+      "example_known": "I think it's expensive.",
+      "example_target": "По-моему, это дорого.",
+      "why": "'По-моему' (in my view) is the most natural and is a fixed chunk."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Я тоже.",
+        "Я тоже нет.",
+        "Я тоже не…"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Я тоже. / Я тоже нет.",
+      "why": "'Me neither' is just 'I also not', with no so/neither inversion."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "немного",
+        "чуть-чуть",
+        "может быть",
+        "как бы",
+        "просто"
+      ],
+      "example_known": "It's a bit expensive, maybe.",
+      "example_target": "Немного дорого, может быть.",
+      "why": "These adverbs simply slot in and never change form."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "А вы?",
+        "А ты?",
+        "А вы как думаете?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "А вы?",
+      "why": "'А' plus a pronoun is the whole move; it is shorter than English."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Не совсем.",
+        "Не знаю…",
+        "Может быть, но…",
+        "Да, но…"
+      ],
+      "example_known": "Not really… yeah, but…",
+      "example_target": "Не совсем… да, но…",
+      "why": "'Не совсем' (not entirely) is the polite 'not really'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "Так…",
+        "Ну…",
+        "Вообще-то…",
+        "Кстати…",
+        "Ладно…",
+        "В общем…"
+      ],
+      "example_known": "Anyway, by the way, actually…",
+      "example_target": "Ладно… кстати… вообще-то…",
+      "why": "'Ладно' closes a topic ('anyway'), 'кстати' means 'by the way', and 'вообще-то' means 'actually'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "case_endings",
+      "label": "Noun case endings",
+      "weight": 5,
+      "cue": "\\S(ами|ями|ого|его|ему|ому|ую|юю|ой|ом)(\\s|[.,!?]|$)",
+      "example": "Я вижу маму.",
+      "why": "English marks roles by word order, so changing endings make familiar nouns unrecognisable."
+    },
+    {
+      "id": "free_word_order",
+      "label": "Flexible word order",
+      "weight": 3,
+      "cue": "\\S(у|ю|а|я)\\s\\S+(ит|ет|ят|ут|ют)(\\s|[.,!?]|$)",
+      "example": "Маму любит папа.",
+      "why": "English speakers take the first noun as the subject, but Russian uses case to mark it."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "Dative experiencer constructions",
+      "weight": 4,
+      "cue": "(мне|тебе|вам|ему|ей|нам|им)\\s(нравится|нравятся|нужно|надо|нужен|нужна|холодно|жарко|кажется|скучно)",
+      "example": "Мне нравится кофе.",
+      "why": "'To-me pleases coffee' inverts the English subject and object."
+    },
+    {
+      "id": "u_menya_est",
+      "label": "'Have' as 'by me is'",
+      "weight": 4,
+      "cue": "(^|\\s)у\\s(меня|тебя|вас|него|неё|нее|нас|них)",
+      "example": "У меня есть брат.",
+      "why": "English 'I have' has no direct equivalent, and learners reach for 'я имею'."
+    },
+    {
+      "id": "double_negation",
+      "label": "Negative concord",
+      "weight": 3,
+      "cue": "ни(кто|чего|что|когда|где|куда|кого|кому)\\s",
+      "example": "Я никого не знаю.",
+      "why": "Russian requires 'nobody + not', which English speakers think is wrong."
+    },
+    {
+      "id": "genitive_negation_numbers",
+      "label": "Genitive after нет, quantities and numbers",
+      "weight": 4,
+      "cue": "(нет|много|мало|несколько|сколько|пять|шесть|семь|восемь|девять|десять)\\s\\S+(а|я|ов|ев|ей)(\\s|[.,!?]|$)",
+      "example": "У меня нет времени.",
+      "why": "Nouns change form after 'no' and after numbers in ways English never does."
+    },
+    {
+      "id": "verbal_aspect",
+      "label": "Aspect pairs",
+      "weight": 4,
+      "cue": "(сделать|сделал|написать|написал|прочитать|прочитал|купить|купил|сказать|сказал|посмотреть|посмотрел)",
+      "example": "Я читал книгу. / Я прочитал книгу.",
+      "why": "Two verbs exist for one English verb, and completion versus process is not marked the English way."
+    },
+    {
+      "id": "motion_verbs",
+      "label": "Verbs of motion",
+      "weight": 4,
+      "cue": "(иду|идёт|идти|хожу|ходить|еду|ехать|езжу|ездить|пойти|поехать|пошёл|поехал)",
+      "example": "Я еду в Москву.",
+      "why": "English 'go' splits into foot versus vehicle and one-way versus habitual."
+    },
+    {
+      "id": "past_gender",
+      "label": "Gendered past tense",
+      "weight": 3,
+      "cue": "\\S(ла|ло|ли)(\\s|[.,!?]|$)",
+      "example": "Она была дома.",
+      "why": "The verb agrees with the speaker's or subject's gender, which is invisible in English."
+    },
+    {
+      "id": "ty_vy",
+      "label": "Ты versus вы",
+      "weight": 2,
+      "cue": "(^|\\s)(ты|вы|тебя|вас|тебе|вам)(\\s|[.,!?]|$)",
+      "example": "Как вы? / Как ты?",
+      "why": "English 'you' carries no formality or number distinction."
+    },
+    {
+      "id": "reflexive_sya",
+      "label": "Reflexive -ся verbs",
+      "weight": 2,
+      "cue": "\\S(ся|сь)(\\s|[.,!?]|$)",
+      "example": "Меня зовут Анна, я учусь.",
+      "why": "The -ся ending changes meaning (учу teach/learn versus учусь study) in non-obvious ways."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "yery",
+      "label": "Vowel ы",
+      "weight": 4,
+      "cue": "ы",
+      "example": "мы, вы, сыр",
+      "why": "English has no high central unrounded vowel, so ы merges with и."
+    },
+    {
+      "id": "palatalization",
+      "label": "Soft versus hard consonants",
+      "weight": 4,
+      "cue": "[бвдзлмнпрстф][ьяёюие]",
+      "example": "мать / мат",
+      "why": "Palatalization is phonemic in Russian, while English speakers hear it as an added 'y' or ignore it."
+    },
+    {
+      "id": "mobile_stress",
+      "label": "Unmarked mobile stress",
+      "weight": 4,
+      "cue": "[аеёиоуыэюя][^аеёиоуыэюя\\s]*[аеёиоуыэюя][^аеёиоуыэюя\\s]*[аеёиоуыэюя]",
+      "example": "рука́ — ру́ки",
+      "why": "Stress is unwritten, shifts across forms, and changes vowel quality and meaning."
+    },
+    {
+      "id": "vowel_reduction",
+      "label": "Unstressed о/е reduction",
+      "weight": 3,
+      "cue": "о[^аеёиоуыэюя\\s]*о",
+      "example": "молоко",
+      "why": "Unstressed о sounds like а, so spelling misleads English readers."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Trilled р",
+      "weight": 3,
+      "cue": "р",
+      "example": "рыба, спасибо, привет",
+      "why": "The English approximant r sounds strongly foreign, and soft рь is even harder."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Heavy consonant clusters",
+      "weight": 4,
+      "cue": "[бвгджзклмнпрстфхцчшщ]{3,}",
+      "example": "здравствуйте",
+      "why": "Russian onset clusters like здр- and вств- are illegal in English, so learners insert vowels."
+    },
+    {
+      "id": "shch",
+      "label": "Long soft щ",
+      "weight": 3,
+      "cue": "щ",
+      "example": "ещё, борщ",
+      "why": "English has no long soft sh, so it gets rendered as 'shch' or a plain 'sh'."
+    },
+    {
+      "id": "kh_velar",
+      "label": "Velar fricative х",
+      "weight": 2,
+      "cue": "х",
+      "example": "хорошо, хлеб",
+      "why": "English lacks the sound and substitutes h or k."
+    },
+    {
+      "id": "final_devoicing",
+      "label": "Final devoicing",
+      "weight": 2,
+      "cue": "[бвгджз](\\s|[.,!?]|$)",
+      "example": "хлеб [хлеп]",
+      "why": "English speakers keep final consonants voiced, as spelled."
+    },
+    {
+      "id": "hard_zh_sh_ts",
+      "label": "Always-hard ж, ш, ц",
+      "weight": 2,
+      "cue": "[жшц][иеь]",
+      "example": "жить, машина",
+      "why": "After these letters и sounds like ы, which spelling contradicts."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)не\\s",
+      "note": "Simple preverbal 'не' with no do-support is easy, but negative concord and genitive after нет add load."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?",
+      "note": "Word order is the same as the statement and only intonation rises, which is easier than English inversion."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(^|\\s)(это|я|ты|он|она|мы|вы|они)\\s\\S+[.!]?$",
+      "note": "There is no present-tense 'is', and English speakers insert 'есть' or 'это' where nothing is needed."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\S(л|ла|ло|ли)(\\s|[.,!?]|$)",
+      "note": "Forming the past is easy (-л), but gender and number agreement plus the aspect choice trip learners."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "(^|\\s)(есть|нет)(\\s|[.,!?]|$)",
+      "note": "'There is' becomes 'есть' with the location first, and 'there isn't' needs 'нет' plus the genitive."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "(^|\\s)(в|во|на)\\s\\S+(е|и)(\\s|[.,!?]|$)",
+      "note": "Locatives need the prepositional case ending and an arbitrary choice between в and на."
+    }
+  },
+  "version": "594b067a36de",
+  "generated": {
+    "stage_key": "87394340874261ba8821ea188046e4bed152a05c58cdf88593b0e9efbaa36723",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

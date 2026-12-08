@@ -1,0 +1,561 @@
+{
+  "course_code": "lit_for_eng",
+  "target_lang": "lit",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Nežinau.",
+        "Nesu tikras.",
+        "Nesu tikra.",
+        "Neįsivaizduoju."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Nežinau.",
+      "why": "A single verb with ne- does the whole job; there is no 'do' and no pronoun is needed."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Atsiprašau?",
+        "Nesuprantu.",
+        "Ką?",
+        "Nesupratau."
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Atsiprašau, nesuprantu.",
+      "why": "Two fixed words cover both repair cases."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Gal galite pakartoti?",
+        "Pakartokite, prašau.",
+        "Dar kartą?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Gal galite pakartoti?",
+      "why": "'Gal galite…?' ('maybe you can…?') is the standard polite frame and can be reused for any request."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Lėčiau, prašau.",
+        "Gal galite kalbėti lėčiau?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Lėčiau, prašau.",
+      "why": "One comparative adverb plus 'prašau' is enough."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Aš dar mokausi.",
+        "Aš mokausi lietuvių kalbos.",
+        "Tik truputį.",
+        "Kalbu tik truputį."
+      ],
+      "example_known": "I'm still learning.",
+      "example_target": "Aš dar mokausi.",
+      "why": "A short reflexive verb chunk; Lithuanians warm quickly to learners."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Kaip pasakyti…?",
+        "Kaip lietuviškai…?",
+        "Kaip tai vadinasi?"
+      ],
+      "example_known": "How do you say 'bread'?",
+      "example_target": "Kaip lietuviškai 'bread'?",
+      "why": "'Kaip lietuviškai X?' needs no verb, so the English word can just be slotted in."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Supranti?",
+        "Suprantate?",
+        "Ar teisingai?",
+        "Gerai?"
+      ],
+      "example_known": "Is that right?",
+      "example_target": "Ar teisingai?",
+      "why": "'Ar' plus one word gives a yes/no question with no inversion."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "na",
+        "nu",
+        "tai",
+        "žinai",
+        "kaip čia pasakius"
+      ],
+      "example_known": "Well, I don't know.",
+      "example_target": "Na, nežinau.",
+      "why": "'Na' and 'tai' hold the turn the way 'well' and 'so' do."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Ką tai reiškia?",
+        "Kas tai?",
+        "Ką reiškia…?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Ką tai reiškia?",
+      "why": "A fixed chunk with no auxiliary 'does'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Norėčiau…",
+        "Prašom…",
+        "Ar galima…?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Norėčiau kavos, prašau.",
+      "why": "'Norėčiau' is the polite conditional; the item that follows takes the genitive (kavos)."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Kur yra…?",
+        "Kur…?",
+        "Ar čia yra…?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Kur yra stotis?",
+      "why": "'Kur' plus a noun in the base form; 'yra' can even be dropped."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Kiek kainuoja?",
+        "Kiek?",
+        "Kiek tai kainuoja?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Kiek kainuoja?",
+      "why": "One verb chunk with no dummy 'it'."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Ar galiu…?",
+        "Galima?",
+        "Ar galima…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Ar galiu čia atsisėsti?",
+      "why": "'Galima?' alone works for almost any permission request."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Kas vyksta?",
+        "Kas atsitiko?",
+        "Kas naujo?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Kas vyksta?",
+      "why": "A two-word fixed chunk."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "prašau",
+        "ačiū",
+        "labai ačiū",
+        "nėra už ką",
+        "nieko tokio"
+      ],
+      "example_known": "Thank you very much.",
+      "example_target": "Labai ačiū.",
+      "why": "'Prašau' means both please and you're-welcome; 'ačiū' covers thanks and cheers."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Man reikia…",
+        "Turiu…",
+        "Reikia…"
+      ],
+      "example_known": "I need water.",
+      "example_target": "Man reikia vandens.",
+      "why": "'Man reikia' is literally 'to me is needed' (dative plus genitive); 'Turiu' plus an infinitive gives 'have to'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Kada?",
+        "Kelinta valanda?",
+        "Kiek laiko?",
+        "Kada prasideda?"
+      ],
+      "example_known": "When does it start?",
+      "example_target": "Kada prasideda?",
+      "why": "A question word plus a bare verb, with no 'does' or 'it'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Taip.",
+        "Aha.",
+        "Būtent.",
+        "Tikrai.",
+        "Žinoma."
+      ],
+      "example_known": "Yes, exactly.",
+      "example_target": "Taip, būtent.",
+      "why": "Single-word agreement tokens map one to one."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Aha.",
+        "Mhm.",
+        "Taip, taip.",
+        "Suprantu.",
+        "Tikrai?"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Tikrai?",
+      "why": "Short tokens with rising pitch do the listening work."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Oho!",
+        "Vau!",
+        "O ne!",
+        "Puiku!",
+        "Šaunu!",
+        "Faina!"
+      ],
+      "example_known": "That's great!",
+      "example_target": "Puiku!",
+      "why": "One-word exclamations, with no 'that's' frame."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, ar ne?",
+        "…, tiesa?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Šalta, ar ne?",
+      "why": "One invariant tag replaces English's many auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Manau, kad…",
+        "Man atrodo, kad…",
+        "Mano nuomone,…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Man atrodo, kad gerai.",
+      "why": "Fixed openers; 'Man atrodo' needs no conjugation."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Aš irgi.",
+        "Aš taip pat.",
+        "Aš irgi ne."
+      ],
+      "example_known": "Me neither.",
+      "example_target": "Aš irgi ne.",
+      "why": "Adding 'ne' covers 'neither', so no 'so do I / neither do I' inversion is needed."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "truputį",
+        "gal",
+        "lyg ir",
+        "tiesiog",
+        "kažkiek"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Truputį brangu.",
+      "why": "Hedge adverbs simply sit in front of the predicate."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "O tu?",
+        "O jūs?",
+        "Ką manai?",
+        "Ką manote?"
+      ],
+      "example_known": "And you?",
+      "example_target": "O tu?",
+      "why": "'O' plus a pronoun passes the turn; choose 'tu' or 'jūs' for formality."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Nelabai.",
+        "Nežinau…",
+        "Gal…",
+        "Taip, bet…"
+      ],
+      "example_known": "Not really.",
+      "example_target": "Nelabai.",
+      "why": "One hedged word; Lithuanian indirectness matches English."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "tai",
+        "beje",
+        "šiaip",
+        "na",
+        "o",
+        "žodžiu"
+      ],
+      "example_known": "By the way, where's Tomas?",
+      "example_target": "Beje, kur Tomas?",
+      "why": "Single-word markers at the start of the clause, as in English."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "case_endings",
+      "label": "Nouns change endings by role",
+      "weight": 5,
+      "cue": "(ą|ę|į|ų|ui|ai|ams|oms)(\\s|$|[.,?!])",
+      "example": "Matau stotį.",
+      "why": "English marks roles by word order, so learners keep the dictionary form and miss the role encoded in the ending."
+    },
+    {
+      "id": "genitive_of_negation",
+      "label": "Negation flips object to genitive",
+      "weight": 4,
+      "cue": "\\bne(turiu|turi|matau|noriu|mėgstu|geriu|valgau|žinau)",
+      "example": "Neturiu laiko.",
+      "why": "'Turiu laiką' becomes 'neturiu laiko' with no English parallel."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "'To me' constructions",
+      "weight": 4,
+      "cue": "\\b(man|tau|jam|jai|mums|jums)\\s(reikia|patinka|šalta|karšta|atrodo|gaila|skauda)",
+      "example": "Man patinka kava.",
+      "why": "The liker or needer is in the dative and the thing liked is the grammatical subject, which reverses English's 'I like'."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Subject pronoun omitted",
+      "weight": 3,
+      "cue": "\\b[a-ząčęėįšųūž]+(ame|ime|ate|ite|ome|ote)\\b",
+      "example": "Einame namo.",
+      "why": "Person lives in the verb ending, so English speakers look for a missing 'we' or 'they'."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "Adjectives and past forms agree in gender",
+      "weight": 3,
+      "cue": "\\b(geras|gera|tikras|tikra|pavargęs|pavargusi)\\b",
+      "example": "Aš pavargusi.",
+      "why": "A female speaker must say 'tikra' or 'pavargusi', not the masculine form."
+    },
+    {
+      "id": "aspect_prefixes",
+      "label": "Verb prefixes change aspect or meaning",
+      "weight": 3,
+      "cue": "\\b(pa|su|per|at|iš|nu|už|pri)(daryti|daria|valgy|rašy|skaity|eiti|ėjo)",
+      "example": "Padariau namų darbus.",
+      "why": "'daryti' (be doing) and 'padaryti' (get done) look like the same verb to an English ear."
+    },
+    {
+      "id": "ar_false_friend",
+      "label": "'ar' is a question particle, not 'are/or'",
+      "weight": 2,
+      "cue": "\\bar\\s",
+      "example": "Ar tu lietuvis?",
+      "why": "It looks like English 'are' or 'or' but simply marks a yes/no question."
+    },
+    {
+      "id": "reflexive_si",
+      "label": "Reflexive -si / -s inside verbs",
+      "weight": 3,
+      "cue": "(si|osi|asi|esi|isi)(\\s|$|[.,?!])|\\b(ne|be|pa|su)si",
+      "example": "Aš mokausi.",
+      "why": "The reflexive marker fuses into the verb and can move inside prefixes, which hides the root."
+    },
+    {
+      "id": "number_government",
+      "label": "Numbers govern case",
+      "weight": 3,
+      "cue": "\\b(dešimt|vienuolika|dvylika|dvidešimt|trisdešimt|šimtas)\\b|eurų",
+      "example": "Dešimt eurų.",
+      "why": "From 10 upward the noun takes the genitive plural, so price answers sound unlike the base noun."
+    },
+    {
+      "id": "formal_jus",
+      "label": "Formal 'jūs' vs familiar 'tu'",
+      "weight": 2,
+      "cue": "\\b(jūs|jums|jus|jūsų|galite|suprantate)",
+      "example": "Ar jūs suprantate?",
+      "why": "English 'you' has one form; strangers expect 'jūs' and the -te verb ending."
+    },
+    {
+      "id": "diminutives",
+      "label": "Pervasive diminutives",
+      "weight": 1,
+      "cue": "(ukas|ukė|elis|elė|utis|utė|ytė|aitis)(\\s|$|[.,?!])",
+      "example": "Arbatėlės?",
+      "why": "Familiar words appear with unfamiliar suffixes and are not recognised."
+    },
+    {
+      "id": "no_articles",
+      "label": "No articles; demonstratives as 'the'",
+      "weight": 2,
+      "cue": "\\b(tas|ta|šitas|šita|tą|šitą)\\b",
+      "example": "Knyga ant stalo.",
+      "why": "Learners hunt for 'a/the' and may over-use 'tas' as an article."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "mobile_stress_pitch",
+      "label": "Free, mobile stress with pitch accent",
+      "weight": 4,
+      "cue": "\\S{7,}",
+      "example": "rankà / rañką",
+      "why": "Stress can fall on any syllable and shift between case forms, so English stress habits misplace it."
+    },
+    {
+      "id": "palatalisation",
+      "label": "Soft consonants before i-glide",
+      "weight": 4,
+      "cue": "(t|d|k|g|l|n|s|š|ž|č|b|p|m|v)i[aouąū]",
+      "example": "šiandien, kiaušinis",
+      "why": "The 'i' only softens the consonant; English speakers insert a full 'ee' syllable."
+    },
+    {
+      "id": "unreduced_vowels",
+      "label": "Full vowels in unstressed syllables",
+      "weight": 3,
+      "cue": "[aeo][^aeiouyąęėįųū\\s]+[aeo]",
+      "example": "kalbėti",
+      "why": "English reduces unstressed vowels to schwa, which blurs Lithuanian endings that carry grammar."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Long vs short vowels",
+      "weight": 3,
+      "cue": "[yįūųėą]",
+      "example": "vyras / viras",
+      "why": "Length is phonemic, but English length is tied to quality and stress."
+    },
+    {
+      "id": "e_vs_e_dot",
+      "label": "Open e vs closed ė",
+      "weight": 3,
+      "cue": "e|ė",
+      "example": "gerai / gėlė",
+      "why": "'e' is near the vowel of 'cat' and 'ė' is a tense 'ay' without glide; English speakers merge them."
+    },
+    {
+      "id": "diphthongs_ie_uo",
+      "label": "Falling diphthongs ie, uo",
+      "weight": 3,
+      "cue": "ie|uo",
+      "example": "duona, pienas",
+      "why": "They have no English model; learners say 'oo-oh' or a plain 'ee'."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Tapped/trilled r",
+      "weight": 3,
+      "cue": "r",
+      "example": "gerai, prašau",
+      "why": "The English approximant r sounds foreign, and r after vowels must not be dropped."
+    },
+    {
+      "id": "clusters",
+      "label": "Heavy consonant clusters",
+      "weight": 3,
+      "cue": "[bcčdfghklmnprsštvzž]{3,}",
+      "example": "sprendimas, šventė",
+      "why": "Learners insert epenthetic vowels or drop consonants."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p t k",
+      "weight": 2,
+      "cue": "\\b[ptk]",
+      "example": "kava, tėvas",
+      "why": "English aspiration makes them sound too breathy."
+    },
+    {
+      "id": "light_dark_l",
+      "label": "Hard vs soft l",
+      "weight": 2,
+      "cue": "l[aouąū]|l[ieėę]",
+      "example": "labas / lietus",
+      "why": "Hard l is velarised and soft l palatal, and the contrast is meaningful."
+    },
+    {
+      "id": "velar_fricative",
+      "label": "ch as /x/",
+      "weight": 2,
+      "cue": "ch",
+      "example": "chemija",
+      "why": "English has no /x/, so learners say k."
+    },
+    {
+      "id": "affricates_dz",
+      "label": "dž and dz",
+      "weight": 2,
+      "cue": "dž|dz",
+      "example": "džiaugiuosi",
+      "why": "'dz' word-initially is foreign to English, and 'dž' plus softening is hard."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\bne[a-ząčęėįšųūž]|\\bnėra\\b",
+      "note": "The prefix ne- is easy, but it fuses onto the verb (nėra, neturiu) and triggers the genitive object."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "^ar\\s|\\?$",
+      "note": "Use 'Ar' plus statement word order, or just rising intonation; there is no do-support or inversion."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(yra|esu|esi|esame|esate|buvo|buvau)\\b",
+      "note": "Present 'yra' is often dropped ('Jis mokytojas'), and predicate adjectives agree in gender."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(au|ai|ome|ote|ėme|ėte|davo)(\\s|$|[.,?!])",
+      "note": "Stems change unpredictably (eiti → ėjau, matyti → mačiau), there are -o and -ė classes, and -davo gives the habitual past."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(yra|nėra|buvo|nebuvo)\\b",
+      "note": "'Yra' plus nominative, but 'nėra' plus genitive ('Čia nėra vandens'); there is no dummy 'there'."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "(oje|yje|uje|ėje|ije)(\\s|$|[.,?!])|\\b(ant|prie|po|į)\\s",
+      "note": "Location is mostly a case ending (Vilniuje, mokykloje), and motion 'to' needs 'į' plus the accusative instead."
+    }
+  },
+  "version": "a201e3178fc6",
+  "generated": {
+    "stage_key": "1f9a404e144df1061536bc6fc2d3a176651258f00c5bf1b7005e73dd1eb433a0",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

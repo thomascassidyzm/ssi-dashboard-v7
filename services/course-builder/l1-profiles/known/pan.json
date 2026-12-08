@@ -1,0 +1,586 @@
+{
+  "known_lang": "pan",
+  "known_name": "Punjabi",
+  "habits": [
+    {
+      "id": "pata_nahin",
+      "level": 0,
+      "l1_forms": [
+        "ਪਤਾ ਨਹੀਂ",
+        "ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ",
+        "ਕੀ ਪਤਾ"
+      ],
+      "job": "Says you don't know, or shrugs off a question.",
+      "frequency": 5,
+      "transfer_risk": "Built with a dative subject ('to me is not known'), so speakers produce 'to me not known' instead of 'I don't know'."
+    },
+    {
+      "id": "samajh_nahin_aai",
+      "level": 0,
+      "l1_forms": [
+        "ਸਮਝ ਨਹੀਂ ਆਈ",
+        "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਲੱਗੀ",
+        "ਕੀ ਮਤਲਬ?"
+      ],
+      "job": "Signals that you didn't understand.",
+      "frequency": 5,
+      "transfer_risk": "Uses a past 'understanding didn't come' frame, so speakers say 'I didn't understand' where the target expects present 'I don't understand', or they calque 'understanding not came'."
+    },
+    {
+      "id": "repeat_ji_hain",
+      "level": 0,
+      "l1_forms": [
+        "ਜੀ?",
+        "ਹੈਂ?",
+        "ਕੀ?",
+        "ਫੇਰ ਦੱਸਿਓ",
+        "ਦੁਬਾਰਾ ਬੋਲੋ"
+      ],
+      "job": "Asks for a repeat, often with a single rising syllable.",
+      "frequency": 5,
+      "transfer_risk": "A bare 'What?' or 'Hain?' sounds rude in many targets that expect 'Sorry?' or 'Pardon?'."
+    },
+    {
+      "id": "hauli_bolo",
+      "level": 0,
+      "l1_forms": [
+        "ਹੌਲੀ ਬੋਲੋ",
+        "ਜ਼ਰਾ ਹੌਲੀ",
+        "ਹੌਲੀ ਹੌਲੀ"
+      ],
+      "job": "Asks the speaker to slow down.",
+      "frequency": 3,
+      "transfer_risk": "'ਹੌਲੀ' means both 'slowly' and 'quietly', so learners ask for 'quieter' when they mean 'slower'."
+    },
+    {
+      "id": "sikh_reha_haan",
+      "level": 0,
+      "l1_forms": [
+        "ਮੈਂ ਸਿੱਖ ਰਿਹਾ ਹਾਂ",
+        "ਮੈਂ ਸਿੱਖ ਰਹੀ ਹਾਂ",
+        "ਮੈਨੂੰ ਥੋੜ੍ਹੀ ਥੋੜ੍ਹੀ ਆਉਂਦੀ ਆ"
+      ],
+      "job": "Excuses mistakes by saying you are a learner.",
+      "frequency": 3,
+      "transfer_risk": "'X comes to me' is used for knowing a language and gets calqued ('the language comes to me'); speakers also look for gendered verb endings the target may not have."
+    },
+    {
+      "id": "samjhe_check",
+      "level": 0,
+      "l1_forms": [
+        "ਸਮਝੇ?",
+        "ਸਮਝ ਆਈ?",
+        "ਪਤਾ ਲੱਗਾ?",
+        "ਠੀਕ ਆ?"
+      ],
+      "job": "Checks that the listener understood.",
+      "frequency": 4,
+      "transfer_risk": "A blunt 'Understood?' can sound condescending in the target."
+    },
+    {
+      "id": "kiven_kahinda",
+      "level": 0,
+      "l1_forms": [
+        "ਇਹਨੂੰ ਕੀ ਕਹਿੰਦੇ ਨੇ?",
+        "…ਨੂੰ ਕਿਵੇਂ ਕਹੀਦਾ?"
+      ],
+      "job": "Asks for the word for something.",
+      "frequency": 4,
+      "transfer_risk": "The impersonal 'what do they call it' frame is carried over, so speakers produce 'how is it said to this'."
+    },
+    {
+      "id": "filler_matlab",
+      "level": 0,
+      "l1_forms": [
+        "ਮਤਲਬ",
+        "ਉਹ ਕੀ ਕਹਿੰਦੇ ਨੇ",
+        "ਹਾਂ…",
+        "ਐਵੇਂ"
+      ],
+      "job": "Holds the floor while searching for a word.",
+      "frequency": 5,
+      "transfer_risk": "Punjabi fillers leak into the target and sound like foreign noise."
+    },
+    {
+      "id": "ji_honorific",
+      "level": 0,
+      "l1_forms": [
+        "ਜੀ",
+        "ਹਾਂ ਜੀ",
+        "ਨਹੀਂ ਜੀ",
+        "…ਜੀ"
+      ],
+      "job": "Adds respect to almost any utterance.",
+      "frequency": 5,
+      "transfer_risk": "Speakers hunt for a 'ji' in every sentence and over-use 'sir/madam' or formal forms."
+    },
+    {
+      "id": "mainu_chahida",
+      "level": 1,
+      "l1_forms": [
+        "ਮੈਨੂੰ … ਚਾਹੀਦਾ",
+        "ਮੈਨੂੰ … ਚਾਹੀਦੀ ਆ",
+        "ਮੈਂ … ਲੈਣਾ"
+      ],
+      "job": "States a want or need.",
+      "frequency": 5,
+      "transfer_risk": "The dative 'to me is needed' gives 'to me water needed' and drops the subject 'I want'."
+    },
+    {
+      "id": "kithe_aa",
+      "level": 1,
+      "l1_forms": [
+        "… ਕਿੱਥੇ ਆ?",
+        "… ਕਿੱਥੇ ਹੈ?",
+        "ਕਿੱਧਰ?"
+      ],
+      "job": "Asks where something is.",
+      "frequency": 5,
+      "transfer_risk": "Question words sit at the end (SOV), so speakers produce 'toilet where is?'."
+    },
+    {
+      "id": "kinne_da",
+      "level": 1,
+      "l1_forms": [
+        "ਕਿੰਨੇ ਦਾ?",
+        "ਕਿੰਨੇ ਦੀ ਆ?",
+        "ਕਿੰਨੇ ਪੈਸੇ?"
+      ],
+      "job": "Asks the price.",
+      "frequency": 5,
+      "transfer_risk": "The genitive 'of how much' is calqued into 'of how much is it'."
+    },
+    {
+      "id": "ki_gal_aa",
+      "level": 1,
+      "l1_forms": [
+        "ਕੀ ਗੱਲ ਆ?",
+        "ਕੀ ਹੋਇਆ?",
+        "ਕੀ ਹੋ ਰਿਹਾ?"
+      ],
+      "job": "Asks what's going on.",
+      "frequency": 4,
+      "transfer_risk": "A literal 'what thing is?' is unidiomatic."
+    },
+    {
+      "id": "permission_subjunctive",
+      "level": 1,
+      "l1_forms": [
+        "ਮੈਂ … ਲੈ ਲਵਾਂ?",
+        "ਬੈਠ ਜਾਵਾਂ?",
+        "ਕਰ ਸਕਦਾ ਹਾਂ?"
+      ],
+      "job": "Asks permission ('can I / shall I').",
+      "frequency": 4,
+      "transfer_risk": "Permission rides on the bare subjunctive with no 'can' or 'may'."
+    },
+    {
+      "id": "zara_softener",
+      "level": 1,
+      "l1_forms": [
+        "ਜ਼ਰਾ",
+        "ਥੋੜ੍ਹਾ",
+        "ਦਿਓ ਜੀ",
+        "ਦੇਣਾ"
+      ],
+      "job": "Softens an imperative request.",
+      "frequency": 5,
+      "transfer_risk": "A softened imperative ('give a little') replaces 'could you / please'; leaving out the target's please-form sounds bossy."
+    },
+    {
+      "id": "compound_verbs",
+      "level": 1,
+      "l1_forms": [
+        "ਲੈ ਲੈ",
+        "ਦੇ ਦਿਓ",
+        "ਖਾ ਲਓ",
+        "ਚਲੇ ਜਾਓ"
+      ],
+      "job": "Uses vector verbs for completion and politeness.",
+      "frequency": 5,
+      "transfer_risk": "Speakers double the verbs in the target ('take take')."
+    },
+    {
+      "id": "dative_states",
+      "level": 1,
+      "l1_forms": [
+        "ਮੈਨੂੰ ਭੁੱਖ ਲੱਗੀ ਆ",
+        "ਮੈਨੂੰ ਠੰਢ ਲੱਗਦੀ",
+        "ਮੈਨੂੰ ਨੀਂਦ ਆਈ"
+      ],
+      "job": "Expresses bodily states and feelings.",
+      "frequency": 4,
+      "transfer_risk": "Yields 'to me hunger is attached' instead of 'I'm hungry'."
+    },
+    {
+      "id": "address_terms",
+      "level": 1,
+      "l1_forms": [
+        "ਭਾਜੀ",
+        "ਵੀਰ ਜੀ",
+        "ਭੈਣ ਜੀ",
+        "ਆਂਟੀ ਜੀ",
+        "ਬਾਈ"
+      ],
+      "job": "Gets a stranger's attention with kin terms.",
+      "frequency": 5,
+      "transfer_risk": "Calling strangers 'brother/sister' is odd in most targets."
+    },
+    {
+      "id": "haanji_backchannel",
+      "level": 2,
+      "l1_forms": [
+        "ਹਾਂ ਜੀ",
+        "ਹਾਂਜੀ ਹਾਂਜੀ",
+        "ਹਾਂ"
+      ],
+      "job": "Agrees, or just shows you're listening.",
+      "frequency": 5,
+      "transfer_risk": "Agreeing to a negative question ('Yes, I'm not') confuses yes/no; a repeated 'yes yes' sounds impatient."
+    },
+    {
+      "id": "sahi_gal",
+      "level": 2,
+      "l1_forms": [
+        "ਸਹੀ ਗੱਲ",
+        "ਬਿਲਕੁਲ",
+        "ਠੀਕ ਆ",
+        "ਹੋਰ ਕੀ"
+      ],
+      "job": "Strongly agrees.",
+      "frequency": 5,
+      "transfer_risk": "'ਹੋਰ ਕੀ' ('what else') gets calqued as a question."
+    },
+    {
+      "id": "achha_reaction",
+      "level": 2,
+      "l1_forms": [
+        "ਅੱਛਾ",
+        "ਅੱਛਾ?",
+        "ਅੱਛਾ ਜੀ"
+      ],
+      "job": "Reacts with news-receipt or surprise.",
+      "frequency": 5,
+      "transfer_risk": "One word covers 'oh / really / I see / OK', so speakers don't vary their reactions."
+    },
+    {
+      "id": "tag_na",
+      "level": 2,
+      "l1_forms": [
+        "ਹੈ ਨਾ?",
+        "…ਨਾ",
+        "ਨਹੀਂ?"
+      ],
+      "job": "Tags a remark to invite agreement.",
+      "frequency": 5,
+      "transfer_risk": "The invariant tag is applied where the target needs agreeing tags or intonation."
+    },
+    {
+      "id": "wah_exclaim",
+      "level": 2,
+      "l1_forms": [
+        "ਵਾਹ!",
+        "ਬੱਲੇ ਬੱਲੇ",
+        "ਕਮਾਲ ਆ",
+        "ਹਾਏ"
+      ],
+      "job": "Shows enthusiasm, admiration or sympathy.",
+      "frequency": 4,
+      "transfer_risk": "The interjections are untranslatable and come out as foreign noises."
+    },
+    {
+      "id": "mainu_lagda",
+      "level": 2,
+      "l1_forms": [
+        "ਮੈਨੂੰ ਲੱਗਦਾ",
+        "ਮੇਰੇ ਖ਼ਿਆਲ ਨਾਲ",
+        "ਸ਼ਾਇਦ"
+      ],
+      "job": "Offers an opinion.",
+      "frequency": 4,
+      "transfer_risk": "The dative 'to me it seems' is calqued instead of 'I think'."
+    },
+    {
+      "id": "vaise_add",
+      "level": 2,
+      "l1_forms": [
+        "ਵੈਸੇ",
+        "ਨਾਲੇ",
+        "…ਵੀ",
+        "ਤੇ ਹਾਂ"
+      ],
+      "job": "Adds a thought or changes the topic.",
+      "frequency": 4,
+      "transfer_risk": "The postposed 'ਵੀ' (also) gets placed wrongly in the target."
+    },
+    {
+      "id": "yaar_solidarity",
+      "level": 2,
+      "l1_forms": [
+        "ਯਾਰ",
+        "ਓਏ",
+        "ਬਾਈ ਜੀ"
+      ],
+      "job": "Signals solidarity and informality.",
+      "frequency": 5,
+      "transfer_risk": "'yaar'-style address gets inserted everywhere."
+    },
+    {
+      "id": "tusi_dasso",
+      "level": 2,
+      "l1_forms": [
+        "ਤੁਸੀਂ ਦੱਸੋ",
+        "ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ?",
+        "ਤੇ ਤੁਸੀਂ?"
+      ],
+      "job": "Invites the other person to reply.",
+      "frequency": 4,
+      "transfer_risk": "The imperative 'you tell' sounds abrupt."
+    },
+    {
+      "id": "chalo_closure",
+      "level": 2,
+      "l1_forms": [
+        "ਚਲੋ",
+        "ਚਲੋ ਠੀਕ ਆ",
+        "ਕੋਈ ਨਾ"
+      ],
+      "job": "Wraps up a topic or accepts something.",
+      "frequency": 5,
+      "transfer_risk": "'ਚਲੋ' gets glossed as 'let's go'."
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ",
+      "en": "I don't know"
+    },
+    {
+      "level": 0,
+      "l1": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ",
+      "en": "I don't understand"
+    },
+    {
+      "level": 0,
+      "l1": "ਦੁਬਾਰਾ ਬੋਲੋ",
+      "en": "Say it again"
+    },
+    {
+      "level": 0,
+      "l1": "ਹੌਲੀ ਬੋਲੋ",
+      "en": "Speak slowly"
+    },
+    {
+      "level": 0,
+      "l1": "ਮੈਂ ਸਿੱਖ ਰਿਹਾ ਹਾਂ",
+      "en": "I'm learning"
+    },
+    {
+      "level": 0,
+      "l1": "ਥੋੜ੍ਹੀ ਥੋੜ੍ਹੀ ਆਉਂਦੀ ਆ",
+      "en": "I speak a little"
+    },
+    {
+      "level": 0,
+      "l1": "ਇਹਨੂੰ ਕੀ ਕਹਿੰਦੇ ਨੇ?",
+      "en": "What's this called?"
+    },
+    {
+      "level": 0,
+      "l1": "ਇਹਦਾ ਕੀ ਮਤਲਬ ਆ?",
+      "en": "What does this mean?"
+    },
+    {
+      "level": 0,
+      "l1": "ਸਮਝ ਆਈ?",
+      "en": "Do you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "ਮਾਫ਼ ਕਰਨਾ",
+      "en": "Sorry"
+    },
+    {
+      "level": 1,
+      "l1": "ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ",
+      "en": "I want water"
+    },
+    {
+      "level": 1,
+      "l1": "ਬਾਥਰੂਮ ਕਿੱਥੇ ਆ?",
+      "en": "Where is the bathroom?"
+    },
+    {
+      "level": 1,
+      "l1": "ਇਹ ਕਿੰਨੇ ਦਾ?",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "ਕੀ ਹੋਇਆ?",
+      "en": "What happened?"
+    },
+    {
+      "level": 1,
+      "l1": "ਮੈਂ ਬੈਠ ਜਾਵਾਂ?",
+      "en": "Can I sit?"
+    },
+    {
+      "level": 1,
+      "l1": "ਮੈਨੂੰ ਭੁੱਖ ਲੱਗੀ ਆ",
+      "en": "I'm hungry"
+    },
+    {
+      "level": 1,
+      "l1": "ਮੈਨੂੰ ਇਹ ਦੇ ਦਿਓ",
+      "en": "Give me this"
+    },
+    {
+      "level": 1,
+      "l1": "ਮੈਂ ਜਾਣਾ",
+      "en": "I want to go"
+    },
+    {
+      "level": 1,
+      "l1": "ਕਿੰਨੇ ਵਜੇ ਨੇ?",
+      "en": "What time is it?"
+    },
+    {
+      "level": 1,
+      "l1": "ਮੈਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਆ",
+      "en": "I need help"
+    },
+    {
+      "level": 2,
+      "l1": "ਹਾਂ ਜੀ",
+      "en": "Yes"
+    },
+    {
+      "level": 2,
+      "l1": "ਸਹੀ ਗੱਲ",
+      "en": "That's right"
+    },
+    {
+      "level": 2,
+      "l1": "ਅੱਛਾ?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "ਵਾਹ!",
+      "en": "Wow!"
+    },
+    {
+      "level": 2,
+      "l1": "ਮੈਨੂੰ ਲੱਗਦਾ…",
+      "en": "I think…"
+    },
+    {
+      "level": 2,
+      "l1": "ਤੇ ਤੁਸੀਂ?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "ਮੈਂ ਵੀ",
+      "en": "Me too"
+    },
+    {
+      "level": 2,
+      "l1": "ਹੈ ਨਾ?",
+      "en": "Isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "ਕੋਈ ਨਾ",
+      "en": "Never mind"
+    },
+    {
+      "level": 2,
+      "l1": "ਮੈਨੂੰ ਪਸੰਦ ਆ",
+      "en": "I like it"
+    }
+  ],
+  "known_side": {
+    "script": "other",
+    "freeGlue": [
+      "ਮੈਂ",
+      "ਤੂੰ",
+      "ਤੁਸੀਂ",
+      "ਉਹ",
+      "ਇਹ",
+      "ਅਸੀਂ",
+      "ਮੈਨੂੰ",
+      "ਤੁਹਾਨੂੰ",
+      "ਹੈ",
+      "ਹਾਂ",
+      "ਹੋ",
+      "ਨੇ",
+      "ਸੀ",
+      "ਆ",
+      "ਦਾ",
+      "ਦੀ",
+      "ਦੇ",
+      "ਨੂੰ",
+      "ਵਿੱਚ",
+      "ਤੇ",
+      "ਨਾਲ",
+      "ਤੋਂ",
+      "ਲਈ",
+      "ਅਤੇ",
+      "ਪਰ",
+      "ਕਿ",
+      "ਜੇ",
+      "ਤਾਂ",
+      "ਵੀ",
+      "ਹੀ",
+      "ਕੀ",
+      "ਕਿੱਥੇ",
+      "ਕੌਣ",
+      "ਕਦੋਂ",
+      "ਕਿਉਂ",
+      "ਕਿਵੇਂ",
+      "ਜੀ",
+      "ਇੱਕ",
+      "ਮੇਰਾ",
+      "ਤੁਹਾਡਾ"
+    ],
+    "negationWords": [
+      "ਨਹੀਂ",
+      "ਨਾ",
+      "ਨ੍ਹੀਂ"
+    ],
+    "npiTokens": [
+      "ਕੋਈ ਵੀ",
+      "ਕੁਝ ਵੀ",
+      "ਕਦੇ ਵੀ",
+      "ਕਿਤੇ ਵੀ",
+      "ਹਾਲੇ ਤੱਕ",
+      "ਬਿਲਕੁਲ"
+    ],
+    "glossRules": {
+      "one_form": "Each target chunk gets exactly one fixed Punjabi gloss, reused every time.",
+      "natural_order": "Gloss in natural Punjabi SOV order, never in target word order.",
+      "register": "Default to ਤੁਸੀਂ forms; add ਜੀ only if the target chunk itself carries politeness.",
+      "gender": "Use masculine verb agreement by default unless the target marks feminine; keep it consistent.",
+      "dative_idioms": "Render need/want/feel with the natural dative (ਮੈਨੂੰ … ਚਾਹੀਦਾ / ਲੱਗਦਾ) when that is how Punjabi says it.",
+      "colloquial_copula": "Use the spoken ਆ/ਹੈ consistently per course; don't alternate.",
+      "no_extra_particles": "Don't add ਤਾਂ, ਵੀ, ਹੀ or ਨਾ unless the target chunk has an equivalent.",
+      "distinct_prompts": "If two target forms differ, their Punjabi prompts must differ (e.g. ਹੌਲੀ = slowly, ਧੀਮੀ ਆਵਾਜ਼ ਵਿੱਚ = quietly).",
+      "script": "Write in standard Gurmukhi spelling, no Shahmukhi or romanisation."
+    }
+  },
+  "version": "3561c0ad601b",
+  "generated": {
+    "stage_key": "aaed273d6a9b063139812bad1ad329e46544f6092c79c40052c0c3aa402be958",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

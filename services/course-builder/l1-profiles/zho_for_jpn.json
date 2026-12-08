@@ -1,0 +1,594 @@
+{
+  "course_code": "zho_for_jpn",
+  "target_lang": "zho",
+  "known_lang": "jpn",
+  "known_profile_version": "6e4c08b7250c",
+  "pragmatic_map": [
+    {
+      "id": "sumimasen_opener",
+      "target_forms": [
+        "请问",
+        "不好意思",
+        "不好意思，请问"
+      ],
+      "example_known": "すみません、駅はどこですか。",
+      "example_target": "请问，车站在哪儿？",
+      "why": "请问 opens a question and 不好意思 apologises for interrupting; 对不起 is too heavy here."
+    },
+    {
+      "id": "wakaranai",
+      "target_forms": [
+        "我听不懂",
+        "我不明白",
+        "啊？"
+      ],
+      "example_known": "ちょっとわからないです。",
+      "example_target": "不好意思，我听不懂。",
+      "why": "听不懂 states that you did not catch it by ear, which is the usual learner situation."
+    },
+    {
+      "id": "mou_ichido",
+      "target_forms": [
+        "请再说一遍",
+        "能再说一遍吗？",
+        "不好意思，再说一遍"
+      ],
+      "example_known": "もう一度お願いします。",
+      "example_target": "请再说一遍。",
+      "why": "This is one fixed chunk; 再 placed before the verb does the work of もう一度."
+    },
+    {
+      "id": "yukkuri",
+      "target_forms": [
+        "请说慢一点",
+        "慢一点",
+        "能说慢一点吗？"
+      ],
+      "example_known": "もう少しゆっくり話してもらえますか。",
+      "example_target": "能说慢一点吗？",
+      "why": "慢一点 already means もう少しゆっくり; adding 能…吗 gives it the もらえますか politeness."
+    },
+    {
+      "id": "benkyouchuu",
+      "target_forms": [
+        "我在学中文",
+        "我的中文不太好",
+        "我只会说一点儿"
+      ],
+      "example_known": "勉強中です。まだ下手です。",
+      "example_target": "我在学中文，说得不太好。",
+      "why": "Humility comes through 不太好; 勉强 is a false friend meaning 'reluctantly'."
+    },
+    {
+      "id": "nan_te_iu",
+      "target_forms": [
+        "…用中文怎么说？",
+        "这个叫什么？",
+        "那个叫什么来着？"
+      ],
+      "example_known": "これは中国語で何て言いますか。",
+      "example_target": "这个用中文怎么说？",
+      "why": "This is one reusable frame: 怎么说 at the end, just like 何て言う."
+    },
+    {
+      "id": "kakunin",
+      "target_forms": [
+        "你是说…吗？",
+        "…对吧？",
+        "就是说…"
+      ],
+      "example_known": "明日ってことですか。",
+      "example_target": "你是说明天吗？",
+      "why": "你是说…吗 restates the point and checks it in a single frame."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "嗯……",
+        "那个……",
+        "就是……",
+        "这个……"
+      ],
+      "example_known": "えーと、あのー……",
+      "example_target": "嗯……那个……",
+      "why": "那个 is the exact counterpart of あのー, so the Japanese habit transfers directly."
+    },
+    {
+      "id": "hai_listening",
+      "target_forms": [
+        "嗯",
+        "哦",
+        "对"
+      ],
+      "example_known": "はい。",
+      "example_target": "嗯。",
+      "why": "嗯 is a neutral 'I'm listening'; 是 is not used as a backchannel."
+    },
+    {
+      "id": "chotto_trail",
+      "target_forms": [
+        "这个……有点儿……",
+        "不太方便",
+        "有点儿难"
+      ],
+      "example_known": "それはちょっと…",
+      "example_target": "这个……有点儿不方便。",
+      "why": "有点儿 is the ちょっと slot; Chinese prefers a short adjective after it, but trailing off is acceptable."
+    },
+    {
+      "id": "noun_kudasai",
+      "target_forms": [
+        "我要…",
+        "请给我…",
+        "来一个…"
+      ],
+      "example_known": "コーヒーをください。",
+      "example_target": "我要一杯咖啡。",
+      "why": "我要 is normal and polite enough in shops; it needs a measure word before the noun."
+    },
+    {
+      "id": "tai_desu_wanting",
+      "target_forms": [
+        "我想…",
+        "我想要…",
+        "我要…"
+      ],
+      "example_known": "北京に行きたいです。",
+      "example_target": "我想去北京。",
+      "why": "想 comes before the verb, and the verb comes before its object."
+    },
+    {
+      "id": "n_desu_ga_trailing",
+      "target_forms": [
+        "…，可以吗？",
+        "我想…，行吗？",
+        "…，能帮我一下吗？"
+      ],
+      "example_known": "写真を撮りたいんですが…",
+      "example_target": "我想拍照，可以吗？",
+      "why": "Chinese states the situation and then closes with a short request tag instead of trailing off."
+    },
+    {
+      "id": "doko_desu_ka",
+      "target_forms": [
+        "…在哪儿？",
+        "…在哪里？",
+        "有…吗？"
+      ],
+      "example_known": "トイレはどこですか。",
+      "example_target": "洗手间在哪儿？",
+      "why": "The topic comes first and the question word last, just as in Japanese; it only needs 在."
+    },
+    {
+      "id": "ikura_cost",
+      "target_forms": [
+        "多少钱？",
+        "这个多少钱？",
+        "一共多少钱？"
+      ],
+      "example_known": "これ、いくら？",
+      "example_target": "这个多少钱？",
+      "why": "This is a direct one-to-one chunk: 这个 + 多少钱."
+    },
+    {
+      "id": "te_mo_ii_permission",
+      "target_forms": [
+        "可以…吗？",
+        "我可以…吗？",
+        "可以吗？"
+      ],
+      "example_known": "ここに座ってもいいですか。",
+      "example_target": "我可以坐这儿吗？",
+      "why": "可以 goes before the verb and 吗 goes at the end; there is no te-form to build."
+    },
+    {
+      "id": "dropped_subject",
+      "target_forms": [
+        "我…",
+        "不知道",
+        "想去"
+      ],
+      "example_known": "行きたい。",
+      "example_target": "我想去。",
+      "why": "Chinese drops subjects less often than Japanese; keeping 我 is the safe default."
+    },
+    {
+      "id": "kore_sore_are_pointing",
+      "target_forms": [
+        "这个",
+        "那个",
+        "这+量词+名词",
+        "那+量词+名词"
+      ],
+      "example_known": "この本をください。",
+      "example_target": "我要这本书。",
+      "why": "Chinese has a two-way system: both それ and あれ become 那. A measure word follows 这/那."
+    },
+    {
+      "id": "nan_desu_ka_situation",
+      "target_forms": [
+        "这是什么？",
+        "怎么了？",
+        "出什么事了？"
+      ],
+      "example_known": "どうしたんですか。",
+      "example_target": "怎么了？",
+      "why": "怎么了 is a single fixed chunk for 'what's going on'."
+    },
+    {
+      "id": "aizuchi_hai",
+      "target_forms": [
+        "嗯",
+        "好",
+        "是吗？",
+        "明白了"
+      ],
+      "example_known": "なるほど。",
+      "example_target": "哦，明白了。",
+      "why": "Short receipt tokens are used, but less often than in Japanese."
+    },
+    {
+      "id": "chotto_refusal",
+      "target_forms": [
+        "不用了，谢谢",
+        "不用了",
+        "我再看看"
+      ],
+      "example_known": "大丈夫です。結構です。",
+      "example_target": "不用了，谢谢。",
+      "why": "A direct 不用了 softened by 谢谢 is polite; vague trailing can read as a yes."
+    },
+    {
+      "id": "aizuchi_backchannel",
+      "target_forms": [
+        "嗯",
+        "嗯嗯",
+        "对",
+        "哦",
+        "是吗"
+      ],
+      "example_known": "うんうん。",
+      "example_target": "嗯嗯。",
+      "why": "嗯 covers うん/はい, but Chinese listeners backchannel less densely, so don't overdo it."
+    },
+    {
+      "id": "sentence_final_ne_tag",
+      "target_forms": [
+        "…啊",
+        "…吧",
+        "…对吧？",
+        "…是吧？"
+      ],
+      "example_known": "いい天気ですね。",
+      "example_target": "天气真好啊！",
+      "why": "啊 carries shared feeling and 对吧 seeks agreement; 呢 is not ね."
+    },
+    {
+      "id": "sou_agreement",
+      "target_forms": [
+        "对",
+        "对对对",
+        "是啊",
+        "是吗？",
+        "原来是这样"
+      ],
+      "example_known": "そうそう。",
+      "example_target": "対对对。",
+      "why": "对 is the all-purpose そう, and 对对对 matches そうそう exactly."
+    },
+    {
+      "id": "surprise_reaction",
+      "target_forms": [
+        "啊？",
+        "真的吗？",
+        "不会吧！",
+        "天哪！"
+      ],
+      "example_known": "本当？マジで？",
+      "example_target": "真的吗？",
+      "why": "真的吗 maps directly onto 本当？"
+    },
+    {
+      "id": "empathic_evaluation",
+      "target_forms": [
+        "好厉害",
+        "太好了",
+        "真辛苦",
+        "好可爱"
+      ],
+      "example_known": "大変だね。",
+      "example_target": "真辛苦啊。",
+      "why": "Use 好/真/太 + adjective; 大变 is a false friend and does not mean 大変."
+    },
+    {
+      "id": "adding_with_kedo_shi",
+      "target_forms": [
+        "不过…",
+        "而且…",
+        "还有…",
+        "但是…"
+      ],
+      "example_known": "高いけど、おいしい。",
+      "example_target": "有点儿贵，不过很好吃。",
+      "why": "The connective opens the second clause instead of closing the first."
+    },
+    {
+      "id": "hedging_softeners",
+      "target_forms": [
+        "有点儿",
+        "可能",
+        "我觉得…",
+        "好像…",
+        "…吧"
+      ],
+      "example_known": "ちょっと高いかな。",
+      "example_target": "好像有点儿贵。",
+      "why": "好像 and 可能 take the かな/かも slot, placed up front."
+    },
+    {
+      "id": "echo_repetition",
+      "target_forms": [
+        "X？",
+        "X啊？",
+        "是X吗？"
+      ],
+      "example_known": "京都ですか。",
+      "example_target": "京都啊？",
+      "why": "Echoing the key word with rising 啊 works the same way as in Japanese."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "你呢？",
+        "你觉得呢？",
+        "怎么样？"
+      ],
+      "example_known": "田中さんは？",
+      "example_target": "你呢？",
+      "why": "呢 is exactly the 'and you?' particle, so this is a perfect match for 〜は？"
+    },
+    {
+      "id": "onaji_shared_experience",
+      "target_forms": [
+        "我也是",
+        "我也…",
+        "一样",
+        "我懂"
+      ],
+      "example_known": "私も。",
+      "example_target": "我也是。",
+      "why": "也 must sit before the verb, never at the end of the sentence."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "嗯……",
+        "那个……",
+        "就是……",
+        "怎么说呢……"
+      ],
+      "example_known": "なんか、えーと……",
+      "example_target": "就是……嗯……",
+      "why": "就是 matches なんか and 那个 matches あのー."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 4,
+      "cue": "(吃|喝|去|买|看|学|要)[\\u4e00-\\u9fff]",
+      "example": "我想喝咖啡。",
+      "why": "Japanese is SOV, so learners will want to say 咖啡喝."
+    },
+    {
+      "id": "measure_words",
+      "label": "Obligatory measure words",
+      "weight": 4,
+      "cue": "[一两三几这那哪](个|本|张|杯|只|件|位|瓶)",
+      "example": "三本书",
+      "why": "Japanese counters come after the noun or are optional; Chinese requires num+measure+noun in that order."
+    },
+    {
+      "id": "kanji_false_friends",
+      "label": "Kanji false friends",
+      "weight": 3,
+      "cue": "(手纸|汽车|勉强|丈夫|新闻|大家|走|爱人|大变)",
+      "example": "我坐汽车去。",
+      "why": "Familiar kanji mean different things: 汽车 = car, 走 = walk, 新闻 = news, 手纸 = toilet paper."
+    },
+    {
+      "id": "le_not_past",
+      "label": "了 is aspect, not past",
+      "weight": 4,
+      "cue": "了",
+      "example": "我吃了。 / 下雨了。",
+      "why": "Learners map 了 to た, but it marks completion or change and is absent in many past sentences."
+    },
+    {
+      "id": "shi_before_adjective",
+      "label": "No 是 before adjectives",
+      "weight": 4,
+      "cue": "是(很|太|好|真)",
+      "example": "我很忙。",
+      "why": "Japanese です attaches to adjectives; Chinese uses 很 + adjective, not 是."
+    },
+    {
+      "id": "bu_vs_mei",
+      "label": "Two negators",
+      "weight": 3,
+      "cue": "(不|没有?)",
+      "example": "我没去。 / 我不去。",
+      "why": "Japanese ない is one form; Chinese splits it into 不 (will/habit) and 没 (didn't/not have)."
+    },
+    {
+      "id": "zai_before_verb",
+      "label": "Location phrase before verb",
+      "weight": 3,
+      "cue": "在[\\u4e00-\\u9fff]{1,4}(吃|住|工作|学|等)",
+      "example": "我在家吃饭。",
+      "why": "で-phrases map to 在…, which must come before the verb, not anywhere in the sentence."
+    },
+    {
+      "id": "resultative_complements",
+      "label": "Verb + result complements",
+      "weight": 3,
+      "cue": "[听看找买说][不得]?(懂|到|见|完|清楚)",
+      "example": "我听不懂。",
+      "why": "Japanese has no verb+result compounds like 听懂/听不懂, so they are hard to parse and produce."
+    },
+    {
+      "id": "guo_experience",
+      "label": "过 for experience",
+      "weight": 3,
+      "cue": "过",
+      "example": "我去过北京。",
+      "why": "〜たことがある maps to a single post-verbal 过, which is easy to miss or confuse with 了."
+    },
+    {
+      "id": "ne_particle",
+      "label": "呢 is not ね",
+      "weight": 2,
+      "cue": "呢",
+      "example": "你呢？",
+      "why": "呢 means 'and you?' or marks ongoing state; it is not an agreement-seeking ね."
+    },
+    {
+      "id": "simplified_chars",
+      "label": "Simplified vs shinjitai forms",
+      "weight": 2,
+      "cue": "[们这车书话说长门开关见东]",
+      "example": "这本书",
+      "why": "Many characters look different from Japanese forms and block recognition."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "lexical_tones",
+      "label": "Four lexical tones",
+      "weight": 5,
+      "cue": "[\\u4e00-\\u9fff]",
+      "example": "妈麻马骂",
+      "why": "Japanese pitch accent is word-level and two-way; every Chinese syllable needs its own contour."
+    },
+    {
+      "id": "third_tone_sandhi",
+      "label": "Third-tone sandhi",
+      "weight": 3,
+      "cue": "(你好|很好|我想|可以|洗手|水果)",
+      "example": "你好",
+      "why": "Two third tones change to rising + low, an unfamiliar automatic rule."
+    },
+    {
+      "id": "retroflex_initials",
+      "label": "zh ch sh retroflexes",
+      "weight": 4,
+      "cue": "[这知中吃车茶是说书生]",
+      "example": "吃饭",
+      "why": "Japanese has no retroflexes; they merge into じ・ち・し."
+    },
+    {
+      "id": "aspiration_contrast",
+      "label": "Aspirated vs unaspirated",
+      "weight": 4,
+      "cue": "[跑怕他太可看去七白大个]",
+      "example": "怕 / 爸",
+      "why": "Japanese contrasts voicing (ぱ/ば), but Chinese contrasts aspiration, so b/d/g sound unvoiced."
+    },
+    {
+      "id": "u_umlaut",
+      "label": "ü vowel",
+      "weight": 3,
+      "cue": "[女绿去鱼学雨句需远月]",
+      "example": "绿",
+      "why": "Japanese has no front rounded vowel, so ü becomes ゆ or う."
+    },
+    {
+      "id": "n_ng_finals",
+      "label": "-n vs -ng finals",
+      "weight": 4,
+      "cue": "[安山上看忙方晚门们朋生英]",
+      "example": "山 / 上",
+      "why": "Japanese ん is one sound, so the 山 / 上 and 门 / 朋 contrasts are lost."
+    },
+    {
+      "id": "r_initial",
+      "label": "Retroflex r",
+      "weight": 4,
+      "cue": "[日人热肉让然认]",
+      "example": "日本人",
+      "why": "Learners substitute ら or じ, both far from Chinese r."
+    },
+    {
+      "id": "apical_vowel",
+      "label": "Buzzing -i after z/c/s/zh/ch/sh/r",
+      "weight": 3,
+      "cue": "[是知吃日字次四思词]",
+      "example": "四",
+      "why": "Learners use a Japanese い or う, so 四 sounds like し or す."
+    },
+    {
+      "id": "palatal_jqx",
+      "label": "j q x vs zh ch sh",
+      "weight": 3,
+      "cue": "[西七几谢小学家起]",
+      "example": "谢谢",
+      "why": "Both series collapse into Japanese し / ち, losing the contrast."
+    },
+    {
+      "id": "e_vowel",
+      "label": "Back unrounded e",
+      "weight": 3,
+      "cue": "[饿喝车和歌哥可了的]",
+      "example": "喝茶",
+      "why": "Japanese え is front; Chinese e is a back ɤ sound."
+    },
+    {
+      "id": "erhua",
+      "label": "儿 rhotacization",
+      "weight": 2,
+      "cue": "儿",
+      "example": "一点儿",
+      "why": "Learners add an extra syllable ある instead of r-colouring the vowel."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "(不|没有?|别)",
+      "note": "Negation comes before the verb, unlike Japanese -ない, and splits into 不 and 没."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "(吗|(.)不\\2)",
+      "note": "Ending with 吗 works like か; the A不A pattern is an extra form."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "是",
+      "note": "是 joins nouns only; adjectives take 很, which clashes with です."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(了|过|没)",
+      "note": "There is no tense: 了 and 过 are aspect markers, and the past negative is 没 without 了."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(没有|有)",
+      "note": "有 covers both ある and いる with no animacy split; the place-first order 桌子上有… is familiar."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "在",
+      "note": "在 works both as 'be at' (X在Y) and as a preposition placed before the verb."
+    }
+  },
+  "version": "f9c4912dc5c1",
+  "generated": {
+    "stage_key": "b7b5782051cb601ebe2fe93b7f5559fcf949213933044141963b4c23e0c2f56d",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

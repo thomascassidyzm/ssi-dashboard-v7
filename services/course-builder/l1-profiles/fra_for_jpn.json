@@ -1,0 +1,570 @@
+{
+  "course_code": "fra_for_jpn",
+  "target_lang": "fra",
+  "known_lang": "jpn",
+  "known_profile_version": "6e4c08b7250c",
+  "pragmatic_map": [
+    {
+      "id": "sumimasen_opener",
+      "target_forms": [
+        "Excusez-moi",
+        "Bonjour",
+        "Pardon"
+      ],
+      "example_known": "すみません、ちょっといいですか",
+      "example_target": "Bonjour, excusez-moi…",
+      "why": "French opens with 'Bonjour' before any request; skipping it sounds rude, but no apology is needed."
+    },
+    {
+      "id": "wakaranai",
+      "target_forms": [
+        "Je ne comprends pas",
+        "Pardon ?"
+      ],
+      "example_known": "わかりません",
+      "example_target": "Je ne comprends pas.",
+      "why": "One fixed chunk does the job, and 'Pardon ?' covers え？"
+    },
+    {
+      "id": "mou_ichido",
+      "target_forms": [
+        "Pardon ?",
+        "Vous pouvez répéter, s'il vous plaît ?"
+      ],
+      "example_known": "もう一度お願いします",
+      "example_target": "Vous pouvez répéter, s'il vous plaît ?",
+      "why": "'Vous pouvez…?' is a reusable polite request frame, like 〜てもらえますか."
+    },
+    {
+      "id": "yukkuri",
+      "target_forms": [
+        "Plus lentement, s'il vous plaît",
+        "Vous pouvez parler plus lentement ?"
+      ],
+      "example_known": "ゆっくりお願いします",
+      "example_target": "Plus lentement, s'il vous plaît.",
+      "why": "It mirrors the 'adverb + お願いします' shape exactly."
+    },
+    {
+      "id": "benkyouchuu",
+      "target_forms": [
+        "J'apprends le français",
+        "Je parle un peu français"
+      ],
+      "example_known": "勉強中です",
+      "example_target": "J'apprends le français.",
+      "why": "French states learner status neutrally; self-deprecation like まだ下手 sounds odd and invites reassurance."
+    },
+    {
+      "id": "nan_te_iu",
+      "target_forms": [
+        "Comment on dit … en français ?",
+        "C'est quoi, le mot ?"
+      ],
+      "example_known": "「駅」はフランス語で何て言いますか",
+      "example_target": "Comment on dit « eki » en français ?",
+      "why": "It is a frame with one slot, so the inserted word stays unchanged."
+    },
+    {
+      "id": "kakunin",
+      "target_forms": [
+        "Donc … ?",
+        "…, c'est ça ?",
+        "C'est-à-dire … ?"
+      ],
+      "example_known": "明日ってことですか",
+      "example_target": "Donc, demain, c'est ça ?",
+      "why": "Tag 'c'est ça ?' sits at the end like ですよね."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "euh",
+        "ben",
+        "alors",
+        "bon"
+      ],
+      "example_known": "えーと…",
+      "example_target": "Euh…",
+      "why": "'Euh' replaces えーと directly; Japanese fillers sound strange in French."
+    },
+    {
+      "id": "hai_listening",
+      "target_forms": [
+        "mm",
+        "d'accord",
+        "oui oui"
+      ],
+      "example_known": "はい、はい",
+      "example_target": "Mm, d'accord.",
+      "why": "A stream of 'oui' can be heard as agreement, so 'mm' is the neutral listening signal."
+    },
+    {
+      "id": "chotto_trail",
+      "target_forms": [
+        "Non, merci",
+        "C'est un peu difficile",
+        "Je ne peux pas"
+      ],
+      "example_known": "それはちょっと…",
+      "example_target": "C'est un peu difficile, désolé.",
+      "why": "French listeners don't infer refusal from trailing off; say the difficulty out loud and soften with désolé."
+    },
+    {
+      "id": "noun_kudasai",
+      "target_forms": [
+        "…, s'il vous plaît",
+        "Je voudrais …"
+      ],
+      "example_known": "コーヒーをください",
+      "example_target": "Un café, s'il vous plaît.",
+      "why": "Noun + fixed tag maps one-to-one onto 〜お願いします."
+    },
+    {
+      "id": "tai_desu_wanting",
+      "target_forms": [
+        "Je voudrais + infinitive/noun",
+        "Je veux"
+      ],
+      "example_known": "駅に行きたいんですが",
+      "example_target": "Je voudrais aller à la gare.",
+      "why": "'Je voudrais' is one polite chunk, and the verb that follows never changes form."
+    },
+    {
+      "id": "n_desu_ga_trailing",
+      "target_forms": [
+        "… Vous pouvez m'aider ?",
+        "Je cherche …"
+      ],
+      "example_known": "財布をなくしたんですが…",
+      "example_target": "J'ai perdu mon portefeuille. Vous pouvez m'aider ?",
+      "why": "French expects the request to be said aloud; add a fixed request chunk after the situation."
+    },
+    {
+      "id": "doko_desu_ka",
+      "target_forms": [
+        "… c'est où ?",
+        "Où est … ?",
+        "Il y a … ?"
+      ],
+      "example_known": "トイレはどこですか",
+      "example_target": "Les toilettes, c'est où ?",
+      "why": "The 'topic, c'est où ?' order keeps the Japanese topic-first, question-last shape."
+    },
+    {
+      "id": "ikura_cost",
+      "target_forms": [
+        "C'est combien ?",
+        "Ça fait combien ?"
+      ],
+      "example_known": "これ、いくら？",
+      "example_target": "C'est combien ?",
+      "why": "One frozen chunk is enough; 'Ça fait combien ?' asks for the total, like 全部で."
+    },
+    {
+      "id": "te_mo_ii_permission",
+      "target_forms": [
+        "Je peux + infinitive ?",
+        "Je peux ?"
+      ],
+      "example_known": "写真を撮ってもいいですか",
+      "example_target": "Je peux prendre une photo ?",
+      "why": "'Je peux' + an unchanged infinitive with rising intonation; no inversion is needed."
+    },
+    {
+      "id": "dropped_subject",
+      "target_forms": [
+        "je",
+        "c'est",
+        "ça",
+        "il"
+      ],
+      "example_known": "行きたい",
+      "example_target": "Je veux y aller.",
+      "why": "French verbs need an explicit subject; 'je', 'c'est' and 'ça' are the default fillers."
+    },
+    {
+      "id": "kore_sore_are_pointing",
+      "target_forms": [
+        "ça",
+        "celui-ci / celui-là",
+        "ce … -ci / -là"
+      ],
+      "example_known": "これください",
+      "example_target": "Ça, s'il vous plaît.",
+      "why": "'Ça' covers これ, それ and あれ, so there's no distance choice to make while pointing."
+    },
+    {
+      "id": "nan_desu_ka_situation",
+      "target_forms": [
+        "C'est quoi ?",
+        "Qu'est-ce qui se passe ?",
+        "Il y a un problème ?"
+      ],
+      "example_known": "何かあったんですか",
+      "example_target": "Qu'est-ce qui se passe ?",
+      "why": "Learn these as fixed chunks; 'C'est quoi ?' keeps the question word at the end like 何ですか."
+    },
+    {
+      "id": "aizuchi_hai",
+      "target_forms": [
+        "d'accord",
+        "ah bon",
+        "je vois",
+        "oui"
+      ],
+      "example_known": "なるほど",
+      "example_target": "Je vois.",
+      "why": "'D'accord' marks that information was received; 'ah bon' marks it as new."
+    },
+    {
+      "id": "chotto_refusal",
+      "target_forms": [
+        "Non, merci",
+        "Ça va, merci"
+      ],
+      "example_known": "大丈夫です",
+      "example_target": "Ça va, merci.",
+      "why": "'Ça va, merci' is the polite decline that matches 大丈夫です; a plain 'non merci' is not rude."
+    },
+    {
+      "id": "aizuchi_backchannel",
+      "target_forms": [
+        "mm",
+        "oui",
+        "ah oui",
+        "d'accord"
+      ],
+      "example_known": "うんうん、へえ",
+      "example_target": "Mm… ah oui ?",
+      "why": "French backchannels less densely than Japanese; occasional 'mm' and 'ah oui' are enough."
+    },
+    {
+      "id": "sentence_final_ne_tag",
+      "target_forms": [
+        "…, hein ?",
+        "…, non ?",
+        "…, n'est-ce pas ?"
+      ],
+      "example_known": "いい天気ですね",
+      "example_target": "Il fait beau, hein ?",
+      "why": "A final tag seeks agreement exactly like ね."
+    },
+    {
+      "id": "sou_agreement",
+      "target_forms": [
+        "Oui",
+        "C'est vrai",
+        "Exactement",
+        "Ah bon ?"
+      ],
+      "example_known": "そうなんですか",
+      "example_target": "Ah bon ?",
+      "why": "No single word covers all of そう; 'c'est vrai' is for agreeing and 'ah bon' for news."
+    },
+    {
+      "id": "surprise_reaction",
+      "target_forms": [
+        "Quoi ?",
+        "C'est vrai ?",
+        "Non !",
+        "Sérieux ?"
+      ],
+      "example_known": "マジで？",
+      "example_target": "Sérieux ?",
+      "why": "These are short one-word reactions that work the same way as the Japanese."
+    },
+    {
+      "id": "empathic_evaluation",
+      "target_forms": [
+        "Super !",
+        "Génial !",
+        "C'est dur",
+        "Oh là là"
+      ],
+      "example_known": "大変だね",
+      "example_target": "Oh là là, c'est dur.",
+      "why": "'C'est' + adjective is one reusable frame for all evaluations."
+    },
+    {
+      "id": "adding_with_kedo_shi",
+      "target_forms": [
+        "mais",
+        "et puis",
+        "en plus",
+        "et"
+      ],
+      "example_known": "高いけど、おいしい",
+      "example_target": "C'est cher, mais c'est bon.",
+      "why": "French puts the connector at the start of the next clause; ending on 'mais…' just sounds cut off."
+    },
+    {
+      "id": "hedging_softeners",
+      "target_forms": [
+        "un peu",
+        "je pense",
+        "peut-être",
+        "un peu … quand même"
+      ],
+      "example_known": "ちょっと高いかな",
+      "example_target": "C'est un peu cher, je pense.",
+      "why": "'Un peu' = ちょっと and a final 'je pense' = かな/と思う."
+    },
+    {
+      "id": "echo_repetition",
+      "target_forms": [
+        "X ?",
+        "Ah, X ?"
+      ],
+      "example_known": "京都ですか",
+      "example_target": "Ah, Kyoto ?",
+      "why": "Echoing with rising intonation works identically in French."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Et vous ?",
+        "Et toi ?",
+        "Tu en penses quoi ?"
+      ],
+      "example_known": "田中さんは？",
+      "example_target": "Et vous ?",
+      "why": "'Et vous ?' mirrors the 〇〇は？ handover exactly."
+    },
+    {
+      "id": "onaji_shared_experience",
+      "target_forms": [
+        "Moi aussi",
+        "Moi non plus",
+        "Pareil",
+        "Je comprends"
+      ],
+      "example_known": "私も",
+      "example_target": "Moi aussi.",
+      "why": "After a negative statement it becomes 'moi non plus', even though Japanese still says 私も."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "euh",
+        "bon",
+        "ben",
+        "alors"
+      ],
+      "example_known": "まあ…",
+      "example_target": "Bon…",
+      "why": "'Bon' softens entry into a turn the way まあ does."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 4,
+      "cue": "\\b(je|tu|il|elle|on|nous|vous|ils|elles) [a-zéèêàç]+ (le|la|les|un|une|des|du)\\b",
+      "example": "Je mange une pomme.",
+      "why": "In Japanese the verb comes last; in French it sits in the middle, before the object."
+    },
+    {
+      "id": "split_negation",
+      "label": "ne … pas around the verb",
+      "weight": 4,
+      "cue": "\\bne\\b|\\bn'|\\bpas\\b",
+      "example": "Je ne sais pas.",
+      "why": "Japanese marks negation with one suffix (-nai), but French wraps the verb in two words and often drops 'ne' in speech."
+    },
+    {
+      "id": "si_answer",
+      "label": "si / non to negative questions",
+      "weight": 4,
+      "cue": "\\bsi\\b",
+      "example": "Tu ne viens pas ? — Si !",
+      "why": "Japanese はい confirms the negative statement; French 'non' does that, and 'si' contradicts it."
+    },
+    {
+      "id": "grammatical_gender",
+      "label": "Gendered articles",
+      "weight": 3,
+      "cue": "\\b(le|la|un|une)\\b",
+      "example": "le train, la gare",
+      "why": "Japanese has no articles or gender, so the article has to be learned with every noun."
+    },
+    {
+      "id": "elision_boundaries",
+      "label": "Elision blurs words",
+      "weight": 3,
+      "cue": "\\b[ljdnmstc]'|qu'",
+      "example": "J'ai l'adresse.",
+      "why": "Words fuse in French, so a kana-style word-by-word parse fails."
+    },
+    {
+      "id": "partitive",
+      "label": "du / de la / des",
+      "weight": 3,
+      "cue": "\\b(du|des|de la)\\b",
+      "example": "Je voudrais du pain.",
+      "why": "Japanese leaves quantity unmarked, but French requires a partitive article."
+    },
+    {
+      "id": "clitic_pronouns",
+      "label": "Pronouns before the verb",
+      "weight": 4,
+      "cue": "\\b(je|tu|il|elle|on|nous|vous) (le|la|les|lui|leur|y|en)\\b",
+      "example": "Je le prends.",
+      "why": "Object pronouns move in front of the verb, and y/en have no Japanese equivalent."
+    },
+    {
+      "id": "tu_vous",
+      "label": "tu vs vous",
+      "weight": 2,
+      "cue": "\\b(tu|vous|toi)\\b",
+      "example": "Vous êtes japonais ?",
+      "why": "Politeness is carried by the pronoun choice, not by verb endings like です/ます."
+    },
+    {
+      "id": "silent_plural",
+      "label": "Plural is mostly silent",
+      "weight": 2,
+      "cue": "\\b(les|des|ces|mes)\\b",
+      "example": "les trains",
+      "why": "Plural is heard only on the article, which is easy to miss when the noun sounds the same."
+    },
+    {
+      "id": "intonation_question",
+      "label": "Questions by pitch alone",
+      "weight": 2,
+      "cue": "\\?",
+      "example": "Tu viens ?",
+      "why": "French has no か marker; a plain statement plus rising pitch is a question."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "front_rounded_u",
+      "label": "u [y] vs ou [u]",
+      "weight": 5,
+      "cue": "(?<!o)u",
+      "example": "tu / tout",
+      "why": "Japanese has no [y], so 'tu' and 'tout' merge and change meaning."
+    },
+    {
+      "id": "nasal_vowels",
+      "label": "Nasal vowels",
+      "weight": 4,
+      "cue": "(an|en|on|in|un|ain|ein)(?![aeiouyn])",
+      "example": "bon vin blanc",
+      "why": "Learners add an 'n' (bon → bonn) and confuse an, on and in."
+    },
+    {
+      "id": "uvular_r",
+      "label": "French r",
+      "weight": 4,
+      "cue": "r",
+      "example": "Paris, rouge",
+      "why": "The Japanese flap ら is heard as 'l' or 'd'; the French r is made in the throat."
+    },
+    {
+      "id": "epenthetic_vowels",
+      "label": "Consonant clusters",
+      "weight": 4,
+      "cue": "[bcdfgkptv][rl]|str|s[pkt]",
+      "example": "très, train, croissant",
+      "why": "Learners insert a vowel (tsu-rè), which breaks the rhythm and recognition."
+    },
+    {
+      "id": "final_consonant",
+      "label": "Word-final consonants",
+      "weight": 3,
+      "cue": "[^aeiouyéè ]e\\b",
+      "example": "bonne, cinq, grande",
+      "why": "Learners add -u or -o after a final consonant (bonnu)."
+    },
+    {
+      "id": "ti_di_si",
+      "label": "ti/tu/di/si palatalised",
+      "weight": 3,
+      "cue": "t[iuy]|d[iuy]|s[iy]",
+      "example": "petit, merci, dix",
+      "why": "Japanese rules turn ti→chi, tu→tsu, di→ji, si→shi."
+    },
+    {
+      "id": "v_b",
+      "label": "v vs b",
+      "weight": 3,
+      "cue": "v",
+      "example": "vous / bout",
+      "why": "Japanese ヴ is usually said as b, so 'vin' becomes 'bain'."
+    },
+    {
+      "id": "eu_vowels",
+      "label": "eu / œu / schwa",
+      "weight": 3,
+      "cue": "eu|œu|\\b(je|le|ce|de|me|te|se|ne|que)\\b",
+      "example": "deux, sœur, le",
+      "why": "These rounded front vowels don't exist in Japanese and get replaced with u or e."
+    },
+    {
+      "id": "zh_sound",
+      "label": "j [ʒ]",
+      "weight": 2,
+      "cue": "j|g[eiy]",
+      "example": "je, rouge",
+      "why": "It comes out as じ [dʑ], with a stop instead of a smooth friction sound."
+    },
+    {
+      "id": "liaison",
+      "label": "Liaison",
+      "weight": 2,
+      "cue": "[stxz] [aeiouyéèh]",
+      "example": "vous avez, les amis",
+      "why": "Silent letters reappear before a vowel, which goes against spelling-based reading."
+    },
+    {
+      "id": "silent_letters",
+      "label": "Silent final letters",
+      "weight": 2,
+      "cue": "(s|t|d|x|ent)\\b",
+      "example": "ils parlent",
+      "why": "Katakana-style reading pronounces every letter."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\bne\\b|\\bn'|\\bpas\\b",
+      "note": "Two-part ne…pas wraps the verb, unlike the single -nai suffix; spoken French drops 'ne', which helps."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?|est-ce que",
+      "note": "Rising intonation on a statement works, and 'est-ce que' is like a fronted か."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(suis|es|est|sommes|êtes|sont)\\b|c'est",
+      "note": "être changes with the person, but 'c'est' covers most uses of です."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(ai|as|a|avons|avez|ont|suis|es|est|sommes|êtes|sont) [a-zéèêàç]+(é|i|u|is|it)\\b",
+      "note": "Passé composé needs a choice of avoir or être plus a participle, versus a single -ta suffix."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "il y a",
+      "note": "'Il y a' is one frozen chunk with no いる/ある animacy split."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(à|au|aux|en|dans|chez|sur|sous)\\b",
+      "note": "Prepositions come before the noun, and à/au/en depends on gender, unlike the single postposition に/で."
+    }
+  },
+  "version": "4dad04c1648a",
+  "generated": {
+    "stage_key": "e4840e185d18a658b5000b74be2ca2099d21e8565e10a0f9dc040904e8ddfc6f",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

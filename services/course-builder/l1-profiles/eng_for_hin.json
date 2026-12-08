@@ -1,0 +1,534 @@
+{
+  "course_code": "eng_for_hin",
+  "target_lang": "eng",
+  "known_lang": "hin",
+  "known_profile_version": "7a2f26e2c2f7",
+  "pragmatic_map": [
+    {
+      "id": "pata_nahi",
+      "target_forms": [
+        "I don't know.",
+        "No idea.",
+        "I'm not sure."
+      ],
+      "example_known": "पता नहीं यार।",
+      "example_target": "I don't know.",
+      "why": "One fixed chunk does the closing job; 'No idea' is the shrug version."
+    },
+    {
+      "id": "samajh_nahi_aaya",
+      "target_forms": [
+        "Sorry?",
+        "I don't understand.",
+        "Sorry, what?"
+      ],
+      "example_known": "समझ में नहीं आया।",
+      "example_target": "Sorry, I don't understand.",
+      "why": "English opens repair with 'Sorry?', not a bare 'What?', which sounds rude."
+    },
+    {
+      "id": "phir_se_boliye",
+      "target_forms": [
+        "Can you say that again?",
+        "Again, please.",
+        "Sorry?"
+      ],
+      "example_known": "फिर से बोलिए।",
+      "example_target": "Can you say that again, please?",
+      "why": "A 'Can you...?' frame replaces the imperative so it doesn't sound like an order."
+    },
+    {
+      "id": "dheere_boliye",
+      "target_forms": [
+        "Slowly, please.",
+        "Can you speak slowly?",
+        "A bit slower, please."
+      ],
+      "example_known": "थोड़ा धीरे बोलिए।",
+      "example_target": "Can you speak a bit slower, please?",
+      "why": "It reuses the same 'Can you...?' frame, with 'please' as the softener."
+    },
+    {
+      "id": "seekh_raha_hoon",
+      "target_forms": [
+        "I'm learning English.",
+        "I'm still learning."
+      ],
+      "example_known": "मैं अभी सीख रहा हूँ।",
+      "example_target": "I'm still learning.",
+      "why": "There is no gender split. 'I'm' is fixed for everyone."
+    },
+    {
+      "id": "samjhe_check",
+      "target_forms": [
+        "Okay?",
+        "You know?",
+        "Does that make sense?"
+      ],
+      "example_known": "समझ गए?",
+      "example_target": "Does that make sense?",
+      "why": "'Understand?' sounds teacherly in English, so 'Okay?' or 'Does that make sense?' is softer."
+    },
+    {
+      "id": "kya_kahte_hain",
+      "target_forms": [
+        "What's the word for...?",
+        "What's this called?",
+        "What does ... mean?",
+        "How do you say...?"
+      ],
+      "example_known": "इसको अंग्रेज़ी में क्या कहते हैं?",
+      "example_target": "What's this called in English?",
+      "why": "These are fixed chunks, and 'What's the word...' also works as a filler while searching."
+    },
+    {
+      "id": "matlab_filler",
+      "target_forms": [
+        "I mean...",
+        "Like...",
+        "Um...",
+        "Well..."
+      ],
+      "example_known": "मतलब, वो क्या है ना...",
+      "example_target": "I mean... well...",
+      "why": "'I mean' maps directly onto मतलब and holds the turn."
+    },
+    {
+      "id": "haan_ji_backchannel",
+      "target_forms": [
+        "Yeah.",
+        "Okay.",
+        "Mm-hm.",
+        "Right."
+      ],
+      "example_known": "हाँ जी, हाँ जी।",
+      "example_target": "Yeah, right.",
+      "why": "English backchannels are short. 'Yes yes' can sound impatient."
+    },
+    {
+      "id": "mujhe_chahiye",
+      "target_forms": [
+        "Can I have...?",
+        "I'd like...",
+        "... please."
+      ],
+      "example_known": "मुझे एक चाय चाहिए।",
+      "example_target": "Can I have a tea, please?",
+      "why": "'I want' sounds blunt, so the question frame plus 'please' does the polite job."
+    },
+    {
+      "id": "kahan_hai",
+      "target_forms": [
+        "Where is...?",
+        "Where's the...?"
+      ],
+      "example_known": "स्टेशन कहाँ है?",
+      "example_target": "Where's the station?",
+      "why": "Same job. The learner just has to front 'where' and use 'is'."
+    },
+    {
+      "id": "kitne_ka",
+      "target_forms": [
+        "How much is it?",
+        "How much?",
+        "Can you do it for ...?"
+      ],
+      "example_known": "कितने का दोगे?",
+      "example_target": "Can you do it for 200?",
+      "why": "'How much' covers price, and 'Can you do...' opens bargaining."
+    },
+    {
+      "id": "kya_hua",
+      "target_forms": [
+        "What happened?",
+        "What's going on?",
+        "What's wrong?"
+      ],
+      "example_known": "क्या हुआ?",
+      "example_target": "What happened?",
+      "why": "These map almost one to one as fixed chunks."
+    },
+    {
+      "id": "kar_sakta_hoon",
+      "target_forms": [
+        "Can I...?",
+        "Is it okay if I...?",
+        "Is that okay?"
+      ],
+      "example_known": "मैं यहाँ बैठ सकता हूँ?",
+      "example_target": "Can I sit here?",
+      "why": "'Can I' plus a bare verb is the single frame for all of these."
+    },
+    {
+      "id": "zara_softener",
+      "target_forms": [
+        "please",
+        "just",
+        "a bit",
+        "excuse me"
+      ],
+      "example_known": "भैया, ज़रा पानी देना।",
+      "example_target": "Excuse me, can I have some water, please?",
+      "why": "Kin terms like भैया and दीदी don't carry over, so 'excuse me' plus 'please' builds rapport instead."
+    },
+    {
+      "id": "aap_tum",
+      "target_forms": [
+        "you",
+        "please",
+        "Can you...?",
+        "Could you...?"
+      ],
+      "example_known": "आप बैठिए / तुम बैठो।",
+      "example_target": "Please sit down.",
+      "why": "There is one 'you' for everyone. Politeness moves into 'please' and 'Could you'."
+    },
+    {
+      "id": "hai_kya",
+      "target_forms": [
+        "Do you have...?",
+        "Is there...?",
+        "Have you got...?"
+      ],
+      "example_known": "दूध है क्या?",
+      "example_target": "Do you have milk?",
+      "why": "'Do you have' replaces the bare '... है?' frame."
+    },
+    {
+      "id": "chalo_chalein",
+      "target_forms": [
+        "Let's go.",
+        "Shall we go?",
+        "I'm off."
+      ],
+      "example_known": "चलो, चलते हैं।",
+      "example_target": "Okay, let's go.",
+      "why": "'Let's' plus a verb is a single chunk for proposing."
+    },
+    {
+      "id": "hai_na_tag",
+      "target_forms": [
+        "right?",
+        "isn't it?",
+        "yeah?"
+      ],
+      "example_known": "मौसम अच्छा है, है ना?",
+      "example_target": "Nice weather, right?",
+      "why": "'Right?' is one invariant tag that avoids the changing 'isn't it / don't you' tags."
+    },
+    {
+      "id": "accha_reaction",
+      "target_forms": [
+        "Oh, okay.",
+        "Oh really?",
+        "I see."
+      ],
+      "example_known": "अच्छा? मुझे नहीं पता था।",
+      "example_target": "Oh really? I didn't know that.",
+      "why": "'Oh really?' carries the surprise and 'I see' carries the acknowledgement."
+    },
+    {
+      "id": "sahi_hai",
+      "target_forms": [
+        "Exactly.",
+        "True.",
+        "Yeah, totally.",
+        "That's right."
+      ],
+      "example_known": "सही बात है।",
+      "example_target": "That's true.",
+      "why": "These are short fixed agreement chunks."
+    },
+    {
+      "id": "yaar_address",
+      "target_forms": [
+        "man",
+        "mate",
+        "dude",
+        "oh"
+      ],
+      "example_known": "अरे यार, क्या कर रहे हो?",
+      "example_target": "Oh man, what are you doing?",
+      "why": "'Man' or 'oh man' carries the casual intimacy. Avoid overuse."
+    },
+    {
+      "id": "wah_kya_baat",
+      "target_forms": [
+        "Wow!",
+        "Really?",
+        "No way!",
+        "That's amazing!"
+      ],
+      "example_known": "अरे वाह! सच में?",
+      "example_target": "Wow! Really?",
+      "why": "One-word exclamations do the job with almost no grammar."
+    },
+    {
+      "id": "mujhe_lagta_hai",
+      "target_forms": [
+        "I think...",
+        "By the way...",
+        "And also..."
+      ],
+      "example_known": "मुझे लगता है वो नहीं आएगा।",
+      "example_target": "I think he won't come.",
+      "why": "'I think' plus a normal sentence is the single opinion frame."
+    },
+    {
+      "id": "aap_batao",
+      "target_forms": [
+        "And you?",
+        "What about you?",
+        "What do you think?"
+      ],
+      "example_known": "और आप?",
+      "example_target": "And you?",
+      "why": "Same job with near-identical structure."
+    },
+    {
+      "id": "to_phir",
+      "target_forms": [
+        "So...",
+        "Then...",
+        "And then..."
+      ],
+      "example_known": "तो फिर क्या करें?",
+      "example_target": "So what do we do?",
+      "why": "'So' maps onto तो as the main linker."
+    },
+    {
+      "id": "koi_baat_nahi",
+      "target_forms": [
+        "No problem.",
+        "It's okay.",
+        "Never mind.",
+        "Don't worry."
+      ],
+      "example_known": "कोई बात नहीं।",
+      "example_target": "No problem.",
+      "why": "These are fixed chunks. 'Never mind' covers छोड़ो."
+    },
+    {
+      "id": "main_bhi",
+      "target_forms": [
+        "Me too.",
+        "Me neither.",
+        "So do I."
+      ],
+      "example_known": "मुझे भी।",
+      "example_target": "Me too.",
+      "why": "'Me too' is one form for all persons. 'Me neither' is needed after a negative."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "SVO word order vs Hindi SOV",
+      "weight": 5,
+      "cue": "\\b(i|you|he|she|we|they) (eat|drink|want|like|see|have)\\b",
+      "example": "I drink tea.",
+      "why": "Hindi puts the verb last, so learners produce 'I tea drink'."
+    },
+    {
+      "id": "articles",
+      "label": "a / an / the",
+      "weight": 4,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "Can I have a tea?",
+      "why": "Hindi has no articles, so they get dropped or misused."
+    },
+    {
+      "id": "do_support",
+      "label": "do-support in questions and negatives",
+      "weight": 5,
+      "cue": "\\b(do|does|did|don't|doesn't|didn't)\\b",
+      "example": "Do you have milk?",
+      "why": "Hindi has no auxiliary 'do', so learners say 'You have milk?' or 'I not know'."
+    },
+    {
+      "id": "prepositions",
+      "label": "prepositions before the noun",
+      "weight": 4,
+      "cue": "\\b(in|on|at|to|from|with)\\b",
+      "example": "on the table",
+      "why": "Hindi uses postpositions (मेज़ पर), so order and choice of preposition are mis-mapped."
+    },
+    {
+      "id": "third_person_s",
+      "label": "third person -s",
+      "weight": 3,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She likes tea.",
+      "why": "Hindi marks agreement differently, so '-s' is dropped."
+    },
+    {
+      "id": "mujhe_experiencer",
+      "label": "dative experiencer to nominative subject",
+      "weight": 4,
+      "cue": "\\bi (like|need|know|think|feel)\\b",
+      "example": "I like it.",
+      "why": "मुझे पसंद है becomes 'To me like', so learners must flip to 'I like'."
+    },
+    {
+      "id": "wh_fronting",
+      "label": "question word fronting",
+      "weight": 3,
+      "cue": "^(what|where|when|why|how|who)\\b",
+      "example": "Where is the station?",
+      "why": "Hindi keeps क्या and कहाँ in place, so learners say 'Station is where?'."
+    },
+    {
+      "id": "progressive_overuse",
+      "label": "overuse of -ing for states",
+      "weight": 2,
+      "cue": "\\b(am|is|are) (knowing|wanting|liking|having)\\b",
+      "example": "I know (not 'I am knowing')",
+      "why": "The Hindi रहा construction gets transferred to stative verbs."
+    },
+    {
+      "id": "plural_count",
+      "label": "plural -s and count nouns",
+      "weight": 2,
+      "cue": "\\b(two|three|many|some) \\w+s\\b",
+      "example": "two bananas",
+      "why": "Learners drop the plural after numerals, as in Hindi."
+    },
+    {
+      "id": "tag_questions",
+      "label": "variable tag questions",
+      "weight": 2,
+      "cue": "\\b(isn't it|aren't you|don't you|didn't you)\\?",
+      "example": "You're coming, aren't you?",
+      "why": "है ना is invariant, so 'isn't it?' gets used everywhere."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w",
+      "label": "v vs w",
+      "weight": 4,
+      "cue": "\\b(w|v)",
+      "example": "very well",
+      "why": "Hindi व covers both sounds, so 'vest' and 'west' merge."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th (θ ð)",
+      "weight": 3,
+      "cue": "th",
+      "example": "I think that's three.",
+      "why": "These become dental त/द or थ, as in 'tink' and 'dat'."
+    },
+    {
+      "id": "z_sound",
+      "label": "z",
+      "weight": 3,
+      "cue": "z|s\\b",
+      "example": "Is it easy?",
+      "why": "/z/ is often realised as ज or स."
+    },
+    {
+      "id": "initial_s_cluster",
+      "label": "initial s-clusters",
+      "weight": 4,
+      "cue": "\\bs[ptkml]",
+      "example": "school, station, speak",
+      "why": "An epenthetic vowel gets inserted, as in 'iskool' and 'istation'."
+    },
+    {
+      "id": "final_clusters",
+      "label": "final consonant clusters",
+      "weight": 3,
+      "cue": "(st|nd|ks|ts|kt|nt)\\b",
+      "example": "next, asked",
+      "why": "Final consonants get dropped or split with a vowel."
+    },
+    {
+      "id": "retroflex_t_d",
+      "label": "alveolar t/d heard as retroflex",
+      "weight": 2,
+      "cue": "[td]",
+      "example": "today",
+      "why": "English t/d get mapped to ट/ड. This is mostly intelligible but marked."
+    },
+    {
+      "id": "aspiration",
+      "label": "aspiration of p t k",
+      "weight": 2,
+      "cue": "\\b[ptk][aeiou]",
+      "example": "pen, ten, car",
+      "why": "Hindi contrasts aspirated and unaspirated sounds, so learners under-aspirate or misplace aspiration."
+    },
+    {
+      "id": "word_stress",
+      "label": "lexical stress",
+      "weight": 3,
+      "cue": "\\w{3,}(tion|ity|ic|ous)\\b",
+      "example": "comfortable, information",
+      "why": "Hindi stress is weak and syllable-timed, so the stress pattern is misplaced."
+    },
+    {
+      "id": "schwa_reduction",
+      "label": "weak forms and schwa",
+      "weight": 3,
+      "cue": "\\b(a|the|to|of|can|and)\\b",
+      "example": "I can go to the shop.",
+      "why": "Learners give full vowels to function words, which breaks English rhythm."
+    },
+    {
+      "id": "ae_e_vowels",
+      "label": "æ vs e",
+      "weight": 2,
+      "cue": "a[^aeiou]",
+      "example": "bad / bed",
+      "why": "These map onto ऐ and ए inconsistently."
+    },
+    {
+      "id": "spelling_pronunciation",
+      "label": "spelling-based pronunciation",
+      "weight": 2,
+      "cue": "(ough|gh|kn|wr|mb\\b)",
+      "example": "knife, thought",
+      "why": "Devanagari is phonemic, so learners pronounce silent letters."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\b(don't|doesn't|didn't|not|isn't|aren't|can't)\\b",
+      "note": "Hindi नहीं comes before the verb with no auxiliary, so 'do not' and 'isn't' are a real hurdle."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|have)\\b",
+      "note": "Hindi uses intonation or क्या without inversion, so fronting the auxiliary must be drilled."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|'m|'s|'re)\\b",
+      "note": "Hindi has है/हूँ/हैं, so the copula concept exists; only its position (before the complement) and the choice of form need care."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b\\w+ed\\b|\\b(went|had|was|were|did|saw|said)\\b",
+      "note": "Irregular past forms and did-support for past questions and negatives are hard; Hindi ergative-ने doesn't transfer."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|'s)\\b",
+      "note": "Hindi says 'X है' with a locative and has no dummy subject, so 'there is' is unfamiliar."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|next to) the\\b",
+      "note": "Hindi postpositions are reversed in English, and the choice of in, on or at is not one-to-one."
+    }
+  },
+  "version": "78e7e4382db2",
+  "generated": {
+    "stage_key": "56bd4f4beb61d3aff61292fb39a6b9b2d4bf76e52dbcd0517461bbd22ae9a56b",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

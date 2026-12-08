@@ -1,0 +1,568 @@
+{
+  "course_code": "cym_anthem_for_jpn",
+  "target_lang": "cym",
+  "known_lang": "jpn",
+  "known_profile_version": "6e4c08b7250c",
+  "pragmatic_map": [
+    {
+      "id": "sumimasen_opener",
+      "target_forms": [
+        "Esgusodwch fi",
+        "Sori"
+      ],
+      "example_known": "すみません、ちょっと。",
+      "example_target": "Esgusodwch fi.",
+      "why": "One fixed phrase gets attention and apologises for interrupting, so it maps neatly onto すみません."
+    },
+    {
+      "id": "wakaranai",
+      "target_forms": [
+        "Dw i ddim yn deall",
+        "Sori?"
+      ],
+      "example_known": "わかりません。",
+      "example_target": "Dw i ddim yn deall.",
+      "why": "Learn it as one unbroken chunk. Sori? does the job of え？."
+    },
+    {
+      "id": "mou_ichido",
+      "target_forms": [
+        "Eto, os gwelwch yn dda",
+        "Unwaith eto, plîs"
+      ],
+      "example_known": "もう一度お願いします。",
+      "example_target": "Unwaith eto, os gwelwch yn dda.",
+      "why": "It is the same pattern as Japanese: a short adverb plus a fixed please tag."
+    },
+    {
+      "id": "yukkuri",
+      "target_forms": [
+        "Yn araf, os gwelwch yn dda",
+        "Yn arafach, plîs"
+      ],
+      "example_known": "ゆっくりお願いします。",
+      "example_target": "Yn araf, os gwelwch yn dda.",
+      "why": "Adverb plus please mirrors ゆっくりお願いします without needing a full verb clause."
+    },
+    {
+      "id": "benkyouchuu",
+      "target_forms": [
+        "Dw i'n dysgu Cymraeg",
+        "Dysgwr dw i",
+        "Dim ond tipyn bach o Gymraeg sy gen i"
+      ],
+      "example_known": "勉強中です。",
+      "example_target": "Dw i'n dysgu Cymraeg.",
+      "why": "Declaring learner status is warmly received. A plain statement is humble enough, with no self-deprecation needed."
+    },
+    {
+      "id": "nan_te_iu",
+      "target_forms": [
+        "Beth yw ... yn Gymraeg?",
+        "Sut mae dweud ...?",
+        "Beth oedd e eto?"
+      ],
+      "example_known": "「りんご」は何て言いますか。",
+      "example_target": "Beth yw 'apple' yn Gymraeg?",
+      "why": "Learn one frame with a slot. The question word comes first, unlike Japanese."
+    },
+    {
+      "id": "kakunin",
+      "target_forms": [
+        "Felly ...?",
+        "..., ie?"
+      ],
+      "example_known": "つまり明日ですか？",
+      "example_target": "Felly, yfory?",
+      "why": "Felly plus a restated noun does the job of つまり〜？ with no grammar needed."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "Ym...",
+        "Wel...",
+        "Ti'n gwybod..."
+      ],
+      "example_known": "えーと…",
+      "example_target": "Ym... wel...",
+      "why": "Ym and Wel hold the floor just as えーと and まあ do, and are easy to say."
+    },
+    {
+      "id": "hai_listening",
+      "target_forms": [
+        "Ie",
+        "Mm",
+        "Ia"
+      ],
+      "example_known": "はい、はい。",
+      "example_target": "Ie, ie.",
+      "why": "Ie or Mm works as a listening signal. It avoids the verb-echo yes system, which commits you to an answer."
+    },
+    {
+      "id": "chotto_trail",
+      "target_forms": [
+        "Wel...",
+        "Dw i ddim yn siŵr..."
+      ],
+      "example_known": "それはちょっと…",
+      "example_target": "Wel... dw i ddim yn siŵr...",
+      "why": "A trailing Wel... carries hesitation in Welsh too, and adding 'not sure' makes it clear."
+    },
+    {
+      "id": "noun_kudasai",
+      "target_forms": [
+        "..., os gwelwch yn dda",
+        "..., plîs",
+        "Ga i ...?"
+      ],
+      "example_known": "コーヒーをください。",
+      "example_target": "Coffi, plîs.",
+      "why": "Noun plus please is a perfect match for 〜をください. Ga i adds a mutation later."
+    },
+    {
+      "id": "tai_desu_wanting",
+      "target_forms": [
+        "Dw i eisiau ...",
+        "Hoffwn i ..."
+      ],
+      "example_known": "コーヒーが飲みたいです。",
+      "example_target": "Dw i eisiau yfed coffi.",
+      "why": "Dw i eisiau plus a verb or noun covers both たい and ほしい with one frame."
+    },
+    {
+      "id": "n_desu_ga_trailing",
+      "target_forms": [
+        "Mae problem gyda fi",
+        "Allwch chi helpu?",
+        "..., ond..."
+      ],
+      "example_known": "鍵をなくしたんですが…",
+      "example_target": "Dw i wedi colli'r allwedd. Allwch chi helpu?",
+      "why": "Listeners rarely infer an unspoken request, so state the situation and then add a short direct ask."
+    },
+    {
+      "id": "doko_desu_ka",
+      "target_forms": [
+        "Ble mae ...?",
+        "Oes ... yma?"
+      ],
+      "example_known": "駅はどこですか。",
+      "example_target": "Ble mae'r orsaf?",
+      "why": "One frame with the question word first. Oes ... yma? covers 〜ありますか."
+    },
+    {
+      "id": "ikura_cost",
+      "target_forms": [
+        "Faint yw hwn?",
+        "Faint yw e?",
+        "Faint i gyd?"
+      ],
+      "example_known": "これ、いくら？",
+      "example_target": "Faint yw hwn?",
+      "why": "The question word and the demonstrative are the same pieces as in Japanese, just in reverse order."
+    },
+    {
+      "id": "te_mo_ii_permission",
+      "target_forms": [
+        "Ga i ...?",
+        "Ydy'n iawn i ...?"
+      ],
+      "example_known": "ここに座ってもいいですか。",
+      "example_target": "Ga i eistedd yma?",
+      "why": "Ga i plus a verb is one fixed opener that does the whole job of 〜てもいいですか."
+    },
+    {
+      "id": "dropped_subject",
+      "target_forms": [
+        "Dw i'n ...",
+        "Dw i ddim yn ...",
+        "Dw i eisiau ..."
+      ],
+      "example_known": "行きたい。",
+      "example_target": "Dw i eisiau mynd.",
+      "why": "The pronoun is fused into the dw i chunk, so learn it as one block rather than as an added 'I'."
+    },
+    {
+      "id": "kore_sore_are_pointing",
+      "target_forms": [
+        "hwn",
+        "hon",
+        "hwnna",
+        "y ... yma",
+        "y ... 'na"
+      ],
+      "example_known": "この本、ください。",
+      "example_target": "Y llyfr yma, plîs.",
+      "why": "Welsh splits demonstratives two ways and puts yma or 'na after the noun. Hwn or hwnna alone covers most pointing."
+    },
+    {
+      "id": "nan_desu_ka_situation",
+      "target_forms": [
+        "Beth yw hwn?",
+        "Beth sy'n bod?",
+        "Beth sy'n digwydd?"
+      ],
+      "example_known": "どうしたんですか。",
+      "example_target": "Beth sy'n bod?",
+      "why": "These are fixed chunks, with no need to build a question."
+    },
+    {
+      "id": "aizuchi_hai",
+      "target_forms": [
+        "Ie",
+        "O, iawn",
+        "Dw i'n gweld",
+        "Wir?"
+      ],
+      "example_known": "なるほど。",
+      "example_target": "Dw i'n gweld.",
+      "why": "'I see' and O, iawn fill the slots of なるほど and そうですか."
+    },
+    {
+      "id": "chotto_refusal",
+      "target_forms": [
+        "Dim diolch",
+        "Dw i'n iawn, diolch"
+      ],
+      "example_known": "大丈夫です。",
+      "example_target": "Dw i'n iawn, diolch.",
+      "why": "Saying 'I'm fine, thanks' is a polite refusal, the same logic as 大丈夫です."
+    },
+    {
+      "id": "aizuchi_backchannel",
+      "target_forms": [
+        "Mm",
+        "Ie, ie",
+        "Ia",
+        "Iawn",
+        "Wel wel"
+      ],
+      "example_known": "うんうん。",
+      "example_target": "Ie, ie.",
+      "why": "Short repeated ie or mm signals listening, but use it less often than Japanese aizuchi."
+    },
+    {
+      "id": "sentence_final_ne_tag",
+      "target_forms": [
+        "..., ie?",
+        "..., on'd yw hi?",
+        "..., on'd yw e?"
+      ],
+      "example_known": "寒いですね。",
+      "example_target": "Mae'n oer, on'd yw hi?",
+      "why": "A tag at the end works just like ね, and ie? is the zero-effort version."
+    },
+    {
+      "id": "sou_agreement",
+      "target_forms": [
+        "Ie, wir",
+        "Yn union",
+        "O, ie?"
+      ],
+      "example_known": "そうですね。",
+      "example_target": "Ie, wir.",
+      "why": "Ie, wir does the job of そうですね, and O, ie? covers そうなんですか."
+    },
+    {
+      "id": "surprise_reaction",
+      "target_forms": [
+        "Wir?",
+        "Na!",
+        "Rargian!"
+      ],
+      "example_known": "本当？",
+      "example_target": "Wir?",
+      "why": "One word with rising intonation, a direct match for 本当？."
+    },
+    {
+      "id": "empathic_evaluation",
+      "target_forms": [
+        "Gwych!",
+        "Neis!",
+        "O, bechod!",
+        "Ofnadwy!"
+      ],
+      "example_known": "大変だね。",
+      "example_target": "O, bechod!",
+      "why": "These are single-word evaluations, and bechod is the empathy word for 大変 and かわいそう."
+    },
+    {
+      "id": "adding_with_kedo_shi",
+      "target_forms": [
+        "ond",
+        "a",
+        "hefyd",
+        "Ond..."
+      ],
+      "example_known": "高いけど、おいしい。",
+      "example_target": "Mae'n ddrud, ond mae'n flasus.",
+      "why": "Ond can trail like けど, though it sits at the start of the clause."
+    },
+    {
+      "id": "hedging_softeners",
+      "target_forms": [
+        "efallai",
+        "Dw i'n meddwl...",
+        "braidd"
+      ],
+      "example_known": "明日かな。",
+      "example_target": "Yfory, efallai.",
+      "why": "Tacking efallai onto the end softens a remark with no clause-building needed."
+    },
+    {
+      "id": "echo_repetition",
+      "target_forms": [
+        "...?",
+        "..., ie?",
+        "Wir? ...?"
+      ],
+      "example_known": "カーディフですか？",
+      "example_target": "Caerdydd, ie?",
+      "why": "Echoing the key word with rising intonation works the same way in Welsh."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "A chi?",
+        "A ti?",
+        "Beth amdanoch chi?"
+      ],
+      "example_known": "田中さんは？",
+      "example_target": "A chi?",
+      "why": "A plus a pronoun is the exact equivalent of 〇〇さんは？."
+    },
+    {
+      "id": "onaji_shared_experience",
+      "target_forms": [
+        "Fi hefyd",
+        "Yr un peth",
+        "Dw i'n gwybod!"
+      ],
+      "example_known": "私も。",
+      "example_target": "Fi hefyd.",
+      "why": "Fi hefyd maps word for word onto 私も."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "Ym...",
+        "Wel...",
+        "Ti'n gwybod..."
+      ],
+      "example_known": "まあ…",
+      "example_target": "Wel...",
+      "why": "Wel softens entry into a turn just like まあ."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "initial_mutation",
+      "label": "Initial consonant mutation",
+      "weight": 5,
+      "cue": "\\b(yn|i|o|ei|dy|ga i) (dd|f|g|l|r|b|d)\\w",
+      "example": "i Gaerdydd",
+      "why": "Word-initial sounds change by context, so learners fail to recognise words they already know."
+    },
+    {
+      "id": "vso_order",
+      "label": "Verb-first word order",
+      "weight": 4,
+      "cue": "^(mae|oes|roedd|bydd|wnes|aeth|dw|ga)\\b",
+      "example": "Mae Siân yn y tŷ.",
+      "why": "The verb comes first, the reverse of Japanese verb-final order, so the sentence frame feels backwards."
+    },
+    {
+      "id": "echo_yes_no",
+      "label": "No single yes/no",
+      "weight": 5,
+      "cue": "\\b(ydw|nac ydw|oes|nac oes|ydy|do|naddo)\\b",
+      "example": "Oes coffi? – Oes.",
+      "why": "Answers echo the verb, so there is no all-purpose はい or いいえ to fall back on."
+    },
+    {
+      "id": "yn_particle",
+      "label": "Two kinds of yn",
+      "weight": 3,
+      "cue": "\\byn\\b|'n\\b",
+      "example": "Mae hi'n oer. Dw i'n mynd.",
+      "why": "'n marks both the progressive and the predicate, and yn also means 'in', which confuses parsing."
+    },
+    {
+      "id": "possession_gyda",
+      "label": "No 'have' verb",
+      "weight": 3,
+      "cue": "\\b(gyda|gen|gan) (fi|i|ti|chi)\\b",
+      "example": "Mae car gyda fi.",
+      "why": "Possession is expressed as 'is with me', so learners hunt for a verb meaning 'have'."
+    },
+    {
+      "id": "genitive_juxtaposition",
+      "label": "Noun-noun genitive",
+      "weight": 3,
+      "cue": "\\w+ (y|yr) \\w+",
+      "example": "drws y tŷ",
+      "why": "The possessed noun comes first with no の, the reverse of 家のドア."
+    },
+    {
+      "id": "mae_yw_sy",
+      "label": "Three 'is' forms",
+      "weight": 4,
+      "cue": "\\b(mae|yw|ydy|sy)\\b",
+      "example": "Beth sy'n bod? Pwy yw e?",
+      "why": "Choosing between mae, yw and sy depends on focus, which has no Japanese equivalent."
+    },
+    {
+      "id": "ei_his_her",
+      "label": "ei = his or her",
+      "weight": 3,
+      "cue": "\\bei\\b",
+      "example": "ei thad / ei dad",
+      "why": "The words are spelled the same, and only the mutation that follows tells you which is meant."
+    },
+    {
+      "id": "nasal_mutation",
+      "label": "Nasal mutation after fy/yn",
+      "weight": 3,
+      "cue": "\\bfy n|\\bfy m|\\bym |\\byng",
+      "example": "yng Nghaerdydd",
+      "why": "Place names and nouns become unrecognisable after yn or fy."
+    },
+    {
+      "id": "noun_gender",
+      "label": "Grammatical gender",
+      "weight": 2,
+      "cue": "\\b(hon|hi|dwy|tair|pedair)\\b",
+      "example": "Mae hi'n braf.",
+      "why": "Inanimate nouns, and even the weather, are 'she', and gender also triggers mutations."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "ll_lateral",
+      "label": "Voiceless ll",
+      "weight": 5,
+      "cue": "ll",
+      "example": "Llanelli",
+      "why": "There is no Japanese equivalent, so it is replaced with ス, シ or ク, which blocks recognition."
+    },
+    {
+      "id": "ch_velar",
+      "label": "Velar fricative ch",
+      "weight": 3,
+      "cue": "ch",
+      "example": "bach",
+      "why": "It becomes ク or is dropped, though Japanese ひ before i gives a starting point."
+    },
+    {
+      "id": "l_r_contrast",
+      "label": "l versus r",
+      "weight": 4,
+      "cue": "l|r",
+      "example": "llawr / rhaw",
+      "why": "Japanese has a single liquid, and Welsh needs a trilled r and a clear l."
+    },
+    {
+      "id": "rh_voiceless",
+      "label": "Voiceless rh",
+      "weight": 3,
+      "cue": "rh",
+      "example": "rhif",
+      "why": "It combines a breathy onset with a trill, and both are new."
+    },
+    {
+      "id": "dd_th_dental",
+      "label": "dd and th",
+      "weight": 3,
+      "cue": "dd|th",
+      "example": "diolch / ffordd",
+      "why": "These become ズ, ザ or ス. dd versus d versus th must be kept distinct for mutations."
+    },
+    {
+      "id": "f_v",
+      "label": "f = /v/, ff = /f/",
+      "weight": 3,
+      "cue": "f",
+      "example": "fi / ffenest",
+      "why": "Japanese lacks /v/, and ふ is bilabial, so the letters are also mapped the wrong way round."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Clusters and final consonants",
+      "weight": 4,
+      "cue": "[^aeiouwy\\s']{2,}",
+      "example": "Cymraeg / gwlad",
+      "why": "Japanese inserts epenthetic vowels, so gwlad comes out as グラド."
+    },
+    {
+      "id": "w_y_vowels",
+      "label": "w and y as vowels",
+      "weight": 3,
+      "cue": "[^aeiouy\\s]w[^aeiouy]|\\by\\b",
+      "example": "cwm / bws",
+      "why": "The letters look like consonants to a romaji reader, so pronunciation goes wrong."
+    },
+    {
+      "id": "u_y_central",
+      "label": "Central vowels u/y",
+      "weight": 2,
+      "cue": "[uy]",
+      "example": "tŷ / un",
+      "why": "The /ɨ/ and /ə/ vowels have no kana match."
+    },
+    {
+      "id": "penult_stress",
+      "label": "Penultimate stress",
+      "weight": 2,
+      "cue": "\\w+(iad|wch|odd|ion|wyr)\\b",
+      "example": "esgusodwch",
+      "why": "Pitch-accent flatness leaves stress unmarked, and long words lose their rhythm."
+    },
+    {
+      "id": "diphthongs",
+      "label": "Welsh diphthongs",
+      "weight": 2,
+      "cue": "ae|ai|au|wy|ew|yw|oe",
+      "example": "Cymraeg / gwyn",
+      "why": "Diphthongs get split into two moras, so they sound choppy."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(ddim|dim|nac|naddo|does)\\b",
+      "note": "The negative ddim sits right after the subject, not at the end like ない. Dw i ddim yn is easy as a chunk."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(ydy|ydych|wyt|oes|ga i|allwch)\\b|\\?$",
+      "note": "Questions change the verb form instead of adding か, and answers must echo the verb."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "\\b(mae|yw|ydy|sy|dw|wyt)\\b",
+      "note": "The choice between mae, yw and sy, plus the predicate 'n with mutation, replaces the simple です."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(wnes|wnaeth|es i|aeth|roedd|wedi)\\b|odd\\b",
+      "note": "Learn wnes i plus a verb as a chunk. It triggers soft mutation, and wedi for perfect is a separate frame."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\b(oes|does dim|mae yna|mae 'na)\\b",
+      "note": "Oes ...? and mae 'na map cleanly onto ありますか and あります."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(ble|yn y|yng|ym|ar|yma|fan hyn)\\b",
+      "note": "Ble mae comes first and prepositions come before the noun, unlike に and で. Nasal mutation after yn is the main snag."
+    }
+  },
+  "version": "f72034dba522",
+  "generated": {
+    "stage_key": "8b88ad4a69b6529f3f00c5243ca515daa44a6a89b109a2c9f93d8b7adff05f8c",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

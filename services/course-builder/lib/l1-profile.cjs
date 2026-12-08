@@ -241,7 +241,7 @@ function renderContract(profile) {
   return [
     `// ${profile.course_code}.contract.cjs — GENERATED from services/course-builder/l1-profiles/${profile.course_code}.json`,
     `// (pair ${profile.version}, known ${profile.known.version}) by services/course-builder/lib/l1-profile.cjs renderContract.`,
-    '// Do not hand-edit: change the profile and re-render (tools/course-pipeline/pipeline.cjs profile <course> --write-contract).',
+    '// Do not hand-edit: change the profile and re-render (tools/course-pipeline/pipeline.cjs profile <course> --install-contract).',
     '// Schema A keys on purpose — an Array `freeClass` would make loadPairContract lend this file to other pairs.',
     '// ratified: null = advisory / warn-only until a human ratifies it.',
     '',

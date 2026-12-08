@@ -1,0 +1,594 @@
+{
+  "course_code": "eng_for_urd",
+  "target_lang": "eng",
+  "known_lang": "urd",
+  "known_profile_version": "6f16e4968d3b",
+  "pragmatic_map": [
+    {
+      "id": "jee_backchannel",
+      "target_forms": [
+        "Yes",
+        "Mm-hm",
+        "Okay",
+        "Right",
+        "I see"
+      ],
+      "example_known": "جی جی، میں سن رہا ہوں",
+      "example_target": "Mm-hm, I'm listening",
+      "why": "English keeps a speaker going with short 'mm-hm / right'; 'yes sir' on every line sounds stiff."
+    },
+    {
+      "id": "ji_huh_repair",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Sorry, what?"
+      ],
+      "example_known": "جی؟",
+      "example_target": "Sorry?",
+      "why": "One rising 'Sorry?' does what جی؟ does; a bare 'What?' can sound rude."
+    },
+    {
+      "id": "not_understood",
+      "target_forms": [
+        "I don't understand",
+        "Sorry, I didn't get that",
+        "What do you mean?"
+      ],
+      "example_known": "میں سمجھا نہیں",
+      "example_target": "Sorry, I didn't get that",
+      "why": "Use one fixed chunk, so the learner doesn't have to build the past negative on the spot."
+    },
+    {
+      "id": "repeat_slow_request",
+      "target_forms": [
+        "Can you say that again?",
+        "Slowly, please",
+        "One more time, please"
+      ],
+      "example_known": "ذرا آہستہ بولیں",
+      "example_target": "Slowly, please",
+      "why": "'please' does the softening job of ذرا and the polite imperative."
+    },
+    {
+      "id": "dont_know",
+      "target_forms": [
+        "I don't know",
+        "No idea",
+        "Who knows?"
+      ],
+      "example_known": "مجھے نہیں پتا",
+      "example_target": "I don't know",
+      "why": "The dative مجھے becomes the subject 'I' in one memorised chunk."
+    },
+    {
+      "id": "learning_disclaimer",
+      "target_forms": [
+        "I'm learning English",
+        "My English isn't very good",
+        "I speak a little English"
+      ],
+      "example_known": "تھوڑی تھوڑی آتی ہے",
+      "example_target": "I speak a little English",
+      "why": "English says 'I speak' where Urdu says 'it comes to me'; teach the frame as a whole."
+    },
+    {
+      "id": "how_do_you_say",
+      "target_forms": [
+        "How do you say ... in English?",
+        "What's this called?",
+        "What does ... mean?"
+      ],
+      "example_known": "اس کو کیا بولتے ہیں؟",
+      "example_target": "What's this called?",
+      "why": "English uses a passive 'called' or generic 'you' for the Urdu impersonal 'they say'."
+    },
+    {
+      "id": "word_search_filler",
+      "target_forms": [
+        "Um...",
+        "Er...",
+        "You know...",
+        "The thing..."
+      ],
+      "example_known": "وہ جو ہوتا ہے نا...",
+      "example_target": "You know, the thing...",
+      "why": "Short fillers hold the turn; يعني can map to 'I mean'."
+    },
+    {
+      "id": "understood_check",
+      "target_forms": [
+        "Okay?",
+        "Do you understand?",
+        "Is that clear?"
+      ],
+      "example_known": "سمجھ آیا؟",
+      "example_target": "Okay?",
+      "why": "A rising 'Okay?' does the job with no question syntax."
+    },
+    {
+      "id": "apology_softener",
+      "target_forms": [
+        "Excuse me",
+        "Sorry",
+        "please"
+      ],
+      "example_known": "معاف کیجیے، ذرا...",
+      "example_target": "Excuse me, ...",
+      "why": "'Excuse me' gets attention and 'Sorry' apologises; English splits what معاف کیجیے does in one."
+    },
+    {
+      "id": "self_correction",
+      "target_forms": [
+        "No, sorry",
+        "I mean...",
+        "Sorry, I mean..."
+      ],
+      "example_known": "نہیں نہیں، میرا مطلب ہے...",
+      "example_target": "Sorry, I mean...",
+      "why": "'I mean' maps directly onto میرا مطلب ہے."
+    },
+    {
+      "id": "dative_want",
+      "target_forms": [
+        "I want ...",
+        "I need ...",
+        "Can I have ...?",
+        "... please"
+      ],
+      "example_known": "مجھے پانی چاہیے",
+      "example_target": "Can I have some water, please?",
+      "why": "'Can I have... please' is the polite default; a bare 'I want' sounds blunt."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Where is ...?",
+        "Where's the ...?"
+      ],
+      "example_known": "باتھ روم کہاں ہے؟",
+      "example_target": "Where's the bathroom?",
+      "why": "The question word comes first in English; one chunk with the article built in."
+    },
+    {
+      "id": "how_much_price",
+      "target_forms": [
+        "How much is it?",
+        "How much?",
+        "How much is this?"
+      ],
+      "example_known": "کتنے کا ہے؟",
+      "example_target": "How much is it?",
+      "why": "One fixed chunk covers every price question."
+    },
+    {
+      "id": "can_i_permission",
+      "target_forms": [
+        "Can I ...?",
+        "May I ...?"
+      ],
+      "example_known": "کیا میں بیٹھ سکتا ہوں؟",
+      "example_target": "Can I sit here?",
+      "why": "The frame 'Can I + verb' is gender-free, unlike سکتا/سکتی."
+    },
+    {
+      "id": "compound_verb_request",
+      "target_forms": [
+        "Please ...",
+        "Can you ...?",
+        "Could you ..., please?"
+      ],
+      "example_known": "مجھے بتا دیں",
+      "example_target": "Can you tell me?",
+      "why": "English carries politeness with 'can you / please', not with a compound verb."
+    },
+    {
+      "id": "obligation_dative",
+      "target_forms": [
+        "I have to ...",
+        "I need to ...",
+        "I must go"
+      ],
+      "example_known": "مجھے جانا ہے",
+      "example_target": "I have to go",
+      "why": "The dative مجھے + infinitive becomes 'I have to + verb'."
+    },
+    {
+      "id": "whats_going_on",
+      "target_forms": [
+        "What's happening?",
+        "What's wrong?",
+        "What happened?",
+        "Is everything okay?"
+      ],
+      "example_known": "خیریت ہے؟",
+      "example_target": "Is everything okay?",
+      "why": "Fixed chunks for each nuance."
+    },
+    {
+      "id": "pointing_wala",
+      "target_forms": [
+        "this one",
+        "that one",
+        "the big one"
+      ],
+      "example_known": "وہ بڑا والا",
+      "example_target": "the big one",
+      "why": "والا maps onto 'one'."
+    },
+    {
+      "id": "bas_enough",
+      "target_forms": [
+        "That's enough",
+        "That's all",
+        "Stop",
+        "That's it"
+      ],
+      "example_known": "بس، کافی ہے",
+      "example_target": "That's enough, thanks",
+      "why": "English has no single بس; pick the chunk by function."
+    },
+    {
+      "id": "like_dative",
+      "target_forms": [
+        "I like ...",
+        "I really like ...",
+        "I love ..."
+      ],
+      "example_known": "مجھے چائے پسند ہے",
+      "example_target": "I like tea",
+      "why": "The experiencer becomes the subject: مجھے X پسند ہے becomes 'I like X'."
+    },
+    {
+      "id": "acha_ack",
+      "target_forms": [
+        "Oh, I see",
+        "Really?",
+        "Okay",
+        "Got it"
+      ],
+      "example_known": "اچھا؟",
+      "example_target": "Really?",
+      "why": "اچھا splits by intonation into 'I see / Really? / Okay'."
+    },
+    {
+      "id": "agreement",
+      "target_forms": [
+        "Yes",
+        "Right",
+        "Exactly",
+        "Of course",
+        "Sure"
+      ],
+      "example_known": "جی بالکل",
+      "example_target": "Yes, of course",
+      "why": "بالکل maps to 'of course' or 'exactly'."
+    },
+    {
+      "id": "tag_na",
+      "target_forms": [
+        "right?",
+        "isn't it?"
+      ],
+      "example_known": "اچھا ہے نا؟",
+      "example_target": "It's good, right?",
+      "why": "An invariant 'right?' avoids the complex agreeing tags."
+    },
+    {
+      "id": "reaction_interjections",
+      "target_forms": [
+        "Wow!",
+        "Oh!",
+        "Oh no!",
+        "Great!",
+        "Oh dear"
+      ],
+      "example_known": "واہ! کیا بات ہے!",
+      "example_target": "Wow, great!",
+      "why": "Short English interjections do the same emotional job."
+    },
+    {
+      "id": "yaar_address",
+      "target_forms": [
+        "mate",
+        "man",
+        "my friend",
+        "Hey, listen"
+      ],
+      "example_known": "یار سنو",
+      "example_target": "Hey, listen",
+      "why": "English uses names or 'hey' more than a kin vocative; بھائی becomes the name."
+    },
+    {
+      "id": "adding_thought",
+      "target_forms": [
+        "Oh, and...",
+        "By the way",
+        "Also",
+        "Actually"
+      ],
+      "example_known": "ویسے...",
+      "example_target": "By the way...",
+      "why": "ویسے maps neatly to 'by the way'."
+    },
+    {
+      "id": "invite_reply",
+      "target_forms": [
+        "What do you think?",
+        "And you?",
+        "How about you?"
+      ],
+      "example_known": "اور آپ؟",
+      "example_target": "And you?",
+      "why": "Direct one-to-one chunks."
+    },
+    {
+      "id": "opinion_hedge",
+      "target_forms": [
+        "I think ...",
+        "Maybe",
+        "Probably",
+        "It seems ..."
+      ],
+      "example_known": "میرے خیال میں...",
+      "example_target": "I think...",
+      "why": "'I think' is the all-purpose hedge."
+    },
+    {
+      "id": "religious_formulae",
+      "target_forms": [
+        "Hopefully",
+        "Thank God",
+        "That's wonderful",
+        "I hope so"
+      ],
+      "example_known": "ان شاء اللہ کل آؤں گا",
+      "example_target": "I'll come tomorrow, hopefully",
+      "why": "Secular English equivalents do the same pragmatic job; the learner can keep the Arabic with Muslim friends."
+    },
+    {
+      "id": "echo_reduplication",
+      "target_forms": [
+        "... and stuff",
+        "... or something",
+        "quickly",
+        "really ..."
+      ],
+      "example_known": "چائے وائے پیئیں گے؟",
+      "example_target": "Would you like some tea or something?",
+      "why": "English expresses 'X-type things' with 'or something' and intensifies with 'really', not repetition."
+    },
+    {
+      "id": "emphasis_hi_bhi",
+      "target_forms": [
+        "too",
+        "me too",
+        "only",
+        "just",
+        "Exactly!"
+      ],
+      "example_known": "یہی تو!",
+      "example_target": "Exactly!",
+      "why": "بھی→too, ہی→only/just, یہی تو→Exactly!"
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb in the middle (SVO)",
+      "weight": 4,
+      "cue": "\\b(i|you|we|they|he|she)\\s+\\w+\\s+(the|a|an|my|your)\\b",
+      "example": "I drink tea",
+      "why": "Urdu puts the verb last; learners will say 'I tea drink'."
+    },
+    {
+      "id": "articles",
+      "label": "a / an / the",
+      "weight": 5,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I saw a dog. The dog was big.",
+      "why": "Urdu has no articles, so they are dropped or overused."
+    },
+    {
+      "id": "prepositions",
+      "label": "Prepositions before the noun",
+      "weight": 4,
+      "cue": "\\b(in|on|at|to|from|with)\\b",
+      "example": "on the table",
+      "why": "Urdu postpositions (میز پر) come after the noun; English order is reversed."
+    },
+    {
+      "id": "do_support",
+      "label": "do / does / did auxiliary",
+      "weight": 4,
+      "cue": "\\b(do|does|did|don't|doesn't|didn't)\\b",
+      "example": "Do you like it?",
+      "why": "Urdu has no dummy auxiliary; learners will say 'You like it?'"
+    },
+    {
+      "id": "experiencer_subject",
+      "label": "I like / I have (dative to nominative)",
+      "weight": 3,
+      "cue": "\\bi (like|have|need|know)\\b",
+      "example": "I have a car",
+      "why": "Urdu میرے پاس / مجھے must be recast with 'I' as the subject."
+    },
+    {
+      "id": "he_she",
+      "label": "he vs she",
+      "weight": 3,
+      "cue": "\\b(he|she|his|her)\\b",
+      "example": "She is my sister",
+      "why": "Urdu وہ is gender-neutral; English pronouns get swapped."
+    },
+    {
+      "id": "present_perfect",
+      "label": "Present perfect vs past",
+      "weight": 3,
+      "cue": "\\b(have|has) \\w+(ed|en)\\b",
+      "example": "I have eaten",
+      "why": "Urdu کھا لیا covers both; 'I have eaten yesterday' errors follow."
+    },
+    {
+      "id": "third_person_s",
+      "label": "Third-person -s",
+      "weight": 2,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "He works here",
+      "why": "Urdu agreement follows gender, not this pattern; the -s gets dropped."
+    },
+    {
+      "id": "negative_question_answer",
+      "label": "Answering negative questions",
+      "weight": 3,
+      "cue": "n't you\\b|n't it\\b",
+      "example": "Don't you like it? — No, I don't.",
+      "why": "Urdu جی confirms the negative statement, so yes and no come out reversed."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "Phrasal verbs",
+      "weight": 3,
+      "cue": "\\b\\w+ (up|out|off|on|down)\\b",
+      "example": "Turn off the light",
+      "why": "The meaning is non-compositional, and particles don't match Urdu compound verbs."
+    },
+    {
+      "id": "you_no_tv",
+      "label": "Single 'you'",
+      "weight": 1,
+      "cue": "\\byou\\b",
+      "example": "Can you help me?",
+      "why": "The آپ/تم/تو distinction vanishes; politeness moves to 'please / could'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w_merger",
+      "label": "v vs w",
+      "weight": 4,
+      "cue": "[vw]",
+      "example": "very well",
+      "why": "Urdu و is one labiodental approximant; 'very/wary' and 'vest/west' merge."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th /θ ð/",
+      "weight": 3,
+      "cue": "th",
+      "example": "I think this is three",
+      "why": "They are replaced by dental ت/د or aspirated تھ/دھ."
+    },
+    {
+      "id": "initial_s_cluster",
+      "label": "Initial s-clusters",
+      "weight": 4,
+      "cue": "\\bs[ptkmnlw]",
+      "example": "school, street",
+      "why": "A prothetic vowel gets inserted: 'iskool, istreet'."
+    },
+    {
+      "id": "final_clusters",
+      "label": "Final consonant clusters",
+      "weight": 3,
+      "cue": "(sts|sks|nts|lds|kts|xt|ld|nd|st)\\b",
+      "example": "next, asked, months",
+      "why": "Clusters get simplified or broken with an inserted vowel."
+    },
+    {
+      "id": "alveolar_vs_retroflex",
+      "label": "English t/d",
+      "weight": 2,
+      "cue": "[td]",
+      "example": "today, did",
+      "why": "English alveolar t/d is mapped to Urdu retroflex ٹ/ڈ, which is heavy but intelligible."
+    },
+    {
+      "id": "schwa_weak_forms",
+      "label": "Weak forms and schwa",
+      "weight": 3,
+      "cue": "\\b(a|the|to|of|and|can|was|for)\\b",
+      "example": "a cup of tea",
+      "why": "Urdu is syllable-timed; function words get full vowels."
+    },
+    {
+      "id": "word_stress",
+      "label": "Lexical stress",
+      "weight": 3,
+      "cue": "(tion|ity|ical|ography)\\b",
+      "example": "photography, development",
+      "why": "Stress gets misplaced and English stress-timing rhythm is lost."
+    },
+    {
+      "id": "ae_e_vowels",
+      "label": "/æ/ vs /ɛ/",
+      "weight": 2,
+      "cue": "\\b(bad|bed|man|men|cat|bag|had|have|that|pen|pan)\\b",
+      "example": "man / men",
+      "why": "These vowels are close in Urdu and get merged."
+    },
+    {
+      "id": "zh_sound",
+      "label": "/ʒ/",
+      "weight": 2,
+      "cue": "(sure\\b|sual|zure|sion\\b)",
+      "example": "usually, television",
+      "why": "Urdu lacks ʒ outside Persian loans; it becomes z or j."
+    },
+    {
+      "id": "z_vs_j",
+      "label": "z vs j",
+      "weight": 2,
+      "cue": "z",
+      "example": "zoo, zero",
+      "why": "Some speakers render z as ج."
+    },
+    {
+      "id": "short_long_i",
+      "label": "ship / sheep",
+      "weight": 2,
+      "cue": "(ee|ea|\\bi\\w)",
+      "example": "ship, sheep",
+      "why": "Length contrasts map imperfectly onto Urdu vowels."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(not|don't|doesn't|didn't|isn't|aren't|can't|no)\\b",
+      "note": "Urdu just puts نہیں before the verb; English needs do-support and contraction."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|will|have)\\b",
+      "note": "Urdu uses optional کیا plus intonation; English needs inversion or do-support."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|was|were)\\b",
+      "note": "Urdu has ہے/ہیں too, but at the end; English needs it in the middle with am/is/are agreement."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(\\w+ed|went|saw|ate|did|was|were|had)\\b",
+      "note": "Irregular past forms, plus 'did + base form' in negatives and questions."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|was|were)\\b",
+      "note": "Urdu says 'on the table a book is'; English needs a dummy 'there'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|next to) the\\b",
+      "note": "Postposition becomes preposition, an article is added, and پر splits into in, on and at."
+    }
+  },
+  "version": "644c37b33da1",
+  "generated": {
+    "stage_key": "8a3b9eac27f4957a69f189aa7db84bea3a94999e4bb39e8ec9e9c634ace6eb32",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

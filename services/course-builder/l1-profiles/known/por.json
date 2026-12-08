@@ -1,0 +1,748 @@
+{
+  "known_lang": "por",
+  "known_name": "Portuguese",
+  "habits": [
+    {
+      "id": "nao_sei",
+      "level": 0,
+      "l1_forms": [
+        "não sei",
+        "sei lá",
+        "não faço ideia",
+        "não tenho certeza",
+        "sei não"
+      ],
+      "job": "admits not knowing, often with a shrug",
+      "frequency": 5,
+      "transfer_risk": "'sei lá' gets rendered as a dismissive 'whatever, I know there' instead of a neutral 'I'm not sure', or the learner drops the subject entirely ('don't know' where a full form is needed)"
+    },
+    {
+      "id": "como_repeat",
+      "level": 0,
+      "l1_forms": [
+        "como?",
+        "o quê?",
+        "hã?",
+        "desculpa?",
+        "pode repetir?",
+        "como é?",
+        "oi?"
+      ],
+      "job": "asks the speaker to say it again",
+      "frequency": 5,
+      "transfer_risk": "literal 'how?' or 'hi?' for 'como?'/'oi?' confuses listeners. A bare 'what?' can also sound rude where the target expects a polite formula"
+    },
+    {
+      "id": "nao_entendi",
+      "level": 0,
+      "l1_forms": [
+        "não entendi",
+        "não percebi",
+        "não estou entendendo",
+        "não captei"
+      ],
+      "job": "signals a failure to understand",
+      "frequency": 5,
+      "transfer_risk": "uses a past tense ('I didn't understand') where the target uses a present ('I don't understand'). PT 'perceber' becomes 'perceive'"
+    },
+    {
+      "id": "mais_devagar",
+      "level": 0,
+      "l1_forms": [
+        "mais devagar, por favor",
+        "devagarinho",
+        "fala mais devagar",
+        "pode falar mais devagar?"
+      ],
+      "job": "asks for slower speech",
+      "frequency": 4,
+      "transfer_risk": "a diminutive softener ('devagarinho') has no equivalent, so the learner sounds blunt. A bare imperative can also come across as an order"
+    },
+    {
+      "id": "estou_aprendendo",
+      "level": 0,
+      "l1_forms": [
+        "estou aprendendo",
+        "estou a aprender",
+        "ainda estou aprendendo",
+        "falo só um pouquinho",
+        "meu ... é fraco"
+      ],
+      "job": "excuses mistakes by saying you are a learner",
+      "frequency": 4,
+      "transfer_risk": "the progressive is used everywhere ('I am learning' is fine, 'I am speaking a little' is not). The learner may also say 'I speak only a littlinho'"
+    },
+    {
+      "id": "como_se_diz",
+      "level": 0,
+      "l1_forms": [
+        "como é que se diz ...?",
+        "como se fala ...?",
+        "o que quer dizer ...?",
+        "o que significa ...?"
+      ],
+      "job": "asks for a word or a meaning",
+      "frequency": 4,
+      "transfer_risk": "'o que quer dizer' becomes 'what does it want to say'. The impersonal 'se' becomes 'how does it say itself'. The 'é que' filler gets copied into questions"
+    },
+    {
+      "id": "entendeu_check",
+      "level": 0,
+      "l1_forms": [
+        "entendeu?",
+        "sabe?",
+        "percebeste?",
+        "tá?",
+        "certo?",
+        "deu pra entender?"
+      ],
+      "job": "checks that the listener followed",
+      "frequency": 4,
+      "transfer_risk": "the learner tags 'understand?' after every sentence, which sounds condescending in many languages"
+    },
+    {
+      "id": "filler_hesitation",
+      "level": 0,
+      "l1_forms": [
+        "tipo",
+        "é...",
+        "então",
+        "pois",
+        "hum",
+        "tá",
+        "assim"
+      ],
+      "job": "holds the floor while thinking",
+      "frequency": 5,
+      "transfer_risk": "'tipo' gets mapped onto 'like' everywhere, or 'então' onto 'so' at every turn start. Portuguese 'é...' sounds like 'eh' or 'yes'"
+    },
+    {
+      "id": "self_repair",
+      "level": 0,
+      "l1_forms": [
+        "quer dizer",
+        "ou melhor",
+        "digo",
+        "aliás",
+        "não, espera"
+      ],
+      "job": "corrects what you just said",
+      "frequency": 3,
+      "transfer_risk": "'quer dizer' comes out as 'wants to say'. 'aliás' gets used where the target needs 'I mean' rather than 'by the way'"
+    },
+    {
+      "id": "cognate_guess",
+      "level": 0,
+      "l1_forms": [
+        "é tipo ...",
+        "é parecido com ...",
+        "como em português"
+      ],
+      "job": "bridges a gap with a near-word",
+      "frequency": 3,
+      "transfer_risk": "false friends ('pretender', 'puxar', 'atualmente', 'exquisito') are used confidently and wrongly"
+    },
+    {
+      "id": "queria_softened_want",
+      "level": 1,
+      "l1_forms": [
+        "queria",
+        "eu queria",
+        "gostaria de",
+        "quero"
+      ],
+      "job": "Ask for something politely using the imperfect/conditional instead of a blunt 'I want'",
+      "frequency": 5,
+      "transfer_risk": "Learners translate 'queria' literally as a past tense ('I wanted') or fall back to a bare 'I want', which sounds abrupt or confusing in the target language"
+    },
+    {
+      "id": "me_ve_me_da_request",
+      "level": 1,
+      "l1_forms": [
+        "me vê",
+        "me dá",
+        "me traz",
+        "me passa"
+      ],
+      "job": "Order or request an item directly with a pronoun-first imperative, common in Brazilian cafés and shops",
+      "frequency": 5,
+      "transfer_risk": "A literal 'give me / see me' imperative can sound rude or odd; learners miss the target's conventional 'could I have' frame and misplace the clitic pronoun"
+    },
+    {
+      "id": "onde_fica_location",
+      "level": 1,
+      "l1_forms": [
+        "onde fica",
+        "onde é",
+        "cadê",
+        "onde está"
+      ],
+      "job": "Ask where a place or object is located",
+      "frequency": 5,
+      "transfer_risk": "Portuguese splits location between 'ficar', 'ser' and 'estar' (and informal 'cadê'), so learners overthink the verb or use 'stay/remain' literally where the target uses one simple 'be'"
+    },
+    {
+      "id": "tem_existential",
+      "level": 1,
+      "l1_forms": [
+        "tem",
+        "tem ...?",
+        "não tem",
+        "tinha"
+      ],
+      "job": "Ask whether something is available or exists ('Is there / Do you have ...?') with the single verb 'ter'",
+      "frequency": 5,
+      "transfer_risk": "Learners use the target's 'have' for 'there is' (e.g. 'It has a bathroom here?') and drop the dummy subject or the existential construction"
+    },
+    {
+      "id": "quanto_custa_price",
+      "level": 1,
+      "l1_forms": [
+        "quanto custa",
+        "quanto é",
+        "quanto fica",
+        "quanto que é"
+      ],
+      "job": "Ask the price of something, or the total",
+      "frequency": 4,
+      "transfer_risk": "'Quanto fica' (the total) gets calqued as 'how much stays', and learners drop the article or subject the target needs, e.g. 'How much costs?'"
+    },
+    {
+      "id": "posso_permission",
+      "level": 1,
+      "l1_forms": [
+        "posso",
+        "pode",
+        "dá pra",
+        "será que posso"
+      ],
+      "job": "Ask permission or whether something is possible",
+      "frequency": 5,
+      "transfer_risk": "Impersonal 'dá pra' ('it gives for') and the subjectless 'pode?' get carried over, so the subject is dropped where the target requires one ('Can pay with card?')"
+    },
+    {
+      "id": "subject_drop",
+      "level": 1,
+      "l1_forms": [
+        "quero",
+        "preciso",
+        "tô com fome",
+        "vou"
+      ],
+      "job": "State needs and actions with the subject pronoun omitted, since the verb ending carries the person",
+      "frequency": 5,
+      "transfer_risk": "Learners produce subjectless sentences in non-pro-drop languages such as English, French or German ('Need water', 'Is here?')"
+    },
+    {
+      "id": "estar_com_states",
+      "level": 1,
+      "l1_forms": [
+        "tô com fome",
+        "tô com sede",
+        "tô com frio",
+        "estou com pressa"
+      ],
+      "job": "Express bodily needs and states as 'being with' a noun",
+      "frequency": 4,
+      "transfer_risk": "Learners calque 'I am with hunger', or use 'have hunger' in languages that use 'be hungry', and vice versa"
+    },
+    {
+      "id": "preciso_de_need",
+      "level": 1,
+      "l1_forms": [
+        "preciso de",
+        "preciso",
+        "tenho que",
+        "necessito"
+      ],
+      "job": "Express need or obligation",
+      "frequency": 4,
+      "transfer_risk": "Learners add the 'de' preposition where the target takes a direct object ('I need of a taxi') and confuse 'need' with 'must'"
+    },
+    {
+      "id": "o_que_ta_acontecendo",
+      "level": 1,
+      "l1_forms": [
+        "o que foi",
+        "o que tá acontecendo",
+        "que que é isso",
+        "o que houve"
+      ],
+      "job": "Ask what is going on or what something is",
+      "frequency": 4,
+      "transfer_risk": "Learners double the question word ('what that is this'), use the wrong tense through a literal 'what was', and keep declarative word order"
+    },
+    {
+      "id": "intonation_questions",
+      "level": 1,
+      "l1_forms": [
+        "tem água?",
+        "pode?",
+        "é aqui?",
+        "né?"
+      ],
+      "job": "Turn a statement into a yes/no question by rising intonation alone, often adding the tag 'né'",
+      "frequency": 5,
+      "transfer_risk": "Learners skip the inversion or auxiliary the target requires ('You have water?') and overuse a calque of 'né' as a tag"
+    },
+    {
+      "id": "por_favor_obrigado",
+      "level": 1,
+      "l1_forms": [
+        "por favor",
+        "obrigado",
+        "obrigada",
+        "valeu",
+        "com licença",
+        "desculpa"
+      ],
+      "job": "Soften requests, thank people, and get attention",
+      "frequency": 5,
+      "transfer_risk": "Learners transfer the gender agreement of 'obrigado/obrigada' and the 'com licença' versus 'desculpa' split into languages that divide these functions differently"
+    },
+    {
+      "id": "agreeing_with_ne",
+      "level": 2,
+      "l1_forms": [
+        "né",
+        "né?",
+        "não é?"
+      ],
+      "job": "Tag a remark to invite agreement and keep the turn shared",
+      "frequency": 5,
+      "transfer_risk": "Learners overuse one invariant tag (e.g. 'no?' or 'right?') everywhere, or drop tags entirely, so remarks sound flat or oddly insistent"
+    },
+    {
+      "id": "echo_verb_agreement",
+      "level": 2,
+      "l1_forms": [
+        "é",
+        "é sim",
+        "foi",
+        "tem",
+        "sei",
+        "pode"
+      ],
+      "job": "Agree by echoing the verb instead of saying 'yes'",
+      "frequency": 5,
+      "transfer_risk": "Answering 'Is it far?' with a bare 'Is.' in English; the target needs 'Yes, it is' or a set agreement form, not a lone echoed verb"
+    },
+    {
+      "id": "strong_agreement_reactions",
+      "level": 2,
+      "l1_forms": [
+        "pois é",
+        "exatamente",
+        "com certeza",
+        "isso mesmo",
+        "claro",
+        "verdade"
+      ],
+      "job": "React with emphatic agreement to show you're with the speaker",
+      "frequency": 5,
+      "transfer_risk": "Calques like 'Because it is' or over-frequent 'exactly/of course', which can sound pushy or even sarcastic in the target language"
+    },
+    {
+      "id": "surprise_and_empathy_reactions",
+      "level": 2,
+      "l1_forms": [
+        "nossa!",
+        "caramba!",
+        "sério?",
+        "jura?",
+        "que legal!",
+        "que pena",
+        "que chato"
+      ],
+      "job": "React emotionally to what someone just said",
+      "frequency": 5,
+      "transfer_risk": "The 'que + adjective' frame gets calqued as 'What cool!' or 'What a pity' gets overused; 'Serious?' instead of 'Really?'"
+    },
+    {
+      "id": "adding_a_thought",
+      "level": 2,
+      "l1_forms": [
+        "e também",
+        "além disso",
+        "e outra",
+        "e o pior é que",
+        "sem falar que"
+      ],
+      "job": "Pile on with an extra point while keeping the floor",
+      "frequency": 4,
+      "transfer_risk": "'And other' or 'Without talking that' calques; stacking 'and also' at every turn sounds childish"
+    },
+    {
+      "id": "softened_disagreement",
+      "level": 2,
+      "l1_forms": [
+        "é, mas…",
+        "sim, mas…",
+        "depende",
+        "não sei, hein",
+        "mais ou menos"
+      ],
+      "job": "Disagree gently by agreeing first, then qualifying",
+      "frequency": 4,
+      "transfer_risk": "'Is, but…' calques, or overusing 'more or less' to soften, so the speaker sounds evasive or vague"
+    },
+    {
+      "id": "inviting_reply",
+      "level": 2,
+      "l1_forms": [
+        "e você?",
+        "e aí?",
+        "o que você acha?",
+        "né não?"
+      ],
+      "job": "Hand the turn to someone else and draw them in",
+      "frequency": 4,
+      "transfer_risk": "'And there?' calque of 'e aí'; 'What do you find?' from 'achar'; bare 'And you?' can sound abrupt where a fuller question is expected"
+    },
+    {
+      "id": "me_too_me_neither",
+      "level": 2,
+      "l1_forms": [
+        "eu também",
+        "eu também não",
+        "nem eu",
+        "idem"
+      ],
+      "job": "Align yourself with what the speaker said about themselves",
+      "frequency": 4,
+      "transfer_risk": "'Me also not' instead of 'me neither', or a negative-agreement form that doesn't match the target's auxiliary echo ('So do I / Neither do I')"
+    },
+    {
+      "id": "backchannel_listening",
+      "level": 2,
+      "l1_forms": [
+        "ahã",
+        "uhum",
+        "tá",
+        "ah, tá",
+        "sei"
+      ],
+      "job": "Show you're following without taking the turn",
+      "frequency": 5,
+      "transfer_risk": "'Tá' leaks into the target as a filler, and 'ah, tá' (which can mean disbelief) gets rendered as flat agreement"
+    },
+    {
+      "id": "intensifying_with_super_muito",
+      "level": 2,
+      "l1_forms": [
+        "super",
+        "muito",
+        "demais",
+        "bem",
+        "mó (slang)"
+      ],
+      "job": "Amplify a reaction or opinion to show involvement",
+      "frequency": 4,
+      "transfer_risk": "'Super' gets attached to everything, and 'demais' gets calqued as 'too much', turning praise into complaint ('It's too good' meaning excessive)"
+    },
+    {
+      "id": "laughing_along_tags",
+      "level": 2,
+      "l1_forms": [
+        "kkkk",
+        "hahaha",
+        "imagina",
+        "que isso"
+      ],
+      "job": "Defuse or brush off a remark and keep the mood light",
+      "frequency": 3,
+      "transfer_risk": "'Imagine!' and 'What is this!' calques for 'don't mention it/come on', which confuse listeners or sound offended"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "Não entendi.",
+      "en": "I don't understand."
+    },
+    {
+      "level": 0,
+      "l1": "Pode repetir, por favor?",
+      "en": "Can you repeat, please?"
+    },
+    {
+      "level": 0,
+      "l1": "Mais devagar, por favor.",
+      "en": "Slower, please."
+    },
+    {
+      "level": 0,
+      "l1": "Não sei.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "Estou aprendendo.",
+      "en": "I'm learning."
+    },
+    {
+      "level": 0,
+      "l1": "Falo só um pouco.",
+      "en": "I only speak a little."
+    },
+    {
+      "level": 0,
+      "l1": "Como se diz ... ?",
+      "en": "How do you say ...?"
+    },
+    {
+      "level": 0,
+      "l1": "O que quer dizer isso?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "Entendeu?",
+      "en": "Did you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "Desculpa, eu não falo bem.",
+      "en": "Sorry, I don't speak well."
+    },
+    {
+      "level": 0,
+      "l1": "Pode escrever?",
+      "en": "Can you write it?"
+    },
+    {
+      "level": 1,
+      "l1": "Eu queria um café.",
+      "en": "I'd like a coffee."
+    },
+    {
+      "level": 1,
+      "l1": "Onde fica o banheiro?",
+      "en": "Where is the bathroom?"
+    },
+    {
+      "level": 1,
+      "l1": "Quanto é?",
+      "en": "How much is it?"
+    },
+    {
+      "level": 1,
+      "l1": "Posso pagar com cartão?",
+      "en": "Can I pay by card?"
+    },
+    {
+      "level": 1,
+      "l1": "Tem água?",
+      "en": "Is there water? / Do you have water?"
+    },
+    {
+      "level": 1,
+      "l1": "O que foi?",
+      "en": "What happened? / What's wrong?"
+    },
+    {
+      "level": 1,
+      "l1": "Preciso de ajuda.",
+      "en": "I need help."
+    },
+    {
+      "level": 1,
+      "l1": "Estou com fome.",
+      "en": "I'm hungry."
+    },
+    {
+      "level": 1,
+      "l1": "Com licença.",
+      "en": "Excuse me."
+    },
+    {
+      "level": 1,
+      "l1": "Obrigado.",
+      "en": "Thank you."
+    },
+    {
+      "level": 1,
+      "l1": "Só um minutinho.",
+      "en": "Just a moment."
+    },
+    {
+      "level": 1,
+      "l1": "Posso sentar aqui?",
+      "en": "Can I sit here?"
+    },
+    {
+      "level": 2,
+      "l1": "Pois é.",
+      "en": "Exactly. / Yeah, right."
+    },
+    {
+      "level": 2,
+      "l1": "Eu acho que sim.",
+      "en": "I think so."
+    },
+    {
+      "level": 2,
+      "l1": "Eu também.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "Eu também não.",
+      "en": "Me neither."
+    },
+    {
+      "level": 2,
+      "l1": "Sério?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "Que legal!",
+      "en": "How cool!"
+    },
+    {
+      "level": 2,
+      "l1": "Que pena.",
+      "en": "What a shame."
+    },
+    {
+      "level": 2,
+      "l1": "E você?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "O que você acha?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "Depende.",
+      "en": "It depends."
+    },
+    {
+      "level": 2,
+      "l1": "É verdade, né?",
+      "en": "It's true, isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "Concordo.",
+      "en": "I agree."
+    },
+    {
+      "level": 2,
+      "l1": "Não sei, não.",
+      "en": "I'm not so sure."
+    }
+  ],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [
+      "o",
+      "a",
+      "os",
+      "as",
+      "um",
+      "uma",
+      "de",
+      "do",
+      "da",
+      "dos",
+      "das",
+      "em",
+      "no",
+      "na",
+      "nos",
+      "nas",
+      "para",
+      "pra",
+      "por",
+      "com",
+      "e",
+      "ou",
+      "mas",
+      "que",
+      "se",
+      "porque",
+      "eu",
+      "você",
+      "ele",
+      "ela",
+      "nós",
+      "eles",
+      "elas",
+      "me",
+      "te",
+      "meu",
+      "minha",
+      "seu",
+      "sua",
+      "isso",
+      "isto",
+      "aquilo",
+      "esse",
+      "essa",
+      "este",
+      "esta",
+      "aqui",
+      "ali",
+      "lá",
+      "muito",
+      "mais",
+      "menos",
+      "também",
+      "já",
+      "agora",
+      "só",
+      "bem",
+      "sim",
+      "é",
+      "está",
+      "tem"
+    ],
+    "negationWords": [
+      "não",
+      "nunca",
+      "nem",
+      "nada",
+      "ninguém",
+      "nenhum",
+      "nenhuma",
+      "jamais"
+    ],
+    "npiTokens": [
+      "sequer",
+      "nem sequer",
+      "nadinha",
+      "coisa alguma",
+      "de forma alguma",
+      "de jeito nenhum",
+      "em lugar nenhum",
+      "em parte alguma",
+      "nem um pouco",
+      "ainda (=yet, in 'ainda não')",
+      "mais (=anymore, in 'não ... mais')"
+    ],
+    "glossRules": {
+      "variety": "gloss in one variety consistently (default Brazilian: você, estou aprendendo, banheiro), never mixing with European forms in one course",
+      "you_form": "render target 'you' as 'você' (o senhor/a senhora only when the target form is explicitly formal); never alternate with 'tu' for the same target form",
+      "null_subject": "drop subject pronouns as natural Portuguese does, except where the target chunk stresses or contrasts the subject ('eu também')",
+      "negative_concord": "gloss target negatives with Portuguese double negation ('não ... nada', 'não ... ninguém'), since a single 'nada' after the verb is ungrammatical",
+      "one_form_one_gloss": "each target chunk always gets the same Portuguese prompt; pick 'queria' for polite wanting and 'quero' for plain wanting, and never swap them",
+      "contractions": "use the written standard contractions (do, na, pelo); avoid 'pra'/'tá' in prompts unless the target chunk is itself colloquial",
+      "states_with_estar_com": "gloss target 'be hungry/cold/thirsty' or 'have hunger' uniformly as 'estar com fome/frio/sede'",
+      "tags": "render any target question tag as 'né?' for casual registers and 'não é?' for neutral ones, uninflected",
+      "diminutives": "use a diminutive in the prompt only when the target chunk carries the same softening; otherwise use the plain noun",
+      "gender": "for speaker-gendered forms (obrigado/obrigada, cansado/cansada), give the gloss matching the learner's chosen gender consistently",
+      "word_order": "use natural Portuguese order, never calqued target order; questions are marked only by '?', without inversion"
+    }
+  },
+  "version": "15e3803cf651",
+  "generated": {
+    "stage_key": "a628de94c752176f1c27b628fbbe2d5ae30dc22e6ce01b7136005269ac104793+d2daf88c1c05bb47717d147d8c44b7f5f46483e4e7cfdd98373a2c8d1ef0d113+de81d91b4226a77976a92621e1c987d70218ba83871c3aca0a264d720e97309a",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

@@ -1,0 +1,601 @@
+{
+  "course_code": "zho_for_tam",
+  "target_lang": "zho",
+  "known_lang": "tam",
+  "known_profile_version": "673f8f2eb99b",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "我不知道",
+        "不知道",
+        "我也不知道"
+      ],
+      "example_known": "எனக்குத் தெரியல",
+      "example_target": "我不知道。",
+      "why": "Chinese uses a plain 'I' subject with 不知道 in place of Tamil's dative; one fixed chunk does the job."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "我听不懂",
+        "听不懂",
+        "什么？"
+      ],
+      "example_known": "புரியல",
+      "example_target": "我听不懂。",
+      "why": "听不懂 ('hear-not-understand') is the everyday way to say speech didn't get through; learn it as one unit."
+    },
+    {
+      "id": "ask_repeat",
+      "target_forms": [
+        "请再说一遍",
+        "再说一遍",
+        "你说什么？"
+      ],
+      "example_known": "இன்னொரு தடவை சொல்லுங்க",
+      "example_target": "请再说一遍。",
+      "why": "请 at the front carries the politeness that -ங்க gives in Tamil; 再说一遍 maps directly to 'say once more'."
+    },
+    {
+      "id": "ask_slow",
+      "target_forms": [
+        "请说慢一点",
+        "慢一点",
+        "请慢点儿说"
+      ],
+      "example_known": "கொஞ்சம் மெதுவா சொல்லுங்க",
+      "example_target": "请说慢一点。",
+      "why": "慢一点 ('slow a-little') folds Tamil கொஞ்சம் and மெதுவா into one chunk."
+    },
+    {
+      "id": "saying_learning",
+      "target_forms": [
+        "我在学中文",
+        "我会一点点",
+        "我只会一点点中文"
+      ],
+      "example_known": "நான் இப்போதான் கத்துக்கிட்டு இருக்கேன்",
+      "example_target": "我在学中文。",
+      "why": "在 + verb marks ongoing action the way -க்கிட்டு இருக்கேன் does; 一点点 mirrors கொஞ்சம் கொஞ்சம்."
+    },
+    {
+      "id": "checking_understood",
+      "target_forms": [
+        "懂了吗？",
+        "对吗？",
+        "对不对？",
+        "明白吗？"
+      ],
+      "example_known": "சரியா?",
+      "example_target": "对吗？",
+      "why": "Tamil's -ஆ becomes final 吗, so 对吗 and 懂了吗 are direct one-to-one swaps."
+    },
+    {
+      "id": "word_search_filler",
+      "target_forms": [
+        "那个……",
+        "就是……",
+        "怎么说呢……"
+      ],
+      "example_known": "அது வந்து…",
+      "example_target": "那个……",
+      "why": "那个 is the universal Chinese hesitation filler, the exact job of அது வந்து."
+    },
+    {
+      "id": "backchannel_listening",
+      "target_forms": [
+        "嗯",
+        "对",
+        "对对",
+        "好"
+      ],
+      "example_known": "ம்ம், சரி சரி",
+      "example_target": "嗯，对对。",
+      "why": "嗯 is almost the same sound as ம்ம்; 对对 does the job of சரி சரி."
+    },
+    {
+      "id": "polite_ngal",
+      "target_forms": [
+        "请……",
+        "您",
+        "麻烦你……"
+      ],
+      "example_known": "வாங்க, உட்காருங்க",
+      "example_target": "请进，请坐。",
+      "why": "Chinese verbs have no polite ending, so respect moves to 请 before the verb and to 您 for 'you'."
+    },
+    {
+      "id": "ask_meaning",
+      "target_forms": [
+        "这是什么意思？",
+        "……是什么意思？",
+        "……用中文怎么说？"
+      ],
+      "example_known": "இதுக்கு என்ன அர்த்தம்?",
+      "example_target": "这是什么意思？",
+      "why": "Both are fixed frames with the question word left in place, as in Tamil."
+    },
+    {
+      "id": "venum_want_need",
+      "target_forms": [
+        "我要……",
+        "我想要……",
+        "我不要"
+      ],
+      "example_known": "எனக்கு தண்ணி வேணும்",
+      "example_target": "我要水。",
+      "why": "The dative 'to-me X is-needed' becomes a plain 'I want X' with the object after the verb."
+    },
+    {
+      "id": "enga_where_question",
+      "target_forms": [
+        "……在哪儿？",
+        "……在哪里？"
+      ],
+      "example_known": "டாய்லெட் எங்க இருக்கு?",
+      "example_target": "厕所在哪儿？",
+      "why": "Thing + 在 + 哪儿 keeps the Tamil order, so it is near-zero load."
+    },
+    {
+      "id": "evvalavu_cost",
+      "target_forms": [
+        "多少钱？",
+        "这个多少钱？",
+        "怎么卖？"
+      ],
+      "example_known": "இது எவ்ளோ?",
+      "example_target": "这个多少钱？",
+      "why": "多少钱 is the single all-purpose price question and needs no verb, just like எவ்ளோ."
+    },
+    {
+      "id": "aa_yes_no_suffix",
+      "target_forms": [
+        "……吗？",
+        "有吗？",
+        "好吗？",
+        "对吗？"
+      ],
+      "example_known": "இருக்கா?",
+      "example_target": "有吗？",
+      "why": "吗 tacked onto the end of a statement is an exact mirror of Tamil -ஆ."
+    },
+    {
+      "id": "laamaa_permission",
+      "target_forms": [
+        "可以……吗？",
+        "可以吗？",
+        "我可以……吗？"
+      ],
+      "example_known": "உட்காரலாமா?",
+      "example_target": "我可以坐这儿吗？",
+      "why": "Chinese needs a separate 可以 before the verb plus final 吗, in place of one suffix."
+    },
+    {
+      "id": "enna_what_happening",
+      "target_forms": [
+        "怎么了？",
+        "发生什么事了？",
+        "什么？"
+      ],
+      "example_known": "என்ன ஆச்சு?",
+      "example_target": "怎么了？",
+      "why": "怎么了 ('how-became') is the fixed chunk for 'what happened', close in spirit to என்ன ஆச்சு."
+    },
+    {
+      "id": "irukku_illa_existence",
+      "target_forms": [
+        "有",
+        "没有",
+        "有……吗？",
+        "有没有……？"
+      ],
+      "example_known": "டீ இருக்கா? — இல்ல",
+      "example_target": "有茶吗？——没有。",
+      "why": "有 / 没有 behaves like இருக்கு / இல்ல and works as a bare answer."
+    },
+    {
+      "id": "konjam_softener",
+      "target_forms": [
+        "……一下",
+        "一点",
+        "请……"
+      ],
+      "example_known": "கொஞ்சம் பாருங்க",
+      "example_target": "请看一下。",
+      "why": "Chinese softens with 一下 after the verb ('do it a bit'), the job கொஞ்சம் does in Tamil."
+    },
+    {
+      "id": "ungal_imperative_polite",
+      "target_forms": [
+        "请……",
+        "给我……吧",
+        "……吧"
+      ],
+      "example_known": "தண்ணி குடுங்க",
+      "example_target": "请给我水。",
+      "why": "Polite requests use 请 before the verb or 吧 at the end, not a verb suffix."
+    },
+    {
+      "id": "anna_akka_address",
+      "target_forms": [
+        "请问",
+        "师傅",
+        "阿姨",
+        "大哥",
+        "服务员"
+      ],
+      "example_known": "அண்ணா, ஒரு நிமிஷம்",
+      "example_target": "师傅，请问……",
+      "why": "Chinese also uses kin and role terms (阿姨, 大哥, 师傅), and 请问 is a safe opener for anyone."
+    },
+    {
+      "id": "enakku_dative_state",
+      "target_forms": [
+        "我饿了",
+        "我不知道",
+        "我不懂",
+        "我累了"
+      ],
+      "example_known": "எனக்கு பசிக்குது",
+      "example_target": "我饿了。",
+      "why": "States take a plain 我 subject plus an adjective and 了; there is no dative."
+    },
+    {
+      "id": "theriyuma_do_you_know",
+      "target_forms": [
+        "请问，……在哪儿？",
+        "你知道……吗？"
+      ],
+      "example_known": "பஸ் ஸ்டாண்ட் எங்க இருக்குன்னு தெரியுமா?",
+      "example_target": "请问，汽车站在哪儿？",
+      "why": "请问 + direct question gives the politeness with no embedding or quotative."
+    },
+    {
+      "id": "backchannel_aamaa",
+      "target_forms": [
+        "对",
+        "是",
+        "嗯",
+        "是的"
+      ],
+      "example_known": "ஆமா ஆமா",
+      "example_target": "对对对。",
+      "why": "对 is the default agreeing noise; repeating it is natural, as with ஆமா ஆமா."
+    },
+    {
+      "id": "reaction_appadiyaa",
+      "target_forms": [
+        "是吗？",
+        "真的吗？",
+        "哎呀",
+        "天哪"
+      ],
+      "example_known": "ஓ அப்படியா!",
+      "example_target": "哦，是吗？",
+      "why": "是吗 does exactly what அப்படியா does; 哎呀 covers அய்யோ / அடடா."
+    },
+    {
+      "id": "tag_illa_la",
+      "target_forms": [
+        "……吧？",
+        "对吧？",
+        "是不是？"
+      ],
+      "example_known": "நல்லா இருக்கு, இல்ல?",
+      "example_target": "很好，对吧？",
+      "why": "A final 吧 or 对吧 asks for confirmation like இல்ல? / -தானே."
+    },
+    {
+      "id": "emphatic_ae_thaan",
+      "target_forms": [
+        "就是",
+        "就是这个",
+        "对啊",
+        "没错"
+      ],
+      "example_known": "அதே தான்!",
+      "example_target": "就是！",
+      "why": "就 / 就是 carries Tamil -தான் emphasis; 没错 means 'exactly right'."
+    },
+    {
+      "id": "naanum_too",
+      "target_forms": [
+        "我也是",
+        "我也……",
+        "我也这么想"
+      ],
+      "example_known": "நானும்",
+      "example_target": "我也是。",
+      "why": "也 must sit before the verb (我也是), not on the noun as -உம் does."
+    },
+    {
+      "id": "sari_okay",
+      "target_forms": [
+        "好",
+        "好的",
+        "行",
+        "可以"
+      ],
+      "example_known": "சரி சரி",
+      "example_target": "好，好。",
+      "why": "好 and 行 accept or close a topic like சரி."
+    },
+    {
+      "id": "soft_disagree_athu_sari_aanaa",
+      "target_forms": [
+        "对，不过……",
+        "有道理，但是……",
+        "也不一定"
+      ],
+      "example_known": "அது சரி, ஆனா…",
+      "example_target": "对，不过……",
+      "why": "对 + 不过 is a one-to-one copy of அது சரி, ஆனா."
+    },
+    {
+      "id": "invite_neenga_enna",
+      "target_forms": [
+        "你呢？",
+        "你觉得呢？",
+        "你觉得怎么样？"
+      ],
+      "example_known": "நீங்க என்ன சொல்றீங்க?",
+      "example_target": "你觉得呢？",
+      "why": "你呢 is the shortest way to pass the turn; 呢 does the work of the whole Tamil clause."
+    },
+    {
+      "id": "attention_paarunga",
+      "target_forms": [
+        "你看",
+        "我跟你说",
+        "听我说"
+      ],
+      "example_known": "பாருங்க…",
+      "example_target": "你看……",
+      "why": "你看 ('you look') is used just like பாருங்க to take the floor."
+    },
+    {
+      "id": "quotative_nu_reporting",
+      "target_forms": [
+        "他说……",
+        "她说……",
+        "听说……"
+      ],
+      "example_known": "அவன் வரமாட்டான்னு சொன்னான்",
+      "example_target": "他说他不来。",
+      "why": "Chinese has no quotative: 'he said' comes first and the clause follows unchanged."
+    },
+    {
+      "id": "vocative_address",
+      "target_forms": [
+        "名字 + 啊",
+        "哥",
+        "姐",
+        "兄弟",
+        "老师"
+      ],
+      "example_known": "மச்சான், கேளுடா",
+      "example_target": "兄弟，你听我说。",
+      "why": "A name or kin term at the start (哥, 姐, 兄弟) sets closeness; no suffix like டா / டி exists."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object (SVO)",
+      "weight": 4,
+      "cue": "我(要|吃|喝|看|买|想|喜欢)",
+      "example": "我喝茶。",
+      "why": "Tamil is verb-final, so learners will say 我茶喝."
+    },
+    {
+      "id": "measure_words",
+      "label": "Classifiers between number and noun",
+      "weight": 4,
+      "cue": "[一两三几这那](个|本|杯|张|只|位|件)",
+      "example": "一杯咖啡",
+      "why": "Tamil puts the number straight on the noun, so the classifier slot gets dropped."
+    },
+    {
+      "id": "le_aspect",
+      "label": "了 is aspect, not past tense",
+      "weight": 4,
+      "cue": "了",
+      "example": "我饿了。",
+      "why": "Learners map 了 to Tamil past and overuse it or miss its 'new situation' sense."
+    },
+    {
+      "id": "bu_vs_mei",
+      "label": "不 vs 没 negation split",
+      "weight": 4,
+      "cue": "[不没]",
+      "example": "我不去 / 我没去",
+      "why": "Tamil marks negation with verb forms, and the habitual vs completed split in Chinese is easily mixed up."
+    },
+    {
+      "id": "shi_vs_hen",
+      "label": "是 with nouns, 很 with adjectives",
+      "weight": 3,
+      "cue": "是|很",
+      "example": "他是老师。他很高。",
+      "why": "Learners will insert 是 before adjectives (他是高)."
+    },
+    {
+      "id": "a_not_a",
+      "label": "A-not-A questions",
+      "weight": 3,
+      "cue": "(.)不\\1|(.)没\\2",
+      "example": "你去不去？",
+      "why": "Repeating the verb with 不 sounds like a contradiction to Tamil ears, not a question."
+    },
+    {
+      "id": "coverb_zai",
+      "label": "在/给/跟 + place/person before the verb",
+      "weight": 3,
+      "cue": "(在|给|跟).{1,5}(吃|住|工作|学|说|买)",
+      "example": "我在家吃饭。",
+      "why": "The location must come before the verb, but learners will add 在 after the verb or as a postposition."
+    },
+    {
+      "id": "resultative_complement",
+      "label": "Potential/resultative complements",
+      "weight": 3,
+      "cue": "[得不](懂|见|到|完|清楚)",
+      "example": "听不懂",
+      "why": "Negation goes in the middle of the verb compound, which has no Tamil parallel."
+    },
+    {
+      "id": "ba_construction",
+      "label": "把 fronts the object",
+      "weight": 2,
+      "cue": "把",
+      "example": "把门关上。",
+      "why": "It looks SOV like Tamil but only works with handling and result verbs."
+    },
+    {
+      "id": "ba_vs_ma",
+      "label": "吧 vs 吗 particles",
+      "weight": 2,
+      "cue": "吧|吗|呢",
+      "example": "走吧 / 走吗？",
+      "why": "The final particles sound alike, but one suggests and the other asks."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "lexical_tones",
+      "label": "Four lexical tones",
+      "weight": 5,
+      "cue": "[\\u4e00-\\u9fff]",
+      "example": "妈 麻 马 骂",
+      "why": "Tamil pitch is intonational only, so tone changes word meaning in a way learners won't expect."
+    },
+    {
+      "id": "third_tone_sandhi",
+      "label": "Third-tone and 不/一 sandhi",
+      "weight": 3,
+      "cue": "你好|很好|不是|不对|一个",
+      "example": "你好 (ní hǎo)",
+      "why": "Tones shift in context, which clashes with the citation tones learners have drilled."
+    },
+    {
+      "id": "aspiration_contrast",
+      "label": "Aspirated vs unaspirated stops",
+      "weight": 3,
+      "cue": "[爸怕他大哥可饱跑]",
+      "example": "爸 bà / 怕 pà",
+      "why": "Tamil stops are unaspirated, so 怕/他/可 come out like 爸/大/哥."
+    },
+    {
+      "id": "retroflex_zh_ch_sh",
+      "label": "Retroflex zh ch sh",
+      "weight": 3,
+      "cue": "[是十说知吃中出这找书]",
+      "example": "吃 chī",
+      "why": "Tamil lacks /ʂ/ and retroflex affricates, so these get merged with s/ch."
+    },
+    {
+      "id": "alveolopalatal_jqx",
+      "label": "j q x series",
+      "weight": 4,
+      "cue": "[谢学小想去请几就家起]",
+      "example": "谢谢 xièxie",
+      "why": "j/q/x vs zh/ch/sh vs z/c/s is a three-way contrast where Tamil has roughly one sound."
+    },
+    {
+      "id": "z_c_s_affricates",
+      "label": "z c affricates",
+      "weight": 3,
+      "cue": "[在再自字从次菜早坐错]",
+      "example": "菜 cài",
+      "why": "Tamil has no /ts/ or /tsʰ/, so learners substitute ch or s."
+    },
+    {
+      "id": "u_umlaut",
+      "label": "Rounded front vowel ü",
+      "weight": 4,
+      "cue": "[去女绿鱼语雨句]",
+      "example": "女 nǚ",
+      "why": "Tamil has no front rounded vowel, so ü becomes u or i."
+    },
+    {
+      "id": "f_h_initials",
+      "label": "f and velar h",
+      "weight": 3,
+      "cue": "[饭发飞方会好很喝回]",
+      "example": "饭 fàn",
+      "why": "Native Tamil has no f and no velar fricative, so these come out as p and k or as a breathy h."
+    },
+    {
+      "id": "r_initial",
+      "label": "Chinese r",
+      "weight": 3,
+      "cue": "[人日热如让肉]",
+      "example": "人 rén",
+      "why": "The Chinese r is a retroflex approximant, so learners use a Tamil tap ர or ழ."
+    },
+    {
+      "id": "apical_vowels",
+      "label": "Buzzing vowels in zi/shi/ri",
+      "weight": 3,
+      "cue": "[字四次是知日吃十]",
+      "example": "四 sì",
+      "why": "Learners insert a full i or u (Tamil echo-vowel habit), giving 'see' or 'shu'."
+    },
+    {
+      "id": "final_ng_n",
+      "label": "-n vs -ng finals",
+      "weight": 2,
+      "cue": "[请听中能朋东生王]",
+      "example": "听 tīng",
+      "why": "Tamil has no final velar nasal and tends to add an -u, so 听/亲 merge or get an extra vowel."
+    },
+    {
+      "id": "triphthongs",
+      "label": "Diphthongs and triphthongs",
+      "weight": 2,
+      "cue": "[小要快怀表叫水]",
+      "example": "快 kuài",
+      "why": "Tamil splits glide sequences into two syllables."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "不|没",
+      "note": "The 不/没 split must be chosen by aspect rather than handled by one verb ending, though placement before the verb is easy."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "吗|(.)不\\1",
+      "note": "Final 吗 mirrors Tamil -ஆ almost exactly."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "是|很",
+      "note": "是 is required with nouns but wrong with adjectives, while colloquial Tamil often omits the copula."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "了|过",
+      "note": "There is no tense: 了 and 过 mark aspect, and Tamil speakers will force a tense mapping."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "有|没有",
+      "note": "有/没有 works like இருக்கு/இல்ல, but possession takes a plain 我 subject, not a dative."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "在",
+      "note": "X在哪儿 keeps Tamil order, but 在+place must come before any action verb."
+    }
+  },
+  "version": "ccfd4e8b7372",
+  "generated": {
+    "stage_key": "644d4fc011bac008bd8dd99a3dc2cc364348083f0bed79d0fbd69abeda17c3b9",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

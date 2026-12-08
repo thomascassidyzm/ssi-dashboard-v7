@@ -1,0 +1,532 @@
+{
+  "course_code": "spa_for_eng",
+  "target_lang": "spa",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "no sé",
+        "ni idea",
+        "no estoy seguro"
+      ],
+      "example_known": "I don't know, sorry.",
+      "example_target": "No sé, lo siento.",
+      "why": "'No sé' is a fixed two-syllable chunk that works everywhere and needs no subject or auxiliary."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "¿perdón?",
+        "¿cómo?",
+        "no entiendo"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "¿Perdón? No entiendo.",
+      "why": "Spanish repairs with '¿cómo?' or '¿perdón?'; a bare '¿qué?' can sound abrupt, so these are the safe defaults."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "¿otra vez, por favor?",
+        "¿puede repetir?",
+        "¿puedes repetir?"
+      ],
+      "example_known": "Could you say that again, please?",
+      "example_target": "¿Puede repetir, por favor?",
+      "why": "'Otra vez' needs no verb, and '¿puede repetir?' is one fixed frame with a cognate verb."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "más despacio, por favor",
+        "¿puede hablar más despacio?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Más despacio, por favor.",
+      "why": "One verbless chunk does the whole job."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "estoy aprendiendo",
+        "hablo un poco de español",
+        "mi español no es muy bueno"
+      ],
+      "example_known": "I'm learning, I only speak a little Spanish.",
+      "example_target": "Estoy aprendiendo, hablo un poco de español.",
+      "why": "These map one-to-one onto the English frames and buy patience immediately."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "¿cómo se dice…?",
+        "¿cómo se llama esto?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "¿Cómo se dice 'fork'?",
+      "why": "'¿Cómo se dice…?' is a frozen frame that takes an English word in the gap and recruits the listener."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "¿sabes?",
+        "¿vale?",
+        "¿no?",
+        "¿me entiendes?"
+      ],
+      "example_known": "It's far, you know?",
+      "example_target": "Está lejos, ¿sabes?",
+      "why": "A one-word tag stuck on the end replaces the varied English checks."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "eh…",
+        "pues…",
+        "bueno…",
+        "o sea…"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Eh… bueno… o sea…",
+      "why": "English 'um/uh' marks the speaker as foreign; 'eh', 'pues' and 'bueno' hold the turn natively."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "¿qué significa…?",
+        "¿qué quiere decir…?"
+      ],
+      "example_known": "What does 'lejos' mean?",
+      "example_target": "¿Qué significa 'lejos'?",
+      "why": "'Significa' is a transparent cognate in a fixed frame."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "quería…",
+        "¿me da…?",
+        "quiero…, por favor"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Quería un café, por favor.",
+      "why": "Spanish politeness comes from 'quería' or '¿me da…?' plus 'por favor', with no conditional needed."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "¿dónde está…?",
+        "¿hay un… por aquí?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "¿Dónde está la estación?",
+      "why": "'¿Dónde está…?' is a fixed frame; 'hay' covers 'is there… around here'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "¿cuánto es?",
+        "¿cuánto cuesta?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "¿Cuánto es?",
+      "why": "Two words, no subject and no 'does'."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "¿puedo…?",
+        "¿se puede…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "¿Puedo sentarme aquí?",
+      "why": "'¿Puedo' + infinitive covers can/may/is it OK."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "¿qué pasa?",
+        "¿qué está pasando?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "¿Qué pasa?",
+      "why": "'¿Qué pasa?' covers both 'what's up' and 'what's happening'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "por favor",
+        "gracias",
+        "muchas gracias",
+        "de nada",
+        "no pasa nada"
+      ],
+      "example_known": "Thanks! No worries.",
+      "example_target": "¡Gracias! No pasa nada.",
+      "why": "These are a small fixed set; 'no pasa nada' does the job of 'no worries'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "necesito…",
+        "tengo que…"
+      ],
+      "example_known": "I need a taxi. I have to go.",
+      "example_target": "Necesito un taxi. Tengo que irme.",
+      "why": "'Necesito' is a cognate and 'tengo que' + infinitive mirrors 'have to'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "¿a qué hora…?",
+        "¿cuándo…?",
+        "¿cuánto tiempo…?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "¿A qué hora abre?",
+      "why": "Fixed question openers with no 'do-support'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "sí",
+        "claro",
+        "exacto",
+        "vale",
+        "de acuerdo"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Sí, exacto.",
+      "why": "Single words, several of them cognates."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "ajá",
+        "sí, sí",
+        "ya",
+        "¿ah, sí?",
+        "claro"
+      ],
+      "example_known": "Uh-huh… oh really?",
+      "example_target": "Ajá… ¿ah, sí?",
+      "why": "Native listening noises keep the speaker going; English 'mm-hm' sounds foreign."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "¡qué bien!",
+        "¡qué pena!",
+        "¡vaya!",
+        "¿en serio?",
+        "¡genial!"
+      ],
+      "example_known": "Oh no! Really?",
+      "example_target": "¡Qué pena! ¿En serio?",
+      "why": "The '¡qué + adjective/noun!' template generates most reactions."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "¿no?",
+        "¿verdad?"
+      ],
+      "example_known": "It's expensive, isn't it?",
+      "example_target": "Es caro, ¿no?",
+      "why": "One invariant tag replaces the whole English auxiliary-matching system."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "creo que…",
+        "para mí…",
+        "pienso que…"
+      ],
+      "example_known": "I think it's a good idea.",
+      "example_target": "Creo que es buena idea.",
+      "why": "'Creo que' + statement is one frame, and the 'que' is never dropped."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "yo también",
+        "yo tampoco",
+        "a mí también",
+        "a mí tampoco"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Yo también. / Yo tampoco.",
+      "why": "'También' and 'tampoco' replace 'so do I / neither do I'; use 'a mí' after 'gustar'-type verbs."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "un poco",
+        "más o menos",
+        "quizás",
+        "a lo mejor"
+      ],
+      "example_known": "It's kind of expensive.",
+      "example_target": "Es un poco caro.",
+      "why": "'Un poco' and 'más o menos' do the hedging work of 'kind of / sort of'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "¿y tú?",
+        "¿y usted?",
+        "¿qué piensas?"
+      ],
+      "example_known": "And you?",
+      "example_target": "¿Y tú?",
+      "why": "Two words pass the turn back."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "no sé…",
+        "bueno, no sé",
+        "sí, pero…",
+        "puede ser",
+        "no mucho"
+      ],
+      "example_known": "Hmm, maybe… yeah but it's far.",
+      "example_target": "Puede ser… sí, pero está lejos.",
+      "why": "These are the same soft-disagreement moves as in English."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "entonces",
+        "bueno",
+        "pues",
+        "por cierto",
+        "en realidad",
+        "ah"
+      ],
+      "example_known": "Anyway, by the way, actually…",
+      "example_target": "Bueno, por cierto, en realidad…",
+      "why": "'Bueno' = anyway, 'por cierto' = by the way, and 'en realidad' = actually ('actualmente' is a trap)."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "ser_estar",
+      "label": "two verbs for 'be'",
+      "weight": 5,
+      "cue": "(^|[^a-záéíóúñ])(soy|eres|es|somos|son|estoy|estás|está|estamos|están)([^a-záéíóúñ]|$)",
+      "example": "Es aburrido / Está aburrido",
+      "why": "English has one 'be'; choosing ser vs estar changes the meaning."
+    },
+    {
+      "id": "gustar_inversion",
+      "label": "gustar-type verbs",
+      "weight": 4,
+      "cue": "(me|te|le|nos|les) (gusta|gustan|encanta|encantan|duele|duelen)",
+      "example": "Me gustan los perros",
+      "why": "The liked thing is the subject, so English speakers say '*yo gusto'."
+    },
+    {
+      "id": "clitic_placement",
+      "label": "object pronouns before the verb",
+      "weight": 4,
+      "cue": "(^| )(lo|la|los|las|le|les|me|te|nos) (tengo|tiene|quiero|veo|conozco|sé|doy|da)",
+      "example": "Lo tengo",
+      "why": "Object pronouns precede conjugated verbs, unlike English 'I have it'."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "grammatical gender",
+      "weight": 3,
+      "cue": "(^|[^a-z])(el|la|un|una|los|las)([^a-z]|$)",
+      "example": "la mesa blanca",
+      "why": "Every noun has a gender that agrees with its articles and adjectives."
+    },
+    {
+      "id": "pro_drop",
+      "label": "dropped subjects",
+      "weight": 3,
+      "cue": "^(tengo|quiero|voy|soy|estoy|vivo|hablo|puedo)",
+      "example": "Tengo hambre",
+      "why": "There is no subject pronoun, so the verb ending carries the person, and learners miss who is meant."
+    },
+    {
+      "id": "double_negation",
+      "label": "negative concord",
+      "weight": 3,
+      "cue": "no .*(nada|nadie|nunca|ningún|ninguna)",
+      "example": "No tengo nada",
+      "why": "Double negatives are required; English logic says they cancel."
+    },
+    {
+      "id": "tener_expressions",
+      "label": "tener for states",
+      "weight": 3,
+      "cue": "(tengo|tienes|tiene) (hambre|sed|frío|calor|años|razón|sueño|miedo)",
+      "example": "Tengo frío",
+      "why": "English 'I am cold / 30 years old' maps to 'have'."
+    },
+    {
+      "id": "false_friends",
+      "label": "false cognates",
+      "weight": 2,
+      "cue": "embarazad|actualmente|librería|constipad|éxito|asistir|realizar",
+      "example": "Estoy constipado",
+      "why": "Familiar-looking words mean something else ('constipado' = has a cold)."
+    },
+    {
+      "id": "tu_usted",
+      "label": "formal vs informal you",
+      "weight": 2,
+      "cue": "usted|ustedes|(^| )tú( |$)",
+      "example": "¿Y usted?",
+      "why": "English 'you' doesn't encode formality, and usted takes third-person verbs."
+    },
+    {
+      "id": "subjunctive_triggers",
+      "label": "subjunctive after que",
+      "weight": 3,
+      "cue": "(quiero|espero|ojalá|para|antes de|cuando) que",
+      "example": "Quiero que vengas",
+      "why": "There is no English equivalent; learners use the infinitive or the indicative."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "tap_r",
+      "label": "single tapped r",
+      "weight": 3,
+      "cue": "[aeiouáéíóú]r[aeiouáéíóú]",
+      "example": "pero",
+      "why": "English r is approximant, and 'pero' vs 'perro' differ only by tap vs trill."
+    },
+    {
+      "id": "trill_rr",
+      "label": "trilled rr",
+      "weight": 4,
+      "cue": "rr|(^|[^a-záéíóúñ])r",
+      "example": "perro, rojo",
+      "why": "There is no English trill, and many learners can't produce it at first."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "pure, unreduced vowels",
+      "weight": 4,
+      "cue": "[eo]([^a-záéíóúñ]|$)",
+      "example": "no, que",
+      "why": "English diphthongizes o/e and reduces unstressed vowels to schwa."
+    },
+    {
+      "id": "soft_d",
+      "label": "soft intervocalic d",
+      "weight": 2,
+      "cue": "[aeiouáéíóú]d[aeiouáéíóú]",
+      "example": "nada",
+      "why": "Between vowels d sounds like the 'th' in 'this', not English d."
+    },
+    {
+      "id": "soft_b_v",
+      "label": "b/v merger and softening",
+      "weight": 2,
+      "cue": "[aeiouáéíóú][bv][aeiouáéíóú]|v",
+      "example": "vale, uva",
+      "why": "v is never labiodental, and between vowels b/v are soft and bilabial."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "unaspirated p t k",
+      "weight": 2,
+      "cue": "(^| )(p|t|c[aou]|qu)",
+      "example": "tengo, poco",
+      "why": "English aspirates initial stops, which sounds foreign."
+    },
+    {
+      "id": "jota",
+      "label": "jota / velar fricative",
+      "weight": 3,
+      "cue": "j|g[ei]",
+      "example": "jamón, gente",
+      "why": "This throat sound doesn't exist in English and gets replaced with h or English j."
+    },
+    {
+      "id": "enye",
+      "label": "ñ",
+      "weight": 2,
+      "cue": "ñ",
+      "example": "año",
+      "why": "Palatal nasal; learners say 'n' or 'n+y' and 'año/ano' collide."
+    },
+    {
+      "id": "written_stress",
+      "label": "stress and accent marks",
+      "weight": 3,
+      "cue": "[áéíóú]",
+      "example": "está / esta",
+      "why": "Stress is contrastive and the spelling signals it, and English speakers misplace it."
+    },
+    {
+      "id": "silent_h",
+      "label": "silent h",
+      "weight": 1,
+      "cue": "(^| )h",
+      "example": "hay, hola",
+      "why": "English readers pronounce the h."
+    },
+    {
+      "id": "ll_y",
+      "label": "ll and y",
+      "weight": 1,
+      "cue": "ll|y[aeiou]",
+      "example": "llamo",
+      "why": "Learners pronounce ll as l."
+    },
+    {
+      "id": "syllable_timing",
+      "label": "syllable-timed rhythm",
+      "weight": 2,
+      "cue": "[aeiou][^aeiou ][aeiou][^aeiou ][aeiou]",
+      "example": "necesito",
+      "why": "English stress-timing squashes the unstressed syllables Spanish keeps full."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|[^a-záéíóúñ])no ",
+      "note": "'No' before the verb is easy; negative concord ('no… nada') is the only trap."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "¿",
+      "note": "Rising intonation on a statement is enough, with no 'do' and no inversion."
+    },
+    "copula": {
+      "weight": 5,
+      "cue": "(^|[^a-záéíóúñ])(soy|eres|es|somos|son|estoy|estás|está|estamos|están)([^a-záéíóúñ]|$)",
+      "note": "The ser/estar split is the main early cliff for English speakers."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(aba|abas|ía|ías|aste|iste|aron|ieron|é|ó)([^a-záéíóúñ]|$)",
+      "note": "Preterite vs imperfect has no English equivalent, and the irregular preterites pile on."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "(^|[^a-z])hay([^a-z]|$)",
+      "note": "One invariant 'hay' covers 'there is' and 'there are'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(está|están|estoy|estás) (en|aquí|allí|ahí|cerca|lejos)",
+      "note": "Location takes estar ('¿dónde está?'), not ser, which English speakers mis-map."
+    }
+  },
+  "version": "c1c2db255b8a",
+  "generated": {
+    "stage_key": "6afc2f9005bd5904d32955cfe9f5c99dcab5a034f46dc735b226d566604e358a",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

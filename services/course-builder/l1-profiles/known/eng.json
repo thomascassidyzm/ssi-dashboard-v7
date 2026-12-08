@@ -1,0 +1,590 @@
+{
+  "known_lang": "eng",
+  "known_name": "English",
+  "habits": [
+    {
+      "id": "not_knowing",
+      "level": 0,
+      "l1_forms": [
+        "I don't know",
+        "no idea",
+        "I'm not sure",
+        "dunno"
+      ],
+      "job": "admits lack of knowledge to keep the exchange moving instead of going silent",
+      "frequency": 5,
+      "transfer_risk": "learners reach for a full 'I do not know' clause where the target uses a short fixed chunk or a different verb of knowing"
+    },
+    {
+      "id": "not_understanding",
+      "level": 0,
+      "l1_forms": [
+        "sorry?",
+        "pardon?",
+        "what?",
+        "I don't understand",
+        "I didn't catch that",
+        "huh?"
+      ],
+      "job": "signals a comprehension breakdown and asks for repair",
+      "frequency": 5,
+      "transfer_risk": "a bare 'what?' or 'sorry?' can sound rude or be read as an apology in the target; the polite repair formula differs"
+    },
+    {
+      "id": "repeat_request",
+      "level": 0,
+      "l1_forms": [
+        "could you say that again?",
+        "say again?",
+        "one more time?",
+        "come again?"
+      ],
+      "job": "asks for repetition",
+      "frequency": 4,
+      "transfer_risk": "the 'could you' modal softener is translated literally and comes out stilted or ungrammatical"
+    },
+    {
+      "id": "slow_down",
+      "level": 0,
+      "l1_forms": [
+        "slower, please",
+        "could you slow down?",
+        "a bit slower?"
+      ],
+      "job": "asks the speaker to adjust their pace",
+      "frequency": 3,
+      "transfer_risk": "phrasal verbs like 'slow down' don't map onto one word; learners hunt for a particle that doesn't exist"
+    },
+    {
+      "id": "learner_disclaimer",
+      "level": 0,
+      "l1_forms": [
+        "I'm learning",
+        "I'm still learning",
+        "my X isn't very good",
+        "just a little"
+      ],
+      "job": "frames errors in advance and invites patience",
+      "frequency": 4,
+      "transfer_risk": "the progressive 'I'm learning' maps onto a simple present in many targets; overusing 'still' sounds odd"
+    },
+    {
+      "id": "word_search",
+      "level": 0,
+      "l1_forms": [
+        "how do you say…?",
+        "what's the word for…?",
+        "what's that called?"
+      ],
+      "job": "recruits the listener to supply a missing word",
+      "frequency": 4,
+      "transfer_risk": "'how do you say' uses a generic 'you' that many languages express with an impersonal or reflexive form"
+    },
+    {
+      "id": "comprehension_check",
+      "level": 0,
+      "l1_forms": [
+        "you know?",
+        "does that make sense?",
+        "right?",
+        "is that right?",
+        "you know what I mean?"
+      ],
+      "job": "checks that one's own message landed",
+      "frequency": 4,
+      "transfer_risk": "tag 'right?' is carried over word-for-word where the target uses an invariant tag particle"
+    },
+    {
+      "id": "fillers",
+      "level": 0,
+      "l1_forms": [
+        "um",
+        "uh",
+        "well",
+        "like",
+        "so",
+        "I mean"
+      ],
+      "job": "holds the turn while planning",
+      "frequency": 5,
+      "transfer_risk": "English 'um/uh' sound foreign; target fillers differ and English ones mark the speaker immediately"
+    },
+    {
+      "id": "meaning_query",
+      "level": 0,
+      "l1_forms": [
+        "what does that mean?",
+        "what's that?",
+        "meaning?"
+      ],
+      "job": "asks for the meaning of a word just heard",
+      "frequency": 4,
+      "transfer_risk": "'does … mean' do-support is calqued; many targets use 'what wants to say' or a different verb"
+    },
+    {
+      "id": "want_request",
+      "level": 1,
+      "l1_forms": [
+        "I'd like…",
+        "can I have…?",
+        "could I get…?",
+        "I want…"
+      ],
+      "job": "asks for something politely",
+      "frequency": 5,
+      "transfer_risk": "'can I have' is calqued and sounds odd; a bare 'I want' sounds blunt if the target's conditional softener is skipped"
+    },
+    {
+      "id": "where_is",
+      "level": 1,
+      "l1_forms": [
+        "where's…?",
+        "where is the…?",
+        "is there a… around here?"
+      ],
+      "job": "locates places and things",
+      "frequency": 5,
+      "transfer_risk": "'is there' existential structures differ; learners overuse the copula"
+    },
+    {
+      "id": "price",
+      "level": 1,
+      "l1_forms": [
+        "how much is it?",
+        "how much?",
+        "how much does it cost?"
+      ],
+      "job": "asks a price",
+      "frequency": 4,
+      "transfer_risk": "'how much' carries over as a count/mass distinction the target may not make in the same way"
+    },
+    {
+      "id": "permission",
+      "level": 1,
+      "l1_forms": [
+        "can I…?",
+        "is it OK if I…?",
+        "do you mind if…?",
+        "may I…?"
+      ],
+      "job": "seeks permission",
+      "frequency": 5,
+      "transfer_risk": "English 'can' covers ability and permission; the target often splits these into different verbs"
+    },
+    {
+      "id": "whats_happening",
+      "level": 1,
+      "l1_forms": [
+        "what's going on?",
+        "what's happening?",
+        "what's up?"
+      ],
+      "job": "asks about the current situation",
+      "frequency": 3,
+      "transfer_risk": "phrasal and idiomatic 'going on' or 'up' calqued literally makes no sense"
+    },
+    {
+      "id": "please_thanks",
+      "level": 1,
+      "l1_forms": [
+        "please",
+        "thanks",
+        "thank you",
+        "cheers",
+        "no worries"
+      ],
+      "job": "wraps requests in politeness",
+      "frequency": 5,
+      "transfer_risk": "English over-uses 'please' and 'thanks' where the target may mark politeness through verb form instead"
+    },
+    {
+      "id": "need",
+      "level": 1,
+      "l1_forms": [
+        "I need…",
+        "I have to…",
+        "I've got to…"
+      ],
+      "job": "states necessity",
+      "frequency": 4,
+      "transfer_risk": "'have to' is calqued with a possession verb where the target uses a modal or impersonal form"
+    },
+    {
+      "id": "time_query",
+      "level": 1,
+      "l1_forms": [
+        "what time…?",
+        "when…?",
+        "how long…?"
+      ],
+      "job": "asks about timing",
+      "frequency": 3,
+      "transfer_risk": "'how long' is ambiguous between length and duration in English; the target separates them"
+    },
+    {
+      "id": "agreeing",
+      "level": 2,
+      "l1_forms": [
+        "yeah",
+        "yes",
+        "exactly",
+        "totally",
+        "sure",
+        "same"
+      ],
+      "job": "signals agreement",
+      "frequency": 5,
+      "transfer_risk": "learners rely on one word ('yes') where the target agrees by echoing the verb or using a particle"
+    },
+    {
+      "id": "backchannel",
+      "level": 2,
+      "l1_forms": [
+        "mm-hm",
+        "yeah",
+        "right",
+        "oh really?",
+        "uh-huh",
+        "I see"
+      ],
+      "job": "shows active listening",
+      "frequency": 5,
+      "transfer_risk": "English back-channels sound odd or are misread; their frequency norms vary across languages"
+    },
+    {
+      "id": "reactions",
+      "level": 2,
+      "l1_forms": [
+        "wow",
+        "oh no",
+        "nice",
+        "cool",
+        "that's great",
+        "really?"
+      ],
+      "job": "reacts emotionally to what was said",
+      "frequency": 5,
+      "transfer_risk": "'cool' and 'nice' are calqued with the literal adjective, which doesn't carry the same sense in the target"
+    },
+    {
+      "id": "tag_questions",
+      "level": 2,
+      "l1_forms": [
+        "isn't it?",
+        "don't you?",
+        "right?",
+        "aren't they?"
+      ],
+      "job": "turns a statement into an invitation to agree",
+      "frequency": 4,
+      "transfer_risk": "English tags agree with the auxiliary and subject, and learners try to build matching tags where the target uses one fixed tag"
+    },
+    {
+      "id": "adding_opinion",
+      "level": 2,
+      "l1_forms": [
+        "I think…",
+        "I reckon…",
+        "in my opinion",
+        "I guess"
+      ],
+      "job": "contributes a personal view",
+      "frequency": 5,
+      "transfer_risk": "'I think' is overused as a softener; the target may need a subjunctive or a different verb after it"
+    },
+    {
+      "id": "me_too",
+      "level": 2,
+      "l1_forms": [
+        "me too",
+        "me neither",
+        "so do I",
+        "same here"
+      ],
+      "job": "aligns with the speaker",
+      "frequency": 4,
+      "transfer_risk": "'me neither' vs 'me too' polarity is easy to confuse; the target often has distinct fixed forms"
+    },
+    {
+      "id": "softening",
+      "level": 2,
+      "l1_forms": [
+        "kind of",
+        "a bit",
+        "sort of",
+        "maybe",
+        "just"
+      ],
+      "job": "hedges claims to sound less assertive",
+      "frequency": 5,
+      "transfer_risk": "literal hedges like 'kind of' are nonsense in the target; heavy hedging can sound evasive"
+    },
+    {
+      "id": "inviting_reply",
+      "level": 2,
+      "l1_forms": [
+        "what about you?",
+        "and you?",
+        "what do you think?",
+        "how about you?"
+      ],
+      "job": "passes the turn back",
+      "frequency": 4,
+      "transfer_risk": "'what about' is calqued; the target usually uses a simple 'and you?' with the correct pronoun form"
+    },
+    {
+      "id": "disagreeing_softly",
+      "level": 2,
+      "l1_forms": [
+        "not really",
+        "I don't know…",
+        "hmm, maybe",
+        "yeah but…"
+      ],
+      "job": "disagrees without confrontation",
+      "frequency": 3,
+      "transfer_risk": "'yeah but' sends mixed signals; indirect disagreement may be read as agreement"
+    },
+    {
+      "id": "discourse_markers",
+      "level": 2,
+      "l1_forms": [
+        "so",
+        "anyway",
+        "actually",
+        "by the way",
+        "oh"
+      ],
+      "job": "links and shifts topics",
+      "frequency": 4,
+      "transfer_risk": "'actually' is a false friend in several languages, where the look-alike word means 'currently'"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "I don't understand.",
+      "en": "I don't understand."
+    },
+    {
+      "level": 0,
+      "l1": "Sorry?",
+      "en": "Sorry? (pardon)"
+    },
+    {
+      "level": 0,
+      "l1": "Can you say that again?",
+      "en": "Can you say that again?"
+    },
+    {
+      "level": 0,
+      "l1": "Slower, please.",
+      "en": "Slower, please."
+    },
+    {
+      "level": 0,
+      "l1": "I'm learning.",
+      "en": "I'm learning."
+    },
+    {
+      "level": 0,
+      "l1": "I don't know.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "How do you say…?",
+      "en": "How do you say…?"
+    },
+    {
+      "level": 0,
+      "l1": "What does that mean?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "Just a little.",
+      "en": "Just a little."
+    },
+    {
+      "level": 0,
+      "l1": "Is that right?",
+      "en": "Is that right?"
+    },
+    {
+      "level": 1,
+      "l1": "I'd like a coffee.",
+      "en": "I'd like a coffee."
+    },
+    {
+      "level": 1,
+      "l1": "Where's the toilet?",
+      "en": "Where's the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "How much is it?",
+      "en": "How much is it?"
+    },
+    {
+      "level": 1,
+      "l1": "Can I…?",
+      "en": "Can I…?"
+    },
+    {
+      "level": 1,
+      "l1": "Please.",
+      "en": "Please."
+    },
+    {
+      "level": 1,
+      "l1": "Thank you.",
+      "en": "Thank you."
+    },
+    {
+      "level": 1,
+      "l1": "I need…",
+      "en": "I need…"
+    },
+    {
+      "level": 1,
+      "l1": "What's going on?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "Is there…?",
+      "en": "Is there…?"
+    },
+    {
+      "level": 1,
+      "l1": "What time is it?",
+      "en": "What time is it?"
+    },
+    {
+      "level": 2,
+      "l1": "Yes, exactly.",
+      "en": "Yes, exactly."
+    },
+    {
+      "level": 2,
+      "l1": "Me too.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "Really?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "I think so.",
+      "en": "I think so."
+    },
+    {
+      "level": 2,
+      "l1": "And you?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "That's great!",
+      "en": "That's great!"
+    },
+    {
+      "level": 2,
+      "l1": "Isn't it?",
+      "en": "Isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "Oh no!",
+      "en": "Oh no!"
+    },
+    {
+      "level": 2,
+      "l1": "Not really.",
+      "en": "Not really."
+    },
+    {
+      "level": 2,
+      "l1": "What do you think?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "Me neither.",
+      "en": "Me neither."
+    }
+  ],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [
+      "the",
+      "a",
+      "an",
+      "and",
+      "or",
+      "but",
+      "to",
+      "of",
+      "in",
+      "on",
+      "at",
+      "for",
+      "with",
+      "is",
+      "are",
+      "it",
+      "that",
+      "this",
+      "I",
+      "you",
+      "he",
+      "she",
+      "we",
+      "they",
+      "do",
+      "does",
+      "be"
+    ],
+    "negationWords": [
+      "not",
+      "n't",
+      "no",
+      "never",
+      "nothing",
+      "nobody",
+      "none",
+      "neither",
+      "nor"
+    ],
+    "npiTokens": [
+      "any",
+      "anything",
+      "anyone",
+      "anybody",
+      "ever",
+      "yet",
+      "at all",
+      "either"
+    ],
+    "glossRules": {
+      "one_thought_one_form": "Each target chunk gets exactly one fixed English gloss, reused identically every time the chunk appears",
+      "natural_english": "Gloss into idiomatic spoken English the learner would actually say, never a word-by-word calque",
+      "contractions": "Use contractions (I'm, don't, can't) as in speech, consistently",
+      "politeness_marking": "Mark target formality by a fixed English cue, e.g. a '(polite)' tag or 'could you' vs 'can you', applied consistently",
+      "ambiguous_you": "Disambiguate singular/plural or formal 'you' with a bracketed cue such as 'you (all)' or 'you (formal)'",
+      "tags_invariant": "Gloss an invariant target tag with a single English tag ('…, right?') rather than auxiliary-matched tags",
+      "no_explanation": "Glosses are prompts only and carry no grammar notes; disambiguating cues are limited to short brackets",
+      "npi_under_negation": "Use npiTokens only inside a negated gloss, e.g. 'I don't have any'"
+    }
+  },
+  "version": "c20ecf0a1a7f",
+  "generated": {
+    "stage_key": "4300bb327316faf6eec9eece44879fa5235e835005616657b16ddfac41b5ef99",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

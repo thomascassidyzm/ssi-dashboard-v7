@@ -1,0 +1,585 @@
+{
+  "course_code": "eng_for_kan",
+  "target_lang": "eng",
+  "known_lang": "kan",
+  "known_profile_version": "8a1a827f817e",
+  "pragmatic_map": [
+    {
+      "id": "dont_know",
+      "target_forms": [
+        "I don't know.",
+        "I'm not sure.",
+        "No idea."
+      ],
+      "example_known": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ.",
+      "example_target": "I don't know.",
+      "why": "Learn 'I don't know' as one fixed chunk with 'I' at the front; Kannada drops the subject, but English needs it."
+    },
+    {
+      "id": "didnt_understand",
+      "target_forms": [
+        "I don't understand.",
+        "Sorry, I didn't get that."
+      ],
+      "example_known": "ಅರ್ಥ ಆಗ್ಲಿಲ್ಲ.",
+      "example_target": "Sorry, I didn't understand.",
+      "why": "Kannada says 'meaning didn't happen', with no person; English needs 'I' plus do-negation, so teach it as a whole chunk."
+    },
+    {
+      "id": "ask_repeat",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Can you say that again?"
+      ],
+      "example_known": "ಏನಂದ್ರಿ? ಇನ್ನೊಂದ್ಸಲ ಹೇಳಿ.",
+      "example_target": "Sorry? Can you say that again?",
+      "why": "A bare 'What?' sounds rude in English, so 'Sorry?' does the job of 'ಏನಂದ್ರಿ?' politely in one word."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Slowly, please.",
+        "Can you speak more slowly?"
+      ],
+      "example_known": "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಹೇಳಿ.",
+      "example_target": "Can you speak more slowly, please?",
+      "why": "English uses 'please' or 'can you' where Kannada uses ಸ್ವಲ್ಪ, so 'Slowly, please' works as an early stand-in."
+    },
+    {
+      "id": "im_learning",
+      "target_forms": [
+        "I'm learning English.",
+        "My English is not very good.",
+        "A little."
+      ],
+      "example_known": "ನಾನು ಇನ್ನೂ ಕಲೀತಾ ಇದೀನಿ.",
+      "example_target": "I'm still learning English.",
+      "why": "'I'm learning' matches ಕಲೀತಾ ಇದೀನಿ (be + -ing) almost exactly."
+    },
+    {
+      "id": "check_understood",
+      "target_forms": [
+        "Is that right?",
+        "Do you understand?",
+        "Can I say it like this?"
+      ],
+      "example_known": "ಹೀಗೆ ಹೇಳ್ಬೋದಾ?",
+      "example_target": "Is that right?",
+      "why": "'Is that right?' is one fixed chunk that sidesteps building a question with inversion."
+    },
+    {
+      "id": "word_search_filler",
+      "target_forms": [
+        "Um...",
+        "What's the word...",
+        "It's like..."
+      ],
+      "example_known": "ಅದು... ಏನಂತಾರೆ...",
+      "example_target": "Um... what's the word...",
+      "why": "'What's the word' is the direct equivalent of ಏನಂತಾರೆ, and 'um' replaces ಹಾಂ/ಅದು."
+    },
+    {
+      "id": "clarify_meaning",
+      "target_forms": [
+        "What does ... mean?",
+        "Meaning?",
+        "What do you mean?"
+      ],
+      "example_known": "ಅಂದ್ರೆ ಏನು?",
+      "example_target": "What does that mean?",
+      "why": "'What does X mean?' is a frame where only X changes, so it avoids building do-support each time."
+    },
+    {
+      "id": "backchannel_listening",
+      "target_forms": [
+        "Mm-hm.",
+        "Yeah.",
+        "Okay.",
+        "Right."
+      ],
+      "example_known": "ಹೂಂ, ಓಕೆ ಓಕೆ.",
+      "example_target": "Mm-hm, okay.",
+      "why": "These map one-to-one; English listeners expect them too."
+    },
+    {
+      "id": "english_codeswitch",
+      "target_forms": [
+        "Sorry.",
+        "One minute.",
+        "Actually...",
+        "Wait."
+      ],
+      "example_known": "ಸಾರಿ, one minute.",
+      "example_target": "Sorry, one minute.",
+      "why": "These are already English; the learner only needs to use them in full English sentences and with English stress."
+    },
+    {
+      "id": "beku_want_need",
+      "target_forms": [
+        "I want ...",
+        "I need ...",
+        "Can I have ...?",
+        "No, thank you."
+      ],
+      "example_known": "ನನಗೆ ನೀರು ಬೇಕು. ಬೇಡ.",
+      "example_target": "I want some water. No, thank you.",
+      "why": "ನನಗೆ...ಬೇಕು ('to me... is needed') becomes 'I want...', and ಬೇಡ becomes 'No, thank you', not 'not want'."
+    },
+    {
+      "id": "elli_where_final",
+      "target_forms": [
+        "Where is ...?",
+        "Where's the ...?",
+        "Where are you?"
+      ],
+      "example_known": "ಬಸ್ ಸ್ಟ್ಯಾಂಡ್ ಎಲ್ಲಿದೆ?",
+      "example_target": "Where is the bus stand?",
+      "why": "'Where' moves to the front of the sentence, the reverse of Kannada order, so drill 'Where is' as one block."
+    },
+    {
+      "id": "eshtu_how_much",
+      "target_forms": [
+        "How much?",
+        "How much is this?",
+        "How many?"
+      ],
+      "example_known": "ಇದು ಎಷ್ಟು?",
+      "example_target": "How much is this?",
+      "why": "Two words do the job of ಎಷ್ಟು; 'How much is this?' is a fixed shopping chunk."
+    },
+    {
+      "id": "a_question_particle",
+      "target_forms": [
+        "Is it ...?",
+        "Are you ...?",
+        "Do you ...?",
+        "... , right?"
+      ],
+      "example_known": "ನೀವು ಬರ್ತೀರಾ?",
+      "example_target": "Are you coming?",
+      "why": "English has no -ಆ suffix and moves the helper verb to the front; rising '... , right?' is a low-load fallback."
+    },
+    {
+      "id": "bahuda_can_permission",
+      "target_forms": [
+        "Can I ...?",
+        "Is it okay?",
+        "May I ...?"
+      ],
+      "example_known": "ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಬಹುದಾ? ಆಗುತ್ತಾ?",
+      "example_target": "Can I sit here? Is it okay?",
+      "why": "'Can I' + verb is one fixed opener that replaces -ಬಹುದಾ, and 'Is it okay?' matches ಆಗುತ್ತಾ?."
+    },
+    {
+      "id": "enu_what_happening",
+      "target_forms": [
+        "What happened?",
+        "What's happening?",
+        "What's up?",
+        "What's new?"
+      ],
+      "example_known": "ಏನಾಯ್ತು?",
+      "example_target": "What happened?",
+      "why": "'What happened?' maps neatly onto ಏನಾಯ್ತು? with 'what' first in both."
+    },
+    {
+      "id": "ide_illa_existence",
+      "target_forms": [
+        "Is there ...?",
+        "Do you have ...?",
+        "There is ...",
+        "No, there isn't."
+      ],
+      "example_known": "ಹಾಲು ಇದೆಯಾ? ಇಲ್ಲ.",
+      "example_target": "Do you have milk? No, we don't.",
+      "why": "In a shop English uses 'Do you have' or 'Is there', not plain existence, so teach both as fixed openers."
+    },
+    {
+      "id": "swalpa_softener",
+      "target_forms": [
+        "please",
+        "Could you ...?",
+        "a little"
+      ],
+      "example_known": "ಸ್ವಲ್ಪ ಕೊಡಿ.",
+      "example_target": "Could you give me that, please?",
+      "why": "ಸ್ವಲ್ಪ used as a softener becomes 'please'; translating it literally as 'a little' sounds odd."
+    },
+    {
+      "id": "kodi_honorific_imperative",
+      "target_forms": [
+        "Please give ...",
+        "Could you ...?",
+        "Please come."
+      ],
+      "example_known": "ಒಂದು ಟೀ ಕೊಡಿ.",
+      "example_target": "One tea, please.",
+      "why": "English verbs have no -ಇ politeness ending, so 'please' or 'Could you' must carry the respect."
+    },
+    {
+      "id": "anna_akka_address",
+      "target_forms": [
+        "Excuse me.",
+        "Sir / Madam",
+        "Excuse me, sir?"
+      ],
+      "example_known": "ಅಣ್ಣ, ಬಸ್ ಎಲ್ಲಿ?",
+      "example_target": "Excuse me, where's the bus?",
+      "why": "'Excuse me' is how English gets a stranger's attention; kin terms like 'brother' sound strange to English speakers."
+    },
+    {
+      "id": "sigutta_obtainability",
+      "target_forms": [
+        "Where can I get ...?",
+        "Can I get ...here?",
+        "Do you have ...?"
+      ],
+      "example_known": "ಇಲ್ಲಿ ಸಿಮ್ ಸಿಗುತ್ತಾ?",
+      "example_target": "Can I get a SIM here?",
+      "why": "English needs 'I' as the one who gets, where ಸಿಗು means 'it is got', so use the fixed frame 'Can I get...?'."
+    },
+    {
+      "id": "dropped_pronouns",
+      "target_forms": [
+        "I ...",
+        "it ...",
+        "you ..."
+      ],
+      "example_known": "ಬರ್ತೀನಿ.",
+      "example_target": "I'll come.",
+      "why": "English verbs don't show who did the action, so a subject is always required; even weather and time need 'it'."
+    },
+    {
+      "id": "tag_alva",
+      "target_forms": [
+        "..., right?",
+        "isn't it?",
+        "..., no?"
+      ],
+      "example_known": "ಚೆನ್ನಾಗಿದೆ, ಅಲ್ವಾ?",
+      "example_target": "It's nice, right?",
+      "why": "', right?' works as one tag for everything, avoiding the many forms of matched tags like 'isn't it' and 'don't you'."
+    },
+    {
+      "id": "agreement_haudu",
+      "target_forms": [
+        "Yes.",
+        "Yeah, yeah.",
+        "Exactly.",
+        "True."
+      ],
+      "example_known": "ಹೌದು ಹೌದು.",
+      "example_target": "Yeah, true.",
+      "why": "Direct match; doubling 'yeah, yeah' also works in English."
+    },
+    {
+      "id": "emphatic_e_particle",
+      "target_forms": [
+        "Exactly!",
+        "That's what I said!",
+        "Me myself."
+      ],
+      "example_known": "ಅದೇ ನಾನು ಹೇಳ್ತಿದ್ದೆ!",
+      "example_target": "Exactly! That's what I was saying!",
+      "why": "English has no -ಏ suffix; 'Exactly!' or stress on the word does the same job."
+    },
+    {
+      "id": "additive_u_too",
+      "target_forms": [
+        "me too",
+        "... too",
+        "also",
+        "one more"
+      ],
+      "example_known": "ನನಗೂ ಬೇಕು.",
+      "example_target": "Me too. / I want one too.",
+      "why": "'too' goes at the end of the sentence, where -ಊ attaches to the word itself."
+    },
+    {
+      "id": "reaction_interjections",
+      "target_forms": [
+        "Oh no!",
+        "Wow!",
+        "Oh!",
+        "Phew!",
+        "That's a shame."
+      ],
+      "example_known": "ಅಯ್ಯೋ!",
+      "example_target": "Oh no!",
+      "why": "English listeners may not read ಅಯ್ಯೋ correctly, so 'Oh no'/'Wow' are needed; 'Oh no' covers most uses of ಅಯ್ಯೋ."
+    },
+    {
+      "id": "really_hauda",
+      "target_forms": [
+        "Really?",
+        "Oh, really?",
+        "Is it?"
+      ],
+      "example_known": "ಹೌದಾ?",
+      "example_target": "Really?",
+      "why": "One word, same function; Indian English 'Is it?' also works."
+    },
+    {
+      "id": "invite_reply_neenu",
+      "target_forms": [
+        "What do you think?",
+        "And you?",
+        "What about you?"
+      ],
+      "example_known": "ನೀವೇನಂತೀರಾ?",
+      "example_target": "What do you think?",
+      "why": "A fixed chunk; 'And you?' is the minimal version."
+    },
+    {
+      "id": "softener_swalpa",
+      "target_forms": [
+        "I think ...",
+        "maybe",
+        "a bit",
+        "kind of"
+      ],
+      "example_known": "ನಂಗನ್ಸುತ್ತೆ ಸ್ವಲ್ಪ ದುಬಾರಿ.",
+      "example_target": "I think it's a bit expensive.",
+      "why": "'I think' sits at the front like ನಂಗನ್ಸುತ್ತೆ, and 'a bit' replaces ಸ್ವಲ್ಪ."
+    },
+    {
+      "id": "quotative_ante",
+      "target_forms": [
+        "They say ...",
+        "Apparently ...",
+        "He said ..."
+      ],
+      "example_known": "ನಾಳೆ ರಜೆ ಅಂತೆ.",
+      "example_target": "Apparently, tomorrow is a holiday.",
+      "why": "English puts the hearsay marker first ('Apparently', 'They say'), where ಅಂತೆ comes at the end."
+    },
+    {
+      "id": "filler_ade_andre",
+      "target_forms": [
+        "I mean ...",
+        "So ...",
+        "And then ...",
+        "Actually ..."
+      ],
+      "example_known": "ಅಂದ್ರೆ... ಆಮೇಲೆ...",
+      "example_target": "I mean... and then...",
+      "why": "Linkers map one-to-one: ಅಂದ್ರೆ is 'I mean', ಆಮೇಲೆ is 'and then', ಮತ್ತೆ is 'so'."
+    },
+    {
+      "id": "sari_okay_closer",
+      "target_forms": [
+        "Okay.",
+        "Fine.",
+        "Alright.",
+        "Done."
+      ],
+      "example_known": "ಸರಿ, ಆಯ್ತು.",
+      "example_target": "Okay, done.",
+      "why": "These are already familiar words; 'Okay' covers ಸರಿ and ಆಯ್ತು."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 5,
+      "cue": "\\b(i|you|we|they|he|she) (want|need|like|have|see|eat|drink) \\w+",
+      "example": "I want water.",
+      "why": "Kannada puts the verb last (SOV), so learners produce 'I water want'."
+    },
+    {
+      "id": "prepositions",
+      "label": "Prepositions before the noun",
+      "weight": 4,
+      "cue": "\\b(in|on|at|to|from|with|near|under) the\\b",
+      "example": "in the bag",
+      "why": "Kannada uses case endings after the noun (ಚೀಲದಲ್ಲಿ), so the word order flips."
+    },
+    {
+      "id": "do_support",
+      "label": "Do-support",
+      "weight": 5,
+      "cue": "\\b(do|does|did)(n't| not)?\\b",
+      "example": "Do you have tea?",
+      "why": "Kannada has no empty helper verb; questions and negatives come from suffixes."
+    },
+    {
+      "id": "articles",
+      "label": "a / an / the",
+      "weight": 3,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I need a ticket.",
+      "why": "Kannada has no articles, so learners drop them or use 'one' for 'a'."
+    },
+    {
+      "id": "have_possession",
+      "label": "'have' for possession",
+      "weight": 4,
+      "cue": "\\b(have|has|had)\\b",
+      "example": "I have two brothers.",
+      "why": "Kannada says 'to me two brothers are' (ನನಗೆ... ಇದ್ದಾರೆ), with no verb meaning 'have'."
+    },
+    {
+      "id": "wh_fronting",
+      "label": "Question word at the front",
+      "weight": 4,
+      "cue": "^(what|where|when|why|who|how)\\b",
+      "example": "Where do you live?",
+      "why": "In Kannada the question word stays in place, and English also inverts the helper verb."
+    },
+    {
+      "id": "third_person_s",
+      "label": "Third person -s",
+      "weight": 2,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She works here.",
+      "why": "Kannada marks the subject on the verb in its own way, so the single English -s is easy to miss."
+    },
+    {
+      "id": "negative_question_answers",
+      "label": "Yes/no to negative questions",
+      "weight": 3,
+      "cue": "\\b(isn't|aren't|don't|didn't|won't) (it|you|he|she|they)\\b",
+      "example": "Aren't you coming? — No.",
+      "why": "Kannada 'ಹೌದು' confirms the negative statement, so English yes/no can come out reversed."
+    },
+    {
+      "id": "relative_clause_after",
+      "label": "Relative clause after the noun",
+      "weight": 3,
+      "cue": "\\b(who|which|that) (is|are|was|i|you)\\b",
+      "example": "the man who called",
+      "why": "Kannada puts the modifier before the noun (ಫೋನ್ ಮಾಡಿದ ಮನುಷ್ಯ)."
+    },
+    {
+      "id": "present_perfect",
+      "label": "Present perfect",
+      "weight": 3,
+      "cue": "\\b(have|has) (been|done|eaten|seen|gone|got)\\b",
+      "example": "I have eaten.",
+      "why": "It overlaps with the Kannada past (ತಿಂದೆ), so learners struggle to know when English needs it."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w_merger",
+      "label": "v vs w",
+      "weight": 4,
+      "cue": "\\b\\w*(v|w)\\w*",
+      "example": "very well",
+      "why": "Kannada ವ covers both sounds, so 'vest' and 'west' merge."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th as dental t/d",
+      "weight": 3,
+      "cue": "th",
+      "example": "think, this",
+      "why": "Kannada has no θ or ð, so the learner substitutes the dental ತ/ದ."
+    },
+    {
+      "id": "f_sound",
+      "label": "f as p or ph",
+      "weight": 3,
+      "cue": "f|ph",
+      "example": "coffee",
+      "why": "Native Kannada words have no /f/, so it often becomes ಪ or aspirated ಫ."
+    },
+    {
+      "id": "z_sound",
+      "label": "z as j or s",
+      "weight": 3,
+      "cue": "z|\\w+s\\b",
+      "example": "zoo, is",
+      "why": "Kannada has no /z/, so learners say ಜ ('joo') or s."
+    },
+    {
+      "id": "initial_s_cluster",
+      "label": "Initial s-clusters",
+      "weight": 3,
+      "cue": "\\bs(t|p|k|c|ch|m|n|l)",
+      "example": "school, station",
+      "why": "Learners add a helping vowel at the start, giving 'iskool' and 'istation'."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Final consonants and clusters",
+      "weight": 3,
+      "cue": "[^aeiouy\\s]{2}\\b",
+      "example": "asked, next",
+      "why": "Kannada words end in a vowel, so learners add a final -u or drop the cluster."
+    },
+    {
+      "id": "schwa_stress",
+      "label": "Unstressed schwa and stress timing",
+      "weight": 4,
+      "cue": "\\b\\w{3,}(tion|ble|er|ment|ous)\\b",
+      "example": "comfortable",
+      "why": "Kannada gives every vowel its full sound with even timing, so English reduced syllables come out full."
+    },
+    {
+      "id": "alveolar_retroflex",
+      "label": "English t/d heard as retroflex",
+      "weight": 2,
+      "cue": "t|d",
+      "example": "today",
+      "why": "The learner chooses between ಟ and ತ; using retroflex ಟ everywhere sounds heavy to English ears."
+    },
+    {
+      "id": "ae_vowel",
+      "label": "æ vs e vs a",
+      "weight": 2,
+      "cue": "\\b\\w*a\\w*\\b",
+      "example": "bad / bed",
+      "why": "Kannada has no /æ/, so 'bad' and 'bed' merge."
+    },
+    {
+      "id": "sh_s",
+      "label": "sh vs s",
+      "weight": 2,
+      "cue": "sh|tion|sion",
+      "example": "station, shop",
+      "why": "Kannada speakers often merge ಶ/ಷ/ಸ, so 'sh' and 's' get confused."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\b(don't|doesn't|didn't|not|isn't|aren't|can't)\\b",
+      "note": "Kannada negates with ಇಲ್ಲ/-ಅಲ್ಲ at the end of the sentence; English needs do-support and a negative placed mid-sentence."
+    },
+    "yn_question": {
+      "weight": 5,
+      "cue": "^(do|does|did|is|are|can|will|have)\\b",
+      "note": "Kannada adds -ಆ to the end of the statement; English moves the helper verb to the front, which is completely unfamiliar."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "\\b(am|is|are|was|were|i'm|it's)\\b",
+      "note": "Kannada often drops the copula ('ನಾನು ಟೀಚರ್'), so learners leave out am/is/are."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b\\w+ed\\b|\\b(went|came|ate|saw|said|got|did|had)\\b",
+      "note": "The concept is familiar, but irregular forms and -ed clusters are hard."
+    },
+    "existential": {
+      "weight": 4,
+      "cue": "\\bthere (is|are|isn't|aren't|was)\\b",
+      "note": "Kannada simply says 'X ಇದೆ'; the empty word 'there' and English word order are new."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|near|next to) (the|a|my)\\b",
+      "note": "Kannada endings like -ಅಲ್ಲಿ come after the noun; English prepositions come before it, and choosing between in/on/at is hard."
+    }
+  },
+  "version": "df73712bd198",
+  "generated": {
+    "stage_key": "9841ca6dc50c05e339474677e7aa83e4204aec229173173ae7452fac35dffed3",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

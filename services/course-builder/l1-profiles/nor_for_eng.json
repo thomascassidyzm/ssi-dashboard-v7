@@ -1,0 +1,515 @@
+{
+  "course_code": "nor_for_eng",
+  "target_lang": "nor",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Jeg vet ikke",
+        "Aner ikke",
+        "Jeg er ikke sikker"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Jeg vet ikke.",
+      "why": "There is no 'do' helper: the verb is said, then 'ikke'. One chunk covers I don't know, no idea and dunno."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Unnskyld?",
+        "Hva?",
+        "Jeg skjønner ikke",
+        "Jeg forstår ikke"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Unnskyld, jeg skjønner ikke.",
+      "why": "'Unnskyld?' does the job of sorry?/pardon?. 'Skjønner ikke' is the everyday word, and 'forstår ikke' is safe everywhere."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Kan du si det igjen?",
+        "En gang til?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Kan du si det igjen?",
+      "why": "It maps word for word onto the English, with no do-support needed."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Litt saktere, takk",
+        "Kan du snakke saktere?"
+      ],
+      "example_known": "A bit slower, please.",
+      "example_target": "Litt saktere, takk.",
+      "why": "Norwegian closes a request with 'takk' where English would use 'please'."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Jeg lærer norsk",
+        "Norsken min er ikke så god",
+        "Bare litt"
+      ],
+      "example_known": "I'm learning Norwegian, my Norwegian isn't very good.",
+      "example_target": "Jeg lærer norsk, norsken min er ikke så god.",
+      "why": "The simple present covers 'I'm learning'. The possessive goes after the noun as a fixed chunk."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Hva heter … på norsk?",
+        "Hvordan sier man …?"
+      ],
+      "example_known": "What's the word for 'key'?",
+      "example_target": "Hva heter 'key' på norsk?",
+      "why": "'Hva heter' (what is it called) is the natural fixed frame. The learner just slots the English word in."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "ikke sant?",
+        "Skjønner du?",
+        "Gir det mening?"
+      ],
+      "example_known": "It's expensive, you know?",
+      "example_target": "Det er dyrt, ikke sant?",
+      "why": "'ikke sant?' never changes, so it covers right?, you know? and isn't it? all at once."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "eh",
+        "altså",
+        "liksom",
+        "så",
+        "på en måte"
+      ],
+      "example_known": "Um, I mean, it's like... good.",
+      "example_target": "Eh, altså, det er liksom... bra.",
+      "why": "'altså' and 'liksom' are the native turn-holders. They sound fluent and carry no grammar."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Hva betyr det?",
+        "Hva betyr …?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Hva betyr det?",
+      "why": "The question has no 'does', so it is a short fixed chunk."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Kan jeg få …?",
+        "Jeg vil gjerne ha …"
+      ],
+      "example_known": "Could I get a coffee, please?",
+      "example_target": "Kan jeg få en kaffe?",
+      "why": "'Kan jeg få' is the all-purpose polite request. It avoids 'vil', which looks like 'will' but means 'want'."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Hvor er …?",
+        "Er det en … her?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Hvor er stasjonen?",
+      "why": "This is a direct mapping, but 'the' attaches to the end of the noun (-en/-et)."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Hva koster det?",
+        "Hvor mye koster det?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Hva koster det?",
+      "why": "Norwegian asks 'what does it cost', and the verb is 'koster', not 'is'."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Kan jeg …?",
+        "Er det greit at jeg …?"
+      ],
+      "example_known": "Is it OK if I sit here?",
+      "example_target": "Er det greit at jeg sitter her?",
+      "why": "'Kan jeg + verb' covers can I/may I. 'Er det greit' is the soft version."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Hva skjer?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Hva skjer?",
+      "why": "One short chunk covers what's up, what's happening and what's going on."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "takk",
+        "tusen takk",
+        "takk for det",
+        "ingen årsak",
+        "bare hyggelig"
+      ],
+      "example_known": "Thank you very much. — No worries.",
+      "example_target": "Tusen takk. — Bare hyggelig.",
+      "why": "Norwegian has no everyday 'please', so 'takk' carries the politeness. 'Vær så snill' sounds like begging."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Jeg må …",
+        "Jeg trenger …"
+      ],
+      "example_known": "I have to go, I need a ticket.",
+      "example_target": "Jeg må gå, jeg trenger en billett.",
+      "why": "Use 'må' before a verb (have to) and 'trenger' before a noun (need)."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Når …?",
+        "Hva er klokka?",
+        "Hvor lenge …?"
+      ],
+      "example_known": "When does the train leave?",
+      "example_target": "Når går toget?",
+      "why": "The question word is followed directly by the verb, with no 'does'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "ja",
+        "jo",
+        "akkurat",
+        "nettopp",
+        "helt enig",
+        "sant"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ja, akkurat.",
+      "why": "'akkurat' and 'nettopp' are exactly/totally. 'jo' is the yes that answers a negative question."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "mm",
+        "ja",
+        "å ja?",
+        "jaså?",
+        "sant",
+        "javel"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Å ja?",
+      "why": "These are short, invariant sounds, and Norwegians use them very often, including an inhaled 'ja'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "oi",
+        "å nei",
+        "så fint",
+        "kult",
+        "flott",
+        "seriøst?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Oi, så flott!",
+      "why": "'så + adjective' is one easy frame that covers 'how nice!' and 'that's great'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "ikke sant?",
+        "ikke?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Det er kaldt, ikke sant?",
+      "why": "One invariant tag replaces the whole system of auxiliary-matched English tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Jeg synes …",
+        "Jeg tror …"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Jeg synes det er bra.",
+      "why": "Use 'synes' for opinions and taste, and 'tror' for beliefs or guesses (I reckon/I guess)."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Jeg også",
+        "Ikke jeg heller",
+        "Samme her"
+      ],
+      "example_known": "Me neither.",
+      "example_target": "Ikke jeg heller.",
+      "why": "These are fixed chunks with no auxiliary-matching like 'so do I'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "litt",
+        "liksom",
+        "kanskje",
+        "bare",
+        "egentlig",
+        "på en måte"
+      ],
+      "example_known": "It's a bit expensive, maybe.",
+      "example_target": "Det er litt dyrt, kanskje.",
+      "why": "The hedges are single words that drop in with no grammar change."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Og du?",
+        "Hva med deg?",
+        "Hva synes du?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "Hva med deg?",
+      "why": "The object form is 'deg', not 'du', after 'med'. 'Og du?' is the zero-load option."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Tja",
+        "Ikke egentlig",
+        "Jo, men …",
+        "Jeg vet ikke helt"
+      ],
+      "example_known": "Hmm, not really.",
+      "example_target": "Tja, ikke egentlig.",
+      "why": "'Tja' is the native hesitant hmm-maybe. 'Ikke egentlig' is a direct match for 'not really'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "så",
+        "uansett",
+        "egentlig",
+        "forresten",
+        "å"
+      ],
+      "example_known": "I'm hungry, by the way.",
+      "example_target": "Jeg er sulten, forresten.",
+      "why": "Putting the marker at the end avoids the verb-second inversion that a sentence-initial marker triggers."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "v2_inversion",
+      "label": "Verb-second inversion",
+      "weight": 5,
+      "cue": "^(i dag|nå|så|da|her|der|i morgen|forresten|kanskje)\\s+(er|har|kan|skal|vil|må|går|kommer)\\s",
+      "example": "I dag er jeg trøtt.",
+      "why": "When anything other than the subject comes first, the verb jumps before the subject. English learners say 'I dag jeg er'."
+    },
+    {
+      "id": "negation_after_verb",
+      "label": "ikke after the verb",
+      "weight": 4,
+      "cue": "\\b\\w+\\s+(ikke)\\b",
+      "example": "Jeg snakker ikke norsk.",
+      "why": "There is no do-support: 'ikke' goes after the finite verb. In subclauses it moves before the verb, which surprises learners."
+    },
+    {
+      "id": "suffixed_definite",
+      "label": "Article on the end",
+      "weight": 4,
+      "cue": "\\b\\w+(en|et|a|ene)\\b",
+      "example": "huset, bilen, jenta",
+      "why": "'the' is a suffix, so learners don't hear it and fail to produce it."
+    },
+    {
+      "id": "double_definiteness",
+      "label": "Double definiteness",
+      "weight": 3,
+      "cue": "\\b(den|det|de)\\s+\\w+e\\s+\\w+(en|et|a|ene)\\b",
+      "example": "det store huset",
+      "why": "An adjective with 'the' needs both 'den/det' and the suffix. To English speakers this feels doubled."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "Noun gender en/ei/et",
+      "weight": 3,
+      "cue": "\\b(en|ei|et)\\s+\\w+",
+      "example": "en bil, et hus",
+      "why": "English has no grammatical gender. The gender changes the article, the adjective (-t) and the definite suffix."
+    },
+    {
+      "id": "vil_false_friend",
+      "label": "vil means want",
+      "weight": 3,
+      "cue": "\\bvil\\b",
+      "example": "Jeg vil ha kaffe.",
+      "why": "'vil' looks like 'will' but means 'want'. The future is often 'skal' or the plain present."
+    },
+    {
+      "id": "ja_jo",
+      "label": "ja vs jo",
+      "weight": 2,
+      "cue": "\\bjo\\b",
+      "example": "Snakker du ikke norsk? — Jo!",
+      "why": "'jo' contradicts a negative question, and 'ja' there sounds odd. 'jo' is also an unstressed 'you know' particle."
+    },
+    {
+      "id": "hv_question_words",
+      "label": "hv- question words",
+      "weight": 2,
+      "cue": "\\bhv(a|em|or|orfor|ordan|ilken)\\b",
+      "example": "Hvem er det? Hvor er det?",
+      "why": "'hvor' means where, not who, and 'hvem' means who. These are easily swapped by English speakers."
+    },
+    {
+      "id": "synes_tror",
+      "label": "synes vs tror",
+      "weight": 2,
+      "cue": "\\b(synes|tror)\\b",
+      "example": "Jeg synes det er fint.",
+      "why": "English 'think' splits into two verbs (opinion vs belief), so learners pick the wrong one."
+    },
+    {
+      "id": "present_for_future",
+      "label": "Present for future",
+      "weight": 2,
+      "cue": "\\bi morgen\\b",
+      "example": "Jeg reiser i morgen.",
+      "why": "The plain present often carries future meaning, so learners hunt for a 'will' that isn't needed."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "retroflex_rs",
+      "label": "rs/rn/rt/rd/rl retroflexes",
+      "weight": 3,
+      "cue": "r[sntdl]",
+      "example": "norsk, barn, kort",
+      "why": "'r' fuses with the next consonant: 'rs' sounds like 'sh', and 'rt/rn' are curled-tongue t/n. English speakers pronounce both sounds separately."
+    },
+    {
+      "id": "kj_sound",
+      "label": "kj- sound [ç]",
+      "weight": 4,
+      "cue": "\\bkj|\\bk(i|y)",
+      "example": "kjøpe, kino",
+      "why": "This is a palatal 'h'-like hiss with no English equivalent, and it is often confused with 'sh'."
+    },
+    {
+      "id": "skj_sound",
+      "label": "sj/skj/ski as 'sh'",
+      "weight": 2,
+      "cue": "skj|sj|sk(i|y|ei|øy)",
+      "example": "sjø, skje, ski",
+      "why": "The spelling suggests 'sk', but it is pronounced 'sh'."
+    },
+    {
+      "id": "front_rounded_vowels",
+      "label": "y and ø",
+      "weight": 4,
+      "cue": "[yø]",
+      "example": "by, søt",
+      "why": "These are front rounded vowels absent from English. 'y' becomes 'ee' and 'ø' becomes 'er', which changes the meaning."
+    },
+    {
+      "id": "u_vowel",
+      "label": "u [ʉ]",
+      "weight": 3,
+      "cue": "u",
+      "example": "hus, du",
+      "why": "Norwegian 'u' is fronted and tightly rounded, not English 'oo'."
+    },
+    {
+      "id": "tonal_accent",
+      "label": "Pitch accent 1 vs 2",
+      "weight": 2,
+      "cue": "\\b\\w+(er|en|e)\\b",
+      "example": "bønder / bønner",
+      "why": "Two-syllable words carry a rising or falling melody that English lacks. It is rarely fatal, but it marks a foreign accent."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Long vs short vowels",
+      "weight": 3,
+      "cue": "([aeiouyæøå])(\\w)\\2",
+      "example": "tak / takk",
+      "why": "Vowel length is distinguished by a following double consonant. English speakers don't track it, and it changes meaning."
+    },
+    {
+      "id": "silent_letters",
+      "label": "Silent d/t/g/h",
+      "weight": 2,
+      "cue": "\\bhv|\\bdet\\b|lig\\b|d\\b",
+      "example": "det, hvor, morsomt, glad",
+      "why": "Spelling misleads: the final 't' in 'det', the 'h' in 'hv-', the 'g' in '-lig' and the 'd' in 'glad' are silent."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped r",
+      "weight": 2,
+      "cue": "r",
+      "example": "fire, rød",
+      "why": "Norwegian 'r' is a tap or trill, or a uvular 'r' in the southwest. English approximant 'r' sounds foreign and colours vowels."
+    },
+    {
+      "id": "diphthongs",
+      "label": "ei/øy/au",
+      "weight": 2,
+      "cue": "ei|øy|au",
+      "example": "nei, øy, sau",
+      "why": "'øy' has no English match, and 'au' is pronounced 'æu', not 'ow'."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\bikke\\b",
+      "note": "There is no 'do'. 'ikke' follows the finite verb in main clauses and precedes it in subclauses."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "^\\s*(er|har|kan|vil|skal|må|liker|snakker|vet|forstår)\\s+(du|dere|han|hun|det|vi|de|jeg)\\b",
+      "note": "The question is formed by simple verb-subject inversion with no do-support, which is easier than in English once V2 clicks."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "\\b(er|var)\\b",
+      "note": "'er' is used for every person and 'var' for the past, which is simpler than am/is/are."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(var|hadde|gikk|kom|sa|fikk|så|\\w+(et|te|de|dde))\\b",
+      "note": "There are three weak suffix classes plus many strong verbs. The perfect tense with 'har' is used much as in English."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bdet (er|var|finnes)\\b",
+      "note": "'det er' means there is/there are. It maps cleanly, but it inverts after a fronted adverbial ('her er det')."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(i|på|hos)\\b",
+      "note": "Choosing between 'i' and 'på' is lexical ('på kontoret', 'i Oslo', 'på Hamar'), and 'hos' means at someone's place."
+    }
+  },
+  "version": "80d4fd3145b7",
+  "generated": {
+    "stage_key": "c8c2a5861d640cc528dc2a471f58d9e6e63704328e19f4165de5e1b2361aecdd",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

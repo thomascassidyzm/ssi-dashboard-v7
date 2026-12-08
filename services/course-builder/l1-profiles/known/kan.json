@@ -1,0 +1,583 @@
+{
+  "known_lang": "kan",
+  "known_name": "Kannada",
+  "habits": [
+    {
+      "id": "dont_know",
+      "level": 0,
+      "l1_forms": [
+        "ಗೊತ್ತಿಲ್ಲ",
+        "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+        "ಗೊತ್ತಿಲ್ಲಪ್ಪ",
+        "ಏನೋ ಗೊತ್ತಿಲ್ಲ"
+      ],
+      "job": "Admits lack of knowledge and hands the floor back without losing face.",
+      "frequency": 5,
+      "transfer_risk": "The dative-experiencer frame ('to me known-not') yields 'To me not known' or a subjectless 'Not know'."
+    },
+    {
+      "id": "didnt_understand",
+      "level": 0,
+      "l1_forms": [
+        "ಅರ್ಥ ಆಗ್ಲಿಲ್ಲ",
+        "ಅರ್ಥ ಆಗ್ತಿಲ್ಲ",
+        "ಗೊತ್ತಾಗ್ಲಿಲ್ಲ"
+      ],
+      "job": "Signals that the last utterance was not understood.",
+      "frequency": 5,
+      "transfer_risk": "'Meaning did not happen' gets calqued as 'Not understood' with no subject, or the learner confuses the past 'didn't understand' with the ongoing 'I'm not understanding'."
+    },
+    {
+      "id": "ask_repeat",
+      "level": 0,
+      "l1_forms": [
+        "ಏನು?",
+        "ಏನಂದ್ರಿ?",
+        "ಇನ್ನೊಂದ್ಸಲ ಹೇಳಿ",
+        "ಮತ್ತೆ ಹೇಳಿ",
+        "ಹಾಂ?"
+      ],
+      "job": "Asks the speaker to say it again.",
+      "frequency": 5,
+      "transfer_risk": "A bare 'What?' or 'Hm?' is neutral in Kannada but sounds curt or rude in many targets that expect 'Sorry?' or 'Pardon?'."
+    },
+    {
+      "id": "slow_down",
+      "level": 0,
+      "l1_forms": [
+        "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಹೇಳಿ",
+        "ನಿಧಾನ ಮಾತಾಡಿ",
+        "ಸ್ವಲ್ಪ ನಿಧಾನ"
+      ],
+      "job": "Asks the other person to speak more slowly.",
+      "frequency": 4,
+      "transfer_risk": "Politeness is carried by ಸ್ವಲ್ಪ and the plural imperative -ಇ, so the learner drops 'please' and produces a bare command."
+    },
+    {
+      "id": "im_learning",
+      "level": 0,
+      "l1_forms": [
+        "ನಾನು ಇನ್ನೂ ಕಲೀತಾ ಇದೀನಿ",
+        "ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಬರುತ್ತೆ",
+        "ನನಗೆ ಅಷ್ಟು ಬರಲ್ಲ"
+      ],
+      "job": "Explains limited ability so the listener adjusts.",
+      "frequency": 4,
+      "transfer_risk": "'Language comes to me' (ಬರುತ್ತೆ) gets calqued as 'A little comes to me' instead of 'I speak a little'."
+    },
+    {
+      "id": "check_understood",
+      "level": 0,
+      "l1_forms": [
+        "ಅರ್ಥ ಆಯ್ತಾ?",
+        "ಗೊತ್ತಾಯ್ತಾ?",
+        "ಸರೀನಾ?",
+        "ಹೀಗೆ ಹೇಳ್ಬೋದಾ?"
+      ],
+      "job": "Checks whether one was understood or said it right.",
+      "frequency": 4,
+      "transfer_risk": "The yes/no clitic -ಆ is tacked onto a statement, so the learner uses rising intonation on a statement and skips the target's question structure."
+    },
+    {
+      "id": "word_search_filler",
+      "level": 0,
+      "l1_forms": [
+        "ಅದು...",
+        "ಏನಂತಾರೆ...",
+        "ಹಾಂ...",
+        "ಅದೇ...",
+        "ಏನದು..."
+      ],
+      "job": "Holds the turn while searching for a word.",
+      "frequency": 5,
+      "transfer_risk": "Kannada fillers (ಅದು..., ಏನಂತಾರೆ) get carried into the target, where they are unintelligible; the learner needs target fillers like 'how do you say'."
+    },
+    {
+      "id": "clarify_meaning",
+      "level": 0,
+      "l1_forms": [
+        "ಅಂದ್ರೆ?",
+        "ಅಂದ್ರೆ ಏನು?",
+        "ಹಾಗಂದ್ರೆ?",
+        "... ಅಂದ್ರೆ ಏನು?"
+      ],
+      "job": "Asks what a word or statement means.",
+      "frequency": 4,
+      "transfer_risk": "A single 'Meaning?' (ಅಂದ್ರೆ?) is calqued without a verb or subject and comes out too terse."
+    },
+    {
+      "id": "backchannel_listening",
+      "level": 0,
+      "l1_forms": [
+        "ಹೂಂ",
+        "ಹಾ",
+        "ಹ್ಞೂ",
+        "ಓಕೆ ಓಕೆ"
+      ],
+      "job": "Shows ongoing attention and following.",
+      "frequency": 5,
+      "transfer_risk": "A steady ಹೂಂ (often with a head wobble) can be misread as agreement or as impatience."
+    },
+    {
+      "id": "english_codeswitch",
+      "level": 0,
+      "l1_forms": [
+        "sorry",
+        "one minute",
+        "actually",
+        "wait",
+        "ಸಾರಿ"
+      ],
+      "job": "Uses English discourse words to apologise, pause or correct.",
+      "frequency": 4,
+      "transfer_risk": "The learner assumes these English words work in any target, and Indian-English usage like 'one minute' may not match target conventions."
+    },
+    {
+      "id": "beku_want_need",
+      "level": 1,
+      "l1_forms": [
+        "ಬೇಕು",
+        "ನನಗೆ ... ಬೇಕು",
+        "ಬೇಡ",
+        "ಬೇಕಾ?"
+      ],
+      "job": "Express wanting/needing something with a dative experiencer + 'beku' (needed), and refusing with 'beda'",
+      "frequency": 5,
+      "transfer_risk": "Learner builds 'to me X is needed' instead of 'I want X', drops the subject 'I', and uses one word for both want and need, so 'I need' vs 'I'd like' politeness distinctions collapse"
+    },
+    {
+      "id": "elli_where_final",
+      "level": 1,
+      "l1_forms": [
+        "ಎಲ್ಲಿ",
+        "... ಎಲ್ಲಿದೆ?",
+        "ಎಲ್ಲಿ ಇದೆ?",
+        "ಎಲ್ಲಿದ್ದೀರಾ?"
+      ],
+      "job": "Ask where something is by putting the noun first and 'elli(de)' at the end",
+      "frequency": 5,
+      "transfer_risk": "Question word lands at the end ('bathroom where is?') and the existential 'ide' gets no clear equivalent, leading to missing or misplaced 'is/are'"
+    },
+    {
+      "id": "eshtu_how_much",
+      "level": 1,
+      "l1_forms": [
+        "ಎಷ್ಟು?",
+        "ಇದು ಎಷ್ಟು?",
+        "ಎಷ್ಟು ಆಯ್ತು?",
+        "ಬೆಲೆ ಎಷ್ಟು?"
+      ],
+      "job": "Ask price or quantity with a single 'eshtu', often with nothing else",
+      "frequency": 5,
+      "transfer_risk": "One word covers how much/how many/what price, so the learner says a bare 'How much?' everywhere and confuses much/many"
+    },
+    {
+      "id": "a_question_particle",
+      "level": 1,
+      "l1_forms": [
+        "-ಆ",
+        "ಇದೆಯಾ?",
+        "ಸಿಗುತ್ತಾ?",
+        "ಹೌದಾ?"
+      ],
+      "job": "Turn any statement into a yes/no question by adding the suffix '-a' with no word order change",
+      "frequency": 5,
+      "transfer_risk": "Learner keeps statement word order and relies on rising intonation alone, omitting do-support or inversion ('You have water?')"
+    },
+    {
+      "id": "bahuda_can_permission",
+      "level": 1,
+      "l1_forms": [
+        "-ಬಹುದಾ?",
+        "ಹೋಗಬಹುದಾ?",
+        "ಕುಳಿತುಕೊಳ್ಳಬಹುದಾ?",
+        "ಆಗುತ್ತಾ?"
+      ],
+      "job": "Ask permission or possibility by suffixing '-bahuda' to the verb, or with a bare 'aagutta?' (will it happen/is it OK?)",
+      "frequency": 4,
+      "transfer_risk": "Permission is marked on the verb, so 'can/may' is dropped or misplaced, and the impersonal 'aagutta?' becomes 'It will happen?' instead of 'Is that possible?'"
+    },
+    {
+      "id": "enu_what_happening",
+      "level": 1,
+      "l1_forms": [
+        "ಏನು?",
+        "ಏನಾಯ್ತು?",
+        "ಏನು ಆಗ್ತಾ ಇದೆ?",
+        "ಏನ್ ಸಮಾಚಾರ?"
+      ],
+      "job": "Ask what happened or what is going on with 'enu' plus 'aaytu/aagta ide'",
+      "frequency": 5,
+      "transfer_risk": "A bare 'What?' or 'What happened?' gets used where English expects 'What's going on?' or 'Excuse me?', so the learner sounds abrupt"
+    },
+    {
+      "id": "ide_illa_existence",
+      "level": 1,
+      "l1_forms": [
+        "ಇದೆ",
+        "ಇಲ್ಲ",
+        "ಇದೆಯಾ?",
+        "... ಇದೆಯಾ?"
+      ],
+      "job": "Ask whether something is available with 'ide/illa' (exists/doesn't exist) instead of 'have'",
+      "frequency": 5,
+      "transfer_risk": "Learner says 'Water is there?' or 'Water is not' instead of 'Do you have water?', and uses 'illa' for every kind of negation"
+    },
+    {
+      "id": "swalpa_softener",
+      "level": 1,
+      "l1_forms": [
+        "ಸ್ವಲ್ಪ",
+        "ಸ್ವಲ್ಪ ಕೊಡಿ",
+        "ಸ್ವಲ್ಪ ನೋಡಿ"
+      ],
+      "job": "Soften a request with 'swalpa' (a little) rather than 'please'",
+      "frequency": 5,
+      "transfer_risk": "Learner literally adds 'a little' ('Give a little water') or drops softening altogether, so requests sound blunt or odd"
+    },
+    {
+      "id": "kodi_honorific_imperative",
+      "level": 1,
+      "l1_forms": [
+        "ಕೊಡಿ",
+        "ಹೇಳಿ",
+        "ಬನ್ನಿ",
+        "-ಇ (plural/honorific imperative)"
+      ],
+      "job": "Make a polite request using the honorific imperative suffix '-i', with no separate please-word",
+      "frequency": 5,
+      "transfer_risk": "Politeness lives in the verb ending, so the bare imperative 'Give water' comes out as rude in languages that need please or a could-you question"
+    },
+    {
+      "id": "anna_akka_address",
+      "level": 1,
+      "l1_forms": [
+        "ಅಣ್ಣ",
+        "ಅಕ್ಕ",
+        "ಸಾರ್",
+        "ಮೇಡಂ",
+        "ರೀ"
+      ],
+      "job": "Get a stranger's attention or soften a request with kin terms or 'sir/madam/ri'",
+      "frequency": 4,
+      "transfer_risk": "Learner calls strangers 'brother/sister' or overuses 'sir/madam', which sounds odd or servile in place of 'excuse me'"
+    },
+    {
+      "id": "sigutta_obtainability",
+      "level": 1,
+      "l1_forms": [
+        "ಸಿಗುತ್ತಾ?",
+        "ಎಲ್ಲಿ ಸಿಗುತ್ತೆ?",
+        "ಸಿಗಲ್ಲ"
+      ],
+      "job": "Ask whether or where something can be obtained with the intransitive 'sigu' (be got)",
+      "frequency": 4,
+      "transfer_risk": "Comes out as 'Where will tea get?' or 'Tea gets?' instead of 'Where can I get tea?', because the agent and the 'can' are missing"
+    },
+    {
+      "id": "dropped_pronouns",
+      "level": 1,
+      "l1_forms": [
+        "(zero subject)",
+        "ಬೇಕು",
+        "ಬರ್ತೀನಿ",
+        "ಗೊತ್ತಿಲ್ಲ"
+      ],
+      "job": "Omit the subject and object pronouns entirely because the verb ending or the context supplies them",
+      "frequency": 5,
+      "transfer_risk": "Learner produces subjectless sentences ('Don't know', 'Am coming') and leaves out 'it' or 'I', which non-pro-drop languages require"
+    },
+    {
+      "id": "tag_alva",
+      "level": 2,
+      "l1_forms": [
+        "ಅಲ್ವಾ",
+        "ಅಲ್ವೇ",
+        "ಅಲ್ಲವಾ",
+        "ಅಲ್ವಾ?"
+      ],
+      "job": "Tag a remark to seek agreement and invite the listener to confirm",
+      "frequency": 5,
+      "transfer_risk": "Learners attach one invariant tag ('isn't it?') to every sentence regardless of verb/tense/polarity, or overuse it where the target language prefers intonation or a softer tag, sounding pushy or odd"
+    },
+    {
+      "id": "agreement_haudu",
+      "level": 2,
+      "l1_forms": [
+        "ಹೌದು",
+        "ಹೌದೌದು",
+        "ಹೌದು ಹೌದು",
+        "ಹೂಂ"
+      ],
+      "job": "Agree and signal 'I'm with you' while someone else is talking",
+      "frequency": 5,
+      "transfer_risk": "Doubled 'yes yes' and constant backchannel 'hoon' can sound impatient or dismissive in languages where single, sparser backchannels are the norm"
+    },
+    {
+      "id": "emphatic_e_particle",
+      "level": 2,
+      "l1_forms": [
+        "-ಏ",
+        "ಅದೇ",
+        "ನಾನೇ",
+        "ಅದೇ ಅಲ್ವಾ",
+        "ಅದೇ ನಾನು ಹೇಳ್ತಿದ್ದೆ"
+      ],
+      "job": "Seize on what was said ('exactly that!') to agree and build on it",
+      "frequency": 4,
+      "transfer_risk": "No suffix equivalent exists, so learners either drop the emphasis entirely or overuse 'same' / 'that only', producing Indian-English-style calques ('that only I was saying')"
+    },
+    {
+      "id": "additive_u_too",
+      "level": 2,
+      "l1_forms": [
+        "-ಊ",
+        "ನಾನೂ",
+        "ನನಗೂ",
+        "ಅದೂ",
+        "ಇನ್ನೂ ಒಂದು"
+      ],
+      "job": "Add oneself or another point to the conversation ('me too', 'that as well')",
+      "frequency": 5,
+      "transfer_risk": "Learners mark 'also' on every noun as Kannada does with -u, or misplace the 'too/also' word, and struggle with 'me neither' type negative agreement"
+    },
+    {
+      "id": "reaction_interjections",
+      "level": 2,
+      "l1_forms": [
+        "ಅಯ್ಯೋ",
+        "ಅಯ್ಯಯ್ಯೋ",
+        "ಓಹೋ",
+        "ಅಬ್ಬಾ",
+        "ಛೇ",
+        "ಹೌದಾ"
+      ],
+      "job": "React emotionally (sympathy, surprise, relief, disappointment) to what someone says",
+      "frequency": 5,
+      "transfer_risk": "Learners carry 'ayyo' or 'chhe' straight into the new language or have no natural target equivalent, so their reactions sound flat or foreign"
+    },
+    {
+      "id": "really_hauda",
+      "level": 2,
+      "l1_forms": [
+        "ಹೌದಾ?",
+        "ಹೌದಾ!",
+        "ನಿಜವಾ?",
+        "ಹಾಗಾ?"
+      ],
+      "job": "Show interest and keep the speaker going ('really?', 'is that so?')",
+      "frequency": 5,
+      "transfer_risk": "Learners translate it as 'is it?' for every case instead of matching the target's auxiliary/pronoun ('did he?', 'are you?'), a typical Indian-English marker"
+    },
+    {
+      "id": "invite_reply_neenu",
+      "level": 2,
+      "l1_forms": [
+        "ನೀನೇನು ಹೇಳ್ತೀಯ?",
+        "ನೀವೇನಂತೀರಾ?",
+        "ಏನಂತೀಯ?",
+        "ನಿಂಗೇನನ್ಸುತ್ತೆ?"
+      ],
+      "job": "Invite another person to give their opinion and pass the turn",
+      "frequency": 4,
+      "transfer_risk": "Learners translate literally as 'what do you say?' and must choose formal/informal 'you' (nee/neevu), often mismatching the target's politeness system"
+    },
+    {
+      "id": "softener_swalpa",
+      "level": 2,
+      "l1_forms": [
+        "ಸ್ವಲ್ಪ",
+        "ಏನೋ",
+        "ಅನ್ಸುತ್ತೆ",
+        "ನಂಗನ್ಸುತ್ತೆ"
+      ],
+      "job": "Soften one's added opinion so it doesn't sound like a contradiction",
+      "frequency": 4,
+      "transfer_risk": "'Anisutte' appears sentence-finally, so learners tack 'I think' on at the end, and overuse 'a little' as a politeness marker where the target doesn't use it"
+    },
+    {
+      "id": "quotative_ante",
+      "level": 2,
+      "l1_forms": [
+        "ಅಂತೆ",
+        "ಅಂತ",
+        "ಅಂತಾರೆ",
+        "ಅವನು ಹೇಳಿದ ಅಂತ"
+      ],
+      "job": "Contribute reported information or hearsay ('apparently', 'they say')",
+      "frequency": 4,
+      "transfer_risk": "Learners can't convert the end-of-clause quotative into reported speech, word order or backshift, so they produce run-on 'he said that ... like' structures"
+    },
+    {
+      "id": "filler_ade_andre",
+      "level": 2,
+      "l1_forms": [
+        "ಅಂದ್ರೆ",
+        "ಅದು",
+        "ಅದೇನಂದ್ರೆ",
+        "ಮತ್ತೆ",
+        "ಆಮೇಲೆ"
+      ],
+      "job": "Hold the floor and link one's thought to the previous turn ('I mean', 'so', 'then')",
+      "frequency": 5,
+      "transfer_risk": "Learners chain 'and then... and then' (matte/aamele) or translate 'andre' as 'means' at every clause, which sounds repetitive and non-native"
+    },
+    {
+      "id": "sari_okay_closer",
+      "level": 2,
+      "l1_forms": [
+        "ಸರಿ",
+        "ಸರಿ ಸರಿ",
+        "ಓಕೆ",
+        "ಆಯ್ತು"
+      ],
+      "job": "Accept a point and close an exchange ('okay', 'fine', 'done')",
+      "frequency": 5,
+      "transfer_risk": "Repeated 'sari sari' and 'aaytu' map to a flat 'okay okay', which can sound curt or dismissive rather than warmly agreeing"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+      "en": "I don't know"
+    },
+    {
+      "level": 0,
+      "l1": "ಅರ್ಥ ಆಗ್ಲಿಲ್ಲ",
+      "en": "I didn't understand"
+    },
+    {
+      "level": 0,
+      "l1": "ಇನ್ನೊಂದ್ಸಲ ಹೇಳಿ",
+      "en": "Say it again, please"
+    },
+    {
+      "level": 0,
+      "l1": "ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಹೇಳಿ",
+      "en": "Please say it a bit slowly"
+    },
+    {
+      "level": 0,
+      "l1": "ನಾನು ಕಲೀತಾ ಇದೀನಿ",
+      "en": "I'm learning"
+    },
+    {
+      "level": 0,
+      "l1": "ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಬರುತ್ತೆ",
+      "en": "I speak a little"
+    },
+    {
+      "level": 0,
+      "l1": "ಅಂದ್ರೆ ಏನು?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "ಇದನ್ನ ಹೇಗೆ ಹೇಳೋದು?",
+      "en": "How do you say this?"
+    },
+    {
+      "level": 0,
+      "l1": "ಅರ್ಥ ಆಯ್ತಾ?",
+      "en": "Did you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "ಸರೀನಾ?",
+      "en": "Is that right?"
+    },
+    {
+      "level": 0,
+      "l1": "ಒಂದು ನಿಮಿಷ",
+      "en": "One moment"
+    },
+    {
+      "level": 0,
+      "l1": "ಮತ್ತೆ ಹೇಳ್ತೀರಾ?",
+      "en": "Could you say that again?"
+    },
+    {
+      "level": 0,
+      "l1": "ನನಗೆ ನೆನಪಿಲ್ಲ",
+      "en": "I don't remember"
+    }
+  ],
+  "known_side": {
+    "script": "other",
+    "freeGlue": [
+      "ನಾನು",
+      "ನೀನು",
+      "ನೀವು",
+      "ಅವನು",
+      "ಅವಳು",
+      "ಅವರು",
+      "ನಾವು",
+      "ಅದು",
+      "ಇದು",
+      "ಈ",
+      "ಆ",
+      "ಮತ್ತು",
+      "ಮತ್ತೆ",
+      "ಆದ್ರೆ",
+      "ಅಥವಾ",
+      "ಅಂತ",
+      "ಇಲ್ಲಿ",
+      "ಅಲ್ಲಿ",
+      "ಏನು",
+      "ಎಲ್ಲಿ",
+      "ಯಾಕೆ",
+      "ಯಾರು",
+      "ಹೇಗೆ",
+      "ಯಾವಾಗ",
+      "ಎಷ್ಟು",
+      "ಯಾವುದು",
+      "ಹೌದು",
+      "ಸರಿ",
+      "ಸ್ವಲ್ಪ",
+      "ತುಂಬಾ",
+      "ಈಗ",
+      "ಆಮೇಲೆ"
+    ],
+    "negationWords": [
+      "ಇಲ್ಲ",
+      "ಅಲ್ಲ",
+      "ಬೇಡ",
+      "ಬಾರದು",
+      "-ಅಲ್ಲ (ಮಾಡಲ್ಲ, ಆಗಲ್ಲ)",
+      "-ಲಿಲ್ಲ (ಮಾಡ್ಲಿಲ್ಲ)",
+      "ಬೇಕಿಲ್ಲ",
+      "ಗೊತ್ತಿಲ್ಲ"
+    ],
+    "npiTokens": [
+      "ಏನೂ",
+      "ಯಾರೂ",
+      "ಎಲ್ಲೂ",
+      "ಯಾವತ್ತೂ",
+      "ಯಾವುದೂ",
+      "ಒಂದ್ಸಲನೂ",
+      "ಸ್ವಲ್ಪನೂ",
+      "ಏನೇನೂ",
+      "ಇನ್ನೂ (in 'not yet' sense)"
+    ],
+    "glossRules": {
+      "spoken_register": "Gloss in colloquial spoken Kannada (ಮಾಡ್ತೀನಿ, ಇದೀನಿ, ಬರುತ್ತೆ), not written/literary forms (ಮಾಡುತ್ತೇನೆ, ಬರುತ್ತದೆ).",
+      "respect_default": "Address the listener with plural-respect ನೀವು and the -ಇ imperative (ಕೊಡಿ, ಹೇಳಿ) unless the target chunk is explicitly informal.",
+      "one_form_one_gloss": "Each target chunk always gets the same Kannada gloss; never vary synonyms (e.g. always ಅರ್ಥ ಆಗ್ಲಿಲ್ಲ, never alternating with ಗೊತ್ತಾಗ್ಲಿಲ್ಲ).",
+      "sov_order": "Keep natural Kannada SOV order with postpositions; do not mirror target word order in the gloss.",
+      "dative_experiencer": "Gloss want/need/know/like/feel with a dative subject (ನನಗೆ ... ಬೇಕು/ಗೊತ್ತು/ಇಷ್ಟ/ಅನ್ಸುತ್ತೆ).",
+      "question_clitic": "Gloss yes/no questions with the -ಆ clitic on the verb or predicate (ಇದೆಯಾ?, ಬರ್ತೀರಾ?), with no added question word.",
+      "everyday_loans": "Use English loans Kannada speakers actually say (ಬಸ್, ಟಿಕೆಟ್, ಓಕೆ, ಸಾರಿ) rather than purist Sanskritized coinages.",
+      "tense_aspect": "Use -ತೀನಿ for target present-habitual/future, -ತಾ ಇದೀನಿ for target progressive, and -ದೆ/-ತು for target past; keep these mappings fixed.",
+      "quotative": "Render target reported speech and 'that'-clauses with ಅಂತ (ಬರ್ತೀನಿ ಅಂತ ಹೇಳಿದ), and hearsay with ಅಂತೆ.",
+      "person_gender": "Gloss 3rd person with gender/respect-marked forms (ಅವನು/ಅವಳು/ಅವರು) that match the target referent, defaulting to respectful ಅವರು when the target is unmarked."
+    }
+  },
+  "version": "8a1a827f817e",
+  "generated": {
+    "stage_key": "de978e45d3a5fd5f8b883225865c5980b8b9687c9240c237c5e7e9736c736a87+fabcb7bf06dbacdf6e1afca3e5912d2ae0de5cb909b2cb81e93e35fcfab60d9c+3c1d5d3bd54df67d1591af18ddff28fd81efa2bcf01f3593e181342d2fa6f5a5",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

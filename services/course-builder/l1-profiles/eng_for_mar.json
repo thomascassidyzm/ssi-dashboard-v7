@@ -1,0 +1,600 @@
+{
+  "course_code": "eng_for_mar",
+  "target_lang": "eng",
+  "known_lang": "mar",
+  "known_profile_version": "eb62ca604a68",
+  "pragmatic_map": [
+    {
+      "id": "dont_know_mahit_nahi",
+      "target_forms": [
+        "I don't know.",
+        "No idea.",
+        "I'm not sure."
+      ],
+      "example_known": "मला माहीत नाही.",
+      "example_target": "I don't know.",
+      "why": "A fixed chunk that needs no grammar; 'No idea' matches काय माहीत."
+    },
+    {
+      "id": "didnt_understand_samajla_nahi",
+      "target_forms": [
+        "I don't understand.",
+        "Sorry, I didn't get that."
+      ],
+      "example_known": "मला समजलं नाही.",
+      "example_target": "Sorry, I didn't get that.",
+      "why": "English says I as the subject, not मला, so teach it as a whole chunk."
+    },
+    {
+      "id": "repeat_parat_sanga",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Can you say that again?"
+      ],
+      "example_known": "परत सांगा ना.",
+      "example_target": "Can you say that again?",
+      "why": "'Sorry?' does the same job as a bare काय? but sounds polite in English, while a bare 'What?' sounds rude."
+    },
+    {
+      "id": "slow_down_halu_bola",
+      "target_forms": [
+        "Can you speak slowly, please?",
+        "Slowly, please."
+      ],
+      "example_known": "जरा हळू बोला.",
+      "example_target": "Can you speak slowly, please?",
+      "why": "English softens with 'Can you…please?' where Marathi uses जरा and a plural imperative."
+    },
+    {
+      "id": "learning_shiktoy",
+      "target_forms": [
+        "I'm learning English.",
+        "I speak a little English."
+      ],
+      "example_known": "मी शिकतोय, मला थोडं थोडं येतं.",
+      "example_target": "I'm learning. I speak a little English.",
+      "why": "One form works for both genders, and 'a little' maps to थोडं."
+    },
+    {
+      "id": "check_kalla_na",
+      "target_forms": [
+        "Is that right?",
+        "Do you understand?",
+        "…, right?"
+      ],
+      "example_known": "बरोबर आहे ना?",
+      "example_target": "Is that right?",
+      "why": "Ending with ', right?' copies the final-particle habit of ना and needs no inversion."
+    },
+    {
+      "id": "what_is_it_called",
+      "target_forms": [
+        "What's this called?",
+        "What does … mean?",
+        "How do you say …?"
+      ],
+      "example_known": "याला काय म्हणतात?",
+      "example_target": "What's this called?",
+      "why": "These are three frozen frames, each with one slot to fill."
+    },
+    {
+      "id": "filler_mhanje",
+      "target_forms": [
+        "Um…",
+        "I mean…",
+        "How do you say…"
+      ],
+      "example_known": "म्हणजे… काय म्हणतात ते…",
+      "example_target": "Um… how do you say…",
+      "why": "English fillers hold the floor the same way and need no grammar."
+    },
+    {
+      "id": "polite_plural_tumhi",
+      "target_forms": [
+        "you … please",
+        "Excuse me, sir/madam",
+        "Could you…?"
+      ],
+      "example_known": "तुम्ही बसा ना, साहेब.",
+      "example_target": "Please sit down, sir.",
+      "why": "English 'you' has no respect level, so politeness moves into please, could and sir/madam."
+    },
+    {
+      "id": "sorry_maaf_kara",
+      "target_forms": [
+        "Excuse me.",
+        "Sorry.",
+        "Sorry, one minute."
+      ],
+      "example_known": "अहो, एक मिनिट.",
+      "example_target": "Excuse me!",
+      "why": "English uses 'Excuse me' to get attention and 'Sorry' to apologise; Marathi सॉरी covers both."
+    },
+    {
+      "id": "pahije_dative_want",
+      "target_forms": [
+        "I want …",
+        "I'd like …",
+        "I don't want …"
+      ],
+      "example_known": "मला चहा पाहिजे.",
+      "example_target": "I'd like some tea.",
+      "why": "English makes 'I' the subject instead of dative मला, and 'I'd like' is the polite default."
+    },
+    {
+      "id": "kuthe_ahe_where",
+      "target_forms": [
+        "Where is …?",
+        "Where's the …?",
+        "Where can I get …?"
+      ],
+      "example_known": "स्टेशन कुठे आहे?",
+      "example_target": "Where's the station?",
+      "why": "The wh-word comes first instead of last, so drill it as a fixed frame."
+    },
+    {
+      "id": "kiti_kay_price",
+      "target_forms": [
+        "How much?",
+        "How much is this?",
+        "How much is it?"
+      ],
+      "example_known": "याचे किती?",
+      "example_target": "How much is this?",
+      "why": "'How much?' alone works just like verbless किती?."
+    },
+    {
+      "id": "shakto_ka_can_i",
+      "target_forms": [
+        "Can I …?",
+        "Is it okay if I …?",
+        "Is that okay?"
+      ],
+      "example_known": "मी इथे बसू शकतो का?",
+      "example_target": "Can I sit here?",
+      "why": "'Can I' goes at the front and replaces both शकतो/शकते and का."
+    },
+    {
+      "id": "ka_yes_no_particle",
+      "target_forms": [
+        "Is it …?",
+        "Do you …?",
+        "…, right?"
+      ],
+      "example_known": "तुम्ही मराठी बोलता का?",
+      "example_target": "Do you speak Marathi?",
+      "why": "A Do/Is opener replaces the final का; ', right?' is a safe fallback."
+    },
+    {
+      "id": "kay_chalu_ahe_whats_happening",
+      "target_forms": [
+        "What's happening?",
+        "What happened?",
+        "What's going on?"
+      ],
+      "example_known": "काय झालं?",
+      "example_target": "What happened?",
+      "why": "These are fixed chunks, and 'What happened?' needs no did."
+    },
+    {
+      "id": "jara_please_softener",
+      "target_forms": [
+        "please",
+        "Could you …?",
+        "a bit"
+      ],
+      "example_known": "जरा पाणी द्या ना.",
+      "example_target": "Could you give me some water, please?",
+      "why": "'Please' and 'Could you' do the softening that जरा and ना do."
+    },
+    {
+      "id": "aapan_honorific_plural",
+      "target_forms": [
+        "Could you …?",
+        "Would you …?",
+        "sir / madam"
+      ],
+      "example_known": "आपण कुठून आलात?",
+      "example_target": "Where are you from, sir?",
+      "why": "Since there is no polite pronoun, respect comes from modal verbs and titles."
+    },
+    {
+      "id": "ahe_ka_existence_availability",
+      "target_forms": [
+        "Is there …?",
+        "Do you have …?",
+        "There isn't any."
+      ],
+      "example_known": "इथे चहा मिळेल का?",
+      "example_target": "Do you have tea?",
+      "why": "'Do you have' is the most natural shop question and avoids the 'there is' frame."
+    },
+    {
+      "id": "dropped_subject_pronoun",
+      "target_forms": [
+        "I …",
+        "It's …",
+        "you …"
+      ],
+      "example_known": "चालेल.",
+      "example_target": "It's okay.",
+      "why": "English almost always needs a subject, so give 'It's' as a ready filler."
+    },
+    {
+      "id": "gender_marked_verb_self",
+      "target_forms": [
+        "I go",
+        "I can",
+        "I came"
+      ],
+      "example_known": "मी आले.",
+      "example_target": "I came.",
+      "why": "English verbs have no gender, so one form serves every speaker."
+    },
+    {
+      "id": "postposition_location",
+      "target_forms": [
+        "in …",
+        "at …",
+        "near …",
+        "in front of …"
+      ],
+      "example_known": "घरात / स्टेशनजवळ",
+      "example_target": "in the house / near the station",
+      "why": "The marker comes before the noun instead of after it."
+    },
+    {
+      "id": "tag_na_softener",
+      "target_forms": [
+        "…, right?",
+        "…, no?",
+        "Come on, tell me."
+      ],
+      "example_known": "सांग ना.",
+      "example_target": "Come on, tell me.",
+      "why": "A tag at the end of the sentence keeps the familiar ना position."
+    },
+    {
+      "id": "agreement_ho_na",
+      "target_forms": [
+        "Yeah.",
+        "Right.",
+        "True.",
+        "Exactly."
+      ],
+      "example_known": "हो ना, खरंय.",
+      "example_target": "Yeah, true.",
+      "why": "These are one-word back-channels that map one-to-one."
+    },
+    {
+      "id": "confirm_tag_ka",
+      "target_forms": [
+        "…, right?",
+        "…, isn't it?",
+        "Don't you think?"
+      ],
+      "example_known": "छान आहे, नाही का?",
+      "example_target": "It's nice, isn't it?",
+      "why": "', right?' is the easiest tag; 'isn't it' matches नाही का."
+    },
+    {
+      "id": "emphatic_ch",
+      "target_forms": [
+        "right now",
+        "the same one",
+        "exactly",
+        "just"
+      ],
+      "example_known": "आत्ताच ये.",
+      "example_target": "Come right now.",
+      "why": "English adds a separate word (right, very, exactly) where Marathi uses the suffix -च."
+    },
+    {
+      "id": "inclusive_pan_add",
+      "target_forms": [
+        "Me too.",
+        "…too",
+        "…also"
+      ],
+      "example_known": "मी पण.",
+      "example_target": "Me too.",
+      "why": "'Me too' is a perfect chunk match for मी पण."
+    },
+    {
+      "id": "reaction_interjections",
+      "target_forms": [
+        "Oh!",
+        "Oh my God!",
+        "Wow!",
+        "Nice!",
+        "Great!"
+      ],
+      "example_known": "अरे बापरे!",
+      "example_target": "Oh my God!",
+      "why": "These are instant set exclamations that need no grammar."
+    },
+    {
+      "id": "vocative_address_pull",
+      "target_forms": [
+        "Hey,",
+        "Listen,",
+        "Hey, [name],"
+      ],
+      "example_known": "अरे, ऐक ना.",
+      "example_target": "Hey, listen.",
+      "why": "'Hey' works for all genders, while अरे and अगं split by gender."
+    },
+    {
+      "id": "mhanje_reformulate",
+      "target_forms": [
+        "I mean…",
+        "So…",
+        "That means…"
+      ],
+      "example_known": "म्हणजे, मला वेळ नाही.",
+      "example_target": "I mean, I don't have time.",
+      "why": "'I mean' does exactly the job of म्हणजे."
+    },
+    {
+      "id": "tar_kay_invite",
+      "target_forms": [
+        "What do you think?",
+        "And you?",
+        "What about you?"
+      ],
+      "example_known": "आणि तू?",
+      "example_target": "And you?",
+      "why": "'And you?' maps directly; 'What do you think?' can be drilled as one chunk."
+    },
+    {
+      "id": "tar_kay_discourse",
+      "target_forms": [
+        "So…",
+        "Okay, so…",
+        "Anyway…"
+      ],
+      "example_known": "बरं, मग…",
+      "example_target": "Okay, so…",
+      "why": "These discourse markers sit at the front, just as in Marathi."
+    },
+    {
+      "id": "echo_repeat_agreement",
+      "target_forms": [
+        "Exactly!",
+        "That's what I'm saying!",
+        "Absolutely right!"
+      ],
+      "example_known": "तेच तर!",
+      "example_target": "Exactly!",
+      "why": "'Exactly!' is one word and does the full job."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 4,
+      "cue": "\\b(i|you|we|they|he|she) (want|like|eat|see|need|have)\\b",
+      "example": "I want tea.",
+      "why": "Marathi puts the verb last, so learners produce 'I tea want'."
+    },
+    {
+      "id": "do_support",
+      "label": "do/does/did in questions and negatives",
+      "weight": 5,
+      "cue": "\\b(do|does|did|don't|doesn't|didn't)\\b",
+      "example": "Do you speak English?",
+      "why": "Marathi has no dummy auxiliary; questions use का and negatives use नाही."
+    },
+    {
+      "id": "articles",
+      "label": "a / the",
+      "weight": 3,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "Where's the station?",
+      "why": "Marathi has no articles, so learners drop them or overuse them."
+    },
+    {
+      "id": "prepositions_before",
+      "label": "Prepositions precede the noun",
+      "weight": 3,
+      "cue": "\\b(in|at|on|near|to|from) (the|a|my)\\b",
+      "example": "in the house",
+      "why": "Marathi postpositions come after the noun, which reverses the order."
+    },
+    {
+      "id": "subject_not_dative",
+      "label": "I as subject for want/like/know",
+      "weight": 4,
+      "cue": "\\bi (want|like|know|need|understand)\\b",
+      "example": "I don't understand.",
+      "why": "Marathi uses मला (to me), which tempts 'to me want' or 'me want'."
+    },
+    {
+      "id": "wh_front",
+      "label": "Question word first",
+      "weight": 3,
+      "cue": "^(what|where|how|who|when|why)\\b",
+      "example": "Where is it?",
+      "why": "Marathi puts कुठे or काय late in the sentence, next to the verb."
+    },
+    {
+      "id": "he_she_object",
+      "label": "Gendered he/she but genderless verbs",
+      "weight": 2,
+      "cue": "\\b(he|she|him|her)\\b",
+      "example": "She is coming.",
+      "why": "Marathी marks gender on the verb, while English marks it only on the pronoun."
+    },
+    {
+      "id": "have_possession",
+      "label": "have for possession",
+      "weight": 3,
+      "cue": "\\b(have|has|got)\\b",
+      "example": "I have a car.",
+      "why": "Marathi says माझ्याकडे आहे (near me is), so learners say 'near me is'."
+    },
+    {
+      "id": "present_perfect",
+      "label": "Present perfect vs past",
+      "weight": 2,
+      "cue": "\\b(have|has) (been|seen|done|eaten|gone)\\b",
+      "example": "I have eaten.",
+      "why": "Marathi खाल्लं covers both 'ate' and 'have eaten'."
+    },
+    {
+      "id": "there_is",
+      "label": "there is / there are",
+      "weight": 3,
+      "cue": "\\bthere (is|are|isn't|aren't)\\b",
+      "example": "There is a shop here.",
+      "why": "Marathi just says आहे, so the dummy 'there' feels empty."
+    },
+    {
+      "id": "plural_s",
+      "label": "Plural -s and agreement",
+      "weight": 2,
+      "cue": "\\b\\w+s (are|were)\\b",
+      "example": "The shops are closed.",
+      "why": "Learners drop the -s or mismatch is/are."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w_merge",
+      "label": "v vs w",
+      "weight": 4,
+      "cue": "\\b(w|v)",
+      "example": "very well",
+      "why": "Marathi व is a single labiodental approximant, so 'vest' and 'west' sound the same."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th as θ/ð",
+      "weight": 3,
+      "cue": "th",
+      "example": "I think that…",
+      "why": "Learners substitute dental त/थ or द, so 'thin' comes out as 'tin'."
+    },
+    {
+      "id": "f_as_ph",
+      "label": "f vs aspirated p",
+      "weight": 2,
+      "cue": "f|ph",
+      "example": "coffee",
+      "why": "Older or rural speakers use फ (pʰ) in place of f."
+    },
+    {
+      "id": "z_as_j",
+      "label": "z vs j",
+      "weight": 3,
+      "cue": "z|s\\b",
+      "example": "zero, is",
+      "why": "Marathi has dz or j where English has z, so 'zero' becomes 'jero'."
+    },
+    {
+      "id": "retroflex_t_d",
+      "label": "Alveolar t/d heard as retroflex",
+      "weight": 1,
+      "cue": "\\b[td]",
+      "example": "today",
+      "why": "Learners use ट/ड; this is understandable but marks an accent."
+    },
+    {
+      "id": "schwa_reduction",
+      "label": "Unstressed vowel reduction",
+      "weight": 3,
+      "cue": "\\b(about|banana|the|to|of|can)\\b",
+      "example": "I can go.",
+      "why": "Marathi gives full vowels to every syllable, so English rhythm is lost."
+    },
+    {
+      "id": "word_stress",
+      "label": "Lexical stress placement",
+      "weight": 3,
+      "cue": "\\b\\w{3,}(tion|ity|ic|ogy)\\b",
+      "example": "photography",
+      "why": "Marathi has weak, predictable stress, so English stress shifts are missed."
+    },
+    {
+      "id": "ae_vowel",
+      "label": "æ vs e",
+      "weight": 2,
+      "cue": "\\b\\w*a[^aeiou]\\b",
+      "example": "bad / bed",
+      "why": "Marathi has no æ, so 'cat' and 'bat' merge toward e or ॅ."
+    },
+    {
+      "id": "diphthong_o_e",
+      "label": "Diphthongs oʊ/eɪ",
+      "weight": 2,
+      "cue": "ow|oa|ay|ai|o[^aeiou]e",
+      "example": "go, say",
+      "why": "These are flattened to pure ओ and ए."
+    },
+    {
+      "id": "final_clusters",
+      "label": "Final consonant clusters",
+      "weight": 3,
+      "cue": "(st|nd|ks|ts|lt|ld|sts|nts)\\b",
+      "example": "first, asked",
+      "why": "Learners insert vowels or drop consonants in heavy codas."
+    },
+    {
+      "id": "initial_s_cluster",
+      "label": "Initial s-clusters",
+      "weight": 2,
+      "cue": "\\bs[ptkml]",
+      "example": "school, speak",
+      "why": "Some speakers add a vowel before the cluster, saying 'iskool'."
+    },
+    {
+      "id": "short_long_i_u",
+      "label": "Short vs long i/u",
+      "weight": 2,
+      "cue": "ee|ea|oo|\\b\\w*i[^aeiou]\\b",
+      "example": "ship / sheep",
+      "why": "Marathi इ/ई length is weak in speech, so the pairs merge."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\b(don't|doesn't|didn't|not|isn't|aren't|can't)\\b",
+      "note": "Marathi नाही follows the verb; English needs do-support or not after an auxiliary, placed early in the sentence."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|was|were)\\b",
+      "note": "Marathi adds का at the end with no inversion; English inversion and do-support are new."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|was|were|'m|'s|'re)\\b",
+      "note": "आहे exists but comes last; the am/is/are choice by person is the new part."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b\\w+ed\\b|\\b(went|came|ate|saw|did|got|said)\\b",
+      "note": "Marathi past uses ergative and gender agreement; English is simpler but has irregular forms and did in questions."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|was|were|isn't|aren't)\\b",
+      "note": "Marathi uses bare आहे or मिळेल; the dummy 'there' and the agreement are both new."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|at|on|near|under|behind|in front of)\\b",
+      "note": "Marathi postpositions after the noun become prepositions before it, and in/at/on split one -त or -वर."
+    }
+  },
+  "version": "abbc0ad2cb1f",
+  "generated": {
+    "stage_key": "333991fca3ec1a75371f0c0cb330287bb089843256071077a93bc8fa1700783e",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

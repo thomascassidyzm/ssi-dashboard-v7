@@ -1,0 +1,619 @@
+{
+  "course_code": "eng_for_zho",
+  "target_lang": "eng",
+  "known_lang": "zho",
+  "known_profile_version": "aa3bfb5a08fb",
+  "pragmatic_map": [
+    {
+      "id": "ting_bu_dong",
+      "target_forms": [
+        "Sorry, I don't understand.",
+        "I didn't catch that.",
+        "I can't read this."
+      ],
+      "example_known": "不好意思，我听不懂。",
+      "example_target": "Sorry, I don't understand.",
+      "why": "English drops the hearing/reading complement, so one fixed chunk covers most cases."
+    },
+    {
+      "id": "bu_zhidao",
+      "target_forms": [
+        "I don't know.",
+        "I'm not sure.",
+        "I don't really know."
+      ],
+      "example_known": "我也不太清楚。",
+      "example_target": "I'm not sure.",
+      "why": "English softens with 'not sure' instead of 不太, which avoids adverb placement."
+    },
+    {
+      "id": "zai_shuo_yibian",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Can you say that again?"
+      ],
+      "example_known": "能再说一次吗？",
+      "example_target": "Can you say that again?",
+      "why": "A bare 'What?' sounds rude in English, so 'Sorry?' does the job of 啊？."
+    },
+    {
+      "id": "man_yidian",
+      "target_forms": [
+        "Slowly, please.",
+        "Can you speak more slowly?"
+      ],
+      "example_known": "请说慢一点儿。",
+      "example_target": "Can you speak more slowly?",
+      "why": "English uses an adverb instead of the 一点 comparative, and 'Slowly, please' is the easy fallback."
+    },
+    {
+      "id": "zenme_shuo",
+      "target_forms": [
+        "How do you say … in English?",
+        "What's this called?",
+        "What's the word for …?"
+      ],
+      "example_known": "这个用英语怎么说？",
+      "example_target": "How do you say this in English?",
+      "why": "The wh-word moves to the front, so learning it as a fixed frame avoids word-order work."
+    },
+    {
+      "id": "shenme_yisi",
+      "target_forms": [
+        "What does … mean?",
+        "What do you mean?",
+        "You mean …?"
+      ],
+      "example_known": "这个是什么意思？",
+      "example_target": "What does this mean?",
+      "why": "English needs 'does' plus the verb 'mean' where Chinese uses a noun, so it is taught as a chunk."
+    },
+    {
+      "id": "wo_zai_xue",
+      "target_forms": [
+        "I'm learning English.",
+        "I'm a beginner.",
+        "My English isn't very good."
+      ],
+      "example_known": "我的英语不太好。",
+      "example_target": "My English isn't very good.",
+      "why": "These are direct parallels, though English needs the copula and the -ing form."
+    },
+    {
+      "id": "dui_ma_check",
+      "target_forms": [
+        "Is that right?",
+        "Is this correct?",
+        "Did I say it right?"
+      ],
+      "example_known": "这样说对吗？",
+      "example_target": "Is that right?",
+      "why": "'Is that right?' is one fixed tag, so no particle or A-not-A form is needed."
+    },
+    {
+      "id": "tianci_filler",
+      "target_forms": [
+        "Um…",
+        "Well…",
+        "How can I say…",
+        "You know…"
+      ],
+      "example_known": "嗯…怎么说呢…",
+      "example_target": "Um… how can I say…",
+      "why": "English fillers are vowel sounds or short chunks, and 'that' should not be used as a filler the way 那个 is."
+    },
+    {
+      "id": "bu_hao_yisi",
+      "target_forms": [
+        "Excuse me.",
+        "Sorry.",
+        "Sorry to bother you."
+      ],
+      "example_known": "不好意思，麻烦你。",
+      "example_target": "Excuse me.",
+      "why": "'Excuse me' gets attention and 'sorry' apologizes, whereas Chinese merges the two."
+    },
+    {
+      "id": "lianxi_cuowu",
+      "target_forms": [
+        "Sorry, I mean…",
+        "No, I mean…",
+        "I said it wrong."
+      ],
+      "example_known": "不是，我的意思是…",
+      "example_target": "No, I mean…",
+      "why": "'I mean' is a short verb chunk that matches 我是说 directly."
+    },
+    {
+      "id": "yao_want_order",
+      "target_forms": [
+        "I'd like…",
+        "Can I have…?",
+        "… please."
+      ],
+      "example_known": "我要一杯咖啡。",
+      "example_target": "Can I have a coffee, please?",
+      "why": "A bare 'I want' sounds blunt in English, so a fixed polite frame or '… please' does the same job."
+    },
+    {
+      "id": "zai_nali_where",
+      "target_forms": [
+        "Where is …?",
+        "Where's the …?",
+        "How do I get to …?"
+      ],
+      "example_known": "厕所在哪儿？",
+      "example_target": "Where's the toilet?",
+      "why": "The question word comes first in English, so it is taught as a fixed opener."
+    },
+    {
+      "id": "duoshao_qian_cost",
+      "target_forms": [
+        "How much is this?",
+        "How much is …?",
+        "How much?"
+      ],
+      "example_known": "这个多少钱？",
+      "example_target": "How much is this?",
+      "why": "'How much' is one chunk at the front, with no measure words."
+    },
+    {
+      "id": "keyi_ma_permission",
+      "target_forms": [
+        "Can I …?",
+        "Could you …?",
+        "Is that OK?"
+      ],
+      "example_known": "我可以坐这儿吗？",
+      "example_target": "Can I sit here?",
+      "why": "English moves 'can' to the front instead of adding 吗 at the end."
+    },
+    {
+      "id": "ma_ne_particle_questions",
+      "target_forms": [
+        "Is it …?",
+        "Do you …?",
+        "… right?",
+        "What about …?"
+      ],
+      "example_known": "你忙吗？",
+      "example_target": "Are you busy?",
+      "why": "English has no question particle, so a final 'right?' or 'What about …?' is the low-load substitute."
+    },
+    {
+      "id": "you_meiyou_have",
+      "target_forms": [
+        "Do you have …?",
+        "Is there …?",
+        "Yes, we do.",
+        "No, there isn't any.",
+        "It's sold out."
+      ],
+      "example_known": "有没有水？",
+      "example_target": "Do you have water?",
+      "why": "有 splits into 'have' and 'there is', and 'Do you have' covers shop requests."
+    },
+    {
+      "id": "zenme_le_whats_up",
+      "target_forms": [
+        "What's wrong?",
+        "What's up?",
+        "What are you doing?",
+        "What happened?"
+      ],
+      "example_known": "怎么了？",
+      "example_target": "What's wrong?",
+      "why": "These are fixed wh-chunks that need no grammar assembly."
+    },
+    {
+      "id": "zhege_nage_pointing",
+      "target_forms": [
+        "This one.",
+        "That one.",
+        "This one, please."
+      ],
+      "example_known": "要这个。",
+      "example_target": "This one, please.",
+      "why": "'One' replaces the classifier."
+    },
+    {
+      "id": "bare_verb_no_tense",
+      "target_forms": [
+        "I'm going to …",
+        "I need to …",
+        "I went …",
+        "I'll …"
+      ],
+      "example_known": "我明天要去北京。",
+      "example_target": "I'm going to Beijing tomorrow.",
+      "why": "English verbs must carry time, and 'going to' or 'need to' plus a bare verb keeps the load low."
+    },
+    {
+      "id": "qing_ma_fan_politeness",
+      "target_forms": [
+        "Excuse me,",
+        "Could you …, please?",
+        "…, please."
+      ],
+      "example_known": "麻烦你帮我拍张照。",
+      "example_target": "Could you take a photo for me, please?",
+      "why": "'Please' attaches to the end and 'could you' to the front, which replaces 请 and 麻烦."
+    },
+    {
+      "id": "xie_xie_bu_yong_close",
+      "target_forms": [
+        "Thank you.",
+        "Thanks.",
+        "OK.",
+        "Sure.",
+        "No problem.",
+        "That's fine."
+      ],
+      "example_known": "好的，谢谢。",
+      "example_target": "OK, thanks.",
+      "why": "These are direct one-word equivalents."
+    },
+    {
+      "id": "agree_dui_shi",
+      "target_forms": [
+        "Yes.",
+        "Right.",
+        "Exactly.",
+        "Yeah, yeah."
+      ],
+      "example_known": "对对对，没错。",
+      "example_target": "Yeah, exactly.",
+      "why": "'Right' and 'exactly' map onto 对 and 没错, but tripling them sounds odd."
+    },
+    {
+      "id": "sentence_final_ba_tag",
+      "target_forms": [
+        "…, right?",
+        "I guess …",
+        "Probably …"
+      ],
+      "example_known": "你是老师吧？",
+      "example_target": "You're a teacher, right?",
+      "why": "A final 'right?' avoids tag-question grammar like 'aren't you'."
+    },
+    {
+      "id": "exclamatory_reaction",
+      "target_forms": [
+        "Wow!",
+        "Really?",
+        "Oh my God!",
+        "No way!"
+      ],
+      "example_known": "真的假的？",
+      "example_target": "No way! Really?",
+      "why": "These are fixed interjections with a direct mapping."
+    },
+    {
+      "id": "evaluative_reaction_hao",
+      "target_forms": [
+        "That's great!",
+        "Amazing!",
+        "Cool!",
+        "That's terrible.",
+        "Oh no."
+      ],
+      "example_known": "太好了！",
+      "example_target": "That's great!",
+      "why": "English adds 'That's' before the adjective, where Chinese uses 好 or 太."
+    },
+    {
+      "id": "add_thought_erqie",
+      "target_forms": [
+        "And also…",
+        "Me too.",
+        "I think so too.",
+        "Also…"
+      ],
+      "example_known": "我也觉得。",
+      "example_target": "I think so too.",
+      "why": "'Too' comes at the end, so 'me too' is the easiest chunk."
+    },
+    {
+      "id": "opinion_wo_juede",
+      "target_forms": [
+        "I think …",
+        "I feel …",
+        "In my opinion …"
+      ],
+      "example_known": "我觉得很好。",
+      "example_target": "I think it's good.",
+      "why": "This is a direct match, but the clause after it still needs a subject and 'is'."
+    },
+    {
+      "id": "particle_softeners_a_ne",
+      "target_forms": [
+        "Oh, …",
+        "…, you know.",
+        "Of course!"
+      ],
+      "example_known": "好啊！",
+      "example_target": "Oh, sure!",
+      "why": "English carries warmth through intonation and small words, not final particles."
+    },
+    {
+      "id": "invite_reply_ni_ne",
+      "target_forms": [
+        "And you?",
+        "What about you?",
+        "What do you think?",
+        "How about you?"
+      ],
+      "example_known": "你呢？",
+      "example_target": "And you?",
+      "why": "'And you?' is as short as 你呢."
+    },
+    {
+      "id": "filler_nage_jiushi",
+      "target_forms": [
+        "Um…",
+        "Well…",
+        "And then…",
+        "I mean…"
+      ],
+      "example_known": "就是…然后…",
+      "example_target": "Well… and then…",
+      "why": "Saying 'that, that' as a filler sounds odd and 那个 can sound like a slur, so learners should use 'um' or 'well'."
+    },
+    {
+      "id": "backchannel_en_ou",
+      "target_forms": [
+        "Mm-hm.",
+        "Oh.",
+        "I see.",
+        "Oh, OK."
+      ],
+      "example_known": "哦，这样啊。",
+      "example_target": "Oh, I see.",
+      "why": "'I see' does the job of 这样啊 in one chunk."
+    },
+    {
+      "id": "polite_disagree_keshi",
+      "target_forms": [
+        "But …",
+        "Maybe, but …",
+        "Not always.",
+        "I'm not sure."
+      ],
+      "example_known": "也不一定。",
+      "example_target": "Not always.",
+      "why": "'Maybe, but' softens just as 不过 does."
+    },
+    {
+      "id": "concede_ye_shi",
+      "target_forms": [
+        "True.",
+        "That's true.",
+        "Good point.",
+        "Fair enough."
+      ],
+      "example_known": "说得也是。",
+      "example_target": "That's true.",
+      "why": "These are fixed one-chunk concessions."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_tense_inflection",
+      "label": "Tense marked on the verb",
+      "weight": 5,
+      "cue": "\\b\\w+ed\\b|\\b(went|was|were|had|did|saw|ate)\\b",
+      "example": "I went yesterday.",
+      "why": "Chinese marks time with words and 了, so learners leave English verbs unmarked."
+    },
+    {
+      "id": "third_person_s",
+      "label": "Third-person -s",
+      "weight": 3,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She likes tea.",
+      "why": "Chinese has no agreement, so 'she like' is a persistent error."
+    },
+    {
+      "id": "articles",
+      "label": "a / an / the",
+      "weight": 4,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I have a cat.",
+      "why": "Chinese has no articles, so they get dropped or chosen at random."
+    },
+    {
+      "id": "plural_s",
+      "label": "Plural -s",
+      "weight": 3,
+      "cue": "\\b(two|three|many|some) \\w+s\\b",
+      "example": "three books",
+      "why": "Chinese numbers already show quantity, so learners don't add -s."
+    },
+    {
+      "id": "he_she_gender",
+      "label": "he / she distinction",
+      "weight": 3,
+      "cue": "\\b(he|she|him|her|his)\\b",
+      "example": "She is my brother's wife.",
+      "why": "他 and 她 sound the same in speech, so he and she get swapped."
+    },
+    {
+      "id": "do_support",
+      "label": "Auxiliary do",
+      "weight": 4,
+      "cue": "\\b(do|does|did|don't|doesn't|didn't)\\b",
+      "example": "Do you like it?",
+      "why": "Chinese has no dummy auxiliary, so learners produce 'You like it?' or 'I no like'."
+    },
+    {
+      "id": "wh_fronting",
+      "label": "Wh-word at the front",
+      "weight": 3,
+      "cue": "^(what|where|when|who|how|why)\\b",
+      "example": "Where do you live?",
+      "why": "Chinese leaves the question word in place, as in 你住哪儿."
+    },
+    {
+      "id": "negative_question_answer",
+      "label": "Yes/no to negative questions",
+      "weight": 4,
+      "cue": "\\b(don't|isn't|aren't|didn't) you\\b",
+      "example": "Don't you like it? — No, I don't.",
+      "why": "Chinese 对 agrees with the statement, so learners say 'yes' where English expects 'no'."
+    },
+    {
+      "id": "postnominal_relative",
+      "label": "Relative clause after the noun",
+      "weight": 3,
+      "cue": "\\b(who|that|which) \\w+",
+      "example": "the man who called",
+      "why": "Chinese puts modifiers before the noun with 的."
+    },
+    {
+      "id": "dummy_it",
+      "label": "Dummy subject it / there",
+      "weight": 2,
+      "cue": "\\b(it's|it is|there's|there is)\\b",
+      "example": "It's raining.",
+      "why": "Chinese drops the subject, as in 下雨了."
+    },
+    {
+      "id": "time_place_order",
+      "label": "Time and place at the end",
+      "weight": 2,
+      "cue": "\\b(yesterday|tomorrow|today|at home|in the)\\b",
+      "example": "I ate at home yesterday.",
+      "why": "Chinese puts time and place before the verb."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "th_sounds",
+      "label": "th",
+      "weight": 4,
+      "cue": "th",
+      "example": "think, this",
+      "why": "Chinese has no dental fricatives, so learners substitute s, f, d or z."
+    },
+    {
+      "id": "v_w",
+      "label": "v vs w",
+      "weight": 3,
+      "cue": "v",
+      "example": "very well",
+      "why": "Mandarin has no /v/, so very becomes 'wery'."
+    },
+    {
+      "id": "l_r",
+      "label": "l vs r",
+      "weight": 3,
+      "cue": "r|l",
+      "example": "right, light",
+      "why": "Mandarin r is retroflex, and final l becomes a vowel or gets dropped."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Final stops",
+      "weight": 5,
+      "cue": "[ptkbdgvz]\\b",
+      "example": "bed, big, have",
+      "why": "Mandarin syllables end only in n, ng or a vowel, so final consonants get dropped or followed by an extra vowel."
+    },
+    {
+      "id": "clusters",
+      "label": "Consonant clusters",
+      "weight": 5,
+      "cue": "[bcdfgkpst][lr]|s[tpkmn]|[^aeiou\\s]{3}",
+      "example": "street, desks",
+      "why": "Mandarin has no clusters, so learners add epenthetic vowels, as in 'sitreet'."
+    },
+    {
+      "id": "ed_s_endings",
+      "label": "-ed / -s endings",
+      "weight": 4,
+      "cue": "\\w(ed|s)\\b",
+      "example": "walked, books",
+      "why": "These endings form final clusters and are inaudible to learners, so the grammar is lost."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Tense/lax vowels",
+      "weight": 3,
+      "cue": "ee|ea|i",
+      "example": "ship / sheep",
+      "why": "Mandarin has no lax-vowel contrasts."
+    },
+    {
+      "id": "ae_e",
+      "label": "æ vs e",
+      "weight": 2,
+      "cue": "a",
+      "example": "bad / bed",
+      "why": "Mandarin has no /æ/."
+    },
+    {
+      "id": "word_stress",
+      "label": "Stress and schwa",
+      "weight": 3,
+      "cue": "\\w{7,}",
+      "example": "photography",
+      "why": "Learners give syllables equal, tone-like weight and don't reduce unstressed vowels."
+    },
+    {
+      "id": "sentence_intonation",
+      "label": "Intonation vs tones",
+      "weight": 2,
+      "cue": "\\?",
+      "example": "Really?",
+      "why": "Learners apply lexical tones and miss the rising question pitch."
+    },
+    {
+      "id": "n_l_southern",
+      "label": "n vs l",
+      "weight": 2,
+      "cue": "\\b[nl]",
+      "example": "night, light",
+      "why": "Many southern speakers merge n and l."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(don't|doesn't|didn't|not|isn't|aren't|can't)\\b",
+      "note": "Learners transfer 不 to 'no' ('I no like'); do-support and choosing between is-not and don't is the hard part."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|was|were)\\b",
+      "note": "Learners need inversion or do instead of 吗, and default to statement plus rising pitch."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(am|is|are|was|were|'m|'s|'re)\\b",
+      "note": "Chinese uses no 是 before adjectives, so learners produce 'I busy' and 'She very nice'."
+    },
+    "past": {
+      "weight": 5,
+      "cue": "\\b\\w+ed\\b|\\b(went|was|were|had|did|saw|said|ate)\\b",
+      "note": "Time words and 了 don't map onto inflection, and irregular verbs plus final clusters make it worse."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|'s)\\b",
+      "note": "有 maps to 'have', producing 'Here have a shop'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|next to|behind)\\b",
+      "note": "Prepositions come before the noun, unlike Chinese 在…上/里, and choosing between in, on and at is arbitrary for learners."
+    }
+  },
+  "version": "094204d4bcbf",
+  "generated": {
+    "stage_key": "16f81693fe0e63e2db0e8c6068fea5c98a940ef19ee2449f4596c481d300f1be",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

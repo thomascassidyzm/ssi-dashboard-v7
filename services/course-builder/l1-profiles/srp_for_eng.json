@@ -1,0 +1,534 @@
+{
+  "course_code": "srp_for_eng",
+  "target_lang": "srp",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "ne znam",
+        "nemam pojma",
+        "nisam siguran",
+        "nisam sigurna"
+      ],
+      "example_known": "I don't know, sorry.",
+      "example_target": "Ne znam, izvinite.",
+      "why": "'Ne znam' is one fixed chunk with no gender; 'nisam siguran/sigurna' changes with the speaker's gender, so teach it later."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "molim?",
+        "izvinite?",
+        "ne razumem"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Molim? Ne razumem.",
+      "why": "Rising 'Molim?' is the everyday 'pardon?' and is easier to say than any literal phrase."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "možete li ponoviti?",
+        "ponovite, molim vas",
+        "još jednom?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Možete li ponoviti?",
+      "why": "'Možete li' plus an infinitive is one reusable frame, and 'još jednom?' is a zero-grammar fallback."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "sporije, molim vas",
+        "možete li sporije?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Sporije, molim vas.",
+      "why": "One adverb plus 'molim vas' does the job without any verb."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "učim srpski",
+        "još učim",
+        "govorim samo malo srpski",
+        "moj srpski nije baš dobar"
+      ],
+      "example_known": "I'm still learning, I speak just a little Serbian.",
+      "example_target": "Još učim, govorim samo malo srpski.",
+      "why": "Present tense with a dropped subject maps cleanly onto the English, and nothing changes for gender."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "kako se kaže…?",
+        "kako se zove to?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Kako se kaže 'fork'?",
+      "why": "One fixed reflexive chunk 'kako se kaže' lets the learner drop in the English word."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "je l' tako?",
+        "znate?",
+        "razumete?",
+        "je l' jasno?"
+      ],
+      "example_known": "It's tomorrow, right?",
+      "example_target": "Sutra je, je l' tako?",
+      "why": "'Je l' tako?' never changes, unlike English tags that must copy the verb."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ovaj",
+        "pa",
+        "znači",
+        "mislim",
+        "kao"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Ovaj… pa… mislim…",
+      "why": "'Ovaj' is the Serbian 'um'; using 'uh/um' sounds foreign."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "šta znači…?",
+        "šta to znači?",
+        "šta je to?"
+      ],
+      "example_known": "What does 'kafana' mean?",
+      "example_target": "Šta znači 'kafana'?",
+      "why": "Same order as English minus 'does', with no auxiliary needed."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "…, molim vas",
+        "može…?",
+        "hteo bih…",
+        "htela bih…"
+      ],
+      "example_known": "Can I have a coffee, please?",
+      "example_target": "Može jedna kafa, molim vas?",
+      "why": "'Može X?' with the noun in its dictionary form avoids case endings and gendered 'hteo/htela bih'."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "gde je…?",
+        "ima li… ovde?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Gde je stanica?",
+      "why": "'Gde je' plus the plain noun works with no case change."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "koliko košta?",
+        "koliko je?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Koliko košta?",
+      "why": "A two-word fixed chunk; the subject is dropped."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "mogu li…?",
+        "može li…?",
+        "može?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Mogu li da sednem ovde?",
+      "why": "'Mogu li' is a direct match for 'can I'; a bare 'Može?' with a gesture also works."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "šta se dešava?",
+        "šta ima?"
+      ],
+      "example_known": "What's going on? / What's up?",
+      "example_target": "Šta se dešava? / Šta ima?",
+      "why": "Two fixed chunks; 'šta ima' is the casual 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "molim vas",
+        "hvala",
+        "hvala lepo",
+        "nema na čemu",
+        "nema problema",
+        "izvolite"
+      ],
+      "example_known": "Thanks a lot! — No worries.",
+      "example_target": "Hvala lepo! — Nema problema.",
+      "why": "'Molim' covers 'please', 'pardon' and 'you're welcome'; 'izvolite' is the 'here you go' English lacks."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "treba mi…",
+        "moram…"
+      ],
+      "example_known": "I need a ticket. I have to go.",
+      "example_target": "Treba mi karta. Moram da idem.",
+      "why": "Teach 'treba mi' plus a noun as one chunk (literally 'is needed to me'), and 'moram' for verbs."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "kada…?",
+        "u koliko sati…?",
+        "koliko dugo…?",
+        "koliko je sati?"
+      ],
+      "example_known": "What time does the bus leave?",
+      "example_target": "U koliko sati ide autobus?",
+      "why": "'U koliko sati' is the fixed 'at what time' chunk; there is no do-support."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "da",
+        "jeste",
+        "tako je",
+        "naravno",
+        "važi",
+        "baš"
+      ],
+      "example_known": "Exactly! Sure.",
+      "example_target": "Tako je! Važi.",
+      "why": "'Tako je' means 'exactly' and 'važi' means 'OK/sure'; both are fixed."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "aha",
+        "mhm",
+        "da, da",
+        "stvarno?",
+        "razumem"
+      ],
+      "example_known": "Uh-huh… oh really?",
+      "example_target": "Aha… stvarno?",
+      "why": "Short invariant tokens; a repeated 'da, da' is the natural listening noise."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "super!",
+        "bravo!",
+        "joj!",
+        "ma nemoj!",
+        "stvarno?",
+        "baš lepo!"
+      ],
+      "example_known": "Oh no! / That's great!",
+      "example_target": "Joj! / Super!",
+      "why": "Fixed exclamations; 'ma nemoj!' does the job of 'no way!'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "zar ne?",
+        "je l' tako?",
+        "jel' da?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Hladno je, zar ne?",
+      "why": "One invariant tag replaces English's verb-copying tags, so the load drops sharply."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "mislim da…",
+        "po meni…",
+        "valjda"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Mislim da je dobro.",
+      "why": "'Mislim da' plus a normal sentence maps onto 'I think (that)'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "i ja",
+        "ni ja",
+        "i meni"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "I ja. / Ni ja.",
+      "why": "Two-word chunks with no verb echo; use 'i meni' after 'sviđa mi se' (I like it)."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "malo",
+        "nekako",
+        "možda",
+        "samo",
+        "baš i ne"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Malo je skupo.",
+      "why": "'Malo' at the front hedges almost anything."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "a ti?",
+        "a vi?",
+        "šta ti misliš?",
+        "šta vi mislite?"
+      ],
+      "example_known": "And you?",
+      "example_target": "A vi?",
+      "why": "'A' plus a pronoun is the whole move; use 'vi' with strangers."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "baš i ne",
+        "ne znam…",
+        "možda, ali…",
+        "pa, da, ali…"
+      ],
+      "example_known": "Not really… yeah, but…",
+      "example_target": "Baš i ne… pa, da, ali…",
+      "why": "'Baš i ne' is the fixed 'not really'; 'pa, da, ali' mirrors 'yeah, but'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "znači",
+        "uglavnom",
+        "inače",
+        "u stvari",
+        "a"
+      ],
+      "example_known": "Anyway… by the way… actually…",
+      "example_target": "Uglavnom… inače… u stvari…",
+      "why": "'Uglavnom' does 'anyway', 'inače' does 'by the way', and 'u stvari' does 'actually'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "case_endings",
+      "label": "Noun case endings",
+      "weight": 5,
+      "cue": "\\b(s|sa|u|na|od|do|kod|za|bez)\\s\\w+(om|em|u|i|e|a)\\b",
+      "example": "idem u grad / u gradu sam",
+      "why": "English marks roles by word order; Serbian changes noun endings, so the same word looks different in every slot."
+    },
+    {
+      "id": "clitic_second_position",
+      "label": "Clitics in second position",
+      "weight": 4,
+      "cue": "\\b(sam|si|je|smo|ste|su|mi|ti|ga|joj|mu|se|ih)\\b",
+      "example": "Juče sam ga video.",
+      "why": "Small unstressed words cluster after the first item, which feels like scrambled order to English ears."
+    },
+    {
+      "id": "verb_aspect",
+      "label": "Aspect pairs",
+      "weight": 4,
+      "cue": "\\b(u|po|na|za|pro|do|is|iz|raz|pre)\\w+(ti|ći)\\b",
+      "example": "pisati / napisati",
+      "why": "Every verb comes in two forms for ongoing versus completed action, which English expresses with tense or not at all."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "'To me' constructions",
+      "weight": 4,
+      "cue": "\\b(mi|ti|mu|joj|nam|vam|im)\\s(je\\s)?(se\\s)?(treba|sviđa|sviđaju|drago|hladno|toplo|žao)",
+      "example": "Sviđa mi se. / Hladno mi je.",
+      "why": "'I like', 'I need' and 'I'm cold' are built as 'it pleases to me', so English speakers reach for the wrong subject."
+    },
+    {
+      "id": "gendered_past",
+      "label": "Gendered past participle",
+      "weight": 4,
+      "cue": "\\b\\w+(ao|la|lo|li|le)\\s(sam|si|je|smo|ste|su)\\b|\\b(sam|si|je|smo|ste|su)\\s\\w+(ao|la|lo|li|le)\\b",
+      "example": "bio sam / bila sam",
+      "why": "The past tense agrees with the speaker's gender, which has no English equivalent."
+    },
+    {
+      "id": "double_negation",
+      "label": "Negative concord",
+      "weight": 3,
+      "cue": "\\bni(ko|šta|gde|kad|kada|kako|jedan|koga)\\b",
+      "example": "Ništa ne znam.",
+      "why": "Serbian requires double negatives, while English treats them as wrong."
+    },
+    {
+      "id": "da_plus_present",
+      "label": "'da' + present instead of infinitive",
+      "weight": 3,
+      "cue": "\\b(hoću|moram|mogu|želim|treba|volim)\\sda\\s",
+      "example": "Moram da idem.",
+      "why": "'To go' becomes 'that I go', and learners confuse this 'da' with 'yes'."
+    },
+    {
+      "id": "numeral_genitive",
+      "label": "Nouns after numbers",
+      "weight": 3,
+      "cue": "\\b(dva|dve|tri|četiri|pet|šest|sedam|osam|devet|deset)\\s\\w+",
+      "example": "jedno pivo, dva piva, pet piva",
+      "why": "The noun's ending changes with the number, unlike a simple English plural."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Dropped subjects",
+      "weight": 2,
+      "cue": "\\b\\w+(m|š|mo|te)\\b",
+      "example": "Idem kući.",
+      "why": "The verb ending carries the person, so English speakers miss who is doing the action."
+    },
+    {
+      "id": "formal_vi",
+      "label": "Formal 'Vi'",
+      "weight": 2,
+      "cue": "\\b(vi|vas|vam|vaš)\\b",
+      "example": "Kako ste?",
+      "why": "Plural 'vi' is used politely to one person, but English 'you' has no politeness choice."
+    },
+    {
+      "id": "reflexive_se",
+      "label": "Reflexive 'se'",
+      "weight": 3,
+      "cue": "\\bse\\b",
+      "example": "Kako se zoveš?",
+      "why": "Many ordinary verbs carry 'se' with no reflexive meaning in English."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "syllabic_r",
+      "label": "Vowelless syllables with r",
+      "weight": 4,
+      "cue": "(^|\\s|[^aeiou])r[^aeiou\\s]",
+      "example": "prst, trg, crkva",
+      "why": "'R' acts as the vowel, and English speakers insert a schwa or freeze."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Tapped/trilled r",
+      "weight": 3,
+      "cue": "r",
+      "example": "rano, srpski",
+      "why": "English r is a glide; Serbian r is tapped against the ridge behind the teeth."
+    },
+    {
+      "id": "c_ts",
+      "label": "c = ts",
+      "weight": 3,
+      "cue": "c",
+      "example": "cena, ulica",
+      "why": "English readers say /k/ or /s/; Serbian c is always /ts/, even at the start of a word."
+    },
+    {
+      "id": "ch_contrast",
+      "label": "č vs ć",
+      "weight": 2,
+      "cue": "[čć]",
+      "example": "čaj / ćevapi",
+      "why": "There are two 'ch' sounds (hard and soft), but English has only one."
+    },
+    {
+      "id": "dzh_contrast",
+      "label": "dž vs đ",
+      "weight": 2,
+      "cue": "dž|đ",
+      "example": "džem / đak",
+      "why": "There are two 'j' sounds, but English has only one."
+    },
+    {
+      "id": "velar_h",
+      "label": "Rough h",
+      "weight": 2,
+      "cue": "h",
+      "example": "hvala, hleb",
+      "why": "Serbian h is rougher than English h (a light version of the 'ch' in Scottish 'loch'), and 'hv/hl' clusters are unfamiliar."
+    },
+    {
+      "id": "palatals_lj_nj",
+      "label": "lj and nj",
+      "weight": 3,
+      "cue": "lj|nj",
+      "example": "ljubav, konj",
+      "why": "Each is a single soft sound, not l+y or n+y, and both can end a word."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "Consonant clusters",
+      "weight": 3,
+      "cue": "\\b[^aeiou\\s]{3,}",
+      "example": "zdravo, sve, pčela",
+      "why": "Onsets like zdr, pč and vr are not allowed in English, which tempts learners to insert a vowel."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure, unreduced vowels",
+      "weight": 2,
+      "cue": "[aeo]\\b",
+      "example": "voda, dobro",
+      "why": "English diphthongizes o/e and reduces unstressed vowels to schwa, but Serbian keeps every vowel clear."
+    },
+    {
+      "id": "pitch_accent",
+      "label": "Stress and pitch accent",
+      "weight": 2,
+      "cue": "\\b\\w*[aeiou]\\w*[aeiou]\\w*\\b",
+      "example": "grad / gradovi",
+      "why": "Stress is never on the last syllable of a multi-syllable word and has rising or falling pitch, but English speakers stress by habit."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\b(ne|nisam|nisi|nije|nismo|niste|nisu|nemam|nema|neću)\\b",
+      "note": "'Ne' before the verb is easy, but fused forms (nisam, nemam, neću) and double negatives need drilling."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "\\b(da li|je l|li)\\b",
+      "note": "'Da li' plus a normal sentence, or rising intonation, avoids English do-support."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(sam|si|je|smo|ste|su|jesam|jeste|nisam|nije)\\b",
+      "note": "'Biti' is a clitic in second position with dropped subjects, and stressed 'jesam' appears in short answers."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b\\w+(ao|la|lo|li|le)\\s(sam|si|je|smo|ste|su)\\b|\\b(sam|si|je|smo|ste|su)\\s\\w+(ao|la|lo|li|le)\\b",
+      "note": "The past combines a clitic auxiliary with a participle agreeing in gender, plus an aspect choice."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(ima|nema|bilo je|nije bilo)\\b",
+      "note": "'Ima/nema' (literally 'has/hasn't') means 'there is/isn't', and 'nema' takes the genitive."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(u|na|kod|gde)\\s\\w+",
+      "note": "'U' and 'na' trigger the locative for 'in/at' but the accusative for motion 'to', so endings shift."
+    }
+  },
+  "version": "aa608c8609df",
+  "generated": {
+    "stage_key": "e670e8bb6501fb10b6e223bbd9db6f45dc081dda4f0f3ac3c59aeb92d1988267",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

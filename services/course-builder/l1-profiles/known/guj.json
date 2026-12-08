@@ -1,0 +1,652 @@
+{
+  "known_lang": "guj",
+  "known_name": "Gujarati",
+  "habits": [
+    {
+      "id": "dont_know_dative",
+      "level": 0,
+      "l1_forms": [
+        "ખબર નથી",
+        "મને ખબર નથી",
+        "ખબર નહીં",
+        "શું ખબર"
+      ],
+      "job": "Says the speaker doesn't know something, framed as 'to me there is no knowledge'",
+      "frequency": 5,
+      "transfer_risk": "Dative-experiencer framing gets copied: 'To me not known', or the subject is dropped: 'Not know'"
+    },
+    {
+      "id": "didnt_understand_nonagentive",
+      "level": 0,
+      "l1_forms": [
+        "સમજાયું નહીં",
+        "મને સમજ ન પડી",
+        "સમજ ના પડી",
+        "ખબર ના પડી"
+      ],
+      "job": "Signals non-understanding as something that didn't happen to the speaker",
+      "frequency": 5,
+      "transfer_risk": "Comes out as passive or subjectless: 'Not understood', 'Understanding didn't fall'"
+    },
+    {
+      "id": "huh_repeat",
+      "level": 0,
+      "l1_forms": [
+        "હેં?",
+        "શું?",
+        "શું કીધું?",
+        "ફરીથી બોલો ને",
+        "એક વાર ફરી કહો ને"
+      ],
+      "job": "Asks the other person to repeat",
+      "frequency": 5,
+      "transfer_risk": "A bare 'Huh?/What?' or 'Say again' without a softener sounds rude to strangers; the softening ને has no direct equivalent and gets dropped"
+    },
+    {
+      "id": "slow_down_reduplication",
+      "level": 0,
+      "l1_forms": [
+        "ધીમે ધીમે બોલો",
+        "જરા ધીમે",
+        "થોડું ધીમે બોલો ને"
+      ],
+      "job": "Asks the speaker to slow down",
+      "frequency": 4,
+      "transfer_risk": "Reduplication is carried over: 'Slowly slowly speak'; જરા becomes a stray 'little'"
+    },
+    {
+      "id": "learning_ability_aavadvu",
+      "level": 0,
+      "l1_forms": [
+        "હું શીખું છું",
+        "હજુ શીખું છું",
+        "મને થોડું થોડું આવડે છે",
+        "મને નથી આવડતું"
+      ],
+      "job": "Explains limited ability in the language",
+      "frequency": 4,
+      "transfer_risk": "The dative આવડવું construction gets copied: 'To me a little comes'; learners also mix up 'know' and 'can'"
+    },
+    {
+      "id": "check_understood_tag",
+      "level": 0,
+      "l1_forms": [
+        "સમજાયું?",
+        "ખબર પડી?",
+        "બરાબર ને?",
+        "સાચું ને?"
+      ],
+      "job": "Checks that the listener understood or agrees",
+      "frequency": 4,
+      "transfer_risk": "A bare 'Understood?' sounds curt or teacherly; 'right na?' tags get attached to everything"
+    },
+    {
+      "id": "word_search_filler",
+      "level": 0,
+      "l1_forms": [
+        "શું કહેવાય...",
+        "એ શું કહેવાય",
+        "એટલે કે",
+        "મતલબ"
+      ],
+      "job": "Holds the floor while searching for a word",
+      "frequency": 5,
+      "transfer_risk": "Literal 'What is it called...' mid-sentence, or 'meaning' used as a filler"
+    },
+    {
+      "id": "what_does_it_mean",
+      "level": 0,
+      "l1_forms": [
+        "એટલે શું?",
+        "આનો મતલબ શું?",
+        "આને શું કહેવાય?"
+      ],
+      "job": "Asks for the meaning or the name of something",
+      "frequency": 4,
+      "transfer_risk": "Word order gets copied: 'This meaning what?', 'What means?'"
+    },
+    {
+      "id": "hold_on",
+      "level": 0,
+      "l1_forms": [
+        "એક મિનિટ",
+        "ઊભા રહો",
+        "જરા"
+      ],
+      "job": "Asks for a moment or pauses the exchange",
+      "frequency": 4,
+      "transfer_risk": "'Stand' is used for 'wait' when translating ઊભા રહો literally"
+    },
+    {
+      "id": "backchannel_ha_hm",
+      "level": 0,
+      "l1_forms": [
+        "હા",
+        "હં",
+        "હા હા",
+        "ઓકે",
+        "અચ્છા"
+      ],
+      "job": "Shows the speaker is following",
+      "frequency": 5,
+      "transfer_risk": "Doubled 'yes yes' can sound impatient; the Hindi-English 'achha' leaks in"
+    },
+    {
+      "id": "joie_che_want",
+      "level": 1,
+      "l1_forms": [
+        "મારે ... જોઈએ છે",
+        "મને ... જોઈએ",
+        "જોઈએ છે"
+      ],
+      "job": "State a want/need with the experiencer in dative ('to me ... is needed')",
+      "frequency": 5,
+      "transfer_risk": "Learner builds 'To me water is wanted' / 'Me water need' instead of a subject-verb 'I want water'; the dative experiencer flips who is the grammatical subject."
+    },
+    {
+      "id": "kya_che_where",
+      "level": 1,
+      "l1_forms": [
+        "... ક્યાં છે?",
+        "ક્યાં?",
+        "... ક્યાં મળશે?"
+      ],
+      "job": "Ask where something is, with the question word sitting just before the verb at the end",
+      "frequency": 5,
+      "transfer_risk": "Question word stays in final position ('Toilet where is?') instead of being fronted; 'ક્યાં મળશે' (where will it be got) gets calqued as 'Where will I get it?' when 'Where can I buy/find it?' is wanted."
+    },
+    {
+      "id": "ketla_nu_price",
+      "level": 1,
+      "l1_forms": [
+        "કેટલાનું છે?",
+        "કેટલા થયા?",
+        "આ કેટલાનું?",
+        "શું ભાવ છે?"
+      ],
+      "job": "Ask what something costs, often by the past 'how much did it become' at the till",
+      "frequency": 5,
+      "transfer_risk": "Says 'How much it is?' or 'How many became?' and omits the noun/verb the target needs; the genitive -નું and the perfective 'થયા' have no direct equivalent, so learners produce word-for-word calques."
+    },
+    {
+      "id": "shakay_permission",
+      "level": 1,
+      "l1_forms": [
+        "... શકું?",
+        "... કરી શકું?",
+        "ચાલશે?",
+        "બેસું?"
+      ],
+      "job": "Ask permission, often with a bare subjunctive verb with question intonation ('Shall I sit?')",
+      "frequency": 5,
+      "transfer_risk": "Drops the modal and subject inversion ('I sit?') or uses 'Will it do?' (ચાલશે) where 'Is it OK if…' / 'Can I…' is expected."
+    },
+    {
+      "id": "shu_thai_che",
+      "level": 1,
+      "l1_forms": [
+        "શું થાય છે?",
+        "શું થયું?",
+        "શું ચાલે છે?",
+        "શું છે?"
+      ],
+      "job": "Ask what's going on / what happened",
+      "frequency": 4,
+      "transfer_risk": "Calques 'What is happening?' with the wrong tense (habitual 'થાય છે' becomes 'What happens?'), and 'શું ચાલે છે' becomes 'What is walking?'-style literalisms."
+    },
+    {
+      "id": "intonation_only_question",
+      "level": 1,
+      "l1_forms": [
+        "... છે?",
+        "... મળશે?",
+        "તમારી પાસે ... છે?"
+      ],
+      "job": "Make a yes/no question with rising intonation alone, no auxiliary or inversion",
+      "frequency": 5,
+      "transfer_risk": "Learner produces 'You have water?' / 'Shop is open?' in languages that need do-support or inversion; possession via 'પાસે' (near you) yields 'Near you is water?'"
+    },
+    {
+      "id": "jara_softener",
+      "level": 1,
+      "l1_forms": [
+        "જરા",
+        "જરાક",
+        "થોડું",
+        "ને"
+      ],
+      "job": "Soften a request ('just a little') instead of using a please-word",
+      "frequency": 5,
+      "transfer_risk": "Request comes out as 'Give a little water' with no 'please', which sounds abrupt; or 'a little' is overused and sounds odd or literal."
+    },
+    {
+      "id": "imperative_aapo",
+      "level": 1,
+      "l1_forms": [
+        "આપો",
+        "આપજો",
+        "આપશો?",
+        "દો"
+      ],
+      "job": "Ask for something with a polite plural imperative or future-request form",
+      "frequency": 5,
+      "transfer_risk": "The polite form is built into the verb ending, so a bare target imperative ('Give me…') feels polite to the learner but sounds rude; the future 'આપશો?' gets calqued as 'Will you give?'"
+    },
+    {
+      "id": "bhai_ben_address",
+      "level": 1,
+      "l1_forms": [
+        "ભાઈ",
+        "બેન",
+        "કાકા",
+        "માસી",
+        "સાહેબ"
+      ],
+      "job": "Open or close a request by addressing a stranger with a kin term",
+      "frequency": 4,
+      "transfer_risk": "Calling shopkeepers 'brother/sister/uncle' sounds overfamiliar or strange; the learner has no neutral 'Excuse me' habit to replace it."
+    },
+    {
+      "id": "pro_drop_subject",
+      "level": 1,
+      "l1_forms": [
+        "જાઉં છું",
+        "નથી ખબર",
+        "ખબર નથી",
+        "નથી જોઈતું"
+      ],
+      "job": "Drop the subject and lean on verb agreement or context",
+      "frequency": 4,
+      "transfer_risk": "Gives subjectless 'Not know', 'Going' or 'Don't want' in languages that require an overt subject; 'ખબર નથી' gets calqued as 'News isn't'."
+    },
+    {
+      "id": "che_ne_tag",
+      "level": 1,
+      "l1_forms": [
+        "છે ને?",
+        "ને?",
+        "હેં?",
+        "બરાબર?"
+      ],
+      "job": "Seek confirmation or soften with a sentence-final tag",
+      "frequency": 4,
+      "transfer_risk": "One invariant 'no?' or 'right?' gets tacked onto everything instead of the target's agreeing tags ('isn't it / don't you'), or 'હેં?' is carried over as a blunt 'Huh?'"
+    },
+    {
+      "id": "agreement_haa_barabar",
+      "level": 2,
+      "l1_forms": [
+        "હા",
+        "હા હા",
+        "બરાબર",
+        "બરાબર છે",
+        "સાચી વાત",
+        "સાચું"
+      ],
+      "job": "Signal agreement and keep the speaker going",
+      "frequency": 5,
+      "transfer_risk": "Gujarati speakers lean on one-word 'barabar' and may calque 'exactly/correct' for every case, which sounds stiff or evaluative where a target-language speaker would say 'yeah, true' or 'right'."
+    },
+    {
+      "id": "tag_ne",
+      "level": 2,
+      "l1_forms": [
+        "ને",
+        "હેં ને",
+        "છે ને",
+        "નહીં?"
+      ],
+      "job": "Tag a remark to invite the listener to confirm",
+      "frequency": 5,
+      "transfer_risk": "The sentence-final 'ne' gets carried over as a constant tag (e.g. 'na?' or 'no?'), and the speaker overuses it or fails to switch to the target's variable tag questions."
+    },
+    {
+      "id": "emphatic_to",
+      "level": 2,
+      "l1_forms": [
+        "તો",
+        "એ તો",
+        "હું તો"
+      ],
+      "job": "Mark contrast or topic when adding one's own view",
+      "frequency": 5,
+      "transfer_risk": "There is no single equivalent, so it gets dropped (losing the contrast) or literally rendered as 'then/so' in the wrong place."
+    },
+    {
+      "id": "reaction_arey_achha",
+      "level": 2,
+      "l1_forms": [
+        "અરે!",
+        "અચ્છા",
+        "એમ?",
+        "એમ કે?",
+        "ઓહો",
+        "અરે વાહ"
+      ],
+      "job": "React with surprise, interest or news-receipt",
+      "frequency": 5,
+      "transfer_risk": "Importing 'acchha' or 'arey' unchanged, or using a flat 'ok' that sounds disengaged instead of a target reaction like 'oh really?'."
+    },
+    {
+      "id": "adding_bhi_pan",
+      "level": 2,
+      "l1_forms": [
+        "પણ",
+        "મને પણ",
+        "હું પણ",
+        "એ પણ ખરું"
+      ],
+      "job": "Add oneself or one's thought to what was said ('me too', 'that too')",
+      "frequency": 4,
+      "transfer_risk": "The fact that 'pan' means both 'also' and 'but' causes confusion between 'too' and 'but', and word order goes wrong ('me also like')."
+    },
+    {
+      "id": "inviting_tame_shu_kaho",
+      "level": 2,
+      "l1_forms": [
+        "તમે શું કહો છો?",
+        "તને શું લાગે છે?",
+        "બોલો",
+        "કેમ?"
+      ],
+      "job": "Pass the turn and invite a reply",
+      "frequency": 4,
+      "transfer_risk": "The bare imperative 'bolo' gets carried over as 'Speak!' or 'Tell!', which sounds abrupt, and the tu/tame distinction is mis-mapped onto the target's formality system."
+    },
+    {
+      "id": "softener_jara_kharu",
+      "level": 2,
+      "l1_forms": [
+        "જરા",
+        "ખરું",
+        "ખરેખર",
+        "એવું લાગે છે"
+      ],
+      "job": "Soften or hedge an added opinion",
+      "frequency": 3,
+      "transfer_risk": "Literal 'a little' gets inserted everywhere, or 'kharu' is rendered as 'truly', which makes hedges sound like strong assertions."
+    },
+    {
+      "id": "echo_repeat_agreement",
+      "level": 2,
+      "l1_forms": [
+        "હોય હોય",
+        "એ જ તો",
+        "એ જ ને",
+        "હા એ જ"
+      ],
+      "job": "Echo or repeat to show strong alignment",
+      "frequency": 4,
+      "transfer_risk": "Calquing 'that only!' or 'that same!' sounds odd, and reduplication habits don't map onto the target's 'exactly!' or 'that's it!'."
+    },
+    {
+      "id": "disagree_softly_pan",
+      "level": 2,
+      "l1_forms": [
+        "હા, પણ…",
+        "એ તો ખરું, પણ",
+        "એવું નથી"
+      ],
+      "job": "Partially agree, then add a contrasting thought",
+      "frequency": 4,
+      "transfer_risk": "Carrying over 'yes but' with no softening sounds blunt, and 'evu nathi' as 'it is not like that' can come across as flat contradiction."
+    },
+    {
+      "id": "filler_etle_ke",
+      "level": 2,
+      "l1_forms": [
+        "એટલે",
+        "એટલે કે",
+        "શું કે",
+        "મતલબ"
+      ],
+      "job": "Hold the floor while building the added thought",
+      "frequency": 5,
+      "transfer_risk": "Using 'etle' as a filler leaks into the target as 'means…' or 'so…' at every clause start, and the speaker lacks native fillers like 'well' or 'I mean'."
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "મને ખબર નથી.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "મને સમજાયું નહીં.",
+      "en": "I didn't understand."
+    },
+    {
+      "level": 0,
+      "l1": "ફરીથી બોલો ને.",
+      "en": "Could you say that again?"
+    },
+    {
+      "level": 0,
+      "l1": "ધીમે ધીમે બોલો ને.",
+      "en": "Please speak slowly."
+    },
+    {
+      "level": 0,
+      "l1": "હું હજુ શીખું છું.",
+      "en": "I'm still learning."
+    },
+    {
+      "level": 0,
+      "l1": "મને થોડું થોડું આવડે છે.",
+      "en": "I know a little."
+    },
+    {
+      "level": 0,
+      "l1": "એટલે શું?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "આને શું કહેવાય?",
+      "en": "What's this called?"
+    },
+    {
+      "level": 0,
+      "l1": "તમને સમજાયું?",
+      "en": "Did you understand me?"
+    },
+    {
+      "level": 0,
+      "l1": "એક મિનિટ.",
+      "en": "One moment."
+    },
+    {
+      "level": 0,
+      "l1": "હા, સમજાયું.",
+      "en": "Yes, I understand."
+    },
+    {
+      "level": 1,
+      "l1": "મારે પાણી જોઈએ છે.",
+      "en": "I want some water."
+    },
+    {
+      "level": 1,
+      "l1": "ટોઇલેટ ક્યાં છે?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "આ કેટલાનું છે?",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "હું અહીં બેસી શકું?",
+      "en": "Can I sit here?"
+    },
+    {
+      "level": 1,
+      "l1": "શું થયું?",
+      "en": "What happened?"
+    },
+    {
+      "level": 1,
+      "l1": "શું ચાલે છે?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "આ શું છે?",
+      "en": "What is this?"
+    },
+    {
+      "level": 1,
+      "l1": "મને ભૂખ લાગી છે.",
+      "en": "I'm hungry."
+    },
+    {
+      "level": 1,
+      "l1": "મારે જવું છે.",
+      "en": "I have to go."
+    },
+    {
+      "level": 1,
+      "l1": "આ ચાલશે?",
+      "en": "Is this okay?"
+    },
+    {
+      "level": 1,
+      "l1": "મને આપો ને.",
+      "en": "Could you give it to me?"
+    },
+    {
+      "level": 1,
+      "l1": "ક્યારે?",
+      "en": "When?"
+    },
+    {
+      "level": 2,
+      "l1": "હા, સાચી વાત.",
+      "en": "Yes, that's true."
+    },
+    {
+      "level": 2,
+      "l1": "મને પણ.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "અરે વાહ!",
+      "en": "Oh, wow!"
+    },
+    {
+      "level": 2,
+      "l1": "ખરેખર?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "એવું નથી.",
+      "en": "It's not like that."
+    },
+    {
+      "level": 2,
+      "l1": "તમને શું લાગે છે?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "અને તમારું?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "મને લાગે છે કે...",
+      "en": "I think that..."
+    },
+    {
+      "level": 2,
+      "l1": "બરાબર.",
+      "en": "Right."
+    },
+    {
+      "level": 2,
+      "l1": "મને ગમ્યું.",
+      "en": "I liked it."
+    },
+    {
+      "level": 2,
+      "l1": "મજા આવી.",
+      "en": "That was fun."
+    },
+    {
+      "level": 2,
+      "l1": "સારું છે, ને?",
+      "en": "It's nice, isn't it?"
+    }
+  ],
+  "known_side": {
+    "script": "other",
+    "freeGlue": [
+      "છે",
+      "છું",
+      "છો",
+      "હતું",
+      "અને",
+      "પણ",
+      "કે",
+      "તો",
+      "જ",
+      "ને",
+      "નો",
+      "ની",
+      "નું",
+      "ના",
+      "માં",
+      "થી",
+      "પર",
+      "માટે",
+      "સાથે",
+      "આ",
+      "એ",
+      "હું",
+      "તમે",
+      "મને",
+      "તમને",
+      "મારે",
+      "શું",
+      "હા"
+    ],
+    "negationWords": [
+      "નથી",
+      "નહીં",
+      "નહિ",
+      "ના",
+      "ન",
+      "નહોતું"
+    ],
+    "npiTokens": [
+      "કશું",
+      "જરાય",
+      "ક્યારેય",
+      "હજી સુધી",
+      "કોઈ પણ"
+    ],
+    "glossRules": {
+      "one_form_one_gloss": "Each target chunk always gets exactly one fixed Gujarati gloss; never vary the wording between prompts",
+      "polite_tame": "Address the listener with તમે and plural verb forms by default; use તું only when the target form is explicitly informal",
+      "dative_experiencer": "Gloss feel/know/like/want chunks with the natural dative form (મને ગમે છે, મારે જોઈએ છે) rather than forcing a nominative subject",
+      "natural_sov": "Write glosses in natural Gujarati SOV order; never mirror the target's word order",
+      "gender_default": "Where Gujarati past or participle forms mark gender, pick one form and keep it consistent for each chunk",
+      "softener_mapping": "Add ને or જરા only when the target chunk itself carries a softener or politeness marker",
+      "no_reduplication_unless_target": "Use ધીમે ધીમે or થોડું થોડું only if that exact gloss is fixed for the target form",
+      "loanwords_ok": "Use everyday English loans Gujarati speakers really say (ટોઇલેટ, ઓકે, મિનિટ) when they are the natural first thought",
+      "tags_explicit": "Gloss target question tags as ને? or બરાબર ને? consistently, and don't add tags the target lacks",
+      "want_vs_must": "Disambiguate the મારે ... છે construction: use જોઈએ છે / ઇચ્છા છે for want and જ પડશે / પડે છે for must"
+    }
+  },
+  "version": "8b533724ca78",
+  "generated": {
+    "stage_key": "0adb823c7074311299ff6e97efb74378adeeda0570b680c44ea8f80974c45bb2+d4258441688882c5f6df5131ab0ba82b32265f1acf9751dbfd7c910064ad3039+2432cde3da1986a736e2c00274398b684f9917eacad5da428d37037ecd1fd197",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

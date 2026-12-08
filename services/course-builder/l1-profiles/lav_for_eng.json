@@ -1,0 +1,509 @@
+{
+  "course_code": "lav_for_eng",
+  "target_lang": "lav",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Es nezinu.",
+        "Nezinu.",
+        "Nav ne jausmas."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Es nezinu.",
+      "why": "The ne- prefix on zinu is one fixed chunk, and 'nezinu' alone sounds natural, like 'dunno'."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Atvainojiet?",
+        "Es nesaprotu.",
+        "Ko?"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Atvainojiet, es nesaprotu.",
+      "why": "Two fixed chunks cover every breakdown, and 'Atvainojiet?' alone works like 'pardon?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Vēlreiz, lūdzu.",
+        "Lūdzu, atkārtojiet!",
+        "Vai jūs varētu atkārtot?"
+      ],
+      "example_known": "One more time, please.",
+      "example_target": "Vēlreiz, lūdzu.",
+      "why": "'Vēlreiz' (again) plus 'lūdzu' needs no verb conjugation and is perfectly polite."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Lēnāk, lūdzu.",
+        "Vai jūs varētu runāt lēnāk?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Lēnāk, lūdzu.",
+      "why": "A bare comparative plus lūdzu mirrors the English exactly."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Es mācos latviešu valodu.",
+        "Es runāju tikai mazliet latviski.",
+        "Mana latviešu valoda nav laba."
+      ],
+      "example_known": "I'm still learning Latvian.",
+      "example_target": "Es vēl mācos latviešu valodu.",
+      "why": "Fixed chunks; 'latviski' (in Latvian) avoids having to decline 'valoda'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Kā latviski ir …?",
+        "Kā saka …?",
+        "Kā to sauc?"
+      ],
+      "example_known": "How do you say 'spoon' in Latvian?",
+      "example_target": "Kā latviski ir 'spoon'?",
+      "why": "'Kā latviski ir X?' takes any English word unchanged, so there is no case ending to choose."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "…, vai ne?",
+        "Vai saprotat?",
+        "Vai tas ir pareizi?"
+      ],
+      "example_known": "Is that right?",
+      "example_target": "Vai tas ir pareizi?",
+      "why": "'Vai' plus statement order makes any check, and 'vai ne?' tags anything."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "nu",
+        "ē…",
+        "tā…",
+        "labi"
+      ],
+      "example_known": "Well, um…",
+      "example_target": "Nu, ē…",
+      "why": "'Nu' is the all-purpose Latvian 'well/so', and 'ē' replaces 'um'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Ko tas nozīmē?",
+        "Kas tas ir?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Ko tas nozīmē?",
+      "why": "One invariant chunk that can follow any heard word."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Es gribētu …, lūdzu.",
+        "Lūdzu, …",
+        "Vai var dabūt …?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Es gribētu kafiju, lūdzu.",
+      "why": "The conditional 'gribētu' is a fixed polite chunk; only the -u object ending changes."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Kur ir …?",
+        "Vai tuvumā ir …?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Kur ir stacija?",
+      "why": "'Kur ir' plus a dictionary-form noun needs no case change."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Cik tas maksā?",
+        "Cik?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Cik tas maksā?",
+      "why": "One invariant chunk, and 'Cik?' alone works at a counter."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Vai drīkst …?",
+        "Vai es drīkstu …?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Vai drīkst šeit apsēsties?",
+      "why": "Impersonal 'Vai drīkst' plus an infinitive avoids conjugating."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Kas notiek?",
+        "Kas jauns?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Kas notiek?",
+      "why": "Fixed chunks; 'Kas jauns?' is the casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "lūdzu",
+        "paldies",
+        "liels paldies",
+        "nav par ko"
+      ],
+      "example_known": "Thanks a lot! — No worries.",
+      "example_target": "Liels paldies! — Nav par ko.",
+      "why": "'Lūdzu' also means 'here you are' and 'you're welcome', so one word does several jobs."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Man vajag …",
+        "Man jā…"
+      ],
+      "example_known": "I need a taxi. I have to go.",
+      "example_target": "Man vajag taksi. Man jāiet.",
+      "why": "Latvian puts the person in the dative ('to me is needed'), so the chunk 'man vajag' / 'man jā-' must be learnt whole."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Cikos …?",
+        "Kad …?",
+        "Cik ilgi …?"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "Cikos tas sākas?",
+      "why": "'Cikos' (at what hour) is a single word replacing 'what time'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "jā",
+        "tieši tā",
+        "protams",
+        "noteikti"
+      ],
+      "example_known": "Yes, exactly.",
+      "example_target": "Jā, tieši tā.",
+      "why": "These are invariant words with one form each."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "mhm",
+        "jā",
+        "skaidrs",
+        "tiešām?",
+        "saprotu"
+      ],
+      "example_known": "Uh-huh, I see.",
+      "example_target": "Mhm, skaidrs.",
+      "why": "'Skaidrs' (clear) is the everyday Latvian 'I see/right'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Oho!",
+        "Ak vai!",
+        "Forši!",
+        "Lieliski!",
+        "Tiešām?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Oho, lieliski!",
+      "why": "Adverb forms (-i) need no agreement with anything."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, vai ne?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Auksti, vai ne?",
+      "why": "One invariant tag replaces all English auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Es domāju, ka …",
+        "Manuprāt, …"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Es domāju, ka tas ir labi.",
+      "why": "'Es domāju, ka' is a fixed opener followed by a normal sentence."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Es arī.",
+        "Man arī.",
+        "Es arī ne."
+      ],
+      "example_known": "Me too.",
+      "example_target": "Es arī.",
+      "why": "There are no auxiliaries; just echo the pronoun ('Man arī' after 'man patīk')."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "mazliet",
+        "nedaudz",
+        "varbūt",
+        "tikai",
+        "diezgan"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Tas ir mazliet dārgs.",
+      "why": "These are invariant adverbs dropped before the word, as in English."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Un tu?",
+        "Un jūs?",
+        "Ko tu domā?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "Un tu?",
+      "why": "'Un' plus a pronoun is the shortest possible turn-pass."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Nu, ne gluži…",
+        "Nezinu gan…",
+        "Varbūt, bet …"
+      ],
+      "example_known": "Not really…",
+      "example_target": "Nu, ne gluži…",
+      "why": "'Ne gluži' (not quite) plus 'nu' softens exactly like the English."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "nu",
+        "tātad",
+        "starp citu",
+        "patiesībā",
+        "vispār"
+      ],
+      "example_known": "By the way, where's Anna?",
+      "example_target": "Starp citu, kur ir Anna?",
+      "why": "These are invariant sentence-openers placed at the front, as in English."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "case_endings",
+      "label": "Nouns change endings by case",
+      "weight": 5,
+      "cue": "[āēī](\\s|$|[.,?!])|[a-zāčēģīķļņšūž]+(u|as|am|ai)(\\s|$|[.,?!])",
+      "example": "Es dzīvoju Rīgā, bet mīlu Rīgu.",
+      "why": "English has no noun cases, so Rīga/Rīgā/Rīgu look like different words."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "'To me' constructions",
+      "weight": 4,
+      "cue": "\\b(man|tev|viņam|viņai|mums|jums) (patīk|vajag|ir|nav|jā)",
+      "example": "Man patīk kafija.",
+      "why": "Liking, needing and having put the person in the dative, so learners say *es patīku."
+    },
+    {
+      "id": "debitive",
+      "label": "jā- 'must' prefix",
+      "weight": 4,
+      "cue": "(^|\\s)jā[a-zāčēģīķļņšūž]{2,}",
+      "example": "Man jāiet.",
+      "why": "Obligation is a verb prefix with a dative subject, unlike English 'I have to'."
+    },
+    {
+      "id": "have_as_be",
+      "label": "Possession via 'is to me'",
+      "weight": 4,
+      "cue": "\\b(man|tev|mums|jums) (ir|nav)\\b",
+      "example": "Man ir brālis.",
+      "why": "There is no verb 'have'; learners look for one and produce *es ir."
+    },
+    {
+      "id": "genitive_of_negation",
+      "label": "nav + genitive",
+      "weight": 3,
+      "cue": "\\bnav [a-zāčēģīķļņšūž]+(as|es|a)\\b",
+      "example": "Man nav laika.",
+      "why": "Negated existence switches the noun to genitive, which English never marks."
+    },
+    {
+      "id": "no_articles",
+      "label": "No a/the",
+      "weight": 2,
+      "cue": "(^|\\s)(tas|tā|šis|šī)(\\s|$)",
+      "example": "Kur ir stacija?",
+      "why": "Learners hunt for articles or misuse demonstratives as 'the'."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Subject dropped, person in ending",
+      "weight": 3,
+      "cue": "\\b(esmu|esi|esam|esat|runāju|zinu|saprotu)\\b",
+      "example": "Runāju mazliet latviski.",
+      "why": "Only the verb ending shows who acts, and English speakers miss it."
+    },
+    {
+      "id": "tu_jus",
+      "label": "Formal jūs vs informal tu",
+      "weight": 2,
+      "cue": "\\b(jūs|jums|jūsu|tu|tev)\\b",
+      "example": "Vai jūs runājat angliski?",
+      "why": "English 'you' doesn't split by politeness or number."
+    },
+    {
+      "id": "reflexive_verbs",
+      "label": "Reflexive -ties/-os endings",
+      "weight": 3,
+      "cue": "(ties|ies|os|ās)(\\s|$|[.,?!])",
+      "example": "Es mācos.",
+      "why": "'Learn' and 'start' are reflexive in Latvian, so learners drop the ending."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "Adjective gender agreement",
+      "weight": 3,
+      "cue": "\\b[a-zāčēģīķļņšūž]+(s|a) [a-zāčēģīķļņšūž]+(s|a)\\b",
+      "example": "laba diena / labs vakars",
+      "why": "Adjectives agree with noun gender, which English never marks."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "vowel_length",
+      "label": "Long vs short vowels",
+      "weight": 4,
+      "cue": "[āēīū]",
+      "example": "kazas / kazās",
+      "why": "Length changes meaning and grammar, but English length is not phonemic."
+    },
+    {
+      "id": "palatal_consonants",
+      "label": "ķ ģ ļ ņ",
+      "weight": 4,
+      "cue": "[ķģļņ]",
+      "example": "ķirsis, ģimene, ļoti, ņemt",
+      "why": "English has no palatal stops or ly/ny sounds, so learners say plain k/g/l/n."
+    },
+    {
+      "id": "initial_stress",
+      "label": "Fixed first-syllable stress",
+      "weight": 3,
+      "cue": "[aeiouāēīū][^aeiouāēīū\\s]+[aeiouāēīū]",
+      "example": "paldies (PAL-dies)",
+      "why": "English speakers stress loanwords and long words in the middle or at the end."
+    },
+    {
+      "id": "unreduced_endings",
+      "label": "Full unstressed vowels",
+      "weight": 3,
+      "cue": "[aeiu](\\s|$|[.,?!])",
+      "example": "liela māja",
+      "why": "English reduces unstressed vowels to schwa, which erases the case endings."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Tapped/trilled r",
+      "weight": 3,
+      "cue": "r",
+      "example": "Rīga, brokastis",
+      "why": "The English approximant r sounds foreign and blurs clusters."
+    },
+    {
+      "id": "o_diphthong",
+      "label": "o as [uo]",
+      "weight": 2,
+      "cue": "o",
+      "example": "ozols, Kā iet? — Labi, ko?",
+      "why": "Native-word 'o' is a diphthong, which spelling hides from English readers."
+    },
+    {
+      "id": "ie_diphthong",
+      "label": "ie as one gliding vowel",
+      "weight": 2,
+      "cue": "ie",
+      "example": "diena, paldies",
+      "why": "English readers split it or read it as 'ee'."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Heavy clusters",
+      "weight": 3,
+      "cue": "[bcčdfgģhjkķlļmnņprsštvzž]{3,}",
+      "example": "zvaigzne, pēkšņi",
+      "why": "Unfamiliar clusters that include palatals invite added vowels."
+    },
+    {
+      "id": "affricates_dz",
+      "label": "dz / dž",
+      "weight": 2,
+      "cue": "dz|dž",
+      "example": "dzīve, dziesma",
+      "why": "Word-initial dz doesn't exist in English."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p t k",
+      "weight": 1,
+      "cue": "(^|\\s)[ptk]",
+      "example": "tas, kur",
+      "why": "English aspiration makes these sound heavy, though they stay understandable."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)ne[a-zāčēģīķļņšūž]{2,}|\\bnav\\b",
+      "note": "ne- attaches to the verb and 'is not' is 'nav', with no do-support; nav + genitive adds a twist."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "(^|\\s)vai(\\s|$)",
+      "note": "Initial 'vai' plus unchanged statement order, which is easier than English inversion."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(ir|esmu|esi|esam|esat|nav)\\b",
+      "note": "'ir' is invariant for 3rd person, but 'esmu/esi' must be learnt and the subject can drop."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(biju|biji|bija|bijām|bijāt|gāju|gāja)\\b|[a-zāčēģīķļņšūž]+(ju|ji|ja)(\\s|$|[.,?!])",
+      "note": "Person endings plus irregular stems (būt→biju, iet→gāju) with no 'did' or '-ed' shortcut."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(ir|nav)\\b",
+      "note": "There is no 'there'; place comes first + ir, and negation needs nav + genitive."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "[āēī](\\s|$|[.,?!])|(os|ās|ūs)(\\s|$|[.,?!])",
+      "note": "'In' is a case ending (Rīgā, mājās) rather than a preposition, so English speakers reach for a missing word."
+    }
+  },
+  "version": "789d49a74820",
+  "generated": {
+    "stage_key": "4ce4cbec782f17e1f07df9929a3e3f8037012a57dc79189547499e73685cc9ae",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

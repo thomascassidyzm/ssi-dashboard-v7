@@ -1,0 +1,598 @@
+{
+  "course_code": "eng_for_por",
+  "target_lang": "eng",
+  "known_lang": "por",
+  "known_profile_version": "15e3803cf651",
+  "pragmatic_map": [
+    {
+      "id": "nao_sei",
+      "target_forms": [
+        "I don't know.",
+        "No idea.",
+        "I'm not sure."
+      ],
+      "example_known": "Sei lá, não faço ideia.",
+      "example_target": "I don't know. No idea.",
+      "why": "'I don't know' is one fixed chunk, so the learner can say it before they have learnt do-support."
+    },
+    {
+      "id": "como_repeat",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Can you say that again?"
+      ],
+      "example_known": "Desculpa? Pode repetir?",
+      "example_target": "Sorry? Can you say that again?",
+      "why": "'Sorry?' with a rising tone does the job of 'como?/hã?'. A bare 'What?' can sound rude."
+    },
+    {
+      "id": "nao_entendi",
+      "target_forms": [
+        "I don't understand.",
+        "I didn't get that."
+      ],
+      "example_known": "Não entendi.",
+      "example_target": "I didn't get that.",
+      "why": "Portuguese uses the past here. English uses either 'don't understand' or 'didn't get that', each as a fixed chunk."
+    },
+    {
+      "id": "mais_devagar",
+      "target_forms": [
+        "Slower, please.",
+        "Can you speak more slowly?"
+      ],
+      "example_known": "Pode falar mais devagar, por favor?",
+      "example_target": "Can you speak more slowly, please?",
+      "why": "'Slower, please' maps directly onto 'mais devagar, por favor' and needs no grammar."
+    },
+    {
+      "id": "estou_aprendendo",
+      "target_forms": [
+        "I'm learning English.",
+        "My English isn't very good.",
+        "I only speak a little English."
+      ],
+      "example_known": "Ainda estou aprendendo, meu inglês é fraco.",
+      "example_target": "I'm still learning, my English isn't very good.",
+      "why": "'I'm learning' matches 'estou aprendendo' word for word. Say 'not very good' instead of 'weak'."
+    },
+    {
+      "id": "como_se_diz",
+      "target_forms": [
+        "How do you say ...?",
+        "What does ... mean?"
+      ],
+      "example_known": "Como é que se diz 'garfo'?",
+      "example_target": "How do you say 'garfo'?",
+      "why": "English has no 'se' here and uses a generic 'you'. Teach 'How do you say' as one block."
+    },
+    {
+      "id": "entendeu_check",
+      "target_forms": [
+        "OK?",
+        "Right?",
+        "You know?",
+        "Does that make sense?"
+      ],
+      "example_known": "Entendeu? Tá?",
+      "example_target": "Does that make sense? OK?",
+      "why": "'OK?' and 'right?' do the job of 'tá?/certo?'. 'Understand?' alone sounds bossy."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "um",
+        "uh",
+        "well",
+        "so",
+        "like",
+        "let me think"
+      ],
+      "example_known": "É... tipo... então...",
+      "example_target": "Um... well... so...",
+      "why": "'Well' and 'so' replace 'é/então'. 'Like' works as 'tipo' for informal speech."
+    },
+    {
+      "id": "self_repair",
+      "target_forms": [
+        "I mean",
+        "sorry,",
+        "no, wait",
+        "actually"
+      ],
+      "example_known": "Terça, quer dizer, quarta.",
+      "example_target": "Tuesday, I mean, Wednesday.",
+      "why": "'I mean' is a direct match for 'quer dizer'. Note that 'actually' corrects; it does not mean 'atualmente'."
+    },
+    {
+      "id": "cognate_guess",
+      "target_forms": [
+        "It's like ...",
+        "It's similar to ...",
+        "It's a kind of ..."
+      ],
+      "example_known": "É tipo um... é parecido com um ônibus.",
+      "example_target": "It's like a... it's similar to a bus.",
+      "why": "'It's like' carries the 'é tipo' bridge. Many Latinate cognates work if stressed the English way."
+    },
+    {
+      "id": "queria_softened_want",
+      "target_forms": [
+        "I'd like ...",
+        "Could I have ...?"
+      ],
+      "example_known": "Eu queria um café.",
+      "example_target": "I'd like a coffee.",
+      "why": "'I'd like' is the polite chunk. 'I wanted' is a calque that sounds odd, and 'I want' sounds blunt."
+    },
+    {
+      "id": "me_ve_me_da_request",
+      "target_forms": [
+        "Can I have ...?",
+        "Could I get ...?",
+        "... please."
+      ],
+      "example_known": "Me vê um pão de queijo.",
+      "example_target": "Can I have a cheese bread, please?",
+      "why": "English orders are softened questions. 'Give me' sounds rude, so replace the imperative with 'Can I have'."
+    },
+    {
+      "id": "onde_fica_location",
+      "target_forms": [
+        "Where's ...?",
+        "Where is ...?"
+      ],
+      "example_known": "Onde fica o banheiro?",
+      "example_target": "Where's the bathroom?",
+      "why": "'Where's' covers onde fica, onde é and cadê with one form."
+    },
+    {
+      "id": "tem_existential",
+      "target_forms": [
+        "Do you have ...?",
+        "Is there ...?",
+        "There's no ..."
+      ],
+      "example_known": "Tem água?",
+      "example_target": "Do you have water?",
+      "why": "In shops 'Do you have' matches 'tem'. 'Is there' is for existence in a place. 'Have' alone can't be a question."
+    },
+    {
+      "id": "quanto_custa_price",
+      "target_forms": [
+        "How much is it?",
+        "How much is this?",
+        "How much is that altogether?"
+      ],
+      "example_known": "Quanto é?",
+      "example_target": "How much is it?",
+      "why": "'How much is it?' is one chunk and needs no 'cost' with do-support."
+    },
+    {
+      "id": "posso_permission",
+      "target_forms": [
+        "Can I ...?",
+        "Is it OK if I ...?",
+        "Can you ...?"
+      ],
+      "example_known": "Posso sentar aqui?",
+      "example_target": "Can I sit here?",
+      "why": "'Can I' maps neatly onto 'posso' and 'Can you' onto 'pode'. It is a modal, so there is no do-support."
+    },
+    {
+      "id": "subject_drop",
+      "target_forms": [
+        "I want ...",
+        "I need ...",
+        "I'm going ..."
+      ],
+      "example_known": "Preciso de ajuda.",
+      "example_target": "I need help.",
+      "why": "English verbs can't carry the person, so the subject is required. Always start with 'I'."
+    },
+    {
+      "id": "estar_com_states",
+      "target_forms": [
+        "I'm hungry.",
+        "I'm thirsty.",
+        "I'm cold.",
+        "I'm in a hurry."
+      ],
+      "example_known": "Tô com fome.",
+      "example_target": "I'm hungry.",
+      "why": "English uses 'be' plus an adjective, not 'with' plus a noun. Map 'tô com X' to 'I'm X'."
+    },
+    {
+      "id": "preciso_de_need",
+      "target_forms": [
+        "I need ...",
+        "I have to ..."
+      ],
+      "example_known": "Preciso de um táxi. Tenho que ir.",
+      "example_target": "I need a taxi. I have to go.",
+      "why": "English drops the 'de': 'need' takes a direct object. 'Tenho que' maps directly to 'have to'."
+    },
+    {
+      "id": "o_que_ta_acontecendo",
+      "target_forms": [
+        "What's going on?",
+        "What happened?",
+        "What's this?",
+        "What's wrong?"
+      ],
+      "example_known": "O que houve?",
+      "example_target": "What happened?",
+      "why": "Each is a fixed chunk. 'What's going on' matches 'o que tá acontecendo' well."
+    },
+    {
+      "id": "intonation_questions",
+      "target_forms": [
+        "Is it here?",
+        "Do you have ...?",
+        "Can I ...?",
+        "..., right?"
+      ],
+      "example_known": "É aqui?",
+      "example_target": "Is it here?",
+      "why": "English needs inversion or 'do' for questions. When stuck, 'right?' with a rising tone is a safe fallback."
+    },
+    {
+      "id": "por_favor_obrigado",
+      "target_forms": [
+        "please",
+        "thank you",
+        "thanks",
+        "excuse me",
+        "sorry"
+      ],
+      "example_known": "Com licença... obrigado!",
+      "example_target": "Excuse me... thanks!",
+      "why": "These are one-to-one. Use 'excuse me' to get attention and 'sorry' after a bump or mistake."
+    },
+    {
+      "id": "agreeing_with_ne",
+      "target_forms": [
+        "..., right?",
+        "..., isn't it?",
+        "..., don't you think?"
+      ],
+      "example_known": "Tá quente, né?",
+      "example_target": "It's hot, isn't it?",
+      "why": "'Right?' is the invariable tag that matches 'né'. Real tag questions vary, so learn them as chunks."
+    },
+    {
+      "id": "echo_verb_agreement",
+      "target_forms": [
+        "Yes, it is.",
+        "Yes, I do.",
+        "Yeah.",
+        "Sure."
+      ],
+      "example_known": "— É bom? — É.",
+      "example_target": "— Is it good? — Yes, it is.",
+      "why": "English echoes the auxiliary, not the main verb. 'Yeah' is the low-load fallback."
+    },
+    {
+      "id": "strong_agreement_reactions",
+      "target_forms": [
+        "Exactly!",
+        "Totally.",
+        "Of course.",
+        "That's true.",
+        "I know!"
+      ],
+      "example_known": "Pois é! Exatamente!",
+      "example_target": "I know! Exactly!",
+      "why": "'I know!' does the job of 'pois é', and 'exactly' is a cognate."
+    },
+    {
+      "id": "surprise_and_empathy_reactions",
+      "target_forms": [
+        "Wow!",
+        "Really?",
+        "That's great!",
+        "That's a shame.",
+        "Oh no!"
+      ],
+      "example_known": "Sério? Que legal!",
+      "example_target": "Really? That's great!",
+      "why": "'That's + adjective' covers every 'que + adjetivo' reaction."
+    },
+    {
+      "id": "adding_a_thought",
+      "target_forms": [
+        "and also",
+        "plus",
+        "and the worst thing is",
+        "not to mention"
+      ],
+      "example_known": "E também, o pior é que choveu.",
+      "example_target": "And also, the worst thing is it rained.",
+      "why": "'And also' matches 'e também'. 'Plus' is a short, informal 'além disso'."
+    },
+    {
+      "id": "softened_disagreement",
+      "target_forms": [
+        "Yeah, but ...",
+        "It depends.",
+        "I'm not so sure.",
+        "Kind of."
+      ],
+      "example_known": "É, mas... depende.",
+      "example_target": "Yeah, but... it depends.",
+      "why": "These map nearly word for word. 'Kind of' does the job of 'mais ou menos'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "And you?",
+        "What about you?",
+        "What do you think?"
+      ],
+      "example_known": "E você? O que você acha?",
+      "example_target": "What about you? What do you think?",
+      "why": "'And you?' is a direct match. 'What do you think' should be learnt as one chunk."
+    },
+    {
+      "id": "me_too_me_neither",
+      "target_forms": [
+        "Me too.",
+        "Me neither.",
+        "Same."
+      ],
+      "example_known": "— Não gosto. — Nem eu.",
+      "example_target": "— I don't like it. — Me neither.",
+      "why": "'Me too' and 'me neither' avoid the 'so do I / neither do I' inversion."
+    },
+    {
+      "id": "backchannel_listening",
+      "target_forms": [
+        "uh-huh",
+        "mm-hmm",
+        "yeah",
+        "right",
+        "oh, OK"
+      ],
+      "example_known": "Ahã... ah, tá.",
+      "example_target": "Uh-huh... oh, OK.",
+      "why": "The sounds are almost the same. 'Oh, OK' matches 'ah, tá'."
+    },
+    {
+      "id": "intensifying_with_super_muito",
+      "target_forms": [
+        "really",
+        "so",
+        "super",
+        "very"
+      ],
+      "example_known": "Foi super legal, muito bom!",
+      "example_target": "It was so cool, really good!",
+      "why": "'Really' and 'so' sound natural before adjectives. 'Super' works in English too. 'Demais' becomes 'so'."
+    },
+    {
+      "id": "laughing_along_tags",
+      "target_forms": [
+        "haha",
+        "lol",
+        "no worries",
+        "don't worry about it",
+        "oh, come on"
+      ],
+      "example_known": "Imagina, que isso!",
+      "example_target": "No worries, come on!",
+      "why": "'No worries' does the job of 'imagina' as a brush-off of thanks or apology."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "do_support",
+      "label": "Auxiliary do/does/did",
+      "weight": 5,
+      "cue": "\\b(do|does|did|don't|doesn't|didn't)\\b",
+      "example": "Do you like it?",
+      "why": "Portuguese has no empty auxiliary, so learners leave it out or don't understand what it is for."
+    },
+    {
+      "id": "there_is_vs_have",
+      "label": "there is/are for existence",
+      "weight": 4,
+      "cue": "\\bthere (is|are|was|were|'s)\\b",
+      "example": "There's a bank near here.",
+      "why": "Portuguese 'tem' covers both existence and possession, so learners say 'Have a bank here'."
+    },
+    {
+      "id": "false_friends",
+      "label": "False cognates",
+      "weight": 3,
+      "cue": "\\b(actually|pretend|push|assist|parents|eventually|library|exquisite|resume)\\b",
+      "example": "Actually, I'm busy.",
+      "why": "These look like atualmente, pretender, puxar, assistir, parentes, eventualmente and livraria but mean something else."
+    },
+    {
+      "id": "be_adjective_states",
+      "label": "be + adjective for states and age",
+      "weight": 3,
+      "cue": "\\b(i'm|i am|he's|she's) (hungry|thirsty|cold|hot|afraid|right|\\d+)\\b",
+      "example": "I'm thirty.",
+      "why": "Portuguese uses 'ter' or 'estar com' here, so learners produce 'I have thirty years' or 'I have hunger'."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "Phrasal verbs",
+      "weight": 4,
+      "cue": "\\b(get|give|pick|look|turn|find|go|come|put) (up|out|on|off|back|over|in)\\b",
+      "example": "Turn off the light.",
+      "why": "The particle changes the meaning, and Portuguese uses single Latinate verbs instead."
+    },
+    {
+      "id": "present_perfect",
+      "label": "Present perfect",
+      "weight": 3,
+      "cue": "\\b(have|has|'ve) (been|had|done|seen|gone|\\w+ed)\\b",
+      "example": "I've been here for two years.",
+      "why": "Portuguese uses the simple present or simple past for this, so 'have + participle' is misread."
+    },
+    {
+      "id": "dummy_it_subject",
+      "label": "Obligatory subject / dummy it",
+      "weight": 3,
+      "cue": "\\bit('s| is) (raining|cold|hot|late|far|easy)\\b",
+      "example": "It's raining.",
+      "why": "Portuguese drops the subject ('Está chovendo'), so learners say 'Is raining'."
+    },
+    {
+      "id": "adjective_order",
+      "label": "Adjective before noun",
+      "weight": 2,
+      "cue": "\\b(a|the) (big|small|red|new|old|good) \\w+",
+      "example": "a red car",
+      "why": "Portuguese usually puts the adjective after the noun, so learners say 'a car red'."
+    },
+    {
+      "id": "contractions",
+      "label": "Contractions",
+      "weight": 2,
+      "cue": "\\b\\w+'(s|re|ll|d|ve|t)\\b",
+      "example": "I'd like it, but it won't fit.",
+      "why": "Reduced forms like 'won't', 'I'd' and 'can't' are hard to recognise in speech."
+    },
+    {
+      "id": "no_double_negation",
+      "label": "Single negation",
+      "weight": 2,
+      "cue": "\\b(nothing|nobody|never|anything|anybody)\\b",
+      "example": "I don't see anything.",
+      "why": "Portuguese 'não vejo nada' produces 'I don't see nothing'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "th_sounds",
+      "label": "th /θ ð/",
+      "weight": 4,
+      "cue": "th",
+      "example": "I think this is three.",
+      "why": "Portuguese has neither sound, so they come out as t/d/f/s ('I tink dis')."
+    },
+    {
+      "id": "epenthetic_vowel",
+      "label": "Final consonants without added vowel",
+      "weight": 4,
+      "cue": "[bdgkpt]\\b",
+      "example": "big black dog",
+      "why": "Portuguese syllables can't end in stops, so learners add a vowel: 'bigi', 'dogui'."
+    },
+    {
+      "id": "initial_s_cluster",
+      "label": "Initial s + consonant",
+      "weight": 4,
+      "cue": "\\bs[ptkmnlw]",
+      "example": "I study at school.",
+      "why": "Portuguese adds a vowel before these clusters: 'estudy', 'eschool'."
+    },
+    {
+      "id": "r_vs_h",
+      "label": "English r and h",
+      "weight": 3,
+      "cue": "\\b[rh]",
+      "example": "red house",
+      "why": "Brazilian initial r is [h], so 'red' sounds like 'head', and 'h' gets confused with r."
+    },
+    {
+      "id": "short_long_vowels",
+      "label": "Vowel length/quality pairs",
+      "weight": 3,
+      "cue": "(ee|ea|i[^aeiou ])",
+      "example": "ship / sheep, live / leave",
+      "why": "Portuguese has one i-vowel, so pairs like ship/sheep merge."
+    },
+    {
+      "id": "ae_vowel",
+      "label": "/æ/ vs /ɛ/",
+      "weight": 3,
+      "cue": "\\b\\w*a[^aeiouy\\s]\\b",
+      "example": "bad / bed",
+      "why": "Portuguese has no /æ/, so 'bad' and 'bed' merge."
+    },
+    {
+      "id": "ed_endings",
+      "label": "Past -ed endings",
+      "weight": 3,
+      "cue": "\\w+ed\\b",
+      "example": "I walked and played.",
+      "why": "Learners pronounce every '-ed' as a full syllable ('walk-ed') or add a vowel after it."
+    },
+    {
+      "id": "t_d_palatalization",
+      "label": "t/d before i not ch/j",
+      "weight": 3,
+      "cue": "[td]i|[td]y\\b",
+      "example": "city, study, party",
+      "why": "Brazilian t and d before an i-sound become [tʃ dʒ]: 'chity', 'party' as 'pachi'."
+    },
+    {
+      "id": "final_nasal",
+      "label": "Final m/n fully closed",
+      "weight": 2,
+      "cue": "[mn]\\b",
+      "example": "I'm in the room.",
+      "why": "Portuguese nasalises the vowel and drops the consonant closure, so 'room' sounds like 'roo'."
+    },
+    {
+      "id": "schwa_word_stress",
+      "label": "Schwa and cognate stress",
+      "weight": 3,
+      "cue": "(tion|able|ary|ture)\\b",
+      "example": "comfortable, information",
+      "why": "Learners keep the Portuguese stress and full vowels on cognates, so the English rhythm is lost."
+    },
+    {
+      "id": "dark_l",
+      "label": "Final l",
+      "weight": 1,
+      "cue": "l\\b",
+      "example": "I feel well.",
+      "why": "Brazilian final l becomes [w], so 'feel' sounds like 'fiu'. This usually stays intelligible."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\b(don't|doesn't|didn't|do not|does not|did not|isn't|aren't|can't)\\b",
+      "note": "Portuguese puts 'não' before the verb, while English needs do-support. Expect 'I no like'."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|have)\\b",
+      "note": "Portuguese uses intonation only, while English needs inversion or do. Expect 'You have water?'"
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|'m|'s|'re)\\b",
+      "note": "'Be' merges ser and estar, which is easy, but its role in ages and states ('tenho fome') must be learnt."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(\\w+ed|went|had|was|were|did|got|saw)\\b",
+      "note": "Irregular forms, 'did' in questions and negatives, and -ed pronunciation all cause errors. The concept itself maps well."
+    },
+    "existential": {
+      "weight": 4,
+      "cue": "\\bthere (is|are|'s|was|were)\\b",
+      "note": "'Tem' covers both existence and possession, so learners say 'Have a problem'."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\bwhere('s| is| are)\\b",
+      "note": "'Where's' maps easily onto 'onde fica'. The in/on/at choice is the main source of errors."
+    }
+  },
+  "version": "150bc29c274c",
+  "generated": {
+    "stage_key": "41c5697218728818d52771030d92c0c91eeb66f897aadad071b19f1bc68f703e",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

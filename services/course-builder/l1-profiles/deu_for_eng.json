@@ -1,0 +1,534 @@
+{
+  "course_code": "deu_for_eng",
+  "target_lang": "deu",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Ich weiß nicht.",
+        "Keine Ahnung.",
+        "Ich bin nicht sicher."
+      ],
+      "example_known": "I don't know, maybe tomorrow.",
+      "example_target": "Ich weiß nicht, vielleicht morgen.",
+      "why": "Ich weiß nicht is one fixed chunk that maps directly to 'I don't know'; Keine Ahnung = 'no idea'."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Wie bitte?",
+        "Ich verstehe nicht.",
+        "Das habe ich nicht verstanden."
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Wie bitte? Ich verstehe nicht.",
+      "why": "Wie bitte? is the all-purpose polite 'pardon?'; a bare Was? sounds blunt."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Noch einmal, bitte.",
+        "Können Sie das wiederholen?",
+        "Nochmal?"
+      ],
+      "example_known": "Could you say that again, please?",
+      "example_target": "Können Sie das bitte wiederholen?",
+      "why": "Noch einmal, bitte needs no verb, so it is the lowest-load option."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Langsamer, bitte.",
+        "Können Sie langsamer sprechen?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Langsamer, bitte.",
+      "why": "This mirrors English word for word: comparative plus bitte."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Ich lerne Deutsch.",
+        "Mein Deutsch ist nicht so gut.",
+        "Nur ein bisschen."
+      ],
+      "example_known": "I'm still learning, my German isn't very good.",
+      "example_target": "Ich lerne noch, mein Deutsch ist nicht so gut.",
+      "why": "German has no progressive tense, so plain ich lerne (noch) does the job of 'I'm still learning'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Wie sagt man …?",
+        "Wie heißt das auf Deutsch?",
+        "Was ist das Wort für …?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Wie sagt man 'fork'?",
+      "why": "Impersonal man replaces the generic 'you'; Wie heißt das? = 'what's that called'."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "…, oder?",
+        "Verstehen Sie?",
+        "Weißt du, was ich meine?",
+        "Stimmt das?"
+      ],
+      "example_known": "It's too late, you know?",
+      "example_target": "Es ist zu spät, weißt du?",
+      "why": "A final oder?/weißt du? works as a fixed tag, so the learner never has to invert a verb."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "äh",
+        "ähm",
+        "also",
+        "naja",
+        "halt",
+        "ich meine"
+      ],
+      "example_known": "Um, well, I mean, it's good.",
+      "example_target": "Ähm, naja, ich meine, es ist gut.",
+      "why": "These are German's real hesitation sounds; using 'um' and 'like' sounds foreign."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Was bedeutet das?",
+        "Was heißt …?",
+        "Was ist das?"
+      ],
+      "example_known": "What does 'Feierabend' mean?",
+      "example_target": "Was bedeutet 'Feierabend'?",
+      "why": "German needs no 'does' support verb: Was bedeutet …? is a fixed chunk."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Ich hätte gern …",
+        "Ich möchte …",
+        "Kann ich … haben?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Ich hätte gern einen Kaffee, bitte.",
+      "why": "Ich hätte gern / ich möchte is the polite default; ich will sounds demanding."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Wo ist …?",
+        "Wo ist hier …?",
+        "Gibt es hier …?"
+      ],
+      "example_known": "Where's the station? Is there a bank around here?",
+      "example_target": "Wo ist der Bahnhof? Gibt es hier eine Bank?",
+      "why": "Wo is 'where' (not 'who'); gibt es does the job of 'is there'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Wie viel kostet das?",
+        "Was kostet das?",
+        "Wie viel?"
+      ],
+      "example_known": "How much does it cost?",
+      "example_target": "Wie viel kostet das?",
+      "why": "There is no 'does': the verb kostet moves straight to second position."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Darf ich …?",
+        "Kann ich …?",
+        "Ist es okay, wenn ich …?"
+      ],
+      "example_known": "May I sit here?",
+      "example_target": "Darf ich hier sitzen?",
+      "why": "Darf ich + infinitive at the end is one reusable frame."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Was ist los?",
+        "Was passiert hier?",
+        "Was geht?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Was ist los?",
+      "why": "Was ist los? is the idiomatic chunk; a literal 'was geht weiter' doesn't work."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "bitte",
+        "danke",
+        "danke schön",
+        "vielen Dank",
+        "kein Problem",
+        "gern geschehen"
+      ],
+      "example_known": "Thanks! No worries.",
+      "example_target": "Danke! Kein Problem.",
+      "why": "Bitte also answers 'thanks' (you're welcome) and means 'here you go'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Ich brauche …",
+        "Ich muss …"
+      ],
+      "example_known": "I need a ticket. I have to go.",
+      "example_target": "Ich brauche eine Fahrkarte. Ich muss gehen.",
+      "why": "Brauche goes with nouns and muss with verbs; avoid 'ich habe zu'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Wann …?",
+        "Um wie viel Uhr …?",
+        "Wie lange …?",
+        "Wie spät ist es?"
+      ],
+      "example_known": "When does the train leave? How long does it take?",
+      "example_target": "Wann fährt der Zug? Wie lange dauert das?",
+      "why": "Wann = 'when' in questions (not wenn); there is no 'does'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "ja",
+        "genau",
+        "stimmt",
+        "klar",
+        "sicher",
+        "total"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ja, genau.",
+      "why": "Genau and stimmt are the high-frequency agreement words."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "mhm",
+        "ja",
+        "ach so",
+        "echt?",
+        "wirklich?",
+        "aha"
+      ],
+      "example_known": "Oh, I see. Really?",
+      "example_target": "Ach so. Echt?",
+      "why": "Ach so is the key 'oh, I see' backchannel."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "wow",
+        "oh nein",
+        "schön",
+        "cool",
+        "super",
+        "toll",
+        "echt?"
+      ],
+      "example_known": "Oh no! That's great!",
+      "example_target": "Oh nein! Das ist toll!",
+      "why": "Short evaluative words map one-to-one with English."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, oder?",
+        "…, nicht?",
+        "…, ne?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Es ist kalt, oder?",
+      "why": "One invariant tag replaces all English auxiliary tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Ich glaube, …",
+        "Ich finde, …",
+        "Ich denke, …",
+        "Meiner Meinung nach …"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Ich finde, das ist gut.",
+      "why": "Ich finde/glaube + comma + main clause keeps verb-second order with no verb-final clause."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Ich auch.",
+        "Ich auch nicht.",
+        "Ich auch!"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Ich auch. / Ich auch nicht.",
+      "why": "Two fixed chunks cover all of 'so do I / neither do I'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "ein bisschen",
+        "etwas",
+        "vielleicht",
+        "irgendwie",
+        "eher",
+        "mal"
+      ],
+      "example_known": "It's kind of expensive, maybe a bit.",
+      "example_target": "Das ist irgendwie teuer, vielleicht ein bisschen.",
+      "why": "Irgendwie and ein bisschen are the everyday hedges; mal softens requests."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Und du?",
+        "Und Sie?",
+        "Was meinst du?",
+        "Was denkst du?"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "Und du? Was meinst du?",
+      "why": "The learner must pick du or Sie to match the listener."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Nicht wirklich.",
+        "Naja …",
+        "Hmm, vielleicht.",
+        "Ja, aber …",
+        "Ich weiß nicht …"
+      ],
+      "example_known": "Yeah, but… I don't know.",
+      "example_target": "Ja, aber … ich weiß nicht.",
+      "why": "Naja and ja, aber soften disagreement exactly as in English."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "also",
+        "jedenfalls",
+        "eigentlich",
+        "übrigens",
+        "ach",
+        "na ja"
+      ],
+      "example_known": "Anyway, by the way, actually I'm tired.",
+      "example_target": "Jedenfalls, übrigens, eigentlich bin ich müde.",
+      "why": "After a sentence-initial adverb the verb comes before the subject (bin ich)."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_second",
+      "label": "Verb-second inversion",
+      "weight": 4,
+      "cue": "^(heute|morgen|dann|jetzt|hier|eigentlich|leider) (bin|ist|habe|hat|gehe|kann|muss)",
+      "example": "Heute gehe ich ins Kino.",
+      "why": "When something other than the subject comes first, the verb jumps before the subject, which English speakers resist."
+    },
+    {
+      "id": "verb_final_subclause",
+      "label": "Verb at the end in subordinate clauses",
+      "weight": 4,
+      "cue": "\\b(dass|weil|wenn|ob)\\b",
+      "example": "…, weil ich müde bin.",
+      "why": "The verb goes to the end after weil/dass, so the learner has to hold the meaning until the clause finishes."
+    },
+    {
+      "id": "separable_verbs",
+      "label": "Separable prefixes",
+      "weight": 4,
+      "cue": "\\b(an|auf|aus|mit|zu|ab|ein)\\.?$",
+      "example": "Ich rufe dich morgen an.",
+      "why": "The prefix lands at the end of the clause and changes the meaning of the verb."
+    },
+    {
+      "id": "bracket_modal",
+      "label": "Modal or auxiliary bracket",
+      "weight": 3,
+      "cue": "\\b(kann|muss|will|möchte|habe|hat|bin|ist)\\b.*\\b\\w+(en|t)\\.?$",
+      "example": "Ich kann heute nicht kommen.",
+      "why": "The main verb is pushed to the end, far away from the modal."
+    },
+    {
+      "id": "gender_articles",
+      "label": "Gendered articles and case",
+      "weight": 3,
+      "cue": "\\b(der|die|das|den|dem|des)\\b",
+      "example": "Ich sehe den Mann.",
+      "why": "English 'the' splits into six forms, and the choice depends on gender and case."
+    },
+    {
+      "id": "du_sie",
+      "label": "du vs Sie",
+      "weight": 3,
+      "cue": "\\b(du|sie|ihnen|dich|dir)\\b",
+      "example": "Können Sie mir helfen?",
+      "why": "Sie can mean formal 'you', 'she' or 'they'; only capitalisation and context tell them apart."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 3,
+      "cue": "\\b(bekommen|will|also|wo|wer|gift|handy|chef|bald)\\b",
+      "example": "Ich will ein Bier.",
+      "why": "Will means 'want', bekommen means 'get', wer means 'who' and wo means 'where'."
+    },
+    {
+      "id": "no_progressive",
+      "label": "No continuous tense",
+      "weight": 2,
+      "cue": "\\b(gerade|seit)\\b",
+      "example": "Ich wohne seit drei Jahren hier.",
+      "why": "The present tense covers 'I'm doing' and 'I've been doing for' (with seit)."
+    },
+    {
+      "id": "wann_wenn",
+      "label": "wann / wenn / als",
+      "weight": 2,
+      "cue": "\\b(wann|wenn|als)\\b",
+      "example": "Wann kommst du?",
+      "why": "English 'when' maps to three German words."
+    },
+    {
+      "id": "doch",
+      "label": "doch as a contradicting yes",
+      "weight": 2,
+      "cue": "\\bdoch\\b",
+      "example": "Kommst du nicht? – Doch!",
+      "why": "English has no single word that answers yes to a negative question."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "ch_sounds",
+      "label": "ich- and ach-Laut",
+      "weight": 4,
+      "cue": "ch",
+      "example": "ich, acht, Buch",
+      "why": "English has neither of these fricatives, so learners substitute k or sh."
+    },
+    {
+      "id": "umlaut_u",
+      "label": "ü",
+      "weight": 4,
+      "cue": "ü|ue",
+      "example": "müde, für",
+      "why": "This rounded front vowel doesn't exist in English."
+    },
+    {
+      "id": "umlaut_o",
+      "label": "ö",
+      "weight": 3,
+      "cue": "ö|oe",
+      "example": "schön, können",
+      "why": "The rounded front vowel gets flattened to e or o."
+    },
+    {
+      "id": "uvular_r",
+      "label": "German r and vocalised r",
+      "weight": 3,
+      "cue": "r",
+      "example": "rot, Wasser, hier",
+      "why": "Learners produce an English r instead of the uvular r or the final -er schwa."
+    },
+    {
+      "id": "final_devoicing",
+      "label": "Final devoicing",
+      "weight": 2,
+      "cue": "(b|d|g)(\\b|s\\b|t\\b)",
+      "example": "Tag, Hund, ab",
+      "why": "Final b, d and g sound like p, t and k."
+    },
+    {
+      "id": "z_ts",
+      "label": "z = ts",
+      "weight": 3,
+      "cue": "z",
+      "example": "Zeit, zu",
+      "why": "English speakers read z as the English z sound."
+    },
+    {
+      "id": "w_v",
+      "label": "w = v, v = f",
+      "weight": 2,
+      "cue": "\\bw|\\bv",
+      "example": "Wasser, Vater",
+      "why": "The spelling mapping is shifted relative to English."
+    },
+    {
+      "id": "ei_ie",
+      "label": "ei vs ie",
+      "weight": 3,
+      "cue": "ei|ie",
+      "example": "mein, Bier",
+      "why": "Learners swap the two spellings: ei is said 'eye' and ie is said 'ee'."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "sch/sp/st and pf clusters",
+      "weight": 3,
+      "cue": "\\b(sp|st|pf|zw)",
+      "example": "sprechen, Pferd, zwei",
+      "why": "Initial sp/st are said shp/sht, and pf/zw are clusters English doesn't have."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Long vs short vowels",
+      "weight": 2,
+      "cue": "(ah|eh|oh|uh|aa|ee|oo)",
+      "example": "Staat vs Stadt",
+      "why": "Vowel length carries meaning, and English speakers tend to reduce it."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(nicht|kein|keine|keinen|nie)\\b",
+      "note": "There is no do-support, but the learner must choose between kein and nicht and place nicht late in the clause."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "^(bist|ist|hast|hat|kannst|kann|gehst|kommst|haben|sind)\\b",
+      "note": "Simple verb-first inversion with no 'do'; any verb can lead the question."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "\\b(bin|bist|ist|sind|seid)\\b",
+      "note": "Sein patterns closely with 'to be'."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(habe|hast|hat|haben|bin|ist|sind)\\b.*\\bge\\w+(t|en)\\b",
+      "note": "Spoken past is the perfect: choose haben or sein, add the ge- participle, and put it at the end."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bgibt es\\b|\\bes gibt\\b",
+      "note": "Es gibt takes an accusative object, unlike 'there is/are'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|im|auf|an|am)\\b",
+      "note": "Prepositions take dative for location and accusative for motion, and the contractions im/am must be learnt."
+    }
+  },
+  "version": "a2bc58f630da",
+  "generated": {
+    "stage_key": "46c600f666838acad75cc20574143218c890865d9204fcf3c2d6803af35361f9",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

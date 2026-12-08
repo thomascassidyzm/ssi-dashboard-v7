@@ -1,0 +1,726 @@
+{
+  "known_lang": "ben",
+  "known_name": "Bengali",
+  "habits": [
+    {
+      "id": "say_dont_know",
+      "level": 0,
+      "l1_forms": [
+        "জানি না",
+        "আমি জানি না",
+        "জানি না তো",
+        "কী জানি"
+      ],
+      "job": "Says plainly that you don't have the information or the word.",
+      "frequency": 5,
+      "transfer_risk": "Bengali drops the subject and puts না after the verb, so learners produce 'know not' or forget the subject and auxiliary in English-type targets ('Know not' for 'I don't know')."
+    },
+    {
+      "id": "signal_not_understood",
+      "level": 0,
+      "l1_forms": [
+        "বুঝলাম না",
+        "বুঝতে পারছি না",
+        "মানে?",
+        "কী?",
+        "অ্যাঁ?"
+      ],
+      "job": "Signals that you didn't follow what was just said.",
+      "frequency": 5,
+      "transfer_risk": "The past form বুঝলাম না ('I didn't understand') comes across as present-tense 'I don't understand' in many targets, and a bare 'কী?'/'What?' sounds rude rather than neutral."
+    },
+    {
+      "id": "ask_repeat",
+      "level": 0,
+      "l1_forms": [
+        "আবার বলুন",
+        "আরেকবার বলবেন?",
+        "কী বললেন?",
+        "আবার বলেন তো",
+        "আবার একটু বলবেন?"
+      ],
+      "job": "Asks the speaker to say it again.",
+      "frequency": 5,
+      "transfer_risk": "Bengali carries politeness in the verb ending (বলবেন) instead of a 'please' word, so learners leave out please/bitte/s'il vous plaît and sound curt."
+    },
+    {
+      "id": "ask_slow_down",
+      "level": 0,
+      "l1_forms": [
+        "একটু আস্তে বলুন",
+        "ধীরে ধীরে বলুন",
+        "একটু আস্তে আস্তে বলবেন?"
+      ],
+      "job": "Asks the speaker to slow down.",
+      "frequency": 4,
+      "transfer_risk": "Reduplication (ধীরে ধীরে, আস্তে আস্তে) gets copied word for word ('slowly slowly'), which sounds odd outside South Asian English."
+    },
+    {
+      "id": "say_learning",
+      "level": 0,
+      "l1_forms": [
+        "আমি শিখছি",
+        "আমি এখনো শিখছি",
+        "আমি অল্প অল্প জানি",
+        "আমি একটু একটু বলতে পারি"
+      ],
+      "job": "Explains limited ability and asks for patience.",
+      "frequency": 4,
+      "transfer_risk": "Calqued as 'I know little little' or 'I can speak a little a little'. Learners also leave out the language name, which most targets require."
+    },
+    {
+      "id": "check_understood",
+      "level": 0,
+      "l1_forms": [
+        "বুঝেছেন?",
+        "বুঝলেন?",
+        "ঠিক আছে?",
+        "বোঝা গেল?",
+        "বুঝতে পারছেন?"
+      ],
+      "job": "Checks that the listener followed you.",
+      "frequency": 4,
+      "transfer_risk": "'Understood?' carried over bare can sound like a teacher scolding. Bengali uses it neutrally, but many targets need softening ('Does that make sense?')."
+    },
+    {
+      "id": "ask_word_meaning",
+      "level": 0,
+      "l1_forms": [
+        "এটাকে কী বলে?",
+        "এর মানে কী?",
+        "… মানে কী?",
+        "… কে … তে কী বলে?"
+      ],
+      "job": "Asks what something is called or what a word means.",
+      "frequency": 4,
+      "transfer_risk": "The impersonal 'what does (one) call this' with no subject becomes 'What says this?'. Learners also put the question word at the end, SOV-style ('This what is called?')."
+    },
+    {
+      "id": "softener_ektu",
+      "level": 0,
+      "l1_forms": [
+        "একটু",
+        "একটু …",
+        "একটু দেখুন তো"
+      ],
+      "job": "Softens almost any request or imperative ('a little').",
+      "frequency": 5,
+      "transfer_risk": "Translated literally as 'a little' in every request ('Speak a little slowly a little'), which piles up oddly. Targets soften with modals or please instead."
+    },
+    {
+      "id": "filler_hesitation",
+      "level": 0,
+      "l1_forms": [
+        "মানে",
+        "ইয়ে",
+        "আসলে",
+        "কী যেন",
+        "কী বলে"
+      ],
+      "job": "Holds the turn while searching for a word.",
+      "frequency": 5,
+      "transfer_risk": "Bengali fillers like মানে/ইয়ে slip into target speech untranslated, or come out as 'means…', which confuses listeners."
+    },
+    {
+      "id": "pronoun_register_choice",
+      "level": 0,
+      "l1_forms": [
+        "আপনি",
+        "তুমি",
+        "তুই"
+      ],
+      "job": "Sets a three-way respect level toward the listener through pronoun and verb ending.",
+      "frequency": 5,
+      "transfer_risk": "Learners expect a three-level respect system and look for it in English 'you', or force তুমি/আপনি onto a two-way tu/vous split in the wrong places."
+    },
+    {
+      "id": "chai_want_construction",
+      "level": 1,
+      "l1_forms": [
+        "আমার ... চাই",
+        "আমি ... চাই",
+        "চাই"
+      ],
+      "job": "State a want or need with an impersonal possessor-style construction (to-me ... is-wanted).",
+      "frequency": 5,
+      "transfer_risk": "Learner drops the subject or produces 'Me want water' / 'To me water want', and misses the polite conditional ('I'd like') that the target expects."
+    },
+    {
+      "id": "lagbe_need",
+      "level": 1,
+      "l1_forms": [
+        "লাগবে",
+        "আমার ... লাগবে",
+        "লাগবে না"
+      ],
+      "job": "Express need or requirement ('it will be needed by me'), including declining offers with 'লাগবে না'.",
+      "frequency": 5,
+      "transfer_risk": "Learner maps it onto a literal 'it will take' or 'need' in the wrong tense and refuses offers with a bare 'No need' that sounds curt where 'No, thank you' is expected."
+    },
+    {
+      "id": "koi_kothay_where",
+      "level": 1,
+      "l1_forms": [
+        "কোথায়",
+        "কই",
+        "... টা কোথায়?",
+        "কোন দিকে"
+      ],
+      "job": "Ask where something is, with the question word at the end of the sentence.",
+      "frequency": 5,
+      "transfer_risk": "Sentence-final question word gives 'Toilet where?' and leaves out the verb 'is' and the opening 'Excuse me', because Bengali needs no copula here."
+    },
+    {
+      "id": "koto_price",
+      "level": 1,
+      "l1_forms": [
+        "কত?",
+        "দাম কত?",
+        "কত টাকা?",
+        "এটার দাম কত?"
+      ],
+      "job": "Ask what something costs with a minimal noun plus 'how much'.",
+      "frequency": 5,
+      "transfer_risk": "Produces verbless 'Price how much?' or 'This how much?', and mixes up 'how much' and 'how many' because 'কত' covers both."
+    },
+    {
+      "id": "ki_hoyeche_whats_up",
+      "level": 1,
+      "l1_forms": [
+        "কী হয়েছে?",
+        "কী হচ্ছে?",
+        "কী ব্যাপার?"
+      ],
+      "job": "Ask what is going on or what happened.",
+      "frequency": 4,
+      "transfer_risk": "The perfect-aspect 'হয়েছে' is carried over as 'What has happened?' where 'What's wrong?' or 'What's going on?' is natural, and the learner confuses present-progressive with perfect."
+    },
+    {
+      "id": "parbo_permission",
+      "level": 1,
+      "l1_forms": [
+        "পারি?",
+        "করতে পারি?",
+        "... করা যাবে?",
+        "যাবে?"
+      ],
+      "job": "Ask whether something is allowed or possible, often with an impersonal 'will it go?' (যাবে).",
+      "frequency": 5,
+      "transfer_risk": "The impersonal 'যাবে?' is rendered as 'It will go?' or 'Possible?', and the learner does not switch to subject-first 'Can I...?' with inversion."
+    },
+    {
+      "id": "rising_intonation_question",
+      "level": 1,
+      "l1_forms": [
+        "... আছে?",
+        "পানি আছে?",
+        "কি (yes/no particle)"
+      ],
+      "job": "Make yes/no questions with intonation or the particle কি, keeping statement word order.",
+      "frequency": 5,
+      "transfer_risk": "Bengali speakers keep declarative order in the target ('You have water?'), leaving out the auxiliary inversion or do-support that the target language requires."
+    },
+    {
+      "id": "ache_existence",
+      "level": 1,
+      "l1_forms": [
+        "আছে",
+        "নেই",
+        "... আছে কি?"
+      ],
+      "job": "Ask about or state the availability or existence of something ('is there / is it available').",
+      "frequency": 5,
+      "transfer_risk": "'আছে' blends 'have', 'there is' and 'is', so the learner produces 'Water is?' or 'You have toilet?' and uses 'not have' wrongly in place of 'there isn't any'."
+    },
+    {
+      "id": "ek__softener",
+      "level": 1,
+      "l1_forms": [
+        "একটু",
+        "একটু দিন",
+        "একটু দেখান"
+      ],
+      "job": "Soften requests and imperatives with 'a little', which works as a politeness marker.",
+      "frequency": 5,
+      "transfer_risk": "Translated literally as 'Give a little' or 'Show little', it sounds odd or quantity-based, and the learner leaves out 'please' or 'could you', the softeners the target expects."
+    },
+    {
+      "id": "honorific_imperative",
+      "level": 1,
+      "l1_forms": [
+        "দিন",
+        "দাও",
+        "দে",
+        "বলুন",
+        "দেখান"
+      ],
+      "job": "Mark politeness through the verb's honorific grade (আপনি/তুমি/তুই) rather than through extra words.",
+      "frequency": 5,
+      "transfer_risk": "Politeness lives in the verb ending, so a bare imperative ('Give water') sounds rude in a language whose imperatives don't encode respect and which needs 'please' or a question form."
+    },
+    {
+      "id": "dorkar_necessity",
+      "level": 1,
+      "l1_forms": [
+        "দরকার",
+        "আমার ... দরকার",
+        "দরকার নেই"
+      ],
+      "job": "Express necessity or need for something.",
+      "frequency": 4,
+      "transfer_risk": "Gives 'To me necessary money' or 'Necessity not' and confuses 'need' with 'must', whose structure differs in the target."
+    },
+    {
+      "id": "ta_ti_classifier_this",
+      "level": 1,
+      "l1_forms": [
+        "এটা",
+        "ওটা",
+        "এইটা",
+        "টা",
+        "টি"
+      ],
+      "job": "Point to and pick out items with a demonstrative plus classifier while shopping or requesting.",
+      "frequency": 4,
+      "transfer_risk": "The learner reaches for a classifier the target lacks, or leaves out articles entirely ('Give this one' / 'Give that'), and articles in the target stay unstable."
+    },
+    {
+      "id": "agree_thik",
+      "level": 2,
+      "l1_forms": [
+        "ঠিক",
+        "ঠিক বলেছ",
+        "ঠিক আছে",
+        "একদম ঠিক"
+      ],
+      "job": "Agree with or affirm what someone just said",
+      "frequency": 5,
+      "transfer_risk": "Carried over as 'right right' or 'correct', which can sound like grading the speaker. 'ঠিক আছে' gets mapped to 'it is okay', which sounds lukewarm when real agreement was meant."
+    },
+    {
+      "id": "tag_na",
+      "level": 2,
+      "l1_forms": [
+        "না?",
+        "তাই না?",
+        "না কি?"
+      ],
+      "job": "Tag a remark to invite confirmation and pull the listener in",
+      "frequency": 5,
+      "transfer_risk": "Becomes an invariant 'no?' or 'isn't it?' on every sentence. The learner never learns target tags that agree with the verb (doesn't he? / n'est-ce pas / ¿verdad?)."
+    },
+    {
+      "id": "emphatic_to",
+      "level": 2,
+      "l1_forms": [
+        "তো",
+        "তা তো",
+        "সে তো"
+      ],
+      "job": "Soften or mark shared knowledge: 'well, obviously'",
+      "frequency": 5,
+      "transfer_risk": "The target language has no single particle for this. Learners either drop the nuance or overuse 'so' or 'but' and sound abrupt or argumentative."
+    },
+    {
+      "id": "emphatic_i_o",
+      "level": 2,
+      "l1_forms": [
+        "-ই",
+        "-ও",
+        "আমিও",
+        "সেটাই"
+      ],
+      "job": "Add 'me too / exactly that / even' by suffix to align with the speaker",
+      "frequency": 5,
+      "transfer_risk": "Clitic focus is lost. Learners forget 'too/also' placement or stress and say 'I also' in the wrong position, or miss 'exactly' altogether."
+    },
+    {
+      "id": "react_tai_naki",
+      "level": 2,
+      "l1_forms": [
+        "তাই নাকি?",
+        "তাই?",
+        "সত্যি?",
+        "বলো কী!"
+      ],
+      "job": "React with surprise or interest to keep the speaker going",
+      "frequency": 5,
+      "transfer_risk": "Literal 'Is it so?' sounds stilted. Learners lack natural backchannels like 'Really?', 'No way!', 'Oh yeah?'."
+    },
+    {
+      "id": "backchannel_hm_ha",
+      "level": 2,
+      "l1_forms": [
+        "হুঁ",
+        "হ্যাঁ হ্যাঁ",
+        "আচ্ছা",
+        "অ"
+      ],
+      "job": "Signal active listening while another speaks",
+      "frequency": 5,
+      "transfer_risk": "Doubled 'yes yes' or a flat 'hm' can sound impatient or dismissive. 'আচ্ছা' becomes 'okay' used everywhere, even where 'I see' or 'oh right' fits."
+    },
+    {
+      "id": "add_ar",
+      "level": 2,
+      "l1_forms": [
+        "আর",
+        "আর হ্যাঁ",
+        "তাছাড়া",
+        "আর একটা কথা"
+      ],
+      "job": "Add one's own thought onto the current topic",
+      "frequency": 4,
+      "transfer_risk": "Sentence-initial 'And...' is overused as the only add-on move. Learners miss 'Plus', 'Also', and 'Actually, ...' framings."
+    },
+    {
+      "id": "opinion_amar_mone_hoy",
+      "level": 2,
+      "l1_forms": [
+        "আমার মনে হয়",
+        "আমার তো মনে হয়",
+        "মনে হচ্ছে"
+      ],
+      "job": "Hedge and offer an opinion politely",
+      "frequency": 4,
+      "transfer_risk": "The dative-experiencer frame transfers as 'to me it seems' or 'it comes to my mind'. Learners also struggle to choose between 'I think' and 'I feel'."
+    },
+    {
+      "id": "invite_tumi_ki_bolo",
+      "level": 2,
+      "l1_forms": [
+        "তুমি কী বলো?",
+        "তোমার কী মনে হয়?",
+        "কী বলিস?"
+      ],
+      "job": "Invite another person to give their view",
+      "frequency": 4,
+      "transfer_risk": "Literal 'What do you say?' can sound confrontational. The তুমি/আপনি/তুই distinction is lost or wrongly mapped onto target formality."
+    },
+    {
+      "id": "soft_disagree_kintu",
+      "level": 2,
+      "l1_forms": [
+        "কিন্তু",
+        "তবে",
+        "হ্যাঁ, কিন্তু"
+      ],
+      "job": "Partially agree then add a counterpoint",
+      "frequency": 4,
+      "transfer_risk": "'তবে' gets rendered as 'but', so softness is lost and the speaker sounds blunter than intended."
+    },
+    {
+      "id": "shared_feeling_ki_bolbo",
+      "level": 2,
+      "l1_forms": [
+        "কী আর বলব",
+        "কী যে বলি",
+        "যা বলেছ"
+      ],
+      "job": "Empathise or commiserate: 'tell me about it'",
+      "frequency": 3,
+      "transfer_risk": "Literal 'What more can I say' sounds evasive. Learners lack idioms like 'Tell me about it' or 'I know, right?'."
+    },
+    {
+      "id": "vocative_re_go",
+      "level": 2,
+      "l1_forms": [
+        "রে",
+        "গো",
+        "বল না",
+        "শোনো না"
+      ],
+      "job": "Warm or urge the listener with an affective particle",
+      "frequency": 4,
+      "transfer_risk": "There is no target equivalent, so warmth disappears and requests like 'tell (না)' are misread as negation ('don't tell')."
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "জানি না।",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "বুঝলাম না।",
+      "en": "I didn't understand."
+    },
+    {
+      "level": 0,
+      "l1": "আবার বলবেন?",
+      "en": "Can you say that again?"
+    },
+    {
+      "level": 0,
+      "l1": "একটু আস্তে বলুন।",
+      "en": "Please speak a bit slower."
+    },
+    {
+      "level": 0,
+      "l1": "আমি শিখছি।",
+      "en": "I'm learning."
+    },
+    {
+      "level": 0,
+      "l1": "আমি একটু একটু বলতে পারি।",
+      "en": "I can speak a little."
+    },
+    {
+      "level": 0,
+      "l1": "এটাকে কী বলে?",
+      "en": "What is this called?"
+    },
+    {
+      "level": 0,
+      "l1": "এর মানে কী?",
+      "en": "What does this mean?"
+    },
+    {
+      "level": 0,
+      "l1": "বুঝেছেন?",
+      "en": "Did you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "আপনি কি বাংলা বলেন?",
+      "en": "Do you speak Bengali?"
+    },
+    {
+      "level": 0,
+      "l1": "কী বললেন?",
+      "en": "What did you say?"
+    },
+    {
+      "level": 0,
+      "l1": "আমি ঠিক বলছি?",
+      "en": "Am I saying it right?"
+    },
+    {
+      "level": 1,
+      "l1": "আমি একটা চা চাই।",
+      "en": "I want a tea."
+    },
+    {
+      "level": 1,
+      "l1": "আমার পানি লাগবে।",
+      "en": "I need some water."
+    },
+    {
+      "level": 1,
+      "l1": "বাথরুমটা কোথায়?",
+      "en": "Where is the bathroom?"
+    },
+    {
+      "level": 1,
+      "l1": "এটা কত?",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "দাম কত?",
+      "en": "What's the price?"
+    },
+    {
+      "level": 1,
+      "l1": "আমি কি এটা নিতে পারি?",
+      "en": "Can I take this?"
+    },
+    {
+      "level": 1,
+      "l1": "এখানে বসা যাবে?",
+      "en": "Can I sit here?"
+    },
+    {
+      "level": 1,
+      "l1": "কী হচ্ছে?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "কী হয়েছে?",
+      "en": "What happened?"
+    },
+    {
+      "level": 1,
+      "l1": "এটা কী?",
+      "en": "What is this?"
+    },
+    {
+      "level": 1,
+      "l1": "আমার খিদে পেয়েছে।",
+      "en": "I'm hungry."
+    },
+    {
+      "level": 1,
+      "l1": "একটু সাহায্য করবেন?",
+      "en": "Could you help me a bit?"
+    },
+    {
+      "level": 1,
+      "l1": "কখন?",
+      "en": "When?"
+    },
+    {
+      "level": 1,
+      "l1": "এটা দিন তো।",
+      "en": "Give me this, please."
+    },
+    {
+      "level": 2,
+      "l1": "হ্যাঁ, ঠিক।",
+      "en": "Yes, right."
+    },
+    {
+      "level": 2,
+      "l1": "ঠিক বলেছেন।",
+      "en": "You're right."
+    },
+    {
+      "level": 2,
+      "l1": "ও আচ্ছা।",
+      "en": "Oh, I see."
+    },
+    {
+      "level": 2,
+      "l1": "তাই নাকি?",
+      "en": "Really? Is that so?"
+    },
+    {
+      "level": 2,
+      "l1": "দারুণ!",
+      "en": "Great!"
+    },
+    {
+      "level": 2,
+      "l1": "আমিও।",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "আমার মনে হয়…",
+      "en": "I think…"
+    },
+    {
+      "level": 2,
+      "l1": "আপনার কী মনে হয়?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "আর আপনি?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "সুন্দর, তাই না?",
+      "en": "Beautiful, isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "ঠিক তা না।",
+      "en": "Not exactly."
+    },
+    {
+      "level": 2,
+      "l1": "আরেকটা কথা…",
+      "en": "One more thing…"
+    },
+    {
+      "level": 2,
+      "l1": "আমার ভালো লাগে।",
+      "en": "I like it."
+    },
+    {
+      "level": 2,
+      "l1": "চলুন যাই।",
+      "en": "Let's go."
+    }
+  ],
+  "known_side": {
+    "script": "other",
+    "freeGlue": [
+      "আমি",
+      "তুমি",
+      "আপনি",
+      "সে",
+      "তিনি",
+      "আমরা",
+      "এটা",
+      "ওটা",
+      "এই",
+      "ওই",
+      "এখানে",
+      "ওখানে",
+      "আর",
+      "কিন্তু",
+      "তো",
+      "ও",
+      "ই",
+      "কি",
+      "কী",
+      "হ্যাঁ",
+      "টা",
+      "টি",
+      "একটা",
+      "কে",
+      "এর",
+      "র",
+      "তে",
+      "এ",
+      "থেকে",
+      "দিয়ে",
+      "জন্য",
+      "সাথে",
+      "মানে",
+      "খুব",
+      "একটু",
+      "ভালো",
+      "কেন",
+      "কোথায়",
+      "কখন",
+      "কত",
+      "কে"
+    ],
+    "negationWords": [
+      "না",
+      "নি",
+      "নয়",
+      "নেই",
+      "নাই",
+      "নই",
+      "নও",
+      "নন"
+    ],
+    "npiTokens": [
+      "মোটেও",
+      "একটুও",
+      "কিছুই",
+      "কেউই",
+      "কখনোই",
+      "কোথাও না",
+      "আদৌ",
+      "একদমই"
+    ],
+    "glossRules": {
+      "standard_variety": "Gloss in standard colloquial Bengali (চলিত ভাষা), never সাধু ভাষা. Use plain neutral vocabulary and avoid strongly regional forms.",
+      "register_default": "Gloss target 'you' as আপনি with matching verb endings (বলুন, করবেন). Use তুমি only when the target chunk is clearly informal or intimate. Never use তুই.",
+      "word_order": "Follow natural Bengali SOV order with the verb last. Do not mirror target word order.",
+      "negation_placement": "Put না after the finite verb (যাই না). For past/perfect negation use the verb + নি (যাইনি). For negated existence use নেই, and for negated identity use নয়/না.",
+      "zero_copula": "Do not gloss present-tense 'is/are' with a verb. Use zero copula (এটা ভালো), and use আছে only for existence or location.",
+      "yes_no_question": "Gloss yes/no questions with কি after the subject (আপনি কি যাবেন?). Spell the question word 'what' as কী, distinct from the particle কি.",
+      "experiencer_dative": "Gloss states and needs with a dative subject (আমার খিদে পেয়েছে, আমার লাগবে, আমার ভালো লাগে) rather than nominative 'I am hungry'.",
+      "classifier": "Gloss definite 'the X' with the classifier টা/টি (বইটা), and 'a/one X' with একটা.",
+      "postpositions": "Gloss prepositions as case endings or postpositions after the noun (টেবিলের উপরে, বাড়িতে).",
+      "politeness_in_verb": "Gloss 'please' mainly through polite verb forms and একটু (একটু দেবেন?). Use দয়া করে only when the target chunk is explicitly formal.",
+      "one_to_one": "Each target chunk gets exactly one fixed Bengali gloss, reused every time. Never vary synonyms for the same target form."
+    }
+  },
+  "version": "1abba006465c",
+  "generated": {
+    "stage_key": "163e2cc6f47d206e35e2e7b0205605d2f6166f9ad4a0da9c2f720186e6b8d5e1+f7bc67a6b108fa5f1acc65ddb45ad45a16097c5307253aecc5cb226b1b4d4387+462da40ed6cf5b8a33a5f63aa39b07a75793e66c461ba71258937b2971260def",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

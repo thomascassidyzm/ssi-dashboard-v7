@@ -1,0 +1,524 @@
+{
+  "course_code": "ron_for_eng",
+  "target_lang": "ron",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Nu știu.",
+        "N-am idee.",
+        "Nu sunt sigur."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Nu știu.",
+      "why": "A single fixed chunk with nu before the verb, no subject needed, and it covers every 'dunno' situation."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Poftim?",
+        "Nu înțeleg.",
+        "N-am înțeles."
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Poftim? Nu înțeleg.",
+      "why": "'Poftim?' is the polite all-purpose 'pardon?', and 'nu înțeleg' follows the same nu + verb frame as 'nu știu'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Încă o dată, vă rog.",
+        "Mai spuneți o dată, vă rog?",
+        "Poftim?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Încă o dată, vă rog.",
+      "why": "'Încă o dată' ('once more') plus 'vă rog' avoids conjugating any verb."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Mai rar, vă rog.",
+        "Mai încet, vă rog."
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Mai rar, vă rog.",
+      "why": "Romanian says 'more sparsely' (mai rar) for speech pace; it is a verbless chunk built on the reusable 'mai' for 'more'."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Învăț română.",
+        "Vorbesc puțin românește.",
+        "Româna mea nu e prea bună."
+      ],
+      "example_known": "I'm learning, I only speak a little Romanian.",
+      "example_target": "Învăț. Vorbesc doar puțin românește.",
+      "why": "Short first-person verbs with no pronoun; 'puțin' is the 'just a little' word they will reuse everywhere."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Cum se spune…?",
+        "Cum se zice…?",
+        "Cum se cheamă asta?"
+      ],
+      "example_known": "How do you say 'key'?",
+      "example_target": "Cum se spune 'key'?",
+      "why": "One frozen frame, 'cum se spune', into which they can drop any English word."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "…, știi?",
+        "…, da?",
+        "…, nu?",
+        "Înțelegi?"
+      ],
+      "example_known": "It's far, you know?",
+      "example_target": "E departe, știi?",
+      "why": "Romanian tacks a one-word tag onto the end, just like English 'you know?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "păi",
+        "deci",
+        "adică",
+        "ăă",
+        "mă rog"
+      ],
+      "example_known": "Well… I mean, it's good.",
+      "example_target": "Păi… adică, e bun.",
+      "why": "'Păi' and 'adică' hold the turn the way 'well' and 'I mean' do, and they sound natural instead of an English 'um'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Ce înseamnă…?",
+        "Ce înseamnă asta?",
+        "Ce e asta?"
+      ],
+      "example_known": "What does 'ușor' mean?",
+      "example_target": "Ce înseamnă 'ușor'?",
+      "why": "A fixed 'what means X?' frame with no do-support, so there are fewer words than in English."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Aș vrea…",
+        "Vreau…",
+        "Îmi dați…, vă rog?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Aș vrea o cafea, vă rog.",
+      "why": "'Aș vrea' maps one-to-one onto 'I'd like' and takes a plain noun after it."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Unde e…?",
+        "Unde este…?",
+        "E vreun… pe aici?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Unde e gara?",
+      "why": "Same word order as English 'where is'; the only twist is the article glued onto the end of the noun."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Cât costă?",
+        "Cât face?",
+        "Cât e?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Cât costă?",
+      "why": "Two words with no 'it' or 'does', and they cover every price question."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Pot să…?",
+        "Se poate?",
+        "Vă deranjează dacă…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Pot să stau aici?",
+      "why": "'Pot să' + verb is the universal 'can I…?'; 'Se poate?' works alone with a gesture."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Ce se întâmplă?",
+        "Ce s-a întâmplat?",
+        "Ce faci?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Ce se întâmplă?",
+      "why": "One fixed chunk; 'Ce faci?' does the casual 'what's up?' greeting job."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "vă rog",
+        "te rog",
+        "mulțumesc",
+        "mersi",
+        "n-ai pentru ce",
+        "cu plăcere"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "Mersi! — Cu plăcere.",
+      "why": "'Mersi' is the easy everyday thanks; use 'vă rog' with strangers and 'te rog' with friends."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Am nevoie de…",
+        "Trebuie să…"
+      ],
+      "example_known": "I need water. I have to go.",
+      "example_target": "Am nevoie de apă. Trebuie să plec.",
+      "why": "Noun needs take 'am nevoie de' ('I have need of'), while action needs take the unchanging 'trebuie să' + verb."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "La ce oră…?",
+        "Când…?",
+        "Cât durează?"
+      ],
+      "example_known": "What time does it leave?",
+      "example_target": "La ce oră pleacă?",
+      "why": "'La ce oră' is literally 'at what hour'; there is no 'does', and the verb simply follows."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Da.",
+        "Exact.",
+        "Sigur.",
+        "Clar.",
+        "Așa e."
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Da, exact.",
+      "why": "These are near-cognates and invariable one-word answers."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Aha.",
+        "Da, da.",
+        "Înțeleg.",
+        "Serios?",
+        "A, da?"
+      ],
+      "example_known": "Uh-huh… I see.",
+      "example_target": "Aha… înțeleg.",
+      "why": "'Aha' and doubled 'da, da' are the native listening noises; 'înțeleg' does the 'I see' job."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Uau!",
+        "Vai!",
+        "Super!",
+        "Ce bine!",
+        "Serios?",
+        "Ce păcat!"
+      ],
+      "example_known": "Oh no! — That's great!",
+      "example_target": "Vai! — Ce bine!",
+      "why": "'Vai' covers 'oh no', and the 'Ce + adjective!' frame generates any reaction."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, nu?",
+        "…, nu-i așa?",
+        "…, da?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "E frig, nu?",
+      "why": "One invariable tag, 'nu?', replaces the whole English isn't-it/don't-you system."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Cred că…",
+        "Mi se pare că…",
+        "După mine,…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Cred că e bun.",
+      "why": "'Cred că' maps exactly onto 'I think (that)', and 'că' is never dropped."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Și eu.",
+        "Nici eu."
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Și eu. / Nici eu.",
+      "why": "Two words each, with no auxiliary echo like 'so do I'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "cam",
+        "puțin",
+        "un pic",
+        "poate",
+        "doar"
+      ],
+      "example_known": "It's kind of expensive.",
+      "example_target": "E cam scump.",
+      "why": "'Cam' sits before the adjective exactly where 'kind of' does."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Dar tu?",
+        "Și tu?",
+        "Tu ce crezi?",
+        "Dar dumneavoastră?"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "Dar tu? Tu ce crezi?",
+      "why": "'Dar tu?' is the natural turn-passer; switch to 'dumneavoastră' with strangers."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Nu prea.",
+        "Nu știu…",
+        "Poate, dar…",
+        "Da, dar…"
+      ],
+      "example_known": "Not really… yeah, but…",
+      "example_target": "Nu prea… da, dar…",
+      "why": "'Nu prea' is the stock soft 'no', and 'da, dar' copies 'yeah but' word for word."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "deci",
+        "oricum",
+        "de fapt",
+        "apropo",
+        "a!"
+      ],
+      "example_known": "By the way, actually, I'm Ana.",
+      "example_target": "Apropo, de fapt, eu sunt Ana.",
+      "why": "Each marker is a fixed chunk at the start of the sentence; note 'actually' = 'de fapt', not 'actual' (which means 'current')."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "postposed_article",
+      "label": "Definite article glued to the end of the noun",
+      "weight": 4,
+      "cue": "[a-zăâîșț](ul|ului|lor|le)\\b",
+      "example": "Unde e omul? Casa e mare.",
+      "why": "English puts 'the' before the noun, so 'casa' and 'omul' do not register as 'the house' and 'the man'."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Subject pronoun dropped",
+      "weight": 3,
+      "cue": "^(sunt|vreau|pot|merg|am|avem|mergem)\\b",
+      "example": "Merg acasă.",
+      "why": "The person lives only in the verb ending, so English speakers keep inserting 'eu' or lose track of who is doing what."
+    },
+    {
+      "id": "preverbal_clitics",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "(^|\\s)(îl|îi|îmi|îți|le|ne|vă|mi|ți|l|o)(\\s|-|$)",
+      "example": "Îl văd. O iubesc.",
+      "why": "Small pronouns come before the verb ('him I-see'), the reverse of English order."
+    },
+    {
+      "id": "pe_marker",
+      "label": "'pe' marking a person object, plus clitic doubling",
+      "weight": 3,
+      "cue": "\\bpe\\s[A-ZĂÂÎȘȚa-zăâîșț]",
+      "example": "O iubesc pe Maria.",
+      "why": "'pe' looks like 'on', and the pronoun doubling the object seems redundant to English ears."
+    },
+    {
+      "id": "sa_subjunctive",
+      "label": "'să' + conjugated verb instead of an infinitive",
+      "weight": 4,
+      "cue": "(^|\\s)să\\s",
+      "example": "Vreau să merg.",
+      "why": "English 'want to go' becomes 'want that-I-go', so both verbs must be conjugated."
+    },
+    {
+      "id": "dative_liking",
+      "label": "Reversed liking and feeling constructions",
+      "weight": 4,
+      "cue": "(îmi|îți|îi|ne|vă|le) plac|(mi|ți|i|ne|vă|le)-e\\b",
+      "example": "Îmi plac merele. Mi-e foame.",
+      "why": "The liked thing is the subject ('to-me please the apples'), and hunger or cold is 'to-me is'."
+    },
+    {
+      "id": "double_negation",
+      "label": "Obligatory double negation",
+      "weight": 3,
+      "cue": "nimic|nimeni|niciodată|nicăieri|niciun",
+      "example": "Nu văd nimic.",
+      "why": "Romanian requires 'nu' together with 'nimic' or 'nimeni', which feels like an error in English."
+    },
+    {
+      "id": "formal_address",
+      "label": "tu vs dumneavoastră and -ți verb endings",
+      "weight": 3,
+      "cue": "dumneavoastră|vă rog|ți\\?",
+      "example": "Ce doriți? Unde mergeți?",
+      "why": "English has a single 'you', so the plural or polite '-ți' forms are misheard as addressing several people."
+    },
+    {
+      "id": "genitive_possessive",
+      "label": "Case endings and the al/a/ai/ale possessive article",
+      "weight": 3,
+      "cue": "\\b(al|ai|ale)\\s|ului\\b",
+      "example": "cartea fratelui meu; un prieten al meu",
+      "why": "Possession is shown by noun endings and an agreeing article rather than by 'of' or ''s'."
+    },
+    {
+      "id": "hyphen_contractions",
+      "label": "Hyphenated clitic contractions",
+      "weight": 3,
+      "cue": "[a-zăâîșț]-[a-zăâîșț]",
+      "example": "N-am văzut-o. S-a dus.",
+      "why": "Fused chunks like n-am and s-a hide their parts, so learners cannot split them by ear."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "schwa_a_breve",
+      "label": "ă as a full, stressable schwa",
+      "weight": 3,
+      "cue": "ă",
+      "example": "măr, casă",
+      "why": "English schwa only occurs unstressed, but Romanian ă can carry stress and is meaningful (casa ≠ casă)."
+    },
+    {
+      "id": "central_vowel_i_hat",
+      "label": "î/â close central vowel /ɨ/",
+      "weight": 4,
+      "cue": "[âî]",
+      "example": "câine, în, român",
+      "why": "English has no such vowel, so learners substitute 'i' or 'u'."
+    },
+    {
+      "id": "ea_oa_diphthongs",
+      "label": "Rising diphthongs ea and oa",
+      "weight": 3,
+      "cue": "ea|oa",
+      "example": "seară, floare",
+      "why": "These must glide as /e̯a/ and /o̯a/ in one syllable, but English speakers split them into two."
+    },
+    {
+      "id": "final_whisper_i",
+      "label": "Non-syllabic final -i (palatalisation)",
+      "weight": 4,
+      "cue": "[bcdfghlmnprstvzșț]i\\b",
+      "example": "pomi, lupi, ești",
+      "why": "Final -i only softens the consonant; adding a full 'ee' changes the meaning or sounds foreign."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped or trilled r",
+      "weight": 3,
+      "cue": "r",
+      "example": "rar, frate",
+      "why": "The English approximant r must become a tongue-tip tap or trill."
+    },
+    {
+      "id": "c_g_spelling",
+      "label": "c/g before e/i vs che/chi/ghe/ghi",
+      "weight": 3,
+      "cue": "[cg]h?[ei]",
+      "example": "cine, chec, ger, ghete",
+      "why": "'ce' sounds 'che' and 'che' sounds 'ke', which inverts English reading habits."
+    },
+    {
+      "id": "ts_and_sh",
+      "label": "ț /ts/ in any position, ș /ʃ/",
+      "weight": 2,
+      "cue": "[țș]",
+      "example": "țară, șase",
+      "why": "English /ts/ never appears word-initially, so ț gets reduced to 't' or 's'."
+    },
+    {
+      "id": "e_yotation",
+      "label": "Initial e pronounced 'ye' in pronouns and 'to be'",
+      "weight": 3,
+      "cue": "\\b(e|el|ea|ei|ele|este|eu|ești)\\b",
+      "example": "Eu sunt; el este",
+      "why": "Spelling hides the /j/ glide in eu, el and este, so learners read them as pure 'e'."
+    },
+    {
+      "id": "verb_stress",
+      "label": "Unmarked, shifting stress in verb forms",
+      "weight": 3,
+      "cue": "ează|ește|esc",
+      "example": "lucrează, vorbește",
+      "why": "Stress is never written and moves within a verb's conjugation; English speakers guess wrong."
+    },
+    {
+      "id": "sht_clusters",
+      "label": "Clusters like șt, str, scr",
+      "weight": 2,
+      "cue": "șt|str|scr|spl",
+      "example": "știu, strada",
+      "why": "Initial 'sht' does not exist in English and gets broken up with a vowel."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\bnu\\b|\\bn-",
+      "note": "Simple preverbal 'nu' with no do-support; the only traps are contractions (n-am) and double negatives."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?",
+      "note": "Yes/no questions keep statement order and add rising intonation, which is easier than in English."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(sunt|ești|este|e|suntem|sunteți)\\b",
+      "note": "One verb, a fi, but 'sunt' means both 'I am' and 'they are', and the pronoun is usually dropped."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(am|ai|a|ați|au)\\s[a-zăâîșț]+(at|it|ut|ât|s)\\b",
+      "note": "The perfect compus (am + participle) is transparent, but the auxiliary changes per person and participles vary."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bexist|\\b(e|este|sunt) (un|o|niște)\\b",
+      "note": "'There is' is just e/este/sunt (or există), so learners must drop 'there'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(la|pe)\\s|(^|\\s)(în|lângă)\\s|\\bacas",
+      "note": "Choosing among în, la and pe does not match English in/at/on, and the noun after a preposition loses its article (la gară, în casă)."
+    }
+  },
+  "version": "7f380a2f1634",
+  "generated": {
+    "stage_key": "de0a62c31589d8d17d83b38d8db0675127173e5c230ff3dfb9d9b94a898209d6",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

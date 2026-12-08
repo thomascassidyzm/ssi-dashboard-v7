@@ -1,0 +1,665 @@
+{
+  "known_lang": "gle",
+  "known_name": "Irish",
+  "habits": [
+    {
+      "id": "not_knowing_possession",
+      "level": 0,
+      "l1_forms": [
+        "Níl a fhios agam",
+        "Níl fhios agam",
+        "Ní fheadar",
+        "Níl tuairim agam"
+      ],
+      "job": "Says 'I don't know' as 'there is no knowledge at me'; the most frequent escape hatch.",
+      "frequency": 5,
+      "transfer_risk": "The possession frame gets calqued ('knowledge is not at me'), and 'Ní fheadar' (I wonder / I don't know) has no single equivalent, so learners hesitate."
+    },
+    {
+      "id": "not_understanding",
+      "level": 0,
+      "l1_forms": [
+        "Ní thuigim",
+        "Níor thuig mé",
+        "Ní thuigim thú",
+        "Níor thuig mé é sin"
+      ],
+      "job": "Signals a breakdown in understanding, either now or about what was just said.",
+      "frequency": 5,
+      "transfer_risk": "Irish switches freely between present 'Ní thuigim' and past 'Níor thuig mé', but the target may prefer only one, so tense choice wobbles."
+    },
+    {
+      "id": "ask_repeat",
+      "level": 0,
+      "l1_forms": [
+        "Gabh mo leithscéal?",
+        "Cad é?",
+        "Céard?",
+        "Abair arís é",
+        "Arís, le do thoil"
+      ],
+      "job": "Asks the speaker to say it again.",
+      "frequency": 5,
+      "transfer_risk": "A bare 'Céard?/Cad?' is acceptable in Irish but can sound rude when transferred as a bare 'What?'; the imperative 'Abair arís é' can sound too blunt."
+    },
+    {
+      "id": "slow_down",
+      "level": 0,
+      "l1_forms": [
+        "Níos moille, le do thoil",
+        "Labhair níos moille",
+        "Go mall, le do thoil"
+      ],
+      "job": "Asks the speaker to slow down.",
+      "frequency": 3,
+      "transfer_risk": "The comparative 'níos moille' gets carried over without a verb, and the imperative plus 'le do thoil' may be too direct where the target expects a 'could you…' question."
+    },
+    {
+      "id": "learner_status",
+      "level": 0,
+      "l1_forms": [
+        "Tá mé ag foghlaim",
+        "Táim ag foghlaim",
+        "Níl ach beagán agam",
+        "Níl mórán … agam"
+      ],
+      "job": "Announces that you are a learner and have limited ability.",
+      "frequency": 4,
+      "transfer_risk": "The progressive 'ag foghlaim' and 'language at me' ('Níl mórán Fraincise agam') get calqued as 'I'm at learning' or 'there isn't much French at me'."
+    },
+    {
+      "id": "check_understood",
+      "level": 0,
+      "l1_forms": [
+        "An dtuigeann tú?",
+        "An dtuigeann tú mé?",
+        "… ceart?",
+        "An bhfuil a fhios agat?"
+      ],
+      "job": "Checks that the listener followed.",
+      "frequency": 4,
+      "transfer_risk": "'An bhfuil a fhios agat?' doubles as a filler like 'you know?', so learners overuse a literal 'do you know?' check in the target."
+    },
+    {
+      "id": "word_search",
+      "level": 0,
+      "l1_forms": [
+        "Cad é an focal ar …?",
+        "Conas a deir tú …?",
+        "Cén chaoi a ndeirtear …?",
+        "cad is ainm dó"
+      ],
+      "job": "Asks for or hunts for a missing word.",
+      "frequency": 4,
+      "transfer_risk": "'Focal ar' ('word on X') gets calqued with the wrong preposition, and the impersonal 'a ndeirtear' has no direct match."
+    },
+    {
+      "id": "hesitation_fillers",
+      "level": 0,
+      "l1_forms": [
+        "bhuel",
+        "ehm",
+        "abair",
+        "mar a déarfá",
+        "an rud sin",
+        "féach"
+      ],
+      "job": "Holds the floor while thinking.",
+      "frequency": 5,
+      "transfer_risk": "Fillers like 'abair' ('say') and 'mar a déarfá' get translated literally and sound odd instead of being swapped for the target's own fillers."
+    },
+    {
+      "id": "want_with_le_or_o",
+      "level": 1,
+      "l1_forms": [
+        "Ba mhaith liom …",
+        "Teastaíonn … uaim",
+        "Tá … uaim",
+        "Ar mhaith leat …?"
+      ],
+      "job": "Expresses a want or desire; the core request frame.",
+      "frequency": 5,
+      "transfer_risk": "The want is framed as 'it would be good with me' or 'X is from me', so learners mix up subject and object or say 'I would like' where the target says 'I want'."
+    },
+    {
+      "id": "where_is",
+      "level": 1,
+      "l1_forms": [
+        "Cá bhfuil …?",
+        "Cén áit a bhfuil …?",
+        "Cá háit …?"
+      ],
+      "job": "Asks where something is.",
+      "frequency": 5,
+      "transfer_risk": "Irish has two forms of 'to be' ('tá' and the copula 'is'), so learners agonise over which 'be' the target needs, or drop it."
+    },
+    {
+      "id": "how_much",
+      "level": 1,
+      "l1_forms": [
+        "Cé mhéad atá air?",
+        "Cé mhéad é sin?",
+        "Cad é an praghas?",
+        "Cé mhéad?"
+      ],
+      "job": "Asks the price of something.",
+      "frequency": 4,
+      "transfer_risk": "'Atá air' ('that is on it') gets calqued as a prepositional phrase; the target usually uses 'cost' or 'be'."
+    },
+    {
+      "id": "can_i_permission",
+      "level": 1,
+      "l1_forms": [
+        "An féidir liom …?",
+        "An bhfuil cead agam …?",
+        "An mbeadh sé ceart go leor …?",
+        "An dtig liom …?"
+      ],
+      "job": "Asks permission or whether something is possible.",
+      "frequency": 5,
+      "transfer_risk": "'Is féidir liom' ('it is possible with me') is impersonal, so learners struggle to produce a personal modal like 'can I'."
+    },
+    {
+      "id": "whats_going_on",
+      "level": 1,
+      "l1_forms": [
+        "Cad atá ar siúl?",
+        "Céard atá ag tarlú?",
+        "Cad é sin?",
+        "Cad atá ar bun?"
+      ],
+      "job": "Asks what is happening or what something is.",
+      "frequency": 4,
+      "transfer_risk": "Idioms like 'ar siúl' and 'ar bun' get rendered word for word ('on walking', 'on foot')."
+    },
+    {
+      "id": "politeness_markers",
+      "level": 1,
+      "l1_forms": [
+        "le do thoil",
+        "más é do thoil é",
+        "go raibh maith agat",
+        "GRMA",
+        "go raibh míle maith agat"
+      ],
+      "job": "Softens requests and gives thanks.",
+      "frequency": 5,
+      "transfer_risk": "'Go raibh maith agat' is a wish ('may good be at you'), and learners may expect a reply form like 'Go ndéanaí a mhaith duit' to exist in the target."
+    },
+    {
+      "id": "get_attention",
+      "level": 1,
+      "l1_forms": [
+        "Gabh mo leithscéal",
+        "A chara",
+        "Haigh",
+        "Dia duit"
+      ],
+      "job": "Gets a stranger's attention before a request.",
+      "frequency": 4,
+      "transfer_risk": "The vocative 'A chara' and the greeting-response pair 'Dia duit / Dia is Muire duit' have no counterpart, so learners over-address people or expect a ritual reply."
+    },
+    {
+      "id": "need_must",
+      "level": 1,
+      "l1_forms": [
+        "Caithfidh mé …",
+        "Tá orm …",
+        "Ní mór dom …",
+        "Tá … de dhíth orm"
+      ],
+      "job": "Expresses obligation or need.",
+      "frequency": 4,
+      "transfer_risk": "Obligation and need sit 'on' the person ('tá orm', 'de dhíth orm'), which gets calqued with the wrong preposition or subject."
+    },
+    {
+      "id": "have_possession",
+      "level": 1,
+      "l1_forms": [
+        "An bhfuil … agat?",
+        "Tá … agam",
+        "Níl … agam"
+      ],
+      "job": "Asks for or states availability or possession.",
+      "frequency": 5,
+      "transfer_risk": "Irish has no verb 'have', so learners avoid or mangle 'have' and produce 'is there X at you?'."
+    },
+    {
+      "id": "when_time",
+      "level": 1,
+      "l1_forms": [
+        "Cén t-am …?",
+        "Cathain …?",
+        "Cá huair …?"
+      ],
+      "job": "Asks about time and schedules.",
+      "frequency": 3,
+      "transfer_risk": "The target may use one 'when' where Irish has several, and the relative-clause verb forms that follow get carried over."
+    },
+    {
+      "id": "verb_echo_yes_no",
+      "level": 2,
+      "l1_forms": [
+        "Tá",
+        "Níl",
+        "Is ea",
+        "Sea",
+        "Ní hea",
+        "Beidh",
+        "Ní bheidh",
+        "Rinne",
+        "Ní dhearna"
+      ],
+      "job": "Answers yes or no by repeating the question's verb, positive or negative.",
+      "frequency": 5,
+      "transfer_risk": "Irish has no words for 'yes' or 'no', so learners echo the verb ('I am', 'it did') instead of a simple 'yes', which sounds clipped or odd."
+    },
+    {
+      "id": "agreeing",
+      "level": 2,
+      "l1_forms": [
+        "Go díreach",
+        "Is fíor duit",
+        "Aontaím leat",
+        "Ceart go leor",
+        "Cinnte",
+        "Muise"
+      ],
+      "job": "Agrees with and endorses what was said.",
+      "frequency": 5,
+      "transfer_risk": "'Is fíor duit' ('it is true for you') gets calqued; 'Muise' and 'Ceart go leor' carry nuances the target lacks."
+    },
+    {
+      "id": "reactions_exclamations",
+      "level": 2,
+      "l1_forms": [
+        "Dáiríre?",
+        "Ó, a Dhia!",
+        "Iontach!",
+        "Go hiontach!",
+        "Ní chreidim é!",
+        "Mo léan!",
+        "Maith thú!"
+      ],
+      "job": "Reacts emotionally to news.",
+      "frequency": 5,
+      "transfer_risk": "Religious exclamations ('a Dhia', 'a Mhuire') carry over and may sound stronger or more devout in the target."
+    },
+    {
+      "id": "echo_tag_questions",
+      "level": 2,
+      "l1_forms": [
+        "nach ea?",
+        "an ea?",
+        "nach bhfuil?",
+        "nach raibh?",
+        "nach mbeidh?"
+      ],
+      "job": "Tags a remark to invite confirmation, built from a matched verb.",
+      "frequency": 5,
+      "transfer_risk": "Learners expect the tag to match the verb, as in Irish, and stall in languages with a single invariant tag, or calque 'is it not?' everywhere."
+    },
+    {
+      "id": "backchannel",
+      "level": 2,
+      "l1_forms": [
+        "Sea",
+        "Mm",
+        "Ó?",
+        "An ea?",
+        "Ceart",
+        "Is ea, is ea"
+      ],
+      "job": "Keeps the speaker going and shows you are listening.",
+      "frequency": 5,
+      "transfer_risk": "'An ea?' ('is it?') as a back-channel gets calqued as a literal question that the other person then tries to answer."
+    },
+    {
+      "id": "giving_opinion_softly",
+      "level": 2,
+      "l1_forms": [
+        "Is dóigh liom",
+        "Sílim",
+        "Ceapaim",
+        "Measaim",
+        "B'fhéidir",
+        "Déarfainn"
+      ],
+      "job": "Adds a softened opinion.",
+      "frequency": 5,
+      "transfer_risk": "'Is dóigh liom' ('it is likely with me') is impersonal, so learners struggle with personal 'I think'; heavy hedging can sound unsure."
+    },
+    {
+      "id": "adding_thought",
+      "level": 2,
+      "l1_forms": [
+        "Agus rud eile",
+        "Ach",
+        "Mar sin féin",
+        "Chomh maith leis sin",
+        "Freisin"
+      ],
+      "job": "Adds another point or a contrast.",
+      "frequency": 4,
+      "transfer_risk": "Clauses get stacked with 'agus' (and) in the Irish narrative style, producing long run-on sentences in the target."
+    },
+    {
+      "id": "inviting_reply",
+      "level": 2,
+      "l1_forms": [
+        "Agus tusa?",
+        "Céard fútsa?",
+        "Cad a cheapann tú?",
+        "Cad a shíleann tú?",
+        "Nach ea?"
+      ],
+      "job": "Passes the turn and invites the other person's view.",
+      "frequency": 4,
+      "transfer_risk": "'Fútsa' ('under you', meaning 'about you') gets calqued with the wrong preposition."
+    },
+    {
+      "id": "discourse_markers",
+      "level": 2,
+      "l1_forms": [
+        "bhuel",
+        "mar sin",
+        "ar aon nós",
+        "pé scéal é",
+        "ar aon chaoi",
+        "anois"
+      ],
+      "job": "Steers topic shifts and wraps up.",
+      "frequency": 5,
+      "transfer_risk": "'Pé scéal é' ('whatever story it is') and 'anois' ('now') used as a sentence filler get translated literally."
+    },
+    {
+      "id": "understatement_litotes",
+      "level": 2,
+      "l1_forms": [
+        "Níl sé go dona",
+        "Ní miste liom",
+        "Níl locht air",
+        "Ní holc é"
+      ],
+      "job": "Gives praise or consent through negated understatement.",
+      "frequency": 4,
+      "transfer_risk": "Litotes like 'it's not bad' can sound lukewarm or negative in cultures that expect direct praise."
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "Níl a fhios agam.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "Ní thuigim.",
+      "en": "I don't understand."
+    },
+    {
+      "level": 0,
+      "l1": "Gabh mo leithscéal?",
+      "en": "Sorry? / Pardon?"
+    },
+    {
+      "level": 0,
+      "l1": "Abair arís é, le do thoil.",
+      "en": "Say it again, please."
+    },
+    {
+      "level": 0,
+      "l1": "Níos moille, le do thoil.",
+      "en": "Slower, please."
+    },
+    {
+      "level": 0,
+      "l1": "Tá mé ag foghlaim.",
+      "en": "I'm learning."
+    },
+    {
+      "level": 0,
+      "l1": "Níl ach beagán agam.",
+      "en": "I only have a little (of the language)."
+    },
+    {
+      "level": 0,
+      "l1": "Conas a deir tú … ?",
+      "en": "How do you say …?"
+    },
+    {
+      "level": 0,
+      "l1": "Cad is brí leis sin?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "An dtuigeann tú mé?",
+      "en": "Do you understand me?"
+    },
+    {
+      "level": 0,
+      "l1": "An labhraíonn tú Béarla?",
+      "en": "Do you speak English?"
+    },
+    {
+      "level": 1,
+      "l1": "Ba mhaith liom …",
+      "en": "I'd like …"
+    },
+    {
+      "level": 1,
+      "l1": "Cá bhfuil an leithreas?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "Cé mhéad atá air?",
+      "en": "How much is it?"
+    },
+    {
+      "level": 1,
+      "l1": "An féidir liom …?",
+      "en": "Can I …?"
+    },
+    {
+      "level": 1,
+      "l1": "An bhfuil … agat?",
+      "en": "Do you have …?"
+    },
+    {
+      "level": 1,
+      "l1": "Cad atá ar siúl?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "Cad é sin?",
+      "en": "What is that?"
+    },
+    {
+      "level": 1,
+      "l1": "Caithfidh mé imeacht.",
+      "en": "I have to go."
+    },
+    {
+      "level": 1,
+      "l1": "Teastaíonn cabhair uaim.",
+      "en": "I need help."
+    },
+    {
+      "level": 1,
+      "l1": "Cén t-am é?",
+      "en": "What time is it?"
+    },
+    {
+      "level": 1,
+      "l1": "Go raibh maith agat.",
+      "en": "Thank you."
+    },
+    {
+      "level": 1,
+      "l1": "Gabh mo leithscéal.",
+      "en": "Excuse me."
+    },
+    {
+      "level": 2,
+      "l1": "Is fíor duit.",
+      "en": "You're right."
+    },
+    {
+      "level": 2,
+      "l1": "Go díreach.",
+      "en": "Exactly."
+    },
+    {
+      "level": 2,
+      "l1": "Dáiríre?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "Go hiontach!",
+      "en": "Great!"
+    },
+    {
+      "level": 2,
+      "l1": "Is dóigh liom go …",
+      "en": "I think that …"
+    },
+    {
+      "level": 2,
+      "l1": "B'fhéidir.",
+      "en": "Maybe."
+    },
+    {
+      "level": 2,
+      "l1": "Agus tusa?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "Cad a cheapann tú?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "Níl sé go dona.",
+      "en": "It's not bad."
+    },
+    {
+      "level": 2,
+      "l1": "Tá sé go deas, nach bhfuil?",
+      "en": "It's nice, isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "Aontaím leat.",
+      "en": "I agree with you."
+    },
+    {
+      "level": 2,
+      "l1": "Ní aontaím.",
+      "en": "I don't agree."
+    },
+    {
+      "level": 2,
+      "l1": "Mise freisin.",
+      "en": "Me too."
+    }
+  ],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [
+      "agus",
+      "ach",
+      "nó",
+      "an",
+      "na",
+      "is",
+      "ar",
+      "le",
+      "do",
+      "de",
+      "i",
+      "sa",
+      "ag",
+      "ó",
+      "go",
+      "faoi",
+      "mé",
+      "tú",
+      "sé",
+      "sí",
+      "muid",
+      "sibh",
+      "siad",
+      "seo",
+      "sin",
+      "siúd",
+      "mo",
+      "do",
+      "a",
+      "ár",
+      "bhur",
+      "freisin",
+      "fós",
+      "anois",
+      "tá",
+      "bhí",
+      "beidh",
+      "é",
+      "í",
+      "iad",
+      "mar",
+      "nuair",
+      "má",
+      "dá"
+    ],
+    "negationWords": [
+      "ní",
+      "níl",
+      "níor",
+      "nach",
+      "nár",
+      "ná",
+      "gan",
+      "níorbh",
+      "char",
+      "cha"
+    ],
+    "npiTokens": [
+      "ar chor ar bith",
+      "ar bith",
+      "riamh",
+      "choíche",
+      "puinn",
+      "mórán",
+      "dada",
+      "faic",
+      "tada",
+      "a dhath",
+      "aon"
+    ],
+    "glossRules": {
+      "one_dialect": "Pick one variety (An Caighdeán Oifigiúil, with 'cad'/'conas') and never mix in 'céard'/'cén chaoi' or 'cad é'/'goidé' variants.",
+      "one_form_per_chunk": "Each target chunk always maps to exactly one fixed Irish string; no synonyms across lessons.",
+      "yes_no_as_verb_echo": "Gloss target 'yes/no' with the matching Irish verb echo (Tá/Níl, Is ea/Ní hea) of the prompt's verb; never invent a standalone yes-word.",
+      "possession_with_ag": "Gloss target 'have' with 'Tá … agam/agat'; gloss 'know (a fact)' with 'Tá a fhios agam'.",
+      "copula_vs_ta": "Use the copula 'is' for identity or classification and 'tá' for state or location, matching what an Irish speaker would naturally say.",
+      "prepositional_pronouns": "Always use fused prepositional pronouns (liom, agam, orm, uaim, duit), never preposition plus pronoun.",
+      "mutations_correct": "Write all lenition and eclipsis correctly (an bhfuil, cá bhfuil, mo theach); never strip mutations for simplicity.",
+      "want_frame": "Gloss target 'I want/I'd like' as 'Ba mhaith liom'; reserve 'Teastaíonn … uaim' for 'I need'.",
+      "politeness_suffix": "Gloss target please as a trailing 'le do thoil'; gloss thanks as 'Go raibh maith agat'.",
+      "tags_matched": "Gloss a target tag question with the Irish verb-matched tag (nach bhfuil?, nach ea?), consistent per prompt verb.",
+      "natural_word_order": "Keep Irish verb-subject-object order and natural idiom; never mirror the target's word order."
+    }
+  },
+  "version": "246ad36255bd",
+  "generated": {
+    "stage_key": "1308cc5a783a3923a1a1278dbe24f193bd952814c6ef41b6e20b62119a2c13c5",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "course_code": "swa_for_eng",
+  "target_lang": "swa",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Sijui",
+        "Sijui kabisa",
+        "Sina uhakika"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Sijui.",
+      "why": "Sijui is one fixed word that covers 'I don't know' and 'dunno', and it is learnt as a chunk."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Samahani?",
+        "Sielewi",
+        "Sijaelewa"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Samahani, sielewi.",
+      "why": "Samahani plus sielewi are two fixed chunks that cover every repair signal."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Rudia, tafadhali",
+        "Sema tena",
+        "Unaweza kurudia?"
+      ],
+      "example_known": "Could you say that again, please?",
+      "example_target": "Rudia, tafadhali.",
+      "why": "A bare command with tafadhali is normal and polite, so there are no modal verbs to build."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Polepole, tafadhali",
+        "Sema polepole"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Polepole, tafadhali.",
+      "why": "Polepole is a single adverb that is easy to say, and locals use it all the time."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Ninajifunza Kiswahili",
+        "Najua Kiswahili kidogo tu",
+        "Kiswahili changu si kizuri"
+      ],
+      "example_known": "I'm learning, I only know a little.",
+      "example_target": "Ninajifunza, najua kidogo tu.",
+      "why": "These are present-tense chunks, and 'kidogo tu' alone does the job."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Unasemaje ... kwa Kiswahili?",
+        "Hii inaitwaje?"
+      ],
+      "example_known": "How do you say 'spoon' in Swahili?",
+      "example_target": "Unasemaje 'spoon' kwa Kiswahili?",
+      "why": "It is one frame with an English slot, and 'Hii inaitwaje?' works for pointing at things."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Unaelewa?",
+        "Sivyo?",
+        "Umenielewa?"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "Unaelewa?",
+      "why": "A single verb with rising intonation needs no extra question word."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "eeh",
+        "yaani",
+        "basi",
+        "sasa"
+      ],
+      "example_known": "Um, I mean, it's far.",
+      "example_target": "Eeh, yaani, ni mbali.",
+      "why": "Yaani works like 'I mean/like', and eeh works like 'um'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Maana yake nini?",
+        "... ni nini?",
+        "Ina maana gani?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Maana yake nini?",
+      "why": "It is a fixed question with no verb to conjugate."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Naomba ...",
+        "Nataka ...",
+        "Naomba ..., tafadhali"
+      ],
+      "example_known": "Could I get some water, please?",
+      "example_target": "Naomba maji, tafadhali.",
+      "why": "Naomba ('I request') is the polite default, and it takes a noun with no modal verb."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "... iko wapi?",
+        "Kuna ... karibu?"
+      ],
+      "example_known": "Where's the bank?",
+      "example_target": "Benki iko wapi?",
+      "why": "'iko wapi' fits most loan nouns, and the agreement for other noun classes can come later."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Bei gani?",
+        "Ni bei gani?",
+        "Shilingi ngapi?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Bei gani?",
+      "why": "These two words cover every price question."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Naweza ...?",
+        "Je, naweza ...?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Naweza kukaa hapa?",
+      "why": "The frame is Naweza plus a ku- infinitive, which maps directly onto 'can I'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Kuna nini?",
+        "Vipi?",
+        "Mambo?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Kuna nini?",
+      "why": "'There is what?' is the natural Swahili phrasing, and Mambo/Vipi work as 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "tafadhali",
+        "asante",
+        "asante sana",
+        "hakuna shida",
+        "karibu"
+      ],
+      "example_known": "Thanks a lot! — No worries.",
+      "example_target": "Asante sana! — Hakuna shida.",
+      "why": "These are fixed words, and karibu also answers a thank-you."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Nahitaji ...",
+        "Lazima ..."
+      ],
+      "example_known": "I need a taxi.",
+      "example_target": "Nahitaji teksi.",
+      "why": "Nahitaji plus a noun avoids the subjunctive that comes after lazima."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Saa ngapi?",
+        "Lini?",
+        "Muda gani?"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "Inaanza saa ngapi?",
+      "why": "Saa ngapi and lini can be dropped onto the end of a verb."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Ndiyo",
+        "Sawa",
+        "Kweli",
+        "Kabisa"
+      ],
+      "example_known": "Yes, exactly!",
+      "example_target": "Ndiyo, kabisa!",
+      "why": "These are single invariant words."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Mmh",
+        "Ehe",
+        "Kweli?",
+        "Ndiyo",
+        "Naona"
+      ],
+      "example_known": "Uh-huh, really?",
+      "example_target": "Ehe, kweli?",
+      "why": "These are short sounds and words that need no grammar."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Kweli?",
+        "Safi!",
+        "Poa!",
+        "Pole!",
+        "Lo!",
+        "Hongera!"
+      ],
+      "example_known": "Oh no! — Nice!",
+      "example_target": "Pole! — Safi!",
+      "why": "Pole is the fixed sympathy reaction, and safi/poa mean 'nice/cool'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "sivyo?",
+        "si ndiyo?"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "Kuna joto, sivyo?",
+      "why": "One invariant tag replaces every English auxiliary tag."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Nadhani ...",
+        "Nafikiri ...",
+        "Kwa maoni yangu ..."
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Nadhani ni nzuri.",
+      "why": "Nadhani plus a clause maps one-to-one onto 'I think'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Mimi pia",
+        "Hata mimi",
+        "Na mimi"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Mimi pia.",
+      "why": "Mimi pia covers both 'too' and 'neither' and needs no auxiliary."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "kidogo",
+        "labda",
+        "tu",
+        "kama"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Ni ghali kidogo.",
+      "why": "These hedge particles are tacked on at the end, with no restructuring."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Na wewe?",
+        "Wewe je?",
+        "Unaonaje?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "Na wewe?",
+      "why": "This two-word chunk passes the turn back."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Siyo sana",
+        "Sidhani",
+        "Labda",
+        "Ndiyo, lakini ..."
+      ],
+      "example_known": "Hmm, I don't think so.",
+      "example_target": "Mmh, sidhani.",
+      "why": "Sidhani is the negative of nadhani, learnt as one chunk."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "basi",
+        "kwa hiyo",
+        "kwa kweli",
+        "kumbe",
+        "haya"
+      ],
+      "example_known": "Oh, actually it's closed!",
+      "example_target": "Kumbe imefungwa!",
+      "why": "Kumbe does the surprised 'oh, actually' job, and basi does 'so/anyway'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "noun_class_agreement",
+      "label": "Noun class agreement",
+      "weight": 5,
+      "cue": "\\b(ki|vi|m|wa|mi|ji|ma|u)[a-z]+ (ki|vi|m|wa|mi|li|ya|u|i|zi)[a-z]+",
+      "example": "Kitabu changu kiko wapi?",
+      "why": "The noun's class prefix echoes onto every adjective, possessive and verb, and English has nothing like it."
+    },
+    {
+      "id": "agglutinated_verb",
+      "label": "Whole sentence in one verb",
+      "weight": 5,
+      "cue": "\\b(ni|u|a|tu|m|wa)(na|li|ta|me)[a-z]{4,}",
+      "example": "Ninakupenda",
+      "why": "Subject, tense, object and root are fused into one word, so English speakers cannot find the word boundaries."
+    },
+    {
+      "id": "object_infix",
+      "label": "Object marker inside verb",
+      "weight": 4,
+      "cue": "(na|li|ta|me)(ni|ku|m|tu|wa)[a-z]+",
+      "example": "Alinipa",
+      "why": "The object pronoun sits before the verb root and inside the word, not after the verb as in English."
+    },
+    {
+      "id": "negative_tense_shift",
+      "label": "Negatives change tense marker and ending",
+      "weight": 4,
+      "cue": "\\b(si|hu|ha|hatu|ham|hawa)(ku|ja)?[a-z]+i\\b",
+      "example": "Sikula / Sijala",
+      "why": "The negative swaps the prefix, drops or changes the tense marker, and turns final -a into -i."
+    },
+    {
+      "id": "possessive_agreement",
+      "label": "Possessives agree with the thing owned",
+      "weight": 3,
+      "cue": "\\b(w|y|ch|v|z|l|k|p|m)(angu|ako|ake|etu|enu|ao)\\b",
+      "example": "Nyumba yangu / Kitabu changu",
+      "why": "'My' takes a different form for each noun class (wangu, yangu, changu, vyangu)."
+    },
+    {
+      "id": "swahili_time",
+      "label": "Clock offset by six hours",
+      "weight": 3,
+      "cue": "saa (moja|mbili|tatu|nne|tano|sita)",
+      "example": "Saa moja asubuhi",
+      "why": "Hours are counted from dawn, so saa moja means 7 o'clock, not 1."
+    },
+    {
+      "id": "negative_greetings",
+      "label": "Negative-form greetings",
+      "weight": 2,
+      "cue": "\\b(hujambo|sijambo|hamjambo)\\b",
+      "example": "Hujambo? — Sijambo.",
+      "why": "Literally 'you have no matter? — I have no matter', which looks like a negative to an English speaker."
+    },
+    {
+      "id": "kuwa_na_have",
+      "label": "'Have' is 'be with'",
+      "weight": 3,
+      "cue": "\\b(nina|una|ana|tuna|mna|wana|sina|huna|hana)\\b",
+      "example": "Nina swali",
+      "why": "Possession uses -na ('be with') plus a special negative (sina), with no separate verb 'have'."
+    },
+    {
+      "id": "karibu_polysemy",
+      "label": "Karibu multiple meanings",
+      "weight": 2,
+      "cue": "\\bkaribu",
+      "example": "Karibu! / Asante — karibu.",
+      "why": "One word means welcome, come in, you're welcome and near, so the meaning depends on context."
+    },
+    {
+      "id": "relative_infix",
+      "label": "Relative marker inside verb",
+      "weight": 3,
+      "cue": "[a-z]+(ye|o|cho|vyo|lo|yo|zo)[a-z]{2,}",
+      "example": "Mtu aliyekuja",
+      "why": "'Who/which' is buried inside the verb and agrees in class, so it is hard to spot when listening."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "prenasalized_initial",
+      "label": "Word-initial mb/nd/ng/nj",
+      "weight": 4,
+      "cue": "\\b(mb|nd|ng|nj)[aeiou]",
+      "example": "ndizi, mbuzi",
+      "why": "English never starts a word with a nasal plus stop, so learners insert a vowel ('endizi')."
+    },
+    {
+      "id": "syllabic_m",
+      "label": "Syllabic m before consonant",
+      "weight": 4,
+      "cue": "\\bm[bcdfghjklnprstvwyz]",
+      "example": "mtu, mzee",
+      "why": "The m forms its own syllable (m-tu), but learners add a schwa ('muh-tu') or drop the m."
+    },
+    {
+      "id": "velar_nasal_initial",
+      "label": "ng' at word start",
+      "weight": 4,
+      "cue": "ng'",
+      "example": "ng'ombe",
+      "why": "English has the 'ng' sound only at the end of words like 'sing', never word-initially."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure five-vowel system",
+      "weight": 3,
+      "cue": "[aeiou]",
+      "example": "Tafadhali",
+      "why": "English speakers diphthongise e and o and reduce unstressed vowels to schwa."
+    },
+    {
+      "id": "penultimate_stress",
+      "label": "Fixed penultimate stress",
+      "weight": 2,
+      "cue": "\\b[a-z]{6,}\\b",
+      "example": "ninakuPEnda",
+      "why": "Stress always falls on the second-last syllable and moves as suffixes are added, which English stress habits fight."
+    },
+    {
+      "id": "vowel_sequences",
+      "label": "Adjacent vowels as separate syllables",
+      "weight": 3,
+      "cue": "(aa|ee|ii|oo|uu|ia|ea|ua|ai)",
+      "example": "kuuliza, saa",
+      "why": "Each vowel is its own syllable, but learners merge them into one vowel or glide."
+    },
+    {
+      "id": "arabic_fricatives",
+      "label": "dh, th, gh from Arabic",
+      "weight": 2,
+      "cue": "(dh|th|gh)",
+      "example": "ghali, dhani, thelathini",
+      "why": "dh/th map to English 'this/thin', but gh is a velar fricative that English lacks."
+    },
+    {
+      "id": "ny_initial",
+      "label": "Palatal ny at word start",
+      "weight": 3,
+      "cue": "\\bny",
+      "example": "nyumba",
+      "why": "English only has this sound mid-word, as in 'canyon', so learners say 'nee-umba'."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped r",
+      "weight": 2,
+      "cue": "r",
+      "example": "rafiki",
+      "why": "An English approximant r sounds foreign, and r/l distinctions matter in many words."
+    },
+    {
+      "id": "final_vowels",
+      "label": "Never-dropped final vowels",
+      "weight": 2,
+      "cue": "[aeiou]\\b",
+      "example": "asante sana",
+      "why": "Every word ends in a full vowel that carries meaning, but English speakers clip or reduce it."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\b(si|hu|ha|hatu|ham|hawa)[a-z]+|\\bsi(yo)?\\b",
+      "note": "Negation changes the subject prefix and the tense marker, and present negatives end in -i, so it cannot be done by adding a 'not' word."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\bje\\b|\\?",
+      "note": "Rising intonation on a statement is enough, with optional je, so there is no inversion and no do-support."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(ni|si)\\b",
+      "note": "Invariant ni/si for 'is/isn't' is easy, but it is often dropped and is replaced by -ko/-po/-mo for location."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(ni|u|a|tu|m|wa|i|ki|vi|li|ya|zi)(li|me)[a-z]+",
+      "note": "The -li- past and -me- perfect slot into the verb, and the negative needs -ku- and a different prefix."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\b(ha)?(kuna|pana|mna)\\b",
+      "note": "Kuna/hakuna is one chunk that maps neatly onto 'there is/isn't'."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "[a-z]{3,}ni\\b|\\b(yu|i|ki|li|zi|wa|vi|ya|u|tu|m)(ko|po|mo)\\b",
+      "note": "Locative -ni suffixes replace prepositions, and 'is at' agrees with the noun class (yuko, iko, kiko)."
+    }
+  },
+  "version": "3cf826382341",
+  "generated": {
+    "stage_key": "f9635bdf1d6bc46271e45a9fc07fc48c4e249ddd9e7d0d55d86487bac079f461",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

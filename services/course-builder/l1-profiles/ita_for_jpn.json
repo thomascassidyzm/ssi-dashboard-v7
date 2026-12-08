@@ -1,0 +1,571 @@
+{
+  "course_code": "ita_for_jpn",
+  "target_lang": "ita",
+  "known_lang": "jpn",
+  "known_profile_version": "6e4c08b7250c",
+  "pragmatic_map": [
+    {
+      "id": "sumimasen_opener",
+      "target_forms": [
+        "Scusi",
+        "Scusi, un attimo?",
+        "Scusi, una domanda"
+      ],
+      "example_known": "すみません、ちょっといいですか",
+      "example_target": "Scusi, un attimo?",
+      "why": "Scusi gets attention and apologises in one word, just like すみません."
+    },
+    {
+      "id": "wakaranai",
+      "target_forms": [
+        "Non capisco",
+        "Scusi?",
+        "Come?"
+      ],
+      "example_known": "わかりません",
+      "example_target": "Non capisco.",
+      "why": "One fixed chunk. Non before the verb is the only new piece."
+    },
+    {
+      "id": "mou_ichido",
+      "target_forms": [
+        "Può ripetere, per favore?",
+        "Come?",
+        "Scusi, può ripetere?"
+      ],
+      "example_known": "もう一度お願いします",
+      "example_target": "Può ripetere, per favore?",
+      "why": "Per favore works like お願いします, and Può ripetere is a reusable polite request frame."
+    },
+    {
+      "id": "yukkuri",
+      "target_forms": [
+        "Più piano, per favore",
+        "Può parlare più piano?"
+      ],
+      "example_known": "ゆっくりお願いします",
+      "example_target": "Più piano, per favore.",
+      "why": "It needs no verb and maps directly onto adverb + お願いします."
+    },
+    {
+      "id": "benkyouchuu",
+      "target_forms": [
+        "Sto imparando l'italiano",
+        "Parlo solo un po' di italiano",
+        "Parlo poco"
+      ],
+      "example_known": "勉強中です",
+      "example_target": "Sto imparando l'italiano.",
+      "why": "A plain statement does the job. Self-deprecating まだ下手 is not expected in Italian."
+    },
+    {
+      "id": "nan_te_iu",
+      "target_forms": [
+        "Come si dice ...?",
+        "Come si dice in italiano?",
+        "Come si chiama?"
+      ],
+      "example_known": "これは何て言いますか",
+      "example_target": "Come si dice questo in italiano?",
+      "why": "One frame, Come si dice, covers asking for a word and recalling a forgotten one."
+    },
+    {
+      "id": "kakunin",
+      "target_forms": [
+        "Cioè ...?",
+        "..., vero?",
+        "Quindi ...?"
+      ],
+      "example_known": "つまり明日ですか",
+      "example_target": "Cioè, domani?",
+      "why": "Cioè plus a restated word with rising intonation equals つまり〜？."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "Allora...",
+        "Ehm...",
+        "Cioè..."
+      ],
+      "example_known": "えーと",
+      "example_target": "Allora...",
+      "why": "Allora is the default Italian floor-holder, exactly the job of えーと."
+    },
+    {
+      "id": "hai_listening",
+      "target_forms": [
+        "Mhm",
+        "Ah",
+        "Sì sì"
+      ],
+      "example_known": "はい",
+      "example_target": "Mhm.",
+      "why": "A repeated sì can sound like agreement, so Mhm or Ah keeps the 'just listening' meaning."
+    },
+    {
+      "id": "chotto_trail",
+      "target_forms": [
+        "Mah...",
+        "Eh, è un po' difficile...",
+        "Non so..."
+      ],
+      "example_known": "それはちょっと…",
+      "example_target": "Eh, è un po' difficile...",
+      "why": "A bare trailing-off may be missed. Un po' difficile carries the same soft refusal and is understood."
+    },
+    {
+      "id": "noun_kudasai",
+      "target_forms": [
+        "... , per favore",
+        "Vorrei ...",
+        "Un/Una ..., per favore"
+      ],
+      "example_known": "コーヒーをください",
+      "example_target": "Un caffè, per favore.",
+      "why": "Noun + per favore mirrors noun + お願いします exactly."
+    },
+    {
+      "id": "tai_desu_wanting",
+      "target_forms": [
+        "Vorrei + infinitive",
+        "Vorrei + noun"
+      ],
+      "example_known": "駅に行きたいんですが",
+      "example_target": "Vorrei andare alla stazione.",
+      "why": "Vorrei covers both たい and ほしい politely with one unchanging form."
+    },
+    {
+      "id": "n_desu_ga_trailing",
+      "target_forms": [
+        "Ho un problema...",
+        "..., può aiutarmi?",
+        "Scusi, ..."
+      ],
+      "example_known": "鍵をなくしたんですが…",
+      "example_target": "Ho perso la chiave... può aiutarmi?",
+      "why": "Italians expect the request to be voiced, so the learner adds the fixed tag può aiutarmi?."
+    },
+    {
+      "id": "doko_desu_ka",
+      "target_forms": [
+        "Dov'è ...?",
+        "Dove sono ...?",
+        "C'è ...?"
+      ],
+      "example_known": "トイレはどこですか",
+      "example_target": "Dov'è il bagno?",
+      "why": "The question word comes first. Dov'è + noun is a single frame."
+    },
+    {
+      "id": "ikura_cost",
+      "target_forms": [
+        "Quanto costa?",
+        "Quant'è?",
+        "Quanto costa questo?"
+      ],
+      "example_known": "これ、いくら？",
+      "example_target": "Quanto costa questo?",
+      "why": "Quanto costa is a fixed chunk, and Quant'è handles 全部で at the till."
+    },
+    {
+      "id": "te_mo_ii_permission",
+      "target_forms": [
+        "Posso + infinitive?",
+        "Si può ...?",
+        "Posso?"
+      ],
+      "example_known": "写真を撮ってもいいですか",
+      "example_target": "Posso fare una foto?",
+      "why": "Posso + infinitive replaces the whole 〜てもいいですか with no conjugation."
+    },
+    {
+      "id": "dropped_subject",
+      "target_forms": [
+        "Vado",
+        "Voglio",
+        "Non capisco",
+        "Va bene"
+      ],
+      "example_known": "行きたい",
+      "example_target": "Voglio andare.",
+      "why": "Italian also drops the subject, but the verb ending must show who is acting."
+    },
+    {
+      "id": "kore_sore_are_pointing",
+      "target_forms": [
+        "questo",
+        "questa",
+        "quello",
+        "quella"
+      ],
+      "example_known": "あれをください",
+      "example_target": "Quello, per favore.",
+      "why": "Italian has only two terms, so both それ and あれ become quello."
+    },
+    {
+      "id": "nan_desu_ka_situation",
+      "target_forms": [
+        "Che cos'è?",
+        "Cosa succede?",
+        "Cos'è successo?"
+      ],
+      "example_known": "どうしたんですか",
+      "example_target": "Cosa succede?",
+      "why": "Two fixed chunks cover 'what is it' and 'what's going on'."
+    },
+    {
+      "id": "aizuchi_hai",
+      "target_forms": [
+        "Ah, sì?",
+        "Capito",
+        "Ho capito",
+        "Ecco"
+      ],
+      "example_known": "なるほど",
+      "example_target": "Ho capito.",
+      "why": "Capito confirms receipt without implying agreement."
+    },
+    {
+      "id": "chotto_refusal",
+      "target_forms": [
+        "No, grazie",
+        "Grazie, sono a posto",
+        "Grazie, va bene così"
+      ],
+      "example_known": "結構です",
+      "example_target": "No, grazie.",
+      "why": "A direct No, grazie is fully polite in Italian, whereas ちょっと… may be read as hesitation."
+    },
+    {
+      "id": "aizuchi_backchannel",
+      "target_forms": [
+        "Mhm",
+        "Sì sì",
+        "Ah",
+        "Davvero?"
+      ],
+      "example_known": "へえ",
+      "example_target": "Ah, davvero?",
+      "why": "Italian backchannels are fewer and more expressive, and Ah, davvero? covers へえ."
+    },
+    {
+      "id": "sentence_final_ne_tag",
+      "target_forms": [
+        "..., eh?",
+        "..., vero?",
+        "..., no?"
+      ],
+      "example_known": "暑いですね",
+      "example_target": "Fa caldo, eh?",
+      "why": "A tag word at the end works exactly like ね."
+    },
+    {
+      "id": "sou_agreement",
+      "target_forms": [
+        "Esatto",
+        "Infatti",
+        "Già",
+        "Ah, sì?"
+      ],
+      "example_known": "そうですね",
+      "example_target": "Sì, infatti.",
+      "why": "Infatti agrees, and Ah, sì? acknowledges news (そうなんですか)."
+    },
+    {
+      "id": "surprise_reaction",
+      "target_forms": [
+        "Davvero?",
+        "Ma dai!",
+        "No!"
+      ],
+      "example_known": "本当？",
+      "example_target": "Davvero?",
+      "why": "Davvero? and Ma dai! are fixed reactions that keep the speaker going."
+    },
+    {
+      "id": "empathic_evaluation",
+      "target_forms": [
+        "Che bello!",
+        "Che peccato!",
+        "Che fatica!",
+        "Fantastico!"
+      ],
+      "example_known": "大変だね",
+      "example_target": "Che fatica!",
+      "why": "Che + word is one reusable template for every evaluation."
+    },
+    {
+      "id": "adding_with_kedo_shi",
+      "target_forms": [
+        "Però...",
+        "Ma...",
+        "E poi...",
+        "Anche"
+      ],
+      "example_known": "高いけど…",
+      "example_target": "È caro, però...",
+      "why": "Però can trail at the end of a sentence just like けど."
+    },
+    {
+      "id": "hedging_softeners",
+      "target_forms": [
+        "Forse",
+        "Secondo me",
+        "Penso di sì",
+        "Un po'"
+      ],
+      "example_known": "いいかも",
+      "example_target": "Forse va bene.",
+      "why": "Forse and secondo me soften opinions without needing the subjunctive."
+    },
+    {
+      "id": "echo_repetition",
+      "target_forms": [
+        "A + place?",
+        "Ah, ...!",
+        "...?"
+      ],
+      "example_known": "京都ですか",
+      "example_target": "A Kyoto?",
+      "why": "Echoing the key word with rising intonation works the same way in Italian."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "E tu?",
+        "E Lei?",
+        "Che ne pensi?"
+      ],
+      "example_known": "〇〇さんは？",
+      "example_target": "E tu?",
+      "why": "E tu? is the direct equivalent of name + は？."
+    },
+    {
+      "id": "onaji_shared_experience",
+      "target_forms": [
+        "Anch'io",
+        "Anche a me",
+        "Ti capisco",
+        "Uguale"
+      ],
+      "example_known": "私も",
+      "example_target": "Anch'io.",
+      "why": "Anch'io equals 私も, and Ti capisco equals わかる."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "Allora",
+        "Ehm",
+        "Tipo",
+        "Mah"
+      ],
+      "example_known": "なんか",
+      "example_target": "Tipo...",
+      "why": "Tipo does the vague-softening job of なんか, and Mah does まあ."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 4,
+      "cue": "\\b(vorrei|voglio|prendo|ho|cerco)\\s+\\w+",
+      "example": "Prendo un caffè.",
+      "why": "Japanese is verb-final, so learners wait for the verb or put it last."
+    },
+    {
+      "id": "articles_gender",
+      "label": "Articles and gender",
+      "weight": 4,
+      "cue": "\\b(il|lo|la|gli|le|un|una|uno)\\b",
+      "example": "il vino, la birra",
+      "why": "Japanese has no articles or gender, so these words are dropped or chosen at random."
+    },
+    {
+      "id": "verb_person_endings",
+      "label": "Person endings on verbs",
+      "weight": 4,
+      "cue": "\\b\\w+(iamo|ate|ete|ite|ano|ono)\\b",
+      "example": "Andiamo? / Vanno.",
+      "why": "Japanese verbs never change for person, so the subject hidden in the ending is missed."
+    },
+    {
+      "id": "lei_formal",
+      "label": "Lei as polite 'you'",
+      "weight": 3,
+      "cue": "\\blei\\b|\\bpu[oò]",
+      "example": "Lei è italiano?",
+      "why": "Polite 'you' is the third-person she-form, which is easily heard as 'she'."
+    },
+    {
+      "id": "negative_question_answers",
+      "label": "Sì/no to negative questions",
+      "weight": 4,
+      "cue": "\\bnon\\b.*\\?",
+      "example": "Non vieni? – No, non vengo.",
+      "why": "Japanese はい agrees with the negation, but Italian sì/no follows the fact, so answers get reversed."
+    },
+    {
+      "id": "articulated_prepositions",
+      "label": "Fused preposition + article",
+      "weight": 3,
+      "cue": "\\b(al|alla|allo|ai|alle|del|della|dei|nel|nella|nei|dal|dalla|sul|sulla)\\b",
+      "example": "Vado alla stazione.",
+      "why": "Fused forms are unrecognisable as a + la, and they sit before the noun, unlike particles."
+    },
+    {
+      "id": "clitic_pronouns",
+      "label": "Object pronouns before verb",
+      "weight": 3,
+      "cue": "\\b(lo|la|li|le|mi|ti|ci|ne)\\s+(prendo|vedo|capisco|piace|dai|do)\\b",
+      "example": "Lo prendo.",
+      "why": "Japanese drops objects, and Italian clitics look like articles placed before the verb."
+    },
+    {
+      "id": "double_negation",
+      "label": "Non + niente/mai",
+      "weight": 2,
+      "cue": "\\bnon\\b.*(niente|nessuno|mai|pi[uù])",
+      "example": "Non ho niente.",
+      "why": "Two negatives make one negative, which is read as cancelling or as unnecessary."
+    },
+    {
+      "id": "essere_stare_ce",
+      "label": "Essere / stare / c'è",
+      "weight": 3,
+      "cue": "c['’]è|\\bci sono\\b|\\b(sto|sta|stai)\\b",
+      "example": "C'è un bar? / Come stai?",
+      "why": "Three Italian forms split です/ある/いる differently from Japanese."
+    },
+    {
+      "id": "adjective_after_noun",
+      "label": "Adjective after noun",
+      "weight": 2,
+      "cue": "\\w+\\s+(rosso|rossa|bianco|bianca|grande|piccolo|piccola|italiano|italiana)\\b",
+      "example": "vino rosso",
+      "why": "Japanese modifiers always come first, so the order gets flipped."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "l_r_contrast",
+      "label": "l vs r",
+      "weight": 4,
+      "cue": "l",
+      "example": "caro / calo",
+      "why": "Japanese ら行 merges both sounds, so l and r collapse into one flap."
+    },
+    {
+      "id": "rolled_r",
+      "label": "Trilled r / rr",
+      "weight": 4,
+      "cue": "rr|\\br|r[^aeiou]",
+      "example": "Roma, birra",
+      "why": "Japanese has only a single flap. The initial and double trill is new."
+    },
+    {
+      "id": "geminates",
+      "label": "Double consonants",
+      "weight": 3,
+      "cue": "([bcdfglmnprstvz])\\1",
+      "example": "pala / palla",
+      "why": "っ helps with tt and pp, but ll, rr and vv geminates have no Japanese model."
+    },
+    {
+      "id": "final_consonant",
+      "label": "Word-final consonants",
+      "weight": 3,
+      "cue": "\\b(per|con|il|non|in|un|del|al|bar)\\b",
+      "example": "per favore, non",
+      "why": "Learners add a vowel, producing peru and nonu, because Japanese has no final consonants except ん."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Consonant clusters",
+      "weight": 3,
+      "cue": "str|spr|scr|spl|[bcdfgptv][lr]",
+      "example": "strada, prego",
+      "why": "Epenthetic vowels get inserted, giving sutorada."
+    },
+    {
+      "id": "si_ti_di_tu",
+      "label": "si/ti/di/tu/du",
+      "weight": 3,
+      "cue": "si|ti|di|tu|du",
+      "example": "Sì, tipo di tutto",
+      "why": "Japanese turns these into shi, chi, ji, tsu and zu."
+    },
+    {
+      "id": "f_v",
+      "label": "Labiodental f and v",
+      "weight": 3,
+      "cue": "f|v",
+      "example": "favore, vino",
+      "why": "Japanese f is bilabial and v becomes b, so vino sounds like bino."
+    },
+    {
+      "id": "gli_palatal",
+      "label": "gli /ʎ/",
+      "weight": 3,
+      "cue": "gli",
+      "example": "figlio, voglio",
+      "why": "Japanese has no palatal lateral, so gli is heard as ri or ji."
+    },
+    {
+      "id": "stress_length",
+      "label": "Stress accent and final stress",
+      "weight": 3,
+      "cue": "[àèéìòù]",
+      "example": "città, perché",
+      "why": "Japanese pitch accent ignores stress, so stressed-vowel lengthening and final stress are missed."
+    },
+    {
+      "id": "z_affricate",
+      "label": "z as ts/dz",
+      "weight": 2,
+      "cue": "z",
+      "example": "pizza, zero",
+      "why": "z is read as Japanese ざ /z/ rather than ts or dz."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\bnon\\b",
+      "note": "A single invariant non before the verb is easy, though its position is the opposite of 〜ない."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?",
+      "note": "Rising intonation alone makes a question, like dropping か. No inversion is needed."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(sono|sei|siamo|siete)\\b|(^|\\s)è(\\s|$)",
+      "note": "Essere conjugates by person, and です is split across essere, stare and c'è."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(ho|hai|ha|abbiamo|avete|hanno|sono|siamo)\\s+\\w+(at|ut|it)[oaie]\\b",
+      "note": "Two-part avere/essere + participle with auxiliary choice and agreement, versus the single Japanese 〜た."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "c['’]è|\\bci sono\\b",
+      "note": "C'è / ci sono covers both ある and いる with no animacy split, but singular and plural must match."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(a|in|da|al|alla|nel|nella|dal|dalla|qui|qua)\\b",
+      "note": "Prepositions come before the noun and fuse with articles, and the choice of a, in or da does not map one-to-one onto に or で."
+    }
+  },
+  "version": "f34a3b855bff",
+  "generated": {
+    "stage_key": "a04093364c7c5f3c6a7f1d9b58d5cb157609750d473b976c84828c3523274c8e",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

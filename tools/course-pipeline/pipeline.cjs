@@ -6,7 +6,7 @@
  *   node tools/course-pipeline/pipeline.cjs build <course> --seeds 1-30 [--dry-run] [--refresh] [--model opus]
  *   node tools/course-pipeline/pipeline.cjs stale <course>|--all          what a rebuild would re-run, and why
  *   node tools/course-pipeline/pipeline.cjs fingerprint <course> [--seeds a-b]
- *   node tools/course-pipeline/pipeline.cjs profile <course>|--active [--write-contract] [--refresh]   known + pair L1 profiles (link 3)
+ *   node tools/course-pipeline/pipeline.cjs profile <course>|--active [--install-contract] [--refresh]   known + pair L1 profiles (link 3)
  *   node tools/course-pipeline/pipeline.cjs sequence <course> [--load] [--refresh]   known-language path + pair order (link 3)
  *
  * Build is content-addressed: every model call is a stage-cache key, every write a replace-mode upsert on Popty's
@@ -149,7 +149,9 @@ async function profile(course) {
         // Every profile renders its contract; the rendered file is committed beside the profile.
         fs.writeFileSync(path.join(renderDir, `${c}.contract.cjs`), P.renderContract(p))
         let installed = 'rendered'
-        if (flag('--write-contract')) {
+        // Installing is a deliberate promotion, never a side effect: a contract in docs/pair-contracts switches ON the
+        // blocking known-vocab check in routes/seed-complete.cjs (whatever `ratified` says), so it takes its own flag.
+        if (flag('--install-contract')) {
           // Install into docs/pair-contracts only where it displaces nothing hand-made: the pair resolves to NO
           // contract today (not even the _default_eng / _known_* fallbacks loadPairContract lends), or its own file is
           // a generated one. Never for the protected courses. Everywhere else it stays rendered beside the profile.
@@ -215,5 +217,5 @@ async function sequence(course) {
 
 const [cmd, course] = args
 const run = { build, stale, fingerprint, profile, sequence }[cmd]
-if (!run || !course) { console.error('usage: pipeline.cjs build <course> --seeds a-b [--dry-run] | stale <course>|--all | fingerprint <course> [--seeds a-b] | profile <course>|--active [--write-contract] | sequence <course> [--load]'); process.exit(2) }
+if (!run || !course) { console.error('usage: pipeline.cjs build <course> --seeds a-b [--dry-run] | stale <course>|--all | fingerprint <course> [--seeds a-b] | profile <course>|--active [--install-contract] | sequence <course> [--load]'); process.exit(2) }
 run(course).catch((e) => { console.error(e.message); process.exit(1) })

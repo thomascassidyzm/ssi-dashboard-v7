@@ -1,0 +1,603 @@
+{
+  "course_code": "eng_for_kor",
+  "target_lang": "eng",
+  "known_lang": "kor",
+  "known_profile_version": "37550ae3e423",
+  "pragmatic_map": [
+    {
+      "id": "ne_huh_repair",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "What?"
+      ],
+      "example_known": "네? 뭐라고요?",
+      "example_target": "Sorry?",
+      "why": "English uses one rising 'Sorry?' for the same instant repair signal, so it is one fixed chunk with no verb to build."
+    },
+    {
+      "id": "jal_moreugesseoyo",
+      "target_forms": [
+        "I'm not sure.",
+        "I don't know.",
+        "Hmm, maybe."
+      ],
+      "example_known": "잘 모르겠어요.",
+      "example_target": "I'm not sure.",
+      "why": "'I'm not sure' is the soft, face-saving equivalent and avoids a blunt 'I don't know'."
+    },
+    {
+      "id": "dasi_hanbeon",
+      "target_forms": [
+        "Again, please.",
+        "Could you say that again?",
+        "One more time, please."
+      ],
+      "example_known": "다시 한 번 말해 주세요.",
+      "example_target": "Could you say that again?",
+      "why": "This is a fixed polite request chunk, and 'Again, please' works as a minimal fallback."
+    },
+    {
+      "id": "cheoncheonhi",
+      "target_forms": [
+        "Slowly, please.",
+        "Could you speak more slowly?"
+      ],
+      "example_known": "좀 천천히요.",
+      "example_target": "Slowly, please.",
+      "why": "Adverb plus 'please' mirrors 천천히요 exactly and needs no grammar."
+    },
+    {
+      "id": "baeuneun_jung",
+      "target_forms": [
+        "I'm learning English.",
+        "My English isn't very good.",
+        "I only speak Korean.",
+        "I'm a beginner."
+      ],
+      "example_known": "아직 잘 못해요.",
+      "example_target": "My English isn't very good.",
+      "why": "English needs an explicit subject here, but these chunks are fixed and do the same expectation-lowering job."
+    },
+    {
+      "id": "filler_eum_geu",
+      "target_forms": [
+        "Um…",
+        "Uh…",
+        "Well…",
+        "How do you say…",
+        "You know…"
+      ],
+      "example_known": "그거 있잖아요…",
+      "example_target": "How do you say…",
+      "why": "English fillers hold the turn the same way, and 'How do you say…' replaces 그거 있잖아요."
+    },
+    {
+      "id": "geureonikka_reformulate",
+      "target_forms": [
+        "I mean…",
+        "So…",
+        "What I mean is…"
+      ],
+      "example_known": "제 말은…",
+      "example_target": "I mean…",
+      "why": "'I mean' is the short, high-frequency rephrase marker."
+    },
+    {
+      "id": "ihae_check",
+      "target_forms": [
+        "Okay?",
+        "You know what I mean?",
+        "Does that make sense?"
+      ],
+      "example_known": "무슨 말인지 아시죠?",
+      "example_target": "You know what I mean?",
+      "why": "English checks understanding with fixed tag chunks instead of a verb ending."
+    },
+    {
+      "id": "joesonghande_preface",
+      "target_forms": [
+        "Excuse me,",
+        "Sorry, but…",
+        "Sorry to bother you,"
+      ],
+      "example_known": "저기 죄송한데요…",
+      "example_target": "Excuse me…",
+      "why": "'Excuse me' is the standard apologetic opener before interrupting or asking."
+    },
+    {
+      "id": "al_gesseoyo",
+      "target_forms": [
+        "Okay.",
+        "I see.",
+        "Got it.",
+        "Sure."
+      ],
+      "example_known": "아 네, 알겠습니다.",
+      "example_target": "Okay, got it.",
+      "why": "These short tokens confirm understanding without building a sentence."
+    },
+    {
+      "id": "subject_drop",
+      "target_forms": [
+        "Water, please.",
+        "Where is it?",
+        "How much is it?",
+        "I'd like water."
+      ],
+      "example_known": "물 주세요.",
+      "example_target": "Water, please.",
+      "why": "English requires a subject, so learners can either use noun-plus-'please' or include a dummy 'it'."
+    },
+    {
+      "id": "juseyo_request",
+      "target_forms": [
+        "… please.",
+        "Can I have …?",
+        "Could you …, please?"
+      ],
+      "example_known": "이거 주세요.",
+      "example_target": "Can I have this, please?",
+      "why": "'Can I have X' and 'X, please' cover ordering the way 주세요 does, as one fixed frame."
+    },
+    {
+      "id": "verb_final_order",
+      "target_forms": [
+        "Where's the bathroom?",
+        "A coffee, please.",
+        "Can I have a coffee?"
+      ],
+      "example_known": "화장실 어디예요?",
+      "example_target": "Where's the bathroom?",
+      "why": "English puts the question word and verb first; learning fixed frames avoids having to reorder."
+    },
+    {
+      "id": "intonation_only_question",
+      "target_forms": [
+        "Okay?",
+        "Are you okay?",
+        "Is it okay?",
+        "Is this …?"
+      ],
+      "example_known": "괜찮아요?",
+      "example_target": "Are you okay?",
+      "why": "Rising 'Okay?' works like Korean, but full questions need am/is/are or do inverted at the front."
+    },
+    {
+      "id": "eodi_isseoyo",
+      "target_forms": [
+        "Where is …?",
+        "Where's the …?",
+        "Where are …?"
+      ],
+      "example_known": "역이 어디예요?",
+      "example_target": "Where's the station?",
+      "why": "'Where's the X?' is one fixed chunk that replaces both 있어요 and 예요."
+    },
+    {
+      "id": "eolmayeyo",
+      "target_forms": [
+        "How much is it?",
+        "How much is this?",
+        "How much altogether?"
+      ],
+      "example_known": "이거 얼마예요?",
+      "example_target": "How much is this?",
+      "why": "This is a single fixed price chunk."
+    },
+    {
+      "id": "demonstrative_pointing",
+      "target_forms": [
+        "this",
+        "that",
+        "this one",
+        "that one",
+        "here",
+        "there"
+      ],
+      "example_known": "저거 주세요.",
+      "example_target": "That one, please.",
+      "why": "English has a two-way this/that split, so 그거 and 저거 both become 'that'."
+    },
+    {
+      "id": "sipeoyo_want",
+      "target_forms": [
+        "I want to …",
+        "I'd like to …",
+        "I need …"
+      ],
+      "example_known": "가고 싶어요.",
+      "example_target": "I want to go.",
+      "why": "'I want to' plus a verb is the frame, and 'I'd like to' is its polite version."
+    },
+    {
+      "id": "permission_doeyo",
+      "target_forms": [
+        "Can I …?",
+        "Is it okay if I …?",
+        "Is that possible?"
+      ],
+      "example_known": "앉아도 돼요?",
+      "example_target": "Can I sit here?",
+      "why": "'Can I + verb?' is the one fixed permission frame."
+    },
+    {
+      "id": "no_articles_plural",
+      "target_forms": [
+        "a/an …",
+        "two tickets",
+        "three apples",
+        "some water"
+      ],
+      "example_known": "표 두 장 주세요.",
+      "example_target": "Two tickets, please.",
+      "why": "English uses number plus plural -s with no counter word, and needs 'a' for single countable things."
+    },
+    {
+      "id": "jeogiyo_attention",
+      "target_forms": [
+        "Excuse me!",
+        "Hi, excuse me."
+      ],
+      "example_known": "저기요!",
+      "example_target": "Excuse me!",
+      "why": "'Excuse me' is the one polite attention-getter; 'Here!' does not work in English."
+    },
+    {
+      "id": "mwo_haeyo_situation",
+      "target_forms": [
+        "What are you doing?",
+        "What's going on?",
+        "What's wrong?",
+        "What happened?"
+      ],
+      "example_known": "무슨 일이에요?",
+      "example_target": "What's going on?",
+      "why": "These are fixed 'what' chunks for each situation."
+    },
+    {
+      "id": "agreement_backchannel_ne_geuchi",
+      "target_forms": [
+        "Yeah.",
+        "Uh-huh.",
+        "Right.",
+        "Exactly.",
+        "Mm-hm."
+      ],
+      "example_known": "그쵸, 맞아요.",
+      "example_target": "Yeah, right.",
+      "why": "English backchannels are less frequent but just as short."
+    },
+    {
+      "id": "sentence_final_tag_ji_jiyo",
+      "target_forms": [
+        "…, right?",
+        "…, isn't it?",
+        "You know, …"
+      ],
+      "example_known": "덥죠?",
+      "example_target": "It's hot, right?",
+      "why": "The invariant tag ', right?' does the job of -죠 without matching auxiliaries."
+    },
+    {
+      "id": "reaction_exclamatives",
+      "target_forms": [
+        "Wow!",
+        "Really?",
+        "Seriously?",
+        "No way!",
+        "Oh my God!",
+        "Oh no!"
+      ],
+      "example_known": "헐, 진짜?",
+      "example_target": "No way! Really?",
+      "why": "These are one-word reactions that work as a whole turn, just like Korean."
+    },
+    {
+      "id": "realization_marker_neyo_guna",
+      "target_forms": [
+        "Oh, I see.",
+        "Oh, really?",
+        "Oh, nice!",
+        "Ah, okay."
+      ],
+      "example_known": "아~ 그렇구나.",
+      "example_target": "Oh, I see.",
+      "why": "English marks realization with 'Oh' plus a short tag rather than a verb ending."
+    },
+    {
+      "id": "adding_on_geurigo_geuraeseo",
+      "target_forms": [
+        "And…",
+        "But…",
+        "So…",
+        "Oh, and…",
+        "By the way…"
+      ],
+      "example_known": "아 그리고…",
+      "example_target": "Oh, and…",
+      "why": "Sentence-initial connectors work the same way in English."
+    },
+    {
+      "id": "softened_opinion_geot_gata",
+      "target_forms": [
+        "I think…",
+        "Maybe…",
+        "kind of",
+        "a little",
+        "Don't you think?"
+      ],
+      "example_known": "좀 비싼 것 같아요.",
+      "example_target": "I think it's a little expensive.",
+      "why": "'I think' at the front replaces -것 같아요 at the end."
+    },
+    {
+      "id": "me_too_do_particle",
+      "target_forms": [
+        "Me too.",
+        "Same here.",
+        "Me neither.",
+        "I do too."
+      ],
+      "example_known": "저도요.",
+      "example_target": "Me too.",
+      "why": "'Me too' is the direct chunk, but a negative needs 'Me neither'."
+    },
+    {
+      "id": "inviting_reply_eottae",
+      "target_forms": [
+        "What about you?",
+        "How about you?",
+        "What do you think?",
+        "And you?"
+      ],
+      "example_known": "너는?",
+      "example_target": "What about you?",
+      "why": "'What about you?' hands over the turn with one fixed chunk."
+    },
+    {
+      "id": "empathy_marker_geureotguna",
+      "target_forms": [
+        "Oh, I see.",
+        "That must be hard.",
+        "That sounds great!",
+        "Oh no, that's tough."
+      ],
+      "example_known": "힘들었겠다.",
+      "example_target": "That must have been hard.",
+      "why": "'That sounds/must be + adjective' does the inferring job of -겠다."
+    },
+    {
+      "id": "emphatic_agreement_jinjja_wanjeon",
+      "target_forms": [
+        "Totally.",
+        "So true.",
+        "Really!",
+        "Exactly!",
+        "I know, right?"
+      ],
+      "example_known": "그러게요, 완전!",
+      "example_target": "I know, right? Totally!",
+      "why": "These intensifying chunks echo agreement."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "negative_question_yes_no",
+      "label": "Yes/no after negative questions",
+      "weight": 5,
+      "cue": "\\b(don't|aren't|isn't|didn't|doesn't|can't) (you|it|he|she|they)\\b",
+      "example": "Don't you like it? — No, I don't.",
+      "why": "English yes/no follows the fact, while Korean 네 confirms the question, so answers flip."
+    },
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 4,
+      "cue": "^(i|you|we|he|she|they) \\w+ ",
+      "example": "I drink coffee.",
+      "why": "Korean is SOV, so learners hold the verb back and misparse what is the object."
+    },
+    {
+      "id": "articles",
+      "label": "a / an / the",
+      "weight": 4,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I need a ticket.",
+      "why": "Korean has no articles, so they are dropped or used at random."
+    },
+    {
+      "id": "wh_do_support",
+      "label": "Question word + do",
+      "weight": 4,
+      "cue": "^(what|where|when|why|how|who) (do|does|did)\\b",
+      "example": "Where do you live?",
+      "why": "Learners must front the question word and insert an empty 'do'."
+    },
+    {
+      "id": "prepositions_before_noun",
+      "label": "Prepositions instead of postpositions",
+      "weight": 3,
+      "cue": "\\b(in|on|at|to|from|with)\\b",
+      "example": "at the station",
+      "why": "Korean particles follow the noun, and 에 splits into in, on, at and to."
+    },
+    {
+      "id": "plural_s",
+      "label": "Obligatory plural -s",
+      "weight": 3,
+      "cue": "\\b(two|three|many|some) \\w+s\\b",
+      "example": "three apples",
+      "why": "Korean plural is optional and uses counters, so -s is omitted."
+    },
+    {
+      "id": "third_person_s",
+      "label": "He/she + verb-s",
+      "weight": 3,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She likes it.",
+      "why": "Korean verbs don't agree with person."
+    },
+    {
+      "id": "explicit_pronouns",
+      "label": "Required subject pronouns",
+      "weight": 3,
+      "cue": "\\b(he|she|it|they)\\b",
+      "example": "It's raining.",
+      "why": "Korean drops subjects, so dummy 'it' and gendered he/she are missed."
+    },
+    {
+      "id": "tag_questions",
+      "label": "Matching tag questions",
+      "weight": 2,
+      "cue": "\\b(isn't|aren't|don't|doesn't) (it|you|they)\\?",
+      "example": "It's cold, isn't it?",
+      "why": "Tags must mirror the auxiliary, unlike invariant -죠."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "Phrasal verbs",
+      "weight": 3,
+      "cue": "\\b(pick|turn|give|look|put|get) (up|off|on|out|in)\\b",
+      "example": "Turn off the light.",
+      "why": "Meaning sits in the particle and isn't predictable from the verb."
+    },
+    {
+      "id": "modal_politeness",
+      "label": "Politeness via could/would",
+      "weight": 2,
+      "cue": "\\b(could|would) you\\b",
+      "example": "Could you help me?",
+      "why": "Politeness comes from modals, not from verb endings or honorifics."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "r_l_contrast",
+      "label": "r vs l",
+      "weight": 5,
+      "cue": "[rl]",
+      "example": "right / light",
+      "why": "Korean ㄹ is a single phoneme covering both sounds."
+    },
+    {
+      "id": "f_vs_p",
+      "label": "f sound",
+      "weight": 4,
+      "cue": "f|ph",
+      "example": "coffee",
+      "why": "Korean has no /f/, so speakers substitute ㅍ."
+    },
+    {
+      "id": "v_vs_b",
+      "label": "v sound",
+      "weight": 4,
+      "cue": "v",
+      "example": "very",
+      "why": "Korean has no /v/, so speakers substitute ㅂ."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th",
+      "weight": 4,
+      "cue": "th",
+      "example": "thank you / this",
+      "why": "Speakers replace th with ㅆ or ㄷ."
+    },
+    {
+      "id": "z_sound",
+      "label": "z vs j",
+      "weight": 3,
+      "cue": "z|\\bis\\b",
+      "example": "zoo",
+      "why": "Korean has no /z/, so speakers say ㅈ."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Consonant clusters",
+      "weight": 4,
+      "cue": "str|spr|spl|sts|sks|nds|lts|[bcdfgkpt][lr]",
+      "example": "street",
+      "why": "Korean syllables don't allow clusters, so speakers insert an 으 vowel."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Final stops and -s",
+      "weight": 4,
+      "cue": "[bdgkpt]s?\\b",
+      "example": "bags",
+      "why": "Speakers add a vowel or leave final stops unreleased, which loses the ending."
+    },
+    {
+      "id": "si_she",
+      "label": "s before i",
+      "weight": 3,
+      "cue": "\\bsi|\\bsee|\\bsea",
+      "example": "sit / see",
+      "why": "Korean ㅅ becomes 'sh' before i."
+    },
+    {
+      "id": "wo_wu",
+      "label": "w before oo",
+      "weight": 2,
+      "cue": "\\bwo|\\bwou",
+      "example": "woman / would",
+      "why": "Korean has no 'wu' combination, so the w drops."
+    },
+    {
+      "id": "short_long_vowels",
+      "label": "ship/sheep, bed/bad",
+      "weight": 3,
+      "cue": "ee|ea|\\b\\w*[ia][dtnpk]\\b",
+      "example": "sit / seat",
+      "why": "Korean lacks the tense/lax and e/æ distinctions."
+    },
+    {
+      "id": "word_stress_schwa",
+      "label": "Stress and reduced vowels",
+      "weight": 3,
+      "cue": "\\w{3,}(tion|ment|able|ate)\\b",
+      "example": "banana",
+      "why": "Korean is syllable-timed, so speakers give every vowel full weight."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(don't|doesn't|didn't|not|isn't|aren't|can't|won't)\\b",
+      "note": "Needs do-support and a placement before the verb, unlike Korean 안/-지 않아요."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|am|can|will|was|were)\\b",
+      "note": "Korean only needs rising intonation, while English inverts the subject and auxiliary or adds 'do'."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(am|is|are|was|were|i'm|it's)\\b",
+      "note": "Learners drop the copula with adjectives, since Korean adjectives act as verbs."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b\\w+ed\\b|\\b(went|was|were|had|did|saw|ate|got)\\b",
+      "note": "Regular -ed is easy to drop at word end, and irregular past forms must be memorised."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|was|were)\\b|\\bthere's\\b",
+      "note": "있어요 covers both 'there is' and 'have', so the two get confused."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|next to|behind|near)\\b",
+      "note": "Prepositions come before the noun, and 에/에서 splits into in, on and at."
+    }
+  },
+  "version": "660e3086d4c3",
+  "generated": {
+    "stage_key": "663fbda43431194d74af41813e8ee282760391e57955bf64cc8dd54d95f4e9e7",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "course_code": "eng_for_guj",
+  "target_lang": "eng",
+  "known_lang": "guj",
+  "known_profile_version": "8b533724ca78",
+  "pragmatic_map": [
+    {
+      "id": "dont_know_dative",
+      "target_forms": [
+        "I don't know.",
+        "No idea."
+      ],
+      "example_known": "મને ખબર નથી.",
+      "example_target": "I don't know.",
+      "why": "English makes 'I' the subject, so learn the whole line as one fixed chunk instead of building it from 'to me no knowledge'."
+    },
+    {
+      "id": "didnt_understand_nonagentive",
+      "target_forms": [
+        "Sorry, I don't understand.",
+        "I didn't get that."
+      ],
+      "example_known": "સમજાયું નહીં.",
+      "example_target": "Sorry, I don't understand.",
+      "why": "English puts 'I' as the doer and usually uses the present tense, so one ready-made chunk does the job."
+    },
+    {
+      "id": "huh_repeat",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Can you say that again, please?"
+      ],
+      "example_known": "એક વાર ફરી કહો ને.",
+      "example_target": "Can you say that again, please?",
+      "why": "A bare 'What?' sounds rude in English, while 'Sorry?' is short and safe."
+    },
+    {
+      "id": "slow_down_reduplication",
+      "target_forms": [
+        "Slowly, please.",
+        "Can you speak slowly, please?"
+      ],
+      "example_known": "થોડું ધીમે બોલો ને.",
+      "example_target": "Can you speak slowly, please?",
+      "why": "English does not double the word for 'slow'; 'please' and 'can you' carry the softness instead."
+    },
+    {
+      "id": "learning_ability_aavadvu",
+      "target_forms": [
+        "I'm learning English.",
+        "I speak a little English.",
+        "I can't speak English well."
+      ],
+      "example_known": "મને થોડું થોડું આવડે છે.",
+      "example_target": "I speak a little English.",
+      "why": "Ability is said as 'I + verb', not 'to me it comes'."
+    },
+    {
+      "id": "check_understood_tag",
+      "target_forms": [
+        "OK?",
+        "Right?",
+        "Is that right?"
+      ],
+      "example_known": "બરાબર ને?",
+      "example_target": "Is that right?",
+      "why": "A short 'OK?' or 'Right?' at the end mirrors the Gujarati tag and avoids the complex English tag questions."
+    },
+    {
+      "id": "word_search_filler",
+      "target_forms": [
+        "Um...",
+        "What's the word...",
+        "I mean..."
+      ],
+      "example_known": "એ શું કહેવાય...",
+      "example_target": "What's the word...",
+      "why": "This is a near-direct match and works as a fixed chunk."
+    },
+    {
+      "id": "what_does_it_mean",
+      "target_forms": [
+        "What does ... mean?",
+        "What's this called?"
+      ],
+      "example_known": "આનો મતલબ શું?",
+      "example_target": "What does this mean?",
+      "why": "English needs 'does' here, so learn it as a frame with one slot."
+    },
+    {
+      "id": "hold_on",
+      "target_forms": [
+        "One minute.",
+        "Just a moment.",
+        "Wait, please."
+      ],
+      "example_known": "એક મિનિટ.",
+      "example_target": "One minute, please.",
+      "why": "The Gujarati line translates directly and adding 'please' keeps it polite."
+    },
+    {
+      "id": "backchannel_ha_hm",
+      "target_forms": [
+        "Yes.",
+        "Mm-hm.",
+        "OK.",
+        "I see."
+      ],
+      "example_known": "અચ્છા.",
+      "example_target": "I see.",
+      "why": "'I see' does the same news-receipt job as 'અચ્છા'."
+    },
+    {
+      "id": "joie_che_want",
+      "target_forms": [
+        "I want ...",
+        "I need ...",
+        "I'd like ..., please."
+      ],
+      "example_known": "મારે પાણી જોઈએ છે.",
+      "example_target": "I'd like some water, please.",
+      "why": "English makes the person who wants the subject, and 'I'd like' is the polite one-slot frame."
+    },
+    {
+      "id": "kya_che_where",
+      "target_forms": [
+        "Where is ...?",
+        "Where's the ...?"
+      ],
+      "example_known": "બાથરૂમ ક્યાં છે?",
+      "example_target": "Where is the toilet?",
+      "why": "The question word moves to the front, so learn 'Where is' as a fixed opener."
+    },
+    {
+      "id": "ketla_nu_price",
+      "target_forms": [
+        "How much is this?",
+        "How much is it?"
+      ],
+      "example_known": "આ કેટલાનું?",
+      "example_target": "How much is this?",
+      "why": "English uses present 'is' at the till, not the past 'how much did it become'."
+    },
+    {
+      "id": "shakay_permission",
+      "target_forms": [
+        "Can I ...?",
+        "May I ...?"
+      ],
+      "example_known": "બેસું?",
+      "example_target": "Can I sit here?",
+      "why": "A bare verb with rising tone does not ask permission in English; 'Can I' plus a verb does."
+    },
+    {
+      "id": "shu_thai_che",
+      "target_forms": [
+        "What's happening?",
+        "What happened?",
+        "What's wrong?"
+      ],
+      "example_known": "શું થયું?",
+      "example_target": "What happened?",
+      "why": "This is a near-direct match with the question word first."
+    },
+    {
+      "id": "intonation_only_question",
+      "target_forms": [
+        "Do you have ...?",
+        "Is there ...?",
+        "Is it ...?"
+      ],
+      "example_known": "તમારી પાસે પાણી છે?",
+      "example_target": "Do you have water?",
+      "why": "English needs 'do' or a moved 'is' to make a question, so these openers are best taught as chunks."
+    },
+    {
+      "id": "jara_softener",
+      "target_forms": [
+        "please",
+        "just",
+        "a little"
+      ],
+      "example_known": "જરા પાણી આપો ને.",
+      "example_target": "Some water, please.",
+      "why": "English softens a request with 'please', not with 'a little'."
+    },
+    {
+      "id": "imperative_aapo",
+      "target_forms": [
+        "Can I have ..., please?",
+        "..., please.",
+        "Could you give me ...?"
+      ],
+      "example_known": "એક ચા આપો.",
+      "example_target": "Can I have a tea, please?",
+      "why": "A bare command sounds rude in English, and 'Can I have' is the easy polite frame."
+    },
+    {
+      "id": "bhai_ben_address",
+      "target_forms": [
+        "Excuse me,",
+        "Sir",
+        "Madam"
+      ],
+      "example_known": "ભાઈ, સ્ટેશન ક્યાં છે?",
+      "example_target": "Excuse me, where is the station?",
+      "why": "Calling strangers by kin terms sounds odd in English; 'Excuse me' opens the exchange."
+    },
+    {
+      "id": "pro_drop_subject",
+      "target_forms": [
+        "I'm going.",
+        "I don't know.",
+        "I don't want it."
+      ],
+      "example_known": "જાઉં છું.",
+      "example_target": "I'm going.",
+      "why": "English verbs do not show the person, so the subject must be said."
+    },
+    {
+      "id": "che_ne_tag",
+      "target_forms": [
+        "right?",
+        "OK?",
+        "isn't it?"
+      ],
+      "example_known": "સરસ છે ને?",
+      "example_target": "It's nice, right?",
+      "why": "'right?' is one fixed tag that matches 'ને?' without having to build a tag question."
+    },
+    {
+      "id": "agreement_haa_barabar",
+      "target_forms": [
+        "Yes.",
+        "Right.",
+        "That's true.",
+        "Exactly."
+      ],
+      "example_known": "સાચી વાત.",
+      "example_target": "That's true.",
+      "why": "These are short fixed chunks that do the same agreeing job."
+    },
+    {
+      "id": "tag_ne",
+      "target_forms": [
+        "right?",
+        "don't you think?"
+      ],
+      "example_known": "આજે ગરમી છે, નહીં?",
+      "example_target": "It's hot today, right?",
+      "why": "One fixed tag avoids the varying English tag questions."
+    },
+    {
+      "id": "emphatic_to",
+      "target_forms": [
+        "Me, I ...",
+        "For me, ...",
+        "I think ..."
+      ],
+      "example_known": "મને તો ચા ગમે છે.",
+      "example_target": "Me, I like tea.",
+      "why": "English marks the contrasting topic by putting it up front or stressing it, not with a particle."
+    },
+    {
+      "id": "reaction_arey_achha",
+      "target_forms": [
+        "Oh!",
+        "Really?",
+        "Oh, I see.",
+        "Wow!"
+      ],
+      "example_known": "એમ?",
+      "example_target": "Really?",
+      "why": "'Really?' is the one-word equivalent for receiving news."
+    },
+    {
+      "id": "adding_bhi_pan",
+      "target_forms": [
+        "Me too.",
+        "Also,",
+        "That too."
+      ],
+      "example_known": "મને પણ.",
+      "example_target": "Me too.",
+      "why": "'Me too' works as a fixed chunk whatever the verb was."
+    },
+    {
+      "id": "inviting_tame_shu_kaho",
+      "target_forms": [
+        "What do you think?",
+        "And you?",
+        "Why?"
+      ],
+      "example_known": "તમે શું કહો છો?",
+      "example_target": "What do you think?",
+      "why": "English asks for an opinion with 'think', not 'say', and 'And you?' is the minimal turn-pass."
+    },
+    {
+      "id": "softener_jara_kharu",
+      "target_forms": [
+        "I think ...",
+        "maybe",
+        "a bit",
+        "really"
+      ],
+      "example_known": "જરા મોંઘું છે.",
+      "example_target": "It's a bit expensive.",
+      "why": "'a bit' and 'I think' hedge an opinion just as 'જરા' and 'એવું લાગે છે' do."
+    },
+    {
+      "id": "echo_repeat_agreement",
+      "target_forms": [
+        "Exactly!",
+        "That's right!",
+        "Yes, exactly."
+      ],
+      "example_known": "એ જ તો.",
+      "example_target": "Exactly!",
+      "why": "One word does the strong-alignment job, so there is no need to echo."
+    },
+    {
+      "id": "disagree_softly_pan",
+      "target_forms": [
+        "Yes, but ...",
+        "That's true, but ...",
+        "I'm not sure."
+      ],
+      "example_known": "એ તો ખરું, પણ...",
+      "example_target": "That's true, but...",
+      "why": "This is a direct structural match: agree, then add 'but'."
+    },
+    {
+      "id": "filler_etle_ke",
+      "target_forms": [
+        "I mean ...",
+        "So ...",
+        "You know ..."
+      ],
+      "example_known": "એટલે કે...",
+      "example_target": "I mean...",
+      "why": "'I mean' holds the floor while the speaker rebuilds the thought."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "do_support_questions",
+      "label": "do/does in questions",
+      "weight": 5,
+      "cue": "\\b(do|does|did) (you|i|we|they|he|she|it)\\b",
+      "example": "Do you have water?",
+      "why": "Gujarati marks yes/no questions by intonation alone, so the empty 'do' is unexpected and gets dropped."
+    },
+    {
+      "id": "svo_order",
+      "label": "verb before object",
+      "weight": 4,
+      "cue": "\\b(i|you|we|they) (want|need|like|have|see)\\b",
+      "example": "I want tea.",
+      "why": "Gujarati puts the verb last, so learners produce 'I tea want'."
+    },
+    {
+      "id": "prepositions_before",
+      "label": "prepositions vs postpositions",
+      "weight": 4,
+      "cue": "\\b(in|on|at|to|from|with|under|near) the\\b",
+      "example": "in the bag",
+      "why": "Gujarati relationship words come after the noun (thelā mā), so English order is reversed."
+    },
+    {
+      "id": "articles",
+      "label": "a / an / the",
+      "weight": 4,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "Can I have a tea?",
+      "why": "Gujarati has no articles, so learners drop them or misuse them."
+    },
+    {
+      "id": "nominative_experiencer",
+      "label": "I as subject of want/know/like",
+      "weight": 4,
+      "cue": "\\bi (want|need|like|know|understand)\\b",
+      "example": "I like it.",
+      "why": "Gujarati puts the experiencer in the dative ('to me it is liked'), which leads to 'me like' or 'to me ...' calques."
+    },
+    {
+      "id": "have_possession",
+      "label": "have for possession",
+      "weight": 3,
+      "cue": "\\b(have|has|got)\\b",
+      "example": "I have a car.",
+      "why": "Gujarati says 'near me is', so 'have' feels foreign."
+    },
+    {
+      "id": "there_is_existential",
+      "label": "dummy there",
+      "weight": 3,
+      "cue": "\\bthere (is|are|isn't|aren't)\\b",
+      "example": "There is a bank here.",
+      "why": "Gujarati uses plain 'is' with no dummy subject."
+    },
+    {
+      "id": "dummy_it",
+      "label": "dummy it",
+      "weight": 3,
+      "cue": "\\bit('s| is)\\b",
+      "example": "It's hot.",
+      "why": "Gujarati has no expletive subject, so learners drop 'it' and say 'Is hot'."
+    },
+    {
+      "id": "negative_question_answers",
+      "label": "yes/no to negative questions",
+      "weight": 3,
+      "cue": "\\b(don't|doesn't|isn't|aren't) you\\b",
+      "example": "Don't you want it? — No.",
+      "why": "Gujarati answers by agreeing with the statement, so 'yes' and 'no' get flipped."
+    },
+    {
+      "id": "progressive_vs_simple",
+      "label": "present simple vs continuous",
+      "weight": 3,
+      "cue": "\\b(am|is|are) \\w+ing\\b",
+      "example": "I'm learning English.",
+      "why": "Gujarati 'shīkhũ chhũ' covers both meanings, so learners mix the two English tenses."
+    },
+    {
+      "id": "you_no_politeness",
+      "label": "single 'you'",
+      "weight": 2,
+      "cue": "\\byou\\b",
+      "example": "Can you help me?",
+      "why": "Gujarati splits tu and tame for politeness; English shows politeness with please, could or can instead."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w_merger",
+      "label": "v vs w",
+      "weight": 4,
+      "cue": "\\bw|v",
+      "example": "very well",
+      "why": "Gujarati વ covers both sounds, so 'west' and 'vest' merge."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th (θ ð)",
+      "weight": 4,
+      "cue": "th",
+      "example": "thank you, this",
+      "why": "These sounds are replaced by dental t or d (thh or d)."
+    },
+    {
+      "id": "z_to_j",
+      "label": "z sound",
+      "weight": 3,
+      "cue": "z|\\bis\\b|s\\b",
+      "example": "zero, is",
+      "why": "Gujarati lacks z, so it comes out as j or s ('jero')."
+    },
+    {
+      "id": "s_cluster_epenthesis",
+      "label": "initial s-clusters",
+      "weight": 4,
+      "cue": "\\bs[ptkmnlw]",
+      "example": "school, speak",
+      "why": "Learners add a vowel before or inside the cluster ('iskool', 'sapeak')."
+    },
+    {
+      "id": "final_clusters",
+      "label": "final consonant clusters",
+      "weight": 3,
+      "cue": "(st|sk|nd|ts|ks|xt|nts|lds)\\b",
+      "example": "next, hands",
+      "why": "Final consonants get dropped, or a vowel is added after the cluster."
+    },
+    {
+      "id": "ae_e_merger",
+      "label": "æ vs e",
+      "weight": 3,
+      "cue": "\\b(bad|man|cat|have|that|and|can|thank|bag)\\b",
+      "example": "bad / bed",
+      "why": "Gujarati merges both vowels into its e or ɛ."
+    },
+    {
+      "id": "schwa_reduction",
+      "label": "weak forms and schwa",
+      "weight": 3,
+      "cue": "\\b(to|of|the|a|for|can|and)\\b",
+      "example": "a cup of tea",
+      "why": "Gujarati speech is syllable-timed, so learners give full vowels to function words."
+    },
+    {
+      "id": "word_stress",
+      "label": "lexical stress",
+      "weight": 3,
+      "cue": "(tion|ity|ical|ment)\\b",
+      "example": "photography",
+      "why": "Learners use the Gujarati stress pattern, which ignores English stress shifts."
+    },
+    {
+      "id": "sh_s_confusion",
+      "label": "s vs sh",
+      "weight": 2,
+      "cue": "sh|s",
+      "example": "see / she",
+      "why": "Some regional Gujarati dialects swap s and ʃ."
+    },
+    {
+      "id": "long_short_i",
+      "label": "i: vs ɪ",
+      "weight": 2,
+      "cue": "ee|ea|\\bi[tsn]",
+      "example": "sheep / ship",
+      "why": "Learners hear vowel length but not the change in vowel quality."
+    },
+    {
+      "id": "diphthongs",
+      "label": "oʊ and eɪ",
+      "weight": 2,
+      "cue": "\\b\\w*(o|a)[^aeiou\\s]e\\b",
+      "example": "go home, make",
+      "why": "These are flattened to the pure vowels o and e."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(don't|doesn't|didn't|not|isn't|aren't)\\b",
+      "note": "Gujarati puts નથી or ના near the verb, but English needs do-support (don't, doesn't) and 'not' before the verb."
+    },
+    "yn_question": {
+      "weight": 5,
+      "cue": "^(do|does|did|is|are|can|have)\\b",
+      "note": "Gujarati uses intonation only, so inverting or inserting 'do' is the biggest jump."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|'m|'s|'re)\\b",
+      "note": "છે maps to 'is' easily; the problems are am/is/are agreement and dropping the copula in '-ing' forms."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(did|was|were|\\w+ed)\\b",
+      "note": "Irregular forms and 'did' in questions and negatives are hard; regular -ed endings create final clusters."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are)\\b",
+      "note": "Gujarati uses plain છે with no dummy subject, so 'there' gets omitted."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|near|next to) (the|a)\\b",
+      "note": "Gujarati postpositions come after the noun, so English prepositions are reversed and the choice of in, on or at is opaque."
+    }
+  },
+  "version": "ac587f6d742a",
+  "generated": {
+    "stage_key": "de83465c518bc6b76e6654aef598bc6ec806a9cf646b5450b65831ef654b1bf2",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "course_code": "spa_mx_for_eng",
+  "target_lang": "spa",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "no sé",
+        "ni idea",
+        "no estoy seguro",
+        "no estoy segura",
+        "quién sabe"
+      ],
+      "example_known": "I don't know, I'm not sure.",
+      "example_target": "No sé, no estoy seguro.",
+      "why": "'No sé' is one fixed chunk; 'quién sabe' is the very Mexican shrug."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "¿mande?",
+        "¿cómo?",
+        "no entiendo",
+        "no le entendí"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "¿Mande? No entiendo.",
+      "why": "'¿Mande?' is the polite Mexican 'pardon?'. A bare '¿qué?' sounds rude."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "¿me lo repite?",
+        "¿otra vez?",
+        "¿me lo puede repetir?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "¿Me lo puede repetir, por favor?",
+      "why": "'¿Otra vez?' is the minimal form; the full one is a single polite chunk."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "más despacio, por favor",
+        "¿puede hablar más despacio?",
+        "más despacito"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Más despacio, por favor.",
+      "why": "Two words do the job; the diminutive 'despacito' softens it the Mexican way."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "estoy aprendiendo",
+        "hablo poquito español",
+        "mi español no es muy bueno"
+      ],
+      "example_known": "I'm learning, I speak just a little.",
+      "example_target": "Estoy aprendiendo, hablo poquito.",
+      "why": "'Poquito' is the warm Mexican 'just a little'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "¿cómo se dice…?",
+        "¿cómo se llama esto?",
+        "¿cómo se dice … en español?"
+      ],
+      "example_known": "How do you say 'spoon'?",
+      "example_target": "¿Cómo se dice 'spoon'?",
+      "why": "Uses an impersonal 'se' chunk, so there is no subject to choose."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "¿no?",
+        "¿verdad?",
+        "¿me explico?",
+        "¿sí me entiendes?"
+      ],
+      "example_known": "It's far, you know?",
+      "example_target": "Está lejos, ¿no?",
+      "why": "Adding '¿no?' to the end of any statement covers 'you know/right'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "este…",
+        "pues…",
+        "o sea",
+        "bueno",
+        "eh…"
+      ],
+      "example_known": "Um… well, I mean…",
+      "example_target": "Este… pues, o sea…",
+      "why": "'Este…' is the Mexican 'um'. English 'um' sounds foreign."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "¿qué significa…?",
+        "¿qué quiere decir…?",
+        "¿qué es eso?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "¿Qué significa eso?",
+      "why": "One fixed question frame; drop in the word you heard."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "¿me da…?",
+        "¿me regala…?",
+        "quiero…",
+        "quisiera…"
+      ],
+      "example_known": "Could I get a coffee?",
+      "example_target": "¿Me da un café, por favor?",
+      "why": "Mexicans ask 'will you give me'; '¿me regala?' is the polite local version."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "¿dónde está…?",
+        "¿hay un… por aquí?"
+      ],
+      "example_known": "Where's the bathroom?",
+      "example_target": "¿Dónde está el baño?",
+      "why": "Location always takes 'está'. Use 'hay' for 'is there'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "¿cuánto cuesta?",
+        "¿cuánto es?",
+        "¿cuánto?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "¿Cuánto cuesta?",
+      "why": "Short fixed chunks; '¿cuánto es?' works for a total."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "¿puedo…?",
+        "¿se puede…?",
+        "¿le molesta si…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "¿Puedo sentarme aquí?",
+      "why": "'¿Puedo' plus an infinitive avoids any conjugation."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "¿qué pasa?",
+        "¿qué pasó?",
+        "¿qué onda?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "¿Qué pasó?",
+      "why": "'¿Qué pasó?' is idiomatic in Mexico for the current situation; '¿qué onda?' means 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "por favor",
+        "gracias",
+        "muchas gracias",
+        "de nada",
+        "no hay de qué",
+        "con permiso"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "¡Gracias! — De nada.",
+      "why": "Fixed set; 'con permiso' covers 'excuse me' when passing."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "necesito…",
+        "tengo que…"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Tengo que irme.",
+      "why": "Both are followed by an infinitive, so they are easy frames."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "¿a qué hora…?",
+        "¿cuándo…?",
+        "¿cuánto tiempo…?",
+        "¿qué hora es?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "¿A qué hora abre?",
+      "why": "'A qué hora' is the event-time frame, distinct from '¿qué hora es?'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "sí",
+        "claro",
+        "exacto",
+        "sale",
+        "va",
+        "órale"
+      ],
+      "example_known": "Sure, sounds good.",
+      "example_target": "Sale, va.",
+      "why": "'Sale'/'va' is everyday Mexican 'OK/deal'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "ajá",
+        "sí",
+        "ah, ok",
+        "ya veo",
+        "¿en serio?"
+      ],
+      "example_known": "Uh-huh, I see.",
+      "example_target": "Ajá, ya veo.",
+      "why": "'Ajá' maps directly onto 'uh-huh'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "¡qué padre!",
+        "¡no manches!",
+        "¡qué bien!",
+        "¡qué mal!",
+        "¿neta?",
+        "¡guau!"
+      ],
+      "example_known": "Cool! Really?",
+      "example_target": "¡Qué padre! ¿Neta?",
+      "why": "'¡Qué + adjective!' is one productive frame; 'padre' is Mexican for 'cool'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "¿no?",
+        "¿verdad?"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "Hace calor, ¿no?",
+      "why": "One invariable tag replaces every English auxiliary tag."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "creo que…",
+        "pienso que…",
+        "para mí…",
+        "a lo mejor…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Creo que está bien.",
+      "why": "'Creo que' plus a normal sentence avoids the subjunctive."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "yo también",
+        "yo tampoco",
+        "igual"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Yo también. / Yo tampoco.",
+      "why": "Uses the subject 'yo', not 'me'. 'Tampoco' is for negatives."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "un poco",
+        "tantito",
+        "medio",
+        "a lo mejor",
+        "nomás"
+      ],
+      "example_known": "It's kind of expensive.",
+      "example_target": "Está medio caro.",
+      "why": "'Medio' and 'tantito' are Mexican hedges placed before the word."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "¿y tú?",
+        "¿y usted?",
+        "¿tú qué piensas?",
+        "¿qué opinas?"
+      ],
+      "example_known": "And you?",
+      "example_target": "¿Y tú?",
+      "why": "Two words; switch to 'usted' with strangers or elders."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "no creo",
+        "no sé…",
+        "pues, no sé",
+        "sí, pero…",
+        "mmm, a lo mejor"
+      ],
+      "example_known": "Hmm, I don't know… yeah but…",
+      "example_target": "Pues, no sé… sí, pero…",
+      "why": "Mexican pragmatics strongly favour indirect disagreement, so 'pues, no sé' is the default."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "entonces",
+        "bueno",
+        "oye",
+        "por cierto",
+        "de hecho",
+        "la neta"
+      ],
+      "example_known": "Anyway… oh, by the way…",
+      "example_target": "Bueno… oye, por cierto…",
+      "why": "'Oye' opens or shifts a turn; 'de hecho' means 'actually', not 'actualmente'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "ser_estar",
+      "label": "Two verbs for 'be'",
+      "weight": 5,
+      "cue": "\\b(es|está|soy|estoy|son|están)\\b",
+      "example": "Es aburrido / Está aburrido",
+      "why": "English has one 'be'; the choice changes the meaning ('boring' vs 'bored')."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Subject only in the verb ending",
+      "weight": 3,
+      "cue": "\\b\\w+(amos|emos|imos|aron|ieron)\\b",
+      "example": "Vamos mañana.",
+      "why": "There is no subject pronoun; the person is heard only in the ending."
+    },
+    {
+      "id": "gustar_reverse",
+      "label": "Reversed 'like'",
+      "weight": 4,
+      "cue": "\\b(me|te|le|nos|les) (gusta|gustan|encanta|encantan)\\b",
+      "example": "Me gustan los tacos.",
+      "why": "The thing liked is the subject, so the verb agrees with it, not with 'I'."
+    },
+    {
+      "id": "clitic_order",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "\\b(lo|la|los|las|le|les|se) \\w+",
+      "example": "Lo quiero.",
+      "why": "English puts 'it' after the verb; Spanish puts it before."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "Gender and agreement",
+      "weight": 3,
+      "cue": "\\b(la|una|esta)\\b \\w+a\\b",
+      "example": "la casa blanca",
+      "why": "Every noun has a gender, and articles and adjectives must match it."
+    },
+    {
+      "id": "tu_usted",
+      "label": "tú vs usted",
+      "weight": 3,
+      "cue": "\\b(usted|ustedes|tú)\\b",
+      "example": "¿Usted habla inglés?",
+      "why": "English 'you' has one form; usted takes third-person verbs."
+    },
+    {
+      "id": "ahorita",
+      "label": "ahorita is vague",
+      "weight": 2,
+      "cue": "\\bahorita\\b",
+      "example": "Ahorita vengo.",
+      "why": "It can mean 'right now' or 'later, maybe'."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 3,
+      "cue": "\\b(actualmente|embarazada|realizar|asistir|librería)\\b",
+      "example": "Actualmente vivo aquí.",
+      "why": "'Actualmente' means 'currently', and 'embarazada' means 'pregnant'."
+    },
+    {
+      "id": "mande",
+      "label": "¿Mande? as 'pardon?'",
+      "weight": 2,
+      "cue": "\\bmande\\b",
+      "example": "¿Mande?",
+      "why": "Literally 'command', but in Mexico it is the polite repair word."
+    },
+    {
+      "id": "subjunctive_triggers",
+      "label": "Subjunctive after que",
+      "weight": 4,
+      "cue": "\\b(quiero que|para que|ojalá|espero que)\\b",
+      "example": "Quiero que vengas.",
+      "why": "English uses an infinitive here; Spanish switches the verb form."
+    },
+    {
+      "id": "double_negation",
+      "label": "Negative concord",
+      "weight": 2,
+      "cue": "\\bno \\w+ (nada|nadie|nunca)\\b",
+      "example": "No veo nada.",
+      "why": "A double negative is required in Spanish but feels wrong to English speakers."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "trilled_rr",
+      "label": "Trilled rr",
+      "weight": 4,
+      "cue": "rr|\\br",
+      "example": "perro, rápido",
+      "why": "English has no trill, and learners often cannot produce one."
+    },
+    {
+      "id": "tap_r",
+      "label": "Tap r",
+      "weight": 3,
+      "cue": "[aeiou]r[aeiou]",
+      "example": "pero, para",
+      "why": "The English approximant r turns 'pero' into something unclear."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure vowels, no reduction",
+      "weight": 4,
+      "cue": "[aeiou]",
+      "example": "chocolate",
+      "why": "English reduces unstressed vowels to schwa and glides /e/ and /o/."
+    },
+    {
+      "id": "stress_marks",
+      "label": "Written stress",
+      "weight": 3,
+      "cue": "[áéíóú]",
+      "example": "papá / papa",
+      "why": "Stress changes meaning, and English learners default to their own stress patterns."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p/t/k",
+      "weight": 2,
+      "cue": "\\b[ptc][aeiou]",
+      "example": "tacos, pero",
+      "why": "English aspiration sounds strongly foreign."
+    },
+    {
+      "id": "dental_t_d",
+      "label": "Dental t/d and soft d",
+      "weight": 2,
+      "cue": "[aeiou]d[aeiou]",
+      "example": "nada, todo",
+      "why": "Between vowels, d softens toward 'th' in 'this'; English uses an alveolar flap."
+    },
+    {
+      "id": "jota",
+      "label": "j/g as /x/",
+      "weight": 3,
+      "cue": "j|g[ei]",
+      "example": "jugo, gente",
+      "why": "English has no velar fricative, so learners say 'h' or 'g'."
+    },
+    {
+      "id": "x_mexico",
+      "label": "x in Mexican words",
+      "weight": 2,
+      "cue": "x",
+      "example": "México, Oaxaca, Xochimilco",
+      "why": "x can be /x/, /s/ or /ʃ/, and English readers say /ks/."
+    },
+    {
+      "id": "tl_cluster",
+      "label": "Náhuatl tl",
+      "weight": 2,
+      "cue": "tl",
+      "example": "Tlaxcala, Popocatépetl",
+      "why": "The tl cluster cannot begin a syllable in English."
+    },
+    {
+      "id": "b_v_same",
+      "label": "b and v are one sound",
+      "weight": 2,
+      "cue": "v",
+      "example": "vamos, uva",
+      "why": "English speakers wrongly produce a labiodental v."
+    },
+    {
+      "id": "enye",
+      "label": "ñ",
+      "weight": 1,
+      "cue": "ñ",
+      "example": "año, mañana",
+      "why": "The palatal nasal must not be split into 'n+y' or dropped ('ano')."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\bno\\b",
+      "note": "Put 'no' before the verb with no 'do' support; the double negatives (no… nada) feel odd."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "¿",
+      "note": "Use rising intonation only, with no auxiliary or inversion, which is easier than English."
+    },
+    "copula": {
+      "weight": 5,
+      "cue": "\\b(es|está|soy|estoy|son|están|eres|estás)\\b",
+      "note": "The ser/estar split has no English equivalent and blocks basic sentences."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b\\w+(é|ó|aste|iste|aba|ía)\\b",
+      "note": "Preterite vs imperfect, plus irregular stems (fui, tuve, hice)."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "\\bhay\\b",
+      "note": "One invariable 'hay' covers there is and there are."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(está|están|estoy) (en|aquí|allá|ahí)\\b",
+      "note": "Location uses estar even for permanent places, so learners wrongly reach for es."
+    }
+  },
+  "version": "1583db98e7a0",
+  "generated": {
+    "stage_key": "aa4b76b9510667d28fbf2d5cdfcc5ea4c5d0e50aadbb38155bdd2fef2312835c",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

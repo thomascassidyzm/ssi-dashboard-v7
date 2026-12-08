@@ -1,0 +1,511 @@
+{
+  "course_code": "ben_for_eng",
+  "target_lang": "ben",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "আমি জানি না",
+        "জানি না",
+        "ঠিক জানি না"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "আমি জানি না।",
+      "why": "One fixed chunk with না after the verb; 'ঠিক' gives 'not sure' with no extra grammar."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "বুঝতে পারিনি",
+        "বুঝলাম না",
+        "কী বললেন?"
+      ],
+      "example_known": "Sorry, I didn't understand.",
+      "example_target": "দুঃখিত, বুঝতে পারিনি।",
+      "why": "Bengali repairs by saying 'couldn't understand' or 'what did you say?' rather than a bare 'pardon?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "আরেকবার বলবেন?",
+        "আবার বলুন"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "আরেকবার বলবেন?",
+      "why": "A polite future question ('will you say?') does the job of English 'could you'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "একটু আস্তে বলবেন?",
+        "একটু আস্তে বলুন"
+      ],
+      "example_known": "Could you speak a bit slower?",
+      "example_target": "একটু আস্তে বলবেন?",
+      "why": "'একটু' (a little) plus the polite verb carries the softness that 'please' carries in English."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "আমি বাংলা শিখছি",
+        "আমার বাংলা ভালো না",
+        "একটু একটু"
+      ],
+      "example_known": "I'm learning, my Bengali isn't very good.",
+      "example_target": "আমি বাংলা শিখছি, আমার বাংলা খুব ভালো না।",
+      "why": "These are short reusable chunks; 'একটু একটু' is the natural 'just a little'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "… বাংলায় কী বলে?",
+        "এটাকে কী বলে?"
+      ],
+      "example_known": "How do you say 'water' in Bengali?",
+      "example_target": "'water' বাংলায় কী বলে?",
+      "why": "Literally 'what does one say in Bengali?'. The learner drops in the English word and keeps one frame."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "বুঝতে পারছেন?",
+        "ঠিক আছে?",
+        "তাই না?"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "বুঝতে পারছেন?",
+      "why": "'Are you understanding?' is the usual check; 'তাই না?' covers 'right?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "এই…",
+        "মানে…",
+        "আচ্ছা…",
+        "তো…"
+      ],
+      "example_known": "Um, I mean…",
+      "example_target": "এই… মানে…",
+      "why": "Bengali fillers sound different from English ones. Using 'উম' marks the speaker as foreign, while 'মানে' and 'এই' hold the turn naturally."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "… মানে কী?",
+        "এর মানে কী?"
+      ],
+      "example_known": "What does 'bhalo' mean?",
+      "example_target": "'ভালো' মানে কী?",
+      "why": "One frame, 'X meaning what?', with no verb to conjugate."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "আমাকে … দিন",
+        "আমাকে … দেবেন?",
+        "আমি … চাই"
+      ],
+      "example_known": "Could I get a tea, please?",
+      "example_target": "আমাকে একটা চা দেবেন?",
+      "why": "Bengali asks 'will you give me?' rather than 'can I get', and 'চাই' (want) can sound blunt."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "… কোথায়?",
+        "কাছে কি … আছে?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "স্টেশনটা কোথায়?",
+      "why": "No verb is needed: thing + -টা + কোথায়. 'Is there one nearby?' uses আছে."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "কত?",
+        "দাম কত?",
+        "এটার দাম কত?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "এটার দাম কত?",
+      "why": "'Its price how much?' takes no verb, so it is very low load."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "আমি কি … পারি?",
+        "… করতে পারি?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "আমি কি এখানে বসতে পারি?",
+      "why": "The verb plus -তে, then পারি, maps one-to-one onto 'can I'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "কী হচ্ছে?",
+        "কী ব্যাপার?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "কী হচ্ছে?",
+      "why": "'What is happening?' is a fixed two-word chunk. 'কী ব্যাপার?' covers 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "ধন্যবাদ",
+        "অনেক ধন্যবাদ",
+        "একটু",
+        "প্লিজ"
+      ],
+      "example_known": "Thanks a lot.",
+      "example_target": "অনেক ধন্যবাদ।",
+      "why": "Politeness rides mostly on the -উন/-বেন verb endings and 'একটু'. 'ধন্যবাদ' is less used for small favours than English 'thanks'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "আমার … লাগবে",
+        "আমাকে … হবে"
+      ],
+      "example_known": "I need a ticket.",
+      "example_target": "আমার একটা টিকিট লাগবে।",
+      "why": "Need is 'to-me X will be needed' (dative). 'Have to' is 'আমাকে যেতে হবে'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "কখন?",
+        "কয়টা বাজে?",
+        "কতক্ষণ?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "কখন খোলে?",
+      "why": "Single question words cover what time, when and how long, and the subject can be dropped."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "হ্যাঁ",
+        "ঠিক",
+        "একদম",
+        "ঠিক বলেছেন"
+      ],
+      "example_known": "Yes, exactly.",
+      "example_target": "হ্যাঁ, একদম।",
+      "why": "Short particles do the job just as in English."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "হুঁ",
+        "আচ্ছা",
+        "ও",
+        "তাই নাকি?"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "তাই নাকি?",
+      "why": "'আচ্ছা' is the all-purpose 'right/I see'. 'তাই নাকি?' is 'oh really?'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "বাহ!",
+        "দারুণ!",
+        "ইস!",
+        "সত্যি?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "বাহ, দারুণ!",
+      "why": "These are fixed interjections. 'ইস' covers 'oh no'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, তাই না?",
+        "…, না?"
+      ],
+      "example_known": "It's really hot today, isn't it?",
+      "example_target": "আজ খুব গরম, তাই না?",
+      "why": "One invariant tag replaces all of English's isn't it / don't you / aren't they."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "আমার মনে হয়",
+        "আমার মতে"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "আমার মনে হয় এটা ভালো।",
+      "why": "'To-me it seems' is a dative frame, but as a fixed chunk it needs no analysis."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "আমিও",
+        "আমিও না"
+      ],
+      "example_known": "Me too.",
+      "example_target": "আমিও।",
+      "why": "Suffix -ও ('also') on the pronoun; add না for 'me neither'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "একটু",
+        "হয়তো",
+        "মনে হয়"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "একটু দামি।",
+      "why": "'একটু' is the master softener and goes before almost anything."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "আর আপনি?",
+        "আপনার কী মনে হয়?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "আর আপনি?",
+      "why": "'And you?' passes the turn with no verb."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "ঠিক না",
+        "জানি না…",
+        "হয়তো, কিন্তু…"
+      ],
+      "example_known": "Hmm, maybe, but…",
+      "example_target": "হুম, হয়তো, কিন্তু…",
+      "why": "Hedging with হয়তো or জানি না avoids a blunt না."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "তো",
+        "আচ্ছা",
+        "আসলে",
+        "যাই হোক",
+        "ভালো কথা"
+      ],
+      "example_known": "By the way, where are you from?",
+      "example_target": "ভালো কথা, আপনি কোথা থেকে এসেছেন?",
+      "why": "These are fixed chunks: আসলে = actually, যাই হোক = anyway, ভালো কথা = by the way."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_final_order",
+      "label": "Verb comes last (SOV)",
+      "weight": 4,
+      "cue": "(চ্ছি|চ্ছে|লাম|বো|বে|বেন|ছি|ছেন)[।?]?$",
+      "example": "আমি ভাত খাই।",
+      "why": "English speakers wait for the verb after the subject and lose the object, which comes first."
+    },
+    {
+      "id": "case_suffixes",
+      "label": "Suffixes and postpositions instead of prepositions",
+      "weight": 4,
+      "cue": "(কে|তে|ের|থেকে|দিয়ে)",
+      "example": "বাড়ি থেকে",
+      "why": "'From/to/of' attach after the noun, so English speakers miss them or look for them before it."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "'To me' constructions",
+      "weight": 4,
+      "cue": "(আমার|আপনার|তোমার|ওর) .*(লাগে|লাগবে|মনে হয়)",
+      "example": "আমার চা ভালো লাগে।",
+      "why": "Like, need and think are expressed as 'to me X is pleasing/needed', not 'I like'."
+    },
+    {
+      "id": "honorific_levels",
+      "label": "Three 'you' levels with matching verbs",
+      "weight": 3,
+      "cue": "(আপনি|তুমি|তুই)",
+      "example": "আপনি কেমন আছেন? / তুমি কেমন আছ?",
+      "why": "English has a single 'you', and the verb ending must change with the chosen level."
+    },
+    {
+      "id": "classifiers",
+      "label": "Classifiers and definite -টা",
+      "weight": 3,
+      "cue": "(টা|টি|গুলো|জন)",
+      "example": "একটা বই / বইটা",
+      "why": "'The' is a suffix and numbers need -টা/-জন, so English speakers omit both."
+    },
+    {
+      "id": "postverbal_negation",
+      "label": "না after the verb; নি for past",
+      "weight": 3,
+      "cue": " ?(না|নি)([।?!]|$)",
+      "example": "আমি যাব না।",
+      "why": "English puts 'not' before the verb, and past negation switches form entirely (যাইনি)."
+    },
+    {
+      "id": "compound_verbs",
+      "label": "Participle + light verb",
+      "weight": 3,
+      "cue": "(য়ে|ে) (যা|ফেল|নে|দে|পড়)",
+      "example": "খেয়ে নাও।",
+      "why": "Two verbs make one action, which English speakers read as two separate events."
+    },
+    {
+      "id": "perfect_as_past",
+      "label": "Present perfect used for simple past",
+      "weight": 3,
+      "cue": "েছ",
+      "example": "আমি গতকাল এসেছি।",
+      "why": "-েছি forms work like English 'came' even with time words, which feels wrong to an English ear."
+    },
+    {
+      "id": "ki_vs_kee",
+      "label": "কি (yes/no particle) vs কী (what)",
+      "weight": 2,
+      "cue": "(কি|কী)",
+      "example": "আপনি কি চা খাবেন?",
+      "why": "They sound alike, and English speakers hear 'what' in every yes/no question."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Dropped subjects",
+      "weight": 2,
+      "cue": "^(যাব|খাব|আছি|জানি|পারি)",
+      "example": "জানি না।",
+      "why": "With no 'I/you', English speakers have to recover the person from the verb ending."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "aspiration_contrast",
+      "label": "Aspirated vs plain stops",
+      "weight": 4,
+      "cue": "[খঘছঝঠঢথধফভ]",
+      "example": "কাল / খাল",
+      "why": "Aspiration distinguishes words in Bengali, but in English it is never meaningful."
+    },
+    {
+      "id": "voiced_aspirates",
+      "label": "Breathy voiced stops",
+      "weight": 4,
+      "cue": "[ঘঝঢধভ]",
+      "example": "ভালো",
+      "why": "bh, dh and gh don't exist in English, so learners say plain b, d, g."
+    },
+    {
+      "id": "unaspirated_initials",
+      "label": "Plain initial k t p",
+      "weight": 3,
+      "cue": "(^|\\s)[কতপট]",
+      "example": "পাখি",
+      "why": "English aspirates initial p/t/k, which turns প into ফ to Bengali ears."
+    },
+    {
+      "id": "dental_retroflex",
+      "label": "Dental vs retroflex t/d",
+      "weight": 4,
+      "cue": "[তদটড]",
+      "example": "তাকা / টাকা",
+      "why": "English has a single alveolar t/d, which falls between the two Bengali series."
+    },
+    {
+      "id": "flaps",
+      "label": "Flapped ড় and tapped র",
+      "weight": 3,
+      "cue": "[ড়ঢ়র]",
+      "example": "বাড়ি",
+      "why": "English r is approximant, and the retroflex flap ড় is unfamiliar."
+    },
+    {
+      "id": "inherent_vowel",
+      "label": "Inherent vowel অ (ɔ/o) and its deletion",
+      "weight": 3,
+      "cue": "[কগচজতদনপবমলস][কগচজতদনপবমলস]",
+      "example": "কথা",
+      "why": "Unwritten vowels are sometimes pronounced (ɔ or o) and sometimes dropped, so the sound is unpredictable for English speakers."
+    },
+    {
+      "id": "nasal_vowels",
+      "label": "Nasalised vowels",
+      "weight": 2,
+      "cue": "ঁ",
+      "example": "চাঁদ / হ্যাঁ",
+      "why": "English doesn't use vowel nasalisation contrastively."
+    },
+    {
+      "id": "geminates",
+      "label": "Long (double) consonants",
+      "weight": 3,
+      "cue": "্",
+      "example": "আচ্ছা",
+      "why": "English never holds consonants long, so আচ্ছা gets shortened."
+    },
+    {
+      "id": "ae_vowel",
+      "label": "এ read as æ",
+      "weight": 2,
+      "cue": "(্যা|^এক|দেখ)",
+      "example": "দেখা (dækha)",
+      "why": "The same letter gives e or æ, so English speakers over-regularise."
+    },
+    {
+      "id": "no_vowel_reduction",
+      "label": "Full vowels, initial stress",
+      "weight": 2,
+      "cue": "[াে][^ ]*[াো]",
+      "example": "দোকানদার",
+      "why": "English speakers reduce unstressed vowels to schwa and stress the wrong syllable."
+    },
+    {
+      "id": "velar_nasal",
+      "label": "ঙ/ং ng sound",
+      "weight": 1,
+      "cue": "[ঙং]",
+      "example": "বাংলা",
+      "why": "Easy word-finally, but English speakers insert a g in the middle of words."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": " ?(না|নি)([।?!]|$)",
+      "note": "না goes after the verb, and past negation uses the present form + নি (যাইনি), which is unexpected for English speakers."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "(কি |\\?$)",
+      "note": "Add কি or just rising intonation, with no inversion and no 'do'. This is easier than English."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(আছ|হয়|নই|নয়|ছিল)",
+      "note": "Present-tense 'is' is dropped (আমি ছাত্র), আছে is used for states and locations, and নই/নয় for negatives, so English speakers keep inserting 'is'."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(লাম|লেন|লে|ল|েছি|েছে|ছিলাম)",
+      "note": "Simple past -লাম/-লে/-ল is marked for person and honorific level, and the -েছি perfect is often used where English says 'did'."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(আছে|নেই)",
+      "note": "আছে/নেই cover 'there is' and 'have' (আমার … আছে). One pair is easy, but the possessor is dative."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(তে|য়|কোথায়|এখানে|ওখানে)",
+      "note": "'In/at' is the suffix -এ/-তে/-য় on the noun, with no preposition, and the noun comes first."
+    }
+  },
+  "version": "9b5112f76f2c",
+  "generated": {
+    "stage_key": "8810c82288e7989c7f591b2b8c45569240fc77e259cfad7905d363279b21072c",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

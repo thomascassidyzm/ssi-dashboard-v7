@@ -1,0 +1,538 @@
+{
+  "course_code": "est_for_eng",
+  "target_lang": "est",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Ma ei tea.",
+        "Ei tea.",
+        "Pole aimugi.",
+        "Ma pole kindel."
+      ],
+      "example_known": "I don't know, I'm not sure.",
+      "example_target": "Ma ei tea, ma pole kindel.",
+      "why": "'ei' + bare stem never changes for person, so 'ma ei tea' is one fixed, reusable chunk."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Vabandust?",
+        "Ma ei saa aru.",
+        "Mida?"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Vabandust? Ma ei saa aru.",
+      "why": "'aru saama' (to understand) is a split verb, so 'ei saa aru' is best learnt whole."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Veel kord, palun.",
+        "Palun korrake.",
+        "Kas te saaksite korrata?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Kas te saaksite korrata?",
+      "why": "'Veel kord, palun' needs no verb at all, and 'korrata' covers every 'say again' variant."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Aeglasemalt, palun.",
+        "Kas te saaksite aeglasemalt rääkida?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Aeglasemalt, palun.",
+      "why": "A single adverb plus 'palun' does the whole job."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Ma alles õpin eesti keelt.",
+        "Mu eesti keel ei ole väga hea.",
+        "Natuke."
+      ],
+      "example_known": "I'm still learning, my Estonian isn't very good.",
+      "example_target": "Ma alles õpin, mu eesti keel ei ole väga hea.",
+      "why": "'alles' gives 'still', and 'natuke' answers 'do you speak Estonian?' on its own."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Kuidas on eesti keeles …?",
+        "Kuidas öelda …?",
+        "Mis see on?"
+      ],
+      "example_known": "How do you say 'fork' in Estonian?",
+      "example_target": "Kuidas on eesti keeles 'fork'?",
+      "why": "A fixed frame where the English word simply drops into the slot."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Saad aru?",
+        "Saate aru?",
+        "Eks?",
+        "Onju?",
+        "Kas on õige?"
+      ],
+      "example_known": "It's here, you know? Is that right?",
+      "example_target": "See on siin, eks? Kas on õige?",
+      "why": "'eks'/'onju' are invariant tags, so there is no auxiliary matching as in English."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ee",
+        "noh",
+        "nagu",
+        "tähendab",
+        "et"
+      ],
+      "example_known": "Um, well, I mean, it's like big.",
+      "example_target": "Ee, noh, tähendab, see on nagu suur.",
+      "why": "'noh' and 'nagu' are the native turn-holders; 'nagu' works just like English 'like'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Mida see tähendab?",
+        "Mis see on?",
+        "Mis on …?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Mida see tähendab?",
+      "why": "One fixed question; note 'mida' (partitive), learnt as part of the chunk."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "… palun.",
+        "Üks …, palun.",
+        "Ma sooviksin …",
+        "Kas ma saaksin …?"
+      ],
+      "example_known": "Could I get a coffee, please?",
+      "example_target": "Üks kohv, palun.",
+      "why": "'Üks X, palun' avoids the partitive object that 'tahaksin kohvi' would force."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Kus on …?",
+        "Kas siin lähedal on …?"
+      ],
+      "example_known": "Where's the station? Is there a shop around here?",
+      "example_target": "Kus on jaam? Kas siin lähedal on pood?",
+      "why": "'Kus on' + nominative noun needs no case ending at all."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Kui palju see maksab?",
+        "Kui palju?",
+        "Mis see maksab?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Kui palju see maksab?",
+      "why": "A fixed chunk where 'maksma' means both to cost and to pay."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Kas ma võin …?",
+        "Kas tohib?",
+        "Kas sobib, kui …?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Kas ma võin siia istuda?",
+      "why": "'Kas ma võin' + da-infinitive covers can/may/is it OK, and 'Kas tohib?' works with a gesture alone."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Mis toimub?",
+        "Mis lahti on?",
+        "Mis teoksil?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Mis toimub?",
+      "why": "Two words that cover both 'what's happening' and 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "palun",
+        "aitäh",
+        "tänan",
+        "pole tänu väärt",
+        "pole probleemi"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "Aitäh! — Pole probleemi.",
+      "why": "'palun' also serves as 'here you go' and 'you're welcome', so one word does three jobs."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Mul on vaja …",
+        "Ma pean …"
+      ],
+      "example_known": "I need a ticket, I have to go.",
+      "example_target": "Mul on vaja piletit, ma pean minema.",
+      "why": "Need is expressed as 'at-me is needed' (mul on vaja); 'pean' + ma-infinitive gives 'have to'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Mis kell …?",
+        "Millal …?",
+        "Kui kaua …?"
+      ],
+      "example_known": "What time does the train leave? How long does it take?",
+      "example_target": "Mis kell rong läheb? Kui kaua see võtab?",
+      "why": "Three fixed question words; the verb stays in the present for future time."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "jah",
+        "jaa",
+        "just",
+        "täpselt",
+        "muidugi",
+        "nii on"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Jaa, täpselt.",
+      "why": "'just' and 'täpselt' are everyday agreement words that need no grammar."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "mhmh",
+        "jah",
+        "ahah",
+        "või nii",
+        "selge",
+        "tõesti?"
+      ],
+      "example_known": "Uh-huh, I see. Oh really?",
+      "example_target": "Mhmh, selge. Tõesti?",
+      "why": "'selge' (clear) is the go-to 'I see'; 'või nii' is a natural 'oh, is that so'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "vau",
+        "oi",
+        "oh ei",
+        "tore",
+        "lahe",
+        "äge",
+        "päriselt?"
+      ],
+      "example_known": "Wow, that's great! Really?",
+      "example_target": "Vau, tore! Päriselt?",
+      "why": "Single invariant words with no agreement needed."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "eks?",
+        "onju?",
+        "ju?"
+      ],
+      "example_known": "Nice weather, isn't it?",
+      "example_target": "Ilus ilm, eks?",
+      "why": "One invariant tag replaces English's whole system of auxiliary-and-pronoun tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Ma arvan, et …",
+        "Minu meelest …",
+        "vist"
+      ],
+      "example_known": "I think it's too expensive.",
+      "example_target": "Ma arvan, et see on liiga kallis.",
+      "why": "'Ma arvan, et' + normal clause, with 'et' always present; 'vist' gives 'I guess'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Mina ka.",
+        "Mina ka mitte.",
+        "Mina samuti."
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Mina ka. / Mina ka mitte.",
+      "why": "Stressed 'mina' + 'ka' with no verb echoing, unlike 'so do I'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "natuke",
+        "veidi",
+        "võib-olla",
+        "vist",
+        "kuidagi",
+        "lihtsalt"
+      ],
+      "example_known": "It's a bit cold, maybe.",
+      "example_target": "On natuke külm, võib-olla.",
+      "why": "Invariant adverbs that drop in anywhere."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Aga sina?",
+        "Aga teie?",
+        "Mis sina arvad?"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "Aga sina? Mis sina arvad?",
+      "why": "'Aga' + pronoun passes the turn; the learner must choose sina or teie by formality."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Mitte päris.",
+        "Ma ei tea …",
+        "Võib-olla, aga …",
+        "Jah, aga …"
+      ],
+      "example_known": "Not really. Yeah, but it's expensive.",
+      "example_target": "Mitte päris. Jah, aga see on kallis.",
+      "why": "Direct equivalents that need no new grammar."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "noh",
+        "nii",
+        "igatahes",
+        "tegelikult",
+        "muide",
+        "ahjaa"
+      ],
+      "example_known": "Anyway, actually, by the way…",
+      "example_target": "Igatahes, tegelikult, muide…",
+      "why": "'ahjaa' is the natural 'oh, by the way / oh right'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "partitive_object",
+      "label": "Partitive vs total object",
+      "weight": 5,
+      "cue": "(t|d|si|id|it)\\b",
+      "example": "Ma joon kohvi.",
+      "why": "English has no object case, and choosing partitive vs genitive/nominative depends on completion and negation."
+    },
+    {
+      "id": "case_for_preposition",
+      "label": "Case endings instead of prepositions",
+      "weight": 5,
+      "cue": "(sse|st|s|lt|le|l|ga|ta|ni)\\b",
+      "example": "Ma lähen poodi / poest / poes.",
+      "why": "Spatial meaning sits in 14 suffixes, so English speakers look in vain for 'in/to/from' words."
+    },
+    {
+      "id": "consonant_gradation",
+      "label": "Stem changes (gradation)",
+      "weight": 4,
+      "cue": "(kk|pp|tt|d\\b|g\\b)",
+      "example": "pood → poe, poodi",
+      "why": "The same word looks different across cases, so learners fail to recognise it."
+    },
+    {
+      "id": "adessive_possession",
+      "label": "'Mul on' possession",
+      "weight": 3,
+      "cue": "\\b(mul|sul|tal|meil|teil|neil)\\b",
+      "example": "Mul on auto.",
+      "why": "'At me is a car' replaces 'have', so English speakers reach for a missing verb."
+    },
+    {
+      "id": "no_gender_ta",
+      "label": "ta/tema = he or she",
+      "weight": 2,
+      "cue": "\\b(ta|tema)\\b",
+      "example": "Ta on arst.",
+      "why": "The genderless pronoun is easy to produce but ambiguous when the learner is listening."
+    },
+    {
+      "id": "no_future",
+      "label": "Present for future",
+      "weight": 2,
+      "cue": "\\b(homme|varsti|pärast)\\b",
+      "example": "Homme ma lähen Tartusse.",
+      "why": "There is no 'will'; future is read from context."
+    },
+    {
+      "id": "ma_vs_da_infinitive",
+      "label": "Two infinitives",
+      "weight": 3,
+      "cue": "(ma|da|ta)\\b",
+      "example": "Ma pean minema. / Ma tahan minna.",
+      "why": "The governing verb dictates -ma or -da, and English has only 'to'."
+    },
+    {
+      "id": "sina_teie",
+      "label": "Formal/plural 'teie'",
+      "weight": 2,
+      "cue": "\\b(teie|te|sina|sa)\\b",
+      "example": "Kas te räägite inglise keelt?",
+      "why": "English 'you' doesn't encode formality, so verb endings must match the chosen pronoun."
+    },
+    {
+      "id": "negation_invariant",
+      "label": "Negation drops person endings",
+      "weight": 3,
+      "cue": "\\bei\\b",
+      "example": "Ma räägin → Ma ei räägi.",
+      "why": "English speakers keep the person ending ('ma ei räägin')."
+    },
+    {
+      "id": "split_verbs",
+      "label": "Particle verbs",
+      "weight": 3,
+      "cue": "\\b(aru|ära|ette|tagasi|kinni|lahti)\\b",
+      "example": "Ma saan aru.",
+      "why": "The particle carries the meaning ('aru saama' = understand), like English phrasal verbs but often separated."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "three_quantities",
+      "label": "Three degrees of length",
+      "weight": 5,
+      "cue": "(aa|ee|ii|oo|uu|ää|öö|üü|õõ|kk|pp|tt|ss|ll)",
+      "example": "sada / saada / saada (overlong)",
+      "why": "Short, long and overlong distinguish words, and English has no overlength contrast."
+    },
+    {
+      "id": "o_tilde",
+      "label": "õ vowel",
+      "weight": 4,
+      "cue": "õ",
+      "example": "õun, sõber",
+      "why": "This unrounded back-mid vowel has no English match and gets replaced with 'uh' or 'oo'."
+    },
+    {
+      "id": "front_rounded",
+      "label": "ü and ö",
+      "weight": 4,
+      "cue": "[üö]",
+      "example": "üks, öö",
+      "why": "Front rounded vowels don't exist in English, so learners say 'oo'/'er'."
+    },
+    {
+      "id": "a_umlaut",
+      "label": "ä vowel",
+      "weight": 2,
+      "cue": "ä",
+      "example": "tänan, ära",
+      "why": "It is close to the vowel in 'cat' but must stay pure and can be long."
+    },
+    {
+      "id": "initial_stress",
+      "label": "Fixed first-syllable stress",
+      "weight": 3,
+      "cue": "\\b\\w{3,}\\w*",
+      "example": "aitäh, raamatukogu",
+      "why": "English speakers shift stress to later syllables, which disrupts long compounds."
+    },
+    {
+      "id": "lenis_stops",
+      "label": "Unaspirated b d g / p t k",
+      "weight": 3,
+      "cue": "[bdgptk]",
+      "example": "pood, kass",
+      "why": "Aspirated English p t k sound wrong, and b/d/g are voiceless lenis rather than voiced."
+    },
+    {
+      "id": "geminate_stops",
+      "label": "Long consonants",
+      "weight": 3,
+      "cue": "(kk|pp|tt)",
+      "example": "kukk vs kuke",
+      "why": "Holding the closure longer is unfamiliar to English speakers."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Trilled r",
+      "weight": 3,
+      "cue": "r",
+      "example": "raha, kõrge",
+      "why": "It replaces the English approximant and is pronounced in every position."
+    },
+    {
+      "id": "vowel_clusters",
+      "label": "Many diphthongs",
+      "weight": 2,
+      "cue": "(õi|äe|õu|ae|ui|öi|äi|oe|ea)",
+      "example": "täna õues",
+      "why": "Unfamiliar vowel pairs get collapsed into a single English vowel."
+    },
+    {
+      "id": "h_clusters",
+      "label": "h in codas and clusters",
+      "weight": 2,
+      "cue": "(h[ktvjlr]|h\\b)",
+      "example": "aitäh, lehm",
+      "why": "English drops non-initial h, but in Estonian it is audible."
+    },
+    {
+      "id": "palatalisation",
+      "label": "Unwritten palatalisation",
+      "weight": 2,
+      "cue": "(ll|nn|ts|ss)\\b",
+      "example": "palk vs pall'",
+      "why": "The contrast is unmarked in spelling and English speakers don't hear it."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\b(ei|pole)\\b",
+      "note": "Negation is 'ei' + bare stem for all persons, which is easy once person endings are dropped; past needs 'ei olnud'-type participles."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\bkas\\b",
+      "note": "'Kas' + unchanged statement has no inversion or do-support, so it's easier than English."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "\\b(olen|oled|on|oleme|olete|pole)\\b",
+      "note": "'olema' is used as in English, and 'on' covers both is and are in the 3rd person."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(sin|sid|si|sime|site|nud)\\b",
+      "note": "Learners must choose between the -si- and -i- past, cope with stem changes, and use the -nud participle for negation and perfect."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(on|pole)\\b",
+      "note": "'Siin on X' puts the location first, and the negative forces partitive: 'siin ei ole kohvikut'."
+    },
+    "locative": {
+      "weight": 5,
+      "cue": "(sse|st|s|lt|le|l)\\b",
+      "note": "Location needs case suffixes on gradated stems instead of prepositions, which is the biggest production cliff for English speakers."
+    }
+  },
+  "version": "b24b78462520",
+  "generated": {
+    "stage_key": "387ae344f03e1a5ebb745f21cec1fc45d3dcc86a6e25b2962839561b45fa190b",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

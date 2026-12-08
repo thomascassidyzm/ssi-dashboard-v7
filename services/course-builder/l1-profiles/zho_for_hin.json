@@ -1,0 +1,511 @@
+{
+  "course_code": "zho_for_hin",
+  "target_lang": "zho",
+  "known_lang": "hin",
+  "known_profile_version": "7a2f26e2c2f7",
+  "pragmatic_map": [
+    {
+      "id": "pata_nahi",
+      "target_forms": [
+        "不知道",
+        "我不知道"
+      ],
+      "example_known": "मुझे नहीं पता।",
+      "example_target": "我不知道。",
+      "why": "不知道 is one fixed chunk that does the whole job, the way पता नहीं does."
+    },
+    {
+      "id": "samajh_nahi_aaya",
+      "target_forms": [
+        "我听不懂",
+        "我没听懂",
+        "什么？"
+      ],
+      "example_known": "समझ नहीं आया।",
+      "example_target": "我听不懂。",
+      "why": "Chinese frames this as 'hear but can't understand'. 什么？ is the quick repair, like क्या?"
+    },
+    {
+      "id": "phir_se_boliye",
+      "target_forms": [
+        "请再说一遍",
+        "再说一遍"
+      ],
+      "example_known": "एक बार और बोलिए।",
+      "example_target": "请再说一遍。",
+      "why": "It is one fixed phrase, so it can be said without building anything."
+    },
+    {
+      "id": "dheere_boliye",
+      "target_forms": [
+        "请说慢一点",
+        "慢一点"
+      ],
+      "example_known": "थोड़ा धीरे बोलिए।",
+      "example_target": "请说慢一点。",
+      "why": "慢一点 already carries the थोड़ा softening."
+    },
+    {
+      "id": "seekh_raha_hoon",
+      "target_forms": [
+        "我在学中文",
+        "我是新手"
+      ],
+      "example_known": "मैं चीनी सीख रहा हूँ।",
+      "example_target": "我在学中文。",
+      "why": "There is no gender ending: रहा and रही collapse into one form, with 在 marking the ongoing action."
+    },
+    {
+      "id": "samjhe_check",
+      "target_forms": [
+        "懂了吗？",
+        "对吗？",
+        "好吗？"
+      ],
+      "example_known": "समझ गए?",
+      "example_target": "懂了吗？",
+      "why": "Adding 吗 to the end turns any statement into a check, much like adding ना."
+    },
+    {
+      "id": "kya_kahte_hain",
+      "target_forms": [
+        "……怎么说？",
+        "……是什么意思？"
+      ],
+      "example_known": "इसे चीनी में क्या कहते हैं?",
+      "example_target": "这个中文怎么说？",
+      "why": "It follows the same thing-first order as Hindi, with the question word staying in place."
+    },
+    {
+      "id": "matlab_filler",
+      "target_forms": [
+        "那个……",
+        "就是……",
+        "嗯……"
+      ],
+      "example_known": "वो... मतलब...",
+      "example_target": "那个……就是……",
+      "why": "那个 is the exact equivalent of वो... as a hesitation filler."
+    },
+    {
+      "id": "haan_ji_backchannel",
+      "target_forms": [
+        "嗯",
+        "对",
+        "好",
+        "是"
+      ],
+      "example_known": "हाँ जी, हाँ।",
+      "example_target": "嗯，对。",
+      "why": "嗯 and 对 are the everyday listening noises."
+    },
+    {
+      "id": "mujhe_chahiye",
+      "target_forms": [
+        "我要……",
+        "请给我……"
+      ],
+      "example_known": "मुझे एक चाय चाहिए।",
+      "example_target": "我要一杯茶。",
+      "why": "It is 'I want', with the subject first and no dative मुझे construction. A measure word goes before the noun."
+    },
+    {
+      "id": "kahan_hai",
+      "target_forms": [
+        "……在哪儿？",
+        "……在哪里？"
+      ],
+      "example_known": "टॉयलेट कहाँ है?",
+      "example_target": "厕所在哪儿？",
+      "why": "The order matches Hindi: thing first, then 在哪儿 at the end in the slot of कहाँ है."
+    },
+    {
+      "id": "kitne_ka",
+      "target_forms": [
+        "多少钱？",
+        "便宜一点吧"
+      ],
+      "example_known": "यह कितने का है?",
+      "example_target": "这个多少钱？",
+      "why": "多少钱 is one fixed price question, and 便宜一点吧 opens the bargaining."
+    },
+    {
+      "id": "kya_hua",
+      "target_forms": [
+        "怎么了？"
+      ],
+      "example_known": "क्या हुआ?",
+      "example_target": "怎么了？",
+      "why": "One short chunk covers क्या हुआ and क्या बात है."
+    },
+    {
+      "id": "kar_sakta_hoon",
+      "target_forms": [
+        "我可以……吗？",
+        "可以吗？",
+        "行吗？"
+      ],
+      "example_known": "क्या मैं यहाँ बैठ सकता हूँ?",
+      "example_target": "我可以坐这儿吗？",
+      "why": "可以 is the same in every person and gender. 吗 at the end replaces the leading क्या."
+    },
+    {
+      "id": "zara_softener",
+      "target_forms": [
+        "请",
+        "……一下",
+        "……一点"
+      ],
+      "example_known": "ज़रा पानी दीजिए।",
+      "example_target": "请给我一点水。",
+      "why": "一下 after a verb and 一点 after an adjective do the work of ज़रा. 请 does the work of प्लीज़."
+    },
+    {
+      "id": "aap_tum",
+      "target_forms": [
+        "你",
+        "您"
+      ],
+      "example_known": "आप चाय पीएँगे?",
+      "example_target": "您喝茶吗？",
+      "why": "Verbs never change. Only the pronoun shifts (您 is polite, 你 is default), and 你 is safe almost everywhere."
+    },
+    {
+      "id": "hai_kya",
+      "target_forms": [
+        "有……吗？",
+        "有没有……？"
+      ],
+      "example_known": "चाय है क्या?",
+      "example_target": "有茶吗？",
+      "why": "有 + thing + 吗 mirrors '... है क्या?' with the question particle at the end."
+    },
+    {
+      "id": "chalo_chalein",
+      "target_forms": [
+        "走吧",
+        "我们走吧"
+      ],
+      "example_known": "चलो, चलते हैं।",
+      "example_target": "我们走吧。",
+      "why": "吧 turns any verb into a 'let's'-style suggestion."
+    },
+    {
+      "id": "hai_na_tag",
+      "target_forms": [
+        "……吧？",
+        "……对吧？",
+        "……是不是？"
+      ],
+      "example_known": "अच्छा है ना?",
+      "example_target": "很好，对吧？",
+      "why": "对吧 at the end does the job of है ना."
+    },
+    {
+      "id": "accha_reaction",
+      "target_forms": [
+        "哦",
+        "是吗？",
+        "这样啊"
+      ],
+      "example_known": "अच्छा? सच में?",
+      "example_target": "是吗？",
+      "why": "哦 is the flat acknowledgement and 是吗？ adds the surprise."
+    },
+    {
+      "id": "sahi_hai",
+      "target_forms": [
+        "对",
+        "没错",
+        "对啊"
+      ],
+      "example_known": "सही बात है।",
+      "example_target": "对，没错。",
+      "why": "对 is the all-purpose 'right'."
+    },
+    {
+      "id": "yaar_address",
+      "target_forms": [
+        "哎",
+        "……啊",
+        "……嘛"
+      ],
+      "example_known": "अरे यार, चलो!",
+      "example_target": "哎，走吧！",
+      "why": "Chinese builds closeness with interjections and sentence-final particles, not an address word like यार."
+    },
+    {
+      "id": "wah_kya_baat",
+      "target_forms": [
+        "哇！",
+        "太好了！",
+        "真的吗？"
+      ],
+      "example_known": "अरे वाह! सच्ची?",
+      "example_target": "哇，真的吗？",
+      "why": "Fixed exclamations work as chunks, and 太……了 covers कमाल है."
+    },
+    {
+      "id": "mujhe_lagta_hai",
+      "target_forms": [
+        "我觉得……"
+      ],
+      "example_known": "मुझे लगता है यह अच्छा है।",
+      "example_target": "我觉得这个很好。",
+      "why": "It is subject-first 'I feel', not the dative मुझे. The opinion follows directly."
+    },
+    {
+      "id": "aap_batao",
+      "target_forms": [
+        "你呢？",
+        "你觉得呢？"
+      ],
+      "example_known": "और आप?",
+      "example_target": "你呢？",
+      "why": "Adding 呢 to a pronoun gives 'and you?' in one move."
+    },
+    {
+      "id": "to_phir",
+      "target_forms": [
+        "那",
+        "然后",
+        "那……吧"
+      ],
+      "example_known": "तो फिर कल मिलते हैं।",
+      "example_target": "那明天见。",
+      "why": "那 opens the turn exactly like तो."
+    },
+    {
+      "id": "koi_baat_nahi",
+      "target_forms": [
+        "没关系",
+        "没事",
+        "算了"
+      ],
+      "example_known": "कोई बात नहीं, जाने दो।",
+      "example_target": "没关系，算了。",
+      "why": "没关系 and 没事 are fixed smoothing chunks, and 算了 matches छोड़ो."
+    },
+    {
+      "id": "main_bhi",
+      "target_forms": [
+        "我也是",
+        "我也……"
+      ],
+      "example_known": "मैं भी।",
+      "example_target": "我也是。",
+      "why": "也 sits before the verb, not after the noun like भी. 我也是 is the safe standalone chunk."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 4,
+      "cue": "[我你他她]要|[我你他她]喝|[我你他她]吃|[我你他她]学",
+      "example": "我喝茶。",
+      "why": "Hindi is SOV, so learners will want 我茶喝."
+    },
+    {
+      "id": "measure_words",
+      "label": "Measure words",
+      "weight": 4,
+      "cue": "[一两几这那][个本杯张件只条瓶]",
+      "example": "一杯茶",
+      "why": "Hindi numbers attach straight to nouns, so the classifier gets dropped or the wrong one is chosen."
+    },
+    {
+      "id": "le_aspect",
+      "label": "了 is aspect, not tense",
+      "weight": 4,
+      "cue": "了",
+      "example": "我吃了。",
+      "why": "Hindi marks past on the verb. 了 marks completion or change and is not a straightforward past tense."
+    },
+    {
+      "id": "bu_vs_mei",
+      "label": "不 vs 没 negation",
+      "weight": 4,
+      "cue": "不|没",
+      "example": "我没去。/ 我不去。",
+      "why": "Hindi नहीं covers both. Chinese splits them: 没 for 'didn't happen', 不 for habit, will and states."
+    },
+    {
+      "id": "adjective_no_shi",
+      "label": "Adjective predicates without 是",
+      "weight": 3,
+      "cue": "很[好大小多贵忙]",
+      "example": "茶很好。",
+      "why": "Hindi uses है with adjectives, so learners say 茶是好 instead of 茶很好."
+    },
+    {
+      "id": "prenominal_modifiers",
+      "label": "Relative clauses before the noun with 的",
+      "weight": 3,
+      "cue": "的[\\u4e00-\\u9fff]",
+      "example": "我买的书",
+      "why": "Hindi prefers a जो...वो clause after the noun. In Chinese the whole clause sits before the noun with 的."
+    },
+    {
+      "id": "time_place_before_verb",
+      "label": "Time and place go before the verb",
+      "weight": 3,
+      "cue": "在[\\u4e00-\\u9fff]+[吃学住工]",
+      "example": "我在家吃饭。",
+      "why": "The 在 phrase must come before the verb, and English-influenced Hindi speakers may put it last."
+    },
+    {
+      "id": "ba_construction",
+      "label": "把 construction",
+      "weight": 3,
+      "cue": "把",
+      "example": "把门关上。",
+      "why": "Object-fronting with 把 looks like Hindi को-marking but has narrow, different rules."
+    },
+    {
+      "id": "shi_de",
+      "label": "是……的 focus",
+      "weight": 2,
+      "cue": "是.+的",
+      "example": "我是昨天来的。",
+      "why": "It focuses on when, how or where something happened in the past and is easily misread as a plain copula."
+    },
+    {
+      "id": "particles_ba_ne",
+      "label": "Mood particles 吧 and 呢",
+      "weight": 2,
+      "cue": "吧|呢",
+      "example": "你呢？/ 走吧。",
+      "why": "Their meaning comes only from context and there is no one-to-one Hindi particle."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "lexical_tones",
+      "label": "Four lexical tones",
+      "weight": 5,
+      "cue": "[\\u4e00-\\u9fff]",
+      "example": "妈 麻 马 骂",
+      "why": "In Hindi, pitch carries emotion, not word meaning, so tone gets overridden by sentence intonation."
+    },
+    {
+      "id": "third_tone_sandhi",
+      "label": "Third-tone sandhi",
+      "weight": 3,
+      "cue": "你好|很好|可以|我也|水果",
+      "example": "你好",
+      "why": "Two third tones in a row change to a rising tone plus a third tone, and nothing in Hindi trains this."
+    },
+    {
+      "id": "neutral_tone",
+      "label": "Neutral tone particles",
+      "weight": 2,
+      "cue": "[吗呢吧了的们]",
+      "example": "你们",
+      "why": "Light, unstressed syllables get stressed or given a full tone."
+    },
+    {
+      "id": "retroflex_zh_ch_sh_r",
+      "label": "Retroflex zh/ch/sh/r",
+      "weight": 3,
+      "cue": "[这是吃说人日热知中车上]",
+      "example": "吃饭 / 热",
+      "why": "Hindi retroflexes are stops (ट ड). Chinese ones are fricatives and affricates, and r is a buzzy approximant."
+    },
+    {
+      "id": "alveolopalatal_j_q_x",
+      "label": "j/q/x palatals",
+      "weight": 4,
+      "cue": "[谢小去想几钱学先就请]",
+      "example": "谢谢",
+      "why": "These get merged with Hindi ज/च/श or with the retroflexes, which collapses the contrast."
+    },
+    {
+      "id": "u_umlaut",
+      "label": "Front rounded ü",
+      "weight": 4,
+      "cue": "[绿女去鱼雨学月需]",
+      "example": "女",
+      "why": "Hindi has no front rounded vowel, so it becomes ऊ or यू."
+    },
+    {
+      "id": "dental_affricates_z_c",
+      "label": "z / c as ts and aspirated ts",
+      "weight": 3,
+      "cue": "[字在再菜从做坐错次]",
+      "example": "菜",
+      "why": "Hindi lacks the /ts/ affricate, and c gets said as च or स."
+    },
+    {
+      "id": "apical_vowels",
+      "label": "Buzzing vowel in zi ci si / zhi chi shi ri",
+      "weight": 3,
+      "cue": "[是字四日吃知次子]",
+      "example": "是",
+      "why": "It gets replaced with इ, so 是 sounds like 'shee'."
+    },
+    {
+      "id": "unaspirated_voiceless",
+      "label": "Pinyin b/d/g are voiceless",
+      "weight": 2,
+      "cue": "[不大给多到吧]",
+      "example": "大",
+      "why": "Hindi speakers voice them as ब/ड/ग. This is a mild accent issue, but tones mask it."
+    },
+    {
+      "id": "n_ng_finals",
+      "label": "-n vs -ng finals",
+      "weight": 2,
+      "cue": "[看能问朋烦帮忙行]",
+      "example": "帮忙",
+      "why": "Hindi has nasalized vowels where Chinese has distinct final consonants, so the two endings blur."
+    },
+    {
+      "id": "er_rhotic",
+      "label": "er and 儿化",
+      "weight": 2,
+      "cue": "儿|二|而",
+      "example": "哪儿",
+      "why": "The retroflex rhotic vowel has no Hindi model."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "不|没",
+      "note": "Placement before the verb suits Hindi, but the 不/没 split and 没有 versus 不是 must be learnt from examples."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "吗[？?]|是不是|有没有",
+      "note": "Adding a final 吗 is as easy as Hindi '... है क्या?', and the word order does not change."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "是|很",
+      "note": "是 links only noun to noun. Adjectives take 很 with no 是, which breaks the all-purpose Hindi है."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "了|过",
+      "note": "There is no tense inflection. 了 and 过 are aspect markers, and Hindi speakers over-apply or under-apply them."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "有",
+      "note": "有 covers both 'there is' and 'have', a near-match for है and पास है that is mostly easy."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "在",
+      "note": "在 + place + 上/里 resembles Hindi postpositions, but the phrase must come before the verb, and 在 is also used for 'is at'."
+    }
+  },
+  "version": "9304e3d32ee5",
+  "generated": {
+    "stage_key": "6a489777cc811d9c1e362541521e10b07411befee416acdb548fe68cfebd6a18",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}
