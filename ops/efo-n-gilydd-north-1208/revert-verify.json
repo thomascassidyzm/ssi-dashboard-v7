@@ -1,0 +1,535 @@
+{
+ "event_reverted": "d4e46151-f134-4aed-9290-f9c7d6f829c2",
+ "revert_event": "0a8f2fbd-ab0c-44d4-b0a0-a6372d1af767",
+ "read_at": "2026-12-08T15:02:33.871708Z",
+ "how": "seeds/legos/phrases: GET /api/production/cym_nv2_for_eng/seeds compared field by field with #801 applied.json before; clips: GET audio/by-text of the before text; clip id read from by-text \"uuid\" (first pass compared id only and mis-reported 19 clips; recomputed from the same read-back, signed urls stripped)",
+ "rows": [
+  {
+   "table": "course_audio",
+   "id": "55115eca-c54e-4633-bacf-04211beb4817",
+   "before_text": "maen nhw’n dal i gwffio efo’i gilydd",
+   "read_back": {
+    "uuid": "55115eca-c54e-4633-bacf-04211beb4817"
+   },
+   "ok": true,
+   "read_back_id": "55115eca-c54e-4633-bacf-04211beb4817"
+  },
+  {
+   "table": "course_audio",
+   "id": "63d6232f-91ea-47e7-8fd0-8039563bda11",
+   "before_text": "cerdded efo’i gilydd nes ymlaen",
+   "read_back": {
+    "uuid": "63d6232f-91ea-47e7-8fd0-8039563bda11"
+   },
+   "ok": true,
+   "read_back_id": "63d6232f-91ea-47e7-8fd0-8039563bda11"
+  },
+  {
+   "table": "course_audio",
+   "id": "1cd3c830-af66-4a4e-855f-279454e55f8f",
+   "before_text": "efo’i gilydd heno",
+   "read_back": {
+    "uuid": "1cd3c830-af66-4a4e-855f-279454e55f8f"
+   },
+   "ok": true,
+   "read_back_id": "1cd3c830-af66-4a4e-855f-279454e55f8f"
+  },
+  {
+   "table": "course_audio",
+   "id": "a39787b2-fc6a-446a-8226-5618dc2116b7",
+   "before_text": "cerdded efo’i gilydd",
+   "read_back": {
+    "uuid": "a39787b2-fc6a-446a-8226-5618dc2116b7"
+   },
+   "ok": true,
+   "read_back_id": "a39787b2-fc6a-446a-8226-5618dc2116b7"
+  },
+  {
+   "table": "course_audio",
+   "id": "48d5e04a-ac5a-4474-917a-d063ff173998",
+   "before_text": "oeddan nhw isio eistedd efo’i gilydd neithiwr",
+   "read_back": {
+    "uuid": "48d5e04a-ac5a-4474-917a-d063ff173998"
+   },
+   "ok": true,
+   "read_back_id": "48d5e04a-ac5a-4474-917a-d063ff173998"
+  },
+  {
+   "table": "course_audio",
+   "id": "16bd626c-18d6-4a40-be97-0f4eb39ce026",
+   "before_text": "byddai’n braf cerdded efo’i gilydd heno",
+   "read_back": {
+    "uuid": "16bd626c-18d6-4a40-be97-0f4eb39ce026"
+   },
+   "ok": true,
+   "read_back_id": "16bd626c-18d6-4a40-be97-0f4eb39ce026"
+  },
+  {
+   "table": "course_audio",
+   "id": "4acabbd1-0744-4a23-b0f7-c857b153fddc",
+   "before_text": "maen nhw isio byw efo’i gilydd flwyddyn nesa’",
+   "read_back": {
+    "uuid": "4acabbd1-0744-4a23-b0f7-c857b153fddc"
+   },
+   "ok": true,
+   "read_back_id": "4acabbd1-0744-4a23-b0f7-c857b153fddc"
+  },
+  {
+   "table": "course_audio",
+   "id": "7f8db63e-122c-435b-b7e6-df2535f36b04",
+   "before_text": "byddai’n well byw efo’i gilydd",
+   "read_back": {
+    "uuid": "7f8db63e-122c-435b-b7e6-df2535f36b04"
+   },
+   "ok": true,
+   "read_back_id": "7f8db63e-122c-435b-b7e6-df2535f36b04"
+  },
+  {
+   "table": "course_audio",
+   "id": "19198283-7c7a-433e-bd55-a4f3ebc32a7b",
+   "before_text": "maen nhw’n dal i gwffio efo’i gilydd heddiw",
+   "read_back": {
+    "uuid": "19198283-7c7a-433e-bd55-a4f3ebc32a7b"
+   },
+   "ok": true,
+   "read_back_id": "19198283-7c7a-433e-bd55-a4f3ebc32a7b"
+  },
+  {
+   "table": "course_audio",
+   "id": "80abcd73-d213-49bd-8203-1bd760812f25",
+   "before_text": "pam maen nhw’n dal i gwffio efo’i gilydd?",
+   "read_back": {
+    "uuid": "80abcd73-d213-49bd-8203-1bd760812f25"
+   },
+   "ok": true,
+   "read_back_id": "80abcd73-d213-49bd-8203-1bd760812f25"
+  },
+  {
+   "table": "course_audio",
+   "id": "ab4970ce-40a8-414a-93cc-5efe180b826d",
+   "before_text": "maen nhw’n anhapus efo’i gilydd",
+   "read_back": {
+    "uuid": "ab4970ce-40a8-414a-93cc-5efe180b826d"
+   },
+   "ok": true,
+   "read_back_id": "ab4970ce-40a8-414a-93cc-5efe180b826d"
+  },
+  {
+   "table": "course_audio",
+   "id": "e355c1df-0d1b-4558-b461-dc6590b136a1",
+   "before_text": "pam maen nhw’n anhapus efo’i gilydd?",
+   "read_back": {
+    "uuid": "e355c1df-0d1b-4558-b461-dc6590b136a1"
+   },
+   "ok": true,
+   "read_back_id": "e355c1df-0d1b-4558-b461-dc6590b136a1"
+  },
+  {
+   "table": "course_audio",
+   "id": "454c931f-29a2-4a7a-b5ca-6b9c6392558f",
+   "before_text": "maen nhw’n dal i gwffio achos maen nhw’n anhapus efo’i gilydd",
+   "read_back": {
+    "uuid": "454c931f-29a2-4a7a-b5ca-6b9c6392558f"
+   },
+   "ok": true,
+   "read_back_id": "454c931f-29a2-4a7a-b5ca-6b9c6392558f"
+  },
+  {
+   "table": "course_audio",
+   "id": "8b2f8d04-8d4d-4270-9f7f-64a449479fc1",
+   "before_text": "tra maen nhw dal yn ifanc maen nhw’n dal i gwffio efo’i gilydd",
+   "read_back": {
+    "uuid": "8b2f8d04-8d4d-4270-9f7f-64a449479fc1"
+   },
+   "ok": true,
+   "read_back_id": "8b2f8d04-8d4d-4270-9f7f-64a449479fc1"
+  },
+  {
+   "table": "course_audio",
+   "id": "b33b7585-2e1e-4eb2-9046-9fe5ceec5fba",
+   "before_text": "dw i’n caru’r ffordd maen nhw’n dal i gwffio efo’i gilydd",
+   "read_back": {
+    "uuid": "b33b7585-2e1e-4eb2-9046-9fe5ceec5fba"
+   },
+   "ok": true,
+   "read_back_id": "b33b7585-2e1e-4eb2-9046-9fe5ceec5fba"
+  },
+  {
+   "table": "course_audio",
+   "id": "fbd95171-a808-4c0d-9018-f9b87d1ccb54",
+   "before_text": "heb ddadlau efo’i gilydd",
+   "read_back": {
+    "uuid": "fbd95171-a808-4c0d-9018-f9b87d1ccb54"
+   },
+   "ok": true,
+   "read_back_id": "fbd95171-a808-4c0d-9018-f9b87d1ccb54"
+  },
+  {
+   "table": "course_audio",
+   "id": "40a32008-dcd2-4ef4-96e8-6f32ed0c9800",
+   "before_text": "ond wnaethon nhw adael efo’i gilydd",
+   "read_back": {
+    "uuid": "40a32008-dcd2-4ef4-96e8-6f32ed0c9800"
+   },
+   "ok": true,
+   "read_back_id": "40a32008-dcd2-4ef4-96e8-6f32ed0c9800"
+  },
+  {
+   "table": "course_audio",
+   "id": "c6af0cb5-634d-4e8b-94f2-fbd7f1da831d",
+   "before_text": "byddai’n well tasen nhw ddim yn chwarae efo’i gilydd",
+   "read_back": {
+    "uuid": "c6af0cb5-634d-4e8b-94f2-fbd7f1da831d"
+   },
+   "ok": true,
+   "read_back_id": "c6af0cb5-634d-4e8b-94f2-fbd7f1da831d"
+  },
+  {
+   "table": "course_audio",
+   "id": "a7e66694-806e-48fb-830c-5823c8bdbdb9",
+   "before_text": "ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’i gilydd",
+   "read_back": {
+    "uuid": "a7e66694-806e-48fb-830c-5823c8bdbdb9"
+   },
+   "ok": true,
+   "read_back_id": "a7e66694-806e-48fb-830c-5823c8bdbdb9"
+  },
+  {
+   "table": "seed",
+   "id": "2ea21ce7-5771-4b23-90a0-921b328c2037",
+   "label": 294,
+   "text_now": "daeth y ddau ar eu pennau eu hunain ond wnaethon nhw adael efo’i gilydd",
+   "fields_compared": 7,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "lego",
+   "id": "9aa03e4f-b792-4b3d-a507-e485607207ee",
+   "label": "S0294L04",
+   "text_now": "efo’i gilydd",
+   "fields_compared": 10,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0294L04B03",
+   "label": "S0294L04",
+   "text_now": "wnaethon nhw adael efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0294L04B02",
+   "label": "S0294L04",
+   "text_now": "maen nhw’n trio siarad efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0294L04B04",
+   "label": "S0294L04",
+   "text_now": "wnaethon nhw adael efo’i gilydd ddoe",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0294L04B01",
+   "label": "S0294L04",
+   "text_now": "maen nhw’n trio dysgu efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0295L01B02",
+   "label": "S0295L01",
+   "text_now": "daeth y ddau efo’i gilydd ond",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0295L01B01",
+   "label": "S0295L01",
+   "text_now": "daeth y ddau efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0296L01B01",
+   "label": "S0296L01",
+   "text_now": "dw i heb weld nhw efo’i gilydd ers y flwyddyn newydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0297L02B04",
+   "label": "S0297L02",
+   "text_now": "dw i heb weld y teulu cyfan efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S0302L01B05",
+   "label": "S0302L01",
+   "text_now": "wnaethon nhw adael efo'i gilydd mwy na thebyg",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "seed",
+   "id": "c1a7879b-b414-435f-be34-d275c1ff683d",
+   "label": 1410,
+   "text_now": "maen nhw’n dal i gwffio efo’i gilydd",
+   "fields_compared": 7,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "lego",
+   "id": "357feec2-d83d-4804-8a18-70012d30722f",
+   "label": "S1410L02",
+   "text_now": "efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02B03",
+   "label": 1410,
+   "text_now": "cerdded efo’i gilydd nes ymlaen",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02B01",
+   "label": 1410,
+   "text_now": "efo’i gilydd heno",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02B02",
+   "label": 1410,
+   "text_now": "cerdded efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02B04",
+   "label": 1410,
+   "text_now": "maen nhw’n dal i gwffio efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02C01",
+   "label": 1410,
+   "text_now": "efo’i",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U05",
+   "label": 1410,
+   "text_now": "oeddan nhw isio eistedd efo’i gilydd neithiwr",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U03",
+   "label": 1410,
+   "text_now": "byddai’n braf cerdded efo’i gilydd heno",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U01",
+   "label": 1410,
+   "text_now": "maen nhw isio byw efo’i gilydd flwyddyn nesa’",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U04",
+   "label": 1410,
+   "text_now": "byddai’n well byw efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U06",
+   "label": 1410,
+   "text_now": "maen nhw’n dal i gwffio efo’i gilydd heddiw",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U02",
+   "label": 1410,
+   "text_now": "pam maen nhw’n dal i gwffio efo’i gilydd?",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1426L03B02",
+   "label": 1426,
+   "text_now": "maen nhw’n anhapus efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1426L03U06",
+   "label": 1426,
+   "text_now": "pam maen nhw’n anhapus efo’i gilydd?",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1426L03U01",
+   "label": 1426,
+   "text_now": "maen nhw’n dal i gwffio achos maen nhw’n anhapus efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1440L03U03",
+   "label": 1440,
+   "text_now": "tra maen nhw dal yn ifanc maen nhw’n dal i gwffio efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1491L01U05",
+   "label": 1491,
+   "text_now": "dw i’n caru’r ffordd maen nhw’n dal i gwffio efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1501L05B02",
+   "label": 1501,
+   "text_now": "heb ddadlau efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1501L05U05",
+   "label": 1501,
+   "text_now": "maen nhw isio chwarae efo’i gilydd heb ddadlau",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1502L05U05",
+   "label": 1502,
+   "text_now": "maen nhw’n dal i gwffio efo’i gilydd ar y ffordd yn hytrach nag yn yr ardd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "seed",
+   "id": "ba610d15-877c-408f-bb2d-63217d5a1bbb",
+   "label": 1517,
+   "text_now": "ond wnaethon nhw adael efo’i gilydd",
+   "fields_compared": 7,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "lego",
+   "id": "c7aa5213-9ce5-41db-97d9-979567d3d911",
+   "label": "S1517L03",
+   "text_now": "efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1525L01U04",
+   "label": 1525,
+   "text_now": "es i i weld ond wnaethon nhw adael efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1557L02U06",
+   "label": 1557,
+   "text_now": "byddai’n well tasen nhw ddim yn chwarae efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  },
+  {
+   "table": "phrase",
+   "id": "cym_nv2_for_eng:S1614L01U02",
+   "label": 1614,
+   "text_now": "ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’i gilydd",
+   "fields_compared": 11,
+   "diffs": {},
+   "ok": true
+  }
+ ],
+ "summary": {
+  "rows": 56,
+  "differ": 0
+ }
+}
