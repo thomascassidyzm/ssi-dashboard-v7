@@ -17,6 +17,8 @@
 // Only `decomposition` and `decomposition_course_version` are ever set.
 
 const { decomposeAnchored } = require('../phrase-decomposer.cjs');
+// The Welsh matcher itself lives in phrase-decomposer.cjs (decomposeText): since cs #316 it ignores a LEGO's
+// trailing ? ! . , so "fyddet ti'n licio?" links mid-sentence instead of splitting into unlinked tiles.
 
 const norm = (s) => (s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
