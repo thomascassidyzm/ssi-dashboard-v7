@@ -368,7 +368,21 @@ const NV2_801_PINS = [
     ['S1614L01U02', 'ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’n gilydd'],
   ]],
 ].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_801_PINS)
+/**
+ * NV2 'oedd gynnyn nhw' -> 'gafon nhw' (Aran, 2026-12-08, cs #834·AR): ONE row only (S1489L02U02, 'they had a strong
+ * cup of coffee after the meal'). The spoken words changed and the edit door detached the old takes, so the line goes
+ * on 'Record these first' for both North Welsh voices. Same rules as NV2_364_PINS: fill-empty only, lapses if the
+ * words change, reversible by deleting the entry. The sibling row S1489L02U05 is NOT part of this.
+ */
+const NV2_834_PINS = [
+  ['target1', 'human_catrinlliar_cym_n', [
+    ['S1489L02U02', 'gafon nhw banad cryf o goffi ar ôl y pryd o fwyd'],
+  ]],
+  ['target2', 'human_aran_cym_n', [
+    ['S1489L02U02', 'gafon nhw banad cryf o goffi ar ôl y pryd o fwyd'],
+  ]],
+].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_801_PINS, ...NV2_834_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
