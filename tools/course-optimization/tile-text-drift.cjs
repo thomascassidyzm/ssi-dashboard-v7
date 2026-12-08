@@ -22,6 +22,7 @@
 //
 //   node tools/course-optimization/tile-text-drift.cjs --course <code> [--out <dir>]                 dry run (plan.json)
 //   node tools/course-optimization/tile-text-drift.cjs --course <code> --out <dir> --changeset       + changeset, before.json
+//   ... --changeset --hold-for <other.changeset.jsonl>   hold back rows a pending changeset touches
 //   node tools/course-optimization/tile-text-drift.cjs --course <code> --out <dir> --verify          re-read live: touched
 //        rows' text/English/clips/LEGO-id sequence unchanged, tiles spell text; course-wide PUNCT drift must be 0
 const fs = require('fs');
@@ -91,6 +92,15 @@ async function main() {
   fs.mkdirSync(OUT, { recursive: true });
   const data = await getJson(`${BASE}/api/production/${C}/seeds?status=all`);
   const plan = planCourse(data);
+  // --hold-for <changeset>: rows another pending changeset touches are held back (counted, not opped), so this one
+  // never collides with it (cs #370·AR: #316's link ops expect the current tiles).
+  const holdFile = arg('--hold-for');
+  if (holdFile && !process.argv.includes('--verify')) {
+    const held = new Set(require('../../services/shared/changeset.cjs').read(holdFile).ops.map((o) => o.phrase_id));
+    const keep = plan.ops.map((o) => !held.has(o.phrase_id));
+    plan.heldFor = { file: holdFile, rows: plan.rows.filter((r, i) => !keep[i]).map((r) => r.id) };
+    plan.rows = plan.rows.filter((r, i) => keep[i]); plan.ops = plan.ops.filter((o, i) => keep[i]);
+  }
 
   if (process.argv.includes('--verify')) {
     const live = new Map(phrasesOf(data).map((p) => [p.id, p]));
@@ -112,8 +122,8 @@ async function main() {
     process.exit(bad.length || plan.counts.PUNCT ? 2 : 0);
   }
 
-  fs.writeFileSync(path.join(OUT, `${C}.plan.json`), JSON.stringify({ course: C, at: new Date().toISOString(), counts: plan.counts, rows: plan.rows, word: plan.word }, null, 1));
-  console.log(JSON.stringify({ course: C, ...plan.counts }));
+  fs.writeFileSync(path.join(OUT, `${C}.plan.json`), JSON.stringify({ course: C, at: new Date().toISOString(), counts: plan.counts, heldFor: plan.heldFor || null, rows: plan.rows, word: plan.word }, null, 1));
+  console.log(JSON.stringify({ course: C, ...plan.counts, toFix: plan.ops.length, held: plan.heldFor ? plan.heldFor.rows.length : 0 }));
   if (!process.argv.includes('--changeset')) return;
   const byId = new Map(phrasesOf(data).map((p) => [p.id, p]));
   const before = { course: C, at: new Date().toISOString(), phrases: {} };

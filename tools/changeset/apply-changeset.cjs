@@ -47,10 +47,11 @@ function parseArgs(argv) {
     else if (k === '--urgent') a.urgent = argv[++i]
     else if (k === '--dry-run') a.dryRun = true
     else if (k === '--check') a.check = true
+    else if (k === '--loopback') a.loopback = true
     else if (!k.startsWith('--') && !a.file) a.file = k
     else throw new Error(`unknown argument ${k}`)
   }
-  if (!a.file) throw new Error('usage: apply-changeset.cjs <file.changeset.jsonl> --agent <id> [--key kai] [--batch 25] [--dry-run] [--check] [--urgent "<why>"]')
+  if (!a.file) throw new Error('usage: apply-changeset.cjs <file.changeset.jsonl> --agent <id> [--key kai] [--batch 25] [--dry-run] [--check] [--loopback] [--urgent "<why>"]')
   if (!(a.batch >= 1 && a.batch <= MAX_BATCH)) throw new Error(`--batch must be 1..${MAX_BATCH}`)
   return a
 }
@@ -69,6 +70,15 @@ function opsEvent(kind, detail) {
 
 /** POST to Popty's edit door, signed as the agent (the same signer tools/agent-admin/call.cjs uses). */
 async function post(args, course, body) {
+  // --loopback (cs #370·AR): an agent without an admin:all key (Aran's agents: the shared key is refused 403 at the
+  // signed door) uses Popty's loopback edit door, the same engine and gates, naming itself in x-agent-id — the door
+  // Aran's content jobs already write through (#544·AR, #834·AR).
+  if (args.loopback) {
+    const res = await fetch(`${POPTY}/api/production/${course}/edit-batch`, { method: 'POST', headers: { 'x-agent-id': args.agent, 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(120000) })
+    let json = null
+    try { json = await res.json() } catch { json = null }
+    return { status: res.status, json: json || {} }
+  }
   const urlPath = `/api/admin/course-edit/${course}/edit-batch`
   const header = execFileSync('sudo', ['-n', '-u', 'popty', 'node', path.join(ROOT, 'tools', 'agent-admin', 'sign.cjs')], {
     input: JSON.stringify({ agentId: args.agent, method: 'POST', path: urlPath, body, key: args.key }), encoding: 'utf8',
