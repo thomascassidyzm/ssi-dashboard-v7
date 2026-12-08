@@ -136,9 +136,28 @@ function liveBuildersByJobId({ procDir = '/proc' } = {}) {
  * Has this job's builder gone? Only when its recorded pid is ours and dead AND no live process carries
  * its job id — a stale or wrong pid must never settle (and so re-start) a build that is still running.
  */
-function builderGone(ctx, job, live = liveBuildersByJobId()) {
+function builderGone(ctx, job, live = liveBuildersByJobId(), now = Date.now()) {
   if (live.has(job.id)) return false;
-  return ownsPid(ctx, job) && !isProcessAlive(job.metadata.pid);
+  if (ownsPid(ctx, job)) return !isProcessAlive(job.metadata.pid);
+  return pidlessZombie(ctx, job, now);
+}
+
+/**
+ * A ROW WITH NO PID IS NOT RUNNING FOR EVER (cs #794·AR). kor_for_eng has said "running" since July: its row
+ * predates process tracking, so it has no pid, and "pid unknown" used to mean "never gone" — the row showed
+ * as a live build on every status read for five months. Every builder started since #482 records its pid and
+ * carries its job id on its command line, so a row on THIS machine (or with no machine) that no live process
+ * claims by job id, with no pid and nothing heard for PIDLESS_GRACE_MS, has no builder: settle it like any
+ * vanished one. The grace covers the seconds between a start's row insert and its pid write many times over.
+ */
+const PIDLESS_GRACE_MS = 6 * 3600e3;
+function pidlessZombie(ctx, job, now = Date.now()) {
+  if (Number.isInteger(job?.metadata?.pid)) return false;
+  if (job.machine_name && ctx.MACHINE_NAME && job.machine_name !== ctx.MACHINE_NAME) return false;
+  // Not last_heartbeat: build-manager's checkBuilds stamps that on EVERY running row every 30 s, dead or alive.
+  // last_progress_at moves only when the course's seed count moves.
+  const last = Math.max(Date.parse(job.last_progress_at || 0) || 0, Date.parse(job.started_at || 0) || 0);
+  return now - last > PIDLESS_GRACE_MS;
 }
 
 /** Is this job's recorded process ours to check (same machine, pid known)? */
@@ -193,8 +212,9 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
   };
   // Conditional on status so a Stop that lands between our read and this write wins.
   await ctx.supabase.from('build_jobs').update(update).eq('id', job.id).in('status', ['running', 'stalled']);
+  try { require('./build-manager.cjs').invalidateBuildStatus(job.course_code); } catch { /* status cache optional */ }
   const finished = { ...job, ...update };
   return { ok: true, outcome, job: finished, message: describeStop(finished, { completed, now }) };
 }
 
-module.exports = { RESUMABLE_STOPS, isProcessAlive, killProcessTree, readLogSince, finalizeJob, ownsPid, descendants, jobIdInCmdline, buildersFromProcs, liveBuildersByJobId, builderGone };
+module.exports = { RESUMABLE_STOPS, PIDLESS_GRACE_MS, isProcessAlive, killProcessTree, readLogSince, finalizeJob, ownsPid, descendants, jobIdInCmdline, buildersFromProcs, liveBuildersByJobId, builderGone, pidlessZombie };

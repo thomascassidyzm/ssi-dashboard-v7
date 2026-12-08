@@ -44,19 +44,14 @@ function isAgentRunningForCourse(courseCode) {
  * Get current progress for a course (seeds with decomposed_at).
  */
 async function getBuildProgress(ctx, courseCode) {
-  const { data: courseData } = await ctx.supabase
-    .from('courses')
-    .select('seed_count')
-    .eq('course_code', courseCode)
-    .single();
+  // The two reads are independent: run them together (cs #794·AR, status under build load).
+  const [{ data: courseData }, { count: completedSeeds }] = await Promise.all([
+    ctx.supabase.from('courses').select('seed_count').eq('course_code', courseCode).single(),
+    ctx.supabase.from('course_seeds').select('*', { count: 'exact', head: true })
+      .eq('course_code', courseCode).not('decomposed_at', 'is', null),
+  ]);
 
   const totalSeeds = courseData?.seed_count || 300;
-
-  const { count: completedSeeds } = await ctx.supabase
-    .from('course_seeds')
-    .select('*', { count: 'exact', head: true })
-    .eq('course_code', courseCode)
-    .not('decomposed_at', 'is', null);
 
   return {
     completed: completedSeeds || 0,
@@ -266,6 +261,7 @@ async function stopBuild(ctx, courseCode, { by = null } = {}) {
     // A paused build waiting on its usage-limit reset: Stop cancels the automatic restart.
     const cancelled = await cancelScheduledResumes(ctx, courseCode, { by });
 
+    invalidateBuildStatus(courseCode);
     ctx.activeBuilds.delete(courseCode);
     ctx.courseActivity.delete(courseCode);
     ctx.agentHeartbeats.delete(courseCode);
@@ -317,21 +313,22 @@ async function cancelScheduledResumes(ctx, courseCode, { by = null, reason = 'ca
  * A running row whose recorded process has vanished is finalized here (process_gone), so a
  * builder that died without calling /build/job-done does not show as running forever.
  */
-async function getBuildStatus(ctx, courseCode) {
+async function readBuildStatus(ctx, courseCode) {
   const { describeStop } = require('./build-stop-reason.cjs');
   const { finalizeJob, liveBuildersByJobId, builderGone } = require('./build-job-runtime.cjs');
-  const progress = await getBuildProgress(ctx, courseCode);
-
-  let running = [];
-  try {
-    const { data } = await ctx.supabase
-      .from('build_jobs')
-      .select('*')
-      .eq('course_code', courseCode)
-      .in('status', ['running', 'stalled'])
-      .order('started_at', { ascending: false });
-    running = data || [];
-  } catch (e) { /* no active job */ }
+  // Every read this answer needs, at once (cs #794·AR): they were six round trips in a row — 1.3-3.7 s idle,
+  // 5-60 s with four builders submitting. The queue and last-stop reads are wasted while a build runs, but a
+  // parallel read costs less than a sequential wait.
+  const settle = (q) => q.then((r) => r, () => ({ data: null }));
+  const [progress, runningRes, pendingRes, lastRes] = await Promise.all([
+    getBuildProgress(ctx, courseCode),
+    settle(ctx.supabase.from('build_jobs').select('*').eq('course_code', courseCode)
+      .in('status', ['running', 'stalled']).order('started_at', { ascending: false })),
+    settle(ctx.supabase.from('build_jobs').select('*').eq('pass', 'build-team').eq('status', 'pending')),
+    settle(ctx.supabase.from('build_jobs').select('*').eq('course_code', courseCode)
+      .in('status', ['stopped', 'complete', 'failed']).order('completed_at', { ascending: false, nullsFirst: false }).limit(1)),
+  ]);
+  const running = runningRes?.data || [];
 
   // Lazily settle rows whose process is gone.
   const alive = [];
@@ -348,12 +345,7 @@ async function getBuildStatus(ctx, courseCode) {
   if (!dbJob) {
     try {
       const { queueOrder, lastMaxBuilds: maxConcurrentBuilds } = require('./build-lanes.cjs');
-      const { data } = await ctx.supabase
-        .from('build_jobs')
-        .select('*')
-        .eq('pass', 'build-team')
-        .eq('status', 'pending');
-      const order = queueOrder(data || []);
+      const order = queueOrder(pendingRes?.data || []);
       const idx = order.findIndex((j) => j.course_code === courseCode);
       if (idx !== -1) {
         const q = order[idx];
@@ -369,13 +361,12 @@ async function getBuildStatus(ctx, courseCode) {
   let lastStop = null;
   if (!dbJob) {
     try {
-      const { data } = await ctx.supabase
-        .from('build_jobs')
-        .select('*')
-        .eq('course_code', courseCode)
-        .in('status', ['stopped', 'complete', 'failed'])
-        .order('completed_at', { ascending: false, nullsFirst: false })
-        .limit(1);
+      // A row settled just above (builder gone) is newer than the parallel read: re-read only then.
+      let data = lastRes?.data;
+      if (alive.length < running.length) {
+        ({ data } = await ctx.supabase.from('build_jobs').select('*').eq('course_code', courseCode)
+          .in('status', ['stopped', 'complete', 'failed']).order('completed_at', { ascending: false, nullsFirst: false }).limit(1));
+      }
       const j = data && data[0];
       if (j) {
         const completed = j.metadata?.seeds_at_stop ?? null;
@@ -416,7 +407,29 @@ async function getBuildStatus(ctx, courseCode) {
   };
 }
 
+/**
+ * GET /build/status is polled by every open Course Manager tab and by the build supervisor. One answer per
+ * course is shared for STATUS_TTL_MS and concurrent asks wait on the same read (single flight), so ten tabs
+ * cost one set of reads, not ten (cs #794·AR). Anything that changes a build's state calls
+ * invalidateBuildStatus(course), so a Start or Stop is seen on the next ask.
+ */
+const STATUS_TTL_MS = 5000;
+const statusCache = new Map(); // course -> { at, promise }
+function getBuildStatus(ctx, courseCode, { fresh = false } = {}) {
+  const hit = statusCache.get(courseCode);
+  if (!fresh && hit && Date.now() - hit.at < STATUS_TTL_MS) return hit.promise;
+  const entry = { at: Date.now(), promise: null };
+  entry.promise = readBuildStatus(ctx, courseCode).catch((e) => {
+    if (statusCache.get(courseCode) === entry) statusCache.delete(courseCode);
+    throw e;
+  });
+  statusCache.set(courseCode, entry);
+  return entry.promise;
+}
+function invalidateBuildStatus(courseCode) { if (courseCode) statusCache.delete(courseCode); else statusCache.clear(); }
+
 module.exports = {
+  invalidateBuildStatus,
   getBuildProgress,
   updateBuildJobDb,
   checkBuilds,

@@ -46,7 +46,7 @@
 
 const { resolveEditorIdentity, isTrustedLoopback } = require('./editor-identity.cjs');
 const { recordContentEdit } = require('./content-edit-log.cjs');
-const { findSurface, courseCodeFrom } = require('./content-write-surfaces.cjs');
+const { findSurface, courseCodeFrom, COURSE_CODE_RE } = require('./content-write-surfaces.cjs');
 // Required as a MODULE OBJECT, not a destructured binding: the call below is
 // dispatched through roundIndex.requestRoundIndexRefresh at fire time, which is
 // the seam content-edit-gate.test.cjs swaps to count refresh requests. A
@@ -222,6 +222,18 @@ function contentEditGate({ supabase, service, logger = console }) {
     // there was one. Registering on both with a once-guard keeps the fast,
     // ordinary path unchanged and covers the dropped one, exactly once either
     // way — a second refresh is only coalesced, not free.
+    // WHICH COURSE THE WRITE TOUCHED, for the after-write refreshes (cs #794·AR). A builder's markdown seed
+    // submission names its course only in the query (POST /api/seed/complete?course=pol_for_eng, body is
+    // text), which courseCodeFrom never reads, so every builder seed asked for a round-map rebuild of a course
+    // called "unknown": 583 of them in the live log, each 0 rows changed for 0.4-42 s of database time, while
+    // the real course's map and gender rows were never refreshed by its own builder. Only the refreshes read
+    // the query; the course-scope check above keeps courseCodeFrom's answer unchanged.
+    function writtenCourse() {
+      const fromQuery = req.query && (req.query.course || req.query.course_code);
+      return courseCodeFrom(params, req.path || req.url, req.body)
+        || (typeof fromQuery === 'string' && COURSE_CODE_RE.test(fromQuery) ? fromQuery : null)
+        || courseCode;
+    }
     let refreshRequested = false;
     function requestRefreshOnce() {
       if (refreshRequested || wroteNothing) return;
@@ -244,8 +256,11 @@ function contentEditGate({ supabase, service, logger = console }) {
       // req at all) — and it drifts the moment somebody adds the eighth. A
       // wasted refresh on a failed write costs one coalesced ~0.8s statement
       // off the caller's path; a missed one costs a silently short course.
+      const code = writtenCourse();
+      // A rebuild of a course called "unknown" changes nothing and costs seconds of database time: say so.
+      if (code === 'unknown') { logger.warn?.(`[content-edit-gate] ${req.method} ${req.path} wrote legos but names no course: round map NOT refreshed`); return; }
       roundIndex.requestRoundIndexRefresh(
-        courseCodeFrom(params, req.path || req.url, req.body) || courseCode,
+        code,
         { reason: surfaceLabel },
       ).catch(() => {});
     }
@@ -265,7 +280,7 @@ function contentEditGate({ supabase, service, logger = console }) {
     function requestGenderSyncOnce() {
       if (genderSyncRequested || wroteNothing) return;
       genderSyncRequested = true;
-      const code = courseCodeFrom(params, req.path || req.url, req.body) || courseCode;
+      const code = writtenCourse();
       if (code === 'unknown') return;
       genderSync.requestGenderExpansionSync(code, { supabase, since: genderSyncSince, logger }).catch(() => {});
     }
