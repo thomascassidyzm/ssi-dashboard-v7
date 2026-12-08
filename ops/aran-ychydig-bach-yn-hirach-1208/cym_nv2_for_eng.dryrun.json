@@ -1,0 +1,1370 @@
+{
+ "skipped": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02B02"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02B02",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "aros am ychydig bach hirach",
+     "decomposition": [
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": "aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "to wait for a little longer",
+     "known_audio_id": "e9b5ef30-3ec7-4949-985d-c8a226008d3d",
+     "target1_audio_id": "76933426-1f87-48d9-a7c3-d752f0db0422",
+     "target2_audio_id": "c926f63b-5b14-4595-b4c9-c13890aa5269",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02B02",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "aros am ychydig bach yn hirach",
+     "decomposition": [
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": "aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "to wait for a little longer",
+     "known_audio_id": "e9b5ef30-3ec7-4949-985d-c8a226008d3d",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02B03"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02B03",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "aros am dy dad ychydig bach hirach",
+     "decomposition": [
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": "aros am",
+       "isGhost": false
+      },
+      {
+       "known": "your father",
+       "legoId": "S1269L03",
+       "target": " dy dad",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "to wait for your father a little longer",
+     "known_audio_id": "21bcfad2-d64c-4baf-9f3e-57ee6b73824a",
+     "target1_audio_id": "ad6bf794-35eb-4389-adff-54c7bcce926e",
+     "target2_audio_id": "6f155edf-7cc7-4f4f-b355-625ef2ec837a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02B03",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "aros am dy dad ychydig bach yn hirach",
+     "decomposition": [
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": "aros am",
+       "isGhost": false
+      },
+      {
+       "known": "your father",
+       "legoId": "S1269L03",
+       "target": " dy dad",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "to wait for your father a little longer",
+     "known_audio_id": "21bcfad2-d64c-4baf-9f3e-57ee6b73824a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02B04"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02B04",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "ymlacio ychydig bach hirach efo ni",
+     "decomposition": [
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": "ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " efo",
+       "isGhost": true
+      },
+      {
+       "known": "us",
+       "legoId": "S0172L02",
+       "target": " ni",
+       "isGhost": false
+      }
+     ],
+     "known_text": "to relax a little longer with us",
+     "known_audio_id": "f21499e4-b9bf-4d04-87d7-97803ae28e89",
+     "target1_audio_id": "5078df7b-3360-4b9d-b571-dd9b1dd0c9c9",
+     "target2_audio_id": "f6fbd786-dc52-45cd-8ed8-55ef91a56ba3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02B04",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "ymlacio ychydig bach yn hirach efo ni",
+     "decomposition": [
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": "ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " efo",
+       "isGhost": true
+      },
+      {
+       "known": "us",
+       "legoId": "S0172L02",
+       "target": " ni",
+       "isGhost": false
+      }
+     ],
+     "known_text": "to relax a little longer with us",
+     "known_audio_id": "f21499e4-b9bf-4d04-87d7-97803ae28e89",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02U06"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02U06",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "mae hi isio trafod y broblem ychydig bach hirach",
+     "decomposition": [
+      {
+       "known": "she wants",
+       "legoId": "S0069L01",
+       "target": "mae hi isio",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0174L03",
+       "target": " trafod",
+       "isGhost": false
+      },
+      {
+       "known": "the problem",
+       "legoId": "S1210L04",
+       "target": " y broblem",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "she wants to discuss the problem a little longer",
+     "known_audio_id": "eb1b30cf-2a9f-48e2-bc03-7eedad301679",
+     "target1_audio_id": "1544390d-7102-44e8-9ef6-9e883b8f9c7b",
+     "target2_audio_id": "ef4527ce-c8a2-4770-83a0-a5de3853225d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02U06",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "mae hi isio trafod y broblem ychydig bach yn hirach",
+     "decomposition": [
+      {
+       "known": "she wants",
+       "legoId": "S0069L01",
+       "target": "mae hi isio",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0174L03",
+       "target": " trafod",
+       "isGhost": false
+      },
+      {
+       "known": "the problem",
+       "legoId": "S1210L04",
+       "target": " y broblem",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "she wants to discuss the problem a little longer",
+     "known_audio_id": "eb1b30cf-2a9f-48e2-bc03-7eedad301679",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02U07"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02U07",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "maen nhw’n meddwl bo’ ni angen trafod y broblem ychydig bach hirach",
+     "decomposition": [
+      {
+       "known": "they think",
+       "legoId": "S0174L01",
+       "target": "maen nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "we need",
+       "legoId": "S0174L02",
+       "target": " bo’ ni angen",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0174L03",
+       "target": " trafod",
+       "isGhost": false
+      },
+      {
+       "known": "the problem",
+       "legoId": "S1210L04",
+       "target": " y broblem",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "they think we need to discuss the problem a little longer",
+     "known_audio_id": "abebddf7-844b-4a79-ac55-126ee5ab10d1",
+     "target1_audio_id": "2854a958-1c20-4b18-a48b-3c346581d3f5",
+     "target2_audio_id": "dd3c3a26-ed97-4513-a58d-a682d203ac39",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02U07",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "maen nhw’n meddwl bo’ ni angen trafod y broblem ychydig bach yn hirach",
+     "decomposition": [
+      {
+       "known": "they think",
+       "legoId": "S0174L01",
+       "target": "maen nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "we need",
+       "legoId": "S0174L02",
+       "target": " bo’ ni angen",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0174L03",
+       "target": " trafod",
+       "isGhost": false
+      },
+      {
+       "known": "the problem",
+       "legoId": "S1210L04",
+       "target": " y broblem",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "they think we need to discuss the problem a little longer",
+     "known_audio_id": "abebddf7-844b-4a79-ac55-126ee5ab10d1",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02U01"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02U01",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "oes rhaid i ti aros am ychydig bach hirach?",
+     "decomposition": [
+      {
+       "known": "do you have to",
+       "legoId": "S1274L01",
+       "target": "oes rhaid i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "do you have to wait for a little longer?",
+     "known_audio_id": "18d73f24-0339-45df-9a32-582c1be1347e",
+     "target1_audio_id": "4827118d-d5f6-48f2-9a3e-8911cd4d5d8a",
+     "target2_audio_id": "5c60f235-7cfd-440b-84d1-523fe9f9df6c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02U01",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "oes rhaid i ti aros am ychydig bach yn hirach?",
+     "decomposition": [
+      {
+       "known": "do you have to",
+       "legoId": "S1274L01",
+       "target": "oes rhaid i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "known_text": "do you have to wait for a little longer?",
+     "known_audio_id": "18d73f24-0339-45df-9a32-582c1be1347e",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02U04"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02U04",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "dw i ddim isio aros am dy dad ychydig bach hirach",
+     "decomposition": [
+      {
+       "known": "I don’t want",
+       "legoId": "S0031L03",
+       "target": "dw i ddim isio",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "your father",
+       "legoId": "S1269L03",
+       "target": " dy dad",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "I don't want to wait for your father a little longer",
+     "known_audio_id": "02b782ef-6ad7-4fb5-bd89-1e2b0de7ac70",
+     "target1_audio_id": "2651ee0c-e433-4a3a-881d-6b35739459b5",
+     "target2_audio_id": "2dfeed4d-ca4d-495d-a089-8b2fbb08350e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02U04",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "dw i ddim isio aros am dy dad ychydig bach yn hirach",
+     "decomposition": [
+      {
+       "known": "I don’t want",
+       "legoId": "S0031L03",
+       "target": "dw i ddim isio",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "your father",
+       "legoId": "S1269L03",
+       "target": " dy dad",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "I don't want to wait for your father a little longer",
+     "known_audio_id": "02b782ef-6ad7-4fb5-bd89-1e2b0de7ac70",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02U02"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02U02",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "liciwn i ymlacio ychydig bach hirach heno",
+     "decomposition": [
+      {
+       "known": "I’d like",
+       "legoId": "S0025L01",
+       "target": "liciwn i",
+       "isGhost": false
+      },
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": " ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0089L02",
+       "target": " heno",
+       "isGhost": false
+      }
+     ],
+     "known_text": "I'd like to relax a little longer tonight",
+     "known_audio_id": "bb07c60b-fc3a-467e-806e-2dc6960fae8f",
+     "target1_audio_id": "6da8ee6c-e0f0-47c3-8c5b-98ec15fae38a",
+     "target2_audio_id": "4147a066-af5d-4281-98d3-a9d269d718a9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02U02",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "liciwn i ymlacio ychydig bach yn hirach heno",
+     "decomposition": [
+      {
+       "known": "I’d like",
+       "legoId": "S0025L01",
+       "target": "liciwn i",
+       "isGhost": false
+      },
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": " ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0089L02",
+       "target": " heno",
+       "isGhost": false
+      }
+     ],
+     "known_text": "I'd like to relax a little longer tonight",
+     "known_audio_id": "bb07c60b-fc3a-467e-806e-2dc6960fae8f",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02U03"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02U03",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "rhaid i mi aros am ychydig bach hirach achos dw i’n poeni",
+     "decomposition": [
+      {
+       "known": "I must",
+       "legoId": "S0020L01",
+       "target": "rhaid i mi",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      },
+      {
+       "known": "because",
+       "legoId": "S0031L01",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "I’m worried",
+       "legoId": "S1270L02",
+       "target": " dw i’n poeni",
+       "isGhost": false
+      }
+     ],
+     "known_text": "I must wait for a little longer because I'm worried",
+     "known_audio_id": "378095b9-fd6e-4361-b8b9-fef89d8b3ced",
+     "target1_audio_id": "e2a84737-78a3-4383-9f63-11ecebfac652",
+     "target2_audio_id": "4b54f775-b9db-4431-8973-f8ebabfe165d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02U03",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "rhaid i mi aros am ychydig bach yn hirach achos dw i’n poeni",
+     "decomposition": [
+      {
+       "known": "I must",
+       "legoId": "S0020L01",
+       "target": "rhaid i mi",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      },
+      {
+       "known": "because",
+       "legoId": "S0031L01",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "I’m worried",
+       "legoId": "S1270L02",
+       "target": " dw i’n poeni",
+       "isGhost": false
+      }
+     ],
+     "known_text": "I must wait for a little longer because I'm worried",
+     "known_audio_id": "378095b9-fd6e-4361-b8b9-fef89d8b3ced",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02U08"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02U08",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "ia, dw i isio ymlacio ychydig bach hirach",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ia",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "I want",
+       "legoId": "S0001L01",
+       "target": " dw i isio",
+       "isGhost": false
+      },
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": " ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "yes, I want to relax a little longer",
+     "known_audio_id": "0a27e116-aafd-415c-9ca8-f9c659734bca",
+     "target1_audio_id": "0f239462-2761-4588-98e3-004258e5255c",
+     "target2_audio_id": "bfb85130-8300-479b-95d8-dc67fae1c23d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02U08",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "ia, dw i isio ymlacio ychydig bach yn hirach",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ia",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "I want",
+       "legoId": "S0001L01",
+       "target": " dw i isio",
+       "isGhost": false
+      },
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": " ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "yes, I want to relax a little longer",
+     "known_audio_id": "0a27e116-aafd-415c-9ca8-f9c659734bca",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1276L02U05"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1276L02U05",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "diolch yn fawr, ond fedra i ddim aros am ychydig bach hirach",
+     "decomposition": [
+      {
+       "known": "thank you",
+       "legoId": "S0057L01",
+       "target": "diolch yn fawr",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "I can’t",
+       "legoId": "S0006L01",
+       "target": " fedra i ddim",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "thank you, but I can't wait for a little longer",
+     "known_audio_id": "daf37fab-3e29-4a7e-b80a-116a6d7f8e11",
+     "target1_audio_id": "9db9a01f-49b7-4054-ab9f-1307a4c3fbc8",
+     "target2_audio_id": "4a596fcf-854c-47b0-b675-af26a61d262a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1276L02U05",
+     "seed_number": 1276,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "diolch yn fawr, ond fedra i ddim aros am ychydig bach yn hirach",
+     "decomposition": [
+      {
+       "known": "thank you",
+       "legoId": "S0057L01",
+       "target": "diolch yn fawr",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "I can’t",
+       "legoId": "S0006L01",
+       "target": " fedra i ddim",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach yn hirach",
+       "isGhost": false
+      }
+     ],
+     "known_text": "thank you, but I can't wait for a little longer",
+     "known_audio_id": "daf37fab-3e29-4a7e-b80a-116a6d7f8e11",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02U05",
+    "set": {
+     "target_text": "diolch yn fawr, ond fedra i ddim aros am ychydig bach hirach",
+     "target1_audio_id": "9db9a01f-49b7-4054-ab9f-1307a4c3fbc8",
+     "target2_audio_id": "4a596fcf-854c-47b0-b675-af26a61d262a",
+     "decomposition": [
+      {
+       "known": "thank you",
+       "legoId": "S0057L01",
+       "target": "diolch yn fawr",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "I can’t",
+       "legoId": "S0006L01",
+       "target": " fedra i ddim",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02U08",
+    "set": {
+     "target_text": "ia, dw i isio ymlacio ychydig bach hirach",
+     "target1_audio_id": "0f239462-2761-4588-98e3-004258e5255c",
+     "target2_audio_id": "bfb85130-8300-479b-95d8-dc67fae1c23d",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ia",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "I want",
+       "legoId": "S0001L01",
+       "target": " dw i isio",
+       "isGhost": false
+      },
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": " ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02U03",
+    "set": {
+     "target_text": "rhaid i mi aros am ychydig bach hirach achos dw i’n poeni",
+     "target1_audio_id": "e2a84737-78a3-4383-9f63-11ecebfac652",
+     "target2_audio_id": "4b54f775-b9db-4431-8973-f8ebabfe165d",
+     "decomposition": [
+      {
+       "known": "I must",
+       "legoId": "S0020L01",
+       "target": "rhaid i mi",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      },
+      {
+       "known": "because",
+       "legoId": "S0031L01",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "I’m worried",
+       "legoId": "S1270L02",
+       "target": " dw i’n poeni",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02U02",
+    "set": {
+     "target_text": "liciwn i ymlacio ychydig bach hirach heno",
+     "target1_audio_id": "6da8ee6c-e0f0-47c3-8c5b-98ec15fae38a",
+     "target2_audio_id": "4147a066-af5d-4281-98d3-a9d269d718a9",
+     "decomposition": [
+      {
+       "known": "I’d like",
+       "legoId": "S0025L01",
+       "target": "liciwn i",
+       "isGhost": false
+      },
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": " ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0089L02",
+       "target": " heno",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02U04",
+    "set": {
+     "target_text": "dw i ddim isio aros am dy dad ychydig bach hirach",
+     "target1_audio_id": "2651ee0c-e433-4a3a-881d-6b35739459b5",
+     "target2_audio_id": "2dfeed4d-ca4d-495d-a089-8b2fbb08350e",
+     "decomposition": [
+      {
+       "known": "I don’t want",
+       "legoId": "S0031L03",
+       "target": "dw i ddim isio",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "your father",
+       "legoId": "S1269L03",
+       "target": " dy dad",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02U01",
+    "set": {
+     "target_text": "oes rhaid i ti aros am ychydig bach hirach?",
+     "target1_audio_id": "4827118d-d5f6-48f2-9a3e-8911cd4d5d8a",
+     "target2_audio_id": "5c60f235-7cfd-440b-84d1-523fe9f9df6c",
+     "decomposition": [
+      {
+       "known": "do you have to",
+       "legoId": "S1274L01",
+       "target": "oes rhaid i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": " aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02U07",
+    "set": {
+     "target_text": "maen nhw’n meddwl bo’ ni angen trafod y broblem ychydig bach hirach",
+     "target1_audio_id": "2854a958-1c20-4b18-a48b-3c346581d3f5",
+     "target2_audio_id": "dd3c3a26-ed97-4513-a58d-a682d203ac39",
+     "decomposition": [
+      {
+       "known": "they think",
+       "legoId": "S0174L01",
+       "target": "maen nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "we need",
+       "legoId": "S0174L02",
+       "target": " bo’ ni angen",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0174L03",
+       "target": " trafod",
+       "isGhost": false
+      },
+      {
+       "known": "the problem",
+       "legoId": "S1210L04",
+       "target": " y broblem",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02U06",
+    "set": {
+     "target_text": "mae hi isio trafod y broblem ychydig bach hirach",
+     "target1_audio_id": "1544390d-7102-44e8-9ef6-9e883b8f9c7b",
+     "target2_audio_id": "ef4527ce-c8a2-4770-83a0-a5de3853225d",
+     "decomposition": [
+      {
+       "known": "she wants",
+       "legoId": "S0069L01",
+       "target": "mae hi isio",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0174L03",
+       "target": " trafod",
+       "isGhost": false
+      },
+      {
+       "known": "the problem",
+       "legoId": "S1210L04",
+       "target": " y broblem",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02B04",
+    "set": {
+     "target_text": "ymlacio ychydig bach hirach efo ni",
+     "target1_audio_id": "5078df7b-3360-4b9d-b571-dd9b1dd0c9c9",
+     "target2_audio_id": "f6fbd786-dc52-45cd-8ed8-55ef91a56ba3",
+     "decomposition": [
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": "ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " efo",
+       "isGhost": true
+      },
+      {
+       "known": "us",
+       "legoId": "S0172L02",
+       "target": " ni",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02B03",
+    "set": {
+     "target_text": "aros am dy dad ychydig bach hirach",
+     "target1_audio_id": "ad6bf794-35eb-4389-adff-54c7bcce926e",
+     "target2_audio_id": "6f155edf-7cc7-4f4f-b355-625ef2ec837a",
+     "decomposition": [
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": "aros am",
+       "isGhost": false
+      },
+      {
+       "known": "your father",
+       "legoId": "S1269L03",
+       "target": " dy dad",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1276L02B02",
+    "set": {
+     "target_text": "aros am ychydig bach hirach",
+     "target1_audio_id": "76933426-1f87-48d9-a7c3-d752f0db0422",
+     "target2_audio_id": "c926f63b-5b14-4595-b4c9-c13890aa5269",
+     "decomposition": [
+      {
+       "known": "to wait for",
+       "legoId": "S0126L02",
+       "target": "aros am",
+       "isGhost": false
+      },
+      {
+       "known": "a little longer",
+       "legoId": "S1276L02",
+       "target": " ychydig bach hirach",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
