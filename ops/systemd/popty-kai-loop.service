@@ -1,0 +1,13 @@
+[Unit]
+Description=Popty: one pass of Kai's course-build loop (cs #619·AR) — exits at once while Kai's switch is OFF
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/SSi/ssi-dashboard-v7-clean-prod
+ExecStart=/usr/bin/flock -n %h/.local/state/popty-kai-loop.lock /usr/bin/node tools/kai-loop/run.cjs
+TimeoutStartSec=6h
+Nice=19
+IOSchedulingClass=idle
+CPUWeight=10
+MemoryMax=2G

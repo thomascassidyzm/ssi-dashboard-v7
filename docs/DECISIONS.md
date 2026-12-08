@@ -1,3 +1,15 @@
+## 2026-12-08 — Kai's course-build loop is part of Popty, switch OFF (cs #619·AR)
+
+Kai's loop (study d/b462e0bd) runs as `services/kai-loop/` + `tools/kai-loop/run.cjs`: its scan IS Tom's 7 Dec LEGO
+check, run unchanged on the course Kai says Y to on the weekly class-6 card (so it runs because a course is chosen, not
+on a timer — the 22:30 timer only opens the quiet-hours apply window); only the one ruled class (orphan component cut,
+proved from seed + siblings) applies unattended, everything else is one Y/N card in Kai's six-class queue; every op
+passes a pre-apply clash pass (ZUT production-direction with component known side exempt, seed-says-LEGO by normalised
+contiguous substring, phrase-still-contains-LEGO, parentheses, phrase floor, sibling-teaches) because the edit door runs
+no ZUT; writes go only through `apply-changeset.cjs` as `kai-loop` with the Kai key and are read back; audio is queued,
+never rendered; warn-before-bite is ported from command-surface with one change — a pending rule bites only after Kai
+marks the warning seen, not after 24 h; the switch is OFF and only Kai's key turns it on (`/api/kai-loop`).
+
 ## 2026-12-07 — Course quality is the LEGO check; the nightly scan is retired (cs #571·AQ)
 
 Tom's premise (d/7b225f34, #567·AQ): learning a language is almost all inference; SSi is explicit about LEGO only, so

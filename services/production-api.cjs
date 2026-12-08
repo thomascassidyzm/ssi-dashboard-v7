@@ -748,6 +748,11 @@ app.use('/api/recording',
 // rewrites onto this through the tailscale funnel; see services/builds-router.cjs.
 app.use('/api/builds', require('./builds-router.cjs')({ logger }))
 
+// Kai's course-build loop (cs #619·AR): switch, warn-before-bite and his one Y/N queue. Reading needs an admin;
+// every change needs the Kai-only key. Writes no course content (the loop applies through the edit door).
+app.use('/api/kai-loop', require('./kai-loop/router.cjs').createKaiLoopRouter({
+  requireAdmin, kaiGoFromRequest: agentAdminIdentity.kaiGoFromRequest }))
+
 // POST /api/auth/login — login with email + code
 app.post('/api/auth/login', async (req, res) => {
   const { email, code } = req.body

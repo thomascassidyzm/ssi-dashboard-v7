@@ -1,0 +1,11 @@
+[Unit]
+Description=Popty: Kai's course-build loop at 22:30 London (inside apply-changeset's 22:00-07:00 quiet hours)
+
+[Timer]
+OnCalendar=*-*-* 22:30:00 Europe/London
+Persistent=false
+AccuracySec=1min
+Unit=popty-kai-loop.service
+
+[Install]
+WantedBy=timers.target
