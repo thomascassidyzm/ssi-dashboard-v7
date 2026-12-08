@@ -96,7 +96,7 @@ async function buildKnownSideSeedCtx(supabase, courseCode, currentSeed, currentL
   return { ...compileKnownContract(contract), stemFirstPos, consPos, unitPos, atSeed };
 }
 const { isMarkdownSubmission, extractMarkdown, parseMarkdownSeed } = require('../lib/markdown-parser.cjs');
-const { fetchCanonicalSeeds } = require('../lib/canonical-source.cjs');
+const { fetchCanonicalSeeds, poolNumberResolver } = require('../lib/canonical-source.cjs');
 const { bumpCourseVersion } = require('../../shared/course-version.cjs');
 const { decoratePhrasesWithDecomposition } = require('../../phrase-decomposition-writer.cjs');
 const {
@@ -313,7 +313,9 @@ async function initializeCourseSeeds(ctx, courseCode, req = null) {
     return { initialized: false, count: existingCount };
   }
 
-  const { data: canonical, error: canonicalError } = await fetchCanonicalSeeds(ctx.supabase, courseCode);
+  const { data: canonical, error: canonicalError, listId: canonicalListId } = await fetchCanonicalSeeds(ctx.supabase, courseCode);
+  // Translations are stored per canonical_seeds number; a re-sequenced list renumbers, so key by the pool seed.
+  const poolNumber = await poolNumberResolver(ctx.supabase, canonicalListId);
 
   if (canonicalError || !canonical || canonical.length === 0) {
     throw new Error('Failed to fetch canonical seeds: ' + (canonicalError?.message || 'no data'));
@@ -352,11 +354,11 @@ async function initializeCourseSeeds(ctx, courseCode, req = null) {
 
     if (knownIsEng) knownText = canonicalText;
     if (targetIsEng) targetText = canonicalText;
-    if (!knownIsEng && knownTranslations.has(c.seed_number)) {
-      knownText = knownTranslations.get(c.seed_number).replace(/\{target\}/g, targetLangName);
+    if (!knownIsEng && knownTranslations.has(poolNumber(c))) {
+      knownText = knownTranslations.get(poolNumber(c)).replace(/\{target\}/g, targetLangName);
     }
-    if (!targetIsEng && targetTranslations.has(c.seed_number)) {
-      targetText = targetTranslations.get(c.seed_number).replace(/\{target\}/g, targetLangName);
+    if (!targetIsEng && targetTranslations.has(poolNumber(c))) {
+      targetText = targetTranslations.get(poolNumber(c)).replace(/\{target\}/g, targetLangName);
     }
 
     return {
@@ -1663,7 +1665,10 @@ module.exports = function seedCompleteRoutes(ctx) {
               else if (lego.phrases) basket = lego.phrases;
               for (const p of basket) if (p.known) probe.push(p.known);
             }
-            const blind = probe.filter((t) => segmentKnown(t, { script: contract.script, segmentation: contract.segmentation }).tokens.length === 0);
+            // checkKnownSide reads tokens through v1 tokenizeKnown (latin only), not segmentKnown — a prompt the
+            // segmenter can read but v1 cannot (a Han known side) is still UNCHECKED, so it is blind on either count.
+            const blind = probe.filter((t) => segmentKnown(t, { script: contract.script, segmentation: contract.segmentation }).tokens.length === 0
+              || tokenizeKnown(String(t).toLowerCase()).length === 0);
             if (probe.length && blind.length === probe.length) {
               unchecked.push({ reason: KS_REASON.TOKENIZER_EMPTY, detail: `segmentation produced zero tokens for all ${probe.length} known-side prompts (script=${contract.script || 'undeclared'}) — the gate saw nothing, so its silence is NOT a pass` });
             } else if (blind.length) {

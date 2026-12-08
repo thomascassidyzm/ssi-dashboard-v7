@@ -13,7 +13,7 @@
 const { Router } = require('express');
 const { getLanguageName } = require('../lib/language-config.cjs');
 const { emitProgress, emitProgressThrottled } = require('../../shared/emit-progress.cjs');
-const { fetchCanonicalSeeds } = require('../lib/canonical-source.cjs');
+const { fetchCanonicalSeeds, poolNumberResolver } = require('../lib/canonical-source.cjs');
 
 module.exports = function (ctx) {
   const router = Router();
@@ -48,7 +48,9 @@ module.exports = function (ctx) {
     }
 
     // Get canonical seeds (English) — the course's own list if one is assigned
-    const { data: canonical, error: canonicalError } = await fetchCanonicalSeeds(supabase, courseCode);
+    const { data: canonical, error: canonicalError, listId: canonicalListId } = await fetchCanonicalSeeds(supabase, courseCode);
+    // Translations are stored per canonical_seeds number; a re-sequenced list renumbers, so key by the pool seed.
+    const poolNumber = await poolNumberResolver(supabase, canonicalListId);
 
     if (canonicalError || !canonical || canonical.length === 0) {
       throw new Error('Failed to fetch canonical seeds: ' + (canonicalError?.message || 'no data'));
@@ -106,13 +108,13 @@ module.exports = function (ctx) {
 
       // If known language is NOT English, check for pre-existing translations
       // This applies to BOTH eng_for_X and X_for_Y courses
-      if (!knownIsEng && knownTranslations.has(c.seed_number)) {
-        knownText = knownTranslations.get(c.seed_number).replace(/\{target\}/g, targetLangName);
+      if (!knownIsEng && knownTranslations.has(poolNumber(c))) {
+        knownText = knownTranslations.get(poolNumber(c)).replace(/\{target\}/g, targetLangName);
       }
 
       // If target language is NOT English, check for pre-existing translations
-      if (!targetIsEng && targetTranslations.has(c.seed_number)) {
-        targetText = targetTranslations.get(c.seed_number).replace(/\{target\}/g, targetLangName);
+      if (!targetIsEng && targetTranslations.has(poolNumber(c))) {
+        targetText = targetTranslations.get(poolNumber(c)).replace(/\{target\}/g, targetLangName);
       }
 
       return {

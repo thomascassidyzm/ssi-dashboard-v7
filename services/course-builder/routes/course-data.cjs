@@ -830,6 +830,16 @@ USE:
     const limit = parseInt(req.query.limit) || 668;
     const offset = parseInt(req.query.offset) || 0;
 
+    // ?course=X: the canonical text THIS course reads — its assigned list when it has one
+    // (canonical_list_assignments), else canonical_seeds. Same row shape either way.
+    if (req.query.course) {
+      const { data, error, listId } = await fetchCanonicalSeeds(ctx.supabase, String(req.query.course));
+      if (error) return res.status(500).json({ error: error.message });
+      const rows = (data || []).slice(offset, offset + limit);
+      return res.json({ source: listId ? 'canonical_list_seeds' : 'canonical_seeds', list_id: listId,
+        total: (data || []).length, count: rows.length, offset, seeds: rows });
+    }
+
     const { data: seeds, error } = await ctx.supabase
       .from('canonical_seeds')
       .select('seed_number, seed_id, source_text')
