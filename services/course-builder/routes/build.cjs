@@ -15,12 +15,10 @@ const { findStuckRedoSeeds } = require('../lib/redo-watchdog.cjs');
 const { liveBlocker, setHold, currentHold, loadOpenEntries, overlapping, enqueueRedo, queueStatus, cancelQueuedRedo, performRedo, drainNow } = require('../lib/redo-queue.cjs');
 const { emitProgress } = require('../../shared/emit-progress.cjs');
 const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
-const { finalizeJob, isProcessAlive, ownsPid, liveBuildersByJobId, builderGone, killProcessTree } = require('../lib/build-job-runtime.cjs');
+const { finalizeJob, isProcessAlive, ownsPid, liveBuildersByJobId, builderGone } = require('../lib/build-job-runtime.cjs');
 const { cancelScheduledResumes } = require('../lib/build-manager.cjs');
 const { alternativeAccount } = require('../../shared/claude-config.cjs');
 const { currentMaxBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
-const { phraseHolds } = require('../lib/phrase-holds.cjs');
-const supervisor = require('../lib/build-supervisor.cjs');
 
 /**
  * Names the first seed-grid read that cannot be trusted (errored or no data
@@ -98,15 +96,17 @@ module.exports = function (ctx) {
    * then at 8 of 668, booked ended_early with nothing to restart it, and never a WEEKLY_PACE in
    * the log). Same for the CLI's background reaper and a builder whose process vanished. So:
    * if THIS run built at least one seed, restart a minute later from where it stopped, same
-   * account rules as any Start.
-   *
-   * cs #794·AR: a run that built NOTHING is no longer left at "Press Start" — Kai never saw the message and
-   * the course simply stopped. It is restarted on a backoff (2, 10, 30 min) and parked, in words, when those
-   * are spent or when every seed left is waiting on a held phrase set. The policy is lib/build-supervisor.cjs;
-   * autoResumeTick below asks the holds question, which needs reads this decision cannot make.
+   * account rules as any Start. If it built nothing, leave it stopped — a restart would meet
+   * the same wall, and the page says "Press Start". Progress-gated, so it cannot loop fast:
+   * every restart either moves the count or is the last.
    */
-  const MID_COURSE_EXITS = new Set(['ended_early', 'background_kill', 'process_gone', 'stuck']);
-  const decideMidCourseResume = (job, outcome, now) => supervisor.restartDecision(job, outcome, now);
+  const MID_COURSE_EXITS = new Set(['ended_early', 'background_kill', 'process_gone']);
+  function decideMidCourseResume(job, outcome, now) {
+    const meta = job.metadata || {};
+    const madeProgress = (meta.seeds_at_stop ?? 0) > (meta.seeds_at_start ?? Infinity);
+    if (!madeProgress) return null;
+    return { state: 'scheduled', at: new Date(now.getTime() + 60e3).toISOString(), switch_account: false, exclude: [], reason: outcome.stop_reason, decided_at: now.toISOString() };
+  }
   ctx.decideBuildResume = decideBuildResume;
 
   // POST /build/job-done/:jobId — Shell wrapper calls this when Claude process exits
@@ -849,7 +849,7 @@ module.exports = function (ctx) {
     }
   }
 
-  async function startBuildTeamGated(courseCode, { terminal = 'iTerm2', targetSeeds = null, dryRun = false, resumedFrom = null, resumedVia = null, excludeAccounts = [], requestedBy = 'dashboard', fruitless = 0 } = {}) {
+  async function startBuildTeamGated(courseCode, { terminal = 'iTerm2', targetSeeds = null, dryRun = false, resumedFrom = null, resumedVia = null, excludeAccounts = [], requestedBy = 'dashboard' } = {}) {
     {
       // Guard: one running build per course.
       const { data: existing, error: existingErr } = await ctx.supabase
@@ -902,7 +902,7 @@ module.exports = function (ctx) {
                 current_seed: 0, seeds_completed: 0, total_seeds: targetSeeds ?? null,
                 requested_by: requestedBy, terminal, agent_count: 1, respawn_count: 0,
                 machine_name: ctx.MACHINE_NAME, build_mode: 'build-team',
-                metadata: { queued_at: new Date().toISOString(), queued_by: requestedBy, queued_start: { terminal, targetSeeds, resumedFrom, resumedVia, excludeAccounts, requestedBy, fruitless } },
+                metadata: { queued_at: new Date().toISOString(), queued_by: requestedBy, queued_start: { terminal, targetSeeds, resumedFrom, resumedVia, excludeAccounts, requestedBy } },
               })
               .select('id').single();
             if (qErr) {
@@ -965,8 +965,7 @@ module.exports = function (ctx) {
       try { seedsAtStart = (await getBuildProgress(ctx, courseCode)).completed; } catch { /* unknown */ }
 
       let jobId;
-      // fruitless carries the supervisor's count of consecutive runs that added no seed; a start by hand passes 0.
-      const baseMeta = { seeds_at_start: seedsAtStart, resumed_from: resumedFrom, resumed_via: resumedVia, fruitless };
+      const baseMeta = { seeds_at_start: seedsAtStart, resumed_from: resumedFrom, resumed_via: resumedVia };
       if (queuedRow) Object.assign(baseMeta, { queued_at: queuedRow.metadata?.queued_at || null, queued_by: queuedRow.metadata?.queued_by || null });
       // A dry run starts nothing, so it records no 'running' row (one would now block Start).
       if (!dryRun) try {
@@ -1055,7 +1054,6 @@ module.exports = function (ctx) {
           terminal: s.terminal || 'headless', targetSeeds: s.targetSeeds ?? j.total_seeds ?? null,
           resumedFrom: s.resumedFrom || null, resumedVia: s.resumedVia || null,
           excludeAccounts: s.excludeAccounts || [], requestedBy: s.requestedBy || 'build-queue',
-          fruitless: s.fruitless || 0,
         });
       } catch (e) {
         r = { status: 500, body: { ok: false, error: e.message } };
@@ -1092,45 +1090,12 @@ module.exports = function (ctx) {
     }
   });
 
-  /** When this process started watching builds: no stall is judged against time it did not observe. */
-  const observingSince = Date.now();
-
   /**
-   * What is left to build for a course and which of those seeds are waiting on a person (cs #794·AR).
-   * One read plus the in-process hold record (phrases-v4 shares this process, so no HTTP). `unwritten` counts
-   * seeds the course has no row for yet: while any remain, the builder has work no hold can block.
-   */
-  async function remainingAndHeld(courseCode) {
-    const { data: courseRow } = await ctx.supabase.from('courses').select('seed_count').eq('course_code', courseCode).single();
-    const maxSeed = courseRow?.seed_count || 300;
-    const { data, error } = await ctx.supabase.from('course_seeds')
-      .select('seed_number, decomposed_at').eq('course_code', courseCode).lte('seed_number', maxSeed).order('seed_number');
-    if (error || !Array.isArray(data)) return { error: error || new Error('seed read returned no data') };
-    const remaining = data.filter((r) => !r.decomposed_at).map((r) => r.seed_number);
-    let held = [];
-    try { held = [...new Set(phraseHolds().list(courseCode).map((h) => Number(h.seed)))]; } catch (e) { return { error: e }; }
-    return { remaining, held, unwritten: Math.max(0, maxSeed - data.length) };
-  }
-
-  /** Write a park onto the stopped row, so describeStop, /build/status and /jobs all say the same thing. */
-  async function parkJob(job, { on, cause, now }) {
-    const ar = { ...(job.metadata?.auto_resume || {}), state: 'parked', parked_on: on, cause, parked_at: now.toISOString(), hold_checked_at: on === 'holds' ? now.toISOString() : null };
-    await ctx.supabase.from('build_jobs').update({ metadata: { ...(job.metadata || {}), auto_resume: ar } }).eq('id', job.id);
-    try { require('../lib/build-manager.cjs').invalidateBuildStatus(job.course_code); } catch { /* cache optional */ }
-    console.log(`[BUILD] parked ${job.course_code} (${job.id}) on ${on}: ${cause}`);
-    return { job_id: job.id, course_code: job.course_code, state: 'parked', via: 'supervisor' };
-  }
-
-  /**
-   * THE SUPERVISOR TICK (job #482, extended cs #794·AR). Once a minute:
-   *   - restart any usage-limit, weekly-pace or mid-course stop whose auto_resume time has come, parking it
-   *     instead when a restart cannot pass what is left (every seed held for review);
-   *   - look again at a course parked on holds, and un-park it the moment a seed is freed;
-   *   - stop a builder that is alive but has built no new seed for two hours of OBSERVED time, so the restart
-   *     rules above pick it up;
-   *   - settle running rows whose process has vanished, then fill the lanes they freed.
-   * State lives in build_jobs.metadata.auto_resume, so a service restart loses nothing: the next tick picks it
-   * up. Policy: lib/build-supervisor.cjs. Off in tests (no timer under vitest) and when BUILD_AUTO_RESUME=0.
+   * AUTO-RESUME SWEEP (job #482). Once a minute: restart any usage-limit, weekly-pace or mid-course stop whose
+   * auto_resume time has come, and settle running rows whose process has vanished.
+   * State lives in build_jobs.metadata.auto_resume, so a service restart loses nothing:
+   * the next tick picks it up. Off in tests (no timer under vitest) and when
+   * BUILD_AUTO_RESUME=0.
    */
   async function autoResumeTick(now = new Date()) {
     const { data: stoppedJobs } = await ctx.supabase
@@ -1144,24 +1109,13 @@ module.exports = function (ctx) {
     const results = [];
     for (const job of due) {
       const ar = job.metadata.auto_resume;
-      // A builder CAN pass a held seed by re-designing its LEGO (glg and hin did, 8 Dec), so holds never block
-      // a first try; once a restart has added nothing, ask whether anything is left that a restart could move.
-      if ((ar.fruitless || 0) >= 1) {
-        const left = await remainingAndHeld(job.course_code);
-        if (left.error) {
-          console.warn(`[BUILD] supervisor could not read what is left for ${job.course_code}: ${left.error.message}`);
-        } else if (!left.unwritten) {
-          const v = supervisor.holdsVerdict(left);
-          if (v.park) { results.push(await parkJob(job, { on: 'holds', cause: v.cause, now })); continue; }
-        }
-      }
       await ctx.supabase.from('build_jobs').update({ metadata: { ...job.metadata, auto_resume: { ...ar, state: 'starting' } } }).eq('id', job.id);
       let r;
       try {
         r = await startBuildTeam(job.course_code, {
           terminal: 'headless', targetSeeds: job.total_seeds, resumedFrom: job.id,
           resumedVia: ar.switch_account ? 'account_switch' : (ar.reason || 'reset_time'),
-          excludeAccounts: ar.exclude || [], requestedBy: 'auto-resume', fruitless: ar.fruitless || 0,
+          excludeAccounts: ar.exclude || [], requestedBy: 'auto-resume',
         });
       } catch (e) {
         r = { status: 500, body: { ok: false, error: e.message } };
@@ -1177,26 +1131,7 @@ module.exports = function (ctx) {
       results.push({ job_id: job.id, course_code: job.course_code, state });
     }
 
-    // A course parked on held phrase sets un-parks itself: every half hour, look again, and the moment a seed
-    // it needs is no longer held, schedule the restart (Slovak sat at 665/668 for a day, 7 Dec).
-    for (const job of (stoppedJobs || []).filter((j) => supervisor.dueForHoldRecheck(j.metadata?.auto_resume, now.getTime()))) {
-      const ar = job.metadata.auto_resume;
-      const left = await remainingAndHeld(job.course_code);
-      if (left.error) { console.warn(`[BUILD] supervisor could not re-check holds for ${job.course_code}: ${left.error.message}`); continue; }
-      const v = supervisor.holdsVerdict(left);
-      const freed = !v.park || !!left.unwritten;
-      const next = freed
-        ? { ...ar, state: 'scheduled', at: now.toISOString(), fruitless: 0, reason: 'holds_freed', parked_on: null, cause: null, hold_checked_at: now.toISOString() }
-        : { ...ar, cause: v.cause, hold_checked_at: now.toISOString() };
-      await ctx.supabase.from('build_jobs').update({ metadata: { ...job.metadata, auto_resume: next } }).eq('id', job.id);
-      if (freed) {
-        try { require('../lib/build-manager.cjs').invalidateBuildStatus(job.course_code); } catch { /* cache optional */ }
-        console.log(`[BUILD] un-parked ${job.course_code} (${job.id}): ${left.unwritten || v.free.length} seed(s) a builder can take`);
-        results.push({ job_id: job.id, course_code: job.course_code, state: 'unparked', via: 'supervisor' });
-      }
-    }
-
-    // Liveness: running build-team rows whose process is gone, and builders that are alive but stuck.
+    // Liveness: running build-team rows whose recorded process is gone.
     const { data: runningJobs } = await ctx.supabase
       .from('build_jobs')
       .select('*')
@@ -1208,20 +1143,7 @@ module.exports = function (ctx) {
         // Give the shell wrapper's own job-done call a moment to land first.
         if (Date.now() - Date.parse(job.started_at || 0) < 60e3) continue;
         await finalizeJob(ctx, job, { reasonIfSilent: 'process_gone', decideResume: decideBuildResume });
-        continue;
       }
-      // Alive, but has it moved? Stop it ourselves and book a resumable 'stuck', so the restart rules above
-      // take it. NOT through stopBuild, which books stop_reason 'human' and nothing restarts that.
-      const v = supervisor.stallVerdict(job, { now: now.getTime(), observingSince });
-      if (!v.stalled) continue;
-      const pid = builders.get(job.id) ?? (ownsPid(ctx, job) ? job.metadata.pid : null);
-      let kill = { wasAlive: false, survivors: [] };
-      if (pid) kill = await killProcessTree(pid);
-      const stalledMeta = { ...(job.metadata || {}), stall_cause: v.cause, process_killed: kill.wasAlive, kill_survivors: kill.survivors };
-      await ctx.supabase.from('build_jobs').update({ metadata: stalledMeta }).eq('id', job.id).in('status', ['running', 'stalled']);
-      const fin = await finalizeJob(ctx, { ...job, metadata: stalledMeta }, { reasonIfSilent: 'stuck', decideResume: decideBuildResume });
-      console.log(`[BUILD] stuck ${job.course_code} (${job.id}): ${v.cause}; stopped to restart`);
-      results.push({ job_id: job.id, course_code: job.course_code, state: 'stuck', cause: v.cause, stop_reason: fin.outcome?.stop_reason || null, via: 'supervisor' });
     }
     // Lanes freed by the settles above (or by builds that ended) go to the queue, oldest first.
     results.push(...(await drainBuildQueue()).map((q) => ({ ...q, via: 'queue' })));

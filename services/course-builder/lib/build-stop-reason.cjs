@@ -31,8 +31,6 @@
  *   ended_early     the orchestrator exited cleanly but the seeds are not all built (often: it
  *                   met held LEGOs and stopped). Restarted a minute later if the run built
  *                   any seed (cs #558), as are background_kill and process_gone.
- *   stuck           the supervisor found the builder alive but no new seed for two hours of observed
- *                   time and stopped it to restart (cs #794·AR, lib/build-supervisor.cjs)
  */
 
 const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, sept: 8, oct: 9, nov: 10, dec: 11 };
@@ -205,8 +203,6 @@ function whenUtc(iso, now) {
 /** A mid-course exit the service is restarting by itself (cs #558); null when it is not. */
 function restartLine(ar, at, now) {
   if (!ar) return null;
-  // Parked (cs #794·AR): the supervisor has stopped restarting it and says why in its own words.
-  if (ar.state === 'parked') return `Parked${at}: ${ar.cause || 'the builder is not making progress'} Press Start to try again.`;
   if (ar.state === 'scheduled' && ar.at) return `The builder stopped${at} — restarting automatically at ${whenUtc(ar.at, now)}.`;
   if (ar.state === 'starting') return `The builder stopped${at} — restarting now.`;
   if (ar.state === 'resumed') return `The builder stopped${at}; restarted automatically at ${whenUtc(ar.resumed_at || ar.at, now)}.`;
@@ -258,8 +254,6 @@ function describeStop(job, { completed = null, now = new Date() } = {}) {
       return restartLine(ar, at, now) || `Stopped: the builder process is no longer running${at}. Press Start to continue from where it stopped.`;
     case 'ended_early':
       return restartLine(ar, at, now) || `Stopped: the builder exited${at} without finishing. Press Start to continue from where it stopped.`;
-    case 'stuck':
-      return restartLine(ar, at, now) || `Stopped by the supervisor: ${m.stall_cause || `the builder was alive but had built no new seed for two hours${at}`}. Press Start to continue from where it stopped.`;
     default:
       if (job.status === 'stopped') return `Stopped${at}.`;
       if (job.status === 'failed') return `Failed${at}${job.error_message ? ` (${job.error_message})` : ''}.`;
