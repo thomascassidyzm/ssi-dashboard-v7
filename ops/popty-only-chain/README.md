@@ -31,3 +31,14 @@ journey could be far easier per starting language (Chinese or German learners of
 - Applies to link 3 (L1 profile + sequence) and onward. The eng_for_zho pilot must show DIFFERENT EARLY SENTENCES,
   not just a different order. This widens step 4: the sequence stage may author/choose new seeds, not only reorder
   the canonical pool; coverage of the six layers is the fixed constraint.
+
+## Tom: the first ~100 seeds are LEVELS (2026-12-08 17:36Z) — link 3 onward
+- Level 0, meta-conversation: managing the talk itself ("I don't know", "say again", "I'm learning").
+- Level 1, immediate desires ("I want a coffee", "where are the toilets", "what's going on").
+- Level 2, contributing to the immediate group conversation and joining in.
+At each level, map the learner's L1 PRAGMATICS onto the English way of doing the same job, with the least cognitive
+load. Example: Chinese speakers use tags like 好不好 / 是不是 / 不知道 constantly; English does not, so they need the
+English equivalent that lets them join in.
+The models act as TEACHERS: expert in both languages and in the methodology, thinking about how to teach someone who
+has only one of them. This goes into the L1 profile (pragmatic hazards and habits per level) and the sequence step
+(level-ordered path, destination coverage fixed). The eng_for_zho pilot must SHOW it.
