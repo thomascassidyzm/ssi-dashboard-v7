@@ -245,6 +245,22 @@ async function stopBuild(ctx, courseCode, { by = null } = {}) {
       stopped.push({ job_id: job.id, process_killed: kill.wasAlive, survivors: kill.survivors, pid_known: ownsPid(ctx, job) });
     }
 
+    // A build waiting for a free lane (cs #110·AR, lib/build-lanes.cjs): Stop takes it out of the queue.
+    const { data: queuedRows } = await ctx.supabase
+      .from('build_jobs')
+      .select('id, metadata')
+      .eq('course_code', courseCode)
+      .eq('pass', 'build-team')
+      .eq('status', 'pending');
+    const dequeued = [];
+    for (const q of queuedRows || []) {
+      await ctx.supabase.from('build_jobs').update({
+        status: 'stopped', completed_at: now, stop_requested: true,
+        metadata: { ...(q.metadata || {}), stop_reason: 'human', stopped_by: by, dequeued: true },
+      }).eq('id', q.id).eq('status', 'pending');
+      dequeued.push(q.id);
+    }
+
     // A paused build waiting on its usage-limit reset: Stop cancels the automatic restart.
     const cancelled = await cancelScheduledResumes(ctx, courseCode, { by });
 
@@ -256,14 +272,15 @@ async function stopBuild(ctx, courseCode, { by = null } = {}) {
     // course switched off the 30s progress/completion loop for EVERY running build until Popty
     // restarted. checkBuilds already returns early when no build_jobs row is running.
 
-    if (!stopped.length && !cancelled.length) return { ok: false, error: 'No active build for this course' };
+    if (!stopped.length && !cancelled.length && !dequeued.length) return { ok: false, error: 'No active build for this course' };
     const legacy = stopped.filter((s) => !s.pid_known).length;
     const message = [
       stopped.length ? `Build stopped${stopped.some((s) => s.process_killed) ? ' and its builder process ended' : ''}` : null,
+      dequeued.length ? 'taken out of the build queue' : null,
       cancelled.length ? 'automatic resume cancelled' : null,
       legacy ? `${legacy} job(s) started before process tracking: marked stopped, but no process was recorded to end` : null,
     ].filter(Boolean).join('; ');
-    return { ok: true, success: true, course_code: courseCode, job_id: stopped[0]?.job_id || null, stopped, cancelled_resumes: cancelled, message };
+    return { ok: true, success: true, course_code: courseCode, job_id: stopped[0]?.job_id || dequeued[0] || null, stopped, dequeued, cancelled_resumes: cancelled, message };
   } catch (err) {
     return { ok: false, error: err.message };
   }
@@ -323,6 +340,29 @@ async function getBuildStatus(ctx, courseCode) {
   }
   const dbJob = alive[0] || null;
 
+  // Waiting for a free build lane (cs #110·AR): place in the queue, oldest first.
+  let queued = null;
+  if (!dbJob) {
+    try {
+      const { queueOrder, maxConcurrentBuilds } = require('./build-lanes.cjs');
+      const { data } = await ctx.supabase
+        .from('build_jobs')
+        .select('*')
+        .eq('pass', 'build-team')
+        .eq('status', 'pending');
+      const order = queueOrder(data || []);
+      const idx = order.findIndex((j) => j.course_code === courseCode);
+      if (idx !== -1) {
+        const q = order[idx];
+        queued = {
+          job_id: q.id, position: idx + 1, queued_at: q.metadata?.queued_at || q.created_at || null,
+          queued_by: q.metadata?.queued_by || null, max_lanes: maxConcurrentBuilds(),
+          message: `Queued (place ${idx + 1}): waiting for one of the ${maxConcurrentBuilds()} build lanes. It starts by itself.`,
+        };
+      }
+    } catch (e) { /* queue unknown */ }
+  }
+
   let lastStop = null;
   if (!dbJob) {
     try {
@@ -366,6 +406,7 @@ async function getBuildStatus(ctx, courseCode) {
       account: dbJob.metadata?.account || null,
     } : null,
     last_stop: lastStop,
+    queued,
     paused: !!(lastStop && lastStop.auto_resume && ['scheduled', 'starting'].includes(lastStop.auto_resume.state)),
   };
 }

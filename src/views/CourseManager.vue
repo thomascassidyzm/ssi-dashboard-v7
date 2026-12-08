@@ -422,6 +422,7 @@
             </div>
 
             <div v-if="startError" class="mt-2 text-sm text-red-400" data-testid="build-start-error">{{ startError }}</div>
+            <div v-else-if="buildQueued" class="mt-2 text-sm text-amber-400" data-testid="build-queued">{{ buildQueued.message }}</div>
           </div>
 
           <div class="flex gap-3">
@@ -864,6 +865,7 @@ const stats = ref([
 const jobStatus = ref('checking') // checking, idle, running, stopping, stuck, paused
 const lastStop = ref(null)
 const startError = ref(null)
+const buildQueued = ref(null) // { message, position } while this course waits for a build lane (cs #110·AR)
 const starting = ref(false)
 let buildStatusTimer = null
 const activeWorkers = ref(0)
@@ -1711,6 +1713,7 @@ async function fetchBuildStatus() {
     const data = await resp.json()
     jobStatus.value = nextJobStatus(jobStatus.value, data)
     lastStop.value = data.active ? null : (data.last_stop || null)
+    buildQueued.value = data.active ? null : (data.queued || null)
     if (data.progress) {
       builderProgress.value.currentSeed = data.progress.completed || 0
       builderProgress.value.totalSeeds = data.build?.total_seeds || data.progress.total || seedCount.value
@@ -1770,6 +1773,12 @@ async function startCourseBuilder() {
 
     const result = await response.json()
     lastStop.value = null
+    // cs #110·AR: no free build lane — the start is queued, not running.
+    if (result.queued) {
+      buildQueued.value = { message: result.message, position: result.position }
+      return
+    }
+    buildQueued.value = null
 
     builderProgress.value = {
       status: 'running',
