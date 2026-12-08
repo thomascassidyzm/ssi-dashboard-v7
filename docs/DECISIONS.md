@@ -1,3 +1,22 @@
+## 2026-12-08 — Content-addressed, idempotent course stages (popty-only chain link 2, plan d/45f826b6)
+
+Every model call a production stage makes goes through `services/shared/stage-cache.cjs`: key = sha256 of stage,
+stage version, prompt version, the model id the alias resolves to today, the input and the rendered prompt's sha.
+Writes go through `POST /api/seed/complete?replace=1` (upsert on the deterministic ids + prune). The runner is
+`services/course-builder/lib/seed-stages.cjs`, the CLI `tools/course-pipeline/pipeline.cjs`; done-test is
+`pipeline.cjs fingerprint <course>` equal across two builds. Forks taken:
+- File store, not a table: read-by-key/write-once needs nothing more, costs no migration, inspectable by eye.
+- Prompt sha in the key as well as the version, so a template edit without a version bump still misses.
+- Replace mode is opt-in (body `replace:true` / `?replace=1`); agent and dashboard submissions are unchanged. The
+  only change for every caller: the empty-seed borrowed USE no longer appends a fresh copy on each resubmission.
+- "Byte-identical" is measured over content columns (fingerprint route); event ids, timestamps, versions and
+  statuses change on every write by design and are excluded.
+- Exact invalidation: a decompose prompt carries only the earlier LEGOs sharing a target word with the seed, so a
+  changed seed re-keys itself, the later seeds whose sentence uses its LEGOs, and every course that built the same
+  canonical seed (manifests) — never the whole tail. `pipeline.cjs stale` names each and why.
+- Phrase-generation caching (generateLegoPhrases / generatePairingPhrases) is opt-in via `opts.stageCache`, so
+  Kai's redo loop keeps fresh calls until link 4 decides.
+
 ## 2026-12-08 — One rule registry for the write gate and the scan (popty-only chain link 1, plan d/45f826b6)
 
 `services/course-builder/lib/rule-registry.cjs` lists every rule family once (50: the #447 families, the nightly

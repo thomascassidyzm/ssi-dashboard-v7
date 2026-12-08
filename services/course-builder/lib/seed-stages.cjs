@@ -1,0 +1,212 @@
+'use strict'
+/**
+ * SEED STAGES — the course-production pipeline's per-seed runner (Popty-only plan d/45f826b6 §4 step 2; chain link 2).
+ *
+ *   translate  → the course seed's missing side, from the canonical English sentence (cached model call)
+ *   decompose  → LEGOs + components + BUILD/USE phrases for the seed, as one /seed/complete body (cached model call)
+ *   submit     → POST /api/seed/complete?replace=1 on course-builder (:3471) — upsert on Popty's deterministic ids,
+ *                prune what the seed no longer holds. A 400 feeds its error list back to the model (max 2 retries);
+ *                the retry prompt carries the errors, so it is its own cache key and replays identically.
+ *
+ * Every model call goes through services/shared/stage-cache.cjs, so building the same course twice makes no new
+ * calls and submits the same bodies — the same rows (check: GET /api/course/:code/fingerprint).
+ *
+ * Writes go ONLY through Popty's routes (HTTP, with an editor identity); this module never touches the database.
+ *
+ * Hook slots, filled by later chain links and no-ops until then:
+ *   hooks.profile(course)               → L1 profile / pair-contract text appended to the decompose prompt (link 3)
+ *   hooks.jury(course, seed, body)      → { ok, errors[] } before submit; errors feed the retry like a 400 (link 4)
+ * Each hook's version string joins the cache key (hooks.version), so a new profile or jury is a new key.
+ */
+const stageCache = require('../../shared/stage-cache.cjs')
+const { getLanguageName, getKnownLang } = require('./language-config.cjs')
+
+const STAGE_VERSION = { translate: 1, decompose: 1 }
+const PROMPT_VERSION = { translate: 't1', decompose: 'd1' }
+const API = process.env.COURSE_BUILDER_URL || 'http://localhost:3471/api'
+const IDENTITY = { 'x-agent-id': 'course-pipeline', 'x-agent-role': 'checker', 'content-type': 'application/json' }
+const MAX_RETRIES = 2
+
+const langName = (code) => getLanguageName(`${code}_for_eng`)
+const sides = (course) => {
+  const [target] = course.split('_for_')
+  const known = getKnownLang(course)
+  return { target: target.split('_')[0], known, targetName: getLanguageName(course), knownName: langName(known) }
+}
+
+async function api(method, path, body) {
+  const r = await fetch(API + path, { method, headers: IDENTITY, body: body ? JSON.stringify(body) : undefined })
+  const text = await r.text()
+  let json; try { json = JSON.parse(text) } catch { json = { raw: text } }
+  return { status: r.status, json }
+}
+
+/** First JSON object in a model answer (fenced or bare). */
+function parseJson(text) {
+  const m = String(text).match(/```(?:json)?\s*([\s\S]*?)```/)
+  const s = m ? m[1] : String(text).slice(String(text).indexOf('{'), String(text).lastIndexOf('}') + 1)
+  return JSON.parse(s)
+}
+
+// ── translate ───────────────────────────────────────────────────────────────────────────────────────────────
+function translatePrompt(course, english, side) {
+  const s = sides(course)
+  const lang = side === 'known' ? s.knownName : s.targetName
+  return [
+    `Translate this English sentence into ${lang} for a spoken-language course.`,
+    'Rules: zero grammar errors; it may be a little formal or forced but must never be wrong; a native speaker must understand it.',
+    'Informal "you" by default unless the sentence itself insists on formal. No parentheses, no notes, no alternatives.',
+    `Answer with the ${lang} sentence only.`,
+    '',
+    english,
+  ].join('\n')
+}
+
+async function translateSeed(course, seed, english, opts = {}) {
+  const { known, target } = sides(course)
+  const missing = []
+  if (!seed.known_text) missing.push(['known', known])
+  if (!seed.target_text) missing.push(['target', target])
+  const out = {}
+  for (const [side, lang] of missing) {
+    if (lang === 'eng') { out[`${side}_text`] = english; continue }
+    const prompt = translatePrompt(course, english, side)
+    const { text } = await stageCache.cachedCall({
+      stage: 'translate', stageVersion: STAGE_VERSION.translate, promptVersion: PROMPT_VERSION.translate,
+      model: opts.model || 'opus', input: { course, seed_number: seed.seed_number, side, english }, prompt,
+      chatOpts: { timeout: 180000 },
+    }, { chat: opts.chat, refresh: opts.refresh })
+    out[`${side}_text`] = text.trim().split('\n')[0].trim()
+  }
+  if (!Object.keys(out).length) return { changed: false, seed }
+  if (opts.dryRun) return { changed: true, seed: { ...seed, ...out } }
+  const r = await api('POST', `/course/${course}/translate`, { translations: [{ seed_number: seed.seed_number, ...out }] })
+  if (r.status >= 300) throw new Error(`translate write failed for S${seed.seed_number}: ${r.status} ${JSON.stringify(r.json).slice(0, 300)}`)
+  return { changed: true, seed: { ...seed, ...out } }
+}
+
+// ── decompose ───────────────────────────────────────────────────────────────────────────────────────────────
+function decomposePrompt(course, seed, inventory, extra, errors) {
+  const s = sides(course)
+  const inv = inventory.length
+    ? inventory.map((l) => `${l.known_text} = ${l.target_text}`).join('\n')
+    : '(none — this is the first seed)'
+  return [
+    `You are building seed ${seed.seed_number} of a ${s.targetName} course for ${s.knownName} speakers.`,
+    `Seed: known "${seed.known_text}" → target "${seed.target_text}".`,
+    '',
+    'Break the target sentence into LEGOs (units the learner produces) that tile it exactly, in order.',
+    '- type "A" = one meaningful word; type "M" = multi-word chunk and MUST carry components [{known, target}] that tile it.',
+    '- At most 8 target syllables per LEGO. Grammatical particles are never their own LEGO: absorb them into an M chunk.',
+    '- Same known → same target across the whole course (ZUT): reuse the inventory\'s mapping when the same meaning recurs.',
+    '- known glosses name a producible intention, never a grammar label; no parentheses anywhere.',
+    'For EACH LEGO write at least 4 BUILD and at least 5 USE phrases ({known, target}):',
+    '- BUILD = the new LEGO plus already-introduced LEGOs; may be a fragment but must extend naturally into a full sentence.',
+    '- USE = complete sentences with zero grammar errors in BOTH languages; a little formal is fine, wrong is never fine.',
+    '- Phrases use only this seed\'s LEGOs up to that one and the inventory below; whole chunks, never re-conjugated.',
+    '- Every phrase contains its LEGO\'s exact target text.',
+    '',
+    'Already-introduced LEGOs (known = target):',
+    inv,
+    extra ? `\n${extra}` : '',
+    errors && errors.length ? `\nYour previous answer was refused by the course API with these errors — fix every one:\n${errors.join('\n')}` : '',
+    '',
+    'Answer with JSON only:',
+    '{"legos":[{"idx":1,"type":"A","known":"…","target":"…","components":[],"build":[{"known":"…","target":"…"}],"use":[{"known":"…","target":"…"}]}]}',
+  ].join('\n')
+}
+
+function errorsOf(json) {
+  const out = []
+  const walk = (v) => {
+    if (v == null) return
+    if (typeof v === 'string') { out.push(v); return }
+    if (Array.isArray(v)) { v.forEach(walk); return }
+    if (typeof v === 'object') {
+      if (v.message || v.error) out.push([v.error, v.message, v.lego_id || v.lego, v.phrase || v.known].filter(Boolean).join(' — '))
+      for (const k of ['errors', 'violations', 'details']) if (v[k]) walk(v[k])
+    }
+  }
+  walk(json)
+  return [...new Set(out)].slice(0, 40)
+}
+
+/** Word tokens of a sentence; Han characters count one each. */
+function tokens(text) {
+  const out = new Set()
+  for (const w of String(text || '').toLowerCase().split(/[^\p{L}\p{M}']+/u)) {
+    if (!w) continue
+    if (/\p{Script=Han}/u.test(w)) for (const ch of w) out.add(ch); else out.add(w)
+  }
+  return out
+}
+
+/**
+ * The slice of the inventory this seed's prompt carries: the earlier LEGOs sharing a target word with the seed.
+ * This is what keeps invalidation exact — a changed seed re-keys only the later seeds whose sentence actually
+ * uses one of its LEGOs' words, never the whole tail of the course — and it keeps prompts short.
+ */
+function relevantInventory(seed, inventory) {
+  const want = tokens(seed.target_text)
+  const seen = new Set()
+  return inventory.filter((l) => {
+    const k = `${l.known_text}\u0000${l.target_text}`
+    if (seen.has(k)) return false
+    const hit = [...tokens(l.target_text)].some((t) => want.has(t))
+    if (hit) seen.add(k)
+    return hit
+  })
+}
+
+function decomposeSpec(course, seed, inventory, opts, extra, errors, attempt) {
+  const hooks = opts.hooks || {}
+  const inv = relevantInventory(seed, inventory)
+  return {
+    stage: 'decompose', stageVersion: STAGE_VERSION.decompose, promptVersion: PROMPT_VERSION.decompose,
+    model: opts.model || 'opus',
+    input: { course, seed_number: seed.seed_number, known: seed.known_text, target: seed.target_text, attempt, hooks: hooks.version || null },
+    prompt: decomposePrompt(course, seed, inv, extra, errors), chatOpts: { timeout: 600000 },
+  }
+}
+
+/** The first-attempt cache key of a seed's decompose stage as things stand now — the stale check's measure. */
+async function decomposeKey(course, seed, inventory, opts = {}) {
+  const hooks = opts.hooks || {}
+  const extra = hooks.profile ? await hooks.profile(course) : ''
+  const spec = decomposeSpec(course, seed, inventory, opts, extra, [], 0)
+  return stageCache.stageKey({ ...spec, model: stageCache.resolveModel(spec.model) })
+}
+
+/**
+ * Build one seed end to end. Returns { seed_number, status, attempts, keys, hits, legos }.
+ * `inventory` is the course's LEGOs from earlier seeds ({known_text, target_text}), in running order.
+ */
+async function buildSeed(course, seed, inventory, opts = {}) {
+  const hooks = opts.hooks || {}
+  const extra = hooks.profile ? await hooks.profile(course) : ''
+  const keys = []
+  let hits = 0
+  let errors = []
+  for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
+    const res = await stageCache.cachedCall(decomposeSpec(course, seed, inventory, opts, extra, errors, attempt),
+      { chat: opts.chat, refresh: opts.refresh && attempt === 0 })
+    keys.push(res.key); if (res.hit) hits++
+    let body
+    try { body = parseJson(res.text) } catch (e) { errors = [`Answer was not valid JSON: ${e.message}`]; continue }
+    body = { course_code: course, seed_number: seed.seed_number, known_text: seed.known_text, target_text: seed.target_text, legos: body.legos || [], replace: true }
+    if (hooks.jury) {
+      const verdict = await hooks.jury(course, seed, body)
+      if (verdict && !verdict.ok) { errors = verdict.errors || ['jury refused']; continue }
+    }
+    if (opts.dryRun) return { seed_number: seed.seed_number, status: 'dry-run', attempts: attempt + 1, keys, hits, legos: body.legos }
+    const r = await api('POST', `/seed/complete?replace=1`, body)
+    if (r.status < 300) return { seed_number: seed.seed_number, status: 'built', attempts: attempt + 1, keys, hits, legos: body.legos }
+    errors = errorsOf(r.json)
+    if (!errors.length) errors = [`HTTP ${r.status}: ${JSON.stringify(r.json).slice(0, 400)}`]
+    if (r.status >= 500) break
+  }
+  return { seed_number: seed.seed_number, status: 'failed', errors, keys, hits }
+}
+
+module.exports = { STAGE_VERSION, PROMPT_VERSION, api, translateSeed, buildSeed, decomposeKey, relevantInventory, tokens,
+  decomposePrompt, translatePrompt, parseJson, sides }
