@@ -131,7 +131,8 @@ function build(course, fillFile, copyFile, liveFile, outDir) {
     const taken = new Set(liveRows.map((p) => norm(p.target_text)))
     const next = { B: 0, U: 0 }
     for (const p of liveRows) { const m = /L\d{2}([BU])(\d+)$/.exec(sid(p.id)); if (m) next[m[1]] = Math.max(next[m[1]], +m[2]) }
-    let pos = Math.max(0, ...liveRows.filter((p) => p.phrase_role !== 'component' && (p.position || 0) < 900).map((p) => p.position || 0))
+    // (course, seed, lego_index, position) is unique and components may sit low (S0055L01C01 at 12), so count every row below 900.
+    let pos = Math.max(0, ...liveRows.filter((p) => (p.position || 0) < 900).map((p) => p.position || 0))
     const vocab = dz ? allLegos.filter((l) => l.seed_number <= seed).map((l) => ({ lego_id: l.lego_id || basketOf(l.seed_number, l.lego_index), target_text: l.target_text, known_text: l.known_text, seed_number: l.seed_number })) : null
     for (const r of rows) {
       if (!['build', 'use'].includes(r.role)) { hold(b, r, `unknown role ${r.role}`); continue }
