@@ -42,3 +42,14 @@ English equivalent that lets them join in.
 The models act as TEACHERS: expert in both languages and in the methodology, thinking about how to teach someone who
 has only one of them. This goes into the L1 profile (pragmatic hazards and habits per level) and the sequence step
 (level-ordered path, destination coverage fixed). The eng_for_zho pilot must SHOW it.
+
+## Tom clarifies (2026-12-08 17:38Z) — supersedes the "100" above
+- "100" was only an example. Each level is whatever size matters most (10 seeds, 30, ...); seeds are not precious and
+  may be reorganised freely.
+- The ANCHOR is the KNOWN language. Learners think in their own language and want to say those thoughts in the target
+  as fast as possible, not wait to think in the target. So the seed set AND its order are keyed to the known language
+  and stay broadly the same across every target from that known language (English→Spanish, →Portuguese, →Chinese
+  share them).
+- English for Chinese speakers: known = Chinese, so the seeds come from what a Chinese speaker thinks and wants to say.
+  Design consequence: the sequence/profile artefact is per KNOWN language (reused across its targets), with a lighter
+  per-pair adjustment for target-side pronunciation hazards — not a fresh path per course.
