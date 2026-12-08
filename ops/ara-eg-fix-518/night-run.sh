@@ -9,6 +9,7 @@ hr() { TZ=Europe/London date +%H; }
 inq() { h=$((10#$(hr))); [ $h -ge 22 ] || [ $h -lt 7 ]; }
 # 1. wait for the window (bounded: 8 h)
 for i in $(seq 1 960); do inq && break; sleep 30; done
+sleep 180  # let the 22:02 appliers start first, then queue behind them
 # 2. wait until no other applier runs, but give up after 05:30 London so the run cannot spill past 07:00
 W=none
 for i in $(seq 1 900); do
@@ -19,9 +20,9 @@ for i in $(seq 1 900); do
 done
 D=skipped; A=skipped
 if [ "$W" = clear ]; then
-  node tools/changeset/apply-changeset.cjs $CS --key kai --agent cs-ara-eg-fix-518 --dry-run > $OUT/dry-run.log 2>&1; D=$?
+  node tools/changeset/apply-changeset.cjs $CS --key kai --agent kai-cs-ara-eg-fix-518 --dry-run > $OUT/dry-run.log 2>&1; D=$?
   if [ $D -eq 0 ] || [ $D -eq 2 ]; then
-    node tools/changeset/apply-changeset.cjs $CS --key kai --agent cs-ara-eg-fix-518 > $OUT/apply.log 2>&1; A=$?
+    node tools/changeset/apply-changeset.cjs $CS --key kai --agent kai-cs-ara-eg-fix-518 > $OUT/apply.log 2>&1; A=$?
   fi
 fi
 M="WAKE: ara_eg_for_eng changeset A night run done: writer-wait $W, dry-run exit $D, apply exit $A ($(tail -1 $OUT/apply.log 2>/dev/null | cut -c1-300))"
