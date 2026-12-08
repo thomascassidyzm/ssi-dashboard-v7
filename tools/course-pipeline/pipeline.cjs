@@ -132,7 +132,8 @@ async function profile(course) {
     while (next < knowns.length) {
       const k = knowns[next++]
       try {
-        const kp = (!refresh && P.loadKnownProfile(k)) || await P.generateKnownProfile(k, { refresh, model })
+        const have = !refresh && P.loadKnownProfile(k)
+        const kp = have && !P.thinLevels(have).length ? have : await P.generateKnownProfile(k, { refresh, model })
         console.log(`known ${k}: profile ${kp.version} — ${kp.habits.length} habits (L0 ${kp.habits.filter((h) => h.level === 0).length}, L1 ${kp.habits.filter((h) => h.level === 1).length}, L2 ${kp.habits.filter((h) => h.level === 2).length})`)
       } catch (e) { console.log(`known ${k}: FAILED ${e.message}`); process.exitCode = 1 }
     }

@@ -162,13 +162,58 @@ function loadProfile(course) {
 }
 
 /** Known-language profile stage (cached). Writes l1-profiles/known/{known}.json. */
+/** One cached call parsed as JSON; an unparseable answer gets ONE fresh attempt (its own cache key). */
+async function cachedJson(spec, opts) {
+  let last
+  for (const attempt of [0, 1]) {
+    const res = await stageCache.cachedCall(attempt ? { ...spec, input: { ...spec.input, attempt } } : spec,
+      { chat: opts.chat, refresh: opts.refresh })
+    try { return { res, json: parseJson(res.text) } } catch (e) { last = e }
+  }
+  throw last
+}
+
+const MIN_LEVEL_HABITS = 4
+/** Levels a known profile under-covers — such a profile is regenerated, never used. */
+const thinLevels = (kp) => LEVELS.filter((l) => kp.habits.filter((h) => h.level === l.level).length < MIN_LEVEL_HABITS)
+
+/** Habits for ONE level, asked on their own — the whole-profile call regularly answers level 0 only. */
+function levelPrompt(known, level, have) {
+  const k = knownName(known)
+  const L = LEVELS.find((l) => l.level === level)
+  return [
+    TEACHER(k), '',
+    `Level ${level} (${L.name}): ${L.job}`,
+    `List 6–12 pragmatic HABITS a ${k} speaker uses constantly to do THIS level's job in ${k}.`,
+    have.length ? `Already listed (do not repeat): ${have.map((h) => h.id).join(', ')}` : '',
+    `Each habit: {"id": snake_case, "level": ${level}, "l1_forms": [the ${k} words/tags/particles they actually say],`,
+    '  "job": one line, "frequency": 1-5 (5 = said all the time),',
+    `  "transfer_risk": one line on what goes wrong when a ${k} speaker carries this habit into another language}.`,
+    'Answer with one JSON object only: {"levels":[…habits…]}',
+  ].filter((l) => l !== '').join('\n')
+}
+
 async function generateKnownProfile(known, opts = {}) {
   const spec = { stage: 'l1-known-profile', stageVersion: STAGE_VERSION, promptVersion: KNOWN_PROMPT_VERSION,
     model: opts.model || 'opus', input: { known }, prompt: knownPrompt(known), chatOpts: { timeout: 900000 } }
-  const res = await stageCache.cachedCall(spec, { chat: opts.chat, refresh: opts.refresh })
-  const kp = stamp(cleanKnown(known, parseJson(res.text)), { stage_key: res.key, stage_version: STAGE_VERSION,
+  const { res, json } = await cachedJson(spec, opts)
+  const base = cleanKnown(known, json)
+  const keys = [res.key]
+  for (const { level } of LEVELS) {
+    const have = base.habits.filter((h) => h.level === level)
+    if (have.length >= MIN_LEVEL_HABITS) continue
+    const lv = await cachedJson({ stage: 'l1-known-level', stageVersion: STAGE_VERSION, promptVersion: KNOWN_PROMPT_VERSION,
+      model: spec.model, input: { known, level, have: have.map((h) => h.id) }, prompt: levelPrompt(known, level, have),
+      chatOpts: { timeout: 600000 } }, opts)
+    const seen = new Set(base.habits.map((h) => h.id))
+    for (const h of cleanKnown(known, lv.json).habits) if (!seen.has(h.id)) base.habits.push({ ...h, level })
+    keys.push(lv.res.key)
+  }
+  base.habits.sort((a, b) => a.level - b.level)
+  const kp = stamp(base, { stage_key: keys.join('+'), stage_version: STAGE_VERSION,
     prompt_version: KNOWN_PROMPT_VERSION, model: stageCache.resolveModel(spec.model) })
-  if (!kp.habits.length) throw new Error(`known profile ${known}: no habits in the answer`)
+  const thin = thinLevels(kp)
+  if (thin.length) throw new Error(`known profile ${known}: too few habits at level ${thin.map((l) => l.level).join(', ')}`)
   if (!opts.dryRun) { fs.mkdirSync(KNOWN_DIR, { recursive: true }); fs.writeFileSync(knownFile(known), JSON.stringify(kp, null, 2) + '\n') }
   return kp
 }
@@ -256,6 +301,6 @@ function hooksFor(course) {
   return { profile: async () => text, version: `profile:${p.version}` }
 }
 
-module.exports = { STAGE_VERSION, KNOWN_PROMPT_VERSION, PAIR_PROMPT_VERSION, CLIFFS, LEVELS, PROFILE_DIR, KNOWN_DIR, TEACHER,
+module.exports = { thinLevels, MIN_LEVEL_HABITS, STAGE_VERSION, KNOWN_PROMPT_VERSION, PAIR_PROMPT_VERSION, CLIFFS, LEVELS, PROFILE_DIR, KNOWN_DIR, TEACHER,
   knownPrompt, pairPrompt, generateKnownProfile, generateProfile, loadKnownProfile, loadProfile, renderContract, writeContract,
   profileHookText, hooksFor, safeRegex, knownName }
