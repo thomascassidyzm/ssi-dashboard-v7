@@ -1,0 +1,55 @@
+{
+ "ok": true,
+ "dryRun": true,
+ "applied": false,
+ "event_id": null,
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "id": "cym_nv2_for_eng:S1489L02U02"
+   },
+   "before": {
+    "id": "cym_nv2_for_eng:S1489L02U02",
+    "seed_number": 1489,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "oedd gynnyn nhw banad cryf o goffi ar ôl y pryd o fwyd",
+    "known_text": "they had a strong cup of coffee after the meal",
+    "known_audio_id": "fbc652eb-057e-45f6-8213-330131610df8",
+    "target1_audio_id": "b161fa5b-48c5-4889-9e28-2467afb8524a",
+    "target2_audio_id": "755dc691-850d-4db6-aaea-9c86c4533836",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_nv2_for_eng:S1489L02U02",
+    "seed_number": 1489,
+    "lego_index": 2,
+    "lego_id": null,
+    "target_text": "gafon nhw banad cryf o goffi ar ôl y pryd o fwyd",
+    "known_text": "they had a strong cup of coffee after the meal",
+    "known_audio_id": "fbc652eb-057e-45f6-8213-330131610df8",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1489L02U02",
+   "set": {
+    "target_text": "oedd gynnyn nhw banad cryf o goffi ar ôl y pryd o fwyd",
+    "target1_audio_id": "b161fa5b-48c5-4889-9e28-2467afb8524a",
+    "target2_audio_id": "755dc691-850d-4db6-aaea-9c86c4533836"
+   },
+   "restore": true
+  }
+ ],
+ "undo_file": null,
+ "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+}
