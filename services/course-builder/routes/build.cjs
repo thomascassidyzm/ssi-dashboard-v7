@@ -15,7 +15,7 @@ const { findStuckRedoSeeds } = require('../lib/redo-watchdog.cjs');
 const { liveBlocker, setHold, currentHold, loadOpenEntries, overlapping, enqueueRedo, queueStatus, cancelQueuedRedo, performRedo, drainNow } = require('../lib/redo-queue.cjs');
 const { emitProgress } = require('../../shared/emit-progress.cjs');
 const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
-const { finalizeJob, isProcessAlive, ownsPid } = require('../lib/build-job-runtime.cjs');
+const { finalizeJob, isProcessAlive, ownsPid, liveBuildersByJobId, builderGone } = require('../lib/build-job-runtime.cjs');
 const { cancelScheduledResumes } = require('../lib/build-manager.cjs');
 const { alternativeAccount } = require('../../shared/claude-config.cjs');
 const { currentMaxBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
@@ -807,12 +807,34 @@ module.exports = function (ctx) {
       .eq('pass', 'build-team')
       .in('status', ['running', 'stalled', 'pending']);
     if (error) return { error };
+    const live = liveBuildersByJobId();
     const held = [], queued = [];
     for (const j of data || []) {
       if (j.status === 'pending') queued.push(j);
-      else if (holdsLane(j, { machine: ctx.MACHINE_NAME, isAlive: isProcessAlive })) held.push(j);
+      else if (holdsLane(j, { machine: ctx.MACHINE_NAME, isAlive: isProcessAlive, liveJobIds: live })) {
+        held.push(j);
+        await recordBuilderPid(j, live);
+      }
     }
     return { held, queued };
+  }
+  /**
+   * cs #522·AR: a running row whose builder is found live by job id but whose metadata.pid is missing or
+   * different gets that pid written, so Stop (which kills by pid) and the liveness sweep see it too.
+   * Conditional on the row still running; never touches the process.
+   */
+  async function recordBuilderPid(job, live) {
+    const pid = live.get(job.id);
+    if (!Number.isInteger(pid) || job.metadata?.pid === pid) return;
+    if (job.machine_name && ctx.MACHINE_NAME && job.machine_name !== ctx.MACHINE_NAME) return;
+    try {
+      const { error } = await ctx.supabase.from('build_jobs')
+        .update({ metadata: { ...(job.metadata || {}), pid, pid_recorded_by: 'lane-gate' } })
+        .eq('id', job.id).in('status', ['running', 'stalled']);
+      if (error) throw error;
+      job.metadata = { ...(job.metadata || {}), pid };
+      console.log(`[BUILD] recorded builder pid ${pid} for ${job.course_code} (${job.id}), found by job id`);
+    } catch (e) { console.warn(`[BUILD] could not record builder pid for ${job.id}:`, e.message); }
   }
 
   async function startBuildTeam(courseCode, opts = {}) {
@@ -840,8 +862,9 @@ module.exports = function (ctx) {
         return { status: 503, body: { ok: false, code: 'STATUS_UNKNOWN', error: `Could not check whether a build is already running for ${courseCode} (${existingErr.message}). Nothing was started.` } };
       }
       const live = [];
+      const builders = liveBuildersByJobId();
       for (const job of existing || []) {
-        if (ownsPid(ctx, job) && !isProcessAlive(job.metadata.pid)) {
+        if (builderGone(ctx, job, builders)) {
           await finalizeJob(ctx, job, { reasonIfSilent: 'process_gone', decideResume: decideBuildResume });
         } else live.push(job);
       }
@@ -980,9 +1003,12 @@ module.exports = function (ctx) {
         }
         if (jobId && agent) {
           // What the stop/status/sweep code needs to supervise this run (see build-job-runtime.cjs).
-          await ctx.supabase.from('build_jobs').update({
+          // A failed write is logged, not swallowed; the lane gate still finds the builder by job id and
+          // re-records the pid on its next read (cs #522·AR).
+          const { error: pidErr } = await ctx.supabase.from('build_jobs').update({
             metadata: { ...baseMeta, pid: agent.cbPid || null, log_file: agent.cbLogFile || null, log_offset: agent.cbLogOffset ?? null, account: agent.cbAccount || null },
           }).eq('id', jobId);
+          if (pidErr) console.warn(`[BuildTeam] could not record builder pid ${agent.cbPid} for ${courseCode} (${jobId}): ${pidErr.message}`);
         }
 
         try {
@@ -1111,8 +1137,9 @@ module.exports = function (ctx) {
       .select('*')
       .eq('pass', 'build-team')
       .in('status', ['running', 'stalled']);
+    const builders = liveBuildersByJobId();
     for (const job of runningJobs || []) {
-      if (ownsPid(ctx, job) && !isProcessAlive(job.metadata.pid)) {
+      if (builderGone(ctx, job, builders)) {
         // Give the shell wrapper's own job-done call a moment to land first.
         if (Date.now() - Date.parse(job.started_at || 0) < 60e3) continue;
         await finalizeJob(ctx, job, { reasonIfSilent: 'process_gone', decideResume: decideBuildResume });

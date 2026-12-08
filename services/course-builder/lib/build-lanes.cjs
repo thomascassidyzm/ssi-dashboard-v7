@@ -16,9 +16,11 @@
  * promotes the oldest pending rows as lanes free; promotion turns that same row into the running one.
  * Stop on a queued course takes it out of the queue. No schema change; survives a restart by construction.
  *
- * WHAT HOLDS A LANE. A running/stalled build-team row whose builder process is recorded (metadata.pid,
- * written by every headless spawn since #482) and is alive — or recorded on another machine, which we
- * cannot see, so it counts. A row with NO recorded process does not hold a lane: live 8 Dec there were
+ * WHAT HOLDS A LANE. A running/stalled build-team row whose builder is alive on this machine FOUND BY
+ * ITS JOB ID (the wrapper's command line carries /api/build/job-done/<id>, cs #522·AR) — or whose
+ * recorded process (metadata.pid, written by every headless spawn since #482) is alive — or recorded on
+ * another machine, which we cannot see, so it counts. The job-id handle means a lost pid write can no
+ * longer hide a running build from the gate. A row with NO live builder does not hold a lane: live 8 Dec there were
  * build-team rows "running" since July and September (afr_for_eng, ita_for_cym, nan_for_eng) from before
  * process tracking; counting them would leave no lane free for ever.
  *
@@ -90,10 +92,12 @@ function lastMaxBuilds(env = process.env) {
 function lastBoxGate() { return _gate; }
 
 /**
- * Does this running/stalled row hold a lane? `isAlive(pid)` and `machine` come from the caller.
+ * Does this running/stalled row hold a lane? `isAlive(pid)`, `machine` and `liveJobIds` (job ids with a
+ * live builder on this machine, from liveBuildersByJobId) come from the caller.
  */
-function holdsLane(job, { machine = null, isAlive = () => true } = {}) {
+function holdsLane(job, { machine = null, isAlive = () => true, liveJobIds = null } = {}) {
   if (!job || !['running', 'stalled'].includes(job.status)) return false;
+  if (liveJobIds && liveJobIds.has(job.id)) return true;
   const pid = job.metadata?.pid;
   if (!Number.isInteger(pid)) return false;
   if (job.machine_name && machine && job.machine_name !== machine) return true;

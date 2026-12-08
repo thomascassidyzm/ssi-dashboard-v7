@@ -59,4 +59,25 @@ describe('build lanes', () => {
     expect(holdsLane(row({ machine_name: 'holmes' }), { machine: 'watson-1', isAlive: dead })).toBe(true)
     expect(holdsLane(row({ status: 'pending' }), { machine: 'watson-1', isAlive: alive })).toBe(false)
   })
+
+  it('cs #522·AR: a builder found live by job id holds a lane even with no recorded pid', () => {
+    const row = { id: 'j1', status: 'running', machine_name: 'watson-1', metadata: {} }
+    expect(holdsLane(row, { machine: 'watson-1', liveJobIds: new Map([['j1', 42]]) })).toBe(true)
+    expect(holdsLane(row, { machine: 'watson-1', liveJobIds: new Map() })).toBe(false)
+  })
+
+  it('cs #522·AR: finds the wrapper (topmost) process by its job-done url', () => {
+    const { buildersFromProcs, jobIdInCmdline } = require('./build-job-runtime.cjs')
+    const id = '56f981fd-603e-4a4c-b7b0-969fd91b3043'
+    const url = `curl -s -X POST "http://localhost:3471/api/build/job-done/${id}?exit=$__cb_rc"`
+    expect(jobIdInCmdline(`bash -c claude ... ; ${url}`)).toBe(id)
+    expect(jobIdInCmdline('bash -c claude')).toBe(null)
+    const m = buildersFromProcs([
+      { pid: 200, ppid: 100, cmdline: `curl ${url}` },
+      { pid: 100, ppid: 1, cmdline: `bash -c x ; ${url}` },
+      { pid: 300, ppid: 1, cmdline: 'node other' },
+    ])
+    expect(m.get(id)).toBe(100)
+    expect(m.size).toBe(1)
+  })
 })
