@@ -265,7 +265,7 @@ async function buildSeed(course, seed, inventory, opts = {}) {
       // appends the seed as a USE row, so its key would differ and it would make a second, slower call inside the request.
     }
     if (opts.dryRun) { step.outcome = 'ok'; return { seed_number: seed.seed_number, status: 'dry-run', attempts: attempt + 1, keys, hits, trail, legos: body.legos } }
-    const r = await api('POST', `/seed/complete?replace=1`, body)
+    const r = await api('POST', `/seed/complete?replace=1&attempt=${attempt}`, body)
     if (r.status < 300) { step.outcome = 'ok'; return { seed_number: seed.seed_number, status: 'built', attempts: attempt + 1, keys, hits, trail, legos: body.legos } }
     errors = errorsOf(r.json)
     if (!errors.length) errors = [`HTTP ${r.status}: ${JSON.stringify(r.json).slice(0, 400)}`]

@@ -1469,13 +1469,21 @@ module.exports = function seedCompleteRoutes(ctx) {
         if (!ctx.buildGateStrikes) ctx.buildGateStrikes = new Map();
         if (!ctx.buildEscalationStats) ctx.buildEscalationStats = { attempts: 0, successes: 0, failures: 0 };
 
+        // A caller that owns its retries (the course pipeline: ?attempt=N, 0-based) gets strikes from its own attempt
+        // number and no server-side escalation — link 5 (2026-12-08): the process-wide strike map outlived a build, so the
+        // rebuild's first attempt became "strike 3", escalated to an uncached Opus call and answered differently from run 1.
+        const clientAttempt = /^\d+$/.test(String(req.query.attempt ?? '')) ? Number(req.query.attempt) : null;
         for (const f of buildGateFailures) {
           const strikeKey = `${course_code}:${f.legoId}`;
-          f.strikes = (ctx.buildGateStrikes.get(strikeKey) || 0) + 1;
-          ctx.buildGateStrikes.set(strikeKey, f.strikes);
+          if (clientAttempt !== null) {
+            f.strikes = clientAttempt + 1;
+          } else {
+            f.strikes = (ctx.buildGateStrikes.get(strikeKey) || 0) + 1;
+            ctx.buildGateStrikes.set(strikeKey, f.strikes);
+          }
           let escalated = false;
 
-          if (f.strikes >= 3) {
+          if (f.strikes >= 3 && clientAttempt === null) {
             ctx.buildEscalationStats.attempts++;
             console.log(`⚡ ${f.legoId}: BUILD gate strike ${f.strikes} — escalating generation to Opus`);
             try {
