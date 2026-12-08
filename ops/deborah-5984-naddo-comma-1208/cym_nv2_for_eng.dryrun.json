@@ -1,0 +1,374 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "788c873c-a417-4b4d-ae07-d5d10ee1fc83"
+    },
+    "before": {
+     "id": "788c873c-a417-4b4d-ae07-d5d10ee1fc83",
+     "course_code": "cym_nv2_for_eng",
+     "text": "no thanks I didn’t want anything else",
+     "text_normalized": "no thanks i didn’t want anything else",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/59E6A4E2-C408-48A0-85D7-F540FF0B4CF1.mp3",
+     "duration_ms": 3118,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T02:03:24.136Z",
+     "lego_id": null,
+     "text_stripped": "no thanks i didn’t want anything else",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.352,
+       0.8,
+       0.992,
+       1.376,
+       1.952,
+       2.592,
+       3.04
+      ],
+      "words": [
+       "no",
+       "thanks",
+       "I",
+       "didn’t",
+       "want",
+       "anything",
+       "else"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.882,
+       1.056,
+       1.376,
+       2.055,
+       2.592
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "788c873c-a417-4b4d-ae07-d5d10ee1fc83",
+     "course_code": "cym_nv2_for_eng",
+     "text": "no, thanks I didn’t want anything else",
+     "text_normalized": "no, thanks i didn’t want anything else",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/59E6A4E2-C408-48A0-85D7-F540FF0B4CF1.mp3",
+     "duration_ms": 3118,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T02:03:24.136Z",
+     "lego_id": null,
+     "text_stripped": "no thanks i didn’t want anything else",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.352,
+       0.8,
+       0.992,
+       1.376,
+       1.952,
+       2.592,
+       3.04
+      ],
+      "words": [
+       "no",
+       "thanks",
+       "I",
+       "didn’t",
+       "want",
+       "anything",
+       "else"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.882,
+       1.056,
+       1.376,
+       2.055,
+       2.592
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "c1a2f1e9-2658-4337-b8c8-f7c3f8604910"
+    },
+    "before": {
+     "id": "c1a2f1e9-2658-4337-b8c8-f7c3f8604910",
+     "course_code": "cym_nv2_for_eng",
+     "text": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "text_normalized": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/7735A8D0-F3DB-4BBB-9F04-E7A6A568E67F.mp3",
+     "duration_ms": 4135,
+     "file_size_bytes": null,
+     "created_at": "2026-12-05T14:48:12.788Z",
+     "lego_id": null,
+     "text_stripped": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "c1a2f1e9-2658-4337-b8c8-f7c3f8604910",
+     "course_code": "cym_nv2_for_eng",
+     "text": "naddo, diolch do’n i ddim isio unrhyw beth arall",
+     "text_normalized": "naddo, diolch do’n i ddim isio unrhyw beth arall",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/7735A8D0-F3DB-4BBB-9F04-E7A6A568E67F.mp3",
+     "duration_ms": 4135,
+     "file_size_bytes": null,
+     "created_at": "2026-12-05T14:48:12.788Z",
+     "lego_id": null,
+     "text_stripped": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "5cba9426-54e2-456b-8ba8-aad9a67e3897"
+    },
+    "before": {
+     "id": "5cba9426-54e2-456b-8ba8-aad9a67e3897",
+     "course_code": "cym_nv2_for_eng",
+     "text": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "text_normalized": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/0217EFEC-C249-41A4-AE69-C111BD4F2348.mp3",
+     "duration_ms": 3620,
+     "file_size_bytes": null,
+     "created_at": "2026-10-28T13:29:16.716Z",
+     "lego_id": null,
+     "text_stripped": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "5cba9426-54e2-456b-8ba8-aad9a67e3897",
+     "course_code": "cym_nv2_for_eng",
+     "text": "naddo, diolch do’n i ddim isio unrhyw beth arall",
+     "text_normalized": "naddo, diolch do’n i ddim isio unrhyw beth arall",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/0217EFEC-C249-41A4-AE69-C111BD4F2348.mp3",
+     "duration_ms": 3620,
+     "file_size_bytes": null,
+     "created_at": "2026-10-28T13:29:16.716Z",
+     "lego_id": null,
+     "text_stripped": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1362L01U08"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1362L01U08",
+     "seed_number": 1362,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "no thanks I didn’t want anything else",
+     "target_text": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "known_audio_id": "788c873c-a417-4b4d-ae07-d5d10ee1fc83",
+     "target1_audio_id": "c1a2f1e9-2658-4337-b8c8-f7c3f8604910",
+     "target2_audio_id": "5cba9426-54e2-456b-8ba8-aad9a67e3897",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1362L01U08",
+     "seed_number": 1362,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "no, thanks I didn’t want anything else",
+     "target_text": "naddo, diolch do’n i ddim isio unrhyw beth arall",
+     "known_audio_id": "788c873c-a417-4b4d-ae07-d5d10ee1fc83",
+     "target1_audio_id": "c1a2f1e9-2658-4337-b8c8-f7c3f8604910",
+     "target2_audio_id": "5cba9426-54e2-456b-8ba8-aad9a67e3897",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1362L01U08",
+    "set": {
+     "known_text": "no thanks I didn’t want anything else",
+     "target_text": "naddo diolch do’n i ddim isio unrhyw beth arall",
+     "decomposition": [
+      {
+       "known": "no",
+       "legoId": "S1362L01",
+       "target": "naddo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " diolch",
+       "isGhost": true
+      },
+      {
+       "known": "I didn’t want",
+       "legoId": "S0059L01",
+       "target": " do’n i ddim isio",
+       "isGhost": false
+      },
+      {
+       "known": "anything else",
+       "legoId": "S1360L01",
+       "target": " unrhyw beth arall",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "5cba9426-54e2-456b-8ba8-aad9a67e3897",
+    "set": {
+     "text": "naddo diolch do’n i ddim isio unrhyw beth arall"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "c1a2f1e9-2658-4337-b8c8-f7c3f8604910",
+    "set": {
+     "text": "naddo diolch do’n i ddim isio unrhyw beth arall"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "788c873c-a417-4b4d-ae07-d5d10ee1fc83",
+    "set": {
+     "text": "no thanks I didn’t want anything else"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
