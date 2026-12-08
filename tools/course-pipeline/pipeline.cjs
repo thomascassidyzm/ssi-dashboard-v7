@@ -8,7 +8,7 @@
  *   node tools/course-pipeline/pipeline.cjs fingerprint <course> [--seeds a-b]
  *   node tools/course-pipeline/pipeline.cjs profile <course>|--active [--install-contract] [--refresh]   known + pair L1 profiles (link 3)
  *   node tools/course-pipeline/pipeline.cjs sequence <course> [--load] [--refresh]   known-language path + pair order (link 3)
- *   node tools/course-pipeline/pipeline.cjs shadow <base> --code <base>_vN --list <slug>   a seedless shadow course (link 5)
+ *   node tools/course-pipeline/pipeline.cjs shadow <base> --code <target>_vN_for_<known> --list <slug>   a seedless shadow course (link 5)
  *   node tools/course-pipeline/pipeline.cjs report <course> [<course> …]      measures from the recorded build runs (link 5)
  *
  * Build is content-addressed: every model call is a stage-cache key, every write a replace-mode upsert on Popty's
@@ -270,7 +270,9 @@ async function sequence(course) {
  */
 async function shadow(base) {
   const code = flag('--code'), slug = flag('--list')
-  if (typeof code !== 'string' || !new RegExp(`^${base}_v\\d+$`).test(code)) throw new Error(`--code must be ${base}_vN`)
+  const [bt, bk] = base.split('_for_')
+  // The DB code format (chk_course_code_format) puts a variant before _for_: eng_for_zho → eng_v5_for_zho.
+  if (typeof code !== 'string' || !new RegExp(`^${bt}_v\\d+_for_${bk}$`).test(code)) throw new Error(`--code must be ${bt}_vN_for_${bk}`)
   if (typeof slug !== 'string') throw new Error('--list <canonical list slug> required')
   if (PROTECTED.includes(base)) throw new Error(`${base} is protected: this pipeline never writes it`)
   const list = await get(`/canonical-lists/${slug}`)
@@ -283,7 +285,7 @@ async function shadow(base) {
     const [target, known] = base.split('_for_')
     const r = await fetch(`${POPTY}/courses/create`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-agent-id': 'course-pipeline' },
       body: JSON.stringify({ courseCode: code, knownLanguage: known, targetLanguage: target.split('_')[0], seedCount: list.count,
-        displayName: `${baseRow.display_name || base} (shadow ${code.split('_').pop()})` }) })
+        displayName: `${baseRow.display_name || base} (shadow ${code.match(/_(v\d+)_for_/)[1]})` }) })
     const j = await r.json()
     if (!r.ok) throw new Error(`create ${code}: ${r.status} ${JSON.stringify(j).slice(0, 300)}`)
     console.log(`created ${code}: ${j.displayName}`)

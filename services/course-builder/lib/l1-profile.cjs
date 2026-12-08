@@ -136,7 +136,7 @@ function cleanPair(course, raw, kp) {
     pragmatic_map, understanding_hazards: hz(raw.understanding_hazards), pronunciation_hazards: hz(raw.pronunciation_hazards), cliffs }
 }
 
-const baseCourse = (course) => String(course).replace(/_v\d+$/, '')
+const baseCourse = (course) => String(course).replace(/_v\d+(?=_for_)|_v\d+$/, '')
 const pairFile = (course) => path.join(PROFILE_DIR, `${baseCourse(course)}.json`)
 const knownFile = (known) => path.join(KNOWN_DIR, `${known}.json`)
 const readJson = (f) => (fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null)

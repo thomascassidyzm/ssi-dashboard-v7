@@ -9,7 +9,7 @@ const { isChinese, checkLegoSyllables } = require(R + '/services/course-builder/
 
 function run(D, { patterns } = {}) {
   const course = D.course
-  const [tgt, known] = course.replace(/_v\d+$/, '').split('_for_'), tlang = tgt.split('_')[0]
+  const [tgt, known] = course.replace(/_v\d+(?=_for_)|_v\d+$/, '').split('_for_'), tlang = tgt.split('_')[0]
   const spaceless = isChinese(course)                       // zho / jpn targets: token detectors EXCLUDED, never "clean"
   const knownSpaceless = ['zho', 'jpn'].includes(known)
   const zk = (t) => normalizeForZUT(String(t || ''), spaceless && false)

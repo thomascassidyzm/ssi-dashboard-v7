@@ -95,17 +95,18 @@ const CHARS_PER_SYLLABLE = {
 /**
  * Extract target language code from course_code (e.g., "fra_for_eng" → "fra")
  */
+// A "_vN" variant marks a versioned/shadow rebuild (eng_v5_for_zho; the DB code format puts it before _for_, the
+// legacy trailing form is still read): its own DB partition, the base pair's languages, profile and contract.
+const baseCourseCode = (c) => String(c || '').replace(/_v\d+(?=_for_)|_v\d+$/, '');
+
 function getTargetLang(courseCode) {
-  const match = courseCode.match(/^([a-z]{3})(?:_[a-z]{1,5})?_for_/);
+  const match = baseCourseCode(courseCode).match(/^([a-z]{3})(?:_[a-z]{1,5})?_for_/);
   return match ? match[1] : 'DEFAULT';
 }
 
 /**
  * Extract known language code from course_code (e.g., "fra_for_eng" → "eng")
  */
-// A trailing "_vN" marks a versioned/shadow rebuild (eng_for_zho_v5): its own DB partition, the base pair's languages.
-const baseCourseCode = (c) => String(c || '').replace(/_v\d+$/, '');
-
 function getKnownLang(courseCode) {
   const parts = baseCourseCode(courseCode).split('_for_');
   return parts[1] || 'eng';
@@ -117,7 +118,7 @@ function getKnownLang(courseCode) {
  * Falls back to DIALECT_NAMES for regional variants (por_br, cym_n, etc.).
  */
 function getLanguageName(courseCode) {
-  const [targetPart] = courseCode.split('_for_');
+  const [targetPart] = baseCourseCode(courseCode).split('_for_');
   // Check dialect variants first (por_br → "Brazilian Portuguese")
   if (DIALECT_NAMES[targetPart]) return DIALECT_NAMES[targetPart];
   // Use the CSV-backed service for standard codes

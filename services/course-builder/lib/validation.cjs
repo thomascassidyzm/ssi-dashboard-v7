@@ -1167,7 +1167,7 @@ function loadPairContract(courseCode) {
   let contract = null;
   // Strip a trailing "_vN" so a versioned course (e.g. zho_for_eng_v2) inherits the base
   // pair's contract. The full course_code stays the DB partition key elsewhere.
-  const contractCode = courseCode.replace(/_v\d+$/, '');
+  const contractCode = courseCode.replace(/_v\d+(?=_for_)|_v\d+$/, '');
   try { contract = require(`../../../docs/pair-contracts/${contractCode}.contract.cjs`); } catch (_) { contract = null; }
   // Known-LANGUAGE brief fallback (2026-08-18). The 2026-06 briefs describe a known LANGUAGE but
   // were filed under one course code, so kor_for_hin / zho_for_hin / kor_for_tam / zho_for_tam were
@@ -1245,7 +1245,7 @@ const REQUIRED_COMMA_CLAUSE_OPENERS = {
 
 /** Is the text after the final comma a clause this target language requires a comma before? Pure. */
 function isRequiredCommaClause(target, courseCode) {
-  const lang = String(courseCode || '').split('_for_')[0];
+  const lang = String(courseCode || '').replace(/_v\d+(?=_for_)|_v\d+$/, '').split('_for_')[0];
   const rule = REQUIRED_COMMA_CLAUSE_OPENERS[lang];
   if (!rule) return false;
   const tail = String(target || '').trim().replace(/^.*,/, '').trim().toLowerCase().replace(/[.!?¿¡…]+$/u, '');

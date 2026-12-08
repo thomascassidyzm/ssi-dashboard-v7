@@ -293,7 +293,7 @@ async function analyzePatternRecency(ctx, courseCode, windowSize) {
 // partition (the FULL course_code stays the partition key everywhere) while inheriting the
 // base pair's language config + pair-contract. Strip the suffix ONLY for language derivation
 // and contract lookup — NEVER for DB keys.
-const baseCourseCode = (c) => (c || '').replace(/_v\d+$/, '');
+const baseCourseCode = (c) => (c || '').replace(/_v\d+(?=_for_)|_v\d+$/, '');
 
 // `req` is optional so the skeleton is stamped with the submit that caused it.
 async function initializeCourseSeeds(ctx, courseCode, req = null) {
