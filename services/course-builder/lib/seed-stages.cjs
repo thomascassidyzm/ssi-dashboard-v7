@@ -15,7 +15,10 @@
  *
  * Hook slots, filled by later chain links and no-ops until then:
  *   hooks.profile(course)               → L1 profile / pair-contract text appended to the decompose prompt (link 3)
- *   hooks.jury(course, seed, body)      → { ok, errors[] } before submit; errors feed the retry like a 400 (link 4)
+ *   hooks.jury(course, seed, body)      → { ok, errors[], seedFaults[] } before submit (link 4: lib/ease-jury.cjs);
+ *                                         errors feed the decompose retry like a 400; seedFaults (the seed sentence
+ *                                         itself is wrong) stop the seed as 'seed_fault' — only the stage that wrote
+ *                                         the sentence can repair it (translateSeed opts.repair). Never a row patch.
  * Each hook's version string joins the cache key (hooks.version), so a new profile or jury is a new key.
  */
 const stageCache = require('../../shared/stage-cache.cjs')
@@ -49,7 +52,7 @@ function parseJson(text) {
 }
 
 // ── translate ───────────────────────────────────────────────────────────────────────────────────────────────
-function translatePrompt(course, english, side) {
+function translatePrompt(course, english, side, repair) {
   const s = sides(course)
   const lang = side === 'known' ? s.knownName : s.targetName
   return [
@@ -59,23 +62,51 @@ function translatePrompt(course, english, side) {
     `Answer with the ${lang} sentence only.`,
     '',
     english,
+    ...(repair ? ['', `A grammar jury refused the earlier ${lang} sentence "${repair.previous}":`, ...repair.errors, 'Write a correct sentence that fixes every point.'] : []),
   ].join('\n')
+}
+
+/**
+ * Canonical seeds and authored known-path originals carry a `{target}` placeholder ("I'm learning {target}",
+ * "我在学{target}"). Fill it with the target language's name in the sentence's own language: English directly,
+ * any other language through one cached call (the name and any grammar around it, e.g. an article).
+ */
+async function fillTarget(course, text, lang, opts = {}) {
+  if (!text || !String(text).includes('{target}')) return text
+  const s = sides(course)
+  if (lang === 'eng') return String(text).split('{target}').join(s.targetName)
+  const prompt = [
+    `In this ${langName(lang)} sentence, replace {target} with the name of the ${s.targetName} language in ${langName(lang)},`,
+    'adjusting only what grammar around it needs (article, case). Zero grammar errors. Answer with the sentence only.',
+    '', text,
+  ].join('\n')
+  const { text: out } = await stageCache.cachedCall({
+    stage: 'fill-target', stageVersion: 1, promptVersion: 'f1', model: opts.model || 'opus',
+    input: { course, lang, text }, prompt, chatOpts: { timeout: 120000 },
+  }, { chat: opts.chat })
+  return out.trim().split('\n')[0].trim()
 }
 
 async function translateSeed(course, seed, english, opts = {}) {
   const { known, target } = sides(course)
+  english = await fillTarget(course, english, 'eng', opts)
+  if (opts.knownText) opts = { ...opts, knownText: await fillTarget(course, opts.knownText, known, opts) }
   const missing = []
-  if (!seed.known_text) missing.push(['known', known])
-  if (!seed.target_text) missing.push(['target', target])
+  // opts.repair = { side, errors[] }: the ease jury refused this side of the seed — re-run the translate stage for it
+  // with the faults in the prompt (a new cache key). Upstream repair; the row is never patched downstream.
+  const repair = opts.repair && opts.repair.side
+  if (!seed.known_text || repair === 'known') missing.push(['known', known])
+  if (!seed.target_text || repair === 'target') missing.push(['target', target])
   const out = {}
   for (const [side, lang] of missing) {
     if (lang === 'eng') { out[`${side}_text`] = english; continue }
     // A seed authored in the known language (seed-sequence known path) keeps the learner's own sentence.
-    if (side === 'known' && opts.knownText) { out.known_text = opts.knownText; continue }
-    const prompt = translatePrompt(course, english, side)
+    if (side === 'known' && opts.knownText && repair !== 'known') { out.known_text = opts.knownText; continue }
+    const fix = repair === side ? { previous: seed[`${side}_text`], errors: opts.repair.errors || [] } : null
+    const prompt = translatePrompt(course, english, side, fix)
     const { text } = await stageCache.cachedCall({
       stage: 'translate', stageVersion: STAGE_VERSION.translate, promptVersion: PROMPT_VERSION.translate,
-      model: opts.model || 'opus', input: { course, seed_number: seed.seed_number, side, english }, prompt,
+      model: opts.model || 'opus', input: { course, seed_number: seed.seed_number, side, english, ...(fix ? { repair: fix } : {}) }, prompt,
       chatOpts: { timeout: 180000 },
     }, { chat: opts.chat, refresh: opts.refresh })
     out[`${side}_text`] = text.trim().split('\n')[0].trim()
@@ -198,7 +229,14 @@ async function buildSeed(course, seed, inventory, opts = {}) {
     body = { course_code: course, seed_number: seed.seed_number, known_text: seed.known_text, target_text: seed.target_text, legos: body.legos || [], replace: true }
     if (hooks.jury) {
       const verdict = await hooks.jury(course, seed, body)
-      if (verdict && !verdict.ok) { errors = verdict.errors || ['jury refused']; continue }
+      if (verdict && verdict.seedFaults && verdict.seedFaults.length) {
+        // The seed sentence itself is wrong: a decompose retry cannot fix it. Hand it back to the stage that wrote it.
+        return { seed_number: seed.seed_number, status: 'seed_fault', attempts: attempt + 1, keys, hits, seedFaults: verdict.seedFaults,
+          errors: verdict.seedFaults.map((f) => `${f.id} ${f.family} (${f.side}): ${f.why}`) }
+      }
+      if (verdict && !verdict.ok) { errors = verdict.errors && verdict.errors.length ? verdict.errors : ['jury refused']; continue }
+      // Passed. The write gate's jury slot is NOT asked again (body.jury stays off): the route normalises the rows and
+      // appends the seed as a USE row, so its key would differ and it would make a second, slower call inside the request.
     }
     if (opts.dryRun) return { seed_number: seed.seed_number, status: 'dry-run', attempts: attempt + 1, keys, hits, legos: body.legos }
     const r = await api('POST', `/seed/complete?replace=1`, body)
@@ -211,4 +249,4 @@ async function buildSeed(course, seed, inventory, opts = {}) {
 }
 
 module.exports = { STAGE_VERSION, PROMPT_VERSION, api, translateSeed, buildSeed, decomposeKey, relevantInventory, tokens,
-  decomposePrompt, translatePrompt, parseJson, sides }
+  decomposePrompt, translatePrompt, parseJson, sides, fillTarget }

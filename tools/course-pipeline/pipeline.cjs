@@ -21,6 +21,7 @@ const stageCache = require('../../services/shared/stage-cache.cjs')
 const S = require('../../services/course-builder/lib/seed-stages.cjs')
 const P = require('../../services/course-builder/lib/l1-profile.cjs')
 const Q = require('../../services/course-builder/lib/seed-sequence.cjs')
+const J = require('../../services/course-builder/lib/ease-jury.cjs')
 const { evidencePath } = require('../lib/evidence-path.cjs')
 const POPTY = process.env.POPTY_URL || 'http://localhost:3470/api'
 
@@ -44,9 +45,13 @@ async function inventoryBefore(course, seeds, n) {
   return inv
 }
 
+/** Stage hooks for a course: its L1 profile (link 3) + the ease jury (link 4). Both versions join the decompose key. */
+const hooksFor = (course) => J.withJury(P.hooksFor(course))
+
 async function build(course) {
+  if (PROTECTED.includes(course)) throw new Error(`${course} is protected: this pipeline never writes it`)
   const [a, b] = range(flag('--seeds')) || [1, 30]
-  const opts = { dryRun: !!flag('--dry-run'), refresh: !!flag('--refresh'), model: flag('--model') || 'opus', hooks: P.hooksFor(course) }
+  const opts = { dryRun: !!flag('--dry-run'), refresh: !!flag('--refresh'), model: flag('--model') || 'opus', hooks: hooksFor(course) }
   const canon = await canonicalSeeds(course)
   let seeds = (await courseSeeds(course)).filter((s) => s.seed_number <= b)
   const inv = await inventoryBefore(course, seeds, a)
@@ -56,9 +61,28 @@ async function build(course) {
   for (const s0 of seeds.filter((s) => s.seed_number >= a)) {
     const english = canon.get(s0.seed_number)
     // A known-path seed keeps the learner's own sentence as its known side (it was authored in the known language).
-    const tr = await S.translateSeed(course, s0, english, { ...opts, knownText: Q.knownOriginal(S.sides(course).known, english) })
-    const seed = tr.seed
-    const r = await S.buildSeed(course, seed, inv, opts)
+    const knownText = Q.knownOriginal(S.sides(course).known, english)
+    const tr = await S.translateSeed(course, s0, english, { ...opts, knownText })
+    let seed = tr.seed
+    let r = await S.buildSeed(course, seed, inv, opts)
+    // Ease jury refused the seed sentence itself: repair UPSTREAM by re-running the translate stage for the side it
+    // wrote, with the faults in its prompt (new key). Canonical English and the authored known-path original are not
+    // this stage's to rewrite — the build stops and names them.
+    if (r.status === 'seed_fault') {
+      const { known, target } = S.sides(course)
+      const sideLang = { known, target }
+      const faultSides = [...new Set(r.seedFaults.flatMap((f) => f.side === 'both' ? ['known', 'target'] : [f.side]))]
+      const fixable = faultSides.every((side) => sideLang[side] !== 'eng' && !(side === 'known' && knownText))
+      if (fixable) {
+        for (const side of faultSides) {
+          const errs = r.seedFaults.filter((f) => f.side === side || f.side === 'both').map((f) => f.why)
+          seed = (await S.translateSeed(course, seed, english, { ...opts, repair: { side, errors: errs } })).seed
+        }
+        r = await S.buildSeed(course, seed, inv, opts)
+      } else {
+        r.errors = [`seed sentence refused by the ease jury on a side this build did not write (${faultSides.join('+')}: canonical English or the authored known path) — repair it there`, ...r.errors]
+      }
+    }
     out.push(r)
     console.log(`S${String(seed.seed_number).padStart(4, '0')} ${r.status} attempts=${r.attempts || '-'} cache-hits=${r.hits}/${r.keys.length}${r.errors ? ' :: ' + r.errors.slice(0, 3).join(' | ') : ''}`)
     if (r.status === 'built') {
@@ -92,7 +116,7 @@ async function stale(course) {
         const why = []
         if (rec.canonical !== stageCache.sha(String(canon.get(s.seed_number) || ''))) why.push('canonical seed edited')
         if (rec.known !== s.known_text || rec.target !== s.target_text) why.push('course seed text changed')
-        if (!why.length && rec.decomposeKey !== await S.decomposeKey(c, s, inv, { hooks: P.hooksFor(c) })) why.push('an earlier LEGO it uses changed (or a stage/prompt/model version)')
+        if (!why.length && rec.decomposeKey !== await S.decomposeKey(c, s, inv, { hooks: hooksFor(c) })) why.push('an earlier LEGO it uses changed (or a stage/prompt/model version)')
         if (why.length) rows.push(`  S${String(s.seed_number).padStart(4, '0')}: ${why.join('; ')}`)
       }
       inv.push(...await legosOf(c, s.seed_number))

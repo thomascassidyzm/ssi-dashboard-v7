@@ -73,7 +73,7 @@ const RULES = [
   { id: 'bare_feature_debut', from: 'registry', scope: 'row', severity: 'block', write: 'registry', canon: 'construction-features never debut alone' },
   { id: 'filler_template', from: 'registry', scope: 'row', severity: 'block', write: 'registry', canon: 'clunkiness tier 3' },
   { id: 'en_grammar', from: 'registry', scope: 'row', severity: 'block', write: 'registry', canon: "Tom's grammar bar (deterministic part)" },
-  // ── JURY slot: empty until link 4 registers a judge (registerJury). Never blocks while empty. ──
+  // ── JURY slot: filled by lib/ease-jury.cjs (link 4). Runs at write only when the submission sends jury:true. ──
   { id: 'jury_grammar', from: 'jury', scope: 'row', severity: 'block', write: 'registry (jury)', canon: "Tom's grammar bar: no grammar errors in either language" },
   { id: 'jury_understood', from: 'jury', scope: 'row', severity: 'block', write: 'registry (jury)', canon: "Tom's grammar bar: must be understandable" },
 ]
@@ -154,5 +154,8 @@ function coverage() {
   const juryEmpty = RULES.filter((r) => r.from === 'jury' && !JURY.has(r.id)).map((r) => r.id)
   return { families: RULES.length, missingWrite, juryEmpty, one_list: missingWrite.length === 0 }
 }
+
+// Link 4: the ease jury carries Tom's grammar bar (lib/ease-jury.cjs) — one cached model verdict per seed.
+require('./ease-jury.cjs').register(registerJury)
 
 module.exports = { RULES, families, coverage, ruleFor, runCourse, runSeed, seedDump, registerJury, lawFloor: REG.lawFloor }

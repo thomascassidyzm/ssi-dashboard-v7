@@ -79,3 +79,14 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
   Link 5's shadow course assigns one (GET /canonical-lists/:slug; POST /canonical-lists/:slug/assign on a seedless course).
 - Gaps for link 4/5: phrase-pool-first (r-2026-10-12, #67·P) not wired; authored known originals keep the `{target}`
   placeholder — the build must fill it with the target's name in the known language.
+
+## Link 4 (ease jury + empty human gates)
+- Jury: services/course-builder/lib/ease-jury.cjs — judge(D) one cached call per seed (stage `jury`, ease-jury:1j1);
+  registered into rule-registry (coverage().juryEmpty = []); hook via `J.withJury(P.hooksFor(course))` in
+  tools/course-pipeline/pipeline.cjs (build + stale).
+- Write gate: POST /api/seed/complete body `jury:true` runs the registered jury (opt-in; pipeline does not send it).
+- buildSeed statuses: built | dry-run | failed | seed_fault (seed sentence wrong → translate re-run with faults, once).
+- lib/pipeline.cjs: DEFAULT_HUMAN_GATES = [], per-course `quality_rules.human_gates` override, gate_mode 'jury'.
+- seed-stages.fillTarget fills `{target}` in canonical English and authored known originals.
+- Gap for link 5: phrase-pool-first not wired (no cross-course pool read route).
+- First real jury verdicts will come from link 5's shadow build (no model calls made in link 4).

@@ -1826,7 +1826,7 @@ module.exports = function seedCompleteRoutes(ctx) {
       // is 'registry' run over this seed: blocks refuse the seed with the rows named, warns ride along.
       if (!SKIP_VALIDATION) {
         const dupIdx = new Set(legos.filter(l => duplicateLegos.some(d => d.lego_id === `${seedId}L${String(l.idx).padStart(2, '0')}`)).map(l => l.idx));
-        const reg = await ruleRegistry.runSeed(ruleRegistry.seedDump(course_code, seed_number, known_text, target_text, legos, dupIdx), { course_code, seed_number });
+        const reg = await ruleRegistry.runSeed(ruleRegistry.seedDump(course_code, seed_number, known_text, target_text, legos, dupIdx), { course_code, seed_number, jury: req.body && req.body.jury === true });
         for (const h of reg.block) {
           errors.push({ type: 'rule_registry', family: h.family, message: `${h.id || seedId}: ${h.family} (${ruleRegistry.ruleFor(h.family).canon})`, detail: h });
         }

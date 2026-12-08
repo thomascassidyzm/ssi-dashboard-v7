@@ -1,3 +1,29 @@
+## 2026-12-08 — Ease jury carries the grammar bar; no human gates; repair upstream only (popty-only chain link 4, plan d/45f826b6 steps 5–6)
+
+`services/course-builder/lib/ease-jury.cjs` fills both registry jury slots (jury_grammar, jury_understood) and is
+the stage runner's `hooks.jury`. `DEFAULT_HUMAN_GATES = []` in lib/pipeline.cjs. Forks taken:
+- ONE cached Opus call per seed (stage `jury`, version ease-jury:1j1, Claude CLI via stage-cache) judges every
+  learner-facing row: seed, LEGOs, BUILD, USE. Component rows are left out (known side exempt, target held by the
+  membership check). The bar in the prompt is Tom's 12-08 words: zero grammar errors both sides; formal/forced fine;
+  "understood", not "native"; fragments (LEGO/BUILD) judged as fragments; when unsure, not an error.
+- Upstream repair: row faults feed the decompose retry like a 400 (new key); a fault in the seed sentence stops the
+  seed as `seed_fault` and pipeline.cjs build re-runs translate for that side with the faults (new key), once.
+  Canonical English and the authored known-path original are not the translate stage's to rewrite: the build stops
+  and names them. Nothing patches a row downstream.
+- The jury version joins hooks.version, so a new jury (or profile) re-keys decompose: that is how a jury change
+  re-runs the stage that made the rows.
+- The pre-submit hook is the production enforcement. The route's registry slot runs only when a submission sends
+  `jury: true` (other callers unchanged); the pipeline does NOT send it, because the route normalises rows and
+  appends the seed as USE, so its key would differ and it would make a second slow call inside the request.
+- Human gates: none by default; a course can still list stages in `quality_rules.human_gates`. gate_mode reads
+  `jury`. Decompose is still never auto-triggered by the dashboard — it runs through `pipeline.cjs build`, which
+  only writes the course it is pointed at and refuses ita_for_eng / ara_eg_for_eng / fra_for_zho.
+- `{target}` placeholder (link-3 gap) fixed here because the jury would refuse every authored seed carrying it:
+  `fillTarget` fills it (English directly; any other language by one cached call) before translate.
+- Phrase-pool-first (r-2026-10-12, #67·P) NOT wired: the pool lives only in the live DB across 81 courses and no
+  Popty route reads it cross-course; wiring needs a read route + an English-side index (its own build). Carried to
+  link 5 as a named gap.
+
 ## 2026-12-08 — Link 3 reshaped to Tom's rulings: per-known profile, levels 0/1/2, authored path, coverage held (popty-only chain link 3, plan d/45f826b6)
 
 Landed 9dcff1616, b44cc52af, 31869eb67 (+ the eng_for_zho sequence commit). Pilot: eng_for_zho vs eng_for_ita first 30 share 1 sentence; both hold coverage. Forks taken:
