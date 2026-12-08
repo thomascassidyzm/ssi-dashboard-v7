@@ -344,7 +344,7 @@ async function getBuildStatus(ctx, courseCode) {
   let queued = null;
   if (!dbJob) {
     try {
-      const { queueOrder, maxConcurrentBuilds } = require('./build-lanes.cjs');
+      const { queueOrder, lastMaxBuilds: maxConcurrentBuilds } = require('./build-lanes.cjs');
       const { data } = await ctx.supabase
         .from('build_jobs')
         .select('*')

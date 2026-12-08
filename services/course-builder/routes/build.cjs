@@ -18,7 +18,7 @@ const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
 const { finalizeJob, isProcessAlive, ownsPid } = require('../lib/build-job-runtime.cjs');
 const { cancelScheduledResumes } = require('../lib/build-manager.cjs');
 const { alternativeAccount } = require('../../shared/claude-config.cjs');
-const { maxConcurrentBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
+const { currentMaxBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
 
 /**
  * Names the first seed-grid read that cannot be trusted (errored or no data
@@ -864,7 +864,7 @@ module.exports = function (ctx) {
         if (lanes.error) {
           return { status: 503, body: { ok: false, code: 'STATUS_UNKNOWN', error: `Could not check how many builds are running (${lanes.error.message}). Nothing was started.` } };
         }
-        const max = maxConcurrentBuilds();
+        const max = await currentMaxBuilds();
         queuedRow = lanes.queued.find((j) => j.course_code === courseCode) || null;
         const d = laneDecision({ courseCode, lanesHeld: lanes.held.length, queued: lanes.queued, max });
         if (!d.run) {
@@ -1019,7 +1019,8 @@ module.exports = function (ctx) {
     const lanes = await readLanes();
     if (lanes.error) return [];
     const results = [];
-    for (const j of toPromote({ lanesHeld: lanes.held.length, queued: lanes.queued, max: maxConcurrentBuilds() })) {
+    const max = await currentMaxBuilds();
+    for (const j of toPromote({ lanesHeld: lanes.held.length, queued: lanes.queued, max })) {
       const s = j.metadata?.queued_start || {};
       let r;
       try {

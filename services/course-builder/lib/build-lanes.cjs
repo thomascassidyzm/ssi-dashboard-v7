@@ -1,5 +1,5 @@
 /**
- * Build lanes — at most MAX_CONCURRENT_BUILDS course builds run at once, across every course (cs #110·AR).
+ * Build lanes — at most N course builds run at once (N follows the box load gate: 4 green, 2 amber), across every course (cs #110·AR).
  *
  * WHY. 8 Dec 2026 06:51Z the auto-resume tick restarted glg, hin, pol and hrv inside three seconds
  * (#694·AQ): every start path asked only "is THIS course already building?", never "how many builds are
@@ -22,15 +22,72 @@
  * build-team rows "running" since July and September (afr_for_eng, ita_for_cym, nan_for_eng) from before
  * process tracking; counting them would leave no lane free for ever.
  *
+ * THE LANE COUNT FOLLOWS THE LOAD GATE (cs #483, r-2026-10-14 "server limits must adapt to actual load").
+ * The box's one "can it take another heavy start?" gate is command-surface ops/box-room.cjs verdict() —
+ * the same gauge landings, regenerations and Zenjin builds are admitted by (memory/swap PSI, MemAvailable
+ * less the reserve, disk stall, CPU budget). Green → MAX_CONCURRENT_BUILDS_GREEN lanes (default 4);
+ * amber, or the gauge unreadable → MAX_CONCURRENT_BUILDS (default 2, the old fixed count). It governs
+ * STARTS only: going amber with 4 builds running kills nothing, it just queues the next start until the
+ * running ones finish below the amber count. The gauge runs in a child process (its CPU sample sleeps
+ * ~1.5 s and would block Popty's event loop) and is cached for BOX_GATE_TTL_MS.
+ *
  * The decisions are pure and tested in build-lanes.test.cjs; build.cjs applies them.
  */
 
-const DEFAULT_MAX_CONCURRENT_BUILDS = 2;
+const { execFile } = require('child_process');
+const os = require('os');
+const path = require('path');
 
+const DEFAULT_MAX_CONCURRENT_BUILDS = 2;
+const DEFAULT_MAX_CONCURRENT_BUILDS_GREEN = 4;
+const BOX_GATE_TTL_MS = 30 * 1000;
+
+const posInt = (v, d) => { const n = parseInt(v, 10); return Number.isInteger(n) && n > 0 ? n : d; };
+
+/** The amber (floor) lane count — the old fixed MAX_CONCURRENT_BUILDS. */
 function maxConcurrentBuilds(env = process.env) {
-  const n = parseInt(env.MAX_CONCURRENT_BUILDS, 10);
-  return Number.isInteger(n) && n > 0 ? n : DEFAULT_MAX_CONCURRENT_BUILDS;
+  return posInt(env.MAX_CONCURRENT_BUILDS, DEFAULT_MAX_CONCURRENT_BUILDS);
 }
+
+/** Lanes for a load-gate reading: green → the green count (never below the floor), else the floor. */
+function lanesFor(gate, env = process.env) {
+  const floor = maxConcurrentBuilds(env);
+  if (!gate || gate.green !== true) return floor;
+  return Math.max(floor, posInt(env.MAX_CONCURRENT_BUILDS_GREEN, DEFAULT_MAX_CONCURRENT_BUILDS_GREEN));
+}
+
+let _gate = null, _gateAt = 0, _gateInflight = null;
+
+/** Read the box's load gate (cached). Never throws; unreadable → { green: false }. */
+function readBoxGate({ now = Date.now(), env = process.env } = {}) {
+  if (_gate && now - _gateAt < BOX_GATE_TTL_MS) return Promise.resolve(_gate);
+  if (_gateInflight) return _gateInflight;
+  const boxRoom = env.CS_BOX_ROOM_PATH || path.join(env.CS_SURFACE_DIR || path.join(os.homedir(), 'command-surface'), 'ops', 'box-room.cjs');
+  const code = `const v=require(${JSON.stringify(boxRoom)}).verdict({memGiB:2.5,cpu:3});process.stdout.write(JSON.stringify(v))`;
+  _gateInflight = new Promise((resolve) => {
+    execFile(process.execPath, ['-e', code], { timeout: 15000 }, (err, stdout) => {
+      let g;
+      try { const v = JSON.parse(stdout); g = { green: v.ok === true, why: v.why || '' }; }
+      catch { g = { green: false, why: `load gate unreadable (${err ? err.message.split('\n')[0] : 'no answer'})` }; }
+      g.at = new Date().toISOString();
+      _gate = g; _gateAt = Date.now(); _gateInflight = null;
+      resolve(g);
+    });
+  });
+  return _gateInflight;
+}
+
+/** Live lane count: follows the load gate. */
+async function currentMaxBuilds(env = process.env) {
+  return lanesFor(await readBoxGate({ env }), env);
+}
+
+/** Last known lane count without waiting (status displays); floor until the gate has been read once. */
+function lastMaxBuilds(env = process.env) {
+  return lanesFor(_gate, env);
+}
+
+function lastBoxGate() { return _gate; }
 
 /**
  * Does this running/stalled row hold a lane? `isAlive(pid)` and `machine` come from the caller.
@@ -74,4 +131,4 @@ function describeQueued({ courseCode, position, lanesHeld, max }) {
   return `${courseCode} is queued (place ${position}): ${lanesHeld} of ${max} build lanes are in use. It starts by itself when a lane frees.`;
 }
 
-module.exports = { DEFAULT_MAX_CONCURRENT_BUILDS, maxConcurrentBuilds, holdsLane, queueOrder, laneDecision, toPromote, describeQueued };
+module.exports = { DEFAULT_MAX_CONCURRENT_BUILDS, DEFAULT_MAX_CONCURRENT_BUILDS_GREEN, maxConcurrentBuilds, lanesFor, readBoxGate, currentMaxBuilds, lastMaxBuilds, lastBoxGate, holdsLane, queueOrder, laneDecision, toPromote, describeQueued };

@@ -3,7 +3,7 @@
  * Run: npx vitest run services/course-builder/lib/build-lanes.test.cjs
  */
 import { describe, it, expect } from 'vitest'
-const { holdsLane, laneDecision, toPromote, maxConcurrentBuilds } = require('./build-lanes.cjs')
+const { holdsLane, laneDecision, toPromote, maxConcurrentBuilds, lanesFor } = require('./build-lanes.cjs')
 
 const q = (course_code, queued_at) => ({ course_code, status: 'pending', metadata: { queued_at } })
 
@@ -12,6 +12,16 @@ describe('build lanes', () => {
     expect(maxConcurrentBuilds({})).toBe(2)
     expect(maxConcurrentBuilds({ MAX_CONCURRENT_BUILDS: '3' })).toBe(3)
     expect(maxConcurrentBuilds({ MAX_CONCURRENT_BUILDS: 'x' })).toBe(2)
+  })
+
+  it('cs #483: lanes follow the load gate — 4 green, 2 amber or unread', () => {
+    expect(lanesFor({ green: true }, {})).toBe(4)
+    expect(lanesFor({ green: false }, {})).toBe(2)
+    expect(lanesFor(null, {})).toBe(2)
+    expect(lanesFor({ green: true }, { MAX_CONCURRENT_BUILDS_GREEN: '6' })).toBe(6)
+    expect(lanesFor({ green: true }, { MAX_CONCURRENT_BUILDS: '5' })).toBe(5)
+    // amber with 4 running: nothing promoted, nothing killed
+    expect(toPromote({ lanesHeld: 4, queued: [q('guj', '1')], max: lanesFor({ green: false }, {}) })).toEqual([])
   })
 
   it('the 8 Dec auto-resume burst: third and fourth starts queue', () => {
