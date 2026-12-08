@@ -71,7 +71,7 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-125ap 12-04 **Per-human-voice Resemble option and protected nightly Dan/Eleri raw rebuild** — deployed; Dan/Eleri on, 17,558-clip cohort, guarded 00:30 London batch and 07:00 counts; live smoke 1 rebuilt / 1 held.
 
-- [~] @codex-304 12-08 **Defer deploys during active booth uploads without starving course applies** — `cs/304-booth-drain-defer`; distinguish take requests from other in-flight work.
+- [!] @codex-304 12-08 **Defer deploys during active booth uploads without starving course applies** — `cs/304-booth-drain-defer`, fix `62e307864`, 11 tests pass; pushed for house landing, main merge/deployment not authorised by this commission.
 
 ## 🤔 Areas to think through   (open design — link the think-piece)
 
