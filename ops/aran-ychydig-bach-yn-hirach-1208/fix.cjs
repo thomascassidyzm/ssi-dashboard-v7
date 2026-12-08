@@ -137,7 +137,7 @@ function newTiles(dec, text, taught) {
   const allLegos = seeds.flatMap((s) => s.legos || []);
   const taughtAll = allLegos.filter((l) => /^\s*yn hirach\s*$/i.test(l.target_text || ''));
   const taught = taughtAll.find((l) => l.is_new) || taughtAll[0];
-  if (!taught) throw new Error("no taught LEGO 'yn hirach' found in North");
+  if (!taught) throw new Error(`no taught LEGO 'yn hirach' in North; LEGOs with hirach: ${JSON.stringify(allLegos.filter((l) => /hirach/i.test(l.target_text || '')).map((l) => [l.lego_id, l.target_text, l.known_text, l.is_new]))}`);
 
   const hits = scan(seeds);
   const rows = [], skipped = [], ops = [], before = {}, findings = [];
