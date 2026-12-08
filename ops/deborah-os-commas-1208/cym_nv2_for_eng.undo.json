@@ -1,0 +1,555 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "7ee5d00f-5882-476b-bc22-c85aa7dbf31a",
+  "actor": "deborah-watson-os-commas-1208",
+  "created_at": "2026-12-08T07:37:10.264Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-08T07-37-10-264Z-7ee5d00f-5882-476b-bc22-c85aa7dbf31a.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1562L01U04",
+      "set": {
+        "known_text": "if you want to get there safely it would be better to stop for a rest",
+        "target_text": "os ti isio cyrraedd yno’n ddiogel byddai’n well stopio am saib"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1525L02U05",
+      "set": {
+        "known_text": "if you’ve been able to find out why I’ll call you back tonight",
+        "target_text": "os byddi di wedi medru ffeindio allan pam bydda i’n galw chdi nôl heno"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1490L01U02",
+      "set": {
+        "known_text": "if we have to book then I will never be late",
+        "target_text": "os oes rhaid i ni archebu fydda i byth yn hwyr"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1489L01U05",
+      "set": {
+        "known_text": "if you don’t make my coffee I want my money back",
+        "target_text": "os na wnei di fy nghoffi dw i isio fy mhres yn ôl"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1489L01U03",
+      "set": {
+        "known_text": "if you don’t make food it would be better to go straight home",
+        "target_text": "os na wnei di fwyd byddai’n well mynd yn syth adre"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1405L01U06",
+      "set": {
+        "known_text": "if we have to book I’m going to call you tonight",
+        "target_text": "os oes rhaid i ni archebu dw i’n mynd i ffonio chdi heno"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1158L01U02",
+      "set": {
+        "known_text": "if you want let’s have a conversation on Saturday night",
+        "target_text": "os ti isio gadewch i ni gael sgwrs nos Sadwrn"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1136L02U06",
+      "set": {
+        "known_text": "if you want you can ask her what he said",
+        "target_text": "os ti isio gei di ofyn iddi hi be’ ddudodd o"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1136L02B04",
+      "set": {
+        "known_text": "if you want you can ask her",
+        "target_text": "os ti isio gei di ofyn iddi hi"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1133L01U04",
+      "set": {
+        "known_text": "if you get to know my brother that would be great",
+        "target_text": "os ti’n dod i nabod fy mrawd fyddai hynna’n wych"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1126L01U06",
+      "set": {
+        "known_text": "if I need to improve this work is useful",
+        "target_text": "os dw i angen gwella mae’r gwaith ’ma’n ddefnyddiol"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1111L03U05",
+      "set": {
+        "known_text": "if we’re trying to change our brain we must relax",
+        "target_text": "os dan ni’n trio newid ein hymennydd ni rhaid i ni ymlacio"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1106L01U02",
+      "set": {
+        "known_text": "if it’s not working we just need to change",
+        "target_text": "os dydy o ddim yn gweithio dan ni jesd angen newid"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1095L03U05",
+      "set": {
+        "known_text": "if I’m going to go home on the next bus I need to finish now",
+        "target_text": "os dw i’n mynd i fynd adre ar y bws nesa’ dw i angen gorffen rŵan"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1092L02U04",
+      "set": {
+        "known_text": "if I’m going to keep on I need to improve",
+        "target_text": "os dw i’n mynd i gario ymlaen dw i angen gwella"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1091L04U04",
+      "set": {
+        "known_text": "if you want to come back in time that would be great",
+        "target_text": "os ti isio dod yn ôl mewn pryd fyddai hynna’n wych"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1049L01B04",
+      "set": {
+        "known_text": "if you want it’s like this",
+        "target_text": "os ti isio mae o fel hyn"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1031L01U03",
+      "set": {
+        "known_text": "if you wanted to speak don’t wait",
+        "target_text": "os oeddat ti isio siarad paid ag aros"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "2e4f55ae-0431-4807-b552-256e641c2d27",
+      "set": {
+        "text": "if you want to get there safely it would be better to stop for a rest"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "09f9d3a4-032f-4f3e-aba3-ba6a123255cc",
+      "set": {
+        "text": "if you’ve been able to find out why I’ll call you back tonight"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "29014c36-a227-4229-b5bd-8bf227f31df2",
+      "set": {
+        "text": "os oes rhaid i ni archebu fydda i byth yn hwyr"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "b8723a50-2186-4e39-9ec2-9d3dfe49a4f8",
+      "set": {
+        "text": "os oes rhaid i ni archebu fydda i byth yn hwyr"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "e26c8938-05a2-45c7-8562-423025eaeaea",
+      "set": {
+        "text": "if we have to book then I will never be late"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "6003ddf0-ebac-409e-8731-0fbdaf1c589e",
+      "set": {
+        "text": "os na wnei di fy nghoffi dw i isio fy mhres yn ôl"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "d86d72f8-58a0-44de-a7f1-a20874523726",
+      "set": {
+        "text": "if you don’t make my coffee I want my money back"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1d155bb9-6d94-49a7-b09b-0d8ccff45a36",
+      "set": {
+        "text": "os na wnei di fwyd byddai’n well mynd yn syth adre"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "720ac775-91a2-43b6-9ef3-7183d64b7dee",
+      "set": {
+        "text": "os na wnei di fwyd byddai’n well mynd yn syth adre"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "954ecb6f-7ac7-4f3a-a333-0603a5c25185",
+      "set": {
+        "text": "if you don’t make food it would be better to go straight home"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "09e7e226-09d6-42f6-906c-054bceef1e80",
+      "set": {
+        "text": "os oes rhaid i ni archebu dw i’n mynd i ffonio chdi heno"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "f055edb4-477b-4a06-89f1-a89662b082cf",
+      "set": {
+        "text": "if we have to book I’m going to call you tonight"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "8ba9aad7-8fef-4bd4-8eed-f106166d72b1",
+      "set": {
+        "text": "os ti isio gadewch i ni gael sgwrs nos Sadwrn"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "15ed6aae-85c1-42e6-9802-e09cbfbc4692",
+      "set": {
+        "text": "os ti isio gadewch i ni gael sgwrs nos Sadwrn"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "9173c474-bdac-4da6-b638-517657b1748b",
+      "set": {
+        "text": "if you want let’s have a conversation on Saturday night"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "356c2d14-db87-4d51-affc-eefcb4c56d83",
+      "set": {
+        "text": "os ti isio gei di ofyn iddi hi be’ ddudodd o"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "852807e3-7a50-4cd2-a8a1-db69e168f42a",
+      "set": {
+        "text": "os ti isio gei di ofyn iddi hi be’ ddudodd o"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0852c712-82cf-401c-ab22-b9c1116f8baa",
+      "set": {
+        "text": "if you want you can ask her what he said"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0a99fcf7-99ac-4b3e-9f05-df2b557566d3",
+      "set": {
+        "text": "os ti isio gei di ofyn iddi hi"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "501e5167-38d9-470a-9ab1-505695a95c99",
+      "set": {
+        "text": "os ti isio gei di ofyn iddi hi"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "349eceef-39ed-4782-aaa1-7987ce0f78d6",
+      "set": {
+        "text": "if you want you can ask her"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "ed9a2c0c-2498-4e1d-a9b5-0f46463258ba",
+      "set": {
+        "text": "os ti’n dod i nabod fy mrawd fyddai hynna’n wych"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "da2fcfbb-84f4-4411-9d53-23e391bdd9f9",
+      "set": {
+        "text": "os ti’n dod i nabod fy mrawd fyddai hynna’n wych"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "863f9cdd-e818-4251-9a16-755b0d37fd54",
+      "set": {
+        "text": "if you get to know my brother that would be great"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "ce49dcf0-570f-4cba-a786-1491a1abb012",
+      "set": {
+        "text": "os dw i angen gwella mae’r gwaith ’ma’n ddefnyddiol"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1a83cce3-433f-4e1a-af7c-0da56d7ec764",
+      "set": {
+        "text": "os dw i angen gwella mae’r gwaith ’ma’n ddefnyddiol"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "70e0288a-e0ea-49f9-a8f4-248c76780b3b",
+      "set": {
+        "text": "if I need to improve this work is useful"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "84705b00-de22-4397-b9c6-d7b673e581fa",
+      "set": {
+        "text": "os dan ni’n trio newid ein hymennydd ni rhaid i ni ymlacio"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "296c64de-1f71-4619-8db8-64481077646f",
+      "set": {
+        "text": "os dan ni’n trio newid ein hymennydd ni rhaid i ni ymlacio"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "23346241-7bf1-4ceb-b087-3e3e710a31af",
+      "set": {
+        "text": "if we’re trying to change our brain we must relax"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0f980766-b63d-4053-8078-808dbf5ab91c",
+      "set": {
+        "text": "os dydy o ddim yn gweithio dan ni jesd angen newid"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "772f7133-d068-45b1-8040-7b24c2525a6f",
+      "set": {
+        "text": "os dydy o ddim yn gweithio dan ni jesd angen newid"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "b08e5724-0696-420e-b9f0-9c4bd36e5f79",
+      "set": {
+        "text": "if it’s not working we just need to change"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1b5a330e-2c11-43b9-8dc2-74639fef0602",
+      "set": {
+        "text": "os dw i’n mynd i fynd adre ar y bws nesa’ dw i angen gorffen rŵan"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "a1f83f8d-0fc4-41d9-b9ac-810642ce23a5",
+      "set": {
+        "text": "os dw i’n mynd i fynd adre ar y bws nesa’ dw i angen gorffen rŵan"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "d4fac6da-5abe-4575-829c-89903f0a6ca5",
+      "set": {
+        "text": "if I’m going to go home on the next bus I need to finish now"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "5b0703c2-116b-4382-959c-2c370360ea33",
+      "set": {
+        "text": "os dw i’n mynd i gario ymlaen dw i angen gwella"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "759517ad-5ee5-477d-a6ab-7446fe192208",
+      "set": {
+        "text": "os dw i’n mynd i gario ymlaen dw i angen gwella"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0c8158a6-1497-48c1-a853-3bb342fae28d",
+      "set": {
+        "text": "if I’m going to keep on I need to improve"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "8e369ed2-3295-489a-891d-8721bc60957d",
+      "set": {
+        "text": "os ti isio dod yn ôl mewn pryd fyddai hynna’n wych"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "77e25ef1-42f1-43f9-b3b6-843082b7e362",
+      "set": {
+        "text": "os ti isio dod yn ôl mewn pryd fyddai hynna’n wych"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "2c4b7170-3a48-4f13-bd1b-035cb6457578",
+      "set": {
+        "text": "if you want to come back in time that would be great"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "735fb82d-69b4-4d34-af3b-b58711649c0b",
+      "set": {
+        "text": "os ti isio mae o fel hyn"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "9b5a4ccd-ee02-480a-80c3-5e113e7ae594",
+      "set": {
+        "text": "os ti isio mae o fel hyn"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7e7ce035-1abd-4635-8001-3adc732318e5",
+      "set": {
+        "text": "if you want it’s like this"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "3030f466-2ec4-482b-a229-beb0b1448339",
+      "set": {
+        "text": "os oeddat ti isio siarad paid ag aros"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "027a841e-f1fa-4d89-a7e3-a7c931fbb4e4",
+      "set": {
+        "text": "os oeddat ti isio siarad paid ag aros"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "de299d1d-560d-436c-9a3e-c3b66c5241ef",
+      "set": {
+        "text": "if you wanted to speak don’t wait"
+      },
+      "restore": true
+    }
+  ]
+}
