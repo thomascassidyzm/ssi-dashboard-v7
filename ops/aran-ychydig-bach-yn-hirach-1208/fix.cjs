@@ -78,6 +78,11 @@ function newTiles(dec, text) {
   const hit = dec.map((d, k) => (RX.test(d.target || '') ? k : -1)).filter((k) => k >= 0);
   if (hit.length !== 1) return { error: `${hit.length} tiles hold the pattern` };
   const out = dec.map((d, k) => (k === hit[0] ? { ...d, target: swap(d.target) } : d));
+  // The live tiles of #5062 S1276L02U01 already lacked the closing '?' its text has: the one repair allowed is a
+  // trailing punctuation ghost tile, in the shape the course stores ({known:'',legoId:null,target:'?',isGhost:true}).
+  const spelt = out.map((t) => t.target).join('');
+  const rest = text.startsWith(spelt) ? text.slice(spelt.length) : null;
+  if (rest && /^[?!.,]$/.test(rest)) out.push({ known: '', legoId: null, target: rest, isGhost: true });
   if (out.map((t) => t.target).join('') !== text) return { error: `tiles '${out.map((t) => t.target).join('|')}' do not spell the new text` };
   return { tiles: out };
 }
