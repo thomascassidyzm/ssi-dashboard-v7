@@ -33,3 +33,29 @@ mid-dry-run; second: Popty draining for the 7d54ac97f deploy, 503 on batch 1, em
 Plan's 134 thin baskets re-counted on the live read after the apply against the plan's own targets (b+needB, u+needU):
 1 still short — S0126L04 (B 3/3, U 4/5), the plan gap (3rd USE not written). This is a re-count against the plan's
 targets, not the scan analyser (retired from main by #571·AQ).
+
+## ita_for_zho — applied 8 Dec 22:59–23:02Z (cs #315)
+
+Applied 876/876 ops through the edit door (876 new BUILD/USE rows — 265 BUILD, 611 USE — in 364 baskets, 36 batches;
+all 15 zho fix-edits were already folded into fill.json, no zho special rows); 0 drift, 0 refused, 0 already.
+Pre-check against the live read held nothing (live 668 seeds / 4,355 phrases = the 7 Dec copy; no basket, LEGO or
+seed changed; no target already live). Live readback: 876/876 inserts present; live phrases 4,355 → 5,231. Text only:
+no audio rendered or queued.
+
+| basket | row | what the plan expected | what live holds | why held |
+|---|---|---|---|---|
+| — | — | — | — | nothing held |
+
+Plan's 370 thin baskets re-counted on the live read after the apply against the plan's own targets (b+needB, u+needU):
+14 still short — exactly the plan's own 14 gaps (rows the plan dropped or could not write in taught words):
+S0038L02, S0052L03, S0054L03, S0063L02, S0065L02, S0070L01, S0071L04, S0082L01, S0094L01, S0115L01, S0122L01,
+S0200L04, S0203L02, S0209L02. This is a re-count against the plan's targets, not the scan analyser (retired from main
+by #571·AQ).
+
+## All three courses
+
+| course | applied | held | still short after (re-count) |
+|---|---|---|---|
+| ita_for_eng | 371/371 | 1 (S0654L01) | 3 |
+| ita_for_jpn | 200/200 | 0 | 1 (S0126L04, plan gap) |
+| ita_for_zho | 876/876 | 0 | 14 (all plan gaps) |
