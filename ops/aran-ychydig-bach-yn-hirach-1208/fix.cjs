@@ -110,7 +110,7 @@ const NEW = { lego: 'ychydig bach yn hirach', comps: [{ known: 'a little', targe
 const slots = (r) => ({ ...audio(r), presentation: r.presentation_audio_id || null });
 const fold = (t) => String(t || '').replace(/[’‘]/g, "'").replace(/[^\p{L}' ]/gu, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
 
-async function taught() {
+async function taughtMode() {
   const tag = (n) => `taught-${n}`;
   if (mode === '--cards') {
     const plan = JSON.parse(fs.readFileSync(`${OUT}/${C}.${tag('plan')}.json`, 'utf8'));
@@ -215,7 +215,7 @@ async function taught() {
 }
 
 (async () => {
-  if (TAUGHT) return taught();
+  if (TAUGHT) return taughtMode();
   if (mode === '--cards') {
     const plan = JSON.parse(fs.readFileSync(`${OUT}/${C}.plan.json`, 'utf8'));
     const want = new Set(plan.rows.map((r) => r.id.split(':')[1]));

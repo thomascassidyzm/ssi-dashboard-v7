@@ -1,0 +1,242 @@
+{
+ "at": "2026-12-08T11:08:33.290Z",
+ "lego": {
+  "id": "S1276L02",
+  "row_id": "9dbc12f0-5ee1-44a5-a2db-16dacb6a020e",
+  "target": "ychydig bach hirach",
+  "newTarget": "ychydig bach yn hirach",
+  "known": "a little longer",
+  "components": [
+   {
+    "known": "a little",
+    "target": "ychydig bach"
+   },
+   {
+    "known": "longer",
+    "target": "hirach"
+   }
+  ],
+  "newComponents": [
+   {
+    "known": "a little",
+    "target": "ychydig bach"
+   },
+   {
+    "known": "longer",
+    "target": "yn hirach"
+   }
+  ],
+  "slots": {
+   "known": null,
+   "target1": "48b1e73b-fb78-41a2-9a27-a5bde78eddc4",
+   "target2": "2ec7c9e7-5b71-4385-b0bc-3931b07c7097",
+   "presentation": null
+  },
+  "hand": null
+ },
+ "seed": {
+  "n": 1276,
+  "target": "na, mi fedra i aros yma am ychydig bach hirach",
+  "newTarget": "na, mi fedra i aros yma am ychydig bach yn hirach",
+  "known": "no I can stay here for a little longer",
+  "slots": {
+   "known": "b51ed9b6-d921-4004-a3ba-f579ac569ad8",
+   "target1": "b891cf0b-ffd0-420a-a9a0-256fbfb8fd17",
+   "target2": "ab79511a-6c9b-4f46-bcb3-6e7ffa8f98c4"
+  }
+ },
+ "component": {
+  "id": "cym_nv2_for_eng:S1276L02C02",
+  "target": "hirach",
+  "newTarget": "yn hirach",
+  "known": "longer",
+  "tiles": [
+   {
+    "lego": "S1275L01",
+    "target": "hirach",
+    "known": "longer"
+   }
+  ],
+  "newTiles": [
+   {
+    "known": "longer",
+    "legoId": "S1275L01",
+    "target": "yn hirach",
+    "isGhost": false
+   }
+  ],
+  "slots": {
+   "known": null,
+   "target1": "9f3f474b-a804-4871-ac49-6abb28df5469",
+   "target2": "62416c9e-d77b-49dd-ae84-d29df76f14af"
+  }
+ },
+ "practising": [
+  {
+   "id": "cym_nv2_for_eng:S1276L02B02",
+   "target": "aros am ychydig bach yn hirach",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02B03",
+   "target": "aros am dy dad ychydig bach yn hirach",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02B01",
+   "target": "ychydig bach yn hirach heno",
+   "legoTiles": [
+    "ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02B04",
+   "target": "ymlacio ychydig bach yn hirach efo ni",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02U06",
+   "target": "mae hi isio trafod y broblem ychydig bach yn hirach",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02U07",
+   "target": "maen nhw’n meddwl bo’ ni angen trafod y broblem ychydig bach yn hirach",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02U02",
+   "target": "liciwn i ymlacio ychydig bach yn hirach heno",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02U01",
+   "target": "oes rhaid i ti aros am ychydig bach yn hirach?",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02U04",
+   "target": "dw i ddim isio aros am dy dad ychydig bach yn hirach",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02U03",
+   "target": "rhaid i mi aros am ychydig bach yn hirach achos dw i’n poeni",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02U08",
+   "target": "ia, dw i isio ymlacio ychydig bach yn hirach",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  },
+  {
+   "id": "cym_nv2_for_eng:S1276L02U05",
+   "target": "diolch yn fawr, ond fedra i ddim aros am ychydig bach yn hirach",
+   "legoTiles": [
+    " ychydig bach yn hirach"
+   ]
+  }
+ ],
+ "holdsSeed": [],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S1276L02",
+   "set": {
+    "target_text": "ychydig bach yn hirach",
+    "components": [
+     {
+      "known": "a little",
+      "target": "ychydig bach"
+     },
+     {
+      "known": "longer",
+      "target": "yn hirach"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ychydig bach hirach",
+    "known_text": "a little longer",
+    "components": [
+     {
+      "known": "a little",
+      "target": "ychydig bach"
+     },
+     {
+      "known": "longer",
+      "target": "hirach"
+     }
+    ],
+    "known_audio_id": null,
+    "target1_audio_id": "48b1e73b-fb78-41a2-9a27-a5bde78eddc4",
+    "target2_audio_id": "2ec7c9e7-5b71-4385-b0bc-3931b07c7097",
+    "presentation_audio_id": null
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 1276,
+   "set": {
+    "target_text": "na, mi fedra i aros yma am ychydig bach yn hirach"
+   },
+   "expect": {
+    "target_text": "na, mi fedra i aros yma am ychydig bach hirach",
+    "known_text": "no I can stay here for a little longer",
+    "known_audio_id": "b51ed9b6-d921-4004-a3ba-f579ac569ad8",
+    "target1_audio_id": "b891cf0b-ffd0-420a-a9a0-256fbfb8fd17",
+    "target2_audio_id": "ab79511a-6c9b-4f46-bcb3-6e7ffa8f98c4"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1276L02C02",
+   "set": {
+    "target_text": "yn hirach",
+    "decomposition": [
+     {
+      "known": "longer",
+      "legoId": "S1275L01",
+      "target": "yn hirach",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "hirach",
+    "known_text": "longer",
+    "decomposition": [
+     {
+      "known": "longer",
+      "legoId": "S1275L01",
+      "target": "hirach",
+      "isGhost": false
+     }
+    ],
+    "known_audio_id": null,
+    "target1_audio_id": "9f3f474b-a804-4871-ac49-6abb28df5469",
+    "target2_audio_id": "62416c9e-d77b-49dd-ae84-d29df76f14af"
+   }
+  }
+ ]
+}
