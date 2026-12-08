@@ -1,12 +1,66 @@
 {
  "course": "cym_nv2_for_eng",
- "at": "2026-12-08T22:03:23.651Z",
+ "at": "2026-12-08T22:05:30.381Z",
  "counts": {
   "phrases": 15229,
   "OK": 13930,
   "NOTILES": 600,
   "PUNCT": 517,
   "WORD": 182
+ },
+ "heldFor": {
+  "file": "ops/316-welsh-v2-tile-links/cym_nv2_for_eng.changeset.jsonl",
+  "rows": [
+   "cym_nv2_for_eng:S0283L04B02",
+   "cym_nv2_for_eng:S0284L03B07",
+   "cym_nv2_for_eng:S0284L06B01",
+   "cym_nv2_for_eng:S1017L03B04",
+   "cym_nv2_for_eng:S1021L01B02",
+   "cym_nv2_for_eng:S1021L01U07",
+   "cym_nv2_for_eng:S1063L01B04",
+   "cym_nv2_for_eng:S1086L02B02",
+   "cym_nv2_for_eng:S1086L02U02",
+   "cym_nv2_for_eng:S1086L02U03",
+   "cym_nv2_for_eng:S1110L02B03",
+   "cym_nv2_for_eng:S1110L02U06",
+   "cym_nv2_for_eng:S1150L01C01",
+   "cym_nv2_for_eng:S1162L02B03",
+   "cym_nv2_for_eng:S1162L02U03",
+   "cym_nv2_for_eng:S1182L03U06",
+   "cym_nv2_for_eng:S1182L03U05",
+   "cym_nv2_for_eng:S1182L01B03",
+   "cym_nv2_for_eng:S1182L01U02",
+   "cym_nv2_for_eng:S1182L01U07",
+   "cym_nv2_for_eng:S1185L02U04",
+   "cym_nv2_for_eng:S1190L01B02",
+   "cym_nv2_for_eng:S1190L01U02",
+   "cym_nv2_for_eng:S1190L01U03",
+   "cym_nv2_for_eng:S1190L01U05",
+   "cym_nv2_for_eng:S1198L01U05",
+   "cym_nv2_for_eng:S1203L02U05",
+   "cym_nv2_for_eng:S1271L01B04",
+   "cym_nv2_for_eng:S1271L01B01",
+   "cym_nv2_for_eng:S1271L01B02",
+   "cym_nv2_for_eng:S1271L01B03",
+   "cym_nv2_for_eng:S1283L01B04",
+   "cym_nv2_for_eng:S1366L01U03",
+   "cym_nv2_for_eng:S1372L01U08",
+   "cym_nv2_for_eng:S1372L01U07",
+   "cym_nv2_for_eng:S1372L01U03",
+   "cym_nv2_for_eng:S1377L01B02",
+   "cym_nv2_for_eng:S1377L01B04",
+   "cym_nv2_for_eng:S1377L01U03",
+   "cym_nv2_for_eng:S1377L01U02",
+   "cym_nv2_for_eng:S1382L01B04",
+   "cym_nv2_for_eng:S1382L01U06",
+   "cym_nv2_for_eng:S1385L01B04",
+   "cym_nv2_for_eng:S1385L01U05",
+   "cym_nv2_for_eng:S1397L01B02",
+   "cym_nv2_for_eng:S1434L01B04",
+   "cym_nv2_for_eng:S1434L01U04",
+   "cym_nv2_for_eng:S1583L01U02",
+   "cym_nv2_for_eng:S1643L01C01"
+  ]
  },
  "rows": [
   {
@@ -24,30 +78,6 @@
    "tilesAfter": "beth ddaw nesa’ ar ôl y rhan gyntaf?",
    "blocksBefore": 4,
    "blocksAfter": 5
-  },
-  {
-   "id": "cym_nv2_for_eng:S0283L04B02",
-   "text": "dach chi isio siarad efo’ch gilydd?",
-   "tilesBefore": "dach chi isio siarad efo’ch gilydd",
-   "tilesAfter": "dach chi isio siarad efo’ch gilydd?",
-   "blocksBefore": 5,
-   "blocksAfter": 6
-  },
-  {
-   "id": "cym_nv2_for_eng:S0284L03B07",
-   "text": "dach chi isio agor y drws efo’ch gilydd?",
-   "tilesBefore": "dach chi isio agor y drws efo’ch gilydd",
-   "tilesAfter": "dach chi isio agor y drws efo’ch gilydd?",
-   "blocksBefore": 6,
-   "blocksAfter": 7
-  },
-  {
-   "id": "cym_nv2_for_eng:S0284L06B01",
-   "text": "dach chi isio agor y ffenest efo’ch gilydd?",
-   "tilesBefore": "dach chi isio agor y ffenest efo’ch gilydd",
-   "tilesAfter": "dach chi isio agor y ffenest efo’ch gilydd?",
-   "blocksBefore": 7,
-   "blocksAfter": 8
   },
   {
    "id": "cym_nv2_for_eng:S0297L01B06",
@@ -74,22 +104,6 @@
    "blocksAfter": 5
   },
   {
-   "id": "cym_nv2_for_eng:S1017L03B04",
-   "text": "fedri di ddeud be’ ydy’r ateb?",
-   "tilesBefore": "fedri di ddeud be’ ydy’r ateb",
-   "tilesAfter": "fedri di ddeud be’ ydy’r ateb?",
-   "blocksBefore": 4,
-   "blocksAfter": 5
-  },
-  {
-   "id": "cym_nv2_for_eng:S1021L01B02",
-   "text": "ond pam?",
-   "tilesBefore": "ond pam",
-   "tilesAfter": "ond pam?",
-   "blocksBefore": 2,
-   "blocksAfter": 3
-  },
-  {
    "id": "cym_nv2_for_eng:S1021L01B01",
    "text": "pam ti isio?",
    "tilesBefore": "pam ti isio",
@@ -103,14 +117,6 @@
    "tilesBefore": "pam ti isio stopio rŵan",
    "tilesAfter": "pam ti isio stopio rŵan?",
    "blocksBefore": 4,
-   "blocksAfter": 5
-  },
-  {
-   "id": "cym_nv2_for_eng:S1021L01U07",
-   "text": "diolch yn fawr, ond pam?",
-   "tilesBefore": "diolch yn fawr ond pam",
-   "tilesAfter": "diolch yn fawr, ond pam?",
-   "blocksBefore": 3,
    "blocksAfter": 5
   },
   {
@@ -170,14 +176,6 @@
    "blocksAfter": 5
   },
   {
-   "id": "cym_nv2_for_eng:S1063L01B04",
-   "text": "wyt ti’n siŵr ti isio stopio?",
-   "tilesBefore": "wyt ti’n siŵr ti isio stopio",
-   "tilesAfter": "wyt ti’n siŵr ti isio stopio?",
-   "blocksBefore": 5,
-   "blocksAfter": 6
-  },
-  {
    "id": "cym_nv2_for_eng:S1063L01C01",
    "text": "wyt ti’n?",
    "tilesBefore": "wyt ti’n",
@@ -234,30 +232,6 @@
    "blocksAfter": 5
   },
   {
-   "id": "cym_nv2_for_eng:S1086L02B02",
-   "text": "ond yn anffodus, dw i wedi blino",
-   "tilesBefore": "ond yn anffodus dw i wedi blino",
-   "tilesAfter": "ond yn anffodus, dw i wedi blino",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
-   "id": "cym_nv2_for_eng:S1086L02U02",
-   "text": "diolch yn fawr, ond yn anffodus, dw i wedi blino",
-   "tilesBefore": "diolch yn fawr, ond yn anffodus dw i wedi blino",
-   "tilesAfter": "diolch yn fawr, ond yn anffodus, dw i wedi blino",
-   "blocksBefore": 5,
-   "blocksAfter": 6
-  },
-  {
-   "id": "cym_nv2_for_eng:S1086L02U03",
-   "text": "o’n i isio aros amdanat ti ond yn anffodus, doedd o ddim yn bosib",
-   "tilesBefore": "o’n i isio aros amdanat ti ond yn anffodus doedd o ddim yn bosib",
-   "tilesAfter": "o’n i isio aros amdanat ti ond yn anffodus, doedd o ddim yn bosib",
-   "blocksBefore": 5,
-   "blocksAfter": 6
-  },
-  {
    "id": "cym_nv2_for_eng:S1091L04U04",
    "text": "os ti isio dod yn ôl mewn pryd, fyddai hynna’n wych",
    "tilesBefore": "os ti isio dod yn ôl mewn pryd fyddai hynna’n wych",
@@ -282,14 +256,6 @@
    "blocksAfter": 4
   },
   {
-   "id": "cym_nv2_for_eng:S1110L02B03",
-   "text": "ond ar ôl i ni orffen, rhaid i ni",
-   "tilesBefore": "ond ar ôl i ni orffen rhaid i ni",
-   "tilesAfter": "ond ar ôl i ni orffen, rhaid i ni",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
    "id": "cym_nv2_for_eng:S1110L02U05",
    "text": "achos ar ôl i ni orffen, rhaid i ni fynd adre",
    "tilesBefore": "achos ar ôl i ni orffen rhaid i ni fynd adre",
@@ -304,14 +270,6 @@
    "tilesAfter": "ar ôl i ni orffen, mae’n amser mynd",
    "blocksBefore": 2,
    "blocksAfter": 3
-  },
-  {
-   "id": "cym_nv2_for_eng:S1110L02U06",
-   "text": "ond ar ôl i ni orffen, liciwn i ymlacio",
-   "tilesBefore": "ond ar ôl i ni orffen liciwn i ymlacio",
-   "tilesAfter": "ond ar ôl i ni orffen, liciwn i ymlacio",
-   "blocksBefore": 4,
-   "blocksAfter": 5
   },
   {
    "id": "cym_nv2_for_eng:S1110L01U04",
@@ -594,14 +552,6 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1150L01C01",
-   "text": "fedri di?",
-   "tilesBefore": "fedri di",
-   "tilesAfter": "fedri di?",
-   "blocksBefore": 2,
-   "blocksAfter": 3
-  },
-  {
    "id": "cym_nv2_for_eng:S1151L01U04",
    "text": "os dim hynna ddudest ti, mae’n ddrwg gen i",
    "tilesBefore": "os dim hynna ddudest ti mae’n ddrwg gen i",
@@ -642,14 +592,6 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1162L02B03",
-   "text": "ond be’ ti’n meddwl am y bobl ’na?",
-   "tilesBefore": "ond be’ ti’n meddwl am y bobl ’na",
-   "tilesAfter": "ond be’ ti’n meddwl am y bobl ’na?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
    "id": "cym_nv2_for_eng:S1162L02B04",
    "text": "felly be’ ti’n meddwl am ei lythyr o rŵan?",
    "tilesBefore": "felly be’ ti’n meddwl am ei lythyr o rŵan",
@@ -688,14 +630,6 @@
    "tilesAfter": "be’ ti’n meddwl am be’ ddudodd o?",
    "blocksBefore": 2,
    "blocksAfter": 3
-  },
-  {
-   "id": "cym_nv2_for_eng:S1162L02U03",
-   "text": "diolch yn fawr, ond be’ ti’n meddwl am be’ oedd hi’n deud?",
-   "tilesBefore": "diolch yn fawr ond be’ ti’n meddwl am be’ oedd hi’n deud",
-   "tilesAfter": "diolch yn fawr, ond be’ ti’n meddwl am be’ oedd hi’n deud?",
-   "blocksBefore": 4,
-   "blocksAfter": 6
   },
   {
    "id": "cym_nv2_for_eng:S1165L04B04",
@@ -906,22 +840,6 @@
    "blocksAfter": 4
   },
   {
-   "id": "cym_nv2_for_eng:S1182L03U06",
-   "text": "diolch yn fawr, ond wyt ti wedi gweld fy mam yn rhywle heno?",
-   "tilesBefore": "diolch yn fawr ond wyt ti wedi gweld fy mam yn rhywle heno",
-   "tilesAfter": "diolch yn fawr, ond wyt ti wedi gweld fy mam yn rhywle heno?",
-   "blocksBefore": 6,
-   "blocksAfter": 8
-  },
-  {
-   "id": "cym_nv2_for_eng:S1182L03U05",
-   "text": "mae’n ddrwg gen i, ond wyt ti wedi gweld fy ngoriadau i yn rhywle?",
-   "tilesBefore": "mae’n ddrwg gen i ond wyt ti wedi gweld fy ngoriadau i yn rhywle",
-   "tilesAfter": "mae’n ddrwg gen i, ond wyt ti wedi gweld fy ngoriadau i yn rhywle?",
-   "blocksBefore": 5,
-   "blocksAfter": 7
-  },
-  {
    "id": "cym_nv2_for_eng:S1182L01B01",
    "text": "wyt ti wedi gweld fy mam?",
    "tilesBefore": "wyt ti wedi gweld fy mam",
@@ -938,28 +856,12 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1182L01B03",
-   "text": "ond wyt ti wedi gweld y ffilm ’na?",
-   "tilesBefore": "ond wyt ti wedi gweld y ffilm ’na",
-   "tilesAfter": "ond wyt ti wedi gweld y ffilm ’na?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
    "id": "cym_nv2_for_eng:S1182L01C01",
    "text": "wyt ti wedi?",
    "tilesBefore": "wyt ti wedi",
    "tilesAfter": "wyt ti wedi?",
    "blocksBefore": 3,
    "blocksAfter": 4
-  },
-  {
-   "id": "cym_nv2_for_eng:S1182L01U02",
-   "text": "ond wyt ti wedi gweld ei lythyr o heddiw?",
-   "tilesBefore": "ond wyt ti wedi gweld ei lythyr o heddiw",
-   "tilesAfter": "ond wyt ti wedi gweld ei lythyr o heddiw?",
-   "blocksBefore": 4,
-   "blocksAfter": 5
   },
   {
    "id": "cym_nv2_for_eng:S1182L01U04",
@@ -986,28 +888,12 @@
    "blocksAfter": 4
   },
   {
-   "id": "cym_nv2_for_eng:S1182L01U07",
-   "text": "diolch yn fawr, ond wyt ti wedi gweld fy chwaer?",
-   "tilesBefore": "diolch yn fawr ond wyt ti wedi gweld fy chwaer",
-   "tilesAfter": "diolch yn fawr, ond wyt ti wedi gweld fy chwaer?",
-   "blocksBefore": 4,
-   "blocksAfter": 6
-  },
-  {
    "id": "cym_nv2_for_eng:S1184L02U05",
    "text": "wyt ti wedi gweld fy swyddfa?",
    "tilesBefore": "wyt ti wedi gweld fy swyddfa",
    "tilesAfter": "wyt ti wedi gweld fy swyddfa?",
    "blocksBefore": 3,
    "blocksAfter": 4
-  },
-  {
-   "id": "cym_nv2_for_eng:S1185L02U04",
-   "text": "wyt ti’n siŵr bo’ ti wedi’u gadael nhw yn y dafarn?",
-   "tilesBefore": "wyt ti’n siŵr bo’ ti wedi’u gadael nhw yn y dafarn",
-   "tilesAfter": "wyt ti’n siŵr bo’ ti wedi’u gadael nhw yn y dafarn?",
-   "blocksBefore": 5,
-   "blocksAfter": 6
   },
   {
    "id": "cym_nv2_for_eng:S1185L03U02",
@@ -1034,36 +920,12 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1190L01B02",
-   "text": "diolch yn fawr, ond oes ots gen ti os?",
-   "tilesBefore": "diolch yn fawr ond oes ots gen ti os",
-   "tilesAfter": "diolch yn fawr, ond oes ots gen ti os?",
-   "blocksBefore": 3,
-   "blocksAfter": 5
-  },
-  {
    "id": "cym_nv2_for_eng:S1190L01C01",
    "text": "oes ots?",
    "tilesBefore": "oes ots",
    "tilesAfter": "oes ots?",
    "blocksBefore": 2,
    "blocksAfter": 3
-  },
-  {
-   "id": "cym_nv2_for_eng:S1190L01U02",
-   "text": "o’n i isio ymlacio heno ond oes ots gen ti os fedra i ddim ateb rŵan?",
-   "tilesBefore": "o’n i isio ymlacio heno ond oes ots gen ti os fedra i ddim ateb rŵan",
-   "tilesAfter": "o’n i isio ymlacio heno ond oes ots gen ti os fedra i ddim ateb rŵan?",
-   "blocksBefore": 8,
-   "blocksAfter": 9
-  },
-  {
-   "id": "cym_nv2_for_eng:S1190L01U03",
-   "text": "dydy hi ddim yn broblem ond oes ots gen ti os dw i angen ychydig mwy o amser?",
-   "tilesBefore": "dydy hi ddim yn broblem ond oes ots gen ti os dw i angen ychydig mwy o amser",
-   "tilesAfter": "dydy hi ddim yn broblem ond oes ots gen ti os dw i angen ychydig mwy o amser?",
-   "blocksBefore": 5,
-   "blocksAfter": 6
   },
   {
    "id": "cym_nv2_for_eng:S1190L01U04",
@@ -1088,14 +950,6 @@
    "tilesAfter": "oes ots gen ti os dw i angen ymlacio heno?",
    "blocksBefore": 4,
    "blocksAfter": 5
-  },
-  {
-   "id": "cym_nv2_for_eng:S1190L01U05",
-   "text": "diolch yn fawr, ond oes ots gen ti os rhaid i mi fynd â fy mam at y meddyg wythnos nesa’?",
-   "tilesBefore": "diolch yn fawr ond oes ots gen ti os rhaid i mi fynd â fy mam at y meddyg wythnos nesa’",
-   "tilesAfter": "diolch yn fawr, ond oes ots gen ti os rhaid i mi fynd â fy mam at y meddyg wythnos nesa’?",
-   "blocksBefore": 7,
-   "blocksAfter": 9
   },
   {
    "id": "cym_nv2_for_eng:S1191L01U05",
@@ -1170,14 +1024,6 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1198L01U05",
-   "text": "dim diolch, ond rhaid i mi fynd â fy merch at y meddyg",
-   "tilesBefore": "dim diolch ond rhaid i mi fynd â fy merch at y meddyg",
-   "tilesAfter": "dim diolch, ond rhaid i mi fynd â fy merch at y meddyg",
-   "blocksBefore": 5,
-   "blocksAfter": 6
-  },
-  {
    "id": "cym_nv2_for_eng:S1198L01U04",
    "text": "be’ ti’n meddwl am fy merch?",
    "tilesBefore": "be’ ti’n meddwl am fy merch",
@@ -1240,14 +1086,6 @@
    "tilesAfter": "’swn i’n gofyn i ti newid popeth, be’ fyddet ti’n gwneud?",
    "blocksBefore": 4,
    "blocksAfter": 5
-  },
-  {
-   "id": "cym_nv2_for_eng:S1203L02U05",
-   "text": "mae’n ddrwg gen i, ond ’swn i’n gofyn i ti stopio, be’ fyddet ti’n gwneud?",
-   "tilesBefore": "mae’n ddrwg gen i, ond ’swn i’n gofyn i ti stopio be’ fyddet ti’n gwneud?",
-   "tilesAfter": "mae’n ddrwg gen i, ond ’swn i’n gofyn i ti stopio, be’ fyddet ti’n gwneud?",
-   "blocksBefore": 6,
-   "blocksAfter": 7
   },
   {
    "id": "cym_nv2_for_eng:S1203L01C02",
@@ -1474,38 +1312,6 @@
    "blocksAfter": 5
   },
   {
-   "id": "cym_nv2_for_eng:S1271L01B04",
-   "text": "ac wedyn fyddet ti’n licio trafod y broblem?",
-   "tilesBefore": "ac wedyn fyddet ti’n licio trafod y broblem",
-   "tilesAfter": "ac wedyn fyddet ti’n licio trafod y broblem?",
-   "blocksBefore": 6,
-   "blocksAfter": 7
-  },
-  {
-   "id": "cym_nv2_for_eng:S1271L01B01",
-   "text": "fyddet ti’n licio cyfarfod?",
-   "tilesBefore": "fyddet ti’n licio cyfarfod",
-   "tilesAfter": "fyddet ti’n licio cyfarfod?",
-   "blocksBefore": 4,
-   "blocksAfter": 5
-  },
-  {
-   "id": "cym_nv2_for_eng:S1271L01B02",
-   "text": "pam fyddet ti’n licio stopio?",
-   "tilesBefore": "pam fyddet ti’n licio stopio",
-   "tilesAfter": "pam fyddet ti’n licio stopio?",
-   "blocksBefore": 5,
-   "blocksAfter": 6
-  },
-  {
-   "id": "cym_nv2_for_eng:S1271L01B03",
-   "text": "ond fyddet ti’n licio ymlacio?",
-   "tilesBefore": "ond fyddet ti’n licio ymlacio",
-   "tilesAfter": "ond fyddet ti’n licio ymlacio?",
-   "blocksBefore": 5,
-   "blocksAfter": 6
-  },
-  {
    "id": "cym_nv2_for_eng:S1271L01C01",
    "text": "fyddet ti’n?",
    "tilesBefore": "fyddet ti’n",
@@ -1520,14 +1326,6 @@
    "tilesAfter": "oes rhaid?",
    "blocksBefore": 2,
    "blocksAfter": 3
-  },
-  {
-   "id": "cym_nv2_for_eng:S1283L01B04",
-   "text": "fedri di ddeud wrtha i pa rai o dy ffrindiau?",
-   "tilesBefore": "fedri di ddeud wrtha i pa rai o dy ffrindiau",
-   "tilesAfter": "fedri di ddeud wrtha i pa rai o dy ffrindiau?",
-   "blocksBefore": 6,
-   "blocksAfter": 7
   },
   {
    "id": "cym_nv2_for_eng:S1284L01B02",
@@ -1826,14 +1624,6 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1366L01U03",
-   "text": "ond glywest ti be’ ddudodd o pnawn ’ma?",
-   "tilesBefore": "ond glywest ti be’ ddudodd o pnawn ’ma",
-   "tilesAfter": "ond glywest ti be’ ddudodd o pnawn ’ma?",
-   "blocksBefore": 4,
-   "blocksAfter": 5
-  },
-  {
    "id": "cym_nv2_for_eng:S1366L01U05",
    "text": "glywest ti gan dy ffrind cyn y penwythnos?",
    "tilesBefore": "glywest ti gan dy ffrind cyn y penwythnos",
@@ -1938,14 +1728,6 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1372L01U08",
-   "text": "ia, ond welest ti dy ffrind?",
-   "tilesBefore": "ia ond welest ti dy ffrind",
-   "tilesAfter": "ia, ond welest ti dy ffrind?",
-   "blocksBefore": 5,
-   "blocksAfter": 7
-  },
-  {
    "id": "cym_nv2_for_eng:S1372L01U09",
    "text": "welest ti fy mam neithiwr?",
    "tilesBefore": "welest ti fy mam neithiwr",
@@ -1970,14 +1752,6 @@
    "blocksAfter": 4
   },
   {
-   "id": "cym_nv2_for_eng:S1372L01U07",
-   "text": "ond pwy welest ti?",
-   "tilesBefore": "ond pwy welest ti",
-   "tilesAfter": "ond pwy welest ti?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
    "id": "cym_nv2_for_eng:S1372L01U02",
    "text": "pwy welest ti ddydd Mercher?",
    "tilesBefore": "pwy welest ti ddydd Mercher",
@@ -1992,14 +1766,6 @@
    "tilesAfter": "welest ti pwy oedd draw acw?",
    "blocksBefore": 3,
    "blocksAfter": 4
-  },
-  {
-   "id": "cym_nv2_for_eng:S1372L01U03",
-   "text": "mae’n ddrwg gen i, ond welest ti fy ngoriadau i?",
-   "tilesBefore": "mae’n ddrwg gen i ond welest ti fy ngoriadau i",
-   "tilesAfter": "mae’n ddrwg gen i, ond welest ti fy ngoriadau i?",
-   "blocksBefore": 4,
-   "blocksAfter": 6
   },
   {
    "id": "cym_nv2_for_eng:S1375L01B03",
@@ -2026,22 +1792,6 @@
    "blocksAfter": 5
   },
   {
-   "id": "cym_nv2_for_eng:S1377L01B02",
-   "text": "ond est ti i rywle?",
-   "tilesBefore": "ond est ti i rywle",
-   "tilesAfter": "ond est ti i rywle?",
-   "blocksBefore": 2,
-   "blocksAfter": 3
-  },
-  {
-   "id": "cym_nv2_for_eng:S1377L01B04",
-   "text": "ond est ti i rywle mis diwetha’?",
-   "tilesBefore": "ond est ti i rywle mis diwetha’",
-   "tilesAfter": "ond est ti i rywle mis diwetha’?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
    "id": "cym_nv2_for_eng:S1377L01B01",
    "text": "est ti i rywle neithiwr?",
    "tilesBefore": "est ti i rywle neithiwr",
@@ -2064,22 +1814,6 @@
    "tilesAfter": "est ti?",
    "blocksBefore": 2,
    "blocksAfter": 3
-  },
-  {
-   "id": "cym_nv2_for_eng:S1377L01U03",
-   "text": "ia, ond est ti i rywle cyn y penwythnos?",
-   "tilesBefore": "ia ond est ti i rywle cyn y penwythnos",
-   "tilesAfter": "ia, ond est ti i rywle cyn y penwythnos?",
-   "blocksBefore": 4,
-   "blocksAfter": 6
-  },
-  {
-   "id": "cym_nv2_for_eng:S1377L01U02",
-   "text": "es i ddim i nunlla mis diwetha’ ond est ti i rywle?",
-   "tilesBefore": "es i ddim i nunlla mis diwetha’ ond est ti i rywle",
-   "tilesAfter": "es i ddim i nunlla mis diwetha’ ond est ti i rywle?",
-   "blocksBefore": 4,
-   "blocksAfter": 5
   },
   {
    "id": "cym_nv2_for_eng:S1377L01U04",
@@ -2146,14 +1880,6 @@
    "blocksAfter": 4
   },
   {
-   "id": "cym_nv2_for_eng:S1382L01B04",
-   "text": "ond wnest ti ofyn am help?",
-   "tilesBefore": "ond wnest ti ofyn am help",
-   "tilesAfter": "ond wnest ti ofyn am help?",
-   "blocksBefore": 4,
-   "blocksAfter": 5
-  },
-  {
    "id": "cym_nv2_for_eng:S1382L01B03",
    "text": "wnest ti ofyn be’ oedd hi’n gwneud?",
    "tilesBefore": "wnest ti ofyn be’ oedd hi’n gwneud",
@@ -2192,14 +1918,6 @@
    "tilesAfter": "wnest ti ofyn pam doedd o ddim isio dod efo ni?",
    "blocksBefore": 4,
    "blocksAfter": 5
-  },
-  {
-   "id": "cym_nv2_for_eng:S1382L01U06",
-   "text": "mae’n ddrwg gen i, ond wnest ti ofyn am help?",
-   "tilesBefore": "mae’n ddrwg gen i ond wnest ti ofyn am help",
-   "tilesAfter": "mae’n ddrwg gen i, ond wnest ti ofyn am help?",
-   "blocksBefore": 5,
-   "blocksAfter": 7
   },
   {
    "id": "cym_nv2_for_eng:S1382L01U01",
@@ -2258,14 +1976,6 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1385L01B04",
-   "text": "ond wnest ti gytuno efo’r trefniadau?",
-   "tilesBefore": "ond wnest ti gytuno efo’r trefniadau",
-   "tilesAfter": "ond wnest ti gytuno efo’r trefniadau?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
    "id": "cym_nv2_for_eng:S1385L01C01",
    "text": "wnest ti?",
    "tilesBefore": "wnest ti",
@@ -2304,14 +2014,6 @@
    "tilesAfter": "pam wnest ti gytuno funud yn ôl?",
    "blocksBefore": 3,
    "blocksAfter": 4
-  },
-  {
-   "id": "cym_nv2_for_eng:S1385L01U05",
-   "text": "ond pam wnest ti gytuno efo ni?",
-   "tilesBefore": "ond pam wnest ti gytuno efo ni",
-   "tilesAfter": "ond pam wnest ti gytuno efo ni?",
-   "blocksBefore": 5,
-   "blocksAfter": 6
   },
   {
    "id": "cym_nv2_for_eng:S1385L01U01",
@@ -2430,14 +2132,6 @@
    "text": "felly ydan ni angen digon o bres?",
    "tilesBefore": "felly ydan ni angen digon o bres",
    "tilesAfter": "felly ydan ni angen digon o bres?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
-   "id": "cym_nv2_for_eng:S1397L01B02",
-   "text": "ond ydan ni angen athro?",
-   "tilesBefore": "ond ydan ni angen athro",
-   "tilesAfter": "ond ydan ni angen athro?",
    "blocksBefore": 3,
    "blocksAfter": 4
   },
@@ -2818,14 +2512,6 @@
    "blocksAfter": 3
   },
   {
-   "id": "cym_nv2_for_eng:S1434L01B04",
-   "text": "ond fedran nhw dorri popeth?",
-   "tilesBefore": "ond fedran nhw dorri popeth",
-   "tilesAfter": "ond fedran nhw dorri popeth?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
    "id": "cym_nv2_for_eng:S1434L01C01",
    "text": "fedran nhw?",
    "tilesBefore": "fedran nhw",
@@ -2864,14 +2550,6 @@
    "tilesAfter": "fedran nhw dorri popeth cyn dydd Iau?",
    "blocksBefore": 3,
    "blocksAfter": 4
-  },
-  {
-   "id": "cym_nv2_for_eng:S1434L01U04",
-   "text": "mae’n ddrwg gen i, ond fedran nhw dorri gwallt nos ’fory?",
-   "tilesBefore": "mae’n ddrwg gen i ond fedran nhw dorri gwallt nos ’fory",
-   "tilesAfter": "mae’n ddrwg gen i, ond fedran nhw dorri gwallt nos ’fory?",
-   "blocksBefore": 5,
-   "blocksAfter": 7
   },
   {
    "id": "cym_nv2_for_eng:S1438L02U01",
@@ -3914,14 +3592,6 @@
    "blocksAfter": 4
   },
   {
-   "id": "cym_nv2_for_eng:S1583L01U02",
-   "text": "ond sut le ti isio?",
-   "tilesBefore": "ond sut le ti isio",
-   "tilesAfter": "ond sut le ti isio?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
-  },
-  {
    "id": "cym_nv2_for_eng:S1583L02U04",
    "text": "est ti i rywle yn y rhan yma o’r byd llynedd?",
    "tilesBefore": "est ti i rywle yn y rhan yma o’r byd llynedd",
@@ -4112,14 +3782,6 @@
    "tilesAfter": "mae hi wedi bod yn hyfryd ond sut wyt ti’n teimlo ar hyn o bryd?",
    "blocksBefore": 4,
    "blocksAfter": 5
-  },
-  {
-   "id": "cym_nv2_for_eng:S1643L01C01",
-   "text": "dach chi isio?",
-   "tilesBefore": "dach chi isio",
-   "tilesAfter": "dach chi isio?",
-   "blocksBefore": 3,
-   "blocksAfter": 4
   },
   {
    "id": "cym_nv2_for_eng:S1644L01C01",
