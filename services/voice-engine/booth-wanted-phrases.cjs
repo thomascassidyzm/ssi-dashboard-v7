@@ -346,7 +346,29 @@ const NV2_658_PINS = [
     ['S0130L01B02', 'that you were going to ask'],
   ]],
 ].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS)
+/**
+ * NV2 efo'i gilydd -> efo'n gilydd (Aran, 2026-12-08, cs #801·AR): "that's how Catrin recorded it, so it doesn't need
+ * a new recording from her (but probably does from me)". His target2 slot on these phrase rows held a legacy cym_n clip
+ * or nothing, so no take of HIS goes orphan and the computed Re-record card cannot show them; this list puts them on
+ * 'Record these first'. (Rows whose target2 was his own nv2 take reach the card by themselves.) Same rules as
+ * NV2_364_PINS: fill-empty only, lapses if the words change, reversible by deleting the entry.
+ */
+const NV2_801_PINS = [
+  ['target2', 'human_aran_cym_n', [
+    ['S0294L04B01', 'maen nhw’n trio dysgu efo’n gilydd'],
+    ['S0294L04B02', 'maen nhw’n trio siarad efo’n gilydd'],
+    ['S0294L04B03', 'wnaethon nhw adael efo’n gilydd'],
+    ['S0294L04B04', 'wnaethon nhw adael efo’n gilydd ddoe'],
+    ['S0295L01B01', 'daeth y ddau efo’n gilydd'],
+    ['S0295L01B02', 'daeth y ddau efo’n gilydd ond'],
+    ['S0296L01B01', 'dw i heb weld nhw efo’n gilydd ers y flwyddyn newydd'],
+    ['S0297L02B04', 'dw i heb weld y teulu cyfan efo’n gilydd'],
+    ['S0302L01B05', "wnaethon nhw adael efo'n gilydd mwy na thebyg"],
+    ['S1525L01U04', 'es i i weld ond wnaethon nhw adael efo’n gilydd'],
+    ['S1614L01U02', 'ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’n gilydd'],
+  ]],
+].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_801_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**

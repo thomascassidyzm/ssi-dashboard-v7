@@ -1,0 +1,4437 @@
+{
+ "course": "cym_nv2_for_eng",
+ "at": "2026-12-08T14:38:46.561Z",
+ "counts": {
+  "seed": 3,
+  "lego": 3,
+  "phrase": 30,
+  "component": 1
+ },
+ "relabels": 19,
+ "relinks": 10,
+ "holds": [],
+ "unknownClips": [],
+ "skipped": [],
+ "rows": [
+  {
+   "kind": "seed",
+   "id": 294,
+   "target": "daeth y ddau ar eu pennau eu hunain ond wnaethon nhw adael efo’i gilydd",
+   "known": "they both came on their own but they left with each other",
+   "newTarget": "daeth y ddau ar eu pennau eu hunain ond wnaethon nhw adael efo’n gilydd",
+   "audio": {
+    "known": "f9e0d208-580a-4129-ade0-4e1c2866e5de",
+    "target1": null,
+    "target2": "af11bf3b-c155-4f87-be4f-34e728d4700a"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": false,
+    "target2": false
+   },
+   "voices": {
+    "target1": null,
+    "target2": "human_aran_cym_n@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": null,
+    "target2": null
+   },
+   "newTiles": null,
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "lego",
+   "id": "S0294L04",
+   "target": "efo’i gilydd",
+   "known": "with each other",
+   "newTarget": "efo’n gilydd",
+   "audio": {
+    "known": "c1f256df-7d1d-4227-8d4f-c4fa179cfd56",
+    "target1": "b35d1209-9fb7-4d2d-9b4f-ed42da255341",
+    "target2": "e8a961d3-87d8-4f46-8e70-cd198022bf16"
+   },
+   "presentation": "761cfb19-7b9d-47c9-84cd-6afb8080a6ba",
+   "keep": {
+    "target1": false,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": {
+    "lego": "S1117L06",
+    "target1": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01",
+    "target2": "9414740d-0fca-418d-9a6e-b6d987411a86"
+   },
+   "expectAfter": {
+    "target1": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01",
+    "target2": "9414740d-0fca-418d-9a6e-b6d987411a86"
+   },
+   "newTiles": null,
+   "legacyTarget1": false,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0294L04B03",
+   "target": "wnaethon nhw adael efo’i gilydd",
+   "known": "they left with each other",
+   "newTarget": "wnaethon nhw adael efo’n gilydd",
+   "audio": {
+    "known": "8f749bf9-585d-4aec-bb54-5ce8c292471e",
+    "target1": "0ac012bd-3699-4da1-a6d0-a52bb7b2adaf",
+    "target2": "0a34c223-434d-4966-9c53-b39749c28804"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "0ac012bd-3699-4da1-a6d0-a52bb7b2adaf",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they left",
+     "legoId": "S0294L03",
+     "target": "wnaethon nhw adael",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0294L03",
+     "target": "wnaethon nhw adael"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0294L04B02",
+   "target": "maen nhw’n trio siarad efo’i gilydd",
+   "known": "they’re trying speak with each other",
+   "newTarget": "maen nhw’n trio siarad efo’n gilydd",
+   "audio": {
+    "known": "6ff0781d-2ea5-4b21-af4a-56dd8020ac5b",
+    "target1": "112658f4-7d2a-4f0a-9688-8e1e95c76834",
+    "target2": "2c3461f5-f6f4-473d-ab9e-cb5055c4ae33"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "112658f4-7d2a-4f0a-9688-8e1e95c76834",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they are trying",
+     "legoId": "S0177L01",
+     "target": "maen nhw’n trio",
+     "isGhost": false
+    },
+    {
+     "known": "to speak",
+     "legoId": "S0001L02",
+     "target": " siarad",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0177L01",
+     "target": "maen nhw’n trio"
+    },
+    {
+     "lego": "S0001L02",
+     "target": " siarad"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0294L04B04",
+   "target": "wnaethon nhw adael efo’i gilydd ddoe",
+   "known": "they left with each other yesterday",
+   "newTarget": "wnaethon nhw adael efo’n gilydd ddoe",
+   "audio": {
+    "known": "2ee5dcbc-c7cb-4803-abca-e249dc281bcb",
+    "target1": "8f78117c-c99a-4c40-a7da-8067ba0a3006",
+    "target2": "fefb6717-33a9-4b63-80ee-8512827f2690"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "8f78117c-c99a-4c40-a7da-8067ba0a3006",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they left",
+     "legoId": "S0294L03",
+     "target": "wnaethon nhw adael",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "yesterday",
+     "legoId": "S0078L01",
+     "target": " ddoe",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0294L03",
+     "target": "wnaethon nhw adael"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S0078L01",
+     "target": " ddoe"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0294L04B01",
+   "target": "maen nhw’n trio dysgu efo’i gilydd",
+   "known": "they’re trying to learn with each other",
+   "newTarget": "maen nhw’n trio dysgu efo’n gilydd",
+   "audio": {
+    "known": "b240fe3f-519a-46c7-8b46-cc355c48ca02",
+    "target1": "e25f48a8-21c9-4717-a786-b0a072ed523b",
+    "target2": "63713dd5-8153-4066-ad93-8ede409d756b"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "e25f48a8-21c9-4717-a786-b0a072ed523b",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they are trying",
+     "legoId": "S0177L01",
+     "target": "maen nhw’n trio",
+     "isGhost": false
+    },
+    {
+     "known": "to learn",
+     "legoId": "S0002L01",
+     "target": " dysgu",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0177L01",
+     "target": "maen nhw’n trio"
+    },
+    {
+     "lego": "S0002L01",
+     "target": " dysgu"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0295L01B02",
+   "target": "daeth y ddau efo’i gilydd ond",
+   "known": "they both came with each other but",
+   "newTarget": "daeth y ddau efo’n gilydd ond",
+   "audio": {
+    "known": "e07bb8d0-f056-4aa5-8473-41fcbabaac11",
+    "target1": "37491d08-37e0-408f-bb44-61bef64484d6",
+    "target2": "7bfc99b8-b139-4926-89f8-e61b5e689bcf"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "37491d08-37e0-408f-bb44-61bef64484d6",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they both came",
+     "legoId": "S0294L01",
+     "target": "daeth y ddau",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "but",
+     "legoId": "S0011L01",
+     "target": " ond",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0294L01",
+     "target": "daeth y ddau"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S0011L01",
+     "target": " ond"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0295L01B01",
+   "target": "daeth y ddau efo’i gilydd",
+   "known": "they both came with each other",
+   "newTarget": "daeth y ddau efo’n gilydd",
+   "audio": {
+    "known": "be8be8ec-c363-4f95-b55c-5ae6f4fbce06",
+    "target1": "b999baa9-0f5d-4528-8ab7-890260d6471e",
+    "target2": "b9ee20cd-53f5-4067-bf0c-6795e0877870"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "b999baa9-0f5d-4528-8ab7-890260d6471e",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they both came",
+     "legoId": "S0294L01",
+     "target": "daeth y ddau",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0294L01",
+     "target": "daeth y ddau"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0296L01B01",
+   "target": "dw i heb weld nhw efo’i gilydd ers y flwyddyn newydd",
+   "known": "I haven’t seen them with each other since the new year",
+   "newTarget": "dw i heb weld nhw efo’n gilydd ers y flwyddyn newydd",
+   "audio": {
+    "known": "a5fe5206-f78f-4b3f-80cd-24fbd81758db",
+    "target1": "4974dd0c-9cf0-49c1-9edf-49c96ea001a8",
+    "target2": "1f1eca3a-9678-45c6-a62b-08bcb1595a57"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "4974dd0c-9cf0-49c1-9edf-49c96ea001a8",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "I haven’t seen",
+     "legoId": "S0296L01",
+     "target": "dw i heb weld",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "them",
+     "legoId": "S0188L02",
+     "target": " nhw",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "since",
+     "legoId": "S0267L02",
+     "target": " ers",
+     "isGhost": false
+    },
+    {
+     "known": "the new year",
+     "legoId": "S0293L04",
+     "target": " y flwyddyn newydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0296L01",
+     "target": "dw i heb weld"
+    },
+    {
+     "lego": "S0188L02",
+     "target": " nhw"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S0267L02",
+     "target": " ers"
+    },
+    {
+     "lego": "S0293L04",
+     "target": " y flwyddyn newydd"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0297L02B04",
+   "target": "dw i heb weld y teulu cyfan efo’i gilydd",
+   "known": "I haven’t seen the whole family with each other",
+   "newTarget": "dw i heb weld y teulu cyfan efo’n gilydd",
+   "audio": {
+    "known": "274fa6c4-dc36-44cb-80ad-a93f9c1a8e24",
+    "target1": "1d38bf44-fe38-4da9-9aac-693dce67d075",
+    "target2": "0731b852-0b93-46c3-9e41-179af181f336"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "1d38bf44-fe38-4da9-9aac-693dce67d075",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "I haven’t seen",
+     "legoId": "S0296L01",
+     "target": "dw i heb weld",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " y",
+     "isGhost": true
+    },
+    {
+     "known": "whole family",
+     "legoId": "S0297L02",
+     "target": " teulu cyfan",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0296L01",
+     "target": "dw i heb weld"
+    },
+    {
+     "lego": null,
+     "target": " y"
+    },
+    {
+     "lego": "S0297L02",
+     "target": " teulu cyfan"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S0302L01B05",
+   "target": "wnaethon nhw adael efo'i gilydd mwy na thebyg",
+   "known": "they left with each other probably",
+   "newTarget": "wnaethon nhw adael efo'n gilydd mwy na thebyg",
+   "audio": {
+    "known": "00ae0923-49bb-418a-8bbe-640e131a10e7",
+    "target1": "10470e41-307a-4733-b4a3-3d7d0b49d1e4",
+    "target2": "ad87d629-1796-4046-8cfc-1010bea7b3a3"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "10470e41-307a-4733-b4a3-3d7d0b49d1e4",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they left",
+     "legoId": "S0294L03",
+     "target": "wnaethon nhw adael",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " efo'n",
+     "isGhost": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " gilydd",
+     "isGhost": true
+    },
+    {
+     "known": "probably",
+     "legoId": "S0302L01",
+     "target": " mwy na thebyg",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0294L03",
+     "target": "wnaethon nhw adael"
+    },
+    {
+     "lego": null,
+     "target": " efo'i"
+    },
+    {
+     "lego": null,
+     "target": " gilydd"
+    },
+    {
+     "lego": "S0302L01",
+     "target": " mwy na thebyg"
+    }
+   ],
+   "legacyTarget1": true,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "seed",
+   "id": 1410,
+   "target": "maen nhw’n dal i gwffio efo’i gilydd",
+   "known": "they still fight with each other",
+   "newTarget": "maen nhw’n dal i gwffio efo’n gilydd",
+   "audio": {
+    "known": "ac2206ad-e86f-4e37-b76d-2104e2bd1a94",
+    "target1": "55115eca-c54e-4633-bacf-04211beb4817",
+    "target2": "aa82240d-e074-4af0-b277-922a26bbf564"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "55115eca-c54e-4633-bacf-04211beb4817",
+    "target2": null
+   },
+   "newTiles": null,
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "lego",
+   "id": "S1410L02",
+   "target": "efo’i gilydd",
+   "known": "with each other",
+   "newTarget": "efo’n gilydd",
+   "audio": {
+    "known": null,
+    "target1": "b35d1209-9fb7-4d2d-9b4f-ed42da255341",
+    "target2": "e8a961d3-87d8-4f46-8e70-cd198022bf16"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": false,
+    "target2": false
+   },
+   "voices": {
+    "target1": "legacy_import@cym_n_for_eng",
+    "target2": "legacy_import@cym_n_for_eng"
+   },
+   "twin": {
+    "lego": "S1117L06",
+    "target1": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01",
+    "target2": "9414740d-0fca-418d-9a6e-b6d987411a86"
+   },
+   "expectAfter": {
+    "target1": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01",
+    "target2": "9414740d-0fca-418d-9a6e-b6d987411a86"
+   },
+   "newTiles": null,
+   "components": [
+    {
+     "known": "with",
+     "target": "efo’i"
+    },
+    {
+     "known": "each other",
+     "target": "gilydd"
+    }
+   ],
+   "newComponents": [
+    {
+     "known": "with",
+     "target": "efo’n"
+    },
+    {
+     "known": "each other",
+     "target": "gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02B03",
+   "target": "cerdded efo’i gilydd nes ymlaen",
+   "known": "to walk with each other later",
+   "newTarget": "cerdded efo’n gilydd nes ymlaen",
+   "audio": {
+    "known": "7b3c36c7-04fa-4e60-8817-b9579a66e5ba",
+    "target1": "63d6232f-91ea-47e7-8fd0-8039563bda11",
+    "target2": "ffe0578b-64b2-46ad-9784-7f5d279d8df0"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "63d6232f-91ea-47e7-8fd0-8039563bda11",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "to walk",
+     "legoId": "S1323L02",
+     "target": "cerdded",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S1410L02",
+     "target": " efo’n gilydd",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "later",
+     "legoId": "S1016L04",
+     "target": " nes ymlaen",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1323L02",
+     "target": "cerdded"
+    },
+    {
+     "lego": "S1410L02",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S1016L04",
+     "target": " nes ymlaen"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02B01",
+   "target": "efo’i gilydd heno",
+   "known": "with each other tonight",
+   "newTarget": "efo’n gilydd heno",
+   "audio": {
+    "known": "53ea22b0-3735-4826-ab6e-89f75d1d804d",
+    "target1": "1cd3c830-af66-4a4e-855f-279454e55f8f",
+    "target2": "bc241ac4-2b07-4bff-b66e-994393e38c0b"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "1cd3c830-af66-4a4e-855f-279454e55f8f",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": "efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "tonight",
+     "legoId": "S0089L02",
+     "target": " heno",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0294L04",
+     "target": "efo’i gilydd"
+    },
+    {
+     "lego": "S0089L02",
+     "target": " heno"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02B02",
+   "target": "cerdded efo’i gilydd",
+   "known": "to walk with each other",
+   "newTarget": "cerdded efo’n gilydd",
+   "audio": {
+    "known": "eba76ed8-3d94-41a6-af13-2d2457780ec5",
+    "target1": "a39787b2-fc6a-446a-8226-5618dc2116b7",
+    "target2": "184db7d8-c008-4a99-b1ad-04afb2a4574f"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "a39787b2-fc6a-446a-8226-5618dc2116b7",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "to walk",
+     "legoId": "S1323L02",
+     "target": "cerdded",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1323L02",
+     "target": "cerdded"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02B04",
+   "target": "maen nhw’n dal i gwffio efo’i gilydd",
+   "known": "they still fight with each other",
+   "newTarget": "maen nhw’n dal i gwffio efo’n gilydd",
+   "audio": {
+    "known": "ac2206ad-e86f-4e37-b76d-2104e2bd1a94",
+    "target1": "55115eca-c54e-4633-bacf-04211beb4817",
+    "target2": "aa82240d-e074-4af0-b277-922a26bbf564"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "55115eca-c54e-4633-bacf-04211beb4817",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they still fight",
+     "legoId": "S1410L01",
+     "target": "maen nhw’n dal i gwffio",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1410L01",
+     "target": "maen nhw’n dal i gwffio"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "component",
+   "id": "cym_nv2_for_eng:S1410L02C01",
+   "target": "efo’i",
+   "known": "with",
+   "newTarget": "efo’n",
+   "audio": {
+    "known": null,
+    "target1": null,
+    "target2": null
+   },
+   "presentation": null,
+   "keep": {
+    "target1": false,
+    "target2": false
+   },
+   "voices": {
+    "target1": null,
+    "target2": null
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": null,
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "efo’n",
+     "isGhost": true
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": null,
+     "target": "efo’i"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U05",
+   "target": "oeddan nhw isio eistedd efo’i gilydd neithiwr",
+   "known": "they wanted to sit with each other last night",
+   "newTarget": "oeddan nhw isio eistedd efo’n gilydd neithiwr",
+   "audio": {
+    "known": "8846a99b-f664-49f9-ae75-9f7c3db328bb",
+    "target1": "48d5e04a-ac5a-4474-917a-d063ff173998",
+    "target2": "f541c4a0-0912-47d0-9bbc-c8e3d564de44"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "48d5e04a-ac5a-4474-917a-d063ff173998",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they wanted",
+     "legoId": "S0186L01",
+     "target": "oeddan nhw isio",
+     "isGhost": false
+    },
+    {
+     "known": "to sit",
+     "legoId": "S0282L03",
+     "target": " eistedd",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "last night",
+     "legoId": "S0073L03",
+     "target": " neithiwr",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0186L01",
+     "target": "oeddan nhw isio"
+    },
+    {
+     "lego": "S0282L03",
+     "target": " eistedd"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S0073L03",
+     "target": " neithiwr"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U03",
+   "target": "byddai’n braf cerdded efo’i gilydd heno",
+   "known": "it would be nice to walk with each other tonight",
+   "newTarget": "byddai’n braf cerdded efo’n gilydd heno",
+   "audio": {
+    "known": "8c342207-70d9-465e-857a-e1592e8eb9d1",
+    "target1": "16bd626c-18d6-4a40-be97-0f4eb39ce026",
+    "target2": "c5c7ea83-de17-4fe6-8ecf-94c9a0d1debd"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "16bd626c-18d6-4a40-be97-0f4eb39ce026",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "it would be nice",
+     "legoId": "S1402L01",
+     "target": "byddai’n braf",
+     "isGhost": false
+    },
+    {
+     "known": "to walk",
+     "legoId": "S1323L02",
+     "target": " cerdded",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "tonight",
+     "legoId": "S0089L02",
+     "target": " heno",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1402L01",
+     "target": "byddai’n braf"
+    },
+    {
+     "lego": "S1323L02",
+     "target": " cerdded"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S0089L02",
+     "target": " heno"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U01",
+   "target": "maen nhw isio byw efo’i gilydd flwyddyn nesa’",
+   "known": "they want to live with each other next year",
+   "newTarget": "maen nhw isio byw efo’n gilydd flwyddyn nesa’",
+   "audio": {
+    "known": "5d4a5459-1594-416a-8b16-6279fbda77ed",
+    "target1": "4acabbd1-0744-4a23-b0f7-c857b153fddc",
+    "target2": "4b48df70-36df-4f31-8706-22f618c19986"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "4acabbd1-0744-4a23-b0f7-c857b153fddc",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they want",
+     "legoId": "S0168L01",
+     "target": "maen nhw isio",
+     "isGhost": false
+    },
+    {
+     "known": "live",
+     "legoId": "S0287L02",
+     "target": " byw",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "next year",
+     "legoId": "S1176L03",
+     "target": " flwyddyn nesa’",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0168L01",
+     "target": "maen nhw isio"
+    },
+    {
+     "lego": "S0287L02",
+     "target": " byw"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S1176L03",
+     "target": " flwyddyn nesa’"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U04",
+   "target": "byddai’n well byw efo’i gilydd",
+   "known": "it would be better to live with each other",
+   "newTarget": "byddai’n well byw efo’n gilydd",
+   "audio": {
+    "known": "a19d4976-a6a7-4575-abf4-8ae49e6dac10",
+    "target1": "7f8db63e-122c-435b-b7e6-df2535f36b04",
+    "target2": "5167b58b-befc-47ba-8dba-997f54a7f219"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "7f8db63e-122c-435b-b7e6-df2535f36b04",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "it would be better",
+     "legoId": "S1401L01",
+     "target": "byddai’n well",
+     "isGhost": false
+    },
+    {
+     "known": "live",
+     "legoId": "S0287L02",
+     "target": " byw",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1401L01",
+     "target": "byddai’n well"
+    },
+    {
+     "lego": "S0287L02",
+     "target": " byw"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U06",
+   "target": "maen nhw’n dal i gwffio efo’i gilydd heddiw",
+   "known": "they still fight with each other today",
+   "newTarget": "maen nhw’n dal i gwffio efo’n gilydd heddiw",
+   "audio": {
+    "known": "29b98b3d-115b-49e2-8ed9-4d97084700a4",
+    "target1": "19198283-7c7a-433e-bd55-a4f3ebc32a7b",
+    "target2": "0f1776e1-a894-4e2b-bd96-6e011eaf8cb0"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "19198283-7c7a-433e-bd55-a4f3ebc32a7b",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they still fight",
+     "legoId": "S1410L01",
+     "target": "maen nhw’n dal i gwffio",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "today",
+     "legoId": "S0083L02",
+     "target": " heddiw",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1410L01",
+     "target": "maen nhw’n dal i gwffio"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S0083L02",
+     "target": " heddiw"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1410L02U02",
+   "target": "pam maen nhw’n dal i gwffio efo’i gilydd?",
+   "known": "why do they still fight with each other?",
+   "newTarget": "pam maen nhw’n dal i gwffio efo’n gilydd?",
+   "audio": {
+    "known": "95d6ffc1-787c-4031-83e8-9a67a7670409",
+    "target1": "80abcd73-d213-49bd-8203-1bd760812f25",
+    "target2": "34664d2c-027c-45a0-be83-1f427e900878"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "80abcd73-d213-49bd-8203-1bd760812f25",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "why",
+     "legoId": "S0282L01",
+     "target": "pam",
+     "isGhost": false
+    },
+    {
+     "known": "they still fight",
+     "legoId": "S1410L01",
+     "target": " maen nhw’n dal i gwffio",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0282L01",
+     "target": "pam"
+    },
+    {
+     "lego": "S1410L01",
+     "target": " maen nhw’n dal i gwffio"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1426L03B02",
+   "target": "maen nhw’n anhapus efo’i gilydd",
+   "known": "they’re unhappy with each other",
+   "newTarget": "maen nhw’n anhapus efo’n gilydd",
+   "audio": {
+    "known": "35e4aad3-0dde-412d-af85-2a24a0adb504",
+    "target1": "ab4970ce-40a8-414a-93cc-5efe180b826d",
+    "target2": "617ac087-5fd5-4bb4-8312-cb5a2e5cca20"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "ab4970ce-40a8-414a-93cc-5efe180b826d",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they’re unhappy",
+     "legoId": "S1426L03",
+     "target": "maen nhw’n anhapus",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1426L03",
+     "target": "maen nhw’n anhapus"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1426L03U06",
+   "target": "pam maen nhw’n anhapus efo’i gilydd?",
+   "known": "why are they unhappy with each other?",
+   "newTarget": "pam maen nhw’n anhapus efo’n gilydd?",
+   "audio": {
+    "known": "4652774f-f1dd-4677-a879-cc2574dd86d9",
+    "target1": "e355c1df-0d1b-4558-b461-dc6590b136a1",
+    "target2": "0aa87798-d3c4-469f-8860-86ba7152ffc8"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "e355c1df-0d1b-4558-b461-dc6590b136a1",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "why",
+     "legoId": "S0282L01",
+     "target": "pam",
+     "isGhost": false
+    },
+    {
+     "known": "they’re unhappy",
+     "legoId": "S1426L03",
+     "target": " maen nhw’n anhapus",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "?",
+     "isGhost": true
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0282L01",
+     "target": "pam"
+    },
+    {
+     "lego": "S1426L03",
+     "target": " maen nhw’n anhapus"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1426L03U01",
+   "target": "maen nhw’n dal i gwffio achos maen nhw’n anhapus efo’i gilydd",
+   "known": "they still fight because they’re unhappy with each other",
+   "newTarget": "maen nhw’n dal i gwffio achos maen nhw’n anhapus efo’n gilydd",
+   "audio": {
+    "known": "14355d10-2cc8-4c47-806f-118c0c438875",
+    "target1": "454c931f-29a2-4a7a-b5ca-6b9c6392558f",
+    "target2": "f82f870d-2fa5-460a-a342-0e7f1e8b7f96"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "454c931f-29a2-4a7a-b5ca-6b9c6392558f",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they still fight",
+     "legoId": "S1410L01",
+     "target": "maen nhw’n dal i gwffio",
+     "isGhost": false
+    },
+    {
+     "known": "because",
+     "legoId": "S0031L01",
+     "target": " achos",
+     "isGhost": false
+    },
+    {
+     "known": "they’re unhappy",
+     "legoId": "S1426L03",
+     "target": " maen nhw’n anhapus",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1410L01",
+     "target": "maen nhw’n dal i gwffio"
+    },
+    {
+     "lego": "S0031L01",
+     "target": " achos"
+    },
+    {
+     "lego": "S1426L03",
+     "target": " maen nhw’n anhapus"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1440L03U03",
+   "target": "tra maen nhw dal yn ifanc maen nhw’n dal i gwffio efo’i gilydd",
+   "known": "while they’re still young they still fight with each other",
+   "newTarget": "tra maen nhw dal yn ifanc maen nhw’n dal i gwffio efo’n gilydd",
+   "audio": {
+    "known": "91b7deaa-c75f-4552-bb89-75b7368dd1b9",
+    "target1": "8b2f8d04-8d4d-4270-9f7f-64a449479fc1",
+    "target2": "97e32e08-6b4f-4241-a924-53ad8399bee9"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "8b2f8d04-8d4d-4270-9f7f-64a449479fc1",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "while they’re still young",
+     "legoId": "S1440L03",
+     "target": "tra maen nhw dal yn ifanc",
+     "isGhost": false
+    },
+    {
+     "known": "they still fight",
+     "legoId": "S1410L01",
+     "target": " maen nhw’n dal i gwffio",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1440L03",
+     "target": "tra maen nhw dal yn ifanc"
+    },
+    {
+     "lego": "S1410L01",
+     "target": " maen nhw’n dal i gwffio"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1491L01U05",
+   "target": "dw i’n caru’r ffordd maen nhw’n dal i gwffio efo’i gilydd",
+   "known": "I love the way they still fight with each other",
+   "newTarget": "dw i’n caru’r ffordd maen nhw’n dal i gwffio efo’n gilydd",
+   "audio": {
+    "known": "1e801538-fa29-4ca9-8a5d-7784899a2983",
+    "target1": "b33b7585-2e1e-4eb2-9046-9fe5ceec5fba",
+    "target2": "940a6c86-9058-454f-8b13-f1d2b2b9402b"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "b33b7585-2e1e-4eb2-9046-9fe5ceec5fba",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "I love the way",
+     "legoId": "S1491L01",
+     "target": "dw i’n caru’r ffordd",
+     "isGhost": false
+    },
+    {
+     "known": "they still fight",
+     "legoId": "S1410L01",
+     "target": " maen nhw’n dal i gwffio",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1491L01",
+     "target": "dw i’n caru’r ffordd"
+    },
+    {
+     "lego": "S1410L01",
+     "target": " maen nhw’n dal i gwffio"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1501L05B02",
+   "target": "heb ddadlau efo’i gilydd",
+   "known": "without arguing with each other",
+   "newTarget": "heb ddadlau efo’n gilydd",
+   "audio": {
+    "known": "cb47e8c3-368b-4276-9ee9-7b2da018f401",
+    "target1": "fbd95171-a808-4c0d-9018-f9b87d1ccb54",
+    "target2": "a510dcbe-b61a-42ed-a91f-cea8023ef82f"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "fbd95171-a808-4c0d-9018-f9b87d1ccb54",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "without arguing",
+     "legoId": "S0283L05",
+     "target": "heb ddadlau",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0283L05",
+     "target": "heb ddadlau"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1501L05U05",
+   "target": "maen nhw isio chwarae efo’i gilydd heb ddadlau",
+   "known": "they want to play with each other without arguing",
+   "newTarget": "maen nhw isio chwarae efo’n gilydd heb ddadlau",
+   "audio": {
+    "known": "2553f337-a337-433b-bb49-cffbccadf112",
+    "target1": null,
+    "target2": "34a485c4-e979-4b0a-a941-afabcbaf8041"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": false,
+    "target2": false
+   },
+   "voices": {
+    "target1": null,
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": null,
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they want",
+     "legoId": "S0168L01",
+     "target": "maen nhw isio",
+     "isGhost": false
+    },
+    {
+     "known": "to play",
+     "legoId": "S0283L03",
+     "target": " chwarae",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "without arguing",
+     "legoId": "S0283L05",
+     "target": " heb ddadlau",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S0168L01",
+     "target": "maen nhw isio"
+    },
+    {
+     "lego": "S0283L03",
+     "target": " chwarae"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S0283L05",
+     "target": " heb ddadlau"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1502L05U05",
+   "target": "maen nhw’n dal i gwffio efo’i gilydd ar y ffordd yn hytrach nag yn yr ardd",
+   "known": "they still fight with each other on the road instead of in the garden",
+   "newTarget": "maen nhw’n dal i gwffio efo’n gilydd ar y ffordd yn hytrach nag yn yr ardd",
+   "audio": {
+    "known": "2eadcf94-1e73-4610-b74f-14314b43e2e9",
+    "target1": null,
+    "target2": "4ff074ab-b8e6-4a33-a196-c96917428844"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": false,
+    "target2": false
+   },
+   "voices": {
+    "target1": null,
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": null,
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "they still fight",
+     "legoId": "S1410L01",
+     "target": "maen nhw’n dal i gwffio",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S0294L04",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    },
+    {
+     "known": "on the road",
+     "legoId": "S1369L02",
+     "target": " ar y ffordd",
+     "isGhost": false
+    },
+    {
+     "known": "instead of",
+     "legoId": "S0284L05",
+     "target": " yn hytrach nag",
+     "isGhost": false
+    },
+    {
+     "known": "in the garden",
+     "legoId": "S1383L02",
+     "target": " yn yr ardd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1410L01",
+     "target": "maen nhw’n dal i gwffio"
+    },
+    {
+     "lego": "S0294L04",
+     "target": " efo’i gilydd"
+    },
+    {
+     "lego": "S1369L02",
+     "target": " ar y ffordd"
+    },
+    {
+     "lego": "S0284L05",
+     "target": " yn hytrach nag"
+    },
+    {
+     "lego": "S1383L02",
+     "target": " yn yr ardd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "seed",
+   "id": 1517,
+   "target": "ond wnaethon nhw adael efo’i gilydd",
+   "known": "but they left with each other",
+   "newTarget": "ond wnaethon nhw adael efo’n gilydd",
+   "audio": {
+    "known": "db244efd-1cdf-49d0-a8ae-527d2de3afff",
+    "target1": "40a32008-dcd2-4ef4-96e8-6f32ed0c9800",
+    "target2": "aa0d1150-0fe5-4c33-a9f2-76c4445eb3e7"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "40a32008-dcd2-4ef4-96e8-6f32ed0c9800",
+    "target2": null
+   },
+   "newTiles": null,
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "lego",
+   "id": "S1517L03",
+   "target": "efo’i gilydd",
+   "known": "with each other",
+   "newTarget": "efo’n gilydd",
+   "audio": {
+    "known": null,
+    "target1": "22583464-917c-43db-a75c-24e0a89be52d",
+    "target2": "c9f32f1f-c33a-4f94-a5c4-c2bd4c2f6ec7"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": false,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": {
+    "lego": "S1117L06",
+    "target1": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01",
+    "target2": "9414740d-0fca-418d-9a6e-b6d987411a86"
+   },
+   "expectAfter": {
+    "target1": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01",
+    "target2": "9414740d-0fca-418d-9a6e-b6d987411a86"
+   },
+   "newTiles": null,
+   "components": [
+    {
+     "known": "with each other",
+     "target": "efo’i gilydd"
+    }
+   ],
+   "newComponents": [
+    {
+     "known": "with each other",
+     "target": "efo’n gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1525L01U04",
+   "target": "es i i weld ond wnaethon nhw adael efo’i gilydd",
+   "known": "I went to check but they left with each other",
+   "newTarget": "es i i weld ond wnaethon nhw adael efo’n gilydd",
+   "audio": {
+    "known": "27c6bc8c-b3b5-4c83-b7e9-d3c07a80f15e",
+    "target1": null,
+    "target2": null
+   },
+   "presentation": null,
+   "keep": {
+    "target1": false,
+    "target2": false
+   },
+   "voices": {
+    "target1": null,
+    "target2": null
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": null,
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "I went to see",
+     "legoId": "S1371L01",
+     "target": "es i i weld",
+     "isGhost": false
+    },
+    {
+     "known": "but",
+     "legoId": "S0307L03",
+     "target": " ond",
+     "isGhost": false
+    },
+    {
+     "known": "they left",
+     "legoId": "S0294L03",
+     "target": " wnaethon nhw adael",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S1517L03",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1371L01",
+     "target": "es i i weld"
+    },
+    {
+     "lego": "S0307L03",
+     "target": " ond"
+    },
+    {
+     "lego": "S0294L03",
+     "target": " wnaethon nhw adael"
+    },
+    {
+     "lego": "S1517L03",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "no take of his: pin"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1557L02U06",
+   "target": "byddai’n well tasen nhw ddim yn chwarae efo’i gilydd",
+   "known": "it would be better for them not to play with each other",
+   "newTarget": "byddai’n well tasen nhw ddim yn chwarae efo’n gilydd",
+   "audio": {
+    "known": "f3d248a7-af2e-4f5e-b9e1-ac6fe3aff838",
+    "target1": "c6af0cb5-634d-4e8b-94f2-fbd7f1da831d",
+    "target2": "866bc1ea-3df5-48dd-a040-78e499d4c47f"
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": "human_aran_cym_n@cym_nv2_for_eng"
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "c6af0cb5-634d-4e8b-94f2-fbd7f1da831d",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "it would be better",
+     "legoId": "S1401L01",
+     "target": "byddai’n well",
+     "isGhost": false
+    },
+    {
+     "known": "them not to play",
+     "legoId": "S1557L02",
+     "target": " tasen nhw ddim yn chwarae",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S1517L03",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1401L01",
+     "target": "byddai’n well"
+    },
+    {
+     "lego": "S1557L02",
+     "target": " tasen nhw ddim yn chwarae"
+    },
+    {
+     "lego": "S1517L03",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "orphan take -> computed card"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1614L01U02",
+   "target": "ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’i gilydd",
+   "known": "we shouldn’t stop because it’s near where they still fight with each other",
+   "newTarget": "ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’n gilydd",
+   "audio": {
+    "known": "b634ad17-0feb-44eb-9d67-9a4ea033a92d",
+    "target1": "a7e66694-806e-48fb-830c-5823c8bdbdb9",
+    "target2": null
+   },
+   "presentation": null,
+   "keep": {
+    "target1": true,
+    "target2": false
+   },
+   "voices": {
+    "target1": "human_catrinlliar_cym_n@cym_nv2_for_eng",
+    "target2": null
+   },
+   "twin": null,
+   "expectAfter": {
+    "target1": "a7e66694-806e-48fb-830c-5823c8bdbdb9",
+    "target2": null
+   },
+   "newTiles": [
+    {
+     "known": "we shouldn’t",
+     "legoId": "S1404L01",
+     "target": "ddylen ni ddim",
+     "isGhost": false
+    },
+    {
+     "known": "to stop",
+     "legoId": "S0031L02",
+     "target": " stopio",
+     "isGhost": false
+    },
+    {
+     "known": "because",
+     "legoId": "S1605L01",
+     "target": " achos",
+     "isGhost": false
+    },
+    {
+     "known": "it’s near where",
+     "legoId": "S1614L01",
+     "target": " mae o’n agos at le",
+     "isGhost": false
+    },
+    {
+     "known": "they still fight",
+     "legoId": "S1410L01",
+     "target": " maen nhw’n dal i gwffio",
+     "isGhost": false
+    },
+    {
+     "known": "with each other",
+     "legoId": "S1517L03",
+     "target": " efo’n gilydd",
+     "isGhost": false
+    }
+   ],
+   "tilesBefore": [
+    {
+     "lego": "S1404L01",
+     "target": "ddylen ni ddim"
+    },
+    {
+     "lego": "S0031L02",
+     "target": " stopio"
+    },
+    {
+     "lego": "S1605L01",
+     "target": " achos"
+    },
+    {
+     "lego": "S1614L01",
+     "target": " mae o’n agos at le"
+    },
+    {
+     "lego": "S1410L01",
+     "target": " maen nhw’n dal i gwffio"
+    },
+    {
+     "lego": "S1517L03",
+     "target": " efo’i gilydd"
+    }
+   ],
+   "legacyTarget1": false,
+   "aranCard": "no take of his: pin"
+  }
+ ],
+ "ops": [
+  {
+   "op": "audio.update",
+   "audio_id": "55115eca-c54e-4633-bacf-04211beb4817",
+   "set": {
+    "text": "maen nhw’n dal i gwffio efo’n gilydd"
+   },
+   "expect": {
+    "text": "maen nhw’n dal i gwffio efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "63d6232f-91ea-47e7-8fd0-8039563bda11",
+   "set": {
+    "text": "cerdded efo’n gilydd nes ymlaen"
+   },
+   "expect": {
+    "text": "cerdded efo’i gilydd nes ymlaen"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "1cd3c830-af66-4a4e-855f-279454e55f8f",
+   "set": {
+    "text": "efo’n gilydd heno"
+   },
+   "expect": {
+    "text": "efo’i gilydd heno"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "a39787b2-fc6a-446a-8226-5618dc2116b7",
+   "set": {
+    "text": "cerdded efo’n gilydd"
+   },
+   "expect": {
+    "text": "cerdded efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "48d5e04a-ac5a-4474-917a-d063ff173998",
+   "set": {
+    "text": "oeddan nhw isio eistedd efo’n gilydd neithiwr"
+   },
+   "expect": {
+    "text": "oeddan nhw isio eistedd efo’i gilydd neithiwr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "16bd626c-18d6-4a40-be97-0f4eb39ce026",
+   "set": {
+    "text": "byddai’n braf cerdded efo’n gilydd heno"
+   },
+   "expect": {
+    "text": "byddai’n braf cerdded efo’i gilydd heno"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "4acabbd1-0744-4a23-b0f7-c857b153fddc",
+   "set": {
+    "text": "maen nhw isio byw efo’n gilydd flwyddyn nesa’"
+   },
+   "expect": {
+    "text": "maen nhw isio byw efo’i gilydd flwyddyn nesa’"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "7f8db63e-122c-435b-b7e6-df2535f36b04",
+   "set": {
+    "text": "byddai’n well byw efo’n gilydd"
+   },
+   "expect": {
+    "text": "byddai’n well byw efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "19198283-7c7a-433e-bd55-a4f3ebc32a7b",
+   "set": {
+    "text": "maen nhw’n dal i gwffio efo’n gilydd heddiw"
+   },
+   "expect": {
+    "text": "maen nhw’n dal i gwffio efo’i gilydd heddiw"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "80abcd73-d213-49bd-8203-1bd760812f25",
+   "set": {
+    "text": "pam maen nhw’n dal i gwffio efo’n gilydd?"
+   },
+   "expect": {
+    "text": "pam maen nhw’n dal i gwffio efo’i gilydd?"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "ab4970ce-40a8-414a-93cc-5efe180b826d",
+   "set": {
+    "text": "maen nhw’n anhapus efo’n gilydd"
+   },
+   "expect": {
+    "text": "maen nhw’n anhapus efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "e355c1df-0d1b-4558-b461-dc6590b136a1",
+   "set": {
+    "text": "pam maen nhw’n anhapus efo’n gilydd?"
+   },
+   "expect": {
+    "text": "pam maen nhw’n anhapus efo’i gilydd?"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "454c931f-29a2-4a7a-b5ca-6b9c6392558f",
+   "set": {
+    "text": "maen nhw’n dal i gwffio achos maen nhw’n anhapus efo’n gilydd"
+   },
+   "expect": {
+    "text": "maen nhw’n dal i gwffio achos maen nhw’n anhapus efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "8b2f8d04-8d4d-4270-9f7f-64a449479fc1",
+   "set": {
+    "text": "tra maen nhw dal yn ifanc maen nhw’n dal i gwffio efo’n gilydd"
+   },
+   "expect": {
+    "text": "tra maen nhw dal yn ifanc maen nhw’n dal i gwffio efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "b33b7585-2e1e-4eb2-9046-9fe5ceec5fba",
+   "set": {
+    "text": "dw i’n caru’r ffordd maen nhw’n dal i gwffio efo’n gilydd"
+   },
+   "expect": {
+    "text": "dw i’n caru’r ffordd maen nhw’n dal i gwffio efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "fbd95171-a808-4c0d-9018-f9b87d1ccb54",
+   "set": {
+    "text": "heb ddadlau efo’n gilydd"
+   },
+   "expect": {
+    "text": "heb ddadlau efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "40a32008-dcd2-4ef4-96e8-6f32ed0c9800",
+   "set": {
+    "text": "ond wnaethon nhw adael efo’n gilydd"
+   },
+   "expect": {
+    "text": "ond wnaethon nhw adael efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "c6af0cb5-634d-4e8b-94f2-fbd7f1da831d",
+   "set": {
+    "text": "byddai’n well tasen nhw ddim yn chwarae efo’n gilydd"
+   },
+   "expect": {
+    "text": "byddai’n well tasen nhw ddim yn chwarae efo’i gilydd"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "a7e66694-806e-48fb-830c-5823c8bdbdb9",
+   "set": {
+    "text": "ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’n gilydd"
+   },
+   "expect": {
+    "text": "ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’i gilydd"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 294,
+   "set": {
+    "target_text": "daeth y ddau ar eu pennau eu hunain ond wnaethon nhw adael efo’n gilydd"
+   },
+   "expect": {
+    "target_text": "daeth y ddau ar eu pennau eu hunain ond wnaethon nhw adael efo’i gilydd",
+    "known_audio_id": "f9e0d208-580a-4129-ade0-4e1c2866e5de",
+    "target1_audio_id": null,
+    "target2_audio_id": "af11bf3b-c155-4f87-be4f-34e728d4700a"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0294L04",
+   "set": {
+    "target_text": "efo’n gilydd"
+   },
+   "expect": {
+    "target_text": "efo’i gilydd",
+    "known_audio_id": "c1f256df-7d1d-4227-8d4f-c4fa179cfd56",
+    "target1_audio_id": "b35d1209-9fb7-4d2d-9b4f-ed42da255341",
+    "target2_audio_id": "e8a961d3-87d8-4f46-8e70-cd198022bf16",
+    "presentation_audio_id": "761cfb19-7b9d-47c9-84cd-6afb8080a6ba"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0294L04B03",
+   "set": {
+    "target_text": "wnaethon nhw adael efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "they left",
+      "legoId": "S0294L03",
+      "target": "wnaethon nhw adael",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "wnaethon nhw adael efo’i gilydd",
+    "known_audio_id": "8f749bf9-585d-4aec-bb54-5ce8c292471e",
+    "target1_audio_id": "0ac012bd-3699-4da1-a6d0-a52bb7b2adaf",
+    "target2_audio_id": "0a34c223-434d-4966-9c53-b39749c28804",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they left",
+      "legoId": "S0294L03",
+      "target": "wnaethon nhw adael",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0294L04B02",
+   "set": {
+    "target_text": "maen nhw’n trio siarad efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "they are trying",
+      "legoId": "S0177L01",
+      "target": "maen nhw’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to speak",
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw’n trio siarad efo’i gilydd",
+    "known_audio_id": "6ff0781d-2ea5-4b21-af4a-56dd8020ac5b",
+    "target1_audio_id": "112658f4-7d2a-4f0a-9688-8e1e95c76834",
+    "target2_audio_id": "2c3461f5-f6f4-473d-ab9e-cb5055c4ae33",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they are trying",
+      "legoId": "S0177L01",
+      "target": "maen nhw’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to speak",
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0294L04B04",
+   "set": {
+    "target_text": "wnaethon nhw adael efo’n gilydd ddoe",
+    "decomposition": [
+     {
+      "known": "they left",
+      "legoId": "S0294L03",
+      "target": "wnaethon nhw adael",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "yesterday",
+      "legoId": "S0078L01",
+      "target": " ddoe",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "wnaethon nhw adael efo’i gilydd ddoe",
+    "known_audio_id": "2ee5dcbc-c7cb-4803-abca-e249dc281bcb",
+    "target1_audio_id": "8f78117c-c99a-4c40-a7da-8067ba0a3006",
+    "target2_audio_id": "fefb6717-33a9-4b63-80ee-8512827f2690",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they left",
+      "legoId": "S0294L03",
+      "target": "wnaethon nhw adael",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "yesterday",
+      "legoId": "S0078L01",
+      "target": " ddoe",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0294L04B01",
+   "set": {
+    "target_text": "maen nhw’n trio dysgu efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "they are trying",
+      "legoId": "S0177L01",
+      "target": "maen nhw’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to learn",
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw’n trio dysgu efo’i gilydd",
+    "known_audio_id": "b240fe3f-519a-46c7-8b46-cc355c48ca02",
+    "target1_audio_id": "e25f48a8-21c9-4717-a786-b0a072ed523b",
+    "target2_audio_id": "63713dd5-8153-4066-ad93-8ede409d756b",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they are trying",
+      "legoId": "S0177L01",
+      "target": "maen nhw’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to learn",
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0295L01B02",
+   "set": {
+    "target_text": "daeth y ddau efo’n gilydd ond",
+    "decomposition": [
+     {
+      "known": "they both came",
+      "legoId": "S0294L01",
+      "target": "daeth y ddau",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "daeth y ddau efo’i gilydd ond",
+    "known_audio_id": "e07bb8d0-f056-4aa5-8473-41fcbabaac11",
+    "target1_audio_id": "37491d08-37e0-408f-bb44-61bef64484d6",
+    "target2_audio_id": "7bfc99b8-b139-4926-89f8-e61b5e689bcf",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they both came",
+      "legoId": "S0294L01",
+      "target": "daeth y ddau",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0295L01B01",
+   "set": {
+    "target_text": "daeth y ddau efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "they both came",
+      "legoId": "S0294L01",
+      "target": "daeth y ddau",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "daeth y ddau efo’i gilydd",
+    "known_audio_id": "be8be8ec-c363-4f95-b55c-5ae6f4fbce06",
+    "target1_audio_id": "b999baa9-0f5d-4528-8ab7-890260d6471e",
+    "target2_audio_id": "b9ee20cd-53f5-4067-bf0c-6795e0877870",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they both came",
+      "legoId": "S0294L01",
+      "target": "daeth y ddau",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0296L01B01",
+   "set": {
+    "target_text": "dw i heb weld nhw efo’n gilydd ers y flwyddyn newydd",
+    "decomposition": [
+     {
+      "known": "I haven’t seen",
+      "legoId": "S0296L01",
+      "target": "dw i heb weld",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "them",
+      "legoId": "S0188L02",
+      "target": " nhw",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "since",
+      "legoId": "S0267L02",
+      "target": " ers",
+      "isGhost": false
+     },
+     {
+      "known": "the new year",
+      "legoId": "S0293L04",
+      "target": " y flwyddyn newydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i heb weld nhw efo’i gilydd ers y flwyddyn newydd",
+    "known_audio_id": "a5fe5206-f78f-4b3f-80cd-24fbd81758db",
+    "target1_audio_id": "4974dd0c-9cf0-49c1-9edf-49c96ea001a8",
+    "target2_audio_id": "1f1eca3a-9678-45c6-a62b-08bcb1595a57",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "I haven’t seen",
+      "legoId": "S0296L01",
+      "target": "dw i heb weld",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "them",
+      "legoId": "S0188L02",
+      "target": " nhw",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "since",
+      "legoId": "S0267L02",
+      "target": " ers",
+      "isGhost": false
+     },
+     {
+      "known": "the new year",
+      "legoId": "S0293L04",
+      "target": " y flwyddyn newydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0297L02B04",
+   "set": {
+    "target_text": "dw i heb weld y teulu cyfan efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "I haven’t seen",
+      "legoId": "S0296L01",
+      "target": "dw i heb weld",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " y",
+      "isGhost": true
+     },
+     {
+      "known": "whole family",
+      "legoId": "S0297L02",
+      "target": " teulu cyfan",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i heb weld y teulu cyfan efo’i gilydd",
+    "known_audio_id": "274fa6c4-dc36-44cb-80ad-a93f9c1a8e24",
+    "target1_audio_id": "1d38bf44-fe38-4da9-9aac-693dce67d075",
+    "target2_audio_id": "0731b852-0b93-46c3-9e41-179af181f336",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "I haven’t seen",
+      "legoId": "S0296L01",
+      "target": "dw i heb weld",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " y",
+      "isGhost": true
+     },
+     {
+      "known": "whole family",
+      "legoId": "S0297L02",
+      "target": " teulu cyfan",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0302L01B05",
+   "set": {
+    "target_text": "wnaethon nhw adael efo'n gilydd mwy na thebyg",
+    "decomposition": [
+     {
+      "known": "they left",
+      "legoId": "S0294L03",
+      "target": "wnaethon nhw adael",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " efo'n",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " gilydd",
+      "isGhost": true
+     },
+     {
+      "known": "probably",
+      "legoId": "S0302L01",
+      "target": " mwy na thebyg",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "wnaethon nhw adael efo'i gilydd mwy na thebyg",
+    "known_audio_id": "00ae0923-49bb-418a-8bbe-640e131a10e7",
+    "target1_audio_id": "10470e41-307a-4733-b4a3-3d7d0b49d1e4",
+    "target2_audio_id": "ad87d629-1796-4046-8cfc-1010bea7b3a3",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they left",
+      "legoId": "S0294L03",
+      "target": "wnaethon nhw adael",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " efo'i",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " gilydd",
+      "isGhost": true
+     },
+     {
+      "known": "probably",
+      "legoId": "S0302L01",
+      "target": " mwy na thebyg",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 1410,
+   "set": {
+    "target_text": "maen nhw’n dal i gwffio efo’n gilydd"
+   },
+   "expect": {
+    "target_text": "maen nhw’n dal i gwffio efo’i gilydd",
+    "known_audio_id": "ac2206ad-e86f-4e37-b76d-2104e2bd1a94",
+    "target1_audio_id": "55115eca-c54e-4633-bacf-04211beb4817",
+    "target2_audio_id": "aa82240d-e074-4af0-b277-922a26bbf564"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1410L02",
+   "set": {
+    "target_text": "efo’n gilydd",
+    "components": [
+     {
+      "known": "with",
+      "target": "efo’n"
+     },
+     {
+      "known": "each other",
+      "target": "gilydd"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "efo’i gilydd",
+    "known_audio_id": null,
+    "target1_audio_id": "b35d1209-9fb7-4d2d-9b4f-ed42da255341",
+    "target2_audio_id": "e8a961d3-87d8-4f46-8e70-cd198022bf16",
+    "components": [
+     {
+      "known": "with",
+      "target": "efo’i"
+     },
+     {
+      "known": "each other",
+      "target": "gilydd"
+     }
+    ],
+    "presentation_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02B03",
+   "set": {
+    "target_text": "cerdded efo’n gilydd nes ymlaen",
+    "decomposition": [
+     {
+      "known": "to walk",
+      "legoId": "S1323L02",
+      "target": "cerdded",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S1410L02",
+      "target": " efo’n gilydd",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "later",
+      "legoId": "S1016L04",
+      "target": " nes ymlaen",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "cerdded efo’i gilydd nes ymlaen",
+    "known_audio_id": "7b3c36c7-04fa-4e60-8817-b9579a66e5ba",
+    "target1_audio_id": "63d6232f-91ea-47e7-8fd0-8039563bda11",
+    "target2_audio_id": "ffe0578b-64b2-46ad-9784-7f5d279d8df0",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "to walk",
+      "legoId": "S1323L02",
+      "target": "cerdded",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S1410L02",
+      "target": " efo’i gilydd",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "later",
+      "legoId": "S1016L04",
+      "target": " nes ymlaen",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02B01",
+   "set": {
+    "target_text": "efo’n gilydd heno",
+    "decomposition": [
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": "efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "efo’i gilydd heno",
+    "known_audio_id": "53ea22b0-3735-4826-ab6e-89f75d1d804d",
+    "target1_audio_id": "1cd3c830-af66-4a4e-855f-279454e55f8f",
+    "target2_audio_id": "bc241ac4-2b07-4bff-b66e-994393e38c0b",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": "efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02B02",
+   "set": {
+    "target_text": "cerdded efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "to walk",
+      "legoId": "S1323L02",
+      "target": "cerdded",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "cerdded efo’i gilydd",
+    "known_audio_id": "eba76ed8-3d94-41a6-af13-2d2457780ec5",
+    "target1_audio_id": "a39787b2-fc6a-446a-8226-5618dc2116b7",
+    "target2_audio_id": "184db7d8-c008-4a99-b1ad-04afb2a4574f",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "to walk",
+      "legoId": "S1323L02",
+      "target": "cerdded",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02B04",
+   "set": {
+    "target_text": "maen nhw’n dal i gwffio efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": "maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw’n dal i gwffio efo’i gilydd",
+    "known_audio_id": "ac2206ad-e86f-4e37-b76d-2104e2bd1a94",
+    "target1_audio_id": "55115eca-c54e-4633-bacf-04211beb4817",
+    "target2_audio_id": "aa82240d-e074-4af0-b277-922a26bbf564",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": "maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02C01",
+   "set": {
+    "target_text": "efo’n",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "efo’n",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "efo’i",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "efo’i",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02U05",
+   "set": {
+    "target_text": "oeddan nhw isio eistedd efo’n gilydd neithiwr",
+    "decomposition": [
+     {
+      "known": "they wanted",
+      "legoId": "S0186L01",
+      "target": "oeddan nhw isio",
+      "isGhost": false
+     },
+     {
+      "known": "to sit",
+      "legoId": "S0282L03",
+      "target": " eistedd",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "last night",
+      "legoId": "S0073L03",
+      "target": " neithiwr",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "oeddan nhw isio eistedd efo’i gilydd neithiwr",
+    "known_audio_id": "8846a99b-f664-49f9-ae75-9f7c3db328bb",
+    "target1_audio_id": "48d5e04a-ac5a-4474-917a-d063ff173998",
+    "target2_audio_id": "f541c4a0-0912-47d0-9bbc-c8e3d564de44",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they wanted",
+      "legoId": "S0186L01",
+      "target": "oeddan nhw isio",
+      "isGhost": false
+     },
+     {
+      "known": "to sit",
+      "legoId": "S0282L03",
+      "target": " eistedd",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "last night",
+      "legoId": "S0073L03",
+      "target": " neithiwr",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02U03",
+   "set": {
+    "target_text": "byddai’n braf cerdded efo’n gilydd heno",
+    "decomposition": [
+     {
+      "known": "it would be nice",
+      "legoId": "S1402L01",
+      "target": "byddai’n braf",
+      "isGhost": false
+     },
+     {
+      "known": "to walk",
+      "legoId": "S1323L02",
+      "target": " cerdded",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "byddai’n braf cerdded efo’i gilydd heno",
+    "known_audio_id": "8c342207-70d9-465e-857a-e1592e8eb9d1",
+    "target1_audio_id": "16bd626c-18d6-4a40-be97-0f4eb39ce026",
+    "target2_audio_id": "c5c7ea83-de17-4fe6-8ecf-94c9a0d1debd",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "it would be nice",
+      "legoId": "S1402L01",
+      "target": "byddai’n braf",
+      "isGhost": false
+     },
+     {
+      "known": "to walk",
+      "legoId": "S1323L02",
+      "target": " cerdded",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0089L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02U01",
+   "set": {
+    "target_text": "maen nhw isio byw efo’n gilydd flwyddyn nesa’",
+    "decomposition": [
+     {
+      "known": "they want",
+      "legoId": "S0168L01",
+      "target": "maen nhw isio",
+      "isGhost": false
+     },
+     {
+      "known": "live",
+      "legoId": "S0287L02",
+      "target": " byw",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "next year",
+      "legoId": "S1176L03",
+      "target": " flwyddyn nesa’",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw isio byw efo’i gilydd flwyddyn nesa’",
+    "known_audio_id": "5d4a5459-1594-416a-8b16-6279fbda77ed",
+    "target1_audio_id": "4acabbd1-0744-4a23-b0f7-c857b153fddc",
+    "target2_audio_id": "4b48df70-36df-4f31-8706-22f618c19986",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they want",
+      "legoId": "S0168L01",
+      "target": "maen nhw isio",
+      "isGhost": false
+     },
+     {
+      "known": "live",
+      "legoId": "S0287L02",
+      "target": " byw",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "next year",
+      "legoId": "S1176L03",
+      "target": " flwyddyn nesa’",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02U04",
+   "set": {
+    "target_text": "byddai’n well byw efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "it would be better",
+      "legoId": "S1401L01",
+      "target": "byddai’n well",
+      "isGhost": false
+     },
+     {
+      "known": "live",
+      "legoId": "S0287L02",
+      "target": " byw",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "byddai’n well byw efo’i gilydd",
+    "known_audio_id": "a19d4976-a6a7-4575-abf4-8ae49e6dac10",
+    "target1_audio_id": "7f8db63e-122c-435b-b7e6-df2535f36b04",
+    "target2_audio_id": "5167b58b-befc-47ba-8dba-997f54a7f219",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "it would be better",
+      "legoId": "S1401L01",
+      "target": "byddai’n well",
+      "isGhost": false
+     },
+     {
+      "known": "live",
+      "legoId": "S0287L02",
+      "target": " byw",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02U06",
+   "set": {
+    "target_text": "maen nhw’n dal i gwffio efo’n gilydd heddiw",
+    "decomposition": [
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": "maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "today",
+      "legoId": "S0083L02",
+      "target": " heddiw",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw’n dal i gwffio efo’i gilydd heddiw",
+    "known_audio_id": "29b98b3d-115b-49e2-8ed9-4d97084700a4",
+    "target1_audio_id": "19198283-7c7a-433e-bd55-a4f3ebc32a7b",
+    "target2_audio_id": "0f1776e1-a894-4e2b-bd96-6e011eaf8cb0",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": "maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "today",
+      "legoId": "S0083L02",
+      "target": " heddiw",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1410L02U02",
+   "set": {
+    "target_text": "pam maen nhw’n dal i gwffio efo’n gilydd?",
+    "decomposition": [
+     {
+      "known": "why",
+      "legoId": "S0282L01",
+      "target": "pam",
+      "isGhost": false
+     },
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": " maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "pam maen nhw’n dal i gwffio efo’i gilydd?",
+    "known_audio_id": "95d6ffc1-787c-4031-83e8-9a67a7670409",
+    "target1_audio_id": "80abcd73-d213-49bd-8203-1bd760812f25",
+    "target2_audio_id": "34664d2c-027c-45a0-be83-1f427e900878",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "why",
+      "legoId": "S0282L01",
+      "target": "pam",
+      "isGhost": false
+     },
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": " maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1426L03B02",
+   "set": {
+    "target_text": "maen nhw’n anhapus efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "they’re unhappy",
+      "legoId": "S1426L03",
+      "target": "maen nhw’n anhapus",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw’n anhapus efo’i gilydd",
+    "known_audio_id": "35e4aad3-0dde-412d-af85-2a24a0adb504",
+    "target1_audio_id": "ab4970ce-40a8-414a-93cc-5efe180b826d",
+    "target2_audio_id": "617ac087-5fd5-4bb4-8312-cb5a2e5cca20",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they’re unhappy",
+      "legoId": "S1426L03",
+      "target": "maen nhw’n anhapus",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1426L03U06",
+   "set": {
+    "target_text": "pam maen nhw’n anhapus efo’n gilydd?",
+    "decomposition": [
+     {
+      "known": "why",
+      "legoId": "S0282L01",
+      "target": "pam",
+      "isGhost": false
+     },
+     {
+      "known": "they’re unhappy",
+      "legoId": "S1426L03",
+      "target": " maen nhw’n anhapus",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "pam maen nhw’n anhapus efo’i gilydd?",
+    "known_audio_id": "4652774f-f1dd-4677-a879-cc2574dd86d9",
+    "target1_audio_id": "e355c1df-0d1b-4558-b461-dc6590b136a1",
+    "target2_audio_id": "0aa87798-d3c4-469f-8860-86ba7152ffc8",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "why",
+      "legoId": "S0282L01",
+      "target": "pam",
+      "isGhost": false
+     },
+     {
+      "known": "they’re unhappy",
+      "legoId": "S1426L03",
+      "target": " maen nhw’n anhapus",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1426L03U01",
+   "set": {
+    "target_text": "maen nhw’n dal i gwffio achos maen nhw’n anhapus efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": "maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "because",
+      "legoId": "S0031L01",
+      "target": " achos",
+      "isGhost": false
+     },
+     {
+      "known": "they’re unhappy",
+      "legoId": "S1426L03",
+      "target": " maen nhw’n anhapus",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw’n dal i gwffio achos maen nhw’n anhapus efo’i gilydd",
+    "known_audio_id": "14355d10-2cc8-4c47-806f-118c0c438875",
+    "target1_audio_id": "454c931f-29a2-4a7a-b5ca-6b9c6392558f",
+    "target2_audio_id": "f82f870d-2fa5-460a-a342-0e7f1e8b7f96",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": "maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "because",
+      "legoId": "S0031L01",
+      "target": " achos",
+      "isGhost": false
+     },
+     {
+      "known": "they’re unhappy",
+      "legoId": "S1426L03",
+      "target": " maen nhw’n anhapus",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1440L03U03",
+   "set": {
+    "target_text": "tra maen nhw dal yn ifanc maen nhw’n dal i gwffio efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "while they’re still young",
+      "legoId": "S1440L03",
+      "target": "tra maen nhw dal yn ifanc",
+      "isGhost": false
+     },
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": " maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "tra maen nhw dal yn ifanc maen nhw’n dal i gwffio efo’i gilydd",
+    "known_audio_id": "91b7deaa-c75f-4552-bb89-75b7368dd1b9",
+    "target1_audio_id": "8b2f8d04-8d4d-4270-9f7f-64a449479fc1",
+    "target2_audio_id": "97e32e08-6b4f-4241-a924-53ad8399bee9",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "while they’re still young",
+      "legoId": "S1440L03",
+      "target": "tra maen nhw dal yn ifanc",
+      "isGhost": false
+     },
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": " maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1491L01U05",
+   "set": {
+    "target_text": "dw i’n caru’r ffordd maen nhw’n dal i gwffio efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "I love the way",
+      "legoId": "S1491L01",
+      "target": "dw i’n caru’r ffordd",
+      "isGhost": false
+     },
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": " maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i’n caru’r ffordd maen nhw’n dal i gwffio efo’i gilydd",
+    "known_audio_id": "1e801538-fa29-4ca9-8a5d-7784899a2983",
+    "target1_audio_id": "b33b7585-2e1e-4eb2-9046-9fe5ceec5fba",
+    "target2_audio_id": "940a6c86-9058-454f-8b13-f1d2b2b9402b",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "I love the way",
+      "legoId": "S1491L01",
+      "target": "dw i’n caru’r ffordd",
+      "isGhost": false
+     },
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": " maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1501L05B02",
+   "set": {
+    "target_text": "heb ddadlau efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "without arguing",
+      "legoId": "S0283L05",
+      "target": "heb ddadlau",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "heb ddadlau efo’i gilydd",
+    "known_audio_id": "cb47e8c3-368b-4276-9ee9-7b2da018f401",
+    "target1_audio_id": "fbd95171-a808-4c0d-9018-f9b87d1ccb54",
+    "target2_audio_id": "a510dcbe-b61a-42ed-a91f-cea8023ef82f",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "without arguing",
+      "legoId": "S0283L05",
+      "target": "heb ddadlau",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1501L05U05",
+   "set": {
+    "target_text": "maen nhw isio chwarae efo’n gilydd heb ddadlau",
+    "decomposition": [
+     {
+      "known": "they want",
+      "legoId": "S0168L01",
+      "target": "maen nhw isio",
+      "isGhost": false
+     },
+     {
+      "known": "to play",
+      "legoId": "S0283L03",
+      "target": " chwarae",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "without arguing",
+      "legoId": "S0283L05",
+      "target": " heb ddadlau",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw isio chwarae efo’i gilydd heb ddadlau",
+    "known_audio_id": "2553f337-a337-433b-bb49-cffbccadf112",
+    "target1_audio_id": null,
+    "target2_audio_id": "34a485c4-e979-4b0a-a941-afabcbaf8041",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they want",
+      "legoId": "S0168L01",
+      "target": "maen nhw isio",
+      "isGhost": false
+     },
+     {
+      "known": "to play",
+      "legoId": "S0283L03",
+      "target": " chwarae",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "without arguing",
+      "legoId": "S0283L05",
+      "target": " heb ddadlau",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1502L05U05",
+   "set": {
+    "target_text": "maen nhw’n dal i gwffio efo’n gilydd ar y ffordd yn hytrach nag yn yr ardd",
+    "decomposition": [
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": "maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "on the road",
+      "legoId": "S1369L02",
+      "target": " ar y ffordd",
+      "isGhost": false
+     },
+     {
+      "known": "instead of",
+      "legoId": "S0284L05",
+      "target": " yn hytrach nag",
+      "isGhost": false
+     },
+     {
+      "known": "in the garden",
+      "legoId": "S1383L02",
+      "target": " yn yr ardd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "maen nhw’n dal i gwffio efo’i gilydd ar y ffordd yn hytrach nag yn yr ardd",
+    "known_audio_id": "2eadcf94-1e73-4610-b74f-14314b43e2e9",
+    "target1_audio_id": null,
+    "target2_audio_id": "4ff074ab-b8e6-4a33-a196-c96917428844",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": "maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S0294L04",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     },
+     {
+      "known": "on the road",
+      "legoId": "S1369L02",
+      "target": " ar y ffordd",
+      "isGhost": false
+     },
+     {
+      "known": "instead of",
+      "legoId": "S0284L05",
+      "target": " yn hytrach nag",
+      "isGhost": false
+     },
+     {
+      "known": "in the garden",
+      "legoId": "S1383L02",
+      "target": " yn yr ardd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 1517,
+   "set": {
+    "target_text": "ond wnaethon nhw adael efo’n gilydd"
+   },
+   "expect": {
+    "target_text": "ond wnaethon nhw adael efo’i gilydd",
+    "known_audio_id": "db244efd-1cdf-49d0-a8ae-527d2de3afff",
+    "target1_audio_id": "40a32008-dcd2-4ef4-96e8-6f32ed0c9800",
+    "target2_audio_id": "aa0d1150-0fe5-4c33-a9f2-76c4445eb3e7"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1517L03",
+   "set": {
+    "target_text": "efo’n gilydd",
+    "components": [
+     {
+      "known": "with each other",
+      "target": "efo’n gilydd"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "efo’i gilydd",
+    "known_audio_id": null,
+    "target1_audio_id": "22583464-917c-43db-a75c-24e0a89be52d",
+    "target2_audio_id": "c9f32f1f-c33a-4f94-a5c4-c2bd4c2f6ec7",
+    "components": [
+     {
+      "known": "with each other",
+      "target": "efo’i gilydd"
+     }
+    ],
+    "presentation_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1525L01U04",
+   "set": {
+    "target_text": "es i i weld ond wnaethon nhw adael efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "I went to see",
+      "legoId": "S1371L01",
+      "target": "es i i weld",
+      "isGhost": false
+     },
+     {
+      "known": "but",
+      "legoId": "S0307L03",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "they left",
+      "legoId": "S0294L03",
+      "target": " wnaethon nhw adael",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S1517L03",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "es i i weld ond wnaethon nhw adael efo’i gilydd",
+    "known_audio_id": "27c6bc8c-b3b5-4c83-b7e9-d3c07a80f15e",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "I went to see",
+      "legoId": "S1371L01",
+      "target": "es i i weld",
+      "isGhost": false
+     },
+     {
+      "known": "but",
+      "legoId": "S0307L03",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "they left",
+      "legoId": "S0294L03",
+      "target": " wnaethon nhw adael",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S1517L03",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1557L02U06",
+   "set": {
+    "target_text": "byddai’n well tasen nhw ddim yn chwarae efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "it would be better",
+      "legoId": "S1401L01",
+      "target": "byddai’n well",
+      "isGhost": false
+     },
+     {
+      "known": "them not to play",
+      "legoId": "S1557L02",
+      "target": " tasen nhw ddim yn chwarae",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S1517L03",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "byddai’n well tasen nhw ddim yn chwarae efo’i gilydd",
+    "known_audio_id": "f3d248a7-af2e-4f5e-b9e1-ac6fe3aff838",
+    "target1_audio_id": "c6af0cb5-634d-4e8b-94f2-fbd7f1da831d",
+    "target2_audio_id": "866bc1ea-3df5-48dd-a040-78e499d4c47f",
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "it would be better",
+      "legoId": "S1401L01",
+      "target": "byddai’n well",
+      "isGhost": false
+     },
+     {
+      "known": "them not to play",
+      "legoId": "S1557L02",
+      "target": " tasen nhw ddim yn chwarae",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S1517L03",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1614L01U02",
+   "set": {
+    "target_text": "ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’n gilydd",
+    "decomposition": [
+     {
+      "known": "we shouldn’t",
+      "legoId": "S1404L01",
+      "target": "ddylen ni ddim",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S0031L02",
+      "target": " stopio",
+      "isGhost": false
+     },
+     {
+      "known": "because",
+      "legoId": "S1605L01",
+      "target": " achos",
+      "isGhost": false
+     },
+     {
+      "known": "it’s near where",
+      "legoId": "S1614L01",
+      "target": " mae o’n agos at le",
+      "isGhost": false
+     },
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": " maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S1517L03",
+      "target": " efo’n gilydd",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ddylen ni ddim stopio achos mae o’n agos at le maen nhw’n dal i gwffio efo’i gilydd",
+    "known_audio_id": "b634ad17-0feb-44eb-9d67-9a4ea033a92d",
+    "target1_audio_id": "a7e66694-806e-48fb-830c-5823c8bdbdb9",
+    "target2_audio_id": null,
+    "presentation_audio_id": null,
+    "decomposition": [
+     {
+      "known": "we shouldn’t",
+      "legoId": "S1404L01",
+      "target": "ddylen ni ddim",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S0031L02",
+      "target": " stopio",
+      "isGhost": false
+     },
+     {
+      "known": "because",
+      "legoId": "S1605L01",
+      "target": " achos",
+      "isGhost": false
+     },
+     {
+      "known": "it’s near where",
+      "legoId": "S1614L01",
+      "target": " mae o’n agos at le",
+      "isGhost": false
+     },
+     {
+      "known": "they still fight",
+      "legoId": "S1410L01",
+      "target": " maen nhw’n dal i gwffio",
+      "isGhost": false
+     },
+     {
+      "known": "with each other",
+      "legoId": "S1517L03",
+      "target": " efo’i gilydd",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0294L04",
+   "slot": "presentation",
+   "audio_id": "761cfb19-7b9d-47c9-84cd-6afb8080a6ba"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0294L04B03",
+   "slot": "target1",
+   "audio_id": "0ac012bd-3699-4da1-a6d0-a52bb7b2adaf",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0294L04B02",
+   "slot": "target1",
+   "audio_id": "112658f4-7d2a-4f0a-9688-8e1e95c76834",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0294L04B04",
+   "slot": "target1",
+   "audio_id": "8f78117c-c99a-4c40-a7da-8067ba0a3006",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0294L04B01",
+   "slot": "target1",
+   "audio_id": "e25f48a8-21c9-4717-a786-b0a072ed523b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0295L01B02",
+   "slot": "target1",
+   "audio_id": "37491d08-37e0-408f-bb44-61bef64484d6",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0295L01B01",
+   "slot": "target1",
+   "audio_id": "b999baa9-0f5d-4528-8ab7-890260d6471e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0296L01B01",
+   "slot": "target1",
+   "audio_id": "4974dd0c-9cf0-49c1-9edf-49c96ea001a8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0297L02B04",
+   "slot": "target1",
+   "audio_id": "1d38bf44-fe38-4da9-9aac-693dce67d075",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "cym_nv2_for_eng:S0302L01B05",
+   "slot": "target1",
+   "audio_id": "10470e41-307a-4733-b4a3-3d7d0b49d1e4",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0294L04",
+   "slot": "target1",
+   "audio_id": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0294L04",
+   "slot": "target2",
+   "audio_id": "9414740d-0fca-418d-9a6e-b6d987411a86"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S1410L02",
+   "slot": "target1",
+   "audio_id": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S1410L02",
+   "slot": "target2",
+   "audio_id": "9414740d-0fca-418d-9a6e-b6d987411a86"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S1517L03",
+   "slot": "target1",
+   "audio_id": "3731ed51-88d3-45fe-8ffa-7faaff7f3e01"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S1517L03",
+   "slot": "target2",
+   "audio_id": "9414740d-0fca-418d-9a6e-b6d987411a86"
+  }
+ ]
+}
