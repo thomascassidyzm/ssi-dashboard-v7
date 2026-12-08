@@ -42,7 +42,7 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 - [ ] **Pod recast across many courses** (cs #794 gap 3) — stage: pods cast-write route, under `docs/pods/pod-migration-protocol.md` (never edit a live pod in place). Today it is a per-course hand run.
 - [ ] **Silent-slot fill as a queue policy** (cs #794 gap 4) — stage: audio queue, `tools/course-optimization/queue-audio-pass.cjs` → the ONE audio route. Needs a read-only census of silent slots per course that feeds `--append` passes; check first whether the audio worker already fills every missing slot in a queued pass.
 - [ ] **Phrase top-up of a live course against existing LEGOs** (cs #794 gap 5) — stage: generate, `POST /phrases/v3/generate/:course` (per LEGO today, honours holds). Needs a course-wide driver that only calls it for LEGOs under the floors (≥4 BUILD + ≥5 USE), and is idempotent and resumable through the supervisor.
-- [ ] **Allowance pacing for the build supervisor** (cs #794 gap 1 remainder) — stage: `currentMaxBuilds()` in course-builder. The retired works layer paced by weekly allowance (behind 4 / on pace 2 / ahead 1); concurrency now rests on the box load gate only.
+- [x] **Allowance pacing for the build supervisor** (done cs #794·AR link C, b9298bfd6) (cs #794 gap 1 remainder) — stage: `currentMaxBuilds()` in course-builder. The retired works layer paced by weekly allowance (behind 4 / on pace 2 / ahead 1); concurrency now rests on the box load gate only.
 
 - [x] @codex-328aq 12-07 **Dan/Eleri rebuild survives swap clearing** — `cs/328-enhancement-swap-clear`: RAM/PSI guards, retryable capacity pauses and recovery tests; landing/restart still pending.
 
