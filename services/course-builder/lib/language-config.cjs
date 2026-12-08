@@ -190,8 +190,32 @@ function isParticle(target) {
  * Estimate syllable count for a text in the target language.
  * Uses chars-per-syllable ratio as a language-aware proxy.
  */
+/**
+ * English syllables counted, not estimated (popty-only chain link 1): the chars/3.8 estimate under-counted English
+ * targets ("How many people do you know who like watching television" is 17, the estimate said 12), so English LEGOs
+ * over the 8-syllable cap got through. Vowel groups per word, silent final -e and non-syllabic -es/-ed dropped,
+ * consonant+le kept; every word at least 1; a digit run counts one per digit.
+ */
+const EN_SYLLABLE_EXCEPTIONS = { business: 2, idea: 3, ideas: 3, area: 3, areas: 3, being: 2, create: 2, created: 3, quiet: 2, science: 2, video: 3, radio: 3, piano: 3, poem: 2, real: 1, really: 2, every: 2, everything: 3, everyone: 3, different: 3, interesting: 3, family: 3, evening: 2, favourite: 3, favorite: 3, chocolate: 2, vegetable: 3, restaurant: 3, comfortable: 3 };
+function englishSyllables(text) {
+  let n = 0;
+  for (const raw of String(text || '').toLowerCase().replace(/[’‘]/g, "'").match(/[a-z']+|\d+/g) || []) {
+    if (/^\d+$/.test(raw)) { n += raw.length; continue; }
+    let w = raw.replace(/'(s|d|ll|re|ve|m|t)$/, '').replace(/'/g, '');
+    if (!w) continue;
+    if (EN_SYLLABLE_EXCEPTIONS[w]) { n += EN_SYLLABLE_EXCEPTIONS[w]; continue; }
+    if (w.length <= 3) { n += 1; continue; }
+    w = w.replace(/([^aeiouy])e(ly|ful|ment|ness|less|thing|times?|where|body|way|day|work|place|room|ward)$/, '$1$2')
+    w = w.replace(/(?:[^laeiouy]es|[^tdaeiouy]ed|[^laeiouy]e)$/, (m) => m[0]).replace(/^y/, '');
+    const groups = (w.match(/[aeiouy]+/g) || []).length;
+    n += Math.max(1, groups);
+  }
+  return n;
+}
+
 function estimateSyllables(text, courseCode) {
   if (!text) return 0;
+  if (getTargetLang(String(courseCode || '')) === 'eng') return englishSyllables(text);
   const charsPerSyl = getCharsPerSyllable(courseCode);
   const cleaned = text.trim().replace(/[^\p{L}\p{N}\s]/gu, '');
   return Math.round(cleaned.length / charsPerSyl);
@@ -233,5 +257,6 @@ module.exports = {
   getGoldenSeedCount,
   MAX_LEGO_SYLLABLES,
   estimateSyllables,
+  englishSyllables,
   checkLegoSyllables,
 };

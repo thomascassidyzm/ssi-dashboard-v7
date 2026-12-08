@@ -11,9 +11,9 @@
  *   d) we work on only one course at a time
  *
  * THREE QUESTIONS, each one existing detector, unchanged:
- *   Heard         does each LEGO have audio?               silent_lego            (tools/nightly-course-scan/detectors.cjs)
+ *   Heard         does each LEGO have audio?               silent_lego            (rule registry, lib/rules/detectors.cjs)
  *   One thing     does one prompt lead to only one target?  zut_lego               (the #447 kit's rule: normalizeForZUT)
- *   Parts add up  are its parts actually in it?             component_not_in_lego  (tools/nightly-course-scan/detectors.cjs)
+ *   Parts add up  are its parts actually in it?             component_not_in_lego  (rule registry, lib/rules/detectors.cjs)
  * Nothing else is looked at. It replaces the retired nightly scan + judge (cs #237·AL / #387·AL), which looked at 42
  * families of which ~96% were outside the premise.
  *
@@ -34,7 +34,8 @@ const R = path.resolve(__dirname, '../..')
 const { evidencePath } = require(R + '/tools/lib/evidence-path.cjs')
 const { normalizeForZUT } = require(R + '/services/course-builder/lib/text-normalization.cjs')
 const { isChinese } = require(R + '/services/course-builder/lib/language-config.cjs')
-const DET = require(R + '/tools/nightly-course-scan/detectors.cjs')
+const DET = require(R + '/services/course-builder/lib/rules/detectors.cjs')
+const { ruleFor } = require(R + '/services/course-builder/lib/rule-registry.cjs')
 
 // ssi-learning-app api/_utils/audioAccess.ts: BIG_10.includes(target) || target === 'cym'
 const BIG_10 = ['eng', 'spa', 'fra', 'deu', 'ita', 'por', 'zho', 'jpn', 'ara', 'kor']
@@ -45,6 +46,8 @@ const QUESTIONS = [
   { key: 'zut_lego', name: 'One thing', ask: 'does one prompt lead to only one target?' },
   { key: 'component_not_in_lego', name: 'Parts add up', ask: 'are its parts actually in it?' },
 ]
+// Each question is a rule-registry family (services/course-builder/lib/rule-registry.cjs): one list, scan and gate.
+for (const q of QUESTIONS) if (!ruleFor(q.key)) throw new Error(`lego-check: ${q.key} is not a rule-registry family`)
 
 function oneThing(D) {
   const spaceless = isChinese(D.course)

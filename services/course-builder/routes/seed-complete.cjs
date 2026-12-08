@@ -27,6 +27,7 @@ const {
   loadPairContract, checkKnownSide, isKnownVocabBreach, compileKnownContract, stemKnownGloss, tokenizeKnown,
   checkBuildRecombination, checkBuildBasketTeachesWord,
 } = require('../lib/validation.cjs');
+const ruleRegistry = require('../lib/rule-registry.cjs');
 // A sector segment is its own course code but one course to the learner, so the
 // ZUT gate is fed the whole family (sector-helix §5b/§6). Null for every course
 // that has no registry row — i.e. all 130 today — and the checks then run the
@@ -1290,6 +1291,23 @@ module.exports = function seedCompleteRoutes(ctx) {
         }
       }
 
+      // 2b. THE SEED IS A USE ROW — by construction (rule registry family seed_is_use, canon P26). Before the vocab
+      // and ZUT gates so they see it. If no new LEGO's use[] already holds the seed pair, a BUILD row holding it moves
+      // to use[], else the seed is appended to the LAST new LEGO's use[] (every LEGO tiles the seed, so it contains it).
+      {
+        const dupIds = new Set(duplicateLegos.map(d => d.lego_id));
+        const fresh = legos.filter(l => usesBuildUseFormat(l) && !dupIds.has(`${seedId}L${String(l.idx).padStart(2, '0')}`))
+          .sort((a, b) => a.idx - b.idx);
+        const seedKey = (p) => `${String(p.known || '').trim().toLowerCase()} | ${normalizePhrase(p.target || '')}`;
+        const want = seedKey({ known: known_text, target: target_text });
+        if (fresh.length && !fresh.some(l => (l.use || []).some(p => seedKey(p) === want))) {
+          for (const l of fresh) l.build = (l.build || []).filter(p => seedKey(p) !== want);
+          const last = fresh[fresh.length - 1];
+          last.use = [...(last.use || []), { known: known_text, target: target_text, score: 8, source: 'seed_sentence' }];
+          console.log(`  ${seedId}: seed appended as a USE row of L${String(last.idx).padStart(2, '0')} (rule registry seed_is_use)`);
+        }
+      }
+
       // 3. VOCAB VALIDATION
       // Sort LEGOs by idx so vocab accumulates in correct order —
       // prevents forward references (L2 phrase using L3's vocab)
@@ -1794,6 +1812,18 @@ module.exports = function seedCompleteRoutes(ctx) {
         }
       }
 
+      // 4b. RULE REGISTRY — the one list the scan also runs (lib/rule-registry.cjs). Families whose write enforcement
+      // is 'registry' run over this seed: blocks refuse the seed with the rows named, warns ride along.
+      if (!SKIP_VALIDATION) {
+        const dupIdx = new Set(legos.filter(l => duplicateLegos.some(d => d.lego_id === `${seedId}L${String(l.idx).padStart(2, '0')}`)).map(l => l.idx));
+        const reg = await ruleRegistry.runSeed(ruleRegistry.seedDump(course_code, seed_number, known_text, target_text, legos, dupIdx), { course_code, seed_number });
+        for (const h of reg.block) {
+          errors.push({ type: 'rule_registry', family: h.family, message: `${h.id || seedId}: ${h.family} (${ruleRegistry.ruleFor(h.family).canon})`, detail: h });
+        }
+        for (const h of reg.warn) warnings.push({ type: 'rule_registry', family: h.family, detail: h });
+        if (reg.block.length) console.log(`✗ ${seedId}: RULE REGISTRY - ${reg.block.map(h => h.family).join(', ')}`);
+      }
+
       // 5. PHRASE COMPLEXITY (warning only)
       {
         for (const lego of legos) {
@@ -2086,6 +2116,7 @@ module.exports = function seedCompleteRoutes(ctx) {
               lego_position: computeLegoPosition(p.target, lego.target),
               metadata: {
                 format: 'build_use',
+                ...(p.source ? { source: p.source } : {}),
                 score: p.score,
                 scored_at: new Date().toISOString(),
               },

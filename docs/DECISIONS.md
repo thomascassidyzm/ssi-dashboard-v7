@@ -1,3 +1,26 @@
+## 2026-12-08 — One rule registry for the write gate and the scan (popty-only chain link 1, plan d/45f826b6)
+
+`services/course-builder/lib/rule-registry.cjs` lists every rule family once (50: the #447 families, the nightly
+detectors, the registry's new ones, two jury slots) with scope, severity and write enforcement. The scan
+(`tools/registry-scan`) and `POST /api/seed/complete` (§4b) run the SAME detector code: the route builds a one-seed
+dump with `seedDump()`, the scan reads the nightly copy. `coverage()` reports `one_list` — the done-test of step 1.
+Forks taken:
+- Registry is its own file beside validation.cjs, re-used by the route, not merged into validation.cjs (one list,
+  one import; validation.cjs untouched so the tiling/ZUT/vocab gates stay as they are).
+- Detectors moved to `services/course-builder/lib/rules/`; `tools/nightly-course-scan/detectors.cjs` and
+  `ops/paid-cleanup-scan-447/detect.cjs` stay as thin shims/CLIs so ops tools keep working.
+- New families: seed_is_use (the route now appends the seed to the last new LEGO's USE by construction),
+  law_floor 4 BUILD + 5 USE from S4 (hard stop), bare_feature_debut, filler_template, en_grammar (the
+  deterministic part of Tom's grammar bar: "no grammar errors in either language… must NOT BE WRONG"), basket dup,
+  one-word-swap twins. Each pattern carries a known positive and is calibrated at load.
+- lawFloor (4/5) sits beside phraseFloor (3/5, phrase-structure.cjs) — the kai-loop clash pass keeps 3/5 tonight.
+- English targets now count syllables with an English counter (`englishSyllables`), tightening the 8-syllable cap.
+- A grammar hit on the canonical seed text only warns: the seed cannot be reworded, so it must never deadlock.
+- Not decidable at write time (scan only): empty_audio, silent_lego, garble_tail, greedy_intro, lex:*.
+- Not wired into course-edit-ops (Kai's changeset door) yet — link 4/step 6. Quality-census is an on-demand hand
+  census, not the scan, so it is outside the list. Jury slots (`registerJury`) stay empty until link 4.
+Shakedown, deu_for_zho copy: 0.33 s, 119 MB; law_floor 599, use_frame_repeat 411, thin_debut 282, seed_is_use 63.
+
 ## 2026-12-08 — Every claudeChat call runs lean: no tools, no transcript, no harness (cs #749)
 
 Tom: "No wonder we're spanking through so many tokens these days. Fix this immediately." Popty made ~8,250 `claude
