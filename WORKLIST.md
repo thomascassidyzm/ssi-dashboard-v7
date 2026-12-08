@@ -71,6 +71,8 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-125ap 12-04 **Per-human-voice Resemble option and protected nightly Dan/Eleri raw rebuild** — deployed; Dan/Eleri on, 17,558-clip cohort, guarded 00:30 London batch and 07:00 counts; live smoke 1 rebuilt / 1 held.
 
+- [~] @codex-304 12-08 **Defer deploys during active booth uploads without starving course applies** — `cs/304-booth-drain-defer`; distinguish take requests from other in-flight work.
+
 ## 🤔 Areas to think through   (open design — link the think-piece)
 
 - [ ] **Big-10 semi-builds** — `X_for_eng` + `eng_for_X` for the top combinations, parallelised across agents (more tokens, not more days). What's the right fan-out + cost ceiling? → `docs/course-optimization/WORKLIST.md`
