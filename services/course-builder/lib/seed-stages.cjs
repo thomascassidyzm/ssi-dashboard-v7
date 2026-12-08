@@ -26,7 +26,7 @@ const { getLanguageName, getKnownLang } = require('./language-config.cjs')
 const { phraseFloor } = require('./phrase-structure.cjs')
 
 const STAGE_VERSION = { translate: 1, decompose: 1 }
-const PROMPT_VERSION = { translate: 't1', decompose: 'd2' }
+const PROMPT_VERSION = { translate: 't1', decompose: 'd3' }
 const API = process.env.COURSE_BUILDER_URL || 'http://localhost:3471/api'
 const IDENTITY = { 'x-agent-id': 'course-pipeline', 'x-agent-role': 'checker', 'content-type': 'application/json' }
 const MAX_RETRIES = 2
@@ -123,6 +123,7 @@ async function translateSeed(course, seed, english, opts = {}) {
 // words and one-word-swap twins and was refused three times on both shadow courses. The count now reads the validator's own
 // ramp (phrase-structure.cjs phraseFloor): seeds 1-3 write only the distinct phrases their tiny vocabulary allows, never
 // fewer than the floor; seed 4 on keeps 4 BUILD + 5 USE (Tom's floor, 2026-06-16).
+// d3: duplicates ignore punctuation (a BUILD "Can you" + USE "Can you?" refused zho S1 three times); the seed is the last LEGO's USE.
 function phraseCountLine(seedNumber) {
   if (seedNumber > 3) return 'For EACH LEGO write at least 4 BUILD and at least 5 USE phrases ({known, target}):'
   const first = phraseFloor(seedNumber, 1), rest = phraseFloor(seedNumber, 2)
@@ -153,6 +154,8 @@ function decomposePrompt(course, seed, inventory, extra, errors) {
     '- Every phrase contains its LEGO\'s exact target text.',
     '- The course API refuses: two phrases with the same target in one LEGO; USE twins that differ by one swapped word;',
     '  the LEGO (or one of its USE phrases) with a tacked-on ", tag"; the bare LEGO repeated as a phrase; any word not in the vocabulary.',
+    '  Duplicates ignore case and punctuation: a BUILD "can you" and a USE "Can you?" in one LEGO are the same phrase — write one.',
+    '- The seed sentence itself is played as a USE of the LAST LEGO: put it there exactly as given, and nowhere else.',
     '',
     'Already-introduced LEGOs (known = target):',
     inv,

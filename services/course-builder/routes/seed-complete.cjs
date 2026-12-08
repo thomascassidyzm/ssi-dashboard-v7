@@ -1305,7 +1305,10 @@ module.exports = function seedCompleteRoutes(ctx) {
         const dupIds = new Set(duplicateLegos.map(d => d.lego_id));
         const fresh = legos.filter(l => usesBuildUseFormat(l) && !dupIds.has(`${seedId}L${String(l.idx).padStart(2, '0')}`))
           .sort((a, b) => a.idx - b.idx);
-        const seedKey = (p) => `${String(p.known || '').trim().toLowerCase()} | ${normalizePhrase(p.target || '')}`;
+        // Both sides compare the way the within-LEGO duplicate gate does (normalizeForContainment). Link 5 (2026-12-08):
+        // known compared by lowercase only, so a model USE "Aspetta un attimo" missed the seed "Aspetta un attimo." and the
+        // seed was appended a second time — then the duplicate gate refused the row this step had just made.
+        const seedKey = (p) => `${normalizeForContainment(String(p.known || '').trim())} | ${normalizeForContainment(String(p.target || '').trim())}`;
         const want = seedKey({ known: known_text, target: target_text });
         if (fresh.length && !fresh.some(l => (l.use || []).some(p => seedKey(p) === want))) {
           for (const l of fresh) l.build = (l.build || []).filter(p => seedKey(p) !== want);
