@@ -17,7 +17,7 @@ const { emitProgress } = require('../../shared/emit-progress.cjs');
 const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
 const { finalizeJob, isProcessAlive, ownsPid } = require('../lib/build-job-runtime.cjs');
 const { cancelScheduledResumes } = require('../lib/build-manager.cjs');
-const { alternativeAccount, bulkPace } = require('../../shared/claude-config.cjs');
+const { alternativeAccount } = require('../../shared/claude-config.cjs');
 const { maxConcurrentBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
 
 /**
@@ -83,29 +83,12 @@ module.exports = function (ctx) {
     return null;
   }
   /**
-   * WEEKLY_PACE stop (cs #499): the v4 phrase door held the build because EVERY SSi account
-   * is ahead of its weekly pace. Never fast-switch — the pace covers claude@ and kai-gmail
-   * alike, so another account hits the same wall. Restart at the pace's resume_at + 1 min,
-   * any account. Time from the run's own log if printed; else the live gauge (bulkPace(),
-   * the same function the door asks); if the gauge says go, a minute from now; if the gauge
-   * cannot be read, retry in 6 hours rather than leave the build stopped for days (27-30 Nov
-   * slk_for_eng sat at seed 7 that way). A restart that meets the pace again is held again
-   * with a new later resume_at, so this cannot loop fast.
+   * WEEKLY_PACE stop: a run whose log still says WEEKLY_PACE (a builder briefed before #477·AR, or a
+   * row stopped before it). The door no longer pauses on pace (r-2026-11-19: pace only steers which
+   * account), so there is nothing to wait for: restart a minute from now, from where it stopped.
    */
-  const PACE_UNKNOWN_RETRY_MS = 6 * 3600e3;
   function decidePaceResume(outcome, now) {
-    let atMs = outcome.reset_at ? Date.parse(outcome.reset_at) : NaN;
-    let source = 'log';
-    if (Number.isNaN(atMs)) {
-      try {
-        const pace = (ctx.bulkPace || bulkPace)();
-        atMs = pace ? Date.parse(pace.resumeAt) : now.getTime();
-        source = pace ? 'live_pace' : 'pace_lifted';
-      } catch { atMs = NaN; }
-      if (Number.isNaN(atMs)) { atMs = now.getTime() + PACE_UNKNOWN_RETRY_MS - 60e3; source = 'default_6h'; }
-    }
-    atMs = Math.max(atMs, now.getTime());
-    return { state: 'scheduled', at: new Date(atMs + 60e3).toISOString(), switch_account: false, exclude: [], reason: 'weekly_pace', at_source: source, decided_at: now.toISOString() };
+    return { state: 'scheduled', at: new Date(now.getTime() + 60e3).toISOString(), switch_account: false, exclude: [], reason: 'weekly_pace', at_source: 'no_pace_hold', decided_at: now.toISOString() };
   }
   /**
    * MID-COURSE EXIT (cs #558). A builder that meets a HELD_FOR_REVIEW LEGO is told to skip it and
