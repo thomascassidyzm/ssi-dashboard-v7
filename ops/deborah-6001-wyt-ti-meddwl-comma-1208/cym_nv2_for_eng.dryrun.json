@@ -1,0 +1,374 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "36767e01-9af0-4661-a5b6-e408dc0f997b"
+    },
+    "before": {
+     "id": "36767e01-9af0-4661-a5b6-e408dc0f997b",
+     "course_code": "cym_nv2_for_eng",
+     "text": "she felt like talking do you think?",
+     "text_normalized": "she felt like talking do you think?",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/7B900FB0-D10C-46FB-96EC-B035D6C59403.mp3",
+     "duration_ms": 2490,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T17:20:35.582Z",
+     "lego_id": null,
+     "text_stripped": "she felt like talking do you think",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.48,
+       0.928,
+       1.184,
+       1.76,
+       1.888,
+       2.016,
+       2.4
+      ],
+      "words": [
+       "she",
+       "felt",
+       "like",
+       "talking",
+       "do",
+       "you",
+       "think?"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.48,
+       0.992,
+       1.185,
+       1.824,
+       1.952,
+       2.016
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "36767e01-9af0-4661-a5b6-e408dc0f997b",
+     "course_code": "cym_nv2_for_eng",
+     "text": "she felt like talking, do you think?",
+     "text_normalized": "she felt like talking, do you think?",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/7B900FB0-D10C-46FB-96EC-B035D6C59403.mp3",
+     "duration_ms": 2490,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T17:20:35.582Z",
+     "lego_id": null,
+     "text_stripped": "she felt like talking do you think",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.48,
+       0.928,
+       1.184,
+       1.76,
+       1.888,
+       2.016,
+       2.4
+      ],
+      "words": [
+       "she",
+       "felt",
+       "like",
+       "talking",
+       "do",
+       "you",
+       "think?"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.48,
+       0.992,
+       1.185,
+       1.824,
+       1.952,
+       2.016
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "702a8fe3-4bde-404c-b143-4e08870302f3"
+    },
+    "before": {
+     "id": "702a8fe3-4bde-404c-b143-4e08870302f3",
+     "course_code": "cym_nv2_for_eng",
+     "text": "oedd hi’n teimlo fel siarad wyt ti’n meddwl?",
+     "text_normalized": "oedd hi’n teimlo fel siarad wyt ti’n meddwl?",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/09544B7C-0291-4733-AF18-3C00423FEC77.mp3",
+     "duration_ms": 3460,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T11:05:19.787Z",
+     "lego_id": null,
+     "text_stripped": "oedd hi’n teimlo fel siarad wyt ti’n meddwl",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "702a8fe3-4bde-404c-b143-4e08870302f3",
+     "course_code": "cym_nv2_for_eng",
+     "text": "oedd hi’n teimlo fel siarad, wyt ti’n meddwl?",
+     "text_normalized": "oedd hi’n teimlo fel siarad, wyt ti’n meddwl?",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/09544B7C-0291-4733-AF18-3C00423FEC77.mp3",
+     "duration_ms": 3460,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T11:05:19.787Z",
+     "lego_id": null,
+     "text_stripped": "oedd hi’n teimlo fel siarad wyt ti’n meddwl",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "5000d5c6-84a4-4692-aaa3-6650ec96338a"
+    },
+    "before": {
+     "id": "5000d5c6-84a4-4692-aaa3-6650ec96338a",
+     "course_code": "cym_nv2_for_eng",
+     "text": "oedd hi’n teimlo fel siarad wyt ti’n meddwl?",
+     "text_normalized": "oedd hi’n teimlo fel siarad wyt ti’n meddwl?",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/8C5D306A-6689-4CA3-9B53-2EB0F8202F8D.mp3",
+     "duration_ms": 2901,
+     "file_size_bytes": null,
+     "created_at": "2026-10-21T11:53:57.758Z",
+     "lego_id": null,
+     "text_stripped": "oedd hi’n teimlo fel siarad wyt ti’n meddwl",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "5000d5c6-84a4-4692-aaa3-6650ec96338a",
+     "course_code": "cym_nv2_for_eng",
+     "text": "oedd hi’n teimlo fel siarad, wyt ti’n meddwl?",
+     "text_normalized": "oedd hi’n teimlo fel siarad, wyt ti’n meddwl?",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/8C5D306A-6689-4CA3-9B53-2EB0F8202F8D.mp3",
+     "duration_ms": 2901,
+     "file_size_bytes": null,
+     "created_at": "2026-10-21T11:53:57.758Z",
+     "lego_id": null,
+     "text_stripped": "oedd hi’n teimlo fel siarad wyt ti’n meddwl",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1363L01U03"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1363L01U03",
+     "seed_number": 1363,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she felt like talking do you think?",
+     "target_text": "oedd hi’n teimlo fel siarad wyt ti’n meddwl?",
+     "known_audio_id": "36767e01-9af0-4661-a5b6-e408dc0f997b",
+     "target1_audio_id": "702a8fe3-4bde-404c-b143-4e08870302f3",
+     "target2_audio_id": "5000d5c6-84a4-4692-aaa3-6650ec96338a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1363L01U03",
+     "seed_number": 1363,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she felt like talking, do you think?",
+     "target_text": "oedd hi’n teimlo fel siarad, wyt ti’n meddwl?",
+     "known_audio_id": "36767e01-9af0-4661-a5b6-e408dc0f997b",
+     "target1_audio_id": "702a8fe3-4bde-404c-b143-4e08870302f3",
+     "target2_audio_id": "5000d5c6-84a4-4692-aaa3-6650ec96338a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1363L01U03",
+    "set": {
+     "known_text": "she felt like talking do you think?",
+     "target_text": "oedd hi’n teimlo fel siarad wyt ti’n meddwl?",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "oedd",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " hi’n",
+       "isGhost": true
+      },
+      {
+       "known": "felt like talking",
+       "legoId": "S1363L01",
+       "target": " teimlo fel siarad",
+       "isGhost": false
+      },
+      {
+       "known": "do you think?",
+       "legoId": "S0202L02",
+       "target": " wyt ti’n meddwl?",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "5000d5c6-84a4-4692-aaa3-6650ec96338a",
+    "set": {
+     "text": "oedd hi’n teimlo fel siarad wyt ti’n meddwl?"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "702a8fe3-4bde-404c-b143-4e08870302f3",
+    "set": {
+     "text": "oedd hi’n teimlo fel siarad wyt ti’n meddwl?"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "36767e01-9af0-4661-a5b6-e408dc0f997b",
+    "set": {
+     "text": "she felt like talking do you think?"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
