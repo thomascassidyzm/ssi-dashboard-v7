@@ -1,0 +1,47 @@
+== drain clear Tue Dec  8 10:48:50 PM UTC 2026
+== Tue Dec  8 10:48:50 PM UTC 2026 live read 1
+load gate: green
+live read 668 seeds 5295 phrases
+== build
+{"course":"ita_for_jpn","changeset":"/home/tomcassidy/.cs-worktrees/ssi-dashboard-v7-clean/293-apply-ita-for-jpn-thin-basket-fi/ops/ita-thin-fill-954/ita_for_jpn.changeset.jsonl","ops":200,"inserts":200,"deletes":0,"updates":0,"held":0,"held_baskets":0,"fill_rows":200,"fill_ops":0}
+[language-code-service] Loaded 496 language codes from CSV
+[language-code-service] TTS configured: 84 Azure, 75 ElevenLabs, 79 Google
+[language-code-service] Legacy mappings: 108 total (111 from CSV)
+check OK: 200 op(s) for ita_for_jpn parse against the edit door's planner (no DB touched)
+== dry run
+load gate: amber
+apply-changeset: ita_for_jpn-2026-12-08T22-48-55-814Z (ita_for_jpn) — 200 op(s), 0 already in the ledger, 200 to send in batches of 25 (DRY RUN: rolled back, no ledger)
+db-load-governor[changeset:ita_for_jpn-2026-12-08T22-48-55-814Z]: red → amber (recorder: learner active 1, learner waiting 1, all waiting 1, longest learner stmt 0.9 s, learner stmts past 3 s 0) — rate 0.2/s, 1 in flight
+  batch 1: 25 op(s) pass dry run — governor amber 0.2/s
+db-load-governor[changeset:ita_for_jpn-2026-12-08T22-48-55-814Z]: amber → green (recorder: learner active 0, learner waiting 0, all waiting 0, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 1.2/s, 2 in flight
+  batch 2: 25 op(s) pass dry run — governor green 1.2/s
+  batch 3: 25 op(s) pass dry run — governor green 2.2/s
+  batch 4: 25 op(s) pass dry run — governor green 3.2/s
+db-load-governor[changeset:ita_for_jpn-2026-12-08T22-48-55-814Z]: green → red (recorder: learner active 6, learner waiting 6, all waiting 6, longest learner stmt 0.1 s, learner stmts past 3 s 0) — rate 0.2/s, 1 in flight
+  batch 5: 25 op(s) pass dry run — governor red 0.2/s
+db-load-governor[changeset:ita_for_jpn-2026-12-08T22-48-55-814Z]: red → amber (recorder: learner active 1, learner waiting 1, all waiting 1, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 0.2/s, 1 in flight
+  batch 6: 25 op(s) pass dry run — governor amber 0.2/s
+db-load-governor[changeset:ita_for_jpn-2026-12-08T22-48-55-814Z]: amber → green (recorder: learner active 0, learner waiting 0, all waiting 0, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 1.2/s, 2 in flight
+  batch 7: 25 op(s) pass dry run — governor green 1.2/s
+  batch 8: 25 op(s) pass dry run — governor green 2.2/s
+apply-changeset: ita_for_jpn-2026-12-08T22-48-55-814Z finished — {"applied":0,"already":0,"drift":0,"refused":0,"dry_ok":200}
+dry-run exit 0
+== apply
+load gate: green
+apply-changeset: ita_for_jpn-2026-12-08T22-48-55-814Z (ita_for_jpn) — 200 op(s), 0 already in the ledger, 200 to send in batches of 25
+db-load-governor[changeset:ita_for_jpn-2026-12-08T22-48-55-814Z]: red → green (recorder: learner active 0, learner waiting 0, all waiting 0, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 2/s, 3 in flight
+  batch 1: 25 op(s) applied (event 12170219-1c11-43f4-98ca-6136c36749fe, undo 2026-12-08T22-50-18-141Z-12170219-1c11-43f4-98ca-6136c36749fe.json) — governor green 2/s
+  batch 2: 25 op(s) applied (event 351f604a-c538-4875-9767-e7b30d8c0f19, undo 2026-12-08T22-50-31-529Z-351f604a-c538-4875-9767-e7b30d8c0f19.json) — governor green 3/s
+  batch 3: 25 op(s) applied (event 4de0183c-333b-4ec7-9bc9-3a7541f2a317, undo 2026-12-08T22-50-51-737Z-4de0183c-333b-4ec7-9bc9-3a7541f2a317.json) — governor green 4/s
+  batch 4: 25 op(s) applied (event 8cbd8d94-780f-47fa-a956-ef0eb283c1a2, undo 2026-12-08T22-51-03-533Z-8cbd8d94-780f-47fa-a956-ef0eb283c1a2.json) — governor green 5/s
+  batch 5: 25 op(s) applied (event 258f1816-46df-44ba-8371-54a37f23bb62, undo 2026-12-08T22-51-12-532Z-258f1816-46df-44ba-8371-54a37f23bb62.json) — governor green 6/s
+  batch 6: 25 op(s) applied (event 5677496b-ed9c-423e-90b9-42be314504f1, undo 2026-12-08T22-51-26-076Z-5677496b-ed9c-423e-90b9-42be314504f1.json) — governor green unlimited
+  batch 7: 25 op(s) applied (event 2d769c25-cf35-425f-8e34-8527af99ea17, undo 2026-12-08T22-51-35-769Z-2d769c25-cf35-425f-8e34-8527af99ea17.json) — governor green unlimited
+  batch 8: 25 op(s) applied (event c30dfc4b-c904-467c-a65a-e85592c023f8, undo 2026-12-08T22-51-41-647Z-c30dfc4b-c904-467c-a65a-e85592c023f8.json) — governor green unlimited
+apply-changeset: ita_for_jpn-2026-12-08T22-48-55-814Z finished — {"applied":200,"already":0,"drift":0,"refused":0,"dry_ok":0}; ledger /home/tomcassidy/.cs-worktrees/ssi-dashboard-v7-clean/293-apply-ita-for-jpn-thin-basket-fi/ops/ita-thin-fill-954/ita_for_jpn.changeset.jsonl.applied.jsonl
+apply exit 0
+== Tue Dec  8 10:51:41 PM UTC 2026 live read 2
+load gate: green
+live read 668 seeds 5495 phrases
+{"course":"ita_for_jpn","insert_present":200,"insert_missing":[],"delete_gone":0,"delete_still_there":[],"update_set":0,"update_not_set":[]}
+== done apply-exit 0
