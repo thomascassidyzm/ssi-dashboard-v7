@@ -23,9 +23,10 @@
  */
 const stageCache = require('../../shared/stage-cache.cjs')
 const { getLanguageName, getKnownLang } = require('./language-config.cjs')
+const { phraseFloor } = require('./phrase-structure.cjs')
 
 const STAGE_VERSION = { translate: 1, decompose: 1 }
-const PROMPT_VERSION = { translate: 't1', decompose: 'd1' }
+const PROMPT_VERSION = { translate: 't1', decompose: 'd2' }
 const API = process.env.COURSE_BUILDER_URL || 'http://localhost:3471/api'
 const IDENTITY = { 'x-agent-id': 'course-pipeline', 'x-agent-role': 'checker', 'content-type': 'application/json' }
 const MAX_RETRIES = 2
@@ -118,6 +119,18 @@ async function translateSeed(course, seed, english, opts = {}) {
   return { changed: true, seed: { ...seed, ...out } }
 }
 
+// d2 (link 5, 2026-12-08): d1 asked every LEGO for 4 BUILD + 5 USE, so seed 1 (no inventory) padded with duplicates, unknown
+// words and one-word-swap twins and was refused three times on both shadow courses. The count now reads the validator's own
+// ramp (phrase-structure.cjs phraseFloor): seeds 1-3 write only the distinct phrases their tiny vocabulary allows, never
+// fewer than the floor; seed 4 on keeps 4 BUILD + 5 USE (Tom's floor, 2026-06-16).
+function phraseCountLine(seedNumber) {
+  if (seedNumber > 3) return 'For EACH LEGO write at least 4 BUILD and at least 5 USE phrases ({known, target}):'
+  const first = phraseFloor(seedNumber, 1), rest = phraseFloor(seedNumber, 2)
+  return `Seed ${seedNumber} has almost no vocabulary yet: for EACH LEGO write only as many DISTINCT, correct BUILD and USE phrases ({known, target}) as the vocabulary genuinely allows, ` +
+    `at least ${rest.minBuild} BUILD and ${rest.minUse} USE` + (first.minBuild !== rest.minBuild ? ` (LEGO 1 of seed 1 may have none)` : '') +
+    ' — a short list of distinct phrases beats padding:'
+}
+
 // ── decompose ───────────────────────────────────────────────────────────────────────────────────────────────
 function decomposePrompt(course, seed, inventory, extra, errors) {
   const s = sides(course)
@@ -133,11 +146,13 @@ function decomposePrompt(course, seed, inventory, extra, errors) {
     '- At most 8 target syllables per LEGO. Grammatical particles are never their own LEGO: absorb them into an M chunk.',
     '- Same known → same target across the whole course (ZUT): reuse the inventory\'s mapping when the same meaning recurs.',
     '- known glosses name a producible intention, never a grammar label; no parentheses anywhere.',
-    'For EACH LEGO write at least 4 BUILD and at least 5 USE phrases ({known, target}):',
+    phraseCountLine(seed.seed_number),
     '- BUILD = the new LEGO plus already-introduced LEGOs; may be a fragment but must extend naturally into a full sentence.',
     '- USE = complete sentences with zero grammar errors in BOTH languages; a little formal is fine, wrong is never fine.',
     '- Phrases use only this seed\'s LEGOs up to that one and the inventory below; whole chunks, never re-conjugated.',
     '- Every phrase contains its LEGO\'s exact target text.',
+    '- The course API refuses: two phrases with the same target in one LEGO; USE twins that differ by one swapped word;',
+    '  the LEGO (or one of its USE phrases) with a tacked-on ", tag"; the bare LEGO repeated as a phrase; any word not in the vocabulary.',
     '',
     'Already-introduced LEGOs (known = target):',
     inv,
