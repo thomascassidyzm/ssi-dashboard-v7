@@ -67,16 +67,29 @@ function claudeChat(prompt, options = {}) {
 }
 
 function claudeChatOnce(prompt, options, exclude) {
-  const { model = HAIKU_MODEL, system, timeout = 120000, thinkingTokens } = options
+  const { model = HAIKU_MODEL, system, timeout = 120000, thinkingTokens, agentic = false } = options
 
   return new Promise((resolve, reject) => {
     const args = ['--print', '--model', model]
+    // LEAN BY DEFAULT (cs #749, Tom 2026-12-08: "No wonder we're spanking through so many tokens"). Every call
+    // here is text in, text out, yet each one carried the whole Claude Code harness: tool definitions, the coding
+    // system prompt, the prod checkout's CLAUDE.md, and a transcript written to /var (2.3 GB a day). Measured
+    // that day on haiku with "Say OK.": 27,700 input tokens as spawned before, 580 lean — and Popty made ~8,300
+    // of these calls a day (phrase generation on Opus, gender expansion on Sonnet), about 225M tokens/day of
+    // harness. Tools off also stops the odd Opus phrase session wandering the prod checkout with Bash.
+    // A caller that genuinely needs tools or the coding prompt passes `agentic: true` and gets the old spawn.
+    if (!agentic) {
+      args.push('--tools', '', '--no-session-persistence', '--strict-mcp-config', '--disable-slash-commands')
+    }
     if (system) {
       // '--system' is NOT a flag this CLI has ever accepted — it exits 1 with
       // "unknown option '--system'". Any caller passing `system` was silently
       // broken until 2026-08-27, when the phrase lab became the first caller to
       // use it. The real flag is --system-prompt.
       args.push('--system-prompt', system)
+    } else if (!agentic) {
+      // Replaces the ~3k-token coding-agent prompt, which says nothing these tasks need; the task lives in `prompt`.
+      args.push('--system-prompt', 'Follow the instructions in the user message exactly. Reply with only the output they ask for.')
     }
 
     // claudeEnv() pins the claude@ account config dir, injects the machine's
@@ -93,6 +106,8 @@ function claudeChatOnce(prompt, options, exclude) {
     env.MAX_THINKING_TOKENS = thinkingTokens === undefined ? '0' : String(thinkingTokens)
 
     const child = execFile('claude', args, {
+      // A neutral cwd, so the CLI does not auto-load the checkout's CLAUDE.md into every call (lean only).
+      ...(agentic ? {} : { cwd: require('os').tmpdir() }),
       timeout,
       maxBuffer: 10 * 1024 * 1024, // 10MB
       env

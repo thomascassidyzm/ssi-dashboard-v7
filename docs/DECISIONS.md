@@ -1,3 +1,18 @@
+## 2026-12-08 — Every claudeChat call runs lean: no tools, no transcript, no harness (cs #749)
+
+Tom: "No wonder we're spanking through so many tokens these days. Fix this immediately." Popty made ~8,250 `claude
+--print` calls in the 24 h to 14:00Z (3,540 Opus phrase generations, 4,590 Sonnet gender expansions), all through
+`services/shared/claude-cli.cjs`. Each carried the full Claude Code harness: measured on haiku with "Say OK.", 27,700
+input tokens as spawned (tools, coding system prompt, the prod checkout's CLAUDE.md) against 580 lean — a gender call
+was ~22,000 tokens in for 26 out. About 225M tokens a day of harness, plus 2.3 GB/day of transcripts in
+/var/lib/popty/claude that nothing reads (the purge only deletes them). A few Opus phrase sessions also ran Bash in
+the prod checkout. claudeChat now spawns with `--tools '' --no-session-persistence --strict-mcp-config
+--disable-slash-commands`, a one-line system prompt when the caller gives none, and cwd = tmpdir — the pattern
+`tools/course-optimization/rechunk-short-legos/rechunk.cjs` already used. No caller of the 20 needs tools;
+`agentic: true` restores the old spawn for one that ever does. Better (no stray tool use), simpler (one wrapper, one
+pattern), cheaper (~98% of per-call overhead, and the /var transcript growth stops at source).
+Not changed: the gender service still asks once per role (two calls per text); worth merging later, now ~1k tokens each.
+
 ## 2026-12-08 — Kai's course-build loop is part of Popty, switch OFF (cs #619·AR)
 
 Kai's loop (study d/b462e0bd) runs as `services/kai-loop/` + `tools/kai-loop/run.cjs`: its scan IS Tom's 7 Dec LEGO
