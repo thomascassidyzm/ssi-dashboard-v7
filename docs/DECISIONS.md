@@ -1,3 +1,22 @@
+## 2026-12-08 — L1 profile stage + sequence stage, per-course canonical lists (popty-only chain link 3, plan d/45f826b6)
+
+Landed (ab463a511): `lib/l1-profile.cjs` (cached model call → committed `l1-profiles/{course}.json`, versioned by
+content sha, joins the decompose cache key via `hooksFor`; `renderContract` generates the pair contract);
+`lib/seed-sequence.cjs` (cached tagging of the pool, then a pure deterministic greedy optimiser whose per-position
+cost terms justify each place); `routes/canonical-lists.cjs` (GET/POST/assign); `/seeds?course=` reads the course's
+assigned list; `pipeline.cjs profile|sequence`. Forks taken:
+- Profile is a committed file, not a table: no migration, versioned by sha, readable by eye.
+- Contracts render in schema A keys (never an Array `freeClass`) so the loader never lends a generated contract to
+  other pairs; `ratified: null` (warn-only). Installed into docs/pair-contracts only where no hand-made contract
+  exists; otherwise rendered beside the profile.
+- A Han known side is v1-blind; the seed-complete probe keeps reporting such prompts UNCHECKED rather than letting a
+  contract imply coverage.
+- Re-sequenced lists renumber seeds, so translation reuse is keyed by exact canonical text (`poolNumberResolver`).
+- List guards: an assigned list cannot be rewritten (new slug instead); assigning refuses a course with
+  course_seeds unless `allow_live`.
+- Not yet built (Tom's 17:32–17:38Z rulings arrived mid-link): per-KNOWN-language profile with level 0/1/2
+  pragmatics, authored early seeds holding six-layer coverage, phrase-pool-first. Carried to the continuation.
+
 ## 2026-12-08 — Content-addressed, idempotent course stages (popty-only chain link 2, plan d/45f826b6)
 
 Every model call a production stage makes goes through `services/shared/stage-cache.cjs`: key = sha256 of stage,

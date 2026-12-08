@@ -53,3 +53,15 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
 - English for Chinese speakers: known = Chinese, so the seeds come from what a Chinese speaker thinks and wants to say.
   Design consequence: the sequence/profile artefact is per KNOWN language (reused across its targets), with a lighter
   per-pair adjustment for target-side pronunciation hazards — not a fresh path per course.
+
+## Link 3 (partial) — landed ab463a511 on main
+- Built: L1 profile stage (`services/course-builder/lib/l1-profile.cjs`, files in `services/course-builder/l1-profiles/`),
+  sequence stage + optimiser (`lib/seed-sequence.cjs`), canonical-list routes (`routes/canonical-lists.cjs`:
+  GET /canonical-lists/:slug, POST /canonical-lists, POST /canonical-lists/:slug/assign), CLI
+  `tools/course-pipeline/pipeline.cjs profile <course>|--active [--write-contract]` and `sequence <course> [--load]`.
+- Restart requested via restart-hold for the new routes.
+- NOT yet run: no profiles generated, no sequences, no lists loaded. eng_for_zho / eng_for_ita have no contract yet.
+- Design is per-course; Tom's rulings above require per-KNOWN-language profile + levels 0/1/2 + authored early
+  seeds with six-layer coverage (speakability tags: services/shared/metagraph/speakability/tags.json). Continuation
+  link reshapes on top of these modules.
+- Gap: phrase-pool-first (r-2026-10-12) not wired.
