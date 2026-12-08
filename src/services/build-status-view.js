@@ -70,3 +70,26 @@ export function heldBuilds(rows = []) {
   }
   return held.sort((a, b) => Date.parse(b.since || 0) - Date.parse(a.since || 0))
 }
+
+/**
+ * The allowance line for the Activity page (cs #794·AR link C): Kai's weekly Claude allowance —
+ * used, left, when it resets — and what the build pacing does with it. `a` is the course
+ * builder's allowance reading (lib/build-lanes.cjs allowanceCap). Empty when absent.
+ */
+export function allowanceLine(a, now = Date.now()) {
+  if (!a) return ''
+  const lanes = (n) => `${n} lane${n === 1 ? '' : 's'}`
+  if (a.used_pct === null || a.used_pct === undefined) return `Kai's weekly allowance is unreadable, so builds use the box's ${lanes(a.box)}.`
+  const r = Date.parse(a.resets_at)
+  let reset = ''
+  if (Number.isFinite(r)) {
+    const h = Math.max(0, (r - now) / 3600e3)
+    reset = h >= 48 ? ` Resets in ${Math.round(h / 24)} days.` : ` Resets in ${Math.round(h)} h.`
+  }
+  const share = a.share_pct === null || a.share_pct === undefined ? '' : `, the week so far is ${Math.round(a.share_pct)}%`
+  const pace = a.pace === 'behind' ? `behind pace, so builds use all ${lanes(a.lanes)} the box allows`
+    : a.pace === 'on pace' ? `on pace, so builds are held to ${lanes(a.lanes)}`
+    : a.pace === 'ahead' ? 'ahead of pace, so builds run one at a time'
+    : `pace unknown, so builds use ${lanes(a.lanes)}`
+  return `Kai's weekly allowance: ${Math.round(a.used_pct)}% used, ${Math.round(a.left_pct)}% left${share} — ${pace}.${reset}`
+}

@@ -32,6 +32,12 @@
     </header>
 
     <main class="am-content">
+      <!-- Allowance: how the builds are paced against Kai's weekly Claude allowance (cs #794·AR link C) -->
+      <section v-if="allowanceText" class="section">
+        <h2 class="section-title">Allowance</h2>
+        <p class="allowance-line">{{ allowanceText }}</p>
+      </section>
+
       <!-- Held: the supervisor has stopped restarting these, and says why (cs #794·AR) -->
       <section v-if="heldCourses.length > 0" class="section">
         <h2 class="section-title">Held</h2>
@@ -158,7 +164,8 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { supabase, getCourseStats } from '@/services/supabase'
-import { heldBuilds } from '@/services/build-status-view'
+import { heldBuilds, allowanceLine } from '@/services/build-status-view'
+import { getApiUrl, fetchJson } from '@/services/api'
 import { useCourses } from '@/composables/useCourses'
 
 const { getCourseName, loadCourses } = useCourses()
@@ -171,6 +178,8 @@ let pollTimer = null
 let subscriptions = []
 // Courses the build supervisor has parked, with its own words (cs #794·AR)
 const heldCourses = ref([])
+// Kai's weekly allowance and the build pacing it sets (cs #794·AR link C)
+const allowanceText = ref('')
 
 // Active = changed in last 10 minutes
 const TEN_MINUTES = 10 * 60 * 1000
@@ -445,16 +454,11 @@ function teardownRealtime() {
  * page showed, which kept a second timer and a state file to say the same thing.
  */
 async function loadHeldBuilds() {
-  if (!supabase) return
+  // build_jobs has RLS on with no anon policy, so the anon key reads nothing: read through course-builder.
   try {
-    const { data, error } = await supabase
-      .from('build_jobs')
-      .select('course_code, status, seeds_completed, total_seeds, completed_at, created_at, metadata')
-      .eq('pass', 'build-team')
-      .order('created_at', { ascending: false })
-      .limit(200)
-    if (error) throw error
-    heldCourses.value = heldBuilds(data || [])
+    const data = await fetchJson(`${getApiUrl()}/api/build/supervisor`)
+    heldCourses.value = heldBuilds(data.rows || [])
+    allowanceText.value = allowanceLine(data.allowance)
   } catch (err) {
     console.warn('[Activity] Could not read held builds:', err.message)
   }
@@ -854,6 +858,13 @@ onUnmounted(() => {
   color: #f59e0b;
   font-family: var(--font-mono, 'IBM Plex Mono', monospace);
   font-weight: 500;
+}
+
+.allowance-line {
+  font-size: 0.8125rem;
+  color: var(--muted, #94a3b8);
+  line-height: 1.4;
+  margin: 0;
 }
 
 .held-cause {
