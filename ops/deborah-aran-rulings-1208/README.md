@@ -5,4 +5,7 @@ Rulings:
 - S1183L02B01 (#4141) ACCEPT: English 'I haven’t seen them yet' -> 'that I haven’t seen them yet'; Welsh unchanged, Welsh takes and tiles kept; English take re-recorded.
 - S1146L03B01 (#3653) ACCEPT: 'achos i ni drio’i drwsio fo' / 'because …' -> 'ar ôl i ni drio’i drwsio fo' / 'after …'; first tile relinked 'achos' S0031L01 -> 'ar ôl' S0277L02, LEGO tile S1146L03 kept. All three slots re-recorded.
 - S1070L01B01 (#2559) "Keep both forms: no change": no edit; flag closed as no change per Aran.
-- S1151L02 (#3781–3783) NOT APPLIED, held for Aran: the page listed B02–B04, Aran wrote "B01 and B02 and B03", and 'byddai' in these lines would no longer contain their LEGO 'fyddai’n digwydd' (S1151L02). Flag left open.
+- S1151L02 (#3781–3783) APPLIED in round 2 (byddai.cjs, Aran Y 12-08, event a3937ff6): "B01–B03" meant the page's B02–B04. LEGO
+  'fyddai’n digwydd' -> radical 'byddai’n digwydd' (components too), and every line carrying it: seed S1151, C01, B01, U01–U06.
+  B02–B04 also gain leading "be’" (ghost tile, course convention) and 'what' in the English. No LEGO intro exists. 27 slots
+  nulled for re-record (target1 12, target2 12, known 3); flag S1151L02B02 closed.
