@@ -18,3 +18,16 @@ Link 2 (content-addressed, idempotent stages) — landed on main.
 - Manifests: stage-cache/manifests/<course>.json (canonical sha, seed texts, decompose key per seed) — stale = recorded key ≠ key now
 - phrase-generation.cjs: opts.stageCache opt-in caching for generateLegoPhrases/generatePairingPhrases (off by default)
 - Not yet done: a real two-build byte-identical run (needs a shadow course + course_seeds; link 5); sibling courses are found by manifest, not canonical_list_assignments (link 3)
+
+## Tom's design rule for link 3 onward (voice note, 2026-12-08 17:32Z)
+Canonical seeds were chosen because they were good in English, not because they are the easiest or most powerful path
+for each L1. v4 built seeds one at a time from the target language and converged on almost the same set by 668, but the
+journey could be far easier per starting language (Chinese or German learners of English).
+- Keep the DESTINATION fixed: the communicative coverage of the 668-seed set across the metagraph's six layers.
+- Free the PATH per L1: both the sentences AND their order may differ, chosen for least difficulty in understanding
+  and pronunciation from that L1.
+- Reuse the v4 prompt and its findings (find them in Popty: start with estate-search "v4 seed" / "metagraph six
+  layers", services/course-builder/lib/phrase-generation-v4.cjs, ops/561-deu-v4-pilot).
+- Applies to link 3 (L1 profile + sequence) and onward. The eng_for_zho pilot must show DIFFERENT EARLY SENTENCES,
+  not just a different order. This widens step 4: the sequence stage may author/choose new seeds, not only reorder
+  the canonical pool; coverage of the six layers is the fixed constraint.
