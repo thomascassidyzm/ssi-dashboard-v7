@@ -201,14 +201,30 @@ const LEARNER_FACING = new Set(['beta', 'released', 'live']);
  * has no real practice phrase (BUILD or USE, never the bare LEGO). Demotion (to draft/testing) is never gated.
  * Returns {allowed, blocking, thinCount, darkCount}.
  */
+// NAMED EXEMPTIONS (Aran's GO 2026-12-09 12:04Z, job #821): debut-practice-exemptions.json lists, per
+// course, the exact LEGO ids a human ruled may go live unpractised (Welsh v2's PARITY debuts — v1 has the
+// same gaps). Only those ids are lifted; every other unpractised debut still blocks. The gate reports what
+// it lifted, so the route can log it. Re-read on every call: removing an id needs no restart.
+function releaseExemptions(courseCode) {
+  try {
+    const raw = require('fs').readFileSync(require('path').join(__dirname, 'debut-practice-exemptions.json'), 'utf8');
+    const ids = (JSON.parse(raw).courses || {})[courseCode];
+    return new Set(Array.isArray(ids) ? ids : []);
+  } catch { return new Set(); }
+}
+
 async function releaseGate(supabase, courseCode, targetStatus) {
   if (!LEARNER_FACING.has(String(targetStatus))) return { allowed: true, gated: false };
   const audit = await checkCourseDebutPractice(supabase, courseCode);
+  const exempt = releaseExemptions(courseCode);
+  const blocking = audit.blocking.filter(b => !exempt.has(b.lego_id));
+  const exempted = audit.blocking.filter(b => exempt.has(b.lego_id)).map(b => b.lego_id);
   return {
-    allowed: audit.blocking.length === 0,
+    allowed: blocking.length === 0,
     gated: true,
     debuts: audit.debuts,
-    blocking: audit.blocking,
+    blocking,
+    exempted,
     thinCount: audit.thin.length,
     darkCount: audit.dark.length,
   };
@@ -220,5 +236,5 @@ function describeBlocking(b) {
 }
 
 module.exports = {
-  auditDebutPractice, checkCourseDebutPractice, releaseGate, describeBlocking, normPair, LEARNER_FACING, containsWholeWords,
+  auditDebutPractice, checkCourseDebutPractice, releaseGate, releaseExemptions, describeBlocking, normPair, LEARNER_FACING, containsWholeWords,
 };

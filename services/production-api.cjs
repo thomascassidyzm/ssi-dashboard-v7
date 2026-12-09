@@ -2895,6 +2895,9 @@ app.post('/api/production/:courseCode/status', async (req, res) => {
         fix: `node tools/check-debut-practice.cjs ${courseCode} lists them; node tools/course-optimization/regenerate-debut-practice.cjs ${courseCode} writes them through phrase v3.`,
       })
     }
+    if (gate.exempted && gate.exempted.length) {
+      logger.warn(`Release of ${courseCode} → ${dbStatus} lifts ${gate.exempted.length} named debut exemption(s) (debut-practice-exemptions.json): ${gate.exempted.join(', ')}`)
+    }
     const updatedCourse = await supabaseClient.updateCourseStatus(courseCode, dbStatus, newAppStatus)
     logger.info(`Updated ${courseCode} status to ${dbStatus} (new_app_status: ${newAppStatus})`)
 
@@ -2911,10 +2914,38 @@ app.post('/api/production/:courseCode/status', async (req, res) => {
         code: updatedCourse.course_code,
         status: updatedCourse.status,
         updatedAt: updatedCourse.updated_at
-      }
+      },
+      exempted: gate.exempted || [],
     })
   } catch (err) {
     logger.error(`Failed to update status for ${courseCode}:`, err)
+    res.status(500).json({ error: err.message })
+  }
+})
+
+// Rename a course's learner-facing display_name (job #821: Welsh v2 goes live as "North/South Welsh for
+// English Speakers", not its sandbox name). Admin or loopback only, and compare-and-set: the caller names
+// the current display_name in expectFrom, so a stale or mistaken call changes nothing (409).
+app.post('/api/production/:courseCode/display-name', requireAdminOrLoopback, async (req, res) => {
+  const { courseCode } = req.params
+  const { displayName, expectFrom } = req.body || {}
+  try {
+    if (!supabaseClient.isInitialized()) return res.status(503).json({ error: 'Supabase not initialized' })
+    const name = typeof displayName === 'string' ? displayName.trim() : ''
+    if (!name || name.length > 120) return res.status(400).json({ error: 'displayName (1-120 chars) is required' })
+    if (typeof expectFrom !== 'string') return res.status(400).json({ error: 'expectFrom (the current display_name) is required' })
+    const { data, error: dbError } = await supabaseClient.getClient()
+      .from('courses')
+      .update({ display_name: name })
+      .eq('course_code', courseCode)
+      .eq('display_name', expectFrom)
+      .select('course_code, display_name, updated_at')
+    if (dbError) throw dbError
+    if (!data || !data.length) return res.status(409).json({ error: `${courseCode} not renamed: no course with display_name ${JSON.stringify(expectFrom)}` })
+    logger.info(`Renamed ${courseCode}: ${JSON.stringify(expectFrom)} → ${JSON.stringify(name)} (by ${req.get('x-agent-id') || 'unknown'})`)
+    res.json({ success: true, course: { code: data[0].course_code, displayName: data[0].display_name, updatedAt: data[0].updated_at } })
+  } catch (err) {
+    logger.error(`Failed to rename ${courseCode}:`, err)
     res.status(500).json({ error: err.message })
   }
 })
