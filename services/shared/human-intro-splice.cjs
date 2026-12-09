@@ -108,7 +108,7 @@ function targetWaitReason(clip, lego) {
  * Pure: which pieces exist. `takes` maps a normalised-text key → this voice's clip ({id, s3_key, text}); `targetClip` is
  * the LEGO's target1 clip row (or null). Returns { pieces (with .clip), waitingOn: [{kind, text, why}] }.
  */
-function resolvePieces(cfg, lego, { takes, targetClip }) {
+function resolvePieces(cfg, lego, { takes, targetClip, englishTakes = takes }) {
   const pieces = planHumanIntro(cfg, lego)
   const waitingOn = []
   for (const p of pieces) {
@@ -119,7 +119,8 @@ function resolvePieces(cfg, lego, { takes, targetClip }) {
       continue
     }
     if (!p.text) { waitingOn.push({ kind: p.kind, text: p.text, why: 'the LEGO has no English text' }); continue }
-    const hit = audioKeyCandidates(normalizeForAudio(p.text)).map((k) => takes.get(k)).find((c) => c && liveKey(c.s3_key))
+    const source = p.kind === 'x' ? englishTakes : takes
+    const hit = audioKeyCandidates(normalizeForAudio(p.text)).map((k) => source.get(k)).find((c) => c && liveKey(c.s3_key))
     if (hit) p.clip = hit
     else waitingOn.push({ kind: p.kind, text: p.text, why: p.kind === 'x' ? 'no English take of the LEGO yet' : 'the once-recorded piece is not recorded yet' })
   }
@@ -168,7 +169,8 @@ async function buildHumanIntro(req, deps) {
   const planned = planHumanIntro(cfg, lego)
   const takes = await deps.findTakes(cfg.voiceId, planned.filter((p) => p.kind !== 'target').map((p) => p.text).filter(Boolean))
   const targetClip = cfg.withTarget && lego.target1_audio_id ? await deps.loadClip(lego.target1_audio_id) : null
-  const { pieces, waitingOn } = resolvePieces(cfg, lego, { takes, targetClip })
+  const englishTakes = deps.findEnglishTakes ? await deps.findEnglishTakes(lego.known_text) : takes
+  const { pieces, waitingOn } = resolvePieces(cfg, lego, { takes, targetClip, englishTakes })
   if (waitingOn.length) {
     throw new HumanIntroError(`${req.legoId} waits on: ${waitingOn.map((w) => `${w.kind} "${w.text}" (${w.why})`).join('; ')}`, 409, 'INTRO_WAITING', { waitingOn })
   }

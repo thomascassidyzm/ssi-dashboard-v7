@@ -6107,7 +6107,7 @@ async function humanIntroForRoute(req) {
       const keys = [...new Set(texts.flatMap((t) => audioKeyCandidates(normalizeForAudio(t))))]
       const out = new Map()
       if (!keys.length) return out
-      const { data, error } = await supabase.from('course_audio').select('id, s3_key, text, text_normalized, created_at')
+      const { data, error } = await supabase.from('course_audio').select('id, s3_key, text, text_normalized, created_at, origin, voice_id')
         .eq('language', 'eng').in('voice_id', voiceSpellings(voiceId)).in('text_normalized', keys).neq('role', 'presentation')
         .order('created_at', { ascending: false })
       if (error) throw new Error(`take lookup failed: ${error.message}`)
@@ -6133,15 +6133,15 @@ async function humanIntroForRoute(req) {
     join: introSplice.joinPcm,
     encode: introSplice.encodeWav,
     master: async (wav, text) => masterAudio(wav, text, {}),
-    store: async ({ courseCode, text, legoId, voiceId, buffer, durationMs, splicedFrom }) => {
+    store: async ({ courseCode, text, legoId, voiceId, buffer, durationMs, splicedFrom, origin = 'human' }) => {
       const s3Key = `mastered/${uuidv4().toUpperCase()}.mp3`
       await s3.send(new PutObjectCommand({ Bucket: S3_BUCKET, Key: s3Key, Body: buffer, ContentType: 'audio/mpeg', CacheControl: AUDIO_CACHE_CONTROL }))
       const { data: row, error } = await supabase.from('course_audio').upsert({
         course_code: courseCode, text, text_normalized: normalizeForAudio(text), language: 'eng', role: 'presentation', voice_id: voiceId,
-        lego_id: legoId, origin: 'human', s3_key: s3Key, duration_ms: durationMs, word_boundaries: null, spliced_from: splicedFrom,
-      }, { onConflict: 'course_code,text_normalized,language,role,voice_id' }).select().single()
+        lego_id: legoId, origin, s3_key: s3Key, duration_ms: durationMs, word_boundaries: null, spliced_from: splicedFrom,
+      }, { onConflict: 'course_code,text_normalized,language,role,voice_id', ignoreDuplicates: origin === 'tts' }).select().single()
       if (error) throw new Error(`course_audio write failed for the human intro: ${error.message} (object ${s3Key} is in S3)`)
-      await clipIndex.writeThrough(supabase, [{ id: row.id, text, language: 'eng', voice_id: voiceId, s3_key: s3Key, origin: 'human' }], 'phase8:human-intro', logger)
+      await clipIndex.writeThrough(supabase, [{ id: row.id, text, language: 'eng', voice_id: voiceId, s3_key: s3Key, origin }], 'phase8:human-intro', logger)
       return { audioId: row.id, s3Key }
     },
     // FILL ONLY: an intro already linked (anyone's) is never displaced.
@@ -6152,6 +6152,7 @@ async function humanIntroForRoute(req) {
       return { linked: !!(data && data.length) }
     },
   }
+  if (req.wovenIntro) return require('../shared/welsh-woven-intro.cjs').buildWovenIntro(req, hooks)
   return humanIntro.buildHumanIntro({ courseCode: req.courseCode, legoId: req.legoId, text: req.text, dryRun: req.dryRun }, hooks)
 }
 
