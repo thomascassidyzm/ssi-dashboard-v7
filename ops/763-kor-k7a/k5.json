@@ -1,0 +1,932 @@
+{
+"ops": [
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0603L01B01",
+"expect": {
+"known_text": "at that time",
+"target_text": "그때"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0603L01B03",
+"expect": {
+"known_text": "that time",
+"target_text": "그때"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0603L01U01",
+"expect": {
+"known_text": "at that time she went",
+"target_text": "그때 갔어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0603L01U02",
+"expect": {
+"known_text": "so back then she went to the shops",
+"target_text": "그래서 그때 가게까지 갔어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0603L01U03",
+"expect": {
+"known_text": "still back then she was there",
+"target_text": "아직도 그때 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0603L01U04",
+"expect": {
+"known_text": "together back then they were talking",
+"target_text": "같이 그때 이야기하고 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0603L01U05",
+"expect": {
+"known_text": "the children back then didn't know",
+"target_text": "아이들을 그때 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0603L01U06",
+"expect": {
+"known_text": "he at that time suspected how it started",
+"target_text": "그가 그때 어떻게 시작됐는지 거라고 생각해요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01B21",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "I was wrong at the time",
+"target_text": "그때 틀렸어요",
+"position": 10,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01B22",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "it was lovely at the time",
+"target_text": "그때 좋았어요",
+"position": 11,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01B23",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "she was right at the time",
+"target_text": "그때 그녀가 맞았어요",
+"position": 12,
+"word_count": 11,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01B24",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "we didn't have anywhere to live at the time",
+"target_text": "그때 살 곳이 없었어요",
+"position": 13,
+"word_count": 12,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01U21",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "at the time we were waiting for the news",
+"target_text": "그때 소식을 기다리고 있었어요",
+"position": 14,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01U22",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "at the time we were talking about how it all started",
+"target_text": "그때 어떻게 다 시작됐는지 이야기하고 있었어요",
+"position": 15,
+"word_count": 25,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01U23",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "at the time I'd have been happy to drive",
+"target_text": "그때 기꺼이 운전했을 거예요",
+"position": 16,
+"word_count": 15,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01U24",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "at the time the children were playing in the mud",
+"target_text": "그때 아이들이 진흙에서 놀고 있었어요",
+"position": 17,
+"word_count": 20,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0603L01U25",
+"seed_number": 603,
+"lego_index": 1,
+"known_text": "at the time I didn't know",
+"target_text": "그때 몰랐어요",
+"position": 18,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02B01",
+"expect": {
+"known_text": "it was going to be",
+"target_text": "거였을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02B02",
+"expect": {
+"known_text": "asking was going to be",
+"target_text": "물어보는 거였을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02B03",
+"expect": {
+"known_text": "sensible asking would have been",
+"target_text": "그녀가 거였을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02U01",
+"expect": {
+"known_text": "the sensible thing to do would have been to ask",
+"target_text": "현명한 건 물어보는 거였을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02U02",
+"expect": {
+"known_text": "so that would have been to ask",
+"target_text": "그래서 물어보는 거였을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02U03",
+"expect": {
+"known_text": "together it would have been to ask",
+"target_text": "같이 물어보는 거였을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02U04",
+"expect": {
+"known_text": "still that would have been asking",
+"target_text": "아직도 물어보는 거였을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02U05",
+"expect": {
+"known_text": "back then it would have been to ask",
+"target_text": "그때 물어보는 거였을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0609L02U06",
+"expect": {
+"known_text": "the sensible method would have been to ask",
+"target_text": "현명한 방법이에요 물어보는 거였을 거예요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02B21",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "it would have been to ask",
+"target_text": "물어보는 거였을 거예요",
+"position": 12,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02B22",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "it would have been to wait",
+"target_text": "기다리는 거였을 거예요",
+"position": 13,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02B23",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "the sensible thing to do would have been to wait",
+"target_text": "현명한 건 기다리는 거였을 거예요",
+"position": 14,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02B24",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "the sensible thing to do would have been to ask",
+"target_text": "현명한 건 물어보는 거였을 거예요",
+"position": 15,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02U21",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "the sensible thing to do would have been to leave without the car",
+"target_text": "현명한 건 차 없이 떠나는 거였을 거예요",
+"position": 16,
+"word_count": 22,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02U22",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "the sensible thing to do would have been to wait for the news",
+"target_text": "현명한 건 소식을 기다리는 거였을 거예요",
+"position": 17,
+"word_count": 22,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02U23",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "the sensible thing to do would have been to ask at the time",
+"target_text": "현명한 건 그때 물어보는 거였을 거예요",
+"position": 18,
+"word_count": 21,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02U24",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "the sensible thing to do would have been to watch the children play",
+"target_text": "현명한 건 아이들이 노는 걸 보는 거였을 거예요",
+"position": 19,
+"word_count": 26,
+"lego_count": 8,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0609L02U25",
+"seed_number": 609,
+"lego_index": 2,
+"known_text": "the sensible thing to do would have been to leave home",
+"target_text": "현명한 건 집을 떠나는 거였을 거예요",
+"position": 20,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02B01",
+"expect": {
+"known_text": "to look",
+"target_text": "찾을"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02B02",
+"expect": {
+"known_text": "to look for another place",
+"target_text": "다른 곳을 찾을"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02B03",
+"expect": {
+"known_text": "she needed to look",
+"target_text": "그녀가 찾을"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02U01",
+"expect": {
+"known_text": "she needed to look for another place",
+"target_text": "다른 곳을 찾을 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02U02",
+"expect": {
+"known_text": "together they started to look",
+"target_text": "같이 찾을 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02U03",
+"expect": {
+"known_text": "the children started to look",
+"target_text": "아이들을 찾을 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02U04",
+"expect": {
+"known_text": "still she was ready to look",
+"target_text": "아직도 찾을 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02U05",
+"expect": {
+"known_text": "back then he was ready to look somewhere",
+"target_text": "그때 그는 다른 곳을 찾을 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L02U06",
+"expect": {
+"known_text": "she needs to look for a job somewhere",
+"target_text": "일을 찾을 있어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02B21",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "ready to look",
+"target_text": "찾을 준비가",
+"position": 10,
+"word_count": 6,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02B22",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "I'd have been ready to look",
+"target_text": "찾을 준비가 됐었을 거예요",
+"position": 11,
+"word_count": 14,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02B23",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "I'd have been ready to look for work",
+"target_text": "일을 찾을 준비가 됐었을 거예요",
+"position": 12,
+"word_count": 17,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02B24",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "I would have been ready to look somewhere else",
+"target_text": "다른 곳을 찾을 준비가 됐었을 거예요",
+"position": 13,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02U21",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "she'd have been ready to look for work",
+"target_text": "그녀는 일을 찾을 준비가 됐었을 거예요",
+"position": 14,
+"word_count": 21,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02U22",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "I'd have been ready to look for somewhere warmer",
+"target_text": "더 따뜻한 곳을 찾을 준비가 됐었을 거예요",
+"position": 15,
+"word_count": 23,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02U23",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "I'd have been ready to look for the path through the wood",
+"target_text": "숲을 지나는 길을 찾을 준비가 됐었을 거예요",
+"position": 16,
+"word_count": 24,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02U24",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "at the time I'd have been ready to look somewhere else",
+"target_text": "그때 다른 곳을 찾을 준비가 됐었을 거예요",
+"position": 17,
+"word_count": 23,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L02U25",
+"seed_number": 611,
+"lego_index": 2,
+"known_text": "they'd have been ready to look for a place to live",
+"target_text": "그들은 살 곳을 찾을 준비가 됐었을 거예요",
+"position": 18,
+"word_count": 23,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04B01",
+"expect": {
+"known_text": "was would have been",
+"target_text": "됐었을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04B02",
+"expect": {
+"known_text": "she would have been ready",
+"target_text": "그녀는 준비가 됐었을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04B03",
+"expect": {
+"known_text": "ready that would have been",
+"target_text": "그가 됐었을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04U01",
+"expect": {
+"known_text": "I would have been ready to look somewhere else",
+"target_text": "다른 곳을 찾을 준비가 됐었을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04U02",
+"expect": {
+"known_text": "so she would have been ready",
+"target_text": "그래서 준비가 됐었을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04U03",
+"expect": {
+"known_text": "together they would have been ready to look",
+"target_text": "같이 찾을 준비가 됐었을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04U04",
+"expect": {
+"known_text": "still she would have been ready",
+"target_text": "아직도 준비가 됐었을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04U05",
+"expect": {
+"known_text": "back then he would have been ready to look",
+"target_text": "그때 그는 찾을 준비가 됐었을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0611L04U06",
+"expect": {
+"known_text": "the children would have been ready",
+"target_text": "아이들을 준비가 됐었을 거예요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04B21",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "I'd have been ready",
+"target_text": "준비가 됐었을 거예요",
+"position": 12,
+"word_count": 11,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04B22",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "I'd have been ready to pay",
+"target_text": "낼 준비가 됐었을 거예요",
+"position": 13,
+"word_count": 13,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04B23",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "I'd have been ready to buy a ticket",
+"target_text": "표를 살 준비가 됐었을 거예요",
+"position": 14,
+"word_count": 16,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04B24",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "I would have been ready to look somewhere else",
+"target_text": "다른 곳을 찾을 준비가 됐었을 거예요",
+"position": 15,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04U21",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "she'd have been ready to take the clean clothes upstairs",
+"target_text": "그녀는 깨끗한 옷을 위층으로 가져갈 준비가 됐었을 거예요",
+"position": 16,
+"word_count": 31,
+"lego_count": 8,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04U22",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "at the time I'd have been ready to look for work",
+"target_text": "그때 일을 찾을 준비가 됐었을 거예요",
+"position": 17,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04U23",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "if you'd told me I'd have been ready",
+"target_text": "말해 줬으면 준비가 됐었을 거예요",
+"position": 18,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04U24",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "the children would have been ready",
+"target_text": "아이들이 준비가 됐었을 거예요",
+"position": 19,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0611L04U25",
+"seed_number": 611,
+"lego_index": 4,
+"known_text": "I'd have been ready to look for a place to live",
+"target_text": "살 곳을 찾을 준비가 됐었을 거예요",
+"position": 20,
+"word_count": 19,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+}
+]
+}

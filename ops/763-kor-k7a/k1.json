@@ -1,0 +1,1178 @@
+{
+"ops": [
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L01B02",
+"expect": {
+"known_text": "loud music",
+"target_text": "시끄러운 음악을"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L01B21",
+"seed_number": 557,
+"lego_index": 1,
+"known_text": "a loud dog",
+"target_text": "시끄러운 개가",
+"position": 18,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05B01",
+"expect": {
+"known_text": "would be nice",
+"target_text": "좋겠어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05B02",
+"expect": {
+"known_text": "I wish they hadn't",
+"target_text": "않았으면 좋겠어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05B03",
+"expect": {
+"known_text": "such loud music she wishes",
+"target_text": "지금 그렇게 시끄러운 음악을 틀지 않았으면 좋겠어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05U01",
+"expect": {
+"known_text": "I wish they wouldn't play such loud music",
+"target_text": "그렇게 시끄러운 음악을 틀지 않았으면 좋겠어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05U02",
+"expect": {
+"known_text": "I wish they hadn't played loud music",
+"target_text": "시끄러운 음악을 틀지 않았으면 좋겠어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05U03",
+"expect": {
+"known_text": "together I wish they hadn't",
+"target_text": "같이 않았으면 좋겠어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05U04",
+"expect": {
+"known_text": "now I wish they hadn't played",
+"target_text": "지금 틀지 않았으면 좋겠어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05U05",
+"expect": {
+"known_text": "I wish the church hadn't played",
+"target_text": "교회가 틀지 않았으면 좋겠어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0557L05U06",
+"expect": {
+"known_text": "she wishes they hadn't played such loud music",
+"target_text": "그녀가 그렇게 시끄러운 음악을 틀지 않았으면 좋겠어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05B21",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "I wish they wouldn't play",
+"target_text": "틀지 않았으면 좋겠어요",
+"position": 12,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05B22",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "I wish they wouldn't play music",
+"target_text": "음악을 틀지 않았으면 좋겠어요",
+"position": 13,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05B23",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "I wish they wouldn't play music late at night",
+"target_text": "밤늦게 음악을 틀지 않았으면 좋겠어요",
+"position": 14,
+"word_count": 20,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05B24",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "I wish they wouldn't play such loud music",
+"target_text": "그렇게 시끄러운 음악을 틀지 않았으면 좋겠어요",
+"position": 15,
+"word_count": 25,
+"lego_count": 6,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05U21",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "I wish she wouldn't play such loud music",
+"target_text": "그녀가 그렇게 시끄러운 음악을 틀지 않았으면 좋겠어요",
+"position": 16,
+"word_count": 29,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05U22",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "I wish the church wouldn't play loud music late at night",
+"target_text": "교회가 밤늦게 시끄러운 음악을 틀지 않았으면 좋겠어요",
+"position": 17,
+"word_count": 29,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05U23",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "I wish they wouldn't play music now",
+"target_text": "지금 음악을 틀지 않았으면 좋겠어요",
+"position": 18,
+"word_count": 19,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05U24",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "I wish they wouldn't play such loud music late at night",
+"target_text": "밤늦게 그렇게 시끄러운 음악을 틀지 않았으면 좋겠어요",
+"position": 19,
+"word_count": 29,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0557L05U25",
+"seed_number": 557,
+"lego_index": 5,
+"known_text": "but I wish they wouldn't play loud music",
+"target_text": "하지만 시끄러운 음악을 틀지 않았으면 좋겠어요",
+"position": 20,
+"word_count": 25,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0558L02B02",
+"expect": {
+"known_text": "now it's so late at night",
+"target_text": "지금 밤이 너무 늦었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0558L02U01",
+"expect": {
+"known_text": "it's so late at night",
+"target_text": "밤이 너무 늦었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0558L02U02",
+"expect": {
+"known_text": "but it's so late at night",
+"target_text": "하지만 밤이 너무 늦었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0558L02U03",
+"expect": {
+"known_text": "yes it's so late at night",
+"target_text": "네 밤이 너무 늦었어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02B21",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "but it's so late at night",
+"target_text": "하지만 밤이 너무 늦었어요",
+"position": 13,
+"word_count": 14,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02B22",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "yes, but it's so late at night",
+"target_text": "네 하지만 밤이 너무 늦었어요",
+"position": 14,
+"word_count": 16,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02B23",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "I know, but it's so late at night",
+"target_text": "알아요 하지만 밤이 너무 늦었어요",
+"position": 15,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02B24",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "sorry, but it's so late at night",
+"target_text": "미안해요 하지만 밤이 너무 늦었어요",
+"position": 16,
+"word_count": 19,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02U21",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "it's so late at night and I'm too tired",
+"target_text": "밤이 너무 늦었어요 그리고 너무 피곤해요",
+"position": 17,
+"word_count": 22,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02U22",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "it's so late at night but they play loud music",
+"target_text": "밤이 너무 늦었어요 하지만 시끄러운 음악을 틀어요",
+"position": 18,
+"word_count": 27,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02U23",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "it's so late at night but the dog is dirty and wet",
+"target_text": "밤이 너무 늦었어요 하지만 개가 더럽고 젖어 있어요",
+"position": 19,
+"word_count": 28,
+"lego_count": 8,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02U24",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "it's so late at night and I'm feeling sad",
+"target_text": "밤이 너무 늦었어요 그리고 슬퍼요",
+"position": 20,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0558L02U25",
+"seed_number": 558,
+"lego_index": 2,
+"known_text": "it's so late at night, I have to be quiet",
+"target_text": "밤이 너무 늦었어요 조용히 해야 해요",
+"position": 21,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0559L02B01",
+"expect": {
+"known_text": "through the path",
+"target_text": "지나는 길을"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0559L02B02",
+"expect": {
+"known_text": "the dog went through the path",
+"target_text": "개가 지나는 길을 갔어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0559L02B03",
+"expect": {
+"known_text": "she went through the path in the wood",
+"target_text": "그녀가 숲을 지나는 길을 갔어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0559L02U02",
+"expect": {
+"known_text": "she went through the path",
+"target_text": "그녀가 지나는 길을 갔어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0559L02U03",
+"expect": {
+"known_text": "together they found the path",
+"target_text": "같이 지나는 길을 찾았어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0559L02U04",
+"expect": {
+"known_text": "now I know the path through the wood",
+"target_text": "지금 숲을 지나는 길을 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0559L02U05",
+"expect": {
+"known_text": "I want to find the path through the wood",
+"target_text": "숲을 지나는 길을 가고 싶어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0559L02U06",
+"expect": {
+"known_text": "the dog went through the wood path",
+"target_text": "개가 숲을 지나는 길을 갔어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0559L02B21",
+"seed_number": 559,
+"lego_index": 2,
+"known_text": "the path through the wood",
+"target_text": "숲을 지나는 길을",
+"position": 13,
+"word_count": 9,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0559L02B22",
+"seed_number": 559,
+"lego_index": 2,
+"known_text": "I found the path through the wood",
+"target_text": "숲을 지나는 길을 찾았어요",
+"position": 14,
+"word_count": 14,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0559L02B23",
+"seed_number": 559,
+"lego_index": 2,
+"known_text": "I couldn't find the path through the wood",
+"target_text": "숲을 지나는 길을 못 찾았어요",
+"position": 15,
+"word_count": 16,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0559L02B24",
+"seed_number": 559,
+"lego_index": 2,
+"known_text": "they found the path through the wood",
+"target_text": "그들은 숲을 지나는 길을 찾았어요",
+"position": 16,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0559L02U21",
+"seed_number": 559,
+"lego_index": 2,
+"known_text": "she found the path through the wood yesterday",
+"target_text": "어제 그녀가 숲을 지나는 길을 찾았어요",
+"position": 17,
+"word_count": 21,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0559L02U22",
+"seed_number": 559,
+"lego_index": 2,
+"known_text": "the dog found the path through the wood",
+"target_text": "개가 숲을 지나는 길을 찾았어요",
+"position": 18,
+"word_count": 17,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0559L02U23",
+"seed_number": 559,
+"lego_index": 2,
+"known_text": "but I couldn't find the path through the wood",
+"target_text": "하지만 숲을 지나는 길을 못 찾았어요",
+"position": 19,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0559L02U24",
+"seed_number": 559,
+"lego_index": 2,
+"known_text": "it's getting late, have you found the path through the wood?",
+"target_text": "늦어지고 있어요 숲을 지나는 길을 찾았어요?",
+"position": 20,
+"word_count": 24,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0560L02U06",
+"expect": {
+"known_text": "why do the children go down to the beach late at night",
+"target_text": "왜 아이들이 밤늦게 해변까지 내려가요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02B01",
+"expect": {
+"known_text": "whether it's a car",
+"target_text": "차인지는"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02B02",
+"expect": {
+"known_text": "whether it's a fast car",
+"target_text": "빠른 차인지는"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02B03",
+"expect": {
+"known_text": "she doesn't care whether it's a fast car",
+"target_text": "그녀가 빠른 차인지는"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02U01",
+"expect": {
+"known_text": "whether it's a fast car I don't care",
+"target_text": "빠른 차인지는 상관없어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02U02",
+"expect": {
+"known_text": "together they don't care whether it's a car",
+"target_text": "같이 차인지는 상관없어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02U03",
+"expect": {
+"known_text": "now even whether it's a fast car",
+"target_text": "지금 빠른 차인지는 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02U04",
+"expect": {
+"known_text": "the path whether it's fast",
+"target_text": "빠른 차인지는 길을 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02U05",
+"expect": {
+"known_text": "whether it's a fast car or not",
+"target_text": "빠른 차인지는 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0561L02U06",
+"expect": {
+"known_text": "she told me whether it's fast",
+"target_text": "그녀가 빠른 차인지는 알아요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02B21",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "I don't care if it's a car",
+"target_text": "차인지는 상관없어요",
+"position": 12,
+"word_count": 10,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02B22",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "I don't care if it's a small car",
+"target_text": "작은 차인지는 상관없어요",
+"position": 13,
+"word_count": 13,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02B23",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "I don't care if it's a new car",
+"target_text": "새 차인지는 상관없어요",
+"position": 14,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02B24",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "I don't care if it's a fast car",
+"target_text": "빠른 차인지는 상관없어요",
+"position": 15,
+"word_count": 13,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02U21",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "she doesn't care if it's a fast car",
+"target_text": "그녀는 빠른 차인지는 상관없어요",
+"position": 16,
+"word_count": 17,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02U22",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "they don't care if it's a fast car",
+"target_text": "그들은 빠른 차인지는 상관없어요",
+"position": 17,
+"word_count": 17,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02U23",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "yes, I don't care if it's a fast car",
+"target_text": "네 빠른 차인지는 상관없어요",
+"position": 18,
+"word_count": 15,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02U24",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "I don't care if it's a fast car, but it's getting late",
+"target_text": "빠른 차인지는 상관없어요 하지만 늦어지고 있어요",
+"position": 19,
+"word_count": 26,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0561L02U25",
+"seed_number": 561,
+"lego_index": 2,
+"known_text": "but I don't care if it's a fast car",
+"target_text": "하지만 빠른 차인지는 상관없어요",
+"position": 20,
+"word_count": 17,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0564L01B01",
+"expect": {
+"known_text": "without help",
+"target_text": "도움 없이는"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0564L01B02",
+"expect": {
+"known_text": "without your help",
+"target_text": "그녀가 도움 없이는"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0564L01B03",
+"expect": {
+"known_text": "together without help",
+"target_text": "이제 도움 없이는"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0564L01U03",
+"expect": {
+"known_text": "now I know without help",
+"target_text": "지금 도움 없이는 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0564L01U04",
+"expect": {
+"known_text": "she went to the beach without help",
+"target_text": "도움 없이는 해변까지 갔어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0564L01U05",
+"expect": {
+"known_text": "I couldn't continue without help",
+"target_text": "도움 없이는 계속할 수 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0564L01U06",
+"expect": {
+"known_text": "she arrived safely without help",
+"target_text": "도움 없이는 안전하게 도착하고 싶어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01B21",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "without your help",
+"target_text": "도움 없이는",
+"position": 12,
+"word_count": 6,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01B22",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "I wouldn't have been able to without your help",
+"target_text": "도움 없이는 할 수 없었을 거예요",
+"position": 13,
+"word_count": 18,
+"lego_count": 6,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01B23",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "I wouldn't have been able to keep going without your help",
+"target_text": "도움 없이는 계속할 수 없었을 거예요",
+"position": 14,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01B24",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "without your help it would be difficult",
+"target_text": "도움 없이는 어려울 거예요",
+"position": 15,
+"word_count": 14,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01U21",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "she wouldn't have been able to without your help",
+"target_text": "그녀는 도움 없이는 할 수 없었을 거예요",
+"position": 16,
+"word_count": 22,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01U22",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "they wouldn't have been able to without your help",
+"target_text": "그들은 도움 없이는 할 수 없었을 거예요",
+"position": 17,
+"word_count": 22,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01U23",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "I wouldn't have been able to keep going any longer without your help",
+"target_text": "도움 없이는 더 이상 계속할 수 없었을 거예요",
+"position": 18,
+"word_count": 25,
+"lego_count": 8,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01U24",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "but I wouldn't have been able to without your help",
+"target_text": "하지만 도움 없이는 할 수 없었을 거예요",
+"position": 19,
+"word_count": 22,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0564L01U25",
+"seed_number": 564,
+"lego_index": 1,
+"known_text": "I wouldn't have been able to take the clean clothes upstairs without your help",
+"target_text": "도움 없이는 깨끗한 옷을 위층으로 가져갈 수 없었을 거예요",
+"position": 20,
+"word_count": 32,
+"lego_count": 9,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0567L04B02",
+"expect": {
+"known_text": "spending time outdoors",
+"target_text": "밖에서 시간을 보내니"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0567L04B21",
+"seed_number": 567,
+"lego_index": 4,
+"known_text": "spending time outdoors",
+"target_text": "밖에서 시간을 보내니",
+"position": 21,
+"word_count": 11,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0567L05U02",
+"expect": {
+"known_text": "it was lovely outdoors",
+"target_text": "밖에서 좋았어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0567L05B21",
+"seed_number": 567,
+"lego_index": 5,
+"known_text": "it was lovely spending time",
+"target_text": "시간을 보내니 좋았어요",
+"position": 20,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+}
+]
+}

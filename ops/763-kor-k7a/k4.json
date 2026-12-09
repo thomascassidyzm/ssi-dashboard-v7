@@ -1,0 +1,1132 @@
+{
+"ops": [
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0597L06B01",
+"expect": {
+"known_text": "I think he would have",
+"target_text": "거라고 생각해요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0597L06B02",
+"expect": {
+"known_text": "she I think",
+"target_text": "그녀는 거라고 생각해요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0597L06U01",
+"expect": {
+"known_text": "I suspect that he's heard a hundred stories about it",
+"target_text": "그것에 대해 백 가지 이야기를 들었을 거라고 생각해요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0597L06U02",
+"expect": {
+"known_text": "so she must have heard I think",
+"target_text": "그래서 들었을 거라고 생각해요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0597L06U03",
+"expect": {
+"known_text": "together they must have heard about it I think",
+"target_text": "같이 그것에 대해 들었을 거라고 생각해요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0597L06U04",
+"expect": {
+"known_text": "the children must have heard many stories I think",
+"target_text": "아이들을 가지 이야기를 들었을 거라고 생각해요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0597L06U05",
+"expect": {
+"known_text": "he must have heard many stories I think",
+"target_text": "그가 가지 이야기를 들었을 거라고 생각해요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0597L06U06",
+"expect": {
+"known_text": "still she must have heard about it I think",
+"target_text": "아직도 그것에 대해 들었을 거라고 생각해요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0597L06B21",
+"seed_number": 597,
+"lego_index": 6,
+"known_text": "I think it'll be difficult",
+"target_text": "어려울 거라고 생각해요",
+"position": 12,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0597L06B22",
+"seed_number": 597,
+"lego_index": 6,
+"known_text": "I suspect he's heard",
+"target_text": "들었을 거라고 생각해요",
+"position": 13,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0597L06B23",
+"seed_number": 597,
+"lego_index": 6,
+"known_text": "I suspect he's heard a hundred stories",
+"target_text": "백 가지 이야기를 들었을 거라고 생각해요",
+"position": 14,
+"word_count": 22,
+"lego_count": 6,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0597L06U21",
+"seed_number": 597,
+"lego_index": 6,
+"known_text": "I suspect she's heard a hundred stories about it",
+"target_text": "그녀가 그것에 대해 백 가지 이야기를 들었을 거라고 생각해요",
+"position": 15,
+"word_count": 33,
+"lego_count": 9,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0597L06U22",
+"seed_number": 597,
+"lego_index": 6,
+"known_text": "I think it'll be difficult without your help",
+"target_text": "도움 없이는 어려울 거라고 생각해요",
+"position": 16,
+"word_count": 19,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0597L06U23",
+"seed_number": 597,
+"lego_index": 6,
+"known_text": "I suspect the children have heard about it",
+"target_text": "아이들이 그것에 대해 들었을 거라고 생각해요",
+"position": 17,
+"word_count": 24,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0597L06U24",
+"seed_number": 597,
+"lego_index": 6,
+"known_text": "I think I'll see an improvement next time",
+"target_text": "다음에 나아진 걸 보게 될 거라고 생각해요",
+"position": 18,
+"word_count": 23,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0597L06U25",
+"seed_number": 597,
+"lego_index": 6,
+"known_text": "I suspect he's heard the news",
+"target_text": "그가 소식을 들었을 거라고 생각해요",
+"position": 19,
+"word_count": 19,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03B01",
+"expect": {
+"known_text": "were doing regarding",
+"target_text": "하고 있었는지에"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03B02",
+"expect": {
+"known_text": "what they were doing",
+"target_text": "그들이 뭘 하고 있었는지에"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03B03",
+"expect": {
+"known_text": "what he was doing",
+"target_text": "그가 뭘 하고 있었는지에"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03U01",
+"expect": {
+"known_text": "she knew what they were doing",
+"target_text": "그들이 뭘 하고 있었는지에 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03U02",
+"expect": {
+"known_text": "so he knew about what they were doing",
+"target_text": "그래서 그들이 뭘 하고 있었는지에 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03U03",
+"expect": {
+"known_text": "still they heard about what they were doing",
+"target_text": "아직도 그들이 뭘 하고 있었는지에 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03U04",
+"expect": {
+"known_text": "the children knew what they were doing",
+"target_text": "아이들을 그들이 뭘 하고 있었는지에 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03U05",
+"expect": {
+"known_text": "together they wondered what they were doing",
+"target_text": "같이 그들이 뭘 하고 있었는지에 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0598L03U06",
+"expect": {
+"known_text": "he suspected what they were doing",
+"target_text": "그가 그들이 뭘 하고 있었는지에 거라고 생각해요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03B21",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "about what they were doing",
+"target_text": "그들이 뭘 하고 있었는지에 대해",
+"position": 12,
+"word_count": 17,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03B22",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "I heard about what they were doing",
+"target_text": "그들이 뭘 하고 있었는지에 대해 들었어요",
+"position": 13,
+"word_count": 22,
+"lego_count": 6,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03B23",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "he's heard about what they were doing",
+"target_text": "그는 그들이 뭘 하고 있었는지에 대해 들었어요",
+"position": 14,
+"word_count": 25,
+"lego_count": 7,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03B24",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "about what she was doing",
+"target_text": "그녀가 뭘 하고 있었는지에 대해",
+"position": 15,
+"word_count": 17,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03U21",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "he's heard a thousand stories about what they were doing",
+"target_text": "그들이 뭘 하고 있었는지에 대해 천 가지 이야기를 들었어요",
+"position": 16,
+"word_count": 32,
+"lego_count": 9,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03U22",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "he's heard a hundred stories about what they were doing",
+"target_text": "그는 그들이 뭘 하고 있었는지에 대해 백 가지 이야기를 들었어요",
+"position": 17,
+"word_count": 35,
+"lego_count": 10,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03U23",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "I suspect he's heard about what they were doing",
+"target_text": "그가 그들이 뭘 하고 있었는지에 대해 들었을 거라고 생각해요",
+"position": 18,
+"word_count": 33,
+"lego_count": 9,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03U24",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "I used to think about what they were doing",
+"target_text": "그들이 뭘 하고 있었는지에 대해 생각했었어요",
+"position": 19,
+"word_count": 24,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0598L03U25",
+"seed_number": 598,
+"lego_index": 3,
+"known_text": "I heard about what the children were doing",
+"target_text": "아이들이 뭘 하고 있었는지에 대해 들었어요",
+"position": 20,
+"word_count": 23,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0599L03B01",
+"expect": {
+"known_text": "would have driven",
+"target_text": "운전했을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0599L03B02",
+"expect": {
+"known_text": "gladly would have driven",
+"target_text": "기꺼이 운전했을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0599L03U01",
+"expect": {
+"known_text": "I'd have been happy to drive if you'd told me",
+"target_text": "말해 줬으면 기꺼이 운전했을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0599L03U02",
+"expect": {
+"known_text": "she would have driven if told",
+"target_text": "말해 줬으면 운전했을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0599L03U03",
+"expect": {
+"known_text": "so she would have gladly driven",
+"target_text": "그래서 기꺼이 운전했을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0599L03U04",
+"expect": {
+"known_text": "together they would have gladly driven if told",
+"target_text": "같이 말해 줬으면 기꺼이 운전했을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0599L03U05",
+"expect": {
+"known_text": "still he would have driven if told",
+"target_text": "아직도 말해 줬으면 운전했을 거예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0599L03U06",
+"expect": {
+"known_text": "the children would have driven if told",
+"target_text": "아이들을 말해 줬으면 운전했을 거예요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03B21",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "I'd have driven",
+"target_text": "운전했을 거예요",
+"position": 12,
+"word_count": 8,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03B22",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "I'd have been happy to drive",
+"target_text": "기꺼이 운전했을 거예요",
+"position": 13,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03B23",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "I'd have driven if you'd told me",
+"target_text": "말해 줬으면 운전했을 거예요",
+"position": 14,
+"word_count": 15,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03B24",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "I'd have been happy to drive if you'd told me",
+"target_text": "말해 줬으면 기꺼이 운전했을 거예요",
+"position": 15,
+"word_count": 19,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03U21",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "I'd have driven to the beach",
+"target_text": "해변까지 운전했을 거예요",
+"position": 16,
+"word_count": 13,
+"lego_count": 3,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03U22",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "I'd have driven late at night",
+"target_text": "밤늦게 운전했을 거예요",
+"position": 17,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03U23",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "I'd have driven more carefully",
+"target_text": "더 신중하게 운전했을 거예요",
+"position": 18,
+"word_count": 15,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03U24",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "she'd have been happy to drive",
+"target_text": "그녀는 기꺼이 운전했을 거예요",
+"position": 19,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0599L03U25",
+"seed_number": 599,
+"lego_index": 3,
+"known_text": "I'd have driven to the shops",
+"target_text": "가게까지 운전했을 거예요",
+"position": 20,
+"word_count": 13,
+"lego_count": 3,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L02B01",
+"expect": {
+"known_text": "all started",
+"target_text": "다 시작됐는지"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L02B02",
+"expect": {
+"known_text": "how it all started",
+"target_text": "어떻게 다 시작됐는지"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L02U01",
+"expect": {
+"known_text": "she knew how it all started",
+"target_text": "어떻게 다 시작됐는지 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L02U02",
+"expect": {
+"known_text": "so he knew how it all started",
+"target_text": "그래서 어떻게 다 시작됐는지 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L02U03",
+"expect": {
+"known_text": "still they heard about how it all started",
+"target_text": "아직도 어떻게 다 시작됐는지 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L02U04",
+"expect": {
+"known_text": "the children understood how it all started",
+"target_text": "아이들이 어떻게 다 시작됐는지 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L02U05",
+"expect": {
+"known_text": "together they wondered how it all started",
+"target_text": "같이 어떻게 다 시작됐는지 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L02U06",
+"expect": {
+"known_text": "he suspected how it all started",
+"target_text": "그가 어떻게 다 시작됐는지 거라고 생각해요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02B21",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "how it all started",
+"target_text": "어떻게 다 시작됐는지",
+"position": 12,
+"word_count": 11,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02B22",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "I wonder how it all started",
+"target_text": "어떻게 다 시작됐는지 궁금해요",
+"position": 13,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02B23",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "have you forgotten how it all started?",
+"target_text": "어떻게 다 시작됐는지 잊었어요?",
+"position": 14,
+"word_count": 17,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02B24",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "we were talking about how it all started",
+"target_text": "어떻게 다 시작됐는지 이야기하고 있었어요",
+"position": 15,
+"word_count": 22,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02U21",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "they were talking about how it all started",
+"target_text": "그들은 어떻게 다 시작됐는지 이야기하고 있었어요",
+"position": 16,
+"word_count": 26,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02U22",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "she told me how it all started",
+"target_text": "그녀는 어떻게 다 시작됐는지 말했어요",
+"position": 17,
+"word_count": 20,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02U23",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "I want to know how it all started",
+"target_text": "어떻게 다 시작됐는지 알고 싶어요",
+"position": 18,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02U24",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "we were talking late at night about how it all started",
+"target_text": "밤늦게 어떻게 다 시작됐는지 이야기하고 있었어요",
+"position": 19,
+"word_count": 26,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L02U25",
+"seed_number": 601,
+"lego_index": 2,
+"known_text": "the children were talking about how it all started",
+"target_text": "아이들이 어떻게 다 시작됐는지 이야기하고 있었어요",
+"position": 20,
+"word_count": 27,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04B01",
+"expect": {
+"known_text": "were",
+"target_text": "있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04B02",
+"expect": {
+"known_text": "were talking",
+"target_text": "이야기하고 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04B03",
+"expect": {
+"known_text": "together were talking",
+"target_text": "같이 이야기하고 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04U01",
+"expect": {
+"known_text": "we were talking about how it all started",
+"target_text": "어떻게 다 시작됐는지 이야기하고 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04U02",
+"expect": {
+"known_text": "so she was there",
+"target_text": "그래서 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04U03",
+"expect": {
+"known_text": "still she was waiting",
+"target_text": "아직도 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04U04",
+"expect": {
+"known_text": "together they were there",
+"target_text": "같이 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04U05",
+"expect": {
+"known_text": "the children were talking about it",
+"target_text": "아이들을 이야기하고 있었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0601L04U06",
+"expect": {
+"known_text": "he was at the bus station",
+"target_text": "그가 버스가 정류장을 있었어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04B21",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "we were talking",
+"target_text": "이야기하고 있었어요",
+"position": 10,
+"word_count": 10,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04B22",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "we were waiting",
+"target_text": "기다리고 있었어요",
+"position": 11,
+"word_count": 9,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04B23",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "he was playing",
+"target_text": "놀고 있었어요",
+"position": 12,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04B24",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "we were talking about how it all started",
+"target_text": "어떻게 다 시작됐는지 이야기하고 있었어요",
+"position": 13,
+"word_count": 22,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04U21",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "we were waiting for the news from the hospital",
+"target_text": "병원에서 오는 소식을 기다리고 있었어요",
+"position": 14,
+"word_count": 21,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04U22",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "they were talking late at night",
+"target_text": "그들은 밤늦게 이야기하고 있었어요",
+"position": 15,
+"word_count": 18,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04U23",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "the children were playing in the mud",
+"target_text": "아이들이 진흙에서 놀고 있었어요",
+"position": 16,
+"word_count": 17,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04U24",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "she was waiting for the last bus",
+"target_text": "그녀는 마지막 버스를 기다리고 있었어요",
+"position": 17,
+"word_count": 21,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0601L04U25",
+"seed_number": 601,
+"lego_index": 4,
+"known_text": "we were talking about what they were doing",
+"target_text": "그들이 뭘 하고 있었는지에 대해 이야기하고 있었어요",
+"position": 18,
+"word_count": 28,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7 template basket rebuild, plan d/eb0b9048 (Kai YES 9 Dec 09:17Z)"
+}
+}
+}
+]
+}
