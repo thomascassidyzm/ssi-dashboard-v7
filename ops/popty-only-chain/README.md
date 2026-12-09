@@ -90,3 +90,22 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
 - seed-stages.fillTarget fills `{target}` in canonical English and authored known originals.
 - Gap for link 5: phrase-pool-first not wired (no cross-course pool read route).
 - First real jury verdicts will come from link 5's shadow build (no model calls made in link 4).
+
+## Link 5d (shadow build, seeds 1-30, eng_v5_for_zho + eng_v5_for_ita) — landed on main
+- Generator commits: e75428a18, 11ca77fb6, 59bbed758, e38f3ed38, b9d968258 (decompose prompt names the comma-tag
+  filler stamps "Sorry, I don't know" / "Excuse me, do you see me?").
+- Result: zho 30/30 built (seeds 30, LEGOs 68, phrases 648, fingerprint 4d9499c08c1523ed); ita 30/30 built (seeds 30,
+  LEGOs 64, phrases 498, fingerprint 91af7d8077124214). Every first-pass refusal built on ONE retry after the generator
+  changes: zho S7, S8; ita S5 (3 attempts), S18, S19, S22.
+- Level split of the first 30 (sequence level_sizes): zho 25 level-0 + 5 level-1; ita 24 level-0 + 6 level-1; no level 2.
+- Model cost over all link-5 run records: zho 123 model calls / 30 cache hits; ita 161 calls / 25 hits.
+- Rebuild is NOT identical and NOT free: replaying ita 23-30 made 0 cache hits (every decompose re-called; 23 and 27
+  re-refused once then rebuilt). The decompose cache key changes with the prompt/inventory, so a replay re-generates and
+  rewrites rows. Gap for the next link: pin the key so an unchanged seed replays from cache with the same fingerprint.
+- zho/ita first-30 overlap: 1 of 30 canonical sentences shared (by design: per-known-language paths). `report`'s
+  overlap line reads only the latest run record ("0 of 1") — a reporting gap, not the real overlap.
+- Refusal classes seen: comma-tag filler stamps (anti-template gate; fixed at the prompt), garble_doubled USE row,
+  law_floor (USE 4 of 5), jury_grammar incomplete object clause (zho '我不知道我说的'), Italian relative 'cosa' after
+  'vuol dire' (should be 'quello che') — 6 jury faults at S23, and an unorderable 'Per me un attimo' (S27).
+  Jury labels Italian-side faults as side "known" on eng_v5_for_ita — side naming looks inverted for these v5 courses.
+- Evidence: ~/ssi-evidence/ssi-dashboard-v7/popty-only-chain/link5d/ (logs, refused.txt) and …/runs/.
