@@ -1,0 +1,17 @@
+{
+  "request": {
+    "courseCode": "hye_for_eng",
+    "role": "bookend_listen_intro",
+    "text": "Now just listen for a while.",
+    "replaceAudioId": "85a35d02-af09-4e00-88f9-a264fec75974",
+    "voiceId": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9",
+    "purpose": "#641 Tom: Actually Tom-006 was the clearest instructionally",
+    "requestedBy": "cs-641"
+  },
+  "status": 409,
+  "body": {
+    "ok": false,
+    "code": "VOICE_MISMATCH",
+    "error": "a re-record keeps the clip's own voice (azure_en-GB-SoniaNeural); voiceId cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 differs"
+  }
+}

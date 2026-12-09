@@ -1,0 +1,18 @@
+{
+  "request": {
+    "course": "hye_for_eng",
+    "roles": [
+      "bookend_listen_intro",
+      "bookend_listen_outro"
+    ],
+    "days": 1,
+    "max": 2,
+    "quote": "Actually Tom-006 was the clearest instructionally"
+  },
+  "status": 403,
+  "body": {
+    "ok": false,
+    "refused": true,
+    "error": "REFUSED: conversation d45442a5 is not one of Tom's Watson rooms, so it cannot record a re-record grant. Only Tom's Watson can, quoting a message Tom typed himself. Nothing was written."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "outcome": "BLOCKED",
+  "inventoryBranch": "cs/621-tom-006-listening-bookends-all-c",
+  "readback": {
+    "clips": 76,
+    "courses": 38,
+    "unchangedSonia": 76
+  },
+  "gaps": [
+    "Surface POST /api/rerecord-grant refuses this worker conversation; grants require Tom Watson identity. No new grants filed.",
+    "Existing active grants 189/190 cover cym_nv2_for_eng and cym_sv2_for_eng, neither in the 38-course Sonia inventory. A granted inventory swap could not be exercised.",
+    "audio-render-entry.cjs:555 rejects an explicitly different voice before grant handling. approvedCastMove requires separately verified approval, no explicit voice, and migration to current cast. A rerecord grant alone does not authorise the requested named voice swap.",
+    "link-clip.cjs:143 applies slotVoiceException only to LEGO slots; slot-voice-exceptions.cjs has no listening-bookend entries or course/role exception shape. Supported attested bookend voice migration is missing."
+  ],
+  "action": "No bypass, cast edit, render or relink performed. Evidence only."
+}
