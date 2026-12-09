@@ -109,4 +109,4 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-646 12-09 **Named-voice grants for bookends** — scoped render and link-clip permission, job #646.
 
-- [~] @codex-150 12-09 — Resemble Enhance phone defaults and Popty backlog controls.
+- [x] @codex-150 12-09 — Resemble Enhance phone defaults and Popty backlog controls.
