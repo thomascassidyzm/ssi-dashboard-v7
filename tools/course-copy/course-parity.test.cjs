@@ -2,7 +2,7 @@
 // cs #503·AS: the parity reader's comparison core, no database.
 const test = require('node:test')
 const assert = require('node:assert')
-const { compareRows, columnDiff, normaliseValue, quoteIdent } = require('./course-parity.cjs')
+const { mentionGaps, compareRows, columnDiff, normaliseValue, quoteIdent } = require('./course-parity.cjs')
 
 const codes = ['cym_n_for_eng', 'cym_nv2_for_eng']
 
@@ -37,4 +37,11 @@ test('single-row diff names the column and skips ignored ones', () => {
 test('identifiers outside [a-z0-9_] are refused', () => {
   assert.throws(() => quoteIdent('x"; drop'))
   assert.strictEqual(quoteIdent('course_sectors'), '"course_sectors"')
+})
+
+test('a row naming the source course but not the clone is a gap; cym_n is not matched inside cym_nv2', () => {
+  const m = mentionGaps([{ g: ['cym_n_for_eng'] }, { g: ['cym_n_for_eng', 'cym_nv2_for_eng'] }, { g: ['cym_nv2_for_eng'] }], ...codes)
+  assert.strictEqual(m.aNotB.length, 1)
+  assert.strictEqual(m.bNotA.length, 1)
+  assert.strictEqual(m.mentionA, 2)
 })

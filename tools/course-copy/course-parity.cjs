@@ -40,9 +40,11 @@ const TABLES = [
   { table: 'gamification_config' },
   { table: 'course_lego_positions', contentDerived: true, countOnly: true },
   { table: 'course_gender_expansions', contentDerived: true },
-  { table: 'course_sectors' },
-  { table: 'canonical_list_assignments' },
-  { table: 'org_enrolment_policies' },
+  { table: 'course_sectors', key: 'base_course_code' },
+  // seed provenance: which canonical list a course's seeds come from (lib/canonical-source.cjs)
+  { table: 'canonical_list_assignments', seedSource: true },
+  // keyed by org, not course: the course codes sit inside granted_courses / course_family_map
+  { table: 'org_enrolment_policies', mentions: true },
   { table: 'course_round_index', contentDerived: true, countOnly: true },
 ]
 
@@ -113,7 +115,8 @@ async function liveColumns(pg, table) {
 async function compareTable(pg, spec, a, b) {
   const cols = await liveColumns(pg, spec.table)
   if (!cols.length) return { table: spec.table, status: 'no-such-table' }
-  const key = COURSE_KEYS.find((k) => cols.includes(k))
+  if (spec.mentions) return compareMentions(pg, spec, a, b)
+  const key = spec.key && cols.includes(spec.key) ? spec.key : COURSE_KEYS.find((k) => cols.includes(k))
   if (!key) return { table: spec.table, status: 'no-course-key', columns: cols }
   const t = quoteIdent(spec.table); const kc = quoteIdent(key)
   const counts = (await pg.query(`SELECT ${kc} AS c, count(*)::int AS n FROM ${t} WHERE ${kc} = ANY($1::text[]) GROUP BY 1`, [[a, b]])).rows
@@ -131,6 +134,27 @@ async function compareTable(pg, spec, a, b) {
   }
   const d = compareRows(ar, br, { ignore, codes })
   return { ...base, status: d.same ? 'same' : 'differs', onlyA: d.onlyA, onlyB: d.onlyB }
+}
+
+/** Rows that name either course anywhere in their values: a row naming A but not B is a parity gap. */
+function mentionGaps(rows, a, b) {
+  const has = (r, code) => JSON.stringify(r).includes(`"${code}"`)
+  const out = { mentionA: 0, mentionB: 0, aNotB: [], bNotA: [] }
+  for (const r of rows) {
+    const ha = has(r, a); const hb = has(r, b)
+    if (ha) out.mentionA++
+    if (hb) out.mentionB++
+    if (ha && !hb) out.aNotB.push(JSON.stringify(r))
+    if (hb && !ha) out.bNotA.push(JSON.stringify(r))
+  }
+  return out
+}
+
+async function compareMentions(pg, spec, a, b) {
+  const rows = (await pg.query(`SELECT * FROM ${quoteIdent(spec.table)} LIMIT ${MAX_ROWS}`)).rows
+  const m = mentionGaps(rows, a, b)
+  return { table: spec.table, key: '(mentions)', a: m.mentionA, b: m.mentionB,
+    status: m.aNotB.length || m.bNotA.length ? 'differs' : 'same', onlyA: m.aNotB, onlyB: m.bNotA }
 }
 
 async function discover(pg) {
@@ -176,7 +200,8 @@ async function main() {
     if (o.json) { console.log(JSON.stringify({ a: o.a, b: o.b, results }, null, 2)); return }
     console.log(`parity ${o.a} → ${o.b}`)
     for (const r of results) {
-      const tag = r.contentDerived ? ' [content-derived]' : ''
+      const spec = TABLES.find((s) => s.table === r.table) || {}
+      const tag = spec.contentDerived ? ' [content-derived]' : spec.seedSource ? ' [seed source]' : ''
       console.log(`\n${r.table}: ${r.status}${tag}${r.a !== undefined ? `  (A ${r.a} rows, B ${r.b} rows)` : ''}${r.error ? `  ${r.error}` : ''}`)
       for (const d of r.diff || []) console.log(`  ${d.column}: A=${JSON.stringify(d.a)}  B=${JSON.stringify(d.b)}`)
       if (r.onlyA && r.onlyA.length) { console.log(`  only in A: ${r.onlyA.length}`); for (const s of r.onlyA.slice(0, o.samples)) console.log(`    ${s}`) }
@@ -185,6 +210,6 @@ async function main() {
   } finally { await pg.end() }
 }
 
-module.exports = { TABLES, normaliseValue, canonicalRow, compareRows, columnDiff, quoteIdent, parseArgs }
+module.exports = { TABLES, mentionGaps, normaliseValue, canonicalRow, compareRows, columnDiff, quoteIdent, parseArgs }
 
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1) })
