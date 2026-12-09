@@ -1,11 +1,20 @@
 {
   "job": 83,
-  "phase": "inventory-tool-awaiting-staging",
+  "phase": "blocked-staging-route-refused-repository",
   "scope": {
-    "courses": ["cym_nv2_for_eng", "cym_sv2_for_eng"],
-    "seeds": [1003, 1668],
+    "courses": [
+      "cym_nv2_for_eng",
+      "cym_sv2_for_eng"
+    ],
+    "seeds": [
+      1003,
+      1668
+    ],
     "extra": "cym_nv2_for_eng S0314L04 known",
-    "grants": {"north": 195, "south": 196}
+    "grants": {
+      "north": 195,
+      "south": 196
+    }
   },
   "completed": [
     "Inspected intro-piece-lines, intro-sentence-lines, human-intro-splice and its production adapter",
@@ -14,8 +23,15 @@
     "Added bounded all-status paginated inventory endpoint with mocked database tests; two tests passed",
     "Production API syntax check passed"
   ],
-  "countsThisJob": {"libraryLinked": 0, "rendered": 0, "stitched": 0, "refused": 0, "stillEmpty": null},
+  "countsThisJob": {
+    "libraryLinked": 0,
+    "rendered": 0,
+    "stitched": 0,
+    "refused": 0,
+    "stillEmpty": null
+  },
   "gaps": [
+    "Required staging landing route rejects this repository; new database-reading endpoint has not been run against the shared database",
     "Live woven census and five South missing-Welsh identities not yet read; new endpoint must land before use",
     "Existing stitch configuration is splice:false and carrier The Welsh for; repair needs scoped The Cymraeg for configuration and library English piece support",
     "No grants tested or consumed; no audio writes performed",
@@ -28,5 +44,12 @@
     "Land any stitch changes through merge-then-test before database use",
     "Run bounded resumable library-first known fill through production render and fill-only link-clip, with x-agent-id, each slot's own known_text and legoId; use existing grants only",
     "Run long work through cs-long placement; commit progress; verify live production round samples and report measured counts"
-  ]
+  ],
+  "landing": {
+    "tool": "/home/tomcassidy/command-surface/tools/merge-then-test.sh",
+    "exitCode": 2,
+    "result": "REFUSED \u2014 ssi-dashboard-v7-clean is not a merge-then-test repo (only zenjin-2026-v1, ssi-learning-app)",
+    "merged": false,
+    "deployed": false
+  }
 }
