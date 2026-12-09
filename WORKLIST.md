@@ -107,4 +107,4 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-646 12-09 **Named-voice grants for bookends** — scoped render and link-clip permission, job #646.
 
-- [~] @codex-136 12-09 — Move nightly Resemble inference to Holmes through Popty; measure throughput.
+- [x] @codex-136 12-09 — Holmes Resemble worker + resumable Popty nightly coordinator deployed; live take 30.82s (~117/hour), sustained overnight rate unverified.
