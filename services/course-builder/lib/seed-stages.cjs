@@ -178,6 +178,11 @@ function errorsOf(json) {
     if (Array.isArray(v)) { v.forEach(walk); return }
     if (typeof v === 'object') {
       if (v.message || v.error) out.push([v.error, v.message, v.lego_id || v.lego, v.phrase || v.known].filter(Boolean).join(' — '))
+      // The ROWS a gate refused, not just its count (link 5d, zho S5: "2 template-stamp row(s)" three times over —
+      // a retry that cannot see which rows failed fixes one and breaks another).
+      for (const r of v.rejects || []) out.push(`${v.lego_id || ''} refused BUILD row "${r.target}" (${r.class}${r.detail ? ' ' + r.detail : ''}) — ${v.hint || ''}`.trim())
+      for (const p of v.failing_phrases || []) out.push(`${v.lego_id || ''} phrase "${p}" does not contain the LEGO target "${v.lego_target}" — ${v.hint || ''}`.trim())
+      if (v.type === 'build_template' && !(v.rejects || []).length && v.hint) out.push(`${v.lego_id}: ${v.recombining}/${v.required} BUILD rows recombine earlier LEGOs — ${v.hint}`)
       for (const k of ['errors', 'violations', 'details']) if (v[k]) walk(v[k])
     }
   }
