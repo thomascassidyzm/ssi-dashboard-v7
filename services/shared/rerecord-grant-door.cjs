@@ -39,13 +39,16 @@ function grantRow(a) {
   const roles = Array.isArray(a.roles) && a.roles.length ? a.roles.map(String) : null
   if (roles && roles.some(r => !/^[a-z0-9_]+$/.test(r))) return { refuse: 'bad role' }
   const words = String(a.words || '').trim()
-  if (!words || a.source !== 'human' || a.author !== 'tom') return { refuse: 'the attested message is not Tom\'s own words' }
+  // #67 (Tom, 2026-12-09: "Aran should be allowed to make one off calls on these clips"): Aran's own words in his own Watson room count too.
+  const WHO = { tom: 'Tom', aran: 'Aran' }
+  if (!words || a.source !== 'human' || !WHO[a.author]) return { refuse: 'the attested message is not Tom\'s or Aran\'s own words' }
+  const who = WHO[a.author]
   if (!a.conv || !Number.isInteger(Number(a.seq)) || !a.msgTs) return { refuse: 'attestation lacks the message id and time' }
   const when = new Date(Number(a.msgTs)).toISOString().replace(/:\d\d\.\d+Z$/, 'Z')
-  const why = `${words.slice(0, 1500)} — Tom, typed in his Watson room ${String(a.conv).slice(0, 8)} message #${a.seq} at ${when}, attested human by the Command Surface; recorded by Watson ${String(a.callerConv || '').slice(0, 8)} (attested door, job #772)`
+  const why = `${words.slice(0, 1500)} — ${who}, typed in his Watson room ${String(a.conv).slice(0, 8)} message #${a.seq} at ${when}, attested human by the Command Surface; recorded by Watson ${String(a.callerConv || '').slice(0, 8)} (attested door, job #772)`
   return {
     row: {
-      course_code: a.course, roles, by: 'Tom (attested message)', why,
+      course_code: a.course, roles, by: `${who} (attested message)`, why,
       until: new Date(Date.now() + days * 86400e3).toISOString(), max_clips: max,
     },
   }
