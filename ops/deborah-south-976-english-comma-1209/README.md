@@ -1,0 +1,1 @@
+Deborah 9 Dec: South LEGO proof #976 = S1444L01 "oedden, o’n nhw’n meddwl": English "yes they thought" → "yes, they thought"; Welsh untouched, clips kept, tiles gloss-only; see applied.json for event id.
