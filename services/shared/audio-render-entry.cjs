@@ -60,8 +60,8 @@ const REQUIRED = ['courseCode', 'role', 'purpose', 'requestedBy']
 const SHARED_ROLES = ['welcome', 'encouragement', 'instruction', ...LISTENING_BOOKEND_ROLES]
 const LANGUAGE_SHARED_ROLES = ['encouragement', 'instruction']
 const isSharedRole = (role) => SHARED_ROLES.includes(role)
-/** Bookends borrow the known slot; the other shared roles borrow the presentation narrator. */
-const voiceSlotFor = (role) => isListeningBookend(role) ? knownSlotForBookend(role) : (isSharedRole(role) ? 'presentation' : role)
+/** Keep the bookend role for grants; resolveVoice maps it to known. Other shared roles borrow the presentation narrator. */
+const voiceSlotFor = (role) => isListeningBookend(role) ? role : (isSharedRole(role) ? 'presentation' : role)
 
 /** Trial renders may slow a read natively (job #751, Tom 2026-10-12): 0.7-1.0 of the voice's pace. */
 const TRIAL_SPEED_MIN = 0.7, TRIAL_SPEED_MAX = 1.0
@@ -552,7 +552,9 @@ async function rerecord(req, deps) {
     const prepared = await deps.preparedReplacement(req, row)
     if (prepared) return { ok: true, charsSpent: 0, ...(req.dryRun ? { dryRun: true, wouldSpendChars: 0 } : {}), ...prepared }
   }
-  if (req.voiceId && req.voiceId !== row.voice_id) throw new RenderRequestError(`a re-record keeps the clip's own voice (${row.voice_id}); voiceId ${req.voiceId} differs`, 409, 'VOICE_MISMATCH')
+  const voiceSwap = req.voiceId && !require('./resolve-voice.cjs').sameVoice(req.voiceId, row.voice_id)
+  const voiceGrant = voiceSwap && await require('./slot-voice-exceptions.cjs').namedVoiceGrant({ courseCode: req.courseCode, role: req.role, voiceId: req.voiceId })
+  if (voiceSwap && !voiceGrant) throw new RenderRequestError(`a re-record keeps the clip's own voice (${row.voice_id}); voiceId ${req.voiceId} differs`, 409, 'VOICE_MISMATCH')
   // PAD, DO NOT RE-RECORD (cs #220·AO): the take is kept; only its lead-in changes. Before gender prep, the door and the
   // provider — none of them is asked, because no words are spoken.
   if (req.padLeadIn) {
@@ -583,7 +585,7 @@ async function rerecord(req, deps) {
   // made for this purpose within the day, answer with it and render nothing. A deliberate new take says retake: true.
   if (!req.retake && deps.lastRerecord) {
     const last = await deps.lastRerecord(row.id)
-    if (sameRerecordAsk(last, row, req)) {
+    if (!voiceSwap && sameRerecordAsk(last, row, req)) {
       return { ok: true, source: 'already-rerecorded', charsSpent: 0, ...(req.dryRun ? { dryRun: true, wouldSpendChars: 0 } : {}),
         audioId: row.id, s3Key: row.s3_key, revision: last.revision, rerecordedAt: last.created_at,
         purpose: req.purpose, requestedBy: req.requestedBy, replaceAudioId: row.id, spoken: said }
@@ -591,7 +593,7 @@ async function rerecord(req, deps) {
   }
   let r
   try {
-    r = await deps.resolve({ ...req, role: voiceSlotFor(req.role), language: row.language, voiceId: row.voice_id })
+    r = await deps.resolve({ ...req, role: voiceSlotFor(req.role), language: row.language, voiceId: voiceGrant ? req.voiceId : row.voice_id })
   } catch (e) {
     if (!e || e.code !== 'VOICE_POLICY') throw e
     r = await approvedCastMove(req, row, deps, e)   // throws `e` itself unless every condition below holds
@@ -601,7 +603,7 @@ async function rerecord(req, deps) {
   // recorded as the cast voice, and later passes never treat it as the old one.
   // voiceBound + replacing: the door can only answer with a same-voice clip other than the one being replaced.
   // forceRerecord: this IS a re-record whatever words are spoken (spokenText) — one named clip is an INDIVIDUAL re-record, always allowed (Tom 2026-10-16); the permission gate is for batch runs.
-  const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: true, replacing: [row.id, row.s3_key], forceRerecord: true, individual: true, job: req.job, podLine: !!req.podSentenceId } }
+  const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: true, replacing: [row.id, row.s3_key], forceRerecord: true, individual: !voiceGrant, namedVoiceSwap: !!voiceGrant, slotRole: req.role, job: req.job, podLine: !!req.podSentenceId } }
   if (req.prepareReplacement) cfg.door.skipLibrary = true
   // podLine (job #776): a re-record of a POD line is voiced by the pod's cast for its speaker (deps.resolve checked it against the
   // line, podSentenceId), exactly as a fresh pod render is (podLine above) — never by the course-slot english-known rule. Without

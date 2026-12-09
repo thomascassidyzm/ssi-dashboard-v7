@@ -114,10 +114,12 @@ async function assertMayRerecord(want, store = rerecordStore()) {
   // KAI'S GRANT (Tom 2026-10-30, r-2026-10-30-kai-can-authorise-any-audio-work): a `kai:YYYY-MM-DD:<reason>` approval on the request
   // stands in for a permission row. It is not a row, so it reserves nothing (no max_clips) and the 1M/day spend cap still binds.
   // A `tom:` token is deliberately NOT accepted here: Tom's authority is the signed row, which a bare string cannot forge.
-  const p = perms.find(x => permissionCovers(x, { courseCode: want.courseCode, role }))
+  const p = perms.find(x => permissionCovers(x, { courseCode: want.courseCode, role })
+    && (!want.namedVoiceSwap || (Array.isArray(x.roles) && x.roles.includes(role) && require('./slot-voice-exceptions.cjs').grantTargetVoice(x)))
+    && (!require('./slot-voice-exceptions.cjs').grantTargetVoice(x) || require('./resolve-voice.cjs').sameVoice(require('./slot-voice-exceptions.cjs').grantTargetVoice(x), want.voiceId)))
     // ARAN'S GRANT (Tom 2026-12-02, r-2026-12-02-aran-can-authorise-re-records-exists): `aran:` counts the same way, but only on a
     // line of a pod Aran owns (aran-pod-grant.cjs aranOwnsPod: want.podLine in a cym_ course).
-    || tokenGrant({ approval: want.approval, courseCode: want.courseCode, podLine: want.podLine }) || undefined
+    || (!want.namedVoiceSwap && tokenGrant({ approval: want.approval, courseCode: want.courseCode, podLine: want.podLine })) || undefined
   const entry = {
     course_code: want.courseCode || null, role, language: want.language || null, voice_id: want.voiceId || null,
     text: String(want.text).slice(0, 500), replaced_audio_ids: hits.map(h => h.id),

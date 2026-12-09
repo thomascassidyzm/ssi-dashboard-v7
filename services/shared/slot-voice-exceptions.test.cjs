@@ -34,3 +34,40 @@ describe('one-slot voice exceptions', () => {
     expect(checkRender({ ...r, legoId: 'S0059L01' }).allowed).toBe(false)
   })
 })
+
+const { namedVoiceGrant } = require('./slot-voice-exceptions.cjs')
+const grant = (extra = {}) => ({ course_code: 'hye_for_eng', roles: ['bookend_listen_intro'], by: 'Tom (attested message)', why: `Approved target_voice_id=${TOM}`, at: new Date().toISOString(), until: new Date(Date.now() + 86400000).toISOString(), ...extra })
+const want = { courseCode: 'hye_for_eng', role: 'bookend_listen_intro', voiceId: TOM }
+describe('named voice grants', () => {
+  it('accepts only the named voice, course and explicit role', async () => {
+    const store = { permissions: async () => [grant()] }
+    expect(await namedVoiceGrant(want, store)).toBeTruthy()
+    for (const other of [{ courseCode: 'fra_for_eng' }, { role: 'known' }, { voiceId: CHARLOTTE }]) expect(await namedVoiceGrant({ ...want, ...other }, store)).toBeNull()
+  })
+  it.each([{ why: 're-record in Tom-006' }, { roles: null }, { revoked_at: 'today' }, { by: 'Kai' }, { until: '2020-01-01' }, { max_clips: 1, used: 1 }, { why: `target_voice_id=${TOM} target_voice_id=${CHARLOTTE}` }])('refuses invalid or exhausted grant %j', async extra => {
+    expect(await namedVoiceGrant(want, { permissions: async () => [grant(extra)] })).toBeNull()
+  })
+  it('allows the last rendered clip to be linked after its render exhausts the cap', async () => {
+    expect(await namedVoiceGrant({ ...want, linking: true }, { permissions: async () => [grant({ max_clips: 1, used: 1 })] })).toBeTruthy()
+  })
+  it('fails closed on unreadable permissions', async () => {
+    await expect(namedVoiceGrant(want, { permissions: async () => { throw new Error('unreadable') } })).rejects.toThrow('unreadable')
+  })
+})
+
+it('the TTS policy accepts a named grant but keeps provider and Welsh prohibitions', async () => {
+  const policy = require('./voicing-policy.cjs')
+  const resolver = require('./resolve-voice.cjs')
+  const gate = require('./rerecord-gate.cjs')
+  policy.useCourseRow(async courseCode => ({ course_code: courseCode, known_lang: 'eng', target_lang: 'hye' }))
+  resolver.useCast({ roles: [], voices: [] })
+  const request = { courseCode: 'hye_for_eng', role: 'bookend_listen_intro', voiceId: CHARLOTTE, language: 'eng', text: 'Now listen.' }
+  try {
+    gate.useRerecordStore(gate.memoryRerecordStore())
+    await expect(policy.assertRenderAllowed(request)).rejects.toMatchObject({ reason: 'disagrees-with-resolve-voice' })
+    gate.useRerecordStore(gate.memoryRerecordStore({ permissions: [grant({ why: `Approved target_voice_id=${CHARLOTTE}` })] }))
+    await expect(policy.assertRenderAllowed(request)).resolves.toBeUndefined()
+    await expect(policy.assertRenderAllowed({ ...request, voiceId: 'xai_eve' })).rejects.toMatchObject({ reason: 'xai-banned' })
+    await expect(policy.assertRenderAllowed({ ...request, courseCode: 'cym_for_eng', voiceId: TOM })).rejects.toMatchObject({ reason: 'tom-clone-welsh' })
+  } finally { gate.useRerecordStore(null); policy.useCourseRow(null); resolver.useCast(null) }
+})

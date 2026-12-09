@@ -25,6 +25,8 @@ function fakeDb(tables, { raceOn = null, beforeWrite = null } = {}) {
         eq(k, v) { filters.push([k, v]); return b },
         is(k, v) { filters.push([k, v]); return b },
         filter(k, op, v) { filters.push([k, v]); return b },
+        in() { return b },
+        then(resolve) { return Promise.resolve({ data: rows(), error: null }).then(resolve) },
         update(p) { patch = p; return b },
         maybeSingle() { return Promise.resolve({ data: rows()[0] || null, error: null }) },
       }

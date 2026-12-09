@@ -21,6 +21,8 @@ function fakeDb(tables) {
       const b = {
         select() { if (patch) { const hit = rows(); hit.forEach(r => Object.assign(r, patch)); writes.push({ table, patch }); return Promise.resolve({ data: hit.map(r => ({ id: r.id })), error: null }) } return b },
         eq(k, v) { f.push([k, v]); return b }, is(k, v) { f.push([k, v]); return b }, filter(k, o, v) { f.push([k, v]); return b },
+        in(k, vs) { return b },
+        then(resolve) { return Promise.resolve({ data: rows(), error: null }).then(resolve) },
         update(p) { patch = p; return b },
         maybeSingle() { return Promise.resolve({ data: rows()[0] || null, error: null }) },
       }
@@ -72,4 +74,14 @@ describe('link-clip voice check', () => {
     const out = await linkClips({ db, courseCode: 'ita_for_eng', links: [{ seedNumber: 4, role: 'target2', audioId: GOOD }], bump })
     expect(out.ok).toBe(false); expect(out.results[0].code).toBe('VOICE_MISMATCH')
   })
+})
+
+it('a scoped named-voice grant permits linking an existing alternative voice', async () => {
+  const gate = require('./rerecord-gate.cjs')
+  gate.useRerecordStore(gate.memoryRerecordStore({ permissions: [{ id: 1, course_code: 'ita_for_eng', roles: ['target2'], by: 'Tom', why: `Approved target_voice_id=${FEMALE}`, at: new Date().toISOString(), until: new Date(Date.now() + 86400000).toISOString() }] }))
+  try {
+    const out = await linkClips({ db: fakeDb(world()), courseCode: 'ita_for_eng', links: [{ seedNumber: 4, role: 'target2', audioId: WRONG }], bump, checkVoice: async () => ({ ok: false, reason: 'disagrees' }) })
+    expect(out.ok).toBe(true)
+    expect(out.linked).toBe(1)
+  } finally { gate.useRerecordStore(null) }
 })

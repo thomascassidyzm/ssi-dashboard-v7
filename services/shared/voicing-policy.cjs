@@ -134,6 +134,7 @@ async function assertRenderAllowed({ text, language, voiceId, courseCode = null,
   const course = needsCourse ? await (injectedCourse ? injectedCourse(courseCode) : gate.courseCastRow(courseCode)) : null
   const cast = course ? await loadCast() : null
   const v = checkRender({ text, language, voiceId: gate.canonVoice ? gate.canonVoice(voiceId) : voiceId, course: course && { course_code: courseCode, ...course }, intro, role, legoId, audition, cast })
+  if (!v.allowed && v.reason === 'disagrees-with-resolve-voice' && await require('./slot-voice-exceptions.cjs').namedVoiceGrant({ courseCode, role, voiceId })) return
   if (!v.allowed) throw new VoicingRefusal(v.message, v.reason)
 }
 
@@ -180,6 +181,7 @@ async function assertRevoiceAllowed({ courseCode, maxSeed, getCourse }) {
   const course = await (getCourse ? getCourse(courseCode) : gate.courseCastRow(courseCode))
   if (!course) throw new VoicingRefusal(`Voicing policy: no course row for ${courseCode}`, 'revoice-no-course')
   const v = checkRevoice({ course: { course_code: courseCode, ...course }, rows: await castRowsWithDates(), maxSeed })
+  if (!v.allowed && v.reason === 'disagrees-with-resolve-voice' && await require('./slot-voice-exceptions.cjs').namedVoiceGrant({ courseCode, role, voiceId })) return
   if (!v.allowed) throw new VoicingRefusal(v.message, v.reason)
   return v.maxSeed
 }

@@ -44,10 +44,10 @@ describe.each(LISTENING_BOOKEND_ROLES)('%s through the one audio route', (role) 
   it.each(codes)('uses the known voice and files one course role for %s', async (courseCode) => {
     const deps = harness()
     const result = await renderClip(ask(role, { courseCode }), deps)
-    expect(voiceSlotFor(role)).toBe('known')
+    expect(voiceSlotFor(role)).toBe(role)
     expect(roleNativeLanguage(role, course(courseCode))).toBe('eng')
     expect(deps.courseBookend).toHaveBeenCalledWith(courseCode, role)
-    expect(deps.resolve.mock.calls[0][0].role).toBe('known')
+    expect(deps.resolve.mock.calls[0][0].role).toBe(role)
     expect(deps.store.mock.calls[0][0]).toMatchObject({ courseCode, role, voiceId: STANDIN_VOICE, language: 'eng', text: ask(role).text })
     expect(deps.storeShared).not.toHaveBeenCalled()
     expect(deps.speak.mock.calls[0][2].door).toMatchObject({ courseCode, slotRole: role, voiceBound: true, dryRun: false })
@@ -104,7 +104,7 @@ describe.each(LISTENING_BOOKEND_ROLES)('%s through the one audio route', (role) 
   it('replaceAudioId replaces the named row through the existing re-record path', async () => {
     const deps = harness({ loadClip: vi.fn(async () => ({ id: 'OLD', course_code: codes[0], role, language: 'eng', voice_id: STANDIN_VOICE, origin: 'tts', text: ask(role).text, s3_key: 'mastered/OLD.mp3' })) })
     expect(await renderClip(ask(role, { replaceAudioId: 'OLD' }), deps)).toMatchObject({ audioId: 'OLD', revision: 2 })
-    expect(deps.resolve.mock.calls[0][0]).toMatchObject({ role: 'known', voiceId: STANDIN_VOICE })
+    expect(deps.resolve.mock.calls[0][0]).toMatchObject({ role, voiceId: STANDIN_VOICE })
     expect(deps.replace.mock.calls[0][0]).toMatchObject({ role, replaceAudioId: 'OLD' })
     expect(deps.courseBookend).not.toHaveBeenCalled()
     expect(deps.store).not.toHaveBeenCalled()
@@ -143,5 +143,28 @@ describe('bookends widen only the English known-side Welsh slot', () => {
         expect(checkRender({ course: course(courseCode), role, language: 'eng', voiceId: 'azure_en-GB-SoniaNeural', text: ask(role).text }).allowed).toBe(false)
       }
     }
+  })
+})
+
+const grants = require('./shared/rerecord-gate.cjs')
+describe('named bookend voice swaps (#646)', () => {
+  it.each(LISTENING_BOOKEND_ROLES)('requires a scoped grant and carries %s to the cap gate', async role => {
+    const voiceId = 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9'
+    const req = ask(role, { courseCode: 'hye_for_eng', replaceAudioId: 'old', voiceId, dryRun: true })
+    const deps = harness({
+      loadClip: async () => ({ id: 'old', course_code: req.courseCode, role, voice_id: 'azure_en-GB-SoniaNeural', language: 'eng', origin: 'tts' }),
+      resolve: vi.fn(async r => ({ voiceId: r.voiceId, language: 'eng', provider: 'cartesia', providerConfig: {} })),
+      speak: vi.fn(async () => ({ wouldSpendChars: 20 })),
+    })
+    try {
+      grants.useRerecordStore(grants.memoryRerecordStore())
+      await expect(renderClip(req, deps)).rejects.toMatchObject({ code: 'VOICE_MISMATCH' })
+      expect(deps.speak).not.toHaveBeenCalled()
+      grants.useRerecordStore(grants.memoryRerecordStore({ permissions: [{ id: 1, course_code: req.courseCode, roles: [role], by: 'Tom', why: `Approved target_voice_id=${voiceId}`, at: new Date().toISOString(), until: new Date(Date.now() + 86400000).toISOString(), max_clips: 1 }] }))
+      expect(await renderClip(req, deps)).toMatchObject({ source: 'would-render', voiceId })
+      expect(deps.resolve.mock.calls[0][0]).toMatchObject({ role, voiceId })
+      expect(deps.speak.mock.calls[0][2].door).toMatchObject({ individual: false, namedVoiceSwap: true, slotRole: role })
+      expect(deps.replace).not.toHaveBeenCalled()
+    } finally { grants.useRerecordStore(null) }
   })
 })
