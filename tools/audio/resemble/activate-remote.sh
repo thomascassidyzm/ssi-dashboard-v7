@@ -44,4 +44,20 @@ mv "$root/run.py.next" "$root/run.py"
 printf '{"host":"%s","ssh_config":"%s/config"}\n' "$host" "$keys" > "$root/remote.json.next"
 chmod 644 "$root/remote.json.next"
 mv "$root/remote.json.next" "$root/remote.json"
+# The lightweight API coordinator can ship without restarting the booth server.
+# Its complete dependency set is built-ins plus these committed shared modules.
+repo=$(cd "$src/../../.." && pwd)
+controller="$HOME/.local/share/popty/resemble-controller"
+for file in tools/audio/enhance-human-nightly.cjs tools/agent-admin/call.cjs tools/agent-admin/sign.cjs \
+  services/shared/enhancement-headroom.cjs services/shared/human-enhancement-options.cjs \
+  services/shared/work-stamp.cjs services/shared/agent-admin-identity.cjs; do
+  mkdir -p "$controller/$(dirname "$file")"
+  install -m 644 "$repo/$file" "$controller/$file.next"
+  mv "$controller/$file.next" "$controller/$file"
+done
+mkdir -p "$HOME/.config/systemd/user/popty-enhance-nightly.service.d"
+printf '[Service]\nWorkingDirectory=%%h/.local/share/popty/resemble-controller\n' \
+  > "$HOME/.config/systemd/user/popty-enhance-nightly.service.d/remote-controller.conf"
+systemctl --user daemon-reload
+systemctl --user enable popty-enhance-nightly.timer
 printf 'Background Resemble inference: %s (one worker). Foreground stays local.\n' "$host"
