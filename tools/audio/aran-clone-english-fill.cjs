@@ -56,6 +56,7 @@ const PURPOSE_DEFAULT = "Aran 2026-10-29 (job #557): his clone stands in on the 
 const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '')
 const DIR = process.env.ARAN_FILL_DIR || path.join(os.homedir(), 'ssi-evidence/ssi-dashboard-v7/tools/audio/aran-clone-english-fill')
 const PLAN_DEFAULT = path.join(DIR, 'plan.json'), RENDER_LOG_DEFAULT = path.join(DIR, 'render.jsonl'), LINK_LOG_DEFAULT = path.join(DIR, 'link.jsonl')
+// HISTORY — no grant is needed since 2026-12-09 (job #102); the door now lets these re-records past for anyone.
 // GRANTED (job #740): Tom's re-record grant of 2026-11-03 17:08Z (via Tom's Watson, thread ww-0cd7dd69 msg 202) for the
 // lines the bulk run left EMPTY on EXISTS_IN_LANGUAGE (already recorded in English in Sonia/Ryan/Ada's voices). The door
 // lets them past only while a Tom-signed tts_rerecord_permissions row covers the course + role 'known'
