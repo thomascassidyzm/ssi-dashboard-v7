@@ -106,3 +106,5 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 - [x] @claude-local 06-13 **zho seed-aligned reorder authored** (sayable by ~R3, seed-completion drumbeat, value-weighted yield, rehoming keeps text+audio with zero TTS) — 226 phrases authored/gated/voiced R1–700, parked draft as a parallel lane. → `docs/course-optimization/WORKLIST.md`
 
 - [x] @codex-646 12-09 **Named-voice grants for bookends** — scoped render and link-clip permission, job #646.
+
+- [~] @codex-136 12-09 — Move nightly Resemble inference to Holmes through Popty; measure throughput.
