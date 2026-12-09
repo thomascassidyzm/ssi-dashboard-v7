@@ -266,10 +266,14 @@ async function buildSeed(course, seed, inventory, opts = {}) {
   const keys = []
   let hits = 0
   let errors = []
+  const seen = []
   // trail: one entry per decompose attempt — what refused it (json | jury | api) or ok — the measures' raw record.
   const trail = []
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
-    const res = await stageCache.cachedCall(decomposeSpec(course, seed, inventory, opts, extra, errors, attempt),
+    // Every earlier refusal rides along, not only the last: a retry told only the latest complaint fixes it and breaks
+    // an earlier rule again (zho S5: comma-tag stamp → containment → a 'who' row the jury refused, 3 gates in 3 tries).
+    if (errors.length) seen.push(...errors.filter((e) => e !== 'Validation failed').map((e) => `(try ${attempt}) ${e}`))
+    const res = await stageCache.cachedCall(decomposeSpec(course, seed, inventory, opts, extra, [...new Set(seen)].slice(-60), attempt),
       { chat: opts.chat, refresh: opts.refresh && attempt === 0 })
     keys.push(res.key); if (res.hit) hits++
     const step = { attempt, hit: !!res.hit }
