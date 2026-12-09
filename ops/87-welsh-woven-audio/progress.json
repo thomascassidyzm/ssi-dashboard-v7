@@ -1,0 +1,48 @@
+{
+  "job": 87,
+  "measuredAt": "2026-12-09T21:18:00Z",
+  "phase": "blocked-runtime-deployment",
+  "scope": {
+    "courses": ["cym_nv2_for_eng", "cym_sv2_for_eng"],
+    "seeds": [1003, 1668],
+    "extra": "cym_nv2_for_eng S0314L04 known",
+    "grants": {"north": 195, "south": 196}
+  },
+  "completed": [
+    "Recovered job 83 inventory endpoint and mocked tests from d5d4bd240",
+    "Rebased recovered change onto deploy/staging, not main",
+    "Both mocked inventory tests pass; production-api syntax check passes",
+    "Read existing human-intro-splice, intro-piece-lines and production service configuration"
+  ],
+  "runtimeEvidence": {
+    "productionHealth": "GET localhost:3470/health: healthy, build 4c973f11c2bd7d5d6dccf12632346cb37938cc0f, root /home/tomcassidy/SSi/ssi-dashboard-v7-clean-prod",
+    "productionUnit": "System popty-production-api.service, User=popty; uses /etc/popty/popty.env",
+    "orchestrator": "User popty-orchestrator.service runs from the dev tree on port 3456, not the production API port 3470",
+    "staging": "User popty-staging-api.service disabled and inactive; localhost:3490 connection refused",
+    "inventory": "GET localhost:3470/api/production/cym_nv2_for_eng/welsh-woven-audio-slots returned HTTP 404"
+  },
+  "countsThisJob": {
+    "libraryLinked": 0,
+    "rendered": 0,
+    "stitched": 0,
+    "refused": 0,
+    "stillEmpty": null,
+    "charactersSpent": 0
+  },
+  "gaps": [
+    "New endpoint requires a runtime deployment; stopped under the brief's explicit deployment stop condition. No main promotion or production restart performed",
+    "Stitch tool not built or run; existing splice is off and uses The Welsh for, whereas this job requires The Cymraeg for plus an English library piece",
+    "No live woven inventory: remaining counts and identities of the five South LEGOs missing Welsh are unknown",
+    "Old North S0314L04 quiet not filled",
+    "Grants 195/196 not tested or consumed; presentation-role refusal remains untested",
+    "Production intro/debut playback samples not verified",
+    "Watson background URL inaccessible through web tool"
+  ],
+  "resume": [
+    "Serve the landed inventory endpoint through an authorised runtime deployment before attempting the census",
+    "Build and test scoped stitching using the existing human-intro-splice model, recorded The Cymraeg for and is carriers, English library clip and existing Welsh target; land before DB use",
+    "List both courses and identify missing Welsh rows; retain each slot's own known_text",
+    "Run bounded resumable library-first known filling via localhost:3470 render and fill-only link-clip, grants 195/196, course PRO voice checks; include old North quiet",
+    "Use cs-long for long work, commit per-batch progress, verify production round intro/debut audio and report measured totals"
+  ]
+}
