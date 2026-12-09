@@ -418,6 +418,8 @@ const requireSameHost = loopbackOnly(isLoopbackDirectRequest)
 
 // Read-only, precomputed estate coverage; no DB work on requests.
 app.get('/api/admin/voice-coverage', requireAdminOrLoopback, require('./api/voice-coverage.cjs').handler())
+app.get('/api/production/:courseCode/welsh-woven-audio-slots', requireAdminOrLoopback,
+  require('./api/welsh-woven-audio-slots.cjs').handler(() => supabaseClient.getClient()))
 
 // The sanctioned door for an AGENT at an admin route (job #410): a signed
 // same-host call holding a named scope, attributed and logged. Routes opt in
