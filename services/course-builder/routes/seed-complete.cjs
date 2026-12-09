@@ -2212,7 +2212,7 @@ module.exports = function seedCompleteRoutes(ctx) {
           // (makePhraseId: seed/lego/role/role-count). When a rebuild shifts roles — one more component, one fewer
           // BUILD — an id this submission writes can already sit on an old row at a DIFFERENT position, and the
           // upsert dies on course_practice_phrases_pkey (link 5c: ita S1 attempt 1). Such a row is this seed's own
-          // superseded row (the prune below would drop it anyway), so it goes first; a borrowed row stays.
+          // superseded row (the prune below would drop it anyway), so it is cleared first; a borrowed row stays.
           if (replaceMode) {
             const newPosById = new Map(allPhraseRows.map(r => [r.id, r.position]));
             const { data: clash, error: clashErr } = await ctx.supabase
@@ -2222,11 +2222,16 @@ module.exports = function seedCompleteRoutes(ctx) {
             if (clashErr) throw new Error(`Replace id clearance read failed: ${clashErr.message}`);
             const superseded = (clash || []).filter(r => r.position !== newPosById.get(r.id)
               && !(r.metadata && r.metadata.source_seed != null && Number(r.metadata.source_seed) !== Number(seed_number)));
-            if (superseded.length) {
-              const { error: clrErr } = await ctx.supabase.from('course_practice_phrases').delete().in('id', superseded.map(r => r.id));
+            // MOVED ASIDE, not deleted (link 5d): a delete here, before the replacements exist, can leave a debut
+            // LEGO with no practice, and the debut_keeps_practice guard (job #912) refuses it (zho S1 L03). The id is
+            // not a column the guard watches; an aside row at a written position is overwritten by the upsert, any
+            // other is deleted by the prune below once the replacements are in.
+            for (const r of superseded) {
+              const { error: clrErr } = await ctx.supabase.from('course_practice_phrases')
+                .update({ id: `${r.id}~aside~${eventId || Date.now()}`, last_edit_event_id: eventId }).eq('id', r.id);
               if (clrErr) throw new Error(`Replace id clearance failed: ${clrErr.message}`);
-              console.log(`    ${legoId}: replace cleared ${superseded.length} superseded row(s) holding ids this rebuild writes`);
             }
+            if (superseded.length) console.log(`    ${legoId}: replace moved aside ${superseded.length} superseded row(s) holding ids this rebuild writes`);
           }
           const { error: phraseError } = await ctx.supabase
             .from('course_practice_phrases')
