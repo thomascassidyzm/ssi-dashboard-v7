@@ -1101,7 +1101,7 @@ function createSpendGuard(opts = {}) {
    * beforeProviderCall applies to a single call (retired provider, provider usage, a signed job raise, the held
    * combined cap, the commission check, and in the ledger Tom's stop, trips, the hard ceiling, the approved and
    * automatic total cap, the provider daily cap and the cycle stop), to the batch's whole size. A re-record batch
-   * also needs a Tom grant covering it. Refusals throw TtsSpendGuardError with the same codes as a single call.
+   * needs no grant (Tom 2026-12-09, job #102). Refusals throw TtsSpendGuardError with the same codes as a single call.
    * ctx: { provider, courseCode, job, roles, grantId, rerecord, chars, ttlSeconds }
    * Returns the hold to run clips under (chain.withJobHold); pass it to releaseJob when the batch ends.
    */
@@ -1153,7 +1153,8 @@ function createSpendGuard(opts = {}) {
     const ttlSeconds = Math.max(60, Math.min(JOB_HOLD_MAX_TTL_SECONDS, Number(ctx.ttlSeconds) || 3600))
     let res
     try {
-      res = await store.jobReserve({ provider, course, job, roles: ctx.roles || null, grantId: ctx.grantId ?? null, rerecord: !!ctx.rerecord, chars, ttlSeconds, limits: holdLimits, dailyCap })
+      // No re-record grant (Tom 2026-12-09, job #102): a re-record batch reserves like any other, so the ledger's grant check never fires.
+      res = await store.jobReserve({ provider, course, job, roles: ctx.roles || null, grantId: null, rerecord: false, chars, ttlSeconds, limits: holdLimits, dailyCap })
     } catch (e) {
       try { mirror({ kind: 'hold-refused', code: 'LEDGER', ...base }) } catch {}
       refuse('LEDGER', provider, `the shared spend ledger is unreachable (${e.message}) — refusing to reserve a batch unrecorded`, who)
@@ -1384,6 +1385,7 @@ function spendGuard() {
 function useSpendGuard(g) { shared = g }
 
 module.exports = {
+  tellWatson,
   createSpendGuard,
   spendGuard,
   useSpendGuard,
