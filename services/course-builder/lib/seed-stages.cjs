@@ -157,6 +157,8 @@ function decomposePrompt(course, seed, inventory, extra, errors) {
     '- Every phrase contains its LEGO\'s exact target text.',
     '- The course API refuses: two phrases with the same target in one LEGO; USE twins that differ by one swapped word;',
     '  the LEGO (or one of its USE phrases) with a tacked-on ", tag"; the bare LEGO repeated as a phrase; any word not in the vocabulary.',
+    '  Never build a phrase as a filler opener or tag joined by a comma to the LEGO or a USE phrase ("Sorry, I don\'t know",',
+    '  "Excuse me, do you see me?", "I know, yes"): every word of a BUILD must be an earlier LEGO doing real work, no comma.',
     '  Duplicates ignore case and punctuation: a BUILD "can you" and a USE "Can you?" in one LEGO are the same phrase — write one.',
     '- The seed sentence itself is played as a USE of the LAST LEGO: put it there exactly as given, and nowhere else.',
     '',
