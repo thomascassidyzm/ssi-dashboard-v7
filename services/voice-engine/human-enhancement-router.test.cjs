@@ -221,3 +221,24 @@ test('capacity yield stays pending, defers while pressured and resumes the same 
     } })
   }
 })
+
+test('phone defaults include new humans in backlog; explicit off survives device changes and other saves', async () => {
+  await fixture(async ({ api, rows }) => {
+    const id = 'human_new_phone'
+    rows.push({ ...rows[0], id: uuid(44), voice_id: id })
+    let r = await api('PUT', '/options', { voiceId: id, recordingDevice: 'phone' })
+    assert.equal(r.body.voices[id], true)
+    assert.equal(r.body.devices[id], 'phone')
+    assert.equal((await api('POST', '/batch/plan', {})).body.total, 2)
+    await api('PUT', '/options', { voiceId: id, enabled: false })
+    await api('PUT', '/options', { voiceId: id, recordingDevice: 'other' })
+    r = await api('PUT', '/options', { voiceId: id, recordingDevice: 'phone' })
+    assert.equal(r.body.voices[id], false)
+    await api('PUT', '/options', { voiceId: 'human_second', recordingDevice: 'phone' })
+    await api('PUT', '/options', { voiceId, enabled: false })
+    r = await api('PUT', '/options', { voiceId: 'human_second', recordingDevice: 'other' })
+    assert.equal(r.body.voices.human_second, false)
+    assert.equal((await api('PUT', '/options', { voiceId: 'azure_test', recordingDevice: 'phone' })).status, 400)
+    assert.equal((await api('PUT', '/options', { voiceId: id, recordingDevice: 'phone', enabled: false })).status, 400)
+  })
+})

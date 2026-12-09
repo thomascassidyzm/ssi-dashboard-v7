@@ -47,13 +47,13 @@ function enhancerBin(env = process.env) {
 }
 
 /** Pure: does this voice's take get the post-trim enhance in this process? */
-function shouldEnhance(voiceId, env = process.env) {
-  return env.POPTY_POST_TRIM_ENHANCE === 'on' && isEnabled(String(voiceId || ''));
+function shouldEnhance(voiceId, env = process.env, recordingDevice) {
+  return env.POPTY_POST_TRIM_ENHANCE === 'on' && isEnabled(String(voiceId || ''), recordingDevice);
 }
 
 // Every microphone is eligible. Minimal-phrase-set gaps are data and retain their processing.
 function enhancerForTake({ voiceId, recordingDevice, readStyle = 'natural' }, env = process.env) {
-  return shouldEnhance(voiceId, env) && readStyle === 'natural' ? enhanceWav : null;
+  return shouldEnhance(voiceId, env, recordingDevice) && readStyle === 'natural' ? enhanceWav : null;
 }
 
 /** Preserve the original master if reconstruction cannot match its level under the human peak cap. */

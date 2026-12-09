@@ -278,6 +278,11 @@ async function retainAndProcessTake({
     logger.error(`[Upload] RAW RETENTION FAILED for ${audioId || s3KeyUuid} at ${candidateRawKey}: ${rawError} — take continues, but this original is NOT archived`)
   }
 
+  // Remember phone capture for voice settings and the existing nightly backlog. A settings
+  // filesystem failure must not lose a recorded take; this take still uses its capture evidence.
+  try { require('./shared/human-enhancement-options.cjs').observeDevice(voiceId, recordingDevice) }
+  catch (err) { logger.error(`[Upload] Could not save phone enhancement default: ${err.message}`) }
+
   // 2. Process: convert to MP3, normalise, trim silence.
   const { buffer: processedBuffer, metadata: audioMeta } = await processRecording(rawBuffer, {
     inputFormat,
