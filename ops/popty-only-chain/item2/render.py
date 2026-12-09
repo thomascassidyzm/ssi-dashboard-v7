@@ -18,12 +18,14 @@ for c,seeds in C.items():
       for t,k in items:
         for role,text in (('target1',t),('known',k)):
           key=f'{code}|{role}|{text}'
-          if A.get(key): continue
+          if key in A: continue
           res=post(dict(courseCode=code,role=role,text=text,legoId=l['id'],purpose='zho/ita first-30 look-ahead (cs #584)'))
           if res.get('ok') and res.get('s3Key'): A[key]='https://ssi-audio-stage.s3.eu-west-1.amazonaws.com/'+res['s3Key']
           elif 'EXISTS_IN_LANGUAGE' in str(res.get('body','')):
             ex=json.loads(res['body'])['existing'][0]
             A[key]=json.load(urllib.request.urlopen(f"http://localhost:3470/api/production/{ex['courseCode']}/audio/{ex['audioId']}/url"))['url'].split('?')[0]
+          elif res.get('status')==409:
+            A[key]=None; print('REFUSED (line left silent)',key,str(res.get('body'))[:160],flush=True)
           else:
             print('STOPPED',key,str(res)[:400],flush=True); json.dump(A,open('audio.json','w'),ensure_ascii=False); sys.exit(2)
           json.dump(A,open('audio.json','w'),ensure_ascii=False)
