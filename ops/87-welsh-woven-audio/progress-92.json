@@ -1,0 +1,20 @@
+{
+  "job": "92 (finish of 87·AT)",
+  "measuredAt": "2026-12-09T21:45Z",
+  "knownFill": {
+    "tool": "tools/audio/aran-clone-english-fill.cjs --legos (committed, unchanged; library first, fill-only link-clip)",
+    "unit": "cs-long-92-wovenfill3 (waits for Popty deploy drain, then render --max-chars 35000, link, status)",
+    "plan": "2461 entries (nv2 1006, sv2 1455), 31,323 chars; 2449 in S1003-S1668; S0314L04 quiet included",
+    "log": "~/ssi-evidence/ssi-dashboard-v7/tools/audio/aran-clone-english-fill/{lego-render,lego-link}.jsonl, run-92.log",
+    "resume": "re-run the same render/link commands; pendingEntries skips what the log holds"
+  },
+  "preFillCensus": {
+    "nv2": {"wovenRows": 1536, "noKnown": 1533, "noPresentation": 1536},
+    "sv2": {"wovenRows": 1957, "noKnown": 1957, "noPresentation": 1957}
+  },
+  "stitch": "BLOCKED: tools/audio/human-intros.cjs census shows Aran has no take of the carrier (fragment) or 'is' (joiner) on either course; config fragment is 'The Welsh for', splice false (Aran #587). No stitch possible from existing recordings.",
+  "missingWelsh": {
+    "nv2": {"target2": ["S1151L02","S1276L02"], "target1": ["S1510L03"]},
+    "sv2": {"target2": ["S1029L01","S1052L02","S1143L01","S1271L02","S1293L04","S1369L03","S1444L01","S1463L01","S1464L01","S1510L03","S1528L03","S1529L02","S1534L03"]}
+  }
+}
