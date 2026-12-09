@@ -2271,8 +2271,13 @@ app.put('/api/courses/:courseCode/voice-config', async (req, res) => {
     if (!validation.valid) {
       return res.status(400).json({ success: false, errors: validation.errors })
     }
-    const savedConfig = await voiceConfigService.saveVoiceConfig(courseCode, config)
-    res.json({ success: true, config: savedConfig })
+    // cs #828·AS: fill-only unless ?overwrite=target1,target2 names roles; ?dryRun=1 returns before->after without writing
+    const overwrite = String(req.query.overwrite || '').split(',').map(x => x.trim()).filter(Boolean)
+    const dryRun = req.query.dryRun === '1' || req.query.dryRun === 'true'
+    const opts = { overwrite, dryRun }
+    const savedConfig = await voiceConfigService.saveVoiceConfig(courseCode, config, opts)
+    if (dryRun) return res.json({ success: true, ...savedConfig })
+    res.json({ success: true, config: savedConfig, castDiff: opts._diff })
   } catch (error) {
     logger.error(`[VoiceConfig] Error saving config for ${courseCode}:`, error)
     res.status(500).json({ success: false, error: error.message })
