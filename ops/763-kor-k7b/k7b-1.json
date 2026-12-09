@@ -1,0 +1,1310 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0614L02B02",
+   "expect": {
+    "known_text": "where the family lives",
+    "target_text": "가족이 사는 곳"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0614L02B07",
+    "seed_number": 614,
+    "lego_index": 2,
+    "known_text": "where the family lives",
+    "target_text": "가족이 사는 곳",
+    "position": 901,
+    "word_count": 8,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0614L03B03",
+   "expect": {
+    "known_text": "is it near the beach?",
+    "target_text": "해변 근처에 있어요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0614L03U04",
+   "expect": {
+    "known_text": "it's near the hotel but it's getting late",
+    "target_text": "호텔 근처에 있어요 하지만 늦어지고 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0614L03U05",
+   "expect": {
+    "known_text": "is it still near where your family live?",
+    "target_text": "아직도 가족이 사는 곳 근처에 있어요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0614L03U06",
+   "expect": {
+    "known_text": "it's near but it's so late at night",
+    "target_text": "근처에 있어요 하지만 밤이 너무 늦었어요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0614L03B06",
+    "seed_number": 614,
+    "lego_index": 3,
+    "known_text": "it's near",
+    "target_text": "근처에 있어요",
+    "position": 901,
+    "word_count": 7,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0614L03B07",
+    "seed_number": 614,
+    "lego_index": 3,
+    "known_text": "it's near the hotel",
+    "target_text": "호텔 근처에 있어요",
+    "position": 902,
+    "word_count": 10,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0614L03U09",
+    "seed_number": 614,
+    "lego_index": 3,
+    "known_text": "it's near where your family live",
+    "target_text": "가족이 사는 곳 근처에 있어요",
+    "position": 903,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0614L03U10",
+    "seed_number": 614,
+    "lego_index": 3,
+    "known_text": "is it near the hotel?",
+    "target_text": "호텔 근처에 있어요?",
+    "position": 904,
+    "word_count": 11,
+    "lego_count": 3,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0614L03U11",
+    "seed_number": 614,
+    "lego_index": 3,
+    "known_text": "the church is near where the children live",
+    "target_text": "교회가 아이들이 사는 곳 근처에 있어요",
+    "position": 905,
+    "word_count": 21,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01B01",
+   "expect": {
+    "known_text": "thought that that",
+    "target_text": "생각한다고"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01B02",
+   "expect": {
+    "known_text": "saying you thought that",
+    "target_text": "생각한다고 말하다니"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01B03",
+   "expect": {
+    "known_text": "that you think so",
+    "target_text": "그렇게 생각한다고"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01U01",
+   "expect": {
+    "known_text": "she said she thought that",
+    "target_text": "생각한다고 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01U02",
+   "expect": {
+    "known_text": "together they said they thought that",
+    "target_text": "같이 생각한다고 말하다니 있었어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01U03",
+   "expect": {
+    "known_text": "the children said they thought that",
+    "target_text": "아이들을 생각한다고 말하다니 있었어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01U04",
+   "expect": {
+    "known_text": "still she said she thought that",
+    "target_text": "아직도 생각한다고 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01U05",
+   "expect": {
+    "known_text": "he was brave to say he thought that",
+    "target_text": "그는 그렇게 생각한다고 말하다니 있었어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L01U06",
+   "expect": {
+    "known_text": "we said we thought that",
+    "target_text": "우리는 그렇게 생각한다고 알아요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01B04",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "to say you thought that",
+    "target_text": "그렇게 생각한다고 말하다니",
+    "position": 901,
+    "word_count": 14,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01B05",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "to say you thought it would be difficult",
+    "target_text": "어려울 거라고 생각한다고 말하다니",
+    "position": 902,
+    "word_count": 18,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01B06",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "to say you thought it was free",
+    "target_text": "무료라고 생각한다고 말하다니",
+    "position": 903,
+    "word_count": 15,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01B07",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "to say you thought it was right",
+    "target_text": "맞다고 생각한다고 말하다니",
+    "position": 904,
+    "word_count": 14,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01U07",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "you were very brave to say you thought that",
+    "target_text": "그렇게 생각한다고 말하다니 아주 용감했어요",
+    "position": 905,
+    "word_count": 23,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01U08",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "the children were very brave to say they thought it was free",
+    "target_text": "아이들이 무료라고 생각한다고 말하다니 아주 용감했어요",
+    "position": 906,
+    "word_count": 29,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01U09",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "the children were very brave to say they thought that",
+    "target_text": "아이들이 그렇게 생각한다고 말하다니 아주 용감했어요",
+    "position": 907,
+    "word_count": 28,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01U10",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "the family was very brave to say they thought it was right",
+    "target_text": "가족이 맞다고 생각한다고 말하다니 아주 용감했어요",
+    "position": 908,
+    "word_count": 27,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L01U11",
+    "seed_number": 616,
+    "lego_index": 1,
+    "known_text": "you were very brave to say you thought it would be difficult",
+    "target_text": "어려울 거라고 생각한다고 말하다니 아주 용감했어요",
+    "position": 909,
+    "word_count": 27,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02B01",
+   "expect": {
+    "known_text": "very brave",
+    "target_text": "아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02B02",
+   "expect": {
+    "known_text": "she was very brave",
+    "target_text": "그녀는 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02B03",
+   "expect": {
+    "known_text": "brave to say that",
+    "target_text": "생각한다고 말하다니 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02U01",
+   "expect": {
+    "known_text": "you were very brave to say you thought that",
+    "target_text": "그렇게 생각한다고 말하다니 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02U02",
+   "expect": {
+    "known_text": "so she was very brave",
+    "target_text": "그래서 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02U03",
+   "expect": {
+    "known_text": "together they were very brave",
+    "target_text": "같이 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02U04",
+   "expect": {
+    "known_text": "still she was very brave to say that",
+    "target_text": "아직도 생각한다고 말하다니 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02U05",
+   "expect": {
+    "known_text": "he was very brave to say what he thought",
+    "target_text": "그는 그렇게 생각한다고 말하다니 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0616L02U06",
+   "expect": {
+    "known_text": "the children were very brave",
+    "target_text": "아이들을 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02B04",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "you were very brave",
+    "target_text": "아주 용감했어요",
+    "position": 901,
+    "word_count": 8,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02B05",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "the children were very brave",
+    "target_text": "아이들이 아주 용감했어요",
+    "position": 902,
+    "word_count": 13,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02B06",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "the family was very brave",
+    "target_text": "가족이 아주 용감했어요",
+    "position": 903,
+    "word_count": 12,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02B07",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "you were very brave yesterday",
+    "target_text": "어제 아주 용감했어요",
+    "position": 904,
+    "word_count": 11,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02U07",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "you were very brave to say you thought that",
+    "target_text": "그렇게 생각한다고 말하다니 아주 용감했어요",
+    "position": 905,
+    "word_count": 23,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02U08",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "when they came the children were very brave",
+    "target_text": "왔을 때 아이들이 아주 용감했어요",
+    "position": 906,
+    "word_count": 18,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02U09",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "last year the family was very brave",
+    "target_text": "작년에 가족이 아주 용감했어요",
+    "position": 907,
+    "word_count": 16,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02U10",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "the dog was very brave near the bridge",
+    "target_text": "개가 다리 근처에서 아주 용감했어요",
+    "position": 908,
+    "word_count": 19,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0616L02U11",
+    "seed_number": 616,
+    "lego_index": 2,
+    "known_text": "our friends were very brave on Wednesday",
+    "target_text": "친구들이 수요일에 아주 용감했어요",
+    "position": 909,
+    "word_count": 18,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0617L03U01",
+   "expect": {
+    "known_text": "you thought that it was a mistake",
+    "target_text": "그건 실수라고 생각했어요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0617L03B07",
+    "seed_number": 617,
+    "lego_index": 3,
+    "known_text": "you thought that it was a mistake",
+    "target_text": "그건 실수라고 생각했어요",
+    "position": 901,
+    "word_count": 13,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0618L01B02",
+   "expect": {
+    "known_text": "it seems like a long time",
+    "target_text": "오래된 것 같네요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0618L01B03",
+   "expect": {
+    "known_text": "it would have been a long time ago",
+    "target_text": "오래된 일이었을 거예요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L01B06",
+    "seed_number": 618,
+    "lego_index": 1,
+    "known_text": "it doesn't feel like a long time",
+    "target_text": "오래된 것 같지 않아요",
+    "position": 901,
+    "word_count": 12,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L01B07",
+    "seed_number": 618,
+    "lego_index": 1,
+    "known_text": "it seems like a long time",
+    "target_text": "오래된 것 같네요",
+    "position": 902,
+    "word_count": 9,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0618L02B01",
+   "expect": {
+    "known_text": "doesn't feel like",
+    "target_text": "것 같지 않아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0618L02U01",
+   "expect": {
+    "known_text": "it doesn't feel like a long time",
+    "target_text": "오래된 것 같지 않아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0618L02U02",
+   "expect": {
+    "known_text": "so it doesn't feel like a long time",
+    "target_text": "그래서 오래된 것 같지 않아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0618L02U03",
+   "expect": {
+    "known_text": "but it doesn't feel like a long time",
+    "target_text": "하지만 오래된 것 같지 않아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0618L02U04",
+   "expect": {
+    "known_text": "really, it doesn't feel like a long time",
+    "target_text": "정말 오래된 것 같지 않아요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02B02",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "it doesn't feel like it",
+    "target_text": "그런 것 같지 않아요",
+    "position": 901,
+    "word_count": 11,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02B03",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "it doesn't feel like a long time",
+    "target_text": "오래된 것 같지 않아요",
+    "position": 902,
+    "word_count": 12,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02B04",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "it doesn't feel like a very long time",
+    "target_text": "아주 오래된 것 같지 않아요",
+    "position": 903,
+    "word_count": 15,
+    "lego_count": 5,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02B05",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "it really doesn't feel like a long time",
+    "target_text": "정말 오래된 것 같지 않아요",
+    "position": 904,
+    "word_count": 15,
+    "lego_count": 5,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02U05",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "so it doesn't feel like a long time",
+    "target_text": "그래서 오래된 것 같지 않아요",
+    "position": 905,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02U06",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "but it doesn't feel like a long time",
+    "target_text": "하지만 오래된 것 같지 않아요",
+    "position": 906,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02U07",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "in my opinion it doesn't feel like a long time",
+    "target_text": "제 생각에는 오래된 것 같지 않아요",
+    "position": 907,
+    "word_count": 19,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02U08",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "the church doesn't feel like it has been there a long time",
+    "target_text": "교회가 오래된 것 같지 않아요",
+    "position": 908,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0618L02U09",
+    "seed_number": 618,
+    "lego_index": 2,
+    "known_text": "today it doesn't feel like a long time",
+    "target_text": "오늘은 오래된 것 같지 않아요",
+    "position": 909,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03B01",
+   "expect": {
+    "known_text": "to her",
+    "target_text": "그녀한테"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03B02",
+   "expect": {
+    "known_text": "tell her",
+    "target_text": "그녀한테 말하다니"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03B03",
+   "expect": {
+    "known_text": "she said to her",
+    "target_text": "그녀한테 부서졌다고"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03U01",
+   "expect": {
+    "known_text": "she spoke to her",
+    "target_text": "그녀한테 말하다니 있었어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03U02",
+   "expect": {
+    "known_text": "together they told her it was broken",
+    "target_text": "같이 그녀한테 부서졌다고 있었어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03U03",
+   "expect": {
+    "known_text": "the children told her it was broken",
+    "target_text": "아이들을 그녀한테 부서졌다고 있었어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03U04",
+   "expect": {
+    "known_text": "still she told her",
+    "target_text": "아직도 그녀한테 말하다니 있었어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03U05",
+   "expect": {
+    "known_text": "he was brave to tell her",
+    "target_text": "그는 그렇게 그녀한테 말하다니 아주 용감했어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0621L03U06",
+   "expect": {
+    "known_text": "we told her it was broken",
+    "target_text": "우리는 그녀한테 부서졌다고 알아요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03B04",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "to her",
+    "target_text": "그녀한테",
+    "position": 901,
+    "word_count": 4,
+    "lego_count": 1,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03B05",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "I wouldn't have dared to tell her",
+    "target_text": "그녀한테 감히 말하지 못했을 거예요",
+    "position": 902,
+    "word_count": 19,
+    "lego_count": 5,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03B06",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "dared to tell her",
+    "target_text": "그녀한테 감히 말하지",
+    "position": 903,
+    "word_count": 11,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03B07",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "I told her",
+    "target_text": "그녀한테 말했어요",
+    "position": 904,
+    "word_count": 9,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03U07",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "I wouldn't have dared to tell her that it was broken",
+    "target_text": "그것이 부서졌다고 그녀한테 감히 말하지 못했을 거예요",
+    "position": 905,
+    "word_count": 29,
+    "lego_count": 7,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03U08",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "the children told her that it was broken",
+    "target_text": "아이들이 부서졌다고 그녀한테 말했어요",
+    "position": 906,
+    "word_count": 20,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03U09",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "I told her that it was a mistake",
+    "target_text": "실수라고 그녀한테 말했어요",
+    "position": 907,
+    "word_count": 14,
+    "lego_count": 3,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03U10",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "I wouldn't have dared to tell her that it was free",
+    "target_text": "무료라고 그녀한테 감히 말하지 못했을 거예요",
+    "position": 908,
+    "word_count": 24,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0621L03U11",
+    "seed_number": 621,
+    "lego_index": 3,
+    "known_text": "could you give her a cup of tea?",
+    "target_text": "그녀한테 차 한 잔 주실 수 있어요?",
+    "position": 909,
+    "word_count": 20,
+    "lego_count": 7,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0623L02B02",
+   "expect": {
+    "known_text": "a cup of tea",
+    "target_text": "차 한 잔"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0623L02B07",
+    "seed_number": 623,
+    "lego_index": 2,
+    "known_text": "a cup of tea",
+    "target_text": "차 한 잔",
+    "position": 901,
+    "word_count": 5,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0623L03B02",
+   "expect": {
+    "known_text": "coffee or tea",
+    "target_text": "커피나 차"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0623L03B07",
+    "seed_number": 623,
+    "lego_index": 3,
+    "known_text": "coffee or tea",
+    "target_text": "커피나 차",
+    "position": 901,
+    "word_count": 5,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0624L02B01",
+   "expect": {
+    "known_text": "yes, that would be great",
+    "target_text": "네, 그러면 좋겠어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0624L02U02",
+   "expect": {
+    "known_text": "so yes, that would be great",
+    "target_text": "그래서 네, 그러면 좋겠어요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0624L02B02",
+    "seed_number": 624,
+    "lego_index": 2,
+    "known_text": "yes, that would be great",
+    "target_text": "네, 그러면 좋겠어요",
+    "position": 901,
+    "word_count": 11,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0624L02B03",
+    "seed_number": 624,
+    "lego_index": 2,
+    "known_text": "yes, that would be great, thank you",
+    "target_text": "네, 그러면 좋겠어요, 감사합니다",
+    "position": 902,
+    "word_count": 18,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0624L02U03",
+    "seed_number": 624,
+    "lego_index": 2,
+    "known_text": "if you go now, yes, that would be great",
+    "target_text": "지금 가면, 네, 그러면 좋겠어요",
+    "position": 903,
+    "word_count": 18,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0624L02U04",
+    "seed_number": 624,
+    "lego_index": 2,
+    "known_text": "if you go to the shops, yes, that would be great",
+    "target_text": "가게까지 가면, 네, 그러면 좋겠어요",
+    "position": 904,
+    "word_count": 20,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0624L02U05",
+    "seed_number": 624,
+    "lego_index": 2,
+    "known_text": "yes, that would be great, next time",
+    "target_text": "네, 그러면 좋겠어요, 다음에",
+    "position": 905,
+    "word_count": 16,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0624L02U06",
+    "seed_number": 624,
+    "lego_index": 2,
+    "known_text": "yes, that would be great, I am too tired",
+    "target_text": "네, 그러면 좋겠어요, 너무 피곤해요",
+    "position": 906,
+    "word_count": 20,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  }
+ ]
+}

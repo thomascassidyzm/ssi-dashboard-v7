@@ -1,0 +1,1156 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0633L02B01",
+   "expect": {
+    "known_text": "a glass of water would be fine",
+    "target_text": "물 한 잔이면 괜찮아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0633L02U01",
+   "expect": {
+    "known_text": "a large glass of water would be fine",
+    "target_text": "큰 컵으로 물 한 잔이면 괜찮아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0633L02U02",
+   "expect": {
+    "known_text": "so a glass of water would be fine",
+    "target_text": "그래서 물 한 잔이면 괜찮아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0633L02U04",
+   "expect": {
+    "known_text": "yes, a glass of water would be fine",
+    "target_text": "네 물 한 잔이면 괜찮아요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02B02",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "a glass of water would be fine",
+    "target_text": "물 한 잔이면 괜찮아요",
+    "position": 901,
+    "word_count": 12,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02B03",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "yes, a glass of water would be fine",
+    "target_text": "네, 물 한 잔이면 괜찮아요",
+    "position": 902,
+    "word_count": 15,
+    "lego_count": 5,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02B04",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "today a glass of water would be fine",
+    "target_text": "오늘은 물 한 잔이면 괜찮아요",
+    "position": 903,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02B05",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "a large glass of water would be fine",
+    "target_text": "큰 컵으로 물 한 잔이면 괜찮아요",
+    "position": 904,
+    "word_count": 18,
+    "lego_count": 6,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02U05",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "I am too tired, a glass of water would be fine",
+    "target_text": "너무 피곤해요, 물 한 잔이면 괜찮아요",
+    "position": 905,
+    "word_count": 21,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02U06",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "now a glass of water would be fine",
+    "target_text": "지금 물 한 잔이면 괜찮아요",
+    "position": 906,
+    "word_count": 15,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02U07",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "a large glass of water would be fine",
+    "target_text": "큰 컵으로 물 한 잔이면 괜찮아요",
+    "position": 907,
+    "word_count": 18,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02U08",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "no, a glass of water would be fine",
+    "target_text": "아니요, 물 한 잔이면 괜찮아요",
+    "position": 908,
+    "word_count": 17,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0633L02U09",
+    "seed_number": 633,
+    "lego_index": 2,
+    "known_text": "next time a glass of water would be fine",
+    "target_text": "다음에 물 한 잔이면 괜찮아요",
+    "position": 909,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03B01",
+   "expect": {
+    "known_text": "one",
+    "target_text": "하나"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03B02",
+   "expect": {
+    "known_text": "one from those",
+    "target_text": "저것 중에 하나"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03B03",
+   "expect": {
+    "known_text": "she wants one",
+    "target_text": "그녀는 하나 원해요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03U01",
+   "expect": {
+    "known_text": "she'd like one from those",
+    "target_text": "저것 중에 하나 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03U02",
+   "expect": {
+    "known_text": "together they asked for one of those",
+    "target_text": "같이 저것 중에 하나 있었어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03U03",
+   "expect": {
+    "known_text": "the family also wants one of those",
+    "target_text": "가족이 저것 중에 하나 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03U04",
+   "expect": {
+    "known_text": "still she wants one of those",
+    "target_text": "아직도 저것 중에 하나 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03U05",
+   "expect": {
+    "known_text": "he too wants one of those",
+    "target_text": "그는 저것 중에 하나 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0634L03U06",
+   "expect": {
+    "known_text": "we also want one of those",
+    "target_text": "우리는 저것 중에 하나 있어요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03B04",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "I'd like one",
+    "target_text": "하나 주세요",
+    "position": 901,
+    "word_count": 6,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03B05",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "I'd like one of those",
+    "target_text": "저것 중에 하나 주세요",
+    "position": 902,
+    "word_count": 12,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03B06",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "one of those",
+    "target_text": "저것 중에 하나",
+    "position": 903,
+    "word_count": 8,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03B07",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "one cup of tea",
+    "target_text": "차 하나",
+    "position": 904,
+    "word_count": 4,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03U07",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "I'd like one of those",
+    "target_text": "저것 중에 하나 주세요",
+    "position": 905,
+    "word_count": 12,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03U08",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "I'd like one of those please",
+    "target_text": "저것 중에 하나 주세요, 감사합니다",
+    "position": 906,
+    "word_count": 19,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03U09",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "could you give me one of those?",
+    "target_text": "저것 중에 하나 주실 수 있어요?",
+    "position": 907,
+    "word_count": 18,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03U10",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "would you like one of those?",
+    "target_text": "저것 중에 하나 드릴까요?",
+    "position": 908,
+    "word_count": 14,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0634L03U11",
+    "seed_number": 634,
+    "lego_index": 3,
+    "known_text": "I'd like one more",
+    "target_text": "하나 더 주세요",
+    "position": 909,
+    "word_count": 8,
+    "lego_count": 3,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01B01",
+   "expect": {
+    "known_text": "that one over there",
+    "target_text": "저건"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01B02",
+   "expect": {
+    "known_text": "that one over there is good",
+    "target_text": "저건 좋아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01B03",
+   "expect": {
+    "known_text": "she thinks that over there",
+    "target_text": "저건"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01U01",
+   "expect": {
+    "known_text": "she believes that over there is better",
+    "target_text": "저건 현명한 방법이에요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01U02",
+   "expect": {
+    "known_text": "together they know that over there",
+    "target_text": "같이 저건 알아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01U03",
+   "expect": {
+    "known_text": "the family thinks that over there",
+    "target_text": "가족이 저건 알아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01U04",
+   "expect": {
+    "known_text": "still she thinks that over there",
+    "target_text": "아직도 저건 알아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01U05",
+   "expect": {
+    "known_text": "he knows about that over there",
+    "target_text": "그는 저건 알아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L01U06",
+   "expect": {
+    "known_text": "we think that over there is Jane's",
+    "target_text": "우리는 저건 제인의 알아요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01B04",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "that one over there",
+    "target_text": "저건",
+    "position": 901,
+    "word_count": 2,
+    "lego_count": 1,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01B05",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "that is Jane's",
+    "target_text": "저건 제인의 거예요",
+    "position": 902,
+    "word_count": 10,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01B06",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "that is Jane's bag",
+    "target_text": "저건 제인의 가방이에요",
+    "position": 903,
+    "word_count": 12,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01B07",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "that is very special",
+    "target_text": "저건 아주 특별해요",
+    "position": 904,
+    "word_count": 10,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01U07",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "I think that that is Jane's bag",
+    "target_text": "저건 제인의 가방인 것 같아요",
+    "position": 905,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01U08",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "that one over there is near the hotel",
+    "target_text": "저건 호텔 근처에 있어요",
+    "position": 906,
+    "word_count": 13,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01U09",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "that one over there is ready",
+    "target_text": "저건 준비됐어요",
+    "position": 907,
+    "word_count": 8,
+    "lego_count": 2,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01U10",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "is that ready?",
+    "target_text": "저건 준비됐어요?",
+    "position": 908,
+    "word_count": 9,
+    "lego_count": 2,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L01U11",
+    "seed_number": 636,
+    "lego_index": 1,
+    "known_text": "that one over there is very old",
+    "target_text": "저건 아주 오래된 거예요",
+    "position": 909,
+    "word_count": 13,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03B01",
+   "expect": {
+    "known_text": "it I think",
+    "target_text": "것 같아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03B02",
+   "expect": {
+    "known_text": "I think it's Jane's bag",
+    "target_text": "제인의 가방인 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03B03",
+   "expect": {
+    "known_text": "she thinks it seems",
+    "target_text": "그녀가 제인의 가방인 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03U01",
+   "expect": {
+    "known_text": "I think that that is Jane's bag",
+    "target_text": "저건 제인의 가방인 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03U02",
+   "expect": {
+    "known_text": "so it seems that's Jane's bag",
+    "target_text": "그래서 제인의 가방인 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03U03",
+   "expect": {
+    "known_text": "together it seems that's Jane's bag",
+    "target_text": "같이 제인의 가방인 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03U04",
+   "expect": {
+    "known_text": "still it seems that's Jane's bag",
+    "target_text": "아직도 제인의 가방인 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03U05",
+   "expect": {
+    "known_text": "he thinks that over there is Jane's bag",
+    "target_text": "그는 저건 제인의 가방인 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0636L03U06",
+   "expect": {
+    "known_text": "the children think that's Jane's bag",
+    "target_text": "아이들이 제인의 가방인 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L03B04",
+    "seed_number": 636,
+    "lego_index": 3,
+    "known_text": "I think it's Jane's bag",
+    "target_text": "제인의 가방인 것 같아요",
+    "position": 901,
+    "word_count": 13,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L03B05",
+    "seed_number": 636,
+    "lego_index": 3,
+    "known_text": "I think so",
+    "target_text": "그런 것 같아요",
+    "position": 902,
+    "word_count": 8,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L03B06",
+    "seed_number": 636,
+    "lego_index": 3,
+    "known_text": "I think it's a very long time",
+    "target_text": "아주 오래된 것 같아요",
+    "position": 903,
+    "word_count": 12,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L03B07",
+    "seed_number": 636,
+    "lego_index": 3,
+    "known_text": "I think that that is Jane's bag",
+    "target_text": "저건 제인의 가방인 것 같아요",
+    "position": 904,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L03U07",
+    "seed_number": 636,
+    "lego_index": 3,
+    "known_text": "I think the children are near the entrance",
+    "target_text": "아이들이 입구 근처에 있는 것 같아요",
+    "position": 905,
+    "word_count": 20,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L03U08",
+    "seed_number": 636,
+    "lego_index": 3,
+    "known_text": "I think so, but I'm too tired",
+    "target_text": "그런 것 같아요 하지만 너무 피곤해요",
+    "position": 906,
+    "word_count": 20,
+    "lego_count": 6,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L03U09",
+    "seed_number": 636,
+    "lego_index": 3,
+    "known_text": "I think the coffee is very strong",
+    "target_text": "커피가 아주 진한 것 같아요",
+    "position": 907,
+    "word_count": 15,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0636L03U10",
+    "seed_number": 636,
+    "lego_index": 3,
+    "known_text": "I think it's near where the family lives",
+    "target_text": "가족이 사는 곳 근처에 있는 것 같아요",
+    "position": 908,
+    "word_count": 21,
+    "lego_count": 7,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02B01",
+   "expect": {
+    "known_text": "do you want?",
+    "target_text": "원하세요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02B02",
+   "expect": {
+    "known_text": "does everyone want it?",
+    "target_text": "교회가 여러분 원하세요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02U01",
+   "expect": {
+    "known_text": "do you all want?",
+    "target_text": "여러분 원해요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02U02",
+   "expect": {
+    "known_text": "now does she want it?",
+    "target_text": "지금 원하세요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02U03",
+   "expect": {
+    "known_text": "do you want it, madam?",
+    "target_text": "여사님 원하세요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02U04",
+   "expect": {
+    "known_text": "still does she want it?",
+    "target_text": "아직도 원하세요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02U05",
+   "expect": {
+    "known_text": "she wonders if everyone wants",
+    "target_text": "여러분 원하세요 알아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0658L02U06",
+   "expect": {
+    "known_text": "she asked if she wants the red one",
+    "target_text": "빨간 거예요 원하세요?"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0658L02B04",
+    "seed_number": 658,
+    "lego_index": 2,
+    "known_text": "do you all want?",
+    "target_text": "여러분 원해요?",
+    "position": 901,
+    "word_count": 8,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0658L02B05",
+    "seed_number": 658,
+    "lego_index": 2,
+    "known_text": "now, do you all want?",
+    "target_text": "지금 여러분 원해요?",
+    "position": 902,
+    "word_count": 11,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0658L02U07",
+    "seed_number": 658,
+    "lego_index": 2,
+    "known_text": "do you all still want?",
+    "target_text": "아직도 여러분 원해요?",
+    "position": 903,
+    "word_count": 12,
+    "lego_count": 3,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0658L02U08",
+    "seed_number": 658,
+    "lego_index": 2,
+    "known_text": "next time, do you all want?",
+    "target_text": "다음에 여러분 원해요?",
+    "position": 904,
+    "word_count": 12,
+    "lego_count": 3,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0658L02U09",
+    "seed_number": 658,
+    "lego_index": 2,
+    "known_text": "if we go now, do you all want?",
+    "target_text": "지금 가면 여러분 원해요?",
+    "position": 905,
+    "word_count": 14,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L01B02",
+   "expect": {
+    "known_text": "next time you all",
+    "target_text": "다음에 여러분 다"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L01B03",
+   "expect": {
+    "known_text": "you're all doing well",
+    "target_text": "여러분 다 잘 하고 계세요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L01U03",
+   "expect": {
+    "known_text": "if you'd known you'd all have waited",
+    "target_text": "알았더라면 여러분 다 기다렸을 거예요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L01U04",
+   "expect": {
+    "known_text": "without help you all couldn't have done it",
+    "target_text": "도움 없이는 여러분 다 할 수 없었을 거예요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L01U05",
+   "expect": {
+    "known_text": "what do you all need?",
+    "target_text": "여러분 다 뭐가 필요하세요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L01U06",
+   "expect": {
+    "known_text": "it seems you're all doing very well",
+    "target_text": "여러분 다 아주 잘 하고 계신 것 같아요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L01B06",
+    "seed_number": 662,
+    "lego_index": 1,
+    "known_text": "you all",
+    "target_text": "여러분 다",
+    "position": 901,
+    "word_count": 5,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L01B07",
+    "seed_number": 662,
+    "lego_index": 1,
+    "known_text": "you all speak it",
+    "target_text": "여러분 다 그거 말해요",
+    "position": 902,
+    "word_count": 12,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L01U10",
+    "seed_number": 662,
+    "lego_index": 1,
+    "known_text": "if you'd known you'd all have waited",
+    "target_text": "알았더라면 여러분 다 기다렸을 거예요",
+    "position": 903,
+    "word_count": 20,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L01U11",
+    "seed_number": 662,
+    "lego_index": 1,
+    "known_text": "you were all very brave",
+    "target_text": "여러분 다 아주 용감했어요",
+    "position": 904,
+    "word_count": 14,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  }
+ ]
+}

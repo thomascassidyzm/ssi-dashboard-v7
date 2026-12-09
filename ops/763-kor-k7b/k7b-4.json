@@ -1,0 +1,606 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L02B01",
+   "expect": {
+    "known_text": "speak it",
+    "target_text": "그거 말해요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L02U01",
+   "expect": {
+    "known_text": "you all speak it",
+    "target_text": "여러분 다 그거 말해요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0662L02U02",
+   "expect": {
+    "known_text": "she speaks it",
+    "target_text": "그녀는 그거 말해요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02B02",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "speak it",
+    "target_text": "그거 말해요",
+    "position": 901,
+    "word_count": 6,
+    "lego_count": 2,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02B03",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "you all speak it",
+    "target_text": "여러분 다 그거 말해요",
+    "position": 902,
+    "word_count": 12,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02B04",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "the children speak it",
+    "target_text": "아이들이 그거 말해요",
+    "position": 903,
+    "word_count": 11,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02B05",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "the family speaks it",
+    "target_text": "가족이 그거 말해요",
+    "position": 904,
+    "word_count": 10,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02U03",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "do you speak it?",
+    "target_text": "그거 말해요?",
+    "position": 905,
+    "word_count": 7,
+    "lego_count": 2,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02U04",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "our friends speak it",
+    "target_text": "친구들이 그거 말해요",
+    "position": 906,
+    "word_count": 11,
+    "lego_count": 3,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02U05",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "do the children speak it?",
+    "target_text": "아이들이 그거 말해요?",
+    "position": 907,
+    "word_count": 12,
+    "lego_count": 3,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02U06",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "the family still speaks it",
+    "target_text": "가족이 아직도 그거 말해요",
+    "position": 908,
+    "word_count": 14,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0662L02U07",
+    "seed_number": 662,
+    "lego_index": 2,
+    "known_text": "do you all speak it?",
+    "target_text": "여러분 다 그거 말해요?",
+    "position": 909,
+    "word_count": 13,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01B01",
+   "expect": {
+    "known_text": "you all",
+    "target_text": "여러분이"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01B02",
+   "expect": {
+    "known_text": "everyone speaks",
+    "target_text": "여러분이 말해요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01U01",
+   "expect": {
+    "known_text": "everyone speaks it",
+    "target_text": "여러분이 그걸 말해요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01U03",
+   "expect": {
+    "known_text": "now everyone knows",
+    "target_text": "지금 여러분이 알아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01U04",
+   "expect": {
+    "known_text": "still everyone is here",
+    "target_text": "아직도 여러분이 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01U05",
+   "expect": {
+    "known_text": "everyone can help",
+    "target_text": "여러분이 도와드릴 수 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0663L01U06",
+   "expect": {
+    "known_text": "the madam knows everyone",
+    "target_text": "여사님이 여러분이 있어요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0663L01B04",
+    "seed_number": 663,
+    "lego_index": 1,
+    "known_text": "what you all said",
+    "target_text": "여러분이 말한 것",
+    "position": 901,
+    "word_count": 9,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0663L01B05",
+    "seed_number": 663,
+    "lego_index": 1,
+    "known_text": "I know what you all said",
+    "target_text": "여러분이 말한 것 알아요",
+    "position": 902,
+    "word_count": 13,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0663L01B06",
+    "seed_number": 663,
+    "lego_index": 1,
+    "known_text": "now I know what you all said",
+    "target_text": "지금 여러분이 말한 것 알아요",
+    "position": 903,
+    "word_count": 16,
+    "lego_count": 5,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0663L01B07",
+    "seed_number": 663,
+    "lego_index": 1,
+    "known_text": "I thought about what you all said",
+    "target_text": "여러분이 말한 것을 생각했어요",
+    "position": 904,
+    "word_count": 16,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0663L01U08",
+    "seed_number": 663,
+    "lego_index": 1,
+    "known_text": "I thought that what you all said was right",
+    "target_text": "여러분이 말한 것 맞다고 생각했어요",
+    "position": 905,
+    "word_count": 19,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0663L01U09",
+    "seed_number": 663,
+    "lego_index": 1,
+    "known_text": "what you all said was very brave",
+    "target_text": "여러분이 말한 것은 아주 용감했어요",
+    "position": 906,
+    "word_count": 19,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0663L01U10",
+    "seed_number": 663,
+    "lego_index": 1,
+    "known_text": "I don't remember what you all said",
+    "target_text": "여러분이 말한 것 기억하지 못해요",
+    "position": 907,
+    "word_count": 18,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0663L01U11",
+    "seed_number": 663,
+    "lego_index": 1,
+    "known_text": "I told her what you all said",
+    "target_text": "여러분이 말한 것을 그녀한테 말했어요",
+    "position": 908,
+    "word_count": 20,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01B01",
+   "expect": {
+    "known_text": "you all",
+    "target_text": "여러분"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01B02",
+   "expect": {
+    "known_text": "do you all want to go?",
+    "target_text": "여러분 다 가고 싶어요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01B03",
+   "expect": {
+    "known_text": "how do you all feel?",
+    "target_text": "여러분 기분이 어때요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01U01",
+   "expect": {
+    "known_text": "you all are here",
+    "target_text": "여러분 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01U02",
+   "expect": {
+    "known_text": "do you all speak it?",
+    "target_text": "여러분 다 그거 말해요?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01U03",
+   "expect": {
+    "known_text": "the madam sees you all",
+    "target_text": "여사님이 여러분 알아요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01U04",
+   "expect": {
+    "known_text": "together with you all",
+    "target_text": "같이 여러분 있어요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01U05",
+   "expect": {
+    "known_text": "she told you all",
+    "target_text": "여러분 말해요"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "kor_for_eng:S0667L01U06",
+   "expect": {
+    "known_text": "she helped you all",
+    "target_text": "여러분 도와드릴 수 있어요"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0667L01B04",
+    "seed_number": 667,
+    "lego_index": 1,
+    "known_text": "you all don't mind",
+    "target_text": "여러분 다 괜찮아요",
+    "position": 901,
+    "word_count": 10,
+    "lego_count": 3,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0667L01B05",
+    "seed_number": 667,
+    "lego_index": 1,
+    "known_text": "now, do you all mind?",
+    "target_text": "지금 여러분 다 괜찮아요?",
+    "position": 902,
+    "word_count": 14,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0667L01B06",
+    "seed_number": 667,
+    "lego_index": 1,
+    "known_text": "do you all still mind?",
+    "target_text": "아직도 여러분 다 괜찮아요?",
+    "position": 903,
+    "word_count": 15,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0667L01B07",
+    "seed_number": 667,
+    "lego_index": 1,
+    "known_text": "today, do you all mind?",
+    "target_text": "오늘 여러분 다 괜찮아요?",
+    "position": 904,
+    "word_count": 14,
+    "lego_count": 4,
+    "phrase_role": "build",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0667L01U08",
+    "seed_number": 667,
+    "lego_index": 1,
+    "known_text": "if we go now, do you all mind?",
+    "target_text": "지금 가면 여러분 다 괜찮아요?",
+    "position": 905,
+    "word_count": 17,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0667L01U09",
+    "seed_number": 667,
+    "lego_index": 1,
+    "known_text": "next time, do you all mind?",
+    "target_text": "다음에 여러분 다 괜찮아요?",
+    "position": 906,
+    "word_count": 15,
+    "lego_count": 4,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0667L01U10",
+    "seed_number": 667,
+    "lego_index": 1,
+    "known_text": "if I go alone, do you all mind?",
+    "target_text": "혼자 가면 여러분 다 괜찮아요?",
+    "position": 907,
+    "word_count": 17,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "kor_for_eng:S0667L01U11",
+    "seed_number": 667,
+    "lego_index": 1,
+    "known_text": "if the children stay, do you all mind?",
+    "target_text": "아이들이 있으면 여러분 다 괜찮아요?",
+    "position": 908,
+    "word_count": 20,
+    "lego_count": 5,
+    "phrase_role": "use",
+    "metadata": {
+     "job": "cs #763·AS",
+     "why": "K7 template basket rebuild, plan d/eb0b9048 + d/34a212f3"
+    }
+   }
+  }
+ ]
+}
