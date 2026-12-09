@@ -637,7 +637,8 @@ async function rerecord(req, deps) {
  * swap (make-before-break: new object uploaded and HEADed before the row moves; old object kept) are untouched.
  */
 async function approvedCastMove(req, row, deps, refusal) {
-  if (!req.approval || !deps.verifiedApproval || deps.verifiedApproval !== req.approval) throw refusal
+  // No approval token needed any more (Tom 2026-12-09, job #102: no re-record grants); a token sent must still be the verified one.
+  if (req.approval && deps.verifiedApproval !== req.approval) throw refusal
   if (req.voiceId) throw refusal
   if (!deps.castVoice || !deps.rerecordGranted) throw refusal
   const grant = await deps.rerecordGranted({ courseCode: req.courseCode, role: req.role, approval: req.approval, podLine: !!req.podSentenceId })

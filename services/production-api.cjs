@@ -7144,18 +7144,10 @@ app.post('/api/audio/render-batch', async (req, res) => {
   }
 })
 
-// THE ATTESTED RE-RECORD GRANT DOOR (job #772): inserts one tts_rerecord_permissions row, and only for a
-// nonce the Command Surface attests (Tom's own message, quoted by Tom's Watson). The body is never trusted
-// beyond the nonce — see services/shared/rerecord-grant-door.cjs for why and how.
-app.post('/api/rerecord-permission/attested', async (req, res) => {
-  try {
-    const out = await require('./shared/rerecord-grant-door.cjs').handleAttestedGrant(req.body || {})
-    if (!out.json.ok) logger.warn(`[rerecord-grant-door] refused: ${out.json.error}`)
-    res.status(out.status).json(out.json)
-  } catch (error) {
-    logger.error('rerecord-grant-door error:', error)
-    res.status(500).json({ ok: false, error: error.message })
-  }
+// THE ATTESTED RE-RECORD GRANT DOOR (job #772) is retired (Tom 2026-12-09, job #102: "lose the notion of a grant").
+// Re-records need no grant; this answers so old callers learn that, and writes nothing.
+app.post('/api/rerecord-permission/attested', (req, res) => {
+  res.status(410).json({ ok: false, grantRequired: false, code: 'GRANT_RETIRED', error: 're-records need no grant any more (Tom 2026-12-09); nothing was written' })
 })
 
 // ABAIR voices for a trial audition (job #525): which abair_<voice> ids POST /api/audio/render (trial:true) can name.
