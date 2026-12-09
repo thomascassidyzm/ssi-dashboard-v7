@@ -1,0 +1,560 @@
+{
+  "known_lang": "tel",
+  "known_name": "Telugu",
+  "habits": [
+    {
+      "id": "not_knowing",
+      "level": 0,
+      "l1_forms": [
+        "తెలీదు",
+        "నాకు తెలీదు",
+        "ఏమో",
+        "ఏమో మరి"
+      ],
+      "job": "Says you lack the information so the other person rephrases or moves on.",
+      "frequency": 5,
+      "transfer_risk": "Telugu builds this with a dative subject and can drop the pronoun, which produces 'Not know' or 'To me not known'. ఏమో can come out as a shrug 'what-o' that sounds evasive."
+    },
+    {
+      "id": "not_understanding",
+      "level": 0,
+      "l1_forms": [
+        "అర్థం కాలేదు",
+        "నాకు అర్థం కాలా",
+        "ఏంటి?"
+      ],
+      "job": "Signals the message didn't get through.",
+      "frequency": 5,
+      "transfer_risk": "The experiencer pattern (నాకు... కాలేదు, 'to me it didn't become meaning') carries over as 'Not understood' or 'Meaning not came'. A bare 'What?' standing in for ఏంటి? can sound curt."
+    },
+    {
+      "id": "repeat_request",
+      "level": 0,
+      "l1_forms": [
+        "మళ్ళీ చెప్పండి",
+        "ఇంకోసారి",
+        "ఆఁ?",
+        "ఏమన్నారు?"
+      ],
+      "job": "Asks the speaker to say it again.",
+      "frequency": 5,
+      "transfer_risk": "A rising 'Ha?' (ఆఁ?) is polite in Telugu but sounds rude elsewhere. Bare imperatives like 'Again tell' lose the -ండి politeness and need 'please' or 'could you' instead."
+    },
+    {
+      "id": "slow_down",
+      "level": 0,
+      "l1_forms": [
+        "కొంచెం నెమ్మదిగా",
+        "మెల్లగా చెప్పండి",
+        "కొంచెం ఆగండి"
+      ],
+      "job": "Asks the speaker to slow down or pause.",
+      "frequency": 4,
+      "transfer_risk": "కొంచెం gets translated literally every time ('little slowly tell'). A plain imperative without -ండి sounds bossy."
+    },
+    {
+      "id": "learning_status",
+      "level": 0,
+      "l1_forms": [
+        "నేను నేర్చుకుంటున్నాను",
+        "కొంచెం కొంచెం వచ్చు",
+        "ఇంకా రాదు"
+      ],
+      "job": "Explains limited ability and asks for patience.",
+      "frequency": 4,
+      "transfer_risk": "Ability is expressed as 'X comes to me' (వచ్చు), giving 'English comes to me little-little'. Reduplicated కొంచెం కొంచెం gets calqued word for word."
+    },
+    {
+      "id": "what_is_called",
+      "level": 0,
+      "l1_forms": [
+        "దీన్ని ఏమంటారు?",
+        "... అంటే ఏమిటి?",
+        "ఎలా చెప్తారు?"
+      ],
+      "job": "Asks for a word or a meaning.",
+      "frequency": 4,
+      "transfer_risk": "The question word stays at the end of the sentence in SOV order, giving 'This what they call?' and '... means what?'."
+    },
+    {
+      "id": "check_understood",
+      "level": 0,
+      "l1_forms": [
+        "అర్థమైందా?",
+        "సరేనా?",
+        "కదా?",
+        "తెలిసిందా?"
+      ],
+      "job": "Checks the listener followed.",
+      "frequency": 4,
+      "transfer_risk": "The yes/no suffix -ా is replaced by rising intonation alone, giving 'Understood?' for everything. The invariant tag 'no?' or 'isn't it?' gets overused."
+    },
+    {
+      "id": "politeness_suffix",
+      "level": 0,
+      "l1_forms": [
+        "-ండి",
+        "అండి",
+        "గారు",
+        "మీరు"
+      ],
+      "job": "Marks respect on every request and address.",
+      "frequency": 5,
+      "transfer_risk": "The target language has no matching suffix, so speakers stack 'sir/madam/please' or sound blunt once it is dropped. Plural మీరు doesn't map onto singular 'you'."
+    },
+    {
+      "id": "filler",
+      "level": 0,
+      "l1_forms": [
+        "అంటే",
+        "అదీ",
+        "ఏమంటే",
+        "ఆ..."
+      ],
+      "job": "Holds the turn while searching for words.",
+      "frequency": 5,
+      "transfer_risk": "It surfaces as 'means...' or 'that is...' fillers that confuse listeners outside Indian English."
+    },
+    {
+      "id": "back_channel",
+      "level": 0,
+      "l1_forms": [
+        "ఆఁ",
+        "ఊఁ",
+        "అవునా",
+        "సరే సరే"
+      ],
+      "job": "Shows you are listening.",
+      "frequency": 5,
+      "transfer_risk": "The nasal hums and head-wobble rhythm aren't read as listening cues; doubled 'OK OK' can sound impatient."
+    },
+    {
+      "id": "kavali_want_need",
+      "level": 1,
+      "l1_forms": [
+        "కావాలి",
+        "నాకు ... కావాలి",
+        "వద్దు",
+        "అక్కర్లేదు"
+      ],
+      "job": "State wants/needs with a dative experiencer and a single invariant 'needed' word; refuse with vaddu.",
+      "frequency": 5,
+      "transfer_risk": "Produces 'To me water is needed' / 'Me water want' and drops the subject pronoun; uses one 'want' for both polite request and need, so says 'I want' where 'I'd like' or 'Can I have' is expected, sounding blunt."
+    },
+    {
+      "id": "ekkada_undi_where",
+      "level": 1,
+      "l1_forms": [
+        "ఎక్కడ",
+        "... ఎక్కడ ఉంది?",
+        "... ఎక్కడ?",
+        "ఇక్కడ",
+        "అక్కడ"
+      ],
+      "job": "Ask where something is by putting the noun first and the question word last, often with the verb dropped.",
+      "frequency": 5,
+      "transfer_risk": "Gives 'Toilet where?' or 'Bus stop where is?', with SOV order and the question word at the end; omits the copula and articles."
+    },
+    {
+      "id": "enta_price",
+      "level": 1,
+      "l1_forms": [
+        "ఎంత?",
+        "ఇది ఎంత?",
+        "ఎంత అవుతుంది?",
+        "ఎన్ని?"
+      ],
+      "job": "Ask price or quantity with a bare 'how much' after the item.",
+      "frequency": 5,
+      "transfer_risk": "Gives 'This how much?'. Mixes up count and mass ('how much' vs 'how many', enta vs enni) and leaves out 'does it cost'."
+    },
+    {
+      "id": "enti_what_happening",
+      "level": 1,
+      "l1_forms": [
+        "ఏంటి?",
+        "ఏమైంది?",
+        "ఏం జరుగుతోంది?",
+        "ఏమిటి ఇది?"
+      ],
+      "job": "Ask what is going on or what something is with a short sentence-final 'what'.",
+      "frequency": 4,
+      "transfer_risk": "A bare 'What?' or 'This what?' can come across as rude or confrontational. 'What happened?' gets overused where 'What's wrong?' or 'What's going on?' fits."
+    },
+    {
+      "id": "vachha_can_permission",
+      "level": 1,
+      "l1_forms": [
+        "... చేయొచ్చా?",
+        "రావచ్చా?",
+        "తీసుకోవచ్చా?",
+        "-ఒచ్చా"
+      ],
+      "job": "Ask permission or possibility with a verb suffix plus the question clitic -ā, with no separate modal.",
+      "frequency": 5,
+      "transfer_risk": "Says 'I take this, okay?' or 'Take can?' with no modal fronting and no 'Can I' inversion; also confuses 'can' (ability, -gala) with 'may' (permission)."
+    },
+    {
+      "id": "aa_question_clitic",
+      "level": 1,
+      "l1_forms": [
+        "-ఆ",
+        "ఉందా?",
+        "ఉన్నారా?",
+        "తెలుసా?"
+      ],
+      "job": "Make a yes/no question by adding -ā to the end of a statement; word order stays the same.",
+      "frequency": 5,
+      "transfer_risk": "Gets questions only from intonation ('You have water?'), with no do-support or inversion; also carries a tag pattern into English ('Water is there?')."
+    },
+    {
+      "id": "undi_existence",
+      "level": 1,
+      "l1_forms": [
+        "ఉంది",
+        "ఉందా?",
+        "లేదు",
+        "ఉన్నాయా?"
+      ],
+      "job": "Ask if something is available, and answer, with an existence verb (undi/ledu).",
+      "frequency": 5,
+      "transfer_risk": "Gives 'Water is there?' and 'Milk is not there', using 'is there' calqued instead of 'Do you have'; uses ledu as a blanket 'no' or 'not available', so the verb and agreement are missing."
+    },
+    {
+      "id": "konchem_softener",
+      "level": 1,
+      "l1_forms": [
+        "కొంచెం",
+        "ఒక్కసారి",
+        "కాస్త",
+        "-అండి"
+      ],
+      "job": "Soften requests with 'a little' or 'once' and the honorific -andi instead of saying please.",
+      "frequency": 5,
+      "transfer_risk": "Says 'Give a little water' or 'Come once' (calques of konchem/okkasari) and leaves out please and thank you, because politeness sits in -andi and tone; the result sounds abrupt or odd."
+    },
+    {
+      "id": "ivvandi_imperative_request",
+      "level": 1,
+      "l1_forms": [
+        "ఇవ్వండి",
+        "చెప్పండి",
+        "చూపించండి",
+        "ఇవ్వు"
+      ],
+      "job": "Make requests with polite plural imperatives (-andi) instead of questions.",
+      "frequency": 4,
+      "transfer_risk": "Puts polite imperatives straight into English as 'Give me water' or 'Tell me', which sound like commands, because the -andi honorific doesn't carry over; 'Could you...?' is missing."
+    },
+    {
+      "id": "pronoun_drop",
+      "level": 1,
+      "l1_forms": [
+        "వెళ్ళాలి",
+        "కావాలి",
+        "తెలీదు",
+        "వస్తాను"
+      ],
+      "job": "Leave out subjects and objects because the verb ending or context recovers them.",
+      "frequency": 5,
+      "transfer_risk": "Produces 'Don't know', 'Must go' and 'Want' with no 'I' or 'it', which is acceptable in casual speech but leaves sentences incomplete and confuses listeners in languages that don't mark the subject on the verb."
+    },
+    {
+      "id": "respect_register_andi",
+      "level": 1,
+      "l1_forms": [
+        "మీరు",
+        "నువ్వు",
+        "అండి",
+        "గారు"
+      ],
+      "job": "Signal respect through the you-form, suffixes and honorifics in every basic exchange.",
+      "frequency": 5,
+      "transfer_risk": "Looks for a T/V distinction and an honorific suffix that English doesn't have; may overuse 'sir/madam' or feel that a plain 'you' is rude."
+    },
+    {
+      "id": "agree_avunu",
+      "level": 2,
+      "l1_forms": [
+        "అవును",
+        "అవునండి",
+        "ఔను",
+        "అదే",
+        "అంతే"
+      ],
+      "job": "Signal agreement with what was just said, often repeated or stacked",
+      "frequency": 5,
+      "transfer_risk": "Stacked 'yes yes / that only' sounds over-eager or odd; 'అంతే' carried as 'that's all' or 'that only' reads as dismissive or ungrammatical"
+    },
+    {
+      "id": "tag_kada",
+      "level": 2,
+      "l1_forms": [
+        "కదా",
+        "కదండీ",
+        "కదా?"
+      ],
+      "job": "Tag a remark to seek agreement or invite the listener to confirm",
+      "frequency": 5,
+      "transfer_risk": "Becomes an invariant tag ('isn't it?' after everything) instead of matching tags like 'don't you?/wasn't he?', or a flat 'no?' that sounds non-native"
+    },
+    {
+      "id": "backchannel_aa_hmm",
+      "level": 2,
+      "l1_forms": [
+        "ఆ",
+        "హా",
+        "హ్మ్",
+        "ఊ",
+        "అలాగా",
+        "ఓహో"
+      ],
+      "job": "Show you are listening and following along",
+      "frequency": 5,
+      "transfer_risk": "Frequent 'aa/hmm' and the head wobble can be read as hesitation or a non-answer; 'అలాగా' gets rendered as 'Is it?' where the target prefers 'Really?/Oh right'"
+    },
+    {
+      "id": "react_ayyo_abba",
+      "level": 2,
+      "l1_forms": [
+        "అయ్యో",
+        "అబ్బా",
+        "అమ్మో",
+        "అరె",
+        "వావ్",
+        "భలే"
+      ],
+      "job": "React emotionally (sympathy, surprise, admiration) to what someone shares",
+      "frequency": 5,
+      "transfer_risk": "Gets kept untranslated, or mapped to a single interjection like 'oh no' for every situation, missing the separate forms for sympathy, surprise and praise"
+    },
+    {
+      "id": "add_kuda_inka",
+      "level": 2,
+      "l1_forms": [
+        "నేను కూడా",
+        "నాకు కూడా",
+        "ఇంకా",
+        "ఇంకోటి",
+        "అది కాక"
+      ],
+      "job": "Add your own thought or experience to the group topic",
+      "frequency": 4,
+      "transfer_risk": "'కూడా' gets placed as 'also' in the wrong slot ('I also went' vs 'Me too'), and 'Me neither' after a negative gets missed"
+    },
+    {
+      "id": "emphatic_e_clitic",
+      "level": 2,
+      "l1_forms": [
+        "-ఏ",
+        "అదే",
+        "నేనే",
+        "నిజమే"
+      ],
+      "job": "Emphasise or confirm a point by adding the -ఏ clitic",
+      "frequency": 4,
+      "transfer_risk": "Gets rendered literally as 'only' ('that only', 'I only said'), which changes the meaning instead of being carried by stress or 'exactly/I did'"
+    },
+    {
+      "id": "invite_meeru_emantaru",
+      "level": 2,
+      "l1_forms": [
+        "మీరేమంటారు?",
+        "నువ్వేమంటావు?",
+        "ఏమంటావ్?",
+        "నీకేమనిపిస్తుంది?"
+      ],
+      "job": "Invite another person to give their view or reply",
+      "frequency": 4,
+      "transfer_risk": "Gets rendered literally as 'What do you say?', which can sound abrupt; the respect level of మీరు/నువ్వు gets lost or over-marked with 'sir'"
+    },
+    {
+      "id": "softener_andi",
+      "level": 2,
+      "l1_forms": [
+        "అండి",
+        "అండీ",
+        "గారు"
+      ],
+      "job": "Add politeness or respect to almost any contribution",
+      "frequency": 5,
+      "transfer_risk": "The urge to tag 'sir/madam' onto peer conversation sounds stiff or servile; leaving it out entirely can make the speaker feel rude"
+    },
+    {
+      "id": "quotative_ante",
+      "level": 2,
+      "l1_forms": [
+        "అంటే",
+        "అని",
+        "అంట",
+        "అంటా"
+      ],
+      "job": "Clarify ('I mean') or report hearsay ('they say') while chatting",
+      "frequency": 4,
+      "transfer_risk": "'అంటే' becomes a constant 'means…' filler; the hearsay 'అంట' gets dropped, which loses the 'apparently/I heard' hedge"
+    },
+    {
+      "id": "mild_disagree_kani",
+      "level": 2,
+      "l1_forms": [
+        "కానీ",
+        "అదేంటి",
+        "అలా కాదు",
+        "నిజమా?",
+        "అదేం కాదు"
+      ],
+      "job": "Disagree softly or question a claim while staying in the conversation",
+      "frequency": 3,
+      "transfer_risk": "'అలా కాదు' becomes a blunt 'No, not like that', and 'అదేంటి' becomes 'What is that?', both of which sound confrontational without a softener like 'Well, actually…'"
+    },
+    {
+      "id": "echo_question_ha",
+      "level": 2,
+      "l1_forms": [
+        "ఆ?",
+        "ఏంటి?",
+        "నిజంగా?",
+        "అవునా?"
+      ],
+      "job": "Echo or query to keep the turn going and show interest",
+      "frequency": 4,
+      "transfer_risk": "'అవునా?' gets rendered as 'Is it?' for every case instead of matching reply questions ('Did you?/Are they?')"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "నాకు తెలీదు",
+      "en": "I don't know"
+    },
+    {
+      "level": 0,
+      "l1": "నాకు అర్థం కాలేదు",
+      "en": "I didn't understand"
+    },
+    {
+      "level": 0,
+      "l1": "మళ్ళీ చెప్పండి",
+      "en": "Please say it again"
+    },
+    {
+      "level": 0,
+      "l1": "కొంచెం నెమ్మదిగా మాట్లాడండి",
+      "en": "Please speak a bit slowly"
+    },
+    {
+      "level": 0,
+      "l1": "నేను నేర్చుకుంటున్నాను",
+      "en": "I'm learning"
+    },
+    {
+      "level": 0,
+      "l1": "నాకు కొంచెం వచ్చు",
+      "en": "I know a little"
+    },
+    {
+      "level": 0,
+      "l1": "దీన్ని ఏమంటారు?",
+      "en": "What is this called?"
+    },
+    {
+      "level": 0,
+      "l1": "ఆ మాటకి అర్థం ఏమిటి?",
+      "en": "What does that word mean?"
+    },
+    {
+      "level": 0,
+      "l1": "నేను చెప్పింది అర్థమైందా?",
+      "en": "Did you understand what I said?"
+    },
+    {
+      "level": 0,
+      "l1": "ఒక్క నిమిషం",
+      "en": "Just a minute"
+    },
+    {
+      "level": 0,
+      "l1": "క్షమించండి",
+      "en": "Sorry / excuse me"
+    },
+    {
+      "level": 0,
+      "l1": "మీకు తెలుగు వచ్చా?",
+      "en": "Do you speak Telugu?"
+    },
+    {
+      "level": 1,
+      "l1": "నాకు నీళ్ళు కావాలి",
+      "en": "I want water"
+    },
+    {
+      "level": 1,
+      "l1": "బాత్రూం ఎక్కడ ఉంది?",
+      "en": "Where is the bathroom?"
+    },
+    {
+      "level": 1,
+      "l1": "ఇది ఎంత?",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "నేను రావచ్చా?",
+      "en": "Can I come?"
+    },
+    {
+      "level": 1,
+      "l1": "ఇక్కడ కూర్చోవచ్చా?",
+      "en": "Can I sit here?"
+    },
+    {
+      "level": 1,
+      "l1": "ఏం జరుగుతోంది?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "ఏమైంది?",
+      "en": "What happened?"
+    },
+    {
+      "level": 1,
+      "l1": "నాకు ఆకలిగా ఉంది",
+      "en": "I'm hungry"
+    },
+    {
+      "level": 1,
+      "l1": "నాకు అది వద్దు",
+      "en": "I don't want that"
+    },
+    {
+      "level": 1,
+      "l1": "ఇది ఏమిటి?",
+      "en": "What is this?"
+    },
+    {
+      "level": 1,
+      "l1": "నాకు సహాయం చేస్తారా?",
+      "en": "Can you help me?"
+    },
+    {
+      "level": 1,
+      "l1": "నేను వెళ్ళాలి",
+      "en": "I have to go"
+    }
+  ],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [],
+    "negationWords": [],
+    "npiTokens": [],
+    "glossRules": {}
+  },
+  "version": "25786f432647",
+  "generated": {
+    "stage_key": "6452e5ba3c55d44df155f4b1b6aa5aa5e034d4ab6e2fd95a7c5caab94d9db234+b493e6d730fcffd3789a015c48d5ca79eba45c8e66937b91af23d6687c9c48ca+18ed9e8cb5100d7338f0fc7881ac932dc0a44f4d55e1192d8b45d2751c976841",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

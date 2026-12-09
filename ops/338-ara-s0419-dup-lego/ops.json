@@ -1,0 +1,7 @@
+{"ops":[
+ {"op":"lego.delete","lego_id":"S0419L01","cascade_phrases":true,
+  "expect":{"known_text":"if they want","target_text":"إِذا أَرادوا","is_new":true,"lego_index":1}},
+ {"op":"lego.update","lego_id":"S0419L03",
+  "expect":{"known_text":"if they want","target_text":"إِذا أَرادوا","is_new":false},
+  "set":{"is_new":true}}
+],"previewTiles":true}

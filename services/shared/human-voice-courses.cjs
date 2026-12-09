@@ -124,7 +124,7 @@ function isHumanVoiceSlotBlocked({ courseCode, role, language } = {}) {
 
 /**
  * THE WELSH COURSES' ENGLISH SIDE (Tom 2026-11-08, r-2026-11-08-welsh-courses-the-welsh-stays-human): a cym_*
- * course, role 'known', and a language that is English ('eng'/'en', any region suffix). Silence is NOT English —
+ * course, role 'known' or a listening bookend, and a language that is English ('eng'/'en', any region suffix). Silence is NOT English —
  * the caller resolves the role's own side first; an unstated language here is refused. Breton and pdc never match.
  *
  * @param {{courseCode:string, role:string, language:string}} slot
@@ -132,7 +132,8 @@ function isHumanVoiceSlotBlocked({ courseCode, role, language } = {}) {
  */
 function isWelshEnglishKnownSlot({ courseCode, role, language } = {}) {
   if (!/^cym_/.test(String(courseCode || ''))) return false
-  if (role !== 'known') return false
+  // Listening bookends are English known-side narration too; no other role is widened.
+  if (require('./listening-bookend-roles.cjs').knownSlotForBookend(role) !== 'known') return false
   return ['eng', 'en'].includes(String(language || '').trim().toLowerCase().split(/[-_]/)[0])
 }
 

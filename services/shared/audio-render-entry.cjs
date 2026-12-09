@@ -19,9 +19,9 @@
  *                     the provider call a ticket; the guard then enforces the
  *                     50k-chars/day total cap, the repeat cap, provider trips
  *                     and Tom-signed exemptions (services/shared/tts-spend-guard.cjs).
- *   3. RENDER ONCE    one provider attempt (maxRetries 1). A refusal or a
- *                     failure is returned to the caller as it is; nothing here
- *                     re-rolls, and the guard never re-rolls a refusal either.
+ *   3. RENDER         one provider attempt (maxRetries 1). A measured Tom-006
+ *                     post-master tail failure gets ONE new guarded attempt
+ *                     (cs #214). Every provider/spend refusal is final.
  *   4. WRITE BACK     master, S3, the course_audio row, the clip_index entry.
  *
  * Every step that touches the outside world is a dep, so the chain is testable
@@ -39,6 +39,8 @@ const standIn = require('./aran-clone-standin.cjs')
 const pronunciation = require('./pronunciation-overrides.cjs')
 const { sameVoice } = require('./resolve-voice.cjs')
 const genderPrep = require('./render-gender-prep.cjs')
+const textCheck = require('./render-text-mismatch.cjs')
+const { LISTENING_BOOKEND_ROLES, isListeningBookend, knownSlotForBookend } = require('./listening-bookend-roles.cjs')
 
 const REQUIRED = ['courseCode', 'role', 'purpose', 'requestedBy']
 
@@ -46,18 +48,20 @@ const REQUIRED = ['courseCode', 'role', 'purpose', 'requestedBy']
  * SHARED AUDIO (job #464, Kai; Tom's Watson 2026-10-27: one route for audio, r-2026-09-29): the known-language narration
  * that is not a LEGO slot — the course WELCOME, and the guide lines (ENCOURAGEMENT, INSTRUCTION) every course of one known
  * language shares. They take the same chain as a target clip: library first, spend guard, one render, write back.
- *   - spoken in the course's PRESENTATION voice (the known-side narrator; the old welcome-service rule), resolved for that slot;
+ *   - welcome / encouragement / instruction speak in the course's PRESENTATION voice;
+ *   - listening bookends speak in the KNOWN voice, with required text and one course_audio row per (course, role).
+ *     An existing bookend is the answer; a new take must name replaceAudioId. The per-language recording guard applies;
  *   - welcome: one per course, a course_audio row role 'welcome' (what the player reads). Its text defaults to the course's
  *     welcome script (services/shared/welcome-script.cjs). A course that already has a welcome is answered with it — a new
  *     one is a re-record (replaceAudioId), never a second row;
  *   - encouragement / instruction: one per (words, known language) in shared_audio (what the player reads), never per course;
  *     the courseCode only names whose narrator speaks it.
  */
-const SHARED_ROLES = ['welcome', 'encouragement', 'instruction']
+const SHARED_ROLES = ['welcome', 'encouragement', 'instruction', ...LISTENING_BOOKEND_ROLES]
 const LANGUAGE_SHARED_ROLES = ['encouragement', 'instruction']
 const isSharedRole = (role) => SHARED_ROLES.includes(role)
-/** The course slot whose voice a role speaks in: a shared role borrows the presentation narrator's. */
-const voiceSlotFor = (role) => (isSharedRole(role) ? 'presentation' : role)
+/** Keep the bookend role for grants; resolveVoice maps it to known. Other shared roles borrow the presentation narrator. */
+const voiceSlotFor = (role) => isListeningBookend(role) ? role : (isSharedRole(role) ? 'presentation' : role)
 
 /** Trial renders may slow a read natively (job #751, Tom 2026-10-12): 0.7-1.0 of the voice's pace. */
 const TRIAL_SPEED_MIN = 0.7, TRIAL_SPEED_MAX = 1.0
@@ -116,6 +120,9 @@ function validate(input) {
     // RE-RECORD: replace this course_audio row's bytes in place (same id, next
     // audio_revision). The library is never asked to answer it.
     replaceAudioId: input.replaceAudioId ? String(input.replaceAudioId) : null,
+    // Render and measure first; accept this persisted candidate in a later request.
+    prepareReplacement: input.prepareReplacement === true,
+    acceptReplacement: input.acceptReplacement ? String(input.acceptReplacement) : null,
     // RE-RECORD ONLY (job #749): a deliberate second take of a row this same requester already re-recorded for this same
     // purpose within the day. Without it such a request is answered with the take already made (rerecord's idempotency).
     retake: input.retake === true,
@@ -149,6 +156,7 @@ function validate(input) {
   if (out.sequence != null && (out.role !== 'instruction' || !Number.isInteger(out.sequence) || out.sequence < 0)) throw new RenderRequestError('sequence is a non-negative integer, for an instruction only', 400, 'BAD_SEQUENCE')
   if (out.text == null && (out.trial || out.adoptS3Key || out.replaceAudioId)) throw new RenderRequestError('trial, adoptS3Key and replaceAudioId name the words — send text', 400, 'TEXT_REQUIRED')
   if (isSharedRole(out.role) && (out.trial || out.legoId)) throw new RenderRequestError(`a ${out.role} is no LEGO's and no trial's — legoId and trial do not apply`, 400, 'SHARED_ROLE_ALONE')
+  if (isListeningBookend(out.role) && out.podSentenceId) throw new RenderRequestError('a listening bookend uses the course known voice, not a pod speaker — podSentenceId does not apply', 400, 'SHARED_ROLE_ALONE')
   if (LANGUAGE_SHARED_ROLES.includes(out.role) && (out.replaceAudioId || out.adoptS3Key)) throw new RenderRequestError(`a ${out.role} lives in shared_audio — replaceAudioId and adoptS3Key file course_audio rows`, 400, 'SHARED_ROLE_ALONE')
   if (out.adoptS3Key) {
     // ONE-OFF EXCEPTION (r-2026-10-28 deu_at Tamara 732, services/shared/adopt-exception.cjs): a listed trial key, for its
@@ -186,6 +194,8 @@ function validate(input) {
   }
   if (out.job && !/#\d+/.test(out.job)) throw new RenderRequestError('job names the job the way the estate writes it, e.g. "#913"')
   if (out.padLeadIn && (!out.replaceAudioId || out.spokenText || out.retake)) throw new RenderRequestError('padLeadIn pads the take a clip already serves — name replaceAudioId, and no spokenText or retake', 400, 'PAD_LEAD_IN_ALONE')
+  if ((out.prepareReplacement || out.acceptReplacement) && (!out.replaceAudioId || out.padLeadIn || out.trial || out.retake || out.spokenText || out.adoptS3Key || (out.prepareReplacement && out.acceptReplacement))) throw new RenderRequestError('prepared replacement needs replaceAudioId alone; no alternate spoken text, trial, pad or retake', 400, 'BAD_PREPARED_REPLACEMENT')
+  if (out.acceptReplacement && !/^[a-f0-9]{64}$/.test(out.acceptReplacement)) throw new RenderRequestError('invalid replacement candidate id', 400, 'BAD_CANDIDATE')
   if (out.spokenText && !out.replaceAudioId) throw new RenderRequestError('spokenText only applies to a re-record — name replaceAudioId')
   if (out.spokenText && out.spokenText.length > 1000) throw new RenderRequestError('spokenText longer than 1,000 characters — this is one clip, not a script')
   return out
@@ -254,10 +264,37 @@ async function speakerFormOrRefuse(req, where, deps) {
 }
 
 async function renderClip(input, deps) {
+  return require('./render-candidate.cjs').serialise(input, () => renderClipWithTailRetry(input, deps));
+}
+
+async function renderClipWithTailRetry(input, deps) {
+  let charsSpent = 0, retried = false;
+  const counted = { ...deps, speak: async (...args) => {
+    const out = await deps.speak(...args); charsSpent += out.charsSpent || 0; return out;
+  } };
+  const out = await require('./audio-tail-energy.cjs').retryTailOnce(
+    () => renderClipOnce(input, counted), () => { retried = true; }
+  );
+  return retried ? { ...out, charsSpent, tailEnergyRetried: true } : out;
+}
+
+async function renderClipOnce(input, deps) {
   const req = validate(input)
   if (req.wovenIntro && (req.role !== 'presentation' || !['cym_nv2_for_eng', 'cym_sv2_for_eng'].includes(req.courseCode))) {
     throw new RenderRequestError('wovenIntro is only for Welsh v2 presentations', 400, 'WOVEN_SCOPE')
   }
+  // TEXT-MISMATCH WARNING (cs #484·AQ, shared/render-text-mismatch.cjs): read before anything runs, echoed on the answer
+  // (dry run and real), never a refusal — the chain below is untouched by it.
+  const textMismatch = await textCheck.textMismatchFor(req, input, deps)
+  let out
+  try { out = await renderClipChain(req, deps) } catch (e) {
+    if (textMismatch && e && typeof e === 'object') e.textMismatch = textMismatch   // a refusal still says what it noticed
+    throw e
+  }
+  return textMismatch && out && typeof out === 'object' ? { ...out, textMismatch } : out
+}
+
+async function renderClipChain(req, deps) {
   return chain.run(`render:${req.requestedBy}`, async () => {
     if (req.trial) return trialRender(req, deps)
     if (req.adoptS3Key) return adoptPaid(req, deps)
@@ -339,15 +376,22 @@ async function renderClip(input, deps) {
 }
 
 /**
- * A WELCOME, ENCOURAGEMENT or INSTRUCTION (job #464, see SHARED_ROLES). The same four steps as renderClip's main path:
+ * A WELCOME, ENCOURAGEMENT, INSTRUCTION or listening bookend (see SHARED_ROLES). The same four steps as renderClip's main path:
  * no intro splice, no drill cut, no LEGO. deps (beyond renderClip's):
  *   welcomeScript(courseCode) → string | null                  the course's welcome words, when the caller sent none
  *   courseWelcome(courseCode) → { audioId, s3Key, voiceId, durationMs } | null   the course's welcome, if it has one
+ *   courseBookend(courseCode, role) → { audioId, s3Key, voiceId, durationMs, text } | null   the course's listening bookend
  *   linkShared({ text, language, role }) → { audioId, s3Key, voiceId, durationMs } | null   the shared_audio row for these words
  *   storeShared({ ...ident, audioBuffer?, s3Key?, sequence }) → { audioId, s3Key, durationMs }   master + S3 (unless s3Key) + shared_audio row
  */
 async function renderShared(req, deps) {
   const echo = () => ({ purpose: req.purpose, requestedBy: req.requestedBy, role: req.role })
+  if (isListeningBookend(req.role)) {
+    if (!deps.courseBookend) throw new RenderRequestError('this service cannot look up course listening bookends', 501, 'NO_BOOKEND_LOOKUP')
+    const has = await deps.courseBookend(req.courseCode, req.role)
+    if (has) return { ok: true, source: 'library', existing: true, ...(req.dryRun ? { dryRun: true } : {}), charsSpent: 0, ...has, ...echo(),
+      note: `${req.courseCode} already has a ${req.role} (${has.audioId}) — a new one is a re-record: send replaceAudioId` }
+  }
   if (req.role === 'welcome') {
     if (!req.text) {
       req.text = deps.welcomeScript ? await deps.welcomeScript(req.courseCode) : null
@@ -362,12 +406,23 @@ async function renderShared(req, deps) {
   if (shared && (!deps.linkShared || !deps.storeShared)) throw new RenderRequestError(`this service cannot file a ${req.role}`, 501, 'NO_SHARED_STORE')
   const r = await deps.resolve({ ...req, role: voiceSlotFor(req.role) })
   const ident = { ...req, language: r.language, voiceId: r.voiceId }
-  const said = req.role === 'welcome' ? { text: req.text } : {}
+  const said = req.role === 'welcome' || isListeningBookend(req.role) ? { text: req.text } : {}
 
   // 1. library first: a guide line is one row per words and language whoever speaks it; a welcome is a clip like any other.
   const findLinked = () => (shared ? deps.linkShared(ident) : deps.link(ident))
   const linked = await findLinked()
   if (linked) return { ok: true, source: 'library', ...(req.dryRun ? { dryRun: true } : {}), charsSpent: 0, ...linked, ...echo(), ...said }
+
+  // Bookends take the same per-language stop as a known clip, with their own role for the existing approval authority.
+  // Keep the older shared roles' behaviour unchanged; no exemption is added to exists-in-language-guard.cjs.
+  if (isListeningBookend(req.role) && deps.clipsInLanguage && existsInLanguage.guardsSlot(req.role)) {
+    const found = await deps.clipsInLanguage({ language: r.language, text: req.text, courseCode: req.courseCode })
+    const refusal = existsInLanguage.existsInLanguageRefusal(found, { voiceId: r.voiceId, courseCode: req.courseCode, role: req.role, language: r.language, text: req.text })
+    if (refusal) {
+      const grant = deps.rerecordGranted ? await deps.rerecordGranted({ courseCode: req.courseCode, role: req.role, approval: req.approval, podLine: false }) : null
+      if (!grant) throw Object.assign(new RenderRequestError(refusal.message, refusal.status, refusal.code), { existing: refusal.existing })
+    }
+  }
 
   // 2 + 3. the door → guard → one provider attempt. slotRole is the shared role itself: the voicing policy governs slots only.
   const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: req.voiceBound, slotRole: req.role, job: req.job, approval: req.approval } }
@@ -495,7 +550,15 @@ async function rerecord(req, deps) {
   if (row.course_code !== req.courseCode) throw new RenderRequestError(`${req.replaceAudioId} belongs to ${row.course_code}, not ${req.courseCode}`, 409, 'WRONG_COURSE')
   if (row.origin === 'human') throw new RenderRequestError(`${req.replaceAudioId} is a human recording — never re-rendered over`, 409, 'HUMAN_CLIP')
   if (req.role !== row.role) throw new RenderRequestError(`${req.replaceAudioId} is a ${row.role} clip, request said ${req.role}`, 409, 'WRONG_ROLE')
-  if (req.voiceId && req.voiceId !== row.voice_id) throw new RenderRequestError(`a re-record keeps the clip's own voice (${row.voice_id}); voiceId ${req.voiceId} differs`, 409, 'VOICE_MISMATCH')
+  if (req.acceptReplacement) return deps.acceptReplacement(req, row)
+  if (req.prepareReplacement) {
+    if (!require('./audio-tail-energy.cjs').isTom006(row.voice_id)) throw new RenderRequestError('prepared end-energy replacements are calibrated for Tom-006 only', 400, 'UNCALIBRATED_VOICE')
+    const prepared = await deps.preparedReplacement(req, row)
+    if (prepared) return { ok: true, charsSpent: 0, ...(req.dryRun ? { dryRun: true, wouldSpendChars: 0 } : {}), ...prepared }
+  }
+  const voiceSwap = req.voiceId && !require('./resolve-voice.cjs').sameVoice(req.voiceId, row.voice_id)
+  const voiceGrant = voiceSwap && await require('./slot-voice-exceptions.cjs').namedVoiceGrant({ courseCode: req.courseCode, role: req.role, voiceId: req.voiceId })
+  if (voiceSwap && !voiceGrant) throw new RenderRequestError(`a re-record keeps the clip's own voice (${row.voice_id}); voiceId ${req.voiceId} differs`, 409, 'VOICE_MISMATCH')
   // PAD, DO NOT RE-RECORD (cs #220·AO): the take is kept; only its lead-in changes. Before gender prep, the door and the
   // provider — none of them is asked, because no words are spoken.
   if (req.padLeadIn) {
@@ -515,6 +578,7 @@ async function rerecord(req, deps) {
   // re-records) leaves a clip_spoken_text verdict, so no reuse path ever answers the stored text with it. A pronunciation
   // override's respelling is the SAME words and leaves none (shared/clip-spoken-words.cjs spokenVerdictFor).
   const spokenVerdict = spokenWords.spokenVerdictFor({ text: req.text, explicitSpoken: req.spokenText, overrideSpoken })
+  if (req.prepareReplacement && spokenVerdict) throw new RenderRequestError('prepared replacements keep the stored spoken words', 400, 'CANDIDATE_SPOKEN_MISMATCH')
   const said = req.spokenText || overrideSpoken || req.text
   if (said !== req.text && !req.spokenText) req.spokenText = said
   // A RE-RECORD IS IDEMPOTENT (job #749). The door below is told to EXCLUDE the row's current clip (`replacing`), so a
@@ -525,7 +589,7 @@ async function rerecord(req, deps) {
   // made for this purpose within the day, answer with it and render nothing. A deliberate new take says retake: true.
   if (!req.retake && deps.lastRerecord) {
     const last = await deps.lastRerecord(row.id)
-    if (sameRerecordAsk(last, row, req)) {
+    if (!voiceSwap && sameRerecordAsk(last, row, req)) {
       return { ok: true, source: 'already-rerecorded', charsSpent: 0, ...(req.dryRun ? { dryRun: true, wouldSpendChars: 0 } : {}),
         audioId: row.id, s3Key: row.s3_key, revision: last.revision, rerecordedAt: last.created_at,
         purpose: req.purpose, requestedBy: req.requestedBy, replaceAudioId: row.id, spoken: said }
@@ -533,7 +597,7 @@ async function rerecord(req, deps) {
   }
   let r
   try {
-    r = await deps.resolve({ ...req, role: voiceSlotFor(req.role), language: row.language, voiceId: row.voice_id })
+    r = await deps.resolve({ ...req, role: voiceSlotFor(req.role), language: row.language, voiceId: voiceGrant ? req.voiceId : row.voice_id })
   } catch (e) {
     if (!e || e.code !== 'VOICE_POLICY') throw e
     r = await approvedCastMove(req, row, deps, e)   // throws `e` itself unless every condition below holds
@@ -543,7 +607,8 @@ async function rerecord(req, deps) {
   // recorded as the cast voice, and later passes never treat it as the old one.
   // voiceBound + replacing: the door can only answer with a same-voice clip other than the one being replaced.
   // forceRerecord: this IS a re-record whatever words are spoken (spokenText) — one named clip is an INDIVIDUAL re-record, always allowed (Tom 2026-10-16); the permission gate is for batch runs.
-  const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: true, replacing: [row.id, row.s3_key], forceRerecord: true, individual: true, job: req.job, podLine: !!req.podSentenceId } }
+  const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: true, replacing: [row.id, row.s3_key], forceRerecord: true, individual: !voiceGrant, namedVoiceSwap: !!voiceGrant, slotRole: req.role, job: req.job, podLine: !!req.podSentenceId } }
+  if (req.prepareReplacement) cfg.door.skipLibrary = true
   // podLine (job #776): a re-record of a POD line is voiced by the pod's cast for its speaker (deps.resolve checked it against the
   // line, podSentenceId), exactly as a fresh pod render is (podLine above) — never by the course-slot english-known rule. Without
   // it, Charlotte's female pod lines could not be re-recorded at all (Tom 2026-11-08 10:16Z: pods are Tom-006 and Charlotte).
@@ -554,7 +619,7 @@ async function rerecord(req, deps) {
   if (req.dryRun) return { ok: true, source: out.existingClip ? 'library' : 'would-render', dryRun: true, wouldSpendChars: out.wouldSpendChars || 0, charsSpent: 0, ...echo }
   const swapped = out.existingClip
     ? await deps.replace({ ...ident, replaceAudioId: row.id, spokenVerdict, s3Key: out.existingClip.s3_key, wordBoundaries: out.wordBoundaries || null, wordTimings: out.wordTimings || null })   // the row now points at the library clip's bytes, so it takes that clip's timings with it
-    : await deps.replace({ ...ident, replaceAudioId: row.id, spokenVerdict, audioBuffer: out.audioBuffer, wordBoundaries: out.wordBoundaries, wordTimings: out.wordTimings || null })
+    : await deps.replace({ ...ident, replaceAudioId: row.id, expectedS3Key: row.s3_key, spokenVerdict, audioBuffer: out.audioBuffer, wordBoundaries: out.wordBoundaries, wordTimings: out.wordTimings || null })
   return { ok: true, source: out.existingClip ? 'library' : 'rendered', charsSpent: out.charsSpent, ...swapped, ...echo }
 }
 

@@ -830,6 +830,16 @@ USE:
     const limit = parseInt(req.query.limit) || 668;
     const offset = parseInt(req.query.offset) || 0;
 
+    // ?course=X: the canonical text THIS course reads — its assigned list when it has one
+    // (canonical_list_assignments), else canonical_seeds. Same row shape either way.
+    if (req.query.course) {
+      const { data, error, listId } = await fetchCanonicalSeeds(ctx.supabase, String(req.query.course));
+      if (error) return res.status(500).json({ error: error.message });
+      const rows = (data || []).slice(offset, offset + limit);
+      return res.json({ source: listId ? 'canonical_list_seeds' : 'canonical_seeds', list_id: listId,
+        total: (data || []).length, count: rows.length, offset, seeds: rows });
+    }
+
     const { data: seeds, error } = await ctx.supabase
       .from('canonical_seeds')
       .select('seed_number, seed_id, source_text')
@@ -1251,6 +1261,55 @@ USE:
       });
     } catch (err) {
       console.error('[QA] Error getting phrases:', err);
+      res.status(500).json({ error: err.message });
+    }
+  });
+
+  // ===========================================================================
+  // GET /course/:courseCode/fingerprint — content fingerprint (chain link 2's "byte-identical" check)
+  //   ?seed_min=&seed_max=  → { total, seeds: { [n]: sha }, counts }
+  // One sha per seed over the CONTENT columns of its seed, LEGO and phrase rows, in key order. Bookkeeping
+  // columns (ids of edit events, timestamps, versions, statuses) are left out on purpose: a rebuild that writes
+  // the same course must fingerprint the same, and those change on every write by design.
+  // ===========================================================================
+  router.get('/course/:courseCode/fingerprint', async (req, res) => {
+    try {
+      const { canonical, sha } = require('../../shared/stage-cache.cjs');
+      const { courseCode } = req.params;
+      const seedMin = parseInt(req.query.seed_min) || null;
+      const seedMax = parseInt(req.query.seed_max) || null;
+      const readAll = async (table, cols, order) => {
+        const out = [];
+        for (let from = 0; ; from += 1000) {
+          let q = ctx.supabase.from(table).select(cols).eq('course_code', courseCode);
+          if (seedMin) q = q.gte('seed_number', seedMin);
+          if (seedMax) q = q.lte('seed_number', seedMax);
+          for (const o of order) q = q.order(o, { ascending: true });
+          const { data, error } = await q.range(from, from + 999);
+          if (error) throw error;
+          out.push(...data);
+          if (data.length < 1000) return out;
+        }
+      };
+      const [seeds, legos, phrases] = await Promise.all([
+        readAll('course_seeds', 'seed_number, known_text, target_text', ['seed_number']),
+        readAll('course_legos', 'seed_number, lego_index, type, is_new, known_text, target_text, components', ['seed_number', 'lego_index']),
+        readAll('course_practice_phrases', 'id, seed_number, lego_index, position, phrase_role, known_text, target_text, connected_lego_ids, lego_position', ['seed_number', 'lego_index', 'position']),
+      ]);
+      const per = new Map();
+      const bucket = (n) => { if (!per.has(n)) per.set(n, { seed: null, legos: [], phrases: [] }); return per.get(n); };
+      for (const s of seeds) bucket(s.seed_number).seed = s;
+      for (const l of legos) bucket(l.seed_number).legos.push(l);
+      for (const p of phrases) bucket(p.seed_number).phrases.push(p);
+      const seedShas = {};
+      for (const n of [...per.keys()].sort((a, b) => a - b)) seedShas[n] = sha(canonical(per.get(n)));
+      res.json({
+        course_code: courseCode,
+        total: sha(canonical(seedShas)),
+        counts: { seeds: seeds.length, legos: legos.length, phrases: phrases.length },
+        seeds: seedShas,
+      });
+    } catch (err) {
       res.status(500).json({ error: err.message });
     }
   });

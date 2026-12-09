@@ -836,6 +836,7 @@ async function loadConfig() {
       }
     }
     config.value = voiceConfig || {}
+    loadedVoiceIds = voiceIdsOf(config.value)
     await loadResolution()
     emit('config-loaded', config.value)
   } catch (err) {
@@ -846,11 +847,23 @@ async function loadConfig() {
   }
 }
 
+// cs #828·AS: the save route is fill-only; a recast made here is a deliberate
+// change, so name exactly the roles the editor changed since load.
+let loadedVoiceIds = {}
+function voiceIdsOf(cfg) {
+  const out = {}
+  for (const r of ['known', 'target1', 'target2', 'presentation']) out[r] = cfg?.voices?.[r]?.voiceId || ''
+  return out
+}
+
 async function saveConfig() {
   saveStatus.value = { type: 'saving', message: 'Saving...' }
 
   try {
-    const response = await fetch(`${props.apiBaseUrl}/api/courses/${props.courseCode}/voice-config`, {
+    const now = voiceIdsOf(config.value)
+    const changed = Object.keys(now).filter(r => now[r] !== loadedVoiceIds[r])
+    const qs = changed.length ? `?overwrite=${changed.join(',')}` : ''
+    const response = await fetch(`${props.apiBaseUrl}/api/courses/${props.courseCode}/voice-config${qs}`, {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',
@@ -867,6 +880,7 @@ async function saveConfig() {
 
     const data = await response.json()
     config.value = data.config
+    loadedVoiceIds = voiceIdsOf(config.value)
     await loadResolution()
     emit('config-saved', config.value)
 

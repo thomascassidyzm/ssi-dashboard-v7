@@ -229,6 +229,7 @@ module.exports = function createRecordistRouter({
   takeQuality = null,
 }) {
   const router = express.Router()
+  router.use('/enhancement', require('./human-enhancement-router.cjs')({ getDb, requireAdminOrAgent, handleRecordingUpload, s3 }))
   const takeQualityDrift = takeQuality || sharedTakeQualityDrift({ s3, logger })
   const uploadSetting = boothUpload || boothUploadConcurrency.createConcurrencySetting()
   const lineLock = takeLineLock || boothUploadConcurrency.createKeyedLock({
@@ -836,7 +837,24 @@ module.exports = function createRecordistRouter({
       const { recordist, setupRow } = cached.value
       noteBoothVoice(recordist.voiceId)
       // AN ACTOR WITH A CONTROLLED QUEUE (job #247) is shown only its steps' lines.
-      const queue = boothActorQueue.scopeQueue(recordist.voiceId, cached.value.queue)
+      const scopedQueue = boothActorQueue.scopeQueue(recordist.voiceId, cached.value.queue)
+      // A TAKE SAVED SINCE THE SERVED BUILD COUNTS ON THE HOME SCREEN TOO (cs #312, Aran 2026-12-07:
+      // "whenever I go back to home ... 'record these first' ... always has a new number of 'lines
+      // left' - however many I did in the previous round"). The batch and re-record reads already
+      // served such lines as recorded (cs #988), but this summary drew the stale build as it was:
+      // his 6 pinned North takes at 10:39:21-10:39:57 were saved, the page's uploading credit went
+      // with the upload, and the stale summary (fresh only at 10:41:41) showed all 6 as left again.
+      const takenHome = takenSinceBuild(cached, req.params.voiceId)
+      let newlyTaken = 0
+      const queue = !takenHome.size ? scopedQueue : {
+        ...scopedQueue,
+        lines: (scopedQueue.lines || []).map((l) => {
+          if (!takenHome.has(l.id) || l.recorded) return l
+          newlyTaken++
+          return { ...l, recorded: true }
+        }),
+      }
+      if (newlyTaken) queue.recorded = (scopedQueue.recorded || 0) + newlyTaken
       // The home screen is where he now ARRIVES, so the arrival is counted here
       // too, exactly as the full-queue and batch reads count it (#365 found it
       // skipped). Unscoped, so nothing is refused: the queue is his own courses.
@@ -3280,14 +3298,39 @@ module.exports = function createRecordistRouter({
         .order('created_at', { ascending: false })
         .limit(limit)
       if (error) throw new Error(`latest takes read failed: ${error.message}`)
-      const takes = await Promise.all((data || []).map(async (r) => ({
-        audioId: r.id,
-        courseCode: r.course_code,
-        role: r.role,
-        text: r.text,
-        recordedAt: r.created_at,
-        url: r.s3_key ? await s3.getAudioSignedUrl(r.id, 3600, { s3Key: r.s3_key }) : null,
-      })))
+      // RAW BESIDE PROCESSED (cs #171·AP): judging a voice's post-processing needs the untouched phone
+      // take next to what the chain made of it, and whether Resemble Enhance was kept on that take.
+      // Both come from the take's own provenance row; a take without one simply has no raw to offer,
+      // and a failed provenance read never costs the list its processed clips.
+      const uuidOf = (key) => /^mastered\/([0-9a-f-]{36})\.mp3$/i.exec(key || '')?.[1] || null
+      const provByUuid = new Map()
+      const uuids = [...new Set((data || []).map((r) => uuidOf(r.s3_key)).filter(Boolean))]
+      if (uuids.length) {
+        try {
+          const { data: provs, error: provError } = await db().from('recording_provenance')
+            .select('audio_uuid, quality_notes').in('audio_uuid', uuids)
+          if (provError) throw new Error(provError.message)
+          for (const p of provs || []) {
+            let ctx = p.quality_notes
+            try { if (typeof ctx === 'string') ctx = JSON.parse(ctx) } catch { ctx = null }
+            if (ctx && typeof ctx === 'object') provByUuid.set(String(p.audio_uuid).toLowerCase(), ctx)
+          }
+        } catch (e) { logger.warn(`[Recordist] latest-takes: provenance read failed (${e.message})`) }
+      }
+      const takes = await Promise.all((data || []).map(async (r) => {
+        const ctx = provByUuid.get(String(uuidOf(r.s3_key) || '').toLowerCase()) || null
+        const rawKey = /^raw\/[a-zA-Z0-9-]+\.[a-z0-9]+$/.test(ctx?.raw_s3_key || '') ? ctx.raw_s3_key : null
+        return {
+          audioId: r.id,
+          courseCode: r.course_code,
+          role: r.role,
+          text: r.text,
+          recordedAt: r.created_at,
+          url: r.s3_key ? await s3.getAudioSignedUrl(r.id, 3600, { s3Key: r.s3_key }) : null,
+          rawUrl: rawKey ? await s3.getAudioSignedUrl(null, 3600, { s3Key: rawKey }) : null,
+          enhance: ctx?.enhance ? { applied: ctx.enhance.applied === true, reason: ctx.enhance.reason || ctx.enhance.error || null } : null,
+        }
+      }))
       res.json({ voiceId: recordist.voiceId, takes })
     } catch (err) {
       logger.error(`[Recordist] latest-takes: ${err.message}`)

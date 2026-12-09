@@ -1,0 +1,679 @@
+{
+  "known_lang": "tam",
+  "known_name": "Tamil",
+  "habits": [
+    {
+      "id": "not_knowing",
+      "level": 0,
+      "l1_forms": [
+        "தெரியாது",
+        "எனக்குத் தெரியல",
+        "தெரியலையே"
+      ],
+      "job": "Says flatly that you don't know something; the -ஏ ending adds a regretful tone.",
+      "frequency": 5,
+      "transfer_risk": "They use the bare 'don't know' everywhere. Without the 'I' subject it sounds blunt or dismissive, and the regretful softening gets lost."
+    },
+    {
+      "id": "not_understanding",
+      "level": 0,
+      "l1_forms": [
+        "புரியல",
+        "புரியலை",
+        "என்ன?",
+        "ஆங்?"
+      ],
+      "job": "Shows that the last thing said did not get through.",
+      "frequency": 5,
+      "transfer_risk": "A bare 'What?' or 'Hah?' is fine in Tamil but can sound rude in English or French."
+    },
+    {
+      "id": "ask_repeat",
+      "level": 0,
+      "l1_forms": [
+        "திரும்ப சொல்லுங்க",
+        "இன்னொரு தடவை சொல்லுங்க",
+        "என்ன சொன்னீங்க?"
+      ],
+      "job": "Asks the speaker to say it again.",
+      "frequency": 4,
+      "transfer_risk": "They translate the imperative + -ங்க directly ('Tell again'). This drops the expected 'could you' or 'please' framing and the right word for 'again'."
+    },
+    {
+      "id": "ask_slow",
+      "level": 0,
+      "l1_forms": [
+        "மெதுவா சொல்லுங்க",
+        "கொஞ்சம் மெதுவா",
+        "மெதுவா பேசுங்க"
+      ],
+      "job": "Asks the speaker to slow down.",
+      "frequency": 3,
+      "transfer_risk": "They use 'slowly' (மெதுவா) for both 'slowly' and 'quietly', so they may ask people to speak quietly by mistake."
+    },
+    {
+      "id": "saying_learning",
+      "level": 0,
+      "l1_forms": [
+        "நான் இப்போதான் கத்துக்கிட்டு இருக்கேன்",
+        "கொஞ்சம் கொஞ்சம் தெரியும்",
+        "கொஞ்சம்தான் தெரியும்"
+      ],
+      "job": "Explains limited ability and asks for patience.",
+      "frequency": 3,
+      "transfer_risk": "They put the verb last, giving 'I now-only learning am'. The reduplicated 'a little a little' comes out literally."
+    },
+    {
+      "id": "checking_understood",
+      "level": 0,
+      "l1_forms": [
+        "புரிஞ்சுதா?",
+        "சரியா?",
+        "சரிதானே?",
+        "கரெக்டா?"
+      ],
+      "job": "Checks that the listener understood or that the speaker said it right.",
+      "frequency": 4,
+      "transfer_risk": "They add a one-word 'Correct?' or 'Right?' to every sentence. The target language may need a full question or a different tag."
+    },
+    {
+      "id": "word_search_filler",
+      "level": 0,
+      "l1_forms": [
+        "அது வந்து",
+        "அதாவது",
+        "என்னன்னா",
+        "அது... என்ன சொல்லுவாங்க?"
+      ],
+      "job": "Holds the floor while searching for a word.",
+      "frequency": 5,
+      "transfer_risk": "The filler 'அது வந்து' comes out literally as 'that came'. Long pauses filled with Tamil fillers confuse listeners."
+    },
+    {
+      "id": "backchannel_listening",
+      "level": 0,
+      "l1_forms": [
+        "ம்ம்",
+        "ஆமா",
+        "ம்",
+        "சரி சரி"
+      ],
+      "job": "Signals 'I'm following, go on' while the other person speaks.",
+      "frequency": 5,
+      "transfer_risk": "Repeated 'சரி சரி' can sound like impatience or agreement in other languages. The head wobble is misread."
+    },
+    {
+      "id": "polite_ngal",
+      "level": 0,
+      "l1_forms": [
+        "-ங்க",
+        "நீங்க",
+        "சொல்லுங்க",
+        "வாங்க"
+      ],
+      "job": "Carries respect and softening through the verb ending instead of separate words.",
+      "frequency": 5,
+      "transfer_risk": "Politeness lives in a suffix, so they leave out 'please', 'could you' and the formal pronoun, and sound curt."
+    },
+    {
+      "id": "ask_meaning",
+      "level": 0,
+      "l1_forms": [
+        "இதுக்கு என்ன அர்த்தம்?",
+        "அப்படின்னா என்ன?",
+        "இதை எப்படி சொல்லுவீங்க?"
+      ],
+      "job": "Asks what a word means or how to say something.",
+      "frequency": 4,
+      "transfer_risk": "They copy 'அப்படின்னா' as 'that-means what?' and put the word order last."
+    },
+    {
+      "id": "venum_want_need",
+      "level": 1,
+      "l1_forms": [
+        "வேணும்",
+        "வேண்டும்",
+        "எனக்கு ... வேணும்",
+        "வேண்டாம்"
+      ],
+      "job": "Express wanting/needing something with a dative experiencer: 'to-me X is-needed'.",
+      "frequency": 5,
+      "transfer_risk": "Learners say 'To me water needed' or drop 'I want', and use one form for both want and need, missing that English and other target languages separate them."
+    },
+    {
+      "id": "enga_where_question",
+      "level": 1,
+      "l1_forms": [
+        "எங்கே",
+        "எங்க",
+        "... எங்க இருக்கு?"
+      ],
+      "job": "Ask where something is with the question word placed before a final 'is-there' verb.",
+      "frequency": 5,
+      "transfer_risk": "Learners produce 'Toilet where is?' with verb-final order and no inversion, and may leave out the copula entirely."
+    },
+    {
+      "id": "evvalavu_cost",
+      "level": 1,
+      "l1_forms": [
+        "எவ்வளவு",
+        "எவ்ளோ",
+        "என்ன விலை?",
+        "இது எவ்ளோ?"
+      ],
+      "job": "Ask price or quantity with one all-purpose 'how much' word, often with no verb.",
+      "frequency": 5,
+      "transfer_risk": "Learners say 'This how much?' with no verb and blur how much and how many, because Tamil uses the same word for both."
+    },
+    {
+      "id": "aa_yes_no_suffix",
+      "level": 1,
+      "l1_forms": [
+        "-ஆ",
+        "இருக்கா?",
+        "வருமா?",
+        "சரியா?"
+      ],
+      "job": "Turn any statement into a yes/no question by adding the suffix -ā.",
+      "frequency": 5,
+      "transfer_risk": "Learners rely on rising intonation or a tag and skip do-support and inversion, as in 'You coming?' or 'Water is there?'."
+    },
+    {
+      "id": "laamaa_permission",
+      "level": 1,
+      "l1_forms": [
+        "-லாமா?",
+        "போகலாமா?",
+        "உட்காரலாமா?",
+        "பண்ணலாமா?"
+      ],
+      "job": "Ask 'can I / may we' through a verb suffix, with no pronoun and no modal verb.",
+      "frequency": 4,
+      "transfer_risk": "Learners drop the subject ('Can sit?') or confuse 'can' (permission) with 'let's', since -லாம் covers both."
+    },
+    {
+      "id": "enna_what_happening",
+      "level": 1,
+      "l1_forms": [
+        "என்ன ஆச்சு?",
+        "என்ன நடக்குது?",
+        "என்ன?",
+        "என்னது?"
+      ],
+      "job": "Ask what's going on or what happened with 'what' plus 'became'.",
+      "frequency": 4,
+      "transfer_risk": "Learners translate literally as 'What became?' or 'What happen?', and get tense and aspect wrong."
+    },
+    {
+      "id": "irukku_illa_existence",
+      "level": 1,
+      "l1_forms": [
+        "இருக்கு",
+        "இருக்கா?",
+        "இல்லை",
+        "இல்ல"
+      ],
+      "job": "Express availability or possession with a bare existential: 'X is-there / isn't-there'.",
+      "frequency": 5,
+      "transfer_risk": "Learners say 'Tea is there?' or 'Change not there' instead of 'Do you have…?', and use 'no' for 'there isn't'."
+    },
+    {
+      "id": "konjam_softener",
+      "level": 1,
+      "l1_forms": [
+        "கொஞ்சம்",
+        "கொஞ்சம் ... குடுங்க",
+        "ப்ளீஸ்"
+      ],
+      "job": "Soften requests with 'a little', which works as a politeness marker.",
+      "frequency": 5,
+      "transfer_risk": "Learners say 'Give little water' and leave out please and could you, so they sound blunt or odd in the target language."
+    },
+    {
+      "id": "ungal_imperative_polite",
+      "level": 1,
+      "l1_forms": [
+        "குடுங்க",
+        "சொல்லுங்க",
+        "வாங்க",
+        "-ங்க"
+      ],
+      "job": "Make requests polite with the respectful imperative suffix -ங்க instead of a question form.",
+      "frequency": 5,
+      "transfer_risk": "Learners use bare imperatives ('Give me bill') thinking they are polite, because the politeness lived in a suffix the target language doesn't have."
+    },
+    {
+      "id": "anna_akka_address",
+      "level": 1,
+      "l1_forms": [
+        "அண்ணா",
+        "அக்கா",
+        "சார்",
+        "மேடம்",
+        "தம்பி"
+      ],
+      "job": "Get attention and set rapport by calling strangers kin terms or sir/madam.",
+      "frequency": 4,
+      "transfer_risk": "Learners overuse 'sir/madam' or say 'brother' to strangers, and lack neutral openers like 'Excuse me'."
+    },
+    {
+      "id": "enakku_dative_state",
+      "level": 1,
+      "l1_forms": [
+        "எனக்கு பசிக்குது",
+        "எனக்கு தெரியாது",
+        "எனக்கு புரியல"
+      ],
+      "job": "Express bodily and mental states (hungry, don't know, don't understand) with a dative subject.",
+      "frequency": 4,
+      "transfer_risk": "Learners produce 'To me hungry' or 'For me not understanding' instead of a nominative subject plus the verb."
+    },
+    {
+      "id": "theriyuma_do_you_know",
+      "level": 1,
+      "l1_forms": [
+        "தெரியுமா?",
+        "... எங்க இருக்குன்னு தெரியுமா?"
+      ],
+      "job": "Ask a stranger politely by embedding the question under 'do you know?' with the quotative -ன்னு.",
+      "frequency": 3,
+      "transfer_risk": "Learners keep direct question order inside the embedded clause ('Do you know where is the station?') and try to translate the quotative marker."
+    },
+    {
+      "id": "backchannel_aamaa",
+      "level": 2,
+      "l1_forms": [
+        "ஆமா",
+        "ஆமாம்",
+        "ம்ம்",
+        "ம்",
+        "ஆ"
+      ],
+      "job": "Signal continuous agreement and attention while others speak",
+      "frequency": 5,
+      "transfer_risk": "A constant 'yes, yes' or 'mm' in English or French can sound like impatience, or like agreeing to something they don't accept; the learner also misses lighter listener tokens such as 'right', 'yeah' and 'I see'"
+    },
+    {
+      "id": "reaction_appadiyaa",
+      "level": 2,
+      "l1_forms": [
+        "அப்படியா?",
+        "ஓ அப்படியா!",
+        "நிஜமாவா?",
+        "அய்யோ",
+        "அடடா"
+      ],
+      "job": "React with surprise, interest or sympathy to what someone just said",
+      "frequency": 5,
+      "transfer_risk": "Translating 'appadiyaa' literally gives 'Is it like that?' or 'Is it?', which sounds odd; 'aiyo' and 'adadaa' have no single equivalent, so the learner either drops the reaction or keeps the Tamil interjection"
+    },
+    {
+      "id": "tag_illa_la",
+      "level": 2,
+      "l1_forms": [
+        "இல்ல?",
+        "இல்லையா?",
+        "-ல?",
+        "அப்படித்தானே?",
+        "-தானே"
+      ],
+      "job": "Tag a remark so the listener confirms it and joins in",
+      "frequency": 5,
+      "transfer_risk": "The learner uses one invariant tag such as 'no?' or 'isn't it?' for every sentence instead of the matching tag ('don't you?', 'wasn't he?'), and Tamil-style yes/no answers to negative tags reverse the meaning"
+    },
+    {
+      "id": "emphatic_ae_thaan",
+      "level": 2,
+      "l1_forms": [
+        "-ஏ",
+        "-தான்",
+        "அதான்",
+        "அதே தான்"
+      ],
+      "job": "Agree strongly or mark exactly the point that matters",
+      "frequency": 5,
+      "transfer_risk": "Emphasis carried by a suffix has no word-level equivalent, so the learner over-stresses words or uses 'only' ('that only I said'), which sounds non-native"
+    },
+    {
+      "id": "naanum_too",
+      "level": 2,
+      "l1_forms": [
+        "நானும்",
+        "எனக்கும்",
+        "-உம்",
+        "நானும் அதான் சொல்றேன்"
+      ],
+      "job": "Align with the speaker: me too, I also, that's what I'm saying",
+      "frequency": 4,
+      "transfer_risk": "The single clitic '-um' covers both 'too' and 'neither', so the learner says 'me too' after a negative ('I don't like it' → 'me too') instead of 'me neither'"
+    },
+    {
+      "id": "sari_okay",
+      "level": 2,
+      "l1_forms": [
+        "சரி",
+        "சரி சரி",
+        "ஓகே",
+        "சரிதான்"
+      ],
+      "job": "Accept a point, close a topic, or show you're going along with it",
+      "frequency": 5,
+      "transfer_risk": "'Sari' means both 'OK, noted' and 'you're right'; in another language one 'OK' can't do both jobs, so the learner seems to agree when they only meant acknowledgment"
+    },
+    {
+      "id": "soft_disagree_athu_sari_aanaa",
+      "level": 2,
+      "l1_forms": [
+        "அது சரி, ஆனா…",
+        "சரிதான், இருந்தாலும்…",
+        "அப்படி இல்ல…"
+      ],
+      "job": "Partly agree, then add a contrasting thought politely",
+      "frequency": 4,
+      "transfer_risk": "The 'that's right, but…' frame turns into a flat 'but' or a blunt 'no, it is not like that', which sounds more confrontational than the Tamil"
+    },
+    {
+      "id": "invite_neenga_enna",
+      "level": 2,
+      "l1_forms": [
+        "நீங்க என்ன சொல்றீங்க?",
+        "நீ என்ன நினைக்கிற?",
+        "உங்களுக்கு எப்படி?",
+        "என்ன?"
+      ],
+      "job": "Pass the turn and invite someone else's opinion",
+      "frequency": 4,
+      "transfer_risk": "A literal 'What are you saying?' sounds like a challenge rather than an invitation; the learner also has to choose politeness through phrasing because there is no 'neenga/nee' pronoun split to rely on"
+    },
+    {
+      "id": "attention_paarunga",
+      "level": 2,
+      "l1_forms": [
+        "பாருங்க",
+        "பாரு",
+        "கேளுங்க",
+        "தெரியுமா?"
+      ],
+      "job": "Get the group's attention before adding a thought",
+      "frequency": 4,
+      "transfer_risk": "'See…' or 'Listen…' at the start of every contribution can sound bossy or lecturing in English; lighter openers such as 'you know' and 'actually' are missed"
+    },
+    {
+      "id": "quotative_nu_reporting",
+      "level": 2,
+      "l1_forms": [
+        "-னு",
+        "-ன்னு சொன்னான்",
+        "அப்படின்னு",
+        "என்ன-னா"
+      ],
+      "job": "Add to a conversation by relaying what someone said or thought",
+      "frequency": 4,
+      "transfer_risk": "Reported speech built Tamil-style ('he came I will, said') gives word-order and tense mistakes; the learner overuses 'like that' as a quote marker"
+    },
+    {
+      "id": "vocative_address",
+      "level": 2,
+      "l1_forms": [
+        "டா",
+        "டி",
+        "-ங்க",
+        "அண்ணா",
+        "அக்கா",
+        "மச்சான்"
+      ],
+      "job": "Tag a remark to a specific person and set closeness or respect",
+      "frequency": 5,
+      "transfer_risk": "Kinship and vocative tags have no equivalent, so the learner may say 'brother' or 'sister' to strangers or attach names in places that sound too familiar or too formal"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "எனக்குத் தெரியாது",
+      "en": "I don't know"
+    },
+    {
+      "level": 0,
+      "l1": "புரியல",
+      "en": "I don't understand"
+    },
+    {
+      "level": 0,
+      "l1": "திரும்ப சொல்லுங்க",
+      "en": "Say it again, please"
+    },
+    {
+      "level": 0,
+      "l1": "கொஞ்சம் மெதுவா சொல்லுங்க",
+      "en": "Say it a bit more slowly, please"
+    },
+    {
+      "level": 0,
+      "l1": "நான் கத்துக்கிட்டு இருக்கேன்",
+      "en": "I'm learning"
+    },
+    {
+      "level": 0,
+      "l1": "கொஞ்சம் கொஞ்சம் தெரியும்",
+      "en": "I know a little"
+    },
+    {
+      "level": 0,
+      "l1": "இதுக்கு என்ன அர்த்தம்?",
+      "en": "What does this mean?"
+    },
+    {
+      "level": 0,
+      "l1": "இதை எப்படி சொல்லுவீங்க?",
+      "en": "How do you say this?"
+    },
+    {
+      "level": 0,
+      "l1": "புரிஞ்சுதா?",
+      "en": "Did you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "சரியா சொன்னேனா?",
+      "en": "Did I say it right?"
+    },
+    {
+      "level": 0,
+      "l1": "ஒரு நிமிஷம்",
+      "en": "One moment"
+    },
+    {
+      "level": 1,
+      "l1": "எனக்கு தண்ணி வேணும்",
+      "en": "I want water"
+    },
+    {
+      "level": 1,
+      "l1": "எனக்கு வேண்டாம்",
+      "en": "I don't want it"
+    },
+    {
+      "level": 1,
+      "l1": "டாய்லெட் எங்க இருக்கு?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "இது எவ்வளவு?",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "நான் உட்காரலாமா?",
+      "en": "Can I sit down?"
+    },
+    {
+      "level": 1,
+      "l1": "என்ன ஆச்சு?",
+      "en": "What happened?"
+    },
+    {
+      "level": 1,
+      "l1": "என்ன நடக்குது?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "இங்க காபி இருக்கா?",
+      "en": "Is there coffee here?"
+    },
+    {
+      "level": 1,
+      "l1": "எனக்கு உதவி பண்ண முடியுமா?",
+      "en": "Can you help me?"
+    },
+    {
+      "level": 1,
+      "l1": "எனக்கு பசிக்குது",
+      "en": "I'm hungry"
+    },
+    {
+      "level": 1,
+      "l1": "நான் போகணும்",
+      "en": "I have to go"
+    },
+    {
+      "level": 1,
+      "l1": "இது என்ன?",
+      "en": "What is this?"
+    },
+    {
+      "level": 2,
+      "l1": "ஆமா, சரிதான்",
+      "en": "Yes, that's right"
+    },
+    {
+      "level": 2,
+      "l1": "அப்படியா!",
+      "en": "Really!"
+    },
+    {
+      "level": 2,
+      "l1": "நானும் அப்படித்தான் நினைக்கிறேன்",
+      "en": "I think so too"
+    },
+    {
+      "level": 2,
+      "l1": "எனக்கும்",
+      "en": "Me too"
+    },
+    {
+      "level": 2,
+      "l1": "சூப்பர்!",
+      "en": "Great!"
+    },
+    {
+      "level": 2,
+      "l1": "ஐயோ, பாவம்",
+      "en": "Oh no, poor thing"
+    },
+    {
+      "level": 2,
+      "l1": "நல்லா இருக்கு, இல்லையா?",
+      "en": "It's nice, isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "நீங்க என்ன நினைக்கிறீங்க?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "உங்களுக்கு?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "ஆனா...",
+      "en": "But..."
+    },
+    {
+      "level": 2,
+      "l1": "எனக்குப் பிடிக்கும்",
+      "en": "I like it"
+    },
+    {
+      "level": 2,
+      "l1": "எனக்குத் தோணல",
+      "en": "I don't think so"
+    },
+    {
+      "level": 2,
+      "l1": "அப்புறம்?",
+      "en": "And then?"
+    }
+  ],
+  "known_side": {
+    "script": "other",
+    "freeGlue": [
+      "நான்",
+      "நீங்க",
+      "அவர்",
+      "அது",
+      "இது",
+      "என்",
+      "எனக்கு",
+      "உங்களுக்கு",
+      "ஒரு",
+      "-உம்",
+      "-ஆ",
+      "-ஏ",
+      "-தான்",
+      "ஆனா",
+      "அப்புறம்",
+      "இங்க",
+      "அங்க",
+      "கொஞ்சம்",
+      "ரொம்ப",
+      "கூட",
+      "மேல",
+      "-க்கு",
+      "-ல"
+    ],
+    "negationWords": [
+      "இல்லை",
+      "இல்ல",
+      "-ல",
+      "வேண்டாம்",
+      "-ஆது",
+      "மாட்டேன்",
+      "மாட்டாங்க",
+      "கூடாது",
+      "முடியாது",
+      "தெரியாது"
+    ],
+    "npiTokens": [
+      "எதுவும்",
+      "ஒண்ணும்",
+      "யாரும்",
+      "எங்கேயும்",
+      "எப்பவும்",
+      "இன்னும்",
+      "ஒருபோதும்",
+      "கொஞ்சம் கூட"
+    ],
+    "glossRules": {
+      "spoken_register": "Gloss in everyday spoken Tamil (புரியல, எங்க, இருக்கு), not literary Tamil (புரியவில்லை, எங்கே).",
+      "polite_default": "Address 'you' as நீங்க and use -ங்க verb endings unless the target chunk is clearly familiar.",
+      "one_gloss_one_form": "Each target chunk always gets the same Tamil gloss; never use two Tamil wordings for one target form, or one wording for two forms.",
+      "verb_final": "Keep natural Tamil SOV order in the gloss even when the target order differs; never copy target word order into Tamil.",
+      "dative_experiencer": "Gloss want, like, know, feel and hunger with the dative frame (எனக்கு வேணும், எனக்குப் பிடிக்கும், எனக்குத் தெரியும்).",
+      "particles_for_tags": "Render target question tags with இல்லையா? or -ஆ, emphasis with -தான் or -ஏ, and 'too' with -உம்.",
+      "pronoun_drop": "Drop the subject pronoun in the gloss when the Tamil verb ending already shows it, unless the target stresses the pronoun.",
+      "no_english_mixing": "Avoid English loan words in glosses (except fixed items like டாய்லெட், காபி) so the prompt stays clearly Tamil."
+    }
+  },
+  "version": "673f8f2eb99b",
+  "generated": {
+    "stage_key": "d93158fa3272fdb78b3d495b13ec42e2063503771dcb1e515515bfcfa35ab457+ac1f18534e47f8342f8c642ffb957c9f77ab200a7a327b0e3cdaf580c51bce56+42a2b42f6a4b5d27424e22a305728cc06a12426c0417223413d772301420ab1a",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

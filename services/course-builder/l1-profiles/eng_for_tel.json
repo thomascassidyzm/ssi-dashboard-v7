@@ -1,0 +1,581 @@
+{
+  "course_code": "eng_for_tel",
+  "target_lang": "eng",
+  "known_lang": "tel",
+  "known_profile_version": "25786f432647",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "I don't know.",
+        "No idea."
+      ],
+      "example_known": "నాకు తెలీదు.",
+      "example_target": "I don't know.",
+      "why": "One fixed chunk does the whole job; learn it as a block before learning do-support."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "I don't understand.",
+        "Sorry?"
+      ],
+      "example_known": "నాకు అర్థం కాలేదు.",
+      "example_target": "I don't understand.",
+      "why": "English uses an 'I' subject where Telugu uses dative 'to me'. A fixed chunk avoids rebuilding it each time."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Sorry?",
+        "Again, please.",
+        "Can you say that again?"
+      ],
+      "example_known": "మళ్ళీ చెప్పండి.",
+      "example_target": "Can you say that again?",
+      "why": "A bare 'ఆఁ?' sounds rude in English. 'Sorry?' does the same job politely."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Slowly, please.",
+        "Can you speak slowly?",
+        "One moment, please."
+      ],
+      "example_known": "కొంచెం నెమ్మదిగా చెప్పండి.",
+      "example_target": "Can you speak slowly, please?",
+      "why": "English softens with a question plus 'please' where Telugu uses కొంచెం and -ండి."
+    },
+    {
+      "id": "learning_status",
+      "target_forms": [
+        "I'm learning English.",
+        "I speak a little English.",
+        "Not yet."
+      ],
+      "example_known": "నేను నేర్చుకుంటున్నాను, కొంచెం కొంచెం వచ్చు.",
+      "example_target": "I'm learning. I speak a little English.",
+      "why": "Telugu says the language 'comes to me'. English needs 'I speak', so give it as a ready-made line."
+    },
+    {
+      "id": "what_is_called",
+      "target_forms": [
+        "What's this in English?",
+        "What does ... mean?",
+        "How do you say ...?"
+      ],
+      "example_known": "దీన్ని ఇంగ్లీషులో ఏమంటారు?",
+      "example_target": "What's this in English?",
+      "why": "English puts the question word first. Three fixed frames cover every word-hunting need."
+    },
+    {
+      "id": "check_understood",
+      "target_forms": [
+        "OK?",
+        "Right?",
+        "Do you understand?"
+      ],
+      "example_known": "అర్థమైందా?",
+      "example_target": "OK?",
+      "why": "'OK?' and 'Right?' work as final tags just like -ā and కదా, so no inversion is needed."
+    },
+    {
+      "id": "politeness_suffix",
+      "target_forms": [
+        "please",
+        "sir",
+        "madam",
+        "thank you"
+      ],
+      "example_known": "నీళ్ళు ఇవ్వండి.",
+      "example_target": "Water, please.",
+      "why": "English has no verb honorific. Respect moves to 'please' and to question form."
+    },
+    {
+      "id": "filler",
+      "target_forms": [
+        "um",
+        "well",
+        "I mean",
+        "you know"
+      ],
+      "example_known": "అంటే... అదీ...",
+      "example_target": "Well... I mean...",
+      "why": "'Well' and 'I mean' hold the turn the same way అంటే does."
+    },
+    {
+      "id": "back_channel",
+      "target_forms": [
+        "mm-hm",
+        "yeah",
+        "OK",
+        "I see"
+      ],
+      "example_known": "ఆఁ, సరే సరే.",
+      "example_target": "Yeah, OK, I see.",
+      "why": "These are short particles, just like Telugu, and carry no grammar."
+    },
+    {
+      "id": "kavali_want_need",
+      "target_forms": [
+        "I want ...",
+        "I need ...",
+        "... please.",
+        "No, thank you."
+      ],
+      "example_known": "నాకు టీ కావాలి. పంచదార వద్దు.",
+      "example_target": "I want tea. No sugar, thanks.",
+      "why": "Telugu says 'to me tea is needed'. English makes 'I' the subject and puts 'want' before the object."
+    },
+    {
+      "id": "ekkada_undi_where",
+      "target_forms": [
+        "Where is ...?",
+        "Where's the ...?",
+        "here",
+        "there"
+      ],
+      "example_known": "బాత్రూమ్ ఎక్కడ ఉంది?",
+      "example_target": "Where is the bathroom?",
+      "why": "The question word moves to the front: 'Where's' plus the noun as one frame."
+    },
+    {
+      "id": "enta_price",
+      "target_forms": [
+        "How much?",
+        "How much is this?",
+        "How many?"
+      ],
+      "example_known": "ఇది ఎంత?",
+      "example_target": "How much is this?",
+      "why": "'How much' goes first and needs 'is'. 'How much?' alone also works, like bare ఎంత?"
+    },
+    {
+      "id": "enti_what_happening",
+      "target_forms": [
+        "What?",
+        "What happened?",
+        "What's this?",
+        "What's going on?"
+      ],
+      "example_known": "ఏమైంది?",
+      "example_target": "What happened?",
+      "why": "'What happened?' has no inversion, so it maps directly to ఏమైంది."
+    },
+    {
+      "id": "vachha_can_permission",
+      "target_forms": [
+        "Can I ...?",
+        "Can I come in?",
+        "Can I take this?"
+      ],
+      "example_known": "లోపలికి రావచ్చా?",
+      "example_target": "Can I come in?",
+      "why": "One frame, 'Can I + verb?', replaces the -ఒచ్చా suffix. It is the easiest inversion to learn first."
+    },
+    {
+      "id": "aa_question_clitic",
+      "target_forms": [
+        "Is it ...?",
+        "Is there ...?",
+        "Do you know?",
+        "... , right?"
+      ],
+      "example_known": "మీకు తెలుసా?",
+      "example_target": "Do you know?",
+      "why": "English needs is/do at the front. A rising '..., right?' is a low-load fallback."
+    },
+    {
+      "id": "undi_existence",
+      "target_forms": [
+        "Is there ...?",
+        "There is ...",
+        "Do you have ...?",
+        "No, there isn't."
+      ],
+      "example_known": "పాలు ఉన్నాయా? లేదు.",
+      "example_target": "Do you have milk? No.",
+      "why": "In shops 'Do you have ...?' does the job of ఉందా. 'There is' needs its own drilling."
+    },
+    {
+      "id": "konchem_softener",
+      "target_forms": [
+        "please",
+        "just",
+        "a little",
+        "Could you ...?"
+      ],
+      "example_known": "ఒక్కసారి చూపించండి.",
+      "example_target": "Could you show me, please?",
+      "why": "'Could you' plus 'please' replaces ఒక్కసారి and -అండి as the softener."
+    },
+    {
+      "id": "ivvandi_imperative_request",
+      "target_forms": [
+        "Can I have ...?",
+        "Could you give me ...?",
+        "... , please."
+      ],
+      "example_known": "ఒక కాఫీ ఇవ్వండి.",
+      "example_target": "Can I have a coffee, please?",
+      "why": "A bare imperative sounds bossy in English. A question or 'X, please' carries the polite force of -andi."
+    },
+    {
+      "id": "pronoun_drop",
+      "target_forms": [
+        "I have to go.",
+        "I need it.",
+        "I'll come."
+      ],
+      "example_known": "వెళ్ళాలి.",
+      "example_target": "I have to go.",
+      "why": "English requires a subject (and often 'it'). Every model line should show the pronoun."
+    },
+    {
+      "id": "respect_register_andi",
+      "target_forms": [
+        "you",
+        "sir",
+        "madam",
+        "Mr/Ms + name"
+      ],
+      "example_known": "మీరు ఎలా ఉన్నారు, సార్?",
+      "example_target": "How are you, sir?",
+      "why": "English 'you' covers both మీరు and నువ్వు. Respect goes into titles and tone."
+    },
+    {
+      "id": "agree_avunu",
+      "target_forms": [
+        "Yes.",
+        "Yeah.",
+        "Exactly.",
+        "That's right."
+      ],
+      "example_known": "అవునండి, అంతే.",
+      "example_target": "Yes, exactly.",
+      "why": "Short words stack the same way as Telugu does."
+    },
+    {
+      "id": "tag_kada",
+      "target_forms": [
+        "right?",
+        "isn't it?",
+        "..., yeah?"
+      ],
+      "example_known": "బాగుంది కదా?",
+      "example_target": "It's nice, right?",
+      "why": "'right?' is one invariant tag like కదా. Real tag questions change with every verb."
+    },
+    {
+      "id": "backchannel_aa_hmm",
+      "target_forms": [
+        "mm",
+        "oh",
+        "I see",
+        "really?"
+      ],
+      "example_known": "అలాగా!",
+      "example_target": "I see!",
+      "why": "'I see' is a fixed chunk that maps to అలాగా."
+    },
+    {
+      "id": "react_ayyo_abba",
+      "target_forms": [
+        "Oh no!",
+        "Wow!",
+        "Oh my God!",
+        "Great!",
+        "I'm sorry."
+      ],
+      "example_known": "అయ్యో, పాపం!",
+      "example_target": "Oh no, I'm sorry!",
+      "why": "Fixed exclamations work the same way. 'Oh no' covers అయ్యో."
+    },
+    {
+      "id": "add_kuda_inka",
+      "target_forms": [
+        "me too",
+        "I also ...",
+        "and also",
+        "one more thing"
+      ],
+      "example_known": "నాకు కూడా ఇష్టం.",
+      "example_target": "I like it too.",
+      "why": "'too' goes at the end of the sentence and 'Me too' works alone, like నేను కూడా."
+    },
+    {
+      "id": "emphatic_e_clitic",
+      "target_forms": [
+        "really",
+        "that's it",
+        "me!",
+        "It's true."
+      ],
+      "example_known": "నిజమే!",
+      "example_target": "It's true!",
+      "why": "English shows emphasis with stress or 'really' rather than a suffix, so teach it as a whole phrase."
+    },
+    {
+      "id": "invite_meeru_emantaru",
+      "target_forms": [
+        "What do you think?",
+        "And you?",
+        "How about you?"
+      ],
+      "example_known": "మీరేమంటారు?",
+      "example_target": "What do you think?",
+      "why": "'And you?' needs no grammar. 'What do you think?' is one fixed chunk."
+    },
+    {
+      "id": "softener_andi",
+      "target_forms": [
+        "please",
+        "sir",
+        "madam",
+        "thanks"
+      ],
+      "example_known": "సరేనండి.",
+      "example_target": "OK, thank you.",
+      "why": "There is no all-purpose suffix, so politeness is carried by added words."
+    },
+    {
+      "id": "quotative_ante",
+      "target_forms": [
+        "I mean",
+        "they say",
+        "he said",
+        "apparently"
+      ],
+      "example_known": "రేపు వర్షం అంట.",
+      "example_target": "They say it'll rain tomorrow.",
+      "why": "Telugu puts అంట at the end. English puts 'they say' at the front."
+    },
+    {
+      "id": "mild_disagree_kani",
+      "target_forms": [
+        "but",
+        "Really?",
+        "I don't think so.",
+        "Not really."
+      ],
+      "example_known": "కానీ అలా కాదు.",
+      "example_target": "But I don't think so.",
+      "why": "'But' maps to కానీ. 'I don't think so' is a soft fixed chunk."
+    },
+    {
+      "id": "echo_question_ha",
+      "target_forms": [
+        "Really?",
+        "What?",
+        "Oh yeah?",
+        "Is it?"
+      ],
+      "example_known": "నిజంగా?",
+      "example_target": "Really?",
+      "why": "One word said with rising tone, exactly as in Telugu."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 5,
+      "cue": "\\b(i|you|we|they|he|she) (want|need|like|have|see|eat|drink)\\b",
+      "example": "I want tea.",
+      "why": "Telugu is verb-final, so learners produce 'I tea want'."
+    },
+    {
+      "id": "prepositions",
+      "label": "Prepositions before noun",
+      "weight": 4,
+      "cue": "\\b(in|on|at|to|from|with|under|near)\\b",
+      "example": "in the house",
+      "why": "Telugu uses postpositions and case endings after the noun (ఇంట్లో)."
+    },
+    {
+      "id": "do_support",
+      "label": "Do-support",
+      "weight": 5,
+      "cue": "\\b(do|does|did|don't|doesn't|didn't)\\b",
+      "example": "Do you like it?",
+      "why": "Telugu has no dummy auxiliary; questions and negatives are made with suffixes."
+    },
+    {
+      "id": "articles",
+      "label": "Articles a/the",
+      "weight": 3,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "Give me the book.",
+      "why": "Telugu has no articles, so learners drop them or guess wrongly."
+    },
+    {
+      "id": "wh_fronting",
+      "label": "Wh-word at front",
+      "weight": 4,
+      "cue": "^(what|where|when|who|why|how)\\b",
+      "example": "Where is the station?",
+      "why": "Telugu keeps the question word near the verb at the end."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "I-subject for feel/know/like",
+      "weight": 4,
+      "cue": "\\bi (know|like|understand|feel|have)\\b",
+      "example": "I like it.",
+      "why": "Telugu says 'to me it is liked' (నాకు ఇష్టం), so learners produce 'Me like'."
+    },
+    {
+      "id": "negative_question_answer",
+      "label": "Yes/no after negative questions",
+      "weight": 3,
+      "cue": "\\b(didn't|don't|isn't|aren't) you\\b",
+      "example": "Didn't you eat? No, I didn't.",
+      "why": "Telugu answers agree with the proposition, so 'అవును' gets mapped to the wrong 'yes'."
+    },
+    {
+      "id": "postnominal_relative",
+      "label": "Relative clause after noun",
+      "weight": 3,
+      "cue": "\\b(who|which|that) (is|was|i|you)\\b",
+      "example": "the man who came",
+      "why": "Telugu puts the modifier before the noun (వచ్చిన మనిషి)."
+    },
+    {
+      "id": "dummy_subjects",
+      "label": "Dummy it/there",
+      "weight": 3,
+      "cue": "\\b(it's|it is|there is|there are)\\b",
+      "example": "It's raining.",
+      "why": "With pro-drop, a subject that carries no meaning feels unnecessary."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "Phrasal verbs",
+      "weight": 2,
+      "cue": "\\b(get|put|take|come|go|turn) (up|on|off|out|in|back)\\b",
+      "example": "Turn off the light.",
+      "why": "Meaning is split over verb and particle, unlike single Telugu verbs."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w",
+      "label": "v vs w",
+      "weight": 4,
+      "cue": "\\b(w|v)",
+      "example": "very well",
+      "why": "Telugu వ covers both sounds, so 'west' and 'vest' merge."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th sounds",
+      "weight": 3,
+      "cue": "th",
+      "example": "think, this",
+      "why": "These become dental t/d (త/ద) or aspirated థ."
+    },
+    {
+      "id": "f_sound",
+      "label": "f as ph",
+      "weight": 3,
+      "cue": "f|ph",
+      "example": "coffee",
+      "why": "Native Telugu has aspirated ఫ, not a true labiodental f."
+    },
+    {
+      "id": "z_sound",
+      "label": "z as j",
+      "weight": 3,
+      "cue": "z|s\\b",
+      "example": "zoo, is",
+      "why": "There is no native /z/, so it becomes జ or s."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "Initial s-clusters",
+      "weight": 4,
+      "cue": "\\bs[ptkml]",
+      "example": "school, station",
+      "why": "Learners insert a vowel before or inside: 'iskool'."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Final consonants",
+      "weight": 3,
+      "cue": "[bdgkptlmn]\\b",
+      "example": "bus, bag",
+      "why": "Telugu words end in vowels, so -u is added: 'bus-u'."
+    },
+    {
+      "id": "final_clusters",
+      "label": "Final clusters",
+      "weight": 3,
+      "cue": "(sts|ks|nts|lt|nd|kt)\\b",
+      "example": "tests, asked",
+      "why": "Learners break up or reduce consonant sequences at the end of a word."
+    },
+    {
+      "id": "ae_vowel",
+      "label": "ae vs e",
+      "weight": 2,
+      "cue": "\\b\\w*a[^aeiou ]\\b",
+      "example": "bad, bed",
+      "why": "English /æ/ falls between Telugu ఎ and ఆ."
+    },
+    {
+      "id": "schwa_stress",
+      "label": "Reduced vowels and stress",
+      "weight": 3,
+      "cue": "\\b(a|the|to|of|and)\\b",
+      "example": "a cup of tea",
+      "why": "Telugu is syllable-timed and gives full vowels to weak function words."
+    },
+    {
+      "id": "alveolar_retroflex",
+      "label": "Alveolar t/d",
+      "weight": 2,
+      "cue": "[td]",
+      "example": "today",
+      "why": "English t/d comes out as heavy retroflex ట/డ, which is intelligible but strongly accented."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(not|don't|doesn't|didn't|isn't|aren't|can't|won't)\\b",
+      "note": "Telugu negates with a suffix or ledu/kadu at the end; English needs do-support or not after an auxiliary."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|was|were|have)\\b",
+      "note": "Telugu just adds -ā to a statement; English needs inversion or do-support."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(am|is|are|i'm|it's|you're)\\b",
+      "note": "Telugu equational sentences have no copula ('He doctor'), so am/is/are gets dropped."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b\\w+ed\\b|\\b(went|came|ate|saw|did|was|were|had)\\b",
+      "note": "Telugu marks past regularly with a suffix; English has irregular verbs and uses did in questions."
+    },
+    "existential": {
+      "weight": 4,
+      "cue": "\\bthere (is|are|isn't|aren't)\\b|\\bis there\\b",
+      "note": "Telugu just says 'X undi'; the dummy 'there' and agreement are alien."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|near|under) the\\b",
+      "note": "Telugu uses a case suffix after the noun (-lo, -mīda); English puts a preposition plus article in front."
+    }
+  },
+  "version": "cb3eff4531dd",
+  "generated": {
+    "stage_key": "f37954c1d1a8e454c6e76907a388fc1265a0554bb36b624c89e991b42c05962c",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

@@ -1,0 +1,386 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "4d41129c-bd73-4a8c-bec8-124c6c6004c3"
+    },
+    "before": {
+     "id": "4d41129c-bd73-4a8c-bec8-124c6c6004c3",
+     "course_code": "cym_nv2_for_eng",
+     "text": "there wasn’t much time left only a few minutes",
+     "text_normalized": "there wasn’t much time left only a few minutes",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/88346B85-0848-406F-9571-A7B412D114B3.mp3",
+     "duration_ms": 2991,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T01:13:51.746Z",
+     "lego_id": null,
+     "text_stripped": "there wasn’t much time left only a few minutes",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.224,
+       0.608,
+       0.928,
+       1.248,
+       1.696,
+       2.08,
+       2.208,
+       2.4,
+       2.912
+      ],
+      "words": [
+       "there",
+       "wasn’t",
+       "much",
+       "time",
+       "left",
+       "only",
+       "a",
+       "few",
+       "minutes"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.288,
+       0.608,
+       0.992,
+       1.248,
+       1.762,
+       2.144,
+       2.272,
+       2.4
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "4d41129c-bd73-4a8c-bec8-124c6c6004c3",
+     "course_code": "cym_nv2_for_eng",
+     "text": "there wasn’t much time left, only a few minutes",
+     "text_normalized": "there wasn’t much time left, only a few minutes",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/88346B85-0848-406F-9571-A7B412D114B3.mp3",
+     "duration_ms": 2991,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T01:13:51.746Z",
+     "lego_id": null,
+     "text_stripped": "there wasn’t much time left only a few minutes",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.224,
+       0.608,
+       0.928,
+       1.248,
+       1.696,
+       2.08,
+       2.208,
+       2.4,
+       2.912
+      ],
+      "words": [
+       "there",
+       "wasn’t",
+       "much",
+       "time",
+       "left",
+       "only",
+       "a",
+       "few",
+       "minutes"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.288,
+       0.608,
+       0.992,
+       1.248,
+       1.762,
+       2.144,
+       2.272,
+       2.4
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "c4dc974d-1117-4b28-b54d-5f31a843c5bc"
+    },
+    "before": {
+     "id": "c4dc974d-1117-4b28-b54d-5f31a843c5bc",
+     "course_code": "cym_nv2_for_eng",
+     "text": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "text_normalized": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/C47565C2-671E-4E4A-B523-B0D8E14FE31A.mp3",
+     "duration_ms": 4928,
+     "file_size_bytes": null,
+     "created_at": "2026-12-05T14:05:31.627Z",
+     "lego_id": null,
+     "text_stripped": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "c4dc974d-1117-4b28-b54d-5f31a843c5bc",
+     "course_code": "cym_nv2_for_eng",
+     "text": "doedd ’na ddim llawer o amser ar ôl, dim ond ychydig funudau",
+     "text_normalized": "doedd ’na ddim llawer o amser ar ôl, dim ond ychydig funudau",
+     "language": "cym",
+     "role": "target1",
+     "voice_id": "human_catrinlliar_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/C47565C2-671E-4E4A-B523-B0D8E14FE31A.mp3",
+     "duration_ms": 4928,
+     "file_size_bytes": null,
+     "created_at": "2026-12-05T14:05:31.627Z",
+     "lego_id": null,
+     "text_stripped": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "5f7904e2-4024-4601-98f8-dda123846a65"
+    },
+    "before": {
+     "id": "5f7904e2-4024-4601-98f8-dda123846a65",
+     "course_code": "cym_nv2_for_eng",
+     "text": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "text_normalized": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/16BEEB48-6E0F-4CB3-9616-47FC352D6BD3.mp3",
+     "duration_ms": 3837,
+     "file_size_bytes": null,
+     "created_at": "2026-10-28T12:58:04.878Z",
+     "lego_id": null,
+     "text_stripped": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "5f7904e2-4024-4601-98f8-dda123846a65",
+     "course_code": "cym_nv2_for_eng",
+     "text": "doedd ’na ddim llawer o amser ar ôl, dim ond ychydig funudau",
+     "text_normalized": "doedd ’na ddim llawer o amser ar ôl, dim ond ychydig funudau",
+     "language": "cym",
+     "role": "target2",
+     "voice_id": "human_aran_cym_n",
+     "origin": "human",
+     "s3_key": "mastered/16BEEB48-6E0F-4CB3-9616-47FC352D6BD3.mp3",
+     "duration_ms": 3837,
+     "file_size_bytes": null,
+     "created_at": "2026-10-28T12:58:04.878Z",
+     "lego_id": null,
+     "text_stripped": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": null,
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1280L01U06"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1280L01U06",
+     "seed_number": 1280,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "there wasn’t much time left only a few minutes",
+     "target_text": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "known_audio_id": "4d41129c-bd73-4a8c-bec8-124c6c6004c3",
+     "target1_audio_id": "c4dc974d-1117-4b28-b54d-5f31a843c5bc",
+     "target2_audio_id": "5f7904e2-4024-4601-98f8-dda123846a65",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1280L01U06",
+     "seed_number": 1280,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "there wasn’t much time left, only a few minutes",
+     "target_text": "doedd ’na ddim llawer o amser ar ôl, dim ond ychydig funudau",
+     "known_audio_id": "4d41129c-bd73-4a8c-bec8-124c6c6004c3",
+     "target1_audio_id": "c4dc974d-1117-4b28-b54d-5f31a843c5bc",
+     "target2_audio_id": "5f7904e2-4024-4601-98f8-dda123846a65",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1280L01U06",
+    "set": {
+     "known_text": "there wasn’t much time left only a few minutes",
+     "target_text": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau",
+     "decomposition": [
+      {
+       "known": "there wasn’t",
+       "legoId": "S1279L02",
+       "target": "doedd ’na ddim",
+       "isGhost": false
+      },
+      {
+       "known": "much time left",
+       "legoId": "S1279L03",
+       "target": " llawer o amser ar ôl",
+       "isGhost": false
+      },
+      {
+       "known": "only",
+       "legoId": "S1280L01",
+       "target": " dim ond",
+       "isGhost": false
+      },
+      {
+       "known": "a few minutes",
+       "legoId": "S1155L01",
+       "target": " ychydig funudau",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "5f7904e2-4024-4601-98f8-dda123846a65",
+    "set": {
+     "text": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "c4dc974d-1117-4b28-b54d-5f31a843c5bc",
+    "set": {
+     "text": "doedd ’na ddim llawer o amser ar ôl dim ond ychydig funudau"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "4d41129c-bd73-4a8c-bec8-124c6c6004c3",
+    "set": {
+     "text": "there wasn’t much time left only a few minutes"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

@@ -1,0 +1,1 @@
+Deborah 9 Dec: South LEGO proof #891 = S1402L01 "ydyn, byddai’n braf": English "yes it would be nice" → "yes, it would be nice"; Welsh untouched, both target clips kept, tiles gloss-only; applied as event 607372c0, `--verify` clean.

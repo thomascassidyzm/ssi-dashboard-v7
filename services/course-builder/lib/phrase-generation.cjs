@@ -27,6 +27,22 @@
 const path = require('path');
 const os = require('os');
 const { claudeChat } = require('../../shared/claude-cli.cjs');
+const stageCache = require('../../shared/stage-cache.cjs');
+
+// CONTENT-ADDRESSED PHRASE CALLS (chain link 2, plan d/45f826b6 step 2). With opts.stageCache set, every model call
+// below is keyed by its full rendered prompt + this stage version + the resolved model and stored, so a rebuild
+// replays the same answers (and, because the gates are deterministic, the same retries). Without it — every
+// existing caller — the call is the plain claudeChat it always was. Bump PHRASE_STAGE_VERSION when the parse /
+// gate code around the call changes what a stored answer turns into.
+const PHRASE_STAGE_VERSION = 1;
+function askPhraseModel(prompt, chatOpts, cacheSpec) {
+  if (!cacheSpec) return claudeChat(prompt, chatOpts);
+  const { model, ...rest } = chatOpts;
+  return stageCache.cachedCall({
+    stage: cacheSpec.stage || 'phrases', stageVersion: PHRASE_STAGE_VERSION,
+    promptVersion: cacheSpec.promptVersion || 'v3', model, input: cacheSpec.input, prompt, chatOpts: rest,
+  }, cacheSpec.refresh ? { refresh: true } : {}).then(r => r.text);
+}
 // Every Opus spawn below waits for a slot in ONE process-wide cap shared by all course builds (#422·AD).
 const { phraseSpawnGate } = require('./phrase-spawn-gate.cjs');
 
@@ -414,7 +430,8 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
 
   for (let attempt = 0; attempt <= (runGate && !candidate ? MAX_GATE_RETRIES : 0); attempt += 1) {
     const raw = candidate ? null : await phraseSpawnGate.run(
-      () => claudeChat(currentPrompt, { model: PHRASE_MODEL, timeout, thinkingTokens: THINKING_TOKENS }),
+      () => askPhraseModel(currentPrompt, { model: PHRASE_MODEL, timeout, thinkingTokens: THINKING_TOKENS },
+        opts.stageCache ? { ...opts.stageCache, input: { courseCode, seedNumber: Number(seedNumber), legoIndex: Number(legoIndex) } } : null),
       { signal, label: `${courseCode} S${seedNumber}L${legoIndex} attempt ${attempt + 1}` });
     phrases = candidate ? normalise(candidate) : normalise(parseModelJson(raw));
     if (!runGate) break;
@@ -554,7 +571,8 @@ async function generatePairingPhrases(supabase, courseCode, seedNumber, legoInde
   let pass = false;
   for (let attempt = 0; attempt <= MAX_GATE_RETRIES; attempt += 1) {
     const raw = await phraseSpawnGate.run(
-      () => claudeChat(currentPrompt, { model: PHRASE_MODEL, timeout, thinkingTokens: THINKING_TOKENS }),
+      () => askPhraseModel(currentPrompt, { model: PHRASE_MODEL, timeout, thinkingTokens: THINKING_TOKENS },
+        opts.stageCache ? { ...opts.stageCache, stage: 'pairing', input: { courseCode, seedNumber: Number(seedNumber), legoIndex: Number(legoIndex) } } : null),
       { signal, label: `${courseCode} S${seedNumber} pairing attempt ${attempt + 1}` });
     phrases = normalise(parseModelJson(raw));
     phrases.build = [];

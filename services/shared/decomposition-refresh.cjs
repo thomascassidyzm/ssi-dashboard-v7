@@ -17,6 +17,8 @@
 // Only `decomposition` and `decomposition_course_version` are ever set.
 
 const { decomposeAnchored } = require('../phrase-decomposer.cjs');
+// The Welsh matcher itself lives in phrase-decomposer.cjs (decomposeText): since cs #316 it ignores a LEGO's
+// trailing ? ! . , so "fyddet ti'n licio?" links mid-sentence instead of splitting into unlinked tiles.
 
 const norm = (s) => (s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
@@ -184,4 +186,107 @@ async function refreshTilesForSlots(client, courseCode, slotIds, { skipPhraseIds
   return out;
 }
 
-module.exports = { planRecompute, refreshTilesForSlots, staleBlocks, canon, legoIdOf };
+/**
+ * ENGLISH-ONLY LEGO EDIT -> GLOSS ONLY, NEVER A RE-TILE (job #298·AQ). Pure. For each phrase, every block naming a
+ * slot in `glossBySlot` whose stored `known` equals that LEGO's OLD English (whitespace/case-loose) gets the NEW
+ * English; empty glosses (the later legs of a split anchor) and hand-varied glosses are left as they are. Target,
+ * legoId, isGhost and isSalient are never touched, so Welsh segments and links cannot move.
+ * @param {Array} phrases  rows with id, decomposition
+ * @param {Map<string,{from:string,to:string}>} glossBySlot
+ * @returns {Array<{id, before, after}>} only the phrases whose decomposition changes
+ */
+function planGlossRefresh(phrases, glossBySlot) {
+  const out = [];
+  for (const p of phrases) {
+    if (!Array.isArray(p.decomposition)) continue;
+    let moved = false;
+    const after = p.decomposition.map((b) => {
+      const g = b && b.legoId ? glossBySlot.get(b.legoId) : null;
+      if (!g || !b.known || norm(b.known) !== norm(g.from) || b.known === g.to) return b;
+      moved = true;
+      return { ...b, known: g.to };
+    });
+    if (moved) out.push({ id: p.id, before: p.decomposition, after });
+  }
+  return out;
+}
+
+/** Reads the phrases naming any slot in `glossBySlot` and writes planGlossRefresh's result, in the caller's transaction. */
+async function refreshGlossesForSlots(client, courseCode, glossBySlot, { skipPhraseIds = new Set(), eventId = null } = {}) {
+  const out = { rewritten: [], considered: 0 };
+  if (!glossBySlot || !glossBySlot.size) return out;
+  const probes = [...glossBySlot.keys()].map((id) => JSON.stringify([{ legoId: id }]));
+  const { rows } = await client.query(
+    `SELECT id, decomposition FROM course_practice_phrases WHERE course_code = $1 AND decomposition @> ANY($2::jsonb[])`,
+    [courseCode, probes]);
+  const candidates = rows.filter((p) => !skipPhraseIds.has(p.id));
+  out.considered = candidates.length;
+  const plan = planGlossRefresh(candidates, glossBySlot);
+  if (!plan.length) return out;
+  const params = [JSON.stringify(plan.map((w) => ({ id: w.id, decomposition: w.after })))];
+  if (eventId) params.push(eventId);
+  await client.query(
+    `UPDATE "course_practice_phrases" AS p SET "decomposition" = v.decomposition${eventId ? ', "last_edit_event_id" = $2' : ''}
+       FROM jsonb_to_recordset($1::jsonb) AS v(id text, decomposition jsonb) WHERE p.id = v.id`,
+    params);
+  out.rewritten = plan;
+  return out;
+}
+
+// PUNCTUATION-ONLY PHRASE EDITS KEEP THEIR TILES HONEST (cs #368·AR, Deborah's Watson's claim on event d138f4e7):
+// a phrase.update that changes only punctuation/spacing in target_text left the stored tiles spelling the OLD text,
+// so the learner player's guard (LearningPlayer.vue: served tiles must reassemble the displayed phrase) rejected
+// them and fell back to runtime tiling. The comma still showed (runtime tiling is built from the phrase text), but
+// Popty's authored tiling was lost. This re-fits the stored tiles to the new text WITHOUT re-tiling: every block
+// keeps its legoId, known and salience; punctuation inserted at a block boundary becomes its own ghost block (the
+// shape decomposeText gives "gen i," -> "gen i" + ","), punctuation inside a block stays inside it, and a ghost
+// block whose punctuation was removed is dropped. Any change to letters (a real word edit) returns null, and the
+// caller leaves the tiles exactly as stored. Returns null too when nothing would change.
+const PUNCT_CH = /[.,!?;:¡¿"“”„«»…]/;
+const WS_CH = /\s/;
+function refitTilesToPunctuation(tiles, newText) {
+  if (!Array.isArray(tiles) || !tiles.length || typeof newText !== 'string') return null;
+  if (tiles.some((b) => !b || typeof b.target !== 'string')) return null;
+  const oldCh = [], tileOf = [];
+  tiles.forEach((b, t) => { for (const c of Array.from(b.target)) { oldCh.push(c); tileOf.push(t); } });
+  const newCh = Array.from(newText);
+  const soft = (c) => PUNCT_CH.test(c) || WS_CH.test(c);
+  const body = tiles.map(() => '');
+  const before = tiles.map(() => ''); // inserted punctuation that lands just before block t (at a boundary)
+  let tail = '';
+  let i = 0, j = 0;
+  while (j < newCh.length) {
+    if (i < oldCh.length && oldCh[i] === newCh[j]) { body[tileOf[i]] += newCh[j]; i++; j++; continue; }
+    if (soft(newCh[j])) {
+      if (i >= oldCh.length) tail += newCh[j];
+      else if (i === 0 || tileOf[i] !== tileOf[i - 1]) before[tileOf[i]] += newCh[j];
+      else body[tileOf[i]] += newCh[j];
+      j++; continue;
+    }
+    if (i < oldCh.length && soft(oldCh[i])) { i++; continue; } // punctuation/space the edit removed
+    return null; // a letter changed: a word edit, not ours
+  }
+  for (; i < oldCh.length; i++) if (!soft(oldCh[i])) return null;
+  const ghost = (target) => ({ legoId: null, target, known: '', isGhost: true });
+  const out = [];
+  let carry = ''; // whitespace from a dropped ghost rides on the next block's leading edge, as decomposeText puts it
+  tiles.forEach((b, t) => {
+    if (before[t].trim()) { out.push(ghost(carry + before[t])); carry = ''; }
+    else body[t] = before[t] + body[t];
+    if (!b.legoId && !body[t].trim()) { carry += body[t]; return; } // a ghost whose punctuation the edit removed
+    out.push({ ...b, target: carry + body[t] }); carry = '';
+  });
+  tail = carry + tail;
+  if (tail.trim()) out.push(ghost(tail));
+  else if (tail && out.length) out[out.length - 1] = { ...out[out.length - 1], target: out[out.length - 1].target + tail };
+  // A LEGO block must still carry words, and the LEGO sequence must be exactly the stored one.
+  if (out.some((b) => b.legoId && !b.target.replace(new RegExp(PUNCT_CH.source, 'g'), '').trim())) return null;
+  const ids = (bs) => bs.filter((b) => b.legoId).map((b) => b.legoId).join('|');
+  if (ids(out) !== ids(tiles)) return null;
+  const ws = (s) => s.replace(/\s+/g, ' ').trim();
+  if (ws(out.map((b) => b.target).join('')) !== ws(newText)) return null;
+  if (canon(out) === canon(tiles)) return null;
+  return out;
+}
+
+module.exports = { planRecompute, refreshTilesForSlots, planGlossRefresh, refreshGlossesForSlots, staleBlocks, canon, legoIdOf, refitTilesToPunctuation };

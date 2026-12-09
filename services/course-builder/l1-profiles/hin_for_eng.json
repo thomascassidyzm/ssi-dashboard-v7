@@ -1,0 +1,510 @@
+{
+  "course_code": "hin_for_eng",
+  "target_lang": "hin",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "मुझे नहीं पता",
+        "पता नहीं"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "मुझे नहीं पता।",
+      "why": "Fixed dative chunk. The learner does not need to conjugate or mark gender."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "माफ़ कीजिए, समझ नहीं आया",
+        "मुझे समझ नहीं आया",
+        "क्या?"
+      ],
+      "example_known": "Sorry, I didn't understand.",
+      "example_target": "माफ़ कीजिए, मुझे समझ नहीं आया।",
+      "why": "समझ नहीं आया ('understanding didn't come') is gender-neutral for the speaker and fully idiomatic."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "फिर से बोलिए",
+        "एक बार और?",
+        "दोबारा बोलिए"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "फिर से बोलिए, प्लीज़।",
+      "why": "A polite -इए imperative does the work of English 'could you'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "धीरे बोलिए",
+        "थोड़ा धीरे"
+      ],
+      "example_known": "A bit slower, please.",
+      "example_target": "थोड़ा धीरे बोलिए।",
+      "why": "Two words plus the polite imperative. There is no modal to build."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "मैं हिंदी सीख रहा हूँ / सीख रही हूँ",
+        "मेरी हिंदी अच्छी नहीं है",
+        "थोड़ी-थोड़ी"
+      ],
+      "example_known": "I'm learning, my Hindi isn't very good.",
+      "example_target": "मैं सीख रहा हूँ, मेरी हिंदी ज़्यादा अच्छी नहीं है।",
+      "why": "A memorised frame. The learner fixes their own gender form once."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "… को हिंदी में क्या कहते हैं?",
+        "इसे क्या कहते हैं?"
+      ],
+      "example_known": "How do you say 'key' in Hindi?",
+      "example_target": "'Key' को हिंदी में क्या कहते हैं?",
+      "why": "Uses the impersonal 'what do they call', so the English word can simply be dropped into the slot."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "समझ में आया?",
+        "ठीक है?",
+        "है ना?"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "समझ में आया?",
+      "why": "The same 'understanding came' chunk as for not understanding, turned into a question by intonation."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "मतलब",
+        "तो",
+        "वो…",
+        "अच्छा",
+        "हम्म"
+      ],
+      "example_known": "Um, I mean, it's far.",
+      "example_target": "वो… मतलब, दूर है।",
+      "why": "वो… and मतलब are the natural Hindi turn-holders. English 'um' sounds foreign here."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "इसका मतलब क्या है?",
+        "मतलब?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "इसका क्या मतलब है?",
+      "why": "'Its meaning what is'. A noun phrase replaces the English verb 'mean'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "मुझे … चाहिए",
+        "… दीजिए"
+      ],
+      "example_known": "Can I have a tea?",
+      "example_target": "मुझे एक चाय चाहिए।",
+      "why": "चाहिए never changes form, so it avoids conjugating 'want'. It is also the normal shop request."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "… कहाँ है?",
+        "यहाँ … है?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "स्टेशन कहाँ है?",
+      "why": "Noun + कहाँ है. The question word sits in place and the verb comes last."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "यह कितने का है?",
+        "कितना हुआ?",
+        "कितने का?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "यह कितने का है?",
+      "why": "Fixed price chunks. कितना हुआ? is the form used for a bill."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "क्या मैं … सकता हूँ / सकती हूँ?",
+        "… ठीक है?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "क्या मैं यहाँ बैठ सकता हूँ?",
+      "why": "Verb stem + सकना maps directly onto English 'can'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "क्या हो रहा है?",
+        "क्या चल रहा है?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "क्या चल रहा है?",
+      "why": "A fixed progressive chunk that doubles as a casual 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "प्लीज़",
+        "कृपया",
+        "शुक्रिया",
+        "धन्यवाद",
+        "कोई बात नहीं"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "शुक्रिया! — कोई बात नहीं।",
+      "why": "Politeness is carried mostly by आप and the -इए imperative. Thanks is used less often than in English."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "मुझे … चाहिए",
+        "मुझे … है (infinitive + है)"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "मुझे जाना है।",
+      "why": "The dative + infinitive frame expresses obligation with no gender agreement."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "कब?",
+        "कितने बजे?",
+        "कितनी देर?"
+      ],
+      "example_known": "When is the bus?",
+      "example_target": "बस कब है?",
+      "why": "A question word placed before the verb, with no do-support."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "हाँ",
+        "जी हाँ",
+        "बिल्कुल",
+        "सही है"
+      ],
+      "example_known": "Yes, exactly.",
+      "example_target": "हाँ, बिल्कुल।",
+      "why": "बिल्कुल covers 'exactly', 'totally' and 'sure'. जी adds politeness."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "हाँ",
+        "अच्छा",
+        "अच्छा?",
+        "जी",
+        "हम्म"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "अच्छा? अच्छा।",
+      "why": "अच्छा with rising or falling intonation covers 'really?' and 'I see'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "वाह!",
+        "अरे!",
+        "अरे नहीं!",
+        "बढ़िया!",
+        "सच में?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "वाह, बहुत बढ़िया!",
+      "why": "Short interjections with no grammar to build."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "है ना?",
+        "ना?"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "गरमी है, है ना?",
+      "why": "One invariant tag replaces the whole English tag system."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "मुझे लगता है (कि)…",
+        "मेरे ख़याल से…"
+      ],
+      "example_known": "I think it's expensive.",
+      "example_target": "मुझे लगता है यह महँगा है।",
+      "why": "A dative frame ('to me it seems') with no gender agreement on the opinion verb."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "मैं भी",
+        "मुझे भी",
+        "मुझे भी नहीं"
+      ],
+      "example_known": "I like tea. — Me too.",
+      "example_target": "मुझे चाय पसंद है। — मुझे भी।",
+      "why": "Copy the case of the original subject and add भी."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "थोड़ा",
+        "शायद",
+        "बस",
+        "ज़रा"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "थोड़ा महँगा है।",
+      "why": "Single hedge words placed before the item they soften."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "और आप?",
+        "आपको क्या लगता है?",
+        "आपका क्या ख़याल है?"
+      ],
+      "example_known": "And you?",
+      "example_target": "और आप?",
+      "why": "और आप? alone passes the turn back."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "पता नहीं…",
+        "शायद…",
+        "हाँ, पर…",
+        "ऐसा नहीं लगता"
+      ],
+      "example_known": "Yeah, but it's far.",
+      "example_target": "हाँ, पर दूर है।",
+      "why": "हाँ, पर… mirrors 'yeah but' exactly."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "तो",
+        "अच्छा",
+        "वैसे",
+        "असल में",
+        "अरे"
+      ],
+      "example_known": "By the way, where's Ravi?",
+      "example_target": "वैसे, रवि कहाँ है?",
+      "why": "Sentence-initial particles that map one-to-one onto the English ones."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "sov_postpositions",
+      "label": "Verb-final order with postpositions",
+      "weight": 4,
+      "cue": "(में|पर|से|को|तक)\\s",
+      "example": "मैं दिल्ली में रहता हूँ।",
+      "why": "English speakers expect SVO order with prepositions. In Hindi the relation word follows the noun and the verb comes last."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "Gendered verb and adjective endings",
+      "weight": 4,
+      "cue": "(ता|ती|ते|रहा|रही|रहे)\\s(हूँ|है|हैं|हो|था|थी)",
+      "example": "वह आता है / वह आती है",
+      "why": "English has no grammatical gender, yet Hindi marks the speaker's or subject's gender on verbs."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "'To me' subjects",
+      "weight": 4,
+      "cue": "(मुझे|आपको|उसे|हमें|तुम्हें)",
+      "example": "मुझे चाय पसंद है।",
+      "why": "English 'I like/need/think' becomes 'to me … is', so learners produce मैं where मुझे is needed."
+    },
+    {
+      "id": "ergative_ne",
+      "label": "Ergative ने in the perfective",
+      "weight": 5,
+      "cue": "ने\\s",
+      "example": "मैंने चाय पी।",
+      "why": "In the past tense, transitive subjects take ने and the verb agrees with the object. This has no English parallel."
+    },
+    {
+      "id": "honorific_pronouns",
+      "label": "Three levels of 'you'",
+      "weight": 3,
+      "cue": "(आप|तुम|तू)",
+      "example": "आप कैसे हैं? / तुम कैसे हो?",
+      "why": "Each 'you' level takes different verb forms, and using the wrong one changes the social register."
+    },
+    {
+      "id": "possessive_agreement",
+      "label": "का/की/के agree with the possessed noun",
+      "weight": 3,
+      "cue": "(का|की|के)\\s",
+      "example": "राम की किताब",
+      "why": "English 's never changes. Hindi possessives agree with the thing owned, not the owner."
+    },
+    {
+      "id": "oblique_case",
+      "label": "Oblique noun forms before postpositions",
+      "weight": 3,
+      "cue": "(े|ों)\\s(को|में|से|पर|का|की|के)",
+      "example": "लड़कों से बात करो।",
+      "why": "Nouns change form before postpositions, so लड़का becomes लड़के or लड़कों."
+    },
+    {
+      "id": "compound_verbs",
+      "label": "Light-verb compounds",
+      "weight": 3,
+      "cue": "\\s(लिया|लो|लीजिए|दिया|दो|दीजिए|गया|गई|जाइए)",
+      "example": "बैठ जाइए।",
+      "why": "Vector verbs such as जाना, लेना and देना add nuance rather than literal meaning."
+    },
+    {
+      "id": "kya_question_marker",
+      "label": "क्या as a yes/no marker",
+      "weight": 2,
+      "cue": "^क्या\\s",
+      "example": "क्या आप चाय पीएँगे?",
+      "why": "Sentence-initial क्या marks a yes/no question, but English speakers read it as 'what'."
+    },
+    {
+      "id": "polite_imperative",
+      "label": "-इए polite imperative",
+      "weight": 2,
+      "cue": "िए",
+      "example": "बैठिए।",
+      "why": "Politeness is built into the verb ending instead of being expressed with 'could you'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "aspiration_contrast",
+      "label": "Aspirated vs unaspirated stops",
+      "weight": 4,
+      "cue": "[खघछझठढथधफभ]",
+      "example": "काल / खाल",
+      "why": "In English, aspiration never changes meaning. In Hindi it is phonemic."
+    },
+    {
+      "id": "retroflex_dental",
+      "label": "Retroflex vs dental",
+      "weight": 4,
+      "cue": "[टठडढण]",
+      "example": "टाल / ताल",
+      "why": "English alveolar t and d fall between the two Hindi series, which merges meaningful contrasts."
+    },
+    {
+      "id": "unaspirated_initial",
+      "label": "Unaspirated initial p/t/k",
+      "weight": 3,
+      "cue": "(^|\\s)[कपतट]",
+      "example": "पल",
+      "why": "English aspirates initial voiceless stops, which turns क into ख."
+    },
+    {
+      "id": "breathy_voiced",
+      "label": "Breathy voiced stops",
+      "weight": 3,
+      "cue": "[घझढधभ]",
+      "example": "भाई",
+      "why": "Voiced stops with murmur do not exist in English."
+    },
+    {
+      "id": "dental_stops",
+      "label": "True dental t/d",
+      "weight": 2,
+      "cue": "[तथदध]",
+      "example": "दो",
+      "why": "The tongue must touch the teeth, not the alveolar ridge."
+    },
+    {
+      "id": "retroflex_flap",
+      "label": "Retroflex flap ड़/ढ़",
+      "weight": 3,
+      "cue": "(ड़|ढ़)",
+      "example": "बड़ा",
+      "why": "A curled-tongue flap that is absent from English."
+    },
+    {
+      "id": "nasal_vowels",
+      "label": "Nasalised vowels",
+      "weight": 3,
+      "cue": "[ँं]",
+      "example": "हाँ, मैं",
+      "why": "English nasalises vowels only before a nasal consonant, never contrastively."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure e/o and vowel length",
+      "weight": 2,
+      "cue": "[ेोाीू]",
+      "example": "मेरा, दो",
+      "why": "English speakers turn e and o into diphthongs and neglect the short–long distinction."
+    },
+    {
+      "id": "geminates",
+      "label": "Double consonants",
+      "weight": 3,
+      "cue": "(क्क|च्च|च्छ|त्त|ल्ल|ब्ब|द्द|प्प|ट्ट|म्म|न्न)",
+      "example": "पक्का",
+      "why": "English has no consonant length, so पका and पक्का merge."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped r",
+      "weight": 2,
+      "cue": "र",
+      "example": "रात",
+      "why": "The English approximant r is not a tap."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(नहीं|मत)",
+      "note": "नहीं goes before the verb and needs no do-support. The copula often drops in negation."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "(^क्या\\s|\\?)",
+      "note": "Uses intonation or an optional initial क्या, with no inversion or do-support."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "(हूँ|है|हैं|हो|था|थी|थे)",
+      "note": "Comes at the end of the sentence and agrees with person. Its past forms also carry gender."
+    },
+    "past": {
+      "weight": 5,
+      "cue": "(ने\\s|गया|गई|गए|किया|लिया|दिया|था|थी|थे)",
+      "note": "Combines gendered perfective endings with ने ergativity and object agreement."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "(पास|यहाँ|वहाँ).*(है|हैं)",
+      "note": "Location comes first with no dummy 'there'. 'Have' is expressed as 'near me is' (मेरे पास … है)."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(में|पर)\\s",
+      "note": "Uses postpositions after the noun, which often triggers oblique noun forms."
+    }
+  },
+  "version": "0be2be2e8b60",
+  "generated": {
+    "stage_key": "8979c681f65552cf4fc16ddd3ff9eae3dd4c21ccea91f1113f578c6c512341d2",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

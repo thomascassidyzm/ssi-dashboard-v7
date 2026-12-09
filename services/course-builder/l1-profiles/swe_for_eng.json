@@ -1,0 +1,548 @@
+{
+  "course_code": "swe_for_eng",
+  "target_lang": "swe",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Jag vet inte",
+        "Ingen aning",
+        "Jag är inte säker"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Jag vet inte.",
+      "why": "Same word order as English minus 'do'; 'inte' just follows the verb."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Förlåt?",
+        "Va?",
+        "Jag förstår inte",
+        "Ursäkta?"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Förlåt, jag förstår inte.",
+      "why": "'Förlåt?' works like 'sorry?'; 'va?' is the everyday 'what?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Kan du säga det igen?",
+        "En gång till?",
+        "Vad sa du?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Kan du säga det igen?",
+      "why": "Maps word for word onto 'can you say it again?'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Långsammare, tack",
+        "Kan du prata långsammare?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Långsammare, tack.",
+      "why": "Swedish uses 'tack' where English says 'please'."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Jag lär mig svenska",
+        "Min svenska är inte så bra",
+        "Bara lite",
+        "Kan vi prata svenska?"
+      ],
+      "example_known": "I'm learning Swedish.",
+      "example_target": "Jag lär mig svenska.",
+      "why": "Swedes switch to English quickly; the disclaimer plus 'kan vi prata svenska?' keeps the talk in Swedish."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Vad heter … på svenska?",
+        "Hur säger man …?"
+      ],
+      "example_known": "What's the word for 'fork' in Swedish?",
+      "example_target": "Vad heter 'fork' på svenska?",
+      "why": "'Vad heter' ('what is called') is the natural one-chunk frame."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Förstår du?",
+        "Eller hur?",
+        "Förstår du vad jag menar?"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "Förstår du vad jag menar?",
+      "why": "'Eller hur?' is one invariant tag that covers 'right?' and 'you know?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "eh",
+        "öh",
+        "alltså",
+        "liksom",
+        "typ",
+        "ja"
+      ],
+      "example_known": "Well, I mean…",
+      "example_target": "Alltså…",
+      "why": "'Alltså' is the all-purpose Swedish turn-holder."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Vad betyder det?",
+        "Vad betyder …?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Vad betyder det?",
+      "why": "Has no 'does' and maps directly onto 'what means that?'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Kan jag få …?",
+        "Jag skulle vilja ha …",
+        "Jag tar …"
+      ],
+      "example_known": "Can I have a coffee?",
+      "example_target": "Kan jag få en kaffe?",
+      "why": "'Kan jag få' is the default polite order; 'jag vill ha' sounds blunt."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Var är …?",
+        "Var ligger …?",
+        "Finns det … här?"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "Var är toaletten?",
+      "why": "'Var är' covers everything; 'ligger' and 'finns det' come later."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Vad kostar det?",
+        "Hur mycket kostar det?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Vad kostar det?",
+      "why": "'What costs it?' is a short fixed chunk."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Får jag …?",
+        "Kan jag …?",
+        "Går det bra om jag …?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Får jag sitta här?",
+      "why": "'Får jag' is 'may I' and is the natural permission frame."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Vad händer?",
+        "Vad är det som händer?",
+        "Läget?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Vad händer?",
+      "why": "Two words; 'läget?' is the casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "tack",
+        "tack så mycket",
+        "varsågod",
+        "ingen fara",
+        "snälla"
+      ],
+      "example_known": "A coffee, please.",
+      "example_target": "En kaffe, tack.",
+      "why": "'Tack' does the work of 'please'; 'snälla' sounds pleading."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Jag behöver …",
+        "Jag måste …"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Jag måste gå.",
+      "why": "'Behöver' is need + noun; 'måste' is have to + verb."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "När …?",
+        "Hur dags …?",
+        "Hur länge …?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "När öppnar det?",
+      "why": "'När' plus inverted verb avoids clock-time phrasing."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Ja",
+        "Jo",
+        "Precis",
+        "Absolut",
+        "Visst",
+        "Exakt"
+      ],
+      "example_known": "Exactly.",
+      "example_target": "Precis.",
+      "why": "'Precis' is the everyday 'exactly/totally'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Mm",
+        "Ja",
+        "Jaha",
+        "Okej",
+        "Jaså?"
+      ],
+      "example_known": "Oh, I see.",
+      "example_target": "Jaha.",
+      "why": "'Jaha' covers 'oh I see'; a short (even inhaled) 'ja' is the normal listening noise."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Oj!",
+        "Vad bra!",
+        "Vad kul!",
+        "Åh nej!",
+        "Va?",
+        "Wow!"
+      ],
+      "example_known": "That's great!",
+      "example_target": "Vad bra!",
+      "why": "One frame, 'vad' + adjective, gives every reaction."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "eller hur?",
+        "va?",
+        "visst?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Det är kallt, eller hur?",
+      "why": "One invariant tag replaces all English auxiliary tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Jag tycker att …",
+        "Jag tror att …",
+        "Enligt mig …"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Jag tycker att det är bra.",
+      "why": "'Tycker' is opinion and 'tror' is belief; English 'think' splits in two."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Jag också",
+        "Inte jag heller",
+        "Samma här"
+      ],
+      "example_known": "Me neither.",
+      "example_target": "Inte jag heller.",
+      "why": "Fixed chunks with no auxiliary matching ('so do I')."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "lite",
+        "typ",
+        "kanske",
+        "ganska",
+        "bara"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Det är lite dyrt.",
+      "why": "'Lite' and 'typ' slot in like 'a bit' and 'kind of'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Och du?",
+        "Än du?",
+        "Vad tycker du?"
+      ],
+      "example_known": "And you?",
+      "example_target": "Och du?",
+      "why": "Two words, identical to English."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Inte riktigt",
+        "Jag vet inte…",
+        "Kanske, men…",
+        "Ja, men…"
+      ],
+      "example_known": "Not really.",
+      "example_target": "Inte riktigt.",
+      "why": "Direct equivalents with the same hedging feel."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "så",
+        "alltså",
+        "förresten",
+        "faktiskt",
+        "i alla fall",
+        "jaha"
+      ],
+      "example_known": "By the way, I'm going home.",
+      "example_target": "Förresten, jag går hem.",
+      "why": "Set off with a pause they avoid V2 inversion; integrated 'så' needs 'så går jag'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "v2_inversion",
+      "label": "Verb-second inversion",
+      "weight": 4,
+      "cue": "^(idag|nu|sen|sedan|där|här|då|så|imorgon|igår) [a-zåäö]+ (jag|du|han|hon|vi|ni|de|det)\\b",
+      "example": "Idag går jag hem.",
+      "why": "English keeps subject-verb order; Swedish puts the verb second after any fronted element."
+    },
+    {
+      "id": "subclause_negation",
+      "label": "Inte before verb in subclauses",
+      "weight": 3,
+      "cue": "\\b(att|som|om|när|eftersom) (jag|du|han|hon|vi|ni|de|det) (inte|aldrig)\\b",
+      "example": "…att jag inte vet.",
+      "why": "Negation moves in front of the verb in subclauses, unlike main clauses."
+    },
+    {
+      "id": "definite_suffix",
+      "label": "Definite article as suffix",
+      "weight": 2,
+      "cue": "[a-zåäö]{2,}(en|et|na)\\b",
+      "example": "huset, bilen",
+      "why": "'The' is glued onto the end of the noun, which is easy to miss."
+    },
+    {
+      "id": "en_ett",
+      "label": "Two genders: en/ett",
+      "weight": 3,
+      "cue": "\\b(en|ett)\\b",
+      "example": "en bil, ett hus",
+      "why": "English has one 'a'; the gender ripples into adjectives and endings."
+    },
+    {
+      "id": "double_definite",
+      "label": "Double definiteness",
+      "weight": 2,
+      "cue": "\\b(den|det|de) [a-zåäö]+a [a-zåäö]+(en|et|na)\\b",
+      "example": "det stora huset",
+      "why": "'The' appears twice, so English speakers drop one."
+    },
+    {
+      "id": "adjective_agreement",
+      "label": "Adjective -t/-a endings",
+      "weight": 2,
+      "cue": "\\bett [a-zåäö]+t [a-zåäö]+",
+      "example": "ett stort hus",
+      "why": "English adjectives never change form."
+    },
+    {
+      "id": "tycker_tror",
+      "label": "tycker/tror/tänker split",
+      "weight": 3,
+      "cue": "\\b(tycker|tror|tänker)\\b",
+      "example": "Jag tycker om det.",
+      "why": "English 'think' maps to three verbs, and 'tycker om' means 'like'."
+    },
+    {
+      "id": "s_verbs",
+      "label": "Deponent and passive -s verbs",
+      "weight": 3,
+      "cue": "\\b(finns|hoppas|behövs|minns|syns|hörs|låtsas)\\b",
+      "example": "Det finns kaffe.",
+      "why": "A final -s that looks plural is actually a verb form."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 2,
+      "cue": "\\b(eventuellt|fart|rolig|glass|kiss|semester|gift)\\b",
+      "example": "Det var roligt!",
+      "why": "'Rolig' means fun, 'glass' ice cream, 'eventuellt' possibly, 'gift' married or poison."
+    },
+    {
+      "id": "jo_answer",
+      "label": "jo to negative questions",
+      "weight": 2,
+      "cue": "\\bjo\\b",
+      "example": "Kommer du inte? – Jo!",
+      "why": "English has no word that contradicts a negative question."
+    },
+    {
+      "id": "var_vart",
+      "label": "var vs vart (where vs where to)",
+      "weight": 2,
+      "cue": "\\b(var|vart|hit|dit)\\b",
+      "example": "Vart ska du?",
+      "why": "Location and direction are different words in Swedish."
+    },
+    {
+      "id": "ska_future",
+      "label": "ska / kommer att future",
+      "weight": 2,
+      "cue": "\\b(ska|kommer att)\\b",
+      "example": "Jag ska åka imorgon.",
+      "why": "Neither form is 'will'; 'ska' is a plan, and present tense often does future."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "sj_sound",
+      "label": "sj-sound",
+      "weight": 4,
+      "cue": "(sj|skj|stj|sch|sk[eiyäö])",
+      "example": "sju",
+      "why": "This breathy fricative has no English equivalent."
+    },
+    {
+      "id": "tj_sound",
+      "label": "tj-sound",
+      "weight": 3,
+      "cue": "(tj|kj|\\bk[eiyäö])",
+      "example": "kyrka",
+      "why": "Soft k sounds 'sh'-like, so English speakers say a hard k."
+    },
+    {
+      "id": "soft_g",
+      "label": "Soft g as j",
+      "weight": 3,
+      "cue": "\\bg[eiyäö]",
+      "example": "göra",
+      "why": "g before front vowels is 'y'-like, against the spelling instinct."
+    },
+    {
+      "id": "silent_initial",
+      "label": "Silent d/g/h/l before j",
+      "weight": 3,
+      "cue": "\\b(dj|gj|hj|lj)",
+      "example": "hjälp",
+      "why": "English speakers pronounce the silent first letter."
+    },
+    {
+      "id": "front_rounded",
+      "label": "y and u vowels",
+      "weight": 4,
+      "cue": "[yu]",
+      "example": "ny hus",
+      "why": "Rounded front vowels don't exist in English; y and u get merged with i and oo."
+    },
+    {
+      "id": "aao_vowels",
+      "label": "å ä ö",
+      "weight": 3,
+      "cue": "[åäö]",
+      "example": "går här öl",
+      "why": "These are new letters and new vowel qualities."
+    },
+    {
+      "id": "o_as_u",
+      "label": "o often sounds like oo",
+      "weight": 3,
+      "cue": "o",
+      "example": "bok",
+      "why": "Long o is /u:/, not English 'oh'."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Long vs short vowel",
+      "weight": 3,
+      "cue": "(tt|ll|mm|nn|ss|kk|pp|ck)",
+      "example": "tak / tack",
+      "why": "Length changes meaning and is signalled by the doubled consonant."
+    },
+    {
+      "id": "retroflex",
+      "label": "Retroflex rs/rt/rd/rn",
+      "weight": 2,
+      "cue": "r[stdnl]",
+      "example": "först kort",
+      "why": "r merges with the next consonant (rs becomes 'sh')."
+    },
+    {
+      "id": "pitch_accent",
+      "label": "Tonal word accent",
+      "weight": 2,
+      "cue": "[a-zåäö]{2,}(a|e|ar|er|or)\\b",
+      "example": "anden / anden",
+      "why": "A two-peak melody on many two-syllable words is alien to English."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped or rolled r",
+      "weight": 2,
+      "cue": "r",
+      "example": "rör",
+      "why": "The English approximant r sounds foreign, especially after vowels."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\b(inte|aldrig|ingen|inget|inga)\\b",
+      "note": "No do-support ('jag vet inte'), but 'inte' moves before the verb in subclauses."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "^(är|har|kan|vill|ska|får|måste|vet|talar|pratar|bor|gillar|finns)\\s+(du|ni|han|hon|det|vi|de|jag)\\b",
+      "note": "Simple verb-first inversion with no 'do'; easy once heard."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "(^|\\s)(är|var|varit)(\\s|$|[.,!?])",
+      "note": "'Är' is invariant for all persons, which is easier than English."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "[a-zåäö]+(ade|de|te|dde)\\b|\\b(hade|gick|kom|sa|såg|gjorde|fick|tog)\\b",
+      "note": "Four weak endings plus many strong verbs; no person marking helps."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bdet finns\\b",
+      "note": "'Det finns' (lit. 'it is found') replaces 'there is/are'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(ligger|står|sitter|finns) (i|på|vid|hos)(\\s|$)",
+      "note": "Positional verbs (ligger/står/sitter) replace 'is', and i/på split differently from in/on."
+    }
+  },
+  "version": "3340306630e3",
+  "generated": {
+    "stage_key": "00549fbe3ba31a4f740dcdbe90482ee92ce253e9dbff8a130d9115ac5127a277",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

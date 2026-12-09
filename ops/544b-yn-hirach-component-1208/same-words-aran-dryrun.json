@@ -1,0 +1,2494 @@
+{
+ "report": {
+  "voiceId": "human_aran_cym_n",
+  "at": "2026-12-08T11:31:06.179Z",
+  "apply": false,
+  "takes": 11506,
+  "planned": 165,
+  "courses": {}
+ },
+ "plan": {
+  "voiceId": "human_aran_cym_n",
+  "takes": 11506,
+  "slots": 165,
+  "byCourse": {
+   "cym_nnew_for_eng": [
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wyt ti’n licio’r llyfr ’na?",
+     "takeText": "wyt ti’n licio’r llyfr ’na?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 90,
+      "slot": "target2",
+      "audio_id": "d38c0be4-8165-4010-8464-479b68a2c8a9",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "do, wnes i ei fwynhau neithiwr",
+     "takeText": "do, wnes i ei fwynhau neithiwr",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 92,
+      "slot": "target2",
+      "audio_id": "314b8c3e-1e00-4d99-ba50-bed404dbad7b",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnes i ei fwynhau yn fawr iawn",
+     "takeText": "wnes i ei fwynhau yn fawr iawn",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 93,
+      "slot": "target2",
+      "audio_id": "e18aa190-61a0-4c6f-b3e4-4cc7d5b45c58",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "gest ti amser da ar y penwythnos?",
+     "takeText": "gest ti amser da ar y penwythnos?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 94,
+      "slot": "target2",
+      "audio_id": "cf6fd8e7-df54-409a-9d1c-89b1d735924e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "es i allan nos Sadwrn efo ychydig o ffrindiau",
+     "takeText": "es i allan nos Sadwrn efo ychydig o ffrindiau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 95,
+      "slot": "target2",
+      "audio_id": "e9da85d5-140c-47d5-aee1-fa9437e3be41",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "weles i ychydig o ffrindiau",
+     "takeText": "weles i ychydig o ffrindiau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 96,
+      "slot": "target2",
+      "audio_id": "bd789f94-70b9-4528-b36f-32d1b9c6ac22",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "do, ges i amser da",
+     "takeText": "do, ges i amser da",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 97,
+      "slot": "target2",
+      "audio_id": "dca71f7c-271e-4f5b-8b60-42f010439900",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "gwydrad neu ddau o ddŵr",
+     "takeText": "gwydrad neu ddau o ddŵr",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 98,
+      "slot": "target2",
+      "audio_id": "22a4df5f-18b1-4c6e-a562-217a011d197e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i ’di dysgu llawer yn barod",
+     "takeText": "dw i ’di dysgu llawer yn barod",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 99,
+      "slot": "target2",
+      "audio_id": "0a6ed66c-8eb9-49f5-932e-869c349e2481",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’n hapus efo faint dw i ’di dysgu",
+     "takeText": "dw i’n hapus efo faint dw i ’di dysgu",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 100,
+      "slot": "target2",
+      "audio_id": "c9ba4cc4-3173-4f8d-86bd-f45134795997",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i ’di gwneud llawer mewn amser byr",
+     "takeText": "dw i ’di gwneud llawer mewn amser byr",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 101,
+      "slot": "target2",
+      "audio_id": "4db10575-bf25-44f2-8b6c-fb75b33474f2",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’n teimlo bo’ fi ’di dysgu llawer",
+     "takeText": "dw i’n teimlo bo’ fi ’di dysgu llawer",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 102,
+      "slot": "target2",
+      "audio_id": "9a85991c-8aa7-4d94-b331-6bbd2eae0d24",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "sut wyt ti’n teimlo am y penwythnos?",
+     "takeText": "sut wyt ti’n teimlo am y penwythnos?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 103,
+      "slot": "target2",
+      "audio_id": "f222d0fb-3d19-4b57-969d-38653c3aedd4",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’n synnu at be’ ddudest ti",
+     "takeText": "dw i’n synnu at be’ ddudest ti",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 104,
+      "slot": "target2",
+      "audio_id": "5ba6d898-4129-4a42-a17b-684f7e89a929",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnes i ddim gwneud llawer ddydd Gwener",
+     "takeText": "wnes i ddim gwneud llawer ddydd Gwener",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 105,
+      "slot": "target2",
+      "audio_id": "91fd4278-ecd2-460e-bd5f-34d2838f264f",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oedd yn braf ymlacio am dipyn",
+     "takeText": "oedd yn braf ymlacio am dipyn",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 106,
+      "slot": "target2",
+      "audio_id": "2778512b-e56f-4fab-b43d-3190fddd4651",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnes i wylio’r ffilm ’na neithiwr",
+     "takeText": "wnes i wylio’r ffilm ’na neithiwr",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 107,
+      "slot": "target2",
+      "audio_id": "8f8b968b-1a6a-4b2d-ba7b-c79146d60504",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnest ti wylio bach o deledu neithiwr?",
+     "takeText": "wnest ti wylio bach o deledu neithiwr?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 109,
+      "slot": "target2",
+      "audio_id": "c1fad290-4fb6-45e8-8b3e-89a24a621828",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnest ti wylio’r pêl-droed ar y teledu?",
+     "takeText": "wnest ti wylio’r pêl-droed ar y teledu?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 110,
+      "slot": "target2",
+      "audio_id": "a8fae7fe-d341-458a-83d5-c1ce039c5142",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae’n mynd yn eitha’ cyflym, tydy?",
+     "takeText": "mae’n mynd yn eitha’ cyflym, tydy?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 111,
+      "slot": "target2",
+      "audio_id": "0a9ba33e-6d10-4c22-98d7-ec734a77ec80",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ wnei di bnawn dydd Sul?",
+     "takeText": "be’ wnei di bnawn dydd Sul?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 112,
+      "slot": "target2",
+      "audio_id": "64525038-9119-4466-82ca-27fa9473171d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’n mynd i wylio’r pêl-droed yfory",
+     "takeText": "dw i’n mynd i wylio’r pêl-droed yfory",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 113,
+      "slot": "target2",
+      "audio_id": "acba1f3d-f00f-480b-aa12-c2df09a7891f",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "well gen i ddeud wrth fy mam bore ’fory",
+     "takeText": "well gen i ddeud wrth fy mam bore ’fory",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 114,
+      "slot": "target2",
+      "audio_id": "1487d486-53aa-4906-b994-73d4db3ecad5",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ddylwn i ddim gofyn achos dydy hi ddim yn licio fo",
+     "takeText": "ddylwn i ddim gofyn achos dydy hi ddim yn licio fo",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 115,
+      "slot": "target2",
+      "audio_id": "1cc19931-65e8-43ee-bb90-3aff9d597a99",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae pawb angen ymarfer weithiau",
+     "takeText": "mae pawb angen ymarfer weithiau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 116,
+      "slot": "target2",
+      "audio_id": "2f97f479-fc89-44dc-9dcc-475b2573ea67",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’n synnu at hynna",
+     "takeText": "dw i’n synnu at hynna",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 118,
+      "slot": "target2",
+      "audio_id": "047b8b60-d04e-423b-a162-cbc0b2c2f300",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ges i ddigon i yfed",
+     "takeText": "ges i ddigon i yfed",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 119,
+      "slot": "target2",
+      "audio_id": "5e29fdae-c709-44a4-8f09-75262e1a4dde",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wyt ti ’di cael digon i yfed?",
+     "takeText": "wyt ti ’di cael digon i yfed?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 120,
+      "slot": "target2",
+      "audio_id": "d69a048f-0a03-481a-8b69-7a1169a968ec",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ wnei di benwythnos nesa’?",
+     "takeText": "be’ wnei di benwythnos nesa’?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 121,
+      "slot": "target2",
+      "audio_id": "0b23557e-acb1-4044-8384-290259cdd8de",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "bwyta rhywbeth",
+     "takeText": "bwyta rhywbeth",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 122,
+      "slot": "target2",
+      "audio_id": "5efdc63d-838f-4fe5-afea-043882ce2bb3",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wela i chdi yno yn nes ymlaen pan ti’n barod",
+     "takeText": "wela i chdi yno yn nes ymlaen pan ti’n barod",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 123,
+      "slot": "target2",
+      "audio_id": "ebba71b8-51a3-44be-83f0-e13b49e1c437",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wyt ti’n barod i fynd rŵan?",
+     "takeText": "wyt ti’n barod i fynd rŵan?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 124,
+      "slot": "target2",
+      "audio_id": "0ed67b08-d31c-459b-87e4-3908d3d753af",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "yndw, dw i’n barod i wneud mwy",
+     "takeText": "yndw, dw i’n barod i wneud mwy",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 125,
+      "slot": "target2",
+      "audio_id": "57b1d3b4-e999-4e77-afbf-3f1b06e93be1",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae rhai pobl isio aros am fy mam",
+     "takeText": "mae rhai pobl isio aros am fy mam",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 126,
+      "slot": "target2",
+      "audio_id": "2f7789fa-c01c-4611-8566-20ca02c3df3c",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae’n bwysig bwyta digon",
+     "takeText": "mae’n bwysig bwyta digon",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 127,
+      "slot": "target2",
+      "audio_id": "21c5bc68-e3e0-4c30-b641-2019f18c2b4b",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnes i ddim gwneud gormod penwythnos diwetha’",
+     "takeText": "wnes i ddim gwneud gormod penwythnos diwetha’",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 128,
+      "slot": "target2",
+      "audio_id": "d9206c23-f849-4b83-80df-3384fc0fd1d5",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "gest ti ormod i fwyta penwythnos diwetha’, clywes i",
+     "takeText": "gest ti ormod i fwyta penwythnos diwetha’, clywes i",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 129,
+      "slot": "target2",
+      "audio_id": "0116739e-c24a-439c-89a6-eb277fcc2c82",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "clywes i bo’ ti’n mynd i aros",
+     "takeText": "clywes i bo’ ti’n mynd i aros",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 130,
+      "slot": "target2",
+      "audio_id": "dc32f6c0-d7bf-4d31-a5b5-ff5ba0da2f2b",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae’n bosib y wela i chdi yno",
+     "takeText": "mae’n bosib y wela i chdi yno",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 131,
+      "slot": "target2",
+      "audio_id": "7374cf30-176c-4ebb-b245-66a92e85cc8a",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ti’n gwneud cymaint â phosib",
+     "takeText": "ti’n gwneud cymaint â phosib",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 132,
+      "slot": "target2",
+      "audio_id": "45055b7b-709c-476c-b3f0-36a49c4bc46b",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i isio gwneud mwy yn aml",
+     "takeText": "dw i isio gwneud mwy yn aml",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 133,
+      "slot": "target2",
+      "audio_id": "b646b3d7-2f29-4db1-8080-0c02678a2e0d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "paid ag aros i mi ddechrau",
+     "takeText": "paid ag aros i mi ddechrau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 134,
+      "slot": "target2",
+      "audio_id": "57a7072a-1cf2-4f59-a3c4-521b508216b1",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "o’n i’n mynd i fwyta cymaint â phosib",
+     "takeText": "o’n i’n mynd i fwyta cymaint â phosib",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 135,
+      "slot": "target2",
+      "audio_id": "a22590a1-bce7-41e1-8d51-258e1721c5cf",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "chlywes i ddim beth oedd hi isio",
+     "takeText": "chlywes i ddim beth oedd hi isio",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 136,
+      "slot": "target2",
+      "audio_id": "6ea69d54-afbc-4fed-9fae-59222297ac5b",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "chest ti ddim digon i’w yfed",
+     "takeText": "chest ti ddim digon i’w yfed",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 137,
+      "slot": "target2",
+      "audio_id": "7cacd139-5803-4e1c-a07f-4e16b63acf7f",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ai eich plant chi ydy rheina?",
+     "takeText": "ai eich plant chi ydy rheina?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 138,
+      "slot": "target2",
+      "audio_id": "0a715769-07da-4173-a7ea-ea26fd4a6ae4",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw’n hapus",
+     "takeText": "maen nhw’n hapus",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 139,
+      "slot": "target2",
+      "audio_id": "a1d24c5c-4a24-4e18-8f4e-b52cd0840520",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw’n edrych fel llond llaw go iawn",
+     "takeText": "maen nhw’n edrych fel llond llaw go iawn",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 140,
+      "slot": "target2",
+      "audio_id": "6c935bee-4847-40fe-bfb2-d83644dbc21b",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "pa mor hen ydyn nhw?",
+     "takeText": "pa mor hen ydyn nhw?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 141,
+      "slot": "target2",
+      "audio_id": "26773c56-4ff2-41fe-aa2c-ec54b0192864",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae’r hynaf yn ddeg rŵan",
+     "takeText": "mae’r hynaf yn ddeg rŵan",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 142,
+      "slot": "target2",
+      "audio_id": "35d05e7a-bfc6-43b8-b5a7-e838f420b263",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oedd y llall isio mynd",
+     "takeText": "oedd y llall isio mynd",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 143,
+      "slot": "target2",
+      "audio_id": "fe3c05f9-ac69-4c39-86ae-b8be2812aa14",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ddudodd yr hogan bo’ ti’n licio’r ffilm ’na",
+     "takeText": "ddudodd yr hogan bo’ ti’n licio’r ffilm ’na",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 144,
+      "slot": "target2",
+      "audio_id": "ad889530-d8b8-4553-951c-e7fe0b96d667",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae honna yn bump rŵan",
+     "takeText": "mae honna yn bump rŵan",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 145,
+      "slot": "target2",
+      "audio_id": "150e09a0-4d8d-49bb-a7ea-b1262e7a64be",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae’r hogyn yn bymtheg",
+     "takeText": "mae’r hogyn yn bymtheg",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 146,
+      "slot": "target2",
+      "audio_id": "5b44daed-bc97-421c-8e13-5acf8745b705",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oes gynnoch chi blant eich hunain?",
+     "takeText": "oes gynnoch chi blant eich hunain?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 147,
+      "slot": "target2",
+      "audio_id": "e75316ea-a73e-4663-ac7e-49c7ba755eb2",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "na, sgynnon ni ddim un hogyn",
+     "takeText": "na, sgynnon ni ddim un hogyn",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 148,
+      "slot": "target2",
+      "audio_id": "23b75a9b-fd68-4137-8097-31aaf8e37c6a",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oes, mae gynnon ni un hogyn",
+     "takeText": "oes, mae gynnon ni un hogyn",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 149,
+      "slot": "target2",
+      "audio_id": "79003014-3fe6-4038-8249-9fa9bd9b94df",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw’n edrych yn fywiog ond dyna blant i chi",
+     "takeText": "maen nhw’n edrych yn fywiog ond dyna blant i chi",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 150,
+      "slot": "target2",
+      "audio_id": "b9060f70-ed46-4a22-8dc1-f2b23ca034b9",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "fyddan ni ddim isio nhw’n wahanol o gwbl",
+     "takeText": "fyddan ni ddim isio nhw’n wahanol o gwbl",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 151,
+      "slot": "target2",
+      "audio_id": "087846de-79a7-4edf-aebf-01f2465fab45",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae gynnon ni ddwy hogan a dau hogyn",
+     "takeText": "mae gynnon ni ddwy hogan a dau hogyn",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 152,
+      "slot": "target2",
+      "audio_id": "a014b7a4-db8e-428a-95ff-c89d7ed9ae65",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "yr hogan ydy’r fenga",
+     "takeText": "yr hogan ydy’r fenga",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 153,
+      "slot": "target2",
+      "audio_id": "d025bde4-dce7-44ab-a807-f01c9c14c651",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae ein plant ni wedi tyfu i fyny",
+     "takeText": "mae ein plant ni wedi tyfu i fyny",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 154,
+      "slot": "target2",
+      "audio_id": "cb063302-5879-47a8-b4d3-671a5528634d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "na, sgynnon ni ddim merch yn ei hugeiniau",
+     "takeText": "na, sgynnon ni ddim merch yn ei hugeiniau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 155,
+      "slot": "target2",
+      "audio_id": "40e5bb7b-d8f9-4f44-927d-49da2208d684",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dach chi ddim yn edrych yn ddigon hen",
+     "takeText": "dach chi ddim yn edrych yn ddigon hen",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 156,
+      "slot": "target2",
+      "audio_id": "debf2a12-84ad-47ad-bd66-a0c57fdf7041",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dan ni ddim yn gweld nhw’n aml y dyddiau hyn",
+     "takeText": "dan ni ddim yn gweld nhw’n aml y dyddiau hyn",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 157,
+      "slot": "target2",
+      "audio_id": "32ea3684-df0a-4c2e-847f-8d3cf49cc69e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oes gynnoch chi fab yn ei dridegau?",
+     "takeText": "oes gynnoch chi fab yn ei dridegau?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 158,
+      "slot": "target2",
+      "audio_id": "cdf6f8eb-220f-4871-9aa1-4bccbb1fe9c7",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae ein merch ni yn gweithio fel athrawes",
+     "takeText": "mae ein merch ni yn gweithio fel athrawes",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 159,
+      "slot": "target2",
+      "audio_id": "edcf7ca7-54bf-4aa6-a632-5ca588ef8c11",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "felly dan ni ddim yn gweld nhw",
+     "takeText": "felly dan ni ddim yn gweld nhw",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 160,
+      "slot": "target2",
+      "audio_id": "d2c025dd-796c-4788-ae97-fc4bf01fb0ed",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw’n tyfu i fyny mor gyflym, tydyn nhw?",
+     "takeText": "maen nhw’n tyfu i fyny mor gyflym, tydyn nhw?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 161,
+      "slot": "target2",
+      "audio_id": "61ffd928-f624-4621-be0a-fba33cd0bbbf",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae’n mynd heibio mor gyflym",
+     "takeText": "mae’n mynd heibio mor gyflym",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 162,
+      "slot": "target2",
+      "audio_id": "3159e99b-ffc6-4c2a-ae10-ab2820124a1e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "hedfan heibio",
+     "takeText": "hedfan heibio",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 163,
+      "slot": "target2",
+      "audio_id": "96daedc9-15d0-4f02-ba99-26f2dea57a7d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’n cofio pan oeddan nhw’n ifanc",
+     "takeText": "dw i’n cofio pan oeddan nhw’n ifanc",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 164,
+      "slot": "target2",
+      "audio_id": "55099a44-6beb-4719-9ae4-114863ff63cb",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae hi’n gweithio i’r cyngor",
+     "takeText": "mae hi’n gweithio i’r cyngor",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 166,
+      "slot": "target2",
+      "audio_id": "b653725c-ef51-4f9c-9b34-fc83473bc2e5",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dach chi ’di clywed y syniad diweddara?",
+     "takeText": "dach chi ’di clywed y syniad diweddara?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 167,
+      "slot": "target2",
+      "audio_id": "40d11082-27b6-4765-b59f-927c5859212d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ maen nhw isio rŵan?",
+     "takeText": "be’ maen nhw isio rŵan?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 168,
+      "slot": "target2",
+      "audio_id": "0cb74eda-cebc-4ab7-9c5c-e4d57ab576bb",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw isio treulio mwy o amser yn gweithio adre",
+     "takeText": "maen nhw isio treulio mwy o amser yn gweithio adre",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 169,
+      "slot": "target2",
+      "audio_id": "608192f8-f3c9-47b8-9d8f-2fe2514745a5",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw isio treulio amser yn cyfarfod fel grŵp",
+     "takeText": "maen nhw isio treulio amser yn cyfarfod fel grŵp",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 170,
+      "slot": "target2",
+      "audio_id": "63e28a03-8a29-480a-b336-d128b1992ed4",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw’n deud bo’ nhw isio gwneud yn siŵr bo’ ni’n gorffen popeth",
+     "takeText": "maen nhw’n deud bo’ nhw isio gwneud yn siŵr bo’ ni’n gorffen popeth",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 171,
+      "slot": "target2",
+      "audio_id": "ff3c21f5-eac7-4dd8-8a84-8f5514d277e0",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw isio i ni dreulio llai o amser yn gweithio adre",
+     "takeText": "maen nhw isio i ni dreulio llai o amser yn gweithio adre",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 172,
+      "slot": "target2",
+      "audio_id": "702d845a-fbaf-47aa-ade9-9573bbc695a2",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw isio i ni wneud yn siŵr bo’ ni’n gorffen mewn pryd",
+     "takeText": "maen nhw isio i ni wneud yn siŵr bo’ ni’n gorffen mewn pryd",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 173,
+      "slot": "target2",
+      "audio_id": "e287417a-1052-41de-91c5-6b6a4e1bb5d4",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw’n meddwl bo’ ni angen trafod popeth",
+     "takeText": "maen nhw’n meddwl bo’ ni angen trafod popeth",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 174,
+      "slot": "target2",
+      "audio_id": "847315e0-910d-4d36-a9fe-c2bc8bbc1613",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae rhai ni isio trafod popeth",
+     "takeText": "mae rhai ni isio trafod popeth",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 175,
+      "slot": "target2",
+      "audio_id": "1680a58f-7e74-4a03-867e-cd24e5f097f9",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dan ni ddim yn gwybod beth maen nhw isio cyflawni",
+     "takeText": "dan ni ddim yn gwybod beth maen nhw isio cyflawni",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 176,
+      "slot": "target2",
+      "audio_id": "a65aafdd-6d7a-4db7-9d74-9f36643734cd",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "maen nhw’n trio newid popeth",
+     "takeText": "maen nhw’n trio newid popeth",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 179,
+      "slot": "target2",
+      "audio_id": "1b733734-b311-40d6-8b21-95b093401a2b",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oedd yn mynd i newid",
+     "takeText": "oedd yn mynd i newid",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 180,
+      "slot": "target2",
+      "audio_id": "1385c6f3-7e25-4af5-b23e-fa638328d226",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ oedd yn mynd i newid",
+     "takeText": "be’ oedd yn mynd i newid",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 181,
+      "slot": "target2",
+      "audio_id": "21eaf310-a853-44c2-b5b8-707add0efa72",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oeddan ni isio gwybod be’ oedd yn mynd i newid",
+     "takeText": "oeddan ni isio gwybod be’ oedd yn mynd i newid",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 182,
+      "slot": "target2",
+      "audio_id": "898789d6-5a7b-4335-92f2-75f563b7ed22",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oeddan ni isio gwybod be’ oedd yn mynd i ddigwydd",
+     "takeText": "oeddan ni isio gwybod be’ oedd yn mynd i ddigwydd",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 183,
+      "slot": "target2",
+      "audio_id": "f504ff85-4564-470f-aee2-751dee61ab1e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "doeddan nhw ddim isio esbonio be’ oedd yn digwydd",
+     "takeText": "doeddan nhw ddim isio esbonio be’ oedd yn digwydd",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 184,
+      "slot": "target2",
+      "audio_id": "ff5e4222-2643-49dd-8f63-0f2621343b38",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ddudon nhw wrthon ni bo’ nhw ddim isio esbonio",
+     "takeText": "ddudon nhw wrthon ni bo’ nhw ddim isio esbonio",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 185,
+      "slot": "target2",
+      "audio_id": "22cd8b35-78a1-4d84-872c-6f1c50f10fa1",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oeddan nhw isio gofyn am help",
+     "takeText": "oeddan nhw isio gofyn am help",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 186,
+      "slot": "target2",
+      "audio_id": "cd900831-5f59-4cb2-ae80-60fe55b23f65",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "bydden ni’n licio gofyn i chi am help",
+     "takeText": "bydden ni’n licio gofyn i chi am help",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 187,
+      "slot": "target2",
+      "audio_id": "40ae36b2-9621-44ae-8b3f-8e1689846313",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "doeddan ni ddim yn gwybod beth i ofyn iddyn nhw",
+     "takeText": "doeddan ni ddim yn gwybod beth i ofyn iddyn nhw",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 188,
+      "slot": "target2",
+      "audio_id": "c33e591e-9bd8-4371-8d5a-f31cf64486a0",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oeddan ni’n siarad am beth oeddan nhw isio",
+     "takeText": "oeddan ni’n siarad am beth oeddan nhw isio",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 189,
+      "slot": "target2",
+      "audio_id": "be23bc9f-bd3b-403d-a249-90b868fa6429",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oeddan ni i gyd yn meddwl y dylen nhw drio ffeindio ffordd well i wneud o",
+     "takeText": "oeddan ni i gyd yn meddwl y dylen nhw drio ffeindio ffordd well i wneud o",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 190,
+      "slot": "target2",
+      "audio_id": "dc01d912-e9ba-4b07-890b-85117126eb0d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dan ni isio iddyn nhw dreulio mwy o amser yn gweithio",
+     "takeText": "dan ni isio iddyn nhw dreulio mwy o amser yn gweithio",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 191,
+      "slot": "target2",
+      "audio_id": "fd0b4d68-42e0-4566-a48b-586ac018525f",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dan ni isio iddyn nhw wneud yn siŵr amdani",
+     "takeText": "dan ni isio iddyn nhw wneud yn siŵr amdani",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 192,
+      "slot": "target2",
+      "audio_id": "f92daaa4-ed2d-4350-ab71-be609f465296",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ti’n teimlo’n hapus",
+     "takeText": "ti’n teimlo’n hapus",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 193,
+      "slot": "target2",
+      "audio_id": "e7cbeea8-11be-489a-b073-fcb9155b5d02",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "gest ti amser da neithiwr?",
+     "takeText": "gest ti amser da neithiwr?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 194,
+      "slot": "target2",
+      "audio_id": "9119b9ad-672b-4af8-8719-dec918123395",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnest ti ddarllen y llyfr ’na oeddan ni’n siarad amdano fo?",
+     "takeText": "wnest ti ddarllen y llyfr ’na oeddan ni’n siarad amdano fo?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 196,
+      "slot": "target2",
+      "audio_id": "827bb76b-65bf-4ce2-918d-9953a376fccc",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ oeddat ti’n meddwl am y ffilm?",
+     "takeText": "be’ oeddat ti’n meddwl am y ffilm?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 197,
+      "slot": "target2",
+      "audio_id": "2a6391f2-88c3-4d7e-a77b-1784b074b206",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ ti’n mynd i wneud ar y penwythnos?",
+     "takeText": "be’ ti’n mynd i wneud ar y penwythnos?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 198,
+      "slot": "target2",
+      "audio_id": "3dd7c25a-f5aa-4b88-a31b-6edeea8465c3",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wyt ti ’di clywed be’ dan ni’n mynd i wneud?",
+     "takeText": "wyt ti ’di clywed be’ dan ni’n mynd i wneud?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 199,
+      "slot": "target2",
+      "audio_id": "4a2e60ed-1672-4b54-9793-4fc3ff2a0bad",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "do’n i ddim isio aros amdanyn nhw",
+     "takeText": "do’n i ddim isio aros amdanyn nhw",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 201,
+      "slot": "target2",
+      "audio_id": "ac3d4867-160a-4e47-b5ee-161d526d1864",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dylwn i wneud rhywbeth arall",
+     "takeText": "dylwn i wneud rhywbeth arall",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 203,
+      "slot": "target2",
+      "audio_id": "0bcc2c17-27a6-4fae-9ee1-bce58d446657",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dach chi isio panad o de?",
+     "takeText": "dach chi isio panad o de?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 204,
+      "slot": "target2",
+      "audio_id": "9c20cb25-ecf1-4082-940d-fcb704a8f53d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ga i nôl rhywbeth arall i chi?",
+     "takeText": "ga i nôl rhywbeth arall i chi?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 205,
+      "slot": "target2",
+      "audio_id": "ce45ae17-0a55-49d3-9d10-aaf967d69dbe",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oeddach chi isio panad o de neu goffi",
+     "takeText": "oeddach chi isio panad o de neu goffi",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 206,
+      "slot": "target2",
+      "audio_id": "6db6332d-1483-4da1-a735-dd0681b58306",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ddudest ti bo’ ti isio llefrith efo dy goffi",
+     "takeText": "ddudest ti bo’ ti isio llefrith efo dy goffi",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 208,
+      "slot": "target2",
+      "audio_id": "fbcfa3a6-0931-495c-bf6b-dc9acfb4dfe3",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "o’n i’n meddwl i ti ddeud bo’ ti isio codi",
+     "takeText": "o’n i’n meddwl i ti ddeud bo’ ti isio codi",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 209,
+      "slot": "target2",
+      "audio_id": "9156895a-df8d-4ec6-93f7-ef6441f857ac",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "codi yn gynnar yn y bore",
+     "takeText": "codi yn gynnar yn y bore",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 210,
+      "slot": "target2",
+      "audio_id": "7ab97c2b-3de7-4cab-b514-a3a8c0130a48",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "gofyn i ti be’ oeddat ti’n meddwl",
+     "takeText": "gofyn i ti be’ oeddat ti’n meddwl",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 211,
+      "slot": "target2",
+      "audio_id": "a0a69db6-b3ca-4292-8512-0b95905a7419",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "fyddet ti’n licio mynd allan rhywben wythnos nesa’?",
+     "takeText": "fyddet ti’n licio mynd allan rhywben wythnos nesa’?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 212,
+      "slot": "target2",
+      "audio_id": "4bcd6bb3-efd9-4914-8a1b-82fa51f3d5e5",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dylet ti deimlo’n falch ohonot ti dy hun",
+     "takeText": "dylet ti deimlo’n falch ohonot ti dy hun",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 213,
+      "slot": "target2",
+      "audio_id": "3385cf8a-afa5-469d-a7e0-134a034abaee",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wyt ti’n siŵr mai dyna ydy’r peth gorau i’w wneud?",
+     "takeText": "wyt ti’n siŵr mai dyna ydy’r peth gorau i’w wneud?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 214,
+      "slot": "target2",
+      "audio_id": "a3cec43b-42e8-4e65-9f92-355fd467c369",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’m isio cymryd gormod o risg",
+     "takeText": "dw i’m isio cymryd gormod o risg",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 215,
+      "slot": "target2",
+      "audio_id": "b2032407-09ba-466e-b72f-82fe98b9dbbe",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "well i ti beidio cymryd gormod o risg",
+     "takeText": "well i ti beidio cymryd gormod o risg",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 216,
+      "slot": "target2",
+      "audio_id": "e610d32f-4f42-447a-9ca4-f75508f79c47",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ti’n cerdded i mewn i’r dref ar y penwythnos",
+     "takeText": "ti’n cerdded i mewn i’r dref ar y penwythnos",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 217,
+      "slot": "target2",
+      "audio_id": "d2feb7a3-1900-4390-8d0d-c6c5ab8f496a",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "bydd yn ofalus pan ti’n cerdded i’r ysgol",
+     "takeText": "bydd yn ofalus pan ti’n cerdded i’r ysgol",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 218,
+      "slot": "target2",
+      "audio_id": "0c85f2a5-131b-4ec7-b8d1-0d8f2f7a1803",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "paid trio gwneud o ar dy ben dy hun",
+     "takeText": "paid trio gwneud o ar dy ben dy hun",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 219,
+      "slot": "target2",
+      "audio_id": "e971993f-69c7-4f2e-bcb2-91e1ad7cfd2e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i wastad yn hapus i siarad Cymraeg",
+     "takeText": "dw i wastad yn hapus i siarad Cymraeg",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 220,
+      "slot": "target2",
+      "audio_id": "e8a00933-3e88-4972-9334-d92977ebc0c2",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ti’n gwybod bo’ fi wastad yn hapus i helpu, os lici di",
+     "takeText": "ti’n gwybod bo’ fi wastad yn hapus i helpu, os lici di",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 221,
+      "slot": "target2",
+      "audio_id": "69452fab-6422-4103-b1fb-dba7ea544798",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’n hapus i gerdded i mewn i’r dref efo chdi",
+     "takeText": "dw i’n hapus i gerdded i mewn i’r dref efo chdi",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 222,
+      "slot": "target2",
+      "audio_id": "9b7a0525-f953-40cc-bcf6-f65da0c6ff6e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "’swn i chdi fyddwn i ddim yn gwneud hynna ddydd Llun",
+     "takeText": "’swn i chdi fyddwn i ddim yn gwneud hynna ddydd Llun",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 223,
+      "slot": "target2",
+      "audio_id": "13fe9b15-c132-4771-a15b-c48655bc5b59",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oeddat ti isio rhoi fo iddo fo ddydd Llun",
+     "takeText": "oeddat ti isio rhoi fo iddo fo ddydd Llun",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 224,
+      "slot": "target2",
+      "audio_id": "36fbf637-6778-4900-bfb6-3cb338c1ee01",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mi driwn i roi amser iddo fo",
+     "takeText": "mi driwn i roi amser iddo fo",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 225,
+      "slot": "target2",
+      "audio_id": "321a406f-5d6c-4ac8-8c49-9fb3aff433bc",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mi driwn i helpu tasech chdi’n arafu",
+     "takeText": "mi driwn i helpu tasech chdi’n arafu",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 226,
+      "slot": "target2",
+      "audio_id": "8372fa9a-f9eb-41e3-a25c-5e97755421b6",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i’n fodlon dod â rhywbeth",
+     "takeText": "dw i’n fodlon dod â rhywbeth",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 227,
+      "slot": "target2",
+      "audio_id": "0b9eda83-e4a7-4f9a-b2d2-488a4a1f912e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "fyddech chi’n fodlon dod â rhywbeth arall?",
+     "takeText": "fyddech chi’n fodlon dod â rhywbeth arall?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 228,
+      "slot": "target2",
+      "audio_id": "20c2d257-38ef-4a3c-9480-9d7002661348",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "beth am i ni gael beth oeddan nhw isio?",
+     "takeText": "beth am i ni gael beth oeddan nhw isio?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 229,
+      "slot": "target2",
+      "audio_id": "afaf4d4a-cf6b-406e-a3c7-af2d32cea949",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ fyddet ti’n deud ’swn i’n gofyn i ti fynd allan?",
+     "takeText": "be’ fyddet ti’n deud ’swn i’n gofyn i ti fynd allan?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 230,
+      "slot": "target2",
+      "audio_id": "110ca88d-f159-4821-a97a-db7739b5c8a0",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ fyddet ti’n gwneud ’swn i’n gofyn i ti fynd allan?",
+     "takeText": "be’ fyddet ti’n gwneud ’swn i’n gofyn i ti fynd allan?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 231,
+      "slot": "target2",
+      "audio_id": "7c96112a-13bf-4c92-84a1-606e60d7d895",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i ddim isio rhoi unrhywbeth iddi hi ddydd Mawrth",
+     "takeText": "dw i ddim isio rhoi unrhywbeth iddi hi ddydd Mawrth",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 232,
+      "slot": "target2",
+      "audio_id": "768de45b-4118-4d2c-981f-57e450ca274b",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "awn ni i mewn i’r dref ddydd Mawrth?",
+     "takeText": "awn ni i mewn i’r dref ddydd Mawrth?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 233,
+      "slot": "target2",
+      "audio_id": "5ada005c-cbef-443c-b2f3-f844983376cf",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "be’ fyddet ti’n deud ’swn i’n gofyn i ti helpu fi efo’r trefniadau?",
+     "takeText": "be’ fyddet ti’n deud ’swn i’n gofyn i ti helpu fi efo’r trefniadau?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 234,
+      "slot": "target2",
+      "audio_id": "2bff8661-7c0a-4e95-9553-d751e2fdc603",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "o’n i isio iddi hi helpu chdi ddelio efo’r trefniadau",
+     "takeText": "o’n i isio iddi hi helpu chdi ddelio efo’r trefniadau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 235,
+      "slot": "target2",
+      "audio_id": "b91190f7-aa09-423d-9343-4693c696440d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "awn ni mor fuan â phosib?",
+     "takeText": "awn ni mor fuan â phosib?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 237,
+      "slot": "target2",
+      "audio_id": "863f98df-ec78-4e80-a9bc-517d7d170a15",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ddudest ti fod o’n eitha’ da",
+     "takeText": "ddudest ti fod o’n eitha’ da",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 238,
+      "slot": "target2",
+      "audio_id": "d030dc20-a64e-4c35-9d3e-e2274ef870d2",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oedd yn sothach llwyr, felly dw i isio fy mhres yn ôl",
+     "takeText": "oedd yn sothach llwyr, felly dw i isio fy mhres yn ôl",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 239,
+      "slot": "target2",
+      "audio_id": "73e2d774-bbb4-4fda-b435-4afcb2114c28",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "do’n i ddim yn meddwl bo’ hi’n dda iawn, i fod yn onest",
+     "takeText": "do’n i ddim yn meddwl bo’ hi’n dda iawn, i fod yn onest",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 240,
+      "slot": "target2",
+      "audio_id": "5d4ed446-54fa-44bd-8d2b-5f2e717cbd87",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "oedd yn sothach llwyr, medden nhw",
+     "takeText": "oedd yn sothach llwyr, medden nhw",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 242,
+      "slot": "target2",
+      "audio_id": "821e1701-0085-4023-8022-e28a8ca38952",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "cyn i chi fynd adre ddydd Mercher",
+     "takeText": "cyn i chi fynd adre ddydd Mercher",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 243,
+      "slot": "target2",
+      "audio_id": "ed15a249-057b-4dcd-a555-9b91cba51363",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "fedri di ddeud wrtha i be’ ti’n meddwl cyn i mi ateb?",
+     "takeText": "fedri di ddeud wrtha i be’ ti’n meddwl cyn i mi ateb?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 244,
+      "slot": "target2",
+      "audio_id": "047fb1f8-0ebb-4cec-b6ef-cdcb688fdcf8",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i isio gorffen hyn cyn iddi ddeud wrthot ti",
+     "takeText": "dw i isio gorffen hyn cyn iddi ddeud wrthot ti",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 245,
+      "slot": "target2",
+      "audio_id": "a48968da-9e52-48e1-8a6d-0759a98ca1bc",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "well gen i beidio ffeindio allan rŵan",
+     "takeText": "well gen i beidio ffeindio allan rŵan",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 246,
+      "slot": "target2",
+      "audio_id": "40c54592-a972-4fc8-a478-69adfccb365d",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i isio ffeindio allan ar ôl i ni orffen hyn",
+     "takeText": "dw i isio ffeindio allan ar ôl i ni orffen hyn",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 247,
+      "slot": "target2",
+      "audio_id": "138f8cf8-2e9a-4a4a-b574-b2effbfe4b96",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dydy o ddim isio dechrau tan i mi orffen",
+     "takeText": "dydy o ddim isio dechrau tan i mi orffen",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 248,
+      "slot": "target2",
+      "audio_id": "01aeddbe-15a0-4968-8714-8ff9deaccec4",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnaeth o’m deud unrhywbeth wrthaf fi ddydd Llun",
+     "takeText": "wnaeth o’m deud unrhywbeth wrthaf fi ddydd Llun",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 249,
+      "slot": "target2",
+      "audio_id": "2cf3cee7-d536-4386-ba1b-3dbd2889f5ff",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "wnest ti’m deud unrhywbeth diddorol wrtha i",
+     "takeText": "wnest ti’m deud unrhywbeth diddorol wrtha i",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 250,
+      "slot": "target2",
+      "audio_id": "93ed6e22-477e-43a2-bf6c-b7b0326ffd89",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ddudes i fod o ddim wedi deud unrhywbeth wrthaf fi",
+     "takeText": "ddudes i fod o ddim wedi deud unrhywbeth wrthaf fi",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 251,
+      "slot": "target2",
+      "audio_id": "bd44d142-5fd6-4092-8365-757be6e3c53e",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "doedd hi’m isio ateb y cwestiwn ddydd Iau",
+     "takeText": "doedd hi’m isio ateb y cwestiwn ddydd Iau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 252,
+      "slot": "target2",
+      "audio_id": "40821233-1d05-43d5-9775-74506df1bb59",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "fedra i’m cofio’r cwestiwn ar hyn o bryd",
+     "takeText": "fedra i’m cofio’r cwestiwn ar hyn o bryd",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 253,
+      "slot": "target2",
+      "audio_id": "8185d933-c3e3-40da-b1bd-b6d409b819d4",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "byddet ti’n deu’ ’tha fi ’set ti’n gwybod, fysat ti?",
+     "takeText": "byddet ti’n deu’ ’tha fi ’set ti’n gwybod, fysat ti?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 255,
+      "slot": "target2",
+      "audio_id": "9cf0bc8b-c4c6-45ef-b8f8-539ea7dde0bc",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "byddwn i’n deu’ ’tho ti ’swn i’n medru",
+     "takeText": "byddwn i’n deu’ ’tho ti ’swn i’n medru",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 256,
+      "slot": "target2",
+      "audio_id": "37871cb2-d777-4a06-a19e-0570b1745728",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "byddet ti’n helpu ni ’set ti’n medru, fysat ti?",
+     "takeText": "byddet ti’n helpu ni ’set ti’n medru, fysat ti?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 257,
+      "slot": "target2",
+      "audio_id": "83e1389a-8e83-4859-8514-06a264fc826f",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i isio ffeindio siop yn agos at y gwesty lle medra i brynu ychydig o gardiau post",
+     "takeText": "dw i isio ffeindio siop yn agos at y gwesty lle medra i brynu ychydig o gardiau post",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 258,
+      "slot": "target2",
+      "audio_id": "d8646749-32c8-413a-9c13-79bf05da3623",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "ddudes i rif fy ystafell wrthi unwaith ond wnaeth hi anghofio fo",
+     "takeText": "ddudes i rif fy ystafell wrthi unwaith ond wnaeth hi anghofio fo",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 259,
+      "slot": "target2",
+      "audio_id": "95b7f482-0c52-4ca8-8d7f-d785a97382b2",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "tro nesa’ bydda i’n gofyn iddi beth ydy ei henw hi",
+     "takeText": "tro nesa’ bydda i’n gofyn iddi beth ydy ei henw hi",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 260,
+      "slot": "target2",
+      "audio_id": "c25023e4-2671-450d-9e68-d19c7c8e45b0",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "gad i mi daflu fo dros y wal",
+     "takeText": "gad i mi daflu fo dros y wal",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 261,
+      "slot": "target2",
+      "audio_id": "21232506-22f2-4ca6-bb0a-c52883eb6048",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae’n fyd mawr ond dydy hynna ddim yn meddwl na fedrwn ni ei newid",
+     "takeText": "mae’n fyd mawr ond dydy hynna ddim yn meddwl na fedrwn ni ei newid",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 262,
+      "slot": "target2",
+      "audio_id": "4abca193-4189-4dee-9180-a30e8df38c90",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "pa mor uchel wyt ti isio dringo cyn i ni stopio am saib?",
+     "takeText": "pa mor uchel wyt ti isio dringo cyn i ni stopio am saib?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 263,
+      "slot": "target2",
+      "audio_id": "c75293a4-1f0f-42cc-8967-f23a5ee3f423",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "rhan o’r problem ydy nad ydan ni ddim yn gwybod y ffeithiau",
+     "takeText": "rhan o’r problem ydy nad ydan ni ddim yn gwybod y ffeithiau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 264,
+      "slot": "target2",
+      "audio_id": "06466346-eea3-4e9c-991a-1b5159b8a5d1",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "dw i ddim isio fo hyd yn oed fel cynnig rhad ac am ddim",
+     "takeText": "dw i ddim isio fo hyd yn oed fel cynnig rhad ac am ddim",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 265,
+      "slot": "target2",
+      "audio_id": "e13ea30d-f0fd-43b3-989c-34c80b7a4254",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae na lawer o resymau i ystyried aros tan ddiwedd yr ail hanner",
+     "takeText": "mae na lawer o resymau i ystyried aros tan ddiwedd yr ail hanner",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 266,
+      "slot": "target2",
+      "audio_id": "63bef555-c534-49a4-87ef-d97f9386e9f4",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nnew_for_eng",
+     "words": "mae o wedi bod yn sâl ers ail ddiwrnod y gwyliau",
+     "takeText": "mae o wedi bod yn sâl ers ail ddiwrnod y gwyliau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 267,
+      "slot": "target2",
+      "audio_id": "0cc3ba4c-1130-4eb1-bd36-92c777a46cd3",
+      "expect": {
+       "target2_audio_id": null
+      }
+     }
+    }
+   ]
+  }
+ }
+}

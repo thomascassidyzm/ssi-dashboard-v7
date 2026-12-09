@@ -1,0 +1,596 @@
+{
+  "course_code": "eng_for_spa",
+  "target_lang": "eng",
+  "known_lang": "spa",
+  "known_profile_version": "ddde1d61e8e9",
+  "pragmatic_map": [
+    {
+      "id": "no_se",
+      "target_forms": [
+        "I don't know",
+        "no idea",
+        "I'm not sure"
+      ],
+      "example_known": "No sé, ni idea.",
+      "example_target": "I don't know, no idea.",
+      "why": "'I don't know' is one fixed chunk; 'no idea' maps directly onto 'ni idea'."
+    },
+    {
+      "id": "no_entiendo",
+      "target_forms": [
+        "I don't understand",
+        "sorry, I don't understand",
+        "I'm lost"
+      ],
+      "example_known": "Perdona, no te entiendo.",
+      "example_target": "Sorry, I don't understand.",
+      "why": "English needs the subject and 'don't', so teach it as one unanalysed block."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "sorry?",
+        "pardon?",
+        "can you say that again?",
+        "again, please"
+      ],
+      "example_known": "¿Perdón? ¿Puedes repetir?",
+      "example_target": "Sorry? Can you say that again?",
+      "why": "'Sorry?' with rising tone does the job of '¿cómo?'. A bare 'what?' sounds rude in English."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "slower, please",
+        "can you speak more slowly?",
+        "more slowly, please"
+      ],
+      "example_known": "Más despacio, por favor.",
+      "example_target": "Slower, please.",
+      "why": "'Slower, please' copies the bare Spanish frame with no verb needed."
+    },
+    {
+      "id": "learning_disclaimer",
+      "target_forms": [
+        "I'm learning English",
+        "I speak a little English",
+        "my English isn't very good"
+      ],
+      "example_known": "Estoy aprendiendo, hablo un poco.",
+      "example_target": "I'm learning, I speak a little.",
+      "why": "'I'm learning' matches 'estoy aprendiendo' one to one and makes people adjust."
+    },
+    {
+      "id": "how_do_you_say",
+      "target_forms": [
+        "how do you say …?",
+        "what does … mean?",
+        "what's this called?"
+      ],
+      "example_known": "¿Cómo se dice 'tenedor'?",
+      "example_target": "How do you say 'tenedor'?",
+      "why": "Impersonal 'se' becomes generic 'you'; learn it as a fixed frame."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "you know?",
+        "OK?",
+        "does that make sense?"
+      ],
+      "example_known": "Es complicado, ¿sabes?",
+      "example_target": "It's complicated, you know?",
+      "why": "'You know?' is a direct tag that copies '¿sabes?'."
+    },
+    {
+      "id": "hesitation_filler",
+      "target_forms": [
+        "um…",
+        "er…",
+        "well…",
+        "I mean…",
+        "so…"
+      ],
+      "example_known": "Pues… este… no sé.",
+      "example_target": "Well… um… I don't know.",
+      "why": "Spanish 'eh/este' sounds odd in English; 'um/well' hold the turn naturally."
+    },
+    {
+      "id": "self_repair",
+      "target_forms": [
+        "I mean…",
+        "sorry, …",
+        "no, wait"
+      ],
+      "example_known": "El martes, digo, el miércoles.",
+      "example_target": "Tuesday, I mean, Wednesday.",
+      "why": "'I mean' covers both 'digo' and 'o sea'."
+    },
+    {
+      "id": "write_it",
+      "target_forms": [
+        "can you write it?",
+        "how do you spell it?",
+        "can you write it down for me?"
+      ],
+      "example_known": "¿Me lo puedes escribir?",
+      "example_target": "Can you write it down for me?",
+      "why": "'Spell' replaces '¿cómo se escribe?'. Spanish speakers would never guess that verb."
+    },
+    {
+      "id": "quiero_plus_noun_or_infinitive",
+      "target_forms": [
+        "I want …",
+        "I want to …",
+        "I'd like …"
+      ],
+      "example_known": "Quiero un café. Quiero ir.",
+      "example_target": "I want a coffee. I want to go.",
+      "why": "The same verb works for both; only 'to' is added before an action."
+    },
+    {
+      "id": "me_da_ordering",
+      "target_forms": [
+        "can I have …?",
+        "… please",
+        "could I get …?"
+      ],
+      "example_known": "¿Me pone un café?",
+      "example_target": "Can I have a coffee, please?",
+      "why": "English orders from the speaker's side ('can I have'), not with 'give me', which sounds rude."
+    },
+    {
+      "id": "quisiera_conditional_softener",
+      "target_forms": [
+        "I'd like …",
+        "I'd like to …",
+        "could I …?"
+      ],
+      "example_known": "Me gustaría reservar una mesa.",
+      "example_target": "I'd like to book a table.",
+      "why": "'I'd like' is one fixed polite chunk and needs no conditional morphology."
+    },
+    {
+      "id": "donde_esta_location",
+      "target_forms": [
+        "where's …?",
+        "where are …?",
+        "is there a … near here?"
+      ],
+      "example_known": "¿Dónde está el baño? ¿Dónde hay una farmacia?",
+      "example_target": "Where's the toilet? Is there a pharmacy near here?",
+      "why": "'Dónde hay' becomes 'is there … near here?', not 'where is there'."
+    },
+    {
+      "id": "hay_existential",
+      "target_forms": [
+        "there's …",
+        "there are …",
+        "is there …?",
+        "are there …?",
+        "there isn't …"
+      ],
+      "example_known": "¿Hay agua? No hay pan.",
+      "example_target": "Is there any water? There isn't any bread.",
+      "why": "One invariable 'hay' splits into is/are and needs 'there'; teach 'is there' as the question chunk."
+    },
+    {
+      "id": "cuanto_cuesta_price",
+      "target_forms": [
+        "how much is it?",
+        "how much is this?",
+        "how much do I owe you?"
+      ],
+      "example_known": "¿Cuánto es?",
+      "example_target": "How much is it?",
+      "why": "'How much is it' copies '¿cuánto es?' exactly and covers price and total."
+    },
+    {
+      "id": "puedo_permission",
+      "target_forms": [
+        "can I …?",
+        "is it OK to …?",
+        "can you … here?"
+      ],
+      "example_known": "¿Puedo pagar con tarjeta? ¿Se puede fumar aquí?",
+      "example_target": "Can I pay by card? Can you smoke here?",
+      "why": "'Can I' has no inflection; impersonal 'se puede' becomes generic 'can you'."
+    },
+    {
+      "id": "me_puede_service",
+      "target_forms": [
+        "can you …?",
+        "could you …?",
+        "could you … for me?"
+      ],
+      "example_known": "¿Me puede ayudar?",
+      "example_target": "Could you help me?",
+      "why": "The beneficiary moves after the verb ('help me'); 'could you' covers both 'podría' and 'puede'."
+    },
+    {
+      "id": "que_pasa_situation",
+      "target_forms": [
+        "what's going on?",
+        "what happened?",
+        "what's wrong?"
+      ],
+      "example_known": "¿Qué pasa? ¿Qué te pasa?",
+      "example_target": "What's going on? What's wrong?",
+      "why": "English splits this into fixed chunks; 'what pass' is not possible."
+    },
+    {
+      "id": "subjectless_verbs",
+      "target_forms": [
+        "I'm hungry",
+        "I need …",
+        "I'm looking for …",
+        "I'm cold"
+      ],
+      "example_known": "Tengo hambre. Busco la estación.",
+      "example_target": "I'm hungry. I'm looking for the station.",
+      "why": "Always say 'I'; states use 'be', not 'have'."
+    },
+    {
+      "id": "intonation_only_questions",
+      "target_forms": [
+        "do you have change?",
+        "is it open?",
+        "have you got …?"
+      ],
+      "example_known": "¿Tienes cambio? ¿Está abierto?",
+      "example_target": "Do you have any change? Is it open?",
+      "why": "English needs 'do' or inversion; teach 'do you have' and 'is it' as frames."
+    },
+    {
+      "id": "por_favor_tag",
+      "target_forms": [
+        "please",
+        "excuse me",
+        "sorry"
+      ],
+      "example_known": "Disculpe, ¿dónde está la salida?",
+      "example_target": "Excuse me, where's the exit?",
+      "why": "'Excuse me' gets attention, 'sorry' apologises, and 'please' is expected far more often than in Spanish."
+    },
+    {
+      "id": "tag_question_no",
+      "target_forms": [
+        "right?",
+        "isn't it?",
+        "don't you think?"
+      ],
+      "example_known": "Hace frío, ¿no?",
+      "example_target": "It's cold, right?",
+      "why": "'Right?' is invariable like '¿no?' and avoids the complex tag questions."
+    },
+    {
+      "id": "strong_agreement",
+      "target_forms": [
+        "of course",
+        "exactly",
+        "absolutely",
+        "sure"
+      ],
+      "example_known": "¡Claro que sí! Exacto.",
+      "example_target": "Of course! Exactly.",
+      "why": "Each maps directly; 'clear' is a false friend."
+    },
+    {
+      "id": "vale_acknowledgement",
+      "target_forms": [
+        "OK",
+        "alright",
+        "fine",
+        "sure"
+      ],
+      "example_known": "Vale, venga.",
+      "example_target": "OK, alright.",
+      "why": "'OK' does everything 'vale' does."
+    },
+    {
+      "id": "reaction_surprise",
+      "target_forms": [
+        "really?",
+        "no way!",
+        "wow!",
+        "seriously?"
+      ],
+      "example_known": "¿En serio? ¡No me digas!",
+      "example_target": "Really? No way!",
+      "why": "Short, invariable reaction chunks."
+    },
+    {
+      "id": "que_plus_adjective",
+      "target_forms": [
+        "that's great!",
+        "how nice!",
+        "what a shame!",
+        "that's weird!"
+      ],
+      "example_known": "¡Qué bien! ¡Qué pena!",
+      "example_target": "That's great! What a shame!",
+      "why": "'That's + adjective' is the productive frame; 'what' alone does not work with adjectives."
+    },
+    {
+      "id": "adding_a_thought",
+      "target_forms": [
+        "and also",
+        "and",
+        "plus",
+        "the thing is"
+      ],
+      "example_known": "Y además es caro.",
+      "example_target": "And also it's expensive.",
+      "why": "'And also' copies 'y además'; 'the thing is' covers 'es que'."
+    },
+    {
+      "id": "me_too_neither",
+      "target_forms": [
+        "me too",
+        "me neither",
+        "same here"
+      ],
+      "example_known": "—No me gusta. —A mí tampoco.",
+      "example_target": "—I don't like it. —Me neither.",
+      "why": "'Me too' and 'me neither' match 'a mí también/tampoco' with no verb to choose."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "and you?",
+        "what about you?",
+        "what do you think?"
+      ],
+      "example_known": "¿Y tú? ¿Qué te parece?",
+      "example_target": "What about you? What do you think?",
+      "why": "Fixed chunks; one 'you' covers tú, usted and vosotros."
+    },
+    {
+      "id": "soft_disagreement",
+      "target_forms": [
+        "yes, but…",
+        "well, it depends",
+        "maybe, but…",
+        "I see, but…"
+      ],
+      "example_known": "Ya, pero depende.",
+      "example_target": "Yes, but it depends.",
+      "why": "'It depends' needs 'it'; 'well…' does the hedging job of 'hombre…'."
+    },
+    {
+      "id": "backchannel_listening",
+      "target_forms": [
+        "uh-huh",
+        "yeah",
+        "mm-hm",
+        "right"
+      ],
+      "example_known": "Ajá, sí, sí.",
+      "example_target": "Uh-huh, yeah.",
+      "why": "Near-identical sounds; 'yeah' replaces 'sí, sí'."
+    },
+    {
+      "id": "overlap_jumping_in",
+      "target_forms": [
+        "listen",
+        "look",
+        "well, I…",
+        "hey"
+      ],
+      "example_known": "Oye, mira, pues yo…",
+      "example_target": "Listen, well, I…",
+      "why": "Direct equivalents, but English overlaps less, so use them at pauses."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "do_support",
+      "label": "do/does/did auxiliary",
+      "weight": 5,
+      "cue": "\\b(do|does|did)\\b",
+      "example": "Do you like it?",
+      "why": "Spanish has no empty auxiliary, so learners drop it or read it as 'hacer'."
+    },
+    {
+      "id": "obligatory_subject",
+      "label": "obligatory subject and dummy it",
+      "weight": 4,
+      "cue": "\\b(it's|it is|it was)\\b",
+      "example": "It's raining.",
+      "why": "Pro-drop speakers omit 'I' and 'it' ('is raining')."
+    },
+    {
+      "id": "be_for_states",
+      "label": "be where Spanish uses tener",
+      "weight": 3,
+      "cue": "\\b(am|i'm|are|is) (hungry|thirsty|cold|hot|\\d+)",
+      "example": "I'm twenty years old.",
+      "why": "They produce 'I have hungry' or 'I have 20 years'."
+    },
+    {
+      "id": "there_is_vs_they_are",
+      "label": "there's / they're / their",
+      "weight": 3,
+      "cue": "\\b(there|they're|their)\\b",
+      "example": "There are two rooms.",
+      "why": "Similar sounds, and 'hay' has no subject, so learners mix these up."
+    },
+    {
+      "id": "adjective_order",
+      "label": "adjective before noun",
+      "weight": 2,
+      "cue": "\\b(big|small|red|new|old|good|nice) [a-z]+",
+      "example": "a red car",
+      "why": "Spanish order produces 'a car red'."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "phrasal verbs",
+      "weight": 4,
+      "cue": "\\b(get|put|take|look|give|turn) (up|out|off|on|down|back|in)\\b",
+      "example": "Turn off the light.",
+      "why": "The meaning is not compositional and has no Spanish parallel."
+    },
+    {
+      "id": "false_friends",
+      "label": "false friends",
+      "weight": 3,
+      "cue": "\\b(actually|embarrassed|sensible|library|exit|carpet|constipated)\\b",
+      "example": "Actually, I'm embarrassed.",
+      "why": "They map onto 'actualmente', 'embarazada' and similar words."
+    },
+    {
+      "id": "possessive_gender",
+      "label": "his/her follow the possessor",
+      "weight": 3,
+      "cue": "\\b(his|her)\\b",
+      "example": "Maria and her brother",
+      "why": "'Su' doesn't mark the possessor's gender, so learners use 'his' for every 'su'."
+    },
+    {
+      "id": "can_cant",
+      "label": "can vs can't",
+      "weight": 3,
+      "cue": "\\bcan('t|not)?\\b",
+      "example": "I can't come.",
+      "why": "The final t is barely audible, so learners hear the opposite meaning."
+    },
+    {
+      "id": "any_some",
+      "label": "any in questions and negatives",
+      "weight": 2,
+      "cue": "\\b(any|some)\\b",
+      "example": "Is there any milk?",
+      "why": "Spanish has no partitive, so the choice between 'any' and 'some' is opaque."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "s_cluster_epenthesis",
+      "label": "initial s+consonant",
+      "weight": 4,
+      "cue": "\\bs[ptkmnl]",
+      "example": "Spain, school",
+      "why": "Spanish phonotactics add a vowel: 'espain'."
+    },
+    {
+      "id": "vowel_length",
+      "label": "short vs long vowels",
+      "weight": 4,
+      "cue": "(ee|ea|i[^aeiou])",
+      "example": "ship / sheep",
+      "why": "Spanish has only five vowels and no length contrast."
+    },
+    {
+      "id": "schwa_weak_forms",
+      "label": "schwa and weak forms",
+      "weight": 4,
+      "cue": "\\b(a|the|to|of|and|for)\\b",
+      "example": "a cup of tea",
+      "why": "Syllable timing makes learners give every vowel its full value."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th sounds",
+      "weight": 3,
+      "cue": "th",
+      "example": "think, this",
+      "why": "/ð/ becomes 'd' (/θ/ exists only in Peninsular Spanish)."
+    },
+    {
+      "id": "b_v_merger",
+      "label": "b vs v",
+      "weight": 3,
+      "cue": "v",
+      "example": "very / berry",
+      "why": "Spanish has no /v/, and b and v are the same sound."
+    },
+    {
+      "id": "h_vs_jota",
+      "label": "soft h",
+      "weight": 2,
+      "cue": "\\bh",
+      "example": "hello, house",
+      "why": "Learners make it a harsh jota, or drop it."
+    },
+    {
+      "id": "final_clusters_ed",
+      "label": "final consonant clusters and -ed",
+      "weight": 5,
+      "cue": "([^aeiou]ed\\b|sts?\\b|[^aeiou]s\\b)",
+      "example": "asked, texts",
+      "why": "Spanish allows few final consonants, so endings are dropped and past forms vanish."
+    },
+    {
+      "id": "sh_ch_j",
+      "label": "sh / ch / j / y",
+      "weight": 3,
+      "cue": "(sh|ch|j|\\by)",
+      "example": "shoes, chair, jam, yes",
+      "why": "/ʃ/, /dʒ/ and /j/ are marginal or merged in Spanish."
+    },
+    {
+      "id": "voiced_z",
+      "label": "voiced s/z",
+      "weight": 2,
+      "cue": "(z|[aeiou]s[aeiou]|s\\b)",
+      "example": "zoo, is, easy",
+      "why": "Spanish s is always voiceless."
+    },
+    {
+      "id": "word_stress",
+      "label": "word stress and reduction",
+      "weight": 3,
+      "cue": "[a-z]{3,}(tion|ble|ary)\\b",
+      "example": "comfortable, vegetable",
+      "why": "Learners use spelling-based Spanish stress and pronounce every syllable."
+    },
+    {
+      "id": "final_ng_m",
+      "label": "final -ng and -m",
+      "weight": 2,
+      "cue": "(ng|m)\\b",
+      "example": "sing, him",
+      "why": "Final nasals neutralise to 'n'."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(don't|doesn't|didn't|isn't|aren't|not|can't)\\b",
+      "note": "Learners say 'I no like' until 'don't' is drilled as a chunk."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|have)\\b",
+      "note": "Intonation-only questions fail; learners must add do or invert."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|i'm|it's)\\b",
+      "note": "Ser and estar merge easily, but the subject is required and 'be' is used for hunger and age."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b([a-z]+ed|did|went|was|were|had)\\b",
+      "note": "Irregular forms are frequent, final -ed is dropped, and 'did' is needed in questions."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bthere (is|are|'s)\\b|\\b(is|are) there\\b",
+      "note": "'Hay' needs a dummy subject and number agreement, and is confused with 'they are'."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(where's|where is|where are|in|on|at|near)\\b",
+      "note": "'Where is' maps fine; the split of 'en' into in/on/at is the hard part."
+    }
+  },
+  "version": "c0a4133877c4",
+  "generated": {
+    "stage_key": "88b566f068921b91e54c8a621e07c03650374a86f0c276d471240313e3110e40",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

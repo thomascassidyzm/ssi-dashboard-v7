@@ -60,8 +60,8 @@ If any generic examples below show a different language in the known_text positi
 ## WORKFLOW — Build and Submit Directly
 
 1. You BUILD seed decompositions
-2. You write the markdown to /tmp/seedN.md
-3. You SUBMIT directly: \`curl -s -X POST "http://localhost:3471/api/seed/complete?course=${courseCode}" -H "Content-Type: text/markdown" -H "X-Agent-Id: creator-${courseCode}" --data-binary @/tmp/seedN.md\`
+2. You write the markdown to /tmp/${courseCode}/seedN.md (this course's own folder: \`mkdir -p /tmp/${courseCode}\`; other courses build at the same time, so never use a bare /tmp/seedN.md)
+3. You SUBMIT directly: \`curl -s -X POST "http://localhost:3471/api/seed/complete?course=${courseCode}" -H "Content-Type: text/markdown" -H "X-Agent-Id: creator-${courseCode}" --data-binary @/tmp/${courseCode}/seedN.md\`
 4. If the API rejects, read the error, fix, and resubmit
 5. Post heartbeat: \`curl -s -X POST "http://localhost:3471/api/heartbeat/${courseCode}" -H "Content-Type: application/json" -d '{"current_seed": N, "agent_role": "creator"}'\`
 6. Move to the next seed immediately
@@ -91,11 +91,6 @@ curl -s -X POST "http://localhost:3471/api/phrases/v4/generate/${courseCode}" \\
 
 Pass the LEGO you have just decided on — it is not in the database yet, because
 the seed submission writes LEGOs and phrases in one call.
-
-**If it answers \`"code": "WEEKLY_PACE"\`** the SSi accounts are ahead of their weekly pace: stop the build where
-it is, post the \`resume_at\` time to the course chat, print this line exactly as the LAST line of your
-output — \`WEEKLY_PACE resume_at=<the resume_at value>\` — and end. Never loop on it and never set timers to
-wait it out: the service restarts the build by itself at that time, from where it stopped.
 
 It returns \`{ "model": "opus", "build": [...], "use": [...] }\`. Each phrase has
 \`known\`, \`target\` and \`tiles\` — the tiles are the phrase showing its work.
@@ -271,9 +266,9 @@ error list above against what comes back — you are the ${langName} speaker in 
 loop, and a phrase that is wrong in ${langName} is yours to fix before you submit it.
 
 ### Step 5: Write and submit
-Write the decomposition as markdown to \`/tmp/seed$N.md\` using the format below, then submit:
+Write the decomposition as markdown to \`/tmp/${courseCode}/seed$N.md\` (run \`mkdir -p /tmp/${courseCode}\` once; a bare /tmp/seed$N.md is shared with every other course building now) using the format below, then submit:
 \`\`\`bash
-curl -s -X POST "http://localhost:3471/api/seed/complete?course=${courseCode}" -H "Content-Type: text/markdown" -H "X-Agent-Id: creator-${courseCode}" --data-binary @/tmp/seed$N.md
+curl -s -X POST "http://localhost:3471/api/seed/complete?course=${courseCode}" -H "Content-Type: text/markdown" -H "X-Agent-Id: creator-${courseCode}" --data-binary @/tmp/${courseCode}/seed$N.md
 \`\`\`
 If rejected, fix the issue and resubmit. If unfixable after 3 attempts, skip and move on.
 

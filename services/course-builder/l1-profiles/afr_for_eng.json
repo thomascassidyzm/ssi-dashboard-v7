@@ -1,0 +1,517 @@
+{
+  "course_code": "afr_for_eng",
+  "target_lang": "afr",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Ek weet nie",
+        "Geen idee",
+        "Ek is nie seker nie"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Ek weet nie.",
+      "why": "Same chunk as English; the final 'nie' is learnt as part of the phrase."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Ekskuus?",
+        "Ek verstaan nie",
+        "Hè?"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Ekskuus? Ek verstaan nie.",
+      "why": "'Ekskuus?' does the job of 'sorry?/pardon?' in one word."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Sê weer, asseblief?",
+        "Kan jy dit weer sê?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Kan jy dit weer sê?",
+      "why": "'Sê weer' maps directly to 'say again', and the verb sits at the end as it does in all modal sentences."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Stadiger, asseblief",
+        "Kan jy 'n bietjie stadiger praat?"
+      ],
+      "example_known": "A bit slower, please.",
+      "example_target": "'n Bietjie stadiger, asseblief.",
+      "why": "English 'slower' becomes 'stadiger' word for word."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Ek leer nog Afrikaans",
+        "My Afrikaans is nie baie goed nie",
+        "Net 'n bietjie"
+      ],
+      "example_known": "I'm still learning, my Afrikaans isn't very good.",
+      "example_target": "Ek leer nog, my Afrikaans is nie baie goed nie.",
+      "why": "There is no -ing form; plain 'ek leer nog' covers 'I'm still learning'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Hoe sê 'n mens …?",
+        "Wat is die woord vir …?",
+        "Wat noem jy dit?"
+      ],
+      "example_known": "What's the word for 'fork'?",
+      "example_target": "Wat is die woord vir 'fork'?",
+      "why": "The structure is identical to English, so the learner only swaps in Afrikaans words."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "nè?",
+        "Verstaan jy?",
+        "Maak dit sin?",
+        "Is dit reg?"
+      ],
+      "example_known": "It's tomorrow, right?",
+      "example_target": "Dis môre, nè?",
+      "why": "The one tag 'nè?' replaces the whole family of English checks."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "uhm",
+        "nou ja",
+        "so",
+        "jy weet",
+        "ek bedoel"
+      ],
+      "example_known": "Well, I mean, it's far.",
+      "example_target": "Nou ja, ek bedoel, dis ver.",
+      "why": "'Nou ja' works as 'well', and the others are near-identical to English."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Wat beteken dit?",
+        "Wat is dit?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Wat beteken dit?",
+      "why": "Afrikaans needs no 'does' support; the question is a single fixed chunk."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Ek wil graag … hê",
+        "Kan ek … kry, asseblief?",
+        "Mag ek … kry?"
+      ],
+      "example_known": "Can I have a coffee, please?",
+      "example_target": "Kan ek 'n koffie kry, asseblief?",
+      "why": "With 'Kan ek … kry' the learner fills in the noun and leaves the verb at the end."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Waar is …?",
+        "Is daar 'n … hier naby?"
+      ],
+      "example_known": "Where's the station? Is there a shop around here?",
+      "example_target": "Waar is die stasie? Is daar 'n winkel hier naby?",
+      "why": "Both forms map one-to-one onto English."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Hoeveel kos dit?",
+        "Hoeveel?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Hoeveel kos dit?",
+      "why": "Afrikaans uses the verb 'kos' (cost), and that frame is fixed."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Kan ek …?",
+        "Mag ek …?",
+        "Is dit reg as ek …?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Kan ek hier sit?",
+      "why": "'Kan ek' is followed by the place, with the verb last, so one frame covers all of 'may I/is it OK/do you mind'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Wat gaan aan?",
+        "Wat gebeur?",
+        "Hoe gaan dit?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Wat gaan aan?",
+      "why": "It is a fixed chunk, and 'aan' simply comes at the end."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "asseblief",
+        "dankie",
+        "baie dankie",
+        "plesier",
+        "dis reg"
+      ],
+      "example_known": "Thanks a lot! — No worries.",
+      "example_target": "Baie dankie! — Plesier.",
+      "why": "'Plesier' or 'dis reg' answer thanks where English says 'no worries'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Ek moet …",
+        "Ek het … nodig"
+      ],
+      "example_known": "I need water. I have to go.",
+      "example_target": "Ek het water nodig. Ek moet gaan.",
+      "why": "Necessity of a thing uses 'het X nodig' (have X needed); necessity of an action uses 'moet'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Hoe laat …?",
+        "Wanneer …?",
+        "Hoe lank …?"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "Hoe laat begin dit?",
+      "why": "'Hoe laat' (how late) is the fixed way of asking 'what time', and no 'does' is needed."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Ja",
+        "Presies",
+        "Beslis",
+        "Seker",
+        "Ja-nee"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ja, presies.",
+      "why": "These are direct equivalents, and the very local 'ja-nee' means 'yes indeed'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Mm-hm",
+        "Ja",
+        "O regtig?",
+        "Is dit?",
+        "Ek sien"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Is dit?",
+      "why": "'Is dit?' is the standard South African 'oh really?' and needs no agreement with the subject."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Sjoe!",
+        "Ag nee!",
+        "Lekker!",
+        "Mooi!",
+        "Regtig?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Sjoe, lekker!",
+      "why": "These short interjections carry the emotion, and 'lekker' covers nice, cool and great."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "nè?",
+        "nie waar nie?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Dis koud, nè?",
+      "why": "The invariable 'nè?' removes the English matching of auxiliary and pronoun."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Ek dink …",
+        "Volgens my …",
+        "Ek reken …"
+      ],
+      "example_known": "I think it's too expensive.",
+      "example_target": "Ek dink dis te duur.",
+      "why": "With 'Ek dink' plus a main clause the word order stays normal, so the learner avoids the verb-final 'dat' clause."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Ek ook",
+        "Ek ook nie",
+        "Dieselfde hier"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Ek ook. / Ek ook nie.",
+      "why": "The forms are invariable, so the learner never has to choose between 'so do I' and 'neither do I'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "'n bietjie",
+        "so 'n bietjie",
+        "miskien",
+        "net",
+        "amper"
+      ],
+      "example_known": "It's kind of far, maybe.",
+      "example_target": "Dis so 'n bietjie ver, miskien.",
+      "why": "'So 'n bietjie' covers kind of, sort of and a bit."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "En jy?",
+        "Wat van jou?",
+        "Wat dink jy?"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "En jy? Wat dink jy?",
+      "why": "These are a one-to-one match, again with no 'do'."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Nie regtig nie",
+        "Ek weet nie …",
+        "Hmm, miskien",
+        "Ja, maar …"
+      ],
+      "example_known": "Not really… yeah, but…",
+      "example_target": "Nie regtig nie… ja, maar…",
+      "why": "The habits are identical to English, and 'nie regtig nie' is learnt as one chunk."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "so",
+        "in elk geval",
+        "eintlik",
+        "terloops",
+        "o"
+      ],
+      "example_known": "Anyway, actually, I'm tired.",
+      "example_target": "In elk geval, eintlik is ek moeg.",
+      "why": "These are direct equivalents, but a marker in first position pulls the verb forward (V2)."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "double_negation",
+      "label": "Sentence-final second nie",
+      "weight": 5,
+      "cue": "\\bnie\\b.*\\bnie\\b",
+      "example": "Ek praat nie Afrikaans nie.",
+      "why": "English has one negator, so learners drop the obligatory closing 'nie'."
+    },
+    {
+      "id": "v2_inversion",
+      "label": "Verb-second inversion",
+      "weight": 4,
+      "cue": "^(toe|nou|môre|gister|vandag|hier|daar|eintlik|dan)\\s+\\w+\\s+(ek|jy|hy|sy|ons|hulle)\\b",
+      "example": "Môre gaan ek werk.",
+      "why": "English keeps the order subject then verb, so after a fronted word learners say 'Môre ek gaan'."
+    },
+    {
+      "id": "verb_final_modal",
+      "label": "Infinitive at clause end",
+      "weight": 4,
+      "cue": "\\b(kan|wil|moet|sal|gaan|mag)\\b\\s+\\w+.*\\s\\w+[?.!]?$",
+      "example": "Ek wil môre koffie drink.",
+      "why": "English puts the main verb right after the modal; in Afrikaans it goes to the end."
+    },
+    {
+      "id": "subordinate_verb_final",
+      "label": "Verb-final after dat/omdat/as",
+      "weight": 4,
+      "cue": "\\b(dat|omdat|as|wanneer|of)\\b\\s+\\w+.*",
+      "example": "Ek weet dat hy moeg is.",
+      "why": "The verb jumps to the end of the clause, which is unpredictable for English speakers."
+    },
+    {
+      "id": "het_ambiguity",
+      "label": "het = have and past auxiliary",
+      "weight": 3,
+      "cue": "\\bhet\\b",
+      "example": "Ek het gister brood gekoop.",
+      "why": "Learners read 'het' as possession and miss that ge- at the end marks past."
+    },
+    {
+      "id": "separable_verbs",
+      "label": "Separable verb particles",
+      "weight": 3,
+      "cue": "\\b(aan|op|af|uit|terug|weg)[.?!]?$",
+      "example": "Die trein kom om vyf aan.",
+      "why": "The particle detaches to the end, and in the past it reappears glued on, as in 'aangekom'."
+    },
+    {
+      "id": "nodig_need",
+      "label": "het … nodig for need",
+      "weight": 3,
+      "cue": "\\bnodig\\b",
+      "example": "Ek het hulp nodig.",
+      "why": "'Need' has no single verb; the noun is sandwiched between 'het' and 'nodig'."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 2,
+      "cue": "\\b(kos|bly|eintlik|lekker|slim|tog)\\b",
+      "example": "Die kos kos baie.",
+      "why": "'Kos' means both food and cost, 'bly' means stay or glad, and 'slim' means clever."
+    },
+    {
+      "id": "vir_object",
+      "label": "vir before personal objects",
+      "weight": 2,
+      "cue": null,
+      "example": "Ek sien vir hom.",
+      "why": "English 'for' is expected to mean benefit, not to mark a direct object."
+    },
+    {
+      "id": "dis_contraction",
+      "label": "dis = dit is, 'n = a",
+      "weight": 2,
+      "cue": "\\bdis\\b|'n\\b",
+      "example": "Dis 'n mooi dag.",
+      "why": "Contractions hide 'is' and the article, so learners miss them when listening."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "velar_fricative_g",
+      "label": "g as throaty [χ]",
+      "weight": 4,
+      "cue": "g",
+      "example": "goed, dag",
+      "why": "English speakers say a hard [g], but Afrikaans 'g' is a rasping fricative everywhere."
+    },
+    {
+      "id": "rolled_r",
+      "label": "Trilled or tapped r",
+      "weight": 3,
+      "cue": "r",
+      "example": "reg, drie",
+      "why": "The English approximant r sounds foreign, and a final r must still be pronounced."
+    },
+    {
+      "id": "ui_diphthong",
+      "label": "ui [œy]",
+      "weight": 4,
+      "cue": "ui",
+      "example": "huis, uit",
+      "why": "It is a rounded diphthong with no English equivalent and is often turned into 'ay' or 'oy'."
+    },
+    {
+      "id": "ei_y_diphthong",
+      "label": "ei/y [əi]",
+      "weight": 3,
+      "cue": "ei|y",
+      "example": "wyn, klein",
+      "why": "It starts from a schwa, not the English 'eye' [aɪ]."
+    },
+    {
+      "id": "w_as_v",
+      "label": "w = [v], v = [f]",
+      "weight": 3,
+      "cue": "\\bw|\\bv",
+      "example": "wat, vir",
+      "why": "Spelling misleads: English speakers say [w] and [v]."
+    },
+    {
+      "id": "indefinite_n",
+      "label": "'n as schwa",
+      "weight": 2,
+      "cue": "'n\\b",
+      "example": "'n koffie",
+      "why": "Learners read it as 'an' or 'en', but it is a bare [ə]."
+    },
+    {
+      "id": "oe_vowel",
+      "label": "oe = [u]",
+      "weight": 2,
+      "cue": "oe",
+      "example": "boek, goed",
+      "why": "Spelling suggests 'oh-ee', but the sound is a pure [u]."
+    },
+    {
+      "id": "e_circumflex",
+      "label": "ê [ɛː] and long vowels",
+      "weight": 2,
+      "cue": "ê|aa|ee",
+      "example": "sê, maak, een",
+      "why": "Vowel length is contrastive, and 'ee' is a glide [iə], not English 'ee'."
+    },
+    {
+      "id": "tjie_diminutive",
+      "label": "tjie = [ki]",
+      "weight": 2,
+      "cue": "tjie",
+      "example": "bietjie",
+      "why": "English speakers say 'chee', but the sound is closer to [ki]."
+    },
+    {
+      "id": "eu_vowel",
+      "label": "eu [ɪø]",
+      "weight": 3,
+      "cue": "eu",
+      "example": "deur, neus",
+      "why": "It is a front rounded vowel that is absent from English."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\bnie\\b",
+      "note": "The double 'nie … nie' and its placement after the verb or object make this the major production cliff."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "^(is|het|kan|wil|gaan|moet|mag|sal|weet|praat|verstaan)\\b",
+      "note": "Simple verb-first inversion with no 'do' support is easier than in English."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "\\b(is|was|dis)\\b",
+      "note": "'Is' serves every person and 'was' is the only past form; there is no agreement."
+    },
+    "past": {
+      "weight": 2,
+      "cue": "\\bhet\\b.*\\bge\\w+",
+      "note": "Past is one pattern, 'het' plus ge- with the participle at the end; it is regular, but the word order takes practice."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "\\bdaar\\s+(is|was)\\b",
+      "note": "'Daar is' maps directly onto 'there is/are'."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(in|op|by|hier|daar|naby|waar)\\b",
+      "note": "Prepositions are close to English, but 'op' and 'by' cover uses that differ from English (op skool, by die huis)."
+    }
+  },
+  "version": "3fcca61ec68c",
+  "generated": {
+    "stage_key": "f8acbaed83738dd5786bfa5ee94a5d6bcb25528330d57f419916ce3d1044a6a3",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

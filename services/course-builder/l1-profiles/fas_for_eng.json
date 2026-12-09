@@ -1,0 +1,503 @@
+{
+  "course_code": "fas_for_eng",
+  "target_lang": "fas",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "نمی‌دونم",
+        "مطمئن نیستم",
+        "والا نمی‌دونم"
+      ],
+      "example_known": "I don't know, I'm not sure.",
+      "example_target": "نمی‌دونم، مطمئن نیستم.",
+      "why": "One fixed spoken chunk does the whole job; the negative prefix نمی‌ comes pre-attached."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "ببخشید؟",
+        "نفهمیدم",
+        "چی؟"
+      ],
+      "example_known": "Sorry? I didn't understand.",
+      "example_target": "ببخشید؟ نفهمیدم.",
+      "why": "ببخشید works like 'sorry?'; نفهمیدم ('I didn't get it') is the everyday repair signal."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "دوباره بگید؟",
+        "یه بار دیگه بگید لطفاً",
+        "میشه تکرار کنید؟"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "میشه دوباره بگید؟",
+      "why": "میشه... ('is it possible...') is the all-purpose polite frame, so learners reuse it here."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "آروم‌تر لطفاً",
+        "یه کم یواش‌تر",
+        "میشه آروم‌تر صحبت کنید؟"
+      ],
+      "example_known": "A bit slower, please.",
+      "example_target": "یه کم آروم‌تر لطفاً.",
+      "why": "آروم‌تر ('calmer/slower') with لطفاً is short and unmistakable."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "دارم فارسی یاد می‌گیرم",
+        "فارسیم خوب نیست",
+        "فقط یه کم"
+      ],
+      "example_known": "I'm learning, my Persian isn't very good.",
+      "example_target": "دارم یاد می‌گیرم، فارسیم خوب نیست.",
+      "why": "Iranians respond very warmly to this; the دارم + verb frame is the spoken progressive."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "... به فارسی چی میشه؟",
+        "اسمش چیه؟",
+        "چی میگن بهش؟"
+      ],
+      "example_known": "How do you say 'key' in Persian?",
+      "example_target": "«key» به فارسی چی میشه؟",
+      "why": "The English word goes first, then a fixed tail. That avoids any reordering."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "می‌دونی؟",
+        "درسته؟",
+        "منظورمو می‌فهمی؟"
+      ],
+      "example_known": "It's far, you know?",
+      "example_target": "دوره، می‌دونی؟",
+      "why": "Like English, these are tags added at the end, so a direct swap works."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "خب",
+        "یعنی",
+        "چیزه",
+        "اِم"
+      ],
+      "example_known": "Well, I mean, it's... um, the thing...",
+      "example_target": "خب، یعنی... چیزه...",
+      "why": "چیزه ('thingy') is the native placeholder for a word you can't find; خب/یعنی hold the turn."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "یعنی چی؟",
+        "این یعنی چی؟"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "یعنی چی؟",
+      "why": "Two words do the whole job, with no verb to conjugate."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "... می‌خوام",
+        "میشه یه ... بدید؟",
+        "یه ... لطفاً"
+      ],
+      "example_known": "Could I get a tea, please?",
+      "example_target": "میشه یه چای بدید لطفاً؟",
+      "why": "میشه + بدید ('is it possible you give') is the polite default; یه ... لطفاً is enough in shops."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "... کجاست؟",
+        "این طرفا ... هست؟"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "ایستگاه کجاست؟",
+      "why": "The noun comes first and کجاست is a fixed tail, so the learner just slots in the place."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "چنده؟",
+        "قیمتش چنده؟",
+        "چقدر میشه؟"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "چنده؟",
+      "why": "چنده is a single word; چقدر میشه asks for the total."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "میشه ...؟",
+        "اجازه هست؟",
+        "اشکال نداره اگه ...؟"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "میشه اینجا بشینم؟",
+      "why": "The same میشه frame again, followed by a subjunctive verb (be- form)."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "چی شده؟",
+        "چه خبره؟",
+        "چه خبر؟"
+      ],
+      "example_known": "What's going on? / What's up?",
+      "example_target": "چی شده؟ / چه خبر؟",
+      "why": "چی شده = 'what happened/what's wrong'; چه خبر = casual 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "لطفاً",
+        "مرسی",
+        "ممنون",
+        "خواهش می‌کنم",
+        "قربونت"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "مرسی! — خواهش می‌کنم.",
+      "why": "مرسی and ممنون cover thanks; خواهش می‌کنم is both 'please' and 'you're welcome'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "باید ...",
+        "... لازم دارم",
+        "احتیاج دارم به ..."
+      ],
+      "example_known": "I have to go.",
+      "example_target": "باید برم.",
+      "why": "باید never changes; only the following verb takes a person ending."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "ساعت چند ...؟",
+        "کی؟",
+        "چقدر طول می‌کشه؟"
+      ],
+      "example_known": "What time does it open? How long does it take?",
+      "example_target": "ساعت چند باز میشه؟ چقدر طول می‌کشه؟",
+      "why": "These are fixed question chunks placed before the verb, with no do-support."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "آره",
+        "بله",
+        "دقیقاً",
+        "حتماً",
+        "آره واقعاً"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "آره، دقیقاً.",
+      "why": "آره is casual and بله is polite; دقیقاً maps one-to-one to 'exactly'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "آهان",
+        "آره آره",
+        "جدی؟",
+        "که اینطور",
+        "بله"
+      ],
+      "example_known": "Uh-huh... oh really? I see.",
+      "example_target": "آهان... جدی؟ که اینطور.",
+      "why": "Frequent آهان and جدی؟ keep the speaker going, much as in English."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "وای",
+        "چه خوب",
+        "عالیه",
+        "ای بابا",
+        "جدی؟"
+      ],
+      "example_known": "Wow, that's great! / Oh no!",
+      "example_target": "وای، چه خوب! / ای بابا!",
+      "why": "چه + adjective ('how ...!') is a productive reaction frame."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "..., نه؟",
+        "مگه نه؟",
+        "درسته؟"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "سرده، نه؟",
+      "why": "A single invariant tag replaces English's auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "به نظرم ...",
+        "فکر می‌کنم ...",
+        "فکر کنم ..."
+      ],
+      "example_known": "I think it's expensive.",
+      "example_target": "به نظرم گرونه.",
+      "why": "به نظرم ('to my view') is a fixed opener with no verb to inflect."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "منم",
+        "منم همینطور",
+        "منم نه"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "منم همینطور. / منم نه.",
+      "why": "منم covers both 'me too' and 'so do I'; add نه for 'me neither'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "یه کم",
+        "یه جورایی",
+        "شاید",
+        "فقط"
+      ],
+      "example_known": "It's a bit far, maybe.",
+      "example_target": "یه کم دوره، شاید.",
+      "why": "These hedges sit before the word they soften, as in English."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "تو چی؟",
+        "شما چی؟",
+        "نظرت چیه؟"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "شما چی؟ نظرتون چیه؟",
+      "why": "Pronoun + چی؟ hands the turn back; use شما with strangers."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "نه زیاد",
+        "نمی‌دونم والا",
+        "شاید",
+        "آره ولی ..."
+      ],
+      "example_known": "Yeah, but... I don't know.",
+      "example_target": "آره ولی... نمی‌دونم والا.",
+      "why": "Indirect disagreement is the norm (ta'arof); آره ولی softens the turn."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "خب",
+        "راستی",
+        "در واقع",
+        "به هر حال",
+        "آهان"
+      ],
+      "example_known": "Anyway... oh, by the way...",
+      "example_target": "به هر حال... آهان، راستی...",
+      "why": "راستی = 'by the way' and خب = 'so'; both are high-frequency, fixed and turn-initial."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_final",
+      "label": "Verb comes last (SOV)",
+      "weight": 4,
+      "cue": "(م|ی|ه|یم|ید|ن)[.؟!]?$",
+      "example": "من چای می‌خوام",
+      "why": "English speakers wait for the verb after the subject and lose track while it is delayed to the end."
+    },
+    {
+      "id": "ezafe",
+      "label": "Invisible ezafe linker",
+      "weight": 4,
+      "cue": "ِ|ی\\s",
+      "example": "کتابِ من",
+      "why": "The -e linking noun to modifier is usually unwritten and is easy to drop or misplace; the order is also noun–adjective."
+    },
+    {
+      "id": "object_marker_ra",
+      "label": "Object marker را/رو",
+      "weight": 3,
+      "cue": "(را|رو)\\s",
+      "example": "کتاب رو خوندم",
+      "why": "English has no definite-object marker, so learners omit it or misread it as a preposition."
+    },
+    {
+      "id": "compound_verbs",
+      "label": "Light-verb compounds",
+      "weight": 3,
+      "cue": "(کردن|کرد|می‌کن|شد|می‌ش|زد|داد)",
+      "example": "صحبت کردن",
+      "why": "'Speak' is 'talk-do'; the meaning sits in the noun and the inflection in the light verb, which splits English's one-word verb."
+    },
+    {
+      "id": "person_endings_prodrop",
+      "label": "Person endings / dropped subject",
+      "weight": 3,
+      "cue": "(م|ی|یم|ید|ن)$",
+      "example": "رفتیم",
+      "why": "The subject lives only in a verb suffix, so English speakers miss who is doing what."
+    },
+    {
+      "id": "mi_prefix",
+      "label": "می‌ present/habitual",
+      "weight": 2,
+      "cue": "می‌",
+      "example": "می‌رم",
+      "why": "One form covers 'I go', 'I'm going' and 'I'll go', so learners hunt for a missing future."
+    },
+    {
+      "id": "subjunctive_be",
+      "label": "Subjunctive be-",
+      "weight": 3,
+      "cue": "(باید|میشه|می‌خوام)\\s\\S*\\sب|\\sب\\S+م",
+      "example": "می‌خوام برم",
+      "why": "After 'want/must/can' the verb needs be- + present stem, not an infinitive like English 'to go'."
+    },
+    {
+      "id": "colloquial_vs_written",
+      "label": "Spoken vs written forms",
+      "weight": 4,
+      "cue": "(است|می‌روم|می‌خواهم|نمی‌دانم)",
+      "example": "می‌روم → می‌رم",
+      "why": "Text and speech differ heavily (است→ه, آن→اون), so learners can't match what they read to what they hear."
+    },
+    {
+      "id": "no_gender_pronoun",
+      "label": "اون = he/she/it",
+      "weight": 2,
+      "cue": "(او|اون)\\s",
+      "example": "اون اومد",
+      "why": "There is no gender distinction, so English speakers keep asking 'he or she?' and mistranslate."
+    },
+    {
+      "id": "tu_shoma",
+      "label": "تو vs شما register",
+      "weight": 2,
+      "cue": "(تو|شما)\\s",
+      "example": "شما چی؟",
+      "why": "Choosing the pronoun and plural verb ending signals respect; English 'you' gives no cue."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "kh_velar_fricative",
+      "label": "خ /x/",
+      "weight": 4,
+      "cue": "خ",
+      "example": "خوبم",
+      "why": "English has no /x/; learners substitute /k/ or /h/."
+    },
+    {
+      "id": "qaf_gheyn",
+      "label": "ق/غ uvular",
+      "weight": 4,
+      "cue": "[قغ]",
+      "example": "قیمت",
+      "why": "A uvular stop/fricative is foreign; learners say /k/ or /g/."
+    },
+    {
+      "id": "a_vs_aa",
+      "label": "a [æ] vs â [ɒ]",
+      "weight": 3,
+      "cue": "ا",
+      "example": "دَر / دار",
+      "why": "Two 'a' vowels distinguish words; English speakers merge them or diphthongize."
+    },
+    {
+      "id": "pure_e_o",
+      "label": "Pure /e/ and /o/",
+      "weight": 2,
+      "cue": "[وه]",
+      "example": "خوب، نه",
+      "why": "English glides these into [eɪ] and [oʊ], which sounds foreign."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped/trilled ر",
+      "weight": 3,
+      "cue": "ر",
+      "example": "برم",
+      "why": "English approximant r is replaced by a tap or trill, including word-finally."
+    },
+    {
+      "id": "glottal_stop",
+      "label": "Glottal stop ع/ء",
+      "weight": 2,
+      "cue": "[عئء]",
+      "example": "معنی",
+      "why": "The mid-word glottal catch is usually skipped by English speakers."
+    },
+    {
+      "id": "gemination",
+      "label": "Doubled consonants",
+      "weight": 2,
+      "cue": "ّ|بچه|اول|تشکر",
+      "example": "بچّه",
+      "why": "Persian holds doubled consonants; English shortens them."
+    },
+    {
+      "id": "stress_shift",
+      "label": "Final stress / prefix stress",
+      "weight": 3,
+      "cue": "^(نمی|می|ن|ب)",
+      "example": "نَمی‌رم",
+      "why": "Nouns take final stress but verb prefixes (ne-, mi-, be-) carry the stress, which is opposite to English instincts."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)(نمی‌|ن[^\\s]+(م|ی|ه|یم|ید|ن)|نیست)",
+      "note": "Negation is just a stressed ن- prefix on the verb with no do-support, which is easy once heard."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "؟$",
+      "note": "Same word order with rising intonation; آیا is optional and formal."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(ه|م|ی|یم|ید|ن|هست|نیست|است)[.؟]?$",
+      "note": "'Is' becomes an enclitic -e/-am/-i glued to the predicate, which is easy to drop; the negative is a separate نیست."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(رفت|اومد|کرد|بود|گفت|خورد|دید|شد|داشت)",
+      "note": "The past stem is often unpredictable (رو-/رفت, بین-/دید), so each must be learnt as a chunk."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(هست|نیست|وجود دارد)",
+      "note": "هست/نیست at the end of the clause covers 'there is/isn't'."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "(تو |در |کجا|اینجا|اونجا)",
+      "note": "Use تو/در + place; the location comes before the verb and کجاست is a fixed chunk."
+    }
+  },
+  "version": "52c894d0099e",
+  "generated": {
+    "stage_key": "340260cfb8c0cc5a913852cb8a40196803cbe8c4729aa5b900e9086d636a88af",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

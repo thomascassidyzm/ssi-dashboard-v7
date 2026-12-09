@@ -1,0 +1,539 @@
+{
+  "course_code": "ita_for_eng",
+  "target_lang": "ita",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "non lo so",
+        "non so",
+        "boh"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Non lo so.",
+      "why": "Fixed chunk with the object 'lo' built in; 'boh' is the everyday one-syllable equivalent of 'dunno'."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "scusi?",
+        "come?",
+        "non ho capito",
+        "non capisco"
+      ],
+      "example_known": "Sorry, I didn't catch that.",
+      "example_target": "Scusi, non ho capito.",
+      "why": "Italians use the past 'non ho capito' for a missed utterance, not a present 'I don't understand'; 'come?' replaces 'what?/pardon?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "può ripetere?",
+        "di nuovo?",
+        "ancora una volta?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Può ripetere, per favore?",
+      "why": "One verb, 'ripetere', does the whole job with no 'say that'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "più piano, per favore",
+        "può parlare più lentamente?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Più piano, per favore.",
+      "why": "'Più piano' is short, very common and needs no verb."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "sto imparando",
+        "parlo un po' d'italiano",
+        "il mio italiano non è molto buono"
+      ],
+      "example_known": "I'm still learning.",
+      "example_target": "Sto ancora imparando.",
+      "why": "Uses the familiar 'sto + -ando' progressive; 'un po'' covers 'just a little'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "come si dice…?",
+        "come si chiama…?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Come si dice 'fork'?",
+      "why": "Impersonal 'si' frame is fixed and reusable; no need to pick 'you'."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "capisci?",
+        "capito?",
+        "no?",
+        "giusto?",
+        "è giusto?"
+      ],
+      "example_known": "It's here, right?",
+      "example_target": "È qui, no?",
+      "why": "A tag 'no?' or 'capito?' replaces English's varied checks with one sound."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ehm",
+        "allora",
+        "cioè",
+        "dunque",
+        "beh",
+        "tipo"
+      ],
+      "example_known": "Well, I mean, it's big.",
+      "example_target": "Allora, cioè, è grande.",
+      "why": "'Allora' (well/so) and 'cioè' (I mean) are what Italians actually say while planning."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "cosa vuol dire?",
+        "che significa?",
+        "cos'è?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Cosa vuol dire?",
+      "why": "Literally 'what does it want to say'; a fixed chunk, not built from 'mean'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "vorrei…",
+        "posso avere…?",
+        "mi dà…?"
+      ],
+      "example_known": "I'd like a coffee.",
+      "example_target": "Vorrei un caffè.",
+      "why": "'Vorrei' is a single polite word covering 'I'd like'; 'voglio' sounds blunt."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "dov'è…?",
+        "dove sono…?",
+        "c'è un… qui vicino?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Dov'è la stazione?",
+      "why": "'Dov'è' contracts like 'where's'; 'c'è… qui vicino?' covers 'is there one around here'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "quanto costa?",
+        "quanto?",
+        "quant'è?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Quanto costa?",
+      "why": "'Quant'è?' is what you say at the till for the total."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "posso…?",
+        "si può…?",
+        "le dispiace se…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Posso sedermi qui?",
+      "why": "'Posso + infinitive' maps directly onto 'can I…'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "cosa succede?",
+        "che succede?",
+        "che c'è?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Cosa succede?",
+      "why": "'Succedere' does the job of 'go on/happen'; 'che c'è?' also covers 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "per favore",
+        "grazie",
+        "grazie mille",
+        "prego",
+        "di niente"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "Grazie! — Prego.",
+      "why": "'Prego' answers thanks and also offers things, so one word covers several English replies."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "ho bisogno di…",
+        "devo…",
+        "mi serve…"
+      ],
+      "example_known": "I need a ticket.",
+      "example_target": "Mi serve un biglietto.",
+      "why": "Use 'mi serve' for things and 'devo' for actions, splitting English 'need' by object."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "a che ora…?",
+        "quando…?",
+        "quanto tempo…?",
+        "che ore sono?"
+      ],
+      "example_known": "What time does it leave?",
+      "example_target": "A che ora parte?",
+      "why": "'A che ora' asks when an event happens; 'che ore sono' asks the clock time, a split English doesn't make."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "sì",
+        "esatto",
+        "certo",
+        "appunto",
+        "anch'io"
+      ],
+      "example_known": "Exactly.",
+      "example_target": "Esatto.",
+      "why": "Single-word equivalents line up almost one-to-one."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "sì sì",
+        "ah",
+        "davvero?",
+        "capisco",
+        "ho capito",
+        "certo"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Ah, davvero?",
+      "why": "Italians backchannel with doubled 'sì sì' and 'ah' rather than 'mm-hm'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "che bello!",
+        "che peccato!",
+        "dai!",
+        "mamma mia",
+        "davvero?",
+        "fantastico!"
+      ],
+      "example_known": "That's great!",
+      "example_target": "Che bello!",
+      "why": "The 'che + adjective/noun!' frame produces most reactions from one pattern."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "no?",
+        "vero?",
+        "giusto?"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "Fa caldo, vero?",
+      "why": "An invariable 'vero?' or 'no?' replaces English's auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "penso che…",
+        "secondo me…",
+        "credo di sì"
+      ],
+      "example_known": "In my opinion, it's expensive.",
+      "example_target": "Secondo me, è caro.",
+      "why": "'Secondo me' avoids the subjunctive that 'penso che' triggers."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "anch'io",
+        "anche a me",
+        "neanch'io",
+        "neanche a me"
+      ],
+      "example_known": "Me neither.",
+      "example_target": "Neanch'io.",
+      "why": "Fixed chunks, but 'a me' is used after 'piacere'-type verbs ('mi piace' → 'anche a me')."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "un po'",
+        "forse",
+        "magari",
+        "più o meno",
+        "quasi"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "È un po' caro.",
+      "why": "'Un po'' and 'forse' carry most hedging; 'magari' adds a soft 'maybe'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "e tu?",
+        "e lei?",
+        "tu che ne pensi?"
+      ],
+      "example_known": "And you?",
+      "example_target": "E tu?",
+      "why": "Same structure as English; just choose 'tu' (informal) or 'lei' (formal)."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "non proprio",
+        "mah…",
+        "sì, però…",
+        "non so…",
+        "dipende"
+      ],
+      "example_known": "Yeah, but…",
+      "example_target": "Sì, però…",
+      "why": "'Mah' and 'dipende' signal doubt politely without a direct 'no'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "allora",
+        "comunque",
+        "in realtà",
+        "a proposito",
+        "ah",
+        "quindi"
+      ],
+      "example_known": "Anyway, by the way…",
+      "example_target": "Comunque, a proposito…",
+      "why": "Use 'in realtà' for 'actually'; 'attualmente' means 'currently'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "gender_agreement",
+      "label": "Gender and number agreement",
+      "weight": 4,
+      "cue": "\\b(il|la|lo|gli|le|i)\\s+\\w+[aeio]\\b",
+      "example": "la casa bianca, i libri rossi",
+      "why": "Articles and adjectives change form for gender and number, which English never marks."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Dropped subject pronouns",
+      "weight": 3,
+      "cue": "^(sono|ho|vado|parlo|abito|sei|è)\\b",
+      "example": "Sono stanco.",
+      "why": "With no 'I/you', learners have to read the person from the verb ending and they miss it."
+    },
+    {
+      "id": "piacere_inversion",
+      "label": "Piacere reversed subject",
+      "weight": 5,
+      "cue": "\\b(mi|ti|gli|le|ci|vi)\\s+piac",
+      "example": "Mi piacciono i gatti.",
+      "why": "The liked thing is the subject, so 'I like' becomes 'to me pleases' and the verb agrees with the object."
+    },
+    {
+      "id": "clitic_pronouns",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "\\b(lo|la|li|le|ne|ci|gli)\\s+(ho|hai|ha|abbiamo|avete|hanno|vedo|prendo|faccio)\\b",
+      "example": "Lo vedo domani.",
+      "why": "Pronouns come before the conjugated verb, the reverse of English order."
+    },
+    {
+      "id": "essere_avere_aux",
+      "label": "Auxiliary choice in past",
+      "weight": 4,
+      "cue": "\\b(sono|sei|è|siamo|siete)\\s+\\w+(ato|ata|ati|ate|uto|ito|ita)\\b",
+      "example": "Sono andata a Roma.",
+      "why": "Motion and change verbs take 'essere', and the participle agrees in gender, so 'I am gone' sounds wrong to English ears."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 3,
+      "cue": "\\b(attualmente|camera|parenti|morbido|eventualmente|libreria|fattoria)\\b",
+      "example": "Attualmente lavoro a Milano.",
+      "why": "Look-alike words mean something else: 'attualmente' means currently, 'parenti' means relatives."
+    },
+    {
+      "id": "fare_expressions",
+      "label": "Fare/avere idioms",
+      "weight": 3,
+      "cue": "\\b(fa caldo|fa freddo|ho fame|ho sete|ho \\d+ anni|ho freddo)\\b",
+      "example": "Ho fame e fa freddo.",
+      "why": "English says 'be' for hunger, age and weather, so learners produce 'sono fame'."
+    },
+    {
+      "id": "formal_lei",
+      "label": "Formal Lei = third person",
+      "weight": 3,
+      "cue": "\\b(lei|può|vuole|scusi)\\b",
+      "example": "Lei è italiano?",
+      "why": "Formal 'you' uses 'lei' with she-forms, so learners hear 'she'."
+    },
+    {
+      "id": "partitive_ne",
+      "label": "Partitive ne",
+      "weight": 2,
+      "cue": "\\bne\\s+\\w+",
+      "example": "Ne voglio due.",
+      "why": "There's no English word for 'ne' (of it/of them), so learners leave it out or misread it."
+    },
+    {
+      "id": "double_negation",
+      "label": "Negative concord",
+      "weight": 3,
+      "cue": "\\bnon\\b.*\\b(niente|nessuno|mai|nulla|più)\\b",
+      "example": "Non vedo nessuno.",
+      "why": "'Non… nessuno' looks like a double negative to English speakers but is required."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "geminates",
+      "label": "Double consonants",
+      "weight": 5,
+      "cue": "(bb|cc|dd|ff|gg|ll|mm|nn|pp|rr|ss|tt|zz)",
+      "example": "pala / palla, nono / nonno",
+      "why": "English has no length contrast, so 'anno' comes out as 'ano'."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure vowels, no reduction",
+      "weight": 4,
+      "cue": "[aeiou]$",
+      "example": "pane, sono",
+      "why": "English speakers reduce unstressed vowels to schwa and add glides, so final -e and -o get blurred."
+    },
+    {
+      "id": "tap_trill_r",
+      "label": "Tapped/trilled R",
+      "weight": 4,
+      "cue": "r",
+      "example": "caro / carro",
+      "why": "The English approximant r turns 'caro' into 'cah-roh'; Italian needs a tap, and a trill for rr."
+    },
+    {
+      "id": "c_g_spelling",
+      "label": "C/G before e/i vs h",
+      "weight": 4,
+      "cue": "(c[ei]|g[ei]|ch[ei]|gh[ei])",
+      "example": "cena / che, gelato / ghiaccio",
+      "why": "Spelling reverses English intuition: 'ch' is hard /k/ and 'ci' is /tʃ/."
+    },
+    {
+      "id": "gli_sound",
+      "label": "GLI palatal lateral",
+      "weight": 4,
+      "cue": "gli",
+      "example": "figlio, aglio",
+      "why": "/ʎ/ does not exist in English, so it comes out as 'g-lee' or 'lee'."
+    },
+    {
+      "id": "gn_sound",
+      "label": "GN palatal nasal",
+      "weight": 3,
+      "cue": "gn",
+      "example": "bagno, signora",
+      "why": "Learners say 'g+n' separately instead of the single /ɲ/."
+    },
+    {
+      "id": "sc_cluster",
+      "label": "SC before e/i",
+      "weight": 2,
+      "cue": "sc[ei]|sch",
+      "example": "pesce / scherzo",
+      "why": "'Sci' is /ʃ/ but 'sch' is /sk/, and this gets confused."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p t k",
+      "weight": 2,
+      "cue": "\\b[ptc][aeiou]",
+      "example": "pane, tanto, casa",
+      "why": "English aspiration on p/t/k makes Italian sound foreign."
+    },
+    {
+      "id": "dental_t_d",
+      "label": "Dental t/d, no flap",
+      "weight": 2,
+      "cue": "[aeiou][td][aeiou]",
+      "example": "Italia, moto",
+      "why": "American English flaps the t in 'Italia', which turns it into 'Idalia'."
+    },
+    {
+      "id": "stress_placement",
+      "label": "Unpredictable stress",
+      "weight": 3,
+      "cue": "[àèéìòù]|\\b\\w+(ere|ono|ola)\\b",
+      "example": "città, telefono, parlano",
+      "why": "Stress can fall on the antepenultimate or the final syllable, and learners default to the penultimate."
+    },
+    {
+      "id": "z_affricate",
+      "label": "Z as ts/dz",
+      "weight": 2,
+      "cue": "z",
+      "example": "pizza, zero",
+      "why": "English readers say /z/ where Italian uses /ts/ or /dz/."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 1,
+      "cue": "\\bnon\\b",
+      "note": "Just put 'non' before the verb, which is easier than English do-support; only negative concord needs drilling."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?$",
+      "note": "Same words as the statement with rising intonation and no inversion or 'do', so it's very easy."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(sono|sei|è|siamo|siete|sto|stai|sta|stanno)\\b",
+      "note": "English 'be' splits into essere and stare, and avere/fare take over for age, hunger and weather."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)\\s+\\w+(ato|ata|ati|ate|uto|uta|ito|ita|tto|sto)\\b",
+      "note": "Passato prossimo needs an auxiliary choice, participle agreement with essere, and the imperfetto contrast."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\b(c'è|ci sono)\\b",
+      "note": "'C'è/ci sono' maps neatly onto 'there is/are', but 'ci' surprises learners."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(a|in|da|al|alla|nel|nella|dal|dalla)\\b",
+      "note": "The choice between a, in and da is idiomatic ('a Roma', 'in Italia', 'da Marco'), and prepositions fuse with articles."
+    }
+  },
+  "version": "f06bbf32d76c",
+  "generated": {
+    "stage_key": "76934fa08c06051ed77803a7b5d669e913db4fce4e1b9898632cb91bf4384506",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

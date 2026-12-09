@@ -1,0 +1,509 @@
+{
+  "course_code": "ara_for_eng",
+  "target_lang": "ara",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "لا أعرف",
+        "لست متأكداً",
+        "والله لا أعرف"
+      ],
+      "example_known": "I don't know, sorry.",
+      "example_target": "لا أعرف، آسف.",
+      "why": "لا أعرف is one fixed chunk with no agreement to manage; it works everywhere."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "عفواً؟",
+        "لم أفهم",
+        "ماذا؟"
+      ],
+      "example_known": "Sorry? I didn't understand.",
+      "example_target": "عفواً؟ لم أفهم.",
+      "why": "عفواً؟ with rising tone is the polite 'pardon?'; لم أفهم covers both 'didn't catch' and 'don't understand'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "مرة أخرى من فضلك",
+        "ممكن تعيد؟"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "ممكن تعيد من فضلك؟",
+      "why": "ممكن + verb is an invariant polite request frame that is easier than a full conditional."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "ببطء من فضلك",
+        "ممكن ببطء؟"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "ببطء من فضلك.",
+      "why": "An adverb plus 'please' avoids conjugating an imperative for the listener's gender."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "أنا أتعلم العربية",
+        "عربيتي ضعيفة",
+        "قليلاً فقط"
+      ],
+      "example_known": "I'm still learning, my Arabic isn't very good.",
+      "example_target": "ما زلت أتعلم، عربيتي ضعيفة.",
+      "why": "Arabic says 'my Arabic is weak' (عربيتي ضعيفة) with no copula, which is short and very common."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "كيف أقول … بالعربية؟",
+        "ما اسم هذا؟"
+      ],
+      "example_known": "How do you say 'key' in Arabic?",
+      "example_target": "كيف أقول key بالعربية؟",
+      "why": "Arabic frames it as 'how do I say' (أقول), which keeps the learner in the first person."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "مفهوم؟",
+        "صح؟",
+        "تفهم قصدي؟"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "مفهوم؟",
+      "why": "The single word مفهوم؟ ('understood?') does the whole job."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "يعني",
+        "طيب",
+        "امم",
+        "أقصد"
+      ],
+      "example_known": "Um, I mean, it's far.",
+      "example_target": "امم، يعني، هو بعيد.",
+      "why": "يعني is the universal Arabic filler and stands in for English 'like' and 'I mean'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "ما معنى …؟",
+        "ما معنى هذا؟"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "ما معنى هذا؟",
+      "why": "Arabic asks 'what is the meaning of X', a fixed frame with no verb."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "أريد …",
+        "ممكن …؟",
+        "لو سمحت، …"
+      ],
+      "example_known": "Could I get a coffee, please?",
+      "example_target": "ممكن قهوة لو سمحت؟",
+      "why": "ممكن + noun needs no verb at all, so it is the lowest-load polite request."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "أين …؟",
+        "هل يوجد … هنا؟"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "أين المحطة؟",
+      "why": "أين + noun needs no verb or copula."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "بكم؟",
+        "كم السعر؟",
+        "بكم هذا؟"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "بكم هذا؟",
+      "why": "بكم ('for how much') is the idiomatic price question."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "ممكن …؟",
+        "هل يمكنني أن …؟"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "ممكن أجلس هنا؟",
+      "why": "ممكن + first-person verb is one reusable frame."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "ماذا يحدث؟",
+        "ما الأمر؟",
+        "ما الخبر؟"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "ماذا يحدث؟",
+      "why": "These are fixed chunks; ما الأمر؟ also covers the 'what's wrong?' sense."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "من فضلك",
+        "لو سمحت",
+        "شكراً",
+        "عفواً"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "شكراً! — عفواً.",
+      "why": "عفواً is the standard reply to thanks; لو سمحت is used to get someone's attention."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "أحتاج …",
+        "يجب أن …",
+        "لازم …"
+      ],
+      "example_known": "I need to go.",
+      "example_target": "يجب أن أذهب.",
+      "why": "يجب أن is invariant, so only the following verb changes."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "متى …؟",
+        "كم الساعة؟",
+        "كم من الوقت؟"
+      ],
+      "example_known": "When does it open?",
+      "example_target": "متى يفتح؟",
+      "why": "متى + verb maps directly from English and needs no auxiliary."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "نعم",
+        "طبعاً",
+        "بالضبط",
+        "صحيح"
+      ],
+      "example_known": "Exactly, sure.",
+      "example_target": "بالضبط، طبعاً.",
+      "why": "These are single invariant words."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "آه",
+        "نعم",
+        "صحيح؟",
+        "فهمت"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "صحيح؟ فهمت.",
+      "why": "صحيح؟ works as 'really?' and فهمت works as 'I see'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "يا سلام",
+        "جميل",
+        "حقاً؟",
+        "يا للأسف",
+        "ما شاء الله"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "يا سلام، جميل!",
+      "why": "Arabic reacts with set exclamations; ما شاء الله is the culturally expected response to good news."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "أليس كذلك؟",
+        "صح؟"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "الجو حار، أليس كذلك؟",
+      "why": "The tag is invariant, so there is no auxiliary or pronoun matching as in English."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "أعتقد أن …",
+        "في رأيي …",
+        "أظن …"
+      ],
+      "example_known": "I think it's expensive.",
+      "example_target": "أعتقد أنه غالٍ.",
+      "why": "في رأيي avoids the أن + pronoun suffix; أعتقد is the common default."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "وأنا أيضاً",
+        "ولا أنا",
+        "أنا كذلك"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "وأنا أيضاً. / ولا أنا.",
+      "why": "These are fixed chunks with no 'so do I' auxiliary inversion."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "قليلاً",
+        "ربما",
+        "نوعاً ما"
+      ],
+      "example_known": "It's a bit far, maybe.",
+      "example_target": "بعيد قليلاً، ربما.",
+      "why": "The hedges are adverbs added at the end, so the sentence itself is untouched."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "وأنت؟",
+        "وأنتِ؟",
+        "ما رأيك؟"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "وأنت؟ ما رأيك؟",
+      "why": "Short chunks; the learner must pick أنتَ or أنتِ by the listener's gender."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "ليس تماماً",
+        "لا أظن",
+        "ربما، لكن …"
+      ],
+      "example_known": "Hmm, maybe, but it's far.",
+      "example_target": "امم، ربما، لكن هو بعيد.",
+      "why": "ربما، لكن softens disagreement exactly as 'yeah but' does in English."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "إذن",
+        "على كل حال",
+        "في الحقيقة",
+        "بالمناسبة",
+        "طيب"
+      ],
+      "example_known": "Anyway, by the way, I'm tired.",
+      "example_target": "على كل حال، بالمناسبة، أنا تعبان.",
+      "why": "These are invariant sentence-initial chunks."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "zero_copula",
+      "label": "No 'is/are' in the present",
+      "weight": 4,
+      "cue": "^(أنا|أنت|هو|هي|نحن)\\s",
+      "example": "أنا تعبان",
+      "why": "English speakers look for or insert a verb 'to be' that Arabic does not use in the present."
+    },
+    {
+      "id": "gendered_you",
+      "label": "Gendered 'you' and verbs",
+      "weight": 4,
+      "cue": "أنتِ|أنتَ|ين\\b",
+      "example": "أنتِ تفهمين / أنتَ تفهم",
+      "why": "English has a single 'you'; Arabic changes both the pronoun and the verb for the listener's gender."
+    },
+    {
+      "id": "pronoun_suffixes",
+      "label": "Attached pronouns",
+      "weight": 4,
+      "cue": "(ي|ك|ه|ها|نا|كم|هم)\\b",
+      "example": "كتابي، رأيك",
+      "why": "Possessive and object pronouns are suffixes, not separate words, so they are easy to miss when listening."
+    },
+    {
+      "id": "prefix_conjugation",
+      "label": "Person marked by verb prefix",
+      "weight": 4,
+      "cue": "\\b(أ|ت|ي|ن)[^\\s]{2,}",
+      "example": "أذهب / تذهب / يذهب / نذهب",
+      "why": "'I/you/he/we' are carried by one-letter prefixes that sound almost identical."
+    },
+    {
+      "id": "idafa",
+      "label": "Construct state (idafa)",
+      "weight": 3,
+      "cue": "\\s(ال)",
+      "example": "محطة القطار",
+      "why": "'Station of the train' reverses English noun-noun order and has no 'of'."
+    },
+    {
+      "id": "adjective_after_noun",
+      "label": "Adjective follows and agrees",
+      "weight": 3,
+      "cue": "ة\\s[^\\s]+ة\\b",
+      "example": "سيارة كبيرة",
+      "why": "The adjective comes after the noun and copies its gender, number and article."
+    },
+    {
+      "id": "broken_plurals",
+      "label": "Internal (broken) plurals",
+      "weight": 3,
+      "cue": "أ[^\\s]{2}ا[^\\s]",
+      "example": "كتاب ← كتب، ولد ← أولاد",
+      "why": "The plural changes the inside of the word, with no '-s' to signal it."
+    },
+    {
+      "id": "negation_by_tense",
+      "label": "Negator changes with tense",
+      "weight": 3,
+      "cue": "\\b(لا|لم|لن|ليس|ما)\\b",
+      "example": "لا أعرف / لم أفهم / لن أذهب",
+      "why": "English uses 'not' everywhere, but Arabic picks a different particle for present, past and future."
+    },
+    {
+      "id": "an_clauses",
+      "label": "أن + verb for 'to'",
+      "weight": 2,
+      "cue": "أن\\s",
+      "example": "أريد أن أذهب",
+      "why": "The 'to' infinitive becomes أن plus a fully conjugated verb, so 'I want that I go'."
+    },
+    {
+      "id": "article_assimilation",
+      "label": "Sun-letter assimilation of ال",
+      "weight": 2,
+      "cue": "ال(ت|ث|د|ذ|ر|ز|س|ش|ص|ض|ط|ظ|ل|ن)",
+      "example": "الشمس (ash-shams)",
+      "why": "The written ال is not heard as 'al', so the word sounds as if it has no article."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "ayn",
+      "label": "ع voiced pharyngeal",
+      "weight": 5,
+      "cue": "ع",
+      "example": "عربي",
+      "why": "English has no equivalent; learners drop it or replace it with a vowel, which changes meaning."
+    },
+    {
+      "id": "haa_pharyngeal",
+      "label": "ح voiceless pharyngeal",
+      "weight": 4,
+      "cue": "ح",
+      "example": "حار",
+      "why": "It gets merged with English h (ه), so حار 'hot' collapses into هار."
+    },
+    {
+      "id": "emphatics",
+      "label": "Emphatic consonants ص ض ط ظ",
+      "weight": 4,
+      "cue": "[صضطظ]",
+      "example": "صيف vs سيف",
+      "why": "Pharyngealisation and the darkened vowels around it are not contrastive in English."
+    },
+    {
+      "id": "qaf",
+      "label": "ق uvular stop",
+      "weight": 3,
+      "cue": "ق",
+      "example": "قلب vs كلب",
+      "why": "English speakers produce k, which merges قلب 'heart' with كلب 'dog'."
+    },
+    {
+      "id": "khaa_ghayn",
+      "label": "خ and غ uvular fricatives",
+      "weight": 3,
+      "cue": "[خغ]",
+      "example": "خبز، غالي",
+      "why": "Both are absent from English; learners substitute k or g."
+    },
+    {
+      "id": "hamza",
+      "label": "Glottal stop ء",
+      "weight": 2,
+      "cue": "[ءأإؤئ]",
+      "example": "سؤال",
+      "why": "Mid-word and final glottal stops are dropped or smoothed over."
+    },
+    {
+      "id": "gemination",
+      "label": "Doubled consonants (shadda)",
+      "weight": 3,
+      "cue": "\\u0651",
+      "example": "درس vs درّس",
+      "why": "English does not lengthen consonants, so pairs that differ only in length merge."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Long vs short vowels",
+      "weight": 3,
+      "cue": "[اوي]",
+      "example": "كتب vs كاتب",
+      "why": "Length is meaning-bearing in Arabic, but English speakers hear it as stress or tone."
+    },
+    {
+      "id": "trilled_r",
+      "label": "ر tapped or trilled",
+      "weight": 2,
+      "cue": "ر",
+      "example": "رأي",
+      "why": "The English approximant r sounds foreign and can blur with other sounds."
+    },
+    {
+      "id": "final_clusters",
+      "label": "Word-final consonant clusters",
+      "weight": 2,
+      "cue": "[^\\s]ْ?[^\\sاوي]\\b",
+      "example": "بنت، كلب",
+      "why": "Clusters like -nt or -lb before a pause are hard to hold without adding a vowel."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(لا|لم|لن|ليس|لست|ما)\\b",
+      "note": "Several tense-dependent negators, and ليس also conjugates (لست)."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\bهل\\b|^أ|؟",
+      "note": "Put هل in front or use rising intonation; there is no inversion or 'do'."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "^(أنا|أنت|هو|هي|نحن|هم)\\s[^\\s]+$",
+      "note": "No present copula; the hard part is stopping English speakers from adding one, while كان is needed in the past."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(تُ|تَ|تِ|نا|وا)\\b|\\bكان",
+      "note": "The past uses a separate suffix conjugation marked for person and gender."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "يوجد|توجد|هناك|فيه",
+      "note": "Use يوجد/هناك for 'there is'; the negative switches to لا يوجد."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(في|على|عند|هنا|هناك)\\b",
+      "note": "Simple prepositions with no copula, as in أنا في البيت."
+    }
+  },
+  "version": "b2c5cc394948",
+  "generated": {
+    "stage_key": "f36fc2e3fb15189398722926c0ef71adc8ebd77dab204d158610a9a4c18d6ad1",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

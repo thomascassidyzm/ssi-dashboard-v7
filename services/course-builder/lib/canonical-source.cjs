@@ -49,4 +49,20 @@ async function fetchCanonicalSeeds(supabase, courseCode, seedNumbers) {
   return { data, error, listId };
 }
 
-module.exports = { fetchCanonicalSeeds, assignedListId };
+/**
+ * Which canonical_seeds number each row of a course's canonical text IS — the key for anything stored per canonical
+ * seed (canonical_seed_translations). Without a list the seed number is its own key. With a list, numbers are the
+ * list's running order (a re-sequenced list puts canonical seed 214 at position 3), so the key is found by exact
+ * text equality; a list sentence with no canonical twin maps to null and reuses nothing.
+ * @returns {Promise<(row: {seed_number:number, source_text:string}) => number|null>}
+ */
+async function poolNumberResolver(supabase, listId) {
+  if (!listId) return (row) => row.seed_number;
+  const { data, error } = await supabase.from('canonical_seeds').select('seed_number, source_text').order('seed_number').range(0, 4999);
+  if (error) throw new Error('canonical_seeds read failed: ' + error.message);
+  const byText = new Map();
+  for (const r of data || []) if (!byText.has(r.source_text.trim())) byText.set(r.source_text.trim(), r.seed_number);
+  return (row) => byText.get(String(row.source_text || '').trim()) ?? null;
+}
+
+module.exports = { fetchCanonicalSeeds, assignedListId, poolNumberResolver };

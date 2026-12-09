@@ -27,6 +27,7 @@ const {
   loadPairContract, checkKnownSide, isKnownVocabBreach, compileKnownContract, stemKnownGloss, tokenizeKnown,
   checkBuildRecombination, checkBuildBasketTeachesWord,
 } = require('../lib/validation.cjs');
+const ruleRegistry = require('../lib/rule-registry.cjs');
 // A sector segment is its own course code but one course to the learner, so the
 // ZUT gate is fed the whole family (sector-helix §5b/§6). Null for every course
 // that has no registry row — i.e. all 130 today — and the checks then run the
@@ -95,7 +96,7 @@ async function buildKnownSideSeedCtx(supabase, courseCode, currentSeed, currentL
   return { ...compileKnownContract(contract), stemFirstPos, consPos, unitPos, atSeed };
 }
 const { isMarkdownSubmission, extractMarkdown, parseMarkdownSeed } = require('../lib/markdown-parser.cjs');
-const { fetchCanonicalSeeds } = require('../lib/canonical-source.cjs');
+const { fetchCanonicalSeeds, poolNumberResolver } = require('../lib/canonical-source.cjs');
 const { bumpCourseVersion } = require('../../shared/course-version.cjs');
 const { decoratePhrasesWithDecomposition } = require('../../phrase-decomposition-writer.cjs');
 const {
@@ -131,7 +132,7 @@ const KEEP_CAP_WORDS = new Set([
  * Mutates in place for efficiency.
  */
 function normalizeLegoTexts(legos, courseCode) {
-  const parts = (courseCode || '').split('_for_');
+  const parts = baseCourseCode(courseCode).split('_for_');
   normalizeSubmissionCasing(legos, {
     skipTarget: NO_CAP_TARGET_LANGS.has(parts[0] || ''),
     skipKnown: NO_CAP_TARGET_LANGS.has(parts[1] || ''),
@@ -292,7 +293,7 @@ async function analyzePatternRecency(ctx, courseCode, windowSize) {
 // partition (the FULL course_code stays the partition key everywhere) while inheriting the
 // base pair's language config + pair-contract. Strip the suffix ONLY for language derivation
 // and contract lookup — NEVER for DB keys.
-const baseCourseCode = (c) => (c || '').replace(/_v\d+$/, '');
+const baseCourseCode = (c) => (c || '').replace(/_v\d+(?=_for_)|_v\d+$/, '');
 
 // `req` is optional so the skeleton is stamped with the submit that caused it.
 async function initializeCourseSeeds(ctx, courseCode, req = null) {
@@ -312,7 +313,9 @@ async function initializeCourseSeeds(ctx, courseCode, req = null) {
     return { initialized: false, count: existingCount };
   }
 
-  const { data: canonical, error: canonicalError } = await fetchCanonicalSeeds(ctx.supabase, courseCode);
+  const { data: canonical, error: canonicalError, listId: canonicalListId } = await fetchCanonicalSeeds(ctx.supabase, courseCode);
+  // Translations are stored per canonical_seeds number; a re-sequenced list renumbers, so key by the pool seed.
+  const poolNumber = await poolNumberResolver(ctx.supabase, canonicalListId);
 
   if (canonicalError || !canonical || canonical.length === 0) {
     throw new Error('Failed to fetch canonical seeds: ' + (canonicalError?.message || 'no data'));
@@ -351,11 +354,11 @@ async function initializeCourseSeeds(ctx, courseCode, req = null) {
 
     if (knownIsEng) knownText = canonicalText;
     if (targetIsEng) targetText = canonicalText;
-    if (!knownIsEng && knownTranslations.has(c.seed_number)) {
-      knownText = knownTranslations.get(c.seed_number).replace(/\{target\}/g, targetLangName);
+    if (!knownIsEng && knownTranslations.has(poolNumber(c))) {
+      knownText = knownTranslations.get(poolNumber(c)).replace(/\{target\}/g, targetLangName);
     }
-    if (!targetIsEng && targetTranslations.has(c.seed_number)) {
-      targetText = targetTranslations.get(c.seed_number).replace(/\{target\}/g, targetLangName);
+    if (!targetIsEng && targetTranslations.has(poolNumber(c))) {
+      targetText = targetTranslations.get(poolNumber(c)).replace(/\{target\}/g, targetLangName);
     }
 
     return {
@@ -990,6 +993,11 @@ module.exports = function seedCompleteRoutes(ctx) {
       const SKIP_VALIDATION = rawSkipValidation && seed_number <= 3;
       const seedId = `S${String(seed_number).padStart(4, '0')}`;
       let isDraft = req.query.draft === 'true';
+      // REPLACE MODE (chain link 2, plan d/45f826b6 step 2): the pipeline's idempotent write. The submission IS the
+      // seed's whole teaching set: rows upsert on their deterministic keys, rows of this seed the submission no
+      // longer holds are pruned, and an already-built seed is rebuilt in place instead of refused. Off for every
+      // other caller, so agent and dashboard submissions behave exactly as before.
+      const replaceMode = parsedData.replace === true || req.query.replace === '1' || req.query.replace === 'true';
 
       // Auto-convert legacy phrases[] to build/use
       if (legos) {
@@ -1117,7 +1125,7 @@ module.exports = function seedCompleteRoutes(ctx) {
       const hasTranslation = canonicalSeed.known_text && canonicalSeed.known_text.length > 0 &&
                              canonicalSeed.target_text && canonicalSeed.target_text.length > 0;
 
-      if (!isDraft && hasTranslation) {
+      if (!isDraft && hasTranslation && !replaceMode) {
         const { data: existingLegos, error: legoCheckError } = await ctx.supabase
           .from('course_legos')
           .select('id')
@@ -1290,6 +1298,26 @@ module.exports = function seedCompleteRoutes(ctx) {
         }
       }
 
+      // 2b. THE SEED IS A USE ROW — by construction (rule registry family seed_is_use, canon P26). Before the vocab
+      // and ZUT gates so they see it. If no new LEGO's use[] already holds the seed pair, a BUILD row holding it moves
+      // to use[], else the seed is appended to the LAST new LEGO's use[] (every LEGO tiles the seed, so it contains it).
+      {
+        const dupIds = new Set(duplicateLegos.map(d => d.lego_id));
+        const fresh = legos.filter(l => usesBuildUseFormat(l) && !dupIds.has(`${seedId}L${String(l.idx).padStart(2, '0')}`))
+          .sort((a, b) => a.idx - b.idx);
+        // Both sides compare the way the within-LEGO duplicate gate does (normalizeForContainment). Link 5 (2026-12-08):
+        // known compared by lowercase only, so a model USE "Aspetta un attimo" missed the seed "Aspetta un attimo." and the
+        // seed was appended a second time — then the duplicate gate refused the row this step had just made.
+        const seedKey = (p) => `${normalizeForContainment(String(p.known || '').trim())} | ${normalizeForContainment(String(p.target || '').trim())}`;
+        const want = seedKey({ known: known_text, target: target_text });
+        if (fresh.length && !fresh.some(l => (l.use || []).some(p => seedKey(p) === want))) {
+          for (const l of fresh) l.build = (l.build || []).filter(p => seedKey(p) !== want);
+          const last = fresh[fresh.length - 1];
+          last.use = [...(last.use || []), { known: known_text, target: target_text, score: 8, source: 'seed_sentence' }];
+          console.log(`  ${seedId}: seed appended as a USE row of L${String(last.idx).padStart(2, '0')} (rule registry seed_is_use)`);
+        }
+      }
+
       // 3. VOCAB VALIDATION
       // Sort LEGOs by idx so vocab accumulates in correct order —
       // prevents forward references (L2 phrase using L3's vocab)
@@ -1441,13 +1469,21 @@ module.exports = function seedCompleteRoutes(ctx) {
         if (!ctx.buildGateStrikes) ctx.buildGateStrikes = new Map();
         if (!ctx.buildEscalationStats) ctx.buildEscalationStats = { attempts: 0, successes: 0, failures: 0 };
 
+        // A caller that owns its retries (the course pipeline: ?attempt=N, 0-based) gets strikes from its own attempt
+        // number and no server-side escalation — link 5 (2026-12-08): the process-wide strike map outlived a build, so the
+        // rebuild's first attempt became "strike 3", escalated to an uncached Opus call and answered differently from run 1.
+        const clientAttempt = /^\d+$/.test(String(req.query.attempt ?? '')) ? Number(req.query.attempt) : null;
         for (const f of buildGateFailures) {
           const strikeKey = `${course_code}:${f.legoId}`;
-          f.strikes = (ctx.buildGateStrikes.get(strikeKey) || 0) + 1;
-          ctx.buildGateStrikes.set(strikeKey, f.strikes);
+          if (clientAttempt !== null) {
+            f.strikes = clientAttempt + 1;
+          } else {
+            f.strikes = (ctx.buildGateStrikes.get(strikeKey) || 0) + 1;
+            ctx.buildGateStrikes.set(strikeKey, f.strikes);
+          }
           let escalated = false;
 
-          if (f.strikes >= 3) {
+          if (f.strikes >= 3 && clientAttempt === null) {
             ctx.buildEscalationStats.attempts++;
             console.log(`⚡ ${f.legoId}: BUILD gate strike ${f.strikes} — escalating generation to Opus`);
             try {
@@ -1640,7 +1676,10 @@ module.exports = function seedCompleteRoutes(ctx) {
               else if (lego.phrases) basket = lego.phrases;
               for (const p of basket) if (p.known) probe.push(p.known);
             }
-            const blind = probe.filter((t) => segmentKnown(t, { script: contract.script, segmentation: contract.segmentation }).tokens.length === 0);
+            // checkKnownSide reads tokens through v1 tokenizeKnown (latin only), not segmentKnown — a prompt the
+            // segmenter can read but v1 cannot (a Han known side) is still UNCHECKED, so it is blind on either count.
+            const blind = probe.filter((t) => segmentKnown(t, { script: contract.script, segmentation: contract.segmentation }).tokens.length === 0
+              || tokenizeKnown(String(t).toLowerCase()).length === 0);
             if (probe.length && blind.length === probe.length) {
               unchecked.push({ reason: KS_REASON.TOKENIZER_EMPTY, detail: `segmentation produced zero tokens for all ${probe.length} known-side prompts (script=${contract.script || 'undeclared'}) — the gate saw nothing, so its silence is NOT a pass` });
             } else if (blind.length) {
@@ -1792,6 +1831,18 @@ module.exports = function seedCompleteRoutes(ctx) {
           });
           console.log(`✗ ${legoId}: NO PHRASES - LEGO submitted without build/use/phrases arrays`);
         }
+      }
+
+      // 4b. RULE REGISTRY — the one list the scan also runs (lib/rule-registry.cjs). Families whose write enforcement
+      // is 'registry' run over this seed: blocks refuse the seed with the rows named, warns ride along.
+      if (!SKIP_VALIDATION) {
+        const dupIdx = new Set(legos.filter(l => duplicateLegos.some(d => d.lego_id === `${seedId}L${String(l.idx).padStart(2, '0')}`)).map(l => l.idx));
+        const reg = await ruleRegistry.runSeed(ruleRegistry.seedDump(course_code, seed_number, known_text, target_text, legos, dupIdx), { course_code, seed_number, jury: req.body && req.body.jury === true });
+        for (const h of reg.block) {
+          errors.push({ type: 'rule_registry', family: h.family, message: `${h.id || seedId}: ${h.family} (${ruleRegistry.ruleFor(h.family).canon})`, detail: h });
+        }
+        for (const h of reg.warn) warnings.push({ type: 'rule_registry', family: h.family, detail: h });
+        if (reg.block.length) console.log(`✗ ${seedId}: RULE REGISTRY - ${reg.block.map(h => h.family).join(', ')}`);
       }
 
       // 5. PHRASE COMPLEXITY (warning only)
@@ -1970,6 +2021,7 @@ module.exports = function seedCompleteRoutes(ctx) {
       let totalBuildupPhrases = 0;
       let skippedDuplicates = 0;
       let droppedBarePhrases = 0;
+      const writtenPositions = new Map(); // lego_index -> Set(position), for the replace-mode prune
 
       for (const lego of legos) {
         const legoId = `${seedId}L${String(lego.idx).padStart(2, '0')}`;
@@ -2086,6 +2138,7 @@ module.exports = function seedCompleteRoutes(ctx) {
               lego_position: computeLegoPosition(p.target, lego.target),
               metadata: {
                 format: 'build_use',
+                ...(p.source ? { source: p.source } : {}),
                 score: p.score,
                 scored_at: new Date().toISOString(),
               },
@@ -2154,6 +2207,32 @@ module.exports = function seedCompleteRoutes(ctx) {
         // Insert all phrases
         if (allPhraseRows.length > 0) {
           allPhraseRows.forEach(r => { r.last_edit_event_id = eventId; });
+          writtenPositions.set(lego.idx, new Set(allPhraseRows.map(r => r.position)));
+          // REPLACE MODE, ID CLEARANCE: the upsert resolves on position, but the pkey is the deterministic id
+          // (makePhraseId: seed/lego/role/role-count). When a rebuild shifts roles — one more component, one fewer
+          // BUILD — an id this submission writes can already sit on an old row at a DIFFERENT position, and the
+          // upsert dies on course_practice_phrases_pkey (link 5c: ita S1 attempt 1). Such a row is this seed's own
+          // superseded row (the prune below would drop it anyway), so it is cleared first; a borrowed row stays.
+          if (replaceMode) {
+            const newPosById = new Map(allPhraseRows.map(r => [r.id, r.position]));
+            const { data: clash, error: clashErr } = await ctx.supabase
+              .from('course_practice_phrases')
+              .select('id, position, metadata')
+              .in('id', [...newPosById.keys()]);
+            if (clashErr) throw new Error(`Replace id clearance read failed: ${clashErr.message}`);
+            const superseded = (clash || []).filter(r => r.position !== newPosById.get(r.id)
+              && !(r.metadata && r.metadata.source_seed != null && Number(r.metadata.source_seed) !== Number(seed_number)));
+            // MOVED ASIDE, not deleted (link 5d): a delete here, before the replacements exist, can leave a debut
+            // LEGO with no practice, and the debut_keeps_practice guard (job #912) refuses it (zho S1 L03). The id is
+            // not a column the guard watches; an aside row at a written position is overwritten by the upsert, any
+            // other is deleted by the prune below once the replacements are in.
+            for (const r of superseded) {
+              const { error: clrErr } = await ctx.supabase.from('course_practice_phrases')
+                .update({ id: `${r.id}~aside~${eventId || Date.now()}`, last_edit_event_id: eventId }).eq('id', r.id);
+              if (clrErr) throw new Error(`Replace id clearance failed: ${clrErr.message}`);
+            }
+            if (superseded.length) console.log(`    ${legoId}: replace moved aside ${superseded.length} superseded row(s) holding ids this rebuild writes`);
+          }
           const { error: phraseError } = await ctx.supabase
             .from('course_practice_phrases')
             .upsert(allPhraseRows, { onConflict: 'course_code,seed_number,lego_index,position' });
@@ -2163,6 +2242,46 @@ module.exports = function seedCompleteRoutes(ctx) {
 
         const buildupInfo = buildupCount > 0 ? ` [${buildupCount} buildup + ${lego.phrases?.length || 0} practice]` : '';
         console.log(`  ${legoId}: ${lego.known} → ${lego.target} (${allPhraseRows.length} phrases${buildupInfo})`);
+      }
+
+      // REPLACE-MODE PRUNE: what this seed held before and the submission no longer does goes, so a rebuild leaves
+      // exactly the submitted rows (no stale tail positions, no LEGO slot a smaller breakdown dropped — the
+      // batch-regeneration debris class). A USE row another seed borrowed onto one of this seed's surviving LEGOs
+      // (EMPTY SEED HANDLING below, metadata.source_seed) belongs to that seed and stays.
+      if (replaceMode && !isDraft) {
+        const keepIdx = new Set(legos.map(l => l.idx));
+        const { data: oldRows, error: oldErr } = await ctx.supabase
+          .from('course_practice_phrases')
+          .select('id, lego_index, position, metadata')
+          .eq('course_code', course_code).eq('seed_number', seed_number);
+        if (oldErr) throw new Error(`Replace prune read failed: ${oldErr.message}`);
+        const borrowed = (r) => r.metadata && r.metadata.source_seed != null && Number(r.metadata.source_seed) !== Number(seed_number);
+        const stale = (oldRows || []).filter(r => keepIdx.has(r.lego_index)
+          ? !borrowed(r) && !(writtenPositions.get(r.lego_index) || new Set()).has(r.position)
+          : true);
+        const { data: oldLegos, error: olErr } = await ctx.supabase
+          .from('course_legos').select('lego_index').eq('course_code', course_code).eq('seed_number', seed_number);
+        if (olErr) throw new Error(`Replace prune read failed: ${olErr.message}`);
+        const goneIdx = (oldLegos || []).map(l => l.lego_index).filter(i => !keepIdx.has(i));
+        // A LEGO slot the smaller breakdown dropped stops being a debut BEFORE its phrases go (link 5d, ita S1):
+        // each call here is its own transaction, the phrase FK means the LEGO cannot be deleted first, and
+        // debut_keeps_practice (job #912) refuses a delete that leaves a debut with no practice. A LEGO on its way
+        // out is not a debut; with is_new off the guard passes the phrase delete, then the LEGO delete.
+        if (goneIdx.length) {
+          const { error: rtErr } = await ctx.supabase.from('course_legos').update({ is_new: false, last_edit_event_id: eventId })
+            .eq('course_code', course_code).eq('seed_number', seed_number).in('lego_index', goneIdx);
+          if (rtErr) throw new Error(`Replace prune (retire dropped LEGOs) failed: ${rtErr.message}`);
+        }
+        for (let i = 0; i < stale.length; i += 200) {
+          const { error: delErr } = await ctx.supabase.from('course_practice_phrases').delete().in('id', stale.slice(i, i + 200).map(r => r.id));
+          if (delErr) throw new Error(`Replace prune (phrases) failed: ${delErr.message}`);
+        }
+        if (goneIdx.length) {
+          const { error: dlErr } = await ctx.supabase.from('course_legos').delete()
+            .eq('course_code', course_code).eq('seed_number', seed_number).in('lego_index', goneIdx);
+          if (dlErr) throw new Error(`Replace prune (legos) failed: ${dlErr.message}`);
+        }
+        if (stale.length || goneIdx.length) console.log(`  ${seedId}: replace pruned ${goneIdx.length} LEGO(s), ${stale.length} phrase(s) the rebuild no longer holds`);
       }
 
       // EMPTY SEED HANDLING: add seed sentence as USE phrase for newest-word LEGO
@@ -2208,15 +2327,19 @@ module.exports = function seedCompleteRoutes(ctx) {
 
           const { data: existingPhrases } = await ctx.supabase
             .from('course_practice_phrases')
-            .select('position, phrase_role')
+            .select('position, phrase_role, target_text, metadata')
             .eq('course_code', course_code)
             .eq('seed_number', bestSeedNum)
             .eq('lego_index', bestLegoIdx);
 
           const maxPos = existingPhrases?.reduce((max, p) => Math.max(max, p.position), 0) || 0;
           const existingUseCount = existingPhrases?.filter(p => p.phrase_role === 'use').length || 0;
+          // IDEMPOTENT (chain link 2): a resubmitted seed whose sentence is already borrowed here adds nothing —
+          // before, every resubmission appended another copy at maxPos + 1.
+          const alreadyBorrowed = (existingPhrases || []).some(p => p.metadata && Number(p.metadata.source_seed) === Number(seed_number)
+            && normalizePhrase(p.target_text || '') === normalizePhrase(target_text));
 
-          const { error: seedPhraseError } = await ctx.supabase
+          const { error: seedPhraseError } = alreadyBorrowed ? { error: null } : await ctx.supabase
             .from('course_practice_phrases')
             .insert({
               id: makePhraseId(course_code, bestSeedNum, bestLegoIdx, 'use', existingUseCount + 1),

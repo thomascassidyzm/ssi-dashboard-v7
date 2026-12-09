@@ -1,0 +1,577 @@
+{
+  "course_code": "deu_for_jpn",
+  "target_lang": "deu",
+  "known_lang": "jpn",
+  "known_profile_version": "6e4c08b7250c",
+  "pragmatic_map": [
+    {
+      "id": "sumimasen_opener",
+      "target_forms": [
+        "Entschuldigung",
+        "Entschuldigung, ...?"
+      ],
+      "example_known": "すみません、ちょっといいですか",
+      "example_target": "Entschuldigung, haben Sie kurz Zeit?",
+      "why": "One word does both jobs, getting attention and apologising, just like すみません."
+    },
+    {
+      "id": "wakaranai",
+      "target_forms": [
+        "Das verstehe ich nicht.",
+        "Wie bitte?"
+      ],
+      "example_known": "ちょっとわからないです",
+      "example_target": "Das verstehe ich nicht.",
+      "why": "German needs a stated subject and object; Wie bitte? covers the quick え？."
+    },
+    {
+      "id": "mou_ichido",
+      "target_forms": [
+        "Noch einmal, bitte.",
+        "Wie bitte?"
+      ],
+      "example_known": "もう一度お願いします",
+      "example_target": "Noch einmal, bitte.",
+      "why": "Same shape as Japanese: a phrase plus a fixed polite tag."
+    },
+    {
+      "id": "yukkuri",
+      "target_forms": [
+        "Langsamer, bitte.",
+        "Können Sie bitte langsamer sprechen?"
+      ],
+      "example_known": "もう少しゆっくり話してもらえますか",
+      "example_target": "Können Sie bitte langsamer sprechen?",
+      "why": "Langsamer, bitte is a fixed chunk, and the full form keeps the verb at the end as Japanese does."
+    },
+    {
+      "id": "benkyouchuu",
+      "target_forms": [
+        "Ich lerne Deutsch.",
+        "Ich spreche nur ein bisschen Deutsch.",
+        "Mein Deutsch ist noch nicht so gut."
+      ],
+      "example_known": "少ししか話せません",
+      "example_target": "Ich spreche nur ein bisschen Deutsch.",
+      "why": "A plain statement of learner status does the humble job; strong self-deprecation is not expected."
+    },
+    {
+      "id": "nan_te_iu",
+      "target_forms": [
+        "Wie sagt man ... auf Deutsch?",
+        "Was heißt ... auf Deutsch?",
+        "Wie heißt das noch?"
+      ],
+      "example_known": "「駅」は何て言いますか",
+      "example_target": "Wie sagt man „eki“ auf Deutsch?",
+      "why": "A fixed frame with a slot for the word; Wie heißt das noch? covers 何でしたっけ."
+    },
+    {
+      "id": "kakunin",
+      "target_forms": [
+        "Also ...?",
+        "Sie meinen ...?",
+        "..., oder?"
+      ],
+      "example_known": "つまり明日ですか？",
+      "example_target": "Also morgen?",
+      "why": "Also plus a fragment with rising intonation restates without any grammar."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ähm",
+        "äh",
+        "also",
+        "na ja"
+      ],
+      "example_known": "えーと、あのー",
+      "example_target": "Ähm, also ...",
+      "why": "Ähm and also hold the floor just as えーと and あのー do."
+    },
+    {
+      "id": "hai_listening",
+      "target_forms": [
+        "mhm",
+        "aha",
+        "ja"
+      ],
+      "example_known": "はい、はい",
+      "example_target": "Mhm, aha.",
+      "why": "German ja can sound like agreement; mhm signals listening only."
+    },
+    {
+      "id": "chotto_trail",
+      "target_forms": [
+        "Hm, das ist schwierig.",
+        "Na ja ...",
+        "Eher nicht."
+      ],
+      "example_known": "それはちょっと…",
+      "example_target": "Hm, das ist ein bisschen schwierig.",
+      "why": "Trailing off is not read as refusal in German; naming the difficulty does the job."
+    },
+    {
+      "id": "noun_kudasai",
+      "target_forms": [
+        "..., bitte.",
+        "Ich hätte gern ..."
+      ],
+      "example_known": "コーヒーをください",
+      "example_target": "Einen Kaffee, bitte.",
+      "why": "Noun plus bitte mirrors noun plus お願いします exactly."
+    },
+    {
+      "id": "tai_desu_wanting",
+      "target_forms": [
+        "Ich möchte ...",
+        "Ich hätte gern ..."
+      ],
+      "example_known": "東京に行きたいです",
+      "example_target": "Ich möchte nach Tokio fahren.",
+      "why": "Möchte plus a final infinitive keeps the action verb at the end, as in Japanese."
+    },
+    {
+      "id": "n_desu_ga_trailing",
+      "target_forms": [
+        "... Können Sie mir helfen?",
+        "..., aber ..."
+      ],
+      "example_known": "財布をなくしたんですが…",
+      "example_target": "Ich habe meine Geldbörse verloren. Können Sie mir helfen?",
+      "why": "Germans rarely infer the unspoken request, so a fixed help-question finishes the thought."
+    },
+    {
+      "id": "doko_desu_ka",
+      "target_forms": [
+        "Wo ist ...?",
+        "Wo gibt es ...?",
+        "Gibt es hier ...?"
+      ],
+      "example_known": "駅はどこですか",
+      "example_target": "Wo ist der Bahnhof?",
+      "why": "The question word comes first; the frame is fixed and the noun slots in."
+    },
+    {
+      "id": "ikura_cost",
+      "target_forms": [
+        "Was kostet das?",
+        "Wie viel kostet das?",
+        "Was macht das zusammen?"
+      ],
+      "example_known": "これ、いくら？",
+      "example_target": "Was kostet das?",
+      "why": "A single fixed chunk; das covers the demonstrative."
+    },
+    {
+      "id": "te_mo_ii_permission",
+      "target_forms": [
+        "Darf ich ...?",
+        "Kann ich ...?"
+      ],
+      "example_known": "写真を撮ってもいいですか",
+      "example_target": "Darf ich ein Foto machen?",
+      "why": "Darf ich plus a final infinitive is one reusable frame."
+    },
+    {
+      "id": "dropped_subject",
+      "target_forms": [
+        "ich",
+        "Sie",
+        "das",
+        "es"
+      ],
+      "example_known": "行きたい",
+      "example_target": "Ich möchte gehen.",
+      "why": "German almost always needs a subject; default to ich, Sie or das."
+    },
+    {
+      "id": "kore_sore_are_pointing",
+      "target_forms": [
+        "das",
+        "das hier",
+        "das da",
+        "dieser / diese / dieses"
+      ],
+      "example_known": "これください",
+      "example_target": "Das hier, bitte.",
+      "why": "Das covers all three; adding hier or da gives the distance."
+    },
+    {
+      "id": "nan_desu_ka_situation",
+      "target_forms": [
+        "Was ist das?",
+        "Was ist los?",
+        "Was ist passiert?"
+      ],
+      "example_known": "どうしたんですか",
+      "example_target": "Was ist los?",
+      "why": "These are fixed chunks with no conjugation needed."
+    },
+    {
+      "id": "aizuchi_hai",
+      "target_forms": [
+        "Ja.",
+        "Aha.",
+        "Ach so.",
+        "Verstehe."
+      ],
+      "example_known": "なるほど",
+      "example_target": "Ach so.",
+      "why": "Ach so marks receipt of new information, like なるほど or そうですか."
+    },
+    {
+      "id": "chotto_refusal",
+      "target_forms": [
+        "Nein, danke.",
+        "Danke, nicht nötig."
+      ],
+      "example_known": "結構です",
+      "example_target": "Nein, danke.",
+      "why": "A direct refusal plus danke is polite in German; vague answers get misread."
+    },
+    {
+      "id": "aizuchi_backchannel",
+      "target_forms": [
+        "mhm",
+        "ja",
+        "aha",
+        "echt?",
+        "ach so"
+      ],
+      "example_known": "うんうん、へえ",
+      "example_target": "Mhm … echt?",
+      "why": "Use fewer backchannels than in Japanese; constant ones can sound impatient."
+    },
+    {
+      "id": "sentence_final_ne_tag",
+      "target_forms": [
+        "..., oder?",
+        "..., nicht?",
+        "..., ne?"
+      ],
+      "example_known": "いい天気ですね",
+      "example_target": "Schönes Wetter, oder?",
+      "why": "A tag at the end of the sentence does exactly the job of ね."
+    },
+    {
+      "id": "sou_agreement",
+      "target_forms": [
+        "Genau.",
+        "Stimmt.",
+        "Ach so.",
+        "Ach wirklich?"
+      ],
+      "example_known": "そうそう",
+      "example_target": "Genau, genau.",
+      "why": "Genau is the all-purpose agree word; Ach so covers そうなんだ."
+    },
+    {
+      "id": "surprise_reaction",
+      "target_forms": [
+        "Echt?",
+        "Wirklich?",
+        "Was?",
+        "Nein!",
+        "Krass!"
+      ],
+      "example_known": "マジで？",
+      "example_target": "Echt?",
+      "why": "One-word reactions with no grammar."
+    },
+    {
+      "id": "empathic_evaluation",
+      "target_forms": [
+        "Toll!",
+        "Super!",
+        "Oh je!",
+        "Wie süß!",
+        "Krass!"
+      ],
+      "example_known": "大変だね",
+      "example_target": "Oh je!",
+      "why": "Short exclamations match the Japanese one-word evaluations."
+    },
+    {
+      "id": "adding_with_kedo_shi",
+      "target_forms": [
+        "aber",
+        "und",
+        "außerdem",
+        "und auch"
+      ],
+      "example_known": "高いけど、おいしい",
+      "example_target": "Teuer, aber lecker.",
+      "why": "Aber sits between two fragments, which keeps the word order easy."
+    },
+    {
+      "id": "hedging_softeners",
+      "target_forms": [
+        "vielleicht",
+        "ich glaube",
+        "ein bisschen",
+        "irgendwie"
+      ],
+      "example_known": "ちょっと高いかな",
+      "example_target": "Ich glaube, das ist ein bisschen teuer.",
+      "why": "Ich glaube plus ein bisschen softens as much as かな plus ちょっと."
+    },
+    {
+      "id": "echo_repetition",
+      "target_forms": [
+        "...?",
+        "Ach, ...?"
+      ],
+      "example_known": "京都ですか？",
+      "example_target": "Ach, in Kyoto?",
+      "why": "Echoing a word with rising pitch works the same way in German."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Und du?",
+        "Und Sie?",
+        "Was meinst du?",
+        "Wie findest du das?"
+      ],
+      "example_known": "〇〇さんは？",
+      "example_target": "Und du?",
+      "why": "Und plus a pronoun passes the turn like 〜は？."
+    },
+    {
+      "id": "onaji_shared_experience",
+      "target_forms": [
+        "Ich auch.",
+        "Ich auch nicht.",
+        "Kenne ich!",
+        "Genau wie bei mir."
+      ],
+      "example_known": "わかる！私も",
+      "example_target": "Kenne ich! Ich auch.",
+      "why": "These are fixed chunks; after a negative statement, use Ich auch nicht."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "ähm",
+        "also",
+        "na ja",
+        "irgendwie"
+      ],
+      "example_known": "まあ、なんか…",
+      "example_target": "Na ja, irgendwie ...",
+      "why": "Na ja equals まあ, and irgendwie equals なんか."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_second",
+      "label": "Verb in second position",
+      "weight": 5,
+      "cue": "^(heute|morgen|dann|jetzt|hier|da) [a-zäöüß]+",
+      "example": "Heute gehe ich ins Kino.",
+      "why": "Japanese puts the verb last; in German the verb jumps to slot two and the subject moves after it."
+    },
+    {
+      "id": "separable_verbs",
+      "label": "Separable verb prefix at the end",
+      "weight": 4,
+      "cue": "\\b(an|auf|aus|ein|mit|ab|zurück|zu)[.!?]$",
+      "example": "Ich rufe dich morgen an.",
+      "why": "The meaning-changing prefix arrives last, so learners misread the verb."
+    },
+    {
+      "id": "gender_articles",
+      "label": "Three genders on articles",
+      "weight": 4,
+      "cue": "\\b(der|die|das|den|dem|des)\\b",
+      "example": "der Tisch, die Tür, das Buch",
+      "why": "Japanese has no articles or gender, so these forms look like noise."
+    },
+    {
+      "id": "case_endings",
+      "label": "Case on articles instead of particles",
+      "weight": 4,
+      "cue": "\\b(einen|einem|einer|den|dem)\\b",
+      "example": "Ich gebe dem Mann den Schlüssel.",
+      "why": "The job of が, を and に is hidden in article endings, not in separate particles."
+    },
+    {
+      "id": "nicht_vs_kein",
+      "label": "nicht vs kein",
+      "weight": 3,
+      "cue": "\\b(kein|keine|keinen|keinem|nicht)\\b",
+      "example": "Ich habe keine Zeit.",
+      "why": "A single ない splits into two German forms that sit in different positions."
+    },
+    {
+      "id": "doch_answer",
+      "label": "doch to answer a negative question",
+      "weight": 3,
+      "cue": "\\bdoch\\b",
+      "example": "Kommst du nicht? – Doch!",
+      "why": "Japanese はい confirms the negative; German needs doch to contradict it."
+    },
+    {
+      "id": "du_sie_address",
+      "label": "du / Sie and the many meanings of sie",
+      "weight": 3,
+      "cue": "\\b(du|sie|ihr|ihnen|dich|dir)\\b",
+      "example": "Kommen Sie? Kommt sie?",
+      "why": "Sie can mean you (formal), she or they; only capitals and the verb ending tell them apart."
+    },
+    {
+      "id": "oder_tag",
+      "label": "oder? as a tag",
+      "weight": 2,
+      "cue": "\\boder\\?",
+      "example": "Das ist gut, oder?",
+      "why": "Learners hear 'or' and wait for an alternative instead of hearing ね."
+    },
+    {
+      "id": "modal_bracket",
+      "label": "Modal verb plus infinitive at the end",
+      "weight": 3,
+      "cue": "\\b(möchte|kann|darf|muss|will|soll)\\b",
+      "example": "Ich muss morgen früh arbeiten.",
+      "why": "The main verb is split from the modal by the whole middle of the sentence."
+    },
+    {
+      "id": "perfect_aux",
+      "label": "Perfect with haben or sein",
+      "weight": 3,
+      "cue": "\\b(bin|ist|sind|habe|hat|haben)\\b.*\\bge[a-zäöüß]+(t|en)\\b",
+      "example": "Ich bin nach Berlin gefahren.",
+      "why": "Past meaning comes from an auxiliary plus a participle, not from a verb ending like た."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "l_r_contrast",
+      "label": "l vs r",
+      "weight": 5,
+      "cue": "\\b[lr]|[lr][aeiouäöü]",
+      "example": "Rolle, lesen, Rad",
+      "why": "Japanese has a single flap ら, so German l and uvular r merge."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Consonant clusters",
+      "weight": 5,
+      "cue": "(str|spr|schw|pfl|[bcdfghklmnpqrstvwxz]{3,})",
+      "example": "Strumpf, sprechen",
+      "why": "Learners insert vowels into clusters to fit the CV syllable pattern."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Word-final consonants",
+      "weight": 4,
+      "cue": "[bdgkptsfz]\\b",
+      "example": "Hund, Bett, gut",
+      "why": "Learners add an extra vowel after a final consonant (e.g. guto)."
+    },
+    {
+      "id": "ach_ich_laut",
+      "label": "ch sounds",
+      "weight": 3,
+      "cue": "ch",
+      "example": "ich, acht, Milch",
+      "why": "The two fricatives are missing in Japanese and tend to become shi, ku or hi."
+    },
+    {
+      "id": "front_rounded",
+      "label": "ü and ö",
+      "weight": 3,
+      "cue": "[üö]",
+      "example": "müde, schön",
+      "why": "Rounded front vowels do not exist in Japanese and collapse to u, yu or e."
+    },
+    {
+      "id": "affricates",
+      "label": "pf and z [ts]",
+      "weight": 3,
+      "cue": "(pf|z|tz)",
+      "example": "Pferd, Zeit",
+      "why": "Japanese has ts only before u, and nothing like pf."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Vowel length and quality",
+      "weight": 2,
+      "cue": "(aa|ee|oo|ah|eh|oh|uh|ie)",
+      "example": "Staat / Stadt",
+      "why": "Japanese length is familiar, but German pairs long vowels with tense quality and short ones with lax quality."
+    },
+    {
+      "id": "si_ti_tu",
+      "label": "si, ti, tu, di without palatalising",
+      "weight": 3,
+      "cue": "(si|ti|tu|di|du)",
+      "example": "Sie, Tisch, tun",
+      "why": "Japanese rules turn these into shi, chi, tsu and ji."
+    },
+    {
+      "id": "f_w_v",
+      "label": "f and w [v]",
+      "weight": 3,
+      "cue": "\\b[fw]|f[uü]",
+      "example": "Wein, Fuß",
+      "why": "Japanese ふ is bilabial and there is no [v], so w becomes b or u."
+    },
+    {
+      "id": "word_stress",
+      "label": "Stress accent and reduction",
+      "weight": 3,
+      "cue": "\\b[a-zäöüß]{9,}\\b",
+      "example": "Entschuldigung",
+      "why": "Japanese uses pitch with even syllables; German stresses one syllable and reduces the others."
+    },
+    {
+      "id": "schwa_er",
+      "label": "Reduced -e, -en and -er endings",
+      "weight": 2,
+      "cue": "(er|en|e)\\b",
+      "example": "bitte, Wasser, machen",
+      "why": "Learners say full e, eru or en instead of the reduced vowel."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(nicht|kein[a-z]*)\\b",
+      "note": "Learners must choose between nicht and kein, and nicht moves around rather than sitting at the end like ない."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "^[a-zäöüß]+ (du|sie|ich|es|er|wir|ihr)\\b.*\\?$",
+      "note": "German puts the verb first instead of adding か, but rising intonation alone also works."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(bin|bist|ist|sind|seid)\\b",
+      "note": "Sein changes with the person, whereas です never changes; still learnable as chunks."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(habe|hast|hat|haben|bin|bist|ist|sind)\\b.*\\bge[a-zäöüß]+(t|en)\\b",
+      "note": "The perfect needs a choice of haben or sein plus an irregular participle at the end of the sentence."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(es gibt|gibt es)\\b",
+      "note": "Es gibt plus the accusative replaces ある and いる, with no split by animacy."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "\\b(in|im|am|an|auf|bei|zum|zur|nach)\\b",
+      "note": "Prepositions come before the noun and add a case choice, unlike the single postposition に or で."
+    }
+  },
+  "version": "cfc28f547df5",
+  "generated": {
+    "stage_key": "ae7bea1db0302cc1f1522de6c64baab260172aebf85a5023289e87073825b8ac",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

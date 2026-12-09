@@ -1,0 +1,5060 @@
+{
+ "known_lang": "ita",
+ "known_profile_version": "b8e2f9678395",
+ "author_key": "06c4b5f8700438d09dffd077d61c46e158d65da0efe56501c64d8eb6661ca575",
+ "author_prompt": "a1",
+ "want_prompt": "w1",
+ "level_sizes": {
+  "0": 24,
+  "1": 33,
+  "2": 30
+ },
+ "size_reasons": {
+  "0": "Repair moves are the lifeline of every early exchange, so this level is broad: about two dozen short, stackable survival lines.",
+  "1": "Ordering, finding, paying and stating needs fill the first days abroad, so this level is about thirty seeds.",
+  "2": "Short reactions let a beginner join group talk at once, so this level is around thirty one-to-five-word moves."
+ },
+ "authored": [
+  {
+   "id": "L0.01",
+   "level": 0,
+   "known": "Non lo so.",
+   "english": "I don't know.",
+   "qrs": "S",
+   "habits": [
+    "non_lo_so"
+   ],
+   "replaces": null,
+   "why": "Most frequent admission; three words that everything else can lean on."
+  },
+  {
+   "id": "L0.02",
+   "level": 0,
+   "known": "Non ho capito.",
+   "english": "I don't understand.",
+   "qrs": "S",
+   "habits": [
+    "non_ho_capito"
+   ],
+   "replaces": null,
+   "why": "The Italian past-tense habit maps onto plain English present comprehension failure."
+  },
+  {
+   "id": "L0.03",
+   "level": 0,
+   "known": "Scusa, non ho capito.",
+   "english": "Sorry, I don't understand.",
+   "qrs": "S",
+   "habits": [
+    "scusa_scusi",
+    "non_ho_capito"
+   ],
+   "replaces": null,
+   "why": "Adds the attention-getter that Italians reflexively put in front."
+  },
+  {
+   "id": "L0.04",
+   "level": 0,
+   "known": "Puoi ripetere?",
+   "english": "Can you repeat that?",
+   "qrs": "Q",
+   "habits": [
+    "puoi_ripetere"
+   ],
+   "replaces": null,
+   "why": "A plain can-you question, exactly as the learner already asks it."
+  },
+  {
+   "id": "L0.05",
+   "level": 0,
+   "known": "Puoi ripetere, per favore?",
+   "english": "Can you repeat that, please?",
+   "qrs": "Q",
+   "habits": [
+    "puoi_ripetere",
+    "per_favore"
+   ],
+   "replaces": null,
+   "why": "Adds please and recycles the repeat request."
+  },
+  {
+   "id": "L0.06",
+   "level": 0,
+   "known": "Puoi parlare più piano?",
+   "english": "Can you speak more slowly?",
+   "qrs": "Q",
+   "habits": [
+    "piu_piano",
+    "puoi_ripetere"
+   ],
+   "replaces": 90,
+   "why": "Reuses can-you with slow down, which does seed 90's job."
+  },
+  {
+   "id": "L0.07",
+   "level": 0,
+   "known": "Puoi ripetere più piano, per favore?",
+   "english": "Can you repeat that more slowly, please?",
+   "qrs": "Q",
+   "habits": [
+    "puoi_ripetere",
+    "piu_piano",
+    "per_favore"
+   ],
+   "replaces": 61,
+   "why": "Combines three known pieces into seed 61's exact request."
+  },
+  {
+   "id": "L0.08",
+   "level": 0,
+   "known": "Sto imparando.",
+   "english": "I'm learning.",
+   "qrs": "S",
+   "habits": [
+    "sto_imparando"
+   ],
+   "replaces": 2,
+   "why": "Announces learner status to buy patience."
+  },
+  {
+   "id": "L0.09",
+   "level": 0,
+   "known": "Sto imparando il {target}.",
+   "english": "I'm learning {target}.",
+   "qrs": "S",
+   "habits": [
+    "sto_imparando"
+   ],
+   "replaces": null,
+   "why": "Adds only the language name."
+  },
+  {
+   "id": "L0.10",
+   "level": 0,
+   "known": "Parlo solo un po'.",
+   "english": "I only speak a little.",
+   "qrs": "S",
+   "habits": [
+    "sto_imparando"
+   ],
+   "replaces": null,
+   "why": "The Italian 'solo un po'' modesty move."
+  },
+  {
+   "id": "L0.11",
+   "level": 0,
+   "known": "Parlo solo un po' di {target}.",
+   "english": "I only speak a little {target}.",
+   "qrs": "S",
+   "habits": [
+    "sto_imparando"
+   ],
+   "replaces": 9,
+   "why": "Recycles the previous seed with the language name, covering seed 9."
+  },
+  {
+   "id": "L0.12",
+   "level": 0,
+   "known": "Non parlo bene, ma sto imparando.",
+   "english": "I don't speak well, but I'm learning.",
+   "qrs": "S",
+   "habits": [
+    "sto_imparando"
+   ],
+   "replaces": null,
+   "why": "Joins two known pieces with 'but'."
+  },
+  {
+   "id": "L0.13",
+   "level": 0,
+   "known": "Aspetta un attimo.",
+   "english": "Wait a moment.",
+   "qrs": "S",
+   "habits": [
+    "aspetta"
+   ],
+   "replaces": null,
+   "why": "Buys time as a full imperative sentence."
+  },
+  {
+   "id": "L0.14",
+   "level": 0,
+   "known": "Come si dice?",
+   "english": "How do you say it?",
+   "qrs": "Q",
+   "habits": [
+    "come_si_dice"
+   ],
+   "replaces": null,
+   "why": "The core word-request."
+  },
+  {
+   "id": "L0.15",
+   "level": 0,
+   "known": "Come si dice questo in {target}?",
+   "english": "How do you say this in {target}?",
+   "qrs": "Q",
+   "habits": [
+    "come_si_dice"
+   ],
+   "replaces": 160,
+   "why": "Adds 'this' and the language name, matching seed 160."
+  },
+  {
+   "id": "L0.16",
+   "level": 0,
+   "known": "Ehm, non so come si dice.",
+   "english": "Um, I don't know how to say it.",
+   "qrs": "S",
+   "habits": [
+    "fillers",
+    "non_lo_so",
+    "come_si_dice"
+   ],
+   "replaces": 4,
+   "why": "Uses a filler to hold the turn and recycles two earlier seeds."
+  },
+  {
+   "id": "L0.17",
+   "level": 0,
+   "known": "Aspetta, sto cercando la parola.",
+   "english": "Wait, I'm trying to find the word.",
+   "qrs": "S",
+   "habits": [
+    "aspetta",
+    "fillers"
+   ],
+   "replaces": 6,
+   "why": "Holds the turn while searching for a word, which is seed 6's job."
+  },
+  {
+   "id": "L0.18",
+   "level": 0,
+   "known": "Cosa vuol dire?",
+   "english": "What does it mean?",
+   "qrs": "Q",
+   "habits": [
+    "come_si_dice"
+   ],
+   "replaces": null,
+   "why": "Asks what something means."
+  },
+  {
+   "id": "L0.19",
+   "level": 0,
+   "known": "Cosa vuol dire questa parola?",
+   "english": "What does this word mean?",
+   "qrs": "Q",
+   "habits": [
+    "come_si_dice"
+   ],
+   "replaces": null,
+   "why": "Recycles 'parola' from the earlier seed."
+  },
+  {
+   "id": "L0.20",
+   "level": 0,
+   "known": "Mi hai capito?",
+   "english": "Did you understand me?",
+   "qrs": "Q",
+   "habits": [
+    "capito_check"
+   ],
+   "replaces": 174,
+   "why": "The learner's habit of checking they were understood."
+  },
+  {
+   "id": "L0.21",
+   "level": 0,
+   "known": "Mi spiego?",
+   "english": "Do you see what I mean?",
+   "qrs": "Q",
+   "habits": [
+    "capito_check"
+   ],
+   "replaces": null,
+   "why": "The Italian clarity check, rendered as a plain English question."
+  },
+  {
+   "id": "L0.22",
+   "level": 0,
+   "known": "Cioè, non è questo.",
+   "english": "I mean, that's not it.",
+   "qrs": "S",
+   "habits": [
+    "fillers"
+   ],
+   "replaces": 159,
+   "why": "The 'cioè' habit for rephrasing, which does seed 159's job."
+  },
+  {
+   "id": "L0.23",
+   "level": 0,
+   "known": "Non ho capito cosa hai detto.",
+   "english": "I don't understand what you said.",
+   "qrs": "S",
+   "habits": [
+    "non_ho_capito"
+   ],
+   "replaces": 78,
+   "why": "Extends the second seed into seed 78."
+  },
+  {
+   "id": "L0.24",
+   "level": 0,
+   "known": "Mi scusi, parla {target}?",
+   "english": "Excuse me, do you speak {target}?",
+   "qrs": "Q",
+   "habits": [
+    "scusa_scusi",
+    "intonation_question"
+   ],
+   "replaces": null,
+   "why": "The formal 'scusi' for strangers, plus a yes/no opener."
+  },
+  {
+   "id": "L1.01",
+   "level": 1,
+   "known": "Vorrei un caffè.",
+   "english": "I'd like a coffee.",
+   "qrs": "Q",
+   "habits": [
+    "vorrei"
+   ],
+   "replaces": null,
+   "why": "The polite conditional request is the top need."
+  },
+  {
+   "id": "L1.02",
+   "level": 1,
+   "known": "Vorrei un caffè, per favore.",
+   "english": "I'd like a coffee, please.",
+   "qrs": "Q",
+   "habits": [
+    "vorrei",
+    "per_favore"
+   ],
+   "replaces": null,
+   "why": "Adds please."
+  },
+  {
+   "id": "L1.03",
+   "level": 1,
+   "known": "Grazie mille.",
+   "english": "Thank you very much.",
+   "qrs": "R",
+   "habits": [
+    "per_favore"
+   ],
+   "replaces": null,
+   "why": "Closes every exchange."
+  },
+  {
+   "id": "L1.04",
+   "level": 1,
+   "known": "Vorrei un bicchiere d'acqua.",
+   "english": "I'd like a glass of water.",
+   "qrs": "Q",
+   "habits": [
+    "vorrei"
+   ],
+   "replaces": 630,
+   "why": "Same frame with a new object, asking for a drink."
+  },
+  {
+   "id": "L1.05",
+   "level": 1,
+   "known": "Vorrei uno di quelli.",
+   "english": "I'd like one of those.",
+   "qrs": "Q",
+   "habits": [
+    "vorrei"
+   ],
+   "replaces": 634,
+   "why": "Pointing at something when the word is missing."
+  },
+  {
+   "id": "L1.06",
+   "level": 1,
+   "known": "Per me un caffè, grazie.",
+   "english": "I'll have a coffee, thanks.",
+   "qrs": "R",
+   "habits": [
+    "vorrei",
+    "per_favore"
+   ],
+   "replaces": null,
+   "why": "The Italian 'per me…' way of ordering."
+  },
+  {
+   "id": "L1.07",
+   "level": 1,
+   "known": "Cosa prendi?",
+   "english": "What would you like?",
+   "qrs": "Q",
+   "habits": [
+    "vorrei"
+   ],
+   "replaces": 631,
+   "why": "Lets the learner offer the order back."
+  },
+  {
+   "id": "L1.08",
+   "level": 1,
+   "known": "Quanto costa?",
+   "english": "How much is it?",
+   "qrs": "Q",
+   "habits": [
+    "quanto_costa"
+   ],
+   "replaces": null,
+   "why": "Price is a top question."
+  },
+  {
+   "id": "L1.09",
+   "level": 1,
+   "known": "Quanto costano?",
+   "english": "How much are they?",
+   "qrs": "Q",
+   "habits": [
+    "quanto_costa"
+   ],
+   "replaces": null,
+   "why": "Adds only the plural."
+  },
+  {
+   "id": "L1.10",
+   "level": 1,
+   "known": "Posso?",
+   "english": "May I?",
+   "qrs": "Q",
+   "habits": [
+    "posso"
+   ],
+   "replaces": null,
+   "why": "One-word permission."
+  },
+  {
+   "id": "L1.11",
+   "level": 1,
+   "known": "Posso pagare con la carta?",
+   "english": "Can I pay by card?",
+   "qrs": "Q",
+   "habits": [
+    "posso"
+   ],
+   "replaces": null,
+   "why": "The commonest real permission question."
+  },
+  {
+   "id": "L1.12",
+   "level": 1,
+   "known": "Posso prendere questo?",
+   "english": "Can I take this?",
+   "qrs": "Q",
+   "habits": [
+    "posso"
+   ],
+   "replaces": null,
+   "why": "Recycles 'posso' with a new verb."
+  },
+  {
+   "id": "L1.13",
+   "level": 1,
+   "known": "Il conto, per favore.",
+   "english": "Can I have the bill, please?",
+   "qrs": "Q",
+   "habits": [
+    "vorrei",
+    "per_favore"
+   ],
+   "replaces": null,
+   "why": "The Italian noun-plus-please request becomes a full English question."
+  },
+  {
+   "id": "L1.14",
+   "level": 1,
+   "known": "Dov'è il bagno?",
+   "english": "Where is the toilet?",
+   "qrs": "Q",
+   "habits": [
+    "dove"
+   ],
+   "replaces": 637,
+   "why": "The core where-question."
+  },
+  {
+   "id": "L1.15",
+   "level": 1,
+   "known": "C'è un bancomat?",
+   "english": "Is there a cash machine?",
+   "qrs": "Q",
+   "habits": [
+    "dove",
+    "intonation_question"
+   ],
+   "replaces": null,
+   "why": "Asks whether something exists."
+  },
+  {
+   "id": "L1.16",
+   "level": 1,
+   "known": "C'è un bancomat qui vicino?",
+   "english": "Is there a cash machine near here?",
+   "qrs": "Q",
+   "habits": [
+    "dove",
+    "intonation_question"
+   ],
+   "replaces": null,
+   "why": "Adds 'near here'."
+  },
+  {
+   "id": "L1.17",
+   "level": 1,
+   "known": "È lontano?",
+   "english": "Is it far?",
+   "qrs": "Q",
+   "habits": [
+    "intonation_question"
+   ],
+   "replaces": null,
+   "why": "A short yes/no follow-up."
+  },
+  {
+   "id": "L1.18",
+   "level": 1,
+   "known": "È aperto?",
+   "english": "Is it open?",
+   "qrs": "Q",
+   "habits": [
+    "intonation_question"
+   ],
+   "replaces": null,
+   "why": "Same frame with a new adjective."
+  },
+  {
+   "id": "L1.19",
+   "level": 1,
+   "known": "Ho fame.",
+   "english": "I'm hungry.",
+   "qrs": "S",
+   "habits": [
+    "avere_stati"
+   ],
+   "replaces": null,
+   "why": "The Italian 'avere' + noun becomes English 'be' + adjective."
+  },
+  {
+   "id": "L1.20",
+   "level": 1,
+   "known": "Ho sete.",
+   "english": "I'm thirsty.",
+   "qrs": "S",
+   "habits": [
+    "avere_stati"
+   ],
+   "replaces": null,
+   "why": "Same frame, new state."
+  },
+  {
+   "id": "L1.21",
+   "level": 1,
+   "known": "Vuoi qualcosa da bere?",
+   "english": "Do you want something to drink?",
+   "qrs": "Q",
+   "habits": [
+    "mi_piace"
+   ],
+   "replaces": 625,
+   "why": "Lets the learner offer a drink."
+  },
+  {
+   "id": "L1.22",
+   "level": 1,
+   "known": "Sì, grazie, volentieri.",
+   "english": "Yes, please, that would be great.",
+   "qrs": "R",
+   "habits": [
+    "per_favore"
+   ],
+   "replaces": 624,
+   "why": "Accepts an offer."
+  },
+  {
+   "id": "L1.23",
+   "level": 1,
+   "known": "No, non ho sete, grazie.",
+   "english": "No, I'm not thirsty, thank you.",
+   "qrs": "R",
+   "habits": [
+    "avere_stati",
+    "per_favore"
+   ],
+   "replaces": 626,
+   "why": "Declines politely by recycling 'sete'."
+  },
+  {
+   "id": "L1.24",
+   "level": 1,
+   "known": "Ho bisogno di aiuto.",
+   "english": "I need help.",
+   "qrs": "S",
+   "habits": [
+    "bisogno"
+   ],
+   "replaces": null,
+   "why": "Expresses an urgent need."
+  },
+  {
+   "id": "L1.25",
+   "level": 1,
+   "known": "Puoi aiutarmi?",
+   "english": "Can you help me?",
+   "qrs": "Q",
+   "habits": [
+    "bisogno",
+    "posso"
+   ],
+   "replaces": 249,
+   "why": "Turns the need into a request, which is seed 249's job."
+  },
+  {
+   "id": "L1.26",
+   "level": 1,
+   "known": "Ho fretta, devo andare adesso.",
+   "english": "I'm in a hurry; I have to go now.",
+   "qrs": "S",
+   "habits": [
+    "avere_stati",
+    "bisogno"
+   ],
+   "replaces": 93,
+   "why": "Expresses obligation to leave."
+  },
+  {
+   "id": "L1.27",
+   "level": 1,
+   "known": "Mi piace.",
+   "english": "I like it.",
+   "qrs": "S",
+   "habits": [
+    "mi_piace"
+   ],
+   "replaces": null,
+   "why": "The basic way of liking something."
+  },
+  {
+   "id": "L1.28",
+   "level": 1,
+   "known": "Non mi piace.",
+   "english": "I don't like it.",
+   "qrs": "S",
+   "habits": [
+    "mi_piace"
+   ],
+   "replaces": null,
+   "why": "Adds only 'non'."
+  },
+  {
+   "id": "L1.29",
+   "level": 1,
+   "known": "Ti piace il tè?",
+   "english": "Do you like tea?",
+   "qrs": "Q",
+   "habits": [
+    "mi_piace",
+    "intonation_question"
+   ],
+   "replaces": 628,
+   "why": "Turns liking into a question."
+  },
+  {
+   "id": "L1.30",
+   "level": 1,
+   "known": "Mi piace con il latte.",
+   "english": "I like it with milk.",
+   "qrs": "S",
+   "habits": [
+    "mi_piace"
+   ],
+   "replaces": 629,
+   "why": "Recycles 'mi piace' and adds a preference."
+  },
+  {
+   "id": "L1.31",
+   "level": 1,
+   "known": "Non ho niente da mangiare.",
+   "english": "I haven't got anything to eat.",
+   "qrs": "S",
+   "habits": [
+    "double_negation",
+    "avere_stati"
+   ],
+   "replaces": null,
+   "why": "The Italian double negative becomes a single English negative."
+  },
+  {
+   "id": "L1.32",
+   "level": 1,
+   "known": "Che succede?",
+   "english": "What's going on?",
+   "qrs": "Q",
+   "habits": [
+    "che_succede"
+   ],
+   "replaces": null,
+   "why": "Asks what is happening."
+  },
+  {
+   "id": "L1.33",
+   "level": 1,
+   "known": "Cosa cerchi?",
+   "english": "What are you looking for?",
+   "qrs": "Q",
+   "habits": [
+    "che_succede"
+   ],
+   "replaces": 68,
+   "why": "A natural follow-up about what someone is doing."
+  },
+  {
+   "id": "L2.01",
+   "level": 2,
+   "known": "Sì, certo.",
+   "english": "Yes, of course.",
+   "qrs": "R",
+   "habits": [
+    "agree"
+   ],
+   "replaces": null,
+   "why": "The basic agreement."
+  },
+  {
+   "id": "L2.02",
+   "level": 2,
+   "known": "Esatto!",
+   "english": "Exactly!",
+   "qrs": "R",
+   "habits": [
+    "agree"
+   ],
+   "replaces": null,
+   "why": "Emphatic agreement, a frequent Italian habit."
+  },
+  {
+   "id": "L2.03",
+   "level": 2,
+   "known": "Ah, ho capito.",
+   "english": "Oh, I see.",
+   "qrs": "R",
+   "habits": [
+    "backchannel"
+   ],
+   "replaces": null,
+   "why": "Shows you are listening and recycles 'capito'."
+  },
+  {
+   "id": "L2.04",
+   "level": 2,
+   "known": "Davvero?",
+   "english": "Really?",
+   "qrs": "Q",
+   "habits": [
+    "react"
+   ],
+   "replaces": null,
+   "why": "The core surprised reaction."
+  },
+  {
+   "id": "L2.05",
+   "level": 2,
+   "known": "Ma dai, sul serio?",
+   "english": "No way, seriously?",
+   "qrs": "Q",
+   "habits": [
+    "react"
+   ],
+   "replaces": null,
+   "why": "The 'ma dai' habit."
+  },
+  {
+   "id": "L2.06",
+   "level": 2,
+   "known": "Che bello!",
+   "english": "That's lovely!",
+   "qrs": "R",
+   "habits": [
+    "react"
+   ],
+   "replaces": null,
+   "why": "A positive reaction."
+  },
+  {
+   "id": "L2.07",
+   "level": 2,
+   "known": "Che peccato.",
+   "english": "That's a shame.",
+   "qrs": "R",
+   "habits": [
+    "react"
+   ],
+   "replaces": null,
+   "why": "A negative reaction."
+  },
+  {
+   "id": "L2.08",
+   "level": 2,
+   "known": "Mamma mia, che peccato!",
+   "english": "Oh dear, what a shame!",
+   "qrs": "R",
+   "habits": [
+    "react"
+   ],
+   "replaces": null,
+   "why": "Adds the Italian exclamation."
+  },
+  {
+   "id": "L2.09",
+   "level": 2,
+   "known": "Anch'io.",
+   "english": "Me too.",
+   "qrs": "R",
+   "habits": [
+    "me_too"
+   ],
+   "replaces": null,
+   "why": "Aligns with the speaker."
+  },
+  {
+   "id": "L2.10",
+   "level": 2,
+   "known": "Neanch'io.",
+   "english": "Me neither.",
+   "qrs": "R",
+   "habits": [
+    "me_too"
+   ],
+   "replaces": null,
+   "why": "Aligns with a negative statement."
+  },
+  {
+   "id": "L2.11",
+   "level": 2,
+   "known": "E tu?",
+   "english": "What about you?",
+   "qrs": "Q",
+   "habits": [
+    "invite"
+   ],
+   "replaces": null,
+   "why": "Passes the turn."
+  },
+  {
+   "id": "L2.12",
+   "level": 2,
+   "known": "Io sì, e tu?",
+   "english": "I do; what about you?",
+   "qrs": "Q",
+   "habits": [
+    "me_too",
+    "invite"
+   ],
+   "replaces": null,
+   "why": "Combines a position with an invitation to reply."
+  },
+  {
+   "id": "L2.13",
+   "level": 2,
+   "known": "Secondo me, sì.",
+   "english": "I think so.",
+   "qrs": "R",
+   "habits": [
+    "opinion"
+   ],
+   "replaces": null,
+   "why": "The 'secondo me' habit."
+  },
+  {
+   "id": "L2.14",
+   "level": 2,
+   "known": "Secondo me, no.",
+   "english": "I don't think so.",
+   "qrs": "R",
+   "habits": [
+    "opinion"
+   ],
+   "replaces": null,
+   "why": "Swaps only 'sì' for 'no'."
+  },
+  {
+   "id": "L2.15",
+   "level": 2,
+   "known": "Che ne pensi?",
+   "english": "What do you think?",
+   "qrs": "Q",
+   "habits": [
+    "invite"
+   ],
+   "replaces": null,
+   "why": "Invites an opinion."
+  },
+  {
+   "id": "L2.16",
+   "level": 2,
+   "known": "È buono, no?",
+   "english": "It's good, isn't it?",
+   "qrs": "Q",
+   "habits": [
+    "tags"
+   ],
+   "replaces": null,
+   "why": "The Italian 'no?' tag becomes an English tag question."
+  },
+  {
+   "id": "L2.17",
+   "level": 2,
+   "known": "È così, vero?",
+   "english": "That's right, isn't it?",
+   "qrs": "Q",
+   "habits": [
+    "tags"
+   ],
+   "replaces": null,
+   "why": "The 'vero?' tag."
+  },
+  {
+   "id": "L2.18",
+   "level": 2,
+   "known": "Hai ragione.",
+   "english": "You're right.",
+   "qrs": "R",
+   "habits": [
+    "agree"
+   ],
+   "replaces": null,
+   "why": "Agrees with a person."
+  },
+  {
+   "id": "L2.19",
+   "level": 2,
+   "known": "Mi sa che hai ragione.",
+   "english": "I think you're right.",
+   "qrs": "R",
+   "habits": [
+    "opinion",
+    "agree"
+   ],
+   "replaces": null,
+   "why": "Adds the 'mi sa che' hedge."
+  },
+  {
+   "id": "L2.20",
+   "level": 2,
+   "known": "Sono d'accordo.",
+   "english": "I agree.",
+   "qrs": "R",
+   "habits": [
+    "agree"
+   ],
+   "replaces": 83,
+   "why": "Explicit agreement, which is seed 83's job."
+  },
+  {
+   "id": "L2.21",
+   "level": 2,
+   "known": "Non sono d'accordo.",
+   "english": "I don't agree.",
+   "qrs": "R",
+   "habits": [
+    "soft_disagree"
+   ],
+   "replaces": 84,
+   "why": "Adds only 'non'."
+  },
+  {
+   "id": "L2.22",
+   "level": 2,
+   "known": "Dipende.",
+   "english": "It depends.",
+   "qrs": "R",
+   "habits": [
+    "soft_disagree"
+   ],
+   "replaces": null,
+   "why": "A one-word hedge."
+  },
+  {
+   "id": "L2.23",
+   "level": 2,
+   "known": "Sì, però è caro.",
+   "english": "Yes, but it's expensive.",
+   "qrs": "R",
+   "habits": [
+    "soft_disagree",
+    "add_contrast"
+   ],
+   "replaces": null,
+   "why": "The 'sì, però' habit as a full sentence."
+  },
+  {
+   "id": "L2.24",
+   "level": 2,
+   "known": "Penso di sì, però non lo so.",
+   "english": "I think so, but I don't know.",
+   "qrs": "R",
+   "habits": [
+    "opinion",
+    "add_contrast",
+    "soft_disagree"
+   ],
+   "replaces": null,
+   "why": "Recycles known pieces into a hedge."
+  },
+  {
+   "id": "L2.25",
+   "level": 2,
+   "known": "Comunque, è interessante.",
+   "english": "Anyway, it's interesting.",
+   "qrs": "S",
+   "habits": [
+    "add_contrast"
+   ],
+   "replaces": null,
+   "why": "Uses 'comunque' to link a new thought."
+  },
+  {
+   "id": "L2.26",
+   "level": 2,
+   "known": "È una buona idea.",
+   "english": "That's a good idea.",
+   "qrs": "R",
+   "habits": [
+    "agree"
+   ],
+   "replaces": 189,
+   "why": "Approves a suggestion."
+  },
+  {
+   "id": "L2.27",
+   "level": 2,
+   "known": "Nessun problema.",
+   "english": "No problem.",
+   "qrs": "R",
+   "habits": [
+    "agree"
+   ],
+   "replaces": 141,
+   "why": "Reassures the speaker."
+  },
+  {
+   "id": "L2.28",
+   "level": 2,
+   "known": "Grazie, sei molto gentile.",
+   "english": "Thanks, that's very kind of you.",
+   "qrs": "R",
+   "habits": [
+    "react"
+   ],
+   "replaces": 142,
+   "why": "Warm thanks."
+  },
+  {
+   "id": "L2.29",
+   "level": 2,
+   "known": "Non ne ho la minima idea.",
+   "english": "I don't have the faintest idea.",
+   "qrs": "S",
+   "habits": [
+    "soft_disagree"
+   ],
+   "replaces": 260,
+   "why": "An emphatic shrug, matching seed 260."
+  },
+  {
+   "id": "L2.30",
+   "level": 2,
+   "known": "Posso chiederti una cosa?",
+   "english": "Can I ask you something?",
+   "qrs": "Q",
+   "habits": [
+    "invite"
+   ],
+   "replaces": 119,
+   "why": "Opens a new turn by recycling 'posso'."
+  }
+ ],
+ "want": {
+  "1": [
+   5,
+   [
+    "vorrei",
+    "invite"
+   ]
+  ],
+  "2": [
+   5,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "3": [
+   2,
+   []
+  ],
+  "4": [
+   5,
+   [
+    "come_si_dice"
+   ]
+  ],
+  "5": [
+   3,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "6": [
+   4,
+   [
+    "fillers",
+    "aspetta",
+    "come_si_dice"
+   ]
+  ],
+  "7": [
+   2,
+   [
+    "vorrei"
+   ]
+  ],
+  "8": [
+   4,
+   [
+    "fillers",
+    "aspetta"
+   ]
+  ],
+  "9": [
+   5,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "10": [
+   3,
+   [
+    "non_lo_so",
+    "puoi_ripetere"
+   ]
+  ],
+  "11": [
+   2,
+   [
+    "vorrei",
+    "posso"
+   ]
+  ],
+  "12": [
+   2,
+   [
+    "vorrei",
+    "opinion",
+    "non_lo_so"
+   ]
+  ],
+  "13": [
+   4,
+   [
+    "react",
+    "agree"
+   ]
+  ],
+  "14": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "15": [
+   3,
+   [
+    "vorrei",
+    "invite"
+   ]
+  ],
+  "16": [
+   2,
+   []
+  ],
+  "17": [
+   2,
+   []
+  ],
+  "18": [
+   3,
+   [
+    "invite"
+   ]
+  ],
+  "19": [
+   3,
+   [
+    "add_contrast",
+    "mi_piace"
+   ]
+  ],
+  "20": [
+   2,
+   []
+  ],
+  "21": [
+   2,
+   [
+    "che_succede"
+   ]
+  ],
+  "22": [
+   4,
+   [
+    "vorrei",
+    "opinion"
+   ]
+  ],
+  "23": [
+   3,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "24": [
+   3,
+   [
+    "non_lo_so",
+    "double_negation"
+   ]
+  ],
+  "25": [
+   4,
+   [
+    "posso",
+    "per_favore",
+    "bisogno",
+    "intonation_question"
+   ]
+  ],
+  "26": [
+   2,
+   [
+    "mi_piace"
+   ]
+  ],
+  "27": [
+   3,
+   [
+    "mi_piace",
+    "sto_imparando"
+   ]
+  ],
+  "28": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "29": [
+   3,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "30": [
+   3,
+   [
+    "avere_stati"
+   ]
+  ],
+  "31": [
+   2,
+   [
+    "avere_stati"
+   ]
+  ],
+  "32": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "33": [
+   4,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "34": [
+   2,
+   []
+  ],
+  "35": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "36": [
+   2,
+   [
+    "scusa_scusi"
+   ]
+  ],
+  "37": [
+   2,
+   [
+    "avere_stati"
+   ]
+  ],
+  "38": [
+   5,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "39": [
+   4,
+   [
+    "add_contrast",
+    "avere_stati"
+   ]
+  ],
+  "40": [
+   4,
+   [
+    "che_succede"
+   ]
+  ],
+  "41": [
+   4,
+   [
+    "add_contrast",
+    "avere_stati"
+   ]
+  ],
+  "42": [
+   2,
+   [
+    "avere_stati"
+   ]
+  ],
+  "43": [
+   2,
+   []
+  ],
+  "44": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "45": [
+   3,
+   [
+    "bisogno",
+    "sto_imparando"
+   ]
+  ],
+  "46": [
+   4,
+   [
+    "add_contrast",
+    "sto_imparando"
+   ]
+  ],
+  "47": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "48": [
+   3,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "49": [
+   4,
+   [
+    "fillers",
+    "capito_check"
+   ]
+  ],
+  "50": [
+   2,
+   []
+  ],
+  "51": [
+   3,
+   [
+    "mi_piace"
+   ]
+  ],
+  "52": [
+   2,
+   []
+  ],
+  "53": [
+   1,
+   []
+  ],
+  "54": [
+   2,
+   [
+    "vorrei"
+   ]
+  ],
+  "55": [
+   2,
+   [
+    "mi_piace",
+    "double_negation"
+   ]
+  ],
+  "56": [
+   3,
+   [
+    "come_si_dice",
+    "sto_imparando"
+   ]
+  ],
+  "57": [
+   5,
+   [
+    "come_si_dice",
+    "non_lo_so"
+   ]
+  ],
+  "58": [
+   3,
+   [
+    "opinion",
+    "sto_imparando"
+   ]
+  ],
+  "59": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "60": [
+   4,
+   [
+    "non_lo_so",
+    "sto_imparando",
+    "come_si_dice"
+   ]
+  ],
+  "61": [
+   5,
+   [
+    "puoi_ripetere",
+    "piu_piano",
+    "per_favore",
+    "posso"
+   ]
+  ],
+  "62": [
+   3,
+   [
+    "non_lo_so",
+    "posso",
+    "scusa_scusi"
+   ]
+  ],
+  "63": [
+   3,
+   [
+    "intonation_question",
+    "double_negation"
+   ]
+  ],
+  "64": [
+   4,
+   [
+    "sto_imparando",
+    "add_contrast",
+    "opinion"
+   ]
+  ],
+  "65": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "66": [
+   3,
+   [
+    "opinion",
+    "react"
+   ]
+  ],
+  "67": [
+   3,
+   [
+    "che_succede"
+   ]
+  ],
+  "68": [
+   4,
+   [
+    "che_succede",
+    "dove"
+   ]
+  ],
+  "69": [
+   1,
+   []
+  ],
+  "70": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "71": [
+   1,
+   [
+    "double_negation"
+   ]
+  ],
+  "72": [
+   4,
+   [
+    "opinion",
+    "react"
+   ]
+  ],
+  "73": [
+   4,
+   [
+    "sto_imparando",
+    "add_contrast",
+    "soft_disagree"
+   ]
+  ],
+  "74": [
+   4,
+   [
+    "capito_check"
+   ]
+  ],
+  "75": [
+   2,
+   [
+    "intonation_question",
+    "avere_stati"
+   ]
+  ],
+  "76": [
+   3,
+   [
+    "sto_imparando",
+    "react"
+   ]
+  ],
+  "77": [
+   3,
+   [
+    "sto_imparando",
+    "react"
+   ]
+  ],
+  "78": [
+   5,
+   [
+    "non_ho_capito"
+   ]
+  ],
+  "79": [
+   3,
+   [
+    "sto_imparando",
+    "intonation_question"
+   ]
+  ],
+  "80": [
+   2,
+   [
+    "non_lo_so"
+   ]
+  ],
+  "81": [
+   3,
+   [
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "82": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "83": [
+   3,
+   [
+    "agree",
+    "opinion"
+   ]
+  ],
+  "84": [
+   3,
+   [
+    "soft_disagree",
+    "opinion"
+   ]
+  ],
+  "85": [
+   3,
+   [
+    "non_lo_so"
+   ]
+  ],
+  "86": [
+   3,
+   [
+    "scusa_scusi",
+    "react"
+   ]
+  ],
+  "87": [
+   2,
+   []
+  ],
+  "88": [
+   2,
+   [
+    "sto_imparando",
+    "double_negation"
+   ]
+  ],
+  "89": [
+   3,
+   [
+    "opinion",
+    "sto_imparando"
+   ]
+  ],
+  "90": [
+   5,
+   [
+    "piu_piano",
+    "per_favore",
+    "posso"
+   ]
+  ],
+  "91": [
+   3,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "92": [
+   3,
+   [
+    "vorrei"
+   ]
+  ],
+  "93": [
+   4,
+   [
+    "aspetta"
+   ]
+  ],
+  "94": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "95": [
+   3,
+   [
+    "intonation_question",
+    "invite"
+   ]
+  ],
+  "96": [
+   4,
+   [
+    "bisogno",
+    "aspetta"
+   ]
+  ],
+  "97": [
+   3,
+   [
+    "agree"
+   ]
+  ],
+  "98": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "99": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "100": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "101": [
+   4,
+   [
+    "sto_imparando",
+    "mi_piace"
+   ]
+  ],
+  "102": [
+   3,
+   [
+    "soft_disagree",
+    "add_contrast"
+   ]
+  ],
+  "103": [
+   1,
+   [
+    "double_negation"
+   ]
+  ],
+  "104": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "105": [
+   2,
+   [
+    "non_lo_so"
+   ]
+  ],
+  "106": [
+   2,
+   [
+    "bisogno",
+    "add_contrast"
+   ]
+  ],
+  "107": [
+   2,
+   []
+  ],
+  "108": [
+   2,
+   []
+  ],
+  "109": [
+   3,
+   [
+    "sto_imparando",
+    "bisogno"
+   ]
+  ],
+  "110": [
+   3,
+   [
+    "vorrei"
+   ]
+  ],
+  "111": [
+   2,
+   [
+    "sto_imparando",
+    "opinion"
+   ]
+  ],
+  "112": [
+   3,
+   [
+    "react",
+    "add_contrast"
+   ]
+  ],
+  "113": [
+   3,
+   [
+    "non_ho_capito",
+    "intonation_question"
+   ]
+  ],
+  "114": [
+   3,
+   [
+    "sto_imparando",
+    "opinion"
+   ]
+  ],
+  "115": [
+   4,
+   [
+    "sto_imparando",
+    "double_negation"
+   ]
+  ],
+  "116": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "117": [
+   3,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "118": [
+   2,
+   []
+  ],
+  "119": [
+   4,
+   [
+    "posso",
+    "aspetta",
+    "intonation_question"
+   ]
+  ],
+  "120": [
+   2,
+   [
+    "react",
+    "mi_piace"
+   ]
+  ],
+  "121": [
+   2,
+   [
+    "react",
+    "mi_piace",
+    "double_negation"
+   ]
+  ],
+  "122": [
+   3,
+   [
+    "sto_imparando",
+    "react"
+   ]
+  ],
+  "123": [
+   5,
+   [
+    "opinion",
+    "agree"
+   ]
+  ],
+  "124": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "125": [
+   3,
+   [
+    "opinion",
+    "agree"
+   ]
+  ],
+  "126": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "127": [
+   2,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "128": [
+   2,
+   []
+  ],
+  "129": [
+   4,
+   [
+    "react"
+   ]
+  ],
+  "130": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "131": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "132": [
+   2,
+   [
+    "opinion",
+    "add_contrast"
+   ]
+  ],
+  "133": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "134": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "135": [
+   3,
+   [
+    "non_lo_so",
+    "soft_disagree",
+    "opinion"
+   ]
+  ],
+  "136": [
+   3,
+   [
+    "posso",
+    "agree"
+   ]
+  ],
+  "137": [
+   4,
+   [
+    "sto_imparando",
+    "opinion"
+   ]
+  ],
+  "138": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "139": [
+   4,
+   [
+    "scusa_scusi",
+    "bisogno"
+   ]
+  ],
+  "140": [
+   3,
+   [
+    "scusa_scusi",
+    "non_ho_capito"
+   ]
+  ],
+  "141": [
+   5,
+   [
+    "agree",
+    "react",
+    "backchannel"
+   ]
+  ],
+  "142": [
+   5,
+   [
+    "react"
+   ]
+  ],
+  "143": [
+   3,
+   [
+    "agree"
+   ]
+  ],
+  "144": [
+   2,
+   []
+  ],
+  "145": [
+   3,
+   [
+    "che_succede",
+    "intonation_question"
+   ]
+  ],
+  "146": [
+   2,
+   [
+    "che_succede"
+   ]
+  ],
+  "147": [
+   2,
+   []
+  ],
+  "148": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "149": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "150": [
+   5,
+   [
+    "posso",
+    "per_favore"
+   ]
+  ],
+  "151": [
+   2,
+   [
+    "react",
+    "double_negation"
+   ]
+  ],
+  "152": [
+   2,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "153": [
+   2,
+   [
+    "soft_disagree",
+    "double_negation"
+   ]
+  ],
+  "154": [
+   4,
+   [
+    "dove",
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "155": [
+   3,
+   [
+    "agree",
+    "aspetta"
+   ]
+  ],
+  "156": [
+   5,
+   [
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "157": [
+   3,
+   [
+    "double_negation"
+   ]
+  ],
+  "158": [
+   3,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "159": [
+   4,
+   [
+    "soft_disagree",
+    "non_ho_capito",
+    "double_negation"
+   ]
+  ],
+  "160": [
+   5,
+   [
+    "come_si_dice",
+    "sto_imparando"
+   ]
+  ],
+  "161": [
+   3,
+   [
+    "posso",
+    "per_favore",
+    "intonation_question"
+   ]
+  ],
+  "162": [
+   5,
+   [
+    "opinion",
+    "tags"
+   ]
+  ],
+  "163": [
+   5,
+   [
+    "opinion",
+    "react"
+   ]
+  ],
+  "164": [
+   2,
+   []
+  ],
+  "165": [
+   4,
+   [
+    "add_contrast",
+    "soft_disagree",
+    "non_lo_so"
+   ]
+  ],
+  "166": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "167": [
+   3,
+   [
+    "bisogno"
+   ]
+  ],
+  "168": [
+   3,
+   [
+    "add_contrast"
+   ]
+  ],
+  "169": [
+   4,
+   [
+    "che_succede"
+   ]
+  ],
+  "170": [
+   3,
+   [
+    "vorrei",
+    "bisogno"
+   ]
+  ],
+  "171": [
+   4,
+   [
+    "posso",
+    "intonation_question"
+   ]
+  ],
+  "172": [
+   4,
+   [
+    "agree",
+    "react"
+   ]
+  ],
+  "173": [
+   4,
+   [
+    "soft_disagree",
+    "per_favore"
+   ]
+  ],
+  "174": [
+   5,
+   [
+    "capito_check",
+    "sto_imparando",
+    "intonation_question"
+   ]
+  ],
+  "175": [
+   3,
+   [
+    "invite"
+   ]
+  ],
+  "176": [
+   2,
+   []
+  ],
+  "177": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "178": [
+   3,
+   [
+    "scusa_scusi",
+    "add_contrast"
+   ]
+  ],
+  "179": [
+   3,
+   [
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "180": [
+   3,
+   [
+    "vorrei"
+   ]
+  ],
+  "181": [
+   3,
+   [
+    "add_contrast",
+    "bisogno"
+   ]
+  ],
+  "182": [
+   4,
+   [
+    "dove",
+    "avere_stati",
+    "intonation_question"
+   ]
+  ],
+  "183": [
+   3,
+   [
+    "non_lo_so",
+    "avere_stati",
+    "scusa_scusi"
+   ]
+  ],
+  "184": [
+   3,
+   [
+    "agree",
+    "dove"
+   ]
+  ],
+  "185": [
+   3,
+   [
+    "opinion",
+    "dove"
+   ]
+  ],
+  "186": [
+   2,
+   [
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "187": [
+   3,
+   [
+    "react",
+    "opinion"
+   ]
+  ],
+  "188": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "189": [
+   5,
+   [
+    "agree",
+    "react",
+    "backchannel"
+   ]
+  ],
+  "190": [
+   4,
+   [
+    "posso",
+    "per_favore",
+    "scusa_scusi"
+   ]
+  ],
+  "191": [
+   4,
+   [
+    "agree",
+    "react"
+   ]
+  ],
+  "192": [
+   3,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "193": [
+   4,
+   [
+    "scusa_scusi",
+    "soft_disagree",
+    "add_contrast"
+   ]
+  ],
+  "194": [
+   3,
+   [
+    "che_succede",
+    "intonation_question"
+   ]
+  ],
+  "195": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "196": [
+   2,
+   [
+    "che_succede",
+    "avere_stati",
+    "intonation_question"
+   ]
+  ],
+  "197": [
+   3,
+   []
+  ],
+  "198": [
+   2,
+   []
+  ],
+  "199": [
+   2,
+   []
+  ],
+  "200": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "201": [
+   3,
+   [
+    "che_succede"
+   ]
+  ],
+  "202": [
+   2,
+   [
+    "non_lo_so"
+   ]
+  ],
+  "203": [
+   3,
+   [
+    "posso",
+    "intonation_question"
+   ]
+  ],
+  "204": [
+   2,
+   []
+  ],
+  "205": [
+   5,
+   [
+    "come_si_dice",
+    "fillers",
+    "aspetta"
+   ]
+  ],
+  "206": [
+   4,
+   [
+    "mi_piace",
+    "sto_imparando"
+   ]
+  ],
+  "207": [
+   2,
+   []
+  ],
+  "208": [
+   3,
+   [
+    "come_si_dice"
+   ]
+  ],
+  "209": [
+   2,
+   []
+  ],
+  "210": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "211": [
+   2,
+   []
+  ],
+  "212": [
+   3,
+   [
+    "bisogno"
+   ]
+  ],
+  "213": [
+   2,
+   [
+    "non_lo_so"
+   ]
+  ],
+  "214": [
+   5,
+   [
+    "intonation_question"
+   ]
+  ],
+  "215": [
+   4,
+   []
+  ],
+  "216": [
+   4,
+   []
+  ],
+  "217": [
+   3,
+   []
+  ],
+  "218": [
+   4,
+   [
+    "double_negation"
+   ]
+  ],
+  "219": [
+   4,
+   [
+    "react"
+   ]
+  ],
+  "220": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "221": [
+   4,
+   [
+    "mi_piace"
+   ]
+  ],
+  "222": [
+   3,
+   [
+    "non_ho_capito"
+   ]
+  ],
+  "223": [
+   3,
+   []
+  ],
+  "224": [
+   4,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "225": [
+   2,
+   []
+  ],
+  "226": [
+   2,
+   []
+  ],
+  "227": [
+   1,
+   []
+  ],
+  "228": [
+   1,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "229": [
+   2,
+   []
+  ],
+  "230": [
+   2,
+   []
+  ],
+  "231": [
+   1,
+   []
+  ],
+  "232": [
+   1,
+   []
+  ],
+  "233": [
+   2,
+   []
+  ],
+  "234": [
+   2,
+   []
+  ],
+  "235": [
+   2,
+   []
+  ],
+  "236": [
+   1,
+   []
+  ],
+  "237": [
+   2,
+   []
+  ],
+  "238": [
+   2,
+   []
+  ],
+  "239": [
+   3,
+   [
+    "mi_piace"
+   ]
+  ],
+  "240": [
+   2,
+   [
+    "mi_piace"
+   ]
+  ],
+  "241": [
+   3,
+   []
+  ],
+  "242": [
+   2,
+   []
+  ],
+  "243": [
+   3,
+   [
+    "vorrei",
+    "me_too"
+   ]
+  ],
+  "244": [
+   4,
+   [
+    "sto_imparando",
+    "react"
+   ]
+  ],
+  "245": [
+   3,
+   [
+    "sto_imparando",
+    "react"
+   ]
+  ],
+  "246": [
+   2,
+   [
+    "add_contrast"
+   ]
+  ],
+  "247": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "248": [
+   3,
+   [
+    "opinion",
+    "react",
+    "add_contrast"
+   ]
+  ],
+  "249": [
+   3,
+   [
+    "per_favore",
+    "bisogno"
+   ]
+  ],
+  "250": [
+   3,
+   [
+    "aspetta",
+    "intonation_question",
+    "posso"
+   ]
+  ],
+  "251": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "252": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "253": [
+   3,
+   [
+    "aspetta"
+   ]
+  ],
+  "254": [
+   2,
+   []
+  ],
+  "255": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "256": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "257": [
+   4,
+   [
+    "mi_piace"
+   ]
+  ],
+  "258": [
+   4,
+   [
+    "intonation_question"
+   ]
+  ],
+  "259": [
+   2,
+   []
+  ],
+  "260": [
+   4,
+   [
+    "non_lo_so",
+    "double_negation"
+   ]
+  ],
+  "261": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "262": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "263": [
+   4,
+   [
+    "non_ho_capito",
+    "non_lo_so"
+   ]
+  ],
+  "264": [
+   2,
+   []
+  ],
+  "265": [
+   3,
+   []
+  ],
+  "266": [
+   3,
+   []
+  ],
+  "267": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "268": [
+   3,
+   [
+    "agree"
+   ]
+  ],
+  "269": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "270": [
+   3,
+   []
+  ],
+  "271": [
+   4,
+   [
+    "invite",
+    "vorrei"
+   ]
+  ],
+  "272": [
+   5,
+   [
+    "agree",
+    "react"
+   ]
+  ],
+  "273": [
+   4,
+   [
+    "soft_disagree",
+    "add_contrast"
+   ]
+  ],
+  "274": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "275": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "276": [
+   3,
+   [
+    "posso"
+   ]
+  ],
+  "277": [
+   3,
+   [
+    "avere_stati",
+    "agree"
+   ]
+  ],
+  "278": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "279": [
+   3,
+   [
+    "agree"
+   ]
+  ],
+  "280": [
+   3,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "281": [
+   4,
+   [
+    "posso",
+    "scusa_scusi"
+   ]
+  ],
+  "282": [
+   5,
+   [
+    "agree",
+    "react",
+    "double_negation"
+   ]
+  ],
+  "283": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "284": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "285": [
+   3,
+   []
+  ],
+  "286": [
+   2,
+   [
+    "mi_piace"
+   ]
+  ],
+  "287": [
+   2,
+   [
+    "mi_piace"
+   ]
+  ],
+  "288": [
+   2,
+   [
+    "mi_piace",
+    "opinion"
+   ]
+  ],
+  "289": [
+   3,
+   [
+    "che_succede"
+   ]
+  ],
+  "290": [
+   3,
+   [
+    "non_lo_so"
+   ]
+  ],
+  "291": [
+   4,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "292": [
+   4,
+   [
+    "invite"
+   ]
+  ],
+  "293": [
+   3,
+   [
+    "dove",
+    "bisogno"
+   ]
+  ],
+  "294": [
+   3,
+   [
+    "scusa_scusi",
+    "bisogno"
+   ]
+  ],
+  "295": [
+   3,
+   [
+    "soft_disagree",
+    "double_negation"
+   ]
+  ],
+  "296": [
+   3,
+   [
+    "bisogno",
+    "aspetta"
+   ]
+  ],
+  "297": [
+   3,
+   [
+    "sto_imparando"
+   ]
+  ],
+  "298": [
+   2,
+   [
+    "double_negation",
+    "react"
+   ]
+  ],
+  "299": [
+   3,
+   [
+    "quanto_costa"
+   ]
+  ],
+  "300": [
+   2,
+   []
+  ],
+  "301": [
+   2,
+   []
+  ],
+  "302": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "303": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "304": [
+   2,
+   [
+    "opinion",
+    "double_negation"
+   ]
+  ],
+  "305": [
+   2,
+   []
+  ],
+  "306": [
+   2,
+   []
+  ],
+  "307": [
+   2,
+   []
+  ],
+  "308": [
+   3,
+   [
+    "agree"
+   ]
+  ],
+  "309": [
+   3,
+   [
+    "double_negation"
+   ]
+  ],
+  "310": [
+   2,
+   []
+  ],
+  "311": [
+   1,
+   [
+    "double_negation"
+   ]
+  ],
+  "312": [
+   2,
+   [
+    "posso"
+   ]
+  ],
+  "313": [
+   1,
+   [
+    "double_negation"
+   ]
+  ],
+  "314": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "315": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "316": [
+   3,
+   [
+    "intonation_question",
+    "opinion",
+    "posso"
+   ]
+  ],
+  "317": [
+   3,
+   [
+    "agree",
+    "opinion"
+   ]
+  ],
+  "318": [
+   3,
+   [
+    "soft_disagree",
+    "opinion",
+    "double_negation"
+   ]
+  ],
+  "319": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "320": [
+   2,
+   [
+    "bisogno",
+    "double_negation"
+   ]
+  ],
+  "321": [
+   3,
+   []
+  ],
+  "322": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "323": [
+   2,
+   [
+    "bisogno",
+    "double_negation"
+   ]
+  ],
+  "324": [
+   1,
+   []
+  ],
+  "325": [
+   1,
+   [
+    "opinion",
+    "bisogno"
+   ]
+  ],
+  "326": [
+   2,
+   [
+    "opinion",
+    "soft_disagree"
+   ]
+  ],
+  "327": [
+   2,
+   [
+    "opinion",
+    "intonation_question",
+    "bisogno"
+   ]
+  ],
+  "328": [
+   3,
+   [
+    "agree",
+    "opinion"
+   ]
+  ],
+  "329": [
+   4,
+   [
+    "opinion",
+    "react"
+   ]
+  ],
+  "330": [
+   3,
+   [
+    "soft_disagree",
+    "opinion"
+   ]
+  ],
+  "331": [
+   2,
+   []
+  ],
+  "332": [
+   1,
+   []
+  ],
+  "333": [
+   2,
+   []
+  ],
+  "334": [
+   1,
+   [
+    "posso"
+   ]
+  ],
+  "335": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "336": [
+   2,
+   [
+    "opinion",
+    "soft_disagree"
+   ]
+  ],
+  "337": [
+   2,
+   [
+    "opinion",
+    "intonation_question"
+   ]
+  ],
+  "338": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "339": [
+   2,
+   [
+    "opinion",
+    "soft_disagree"
+   ]
+  ],
+  "340": [
+   3,
+   [
+    "agree",
+    "opinion"
+   ]
+  ],
+  "341": [
+   3,
+   []
+  ],
+  "342": [
+   2,
+   []
+  ],
+  "343": [
+   2,
+   []
+  ],
+  "344": [
+   2,
+   []
+  ],
+  "345": [
+   2,
+   []
+  ],
+  "346": [
+   2,
+   [
+    "mi_piace"
+   ]
+  ],
+  "347": [
+   2,
+   [
+    "che_succede"
+   ]
+  ],
+  "348": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "349": [
+   3,
+   [
+    "intonation_question",
+    "invite"
+   ]
+  ],
+  "350": [
+   3,
+   [
+    "agree"
+   ]
+  ],
+  "351": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "352": [
+   2,
+   [
+    "add_contrast"
+   ]
+  ],
+  "353": [
+   1,
+   [
+    "bisogno"
+   ]
+  ],
+  "354": [
+   1,
+   [
+    "bisogno"
+   ]
+  ],
+  "355": [
+   2,
+   [
+    "bisogno",
+    "intonation_question",
+    "tags"
+   ]
+  ],
+  "356": [
+   2,
+   [
+    "agree"
+   ]
+  ],
+  "357": [
+   2,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "358": [
+   2,
+   []
+  ],
+  "359": [
+   1,
+   []
+  ],
+  "360": [
+   3,
+   [
+    "intonation_question",
+    "che_succede"
+   ]
+  ],
+  "361": [
+   2,
+   []
+  ],
+  "362": [
+   2,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "363": [
+   2,
+   [
+    "agree"
+   ]
+  ],
+  "364": [
+   3,
+   [
+    "mi_piace",
+    "double_negation"
+   ]
+  ],
+  "365": [
+   4,
+   [
+    "non_ho_capito",
+    "puoi_ripetere"
+   ]
+  ],
+  "366": [
+   2,
+   [
+    "intonation_question"
+   ]
+  ],
+  "367": [
+   3,
+   [
+    "double_negation",
+    "non_lo_so"
+   ]
+  ],
+  "368": [
+   2,
+   [
+    "agree"
+   ]
+  ],
+  "369": [
+   2,
+   []
+  ],
+  "370": [
+   3,
+   [
+    "double_negation"
+   ]
+  ],
+  "371": [
+   4,
+   [
+    "avere_stati"
+   ]
+  ],
+  "372": [
+   2,
+   [
+    "intonation_question"
+   ]
+  ],
+  "373": [
+   4,
+   [
+    "react"
+   ]
+  ],
+  "374": [
+   3,
+   [
+    "opinion",
+    "agree",
+    "react"
+   ]
+  ],
+  "375": [
+   3,
+   [
+    "non_lo_so"
+   ]
+  ],
+  "376": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "377": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "378": [
+   3,
+   [
+    "double_negation",
+    "avere_stati"
+   ]
+  ],
+  "379": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "380": [
+   2,
+   []
+  ],
+  "381": [
+   2,
+   []
+  ],
+  "382": [
+   2,
+   [
+    "dove",
+    "intonation_question"
+   ]
+  ],
+  "383": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "384": [
+   3,
+   [
+    "soft_disagree",
+    "opinion"
+   ]
+  ],
+  "385": [
+   3,
+   [
+    "agree",
+    "intonation_question"
+   ]
+  ],
+  "386": [
+   3,
+   [
+    "agree"
+   ]
+  ],
+  "387": [
+   3,
+   [
+    "soft_disagree",
+    "opinion"
+   ]
+  ],
+  "388": [
+   3,
+   []
+  ],
+  "389": [
+   4,
+   []
+  ],
+  "390": [
+   3,
+   [
+    "dove"
+   ]
+  ],
+  "391": [
+   3,
+   []
+  ],
+  "392": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "393": [
+   3,
+   []
+  ],
+  "394": [
+   3,
+   []
+  ],
+  "395": [
+   4,
+   [
+    "bisogno",
+    "dove"
+   ]
+  ],
+  "396": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "397": [
+   3,
+   [
+    "bisogno",
+    "intonation_question"
+   ]
+  ],
+  "398": [
+   2,
+   []
+  ],
+  "399": [
+   3,
+   []
+  ],
+  "400": [
+   4,
+   [
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "401": [
+   3,
+   [
+    "soft_disagree",
+    "opinion"
+   ]
+  ],
+  "402": [
+   4,
+   [
+    "agree",
+    "opinion",
+    "invite"
+   ]
+  ],
+  "403": [
+   2,
+   []
+  ],
+  "404": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "405": [
+   3,
+   [
+    "posso",
+    "intonation_question"
+   ]
+  ],
+  "406": [
+   4,
+   [
+    "react",
+    "opinion",
+    "agree"
+   ]
+  ],
+  "407": [
+   2,
+   [
+    "intonation_question",
+    "opinion"
+   ]
+  ],
+  "408": [
+   2,
+   [
+    "agree",
+    "opinion"
+   ]
+  ],
+  "409": [
+   3,
+   [
+    "react",
+    "opinion"
+   ]
+  ],
+  "410": [
+   2,
+   []
+  ],
+  "411": [
+   5,
+   [
+    "vorrei",
+    "per_favore"
+   ]
+  ],
+  "412": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "413": [
+   2,
+   []
+  ],
+  "414": [
+   5,
+   [
+    "posso",
+    "per_favore",
+    "vorrei"
+   ]
+  ],
+  "415": [
+   3,
+   [
+    "opinion",
+    "agree"
+   ]
+  ],
+  "416": [
+   2,
+   []
+  ],
+  "417": [
+   1,
+   [
+    "intonation_question"
+   ]
+  ],
+  "418": [
+   1,
+   [
+    "bisogno"
+   ]
+  ],
+  "419": [
+   2,
+   []
+  ],
+  "420": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "421": [
+   1,
+   []
+  ],
+  "422": [
+   3,
+   [
+    "scusa_scusi"
+   ]
+  ],
+  "423": [
+   2,
+   [
+    "bisogno",
+    "intonation_question",
+    "react"
+   ]
+  ],
+  "424": [
+   3,
+   [
+    "soft_disagree",
+    "react",
+    "opinion"
+   ]
+  ],
+  "425": [
+   2,
+   [
+    "agree",
+    "bisogno",
+    "capito_check"
+   ]
+  ],
+  "426": [
+   1,
+   [
+    "vorrei",
+    "add_contrast"
+   ]
+  ],
+  "427": [
+   2,
+   [
+    "vorrei"
+   ]
+  ],
+  "428": [
+   3,
+   [
+    "vorrei",
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "429": [
+   3,
+   [
+    "agree",
+    "react"
+   ]
+  ],
+  "430": [
+   3,
+   [
+    "soft_disagree",
+    "react",
+    "posso"
+   ]
+  ],
+  "431": [
+   3,
+   [
+    "add_contrast"
+   ]
+  ],
+  "432": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "433": [
+   2,
+   [
+    "posso"
+   ]
+  ],
+  "434": [
+   2,
+   [
+    "posso",
+    "intonation_question"
+   ]
+  ],
+  "435": [
+   2,
+   [
+    "agree",
+    "posso"
+   ]
+  ],
+  "436": [
+   2,
+   [
+    "soft_disagree",
+    "bisogno"
+   ]
+  ],
+  "437": [
+   2,
+   []
+  ],
+  "438": [
+   2,
+   []
+  ],
+  "439": [
+   1,
+   []
+  ],
+  "440": [
+   3,
+   [
+    "mi_piace"
+   ]
+  ],
+  "441": [
+   1,
+   []
+  ],
+  "442": [
+   2,
+   [
+    "intonation_question"
+   ]
+  ],
+  "443": [
+   2,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "444": [
+   2,
+   [
+    "agree",
+    "opinion"
+   ]
+  ],
+  "445": [
+   2,
+   [
+    "posso"
+   ]
+  ],
+  "446": [
+   2,
+   [
+    "posso"
+   ]
+  ],
+  "447": [
+   3,
+   [
+    "posso",
+    "intonation_question"
+   ]
+  ],
+  "448": [
+   3,
+   [
+    "agree",
+    "react"
+   ]
+  ],
+  "449": [
+   2,
+   []
+  ],
+  "450": [
+   2,
+   [
+    "soft_disagree"
+   ]
+  ],
+  "451": [
+   2,
+   []
+  ],
+  "452": [
+   2,
+   []
+  ],
+  "453": [
+   2,
+   [
+    "intonation_question"
+   ]
+  ],
+  "454": [
+   2,
+   []
+  ],
+  "455": [
+   3,
+   []
+  ],
+  "456": [
+   3,
+   [
+    "opinion",
+    "add_contrast"
+   ]
+  ],
+  "457": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "458": [
+   3,
+   [
+    "opinion",
+    "react"
+   ]
+  ],
+  "459": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "460": [
+   5,
+   [
+    "vorrei",
+    "dove"
+   ]
+  ],
+  "461": [
+   4,
+   [
+    "vorrei",
+    "dove",
+    "posso"
+   ]
+  ],
+  "462": [
+   2,
+   []
+  ],
+  "463": [
+   4,
+   []
+  ],
+  "464": [
+   2,
+   [
+    "add_contrast"
+   ]
+  ],
+  "465": [
+   2,
+   []
+  ],
+  "466": [
+   1,
+   []
+  ],
+  "467": [
+   4,
+   [
+    "dove"
+   ]
+  ],
+  "468": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "469": [
+   2,
+   [
+    "add_contrast",
+    "soft_disagree"
+   ]
+  ],
+  "470": [
+   1,
+   []
+  ],
+  "471": [
+   3,
+   [
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "472": [
+   2,
+   [
+    "opinion",
+    "non_lo_so"
+   ]
+  ],
+  "473": [
+   4,
+   []
+  ],
+  "474": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "475": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "476": [
+   2,
+   []
+  ],
+  "477": [
+   2,
+   [
+    "avere_stati"
+   ]
+  ],
+  "478": [
+   3,
+   [
+    "react",
+    "opinion"
+   ]
+  ],
+  "479": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "480": [
+   1,
+   []
+  ],
+  "481": [
+   2,
+   []
+  ],
+  "482": [
+   1,
+   [
+    "add_contrast"
+   ]
+  ],
+  "483": [
+   3,
+   [
+    "opinion",
+    "add_contrast"
+   ]
+  ],
+  "484": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "485": [
+   2,
+   []
+  ],
+  "486": [
+   3,
+   [
+    "opinion",
+    "mi_piace"
+   ]
+  ],
+  "487": [
+   3,
+   [
+    "dove"
+   ]
+  ],
+  "488": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "489": [
+   2,
+   [
+    "per_favore"
+   ]
+  ],
+  "490": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "491": [
+   3,
+   [
+    "mi_piace"
+   ]
+  ],
+  "492": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "493": [
+   3,
+   [
+    "che_succede"
+   ]
+  ],
+  "494": [
+   3,
+   [
+    "che_succede"
+   ]
+  ],
+  "495": [
+   2,
+   []
+  ],
+  "496": [
+   2,
+   []
+  ],
+  "497": [
+   3,
+   [
+    "react",
+    "opinion"
+   ]
+  ],
+  "498": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "499": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "500": [
+   2,
+   [
+    "invite"
+   ]
+  ],
+  "501": [
+   2,
+   []
+  ],
+  "502": [
+   2,
+   [
+    "add_contrast"
+   ]
+  ],
+  "503": [
+   3,
+   [
+    "scusa_scusi",
+    "add_contrast"
+   ]
+  ],
+  "504": [
+   2,
+   []
+  ],
+  "505": [
+   2,
+   []
+  ],
+  "506": [
+   4,
+   [
+    "avere_stati"
+   ]
+  ],
+  "507": [
+   4,
+   [
+    "avere_stati"
+   ]
+  ],
+  "508": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "509": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "510": [
+   3,
+   [
+    "avere_stati"
+   ]
+  ],
+  "511": [
+   2,
+   []
+  ],
+  "512": [
+   4,
+   [
+    "posso",
+    "per_favore"
+   ]
+  ],
+  "513": [
+   4,
+   []
+  ],
+  "514": [
+   3,
+   [
+    "avere_stati"
+   ]
+  ],
+  "515": [
+   2,
+   []
+  ],
+  "516": [
+   3,
+   [
+    "avere_stati"
+   ]
+  ],
+  "517": [
+   2,
+   [
+    "add_contrast"
+   ]
+  ],
+  "518": [
+   2,
+   [
+    "double_negation"
+   ]
+  ],
+  "519": [
+   3,
+   [
+    "double_negation",
+    "avere_stati"
+   ]
+  ],
+  "520": [
+   2,
+   [
+    "avere_stati"
+   ]
+  ],
+  "521": [
+   2,
+   []
+  ],
+  "522": [
+   2,
+   [
+    "agree"
+   ]
+  ],
+  "523": [
+   2,
+   []
+  ],
+  "524": [
+   4,
+   [
+    "aspetta"
+   ]
+  ],
+  "525": [
+   3,
+   []
+  ],
+  "526": [
+   2,
+   [
+    "react",
+    "opinion"
+   ]
+  ],
+  "527": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "528": [
+   2,
+   []
+  ],
+  "529": [
+   2,
+   [
+    "posso"
+   ]
+  ],
+  "530": [
+   2,
+   []
+  ],
+  "531": [
+   2,
+   [
+    "opinion",
+    "soft_disagree"
+   ]
+  ],
+  "532": [
+   3,
+   [
+    "add_contrast"
+   ]
+  ],
+  "533": [
+   2,
+   []
+  ],
+  "534": [
+   3,
+   [
+    "invite"
+   ]
+  ],
+  "535": [
+   1,
+   []
+  ],
+  "536": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "537": [
+   4,
+   [
+    "add_contrast",
+    "agree"
+   ]
+  ],
+  "538": [
+   3,
+   []
+  ],
+  "539": [
+   4,
+   [
+    "add_contrast"
+   ]
+  ],
+  "540": [
+   3,
+   []
+  ],
+  "541": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "542": [
+   2,
+   []
+  ],
+  "543": [
+   4,
+   [
+    "agree"
+   ]
+  ],
+  "544": [
+   3,
+   [
+    "agree",
+    "react"
+   ]
+  ],
+  "545": [
+   3,
+   []
+  ],
+  "546": [
+   2,
+   []
+  ],
+  "547": [
+   2,
+   []
+  ],
+  "548": [
+   3,
+   []
+  ],
+  "549": [
+   2,
+   []
+  ],
+  "550": [
+   1,
+   []
+  ],
+  "551": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "552": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "553": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "554": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "555": [
+   3,
+   [
+    "add_contrast"
+   ]
+  ],
+  "556": [
+   3,
+   [
+    "che_succede"
+   ]
+  ],
+  "557": [
+   3,
+   [
+    "opinion",
+    "react"
+   ]
+  ],
+  "558": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "559": [
+   3,
+   [
+    "intonation_question",
+    "dove"
+   ]
+  ],
+  "560": [
+   3,
+   [
+    "dove"
+   ]
+  ],
+  "561": [
+   3,
+   [
+    "opinion",
+    "soft_disagree"
+   ]
+  ],
+  "562": [
+   3,
+   [
+    "vorrei"
+   ]
+  ],
+  "563": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "564": [
+   4,
+   [
+    "react"
+   ]
+  ],
+  "565": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "566": [
+   2,
+   [
+    "opinion",
+    "add_contrast"
+   ]
+  ],
+  "567": [
+   3,
+   [
+    "mi_piace",
+    "react"
+   ]
+  ],
+  "568": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "569": [
+   3,
+   [
+    "quanto_costa",
+    "intonation_question"
+   ]
+  ],
+  "570": [
+   3,
+   [
+    "quanto_costa"
+   ]
+  ],
+  "571": [
+   4,
+   [
+    "soft_disagree",
+    "opinion"
+   ]
+  ],
+  "572": [
+   2,
+   [
+    "intonation_question",
+    "react"
+   ]
+  ],
+  "573": [
+   3,
+   [
+    "opinion",
+    "agree"
+   ]
+  ],
+  "574": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "575": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "576": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "577": [
+   3,
+   [
+    "avere_stati"
+   ]
+  ],
+  "578": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "579": [
+   2,
+   []
+  ],
+  "580": [
+   2,
+   [
+    "vorrei"
+   ]
+  ],
+  "581": [
+   3,
+   [
+    "vorrei"
+   ]
+  ],
+  "582": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "583": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "584": [
+   2,
+   [
+    "intonation_question"
+   ]
+  ],
+  "585": [
+   2,
+   []
+  ],
+  "586": [
+   1,
+   [
+    "vorrei"
+   ]
+  ],
+  "587": [
+   1,
+   []
+  ],
+  "588": [
+   2,
+   []
+  ],
+  "589": [
+   2,
+   []
+  ],
+  "590": [
+   2,
+   []
+  ],
+  "591": [
+   1,
+   []
+  ],
+  "592": [
+   2,
+   [
+    "dove"
+   ]
+  ],
+  "593": [
+   1,
+   [
+    "add_contrast"
+   ]
+  ],
+  "594": [
+   2,
+   []
+  ],
+  "595": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "596": [
+   2,
+   [
+    "bisogno"
+   ]
+  ],
+  "597": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "598": [
+   2,
+   []
+  ],
+  "599": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "600": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "601": [
+   2,
+   []
+  ],
+  "602": [
+   2,
+   []
+  ],
+  "603": [
+   2,
+   [
+    "avere_stati",
+    "double_negation"
+   ]
+  ],
+  "604": [
+   2,
+   []
+  ],
+  "605": [
+   3,
+   [
+    "bisogno"
+   ]
+  ],
+  "606": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "607": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "608": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "609": [
+   2,
+   [
+    "opinion",
+    "soft_disagree"
+   ]
+  ],
+  "610": [
+   3,
+   [
+    "bisogno"
+   ]
+  ],
+  "611": [
+   2,
+   []
+  ],
+  "612": [
+   2,
+   []
+  ],
+  "613": [
+   2,
+   []
+  ],
+  "614": [
+   3,
+   [
+    "dove"
+   ]
+  ],
+  "615": [
+   3,
+   [
+    "react",
+    "opinion"
+   ]
+  ],
+  "616": [
+   2,
+   [
+    "react"
+   ]
+  ],
+  "617": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "618": [
+   3,
+   [
+    "react"
+   ]
+  ],
+  "619": [
+   4,
+   [
+    "react"
+   ]
+  ],
+  "620": [
+   4,
+   [
+    "react"
+   ]
+  ],
+  "621": [
+   2,
+   []
+  ],
+  "622": [
+   2,
+   []
+  ],
+  "623": [
+   5,
+   [
+    "invite",
+    "intonation_question",
+    "vorrei"
+   ]
+  ],
+  "624": [
+   5,
+   [
+    "agree",
+    "per_favore",
+    "react"
+   ]
+  ],
+  "625": [
+   5,
+   [
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "626": [
+   3,
+   [
+    "per_favore",
+    "react"
+   ]
+  ],
+  "627": [
+   2,
+   []
+  ],
+  "628": [
+   3,
+   [
+    "mi_piace",
+    "intonation_question",
+    "invite"
+   ]
+  ],
+  "629": [
+   3,
+   [
+    "mi_piace",
+    "add_contrast"
+   ]
+  ],
+  "630": [
+   5,
+   [
+    "posso",
+    "per_favore",
+    "vorrei"
+   ]
+  ],
+  "631": [
+   4,
+   [
+    "vorrei",
+    "invite"
+   ]
+  ],
+  "632": [
+   4,
+   [
+    "vorrei"
+   ]
+  ],
+  "633": [
+   3,
+   [
+    "vorrei",
+    "per_favore"
+   ]
+  ],
+  "634": [
+   5,
+   [
+    "vorrei"
+   ]
+  ],
+  "635": [
+   2,
+   []
+  ],
+  "636": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "637": [
+   3,
+   [
+    "dove"
+   ]
+  ],
+  "638": [
+   3,
+   [
+    "aspetta",
+    "fillers"
+   ]
+  ],
+  "639": [
+   1,
+   [
+    "scusa_scusi"
+   ]
+  ],
+  "640": [
+   3,
+   []
+  ],
+  "641": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "642": [
+   2,
+   [
+    "scusa_scusi"
+   ]
+  ],
+  "643": [
+   2,
+   [
+    "scusa_scusi",
+    "intonation_question"
+   ]
+  ],
+  "644": [
+   2,
+   [
+    "puoi_ripetere",
+    "scusa_scusi"
+   ]
+  ],
+  "645": [
+   3,
+   [
+    "scusa_scusi",
+    "posso"
+   ]
+  ],
+  "646": [
+   1,
+   [
+    "scusa_scusi"
+   ]
+  ],
+  "647": [
+   1,
+   [
+    "scusa_scusi"
+   ]
+  ],
+  "648": [
+   1,
+   [
+    "non_ho_capito",
+    "scusa_scusi"
+   ]
+  ],
+  "649": [
+   3,
+   [
+    "scusa_scusi",
+    "intonation_question"
+   ]
+  ],
+  "650": [
+   2,
+   [
+    "scusa_scusi",
+    "invite",
+    "intonation_question"
+   ]
+  ],
+  "651": [
+   3,
+   [
+    "opinion"
+   ]
+  ],
+  "652": [
+   3,
+   [
+    "bisogno"
+   ]
+  ],
+  "653": [
+   3,
+   [
+    "posso",
+    "scusa_scusi"
+   ]
+  ],
+  "654": [
+   2,
+   [
+    "non_lo_so"
+   ]
+  ],
+  "655": [
+   2,
+   [
+    "opinion"
+   ]
+  ],
+  "656": [
+   2,
+   []
+  ],
+  "657": [
+   3,
+   [
+    "avere_stati"
+   ]
+  ],
+  "658": [
+   2,
+   [
+    "intonation_question"
+   ]
+  ],
+  "659": [
+   2,
+   [
+    "puoi_ripetere"
+   ]
+  ],
+  "660": [
+   2,
+   []
+  ],
+  "661": [
+   1,
+   []
+  ],
+  "662": [
+   2,
+   []
+  ],
+  "663": [
+   2,
+   []
+  ],
+  "664": [
+   3,
+   [
+    "intonation_question"
+   ]
+  ],
+  "665": [
+   3,
+   [
+    "invite"
+   ]
+  ],
+  "666": [
+   4,
+   [
+    "opinion"
+   ]
+  ],
+  "667": [
+   2,
+   [
+    "posso"
+   ]
+  ],
+  "668": [
+   2,
+   [
+    "invite"
+   ]
+  ]
+ },
+ "version": "b1f545174fa8"
+}

@@ -1,0 +1,576 @@
+{
+  "course_code": "eng_for_ben",
+  "target_lang": "eng",
+  "known_lang": "ben",
+  "known_profile_version": "1abba006465c",
+  "pragmatic_map": [
+    {
+      "id": "say_dont_know",
+      "target_forms": [
+        "I don't know.",
+        "I don't know the word."
+      ],
+      "example_known": "আমি জানি না।",
+      "example_target": "I don't know.",
+      "why": "This is a fixed chunk, so the learner never has to build do-support."
+    },
+    {
+      "id": "signal_not_understood",
+      "target_forms": [
+        "Sorry?",
+        "Sorry, I don't understand."
+      ],
+      "example_known": "বুঝলাম না।",
+      "example_target": "Sorry, I don't understand.",
+      "why": "Plain 'What?' sounds rude in English, so 'Sorry?' does the job of মানে?/অ্যাঁ?"
+    },
+    {
+      "id": "ask_repeat",
+      "target_forms": [
+        "Sorry?",
+        "Can you say that again, please?",
+        "Again, please."
+      ],
+      "example_known": "আরেকবার বলবেন?",
+      "example_target": "Can you say that again, please?",
+      "why": "'Can you…, please?' carries the আপনি-level politeness of বলবেন."
+    },
+    {
+      "id": "ask_slow_down",
+      "target_forms": [
+        "Slowly, please.",
+        "Can you speak slowly, please?"
+      ],
+      "example_known": "একটু আস্তে বলুন।",
+      "example_target": "Can you speak slowly, please?",
+      "why": "'Please' replaces একটু as the softener; 'a little slowly' sounds odd."
+    },
+    {
+      "id": "say_learning",
+      "target_forms": [
+        "I'm learning English.",
+        "I speak a little English."
+      ],
+      "example_known": "আমি একটু একটু বলতে পারি।",
+      "example_target": "I speak a little English.",
+      "why": "English drops 'can' here, and 'a little' sits before the noun."
+    },
+    {
+      "id": "check_understood",
+      "target_forms": [
+        "OK?",
+        "Is that clear?"
+      ],
+      "example_known": "ঠিক আছে?",
+      "example_target": "OK?",
+      "why": "'Do you understand?' can sound blunt or teacherly, while 'OK?' maps onto ঠিক আছে?"
+    },
+    {
+      "id": "ask_word_meaning",
+      "target_forms": [
+        "What's this called in English?",
+        "What does … mean?"
+      ],
+      "example_known": "এটাকে ইংরেজিতে কী বলে?",
+      "example_target": "What's this called in English?",
+      "why": "These are two fixed frames, and the question word comes first."
+    },
+    {
+      "id": "softener_ektu",
+      "target_forms": [
+        "please",
+        "Can you …, please?"
+      ],
+      "example_known": "একটু দেখুন তো।",
+      "example_target": "Can you have a look, please?",
+      "why": "English softens with 'please' and 'can you', not 'a little'."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "um…",
+        "well…",
+        "what's the word…"
+      ],
+      "example_known": "মানে… কী যেন…",
+      "example_target": "Um… what's the word…",
+      "why": "These hold the turn without silence, just as কী যেন does."
+    },
+    {
+      "id": "pronoun_register_choice",
+      "target_forms": [
+        "you",
+        "please",
+        "Could you…?"
+      ],
+      "example_known": "আপনি কেমন আছেন?",
+      "example_target": "How are you?",
+      "why": "English has one 'you', so respect is shown with 'please' and 'could', not the pronoun."
+    },
+    {
+      "id": "chai_want_construction",
+      "target_forms": [
+        "I'd like …, please.",
+        "… please."
+      ],
+      "example_known": "আমার এক কাপ চা চাই।",
+      "example_target": "I'd like a cup of tea, please.",
+      "why": "Bare 'I want' sounds demanding, while 'I'd like' is the polite default; it also has a personal subject in place of আমার."
+    },
+    {
+      "id": "lagbe_need",
+      "target_forms": [
+        "I need …",
+        "No, thank you."
+      ],
+      "example_known": "লাগবে না, ধন্যবাদ।",
+      "example_target": "No, thank you.",
+      "why": "English declines an offer with 'No, thank you', not 'I won't need it'."
+    },
+    {
+      "id": "koi_kothay_where",
+      "target_forms": [
+        "Where is …?",
+        "Where's the …?"
+      ],
+      "example_known": "বাথরুমটা কোথায়?",
+      "example_target": "Where's the bathroom?",
+      "why": "The question word moves to the front, and 'is' must be said."
+    },
+    {
+      "id": "koto_price",
+      "target_forms": [
+        "How much?",
+        "How much is this?"
+      ],
+      "example_known": "এটার দাম কত?",
+      "example_target": "How much is this?",
+      "why": "'How much' does the work of দাম কত without the noun 'price'."
+    },
+    {
+      "id": "ki_hoyeche_whats_up",
+      "target_forms": [
+        "What happened?",
+        "What's wrong?",
+        "What's going on?"
+      ],
+      "example_known": "কী হয়েছে?",
+      "example_target": "What happened?",
+      "why": "Each is a fixed chunk with the question word first."
+    },
+    {
+      "id": "parbo_permission",
+      "target_forms": [
+        "Can I …?",
+        "Is it OK to …?"
+      ],
+      "example_known": "এখানে বসতে পারি?",
+      "example_target": "Can I sit here?",
+      "why": "English needs a subject plus 'can' at the front where Bengali uses impersonal যাবে."
+    },
+    {
+      "id": "rising_intonation_question",
+      "target_forms": [
+        "Do you have …?",
+        "Is there …?",
+        "…, please?"
+      ],
+      "example_known": "পানি আছে?",
+      "example_target": "Do you have water?",
+      "why": "English yes/no questions need do or inversion, and 'Do you have…?' is the most useful single frame."
+    },
+    {
+      "id": "ache_existence",
+      "target_forms": [
+        "Is there …?",
+        "There's no …",
+        "Do you have …?"
+      ],
+      "example_known": "এখানে কোনো দোকান আছে?",
+      "example_target": "Is there a shop here?",
+      "why": "আছে splits into 'there is' for existence and 'have' for availability."
+    },
+    {
+      "id": "ek__softener",
+      "target_forms": [
+        "please",
+        "Can you show me, please?"
+      ],
+      "example_known": "একটু দেখান।",
+      "example_target": "Can you show me, please?",
+      "why": "'Please' is the English politeness marker where Bengali uses একটু."
+    },
+    {
+      "id": "honorific_imperative",
+      "target_forms": [
+        "… please.",
+        "Can I have …, please?",
+        "Could you …?"
+      ],
+      "example_known": "পানিটা দিন।",
+      "example_target": "Can I have the water, please?",
+      "why": "English verbs have no honorific grades, so a bare imperative sounds rude; framing with 'please' or 'can' marks the politeness."
+    },
+    {
+      "id": "dorkar_necessity",
+      "target_forms": [
+        "I need …",
+        "No need.",
+        "It's OK, thanks."
+      ],
+      "example_known": "আমার একটা ডাক্তার দরকার।",
+      "example_target": "I need a doctor.",
+      "why": "English uses a personal subject plus 'need' where Bengali uses আমার … দরকার."
+    },
+    {
+      "id": "ta_ti_classifier_this",
+      "target_forms": [
+        "this one",
+        "that one",
+        "this",
+        "that"
+      ],
+      "example_known": "এটা দিন।",
+      "example_target": "This one, please.",
+      "why": "'One' plays the role of the টা classifier when pointing."
+    },
+    {
+      "id": "agree_thik",
+      "target_forms": [
+        "Right.",
+        "That's right.",
+        "Exactly."
+      ],
+      "example_known": "ঠিক বলেছ।",
+      "example_target": "That's right.",
+      "why": "These are short fixed agreement chunks."
+    },
+    {
+      "id": "tag_na",
+      "target_forms": [
+        "…, right?"
+      ],
+      "example_known": "আজ খুব গরম, তাই না?",
+      "example_target": "It's very hot today, right?",
+      "why": "Invariant 'right?' avoids the changing isn't it/don't you tags."
+    },
+    {
+      "id": "emphatic_to",
+      "target_forms": [
+        "of course",
+        "well,"
+      ],
+      "example_known": "সে তো জানে।",
+      "example_target": "Of course he knows.",
+      "why": "English marks shared knowledge with 'of course' at the start, not a particle."
+    },
+    {
+      "id": "emphatic_i_o",
+      "target_forms": [
+        "Me too.",
+        "… too",
+        "Exactly.",
+        "even"
+      ],
+      "example_known": "আমিও।",
+      "example_target": "Me too.",
+      "why": "-ও becomes 'too', and in short replies the form is 'me', not 'I'."
+    },
+    {
+      "id": "react_tai_naki",
+      "target_forms": [
+        "Really?",
+        "Oh, really?",
+        "Wow!"
+      ],
+      "example_known": "তাই নাকি?",
+      "example_target": "Really?",
+      "why": "A single word with rising pitch matches তাই নাকি?"
+    },
+    {
+      "id": "backchannel_hm_ha",
+      "target_forms": [
+        "Mm-hm.",
+        "Yeah.",
+        "OK.",
+        "I see."
+      ],
+      "example_known": "আচ্ছা।",
+      "example_target": "I see.",
+      "why": "'I see' and 'OK' signal listening, just as আচ্ছা does."
+    },
+    {
+      "id": "add_ar",
+      "target_forms": [
+        "And…",
+        "Also…",
+        "One more thing…"
+      ],
+      "example_known": "আর একটা কথা।",
+      "example_target": "One more thing.",
+      "why": "These are fixed openers for adding a point."
+    },
+    {
+      "id": "opinion_amar_mone_hoy",
+      "target_forms": [
+        "I think …",
+        "I don't think …"
+      ],
+      "example_known": "আমার মনে হয় এটা ভালো।",
+      "example_target": "I think it's good.",
+      "why": "English uses a personal subject plus 'think' where Bengali uses dative আমার মনে হয়."
+    },
+    {
+      "id": "invite_tumi_ki_bolo",
+      "target_forms": [
+        "What do you think?",
+        "And you?"
+      ],
+      "example_known": "তোমার কী মনে হয়?",
+      "example_target": "What do you think?",
+      "why": "This is one fixed chunk covering আপনি, তুমি and তুই."
+    },
+    {
+      "id": "soft_disagree_kintu",
+      "target_forms": [
+        "Yes, but…",
+        "Maybe, but…"
+      ],
+      "example_known": "হ্যাঁ, কিন্তু অনেক দাম।",
+      "example_target": "Yes, but it's very expensive.",
+      "why": "The partial-agreement-plus-'but' pattern transfers directly."
+    },
+    {
+      "id": "shared_feeling_ki_bolbo",
+      "target_forms": [
+        "I know!",
+        "Tell me about it!"
+      ],
+      "example_known": "যা বলেছ!",
+      "example_target": "I know!",
+      "why": "'I know!' is the shortest commiserating chunk."
+    },
+    {
+      "id": "vocative_re_go",
+      "target_forms": [
+        "Come on, …",
+        "Hey, listen!",
+        "please"
+      ],
+      "example_known": "বল না!",
+      "example_target": "Come on, tell me!",
+      "why": "English uses 'come on' or 'please' as the urging device instead of a particle."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "do_support_questions",
+      "label": "do/does/did in questions",
+      "weight": 4,
+      "cue": "\\b(do|does|did) (you|i|we|they|he|she|it)\\b",
+      "example": "Do you have water?",
+      "why": "Bengali forms questions with intonation or কি, so the empty 'do' at the front is alien."
+    },
+    {
+      "id": "zero_copula_present",
+      "label": "obligatory am/is/are",
+      "weight": 4,
+      "cue": "\\b(am|is|are)\\b",
+      "example": "He is a doctor.",
+      "why": "Bengali present-tense identity sentences have no verb, so 'is' gets dropped."
+    },
+    {
+      "id": "svo_order",
+      "label": "verb before object",
+      "weight": 3,
+      "cue": "\\b(i|you|we|they) (want|need|have|like|see|know)\\b",
+      "example": "I need a bag.",
+      "why": "Bengali is verb-final (SOV), so learners delay the verb."
+    },
+    {
+      "id": "articles",
+      "label": "a/an/the",
+      "weight": 3,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "Where's the station?",
+      "why": "Bengali has no articles, and টা/টি only partly maps onto 'the'."
+    },
+    {
+      "id": "dative_to_subject",
+      "label": "I like / I need vs আমার…",
+      "weight": 3,
+      "cue": "\\b(i|you|we|they) (like|need|think|feel)\\b",
+      "example": "I like it.",
+      "why": "Bengali puts the experiencer in the genitive (আমার ভালো লাগে), but English needs a nominative subject."
+    },
+    {
+      "id": "have_possession",
+      "label": "have for possession",
+      "weight": 3,
+      "cue": "\\b(have|has|have got)\\b",
+      "example": "I have two brothers.",
+      "why": "Bengali expresses possession as আমার … আছে ('to me … is')."
+    },
+    {
+      "id": "gendered_pronouns",
+      "label": "he/she distinction",
+      "weight": 3,
+      "cue": "\\b(he|she|him|her|his|hers)\\b",
+      "example": "She is my sister.",
+      "why": "Bengali সে/ও is genderless, so he and she get mixed up."
+    },
+    {
+      "id": "prepositions",
+      "label": "prepositions before the noun",
+      "weight": 3,
+      "cue": "\\b(in|on|at|to|from|with) the\\b",
+      "example": "in the bag",
+      "why": "Bengali uses case endings and postpositions (ব্যাগে), not words before the noun."
+    },
+    {
+      "id": "negative_question_answers",
+      "label": "yes/no after negative questions",
+      "weight": 3,
+      "cue": "\\b(don't|doesn't|isn't|aren't|didn't) you\\b",
+      "example": "Don't you like it? — No, I don't.",
+      "why": "Bengali হ্যাঁ/না confirms or denies the statement, so the learner answers the opposite way."
+    },
+    {
+      "id": "third_person_s",
+      "label": "-s on he/she verbs",
+      "weight": 2,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She speaks English.",
+      "why": "English marks person only in this one place, so the -s is easy to miss or overuse."
+    },
+    {
+      "id": "variable_tags",
+      "label": "isn't it / don't you tags",
+      "weight": 2,
+      "cue": "\\b(isn't|aren't|don't|doesn't|didn't|wasn't) (it|you|he|she|they)\\?",
+      "example": "It's hot, isn't it?",
+      "why": "Bengali uses the invariant না?, while English tags change with the verb."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "initial_s_clusters",
+      "label": "s + consonant at word start",
+      "weight": 4,
+      "cue": "\\bs[ptkmnlw]",
+      "example": "school, station",
+      "why": "Bengali inserts a vowel before or inside the cluster, giving ইস্কুল or সেটেশন."
+    },
+    {
+      "id": "final_clusters",
+      "label": "word-final consonant clusters",
+      "weight": 3,
+      "cue": "(st|sk|ct|nd|ld|nt|ks|ts|sts|xt)\\b",
+      "example": "next, asked, texts",
+      "why": "Bengali syllables rarely end in clusters, so consonants get dropped or a vowel is added."
+    },
+    {
+      "id": "v_w_merger",
+      "label": "v vs w",
+      "weight": 3,
+      "cue": "[vw]",
+      "example": "very well",
+      "why": "Bengali ভ is an aspirated bh, and native Bengali has no separate /v/ and /w/, so 'very' and 'wary' merge."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th sounds",
+      "weight": 3,
+      "cue": "th",
+      "example": "thank you, this",
+      "why": "These become dental ত/থ/দ, which is mostly intelligible but marked."
+    },
+    {
+      "id": "z_sound",
+      "label": "z sound",
+      "weight": 3,
+      "cue": "z|\\b(is|was|has|his|does)\\b",
+      "example": "zero, it is",
+      "why": "Bengali lacks /z/, so it is replaced by জ (j) or s."
+    },
+    {
+      "id": "f_vs_ph",
+      "label": "f as aspirated p",
+      "weight": 2,
+      "cue": "f|ph",
+      "example": "coffee, phone",
+      "why": "Bengali ফ is often pronounced as aspirated ph rather than f."
+    },
+    {
+      "id": "vowel_contrasts",
+      "label": "short/long and æ/e vowels",
+      "weight": 2,
+      "cue": "ee|ea|\\b(bad|bed|man|men|sit|ship|cat)\\b",
+      "example": "ship / sheep, man / men",
+      "why": "Bengali has no length contrast and merges æ with এ."
+    },
+    {
+      "id": "word_stress",
+      "label": "variable word stress",
+      "weight": 2,
+      "cue": "\\w+(tion|ic|ity|ology|ical)\\b",
+      "example": "photography, economic",
+      "why": "Bengali stresses the first syllable, but English stress moves around."
+    },
+    {
+      "id": "vowel_reduction",
+      "label": "schwa and weak forms",
+      "weight": 2,
+      "cue": "\\b(to|a|of|and|can|for)\\b",
+      "example": "a cup of tea",
+      "why": "Bengali gives every vowel full value, so the English rhythm sounds staccato."
+    },
+    {
+      "id": "s_sh",
+      "label": "s vs sh",
+      "weight": 2,
+      "cue": "s",
+      "example": "see / she",
+      "why": "Bengali শ/স/ষ mostly merge to sh, so 'sea' may come out as 'she'."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "n't\\b|\\b(not|no|never)\\b",
+      "note": "Bengali puts না after the verb; English needs do-support (don't/doesn't/didn't) before it."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|am|can|was|were|have|has)\\b",
+      "note": "Bengali keeps statement order and uses intonation or কি; English requires inversion or do."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "\\b(am|is|are)\\b|'(m|s|re)\\b",
+      "note": "Bengali has a zero copula in the present, so am/is/are are routinely dropped."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b\\w+ed\\b|\\b(was|were|went|did|had|saw|said|came|got)\\b",
+      "note": "Bengali past tense is a regular suffix; English has irregular forms and -ed clusters."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|was|were)\\b|\\bthere's\\b",
+      "note": "A single আছে covers both 'there is' and 'have', which English splits."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(in|on|at|under|near|next to)\\b",
+      "note": "Bengali uses the -এ/-তে case ending or a postposition; English needs a preposition chosen before the noun."
+    }
+  },
+  "version": "faeb14c6092d",
+  "generated": {
+    "stage_key": "653dbf96ced177c3e87aa13fcd71deaffeacb9cbe11510195f63361dc46daec4",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

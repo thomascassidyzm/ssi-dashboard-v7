@@ -1,0 +1,550 @@
+{
+  "course_code": "fra_for_eng",
+  "target_lang": "fra",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Je ne sais pas.",
+        "Je sais pas.",
+        "Aucune idée.",
+        "Je ne suis pas sûr."
+      ],
+      "example_known": "I don't know, no idea.",
+      "example_target": "Je sais pas, aucune idée.",
+      "why": "\"Je sais pas\" is one memorised chunk, used constantly in speech and easy to say."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Pardon ?",
+        "Je ne comprends pas.",
+        "Je n'ai pas compris.",
+        "Hein ?"
+      ],
+      "example_known": "Sorry? I didn't catch that.",
+      "example_target": "Pardon ? Je n'ai pas compris.",
+      "why": "\"Pardon ?\" exists in English too and is the natural polite way to ask for repair."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Vous pouvez répéter ?",
+        "Tu peux répéter ?",
+        "Encore une fois ?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Vous pouvez répéter, s'il vous plaît ?",
+      "why": "\"Répéter\" looks like \"repeat\", and the pattern \"vous pouvez + verb\" can be reused for many requests."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Plus lentement, s'il vous plaît.",
+        "Vous pouvez parler plus lentement ?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Plus lentement, s'il vous plaît.",
+      "why": "A short fixed chunk that works whatever the full sentence would have been."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "J'apprends le français.",
+        "Je parle un peu français.",
+        "Mon français n'est pas très bon."
+      ],
+      "example_known": "I'm still learning, I speak just a little.",
+      "example_target": "J'apprends encore, je parle un peu français.",
+      "why": "French has no -ing progressive, so the simple present \"j'apprends\" does the job of \"I'm learning\"."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Comment on dit… ?",
+        "Comment dit-on… ?",
+        "Comment ça s'appelle ?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Comment on dit « fork » ?",
+      "why": "French uses \"on\" where English uses a generic \"you\", and the learner can drop the English word straight into the frame."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "tu vois ?",
+        "vous voyez ?",
+        "c'est clair ?",
+        "c'est ça ?"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "Tu vois ce que je veux dire ?",
+      "why": "French uses \"you see?\" where English says \"you know?\"; it is a fixed tag."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "euh",
+        "ben",
+        "bon",
+        "alors",
+        "enfin",
+        "du coup"
+      ],
+      "example_known": "Um, well, so…",
+      "example_target": "Euh, ben, alors…",
+      "why": "Saying English \"um\" sounds foreign, while \"euh\" is a held vowel that is easy to adopt."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Ça veut dire quoi ?",
+        "Qu'est-ce que ça veut dire ?",
+        "C'est quoi ?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Ça veut dire quoi ?",
+      "why": "French says \"that wants to say what?\", a fixed chunk with the question word at the end."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Je voudrais…",
+        "Je peux avoir… ?",
+        "Un/une…, s'il vous plaît."
+      ],
+      "example_known": "I'd like a coffee.",
+      "example_target": "Je voudrais un café.",
+      "why": "\"Je voudrais\" is the standard polite request; \"je veux\" sounds blunt."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Où est… ?",
+        "C'est où, … ?",
+        "Il y a un/une… près d'ici ?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Où est la gare ?",
+      "why": "\"Où est\" maps directly onto \"where is\", and \"il y a\" covers \"is there\"."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "C'est combien ?",
+        "Combien ?",
+        "Ça coûte combien ?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "C'est combien ?",
+      "why": "Spoken French puts the question word at the end, so \"it's how much?\" needs no inversion."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Je peux… ?",
+        "Est-ce que je peux… ?",
+        "Ça vous dérange si… ?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Je peux m'asseoir ici ?",
+      "why": "A statement with rising intonation works as a question, so the learner just adds an infinitive."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Qu'est-ce qui se passe ?",
+        "Il se passe quoi ?",
+        "Ça va ?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Qu'est-ce qui se passe ?",
+      "why": "French uses a reflexive \"it happens itself\", which is best learnt as a single chunk."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "s'il vous plaît",
+        "s'il te plaît",
+        "merci",
+        "merci beaucoup",
+        "de rien",
+        "pas de souci"
+      ],
+      "example_known": "Thanks a lot! — No worries.",
+      "example_target": "Merci beaucoup ! — Pas de souci.",
+      "why": "These are fixed chunks; the vous/tu choice in \"s'il vous plaît\" is the only thing to watch."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "J'ai besoin de…",
+        "Il faut que je…",
+        "Je dois…"
+      ],
+      "example_known": "I need a ticket, I have to go.",
+      "example_target": "J'ai besoin d'un billet, je dois partir.",
+      "why": "French says \"I have need of\" for things, and \"je dois\" plus an infinitive for obligations."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "À quelle heure… ?",
+        "Quand… ?",
+        "Combien de temps… ?",
+        "Il est quelle heure ?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "Ça ouvre à quelle heure ?",
+      "why": "Putting the question phrase at the end avoids inversion, and \"how long\" becomes \"how much time\"."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "oui",
+        "ouais",
+        "exactement",
+        "tout à fait",
+        "bien sûr",
+        "pareil"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ouais, exactement.",
+      "why": "\"Exactement\" looks like the English word, and \"tout à fait\" is the idiomatic \"totally\"."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "mm",
+        "ouais",
+        "d'accord",
+        "ah bon ?",
+        "je vois",
+        "c'est vrai ?"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "Ah bon ? Je vois.",
+      "why": "\"Ah bon ?\" is the everyday \"oh really?\" and does not translate word for word."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "oh là là",
+        "oh non",
+        "super",
+        "génial",
+        "cool",
+        "c'est vrai ?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Oh là là, c'est génial !",
+      "why": "These are fixed interjections; \"génial\" and \"super\" cover \"great\" and \"cool\"."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, non ?",
+        "…, hein ?",
+        "…, n'est-ce pas ?"
+      ],
+      "example_known": "It's expensive, isn't it?",
+      "example_target": "C'est cher, non ?",
+      "why": "A single invariable tag replaces English's many changing tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Je pense que…",
+        "Je crois que…",
+        "À mon avis,…"
+      ],
+      "example_known": "I think it's too late.",
+      "example_target": "Je pense que c'est trop tard.",
+      "why": "\"Que\" (that) is required in French and cannot be dropped as \"that\" can in English."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "moi aussi",
+        "moi non plus",
+        "pareil"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Moi aussi. / Moi non plus.",
+      "why": "Uses the stressed pronoun \"moi\" with no auxiliary to match, unlike \"so do I\"."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "un peu",
+        "peut-être",
+        "plutôt",
+        "genre",
+        "juste"
+      ],
+      "example_known": "It's a bit expensive, maybe.",
+      "example_target": "C'est un peu cher, peut-être.",
+      "why": "\"Un peu\" and \"peut-être\" are short and can be placed almost anywhere."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Et toi ?",
+        "Et vous ?",
+        "Tu en penses quoi ?"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "Et toi ? Tu en penses quoi ?",
+      "why": "Uses the stressed pronoun, and tu or vous must match the relationship with the listener."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "pas vraiment",
+        "je sais pas…",
+        "bof",
+        "oui, mais…",
+        "peut-être, mais…"
+      ],
+      "example_known": "Not really… yeah, but…",
+      "example_target": "Pas vraiment… oui, mais…",
+      "why": "\"Pas\" alone negates in speech, and \"bof\" is the shrugging non-committal answer."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "alors",
+        "bon",
+        "en fait",
+        "au fait",
+        "d'ailleurs",
+        "enfin",
+        "bref"
+      ],
+      "example_known": "Actually… anyway, by the way…",
+      "example_target": "En fait… bref, au fait…",
+      "why": "\"Actuellement\" is a false friend meaning \"currently\", so \"actually\" must be \"en fait\"."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "ne_pas_split",
+      "label": "Two-part negation, ne often dropped",
+      "weight": 4,
+      "cue": "\\bne\\b|\\bn'|\\bpas\\b",
+      "example": "Je (ne) sais pas.",
+      "why": "The negative wraps around the verb, and in speech the \"ne\" often disappears, leaving only \"pas\"."
+    },
+    {
+      "id": "object_pronoun_preverbal",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "\\b(je|tu|il|elle|on|nous|vous|ils)\\s+(le|la|les|l'|lui|leur|me|te|y|en)",
+      "example": "Je le vois.",
+      "why": "English puts the object after the verb (\"I see it\"), so learners misparse and misproduce this order."
+    },
+    {
+      "id": "gender_articles",
+      "label": "Grammatical gender on every noun",
+      "weight": 3,
+      "cue": "\\b(le|la|un|une)\\b",
+      "example": "la table, le livre",
+      "why": "English has no noun gender, so the article must be memorised with each word."
+    },
+    {
+      "id": "partitive",
+      "label": "Partitive du/de la/des",
+      "weight": 3,
+      "cue": "\\b(du|de la|des)\\b",
+      "example": "Je veux du pain.",
+      "why": "English uses no article or \"some\" here, but French requires an article."
+    },
+    {
+      "id": "il_y_a_ago",
+      "label": "il y a = 'there is' and 'ago'",
+      "weight": 2,
+      "cue": "il y a",
+      "example": "Il y a deux jours.",
+      "why": "The same chunk means \"two days ago\" in a time context."
+    },
+    {
+      "id": "avoir_states",
+      "label": "avoir for age, hunger and similar states",
+      "weight": 3,
+      "cue": "\\b(ai|as|a|avons|avez|ont)\\s+(faim|soif|froid|chaud|peur|raison|tort|\\d+\\s+ans)",
+      "example": "J'ai faim. J'ai vingt ans.",
+      "why": "English says \"I am hungry/20\", so learners produce *je suis faim."
+    },
+    {
+      "id": "depuis_present",
+      "label": "depuis + present tense",
+      "weight": 3,
+      "cue": "depuis",
+      "example": "J'habite ici depuis deux ans.",
+      "why": "English uses \"have been -ing\", so learners reach for a past tense."
+    },
+    {
+      "id": "on_we",
+      "label": "on = 'we'",
+      "weight": 2,
+      "cue": "\\bon\\b",
+      "example": "On y va ?",
+      "why": "\"On\" looks like \"one\" but in speech mostly means \"we\", with a singular verb."
+    },
+    {
+      "id": "tu_vous",
+      "label": "tu vs vous",
+      "weight": 2,
+      "cue": "\\b(tu|vous|toi)\\b",
+      "example": "Tu viens ? / Vous venez ?",
+      "why": "English \"you\" has no formality distinction, so learners mix the two forms."
+    },
+    {
+      "id": "false_friends",
+      "label": "Faux amis",
+      "weight": 2,
+      "cue": "actuellement|librairie|assister|sensible|éventuellement|déception",
+      "example": "Actuellement, je travaille.",
+      "why": "Familiar-looking words mean something else (\"currently\", not \"actually\")."
+    },
+    {
+      "id": "word_boundaries",
+      "label": "Elision and liaison blur word boundaries",
+      "weight": 3,
+      "cue": "\\b[ldjnmtsc]'|qu'",
+      "example": "L'ami, j'aime, les_amis",
+      "why": "Words fuse in speech, so English listeners cannot find where one word ends and the next begins."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "front_rounded_u",
+      "label": "u /y/ vs ou /u/",
+      "weight": 5,
+      "cue": "(^|[^oaeq])u",
+      "example": "tu / tout",
+      "why": "English has no rounded front vowel, so \"tu\" collapses into \"too\" and minimal pairs merge."
+    },
+    {
+      "id": "nasal_vowels",
+      "label": "Nasal vowels",
+      "weight": 4,
+      "cue": "(an|en|in|on|un|am|em|im|om|ain|ein)(?![aeiouyéèn])",
+      "example": "vin, vent, vont",
+      "why": "English speakers pronounce the n or ng instead of nasalising the vowel, which loses contrasts."
+    },
+    {
+      "id": "uvular_r",
+      "label": "Uvular r",
+      "weight": 3,
+      "cue": "r",
+      "example": "rouge, Paris",
+      "why": "English /r/ is made differently, and the French one sits at the back of the throat."
+    },
+    {
+      "id": "silent_finals",
+      "label": "Silent final consonants",
+      "weight": 3,
+      "cue": "[stdxzp]\\b",
+      "example": "petit, vous, prix",
+      "why": "Learners pronounce spelled final letters as English does."
+    },
+    {
+      "id": "liaison",
+      "label": "Liaison",
+      "weight": 3,
+      "cue": "\\b(les|des|vous|nous|ils|elles|un|mes|ses|est|deux|trois)\\s+[aeiouyhéè]",
+      "example": "vous_avez, les_enfants",
+      "why": "Normally silent consonants are pronounced before a vowel, which is unpredictable for English speakers."
+    },
+    {
+      "id": "eu_vowels",
+      "label": "eu / œu vowels",
+      "weight": 3,
+      "cue": "eu|œu|œ",
+      "example": "deux, sœur",
+      "why": "These are rounded front vowels with no English equivalent."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure, non-gliding é/o",
+      "weight": 2,
+      "cue": "é|ai\\b|ez\\b|er\\b|eau|au",
+      "example": "café, beau",
+      "why": "English glides these vowels (\"cafay\", \"boh-w\"), which sounds foreign."
+    },
+    {
+      "id": "final_stress",
+      "label": "Even rhythm with phrase-final stress",
+      "weight": 3,
+      "cue": "[a-zéèêàç]{7,}",
+      "example": "impossible, université",
+      "why": "English stresses inside the word and reduces other vowels, while French keeps all syllables even."
+    },
+    {
+      "id": "silent_h",
+      "label": "Silent h",
+      "weight": 2,
+      "cue": "\\bh",
+      "example": "hôtel, homme",
+      "why": "Learners pronounce an English /h/."
+    },
+    {
+      "id": "gn_palatal",
+      "label": "gn",
+      "weight": 2,
+      "cue": "gn",
+      "example": "montagne",
+      "why": "This palatal nasal is not an English sound."
+    },
+    {
+      "id": "ill_glide",
+      "label": "ill / ail = /j/",
+      "weight": 2,
+      "cue": "ill|ail\\b|eil\\b",
+      "example": "fille, travail",
+      "why": "The spelling suggests an /l/, but it is pronounced as a y-glide."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\bne\\b|\\bn'|\\bpas\\b|jamais|rien|personne",
+      "note": "The negation wraps around the verb, with pronouns inside and ne dropped in speech, unlike the single English \"not\"."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "est-ce que|\\?",
+      "note": "Rising intonation on a statement is enough, so no do-support or inversion is needed."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(suis|est|sont|sommes|c'est)\\b|êtes|(^|\\s)es(\\s|$)",
+      "note": "It is a single verb like English, but irregular, and avoir replaces it for age and hunger."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(ai|as|a|avons|avez|ont|suis|est|sont|sommes)\\s+[a-zéèêç]+(é|ée|és|i|is|it|u|ue)\\b",
+      "note": "The passé composé needs a choice between avoir and être, irregular participles and agreement, plus the imparfait contrast."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "il y a|il n'y a|y a-t-il",
+      "note": "\"Il y a\" is a single invariable chunk for \"there is/are\", which is easy."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "(^|\\s)(à|au|aux|en|dans|chez|sur|sous)(\\s|$)",
+      "note": "The choice among à, au and en for places depends on gender and city vs country, and \"chez\" has no English equivalent."
+    }
+  },
+  "version": "8182b8c550e5",
+  "generated": {
+    "stage_key": "392fdc370420b1813a8435b81bbe08bb5d545ce385acb332d2f2548c3475bf2f",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

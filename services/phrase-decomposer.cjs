@@ -92,7 +92,7 @@ function isBoundaryAt(text, pos) {
 // Returns the matched lego or null.
 function findLongestMatch(residue, vocabulary, charLevel) {
   for (const lego of vocabulary) {
-    const t = lego.target_text
+    const t = lego.match_text || lego.target_text
     if (!t) continue
     // Case-insensitive, FIXED-LENGTH prefix compare. We fold case for the
     // match test only; the caller slices the ORIGINAL surface by t.length, so
@@ -123,7 +123,7 @@ function slotOrder(id) {
   return m ? [Number(m[1]), Number(m[2])] : [Infinity, Infinity]
 }
 function byLengthThenEarliestTaught(a, b) {
-  const byLength = b.target_text.length - a.target_text.length
+  const byLength = (b.match_text || b.target_text).length - (a.match_text || a.target_text).length
   if (byLength) return byLength
   const [sa, la] = slotOrder(a.lego_id), [sb, lb] = slotOrder(b.lego_id)
   if (sa !== sb) return sa - sb
@@ -172,10 +172,23 @@ function decomposeText(targetText, vocabulary) {
   // match at each position. A short LEGO would never win against a longer
   // one that starts at the same position — that's the whole point of the
   // "longest-match-wins" greedy decomposition.
-  const sorted = vocabulary
-    .filter(l => l && typeof l.target_text === 'string' && l.target_text.length > 0)
-    .slice()
-    .sort(byLengthThenEarliestTaught)
+  //
+  // TRAILING PUNCTUATION IS NOT PART OF THE WORDS (cs #316, Welsh v2 tile links). A LEGO is
+  // sometimes stored with its sentence punctuation ("fyddet ti'n licio?", "ga i ofyn?"), which can
+  // never match mid-sentence ("fyddet ti'n licio defnyddio dy gar?"), so the tile fell apart into
+  // unlinked words. Each such LEGO is also offered WITHOUT its trailing ? ! . , (match_text): the
+  // full form still wins wherever it fits (longer key first), the bare form catches the mid-sentence
+  // case, and identical bare Welsh falls to the earliest-taught LEGO like any other tie. The tile
+  // carries the phrase's own surface, so the phrase's punctuation is untouched.
+  // (findParentMatch already trims the same way for the phrase's own LEGO.)
+  const sorted = []
+  for (const l of vocabulary) {
+    if (!l || typeof l.target_text !== 'string' || l.target_text.length === 0) continue
+    sorted.push(l)
+    const bare = l.target_text.replace(/[?!.,]+\s*$/u, '')
+    if (bare && bare !== l.target_text && bare.trim()) sorted.push({ ...l, match_text: bare })
+  }
+  sorted.sort(byLengthThenEarliestTaught)
 
   const charLevel = isCharLevelScript(targetText)
   const blocks = []
@@ -209,14 +222,15 @@ function decomposeText(targetText, vocabulary) {
       // Carry the ORIGINAL surface (case-preserving) — NOT lego.target_text —
       // so case-insensitive matching can't corrupt reassembly, and the tile
       // shows the phrase's actual casing.
-      const surface = matchStart.slice(0, lego.target_text.length)
+      const len = (lego.match_text || lego.target_text).length
+      const surface = matchStart.slice(0, len)
       blocks.push({
         legoId: lego.lego_id,
         target: leadingWs + surface,
         known: lego.known_text || '',
         isGhost: false
       })
-      residue = matchStart.slice(lego.target_text.length)
+      residue = matchStart.slice(len)
       continue
     }
 

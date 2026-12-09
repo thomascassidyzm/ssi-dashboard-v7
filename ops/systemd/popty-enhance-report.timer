@@ -1,0 +1,11 @@
+[Unit]
+Description=Popty enhancement morning counts at 07:00 London
+
+[Timer]
+OnCalendar=*-*-* 07:00:00 Europe/London
+Persistent=false
+AccuracySec=1min
+Unit=popty-enhance-report.service
+
+[Install]
+WantedBy=timers.target

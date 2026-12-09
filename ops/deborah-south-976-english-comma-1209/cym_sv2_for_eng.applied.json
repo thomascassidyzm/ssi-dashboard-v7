@@ -1,0 +1,1128 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "02dec450-f067-4f2f-8a8b-c232b8f56f0a",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "cym_sv2_for_eng",
+     "lego_id": "S1444L01"
+    },
+    "before": {
+     "id": "83a46e39-0e14-453a-91d7-33ccc38db4bd",
+     "seed_number": 1444,
+     "lego_index": 1,
+     "lego_id": "S1444L01",
+     "known_text": "yes they thought",
+     "known_audio_id": null,
+     "target1_audio_id": "72ec0016-bd61-4080-b2e0-ad614ac61750",
+     "target2_audio_id": "0e8dbf2a-08f9-49ac-b38f-4a5bf997d56a",
+     "target_text": "oedden, o’n nhw’n meddwl",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "83a46e39-0e14-453a-91d7-33ccc38db4bd",
+     "seed_number": 1444,
+     "lego_index": 1,
+     "lego_id": "S1444L01",
+     "known_text": "yes, they thought",
+     "known_audio_id": null,
+     "target1_audio_id": "72ec0016-bd61-4080-b2e0-ad614ac61750",
+     "target2_audio_id": "0e8dbf2a-08f9-49ac-b38f-4a5bf997d56a",
+     "target_text": "oedden, o’n nhw’n meddwl",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.gloss",
+    "key": {
+     "lego_ids": [
+      "S1444L01"
+     ]
+    },
+    "considered": 13,
+    "rewritten": [
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01U02",
+      "before": [
+       {
+        "known": "after you left",
+        "legoId": "S1362L03",
+        "target": "ar ôl i ti adael",
+        "isGhost": false
+       },
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "it would be better",
+        "legoId": "S1401L01",
+        "target": " byddai’n well",
+        "isGhost": false
+       },
+       {
+        "known": "to go straight home",
+        "legoId": "S1401L02",
+        "target": " mynd yn syth gytre",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "after you left",
+        "legoId": "S1362L03",
+        "target": "ar ôl i ti adael",
+        "isGhost": false
+       },
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "it would be better",
+        "legoId": "S1401L01",
+        "target": " byddai’n well",
+        "isGhost": false
+       },
+       {
+        "known": "to go straight home",
+        "legoId": "S1401L02",
+        "target": " mynd yn syth gytre",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01B03",
+      "before": [
+       {
+        "known": "unfortunately",
+        "legoId": "S1086L02",
+        "target": "yn anffodus",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " byddai’n",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " braf",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "known": "unfortunately",
+        "legoId": "S1086L02",
+        "target": "yn anffodus",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " byddai’n",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " braf",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01U06",
+      "before": [
+       {
+        "known": "unfortunately",
+        "legoId": "S1086L02",
+        "target": "yn anffodus",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "that she could",
+        "legoId": "S1312L02",
+        "target": " y byddai hi’n gallu",
+        "isGhost": false
+       },
+       {
+        "known": "reach the top",
+        "legoId": "S1358L03",
+        "target": " cyrraedd y copa",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "unfortunately",
+        "legoId": "S1086L02",
+        "target": "yn anffodus",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "that she could",
+        "legoId": "S1312L02",
+        "target": " y byddai hi’n gallu",
+        "isGhost": false
+       },
+       {
+        "known": "reach the top",
+        "legoId": "S1358L03",
+        "target": " cyrraedd y copa",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L02U05",
+      "before": [
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "it could be done",
+        "legoId": "S1444L02",
+        "target": " y gallai fe gael ei wneud",
+        "isGhost": false
+       },
+       {
+        "known": "the same way",
+        "legoId": "S1443L03",
+        "target": " yn yr un ffordd",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "it could be done",
+        "legoId": "S1444L02",
+        "target": " y gallai fe gael ei wneud",
+        "isGhost": false
+       },
+       {
+        "known": "the same way",
+        "legoId": "S1443L03",
+        "target": " yn yr un ffordd",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L03U01",
+      "before": [
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "it could be done",
+        "legoId": "S1444L02",
+        "target": " y gallai fe gael ei wneud",
+        "isGhost": false
+       },
+       {
+        "known": "more efficiently",
+        "legoId": "S1444L03",
+        "target": " yn fwy effeithlon",
+        "isGhost": false
+       },
+       {
+        "known": "this time",
+        "legoId": "S1318L03",
+        "target": " y tro ’ma",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "it could be done",
+        "legoId": "S1444L02",
+        "target": " y gallai fe gael ei wneud",
+        "isGhost": false
+       },
+       {
+        "known": "more efficiently",
+        "legoId": "S1444L03",
+        "target": " yn fwy effeithlon",
+        "isGhost": false
+       },
+       {
+        "known": "this time",
+        "legoId": "S1318L03",
+        "target": " y tro ’ma",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01B01",
+      "before": [
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "she was right",
+        "legoId": "S1387L02",
+        "target": " bod hi’n gywir",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "she was right",
+        "legoId": "S1387L02",
+        "target": " bod hi’n gywir",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01U04",
+      "before": [
+       {
+        "known": "a week ago",
+        "legoId": "S0039L02",
+        "target": "wythnos yn ôl",
+        "isGhost": false
+       },
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "that wouldn’t be a problem",
+        "legoId": "S1415L01",
+        "target": " fyddai hynny ddim yn broblem",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "a week ago",
+        "legoId": "S0039L02",
+        "target": "wythnos yn ôl",
+        "isGhost": false
+       },
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "that wouldn’t be a problem",
+        "legoId": "S1415L01",
+        "target": " fyddai hynny ddim yn broblem",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01B04",
+      "before": [
+       {
+        "known": "if you ask me",
+        "legoId": "S1415L02",
+        "target": "os ti’n gofyn i fi",
+        "isGhost": false
+       },
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "that would be perfect",
+        "legoId": "S1429L01",
+        "target": " byddai hynny’n berffaith",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "if you ask me",
+        "legoId": "S1415L02",
+        "target": "os ti’n gofyn i fi",
+        "isGhost": false
+       },
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "that would be perfect",
+        "legoId": "S1429L01",
+        "target": " byddai hynny’n berffaith",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01U05",
+      "before": [
+       {
+        "known": "she was too busy",
+        "legoId": "S1246L03",
+        "target": "oedd hi’n rhy brysur",
+        "isGhost": false
+       },
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "she ought to",
+        "legoId": "S1328L02",
+        "target": " y dylai hi",
+        "isGhost": false
+       },
+       {
+        "known": "to write",
+        "legoId": "S1052L02",
+        "target": " sgrifennu",
+        "isGhost": false
+       },
+       {
+        "known": "about that man",
+        "legoId": "S1310L04",
+        "target": " am y dyn ’na",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "she was too busy",
+        "legoId": "S1246L03",
+        "target": "oedd hi’n rhy brysur",
+        "isGhost": false
+       },
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "she ought to",
+        "legoId": "S1328L02",
+        "target": " y dylai hi",
+        "isGhost": false
+       },
+       {
+        "known": "to write",
+        "legoId": "S1052L02",
+        "target": " sgrifennu",
+        "isGhost": false
+       },
+       {
+        "known": "about that man",
+        "legoId": "S1310L04",
+        "target": " am y dyn ’na",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1599L01U02",
+      "before": [
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "I’d have been happy",
+        "legoId": "S1599L01",
+        "target": " bydden i wedi bod yn hapus",
+        "isGhost": false
+       },
+       {
+        "known": "in this part of the world",
+        "legoId": "S1583L02",
+        "target": " yn y rhan yma o’r byd",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "I’d have been happy",
+        "legoId": "S1599L01",
+        "target": " bydden i wedi bod yn hapus",
+        "isGhost": false
+       },
+       {
+        "known": "in this part of the world",
+        "legoId": "S1583L02",
+        "target": " yn y rhan yma o’r byd",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01B02",
+      "before": [
+       {
+        "known": "they’re unhappy",
+        "legoId": "S1426L04",
+        "target": "maen nhw’n anhapus",
+        "isGhost": false
+       },
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "they’re unhappy",
+        "legoId": "S1426L04",
+        "target": "maen nhw’n anhapus",
+        "isGhost": false
+       },
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": " oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01U01",
+      "before": [
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "that he wasn’t able to",
+        "legoId": "S1315L02",
+        "target": " nag oedd e’n gallu",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " fforddio’r",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " car",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "that he wasn’t able to",
+        "legoId": "S1315L02",
+        "target": " nag oedd e’n gallu",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " fforddio’r",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " car",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_sv2_for_eng:S1444L01U03",
+      "before": [
+       {
+        "known": "yes they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "they could",
+        "legoId": "S1432L01",
+        "target": " gallen nhw",
+        "isGhost": false
+       },
+       {
+        "known": "if they wanted",
+        "legoId": "S1435L02",
+        "target": " ’sen nhw’n moyn",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "known": "yes, they thought",
+        "legoId": "S1444L01",
+        "target": "oedden, o’n nhw’n meddwl",
+        "isGhost": false
+       },
+       {
+        "known": "they could",
+        "legoId": "S1432L01",
+        "target": " gallen nhw",
+        "isGhost": false
+       },
+       {
+        "known": "if they wanted",
+        "legoId": "S1435L02",
+        "target": " ’sen nhw’n moyn",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": "oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "they could",
+       "legoId": "S1432L01",
+       "target": " gallen nhw",
+       "isGhost": false
+      },
+      {
+       "known": "if they wanted",
+       "legoId": "S1435L02",
+       "target": " ’sen nhw’n moyn",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": "oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "that he wasn’t able to",
+       "legoId": "S1315L02",
+       "target": " nag oedd e’n gallu",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " fforddio’r",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " car",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they’re unhappy",
+       "legoId": "S1426L04",
+       "target": "maen nhw’n anhapus",
+       "isGhost": false
+      },
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": " oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1599L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": "oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "I’d have been happy",
+       "legoId": "S1599L01",
+       "target": " bydden i wedi bod yn hapus",
+       "isGhost": false
+      },
+      {
+       "known": "in this part of the world",
+       "legoId": "S1583L02",
+       "target": " yn y rhan yma o’r byd",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "she was too busy",
+       "legoId": "S1246L03",
+       "target": "oedd hi’n rhy brysur",
+       "isGhost": false
+      },
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": " oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "she ought to",
+       "legoId": "S1328L02",
+       "target": " y dylai hi",
+       "isGhost": false
+      },
+      {
+       "known": "to write",
+       "legoId": "S1052L02",
+       "target": " sgrifennu",
+       "isGhost": false
+      },
+      {
+       "known": "about that man",
+       "legoId": "S1310L04",
+       "target": " am y dyn ’na",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01B04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "if you ask me",
+       "legoId": "S1415L02",
+       "target": "os ti’n gofyn i fi",
+       "isGhost": false
+      },
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": " oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "that would be perfect",
+       "legoId": "S1429L01",
+       "target": " byddai hynny’n berffaith",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "a week ago",
+       "legoId": "S0039L02",
+       "target": "wythnos yn ôl",
+       "isGhost": false
+      },
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": " oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "that wouldn’t be a problem",
+       "legoId": "S1415L01",
+       "target": " fyddai hynny ddim yn broblem",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": "oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "she was right",
+       "legoId": "S1387L02",
+       "target": " bod hi’n gywir",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L03U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": "oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "it could be done",
+       "legoId": "S1444L02",
+       "target": " y gallai fe gael ei wneud",
+       "isGhost": false
+      },
+      {
+       "known": "more efficiently",
+       "legoId": "S1444L03",
+       "target": " yn fwy effeithlon",
+       "isGhost": false
+      },
+      {
+       "known": "this time",
+       "legoId": "S1318L03",
+       "target": " y tro ’ma",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L02U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": "oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "it could be done",
+       "legoId": "S1444L02",
+       "target": " y gallai fe gael ei wneud",
+       "isGhost": false
+      },
+      {
+       "known": "the same way",
+       "legoId": "S1443L03",
+       "target": " yn yr un ffordd",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "unfortunately",
+       "legoId": "S1086L02",
+       "target": "yn anffodus",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": " oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "that she could",
+       "legoId": "S1312L02",
+       "target": " y byddai hi’n gallu",
+       "isGhost": false
+      },
+      {
+       "known": "reach the top",
+       "legoId": "S1358L03",
+       "target": " cyrraedd y copa",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "unfortunately",
+       "legoId": "S1086L02",
+       "target": "yn anffodus",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": " oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " byddai’n",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " braf",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1444L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "after you left",
+       "legoId": "S1362L03",
+       "target": "ar ôl i ti adael",
+       "isGhost": false
+      },
+      {
+       "known": "yes they thought",
+       "legoId": "S1444L01",
+       "target": " oedden, o’n nhw’n meddwl",
+       "isGhost": false
+      },
+      {
+       "known": "it would be better",
+       "legoId": "S1401L01",
+       "target": " byddai’n well",
+       "isGhost": false
+      },
+      {
+       "known": "to go straight home",
+       "legoId": "S1401L02",
+       "target": " mynd yn syth gytre",
+       "isGhost": false
+      }
+     ]
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "83a46e39-0e14-453a-91d7-33ccc38db4bd",
+    "set": {
+     "known_text": "yes they thought"
+    }
+   }
+  ],
+  "undo_file": "2026-12-09T08-21-59-506Z-02dec450-f067-4f2f-8a8b-c232b8f56f0a.json"
+ }
+}

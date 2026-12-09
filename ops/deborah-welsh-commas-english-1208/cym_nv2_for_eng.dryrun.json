@@ -1,0 +1,6178 @@
+{
+ "linksLost": [],
+ "skipped": [],
+ "holds": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "d541043a-6783-4d99-9b16-4518aee59487"
+    },
+    "before": {
+     "id": "d541043a-6783-4d99-9b16-4518aee59487",
+     "course_code": "cym_nv2_for_eng",
+     "text": "thank you, yes that’s a big help",
+     "text_normalized": "thank you, yes that’s a big help",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/0C938473-74A3-4ED0-BCAA-6BBB3FAA0900.mp3",
+     "duration_ms": 3238,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T14:41:58.588Z",
+     "lego_id": null,
+     "text_stripped": "thank you yes that’s a big help",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.48,
+       0.864,
+       1.632,
+       2.144,
+       2.272,
+       2.656,
+       3.168
+      ],
+      "words": [
+       "thank",
+       "you,",
+       "yes",
+       "that’s",
+       "a",
+       "big",
+       "help"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.48,
+       1.056,
+       1.683,
+       2.213,
+       2.336,
+       2.656
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "d541043a-6783-4d99-9b16-4518aee59487",
+     "course_code": "cym_nv2_for_eng",
+     "text": "thank you, yes, that’s a big help",
+     "text_normalized": "thank you, yes, that’s a big help",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/0C938473-74A3-4ED0-BCAA-6BBB3FAA0900.mp3",
+     "duration_ms": 3238,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T14:41:58.588Z",
+     "lego_id": null,
+     "text_stripped": "thank you yes that’s a big help",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.48,
+       0.864,
+       1.632,
+       2.144,
+       2.272,
+       2.656,
+       3.168
+      ],
+      "words": [
+       "thank",
+       "you,",
+       "yes",
+       "that’s",
+       "a",
+       "big",
+       "help"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.48,
+       1.056,
+       1.683,
+       2.213,
+       2.336,
+       2.656
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "4bb5d049-bf48-45ae-92ee-d26f831536a6"
+    },
+    "before": {
+     "id": "4bb5d049-bf48-45ae-92ee-d26f831536a6",
+     "course_code": "cym_nv2_for_eng",
+     "text": "he said yes that’s very kind of you",
+     "text_normalized": "he said yes that’s very kind of you",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/4746BC0E-485E-412B-8AF7-E3061A643DC9.mp3",
+     "duration_ms": 2480,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T00:44:15.301Z",
+     "lego_id": null,
+     "text_stripped": "he said yes that’s very kind of you",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.352,
+       0.736,
+       1.184,
+       1.504,
+       1.76,
+       2.08,
+       2.144,
+       2.4
+      ],
+      "words": [
+       "he",
+       "said",
+       "yes",
+       "that’s",
+       "very",
+       "kind",
+       "of",
+       "you"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.8,
+       1.186,
+       1.568,
+       1.76,
+       2.144,
+       2.208
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "4bb5d049-bf48-45ae-92ee-d26f831536a6",
+     "course_code": "cym_nv2_for_eng",
+     "text": "he said yes, that’s very kind of you",
+     "text_normalized": "he said yes, that’s very kind of you",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/4746BC0E-485E-412B-8AF7-E3061A643DC9.mp3",
+     "duration_ms": 2480,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T00:44:15.301Z",
+     "lego_id": null,
+     "text_stripped": "he said yes that’s very kind of you",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.352,
+       0.736,
+       1.184,
+       1.504,
+       1.76,
+       2.08,
+       2.144,
+       2.4
+      ],
+      "words": [
+       "he",
+       "said",
+       "yes",
+       "that’s",
+       "very",
+       "kind",
+       "of",
+       "you"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.8,
+       1.186,
+       1.568,
+       1.76,
+       2.144,
+       2.208
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "db1562af-0d1d-41bd-a882-bf5a1234b9a1"
+    },
+    "before": {
+     "id": "db1562af-0d1d-41bd-a882-bf5a1234b9a1",
+     "course_code": "cym_nv2_for_eng",
+     "text": "of course, yes that’s a good thing",
+     "text_normalized": "of course, yes that’s a good thing",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/518815E9-C36E-4B75-A6B8-9E888BB0DAAB.mp3",
+     "duration_ms": 2824,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T14:42:04.371Z",
+     "lego_id": null,
+     "text_stripped": "of course yes that’s a good thing",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.352,
+       0.992,
+       1.632,
+       2.016,
+       2.08,
+       2.336,
+       2.72
+      ],
+      "words": [
+       "of",
+       "course,",
+       "yes",
+       "that’s",
+       "a",
+       "good",
+       "thing"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       1.057,
+       1.751,
+       2.016,
+       2.144,
+       2.336
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "db1562af-0d1d-41bd-a882-bf5a1234b9a1",
+     "course_code": "cym_nv2_for_eng",
+     "text": "of course, yes, that’s a good thing",
+     "text_normalized": "of course, yes, that’s a good thing",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/518815E9-C36E-4B75-A6B8-9E888BB0DAAB.mp3",
+     "duration_ms": 2824,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T14:42:04.371Z",
+     "lego_id": null,
+     "text_stripped": "of course yes that’s a good thing",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.352,
+       0.992,
+       1.632,
+       2.016,
+       2.08,
+       2.336,
+       2.72
+      ],
+      "words": [
+       "of",
+       "course,",
+       "yes",
+       "that’s",
+       "a",
+       "good",
+       "thing"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       1.057,
+       1.751,
+       2.016,
+       2.144,
+       2.336
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "eb702b5a-6655-4513-8a44-5af56c100728"
+    },
+    "before": {
+     "id": "eb702b5a-6655-4513-8a44-5af56c100728",
+     "course_code": "cym_nv2_for_eng",
+     "text": "that sounds like a great idea thank you",
+     "text_normalized": "that sounds like a great idea thank you",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/C7B6BBA3-8C02-4915-8E5E-2E3BA4BCA848.mp3",
+     "duration_ms": 2733,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:05:24.332Z",
+     "lego_id": null,
+     "text_stripped": "that sounds like a great idea thank you",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.288,
+       0.8,
+       1.12,
+       1.184,
+       1.568,
+       2.016,
+       2.336,
+       2.656
+      ],
+      "words": [
+       "that",
+       "sounds",
+       "like",
+       "a",
+       "great",
+       "idea",
+       "thank",
+       "you"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.288,
+       0.865,
+       1.184,
+       1.184,
+       1.632,
+       2.029,
+       2.4
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "eb702b5a-6655-4513-8a44-5af56c100728",
+     "course_code": "cym_nv2_for_eng",
+     "text": "that sounds like a great idea, thank you",
+     "text_normalized": "that sounds like a great idea, thank you",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/C7B6BBA3-8C02-4915-8E5E-2E3BA4BCA848.mp3",
+     "duration_ms": 2733,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:05:24.332Z",
+     "lego_id": null,
+     "text_stripped": "that sounds like a great idea thank you",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.288,
+       0.8,
+       1.12,
+       1.184,
+       1.568,
+       2.016,
+       2.336,
+       2.656
+      ],
+      "words": [
+       "that",
+       "sounds",
+       "like",
+       "a",
+       "great",
+       "idea",
+       "thank",
+       "you"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.288,
+       0.865,
+       1.184,
+       1.184,
+       1.632,
+       2.029,
+       2.4
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "488f3b1e-48a8-4ab8-b05e-b4da1ea6ae34"
+    },
+    "before": {
+     "id": "488f3b1e-48a8-4ab8-b05e-b4da1ea6ae34",
+     "course_code": "cym_nv2_for_eng",
+     "text": "but yes they could",
+     "text_normalized": "but yes they could",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/97E44828-ABC4-48F5-8DCF-83D02F94053E.mp3",
+     "duration_ms": 1707,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:11.493Z",
+     "lego_id": null,
+     "text_stripped": "but yes they could",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.416,
+       0.928,
+       1.184,
+       1.632
+      ],
+      "words": [
+       "but",
+       "yes",
+       "they",
+       "could"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.438,
+       1.01,
+       1.184
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "488f3b1e-48a8-4ab8-b05e-b4da1ea6ae34",
+     "course_code": "cym_nv2_for_eng",
+     "text": "but yes, they could",
+     "text_normalized": "but yes, they could",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/97E44828-ABC4-48F5-8DCF-83D02F94053E.mp3",
+     "duration_ms": 1707,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:11.493Z",
+     "lego_id": null,
+     "text_stripped": "but yes they could",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.416,
+       0.928,
+       1.184,
+       1.632
+      ],
+      "words": [
+       "but",
+       "yes",
+       "they",
+       "could"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.438,
+       1.01,
+       1.184
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "e7d90e70-7ad9-4532-a23f-7b8538a61ca1"
+    },
+    "before": {
+     "id": "e7d90e70-7ad9-4532-a23f-7b8538a61ca1",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could find out",
+     "text_normalized": "yes they could find out",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/CA2F8D2C-B6A7-4344-9BD1-C6C4D04A829D.mp3",
+     "duration_ms": 2177,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:17.613Z",
+     "lego_id": null,
+     "text_stripped": "yes they could find out",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.672,
+       0.928,
+       1.376,
+       1.76,
+       2.08
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "find",
+       "out"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.689,
+       0.992,
+       1.376,
+       1.76
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "e7d90e70-7ad9-4532-a23f-7b8538a61ca1",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could find out",
+     "text_normalized": "yes, they could find out",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/CA2F8D2C-B6A7-4344-9BD1-C6C4D04A829D.mp3",
+     "duration_ms": 2177,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:17.613Z",
+     "lego_id": null,
+     "text_stripped": "yes they could find out",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.672,
+       0.928,
+       1.376,
+       1.76,
+       2.08
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "find",
+       "out"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.689,
+       0.992,
+       1.376,
+       1.76
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "20e3b716-72f8-4363-a72e-62928a269b60"
+    },
+    "before": {
+     "id": "20e3b716-72f8-4363-a72e-62928a269b60",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could sit down",
+     "text_normalized": "yes they could sit down",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/751CEA57-9D68-4207-9E2F-4DEB2A06D559.mp3",
+     "duration_ms": 2222,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:23.404Z",
+     "lego_id": null,
+     "text_stripped": "yes they could sit down",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.8,
+       1.248,
+       1.568,
+       2.144
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "sit",
+       "down"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.608,
+       0.864,
+       1.248,
+       1.584
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "20e3b716-72f8-4363-a72e-62928a269b60",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could sit down",
+     "text_normalized": "yes, they could sit down",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/751CEA57-9D68-4207-9E2F-4DEB2A06D559.mp3",
+     "duration_ms": 2222,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:23.404Z",
+     "lego_id": null,
+     "text_stripped": "yes they could sit down",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.8,
+       1.248,
+       1.568,
+       2.144
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "sit",
+       "down"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.608,
+       0.864,
+       1.248,
+       1.584
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "f0e508dc-128b-4316-a5e8-a180ce634e72"
+    },
+    "before": {
+     "id": "f0e508dc-128b-4316-a5e8-a180ce634e72",
+     "course_code": "cym_nv2_for_eng",
+     "text": "but yes they could stop for food",
+     "text_normalized": "but yes they could stop for food",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/85F98D05-4552-47E4-B6AD-88C8E677CAC2.mp3",
+     "duration_ms": 2883,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:29.902Z",
+     "lego_id": null,
+     "text_stripped": "but yes they could stop for food",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.288,
+       0.736,
+       1.12,
+       1.568,
+       2.08,
+       2.272,
+       2.784
+      ],
+      "words": [
+       "but",
+       "yes",
+       "they",
+       "could",
+       "stop",
+       "for",
+       "food"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.754,
+       1.121,
+       1.569,
+       2.144,
+       2.272
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "f0e508dc-128b-4316-a5e8-a180ce634e72",
+     "course_code": "cym_nv2_for_eng",
+     "text": "but yes, they could stop for food",
+     "text_normalized": "but yes, they could stop for food",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/85F98D05-4552-47E4-B6AD-88C8E677CAC2.mp3",
+     "duration_ms": 2883,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:29.902Z",
+     "lego_id": null,
+     "text_stripped": "but yes they could stop for food",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.288,
+       0.736,
+       1.12,
+       1.568,
+       2.08,
+       2.272,
+       2.784
+      ],
+      "words": [
+       "but",
+       "yes",
+       "they",
+       "could",
+       "stop",
+       "for",
+       "food"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.754,
+       1.121,
+       1.569,
+       2.144,
+       2.272
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "c9db692c-c0e4-4915-a82a-a34a96129598"
+    },
+    "before": {
+     "id": "c9db692c-c0e4-4915-a82a-a34a96129598",
+     "course_code": "cym_nv2_for_eng",
+     "text": "could they? yes they could",
+     "text_normalized": "could they? yes they could",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/186FCA35-7693-4E42-BB2E-BC9FA4DB7084.mp3",
+     "duration_ms": 2227,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:35.644Z",
+     "lego_id": null,
+     "text_stripped": "could they yes they could",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.416,
+       0.736,
+       1.568,
+       1.696,
+       2.144
+      ],
+      "words": [
+       "could",
+       "they?",
+       "yes",
+       "they",
+       "could"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.48,
+       1.023,
+       1.632,
+       1.696
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "c9db692c-c0e4-4915-a82a-a34a96129598",
+     "course_code": "cym_nv2_for_eng",
+     "text": "could they? yes, they could",
+     "text_normalized": "could they? yes, they could",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/186FCA35-7693-4E42-BB2E-BC9FA4DB7084.mp3",
+     "duration_ms": 2227,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:35.644Z",
+     "lego_id": null,
+     "text_stripped": "could they yes they could",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.416,
+       0.736,
+       1.568,
+       1.696,
+       2.144
+      ],
+      "words": [
+       "could",
+       "they?",
+       "yes",
+       "they",
+       "could"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.48,
+       1.023,
+       1.632,
+       1.696
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "974f230a-4cf9-4b92-8393-2745dfe0e38d"
+    },
+    "before": {
+     "id": "974f230a-4cf9-4b92-8393-2745dfe0e38d",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could but they don’t need to",
+     "text_normalized": "yes they could but they don’t need to",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/648A3E4B-53D3-499E-BB9D-3F6DDB947471.mp3",
+     "duration_ms": 3042,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:41.268Z",
+     "lego_id": null,
+     "text_stripped": "yes they could but they don’t need to",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.8,
+       1.376,
+       1.632,
+       1.76,
+       2.144,
+       2.528,
+       2.976
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "but",
+       "they",
+       "don’t",
+       "need",
+       "to"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.608,
+       0.864,
+       1.442,
+       1.696,
+       1.76,
+       2.208,
+       2.581
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "974f230a-4cf9-4b92-8393-2745dfe0e38d",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could but they don’t need to",
+     "text_normalized": "yes, they could but they don’t need to",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/648A3E4B-53D3-499E-BB9D-3F6DDB947471.mp3",
+     "duration_ms": 3042,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:41.268Z",
+     "lego_id": null,
+     "text_stripped": "yes they could but they don’t need to",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.8,
+       1.376,
+       1.632,
+       1.76,
+       2.144,
+       2.528,
+       2.976
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "but",
+       "they",
+       "don’t",
+       "need",
+       "to"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.608,
+       0.864,
+       1.442,
+       1.696,
+       1.76,
+       2.208,
+       2.581
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "d1cf9bd5-dd51-4a1e-a57d-4440483a761a"
+    },
+    "before": {
+     "id": "d1cf9bd5-dd51-4a1e-a57d-4440483a761a",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could because they’ll be ready",
+     "text_normalized": "yes they could because they’ll be ready",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/1FEB18F6-0673-46BC-B19E-A4B2D9DBABB1.mp3",
+     "duration_ms": 2976,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:14:24.758Z",
+     "lego_id": null,
+     "text_stripped": "yes they could because they’ll be ready",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.736,
+       1.248,
+       2.016,
+       2.336,
+       2.528,
+       2.912
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "because",
+       "they’ll",
+       "be",
+       "ready"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.672,
+       0.736,
+       1.503,
+       2.08,
+       2.4,
+       2.528
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "d1cf9bd5-dd51-4a1e-a57d-4440483a761a",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could because they’ll be ready",
+     "text_normalized": "yes, they could because they’ll be ready",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/1FEB18F6-0673-46BC-B19E-A4B2D9DBABB1.mp3",
+     "duration_ms": 2976,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:14:24.758Z",
+     "lego_id": null,
+     "text_stripped": "yes they could because they’ll be ready",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.736,
+       1.248,
+       2.016,
+       2.336,
+       2.528,
+       2.912
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "because",
+       "they’ll",
+       "be",
+       "ready"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.672,
+       0.736,
+       1.503,
+       2.08,
+       2.4,
+       2.528
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "5f8909b6-fa7a-4ce6-8935-7dad68ea5fe9"
+    },
+    "before": {
+     "id": "5f8909b6-fa7a-4ce6-8935-7dad68ea5fe9",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could lead the way next year",
+     "text_normalized": "yes they could lead the way next year",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/E5BC4C87-739D-4A81-A0C2-A6E09D5EEF3F.mp3",
+     "duration_ms": 2736,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:14:30.472Z",
+     "lego_id": null,
+     "text_stripped": "yes they could lead the way next year",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.864,
+       1.312,
+       1.632,
+       1.696,
+       1.952,
+       2.4,
+       2.656
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "lead",
+       "the",
+       "way",
+       "next",
+       "year"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.664,
+       0.928,
+       1.312,
+       1.696,
+       1.76,
+       1.952,
+       2.464
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "5f8909b6-fa7a-4ce6-8935-7dad68ea5fe9",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could lead the way next year",
+     "text_normalized": "yes, they could lead the way next year",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/E5BC4C87-739D-4A81-A0C2-A6E09D5EEF3F.mp3",
+     "duration_ms": 2736,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:14:30.472Z",
+     "lego_id": null,
+     "text_stripped": "yes they could lead the way next year",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.864,
+       1.312,
+       1.632,
+       1.696,
+       1.952,
+       2.4,
+       2.656
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "lead",
+       "the",
+       "way",
+       "next",
+       "year"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.664,
+       0.928,
+       1.312,
+       1.696,
+       1.76,
+       1.952,
+       2.464
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "405b686f-deb4-497b-926b-97e6d1990dbd"
+    },
+    "before": {
+     "id": "405b686f-deb4-497b-926b-97e6d1990dbd",
+     "course_code": "cym_nv2_for_eng",
+     "text": "but yes they could win everything",
+     "text_normalized": "but yes they could win everything",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/F3E5FBF6-EEA5-44C6-9CAE-C1E9EFEAA7F9.mp3",
+     "duration_ms": 1992,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:38.260Z",
+     "lego_id": null,
+     "text_stripped": "but yes they could win everything",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.288,
+       0.608,
+       0.736,
+       1.056,
+       1.376,
+       1.888
+      ],
+      "words": [
+       "but",
+       "yes",
+       "they",
+       "could",
+       "win",
+       "everything"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.672,
+       0.736,
+       1.056,
+       1.441
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "405b686f-deb4-497b-926b-97e6d1990dbd",
+     "course_code": "cym_nv2_for_eng",
+     "text": "but yes, they could win everything",
+     "text_normalized": "but yes, they could win everything",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/F3E5FBF6-EEA5-44C6-9CAE-C1E9EFEAA7F9.mp3",
+     "duration_ms": 1992,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:26:38.260Z",
+     "lego_id": null,
+     "text_stripped": "but yes they could win everything",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.288,
+       0.608,
+       0.736,
+       1.056,
+       1.376,
+       1.888
+      ],
+      "words": [
+       "but",
+       "yes",
+       "they",
+       "could",
+       "win",
+       "everything"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.352,
+       0.672,
+       0.736,
+       1.056,
+       1.441
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "47b5c25c-73f9-4201-b820-e76443f57f74"
+    },
+    "before": {
+     "id": "47b5c25c-73f9-4201-b820-e76443f57f74",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could visit us on Tuesday",
+     "text_normalized": "yes they could visit us on tuesday",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/777B373E-E437-49EC-A1FA-F24EFC010383.mp3",
+     "duration_ms": 2843,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:14:27.523Z",
+     "lego_id": null,
+     "text_stripped": "yes they could visit us on tuesday",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.544,
+       0.928,
+       1.312,
+       1.632,
+       1.888,
+       2.144,
+       2.784
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "visit",
+       "us",
+       "on",
+       "Tuesday"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.598,
+       0.992,
+       1.312,
+       1.696,
+       1.948,
+       2.144
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "47b5c25c-73f9-4201-b820-e76443f57f74",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could visit us on Tuesday",
+     "text_normalized": "yes, they could visit us on tuesday",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/777B373E-E437-49EC-A1FA-F24EFC010383.mp3",
+     "duration_ms": 2843,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:14:27.523Z",
+     "lego_id": null,
+     "text_stripped": "yes they could visit us on tuesday",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.544,
+       0.928,
+       1.312,
+       1.632,
+       1.888,
+       2.144,
+       2.784
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "visit",
+       "us",
+       "on",
+       "Tuesday"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.598,
+       0.992,
+       1.312,
+       1.696,
+       1.948,
+       2.144
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "615a69d8-4fff-47c5-9889-647570326e44"
+    },
+    "before": {
+     "id": "615a69d8-4fff-47c5-9889-647570326e44",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could find out if they wanted to",
+     "text_normalized": "yes they could find out if they wanted to",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/E2BD7FC0-FBB3-4608-A030-D1348F98602E.mp3",
+     "duration_ms": 2797,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:14:40.199Z",
+     "lego_id": null,
+     "text_stripped": "yes they could find out if they wanted to",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.8,
+       1.056,
+       1.376,
+       1.696,
+       1.888,
+       2.016,
+       2.336,
+       2.72
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "find",
+       "out",
+       "if",
+       "they",
+       "wanted",
+       "to"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.61,
+       0.864,
+       1.056,
+       1.44,
+       1.822,
+       1.888,
+       2.08,
+       2.336
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "615a69d8-4fff-47c5-9889-647570326e44",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could find out if they wanted to",
+     "text_normalized": "yes, they could find out if they wanted to",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/E2BD7FC0-FBB3-4608-A030-D1348F98602E.mp3",
+     "duration_ms": 2797,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:14:40.199Z",
+     "lego_id": null,
+     "text_stripped": "yes they could find out if they wanted to",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.608,
+       0.8,
+       1.056,
+       1.376,
+       1.696,
+       1.888,
+       2.016,
+       2.336,
+       2.72
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "find",
+       "out",
+       "if",
+       "they",
+       "wanted",
+       "to"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.61,
+       0.864,
+       1.056,
+       1.44,
+       1.822,
+       1.888,
+       2.08,
+       2.336
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "9be2cec3-f5f6-4b01-ad1a-7399a5be8bcc"
+    },
+    "before": {
+     "id": "9be2cec3-f5f6-4b01-ad1a-7399a5be8bcc",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could but they didn’t want to",
+     "text_normalized": "yes they could but they didn’t want to",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/2BD68E7B-84DF-4B5F-B735-FF9E3CFB40D8.mp3",
+     "duration_ms": 2851,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:15:53.681Z",
+     "lego_id": null,
+     "text_stripped": "yes they could but they didn’t want to",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.544,
+       0.672,
+       1.312,
+       1.568,
+       1.632,
+       1.952,
+       2.336,
+       2.784
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "but",
+       "they",
+       "didn’t",
+       "want",
+       "to"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.608,
+       0.672,
+       1.37,
+       1.632,
+       1.696,
+       1.952,
+       2.374
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "9be2cec3-f5f6-4b01-ad1a-7399a5be8bcc",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could but they didn’t want to",
+     "text_normalized": "yes, they could but they didn’t want to",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/2BD68E7B-84DF-4B5F-B735-FF9E3CFB40D8.mp3",
+     "duration_ms": 2851,
+     "file_size_bytes": null,
+     "created_at": "2026-11-05T03:15:53.681Z",
+     "lego_id": null,
+     "text_stripped": "yes they could but they didn’t want to",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.544,
+       0.672,
+       1.312,
+       1.568,
+       1.632,
+       1.952,
+       2.336,
+       2.784
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "but",
+       "they",
+       "didn’t",
+       "want",
+       "to"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.608,
+       0.672,
+       1.37,
+       1.632,
+       1.696,
+       1.952,
+       2.374
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "df2b94b9-1950-4535-95d3-af68cd5b5ac2"
+    },
+    "before": {
+     "id": "df2b94b9-1950-4535-95d3-af68cd5b5ac2",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could catch the train",
+     "text_normalized": "yes they could catch the train",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/6BA58067-3A1E-40AB-87D7-74F9EE89172B.mp3",
+     "duration_ms": 2429,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:35:20.041Z",
+     "lego_id": null,
+     "text_stripped": "yes they could catch the train",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.48,
+       0.8,
+       1.248,
+       1.824,
+       1.952,
+       2.336
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "catch",
+       "the",
+       "train"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.484,
+       0.864,
+       1.308,
+       1.888,
+       1.952
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "df2b94b9-1950-4535-95d3-af68cd5b5ac2",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could catch the train",
+     "text_normalized": "yes, they could catch the train",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/6BA58067-3A1E-40AB-87D7-74F9EE89172B.mp3",
+     "duration_ms": 2429,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:35:20.041Z",
+     "lego_id": null,
+     "text_stripped": "yes they could catch the train",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.48,
+       0.8,
+       1.248,
+       1.824,
+       1.952,
+       2.336
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "catch",
+       "the",
+       "train"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.484,
+       0.864,
+       1.308,
+       1.888,
+       1.952
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "c09ecd24-e088-4f0a-be76-1fb1418f0ca7"
+    },
+    "before": {
+     "id": "c09ecd24-e088-4f0a-be76-1fb1418f0ca7",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could throw a book",
+     "text_normalized": "yes they could throw a book",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/F2EB5BA3-5B30-49E5-8EC6-ACC18D067222.mp3",
+     "duration_ms": 2462,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:51:05.531Z",
+     "lego_id": null,
+     "text_stripped": "yes they could throw a book",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.672,
+       0.992,
+       1.44,
+       1.888,
+       1.952,
+       2.4
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "throw",
+       "a",
+       "book"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.721,
+       0.993,
+       1.547,
+       1.952,
+       1.952
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "c09ecd24-e088-4f0a-be76-1fb1418f0ca7",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could throw a book",
+     "text_normalized": "yes, they could throw a book",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/F2EB5BA3-5B30-49E5-8EC6-ACC18D067222.mp3",
+     "duration_ms": 2462,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T18:51:05.531Z",
+     "lego_id": null,
+     "text_stripped": "yes they could throw a book",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.672,
+       0.992,
+       1.44,
+       1.888,
+       1.952,
+       2.4
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "throw",
+       "a",
+       "book"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.721,
+       0.993,
+       1.547,
+       1.952,
+       1.952
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "audio.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "092fbd87-7b8a-4bc5-94d6-f9d3f30236d6"
+    },
+    "before": {
+     "id": "092fbd87-7b8a-4bc5-94d6-f9d3f30236d6",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes they could trust you",
+     "text_normalized": "yes they could trust you",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/D5150B04-9B5B-4ECF-958D-D6E8EDE9F3F5.mp3",
+     "duration_ms": 1730,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T19:37:08.688Z",
+     "lego_id": null,
+     "text_stripped": "yes they could trust you",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.544,
+       0.736,
+       1.12,
+       1.44,
+       1.632
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "trust",
+       "you"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.637,
+       0.736,
+       1.12,
+       1.504
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "after": {
+     "id": "092fbd87-7b8a-4bc5-94d6-f9d3f30236d6",
+     "course_code": "cym_nv2_for_eng",
+     "text": "yes, they could trust you",
+     "text_normalized": "yes, they could trust you",
+     "language": "eng",
+     "role": "known",
+     "voice_id": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+     "origin": "tts",
+     "s3_key": "mastered/D5150B04-9B5B-4ECF-958D-D6E8EDE9F3F5.mp3",
+     "duration_ms": 1730,
+     "file_size_bytes": null,
+     "created_at": "2026-11-03T19:37:08.688Z",
+     "lego_id": null,
+     "text_stripped": "yes they could trust you",
+     "word_boundaries": null,
+     "sequence": null,
+     "veracity_checked_at": null,
+     "veracity_pass": null,
+     "veracity_reason": null,
+     "veracity_cer": null,
+     "veracity_attempts": null,
+     "veracity_checker": null,
+     "audio_revision": 1,
+     "clip_id": null,
+     "rerecord_wanted": null,
+     "word_timings": {
+      "ends": [
+       0.544,
+       0.736,
+       1.12,
+       1.44,
+       1.632
+      ],
+      "words": [
+       "yes",
+       "they",
+       "could",
+       "trust",
+       "you"
+      ],
+      "source": "cartesia",
+      "starts": [
+       0.096,
+       0.637,
+       0.736,
+       1.12,
+       1.504
+      ]
+     },
+     "recorded_at": null,
+     "spliced_from": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "lego.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "lego_id": "S1189L01"
+    },
+    "before": {
+     "id": "4099b6e5-5cc8-4dcb-aeeb-22110d8b6192",
+     "seed_number": 1189,
+     "lego_index": 1,
+     "lego_id": "S1189L01",
+     "known_text": "yes that’s",
+     "known_audio_id": null,
+     "target1_audio_id": "6f07596f-c4d0-4d71-b44f-c1ce8f427556",
+     "target2_audio_id": "454132a4-693f-496f-9f6c-4581803a3a56",
+     "target_text": "ia, mae hynna’n",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "4099b6e5-5cc8-4dcb-aeeb-22110d8b6192",
+     "seed_number": 1189,
+     "lego_index": 1,
+     "lego_id": "S1189L01",
+     "known_text": "yes, that’s",
+     "known_audio_id": null,
+     "target1_audio_id": "6f07596f-c4d0-4d71-b44f-c1ce8f427556",
+     "target2_audio_id": "454132a4-693f-496f-9f6c-4581803a3a56",
+     "target_text": "ia, mae hynna’n",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1189L01B03"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1189L01B03",
+     "seed_number": 1189,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "thank you, yes that’s a big help",
+     "known_audio_id": "d541043a-6783-4d99-9b16-4518aee59487",
+     "target1_audio_id": "f063284e-5077-4889-9fd8-1adebed87c75",
+     "target2_audio_id": "21591e0e-3df5-4d26-a99e-43acdc4be669",
+     "target_text": "diolch yn fawr, ia, mae hynna’n help mawr",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1189L01B03",
+     "seed_number": 1189,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "thank you, yes, that’s a big help",
+     "known_audio_id": "d541043a-6783-4d99-9b16-4518aee59487",
+     "target1_audio_id": "f063284e-5077-4889-9fd8-1adebed87c75",
+     "target2_audio_id": "21591e0e-3df5-4d26-a99e-43acdc4be669",
+     "target_text": "diolch yn fawr, ia, mae hynna’n help mawr",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1189L01U01"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1189L01U01",
+     "seed_number": 1189,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he said yes that’s very kind of you",
+     "known_audio_id": "4bb5d049-bf48-45ae-92ee-d26f831536a6",
+     "target1_audio_id": "7e92589a-fb8f-43c0-8717-0d05e1a5b307",
+     "target2_audio_id": "a34928d9-3261-48db-a69d-260d0c495c79",
+     "target_text": "ddudodd o ia, mae hynna’n garedig iawn ohonot ti",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1189L01U01",
+     "seed_number": 1189,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he said yes, that’s very kind of you",
+     "known_audio_id": "4bb5d049-bf48-45ae-92ee-d26f831536a6",
+     "target1_audio_id": "7e92589a-fb8f-43c0-8717-0d05e1a5b307",
+     "target2_audio_id": "a34928d9-3261-48db-a69d-260d0c495c79",
+     "target_text": "ddudodd o ia, mae hynna’n garedig iawn ohonot ti",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1189L01U06"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1189L01U06",
+     "seed_number": 1189,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "of course, yes that’s a good thing",
+     "known_audio_id": "db1562af-0d1d-41bd-a882-bf5a1234b9a1",
+     "target1_audio_id": "e69d21cc-5c07-44f3-8390-a1252931e73a",
+     "target2_audio_id": "ec170178-c54a-46c0-badd-437239ff4a17",
+     "target_text": "wrth gwrs, ia, mae hynna’n beth da",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1189L01U06",
+     "seed_number": 1189,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "of course, yes, that’s a good thing",
+     "known_audio_id": "db1562af-0d1d-41bd-a882-bf5a1234b9a1",
+     "target1_audio_id": "e69d21cc-5c07-44f3-8390-a1252931e73a",
+     "target2_audio_id": "ec170178-c54a-46c0-badd-437239ff4a17",
+     "target_text": "wrth gwrs, ia, mae hynna’n beth da",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1272L03U03"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1272L03U03",
+     "seed_number": 1272,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "that sounds like a great idea thank you",
+     "known_audio_id": "eb702b5a-6655-4513-8a44-5af56c100728",
+     "target1_audio_id": "08c51396-5a97-437c-956f-54a4d54c03c2",
+     "target2_audio_id": "cdb0ff05-f25b-4753-9a8f-9eb4afde365d",
+     "target_text": "mae hynna’n swnio fel syniad gwych, diolch yn fawr",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1272L03U03",
+     "seed_number": 1272,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "that sounds like a great idea, thank you",
+     "known_audio_id": "eb702b5a-6655-4513-8a44-5af56c100728",
+     "target1_audio_id": "08c51396-5a97-437c-956f-54a4d54c03c2",
+     "target2_audio_id": "cdb0ff05-f25b-4753-9a8f-9eb4afde365d",
+     "target_text": "mae hynna’n swnio fel syniad gwych, diolch yn fawr",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "lego.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "lego_id": "S1435L01"
+    },
+    "before": {
+     "id": "46fd0fde-2497-40c2-b2bf-46faaca6c3f5",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": "S1435L01",
+     "known_text": "yes they could",
+     "known_audio_id": null,
+     "target1_audio_id": "c27e964e-ee9a-40d9-9f8b-1f010e255432",
+     "target2_audio_id": "9f882875-13c3-4d7f-96ed-9654cf646a47",
+     "target_text": "medran, mi fedran nhw",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "46fd0fde-2497-40c2-b2bf-46faaca6c3f5",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": "S1435L01",
+     "known_text": "yes, they could",
+     "known_audio_id": null,
+     "target1_audio_id": "c27e964e-ee9a-40d9-9f8b-1f010e255432",
+     "target2_audio_id": "9f882875-13c3-4d7f-96ed-9654cf646a47",
+     "target_text": "medran, mi fedran nhw",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01B01"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01B01",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "but yes they could",
+     "known_audio_id": "488f3b1e-48a8-4ab8-b05e-b4da1ea6ae34",
+     "target1_audio_id": "f0efe86f-b944-4618-b360-d4da19b65386",
+     "target2_audio_id": "ecdb0713-5ca5-4642-a9c8-e8d1930825d1",
+     "target_text": "ond medran, mi fedran nhw",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01B01",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "but yes, they could",
+     "known_audio_id": "488f3b1e-48a8-4ab8-b05e-b4da1ea6ae34",
+     "target1_audio_id": "f0efe86f-b944-4618-b360-d4da19b65386",
+     "target2_audio_id": "ecdb0713-5ca5-4642-a9c8-e8d1930825d1",
+     "target_text": "ond medran, mi fedran nhw",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01B02"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01B02",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes they could find out",
+     "known_audio_id": "e7d90e70-7ad9-4532-a23f-7b8538a61ca1",
+     "target1_audio_id": "7d0725e7-fabe-4967-bc57-78f014ba5450",
+     "target2_audio_id": "4c4e6ce5-3eab-40db-ab0e-6faa5893d8bb",
+     "target_text": "medran, mi fedran nhw ffeindio allan",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01B02",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, they could find out",
+     "known_audio_id": "e7d90e70-7ad9-4532-a23f-7b8538a61ca1",
+     "target1_audio_id": "7d0725e7-fabe-4967-bc57-78f014ba5450",
+     "target2_audio_id": "4c4e6ce5-3eab-40db-ab0e-6faa5893d8bb",
+     "target_text": "medran, mi fedran nhw ffeindio allan",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01B03"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01B03",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes they could sit down",
+     "known_audio_id": "20e3b716-72f8-4363-a72e-62928a269b60",
+     "target1_audio_id": "558a8d95-40d4-444a-a17d-66299a7fd9f7",
+     "target2_audio_id": "448082e3-f76e-4d96-b58d-5cee539f5356",
+     "target_text": "medran, mi fedran nhw eistedd i lawr",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01B03",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, they could sit down",
+     "known_audio_id": "20e3b716-72f8-4363-a72e-62928a269b60",
+     "target1_audio_id": "558a8d95-40d4-444a-a17d-66299a7fd9f7",
+     "target2_audio_id": "448082e3-f76e-4d96-b58d-5cee539f5356",
+     "target_text": "medran, mi fedran nhw eistedd i lawr",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01B04"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01B04",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "but yes they could stop for food",
+     "known_audio_id": "f0e508dc-128b-4316-a5e8-a180ce634e72",
+     "target1_audio_id": "81f2741c-2c19-4d3c-a513-d750321f7df3",
+     "target2_audio_id": "1acea57c-4b40-47a2-9516-f45d9ddcf536",
+     "target_text": "ond medran, mi fedran nhw stopio am fwyd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01B04",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "but yes, they could stop for food",
+     "known_audio_id": "f0e508dc-128b-4316-a5e8-a180ce634e72",
+     "target1_audio_id": "81f2741c-2c19-4d3c-a513-d750321f7df3",
+     "target2_audio_id": "1acea57c-4b40-47a2-9516-f45d9ddcf536",
+     "target_text": "ond medran, mi fedran nhw stopio am fwyd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01U01"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01U01",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "could they? yes they could",
+     "known_audio_id": "c9db692c-c0e4-4915-a82a-a34a96129598",
+     "target1_audio_id": "973e9906-db3c-4c51-94e1-894d3953b890",
+     "target2_audio_id": "e656ad7d-88a5-4f76-b74a-9a5f2733329a",
+     "target_text": "fedran nhw? medran, mi fedran nhw",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01U01",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "could they? yes, they could",
+     "known_audio_id": "c9db692c-c0e4-4915-a82a-a34a96129598",
+     "target1_audio_id": "973e9906-db3c-4c51-94e1-894d3953b890",
+     "target2_audio_id": "e656ad7d-88a5-4f76-b74a-9a5f2733329a",
+     "target_text": "fedran nhw? medran, mi fedran nhw",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01U02"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01U02",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes they could but they don’t need to",
+     "known_audio_id": "974f230a-4cf9-4b92-8393-2745dfe0e38d",
+     "target1_audio_id": "5d63b408-5307-4395-830f-8c882b554d18",
+     "target2_audio_id": "1ad859bb-6895-49dd-92d1-460b5c6f46c2",
+     "target_text": "medran, mi fedran nhw ond dydyn nhw ddim angen",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01U02",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, they could but they don’t need to",
+     "known_audio_id": "974f230a-4cf9-4b92-8393-2745dfe0e38d",
+     "target1_audio_id": "5d63b408-5307-4395-830f-8c882b554d18",
+     "target2_audio_id": "1ad859bb-6895-49dd-92d1-460b5c6f46c2",
+     "target_text": "medran, mi fedran nhw ond dydyn nhw ddim angen",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01U03"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01U03",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes they could because they’ll be ready",
+     "known_audio_id": "d1cf9bd5-dd51-4a1e-a57d-4440483a761a",
+     "target1_audio_id": null,
+     "target2_audio_id": "12cb8377-e438-4f3e-ad8e-a0cd8a0ef629",
+     "target_text": "medran, mi fedran nhw achos byddan nhw’n barod",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01U03",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, they could because they’ll be ready",
+     "known_audio_id": "d1cf9bd5-dd51-4a1e-a57d-4440483a761a",
+     "target1_audio_id": null,
+     "target2_audio_id": "12cb8377-e438-4f3e-ad8e-a0cd8a0ef629",
+     "target_text": "medran, mi fedran nhw achos byddan nhw’n barod",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01U04"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01U04",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes they could lead the way next year",
+     "known_audio_id": "5f8909b6-fa7a-4ce6-8935-7dad68ea5fe9",
+     "target1_audio_id": null,
+     "target2_audio_id": "d940beb6-cdf4-4aac-b7b8-a96511bdba2f",
+     "target_text": "medran, mi fedran nhw arwain y ffordd flwyddyn nesa’",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01U04",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, they could lead the way next year",
+     "known_audio_id": "5f8909b6-fa7a-4ce6-8935-7dad68ea5fe9",
+     "target1_audio_id": null,
+     "target2_audio_id": "d940beb6-cdf4-4aac-b7b8-a96511bdba2f",
+     "target_text": "medran, mi fedran nhw arwain y ffordd flwyddyn nesa’",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01U05"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01U05",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "but yes they could win everything",
+     "known_audio_id": "405b686f-deb4-497b-926b-97e6d1990dbd",
+     "target1_audio_id": "50cf7604-3812-4c62-9031-ddf7b7253eb6",
+     "target2_audio_id": "c6db1bf3-4cb9-4b35-b6e5-cb39f47e93f4",
+     "target_text": "ond medran, mi fedran nhw ennill popeth",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01U05",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "but yes, they could win everything",
+     "known_audio_id": "405b686f-deb4-497b-926b-97e6d1990dbd",
+     "target1_audio_id": "50cf7604-3812-4c62-9031-ddf7b7253eb6",
+     "target2_audio_id": "c6db1bf3-4cb9-4b35-b6e5-cb39f47e93f4",
+     "target_text": "ond medran, mi fedran nhw ennill popeth",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L01U06"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L01U06",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes they could visit us on Tuesday",
+     "known_audio_id": "47b5c25c-73f9-4201-b820-e76443f57f74",
+     "target1_audio_id": null,
+     "target2_audio_id": "d2838802-db09-404d-9f41-26471ab39829",
+     "target_text": "medran, mi fedran nhw ymweld â ni ddydd Mawrth",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L01U06",
+     "seed_number": 1435,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, they could visit us on Tuesday",
+     "known_audio_id": "47b5c25c-73f9-4201-b820-e76443f57f74",
+     "target1_audio_id": null,
+     "target2_audio_id": "d2838802-db09-404d-9f41-26471ab39829",
+     "target_text": "medran, mi fedran nhw ymweld â ni ddydd Mawrth",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1435L02U06"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1435L02U06",
+     "seed_number": 1435,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "yes they could find out if they wanted to",
+     "known_audio_id": "615a69d8-4fff-47c5-9889-647570326e44",
+     "target1_audio_id": null,
+     "target2_audio_id": "4fc5d4d9-615b-43bf-adb7-80b0532e8d91",
+     "target_text": "medran, mi fedran nhw ffeindio allan tasen nhw isio",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1435L02U06",
+     "seed_number": 1435,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "yes, they could find out if they wanted to",
+     "known_audio_id": "615a69d8-4fff-47c5-9889-647570326e44",
+     "target1_audio_id": null,
+     "target2_audio_id": "4fc5d4d9-615b-43bf-adb7-80b0532e8d91",
+     "target_text": "medran, mi fedran nhw ffeindio allan tasen nhw isio",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1438L01U01"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1438L01U01",
+     "seed_number": 1438,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes they could but they didn’t want to",
+     "known_audio_id": "9be2cec3-f5f6-4b01-ad1a-7399a5be8bcc",
+     "target1_audio_id": null,
+     "target2_audio_id": "855a81dc-c80a-44e1-913b-d23b888e4628",
+     "target_text": "medran, mi fedran nhw ond doeddan nhw ddim isio",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1438L01U01",
+     "seed_number": 1438,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "yes, they could but they didn’t want to",
+     "known_audio_id": "9be2cec3-f5f6-4b01-ad1a-7399a5be8bcc",
+     "target1_audio_id": null,
+     "target2_audio_id": "855a81dc-c80a-44e1-913b-d23b888e4628",
+     "target_text": "medran, mi fedran nhw ond doeddan nhw ddim isio",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1450L02U04"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1450L02U04",
+     "seed_number": 1450,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "yes they could catch the train",
+     "known_audio_id": "df2b94b9-1950-4535-95d3-af68cd5b5ac2",
+     "target1_audio_id": "31705d1e-3c7f-42ee-a203-57a191563789",
+     "target2_audio_id": "63c8f77d-56d9-42cd-b5cc-83fc86929b92",
+     "target_text": "medran, mi fedran nhw ddal y trên",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1450L02U04",
+     "seed_number": 1450,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "yes, they could catch the train",
+     "known_audio_id": "df2b94b9-1950-4535-95d3-af68cd5b5ac2",
+     "target1_audio_id": "31705d1e-3c7f-42ee-a203-57a191563789",
+     "target2_audio_id": "63c8f77d-56d9-42cd-b5cc-83fc86929b92",
+     "target_text": "medran, mi fedran nhw ddal y trên",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1466L02U07"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1466L02U07",
+     "seed_number": 1466,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "yes they could throw a book",
+     "known_audio_id": "c09ecd24-e088-4f0a-be76-1fb1418f0ca7",
+     "target1_audio_id": "1d930739-daad-4406-ae4b-9af1ed066c06",
+     "target2_audio_id": "e0a538ba-8160-41f3-9127-6ab22efcb7a5",
+     "target_text": "medran, mi fedran nhw daflu llyfr",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1466L02U07",
+     "seed_number": 1466,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "yes, they could throw a book",
+     "known_audio_id": "c09ecd24-e088-4f0a-be76-1fb1418f0ca7",
+     "target1_audio_id": "1d930739-daad-4406-ae4b-9af1ed066c06",
+     "target2_audio_id": "e0a538ba-8160-41f3-9127-6ab22efcb7a5",
+     "target_text": "medran, mi fedran nhw daflu llyfr",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_nv2_for_eng",
+     "id": "cym_nv2_for_eng:S1501L02U02"
+    },
+    "before": {
+     "id": "cym_nv2_for_eng:S1501L02U02",
+     "seed_number": 1501,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "yes they could trust you",
+     "known_audio_id": "092fbd87-7b8a-4bc5-94d6-f9d3f30236d6",
+     "target1_audio_id": "4dc20c74-f89e-4da8-ab25-827f467eba8e",
+     "target2_audio_id": "f992aa01-a52b-4bd0-8a79-c34cd3b2b754",
+     "target_text": "medran, mi fedran nhw ymddiried ynddoch chi",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_nv2_for_eng:S1501L02U02",
+     "seed_number": 1501,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "yes, they could trust you",
+     "known_audio_id": "092fbd87-7b8a-4bc5-94d6-f9d3f30236d6",
+     "target1_audio_id": "4dc20c74-f89e-4da8-ab25-827f467eba8e",
+     "target2_audio_id": "f992aa01-a52b-4bd0-8a79-c34cd3b2b754",
+     "target_text": "medran, mi fedran nhw ymddiried ynddoch chi",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S1189L01",
+      "S1435L01"
+     ]
+    },
+    "considered": 34,
+    "rewritten": [
+     {
+      "phrase_id": "cym_nv2_for_eng:S1203L01U02",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a good idea",
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "but",
+        "legoId": "S0307L03",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "what would you do?",
+        "legoId": "S0231L01",
+        "target": " be’ fyddet ti’n gwneud?",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "known": "a good idea",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0011L01",
+        "target": " ond",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1203L01",
+        "target": " be’ fyddet ti’n gwneud?",
+        "known": "what would you do?",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1271L01U04",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a good idea",
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " fyddet",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " ti’n",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " licio",
+        "isGhost": true
+       },
+       {
+        "known": "to use",
+        "legoId": "S1121L02",
+        "target": " defnyddio",
+        "isGhost": false
+       },
+       {
+        "known": "your car",
+        "legoId": "S1121L03",
+        "target": " dy gar",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "known": "a good idea",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S1271L01",
+        "target": " fyddet ti’n licio",
+        "known": "would you like?",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S1121L02",
+        "target": " defnyddio",
+        "known": "to use",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1121L03",
+        "target": " dy gar",
+        "known": "your car",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "?",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01U01",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ddudodd",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " o",
+        "isGhost": true
+       },
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": " ia, mae hynna’n",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " garedig",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " iawn",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " ohonot",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " ti",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "ddudodd",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " o",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S1189L01",
+        "target": " ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": " garedig",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " iawn",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " ohonot",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " ti",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01U06",
+      "before": [
+       {
+        "known": "of course",
+        "legoId": "S1136L01",
+        "target": "wrth gwrs",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": " ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "what",
+        "legoId": "S0010L01",
+        "target": " beth",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " da",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1136L01",
+        "target": "wrth gwrs",
+        "known": "of course",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S1189L01",
+        "target": " ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0010L01",
+        "target": " beth",
+        "known": "what",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " da",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01B01",
+      "before": [
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": "ond",
+        "isGhost": false
+       },
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": " medran, mi fedran nhw",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0011L01",
+        "target": "ond",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1435L01",
+        "target": " medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01B02",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "to find out",
+        "legoId": "S0246L01",
+        "target": " ffeindio allan",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0246L01",
+        "target": " ffeindio allan",
+        "known": "to find out",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01B03",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "to sit down",
+        "legoId": "S1303L02",
+        "target": " eistedd i lawr",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S1303L02",
+        "target": " eistedd i lawr",
+        "known": "to sit down",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01B04",
+      "before": [
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": "ond",
+        "isGhost": false
+       },
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": " medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "to stop",
+        "legoId": "S0031L02",
+        "target": " stopio",
+        "isGhost": false
+       },
+       {
+        "known": "for food",
+        "legoId": "S1402L03",
+        "target": " am fwyd",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0011L01",
+        "target": "ond",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1435L01",
+        "target": " medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0031L02",
+        "target": " stopio",
+        "known": "to stop",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1402L03",
+        "target": " am fwyd",
+        "known": "for food",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01U02",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "they don’t need",
+        "legoId": "S1420L01",
+        "target": " dydyn nhw ddim angen",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0011L01",
+        "target": " ond",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1420L01",
+        "target": " dydyn nhw ddim angen",
+        "known": "they don’t need",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01U03",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "because",
+        "legoId": "S0031L01",
+        "target": " achos",
+        "isGhost": false
+       },
+       {
+        "known": "they’ll be ready",
+        "legoId": "S1431L03",
+        "target": " byddan nhw’n barod",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0031L01",
+        "target": " achos",
+        "known": "because",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1431L03",
+        "target": " byddan nhw’n barod",
+        "known": "they’ll be ready",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01U04",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "to lead the way",
+        "legoId": "S1416L02",
+        "target": " arwain y ffordd",
+        "isGhost": false
+       },
+       {
+        "known": "next year",
+        "legoId": "S1176L03",
+        "target": " flwyddyn nesa’",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S1416L02",
+        "target": " arwain y ffordd",
+        "known": "to lead the way",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1176L03",
+        "target": " flwyddyn nesa’",
+        "known": "next year",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01U05",
+      "before": [
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": "ond",
+        "isGhost": false
+       },
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": " medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "win",
+        "legoId": "S0304L03",
+        "target": " ennill",
+        "isGhost": false
+       },
+       {
+        "known": "everything",
+        "legoId": "S0171L01",
+        "target": " popeth",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0011L01",
+        "target": "ond",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1435L01",
+        "target": " medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0304L03",
+        "target": " ennill",
+        "known": "win",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0171L01",
+        "target": " popeth",
+        "known": "everything",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01U06",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "to visit us",
+        "legoId": "S1428L01",
+        "target": " ymweld â ni",
+        "isGhost": false
+       },
+       {
+        "known": "on Tuesday",
+        "legoId": "S0232L01",
+        "target": " ddydd Mawrth",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S1428L01",
+        "target": " ymweld â ni",
+        "known": "to visit us",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0232L01",
+        "target": " ddydd Mawrth",
+        "known": "on Tuesday",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L02U06",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "to find out",
+        "legoId": "S0246L01",
+        "target": " ffeindio allan",
+        "isGhost": false
+       },
+       {
+        "known": "if they wanted to",
+        "legoId": "S1435L02",
+        "target": " tasen nhw isio",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0246L01",
+        "target": " ffeindio allan",
+        "known": "to find out",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1435L02",
+        "target": " tasen nhw isio",
+        "known": "if they wanted to",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1438L01U01",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "they didn’t want",
+        "legoId": "S0184L03",
+        "target": " doeddan nhw ddim isio",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0011L01",
+        "target": " ond",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1438L01",
+        "target": " doeddan nhw ddim isio",
+        "known": "they didn’t want",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1466L02U07",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "throw",
+        "legoId": "S0261L02",
+        "target": " daflu",
+        "isGhost": false
+       },
+       {
+        "known": "a book",
+        "legoId": "S1164L01",
+        "target": " llyfr",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1466L02",
+        "target": " daflu",
+        "known": "throw",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S1164L01",
+        "target": " llyfr",
+        "known": "a book",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1456L03B02",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "very likely",
+        "legoId": "S1456L03",
+        "target": " debygol iawn",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1456L03",
+        "target": " debygol iawn",
+        "known": "very likely",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01B02",
+      "before": [
+       {
+        "known": "she said",
+        "legoId": "S0080L01",
+        "target": "ddudodd hi",
+        "isGhost": false
+       },
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": " ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a good idea",
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0080L01",
+        "target": "ddudodd hi",
+        "known": "she said",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1189L01",
+        "target": " ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "known": "a good idea",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01B04",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a surprise",
+        "legoId": "S1130L02",
+        "target": " syndod",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S1130L02",
+        "target": " syndod",
+        "known": "a surprise",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01B03",
+      "before": [
+       {
+        "known": "thank you",
+        "legoId": "S0057L01",
+        "target": "diolch yn fawr",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": " ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " help",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " mawr",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0057L01",
+        "target": "diolch yn fawr",
+        "known": "thank you",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S1189L01",
+        "target": " ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": " help",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " mawr",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1248L02U01",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "complete rubbish",
+        "legoId": "S0239L01",
+        "target": " sothach llwyr",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1248L02",
+        "target": " sothach llwyr",
+        "known": "complete rubbish",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1318L02U07",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a good idea",
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "isGhost": false
+       },
+       {
+        "known": "this time",
+        "legoId": "S1318L02",
+        "target": " y tro ’ma",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "known": "a good idea",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1318L02",
+        "target": " y tro ’ma",
+        "known": "this time",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1501L02U02",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "trust you",
+        "legoId": "S0283L02",
+        "target": " ymddiried ynddoch chi",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1501L02",
+        "target": " ymddiried ynddoch chi",
+        "known": "trust you",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01U04",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a good idea",
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "can I ask",
+        "legoId": "S1119L01",
+        "target": " ga i ofyn",
+        "isGhost": false
+       },
+       {
+        "known": "why",
+        "legoId": "S0282L01",
+        "target": " pam",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "known": "a good idea",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " ga",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " i",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " ofyn",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0282L01",
+        "target": " pam",
+        "known": "why",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "?",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1435L01U01",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "fedran",
+        "isGhost": true
+       },
+       {
+        "known": "them",
+        "legoId": "S0151L02",
+        "target": " nhw",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       },
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": " medran, mi fedran nhw",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "fedran",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": " nhw",
+        "known": "them",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "?",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S1435L01",
+        "target": " medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01B01",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a good idea",
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "known": "a good idea",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1362L02U02",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "rather quiet",
+        "legoId": "S1362L02",
+        "target": " reit ddistaw",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1362L02",
+        "target": " reit ddistaw",
+        "known": "really quiet",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1450L02U04",
+      "before": [
+       {
+        "known": "yes they could",
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "isGhost": false
+       },
+       {
+        "known": "to catch the train",
+        "legoId": "S1450L02",
+        "target": " ddal y trên",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1435L01",
+        "target": "medran, mi fedran nhw",
+        "known": "yes, they could",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1450L02",
+        "target": " ddal y trên",
+        "known": "to catch the train",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1456L03U04",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "very likely",
+        "legoId": "S1456L03",
+        "target": " debygol iawn",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "because",
+        "legoId": "S0031L01",
+        "target": " achos",
+        "isGhost": false
+       },
+       {
+        "known": "there wasn’t",
+        "legoId": "S1279L02",
+        "target": " doedd ’na ddim",
+        "isGhost": false
+       },
+       {
+        "known": "much time left",
+        "legoId": "S1279L03",
+        "target": " llawer o amser ar ôl",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1456L03",
+        "target": " debygol iawn",
+        "known": "very likely",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0031L01",
+        "target": " achos",
+        "known": "because",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1279L02",
+        "target": " doedd ’na ddim",
+        "known": "there wasn’t",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1279L03",
+        "target": " llawer o amser ar ôl",
+        "known": "much time left",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1272L03U01",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " swnio",
+        "isGhost": true
+       },
+       {
+        "known": "like a great idea",
+        "legoId": "S1272L03",
+        "target": " fel syniad gwych",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " swnio",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S1272L03",
+        "target": " fel syniad gwych",
+        "known": "like a great idea",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01U02",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a surprise",
+        "legoId": "S1130L02",
+        "target": " syndod",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "I wasn’t expecting it",
+        "legoId": "S1112L03",
+        "target": " do’n i ddim yn disgwyl o",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S1130L02",
+        "target": " syndod",
+        "known": "a surprise",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S1112L03",
+        "target": " do’n i ddim yn disgwyl o",
+        "known": "I wasn’t expecting it",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01U05",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "a good idea",
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "I’d like",
+        "legoId": "S0025L01",
+        "target": " liciwn i",
+        "isGhost": false
+       },
+       {
+        "known": "to relax",
+        "legoId": "S0106L01",
+        "target": " ymlacio",
+        "isGhost": false
+       },
+       {
+        "known": "tonight",
+        "legoId": "S0089L02",
+        "target": " heno",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0310L01",
+        "target": " syniad da",
+        "known": "a good idea",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0025L01",
+        "target": " liciwn i",
+        "known": "I’d like",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0106L01",
+        "target": " ymlacio",
+        "known": "to relax",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0089L02",
+        "target": " heno",
+        "known": "tonight",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1189L01U03",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " llai",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " cyffrous",
+        "isGhost": true
+       },
+       {
+        "known": "but",
+        "legoId": "S0307L03",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "it’s more important",
+        "legoId": "S1137L01",
+        "target": " mae’n bwysicach",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": " llai",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " cyffrous",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0011L01",
+        "target": " ond",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1137L01",
+        "target": " mae’n bwysicach",
+        "known": "it’s more important",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "cym_nv2_for_eng:S1247L02U01",
+      "before": [
+       {
+        "known": "yes that’s",
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "isGhost": false
+       },
+       {
+        "known": "fairly good",
+        "legoId": "S0238L01",
+        "target": " eitha’ da",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S1189L01",
+        "target": "ia, mae hynna’n",
+        "known": "yes, that’s",
+        "isGhost": false
+       },
+       {
+        "legoId": "S1247L02",
+        "target": " eitha’ da",
+        "known": "fairly good",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1247L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "fairly good",
+       "legoId": "S0238L01",
+       "target": " eitha’ da",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " llai",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cyffrous",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0307L03",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "it’s more important",
+       "legoId": "S1137L01",
+       "target": " mae’n bwysicach",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a good idea",
+       "legoId": "S0310L01",
+       "target": " syniad da",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "I’d like",
+       "legoId": "S0025L01",
+       "target": " liciwn i",
+       "isGhost": false
+      },
+      {
+       "known": "to relax",
+       "legoId": "S0106L01",
+       "target": " ymlacio",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0089L02",
+       "target": " heno",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a surprise",
+       "legoId": "S1130L02",
+       "target": " syndod",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "I wasn’t expecting it",
+       "legoId": "S1112L03",
+       "target": " do’n i ddim yn disgwyl o",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1272L03U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " swnio",
+       "isGhost": true
+      },
+      {
+       "known": "like a great idea",
+       "legoId": "S1272L03",
+       "target": " fel syniad gwych",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1456L03U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "very likely",
+       "legoId": "S1456L03",
+       "target": " debygol iawn",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "because",
+       "legoId": "S0031L01",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "there wasn’t",
+       "legoId": "S1279L02",
+       "target": " doedd ’na ddim",
+       "isGhost": false
+      },
+      {
+       "known": "much time left",
+       "legoId": "S1279L03",
+       "target": " llawer o amser ar ôl",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2413
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1450L02U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to catch the train",
+       "legoId": "S1450L02",
+       "target": " ddal y trên",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2403
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1362L02U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "rather quiet",
+       "legoId": "S1362L02",
+       "target": " reit ddistaw",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a good idea",
+       "legoId": "S0310L01",
+       "target": " syniad da",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "fedran",
+       "isGhost": true
+      },
+      {
+       "known": "them",
+       "legoId": "S0151L02",
+       "target": " nhw",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      },
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": " medran, mi fedran nhw",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a good idea",
+       "legoId": "S0310L01",
+       "target": " syniad da",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "can I ask",
+       "legoId": "S1119L01",
+       "target": " ga i ofyn",
+       "isGhost": false
+      },
+      {
+       "known": "why",
+       "legoId": "S0282L01",
+       "target": " pam",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1501L02U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "trust you",
+       "legoId": "S0283L02",
+       "target": " ymddiried ynddoch chi",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1318L02U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a good idea",
+       "legoId": "S0310L01",
+       "target": " syniad da",
+       "isGhost": false
+      },
+      {
+       "known": "this time",
+       "legoId": "S1318L02",
+       "target": " y tro ’ma",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1248L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "complete rubbish",
+       "legoId": "S0239L01",
+       "target": " sothach llwyr",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "thank you",
+       "legoId": "S0057L01",
+       "target": "diolch yn fawr",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": " ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " help",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " mawr",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01B04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a surprise",
+       "legoId": "S1130L02",
+       "target": " syndod",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "she said",
+       "legoId": "S0080L01",
+       "target": "ddudodd hi",
+       "isGhost": false
+      },
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": " ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a good idea",
+       "legoId": "S0310L01",
+       "target": " syniad da",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1456L03B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "very likely",
+       "legoId": "S1456L03",
+       "target": " debygol iawn",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2413
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1466L02U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "throw",
+       "legoId": "S0261L02",
+       "target": " daflu",
+       "isGhost": false
+      },
+      {
+       "known": "a book",
+       "legoId": "S1164L01",
+       "target": " llyfr",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1438L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "they didn’t want",
+       "legoId": "S0184L03",
+       "target": " doeddan nhw ddim isio",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L02U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to find out",
+       "legoId": "S0246L01",
+       "target": " ffeindio allan",
+       "isGhost": false
+      },
+      {
+       "known": "if they wanted to",
+       "legoId": "S1435L02",
+       "target": " tasen nhw isio",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to visit us",
+       "legoId": "S1428L01",
+       "target": " ymweld â ni",
+       "isGhost": false
+      },
+      {
+       "known": "on Tuesday",
+       "legoId": "S0232L01",
+       "target": " ddydd Mawrth",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": "ond",
+       "isGhost": false
+      },
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": " medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "win",
+       "legoId": "S0304L03",
+       "target": " ennill",
+       "isGhost": false
+      },
+      {
+       "known": "everything",
+       "legoId": "S0171L01",
+       "target": " popeth",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to lead the way",
+       "legoId": "S1416L02",
+       "target": " arwain y ffordd",
+       "isGhost": false
+      },
+      {
+       "known": "next year",
+       "legoId": "S1176L03",
+       "target": " flwyddyn nesa’",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "because",
+       "legoId": "S0031L01",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "they’ll be ready",
+       "legoId": "S1431L03",
+       "target": " byddan nhw’n barod",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "they don’t need",
+       "legoId": "S1420L01",
+       "target": " dydyn nhw ddim angen",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01B04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": "ond",
+       "isGhost": false
+      },
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": " medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to stop",
+       "legoId": "S0031L02",
+       "target": " stopio",
+       "isGhost": false
+      },
+      {
+       "known": "for food",
+       "legoId": "S1402L03",
+       "target": " am fwyd",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to sit down",
+       "legoId": "S1303L02",
+       "target": " eistedd i lawr",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": "medran, mi fedran nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to find out",
+       "legoId": "S0246L01",
+       "target": " ffeindio allan",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": "ond",
+       "isGhost": false
+      },
+      {
+       "known": "yes they could",
+       "legoId": "S1435L01",
+       "target": " medran, mi fedran nhw",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "of course",
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": " ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "what",
+       "legoId": "S0010L01",
+       "target": " beth",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " da",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ddudodd",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " o",
+       "isGhost": true
+      },
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": " ia, mae hynna’n",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " garedig",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " iawn",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ohonot",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ti",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2413
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1271L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a good idea",
+       "legoId": "S0310L01",
+       "target": " syniad da",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " fyddet",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ti’n",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " licio",
+       "isGhost": true
+      },
+      {
+       "known": "to use",
+       "legoId": "S1121L02",
+       "target": " defnyddio",
+       "isGhost": false
+      },
+      {
+       "known": "your car",
+       "legoId": "S1121L03",
+       "target": " dy gar",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1203L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yes that’s",
+       "legoId": "S1189L01",
+       "target": "ia, mae hynna’n",
+       "isGhost": false
+      },
+      {
+       "known": "a good idea",
+       "legoId": "S0310L01",
+       "target": " syniad da",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0307L03",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "what would you do?",
+       "legoId": "S0231L01",
+       "target": " be’ fyddet ti’n gwneud?",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2186
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1501L02U02",
+    "set": {
+     "known_text": "yes they could trust you"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1466L02U07",
+    "set": {
+     "known_text": "yes they could throw a book"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1450L02U04",
+    "set": {
+     "known_text": "yes they could catch the train"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1438L01U01",
+    "set": {
+     "known_text": "yes they could but they didn’t want to"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L02U06",
+    "set": {
+     "known_text": "yes they could find out if they wanted to"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U06",
+    "set": {
+     "known_text": "yes they could visit us on Tuesday"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U05",
+    "set": {
+     "known_text": "but yes they could win everything"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U04",
+    "set": {
+     "known_text": "yes they could lead the way next year"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U03",
+    "set": {
+     "known_text": "yes they could because they’ll be ready"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U02",
+    "set": {
+     "known_text": "yes they could but they don’t need to"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01U01",
+    "set": {
+     "known_text": "could they? yes they could"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01B04",
+    "set": {
+     "known_text": "but yes they could stop for food"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01B03",
+    "set": {
+     "known_text": "yes they could sit down"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01B02",
+    "set": {
+     "known_text": "yes they could find out"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1435L01B01",
+    "set": {
+     "known_text": "but yes they could"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "46fd0fde-2497-40c2-b2bf-46faaca6c3f5",
+    "set": {
+     "known_text": "yes they could"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1272L03U03",
+    "set": {
+     "known_text": "that sounds like a great idea thank you"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01U06",
+    "set": {
+     "known_text": "of course, yes that’s a good thing"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01U01",
+    "set": {
+     "known_text": "he said yes that’s very kind of you"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_nv2_for_eng:S1189L01B03",
+    "set": {
+     "known_text": "thank you, yes that’s a big help"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "4099b6e5-5cc8-4dcb-aeeb-22110d8b6192",
+    "set": {
+     "known_text": "yes that’s"
+    }
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "092fbd87-7b8a-4bc5-94d6-f9d3f30236d6",
+    "set": {
+     "text": "yes they could trust you"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "c09ecd24-e088-4f0a-be76-1fb1418f0ca7",
+    "set": {
+     "text": "yes they could throw a book"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "df2b94b9-1950-4535-95d3-af68cd5b5ac2",
+    "set": {
+     "text": "yes they could catch the train"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "9be2cec3-f5f6-4b01-ad1a-7399a5be8bcc",
+    "set": {
+     "text": "yes they could but they didn’t want to"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "615a69d8-4fff-47c5-9889-647570326e44",
+    "set": {
+     "text": "yes they could find out if they wanted to"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "47b5c25c-73f9-4201-b820-e76443f57f74",
+    "set": {
+     "text": "yes they could visit us on Tuesday"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "405b686f-deb4-497b-926b-97e6d1990dbd",
+    "set": {
+     "text": "but yes they could win everything"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "5f8909b6-fa7a-4ce6-8935-7dad68ea5fe9",
+    "set": {
+     "text": "yes they could lead the way next year"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "d1cf9bd5-dd51-4a1e-a57d-4440483a761a",
+    "set": {
+     "text": "yes they could because they’ll be ready"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "974f230a-4cf9-4b92-8393-2745dfe0e38d",
+    "set": {
+     "text": "yes they could but they don’t need to"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "c9db692c-c0e4-4915-a82a-a34a96129598",
+    "set": {
+     "text": "could they? yes they could"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "f0e508dc-128b-4316-a5e8-a180ce634e72",
+    "set": {
+     "text": "but yes they could stop for food"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "20e3b716-72f8-4363-a72e-62928a269b60",
+    "set": {
+     "text": "yes they could sit down"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "e7d90e70-7ad9-4532-a23f-7b8538a61ca1",
+    "set": {
+     "text": "yes they could find out"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "488f3b1e-48a8-4ab8-b05e-b4da1ea6ae34",
+    "set": {
+     "text": "but yes they could"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "eb702b5a-6655-4513-8a44-5af56c100728",
+    "set": {
+     "text": "that sounds like a great idea thank you"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "db1562af-0d1d-41bd-a882-bf5a1234b9a1",
+    "set": {
+     "text": "of course, yes that’s a good thing"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "4bb5d049-bf48-45ae-92ee-d26f831536a6",
+    "set": {
+     "text": "he said yes that’s very kind of you"
+    },
+    "restore": true
+   },
+   {
+    "op": "audio.update",
+    "audio_id": "d541043a-6783-4d99-9b16-4518aee59487",
+    "set": {
+     "text": "thank you, yes that’s a big help"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

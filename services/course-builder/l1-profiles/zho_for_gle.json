@@ -1,0 +1,526 @@
+{
+  "course_code": "zho_for_gle",
+  "target_lang": "zho",
+  "known_lang": "gle",
+  "known_profile_version": "246ad36255bd",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing_possession",
+      "target_forms": [
+        "我不知道",
+        "不知道"
+      ],
+      "example_known": "Níl a fhios agam.",
+      "example_target": "我不知道。",
+      "why": "Chinese uses a plain 'I not know' verb, with no knowledge 'at' anyone, so one fixed chunk does the job."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "我听不懂",
+        "我不懂",
+        "听不懂"
+      ],
+      "example_known": "Ní thuigim thú.",
+      "example_target": "我听不懂。",
+      "why": "听不懂 ('listen-not-understand') is the stock breakdown signal and needs no object or tense."
+    },
+    {
+      "id": "ask_repeat",
+      "target_forms": [
+        "什么？",
+        "请再说一遍",
+        "再说一遍"
+      ],
+      "example_known": "Abair arís é, le do thoil.",
+      "example_target": "请再说一遍。",
+      "why": "This is a fixed chunk, 'please again say one time', and 什么？ covers the quick 'Céard?'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "请说慢一点",
+        "慢一点"
+      ],
+      "example_known": "Níos moille, le do thoil.",
+      "example_target": "请说慢一点。",
+      "why": "慢一点 ('slow a bit') maps directly onto 'níos moille'."
+    },
+    {
+      "id": "learner_status",
+      "target_forms": [
+        "我在学中文",
+        "我的中文不好",
+        "我会说一点中文"
+      ],
+      "example_known": "Táim ag foghlaim.",
+      "example_target": "我在学中文。",
+      "why": "在 + verb mirrors 'ag + verbal noun', so the progressive feels native."
+    },
+    {
+      "id": "check_understood",
+      "target_forms": [
+        "你懂吗？",
+        "明白吗？",
+        "对吗？"
+      ],
+      "example_known": "An dtuigeann tú?",
+      "example_target": "你懂吗？",
+      "why": "A statement plus a final 吗 replaces the fronted 'An'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "……中文怎么说？",
+        "这个叫什么？"
+      ],
+      "example_known": "Conas a deir tú 'cupán'?",
+      "example_target": "'cupán'中文怎么说？",
+      "why": "The thing goes first, then the fixed tail 中文怎么说, so there is nothing to conjugate."
+    },
+    {
+      "id": "hesitation_fillers",
+      "target_forms": [
+        "那个",
+        "嗯",
+        "就是"
+      ],
+      "example_known": "Bhuel… an rud sin…",
+      "example_target": "嗯……那个……",
+      "why": "那个 is the universal floor-holder, exactly like 'an rud sin'."
+    },
+    {
+      "id": "want_with_le_or_o",
+      "target_forms": [
+        "我要……",
+        "我想……",
+        "你要……吗？"
+      ],
+      "example_known": "Ba mhaith liom tae.",
+      "example_target": "我要茶。",
+      "why": "要 is a plain verb 'want', so there is no 'le'/'ó' preposition to choose."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "……在哪儿？",
+        "……在哪里？"
+      ],
+      "example_known": "Cá bhfuil an leithreas?",
+      "example_target": "厕所在哪儿？",
+      "why": "The thing goes first and 'where' stays at the end, so there is no fronted 'Cá'."
+    },
+    {
+      "id": "how_much",
+      "target_forms": [
+        "多少钱？",
+        "这个多少钱？"
+      ],
+      "example_known": "Cé mhéad atá air?",
+      "example_target": "这个多少钱？",
+      "why": "多少钱 is one frozen chunk."
+    },
+    {
+      "id": "can_i_permission",
+      "target_forms": [
+        "我可以……吗？",
+        "可以吗？",
+        "能……吗？"
+      ],
+      "example_known": "An féidir liom suí anseo?",
+      "example_target": "我可以坐这儿吗？",
+      "why": "可以 + verb + 吗 directly parallels 'An féidir liom' + verb."
+    },
+    {
+      "id": "whats_going_on",
+      "target_forms": [
+        "怎么了？",
+        "这是什么？",
+        "发生什么事了？"
+      ],
+      "example_known": "Cad atá ar siúl?",
+      "example_target": "怎么了？",
+      "why": "怎么了 is the everyday 'what's up/what happened'."
+    },
+    {
+      "id": "politeness_markers",
+      "target_forms": [
+        "请……",
+        "谢谢",
+        "谢谢你",
+        "非常感谢"
+      ],
+      "example_known": "Go raibh maith agat.",
+      "example_target": "谢谢。",
+      "why": "请 goes BEFORE the verb rather than tagging on like 'le do thoil'; 谢谢 is fixed."
+    },
+    {
+      "id": "get_attention",
+      "target_forms": [
+        "你好",
+        "请问",
+        "不好意思"
+      ],
+      "example_known": "Gabh mo leithscéal, cá bhfuil an stáisiún?",
+      "example_target": "请问，车站在哪儿？",
+      "why": "请问 ('may I ask') is the standard opener before a question."
+    },
+    {
+      "id": "need_must",
+      "target_forms": [
+        "我得……",
+        "我要……",
+        "我需要……"
+      ],
+      "example_known": "Caithfidh mé imeacht.",
+      "example_target": "我得走了。",
+      "why": "得/需要 are simple preverbal helpers, with nothing like 'Tá orm'."
+    },
+    {
+      "id": "have_possession",
+      "target_forms": [
+        "你有……吗？",
+        "我有……",
+        "我没有……"
+      ],
+      "example_known": "An bhfuil airgead agat?",
+      "example_target": "你有钱吗？",
+      "why": "有 is a plain verb 'have', so the 'agam' preposition disappears; its negative is always 没有."
+    },
+    {
+      "id": "when_time",
+      "target_forms": [
+        "什么时候……？",
+        "几点……？"
+      ],
+      "example_known": "Cén t-am a fhágann an bus?",
+      "example_target": "公共汽车几点走？",
+      "why": "The time question sits before the verb, inside the sentence."
+    },
+    {
+      "id": "verb_echo_yes_no",
+      "target_forms": [
+        "是／不是",
+        "有／没有",
+        "要／不要",
+        "对／不对",
+        "可以／不可以"
+      ],
+      "example_known": "An bhfuil tú tuirseach? — Tá.",
+      "example_target": "你累吗？— 累。",
+      "why": "Chinese also answers by echoing the verb, which is a perfect transfer from Irish."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "对",
+        "对对对",
+        "没错",
+        "当然",
+        "好的"
+      ],
+      "example_known": "Go díreach!",
+      "example_target": "对对对！",
+      "why": "对 covers 'Is fíor duit'."
+    },
+    {
+      "id": "reactions_exclamations",
+      "target_forms": [
+        "真的吗？",
+        "太好了！",
+        "天哪！",
+        "不会吧！",
+        "真棒！"
+      ],
+      "example_known": "Dáiríre?",
+      "example_target": "真的吗？",
+      "why": "These are short frozen chunks that need no grammar."
+    },
+    {
+      "id": "echo_tag_questions",
+      "target_forms": [
+        "……，是吧？",
+        "……，对吧？",
+        "……，对不对？"
+      ],
+      "example_known": "Tá sé fuar, nach bhfuil?",
+      "example_target": "今天很冷，对吧？",
+      "why": "One invariable tag replaces the verb-matched 'nach bhfuil/nach raibh'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "嗯",
+        "对",
+        "是吗？",
+        "哦"
+      ],
+      "example_known": "Mm… Ó?",
+      "example_target": "嗯……是吗？",
+      "why": "嗯 and 是吗 keep the speaker going."
+    },
+    {
+      "id": "giving_opinion_softly",
+      "target_forms": [
+        "我觉得……",
+        "我想……",
+        "可能……"
+      ],
+      "example_known": "Sílim go bhfuil sé daor.",
+      "example_target": "我觉得很贵。",
+      "why": "我觉得 + clause works like 'Sílim', and no 'go' linker is needed."
+    },
+    {
+      "id": "adding_thought",
+      "target_forms": [
+        "还有",
+        "但是",
+        "可是",
+        "也",
+        "不过"
+      ],
+      "example_known": "Agus rud eile…",
+      "example_target": "还有……",
+      "why": "还有 adds a point and 但是 contrasts; 也 sits before the verb."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "你呢？",
+        "你觉得呢？",
+        "你觉得怎么样？"
+      ],
+      "example_known": "Agus tusa?",
+      "example_target": "你呢？",
+      "why": "The 呢 tag passes the turn back in one syllable."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "那",
+        "所以",
+        "反正",
+        "好",
+        "那么"
+      ],
+      "example_known": "Ar aon nós…",
+      "example_target": "反正……",
+      "why": "Sentence-initial 那/好 steers topic shifts just like 'bhuel/anois'."
+    },
+    {
+      "id": "understatement_litotes",
+      "target_forms": [
+        "还不错",
+        "不错",
+        "还可以",
+        "没问题"
+      ],
+      "example_known": "Níl sé go dona.",
+      "example_target": "还不错。",
+      "why": "Chinese also praises by negated understatement (不错), so the habit transfers."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "modifier_before_noun",
+      "label": "Modifiers precede the noun",
+      "weight": 5,
+      "cue": "的",
+      "example": "我朋友的书",
+      "why": "Irish puts adjectives and genitives after the noun (leabhar mo charad); Chinese reverses this."
+    },
+    {
+      "id": "svo_order",
+      "label": "Subject before verb",
+      "weight": 4,
+      "cue": "我[是要有想去吃]",
+      "example": "我吃饭",
+      "why": "Irish is verb-first, so learners will want to start with the verb."
+    },
+    {
+      "id": "time_place_preverbal",
+      "label": "Time and place before the verb",
+      "weight": 4,
+      "cue": "在.{1,4}[吃学买看住工]",
+      "example": "我在家吃饭",
+      "why": "In Irish, place and time phrases follow the verb and object."
+    },
+    {
+      "id": "question_particle_end",
+      "label": "吗 at the end, not An at the front",
+      "weight": 3,
+      "cue": "吗",
+      "example": "你好吗？",
+      "why": "Irish marks questions up front with An/Nach; the Chinese marker comes last."
+    },
+    {
+      "id": "wh_in_situ",
+      "label": "Question words stay in place",
+      "weight": 3,
+      "cue": "什么|哪|谁|几|怎么",
+      "example": "你叫什么？",
+      "why": "Irish fronts Cad/Cá/Cé, but Chinese leaves the question word where the answer goes."
+    },
+    {
+      "id": "measure_words",
+      "label": "Classifiers between number and noun",
+      "weight": 4,
+      "cue": "[一两三几这那][个本杯张只位件]",
+      "example": "一杯茶",
+      "why": "Irish numbers attach directly to the noun, so classifiers have no model."
+    },
+    {
+      "id": "bu_vs_mei",
+      "label": "Two negators",
+      "weight": 3,
+      "cue": "没|不",
+      "example": "我没有钱／我不要",
+      "why": "Irish has one negator, ní/níl, while Chinese splits 不 and 没."
+    },
+    {
+      "id": "adjective_no_copula",
+      "label": "Adjectives take 很, not 是",
+      "weight": 4,
+      "cue": "很",
+      "example": "我很累",
+      "why": "Irish learners will want 是 for 'tá'; it maps to 很 + adjective, with 是 reserved for 'is' identity."
+    },
+    {
+      "id": "le_aspect",
+      "label": "了 marks completion or change, not tense",
+      "weight": 4,
+      "cue": "了",
+      "example": "我吃了",
+      "why": "Irish marks past in the verb form; 了 is placed after the verb or at the end and is often optional."
+    },
+    {
+      "id": "you_merges_agam_ann",
+      "label": "有 covers both 'agam' and 'ann'",
+      "weight": 2,
+      "cue": "有",
+      "example": "这儿有咖啡",
+      "why": "Irish separates possession (agam) from existence (ann); Chinese uses 有 for both."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "lexical_tones",
+      "label": "Four lexical tones",
+      "weight": 5,
+      "cue": "[一-龥]",
+      "example": "妈麻马骂",
+      "why": "Irish pitch is intonational only, so tone distinctions are a cliff for both production and listening."
+    },
+    {
+      "id": "question_intonation_vs_tone",
+      "label": "Question rise overriding tone",
+      "weight": 4,
+      "cue": "吗",
+      "example": "你是老师吗？",
+      "why": "Irish question intonation will flatten or distort the final tones."
+    },
+    {
+      "id": "third_tone_sandhi",
+      "label": "Third-tone sandhi",
+      "weight": 3,
+      "cue": "你好|很好|可以|我想|洗手",
+      "example": "你好 (ní hǎo)",
+      "why": "The first of two third tones becomes rising, a rule that has no Irish model."
+    },
+    {
+      "id": "retroflex_series",
+      "label": "Retroflex zh ch sh r",
+      "weight": 4,
+      "cue": "[是十吃知这中出说人热日书茶]",
+      "example": "吃",
+      "why": "Irish has no retroflexes; learners substitute slender [ʃ]/[tʃ] or the Irish r."
+    },
+    {
+      "id": "alveolopalatal_jqx",
+      "label": "j q x versus sh/zh",
+      "weight": 4,
+      "cue": "[谢想学小请去今几见钱星]",
+      "example": "谢谢",
+      "why": "Irish slender s [ʃ] pulls x toward sh, so x/sh and j/zh merge."
+    },
+    {
+      "id": "aspiration_contrast",
+      "label": "Aspirated versus unaspirated stops",
+      "weight": 3,
+      "cue": "[不怕的他高看对太饺巧]",
+      "example": "不 bù／怕 pà",
+      "why": "The Chinese contrast is aspiration, not voicing, so Irish b/p habits blur it."
+    },
+    {
+      "id": "front_rounded_u",
+      "label": "ü vowel",
+      "weight": 3,
+      "cue": "[去女绿鱼雨学月]",
+      "example": "女",
+      "why": "Irish has no front rounded vowel and substitutes [u] or [i]."
+    },
+    {
+      "id": "apical_vowels",
+      "label": "Buzzing vowels after z c s / zh ch sh r",
+      "weight": 3,
+      "cue": "[字四子次是知吃日词死]",
+      "example": "四",
+      "why": "These syllabic 'i' sounds don't exist in Irish and come out as [iː]."
+    },
+    {
+      "id": "neutral_tone",
+      "label": "Neutral-tone particles",
+      "weight": 2,
+      "cue": "[吗呢吧了的子们]",
+      "example": "我的",
+      "why": "These should be light and toneless, but learners give them full stress."
+    },
+    {
+      "id": "z_c_affricates",
+      "label": "Initial ts / tsʰ",
+      "weight": 2,
+      "cue": "[在再做最菜次从早]",
+      "example": "菜",
+      "why": "Irish has no word-initial ts affricate and substitutes s or t."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "不|没",
+      "note": "不 versus 没 (with 有 and for completed actions) is a split that Irish's single ní/níl doesn't prepare for."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "吗|不是|不要|没有|不对",
+      "note": "A final 吗 or V-not-V replaces fronted An, and echo answers transfer well from Irish."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "是|很",
+      "note": "Irish is/tá maps neatly onto 是 (identity) versus 很 + adjective (state), but learners will overuse 是."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "了|过",
+      "note": "There is no past verb form; aspectual 了/过 and time words replace the inflected past."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "有",
+      "note": "有 covers both 'tá … ann' and 'tá … agam', which is simpler than Irish."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "在",
+      "note": "在 is the verb 'be at' and also a preverbal place marker, so place moves before the main verb."
+    }
+  },
+  "version": "53ad61543fd5",
+  "generated": {
+    "stage_key": "f5f7c45b4b6b0c7607ddf4bc89563c60c82fd15b8bbb563d81b57b7eb89220db",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

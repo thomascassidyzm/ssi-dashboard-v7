@@ -235,6 +235,7 @@
                 <p v-if="startKindWords" class="line-kind">{{ startKindWords }}</p>
                 <p class="ready-line" data-test="ready-line">{{ plainText(startLine.text) }}</p>
                 <p v-if="startLine.knownText" class="line-known">{{ plainText(startLine.knownText) }}</p>
+                <p v-if="pinWhy(startLine)" class="pin-why" data-test="pin-why">{{ pinWhy(startLine) }}</p>
                 <!-- EDIT THIS LINE (Aran, 2026-10-15, job #709): Tom, Aran and Kai only — the server
                      decides (lineEditor), and it is never on the stage while the mic is live. -->
                 <button v-if="lineEditor && isRowLine(startLine)" type="button" class="ble-open" data-test="admin-edit-line" @click="openLineEditor(startLine)">Edit this line</button>
@@ -310,6 +311,8 @@
               </p>
               <p v-if="editError" class="note error">{{ editError }}</p>
               <p v-if="current?.knownText" class="line-known">{{ plainText(current.knownText) }}</p>
+              <!-- WHY A PINNED LINE IS BACK (Aran, 2026-12-07, cs #633·AQ): "<reason> · <D Mon>", nothing when no reason. -->
+              <p v-if="pinWhy(current)" class="pin-why" data-test="pin-why">{{ pinWhy(current) }}</p>
               <!-- The line being read never carries a VERDICT on an earlier take of it (Tom,
                    2026-09-02). A refusal is not a verdict on a stored take — nothing was stored —
                    so a refused line says why in one small line, under the words, never over them
@@ -599,6 +602,7 @@
                   <span class="bl-words">
                     <span class="bl-text">{{ plainText(l.text) }}</span>
                     <span v-if="l.knownText" class="bl-known">{{ plainText(l.knownText) }}</span>
+                    <span v-if="pinWhy(l)" class="bl-pin-why" data-test="batch-pin-why">{{ pinWhy(l) }}</span>
                   </span>
                 </button>
                 <button v-if="hasTake(l)" type="button" class="bl-play" :class="{ on: playingId === l.id }"
@@ -866,7 +870,7 @@ import { mergeRerecord, oldRefusedIds, alsoIds } from './recordist/rerecord-list
 // The re-record card's batch (job #788): services/voice-engine/booth-rerecord.cjs RERECORD_TRACK.
 const RERECORD_TRACK = 'rerecord'
 import { allowIdleReload, holdReload } from '@/router/versionReload'
-import { loadUnticked, saveUnticked, loadSummarySnapshot, saveSummarySnapshot, keepListedSections, withDeviceTakes, loadPlaces, savePlaces, placeFromEntry, creditLoadedBatch, nextBatchAfter } from './recordist/booth-home.js'
+import { loadUnticked, saveUnticked, loadSummarySnapshot, saveSummarySnapshot, keepListedSections, withDeviceTakes, loadPlaces, savePlaces, placeFromEntry, creditLoadedBatch, nextBatchAfter, pinWhy } from './recordist/booth-home.js'
 import { headerLanguage } from './recordist/booth-tabs.js'
 import { micSignal as micSignalFor } from './recordist/mic-signal.js'
 import { fetchWithTimeoutRetry, LoadTimeoutError } from './recordist/fetch-with-timeout.js'
@@ -2314,6 +2318,12 @@ const safetyBanner = computed(() => {
   }
   // Never null (Aran, job #340): the line is always on screen, so uploads catching up changes its
   // words and colour but never its height — nothing below it jumps.
+  // THE BANNER NEVER CONTRADICTS THE CARD (cs #622·AQ, Aran 2026-12-07): while the re-record card
+  // lists takes the server confirmed did not save, the banner does not say "All takes uploaded".
+  const notSaved = rerecordRows.value.filter(r => r.why === 'refused').length
+  if (notSaved > 0) {
+    return { cls: 'done', head: 'Nothing waiting to upload', detail: `${notSaved} ${notSaved === 1 ? "take didn't" : "takes didn't"} save: ${notSaved === 1 ? 'it is' : 'they are'} on the Re-record card below.` }
+  }
   return { cls: 'done', head: 'All takes uploaded, brilliant work!', detail: 'Everything you have recorded is safely on the server.' }
 })
 
@@ -3779,6 +3789,11 @@ watch([phase, () => (queue.refusedTakes ? queue.refusedTakes.value.length : 0), 
 // The server's skips and text changes (/rerecord), with this device's refused takes merged in
 // and anything still uploading or saved since taken off (recordist/rerecord-list.js).
 const rerecordServer = ref({ items: [], recordedAlso: [], goneAlso: [] })
+// NO "DIDN'T SAVE" BEFORE THE SERVER HAS ANSWERED (cs #617·AQ, Aran 2026-12-07 17:05 UK): on open the
+// card drew this device's 6 refused copies as "6 didn't save" under "All takes uploaded", and ~6 s
+// later the /rerecord answer showed their lines were recorded since or no longer his ("Clear old
+// ones (4)"). The card waits for that answer (or its failure) before it draws anything.
+const rerecordReadyFor = ref(null)
 // Refused takes whose line the full queue no longer holds: old, not misses.
 const goneRefusedIds = computed(() => goneRefusedLineIds({
   // The batch's own server answer first (it is what the batch will open), the full queue second.
@@ -3788,7 +3803,7 @@ const goneRefusedIds = computed(() => goneRefusedLineIds({
   batchLines: lines.value,
   placed: places.value,
 }))
-const oldRefusedList = computed(() => oldRefusedIds({
+const oldRefusedList = computed(() => rerecordReadyFor.value !== props.voiceId ? [] : oldRefusedIds({
   serverItems: rerecordServer.value.items,
   recordedAlso: rerecordServer.value.recordedAlso,
   refusedTakes: (queue.refusedTakes && queue.refusedTakes.value) || [],
@@ -3810,7 +3825,7 @@ async function playRefused(lineId) {
   refusedPlayer = new Audio(URL.createObjectURL(blob))
   refusedPlayer.play().catch(() => {})
 }
-const rerecordRows = computed(() => mergeRerecord({
+const rerecordRows = computed(() => rerecordReadyFor.value !== props.voiceId ? [] : mergeRerecord({
   goneIds: goneRefusedIds.value,
   serverItems: rerecordServer.value.items,
   recordedAlso: rerecordServer.value.recordedAlso,
@@ -3819,6 +3834,7 @@ const rerecordRows = computed(() => mergeRerecord({
   saved: queue.saved,
 }))
 let rerecordFor = null
+let rerecordRetries = 0
 async function refreshRerecord() {
   const voiceId = props.voiceId
   const also = alsoIds(queue.refusedTakes && queue.refusedTakes.value)
@@ -3833,11 +3849,23 @@ async function refreshRerecord() {
       rerecordFor = voiceId
       rerecordServer.value = { items: data.items, recordedAlso: Array.isArray(data.recordedAlso) ? data.recordedAlso : [], goneAlso: Array.isArray(data.goneAlso) ? data.goneAlso : [] }
       if (data.fresh === false) setTimeout(() => { if (phase.value === 'home') refreshRerecord() }, 4000)
+      // Answered: the card may draw now.
+      rerecordReadyFor.value = voiceId
+      rerecordRetries = 0
+      return
     }
-  } catch { /* the card waits for the next visit home; nothing else depends on it */ }
+  } catch { /* falls through to the quiet retry below */ }
+  // FAILED: NO ALARM (cs #622·AQ, Aran 2026-12-07). A failed read never falls back to this device's own
+  // refused copies drawn as "didn't save" — those were the false 6. The card stays undrawn and the
+  // read is tried again quietly (three times, then on the next visit home).
+  if (voiceId === props.voiceId && rerecordRetries < 3) {
+    rerecordRetries += 1
+    setTimeout(() => { if (phase.value === 'home' && props.voiceId === voiceId) refreshRerecord() }, 5000)
+  }
 }
 watch([phase, () => props.voiceId], () => {
-  if (rerecordFor !== props.voiceId) rerecordServer.value = { items: [], recordedAlso: [], goneAlso: [] }
+  if (rerecordFor !== props.voiceId) { rerecordServer.value = { items: [], recordedAlso: [], goneAlso: [] }; rerecordReadyFor.value = null }
+  rerecordRetries = 0
   if (phase.value === 'home') refreshRerecord()
 }, { immediate: true })
 function openRerecord() { goToAddress({ track: RERECORD_TRACK, batch: '1' }) }
@@ -4580,6 +4608,11 @@ onDeactivated(() => {
 .refused-go { background: none; border: 0; padding: 0; font: inherit; font-weight: 700; color: inherit; text-decoration: underline; cursor: pointer; }
 .refused-go:disabled { opacity: 0.5; cursor: default; }
 .refused-why { margin: 0.5rem 0 0; font-size: 0.85rem; color: #fca5a5; }
+/* WHY A PINNED LINE IS BACK (cs #633·AQ): one small muted line under the words; wraps, never pushes the controls sideways. */
+.pin-why { margin: 0.5rem 0 0; font-size: 0.85rem; line-height: 1.35; color: #a3a3a3; overflow-wrap: anywhere; }
+:root[data-theme="light"] .pin-why { color: #475569; }
+.bl-pin-why { display: block; font-size: 0.75rem; line-height: 1.25; color: #a3a3a3; overflow-wrap: anywhere; }
+:root[data-theme="light"] .bl-pin-why { color: #475569; }
 :root[data-theme="light"] .refused-summary { color: #991b1b; background: #fef2f2; border-color: #fca5a5; }
 :root[data-theme="light"] .refused-why { color: #b91c1c; }
 /* No speech heard (job #915): plain small grey text, no pill, no red — in either theme. */

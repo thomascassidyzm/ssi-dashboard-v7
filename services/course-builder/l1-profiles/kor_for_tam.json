@@ -1,0 +1,574 @@
+{
+  "course_code": "kor_for_tam",
+  "target_lang": "kor",
+  "known_lang": "tam",
+  "known_profile_version": "673f8f2eb99b",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "몰라요",
+        "잘 모르겠어요"
+      ],
+      "example_known": "எனக்குத் தெரியாது",
+      "example_target": "몰라요",
+      "why": "Korean says 'don't know' in one verb, with no 'to me' subject. 잘 모르겠어요 carries the regretful -ஏ tone."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "이해가 안 돼요",
+        "네?",
+        "잘 모르겠어요"
+      ],
+      "example_known": "புரியல",
+      "example_target": "이해가 안 돼요",
+      "why": "One fixed chunk means 'understanding doesn't happen', and 네? replaces ஆங்?"
+    },
+    {
+      "id": "ask_repeat",
+      "target_forms": [
+        "다시 말해 주세요",
+        "한 번 더요",
+        "네?"
+      ],
+      "example_known": "திரும்ப சொல்லுங்க",
+      "example_target": "다시 말해 주세요",
+      "why": "다시 (again) plus 말해 주세요 (please say) maps word for word onto திரும்ப சொல்லுங்க."
+    },
+    {
+      "id": "ask_slow",
+      "target_forms": [
+        "천천히 말해 주세요",
+        "좀 천천히요"
+      ],
+      "example_known": "கொஞ்சம் மெதுவா சொல்லுங்க",
+      "example_target": "좀 천천히 말해 주세요",
+      "why": "좀 = கொஞ்சம் and 천천히 = மெதுவா, in the same order as Tamil."
+    },
+    {
+      "id": "saying_learning",
+      "target_forms": [
+        "한국어 배우고 있어요",
+        "조금만 알아요",
+        "아직 잘 못해요"
+      ],
+      "example_known": "கொஞ்சம்தான் தெரியும்",
+      "example_target": "조금만 알아요",
+      "why": "-만 does the job of -தான் ('only'), so the line maps directly."
+    },
+    {
+      "id": "checking_understood",
+      "target_forms": [
+        "맞아요?",
+        "알겠어요?",
+        "이렇게 말해요?"
+      ],
+      "example_known": "சரியா?",
+      "example_target": "맞아요?",
+      "why": "맞아요? checks 'is it right' with rising pitch only, and needs no suffix."
+    },
+    {
+      "id": "word_search_filler",
+      "target_forms": [
+        "그...",
+        "저...",
+        "뭐지?",
+        "뭐라고 하지?"
+      ],
+      "example_known": "அது... என்ன சொல்லுவாங்க?",
+      "example_target": "그... 뭐라고 하지?",
+      "why": "그/저 work like அது வந்து, and 뭐라고 하지? is 'what do they call it?'"
+    },
+    {
+      "id": "backchannel_listening",
+      "target_forms": [
+        "네",
+        "네네",
+        "음",
+        "아"
+      ],
+      "example_known": "ம்ம், சரி சரி",
+      "example_target": "음, 네네",
+      "why": "Doubling 네 does exactly what doubling சரி சரி does."
+    },
+    {
+      "id": "polite_ngal",
+      "target_forms": [
+        "-요",
+        "-세요",
+        "-아/어 주세요"
+      ],
+      "example_known": "சொல்லுங்க",
+      "example_target": "말해 주세요",
+      "why": "Korean also puts respect on the verb ending, so -요/-세요 does the job of -ங்க."
+    },
+    {
+      "id": "ask_meaning",
+      "target_forms": [
+        "무슨 뜻이에요?",
+        "...가 뭐예요?",
+        "한국어로 뭐예요?"
+      ],
+      "example_known": "இதுக்கு என்ன அர்த்தம்?",
+      "example_target": "이게 무슨 뜻이에요?",
+      "why": "These are fixed chunks with the noun placed before the question word, as in Tamil."
+    },
+    {
+      "id": "venum_want_need",
+      "target_forms": [
+        "... 주세요",
+        "... 필요해요",
+        "괜찮아요"
+      ],
+      "example_known": "எனக்கு தண்ணி வேணும்",
+      "example_target": "물 주세요",
+      "why": "Korean expresses wanting something as 'X please'. 필요해요 covers 'need', and 괜찮아요 is the polite வேண்டாம்."
+    },
+    {
+      "id": "enga_where_question",
+      "target_forms": [
+        "어디에 있어요?",
+        "어디예요?"
+      ],
+      "example_known": "டாய்லெட் எங்க இருக்கு?",
+      "example_target": "화장실 어디에 있어요?",
+      "why": "The order is the same as Tamil: thing, where, is-there."
+    },
+    {
+      "id": "evvalavu_cost",
+      "target_forms": [
+        "얼마예요?",
+        "이거 얼마예요?"
+      ],
+      "example_known": "இது எவ்ளோ?",
+      "example_target": "이거 얼마예요?",
+      "why": "Korean also uses one all-purpose 'how much' word, 얼마."
+    },
+    {
+      "id": "aa_yes_no_suffix",
+      "target_forms": [
+        "...요? (rising)",
+        "있어요?",
+        "돼요?"
+      ],
+      "example_known": "தண்ணி இருக்கா?",
+      "example_target": "물 있어요?",
+      "why": "Korean has no -ஆ suffix. The statement stays the same and only the pitch rises."
+    },
+    {
+      "id": "laamaa_permission",
+      "target_forms": [
+        "-아도/어도 돼요?",
+        "가도 돼요?",
+        "앉아도 돼요?",
+        "해도 돼요?"
+      ],
+      "example_known": "உட்காரலாமா?",
+      "example_target": "앉아도 돼요?",
+      "why": "Like -லாமா, this is a single verb ending with no pronoun: 'even if I sit, is it OK?'"
+    },
+    {
+      "id": "enna_what_happening",
+      "target_forms": [
+        "무슨 일이에요?",
+        "왜요?",
+        "뭐예요?"
+      ],
+      "example_known": "என்ன ஆச்சு?",
+      "example_target": "무슨 일이에요?",
+      "why": "Korean asks 'what matter is it?' as one fixed chunk."
+    },
+    {
+      "id": "irukku_illa_existence",
+      "target_forms": [
+        "있어요",
+        "있어요?",
+        "없어요"
+      ],
+      "example_known": "இல்ல",
+      "example_target": "없어요",
+      "why": "있다/없다 work exactly like இருக்கு/இல்ல for both existence and possession."
+    },
+    {
+      "id": "konjam_softener",
+      "target_forms": [
+        "좀",
+        "좀 주세요",
+        "좀 ...해 주세요"
+      ],
+      "example_known": "கொஞ்சம் குடுங்க",
+      "example_target": "좀 주세요",
+      "why": "좀 is a 'little' word used as a softener, the same trick as கொஞ்சம்."
+    },
+    {
+      "id": "ungal_imperative_polite",
+      "target_forms": [
+        "주세요",
+        "-세요",
+        "-아/어 주세요"
+      ],
+      "example_known": "வாங்க",
+      "example_target": "오세요",
+      "why": "-세요 is a polite imperative ending, the same as -ங்க."
+    },
+    {
+      "id": "anna_akka_address",
+      "target_forms": [
+        "저기요",
+        "사장님",
+        "아저씨",
+        "언니"
+      ],
+      "example_known": "அண்ணா!",
+      "example_target": "저기요!",
+      "why": "저기요 gets attention safely. Kin terms exist but depend on age and gender."
+    },
+    {
+      "id": "enakku_dative_state",
+      "target_forms": [
+        "배고파요",
+        "몰라요",
+        "이해가 안 돼요"
+      ],
+      "example_known": "எனக்கு பசிக்குது",
+      "example_target": "배고파요",
+      "why": "Korean simply drops the 'to me' part, and the state verb alone does the job."
+    },
+    {
+      "id": "theriyuma_do_you_know",
+      "target_forms": [
+        "혹시 ... 어디예요?",
+        "... 어디 있는지 아세요?"
+      ],
+      "example_known": "பஸ் ஸ்டாப் எங்க இருக்குன்னு தெரியுமா?",
+      "example_target": "혹시 버스 정류장 어디예요?",
+      "why": "혹시 ('by any chance') softens the question without any embedding."
+    },
+    {
+      "id": "backchannel_aamaa",
+      "target_forms": [
+        "네",
+        "맞아요",
+        "음",
+        "아"
+      ],
+      "example_known": "ஆமா ஆமா",
+      "example_target": "네, 맞아요",
+      "why": "네 and 맞아요 signal ongoing agreement, like ஆமா."
+    },
+    {
+      "id": "reaction_appadiyaa",
+      "target_forms": [
+        "아 그래요?",
+        "진짜요?",
+        "어머",
+        "아이고"
+      ],
+      "example_known": "ஓ அப்படியா!",
+      "example_target": "아 그래요?",
+      "why": "그래요? is literally 'is it so?', the same as அப்படியா."
+    },
+    {
+      "id": "tag_illa_la",
+      "target_forms": [
+        "-죠?",
+        "그렇죠?"
+      ],
+      "example_known": "நல்லா இருக்கு இல்ல?",
+      "example_target": "맛있죠?",
+      "why": "-죠? is a single ending that invites confirmation."
+    },
+    {
+      "id": "emphatic_ae_thaan",
+      "target_forms": [
+        "바로 그거예요",
+        "맞아요",
+        "그러니까요"
+      ],
+      "example_known": "அதே தான்!",
+      "example_target": "바로 그거예요!",
+      "why": "바로 marks exactness, as -ஏ/-தான் does."
+    },
+    {
+      "id": "naanum_too",
+      "target_forms": [
+        "저도",
+        "저도요",
+        "저도 그렇게 생각해요"
+      ],
+      "example_known": "நானும்",
+      "example_target": "저도요",
+      "why": "-도 attaches like -உம், so the mapping is direct."
+    },
+    {
+      "id": "sari_okay",
+      "target_forms": [
+        "네",
+        "알겠어요",
+        "좋아요",
+        "그래요"
+      ],
+      "example_known": "சரி சரி",
+      "example_target": "네, 알겠어요",
+      "why": "알겠어요 accepts a point or closes a topic, like சரி."
+    },
+    {
+      "id": "soft_disagree_athu_sari_aanaa",
+      "target_forms": [
+        "맞아요, 근데...",
+        "그렇긴 한데요..."
+      ],
+      "example_known": "அது சரி, ஆனா…",
+      "example_target": "맞아요, 근데...",
+      "why": "This is the same two-step move: agree, then 근데 (but)."
+    },
+    {
+      "id": "invite_neenga_enna",
+      "target_forms": [
+        "어떻게 생각해요?",
+        "...씨는요?"
+      ],
+      "example_known": "நீங்க என்ன நினைக்கிறீங்க?",
+      "example_target": "어떻게 생각해요?",
+      "why": "Korean drops 'you'. The polite verb alone passes the turn."
+    },
+    {
+      "id": "attention_paarunga",
+      "target_forms": [
+        "있잖아요",
+        "저기요",
+        "보세요"
+      ],
+      "example_known": "கேளுங்க...",
+      "example_target": "있잖아요...",
+      "why": "있잖아요 ('you know') is the standard way to open a point to a group."
+    },
+    {
+      "id": "quotative_nu_reporting",
+      "target_forms": [
+        "-대요",
+        "-래요",
+        "-다고 했어요"
+      ],
+      "example_known": "அவன் வரமாட்டேன்னு சொன்னான்",
+      "example_target": "그 사람 안 온대요",
+      "why": "-대요 packs the quote and 'said' into one ending, like -ன்னு சொன்னான்."
+    },
+    {
+      "id": "vocative_address",
+      "target_forms": [
+        "이름+씨",
+        "야",
+        "언니/오빠",
+        "선배"
+      ],
+      "example_known": "மச்சான், வா",
+      "example_target": "야, 와",
+      "why": "야 is the closeness marker for friends, and name + 씨 is the respectful one."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "topic_vs_subject",
+      "label": "은/는 vs 이/가",
+      "weight": 4,
+      "cue": "[은는]( |$)",
+      "example": "저는 학생이에요",
+      "why": "Tamil has no topic particle, so learners will treat 는 and 가 as interchangeable."
+    },
+    {
+      "id": "honorific_si",
+      "label": "Honorific -시-/-세요",
+      "weight": 3,
+      "cue": "(세요|셨|시)",
+      "example": "어디 가세요?",
+      "why": "Learners read -세요 as an imperative only, but it also marks a polite question or statement about 'you'."
+    },
+    {
+      "id": "speech_levels",
+      "label": "반말 vs 요 vs formal",
+      "weight": 3,
+      "cue": "(습니다|니다|입니까)",
+      "example": "감사합니다",
+      "why": "Tamil has two levels and Korean has three, so the formal -습니다 sounds like a different verb."
+    },
+    {
+      "id": "an_vs_mot",
+      "label": "안 vs 못 negation",
+      "weight": 3,
+      "cue": "(안 |못 )",
+      "example": "못 가요",
+      "why": "Tamil splits won't and can't differently, so learners blur 안 (won't) and 못 (can't)."
+    },
+    {
+      "id": "two_copulas",
+      "label": "이에요/예요 vs 있어요",
+      "weight": 4,
+      "cue": "(이에요|예요|있어요)",
+      "example": "학생이에요",
+      "why": "Tamil often drops 'is', so learners use 있어요 for 'is a student'."
+    },
+    {
+      "id": "locative_e_eseo",
+      "label": "에 vs 에서",
+      "weight": 3,
+      "cue": "(에서|에 )",
+      "example": "집에서 먹어요",
+      "why": "Tamil -ல் covers both, but Korean splits place-of-being (에) from place-of-action (에서)."
+    },
+    {
+      "id": "two_number_systems",
+      "label": "Native vs Sino numbers",
+      "weight": 4,
+      "cue": "(하나|둘|셋|넷|다섯|삼|사|오천|만)",
+      "example": "세 개, 삼천 원",
+      "why": "Korean has two number sets, chosen by the counter, and nothing in Tamil predicts which."
+    },
+    {
+      "id": "counters",
+      "label": "Counters",
+      "weight": 2,
+      "cue": "(개|명|마리|병|잔|권)",
+      "example": "커피 두 잔",
+      "why": "Korean needs a counter after the number, which Tamil does not use."
+    },
+    {
+      "id": "benefactive_juda",
+      "label": "-아/어 주세요",
+      "weight": 2,
+      "cue": "(아|어|해) 주",
+      "example": "도와 주세요",
+      "why": "Learners read 주다 as 'give' and miss its 'for me' function."
+    },
+    {
+      "id": "dropped_subject",
+      "label": "Omitted pronouns",
+      "weight": 2,
+      "cue": "^(가|먹|해|와)",
+      "example": "가요?",
+      "why": "Learners cannot tell whether 가요? means you, me or we go."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "tense_consonants",
+      "label": "Tense ㄲㄸㅃㅆㅉ",
+      "weight": 5,
+      "cue": "(까|꼬|꾸|따|떡|또|빠|뻐|싸|써|씨|짜|쪽|있)",
+      "example": "떡, 싸요",
+      "why": "Tamil has no tense series, so 싸요 (cheap) and 사요 (buy) collapse."
+    },
+    {
+      "id": "aspirated_vs_plain",
+      "label": "Aspirated vs plain stops",
+      "weight": 4,
+      "cue": "(카|커|코|타|터|토|파|포|차|치|초|친)",
+      "example": "불/풀/뿔",
+      "why": "Aspiration is not phonemic in Tamil, so the three-way contrast becomes one sound."
+    },
+    {
+      "id": "eo_vs_o",
+      "label": "ㅓ vs ㅗ",
+      "weight": 3,
+      "cue": "[어거서저머버너더러허]",
+      "example": "서울, 어디",
+      "why": "Tamil has no open back unrounded ㅓ, so it drifts to ஒ."
+    },
+    {
+      "id": "eu_and_ui",
+      "label": "ㅡ and ㅢ",
+      "weight": 3,
+      "cue": "[으그느스드크트의]",
+      "example": "의사, 크다",
+      "why": "Learners substitute உ for ㅡ and cannot produce the diphthong in 의."
+    },
+    {
+      "id": "unreleased_finals",
+      "label": "Unreleased final stops",
+      "weight": 3,
+      "cue": "(밥|책|꽃|옷|집|떡|국|밖)",
+      "example": "밥",
+      "why": "Tamil adds a final -ு, so 밥 comes out as 'பாபு'."
+    },
+    {
+      "id": "nasal_assimilation",
+      "label": "ㅂ/ㄱ + ㄴ/ㅁ nasalisation",
+      "weight": 3,
+      "cue": "(합니다|습니다|입니다|국물|한국말)",
+      "example": "감사합니다 [감사함니다]",
+      "why": "Spelling misleads, so learners say the 'b' in 합니다."
+    },
+    {
+      "id": "resyllabification",
+      "label": "Linking across syllables",
+      "weight": 2,
+      "cue": "(한국어|음악|있어요|없어요)",
+      "example": "한국어 [한구거]",
+      "why": "The final consonant moves onto the next vowel, so the written form misleads."
+    },
+    {
+      "id": "liquid_r_l",
+      "label": "ㄹ as [ɾ]/[l]/[ll]",
+      "weight": 2,
+      "cue": "ㄹ|[라리루로를일물말]",
+      "example": "빨리",
+      "why": "ㄹㄹ must be a long [l], not ர, and ㄹ shifts between [ɾ] and [l] by position."
+    },
+    {
+      "id": "no_vowel_length",
+      "label": "No vowel length",
+      "weight": 1,
+      "cue": "(어요|아요)",
+      "example": "가요",
+      "why": "Tamil speakers carry over long vowels where Korean has none."
+    },
+    {
+      "id": "s_before_i",
+      "label": "ㅅ before i → [ɕ]",
+      "weight": 2,
+      "cue": "(시|씨|셔)",
+      "example": "시간",
+      "why": "This is close to Tamil ஷ/ச, but the tense 씨 must be kept distinct."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "(안 |못 |지 않|없어)",
+      "note": "Tamil negates with a verb suffix, but Korean puts 안/못 before the verb, plus 아니에요 for nouns."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "요[?]",
+      "note": "Korean has no suffix, only rising pitch on the same sentence, which is easier than -ஆ."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(이에요|예요|이야|입니다|아니에요)",
+      "note": "Tamil often has no copula, and the 이에요/예요 choice depends on whether the noun ends in a consonant or vowel."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(았|었|했)",
+      "note": "The -았/었 choice follows vowel harmony, but the slot matches Tamil's tense suffix."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "(있어|없어)",
+      "note": "있어요/없어요 map one-to-one onto இருக்கு/இல்ல."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(에서|에 있|에 가)",
+      "note": "Tamil -ல் must split into 에 for being or going and 에서 for doing; the postposition order is otherwise familiar."
+    }
+  },
+  "version": "60c39c573393",
+  "generated": {
+    "stage_key": "566cb2c9f748c9da0c809d2d3d9240c79423caa9548c76df7d673f584bbda7dc",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

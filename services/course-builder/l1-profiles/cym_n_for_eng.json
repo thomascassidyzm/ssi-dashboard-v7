@@ -1,0 +1,521 @@
+{
+  "course_code": "cym_n_for_eng",
+  "target_lang": "cym",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Dwn i'm",
+        "Dim syniad",
+        "Dw i'm yn siŵr"
+      ],
+      "example_known": "I don't know, no idea.",
+      "example_target": "Dwn i'm, dim syniad.",
+      "why": "'Dwn i'm' is one fixed chunk for 'I don't know' and avoids building the negative verb."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Sori?",
+        "Be?",
+        "Dw i'm yn dallt"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Sori? Dw i'm yn dallt.",
+      "why": "North Welsh says 'dallt', and 'Sori?' works just like the English."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Eto, plîs?",
+        "Deud o eto, plîs",
+        "Ddudwch chi hynna eto?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Deud o eto, plîs?",
+      "why": "'Eto' (again) on its own does the whole job, and 'deud' is the everyday northern verb."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Arafach, plîs",
+        "Yn arafach, plîs"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Arafach, plîs.",
+      "why": "A single comparative word plus 'plîs' does the job, with no verb needed."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Dw i'n dysgu",
+        "Dw i'n dal i ddysgu",
+        "Chydig bach"
+      ],
+      "example_known": "I'm still learning, just a little.",
+      "example_target": "Dw i'n dal i ddysgu, chydig bach.",
+      "why": "Welsh speakers respond warmly to 'Dw i'n dysgu', and it switches the conversation into helper mode."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Sut dach chi'n deud…?",
+        "Be di'r gair am…?",
+        "Be di hwnna?"
+      ],
+      "example_known": "How do you say 'kitchen'?",
+      "example_target": "Sut dach chi'n deud 'kitchen'?",
+      "why": "The learner can drop the English word straight into a fixed Welsh frame."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Ti'n dallt?",
+        "Ia?",
+        "Ti'n gwbod?"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "Ti'n gwbod be dw i'n feddwl?",
+      "why": "A rising 'Ia?' or 'Ti'n dallt?' checks understanding with almost no grammar."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ym",
+        "wel",
+        "ia",
+        "sti",
+        "de"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Ym, wel, ia…",
+      "why": "'Sti' and 'de' are the northern turn-holders, and 'ym' maps directly onto 'um'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Be di ystyr hynna?",
+        "Be di hwnna?",
+        "Be di ystyr…?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Be di ystyr hynna?",
+      "why": "Welsh says 'what is its meaning', and it is learnt as one chunk."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Ga i…?",
+        "Ga i…, plîs?",
+        "Dw i isio…"
+      ],
+      "example_known": "Can I have a cuppa, please?",
+      "example_target": "Ga i banad, plîs?",
+      "why": "'Ga i' plus a noun covers every polite request. The mutation after it is learnt through examples."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Lle mae…?",
+        "Oes 'na…?",
+        "Oes 'na… yma?"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "Lle mae'r tŷ bach?",
+      "why": "'Lle mae' plus a noun is one frame for locating anything."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Faint?",
+        "Faint ydy o?",
+        "Faint di hwnna?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Faint ydy o?",
+      "why": "'Faint' on its own is enough to ask a price."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Ga i…?",
+        "Ydy'n iawn os…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Ga i ista yma?",
+      "why": "The same 'Ga i' frame used for requests also asks permission, so there is nothing new to learn."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Be sy?",
+        "Be sy'n digwydd?",
+        "Be sy'n mynd ymlaen?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Be sy'n digwydd?",
+      "why": "'Be sy' is a fixed 'what is' chunk that also works on its own as 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "plîs",
+        "diolch",
+        "diolch yn fawr",
+        "ta",
+        "dim problem"
+      ],
+      "example_known": "Thanks very much, no worries.",
+      "example_target": "Diolch yn fawr, dim problem.",
+      "why": "These are direct equivalents, and 'ta' is common in the north."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Rhaid i mi…",
+        "Dw i angen…"
+      ],
+      "example_known": "I've got to go.",
+      "example_target": "Rhaid i mi fynd.",
+      "why": "'Rhaid i mi' plus a verb is one frame. The mutation that follows is learnt through examples."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Faint o'r gloch…?",
+        "Pryd…?",
+        "Am faint…?"
+      ],
+      "example_known": "When does the train leave?",
+      "example_target": "Pryd mae'r trên yn gadael?",
+      "why": "'Pryd' plus a 'mae' sentence mirrors the English word order."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Ia",
+        "Yn union",
+        "Siŵr iawn",
+        "Yndy"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ia, yn union.",
+      "why": "Northern 'ia' sidesteps the echo-verb yes system in casual agreement."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Ia",
+        "Mm",
+        "O, reit",
+        "Wir?",
+        "Felly?"
+      ],
+      "example_known": "Oh really? Right.",
+      "example_target": "Wir? O, reit.",
+      "why": "These are short particles with no grammar, used just like the English ones."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Waw",
+        "O na!",
+        "Neis",
+        "Grêt",
+        "Bechod",
+        "Da iawn"
+      ],
+      "example_known": "Oh no, what a shame!",
+      "example_target": "O na, bechod!",
+      "why": "'Bechod' is the go-to sympathy word, and the other reactions are near-English."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "'de?",
+        "ia?",
+        "tydi?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Mae'n oer, 'de?",
+      "why": "The invariable northern 'de?' avoids having to match the verb, as English 'isn't it' does."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Dw i'n meddwl…",
+        "Dw i'n meddwl bod…",
+        "Swn i'n deud…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Dw i'n meddwl bod o'n dda.",
+      "why": "'Dw i'n meddwl bod' is one chunk that replaces the 'that'-clause."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Fi hefyd",
+        "Finna hefyd",
+        "Na finna chwaith"
+      ],
+      "example_known": "Me too.",
+      "example_target": "Finna hefyd.",
+      "why": "A pronoun plus 'hefyd' needs no verb. 'Chwaith' does the 'neither' job."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "chydig bach",
+        "braidd",
+        "ella",
+        "jest",
+        "reit"
+      ],
+      "example_known": "Maybe, it's a bit expensive.",
+      "example_target": "Ella, mae o braidd yn ddrud.",
+      "why": "'Ella' (maybe) and 'braidd' (rather) slot in just like English hedges."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "A chdi?",
+        "Be amdanat ti?",
+        "Be ti'n feddwl?"
+      ],
+      "example_known": "And you?",
+      "example_target": "A chdi?",
+      "why": "Northern 'chdi' after 'a' is a fixed two-word turn-passer."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Dim rili",
+        "Dwn i'm…",
+        "Ella…",
+        "Ia, ond…"
+      ],
+      "example_known": "Yeah, but…",
+      "example_target": "Ia, ond…",
+      "why": "Reusing 'ia', 'dwn i'm' and 'ella' softens disagreement with chunks already known."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "felly",
+        "eniwe",
+        "a deud y gwir",
+        "gyda llaw",
+        "o",
+        "wel"
+      ],
+      "example_known": "Anyway, actually…",
+      "example_target": "Eniwe, a deud y gwir…",
+      "why": "'Eniwe' is borrowed, and 'a deud y gwir' (to tell the truth) does the job of 'actually'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "initial_mutation",
+      "label": "Initial consonant mutations",
+      "weight": 5,
+      "cue": "\\b(ga i|i'r|dau|rhaid i mi) (b|d|g|f|dd|ll|r|ch|th|ngh|mh|nh)",
+      "example": "Ga i banad?",
+      "why": "'panad' becomes 'banad', so English speakers fail to recognise the word or produce the wrong form."
+    },
+    {
+      "id": "verb_first",
+      "label": "Verb-first word order",
+      "weight": 4,
+      "cue": "^(mae|dw|wnes|nes|es|oes|ydy)\\b",
+      "example": "Mae'r trên yn hwyr.",
+      "why": "English is subject-first, so learners hunt for the subject and miss the verb that opens the sentence."
+    },
+    {
+      "id": "yn_particle",
+      "label": "The particle 'yn/'n' links verbs and adjectives",
+      "weight": 4,
+      "cue": "'n\\b|\\byn (\\w+)",
+      "example": "Dw i'n dysgu.",
+      "why": "'yn' has no English equivalent. Learners drop it or confuse it with 'yn' meaning 'in'."
+    },
+    {
+      "id": "noun_adjective",
+      "label": "Adjective after the noun",
+      "weight": 2,
+      "cue": "\\b(tŷ|car|dyn|dynes) (mawr|bach|newydd|da)",
+      "example": "tŷ mawr",
+      "why": "English puts adjectives first, so learners reverse the order."
+    },
+    {
+      "id": "echo_answers",
+      "label": "No single yes/no",
+      "weight": 4,
+      "cue": "\\b(yndy|nac ydy|oes|nag oes|do|naddo|naci)\\b",
+      "example": "Oes 'na fws? — Oes.",
+      "why": "The answer repeats the question's verb, so learners reach for a single 'yes' that does not exist."
+    },
+    {
+      "id": "gen_i_possession",
+      "label": "Possession with 'gen i'",
+      "weight": 4,
+      "cue": "\\b(gen i|gin i|sgen|gynno fo|gynni hi)\\b",
+      "example": "Mae gen i gar.",
+      "why": "Welsh says 'there is with me a car', with no verb 'have', so learners mis-map it."
+    },
+    {
+      "id": "bod_clause",
+      "label": "'bod' replaces 'that'-clauses",
+      "weight": 3,
+      "cue": "\\bbod\\b",
+      "example": "Dw i'n meddwl bod o'n iawn.",
+      "why": "The tense is carried by the main verb and 'bod' looks like 'to be', which confuses learners."
+    },
+    {
+      "id": "pronoun_echo",
+      "label": "Possessive wrap-around 'ei… o'",
+      "weight": 3,
+      "cue": "\\b(ei|fy|dy) \\w+ (o|hi|i|di)\\b",
+      "example": "ei gar o",
+      "why": "The possessive appears on both sides of the noun and triggers a mutation."
+    },
+    {
+      "id": "numbers_singular",
+      "label": "Singular noun after numbers",
+      "weight": 2,
+      "cue": "\\b(dau|dwy|tri|tair|pump) \\w+",
+      "example": "tri chi",
+      "why": "English pluralises after numbers, but Welsh keeps the noun singular and may mutate it."
+    },
+    {
+      "id": "spoken_contractions",
+      "label": "Heavy colloquial contractions",
+      "weight": 3,
+      "cue": "\\b(di|'m|sy|dw|ti'n|'na)\\b",
+      "example": "Be di hwnna?",
+      "why": "Spoken forms like 'di', 'dw' and 'sy' sound nothing like the textbook forms 'ydy', 'ydw' and 'sydd'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "ll_lateral",
+      "label": "Voiceless 'll'",
+      "weight": 4,
+      "cue": "ll",
+      "example": "lle",
+      "why": "English has no voiceless lateral fricative, so learners say 'kl', 'thl' or plain 'l'."
+    },
+    {
+      "id": "ch_velar",
+      "label": "Velar fricative 'ch'",
+      "weight": 3,
+      "cue": "ch",
+      "example": "chdi",
+      "why": "English speakers substitute 'k' or the 'ch' of 'church'."
+    },
+    {
+      "id": "north_u_y",
+      "label": "Northern 'u' and 'y' as [ɨ]",
+      "weight": 4,
+      "cue": "[uy]",
+      "example": "tŷ bach",
+      "why": "The central unrounded vowel does not exist in English and learners flatten it to 'ee'."
+    },
+    {
+      "id": "dd_th",
+      "label": "'dd' (voiced) versus 'th' (voiceless)",
+      "weight": 2,
+      "cue": "dd|th",
+      "example": "diolch yn fawr iawn, ddim",
+      "why": "The spelling misleads: 'dd' is the 'th' in 'this' and 'th' is the 'th' in 'thin'."
+    },
+    {
+      "id": "rh_voiceless",
+      "label": "Voiceless 'rh'",
+      "weight": 3,
+      "cue": "rh",
+      "example": "rhaid",
+      "why": "English has no aspirated or voiceless r."
+    },
+    {
+      "id": "rolled_r",
+      "label": "Tapped or trilled 'r'",
+      "weight": 2,
+      "cue": "r",
+      "example": "reit",
+      "why": "The English approximant r sounds foreign, and r after vowels must be pronounced."
+    },
+    {
+      "id": "w_vowel",
+      "label": "'w' and 'y' as vowels",
+      "weight": 3,
+      "cue": "w[^aeiouyw]|\\bwn\\b",
+      "example": "dwn i'm",
+      "why": "Learners read 'w' as a consonant and cannot sound out words like 'cwm' or 'dwn'."
+    },
+    {
+      "id": "f_ff",
+      "label": "'f' = v, 'ff' = f",
+      "weight": 2,
+      "cue": "f",
+      "example": "fawr",
+      "why": "English reading habits produce 'f' where Welsh 'f' is a 'v' sound."
+    },
+    {
+      "id": "nasal_mutation",
+      "label": "Voiceless nasals ngh, mh, nh",
+      "weight": 4,
+      "cue": "ngh|mh|nh",
+      "example": "yng Nghaernarfon",
+      "why": "Breathy voiceless nasals and word-initial 'ng' are impossible in English."
+    },
+    {
+      "id": "penult_stress",
+      "label": "Penultimate stress",
+      "weight": 2,
+      "cue": "\\w{3,}(au|wch|wn)\\b",
+      "example": "dysgu, gwybodaeth",
+      "why": "Stress shifts when suffixes are added, which English speakers do not expect."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(ddim|dim|'m|dydy|does|naddo)\\b",
+      "note": "Negation is often a 'ddim' after the subject or a fused ''m', plus a changed verb, but chunks like 'dw i'm' make it manageable."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "\\b(ydy|yndy|oes|nag oes|do|naddo|ga i|wyt ti)\\b",
+      "note": "Questions are marked by the verb form or intonation, and answers must echo the verb, which is a real cliff for English speakers."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "\\b(dw|mae|ydy|di|ydi|sy)\\b|'n\\b",
+      "note": "Description uses 'mae… yn' while identity uses 'ydy' with a fronted noun, and English 'is' blurs the two."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(nes i|wnes i|es i|ges i|naeth|\\w+(ais|odd|on))\\b",
+      "note": "The 'nes i' plus verb (with mutation) frame is easy, but irregular 'es/ges/des' and the short preterite need drilling."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(oes|mae 'na|does 'na|sgen|gen i)\\b",
+      "note": "'Mae 'na' and 'oes 'na' are fixed chunks, but they extend into possession ('mae gen i'), which English expresses with 'have'."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(lle|yn y|yn yr|ym|yng|yma|fan'na)\\b",
+      "note": "'Lle mae…?' is simple, but 'yn' meaning 'in' nasalises the next word and clashes with the particle 'yn'."
+    }
+  },
+  "version": "8630660ccf27",
+  "generated": {
+    "stage_key": "9d431b80c34e1cad9e6fca876dfd3d79c974070278f7b4fffe4fdc66dca0348d",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

@@ -750,6 +750,11 @@ app.use('/api/recording',
 // rewrites onto this through the tailscale funnel; see services/builds-router.cjs.
 app.use('/api/builds', require('./builds-router.cjs')({ logger }))
 
+// Kai's course-build loop (cs #619·AR): switch, warn-before-bite and his one Y/N queue. Reading needs an admin;
+// every change needs the Kai-only key. Writes no course content (the loop applies through the edit door).
+app.use('/api/kai-loop', require('./kai-loop/router.cjs').createKaiLoopRouter({
+  requireAdmin, kaiGoFromRequest: agentAdminIdentity.kaiGoFromRequest }))
+
 // POST /api/auth/login — login with email + code
 app.post('/api/auth/login', async (req, res) => {
   const { email, code } = req.body
@@ -2268,8 +2273,13 @@ app.put('/api/courses/:courseCode/voice-config', async (req, res) => {
     if (!validation.valid) {
       return res.status(400).json({ success: false, errors: validation.errors })
     }
-    const savedConfig = await voiceConfigService.saveVoiceConfig(courseCode, config)
-    res.json({ success: true, config: savedConfig })
+    // cs #828·AS: fill-only unless ?overwrite=target1,target2 names roles; ?dryRun=1 returns before->after without writing
+    const overwrite = String(req.query.overwrite || '').split(',').map(x => x.trim()).filter(Boolean)
+    const dryRun = req.query.dryRun === '1' || req.query.dryRun === 'true'
+    const opts = { overwrite, dryRun }
+    const savedConfig = await voiceConfigService.saveVoiceConfig(courseCode, config, opts)
+    if (dryRun) return res.json({ success: true, ...savedConfig })
+    res.json({ success: true, config: savedConfig, castDiff: opts._diff })
   } catch (error) {
     logger.error(`[VoiceConfig] Error saving config for ${courseCode}:`, error)
     res.status(500).json({ success: false, error: error.message })
@@ -2892,6 +2902,9 @@ app.post('/api/production/:courseCode/status', async (req, res) => {
         fix: `node tools/check-debut-practice.cjs ${courseCode} lists them; node tools/course-optimization/regenerate-debut-practice.cjs ${courseCode} writes them through phrase v3.`,
       })
     }
+    if (gate.exempted && gate.exempted.length) {
+      logger.warn(`Release of ${courseCode} → ${dbStatus} lifts ${gate.exempted.length} named debut exemption(s) (debut-practice-exemptions.json): ${gate.exempted.join(', ')}`)
+    }
     const updatedCourse = await supabaseClient.updateCourseStatus(courseCode, dbStatus, newAppStatus)
     logger.info(`Updated ${courseCode} status to ${dbStatus} (new_app_status: ${newAppStatus})`)
 
@@ -2908,10 +2921,38 @@ app.post('/api/production/:courseCode/status', async (req, res) => {
         code: updatedCourse.course_code,
         status: updatedCourse.status,
         updatedAt: updatedCourse.updated_at
-      }
+      },
+      exempted: gate.exempted || [],
     })
   } catch (err) {
     logger.error(`Failed to update status for ${courseCode}:`, err)
+    res.status(500).json({ error: err.message })
+  }
+})
+
+// Rename a course's learner-facing display_name (job #821: Welsh v2 goes live as "North/South Welsh for
+// English Speakers", not its sandbox name). Admin or loopback only, and compare-and-set: the caller names
+// the current display_name in expectFrom, so a stale or mistaken call changes nothing (409).
+app.post('/api/production/:courseCode/display-name', requireAdminOrLoopback, async (req, res) => {
+  const { courseCode } = req.params
+  const { displayName, expectFrom } = req.body || {}
+  try {
+    if (!supabaseClient.isInitialized()) return res.status(503).json({ error: 'Supabase not initialized' })
+    const name = typeof displayName === 'string' ? displayName.trim() : ''
+    if (!name || name.length > 120) return res.status(400).json({ error: 'displayName (1-120 chars) is required' })
+    if (typeof expectFrom !== 'string') return res.status(400).json({ error: 'expectFrom (the current display_name) is required' })
+    const { data, error: dbError } = await supabaseClient.getClient()
+      .from('courses')
+      .update({ display_name: name })
+      .eq('course_code', courseCode)
+      .eq('display_name', expectFrom)
+      .select('course_code, display_name, updated_at')
+    if (dbError) throw dbError
+    if (!data || !data.length) return res.status(409).json({ error: `${courseCode} not renamed: no course with display_name ${JSON.stringify(expectFrom)}` })
+    logger.info(`Renamed ${courseCode}: ${JSON.stringify(expectFrom)} → ${JSON.stringify(name)} (by ${req.get('x-agent-id') || 'unknown'})`)
+    res.json({ success: true, course: { code: data[0].course_code, displayName: data[0].display_name, updatedAt: data[0].updated_at } })
+  } catch (err) {
+    logger.error(`Failed to rename ${courseCode}:`, err)
     res.status(500).json({ error: err.message })
   }
 })
@@ -5889,7 +5930,7 @@ async function handleRecordingUpload(req, res) {
     if (!isScriptMode && !isPodMode && supabaseClient.isInitialized()) {
       const { data: row, error: rowError } = await supabaseClient.getClient()
         .from('course_audio')
-        .select('id, s3_key, origin')
+        .select('id, s3_key, origin, voice_id')
         .eq('id', uuid)
         .eq('course_code', courseCode)
         .maybeSingle()
@@ -5927,6 +5968,21 @@ async function handleRecordingUpload(req, res) {
     }
 
     // Decode base64 audio data
+    if (provenance.enhance_rebuild && (!recleanSource || !require('./shared/post-trim-enhance.cjs').enhancerForTake({
+      voiceId: existingRow?.voice_id,
+      recordingDevice: provenance.recording_device || provenance.recordingDevice,
+      readStyle: readStyleForTake(metadata)
+    }))) {
+      return res.status(409).json({ error: 'enhancement rebuild needs an eligible take revision and the enabled runtime', reason: 'enhancement_not_enabled' })
+    }
+    let enhanceReferenceLufs = null
+    if (provenance.enhance_rebuild) {
+      const previous = await fetch(await s3Service.getAudioSignedUrl(null, 3600, { s3Key: existingRow.s3_key }))
+      if (!previous.ok) return res.status(503).json({ error: 'cannot read the previous master for the volume comparison' })
+      const measured = await require('./audio-intelligence/tiers/loudness.cjs').measure(Buffer.from(await previous.arrayBuffer()))
+      if (!measured.measured) return res.status(503).json({ error: 'cannot measure the previous master for the volume comparison' })
+      enhanceReferenceLufs = measured.lufs
+    }
     const rawBuffer = Buffer.from(audioData, 'base64')
     logger.log(`[Upload] Received ${rawBuffer.length} bytes for ${audioId}${isScriptMode ? ' (script mode, server-minted)' : ''}`)
 
@@ -5975,11 +6031,20 @@ async function handleRecordingUpload(req, res) {
       // A GAPPED take is protected in the middle (readStyleForTake, recording-upload-helpers.cjs).
       readStyle: readStyleForTake(metadata),
       recordingDevice: provenance.recording_device || provenance.recordingDevice || null,
-      processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, options)
+      voiceId: req.recordistVoiceId || podContext?.voiceId || existingRow?.voice_id || null,
+      enhanceBackground: req.enhanceBackground === true,
+      processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, { ...options, enhanceReferenceLufs })
     })
 
     const rawKey = take.rawKey
     const { audioMeta } = take
+
+    // A rebuild that cannot improve this take leaves its existing revision in place.
+    // A fresh recording still saves normally through the plain-master fallback.
+    if (recleanSource && audioMeta.enhance && !audioMeta.enhance.applied) {
+      return res.json({ success: true, skipped: true, reason: audioMeta.enhance.reason,
+        audioId, audioProcessing: audioMeta, s3Key: existingRow.s3_key })
+    }
 
     // Both refusals are the pre-existing ones, verbatim: unprocessable audio (500)
     // and a take that trimmed down to nothing (422). They still fire BEFORE the
@@ -6068,6 +6133,7 @@ async function handleRecordingUpload(req, res) {
         durationMs: (audioMeta.processed && audioMeta.durationMs) ? audioMeta.durationMs : null,
         fileSizeBytes: (audioMeta.processed && audioMeta.durationMs) ? processedBuffer.length : null,
         patch: { origin: 'human' },
+        expectedS3Key: recleanSource ? existingRow.s3_key : undefined,
         source: 'recordist-retake',
         acceptedBy: 'production-api /upload (recording)',
         reason: 'human retake replacing an existing clip',
@@ -6288,6 +6354,7 @@ async function handleRecordingUpload(req, res) {
           replacedAudioId: podResult ? podResult.replacedAudioId : podContext.replacedAudioId
         } : null
       })
+      if (audioMeta.enhance) provenanceContext.enhance = audioMeta.enhance
       try {
         // The revision's who/when/consent are the SOURCE take's: it is still that person's read.
         const src = recleanSource ? recleanSource.row : null
@@ -6417,7 +6484,9 @@ async function handleRecordingUpload(req, res) {
       audioProcessing: audioMeta.processed ? {
         durationMs: audioMeta.durationMs,
         format: audioMeta.format,
-        sizeReduction: audioMeta.inputSize - audioMeta.outputSize
+        sizeReduction: audioMeta.inputSize - audioMeta.outputSize,
+        enhance: audioMeta.enhance || null,
+        loudnessOutLufs: audioMeta.loudnessOutLufs
       } : null
     })
   } catch (error) {
@@ -7095,6 +7164,16 @@ app.get('/api/audio/trial/:id', async (req, res) => {
     const r = await fetch(`${process.env.PHASE8_URL || 'http://localhost:3465'}/trial-audio/${encodeURIComponent(req.params.id)}`)
     if (!r.ok) return res.status(r.status).json({ ok: false, error: `trial clip ${req.params.id} not available` })
     res.setHeader('Content-Type', 'audio/mpeg'); res.setHeader('Cache-Control', 'no-store')
+    res.send(Buffer.from(await r.arrayBuffer()))
+  } catch (e) { res.status(503).json({ ok: false, error: e.message }) }
+})
+
+// A replacement can be heard before its course pointer moves (cs #214).
+app.get('/api/audio/render-candidate/:id', async (req, res) => {
+  try {
+    const r = await fetch(`${process.env.PHASE8_URL || 'http://localhost:3465'}/render-candidate/${encodeURIComponent(req.params.id)}`)
+    if (!r.ok) return res.status(r.status).json({ ok: false, error: 'replacement candidate not available' })
+    res.set('Content-Type', 'audio/mpeg'); res.set('Cache-Control', 'no-store')
     res.send(Buffer.from(await r.arrayBuffer()))
   } catch (e) { res.status(503).json({ ok: false, error: e.message }) }
 })

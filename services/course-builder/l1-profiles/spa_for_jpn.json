@@ -1,0 +1,597 @@
+{
+  "course_code": "spa_for_jpn",
+  "target_lang": "spa",
+  "known_lang": "jpn",
+  "known_profile_version": "6e4c08b7250c",
+  "pragmatic_map": [
+    {
+      "id": "sumimasen_opener",
+      "target_forms": [
+        "Perdón",
+        "Perdone",
+        "Disculpe",
+        "Oiga, perdone"
+      ],
+      "example_known": "すみません、ちょっといいですか",
+      "example_target": "Perdone, ¿una pregunta?",
+      "why": "Perdón/Disculpe does the same job as すみません: it gets attention and apologises at once, so one word covers it."
+    },
+    {
+      "id": "wakaranai",
+      "target_forms": [
+        "No entiendo",
+        "No entiendo bien",
+        "¿Cómo?"
+      ],
+      "example_known": "すみません、わかりません",
+      "example_target": "Perdón, no entiendo",
+      "why": "A fixed chunk with no subject, just like わかりません; ¿Cómo? replaces え？"
+    },
+    {
+      "id": "mou_ichido",
+      "target_forms": [
+        "Otra vez, por favor",
+        "¿Puede repetir?",
+        "¿Perdón?"
+      ],
+      "example_known": "もう一度お願いします",
+      "example_target": "Otra vez, por favor",
+      "why": "It follows the same pattern as noun + お願いします, so it maps one to one."
+    },
+    {
+      "id": "yukkuri",
+      "target_forms": [
+        "Más despacio, por favor",
+        "Despacio, por favor"
+      ],
+      "example_known": "もう少しゆっくり話してもらえますか",
+      "example_target": "Más despacio, por favor",
+      "why": "Adverb + por favor works like ゆっくりお願いします, and the learner needs no verb."
+    },
+    {
+      "id": "benkyouchuu",
+      "target_forms": [
+        "Estoy aprendiendo español",
+        "Hablo un poco de español",
+        "Hablo poco español"
+      ],
+      "example_known": "勉強中です、少ししか話せません",
+      "example_target": "Estoy aprendiendo. Hablo un poco de español.",
+      "why": "Spanish states learner status plainly. 'Un poco' carries the modesty and needs no self-deprecation."
+    },
+    {
+      "id": "nan_te_iu",
+      "target_forms": [
+        "¿Cómo se dice ...?",
+        "¿Cómo se dice ... en español?",
+        "¿Cómo se llama esto?"
+      ],
+      "example_known": "これはスペイン語で何て言いますか",
+      "example_target": "¿Cómo se dice esto en español?",
+      "why": "One frozen frame with a slot, equivalent to 〜は何て言いますか."
+    },
+    {
+      "id": "kakunin",
+      "target_forms": [
+        "¿O sea, ...?",
+        "¿..., verdad?",
+        "¿..., no?"
+      ],
+      "example_known": "つまり明日ってことですか",
+      "example_target": "¿O sea, mañana?",
+      "why": "'O sea' works like つまり, and a tag such as ¿no?/¿verdad? at the end works like ですよね."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "Eh...",
+        "Este...",
+        "Pues...",
+        "Bueno..."
+      ],
+      "example_known": "えーと、あのー",
+      "example_target": "Eh... bueno...",
+      "why": "Japanese 'eeto' sounds odd in Spanish. Eh/pues/bueno are the native floor-holders and are equally easy to say."
+    },
+    {
+      "id": "hai_listening",
+      "target_forms": [
+        "Sí",
+        "Ajá",
+        "Mm"
+      ],
+      "example_known": "はい、はい",
+      "example_target": "Sí, sí... ajá",
+      "why": "Sí/ajá can mark listening, but nodding with 'sí' can be heard as agreement. Ajá is the safer 'I'm listening' signal."
+    },
+    {
+      "id": "chotto_trail",
+      "target_forms": [
+        "Es que...",
+        "Mm, es difícil",
+        "No, gracias"
+      ],
+      "example_known": "それはちょっと…",
+      "example_target": "Es que... es difícil.",
+      "why": "Spanish speakers miss a bare trailing ちょっと. 'Es que...' trails in the same way and does get understood as a reluctant no."
+    },
+    {
+      "id": "noun_kudasai",
+      "target_forms": [
+        "... por favor",
+        "Un/una ..., por favor",
+        "Quiero ..."
+      ],
+      "example_known": "コーヒーをください",
+      "example_target": "Un café, por favor",
+      "why": "Noun + 'por favor' matches noun + お願いします exactly. The only new piece is un/una."
+    },
+    {
+      "id": "tai_desu_wanting",
+      "target_forms": [
+        "Quiero ...",
+        "Quisiera ...",
+        "Me gustaría ..."
+      ],
+      "example_known": "切符を買いたいんですが",
+      "example_target": "Quisiera comprar un billete",
+      "why": "Quiero/quisiera + infinitive mirrors 〜たい + verb. Quisiera is the polite form, like 〜たいんですが."
+    },
+    {
+      "id": "n_desu_ga_trailing",
+      "target_forms": [
+        "Es que ...",
+        "Mire, ...",
+        "..., ¿me puede ayudar?"
+      ],
+      "example_known": "財布をなくしたんですが…",
+      "example_target": "Es que he perdido la cartera... ¿me puede ayudar?",
+      "why": "'Es que' is the direct cousin of んですが, but Spanish listeners expect the request to be said out loud, so the learner should add a simple ask."
+    },
+    {
+      "id": "doko_desu_ka",
+      "target_forms": [
+        "¿Dónde está ...?",
+        "¿Dónde hay ...?",
+        "¿Hay ... por aquí?"
+      ],
+      "example_known": "駅はどこですか",
+      "example_target": "¿Dónde está la estación?",
+      "why": "Fixed frame where the question word comes first. The topic goes in the slot after it, which reverses Japanese order."
+    },
+    {
+      "id": "ikura_cost",
+      "target_forms": [
+        "¿Cuánto es?",
+        "¿Cuánto cuesta esto?",
+        "¿Cuánto es todo?"
+      ],
+      "example_known": "これ、いくら？",
+      "example_target": "¿Cuánto es esto?",
+      "why": "¿Cuánto es? is one invariable chunk equivalent to いくらですか."
+    },
+    {
+      "id": "te_mo_ii_permission",
+      "target_forms": [
+        "¿Puedo ...?",
+        "¿Se puede ...?",
+        "¿Puedo?"
+      ],
+      "example_known": "写真を撮ってもいいですか",
+      "example_target": "¿Puedo hacer una foto?",
+      "why": "¿Puedo + infinitive? is a single frame for 〜てもいいですか, and ¿Puedo? alone covers いいですか."
+    },
+    {
+      "id": "dropped_subject",
+      "target_forms": [
+        "Quiero ir",
+        "No sé",
+        "Voy",
+        "Está aquí"
+      ],
+      "example_known": "行きたい",
+      "example_target": "Quiero ir",
+      "why": "Spanish also drops subjects, so the habit transfers. The person is carried by the verb ending instead."
+    },
+    {
+      "id": "kore_sore_are_pointing",
+      "target_forms": [
+        "esto",
+        "eso",
+        "aquello",
+        "este/ese/aquel ...",
+        "este/esta"
+      ],
+      "example_known": "これとあれをください",
+      "example_target": "Esto y aquello, por favor",
+      "why": "Spanish has the same three-way system, so これ/それ/あれ map to esto/eso/aquello. Only gender is new, and esto/eso avoid it."
+    },
+    {
+      "id": "nan_desu_ka_situation",
+      "target_forms": [
+        "¿Qué es esto?",
+        "¿Qué pasa?",
+        "¿Qué ha pasado?"
+      ],
+      "example_known": "どうしたんですか",
+      "example_target": "¿Qué pasa?",
+      "why": "Two fixed chunks cover what-is-it and what's-going-on."
+    },
+    {
+      "id": "aizuchi_hai",
+      "target_forms": [
+        "Sí",
+        "Vale",
+        "Ya",
+        "Ah, ¿sí?",
+        "Claro"
+      ],
+      "example_known": "そうですか、なるほど",
+      "example_target": "Ah, ¿sí? Vale.",
+      "why": "Vale and claro do the receipt-of-information job of なるほど/はい."
+    },
+    {
+      "id": "chotto_refusal",
+      "target_forms": [
+        "No, gracias",
+        "Estoy bien, gracias",
+        "Gracias, pero no"
+      ],
+      "example_known": "大丈夫です",
+      "example_target": "No, gracias",
+      "why": "'No, gracias' is polite in Spanish, and indirect 大丈夫 may be heard as a yes."
+    },
+    {
+      "id": "aizuchi_backchannel",
+      "target_forms": [
+        "Ajá",
+        "Sí, sí",
+        "Mm",
+        "Ya",
+        "Claro"
+      ],
+      "example_known": "うんうん、へえ",
+      "example_target": "Ajá, sí, sí... ya.",
+      "why": "Spanish backchannels less often, so an occasional ajá/ya does the job without overlapping the speaker."
+    },
+    {
+      "id": "sentence_final_ne_tag",
+      "target_forms": [
+        "¿no?",
+        "¿verdad?",
+        "¿eh?"
+      ],
+      "example_known": "暑いですね",
+      "example_target": "Hace calor, ¿no?",
+      "why": "A final ¿no? sits in exactly the same slot as ね and invites agreement."
+    },
+    {
+      "id": "sou_agreement",
+      "target_forms": [
+        "Sí",
+        "Claro",
+        "Exacto",
+        "Ah, ¿sí?",
+        "Es verdad"
+      ],
+      "example_known": "そうそう / そうなんですか",
+      "example_target": "¡Exacto! / Ah, ¿sí?",
+      "why": "Spanish splits そう in two. Agreement is claro/exacto; reacting to new info is ah, ¿sí?."
+    },
+    {
+      "id": "surprise_reaction",
+      "target_forms": [
+        "¿En serio?",
+        "¿De verdad?",
+        "¡No!",
+        "¡Qué dices!"
+      ],
+      "example_known": "マジで？",
+      "example_target": "¿En serio?",
+      "why": "¿En serio? covers 本当？/マジで as one chunk."
+    },
+    {
+      "id": "empathic_evaluation",
+      "target_forms": [
+        "¡Qué bien!",
+        "¡Qué bonito!",
+        "¡Qué difícil!",
+        "¡Qué rollo!",
+        "¡Genial!"
+      ],
+      "example_known": "大変だね",
+      "example_target": "¡Qué difícil!",
+      "why": "The single frame ¡Qué + adjective! handles every すごい/大変 reaction."
+    },
+    {
+      "id": "adding_with_kedo_shi",
+      "target_forms": [
+        "pero",
+        "y además",
+        "y también",
+        "aunque"
+      ],
+      "example_known": "安いし、近いし",
+      "example_target": "Es barato y además está cerca",
+      "why": "pero = けど/でも and y además = し/それに. Spanish expects the sentence to be finished rather than left trailing."
+    },
+    {
+      "id": "hedging_softeners",
+      "target_forms": [
+        "Creo que ...",
+        "A lo mejor ...",
+        "Un poco ...",
+        "No sé, ..."
+      ],
+      "example_known": "ちょっと高いかな",
+      "example_target": "Creo que es un poco caro",
+      "why": "'Creo que' at the front does the job of 〜かな/〜と思う at the end, and 'un poco' matches ちょっと."
+    },
+    {
+      "id": "echo_repetition",
+      "target_forms": [
+        "¿...?",
+        "¿Ah, ...?",
+        "¿Ah, sí? ¿...?"
+      ],
+      "example_known": "京都ですか",
+      "example_target": "¿Ah, Kioto?",
+      "why": "Echoing a word with rising intonation works the same way in Spanish."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "¿Y tú?",
+        "¿Y usted?",
+        "¿Qué piensas?",
+        "¿Tú qué crees?"
+      ],
+      "example_known": "田中さんは？",
+      "example_target": "¿Y tú?",
+      "why": "¿Y tú? is the exact equivalent of 〇〇さんは？"
+    },
+    {
+      "id": "onaji_shared_experience",
+      "target_forms": [
+        "Yo también",
+        "A mí también",
+        "Yo tampoco",
+        "Te entiendo"
+      ],
+      "example_known": "私も！わかる",
+      "example_target": "¡Yo también! Te entiendo.",
+      "why": "'Yo también' is 私も. After 'me gusta' it becomes 'a mí también', and after a negative it becomes 'tampoco'."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "Pues...",
+        "Bueno...",
+        "Eh...",
+        "Es que..."
+      ],
+      "example_known": "まあ、なんか…",
+      "example_target": "Bueno, pues...",
+      "why": "Bueno/pues are the native entry fillers, so the learner doesn't need to bring Japanese sounds into Spanish."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "ser_estar",
+      "label": "Two verbs for 'be'",
+      "weight": 5,
+      "cue": "\\b(es|son|soy|está|están|estoy)",
+      "example": "Es bueno / Está bueno",
+      "why": "です has one form, but Spanish splits identity (ser) from state/location (estar), and choosing between them changes the meaning."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "Gender and agreement",
+      "weight": 4,
+      "cue": "\\b(el|la|un|una|los|las)\\s",
+      "example": "la casa blanca, el coche blanco",
+      "why": "Japanese has no gender or articles, so learners drop them or let them clash with the adjective."
+    },
+    {
+      "id": "verb_person_endings",
+      "label": "Person in the verb ending",
+      "weight": 5,
+      "cue": "(o|as|a|amos|an|es|e|emos|en)\\s",
+      "example": "hablo, hablas, habla",
+      "why": "Japanese verbs don't mark person, so a subjectless Spanish verb gets misread as to who did it."
+    },
+    {
+      "id": "gustar_reversed",
+      "label": "Gustar construction",
+      "weight": 4,
+      "cue": "\\b(me|te|le|nos)\\s(gusta|gustan|encanta)",
+      "example": "Me gustan los gatos",
+      "why": "The liked thing is the grammatical subject. That looks like 〜が好き, but the learner has to produce 'me' and agree the verb with the thing liked."
+    },
+    {
+      "id": "clitic_pronouns",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "\\b(lo|la|le|los|las|les|se)\\s\\w",
+      "example": "Lo quiero",
+      "why": "Japanese simply drops objects, so small pronouns placed before the verb (or attached to it) are easy to miss and hard to produce."
+    },
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 3,
+      "cue": "\\b(quiero|tengo|busco|necesito)\\s",
+      "example": "Quiero un café",
+      "why": "Japanese is verb-final, so learners tend to hold the verb until the end."
+    },
+    {
+      "id": "negative_question_answer",
+      "label": "Yes/no to negative questions",
+      "weight": 3,
+      "cue": "¿no\\s",
+      "example": "¿No vienes? — No, no voy.",
+      "why": "はい agrees with the speaker's statement, but Spanish sí/no follows the fact, so the answer comes out inverted."
+    },
+    {
+      "id": "preterite_imperfect",
+      "label": "Two past tenses",
+      "weight": 4,
+      "cue": "(é|ó|aba|ía)\\b",
+      "example": "Comía cuando llamó",
+      "why": "Japanese 〜た covers both, so the completed/ongoing split is opaque to the learner."
+    },
+    {
+      "id": "tu_usted",
+      "label": "tú vs usted forms",
+      "weight": 2,
+      "cue": "\\b(usted|tú)",
+      "example": "¿Puede usted...? / ¿Puedes...?",
+      "why": "Politeness looks like です/ます in function, but it is coded through verb person (3rd vs 2nd), which feels unnatural to a Japanese speaker."
+    },
+    {
+      "id": "plural_marking",
+      "label": "Obligatory plural",
+      "weight": 2,
+      "cue": "\\w(s|es)\\s",
+      "example": "dos cafés",
+      "why": "Japanese nouns don't inflect for number, so learners say 'dos café'."
+    },
+    {
+      "id": "subjunctive_requests",
+      "label": "Subjunctive after wishes",
+      "weight": 3,
+      "cue": "\\bque\\s\\w+(e|a)s?\\b",
+      "example": "Quiero que vengas",
+      "why": "The verb form changes after expressions of wanting or wishing, and there is nothing in Japanese to map it to."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "r_rr_contrast",
+      "label": "Tap r vs trilled rr",
+      "weight": 4,
+      "cue": "rr|^r|\\sr",
+      "example": "pero / perro",
+      "why": "The Japanese ら-row is a single tap, and a trill doesn't exist, so these minimal pairs merge."
+    },
+    {
+      "id": "l_vs_r",
+      "label": "l vs r",
+      "weight": 4,
+      "cue": "l",
+      "example": "pelo / pero",
+      "why": "Japanese has one liquid, so l and r sound the same to the learner and collapse when spoken."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Initial clusters",
+      "weight": 4,
+      "cue": "(pr|tr|br|bl|pl|cr|cl|gr|fr|dr)",
+      "example": "tres, gracias",
+      "why": "Japanese inserts a vowel ('turesu'), which adds syllables and distorts the word."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Word-final consonants",
+      "weight": 3,
+      "cue": "[sldrzn]\\b",
+      "example": "usted, español",
+      "why": "Japanese words end in a vowel or ん, so learners add a vowel ('esupañoru') or drop the consonant."
+    },
+    {
+      "id": "si_ti_di",
+      "label": "si / ti / di",
+      "weight": 3,
+      "cue": "(si|ti|di)",
+      "example": "sí, tienda, día",
+      "why": "Japanese palatalises these to shi/chi/ji."
+    },
+    {
+      "id": "tu_fu",
+      "label": "tu / fu / hu",
+      "weight": 3,
+      "cue": "(tu|fu|fa|fe|fi|fo)",
+      "example": "tú, fuego, café",
+      "why": "Japanese turns tu into tsu and uses a bilabial ふ, so f before other vowels is unstable."
+    },
+    {
+      "id": "jota",
+      "label": "Velar j/g",
+      "weight": 2,
+      "cue": "(j|ge|gi)",
+      "example": "jamón, gente",
+      "why": "[x] is harsher than Japanese h, and learners tend to soften it to は-row."
+    },
+    {
+      "id": "stress_accent",
+      "label": "Stress placement",
+      "weight": 3,
+      "cue": "[áéíóú]",
+      "example": "papá / papa, está / esta",
+      "why": "Japanese pitch accent doesn't lengthen or strengthen the syllable, so stress-based contrasts get lost."
+    },
+    {
+      "id": "vowel_devoicing",
+      "label": "No vowel devoicing",
+      "weight": 2,
+      "cue": "(su|si|ku|ki)",
+      "example": "Buenos días, pescado",
+      "why": "Japanese devoices i/u between voiceless consonants, but Spanish vowels must stay full."
+    },
+    {
+      "id": "diphthongs",
+      "label": "Diphthongs as one syllable",
+      "weight": 2,
+      "cue": "(ue|ie|ua|io|ai|ei|au)",
+      "example": "bueno, tiene",
+      "why": "Japanese splits them into two moras, which gives the word extra beats."
+    },
+    {
+      "id": "b_v_intervocalic",
+      "label": "Soft b/d/g between vowels",
+      "weight": 1,
+      "cue": "[aeiou][bvdg][aeiou]",
+      "example": "cada, lago",
+      "why": "These sounds soften to fricatives between vowels, while Japanese keeps a hard stop or uses an unfamiliar variant."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 1,
+      "cue": "\\bno\\s",
+      "note": "A single 'no' goes before the verb, which is simpler than 〜ない conjugation."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "¿",
+      "note": "Rising intonation on the statement is like dropping か and rising, with no reordering needed."
+    },
+    "copula": {
+      "weight": 5,
+      "cue": "\\b(es|soy|son|está|estoy|están)",
+      "note": "The ser/estar split plus person agreement replaces one invariable です."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(é|ó|aba|ía|aron|ieron)",
+      "note": "Person-marked preterite endings are needed, and the preterite/imperfect split has no Japanese counterpart."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bhay\\b",
+      "note": "'Hay' is one invariable form for あります/います and is easy, but it competes with estar."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(está|están)\\s(en|aquí|allí)",
+      "note": "Learners must use estar, not hay or ser, for known things: '¿Dónde está?', where Japanese would say はどこにありますか."
+    }
+  },
+  "version": "2970087f35c9",
+  "generated": {
+    "stage_key": "dacee69a2fb52996603800db6e8c5943216a8d27ec546e5c631f71abdb0890ba",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

@@ -191,6 +191,7 @@ export function useRecordistQueue(options = {}) {
     if (!id) return
     voiceId = id
     stopped = false
+    await retryReaderRefusals()
     await refreshCounts()
     startWatchers()
     drain()
@@ -393,7 +394,7 @@ export function useRecordistQueue(options = {}) {
         // vanish: the take stays on the shelf, marked refused, with the
         // server's own words on the screen. Not the server's trouble, so the
         // pace neither climbs nor falls on it.
-        await s.markRefused(rec.id, (err && err.message) || 'The server would not take that recording.')
+        await s.markRefused(rec.id, (err && err.message) || 'The server would not take that recording.', err && err.status)
         failed.set(rec.lineId, (err && err.message) || 'The server would not take that recording.')
       } else {
         // Transient. Back to one at a time, count it, back off, KEEP IT. No
@@ -551,8 +552,21 @@ export function useRecordistQueue(options = {}) {
     return (rec && rec.blob) || null
   }
 
+  // Takes refused for who sent them, not what they hold, go up once more per booth open (takeStore
+  // retryReaderRefusals, cs #832). Never over a line that already holds a confirmed take.
+  async function retryReaderRefusals() {
+    try {
+      const s = await ensureStore()
+      if (!s.retryReaderRefusals) return 0
+      return await s.retryReaderRefusals(voiceId, { since: sessionStart, skip: r => lineNowRecorded(r.lineId) })
+    } catch { return 0 }
+  }
+
   /** Re-read the shelf against what is now recorded — call after the server's line list arrives. */
-  function reconcile() { return refreshCounts() }
+  async function reconcile() {
+    if (await retryReaderRefusals()) drain()
+    return refreshCounts()
+  }
 
   return {
     attach, queueTake, markFailed, discardRefused, refusedBlob, reset, teardown, drain, reconcile,

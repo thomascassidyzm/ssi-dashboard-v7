@@ -1,0 +1,536 @@
+{
+  "course_code": "fin_for_eng",
+  "target_lang": "fin",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "En tiedä.",
+        "En tiiä.",
+        "En ole varma."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "En tiedä.",
+      "why": "A fixed two-word chunk; 'En ole varma' covers 'I'm not sure'."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Anteeksi?",
+        "Mitä?",
+        "En ymmärrä."
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Anteeksi, en ymmärrä.",
+      "why": "'Anteeksi?' does the job of sorry/pardon; 'En ymmärrä' is the full admission."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Uudestaan?",
+        "Vielä kerran?",
+        "Voitko sanoa uudestaan?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Voitko sanoa uudestaan?",
+      "why": "'Uudestaan?' alone works; 'Voitko…?' is a reusable can-you frame."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Hitaammin, kiitos.",
+        "Voitko puhua hitaammin?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Hitaammin, kiitos.",
+      "why": "Finnish has no 'please' word, so a trailing 'kiitos' does the polite work."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Opiskelen suomea.",
+        "Puhun vähän suomea.",
+        "Suomeni ei ole kovin hyvä."
+      ],
+      "example_known": "I'm learning Finnish, I speak just a little.",
+      "example_target": "Opiskelen suomea, puhun vain vähän.",
+      "why": "Short verb-only sentences with the pronoun dropped are natural and easy to say."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Miten sanotaan…?",
+        "Mikä se on suomeksi?"
+      ],
+      "example_known": "How do you say 'spoon'?",
+      "example_target": "Miten sanotaan 'spoon' suomeksi?",
+      "why": "'Miten sanotaan' is a fixed frame you can drop any English word into."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Ymmärrätkö?",
+        "Vai mitä?",
+        "Onko se oikein?"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "Ymmärrätkö?",
+      "why": "One word with a -kö question ending replaces the whole English phrase."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "öö",
+        "no",
+        "tota",
+        "siis",
+        "niinku"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Öö, no, siis…",
+      "why": "These are the native turn-holders, and the English 'um' sounds foreign here."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Mitä se tarkoittaa?",
+        "Mikä se on?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Mitä se tarkoittaa?",
+      "why": "A fixed chunk that maps one-to-one onto the English question."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Saisinko…?",
+        "Haluaisin…",
+        "…, kiitos."
+      ],
+      "example_known": "Could I get a coffee?",
+      "example_target": "Saisinko kahvin?",
+      "why": "'Saisinko' ('could I get') is the default polite ask, and 'X, kiitos' is even simpler."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Missä on…?",
+        "Onko täällä…?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Missä on asema?",
+      "why": "'Missä on' plus a dictionary-form noun needs no case endings."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Paljonko?",
+        "Paljonko tämä maksaa?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Paljonko tämä maksaa?",
+      "why": "A frozen chunk, and 'Paljonko?' alone works at a counter."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Saanko…?",
+        "Voinko…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Saanko istua tähän?",
+      "why": "'Saanko' plus the dictionary-form verb covers can I / may I / is it OK."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Mitä tapahtuu?",
+        "Mitä nyt?",
+        "Mitä kuuluu?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Mitä täällä tapahtuu?",
+      "why": "'Mitä nyt?' is the quick version; 'Mitä kuuluu?' covers greeting-style 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "kiitos",
+        "kiitti",
+        "ole hyvä",
+        "ei se mitään"
+      ],
+      "example_known": "A coffee, please. — Thanks!",
+      "example_target": "Kahvi, kiitos. — Kiitti!",
+      "why": "'Kiitos' does both please and thanks; 'ei se mitään' means 'no worries'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Tarvitsen…",
+        "Minun täytyy…",
+        "Mun pitää…"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Minun täytyy mennä.",
+      "why": "'Tarvitsen' for things and 'minun täytyy' plus a verb for obligation are two fixed frames."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Milloin…?",
+        "Mihin aikaan…?",
+        "Kuinka kauan…?",
+        "Paljonko kello on?"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "Mihin aikaan se alkaa?",
+      "why": "Each English question word has one Finnish counterpart that sits first in the sentence."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Joo.",
+        "Kyllä.",
+        "Niin.",
+        "Just.",
+        "Totta.",
+        "Samaa mieltä."
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Joo, just niin.",
+      "why": "'Joo' and 'niin' are the everyday yes; 'kyllä' is more formal."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Mm.",
+        "Joo.",
+        "Niin.",
+        "Aha.",
+        "Ai jaa?"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "Ai jaa? Aha.",
+      "why": "Finns backchannel sparingly, and a quiet 'mm' or 'niin' is enough."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Vau!",
+        "Voi ei!",
+        "Kiva!",
+        "Hienoa!",
+        "Siistiä!",
+        "Ihanko totta?"
+      ],
+      "example_known": "Oh no! — Nice!",
+      "example_target": "Voi ei! — Kiva!",
+      "why": "These are single-word exclamations with direct equivalents."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, vai mitä?",
+        "…, eikö?",
+        "…, eiks?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "On kylmä, vai mitä?",
+      "why": "One tag that never changes, so there is no auxiliary to match as in English."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Minusta…",
+        "Mielestäni…",
+        "Luulen, että…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Minusta se on hyvä.",
+      "why": "'Minusta' plus a normal sentence is the lightest opinion frame."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Minäkin.",
+        "Minä myös.",
+        "En minäkään.",
+        "Samoin."
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Minäkin. / En minäkään.",
+      "why": "The -kin ending means 'too'; negatives take -kään with 'en'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "vähän",
+        "ehkä",
+        "aika",
+        "kai",
+        "vaan"
+      ],
+      "example_known": "It's a bit expensive, maybe.",
+      "example_target": "Se on vähän kallis, ehkä.",
+      "why": "These are stand-alone hedge words with no grammar attached."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Entä sinä?",
+        "Entä sä?",
+        "Mitä mieltä sinä olet?"
+      ],
+      "example_known": "And you?",
+      "example_target": "Entä sinä?",
+      "why": "'Entä' plus a pronoun is a fixed two-word turn-passer."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Ei oikeastaan.",
+        "En tiedä…",
+        "Ehkä, mutta…",
+        "Joo, mutta…"
+      ],
+      "example_known": "Yeah, but…",
+      "example_target": "Joo, mutta…",
+      "why": "These reuse already-known pieces, and Finns also disagree low-key."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "no",
+        "siis",
+        "muuten",
+        "itse asiassa",
+        "ai"
+      ],
+      "example_known": "By the way, where's Anna?",
+      "example_target": "Muuten, missä Anna on?",
+      "why": "These are invariant particles at the start of the sentence."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "case_endings_for_prepositions",
+      "label": "Endings replace prepositions",
+      "weight": 5,
+      "cue": "(ss[aä]|st[aä]|ll[aä]|lt[aä]|lle)",
+      "example": "talossa",
+      "why": "English speakers look for a separate 'in/on/from' word and miss the meaning carried by the suffix."
+    },
+    {
+      "id": "negative_verb",
+      "label": "Conjugated negative verb",
+      "weight": 4,
+      "cue": "(^|\\s)(en|et|ei|emme|ette|eivät)(\\s|$)",
+      "example": "En puhu.",
+      "why": "'Not' takes person endings and the main verb loses its own ending."
+    },
+    {
+      "id": "partitive_object",
+      "label": "Partitive vs total object",
+      "weight": 4,
+      "cue": "(ia|iä|ta|tä)(\\s|$|[.,?!])",
+      "example": "Juon kahvia.",
+      "why": "English has no equivalent, so 'kahvia' and 'kahvin' look like random variants of one word."
+    },
+    {
+      "id": "consonant_gradation",
+      "label": "Stem consonants change",
+      "weight": 3,
+      "cue": "(pp|tt|kk)[aeiouyäö]",
+      "example": "kauppa → kaupassa",
+      "why": "The word changes shape inside its stem, so learners fail to recognise it."
+    },
+    {
+      "id": "ko_question_clitic",
+      "label": "-ko/-kö question suffix",
+      "weight": 3,
+      "cue": "(ko|kö)(\\s|\\?|$)",
+      "example": "Puhutko englantia?",
+      "why": "The question is marked by a suffix on the first word instead of 'do' or rising word order."
+    },
+    {
+      "id": "have_construction",
+      "label": "'Minulla on' = I have",
+      "weight": 3,
+      "cue": "(ll[aä]) on",
+      "example": "Minulla on auto.",
+      "why": "Literally 'at me is a car', with no verb 'have' to latch onto."
+    },
+    {
+      "id": "genitive_necessive",
+      "label": "Genitive subject of 'must'",
+      "weight": 3,
+      "cue": "(täytyy|pitää|tarvitsee)",
+      "example": "Minun täytyy mennä.",
+      "why": "English speakers produce '*minä täytyy' because 'must' doesn't take a normal subject."
+    },
+    {
+      "id": "h_n_no_gender",
+      "label": "No he/she distinction",
+      "weight": 2,
+      "cue": "(^|\\s)hän(\\s|$|[.,?!])",
+      "example": "Hän on opettaja.",
+      "why": "'Hän' covers both he and she, so learners hunt for a gender cue that isn't there."
+    },
+    {
+      "id": "passive_as_we",
+      "label": "Passive used as 'we/let's'",
+      "weight": 3,
+      "cue": "(aan|ään)(\\s|$|[.,?!])",
+      "example": "Mennään!",
+      "why": "Spoken 'me mennään' means 'we go / let's go' and doesn't look like a 'we' form."
+    },
+    {
+      "id": "spoken_vs_written",
+      "label": "Spoken forms differ from book Finnish",
+      "weight": 4,
+      "cue": "(^|\\s)(mä|sä|oon|tiiä|niinku|mun|sun)(\\s|$|[.,?!])",
+      "example": "Mä en tiiä.",
+      "why": "Everyday speech shortens pronouns and verbs, so textbook forms go unrecognised."
+    },
+    {
+      "id": "long_compounds",
+      "label": "Long compounds",
+      "weight": 2,
+      "cue": "[a-zäö]{14,}",
+      "example": "rautatieasema",
+      "why": "The parts run together with no spaces, which hides the familiar words inside."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "vowel_length",
+      "label": "Short vs long vowels",
+      "weight": 5,
+      "cue": "(aa|ee|ii|oo|uu|yy|ää|öö)",
+      "example": "tuli / tuuli",
+      "why": "Length changes meaning, but English speakers tie length to stress and shorten unstressed long vowels."
+    },
+    {
+      "id": "consonant_gemination",
+      "label": "Double consonants",
+      "weight": 5,
+      "cue": "(kk|pp|tt|ll|mm|nn|ss|rr)",
+      "example": "kuka / kukka",
+      "why": "English never holds a consonant to change meaning, so 'kukka' comes out as 'kuka'."
+    },
+    {
+      "id": "front_rounded_vowels",
+      "label": "y and ö",
+      "weight": 4,
+      "cue": "[yö]",
+      "example": "yö",
+      "why": "English lacks rounded front vowels, so learners say 'yö' as 'you' or 'oo'."
+    },
+    {
+      "id": "ae_vs_a",
+      "label": "ä vs a",
+      "weight": 3,
+      "cue": "ä",
+      "example": "sää / saa",
+      "why": "The 'ä' of 'cat' must stay distinct from back 'a', and it often merges or becomes a diphthong."
+    },
+    {
+      "id": "first_syllable_stress",
+      "label": "Always first-syllable stress",
+      "weight": 4,
+      "cue": "[aeiouyäö][^aeiouyäö\\s]+[aeiouyäö]",
+      "example": "ravintola",
+      "why": "English speakers move stress to later syllables and reduce the rest."
+    },
+    {
+      "id": "no_vowel_reduction",
+      "label": "Full vowels in unstressed syllables",
+      "weight": 3,
+      "cue": "[aeiouyäö](\\s|$)",
+      "example": "talo",
+      "why": "English reduces unstressed vowels to schwa, which blurs the case endings."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Tapped/trilled r",
+      "weight": 4,
+      "cue": "r",
+      "example": "kirja",
+      "why": "The English approximant r sounds foreign, and r after a vowel tends to vanish."
+    },
+    {
+      "id": "diphthongs",
+      "label": "uo, yö, ie diphthongs",
+      "weight": 3,
+      "cue": "(uo|yö|ie|äy|öy)",
+      "example": "suomi",
+      "why": "These are opening diphthongs English doesn't have, so 'suomi' gets flattened."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p t k",
+      "weight": 2,
+      "cue": "(^|\\s)[ptk]",
+      "example": "talo",
+      "why": "English puffs air after initial p, t and k, which sounds tense and foreign."
+    },
+    {
+      "id": "h_before_consonant",
+      "label": "Audible h before consonants",
+      "weight": 2,
+      "cue": "h[^aeiouyäö\\s]",
+      "example": "lahti",
+      "why": "English never has 'h' before a consonant, so it gets dropped."
+    },
+    {
+      "id": "ng_nk",
+      "label": "ng and nk as [ŋ]",
+      "weight": 2,
+      "cue": "(ng|nk)",
+      "example": "kengät",
+      "why": "Finnish 'ng' is a long [ŋŋ] with no g, which learners mis-pronounce."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "(^|\\s)(en|et|ei|emme|ette|eivät)(\\s|$)",
+      "note": "The negative verb conjugates for person and the main verb drops its ending (en puhu), and the past uses a participle (en puhunut)."
+    },
+    "yn_question": {
+      "weight": 3,
+      "cue": "(ko|kö)(\\s|\\?|$)",
+      "note": "Put the verb first and add -ko/-kö (Puhutko?); there is no do-support, but the suffix must be remembered."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "(^|\\s)(olen|olet|on|olemme|olette|ovat|oon)(\\s|$|[.,?!])",
+      "note": "'Olla' maps neatly onto 'be'; only a partitive predicate with plurals or mass nouns surprises."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(oli|olin|olit|[a-zäö]{2,}(sin|sit|si))(\\s|$|[.,?!])",
+      "note": "The -i- past and -si forms trigger stem changes, and the negative past switches to a participle."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "(ss[aä]|ll[aä]) on",
+      "note": "Location goes first plus 'on' with no 'there' (Pöydällä on kirja), often with a partitive subject."
+    },
+    "locative": {
+      "weight": 5,
+      "cue": "(ss[aä]|st[aä]|h[aeiouyäö]n|ll[aä]|lt[aä]|lle)",
+      "note": "Six local case endings replace in/on/from/to, combined with consonant gradation, and are the main block for English speakers."
+    }
+  },
+  "version": "b4a9ca393665",
+  "generated": {
+    "stage_key": "cc16b10b4a378655a1d904352944648340f905926b29e4cb2810caa20d630503",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

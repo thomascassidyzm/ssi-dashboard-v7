@@ -1,0 +1,521 @@
+{
+  "course_code": "kor_for_hin",
+  "target_lang": "kor",
+  "known_lang": "hin",
+  "known_profile_version": "7a2f26e2c2f7",
+  "pragmatic_map": [
+    {
+      "id": "pata_nahi",
+      "target_forms": [
+        "몰라요",
+        "잘 모르겠어요"
+      ],
+      "example_known": "पता नहीं।",
+      "example_target": "잘 모르겠어요.",
+      "why": "Korean uses the verb 'not know' with no subject. 모르겠어요 is the softer, polite shrug."
+    },
+    {
+      "id": "samajh_nahi_aaya",
+      "target_forms": [
+        "네?",
+        "이해 못 했어요"
+      ],
+      "example_known": "समझ में नहीं आया।",
+      "example_target": "이해 못 했어요.",
+      "why": "네? with rising tone works like जी?. The full phrase uses the 'cannot' form 못, not plain 'not'."
+    },
+    {
+      "id": "phir_se_boliye",
+      "target_forms": [
+        "다시 말해 주세요",
+        "한 번 더요"
+      ],
+      "example_known": "फिर से बोलिए।",
+      "example_target": "다시 말해 주세요.",
+      "why": "The -아/어 주세요 ending does the polite job of -इए in one fixed chunk."
+    },
+    {
+      "id": "dheere_boliye",
+      "target_forms": [
+        "천천히 말해 주세요",
+        "천천히요"
+      ],
+      "example_known": "थोड़ा धीरे बोलिए।",
+      "example_target": "좀 천천히 말해 주세요.",
+      "why": "천천히 matches धीरे-धीरे, and adding -요 alone makes it a polite request."
+    },
+    {
+      "id": "seekh_raha_hoon",
+      "target_forms": [
+        "한국어 배우고 있어요",
+        "아직 배우고 있어요"
+      ],
+      "example_known": "मैं अभी सीख रहा हूँ।",
+      "example_target": "아직 배우고 있어요.",
+      "why": "-고 있어요 maps directly onto रहा हूँ. There is no gender ending and no subject needed."
+    },
+    {
+      "id": "samjhe_check",
+      "target_forms": [
+        "알겠어요?",
+        "괜찮아요?",
+        "맞죠?"
+      ],
+      "example_known": "समझ गए? ठीक है?",
+      "example_target": "알겠어요? 괜찮아요?",
+      "why": "Korean checks with a question ending, not a separate tag word."
+    },
+    {
+      "id": "kya_kahte_hain",
+      "target_forms": [
+        "이거 한국어로 뭐예요?",
+        "무슨 뜻이에요?",
+        "뭐더라…"
+      ],
+      "example_known": "इसको कोरियन में क्या कहते हैं?",
+      "example_target": "이거 한국어로 뭐예요?",
+      "why": "Korean asks 'this, in Korean, what is it?'. 뭐더라 is the searching filler."
+    },
+    {
+      "id": "matlab_filler",
+      "target_forms": [
+        "그러니까",
+        "음…",
+        "저기…",
+        "그…"
+      ],
+      "example_known": "मतलब… वो क्या है ना…",
+      "example_target": "그러니까… 음…",
+      "why": "그러니까 is the 'मतलब' of Korean. 음 and 그 are the hesitation sounds."
+    },
+    {
+      "id": "haan_ji_backchannel",
+      "target_forms": [
+        "네",
+        "네네",
+        "아~",
+        "음"
+      ],
+      "example_known": "हाँ जी, हाँ हाँ।",
+      "example_target": "네, 네네.",
+      "why": "네 covers both हाँ जी and जी. Repeating it shows you are listening, as in Hindi."
+    },
+    {
+      "id": "mujhe_chahiye",
+      "target_forms": [
+        "… 주세요",
+        "… 하나 주세요"
+      ],
+      "example_known": "एक चाय दीजिए।",
+      "example_target": "차 하나 주세요.",
+      "why": "Korean uses 'thing + give-please' for everything. The count goes after the noun."
+    },
+    {
+      "id": "kahan_hai",
+      "target_forms": [
+        "… 어디예요?",
+        "… 어디 있어요?"
+      ],
+      "example_known": "टॉयलेट कहाँ है?",
+      "example_target": "화장실 어디예요?",
+      "why": "Noun + 어디예요 is one chunk, with no particle needed."
+    },
+    {
+      "id": "kitne_ka",
+      "target_forms": [
+        "얼마예요?",
+        "좀 깎아 주세요"
+      ],
+      "example_known": "कितने का है? थोड़ा कम करो।",
+      "example_target": "얼마예요? 좀 깎아 주세요.",
+      "why": "얼마예요 covers every price question. 깎아 주세요 ('cut it, please') opens bargaining."
+    },
+    {
+      "id": "kya_hua",
+      "target_forms": [
+        "무슨 일이에요?",
+        "왜요?"
+      ],
+      "example_known": "क्या हुआ?",
+      "example_target": "무슨 일이에요?",
+      "why": "Korean asks 'what matter is it?'. 왜요? is the quick version."
+    },
+    {
+      "id": "kar_sakta_hoon",
+      "target_forms": [
+        "… 해도 돼요?",
+        "괜찮아요?"
+      ],
+      "example_known": "क्या मैं यहाँ बैठ सकता हूँ?",
+      "example_target": "여기 앉아도 돼요?",
+      "why": "Korean asks 'is it OK even if I do?' with -아/어도 돼요, not 'can'."
+    },
+    {
+      "id": "zara_softener",
+      "target_forms": [
+        "좀",
+        "저기요",
+        "-아/어 주세요"
+      ],
+      "example_known": "भैया, ज़रा पानी देना।",
+      "example_target": "저기요, 물 좀 주세요.",
+      "why": "좀 equals ज़रा. 저기요 replaces भैया/दीदी for calling strangers."
+    },
+    {
+      "id": "aap_tum",
+      "target_forms": [
+        "-요 ending",
+        "name + 씨",
+        "drop 'you'"
+      ],
+      "example_known": "आप कहाँ से हैं?",
+      "example_target": "어디에서 왔어요?",
+      "why": "Korean marks respect with the -요 ending, not a pronoun. Saying 'you' (당신) sounds odd, so drop it."
+    },
+    {
+      "id": "hai_kya",
+      "target_forms": [
+        "… 있어요?"
+      ],
+      "example_known": "पानी है क्या?",
+      "example_target": "물 있어요?",
+      "why": "있어요? means 'is there / do you have', exactly like है क्या."
+    },
+    {
+      "id": "chalo_chalein",
+      "target_forms": [
+        "가요",
+        "갈까요?",
+        "가자"
+      ],
+      "example_known": "चलें?",
+      "example_target": "갈까요?",
+      "why": "-ㄹ까요? is the 'shall we' ending. 가자 is the तू/तुम-level चलो."
+    },
+    {
+      "id": "hai_na_tag",
+      "target_forms": [
+        "-죠?",
+        "그렇죠?"
+      ],
+      "example_known": "अच्छा है ना?",
+      "example_target": "좋죠?",
+      "why": "-죠? fuses the है ना tag into the verb ending."
+    },
+    {
+      "id": "accha_reaction",
+      "target_forms": [
+        "아, 그래요?",
+        "아~",
+        "아 진짜요?"
+      ],
+      "example_known": "अच्छा? ओह अच्छा।",
+      "example_target": "아, 그래요?",
+      "why": "그래요? ('is that so?') does the job of a surprised अच्छा?"
+    },
+    {
+      "id": "sahi_hai",
+      "target_forms": [
+        "맞아요",
+        "그렇죠",
+        "당연하죠"
+      ],
+      "example_known": "सही बात है।",
+      "example_target": "맞아요.",
+      "why": "맞아요 ('it's correct') is the all-purpose agreement."
+    },
+    {
+      "id": "yaar_address",
+      "target_forms": [
+        "아니",
+        "진짜",
+        "야 (close friends only)"
+      ],
+      "example_known": "अरे यार, बहुत गर्मी है।",
+      "example_target": "아, 진짜 더워요.",
+      "why": "Korean has no polite यार, so 아 or 진짜 carries the emphasis. 야 is rude except with close friends."
+    },
+    {
+      "id": "wah_kya_baat",
+      "target_forms": [
+        "와!",
+        "대박!",
+        "진짜요?"
+      ],
+      "example_known": "अरे वाह! सच में?",
+      "example_target": "와! 진짜요?",
+      "why": "와 equals वाह. 진짜요? equals सच में?"
+    },
+    {
+      "id": "mujhe_lagta_hai",
+      "target_forms": [
+        "제 생각에는",
+        "-는 것 같아요",
+        "그리고"
+      ],
+      "example_known": "मुझे लगता है ये अच्छा है।",
+      "example_target": "좋은 것 같아요.",
+      "why": "-것 같아요 ('seems like') is the natural softened opinion. 제 생각에는 is the literal मेरे ख़्याल से."
+    },
+    {
+      "id": "aap_batao",
+      "target_forms": [
+        "… 씨는요?",
+        "어때요?"
+      ],
+      "example_known": "और आप?",
+      "example_target": "민수 씨는요?",
+      "why": "Korean uses name + 씨 + 는요? instead of 'you'. 어때요? equals क्या ख़्याल है?"
+    },
+    {
+      "id": "to_phir",
+      "target_forms": [
+        "그럼",
+        "그래서",
+        "그리고"
+      ],
+      "example_known": "तो फिर कल मिलते हैं।",
+      "example_target": "그럼 내일 봐요.",
+      "why": "그럼 is the conversational तो फिर. 그래서 means 'so', and 그리고 means 'and'."
+    },
+    {
+      "id": "koi_baat_nahi",
+      "target_forms": [
+        "괜찮아요",
+        "됐어요"
+      ],
+      "example_known": "कोई बात नहीं।",
+      "example_target": "괜찮아요.",
+      "why": "괜찮아요 ('it's fine') covers कोई बात नहीं, चलो ठीक है and जाने दो."
+    },
+    {
+      "id": "main_bhi",
+      "target_forms": [
+        "저도요",
+        "저도"
+      ],
+      "example_known": "मैं भी।",
+      "example_target": "저도요.",
+      "why": "저 + 도 ('also') + 요 is one fixed chunk, and the same form works for मैं भी and मुझे भी."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "topic_vs_subject",
+      "label": "은/는 vs 이/가",
+      "weight": 4,
+      "cue": "(은|는|이|가) ",
+      "example": "저는 학생이에요. 누가 왔어요?",
+      "why": "Hindi has no topic marker, so learners pick between the two particles at random."
+    },
+    {
+      "id": "object_particle",
+      "label": "을/를 vs को",
+      "weight": 3,
+      "cue": "(을|를) ",
+      "example": "물을 마셔요.",
+      "why": "Hindi को is optional and also marks recipients, while 을/를 marks the plain object."
+    },
+    {
+      "id": "possession_existential",
+      "label": "있어요 for 'have'",
+      "weight": 3,
+      "cue": "있어요|없어요",
+      "example": "시간 있어요?",
+      "why": "Hindi uses मेरे पास है. Korean says 'X exists', so learners hunt for a 'have' verb."
+    },
+    {
+      "id": "adjectives_are_verbs",
+      "label": "Descriptive verbs",
+      "weight": 4,
+      "cue": "(좋|크|작|많|비싸|예쁘)[아어요]",
+      "example": "비싸요.",
+      "why": "Hindi says adjective + है, but Korean adjectives conjugate by themselves with no copula."
+    },
+    {
+      "id": "an_vs_mot",
+      "label": "안 vs 못",
+      "weight": 3,
+      "cue": "안 |못 ",
+      "example": "못 가요.",
+      "why": "Hindi नहीं covers both 'won't' and 'can't'. Korean splits them into 안 and 못."
+    },
+    {
+      "id": "speech_levels",
+      "label": "Speech levels and -시-",
+      "weight": 3,
+      "cue": "세요|셨|십니다|습니다",
+      "example": "어디 가세요?",
+      "why": "Hindi marks respect with pronouns. Korean marks it in endings and an honorific infix, which learners misread as tense."
+    },
+    {
+      "id": "counters",
+      "label": "Classifiers/counters",
+      "weight": 3,
+      "cue": "(개|명|잔|병|장|권|마리)",
+      "example": "커피 두 잔 주세요.",
+      "why": "Hindi has no counters, and in Korean the number comes after the noun."
+    },
+    {
+      "id": "two_number_systems",
+      "label": "Native vs Sino numbers",
+      "weight": 3,
+      "cue": "(하나|둘|셋|넷|일|이|삼|사)",
+      "example": "세 시 삼십 분",
+      "why": "There are two number sets, chosen by context. Hours and minutes use different sets."
+    },
+    {
+      "id": "ending_nuance",
+      "label": "Sentence-final nuance endings",
+      "weight": 2,
+      "cue": "네요|군요|거든요|잖아요",
+      "example": "맛있네요!",
+      "why": "Hindi carries these shades with particles or tone. In Korean they are endings that learners parse as tense."
+    },
+    {
+      "id": "eseo_vs_e",
+      "label": "에 vs 에서",
+      "weight": 3,
+      "cue": "에서|에 ",
+      "example": "학교에서 공부해요.",
+      "why": "Hindi में covers both. Korean splits static location or destination (에) from the place of action (에서)."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "three_way_stops",
+      "label": "Plain/aspirated/tense stops",
+      "weight": 5,
+      "cue": "[까꺼꼬꾸끄끼따떠또뚜뜨띠빠뻐뽀뿌쁘삐짜쩌쪼쭈쯔찌]",
+      "example": "불 / 풀 / 뿔",
+      "why": "Hindi contrasts voicing and aspiration but has no 'tense' series, so ㄲ/ㄸ/ㅃ/ㅉ collapse into क/ग."
+    },
+    {
+      "id": "ss_vs_s",
+      "label": "ㅆ vs ㅅ",
+      "weight": 4,
+      "cue": "[싸써쏘쑤쓰씨]|있|았|었",
+      "example": "사요 / 싸요",
+      "why": "Tense ㅆ has no Hindi equivalent, and it changes meaning ('buy' vs 'cheap')."
+    },
+    {
+      "id": "lenis_voicing",
+      "label": "Plain stops voice between vowels",
+      "weight": 3,
+      "cue": "[가고구기다도두디바보부비자조주지]",
+      "example": "바다",
+      "why": "Plain ㄱ/ㄷ/ㅂ are क-like at the start of a word but ग-like in the middle, which confuses Hindi's fixed क/ग split."
+    },
+    {
+      "id": "eu_vowel",
+      "label": "ㅡ vowel",
+      "weight": 4,
+      "cue": "[으그느드르므브스즈츠크트프흐쓰]",
+      "example": "그리고",
+      "why": "Hindi lacks the unrounded high back vowel, so learners say उ or drop it."
+    },
+    {
+      "id": "eo_vowel",
+      "label": "ㅓ vs ㅗ",
+      "weight": 3,
+      "cue": "[어거너더러머버서저처커터퍼허]",
+      "example": "어머니",
+      "why": "ㅓ sits between अ and ऑ. Hindi speakers say ओ and merge it with ㅗ."
+    },
+    {
+      "id": "unreleased_finals",
+      "label": "Unreleased final consonants",
+      "weight": 3,
+      "cue": "[각국학습입업밥집맛옷곳몇]",
+      "example": "밥",
+      "why": "Hindi releases final stops or adds a schwa, so 밥 comes out as 'बाबə'."
+    },
+    {
+      "id": "nasal_assimilation",
+      "label": "Nasal assimilation",
+      "weight": 3,
+      "cue": "니다|합니|입니|십니",
+      "example": "감사합니다 → 감사함니다",
+      "why": "The spelling ㅂ+ㄴ is said ㅁ+ㄴ. Learners read letter by letter."
+    },
+    {
+      "id": "liaison",
+      "label": "Final consonant carries over",
+      "weight": 2,
+      "cue": "있어|없어|읽어|앉아|좋아",
+      "example": "있어요 → 이써요",
+      "why": "A final consonant moves onto the next vowel, and some (ㅎ) vanish."
+    },
+    {
+      "id": "s_before_i",
+      "label": "ㅅ before ㅣ",
+      "weight": 2,
+      "cue": "시|씨|샤|셔|쇼|슈",
+      "example": "시간",
+      "why": "ㅅ becomes श-like here, and Hindi speakers over- or under-apply the change."
+    },
+    {
+      "id": "ui_diphthong",
+      "label": "ㅢ",
+      "weight": 2,
+      "cue": "의|희|늬",
+      "example": "의사",
+      "why": "There is no Hindi glide from ㅡ to ㅣ, and its pronunciation varies by position."
+    },
+    {
+      "id": "rounded_glides",
+      "label": "ㅝ/ㅚ/ㅟ/ㅙ",
+      "weight": 2,
+      "cue": "[와워외위왜웨과궈괴귀화훼]",
+      "example": "뭐예요?",
+      "why": "Rounded glides like ㅟ (front vowel with lips rounded) are unfamiliar and get split into two syllables."
+    },
+    {
+      "id": "flat_prosody",
+      "label": "Even syllable timing",
+      "weight": 2,
+      "cue": "요[.?!]?$",
+      "example": "감사합니다",
+      "why": "Hindi stress and vowel-length habits distort Korean's even, phrase-final intonation."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "안 |못 |지 않|아니에요",
+      "note": "नहीं splits into 안 / 못 / -지 않아요, and the noun negation 아니에요 is separate."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "요\\?|까\\?|죠\\?",
+      "note": "Same as Hindi: rising intonation on the statement, with no क्या needed."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "이에요|예요|입니다|아니에요",
+      "note": "है becomes 이에요 or 예요 depending on the noun's final sound, and it is used only with nouns, never adjectives."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "았|었|였|했",
+      "note": "-았/었- follows vowel harmony and contracts (가았→갔). Hindi has gender endings but no vowel harmony."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "있어요|없어요|있어|없어",
+      "note": "Hindi है covers both 'is' and 'there is'. Korean separates 이에요 from 있어요 and uses 없어요 for 'there isn't'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "에서|에 |한테",
+      "note": "SOV and postpositions transfer well, but में/पर/को split into 에 / 에서 / 한테."
+    }
+  },
+  "version": "57c3f9185090",
+  "generated": {
+    "stage_key": "d38c507a25a1f0e65dc1b5a781ed3d008b793b0a7a3eb6265801c8a04ca813de",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

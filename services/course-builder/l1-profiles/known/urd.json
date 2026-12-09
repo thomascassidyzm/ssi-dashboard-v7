@@ -1,0 +1,689 @@
+{
+  "known_lang": "urd",
+  "known_name": "Urdu",
+  "habits": [
+    {
+      "id": "jee_backchannel",
+      "level": 0,
+      "l1_forms": [
+        "جی",
+        "جی جی",
+        "جی ہاں",
+        "ہاں جی",
+        "ہوں"
+      ],
+      "job": "Signals continuous polite listening and keeps the speaker going; also shows respect",
+      "frequency": 5,
+      "transfer_risk": "Repeated 'yes' can be heard as agreement or impatience; the learner may say 'yes yes' where the target uses 'mm-hm' or silence"
+    },
+    {
+      "id": "ji_huh_repair",
+      "level": 0,
+      "l1_forms": [
+        "جی؟",
+        "کیا؟",
+        "ہیں؟",
+        "کیا کہا؟",
+        "جی کیا فرمایا؟"
+      ],
+      "job": "Asks for a quick repeat with a single rising word",
+      "frequency": 5,
+      "transfer_risk": "A bare 'What?' or 'Huh?' carried over sounds rude in languages that need a fuller polite repair formula"
+    },
+    {
+      "id": "not_understood",
+      "level": 0,
+      "l1_forms": [
+        "سمجھ نہیں آیا",
+        "میں سمجھا نہیں",
+        "میں سمجھی نہیں",
+        "کیا مطلب؟",
+        "مطلب؟"
+      ],
+      "job": "Says the message did not get through",
+      "frequency": 5,
+      "transfer_risk": "Urdu makes understanding something that 'comes to me' (dative); calquing this gives 'to me understanding didn't come'. Gendered verbs (سمجھا/سمجھی) also make learners hunt for gender marking that isn't there"
+    },
+    {
+      "id": "repeat_slow_request",
+      "level": 0,
+      "l1_forms": [
+        "دوبارہ بولیں",
+        "پھر سے کہیں",
+        "ذرا آہستہ بولیں",
+        "آہستہ آہستہ",
+        "ایک بار اور"
+      ],
+      "job": "Asks the speaker to repeat or slow down, softened with ذرا and the polite imperative",
+      "frequency": 4,
+      "transfer_risk": "The polite آپ imperative (-یں) feels polite enough, so the target 'please' or modal ('could you') gets dropped and the request sounds bossy"
+    },
+    {
+      "id": "dont_know",
+      "level": 0,
+      "l1_forms": [
+        "پتا نہیں",
+        "مجھے نہیں پتا",
+        "مجھے معلوم نہیں",
+        "کیا پتا"
+      ],
+      "job": "Admits not knowing, often with a shrug",
+      "frequency": 5,
+      "transfer_risk": "The dative frame 'to me not known' gets calqued; a bare 'not known' can come out too curt or impersonal"
+    },
+    {
+      "id": "learning_disclaimer",
+      "level": 0,
+      "l1_forms": [
+        "میں سیکھ رہا ہوں",
+        "میں سیکھ رہی ہوں",
+        "میری ... اتنی اچھی نہیں",
+        "تھوڑی تھوڑی آتی ہے"
+      ],
+      "job": "Explains limited ability and asks for patience",
+      "frequency": 3,
+      "transfer_risk": "'Language comes to me' (مجھے انگریزی آتی ہے) is calqued as 'English comes to me'; the progressive is overused for states"
+    },
+    {
+      "id": "how_do_you_say",
+      "level": 0,
+      "l1_forms": [
+        "اسے ... میں کیا کہتے ہیں؟",
+        "اس کو کیا بولتے ہیں؟",
+        "... کا مطلب کیا ہے؟"
+      ],
+      "job": "Asks for a word or a meaning",
+      "frequency": 4,
+      "transfer_risk": "The impersonal 'what do (they) say it' with a dropped subject and SOV order produces 'This what say?'-type word order"
+    },
+    {
+      "id": "word_search_filler",
+      "level": 0,
+      "l1_forms": [
+        "وہ...",
+        "یعنی",
+        "مطلب",
+        "کیا کہتے ہیں",
+        "وہ جو ہوتا ہے نا"
+      ],
+      "job": "Holds the turn while searching for a word",
+      "frequency": 5,
+      "transfer_risk": "Urdu fillers leak into the target speech; 'meaning...' or 'that...' sounds odd as a hesitation marker"
+    },
+    {
+      "id": "understood_check",
+      "level": 0,
+      "l1_forms": [
+        "سمجھ آیا؟",
+        "سمجھے؟",
+        "ٹھیک ہے نا؟",
+        "سمجھ گئے؟"
+      ],
+      "job": "Checks that the listener followed",
+      "frequency": 4,
+      "transfer_risk": "A blunt 'Understood?' can sound condescending in languages that prefer 'Does that make sense?' or 'Am I clear?'"
+    },
+    {
+      "id": "apology_softener",
+      "level": 0,
+      "l1_forms": [
+        "معاف کیجیے",
+        "معاف کرنا",
+        "سوری",
+        "ذرا",
+        "مہربانی کر کے"
+      ],
+      "job": "Softens an interruption or request for help",
+      "frequency": 4,
+      "transfer_risk": "ذرا ('a little') is a pervasive softener that has no direct target equivalent; learners omit softening or overuse 'little'"
+    },
+    {
+      "id": "self_correction",
+      "level": 0,
+      "l1_forms": [
+        "نہیں نہیں",
+        "میرا مطلب ہے",
+        "یعنی",
+        "سوری، میں کہنا چاہ رہا تھا"
+      ],
+      "job": "Repairs one's own wrong word mid-sentence",
+      "frequency": 3,
+      "transfer_risk": "A doubled 'no no' sounds like disagreement with the other person rather than self-correction"
+    },
+    {
+      "id": "dative_want",
+      "level": 1,
+      "l1_forms": [
+        "مجھے ... چاہیے",
+        "مجھے ... دیں",
+        "مجھے ... دے دیں"
+      ],
+      "job": "States what one wants or needs",
+      "frequency": 5,
+      "transfer_risk": "'To me X is wanted' gets calqued with the thing as subject; there is no direct 'I want', so the learner may use 'need' for every want"
+    },
+    {
+      "id": "where_is",
+      "level": 1,
+      "l1_forms": [
+        "... کہاں ہے؟",
+        "... کدھر ہے؟",
+        "... کس طرف ہے؟"
+      ],
+      "job": "Asks the location of something",
+      "frequency": 5,
+      "transfer_risk": "The question word stays mid-sentence (SOV), giving 'Toilet where is?'"
+    },
+    {
+      "id": "how_much_price",
+      "level": 1,
+      "l1_forms": [
+        "کتنے کا ہے؟",
+        "کتنے پیسے؟",
+        "کیا قیمت ہے؟",
+        "کتنے کا دیں گے؟"
+      ],
+      "job": "Asks the price, often opening a haggle",
+      "frequency": 5,
+      "transfer_risk": "The bare 'how much of?' frame leaves out the subject; the haggling register carries over into fixed-price contexts"
+    },
+    {
+      "id": "can_i_permission",
+      "level": 1,
+      "l1_forms": [
+        "کیا میں ... سکتا ہوں؟",
+        "کیا میں ... سکتی ہوں؟",
+        "... کر لوں؟",
+        "ذرا ... کر لوں؟"
+      ],
+      "job": "Asks permission",
+      "frequency": 5,
+      "transfer_risk": "The subjunctive 'shall I do?' (کر لوں؟) is the natural form, so learners say 'I do it?' instead of 'Can I'; the yes/no particle کیا is optional and gets dropped"
+    },
+    {
+      "id": "compound_verb_request",
+      "level": 1,
+      "l1_forms": [
+        "دے دیجیے",
+        "بتا دیں",
+        "کر دیں",
+        "لا دیں",
+        "پلیز"
+      ],
+      "job": "Makes polite requests using compound verbs and the honorific imperative",
+      "frequency": 5,
+      "transfer_risk": "Politeness lives in the verb ending, so target 'please', 'could you' or conditional forms get skipped"
+    },
+    {
+      "id": "obligation_dative",
+      "level": 1,
+      "l1_forms": [
+        "مجھے جانا ہے",
+        "مجھے ... کرنا ہے",
+        "مجھے جانا پڑے گا"
+      ],
+      "job": "Says what one has to do or needs to go to",
+      "frequency": 5,
+      "transfer_risk": "'To me going is' is calqued; there is no clear split between 'want to' and 'have to', so they get muddled"
+    },
+    {
+      "id": "whats_going_on",
+      "level": 1,
+      "l1_forms": [
+        "کیا ہو رہا ہے؟",
+        "کیا بات ہے؟",
+        "کیا ہوا؟",
+        "خیریت ہے؟"
+      ],
+      "job": "Asks what is happening or whether something is wrong",
+      "frequency": 4,
+      "transfer_risk": "خیریت ہے؟ ('is all well?') carried over sounds alarmed or overly formal"
+    },
+    {
+      "id": "pointing_wala",
+      "level": 1,
+      "l1_forms": [
+        "یہ والا",
+        "وہ والا",
+        "بڑا والا",
+        "یہ والی"
+      ],
+      "job": "Picks out an item by pointing",
+      "frequency": 4,
+      "transfer_risk": "والا has no direct equivalent; learners say 'this one wala' or drop the 'one'"
+    },
+    {
+      "id": "bas_enough",
+      "level": 1,
+      "l1_forms": [
+        "بس",
+        "بس ٹھیک ہے",
+        "بس کافی ہے",
+        "بس اتنا"
+      ],
+      "job": "Says stop, enough, or that's all",
+      "frequency": 5,
+      "transfer_risk": "A bare 'enough!' sounds abrupt when it means a polite 'that's all, thanks'"
+    },
+    {
+      "id": "like_dative",
+      "level": 1,
+      "l1_forms": [
+        "مجھے ... پسند ہے",
+        "مجھے ... اچھا لگتا ہے"
+      ],
+      "job": "States preferences",
+      "frequency": 4,
+      "transfer_risk": "The experiencer-dative 'to me X is pleasing' leads to subject/object reversal (cf. Spanish gustar, which helps; English 'like' confuses)"
+    },
+    {
+      "id": "acha_ack",
+      "level": 2,
+      "l1_forms": [
+        "اچھا",
+        "اچھا؟",
+        "اچھا اچھا",
+        "اچھا جی"
+      ],
+      "job": "Multipurpose acknowledgement: I see, really?, okay, got it",
+      "frequency": 5,
+      "transfer_risk": "'Good' doesn't do this job in most languages; one Urdu word needs 3–4 target forms depending on intonation"
+    },
+    {
+      "id": "agreement",
+      "level": 2,
+      "l1_forms": [
+        "ٹھیک ہے",
+        "صحیح",
+        "بالکل",
+        "جی بالکل",
+        "ٹھیک کہا",
+        "ہاں ہاں"
+      ],
+      "job": "Agrees and affirms",
+      "frequency": 5,
+      "transfer_risk": "'Okay' is overused for agreement, consent and closing alike; 'absolutely' is overused in calques of بالکل"
+    },
+    {
+      "id": "tag_na",
+      "level": 2,
+      "l1_forms": [
+        "نا؟",
+        "ہے نا؟",
+        "ہیں نا؟",
+        "تھا نا؟"
+      ],
+      "job": "Tags a remark to seek agreement and invite a reply",
+      "frequency": 5,
+      "transfer_risk": "One invariant tag; learners struggle with agreeing tags (isn't it/don't you) or drop tags, and نا can be confused with negation"
+    },
+    {
+      "id": "reaction_interjections",
+      "level": 2,
+      "l1_forms": [
+        "واہ!",
+        "ارے!",
+        "کیا بات ہے!",
+        "ہائے!",
+        "اوہو",
+        "توبہ"
+      ],
+      "job": "Reacts emotionally: admiration, surprise, sympathy",
+      "frequency": 5,
+      "transfer_risk": "Interjections leak into speech untranslated; کیا بات ہے ('what a thing!') calques as a question"
+    },
+    {
+      "id": "yaar_address",
+      "level": 2,
+      "l1_forms": [
+        "یار",
+        "بھائی",
+        "یار سنو",
+        "بھائی جان"
+      ],
+      "job": "Builds solidarity and softens with a friendly vocative",
+      "frequency": 5,
+      "transfer_risk": "Calqued 'friend' or 'brother' sounds odd or over-familiar; register gets misjudged"
+    },
+    {
+      "id": "adding_thought",
+      "level": 2,
+      "l1_forms": [
+        "اور ہاں",
+        "ویسے",
+        "بلکہ",
+        "اور تو اور",
+        "ایک بات اور"
+      ],
+      "job": "Adds a point or shifts topic gently",
+      "frequency": 4,
+      "transfer_risk": "ویسے ('anyway/by the way') is overused as a sentence opener; بلکہ ('rather') gets mistranslated as 'but'"
+    },
+    {
+      "id": "invite_reply",
+      "level": 2,
+      "l1_forms": [
+        "آپ کا کیا خیال ہے؟",
+        "اور آپ؟",
+        "آپ بتائیں",
+        "تم کیا کہتے ہو؟"
+      ],
+      "job": "Hands the floor to someone else",
+      "frequency": 4,
+      "transfer_risk": "'What is your thought?' is calqued; the آپ/تم choice gets mapped onto the target's T/V wrongly"
+    },
+    {
+      "id": "opinion_hedge",
+      "level": 2,
+      "l1_forms": [
+        "میرے خیال میں",
+        "میرا خیال ہے",
+        "شاید",
+        "لگتا ہے",
+        "ہو سکتا ہے"
+      ],
+      "job": "Offers an opinion cautiously",
+      "frequency": 4,
+      "transfer_risk": "'In my thought' is calqued; 'it seems' (لگتا ہے) is overused for 'I think'"
+    },
+    {
+      "id": "religious_formulae",
+      "level": 2,
+      "l1_forms": [
+        "ان شاء اللہ",
+        "ماشاءاللہ",
+        "الحمدللہ",
+        "اللہ خیر کرے"
+      ],
+      "job": "Marks hope, praise or gratitude in ordinary chat",
+      "frequency": 5,
+      "transfer_risk": "Used in every future or praise statement; the target has no neutral equivalent, so the remark feels incomplete without it or the formula is inserted untranslated"
+    },
+    {
+      "id": "echo_reduplication",
+      "level": 2,
+      "l1_forms": [
+        "چائے وائے",
+        "کھانا وانا",
+        "جلدی جلدی",
+        "آہستہ آہستہ"
+      ],
+      "job": "Means 'X and such', or intensifies by repetition",
+      "frequency": 4,
+      "transfer_risk": "Reduplication carried into the target sounds childish; 'and stuff' needs a separate form"
+    },
+    {
+      "id": "emphasis_hi_bhi",
+      "level": 2,
+      "l1_forms": [
+        "بھی",
+        "ہی",
+        "تو",
+        "میں بھی",
+        "یہی تو"
+      ],
+      "job": "Adds 'too' or 'only', or gives emphatic agreement ('exactly!')",
+      "frequency": 5,
+      "transfer_risk": "Clitic particles map to word order or stress in the target; یہی تو ('that's just it!') gets calqued literally"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "معاف کیجیے، میں سمجھا نہیں",
+      "en": "Sorry, I didn't understand"
+    },
+    {
+      "level": 0,
+      "l1": "دوبارہ بولیں",
+      "en": "Say it again, please"
+    },
+    {
+      "level": 0,
+      "l1": "ذرا آہستہ بولیں",
+      "en": "Speak a bit slower, please"
+    },
+    {
+      "level": 0,
+      "l1": "مجھے نہیں پتا",
+      "en": "I don't know"
+    },
+    {
+      "level": 0,
+      "l1": "میں سیکھ رہا ہوں",
+      "en": "I'm learning"
+    },
+    {
+      "level": 0,
+      "l1": "مجھے تھوڑی تھوڑی آتی ہے",
+      "en": "I speak a little"
+    },
+    {
+      "level": 0,
+      "l1": "اسے کیا کہتے ہیں؟",
+      "en": "What do you call this?"
+    },
+    {
+      "level": 0,
+      "l1": "اس کا مطلب کیا ہے؟",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "آپ سمجھ گئے؟",
+      "en": "Did you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "ایک منٹ",
+      "en": "One moment"
+    },
+    {
+      "level": 0,
+      "l1": "کیا آپ اردو بولتے ہیں؟",
+      "en": "Do you speak Urdu?"
+    },
+    {
+      "level": 0,
+      "l1": "لکھ دیں",
+      "en": "Please write it down"
+    },
+    {
+      "level": 1,
+      "l1": "مجھے پانی چاہیے",
+      "en": "I want some water"
+    },
+    {
+      "level": 1,
+      "l1": "باتھ روم کہاں ہے؟",
+      "en": "Where is the bathroom?"
+    },
+    {
+      "level": 1,
+      "l1": "یہ کتنے کا ہے؟",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "کیا میں یہ لے سکتا ہوں؟",
+      "en": "Can I have this?"
+    },
+    {
+      "level": 1,
+      "l1": "کیا ہو رہا ہے؟",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "مجھے وہاں جانا ہے",
+      "en": "I need to go there"
+    },
+    {
+      "level": 1,
+      "l1": "یہ والا دے دیں",
+      "en": "Give me this one, please"
+    },
+    {
+      "level": 1,
+      "l1": "بس، شکریہ",
+      "en": "That's all, thanks"
+    },
+    {
+      "level": 1,
+      "l1": "مجھے بھوک لگی ہے",
+      "en": "I'm hungry"
+    },
+    {
+      "level": 1,
+      "l1": "کیا میں بیٹھ سکتا ہوں؟",
+      "en": "Can I sit down?"
+    },
+    {
+      "level": 1,
+      "l1": "یہ کیا ہے؟",
+      "en": "What is this?"
+    },
+    {
+      "level": 1,
+      "l1": "مجھے مدد چاہیے",
+      "en": "I need help"
+    },
+    {
+      "level": 2,
+      "l1": "اچھا!",
+      "en": "Oh, I see!"
+    },
+    {
+      "level": 2,
+      "l1": "بالکل ٹھیک",
+      "en": "Exactly right"
+    },
+    {
+      "level": 2,
+      "l1": "میں بھی",
+      "en": "Me too"
+    },
+    {
+      "level": 2,
+      "l1": "واہ، کیا بات ہے!",
+      "en": "Wow, great!"
+    },
+    {
+      "level": 2,
+      "l1": "اچھا ہے نا؟",
+      "en": "It's good, isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "آپ کا کیا خیال ہے؟",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "اور آپ؟",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "میرے خیال میں ...",
+      "en": "I think ..."
+    },
+    {
+      "level": 2,
+      "l1": "ویسے ...",
+      "en": "By the way ..."
+    },
+    {
+      "level": 2,
+      "l1": "سچ میں؟",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "یہی تو!",
+      "en": "That's just it!"
+    },
+    {
+      "level": 2,
+      "l1": "مجھے بھی پسند ہے",
+      "en": "I like it too"
+    },
+    {
+      "level": 2,
+      "l1": "شاید",
+      "en": "Maybe"
+    }
+  ],
+  "known_side": {
+    "script": "arabic",
+    "freeGlue": [
+      "ہے",
+      "ہیں",
+      "ہوں",
+      "تھا",
+      "تھی",
+      "تھے",
+      "کا",
+      "کی",
+      "کے",
+      "کو",
+      "نے",
+      "میں",
+      "سے",
+      "پر",
+      "تک",
+      "اور",
+      "یا",
+      "لیکن",
+      "مگر",
+      "کہ",
+      "بھی",
+      "ہی",
+      "تو",
+      "یہ",
+      "وہ",
+      "میں",
+      "آپ",
+      "ہم",
+      "کیا",
+      "جو",
+      "اگر",
+      "تب",
+      "پھر"
+    ],
+    "negationWords": [
+      "نہیں",
+      "نہ",
+      "مت"
+    ],
+    "npiTokens": [
+      "ہرگز",
+      "قطعاً",
+      "ذرا بھی",
+      "بالکل بھی",
+      "کبھی بھی",
+      "کچھ بھی",
+      "کوئی بھی",
+      "ابھی تک"
+    ],
+    "glossRules": {
+      "honorific_default": "Gloss 'you' and imperatives with آپ and -یں/-یے forms unless the target chunk is explicitly informal; then use تم",
+      "gender_default": "Gloss first-person verbs in masculine (سکتا/سمجھا) unless the learner's gender is known; never mix genders within one prompt",
+      "dative_experiencer": "Render target want/like/need/know-a-language with the natural Urdu dative (مجھے ... چاہیے/پسند ہے/آتی ہے), not a calqued nominative",
+      "sov_order": "Always gloss in natural Urdu SOV order, with the verb last and question words in situ; never mirror target word order",
+      "no_articles": "Do not render target articles; use یہ/وہ/ایک only when the target is demonstrative or the numeral 'one'",
+      "compound_verbs": "Use natural compound verbs for requests and completed actions (دے دیں، کر لیا) where Urdu requires them",
+      "one_to_one": "Each target chunk gets one fixed Urdu gloss reused everywhere; pick the most frequent everyday form, not the literary one",
+      "everyday_register": "Prefer spoken Urdu, including common English loans (پلیز، سوری، ٹکٹ), over Persianate literary vocabulary",
+      "tag_na": "Gloss any target tag question with ہے نا؟ or نا؟ regardless of the target tag's form",
+      "no_diacritics": "Write unvocalized Nastaliq-style Urdu without zer/zabar/pesh, except where a pair would otherwise be ambiguous"
+    }
+  },
+  "version": "6f16e4968d3b",
+  "generated": {
+    "stage_key": "592ba96bd040597c2d310d2e5c8d9d8c44b1cd2af801ac3267dc2c86f14734bc",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

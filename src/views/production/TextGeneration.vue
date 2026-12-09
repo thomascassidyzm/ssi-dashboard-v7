@@ -304,6 +304,7 @@
                 Building — last seed {{ buildLastActivity }}
               </span>
               <span v-else-if="buildTeamSpawned" class="text-xs text-emerald-400 animate-pulse">Spawned — waiting for first seed...</span>
+              <span v-else-if="buildQueued" class="text-xs text-amber-400" data-testid="build-queued">{{ buildQueued.message }}</span>
               <template v-else-if="buildStale">
                 <span class="text-xs text-amber-400">No new seeds for {{ buildLastActivity }}</span>
                 <button
@@ -790,6 +791,7 @@ const translateSpawned = ref(false)
 const translateResetting = ref(false)
 const buildTeamStarting = ref(false)
 const buildTeamSpawned = ref(false)
+const buildQueued = ref(null) // cs #110·AR: { message, position } while waiting for a build lane
 // The course builder's own answer about this course's build (job #482). 'checking' until the
 // first /api/build/status reply: before it, the page cannot know whether a build is already
 // running, and an enabled Start there is how fry_for_eng got a second orchestrator (28 Oct).
@@ -1475,7 +1477,10 @@ async function startBuildTeam() {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ targetSeeds: seedCount.value })
     })
-    if (result.ok) {
+    if (result.ok && result.queued) {
+      buildQueued.value = { message: result.message, position: result.position }
+    } else if (result.ok) {
+      buildQueued.value = null
       buildTeamSpawned.value = true
       buildMonitor.refresh()
     } else {
@@ -1499,6 +1504,7 @@ async function fetchBuildStatus() {
     buildJob.value = nextJobStatus(buildJob.value, data)
     buildLastStop.value = data.active ? null : (data.last_stop || null)
     if (!data.active) buildTeamSpawned.value = false
+    buildQueued.value = data.active ? null : (data.queued || null)
     return data
   } catch (err) {
     console.warn('[TextGeneration] build status poll failed:', err.message)

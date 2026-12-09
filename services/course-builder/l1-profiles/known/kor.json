@@ -1,0 +1,700 @@
+{
+  "known_lang": "kor",
+  "known_name": "Korean",
+  "habits": [
+    {
+      "id": "ne_huh_repair",
+      "level": 0,
+      "l1_forms": [
+        "네?",
+        "예?",
+        "뭐라고요?",
+        "네? 뭐라고요?"
+      ],
+      "job": "Signals instantly that you didn't catch something and asks for it again",
+      "frequency": 5,
+      "transfer_risk": "Rising 'Ne?' sounds like 'No?' or 'Yes?' to many listeners, and a bare 'What?' translated from 뭐라고요 can sound rude"
+    },
+    {
+      "id": "jal_moreugesseoyo",
+      "level": 0,
+      "l1_forms": [
+        "잘 모르겠어요",
+        "모르겠어요",
+        "글쎄요"
+      ],
+      "job": "Softly admits not knowing or not being sure, often to avoid a direct answer",
+      "frequency": 5,
+      "transfer_risk": "The literal 'I don't know well' sounds odd, and 글쎄요 used as a polite no or a dodge is read as real uncertainty"
+    },
+    {
+      "id": "dasi_hanbeon",
+      "level": 0,
+      "l1_forms": [
+        "다시 한 번 말해 주세요",
+        "한 번 더요",
+        "다시요?"
+      ],
+      "job": "Asks the speaker to repeat",
+      "frequency": 4,
+      "transfer_risk": "The speaker carries over the ~주세요 imperative without 'could you', so the request comes across as a command"
+    },
+    {
+      "id": "cheoncheonhi",
+      "level": 0,
+      "l1_forms": [
+        "천천히 말해 주세요",
+        "좀 천천히요"
+      ],
+      "job": "Asks the speaker to slow down",
+      "frequency": 4,
+      "transfer_risk": "Bare 'Slowly, please' fragments are clipped from Korean ellipsis and sound abrupt"
+    },
+    {
+      "id": "baeuneun_jung",
+      "level": 0,
+      "l1_forms": [
+        "배우고 있어요",
+        "아직 잘 못해요",
+        "한국어밖에 못해요",
+        "초보예요"
+      ],
+      "job": "Frames yourself as a learner to lower expectations",
+      "frequency": 4,
+      "transfer_risk": "Heavy self-deprecation such as 'I can't do it well' is overused, and the 못 'can't' versus 'don't' distinction is lost"
+    },
+    {
+      "id": "filler_eum_geu",
+      "level": 0,
+      "l1_forms": [
+        "음…",
+        "어…",
+        "그…",
+        "저…",
+        "뭐지?",
+        "그거 있잖아요"
+      ],
+      "job": "Holds the turn while searching for a word",
+      "frequency": 5,
+      "transfer_risk": "Korean fillers like 그… can sound like English 'the…' or meaningless noise, and 뭐지 translated literally becomes 'what is it?'"
+    },
+    {
+      "id": "geureonikka_reformulate",
+      "level": 0,
+      "l1_forms": [
+        "그러니까",
+        "제 말은",
+        "그러니까요"
+      ],
+      "job": "Rephrases or clarifies what you just said",
+      "frequency": 4,
+      "transfer_risk": "'So…' is overused as a sentence opener, and 그러니까요 meaning agreement gets mistranslated"
+    },
+    {
+      "id": "ihae_check",
+      "level": 0,
+      "l1_forms": [
+        "아시겠어요?",
+        "무슨 말인지 아시죠?",
+        "이해했어요?",
+        "알겠죠?"
+      ],
+      "job": "Checks that the listener understood",
+      "frequency": 3,
+      "transfer_risk": "A literal 'Do you understand?' sounds condescending in many languages"
+    },
+    {
+      "id": "joesonghande_preface",
+      "level": 0,
+      "l1_forms": [
+        "죄송한데요",
+        "저기 죄송한데",
+        "실례지만"
+      ],
+      "job": "Apologetic preface before interrupting or asking",
+      "frequency": 4,
+      "transfer_risk": "Over-apologizing with 'Sorry' before everything sounds anxious, and the speaker lacks the target's neutral 'Excuse me'"
+    },
+    {
+      "id": "al_gesseoyo",
+      "level": 0,
+      "l1_forms": [
+        "알겠어요",
+        "네 알겠습니다",
+        "아 네"
+      ],
+      "job": "Confirms that you have understood or accepted",
+      "frequency": 5,
+      "transfer_risk": "Collapsing 'I understand' and 'OK, I'll do it' into one form causes ambiguity about commitment"
+    },
+    {
+      "id": "subject_drop",
+      "level": 1,
+      "l1_forms": [
+        "(저는) 물 주세요",
+        "어디 있어요?",
+        "얼마예요?"
+      ],
+      "job": "Omit 'I/you/it' whenever context makes it clear, saying only the predicate",
+      "frequency": 5,
+      "transfer_risk": "Produces subjectless sentences like 'Is where?' or 'Want water' in languages that require an overt subject or dummy 'it/there'"
+    },
+    {
+      "id": "juseyo_request",
+      "level": 1,
+      "l1_forms": [
+        "주세요",
+        "-아/어 주세요",
+        "이거 주세요"
+      ],
+      "job": "Make any request or order politely with one fixed verb-ending",
+      "frequency": 5,
+      "transfer_risk": "Maps everything to 'give me' or bare imperative, missing 'Can I have…/I'd like…' softeners, so requests sound blunt"
+    },
+    {
+      "id": "verb_final_order",
+      "level": 1,
+      "l1_forms": [
+        "화장실 어디예요?",
+        "커피 한 잔 주세요"
+      ],
+      "job": "Put the object/place first and the key verb or question at the very end",
+      "frequency": 5,
+      "transfer_risk": "Delays the verb or question word to the end ('Toilet where is?'), breaking SVO and wh-fronting"
+    },
+    {
+      "id": "intonation_only_question",
+      "level": 1,
+      "l1_forms": [
+        "-아/어요?",
+        "-ㅂ니까?",
+        "괜찮아요?"
+      ],
+      "job": "Turn a statement into a yes/no question purely by rising intonation on the same ending",
+      "frequency": 5,
+      "transfer_risk": "Skips inversion or do-support ('You have water?'), sounding non-native or unclear"
+    },
+    {
+      "id": "eodi_isseoyo",
+      "level": 1,
+      "l1_forms": [
+        "어디 있어요?",
+        "어디예요?",
+        "-이/가 어디예요?"
+      ],
+      "job": "Ask where something is with one fixed existence/copula phrase",
+      "frequency": 5,
+      "transfer_risk": "Confuses 'be' vs 'there is/have' because 있다 covers existence, location and possession"
+    },
+    {
+      "id": "eolmayeyo",
+      "level": 1,
+      "l1_forms": [
+        "얼마예요?",
+        "이거 얼마예요?",
+        "전부 얼마예요?"
+      ],
+      "job": "Ask price with a single fixed chunk",
+      "frequency": 5,
+      "transfer_risk": "Drops the verb and number agreement ('How much this?', 'How much is these?')"
+    },
+    {
+      "id": "demonstrative_pointing",
+      "level": 1,
+      "l1_forms": [
+        "이거",
+        "저거",
+        "그거",
+        "여기",
+        "저기"
+      ],
+      "job": "Point at things and places instead of naming them",
+      "frequency": 5,
+      "transfer_risk": "Collapses the three-way 이/그/저 into a two-way system unevenly and overuses 'this' without articles or plurals"
+    },
+    {
+      "id": "sipeoyo_want",
+      "level": 1,
+      "l1_forms": [
+        "-고 싶어요",
+        "원해요",
+        "필요해요"
+      ],
+      "job": "Express wanting to do something by attaching a desire ending to the verb",
+      "frequency": 4,
+      "transfer_risk": "Overuses blunt 'I want' where 'I'd like' is expected, and may omit the infinitive marker ('I want go')"
+    },
+    {
+      "id": "permission_doeyo",
+      "level": 1,
+      "l1_forms": [
+        "-아/어도 돼요?",
+        "돼요?",
+        "가능해요?"
+      ],
+      "job": "Ask permission or whether something is possible with 'is it OK if…'",
+      "frequency": 4,
+      "transfer_risk": "Calques as 'Is it okay if I do?' or 'Possible?' instead of simple 'Can I…?', sounding stiff or fragmentary"
+    },
+    {
+      "id": "no_articles_plural",
+      "level": 1,
+      "l1_forms": [
+        "물",
+        "표 두 장",
+        "사과 세 개"
+      ],
+      "job": "Name items with no article and optional plural, using counters for number",
+      "frequency": 5,
+      "transfer_risk": "Omits a/the and plural -s ('Two ticket', 'Give me apple'), or literally translates counters ('two pieces of ticket')"
+    },
+    {
+      "id": "jeogiyo_attention",
+      "level": 1,
+      "l1_forms": [
+        "저기요",
+        "여기요",
+        "실례합니다"
+      ],
+      "job": "Get a stranger's or server's attention before asking",
+      "frequency": 4,
+      "transfer_risk": "Calls out literal 'Here!' or 'There!' instead of 'Excuse me', which sounds rude or odd"
+    },
+    {
+      "id": "mwo_haeyo_situation",
+      "level": 1,
+      "l1_forms": [
+        "뭐 해요?",
+        "무슨 일이에요?",
+        "왜 그래요?"
+      ],
+      "job": "Ask what is going on with a short 'what'+verb chunk",
+      "frequency": 3,
+      "transfer_risk": "Uses literal 'What do?' or 'What thing is?' instead of 'What's happening?/What's wrong?', and misses progressive aspect"
+    },
+    {
+      "id": "agreement_backchannel_ne_geuchi",
+      "level": 2,
+      "l1_forms": [
+        "네",
+        "응",
+        "어",
+        "그치",
+        "그쵸",
+        "맞아",
+        "맞아요",
+        "그러니까",
+        "그니까"
+      ],
+      "job": "Signal agreement and keep the speaker going with frequent short affirming tokens.",
+      "frequency": 5,
+      "transfer_risk": "Constant 'yes/yeah' backchannels get heard as full agreement or as interrupting, and 'yes' to a negative question flips the meaning (\"Not coming?\" → \"Yes\" meaning 'right, I'm not')."
+    },
+    {
+      "id": "sentence_final_tag_ji_jiyo",
+      "level": 2,
+      "l1_forms": [
+        "-지",
+        "-지요",
+        "-죠",
+        "-잖아",
+        "-잖아요"
+      ],
+      "job": "Mark a remark as shared knowledge and quietly invite agreement.",
+      "frequency": 5,
+      "transfer_risk": "With no single tag-question equivalent, speakers either drop the invitation and sound blunt, or overuse 'right?' after every sentence."
+    },
+    {
+      "id": "reaction_exclamatives",
+      "level": 2,
+      "l1_forms": [
+        "와",
+        "헐",
+        "대박",
+        "진짜?",
+        "정말?",
+        "아이고",
+        "어머",
+        "세상에"
+      ],
+      "job": "React emotionally to what someone just said, often as a whole turn.",
+      "frequency": 5,
+      "transfer_risk": "'Really?' used as a pure reaction is taken as doubt and draws a confirmation, and one-word reactions can feel thin where a short follow-up comment is expected."
+    },
+    {
+      "id": "realization_marker_neyo_guna",
+      "level": 2,
+      "l1_forms": [
+        "-네요",
+        "-네",
+        "-구나",
+        "-군요",
+        "아~ 그렇구나"
+      ],
+      "job": "Show you've just taken in and appreciate new information.",
+      "frequency": 4,
+      "transfer_risk": "Translated as 'I see' or 'oh, I see' every time, which sounds flat or dismissive instead of engaged."
+    },
+    {
+      "id": "adding_on_geurigo_geuraeseo",
+      "level": 2,
+      "l1_forms": [
+        "그리고",
+        "근데",
+        "그래서",
+        "그런데",
+        "아 그리고",
+        "참"
+      ],
+      "job": "Join in by adding a related thought or gently shifting the topic.",
+      "frequency": 4,
+      "transfer_risk": "'But' (근데) as a soft topic opener is heard as contradiction, and 'and so' chains make contributions sound run-on."
+    },
+    {
+      "id": "softened_opinion_geot_gata",
+      "level": 2,
+      "l1_forms": [
+        "-것 같아요",
+        "-것 같아",
+        "-ㄴ 듯",
+        "좀",
+        "약간",
+        "-지 않아요?"
+      ],
+      "job": "Hedge your own contribution so it sounds tentative and non-confrontational.",
+      "frequency": 5,
+      "transfer_risk": "'I think it seems like' gets stacked onto even certain statements, so the speaker sounds unsure or evasive, and negative-question opinions ('isn't it…?') confuse listeners."
+    },
+    {
+      "id": "me_too_do_particle",
+      "level": 2,
+      "l1_forms": [
+        "나도",
+        "저도",
+        "나도 그래",
+        "저도요",
+        "-도"
+      ],
+      "job": "Align with the group by claiming the same experience or opinion.",
+      "frequency": 4,
+      "transfer_risk": "'Me too' gets used after negative statements where 'me neither' is needed, and the bare form can't carry the verb ('So do I', 'I did too')."
+    },
+    {
+      "id": "inviting_reply_eottae",
+      "level": 2,
+      "l1_forms": [
+        "어때?",
+        "어때요?",
+        "~는?",
+        "너는?",
+        "○○ 씨는요?",
+        "그치 않아?"
+      ],
+      "job": "Hand the turn to someone else by asking for their view or experience.",
+      "frequency": 4,
+      "transfer_risk": "A bare 'You?' or 'How about?' sounds abrupt or ungrammatical, and Korean name+씨 address forms carry over awkwardly in place of a natural 'What about you, Sam?'."
+    },
+    {
+      "id": "empathy_marker_geureotguna",
+      "level": 2,
+      "l1_forms": [
+        "그렇구나",
+        "그랬구나",
+        "힘들었겠다",
+        "좋았겠다",
+        "-겠다"
+      ],
+      "job": "Show sympathy by inferring how the other person must have felt.",
+      "frequency": 4,
+      "transfer_risk": "Direct 'must have been hard/good' inferences can sound presumptuous or oddly formal compared with 'Oh no!' or 'That sounds great!'."
+    },
+    {
+      "id": "emphatic_agreement_jinjja_wanjeon",
+      "level": 2,
+      "l1_forms": [
+        "진짜",
+        "완전",
+        "너무",
+        "인정",
+        "ㅇㅈ",
+        "그러게",
+        "그러게요"
+      ],
+      "job": "Intensify agreement or echo the speaker's evaluation.",
+      "frequency": 4,
+      "transfer_risk": "'Too' (너무) is carried over as plain 'very' ('too delicious'), which reads as negative, and 'really really' stacking sounds childish."
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "네? 뭐라고요?",
+      "en": "Sorry? What did you say?"
+    },
+    {
+      "level": 0,
+      "l1": "잘 모르겠어요.",
+      "en": "I'm not sure. / I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "다시 한 번 말해 주세요.",
+      "en": "Please say it again."
+    },
+    {
+      "level": 0,
+      "l1": "천천히 말해 주세요.",
+      "en": "Please speak slowly."
+    },
+    {
+      "level": 0,
+      "l1": "이해 못 했어요.",
+      "en": "I didn't understand."
+    },
+    {
+      "level": 0,
+      "l1": "아직 배우고 있어요.",
+      "en": "I'm still learning."
+    },
+    {
+      "level": 0,
+      "l1": "이거 뭐라고 해요?",
+      "en": "What do you call this?"
+    },
+    {
+      "level": 0,
+      "l1": "무슨 뜻이에요?",
+      "en": "What does it mean?"
+    },
+    {
+      "level": 0,
+      "l1": "제 말 이해했어요?",
+      "en": "Did you understand me?"
+    },
+    {
+      "level": 0,
+      "l1": "잠깐만요.",
+      "en": "Just a moment."
+    },
+    {
+      "level": 0,
+      "l1": "알겠어요.",
+      "en": "I see. / Got it."
+    },
+    {
+      "level": 0,
+      "l1": "영어로 뭐예요?",
+      "en": "What is it in English?"
+    },
+    {
+      "level": 1,
+      "l1": "이거 주세요.",
+      "en": "This one, please."
+    },
+    {
+      "level": 1,
+      "l1": "화장실 어디예요?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "이거 얼마예요?",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "물 좀 주세요.",
+      "en": "Some water, please."
+    },
+    {
+      "level": 1,
+      "l1": "이거 먹어도 돼요?",
+      "en": "Can I eat this?"
+    },
+    {
+      "level": 1,
+      "l1": "커피 마시고 싶어요.",
+      "en": "I want to drink coffee."
+    },
+    {
+      "level": 1,
+      "l1": "무슨 일이에요?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "이거 있어요?",
+      "en": "Do you have this?"
+    },
+    {
+      "level": 1,
+      "l1": "저기요!",
+      "en": "Excuse me!"
+    },
+    {
+      "level": 1,
+      "l1": "괜찮아요.",
+      "en": "I'm fine. / No thanks."
+    },
+    {
+      "level": 1,
+      "l1": "도와주세요.",
+      "en": "Please help me."
+    },
+    {
+      "level": 1,
+      "l1": "지금 몇 시예요?",
+      "en": "What time is it now?"
+    },
+    {
+      "level": 2,
+      "l1": "맞아요.",
+      "en": "That's right."
+    },
+    {
+      "level": 2,
+      "l1": "저도요.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "진짜요?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "아, 그렇구나.",
+      "en": "Oh, I see."
+    },
+    {
+      "level": 2,
+      "l1": "그렇죠?",
+      "en": "Right?"
+    },
+    {
+      "level": 2,
+      "l1": "좋아요!",
+      "en": "Sounds good!"
+    },
+    {
+      "level": 2,
+      "l1": "어떻게 생각해요?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "저는 좀 달라요.",
+      "en": "I'm a bit different. / I see it differently."
+    },
+    {
+      "level": 2,
+      "l1": "근데요…",
+      "en": "But… / By the way…"
+    },
+    {
+      "level": 2,
+      "l1": "재밌네요.",
+      "en": "That's interesting / fun."
+    },
+    {
+      "level": 2,
+      "l1": "당신은요?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "우리 같이 가요.",
+      "en": "Let's go together."
+    },
+    {
+      "level": 2,
+      "l1": "대박!",
+      "en": "Awesome! / No way!"
+    }
+  ],
+  "known_side": {
+    "script": "hangul",
+    "freeGlue": [
+      "은",
+      "는",
+      "이",
+      "가",
+      "을",
+      "를",
+      "에",
+      "에서",
+      "에게",
+      "한테",
+      "도",
+      "만",
+      "하고",
+      "와",
+      "과",
+      "의",
+      "로",
+      "으로",
+      "까지",
+      "부터",
+      "그리고",
+      "하지만",
+      "그런데",
+      "이에요",
+      "예요",
+      "있어요",
+      "요",
+      "저",
+      "제",
+      "이거",
+      "그거",
+      "저거"
+    ],
+    "negationWords": [
+      "안",
+      "못",
+      "않다",
+      "않아요",
+      "없다",
+      "없어요",
+      "아니다",
+      "아니에요",
+      "아니요",
+      "말다",
+      "마세요",
+      "모르다",
+      "몰라요"
+    ],
+    "npiTokens": [
+      "아무도",
+      "아무것도",
+      "아무데도",
+      "아무 데도",
+      "전혀",
+      "별로",
+      "그다지",
+      "하나도",
+      "조금도",
+      "결코",
+      "밖에",
+      "더 이상"
+    ],
+    "glossRules": {
+      "fixed_register": "Gloss every chunk in polite 해요체 and never vary speech level or honorifics between prompts",
+      "one_thought_one_form": "Each target chunk gets exactly one fixed Korean gloss string, reused verbatim every time it appears",
+      "pronoun_drop": "Omit 저/당신 when natural Korean would; when the target pronoun is contrastive or new, add 저는/당신은 so the learner hears the cue",
+      "sov_order": "Write glosses in natural Korean SOV order and never mirror target word order",
+      "tags_as_jyo": "Gloss target confirmation tags such as 'isn't it?', 'n'est-ce pas', 'right?' as ~죠? and nothing else",
+      "negative_question_answers": "Gloss target replies to negative questions by meaning (e.g. 아니요, 갔어요) so the Korean yes/no inversion is never prompted literally",
+      "no_particle_ambiguity": "Use 은/는 versus 이/가 consistently: 는 for the topic and 가 for new information",
+      "request_forms": "Gloss polite requests as ~주시겠어요? for 'could you' and ~주세요 for 'please', keeping the two distinct",
+      "want_vs_can": "Gloss 'want' as ~고 싶어요, 'can/may' as ~해도 돼요?, and 'be able' as ~ㄹ 수 있어요, never mixing them",
+      "you_address": "Gloss the second person as 당신 only in prompts where it is needed, otherwise drop it"
+    }
+  },
+  "version": "37550ae3e423",
+  "generated": {
+    "stage_key": "268ad996bf28d76712093af4df666c4ed94cfe267fd28662035816619dffe3fb+f34bad49ae519d6354b0feafe7bd90cc30131d88fc480c4c1134bb75f0e4059f+7da58a4942260c7915cb3f3b782e54b73b4e5630178f2ccc8a8f65a3b6e12bc6",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

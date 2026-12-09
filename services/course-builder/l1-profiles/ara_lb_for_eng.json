@@ -1,0 +1,526 @@
+{
+  "course_code": "ara_lb_for_eng",
+  "target_lang": "ara",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "ma ba3ref",
+        "ma 3andi fikra",
+        "ma baarif"
+      ],
+      "example_known": "I don't know, sorry.",
+      "example_target": "ma ba3ref, 3afwan.",
+      "why": "One fixed chunk, 'not I-know', covers every variant of English 'dunno'."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "3afwan?",
+        "shu?",
+        "ma fhemet"
+      ],
+      "example_known": "Sorry? I didn't understand.",
+      "example_target": "3afwan? ma fhemet.",
+      "why": "3afwan? works like 'pardon?', and 'ma fhemet' is a single past-tense chunk."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "fik t3id?",
+        "fiki t3idi?",
+        "kamen marra"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "fik t3id kamen marra?",
+      "why": "'You-can you-repeat?' plus 'once more'. 'kamen marra' alone also does the job."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "shway shway",
+        "3a mahlak",
+        "3a mahlik"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "shway shway, iza bitrid.",
+      "why": "'Little little' is the natural way to say 'slowly', with no comparative needed."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "3am bit3allam",
+        "shway bass",
+        "3arabe mesh mnih"
+      ],
+      "example_known": "I'm learning, just a little.",
+      "example_target": "3am bit3allam, shway bass.",
+      "why": "A short progressive chunk, and Lebanese listeners respond warmly to it."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "kif bit2oul…?",
+        "shu ismo…?",
+        "shu ism hayda?"
+      ],
+      "example_known": "How do you say 'key'?",
+      "example_target": "kif bit2oul 'key'?",
+      "why": "Same frame as English. Drop the English word into the slot."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "fhemet 3layye?",
+        "mazbout?",
+        "ma heik?",
+        "ya3ne"
+      ],
+      "example_known": "Does that make sense? You know?",
+      "example_target": "fhemet 3layye?",
+      "why": "'Did you understand me?' is the everyday check, and 'mazbout?' works as 'right?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ya3ne",
+        "eh",
+        "hmm",
+        "yalla"
+      ],
+      "example_known": "Um, I mean, it's good.",
+      "example_target": "ya3ne… mnih.",
+      "why": "'ya3ne' fills the roles of um, like and I mean all at once."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "shu ya3ne?",
+        "shu ya3ne hayda?",
+        "shu hayda?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "shu ya3ne hayda?",
+      "why": "The literal 'what it-means this?' is invariable and easy to say."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "baddi…",
+        "fik ta3tine…?",
+        "iza bitrid"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "baddi ahwe, iza bitrid.",
+      "why": "'baddi' plus a noun is the polite default, and 'please' does the softening."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "wen…?",
+        "fi … hon?"
+      ],
+      "example_known": "Where's the bathroom?",
+      "example_target": "wen el-7ammem?",
+      "why": "Question word plus noun, with no verb 'is'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "2addesh?",
+        "2addesh 7a22o?",
+        "2addesh hayda?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "2addesh 7a22o?",
+      "why": "'2addesh?' on its own is perfectly natural in shops."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "fiyye…?",
+        "ba2der…?",
+        "ma3lesh iza…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "fiyye 23od hon?",
+      "why": "'In-me' means 'I can'. It is followed by a conjugated verb, not an infinitive."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "shu fi?",
+        "shu 3am ysir?",
+        "kifak?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "shu fi?",
+      "why": "'What is-there?' is the all-purpose chunk."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "iza bitrid",
+        "iza btriide",
+        "merci",
+        "shukran",
+        "yislamo",
+        "walaw",
+        "ma fi mishkle"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "merci! — walaw.",
+      "why": "Lebanese really do say 'merci', and 'walaw' is the standard reply to thanks."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "lezim…",
+        "baddi…"
+      ],
+      "example_known": "I have to go now.",
+      "example_target": "lezim roo7 hala2.",
+      "why": "Invariable 'lezim' plus a conjugated verb. Use 'baddi' for 'I need' plus a noun."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "2emta?",
+        "2addesh el-se3a?",
+        "2addesh bya3mol wa2t?"
+      ],
+      "example_known": "When does it open?",
+      "example_target": "2emta byifta7?",
+      "why": "The question word comes first and the verb follows unchanged, with no do-support."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "eh",
+        "akid",
+        "mazbout",
+        "tab3an"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "eh, mazbout.",
+      "why": "Short single words that map one-to-one onto English."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "eh",
+        "aha",
+        "wallah?",
+        "ma32oul?"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "wallah?",
+      "why": "'wallah?' is the reflexive 'really?'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "ya 7aram",
+        "ktir 7elo",
+        "7elo",
+        "wow"
+      ],
+      "example_known": "Oh no, really?",
+      "example_target": "ya 7aram, wallah?",
+      "why": "Two fixed chunks cover sympathy ('ya 7aram') and delight ('ktir 7elo')."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "ma heik?",
+        "mazbout?",
+        "sa7?"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "shob, ma heik?",
+      "why": "One invariable tag replaces English's auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "ba3ti2id enno…",
+        "bi raye…",
+        "ana sheyif enno…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "ba3ti2id enno mnih.",
+      "why": "One verb chunk plus 'enno' ('that'), and the rest of the sentence is unchanged."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "w ana kamen",
+        "w la ana"
+      ],
+      "example_known": "Me too.",
+      "example_target": "w ana kamen.",
+      "why": "'And I also' for agreement. For 'me neither', the negative 'w la ana' is a separate chunk."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "shway",
+        "yimken",
+        "ya3ne",
+        "bass"
+      ],
+      "example_known": "It's a bit expensive, maybe.",
+      "example_target": "shway ghali, yimken.",
+      "why": "'shway' plays the role of 'a bit' or 'kind of' and goes before the adjective."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "w enta?",
+        "w ente?",
+        "shu ra2yak?",
+        "shu ra2yik?"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "w enta? shu ra2yak?",
+      "why": "A direct copy of 'and you?'. Gender is marked on the pronoun."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "mesh ktir",
+        "ma ba3ref…",
+        "yimken, bass…"
+      ],
+      "example_known": "Not really… maybe, but…",
+      "example_target": "mesh ktir… yimken, bass…",
+      "why": "'Not much' plus 'maybe, but' gives the same hedge as English."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "ya3ne",
+        "3a fikra",
+        "anyway",
+        "aslan",
+        "fa"
+      ],
+      "example_known": "By the way, anyway, I'm going.",
+      "example_target": "3a fikra, anyway, ana ray7.",
+      "why": "Lebanese borrow 'anyway' directly, and '3a fikra' means 'by the way'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "second_person_gender",
+      "label": "you m/f split",
+      "weight": 4,
+      "cue": "\\b(ente|fiki|baddik|3andik|ra2yik|t3idi)\\b",
+      "example": "w ente? shu ra2yik?",
+      "why": "English 'you' has no gender, so learners miss or mismatch the -ik/-ak and -i endings."
+    },
+    {
+      "id": "b_vs_3am",
+      "label": "b- present vs 3am progressive",
+      "weight": 3,
+      "cue": "\\b3am\\b",
+      "example": "3am bit3allam",
+      "why": "'3am' marks 'right now' and 'b-' marks habitual or general. English -ing does not map cleanly onto either."
+    },
+    {
+      "id": "conjugated_complement",
+      "label": "no infinitive after modals",
+      "weight": 4,
+      "cue": "\\b(lezim|baddi|fiyye) [a-z0-9]+",
+      "example": "lezim roo7",
+      "why": "English 'to go' becomes 'I-go' with person marking. Learners reach for a bare form that does not exist."
+    },
+    {
+      "id": "have_as_preposition",
+      "label": "3and = have",
+      "weight": 3,
+      "cue": "3and",
+      "example": "3andi su2al",
+      "why": "'Have' is the preposition 'at' plus a pronoun, not a verb."
+    },
+    {
+      "id": "fi_polysemy",
+      "label": "fi = there is / fiyye = I can",
+      "weight": 3,
+      "cue": "\\bfi(yye|k|ki)?\\b",
+      "example": "fiyye 23od? / fi 7ammem?",
+      "why": "The same root means existence and ability, which is confusing to parse."
+    },
+    {
+      "id": "pronoun_suffixes",
+      "label": "bound pronouns",
+      "weight": 3,
+      "cue": "\\b[a-z0-9]+(o|ha|na|kon|on)\\b",
+      "example": "7a22o",
+      "why": "'its price' is one word ending in -o, so the object or owner is easy to miss."
+    },
+    {
+      "id": "adjective_after_noun",
+      "label": "noun–adjective order and agreement",
+      "weight": 2,
+      "cue": "\\b(kbir|kbire|zghir|zghire|7elo|7elwe)\\b",
+      "example": "bet kbir / sayyara kbire",
+      "why": "The adjective follows the noun and takes feminine -e, the reverse of English order."
+    },
+    {
+      "id": "article_assimilation",
+      "label": "el- assimilation",
+      "weight": 2,
+      "cue": "\\b(el|l|esh|es|et|en|er|ed|ez)-",
+      "example": "esh-shams",
+      "why": "'the' changes its sound before certain consonants, so learners fail to recognise it."
+    },
+    {
+      "id": "fixed_courtesy_replies",
+      "label": "formulaic responses",
+      "weight": 2,
+      "cue": "\\b(walaw|yislamo|tikram|tikrami|sa7tein)\\b",
+      "example": "yislamo — walaw",
+      "why": "These are set call-and-response pairs, and their literal meanings do not help."
+    },
+    {
+      "id": "ya3ne_polysemy",
+      "label": "ya3ne everywhere",
+      "weight": 1,
+      "cue": "ya3ne",
+      "example": "ya3ne… mnih",
+      "why": "It can mean 'means', 'I mean', 'so-so' or a filler, so learners over-parse it."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "ayn",
+      "label": "3 (ʿayn)",
+      "weight": 5,
+      "cue": "3",
+      "example": "ba3ref",
+      "why": "A voiced pharyngeal with no English equivalent. It is usually dropped or turned into a vowel."
+    },
+    {
+      "id": "haa",
+      "label": "7 (ḥa)",
+      "weight": 4,
+      "cue": "7",
+      "example": "7elo",
+      "why": "A breathy pharyngeal h. English speakers flatten it to a plain h."
+    },
+    {
+      "id": "glottal_stop",
+      "label": "2 (hamza, from qaf)",
+      "weight": 3,
+      "cue": "2",
+      "example": "2addesh",
+      "why": "The sound exists in English ('uh-oh') but never as a phoneme, especially in medial or doubled positions."
+    },
+    {
+      "id": "kh",
+      "label": "kh",
+      "weight": 3,
+      "cue": "kh",
+      "example": "khalas",
+      "why": "A velar fricative that learners render as k."
+    },
+    {
+      "id": "gh",
+      "label": "gh",
+      "weight": 3,
+      "cue": "gh",
+      "example": "ghali",
+      "why": "A voiced uvular fricative that learners render as g or w."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "initial clusters",
+      "weight": 3,
+      "cue": "\\b(kt|kb|zgh|mn|shw|sgh|bt|b3)",
+      "example": "ktir mnih",
+      "why": "Learners insert a vowel ('kuh-teer'), which slows them down and blurs the word."
+    },
+    {
+      "id": "gemination",
+      "label": "double consonants",
+      "weight": 3,
+      "cue": "(bb|dd|kk|ll|mm|nn|rr|ss|tt|yy|ww|22|77)",
+      "example": "baddi",
+      "why": "Length is meaningful, but English speakers shorten doubled consonants."
+    },
+    {
+      "id": "tapped_r",
+      "label": "tapped/trilled r",
+      "weight": 2,
+      "cue": "r",
+      "example": "ba3ref",
+      "why": "The English approximant r sounds foreign and can be misheard."
+    },
+    {
+      "id": "emphatics",
+      "label": "emphatic s/t/d",
+      "weight": 2,
+      "cue": "\\b(mazbout|sa7|tawle|dahr|tab3an|aslan)\\b",
+      "example": "tab3an",
+      "why": "Velarised consonants that also darken the surrounding vowels are not distinguished in English."
+    },
+    {
+      "id": "final_h",
+      "label": "audible final h",
+      "weight": 1,
+      "cue": "[aeiou]h\\b",
+      "example": "wallah",
+      "why": "English drops word-final h, but here it is pronounced."
+    },
+    {
+      "id": "vowel_length",
+      "label": "long vs short vowels",
+      "weight": 2,
+      "cue": "(aa|ee|ii|oo|uu)",
+      "example": "roo7",
+      "why": "Length carries meaning, while English cues vowel quality instead."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(ma|mesh|mish)\\b",
+      "note": "Two negators: 'ma' goes on verbs and 'mesh' on adjectives, nouns and participles, unlike English's single 'not'."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?\\s*$",
+      "note": "Yes/no questions use rising intonation only, with no inversion or do-support, which makes them easier than in English."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(ana|enta|ente|huwwe|hiyye) [a-z0-9]+",
+      "note": "There is no present-tense 'be' ('ana mnih'), so learners try to insert one."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(fhemet|ru7t|kenet|kenit|shefet|2elet|akalt|3melet)\\b",
+      "note": "The past uses suffix conjugation on a different stem from the present, so there are two paradigms to learn."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "\\b(ma )?fi\\b",
+      "note": "'fi' and 'ma fi' are invariable and map neatly onto 'there is' and 'there isn't'."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(b|bel|3a|3al|hon|honik|wen)\\b",
+      "note": "'b-' and '3a' attach to the following word and need no verb 'be'. The split between them differs from in, at and on."
+    }
+  },
+  "version": "f7b2c5d3d188",
+  "generated": {
+    "stage_key": "bda919c21394518d3f6527bd62a343cc8500664ac84a6ccf0b9850a1ec25da78",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

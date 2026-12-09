@@ -1,0 +1,726 @@
+{
+  "known_lang": "ita",
+  "known_name": "Italian",
+  "habits": [
+    {
+      "id": "non_lo_so",
+      "level": 0,
+      "l1_forms": [
+        "non lo so",
+        "boh",
+        "non saprei",
+        "mah",
+        "che ne so"
+      ],
+      "job": "admit not knowing, often with a shrug-word in place of a sentence",
+      "frequency": 5,
+      "transfer_risk": "'boh'/'mah' are untranslatable grunts, and 'lo' gets carried over: 'I don't know it', 'no lo sé'"
+    },
+    {
+      "id": "non_ho_capito",
+      "level": 0,
+      "l1_forms": [
+        "non ho capito",
+        "come?",
+        "scusa?",
+        "scusi?",
+        "prego?",
+        "eh?"
+      ],
+      "job": "signal a comprehension failure, usually with a past tense ('I didn't understand')",
+      "frequency": 5,
+      "transfer_risk": "'I haven't understood' for 'I don't understand'; 'Prego?' becomes 'Please?'; a bare 'Come?' becomes 'How?'"
+    },
+    {
+      "id": "puoi_ripetere",
+      "level": 0,
+      "l1_forms": [
+        "puoi ripetere?",
+        "può ripetere?",
+        "me lo ripeti?",
+        "come hai detto?",
+        "ridimmi"
+      ],
+      "job": "ask for a repeat, often as a plain 'can you' question",
+      "frequency": 4,
+      "transfer_risk": "tu/Lei is chosen by verb ending, so a learner who lacks the target's politeness form defaults to the bare imperative 'repeat!'"
+    },
+    {
+      "id": "piu_piano",
+      "level": 0,
+      "l1_forms": [
+        "più piano",
+        "più lentamente",
+        "piano piano",
+        "con calma",
+        "un attimo"
+      ],
+      "job": "ask the speaker to slow down",
+      "frequency": 3,
+      "transfer_risk": "'more piano' turns into 'more slowly please' fragments or 'more soft'; 'piano' means quiet as well as slow"
+    },
+    {
+      "id": "sto_imparando",
+      "level": 0,
+      "l1_forms": [
+        "sto imparando",
+        "parlo solo un po'",
+        "un pochino",
+        "non parlo bene",
+        "sono principiante"
+      ],
+      "job": "announce learner status to get patience",
+      "frequency": 3,
+      "transfer_risk": "the subject is dropped ('am learning'), and 'un po'' becomes 'a bit' without 'only' or the right word order"
+    },
+    {
+      "id": "come_si_dice",
+      "level": 0,
+      "l1_forms": [
+        "come si dice...?",
+        "cosa vuol dire?",
+        "che significa?",
+        "cos'è?",
+        "si dice così?"
+      ],
+      "job": "ask for a word or a meaning",
+      "frequency": 4,
+      "transfer_risk": "the impersonal 'si' turns into 'how itself says' or 'how one says'; 'vuol dire' becomes 'wants to say'"
+    },
+    {
+      "id": "capito_check",
+      "level": 0,
+      "l1_forms": [
+        "capito?",
+        "mi spiego?",
+        "hai capito?",
+        "no?",
+        "ok?",
+        "chiaro?"
+      ],
+      "job": "check that you were understood",
+      "frequency": 4,
+      "transfer_risk": "'Understood?' and 'Have you understood?' sound bossy; 'mi spiego?' becomes 'do I explain myself?'"
+    },
+    {
+      "id": "fillers",
+      "level": 0,
+      "l1_forms": [
+        "allora",
+        "cioè",
+        "ehm",
+        "insomma",
+        "tipo",
+        "praticamente",
+        "diciamo"
+      ],
+      "job": "hold the turn while thinking or rephrasing",
+      "frequency": 5,
+      "transfer_risk": "Italian fillers leak into the target untranslated ('allora... cioè...'), and 'tipo' becomes an overused 'like'"
+    },
+    {
+      "id": "aspetta",
+      "level": 0,
+      "l1_forms": [
+        "aspetta",
+        "un attimo",
+        "un momento",
+        "attimo",
+        "dammi un secondo"
+      ],
+      "job": "buy time or pause the exchange",
+      "frequency": 4,
+      "transfer_risk": "the bare imperative 'Wait!' sounds rude in targets that need softening"
+    },
+    {
+      "id": "scusa_scusi",
+      "level": 0,
+      "l1_forms": [
+        "scusa",
+        "scusi",
+        "scusami",
+        "mi scusi",
+        "permesso"
+      ],
+      "job": "get attention, interrupt or apologise, with a tu/Lei choice",
+      "frequency": 5,
+      "transfer_risk": "one 'scusa' covers 'excuse me', 'sorry' and 'pardon'; 'permesso' (passing through) has no direct equivalent"
+    },
+    {
+      "id": "vorrei",
+      "level": 1,
+      "l1_forms": [
+        "vorrei",
+        "volevo",
+        "mi dà...?",
+        "mi fa...?",
+        "prendo",
+        "per me..."
+      ],
+      "job": "order or request politely, using the conditional or the imperfect",
+      "frequency": 5,
+      "transfer_risk": "the polite 'volevo' turns into 'I wanted', which sounds past or rude; 'mi dà' becomes 'you give me'"
+    },
+    {
+      "id": "dove",
+      "level": 1,
+      "l1_forms": [
+        "dov'è...?",
+        "dove sono...?",
+        "dove si trova...?",
+        "c'è un...?",
+        "da che parte è?"
+      ],
+      "job": "ask where something is or whether it exists nearby",
+      "frequency": 5,
+      "transfer_risk": "'c'è' becomes 'there is a ...?' by intonation alone; 'dove si trova' becomes 'where finds itself'"
+    },
+    {
+      "id": "quanto_costa",
+      "level": 1,
+      "l1_forms": [
+        "quanto costa?",
+        "quanto costano?",
+        "quant'è?",
+        "quanto viene?",
+        "quanto le devo?"
+      ],
+      "job": "ask a price or the total",
+      "frequency": 5,
+      "transfer_risk": "'quant'è' becomes 'how much is?' with no subject; 'quanto viene' becomes 'how much comes'"
+    },
+    {
+      "id": "posso",
+      "level": 1,
+      "l1_forms": [
+        "posso...?",
+        "si può...?",
+        "è possibile...?",
+        "mi permette?",
+        "va bene se...?"
+      ],
+      "job": "ask permission or whether something is allowed",
+      "frequency": 5,
+      "transfer_risk": "the impersonal 'si può' becomes 'can one' or 'it can'; can/may and register distinctions are missed"
+    },
+    {
+      "id": "per_favore",
+      "level": 1,
+      "l1_forms": [
+        "per favore",
+        "per piacere",
+        "grazie",
+        "grazie mille",
+        "prego",
+        "di niente"
+      ],
+      "job": "politeness around requests and thanks",
+      "frequency": 5,
+      "transfer_risk": "'prego' is overused for 'please', 'you're welcome' and 'go ahead'; 'grazie mille' becomes 'thousand thanks'"
+    },
+    {
+      "id": "che_succede",
+      "level": 1,
+      "l1_forms": [
+        "che succede?",
+        "cosa c'è?",
+        "che c'è?",
+        "che è successo?",
+        "cosa fai?"
+      ],
+      "job": "ask what is going on",
+      "frequency": 4,
+      "transfer_risk": "'what there is?' word order; the present 'cosa fai' is used for 'what are you doing'"
+    },
+    {
+      "id": "bisogno",
+      "level": 1,
+      "l1_forms": [
+        "ho bisogno di",
+        "mi serve",
+        "mi servono",
+        "devo",
+        "mi manca"
+      ],
+      "job": "express need or obligation",
+      "frequency": 5,
+      "transfer_risk": "the inverted 'mi serve X' becomes 'to me serves X'; 'mi manca' (I miss / I lack) is reversed"
+    },
+    {
+      "id": "avere_stati",
+      "level": 1,
+      "l1_forms": [
+        "ho fame",
+        "ho sete",
+        "ho freddo",
+        "ho caldo",
+        "ho sonno",
+        "ho fretta"
+      ],
+      "job": "state bodily needs and conditions with avere + noun",
+      "frequency": 4,
+      "transfer_risk": "'I have hunger/cold' where the target uses 'be' + adjective"
+    },
+    {
+      "id": "mi_piace",
+      "level": 1,
+      "l1_forms": [
+        "mi piace",
+        "mi piacciono",
+        "non mi piace",
+        "preferisco",
+        "mi va"
+      ],
+      "job": "express liking or wanting",
+      "frequency": 5,
+      "transfer_risk": "the experiencer-dative structure is calqued, so the verb agrees with the thing liked ('to me pleases'); 'mi va' (I feel like it) has no direct equivalent"
+    },
+    {
+      "id": "intonation_question",
+      "level": 1,
+      "l1_forms": [
+        "hai...?",
+        "c'è...?",
+        "è aperto?",
+        "è lontano?"
+      ],
+      "job": "ask yes/no questions by rising intonation only",
+      "frequency": 5,
+      "transfer_risk": "auxiliaries, inversion and question particles are omitted in targets that require them"
+    },
+    {
+      "id": "double_negation",
+      "level": 1,
+      "l1_forms": [
+        "non ho niente",
+        "non c'è nessuno",
+        "non vado mai",
+        "non ... più"
+      ],
+      "job": "negate with non plus a concordant negative",
+      "frequency": 5,
+      "transfer_risk": "'I don't have nothing' in non-concord targets"
+    },
+    {
+      "id": "agree",
+      "level": 2,
+      "l1_forms": [
+        "sì",
+        "certo",
+        "esatto",
+        "infatti",
+        "appunto",
+        "d'accordo",
+        "va bene",
+        "giusto",
+        "eh già"
+      ],
+      "job": "confirm or agree, often with emphasis",
+      "frequency": 5,
+      "transfer_risk": "'infatti' becomes 'in fact' (a false friend for 'exactly'); 'appunto' has no equivalent and gets calqued"
+    },
+    {
+      "id": "react",
+      "level": 2,
+      "l1_forms": [
+        "dai!",
+        "ma dai",
+        "davvero?",
+        "sul serio?",
+        "che bello!",
+        "mamma mia",
+        "che peccato",
+        "accidenti"
+      ],
+      "job": "react emotionally to what was said",
+      "frequency": 5,
+      "transfer_risk": "'dai' and 'mamma mia' are untranslatable; 'che + adj!' becomes 'what beautiful!'"
+    },
+    {
+      "id": "tags",
+      "level": 2,
+      "l1_forms": [
+        "no?",
+        "vero?",
+        "eh?",
+        "giusto?",
+        "non è vero?"
+      ],
+      "job": "tag a statement to invite agreement",
+      "frequency": 5,
+      "transfer_risk": "an invariant 'no?' replaces tags that must agree with the verb, such as 'isn't it?' or 'don't you?'"
+    },
+    {
+      "id": "backchannel",
+      "level": 2,
+      "l1_forms": [
+        "sì sì",
+        "mhm",
+        "ah",
+        "eh",
+        "già",
+        "ah sì?",
+        "certo certo"
+      ],
+      "job": "show you are listening",
+      "frequency": 5,
+      "transfer_risk": "rapid doubled 'sì sì' can sound impatient; 'già' becomes 'already'"
+    },
+    {
+      "id": "opinion",
+      "level": 2,
+      "l1_forms": [
+        "secondo me",
+        "per me",
+        "penso che",
+        "credo",
+        "mi sa che",
+        "direi"
+      ],
+      "job": "add a personal view",
+      "frequency": 5,
+      "transfer_risk": "'according to me', 'for me'; 'penso che' triggers subjunctive habits; 'mi sa che' becomes 'it knows me that'"
+    },
+    {
+      "id": "add_contrast",
+      "level": 2,
+      "l1_forms": [
+        "però",
+        "comunque",
+        "anche",
+        "anzi",
+        "invece",
+        "quindi",
+        "magari"
+      ],
+      "job": "link a new thought or contrast to the previous one",
+      "frequency": 5,
+      "transfer_risk": "'però' always becomes 'but' or 'however' at the end of a clause; 'magari' (maybe / I wish) is mistranslated"
+    },
+    {
+      "id": "me_too",
+      "level": 2,
+      "l1_forms": [
+        "anch'io",
+        "neanch'io",
+        "nemmeno io",
+        "io sì",
+        "io no",
+        "a me sì"
+      ],
+      "job": "align with or diverge from the speaker",
+      "frequency": 4,
+      "transfer_risk": "'also I' and 'neither I', with a doubled negative; 'a me sì' becomes 'to me yes'"
+    },
+    {
+      "id": "invite",
+      "level": 2,
+      "l1_forms": [
+        "e tu?",
+        "e Lei?",
+        "che ne pensi?",
+        "tu che dici?",
+        "e voi?",
+        "no?"
+      ],
+      "job": "pass the turn and invite a reply",
+      "frequency": 4,
+      "transfer_risk": "'what of it do you think?' (calquing 'ne'); 'what do you say?' is too literal"
+    },
+    {
+      "id": "soft_disagree",
+      "level": 2,
+      "l1_forms": [
+        "sì, però",
+        "mah",
+        "dipende",
+        "non proprio",
+        "insomma",
+        "boh, non so"
+      ],
+      "job": "disagree gently or hedge",
+      "frequency": 4,
+      "transfer_risk": "'insomma' and 'mah' don't transfer, and 'not properly' is used for 'not really'"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "Non lo so.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "Non ho capito.",
+      "en": "I don't understand."
+    },
+    {
+      "level": 0,
+      "l1": "Puoi ripetere?",
+      "en": "Can you repeat?"
+    },
+    {
+      "level": 0,
+      "l1": "Più piano, per favore.",
+      "en": "Slower, please."
+    },
+    {
+      "level": 0,
+      "l1": "Sto imparando.",
+      "en": "I'm learning."
+    },
+    {
+      "level": 0,
+      "l1": "Parlo solo un po'.",
+      "en": "I only speak a little."
+    },
+    {
+      "level": 0,
+      "l1": "Come si dice...?",
+      "en": "How do you say...?"
+    },
+    {
+      "level": 0,
+      "l1": "Cosa vuol dire?",
+      "en": "What does it mean?"
+    },
+    {
+      "level": 0,
+      "l1": "Mi hai capito?",
+      "en": "Did you understand me?"
+    },
+    {
+      "level": 0,
+      "l1": "Un attimo.",
+      "en": "Just a moment."
+    },
+    {
+      "level": 0,
+      "l1": "Scusa.",
+      "en": "Sorry / excuse me."
+    },
+    {
+      "level": 1,
+      "l1": "Vorrei un caffè.",
+      "en": "I'd like a coffee."
+    },
+    {
+      "level": 1,
+      "l1": "Dov'è il bagno?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "Quanto costa?",
+      "en": "How much is it?"
+    },
+    {
+      "level": 1,
+      "l1": "Posso?",
+      "en": "May I?"
+    },
+    {
+      "level": 1,
+      "l1": "Posso pagare con la carta?",
+      "en": "Can I pay by card?"
+    },
+    {
+      "level": 1,
+      "l1": "Ho bisogno di aiuto.",
+      "en": "I need help."
+    },
+    {
+      "level": 1,
+      "l1": "Ho fame.",
+      "en": "I'm hungry."
+    },
+    {
+      "level": 1,
+      "l1": "C'è un bancomat qui vicino?",
+      "en": "Is there a cash machine nearby?"
+    },
+    {
+      "level": 1,
+      "l1": "Che succede?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "Mi piace.",
+      "en": "I like it."
+    },
+    {
+      "level": 1,
+      "l1": "Non mi piace.",
+      "en": "I don't like it."
+    },
+    {
+      "level": 1,
+      "l1": "Il conto, per favore.",
+      "en": "The bill, please."
+    },
+    {
+      "level": 2,
+      "l1": "Sì, certo.",
+      "en": "Yes, of course."
+    },
+    {
+      "level": 2,
+      "l1": "Esatto!",
+      "en": "Exactly!"
+    },
+    {
+      "level": 2,
+      "l1": "Davvero?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "Che bello!",
+      "en": "How lovely!"
+    },
+    {
+      "level": 2,
+      "l1": "Che peccato.",
+      "en": "What a shame."
+    },
+    {
+      "level": 2,
+      "l1": "Anch'io.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "Neanch'io.",
+      "en": "Me neither."
+    },
+    {
+      "level": 2,
+      "l1": "Secondo me, sì.",
+      "en": "I think so."
+    },
+    {
+      "level": 2,
+      "l1": "E tu?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "Che ne pensi?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "È buono, no?",
+      "en": "It's good, isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "Dipende.",
+      "en": "It depends."
+    },
+    {
+      "level": 2,
+      "l1": "Sì, però...",
+      "en": "Yes, but..."
+    }
+  ],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [
+      "il",
+      "lo",
+      "la",
+      "l'",
+      "i",
+      "gli",
+      "le",
+      "un",
+      "uno",
+      "una",
+      "un'",
+      "di",
+      "a",
+      "da",
+      "in",
+      "con",
+      "su",
+      "per",
+      "tra",
+      "fra",
+      "del",
+      "della",
+      "al",
+      "alla",
+      "nel",
+      "nella",
+      "e",
+      "o",
+      "ma",
+      "che",
+      "se",
+      "come",
+      "è",
+      "sono",
+      "c'è",
+      "ci sono",
+      "questo",
+      "questa",
+      "quello",
+      "molto",
+      "anche",
+      "qui",
+      "lì",
+      "sì"
+    ],
+    "negationWords": [
+      "non",
+      "no",
+      "niente",
+      "nulla",
+      "nessuno",
+      "nessuna",
+      "mai",
+      "più",
+      "né",
+      "neanche",
+      "nemmeno",
+      "neppure",
+      "mica",
+      "affatto"
+    ],
+    "npiTokens": [
+      "mica",
+      "affatto",
+      "granché",
+      "alcun",
+      "alcuno",
+      "alcuna",
+      "minimamente",
+      "per niente",
+      "per nulla",
+      "ancora"
+    ],
+    "glossRules": {
+      "pro_drop": "Drop the subject pronoun as Italian does; include io/tu/lui only when the target marks contrast or emphasis.",
+      "one_form": "Each target form gets one fixed Italian gloss used every time; never vary synonyms.",
+      "chunk_not_word": "Gloss fixed target chunks with the natural Italian chunk (e.g. 'I'm hungry' = 'ho fame'), never word-for-word.",
+      "register": "Default to tu; use Lei only when the target form is explicitly formal.",
+      "articles": "Add the article Italian requires (il conto, la carta) even if the target has none.",
+      "gender": "Use the masculine as unmarked when the target gives no gender; keep agreement consistent within a prompt.",
+      "negation": "Use preverbal 'non' with negative concord (non ... niente/mai/nessuno) whatever the target's negation pattern.",
+      "questions": "Keep declarative word order with '?'; never add auxiliaries or particles to mirror the target.",
+      "past": "Gloss completed past events with the passato prossimo, not the passato remoto.",
+      "polite_request": "Gloss polite wanting or ordering as 'vorrei', and permission as 'posso...?'.",
+      "elision": "Use standard elisions and contractions (c'è, dov'è, l'acqua, anch'io, del, al).",
+      "experiencer": "Gloss liking/needing with Italian dative verbs (mi piace, mi serve) whatever the target's structure."
+    }
+  },
+  "version": "b8e2f9678395",
+  "generated": {
+    "stage_key": "04fe7c3e98033578ead8b1119d3c762874ae42181a3b36550d3c0931ddf65b1a",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

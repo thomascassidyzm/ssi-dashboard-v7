@@ -10,6 +10,8 @@
 
     <BoothPrivateLinks :voices="linkVoices" @links="privateKeys = $event" />
 
+    <p v-if="enhancementError" class="ar-error">{{ enhancementError }}</p>
+    <p class="lede">Resemble Enhance processes the isolated phrase before mastering. Quieter results keep the original; gapped phrase sets retain their existing processing. Changes apply to new takes. Open a voice's latest takes to hear each one processed and raw.</p>
     <div v-if="loading" class="ar-spinner"></div>
     <p v-else-if="error" class="ar-error">{{ error }}</p>
 
@@ -61,6 +63,12 @@
             <span class="voice-name">{{ v.name || v.voiceId }}</span>
             <span class="voice-gender">{{ v.gender }}<template v-if="v.dialect && v.dialect !== 'standard'"> · {{ v.dialect }}</template></span>
             <span class="voice-count">{{ taken(v) }} of {{ v.total }}</span>
+            <label class="human-toggle">
+              <input type="checkbox" :checked="enhancement[v.voiceId] === true"
+                :disabled="enhancementLoading || enhancementSaving === v.voiceId"
+                @change="setEnhancement(v.voiceId, $event.target.checked)" />
+              <span>Resemble Enhance</span>
+            </label>
             <button class="copy-btn" @click="copyLink(v.voiceId)">
               {{ copied === v.voiceId ? 'Copied' : 'Copy link' }}
             </button>
@@ -96,7 +104,12 @@
               <li v-for="t in takes[v.voiceId].items" :key="t.audioId" class="take">
                 <span class="take-meta">{{ t.courseCode }} · {{ t.role }} · {{ new Date(t.recordedAt).toLocaleString() }}</span>
                 <span class="take-text">{{ t.text }}</span>
+                <!-- Processed beside the untouched phone take (cs #171·AP), so the Resemble switch
+                     above is judged by ear on this voice's own recent work. -->
+                <span v-if="t.url" class="take-label">Processed<template v-if="t.enhance"> · {{ t.enhance.applied ? 'Resemble Enhance kept' : `Resemble not kept (${ENHANCE_REASONS[t.enhance.reason] || t.enhance.reason || 'no reason recorded'})` }}</template><template v-else> · no Resemble</template></span>
                 <audio v-if="t.url" :src="t.url" controls preload="none"></audio>
+                <span class="take-label">{{ t.rawUrl ? 'Raw phone take, untrimmed' : 'No raw original kept for this take' }}</span>
+                <audio v-if="t.rawUrl" :src="t.rawUrl" controls preload="none"></audio>
               </li>
             </ul>
           </li>
@@ -127,6 +140,40 @@ const saving = ref(null)
 const copied = ref(null)
 // voiceId -> { loading, error, items } while its latest-takes list is open.
 const takes = ref({})
+const enhancement = ref({})
+const enhancementLoading = ref(true)
+const enhancementSaving = ref(null)
+const enhancementError = ref(null)
+async function loadEnhancement() {
+  try {
+    const res = await fetch(`${apiBase()}/api/recording/enhancement/options`, { headers: await authHeaders() })
+    if (!res.ok) throw new Error(`Could not load enhancement settings (${res.status})`)
+    const data = await res.json()
+    enhancement.value = data.voices
+    if (!data.runtimeEnabled) enhancementError.value = 'Enhancement is paused on the server. Your voice settings are saved.'
+  } catch (e) { enhancementError.value = e.message }
+  finally { enhancementLoading.value = false }
+}
+async function setEnhancement(voiceId, enabled) {
+  const previous = enhancement.value[voiceId] === true
+  enhancement.value = { ...enhancement.value, [voiceId]: enabled }
+  enhancementSaving.value = voiceId
+  enhancementError.value = null
+  try {
+    const res = await fetch(`${apiBase()}/api/recording/enhancement/options`, {
+      method: 'PUT', headers: { ...(await authHeaders()), 'Content-Type': 'application/json' },
+      body: JSON.stringify({ voiceId, enabled })
+    })
+    if (!res.ok) throw new Error(`Could not save enhancement setting (${res.status})`)
+    enhancement.value = (await res.json()).voices
+  } catch (e) {
+    enhancement.value = { ...enhancement.value, [voiceId]: previous }
+    enhancementError.value = e.message
+    await loadEnhancement()
+  }
+  finally { enhancementSaving.value = null }
+}
+onMounted(loadEnhancement)
 
 
 // The estate authorises /api/* off a Supabase bearer token, not a cookie —
@@ -205,6 +252,11 @@ async function load() {
 // The newest stored takes of one recordist, playable. Signed in: artists must
 // never see each other's work, so the server answers only Tom, Aran and Kai (or the
 // artist themselves) and a 403 here means "not yours to hear" (job #371).
+const ENHANCE_REASONS = {
+  'quieter-at-safe-peak-cap': 'it came out quieter',
+  'enhancer-unavailable-or-no-read': 'the enhancer did not run',
+  'unmeasured-level': 'its level could not be measured',
+}
 async function toggleTakes(voiceId) {
   if (takes.value[voiceId]) {
     const { [voiceId]: _closed, ...rest } = takes.value
@@ -294,6 +346,7 @@ h1 { font-family: 'Josefin Sans', sans-serif; font-size: 1.6rem; margin: 0 0 0.3
 .take { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.4rem 0; border-top: 1px solid var(--color-graphite, #475569); }
 .take-meta { color: var(--color-paper-dim, #c1c1bb); font-size: 0.72rem; font-family: 'IBM Plex Mono', monospace; }
 .take audio { width: 100%; max-width: 420px; }
+.take-label { color: var(--color-paper-dim, #c1c1bb); font-size: 0.75rem; margin-top: 0.25rem; }
 .copy-btn {
   font-family: 'Josefin Sans', sans-serif; font-size: 0.78rem; font-weight: 600;
   color: var(--color-void, #0f172a); background: var(--color-emerald, #06ffa5);

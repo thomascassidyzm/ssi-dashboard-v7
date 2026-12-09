@@ -37,6 +37,8 @@
 const { spokenWordsKey } = require('../shared/spoken-words.cjs')
 
 const WANTED_KIND = 'wantedphrase'
+/** Same string as recordist-queue PINNED_KIND: the 'Record these first' card. */
+const PINNED_KIND = 'pinned'
 
 const WANTED_PHRASE_SLOTS = Object.freeze([
   Object.freeze({
@@ -47,6 +49,20 @@ const WANTED_PHRASE_SLOTS = Object.freeze([
     text: 'wnest ti wylio’r ffilm ’na?',
     why: 'Kai 2026-11-23 18:02Z: Dan records it (forum t/42492/183; slot emptied by #899·AK; cs #907)',
   }),
+  // COMPONENT S1276L02C02 'yn hirach' (Aran 2026-12-08, cs #544·AR event 422edea6; #572·AR): the re-cut LEGO's second
+  // component. The text change emptied both Welsh slots; no exact take exists for either voice (same-words planner, 0
+  // matches) and the row has no clip, so a pin_top want cannot hang off it. Components are not in the phrase plan, so
+  // this list is the only way to put it on a booth. `pinReason` draws it on 'Record these first' while the slot is empty.
+  ...[['target1', 'human_catrinlliar_cym_n'], ['target2', 'human_aran_cym_n']].map(([role, voiceId]) => Object.freeze({
+    phraseId: 'cym_nv2_for_eng:S1276L02C02',
+    courseCode: 'cym_nv2_for_eng',
+    role,
+    voiceId,
+    text: 'yn hirach',
+    pinReason: 'yn hirach — needed for launch',
+    pinnedAt: '2026-12-08',
+    why: 'Aran 2026-12-08: needed for the North v2 launch Wed 9 Dec (cs #544·AR, #572·AR)',
+  })),
 ])
 
 /**
@@ -160,7 +176,191 @@ const NV2_384_PINS = [
     ['S1573L02U06', 'I want to make the holidays very special now because it’s been lovely outdoors'],
   ]],
 ].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS)
+/**
+ * NV2 ROWS #658 RE-WORDED (Aran, 2026-12-08, cs #658·AR, edit events 1d6238b7 + ca90b581): "that" added to the English
+ * of every bo’/bod/fo’/fod LEGO (finite clause) and, taught prompt locked, to every carrier phrase. The text-change
+ * trigger emptied each known slot; his PRO clone stands in until his take lands. Known side only (the Welsh did not
+ * change). Same rules as NV2_364_PINS: fill-empty only, lapses if the words change, reversible by deleting the entry.
+ */
+const NV2_658_PINS = [
+  ['known', 'human_aran_eng', [
+    ['S0202L02B03', 'do you think that we need to wait for them?'],
+    ['S1063L02B03', 'I heard that you don’t mind'],
+    ['S1063L02B04', 'are you sure that you don’t mind?'],
+    ['S1063L02U06', 'I’m happy that you don’t mind, but I’m tired'],
+    ['S1063L02U02', 'are you sure that you don’t mind if I’m tired?'],
+    ['S1063L02U03', 'thank you, I’m happy that you don’t mind'],
+    ['S1063L02U01', 'he told me that you don’t mind making mistakes'],
+    ['S1063L02U04', 'I heard that you don’t mind making mistakes in Welsh'],
+    ['S1149L03U01', 'I hope that you don’t mind'],
+    ['S1183L02B03', 'I’m afraid that I haven’t seen them'],
+    ['S1183L02B04', 'I’m sorry that I haven’t seen them today'],
+    ['S1183L02U01', 'I’m afraid that I haven’t seen them since last night'],
+    ['S1183L02U03', 'I’m surprised that I haven’t seen them since last weekend'],
+    ['S1183L02U04', 'I’m sorry that I haven’t seen them yet but I’ll ask him'],
+    ['S1183L02U06', 'I’m afraid that I haven’t seen them this afternoon'],
+    ['S1183L02U02', 'thank you, but I’m afraid that I haven’t seen them'],
+    ['S1185L03U03', 'I’m afraid that you left them at work'],
+    ['S1185L03U04', 'I’m afraid that I haven’t seen them at work'],
+    ['S1185L02B01', 'that you left them in the pub'],
+    ['S1185L02B03', 'I’m not sure that you left them'],
+    ['S1185L02B02', 'I’m afraid that you left them'],
+    ['S1185L02B04', 'I hope that you left them in the pub'],
+    ['S1185L02U04', 'are you sure that you left them in the pub?'],
+    ['S1185L02U01', 'I’m afraid that you left them in the pub last night'],
+    ['S1185L02U02', 'I believe that you left them on Saturday night'],
+    ['S1185L02U06', 'I’m surprised that you left them in the pub'],
+    ['S1185L02U03', 'I’m not sure that you left them but I saw them a while ago'],
+    ['S1185L02U07', 'thank you, but I’m afraid that you left them in the pub'],
+    ['S1191L01U06', 'I’m afraid that I haven’t seen them at all'],
+    ['S1195L03U03', 'I believe that you left them on the table'],
+    ['S1195L03U04', 'I’m afraid that I haven’t seen them on the table'],
+    ['S1200L01B04', 'they say that you don’t mind'],
+    ['S1200L01U05', 'but they say that you left them on the table'],
+    ['S1200L01U01', 'they say that you left them at work'],
+    ['S1200L01U04', 'of course, they say that you don’t mind'],
+    ['S1210L02B02', 'they think that we need'],
+    ['S1210L02B04', 'it’s possible that we need to finish'],
+    ['S1210L02B03', 'I believe that we need to change'],
+    ['S1210L02B01', 'that we need a little more time'],
+    ['S1210L02U03', 'they think that we need to make sure that we finish everything in time'],
+    ['S1210L02U02', 'I’m afraid that we need to finish today'],
+    ['S1210L02U05', 'I heard that we need to find the money'],
+    ['S1210L02U01', 'I’m not sure that we need to change everything'],
+    ['S1210L02U06', 'yes, I believe that we need to meet next week'],
+    ['S1210L02U04', 'thank you, but I believe that we need a little more time'],
+    ['S1210L03U01', 'they think that we need to discuss the question'],
+    ['S1210L04U05', 'I believe that we need to discuss the problem as a group'],
+    ['S1213L02U04', 'I believe that we need to achieve everything as a group'],
+    ['S1276L02U07', 'they think that we need to discuss the problem a little longer'],
+    ['S1295L01B02', 'I didn’t say that you left them'],
+    ['S1319L01U01', 'they think that we need to move'],
+    ['S1326L02U03', 'they think that we need to sell the company'],
+    ['S1339L03U01', 'I’m afraid that he’s hurt himself quite badly'],
+    ['S1339L03U03', 'yes, I’m afraid that he’s hurt himself quite badly'],
+    ['S1339L02B01', 'that he’s hurt himself at work'],
+    ['S1339L02B03', 'she said that he’s hurt himself'],
+    ['S1339L02B02', 'I’m worried that he’s hurt himself'],
+    ['S1339L02B04', 'I’m afraid that he’s hurt himself today'],
+    ['S1339L02U03', 'yes, I’m afraid that he’s hurt himself'],
+    ['S1339L02U05', 'they told us that he’s hurt himself last night'],
+    ['S1339L02U04', 'I’m not sure that he’s hurt himself'],
+    ['S1339L02U02', 'they think that he’s hurt himself at work'],
+    ['S1339L02U01', 'I’m sorry that he’s hurt himself'],
+    ['S1339L02U07', 'I believe that he’s hurt himself this afternoon'],
+    ['S1339L02U06', 'I’m sorry, but I’m afraid that he’s hurt himself'],
+    ['S1340L01B03', 'I’m sure that we need'],
+    ['S1340L01U03', 'but I’m sure that we need to discuss the problem'],
+    ['S1340L01U06', 'I’m sure that we need a few minutes'],
+    ['S1378L02U04', 'I believe that we need enough money this year'],
+    ['S1378L03U04', 'they think that we need enough money for holidays'],
+    ['S1387L01B03', 'I’m sure that she’s right'],
+    ['S1387L01B01', 'I thought that she was right'],
+    ['S1387L01B04', 'I thought that she was right last night'],
+    ['S1387L01U05', 'I met someone who said that she was right'],
+    ['S1387L01U03', 'I didn’t say that she was right'],
+    ['S1387L01U04', 'your friend said that she was right a minute ago'],
+    ['S1387L01U02', 'nobody said that she was right'],
+    ['S1387L01U07', 'I believe that she’s right this time'],
+    ['S1387L01U01', 'I’m not sure that she’s right'],
+    ['S1387L01U06', 'I hope that she’s right'],
+    ['S1397L02B04', 'they think that we need to get ready soon'],
+    ['S1398L02U05', 'they think that we need to spend a little more time with our children'],
+    ['S1411L02U02', 'I’m sure that we need to reserve a table'],
+    ['S1418L01U06', 'they think that we need to serve the community'],
+    ['S1421L03B02', 'they think that he’s getting weak'],
+    ['S1421L03B01', 'I think that he’s getting weak'],
+    ['S1421L03B03', 'she said that he’s getting weak'],
+    ['S1421L03B04', 'I heard that he’s getting weak'],
+    ['S1421L03U06', 'I don’t want to find out that he’s getting weak'],
+    ['S1421L03U04', 'your friend said last night that he’s getting weak'],
+    ['S1421L03U03', 'I’m sorry that he’s getting weak'],
+    ['S1421L03U02', 'nobody told me that he’s getting weak'],
+    ['S1421L03U05', 'I’m worried because I’m sure that he’s getting weak'],
+    ['S1421L03U01', 'I’m afraid that he’s getting weak but nobody told me'],
+    ['S1426L01U03', 'they think that we need to love each other'],
+    ['S1427L01B01', 'you to think that she was right'],
+    ['S1427L01B04', 'they want you to think that he’s getting weak'],
+    ['S1427L01U04', 'why did they want you to think that she was right?'],
+    ['S1427L01U01', 'I didn’t want you to think that he’s getting weak'],
+    ['S1427L01U02', 'I don’t want you to think that we need to discuss the problem'],
+    ['S1427L01U06', 'we wanted you to think that we need to discuss the problem'],
+    ['S1427L01U03', 'I’m sorry, but I don’t want you to think that she’s right'],
+    ['S1432L01B04', 'we could mean that she was right'],
+    ['S1432L01U03', 'but we don’t mean that you left them at work'],
+    ['S1432L01U04', 'she said that he couldn’t mean that she was right'],
+    ['S1432L01U05', 'yes, we could mean that she was right'],
+    ['S1432L01U06', 'I’m sorry, but she could mean that you left them at work'],
+    ['S1444L01B01', 'I’m sure that it could be done'],
+    ['S1444L01B03', 'that it could be done before Thursday'],
+    ['S1444L01B04', 'they think that it could be done next year'],
+    ['S1444L01U06', 'I’m not sure that it could be done before Thursday'],
+    ['S1444L01U03', 'I thought that it could be done if they wanted to'],
+    ['S1444L01U07', 'I heard that it could be done but they didn’t want to'],
+    ['S1444L01U01', 'nobody was sure that it could be done'],
+    ['S1444L01U05', 'nobody told me that it could be done'],
+    ['S1444L01U02', 'yes, I’m sure that it could be done tonight'],
+    ['S1444L01U04', 'your friend said that it could be done in a day'],
+    ['S1457L01U04', 'they think that we need to include part of the arrangements'],
+    ['S1526L02B01', 'to believe that he’s getting weak'],
+    ['S1526L02U06', 'there are many reasons to believe that he’s getting weak'],
+    ['S1526L02U04', 'whatever he says I’m finding it hard to believe that he’s getting weak'],
+    ['S1526L02U05', 'but there are many reasons to believe that she’s right'],
+    ['S1526L02U01', 'I’m finding it hard to believe that she’s right'],
+    ['S1543L01B02', 'I thought that she was right'],
+    ['S1543L01U06', 'I’m sure that she was right last year'],
+    ['S1543L01U05', 'I thought that she was right but I don’t want to listen'],
+    ['S1544L01B01', 'whoever said that she was right'],
+    ['S1544L01U04', 'I’m finding it hard to believe whoever said that she was right'],
+    ['S1565L01B01', 'I’d have thought that she was right'],
+    ['S1565L01U01', 'I’m sure I’d have thought that she was right'],
+    ['S1565L01U03', 'I’d have thought that she was right but I don’t care'],
+    ['S1587L01B01', 'she used to insist that she was right'],
+    ['S1587L01U06', 'probably she used to insist that it could be done'],
+    ['S1587L01U03', 'but she used to insist that she was right'],
+    ['S1587L01U01', 'she used to insist that it could be done'],
+    ['S1587L02B01', 'she said that we had eggs for supper'],
+    ['S1587L02B04', 'that we had eggs for supper last night'],
+    ['S1587L02B02', 'I heard that we had eggs for supper'],
+    ['S1587L02U04', 'nobody told me that we had eggs for supper'],
+    ['S1587L02U03', 'I’m sure that we had eggs for supper last time'],
+    ['S1587L02U01', 'I thought that we had eggs for supper'],
+    ['S1587L02U02', 'they said that we had eggs for supper last night'],
+    ['S1587L02U05', 'did you hear that we had eggs for supper?'],
+    ['S1593L01U04', 'but however much I argued she used to insist that we had eggs for supper'],
+    ['S1597L01U01', 'I suspect that she’s right'],
+    ['S1597L01U05', 'whatever he says I suspect that she’s right'],
+    ['S1617L02B01', 'I thought that it was a mistake'],
+    ['S1617L02B03', 'they said that it was a mistake'],
+    ['S1617L02B02', 'I suspect that it was a mistake'],
+    ['S1617L02B04', 'I’m afraid that it was a mistake'],
+    ['S1617L02U04', 'I thought that it was a mistake but I thought you were very brave'],
+    ['S1617L02U02', 'I’m sure that it was a mistake'],
+    ['S1617L02U03', 'I suspect that it was a mistake but I don’t care'],
+    ['S1617L02U07', 'they said that it was a mistake because we needed a promise'],
+    ['S1617L02U05', 'I’d have thought that it was a mistake'],
+    ['S1617L02U01', 'you thought that it was a mistake at the time'],
+    ['S1622L01U07', 'I thought that it was a mistake but I knew why'],
+    ['S1622L01U02', 'I knew that it was a mistake'],
+    ['S0130L01B01', 'that you were going to'],
+    ['S0130L01B02', 'that you were going to ask'],
+  ]],
+].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
+/**
+ * NV2 'oedd gynnyn nhw' -> 'gafon nhw' (Aran, 2026-12-08, cs #834·AR): ONE row only (S1489L02U02, 'they had a strong
+ * cup of coffee after the meal'). The spoken words changed and the edit door detached the old takes, so the line goes
+ * on 'Record these first' for both North Welsh voices. Same rules as NV2_364_PINS: fill-empty only, lapses if the
+ * words change, reversible by deleting the entry. The sibling row S1489L02U05 is NOT part of this.
+ */
+const NV2_834_PINS = [
+  ['target1', 'human_catrinlliar_cym_n', [
+    ['S1489L02U02', 'gafon nhw banad cryf o goffi ar ôl y pryd o fwyd'],
+  ]],
+  ['target2', 'human_aran_cym_n', [
+    ['S1489L02U02', 'gafon nhw banad cryf o goffi ar ôl y pryd o fwyd'],
+  ]],
+].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
@@ -178,6 +378,14 @@ const PINNED_INTRO_LINES = Object.freeze([
   Object.freeze({ lineId: 'introsentence:eda78575-eff2-440c-83b6-599a52fae3a2', voiceId: 'human_aran_eng', text: 'The Welsh for <src>later</src> is <tgt>yn nes ymlaen</tgt>.' }),
   Object.freeze({ lineId: 'introsentence:d1339fe7-b713-423f-a9eb-b47b8ac1962d', voiceId: 'human_aran_eng', text: 'The Welsh for <src>to give it to him</src> is <tgt>rhoi fo iddo fo</tgt>.' }),
   Object.freeze({ lineId: 'introsentence:8faf22c0-8239-4aa4-a4c4-5c83bbaa8e11', voiceId: 'human_aran_eng', text: 'The Welsh for <src>to make the holidays very special</src> is <tgt>gwneud y gwyliau’n arbennig iawn</tgt>.' }),
+  // cs #305 (Aran 12-07, Deborah's North v2 proofread): S1087L02 relabelled 'ydyn nhw?'/'are they?' -> 'ydyn nhw'/'they
+  // are' (the question is taught at S0141L01; its phrases are fronted statements). Inert until the row says these words
+  // (ops/relabel-s1087l02-305/edit.json, applied by an admin:all holder); the intro never had a take.
+  Object.freeze({ lineId: 'introsentence:17cc6bba-0ce2-4db7-8aee-95e96c36a599', voiceId: 'human_aran_eng', text: 'The Welsh for <src>they are</src> is <tgt>ydyn nhw</tgt>.' }),
+  // cs #658·AR (Aran 12-08, events 1d6238b7 + ca90b581): S0097L01 'I had' -> 'yes, I had'; S0174L02 'we need' ->
+  // 'that we need'. Both intros emptied by the text change.
+  Object.freeze({ lineId: 'introsentence:46ed4a24-0b3d-46bf-8e81-1951890a1b68', voiceId: 'human_aran_eng', text: 'The Welsh for <src>yes, I had</src> is <tgt>do, ges i</tgt>.' }),
+  Object.freeze({ lineId: 'introsentence:e64b7244-9c3d-4b79-a275-4eacdb15e6ab', voiceId: 'human_aran_eng', text: 'The Welsh for <src>that we need</src> is <tgt>bo’ ni angen</tgt>.' }),
 ])
 
 /** Is this Introductions line (`{id, kind:'introsentence', text}`) pinned for this reader? */
@@ -234,7 +442,11 @@ function wantedPhraseLinesFor(recordist, { rowsById = new Map(), voiceOfClip = n
       courseCode: w.courseCode,
       voiceId: recordist.voiceId,
       duplicateOf: [],
-      kind: WANTED_KIND,
+      // A PINNED want (pinReason set) is drawn on 'Record these first' with its reason while the slot is EMPTY; once
+      // this voice's take fills it, it is a plain wanted line again (recorded), off the pinned card.
+      kind: (w.pinReason && !holder) ? PINNED_KIND : WANTED_KIND,
+      pinReason: (w.pinReason && !holder) ? w.pinReason : null,
+      pinnedAt: (w.pinReason && !holder) ? (w.pinnedAt || null) : null,
       role: w.role,
       seedNumber: row.seed_number || null,
       // Recorded by THIS SLOT only: a take of the words that never reached the slot is not done.

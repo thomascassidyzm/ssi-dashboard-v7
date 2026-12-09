@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "kind": "lego",
+   "id": "S1444L01",
+   "n": 976,
+   "known": "yes they thought",
+   "target": "oedden, o’n nhw’n meddwl",
+   "newKnown": "yes, they thought",
+   "newTarget": null,
+   "audio": {
+    "known": null,
+    "target1": "72ec0016-bd61-4080-b2e0-ad614ac61750",
+    "target2": "0e8dbf2a-08f9-49ac-b38f-4a5bf997d56a"
+   },
+   "presentation": null
+  }
+ ],
+ "skipped": [],
+ "holds": [],
+ "unknownClips": [],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S1444L01",
+   "set": {
+    "known_text": "yes, they thought",
+    "known_audio_id": null,
+    "target1_audio_id": "72ec0016-bd61-4080-b2e0-ad614ac61750",
+    "target2_audio_id": "0e8dbf2a-08f9-49ac-b38f-4a5bf997d56a"
+   },
+   "expect": {
+    "known_text": "yes they thought",
+    "known_audio_id": null,
+    "target1_audio_id": "72ec0016-bd61-4080-b2e0-ad614ac61750",
+    "target2_audio_id": "0e8dbf2a-08f9-49ac-b38f-4a5bf997d56a"
+   }
+  }
+ ]
+}

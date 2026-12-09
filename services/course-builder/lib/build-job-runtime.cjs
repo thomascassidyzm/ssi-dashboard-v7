@@ -77,6 +77,70 @@ function readLogSince(file, offset = 0, maxBytes = 256 * 1024) {
   } catch { return ''; }
 }
 
+/**
+ * FIND A BUILDER BY ITS JOB ID (cs #522·AR). Every build spawn wraps its command in withJobDone()
+ * (routes/build.cjs), so the detached `bash -c` that runs claude carries `/api/build/job-done/<job id>`
+ * in its own command line. That makes the job id a second handle on the builder, independent of
+ * metadata.pid: a row whose pid write was lost, or a start path that never wrote one, is still found.
+ * Linux /proc only; elsewhere (or unreadable) it returns an empty map and callers fall back to the pid.
+ */
+const JOB_DONE_RE = /\/api\/build\/job-done\/([0-9a-fA-F-]{8,})/;
+
+/** The build job id a process command line belongs to, or null. */
+function jobIdInCmdline(cmdline) {
+  const m = JOB_DONE_RE.exec(String(cmdline || ''));
+  return m ? m[1] : null;
+}
+
+/**
+ * Pure half: [{ pid, ppid, cmdline }] → Map(jobId → pid of the topmost matching process). The bash
+ * wrapper and the curl it runs at the very end both carry the id; the topmost one (whose parent does not
+ * carry the same id) is the wrapper — the process metadata.pid records.
+ */
+function buildersFromProcs(procs = []) {
+  const byJob = new Map();
+  for (const p of procs) {
+    const id = jobIdInCmdline(p.cmdline);
+    if (!id) continue;
+    if (!byJob.has(id)) byJob.set(id, []);
+    byJob.get(id).push(p);
+  }
+  const out = new Map();
+  for (const [id, list] of byJob) {
+    const pids = new Set(list.map((p) => p.pid));
+    const top = list.filter((p) => !pids.has(p.ppid)).sort((a, b) => a.pid - b.pid)[0] || list[0];
+    out.set(id, top.pid);
+  }
+  return out;
+}
+
+/** Live builders on this machine, by job id. Never throws. */
+function liveBuildersByJobId({ procDir = '/proc' } = {}) {
+  let names;
+  try { names = fs.readdirSync(procDir); } catch { return new Map(); }
+  const procs = [];
+  for (const n of names) {
+    if (!/^\d+$/.test(n)) continue;
+    try {
+      const cmdline = fs.readFileSync(`${procDir}/${n}/cmdline`, 'utf8').replace(/\0/g, ' ');
+      if (!cmdline.includes('/api/build/job-done/')) continue;
+      const stat = fs.readFileSync(`${procDir}/${n}/stat`, 'utf8');
+      const ppid = parseInt(stat.slice(stat.lastIndexOf(')') + 2).split(' ')[1], 10);
+      procs.push({ pid: Number(n), ppid, cmdline });
+    } catch { /* gone, or not ours to read */ }
+  }
+  return buildersFromProcs(procs);
+}
+
+/**
+ * Has this job's builder gone? Only when its recorded pid is ours and dead AND no live process carries
+ * its job id — a stale or wrong pid must never settle (and so re-start) a build that is still running.
+ */
+function builderGone(ctx, job, live = liveBuildersByJobId()) {
+  if (live.has(job.id)) return false;
+  return ownsPid(ctx, job) && !isProcessAlive(job.metadata.pid);
+}
+
 /** Is this job's recorded process ours to check (same machine, pid known)? */
 function ownsPid(ctx, job) {
   const pid = job?.metadata?.pid;
@@ -133,4 +197,4 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
   return { ok: true, outcome, job: finished, message: describeStop(finished, { completed, now }) };
 }
 
-module.exports = { RESUMABLE_STOPS, isProcessAlive, killProcessTree, readLogSince, finalizeJob, ownsPid, descendants };
+module.exports = { RESUMABLE_STOPS, isProcessAlive, killProcessTree, readLogSince, finalizeJob, ownsPid, descendants, jobIdInCmdline, buildersFromProcs, liveBuildersByJobId, builderGone };

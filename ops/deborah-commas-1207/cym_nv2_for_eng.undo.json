@@ -1,0 +1,555 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "dc39f2c0-0923-4efd-9e0f-06687e031380",
+  "actor": "deborah-watson-commas-1207",
+  "created_at": "2026-12-07T10:51:52.250Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-07T10-51-52-249Z-dc39f2c0-0923-4efd-9e0f-06687e031380.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1136L01U04",
+      "set": {
+        "target_text": "dw i’n cytuno efo be’ ddudest ti wrth gwrs"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1136L01U02",
+      "set": {
+        "target_text": "mae’n bosib wrth gwrs"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1136L01B04",
+      "set": {
+        "target_text": "yndw, dw i’n barod wrth gwrs"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1116L01U07",
+      "set": {
+        "known_text": "if this isn’t worse I’d like to relax",
+        "target_text": "os dydy hwn ddim yn waeth liciwn i ymlacio"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1252L01U07",
+      "set": {
+        "known_text": "after you finish today will you be ready?",
+        "target_text": "ar ôl i ti orffen heddiw fyddi di’n barod?"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1168L02U03",
+      "set": {
+        "known_text": "after you finish I’ll be able to explain",
+        "target_text": "ar ôl i ti orffen mi fydda i’n medru esbonio"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1011L03U02",
+      "set": {
+        "known_text": "after you finish I’m going to explain what I mean",
+        "target_text": "ar ôl i ti orffen dw i’n mynd i esbonio be’ dw i’n ei olygu"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1011L03B04",
+      "set": {
+        "known_text": "after you finish I’m going to",
+        "target_text": "ar ôl i ti orffen dw i’n mynd i"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1490L01B04",
+      "set": {
+        "known_text": "after we finish then I will never be on my own",
+        "target_text": "ar ôl i ni orffen fydda i byth ar fy mhen fy hun"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1252L01B04",
+      "set": {
+        "known_text": "after we finish will you be ready?",
+        "target_text": "ar ôl i ni orffen fyddi di’n barod?"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1190L01U04",
+      "set": {
+        "known_text": "after we finish do you mind if I’m going to change everything",
+        "target_text": "ar ôl i ni orffen oes ots gen ti os dw i’n mynd i newid popeth"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1110L02U06",
+      "set": {
+        "known_text": "but after we finish I’d like to relax",
+        "target_text": "ond ar ôl i ni orffen liciwn i ymlacio"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1110L02U03",
+      "set": {
+        "known_text": "after we finish we just need to relax",
+        "target_text": "ar ôl i ni orffen dan ni jesd angen ymlacio"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1110L02U01",
+      "set": {
+        "known_text": "after we finish it’s time to go",
+        "target_text": "ar ôl i ni orffen mae’n amser mynd"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1110L02B03",
+      "set": {
+        "known_text": "but after we finish we must",
+        "target_text": "ond ar ôl i ni orffen rhaid i ni"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1110L01U04",
+      "set": {
+        "known_text": "we’re friends that is why I want to help you",
+        "target_text": "dan ni’n ffrindiau dyna pam dw i isio helpu chdi"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1086L02U03",
+      "set": {
+        "known_text": "I wanted to wait for you but unfortunately it wasn’t possible",
+        "target_text": "o’n i isio aros amdanat ti ond yn anffodus doedd o ddim yn bosib"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1086L02U02",
+      "set": {
+        "known_text": "thank you, but unfortunately I’m tired",
+        "target_text": "diolch yn fawr, ond yn anffodus dw i wedi blino"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1086L02B02",
+      "set": {
+        "known_text": "but unfortunately I’m tired",
+        "target_text": "ond yn anffodus dw i wedi blino"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7ab7aa21-e9bd-44c3-a503-49fc245160d0",
+      "set": {
+        "text": "dw i’n cytuno efo be’ ddudest ti wrth gwrs"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "595b81fc-daa6-41c0-a5da-733df4279d47",
+      "set": {
+        "text": "dw i’n cytuno efo be’ ddudest ti wrth gwrs"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1ec321e9-47b6-4fde-9387-73ffab5f87e3",
+      "set": {
+        "text": "mae’n bosib wrth gwrs"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "058649da-88dc-4d5e-b6bc-9ab722fe022a",
+      "set": {
+        "text": "mae’n bosib wrth gwrs"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "014ba1a9-95a1-4096-9c7a-2ff11b9f857b",
+      "set": {
+        "text": "yndw, dw i’n barod wrth gwrs"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "11027c56-1a6d-453e-aae5-09ddf94157bd",
+      "set": {
+        "text": "yndw, dw i’n barod wrth gwrs"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "b0fff32b-61f3-4527-a0ba-8695fd0cb579",
+      "set": {
+        "text": "os dydy hwn ddim yn waeth liciwn i ymlacio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "51162321-aa64-40a1-acfa-de53451767c7",
+      "set": {
+        "text": "os dydy hwn ddim yn waeth liciwn i ymlacio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "081c49fb-38d4-47a3-8b4e-b52095d836b6",
+      "set": {
+        "text": "if this isn’t worse I’d like to relax"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "ff4b2d77-53b1-4d53-812d-5eaad96ab29b",
+      "set": {
+        "text": "ar ôl i ti orffen heddiw fyddi di’n barod?"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "651f261a-e059-4280-a87d-9256433f5fb7",
+      "set": {
+        "text": "ar ôl i ti orffen heddiw fyddi di’n barod?"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "98ab9714-107f-4c62-8f4a-1d4d5daad9e2",
+      "set": {
+        "text": "after you finish today will you be ready?"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "b28fe2ef-8874-455e-97d3-5ac222319b3e",
+      "set": {
+        "text": "ar ôl i ti orffen mi fydda i’n medru esbonio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "5fb1e71a-5c44-4e5b-9481-8785ec7377ad",
+      "set": {
+        "text": "ar ôl i ti orffen mi fydda i’n medru esbonio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "16792b7c-4cdf-466d-93fd-0fd3febe82d9",
+      "set": {
+        "text": "after you finish I’ll be able to explain"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "2aacf8e2-9d7f-4542-9d44-d01f725d39ad",
+      "set": {
+        "text": "ar ôl i ti orffen dw i’n mynd i esbonio be’ dw i’n ei olygu"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "09e27856-4337-41c2-b904-5e7348b89476",
+      "set": {
+        "text": "ar ôl i ti orffen dw i’n mynd i esbonio be’ dw i’n ei olygu"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "aca2c4af-68d0-4c0f-ad91-a6516dc9cfb1",
+      "set": {
+        "text": "after you finish I’m going to explain what I mean"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "362693c1-b5fc-451d-83ac-daa1c8239e85",
+      "set": {
+        "text": "ar ôl i ti orffen dw i’n mynd i"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "d1175ba8-035e-4dd3-8ea6-66697bf6304e",
+      "set": {
+        "text": "ar ôl i ti orffen dw i’n mynd i"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "fbad2f1a-a547-4288-8d22-c715615da385",
+      "set": {
+        "text": "after you finish I’m going to"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7f06b55b-c0b1-4450-a44f-dbade73a0d95",
+      "set": {
+        "text": "ar ôl i ni orffen fydda i byth ar fy mhen fy hun"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7b37d877-20bf-44e1-a43c-6ece81aa2f76",
+      "set": {
+        "text": "ar ôl i ni orffen fydda i byth ar fy mhen fy hun"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "a46be1a4-2621-4e66-ac64-2bee81dfb2d3",
+      "set": {
+        "text": "after we finish then I will never be on my own"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "4550ec2c-78c8-473c-ad7d-093926936a6d",
+      "set": {
+        "text": "ar ôl i ni orffen fyddi di’n barod?"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "f497a247-7f9e-49d1-9228-badece4386d6",
+      "set": {
+        "text": "ar ôl i ni orffen fyddi di’n barod?"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "23ce0864-9b5b-413d-9c0e-b16b3eee44c0",
+      "set": {
+        "text": "after we finish will you be ready?"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "e30c7b43-c30e-4ceb-ae13-de80cf91e232",
+      "set": {
+        "text": "ar ôl i ni orffen oes ots gen ti os dw i’n mynd i newid popeth"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "d757294b-8b59-4374-913b-d37b5e00a09b",
+      "set": {
+        "text": "ar ôl i ni orffen oes ots gen ti os dw i’n mynd i newid popeth"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7d0f7a90-d32d-44d7-9b47-038d941a4bbe",
+      "set": {
+        "text": "after we finish do you mind if I’m going to change everything"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "72b146e1-1dd1-4325-a4a9-08edb398bbda",
+      "set": {
+        "text": "ond ar ôl i ni orffen liciwn i ymlacio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1a5f56fb-5ed2-4d6a-a590-e0232af60695",
+      "set": {
+        "text": "ond ar ôl i ni orffen liciwn i ymlacio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0d17fbec-9f20-4422-9992-07f7f59ed340",
+      "set": {
+        "text": "but after we finish I’d like to relax"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "9d53448d-0859-4d61-b1aa-2a1574ed8e61",
+      "set": {
+        "text": "ar ôl i ni orffen dan ni jesd angen ymlacio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0811ff25-95da-44e7-ba84-bc275a88e9fd",
+      "set": {
+        "text": "ar ôl i ni orffen dan ni jesd angen ymlacio"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "2bfa5755-626a-471d-9b9d-0ae9b5d2eebc",
+      "set": {
+        "text": "after we finish we just need to relax"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "78cb9d8b-195a-48a5-b6ef-c3cf535eabb4",
+      "set": {
+        "text": "ar ôl i ni orffen mae’n amser mynd"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "37ea2650-a9ad-462b-8379-b6038ecd888f",
+      "set": {
+        "text": "ar ôl i ni orffen mae’n amser mynd"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0a5cd73f-2b82-4921-9061-27dec6c6cee4",
+      "set": {
+        "text": "after we finish it’s time to go"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "534b9ff0-819c-4e04-8313-2e930580cefb",
+      "set": {
+        "text": "ond ar ôl i ni orffen rhaid i ni"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "2ed7c06d-2bed-4766-bcd6-3eca97709c57",
+      "set": {
+        "text": "ond ar ôl i ni orffen rhaid i ni"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "d2f4f1b6-d9e0-4d80-9849-27760f3c8554",
+      "set": {
+        "text": "but after we finish we must"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "468bd449-b499-4780-bc2e-7e048c66560b",
+      "set": {
+        "text": "dan ni’n ffrindiau dyna pam dw i isio helpu chdi"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "392b519a-d32b-4259-b082-ce3ceca4792a",
+      "set": {
+        "text": "dan ni’n ffrindiau dyna pam dw i isio helpu chdi"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "c83e6ace-06b0-4be3-8885-e275551000f2",
+      "set": {
+        "text": "we’re friends that is why I want to help you"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1ed46f50-9454-42ca-86f6-4b6cb3fc500e",
+      "set": {
+        "text": "o’n i isio aros amdanat ti ond yn anffodus doedd o ddim yn bosib"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "12ae5940-acf2-4d6e-8ad6-b231101f766a",
+      "set": {
+        "text": "o’n i isio aros amdanat ti ond yn anffodus doedd o ddim yn bosib"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "619d2621-535a-43c1-b33f-dcbae535b5be",
+      "set": {
+        "text": "I wanted to wait for you but unfortunately it wasn’t possible"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "f1050ed0-3239-4704-a476-ff8957a5e498",
+      "set": {
+        "text": "diolch yn fawr, ond yn anffodus dw i wedi blino"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "e2b3a439-4f44-4050-8f3c-813c87bfe174",
+      "set": {
+        "text": "diolch yn fawr, ond yn anffodus dw i wedi blino"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "ddbba604-f7be-43b3-8663-fb699ad59eec",
+      "set": {
+        "text": "thank you, but unfortunately I’m tired"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "4d19ffe4-7f96-4400-9224-35f072b271a3",
+      "set": {
+        "text": "ond yn anffodus dw i wedi blino"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "adcd275e-a87f-409c-bdc1-0a4335f41e4d",
+      "set": {
+        "text": "ond yn anffodus dw i wedi blino"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "204965c2-83a1-4405-8551-b1ad573d0a67",
+      "set": {
+        "text": "but unfortunately I’m tired"
+      }
+    }
+  ]
+}

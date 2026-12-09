@@ -1,0 +1,699 @@
+{
+  "known_lang": "mar",
+  "known_name": "Marathi",
+  "habits": [
+    {
+      "id": "dont_know_mahit_nahi",
+      "level": 0,
+      "l1_forms": [
+        "मला माहीत नाही",
+        "माहीत नाही",
+        "काय माहीत",
+        "मला कल्पना नाही"
+      ],
+      "job": "Says you lack the information so the speaker can move on or rephrase.",
+      "frequency": 5,
+      "transfer_risk": "The dative frame 'to me is not known' gets carried over, producing 'to me not known' instead of a subject-verb 'I don't know'. A shrugged 'काय माहीत' can sound dismissive if rendered as 'who knows'."
+    },
+    {
+      "id": "didnt_understand_samajla_nahi",
+      "level": 0,
+      "l1_forms": [
+        "मला समजलं नाही",
+        "कळलं नाही",
+        "समजलं नाही",
+        "नाही कळलं"
+      ],
+      "job": "Signals a breakdown in comprehension.",
+      "frequency": 5,
+      "transfer_risk": "The past perfective 'it did not become understood' becomes a past tense 'I didn't understand' where the target prefers the present 'I don't understand'. The subject is also dropped."
+    },
+    {
+      "id": "repeat_parat_sanga",
+      "level": 0,
+      "l1_forms": [
+        "परत सांगा ना",
+        "पुन्हा सांगा",
+        "काय?",
+        "काय म्हणालात?",
+        "एक मिनिट, काय?"
+      ],
+      "job": "Asks the speaker to say it again.",
+      "frequency": 5,
+      "transfer_risk": "A bare 'काय?' carried over as 'What?' sounds rude in many targets. The imperative plus 'ना' softener has no direct equivalent and comes out as a blunt command."
+    },
+    {
+      "id": "slow_down_halu_bola",
+      "level": 0,
+      "l1_forms": [
+        "जरा हळू बोला",
+        "हळू बोला ना",
+        "सावकाश सांगा"
+      ],
+      "job": "Asks the speaker to speak more slowly.",
+      "frequency": 4,
+      "transfer_risk": "'जरा' (a little) plus an imperative is polite in Marathi, but 'speak slowly a little' without 'please' or 'could you' sounds abrupt."
+    },
+    {
+      "id": "learning_shiktoy",
+      "level": 0,
+      "l1_forms": [
+        "मी शिकतोय",
+        "मी शिकतेय",
+        "मला थोडं थोडं येतं",
+        "मला नीट येत नाही"
+      ],
+      "job": "Announces learner status to earn patience.",
+      "frequency": 4,
+      "transfer_risk": "'मला ... येतं' (to me it comes) gets calqued into 'to me comes a little' instead of 'I speak a little'. Gendered verb endings make learners hunt for gender marking on verbs."
+    },
+    {
+      "id": "check_kalla_na",
+      "level": 0,
+      "l1_forms": [
+        "कळलं का?",
+        "समजलं ना?",
+        "बरोबर आहे ना?",
+        "असं ना?"
+      ],
+      "job": "Checks that you were understood or said it right.",
+      "frequency": 4,
+      "transfer_risk": "Tag 'ना?' gets glued onto every sentence ('ok na?', 'right na?'). Dropping the subject makes 'understood?' sound curt."
+    },
+    {
+      "id": "what_is_it_called",
+      "level": 0,
+      "l1_forms": [
+        "याला काय म्हणतात?",
+        "म्हणजे काय?",
+        "हे कसं म्हणायचं?",
+        "…ला काय म्हणतात?"
+      ],
+      "job": "Asks for a word or a meaning mid-conversation.",
+      "frequency": 4,
+      "transfer_risk": "'To this, what do they say?' with dative and generic 'they' becomes word-for-word nonsense. Verb-final order makes the question word land wrongly."
+    },
+    {
+      "id": "filler_mhanje",
+      "level": 0,
+      "l1_forms": [
+        "म्हणजे…",
+        "अं…",
+        "ते…",
+        "काय म्हणतात ते…",
+        "कसं सांगू…"
+      ],
+      "job": "Holds the floor while searching for words.",
+      "frequency": 5,
+      "transfer_risk": "'म्हणजे' is overused as 'means…' or 'I mean' to start every repair. Long 'ते…' hesitations sound like an unfinished pronoun."
+    },
+    {
+      "id": "polite_plural_tumhi",
+      "level": 0,
+      "l1_forms": [
+        "तुम्ही",
+        "आपण",
+        "…जी",
+        "…साहेब"
+      ],
+      "job": "Marks respect through plural address and honorifics.",
+      "frequency": 5,
+      "transfer_risk": "Learners expect a polite 'you' everywhere and feel rude using a single 'you'. Honorific '-जी' gets tacked onto names."
+    },
+    {
+      "id": "sorry_maaf_kara",
+      "level": 0,
+      "l1_forms": [
+        "माफ करा",
+        "सॉरी",
+        "अहो, एक मिनिट"
+      ],
+      "job": "Interrupts or apologises to get attention.",
+      "frequency": 3,
+      "transfer_risk": "The attention-getter 'अहो' has no neutral equivalent, so learners say 'hey' or 'sorry' where 'excuse me' is needed."
+    },
+    {
+      "id": "pahije_dative_want",
+      "level": 1,
+      "l1_forms": [
+        "मला ... पाहिजे",
+        "मला ... हवं/हवा/हवी",
+        "मला ... नको"
+      ],
+      "job": "Express wanting or not wanting something via dative experiencer + 'needed'",
+      "frequency": 5,
+      "transfer_risk": "Produces 'To me water is needed' / 'Me want' instead of 'I want water'; the subject-verb 'I want' frame is missed and the wanted thing is treated as the grammatical subject."
+    },
+    {
+      "id": "kuthe_ahe_where",
+      "level": 1,
+      "l1_forms": [
+        "... कुठे आहे?",
+        "कुठंय?",
+        "... कुठे मिळेल?"
+      ],
+      "job": "Ask where something is or where it can be got",
+      "frequency": 5,
+      "transfer_risk": "Question word lands at the end ('Toilet where is?'), and 'कुठे मिळेल' becomes 'Where will it get?' instead of 'Where can I get/find...'."
+    },
+    {
+      "id": "kiti_kay_price",
+      "level": 1,
+      "l1_forms": [
+        "किती झाले?",
+        "याचे किती?",
+        "केवढ्याला?",
+        "किती रुपये?"
+      ],
+      "job": "Ask the price, often with no verb at all",
+      "frequency": 5,
+      "transfer_risk": "Verbless 'This how much?' or 'How much happened?' replaces a full 'How much is this?', which sounds abrupt in the target language."
+    },
+    {
+      "id": "shakto_ka_can_i",
+      "level": 1,
+      "l1_forms": [
+        "मी ... शकतो का?",
+        "मी ... शकते का?",
+        "... केलं तर चालेल का?",
+        "चालेल का?"
+      ],
+      "job": "Ask permission or whether something is possible",
+      "frequency": 4,
+      "transfer_risk": "'चालेल का' turns into 'Will it walk/go?' or 'Is it OK if I did?'; the 'can I + verb' inversion is skipped and statement word order is kept with only rising intonation."
+    },
+    {
+      "id": "ka_yes_no_particle",
+      "level": 1,
+      "l1_forms": [
+        "का?",
+        "ना?",
+        "आहे का?"
+      ],
+      "job": "Turn any statement into a yes/no question with a final particle",
+      "frequency": 5,
+      "transfer_risk": "No auxiliary inversion ('You have water?') and a tag like 'na?' or 'no?' gets tacked on to everything, so questions are heard as statements."
+    },
+    {
+      "id": "kay_chalu_ahe_whats_happening",
+      "level": 1,
+      "l1_forms": [
+        "काय चाललंय?",
+        "काय झालं?",
+        "काय होतंय?"
+      ],
+      "job": "Ask what is going on or what happened",
+      "frequency": 4,
+      "transfer_risk": "Literal 'What is walking?' / 'What happened?' gets used for 'What's going on?', and the progressive aspect is mismatched."
+    },
+    {
+      "id": "jara_please_softener",
+      "level": 1,
+      "l1_forms": [
+        "जरा",
+        "ज़रा ... द्या ना",
+        "प्लीज"
+      ],
+      "job": "Soften a request with 'a little' or with a polite imperative plus ना",
+      "frequency": 5,
+      "transfer_risk": "'Give little water na' replaces 'Could I have some water, please?'; politeness carried by the particle or plural verb is lost, so the request sounds like a blunt command."
+    },
+    {
+      "id": "aapan_honorific_plural",
+      "level": 1,
+      "l1_forms": [
+        "तुम्ही",
+        "आपण",
+        "द्या/सांगा (plural imperative)"
+      ],
+      "job": "Show politeness to strangers through the plural/honorific pronoun and verb",
+      "frequency": 5,
+      "transfer_risk": "Expects 'you' to carry respect; in languages with T/V (French vous) it maps roughly, but in English the learner feels rude and over-compensates with extra 'sir/madam'."
+    },
+    {
+      "id": "ahe_ka_existence_availability",
+      "level": 1,
+      "l1_forms": [
+        "... आहे का?",
+        "... मिळेल का?",
+        "नाहीये"
+      ],
+      "job": "Ask whether something is available or exists here",
+      "frequency": 5,
+      "transfer_risk": "'Water is?' / 'Will water get?' replaces 'Is there...?' / 'Do you have...?'; existential 'there is' and possessive 'have' are both missing from the habit."
+    },
+    {
+      "id": "dropped_subject_pronoun",
+      "level": 1,
+      "l1_forms": [
+        "(मी) जातो",
+        "पाहिजे",
+        "चालेल"
+      ],
+      "job": "Leave out I/you because the verb ending or context shows who",
+      "frequency": 4,
+      "transfer_risk": "Produces subjectless 'Want water' or 'Can go?' in languages like English or French that require an overt subject."
+    },
+    {
+      "id": "gender_marked_verb_self",
+      "level": 1,
+      "l1_forms": [
+        "मी जातो/जाते",
+        "शकतो/शकते",
+        "आलो/आले"
+      ],
+      "job": "Mark the speaker's own gender on first-person verbs",
+      "frequency": 5,
+      "transfer_risk": "Learners hunt for a gendered verb form that doesn't exist, or wrongly extend gender to adjectives and pronouns, which slows production."
+    },
+    {
+      "id": "postposition_location",
+      "level": 1,
+      "l1_forms": [
+        "-त",
+        "-मध्ये",
+        "-जवळ",
+        "-च्या समोर"
+      ],
+      "job": "Mark location by suffixes/postpositions after the noun",
+      "frequency": 4,
+      "transfer_risk": "Output like 'station near' or 'bag in' places the preposition after the noun, and the article and preposition both get dropped."
+    },
+    {
+      "id": "tag_na_softener",
+      "level": 2,
+      "l1_forms": [
+        "ना",
+        "ना?",
+        "बघ ना",
+        "सांग ना"
+      ],
+      "job": "Softens a remark or request and invites the listener to agree or respond",
+      "frequency": 5,
+      "transfer_risk": "Gets carried over as a sentence-final 'na' or turned into a pushy 'no?' tag, so a soft invitation sounds like a demand or like contradiction"
+    },
+    {
+      "id": "agreement_ho_na",
+      "level": 2,
+      "l1_forms": [
+        "हो ना",
+        "हो",
+        "हो हो",
+        "खरंय",
+        "अगदी"
+      ],
+      "job": "Quick back-channel agreement that keeps the speaker going and signals you are with the group",
+      "frequency": 5,
+      "transfer_risk": "Repeated 'yes yes' or literal 'true, no?' sounds odd or impatient; the learner doesn't reach for natural backchannels like 'right', 'exactly', 'totally'"
+    },
+    {
+      "id": "confirm_tag_ka",
+      "level": 2,
+      "l1_forms": [
+        "का?",
+        "आहे का?",
+        "नाही का?",
+        "हो की नाही?"
+      ],
+      "job": "Turns a statement into a check-for-agreement question that hands the turn to others",
+      "frequency": 4,
+      "transfer_risk": "Becomes an invariant tag ('isn't it?' or 'no?') on every sentence, ignoring the target language's own tag system"
+    },
+    {
+      "id": "emphatic_ch",
+      "level": 2,
+      "l1_forms": [
+        "-च",
+        "तोच",
+        "आत्ताच",
+        "तसंच"
+      ],
+      "job": "Marks emphasis or 'exactly that one' when adding or reinforcing a point",
+      "frequency": 5,
+      "transfer_risk": "With no particle equivalent, learners overuse 'only' or 'itself' ('he only said', 'now itself'), which distorts the meaning"
+    },
+    {
+      "id": "inclusive_pan_add",
+      "level": 2,
+      "l1_forms": [
+        "पण",
+        "-ही",
+        "मी पण",
+        "तसंच"
+      ],
+      "job": "Adds one's own experience or thought to the group's ('me too', 'also')",
+      "frequency": 5,
+      "transfer_risk": "Confuses 'but' and 'also' because पण covers both, so 'me also' and contrastive 'but' get misused"
+    },
+    {
+      "id": "reaction_interjections",
+      "level": 2,
+      "l1_forms": [
+        "अरे!",
+        "अगं!",
+        "अरे बापरे!",
+        "अय्या!",
+        "छान!",
+        "भारी!"
+      ],
+      "job": "Instant emotional reaction showing involvement in what someone just said",
+      "frequency": 5,
+      "transfer_risk": "Gender-marked vocatives (अरे/अगं) and Marathi exclamations get carried over untranslated or turned into over-strong 'Oh my god!'"
+    },
+    {
+      "id": "vocative_address_pull",
+      "level": 2,
+      "l1_forms": [
+        "अरे",
+        "अगं",
+        "काय रे",
+        "काय गं",
+        "ऐक ना"
+      ],
+      "job": "Grabs a specific person's attention to bring them into the exchange or make a remark to them",
+      "frequency": 4,
+      "transfer_risk": "Inserts 'hey' or the person's name too bluntly, or uses intimate address with people who call for formal register"
+    },
+    {
+      "id": "mhanje_reformulate",
+      "level": 2,
+      "l1_forms": [
+        "म्हणजे",
+        "म्हणजे बघ",
+        "म्हणून"
+      ],
+      "job": "Clarifies or expands one's own or someone else's point ('I mean', 'so')",
+      "frequency": 5,
+      "transfer_risk": "Overuses 'means' as a sentence-starter ('Means, I was saying…'), which sounds non-native"
+    },
+    {
+      "id": "tar_kay_invite",
+      "level": 2,
+      "l1_forms": [
+        "तुला काय वाटतं?",
+        "तुमचं काय?",
+        "मग?",
+        "आणि तू?"
+      ],
+      "job": "Explicitly invites another person's opinion or continuation",
+      "frequency": 4,
+      "transfer_risk": "A literal 'what do you feel?' or a bare 'then?' sounds abrupt; the learner may also miss the formal/informal 'you' distinction"
+    },
+    {
+      "id": "tar_kay_discourse",
+      "level": 2,
+      "l1_forms": [
+        "तर",
+        "मग",
+        "बरं",
+        "असो"
+      ],
+      "job": "Signals taking the turn, moving on, or picking up a thread",
+      "frequency": 4,
+      "transfer_risk": "'So then', 'okay', and 'anyway' get stacked or misplaced, and 'then' comes to be used as a filler"
+    },
+    {
+      "id": "echo_repeat_agreement",
+      "level": 2,
+      "l1_forms": [
+        "तेच तर!",
+        "तेच म्हणतोय मी",
+        "बरोबर!",
+        "अगदी बरोबर"
+      ],
+      "job": "Strongly endorses what another just said as one's own view",
+      "frequency": 4,
+      "transfer_risk": "Literal 'That only!' or 'I am saying that only' comes out instead of 'Exactly!' or 'That's what I'm saying'"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "मला समजलं नाही.",
+      "en": "I don't understand."
+    },
+    {
+      "level": 0,
+      "l1": "मला माहीत नाही.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "परत सांगा ना.",
+      "en": "Please say it again."
+    },
+    {
+      "level": 0,
+      "l1": "जरा हळू बोला.",
+      "en": "Speak a bit more slowly."
+    },
+    {
+      "level": 0,
+      "l1": "मी शिकतोय.",
+      "en": "I'm learning."
+    },
+    {
+      "level": 0,
+      "l1": "मला थोडं थोडं येतं.",
+      "en": "I speak a little."
+    },
+    {
+      "level": 0,
+      "l1": "याला काय म्हणतात?",
+      "en": "What is this called?"
+    },
+    {
+      "level": 0,
+      "l1": "म्हणजे काय?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "कळलं का?",
+      "en": "Did you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "बरोबर आहे का?",
+      "en": "Is that right?"
+    },
+    {
+      "level": 0,
+      "l1": "माफ करा.",
+      "en": "Excuse me / sorry."
+    },
+    {
+      "level": 1,
+      "l1": "मला पाणी हवं आहे.",
+      "en": "I want water."
+    },
+    {
+      "level": 1,
+      "l1": "टॉयलेट कुठे आहे?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "हे कितीला आहे?",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "मी हे घेऊ का?",
+      "en": "Can I take this?"
+    },
+    {
+      "level": 1,
+      "l1": "काय झालं?",
+      "en": "What happened?"
+    },
+    {
+      "level": 1,
+      "l1": "मला भूक लागली आहे.",
+      "en": "I'm hungry."
+    },
+    {
+      "level": 1,
+      "l1": "इथे चहा आहे का?",
+      "en": "Is there tea here?"
+    },
+    {
+      "level": 1,
+      "l1": "मला हे नको.",
+      "en": "I don't want this."
+    },
+    {
+      "level": 1,
+      "l1": "मला मदत करा ना.",
+      "en": "Please help me."
+    },
+    {
+      "level": 1,
+      "l1": "हे चालेल का?",
+      "en": "Is this okay?"
+    },
+    {
+      "level": 1,
+      "l1": "किती वाजले?",
+      "en": "What time is it?"
+    },
+    {
+      "level": 1,
+      "l1": "मला जायचं आहे.",
+      "en": "I need to go."
+    },
+    {
+      "level": 2,
+      "l1": "हो, बरोबर.",
+      "en": "Yes, right."
+    },
+    {
+      "level": 2,
+      "l1": "अरे वा!",
+      "en": "Oh wow!"
+    },
+    {
+      "level": 2,
+      "l1": "हो का?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "मला पण.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "मला वाटतं…",
+      "en": "I think…"
+    },
+    {
+      "level": 2,
+      "l1": "तुम्हाला काय वाटतं?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "आणि तुम्ही?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "मस्त आहे!",
+      "en": "That's great!"
+    },
+    {
+      "level": 2,
+      "l1": "हो, पण…",
+      "en": "Yes, but…"
+    },
+    {
+      "level": 2,
+      "l1": "मला आवडलं.",
+      "en": "I liked it."
+    },
+    {
+      "level": 2,
+      "l1": "चला, जाऊया.",
+      "en": "Come on, let's go."
+    },
+    {
+      "level": 2,
+      "l1": "मी तर नाही.",
+      "en": "Not me, anyway."
+    }
+  ],
+  "known_side": {
+    "script": "devanagari",
+    "freeGlue": [
+      "मी",
+      "तू",
+      "तुम्ही",
+      "आम्ही",
+      "आपण",
+      "तो",
+      "ती",
+      "ते",
+      "हे",
+      "आहे",
+      "आहेत",
+      "होता",
+      "होती",
+      "आणि",
+      "पण",
+      "किंवा",
+      "म्हणून",
+      "की",
+      "जर",
+      "तर",
+      "का",
+      "ला",
+      "ना",
+      "च",
+      "सुद्धा",
+      "खूप",
+      "थोडं",
+      "आता",
+      "नंतर",
+      "आधी",
+      "इथे",
+      "तिथे",
+      "कुठे",
+      "काय",
+      "कोण",
+      "कधी",
+      "कसं",
+      "किती",
+      "कोणता",
+      "माझं",
+      "तुमचं",
+      "मला",
+      "तुम्हाला",
+      "हो"
+    ],
+    "negationWords": [
+      "नाही",
+      "नको",
+      "नका",
+      "नाहीत",
+      "नव्हता",
+      "नव्हती",
+      "नव्हतं",
+      "नसेल",
+      "नये",
+      "न"
+    ],
+    "npiTokens": [
+      "अजिबात",
+      "मुळीच",
+      "बिलकुल",
+      "कधीच",
+      "काहीच",
+      "कोणीच",
+      "कुठेच",
+      "जराही",
+      "एकही",
+      "अजून (= not yet)"
+    ],
+    "glossRules": {
+      "one_form_per_chunk": "Every target chunk gets exactly one fixed Marathi gloss, reused verbatim every time it appears.",
+      "spoken_register": "Gloss in everyday spoken standard Marathi (समजलं, कळलं, हवं आहे), not formal written forms (समजले, आवश्यक आहे).",
+      "polite_default": "Address the listener with तुम्ही and plural imperatives (सांगा, बोला) unless the target chunk is explicitly informal.",
+      "gender_default": "Use masculine first-person verb endings (शिकतोय, गेलो) consistently; never alternate genders within a course.",
+      "dative_experiencer": "Render want/need/like/know/understand with the natural Marathi dative (मला हवं, मला आवडतं, मला माहीत) even when the target uses a nominative subject.",
+      "sov_order": "Keep natural Marathi verb-final order in prompts; never mirror target word order.",
+      "question_marking": "Mark yes/no questions with का? at the end; tag questions use ना? only when the target chunk is itself a tag.",
+      "no_extra_softeners": "Add ना or जरा only when the target chunk carries a matching softener or please; otherwise keep prompts plain.",
+      "everyday_loanwords": "Allow loanwords Marathi speakers actually use (बस, तिकीट, टॉयलेट, मोबाईल) instead of purist coinages.",
+      "numbers_time": "Write numbers and times as spoken Marathi words (तीन वाजता), not digits.",
+      "no_romanization": "Prompts are always in Devanagari; never use romanized Marathi."
+    }
+  },
+  "version": "eb62ca604a68",
+  "generated": {
+    "stage_key": "9c2ad2dff0aa6f142d81d2fe6f4990302a77a0f4319a0d477188586cc59f491e+ca0568e62f7c1037f025f5c9af6b8f1654355660e428c7d6fd159c87903623f2+c0f0afdf9922280752437ce0bd017d478dba9d11154c87666eae2c66b50af112",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "course_code": "ita_for_zho",
+  "target_lang": "ita",
+  "known_lang": "zho",
+  "known_profile_version": "aa3bfb5a08fb",
+  "pragmatic_map": [
+    {
+      "id": "ting_bu_dong",
+      "target_forms": [
+        "Non ho capito",
+        "Non capisco"
+      ],
+      "example_known": "我没听懂。",
+      "example_target": "Non ho capito.",
+      "why": "Italian uses one verb, capire, for both hearing and reading failure; 'Non ho capito' is the everyday chunk for something just missed."
+    },
+    {
+      "id": "bu_zhidao",
+      "target_forms": [
+        "Non lo so",
+        "Non so",
+        "Non sono sicuro",
+        "Non sono sicura"
+      ],
+      "example_known": "我也不太清楚。",
+      "example_target": "Non lo so.",
+      "why": "Learn 'Non lo so' as one fixed chunk; it carries the soft 不太清楚 tone without extra hedging words."
+    },
+    {
+      "id": "zai_shuo_yibian",
+      "target_forms": [
+        "Come?",
+        "Scusi?",
+        "Può ripetere?",
+        "Può ripetere, per favore?"
+      ],
+      "example_known": "能再说一次吗？",
+      "example_target": "Può ripetere, per favore?",
+      "why": "'Come?' is the natural 啊？; 'Cosa?' sounds blunt, and 'Può ripetere' is one polite chunk."
+    },
+    {
+      "id": "man_yidian",
+      "target_forms": [
+        "Più piano, per favore",
+        "Può parlare più piano?"
+      ],
+      "example_known": "请说慢一点儿。",
+      "example_target": "Più piano, per favore.",
+      "why": "Italian says 'più piano' (more softly/slowly), not 'lento', so the learner needs no verb at all."
+    },
+    {
+      "id": "zenme_shuo",
+      "target_forms": [
+        "Come si dice … in italiano?",
+        "Come si dice?",
+        "Come si chiama questo?"
+      ],
+      "example_known": "这个用意大利语怎么说？",
+      "example_target": "Come si dice in italiano?",
+      "why": "The question word comes first, unlike Chinese 怎么说 at the end; it is one fixed frame."
+    },
+    {
+      "id": "shenme_yisi",
+      "target_forms": [
+        "Che cosa vuol dire …?",
+        "Cosa significa?",
+        "Cioè?"
+      ],
+      "example_known": "'magari'是什么意思？",
+      "example_target": "Che cosa vuol dire 'magari'?",
+      "why": "'Che cosa vuol dire' is a single frame that ends with the word asked about; 'Cioè?' covers 你的意思是…？"
+    },
+    {
+      "id": "wo_zai_xue",
+      "target_forms": [
+        "Sto imparando l'italiano",
+        "Parlo un po' d'italiano",
+        "Il mio italiano non è molto buono"
+      ],
+      "example_known": "我在学意大利语。",
+      "example_target": "Sto imparando l'italiano.",
+      "why": "'Sto …-ando' maps neatly onto 在 + verb for an ongoing action."
+    },
+    {
+      "id": "dui_ma_check",
+      "target_forms": [
+        "Giusto?",
+        "È giusto?",
+        "Si dice così?"
+      ],
+      "example_known": "这样说对吗？",
+      "example_target": "Si dice così?",
+      "why": "A rising tone replaces 吗; 'Giusto?' alone works as 对吗？"
+    },
+    {
+      "id": "tianci_filler",
+      "target_forms": [
+        "Ehm…",
+        "Allora…",
+        "Cioè…",
+        "Come si dice…"
+      ],
+      "example_known": "怎么说呢……",
+      "example_target": "Come si dice…",
+      "why": "'Allora' and 'cioè' are the everyday Italian floor-holders, so the learner avoids silence or Chinese 那个."
+    },
+    {
+      "id": "bu_hao_yisi",
+      "target_forms": [
+        "Scusi",
+        "Mi scusi",
+        "Scusa"
+      ],
+      "example_known": "不好意思，麻烦你……",
+      "example_target": "Scusi, …",
+      "why": "One word, 'Scusi', covers 不好意思, 对不起 and 麻烦你 before a question; use 'Scusa' with friends."
+    },
+    {
+      "id": "lianxi_cuowu",
+      "target_forms": [
+        "No, volevo dire…",
+        "Cioè…",
+        "Scusi, volevo dire…"
+      ],
+      "example_known": "不是，我的意思是……",
+      "example_target": "No, volevo dire…",
+      "why": "'Volevo dire' is a fixed past chunk that needs no conjugation work."
+    },
+    {
+      "id": "yao_want_order",
+      "target_forms": [
+        "Vorrei …",
+        "… per favore",
+        "Per me …"
+      ],
+      "example_known": "我要一个咖啡。",
+      "example_target": "Vorrei un caffè.",
+      "why": "A bare 'Voglio' sounds rude; 'Vorrei' is the neutral order and works as an unanalysed chunk."
+    },
+    {
+      "id": "zai_nali_where",
+      "target_forms": [
+        "Dov'è …?",
+        "Dove sono …?",
+        "Scusi, dov'è …?"
+      ],
+      "example_known": "厕所在哪儿？",
+      "example_target": "Dov'è il bagno?",
+      "why": "The order flips: the question word comes first and the thing comes last."
+    },
+    {
+      "id": "duoshao_qian_cost",
+      "target_forms": [
+        "Quanto costa?",
+        "Quanto costano?",
+        "Quant'è?"
+      ],
+      "example_known": "一共多少钱？",
+      "example_target": "Quant'è?",
+      "why": "'Quant'è?' is the one-chunk 多少钱 for a total, with no item needed."
+    },
+    {
+      "id": "keyi_ma_permission",
+      "target_forms": [
+        "Posso …?",
+        "Può …?",
+        "Va bene?"
+      ],
+      "example_known": "可以用这个吗？",
+      "example_target": "Posso usare questo?",
+      "why": "'Posso' plus an unchanged infinitive and a rising tone does the job of 可以…吗."
+    },
+    {
+      "id": "ma_ne_particle_questions",
+      "target_forms": [
+        "…? (same sentence, rising tone)",
+        "E tu?",
+        "…, no?"
+      ],
+      "example_known": "你是中国人吗？",
+      "example_target": "Sei cinese?",
+      "why": "Italian has no 吗: the statement stays the same and only the tone rises; 'E tu?' replaces 你呢."
+    },
+    {
+      "id": "you_meiyou_have",
+      "target_forms": [
+        "Avete …?",
+        "C'è …?",
+        "Sì, c'è",
+        "Non c'è più",
+        "È finito"
+      ],
+      "example_known": "有没有咖啡？",
+      "example_target": "Avete caffè?",
+      "why": "In shops, ask 'Avete…?' (do you have); 没有了 becomes 'Non c'è più'."
+    },
+    {
+      "id": "zenme_le_whats_up",
+      "target_forms": [
+        "Che c'è?",
+        "Cosa succede?",
+        "Cos'è successo?",
+        "Cosa fai?"
+      ],
+      "example_known": "怎么了？",
+      "example_target": "Che c'è?",
+      "why": "'Che c'è?' is a short fixed chunk for 怎么了 or 什么事."
+    },
+    {
+      "id": "zhege_nage_pointing",
+      "target_forms": [
+        "Questo",
+        "Quello",
+        "Questo qui",
+        "Questo, per favore"
+      ],
+      "example_known": "要这个。",
+      "example_target": "Questo, per favore.",
+      "why": "There is no classifier; 'questo' or 'quello' alone points at the thing."
+    },
+    {
+      "id": "bare_verb_no_tense",
+      "target_forms": [
+        "Vado a …",
+        "Devo …",
+        "Voglio …",
+        "Domani vado …"
+      ],
+      "example_known": "明天去罗马。",
+      "example_target": "Domani vado a Roma.",
+      "why": "The present tense plus a time word does the future, and 'devo/voglio' + infinitive avoids conjugating the main verb."
+    },
+    {
+      "id": "qing_ma_fan_politeness",
+      "target_forms": [
+        "Scusi, …",
+        "… per favore",
+        "Mi scusi",
+        "Senta, scusi"
+      ],
+      "example_known": "劳驾，请问……",
+      "example_target": "Scusi, …",
+      "why": "Open with 'Scusi' and put 'per favore' at the end, instead of 请 at the start."
+    },
+    {
+      "id": "xie_xie_bu_yong_close",
+      "target_forms": [
+        "Grazie",
+        "Va bene",
+        "Ok",
+        "Perfetto",
+        "Niente, grazie"
+      ],
+      "example_known": "好的，谢谢。",
+      "example_target": "Va bene, grazie.",
+      "why": "'Va bene' covers 好的, 行 and 可以 in one chunk."
+    },
+    {
+      "id": "agree_dui_shi",
+      "target_forms": [
+        "Sì",
+        "Sì sì",
+        "Esatto",
+        "Infatti",
+        "Certo"
+      ],
+      "example_known": "对对对，没错。",
+      "example_target": "Sì, sì, esatto.",
+      "why": "Italian also repeats 'sì sì'; 'esatto' and 'infatti' do the 没错 and 就是 job."
+    },
+    {
+      "id": "sentence_final_ba_tag",
+      "target_forms": [
+        "…, vero?",
+        "…, no?",
+        "…, giusto?"
+      ],
+      "example_known": "你是老师吧？",
+      "example_target": "Sei insegnante, vero?",
+      "why": "A tag added at the end replaces 吧 and keeps the Chinese sentence-final habit."
+    },
+    {
+      "id": "exclamatory_reaction",
+      "target_forms": [
+        "Davvero?",
+        "Ma dai!",
+        "Mamma mia!",
+        "Non ci credo!"
+      ],
+      "example_known": "真的假的？",
+      "example_target": "Ma dai!",
+      "why": "'Ma dai!' is exactly 不会吧 or 真的假的, with no grammar involved."
+    },
+    {
+      "id": "evaluative_reaction_hao",
+      "target_forms": [
+        "Che bello!",
+        "Bravo!",
+        "Brava!",
+        "Fantastico!",
+        "Che peccato!",
+        "Mi dispiace"
+      ],
+      "example_known": "太好了！",
+      "example_target": "Che bello!",
+      "why": "'Che + adjective!' is one template, like 好/太 + adjective."
+    },
+    {
+      "id": "add_thought_erqie",
+      "target_forms": [
+        "Anch'io",
+        "E poi",
+        "Inoltre",
+        "Anch'io penso di sì"
+      ],
+      "example_known": "我也是。",
+      "example_target": "Anch'io.",
+      "why": "'Anch'io' is a two-syllable 我也是 and needs no verb."
+    },
+    {
+      "id": "opinion_wo_juede",
+      "target_forms": [
+        "Secondo me",
+        "Per me",
+        "Penso di sì"
+      ],
+      "example_known": "我觉得很好。",
+      "example_target": "Secondo me è bello.",
+      "why": "'Secondo me' frames an opinion without the subjunctive that 'penso che' triggers."
+    },
+    {
+      "id": "particle_softeners_a_ne",
+      "target_forms": [
+        "dai",
+        "eh",
+        "beh",
+        "no?"
+      ],
+      "example_known": "走啦！",
+      "example_target": "Andiamo, dai!",
+      "why": "Italian also has sentence-end softeners like 'dai' and 'eh' that add warmth the way 啦 and 嘛 do."
+    },
+    {
+      "id": "invite_reply_ni_ne",
+      "target_forms": [
+        "E tu?",
+        "E Lei?",
+        "Tu che ne pensi?",
+        "Che ne dici?"
+      ],
+      "example_known": "你觉得呢？",
+      "example_target": "Tu che ne pensi?",
+      "why": "'E tu?' is a direct 你呢; 'Che ne pensi?' is a fixed chunk."
+    },
+    {
+      "id": "filler_nage_jiushi",
+      "target_forms": [
+        "Allora",
+        "Cioè",
+        "Ehm",
+        "E poi",
+        "Insomma"
+      ],
+      "example_known": "然后……",
+      "example_target": "E poi…",
+      "why": "'E poi' matches narrative 然后, and 'cioè' matches 就是."
+    },
+    {
+      "id": "backchannel_en_ou",
+      "target_forms": [
+        "Sì",
+        "Ah",
+        "Ah, ok",
+        "Ah, capisco",
+        "Ah, ecco"
+      ],
+      "example_known": "哦，这样啊。",
+      "example_target": "Ah, capisco.",
+      "why": "'Ah' with 'capisco' or 'ecco' does 哦 and 这样啊."
+    },
+    {
+      "id": "polite_disagree_keshi",
+      "target_forms": [
+        "Però",
+        "Sì, ma…",
+        "Dipende",
+        "Non so, però…"
+      ],
+      "example_known": "也不一定。",
+      "example_target": "Dipende.",
+      "why": "'Dipende' is a one-word hedge for 也不一定; 'Sì, ma…' softens like 不过."
+    },
+    {
+      "id": "concede_ye_shi",
+      "target_forms": [
+        "Hai ragione",
+        "È vero",
+        "In effetti",
+        "Anche questo è vero"
+      ],
+      "example_known": "说得也是。",
+      "example_target": "Hai ragione.",
+      "why": "'Hai ragione' (you have reason) is a fixed chunk for 有道理 and 说得也是."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "gender_agreement",
+      "label": "Gender and number agreement",
+      "weight": 4,
+      "cue": "\\b(il|lo|la|i|gli|le|un|una|uno)\\b",
+      "example": "la casa bianca",
+      "why": "Chinese has no gender, so articles and adjective endings that shift seem arbitrary and get dropped."
+    },
+    {
+      "id": "verb_person_endings",
+      "label": "Person endings and dropped subject",
+      "weight": 5,
+      "cue": "\\w+(iamo|ete|ate|ono|ano)\\b",
+      "example": "Parliamo italiano.",
+      "why": "The subject lives only in the verb ending, but Chinese marks the person with a pronoun and never changes the verb."
+    },
+    {
+      "id": "clitic_pronouns",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "\\b(lo|la|li|le|gli|ne|mi|ti|ci|vi)\\s+\\w+",
+      "example": "Lo prendo.",
+      "why": "Small pronouns placed before the verb contradict Chinese verb–object order and are often missed when listening."
+    },
+    {
+      "id": "ci_ne_particles",
+      "label": "ci and ne",
+      "weight": 3,
+      "cue": "\\b(ci|ne|c')",
+      "example": "Ne voglio due.",
+      "why": "These have no Chinese counterpart and are nearly inaudible, so 'ne' is easily lost in quantities."
+    },
+    {
+      "id": "articulated_prepositions",
+      "label": "Fused prepositions",
+      "weight": 3,
+      "cue": "\\b(del|della|dei|nel|nella|al|alla|dal|dalla|sul|sulla)\\b",
+      "example": "nella borsa",
+      "why": "A preposition fused with an article hides the noun's gender and looks like a new word."
+    },
+    {
+      "id": "lei_formal",
+      "label": "Formal Lei",
+      "weight": 3,
+      "cue": "\\blei\\b|\\bpuò\\b",
+      "example": "Lei è italiano?",
+      "why": "The polite 'you' uses the 'she' form, so learners map it to 她 instead of 您."
+    },
+    {
+      "id": "piacere_inversion",
+      "label": "mi piace construction",
+      "weight": 4,
+      "cue": "\\b(mi|ti|gli|le|ci)\\s+piac",
+      "example": "Mi piace il caffè.",
+      "why": "The liked thing is the grammatical subject, the reverse of 我喜欢咖啡."
+    },
+    {
+      "id": "adjective_after_noun",
+      "label": "Adjective after noun",
+      "weight": 2,
+      "cue": "\\b(un|una|il|la)\\s+\\w+\\s+\\w+(o|a|i|e)\\b",
+      "example": "un vino rosso",
+      "why": "In Chinese the modifier comes before the noun with 的, so the Italian order feels reversed."
+    },
+    {
+      "id": "double_negation",
+      "label": "non … niente / mai",
+      "weight": 3,
+      "cue": "\\bnon\\b.*\\b(niente|nulla|mai|nessuno)\\b",
+      "example": "Non ho mangiato niente.",
+      "why": "Two negative words still mean a single negative, and Chinese speakers may read them as cancelling out."
+    },
+    {
+      "id": "reflexive_verbs",
+      "label": "Reflexive verbs",
+      "weight": 3,
+      "cue": "\\b(mi|ti|si|ci|vi)\\s+(chiam|alz|sent|trov)",
+      "example": "Mi chiamo Li.",
+      "why": "The extra 'mi/si' has no meaning a Chinese speaker can map, so it gets dropped."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "rolled_r",
+      "label": "Trilled r",
+      "weight": 4,
+      "cue": "rr|r[aeiou]",
+      "example": "Roma, birra",
+      "why": "Mandarin r is a retroflex approximant, and the alveolar trill has to be built from scratch."
+    },
+    {
+      "id": "l_r_contrast",
+      "label": "l versus r",
+      "weight": 4,
+      "cue": "[aeiou][lr][aeiou]",
+      "example": "caro / calo",
+      "why": "Southern speakers in particular merge them, and an intervocalic r tends to come out as l."
+    },
+    {
+      "id": "geminates",
+      "label": "Double consonants",
+      "weight": 4,
+      "cue": "([bcdfglmnprstvz])\\1",
+      "example": "pala / palla",
+      "why": "Length is not contrastive in Chinese, so 'nonno' and 'nono' sound the same."
+    },
+    {
+      "id": "voiced_stops",
+      "label": "Voiced b, d, g versus unaspirated p, t, k",
+      "weight": 3,
+      "cue": "\\b[bdg][aeiou]|[aeiou][bdg][aeiou]",
+      "example": "bacio / pace",
+      "why": "Chinese contrasts aspiration, not voicing, so b/p and d/t blur and an Italian p heard without aspiration sounds like b."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Word-final consonants",
+      "weight": 3,
+      "cue": "[bcdfglprstv]\\b",
+      "example": "per, il, con lui",
+      "why": "Mandarin syllables end only in n or ng, so speakers add a vowel or drop the final l or r."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "s + consonant clusters",
+      "weight": 4,
+      "cue": "\\bs[bcdfglmnprtv]|str|spr",
+      "example": "strada, sbagliato",
+      "why": "Chinese has no clusters, so speakers insert vowels ('sitrada') and break the rhythm."
+    },
+    {
+      "id": "gli_palatal_l",
+      "label": "gli sound",
+      "weight": 3,
+      "cue": "gli",
+      "example": "figlio",
+      "why": "The palatal lateral does not exist in Chinese and comes out as 'li' plus y."
+    },
+    {
+      "id": "gn_palatal_n",
+      "label": "gn sound",
+      "weight": 2,
+      "cue": "gn",
+      "example": "bagno",
+      "why": "It needs to be heard as one palatal n, not n + i, which would add a syllable."
+    },
+    {
+      "id": "c_g_spelling",
+      "label": "c/g/ch/gh spelling",
+      "weight": 3,
+      "cue": "ch[ei]|gh[ei]|c[ei]|g[ei]",
+      "example": "chiesa / cena",
+      "why": "Pinyin habits mislead: 'ch' is k and 'ci' is tʃ, the opposite of pinyin values."
+    },
+    {
+      "id": "z_affricate",
+      "label": "z as ts/dz",
+      "weight": 2,
+      "cue": "z",
+      "example": "pizza, zero",
+      "why": "Pinyin z is unaspirated ts, close but not equal, and the voiced dz is new."
+    },
+    {
+      "id": "stress_not_tone",
+      "label": "Word stress instead of tones",
+      "weight": 3,
+      "cue": "[àèéìòù]|\\w{3,}",
+      "example": "città, telefono",
+      "why": "Speakers put a tone on every syllable or level everything out, and lose the single stressed syllable that carries meaning."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 1,
+      "cue": "\\bnon\\b",
+      "note": "'non' goes straight before the verb, just like 不 or 没, so this is easy."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "\\?",
+      "note": "No particle and no word-order change; only the rising tone marks the question, which feels incomplete without 吗."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(^|\\s)(è|sono|sei|siamo|siete|sto|sta)(\\s|$)",
+      "note": "Italian needs 'essere' before adjectives where Chinese uses 很 with no copula, so speakers drop it ('io stanco'); essere versus stare adds a second choice."
+    },
+    "past": {
+      "weight": 5,
+      "cue": "\\w+(ato|ata|ati|ate|ito|ita|uto|uta)\\b",
+      "note": "The passato prossimo needs an auxiliary choice (avere/essere), a conjugated auxiliary and participle agreement, far more than 了."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "c'è|\\bci sono\\b",
+      "note": "有 splits into 'avere' (possession) and 'c'è/ci sono' (existence), and singular versus plural must agree."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "dov'è|\\bdove\\b|\\bnel|\\bnella\\b|\\bal\\b|\\balla\\b|\\bqui\\b|\\blì\\b",
+      "note": "Location is 'è' + a preposition, and 'dove' moves to the front instead of 在哪儿 at the end; the fused prepositions add load."
+    }
+  },
+  "version": "5934b9b0169a",
+  "generated": {
+    "stage_key": "83f4b451a492dc2020ace1487b26b0aecf9f265cf3c439855a12965a5a75c92b",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

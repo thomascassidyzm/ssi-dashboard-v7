@@ -1,0 +1,580 @@
+{
+  "course_code": "eng_for_ita",
+  "target_lang": "eng",
+  "known_lang": "ita",
+  "known_profile_version": "b8e2f9678395",
+  "pragmatic_map": [
+    {
+      "id": "non_lo_so",
+      "target_forms": [
+        "I don't know",
+        "No idea",
+        "I'm not sure"
+      ],
+      "example_known": "Boh, non lo so.",
+      "example_target": "I don't know.",
+      "why": "English has no shrug-word like 'boh', so one fixed chunk 'I don't know' (or 'no idea') does the whole job."
+    },
+    {
+      "id": "non_ho_capito",
+      "target_forms": [
+        "Sorry?",
+        "I don't understand",
+        "I didn't catch that"
+      ],
+      "example_known": "Scusi, non ho capito.",
+      "example_target": "Sorry, I don't understand.",
+      "why": "English usually uses the present 'I don't understand', and a rising 'Sorry?' replaces 'come?' and 'eh?'."
+    },
+    {
+      "id": "puoi_ripetere",
+      "target_forms": [
+        "Can you say that again?",
+        "Sorry, again?",
+        "Can you repeat that, please?"
+      ],
+      "example_known": "Puoi ripetere?",
+      "example_target": "Can you say that again?",
+      "why": "'Can you...?' maps directly onto 'puoi...?', and 'say that again' is more natural than a bare 'repeat'."
+    },
+    {
+      "id": "piu_piano",
+      "target_forms": [
+        "Slowly, please",
+        "Can you speak more slowly?",
+        "Slower, please"
+      ],
+      "example_known": "Più piano, per favore.",
+      "example_target": "Slowly, please.",
+      "why": "Two words do the job; 'piano' must become 'slowly', not 'plain' or 'piano'."
+    },
+    {
+      "id": "sto_imparando",
+      "target_forms": [
+        "I'm learning English",
+        "I speak a little English",
+        "My English isn't very good"
+      ],
+      "example_known": "Sto imparando, parlo solo un po'.",
+      "example_target": "I'm learning, I speak a little English.",
+      "why": "'Sto imparando' maps neatly onto 'I'm learning', so the same chunk works."
+    },
+    {
+      "id": "come_si_dice",
+      "target_forms": [
+        "How do you say...?",
+        "What does ... mean?",
+        "What's this?",
+        "Is that right?"
+      ],
+      "example_known": "Come si dice 'forchetta'?",
+      "example_target": "How do you say 'forchetta'?",
+      "why": "English uses an impersonal 'you' plus 'do' where Italian uses 'si', so learn it as one frame."
+    },
+    {
+      "id": "capito_check",
+      "target_forms": [
+        "OK?",
+        "Do you understand?",
+        "Does that make sense?",
+        "You know?"
+      ],
+      "example_known": "Capito? Ok?",
+      "example_target": "OK? Does that make sense?",
+      "why": "'OK?' is shared and needs no effort; 'Does that make sense?' is the native-sounding check."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "well",
+        "so",
+        "um",
+        "I mean",
+        "like",
+        "you know"
+      ],
+      "example_known": "Allora... cioè, praticamente è chiuso.",
+      "example_target": "Well... I mean, basically it's closed.",
+      "why": "Each Italian filler has a direct English slot: allora→so/well, cioè→I mean, tipo→like."
+    },
+    {
+      "id": "aspetta",
+      "target_forms": [
+        "Wait",
+        "Just a moment",
+        "One second",
+        "Hang on"
+      ],
+      "example_known": "Aspetta, un attimo.",
+      "example_target": "Wait, just a moment.",
+      "why": "These are short fixed chunks, and there is no tu/Lei choice to make."
+    },
+    {
+      "id": "scusa_scusi",
+      "target_forms": [
+        "Excuse me",
+        "Sorry",
+        "Excuse me, can I...?"
+      ],
+      "example_known": "Scusi, permesso!",
+      "example_target": "Excuse me!",
+      "why": "English splits by job instead of formality: 'excuse me' gets attention or a way through, 'sorry' apologises."
+    },
+    {
+      "id": "vorrei",
+      "target_forms": [
+        "I'd like...",
+        "Can I have...?",
+        "... please"
+      ],
+      "example_known": "Vorrei un caffè, per favore.",
+      "example_target": "I'd like a coffee, please.",
+      "why": "'I'd like' is the frozen equivalent of 'vorrei', and 'Can I have' replaces 'mi dà'."
+    },
+    {
+      "id": "dove",
+      "target_forms": [
+        "Where's...?",
+        "Where are...?",
+        "Is there a ... near here?"
+      ],
+      "example_known": "Scusi, c'è una farmacia qui vicino?",
+      "example_target": "Excuse me, is there a pharmacy near here?",
+      "why": "'C'è' maps onto 'there is', but questions flip it to 'is there'."
+    },
+    {
+      "id": "quanto_costa",
+      "target_forms": [
+        "How much is it?",
+        "How much are they?",
+        "How much is that?"
+      ],
+      "example_known": "Quant'è?",
+      "example_target": "How much is it?",
+      "why": "One chunk 'How much is...' covers costa, quant'è and quanto le devo."
+    },
+    {
+      "id": "posso",
+      "target_forms": [
+        "Can I...?",
+        "Is it OK if I...?",
+        "Can we...?"
+      ],
+      "example_known": "Posso sedermi qui?",
+      "example_target": "Can I sit here?",
+      "why": "'Can I' is a direct copy of 'posso', and the next verb needs no 'to' and no reflexive."
+    },
+    {
+      "id": "per_favore",
+      "target_forms": [
+        "please",
+        "thank you",
+        "thanks a lot",
+        "you're welcome",
+        "no problem"
+      ],
+      "example_known": "Grazie mille! — Prego.",
+      "example_target": "Thanks a lot! — You're welcome.",
+      "why": "'Prego' splits by job: replying to thanks is 'you're welcome', and offering is 'go ahead'."
+    },
+    {
+      "id": "che_succede",
+      "target_forms": [
+        "What's happening?",
+        "What's wrong?",
+        "What happened?",
+        "What are you doing?"
+      ],
+      "example_known": "Che c'è? Che è successo?",
+      "example_target": "What's wrong? What happened?",
+      "why": "'Che c'è' asks about trouble, so it becomes 'What's wrong?', not 'What is there'."
+    },
+    {
+      "id": "bisogno",
+      "target_forms": [
+        "I need...",
+        "I need to...",
+        "I have to..."
+      ],
+      "example_known": "Mi serve un taxi, devo partire.",
+      "example_target": "I need a taxi, I have to leave.",
+      "why": "'I need' covers both 'ho bisogno di' and 'mi serve', with the learner as subject."
+    },
+    {
+      "id": "avere_stati",
+      "target_forms": [
+        "I'm hungry",
+        "I'm thirsty",
+        "I'm cold",
+        "I'm hot",
+        "I'm tired",
+        "I'm in a hurry"
+      ],
+      "example_known": "Ho fame e ho sonno.",
+      "example_target": "I'm hungry and I'm tired.",
+      "why": "English uses 'be' plus an adjective, so 'ho' becomes 'I'm', never 'I have'."
+    },
+    {
+      "id": "mi_piace",
+      "target_forms": [
+        "I like...",
+        "I don't like...",
+        "I prefer...",
+        "I feel like..."
+      ],
+      "example_known": "Mi piacciono i gatti, ma non mi va di uscire.",
+      "example_target": "I like cats, but I don't feel like going out.",
+      "why": "The subject flips: 'I' does the liking, and the verb never agrees with the thing liked."
+    },
+    {
+      "id": "intonation_question",
+      "target_forms": [
+        "Do you have...?",
+        "Is there...?",
+        "Is it open?",
+        "Is it far?"
+      ],
+      "example_known": "Hai una penna?",
+      "example_target": "Do you have a pen?",
+      "why": "Rising tone alone is not enough; questions need 'do' or a verb-first order."
+    },
+    {
+      "id": "double_negation",
+      "target_forms": [
+        "I don't have anything",
+        "There's nobody",
+        "I never go",
+        "not ... anymore"
+      ],
+      "example_known": "Non ho niente.",
+      "example_target": "I don't have anything.",
+      "why": "English allows only one negative, so use 'not + any-' or the negative word alone."
+    },
+    {
+      "id": "agree",
+      "target_forms": [
+        "yes",
+        "of course",
+        "exactly",
+        "right",
+        "OK",
+        "sure"
+      ],
+      "example_known": "Esatto, infatti!",
+      "example_target": "Exactly, right!",
+      "why": "These are one-word equivalents, and 'exactly' is a cognate of 'esatto'."
+    },
+    {
+      "id": "react",
+      "target_forms": [
+        "Really?",
+        "Come on!",
+        "Wow!",
+        "How nice!",
+        "Oh no!",
+        "What a shame!"
+      ],
+      "example_known": "Ma dai, davvero? Che peccato!",
+      "example_target": "Come on, really? What a shame!",
+      "why": "Each reaction is a fixed chunk; 'che + adjective' becomes 'how + adjective'."
+    },
+    {
+      "id": "tags",
+      "target_forms": [
+        "right?",
+        "isn't it?",
+        "yeah?"
+      ],
+      "example_known": "È buono, no?",
+      "example_target": "It's good, right?",
+      "why": "'Right?' works after any sentence, so the learner can skip the complex verb tags."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "yeah",
+        "mhm",
+        "oh",
+        "really?",
+        "I see"
+      ],
+      "example_known": "Ah sì? Sì sì.",
+      "example_target": "Oh really? Yeah, yeah.",
+      "why": "These are short sounds and words with direct equivalents."
+    },
+    {
+      "id": "opinion",
+      "target_forms": [
+        "I think",
+        "in my opinion",
+        "I guess",
+        "maybe"
+      ],
+      "example_known": "Secondo me è troppo caro.",
+      "example_target": "I think it's too expensive.",
+      "why": "'I think' plus a plain sentence does the job, with no subjunctive needed."
+    },
+    {
+      "id": "add_contrast",
+      "target_forms": [
+        "but",
+        "anyway",
+        "also",
+        "actually",
+        "so",
+        "instead",
+        "maybe"
+      ],
+      "example_known": "Però è lontano, anzi lontanissimo.",
+      "example_target": "But it's far, actually really far.",
+      "why": "Each linker gets one fixed partner: anzi→actually, magari→maybe, comunque→anyway."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "me too",
+        "me neither",
+        "I do",
+        "I don't"
+      ],
+      "example_known": "Anch'io! — Io no.",
+      "example_target": "Me too! — I don't.",
+      "why": "'Me too' and 'me neither' are fixed chunks; 'io sì/no' becomes 'I do/I don't'."
+    },
+    {
+      "id": "invite",
+      "target_forms": [
+        "And you?",
+        "What do you think?",
+        "How about you?"
+      ],
+      "example_known": "E tu? Che ne pensi?",
+      "example_target": "And you? What do you think?",
+      "why": "'And you?' copies 'e tu?' and also covers 'e Lei?' and 'e voi?'."
+    },
+    {
+      "id": "soft_disagree",
+      "target_forms": [
+        "Yes, but...",
+        "It depends",
+        "Not really",
+        "Kind of",
+        "I don't know..."
+      ],
+      "example_known": "Sì, però... dipende.",
+      "example_target": "Yes, but... it depends.",
+      "why": "'Yes, but' and 'it depends' map directly, and 'not really' replaces 'non proprio'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "do_support",
+      "label": "Auxiliary do/does/did",
+      "weight": 5,
+      "cue": "\\b(do|does|did)\\b",
+      "example": "Do you like it?",
+      "why": "Italian has no dummy auxiliary, so 'do' seems meaningless and gets dropped."
+    },
+    {
+      "id": "present_perfect",
+      "label": "Present perfect vs past simple",
+      "weight": 4,
+      "cue": "\\b(have|has|i've|you've|we've)\\s+\\w+(ed|en)\\b",
+      "example": "I've seen it; I saw it yesterday.",
+      "why": "The passato prossimo maps onto both forms, but English splits them by time reference."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 3,
+      "cue": "\\b(actually|eventually|library|sensible|argument|pretend|attend|camera)\\b",
+      "example": "Actually, I live here.",
+      "why": "Italian 'attualmente' and 'eventualmente' mislead the learner (actually ≠ currently)."
+    },
+    {
+      "id": "contractions",
+      "label": "Ambiguous contractions",
+      "weight": 4,
+      "cue": "'(d|s|ll|re|ve)\\b",
+      "example": "I'd like it; he's gone.",
+      "why": "'d' can mean would or had, and 's' can mean is, has or possessive; Italian has nothing similar."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "Phrasal verbs",
+      "weight": 4,
+      "cue": "\\b(get|go|put|take|look|come|give)\\s+(up|out|off|on|in|back|down)\\b",
+      "example": "Can you pick me up?",
+      "why": "The meaning lives in the particle, and the learner can't build it from the parts."
+    },
+    {
+      "id": "third_person_s",
+      "label": "Third-person -s",
+      "weight": 2,
+      "cue": "\\b(he|she|it)\\s+\\w+s\\b",
+      "example": "She works here.",
+      "why": "There is only one inflected form, so it is easy to drop and easy to miss when heard."
+    },
+    {
+      "id": "obligatory_subject",
+      "label": "Obligatory subject pronoun",
+      "weight": 3,
+      "cue": "\\b(it|there)\\s+(is|was|'s)\\b",
+      "example": "It's raining; it's late.",
+      "why": "Italian is pro-drop, so empty 'it' and 'there' get omitted."
+    },
+    {
+      "id": "progressive_future",
+      "label": "Present continuous as future",
+      "weight": 3,
+      "cue": "\\b(am|is|are)\\s+\\w+ing\\s+(tomorrow|tonight|next)\\b",
+      "example": "I'm leaving tomorrow.",
+      "why": "Italian uses the simple present for plans, so the learner reads this as happening now."
+    },
+    {
+      "id": "how_long_since",
+      "label": "for/since with perfect",
+      "weight": 3,
+      "cue": "\\b(for|since)\\b",
+      "example": "I've lived here for two years.",
+      "why": "Italian says 'abito qui da due anni' in the present, so learners produce 'I live here since'."
+    },
+    {
+      "id": "weak_forms_listening",
+      "label": "Reduced function words",
+      "weight": 4,
+      "cue": "\\b(to|of|for|and|can|at)\\b",
+      "example": "Cup of tea → 'cuppa tea'",
+      "why": "Unstressed schwa forms vanish in speech, so words that are known in writing go unrecognised."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "th_sounds",
+      "label": "th /θ ð/",
+      "weight": 4,
+      "cue": "th",
+      "example": "I think this is three.",
+      "why": "Italian has no dental fricative, so it gets replaced by t/d or s/z."
+    },
+    {
+      "id": "h_initial",
+      "label": "Initial h",
+      "weight": 3,
+      "cue": "\\bh[aeiouy]",
+      "example": "I'm hungry and hot.",
+      "why": "Italian h is silent, so the learner drops it and adds it where it doesn't belong."
+    },
+    {
+      "id": "short_long_i",
+      "label": "ship vs sheep",
+      "weight": 3,
+      "cue": "\\b\\w*(i[^aeiou\\s]|ee|ea)\\w*\\b",
+      "example": "This seat, please.",
+      "why": "Italian has one /i/, so the /ɪ/–/iː/ contrast collapses."
+    },
+    {
+      "id": "ae_vs_uh",
+      "label": "/æ/ and /ʌ/",
+      "weight": 3,
+      "cue": "\\b\\w*(a|u)[^aeiou\\s]\\b",
+      "example": "cat, cut, cup",
+      "why": "Both vowels fold into Italian /a/, which blurs words."
+    },
+    {
+      "id": "schwa_weak",
+      "label": "Schwa and unstressed vowels",
+      "weight": 4,
+      "cue": "\\b(the|a|to|of|about|banana)\\b",
+      "example": "a cup of coffee",
+      "why": "Italian gives every vowel full value, which sounds syllable-timed and foreign."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Word-final consonants",
+      "weight": 4,
+      "cue": "[bcdfgkptv]\\b",
+      "example": "big bag, good job",
+      "why": "Italian words end in vowels, so learners add an epenthetic '-a' ('big-a')."
+    },
+    {
+      "id": "final_clusters",
+      "label": "Final clusters",
+      "weight": 4,
+      "cue": "(sts|ths|nds|xts|lds|cts)\\b",
+      "example": "texts, months, hands",
+      "why": "Three- and four-consonant codas are impossible in Italian."
+    },
+    {
+      "id": "ed_endings",
+      "label": "-ed endings",
+      "weight": 3,
+      "cue": "\\w+ed\\b",
+      "example": "walked, wanted, played",
+      "why": "Spelling suggests a syllable /ed/, but it is usually just /t/ or /d/."
+    },
+    {
+      "id": "spelling_sound",
+      "label": "Spelling-to-sound mismatch",
+      "weight": 4,
+      "cue": "(ough|igh|eau|kn|wr|mb\\b)",
+      "example": "I know, right? Through.",
+      "why": "Italian spelling is phonemic, so learners read English letters as written."
+    },
+    {
+      "id": "word_stress",
+      "label": "Word and sentence stress",
+      "weight": 3,
+      "cue": "\\b\\w{3,}(tion|ity|ical|ography)\\b",
+      "example": "photography, comfortable",
+      "why": "Stress shifts and reduced syllables don't follow Italian patterns."
+    },
+    {
+      "id": "english_r",
+      "label": "Approximant r",
+      "weight": 2,
+      "cue": "r",
+      "example": "red car, really",
+      "why": "Italian trills r, and non-rhotic positions in British English confuse."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\b(don't|doesn't|didn't|not|never)\\b",
+      "note": "Negation needs 'do'-support, and there is single negation instead of 'non...niente'."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|have)\\b",
+      "note": "Questions need an auxiliary or inversion where Italian uses rising intonation only."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|was|were|'m|'s|'re)\\b",
+      "note": "'Be' maps onto essere, but hunger, age and cold use 'be' where Italian uses 'avere'."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b\\w+ed\\b|\\b(went|saw|had|did|was|were)\\b",
+      "note": "Irregular forms plus the past simple vs present perfect split, both blurred by passato prossimo."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bthere\\s+(is|are|'s|was|were)\\b|\\bis\\s+there\\b",
+      "note": "'There is/are' mirrors c'è/ci sono, but needs inversion in questions."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(in|on|at|near|here|there)\\b",
+      "note": "The in/on/at split doesn't match Italian 'a/in/su'."
+    }
+  },
+  "version": "0a22a01c9d70",
+  "generated": {
+    "stage_key": "22591dc266facf63c00a44f76fcefbb4611032775dda354e9fccc28a19b7e93e",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

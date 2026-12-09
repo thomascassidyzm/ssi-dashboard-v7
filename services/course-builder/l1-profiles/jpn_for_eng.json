@@ -1,0 +1,520 @@
+{
+  "course_code": "jpn_for_eng",
+  "target_lang": "jpn",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "わかりません",
+        "知りません",
+        "ちょっとわかりません"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "ちょっとわかりません。",
+      "why": "わかりません is the safe all-purpose 'no idea'; 知りません can sound curt, and ちょっと softens it."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "すみません、わかりません",
+        "え？",
+        "はい？"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "すみません、わかりません。",
+      "why": "One fixed polite chunk covers 'pardon/what/I didn't catch that'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "もう一度お願いします",
+        "もう一回お願いします"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "もう一度お願いします。",
+      "why": "Japanese says 'one more time, please' with no verb needed."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "ゆっくりお願いします",
+        "もう少しゆっくりお願いします"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "もう少しゆっくりお願いします。",
+      "why": "Adverb + お願いします reuses the same request frame."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "日本語はまだ勉強中です",
+        "日本語は少しだけです",
+        "まだ下手です"
+      ],
+      "example_known": "I'm still learning Japanese.",
+      "example_target": "日本語はまだ勉強中です。",
+      "why": "勉強中です is a noun-plus-です chunk, so there is no verb conjugation to manage."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "〜は日本語で何ですか",
+        "日本語で何と言いますか",
+        "これは何ですか"
+      ],
+      "example_known": "How do you say 'umbrella' in Japanese?",
+      "example_target": "「umbrella」は日本語で何ですか。",
+      "why": "X は日本語で何ですか slots the English word straight in."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "わかりますか",
+        "ね",
+        "大丈夫ですか"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "わかりますか。",
+      "why": "わかりますか checks understanding, and a sentence-final ね seeks agreement."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "えーと",
+        "あのう",
+        "まあ",
+        "なんか"
+      ],
+      "example_known": "Um, well…",
+      "example_target": "えーと、あのう…",
+      "why": "Japanese fillers hold the turn. 'Um' and 'uh' sound foreign here."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "〜はどういう意味ですか",
+        "どういう意味ですか"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "どういう意味ですか。",
+      "why": "This is a single fixed question chunk."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "〜をお願いします",
+        "〜をください",
+        "〜がほしいです"
+      ],
+      "example_known": "I'd like a coffee.",
+      "example_target": "コーヒーをお願いします。",
+      "why": "Noun + をお願いします is the polite way to ask, while ほしい sounds childish when used as a request."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "〜はどこですか",
+        "この辺に〜はありますか"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "駅はどこですか。",
+      "why": "X はどこですか needs no verb."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "いくらですか",
+        "これはいくらですか"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "これはいくらですか。",
+      "why": "This is a single invariant chunk."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "〜てもいいですか",
+        "いいですか"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "ここに座ってもいいですか。",
+      "why": "The て-form + もいいですか frame covers 'can I / may I / do you mind'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "どうしたんですか",
+        "何がありましたか",
+        "どうしたの"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "どうしたんですか。",
+      "why": "どうしたんですか is the natural 'what's up/what happened' chunk."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "お願いします",
+        "ありがとうございます",
+        "どうも",
+        "いいえ",
+        "大丈夫です"
+      ],
+      "example_known": "Thanks! / No worries.",
+      "example_target": "ありがとうございます。／いいえ。",
+      "why": "お願いします covers 'please', and いいえ or 大丈夫です answers thanks."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "〜が必要です",
+        "〜なければなりません",
+        "〜ないと"
+      ],
+      "example_known": "I need a ticket.",
+      "example_target": "切符が必要です。",
+      "why": "Noun + が必要です avoids the heavy 'must' conjugation, which can come later."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "何時ですか",
+        "いつですか",
+        "どのくらいかかりますか"
+      ],
+      "example_known": "How long does it take?",
+      "example_target": "どのくらいかかりますか。",
+      "why": "These are three fixed question words with ですか/ますか."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "はい",
+        "そうですね",
+        "そうです",
+        "いいですね"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "そうですね。",
+      "why": "そうですね is the all-purpose 'yeah, right'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "はい",
+        "ええ",
+        "うん",
+        "へえ",
+        "そうですか",
+        "なるほど"
+      ],
+      "example_known": "Oh really? / I see.",
+      "example_target": "へえ、そうですか。",
+      "why": "Japanese expects frequent aizuchi, and silence can read as not listening."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "すごい",
+        "えっ",
+        "本当ですか",
+        "いいですね",
+        "残念"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "すごい！いいですね。",
+      "why": "These are short adjective exclamations."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "〜ね",
+        "〜ですね",
+        "〜でしょう"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "暑いですね。",
+      "why": "One particle ね replaces every English tag."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "〜と思います",
+        "〜かな"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "いいと思います。",
+      "why": "Plain clause + と思います covers think, reckon and guess."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "私も",
+        "私もです",
+        "私もそう思います"
+      ],
+      "example_known": "Me too.",
+      "example_target": "私もです。",
+      "why": "も covers both 'me too' and 'me neither'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "ちょっと",
+        "少し",
+        "たぶん",
+        "〜かもしれません"
+      ],
+      "example_known": "It's a bit difficult.",
+      "example_target": "ちょっと難しいです。",
+      "why": "ちょっと is the universal hedge."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "〜さんは？",
+        "どう思いますか"
+      ],
+      "example_known": "What about you?",
+      "example_target": "田中さんは？",
+      "why": "Japanese uses the person's name + は？ rather than あなた."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "そうですね…",
+        "うーん、ちょっと…",
+        "そうかもしれませんが…"
+      ],
+      "example_known": "Hmm, not really…",
+      "example_target": "うーん、ちょっと…",
+      "why": "Trailing off with ちょっと says no without saying it."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "じゃあ",
+        "ところで",
+        "実は",
+        "それで",
+        "あ"
+      ],
+      "example_known": "By the way… / Actually…",
+      "example_target": "ところで…／実は…",
+      "why": "These map one to one onto the English markers."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "wa_vs_ga",
+      "label": "は vs が",
+      "weight": 4,
+      "cue": "は|が",
+      "example": "私が行きます",
+      "why": "English has no topic/subject split, so learners misuse は and が."
+    },
+    {
+      "id": "verb_final",
+      "label": "Verb-final SOV order",
+      "weight": 4,
+      "cue": "(を|に|で).*(ます|ません)",
+      "example": "パンを食べます",
+      "why": "The meaning arrives at the end, but English speakers want the verb early."
+    },
+    {
+      "id": "dropped_subjects",
+      "label": "Zero pronouns",
+      "weight": 3,
+      "cue": "^(行きます|食べます|わかります)",
+      "example": "行きます",
+      "why": "Subjects are usually omitted, so learners overuse 私/あなた."
+    },
+    {
+      "id": "yes_to_negative",
+      "label": "はい to negative questions",
+      "weight": 4,
+      "cue": "ませんか|ないですか",
+      "example": "行きませんか？—はい、行きません",
+      "why": "はい confirms the statement itself, not positive polarity."
+    },
+    {
+      "id": "iidesu_refusal",
+      "label": "いいです = no thanks",
+      "weight": 3,
+      "cue": "いいです|大丈夫です",
+      "example": "袋は大丈夫です",
+      "why": "These sound like 'good/fine' but often mean refusal."
+    },
+    {
+      "id": "chotto_refusal",
+      "label": "ちょっと as refusal",
+      "weight": 3,
+      "cue": "ちょっと",
+      "example": "それはちょっと…",
+      "why": "A trailing ちょっと means no, not 'a little'."
+    },
+    {
+      "id": "ni_vs_de",
+      "label": "に vs で location",
+      "weight": 3,
+      "cue": "に|で",
+      "example": "東京に住んでいます／東京で働きます",
+      "why": "English uses 'in/at' for both of these particles."
+    },
+    {
+      "id": "politeness_levels",
+      "label": "Plain vs polite forms",
+      "weight": 3,
+      "cue": "ます|です|だ",
+      "example": "行く／行きます",
+      "why": "English marks politeness lexically, not in the verb."
+    },
+    {
+      "id": "counters",
+      "label": "Counters",
+      "weight": 3,
+      "cue": "つ|本|枚|人|個",
+      "example": "切符を二枚",
+      "why": "English has no counter words, and the number comes after the noun."
+    },
+    {
+      "id": "sumimasen_multi",
+      "label": "すみません multi-use",
+      "weight": 2,
+      "cue": "すみません",
+      "example": "すみません、ありがとう",
+      "why": "The same word means sorry, excuse me and thanks."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "long_vowels",
+      "label": "Vowel length",
+      "weight": 5,
+      "cue": "ー|おう|えい|うう|ああ|いい",
+      "example": "おばさん／おばあさん",
+      "why": "Length changes meaning, and English speakers don't hear or hold it."
+    },
+    {
+      "id": "geminates",
+      "label": "Double consonants っ",
+      "weight": 5,
+      "cue": "っ|ッ",
+      "example": "きって",
+      "why": "English has no held consonant mora, so learners drop it."
+    },
+    {
+      "id": "moraic_n",
+      "label": "Moraic ん",
+      "weight": 3,
+      "cue": "ん|ン",
+      "example": "きんえん",
+      "why": "ん is a full beat and assimilates in place, so it gets merged into the next vowel."
+    },
+    {
+      "id": "r_flap",
+      "label": "Flapped r",
+      "weight": 3,
+      "cue": "[らりるれろ]",
+      "example": "ありがとう",
+      "why": "This is neither English r nor l but a quick tap."
+    },
+    {
+      "id": "devoiced_vowels",
+      "label": "Devoiced i/u",
+      "weight": 2,
+      "cue": "です|ます|した|すき",
+      "example": "です",
+      "why": "Learners over-pronounce the u in desu and masu."
+    },
+    {
+      "id": "mora_timing",
+      "label": "Even mora timing",
+      "weight": 4,
+      "cue": "[ぁ-ん]{5,}",
+      "example": "ありがとうございます",
+      "why": "English stress timing squashes unstressed beats."
+    },
+    {
+      "id": "pitch_accent",
+      "label": "Pitch accent",
+      "weight": 2,
+      "cue": "はし|あめ|かみ",
+      "example": "はし（箸／橋）",
+      "why": "Japanese uses pitch rather than stress, and English speakers stress syllables instead."
+    },
+    {
+      "id": "tsu",
+      "label": "つ sound",
+      "weight": 3,
+      "cue": "つ|ツ",
+      "example": "つくえ",
+      "why": "English has ts only at the ends of words, so つ becomes 'su' or 'tu'."
+    },
+    {
+      "id": "fu",
+      "label": "Bilabial ふ",
+      "weight": 2,
+      "cue": "ふ|フ",
+      "example": "ふじさん",
+      "why": "ふ is blown through both lips, not a labiodental f."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure vowels, no diphthongs",
+      "weight": 3,
+      "cue": "[えお]",
+      "example": "けど",
+      "why": "English glides e to 'ei' and o to 'ou'."
+    },
+    {
+      "id": "ryo_clusters",
+      "label": "りゃ/りょ glides",
+      "weight": 3,
+      "cue": "り[ゃゅょ]",
+      "example": "りょこう",
+      "why": "English has no r+y onset, so learners insert a vowel."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "ません|ない|じゃない|じゃありません",
+      "note": "Negation is a verb suffix (ます→ません), not a separate word placed before the verb."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "か[。？?]?$|ですか|ますか",
+      "note": "Just add か to the end, with no inversion and no do-support."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "です|だ|でした",
+      "note": "です goes at the end and is often dropped in casual speech; adjectives take it optionally."
+    },
+    "past": {
+      "weight": 2,
+      "cue": "ました|でした|かった",
+      "note": "ます→ました is regular, but い-adjectives past (かったです) catches English speakers out."
+    },
+    "existential": {
+      "weight": 4,
+      "cue": "あります|います|ある|いる",
+      "note": "Japanese splits animate いる from inanimate ある, and both also express 'have'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "に(あります|います)|で",
+      "note": "に marks existence location and で marks action location, but English uses 'in/at' for both."
+    }
+  },
+  "version": "c0a6c9bf7293",
+  "generated": {
+    "stage_key": "5c45c824936a5000c340846356d9205890b8254cc3652a45e642e4cad67e3940",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

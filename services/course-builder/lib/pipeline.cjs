@@ -3,7 +3,12 @@
  * translate → decompose → complete
  *
  * Stored in courses.quality_rules.pipeline_stage
- * Decompose is ALWAYS a human gate (human rides along with agent).
+ *
+ * No human gates by default (Popty-only plan d/45f826b6 §4 step 6; chain link 4): the EASE JURY
+ * (lib/ease-jury.cjs, Tom's grammar bar) judges every seed before it is written, and a fault goes back to the
+ * stage that made it (decompose re-runs with the faults; a seed-sentence fault re-runs translate) — never a row
+ * patch. A course can still ask for a human gate by listing stages in quality_rules.human_gates.
+ * Decompose runs through the jury-gated stage runner: node tools/course-pipeline/pipeline.cjs build <course>.
  */
 
 const PIPELINE_STAGES = [
@@ -12,15 +17,19 @@ const PIPELINE_STAGES = [
   'complete'
 ];
 
-const DEFAULT_HUMAN_GATES = ['decompose'];
+const DEFAULT_HUMAN_GATES = [];
+
+function humanGates(qualityRules) {
+  const own = qualityRules && Array.isArray(qualityRules.human_gates) ? qualityRules.human_gates : null;
+  return own || DEFAULT_HUMAN_GATES;
+}
 
 function isHumanGate(qualityRules, stage) {
-  if (stage === 'decompose') return true;
-  return DEFAULT_HUMAN_GATES.includes(stage);
+  return humanGates(qualityRules).includes(stage);
 }
 
 function getGateModes(qualityRules) {
-  return { decompose: 'human' };
+  return { decompose: isHumanGate(qualityRules, 'decompose') ? 'human' : 'jury' };
 }
 
 async function getPipelineStatus(supabase, courseCode) {
@@ -50,7 +59,8 @@ async function getPipelineStatus(supabase, courseCode) {
     is_running: rules.pipeline_running === true,
     started_at: rules.pipeline_started_at || null,
     human_gate: stage ? isHumanGate(rules, stage) : false,
-    gate_mode: stage ? (isHumanGate(rules, stage) ? 'human' : 'agent') : null,
+    gate_mode: stage ? (isHumanGate(rules, stage) ? 'human' : 'jury') : null,
+    human_gates: humanGates(rules),
     seed_count: course.seed_count || 300
   };
 }
@@ -102,12 +112,14 @@ async function advancePipeline(ctx, courseCode, opts = {}) {
 
   const nextStage = PIPELINE_STAGES[nextIdx];
 
-  // Decompose is always a human gate — just set the stage, never auto-trigger
+  // Set the stage, never auto-trigger: decompose is run by the jury-gated stage runner (pipeline.cjs build), which
+  // only ever targets the course it is pointed at — the dashboard never starts a build on a live course by itself.
+  const gate = status.human_gates.includes(nextStage) ? 'human gate' : 'jury gate';
   await setPipelineStage(ctx.supabase, courseCode, nextStage, {
     pipeline_running: false
   });
 
-  console.log(`[PIPELINE] ${courseCode}: advanced to ${nextStage} (human gate)`);
+  console.log(`[PIPELINE] ${courseCode}: advanced to ${nextStage} (${gate})`);
   return nextStage;
 }
 
@@ -140,7 +152,7 @@ async function detectCurrentStage(supabase, courseCode) {
   return 'complete';
 }
 
-// No auto-triggering — decompose is always human-initiated from the dashboard
+// No auto-triggering of decompose — it runs through the jury-gated stage runner (pipeline.cjs build)
 async function triggerStage(ctx, courseCode, stage) {
   const port = ctx.config.PORT || 3471;
   const baseUrl = `http://localhost:${port}`;
@@ -152,8 +164,7 @@ async function triggerStage(ctx, courseCode, stage) {
       await fetch(`${baseUrl}/api/build/translate/${courseCode}`, { method: 'POST' });
       break;
     case 'decompose':
-      // Human-initiated only — do nothing here
-      console.log(`[PIPELINE] ${courseCode}: decompose is human-initiated, not auto-triggering`);
+      console.log(`[PIPELINE] ${courseCode}: decompose runs via node tools/course-pipeline/pipeline.cjs build ${courseCode} (ease jury gate)`);
       break;
     case 'complete':
       break;
@@ -165,6 +176,7 @@ async function triggerStage(ctx, courseCode, stage) {
 module.exports = {
   PIPELINE_STAGES,
   DEFAULT_HUMAN_GATES,
+  humanGates,
   isHumanGate,
   getGateModes,
   getPipelineStatus,

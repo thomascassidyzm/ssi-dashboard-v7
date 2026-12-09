@@ -235,3 +235,12 @@ describe('Kai\'s approval token (Tom 2026-10-30, r-2026-10-30-kai-can-authorise-
     expect(() => validate({ ...base, approval: 'yes' })).toThrow(/approval must look like/)
   })
 })
+
+ it('named swaps reserve their own capped grant, never a generic grant or token', async () => {
+   const clip = row({ id: '11111111-1111-4111-8111-111111111111' })
+   const store = gate.memoryRerecordStore({ clips: [clip], permissions: [permit({ id: 8 }), permit({ roles: ['target1'], why: `Approved target_voice_id=${HUDA_ID}`, max_clips: 1 })] })
+   const want = { courseCode: COURSE, role: 'target1', voiceId: HUDA_ID, text: WORDS, replacing: [clip.id], namedVoiceSwap: true, approval: 'kai:2026-12-09:test' }
+   expect((await gate.assertMayRerecord(want, store)).id).toBe(7)
+   await expect(gate.assertMayRerecord(want, store)).rejects.toMatchObject({ code: 'RERECORD_NOT_PERMITTED' })
+   expect(store.logged.filter(x => x.kind === 'permitted')).toHaveLength(1)
+ })

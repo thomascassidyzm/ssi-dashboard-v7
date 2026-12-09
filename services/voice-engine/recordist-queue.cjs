@@ -741,6 +741,17 @@ function castEntryFor(podCast, speaker, podId) {
 /** The card of re-record wants marked `pin_top` (cs #65·AO): drawn first on the booth home. */
 const PINNED_KIND = 'pinned'
 
+/** A pin's reason, as the booth shows it under the line: the want's own `reason`, trimmed, or null (cs #633·AQ). */
+function pinReasonOf(want) {
+  const r = want && typeof want.reason === 'string' ? want.reason.trim() : ''
+  return r || null
+}
+/** A pin's date: the want's `pinned_at` when it is a real ISO date, else null — never guessed from another key. */
+function pinnedAtOf(want) {
+  const d = want && typeof want.pinned_at === 'string' ? want.pinned_at.trim() : ''
+  return d && /^\d{4}-\d{2}-\d{2}/.test(d) && !Number.isNaN(Date.parse(d)) ? d : null
+}
+
 function requeueGrant(want) {
   if (!want || typeof want !== 'object') return null
   const voiceId = typeof want.requeue_for === 'string' ? want.requeue_for.trim() : ''
@@ -2129,6 +2140,10 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
       role: w.role,
       rerecordWanted: true,
       rerecordReason: w.rerecord_wanted.reason || null,
+      // WHY IT IS PINNED (Aran, 2026-12-07, cs #633·AQ): the pin's own reason and date, drawn under the line on
+      // 'Record these first'. Null when the pin carries none; the booth then says nothing, never a guess.
+      pinReason: pinned ? pinReasonOf(w.rerecord_wanted) : null,
+      pinnedAt: pinned ? pinnedAtOf(w.rerecord_wanted) : null,
       // The same NAMED RE-QUEUE GRANT a pod line takes (requeueGrant), for a clip that is already
       // this reader's take: Kai 16 Nov (cs #207·AI) linked Aran's June angry-eyes takes as stopgaps
       // and wants them read again, so they stay on his list until his new take clears the want.
@@ -2410,7 +2425,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
           const rep = legoSeen.get(key)
           if (requeue && !rep.requeueFor) Object.assign(rep, requeue)
           rep.duplicateOf.push({ legoRowId: lego.id, courseCode: lego.course_code, role })
-          if (held) legoFills.get(rep).fills.push(heldBy); else legoFills.get(rep).empty += 1
+          if (held) legoFills.get(rep).fills.push(heldBy); else { legoFills.get(rep).empty += 1; if (!clip) legoFills.get(rep).silent += 1 }
           duplicatesCollapsed += 1
           continue
         }
@@ -2439,12 +2454,12 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
           ...(requeue || {}),
         }
         legoSeen.set(key, line)
-        legoFills.set(line, held ? { fills: [heldBy], empty: 0 } : { fills: [], empty: 1 })
+        legoFills.set(line, held ? { fills: [heldBy], empty: 0, silent: 0 } : { fills: [], empty: 1, silent: clip ? 0 : 1 })
         if (!byBucket.has(bucket)) byBucket.set(bucket, [])
         byBucket.get(bucket).push(line)
       }
     }
-    for (const [line, { fills, empty }] of legoFills) line.slotFilledBy = empty ? [] : fills
+    for (const [line, { fills, empty, silent }] of legoFills) { line.slotFilledBy = empty ? [] : fills; if (silent) line.slotSilent = true }
     // A granted clip now stands on its seed / LEGO line; the second source's stand-alone
     // 're-record' line for the same clip would be the same work listed twice.
     if (requeuedClips.size) {
@@ -2912,6 +2927,8 @@ function phraseWireLine(line, recordist, primary = null) {
     podTitle: null,
     role: line.role,
     rerecordReason: null,
+    // RECORDED BY WORDS, SILENT IN THE COURSE (cs #661): see unlinkedSlot.
+    unlinked: !!line.recorded && SEED_TARGET_ROLES.includes(line.role) && line.copies.some((c) => !c.holder && !c.standIn),
     seedNumber: line.seedNumber || null,
     seedExisting: null,
     readStyle: 'natural',
@@ -3023,7 +3040,8 @@ function fillOrReplaceStandIn(update, col, copy) {
  * Point every EMPTY slot of this phrase line's copies at a new take. FILL-EMPTY
  * ONLY, by a conditional update (`slot IS NULL`), so a slot that gained a clip
  * since the plan was read — anybody's — is never overwritten. Nothing is deleted.
- * The one exception is a stand-in clone clip (fillOrReplaceStandIn), replaced on that exact clip only.
+ * The exceptions are a stand-in clone clip (fillOrReplaceStandIn) and a clip carrying this reader's
+ * own re-queue grant (cs #703·AQ), each replaced on that exact clip only.
  * The copies come from the server's own plan, never from the client.
  */
 async function linkPhraseTake({ db, recordist, phraseId, role, audioId, logger = console }) {
@@ -3034,11 +3052,21 @@ async function linkPhraseTake({ db, recordist, phraseId, role, audioId, logger =
   const line = mine.find((l) => l.role === role && l.copies.some((c) => c.phraseId === phraseId))
   const copies = line ? line.copies : [{ phraseId }]
   const col = `${role}_audio_id`
+  // A SLOT WHOSE CLIP CARRIES A RE-QUEUE GRANT FOR THIS READER asked for this take (cs #703·AQ, Auke 7 Dec):
+  // replace exactly that clip, as linkSeedTake / the LEGO linker already do (cs #896·AK). Fill-empty only left
+  // the granted clip in the slot whenever the new take filed as its own row (the words had changed since,
+  // e.g. the 1 Dec fry commas), so retireRequeueGrants kept the grant and the line was served again for ever:
+  // 16 of Auke's lines, re-read up to 7 times. Make-before-break holds: the take is filed before this runs.
+  let granted = new Set()
+  try { granted = await clipsGrantedTo(db, copies.map((c) => c.clipId).filter((id) => id && id !== audioId), recordist) } catch (e) { logger.error(`[Recordist] phrase grant read failed (fill-empty only): ${e.message}`) }
   for (const c of copies) {
-    const { data, error } = await fillOrReplaceStandIn(db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId), col, c)
+    if (c.clipId && c.clipId === audioId) continue
+    const asked = !!c.clipId && granted.has(c.clipId)
+    const update = db.from('course_practice_phrases').update({ [col]: audioId }).eq('id', c.phraseId)
+    const { data, error } = await (asked ? update.eq(col, c.clipId) : fillOrReplaceStandIn(update, col, c))
       .select('id, course_code')
     if (error) { logger.error(`[Recordist] phrase link failed for ${c.phraseId}: ${error.message}`); continue }
-    for (const row of data || []) out.linked.push({ phraseId: row.id, courseCode: row.course_code, ...(c.standIn ? { replaced: c.standIn } : {}) })
+    for (const row of data || []) out.linked.push({ phraseId: row.id, courseCode: row.course_code, ...(c.standIn ? { replaced: c.standIn } : {}), ...(asked ? { replaced: c.clipId } : {}) })
   }
   phraseTakeLanded(db)
   return out
@@ -3913,6 +3941,22 @@ async function warmLanguageQueues(db) {
 }
 
 /**
+ * A TARGET LINE COUNTED RECORDED WHOSE OWN SLOT IS EMPTY (cs #661, Kai 2026-12-07). isLineRecorded
+ * counts a line recorded when a take of its spoken words exists anywhere ("one recording for the
+ * same words", job #198), but the learner hears only the slot. fry_for_eng S0056L02U04 lost its
+ * link in cs #596·AQ (event f67b3bdb); Auke's take of the words is stored without the comma, so the
+ * booth called the line done while the course would play nothing. The re-record card lists such a
+ * line as 'no_recording' (booth-rerecord.cjs NO_RECORDING_COURSES). Empty means NO clip in the
+ * slot: a slot holding another voice or other words is a different fact and is not this.
+ */
+function unlinkedSlot(line) {
+  if (!line || !SEED_TARGET_ROLES.includes(line.role)) return false
+  if (line.kind === 'seed') return Array.isArray(line.seedFilledBy) && line.seedFilledBy.some((v) => !v)
+  if (line.kind === 'lego') return !!line.slotSilent
+  return false
+}
+
+/**
  * Score a gender's lines against what this recordist has already recorded, and
  * shape them for the wire. Split out so buildQueue and buildCoverage share one
  * definition of `recorded`.
@@ -3995,6 +4039,13 @@ async function finishQueue(db, recordist, mine, language, { includeRecorded = fa
         scene: line.scene == null ? null : line.scene,
         role: line.role || null,
         rerecordReason: masked ? null : (line.rerecordReason || null),
+        // RECORDED BY WORDS, SILENT IN THE COURSE (cs #661): see unlinkedSlot.
+        unlinked: isRecorded && unlinkedSlot(line),
+        // WHY A PINNED LINE IS BACK (Aran, 2026-12-07, cs #633·AQ: "Y"). Unlike rerecordReason this is NOT
+        // masked on the artist's wire: Tom's 2026-09-02 mask hides a verdict on a take in passing, but a pin is
+        // a deliberate ask to read the line again, and Aran ruled that the reader is told why. Pinned lines only.
+        pinReason: line.kind === PINNED_KIND ? (line.pinReason || null) : null,
+        pinnedAt: line.kind === PINNED_KIND ? (line.pinnedAt || null) : null,
         // Which seed sentence this is, for the surface to say so in words. Null
         // on every other kind of line.
         seedNumber: line.seedNumber || null,

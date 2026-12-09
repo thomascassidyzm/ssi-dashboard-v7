@@ -127,8 +127,11 @@ function parseReply(text, n, ids = FRAME_IDS) {
 // ---------------------------------------------------------------- model
 function callModel(prompt, { model = process.env.FRAME_TAG_MODEL || 'haiku', system = SYSTEM(), timeoutMs = 600000 } = {}) {
   const { claudeEnv } = require(path.join(ROOT, 'services', 'shared', 'claude-config.cjs'));
+  // --no-session-persistence: a one-shot classify needs no transcript. Without it every call wrote a jsonl to
+  // /var/lib/popty/claude/projects — 3,852 files in the 12 h after cs #749 made claudeChat lean, nearly all from here.
   const args = ['--print', '--model', model, '--output-format', 'json', '--tools', '',
-    '--system-prompt', system, '--exclude-dynamic-system-prompt-sections'];
+    '--system-prompt', system, '--exclude-dynamic-system-prompt-sections',
+    '--no-session-persistence', '--strict-mcp-config', '--disable-slash-commands'];
   return new Promise((resolve, reject) => {
     const t0 = Date.now();
     const ch = spawn(CLAUDE, args, { env: claudeEnv(process.env), cwd: process.env.TMPDIR || require('os').tmpdir() });

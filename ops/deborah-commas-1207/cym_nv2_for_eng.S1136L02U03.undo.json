@@ -1,0 +1,39 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "0eb8a7bd-8be3-4a9d-bc64-a871ca4c5f86",
+  "actor": "deborah-watson-commas-1207",
+  "created_at": "2026-12-07T10:54:32.432Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-07T10-54-32-432Z-0eb8a7bd-8be3-4a9d-bc64-a871ca4c5f86.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1136L02U03",
+      "set": {
+        "known_text": "it’s not a problem you can ask her before you leave",
+        "target_text": "dydy hi ddim yn broblem gei di ofyn iddi hi cyn i ti adael"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "15eb963b-7bfa-4672-bb0f-792db18df5cf",
+      "set": {
+        "text": "dydy hi ddim yn broblem gei di ofyn iddi hi cyn i ti adael"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "fb138844-07ac-4375-b680-fccfd34c1efb",
+      "set": {
+        "text": "dydy hi ddim yn broblem gei di ofyn iddi hi cyn i ti adael"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "8847d222-cd6d-4b31-8a0e-71d60096ccd8",
+      "set": {
+        "text": "it’s not a problem you can ask her before you leave"
+      }
+    }
+  ]
+}

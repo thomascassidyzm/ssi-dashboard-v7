@@ -1,0 +1,532 @@
+{
+  "course_code": "eus_for_eng",
+  "target_lang": "eus",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Ez dakit",
+        "Ez dakit ba",
+        "Ez nago ziur"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Ez dakit.",
+      "why": "One fixed chunk with no analysis needed; 'ba' softens it the way 'dunno' does."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Barkatu?",
+        "Ez dut ulertzen",
+        "Zer?"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Barkatu, ez dut ulertzen.",
+      "why": "'Barkatu?' works like 'sorry?', and 'ez dut ulertzen' is a single learnable block."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Berriro, mesedez",
+        "Errepikatu, mesedez",
+        "Zer esan duzu?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Berriro, mesedez?",
+      "why": "'Again, please' needs no verb at all and is natural with rising intonation."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Polikiago, mesedez",
+        "Mantsoago, mesedez"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Polikiago, mesedez.",
+      "why": "Adverb plus the comparative -ago plus 'mesedez'; no verb is needed."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Euskara ikasten ari naiz",
+        "Euskara pixka bat bakarrik",
+        "Nire euskara ez da oso ona"
+      ],
+      "example_known": "I'm learning, just a little Basque.",
+      "example_target": "Euskara ikasten ari naiz, pixka bat bakarrik.",
+      "why": "'Ikasten ari naiz' maps directly onto 'I'm learning' as a fixed progressive chunk."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Nola esaten da … euskaraz?",
+        "Nola da …?"
+      ],
+      "example_known": "How do you say 'window' in Basque?",
+      "example_target": "Nola esaten da 'window' euskaraz?",
+      "why": "An impersonal frame ('how is it said') lets the English word drop into the slot."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "ezta?",
+        "Ulertzen?",
+        "Ados?"
+      ],
+      "example_known": "It's tomorrow, right?",
+      "example_target": "Bihar da, ezta?",
+      "why": "'Ezta?' is invariant and covers every English tag and 'right?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ba",
+        "bueno",
+        "ee…",
+        "hau da"
+      ],
+      "example_known": "Well, um, I mean, tomorrow.",
+      "example_target": "Ba, ee…, hau da, bihar.",
+      "why": "'Ba' and 'bueno' hold the turn just as 'well/so' do; 'hau da' means 'I mean'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Zer esan nahi du?",
+        "Zer da hori?",
+        "Zer esan nahi du horrek?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Zer esan nahi du horrek?",
+      "why": "A fixed chunk, literally 'what does that want to say'; 'Zer da hori?' is the low-load fallback."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "…, mesedez",
+        "… nahi nuke",
+        "… nahi dut"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Kafe bat nahi nuke, mesedez.",
+      "why": "Put the noun first, then the polite 'nahi nuke'; 'Kafe bat, mesedez' alone also works."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Non dago …?",
+        "Non daude …?"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "Non dago komuna?",
+      "why": "A single frame; 'dago' (egon) is the 'be located' verb, so it never uses 'da'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Zenbat da?",
+        "Zenbat balio du?",
+        "Zenbat?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Zenbat da?",
+      "why": "'Zenbat da?' is a two-word chunk that matches 'how much is it'."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "… dezaket?",
+        "Ahal da?"
+      ],
+      "example_known": "Can I take a photo?",
+      "example_target": "Argazki bat atera dezaket?",
+      "why": "Learn the participle + 'dezaket?' as a frame; 'Ahal da?' plus a gesture covers any other case."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Zer gertatzen da?",
+        "Zer berri?",
+        "Zer moduz?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Zer gertatzen da?",
+      "why": "Fixed chunks; 'Zer berri?' is the casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "mesedez",
+        "eskerrik asko",
+        "milesker",
+        "ez horregatik",
+        "lasai"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "Eskerrik asko! — Ez horregatik.",
+      "why": "There is a direct word-for-word slot for each English politeness token."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "… behar dut"
+      ],
+      "example_known": "I need a taxi. / I have to go.",
+      "example_target": "Taxi bat behar dut. / Joan behar dut.",
+      "why": "One frame, 'X behar dut', covers both 'need' (with a noun) and 'have to' (with a verb)."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Zer ordutan …?",
+        "Noiz …?",
+        "Zenbat denbora?",
+        "Zer ordu da?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "Zer ordutan irekitzen da?",
+      "why": "Question word goes first and the verb follows; no do-support is needed."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "bai",
+        "noski",
+        "ados",
+        "hala da",
+        "zehazki"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Bai, hala da.",
+      "why": "Standalone tokens; 'hala da' ('that's so') does the job of 'exactly/totally'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "bai",
+        "ya",
+        "a bai?",
+        "benetan?",
+        "ulertzen dut"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "A bai? Ulertzen dut.",
+      "why": "Short tokens with no grammar; 'a bai?' equals 'oh really?'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Ene!",
+        "Jo!",
+        "Ze ondo!",
+        "Ze polita!",
+        "Ze pena!",
+        "Ai ene!"
+      ],
+      "example_known": "That's great! / Oh no!",
+      "example_target": "Ze ondo! / Ai ene!",
+      "why": "The 'Ze + adjective!' frame produces endless reactions."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "ezta?"
+      ],
+      "example_known": "It's nice, isn't it?",
+      "example_target": "Polita da, ezta?",
+      "why": "One invariant tag replaces all of English's auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Nire ustez, …",
+        "Uste dut …"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Nire ustez, ona da.",
+      "why": "'Nire ustez' takes a plain main clause, avoiding the -la subordinate that 'uste dut' requires."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Ni ere bai",
+        "Nik ere bai",
+        "Ni ere ez",
+        "Nik ere ez"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Ni ere bai. / Ni ere ez.",
+      "why": "A fixed chunk where bai/ez sets the polarity; use 'nik' when the echoed verb is transitive."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "pixka bat",
+        "apur bat",
+        "agian",
+        "nahiko"
+      ],
+      "example_known": "I'm a bit tired, maybe.",
+      "example_target": "Pixka bat nekatuta nago, agian.",
+      "why": "Free-standing hedges that can be dropped into the sentence."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Eta zu?",
+        "Eta zuk?",
+        "Zer uste duzu?"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "Eta zu? Zer uste duzu?",
+      "why": "'Eta zu?' covers most cases; 'zuk' echoes a transitive verb."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Bai, baina…",
+        "Ez dut uste",
+        "Ez dakit, ba…",
+        "Agian…"
+      ],
+      "example_known": "Yeah, but… I don't think so.",
+      "example_target": "Bai, baina… ez dut uste.",
+      "why": "Same pattern as English: yes-but plus a fixed 'I don't think so' chunk."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "beraz",
+        "ba",
+        "dena dela",
+        "egia esan",
+        "bide batez",
+        "a!"
+      ],
+      "example_known": "Anyway, by the way, actually…",
+      "example_target": "Dena dela, bide batez, egia esan…",
+      "why": "Each is a fixed sentence-initial chunk that maps one-to-one onto an English marker."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "ergative_k",
+      "label": "Ergative -k on transitive subjects",
+      "weight": 5,
+      "cue": "\\b(nik|zuk|guk|hark|zuek|haiek)\\b|[a-z]ek\\b",
+      "example": "Nik ogia jaten dut.",
+      "why": "English has no ergative case, so ni/nik and -a/-ak are misread and wrongly produced."
+    },
+    {
+      "id": "verb_final_aux",
+      "label": "Verb-final order with an auxiliary",
+      "weight": 4,
+      "cue": "\\b(dut|duzu|du|dugu|dute|naiz|zara|gara|dira)\\b",
+      "example": "Etxera joaten naiz.",
+      "why": "SOV order with the person marked on a final auxiliary feels backwards to SVO speakers."
+    },
+    {
+      "id": "aux_choice",
+      "label": "Choosing izan or ukan auxiliary",
+      "weight": 4,
+      "cue": "\\b(naiz|zara|da|dut|duzu|du)\\b",
+      "example": "Etorri naiz / Ikusi dut",
+      "why": "English 'have/be' does not predict Basque's transitivity-based choice of auxiliary."
+    },
+    {
+      "id": "izan_egon",
+      "label": "Two verbs 'to be'",
+      "weight": 3,
+      "cue": "\\b(dago|daude|nago|zaude|gaude)\\b",
+      "example": "Non dago? / Irakaslea da.",
+      "why": "English 'is' splits into da (identity) and dago (location/state)."
+    },
+    {
+      "id": "focus_preverbal",
+      "label": "Focus goes right before the verb",
+      "weight": 3,
+      "cue": "\\b(non|zer|nor|noiz|zenbat|nola)\\b",
+      "example": "Zer nahi duzu?",
+      "why": "Word order signals focus rather than grammatical role, which confuses English stress-based focus."
+    },
+    {
+      "id": "negation_split",
+      "label": "Negation fronts the auxiliary",
+      "weight": 3,
+      "cue": "\\bez (dut|da|dakit|naiz|du|duzu|dago)\\b",
+      "example": "Ez dut ulertzen.",
+      "why": "The auxiliary jumps before the main verb under 'ez', which reverses the positive order."
+    },
+    {
+      "id": "case_suffixes",
+      "label": "Suffixes instead of prepositions",
+      "weight": 4,
+      "cue": "(tik|rekin|ra|ean|ko)\\b",
+      "example": "Bilbotik Donostiara",
+      "why": "English learners look for prepositions, but Basque marks 'from', 'to', 'with' and 'of' as endings."
+    },
+    {
+      "id": "partitive_rik",
+      "label": "Partitive -rik",
+      "weight": 2,
+      "cue": "rik\\b",
+      "example": "Ez dago ogirik.",
+      "why": "'Any/some' in negatives and questions takes an unfamiliar suffix."
+    },
+    {
+      "id": "ba_prefix",
+      "label": "Affirmative ba- prefix",
+      "weight": 2,
+      "cue": "\\bba(dakit|dago|daude|dut|du|da)\\b",
+      "example": "Badakit.",
+      "why": "An emphatic or existential prefix with no English counterpart."
+    },
+    {
+      "id": "aspect_participles",
+      "label": "Aspect on the participle",
+      "weight": 3,
+      "cue": "(tzen|ten|ko|go)\\b",
+      "example": "Jaten dut / Jan dut / Jango dut",
+      "why": "Habitual, perfective and future are distinguished on the main verb, not by English-style tense."
+    },
+    {
+      "id": "dative_agreement",
+      "label": "Dative agreement in the auxiliary",
+      "weight": 3,
+      "cue": "\\b(dizut|diot|dit|zait|zaizu|didazu)\\b",
+      "example": "Esan dizut.",
+      "why": "The indirect object is encoded inside the auxiliary, so 'to you' never appears as a separate word."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "sibilant_series",
+      "label": "Three sibilants z / s / x",
+      "weight": 3,
+      "cue": "[szx]",
+      "example": "zu, su, xu",
+      "why": "English has no contrast between laminal z [s̻] and apical s [s̺]; x is [ʃ]."
+    },
+    {
+      "id": "affricates",
+      "label": "Affricates tz / ts / tx",
+      "weight": 4,
+      "cue": "t[zsx]",
+      "example": "etxe, hitz, atso",
+      "why": "English speakers find a three-way affricate contrast hard, especially word-finally."
+    },
+    {
+      "id": "tap_trill",
+      "label": "Tap r vs trill rr",
+      "weight": 3,
+      "cue": "rr|[aeiou]r[aeiou]",
+      "example": "ere / erre",
+      "why": "English has no trill, and the tap/trill contrast distinguishes words."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure, unreduced vowels",
+      "weight": 3,
+      "cue": "[aeiou]",
+      "example": "etxea",
+      "why": "English diphthongizes e and o and reduces unstressed vowels to schwa."
+    },
+    {
+      "id": "flat_stress",
+      "label": "Even stress on long words",
+      "weight": 3,
+      "cue": "[a-z]{9,}",
+      "example": "ikastetxera",
+      "why": "Heavy English stress plus vowel reduction blurs the case suffixes."
+    },
+    {
+      "id": "suffix_clusters",
+      "label": "Clusters at suffix joins",
+      "weight": 2,
+      "cue": "ntz|rtz|lts|ntx|rtx",
+      "example": "zuretzat, irentzat",
+      "why": "Nasal or liquid followed by an affricate is unfamiliar in the middle of a word."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p t k",
+      "weight": 1,
+      "cue": "\\b[ptk]",
+      "example": "kafea",
+      "why": "English aspiration sounds foreign, though it rarely blocks understanding."
+    },
+    {
+      "id": "palatals",
+      "label": "Palatals ñ, ll, tt and i+n/l",
+      "weight": 2,
+      "cue": "ñ|ll|tt|dd|i[nl][aeiou]",
+      "example": "baina [baiɲa], mutila",
+      "why": "Automatic palatalization after i is not obvious from the spelling."
+    },
+    {
+      "id": "jota",
+      "label": "Variable j",
+      "weight": 2,
+      "cue": "j",
+      "example": "jan, joan",
+      "why": "English 'dʒ' is wrong; the target is [x] or [j] depending on region."
+    },
+    {
+      "id": "silent_h",
+      "label": "Mostly silent h",
+      "weight": 1,
+      "cue": "\\bh",
+      "example": "hemen",
+      "why": "English speakers pronounce an h that most southern speakers omit."
+    },
+    {
+      "id": "eu_diphthong",
+      "label": "Diphthong eu",
+      "weight": 2,
+      "cue": "eu",
+      "example": "euskara",
+      "why": "English maps 'eu' to 'you' instead of [eu̯]."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\bez\\b",
+      "note": "'Ez' fronts the auxiliary and splits it from the main verb: Ez dut ulertzen."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?|\\bal\\b",
+      "note": "Rising intonation on a statement, optionally with 'al'; no do-support or inversion."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(da|dago|naiz|nago|dira|daude)\\b",
+      "note": "English 'be' splits into izan (da) for identity and egon (dago) for location or state."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(nintzen|zen|ziren|nuen|zuen|genuen|zuten)\\b",
+      "note": "Past auxiliaries are new paradigms on top of the izan/ukan choice and ergative marking."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(badago|badaude|ez dago)\\b|rik\\b",
+      "note": "'There is' = badago, and negatives need partitive -rik: Ez dago ogirik."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(ean|an)\\b|\\bnon\\b",
+      "note": "'In/at' is a suffix (-n/-an/-ean) paired with dago, not a preposition."
+    }
+  },
+  "version": "e09aae4aa8a2",
+  "generated": {
+    "stage_key": "0d37475045d4eb20d50ba2d671715b75a81d03a5dc52744f0a6ba123bf72f7e1",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

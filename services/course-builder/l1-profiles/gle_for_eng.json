@@ -1,0 +1,508 @@
+{
+  "course_code": "gle_for_eng",
+  "target_lang": "gle",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Níl a fhios agam",
+        "Níl mé cinnte"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Níl a fhios agam.",
+      "why": "One fixed chunk ('there isn't knowledge at me'); learn it whole and don't analyse it."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Gabh mo leithscéal?",
+        "Ní thuigim",
+        "Céard?"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Gabh mo leithscéal, ní thuigim.",
+      "why": "'Ní thuigim' is short and covers every 'huh / didn't catch that' case."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Arís, le do thoil",
+        "Abair arís é, le do thoil"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Abair arís é, le do thoil.",
+      "why": "A plain imperative plus 'le do thoil' avoids the conditional 'An ndéarfá…?'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Níos moille, le do thoil",
+        "Labhair níos moille, le do thoil"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Níos moille, le do thoil.",
+      "why": "A verbless chunk does the whole job."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Tá mé ag foghlaim",
+        "Níl mórán Gaeilge agam",
+        "Beagán"
+      ],
+      "example_known": "I'm still learning.",
+      "example_target": "Tá mé fós ag foghlaim.",
+      "why": "'Tá mé ag…' reuses the progressive frame learners need anyway."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Cén Ghaeilge atá ar…?",
+        "Cad é an Ghaeilge ar…?"
+      ],
+      "example_known": "How do you say 'window'?",
+      "example_target": "Cén Ghaeilge atá ar 'window'?",
+      "why": "Irish asks 'what Irish is on X'; it is one slot frame and the English word drops in."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "An dtuigeann tú?",
+        "Tá a fhios agat?",
+        "ceart?"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "An dtuigeann tú?",
+      "why": "The mirror of 'ní thuigim'; the same verb serves both repair and checking."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "bhuel",
+        "em",
+        "mar sin",
+        "abair"
+      ],
+      "example_known": "Well, um, so…",
+      "example_target": "Bhuel, em, mar sin…",
+      "why": "'Bhuel' and 'em' are near-identical to English and cost nothing."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Cad is brí leis sin?",
+        "Céard é sin?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Cad is brí leis sin?",
+      "why": "Learn it as one fixed copula chunk; 'Céard é sin?' is the low-effort fallback."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Ba mhaith liom…",
+        "An féidir liom … a fháil?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Ba mhaith liom caife, le do thoil.",
+      "why": "'Ba mhaith liom' + noun is the single polite want-frame."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Cá bhfuil…?",
+        "An bhfuil … anseo?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Cá bhfuil an stáisiún?",
+      "why": "One fixed opener with any noun after it."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Cé mhéad atá air?",
+        "Cé mhéad?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Cé mhéad atá air?",
+      "why": "Price is 'on' the thing; learn it as a chunk."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "An féidir liom…?",
+        "An bhfuil cead agam…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "An féidir liom suí anseo?",
+      "why": "'An féidir liom' + verbal noun covers can/may/is it OK."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Cad atá ar siúl?",
+        "Céard atá ag tarlú?",
+        "Aon scéal?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Cad atá ar siúl?",
+      "why": "A fixed question; 'Aon scéal?' works as 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "le do thoil",
+        "go raibh maith agat",
+        "go raibh míle maith agat",
+        "fáilte romhat",
+        "ná habair é"
+      ],
+      "example_known": "Thanks a million.",
+      "example_target": "Go raibh míle maith agat.",
+      "why": "These are fixed formulas; 'go raibh maith agat' must be learnt whole."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Caithfidh mé…",
+        "Tá … uaim"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Caithfidh mé imeacht.",
+      "why": "'Caithfidh mé' + verbal noun is a direct swap for 'I have to'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Cén t-am…?",
+        "Cathain…?",
+        "Cá fhad…?"
+      ],
+      "example_known": "What time is it?",
+      "example_target": "Cén t-am é?",
+      "why": "Three question openers map onto English what time / when / how long."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Tá",
+        "Is ea / Sea",
+        "Go díreach",
+        "Cinnte",
+        "Aontaím"
+      ],
+      "example_known": "Are you tired? — Yes.",
+      "example_target": "An bhfuil tú tuirseach? — Tá.",
+      "why": "Irish has no 'yes', so echo the question's verb; 'Sea' and 'Cinnte' are safe general fallbacks."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Sea",
+        "Ó, an ea?",
+        "Tuigim",
+        "Ceart"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Ó, an ea?",
+      "why": "Short invariable tokens need no verb echo."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Go hiontach!",
+        "Ar fheabhas!",
+        "Ó, mo léan!",
+        "Dáiríre?",
+        "Maith thú!"
+      ],
+      "example_known": "That's great!",
+      "example_target": "Go hiontach!",
+      "why": "Adverbial 'go' + adjective forms ready-made exclamations."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "nach bhfuil?",
+        "nach ea?",
+        "nach ndéanann?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Tá sé fuar, nach bhfuil?",
+      "why": "The tag echoes the verb negatively; 'nach bhfuil?' after 'tá' covers most cases."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Sílim go…",
+        "Is dóigh liom go…",
+        "I mo thuairim"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Sílim go bhfuil sé go maith.",
+      "why": "One opener + 'go' clause; 'I mo thuairim' needs no clause change."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Mise freisin",
+        "Ná mise ach oiread"
+      ],
+      "example_known": "Me too.",
+      "example_target": "Mise freisin.",
+      "why": "Emphatic pronoun + 'freisin' is a word-for-word match."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "beagáinín",
+        "b'fhéidir",
+        "saghas",
+        "sórt"
+      ],
+      "example_known": "It's a bit cold.",
+      "example_target": "Tá sé beagáinín fuar.",
+      "why": "These drop in before adjectives just as in English."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Agus tú féin?",
+        "Cad fút féin?",
+        "Cad a cheapann tú?"
+      ],
+      "example_known": "And you?",
+      "example_target": "Agus tú féin?",
+      "why": "A short chunk passes the turn without a new verb."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Ní dóigh liom é",
+        "Níl mé cinnte",
+        "B'fhéidir, ach…"
+      ],
+      "example_known": "I don't think so.",
+      "example_target": "Ní dóigh liom é.",
+      "why": "This is the negative mirror of 'Is dóigh liom', so one frame serves both."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "mar sin",
+        "ar aon nós",
+        "i ndáiríre",
+        "dála an scéil",
+        "ó"
+      ],
+      "example_known": "By the way, I'm Seán.",
+      "example_target": "Dála an scéil, is mise Seán.",
+      "why": "These are fixed sentence-initial chunks, as in English."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "initial_mutation",
+      "label": "Initial mutations hide the word",
+      "weight": 5,
+      "cue": "(^|\\s)(bh|mh|ch|ph|th|fh|gh|dh|gc|bp|dt|nd|mb|ng|bhf)",
+      "example": "mo bhord / i gCorcaigh",
+      "why": "The first letters change by grammar, so English speakers fail to recognise known words."
+    },
+    {
+      "id": "no_yes_no",
+      "label": "No words for yes/no",
+      "weight": 4,
+      "cue": "^(an|ar|nach|nár)\\s",
+      "example": "An bhfuil tú réidh? — Tá.",
+      "why": "Learners grope for 'yes' instead of echoing the verb."
+    },
+    {
+      "id": "copula_vs_ta",
+      "label": "Two verbs 'to be'",
+      "weight": 5,
+      "cue": "(^|\\s)(is|ba|sea)(\\s|$)",
+      "example": "Is múinteoir é. / Tá sé tuirseach.",
+      "why": "English has one 'be'; identity/class needs 'is', states need 'tá'."
+    },
+    {
+      "id": "vso_order",
+      "label": "Verb-first word order",
+      "weight": 3,
+      "cue": "^(tá|bhí|beidh|is|ní|an)\\s",
+      "example": "Tá Seán anseo.",
+      "why": "English SVO habit makes learners put the subject first."
+    },
+    {
+      "id": "prepositional_pronouns",
+      "label": "Fused preposition+pronoun",
+      "weight": 4,
+      "cue": "(agam|agat|aige|aici|orm|ort|air|uirthi|liom|leat|leis|léi|dom|duit)",
+      "example": "Tá ocras orm.",
+      "why": "'At me / on me' forms must be memorised and are not built from parts."
+    },
+    {
+      "id": "states_on_you",
+      "label": "Feelings and possession via prepositions",
+      "weight": 4,
+      "cue": "(ocras|tart|brón|áthas|fearg|tuirse)\\s+(orm|ort|air|uirthi|orainn)",
+      "example": "Tá tart orm. / Tá carr agam.",
+      "why": "There is no verb 'have' or 'be hungry'; states sit 'on' you and possessions are 'at' you."
+    },
+    {
+      "id": "progressive_ag",
+      "label": "ag + verbal noun",
+      "weight": 3,
+      "cue": "(^|\\s)ag\\s+\\w",
+      "example": "Tá mé ag ithe.",
+      "why": "'-ing' is 'at eating'; object placement and 'a' + lenition confuse learners."
+    },
+    {
+      "id": "dependent_forms",
+      "label": "Dependent verb forms after particles",
+      "weight": 4,
+      "cue": "(an bhfuil|níl|ní raibh|an raibh|go bhfuil|nach bhfuil)",
+      "example": "An raibh tú ann? — Ní raibh.",
+      "why": "'bhí' becomes 'raibh' and 'tá' becomes 'bhfuil'/'níl' after particles, which defeats word recognition."
+    },
+    {
+      "id": "go_clause",
+      "label": "'go' + eclipsis complementiser",
+      "weight": 2,
+      "cue": "(^|\\s)go\\s+(bh|g|d|b|n)",
+      "example": "Sílim go bhfuil sé fuar.",
+      "why": "'That' triggers eclipsis and dependent forms, unlike optional English 'that'."
+    },
+    {
+      "id": "article_mutation",
+      "label": "Article changes nouns",
+      "weight": 3,
+      "cue": "(an t-|na h|an t[aeiouáéíóú])",
+      "example": "an t-uisce / na hoícheanta",
+      "why": "The article prefixes t-/h- or lenites, so learners misparse word boundaries."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "broad_slender",
+      "label": "Broad vs slender consonants",
+      "weight": 4,
+      "cue": "(ai|oi|ui|ea|ei|io|ia)",
+      "example": "Seán / sean",
+      "why": "Every consonant has velarised and palatalised versions that English does not contrast."
+    },
+    {
+      "id": "silent_lenited",
+      "label": "Lenited spellings (bh/mh=v/w, th=h, fh silent)",
+      "weight": 4,
+      "cue": "(bh|mh|th|fh)",
+      "example": "a fhios / mo mháthair",
+      "why": "English reading habits make learners pronounce letters that are silent or changed."
+    },
+    {
+      "id": "velar_fricative",
+      "label": "ch as in 'loch'",
+      "weight": 3,
+      "cue": "ch",
+      "example": "loch / ach",
+      "why": "English speakers substitute k or tʃ."
+    },
+    {
+      "id": "voiced_velar",
+      "label": "gh/dh velar fricative",
+      "weight": 3,
+      "cue": "(gh|dh)",
+      "example": "a ghrá / dhá",
+      "why": "Voiced ɣ has no English equivalent; learners say g or d."
+    },
+    {
+      "id": "eclipsis_onsets",
+      "label": "Eclipsis spellings",
+      "weight": 3,
+      "cue": "(^|\\s)(gc|bp|dt|nd|mb|ng|bhf)",
+      "example": "i gCorcaigh / ár nGaeilge",
+      "why": "Only the first letter is said, and word-initial ŋ is unfamiliar."
+    },
+    {
+      "id": "slender_s",
+      "label": "Slender s = 'sh'",
+      "weight": 3,
+      "cue": "(s[eéií]|[ií]s)",
+      "example": "sí / Seán",
+      "why": "English readers say s where Irish has ʃ."
+    },
+    {
+      "id": "long_vowels",
+      "label": "Fada vowel length",
+      "weight": 2,
+      "cue": "[áéíóú]",
+      "example": "fear / féar",
+      "why": "Length distinguishes words; English learners ignore the accent."
+    },
+    {
+      "id": "dental_stops",
+      "label": "Dental broad t/d",
+      "weight": 2,
+      "cue": "(^|\\s)[td][aouáóú]",
+      "example": "tá / dorn",
+      "why": "English alveolar t/d with aspiration sound foreign."
+    },
+    {
+      "id": "epenthesis",
+      "label": "Helping vowel in clusters",
+      "weight": 2,
+      "cue": "(lm|rb|rg|lg|rm|nm|lb)",
+      "example": "gorm / bolg",
+      "why": "'gorm' is said like 'gor-um'; spelling hides the extra vowel."
+    },
+    {
+      "id": "stress_shift",
+      "label": "Dialect stress on long later syllables",
+      "weight": 2,
+      "cue": "(ach|ín|óg|án)($|\\s)",
+      "example": "cailín / bradán",
+      "why": "Munster stresses long or -ach syllables, against English first-syllable instinct."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "(^|\\s)(ní|níl|níor|nach|ná|char)(\\s|$|[,.?!])",
+      "note": "Particle + lenition or dependent form ('níl', 'ní raibh', 'níor') rather than a simple 'not'."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(an|ar|nach|nár)\\s",
+      "note": "'An' + eclipsis and dependent form; answers must echo the verb because there is no yes/no."
+    },
+    "copula": {
+      "weight": 5,
+      "cue": "(^|\\s)(is|ba|b'|sea|an ea|ní hea|nach ea)(\\s|$|[,.?!])",
+      "note": "'Is' vs 'tá' split is the biggest cliff; identity and classification require the copula."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(^|\\s)(d'|níor\\s|ar\\s|bhí|chuaigh|rinne|dúirt|fuair|chonaic|tháinig|chuala)",
+      "note": "Regular past is lenition (+ d' before vowels); a handful of irregulars cover most talk."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\sann([\\s,.?!]|$)",
+      "note": "'There is' = 'tá … ann' with 'ann' at the end, which English speakers omit."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "(^|\\s)(cá bhfuil|anseo|ansin|ansiúd|sa|san|i|ag)(\\s|$|[,.?!])",
+      "note": "'Tá X i/sa Y' maps well to English; only 'i' eclipsis and 'sa' lenition add load."
+    }
+  },
+  "version": "65b15b7475b5",
+  "generated": {
+    "stage_key": "cf352e7ba0e94a9a7f6465274a052b7481276cef0791ca72e6fef2c320128f56",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

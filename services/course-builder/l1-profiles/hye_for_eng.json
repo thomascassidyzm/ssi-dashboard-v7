@@ -1,0 +1,514 @@
+{
+  "course_code": "hye_for_eng",
+  "target_lang": "hye",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Չգիտեմ",
+        "Չգիտեմ, երևի",
+        "Վստահ չեմ"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Չգիտեմ։",
+      "why": "One frozen negative verb; no 'do'-support and no subject needed."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Չհասկացա",
+        "Ներողություն",
+        "Ի՞նչ"
+      ],
+      "example_known": "Sorry, I didn't understand.",
+      "example_target": "Ներողություն, չհասկացա։",
+      "why": "Armenian uses the past ('I didn't understand') as the fixed repair chunk, just like English 'I didn't catch that'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Մի անգամ էլ, խնդրում եմ",
+        "Կրկնեք, խնդրում եմ",
+        "Մի անգամ էլ կասե՞ք"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Մի անգամ էլ կասե՞ք։",
+      "why": "'Once more' plus a question tone does the job without any modal verb."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Ավելի դանդաղ, խնդրում եմ",
+        "Դանդաղ"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Ավելի դանդաղ, խնդրում եմ։",
+      "why": "Verbless 'more slowly, please' maps one-to-one onto the English chunk."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Հայերեն եմ սովորում",
+        "Հայերենս լավ չէ",
+        "Մի քիչ"
+      ],
+      "example_known": "I'm learning Armenian.",
+      "example_target": "Հայերեն եմ սովորում։",
+      "why": "A fixed chunk: the auxiliary sits after the focused word 'Armenian', so it is learnt whole."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Ո՞նց են ասում …",
+        "Հայերեն ո՞նց է …",
+        "Սա ի՞նչ է"
+      ],
+      "example_known": "How do you say 'water'?",
+      "example_target": "Հայերեն ո՞նց են ասում «water»։",
+      "why": "Impersonal 'how do they say' is the natural, invariant frame."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Չէ՞",
+        "Հասկանալի՞ է",
+        "Ճի՞շտ է"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "Հասկանալի՞ է։",
+      "why": "'Is it understandable?' is one adjective plus 'is', with question tone only."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "Էէ",
+        "Ուրեմն",
+        "Լավ",
+        "Այսինքն",
+        "Բա"
+      ],
+      "example_known": "Um, well…",
+      "example_target": "Էէ, ուրեմն…",
+      "why": "Armenian fillers are short, stress-light words; ուրեմն covers both 'so' and 'well'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Ի՞նչ է նշանակում",
+        "Դա ի՞նչ է նշանակում",
+        "Ի՞նչ է"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Դա ի՞նչ է նշանակում։",
+      "why": "'What does it mean' uses 'is' plus a participle, with no 'does'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "… խնդրում եմ",
+        "Մի … տվեք",
+        "… եմ ուզում"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Մի սուրճ, խնդրում եմ։",
+      "why": "Item plus 'please' is the most natural polite order; 'ուզում եմ' is a blunt fallback."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "… որտե՞ղ է",
+        "Որտե՞ղ է …",
+        "Այստեղ … կա՞"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Կայարանը որտե՞ղ է։",
+      "why": "The noun comes first with the definite suffix, then 'where is'; 'կա՞' handles 'is there…'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Ինչքա՞ն է",
+        "Ինչքա՞ն արժե",
+        "Քանի՞ է"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Ինչքա՞ն արժե։",
+      "why": "Two-word invariant chunk."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Կարելի՞ է …",
+        "Կարո՞ղ եմ …"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Կարելի՞ է այստեղ նստել։",
+      "why": "Impersonal 'Is it allowed' plus the infinitive avoids conjugation entirely."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Ի՞նչ է կատարվում",
+        "Ի՞նչ կա",
+        "Ի՞նչ կա, ի՞նչ չկա"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Ի՞նչ է կատարվում։",
+      "why": "'Ի՞նչ կա' ('what is there') is the casual 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "Խնդրում եմ",
+        "Շնորհակալություն",
+        "Մերսի",
+        "Ոչինչ"
+      ],
+      "example_known": "Thank you!",
+      "example_target": "Շնորհակալություն։",
+      "why": "Մերսի is the easy colloquial 'thanks'; խնդրում եմ doubles as 'please' and 'you're welcome'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Ինձ … է պետք",
+        "Պետք է …"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Պետք է գնամ։",
+      "why": "'It is necessary' plus a verb, or 'to me … is needed' for nouns, replaces 'I need'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Ե՞րբ",
+        "Ժամը քանի՞սն է",
+        "Ինչքա՞ն ժամանակ"
+      ],
+      "example_known": "When does it open?",
+      "example_target": "Ե՞րբ է բացվում։",
+      "why": "A question word plus the auxiliary, with no 'does'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Հա",
+        "Այո",
+        "Ճիշտ է",
+        "Իհարկե",
+        "Համաձայն եմ"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Հա, ճիշտ է։",
+      "why": "Հա is the everyday 'yeah'; 'ճիշտ է' ('it's right') covers 'exactly'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Հա",
+        "Ըհը",
+        "Իսկապե՞ս",
+        "Հասկանում եմ"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Իսկապե՞ս։",
+      "why": "Short tokens with rising tone, which work just like English."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Վա՜յ",
+        "Վա՜հ",
+        "Ափսոս",
+        "Հիանալի է",
+        "Ապրես"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Վա՜յ, հիանալի է։",
+      "why": "'Վա՜յ' covers both 'wow' and 'oh no'; 'Ապրես' is the warm 'well done/nice'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, չէ՞"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Ցուրտ է, չէ՞։",
+      "why": "One invariant tag replaces every English tag form."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Կարծում եմ …",
+        "Իմ կարծիքով …",
+        "Երևի …"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Կարծում եմ՝ լավ է։",
+      "why": "A fixed opener, followed by the clause with no 'that'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Ես էլ",
+        "Ես էլ ոչ"
+      ],
+      "example_known": "Me too.",
+      "example_target": "Ես էլ։",
+      "why": "'I also' needs no verb echo, unlike 'so do I'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "Մի քիչ",
+        "Գուցե",
+        "Երևի",
+        "Ուղղակի"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Մի քիչ թանկ է։",
+      "why": "Hedges go right before the word they soften, just as in English."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Իսկ դո՞ւ",
+        "Իսկ դո՞ւք",
+        "Դու ի՞նչ ես կարծում"
+      ],
+      "example_known": "And you?",
+      "example_target": "Իսկ դո՞ւ։",
+      "why": "'And you?' maps directly; the formal դուք is used with strangers."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Հա, բայց …",
+        "Չգիտեմ …",
+        "Երևի",
+        "Իրականում՝ ոչ"
+      ],
+      "example_known": "Yeah, but…",
+      "example_target": "Հա, բայց…",
+      "why": "The same soft 'yes-but' strategy as English."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "Ուրեմն",
+        "Ի դեպ",
+        "Իրականում",
+        "Համենայն դեպս",
+        "Բա"
+      ],
+      "example_known": "By the way, …",
+      "example_target": "Ի դեպ, …",
+      "why": "Sentence-initial markers in the same slot as English."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "mobile_auxiliary",
+      "label": "Auxiliary attaches to focus",
+      "weight": 4,
+      "cue": "(^|\\s)(եմ|ես|է|ենք|եք|են)(\\s|[։,՞]|$)",
+      "example": "Հայերեն եմ սովորում։",
+      "why": "The auxiliary 'am/is' jumps to the focused word, so English speakers misplace it or drop it."
+    },
+    {
+      "id": "negative_aux_inversion",
+      "label": "Negation flips auxiliary order",
+      "weight": 4,
+      "cue": "չ(եմ|ես|է|ենք|եք|են)",
+      "example": "Չեմ հասկանում։",
+      "why": "In negatives the auxiliary with չ comes before the verb, the reverse of the positive order."
+    },
+    {
+      "id": "definite_suffix",
+      "label": "Article is a suffix",
+      "weight": 3,
+      "cue": "[ա-ֆ](ը|ն)(\\s|[։,՞]|$)",
+      "example": "Կայարանը որտե՞ղ է։",
+      "why": "'The' is the ending -ը/-ն, so it is easy to miss or leave off."
+    },
+    {
+      "id": "case_endings",
+      "label": "Case suffixes replace prepositions",
+      "weight": 4,
+      "cue": "(ում|ից|ով|ին)(\\s|[։,՞]|$)",
+      "example": "Երևանից եմ։",
+      "why": "'From', 'in' and 'with' are endings on the noun, not separate words."
+    },
+    {
+      "id": "postpositions",
+      "label": "Postpositions after the noun",
+      "weight": 3,
+      "cue": "(հետ|համար|մասին|մոտ)",
+      "example": "Քեզ հետ",
+      "why": "'With you' comes out as 'you with', and the pronoun changes form."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "'To me' constructions",
+      "weight": 4,
+      "cue": "(ինձ|քեզ|նրան|մեզ|ձեզ)\\s",
+      "example": "Ինձ ջուր է պետք։",
+      "why": "'I need' and 'I like' are said as 'to me X is needed/pleasing'."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Subject dropped",
+      "weight": 2,
+      "cue": "(ում|ել|ալ)\\s(եմ|ես|ենք|եք|են)",
+      "example": "Գնում եմ։",
+      "why": "The auxiliary ending carries the person, so learners hunt for a missing 'I'."
+    },
+    {
+      "id": "possessive_suffix",
+      "label": "Possessive endings -ս/-դ",
+      "weight": 3,
+      "cue": "[ա-ֆ](ս|դ)(\\s|[։,՞]|$)",
+      "example": "Անունդ ի՞նչ է։",
+      "why": "'My' and 'your' are endings on the noun, not separate words."
+    },
+    {
+      "id": "question_by_tone",
+      "label": "Question by tone and the ՞ mark",
+      "weight": 2,
+      "cue": "՞",
+      "example": "Սուրճ կա՞։",
+      "why": "There is no inversion and no 'do'; the stressed word carries the question."
+    },
+    {
+      "id": "formal_you",
+      "label": "Formal դուք",
+      "weight": 2,
+      "cue": "(դուք|ձեզ|ձեր)",
+      "example": "Իսկ դո՞ւք։",
+      "why": "Plural 'you' doubles as polite singular 'you', which English doesn't mark."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "three_way_stops",
+      "label": "Plain, aspirated and voiced stops",
+      "weight": 3,
+      "cue": "[պտկ]",
+      "example": "Պետք է",
+      "why": "English aspirates p, t and k, which merges պ/տ/կ with փ/թ/ք."
+    },
+    {
+      "id": "uvular_gh",
+      "label": "ղ voiced uvular fricative",
+      "weight": 4,
+      "cue": "ղ",
+      "example": "Որտե՞ղ",
+      "why": "This sound doesn't exist in English; learners substitute g or l."
+    },
+    {
+      "id": "uvular_kh",
+      "label": "խ voiceless fricative",
+      "weight": 3,
+      "cue": "խ",
+      "example": "Խնդրում եմ",
+      "why": "English has no 'ch' as in loch, so learners say k."
+    },
+    {
+      "id": "trill_vs_tap",
+      "label": "Trilled ռ vs tapped ր",
+      "weight": 3,
+      "cue": "[ռր]",
+      "example": "Երևան",
+      "why": "English r is approximant; the trill ռ is hard and the contrast with ր is lost."
+    },
+    {
+      "id": "affricates",
+      "label": "ts and dz affricates",
+      "weight": 3,
+      "cue": "[ծձց]",
+      "example": "Ձեր",
+      "why": "ts and dz at the start of a word are foreign to English."
+    },
+    {
+      "id": "hidden_schwa_clusters",
+      "label": "Initial clusters with unwritten ը",
+      "weight": 4,
+      "cue": "(^|\\s)(ս[պտկմն]|խն|շն|զգ|սխ)",
+      "example": "Սպասեք",
+      "why": "An unwritten schwa breaks up clusters (əspasek, khəndrum), which the spelling hides."
+    },
+    {
+      "id": "final_stress",
+      "label": "Stress on the last syllable",
+      "weight": 2,
+      "cue": "(ան|ում|ել|ություն)(\\s|[։,՞]|$)",
+      "example": "Շնորհակալություն",
+      "why": "English pulls stress forward; Armenian stresses the final full syllable."
+    },
+    {
+      "id": "initial_ye_vo",
+      "label": "Initial ե = ye, ո = vo",
+      "weight": 2,
+      "cue": "(^|\\s)[եո]",
+      "example": "Որտե՞ղ",
+      "why": "Spelling hides the glides y- and v- at the start of words."
+    },
+    {
+      "id": "ligature_ev",
+      "label": "և = yev/ev",
+      "weight": 2,
+      "cue": "և",
+      "example": "Երևան",
+      "why": "A single letter stands for two or three sounds."
+    },
+    {
+      "id": "rh_cluster",
+      "label": "ր + հ sequences",
+      "weight": 3,
+      "cue": "րհ",
+      "example": "Շնորհակալություն",
+      "why": "A tap followed by h mid-word is unfamiliar, so learners drop one of them."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "չ",
+      "note": "The prefix չ- plus inverted auxiliary order (չեմ գիտում → չգիտեմ, չեմ հասկանում) is unlike 'don't'."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "՞",
+      "note": "Intonation only, with no inversion or 'do'; easier than English."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(^|\\s)(եմ|ես|է|ենք|եք|են)(\\s|[։,՞]|$)",
+      "note": "The copula is clause-final and mobile, attaching to the focused word."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(ցի|եց|աց|ցինք|ցան|ա)(\\s|[։,՞]|$)",
+      "note": "The aorist has irregular stems (եկա, տեսա, կերա) alongside the -ցի forms."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(^|\\s)չ?կա[՞ն]?(\\s|[։,]|$)",
+      "note": "Invariant կա/չկա means 'there is/isn't'; simple once noticed."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(ում|որտե՞ղ|որտեղ)",
+      "note": "'In' is the suffix -ում, with irregular forms like տանը; 'where' plus 'is' comes after the noun."
+    }
+  },
+  "version": "4e975ad005b4",
+  "generated": {
+    "stage_key": "556fb70ce09c7af3f8c9b41b5597592552241c0a712a48b42b7af021bc63e578",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

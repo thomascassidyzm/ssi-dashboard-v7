@@ -24,11 +24,12 @@
  *
  * Welsh is answered 409 WELSH_EXCLUDED (r-2026-09-27): its builders keep the v3 door.
  *
- * THE WEEKLY PACE (#412·AD; Tom 2026-11-04: "if it's doing too much token heavy stuff it has to pace it over the
- * week"). This door is Popty's token-heavy path — one Opus CLI per LEGO, ~50k tokens of prompt each; on 4 Nov it
- * ran ~3,700 times and took claude@ from 24% to 100% of its week in eight hours. So it answers 429 WEEKLY_PACE
- * {resume_at} while EVERY SSi account is past its pro-rata share of the week (claude-config.cjs pacedNow); a run
- * waits until resume_at and carries on. A person's one-off call passes "unpaced": true.
+ * NO PACE HOLD (#477·AR; r-2026-11-19-no-pauses-the-pace-rulebook-never). This door once answered 429
+ * WEEKLY_PACE while every SSi account was ahead of its weekly share (#412·AD); on 8 Dec 07:10Z that paused
+ * Kai's glg/hin/pol/hrv builds for nearly five hours. Tom's ruling: pacing only steers WHICH account new work
+ * goes to, it never pauses a job. The account choice lives in claude-config.cjs pickSpawnAccount (the spawn
+ * this door makes); a refusal on a real usage limit is handled by the CLI retry and the builder's usage_limit
+ * resume. "unpaced" in a request body is accepted and ignored.
  *
  * THE SPAWN CAP AND THE HOLD (#422·AD). Every Opus call this door makes waits for a slot in one cap shared
  * by every course build (lib/phrase-spawn-gate.cjs): over the cap a request QUEUES, it is never refused, and
@@ -41,7 +42,6 @@ module.exports = function phrasesV4Routes(ctx) {
   const router = express.Router();
   const { generateLegoPhrasesV4 } = require('../lib/phrase-generation-v4.cjs');
   const { PHRASE_MODEL } = require('../lib/phrase-generation.cjs');
-  const { bulkPace } = require('../../shared/claude-config.cjs');
   const { phraseSpawnGate, callerGoneSignal } = require('../lib/phrase-spawn-gate.cjs');
   const { phraseHolds, isGateRefusal, heldAnswer } = require('../lib/phrase-holds.cjs');
   const { parseSeedLegos } = require('../lib/phrase-generation-v4.cjs');
@@ -60,17 +60,10 @@ module.exports = function phrasesV4Routes(ctx) {
     if (!Number.isInteger(seed) || seed < 1) return res.status(400).json({ ok: false, error: 'seed is required (a positive integer)' });
     if (!Number.isInteger(lego) || lego < 1) return res.status(400).json({ ok: false, error: 'lego must be a positive integer' });
     if (!/^[a-z]{2,4}_for_[a-z]{2,4}$/.test(courseCode)) return res.status(400).json({ ok: false, error: 'courseCode required (e.g. fra_for_eng)' });
-    // Shape-checked before the pace and the hold, so a malformed seed_legos costs nothing at any hour.
+    // Shape-checked before the hold, so a malformed seed_legos costs nothing at any hour.
     const sl = parseSeedLegos(body.seed_legos, { seed, lego });
     if (sl.error) return res.status(400).json({ ok: false, code: sl.code, pipeline: 'v4', course_code: courseCode, seed, lego, error: sl.error });
     const seedLegos = sl.seedLegos;
-    if (body.unpaced !== true) {
-      const pace = bulkPace();
-      if (pace) {
-        res.set('Retry-After', String(Math.max(60, Math.ceil((Date.parse(pace.resumeAt) - Date.now()) / 1000))));
-        return res.status(429).json({ ok: false, code: 'WEEKLY_PACE', pipeline: 'v4', course_code: courseCode, seed, lego, resume_at: pace.resumeAt, error: pace.why });
-      }
-    }
     const proposedLego = (body.lego_known && body.lego_target)
       ? { known: String(body.lego_known), target: String(body.lego_target), type: String(body.lego_type || 'A').toUpperCase() } : null;
     const held = phraseHolds().find(courseCode, seed, lego, proposedLego, seedLegos);
@@ -99,7 +92,7 @@ module.exports = function phrasesV4Routes(ctx) {
   /**
    * POST /api/phrases/v4/revalidate/:courseCode  {seed, lego, lego_known?, lego_target?, lego_type?, seed_legos?, build[], use[]}
    * (cs #957) JUDGES a set you already have — a held basket, typically — with today's gates, floors and the
-   * drop-one-phrase step, and NO model call: no pace, no spawn slot, no hold recorded or released.
+   * drop-one-phrase step, and NO model call: no spawn slot, no hold recorded or released.
    * Same answer shape as generate (ok, blocked, dropped[], staged_rows…). WRITES NOTHING to the course.
    * The frame tagger may still classify a never-seen known text (one cached Haiku call), as generate does.
    */

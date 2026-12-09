@@ -1,0 +1,590 @@
+{
+  "course_code": "eus_for_spa",
+  "target_lang": "eus",
+  "known_lang": "spa",
+  "known_profile_version": "ddde1d61e8e9",
+  "pragmatic_map": [
+    {
+      "id": "no_se",
+      "target_forms": [
+        "Ez dakit",
+        "Ez dakit, ba",
+        "Ideiarik ez"
+      ],
+      "example_known": "No sé, la verdad.",
+      "example_target": "Ez dakit, ba.",
+      "why": "'Ez dakit' is a fixed, subjectless chunk like 'no sé', with negation first as in Spanish."
+    },
+    {
+      "id": "no_entiendo",
+      "target_forms": [
+        "Ez dut ulertzen",
+        "Ez zaitut ulertzen",
+        "Ez dut ulertu"
+      ],
+      "example_known": "Perdona, no te entiendo.",
+      "example_target": "Barkatu, ez zaitut ulertzen.",
+      "why": "One frozen chunk with 'ez' first, so they don't have to build the auxiliary."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Barkatu?",
+        "Zer?",
+        "Berriro, mesedez",
+        "Errepikatu, mesedez"
+      ],
+      "example_known": "¿Perdón? Otra vez, por favor.",
+      "example_target": "Barkatu? Berriro, mesedez.",
+      "why": "'Barkatu?' works like '¿perdón?', and 'berriro, mesedez' is a word-for-word 'otra vez, por favor'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Poliki, mesedez",
+        "Polikiago, mesedez",
+        "Mantsoago, mesedez"
+      ],
+      "example_known": "Más despacio, por favor.",
+      "example_target": "Polikiago, mesedez.",
+      "why": "Adverb + '-ago' (= más) + 'mesedez' maps directly, with no verb needed."
+    },
+    {
+      "id": "learning_disclaimer",
+      "target_forms": [
+        "Euskara ikasten ari naiz",
+        "Euskara pixka bat dakit",
+        "Oraindik ez dut ondo hitz egiten"
+      ],
+      "example_known": "Estoy aprendiendo euskera, hablo un poco.",
+      "example_target": "Euskara ikasten ari naiz, pixka bat dakit.",
+      "why": "'ari naiz' is literally 'estoy (en ello)', which mirrors the Spanish progressive."
+    },
+    {
+      "id": "how_do_you_say",
+      "target_forms": [
+        "Nola esaten da … euskaraz?",
+        "Zer esan nahi du …?",
+        "Zer da hau?"
+      ],
+      "example_known": "¿Cómo se dice 'mesa' en euskera?",
+      "example_target": "Nola esaten da 'mesa' euskaraz?",
+      "why": "'Nola esaten da' = '¿cómo se dice?' in the same order, and 'euskaraz' = 'en euskera'."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Ulertzen?",
+        "Ulertzen didazu?",
+        "Ezta?",
+        "Ados?"
+      ],
+      "example_known": "Es aquí, ¿me entiendes?",
+      "example_target": "Hemen da, ulertzen?",
+      "why": "A bare 'Ulertzen?' with rising pitch avoids the auxiliary entirely."
+    },
+    {
+      "id": "hesitation_filler",
+      "target_forms": [
+        "Ba…",
+        "Beno…",
+        "Ee…",
+        "Kontua da…"
+      ],
+      "example_known": "Pues… es que… no sé.",
+      "example_target": "Ba… kontua da… ez dakit.",
+      "why": "'Ba' is the everyday 'pues', 'beno' is borrowed 'bueno', and 'kontua da' covers 'es que'."
+    },
+    {
+      "id": "self_repair",
+      "target_forms": [
+        "Esan nahi dut…",
+        "Hau da…",
+        "Barkatu, …",
+        "Ez, itxaron"
+      ],
+      "example_known": "Mañana, digo, el lunes.",
+      "example_target": "Bihar, esan nahi dut, astelehenean.",
+      "why": "'Esan nahi dut' = 'quiero decir', and it reuses 'nahi dut' from wanting."
+    },
+    {
+      "id": "write_it",
+      "target_forms": [
+        "Nola idazten da?",
+        "Idatziko didazu?",
+        "Idatzi, mesedez"
+      ],
+      "example_known": "¿Cómo se escribe? ¿Me lo escribes?",
+      "example_target": "Nola idazten da? Idatziko didazu?",
+      "why": "It reuses the 'Nola …-tzen da?' frame from 'nola esaten da'."
+    },
+    {
+      "id": "quiero_plus_noun_or_infinitive",
+      "target_forms": [
+        "… nahi dut",
+        "Kafe bat nahi dut",
+        "Joan nahi dut"
+      ],
+      "example_known": "Quiero un café. Quiero ir.",
+      "example_target": "Kafe bat nahi dut. Joan nahi dut.",
+      "why": "One fixed 'nahi dut' at the end serves both objects and actions, so only the word order flips."
+    },
+    {
+      "id": "me_da_ordering",
+      "target_forms": [
+        "… mesedez",
+        "Kafe bat, mesedez",
+        "Ekarri …, mesedez"
+      ],
+      "example_known": "¿Me pone un café, por favor?",
+      "example_target": "Kafe bat, mesedez.",
+      "why": "Noun + 'mesedez' is the natural bar order and avoids the hard 'eman iezadazu' imperative."
+    },
+    {
+      "id": "quisiera_conditional_softener",
+      "target_forms": [
+        "… nahi nuke",
+        "… gustatuko litzaidake"
+      ],
+      "example_known": "Quisiera una habitación.",
+      "example_target": "Logela bat nahi nuke.",
+      "why": "'nahi nuke' is just 'nahi dut' softened, and it's the same slot at the end."
+    },
+    {
+      "id": "donde_esta_location",
+      "target_forms": [
+        "Non dago …?",
+        "Non daude …?",
+        "Ba al dago … hemen?"
+      ],
+      "example_known": "¿Dónde está el baño?",
+      "example_target": "Non dago komuna?",
+      "why": "'Non dago' = '¿dónde está?' word for word, using egon as Spanish uses estar."
+    },
+    {
+      "id": "hay_existential",
+      "target_forms": [
+        "Badago",
+        "Ba al dago …?",
+        "Ez dago",
+        "… -rik?"
+      ],
+      "example_known": "¿Hay café? No, no hay.",
+      "example_target": "Ba al dago kaferik? Ez, ez dago.",
+      "why": "'dago/badago/ez dago' does the work of invariable 'hay', with '-rik' on the noun in questions and negatives."
+    },
+    {
+      "id": "cuanto_cuesta_price",
+      "target_forms": [
+        "Zenbat da?",
+        "Zenbat balio du?",
+        "Zenbat ordaindu behar dut?"
+      ],
+      "example_known": "¿Cuánto es?",
+      "example_target": "Zenbat da?",
+      "why": "'Zenbat da?' mirrors '¿cuánto es?' exactly."
+    },
+    {
+      "id": "puedo_permission",
+      "target_forms": [
+        "Ahal dut?",
+        "… daiteke?",
+        "… al daiteke hemen?"
+      ],
+      "example_known": "¿Se puede fumar aquí?",
+      "example_target": "Hemen erre daiteke?",
+      "why": "Verb + 'daiteke?' is a single impersonal 'se puede' slot."
+    },
+    {
+      "id": "me_puede_service",
+      "target_forms": [
+        "Lagunduko didazu?",
+        "…-ko didazu?",
+        "Mesedez, …"
+      ],
+      "example_known": "¿Me puedes ayudar?",
+      "example_target": "Lagunduko didazu?",
+      "why": "The future + 'didazu?' is the idiomatic request, and 'didazu' is a fixed 'me … (tú)' chunk."
+    },
+    {
+      "id": "que_pasa_situation",
+      "target_forms": [
+        "Zer gertatzen da?",
+        "Zer gertatu da?",
+        "Zer duzu?"
+      ],
+      "example_known": "¿Qué ha pasado?",
+      "example_target": "Zer gertatu da?",
+      "why": "The question word comes first and the verb + 'da' follows, the same shape as Spanish."
+    },
+    {
+      "id": "subjectless_verbs",
+      "target_forms": [
+        "Gose naiz",
+        "… behar dut",
+        "… bilatzen ari naiz",
+        "Ez dakit"
+      ],
+      "example_known": "Tengo hambre. Necesito agua.",
+      "example_target": "Gose naiz. Ura behar dut.",
+      "why": "Basque also drops pronouns; 'tener hambre' becomes 'be hungry', and 'behar dut' parallels 'nahi dut'."
+    },
+    {
+      "id": "intonation_only_questions",
+      "target_forms": [
+        "… ?",
+        "Irekita dago?",
+        "Txanpona duzu?"
+      ],
+      "example_known": "¿Está abierto?",
+      "example_target": "Irekita dago?",
+      "why": "Rising intonation alone makes a yes/no question, and the 'al' particle is optional."
+    },
+    {
+      "id": "por_favor_tag",
+      "target_forms": [
+        "mesedez",
+        "barkatu",
+        "aizu",
+        "entzun"
+      ],
+      "example_known": "Oiga, perdone, un café, por favor.",
+      "example_target": "Aizu, barkatu, kafe bat, mesedez.",
+      "why": "These are one-word tags in the same positions as in Spanish."
+    },
+    {
+      "id": "tag_question_no",
+      "target_forms": [
+        "ezta?",
+        "ez?",
+        "ala?"
+      ],
+      "example_known": "Es bonito, ¿verdad?",
+      "example_target": "Polita da, ezta?",
+      "why": "'ezta?' is an invariable tag exactly like '¿no?/¿verdad?'."
+    },
+    {
+      "id": "strong_agreement",
+      "target_forms": [
+        "Noski",
+        "Jakina",
+        "Bai horixe",
+        "Hala da"
+      ],
+      "example_known": "¡Claro que sí!",
+      "example_target": "Bai horixe!",
+      "why": "'Noski/jakina' are one-word 'claro', and 'hala da' = 'eso es'."
+    },
+    {
+      "id": "vale_acknowledgement",
+      "target_forms": [
+        "Ados",
+        "Bale",
+        "Tira",
+        "Beno"
+      ],
+      "example_known": "Vale, venga.",
+      "example_target": "Ados, tira.",
+      "why": "'Bale/beno' are shared borrowings, and 'ados' is the standard 'vale'."
+    },
+    {
+      "id": "reaction_surprise",
+      "target_forms": [
+        "Benetan?",
+        "Ez da posible!",
+        "Hara!",
+        "Ene!"
+      ],
+      "example_known": "¿En serio? ¡No me digas!",
+      "example_target": "Benetan? Ez da posible!",
+      "why": "'Benetan?' = '¿en serio?' as a single word."
+    },
+    {
+      "id": "que_plus_adjective",
+      "target_forms": [
+        "Ze ondo!",
+        "Ze pena!",
+        "Ze arraroa!",
+        "Zein polita!"
+      ],
+      "example_known": "¡Qué bien! ¡Qué pena!",
+      "example_target": "Ze ondo! Ze pena!",
+      "why": "'Ze + adjective!' copies the Spanish '¡qué + adj!' pattern exactly."
+    },
+    {
+      "id": "adding_a_thought",
+      "target_forms": [
+        "Eta gainera",
+        "Gainera",
+        "Baita ere",
+        "Kontua da"
+      ],
+      "example_known": "Es caro y además está lejos.",
+      "example_target": "Garestia da, eta gainera urrun dago.",
+      "why": "'Gainera' is a sentence-initial connector like 'además'."
+    },
+    {
+      "id": "me_too_neither",
+      "target_forms": [
+        "Ni ere bai",
+        "Ni ere ez",
+        "Nik ere bai",
+        "Niri ere bai"
+      ],
+      "example_known": "—Me gusta. —A mí también.",
+      "example_target": "—Gustatzen zait. —Niri ere bai.",
+      "why": "'X ere bai/ez' = 'también/tampoco', and 'niri' copies 'a mí'; the ni/nik form follows the verb heard."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Eta zu?",
+        "Eta zuk?",
+        "Zer iruditzen zaizu?",
+        "Eta zuek?"
+      ],
+      "example_known": "¿Y tú? ¿Qué te parece?",
+      "example_target": "Eta zuk? Zer iruditzen zaizu?",
+      "why": "'Eta zu(k)?' is a two-word '¿y tú?', and 'iruditzen zaizu' works like 'te parece'."
+    },
+    {
+      "id": "soft_disagreement",
+      "target_forms": [
+        "Bai, baina…",
+        "Beno, depende",
+        "Tira…",
+        "Bai, ba, baina…"
+      ],
+      "example_known": "Ya, pero es caro.",
+      "example_target": "Bai, baina garestia da.",
+      "why": "'Bai, baina' = 'sí, pero' in the same position."
+    },
+    {
+      "id": "backchannel_listening",
+      "target_forms": [
+        "Bai, bai",
+        "Hm",
+        "Ados",
+        "Noski"
+      ],
+      "example_known": "Sí, sí… ya, ya…",
+      "example_target": "Bai, bai… noski…",
+      "why": "Repeated 'bai' does the job of 'sí, sí' and 'ya, ya'."
+    },
+    {
+      "id": "overlap_jumping_in",
+      "target_forms": [
+        "Aizu",
+        "Begira",
+        "Ba",
+        "Ba nik…"
+      ],
+      "example_known": "Oye, pues yo creo que no.",
+      "example_target": "Aizu, ba nik uste dut ezetz.",
+      "why": "'Aizu' = 'oye', 'begira' = 'mira', 'ba' = 'pues', all used as turn-grabbers."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_final_order",
+      "label": "Verb and auxiliary at the end",
+      "weight": 4,
+      "cue": "\\b(dut|du|da|naiz|dago|duzu|didazu)[?.!]?$",
+      "example": "Kafe bat nahi dut.",
+      "why": "Spanish speakers wait for the verb early and lose the thread before the final auxiliary."
+    },
+    {
+      "id": "ergative_k",
+      "label": "Ergative -k on subjects",
+      "weight": 4,
+      "cue": "\\b(nik|zuk|hark|guk|zuek|haiek)\\b|\\w+ak\\b",
+      "example": "Nik ere bai / Mutilak ogia jan du.",
+      "why": "Spanish has no subject case, so 'ni/nik' and '-a/-ak' look like random variation."
+    },
+    {
+      "id": "auxiliary_agreement",
+      "label": "Auxiliary encodes subject, object and indirect object",
+      "weight": 5,
+      "cue": "\\b(dut|didazu|zaitut|diot|dizut|zait|zaizu)\\b",
+      "example": "Ez zaitut ulertzen.",
+      "why": "Spanish clitics + endings are fused into one auxiliary word that learners can't segment."
+    },
+    {
+      "id": "negation_reorder",
+      "label": "Negation moves the auxiliary before the verb",
+      "weight": 4,
+      "cue": "\\bez (dut|du|da|naiz|dago|dakit|zaitut)\\b",
+      "example": "Ulertzen dut → Ez dut ulertzen.",
+      "why": "Spanish negation only adds 'no'; Basque also flips the auxiliary to the front."
+    },
+    {
+      "id": "case_suffixes",
+      "label": "Postpositional case endings",
+      "weight": 4,
+      "cue": "\\w+(ean|etan|ra|era|tik|etik|rekin|arekin|entzat)\\b",
+      "example": "Etxera noa / Bilbotik nator.",
+      "why": "'a/en/de/con' become endings that are easy to miss in fast speech."
+    },
+    {
+      "id": "article_suffix",
+      "label": "Article -a and plural -ak as suffixes",
+      "weight": 3,
+      "cue": "\\w+(a|ak)\\b",
+      "example": "etxea / etxeak",
+      "why": "Spanish puts el/la/los before the noun; the suffix -a also gets confused with a feminine ending."
+    },
+    {
+      "id": "partitive_rik",
+      "label": "Partitive -rik in questions and negatives",
+      "weight": 3,
+      "cue": "\\w+(rik|ik)\\b",
+      "example": "Ez dago kaferik.",
+      "why": "Spanish 'no hay café' has no extra marking, so 'kaferik' sounds like a different word."
+    },
+    {
+      "id": "periphrastic_aspect",
+      "label": "Aspect in the participle form",
+      "weight": 4,
+      "cue": "\\w+(tzen|ten|ko|go) (dut|da|naiz|du|duzu)\\b",
+      "example": "jaten dut / jan dut / jango dut",
+      "why": "Tense/aspect is carried by the -tzen/-tu/-ko participle ending, not by conjugating the main verb as in Spanish."
+    },
+    {
+      "id": "prenominal_relative",
+      "label": "Relative clauses before the noun",
+      "weight": 3,
+      "cue": "\\w+(n|en) (gizona|emakumea|etxea|liburua)\\b",
+      "example": "Erosi dudan liburua",
+      "why": "Spanish 'el libro que he comprado' is reversed, so the head noun arrives last."
+    },
+    {
+      "id": "ba_affirmative_prefix",
+      "label": "Affirmative ba- prefix",
+      "weight": 2,
+      "cue": "\\bba(dago|dakit|da|dut|daude)\\b",
+      "example": "Badakit / Badago.",
+      "why": "'ba-' looks like the filler 'ba' (pues) but is an emphatic 'yes' on the verb."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "z_not_theta",
+      "label": "z is a sibilant, not /θ/",
+      "weight": 4,
+      "cue": "z",
+      "example": "zer, zenbat",
+      "why": "Peninsular speakers read 'z' as Spanish /θ/, which garbles key words."
+    },
+    {
+      "id": "s_z_x_contrast",
+      "label": "Three-way sibilant s / z / x",
+      "weight": 3,
+      "cue": "[szx]",
+      "example": "su / zu / xu",
+      "why": "Spanish has a single /s/, so laminal z, apical s and /ʃ/ x merge."
+    },
+    {
+      "id": "affricates_tz_ts_tx",
+      "label": "Affricates tz / ts / tx",
+      "weight": 3,
+      "cue": "t[zsx]",
+      "example": "etxea, hitza, atsegin",
+      "why": "Spanish has only 'ch'; tz vs ts is hard to hear and say."
+    },
+    {
+      "id": "hard_g",
+      "label": "g always hard before e/i",
+      "weight": 4,
+      "cue": "g[ei]",
+      "example": "gertatu, gizona",
+      "why": "Spanish reading rules turn 'ge/gi' into /xe/ /xi/."
+    },
+    {
+      "id": "j_variable",
+      "label": "j pronounced /j/ (or /x/ by region)",
+      "weight": 2,
+      "cue": "j",
+      "example": "jan, jakina",
+      "why": "Spanish 'jota' habit clashes with the common /j/ pronunciation."
+    },
+    {
+      "id": "final_k_cluster",
+      "label": "Word-final -k and -tz",
+      "weight": 3,
+      "cue": "(k|tz|ts)\\b",
+      "example": "nik, bihotz",
+      "why": "Spanish rarely ends words in stops or affricates, so they drop them, and the ergative or plural is lost."
+    },
+    {
+      "id": "tzen_clusters",
+      "label": "Participle clusters -tzen/-rtz/-ntz",
+      "weight": 3,
+      "cue": "(rtz|ntz|ltz|tzen)",
+      "example": "ulertzen, hartzen",
+      "why": "Consonant + affricate clusters don't exist in Spanish."
+    },
+    {
+      "id": "silent_or_aspirated_h",
+      "label": "h silent in standard, aspirated in the north",
+      "weight": 1,
+      "cue": "h",
+      "example": "hemen, hitz",
+      "why": "Mostly unproblematic, but spelling may prompt a /x/ or confuse listening."
+    },
+    {
+      "id": "palatal_tt_dd_il",
+      "label": "Palatal tt / dd / -il- / -in-",
+      "weight": 2,
+      "cue": "(tt|dd|il[aeiou]|in[aeiou])",
+      "example": "ttipi, mutila",
+      "why": "Expressive and automatic palatalization is unfamiliar and variable."
+    },
+    {
+      "id": "stress_flat",
+      "label": "Mild, shifted stress",
+      "weight": 2,
+      "cue": "[aeiou]{2}|\\w{8,}",
+      "example": "etxeetan, ulertzen",
+      "why": "Spanish lexical stress gets imposed on long suffixed words, which distorts the rhythm."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\bez\\b",
+      "note": "'ez' goes first, as in Spanish, but the auxiliary jumps before the main verb."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?|\\bal\\b",
+      "note": "Rising intonation alone works, just as in Spanish, and 'al' is optional."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(naiz|zara|da|gara|dira|nago|zaude|dago|daude)\\b",
+      "note": "izan/egon roughly parallel ser/estar, but the forms are irregular and come at the end."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(nintzen|zen|ziren|nuen|zuen|zuten)\\b|\\w+(tu|du|i|n) (dut|du|da|naiz)\\b",
+      "note": "Participle + auxiliary that switches between izan and ukan by transitivity, plus a separate past auxiliary set."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\b(ba)?dago\\b|\\bez dago\\b|\\w+rik\\b",
+      "note": "'dago/badago' covers 'hay', but questions and negatives need partitive -rik."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\w+(ean|etan|an|n) dago\\b|\\w+(ra|tik)\\b",
+      "note": "'en/a/de' become suffixes (-n/-ra/-tik) with article variants."
+    }
+  },
+  "version": "5f1486c0d0de",
+  "generated": {
+    "stage_key": "533a0b4bdf452920dea81135ef12400fc8f35754754e537c8f44a463e7705cdc",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

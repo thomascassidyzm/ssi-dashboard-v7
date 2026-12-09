@@ -1,0 +1,771 @@
+{
+  "known_lang": "ara",
+  "known_name": "Arabic",
+  "habits": [
+    {
+      "id": "saying_dont_know",
+      "level": 0,
+      "l1_forms": [
+        "ما بعرف",
+        "مش عارف",
+        "لا أعرف",
+        "والله ما بعرف",
+        "الله أعلم"
+      ],
+      "job": "Admits lack of knowledge, often with an oath or 'God knows' to soften it",
+      "frequency": 5,
+      "transfer_risk": "Learners carry 'by God I don't know' or 'God knows' over word for word, which sounds odd or overly religious in English, where the plain 'I don't know' is enough"
+    },
+    {
+      "id": "saying_didnt_understand",
+      "level": 0,
+      "l1_forms": [
+        "ما فهمت",
+        "مش فاهم",
+        "لم أفهم",
+        "ما فهمت عليك"
+      ],
+      "job": "Signals the message did not get through",
+      "frequency": 5,
+      "transfer_risk": "Learners use the past tense 'I didn't understand' where English usually prefers 'I don't understand' or 'Sorry, what?'. Calquing 'I didn't understand on you' produces wrong prepositions"
+    },
+    {
+      "id": "asking_repeat",
+      "level": 0,
+      "l1_forms": [
+        "نعم؟",
+        "عفوًا؟",
+        "شو؟",
+        "إيش؟",
+        "ممكن تعيد؟",
+        "مرة ثانية",
+        "كمان مرة"
+      ],
+      "job": "Asks the speaker to say it again",
+      "frequency": 5,
+      "transfer_risk": "A bare 'what?' (شو؟) or 'yes?' (نعم؟) sounds rude or confusing in English. Learners need 'Sorry?' or 'Pardon?' as the default"
+    },
+    {
+      "id": "asking_slow_down",
+      "level": 0,
+      "l1_forms": [
+        "شوي شوي",
+        "على مهلك",
+        "بشويش",
+        "بالراحة",
+        "ممكن أبطأ؟"
+      ],
+      "job": "Asks the speaker to go slower",
+      "frequency": 4,
+      "transfer_risk": "Learners translate 'little little' or 'on your slowness' literally. The fixed phrase 'more slowly, please' has to be learnt whole"
+    },
+    {
+      "id": "stating_learner",
+      "level": 0,
+      "l1_forms": [
+        "أنا بتعلّم",
+        "لسّا بتعلّم",
+        "لغتي ضعيفة",
+        "شوية بس",
+        "مبتدئ"
+      ],
+      "job": "Explains limited ability and asks for patience",
+      "frequency": 4,
+      "transfer_risk": "Learners say 'my language is weak', which is unidiomatic, and drop the progressive. English wants 'I'm learning' or 'my English isn't very good'"
+    },
+    {
+      "id": "checking_understood",
+      "level": 0,
+      "l1_forms": [
+        "فاهم عليّ؟",
+        "فهمت؟",
+        "واضح؟",
+        "مفهوم؟",
+        "وصلت الفكرة؟"
+      ],
+      "job": "Checks that the listener followed",
+      "frequency": 4,
+      "transfer_risk": "A blunt 'You understood?' can sound condescending in English. 'Does that make sense?' or 'Know what I mean?' are softer"
+    },
+    {
+      "id": "word_search_filler",
+      "level": 0,
+      "l1_forms": [
+        "يعني",
+        "إممم",
+        "شو اسمه",
+        "هاد اللي",
+        "كيف بقولوا",
+        "هيك"
+      ],
+      "job": "Holds the turn while searching for a word",
+      "frequency": 5,
+      "transfer_risk": "Learners insert 'yaʿni' into the target language. Its many jobs (I mean, like, so) do not map onto a single English filler"
+    },
+    {
+      "id": "asking_meaning",
+      "level": 0,
+      "l1_forms": [
+        "شو يعني ...؟",
+        "ما معنى ...؟",
+        "إيش معناها؟"
+      ],
+      "job": "Asks what a word means",
+      "frequency": 4,
+      "transfer_risk": "Learners produce 'What means X?' because Arabic has no do-support. They need 'What does X mean?' as a fixed chunk"
+    },
+    {
+      "id": "asking_how_to_say",
+      "level": 0,
+      "l1_forms": [
+        "كيف تقول ...؟",
+        "شو اسمها بال...؟",
+        "كيف بنقول ...؟"
+      ],
+      "job": "Asks for the target-language word",
+      "frequency": 4,
+      "transfer_risk": "Learners say 'How you say X?' without auxiliary inversion, or 'What is its name in English?'"
+    },
+    {
+      "id": "apology_opener",
+      "level": 0,
+      "l1_forms": [
+        "عفوًا",
+        "معلش",
+        "آسف",
+        "لو سمحت",
+        "سامحني"
+      ],
+      "job": "Softens an interruption or a failure to follow",
+      "frequency": 5,
+      "transfer_risk": "'Maʿlesh' covers 'sorry', 'never mind' and 'it's OK'. Learners pick the wrong one of these English equivalents"
+    },
+    {
+      "id": "want_with_biddi_ayiz",
+      "level": 1,
+      "l1_forms": [
+        "بدّي",
+        "عايز",
+        "أبغى",
+        "أريد",
+        "ودّي",
+        "حابب"
+      ],
+      "job": "Express a want or need by putting a want-word before the thing or verb",
+      "frequency": 5,
+      "transfer_risk": "Says a bare 'I want X' with no softener ('I'd like', 'could I have') and sounds blunt; may also drop 'to' before the verb ('I want go')."
+    },
+    {
+      "id": "wein_fein_where",
+      "level": 1,
+      "l1_forms": [
+        "وين",
+        "فين",
+        "أين",
+        "وين الـ...؟",
+        "فين الحمّام؟"
+      ],
+      "job": "Ask where something is with a question word plus a noun and no verb",
+      "frequency": 5,
+      "transfer_risk": "Leaves out the copula ('Where the toilet?') because Arabic needs no 'is' in the present tense."
+    },
+    {
+      "id": "fi_there_is",
+      "level": 1,
+      "l1_forms": [
+        "في",
+        "فيه",
+        "في...؟",
+        "ما في",
+        "مافيش",
+        "هل يوجد"
+      ],
+      "job": "Ask whether something exists or is available, or say that it is not",
+      "frequency": 5,
+      "transfer_risk": "Uses 'there is' for possession ('There is with me money'), mishandles 'there is/are' agreement, and turns the question into a statement with rising intonation ('There is water?')."
+    },
+    {
+      "id": "bikam_price",
+      "level": 1,
+      "l1_forms": [
+        "بكم",
+        "بقدّيش",
+        "بكام",
+        "كم سعر",
+        "قدّيش حقّه"
+      ],
+      "job": "Ask what something costs with a fixed 'with-how-much' phrase",
+      "frequency": 4,
+      "transfer_risk": "Translates it word for word ('With how much this?'), leaves out 'does/is', and confuses 'how much' with 'how many'."
+    },
+    {
+      "id": "mumkin_can_i",
+      "level": 1,
+      "l1_forms": [
+        "ممكن",
+        "ممكن...؟",
+        "بقدر",
+        "أقدر",
+        "يصير",
+        "ينفع"
+      ],
+      "job": "Ask permission or make a request with an invariant 'possible' word followed by a bare verb or noun",
+      "frequency": 5,
+      "transfer_risk": "Produces 'Possible I sit?' or 'Possible water?'. Because 'mumkin' never changes, the speaker avoids 'Can I / Could you / May I' and does not invert subject and auxiliary."
+    },
+    {
+      "id": "shu_sar_whats_going_on",
+      "level": 1,
+      "l1_forms": [
+        "شو صار",
+        "إيش صار",
+        "إيه اللي حصل",
+        "شو في",
+        "إيش في",
+        "شو القصة"
+      ],
+      "job": "Ask what is going on or what happened with a fixed question chunk",
+      "frequency": 4,
+      "transfer_risk": "Uses the past tense 'What happened?' where English expects 'What's going on?', or says 'What there is?' by calquing 'shu fi'."
+    },
+    {
+      "id": "law_samaht_attention",
+      "level": 1,
+      "l1_forms": [
+        "لو سمحت",
+        "لو سمحتي",
+        "من فضلك",
+        "الله يخليك",
+        "يا أخي",
+        "يا عمّ"
+      ],
+      "job": "Get attention or soften a request with a phrase or kinship address placed before it",
+      "frequency": 5,
+      "transfer_risk": "Uses 'Please' as an attention-getter at the start in place of 'Excuse me', and calls strangers 'brother/uncle/my friend', which can sound odd or overfamiliar."
+    },
+    {
+      "id": "intonation_only_questions",
+      "level": 1,
+      "l1_forms": [
+        "عندك ماء؟",
+        "في خبز؟",
+        "هل",
+        "أ"
+      ],
+      "job": "Mark yes/no questions with rising intonation alone and no change in word order",
+      "frequency": 5,
+      "transfer_risk": "Never uses do-support or inversion ('You have water?'), which fails in languages that require auxiliaries or question particles in neutral requests."
+    },
+    {
+      "id": "indi_possession",
+      "level": 1,
+      "l1_forms": [
+        "عندي",
+        "عندك",
+        "معي",
+        "معك",
+        "ما عندي",
+        "معكش"
+      ],
+      "job": "Express having or carrying something with a preposition plus a pronoun instead of a verb",
+      "frequency": 5,
+      "transfer_risk": "Avoids 'have' or misconjugates it ('At me money', 'You have change?'), and confuses 'on me/with me' with ownership."
+    },
+    {
+      "id": "aatini_imperative_request",
+      "level": 1,
+      "l1_forms": [
+        "عطيني",
+        "أعطني",
+        "هات",
+        "جيب لي",
+        "خلّيني"
+      ],
+      "job": "Order food or ask for an item with a direct imperative such as 'give me'",
+      "frequency": 4,
+      "transfer_risk": "Says 'Give me a coffee', which is polite in Arabic but sounds rude in English or French, where 'Could I have...' or 'I'll have...' is expected."
+    },
+    {
+      "id": "inshallah_hedge",
+      "level": 1,
+      "l1_forms": [
+        "إن شاء الله",
+        "يعطيك العافية",
+        "الله يعافيك",
+        "مشكور",
+        "يسلمو"
+      ],
+      "job": "Close or hedge a transaction and thank people with formulaic religious or blessing phrases",
+      "frequency": 5,
+      "transfer_risk": "Has no neutral 'Thanks/OK/Sure' ready, so says 'God willing' to mean 'maybe/yes' and gets misread, or leaves the exchange without a closing phrase."
+    },
+    {
+      "id": "demonstrative_haada_pointing",
+      "level": 1,
+      "l1_forms": [
+        "هذا",
+        "هاد",
+        "ده",
+        "هذي",
+        "هاي",
+        "هادا بكم؟"
+      ],
+      "job": "Point at and name the wanted item with a gender-marked demonstrative and no verb",
+      "frequency": 4,
+      "transfer_risk": "Says 'This how much?' or 'I want this one' without articles, picks gendered 'this' in languages where gender does not match, and drops 'is'."
+    },
+    {
+      "id": "agree_with_sah_maak_haq",
+      "level": 2,
+      "l1_forms": [
+        "صح",
+        "صحيح",
+        "معك حق",
+        "عندك حق",
+        "بالضبط",
+        "تمام",
+        "أكيد",
+        "طبعاً"
+      ],
+      "job": "Signal agreement with what someone just said so they feel heard before you add anything",
+      "frequency": 5,
+      "transfer_risk": "Learners reach for a literal 'with you right' or overuse 'exactly/of course', which can sound pushy or sarcastic instead of using the target's light agreement tokens"
+    },
+    {
+      "id": "react_with_wallah_ya_salam",
+      "level": 2,
+      "l1_forms": [
+        "والله؟",
+        "يا سلام!",
+        "يا الله",
+        "ما شاء الله",
+        "سبحان الله",
+        "معقول؟",
+        "لا!"
+      ],
+      "job": "Show surprise, admiration or disbelief at a remark to keep the group's energy going",
+      "frequency": 5,
+      "transfer_risk": "Religious or oath-based reactions get translated literally ('by God?'), which sounds heavy or odd in languages where surprise is marked by a short neutral 'really?/no way'"
+    },
+    {
+      "id": "add_with_w_kaman",
+      "level": 2,
+      "l1_forms": [
+        "وكمان",
+        "وبعدين",
+        "وفوق هيك",
+        "وزيادة على ذلك",
+        "وبرضو",
+        "وكذلك"
+      ],
+      "job": "Pile an extra point onto the current thread without taking the floor away",
+      "frequency": 4,
+      "transfer_risk": "Learners chain everything with 'and…and…' (و-chaining), making their contribution sound like one breathless run-on instead of a short add-on"
+    },
+    {
+      "id": "tag_with_mish_hek",
+      "level": 2,
+      "l1_forms": [
+        "مش هيك؟",
+        "مو هيك؟",
+        "صح؟",
+        "ولا لا؟",
+        "مش كده؟",
+        "ولا إيش؟"
+      ],
+      "job": "Tag a remark to pull others into agreement and invite a reply",
+      "frequency": 5,
+      "transfer_risk": "One invariant tag gets mapped onto languages that need agreeing tags (isn't it/don't you/aren't they), so learners freeze or use one wrong tag for every sentence"
+    },
+    {
+      "id": "invite_with_shu_ra2yak",
+      "level": 2,
+      "l1_forms": [
+        "شو رأيك؟",
+        "إيش رأيك؟",
+        "إنت شو بتقول؟",
+        "وإنت؟",
+        "وإنتي؟",
+        "إيش تشوف؟"
+      ],
+      "job": "Hand the turn to someone by asking their opinion",
+      "frequency": 5,
+      "transfer_risk": "Literal 'what is your opinion?' sounds formal or interview-like where a casual 'what do you think?/and you?' is expected; gendered 'you' has no counterpart and causes hesitation"
+    },
+    {
+      "id": "soften_with_ya3ni",
+      "level": 2,
+      "l1_forms": [
+        "يعني",
+        "يعني…",
+        "يعني إيه",
+        "بمعنى"
+      ],
+      "job": "Fill, hedge or reformulate a point while keeping hold of the turn",
+      "frequency": 5,
+      "transfer_risk": "'يعني' gets carried straight into the target language or translated as 'that means' every few words, so speech sounds hesitant or over-explained"
+    },
+    {
+      "id": "backchannel_aah_ee",
+      "level": 2,
+      "l1_forms": [
+        "آه",
+        "إيه",
+        "أيوه",
+        "اها",
+        "مم",
+        "طيب"
+      ],
+      "job": "Continuously signal 'I'm listening, go on' while others speak",
+      "frequency": 5,
+      "transfer_risk": "Arabic backchannel sounds ('إيه', 'أيوه') get used as-is and may be misheard as 'yes, I agree' or as interruptions in languages with quieter listening signals"
+    },
+    {
+      "id": "partial_agree_bas",
+      "level": 2,
+      "l1_forms": [
+        "صح بس…",
+        "معك حق، بس…",
+        "ماشي، بس…",
+        "آه، بس برضو…"
+      ],
+      "job": "Agree first, then add a contrasting thought politely",
+      "frequency": 4,
+      "transfer_risk": "'بس' is so short and frequent that learners overuse 'but' bluntly, making polite additions sound like flat contradictions"
+    },
+    {
+      "id": "same_here_ana_kaman",
+      "level": 2,
+      "l1_forms": [
+        "وأنا كمان",
+        "حتى أنا",
+        "أنا برضو",
+        "وأنا نفس الشي"
+      ],
+      "job": "Join in by saying the same applies to you",
+      "frequency": 4,
+      "transfer_risk": "Literal 'and I also' ignores target forms that depend on the verb or polarity (me too / me neither / so do I), producing 'I also' in negative contexts"
+    },
+    {
+      "id": "empathize_haram_allah_ya3een",
+      "level": 2,
+      "l1_forms": [
+        "حرام!",
+        "الله يعينك",
+        "يا حرام",
+        "مسكين",
+        "سلامتك"
+      ],
+      "job": "React with sympathy to someone's bad news or complaint",
+      "frequency": 4,
+      "transfer_risk": "Formulaic religious or 'forbidden' phrases translated literally ('it's forbidden!', 'God help you') confuse listeners instead of a simple 'oh no/that's awful'"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "ما فهمت",
+      "en": "I don't understand"
+    },
+    {
+      "level": 0,
+      "l1": "ما بعرف",
+      "en": "I don't know"
+    },
+    {
+      "level": 0,
+      "l1": "ممكن تعيد؟",
+      "en": "Can you repeat that?"
+    },
+    {
+      "level": 0,
+      "l1": "شوي شوي لو سمحت",
+      "en": "More slowly, please"
+    },
+    {
+      "level": 0,
+      "l1": "أنا بتعلّم",
+      "en": "I'm learning"
+    },
+    {
+      "level": 0,
+      "l1": "شو يعني هاي الكلمة؟",
+      "en": "What does this word mean?"
+    },
+    {
+      "level": 0,
+      "l1": "كيف بقولوا ...؟",
+      "en": "How do you say ...?"
+    },
+    {
+      "level": 0,
+      "l1": "عفوًا؟",
+      "en": "Sorry?"
+    },
+    {
+      "level": 0,
+      "l1": "فاهم عليّ؟",
+      "en": "Do you understand me?"
+    },
+    {
+      "level": 0,
+      "l1": "بتحكي عربي؟",
+      "en": "Do you speak Arabic?"
+    },
+    {
+      "level": 0,
+      "l1": "لغتي مش منيحة",
+      "en": "My language isn't very good"
+    },
+    {
+      "level": 0,
+      "l1": "مرة ثانية",
+      "en": "Once more"
+    },
+    {
+      "level": 0,
+      "l1": "اكتبها لو سمحت",
+      "en": "Write it down, please"
+    },
+    {
+      "level": 0,
+      "l1": "شو قلت؟",
+      "en": "What did you say?"
+    },
+    {
+      "level": 1,
+      "l1": "بدّي مي",
+      "en": "I want water"
+    },
+    {
+      "level": 1,
+      "l1": "وين الحمّام؟",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "بكم هاد؟",
+      "en": "How much is this?"
+    },
+    {
+      "level": 1,
+      "l1": "ممكن أقعد هون؟",
+      "en": "Can I sit here?"
+    },
+    {
+      "level": 1,
+      "l1": "شو صار؟",
+      "en": "What happened?"
+    },
+    {
+      "level": 1,
+      "l1": "في واي فاي؟",
+      "en": "Is there wifi?"
+    },
+    {
+      "level": 1,
+      "l1": "محتاج مساعدة",
+      "en": "I need help"
+    },
+    {
+      "level": 1,
+      "l1": "شكرًا كتير",
+      "en": "Thank you very much"
+    },
+    {
+      "level": 1,
+      "l1": "لو سمحت، الحساب",
+      "en": "The bill, please"
+    },
+    {
+      "level": 1,
+      "l1": "ممكن أشوف؟",
+      "en": "Can I see?"
+    },
+    {
+      "level": 1,
+      "l1": "عندك ...؟",
+      "en": "Do you have ...?"
+    },
+    {
+      "level": 1,
+      "l1": "قدّيش الساعة؟",
+      "en": "What time is it?"
+    },
+    {
+      "level": 1,
+      "l1": "بدّي أروح على ...",
+      "en": "I want to go to ..."
+    },
+    {
+      "level": 1,
+      "l1": "لا، شكرًا",
+      "en": "No, thank you"
+    },
+    {
+      "level": 2,
+      "l1": "صح",
+      "en": "That's right"
+    },
+    {
+      "level": 2,
+      "l1": "معك حق",
+      "en": "You're right"
+    },
+    {
+      "level": 2,
+      "l1": "والله؟",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "أنا كمان",
+      "en": "Me too"
+    },
+    {
+      "level": 2,
+      "l1": "وإنت؟",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "شو رأيك؟",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "بصراحة ما بعرف",
+      "en": "Honestly, I'm not sure"
+    },
+    {
+      "level": 2,
+      "l1": "حلو كتير!",
+      "en": "That's great!"
+    },
+    {
+      "level": 2,
+      "l1": "على فكرة ...",
+      "en": "By the way ..."
+    },
+    {
+      "level": 2,
+      "l1": "أنا رأيي ...",
+      "en": "I think ..."
+    },
+    {
+      "level": 2,
+      "l1": "بس ...",
+      "en": "But ..."
+    },
+    {
+      "level": 2,
+      "l1": "مش هيك؟",
+      "en": "Isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "معقول!",
+      "en": "No way!"
+    },
+    {
+      "level": 2,
+      "l1": "أكيد",
+      "en": "Of course"
+    },
+    {
+      "level": 2,
+      "l1": "يا حرام",
+      "en": "Oh, that's a shame"
+    }
+  ],
+  "known_side": {
+    "script": "arabic",
+    "freeGlue": [
+      "و",
+      "في",
+      "من",
+      "إلى",
+      "على",
+      "عن",
+      "مع",
+      "ب",
+      "ل",
+      "ال",
+      "هذا",
+      "هذه",
+      "هاد",
+      "هاي",
+      "أنا",
+      "أنت",
+      "إنت",
+      "هو",
+      "هي",
+      "نحن",
+      "إحنا",
+      "هم",
+      "أو",
+      "لكن",
+      "بس",
+      "يا",
+      "أن",
+      "إنّ",
+      "اللي",
+      "كمان",
+      "هون",
+      "هناك",
+      "شو",
+      "وين",
+      "كيف",
+      "ليش",
+      "مين",
+      "متى"
+    ],
+    "negationWords": [
+      "لا",
+      "ما",
+      "مش",
+      "مو",
+      "لم",
+      "لن",
+      "ليس",
+      "مب",
+      "غير",
+      "بدون",
+      "بلا"
+    ],
+    "npiTokens": [
+      "أبدًا",
+      "إطلاقًا",
+      "قط",
+      "بعد",
+      "لسّا",
+      "حدا",
+      "أحد",
+      "ولا",
+      "ولا شي",
+      "شي",
+      "حتى"
+    ],
+    "glossRules": {
+      "register": "Gloss into light, widely understood Arabic (white dialect or simple MSA). Avoid strongly local words and pick one consistent variety per course",
+      "one_form": "Each target chunk maps to exactly one fixed Arabic gloss. Reuse the identical Arabic wording every time the chunk recurs",
+      "addressee": "Default to masculine singular أنت/إنت for 'you'. Mark plural or feminine only when the target form itself distinguishes them",
+      "no_copula": "Do not insert a copula for 'is/are' in present tense: 'the house is big' becomes البيت كبير",
+      "existential": "Gloss 'there is/are' as في/فيه, not as يوجد",
+      "word_order": "Use natural Arabic order (usually SVO in speech). Never mirror the target-language word order",
+      "questions": "Mark yes/no questions with intonation and ? only. Do not add هل unless gloss register is MSA",
+      "do_support": "Never gloss English auxiliaries (do/does/did) as separate words. They fold into the Arabic verb",
+      "gender_it": "Render 'it' as هو or هي by the gender of the Arabic noun it refers to, or drop it when Arabic would",
+      "diacritics": "Leave text unvowelled except where a shadda or vowel is needed to tell two words apart",
+      "numbers": "Write numerals as Western digits unless the course setting specifies Arabic-Indic digits",
+      "blessings": "Do not add formulaic blessings (إن شاء الله, الله يخليك) to a gloss unless the target chunk carries that meaning"
+    }
+  },
+  "version": "0fcc8acc8588",
+  "generated": {
+    "stage_key": "263d53118ba161d360e4476d8f02f00657680a491ce6126298aef9bfeb9c2d0c+d2af93333fa380e046a6a70f6a37f1310f14ef0668e75dc74eab6fa0c85096e5+242c5d82f7754a1443ba6f41c84a3b23803fc2e2e2d5d33f26660d465cece599",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

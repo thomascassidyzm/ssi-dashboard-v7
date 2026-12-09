@@ -1,0 +1,731 @@
+{
+  "known_lang": "spa",
+  "known_name": "Spanish",
+  "habits": [
+    {
+      "id": "no_se",
+      "level": 0,
+      "l1_forms": [
+        "no sé",
+        "ni idea",
+        "no tengo ni idea",
+        "no lo sé"
+      ],
+      "job": "admit not knowing something without stopping the conversation",
+      "frequency": 5,
+      "transfer_risk": "adds an object pronoun or full negation where the target uses a bare short form (\"I don't know it\"), or treats \"ni idea\" literally (\"not idea\")"
+    },
+    {
+      "id": "no_entiendo",
+      "level": 0,
+      "l1_forms": [
+        "no entiendo",
+        "no te entiendo",
+        "no me entero",
+        "no te sigo"
+      ],
+      "job": "signal that the message did not get through",
+      "frequency": 5,
+      "transfer_risk": "uses the verb 'to understand' with a person object (\"I don't understand you\") where the target prefers a plain or idiomatic form; may miss the softer register of 'no me entero'"
+    },
+    {
+      "id": "repeat_request",
+      "level": 0,
+      "l1_forms": [
+        "¿cómo?",
+        "¿qué?",
+        "¿perdón?",
+        "¿puedes repetir?",
+        "otra vez, por favor",
+        "¿mande?"
+      ],
+      "job": "ask the speaker to say it again",
+      "frequency": 5,
+      "transfer_risk": "a bare \"what?\" or \"how?\" can sound rude or confusing in the target; the literal \"how?\" for 'pardon' does not transfer"
+    },
+    {
+      "id": "slow_down",
+      "level": 0,
+      "l1_forms": [
+        "más despacio, por favor",
+        "más despacito",
+        "habla más lento",
+        "¿puedes hablar más despacio?"
+      ],
+      "job": "ask the speaker to slow down",
+      "frequency": 4,
+      "transfer_risk": "carries the diminutive softener (despacito) over as a strange adverb, or uses 'more slow' instead of the target comparative"
+    },
+    {
+      "id": "learning_disclaimer",
+      "level": 0,
+      "l1_forms": [
+        "estoy aprendiendo",
+        "hablo un poco",
+        "mi inglés es muy malo",
+        "todavía no hablo bien",
+        "perdona mi …"
+      ],
+      "job": "frame yourself as a learner so others adjust",
+      "frequency": 4,
+      "transfer_risk": "self-deprecation that is too strong (\"my English is very bad\") can sound odd; uses progressive 'I am learning' where the target may need a simple form"
+    },
+    {
+      "id": "how_do_you_say",
+      "level": 0,
+      "l1_forms": [
+        "¿cómo se dice …?",
+        "¿qué significa …?",
+        "¿qué quiere decir …?",
+        "¿cómo se llama esto?"
+      ],
+      "job": "ask for a missing word or a meaning",
+      "frequency": 5,
+      "transfer_risk": "the impersonal 'se' turns into \"how is it said\" or \"how itself says\"; 'quiere decir' becomes \"wants to say\""
+    },
+    {
+      "id": "comprehension_check",
+      "level": 0,
+      "l1_forms": [
+        "¿me entiendes?",
+        "¿me explico?",
+        "¿sabes?",
+        "¿vale?",
+        "¿me sigues?"
+      ],
+      "job": "check the listener has understood",
+      "frequency": 4,
+      "transfer_risk": "tag-like \"you know?\" or \"OK?\" at the end of every sentence can sound pushy or patronising in the target"
+    },
+    {
+      "id": "hesitation_filler",
+      "level": 0,
+      "l1_forms": [
+        "eh…",
+        "este…",
+        "pues…",
+        "bueno…",
+        "o sea…",
+        "es que…"
+      ],
+      "job": "hold the turn while searching for words",
+      "frequency": 5,
+      "transfer_risk": "Spanish filler sounds (eh, este, pues) leak into the target and mark the speaker; 'es que' becomes \"it's that…\" as an excuse opener"
+    },
+    {
+      "id": "self_repair",
+      "level": 0,
+      "l1_forms": [
+        "digo",
+        "quiero decir",
+        "o sea",
+        "perdón, …",
+        "no, espera"
+      ],
+      "job": "correct yourself mid-utterance",
+      "frequency": 3,
+      "transfer_risk": "\"I say\" or \"I want to say\" used for self-correction sounds unnatural; 'o sea' is overused as \"or be\""
+    },
+    {
+      "id": "write_it",
+      "level": 0,
+      "l1_forms": [
+        "¿lo puedes escribir?",
+        "¿cómo se escribe?",
+        "¿me lo escribes?"
+      ],
+      "job": "ask for written support",
+      "frequency": 3,
+      "transfer_risk": "clitic doubling (\"can you write it to me?\") and the impersonal 'se' transfer awkwardly"
+    },
+    {
+      "id": "quiero_plus_noun_or_infinitive",
+      "level": 1,
+      "l1_forms": [
+        "quiero",
+        "quiero un café",
+        "quiero ir"
+      ],
+      "job": "State a direct want, for an object or an action, with one verb",
+      "frequency": 5,
+      "transfer_risk": "Bare 'I want' sounds blunt or rude in English and many other languages, where softeners like 'I'd like' or 'could I have' are expected"
+    },
+    {
+      "id": "me_da_ordering",
+      "level": 1,
+      "l1_forms": [
+        "¿me da…?",
+        "me pone…",
+        "dame…",
+        "ponme…"
+      ],
+      "job": "Order or request things in shops and bars with a give/put verb plus a clitic",
+      "frequency": 5,
+      "transfer_risk": "Literal 'give me' or 'put me' comes out as commands or nonsense; the learner needs 'can I have' instead"
+    },
+    {
+      "id": "quisiera_conditional_softener",
+      "level": 1,
+      "l1_forms": [
+        "quisiera",
+        "querría",
+        "me gustaría"
+      ],
+      "job": "Politely soften a request",
+      "frequency": 3,
+      "transfer_risk": "The learner may pick the wrong mood or tense when mapping it, or overuse 'would like' where a casual form fits better"
+    },
+    {
+      "id": "donde_esta_location",
+      "level": 1,
+      "l1_forms": [
+        "¿dónde está…?",
+        "¿dónde están…?",
+        "¿dónde hay…?"
+      ],
+      "job": "Ask where a specific thing is, or where one exists",
+      "frequency": 5,
+      "transfer_risk": "The estar/haber split ('where is the bank' vs 'is there a bank') does not map cleanly, so the learner tends to say 'where there is' or leaves out the existential"
+    },
+    {
+      "id": "hay_existential",
+      "level": 1,
+      "l1_forms": [
+        "hay",
+        "¿hay…?",
+        "no hay"
+      ],
+      "job": "Ask about or state availability with a single invariable word",
+      "frequency": 5,
+      "transfer_risk": "Because 'hay' never changes, the learner forgets number agreement ('is there/are there') and drops the dummy subject ('is ... ?')"
+    },
+    {
+      "id": "cuanto_cuesta_price",
+      "level": 1,
+      "l1_forms": [
+        "¿cuánto cuesta?",
+        "¿cuánto es?",
+        "¿cuánto vale?",
+        "¿qué le debo?"
+      ],
+      "job": "Ask the price or the total to pay",
+      "frequency": 5,
+      "transfer_risk": "Literal 'how much costs?' leaves out the subject and the do-support; 'how much is it' has to be learnt as a separate chunk"
+    },
+    {
+      "id": "puedo_permission",
+      "level": 1,
+      "l1_forms": [
+        "¿puedo…?",
+        "¿se puede…?"
+      ],
+      "job": "Ask permission, or ask whether something is allowed, with an impersonal 'se'",
+      "frequency": 4,
+      "transfer_risk": "The impersonal 'se puede' has no direct equivalent, which produces 'can one…?' or 'it can…?' instead of 'can I/we' or 'is it ok to'"
+    },
+    {
+      "id": "me_puede_service",
+      "level": 1,
+      "l1_forms": [
+        "¿me puede…?",
+        "¿me puedes…?",
+        "¿podría…?"
+      ],
+      "job": "Ask someone to do something for you, with the beneficiary clitic placed first",
+      "frequency": 4,
+      "transfer_risk": "The clitic order turns into 'me can you…', and the tú/usted choice leaves the learner hunting for a politeness distinction the target may not mark"
+    },
+    {
+      "id": "que_pasa_situation",
+      "level": 1,
+      "l1_forms": [
+        "¿qué pasa?",
+        "¿qué ha pasado?",
+        "¿qué te pasa?"
+      ],
+      "job": "Ask what is going on or what is wrong",
+      "frequency": 4,
+      "transfer_risk": "'What passes?' and 'what passes to you?' are calques; the learner needs 'what's happening' or 'what's wrong'"
+    },
+    {
+      "id": "subjectless_verbs",
+      "level": 1,
+      "l1_forms": [
+        "tengo hambre",
+        "necesito",
+        "busco",
+        "no sé"
+      ],
+      "job": "Express needs and states with no subject pronoun, sometimes using tener in place of 'be'",
+      "frequency": 5,
+      "transfer_risk": "The learner drops required subject pronouns ('need water') and says 'I have hunger/thirst/cold' instead of 'I am hungry'"
+    },
+    {
+      "id": "intonation_only_questions",
+      "level": 1,
+      "l1_forms": [
+        "¿tienes cambio?",
+        "¿está abierto?"
+      ],
+      "job": "Form yes/no questions just by raising the intonation",
+      "frequency": 5,
+      "transfer_risk": "In English the learner leaves out do-support and inversion ('you have change?'), which marks them as a learner"
+    },
+    {
+      "id": "por_favor_tag",
+      "level": 1,
+      "l1_forms": [
+        "por favor",
+        "perdone",
+        "oiga",
+        "disculpe"
+      ],
+      "job": "Get attention and mark politeness with tags at the start or end of the request",
+      "frequency": 5,
+      "transfer_risk": "'Oiga' and 'listen' sound aggressive when calqued; the learner needs 'excuse me' as the attention-getter"
+    },
+    {
+      "id": "tag_question_no",
+      "level": 2,
+      "l1_forms": [
+        "¿no?",
+        "¿verdad?",
+        "¿eh?",
+        "¿sí o no?"
+      ],
+      "job": "tag a remark to invite agreement and hand the turn over",
+      "frequency": 5,
+      "transfer_risk": "tacks an invariant 'no?' onto every sentence instead of the target's own tag system (e.g. English 'isn't it/don't you'), sounding odd or accidentally contradicting"
+    },
+    {
+      "id": "strong_agreement",
+      "level": 2,
+      "l1_forms": [
+        "claro",
+        "claro que sí",
+        "por supuesto",
+        "exacto",
+        "eso es",
+        "totalmente"
+      ],
+      "job": "agree warmly and emphatically with what someone just said",
+      "frequency": 5,
+      "transfer_risk": "'claro' rendered as 'clearly/of course' can sound condescending, as if the point was obvious and didn't need saying"
+    },
+    {
+      "id": "vale_acknowledgement",
+      "level": 2,
+      "l1_forms": [
+        "vale",
+        "venga",
+        "bueno",
+        "ya"
+      ],
+      "job": "acknowledge, accept or close a point and signal readiness to move on",
+      "frequency": 5,
+      "transfer_risk": "one all-purpose word gets mapped to a single target token ('OK') used for every nuance; 'ya' becomes a confusing literal 'already'"
+    },
+    {
+      "id": "reaction_surprise",
+      "level": 2,
+      "l1_forms": [
+        "¿en serio?",
+        "¡no me digas!",
+        "¡qué fuerte!",
+        "¡anda!",
+        "¡madre mía!"
+      ],
+      "job": "react with surprise or interest to keep the speaker going",
+      "frequency": 5,
+      "transfer_risk": "literal versions ('don't tell me!', 'how strong!') are confusing, and the high-intensity register can read as over-dramatic"
+    },
+    {
+      "id": "que_plus_adjective",
+      "level": 2,
+      "l1_forms": [
+        "¡qué bien!",
+        "¡qué guay!",
+        "¡qué pena!",
+        "¡qué rollo!",
+        "¡qué raro!"
+      ],
+      "job": "give an instant evaluative reaction to news",
+      "frequency": 5,
+      "transfer_risk": "the productive 'qué + adjective' frame is forced into 'what + adjective', producing ungrammatical exclamations instead of 'how nice / that's great'"
+    },
+    {
+      "id": "adding_a_thought",
+      "level": 2,
+      "l1_forms": [
+        "y además",
+        "encima",
+        "y también",
+        "aparte",
+        "es que"
+      ],
+      "job": "pile a further point or justification onto the conversation",
+      "frequency": 4,
+      "transfer_risk": "'es que' has no single equivalent and gets dropped or rendered as 'it's that…', sounding like an awkward excuse"
+    },
+    {
+      "id": "me_too_neither",
+      "level": 2,
+      "l1_forms": [
+        "yo también",
+        "yo tampoco",
+        "a mí también",
+        "a mí tampoco",
+        "igual"
+      ],
+      "job": "align with someone by sharing the same experience or opinion",
+      "frequency": 4,
+      "transfer_risk": "the 'a mí también' vs 'yo también' split (gustar-type verbs) gets carried over or confused, and 'tampoco' after negatives turns into 'me too'"
+    },
+    {
+      "id": "inviting_reply",
+      "level": 2,
+      "l1_forms": [
+        "¿y tú?",
+        "¿tú qué opinas?",
+        "¿qué te parece?",
+        "¿y vosotros?"
+      ],
+      "job": "bring another person into the conversation",
+      "frequency": 4,
+      "transfer_risk": "'¿qué te parece?' comes out as 'what does it seem to you?'; Spanish tú/vosotros directness can feel abrupt where softer invitations are expected"
+    },
+    {
+      "id": "soft_disagreement",
+      "level": 2,
+      "l1_forms": [
+        "sí, pero…",
+        "bueno, depende",
+        "hombre…",
+        "ya, pero"
+      ],
+      "job": "partially agree and then add a counterpoint without confrontation",
+      "frequency": 4,
+      "transfer_risk": "'hombre' translated as 'man' is gendered and too casual; 'ya, pero' as 'already, but' makes no sense"
+    },
+    {
+      "id": "backchannel_listening",
+      "level": 2,
+      "l1_forms": [
+        "ajá",
+        "sí, sí",
+        "mmm",
+        "ya, ya"
+      ],
+      "job": "show active listening while someone else speaks",
+      "frequency": 5,
+      "transfer_risk": "doubled 'sí, sí' or 'ya, ya' carried over can sound impatient or dismissive, as if urging the speaker to hurry up"
+    },
+    {
+      "id": "overlap_jumping_in",
+      "level": 2,
+      "l1_forms": [
+        "oye",
+        "mira",
+        "pues",
+        "pues yo"
+      ],
+      "job": "grab the floor and launch a contribution, often overlapping",
+      "frequency": 4,
+      "transfer_risk": "Spanish-style overlap with 'oye/mira' ('listen/look') sounds like interrupting or scolding in cultures with stricter turn-taking"
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "No sé.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "No entiendo.",
+      "en": "I don't understand."
+    },
+    {
+      "level": 0,
+      "l1": "¿Cómo?",
+      "en": "Sorry? / Pardon?"
+    },
+    {
+      "level": 0,
+      "l1": "¿Puedes repetir, por favor?",
+      "en": "Can you repeat that, please?"
+    },
+    {
+      "level": 0,
+      "l1": "Más despacio, por favor.",
+      "en": "More slowly, please."
+    },
+    {
+      "level": 0,
+      "l1": "Estoy aprendiendo.",
+      "en": "I'm learning."
+    },
+    {
+      "level": 0,
+      "l1": "Hablo un poco.",
+      "en": "I speak a little."
+    },
+    {
+      "level": 0,
+      "l1": "¿Cómo se dice …?",
+      "en": "How do you say …?"
+    },
+    {
+      "level": 0,
+      "l1": "¿Qué significa eso?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "¿Me entiendes?",
+      "en": "Do you understand me?"
+    },
+    {
+      "level": 0,
+      "l1": "¿Lo puedes escribir?",
+      "en": "Can you write it down?"
+    },
+    {
+      "level": 0,
+      "l1": "Un momento.",
+      "en": "Just a moment."
+    },
+    {
+      "level": 1,
+      "l1": "Quiero un café.",
+      "en": "I want a coffee."
+    },
+    {
+      "level": 1,
+      "l1": "Quisiera …",
+      "en": "I'd like …"
+    },
+    {
+      "level": 1,
+      "l1": "¿Dónde está el baño?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "¿Cuánto cuesta?",
+      "en": "How much is it?"
+    },
+    {
+      "level": 1,
+      "l1": "¿Puedo pagar con tarjeta?",
+      "en": "Can I pay by card?"
+    },
+    {
+      "level": 1,
+      "l1": "¿Tienes …?",
+      "en": "Do you have …?"
+    },
+    {
+      "level": 1,
+      "l1": "¿Hay …?",
+      "en": "Is there …? / Are there …?"
+    },
+    {
+      "level": 1,
+      "l1": "¿Qué pasa?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "Necesito ayuda.",
+      "en": "I need help."
+    },
+    {
+      "level": 1,
+      "l1": "Tengo hambre.",
+      "en": "I'm hungry."
+    },
+    {
+      "level": 1,
+      "l1": "La cuenta, por favor.",
+      "en": "The bill, please."
+    },
+    {
+      "level": 1,
+      "l1": "¿Qué es esto?",
+      "en": "What is this?"
+    },
+    {
+      "level": 1,
+      "l1": "Perdona, ¿se puede …?",
+      "en": "Excuse me, is it OK to …?"
+    },
+    {
+      "level": 2,
+      "l1": "Sí, claro.",
+      "en": "Yes, of course."
+    },
+    {
+      "level": 2,
+      "l1": "Vale.",
+      "en": "OK."
+    },
+    {
+      "level": 2,
+      "l1": "Yo también.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "Yo tampoco.",
+      "en": "Me neither."
+    },
+    {
+      "level": 2,
+      "l1": "¡Qué bien!",
+      "en": "How great! / That's great!"
+    },
+    {
+      "level": 2,
+      "l1": "¡Qué pena!",
+      "en": "What a shame!"
+    },
+    {
+      "level": 2,
+      "l1": "¿En serio?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "Creo que sí.",
+      "en": "I think so."
+    },
+    {
+      "level": 2,
+      "l1": "Creo que no.",
+      "en": "I don't think so."
+    },
+    {
+      "level": 2,
+      "l1": "¿Y tú?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "¿Qué te parece?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "Depende.",
+      "en": "It depends."
+    },
+    {
+      "level": 2,
+      "l1": "Es verdad.",
+      "en": "That's true."
+    },
+    {
+      "level": 2,
+      "l1": "Sí, pero …",
+      "en": "Yes, but …"
+    }
+  ],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [
+      "el",
+      "la",
+      "los",
+      "las",
+      "un",
+      "una",
+      "unos",
+      "unas",
+      "de",
+      "del",
+      "a",
+      "al",
+      "en",
+      "con",
+      "sin",
+      "y",
+      "o",
+      "pero",
+      "que",
+      "por",
+      "para",
+      "es",
+      "son",
+      "está",
+      "están",
+      "hay",
+      "mi",
+      "tu",
+      "su",
+      "este",
+      "esta",
+      "eso",
+      "esto",
+      "muy",
+      "más",
+      "también",
+      "yo",
+      "tú",
+      "sí",
+      "aquí",
+      "allí",
+      "ahora",
+      "cuando",
+      "si",
+      "porque"
+    ],
+    "negationWords": [
+      "no",
+      "nunca",
+      "jamás",
+      "nada",
+      "nadie",
+      "ningún",
+      "ninguno",
+      "ninguna",
+      "tampoco",
+      "ni"
+    ],
+    "npiTokens": [
+      "nada",
+      "nadie",
+      "ningún",
+      "ninguno",
+      "ninguna",
+      "nunca",
+      "jamás",
+      "tampoco",
+      "ni",
+      "en absoluto",
+      "para nada",
+      "todavía",
+      "aún"
+    ],
+    "glossRules": {
+      "one_thought_one_form": "each target chunk gets exactly one fixed Spanish gloss, reused identically every time it appears",
+      "register_tu": "default to informal tú; use usted only when the target chunk is explicitly formal, and then always usted for that chunk",
+      "pro_drop": "omit Spanish subject pronouns unless the target chunk carries contrast or emphasis (yo también, ¿y tú?)",
+      "neutral_dialect": "use pan-Hispanic forms; avoid vosotros, voseo and regionalisms (coger, guay, mande, ahorita) in glosses",
+      "punctuation": "always use opening ¿ and ¡ and full written accents",
+      "natural_not_literal": "gloss with what a Spanish speaker would actually say (tengo hambre for 'I'm hungry'), never a word-for-word calque of the target",
+      "ser_estar": "choose ser or estar by meaning (estar for location and temporary state) and keep that choice fixed per chunk",
+      "gender_default": "use masculine-default agreement unless the target chunk marks gender; never mix within one chunk",
+      "tense_choice": "gloss target past forms with the pretérito perfecto simple by default, and use the perfecto compuesto only for explicit 'just now' or 'ever' meanings",
+      "clitics": "keep object clitics (lo, la, me, te) in normal Spanish position and do not drop or double them artificially",
+      "diminutives": "do not use diminutives (-ito/-ita) in glosses unless the target chunk is itself diminutive"
+    }
+  },
+  "version": "ddde1d61e8e9",
+  "generated": {
+    "stage_key": "cba4d140593865ce292f3425888a90e419246f5f133ff18dd6ea2aa099a2d184+1434d36b8c505c6df9d27024c3fa866883ad97d8164ed27bfd4be3694ed06de1+594930d8b5902f8e0d46bf7eca567e4b6d317c09d778dac5f79677038700fa7b",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

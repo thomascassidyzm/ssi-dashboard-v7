@@ -1,0 +1,623 @@
+{
+  "course_code": "fra_for_zho",
+  "target_lang": "fra",
+  "known_lang": "zho",
+  "known_profile_version": "aa3bfb5a08fb",
+  "pragmatic_map": [
+    {
+      "id": "ting_bu_dong",
+      "target_forms": [
+        "Je ne comprends pas.",
+        "Je n'ai pas compris.",
+        "Je n'ai pas bien entendu."
+      ],
+      "example_known": "我没听懂。",
+      "example_target": "Je n'ai pas compris.",
+      "why": "French uses one verb for not understanding and adds 'entendu' only when hearing failed, so there is no potential complement to build."
+    },
+    {
+      "id": "bu_zhidao",
+      "target_forms": [
+        "Je ne sais pas.",
+        "Je ne sais pas trop.",
+        "Je ne suis pas sûr."
+      ],
+      "example_known": "我不太清楚。",
+      "example_target": "Je ne sais pas trop.",
+      "why": "'pas trop' softens the admission the same way 不太 does."
+    },
+    {
+      "id": "zai_shuo_yibian",
+      "target_forms": [
+        "Pardon ?",
+        "Comment ?",
+        "Vous pouvez répéter, s'il vous plaît ?"
+      ],
+      "example_known": "能再说一次吗？",
+      "example_target": "Vous pouvez répéter, s'il vous plaît ?",
+      "why": "'Pardon ?' replaces 啊？/什么？, and 'Vous pouvez répéter' is a fixed chunk asked with rising intonation."
+    },
+    {
+      "id": "man_yidian",
+      "target_forms": [
+        "Plus lentement, s'il vous plaît.",
+        "Vous pouvez parler plus lentement ?"
+      ],
+      "example_known": "请说慢一点儿。",
+      "example_target": "Plus lentement, s'il vous plaît.",
+      "why": "It is a verbless chunk that mirrors 慢一点 and needs no conjugation."
+    },
+    {
+      "id": "zenme_shuo",
+      "target_forms": [
+        "Comment on dit … en français ?",
+        "Comment on dit ça ?",
+        "Ça s'appelle comment ?"
+      ],
+      "example_known": "这个用法语怎么说？",
+      "example_target": "Comment on dit ça en français ?",
+      "why": "It is one fixed frame with a slot, like …怎么说."
+    },
+    {
+      "id": "shenme_yisi",
+      "target_forms": [
+        "Ça veut dire quoi ?",
+        "Qu'est-ce que ça veut dire ?",
+        "Vous voulez dire … ?"
+      ],
+      "example_known": "这个是什么意思？",
+      "example_target": "Ça veut dire quoi ?",
+      "why": "'Ça veut dire quoi' keeps the question word at the end, as in Chinese."
+    },
+    {
+      "id": "wo_zai_xue",
+      "target_forms": [
+        "J'apprends le français.",
+        "Je débute.",
+        "Je parle un peu français.",
+        "Mon français n'est pas très bon."
+      ],
+      "example_known": "我刚开始学法语。",
+      "example_target": "Je débute en français.",
+      "why": "'Je débute' is the single-verb equivalent of 刚开始学."
+    },
+    {
+      "id": "dui_ma_check",
+      "target_forms": [
+        "C'est correct ?",
+        "C'est bien ça ?",
+        "On dit comme ça ?"
+      ],
+      "example_known": "这样说对吗？",
+      "example_target": "On dit comme ça ?",
+      "why": "A statement with rising intonation does the job of 对吗."
+    },
+    {
+      "id": "tianci_filler",
+      "target_forms": [
+        "Euh…",
+        "Ben…",
+        "Comment dire…",
+        "Le truc…"
+      ],
+      "example_known": "嗯……怎么说呢……",
+      "example_target": "Euh… comment dire…",
+      "why": "'euh' and 'comment dire' fill the same pause as 嗯 and 怎么说呢."
+    },
+    {
+      "id": "bu_hao_yisi",
+      "target_forms": [
+        "Excusez-moi.",
+        "Pardon.",
+        "Désolé."
+      ],
+      "example_known": "不好意思，打扰一下。",
+      "example_target": "Excusez-moi.",
+      "why": "'Excusez-moi' opens an interruption, and 'désolé' is kept for real apologies."
+    },
+    {
+      "id": "lianxi_cuowu",
+      "target_forms": [
+        "Non, je veux dire…",
+        "Pardon, …",
+        "Enfin, …"
+      ],
+      "example_known": "不是，我的意思是……",
+      "example_target": "Non, je veux dire…",
+      "why": "It is one reusable repair frame."
+    },
+    {
+      "id": "yao_want_order",
+      "target_forms": [
+        "Je voudrais…",
+        "… s'il vous plaît.",
+        "Un …, s'il vous plaît."
+      ],
+      "example_known": "我要一杯咖啡。",
+      "example_target": "Un café, s'il vous plaît.",
+      "why": "A bare 'je veux' sounds rude, while noun + s'il vous plaît is just as short and polite."
+    },
+    {
+      "id": "zai_nali_where",
+      "target_forms": [
+        "… c'est où ?",
+        "Où est … ?",
+        "Pour aller à … ?"
+      ],
+      "example_known": "洗手间在哪儿？",
+      "example_target": "Les toilettes, c'est où ?",
+      "why": "Thing first, then 'c'est où' matches the Chinese word order exactly."
+    },
+    {
+      "id": "duoshao_qian_cost",
+      "target_forms": [
+        "C'est combien ?",
+        "Ça coûte combien ?",
+        "Combien le kilo ?"
+      ],
+      "example_known": "这个多少钱？",
+      "example_target": "C'est combien, ça ?",
+      "why": "'C'est combien' is a fixed tag that can be stuck onto any item, like 多少钱."
+    },
+    {
+      "id": "keyi_ma_permission",
+      "target_forms": [
+        "Je peux … ?",
+        "Vous pouvez … ?",
+        "C'est possible ?",
+        "D'accord ?"
+      ],
+      "example_known": "我可以坐这儿吗？",
+      "example_target": "Je peux m'asseoir ici ?",
+      "why": "'Je peux' + infinitive with rising tone replaces 可以…吗 without any inversion."
+    },
+    {
+      "id": "ma_ne_particle_questions",
+      "target_forms": [
+        "(statement with rising intonation) ?",
+        "Et … ?",
+        "…, non ?"
+      ],
+      "example_known": "你是学生吗？",
+      "example_target": "Vous êtes étudiant ?",
+      "why": "French intonation does the work of 吗, and 'Et …?' does the work of 呢."
+    },
+    {
+      "id": "you_meiyou_have",
+      "target_forms": [
+        "Vous avez … ?",
+        "Il y a … ?",
+        "Il n'y en a plus.",
+        "Oui, il y en a."
+      ],
+      "example_known": "有咖啡吗？",
+      "example_target": "Vous avez du café ?",
+      "why": "In shops French asks 'vous avez' and uses 'il y a' for existence; 没有了 maps to 'il n'y en a plus'."
+    },
+    {
+      "id": "zenme_le_whats_up",
+      "target_forms": [
+        "Qu'est-ce qu'il y a ?",
+        "Qu'est-ce qui se passe ?",
+        "Ça va ?",
+        "Tu fais quoi ?"
+      ],
+      "example_known": "怎么了？",
+      "example_target": "Qu'est-ce qu'il y a ?",
+      "why": "Each of these is a fixed chunk with no parts to build."
+    },
+    {
+      "id": "zhege_nage_pointing",
+      "target_forms": [
+        "ça",
+        "celui-ci / celle-ci",
+        "celui-là",
+        "Je voudrais ça."
+      ],
+      "example_known": "我要这个。",
+      "example_target": "Je voudrais ça.",
+      "why": "'ça' has no gender or classifier, so it is the cheapest way to point."
+    },
+    {
+      "id": "bare_verb_no_tense",
+      "target_forms": [
+        "Je vais + infinitive",
+        "Je dois + infinitive",
+        "Je veux + infinitive",
+        "J'ai + past participle"
+      ],
+      "example_known": "我明天要去巴黎。",
+      "example_target": "Demain, je vais aller à Paris.",
+      "why": "Auxiliary + infinitive lets the learner keep the main verb uninflected, close to 要/会 + verb."
+    },
+    {
+      "id": "qing_ma_fan_politeness",
+      "target_forms": [
+        "Excusez-moi, …",
+        "S'il vous plaît, …",
+        "Pardon, monsieur / madame"
+      ],
+      "example_known": "麻烦你，……",
+      "example_target": "Excusez-moi, monsieur…",
+      "why": "French opens with 'excusez-moi' plus a title instead of a 请-verb."
+    },
+    {
+      "id": "xie_xie_bu_yong_close",
+      "target_forms": [
+        "Merci.",
+        "D'accord.",
+        "Ça marche.",
+        "Pas de problème.",
+        "De rien."
+      ],
+      "example_known": "好的，谢谢。",
+      "example_target": "D'accord, merci.",
+      "why": "These are invariant one-word or chunk closers."
+    },
+    {
+      "id": "agree_dui_shi",
+      "target_forms": [
+        "Oui, oui.",
+        "C'est ça.",
+        "Exactement.",
+        "Tout à fait.",
+        "Voilà."
+      ],
+      "example_known": "对对对。",
+      "example_target": "Oui, oui, c'est ça.",
+      "why": "Repeating 'oui' and saying 'voilà' mirror 对对对."
+    },
+    {
+      "id": "sentence_final_ba_tag",
+      "target_forms": [
+        "…, non ?",
+        "…, hein ?",
+        "…, c'est ça ?",
+        "…, d'accord ?"
+      ],
+      "example_known": "你是中国人吧？",
+      "example_target": "Vous êtes chinois, non ?",
+      "why": "A tag at the end of the sentence sits where 吧 sits."
+    },
+    {
+      "id": "exclamatory_reaction",
+      "target_forms": [
+        "Ah bon ?",
+        "C'est vrai ?",
+        "Sérieux ?",
+        "Oh là là !",
+        "Non !"
+      ],
+      "example_known": "真的吗？",
+      "example_target": "Ah bon ?",
+      "why": "'Ah bon ?' is the all-purpose 真的吗."
+    },
+    {
+      "id": "evaluative_reaction_hao",
+      "target_forms": [
+        "C'est génial !",
+        "Super !",
+        "Pas mal !",
+        "C'est dommage.",
+        "C'est nul."
+      ],
+      "example_known": "太好了！",
+      "example_target": "C'est génial !",
+      "why": "'C'est' + adjective is one frame for every evaluation, with no 很/太 degree word needed."
+    },
+    {
+      "id": "add_thought_erqie",
+      "target_forms": [
+        "En plus, …",
+        "Et aussi …",
+        "Moi aussi.",
+        "Je suis d'accord."
+      ],
+      "example_known": "我也觉得。",
+      "example_target": "Moi aussi, je trouve.",
+      "why": "'Moi aussi' is the short aligning chunk, and 'en plus' is the equivalent of 而且."
+    },
+    {
+      "id": "opinion_wo_juede",
+      "target_forms": [
+        "Je trouve que …",
+        "Je pense que …",
+        "À mon avis, …"
+      ],
+      "example_known": "我觉得很好。",
+      "example_target": "Je trouve que c'est bien.",
+      "why": "'Je trouve' is the closest match to 我觉得 for personal impressions."
+    },
+    {
+      "id": "particle_softeners_a_ne",
+      "target_forms": [
+        "…, hein !",
+        "…, quand même !",
+        "Bon, …",
+        "Ben, …"
+      ],
+      "example_known": "他很好嘛！",
+      "example_target": "Il est sympa, hein !",
+      "why": "French has no final particles, so warmth comes from 'hein', 'quand même' and intonation."
+    },
+    {
+      "id": "invite_reply_ni_ne",
+      "target_forms": [
+        "Et toi ?",
+        "Et vous ?",
+        "Tu en penses quoi ?",
+        "Ça te va ?"
+      ],
+      "example_known": "你呢？",
+      "example_target": "Et toi ?",
+      "why": "'Et toi ?' is exactly 你呢."
+    },
+    {
+      "id": "filler_nage_jiushi",
+      "target_forms": [
+        "Euh…",
+        "En fait…",
+        "Et puis…",
+        "Alors…"
+      ],
+      "example_known": "然后……",
+      "example_target": "Et puis…",
+      "why": "'Et puis' chains like 然后, and 'en fait' works like 就是."
+    },
+    {
+      "id": "backchannel_en_ou",
+      "target_forms": [
+        "Mm.",
+        "Ah d'accord.",
+        "Ah oui.",
+        "Je vois."
+      ],
+      "example_known": "这样啊。",
+      "example_target": "Ah, d'accord.",
+      "why": "'Ah d'accord' is the default 哦/这样啊."
+    },
+    {
+      "id": "polite_disagree_keshi",
+      "target_forms": [
+        "Oui, mais …",
+        "Pas forcément.",
+        "Peut-être, mais …",
+        "Bon, …"
+      ],
+      "example_known": "也不一定。",
+      "example_target": "Pas forcément.",
+      "why": "'Oui, mais' softens disagreement the way 不过 does, and 'pas forcément' is 也不一定."
+    },
+    {
+      "id": "concede_ye_shi",
+      "target_forms": [
+        "C'est vrai.",
+        "Tu as raison.",
+        "C'est pas faux.",
+        "Ah oui, c'est vrai."
+      ],
+      "example_known": "也是。",
+      "example_target": "C'est vrai.",
+      "why": "'C'est vrai' is a fixed concession chunk."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "liaison_boundaries",
+      "label": "Liaison and enchaînement hide word boundaries",
+      "weight": 4,
+      "cue": "\\b(les|des|ils|elles|nous|vous|on|un|mon|ton|son) [aeiouhéè]",
+      "example": "les amis",
+      "why": "Chinese syllables are discrete, so /lezami/ is not parsed as two words."
+    },
+    {
+      "id": "elision",
+      "label": "Elided articles and pronouns",
+      "weight": 3,
+      "cue": "\\b[jlcdnmst]'",
+      "example": "j'ai, l'eau, c'est",
+      "why": "Words collapse into single consonants that a learner does not hear as separate morphemes."
+    },
+    {
+      "id": "discontinuous_negation",
+      "label": "ne…pas around the verb (ne often dropped)",
+      "weight": 3,
+      "cue": "\\bne\\b|\\bn'|\\bpas\\b",
+      "example": "Je ne sais pas.",
+      "why": "Chinese 不 sits before the verb, but in speech the French negation is the 'pas' after the verb."
+    },
+    {
+      "id": "grammatical_gender",
+      "label": "Noun gender and agreement",
+      "weight": 4,
+      "cue": "\\b(le|la|un|une|ce|cette)\\b",
+      "example": "une table verte",
+      "why": "Chinese has no gender, so articles and adjective endings seem arbitrary."
+    },
+    {
+      "id": "preverbal_clitics",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "\\b(je|tu|il|elle|on|nous|vous|ils|elles|ne) (le|la|les|lui|leur|en|y|me|te)\\b",
+      "example": "Je le vois.",
+      "why": "Chinese places objects after the verb, so 'le' before the verb gets misheard as an article."
+    },
+    {
+      "id": "partitive",
+      "label": "Partitive du / de la / des",
+      "weight": 3,
+      "cue": "\\b(du|de la|de l'|des)\\b",
+      "example": "Je voudrais du pain.",
+      "why": "There is no Chinese equivalent, and 'du' looks like 'of the'."
+    },
+    {
+      "id": "verb_inflection",
+      "label": "Person and tense endings on verbs",
+      "weight": 4,
+      "cue": "\\b(suis|es|est|sommes|êtes|sont|ai|as|avons|avez|ont|vais|vas|va|allons|allez|vont)\\b",
+      "example": "je vais, ils vont",
+      "why": "Chinese verbs never change, so different forms of one verb are not recognized as the same verb."
+    },
+    {
+      "id": "tu_vous",
+      "label": "tu vs vous register",
+      "weight": 2,
+      "cue": "\\b(tu|toi|vous)\\b",
+      "example": "Tu viens ? / Vous venez ?",
+      "why": "Chinese 您 is optional, but in French the choice changes the verb ending as well as the pronoun."
+    },
+    {
+      "id": "question_forms",
+      "label": "est-ce que and inversion",
+      "weight": 2,
+      "cue": "est-ce qu|-(tu|vous|il|elle|on|t-il|t-elle)\\b",
+      "example": "Est-ce que tu viens ? / Viens-tu ?",
+      "why": "Three question shapes have one meaning, and the hyphenated inversion looks like a new word."
+    },
+    {
+      "id": "postnominal_adjective",
+      "label": "Adjective after the noun",
+      "weight": 2,
+      "cue": "\\b(un|une|le|la|les) [a-zàâçéèêëîïôûù]+ (rouge|noir|noire|blanc|blanche|vert|verte|français|française|chinois|chinoise)\\b",
+      "example": "un vin rouge",
+      "why": "Chinese modifiers always come first, so the order is easily reversed."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "nasal_vowels",
+      "label": "Nasal vowels an/on/in",
+      "weight": 4,
+      "cue": "[aeoiu][nm](?![aeiouyéèn])",
+      "example": "vin, vent, vont",
+      "why": "Chinese closes with a real -n or -ng and does not reliably separate the three nasal vowels."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Consonant + r/l clusters",
+      "weight": 4,
+      "cue": "[bcdfgkptv][rl]",
+      "example": "trois, plus, table",
+      "why": "Chinese allows no clusters, so learners insert vowels ('te-rois')."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Pronounced final consonants",
+      "weight": 3,
+      "cue": "[bcdfgklmnprstvz]e?s?\\b",
+      "example": "petite, douze, avec",
+      "why": "Chinese syllables end only in -n or -ng, so final -t, -z or -k gets dropped or followed by an extra vowel."
+    },
+    {
+      "id": "silent_letters",
+      "label": "Silent final letters and schwa",
+      "weight": 3,
+      "cue": "(ent|es|e|s|t|d|x)\\b",
+      "example": "ils parlent, petit",
+      "why": "Spelling misleads: '-ent' and final -s or -t are silent, but learners read them aloud as if they were pinyin."
+    },
+    {
+      "id": "uvular_r",
+      "label": "Uvular r",
+      "weight": 3,
+      "cue": "r",
+      "example": "rouge, Paris",
+      "why": "Chinese r is retroflex, and the French back-of-throat r is often replaced by h or l."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p/t/k vs voiced b/d/g",
+      "weight": 3,
+      "cue": "[pbtdkg]",
+      "example": "pain / bain",
+      "why": "Chinese contrasts aspiration rather than voicing, so French p sounds like Chinese b."
+    },
+    {
+      "id": "e_vowels",
+      "label": "é vs è vs e",
+      "weight": 3,
+      "cue": "[éèê]|ai|ei|\\be\\b|et\\b",
+      "example": "thé, très, le",
+      "why": "These are three distinct vowels that Chinese e/ei do not map onto."
+    },
+    {
+      "id": "eu_vowels",
+      "label": "Rounded front eu/œu",
+      "weight": 3,
+      "cue": "eu|œu|œ",
+      "example": "deux, sœur",
+      "why": "Chinese has no front rounded mid vowel, so it gets replaced by e or ou."
+    },
+    {
+      "id": "u_vs_ou",
+      "label": "u vs ou",
+      "weight": 2,
+      "cue": "u|ou",
+      "example": "tu / tout",
+      "why": "Chinese ü helps, but pinyin u leads learners to read French u as ou."
+    },
+    {
+      "id": "v_sound",
+      "label": "Voiced v",
+      "weight": 2,
+      "cue": "v",
+      "example": "vous, voiture",
+      "why": "Many speakers say w or f instead of v."
+    },
+    {
+      "id": "voiced_fricatives",
+      "label": "z and ʒ",
+      "weight": 2,
+      "cue": "j|g[eéi]|z|[aeiou]s[aeiou]",
+      "example": "je, rose, manger",
+      "why": "Chinese z is an affricate and Chinese r only approximates ʒ."
+    },
+    {
+      "id": "tone_and_stress",
+      "label": "No lexical tone; phrase-final stress",
+      "weight": 3,
+      "cue": "\\s",
+      "example": "Je voudrais un café.",
+      "why": "Learners impose tones on single syllables instead of the even rhythm with a rise at the end of the phrase."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\bne\\b|\\bn'|\\bpas\\b|\\bplus\\b|\\brien\\b",
+      "note": "The two-part negation wraps the verb and clitics, unlike the single 不/没 before the verb."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?|est-ce que",
+      "note": "Rising intonation alone is enough, which is easier than 吗 once intonation is trained."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(suis|es|est|sommes|êtes|sont|c'est)\\b",
+      "note": "être is irregular and required before adjectives, where Chinese uses 很 and no 是."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\b(ai|as|a|avons|avez|ont|suis|es|est|sommes|êtes|sont) [a-zàâçéèêëîïôûù]+(é|ée|és|ées|i|is|it|u|us)\\b",
+      "note": "The passé composé needs an auxiliary chosen between avoir and être, a participle and sometimes agreement, where Chinese uses only 了."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "il y a|il n'y a|y a-t-il|il y en a",
+      "note": "There is a frozen 'il y a' alongside 'avoir', and partitive 'de' after negation, where Chinese uses one 有."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(à|au|aux|dans|chez|en|sur|sous)\\b",
+      "note": "The word order is close to Chinese 在, but the choice of à/au/en/dans depends on gender and place type."
+    }
+  },
+  "version": "179ff96c5c83",
+  "generated": {
+    "stage_key": "4e84ad82cf6250e63d8dc82d374e65ed8448dd632895a15a942c2913a9269b73",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

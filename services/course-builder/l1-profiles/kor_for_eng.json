@@ -1,0 +1,508 @@
+{
+  "course_code": "kor_for_eng",
+  "target_lang": "kor",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "잘 모르겠어요",
+        "몰라요"
+      ],
+      "example_known": "I'm not sure.",
+      "example_target": "잘 모르겠어요.",
+      "why": "One fixed chunk covers 'don't know / not sure' politely; plain 몰라요 can sound blunt."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "네?",
+        "잘 못 알아들었어요",
+        "이해 못 했어요"
+      ],
+      "example_known": "Sorry?",
+      "example_target": "네?",
+      "why": "A rising 네? is the natural repair signal, as cheap as 'huh?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "다시 한 번 말해 주세요",
+        "다시요?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "다시 한 번 말해 주세요.",
+      "why": "The 주세요 request frame reuses the learner's most basic polite form."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "천천히 말해 주세요",
+        "좀 천천히요"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "좀 천천히요.",
+      "why": "Adverb plus 요 makes a polite fragment with no verb to conjugate."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "한국어 배우고 있어요",
+        "한국어 잘 못해요",
+        "조금요"
+      ],
+      "example_known": "My Korean isn't very good.",
+      "example_target": "한국어 잘 못해요.",
+      "why": "The modest 잘 못해요 is the culturally expected disclaimer."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "이거 뭐라고 해요?",
+        "…을/를 한국어로 뭐라고 해요?"
+      ],
+      "example_known": "What's this called?",
+      "example_target": "이거 뭐라고 해요?",
+      "why": "Pointing plus one fixed chunk avoids having to choose a particle."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "맞아요?",
+        "알겠어요?",
+        "무슨 말인지 알아요?"
+      ],
+      "example_known": "Is that right?",
+      "example_target": "맞아요?",
+      "why": "One verb with rising intonation checks the message."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "음…",
+        "어…",
+        "그…",
+        "저…",
+        "그러니까"
+      ],
+      "example_known": "Um… well…",
+      "example_target": "음… 그러니까…",
+      "why": "Using Korean hesitation sounds holds the turn without sounding English."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "무슨 뜻이에요?",
+        "…이/가 뭐예요?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "무슨 뜻이에요?",
+      "why": "A fixed chunk that needs no repeat of the word."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "…주세요",
+        "…하고 싶어요"
+      ],
+      "example_known": "Can I have a coffee?",
+      "example_target": "커피 주세요.",
+      "why": "Noun + 주세요 is the default polite request; there is no 'can I have' frame."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "…어디예요?",
+        "…어디 있어요?"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "화장실 어디예요?",
+      "why": "Noun + 어디예요? drops particles and keeps the English order of thought."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "얼마예요?",
+        "이거 얼마예요?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "이거 얼마예요?",
+      "why": "A single fixed question."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "…아/어도 돼요?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "여기 앉아도 돼요?",
+      "why": "Korean asks 'even if I do X, is it OK?'; one productive frame for all permission requests."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "무슨 일이에요?",
+        "왜요?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "무슨 일이에요?",
+      "why": "A fixed chunk meaning 'what matter is it?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "주세요",
+        "감사합니다",
+        "고마워요",
+        "괜찮아요"
+      ],
+      "example_known": "Thank you.",
+      "example_target": "감사합니다.",
+      "why": "'Please' lives in the verb (주세요), not in a separate word; 괜찮아요 covers 'no worries'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "…이/가 필요해요",
+        "…아/어야 돼요"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "가야 돼요.",
+      "why": "The 야 돼요 ending carries 'have to', with no subject needed."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "몇 시예요?",
+        "언제요?",
+        "얼마나 걸려요?"
+      ],
+      "example_known": "How long does it take?",
+      "example_target": "얼마나 걸려요?",
+      "why": "Three fixed chunks cover clock time, 'when' and duration."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "네",
+        "맞아요",
+        "그래요",
+        "좋아요"
+      ],
+      "example_known": "Exactly.",
+      "example_target": "맞아요.",
+      "why": "맞아요 ('that's right') covers 'exactly / totally'; 좋아요 covers 'sure'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "네",
+        "아, 그래요?",
+        "아~",
+        "진짜요?"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "아, 그래요?",
+      "why": "Korean expects frequent 네 and 아 그래요? as listening signals."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "와!",
+        "대박!",
+        "어떡해!",
+        "좋네요!",
+        "진짜요?"
+      ],
+      "example_known": "Oh no!",
+      "example_target": "어떡해!",
+      "why": "어떡해 ('what to do!') is the Korean 'oh no'; 네요 marks a fresh reaction."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…죠?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "춥죠?",
+      "why": "One invariant ending replaces every English tag."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "…것 같아요",
+        "제 생각에는…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "좋은 것 같아요.",
+      "why": "Korean hedges the clause ('seems like') rather than adding 'I think'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "저도요"
+      ],
+      "example_known": "Me neither.",
+      "example_target": "저도요.",
+      "why": "저도요 covers both 'me too' and 'me neither'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "좀",
+        "조금",
+        "아마",
+        "…것 같아요"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "좀 비싸요.",
+      "why": "좀 is the all-purpose softener, also used in requests."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "…씨는요?",
+        "어떻게 생각해요?",
+        "어때요?"
+      ],
+      "example_known": "What do you think?",
+      "example_target": "어떻게 생각해요?",
+      "why": "Name + 는요? or a subjectless question avoids the awkward 'you' (당신)."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "글쎄요…",
+        "근데…",
+        "잘 모르겠어요"
+      ],
+      "example_known": "Hmm, maybe…",
+      "example_target": "글쎄요…",
+      "why": "글쎄요 signals polite doubt without saying no."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "그래서",
+        "그런데/근데",
+        "아, 맞다!",
+        "사실"
+      ],
+      "example_known": "Oh, by the way…",
+      "example_target": "아, 맞다! 근데…",
+      "why": "Sentence-initial connectors work just like the English ones."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_final",
+      "label": "Verb comes last (SOV)",
+      "weight": 4,
+      "cue": "[요다]\\.?$",
+      "example": "저는 커피를 마셔요.",
+      "why": "English speakers wait for the verb early, and their output stalls when they must hold the verb until the end."
+    },
+    {
+      "id": "topic_vs_subject",
+      "label": "은/는 versus 이/가",
+      "weight": 4,
+      "cue": "[은는이가] ",
+      "example": "저는 학생이에요.",
+      "why": "English has no topic marker, so the choice between topic and subject feels arbitrary."
+    },
+    {
+      "id": "object_particle",
+      "label": "Object marker 을/를",
+      "weight": 3,
+      "cue": "[을를] ",
+      "example": "밥을 먹어요.",
+      "why": "English marks the object by word order alone, so learners forget the particle or pick the wrong allomorph."
+    },
+    {
+      "id": "dropped_subject",
+      "label": "Subjects and objects dropped",
+      "weight": 3,
+      "cue": "^[가-힣]+요[.?]?$",
+      "example": "가요?",
+      "why": "Learners keep inserting 'I' and 'you' (당신), which sounds odd or rude."
+    },
+    {
+      "id": "speech_levels",
+      "label": "Politeness endings",
+      "weight": 4,
+      "cue": "요|니다|습니까",
+      "example": "감사합니다 / 고마워요",
+      "why": "Register is built into every verb ending, a dimension English lacks."
+    },
+    {
+      "id": "descriptive_verbs",
+      "label": "Adjectives are verbs",
+      "weight": 3,
+      "cue": "[아어]요",
+      "example": "비싸요.",
+      "why": "Learners look for 'is' + adjective and do not expect adjectives to conjugate."
+    },
+    {
+      "id": "prenominal_modifiers",
+      "label": "Modifiers before the noun",
+      "weight": 4,
+      "cue": "[은는ㄴ] [가-힣]+",
+      "example": "어제 본 영화",
+      "why": "Relative clauses come before the noun and have no 'who/that', which reverses English order."
+    },
+    {
+      "id": "negative_question_answers",
+      "label": "Yes/no to negative questions",
+      "weight": 3,
+      "cue": "안 [가-힣]+요\\?",
+      "example": "안 가요? — 네, 안 가요.",
+      "why": "네 confirms the speaker's statement, so it maps to English 'no'."
+    },
+    {
+      "id": "two_number_systems",
+      "label": "Native and Sino-Korean numbers",
+      "weight": 4,
+      "cue": "[한두세네]\\s?[시개명살]|[일이삼사오]\\s?[분원]",
+      "example": "두 시 삼십 분",
+      "why": "Each system goes with different counters, so even telling the time needs both."
+    },
+    {
+      "id": "postpositions",
+      "label": "Postpositions not prepositions",
+      "weight": 3,
+      "cue": "에서|에 |으?로 ",
+      "example": "학교에서",
+      "why": "'In/at/to' come after the noun and are split into 에 and 에서."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "tense_consonants",
+      "label": "Tense ㄲㄸㅃㅆㅉ",
+      "weight": 5,
+      "cue": "[까-낗따-띻빠-삫싸-앃짜-찧]",
+      "example": "비싸요",
+      "why": "English has no tense series, so 싸 and 사 merge and meaning is lost."
+    },
+    {
+      "id": "aspirated_vs_lax",
+      "label": "Aspirated vs lax stops",
+      "weight": 4,
+      "cue": "[차-핗]",
+      "example": "탈 / 달",
+      "why": "English 'd' and 't' are both heard as aspirated, so the three-way contrast collapses."
+    },
+    {
+      "id": "lax_stop_voicing",
+      "label": "Lax stops voice between vowels",
+      "weight": 2,
+      "cue": "[아-힣][가-깋다-딯바-빟자-짛]",
+      "example": "아기",
+      "why": "The same letter sounds k- initially and g- medially, which confuses spelling-led learners."
+    },
+    {
+      "id": "eo_vowel",
+      "label": "ㅓ vs ㅗ",
+      "weight": 4,
+      "cue": "[어거너더러머버서저]",
+      "example": "서울 / 소",
+      "why": "ㅓ is an unrounded open-mid back vowel that English speakers replace with 'o' or 'uh'."
+    },
+    {
+      "id": "eu_vowel",
+      "label": "Unrounded ㅡ",
+      "weight": 3,
+      "cue": "[으그느드르므브스즈]",
+      "example": "크다",
+      "why": "No English equivalent; learners round it to 'oo'."
+    },
+    {
+      "id": "liquid_rl",
+      "label": "ㄹ as flap or l",
+      "weight": 3,
+      "cue": "[라러로루리르]|[을를]",
+      "example": "서울에",
+      "why": "ㄹ alternates between flap and l, so English r and l intrude."
+    },
+    {
+      "id": "unreleased_finals",
+      "label": "Unreleased final stops",
+      "weight": 3,
+      "cue": "[밥국학입집곳옷맛밖꽃]",
+      "example": "밥",
+      "why": "English speakers release or aspirate final consonants."
+    },
+    {
+      "id": "nasal_assimilation",
+      "label": "Nasalisation (합니다 → 함니다)",
+      "weight": 3,
+      "cue": "[습합]니다|국물|십만",
+      "example": "감사합니다",
+      "why": "Spelling misleads, and learners pronounce ㅂ as written."
+    },
+    {
+      "id": "liaison",
+      "label": "Resyllabification",
+      "weight": 2,
+      "cue": "있어|읽어|앉아|없어",
+      "example": "있어요 → 이써요",
+      "why": "Final consonants move onto the following vowel, which surprises spelling-led learners."
+    },
+    {
+      "id": "even_rhythm",
+      "label": "Syllable-timed rhythm",
+      "weight": 2,
+      "cue": "[가-힣]{4,}",
+      "example": "안녕하세요",
+      "why": "English stress-timing reduces syllables that Korean keeps full."
+    },
+    {
+      "id": "ui_diphthong",
+      "label": "ㅢ",
+      "weight": 2,
+      "cue": "의",
+      "example": "의사",
+      "why": "An unfamiliar glide whose pronunciation shifts with position."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "안 |못 |아니|지 않",
+      "note": "Pre-verbal 안/못 is easy, but nouns need 아니에요 and 못 adds an ability split."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "요\\?|까\\?",
+      "note": "Same form as the statement with rising intonation and no inversion, so it is easier than English."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "이에요|예요|입니다|아니에요",
+      "note": "It attaches to the noun, alternates 이에요/예요 after consonant/vowel, and is never used with adjectives."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "[았었였했]",
+      "note": "The 았/었/했 choice follows vowel harmony and contracts with the stem."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "있어|없어|있습|없습",
+      "note": "있어요/없어요 cover 'there is', 'have' and 'be at', which is one form for three English ones."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "에서|에 ",
+      "note": "Postpositions are needed, with 에 for location or goal and 에서 for where an action happens, a split English lacks."
+    }
+  },
+  "version": "0a31eae8227e",
+  "generated": {
+    "stage_key": "b472d74b7dcd152bb67c29fb379ddba7a4f962f8bc80cd428ed309d2a7cad6db",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

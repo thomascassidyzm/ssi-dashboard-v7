@@ -1,0 +1,520 @@
+{
+  "course_code": "fra_ca_for_eng",
+  "target_lang": "fra",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Je sais pas",
+        "Aucune idée",
+        "Je suis pas sûr"
+      ],
+      "example_known": "I don't know, sorry.",
+      "example_target": "Je sais pas, désolé.",
+      "why": "Quebec drops 'ne', so 'je sais pas' is one fixed chunk that is easy to say fast."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Pardon?",
+        "Comment?",
+        "Je comprends pas"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Pardon? Je comprends pas.",
+      "why": "'Pardon?' maps directly to English 'pardon?', and 'je comprends pas' uses the same no-'ne' negation."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Peux-tu répéter?",
+        "Pouvez-vous répéter?",
+        "Encore une fois?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Peux-tu répéter, s'il te plaît?",
+      "why": "French uses 'répéter' (repeat) rather than 'say again', and it is a recognisable cognate."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Plus lentement, s'il vous plaît",
+        "Peux-tu parler plus lentement?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Plus lentement, s'il vous plaît.",
+      "why": "'Plus lentement' works as a fixed unit, like 'more slowly'."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "J'apprends le français",
+        "Mon français est pas très bon",
+        "Juste un peu"
+      ],
+      "example_known": "I'm still learning, my French isn't very good.",
+      "example_target": "J'apprends encore, mon français est pas très bon.",
+      "why": "French has no progressive form, so the simple present 'j'apprends' covers 'I'm learning'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Comment on dit…?",
+        "C'est quoi le mot pour…?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Comment on dit « fork »?",
+      "why": "'On' is the general 'you', and 'comment on dit' is the standard frame for asking a word."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Tsé?",
+        "Tu comprends?",
+        "C'est ça?"
+      ],
+      "example_known": "It's far, you know?",
+      "example_target": "C'est loin, tsé?",
+      "why": "'Tsé' (tu sais) is the everyday Quebec 'you know?' tag."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "euh",
+        "ben",
+        "genre",
+        "fait que",
+        "là"
+      ],
+      "example_known": "Um, well, I mean, I was tired.",
+      "example_target": "Euh, ben, genre, j'étais fatigué.",
+      "why": "Say 'euh' instead of English 'um', which sounds foreign. 'Ben' and 'fait que' hold the turn the Quebec way."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Ça veut dire quoi?",
+        "C'est quoi, ça?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Ça veut dire quoi?",
+      "why": "Putting 'quoi' at the end avoids inversion and keeps English statement word order."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Je voudrais…",
+        "Je vais prendre…",
+        "Est-ce que je pourrais avoir…?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Je voudrais un café, s'il vous plaît.",
+      "why": "'Je voudrais' is one polite chunk, and 'je vais prendre' is the natural way to order."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Où est…?",
+        "C'est où, …?",
+        "Y a-tu un… proche?"
+      ],
+      "example_known": "Where's the bathroom?",
+      "example_target": "C'est où, la salle de bain?",
+      "why": "'C'est où' plus a noun is a fixed frame that avoids inversion."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "C'est combien?",
+        "Combien ça coûte?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "C'est combien?",
+      "why": "Two syllables after 'c'est', one fixed form for every price question."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Est-ce que je peux…?",
+        "Ça te dérange si…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Est-ce que je peux m'asseoir ici?",
+      "why": "'Est-ce que' turns any statement into a question without reordering."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Qu'est-ce qui se passe?",
+        "Quoi de neuf?",
+        "Ça va?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Qu'est-ce qui se passe?",
+      "why": "Learn it as one fixed chunk. 'Quoi de neuf?' covers the casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "s'il vous plaît",
+        "s'il te plaît",
+        "merci",
+        "bienvenue",
+        "pas de problème"
+      ],
+      "example_known": "Thanks! – No worries.",
+      "example_target": "Merci! – Bienvenue.",
+      "why": "Quebec answers 'merci' with 'bienvenue', and 'pas de problème' covers 'no worries'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "J'ai besoin de…",
+        "Il faut que je…",
+        "Je dois…"
+      ],
+      "example_known": "I need a taxi.",
+      "example_target": "J'ai besoin d'un taxi.",
+      "why": "Literally 'I have need of', so learn it as a chunk. Use 'je dois' plus an infinitive for 'I have to'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "À quelle heure…?",
+        "Quand…?",
+        "Ça prend combien de temps?"
+      ],
+      "example_known": "How long does it take?",
+      "example_target": "Ça prend combien de temps?",
+      "why": "Quebec says 'ça prend' (it takes) for durations, which mirrors the English structure."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Oui",
+        "Ouais",
+        "Exactement",
+        "C'est sûr",
+        "Certain"
+      ],
+      "example_known": "Yeah, totally.",
+      "example_target": "Ouais, c'est sûr.",
+      "why": "'C'est sûr' and 'certain' are the natural Quebec equivalents of 'totally'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Ouais",
+        "Ah oui?",
+        "Ouin",
+        "OK",
+        "Je vois"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "Ah oui? Je vois.",
+      "why": "Short and frequent. 'Ouin' is the Quebec 'yeah…'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Wow",
+        "Oh non",
+        "Cool",
+        "C'est le fun",
+        "Pour vrai?",
+        "Voyons donc!"
+      ],
+      "example_known": "Really? That's great!",
+      "example_target": "Pour vrai? C'est le fun!",
+      "why": "'C'est le fun' means 'that's great', and 'pour vrai?' means 'really?'. Both are very common Quebec chunks."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "hein?",
+        "non?",
+        "tsé?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Il fait froid, hein?",
+      "why": "One invariable tag, 'hein?', replaces every English tag question."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Je pense que…",
+        "À mon avis…",
+        "Je trouve que…"
+      ],
+      "example_known": "I think it's expensive.",
+      "example_target": "Je pense que c'est cher.",
+      "why": "Always keep 'que' after 'je pense', which English lets you drop."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Moi aussi",
+        "Moi non plus",
+        "Pareil"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Moi aussi. / Moi non plus.",
+      "why": "Uses the stressed pronoun 'moi', mapping directly onto 'me too' and 'me neither'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "un peu",
+        "genre",
+        "comme",
+        "peut-être",
+        "juste"
+      ],
+      "example_known": "It's kind of expensive.",
+      "example_target": "C'est un peu cher.",
+      "why": "'Un peu' and 'genre' do the work of 'kind of' and 'sort of'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Pis toi?",
+        "Et toi?",
+        "Qu'est-ce que t'en penses?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "Pis toi?",
+      "why": "'Pis toi?' is the everyday Quebec 'and you?'."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Pas vraiment",
+        "Je sais pas…",
+        "Ouais, mais…",
+        "Peut-être, mais…"
+      ],
+      "example_known": "Yeah but… not really.",
+      "example_target": "Ouais, mais… pas vraiment.",
+      "why": "These map one-to-one onto the English hedges."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "fait que",
+        "en tout cas",
+        "en fait",
+        "au fait",
+        "pis",
+        "ah"
+      ],
+      "example_known": "So, anyway, actually I left.",
+      "example_target": "Fait que, en tout cas, en fait je suis parti.",
+      "why": "'Fait que' (said 'faque') is the Quebec 'so', and 'en tout cas' is 'anyway'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "ne_drop",
+      "label": "Negation without 'ne'",
+      "weight": 3,
+      "cue": "(^|\\s)(sais|comprends|veux|peux|est|suis|ai) pas",
+      "example": "Je veux pas.",
+      "why": "Only 'pas' after the verb carries the negation, which is easy to miss in fast speech."
+    },
+    {
+      "id": "tu_question_particle",
+      "label": "-tu yes/no particle",
+      "weight": 3,
+      "cue": "-tu\\?|\\stu\\?",
+      "example": "C'est-tu loin?",
+      "why": "'-tu' marks a question even when the subject isn't 'you', so English speakers misread it as 'you'."
+    },
+    {
+      "id": "contractions",
+      "label": "Heavy spoken contractions",
+      "weight": 4,
+      "cue": "\\b(chu|chus|tsé|faque|y'a|t'es|j'sais)\\b",
+      "example": "Chu fatigué.",
+      "why": "'Chu' (je suis) and 'tsé' (tu sais) sound nothing like their written forms."
+    },
+    {
+      "id": "il_as_y",
+      "label": "'il' pronounced 'y'",
+      "weight": 3,
+      "cue": "(^|\\s)y (est|a|va|fait)",
+      "example": "Y est parti.",
+      "why": "'Il' is reduced to 'y', which clashes with the place pronoun 'y'."
+    },
+    {
+      "id": "on_we",
+      "label": "'on' = we",
+      "weight": 3,
+      "cue": "(^|\\s)on\\s",
+      "example": "On va au cinéma.",
+      "why": "English speakers hear 'one' or 'someone' and miss that it means 'we'."
+    },
+    {
+      "id": "object_clitics",
+      "label": "Object pronouns before the verb",
+      "weight": 4,
+      "cue": "(^|\\s)(le|la|les|lui|leur|me|te|en|y) \\w+",
+      "example": "Je le connais.",
+      "why": "English puts the object after the verb, so 'je le connais' feels backwards to produce."
+    },
+    {
+      "id": "tu_vous",
+      "label": "tu/vous choice",
+      "weight": 2,
+      "cue": "\\b(tu|vous|te|toi)\\b",
+      "example": "Peux-tu m'aider?",
+      "why": "English has one 'you'. Quebec leans heavily on 'tu', even with strangers."
+    },
+    {
+      "id": "false_friends",
+      "label": "Quebec false friends",
+      "weight": 2,
+      "cue": "\\b(char|blonde|chum|actuellement|bienvenue|magasiner)\\b",
+      "example": "Ma blonde a un char.",
+      "why": "'Blonde' means girlfriend, 'char' means car, 'actuellement' means currently."
+    },
+    {
+      "id": "etre_auxiliary",
+      "label": "être as past auxiliary",
+      "weight": 3,
+      "cue": "(^|\\s)(suis|es|est|sont|chu) (allé|parti|venu|arrivé|resté)",
+      "example": "Je suis allé à Montréal.",
+      "why": "'Je suis allé' looks like 'I am gone', not 'I went'."
+    },
+    {
+      "id": "ca_fait_duration",
+      "label": "ça fait + time",
+      "weight": 2,
+      "cue": "ça fait \\w+ (ans|jours|mois|heures|minutes|semaines)",
+      "example": "Ça fait deux ans que j'habite ici.",
+      "why": "The present tense plus 'ça fait' means 'I have lived here for two years'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "front_rounded_u",
+      "label": "French u /y/",
+      "weight": 4,
+      "cue": "[^oe]u",
+      "example": "tu, sur",
+      "why": "English has no front rounded vowel, so 'tu' comes out as 'too'."
+    },
+    {
+      "id": "nasal_vowels",
+      "label": "Nasal vowels",
+      "weight": 4,
+      "cue": "(an|en|on|in|un|ain|ein)(\\s|$|[^aeiouyn])",
+      "example": "un bon vin blanc",
+      "why": "English speakers pronounce the n or m instead of nasalising the vowel."
+    },
+    {
+      "id": "uvular_r",
+      "label": "Uvular r",
+      "weight": 3,
+      "cue": "r",
+      "example": "rouge, merci",
+      "why": "The English approximant r makes the speaker sound immediately foreign."
+    },
+    {
+      "id": "affrication_ti_di",
+      "label": "ti/di → tsi/dzi",
+      "weight": 2,
+      "cue": "(t|d)(i|u|y)",
+      "example": "tu dis",
+      "why": "Quebec says 'tsu dzis'. Learners must expect it in listening and can copy it."
+    },
+    {
+      "id": "lax_high_vowels",
+      "label": "Laxed i/u/ou in closed syllables",
+      "weight": 2,
+      "cue": "(i|u|ou)(t|p|k|c|s|l)e?(\\s|$)",
+      "example": "petite, toute",
+      "why": "Quebec 'petite' has a lax vowel, close to 'p'tsɪt', which differs from textbook French."
+    },
+    {
+      "id": "diphthongized_long_vowels",
+      "label": "Diphthongised long vowels",
+      "weight": 2,
+      "cue": "(ère|ête|aise|ore|eur)",
+      "example": "père, fête",
+      "why": "Quebec 'père' sounds like 'paère', which hurts recognition rather than production."
+    },
+    {
+      "id": "silent_finals",
+      "label": "Silent final consonants",
+      "weight": 3,
+      "cue": "[tdspxz](\\s|$|[.,!?])",
+      "example": "ils sont petits",
+      "why": "English speakers read the final letters aloud."
+    },
+    {
+      "id": "eu_vowels",
+      "label": "eu/œ vowels",
+      "weight": 3,
+      "cue": "(eu|œu)",
+      "example": "deux, sœur",
+      "why": "These are rounded front mid vowels that do not exist in English."
+    },
+    {
+      "id": "ou_vs_u",
+      "label": "ou vs u contrast",
+      "weight": 3,
+      "cue": "(ou|u)",
+      "example": "tout / tu",
+      "why": "English speakers merge the two, which confuses 'dessous' and 'dessus'."
+    },
+    {
+      "id": "no_word_stress",
+      "label": "Phrase-final stress",
+      "weight": 2,
+      "cue": "\\w+ \\w+",
+      "example": "Je comprends pas.",
+      "why": "English stresses each word. French stresses only the last syllable of the phrase."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)pas(\\s|$|[.,!?])",
+      "note": "Spoken Quebec uses just verb + 'pas' with no 'ne' and no do-support, which is easy once heard."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "\\?|est-ce que|-tu",
+      "note": "Rising intonation on a statement works. 'Est-ce que' and '-tu' are optional add-ons, with no inversion needed."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "(^|\\s)(suis|es|est|sommes|êtes|sont|chu|c'est)(\\s|$)",
+      "note": "'Être' is irregular but frequent. 'C'est' covers most 'it's' sentences."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(^|\\s)(ai|as|a|avons|avez|ont|suis|est|sont)\\s+\\S+(é|i|u|is|it)(\\s|$|[.,!?])",
+      "note": "The passé composé needs an avoir/être choice plus a participle, and the être verbs trip learners up."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "il y a|y'a|y a",
+      "note": "'Y'a' is one chunk for 'there is/are', and it also means 'ago'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(^|\\s)(à|au|aux|en|chez|dans)\\s",
+      "note": "Choosing between à, au, en and chez with places and genders has no clean English mapping."
+    }
+  },
+  "version": "a0cd3ed15875",
+  "generated": {
+    "stage_key": "21c510ce97f16be25e8b7aaa863bd904b505a52efeeed10b70bb355c2272a9f7",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

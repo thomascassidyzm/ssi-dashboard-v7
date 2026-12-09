@@ -81,6 +81,10 @@ const TOKENS_DIR = path.join(CLAUDE_CONFIG_DIR, 'tokens')
  */
 const OVERSPILL_DIR = path.join(CLAUDE_CONFIG_DIR, 'tokens-overspill')
 const DEFAULT_EMAIL = 'claude@saysomethingin.com'
+// KAI-GMAIL FIRST (Tom 2026-12-08, cs #613: "Kai needs his work to go to Kai-Gmail rather than claude@"). Popty's
+// builds and APPLY are Kai's work, so kai-gmail takes every spawn while its week is below full and it is not steered
+// avoid; claude@ is the fallback once kai-gmail is spent. A Control panel hammer still wins (Tom's live steer).
+const FIRST_EMAIL = (process.env.SSI_CLAUDE_FIRST_EMAIL || 'kai.claude@saysomethingin.com').toLowerCase()
 const WEEK_H = 168
 // Points a bulk run may run AHEAD of an account's pro-rata share of the week before it is held. Small enough
 // that a run cannot eat a week in a day (4 Nov: 76 points in eight hours), big enough not to stutter.
@@ -134,9 +138,16 @@ function steers() {
 function readToken(file) {
   try { return fs.readFileSync(file, 'utf8').trim() || null } catch { return null }
 }
+// THE SSi PAIR WITHOUT A tokens/ DIR (cs #613, 2026-12-08): on watson-1 tokens/ had gone, so the pick saw no
+// candidates and EVERY spawn billed claude@'s default token — kai-gmail never took a Popty build. With no tokens/
+// entries the pair is read straight from the surface's own account dirs (a sibling of this config dir).
+const PAIR_DIRS = { 'claude@saysomethingin.com': 'account-3', 'kai.claude@saysomethingin.com': 'kai-gmail' }
 function candidates(dir = TOKENS_DIR) {
   let names = []
   try { names = fs.readdirSync(dir).filter((n) => n.includes('@')) } catch {}
+  if (!names.length && dir === TOKENS_DIR) {
+    return Object.entries(PAIR_DIRS).map(([email, d]) => ({ email, file: path.join(path.dirname(CLAUDE_CONFIG_DIR), d, '.cs-oauth-token') }))
+  }
   return names.map((email) => ({ email: email.toLowerCase(), file: path.join(dir, email) }))
 }
 
@@ -181,11 +192,13 @@ function pickAccount(cands, { usage = {}, steer = {}, now = Date.now(), full = {
   const g = (c) => usage[c.email] || usage[Object.keys(usage).find((k) => k.toLowerCase() === c.email)] || null
   const pct = (c) => weeklyPct(g(c))
   const known = cands.filter((c) => pct(c) !== null)
-  if (!known.length) return cands.find((c) => c.email === DEFAULT_EMAIL) || cands[0]
+  const first = cands.find((c) => c.email === FIRST_EMAIL)
+  if (!known.length) return first || cands.find((c) => c.email === DEFAULT_EMAIL) || cands[0]
   // HAMMER = FILL IT UNTIL IT RUNS OUT (Tom 2026-10-27 #337, restated 2026-11-04 for the weekly gauge): the
   // least-filled hammer first, so two hammers fill equally.
   const hammers = known.filter((c) => steer[c.email] === 'hammer' && pct(c) < fullPctOf(c.email, full))
   if (hammers.length) return [...hammers].sort((a, b) => pct(a) - pct(b) || (b.email === DEFAULT_EMAIL) - (a.email === DEFAULT_EMAIL))[0]
+  if (first && steer[first.email] !== 'avoid' && (pct(first) === null || pct(first) < fullPctOf(first.email, full))) return first
   const narrow = (set, pred) => { const k = set.filter(pred); return k.length ? k : set }
   let pool = narrow(known, (c) => pct(c) < fullPctOf(c.email, full))
   pool = narrow(pool, (c) => steer[c.email] !== 'avoid')
@@ -327,4 +340,4 @@ function claudeConfigExport(opts) {
   return claudeSpawnSetup(opts).exportCmd
 }
 
-module.exports = { readUsage, liveCandidates, CLAUDE_CONFIG_DIR, claudeEnv, claudeSpawnEnv, claudeConfigExport, claudeSpawnSetup, pickSpawnAccount, alternativeAccount, pickAccount, pacedNow, bulkPace, weeklyPct, readReserves, fullPctOf, weeklyShare, candidates, PACE_SLACK_PCT, WEEKLY_FULL_PCT, BG_WAIT_CEILING_MS }
+module.exports = { FIRST_EMAIL, readUsage, liveCandidates, CLAUDE_CONFIG_DIR, claudeEnv, claudeSpawnEnv, claudeConfigExport, claudeSpawnSetup, pickSpawnAccount, alternativeAccount, pickAccount, pacedNow, bulkPace, weeklyPct, readReserves, fullPctOf, weeklyShare, candidates, PACE_SLACK_PCT, WEEKLY_FULL_PCT, BG_WAIT_CEILING_MS }

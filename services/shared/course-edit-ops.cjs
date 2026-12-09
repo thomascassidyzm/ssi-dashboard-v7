@@ -96,7 +96,7 @@ class EditOpError extends Error {
 const OP_HELP = {
   'seed.update':   { key: 'seed_number', set: UPDATABLE.course_seeds },
   'lego.update':   { key: 'lego_id (S0001L02) or id (uuid)', set: UPDATABLE.course_legos,
-                     tiles: 'when known_text or target_text changes, every phrase tile in the course naming this slot is recomputed in the same transaction (results[] op "tiles.refresh"; the undo restores them). Same for lego.insert and lego.delete. A DRY RUN SKIPS the refresh (tiles.refresh skipped:true) unless the body carries "previewTiles": true; an apply always refreshes.' },
+                     tiles: 'when target_text changes, every phrase tile in the course naming this slot is recomputed in the same transaction (results[] op "tiles.refresh"; the undo restores them). When ONLY known_text changes, nothing is re-tiled: the English gloss on blocks naming this slot is updated (op "tiles.gloss"). Same for lego.insert and lego.delete. A DRY RUN SKIPS the refresh (tiles.refresh skipped:true) unless the body carries "previewTiles": true; an apply always refreshes.' },
   'phrase.update': { key: 'phrase_id', set: UPDATABLE.course_practice_phrases },
   'phrase.insert': { row: 'full course_practice_phrases row; id must start "<course>:"',
                      copy_of: 'optional {course, id}: a verbatim copy of that course\'s phrase; may carry its empty side, refused unless seed_number/lego_index/role/texts match it' },
@@ -116,7 +116,8 @@ const OP_HELP = {
   'audio.link':    { key: 'target: seed|lego|phrase + seed_number|lego_id|phrase_id', slot: SLOTS,
                      audio_id: 'course_audio id, or null to unlink',
                      note: 'refused unless the clip speaks the row\'s words (normalize_text); allow_text_mismatch:true overrides. presentation is exempt.' },
-  'audio.update':  { key: 'audio_id', set: UPDATABLE.course_audio },
+  'audio.update':  { key: 'audio_id', set: UPDATABLE.course_audio,
+                     pin: 'a rerecord_wanted with pin_top:true (\'Record these first\') is refused without reason: one short line (max 80) the reader sees under the line; longer account in reason_detail; pinned_at (ISO date) stamped today when absent (cs #633·AQ)' },
   'audio.spoken':  { key: 'audio_id', spoken_text: 'the words the clip SAYS where they differ from its text (or null to remove)', basis: 'the evidence', note: 'clip_spoken_text, pinned to the clip\'s current audio_revision; every reuse path then refuses the clip for its text (cs #160·AI)' },
   'gender.update': { key: 'id', set: UPDATABLE.course_gender_expansions },
   'gender.insert': { row: 'course_gender_expansions row (id optional)' },
@@ -125,6 +126,26 @@ const OP_HELP = {
   ...podEditOps.POD_OP_HELP,
   common: { expect: '{column: value} before-state assertion; drift aborts the whole request' },
 };
+
+/**
+ * A PIN CARRIES ITS REASON (Aran, 2026-12-07, cs #633·AQ: "Y" to showing why a line is back on 'Record these
+ * first'). A re-record want with `pin_top: true` puts a line at the top of a reader's booth; the booth draws
+ * `reason` under it as "<reason> · <D Mon>" so a pinned line never looks like a bug (#627·AQ found 12 deliberate
+ * pins with nothing saying why). So a pin is refused without a short plain `reason` (the booth line; a longer
+ * account goes in `reason_detail`), and is stamped `pinned_at` (ISO date, today UTC) when it carries none.
+ * An undo (restore:true) puts a want back exactly as it was and is never checked. Returns the want to write.
+ */
+const PIN_REASON_MAX = 80;
+function checkPin(want, index, today = new Date().toISOString().slice(0, 10)) {
+  if (!want || typeof want !== 'object' || want.pin_top !== true) return want;
+  const reason = typeof want.reason === 'string' ? want.reason.trim() : '';
+  if (!reason) throw new EditOpError(index, 'a pin (rerecord_wanted.pin_top) needs rerecord_wanted.reason: one short plain line the reader sees under the pinned line, e.g. "Built-in mic, Tom judged unusable"', 'PIN_NEEDS_REASON');
+  if (reason.length > PIN_REASON_MAX) throw new EditOpError(index, `a pin's reason is the one line the reader sees (max ${PIN_REASON_MAX} characters, this is ${reason.length}); put the longer account in rerecord_wanted.reason_detail`, 'PIN_REASON_TOO_LONG');
+  if (want.pinned_at != null && !(typeof want.pinned_at === 'string' && /^\d{4}-\d{2}-\d{2}/.test(want.pinned_at) && !Number.isNaN(Date.parse(want.pinned_at)))) {
+    throw new EditOpError(index, 'rerecord_wanted.pinned_at must be an ISO date (2026-12-02) when given', 'PIN_BAD_DATE');
+  }
+  return { ...want, reason, pinned_at: want.pinned_at || today };
+}
 
 /** Resolve one op into { table, kind, where, set|row, ... }. Pure; throws EditOpError. */
 function planOp(op, index, courseCode) {
@@ -267,7 +288,9 @@ function planOp(op, index, courseCode) {
     }
     case 'audio.update': {
       if (!UUID_RE.test(String(op.audio_id || ''))) throw new EditOpError(index, 'audio.update needs audio_id (uuid)');
-      return { ...base, table: 'course_audio', kind: 'update', where: { course_code: courseCode, id: op.audio_id }, set: needSet('course_audio') };
+      const set = needSet('course_audio');
+      if (!base.restore && set.rerecord_wanted) set.rerecord_wanted = checkPin(set.rerecord_wanted, index);
+      return { ...base, table: 'course_audio', kind: 'update', where: { course_code: courseCode, id: op.audio_id }, set };
     }
     case 'audio.spoken': {
       // The words a clip SAYS where they are not its label (clip_spoken_text; cs #160·AI, shared/clip-spoken-words.cjs).
@@ -436,7 +459,8 @@ function undoFor(plan, before, after, opName) {
     if (!same(before[c], after[c])) set[c] = before[c] instanceof Date ? before[c].toISOString() : before[c];
   }
   if (!Object.keys(set).length) return null;
-  return { op: updOp, ...keyOf(after), set };
+  // An audio undo puts a want back exactly as it was, an old pin with no reason included (checkPin skips a restore).
+  return { op: updOp, ...keyOf(after), set, ...(plan.table === 'course_audio' ? { restore: true } : {}) };
 }
 
 /**
@@ -460,6 +484,8 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
   // Tiles follow the LEGO (cs #937): slots whose LEGO this batch changed (text edit, delete, insert),
   // and phrases whose decomposition the batch set itself or deleted (never second-guessed).
   const changedSlots = new Set();
+  const retiled = new Set();
+  const glossSlots = new Map(); // slot -> {from, to}: English-only LEGO edits (gloss refresh, no re-tile)
   const twinChecks = []; // cs #273: phrases to judge for question twins once every op of the batch has run
   const decompositionDecided = new Set();
   let committed = false;
@@ -636,6 +662,13 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
           for (const [c, v] of Object.entries(plan.set)) (AUDIO_COLS.includes(c) ? audioSet : textSet)[c] = v;
           const stamp = evId && 'last_edit_event_id' in before ? { last_edit_event_id: evId } : {};
           await updateRow(client, t, plan.table, where, { ...textSet, ...stamp });
+          // Punctuation-only Welsh edit: re-fit the stored tiles so they still spell the phrase (cs #368·AR);
+          // links untouched, a word change leaves them as stored. Read back into `after`, so the undo carries it.
+          if (plan.table === 'course_practice_phrases' && 'target_text' in textSet && !('decomposition' in plan.set)
+              && !same(before.target_text, textSet.target_text)) {
+            const refit = decompositionRefresh.refitTilesToPunctuation(before.decomposition, textSet.target_text);
+            if (refit) await updateRow(client, t, plan.table, where, { decomposition: refit });
+          }
           await updateRow(client, t, plan.table, where, audioSet);
           after = (await selectRow(client, plan.table, where))[0];
         }
@@ -644,8 +677,15 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
       const row = after || before;
       if (plan.table === 'course_legos') {
         const slot = row.lego_id || legoIdOf(row.seed_number, row.lego_index);
-        const textMoved = !before || !after || !same(before.target_text, after.target_text) || !same(before.known_text, after.known_text);
-        if (textMoved) changedSlots.add(slot);
+        // WELSH TILES FOLLOW THE WELSH (job #298·AQ, event 70a926b2): tiling segments and links a phrase by TARGET
+        // text only; known_text is never matched, only copied into each block's `known` gloss (phrase-decomposer
+        // decompose()). So an English-only LEGO edit (Deborah's comma "yes that's" -> "yes, that's") must NOT
+        // re-tile: a from-scratch recompute re-resolved 10 of 34 North phrases with today's decomposer and lost a
+        // correct link (S1189L01U04 "ga i ofyn" -> S1119L01). An insert, delete or Welsh change re-tiles fully;
+        // an English-only change only rewrites the gloss on the blocks that name this slot.
+        const targetMoved = !before || !after || !same(before.target_text, after.target_text);
+        if (targetMoved) changedSlots.add(slot);
+        else if (!same(before.known_text, after.known_text)) glossSlots.set(slot, { from: before.known_text, to: after.known_text });
       }
       if (plan.table === 'course_practice_phrases' && (!after || (plan.set && 'decomposition' in plan.set))) decompositionDecided.add(row.id);
       if (row.seed_number) touched.seed_numbers.add(row.seed_number);
@@ -683,12 +723,30 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
       const r = await decompositionRefresh.refreshTilesForSlots(client, courseCode, [...changedSlots],
         { skipPhraseIds: decompositionDecided, eventId: evId });
       for (const w of r.rewritten) {
-        touched.phrase_ids.add(w.id);
+        touched.phrase_ids.add(w.id); retiled.add(w.id);
         undo.unshift({ op: 'phrase.update', phrase_id: w.id, set: { decomposition: w.before, decomposition_course_version: w.beforeVersion } });
       }
       results.push({ index: null, op: 'tiles.refresh', key: { lego_ids: [...changedSlots] }, considered: r.considered,
         rewritten: r.rewritten.map(w => ({ phrase_id: w.id, before: w.before, after: w.after })),
         needs_a_person: r.unlocatable, changed: r.rewritten.length > 0 });
+    }
+
+    // English-only LEGO edits: the gloss on each block naming the slot follows the new English; Welsh segments and
+    // links stay exactly as stored. Same dry-run gate as the re-tile above. A phrase this batch already re-tiled
+    // or set explicitly is left alone (its tiles were just computed with the current English).
+    for (const s of changedSlots) glossSlots.delete(s);
+    if (glossSlots.size && !apply && !previewTiles) {
+      results.push({ index: null, op: 'tiles.gloss', key: { lego_ids: [...glossSlots.keys()] }, skipped: true,
+        note: 'dry run: gloss refresh not previewed; send "previewTiles": true to preview it. An apply always refreshes.', changed: false });
+    } else if (glossSlots.size) {
+      const skip = new Set([...decompositionDecided, ...retiled]);
+      const r = await decompositionRefresh.refreshGlossesForSlots(client, courseCode, glossSlots, { skipPhraseIds: skip, eventId: evId });
+      for (const w of r.rewritten) {
+        touched.phrase_ids.add(w.id);
+        undo.unshift({ op: 'phrase.update', phrase_id: w.id, set: { decomposition: w.before } });
+      }
+      results.push({ index: null, op: 'tiles.gloss', key: { lego_ids: [...glossSlots.keys()] }, considered: r.considered,
+        rewritten: r.rewritten.map(w => ({ phrase_id: w.id, before: w.before, after: w.after })), changed: r.rewritten.length > 0 });
     }
 
     if (apply) { await client.query('COMMIT'); committed = true; }
@@ -747,7 +805,7 @@ function summarise(row, plan) {
 
 const { triggerApprovalFor, approverOf } = require('./human-take-guard.cjs');
 
-module.exports = { planOp, planOps, runPlans, undoFor, OP_HELP, UPDATABLE, EditOpError, MAX_OPS };
+module.exports = { planOp, planOps, runPlans, undoFor, checkPin, OP_HELP, UPDATABLE, EditOpError, MAX_OPS };
 
 /**
  * The live-course gate for STRUCTURAL ops (lego.insert, lego.delete, lego.reorder). They move the

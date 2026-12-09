@@ -1,0 +1,239 @@
+{
+  "course_code": "cym_sv2_for_eng",
+  "event_id": "1560ffa3-c720-4d30-8da3-8830bf284425",
+  "actor": "deborah-watson-dim-diolch-1207",
+  "created_at": "2026-12-07T15:25:11.507Z",
+  "how_to_undo": "POST /api/production/cym_sv2_for_eng/edit-batch {\"undo_file\":\"2026-12-07T15-25-11-506Z-1560ffa3-c720-4d30-8da3-8830bf284425.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1360L02U06",
+      "set": {
+        "known_text": "no thank you I don’t need anything else today",
+        "target_text": "dim diolch dw i ddim angen unrhyw beth arall heddiw"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1273L02U01",
+      "set": {
+        "known_text": "no thank you I don’t want too much work next week",
+        "target_text": "dim diolch dw i ddim yn moyn gormod o waith wythnos nesa’"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1181L03U06",
+      "set": {
+        "known_text": "no thank you I have to take my mother to the doctor tomorrow afternoon",
+        "target_text": "dim diolch mae rhaid i fi fynd â fy mam at y meddyg prynhawn ’fory"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1173L04U06",
+      "set": {
+        "known_text": "no thank you I’m going to cope on my own",
+        "target_text": "dim diolch dw i’n mynd i ymdopi ar fy mhen fy hunan"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1173L03U01",
+      "set": {
+        "known_text": "no thank you I’ll be able to cope",
+        "target_text": "dim diolch bydda i’n gallu ymdopi"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1173L01U06",
+      "set": {
+        "known_text": "no thank you we don’t need a little more time",
+        "target_text": "dim diolch so ni angen ychydig mwy o amser"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1173L01U05",
+      "set": {
+        "known_text": "no thank you I won’t be able to come next month",
+        "target_text": "dim diolch fydda i ddim yn gallu dod mis nesa’"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1173L01U02",
+      "set": {
+        "known_text": "no thank you she doesn’t want anything this afternoon",
+        "target_text": "dim diolch dyw hi ddim yn moyn unrhyw beth prynhawn ’ma"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1173L01B02",
+      "set": {
+        "known_text": "no thank you everything is okay",
+        "target_text": "dim diolch mae popeth yn iawn"
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S1173L01B01",
+      "set": {
+        "known_text": "no thank you I’m not ready",
+        "target_text": "dim diolch dw i ddim yn barod"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "f8933710-e9b4-4dbd-b564-829ab6ee395d",
+      "set": {
+        "text": "dim diolch dw i ddim angen unrhyw beth arall heddiw"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "8b111179-64f6-4eaf-9e8e-2dcf35cce187",
+      "set": {
+        "text": "no thank you I don’t need anything else today"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "77538026-0357-462a-8486-4328127358af",
+      "set": {
+        "text": "dim diolch dw i ddim yn moyn gormod o waith wythnos nesa’"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "b0458ec7-8753-49c0-8c63-29c2b5cc51e4",
+      "set": {
+        "text": "no thank you I don’t want too much work next week"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0d7fdfb0-441f-42d3-839d-e13ea80e0c7c",
+      "set": {
+        "text": "dim diolch mae rhaid i fi fynd â fy mam at y meddyg prynhawn ’fory"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "026d4ac8-a924-4b8a-9142-dee5aa374069",
+      "set": {
+        "text": "no thank you I have to take my mother to the doctor tomorrow afternoon"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "809be524-6857-4058-a260-cd8b8ebb6575",
+      "set": {
+        "text": "dim diolch dw i’n mynd i ymdopi ar fy mhen fy hunan"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "7f356c7b-0ed9-40ba-b2c3-f079476a7524",
+      "set": {
+        "text": "no thank you I’m going to cope on my own"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "55e0cf0e-4bbd-44ad-8298-2737703d8d51",
+      "set": {
+        "text": "dim diolch bydda i’n gallu ymdopi"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "77de17e8-f6e6-48b8-ace2-0db2299016ee",
+      "set": {
+        "text": "no thank you I’ll be able to cope"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "d8020145-3628-4298-a3d9-3dbb3eac6b2b",
+      "set": {
+        "text": "dim diolch so ni angen ychydig mwy o amser"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "6d53c74b-a75c-45d1-869d-6a8a1cc45d76",
+      "set": {
+        "text": "no thank you we don’t need a little more time"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "850f5310-9e00-44cc-87c9-81cfe6852ec1",
+      "set": {
+        "text": "dim diolch fydda i ddim yn gallu dod mis nesa’"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "009a9657-460a-4fef-bff2-4ffa20ff0c58",
+      "set": {
+        "text": "no thank you I won’t be able to come next month"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "4e0d01d6-1330-4afd-8bc6-54455ccdecc9",
+      "set": {
+        "text": "dim diolch dyw hi ddim yn moyn unrhyw beth prynhawn ’ma"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "0b85980a-9501-4235-80c4-8c8e0076884c",
+      "set": {
+        "text": "no thank you she doesn’t want anything this afternoon"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "3a302b68-2251-4d82-9f0f-a695a1179101",
+      "set": {
+        "text": "dim diolch mae popeth yn iawn"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "88cbf0ea-a695-4045-bcc9-568547d2b34c",
+      "set": {
+        "text": "no thank you everything is okay"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1d6ed767-72f7-4f1b-8dfd-ed7372d7afac",
+      "set": {
+        "text": "dim diolch dw i ddim yn barod"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "8eabc9fe-c432-427f-ad8d-08abc64da66f",
+      "set": {
+        "text": "no thank you I’m not ready"
+      }
+    }
+  ]
+}

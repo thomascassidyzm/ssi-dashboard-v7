@@ -1,0 +1,536 @@
+{
+  "course_code": "eng_for_pan",
+  "target_lang": "eng",
+  "known_lang": "pan",
+  "known_profile_version": "3561c0ad601b",
+  "pragmatic_map": [
+    {
+      "id": "pata_nahin",
+      "target_forms": [
+        "I don't know",
+        "No idea"
+      ],
+      "example_known": "ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ।",
+      "example_target": "I don't know.",
+      "why": "Learn it as one fixed chunk; English uses 'I' as the subject, not 'to me'."
+    },
+    {
+      "id": "samajh_nahin_aai",
+      "target_forms": [
+        "Sorry, I don't understand",
+        "I didn't get that"
+      ],
+      "example_known": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਲੱਗੀ।",
+      "example_target": "Sorry, I don't understand.",
+      "why": "One fixed chunk with 'I' as subject; 'sorry' adds the softness that ਜੀ gives."
+    },
+    {
+      "id": "repeat_ji_hain",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Can you say that again?"
+      ],
+      "example_known": "ਜੀ? ਫੇਰ ਦੱਸਿਓ।",
+      "example_target": "Sorry? Can you say that again?",
+      "why": "A bare 'What?' or 'Huh?' sounds rude; one rising 'Sorry?' does the same job politely."
+    },
+    {
+      "id": "hauli_bolo",
+      "target_forms": [
+        "Slowly, please",
+        "Can you speak more slowly, please?"
+      ],
+      "example_known": "ਜ਼ਰਾ ਹੌਲੀ ਬੋਲੋ ਜੀ।",
+      "example_target": "Slowly, please.",
+      "why": "Two words with 'please' carry both the request and the politeness."
+    },
+    {
+      "id": "sikh_reha_haan",
+      "target_forms": [
+        "I'm learning English",
+        "My English is not very good"
+      ],
+      "example_known": "ਮੈਂ ਸਿੱਖ ਰਿਹਾ ਹਾਂ।",
+      "example_target": "I'm learning English.",
+      "why": "Men and women say the same form, because English verbs carry no gender."
+    },
+    {
+      "id": "samjhe_check",
+      "target_forms": [
+        "Okay?",
+        "Is that clear?",
+        "Do you understand?"
+      ],
+      "example_known": "ਸਮਝ ਆਈ? ਠੀਕ ਆ?",
+      "example_target": "Okay?",
+      "why": "A rising 'Okay?' is easy to say and friendly; a bare 'Understand?' can sound bossy."
+    },
+    {
+      "id": "kiven_kahinda",
+      "target_forms": [
+        "What's this called?",
+        "How do you say … in English?"
+      ],
+      "example_known": "ਇਹਨੂੰ ਕੀ ਕਹਿੰਦੇ ਨੇ?",
+      "example_target": "What's this called?",
+      "why": "Learn it as one chunk and point at the object; no grammar needs to be built."
+    },
+    {
+      "id": "filler_matlab",
+      "target_forms": [
+        "I mean…",
+        "um…",
+        "what's the word…",
+        "you know…"
+      ],
+      "example_known": "ਮਤਲਬ… ਉਹ ਕੀ ਕਹਿੰਦੇ ਨੇ…",
+      "example_target": "I mean… what's the word…",
+      "why": "These fillers do the same job, holding your turn while you search for a word."
+    },
+    {
+      "id": "ji_honorific",
+      "target_forms": [
+        "please",
+        "thank you",
+        "Yes, please",
+        "No, thank you",
+        "sir",
+        "madam"
+      ],
+      "example_known": "ਹਾਂ ਜੀ, ਨਹੀਂ ਜੀ।",
+      "example_target": "Yes, please. No, thank you.",
+      "why": "English has no ਜੀ, so respect comes from please/thank you and a soft tone."
+    },
+    {
+      "id": "mainu_chahida",
+      "target_forms": [
+        "I need …",
+        "I want …",
+        "I'd like …",
+        "Can I have …?"
+      ],
+      "example_known": "ਮੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ।",
+      "example_target": "Can I have some water, please?",
+      "why": "English needs 'I' as the subject; 'Can I have…' is the safest polite request."
+    },
+    {
+      "id": "kithe_aa",
+      "target_forms": [
+        "Where is …?",
+        "Where's the …?"
+      ],
+      "example_known": "ਟਾਇਲਟ ਕਿੱਥੇ ਆ?",
+      "example_target": "Where's the toilet?",
+      "why": "The question word comes first, which is the reverse of Punjabi order."
+    },
+    {
+      "id": "kinne_da",
+      "target_forms": [
+        "How much is it?",
+        "How much?"
+      ],
+      "example_known": "ਇਹ ਕਿੰਨੇ ਦਾ?",
+      "example_target": "How much is it?",
+      "why": "One fixed chunk; no gender agreement is needed."
+    },
+    {
+      "id": "ki_gal_aa",
+      "target_forms": [
+        "What's wrong?",
+        "What happened?",
+        "What's going on?"
+      ],
+      "example_known": "ਕੀ ਗੱਲ ਆ? ਕੀ ਹੋਇਆ?",
+      "example_target": "What's wrong? What happened?",
+      "why": "Fixed chunks; choose by meaning (a problem vs an event)."
+    },
+    {
+      "id": "permission_subjunctive",
+      "target_forms": [
+        "Can I …?",
+        "May I …?"
+      ],
+      "example_known": "ਮੈਂ ਬੈਠ ਜਾਵਾਂ?",
+      "example_target": "Can I sit here?",
+      "why": "'Can I' plus the plain verb covers every 'shall I / may I' form."
+    },
+    {
+      "id": "zara_softener",
+      "target_forms": [
+        "… please",
+        "Can you …, please?",
+        "Could you …?"
+      ],
+      "example_known": "ਜ਼ਰਾ ਦਰਵਾਜ਼ਾ ਬੰਦ ਕਰ ਦਿਓ।",
+      "example_target": "Can you close the door, please?",
+      "why": "English softens with a question and 'please', not with a particle."
+    },
+    {
+      "id": "compound_verbs",
+      "target_forms": [
+        "plain verb + please",
+        "Have some",
+        "Go ahead",
+        "Take it"
+      ],
+      "example_known": "ਖਾ ਲਓ ਜੀ।",
+      "example_target": "Please, have some.",
+      "why": "English has no vector verbs; a plain verb plus 'please' or 'go ahead' does the job."
+    },
+    {
+      "id": "dative_states",
+      "target_forms": [
+        "I'm hungry",
+        "I'm cold",
+        "I'm tired",
+        "I'm sleepy"
+      ],
+      "example_known": "ਮੈਨੂੰ ਭੁੱਖ ਲੱਗੀ ਆ।",
+      "example_target": "I'm hungry.",
+      "why": "The pattern is I + am + adjective; the state is not something that 'strikes me'."
+    },
+    {
+      "id": "address_terms",
+      "target_forms": [
+        "Excuse me",
+        "Sir",
+        "Madam"
+      ],
+      "example_known": "ਭਾਜੀ, ਸੁਣਿਓ!",
+      "example_target": "Excuse me!",
+      "why": "Kin terms sound odd with strangers; 'Excuse me' works with anyone."
+    },
+    {
+      "id": "haanji_backchannel",
+      "target_forms": [
+        "Yes",
+        "Yeah",
+        "Mm-hm",
+        "Right"
+      ],
+      "example_known": "ਹਾਂ ਜੀ, ਹਾਂ ਜੀ।",
+      "example_target": "Yeah… right… mm-hm.",
+      "why": "Short sounds show you are listening without stopping the speaker."
+    },
+    {
+      "id": "sahi_gal",
+      "target_forms": [
+        "Exactly",
+        "That's right",
+        "Absolutely"
+      ],
+      "example_known": "ਬਿਲਕੁਲ, ਸਹੀ ਗੱਲ।",
+      "example_target": "Exactly! That's right.",
+      "why": "Single-word agreement is easy to produce."
+    },
+    {
+      "id": "achha_reaction",
+      "target_forms": [
+        "Oh, I see",
+        "Oh, okay",
+        "Really?"
+      ],
+      "example_known": "ਅੱਛਾ? ਅੱਛਾ ਜੀ।",
+      "example_target": "Really? Oh, I see.",
+      "why": "English splits ਅੱਛਾ into 'I see' (I've noted that) and 'Really?' (surprise)."
+    },
+    {
+      "id": "tag_na",
+      "target_forms": [
+        "…, right?",
+        "…, isn't it?"
+      ],
+      "example_known": "ਅੱਜ ਗਰਮੀ ਆ, ਹੈ ਨਾ?",
+      "example_target": "It's hot today, right?",
+      "why": "'Right?' never changes, so it avoids building a matching tag like 'isn't it/don't you'."
+    },
+    {
+      "id": "wah_exclaim",
+      "target_forms": [
+        "Wow!",
+        "Great!",
+        "Amazing!",
+        "Oh no!",
+        "I'm sorry"
+      ],
+      "example_known": "ਵਾਹ! ਕਮਾਲ ਆ! / ਹਾਏ!",
+      "example_target": "Wow! Amazing! / Oh no!",
+      "why": "Praise and sympathy each get their own chunk; ਹਾਏ = 'Oh no'."
+    },
+    {
+      "id": "mainu_lagda",
+      "target_forms": [
+        "I think …",
+        "Maybe …"
+      ],
+      "example_known": "ਮੈਨੂੰ ਲੱਗਦਾ ਉਹ ਆਊਗਾ।",
+      "example_target": "I think he'll come.",
+      "why": "Uses 'I' as the subject plus 'think', then an ordinary sentence."
+    },
+    {
+      "id": "vaise_add",
+      "target_forms": [
+        "By the way",
+        "Also",
+        "And …"
+      ],
+      "example_known": "ਵੈਸੇ, ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+      "example_target": "By the way, where are you from?",
+      "why": "Put it at the start of the sentence, just as you would ਵੈਸੇ."
+    },
+    {
+      "id": "yaar_solidarity",
+      "target_forms": [
+        "mate",
+        "man",
+        "[first name]"
+      ],
+      "example_known": "ਯਾਰ, ਚੱਲ ਚੱਲੀਏ।",
+      "example_target": "Come on, mate, let's go.",
+      "why": "Casual address terms do the same job; with an unfamiliar person, use their first name."
+    },
+    {
+      "id": "tusi_dasso",
+      "target_forms": [
+        "And you?",
+        "What about you?",
+        "What do you think?"
+      ],
+      "example_known": "ਤੇ ਤੁਸੀਂ? ਤੁਸੀਂ ਦੱਸੋ।",
+      "example_target": "What about you?",
+      "why": "These are fixed chunks that pass the turn back without building a full sentence."
+    },
+    {
+      "id": "chalo_closure",
+      "target_forms": [
+        "Okay",
+        "Alright then",
+        "Never mind",
+        "No problem"
+      ],
+      "example_known": "ਚਲੋ ਠੀਕ ਆ। ਕੋਈ ਨਾ।",
+      "example_target": "Alright then. Never mind.",
+      "why": "ਚਲੋ = 'Alright then' (wrapping up); ਕੋਈ ਨਾ = 'Never mind / No problem'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object",
+      "weight": 4,
+      "cue": "\\b(i|you|we|they) (want|need|like|eat|have|see)\\b",
+      "example": "I want tea.",
+      "why": "Punjabi puts the verb last (ਮੈਂ ਚਾਹ ਚਾਹੁੰਦਾ), so learners produce 'I tea want'."
+    },
+    {
+      "id": "do_support",
+      "label": "Do/does/did auxiliary",
+      "weight": 5,
+      "cue": "\\b(do|does|did)\\b",
+      "example": "Do you like it?",
+      "why": "Punjabi has no dummy auxiliary; questions and negatives built with 'do' get dropped or misplaced."
+    },
+    {
+      "id": "articles",
+      "label": "a / an / the",
+      "weight": 4,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I have a car.",
+      "why": "Punjabi has no articles, so they are omitted or used at random."
+    },
+    {
+      "id": "prepositions",
+      "label": "Prepositions before the noun",
+      "weight": 4,
+      "cue": "\\b(in|on|at|to|from|with) (the|a|my|your)\\b",
+      "example": "in the house",
+      "why": "Punjabi postpositions come after the noun (ਘਰ ਵਿੱਚ), so the order must be flipped."
+    },
+    {
+      "id": "wh_order",
+      "label": "Question word first, then inversion",
+      "weight": 3,
+      "cue": "^(what|where|when|why|how|who)\\b",
+      "example": "What do you want?",
+      "why": "Punjabi keeps the question word in place (ਤੁਸੀਂ ਕੀ ਚਾਹੁੰਦੇ?)."
+    },
+    {
+      "id": "nominative_experiencer",
+      "label": "'I' instead of 'to me'",
+      "weight": 3,
+      "cue": "\\bi (like|have|need|know|feel|think)\\b",
+      "example": "I like it.",
+      "why": "Punjabi says 'to me it is liked' (ਮੈਨੂੰ ਪਸੰਦ) and 'with me' for having (ਮੇਰੇ ਕੋਲ)."
+    },
+    {
+      "id": "he_she",
+      "label": "he/she distinction",
+      "weight": 3,
+      "cue": "\\b(he|she|his|her|him)\\b",
+      "example": "She is my sister.",
+      "why": "Punjabi ਉਹ covers both he and she, so the two get mixed up in English."
+    },
+    {
+      "id": "third_person_s",
+      "label": "Third-person -s",
+      "weight": 3,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She works here.",
+      "why": "The rule is tiny and unmarked in Punjabi terms, so the -s is dropped."
+    },
+    {
+      "id": "simple_vs_progressive",
+      "label": "Simple vs -ing present",
+      "weight": 3,
+      "cue": "\\b(am|is|are) \\w+ing\\b",
+      "example": "I'm going now.",
+      "why": "Punjabi ਜਾਂਦਾ/ਜਾ ਰਿਹਾ map unevenly onto 'go' vs 'am going'."
+    },
+    {
+      "id": "you_no_honorific",
+      "label": "One 'you' for all",
+      "weight": 2,
+      "cue": "\\byou\\b",
+      "example": "Can you help me?",
+      "why": "'You' feels disrespectful without ਤੁਸੀਂ/ਜੀ, so learners over-add 'sir'."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "Phrasal verbs",
+      "weight": 3,
+      "cue": "\\b\\w+ (up|out|off|down|on)\\b",
+      "example": "Pick it up.",
+      "why": "The particle changes the meaning unpredictably and comes after the object."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w_merger",
+      "label": "v vs w",
+      "weight": 4,
+      "cue": "[vw]",
+      "example": "very well",
+      "why": "Punjabi ਵ sits between v and w, so 'vest' and 'west' merge."
+    },
+    {
+      "id": "initial_s_cluster",
+      "label": "Initial s-clusters",
+      "weight": 4,
+      "cue": "\\bs[ptkmnlw]",
+      "example": "school, station",
+      "why": "Learners insert a vowel before or inside the cluster ('iskool', 'sakool')."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th sounds",
+      "weight": 3,
+      "cue": "th",
+      "example": "this, think",
+      "why": "These are replaced by dental ਦ/ਥ, giving 'dis' and 'tink'."
+    },
+    {
+      "id": "final_clusters",
+      "label": "Final consonant clusters",
+      "weight": 3,
+      "cue": "(st|sk|ks|ts|nd|ld|ft|kt)s?\\b",
+      "example": "asked, months",
+      "why": "Learners drop consonants or add a vowel at the end of words."
+    },
+    {
+      "id": "vowel_contrasts",
+      "label": "Short vs long vowels, a vs e",
+      "weight": 3,
+      "cue": "ee|ea|oo|\\ba[^aeiou]",
+      "example": "ship / sheep, bad / bed",
+      "why": "English vowel pairs don't line up with Punjabi vowels and the /æ/ slot."
+    },
+    {
+      "id": "vowel_reduction",
+      "label": "Schwa and stress-timed rhythm",
+      "weight": 3,
+      "cue": "\\b(to|a|of|and|the|can|for)\\b",
+      "example": "a cup of tea",
+      "why": "Learners give every syllable full weight, which makes speech sound choppy."
+    },
+    {
+      "id": "word_stress",
+      "label": "Word stress",
+      "weight": 2,
+      "cue": "\\w{9,}",
+      "example": "photography",
+      "why": "Punjabi tone and stress habits misplace stress in long English words."
+    },
+    {
+      "id": "z_sound",
+      "label": "z",
+      "weight": 2,
+      "cue": "z|s\\b",
+      "example": "zoo, is",
+      "why": "Often said as 'j' or 's' (ਜ/ਸ)."
+    },
+    {
+      "id": "sh_s",
+      "label": "sh vs s",
+      "weight": 2,
+      "cue": "sh",
+      "example": "she, shop",
+      "why": "Many speakers merge ਸ਼ into ਸ, so 'she' sounds like 'see'."
+    },
+    {
+      "id": "f_ph",
+      "label": "f",
+      "weight": 2,
+      "cue": "f",
+      "example": "coffee",
+      "why": "Can be said as aspirated ਫ /pʰ/ instead of a true f."
+    },
+    {
+      "id": "question_intonation",
+      "label": "Rising yes/no intonation",
+      "weight": 2,
+      "cue": "\\?$",
+      "example": "Is it far?",
+      "why": "Punjabi tonal contours can flatten or reverse the expected rise at the end."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\bnot\\b|n't\\b|\\bno\\b|\\bnever\\b",
+      "note": "ਨਹੀਂ goes before the verb; English needs don't/doesn't/didn't or not after the auxiliary."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|am|was|were|can|could|will|would|have|has)\\b.*\\?",
+      "note": "Punjabi uses ਕੀ or intonation only; English needs inversion or 'do'."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|was|were)\\b|'(m|s|re)\\b",
+      "note": "ਹਾਂ/ਹੈ/ਨੇ map well onto am/is/are, but they move to second position and are dropped in states ('I hungry')."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(was|were|did|went|had|\\w+ed)\\b",
+      "note": "Irregular forms and 'did' in questions/negatives; no gender or ergative ਨੇ to lean on."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere('s| is| are| was| were)\\b",
+      "note": "Punjabi says 'here a shop is'; the dummy 'there is/are' has no equivalent."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|near|behind|next to) (the|a|my|your)\\b",
+      "note": "Postposition order must flip, and an article is needed: ਮੇਜ਼ ਉੱਤੇ → 'on the table'."
+    }
+  },
+  "version": "e8c5f52573ff",
+  "generated": {
+    "stage_key": "96a26653c1383602c6e92432038f83c20efd54656fce488cd20334ae3c5df560",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

@@ -1,0 +1,630 @@
+{
+  "known_lang": "fra",
+  "known_name": "French",
+  "habits": [
+    {
+      "id": "je_sais_pas",
+      "level": 0,
+      "l1_forms": [
+        "je sais pas",
+        "chais pas",
+        "aucune idée",
+        "j'en sais rien"
+      ],
+      "job": "admits not knowing, fast and casually",
+      "frequency": 5,
+      "transfer_risk": "Learners drop the negation the way spoken French drops 'ne', and produce an ungrammatical or positive-sounding sentence in the target."
+    },
+    {
+      "id": "pardon_comment",
+      "level": 0,
+      "l1_forms": [
+        "pardon ?",
+        "comment ?",
+        "quoi ?",
+        "hein ?"
+      ],
+      "job": "one-word request for a repeat",
+      "frequency": 5,
+      "transfer_risk": "A bare 'quoi?' or 'hein?' carried over can sound rude in a language that needs a fuller polite formula."
+    },
+    {
+      "id": "jai_pas_compris",
+      "level": 0,
+      "l1_forms": [
+        "j'ai pas compris",
+        "je comprends pas",
+        "j'ai pas saisi"
+      ],
+      "job": "signals that they did not understand",
+      "frequency": 5,
+      "transfer_risk": "The passé composé 'j'ai pas compris' gets mapped onto a past tense where the target prefers a present 'I don't understand'."
+    },
+    {
+      "id": "vous_pouvez_repeter",
+      "level": 0,
+      "l1_forms": [
+        "vous pouvez répéter ?",
+        "tu peux répéter ?",
+        "encore une fois ?"
+      ],
+      "job": "asks for a repetition",
+      "frequency": 4,
+      "transfer_risk": "The tu/vous choice gets forced onto targets with a different politeness system, and learners hesitate over it."
+    },
+    {
+      "id": "plus_lentement",
+      "level": 0,
+      "l1_forms": [
+        "plus lentement, s'il vous plaît",
+        "moins vite",
+        "doucement"
+      ],
+      "job": "asks the speaker to slow down",
+      "frequency": 3,
+      "transfer_risk": "'Doucement' gets translated as 'softly' or 'gently' rather than 'slowly'."
+    },
+    {
+      "id": "japprends",
+      "level": 0,
+      "l1_forms": [
+        "j'apprends",
+        "je suis en train d'apprendre",
+        "je débute"
+      ],
+      "job": "tells people they are a learner",
+      "frequency": 3,
+      "transfer_risk": "'Je suis en train de' gets over-translated as a heavy progressive form, or 'apprendre' gets confused with 'teach'."
+    },
+    {
+      "id": "comment_on_dit",
+      "level": 0,
+      "l1_forms": [
+        "comment on dit … ?",
+        "ça se dit comment ?",
+        "c'est quoi le mot pour … ?"
+      ],
+      "job": "asks for a word",
+      "frequency": 4,
+      "transfer_risk": "Impersonal 'on' has no direct equivalent, so learners say 'how one says' awkwardly."
+    },
+    {
+      "id": "ca_veut_dire_quoi",
+      "level": 0,
+      "l1_forms": [
+        "ça veut dire quoi ?",
+        "qu'est-ce que ça veut dire ?"
+      ],
+      "job": "asks for a meaning",
+      "frequency": 4,
+      "transfer_risk": "Calqued 'that wants to say what' sounds odd in the target."
+    },
+    {
+      "id": "tu_vois",
+      "level": 0,
+      "l1_forms": [
+        "tu vois ?",
+        "tu comprends ?",
+        "c'est clair ?",
+        "vous voyez ?"
+      ],
+      "job": "checks that they were understood",
+      "frequency": 4,
+      "transfer_risk": "Learners overuse 'you see?' as a tag that sounds condescending in the target."
+    },
+    {
+      "id": "euh_bah",
+      "level": 0,
+      "l1_forms": [
+        "euh",
+        "bah",
+        "ben",
+        "enfin",
+        "du coup"
+      ],
+      "job": "filler while thinking",
+      "frequency": 5,
+      "transfer_risk": "'Euh' and 'du coup' leak into the target and mark the speaker as hesitant or foreign."
+    },
+    {
+      "id": "je_voudrais",
+      "level": 1,
+      "l1_forms": [
+        "je voudrais",
+        "j'aimerais",
+        "je veux bien"
+      ],
+      "job": "politely asks for something",
+      "frequency": 5,
+      "transfer_risk": "The conditional of politeness gets mapped onto a real conditional, or 'je veux bien' is misread as a strong 'I want'."
+    },
+    {
+      "id": "vous_avez",
+      "level": 1,
+      "l1_forms": [
+        "vous avez … ?",
+        "il y a … ?",
+        "y a … ?"
+      ],
+      "job": "asks whether something is available",
+      "frequency": 5,
+      "transfer_risk": "Learners calque 'il y a' as 'it there has', or mix up 'have' and 'there is'."
+    },
+    {
+      "id": "ou_est",
+      "level": 1,
+      "l1_forms": [
+        "où est … ?",
+        "c'est où … ?",
+        "il est où … ?"
+      ],
+      "job": "asks where something is",
+      "frequency": 5,
+      "transfer_risk": "The spoken word order 'c'est où' gets carried into targets that need the question word up front."
+    },
+    {
+      "id": "ca_coute_combien",
+      "level": 1,
+      "l1_forms": [
+        "c'est combien ?",
+        "ça coûte combien ?",
+        "ça fait combien ?"
+      ],
+      "job": "asks a price",
+      "frequency": 5,
+      "transfer_risk": "'Ça fait combien' is calqued as 'that makes how much'."
+    },
+    {
+      "id": "je_peux",
+      "level": 1,
+      "l1_forms": [
+        "je peux … ?",
+        "est-ce que je peux … ?",
+        "on peut … ?"
+      ],
+      "job": "asks permission",
+      "frequency": 5,
+      "transfer_risk": "'Est-ce que' gets translated literally, and 'on peut' gets a third-person verb."
+    },
+    {
+      "id": "quest_ce_qui_se_passe",
+      "level": 1,
+      "l1_forms": [
+        "qu'est-ce qui se passe ?",
+        "il se passe quoi ?",
+        "c'est quoi ça ?"
+      ],
+      "job": "asks what is going on",
+      "frequency": 4,
+      "transfer_risk": "The reflexive 'se passer' produces 'it passes itself' errors."
+    },
+    {
+      "id": "jai_besoin",
+      "level": 1,
+      "l1_forms": [
+        "j'ai besoin de",
+        "il me faut",
+        "il faut"
+      ],
+      "job": "expresses a need",
+      "frequency": 4,
+      "transfer_risk": "The impersonal 'il faut' gets mapped onto 'it is necessary', or the 'have + noun' structure gets calqued."
+    },
+    {
+      "id": "svp_merci",
+      "level": 1,
+      "l1_forms": [
+        "s'il vous plaît",
+        "s'il te plaît",
+        "merci",
+        "merci beaucoup"
+      ],
+      "job": "politeness wrapper",
+      "frequency": 5,
+      "transfer_risk": "Learners split 'please' by tu/vous, and 'merci' as a refusal ('no thanks') confuses listeners."
+    },
+    {
+      "id": "jai_faim",
+      "level": 1,
+      "l1_forms": [
+        "j'ai faim",
+        "j'ai soif",
+        "j'ai froid",
+        "j'ai chaud"
+      ],
+      "job": "states a bodily need",
+      "frequency": 4,
+      "transfer_risk": "'Avoir + noun' becomes 'I have hunger' instead of the target's 'I am hungry'."
+    },
+    {
+      "id": "daccord",
+      "level": 2,
+      "l1_forms": [
+        "d'accord",
+        "ok",
+        "ouais",
+        "oui oui"
+      ],
+      "job": "agrees or acknowledges",
+      "frequency": 5,
+      "transfer_risk": "'D'accord' as a mere back-channel gets translated as a strong 'I agree'."
+    },
+    {
+      "id": "cest_vrai",
+      "level": 2,
+      "l1_forms": [
+        "c'est vrai",
+        "c'est ça",
+        "exactement",
+        "carrément"
+      ],
+      "job": "confirms what someone said",
+      "frequency": 5,
+      "transfer_risk": "'C'est vrai ?' as surprise and 'c'est vrai' as agreement both get mapped onto 'it's true'."
+    },
+    {
+      "id": "ah_bon",
+      "level": 2,
+      "l1_forms": [
+        "ah bon ?",
+        "ah ouais ?",
+        "sérieux ?",
+        "non !"
+      ],
+      "job": "reacts with surprise",
+      "frequency": 5,
+      "transfer_risk": "'Ah bon' is calqued as 'ah good', and a surprised 'non !' is misread as disagreement."
+    },
+    {
+      "id": "cest_genial",
+      "level": 2,
+      "l1_forms": [
+        "c'est génial",
+        "c'est cool",
+        "trop bien",
+        "pas mal"
+      ],
+      "job": "reacts positively",
+      "frequency": 5,
+      "transfer_risk": "'Pas mal', a litotes meaning 'very good', gets translated as 'not bad' with a weak sense."
+    },
+    {
+      "id": "moi_aussi",
+      "level": 2,
+      "l1_forms": [
+        "moi aussi",
+        "moi non plus",
+        "moi, je …"
+      ],
+      "job": "joins in by aligning with the speaker",
+      "frequency": 5,
+      "transfer_risk": "The stressed pronoun 'moi, je' doubles the subject in the target, and 'non plus' gets lost."
+    },
+    {
+      "id": "je_pense_que",
+      "level": 2,
+      "l1_forms": [
+        "je pense que",
+        "je trouve que",
+        "à mon avis"
+      ],
+      "job": "adds an opinion",
+      "frequency": 4,
+      "transfer_risk": "'Je trouve que' is calqued as 'I find that', which is unnatural in some targets."
+    },
+    {
+      "id": "nest_ce_pas",
+      "level": 2,
+      "l1_forms": [
+        "…, non ?",
+        "…, hein ?",
+        "n'est-ce pas ?",
+        "…, quoi"
+      ],
+      "job": "tags a remark to invite agreement",
+      "frequency": 5,
+      "transfer_risk": "The 'non ?' and 'quoi' tags are carried directly into the target, where they are not idiomatic."
+    },
+    {
+      "id": "et_toi",
+      "level": 2,
+      "l1_forms": [
+        "et toi ?",
+        "et vous ?",
+        "et sinon ?"
+      ],
+      "job": "hands the turn to the other person",
+      "frequency": 5,
+      "transfer_risk": "Learners agonise over the tu/vous choice; 'et sinon' has no direct equivalent."
+    },
+    {
+      "id": "bon_bref",
+      "level": 2,
+      "l1_forms": [
+        "bon",
+        "bref",
+        "enfin bref",
+        "voilà"
+      ],
+      "job": "wraps up or moves the conversation on",
+      "frequency": 5,
+      "transfer_risk": "A final 'voilà' carried over sounds strange in the target."
+    },
+    {
+      "id": "pas_grave",
+      "level": 2,
+      "l1_forms": [
+        "c'est pas grave",
+        "t'inquiète",
+        "pas de souci",
+        "de rien"
+      ],
+      "job": "reassures or responds to thanks",
+      "frequency": 5,
+      "transfer_risk": "'C'est pas grave' is calqued as 'it's not serious', and 'pas de souci' as 'no worry'."
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "Je ne comprends pas.",
+      "en": "I don't understand."
+    },
+    {
+      "level": 0,
+      "l1": "Je ne sais pas.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "Vous pouvez répéter ?",
+      "en": "Can you repeat?"
+    },
+    {
+      "level": 0,
+      "l1": "Plus lentement, s'il vous plaît.",
+      "en": "More slowly, please."
+    },
+    {
+      "level": 0,
+      "l1": "J'apprends.",
+      "en": "I'm learning."
+    },
+    {
+      "level": 0,
+      "l1": "Je parle un peu.",
+      "en": "I speak a little."
+    },
+    {
+      "level": 0,
+      "l1": "Comment on dit … ?",
+      "en": "How do you say …?"
+    },
+    {
+      "level": 0,
+      "l1": "Ça veut dire quoi ?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "Vous parlez français ?",
+      "en": "Do you speak French?"
+    },
+    {
+      "level": 0,
+      "l1": "Tu comprends ?",
+      "en": "Do you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "Pardon ?",
+      "en": "Sorry?"
+    },
+    {
+      "level": 1,
+      "l1": "Je voudrais un café.",
+      "en": "I'd like a coffee."
+    },
+    {
+      "level": 1,
+      "l1": "C'est combien ?",
+      "en": "How much is it?"
+    },
+    {
+      "level": 1,
+      "l1": "Où sont les toilettes ?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "Je peux … ?",
+      "en": "Can I …?"
+    },
+    {
+      "level": 1,
+      "l1": "Vous avez … ?",
+      "en": "Do you have …?"
+    },
+    {
+      "level": 1,
+      "l1": "Qu'est-ce qui se passe ?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "J'ai besoin d'aide.",
+      "en": "I need help."
+    },
+    {
+      "level": 1,
+      "l1": "J'ai faim.",
+      "en": "I'm hungry."
+    },
+    {
+      "level": 1,
+      "l1": "L'addition, s'il vous plaît.",
+      "en": "The bill, please."
+    },
+    {
+      "level": 1,
+      "l1": "Merci beaucoup.",
+      "en": "Thank you very much."
+    },
+    {
+      "level": 1,
+      "l1": "Je veux aller à …",
+      "en": "I want to go to …"
+    },
+    {
+      "level": 2,
+      "l1": "D'accord.",
+      "en": "OK."
+    },
+    {
+      "level": 2,
+      "l1": "C'est vrai.",
+      "en": "That's true."
+    },
+    {
+      "level": 2,
+      "l1": "Ah bon ?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "Moi aussi.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "Moi non plus.",
+      "en": "Me neither."
+    },
+    {
+      "level": 2,
+      "l1": "C'est génial !",
+      "en": "That's great!"
+    },
+    {
+      "level": 2,
+      "l1": "Je pense que oui.",
+      "en": "I think so."
+    },
+    {
+      "level": 2,
+      "l1": "Et toi ?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "C'est pas grave.",
+      "en": "It doesn't matter."
+    },
+    {
+      "level": 2,
+      "l1": "Exactement.",
+      "en": "Exactly."
+    },
+    {
+      "level": 2,
+      "l1": "C'est bien, non ?",
+      "en": "It's good, isn't it?"
+    }
+  ],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [
+      "le",
+      "la",
+      "les",
+      "l'",
+      "un",
+      "une",
+      "des",
+      "du",
+      "de",
+      "d'",
+      "à",
+      "au",
+      "aux",
+      "et",
+      "ou",
+      "mais",
+      "que",
+      "qu'",
+      "qui",
+      "en",
+      "y",
+      "ce",
+      "c'",
+      "ça",
+      "est",
+      "pour",
+      "avec",
+      "dans",
+      "sur",
+      "par",
+      "je",
+      "tu",
+      "il",
+      "elle",
+      "on",
+      "nous",
+      "vous",
+      "ils",
+      "elles",
+      "me",
+      "te",
+      "se",
+      "moi",
+      "toi",
+      "très",
+      "aussi",
+      "oui",
+      "non",
+      "si"
+    ],
+    "negationWords": [
+      "ne",
+      "n'",
+      "pas",
+      "non",
+      "jamais",
+      "rien",
+      "personne",
+      "plus",
+      "aucun",
+      "aucune",
+      "ni"
+    ],
+    "npiTokens": [
+      "rien",
+      "personne",
+      "jamais",
+      "aucun",
+      "aucune",
+      "guère",
+      "plus",
+      "non plus",
+      "nulle part"
+    ],
+    "glossRules": {
+      "one_form_one_gloss": "Each target chunk always gets the same French gloss; never vary synonyms.",
+      "spoken_register": "Gloss in natural spoken French (e.g. 'c'est combien ?'), not literary French.",
+      "keep_ne": "Always write the full negation 'ne … pas' in prompts so the negation is unambiguous, even though speech drops 'ne'.",
+      "vous_default": "Use 'vous' for polite or plural address and 'tu' only when the target form is explicitly informal; keep this consistent.",
+      "no_calques": "Gloss target idioms with the equivalent French idiom, not a word-for-word translation.",
+      "chunk_not_word": "Gloss multi-word target chunks as one French chunk; don't split them into word-by-word glosses.",
+      "gender_neutral_default": "When the target doesn't mark gender, use the masculine default with no explanatory note.",
+      "punctuation_questions": "Mark questions with ' ?' (French spacing) and use intonation word order rather than inversion.",
+      "ellipsis_slots": "Mark slots to fill with '…' (e.g. 'Je voudrais …')."
+    }
+  },
+  "version": "7e472b8ded51",
+  "generated": {
+    "stage_key": "bc592e62d4635ed5114d4537189ecc2f0a012b990321580df340f868a5a0d8c4",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

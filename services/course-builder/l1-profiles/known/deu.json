@@ -1,0 +1,777 @@
+{
+  "known_lang": "deu",
+  "known_name": "German",
+  "habits": [
+    {
+      "id": "wie_bitte_not_understanding",
+      "level": 0,
+      "l1_forms": [
+        "Wie bitte?",
+        "Was?",
+        "Hä?",
+        "Ich verstehe nicht.",
+        "Das habe ich nicht verstanden."
+      ],
+      "job": "Signals instantly that the last utterance was not understood.",
+      "frequency": 5,
+      "transfer_risk": "Literal 'How please?' or a bare 'What?/Hä?' sounds rude or odd; learners say 'I understand not' with German negation placement."
+    },
+    {
+      "id": "ask_repeat",
+      "level": 0,
+      "l1_forms": [
+        "Noch mal, bitte.",
+        "Nochmal?",
+        "Können Sie das wiederholen?",
+        "Sag das noch mal."
+      ],
+      "job": "Asks the speaker to say it again.",
+      "frequency": 4,
+      "transfer_risk": "'Once more, please' is calqued and the bare imperative 'Say that again' sounds commanding without a target-language softener."
+    },
+    {
+      "id": "slow_down",
+      "level": 0,
+      "l1_forms": [
+        "Langsamer, bitte.",
+        "Etwas langsamer, bitte.",
+        "Nicht so schnell!"
+      ],
+      "job": "Asks the speaker to slow down.",
+      "frequency": 4,
+      "transfer_risk": "Blunt comparative-plus-bitte ('Slower, please') or 'Not so fast!' can sound like a reprimand."
+    },
+    {
+      "id": "not_knowing",
+      "level": 0,
+      "l1_forms": [
+        "Keine Ahnung.",
+        "Weiß ich nicht.",
+        "Ich weiß es nicht.",
+        "Ich weiß nicht so genau."
+      ],
+      "job": "Admits not knowing an answer.",
+      "frequency": 5,
+      "transfer_risk": "Object-first, subject-dropped 'Weiß ich nicht' gets calqued as 'Know I not'; the extra 'es' gives 'I know it not'."
+    },
+    {
+      "id": "saying_learning",
+      "level": 0,
+      "l1_forms": [
+        "Ich lerne noch.",
+        "Ich lerne erst seit ...",
+        "Mein ... ist nicht so gut.",
+        "Ich bin Anfänger."
+      ],
+      "job": "Explains limited ability and asks for patience.",
+      "frequency": 3,
+      "transfer_risk": "The present tense with 'seit' gives 'I learn since two months' instead of a perfect or progressive; 'noch' gives 'I learn still'."
+    },
+    {
+      "id": "word_search",
+      "level": 0,
+      "l1_forms": [
+        "Wie sagt man ...?",
+        "Wie heißt das auf ...?",
+        "Na, wie heißt das noch?",
+        "Dings"
+      ],
+      "job": "Asks for, or stalls while searching for, a word.",
+      "frequency": 4,
+      "transfer_risk": "'How says one ...?' and 'How is that called?' are calques; 'heißen' gets mapped to 'call' or 'mean' in the wrong slot."
+    },
+    {
+      "id": "fillers",
+      "level": 0,
+      "l1_forms": [
+        "äh",
+        "ähm",
+        "also",
+        "na ja",
+        "sozusagen",
+        "halt"
+      ],
+      "job": "Holds the turn while planning speech.",
+      "frequency": 5,
+      "transfer_risk": "'also' is a false friend (it means 'so/well', not 'also'); German 'äh' and 'also' leak into target speech."
+    },
+    {
+      "id": "check_understood",
+      "level": 0,
+      "l1_forms": [
+        "Verstehst du?",
+        "Weißt du?",
+        "..., ne?",
+        "..., oder?",
+        "Verstanden?"
+      ],
+      "job": "Checks that the listener has followed.",
+      "frequency": 4,
+      "transfer_risk": "A bare 'Understood?' sounds like a teacher or officer; the tag ', or?' is not a tag in most languages."
+    },
+    {
+      "id": "ack_understanding",
+      "level": 0,
+      "l1_forms": [
+        "Ach so!",
+        "Achso, ja.",
+        "Verstehe.",
+        "Alles klar.",
+        "Okay."
+      ],
+      "job": "Signals that something has just become clear.",
+      "frequency": 5,
+      "transfer_risk": "'Ah so' and 'All clear' are calques; 'Ach so' carries a whole 'now I get it' meaning that needs a different target form."
+    },
+    {
+      "id": "ask_meaning",
+      "level": 0,
+      "l1_forms": [
+        "Was heißt das?",
+        "Was bedeutet ...?",
+        "Was ist ...?"
+      ],
+      "job": "Asks what a word or phrase means.",
+      "frequency": 4,
+      "transfer_risk": "Verb-second order gives 'What means that?' without the do-support or particle the target needs."
+    },
+    {
+      "id": "wanting_ordering",
+      "level": 1,
+      "l1_forms": [
+        "Ich hätte gern ...",
+        "Ich möchte ...",
+        "Ich nehme ...",
+        "Einen ..., bitte.",
+        "Ich will ..."
+      ],
+      "job": "Requests or orders something.",
+      "frequency": 5,
+      "transfer_risk": "'bekommen' gives 'Can I become a coffee?'; 'Ich will' gets calqued as 'I will'; the bare noun plus bitte comes across as curt."
+    },
+    {
+      "id": "can_i_permission",
+      "level": 1,
+      "l1_forms": [
+        "Kann ich ...?",
+        "Darf ich ...?",
+        "Geht das?",
+        "Ist das okay?"
+      ],
+      "job": "Asks permission or whether something is possible.",
+      "frequency": 5,
+      "transfer_risk": "'Geht das?' becomes 'Goes that?'; 'dürfen' and 'müssen' get confused, as in 'must not' versus 'don't have to'."
+    },
+    {
+      "id": "where_is",
+      "level": 1,
+      "l1_forms": [
+        "Wo ist ...?",
+        "Wo gibt es ...?",
+        "Wo finde ich ...?",
+        "Wo ist hier ...?"
+      ],
+      "job": "Asks for the location of things or places.",
+      "frequency": 5,
+      "transfer_risk": "'Where gives it ...?' is a calque; English 'where' and 'who' get mixed up with German 'wo' and 'wer'."
+    },
+    {
+      "id": "asking_price",
+      "level": 1,
+      "l1_forms": [
+        "Was kostet das?",
+        "Wie viel kostet ...?",
+        "Was macht das?",
+        "Zahlen, bitte!"
+      ],
+      "job": "Asks about price and asks to pay.",
+      "frequency": 4,
+      "transfer_risk": "'What costs that?' has the wrong word order; 'What makes that?' is a calque for the total."
+    },
+    {
+      "id": "whats_going_on",
+      "level": 1,
+      "l1_forms": [
+        "Was ist los?",
+        "Was passiert hier?",
+        "Was gibt's?",
+        "Was ist das?"
+      ],
+      "job": "Asks what is happening.",
+      "frequency": 4,
+      "transfer_risk": "'What is loose?' is a literal calque; 'Was gibt's?' can mean 'what's up' or 'what's on the menu'."
+    },
+    {
+      "id": "need_must",
+      "level": 1,
+      "l1_forms": [
+        "Ich brauche ...",
+        "Ich muss ...",
+        "Ich muss mal.",
+        "Ich muss nicht ..."
+      ],
+      "job": "Expresses needs and obligations.",
+      "frequency": 5,
+      "transfer_risk": "'muss nicht' means 'don't have to' but gets rendered as 'must not', which is a prohibition."
+    },
+    {
+      "id": "bitte_danke",
+      "level": 1,
+      "l1_forms": [
+        "bitte",
+        "danke",
+        "danke schön",
+        "bitte schön",
+        "bitte sehr",
+        "gern geschehen"
+      ],
+      "job": "Handles politeness in requests, handing over, thanking and responding to thanks.",
+      "frequency": 5,
+      "transfer_risk": "One 'bitte' covers please, here you are, you're welcome and pardon, so learners overuse 'please' in every one of those slots."
+    },
+    {
+      "id": "softener_mal",
+      "level": 1,
+      "l1_forms": [
+        "mal",
+        "doch",
+        "eben",
+        "kurz",
+        "Kannst du mal ...?",
+        "Zeig mal!"
+      ],
+      "job": "Softens requests and imperatives.",
+      "frequency": 5,
+      "transfer_risk": "These particles are untranslatable: dropping them leaves bare imperatives that sound harsh, and translating them adds a wrong 'once'."
+    },
+    {
+      "id": "wait_moment",
+      "level": 1,
+      "l1_forms": [
+        "Moment mal!",
+        "Warte mal.",
+        "Einen Moment, bitte.",
+        "Sekunde."
+      ],
+      "job": "Asks someone to wait.",
+      "frequency": 4,
+      "transfer_risk": "A bare imperative 'Wait!' sounds abrupt in many target cultures."
+    },
+    {
+      "id": "getting_attention_help",
+      "level": 1,
+      "l1_forms": [
+        "Entschuldigung!",
+        "Entschuldigen Sie,",
+        "Können Sie mir helfen?",
+        "Sorry,"
+      ],
+      "job": "Gets a stranger's attention and asks for help.",
+      "frequency": 4,
+      "transfer_risk": "'Entschuldigung' covers both 'excuse me' and 'sorry', and the two get mixed up in the target."
+    },
+    {
+      "id": "asking_time",
+      "level": 1,
+      "l1_forms": [
+        "Wann ...?",
+        "Wie spät ist es?",
+        "Um wie viel Uhr?",
+        "Wie lange ...?"
+      ],
+      "job": "Asks about time and schedules.",
+      "frequency": 4,
+      "transfer_risk": "'wann' and 'wenn' versus 'when' and 'if' get confused; 'halb drei' gets read as 'half past three' when it means 2:30."
+    },
+    {
+      "id": "agreeing",
+      "level": 2,
+      "l1_forms": [
+        "Ja.",
+        "Genau.",
+        "Stimmt.",
+        "Richtig.",
+        "Eben.",
+        "Klar."
+      ],
+      "job": "Confirms or agrees with what was said.",
+      "frequency": 5,
+      "transfer_risk": "'Exactly!' gets overused; 'Stimmt' becomes 'It's right'; 'Eben' has no direct equivalent."
+    },
+    {
+      "id": "backchannel",
+      "level": 2,
+      "l1_forms": [
+        "Mhm.",
+        "Ja, ja.",
+        "Ach ja?",
+        "Ah.",
+        "Okay."
+      ],
+      "job": "Shows the listener is following.",
+      "frequency": 5,
+      "transfer_risk": "A doubled 'ja ja' can sound dismissive; German back-channels are sparser than in some target cultures."
+    },
+    {
+      "id": "tag_ne_oder",
+      "level": 2,
+      "l1_forms": [
+        "..., ne?",
+        "..., oder?",
+        "..., gell?",
+        "..., nicht wahr?",
+        "..., ja?"
+      ],
+      "job": "Seeks confirmation and invites agreement.",
+      "frequency": 5,
+      "transfer_risk": "One invariant tag gets mapped onto languages that need verb-matched tags, or produces 'or?'."
+    },
+    {
+      "id": "positive_reaction",
+      "level": 2,
+      "l1_forms": [
+        "Super!",
+        "Toll!",
+        "Cool!",
+        "Schön!",
+        "Geil!",
+        "Nicht schlecht."
+      ],
+      "job": "Shows enthusiasm or approval.",
+      "frequency": 5,
+      "transfer_risk": "The register of 'geil' carries over; understated 'nicht schlecht' sounds lukewarm."
+    },
+    {
+      "id": "surprise_reaction",
+      "level": 2,
+      "l1_forms": [
+        "Echt?",
+        "Wirklich?",
+        "Krass!",
+        "Was?!",
+        "Oh Mann!"
+      ],
+      "job": "Reacts with surprise or interest.",
+      "frequency": 5,
+      "transfer_risk": "'Krass' has no neutral equivalent, and 'Was?!' carries over as a rude 'What?!'."
+    },
+    {
+      "id": "sympathy_disappointment",
+      "level": 2,
+      "l1_forms": [
+        "Schade.",
+        "Oh nein!",
+        "Mist!",
+        "So ein Pech.",
+        "Tut mir leid."
+      ],
+      "job": "Reacts to bad news.",
+      "frequency": 4,
+      "transfer_risk": "'Schade' becomes a stiff 'Pity'; 'Mist' gets rendered with a stronger swear word."
+    },
+    {
+      "id": "disagreeing_doch",
+      "level": 2,
+      "l1_forms": [
+        "Nee.",
+        "Doch!",
+        "Na ja ...",
+        "Eigentlich nicht.",
+        "Ich weiß nicht."
+      ],
+      "job": "Contradicts or hedges disagreement.",
+      "frequency": 4,
+      "transfer_risk": "Most targets have no 'doch' word; German directness can come across as rude; 'eigentlich' is not the same as 'actually'."
+    },
+    {
+      "id": "giving_opinion",
+      "level": 2,
+      "l1_forms": [
+        "Ich finde ...",
+        "Ich glaube ...",
+        "Ich denke ...",
+        "Meiner Meinung nach ..."
+      ],
+      "job": "Adds one's own view.",
+      "frequency": 5,
+      "transfer_risk": "'I find that ...' is overused; 'ich meine' becomes 'I mean' instead of 'I think'."
+    },
+    {
+      "id": "adding_thought",
+      "level": 2,
+      "l1_forms": [
+        "Und ...",
+        "Also ...",
+        "Übrigens ...",
+        "Außerdem ...",
+        "Apropos ..."
+      ],
+      "job": "Adds a point or changes the topic.",
+      "frequency": 4,
+      "transfer_risk": "'also' gets used as 'also'; 'apropos' sounds odd outside French-influenced targets."
+    },
+    {
+      "id": "inviting_reply",
+      "level": 2,
+      "l1_forms": [
+        "Und du?",
+        "Und Sie?",
+        "Was meinst du?",
+        "Und bei dir?",
+        "Was denkst du?"
+      ],
+      "job": "Hands the turn back to the other person.",
+      "frequency": 5,
+      "transfer_risk": "'Was meinst du?' (what do you think) gets rendered as 'What do you mean?'."
+    },
+    {
+      "id": "hedging_particles",
+      "level": 2,
+      "l1_forms": [
+        "eigentlich",
+        "irgendwie",
+        "halt",
+        "schon",
+        "ja",
+        "eben"
+      ],
+      "job": "Modulates certainty and attitude inside an utterance.",
+      "frequency": 5,
+      "transfer_risk": "Learners hunt for equivalents that don't exist, or drop these particles and sound too categorical."
+    }
+  ],
+  "first_thoughts": [
+    {
+      "level": 0,
+      "l1": "Wie bitte?",
+      "en": "Sorry? / Pardon?"
+    },
+    {
+      "level": 0,
+      "l1": "Ich verstehe nicht.",
+      "en": "I don't understand."
+    },
+    {
+      "level": 0,
+      "l1": "Noch mal, bitte.",
+      "en": "Again, please."
+    },
+    {
+      "level": 0,
+      "l1": "Langsamer, bitte.",
+      "en": "Slower, please."
+    },
+    {
+      "level": 0,
+      "l1": "Ich lerne noch.",
+      "en": "I'm still learning."
+    },
+    {
+      "level": 0,
+      "l1": "Wie sagt man ...?",
+      "en": "How do you say ...?"
+    },
+    {
+      "level": 0,
+      "l1": "Was heißt das?",
+      "en": "What does that mean?"
+    },
+    {
+      "level": 0,
+      "l1": "Keine Ahnung.",
+      "en": "No idea."
+    },
+    {
+      "level": 0,
+      "l1": "Ich weiß es nicht.",
+      "en": "I don't know."
+    },
+    {
+      "level": 0,
+      "l1": "Ach so!",
+      "en": "Oh, I see!"
+    },
+    {
+      "level": 0,
+      "l1": "Verstehst du?",
+      "en": "Do you understand?"
+    },
+    {
+      "level": 0,
+      "l1": "Sprechen Sie Deutsch?",
+      "en": "Do you speak German?"
+    },
+    {
+      "level": 0,
+      "l1": "Mein ... ist nicht so gut.",
+      "en": "My ... isn't very good."
+    },
+    {
+      "level": 1,
+      "l1": "Ich hätte gern einen Kaffee.",
+      "en": "I'd like a coffee."
+    },
+    {
+      "level": 1,
+      "l1": "Wo ist die Toilette?",
+      "en": "Where is the toilet?"
+    },
+    {
+      "level": 1,
+      "l1": "Was kostet das?",
+      "en": "How much is that?"
+    },
+    {
+      "level": 1,
+      "l1": "Kann ich hier sitzen?",
+      "en": "Can I sit here?"
+    },
+    {
+      "level": 1,
+      "l1": "Darf ich?",
+      "en": "May I?"
+    },
+    {
+      "level": 1,
+      "l1": "Was ist los?",
+      "en": "What's going on?"
+    },
+    {
+      "level": 1,
+      "l1": "Ich brauche Hilfe.",
+      "en": "I need help."
+    },
+    {
+      "level": 1,
+      "l1": "Entschuldigung!",
+      "en": "Excuse me!"
+    },
+    {
+      "level": 1,
+      "l1": "Zahlen, bitte.",
+      "en": "The bill, please."
+    },
+    {
+      "level": 1,
+      "l1": "Moment mal.",
+      "en": "Just a moment."
+    },
+    {
+      "level": 1,
+      "l1": "Danke schön.",
+      "en": "Thank you very much."
+    },
+    {
+      "level": 1,
+      "l1": "Ich muss gehen.",
+      "en": "I have to go."
+    },
+    {
+      "level": 1,
+      "l1": "Wann fährt der Zug?",
+      "en": "When does the train leave?"
+    },
+    {
+      "level": 2,
+      "l1": "Genau.",
+      "en": "Exactly."
+    },
+    {
+      "level": 2,
+      "l1": "Stimmt.",
+      "en": "That's true."
+    },
+    {
+      "level": 2,
+      "l1": "Echt?",
+      "en": "Really?"
+    },
+    {
+      "level": 2,
+      "l1": "Super!",
+      "en": "Great!"
+    },
+    {
+      "level": 2,
+      "l1": "Schade.",
+      "en": "What a shame."
+    },
+    {
+      "level": 2,
+      "l1": "Ich finde das gut.",
+      "en": "I think that's good."
+    },
+    {
+      "level": 2,
+      "l1": "Ich glaube nicht.",
+      "en": "I don't think so."
+    },
+    {
+      "level": 2,
+      "l1": "Und du?",
+      "en": "And you?"
+    },
+    {
+      "level": 2,
+      "l1": "Was meinst du?",
+      "en": "What do you think?"
+    },
+    {
+      "level": 2,
+      "l1": "Das ist schön, oder?",
+      "en": "That's nice, isn't it?"
+    },
+    {
+      "level": 2,
+      "l1": "Ich auch.",
+      "en": "Me too."
+    },
+    {
+      "level": 2,
+      "l1": "Doch!",
+      "en": "Yes it is! (contradicting a negative)"
+    },
+    {
+      "level": 2,
+      "l1": "Übrigens ...",
+      "en": "By the way ..."
+    }
+  ],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [
+      "der",
+      "die",
+      "das",
+      "den",
+      "dem",
+      "des",
+      "ein",
+      "eine",
+      "einen",
+      "einem",
+      "einer",
+      "und",
+      "oder",
+      "aber",
+      "ich",
+      "du",
+      "er",
+      "sie",
+      "es",
+      "wir",
+      "ihr",
+      "Sie",
+      "mich",
+      "dich",
+      "mir",
+      "dir",
+      "ist",
+      "bin",
+      "bist",
+      "sind",
+      "seid",
+      "war",
+      "habe",
+      "hast",
+      "hat",
+      "haben",
+      "in",
+      "im",
+      "auf",
+      "mit",
+      "zu",
+      "zum",
+      "zur",
+      "von",
+      "vom",
+      "für",
+      "an",
+      "am",
+      "aus",
+      "bei",
+      "nach",
+      "auch",
+      "noch",
+      "schon",
+      "hier",
+      "da",
+      "dort",
+      "ja",
+      "nein",
+      "was",
+      "wo",
+      "wer",
+      "wie",
+      "wann",
+      "warum",
+      "mein",
+      "dein",
+      "sein",
+      "unser",
+      "dieser",
+      "diese",
+      "dieses",
+      "sehr",
+      "so",
+      "dann",
+      "jetzt",
+      "bitte",
+      "danke",
+      "wenn",
+      "dass",
+      "weil"
+    ],
+    "negationWords": [
+      "nicht",
+      "kein",
+      "keine",
+      "keinen",
+      "keinem",
+      "keiner",
+      "keines",
+      "nie",
+      "niemals",
+      "nichts",
+      "niemand",
+      "nirgends",
+      "nirgendwo",
+      "nein",
+      "weder",
+      "noch nicht"
+    ],
+    "npiTokens": [
+      "mehr",
+      "gar",
+      "überhaupt",
+      "jemals",
+      "einmal",
+      "sonderlich",
+      "unbedingt",
+      "ausstehen",
+      "geheuer",
+      "brauchen (+zu)",
+      "so recht",
+      "die Bohne"
+    ],
+    "glossRules": {
+      "one_form_one_gloss": "Each target chunk gets one fixed German gloss, reused identically everywhere.",
+      "natural_word_order": "Gloss in natural German word order (verb-second, verb-final in subordinate clauses), never in target word order.",
+      "du_vs_Sie": "Gloss informal target 'you' as du/dich/dir and formal as Sie/Ihnen; never mix them within one course.",
+      "perfekt_for_past": "Gloss target past events with Perfekt ('ich habe gegessen'), except sein, haben and modals, which take Präteritum ('ich war', 'ich hatte', 'ich konnte').",
+      "no_progressive_calque": "Gloss target progressive forms with the simple present, adding 'gerade' only where a contrast must be shown.",
+      "nicht_vs_kein": "Gloss a negated indefinite or bare noun with kein-, and other negation with nicht in its natural position.",
+      "tags_as_oder": "Gloss every target question tag as ', oder?' regardless of the target verb.",
+      "particles_only_if_target_has_them": "Add mal, doch or ja only when the target chunk contains a matching softener, and then always use the same particle.",
+      "gender_correct_articles": "Use the German noun's own gender and case for articles, never the target's gender.",
+      "orthography": "Use standard German spelling: capitalized nouns, capitalized Sie, and ß/ss per current rules."
+    }
+  },
+  "version": "b9ec9c463887",
+  "generated": {
+    "stage_key": "43bb973c821bfdc1ba6acc50e86a642cf7f6e67c03224a2ff3f183f8032d1adb",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

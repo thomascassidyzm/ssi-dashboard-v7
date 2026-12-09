@@ -1,0 +1,102 @@
+Tue Dec  8 10:55:22 PM UTC 2026 drain clear, starting
+== Tue Dec  8 10:55:22 PM UTC 2026 live read 1
+load gate: amber
+live read 668 seeds 4355 phrases
+== build
+{"course":"ita_for_zho","changeset":"/home/tomcassidy/.cs-worktrees/ssi-dashboard-v7-clean/315-apply-ita-for-zho-thin-basket-fi/ops/ita-thin-fill-954/ita_for_zho.changeset.jsonl","ops":876,"inserts":876,"deletes":0,"updates":0,"held":0,"held_baskets":0,"fill_rows":876,"fill_ops":0}
+[language-code-service] Loaded 496 language codes from CSV
+[language-code-service] TTS configured: 84 Azure, 75 ElevenLabs, 79 Google
+[language-code-service] Legacy mappings: 108 total (111 from CSV)
+check OK: 876 op(s) for ita_for_zho parse against the edit door's planner (no DB touched)
+== dry run
+load gate: amber
+apply-changeset: ita_for_zho-2026-12-08T22-55-26-639Z (ita_for_zho) — 876 op(s), 0 already in the ledger, 876 to send in batches of 25 (DRY RUN: rolled back, no ledger)
+db-load-governor[changeset:ita_for_zho-2026-12-08T22-55-26-639Z]: red → amber (recorder: learner active 1, learner waiting 1, all waiting 1, longest learner stmt 0.5 s, learner stmts past 3 s 0) — rate 0.2/s, 1 in flight
+  batch 1: 25 op(s) pass dry run — governor amber 0.2/s
+  batch 2: 25 op(s) pass dry run — governor green 1.2/s
+  batch 3: 25 op(s) pass dry run — governor green 2.2/s
+  batch 4: 25 op(s) pass dry run — governor green 3.2/s
+  batch 5: 25 op(s) pass dry run — governor green 4.2/s
+  batch 6: 25 op(s) pass dry run — governor green 5.2/s
+  batch 7: 25 op(s) pass dry run — governor green unlimited
+  batch 8: 25 op(s) pass dry run — governor green unlimited
+  batch 9: 25 op(s) pass dry run — governor green unlimited
+  batch 10: 25 op(s) pass dry run — governor green unlimited
+  batch 11: 25 op(s) pass dry run — governor green unlimited
+  batch 12: 25 op(s) pass dry run — governor green unlimited
+db-load-governor[changeset:ita_for_zho-2026-12-08T22-55-26-639Z]: green → amber (recorder: learner active 1, learner waiting 1, all waiting 1, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 0.2/s, 1 in flight
+  batch 13: 25 op(s) pass dry run — governor amber 0.2/s
+  batch 14: 25 op(s) pass dry run — governor green 1.2/s
+  batch 15: 25 op(s) pass dry run — governor green 2.2/s
+  batch 16: 25 op(s) pass dry run — governor green 3.2/s
+  batch 17: 25 op(s) pass dry run — governor green 4.2/s
+  batch 18: 25 op(s) pass dry run — governor green 5.2/s
+  batch 19: 25 op(s) pass dry run — governor green unlimited
+  batch 20: 25 op(s) pass dry run — governor green unlimited
+  batch 21: 25 op(s) pass dry run — governor green unlimited
+  batch 22: 25 op(s) pass dry run — governor green unlimited
+  batch 23: 25 op(s) pass dry run — governor green unlimited
+  batch 24: 25 op(s) pass dry run — governor green unlimited
+  batch 25: 25 op(s) pass dry run — governor green unlimited
+  batch 26: 25 op(s) pass dry run — governor green unlimited
+  batch 27: 25 op(s) pass dry run — governor green unlimited
+  batch 28: 25 op(s) pass dry run — governor green unlimited
+  batch 29: 25 op(s) pass dry run — governor green unlimited
+  batch 30: 25 op(s) pass dry run — governor green unlimited
+  batch 31: 25 op(s) pass dry run — governor green unlimited
+  batch 32: 25 op(s) pass dry run — governor green unlimited
+  batch 33: 25 op(s) pass dry run — governor green unlimited
+  batch 34: 25 op(s) pass dry run — governor green unlimited
+  batch 35: 25 op(s) pass dry run — governor green unlimited
+  batch 36: 1 op(s) pass dry run — governor green unlimited
+apply-changeset: ita_for_zho-2026-12-08T22-55-26-639Z finished — {"applied":0,"already":0,"drift":0,"refused":0,"dry_ok":876}
+dry-run exit 0
+== apply
+load gate: green
+apply-changeset: ita_for_zho-2026-12-08T22-55-26-639Z (ita_for_zho) — 876 op(s), 0 already in the ledger, 876 to send in batches of 25
+db-load-governor[changeset:ita_for_zho-2026-12-08T22-55-26-639Z]: red → green (recorder: learner active 0, learner waiting 0, all waiting 0, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 2/s, 3 in flight
+  batch 1: 25 op(s) applied (event 522d5e1d-a3d3-4627-97f4-729353b40447, undo 2026-12-08T22-59-12-660Z-522d5e1d-a3d3-4627-97f4-729353b40447.json) — governor green 2/s
+  batch 2: 25 op(s) applied (event 39d3c3be-b811-4af3-80c9-fc2ea18f51f8, undo 2026-12-08T22-59-18-288Z-39d3c3be-b811-4af3-80c9-fc2ea18f51f8.json) — governor green 3/s
+  batch 3: 25 op(s) applied (event 1df704d5-1cb4-479f-8155-7cd2d8dec1ce, undo 2026-12-08T22-59-24-121Z-1df704d5-1cb4-479f-8155-7cd2d8dec1ce.json) — governor green 4/s
+  batch 4: 25 op(s) applied (event d5a4cf15-57c4-4775-ad45-16318f2a56b5, undo 2026-12-08T22-59-30-206Z-d5a4cf15-57c4-4775-ad45-16318f2a56b5.json) — governor green 5/s
+  batch 5: 25 op(s) applied (event 52eb2b83-c9d6-4863-a097-ea8b2f00cc8e, undo 2026-12-08T22-59-36-158Z-52eb2b83-c9d6-4863-a097-ea8b2f00cc8e.json) — governor green 6/s
+  batch 6: 25 op(s) applied (event e11e23a5-2b37-40c2-8dee-5e70f7aacb8a, undo 2026-12-08T22-59-42-711Z-e11e23a5-2b37-40c2-8dee-5e70f7aacb8a.json) — governor green unlimited
+  batch 7: 25 op(s) applied (event 62aea4b2-311a-419f-9b10-12c8bc00ef76, undo 2026-12-08T22-59-49-093Z-62aea4b2-311a-419f-9b10-12c8bc00ef76.json) — governor green unlimited
+  batch 8: 25 op(s) applied (event a50187f6-170d-4110-a4aa-3b43e377ac40, undo 2026-12-08T22-59-55-166Z-a50187f6-170d-4110-a4aa-3b43e377ac40.json) — governor green unlimited
+  batch 9: 25 op(s) applied (event 6e070a8a-5732-4e57-94b8-0f87de502d47, undo 2026-12-08T23-00-01-155Z-6e070a8a-5732-4e57-94b8-0f87de502d47.json) — governor green unlimited
+  batch 10: 25 op(s) applied (event c161c0bf-8310-4b49-a85d-142aa1bb2897, undo 2026-12-08T23-00-07-296Z-c161c0bf-8310-4b49-a85d-142aa1bb2897.json) — governor green unlimited
+  batch 11: 25 op(s) applied (event 706be412-e87a-4330-933b-de7afe948484, undo 2026-12-08T23-00-13-318Z-706be412-e87a-4330-933b-de7afe948484.json) — governor green unlimited
+  batch 12: 25 op(s) applied (event 29157c94-4c85-4f98-9e7d-cb044d41e797, undo 2026-12-08T23-00-19-038Z-29157c94-4c85-4f98-9e7d-cb044d41e797.json) — governor green unlimited
+  batch 13: 25 op(s) applied (event 11c73b88-179d-442f-85b1-5ee33355cb04, undo 2026-12-08T23-00-24-509Z-11c73b88-179d-442f-85b1-5ee33355cb04.json) — governor green unlimited
+  batch 14: 25 op(s) applied (event c7f5ad7a-8284-42cc-a7de-13b9c4348603, undo 2026-12-08T23-00-29-894Z-c7f5ad7a-8284-42cc-a7de-13b9c4348603.json) — governor green unlimited
+  batch 15: 25 op(s) applied (event 34ee983a-7cd8-4c24-a755-0933d62a17af, undo 2026-12-08T23-00-35-156Z-34ee983a-7cd8-4c24-a755-0933d62a17af.json) — governor green unlimited
+  batch 16: 25 op(s) applied (event 5274db8a-886c-4e39-9fc9-f81899f0165c, undo 2026-12-08T23-00-40-639Z-5274db8a-886c-4e39-9fc9-f81899f0165c.json) — governor green unlimited
+  batch 17: 25 op(s) applied (event 0b0068d4-fba9-4b9e-ac01-af6dff4ff8cc, undo 2026-12-08T23-00-46-021Z-0b0068d4-fba9-4b9e-ac01-af6dff4ff8cc.json) — governor green unlimited
+  batch 18: 25 op(s) applied (event 4e5c6950-a314-4cd6-8e3a-39d873c7ea3a, undo 2026-12-08T23-00-51-897Z-4e5c6950-a314-4cd6-8e3a-39d873c7ea3a.json) — governor green unlimited
+  batch 19: 25 op(s) applied (event 29227dc7-3031-4401-baca-612a55eb3b52, undo 2026-12-08T23-00-57-571Z-29227dc7-3031-4401-baca-612a55eb3b52.json) — governor green unlimited
+  batch 20: 25 op(s) applied (event 7404c691-96dc-41fe-a860-447bd39a0572, undo 2026-12-08T23-01-04-430Z-7404c691-96dc-41fe-a860-447bd39a0572.json) — governor green unlimited
+  batch 21: 25 op(s) applied (event f263534d-c506-4aa8-9533-02b96ab802c2, undo 2026-12-08T23-01-09-463Z-f263534d-c506-4aa8-9533-02b96ab802c2.json) — governor green unlimited
+  batch 22: 25 op(s) applied (event fe894065-b1c1-4e69-b3c5-00847648c058, undo 2026-12-08T23-01-14-915Z-fe894065-b1c1-4e69-b3c5-00847648c058.json) — governor green unlimited
+  batch 23: 25 op(s) applied (event af020710-497d-4cb0-9b62-fd190cc1550a, undo 2026-12-08T23-01-20-764Z-af020710-497d-4cb0-9b62-fd190cc1550a.json) — governor green unlimited
+  batch 24: 25 op(s) applied (event e3d7b577-4005-4348-b8dd-b6418bb596a4, undo 2026-12-08T23-01-26-239Z-e3d7b577-4005-4348-b8dd-b6418bb596a4.json) — governor green unlimited
+  batch 25: 25 op(s) applied (event 8a6a84f7-2156-4436-a2e5-c0cfc7777c5b, undo 2026-12-08T23-01-32-072Z-8a6a84f7-2156-4436-a2e5-c0cfc7777c5b.json) — governor green unlimited
+  batch 26: 25 op(s) applied (event e7b98693-b8c6-49f9-9806-5c3aced29e41, undo 2026-12-08T23-01-37-491Z-e7b98693-b8c6-49f9-9806-5c3aced29e41.json) — governor green unlimited
+  batch 27: 25 op(s) applied (event 8151409f-4014-450c-9084-9d59d2ad2af5, undo 2026-12-08T23-01-43-392Z-8151409f-4014-450c-9084-9d59d2ad2af5.json) — governor green unlimited
+  batch 28: 25 op(s) applied (event 6a541fe9-7471-459b-a627-9d70a5d56635, undo 2026-12-08T23-01-48-778Z-6a541fe9-7471-459b-a627-9d70a5d56635.json) — governor green unlimited
+  batch 29: 25 op(s) applied (event 81ba9f64-3c38-4974-9aed-b32e69b3ce3c, undo 2026-12-08T23-01-54-195Z-81ba9f64-3c38-4974-9aed-b32e69b3ce3c.json) — governor green unlimited
+  batch 30: 25 op(s) applied (event d2049a18-17ea-40fc-aecd-543bfe25654a, undo 2026-12-08T23-01-59-841Z-d2049a18-17ea-40fc-aecd-543bfe25654a.json) — governor green unlimited
+  batch 31: 25 op(s) applied (event c4055c33-5dee-49ce-a9eb-f49eb27985e7, undo 2026-12-08T23-02-05-559Z-c4055c33-5dee-49ce-a9eb-f49eb27985e7.json) — governor green unlimited
+  batch 32: 25 op(s) applied (event 439bc0e2-03a8-46c8-9f00-36c7e01a6eff, undo 2026-12-08T23-02-10-960Z-439bc0e2-03a8-46c8-9f00-36c7e01a6eff.json) — governor green unlimited
+  batch 33: 25 op(s) applied (event a8c706f2-9a00-4774-959b-2eecd6b3f180, undo 2026-12-08T23-02-16-398Z-a8c706f2-9a00-4774-959b-2eecd6b3f180.json) — governor green unlimited
+db-load-governor[changeset:ita_for_zho-2026-12-08T22-55-26-639Z]: green → amber (recorder: learner active 2, learner waiting 1, all waiting 1, longest learner stmt 0.9 s, learner stmts past 3 s 0) — rate 0.2/s, 1 in flight
+  batch 34: 25 op(s) applied (event 25cfbc61-322c-4841-b845-1ba8a53c2f0c, undo 2026-12-08T23-02-28-145Z-25cfbc61-322c-4841-b845-1ba8a53c2f0c.json) — governor amber 0.2/s
+db-load-governor[changeset:ita_for_zho-2026-12-08T22-55-26-639Z]: amber → green (recorder: learner active 0, learner waiting 0, all waiting 0, longest learner stmt 0 s, learner stmts past 3 s 0) — rate 1.2/s, 2 in flight
+  batch 35: 25 op(s) applied (event d7165623-0a76-4392-8879-85681d8940f7, undo 2026-12-08T23-02-34-398Z-d7165623-0a76-4392-8879-85681d8940f7.json) — governor green 1.2/s
+  batch 36: 1 op(s) applied (event ae35d84d-9ac8-49cb-9058-935349cf686a, undo 2026-12-08T23-02-36-373Z-ae35d84d-9ac8-49cb-9058-935349cf686a.json) — governor green 2.2/s
+apply-changeset: ita_for_zho-2026-12-08T22-55-26-639Z finished — {"applied":876,"already":0,"drift":0,"refused":0,"dry_ok":0}; ledger /home/tomcassidy/.cs-worktrees/ssi-dashboard-v7-clean/315-apply-ita-for-zho-thin-basket-fi/ops/ita-thin-fill-954/ita_for_zho.changeset.jsonl.applied.jsonl
+apply exit 0
+== Tue Dec  8 11:02:36 PM UTC 2026 live read 2
+load gate: green
+live read 668 seeds 5231 phrases
+{"course":"ita_for_zho","insert_present":876,"insert_missing":[],"delete_gone":0,"delete_still_there":[],"update_set":0,"update_not_set":[]}
+== done apply-exit 0

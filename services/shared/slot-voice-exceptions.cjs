@@ -3,7 +3,7 @@
  *
  * resolveVoice (./resolve-voice.cjs) answers a voice per (course, role) and both voice checks refuse anything else:
  * the render route (services/phases/phase8-audio-v13.cjs, VOICE_POLICY) and link-clip (./link-clip.cjs, VOICE_MISMATCH).
- * This list is the ONLY way past them, and it is deliberately narrow: each entry names ONE course, ONE slot (a LEGO id),
+ * The static list covers individual slots; namedVoiceGrant below covers attested course/role grants. The list is and it is deliberately narrow: each entry names ONE course, ONE slot (a LEGO id),
  * ONE role and ONE voice, with the ruling that allowed it. There is no wildcard, no course-wide entry and no flag that
  * turns the checks off. A slot not listed here — every other slot in the estate — is checked exactly as before.
  *
@@ -42,3 +42,21 @@ function slotVoiceException({ courseCode, legoId, role, voiceId }, list = EXCEPT
 }
 
 module.exports = { EXCEPTIONS, slotVoiceException }
+
+// #646: an explicit machine-readable marker in Tom's signed words, never an inferred voice name.
+// This travels through the existing Watson attestation unchanged; no schema or Surface bypass.
+function grantTargetVoice(p) {
+  const matches = [...String(p && p.why || '').matchAll(/(?:^|\s)target_voice_id=([a-z0-9_-]+)(?=\s|$)/gi)]
+  return matches.length === 1 ? matches[0][1] : null
+}
+async function namedVoiceGrant({ courseCode, role, voiceId, linking = false }, store) {
+  if (!courseCode || !role || !voiceId) return null
+  const { permissionCovers, rerecordStore } = require('./rerecord-gate.cjs')
+  const rows = await (store || rerecordStore()).permissions(courseCode)
+  return rows.find(p => Array.isArray(p.roles) && p.roles.includes(role)
+    && grantTargetVoice(p) && sameVoice(grantTargetVoice(p), voiceId)
+    // max_clips counts paid re-records, not the subsequent pointer attachment.
+    && permissionCovers(linking ? { ...p, max_clips: null } : p, { courseCode, role })) || null
+}
+module.exports.namedVoiceGrant = namedVoiceGrant
+module.exports.grantTargetVoice = grantTargetVoice

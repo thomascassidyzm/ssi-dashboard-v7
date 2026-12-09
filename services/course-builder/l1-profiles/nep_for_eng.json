@@ -1,0 +1,505 @@
+{
+  "course_code": "nep_for_eng",
+  "target_lang": "nep",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "थाहा छैन",
+        "मलाई थाहा छैन",
+        "खै"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "मलाई थाहा छैन।",
+      "why": "Nepali frames knowing as something that is or isn't 'to me' (मलाई), and the fixed chunk थाहा छैन avoids any verb conjugation."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "हजुर?",
+        "बुझिनँ",
+        "मैले बुझिनँ"
+      ],
+      "example_known": "Sorry? I didn't understand.",
+      "example_target": "हजुर? मैले बुझिनँ।",
+      "why": "हजुर? is the polite all-purpose 'pardon?', and बुझिनँ is one frozen past-negative word."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "फेरि भन्नुहोस् न",
+        "एक पटक फेरि",
+        "के रे?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "फेरि भन्नुहोस् न।",
+      "why": "A polite imperative softened by न does the job of English 'could you…?', with no modal needed."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "बिस्तारै बोल्नुहोस् न",
+        "अलि बिस्तारै"
+      ],
+      "example_known": "A bit slower, please.",
+      "example_target": "अलि बिस्तारै बोल्नुहोस् न।",
+      "why": "बिस्तारै ('slowly') plus a polite imperative is the natural request, and अलि adds the 'a bit'."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "म नेपाली सिक्दैछु",
+        "अलि अलि मात्र",
+        "मेरो नेपाली राम्रो छैन"
+      ],
+      "example_known": "I'm still learning, just a little.",
+      "example_target": "म नेपाली सिक्दैछु, अलि अलि मात्र।",
+      "why": "These are short reusable chunks, and the reduplicated अलि अलि is exactly 'just a little'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "… लाई नेपालीमा के भन्छ?",
+        "यसलाई के भन्छ?"
+      ],
+      "example_known": "How do you say 'spoon' in Nepali?",
+      "example_target": "spoon लाई नेपालीमा के भन्छ?",
+      "why": "Nepali uses an impersonal frame, 'what does one call X?' (X लाई के भन्छ), and the English word can drop straight into the slot."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "बुझ्नुभयो?",
+        "हैन?",
+        "हो नि?"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "बुझ्नुभयो?",
+      "why": "A single honorific verb, 'did you understand?', covers 'you know? / make sense?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "अँ",
+        "अनि",
+        "त्यो",
+        "के रे"
+      ],
+      "example_known": "Um… so… the thing…",
+      "example_target": "अँ… अनि… त्यो…",
+      "why": "अँ, अनि and त्यो ('that one') are what Nepalis actually use to hold the turn while planning."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "… भनेको के हो?",
+        "यसको अर्थ के हो?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "यसको अर्थ के हो?",
+      "why": "X भनेको के हो? ('X-said what is?') is the everyday way to ask what a word means."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "मलाई … चाहियो",
+        "… दिनुहोस् न"
+      ],
+      "example_known": "I'd like a tea, please.",
+      "example_target": "मलाई एउटा चिया चाहियो।",
+      "why": "The speaker is the experiencer ('to me is needed'), so there is no subject-verb agreement to manage."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "… कहाँ छ?",
+        "यहाँ … छ?"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "शौचालय कहाँ छ?",
+      "why": "The question word stays in place before छ, with no inversion."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "कति हो?",
+        "कति पर्छ?",
+        "यो कति?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "यो कति हो?",
+      "why": "कति ('how much') plus हो or पर्छ is a fixed market chunk."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "… मिल्छ?",
+        "… गर्न मिल्छ?",
+        "म … सक्छु?"
+      ],
+      "example_known": "Is it OK if I sit here?",
+      "example_target": "यहाँ बस्न मिल्छ?",
+      "why": "The impersonal 'is it OK to X?' (infinitive + मिल्छ) is more natural than 'can I'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "के भइरहेको छ?",
+        "के भयो?",
+        "के छ?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "के भइरहेको छ?",
+      "why": "के भयो? ('what happened?') and के छ? ('what's up?') cover most uses."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "… -नुहोस् न",
+        "धन्यवाद",
+        "हुन्छ"
+      ],
+      "example_known": "Please sit. Thanks!",
+      "example_target": "बस्नुहोस् न। धन्यवाद!",
+      "why": "Politeness lives in the honorific verb ending plus न rather than in a word for 'please', and धन्यवाद is used more sparingly than 'thanks'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "मलाई … चाहिन्छ",
+        "मैले … पर्छ"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "मैले जानु पर्छ।",
+      "why": "Obligation is a fixed frame (मैले + infinitive + पर्छ), and need is मलाई … चाहिन्छ."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "कति बजे?",
+        "कहिले?",
+        "कति समय लाग्छ?"
+      ],
+      "example_known": "What time does the bus leave?",
+      "example_target": "बस कति बजे छुट्छ?",
+      "why": "कति बजे ('how many o'clock'), कहिले ('when') and कति समय लाग्छ ('how long does it take') are separate chunks."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "हो",
+        "हो नि",
+        "ठीक हो",
+        "हुन्छ"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "हो नि, ठीक हो।",
+      "why": "हो ('it is') is the yes of agreement, and हुन्छ is the yes of consent."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "अँ",
+        "हो र?",
+        "ए",
+        "हजुर"
+      ],
+      "example_known": "Uh-huh… oh really?",
+      "example_target": "अँ… हो र?",
+      "why": "अँ and हो र? ('is that so?') are the standard listening noises."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "ओहो!",
+        "बाबा!",
+        "राम्रो!",
+        "कस्तो राम्रो!"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "ओहो, कस्तो राम्रो!",
+      "why": "कस्तो + adjective ('how X!') is the productive exclamation frame."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "हैन?",
+        "नि",
+        "हो नि?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "जाडो छ, हैन?",
+      "why": "One invariant tag, हैन?, replaces the whole English auxiliary-matching tag system."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "मलाई लाग्छ …",
+        "मेरो विचारमा …"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "मलाई राम्रो लाग्छ।",
+      "why": "Opinion is experiencer-framed ('to me it seems'), so the learner keeps मलाई … लाग्छ as one chunk."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "म पनि",
+        "मलाई पनि"
+      ],
+      "example_known": "Me too.",
+      "example_target": "मलाई पनि।",
+      "why": "पनि ('also') attaches to whichever pronoun form the original sentence used."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "अलि",
+        "होला",
+        "जस्तो छ",
+        "सायद"
+      ],
+      "example_known": "It's kind of expensive, maybe.",
+      "example_target": "अलि महँगो होला।",
+      "why": "अलि ('a bit') and the presumptive होला ('probably is') do the work of English hedges."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "अनि तपाईं?",
+        "तपाईंलाई के लाग्छ?"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "अनि तपाईं? तपाईंलाई के लाग्छ?",
+      "why": "अनि ('and then') + तपाईं passes the turn back simply."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "खै…",
+        "त्यस्तो त होइन होला",
+        "हो, तर…"
+      ],
+      "example_known": "Hmm, I don't know… not really.",
+      "example_target": "खै… त्यस्तो त होइन होला।",
+      "why": "खै (a doubtful shrug) and होला-hedged negation avoid a blunt होइन."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "अनि",
+        "त",
+        "ए साँच्ची",
+        "वास्तवमा"
+      ],
+      "example_known": "Oh, by the way…",
+      "example_target": "ए साँच्ची…",
+      "why": "ए साँच्ची is the fixed 'oh, by the way', अनि links clauses, and त marks topic shifts."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "sov_order",
+      "label": "Verb-final word order",
+      "weight": 4,
+      "cue": "(छ|हो|छु|छन्|यो|एँ)।?$",
+      "example": "म भात खान्छु।",
+      "why": "The verb comes last, so English speakers stall waiting for it or put it second."
+    },
+    {
+      "id": "ergative_le",
+      "label": "Ergative ले in transitive past",
+      "weight": 5,
+      "cue": "(मैले|तपाईंले|उसले|ले )",
+      "example": "मैले भात खाएँ।",
+      "why": "The subject takes ले only in transitive past, which has no English parallel and is easy to drop or overuse."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "Dative experiencer मलाई",
+      "weight": 4,
+      "cue": "(मलाई|लाई) .*(लाग्छ|चाहिन्छ|चाहियो|पर्छ|थाहा)",
+      "example": "मलाई चिया मन पर्छ।",
+      "why": "'I like' and 'I know' are built as 'to me it pleases / it is known', so learners wrongly use म."
+    },
+    {
+      "id": "postpositions",
+      "label": "Postpositions not prepositions",
+      "weight": 3,
+      "cue": "(मा|बाट|सँग|को|लाई)( |$|।)",
+      "example": "घरमा",
+      "why": "'In', 'from' and 'with' follow the noun and fuse onto it."
+    },
+    {
+      "id": "honorific_levels",
+      "label": "Honorific pronoun–verb agreement",
+      "weight": 4,
+      "cue": "(तपाईं|तिमी|तँ|हजुर|नुहुन्छ|नुहोस्)",
+      "example": "तपाईं कहाँ जानुहुन्छ?",
+      "why": "'You' has graded forms, each with its own verb ending."
+    },
+    {
+      "id": "verb_agreement",
+      "label": "Person/gender verb endings",
+      "weight": 3,
+      "cue": "(छु|छौं|छस्|छे|छिन्|छन्)",
+      "example": "ऊ आउँछे।",
+      "why": "Verbs agree with person, number and even gender, which English barely marks."
+    },
+    {
+      "id": "negation_suffix",
+      "label": "Negation fused into the verb",
+      "weight": 3,
+      "cue": "(दैन|दिनँ|छैन|एन|इनँ|होइन)",
+      "example": "म जान्नँ।",
+      "why": "There is no separate 'not': negation changes the verb ending, and each tense negates differently."
+    },
+    {
+      "id": "particles",
+      "label": "Attitude particles न/नि/त/रे",
+      "weight": 2,
+      "cue": "( न| नि| त| रे)(।|\\?|$| )",
+      "example": "आउनुहोस् न।",
+      "why": "Tiny sentence particles carry politeness, emphasis or hearsay, and English speakers ignore them or misread them."
+    },
+    {
+      "id": "obligation_frame",
+      "label": "Infinitive + पर्छ obligation",
+      "weight": 3,
+      "cue": "नु पर्छ|नुपर्छ",
+      "example": "मैले जानु पर्छ।",
+      "why": "'Have to' needs an ergative subject plus an infinitive plus an impersonal पर्छ."
+    },
+    {
+      "id": "question_in_situ",
+      "label": "Question words stay in place",
+      "weight": 2,
+      "cue": "(के|कहाँ|कहिले|किन|कसरी|को|कति)",
+      "example": "तपाईं कहाँ जानुहुन्छ?",
+      "why": "English speakers front the wh-word, but Nepali leaves it where the answer would go."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "aspiration_contrast",
+      "label": "Aspirated vs plain voiceless stops",
+      "weight": 5,
+      "cue": "[खछठथफ]",
+      "example": "काल / खाल",
+      "why": "Aspiration is phonemic here, while in English it is automatic and meaningless, so minimal pairs collapse."
+    },
+    {
+      "id": "unaspirated_initial",
+      "label": "Unaspirated initial क त प च",
+      "weight": 3,
+      "cue": "^[कतपच]",
+      "example": "पानी",
+      "why": "English aspirates initial p, t, k, which turns प into फ to Nepali ears."
+    },
+    {
+      "id": "breathy_voiced",
+      "label": "Breathy-voiced stops",
+      "weight": 4,
+      "cue": "[घझढधभ]",
+      "example": "भात",
+      "why": "Murmured voiced stops do not exist in English and get flattened to plain b, d, g."
+    },
+    {
+      "id": "retroflex_dental",
+      "label": "Retroflex vs dental",
+      "weight": 4,
+      "cue": "[टठडढण]",
+      "example": "टाउको / ताल",
+      "why": "English alveolar t/d sits between the two Nepali series, which blurs the contrast."
+    },
+    {
+      "id": "dental_t",
+      "label": "True dental त थ द ध",
+      "weight": 2,
+      "cue": "[तथदध]",
+      "example": "दाल",
+      "why": "The tongue must touch the teeth, not the alveolar ridge."
+    },
+    {
+      "id": "nasal_vowels",
+      "label": "Nasalised vowels",
+      "weight": 3,
+      "cue": "ँ|ं",
+      "example": "हाँस",
+      "why": "Vowel nasalisation is meaningful and is often dropped or turned into a full n."
+    },
+    {
+      "id": "inherent_schwa",
+      "label": "Inherent vowel and its deletion",
+      "weight": 3,
+      "cue": "[कखगघचछजझटठडढतथदधनपफबभमयरलवसह](\\s|।|$)",
+      "example": "घर",
+      "why": "Learners either pronounce the written inherent अ at word end or mis-voice it as English 'uh/a'."
+    },
+    {
+      "id": "geminates",
+      "label": "Geminate consonants",
+      "weight": 3,
+      "cue": "(क्क|त्त|च्च|ट्ट|प्प|ल्ल|न्न|म्म|स्स)",
+      "example": "पक्का",
+      "why": "Doubled consonants must be held longer, a length contrast English does not use."
+    },
+    {
+      "id": "tap_r",
+      "label": "Tapped र",
+      "weight": 2,
+      "cue": "र",
+      "example": "राम्रो",
+      "why": "The English approximant r must become a quick tap."
+    },
+    {
+      "id": "ng_nasal_clusters",
+      "label": "Homorganic nasal clusters",
+      "weight": 2,
+      "cue": "(ङ|ञ|न्ध|म्ब|न्त|ङ्ग)",
+      "example": "रङ",
+      "why": "Word-final ङ and nasal + aspirate clusters are unfamiliar positions for English speakers."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "(दैन|दिनँ|छैन|होइन|एन|इनँ|नँ)",
+      "note": "Negation is fused into the verb and differs by tense (छैन, होइन, -दैन, -एन), but छैन and होइन are learnable as chunks."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?",
+      "note": "Yes/no questions use rising intonation on the statement, with no inversion or do-support, so they are easy."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "(हो|होइन|छ|छैन|छन्|हुन्)",
+      "note": "There are two 'to be' verbs: हो for identity/definition and छ for state/location. English has one, so learners mix them up constantly."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(यो|एँ|इन्|ए|एको|ले )",
+      "note": "The simple past needs person/gender endings plus the ergative ले on transitive subjects, which is a double load."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(छ|छैन|सँग .*छ)",
+      "note": "'There is' and possession both use छ (मसँग … छ), which is regular once learned."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "मा( |$|।)",
+      "note": "A single postposition, मा, covers in, at and on, which is simpler than English once the post-noun order clicks."
+    }
+  },
+  "version": "f4a69d9192fd",
+  "generated": {
+    "stage_key": "38aeeaf053f2c70cfbf14cdbd1a214455673a2a4971c3b926cdb8b5c31331f80",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

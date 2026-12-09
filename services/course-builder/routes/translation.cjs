@@ -13,7 +13,7 @@
 const { Router } = require('express');
 const { getLanguageName } = require('../lib/language-config.cjs');
 const { emitProgress, emitProgressThrottled } = require('../../shared/emit-progress.cjs');
-const { fetchCanonicalSeeds } = require('../lib/canonical-source.cjs');
+const { fetchCanonicalSeeds, poolNumberResolver } = require('../lib/canonical-source.cjs');
 
 module.exports = function (ctx) {
   const router = Router();
@@ -29,7 +29,7 @@ module.exports = function (ctx) {
   // unattributed skeleton row is honest, an invented editor is not.
   async function initializeCourseSeeds(courseCode, req = null) {
     // Parse course code: target_for_known (e.g., zho_for_eng)
-    const parts = courseCode.split('_for_');
+    const parts = courseCode.replace(/_v\d+(?=_for_)|_v\d+$/, '').split('_for_');
     const targetLang = parts[0] || '';
     const knownLang = parts[1] || '';
 
@@ -48,7 +48,9 @@ module.exports = function (ctx) {
     }
 
     // Get canonical seeds (English) — the course's own list if one is assigned
-    const { data: canonical, error: canonicalError } = await fetchCanonicalSeeds(supabase, courseCode);
+    const { data: canonical, error: canonicalError, listId: canonicalListId } = await fetchCanonicalSeeds(supabase, courseCode);
+    // Translations are stored per canonical_seeds number; a re-sequenced list renumbers, so key by the pool seed.
+    const poolNumber = await poolNumberResolver(supabase, canonicalListId);
 
     if (canonicalError || !canonical || canonical.length === 0) {
       throw new Error('Failed to fetch canonical seeds: ' + (canonicalError?.message || 'no data'));
@@ -106,13 +108,13 @@ module.exports = function (ctx) {
 
       // If known language is NOT English, check for pre-existing translations
       // This applies to BOTH eng_for_X and X_for_Y courses
-      if (!knownIsEng && knownTranslations.has(c.seed_number)) {
-        knownText = knownTranslations.get(c.seed_number).replace(/\{target\}/g, targetLangName);
+      if (!knownIsEng && knownTranslations.has(poolNumber(c))) {
+        knownText = knownTranslations.get(poolNumber(c)).replace(/\{target\}/g, targetLangName);
       }
 
       // If target language is NOT English, check for pre-existing translations
-      if (!targetIsEng && targetTranslations.has(c.seed_number)) {
-        targetText = targetTranslations.get(c.seed_number).replace(/\{target\}/g, targetLangName);
+      if (!targetIsEng && targetTranslations.has(poolNumber(c))) {
+        targetText = targetTranslations.get(poolNumber(c)).replace(/\{target\}/g, targetLangName);
       }
 
       return {
@@ -161,7 +163,7 @@ module.exports = function (ctx) {
     const offset = parseInt(req.query.offset) || 0;
 
     // Parse course type
-    const parts = courseCode.split('_for_');
+    const parts = courseCode.replace(/_v\d+(?=_for_)|_v\d+$/, '').split('_for_');
     const targetLang = parts[0] || '';
     const knownLang = parts[1] || '';
     const knownIsEng = knownLang === 'eng';
@@ -252,7 +254,7 @@ module.exports = function (ctx) {
     const search = (req.query.search || '').trim().toLowerCase();
 
     // Parse course type for target language name
-    const parts = courseCode.split('_for_');
+    const parts = courseCode.replace(/_v\d+(?=_for_)|_v\d+$/, '').split('_for_');
     const targetLang = parts[0] || '';
     const targetLangName = getLanguageName(courseCode);
 
@@ -382,7 +384,7 @@ module.exports = function (ctx) {
     }
 
     // Parse course type
-    const parts = courseCode.split('_for_');
+    const parts = courseCode.replace(/_v\d+(?=_for_)|_v\d+$/, '').split('_for_');
     const knownLang = parts[1] || '';
     const knownIsEng = knownLang === 'eng';
 

@@ -807,9 +807,57 @@ async function scenarioProblem(browser, engine, size) {
   await ctx.close()
 }
 
-const SCEN = { problem: scenarioProblem, sample: scenarioSample, real: scenarioReal, stress: scenarioStress, done: scenarioDone, nextbatch: scenarioNextBatch, team: scenarioTeam, artist: (b, e, s) => scenarioTeam(b, e, s, 'recorder'), editor: scenarioEditor }
+// THE ADMIN'S LISTENING PAGE (cs #171·AP): /admin/recording, signed in as an admin, with one voice's
+// latest takes open — the processed clip, the Resemble outcome and the raw phone take per take, and
+// the per-voice Resemble switch. Every answer is a fixture; run when asked for (--only adminrec).
+async function scenarioAdminRecording(browser, engine, size) {
+  const env = readFileSync(new URL('../../.env', import.meta.url), 'utf8')
+  const authUrl = (env.match(/^VITE_SUPABASE_URL=(.*)$/m) || [])[1]?.trim()
+  const authHost = authUrl ? new URL(authUrl).hostname : 'x'
+  const exp = Math.floor(Date.now() / 1000) + 7200
+  const b64 = (o) => Buffer.from(JSON.stringify(o)).toString('base64url')
+  const user = { id: '00000000-0000-0000-0000-000000000000', email: 'audit@example.invalid', aud: 'authenticated', role: 'authenticated', app_metadata: {}, user_metadata: {} }
+  const session = { access_token: `${b64({ alg: 'HS256' })}.${b64({ sub: user.id, exp })}.sig`, refresh_token: 'fake', token_type: 'bearer', expires_in: 7200, expires_at: exp, user }
+  const me = { email: user.email, name: 'Aran', role: 'admin', courses: '*' }
+  const voice = (voiceId, name, gender, dialect) => ({ voiceId, name, gender, dialect, total: 400, withTake: 120, again: 3 })
+  const take = (n, text, enhance, raw) => ({ audioId: `A${n}`, courseCode: 'cym_s_for_eng', role: 'target1', text, recordedAt: `2026-12-04T1${n}:00:00Z`,
+    url: `${BASE}/audit-fixture/mastered-${n}.mp3`, rawUrl: raw ? `${BASE}/audit-fixture/raw-${n}.m4a` : null, enhance })
+  const answer = async (req, url, route) => {
+    const p = url.pathname.replace(/^\/staging(?=\/api\/)/, '')
+    if (url.hostname === authHost) { await route.fulfill({ json: p.endsWith('/user') ? user : p.endsWith('/dashboard_users') ? [me] : [] }); return true }
+    if (req.method() !== 'GET') return false
+    if (p.endsWith('/api/auth/me')) { await route.fulfill({ json: me }); return true }
+    if (p === '/api/recording/coverage') { await route.fulfill({ json: { languages: [{ language: 'cym', languageName: 'Welsh', humanOnly: true, total: 800, withTake: 240,
+      voices: [voice('human_dan_cym_s', 'Dan', 'm', 'south'), voice('human_eleri_cym_s', 'Eleri', 'f', 'south')] }] } }); return true }
+    if (p === '/api/recording/enhancement/options') { await route.fulfill({ json: { voices: { human_dan_cym_s: true, human_eleri_cym_s: false }, runtimeEnabled: true } }); return true }
+    if (p.endsWith('/latest-takes')) { await route.fulfill({ json: { voiceId: 'human_dan_cym_s', takes: [
+      take(1, LONG_CY[0], { applied: true, reason: 'level-preserved' }, true),
+      take(2, 'Shwmae, shwd wyt ti heddi?', { applied: false, reason: 'quieter-at-safe-peak-cap' }, true),
+      take(3, 'Bore da.', null, false)] } }); return true }
+    if (p.startsWith('/api/')) { await route.fulfill({ status: 404, json: {} }); return true }
+    return false
+  }
+  const { ctx, page } = await newPage(browser, engine, size, { answer, storage: { [`sb-${authHost.split('.')[0]}-auth-token`]: JSON.stringify(session), popty_dashboard_user: JSON.stringify(me) } })
+  try {
+    await page.goto(`${BASE}/admin/recording`, { waitUntil: 'domcontentloaded' })
+    await page.waitForSelector('.voice', { timeout: 60000 })
+    await page.locator('.voice').first().scrollIntoViewIfNeeded()
+    const path = new URL(page.url()).pathname
+    await snap(page, engine, size, '60-admin-recording-voices', { path, voices: await page.locator('.voice').count(), switches: await page.locator('.voice input[type="checkbox"]').count() })
+    await page.locator('.voice button', { hasText: 'Latest takes' }).first().click()
+    await page.waitForSelector('.take', { timeout: 20000 })
+    await page.locator('.take').first().scrollIntoViewIfNeeded()
+    const seen = await page.evaluate(() => ({ takes: document.querySelectorAll('.take').length, players: document.querySelectorAll('.take audio').length,
+      labels: [...document.querySelectorAll('.take-label')].map((e) => e.textContent.trim()) }))
+    await snap(page, engine, size, '61-admin-recording-latest-takes', { path, ...seen })
+    console.log(`  ${engine} ${size} admin recording: ${path} · ${JSON.stringify(seen)}`)
+  } catch (e) { errors.push(`${engine} ${size} admin recording: ${e.message.split('\n')[0]}`); console.log(`  ${engine} ${size} admin recording: ${e.message.split('\n')[0]}`); await page.screenshot({ path: join(OUT, `${engine}-${size.join('x')}-ERR-admin-recording.png`) }).catch(() => {}) }
+  await ctx.close()
+}
+
+const SCEN = { adminrec: scenarioAdminRecording, problem: scenarioProblem, sample: scenarioSample, real: scenarioReal, stress: scenarioStress, done: scenarioDone, nextbatch: scenarioNextBatch, team: scenarioTeam, artist: (b, e, s) => scenarioTeam(b, e, s, 'recorder'), editor: scenarioEditor }
 // The editor is only on builds that carry job #709; it is run when asked for (--only editor).
-if (!ONLY) delete SCEN.editor
+if (!ONLY) { delete SCEN.editor; delete SCEN.adminrec }
 for (const engine of ENGINES) {
   const browser = await (engine === 'webkit' ? webkit : chromium).launch(engine === 'chromium' ? { args: ['--use-fake-ui-for-media-stream', '--autoplay-policy=no-user-gesture-required',
     // staging.popty.app's API is on a 100.x tailnet address, which Chromium's local-network block

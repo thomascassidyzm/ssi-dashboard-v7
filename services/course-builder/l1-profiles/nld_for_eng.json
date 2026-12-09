@@ -1,0 +1,525 @@
+{
+  "course_code": "nld_for_eng",
+  "target_lang": "nld",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Ik weet het niet",
+        "Geen idee",
+        "Ik weet het niet zeker"
+      ],
+      "example_known": "I don't know, no idea.",
+      "example_target": "Ik weet het niet, geen idee.",
+      "why": "One fixed chunk with 'het', and no do-support: 'weet' carries it directly."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Wat?",
+        "Ik begrijp het niet",
+        "Ik versta het niet"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Sorry? Ik begrijp het niet.",
+      "why": "'Sorry'/'pardon' work as in English; 'begrijp het niet' is one memorised chunk."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Kunt u dat herhalen?",
+        "Nog een keer?",
+        "Wat zei je?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Kunt u dat nog een keer zeggen?",
+      "why": "'Nog een keer' (one more time) is short and attaches to anything."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Langzamer, alstublieft",
+        "Kunt u langzamer praten?",
+        "Iets langzamer?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Langzamer, alstublieft.",
+      "why": "One comparative word plus 'please' covers the whole job."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Ik leer Nederlands",
+        "Mijn Nederlands is niet zo goed",
+        "Een beetje"
+      ],
+      "example_known": "I'm still learning, my Dutch isn't very good.",
+      "example_target": "Ik leer nog, mijn Nederlands is niet zo goed.",
+      "why": "Dutch has no progressive, so simple 'ik leer' does the job of 'I'm learning'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Hoe zeg je…?",
+        "Hoe heet dat?",
+        "Wat is het woord voor…?"
+      ],
+      "example_known": "How do you say 'key'?",
+      "example_target": "Hoe zeg je 'key' in het Nederlands?",
+      "why": "Maps word-for-word onto English, with generic 'je' for 'you'."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "…, weet je?",
+        "…, toch?",
+        "Snap je?",
+        "Klopt dat?"
+      ],
+      "example_known": "It's tomorrow, right?",
+      "example_target": "Het is morgen, toch?",
+      "why": "The invariable 'toch?' replaces every English tag and check."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "eh",
+        "nou",
+        "dus",
+        "zeg maar",
+        "ik bedoel"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Eh, nou, ik bedoel…",
+      "why": "'Nou' and 'eh' are the natural Dutch turn-holders."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Wat betekent dat?",
+        "Wat is dat?",
+        "Wat betekent…?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Wat betekent dat?",
+      "why": "No do-support: the verb simply follows 'wat'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Ik wil graag…",
+        "Mag ik…?",
+        "Een…, alstublieft"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Ik wil graag een koffie.",
+      "why": "'Wil graag' and 'mag ik' are the polite all-purpose frames."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Waar is…?",
+        "Is er een… in de buurt?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Waar is het station?",
+      "why": "Direct cognate structure; 'in de buurt' covers 'around here'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Hoeveel kost het?",
+        "Hoeveel is het?",
+        "Wat kost dat?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Hoeveel kost het?",
+      "why": "One fixed question with 'kosten' and no do-support."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Mag ik…?",
+        "Is het goed als ik…?",
+        "Kan ik…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Mag ik hier zitten?",
+      "why": "'Mag ik' plus an infinitive at the end handles all permission."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Wat is er aan de hand?",
+        "Wat gebeurt er?",
+        "Hoe is het?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Wat is er aan de hand?",
+      "why": "Learn it as one chunk; the literal 'what goes on' is wrong."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "alstublieft",
+        "alsjeblieft",
+        "dank u wel",
+        "dank je wel",
+        "bedankt",
+        "geen probleem"
+      ],
+      "example_known": "Thanks! No worries.",
+      "example_target": "Bedankt! Geen probleem.",
+      "why": "'Alstublieft' also means 'here you are' when handing something over."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Ik heb… nodig",
+        "Ik moet…"
+      ],
+      "example_known": "I need a ticket. I have to go.",
+      "example_target": "Ik heb een kaartje nodig. Ik moet gaan.",
+      "why": "Need for a thing is 'heb… nodig' with the object inside; need to do is 'moet'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Hoe laat…?",
+        "Wanneer…?",
+        "Hoe lang…?"
+      ],
+      "example_known": "What time does it leave?",
+      "example_target": "Hoe laat vertrekt het?",
+      "why": "'Hoe laat' means 'what time', and the verb comes straight after."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "ja",
+        "precies",
+        "zeker",
+        "klopt",
+        "inderdaad"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ja, precies.",
+      "why": "'Klopt' and 'precies' are the high-frequency agree tokens."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "hm-hm",
+        "ja",
+        "o ja?",
+        "echt?",
+        "ik snap het"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "O ja? Ik snap het.",
+      "why": "'O ja?' is the go-to listening signal."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "wauw",
+        "o nee",
+        "leuk",
+        "mooi",
+        "gaaf",
+        "echt?"
+      ],
+      "example_known": "Oh no! That's great!",
+      "example_target": "O nee! Wat leuk!",
+      "why": "'Wat + adjective!' is the all-purpose exclamation."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, toch?",
+        "…, hè?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Het is koud, hè?",
+      "why": "Invariable 'hè'/'toch' replace all English auxiliary tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Ik denk dat…",
+        "Ik vind…",
+        "Volgens mij…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Ik vind het goed.",
+      "why": "'Ik vind' plus a main clause avoids verb-final 'dat' clauses."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "ik ook",
+        "ik ook niet",
+        "same"
+      ],
+      "example_known": "Me too. Me neither.",
+      "example_target": "Ik ook. Ik ook niet.",
+      "why": "Two fixed chunks; no auxiliary echo is needed."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "een beetje",
+        "soort van",
+        "misschien",
+        "even",
+        "wel"
+      ],
+      "example_known": "It's a bit expensive, maybe.",
+      "example_target": "Het is een beetje duur, misschien.",
+      "why": "'Even' softens requests the way 'just' does."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "En jij?",
+        "En u?",
+        "Wat vind jij?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "En jij?",
+      "why": "Two words cover every hand-back."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "niet echt",
+        "ik weet het niet…",
+        "hm, misschien",
+        "ja, maar…"
+      ],
+      "example_known": "Yeah but… not really.",
+      "example_target": "Ja, maar… niet echt.",
+      "why": "Works just like the English hedges."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "dus",
+        "nou",
+        "eigenlijk",
+        "trouwens",
+        "o"
+      ],
+      "example_known": "Anyway, actually, by the way…",
+      "example_target": "Nou, eigenlijk, trouwens…",
+      "why": "These are short invariable words, but a verb must come straight after a fronted one."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "v2_inversion",
+      "label": "Verb-second inversion",
+      "weight": 5,
+      "cue": "^(morgen|vandaag|nu|dan|daarna|hier|toen) \\w+ (ik|je|jij|we|hij|zij)\\b",
+      "example": "Morgen ga ik naar huis.",
+      "why": "English keeps subject-verb order after a fronted adverb; Dutch flips it."
+    },
+    {
+      "id": "verb_final_subclause",
+      "label": "Verb at end of subordinate clause",
+      "weight": 4,
+      "cue": "\\b(dat|omdat|als|want|wanneer|of)\\b",
+      "example": "Ik denk dat hij morgen komt.",
+      "why": "The verb is pushed to the end, so meaning is delayed."
+    },
+    {
+      "id": "separable_verbs",
+      "label": "Separable verbs",
+      "weight": 4,
+      "cue": "\\b(op|aan|uit|mee|terug|af)\\.?$",
+      "example": "Ik bel je morgen op.",
+      "why": "The particle lands at the end of the clause and is easy to miss."
+    },
+    {
+      "id": "modal_infinitive_end",
+      "label": "Infinitive sent to the end after a modal",
+      "weight": 3,
+      "cue": "\\b(wil|kan|moet|mag|ga)\\b.*\\w+en\\b",
+      "example": "Ik wil morgen koffie drinken.",
+      "why": "English keeps the modal and the verb together; Dutch splits them."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 3,
+      "cue": "\\b(wil|bellen|als|of|eventueel|slim|door)\\b",
+      "example": "Ik wil een kaartje.",
+      "why": "'wil' means want (not will), 'of' means or/whether, and 'als' means if/when."
+    },
+    {
+      "id": "niet_geen",
+      "label": "niet vs geen",
+      "weight": 3,
+      "cue": "\\b(niet|geen)\\b",
+      "example": "Ik heb geen tijd.",
+      "why": "English 'not' splits into two words depending on whether a noun follows."
+    },
+    {
+      "id": "vinden_graag",
+      "label": "vinden / graag for liking",
+      "weight": 2,
+      "cue": "\\b(vind|graag)\\b",
+      "example": "Ik eet graag vis.",
+      "why": "Liking is an adverb ('graag') or 'find', not a verb 'like'."
+    },
+    {
+      "id": "de_het",
+      "label": "de/het gender",
+      "weight": 2,
+      "cue": "\\b(de|het)\\b",
+      "example": "het huis, de man",
+      "why": "Two words for 'the', and the choice is unpredictable."
+    },
+    {
+      "id": "er_particle",
+      "label": "The 'er' particle",
+      "weight": 3,
+      "cue": "\\ber\\b",
+      "example": "Ik heb er twee.",
+      "why": "'Er' has several functions and no single English equivalent."
+    },
+    {
+      "id": "u_je",
+      "label": "Formal u vs informal je",
+      "weight": 2,
+      "cue": "\\b(u|je|jij)\\b",
+      "example": "Kunt u mij helpen?",
+      "why": "English has a single 'you'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "velar_fricative",
+      "label": "g/ch throat sound",
+      "weight": 5,
+      "cue": "g|ch",
+      "example": "goed, acht",
+      "why": "English has no /x/ sound, so learners say a hard [g] or [k]."
+    },
+    {
+      "id": "ui_diphthong",
+      "label": "ui diphthong",
+      "weight": 4,
+      "cue": "ui",
+      "example": "huis",
+      "why": "This rounded front diphthong has no English equivalent."
+    },
+    {
+      "id": "sch_cluster",
+      "label": "sch / schr clusters",
+      "weight": 4,
+      "cue": "sch",
+      "example": "school, schrijven",
+      "why": "It is s plus /x/, not English 'sk' or 'sh'."
+    },
+    {
+      "id": "front_rounded",
+      "label": "uu / u / eu vowels",
+      "weight": 4,
+      "cue": "uu|eu|\\bu\\b|u[^ie]",
+      "example": "duur, deur",
+      "why": "Front rounded vowels are absent from English."
+    },
+    {
+      "id": "ij_ei",
+      "label": "ij / ei",
+      "weight": 3,
+      "cue": "ij|ei",
+      "example": "mijn, klein",
+      "why": "It sounds between English 'eye' and 'ay', and is often misread as 'ee'."
+    },
+    {
+      "id": "long_short_vowels",
+      "label": "Long vs short vowels",
+      "weight": 3,
+      "cue": "aa|ee|oo",
+      "example": "man / maan",
+      "why": "Vowel length changes the meaning and is shown by spelling."
+    },
+    {
+      "id": "oe_ie",
+      "label": "oe and ie spellings",
+      "weight": 2,
+      "cue": "oe|ie",
+      "example": "goed, niet",
+      "why": "'oe' is said like 'oo' and 'ie' like 'ee', which learners tend to misread."
+    },
+    {
+      "id": "dutch_r",
+      "label": "Dutch r",
+      "weight": 2,
+      "cue": "r",
+      "example": "rood",
+      "why": "It is trilled or uvular at the start, and English r interferes."
+    },
+    {
+      "id": "labiodental_w",
+      "label": "Labiodental w",
+      "weight": 2,
+      "cue": "w",
+      "example": "wat",
+      "why": "It is softer than English w and nearer to v."
+    },
+    {
+      "id": "final_devoicing",
+      "label": "Final devoicing",
+      "weight": 1,
+      "cue": "[dbg]\\b",
+      "example": "goed, hond",
+      "why": "A final d is said as t."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(niet|geen)\\b",
+      "note": "Uses niet or geen with no do-support; niet's position varies (often clause-final), which trips English speakers."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "^(is|ben|heb|kan|mag|wil|moet|ga|kun|kunt|zijn|hebt|heeft)\\b",
+      "note": "Simple verb-first inversion with no 'do'; this is easier than English once learnt."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "\\b(ben|is|zijn|bent)\\b",
+      "note": "'Zijn' maps directly onto 'be'."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(heb|heeft|hebben|ben|is|zijn)\\b.*\\bge\\w+",
+      "note": "Spoken past is the perfect, with hebben or zijn plus a ge- participle placed at the end."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\ber (is|zijn)\\b",
+      "note": "'Er is/er zijn' mirrors 'there is/are', but 'er' recurs elsewhere with other meanings."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(waar|in|op|bij|hier|daar)\\b",
+      "note": "'Waar is' is direct; preposition choice (op/in/bij) differs from English."
+    }
+  },
+  "version": "a85a7019023f",
+  "generated": {
+    "stage_key": "875a51af18dc8cd8872e18e722049f0283e67353dae99369583b8216cd4bea66",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

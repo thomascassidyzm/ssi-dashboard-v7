@@ -79,3 +79,25 @@ SOUTH (cym_s_for_eng:health), cs #445·AO, Aran Y 2026-12-03 14:55Z — DONE 3 D
   GP Patient 98, Nyrs Rhys 2, Gwen 1), 235 rendered (Rhys 115, Gwen 116, GP Patient 4), 17,317 chars; all 14 reworded via
   pod.line.words, voice proven from the stored clip (f9000792e). Voices: Rhys + GP Patient Aran PRO, Gwen + Doctor Catrin's clone.
   Pod still visibility=held. OWED: South Drill re-cut (step 3 equivalent) after the next 03:30Z QA copy — not run.
+
+STATUS 4 Dec 2026 ~04:00Z (cs #497): STEP 3 RAN ON THE 4 DEC COPY (ssi_copy_20261204t033000z, built 03:40Z) AND WAS NOT WIRED - Drill re-cut NOT DONE.
+  Spot-check ok: SC02-F01-S01 knownAudioId d12df9e2-311a-40c4-b105-45723745a63a in whole-turns.mjs output. Both cutters ran (0 renders, 0 chars).
+  human-take-pieces.cjs cut only 154 of 376 turns (was 327): 202 turns "english_timings (0 timed words, N in text)" - the re-voiced English clips
+  have no stored word timings, so no cut. wire-staging.cjs would shrink cym_n_for_eng from 877 to 448 pieces and REFUSED (guard working);
+  --allow-shrink NOT used; nothing committed to ops/pod-drill, nothing wired, live Drill unchanged (old pieces still point at the old clips' cuts).
+  NEEDS A DECISION: get word timings for the re-voiced English clips (new timings pass or re-render with timings = spends chars, needs grant) before re-running.
+
+STATUS 4 Dec 2026 ~04:15Z (cs #856, Kai seat): WORD TIMINGS FIXED ON LIVE - Drill re-cut still owed (next QA copy, 5 Dec 03:30Z).
+  Cause: the cutter reads course_audio.word_timings (Cartesia timestamps stored at render only; no backfill route exists, and
+  transcription alignment is barred). All 202 untimed turns (201 clips: Rhys 104, Gwen 97 distinct) were LIBRARY clips the
+  re-voice linked; renders and Doctor/GP lines were timed.
+  Fix: retime.py re-recorded the 201 clips IN PLACE via /api/audio/render replaceAudioId (same id, revision 2, same voice):
+  201/201 fresh renders, 0 held, stored voice proven per clip (link-clip dry run), 15,191 chars (grant total now 15,374 of
+  ~17,200), 1 render dry run (probe). Log ~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/retime-856.jsonl.
+  Pod rows unchanged (same clip ids). NEXT: step 3 on the 5 Dec copy; wire only if pieces >= 877.
+
+STATUS 5 Dec 2026 (cs #856): STEP 3 RAN ON THE 5 DEC COPY (ssi_copy_20261205t033000z) AND WAS WIRED.
+  whole-turns: 376 several-sentence turns, 0 with untimed English (was 202). human-take-pieces: 343/376 turns cut, 858 pieces
+  (24 no_sure_cut, 5 english_length_disagrees, 2 rate_disagrees, 2 piece_too_fast left whole). wire-staging: cym_n_for_eng
+  877 -> 915 pieces (369 turns), no --allow-shrink; English spans name the re-recorded .v2 takes. App branch
+  cs/856-north-health-drill-pieces (ab5dcef2e) handed to the ssi-learning-app staging landing queue.

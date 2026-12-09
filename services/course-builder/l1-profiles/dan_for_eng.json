@@ -1,0 +1,536 @@
+{
+  "course_code": "dan_for_eng",
+  "target_lang": "dan",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Jeg ved det ikke",
+        "Det ved jeg ikke",
+        "Ingen anelse"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Jeg ved det ikke.",
+      "why": "'Jeg ved det ikke' follows English word order. 'Det ved jeg ikke' is the more native version and can come later."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Undskyld?",
+        "Hvad?",
+        "Jeg forstår det ikke",
+        "Det forstod jeg ikke"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Undskyld? Jeg forstår det ikke.",
+      "why": "'Undskyld?' works like 'sorry?' as an all-purpose repair signal. 'Hvad?' is not rude in Danish."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Hvad siger du?",
+        "Kan du sige det igen?",
+        "En gang til?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Kan du sige det igen?",
+      "why": "'Kan du…?' maps directly onto 'could you…?'. 'Hvad siger du?' is the everyday Danish 'come again?'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Langsommere, tak",
+        "Kan du tale lidt langsommere?"
+      ],
+      "example_known": "A bit slower, please.",
+      "example_target": "Lidt langsommere, tak.",
+      "why": "Danish has no 'please' word, so a final 'tak' does that job."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Jeg lærer dansk",
+        "Mit dansk er ikke så godt",
+        "Kun lidt"
+      ],
+      "example_known": "I'm learning, my Danish isn't very good.",
+      "example_target": "Jeg lærer dansk, mit dansk er ikke så godt.",
+      "why": "One present tense covers 'I learn' and 'I'm learning', so there is no -ing form to build."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Hvad hedder … på dansk?",
+        "Hvordan siger man …?"
+      ],
+      "example_known": "What's the word for 'fork'?",
+      "example_target": "Hvad hedder 'fork' på dansk?",
+      "why": "'Hvad hedder…?' (what is … called?) is the native frame and lets the learner slot in the English word."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "…, ikke?",
+        "Forstår du?",
+        "Giver det mening?"
+      ],
+      "example_known": "It's cheap, you know?",
+      "example_target": "Det er billigt, ikke?",
+      "why": "A tag 'ikke?' at the end checks the listener is with you, with nothing to construct."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "øh",
+        "altså",
+        "nå",
+        "ligesom",
+        "så"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Øh, altså…",
+      "why": "'Øh' and 'altså' hold the turn naturally. An English 'um' sounds foreign."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Hvad betyder det?",
+        "Hvad betyder …?",
+        "Hvad er det?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Hvad betyder det?",
+      "why": "The verb is 'betyde' with no do-support, so it is a direct question."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Jeg vil gerne have …",
+        "Kan jeg få …?",
+        "… tak"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Jeg vil gerne have en kaffe, tak.",
+      "why": "'Gerne' is the politeness marker. Bare 'jeg vil have' sounds blunt, and 'få' (get) is used in requests."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Hvor er …?",
+        "Er der en … her i nærheden?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Hvor er stationen?",
+      "why": "This is direct; only the suffixed article (-en/-et) is new."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Hvad koster det?",
+        "Hvor meget koster det?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Hvad koster det?",
+      "why": "Danish says 'what does it cost'. One fixed chunk covers every price question."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Må jeg …?",
+        "Er det okay, hvis jeg …?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Må jeg sidde her?",
+      "why": "'Må' is the permission verb. 'Kan jeg' asks about ability, so map every 'can I/may I' to 'må jeg'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Hvad sker der?",
+        "Hvad så?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Hvad sker der?",
+      "why": "It is a fixed chunk with dummy 'der', and 'Hvad så?' is the casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "tak",
+        "mange tak",
+        "tusind tak",
+        "selv tak",
+        "det var så lidt",
+        "det er okay"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "Tak! — Det var så lidt.",
+      "why": "'Tak' does the work of both 'please' and 'thanks'. 'Selv tak' and 'det var så lidt' are the standard replies."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Jeg har brug for …",
+        "Jeg skal …"
+      ],
+      "example_known": "I need a ticket. I have to go.",
+      "example_target": "Jeg har brug for en billet. Jeg skal gå.",
+      "why": "Use 'har brug for' with nouns and 'skal' with verbs, and avoid ambiguous 'må'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Hvornår …?",
+        "Hvad er klokken?",
+        "Hvor lang tid …?"
+      ],
+      "example_known": "When does the train leave?",
+      "example_target": "Hvornår kører toget?",
+      "why": "The verb comes straight after the question word with no 'does'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "ja",
+        "jo",
+        "præcis",
+        "helt sikkert",
+        "klart"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ja, præcis.",
+      "why": "'Ja' and 'præcis' cover most cases. 'Jo' answers yes to a negative question."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "ja",
+        "mm",
+        "nå",
+        "nå?",
+        "nå, okay",
+        "ja ja"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "Nå? Nå, okay.",
+      "why": "'Nå' is the core Danish listening noise for surprise, acknowledgement and 'I see'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Wow",
+        "Åh nej",
+        "Hvor fedt!",
+        "Sejt",
+        "Virkelig?",
+        "Nej!"
+      ],
+      "example_known": "Oh no! That's great!",
+      "example_target": "Åh nej! Hvor fedt!",
+      "why": "The 'Hvor + adjective!' frame produces any exclamation, and 'Nej!' signals surprise, not refusal."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, ikke?",
+        "…, vel?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Det er koldt, ikke?",
+      "why": "One invariant tag 'ikke?' replaces all English tag forms."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Jeg synes …",
+        "Jeg tror …",
+        "måske"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Jeg synes, det er godt.",
+      "why": "'Synes' gives an opinion and 'tror' a belief or guess, so map 'I think (opinion)' consistently to 'synes'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Mig også",
+        "Mig heller ikke",
+        "Det gør jeg også"
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Mig også. / Mig heller ikke.",
+      "why": "These are two fixed chunks that mirror English exactly."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "lidt",
+        "måske",
+        "sådan lidt",
+        "bare",
+        "nok",
+        "egentlig"
+      ],
+      "example_known": "It's kind of expensive.",
+      "example_target": "Det er lidt dyrt.",
+      "why": "'Lidt' and 'nok' (probably) are the main Danish hedges and are very frequent."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Hvad med dig?",
+        "Og dig?",
+        "Hvad synes du?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "Hvad med dig?",
+      "why": "This is a word-for-word chunk."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Ikke rigtig",
+        "Det ved jeg nu ikke",
+        "Ja, men …",
+        "Nja …"
+      ],
+      "example_known": "Hmm, I don't know… yeah, but…",
+      "example_target": "Nja… det ved jeg nu ikke. Ja, men…",
+      "why": "'Nja' (yes-no) is the ideal soft hedge, and the particle 'nu' softens doubt."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "så",
+        "nå, men",
+        "faktisk",
+        "forresten",
+        "altså"
+      ],
+      "example_known": "Anyway, by the way…",
+      "example_target": "Nå, men… forresten…",
+      "why": "'Nå, men' is the topic-shifter, and a marker at the start of the clause triggers verb-second order."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "v2_inversion",
+      "label": "Verb-second inversion",
+      "weight": 5,
+      "cue": "^(i dag|nu|så|her|der|i morgen|i går) \\w+ (jeg|du|han|hun|vi|de|det)\\b",
+      "example": "I dag går jeg hjem.",
+      "why": "After a fronted element the verb comes before the subject. English learners say 'I dag jeg går'."
+    },
+    {
+      "id": "subordinate_adverb",
+      "label": "Adverb before verb in subclauses",
+      "weight": 4,
+      "cue": "\\b(at|fordi|hvis|når|som|om) \\w+ (ikke|aldrig|også|altid)\\b",
+      "example": "…fordi jeg ikke har tid.",
+      "why": "In subclauses 'ikke' moves in front of the verb, which reverses the main-clause rule."
+    },
+    {
+      "id": "suffixed_article",
+      "label": "Suffixed definite article",
+      "weight": 4,
+      "cue": "\\b\\w+(en|et|ene)\\b",
+      "example": "bilen, huset, bilerne",
+      "why": "'The' is glued to the end of the noun, so learners miss definiteness or add 'den' too."
+    },
+    {
+      "id": "double_definite",
+      "label": "Double definiteness with adjectives",
+      "weight": 3,
+      "cue": "\\b(den|det|de) \\w+e \\w+",
+      "example": "den store bil",
+      "why": "With an adjective, the article moves to the front and the suffix disappears."
+    },
+    {
+      "id": "gender_en_et",
+      "label": "Common vs neuter gender",
+      "weight": 3,
+      "cue": "\\b(en|et)\\b",
+      "example": "en bil, et hus",
+      "why": "Gender is arbitrary and affects articles, adjectives (-t) and pronouns."
+    },
+    {
+      "id": "jo_answer",
+      "label": "'Jo' to contradict a negative",
+      "weight": 3,
+      "cue": "\\bjo\\b",
+      "example": "Kommer du ikke? — Jo!",
+      "why": "English has no word for 'yes' contradicting a negative, and 'ja' there sounds like agreement."
+    },
+    {
+      "id": "synes_tror",
+      "label": "synes / tror / tænker",
+      "weight": 3,
+      "cue": "\\b(synes|tror|tænker)\\b",
+      "example": "Jeg synes, det er godt.",
+      "why": "These all translate as 'think' but are not interchangeable."
+    },
+    {
+      "id": "modal_maa_skal",
+      "label": "må = may/must; skal = will/must",
+      "weight": 3,
+      "cue": "\\b(må|skal)\\b",
+      "example": "Du må ikke ryge.",
+      "why": "'Må ikke' means 'must not', not 'may not', and 'skal' expresses both plans and obligation."
+    },
+    {
+      "id": "modal_particles",
+      "label": "Modal particles jo/nu/da/vel",
+      "weight": 2,
+      "cue": "\\b(nu|da|vel|jo)\\b",
+      "example": "Det er jo koldt.",
+      "why": "These untranslatable particles carry attitude and confuse literal parsing."
+    },
+    {
+      "id": "s_passive",
+      "label": "s-passive and der-passive",
+      "weight": 2,
+      "cue": "\\bder \\w+es\\b",
+      "example": "Der tales dansk.",
+      "why": "A passive marked only by -s is easy to misread as an active verb."
+    },
+    {
+      "id": "reflexive_possessive",
+      "label": "sin/sit/sine vs hans/hendes",
+      "weight": 2,
+      "cue": "\\b(sin|sit|sine)\\b",
+      "example": "Han tager sin bil.",
+      "why": "'Sin' means his own and 'hans' means someone else's, a distinction English lacks."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 2,
+      "cue": "\\b(fart|gift|grim|rar|eventuelt|barn|kun)\\b",
+      "example": "Hun er gift.",
+      "why": "'Gift' = married/poison, 'grim' = ugly, 'fart' = speed and 'eventuelt' = possibly."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "stod",
+      "label": "Stød (glottal catch)",
+      "weight": 4,
+      "cue": "\\b(hund|mand|hus|ven|ord|land|år)\\w*",
+      "example": "hund",
+      "why": "This creaky glottal interruption distinguishes words and has no English counterpart."
+    },
+    {
+      "id": "soft_d",
+      "label": "Soft d [ð̞]",
+      "weight": 4,
+      "cue": "[aeiouyæøå]d(e|en|et)?\\b",
+      "example": "mad, gade",
+      "why": "A vowel-like approximant in place of /d/; learners say a hard d or English 'th'."
+    },
+    {
+      "id": "uvular_r",
+      "label": "Uvular and vocalised r",
+      "weight": 3,
+      "cue": "r",
+      "example": "rød, mor",
+      "why": "Initial r is made in the throat, and after vowels it becomes a vowel, so it is never an English r."
+    },
+    {
+      "id": "front_round_vowels",
+      "label": "æ ø å y vowels",
+      "weight": 4,
+      "cue": "[æøåy]",
+      "example": "søster, lys, gå",
+      "why": "Danish has many vowels including front rounded ones, and English learners merge them."
+    },
+    {
+      "id": "vocalised_g_v",
+      "label": "Vocalised g and v",
+      "weight": 3,
+      "cue": "[aeiouyæøå](g|v)(e|en)?\\b",
+      "example": "dag, hav, kage",
+      "why": "After vowels, g and v turn into glides, which spelling hides."
+    },
+    {
+      "id": "silent_letters",
+      "label": "Silent d and h",
+      "weight": 3,
+      "cue": "(nd|ld|rd|hv)",
+      "example": "hvad, land, kold",
+      "why": "Silent d after n/l/r and silent h in hv- cause spelling pronunciation."
+    },
+    {
+      "id": "schwa_reduction",
+      "label": "Heavy reduction of endings",
+      "weight": 3,
+      "cue": "(ige|ere|ede|else)\\b",
+      "example": "hyggelige",
+      "why": "Unstressed syllables collapse into each other, so words seem to vanish."
+    },
+    {
+      "id": "aspirated_t",
+      "label": "Affricated t [tˢ]",
+      "weight": 2,
+      "cue": "\\bt",
+      "example": "tak, tid",
+      "why": "Initial t is strongly aspirated almost like 'ts', and a plain English t sounds off."
+    },
+    {
+      "id": "unit_stress",
+      "label": "Unit accentuation",
+      "weight": 2,
+      "cue": "\\b\\w+ (op|ud|ind|af|på|hjem)\\b",
+      "example": "stå op",
+      "why": "In phrases the verb loses stress and the particle takes it, the reverse of learners' instinct."
+    },
+    {
+      "id": "r_colored_vowels",
+      "label": "Vowel shifts before r",
+      "weight": 2,
+      "cue": "[eøo]r",
+      "example": "mere, dør",
+      "why": "Vowels change quality before r and don't match the letter learners expect."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\bikke\\b",
+      "note": "There is no do-support and 'ikke' goes after the finite verb, but it jumps before the verb in subclauses."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "^\\w+ (du|jeg|han|hun|vi|de|i|det|der)\\b.*\\?",
+      "note": "Simple inversion with no 'do' ('Taler du dansk?'), and English 'is/can' questions give a model."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "\\b(er|var)\\b",
+      "note": "'Er' and 'var' are invariant for all persons, which is easier than English."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\w+(ede|te)\\b|\\b(har|havde|er|var) \\w+(et|t)\\b",
+      "note": "There are two weak classes (-ede/-te), strong verbs, and a perfect with 'have' or 'være' for motion verbs."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "\\bder (er|var|findes)\\b",
+      "note": "'Der er' maps neatly onto 'there is/are'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(på|i|hjemme|hjem|ude|ud|inde|ind)\\b",
+      "note": "The i/på choice is idiomatic, and location vs direction pairs (hjemme/hjem, ude/ud) must be kept apart."
+    }
+  },
+  "version": "bb3c274bef06",
+  "generated": {
+    "stage_key": "84f311f8d28d5ce6da64e2e5db500dc08012ea49527c2e00b15c336eaa89404c",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

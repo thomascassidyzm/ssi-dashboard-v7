@@ -1,0 +1,498 @@
+{
+  "course_code": "tha_for_eng",
+  "target_lang": "tha",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "ไม่รู้ครับ/ค่ะ",
+        "ไม่แน่ใจครับ/ค่ะ"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "ไม่รู้ครับ",
+      "why": "Negate the verb with ไม่ and add a polite particle; no subject is needed."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "ไม่เข้าใจครับ/ค่ะ",
+        "อะไรนะครับ/คะ"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "ขอโทษครับ ไม่เข้าใจครับ",
+      "why": "ไม่เข้าใจ is a fixed chunk; อะไรนะ works like 'pardon?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "พูดอีกทีได้ไหมครับ/คะ",
+        "อีกทีครับ/ค่ะ"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "พูดอีกทีได้ไหมครับ",
+      "why": "Use the same frame as permission requests: verb + ได้ไหม."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "พูดช้าๆ หน่อยได้ไหมครับ/คะ",
+        "ช้าๆ หน่อยครับ/ค่ะ"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "ช้าๆ หน่อยครับ",
+      "why": "หน่อย softens the request and does the job of 'please'."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "กำลังเรียนภาษาไทยอยู่ครับ/ค่ะ",
+        "พูดไทยได้นิดหน่อยครับ/ค่ะ"
+      ],
+      "example_known": "I'm still learning Thai.",
+      "example_target": "กำลังเรียนภาษาไทยอยู่ครับ",
+      "why": "The frame กำลัง…อยู่ marks 'ongoing', and นิดหน่อย means 'just a little'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "ภาษาไทยเรียกว่าอะไรครับ/คะ",
+        "…ภาษาไทยพูดว่าอะไร"
+      ],
+      "example_known": "How do you say 'spoon' in Thai?",
+      "example_target": "spoon ภาษาไทยเรียกว่าอะไรครับ",
+      "why": "Drop the English word in front of the fixed tail; the question word goes last."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "เข้าใจไหมครับ/คะ",
+        "ใช่ไหม",
+        "นะ"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "เข้าใจไหมครับ",
+      "why": "Add a sentence-final ไหม or ใช่ไหม; no word order changes."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "เอ่อ",
+        "คือ",
+        "แบบ",
+        "ก็"
+      ],
+      "example_known": "Um, well, it's like…",
+      "example_target": "เอ่อ… คือ… แบบว่า…",
+      "why": "คือ and แบบ hold the turn just like 'well' and 'like'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "แปลว่าอะไรครับ/คะ",
+        "…แปลว่าอะไร"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "แปลว่าอะไรครับ",
+      "why": "This is one fixed chunk that can be reused for any word."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "ขอ…หน่อยครับ/ค่ะ",
+        "อยากได้…"
+      ],
+      "example_known": "Can I have some water?",
+      "example_target": "ขอน้ำหน่อยครับ",
+      "why": "ขอ + noun + หน่อย is the natural polite request; 'want' sounds blunt."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "…อยู่ที่ไหนครับ/คะ",
+        "แถวนี้มี…ไหม"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "ห้องน้ำอยู่ที่ไหนครับ",
+      "why": "Put the thing first, then อยู่ที่ไหน; the question word stays at the end."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "เท่าไหร่ครับ/คะ",
+        "…ราคาเท่าไหร่"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "อันนี้เท่าไหร่ครับ",
+      "why": "Use the thing + เท่าไหร่; no verb is needed."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "…ได้ไหมครับ/คะ",
+        "ขอ…ได้ไหม"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "นั่งตรงนี้ได้ไหมครับ",
+      "why": "Say the action, then add ได้ไหม."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "เกิดอะไรขึ้นครับ/คะ",
+        "มีอะไรเหรอ"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "เกิดอะไรขึ้นครับ",
+      "why": "This is a fixed chunk; มีอะไรเหรอ is the casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "ขอบคุณครับ/ค่ะ",
+        "ไม่เป็นไร",
+        "ช่วย…หน่อย"
+      ],
+      "example_known": "Thank you. — No worries.",
+      "example_target": "ขอบคุณครับ — ไม่เป็นไรครับ",
+      "why": "The particle ครับ/ค่ะ carries most of the politeness that 'please' carries in English."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "ต้อง…",
+        "ต้องการ…"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "ต้องไปแล้วครับ",
+      "why": "Put ต้อง before the verb; drop the subject."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "กี่โมง",
+        "เมื่อไหร่",
+        "นานเท่าไหร่"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "เปิดกี่โมงครับ",
+      "why": "The time word goes at the end, in place of the answer."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "ใช่",
+        "ใช่เลย",
+        "ได้",
+        "เหมือนกัน"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "ใช่ ใช่เลยครับ",
+      "why": "Use ใช่ for 'that's right' and ได้ for 'sure/OK'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "ครับ/ค่ะ",
+        "อ๋อ",
+        "จริงเหรอ"
+      ],
+      "example_known": "Oh, I see. Really?",
+      "example_target": "อ๋อ ครับ จริงเหรอ",
+      "why": "Repeating ครับ/ค่ะ is the standard 'mm-hm'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "ว้าว",
+        "โอ้โห",
+        "ดีจัง",
+        "แย่จัง",
+        "เจ๋ง"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "โอ้โห ดีจังเลย",
+      "why": "Use an adjective + จัง for an emotional reaction."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "ใช่ไหม",
+        "นะ",
+        "เนอะ"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "ร้อนเนอะ",
+      "why": "One invariable tag replaces all of English's isn't it/don't you forms."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "คิดว่า…",
+        "ผมว่า…/ฉันว่า…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "ผมว่าดีนะ",
+      "why": "Use pronoun + ว่า; นะ at the end softens it."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "เหมือนกัน",
+        "…ด้วย"
+      ],
+      "example_known": "Me too.",
+      "example_target": "ผมก็เหมือนกันครับ",
+      "why": "เหมือนกัน covers both 'me too' and 'me neither'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "นิดหน่อย",
+        "หน่อย",
+        "มั้ง",
+        "อาจจะ"
+      ],
+      "example_known": "It's a bit spicy, maybe.",
+      "example_target": "เผ็ดนิดหน่อยมั้ง",
+      "why": "Put มั้ง at the end of the sentence to hedge it."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "แล้วคุณล่ะ",
+        "คุณว่าไง"
+      ],
+      "example_known": "What about you?",
+      "example_target": "แล้วคุณล่ะครับ",
+      "why": "This is a fixed chunk for passing the turn back."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "ไม่ค่อย…",
+        "ก็ไม่แน่นะ",
+        "ไม่รู้สิ"
+      ],
+      "example_known": "Not really.",
+      "example_target": "ก็ไม่ค่อยนะครับ",
+      "why": "ไม่ค่อย ('not very') plus นะ avoids a flat 'no'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "แล้วก็",
+        "ว่าแต่",
+        "จริงๆ แล้ว",
+        "อ้อ"
+      ],
+      "example_known": "Actually… oh, by the way…",
+      "example_target": "จริงๆ แล้ว… อ้อ ว่าแต่…",
+      "why": "Each marker maps one-to-one and goes at the start of the clause."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "no_tense",
+      "label": "No verb tense",
+      "weight": 4,
+      "cue": "แล้ว|จะ|เคย",
+      "example": "กินแล้ว",
+      "why": "Time is shown with particles or context, not by changing the verb, so learners hunt for a past form that doesn't exist."
+    },
+    {
+      "id": "polite_particles",
+      "label": "Gendered polite particles",
+      "weight": 3,
+      "cue": "ครับ|ค่ะ|คะ",
+      "example": "ขอบคุณครับ",
+      "why": "The particle depends on the speaker's gender, and leaving it out sounds curt."
+    },
+    {
+      "id": "pronoun_drop",
+      "label": "Dropped subjects",
+      "weight": 3,
+      "cue": "^(ไป|กิน|อยาก|ต้อง)",
+      "example": "ไปไหน",
+      "why": "Who is doing what is left to context."
+    },
+    {
+      "id": "echo_answers",
+      "label": "Yes/no by echoing the verb",
+      "weight": 4,
+      "cue": "ไหม|ได้",
+      "example": "ไปไหม — ไป",
+      "why": "There is no all-purpose 'yes'; you answer by repeating the verb or saying ไม่ + verb."
+    },
+    {
+      "id": "classifiers",
+      "label": "Classifiers with numbers",
+      "weight": 4,
+      "cue": "ตัว|อัน|คน|ขวด|ใบ",
+      "example": "น้ำสองขวด",
+      "why": "The pattern is noun + number + classifier, which has no English equivalent."
+    },
+    {
+      "id": "head_first",
+      "label": "Modifier after noun",
+      "weight": 3,
+      "cue": "ของ|ที่",
+      "example": "รถของผม",
+      "why": "Thai says 'car of me' and 'house big', reversing English order."
+    },
+    {
+      "id": "dai_roles",
+      "label": "ได้ before or after the verb",
+      "weight": 3,
+      "cue": "ได้",
+      "example": "ไปได้ / ได้ไป",
+      "why": "After the verb it means 'can'; before the verb it means 'got to / did'."
+    },
+    {
+      "id": "no_spaces",
+      "label": "No spaces between words",
+      "weight": 3,
+      "cue": "[ก-๙]{8,}",
+      "example": "ผมไม่เข้าใจครับ",
+      "why": "Words run together in writing, and spaces mark phrase breaks instead."
+    },
+    {
+      "id": "final_question_words",
+      "label": "Question word stays in place",
+      "weight": 2,
+      "cue": "อะไร|ที่ไหน|เมื่อไหร่|ใคร",
+      "example": "กินอะไร",
+      "why": "The question word sits where the answer would go, so it often comes last."
+    },
+    {
+      "id": "negative_question_answers",
+      "label": "Answering negative questions",
+      "weight": 2,
+      "cue": "ไม่.*ใช่ไหม",
+      "example": "ไม่ไปใช่ไหม — ใช่",
+      "why": "ใช่ confirms the negative statement, so it can mean 'no, I'm not going'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "tones",
+      "label": "Five lexical tones",
+      "weight": 5,
+      "cue": "[่้๊๋]",
+      "example": "ใหม่ / ไม่ / ไหม",
+      "why": "Pitch changes word meaning, while English uses pitch only for intonation."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p/t/k",
+      "weight": 4,
+      "cue": "[ปตก]",
+      "example": "ไป / ไผ่",
+      "why": "English aspirates initial p/t/k, which merges them with ผ/ถ/ข."
+    },
+    {
+      "id": "initial_ng",
+      "label": "ng at the start of a word",
+      "weight": 4,
+      "cue": "(^|\\s)ง",
+      "example": "เงิน",
+      "why": "English has ng only at the end of syllables."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Short vs long vowels",
+      "weight": 4,
+      "cue": "า|ี|ู|ะ",
+      "example": "ขาว / เข้า",
+      "why": "Vowel length changes meaning, which English doesn't use."
+    },
+    {
+      "id": "unreleased_finals",
+      "label": "Unreleased final stops",
+      "weight": 3,
+      "cue": "[กดบ](\\s|$|[่้]|ครับ)",
+      "example": "มาก",
+      "why": "Final k/t/p are cut off with no burst, so they are hard to hear and produce."
+    },
+    {
+      "id": "unrounded_vowels",
+      "label": "ึ ื and เ-อ vowels",
+      "weight": 3,
+      "cue": "[ึื]|เ.อ",
+      "example": "มือ / เธอ",
+      "why": "Thai has close and mid unrounded back vowels that don't exist in English."
+    },
+    {
+      "id": "voiced_b_d",
+      "label": "Fully voiced บ/ด",
+      "weight": 2,
+      "cue": "[บด]",
+      "example": "ดี",
+      "why": "These are voiced right through, often with a slightly implosive quality."
+    },
+    {
+      "id": "final_l_r_as_n",
+      "label": "Final ล/ร read as n",
+      "weight": 3,
+      "cue": "[ลร](\\s|$)",
+      "example": "อาหาร",
+      "why": "The spelling suggests l or r, but the sound is n."
+    },
+    {
+      "id": "r_l_flap",
+      "label": "Tapped ร",
+      "weight": 2,
+      "cue": "ร",
+      "example": "ร้อน",
+      "why": "ร is a tap or trill, and casual speech often turns it into l."
+    },
+    {
+      "id": "diphthongs",
+      "label": "Long diphthongs",
+      "weight": 2,
+      "cue": "เีย|ัว|เือ",
+      "example": "เบียร์",
+      "why": "These glide toward a central vowel, unlike English glides."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 1,
+      "cue": "ไม่",
+      "note": "ไม่ goes before the verb, with no do-support."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "ไหม|มั้ย|ใช่ไหม|หรือเปล่า",
+      "note": "Add a final particle with no inversion, but answers echo the verb."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "เป็น|คือ",
+      "note": "Adjectives take no copula; เป็น is used for roles and คือ for identity, so English 'be' splits three ways."
+    },
+    "past": {
+      "weight": 2,
+      "cue": "แล้ว|ได้|เมื่อวาน",
+      "note": "No inflection; use แล้ว or a time word."
+    },
+    "existential": {
+      "weight": 1,
+      "cue": "มี",
+      "note": "มี means both 'have' and 'there is'."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "อยู่|ที่",
+      "note": "อยู่ (ที่) carries 'be located'."
+    }
+  },
+  "version": "1d89a947d8fa",
+  "generated": {
+    "stage_key": "98953b8852b921b09c96a172e000f6757a81da0e1cb91fdd8ff46ed82657497d",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

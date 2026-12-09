@@ -22,7 +22,8 @@
 // route sources and fails on a mismatch in either direction.
 
 /** Course-code shape, e.g. spa_for_eng / eng_for_jpn. */
-const COURSE_CODE_RE = /^[a-z]{2,4}_for_[a-z]{2,4}$/;
+// An optional trailing _vN is a versioned/shadow rebuild (eng_for_zho_v5) — its own course, attributed to itself.
+const COURSE_CODE_RE = /^[a-z]{2,4}(?:_[a-z0-9]+)?_for_[a-z]{2,4}(?:_v\d+)?$/;
 
 // ─── course-builder-api (port 3471) ───────────────────────────────────────
 const COURSE_BUILDER = [

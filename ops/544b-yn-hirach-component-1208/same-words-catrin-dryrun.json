@@ -1,0 +1,210 @@
+{
+ "report": {
+  "voiceId": "human_catrinlliar_cym_n",
+  "at": "2026-12-08T11:31:00.826Z",
+  "apply": false,
+  "takes": 9609,
+  "planned": 6,
+  "courses": {
+   "cym_nv2_for_eng": {
+    "planned": 5,
+    "ok": 5,
+    "refused": 0,
+    "batches": [
+     {
+      "status": 200,
+      "dryRun": true,
+      "event": null,
+      "undo": null,
+      "error": null,
+      "code": null
+     }
+    ],
+    "sample": [
+     {
+      "courseCode": "cym_nv2_for_eng",
+      "words": "rhan o’r broblem ydy nad ydan ni ddim yn gwybod y ffeithiau",
+      "takeText": "rhan o’r broblem ydy nad ydan ni ddim yn gwybod y ffeithiau",
+      "op": {
+       "op": "audio.link",
+       "target": "seed",
+       "seed_number": 264,
+       "slot": "target1",
+       "audio_id": "cf44ca0f-f02a-462f-89e2-c59740fb8504",
+       "expect": {
+        "target1_audio_id": null
+       }
+      }
+     },
+     {
+      "courseCode": "cym_nv2_for_eng",
+      "words": "beth sy’n digwydd ar ôl rhan gynta’r sioe?",
+      "takeText": "beth sy’n digwydd ar ôl rhan gynta’r sioe?",
+      "op": {
+       "op": "audio.link",
+       "target": "seed",
+       "seed_number": 277,
+       "slot": "target1",
+       "audio_id": "a5f26ebc-c9db-4473-811d-70588b2de80e",
+       "expect": {
+        "target1_audio_id": null
+       }
+      }
+     },
+     {
+      "courseCode": "cym_nv2_for_eng",
+      "words": "be’ ti’n meddwl am hynna",
+      "takeText": "be’ ti’n meddwl am hynna?",
+      "op": {
+       "op": "audio.link",
+       "target": "phrase",
+       "phrase_id": "cym_nv2_for_eng:S1162L02U01",
+       "slot": "target1",
+       "audio_id": "84f1fc15-c80c-46d6-8d9b-a2872332508a",
+       "expect": {
+        "target1_audio_id": null
+       },
+       "allow_text_mismatch": true
+      }
+     },
+     {
+      "courseCode": "cym_nv2_for_eng",
+      "words": "ia, os gwelwch yn dda",
+      "takeText": "Ia, os gwelwch yn dda.",
+      "op": {
+       "op": "audio.link",
+       "target": "phrase",
+       "phrase_id": "cym_nv2_for_eng:S1414L03B02",
+       "slot": "target1",
+       "audio_id": "ae3ecab2-2fd3-4a25-84db-5dfe3bfdc6d4",
+       "expect": {
+        "target1_audio_id": null
+       }
+      }
+     },
+     {
+      "courseCode": "cym_nv2_for_eng",
+      "words": "gawn ni botel o win coch os gwelwch yn dda?",
+      "takeText": "gawn ni botel o win coch, os gwelwch yn dda?",
+      "op": {
+       "op": "audio.link",
+       "target": "phrase",
+       "phrase_id": "cym_nv2_for_eng:S1414L03U01",
+       "slot": "target1",
+       "audio_id": "52c76b6c-325f-4ae1-aa8e-63e4a274c000",
+       "expect": {
+        "target1_audio_id": null
+       },
+       "allow_text_mismatch": true
+      }
+     }
+    ],
+    "alreadyFilled": []
+   }
+  }
+ },
+ "plan": {
+  "voiceId": "human_catrinlliar_cym_n",
+  "takes": 9609,
+  "slots": 6,
+  "byCourse": {
+   "cym_n_for_eng": [
+    {
+     "courseCode": "cym_n_for_eng",
+     "words": "be’ oedd yn mynd i newid",
+     "takeText": "be’ oedd yn mynd i newid?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 181,
+      "slot": "target1",
+      "audio_id": "85fbf908-7454-4ac3-86b9-4d8b2fc2846e",
+      "expect": {
+       "target1_audio_id": null
+      },
+      "allow_text_mismatch": true
+     }
+    }
+   ],
+   "cym_nv2_for_eng": [
+    {
+     "courseCode": "cym_nv2_for_eng",
+     "words": "rhan o’r broblem ydy nad ydan ni ddim yn gwybod y ffeithiau",
+     "takeText": "rhan o’r broblem ydy nad ydan ni ddim yn gwybod y ffeithiau",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 264,
+      "slot": "target1",
+      "audio_id": "cf44ca0f-f02a-462f-89e2-c59740fb8504",
+      "expect": {
+       "target1_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nv2_for_eng",
+     "words": "beth sy’n digwydd ar ôl rhan gynta’r sioe?",
+     "takeText": "beth sy’n digwydd ar ôl rhan gynta’r sioe?",
+     "op": {
+      "op": "audio.link",
+      "target": "seed",
+      "seed_number": 277,
+      "slot": "target1",
+      "audio_id": "a5f26ebc-c9db-4473-811d-70588b2de80e",
+      "expect": {
+       "target1_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nv2_for_eng",
+     "words": "be’ ti’n meddwl am hynna",
+     "takeText": "be’ ti’n meddwl am hynna?",
+     "op": {
+      "op": "audio.link",
+      "target": "phrase",
+      "phrase_id": "cym_nv2_for_eng:S1162L02U01",
+      "slot": "target1",
+      "audio_id": "84f1fc15-c80c-46d6-8d9b-a2872332508a",
+      "expect": {
+       "target1_audio_id": null
+      },
+      "allow_text_mismatch": true
+     }
+    },
+    {
+     "courseCode": "cym_nv2_for_eng",
+     "words": "ia, os gwelwch yn dda",
+     "takeText": "Ia, os gwelwch yn dda.",
+     "op": {
+      "op": "audio.link",
+      "target": "phrase",
+      "phrase_id": "cym_nv2_for_eng:S1414L03B02",
+      "slot": "target1",
+      "audio_id": "ae3ecab2-2fd3-4a25-84db-5dfe3bfdc6d4",
+      "expect": {
+       "target1_audio_id": null
+      }
+     }
+    },
+    {
+     "courseCode": "cym_nv2_for_eng",
+     "words": "gawn ni botel o win coch os gwelwch yn dda?",
+     "takeText": "gawn ni botel o win coch, os gwelwch yn dda?",
+     "op": {
+      "op": "audio.link",
+      "target": "phrase",
+      "phrase_id": "cym_nv2_for_eng:S1414L03U01",
+      "slot": "target1",
+      "audio_id": "52c76b6c-325f-4ae1-aa8e-63e4a274c000",
+      "expect": {
+       "target1_audio_id": null
+      },
+      "allow_text_mismatch": true
+     }
+    }
+   ]
+  }
+ }
+}

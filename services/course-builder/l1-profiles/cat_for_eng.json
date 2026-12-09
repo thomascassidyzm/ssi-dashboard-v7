@@ -1,0 +1,506 @@
+{
+  "course_code": "cat_for_eng",
+  "target_lang": "cat",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "No ho sé",
+        "Ni idea",
+        "No n'estic segur"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "No ho sé.",
+      "why": "A fixed chunk. 'ho' is learnt as part of it, never built."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Perdona?",
+        "Com?",
+        "No ho entenc"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Perdona, no ho entenc.",
+      "why": "'Perdona?' does the job of 'sorry?/pardon?', and 'Com?' replaces 'what?/huh?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Ho pots repetir?",
+        "Una altra vegada?",
+        "Com dius?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Ho pots repetir?",
+      "why": "One short chunk built on 'pots', which the learner reuses everywhere."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Més a poc a poc, si us plau",
+        "Més lent, si us plau"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Més a poc a poc, si us plau.",
+      "why": "Catalan says 'more little by little'. Learn it as one block."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Estic aprenent català",
+        "Només una mica",
+        "Encara n'aprenc"
+      ],
+      "example_known": "I'm learning Catalan.",
+      "example_target": "Estic aprenent català.",
+      "why": "Maps directly onto the English -ing form, so the load is low."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Com es diu…?",
+        "Com es diu en català?"
+      ],
+      "example_known": "How do you say 'key'?",
+      "example_target": "Com es diu 'key'?",
+      "why": "One frame covers both 'how do you say' and 'what's it called'."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "M'entens?",
+        "Saps?",
+        "Oi?",
+        "No?"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "M'entens?",
+      "why": "A single word does the job of the long English check."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "doncs",
+        "bé",
+        "a veure",
+        "vull dir",
+        "eh"
+      ],
+      "example_known": "Well, I mean…",
+      "example_target": "Bé, vull dir…",
+      "why": "'A veure' holds the turn while planning, much like 'let's see'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Què vol dir?",
+        "Què vol dir això?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Què vol dir això?",
+      "why": "Literally 'what wants to say'. It is a fixed frame."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Voldria…",
+        "Em pots donar…?",
+        "Em poses…?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Voldria un cafè, si us plau.",
+      "why": "'Voldria' covers every polite 'I'd like / could I get'."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "On és…?",
+        "Hi ha … per aquí?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "On és l'estació?",
+      "why": "'On és' with a noun is enough. 'Hi ha' covers 'is there'."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Quant és?",
+        "Quant costa?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Quant és?",
+      "why": "Two short fixed questions."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Puc…?",
+        "Que puc…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Puc seure aquí?",
+      "why": "'Puc' plus an infinitive covers can, may, is it OK and do you mind."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Què passa?",
+        "Què hi ha?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Què passa?",
+      "why": "One chunk covers 'what's up' and 'what's happening'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "si us plau",
+        "gràcies",
+        "moltes gràcies",
+        "de res",
+        "cap problema"
+      ],
+      "example_known": "Thanks a lot! No worries.",
+      "example_target": "Moltes gràcies! Cap problema.",
+      "why": "Fixed formulas with no grammar."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Necessito…",
+        "He de…"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "He de marxar.",
+      "why": "'He de' plus an infinitive mirrors 'I have to'. 'Necessito' takes nouns."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "A quina hora…?",
+        "Quan…?",
+        "Quant de temps…?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "A quina hora obre?",
+      "why": "Three frames map one-to-one onto what time, when and how long."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "sí",
+        "exacte",
+        "clar",
+        "és clar",
+        "d'acord"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Sí, exacte.",
+      "why": "Single words. 'Clar' is the everyday 'sure'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "ja",
+        "sí",
+        "ah, sí?",
+        "ja ho veig",
+        "vaja"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Ah, sí?",
+      "why": "'Ja' is the all-purpose 'mm-hm / right'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "ostres!",
+        "que bé!",
+        "quina pena",
+        "genial",
+        "uau"
+      ],
+      "example_known": "Oh no, that's a shame.",
+      "example_target": "Ostres, quina pena.",
+      "why": "'Ostres' covers wow and oh no. 'Que bé!' means 'how nice'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "oi?",
+        "no?",
+        "veritat?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Fa fred, oi?",
+      "why": "An invariant tag, with no auxiliary to match, unlike English."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Crec que…",
+        "Em sembla que…",
+        "Per a mi…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Crec que està bé.",
+      "why": "'Crec que' must keep 'que', which English drops."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Jo també",
+        "Jo tampoc"
+      ],
+      "example_known": "Me neither.",
+      "example_target": "Jo tampoc.",
+      "why": "Two chunks replace every so/neither-do-I variant."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "una mica",
+        "potser",
+        "més o menys",
+        "només"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "És una mica car.",
+      "why": "'Una mica' covers 'a bit / kind of'. 'Potser' covers 'maybe'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "I tu?",
+        "Què en penses?",
+        "I vostè?"
+      ],
+      "example_known": "And you?",
+      "example_target": "I tu?",
+      "why": "Two syllables pass the turn back."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "No gaire",
+        "No sé…",
+        "Potser",
+        "Sí, però…"
+      ],
+      "example_known": "Not really.",
+      "example_target": "No gaire.",
+      "why": "'No gaire' (not much) is the soft no. 'Sí, però' mirrors 'yeah but'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "doncs",
+        "bé",
+        "per cert",
+        "de fet",
+        "en fi"
+      ],
+      "example_known": "By the way, where's the toilet?",
+      "example_target": "Per cert, on és el bany?",
+      "why": "These are fixed chunks. 'Doncs' means 'so', and 'en fi' means 'anyway'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "weak_pronouns",
+      "label": "Clitics ho/hi/en",
+      "weight": 4,
+      "cue": "(^|\\s)(ho|hi|en)\\s|n'",
+      "example": "N'hi ha dos.",
+      "why": "These are tiny pronouns with no English equivalent. They get dropped or misplaced."
+    },
+    {
+      "id": "vaig_past",
+      "label": "vaig + infinitive = past",
+      "weight": 5,
+      "cue": "(^|\\s)(vaig|vas|vam|vau|van)\\s",
+      "example": "Ahir vaig anar al mercat.",
+      "why": "It looks like 'I go to' (future), but it means 'I went'."
+    },
+    {
+      "id": "ser_estar",
+      "label": "Two verbs 'to be'",
+      "weight": 4,
+      "cue": "(^|\\s)(és|està|estic|sóc|soc|estàs|ets)(?=[\\s.,?!]|$)",
+      "example": "Sóc cansat? No, estic cansat.",
+      "why": "English has one 'be', so the learner can't tell which to choose."
+    },
+    {
+      "id": "fa_weather_ago",
+      "label": "fa = weather / ago",
+      "weight": 3,
+      "cue": "(^|\\s)fa\\s",
+      "example": "Fa fred. Fa dos anys.",
+      "why": "'Makes cold' and 'makes two years' are opaque to English ears."
+    },
+    {
+      "id": "double_negation",
+      "label": "no … res/ningú/mai",
+      "weight": 3,
+      "cue": "no\\s.*(res|ningú|mai|gens|cap)",
+      "example": "No vull res.",
+      "why": "English bans double negatives, but Catalan requires them."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Subject in verb ending",
+      "weight": 3,
+      "cue": "^(parlo|vull|puc|tinc|estic|crec|necessito)",
+      "example": "Parlo una mica.",
+      "why": "There is no subject word, so the person must be heard in the ending."
+    },
+    {
+      "id": "contractions",
+      "label": "al/del/pel/l'",
+      "weight": 2,
+      "cue": "(^|\\s)(al|del|pel|als|dels|pels)\\s|l'",
+      "example": "Vaig al mercat del barri.",
+      "why": "Merged article and preposition hide the word boundaries."
+    },
+    {
+      "id": "vost__third_person",
+      "label": "Formal vostè",
+      "weight": 2,
+      "cue": "vostè",
+      "example": "Vostè parla anglès?",
+      "why": "Formal 'you' takes a 'he/she' verb form."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 2,
+      "cue": "(constipat|embarassada|actualment|realitzar|carpeta)",
+      "example": "Estic constipat.",
+      "why": "'Constipat' means 'has a cold', and 'actualment' means 'currently'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "vowel_reduction",
+      "label": "Unstressed a/e → schwa, o → u",
+      "weight": 3,
+      "cue": "[aeo]",
+      "example": "Barcelona",
+      "why": "Spelling suggests full vowels, but Central Catalan reduces them."
+    },
+    {
+      "id": "open_closed_vowels",
+      "label": "Open vs closed e/o",
+      "weight": 2,
+      "cue": "[èéòó]",
+      "example": "què, és, porta",
+      "why": "English lacks the è/é contrast."
+    },
+    {
+      "id": "palatal_ll",
+      "label": "ll /ʎ/ and l·l",
+      "weight": 4,
+      "cue": "ll|l·l",
+      "example": "llet, col·legi",
+      "why": "English has no /ʎ/. The 'll' gets said as /l/ or /j/."
+    },
+    {
+      "id": "palatal_ny",
+      "label": "ny /ɲ/",
+      "weight": 2,
+      "cue": "ny",
+      "example": "Catalunya",
+      "why": "Word-finally, as in 'any', it is hard."
+    },
+    {
+      "id": "r_tap_trill",
+      "label": "Tap, trill, silent final r",
+      "weight": 4,
+      "cue": "rr|^r|r\\b",
+      "example": "carrer, parlar",
+      "why": "English has no trill, and the final -r in infinitives is often silent."
+    },
+    {
+      "id": "x_sh",
+      "label": "x / tx / ig = sh, ch",
+      "weight": 3,
+      "cue": "x|tx|ig\\b",
+      "example": "xocolata, mig",
+      "why": "English readers say 'x' as /ks/."
+    },
+    {
+      "id": "j_g_zh",
+      "label": "j / g(e,i) = /ʒ/",
+      "weight": 2,
+      "cue": "j|g[ei]",
+      "example": "Jo menjo.",
+      "why": "English speakers say /dʒ/ instead."
+    },
+    {
+      "id": "silent_final_t",
+      "label": "Silent t in -nt/-lt",
+      "weight": 2,
+      "cue": "(nt|lt)\\b",
+      "example": "molt bé",
+      "why": "The written t is dropped in speech."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p/t/k",
+      "weight": 1,
+      "cue": "[ptk]",
+      "example": "tinc",
+      "why": "The English puff of air sounds foreign."
+    },
+    {
+      "id": "stress_accents",
+      "label": "Stress marked by accent",
+      "weight": 2,
+      "cue": "[àèéíòóú]",
+      "example": "també, català",
+      "why": "Accent marks shift the stress to the last syllable, and English speakers misplace it."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)no\\s",
+      "note": "'No' goes before the verb, with no do-support. The double negatives with res/mai/ningú need drilling."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?$",
+      "note": "Rising intonation on a statement only, with no inversion or auxiliary."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "(^|\\s)(és|està|sóc|soc|estic|són|estan)(?=[\\s.,?!]|$)",
+      "note": "The ser/estar split has no English parallel."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(^|\\s)(vaig|vas|va|vam|vau|van|he|has|ha|hem|heu|han)\\s",
+      "note": "The 'vaig' + infinitive past looks like 'going to'. It is easy once mapped."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(^|\\s)hi ha(via)?(?=[\\s.,?!]|$)",
+      "note": "'Hi ha' is invariant for singular and plural. Learn it as a chunk."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(^|\\s)on (és|està|són)|(és|està|són|estan) a\\s",
+      "note": "'On és' is fine, but 'és' and 'està' for location vary and confuse."
+    }
+  },
+  "version": "4b6c619f6406",
+  "generated": {
+    "stage_key": "3abb0bdc41aa10ac6f4a8162b0ab920fdae0584e39bae0de170639a55262d799",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

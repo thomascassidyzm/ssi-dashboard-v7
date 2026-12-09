@@ -1,0 +1,425 @@
+{
+  "known_lang": "jpn",
+  "known_name": "Japanese",
+  "habits": [
+    {
+      "id": "sumimasen_opener",
+      "level": 0,
+      "l1_forms": [
+        "すみません",
+        "あのう",
+        "すみません、ちょっと"
+      ],
+      "job": "gets attention and apologises for interrupting before any request",
+      "frequency": 5,
+      "transfer_risk": "overuses 'sorry' or 'excuse me' before every utterance, so they sound apologetic or the listener expects bad news"
+    },
+    {
+      "id": "wakaranai",
+      "level": 0,
+      "l1_forms": [
+        "わかりません",
+        "ちょっとわからないです",
+        "え？"
+      ],
+      "job": "signals not understanding",
+      "frequency": 5,
+      "transfer_risk": "often replaced by silence or a smile, so the speaker assumes they were understood; or a flat 'I don't know' when 'I don't understand' is meant"
+    },
+    {
+      "id": "mou_ichido",
+      "level": 0,
+      "l1_forms": [
+        "もう一度お願いします",
+        "もう一回いいですか",
+        "すみません、もう一度"
+      ],
+      "job": "asks for a repeat",
+      "frequency": 5,
+      "transfer_risk": "too reluctant to ask more than once, out of politeness, so meaning is lost"
+    },
+    {
+      "id": "yukkuri",
+      "level": 0,
+      "l1_forms": [
+        "ゆっくりお願いします",
+        "もう少しゆっくり話してもらえますか"
+      ],
+      "job": "asks the speaker to slow down",
+      "frequency": 4,
+      "transfer_risk": "rarely said for fear of being rude, so fast speech is passively endured"
+    },
+    {
+      "id": "benkyouchuu",
+      "level": 0,
+      "l1_forms": [
+        "勉強中です",
+        "まだ下手です",
+        "少ししか話せません"
+      ],
+      "job": "declares learner status with humility",
+      "frequency": 4,
+      "transfer_risk": "heavy self-deprecation ('my English is very bad') can sound odd or invite unwanted reassurance"
+    },
+    {
+      "id": "nan_te_iu",
+      "level": 0,
+      "l1_forms": [
+        "〜は何て言いますか",
+        "〜は英語で何ですか",
+        "何でしたっけ"
+      ],
+      "job": "asks for a word or recalls a forgotten one",
+      "frequency": 4,
+      "transfer_risk": "mixes katakana loanwords in as if they were the target word (e.g. 'consent' for a socket)"
+    },
+    {
+      "id": "kakunin",
+      "level": 0,
+      "l1_forms": [
+        "〜ってことですか",
+        "〜ですよね？",
+        "つまり〜？"
+      ],
+      "job": "checks one's own understanding by restating",
+      "frequency": 4,
+      "transfer_risk": "rising-tone restatements without a question frame can sound like assertions"
+    },
+    {
+      "id": "fillers",
+      "level": 0,
+      "l1_forms": [
+        "えーと",
+        "あのー",
+        "そのー",
+        "まあ"
+      ],
+      "job": "holds the floor while thinking",
+      "frequency": 5,
+      "transfer_risk": "Japanese fillers leak into the target and are not recognised as hesitation; long silences may be read as being finished"
+    },
+    {
+      "id": "hai_listening",
+      "level": 0,
+      "l1_forms": [
+        "はい",
+        "ええ",
+        "うん"
+      ],
+      "job": "signals 'I am listening', not 'I agree' or 'I understand'",
+      "frequency": 5,
+      "transfer_risk": "a 'yes' that only means 'I hear you' is taken as understanding or consent"
+    },
+    {
+      "id": "chotto_trail",
+      "level": 0,
+      "l1_forms": [
+        "ちょっと…",
+        "それはちょっと…"
+      ],
+      "job": "signals difficulty or refusal by trailing off",
+      "frequency": 4,
+      "transfer_risk": "the unfinished 'a little…' is not understood as 'no', and the listener keeps waiting"
+    },
+    {
+      "id": "noun_kudasai",
+      "level": 1,
+      "l1_forms": [
+        "〜をください",
+        "〜お願いします",
+        "〜で"
+      ],
+      "job": "Ask for a thing by naming the noun plus a fixed request tag",
+      "frequency": 5,
+      "transfer_risk": "Produces bare 'Coffee, please' for everything and never builds a verb frame ('I'd like / Can I have'), so cannot extend to actions"
+    },
+    {
+      "id": "tai_desu_wanting",
+      "level": 1,
+      "l1_forms": [
+        "〜たいです",
+        "〜たいんですが",
+        "〜がほしい"
+      ],
+      "job": "Express wanting to do or have something",
+      "frequency": 5,
+      "transfer_risk": "Maps directly to blunt 'I want…' which sounds demanding; misses the softened 'I'd like'; confuses want-to-do vs want-a-thing forms"
+    },
+    {
+      "id": "n_desu_ga_trailing",
+      "level": 1,
+      "l1_forms": [
+        "〜んですが…",
+        "〜けど…",
+        "〜んですけど"
+      ],
+      "job": "State the situation and leave the request unspoken for the listener to infer",
+      "frequency": 5,
+      "transfer_risk": "Says 'I lost my ticket, but…' and stops, expecting help; target listeners wait for an explicit question"
+    },
+    {
+      "id": "doko_desu_ka",
+      "level": 1,
+      "l1_forms": [
+        "〜はどこですか",
+        "〜どこ？",
+        "〜ありますか"
+      ],
+      "job": "Ask where something is, topic first, question word at the end",
+      "frequency": 5,
+      "transfer_risk": "Puts the thing first and the question word last ('Toilet where is?'); uses 'is there' when a location question is meant"
+    },
+    {
+      "id": "ikura_cost",
+      "level": 1,
+      "l1_forms": [
+        "いくらですか",
+        "これ、いくら？",
+        "全部で"
+      ],
+      "job": "Ask price with demonstrative plus a single question word",
+      "frequency": 4,
+      "transfer_risk": "Drops the verb and subject ('This how much?'); no plural/singular agreement in 'How much is/are these'"
+    },
+    {
+      "id": "te_mo_ii_permission",
+      "level": 1,
+      "l1_forms": [
+        "〜てもいいですか",
+        "〜ていいですか",
+        "いいですか"
+      ],
+      "job": "Ask permission to do something",
+      "frequency": 5,
+      "transfer_risk": "Translates as 'Is it good if I…' instead of 'Can/May I…'; answers yes/no questions to the literal negative incorrectly"
+    },
+    {
+      "id": "dropped_subject",
+      "level": 1,
+      "l1_forms": [
+        "(私は) 省略",
+        "行きたい",
+        "わかりません"
+      ],
+      "job": "Omit I/you/it whenever clear from context",
+      "frequency": 5,
+      "transfer_risk": "Produces subjectless sentences ('Want to go', 'Don't understand') in languages that require a subject or verb agreement"
+    },
+    {
+      "id": "kore_sore_are_pointing",
+      "level": 1,
+      "l1_forms": [
+        "これ",
+        "それ",
+        "あれ",
+        "この〜",
+        "あの〜"
+      ],
+      "job": "Refer to needed items by pointing with a three-way demonstrative",
+      "frequency": 5,
+      "transfer_risk": "Three-way distance system collapses badly into two-way this/that; 'sore' near-listener has no direct match"
+    },
+    {
+      "id": "nan_desu_ka_situation",
+      "level": 1,
+      "l1_forms": [
+        "何ですか",
+        "どうしたんですか",
+        "何かあったんですか"
+      ],
+      "job": "Ask what something is or what is going on",
+      "frequency": 4,
+      "transfer_risk": "Uses 'What is it?' for 'What's happening?'; no tense distinction between 'what happened' and 'what's going on'"
+    },
+    {
+      "id": "aizuchi_hai",
+      "level": 1,
+      "l1_forms": [
+        "はい",
+        "ええ",
+        "そうですか",
+        "なるほど"
+      ],
+      "job": "Signal listening and receipt of information during the exchange",
+      "frequency": 5,
+      "transfer_risk": "'Yes' heard as agreement or consent when it only meant 'I'm listening'; constant backchannel feels like interruption"
+    },
+    {
+      "id": "chotto_refusal",
+      "level": 1,
+      "l1_forms": [
+        "ちょっと…",
+        "大丈夫です",
+        "結構です"
+      ],
+      "job": "Decline an offer indirectly",
+      "frequency": 4,
+      "transfer_risk": "'It's fine/OK' is taken as acceptance; trailing 'a little…' isn't understood as no, so offers keep coming"
+    },
+    {
+      "id": "aizuchi_backchannel",
+      "level": 2,
+      "l1_forms": [
+        "うん",
+        "うんうん",
+        "はい",
+        "ええ",
+        "へえ",
+        "ふーん",
+        "なるほど"
+      ],
+      "job": "Signal continuous listening and engagement while another person speaks",
+      "frequency": 5,
+      "transfer_risk": "Frequent 'yes/uh-huh' mid-sentence sounds like interrupting or agreeing to everything; listeners hear 'yes' as assent, not attention"
+    },
+    {
+      "id": "sentence_final_ne_tag",
+      "level": 2,
+      "l1_forms": [
+        "〜ね",
+        "〜よね",
+        "〜ですね",
+        "〜だよね"
+      ],
+      "job": "Tag a remark to seek shared feeling and invite the listener to agree",
+      "frequency": 5,
+      "transfer_risk": "Learner either drops tags entirely (sounding blunt) or overuses one tag like 'right?' after every sentence"
+    },
+    {
+      "id": "sou_agreement",
+      "level": 2,
+      "l1_forms": [
+        "そうですね",
+        "そうだね",
+        "そうそう",
+        "そうなんだ",
+        "そうなんですか"
+      ],
+      "job": "Agree, confirm, or acknowledge new information with one all-purpose word",
+      "frequency": 5,
+      "transfer_risk": "Maps everything to 'that's right/so so', missing distinctions between agreeing, being surprised, and just acknowledging"
+    },
+    {
+      "id": "surprise_reaction",
+      "level": 2,
+      "l1_forms": [
+        "えっ",
+        "ええー",
+        "本当？",
+        "マジで？",
+        "うそ！"
+      ],
+      "job": "React with surprise or disbelief to keep the speaker going",
+      "frequency": 4,
+      "transfer_risk": "Literal 'lie!' or a drawn-out 'eeh' sounds accusatory or odd; needs 'Really?', 'No way!'"
+    },
+    {
+      "id": "empathic_evaluation",
+      "level": 2,
+      "l1_forms": [
+        "すごい",
+        "いいね",
+        "大変だね",
+        "かわいい",
+        "やばい"
+      ],
+      "job": "Give a short evaluative reaction showing empathy with the speaker's story",
+      "frequency": 5,
+      "transfer_risk": "One catch-all word ('sugoi' → 'great') used everywhere; misses register and specificity like 'That sounds tough'"
+    },
+    {
+      "id": "adding_with_kedo_shi",
+      "level": 2,
+      "l1_forms": [
+        "〜けど",
+        "〜し",
+        "あと",
+        "それに",
+        "でも"
+      ],
+      "job": "Add a thought or soft counterpoint, often leaving the sentence trailing",
+      "frequency": 4,
+      "transfer_risk": "Trailing 'but…' left unfinished sounds incomplete or evasive; hedged disagreement may go unnoticed"
+    },
+    {
+      "id": "hedging_softeners",
+      "level": 2,
+      "l1_forms": [
+        "ちょっと",
+        "〜かな",
+        "〜かも",
+        "なんか",
+        "〜と思う"
+      ],
+      "job": "Soften opinions so contributions don't sound assertive",
+      "frequency": 5,
+      "transfer_risk": "Stacked hedges ('maybe a little I think…') make the speaker sound unsure or keep them from being taken seriously"
+    },
+    {
+      "id": "echo_repetition",
+      "level": 2,
+      "l1_forms": [
+        "〇〇ですか",
+        "〇〇？",
+        "〇〇なんだ"
+      ],
+      "job": "Repeat a key word of the other person to show interest and prompt more",
+      "frequency": 4,
+      "transfer_risk": "Bare word-echo with rising tone can sound like confusion or mockery rather than interest"
+    },
+    {
+      "id": "inviting_reply",
+      "level": 2,
+      "l1_forms": [
+        "〇〇さんは？",
+        "どう？",
+        "どう思う？",
+        "〜じゃない？"
+      ],
+      "job": "Pass the turn and invite someone else to contribute",
+      "frequency": 3,
+      "transfer_risk": "Ellipted 'And Tanaka-san?' plus title use feels abrupt or overly formal; negative-question 'isn't it?' invites the wrong yes/no answer"
+    },
+    {
+      "id": "onaji_shared_experience",
+      "level": 2,
+      "l1_forms": [
+        "私も",
+        "わかる",
+        "あるある",
+        "同じ"
+      ],
+      "job": "Join in by aligning one's own experience with the speaker's",
+      "frequency": 4,
+      "transfer_risk": "Yes/no-agreement logic flips with negatives: 'Me too' vs 'Me neither' confusion"
+    },
+    {
+      "id": "filler_hesitation",
+      "level": 2,
+      "l1_forms": [
+        "えーと",
+        "あのー",
+        "まあ",
+        "なんか"
+      ],
+      "job": "Hold the floor or soften entry into the conversation",
+      "frequency": 4,
+      "transfer_risk": "Japanese fillers carried over ('ano', 'eto') sound foreign; long pauses lose the turn in faster-paced conversation"
+    }
+  ],
+  "first_thoughts": [],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [],
+    "negationWords": [],
+    "npiTokens": [],
+    "glossRules": {}
+  },
+  "version": "6e4c08b7250c",
+  "generated": {
+    "stage_key": "7e5a913efaf8ef8409511d955754698828bb8a5e59bdbb30f15f18c9eec1e21a+b0771a0b22f3dc488358579c0b82c6209555f92b491d891a5dca01d46edd2260+725335f1955c94ca59dd4ceef88592c4eed86dc150e6b7be3dfdd2facc252879",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

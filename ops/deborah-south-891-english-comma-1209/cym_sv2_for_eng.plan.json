@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "kind": "lego",
+   "id": "S1402L01",
+   "n": 891,
+   "known": "yes it would be nice",
+   "target": "ydyn, byddai’n braf",
+   "newKnown": "yes, it would be nice",
+   "newTarget": null,
+   "audio": {
+    "known": null,
+    "target1": "ddb220f5-47d3-48f8-80ef-1c19dd0c797f",
+    "target2": "34d0e08f-3e1e-4910-a7c7-5aa6abf9a381"
+   },
+   "presentation": null
+  }
+ ],
+ "skipped": [],
+ "holds": [],
+ "unknownClips": [],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S1402L01",
+   "set": {
+    "known_text": "yes, it would be nice",
+    "known_audio_id": null,
+    "target1_audio_id": "ddb220f5-47d3-48f8-80ef-1c19dd0c797f",
+    "target2_audio_id": "34d0e08f-3e1e-4910-a7c7-5aa6abf9a381"
+   },
+   "expect": {
+    "known_text": "yes it would be nice",
+    "known_audio_id": null,
+    "target1_audio_id": "ddb220f5-47d3-48f8-80ef-1c19dd0c797f",
+    "target2_audio_id": "34d0e08f-3e1e-4910-a7c7-5aa6abf9a381"
+   }
+  }
+ ]
+}

@@ -23,7 +23,7 @@ const { podSentencesOf, wordsOnly } = require('./pod-sentence-split.cjs')
 const { triggerApprovalFor, approverOf } = require('./human-take-guard.cjs')
 const resolveVoiceLib = require('./resolve-voice.cjs')
 const { isPodOnlyClip } = require('./pod-audio.cjs')
-const { slotVoiceException } = require('./slot-voice-exceptions.cjs')
+const { slotVoiceException, namedVoiceGrant } = require('./slot-voice-exceptions.cjs')
 const spokenWords = require('./clip-spoken-words.cjs')
 
 /**
@@ -143,7 +143,7 @@ async function linkOne(db, courseCode, link, { dryRun, checkVoice = defaultCheck
   const slotException = slot.kind === 'lego' ? slotVoiceException({ courseCode, legoId: slot.label, role: link.role, voiceId: clip.voice_id }) : null
   if (slot.kind !== 'pod_sentence' && !slotException) {
     const v = await checkVoice(db, courseCode, link.role, clip)
-    if (!v.ok) {
+    if (!v.ok && !(v.reason === 'disagrees' && await namedVoiceGrant({ courseCode, role: link.role, voiceId: clip.voice_id, linking: true }))) {
       return { ...base, ok: false, code: 'VOICE_MISMATCH', voiceId: clip.voice_id,
         expectedVoice: (v.resolution && v.resolution.voiceId) || null,
         error: `${base.slot} ${link.role}: expected voice ${(v.resolution && v.resolution.voiceId) || '(none resolvable)'}, clip ${link.audioId} is voice ${clip.voice_id} — ${v.message}` }

@@ -1,0 +1,552 @@
+{
+  "course_code": "ukr_for_eng",
+  "target_lang": "ukr",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Не знаю.",
+        "Я не впевнений.",
+        "Я не впевнена.",
+        "Поняття не маю."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Не знаю.",
+      "why": "«Не знаю» is one short, fixed chunk that needs no pronoun and covers 'dunno' and 'no idea'."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Перепрошую?",
+        "Що?",
+        "Я не розумію.",
+        "Я не зрозумів.",
+        "Я не зрозуміла."
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Перепрошую, я не розумію.",
+      "why": "«Перепрошую?» does the job of 'sorry? / pardon?', and «я не розумію» is one stable phrase for the breakdown."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Повторіть, будь ласка.",
+        "Ще раз, будь ласка.",
+        "Ще раз?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Повторіть, будь ласка.",
+      "why": "Ukrainian uses a polite imperative plus «будь ласка» where English uses a could-you question."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Повільніше, будь ласка.",
+        "Говоріть повільніше, будь ласка."
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Повільніше, будь ласка.",
+      "why": "This maps one to one onto English 'slower, please', and the single word «повільніше» does the work."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Я вчу українську.",
+        "Я ще вчуся.",
+        "Я трохи говорю українською.",
+        "Трохи."
+      ],
+      "example_known": "I'm learning Ukrainian.",
+      "example_target": "Я вчу українську.",
+      "why": "These are fixed chunks that frame errors and ask for patience, with no grammar to build."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Як сказати…?",
+        "Як це називається?",
+        "Як буде українською…?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Як сказати 'fork'?",
+      "why": "«Як сказати…?» is a slot frame, so the learner can drop in the English word and hand the turn over."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Розумієте?",
+        "Розумієш?",
+        "Так?",
+        "Правильно?"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "Розумієте?",
+      "why": "A single verb with rising intonation checks whether the message landed."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ну",
+        "е-е",
+        "тобто",
+        "так от",
+        "типу"
+      ],
+      "example_known": "Well, I mean…",
+      "example_target": "Ну, тобто…",
+      "why": "«ну» and «тобто» hold the turn as naturally as 'well' and 'I mean' do."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Що це означає?",
+        "Що таке…?",
+        "Що це?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Що це означає?",
+      "why": "This is one fixed question, and «Що таке X?» needs no case change on X."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Можна…?",
+        "Я хотів би…",
+        "Я хотіла б…",
+        "Дайте, будь ласка…"
+      ],
+      "example_known": "Can I have a coffee?",
+      "example_target": "Можна каву?",
+      "why": "«Можна + noun?» is the least-effort polite request and avoids conjugation; only the object ending shifts (кава→каву)."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Де…?",
+        "Тут є…?",
+        "Де тут…?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Де вокзал?",
+      "why": "There is no 'is' in Ukrainian, so «Де + noun?» is all the learner needs."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Скільки це коштує?",
+        "Скільки коштує?",
+        "Скільки?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Скільки це коштує?",
+      "why": "This is one fixed question, and «Скільки?» alone works at a market."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Можна…?",
+        "Можна?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Можна тут сісти?",
+      "why": "«Можна + infinitive?» covers can I / may I / is it OK with no subject or conjugation."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Що відбувається?",
+        "Що сталося?",
+        "Як справи?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Що відбувається?",
+      "why": "These are fixed chunks: «Що сталося?» is for 'what happened?' and «Як справи?» is for casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "будь ласка",
+        "дякую",
+        "дуже дякую",
+        "нема за що"
+      ],
+      "example_known": "Thanks a lot!",
+      "example_target": "Дуже дякую!",
+      "why": "«будь ласка» also answers 'you're welcome', and «нема за що» covers 'no worries'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Мені треба…",
+        "Мені потрібно…",
+        "Я мушу…"
+      ],
+      "example_known": "I need to go.",
+      "example_target": "Мені треба йти.",
+      "why": "Ukrainian frames need as 'to-me it's-needed'; learnt as one chunk with an infinitive, it never changes."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Коли…?",
+        "О котрій…?",
+        "Котра година?",
+        "Скільки часу…?"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "О котрій початок?",
+      "why": "«О котрій + noun?» avoids verb conjugation, and «Коли?» alone often suffices."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "так",
+        "точно",
+        "звичайно",
+        "згоден",
+        "згодна"
+      ],
+      "example_known": "Exactly!",
+      "example_target": "Точно!",
+      "why": "These are single words with no agreement needed, except the gendered «згоден/згодна»."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "ага",
+        "угу",
+        "так",
+        "зрозуміло",
+        "справді?"
+      ],
+      "example_known": "I see.",
+      "example_target": "Зрозуміло.",
+      "why": "«ага» and «угу» are almost identical to 'uh-huh', and «зрозуміло» is the natural 'I see'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "ого",
+        "ой",
+        "клас",
+        "круто",
+        "як добре",
+        "справді?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "Ого, класно!",
+      "why": "These are short invariant exclamations that need no grammar."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, так?",
+        "…, правда?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Холодно, правда?",
+      "why": "Ukrainian has one invariant tag, so there is no auxiliary or pronoun matching as in English."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Я думаю, що…",
+        "Мені здається…",
+        "На мою думку…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Я думаю, що це добре.",
+      "why": "«Я думаю, що» maps directly onto 'I think that', and «мені здається» softens it like 'I guess'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Я теж.",
+        "Я також.",
+        "Я теж ні."
+      ],
+      "example_known": "Me too.",
+      "example_target": "Я теж.",
+      "why": "There is no so-do-I inversion; for negatives, just add «ні»."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "трохи",
+        "може",
+        "ніби",
+        "якось",
+        "просто"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Це трохи дорого.",
+      "why": "These are invariant adverbs dropped before the word they hedge."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "А ви?",
+        "А ти?",
+        "Як ви думаєте?"
+      ],
+      "example_known": "And you?",
+      "example_target": "А ви?",
+      "why": "«А + pronoun?» is the whole move, and «ви» stays polite."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Не зовсім.",
+        "Ну, не знаю…",
+        "Може, але…",
+        "Так, але…"
+      ],
+      "example_known": "Not really.",
+      "example_target": "Не зовсім.",
+      "why": "These fixed hedges mirror the English ones almost word for word."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "до речі",
+        "загалом",
+        "насправді",
+        "ну",
+        "отже",
+        "а"
+      ],
+      "example_known": "By the way, …",
+      "example_target": "До речі, …",
+      "why": "These are invariant chunks, and «а» opens a contrast or a new topic cheaply."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "case_endings",
+      "label": "Noun case endings",
+      "weight": 5,
+      "cue": "(ою|ові|ами|ями|ах|ях)([ .,!?]|$)",
+      "example": "Я їду автобусом.",
+      "why": "English marks roles with word order and prepositions, so a change in a word's ending is easy to miss or misread."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "Dative experiencer (мені подобається)",
+      "weight": 4,
+      "cue": "(мені|тобі|йому|їй|нам|вам|їм) (подобається|треба|потрібно|холодно|жарко|здається|сумно)",
+      "example": "Мені подобається кава.",
+      "why": "The English 'I like' becomes 'to-me pleases', which reverses subject and object."
+    },
+    {
+      "id": "possession_u_mene",
+      "label": "У мене є for 'have'",
+      "weight": 4,
+      "cue": "(у|в) (мене|тебе|нього|неї|нас|вас|них)",
+      "example": "У мене є брат.",
+      "why": "Possession is expressed as 'at me is', so English speakers reach for «маю» and misparse the phrase."
+    },
+    {
+      "id": "name_construction",
+      "label": "Мене звати",
+      "weight": 3,
+      "cue": "(мене|тебе|його|її|вас) звати",
+      "example": "Мене звати Анна.",
+      "why": "The phrase literally means 'me they-call', and English speakers try 'my name is'."
+    },
+    {
+      "id": "double_negation",
+      "label": "Negative concord",
+      "weight": 3,
+      "cue": "ні(чого|хто|коли|де|який|яка) .*не ",
+      "example": "Я нічого не знаю.",
+      "why": "English bans double negatives, but Ukrainian requires them."
+    },
+    {
+      "id": "verbal_aspect",
+      "label": "Perfective vs imperfective pairs",
+      "weight": 4,
+      "cue": "(зробити|робити|написати|писати|прочитати|читати|купити|купувати)",
+      "example": "Я читав, але не прочитав.",
+      "why": "English has no lexical aspect pairs, so two verbs that look different both seem to mean 'read'."
+    },
+    {
+      "id": "past_gender",
+      "label": "Gendered past tense",
+      "weight": 3,
+      "cue": "(був|була|було|були)",
+      "example": "Я була вдома.",
+      "why": "Past forms agree with the speaker's gender, which English never marks."
+    },
+    {
+      "id": "ty_vy",
+      "label": "Ти vs ви",
+      "weight": 2,
+      "cue": "(^|\\s)(ви|вас|вам|ваш)(\\s|$|[.,!?])",
+      "example": "Як вас звати?",
+      "why": "The single English 'you' splits by both formality and number."
+    },
+    {
+      "id": "reflexive_sya",
+      "label": "Reflexive -ся verbs",
+      "weight": 2,
+      "cue": "(ся|сь)([ .,!?]|$)",
+      "example": "Я вчуся.",
+      "why": "The -ся ending changes a verb's meaning (вчу 'teach/learn something' vs вчуся 'study'), and nothing in English marks that."
+    },
+    {
+      "id": "motion_verbs",
+      "label": "Going on foot vs by vehicle",
+      "weight": 3,
+      "cue": "(йти|іти|ходити|їхати|їздити|піду|поїду)",
+      "example": "Я їду в Київ.",
+      "why": "English 'go' splits into foot vs vehicle and one-way vs habitual."
+    },
+    {
+      "id": "genitive_after_negation_numbers",
+      "label": "Genitive after немає and numbers",
+      "weight": 3,
+      "cue": "(немає|нема|п'ять|шість|багато|мало) ",
+      "example": "Немає часу.",
+      "why": "The noun changes form after these words (час→часу), which looks like a different word."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "soft_consonants",
+      "label": "Palatalised consonants",
+      "weight": 4,
+      "cue": "[дтзсцлн](ь|я|ю|є|і)",
+      "example": "день",
+      "why": "English has no hard/soft consonant contrast, so «день» comes out like English 'den'."
+    },
+    {
+      "id": "y_vs_i",
+      "label": "и vs і",
+      "weight": 4,
+      "cue": "и",
+      "example": "кит — кіт",
+      "why": "«и» is a lax central vowel, and English speakers merge it with «і» or with an English 'ee'."
+    },
+    {
+      "id": "voiced_h",
+      "label": "Voiced г [ɦ]",
+      "weight": 3,
+      "cue": "г",
+      "example": "голова",
+      "why": "English 'h' is voiceless, and readers say a hard 'g' instead."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Trilled р",
+      "weight": 3,
+      "cue": "р",
+      "example": "рука",
+      "why": "The English approximant 'r' sounds foreign and gets lost in clusters."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Initial consonant clusters",
+      "weight": 4,
+      "cue": "(^|\\s)[бвгґджзклмнпрстфхцчшщ]{3,}",
+      "example": "здрастуйте",
+      "why": "Onsets like здр-, вст- and мст- don't exist in English, so speakers insert vowels."
+    },
+    {
+      "id": "v_as_w",
+      "label": "в as [w]/[u̯] before consonants and finally",
+      "weight": 2,
+      "cue": "в([бвгґджзклмнпрстфхцчшщ]|$|\\s)",
+      "example": "вовк",
+      "why": "English speakers say a full 'v' where Ukrainian glides it to [w]."
+    },
+    {
+      "id": "shch",
+      "label": "щ = [ʃtʃ]",
+      "weight": 3,
+      "cue": "щ",
+      "example": "що",
+      "why": "The 'sh+ch' sequence is very hard at the start of a word for English speakers."
+    },
+    {
+      "id": "word_initial_affricates",
+      "label": "Initial ц / дз",
+      "weight": 3,
+      "cue": "(^|\\s)(ц|дз)",
+      "example": "цукор",
+      "why": "English allows 'ts' and 'dz' only at the end of a word."
+    },
+    {
+      "id": "velar_fricative",
+      "label": "х [x]",
+      "weight": 2,
+      "cue": "х",
+      "example": "хліб",
+      "why": "English has no [x], so speakers substitute 'h' or 'k'."
+    },
+    {
+      "id": "no_vowel_reduction",
+      "label": "Full unstressed vowels",
+      "weight": 3,
+      "cue": "о[^ ]*о",
+      "example": "молоко",
+      "why": "English reduces unstressed vowels to schwa, but Ukrainian keeps them full."
+    },
+    {
+      "id": "mobile_stress",
+      "label": "Unmarked, mobile stress",
+      "weight": 4,
+      "cue": "(рук|вод|зим|голов|ног)[аиуі]",
+      "example": "рука — руку",
+      "why": "Stress is unwritten and shifts between forms, so a wrong stress can block recognition."
+    },
+    {
+      "id": "iotated_vowels",
+      "label": "ї / є / я / ю glides",
+      "weight": 2,
+      "cue": "[їєяю]",
+      "example": "її",
+      "why": "The [j] onset is easy to drop, especially in «її» [jiji]."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)не\\s",
+      "note": "Negation is a simple preverbal «не» with no do-support, but negative concord and the genitive after negation add load."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "^чи\\s|\\?$",
+      "note": "A rising intonation on the statement is enough, and «чи» is optional, so there is no inversion and no auxiliary."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(^|\\s)це\\s|\\s—\\s",
+      "note": "There is no present-tense 'be' («Він лікар»), so learners insert «є» everywhere."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(в|ла|ло|ли)([ .,!?]|$)",
+      "note": "The past is one form per verb, but it agrees in gender and number (був/була), and aspect choice adds load."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "(^|\\s)(є|немає|нема)(\\s|$)",
+      "note": "«Тут є…» is easy, but «немає» takes the genitive (немає часу)."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "(^|\\s)(у|в|на)\\s[а-яіїєґ']+(і|у|ах|ях)([ .,!?]|$)",
+      "note": "The у/в/на choice plus locative endings (у місті, на роботі) is unpredictable for English speakers."
+    }
+  },
+  "version": "1d5d27fc9e93",
+  "generated": {
+    "stage_key": "ce9253a0fbc2100fe12bdbd5d8a2733de1f0b1811a4784e51affaeb39ea51e64",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

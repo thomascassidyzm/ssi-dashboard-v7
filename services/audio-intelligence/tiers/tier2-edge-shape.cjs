@@ -246,4 +246,31 @@ const DETECTOR = {
   calibration: 'docs/audio-truncation-detector-2026-08-06.md, docs/audio-intelligence/edge-detector-tuning-2026-08-06.md',
 }
 
-module.exports = { SAMPLE_RATE, THRESHOLDS, DETECTOR, envelopeDb, measure, verdict, check }
+// cs #214: a separate fingerprint from the historical cut-and-zero-pad shape:
+// sustained speech at the physical EOF. It observes, never trims or pads.
+// Calibrated 2026-12-05, #214: café + 100 deterministic unique Tom-006 controls.
+// Café delta -0.213 dB; highest control -25.066 dB; median -46.730 dB.
+// -3 dB is deliberately near speech level, far above every sampled control.
+// Evidence: ~/ssi-evidence/ssi-dashboard-v7/214-tail/calibration/{summary.json,measurements.jsonl}.
+// Controls are unlabelled, not ear-certified clean. One positive is no precision estimate.
+// Only Tom-006 is calibrated. Padded/faded amputations can evade this fingerprint.
+const END_ENERGY = Object.freeze({ version: '214-v1', tailMs: 50, deltaDb: -3, minTailDbfs: -35, speechFloorBelowPeakDb: 35 })
+function measureEndEnergy(samples, options = {}) {
+  const cfg = { ...END_ENERGY, ...options }
+  const tailN = Math.round(SAMPLE_RATE * cfg.tailMs / 1000)
+  if (!samples || samples.length < tailN * 2) return { flagged: null, error: 'less than 100ms of decoded audio' }
+  const power = (a, b) => { let sum = 0; for (let i = a; i < b; i++) sum += (samples[i] / 32768) ** 2; return sum / (b - a) }
+  const db = p => 10 * Math.log10(Math.max(p, 1e-12))
+  const frames = []
+  for (let i = 0; i < samples.length; i += 160) frames.push({ n: Math.min(160, samples.length - i), p: power(i, Math.min(i + 160, samples.length)) })
+  const peak = frames.reduce((m, f) => Math.max(m, f.p), 0)
+  if (db(peak) < -60) return { flagged: null, error: 'no measurable speech', durationMs: samples.length / 16 }
+  const active = frames.filter(f => db(f.p) >= Math.max(-60, db(peak) - cfg.speechFloorBelowPeakDb))
+  const speechRmsDbfs = db(active.reduce((s, f) => s + f.n * f.p, 0) / active.reduce((s, f) => s + f.n, 0))
+  const overallRmsDbfs = db(power(0, samples.length))
+  const tailRmsDbfs = db(power(samples.length - tailN, samples.length))
+  const deltaDb = tailRmsDbfs - speechRmsDbfs
+  return { flagged: deltaDb >= cfg.deltaDb && tailRmsDbfs >= cfg.minTailDbfs, durationMs: samples.length / 16,
+    overallRmsDbfs, speechRmsDbfs, tailRmsDbfs, deltaDb, tailMinusOverallDb: tailRmsDbfs - overallRmsDbfs, thresholds: cfg }
+}
+module.exports = { SAMPLE_RATE, THRESHOLDS, DETECTOR, envelopeDb, measure, verdict, check, END_ENERGY, measureEndEnergy }

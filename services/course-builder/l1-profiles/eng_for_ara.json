@@ -1,0 +1,600 @@
+{
+  "course_code": "eng_for_ara",
+  "target_lang": "eng",
+  "known_lang": "ara",
+  "known_profile_version": "0fcc8acc8588",
+  "pragmatic_map": [
+    {
+      "id": "saying_dont_know",
+      "target_forms": [
+        "I don't know.",
+        "I'm not sure."
+      ],
+      "example_known": "والله ما بعرف",
+      "example_target": "I don't know, sorry.",
+      "why": "English softens with 'sorry' or 'I'm not sure' instead of an oath or 'God knows'; one fixed chunk is enough."
+    },
+    {
+      "id": "saying_didnt_understand",
+      "target_forms": [
+        "I don't understand.",
+        "Sorry, I didn't get that."
+      ],
+      "example_known": "ما فهمت عليك",
+      "example_target": "Sorry, I don't understand.",
+      "why": "English uses 'don't understand' for the present moment; one learnt chunk avoids building do-negation from scratch."
+    },
+    {
+      "id": "asking_repeat",
+      "target_forms": [
+        "Sorry?",
+        "Pardon?",
+        "Can you say that again?",
+        "Again, please."
+      ],
+      "example_known": "عفوًا؟ ممكن تعيد؟",
+      "example_target": "Sorry? Can you say that again?",
+      "why": "A rising 'Sorry?' does the same job as نعم؟; 'what?' alone sounds rude in English."
+    },
+    {
+      "id": "asking_slow_down",
+      "target_forms": [
+        "Slowly, please.",
+        "Can you speak more slowly?"
+      ],
+      "example_known": "شوي شوي لو سمحت",
+      "example_target": "Slowly, please.",
+      "why": "'Slowly, please' maps directly onto شوي شوي with no grammar to build."
+    },
+    {
+      "id": "stating_learner",
+      "target_forms": [
+        "I'm learning English.",
+        "My English isn't very good.",
+        "Just a little."
+      ],
+      "example_known": "لسّا بتعلّم، لغتي ضعيفة",
+      "example_target": "I'm still learning. My English isn't very good.",
+      "why": "English needs the 'am/is' Arabic leaves out; giving it as a fixed chunk avoids the zero-copula trap."
+    },
+    {
+      "id": "checking_understood",
+      "target_forms": [
+        "Do you understand?",
+        "OK?",
+        "Does that make sense?"
+      ],
+      "example_known": "فاهم عليّ؟ واضح؟",
+      "example_target": "OK? Does that make sense?",
+      "why": "A rising 'OK?' works like واضح؟ with intonation alone; 'Do you understand?' can sound blunt."
+    },
+    {
+      "id": "word_search_filler",
+      "target_forms": [
+        "um",
+        "er",
+        "you know",
+        "the... the thing",
+        "how do you say..."
+      ],
+      "example_known": "يعني… شو اسمه… هاد اللي",
+      "example_target": "Um... the... the thing...",
+      "why": "'Um' and 'the thing' hold the turn the way يعني and شو اسمه do; using يعني in English confuses listeners."
+    },
+    {
+      "id": "asking_meaning",
+      "target_forms": [
+        "What does ... mean?",
+        "What's ...?"
+      ],
+      "example_known": "شو يعني 'cheap'؟",
+      "example_target": "What does 'cheap' mean?",
+      "why": "English needs do-support here; learn 'What does X mean?' as one frame with a slot."
+    },
+    {
+      "id": "asking_how_to_say",
+      "target_forms": [
+        "How do you say ... in English?",
+        "What's this in English?"
+      ],
+      "example_known": "كيف بنقول 'خبز' بالإنجليزي؟",
+      "example_target": "How do you say 'خبز' in English?",
+      "why": "One fixed frame with 'do you' replaces كيف بنقول; the learner only swaps in the word."
+    },
+    {
+      "id": "apology_opener",
+      "target_forms": [
+        "Excuse me",
+        "Sorry",
+        "Sorry, ..."
+      ],
+      "example_known": "لو سمحت، معلش",
+      "example_target": "Excuse me... sorry.",
+      "why": "'Excuse me' opens and 'Sorry' repairs; these two cover the job of عفوًا, معلش and سامحني."
+    },
+    {
+      "id": "want_with_biddi_ayiz",
+      "target_forms": [
+        "I'd like ...",
+        "Can I have ...?",
+        "I want to ..."
+      ],
+      "example_known": "بدّي قهوة",
+      "example_target": "I'd like a coffee.",
+      "why": "'I want' + noun sounds blunt in English; 'I'd like' is the polite chunk and keeps the same word order as بدّي."
+    },
+    {
+      "id": "wein_fein_where",
+      "target_forms": [
+        "Where's the ...?",
+        "Where is ...?"
+      ],
+      "example_known": "وين الحمّام؟",
+      "example_target": "Where's the toilet?",
+      "why": "English needs 'is', which Arabic leaves out; the contraction 'Where's' makes it one easy unit."
+    },
+    {
+      "id": "fi_there_is",
+      "target_forms": [
+        "Is there ...?",
+        "Do you have ...?",
+        "There's no ...",
+        "There isn't any ..."
+      ],
+      "example_known": "في خبز؟ ما في سكر",
+      "example_target": "Do you have bread? There's no sugar.",
+      "why": "In shops 'Do you have...?' is the natural match for في...؟; 'There's no' covers ما في."
+    },
+    {
+      "id": "bikam_price",
+      "target_forms": [
+        "How much is it?",
+        "How much is this?",
+        "How much are they?"
+      ],
+      "example_known": "بكم هاد؟",
+      "example_target": "How much is this?",
+      "why": "'How much is' is a fixed chunk just like بكم; learnt whole, so the learner never has to build it."
+    },
+    {
+      "id": "mumkin_can_i",
+      "target_forms": [
+        "Can I ...?",
+        "Can you ...?",
+        "Could I ...?"
+      ],
+      "example_known": "ممكن أقعد هون؟",
+      "example_target": "Can I sit here?",
+      "why": "'Can I/you' + bare verb is invariant like ممكن and keeps the same order."
+    },
+    {
+      "id": "shu_sar_whats_going_on",
+      "target_forms": [
+        "What happened?",
+        "What's going on?",
+        "What's wrong?"
+      ],
+      "example_known": "شو صار؟",
+      "example_target": "What happened?",
+      "why": "These are fixed chunks; 'What happened?' needs no 'did', which avoids the do-trap."
+    },
+    {
+      "id": "law_samaht_attention",
+      "target_forms": [
+        "Excuse me",
+        "please",
+        "Sorry, ..."
+      ],
+      "example_known": "لو سمحت، يا أخي، وين المحطة؟",
+      "example_target": "Excuse me, where's the station?",
+      "why": "English uses 'Excuse me' instead of kinship address; 'brother' or 'uncle' to strangers sounds odd."
+    },
+    {
+      "id": "intonation_only_questions",
+      "target_forms": [
+        "Do you have ...?",
+        "Is it ...?",
+        "Are you ...?"
+      ],
+      "example_known": "عندك ماء؟",
+      "example_target": "Do you have water?",
+      "why": "English moves or adds do/is at the front; intonation alone works only in casual speech, so drill the 'Do you' and 'Is it' openers."
+    },
+    {
+      "id": "indi_possession",
+      "target_forms": [
+        "I have ...",
+        "I've got ...",
+        "I don't have ..."
+      ],
+      "example_known": "ما عندي مصاري",
+      "example_target": "I don't have any money.",
+      "why": "English uses the verb 'have' where Arabic uses عند + pronoun; drill 'I have' and 'I don't have' as units."
+    },
+    {
+      "id": "aatini_imperative_request",
+      "target_forms": [
+        "Can I have ...?",
+        "I'll have ...",
+        "... please."
+      ],
+      "example_known": "عطيني شاي",
+      "example_target": "Can I have a tea, please?",
+      "why": "'Give me' sounds rude in English; 'Can I have' does the same job politely."
+    },
+    {
+      "id": "inshallah_hedge",
+      "target_forms": [
+        "Thank you",
+        "Thanks a lot",
+        "Hopefully",
+        "Have a nice day"
+      ],
+      "example_known": "إن شاء الله، يعطيك العافية",
+      "example_target": "Hopefully. Thanks a lot!",
+      "why": "English closes with plain thanks and good wishes; 'hopefully' carries the hedge of إن شاء الله."
+    },
+    {
+      "id": "demonstrative_haada_pointing",
+      "target_forms": [
+        "this one",
+        "that one",
+        "This one, please."
+      ],
+      "example_known": "هادا، لو سمحت",
+      "example_target": "This one, please.",
+      "why": "'This one' has no gender and needs no verb, so it is a direct and easier match for هاد/هاي."
+    },
+    {
+      "id": "agree_with_sah_maak_haq",
+      "target_forms": [
+        "Yes, right.",
+        "Exactly.",
+        "You're right.",
+        "Sure."
+      ],
+      "example_known": "معك حق، بالضبط",
+      "example_target": "You're right. Exactly.",
+      "why": "'You're right' matches معك حق and the contraction hides the copula."
+    },
+    {
+      "id": "react_with_wallah_ya_salam",
+      "target_forms": [
+        "Really?",
+        "Wow!",
+        "No way!",
+        "Amazing!"
+      ],
+      "example_known": "والله؟ يا سلام!",
+      "example_target": "Really? Wow!",
+      "why": "Secular one-word reactions carry the same energy as والله and يا سلام."
+    },
+    {
+      "id": "add_with_w_kaman",
+      "target_forms": [
+        "And also ...",
+        "Plus ...",
+        "And another thing ..."
+      ],
+      "example_known": "وكمان الأكل طيب",
+      "example_target": "And also, the food is good.",
+      "why": "'And also' stacks a point the way وكمان does."
+    },
+    {
+      "id": "tag_with_mish_hek",
+      "target_forms": [
+        "right?",
+        "isn't it?",
+        "yeah?"
+      ],
+      "example_known": "حلو، مش هيك؟",
+      "example_target": "It's nice, right?",
+      "why": "An invariant 'right?' avoids the complex isn't it / don't you tags while doing the same job."
+    },
+    {
+      "id": "invite_with_shu_ra2yak",
+      "target_forms": [
+        "What do you think?",
+        "And you?",
+        "How about you?"
+      ],
+      "example_known": "شو رأيك؟ وإنت؟",
+      "example_target": "What do you think? And you?",
+      "why": "'And you?' maps word for word onto وإنت؟; 'What do you think?' is a fixed chunk."
+    },
+    {
+      "id": "soften_with_ya3ni",
+      "target_forms": [
+        "I mean",
+        "like",
+        "kind of",
+        "well"
+      ],
+      "example_known": "يعني، مش كتير",
+      "example_target": "I mean, not really.",
+      "why": "'I mean' does the reformulating job of يعني."
+    },
+    {
+      "id": "backchannel_aah_ee",
+      "target_forms": [
+        "Mm-hm",
+        "Yeah",
+        "Uh-huh",
+        "OK",
+        "Right"
+      ],
+      "example_known": "آه… إيه… طيب",
+      "example_target": "Yeah... mm-hm... OK.",
+      "why": "Short English backchannels play the role of آه and إيه."
+    },
+    {
+      "id": "partial_agree_bas",
+      "target_forms": [
+        "Yes, but ...",
+        "True, but ...",
+        "You're right, but ..."
+      ],
+      "example_known": "معك حق، بس غالي",
+      "example_target": "You're right, but it's expensive.",
+      "why": "'but' maps directly onto بس, so the pattern carries over."
+    },
+    {
+      "id": "same_here_ana_kaman",
+      "target_forms": [
+        "Me too.",
+        "Same here.",
+        "Me neither."
+      ],
+      "example_known": "وأنا كمان",
+      "example_target": "Me too.",
+      "why": "'Me too' is a fixed chunk; 'Me neither' is needed after negatives, which Arabic does not mark."
+    },
+    {
+      "id": "empathize_haram_allah_ya3een",
+      "target_forms": [
+        "Oh no!",
+        "I'm sorry to hear that.",
+        "That's terrible.",
+        "Get well soon."
+      ],
+      "example_known": "يا حرام! سلامتك",
+      "example_target": "Oh no! Get well soon.",
+      "why": "English uses secular sympathy phrases; 'Oh no' is the quickest equivalent of يا حرام."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "do_support_questions",
+      "label": "do/does in questions",
+      "weight": 5,
+      "cue": "\\b(do|does|did) (you|i|we|they|he|she|it)\\b",
+      "example": "Do you like tea?",
+      "why": "Arabic has no dummy auxiliary, so learners say 'You like tea?' or misparse 'do' as 'make'."
+    },
+    {
+      "id": "do_negation",
+      "label": "don't/doesn't negation",
+      "weight": 4,
+      "cue": "\\b(don't|doesn't|didn't|do not|does not)\\b",
+      "example": "She doesn't work here.",
+      "why": "Arabic negates with a particle (ما/مش); learners produce 'I not like'."
+    },
+    {
+      "id": "copula_be",
+      "label": "am/is/are required",
+      "weight": 4,
+      "cue": "\\b(am|is|are|'m|'s|'re)\\b",
+      "example": "He is tired.",
+      "why": "Arabic nominal sentences have no present copula, so 'He tired' feels complete."
+    },
+    {
+      "id": "articles",
+      "label": "a/an vs the",
+      "weight": 4,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I need a doctor.",
+      "why": "Arabic has only definite ال and no indefinite article; learners drop 'a' and overuse 'the' with generics."
+    },
+    {
+      "id": "have_possession_verb",
+      "label": "have as a verb",
+      "weight": 3,
+      "cue": "\\b(have|has|had|got)\\b",
+      "example": "I have two brothers.",
+      "why": "Arabic uses عند + pronoun, and the verb 'have' also doubles as a perfect auxiliary."
+    },
+    {
+      "id": "present_perfect",
+      "label": "present perfect",
+      "weight": 3,
+      "cue": "\\b(have|has|'ve) (been|\\w+ed|seen|done|gone|eaten)\\b",
+      "example": "I have been here for two years.",
+      "why": "Arabic uses the present (صرلي سنتين هون) where English requires the perfect."
+    },
+    {
+      "id": "adjective_order",
+      "label": "adjective before noun",
+      "weight": 2,
+      "cue": "\\b(big|small|good|new|old|red|nice|hot|cold) [a-z]+",
+      "example": "a big house",
+      "why": "Arabic puts the adjective after the noun (بيت كبير)."
+    },
+    {
+      "id": "it_dummy_subject",
+      "label": "dummy it",
+      "weight": 3,
+      "cue": "\\bit's\\b|\\bit is\\b",
+      "example": "It's cold today.",
+      "why": "Arabic has no dummy subject (الجو برد), so 'it' is left out."
+    },
+    {
+      "id": "third_person_s",
+      "label": "third person -s",
+      "weight": 2,
+      "cue": "\\b(he|she|it) [a-z]+s\\b",
+      "example": "He works in a bank.",
+      "why": "Arabic marks person with prefixes, and a lone final -s is easy to miss and drop."
+    },
+    {
+      "id": "negative_question_answers",
+      "label": "yes/no to negative questions",
+      "weight": 3,
+      "cue": "\\b(don't|aren't|isn't|didn't) you\\b",
+      "example": "Don't you like it? — No, I don't.",
+      "why": "Arabic answers 'yes' to agree with the negative ('Yes, I don't'), which reverses the English meaning."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "phrasal verbs",
+      "weight": 3,
+      "cue": "\\b(get|put|take|turn|look|give|come|go) (up|out|off|on|back|in|down)\\b",
+      "example": "Turn off the light.",
+      "why": "The meaning lives in the particle, which Arabic verbs do not use."
+    },
+    {
+      "id": "inanimate_it",
+      "label": "it for things",
+      "weight": 2,
+      "cue": "\\bit\\b",
+      "example": "The car? It's outside.",
+      "why": "Arabic genders all nouns, so learners say 'he' or 'she' for objects."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "p_vs_b",
+      "label": "/p/ vs /b/",
+      "weight": 4,
+      "cue": "p",
+      "example": "Pepsi, please.",
+      "why": "Arabic has no /p/, so it comes out as /b/: 'bark' for 'park'."
+    },
+    {
+      "id": "v_vs_f",
+      "label": "/v/ vs /f/",
+      "weight": 3,
+      "cue": "v",
+      "example": "very good",
+      "why": "Arabic has no /v/ and replaces it with /f/: 'fery'."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "initial consonant clusters",
+      "weight": 4,
+      "cue": "\\b(spr|str|spl|scr|sp|st|sk|sm|sn|pl|pr|bl|br|tr|gr|cl|fl)",
+      "example": "street, spring",
+      "why": "Arabic syllables cannot start with two consonants, so speakers add a vowel: 'istreet', 'sipring'."
+    },
+    {
+      "id": "final_clusters",
+      "label": "final consonant clusters",
+      "weight": 3,
+      "cue": "(nts|sts|xts|lds|nds|mpt|pts|cts|sks|ths|lfth|nks)\\b",
+      "example": "texts, months",
+      "why": "Three-consonant codas get broken up with a vowel or simplified."
+    },
+    {
+      "id": "short_vowels_i_e",
+      "label": "/ɪ/ vs /e/ and /ɪ/ vs /iː/",
+      "weight": 3,
+      "cue": "\\b(it|sit|bit|ship|sheep|live|leave|bed|bid|pen|pin)\\b",
+      "example": "ship / sheep / pen / pin",
+      "why": "Arabic has only three vowel qualities, so English short-vowel contrasts merge."
+    },
+    {
+      "id": "o_vs_u",
+      "label": "/ɒ/, /ʌ/, /əʊ/ vowels",
+      "weight": 3,
+      "cue": "(oa|ow|o[a-z]e|\\bcup|\\bbut|\\bcut|\\bshop)",
+      "example": "coat / cot / cut",
+      "why": "Arabic has no /ɒ/ or /ʌ/ and no /o/ diphthong, so these words collapse together."
+    },
+    {
+      "id": "schwa_weak_forms",
+      "label": "schwa and weak forms",
+      "weight": 3,
+      "cue": "\\b(to|of|a|the|and|can|for|was)\\b",
+      "example": "a cup of tea",
+      "why": "Arabic gives every vowel full value, so the reduced /ə/ sounds over-careful and stress-timed rhythm is lost."
+    },
+    {
+      "id": "th_sounds",
+      "label": "/θ/ /ð/",
+      "weight": 2,
+      "cue": "th",
+      "example": "I think this is three.",
+      "why": "Many dialects turn these into t/d or s/z (θ→s, ð→z) even though Classical Arabic has them."
+    },
+    {
+      "id": "ch_affricate",
+      "label": "/tʃ/",
+      "weight": 2,
+      "cue": "ch|tch",
+      "example": "cheap chicken",
+      "why": "Some dialects lack /tʃ/ and say /ʃ/: 'sheap'."
+    },
+    {
+      "id": "ng_final",
+      "label": "final /ŋ/",
+      "weight": 2,
+      "cue": "ng\\b",
+      "example": "singing",
+      "why": "Arabic has no lone /ŋ/, so speakers add /g/: 'sing-g'."
+    },
+    {
+      "id": "g_dzh",
+      "label": "/g/ vs /dʒ/",
+      "weight": 2,
+      "cue": "\\bg|j",
+      "example": "good job",
+      "why": "Depending on dialect, ج is /g/, /ʒ/ or /dʒ/, which causes mixing."
+    },
+    {
+      "id": "rhotic_r",
+      "label": "English r",
+      "weight": 2,
+      "cue": "r",
+      "example": "car, very",
+      "why": "Arabic r is a tap or trill, and spelled post-vocalic r gets over-pronounced."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\b(don't|doesn't|didn't|not|isn't|aren't|can't|won't)\\b",
+      "note": "A single particle in Arabic; English needs do-support or an auxiliary, so 'I no like' appears."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|have|was|were)\\b",
+      "note": "Arabic uses intonation only; English inversion and do-support must be drilled."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "\\b(am|is|are|'m|'s|'re)\\b",
+      "note": "Arabic has a zero present copula, so 'is/are' is routinely dropped."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(\\w+ed|went|was|were|had|did|saw|ate|got)\\b",
+      "note": "Past is a familiar concept, but irregular forms and do-support in questions and negatives are hard."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|'s|isn't|aren't)\\b",
+      "note": "Arabic uses the single particle في; 'there is/are' with agreement feels foreign and gets confused with 'it is'."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(in|on|at|under|next to|near)\\b",
+      "note": "Prepositions largely map across, but at/in/on choice and the required 'is' cause slips."
+    }
+  },
+  "version": "559b379f86fd",
+  "generated": {
+    "stage_key": "343a50b1d446165b542547c5d89969f487d63581bcf0fa2ac01683d33f35fe96",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

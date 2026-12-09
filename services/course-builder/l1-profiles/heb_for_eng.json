@@ -1,0 +1,530 @@
+{
+  "course_code": "heb_for_eng",
+  "target_lang": "heb",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "אין לי מושג",
+        "לא יודע",
+        "לא יודעת",
+        "אני לא בטוח",
+        "אני לא בטוחה"
+      ],
+      "example_known": "No idea.",
+      "example_target": "אין לי מושג.",
+      "why": "אין לי מושג has no gender ending, so the learner skips the יודע/יודעת choice under pressure."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "סליחה?",
+        "מה?",
+        "לא הבנתי"
+      ],
+      "example_known": "Sorry, I didn't catch that.",
+      "example_target": "סליחה, לא הבנתי.",
+      "why": "לא הבנתי is a fixed past form with no gender, and Hebrew uses it where English uses 'I don't understand'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "אפשר עוד פעם?",
+        "עוד פעם?",
+        "שוב?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "אפשר עוד פעם?",
+      "why": "אפשר plus a noun phrase avoids the gendered imperative תחזור/תחזרי."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "יותר לאט, בבקשה",
+        "לאט לאט",
+        "לאט יותר"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "יותר לאט, בבקשה.",
+      "why": "These are adverb chunks with no verb, so the learner doesn't have to conjugate or mark gender."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "אני לומד עברית",
+        "אני לומדת עברית",
+        "העברית שלי לא כל כך טובה",
+        "רק קצת"
+      ],
+      "example_known": "My Hebrew isn't very good.",
+      "example_target": "העברית שלי לא כל כך טובה.",
+      "why": "The subject is 'my Hebrew', so agreement is always feminine and does not depend on the speaker's gender."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "איך אומרים...?",
+        "איך אומרים ... בעברית?",
+        "איך קוראים לזה?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "איך אומרים 'fork' בעברית?",
+      "why": "The impersonal plural אומרים is one invariant frame that the learner can drop any word into."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "נכון?",
+        "ברור?",
+        "אתה מבין?",
+        "את מבינה?"
+      ],
+      "example_known": "It's tomorrow, right?",
+      "example_target": "זה מחר, נכון?",
+      "why": "נכון? is invariant and covers 'right?', 'you know?' and 'is that right?'."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "אממ",
+        "אה",
+        "כאילו",
+        "אז",
+        "בעצם",
+        "יעני"
+      ],
+      "example_known": "Um, like, I don't know.",
+      "example_target": "אממ, כאילו, אין לי מושג.",
+      "why": "כאילו maps almost one to one onto English 'like', and אממ/אה sound native."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "מה זה?",
+        "מה זה אומר?",
+        "מה זה ...?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "מה זה אומר?",
+      "why": "מה זה plus the word heard is the natural, shortest repair, with nothing to conjugate."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "אפשר...?",
+        "אני רוצה...",
+        "אני אשמח ל..."
+      ],
+      "example_known": "Can I have a coffee?",
+      "example_target": "אפשר קפה?",
+      "why": "Hebrew requests are commonly made with אפשר plus a noun, which is polite and genderless; English 'can I have' over-translates."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "איפה...?",
+        "יש פה...?",
+        "איפה יש...?"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "איפה השירותים?",
+      "why": "Hebrew has no present-tense 'is', so איפה plus a noun is the whole question."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "כמה זה?",
+        "כמה זה עולה?",
+        "כמה?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "כמה זה עולה?",
+      "why": "Uses a fixed frame, and כמה זה? alone is enough at a stall."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "אפשר ל...?",
+        "זה בסדר אם...?",
+        "מותר ל...?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "אפשר לשבת פה?",
+      "why": "אפשר plus an infinitive lets the learner skip person and gender conjugation entirely."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "מה קורה?",
+        "מה קרה?",
+        "מה הולך?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "מה קורה?",
+      "why": "מה קורה? doubles as the everyday 'what's up?' greeting, so one chunk does both jobs."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "בבקשה",
+        "תודה",
+        "תודה רבה",
+        "אין בעד מה",
+        "אין בעיה",
+        "סבבה"
+      ],
+      "example_known": "Thanks a lot!",
+      "example_target": "תודה רבה!",
+      "why": "These are fixed invariant chunks, and בבקשה also serves as 'you're welcome' and 'here you go'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "אני צריך...",
+        "אני צריכה...",
+        "צריך ל...",
+        "אני חייב/ת..."
+      ],
+      "example_known": "I have to go.",
+      "example_target": "אני צריך ללכת.",
+      "why": "צריך plus an infinitive covers need, have to and got to; the only choice is צריך/צריכה by the speaker's gender."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "מתי...?",
+        "באיזו שעה...?",
+        "כמה זמן...?",
+        "מה השעה?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "באיזו שעה זה נפתח?",
+      "why": "The question word goes first and no auxiliary is needed, so the learner doesn't need a 'does' equivalent."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "כן",
+        "בדיוק",
+        "נכון",
+        "ברור",
+        "בטח",
+        "לגמרי"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "כן, בדיוק.",
+      "why": "These are single invariant words that map one to one onto English agreement tokens."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "אהה",
+        "כן",
+        "נכון",
+        "באמת?",
+        "וואלה",
+        "אה, הבנתי"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "באמת?",
+      "why": "Short invariant tokens, and וואלה is a very native-sounding 'really/I see'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "וואו",
+        "אוי",
+        "אוי לא",
+        "יופי",
+        "מגניב",
+        "איזה כיף",
+        "איזה יופי"
+      ],
+      "example_known": "That's great!",
+      "example_target": "איזה יופי!",
+      "why": "The frame איזה plus a noun is the productive Hebrew exclamation, standing in for 'that's so...'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "נכון?",
+        "לא?"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "חם, נכון?",
+      "why": "One invariant tag replaces all of English's auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "נראה לי ש...",
+        "לדעתי...",
+        "אני חושב ש...",
+        "אני חושבת ש..."
+      ],
+      "example_known": "I think it's expensive.",
+      "example_target": "נראה לי שזה יקר.",
+      "why": "נראה לי and לדעתי are genderless and very colloquial, avoiding the חושב/חושבת choice."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "גם אני",
+        "גם אני לא",
+        "גם לי"
+      ],
+      "example_known": "Me neither.",
+      "example_target": "גם אני לא.",
+      "why": "גם plus a pronoun replaces 'so do I/neither do I' with no auxiliary inversion."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "קצת",
+        "כאילו",
+        "אולי",
+        "רק",
+        "די",
+        "בערך"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "זה קצת יקר.",
+      "why": "Single invariant adverbs that slot in exactly where the English hedge goes."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "ואתה?",
+        "ואת?",
+        "מה איתך?",
+        "מה דעתך?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "ומה איתך?",
+      "why": "A short pronoun question passes the turn; the only choice is אתה/את for the listener's gender."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "לא ממש",
+        "לא בטוח",
+        "אולי, אבל...",
+        "כן, אבל..."
+      ],
+      "example_known": "Not really.",
+      "example_target": "לא ממש.",
+      "why": "לא ממש is the exact soft-no chunk, and כן, אבל mirrors 'yeah but'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "אז",
+        "בכל מקרה",
+        "בעצם",
+        "דרך אגב",
+        "אה",
+        "טוב"
+      ],
+      "example_known": "Actually, it's tomorrow.",
+      "example_target": "בעצם, זה מחר.",
+      "why": "Invariant sentence-initial markers that map closely onto so/anyway/actually/by the way."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "gender_agreement",
+      "label": "Gendered verbs and adjectives",
+      "weight": 4,
+      "cue": "(יודעת|רוצה|צריכה|מבינה|חושבת|לומדת|טובה)",
+      "example": "אני רוצה / אני צריכה",
+      "why": "Present verbs and adjectives agree with the speaker's and subject's gender; English has nothing like this."
+    },
+    {
+      "id": "second_person_gender",
+      "label": "You (m) vs you (f)",
+      "weight": 3,
+      "cue": "(^| )(אתה|את|לך|שלך|איתך)( |$|\\?)",
+      "example": "ואתה? / ואת?",
+      "why": "Every 'you' form depends on the listener's gender, and את also looks like the object marker."
+    },
+    {
+      "id": "object_marker_et",
+      "label": "Object marker את",
+      "weight": 3,
+      "cue": "(^| )את ה",
+      "example": "ראיתי את הסרט",
+      "why": "There is no English word for this; learners drop it or misread it as 'you'."
+    },
+    {
+      "id": "fused_prefixes",
+      "label": "Prefixed ה/ב/ל/ו/ש/מ",
+      "weight": 4,
+      "cue": "(^| )[ובלמשכ]?ה[א-ת]{2,}",
+      "example": "ובבית, לבית, שהבית",
+      "why": "The article, prepositions, 'and' and 'that' attach to the word, which blurs word boundaries for the ear."
+    },
+    {
+      "id": "have_as_yesh_li",
+      "label": "'Have' is יש לי",
+      "weight": 4,
+      "cue": "(יש|אין) ל",
+      "example": "יש לי שאלה",
+      "why": "Possession is expressed as 'there is to me', not with a verb, so English 'have' mis-maps."
+    },
+    {
+      "id": "noun_adjective_order",
+      "label": "Adjective after noun, article repeated",
+      "weight": 3,
+      "cue": "ה[א-ת]+ ה[א-ת]+",
+      "example": "הבית הגדול",
+      "why": "English puts the adjective first, and Hebrew also repeats ה on the adjective."
+    },
+    {
+      "id": "construct_state",
+      "label": "Noun-noun compounds reversed",
+      "weight": 3,
+      "cue": "(בית|עוגת|כוס|מספר|ספר) [א-ת]+",
+      "example": "עוגת שוקולד",
+      "why": "The head noun comes first, so 'chocolate cake' becomes 'cake-of chocolate', and the first noun often changes form."
+    },
+    {
+      "id": "future_as_imperative",
+      "label": "Future used as polite imperative",
+      "weight": 3,
+      "cue": "(תגיד|תגידי|תביא|תביאי|תחזור|תעשה|תן|תני)",
+      "example": "תגיד לי, איפה התחנה?",
+      "why": "What sounds like 'you will' is actually a request, and it is gendered."
+    },
+    {
+      "id": "impersonal_modals",
+      "label": "Subjectless אפשר/צריך/אסור",
+      "weight": 2,
+      "cue": "(אפשר|צריך|אסור|מותר) ל",
+      "example": "אסור לעשן פה",
+      "why": "Modals with an infinitive and no subject are hard to map to English person-based 'can/must'."
+    },
+    {
+      "id": "she_subordinator",
+      "label": "Prefixed ש 'that/who'",
+      "weight": 2,
+      "cue": "ש(זה|הוא|היא|אני|אתה|את)",
+      "example": "נראה לי שזה יקר",
+      "why": "ש is glued onto the next word, so the clause boundary is invisible to the learner."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "kh_fricative",
+      "label": "ח/כ 'kh' sound",
+      "weight": 4,
+      "cue": "[חכך]",
+      "example": "לחם",
+      "why": "English has no velar or uvular fricative; learners substitute h or k."
+    },
+    {
+      "id": "uvular_r",
+      "label": "Uvular ר",
+      "weight": 3,
+      "cue": "ר",
+      "example": "בוקר טוב",
+      "why": "English r is a retroflex approximant, so the Hebrew throat r feels alien."
+    },
+    {
+      "id": "final_stress",
+      "label": "Word-final stress",
+      "weight": 4,
+      "cue": "(ים|ות|ה)( |$|\\?)|תודה",
+      "example": "תודה",
+      "why": "Most Hebrew words stress the last syllable (to-DA), while English instinct is penultimate stress with reduced vowels."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "Initial consonant clusters",
+      "weight": 3,
+      "cue": "(שתיים|כבר|בבקשה|סליחה|זמן|גדול|תמיד)",
+      "example": "שתיים",
+      "why": "Clusters such as sht, kv and bv at word start make English speakers insert an extra vowel."
+    },
+    {
+      "id": "ts_initial",
+      "label": "צ 'ts' at word start",
+      "weight": 3,
+      "cue": "צ",
+      "example": "צריך",
+      "why": "English allows ts only at word end (cats), so word-initial ts is hard."
+    },
+    {
+      "id": "bkp_alternation",
+      "label": "b/v, k/kh, p/f alternation",
+      "weight": 3,
+      "cue": "(כותב|לכתוב|ספר|לספר|בית|בבית)",
+      "example": "כותב / לכתוב",
+      "why": "The same letter changes sound by position, which hides the shared root and confuses production."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure, unreduced vowels",
+      "weight": 2,
+      "cue": "(טוב|כן|לא|שלום|זה)",
+      "example": "שלום",
+      "why": "English diphthongises o and e and reduces unstressed vowels to schwa, which sounds foreign."
+    },
+    {
+      "id": "vowel_hiatus",
+      "label": "Glottal ע/א between vowels",
+      "weight": 2,
+      "cue": "(מאוד|שעה|באה|לעשות|מעולה)",
+      "example": "מאוד",
+      "why": "Adjacent vowels such as ma-od and sha-a get merged or broken with an English glide."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p/t/k",
+      "weight": 1,
+      "cue": "[פתקטכ]",
+      "example": "קפה",
+      "why": "English aspirates initial stops; this is minor but adds an accent."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 1,
+      "cue": "(^| )(לא|אין|אל)( |$)",
+      "note": "לא simply goes before the verb or adjective, with no do-support; easy apart from אין for 'there isn't'."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?$|(^| )האם ",
+      "note": "Yes/no questions are marked by rising intonation only, with no inversion or auxiliary; easy."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(^| )(זה|הוא|היא|הם)( |$)",
+      "note": "There is no present 'is/are' (זה יקר), so learners insert a spurious word or need זה/הוא as a pseudo-copula."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(תי|נו|תם|תן)( |$|\\?)",
+      "note": "Past uses suffix conjugation with gender in 2nd and 3rd singular; start learners on fixed אני forms such as הבנתי and הייתי."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(^| )(יש|אין)( |$)",
+      "note": "Invariant יש/אין covers 'there is/isn't' and, with ל, 'have'; the forms are easy but the mapping is unfamiliar."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "(^| )(איפה|פה|כאן|שם)( |$|\\?)|(^| )ב[א-ת]{2,}",
+      "note": "Location needs no copula (איפה השירותים?), but 'in/at' is a fused ב prefix that changes vowels."
+    }
+  },
+  "version": "9e68b1afceb0",
+  "generated": {
+    "stage_key": "9cf6958a3afcd927b742c7788eb67b9d2cb4090fd78064baca96cb0ebb976d9b",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

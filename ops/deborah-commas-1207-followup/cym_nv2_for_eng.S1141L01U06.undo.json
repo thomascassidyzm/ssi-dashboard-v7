@@ -1,0 +1,31 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "f02e4271-8b50-4c1e-acb1-d23f109cf6b2",
+  "actor": "deborah-watson-commas-1207",
+  "created_at": "2026-12-07T10:58:08.253Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-07T10-58-08-252Z-f02e4271-8b50-4c1e-acb1-d23f109cf6b2.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1141L01U06",
+      "set": {
+        "target_text": "ond dim problem dw i isio helpu chdi"
+      },
+      "restore": true
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "1be9b735-17eb-4b74-9fae-7e0050c217a1",
+      "set": {
+        "text": "ond dim problem dw i isio helpu chdi"
+      }
+    },
+    {
+      "op": "audio.update",
+      "audio_id": "178f52b9-81ca-411c-abb1-502c174bd5e9",
+      "set": {
+        "text": "ond dim problem dw i isio helpu chdi"
+      }
+    }
+  ]
+}

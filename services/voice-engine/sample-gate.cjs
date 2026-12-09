@@ -86,6 +86,9 @@ const RECORDER_BUILD_FILES = [
   'services/voice-engine/booth-take-upload.cjs', // receives the take: multipart parse, 60 MB ceiling, default mime it is processed as
   'services/recording-upload-helpers.cjs', // retains the raw take, runs processing, and the upload handler's take decisions: 100 ms floor, natural/gapped trim, speech/noise/boundary refusals
   'services/audio-processor.cjs', // ffmpeg trim / convert of the take
+  'services/shared/post-trim-enhance.cjs', // opted-in phone reconstruction and level protection
+  'tools/audio/resemble/run.py', // deterministic inference entry point
+  'tools/audio/resemble/requirements.lock', // pinned inference dependencies
   'services/recording-speech-gate.cjs', // speech, steady-noise and boundary checks that refuse a processed take
 ]
 

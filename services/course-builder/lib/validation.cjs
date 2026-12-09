@@ -5,7 +5,7 @@
  */
 
 const { isChinese, getTargetLang, getCharThresholds, getGoldenSeedCount, CHARS_PER_SYLLABLE, PREPOSITIONS } = require('./language-config.cjs');
-const { extractVocab, normalizeForZUT, normalizeForStorage, normalizeForContainment, checkWordContainment } = require('./text-normalization.cjs');
+const { extractVocab, normalizeForZUT, normalizeForStorage, normalizeForContainment, checkWordContainment, SCRIPT_SENTENCE_PUNCT_G } = require('./text-normalization.cjs');
 const { isWelshTarget, welshExpandYn, welshExpandEin } = require('./welsh-mutation.cjs');
 const { augmentVocabForSeparables, separableTilingPieces, phraseContainsLego } = require('./separable-verbs.cjs');
 // KNOWN-side mirror of the target-side lego_containment check: a BUILD phrase must contain the
@@ -197,6 +197,7 @@ function checkPhraseComplexity(phrases, courseCode, seedNumber = 999) {
   for (const phrase of phrases) {
     const length = phrase.target
       .replace(/[\s\u3000。，！？、：；""''.,!?;:'"()-]/g, '')
+      .replace(SCRIPT_SENTENCE_PUNCT_G, '')
       .length;
 
     if (length >= thresholds.LONG.min) {
@@ -927,7 +928,7 @@ function phraseFrameSignature(target, legoTarget) {
     return s;
   }
   // space-separated (latin etc.): token-based — slot out the LEGO token-span, collapse pronoun WORDS
-  const norm = x => x.toLowerCase().replace(/[.,!?;:'"¿¡()«»]/g, '').trim();
+  const norm = x => x.toLowerCase().replace(/[.,!?;:'"¿¡()«»]/g, '').replace(SCRIPT_SENTENCE_PUNCT_G, '').trim();
   const toks = t.split(/\s+/).map(norm).filter(Boolean);
   const ltoks = lg.split(/\s+/).map(norm).filter(Boolean);
   if (!ltoks.length) return null;
@@ -1166,7 +1167,7 @@ function loadPairContract(courseCode) {
   let contract = null;
   // Strip a trailing "_vN" so a versioned course (e.g. zho_for_eng_v2) inherits the base
   // pair's contract. The full course_code stays the DB partition key elsewhere.
-  const contractCode = courseCode.replace(/_v\d+$/, '');
+  const contractCode = courseCode.replace(/_v\d+(?=_for_)|_v\d+$/, '');
   try { contract = require(`../../../docs/pair-contracts/${contractCode}.contract.cjs`); } catch (_) { contract = null; }
   // Known-LANGUAGE brief fallback (2026-08-18). The 2026-06 briefs describe a known LANGUAGE but
   // were filed under one course code, so kor_for_hin / zho_for_hin / kor_for_tam / zho_for_tam were
@@ -1244,7 +1245,7 @@ const REQUIRED_COMMA_CLAUSE_OPENERS = {
 
 /** Is the text after the final comma a clause this target language requires a comma before? Pure. */
 function isRequiredCommaClause(target, courseCode) {
-  const lang = String(courseCode || '').split('_for_')[0];
+  const lang = String(courseCode || '').replace(/_v\d+(?=_for_)|_v\d+$/, '').split('_for_')[0];
   const rule = REQUIRED_COMMA_CLAUSE_OPENERS[lang];
   if (!rule) return false;
   const tail = String(target || '').trim().replace(/^.*,/, '').trim().toLowerCase().replace(/[.!?¿¡…]+$/u, '');

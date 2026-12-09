@@ -212,3 +212,21 @@ describe('collectCasingEvidence', () => {
     expect(inherentlyCapitalised.has('deitsch')).toBe(true)
   })
 })
+
+// cs #439·AQ: ben_for_eng seeds ending "বলছে।" were refused by tiling — the danda stayed on the word.
+describe('script sentence punctuation is stripped like . ? ,', () => {
+  const t = require('./text-normalization.cjs')
+  const { checkTiling } = require('./validation.cjs')
+  it.each([
+    ['কথা বলছে।', 'কথা বলছে'], ['नमस्ते॥', 'नमस्ते'], ['کیا ہے۔', 'کیا ہے'],
+    ['բարեւ։', 'բարեւ'], ['ሰላም።', 'ሰላም'], ['你好。', '你好'], ['هل؟', 'هل'],
+  ])('%s', (raw, want) => {
+    expect(t.normalizeForStorage(raw)).toBe(want)
+    expect(t.normalizeForZUT(raw)).toBe(want)
+    expect(t.normalizeForContainment(raw)).toBe(want)
+  })
+  it('tiles a Bengali seed whose last word carries the danda', () => {
+    const r = checkTiling('আমি কথা বলছে।', [{ type: 'A', target: 'আমি' }, { type: 'M', target: 'কথা বলছে' }], 'ben_for_eng', new Set(), { seedNumber: 306 })
+    expect(r.valid).toBe(true)
+  })
+})

@@ -1,3 +1,233 @@
+## 2026-12-08 — Ease jury carries the grammar bar; no human gates; repair upstream only (popty-only chain link 4, plan d/45f826b6 steps 5–6)
+
+`services/course-builder/lib/ease-jury.cjs` fills both registry jury slots (jury_grammar, jury_understood) and is
+the stage runner's `hooks.jury`. `DEFAULT_HUMAN_GATES = []` in lib/pipeline.cjs. Forks taken:
+- ONE cached Opus call per seed (stage `jury`, version ease-jury:1j1, Claude CLI via stage-cache) judges every
+  learner-facing row: seed, LEGOs, BUILD, USE. Component rows are left out (known side exempt, target held by the
+  membership check). The bar in the prompt is Tom's 12-08 words: zero grammar errors both sides; formal/forced fine;
+  "understood", not "native"; fragments (LEGO/BUILD) judged as fragments; when unsure, not an error.
+- Upstream repair: row faults feed the decompose retry like a 400 (new key); a fault in the seed sentence stops the
+  seed as `seed_fault` and pipeline.cjs build re-runs translate for that side with the faults (new key), once.
+  Canonical English and the authored known-path original are not the translate stage's to rewrite: the build stops
+  and names them. Nothing patches a row downstream.
+- The jury version joins hooks.version, so a new jury (or profile) re-keys decompose: that is how a jury change
+  re-runs the stage that made the rows.
+- The pre-submit hook is the production enforcement. The route's registry slot runs only when a submission sends
+  `jury: true` (other callers unchanged); the pipeline does NOT send it, because the route normalises rows and
+  appends the seed as USE, so its key would differ and it would make a second slow call inside the request.
+- Human gates: none by default; a course can still list stages in `quality_rules.human_gates`. gate_mode reads
+  `jury`. Decompose is still never auto-triggered by the dashboard — it runs through `pipeline.cjs build`, which
+  only writes the course it is pointed at and refuses ita_for_eng / ara_eg_for_eng / fra_for_zho.
+- `{target}` placeholder (link-3 gap) fixed here because the jury would refuse every authored seed carrying it:
+  `fillTarget` fills it (English directly; any other language by one cached call) before translate.
+- Phrase-pool-first (r-2026-10-12, #67·P) NOT wired: the pool lives only in the live DB across 81 courses and no
+  Popty route reads it cross-course; wiring needs a read route + an English-side index (its own build). Carried to
+  link 5 as a named gap.
+
+## 2026-12-08 — Link 3 reshaped to Tom's rulings: per-known profile, levels 0/1/2, authored path, coverage held (popty-only chain link 3, plan d/45f826b6)
+
+Landed 9dcff1616, b44cc52af, 31869eb67 (+ the eng_for_zho sequence commit). Pilot: eng_for_zho vs eng_for_ita first 30 share 1 sentence; both hold coverage. Forks taken:
+- The artefact is keyed per KNOWN language: `l1-profiles/known/{known}.json` (level 0/1/2 pragmatic habits, first
+  thoughts, known side) and `known/{known}.path.json` (teacher-authored level 0/1/2 seeds in the known language +
+  want scores), shared by every target from that known; the per-pair file carries only the pragmatic map (habit →
+  target form with least load) and target understanding/pronunciation hazards.
+- Destination fixed = the 668-seed set's metagraph layer × Q/R/S cell counts (speakability tags.json). An authored
+  seed may replace at most one destination seed, 1:1 in the SAME cell, so coverage holds by construction and the
+  optimiser re-checks it (`coverage.held`).
+- A pool seed that fails the pair's bar is repaired (tagger's `repair`), dropped only when no repair comes back.
+- Pair terms weigh 0.5 against known-language terms (PAIR_WEIGHT): the path is the known language's, adjusted lightly.
+- The known-language original of an authored seed lives in the committed path file; `translateSeed` takes it as
+  `knownText` instead of translating back from English. No schema column (would need a Watson card).
+- The whole-profile call answered level 0 only for 11/21 known languages: an under-covered level (<4 habits) now gets
+  its own cached call, and a thin profile is regenerated, never used.
+- Contracts are RENDERED only (`l1-profiles/contracts/`). Installing one into docs/pair-contracts switches on the
+  BLOCKING known-vocab check in routes/seed-complete.cjs whatever `ratified` says, so installing is its own flag
+  (`--install-contract`) and a deliberate promotion; none is installed. Supersedes the link-3-partial install rule.
+- Sequence lists load UNASSIGNED wherever the course has course_seeds (eng_for_zho, eng_for_ita both do); never
+  `allow_live`.
+- Gap named for link 4: phrase-pool-first (r-2026-10-12, job #67·P design study) is not wired — no selector draws
+  BUILD/USE from the existing phrase pool before generating.
+- Gap: authored known originals keep the canonical `{target}` placeholder (e.g. "Sto imparando il {target}"); the
+  build must fill it with the target's name in the known language (link 5's shadow build).
+
+## 2026-12-08 — L1 profile stage + sequence stage, per-course canonical lists (popty-only chain link 3, plan d/45f826b6)
+
+Landed (ab463a511): `lib/l1-profile.cjs` (cached model call → committed `l1-profiles/{course}.json`, versioned by
+content sha, joins the decompose cache key via `hooksFor`; `renderContract` generates the pair contract);
+`lib/seed-sequence.cjs` (cached tagging of the pool, then a pure deterministic greedy optimiser whose per-position
+cost terms justify each place); `routes/canonical-lists.cjs` (GET/POST/assign); `/seeds?course=` reads the course's
+assigned list; `pipeline.cjs profile|sequence`. Forks taken:
+- Profile is a committed file, not a table: no migration, versioned by sha, readable by eye.
+- Contracts render in schema A keys (never an Array `freeClass`) so the loader never lends a generated contract to
+  other pairs; `ratified: null` (warn-only). Installed into docs/pair-contracts only where no hand-made contract
+  exists; otherwise rendered beside the profile.
+- A Han known side is v1-blind; the seed-complete probe keeps reporting such prompts UNCHECKED rather than letting a
+  contract imply coverage.
+- Re-sequenced lists renumber seeds, so translation reuse is keyed by exact canonical text (`poolNumberResolver`).
+- List guards: an assigned list cannot be rewritten (new slug instead); assigning refuses a course with
+  course_seeds unless `allow_live`.
+- Not yet built (Tom's 17:32–17:38Z rulings arrived mid-link): per-KNOWN-language profile with level 0/1/2
+  pragmatics, authored early seeds holding six-layer coverage, phrase-pool-first. Carried to the continuation.
+
+## 2026-12-08 — Content-addressed, idempotent course stages (popty-only chain link 2, plan d/45f826b6)
+
+Every model call a production stage makes goes through `services/shared/stage-cache.cjs`: key = sha256 of stage,
+stage version, prompt version, the model id the alias resolves to today, the input and the rendered prompt's sha.
+Writes go through `POST /api/seed/complete?replace=1` (upsert on the deterministic ids + prune). The runner is
+`services/course-builder/lib/seed-stages.cjs`, the CLI `tools/course-pipeline/pipeline.cjs`; done-test is
+`pipeline.cjs fingerprint <course>` equal across two builds. Forks taken:
+- File store, not a table: read-by-key/write-once needs nothing more, costs no migration, inspectable by eye.
+- Prompt sha in the key as well as the version, so a template edit without a version bump still misses.
+- Replace mode is opt-in (body `replace:true` / `?replace=1`); agent and dashboard submissions are unchanged. The
+  only change for every caller: the empty-seed borrowed USE no longer appends a fresh copy on each resubmission.
+- "Byte-identical" is measured over content columns (fingerprint route); event ids, timestamps, versions and
+  statuses change on every write by design and are excluded.
+- Exact invalidation: a decompose prompt carries only the earlier LEGOs sharing a target word with the seed, so a
+  changed seed re-keys itself, the later seeds whose sentence uses its LEGOs, and every course that built the same
+  canonical seed (manifests) — never the whole tail. `pipeline.cjs stale` names each and why.
+- Phrase-generation caching (generateLegoPhrases / generatePairingPhrases) is opt-in via `opts.stageCache`, so
+  Kai's redo loop keeps fresh calls until link 4 decides.
+
+## 2026-12-08 — One rule registry for the write gate and the scan (popty-only chain link 1, plan d/45f826b6)
+
+`services/course-builder/lib/rule-registry.cjs` lists every rule family once (50: the #447 families, the nightly
+detectors, the registry's new ones, two jury slots) with scope, severity and write enforcement. The scan
+(`tools/registry-scan`) and `POST /api/seed/complete` (§4b) run the SAME detector code: the route builds a one-seed
+dump with `seedDump()`, the scan reads the nightly copy. `coverage()` reports `one_list` — the done-test of step 1.
+Forks taken:
+- Registry is its own file beside validation.cjs, re-used by the route, not merged into validation.cjs (one list,
+  one import; validation.cjs untouched so the tiling/ZUT/vocab gates stay as they are).
+- Detectors moved to `services/course-builder/lib/rules/`; `tools/nightly-course-scan/detectors.cjs` and
+  `ops/paid-cleanup-scan-447/detect.cjs` stay as thin shims/CLIs so ops tools keep working.
+- New families: seed_is_use (the route now appends the seed to the last new LEGO's USE by construction),
+  law_floor 4 BUILD + 5 USE from S4 (hard stop), bare_feature_debut, filler_template, en_grammar (the
+  deterministic part of Tom's grammar bar: "no grammar errors in either language… must NOT BE WRONG"), basket dup,
+  one-word-swap twins. Each pattern carries a known positive and is calibrated at load.
+- lawFloor (4/5) sits beside phraseFloor (3/5, phrase-structure.cjs) — the kai-loop clash pass keeps 3/5 tonight.
+- English targets now count syllables with an English counter (`englishSyllables`), tightening the 8-syllable cap.
+- A grammar hit on the canonical seed text only warns: the seed cannot be reworded, so it must never deadlock.
+- Not decidable at write time (scan only): empty_audio, silent_lego, garble_tail, greedy_intro, lex:*.
+- Not wired into course-edit-ops (Kai's changeset door) yet — link 4/step 6. Quality-census is an on-demand hand
+  census, not the scan, so it is outside the list. Jury slots (`registerJury`) stay empty until link 4.
+Shakedown, deu_for_zho copy: 0.33 s, 119 MB; law_floor 599, use_frame_repeat 411, thin_debut 282, seed_is_use 63.
+
+## 2026-12-08 — Every claudeChat call runs lean: no tools, no transcript, no harness (cs #749)
+
+Tom: "No wonder we're spanking through so many tokens these days. Fix this immediately." Popty made ~8,250 `claude
+--print` calls in the 24 h to 14:00Z (3,540 Opus phrase generations, 4,590 Sonnet gender expansions), all through
+`services/shared/claude-cli.cjs`. Each carried the full Claude Code harness: measured on haiku with "Say OK.", 27,700
+input tokens as spawned (tools, coding system prompt, the prod checkout's CLAUDE.md) against 580 lean — a gender call
+was ~22,000 tokens in for 26 out. About 225M tokens a day of harness, plus 2.3 GB/day of transcripts in
+/var/lib/popty/claude that nothing reads (the purge only deletes them). A few Opus phrase sessions also ran Bash in
+the prod checkout. claudeChat now spawns with `--tools '' --no-session-persistence --strict-mcp-config
+--disable-slash-commands`, a one-line system prompt when the caller gives none, and cwd = tmpdir — the pattern
+`tools/course-optimization/rechunk-short-legos/rechunk.cjs` already used. No caller of the 20 needs tools;
+`agentic: true` restores the old spawn for one that ever does. Better (no stray tool use), simpler (one wrapper, one
+pattern), cheaper (~98% of per-call overhead, and the /var transcript growth stops at source).
+Not changed: the gender service still asks once per role (two calls per text); worth merging later, now ~1k tokens each.
+
+## 2026-12-08 — Kai's course-build loop is part of Popty, switch OFF (cs #619·AR)
+
+Kai's loop (study d/b462e0bd) runs as `services/kai-loop/` + `tools/kai-loop/run.cjs`: its scan IS Tom's 7 Dec LEGO
+check, run unchanged on the course Kai says Y to on the weekly class-6 card (so it runs because a course is chosen, not
+on a timer — the 22:30 timer only opens the quiet-hours apply window); only the one ruled class (orphan component cut,
+proved from seed + siblings) applies unattended, everything else is one Y/N card in Kai's six-class queue; every op
+passes a pre-apply clash pass (ZUT production-direction with component known side exempt, seed-says-LEGO by normalised
+contiguous substring, phrase-still-contains-LEGO, parentheses, phrase floor, sibling-teaches) because the edit door runs
+no ZUT; writes go only through `apply-changeset.cjs` as `kai-loop` with the Kai key and are read back; audio is queued,
+never rendered; warn-before-bite is ported from command-surface with one change — a pending rule bites only after Kai
+marks the warning seen, not after 24 h; the switch is OFF and only Kai's key turns it on (`/api/kai-loop`).
+
+## 2026-12-07 — Course quality is the LEGO check; the nightly scan is retired (cs #571·AQ)
+
+Tom's premise (d/7b225f34, #567·AQ): learning a language is almost all inference; SSi is explicit about LEGO only, so
+the only thing a course can get wrong is a LEGO. Tom ruled: paying courses only; three questions — Heard, One thing,
+Parts add up; the nightly backup copy only; one course at a time. `tools/lego-check/lego-check.cjs` does exactly that
+with three existing detectors. The nightly scan and its judge (42 families, ~96% outside the premise) are deleted, not
+paused; its timers were already off (#555·AQ). The undecided #494·AQ / #545·AQ fix plans are dropped: any LEGO rows in
+them come back through the LEGO check the next time that course changes. The design's fourth question (LEGO absent from
+its own debut) is not in Tom's list and is not run.
+
+## 2026-12-05 — Tom-006 café replaced; measured EOF gate and wider scan (cs #214·AP)
+
+Supersedes the **no generator change / no re-render** outcome of #208 below. Its finding that the original
+cutting stage is unknown still stands. This is a measured rejection gate, not a claim to have found that cause.
+
+The live Popty basket confirmed `por_for_eng:S0151L02U01` still used
+`d1bc9030-574d-4e65-b50b-45a0c0123131`. Its streamed bytes matched #208's SHA-256. One new Tom-006 take
+cost 36 characters through `/api/audio/render`, after a successful dry run. It was prepared, measured and
+published before the route's revision swap: the same audio id is now **revision 2**, pointing at
+`mastered/69DCE9B2-D265-46CC-BC09-52FC016B375F.mp3`. The old object remains. Live streamed bytes match the
+prepared take exactly. The stable id is intentional: the revision changes the learner's cache address.
+
+[Café before/after](https://watson.saysomethingin.app/k/xy0O0iQ3VVzoS2FRb52vSa/d/f029f884) was seen rendering;
+both audio players loaded without errors. The original decodes to 2.000 s; the replacement to 2.675 s.
+Its final 50 ms is **−44.620 dB relative to speech RMS**, against **−0.213 dB** for the original. Tom has
+not yet judged the replacement by ear. No transcript was used to assess it.
+
+`tools/audio/clip-tail-energy-audit.cjs` extends the canonical edge-shape tier with a separate sustained-EOF
+measurement, reusing its 16 kHz mono PCM convention. Speech RMS excludes 10 ms frames below the louder of
+−60 dBFS and 35 dB below the strongest frame; whole-file RMS is also recorded. Flag when the final 50 ms
+is at least **−3 dB relative to speech RMS** and **−35 dBFS absolute**. Café plus 100 deterministic unique
+Tom-006 controls calibrated that boundary: closest control −25.066 dB, median −46.730 dB. All controls
+were unlabelled; this is not a precision estimate. Other voices are uncalibrated. Padding, a fade or a
+missing quiet consonant can evade this fingerprint. A flag is not proof of a missing word.
+[Calibration listening page](https://watson.saysomethingin.app/k/wQafgnfsyCMBr_0ZVQuaIP/d/c4cdabe0).
+
+`masterAudio` now checks newly mastered Tom-006 bytes before storage/swap. The single render route retries
+one measured `TAIL_ENERGY_TRUNCATED` failure through the ordinary provider/spend door, then refuses a
+second failure. Provider and spend refusals are never retried. An unmeasurable ending refuses as
+`TAIL_ENERGY_UNMEASURED`. Failed provider bytes, mastered bytes and the actual trim decision survive under
+`~/ssi-evidence/ssi-dashboard-v7/214-tail/failed/`; a failure to save evidence retains the scratch directory.
+Prepared repairs use `--prepare-replacement`, then `--accept-replacement ID` on the same CLI/route. Acceptance
+checks the uploaded bytes and the expected old key, and uses the existing revision swap. It makes no provider call.
+The public API used by popty.app reported the new guard live at `bc18cfb39` on 5 December at 00:16 UTC.
+
+**Explicit gap: the whole-voice scan is still running.** #208's 4 December QA export has 244,872 rows but
+221,587 distinct object keys. At 00:18:35 UTC, 3,400 had been measured, zero were unmeasured, and café was
+the sole flag. No other clips have been rendered or queued; the final flag count and remaining repairs are
+outstanding. `cs-long-tom006-tail.service` runs in `cs-workers.slice`, with four decoders, a two-core CPU
+ceiling and a 2 GiB memory ceiling. It checkpoints every recording, backs off through service restarts and
+reuses the calibration measurements from the same QA snapshot. This is an overnight scan at the observed rate.
+
+Evidence: `~/ssi-evidence/ssi-dashboard-v7/214-tail/`. `full/summary.json` is the current count;
+`full/measurements.jsonl` contains measured keys, aliases, verdicts and retained suspect files. A stopped
+pass resumes with `node tools/audio/clip-tail-energy-audit.cjs --run full --concurrency 4 --retry-errors
+--seed-run calibration` in that same long-run unit. Finish the scan and inspect/listen to flagged candidates
+before selecting further paid repairs; use the same prepared replacement path and publish candidates before swaps.
+
+Regression files cover measurement, retry limits, refusal propagation, spend accounting, failed-byte retention
+and candidate identity. They were written but not run, as commissioned. Changed JavaScript passed syntax checks.
+The static TTS door check reports 18 findings in four files unchanged from the starting commit; none is introduced here.
+
+## 2026-12-05 — Tom-006 café: stored spans cannot certify complete endings (cs #208·AP)
+
+The reported Portuguese prompt is `por_for_eng:S0151L02U01`, pointing in the 4 December QA copy to
+`d1bc9030-574d-4e65-b50b-45a0c0123131` (Cartesia Tom-006, TTS, created 13 October 08:18:13 UTC,
+revision 1). The #813 English-render ledger records its render and pointer swap. It is not a human take;
+the December human enhancement path does not explain it. Prior #791·O calibrated intro endings, not this prompt.
+
+The bytes fetched through Popty's stream route decode to 2.000 seconds. Whole-file RMS is -16.115 dBFS;
+final-50ms RMS is -16.068 dBFS. Tom hears the last word cut. Yet the stored provider span for `café.`
+is 1.56–1.88 seconds, inside the stored 2.040-second duration. The accented word survives in both text
+and timing metadata. A span-within-duration check therefore cannot clear this known bad clip.
+
+Decision: do not turn duration/span disagreement into a confirmed-cut list, and do not change the generator
+on a guessed cause. The original provider bytes and per-render end-trim decision are unavailable: masterAudio
+removes its temporary inputs in finally and does not persist eosTail in the row. The original cutting stage
+remains an explicit gap. No generator fix, paid render, replacement, content rebind or asset deletion was made.
+A future source comparison must retain raw provider input and the actual trim result through the existing render
+route; replaying the mastered file or adding silence cannot recover missing speech.
+
+`tools/audio/clip-span-audit.cjs` was committed and fast-forwarded to main before use. Whole-voice reads refuse
+anything except the nightly QA database. The 4 December copy contains 244,872 Tom-006 rows: 192,563 within-file,
+31 span-past-file, 52,278 unmeasured. These are row counts, not unique recordings or confirmed cuts. The reported
+café clip is within-file. Evidence and the 31 suspect ids are under
+`~/ssi-evidence/ssi-dashboard-v7/208-cafe/` (`tom006-spans.json`, `span-suspects.json`).
+The audit has regression cases; execution was left off as commissioned. Syntax was checked.
+
+[Original clip and findings](https://watson-1.tail4968cb.ts.net/d/90dfd20c) — original only, no after clip.
+
 ## 2026-12-01 — Popty restarts drain first: one gate in the auto-deploy tick (cs #285)
 
 On 1 Dec the auto-deploy tick restarted all three watson-1 units at 14:15, 14:17 and 14:48 UTC, one per ordinary merge
@@ -1913,3 +2143,8 @@ Popty; unreadable file = no reserve. A person's one-off call is still never refu
 ## 2026-11-30 — a builder that stops mid-course after building seeds restarts itself (cs #558·AM)
 
 **Found:** slk_for_eng stalled at 7 then 8 of 668 on 30 Nov with zero WEEKLY_PACE answers in the course-builder log; the builders met HELD_FOR_REVIEW LEGOs (seeds 5, 7, 8, 11, 12) and ended the run instead of moving on. That books `ended_early`, which nothing restarted — #499·AM's restart covers only `weekly_pace`/`usage_limit`. **Move:** `ended_early`, `background_kill` and `process_gone` now schedule the same automatic restart a minute later (`decideMidCourseResume`, routes/build.cjs), **only when that run built at least one seed** — so every restart moves the count or is the last, and a run that built nothing stays stopped for a person. Human Stop and crashes are unchanged. Better (no human babysitter needed for a skip), simpler (one predicate on the existing sweep), cheaper (a no-progress run never re-spawns).
+
+## 2026-12-08 — the #794·AR works/supervisor/pacing chain is reverted whole and stopped (cs #879·AR)
+
+**Tom, 8 Dec:** Popty building is overseen by Tom himself; nothing of Kai's works manager, the build supervisor or allowance pacing stays on main or prod. Reverted from main after #859·AR's revert: ef563e04a (supervisor policy), 1d65927a3 (supervisor in autoResumeTick), 37d9d5caa (Held stage), 033620e6d + 2226a407f (worklist), b9298bfd6 (allowance pacing, `/jobs` read route). Tree is byte-identical to e96f7c41f. Branches `cs/794-kai-works-manager`, `cs/828-794-b-harden-popty-course-build-`, `cs/845-cs-794-ar-link-b-continued-next-`, `cs/871-794-c-land-supervisor-allowance-` are KEPT for Tom and are NOT to be merged, rebased or re-landed by any job or lander; no link A/B/C follow-on is to be dispatched. Not reverted (pre-dates #859, separate from the supervisor): aab81194a cheap build status / zombie-row settle.
+- **Follow-up (cs #887·AR):** aab81194a (cheap build status / zombie-row settle) is reverted too; services/course-builder and services/shared are byte-identical to aab81194a's parent. Nothing from the #794·AR chain remains on main or prod.

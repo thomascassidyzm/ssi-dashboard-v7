@@ -1,0 +1,598 @@
+{
+  "course_code": "eng_for_tam",
+  "target_lang": "eng",
+  "known_lang": "tam",
+  "known_profile_version": "673f8f2eb99b",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "I don't know.",
+        "I'm not sure.",
+        "Sorry, I don't know."
+      ],
+      "example_known": "எனக்குத் தெரியலையே",
+      "example_target": "Sorry, I don't know.",
+      "why": "English puts the regret in a separate 'sorry' instead of the -ஏ ending; 'I don't know' is learnt as one block."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Sorry?",
+        "I don't understand.",
+        "Pardon?"
+      ],
+      "example_known": "புரியல",
+      "example_target": "Sorry, I don't understand.",
+      "why": "'Sorry?' is the safe English stand-in for என்ன?/ஆங்?, which sound rude if translated as a bare 'What?'."
+    },
+    {
+      "id": "ask_repeat",
+      "target_forms": [
+        "Again, please.",
+        "Can you say that again?",
+        "Sorry, what did you say?"
+      ],
+      "example_known": "இன்னொரு தடவை சொல்லுங்க",
+      "example_target": "Can you say that again, please?",
+      "why": "English carries politeness with 'can you…please' instead of the -ங்க ending, so the whole frame is taught as a chunk."
+    },
+    {
+      "id": "ask_slow",
+      "target_forms": [
+        "Slowly, please.",
+        "Can you speak slowly?",
+        "A bit slower, please."
+      ],
+      "example_known": "கொஞ்சம் மெதுவா பேசுங்க",
+      "example_target": "Can you speak slowly, please?",
+      "why": "'Slowly, please' needs no grammar; the 'can you' frame is the polite upgrade."
+    },
+    {
+      "id": "saying_learning",
+      "target_forms": [
+        "I'm learning English.",
+        "I speak a little English.",
+        "Only a little."
+      ],
+      "example_known": "கொஞ்சம்தான் தெரியும்",
+      "example_target": "I only speak a little English.",
+      "why": "English names the language and the verb 'speak' where Tamil uses an experiencer 'தெரியும்'."
+    },
+    {
+      "id": "checking_understood",
+      "target_forms": [
+        "OK?",
+        "Is that right?",
+        "Do you understand?"
+      ],
+      "example_known": "சரிதானே?",
+      "example_target": "Is that right?",
+      "why": "A rising 'OK?' does the job of சரியா?; 'Is that right?' checks your own accuracy."
+    },
+    {
+      "id": "word_search_filler",
+      "target_forms": [
+        "Um…",
+        "How do you say…?",
+        "What's the word…?"
+      ],
+      "example_known": "அது… என்ன சொல்லுவாங்க?",
+      "example_target": "Um… what's the word?",
+      "why": "English holds the floor with 'um' and a fixed question, not with அது வந்து."
+    },
+    {
+      "id": "backchannel_listening",
+      "target_forms": [
+        "Mm-hm.",
+        "Yeah.",
+        "OK.",
+        "Right."
+      ],
+      "example_known": "ம்ம், சரி சரி",
+      "example_target": "Mm-hm, right.",
+      "why": "Mm-hm transfers directly; a doubled 'OK OK' can sound impatient in English, so use 'right'."
+    },
+    {
+      "id": "polite_ngal",
+      "target_forms": [
+        "please",
+        "Can you…?",
+        "Could you…?"
+      ],
+      "example_known": "வாங்க",
+      "example_target": "Come in, please.",
+      "why": "English has no respectful verb ending; politeness moves into separate words like 'please' and 'could you'."
+    },
+    {
+      "id": "ask_meaning",
+      "target_forms": [
+        "What does … mean?",
+        "How do you say … in English?",
+        "What's this?"
+      ],
+      "example_known": "இதுக்கு என்ன அர்த்தம்?",
+      "example_target": "What does this mean?",
+      "why": "Two fixed frames cover meaning and translation; 'does…mean' is learnt whole, not built."
+    },
+    {
+      "id": "venum_want_need",
+      "target_forms": [
+        "I want…",
+        "I need…",
+        "… please.",
+        "I don't want…"
+      ],
+      "example_known": "எனக்கு ஒரு டீ வேணும்",
+      "example_target": "A tea, please.",
+      "why": "English makes 'I' the subject; 'X, please' is the lowest-load way to ask for something in a shop."
+    },
+    {
+      "id": "enga_where_question",
+      "target_forms": [
+        "Where is…?",
+        "Where's the…?"
+      ],
+      "example_known": "டாய்லெட் எங்க இருக்கு?",
+      "example_target": "Where's the toilet?",
+      "why": "In English 'where' comes first and the verb 'is' comes second, which reverses the Tamil order."
+    },
+    {
+      "id": "evvalavu_cost",
+      "target_forms": [
+        "How much?",
+        "How much is this?",
+        "How much are these?"
+      ],
+      "example_known": "இது எவ்ளோ?",
+      "example_target": "How much is this?",
+      "why": "'How much' maps one-to-one onto எவ்ளோ; English just adds 'is this'."
+    },
+    {
+      "id": "aa_yes_no_suffix",
+      "target_forms": [
+        "Is it…?",
+        "Is this…?",
+        "Do you…?",
+        "statement with rising tone"
+      ],
+      "example_known": "இது சரியா?",
+      "example_target": "Is this right?",
+      "why": "English has no -ஆ suffix; it moves 'is' or adds 'do' to the front, though a rising tone on a statement still works in speech."
+    },
+    {
+      "id": "laamaa_permission",
+      "target_forms": [
+        "Can I…?",
+        "Can we…?",
+        "Is it OK to…?"
+      ],
+      "example_known": "உட்காரலாமா?",
+      "example_target": "Can I sit here?",
+      "why": "'Can I' is one fixed chunk that replaces the -லாமா suffix; the pronoun is required in English."
+    },
+    {
+      "id": "enna_what_happening",
+      "target_forms": [
+        "What happened?",
+        "What's happening?",
+        "What's wrong?"
+      ],
+      "example_known": "என்ன ஆச்சு?",
+      "example_target": "What happened?",
+      "why": "English uses 'happened', not 'became'; 'What's wrong?' covers the concerned use."
+    },
+    {
+      "id": "irukku_illa_existence",
+      "target_forms": [
+        "Do you have…?",
+        "Is there…?",
+        "There's no…",
+        "We have no…"
+      ],
+      "example_known": "பால் இருக்கா?",
+      "example_target": "Do you have milk?",
+      "why": "English shops ask with 'have', not with a bare existential, so 'Do you have' is learnt as a chunk."
+    },
+    {
+      "id": "konjam_softener",
+      "target_forms": [
+        "please",
+        "a bit",
+        "some … please"
+      ],
+      "example_known": "கொஞ்சம் தண்ணி குடுங்க",
+      "example_target": "Some water, please.",
+      "why": "'A little' does not soften in English; 'please' does that job."
+    },
+    {
+      "id": "ungal_imperative_polite",
+      "target_forms": [
+        "Can you…?",
+        "Could you…, please?",
+        "Please…"
+      ],
+      "example_known": "சொல்லுங்க",
+      "example_target": "Can you tell me, please?",
+      "why": "A bare English imperative sounds blunt, so polite requests become 'can you' questions."
+    },
+    {
+      "id": "anna_akka_address",
+      "target_forms": [
+        "Excuse me.",
+        "Excuse me, sir.",
+        "Excuse me, madam."
+      ],
+      "example_known": "அண்ணா, ஒரு நிமிஷம்",
+      "example_target": "Excuse me, sir?",
+      "why": "English does not call strangers brother or sister; 'Excuse me' opens contact politely."
+    },
+    {
+      "id": "enakku_dative_state",
+      "target_forms": [
+        "I'm hungry.",
+        "I'm tired.",
+        "I don't know.",
+        "I don't understand."
+      ],
+      "example_known": "எனக்கு பசிக்குது",
+      "example_target": "I'm hungry.",
+      "why": "English uses 'I' plus 'am' plus an adjective, not 'to-me it hungers'."
+    },
+    {
+      "id": "theriyuma_do_you_know",
+      "target_forms": [
+        "Excuse me, where's…?",
+        "Do you know where … is?"
+      ],
+      "example_known": "ஸ்டேஷன் எங்க இருக்குன்னு தெரியுமா?",
+      "example_target": "Excuse me, do you know where the station is?",
+      "why": "In the embedded question 'is' goes to the end, and 'Excuse me' already adds the softness of தெரியுமா."
+    },
+    {
+      "id": "backchannel_aamaa",
+      "target_forms": [
+        "Yeah.",
+        "Yes.",
+        "Mm-hm.",
+        "Right."
+      ],
+      "example_known": "ஆமா ஆமா",
+      "example_target": "Yeah, right.",
+      "why": "'Yeah' covers ஆமா as continuous agreement."
+    },
+    {
+      "id": "reaction_appadiyaa",
+      "target_forms": [
+        "Really?",
+        "Oh, really?",
+        "Oh no!",
+        "Wow!"
+      ],
+      "example_known": "ஓ அப்படியா!",
+      "example_target": "Oh, really?",
+      "why": "'Really?' maps directly onto அப்படியா/நிஜமாவா; 'Oh no!' covers அய்யோ."
+    },
+    {
+      "id": "tag_illa_la",
+      "target_forms": [
+        "…, right?",
+        "…, isn't it?",
+        "…, yeah?"
+      ],
+      "example_known": "நல்லா இருக்கு, இல்ல?",
+      "example_target": "It's nice, right?",
+      "why": "'Right?' is one invariant tag; English verb-matching tags like 'isn't it' or 'don't you' are heavy to build."
+    },
+    {
+      "id": "emphatic_ae_thaan",
+      "target_forms": [
+        "Exactly!",
+        "That's it!",
+        "That's right.",
+        "This one."
+      ],
+      "example_known": "அதே தான்!",
+      "example_target": "Exactly!",
+      "why": "English marks emphasis with a word or with stress, not with a suffix like -ஏ or -தான்."
+    },
+    {
+      "id": "naanum_too",
+      "target_forms": [
+        "Me too.",
+        "Me neither.",
+        "I think so too."
+      ],
+      "example_known": "நானும்",
+      "example_target": "Me too.",
+      "why": "'Me too' works like -உம; after a negative English switches to 'Me neither'."
+    },
+    {
+      "id": "sari_okay",
+      "target_forms": [
+        "OK.",
+        "All right.",
+        "Fine.",
+        "Sure."
+      ],
+      "example_known": "சரி சரி",
+      "example_target": "OK, sure.",
+      "why": "'OK' already works in Tamil; 'sure' and 'all right' widen the range."
+    },
+    {
+      "id": "soft_disagree_athu_sari_aanaa",
+      "target_forms": [
+        "Yes, but…",
+        "That's true, but…",
+        "Maybe, but…"
+      ],
+      "example_known": "அது சரி, ஆனா…",
+      "example_target": "That's true, but…",
+      "why": "This is a direct one-to-one frame: சரி becomes 'true' and ஆனா becomes 'but'."
+    },
+    {
+      "id": "invite_neenga_enna",
+      "target_forms": [
+        "What do you think?",
+        "And you?",
+        "How about you?"
+      ],
+      "example_known": "நீங்க என்ன சொல்றீங்க?",
+      "example_target": "What do you think?",
+      "why": "English invites an opinion with 'think' rather than 'say'; 'And you?' is the minimal form."
+    },
+    {
+      "id": "attention_paarunga",
+      "target_forms": [
+        "Look,",
+        "Listen,",
+        "You know what?"
+      ],
+      "example_known": "பாருங்க, …",
+      "example_target": "Look, …",
+      "why": "'Look' and 'listen' map directly onto பாருங்க and கேளுங்க; 'You know what?' replaces தெரியுமா?."
+    },
+    {
+      "id": "quotative_nu_reporting",
+      "target_forms": [
+        "He said, \"…\"",
+        "She said that…",
+        "He says…"
+      ],
+      "example_known": "அவன் வரமாட்டேன்னு சொன்னான்",
+      "example_target": "He said, \"I'm not coming.\"",
+      "why": "Quoting the words directly after 'said' avoids English tense back-shifting and keeps the Tamil quotative logic."
+    },
+    {
+      "id": "vocative_address",
+      "target_forms": [
+        "first name",
+        "Hey,",
+        "my friend",
+        "guys"
+      ],
+      "example_known": "டேய், இங்க வா",
+      "example_target": "Hey, come here.",
+      "why": "English shows closeness with names and 'hey' rather than டா/டி; there are no gendered intimacy tags."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_word_order",
+      "label": "Verb before object",
+      "weight": 5,
+      "cue": "\\b(i|you|we|they|he|she) (want|need|have|like|see|eat|buy)\\b",
+      "example": "I want water.",
+      "why": "Tamil is verb-final, so learners say 'I water want'."
+    },
+    {
+      "id": "do_support",
+      "label": "Do-support in questions and negatives",
+      "weight": 5,
+      "cue": "\\b(do|does|did|don't|doesn't|didn't)\\b",
+      "example": "Do you have tea?",
+      "why": "Tamil has no empty auxiliary, so 'do' seems meaningless and gets dropped."
+    },
+    {
+      "id": "articles",
+      "label": "a / an / the",
+      "weight": 4,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I need a doctor.",
+      "why": "Tamil has no articles, so learners omit them or overuse 'one' (ஒரு)."
+    },
+    {
+      "id": "prepositions",
+      "label": "Prepositions before the noun",
+      "weight": 4,
+      "cue": "\\b(in|on|at|to|from|with|for)\\b",
+      "example": "in the bag",
+      "why": "Tamil uses case suffixes after the noun, and English prepositions do not map one-to-one."
+    },
+    {
+      "id": "wh_inversion",
+      "label": "Wh-word first plus inversion",
+      "weight": 4,
+      "cue": "^(what|where|when|why|how|who)\\b",
+      "example": "Where is the bus?",
+      "why": "Tamil keeps the question word in place and the verb at the end."
+    },
+    {
+      "id": "embedded_question",
+      "label": "Embedded question order",
+      "weight": 3,
+      "cue": "\\b(know|tell me) (where|what|when|how|who|if)\\b",
+      "example": "Do you know where it is?",
+      "why": "The -ன்னு habit leads learners to say 'where is it' inside the embedded clause."
+    },
+    {
+      "id": "negative_question_answer",
+      "label": "Yes/no to negative questions",
+      "weight": 3,
+      "cue": "\\b(isn't|aren't|don't|didn't|can't) (you|it|he|she|they)\\b",
+      "example": "Didn't you eat? — No, I didn't.",
+      "why": "Tamil ஆமா agrees with the statement, so 'yes' comes out meaning 'no, I didn't'."
+    },
+    {
+      "id": "have_possession",
+      "label": "Possession with 'have'",
+      "weight": 3,
+      "cue": "\\b(have|has|had)\\b",
+      "example": "I have two children.",
+      "why": "Tamil uses a locative or dative plus 'there is', so 'I have' gets mis-mapped."
+    },
+    {
+      "id": "third_person_s",
+      "label": "Third-person -s",
+      "weight": 2,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She works here.",
+      "why": "The agreement marker is easy to drop, and Tamil gender agreement doesn't help."
+    },
+    {
+      "id": "postnominal_relative",
+      "label": "Relative clause after the noun",
+      "weight": 3,
+      "cue": "\\w+ (who|which) \\w+",
+      "example": "the man who came",
+      "why": "Tamil puts the participle clause before the noun."
+    },
+    {
+      "id": "present_perfect",
+      "label": "Present perfect",
+      "weight": 2,
+      "cue": "\\b(have|has) (been|gone|done|seen|\\w+ed)\\b",
+      "example": "I have eaten.",
+      "why": "The Tamil -இருக்கேன் perfect overlaps only partly, so it gets mixed up with the simple past."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w_merger",
+      "label": "v vs w",
+      "weight": 4,
+      "cue": "[vw]",
+      "example": "very well",
+      "why": "Tamil வ covers both sounds, so 'west' and 'vest' merge."
+    },
+    {
+      "id": "initial_s_cluster",
+      "label": "Initial s-clusters",
+      "weight": 4,
+      "cue": "\\bs[ptkmnlw]",
+      "example": "school",
+      "why": "Learners add a vowel before the cluster, giving 'ischool'."
+    },
+    {
+      "id": "final_consonants",
+      "label": "Final consonants and clusters",
+      "weight": 3,
+      "cue": "(ks|ts|nd|st|ld|nt|pt|kt|sk)\\b",
+      "example": "desk, first",
+      "why": "Tamil words end in vowels or sonorants, so learners add -உ ('desk-u') or drop consonants."
+    },
+    {
+      "id": "f_sound",
+      "label": "f",
+      "weight": 3,
+      "cue": "f|ph",
+      "example": "coffee",
+      "why": "There is no native f, so it becomes p or ph."
+    },
+    {
+      "id": "z_sound",
+      "label": "z",
+      "weight": 3,
+      "cue": "z",
+      "example": "zoo",
+      "why": "There is no native z, so it becomes s or j."
+    },
+    {
+      "id": "initial_voicing",
+      "label": "Initial b/d/g vs p/t/k",
+      "weight": 3,
+      "cue": "\\b[bdgptk]",
+      "example": "bat vs pat",
+      "why": "Tamil stop voicing depends on position, so the contrast at the start of a word is weak."
+    },
+    {
+      "id": "stress_schwa",
+      "label": "Word stress and reduced vowels",
+      "weight": 3,
+      "cue": "(tion|ture|ment|able|ate)\\b",
+      "example": "information",
+      "why": "Tamil is syllable-timed with full vowels, so English stress and schwa are flattened."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th",
+      "weight": 2,
+      "cue": "th",
+      "example": "thank you",
+      "why": "Learners replace it with a dental t or d (த), which is intelligible but marked."
+    },
+    {
+      "id": "alveolar_retroflex",
+      "label": "Retroflex t/d",
+      "weight": 2,
+      "cue": "[td]",
+      "example": "today",
+      "why": "English alveolars are mapped to retroflex ட/ட, which is a strong accent marker."
+    },
+    {
+      "id": "initial_vowel_glide",
+      "label": "Glide before e/o",
+      "weight": 2,
+      "cue": "\\b[eo]",
+      "example": "egg, open",
+      "why": "Initial e becomes 'ye' and o becomes 'wo' ('yegg', 'wopen')."
+    },
+    {
+      "id": "ae_vowel",
+      "label": "æ vs e",
+      "weight": 2,
+      "cue": "\\b\\w*a[bcdgkmnpt]\\b",
+      "example": "bad vs bed",
+      "why": "Tamil has no æ, so 'bad' and 'bed' merge."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "\\b(not|no|never)\\b|n't",
+      "note": "Tamil negates with a final இல்ல or a negative suffix; English needs 'don't/doesn't/didn't' before the verb."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|am|was|were|can|could|will|have|has)\\b",
+      "note": "Tamil only adds -ஆ; English fronts an auxiliary or inserts 'do'."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(am|is|are)\\b|'(m|s|re)\\b",
+      "note": "Tamil drops the present copula ('அவன் டீச்சர்'), so 'is/am/are' gets omitted."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(\\w+ed|went|came|saw|did|was|were|had|said|ate|got)\\b",
+      "note": "Past is familiar as a concept, but irregular forms and 'did + base' in questions trip learners."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|was|were)\\b|\\bthere's\\b",
+      "note": "இருக்கு has no dummy subject; learners say 'Water is there?' instead of 'Is there water?'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|near|behind)\\b",
+      "note": "A single suffix -ல/-இல் splits into in/on/at, which must go before the noun."
+    }
+  },
+  "version": "bb4ac19e200d",
+  "generated": {
+    "stage_key": "47987b94503474b5235157644b0ff08eb30a35199231bc1a36903ae48660ef14",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

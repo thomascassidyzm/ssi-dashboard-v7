@@ -1,0 +1,48 @@
+{
+  "target": "ia, ond hyd yn oed tasai fo isio dw i’n siŵr na fyddai fo’n medru fforddio’r car",
+  "known": "yes, but even if he wanted to I’m sure that he couldn’t afford the car",
+  "decomposition": [
+    {
+      "known": "",
+      "legoId": null,
+      "target": "ia",
+      "isGhost": true
+    },
+    {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+    },
+    {
+      "known": "but",
+      "legoId": "S0307L03",
+      "target": " ond",
+      "isGhost": false
+    },
+    {
+      "known": "even if he wanted to",
+      "legoId": "S1352L01",
+      "target": " hyd yn oed tasai fo isio",
+      "isGhost": false
+    },
+    {
+      "known": "I’m sure",
+      "legoId": "S1340L01",
+      "target": " dw i’n siŵr",
+      "isGhost": false
+    },
+    {
+      "known": "that he couldn’t",
+      "legoId": "S1313L01",
+      "target": " na fyddai fo’n medru",
+      "isGhost": false
+    },
+    {
+      "known": "afford the car",
+      "legoId": "S1315L03",
+      "target": " fforddio’r car",
+      "isGhost": false
+    }
+  ]
+}

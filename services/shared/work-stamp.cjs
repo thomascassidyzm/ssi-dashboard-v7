@@ -55,6 +55,7 @@ const WORK_ROUTE = [
   /^\/api\/audio\/(render|render-batch|regenerate-[a-z-]+|reuse-apply)(\/|$)/,
   /^\/api\/production\/[^/]+\/(edit|edit-batch|regeneration\/trigger(-all)?)$/,
   /^\/api\/admin\/course-edit\/[^/]+\/edit-batch$/,
+  /^\/api\/recording\/enhancement\/batch\/next$/,
   TAKE_ROUTE_RE(),
 ];
 
@@ -116,7 +117,7 @@ function middleware (unit, { dir = STAMP_DIR } = {}) {
   const file = path.join(dir, `${unit}.json`);
   // lastWorkEnd: the end of the last call that RAN (answered < 400). Only it opens the quiet window: a call the
   // route refused (rate cap, spend cap, no identity, bad body) did nothing, so it must not hold a restart.
-  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastWorkEnd: null, lastTakeEnd: null, lastRoute: null, lastWho: null };
+  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastWorkEnd: null, lastForegroundEnd: null, lastTakeEnd: null, lastRoute: null, lastWho: null };
   const save = () => { try { writeJson(file, state); } catch { /* never break a request over a stamp */ } };
   return (req, res, next) => {
     const p = (req.originalUrl || req.url || '').split('?')[0];
@@ -133,7 +134,10 @@ function middleware (unit, { dir = STAMP_DIR } = {}) {
     const end = () => {
       if (done) return; done = true;
       state.inFlight = Math.max(0, state.inFlight - 1); state.lastEnd = new Date().toISOString();
-      if (res.statusCode < 400) state.lastWorkEnd = state.lastEnd;
+      if (res.statusCode < 400) {
+        state.lastWorkEnd = state.lastEnd;
+        if (p !== '/api/recording/enhancement/batch/next') state.lastForegroundEnd = state.lastEnd;
+      }
       if (isTake) state.lastTakeEnd = state.lastEnd;
       save();
     };
@@ -150,7 +154,7 @@ function pidAlive (pid) {
  * {busy, reasons[]} — pure given its injected readers, so a test can hold it still.
  * stamps: [{unit, pid, inFlight, lastStart, lastEnd, lastRoute}]; holds: [{name, reason, until, unit}].
  */
-function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = pidAlive, unitActive = () => false, draining = null }) {
+function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = pidAlive, unitActive = () => false, draining = null, foregroundOnly = false }) {
   const reasons = [];
   let holdActive = false;
   // Gate shut long enough that nothing admitted before it can still be on its way in: only in-flight work counts.
@@ -168,7 +172,8 @@ function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = p
       continue;
     }
     // A stamp written by this code carries lastWorkEnd (null until a call has run); an older process's stamp does not.
-    const last = 'lastWorkEnd' in s ? ts(s.lastWorkEnd) : Math.max(ts(s.lastEnd), ts(s.lastStart));
+    const last = foregroundOnly && 'lastForegroundEnd' in s ? ts(s.lastForegroundEnd) :
+      'lastWorkEnd' in s ? ts(s.lastWorkEnd) : Math.max(ts(s.lastEnd), ts(s.lastStart));
     if (last && now - last < quietMs) reasons.push(`${s.unit}: render/apply call ${Math.round((now - last) / 1000)} s ago (${s.lastRoute}${by}); quiet after ${Math.round(quietMs / 60000)} min`);
   }
   for (const h of holds) {
@@ -190,10 +195,10 @@ function readDirJson (dir) {
 }
 
 /** Live read of the stamp dir. `unitActive(unit)` is supplied by the caller (it knows systemctl scope). */
-function drainState ({ dir = STAMP_DIR, now = Date.now(), quietMs = QUIET_MS, unitActive } = {}) {
+function drainState ({ dir = STAMP_DIR, now = Date.now(), quietMs = QUIET_MS, unitActive, foregroundOnly = false } = {}) {
   const stamps = readDirJson(dir).filter((s) => s.name !== 'draining').map((s) => ({ unit: s.name, ...s }));
   const holds = readDirJson(path.join(dir, 'holds'));
-  return judge({ stamps, holds, now, quietMs, unitActive, draining: readDraining({ dir, now }) });
+  return judge({ stamps, holds, now, quietMs, unitActive, foregroundOnly, draining: readDraining({ dir, now }) });
 }
 
 module.exports = { middleware, drainState, judge, isWorkRequest, isDryRun, writeJson, readDraining, markDraining, clearDraining, STAMP_DIR, QUIET_MS, WORK_ROUTE, TAKE_ROUTE, TAKE_QUIET_MS, TAKE_HOLD_MAX_MS, RETRY_AFTER_S };

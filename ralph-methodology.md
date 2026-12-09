@@ -1033,7 +1033,7 @@ USE:
 - BUILD: `- known → target` (no periods, no scores, fragments OK)
 - USE: `- known。 → target. [score]` (periods, scores 5-9, complete sentences)
 - Components line for M-LEGOs only
-- Submit: `curl -s -X POST "http://localhost:3471/api/seed/complete?course={code}" -H "Content-Type: text/markdown" --data-binary @/tmp/seedN.md`
+- Submit: `curl -s -X POST "http://localhost:3471/api/seed/complete?course={code}" -H "Content-Type: text/markdown" --data-binary @/tmp/{code}/seedN.md` (each course in its own /tmp/{code}/ folder)
 
 ---
 

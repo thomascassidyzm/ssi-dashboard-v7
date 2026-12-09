@@ -1,0 +1,527 @@
+{
+  "course_code": "ara_eg_for_eng",
+  "target_lang": "ara",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "مش عارف",
+        "مش عارفة",
+        "معرفش"
+      ],
+      "example_known": "I don't know where it is.",
+      "example_target": "مش عارف هو فين.",
+      "why": "One fixed chunk, مش + participle, covers every 'I don't know' and 'no idea' with no verb conjugation."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "نعم؟",
+        "إيه؟",
+        "مش فاهم",
+        "مش فاهمة",
+        "مفهمتش"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "آسف، مش فاهم.",
+      "why": "نعم؟ is a polite 'pardon?' and مش فاهم reuses the same مش pattern learnt for not knowing."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "تاني؟",
+        "معلش، تاني؟",
+        "ممكن تقولها تاني؟"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "ممكن تقولها تاني؟",
+      "why": "A bare تاني؟ ('again?') does the job, and ممكن frames it politely the way 'could you' does."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "بالراحة",
+        "بالراحة شوية",
+        "ممكن تتكلم بالراحة؟"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "بالراحة لو سمحت.",
+      "why": "بالراحة ('easy, gently') is the everyday way to ask for a slower pace, so no comparative is needed."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "أنا لسه بتعلم",
+        "عربيتي مش كويسة",
+        "شوية بس"
+      ],
+      "example_known": "I'm still learning, my Arabic isn't very good.",
+      "example_target": "أنا لسه بتعلم، عربيتي مش كويسة.",
+      "why": "Two fixed chunks that Egyptians hear constantly and that reliably invite patience."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "ده اسمه إيه؟",
+        "إزاي أقول ... بالعربي؟",
+        "بيقولوا إيه على ...؟"
+      ],
+      "example_known": "What's that called?",
+      "example_target": "ده اسمه إيه؟",
+      "why": "'This, its name what?' lets the learner point and ask without knowing the word."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "فاهمني؟",
+        "صح؟",
+        "مظبوط؟"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "فاهمني؟",
+      "why": "A single word with rising intonation checks understanding, the same way a bare 'right?' does."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "يعني",
+        "بص",
+        "أصل",
+        "إمم"
+      ],
+      "example_known": "Um, I mean, it's far.",
+      "example_target": "يعني... هو بعيد.",
+      "why": "يعني is the universal Egyptian filler and holds the turn exactly like 'like' or 'I mean'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "يعني إيه ...؟",
+        "يعني إيه؟"
+      ],
+      "example_known": "What does 'khalas' mean?",
+      "example_target": "يعني إيه خلاص؟",
+      "why": "The same يعني plus إيه gives 'means what?', a reusable frame for any word."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "ممكن ...؟",
+        "عايز",
+        "عايزة"
+      ],
+      "example_known": "Can I have a coffee, please?",
+      "example_target": "ممكن قهوة لو سمحت؟",
+      "why": "ممكن + noun needs no verb and is the polite default, while عايز is the plain 'I want'."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "... فين؟",
+        "فيه ... هنا؟"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "المحطة فين؟",
+      "why": "Say the noun, then فين. There is no 'is', and the question word comes last."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "بكام؟",
+        "ده بكام؟",
+        "دي بكام؟"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "ده بكام؟",
+      "why": "بكام ('for how much') is the fixed shop phrase, and pointing with ده is enough."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "ممكن أ...؟",
+        "ينفع أ...؟"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "ممكن أقعد هنا؟",
+      "why": "ممكن + أ-verb is one frame for can I, may I and is it OK."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "فيه إيه؟",
+        "إيه اللي بيحصل؟",
+        "إيه الأخبار؟"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "فيه إيه؟",
+      "why": "'There is what?' is short, very common and reuses the existential فيه."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "لو سمحت",
+        "لو سمحتي",
+        "شكراً",
+        "متشكر",
+        "ولا يهمك",
+        "مفيش مشكلة"
+      ],
+      "example_known": "Thanks, no worries.",
+      "example_target": "شكراً، مفيش مشكلة.",
+      "why": "Fixed chunks. Only لو سمحت/سمحتي changes with the listener's gender."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "لازم",
+        "محتاج",
+        "محتاجة"
+      ],
+      "example_known": "I need to go.",
+      "example_target": "لازم أمشي.",
+      "why": "لازم never changes and works like 'have to', while محتاج + noun covers 'need a thing'."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "الساعة كام؟",
+        "إمتى؟",
+        "قد إيه؟"
+      ],
+      "example_known": "When does it open?",
+      "example_target": "بيفتح إمتى؟",
+      "why": "Put the verb first and the question word last. There is no 'does' to build."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "آه",
+        "أيوه",
+        "بالظبط",
+        "طبعاً",
+        "أكيد"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "آه، بالظبط.",
+      "why": "Single words map one-to-one onto yeah, exactly and sure."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "آه آه",
+        "بجد؟",
+        "فاهم",
+        "ماشي"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "بجد؟",
+      "why": "Short tokens keep the speaker going, and بجد؟ is the go-to 'really?'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "يا خبر!",
+        "حلو!",
+        "جميل!",
+        "تحفة!",
+        "يا سلام!"
+      ],
+      "example_known": "Oh no!",
+      "example_target": "يا خبر!",
+      "why": "Fixed exclamations carry the emotion and need no grammar."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "مش كده؟",
+        "صح؟"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "الجو حر، مش كده؟",
+      "why": "One invariant tag replaces English's many auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "أنا شايف إن",
+        "أنا شايفة إن",
+        "أعتقد",
+        "في رأيي"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "أنا شايف إنه كويس.",
+      "why": "'I see that…' is the natural Egyptian 'I think', and it is a single frame."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "وأنا كمان",
+        "ولا أنا"
+      ],
+      "example_known": "Me too.",
+      "example_target": "وأنا كمان.",
+      "why": "Two fixed chunks, one for agreeing with a positive and one for a negative."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "شوية",
+        "يمكن",
+        "حاجة زي",
+        "بس"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "هو غالي شوية.",
+      "why": "شوية goes after the word, much like tacking on 'a bit'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "وإنت؟",
+        "وإنتي؟",
+        "إنت رأيك إيه؟"
+      ],
+      "example_known": "What do you think?",
+      "example_target": "إنت رأيك إيه؟",
+      "why": "'You, your opinion what?' passes the turn back, and وإنت؟ is the minimal version."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "مش أوي",
+        "آه، بس...",
+        "ممكن، بس...",
+        "مش عارف بقى"
+      ],
+      "example_known": "Yeah, but it's far.",
+      "example_target": "آه، بس هو بعيد.",
+      "why": "آه بس mirrors 'yeah but' exactly, and مش أوي is 'not really'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "طب",
+        "المهم",
+        "على فكرة",
+        "أصلاً",
+        "آه"
+      ],
+      "example_known": "Anyway, let's go.",
+      "example_target": "المهم، يلا بينا.",
+      "why": "المهم works as 'anyway', and على فكرة is a direct 'by the way'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "no_present_copula",
+      "label": "No 'is/am/are'",
+      "weight": 4,
+      "cue": "^(أنا|إنت|إنتي|هو|هي|إحنا|إنتو|هم)\\s",
+      "example": "أنا تعبان",
+      "why": "English speakers hunt for a missing 'am', freeze, or invent a verb."
+    },
+    {
+      "id": "gender_you",
+      "label": "Gendered 'you' and participles",
+      "weight": 4,
+      "cue": "(إنتي|عايزة|عارفة|فاهمة|سمحتي)",
+      "example": "إنتي عايزة إيه؟",
+      "why": "English has one 'you', so the -a/-i endings are missed or misapplied."
+    },
+    {
+      "id": "circumfix_negation",
+      "label": "ma-…-sh wraps the verb",
+      "weight": 4,
+      "cue": "م\\S+ش(\\s|$)",
+      "example": "مفهمتش",
+      "why": "The negation is split around the verb, unlike a single preceding 'not'."
+    },
+    {
+      "id": "bi_present",
+      "label": "bi- present prefix",
+      "weight": 3,
+      "cue": "(^|\\s)ب[يتن]\\S+",
+      "example": "بيفتح إمتى؟",
+      "why": "The bi- prefix marks ongoing or habitual action and is easily misheard as 'with/in'."
+    },
+    {
+      "id": "ha_future",
+      "label": "ha- future prefix",
+      "weight": 3,
+      "cue": "(^|\\s)ه[يتنا]\\S{2,}",
+      "example": "هروح بكرة",
+      "why": "The future is a one-letter prefix, not a separate 'will', so it is easy to miss."
+    },
+    {
+      "id": "wh_final",
+      "label": "Question word at the end",
+      "weight": 3,
+      "cue": "(فين|إمتى|إيه|كام)؟?$",
+      "example": "المحطة فين؟",
+      "why": "English puts wh-words first, so learners front them unnaturally."
+    },
+    {
+      "id": "pronoun_suffixes",
+      "label": "Possessive and object suffixes",
+      "weight": 3,
+      "cue": "\\S+(ني|ها|نا|كم|هم)(\\s|$)",
+      "example": "فاهمني؟",
+      "why": "'Me/my/her' are endings glued to words, not separate pronouns."
+    },
+    {
+      "id": "have_with_preposition",
+      "label": "'Have' via عند/مع",
+      "weight": 3,
+      "cue": "(عند|مع)(ي|ك|ه|ها|نا|كم|هم)",
+      "example": "عندي سؤال",
+      "why": "'At-me a question' replaces the verb 'have', which English speakers expect."
+    },
+    {
+      "id": "ta_marbuta_t",
+      "label": "Feminine -a becomes -t before suffixes",
+      "weight": 2,
+      "cue": "ت(ي|ك|ه|نا)(\\s|$)",
+      "example": "عربيتي",
+      "why": "عربية turns into عربيتي, so learners don't recognise the base word."
+    },
+    {
+      "id": "intonation_questions",
+      "label": "Yes/no by intonation only",
+      "weight": 1,
+      "cue": "؟$",
+      "example": "إنت مصري؟",
+      "why": "There is no 'do/are' inversion, and the rising tone is the only signal."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "ayn",
+      "label": "ع pharyngeal",
+      "weight": 4,
+      "cue": "ع",
+      "example": "عارف",
+      "why": "There is no English equivalent, and learners drop it or turn it into a vowel."
+    },
+    {
+      "id": "haa",
+      "label": "ح voiceless pharyngeal",
+      "weight": 4,
+      "cue": "ح",
+      "example": "حلو",
+      "why": "It gets merged with plain h, which changes meaning."
+    },
+    {
+      "id": "emphatics",
+      "label": "Emphatic consonants",
+      "weight": 3,
+      "cue": "[صضطظ]",
+      "example": "بالظبط",
+      "why": "The backed tongue root and the darkened vowels around it are unfamiliar."
+    },
+    {
+      "id": "khaa",
+      "label": "خ velar fricative",
+      "weight": 3,
+      "cue": "خ",
+      "example": "يا خبر",
+      "why": "English has no 'ch' as in Scottish loch, so it comes out as k."
+    },
+    {
+      "id": "ghayn",
+      "label": "غ voiced fricative",
+      "weight": 3,
+      "cue": "غ",
+      "example": "غالي",
+      "why": "It is a gargled r-like sound that English speakers render as g."
+    },
+    {
+      "id": "qaf_glottal",
+      "label": "ق said as a glottal stop",
+      "weight": 3,
+      "cue": "ق",
+      "example": "قهوة",
+      "why": "The spelling suggests q or k, but Cairenes say ʔahwa."
+    },
+    {
+      "id": "gemination",
+      "label": "Doubled consonants",
+      "weight": 3,
+      "cue": "ّ",
+      "example": "حمّام",
+      "why": "English doesn't hold consonants, and length changes meaning."
+    },
+    {
+      "id": "hamza",
+      "label": "Glottal stop as a consonant",
+      "weight": 2,
+      "cue": "[أإءئؤ]",
+      "example": "أيوه",
+      "why": "English uses glottal stops only incidentally, never as a contrastive consonant."
+    },
+    {
+      "id": "sun_letters",
+      "label": "Article assimilation",
+      "weight": 2,
+      "cue": "ال[تثدذرزسشصضطظلن]",
+      "example": "الساعة",
+      "why": "ال becomes is- or iš-, not 'al-', so reading the letters misleads."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped/trilled r",
+      "weight": 2,
+      "cue": "ر",
+      "example": "بكرة",
+      "why": "The English approximant r sounds foreign, and r between vowels must be tapped."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Long vs short vowels",
+      "weight": 2,
+      "cue": "[اوي]",
+      "example": "شايف",
+      "why": "Length is contrastive, and English reduces unstressed vowels to schwa."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "(مش|م\\S+ش(\\s|$))",
+      "note": "Two systems: مش before adjectives, participles and future verbs, and ma-…-sh wrapped around past/present verbs."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "؟",
+      "note": "Intonation only, with no auxiliary or inversion, so it is easier than English."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "^(أنا|إنت|إنتي|هو|هي|إحنا|إنتو|هم)\\s",
+      "note": "There is no present 'be'. The structure is easy once accepted, but learners keep looking for 'is'."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\S+(ت|نا|توا|وا)(\\s|$)",
+      "note": "Suffix conjugation by person (-t, -na, -u) and vowel patterns unlike English -ed."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(فيه|مفيش)",
+      "note": "فيه/مفيش is a fixed 'there is/isn't' that maps well once learnt."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "(فين|في |هنا|هناك)",
+      "note": "There is no verb: 'the station where?' and 'he in the house', with فين placed at the end."
+    }
+  },
+  "version": "8ca09af492ff",
+  "generated": {
+    "stage_key": "8dbf0f7bcdaf9b6923f6e46cee87a9ece55f35bec83b307acf8d9ae8aa64975c",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

@@ -1,0 +1,117 @@
+{
+ "event_id": "b66f5ae2-da60-4180-b1d6-96c4bd908639",
+ "undo_file_on_popty": "2026-12-07T10-59-41-578Z-b66f5ae2-da60-4180-b1d6-96c4bd908639.json",
+ "rows": [
+  {
+   "key": "S0668L01U05",
+   "id": "fry_for_eng:S0668L01U05",
+   "seed": 668,
+   "known": "I heard that you'll all be able to go with her",
+   "old": "ik haw heard, dat jim allegearre mei har gean kinne",
+   "new": "ik haw heard, dat jim allegearre mei har meigean kinne",
+   "target1_before": null,
+   "known_audio": "ac79df02-d30b-4a64-a0f6-162a6b88654e"
+  },
+  {
+   "key": "S0034L01U02",
+   "id": "fry_for_eng:S0034L01U02",
+   "seed": 34,
+   "known": "I must go and he doesn't want to go with me",
+   "old": "ik moat gean en hy wol net mei my gean",
+   "new": "ik moat gean en hy wol net mei my meigean",
+   "target1_before": "79057920-4250-4cac-9d16-594c9debe551",
+   "known_audio": "888915fe-bb53-4d27-b07c-7a8e4ccef7c1"
+  },
+  {
+   "key": "S0639L02U05",
+   "id": "fry_for_eng:S0639L02U05",
+   "seed": 639,
+   "known": "I want to go with you, sir",
+   "old": "ik wol mei jo gean, menear",
+   "new": "ik wol mei jo meigean, menear",
+   "target1_before": null,
+   "known_audio": "31265f9d-d9b1-4e5e-81c1-d9998af6f03d"
+  },
+  {
+   "key": "S0665L01U02",
+   "id": "fry_for_eng:S0665L01U02",
+   "seed": 665,
+   "known": "do you all want to go with me?",
+   "old": "wolle jim allegearre mei my gean?",
+   "new": "wolle jim allegearre mei my meigean?",
+   "target1_before": null,
+   "known_audio": "d36aa943-237e-442b-b507-d6164ddcb8ca"
+  },
+  {
+   "key": "S0650L01U02",
+   "id": "fry_for_eng:S0650L01U02",
+   "seed": 650,
+   "known": "do you want to go with me, madam?",
+   "old": "wolle jo mei my gean, mefrou?",
+   "new": "wolle jo mei my meigean, mefrou?",
+   "target1_before": null,
+   "known_audio": "edd5ec4f-771a-4968-a8a6-4f132c7956ee"
+  },
+  {
+   "key": "S0656L01B03",
+   "id": "fry_for_eng:S0656L01B03",
+   "seed": 656,
+   "known": "to go with you all",
+   "old": "mei jim allegearre gean",
+   "new": "mei jim allegearre meigean",
+   "target1_before": null,
+   "known_audio": "f854ac5c-2ddb-474e-8d31-12bcd01ef915"
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0656L01B03",
+   "set": {
+    "target_text": "mei jim allegearre gean"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0650L01U02",
+   "set": {
+    "target_text": "wolle jo mei my gean, mefrou?"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0665L01U02",
+   "set": {
+    "target_text": "wolle jim allegearre mei my gean?"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0639L02U05",
+   "set": {
+    "target_text": "ik wol mei jo gean, menear"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0034L01U02",
+   "set": {
+    "target_text": "ik moat gean en hy wol net mei my gean",
+    "target1_audio_id": "79057920-4250-4cac-9d16-594c9debe551"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0668L01U05",
+   "set": {
+    "target_text": "ik haw heard, dat jim allegearre mei har gean kinne"
+   },
+   "restore": true
+  }
+ ]
+}

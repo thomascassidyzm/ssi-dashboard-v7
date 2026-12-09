@@ -87,6 +87,9 @@ function batchChars(items) {
 
 /** An error from renderOne, as the per-call /render answers it. */
 function itemError(e) {
+  return { ...itemErrorBase(e), ...(e && e.textMismatch ? { textMismatch: e.textMismatch } : {}) }   // cs #484·AQ: the warning rides the refusal
+}
+function itemErrorBase(e) {
   if (e && e.status && e.code) return { status: e.status, code: e.code, error: e.message }
   if (e && e.code === 'RERECORD_NOT_PERMITTED') return { status: 403, code: e.code, error: e.message }
   const refused = /\(402\)/.test(String(e && e.message))

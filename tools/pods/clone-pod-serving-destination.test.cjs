@@ -99,6 +99,14 @@ describe('serviceRefusal — a destination slug the player serves', () => {
     expect(serviceRefusal(serving())).toMatch(/--serve-now/)
   })
 
+  it('lets a new serving-slug pod onto a course no learner can reach (hidden, measured zero)', () => {
+    expect(serviceRefusal(serving({ destExists: false, destVisibility: null, learnersOnCourse: 0, learnersOnDestPod: 0, courseHidden: true }))).toBeNull()
+  })
+
+  it('still refuses a hidden course when the learner count is unavailable', () => {
+    expect(serviceRefusal(serving({ destExists: false, destVisibility: null, learnersOnCourse: null, learnersOnDestPod: null, courseHidden: true }))).toBeTruthy()
+  })
+
   it('lets --serve-now through, deliberately', () => {
     expect(serviceRefusal(serving({ serveNow: true }))).toBeNull()
   })

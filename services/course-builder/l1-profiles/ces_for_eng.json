@@ -1,0 +1,536 @@
+{
+  "course_code": "ces_for_eng",
+  "target_lang": "ces",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Nevím.",
+        "Nevím jistě.",
+        "Netuším."
+      ],
+      "example_known": "I don't know, I'm not sure.",
+      "example_target": "Nevím, nevím jistě.",
+      "why": "One fixed verb form 'nevím' covers every 'don't know' and needs no subject pronoun."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Promiňte?",
+        "Nerozumím.",
+        "Prosím?"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Promiňte? Nerozumím.",
+      "why": "'Prosím?' and 'Promiňte?' do the job of 'pardon?', and 'nerozumím' is a single word."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Můžete to zopakovat?",
+        "Ještě jednou, prosím."
+      ],
+      "example_known": "Could you say that again? One more time, please.",
+      "example_target": "Můžete to zopakovat? Ještě jednou, prosím.",
+      "why": "'Ještě jednou' is a chunk the learner can say without building a sentence."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Pomaleji, prosím.",
+        "Můžete mluvit pomaleji?"
+      ],
+      "example_known": "Could you slow down? Slower, please.",
+      "example_target": "Můžete mluvit pomaleji? Pomaleji, prosím.",
+      "why": "Czech says 'speak more slowly'; the adverb 'pomaleji' plus 'prosím' is enough."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Učím se česky.",
+        "Mluvím jen trochu česky."
+      ],
+      "example_known": "I'm learning, I speak just a little Czech.",
+      "example_target": "Učím se, mluvím jen trochu česky.",
+      "why": "'Česky' is an adverb, so there are no case endings, and 'se' teaches the reflexive early."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Jak se řekne…?",
+        "Jak se tomu říká?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Jak se řekne 'fork'?",
+      "why": "'Jak se řekne' is a fixed frame, and the missing word can stay in English."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Rozumíte?",
+        "Je to správně?",
+        "…, ne?"
+      ],
+      "example_known": "Is that right? Do you understand?",
+      "example_target": "Je to správně? Rozumíte?",
+      "why": "These are single verbs or fixed frames asked with rising intonation, with no do-support."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "no",
+        "tak",
+        "ehm",
+        "prostě",
+        "jako"
+      ],
+      "example_known": "Well, I mean, it's good.",
+      "example_target": "No, prostě je to dobré.",
+      "why": "'No' (meaning 'well', not 'no') and 'prostě' are the natural turn-holders; English 'um' sounds foreign."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Co to znamená?",
+        "Co je to?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Co to znamená?",
+      "why": "A fixed three-word chunk with no auxiliary verb."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Dám si…",
+        "Chtěl bych… / Chtěla bych…",
+        "Můžu dostat…?"
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Dám si kávu, prosím.",
+      "why": "'Dám si' is the natural ordering verb and avoids the gendered conditional 'chtěl/chtěla bych'."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Kde je…?",
+        "Je tady někde…?"
+      ],
+      "example_known": "Where's the station? Is there a shop around here?",
+      "example_target": "Kde je nádraží? Je tady někde obchod?",
+      "why": "The noun stays in the nominative after 'kde je', so no case work is needed."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Kolik to stojí?",
+        "Kolik?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Kolik to stojí?",
+      "why": "A fixed chunk for every price question."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Můžu…?",
+        "Můžu si…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Můžu si sem sednout?",
+      "why": "'Můžu' plus an infinitive mirrors 'can I' and covers 'may I' and 'is it OK if'."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Co se děje?",
+        "Co je nového?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Co se děje?",
+      "why": "A fixed reflexive chunk that covers both 'what's happening' and 'what's going on'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "prosím",
+        "děkuju",
+        "díky",
+        "není zač",
+        "to nic"
+      ],
+      "example_known": "A coffee, please. Thanks! No worries.",
+      "example_target": "Kávu, prosím. Díky! To nic.",
+      "why": "'Prosím' also serves as 'here you are' and 'pardon?'; 'to nic' answers an apology."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Potřebuju…",
+        "Musím…"
+      ],
+      "example_known": "I need a ticket, I have to go.",
+      "example_target": "Potřebuju lístek, musím jít.",
+      "why": "'Potřebuju' takes a noun and 'musím' takes an infinitive, the same split as in English."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "V kolik…?",
+        "Kdy…?",
+        "Jak dlouho…?"
+      ],
+      "example_known": "What time does it open? How long does it take?",
+      "example_target": "V kolik to otvírá? Jak dlouho to trvá?",
+      "why": "'V kolik' ('at how much') is the clock-time question; there is no 'what time' calque."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "jo",
+        "ano",
+        "přesně",
+        "jasně",
+        "určitě"
+      ],
+      "example_known": "Yeah, exactly. Sure.",
+      "example_target": "Jo, přesně. Jasně.",
+      "why": "Single-word agreement tokens, with 'jo' as the everyday 'yeah'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "hm",
+        "jo",
+        "aha",
+        "fakt?",
+        "chápu"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "Fakt? Aha, chápu.",
+      "why": "'Aha' means 'I see', and 'fakt?' is the natural 'really?'."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "ty jo",
+        "páni",
+        "super",
+        "to je škoda",
+        "jejda"
+      ],
+      "example_known": "Wow, that's great! Oh no, that's a shame.",
+      "example_target": "Ty jo, to je super! Jejda, to je škoda.",
+      "why": "'To je + word' is one frame that carries most reactions."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, že?",
+        "…, že jo?",
+        "…, ne?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Je zima, že?",
+      "why": "One invariant tag replaces every English auxiliary-plus-pronoun tag."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Myslím, že…",
+        "Podle mě…"
+      ],
+      "example_known": "I think it's good. In my opinion it's expensive.",
+      "example_target": "Myslím, že je to dobré. Podle mě je to drahé.",
+      "why": "'Že' is required after 'myslím', unlike optional English 'that'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Já taky.",
+        "Já taky ne.",
+        "Taky."
+      ],
+      "example_known": "Me too. Me neither.",
+      "example_target": "Já taky. Já taky ne.",
+      "why": "'Taky' plus 'ne' covers 'me neither' and 'so do I' without inversion."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "trochu",
+        "asi",
+        "možná",
+        "jenom",
+        "tak nějak"
+      ],
+      "example_known": "It's maybe a bit expensive.",
+      "example_target": "Je to asi trochu drahé.",
+      "why": "These are invariant particles dropped into the clause, with no grammar change."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "A vy?",
+        "A ty?",
+        "Co myslíte?"
+      ],
+      "example_known": "I'm fine. And you?",
+      "example_target": "Mám se dobře. A vy?",
+      "why": "'A vy?' hands the turn back in two words; choose 'vy' with strangers."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Ani ne.",
+        "Nevím…",
+        "No, možná.",
+        "Jo, ale…"
+      ],
+      "example_known": "Not really. Yeah, but it's expensive.",
+      "example_target": "Ani ne. Jo, ale je to drahé.",
+      "why": "'Ani ne' is the idiomatic 'not really'; 'jo, ale' maps directly onto 'yeah, but'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "tak",
+        "no",
+        "vlastně",
+        "mimochodem",
+        "jinak"
+      ],
+      "example_known": "By the way, I'm actually here for the first time.",
+      "example_target": "Mimochodem, jsem tady vlastně poprvé.",
+      "why": "These are invariant particles; 'vlastně' is the very frequent 'actually'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "case_endings",
+      "label": "Noun case endings",
+      "weight": 4,
+      "cue": "(ou|ách|ech|ům|ami|ovi)\\b",
+      "example": "Dám si kávu.",
+      "why": "The same noun changes its ending by role, so 'káva', 'kávu' and 'kávy' all sound like different words."
+    },
+    {
+      "id": "clitic_second_position",
+      "label": "Clitics in second position",
+      "weight": 4,
+      "cue": "\\b(jsem|jsi|jsme|jste) (se|si)\\b|\\b(se|si) (mi|ti|mu)\\b",
+      "example": "Jmenuju se Tom.",
+      "why": "Small words like 'se', 'mi' and 'jsem' must sit second in the clause, an order English has no rule for."
+    },
+    {
+      "id": "libit_se_inversion",
+      "label": "Inverted 'like'",
+      "weight": 4,
+      "cue": "\\b(líbí|chutná)\\b",
+      "example": "Líbí se mi to.",
+      "why": "The liked thing is the subject and the person is in the dative ('it pleases me'), so learners reverse the roles."
+    },
+    {
+      "id": "gendered_forms",
+      "label": "Speaker gender in verbs",
+      "weight": 4,
+      "cue": "\\b\\w+(l|la) bych\\b|\\bbyl(a|o|i|y)?\\b",
+      "example": "Chtěla bych kávu.",
+      "why": "Past and conditional forms change with the speaker's gender, which English never marks."
+    },
+    {
+      "id": "verb_aspect",
+      "label": "Aspect pairs",
+      "weight": 3,
+      "cue": "\\b(u|na|vy|za|do|při)(dělat|dělám|psat|píšu|pít|piju|volat|volám)\\b",
+      "example": "Zavolám zítra.",
+      "why": "Two verbs exist for one English verb, and a perfective 'present' form actually means future."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Dropped subject pronouns",
+      "weight": 2,
+      "cue": "(ím|ám|uju|eme|íme)\\b",
+      "example": "Mluvím česky.",
+      "why": "The verb ending carries the person, so English speakers look for a missing 'I' or overuse 'já'."
+    },
+    {
+      "id": "reflexive_verbs",
+      "label": "Reflexive se/si",
+      "weight": 3,
+      "cue": "\\b(se|si)\\b",
+      "example": "Učím se.",
+      "why": "Many everyday verbs require 'se' or 'si' with no English equivalent, and it is easy to drop."
+    },
+    {
+      "id": "multiple_negation",
+      "label": "Obligatory double negation",
+      "weight": 3,
+      "cue": "\\bni(kdo|c|kdy|kde|jak)\\b",
+      "example": "Nikdo nic neví.",
+      "why": "'Nobody knows nothing' is correct Czech and reads to English speakers like an error."
+    },
+    {
+      "id": "ty_vy",
+      "label": "Formal vs informal you",
+      "weight": 2,
+      "cue": "\\b(vy|vám|vás|ty|tě|tobě)\\b|(áte|íte|ete)\\b",
+      "example": "Máte čas?",
+      "why": "Each verb needs a different ending for polite 'vy' and familiar 'ty'."
+    },
+    {
+      "id": "number_agreement",
+      "label": "Numbers change the noun",
+      "weight": 3,
+      "cue": "\\b(dva|dvě|tři|čtyři|pět|šest|sedm|osm|devět|deset)\\b",
+      "example": "jedno pivo, dvě piva, pět piv",
+      "why": "The noun form depends on the number (1 / 2–4 / 5+), which English's plain plural doesn't prepare for."
+    },
+    {
+      "id": "motion_verbs",
+      "label": "Go on foot vs by vehicle",
+      "weight": 2,
+      "cue": "\\b(jdu|jedu|jít|jet|půjdu|pojedu)\\b",
+      "example": "Jedu do Prahy.",
+      "why": "English 'go' splits into 'jít' (walk) and 'jet' (ride or drive)."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "r_hacek",
+      "label": "ř",
+      "weight": 5,
+      "cue": "ř",
+      "example": "tři",
+      "why": "A trilled r with simultaneous friction; English has nothing close, and it appears in basic words."
+    },
+    {
+      "id": "syllabic_rl",
+      "label": "Vowelless syllables",
+      "weight": 4,
+      "cue": "[bcdfghkmnpstvzčďňšťž][rl][bcdfghkmnpstvzčďňšťž]",
+      "example": "čtvrt",
+      "why": "'r' and 'l' act as the vowel, so English speakers insert a schwa."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "Word-initial clusters",
+      "weight": 3,
+      "cue": "\\b(ps|pt|kd|jm|mn|zd|vš|čt|kt|zm|sc)",
+      "example": "kde",
+      "why": "Onsets like 'kd' and 'čt' are illegal in English and get a vowel inserted or a consonant dropped."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Phonemic vowel length",
+      "weight": 3,
+      "cue": "[áéíóúůý]",
+      "example": "dobrý den",
+      "why": "Length changes meaning even in unstressed syllables, while English shortens unstressed vowels."
+    },
+    {
+      "id": "initial_stress",
+      "label": "Fixed first-syllable stress",
+      "weight": 3,
+      "cue": "[aeiouyáéíóúůýě]\\w*[aeiouyáéíóúůýě]\\w*[aeiouyáéíóúůýě]",
+      "example": "děkuju",
+      "why": "Stress always falls on the first syllable, independent of vowel length, and English speakers stress long vowels instead."
+    },
+    {
+      "id": "ch_fricative",
+      "label": "ch /x/",
+      "weight": 3,
+      "cue": "ch",
+      "example": "chci",
+      "why": "English speakers say k or h instead of the velar fricative."
+    },
+    {
+      "id": "c_is_ts",
+      "label": "c = ts",
+      "weight": 3,
+      "cue": "c(?!h)",
+      "example": "cena",
+      "why": "Learners read 'c' as k or s; at the start of a word, ts is hard for English speakers."
+    },
+    {
+      "id": "palatals",
+      "label": "ď ť ň and di/ti/ni",
+      "weight": 3,
+      "cue": "[ďťň]|[dtn][ií]|[dtn]ě",
+      "example": "děti",
+      "why": "'di', 'ti' and 'ni' are palatalised, so English readers say a plain d/t/n."
+    },
+    {
+      "id": "e_hacek_labials",
+      "label": "ě after labials",
+      "weight": 2,
+      "cue": "[bpvf]ě|mě",
+      "example": "mě",
+      "why": "'Bě' is said 'bje' and 'mě' is said 'mňe', which is hidden by the spelling."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Tapped r",
+      "weight": 2,
+      "cue": "r",
+      "example": "prosím",
+      "why": "The English approximant r makes words sound strongly foreign."
+    },
+    {
+      "id": "voicing_assimilation",
+      "label": "Final devoicing and assimilation",
+      "weight": 2,
+      "cue": "[bdgvzžď]\\b|\\bv[ptksc]",
+      "example": "vtip",
+      "why": "Spelling hides the sound: 'led' is said 'let' and 'vtip' is said 'ftip'."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p t k",
+      "weight": 1,
+      "cue": "\\b[ptk]",
+      "example": "pivo",
+      "why": "English aspiration on p, t and k sounds foreign, though it does not block meaning."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\bne\\w+|\\bni(kdo|c|kdy|kde)\\b",
+      "note": "Prefixing 'ne-' to the verb is easy, but obligatory double negation with 'nikdo' and 'nic' surprises learners."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?",
+      "note": "Yes/no questions use intonation only, with no do-support: 'Máte kávu?'"
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(jsem|jsi|je|jsme|jste|jsou|není)\\b",
+      "note": "Být is irregular but present in every person; 'je to' replaces 'it is'."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "\\w+(l|la|lo|li|ly) (jsem|jsi|jsme|jste)\\b|\\b(jsem|jsi|jsme|jste) \\w+(l|la|li)\\b",
+      "note": "The past is a gendered l-participle plus a clitic 'jsem' (dropped in the 3rd person), with second-position ordering."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\b(je|jsou|není|nejsou) (tady|tu|tam)\\b|\\bje tady\\b",
+      "note": "There is no dummy 'there': 'Je tady…' or 'Máte…?'; the negative 'není' can trigger the genitive."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "\\b(v|ve|na|o|po|při) \\w+(e|ě|u|ech|ách|ích)\\b",
+      "note": "'V' and 'na' need locative endings ('v Praze'), and the choice between 'v' and 'na' is lexical."
+    }
+  },
+  "version": "66f5d6b1ff01",
+  "generated": {
+    "stage_key": "7320191cd998c41588235c12fab47891169e5bfcaa60c241246cf61190f3fe8d",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

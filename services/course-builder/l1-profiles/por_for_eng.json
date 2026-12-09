@@ -1,0 +1,514 @@
+{
+  "course_code": "por_for_eng",
+  "target_lang": "por",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Não sei.",
+        "Não faço ideia.",
+        "Não tenho certeza."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Não sei.",
+      "why": "One fixed chunk, 'não' plus the verb, with no 'do'-support and no subject needed."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Não entendi.",
+        "Como?",
+        "Desculpe?"
+      ],
+      "example_known": "Sorry, I didn't catch that.",
+      "example_target": "Desculpe, não entendi.",
+      "why": "'Não entendi' is the universal repair signal; bare 'Como?' does the job of 'pardon?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Pode repetir?",
+        "Pode repetir, por favor?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Pode repetir, por favor?",
+      "why": "'Pode' plus an infinitive is a single reusable frame, said with rising intonation."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Mais devagar, por favor.",
+        "Pode falar mais devagar?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Mais devagar, por favor.",
+      "why": "A verbless chunk, the safest way to adjust the speaker's pace."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Meu português não é muito bom.",
+        "Só um pouco.",
+        "Ainda estou aprendendo."
+      ],
+      "example_known": "My Portuguese isn't very good.",
+      "example_target": "Meu português não é muito bom.",
+      "why": "Mirrors the English structure exactly, and 'só um pouco' answers 'do you speak…?'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Como se diz…?",
+        "Como se chama isso?"
+      ],
+      "example_known": "How do you say 'spoon'?",
+      "example_target": "Como se diz 'spoon'?",
+      "why": "Impersonal 'se diz' replaces the generic 'you' with one fixed frame."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "né?",
+        "entende?",
+        "sabe?",
+        "está certo?"
+      ],
+      "example_known": "It's far, you know?",
+      "example_target": "É longe, sabe?",
+      "why": "Short tags placed at the end replace English clause-length checks."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "é…",
+        "então…",
+        "bom…",
+        "tipo…",
+        "quer dizer…"
+      ],
+      "example_known": "Um… well, I think so.",
+      "example_target": "É… bom, acho que sim.",
+      "why": "Native-sounding hesitation that avoids the English 'um', which marks the speaker as a foreigner."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "O que quer dizer…?",
+        "O que é isso?",
+        "O que significa…?"
+      ],
+      "example_known": "What does 'saudade' mean?",
+      "example_target": "O que quer dizer 'saudade'?",
+      "why": "'Quer dizer' (literally 'wants to say') is the everyday way to ask for meaning."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Queria…",
+        "Pode me dar…?",
+        "Quero…, por favor."
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Queria um café, por favor.",
+      "why": "The imperfect 'queria' is the polite 'I'd like'; the learner needs no conditional."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Onde fica…?",
+        "Onde é…?",
+        "Tem um… aqui perto?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Onde fica a estação?",
+      "why": "'Fica' sidesteps the ser/estar choice for locating places."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Quanto custa?",
+        "Quanto é?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Quanto é?",
+      "why": "A two-word fixed chunk."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Posso…?",
+        "Posso + infinitive?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Posso sentar aqui?",
+      "why": "'Posso' plus an infinitive covers can, may and is-it-OK with one frame."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "O que foi?",
+        "O que está acontecendo?",
+        "Tudo bem?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "O que foi?",
+      "why": "'O que foi?' is short, natural and free of the progressive."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "por favor",
+        "obrigado / obrigada",
+        "de nada",
+        "valeu"
+      ],
+      "example_known": "Thank you!",
+      "example_target": "Obrigado!",
+      "why": "The form of 'obrigado/obrigada' agrees with the speaker's gender, not the listener's."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Preciso de…",
+        "Preciso + infinitive",
+        "Tenho que…"
+      ],
+      "example_known": "I need a taxi.",
+      "example_target": "Preciso de um táxi.",
+      "why": "'Preciso' takes 'de' before a noun but nothing before a verb."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "A que horas…?",
+        "Quando…?",
+        "Quanto tempo…?"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "A que horas abre?",
+      "why": "Fixed question openers; the subject can be dropped."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "É.",
+        "Sim.",
+        "Exatamente.",
+        "Claro.",
+        "Isso."
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "É, exatamente.",
+      "why": "Speakers often agree with 'é' or 'isso' rather than a bare 'sim'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Hum-hum.",
+        "Pois é.",
+        "Ah é?",
+        "Sei.",
+        "Entendi."
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Ah é?",
+      "why": "Short fixed tokens that show listening at no planning cost."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Nossa!",
+        "Que bom!",
+        "Que pena!",
+        "Legal!",
+        "Sério?"
+      ],
+      "example_known": "That's great!",
+      "example_target": "Que bom!",
+      "why": "The 'que + adjective' pattern generates most reactions."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "né?",
+        "não é?"
+      ],
+      "example_known": "It's expensive, isn't it?",
+      "example_target": "É caro, né?",
+      "why": "One invariable tag replaces the whole English auxiliary-tag system."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Acho que…",
+        "Para mim…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Acho que é bom.",
+      "why": "'Acho que' is the default opinion opener and needs no subject."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Eu também.",
+        "Eu também não."
+      ],
+      "example_known": "Me neither.",
+      "example_target": "Eu também não.",
+      "why": "Adding 'não' gives 'me neither'; the learner needs no so-do-I inversion."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "um pouco",
+        "meio",
+        "talvez",
+        "só",
+        "mais ou menos"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "É um pouco caro.",
+      "why": "Hedge words placed before the adjective, much as in English."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "E você?",
+        "O que você acha?"
+      ],
+      "example_known": "And you?",
+      "example_target": "E você?",
+      "why": "A two-word turn-passer."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Acho que não.",
+        "Não sei…",
+        "Mais ou menos.",
+        "É, mas…"
+      ],
+      "example_known": "Hmm, I don't think so.",
+      "example_target": "Hum, acho que não.",
+      "why": "'Acho que não' is the polite 'no' and avoids a flat denial."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "então",
+        "enfim",
+        "na verdade",
+        "aliás",
+        "ah"
+      ],
+      "example_known": "Anyway, by the way…",
+      "example_target": "Enfim, aliás…",
+      "why": "Single-word topic linkers placed at the start of the clause."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "ser_estar",
+      "label": "two verbs for 'be'",
+      "weight": 5,
+      "cue": "(^|\\s)(sou|é|são|estou|está|estão|era|estava)(?=[\\s.,?!]|$)",
+      "example": "Ele é alto, mas está cansado.",
+      "why": "English has one 'be'; the learner must choose between a permanent and a state verb."
+    },
+    {
+      "id": "subject_drop",
+      "label": "dropped subject pronouns",
+      "weight": 3,
+      "cue": "^(tenho|quero|vou|sou|estou|preciso|acho|posso)\\s",
+      "example": "Tenho fome.",
+      "why": "English needs an explicit subject, so a sentence with none feels incomplete."
+    },
+    {
+      "id": "voce_third_person",
+      "label": "'você' takes a 3rd-person verb",
+      "weight": 3,
+      "cue": "voc[eê]\\s+\\w+",
+      "example": "Você fala inglês?",
+      "why": "'You' pairs with the he/she verb form, so 'fala' can mean you, he or she."
+    },
+    {
+      "id": "preposition_contractions",
+      "label": "preposition + article fusion",
+      "weight": 4,
+      "cue": "(^|\\s)(no|na|nos|nas|do|da|dos|das|ao|pelo|pela)(?=\\s)",
+      "example": "Estou no hotel.",
+      "why": "'no' and 'do' look like 'no' and 'do' in English but mean 'in the' and 'of the'."
+    },
+    {
+      "id": "clitic_placement",
+      "label": "object pronouns before the verb",
+      "weight": 4,
+      "cue": "(^|\\s)(me|te|se|lhe|nos)\\s+\\w+",
+      "example": "Ele me viu.",
+      "why": "Pronouns come before the verb, unlike English 'saw me'."
+    },
+    {
+      "id": "double_negation",
+      "label": "negative concord",
+      "weight": 3,
+      "cue": "n[aã]o\\s+\\w+\\s+(nada|ningu[eé]m|nunca|nenhum)",
+      "example": "Não vi nada.",
+      "why": "A double negative is required, which English speakers have learnt to avoid."
+    },
+    {
+      "id": "gender_agreement",
+      "label": "noun gender and agreement",
+      "weight": 3,
+      "cue": "(^|\\s)(o|a|um|uma)\\s+\\w+[oa](\\s|$)",
+      "example": "a casa bonita",
+      "why": "Articles and adjectives must match a gender that English nouns lack."
+    },
+    {
+      "id": "a_gente",
+      "label": "'a gente' = we",
+      "weight": 2,
+      "cue": "a gente",
+      "example": "A gente vai amanhã.",
+      "why": "Looks like 'the people' but means 'we', and takes a singular verb."
+    },
+    {
+      "id": "future_subjunctive",
+      "label": "future subjunctive after se/quando",
+      "weight": 3,
+      "cue": "(se|quando)\\s+(puder|for|tiver|quiser|chegar)",
+      "example": "Quando chegar, me liga.",
+      "why": "English uses the present tense here, so these unfamiliar forms are easily mis-parsed."
+    },
+    {
+      "id": "false_friends",
+      "label": "false cognates",
+      "weight": 2,
+      "cue": "(pretend|assist|puxa|empurr|realiz|atualmente|esquisit)",
+      "example": "Atualmente moro aqui.",
+      "why": "'atualmente' means 'currently', and 'puxe' means 'pull' (not 'push')."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "nasal_diphthongs",
+      "label": "ão / õe / ãe",
+      "weight": 5,
+      "cue": "(ão|ões|ãe|õe)",
+      "example": "não, pão, mãe",
+      "why": "English has no nasal diphthongs, and 'não' is needed in every negative."
+    },
+    {
+      "id": "nasal_vowels",
+      "label": "nasal vowels before m/n",
+      "weight": 4,
+      "cue": "[aeiou][mn]($|\\s|[^aeiou])",
+      "example": "sim, bem, tempo",
+      "why": "English speakers pronounce a full n or m instead of nasalising the vowel."
+    },
+    {
+      "id": "strong_r",
+      "label": "initial r / rr as an h-like sound",
+      "weight": 4,
+      "cue": "(^r|\\sr|rr)",
+      "example": "Rio, carro",
+      "why": "The English r is wrong here; the sound resembles English h or a guttural r."
+    },
+    {
+      "id": "tap_r",
+      "label": "single tap r between vowels",
+      "weight": 3,
+      "cue": "[aeiou]r[aeiou]",
+      "example": "caro, para",
+      "why": "A tap, close to the American 'tt' in 'butter', not the English r."
+    },
+    {
+      "id": "lh_nh",
+      "label": "palatal lh / nh",
+      "weight": 3,
+      "cue": "(lh|nh)",
+      "example": "trabalho, amanhã",
+      "why": "English has no single-sound equivalents; learners split them into l-h or n-h."
+    },
+    {
+      "id": "final_vowel_reduction",
+      "label": "unstressed final -e / -o",
+      "weight": 3,
+      "cue": "\\w+[eo](\\s|$|[.,?!])",
+      "example": "leite, obrigado",
+      "why": "Final -e sounds like i and final -o like u, not like the spelling."
+    },
+    {
+      "id": "ti_di_palatal",
+      "label": "t/d before i-sound",
+      "weight": 2,
+      "cue": "(t|d)(i|e(\\s|$))",
+      "example": "tarde, noite",
+      "why": "In Brazil these become 'chi'/'ji', which clashes with the spelling."
+    },
+    {
+      "id": "final_l",
+      "label": "final l as w",
+      "weight": 2,
+      "cue": "l($|\\s|[^aeiouh])",
+      "example": "Brasil, legal",
+      "why": "Syllable-final l is pronounced like u, not as the English dark l."
+    },
+    {
+      "id": "open_closed_vowels",
+      "label": "é/ê, ó/ô contrast",
+      "weight": 3,
+      "cue": "[éêóô]",
+      "example": "avó vs avô",
+      "why": "The open/closed contrast changes meaning, and English spelling gives no guide to it."
+    },
+    {
+      "id": "stress_marks",
+      "label": "stress shown by accents",
+      "weight": 2,
+      "cue": "[áíúâ]",
+      "example": "médico, café",
+      "why": "The written accent shows which syllable is stressed, and English speakers tend to ignore it."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)n[aã]o\\s",
+      "note": "Put 'não' before the verb with no do-support; negative concord takes some adjustment."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?",
+      "note": "Questions use intonation only, with no inversion or auxiliary, so they are easier than in English."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "(^|\\s)(sou|é|são|estou|está|estão)(?=[\\s.,?!]|$)",
+      "note": "The ser/estar split is the main conceptual cliff."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(ei|ou|eu|iu|ava|ia)(\\s|$|[.,?!])",
+      "note": "The preterite/imperfect contrast and irregular forms (fui, fiz, tive) are hard."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(^|\\s)(tem|há)(?=[\\s.,?!]|$)",
+      "note": "'Tem' (have) means 'there is', which is a one-to-one swap once learnt."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(^|\\s)(fica|no|na|em)(?=\\s)",
+      "note": "Use 'fica' or 'está' plus the em-contractions no/na."
+    }
+  },
+  "version": "d244d26dd86f",
+  "generated": {
+    "stage_key": "619f621514536347ead23601f3f49d25af879469c7c53d39ccf8b9cf671290d3",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

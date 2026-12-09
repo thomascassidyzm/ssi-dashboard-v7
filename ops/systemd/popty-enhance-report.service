@@ -1,0 +1,12 @@
+[Unit]
+Description=One morning line to Tom: Dan and Eleri enhancement done, held and left
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/SSi/ssi-dashboard-v7-clean-prod
+ExecStart=/usr/bin/node tools/audio/enhance-human-nightly.cjs --report --publish
+Nice=19
+TimeoutStartSec=2min
+Restart=on-failure
+RestartSec=5min

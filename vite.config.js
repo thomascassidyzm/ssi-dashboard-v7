@@ -133,6 +133,8 @@ export default defineConfig({
     // duplicate the whole services/ tree and would otherwise be double-collected.
     include: ['**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}'],
     exclude: [
+      'services/voice-engine/human-enhancement-router.test.cjs',
+      'services/shared/enhancement-work-stamp.test.cjs',
       '**/node_modules/**',
       '**/dist/**',
       'e2e/**',

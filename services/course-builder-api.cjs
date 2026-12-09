@@ -60,6 +60,8 @@ app.use(contentEditGate({ supabase, service: 'course-builder' }));
 // app.use('/api', require('./course-builder/routes/preflight.cjs')(ctx));
 app.use('/api', require('./course-builder/routes/seed-complete.cjs')(ctx));
 app.use('/api', require('./course-builder/routes/course-data.cjs')(ctx));
+// Per-course canonical seed lists — the sequence stage's output (Popty-only chain link 3).
+app.use('/api', require('./course-builder/routes/canonical-lists.cjs')(ctx));
 app.use('/api', require('./course-builder/routes/build.cjs')(ctx));
 app.use('/api', require('./course-builder/routes/orchestrator.cjs')(ctx));
 app.use('/api', require('./course-builder/routes/v2.cjs')(ctx));

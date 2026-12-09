@@ -1,0 +1,564 @@
+{
+  "course_code": "eng_for_sin",
+  "target_lang": "eng",
+  "known_lang": "sin",
+  "known_profile_version": "b4a545e769a2",
+  "pragmatic_map": [
+    {
+      "id": "dont_know",
+      "target_forms": [
+        "I don't know.",
+        "I don't know the word."
+      ],
+      "example_known": "මං දන්නේ නෑ",
+      "example_target": "I don't know.",
+      "why": "A fixed chunk that needs no grammar, unlike මන්දා or the dative structure."
+    },
+    {
+      "id": "not_understood",
+      "target_forms": [
+        "Sorry, I don't understand."
+      ],
+      "example_known": "මට තේරෙන්නේ නෑ",
+      "example_target": "Sorry, I don't understand.",
+      "why": "English uses 'I' as the subject plus 'Sorry'; it is one memorised chunk."
+    },
+    {
+      "id": "ask_repeat",
+      "target_forms": [
+        "Sorry?",
+        "Again, please?"
+      ],
+      "example_known": "ආයෙ කියන්න",
+      "example_target": "Again, please?",
+      "why": "A bare 'What?' or 'Ah?' sounds rude in English, while 'Sorry?' does the same job politely."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Slowly, please."
+      ],
+      "example_known": "ටිකක් හෙමින්",
+      "example_target": "Slowly, please.",
+      "why": "Adverb plus 'please' copies the Sinhala shape and avoids a modal question."
+    },
+    {
+      "id": "say_learning",
+      "target_forms": [
+        "I'm learning English.",
+        "Only a little English."
+      ],
+      "example_known": "මං ඉගෙන ගන්නවා විතරයි",
+      "example_target": "I'm learning English.",
+      "why": "A single chunk that excuses mistakes; English needs the object 'English'."
+    },
+    {
+      "id": "check_understood",
+      "target_forms": [
+        "OK?",
+        "Is that right?"
+      ],
+      "example_known": "එහෙම හරිද?",
+      "example_target": "Is that right?",
+      "why": "'OK?' is invariant like හරිද and can be added to anything."
+    },
+    {
+      "id": "word_for",
+      "target_forms": [
+        "What's this in English?",
+        "How do you say ... in English?"
+      ],
+      "example_known": "ඒකට කියන්නේ මොකක්ද?",
+      "example_target": "What's this in English?",
+      "why": "A fixed frame that lets the learner point at a thing instead of building a sentence."
+    },
+    {
+      "id": "thinking_filler",
+      "target_forms": [
+        "Um...",
+        "So...",
+        "I mean..."
+      ],
+      "example_known": "අර... ඉතින්...",
+      "example_target": "Um... so...",
+      "why": "අර sounds like a word to English ears, but 'um' holds the turn naturally."
+    },
+    {
+      "id": "polite_address",
+      "target_forms": [
+        "Excuse me",
+        "sir",
+        "madam"
+      ],
+      "example_known": "අක්කේ, වතුර ටිකක්",
+      "example_target": "Excuse me, some water, please.",
+      "why": "English does not use kin terms for strangers; 'Excuse me' does the softening."
+    },
+    {
+      "id": "question_particle_da",
+      "target_forms": [
+        "Is it ...?",
+        "statement + rising tone?"
+      ],
+      "example_known": "ඒක හරිද?",
+      "example_target": "Is it OK?",
+      "why": "Starting with a fixed 'Is it' or using rising intonation replaces ද without full inversion."
+    },
+    {
+      "id": "existence_tiyenawa_inna",
+      "target_forms": [
+        "Do you have ...?",
+        "Is there ...?",
+        "There's no ..."
+      ],
+      "example_known": "වතුර තියෙනවද?",
+      "example_target": "Do you have water?",
+      "why": "In shops, English asks with 'you have' where Sinhala says 'is there'."
+    },
+    {
+      "id": "want_ona_dative",
+      "target_forms": [
+        "I'd like ...",
+        "I want ...",
+        "I don't want ..."
+      ],
+      "example_known": "මට තේ එකක් ඕනේ",
+      "example_target": "I'd like a tea, please.",
+      "why": "'To me is needed' turns into a subject 'I'; 'I'd like' is a polite chunk."
+    },
+    {
+      "id": "can_puluwan_dative",
+      "target_forms": [
+        "Can I ...?",
+        "I can't."
+      ],
+      "example_known": "මට මෙතන ඉඳගන්න පුළුවන්ද?",
+      "example_target": "Can I sit here?",
+      "why": "A single 'Can I' frame plus a verb replaces the dative-and-පුළුවන්ද pattern."
+    },
+    {
+      "id": "where_koheda",
+      "target_forms": [
+        "Where is ...?"
+      ],
+      "example_known": "බස් නැවතුම කොහෙද?",
+      "example_target": "Where is the bus stop?",
+      "why": "English moves the question word to the front; the learner fixes 'Where is' as a chunk."
+    },
+    {
+      "id": "price_kiyada",
+      "target_forms": [
+        "How much is this?"
+      ],
+      "example_known": "මේක කීයද?",
+      "example_target": "How much is this?",
+      "why": "English needs 'is' and puts the question word first; the learner memorises it whole."
+    },
+    {
+      "id": "what_mokakda_monawada",
+      "target_forms": [
+        "What's this?",
+        "What's happening?"
+      ],
+      "example_known": "මේ මොකක්ද?",
+      "example_target": "What's this?",
+      "why": "The question word goes first and the contracted ''s' supplies the missing verb."
+    },
+    {
+      "id": "copula_drop",
+      "target_forms": [
+        "I'm ...",
+        "it's ...",
+        "he's ...",
+        "she's ..."
+      ],
+      "example_known": "මම ලෙඩයි",
+      "example_target": "I'm sick.",
+      "why": "English cannot drop 'be'; contracted pronoun chunks keep the load low."
+    },
+    {
+      "id": "pro_drop_context",
+      "target_forms": [
+        "I'll take it.",
+        "I'm going.",
+        "Did you eat?"
+      ],
+      "example_known": "ගන්නම්",
+      "example_target": "I'll take it.",
+      "why": "English requires the subject and the object; set chunks supply them."
+    },
+    {
+      "id": "polite_request_imperatives",
+      "target_forms": [
+        "..., please.",
+        "Can you ...?"
+      ],
+      "example_known": "ඒක දෙන්නකෝ",
+      "example_target": "That one, please.",
+      "why": "'please' carries the softness of -න්නකෝ/පොඩ්ඩක්; a bare imperative sounds rude."
+    },
+    {
+      "id": "honorific_address_terms",
+      "target_forms": [
+        "Excuse me",
+        "Excuse me, sir/madam"
+      ],
+      "example_known": "මහත්තයා, පොඩ්ඩක්",
+      "example_target": "Excuse me, sir.",
+      "why": "'Excuse me' gets attention; 'you' is neutral in English and not rude."
+    },
+    {
+      "id": "tag_ne_confirmation",
+      "target_forms": [
+        "..., right?",
+        "..., OK?"
+      ],
+      "example_known": "හෙට එනවා නේද?",
+      "example_target": "You're coming tomorrow, right?",
+      "why": "'right?' is invariant like නේද, unlike English tag questions that change."
+    },
+    {
+      "id": "neda_tag_question",
+      "target_forms": [
+        "..., right?",
+        "..., isn't it?"
+      ],
+      "example_known": "අද රස්නෙයි නේද?",
+      "example_target": "It's hot today, isn't it?",
+      "why": "'isn't it?' works as a fixed chat tag for weather and opinions."
+    },
+    {
+      "id": "ow_agreement_backchannel",
+      "target_forms": [
+        "Yeah.",
+        "Yes.",
+        "Right.",
+        "OK."
+      ],
+      "example_known": "ඔව් ඔව්",
+      "example_target": "Yeah, yeah.",
+      "why": "Doubled backchannels work the same way in English."
+    },
+    {
+      "id": "e_kiyanne_ne_affirming",
+      "target_forms": [
+        "Exactly.",
+        "That's true.",
+        "So true."
+      ],
+      "example_known": "ඒක තමයි",
+      "example_target": "Exactly.",
+      "why": "A single word strongly endorses what was said."
+    },
+    {
+      "id": "ane_reaction_interjection",
+      "target_forms": [
+        "Oh no!",
+        "Oh dear.",
+        "Wow!"
+      ],
+      "example_known": "අනේ, අයියෝ",
+      "example_target": "Oh no!",
+      "why": "English listeners will not recognise අයියෝ; 'Oh no' carries the same sympathy."
+    },
+    {
+      "id": "ehemada_really_check",
+      "target_forms": [
+        "Really?",
+        "Oh yeah?"
+      ],
+      "example_known": "ඇත්තද?",
+      "example_target": "Really?",
+      "why": "A single word maps directly onto ඇත්තද."
+    },
+    {
+      "id": "mamath_adding_me_too",
+      "target_forms": [
+        "Me too.",
+        "Same for me.",
+        "Me neither."
+      ],
+      "example_known": "මමත් එහෙමයි",
+      "example_target": "Me too.",
+      "why": "A direct chunk; 'Me neither' is needed after a negative statement."
+    },
+    {
+      "id": "thawa_adding_point",
+      "target_forms": [
+        "Also, ...",
+        "And another thing, ..."
+      ],
+      "example_known": "තව දෙයක්...",
+      "example_target": "And another thing...",
+      "why": "A sentence-initial adder that maps directly onto තව."
+    },
+    {
+      "id": "oya_mokada_hithanne_invite",
+      "target_forms": [
+        "What do you think?",
+        "And you?"
+      ],
+      "example_known": "ඔයා මොකද හිතන්නේ?",
+      "example_target": "What do you think?",
+      "why": "A fixed chunk; 'And you?' is the lowest-load option."
+    },
+    {
+      "id": "ithin_topic_linker",
+      "target_forms": [
+        "So...",
+        "And then?"
+      ],
+      "example_known": "ඉතින් ඉතින්?",
+      "example_target": "And then?",
+      "why": "'So' links in, and 'And then?' prompts the speaker to continue, as ඉතින් does."
+    },
+    {
+      "id": "ne_softening_particle",
+      "target_forms": [
+        "..., you know.",
+        "I think ..."
+      ],
+      "example_known": "හොඳයි නේ",
+      "example_target": "It's good, you know.",
+      "why": "English softens with 'you know' or 'I think' instead of a final particle."
+    },
+    {
+      "id": "head_wobble_hari_acknowledge",
+      "target_forms": [
+        "Ah, OK.",
+        "I see.",
+        "Mm-hm."
+      ],
+      "example_known": "ආ හරි",
+      "example_target": "Ah, OK.",
+      "why": "A spoken acknowledgement is needed; English listeners misread the head wobble."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "svo_order",
+      "label": "Verb before object (SVO vs SOV)",
+      "weight": 4,
+      "cue": "\\b(i|you|we|they|he|she) (want|like|need|have|eat|see|buy)\\b",
+      "example": "I want some tea.",
+      "why": "Sinhala puts the verb last, so learners produce 'I tea want'."
+    },
+    {
+      "id": "prepositions",
+      "label": "Prepositions instead of postpositions",
+      "weight": 4,
+      "cue": "\\b(in|on|at|to|from|with) (the|a|my|your)\\b",
+      "example": "in the house",
+      "why": "Sinhala marks place after the noun (ගෙදර ඇතුළේ), so English order is reversed."
+    },
+    {
+      "id": "do_support",
+      "label": "Do-support in questions and negatives",
+      "weight": 4,
+      "cue": "\\b(do|does|did) (you|i|we|they|he|she|it)\\b",
+      "example": "Do you have water?",
+      "why": "Sinhala has no dummy auxiliary; 'do' looks meaningless and gets dropped."
+    },
+    {
+      "id": "wh_fronting",
+      "label": "Question word goes first",
+      "weight": 3,
+      "cue": "^(what|where|when|why|how|who)\\b",
+      "example": "Where is the station?",
+      "why": "Sinhala puts the question word last (කොහෙද), so learners say 'The station where?'."
+    },
+    {
+      "id": "articles",
+      "label": "Articles a/an/the",
+      "weight": 3,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I need a pen.",
+      "why": "Sinhala has only an indefinite suffix and no 'the'; learners drop or overuse articles."
+    },
+    {
+      "id": "have_vs_there_is",
+      "label": "'have' and 'there is' vs තියෙනවා",
+      "weight": 3,
+      "cue": "\\b(have|has|there is|there are)\\b",
+      "example": "I have two brothers.",
+      "why": "Sinhala uses existence plus the dative ('to me there are'), so possessive 'have' is unfamiliar."
+    },
+    {
+      "id": "negative_question_answers",
+      "label": "Yes/no after a negative question",
+      "weight": 3,
+      "cue": "^(don't|isn't|aren't|didn't|can't|won't) ",
+      "example": "Aren't you coming? — No, I'm not.",
+      "why": "Sinhala answers ඔව් to agree with the negative, so the meaning flips in English."
+    },
+    {
+      "id": "postnominal_relatives",
+      "label": "Relative clauses after the noun",
+      "weight": 3,
+      "cue": "\\b\\w+ (who|which|that) \\w+",
+      "example": "the man who came yesterday",
+      "why": "Sinhala puts the modifier before the noun (ඊයේ ආව මිනිහා)."
+    },
+    {
+      "id": "phrasal_verbs",
+      "label": "Phrasal verbs",
+      "weight": 3,
+      "cue": "\\b(get|put|take|look|turn|give|pick) (up|out|off|on|in|down|back)\\b",
+      "example": "Turn off the light.",
+      "why": "The meaning is not built from the parts, and the particle looks like a preposition."
+    },
+    {
+      "id": "gendered_pronouns",
+      "label": "he/she distinction",
+      "weight": 2,
+      "cue": "\\b(he|she|him|her|his|hers)\\b",
+      "example": "She is my sister.",
+      "why": "Colloquial එයා is gender-neutral, so he/she get mixed up."
+    },
+    {
+      "id": "third_person_s",
+      "label": "Third-person -s",
+      "weight": 2,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She works here.",
+      "why": "Sinhala verbs do not agree in this way, so the -s is dropped."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "v_w_merger",
+      "label": "v vs w",
+      "weight": 3,
+      "cue": "[vw]",
+      "example": "very well",
+      "why": "Sinhala ව covers both sounds, so 'vest' and 'west' merge."
+    },
+    {
+      "id": "f_to_p",
+      "label": "f pronounced as p",
+      "weight": 3,
+      "cue": "f|ph",
+      "example": "coffee",
+      "why": "Colloquial Sinhala often turns ෆ into ප, giving 'coppee'."
+    },
+    {
+      "id": "th_sounds",
+      "label": "th sounds",
+      "weight": 3,
+      "cue": "th",
+      "example": "thank you, this",
+      "why": "Sinhala has no θ or ð, so they are replaced with dental t/d (ත/ද)."
+    },
+    {
+      "id": "initial_s_cluster",
+      "label": "Initial s-clusters",
+      "weight": 3,
+      "cue": "\\bs[ptkmnlw]",
+      "example": "school, station",
+      "why": "Speakers add a vowel before the cluster ('iskool', 'isteshan')."
+    },
+    {
+      "id": "final_clusters",
+      "label": "Final consonant clusters",
+      "weight": 3,
+      "cue": "(st|nd|nt|ks|ld|ts|ps|sk)s?\\b",
+      "example": "first, hands",
+      "why": "Sinhala words mostly end in a vowel, so clusters get simplified or a vowel is added."
+    },
+    {
+      "id": "weak_forms_schwa",
+      "label": "Weak forms and schwa",
+      "weight": 3,
+      "cue": "\\b(to|of|a|the|and|can|for|at)\\b",
+      "example": "a cup of tea",
+      "why": "Sinhala is syllable-timed, so every function word gets full stress and the rhythm sounds wrong."
+    },
+    {
+      "id": "word_stress",
+      "label": "Shifting word stress",
+      "weight": 2,
+      "cue": "\\w+(tion|ity|ic|ical|graphy)\\b",
+      "example": "photograph / photography",
+      "why": "Sinhala stress is weak and fixed, so English stress placement is unpredictable."
+    },
+    {
+      "id": "final_stop_vowel",
+      "label": "Vowel added after final consonant",
+      "weight": 2,
+      "cue": "[bdgkpt]\\b",
+      "example": "bus, book",
+      "why": "Speakers tend to add -u/-ek ('bus-ek') as in loanword adaptation."
+    },
+    {
+      "id": "z_sound",
+      "label": "z sound",
+      "weight": 2,
+      "cue": "z|\\b(is|was|has|does)\\b",
+      "example": "zero, is",
+      "why": "Sinhala has no native z, so it becomes s or j."
+    },
+    {
+      "id": "sh_vs_s",
+      "label": "sh vs s",
+      "weight": 2,
+      "cue": "sh|tion|ssion",
+      "example": "shop, station",
+      "why": "Colloquial Sinhala merges ශ and ස, so 'ship' sounds like 'sip'."
+    },
+    {
+      "id": "question_intonation",
+      "label": "Rising question intonation",
+      "weight": 2,
+      "cue": "\\?$",
+      "example": "You're coming?",
+      "why": "Sinhala marks questions with ද rather than pitch, so the English rise is missing."
+    },
+    {
+      "id": "aspiration",
+      "label": "Unaspirated p/t/k",
+      "weight": 1,
+      "cue": "\\b[ptk][aeiou]",
+      "example": "time, park",
+      "why": "Sinhala stops are unaspirated, so 'pin' can sound like 'bin' to English ears."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "n't\\b|\\bnot\\b|\\bno\\b",
+      "note": "Sinhala puts නෑ after the verb; English needs do/be plus not before the verb."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|am|can|will|have|was|were)\\b",
+      "note": "Sinhala adds ද; English needs inversion or do-support at the start of the sentence."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "\\b(am|is|are|was|were)\\b|'(m|s|re)\\b",
+      "note": "Sinhala drops 'be' in present descriptions, so learners say 'I sick'."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b\\w+ed\\b|\\b(went|ate|saw|came|did|had|was|were|got|took)\\b",
+      "note": "Sinhala has a past tense, but English irregular forms and did-support with the bare verb trip learners up."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\bthere (is|are|was|were)\\b|there's",
+      "note": "The dummy 'there' is unfamiliar; Sinhala just says 'X තියෙනවා', and English often uses 'have' instead."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|under|near|behind|next to)\\b",
+      "note": "Postpositions become prepositions, and in/on/at map poorly onto Sinhala case endings."
+    }
+  },
+  "version": "d0337880f0ac",
+  "generated": {
+    "stage_key": "e26431738ff66380a7ce08ee3d37d8c5f8196b2395416f546407ba01c8ec8266",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

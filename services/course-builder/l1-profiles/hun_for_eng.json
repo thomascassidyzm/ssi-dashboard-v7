@@ -1,0 +1,551 @@
+{
+  "course_code": "hun_for_eng",
+  "target_lang": "hun",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Nem tudom.",
+        "Fogalmam sincs.",
+        "Nem vagyok biztos benne."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Nem tudom.",
+      "why": "'Nem tudom' is one fixed chunk that works everywhere. It is the most frequent way to admit ignorance."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Tessék?",
+        "Nem értem.",
+        "Bocsánat, nem értem."
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Bocsánat, nem értem.",
+      "why": "'Tessék?' is the polite 'pardon?' and 'Nem értem' covers 'I don't understand'. Both are short and fixed."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Még egyszer, kérem.",
+        "Tessék?",
+        "Megismételné?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Még egyszer, kérem.",
+      "why": "'Még egyszer' ('once more') plus 'kérem' asks for a repeat without any verb conjugation."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Lassabban, kérem.",
+        "Kicsit lassabban!"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Lassabban, kérem.",
+      "why": "An adverb plus 'kérem' does the whole job, so no imperative is needed."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Még tanulok.",
+        "Tanulok magyarul.",
+        "Csak egy kicsit beszélek magyarul.",
+        "Nem beszélek jól magyarul."
+      ],
+      "example_known": "I'm still learning.",
+      "example_target": "Még tanulok.",
+      "why": "These are short first-person chunks. Hungarians respond warmly to learners who say them."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Hogy mondják magyarul…?",
+        "Hogy mondják?",
+        "Ezt hogy hívják?"
+      ],
+      "example_known": "How do you say 'key' in Hungarian?",
+      "example_target": "Hogy mondják magyarul, hogy 'key'?",
+      "why": "'Hogy mondják magyarul' is a fixed frame. The learner can drop the English word in after it."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Érted?",
+        "Érti?",
+        "Ugye?",
+        "Jó így?"
+      ],
+      "example_known": "Does that make sense?",
+      "example_target": "Érted?",
+      "why": "A single verb with question intonation does the check. 'Jó így?' means 'is it right like this?'"
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "hát",
+        "szóval",
+        "izé",
+        "öö",
+        "na"
+      ],
+      "example_known": "Well, I mean…",
+      "example_target": "Hát, szóval…",
+      "why": "'Hát' and 'szóval' are the native turn-holders. 'Öö' replaces English 'um'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Mit jelent ez?",
+        "Ez mit jelent?",
+        "Az mi?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Ez mit jelent?",
+      "why": "This is a fixed question about a word just heard, with no tense or do-support."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Kérek…",
+        "Kérnék…",
+        "Szeretnék…"
+      ],
+      "example_known": "Can I have a coffee, please?",
+      "example_target": "Kérek egy kávét.",
+      "why": "Hungarian asks by stating 'I request X' rather than asking permission. The only change is the -t ending on the thing requested."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Hol van…?",
+        "Van itt…?",
+        "Hol van itt egy…?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Hol van az állomás?",
+      "why": "'Hol van' followed by a noun is invariant. 'Van itt…?' covers 'is there a… around here?'"
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Mennyibe kerül?",
+        "Mennyi?",
+        "Mennyi lesz?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Mennyibe kerül?",
+      "why": "This is a fixed two-word chunk. 'Mennyi lesz?' is what people say at the till."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Lehet…?",
+        "Szabad?",
+        "Lehet itt…?"
+      ],
+      "example_known": "Can I take a photo?",
+      "example_target": "Lehet fényképezni?",
+      "why": "Impersonal 'Lehet' plus an infinitive avoids the definite/indefinite -hat- conjugations. 'Szabad?' means 'may I?'"
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Mi történik?",
+        "Mi van?",
+        "Mi újság?",
+        "Mi történt?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Mi történik?",
+      "why": "These are short fixed questions. 'Mi újság?' is the friendly 'what's up?'"
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "kérem",
+        "kérlek",
+        "légyszi",
+        "köszönöm",
+        "köszi",
+        "szívesen",
+        "semmi baj"
+      ],
+      "example_known": "Thanks, no worries.",
+      "example_target": "Köszönöm, semmi baj.",
+      "why": "'Kérem/kérlek' means 'please', 'köszönöm/köszi' means 'thanks', and 'szívesen' answers a thank-you."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Kell…",
+        "Kell egy…",
+        "Szükségem van…",
+        "Mennem kell."
+      ],
+      "example_known": "I need a ticket.",
+      "example_target": "Kell egy jegy.",
+      "why": "Impersonal 'kell' plus a noun avoids the dative subject and the personal endings."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Mikor…?",
+        "Hány órakor…?",
+        "Meddig…?",
+        "Mennyi ideig…?",
+        "Hány óra van?"
+      ],
+      "example_known": "When does the train leave?",
+      "example_target": "Mikor indul a vonat?",
+      "why": "A question word followed by a plain verb works, with no do-support."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "igen",
+        "ja",
+        "persze",
+        "pontosan",
+        "így van",
+        "tényleg"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ja, pontosan.",
+      "why": "These are invariant words. 'Ja' is the everyday 'yeah'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "aha",
+        "ja",
+        "értem",
+        "tényleg?",
+        "igen"
+      ],
+      "example_known": "I see.",
+      "example_target": "Értem.",
+      "why": "'Értem' ('I understand') is the standard listening signal, and 'aha' or 'ja' fill the gaps."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "hű",
+        "jaj",
+        "jaj, ne!",
+        "de jó!",
+        "szuper",
+        "tényleg?",
+        "ügyes"
+      ],
+      "example_known": "Oh no!",
+      "example_target": "Jaj, ne!",
+      "why": "These are fixed interjections. 'De jó!' is the all-purpose 'that's great!'"
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "ugye?",
+        "nem?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Hideg van, ugye?",
+      "why": "One invariant tag replaces all the English auxiliary-plus-pronoun tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Szerintem…",
+        "Azt hiszem…",
+        "Gondolom…"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Szerintem jó.",
+      "why": "'Szerintem' ('according to me') is one word and needs no 'that' clause."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Én is.",
+        "Én sem.",
+        "Én se."
+      ],
+      "example_known": "Me neither.",
+      "example_target": "Én sem.",
+      "why": "'Én' plus 'is' or 'sem' covers all the English variants and needs no auxiliary."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "kicsit",
+        "egy kicsit",
+        "talán",
+        "csak",
+        "elég",
+        "olyan"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Kicsit drága.",
+      "why": "An invariant adverb goes in front of the word it softens."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "És te?",
+        "És ön?",
+        "Te mit gondolsz?",
+        "És neked?"
+      ],
+      "example_known": "What about you?",
+      "example_target": "És te?",
+      "why": "'És' plus a pronoun passes the turn back. 'Ön' is the formal 'you'."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Nem igazán.",
+        "Hát, nem tudom…",
+        "Talán.",
+        "Igen, de…"
+      ],
+      "example_known": "Hmm, I don't know…",
+      "example_target": "Hát, nem tudom…",
+      "why": "A drawn-out 'hát' plus a hedge disagrees politely without confrontation."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "szóval",
+        "na",
+        "egyébként",
+        "amúgy",
+        "tulajdonképpen",
+        "na mindegy"
+      ],
+      "example_known": "By the way, where's Péter?",
+      "example_target": "Egyébként hol van Péter?",
+      "why": "These are invariant sentence-initial words. 'Na mindegy' means 'anyway'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "case_suffixes",
+      "label": "Case endings instead of prepositions",
+      "weight": 5,
+      "cue": "\\w+(ban|ben|ba|be|ból|ből|nál|nél|hoz|hez|höz|tól|től)\\b",
+      "example": "A boltban vagyok.",
+      "why": "English speakers look for a separate word like 'in' or 'to'. Hungarian puts it on the end of the noun."
+    },
+    {
+      "id": "definite_conjugation",
+      "label": "Definite vs indefinite verb forms",
+      "weight": 5,
+      "cue": "\\w+(om|em|öm|ja|i|juk|itek|ják|ik)\\b",
+      "example": "Látok egy házat. / Látom a házat.",
+      "why": "The verb ending changes with whether the object is definite. English has no such contrast."
+    },
+    {
+      "id": "accusative_t",
+      "label": "Accusative -t",
+      "weight": 4,
+      "cue": "\\w+(t|at|ot|et|öt)\\b",
+      "example": "Kérek egy kávét.",
+      "why": "Hungarian marks the object with -t. Without it, English speakers misread who did what."
+    },
+    {
+      "id": "possessive_suffixes",
+      "label": "Possession by suffix",
+      "weight": 4,
+      "cue": "\\w+(am|em|om|öm|ad|ed|od|öd|unk|ünk)\\b",
+      "example": "Hol van a táskám?",
+      "why": "'My' and 'your' are word endings, not separate words, so they are easy to miss."
+    },
+    {
+      "id": "have_with_van",
+      "label": "'Have' expressed with van plus possessive",
+      "weight": 4,
+      "cue": "\\b(van|nincs)\\b.*\\w+(m|d)\\b",
+      "example": "Van egy kutyám.",
+      "why": "There is no verb 'have'. 'There is a dog-of-mine' feels backwards to English speakers."
+    },
+    {
+      "id": "split_verb_prefix",
+      "label": "Detachable verb prefixes",
+      "weight": 4,
+      "cue": "\\b(nem|ne)\\s+\\w+\\s+(meg|el|ki|be|fel|le|át|vissza)\\b",
+      "example": "Nem megyek el.",
+      "why": "Prefixes like el- or meg- jump behind the verb in negatives and focus, so the verb seems to change shape."
+    },
+    {
+      "id": "focus_word_order",
+      "label": "Focus position before the verb",
+      "weight": 3,
+      "cue": "\\b\\w+\\s+(van|volt|jött|ment|kell)\\b",
+      "example": "Péter jött, nem Anna.",
+      "why": "Word order marks emphasis, not grammatical role. English speakers expect subject-verb-object."
+    },
+    {
+      "id": "formal_third_person",
+      "label": "Formal 'you' uses third-person verbs",
+      "weight": 3,
+      "cue": "\\b(ön|önök|maga|hogy van|tetszik)\\b",
+      "example": "Hogy van?",
+      "why": "'Hogy van?' means 'how are you?' (formal) but sounds to the learner like 'how is he?'"
+    },
+    {
+      "id": "gender_neutral_o",
+      "label": "Single pronoun for he and she",
+      "weight": 2,
+      "cue": "\\b(ő|ők)\\b",
+      "example": "Ő a tanárom.",
+      "why": "Hungarian has no he/she distinction, so the referent must come from context."
+    },
+    {
+      "id": "double_negation",
+      "label": "Obligatory negative concord",
+      "weight": 3,
+      "cue": "\\bse(nki|mmi|hol|mikor|hova)\\b",
+      "example": "Senki nem jött.",
+      "why": "'Nobody not came' is correct Hungarian. English speakers think it cancels itself out."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "vowel_length",
+      "label": "Meaningful long vowels",
+      "weight": 4,
+      "cue": "[áéíóőúű]",
+      "example": "kor / kór",
+      "why": "Length changes meaning, and English speakers neither hear it nor hold it."
+    },
+    {
+      "id": "front_rounded",
+      "label": "ö, ő, ü, ű",
+      "weight": 4,
+      "cue": "[öőüű]",
+      "example": "köszönöm, ügyes",
+      "why": "English has no rounded front vowels, so learners substitute 'er' or 'oo'."
+    },
+    {
+      "id": "s_sz_spelling",
+      "label": "s = 'sh', sz = 's'",
+      "weight": 4,
+      "cue": "sz|s",
+      "example": "Szia! / sajt",
+      "why": "English reading habits flip these two sounds."
+    },
+    {
+      "id": "palatals",
+      "label": "gy, ty, ny",
+      "weight": 4,
+      "cue": "gy|ty|ny",
+      "example": "magyar, kutya, nyelv",
+      "why": "These are single palatal stops and nasals. English speakers split them into d+y or n+y, or ignore them."
+    },
+    {
+      "id": "rounded_a",
+      "label": "Short a is rounded",
+      "weight": 3,
+      "cue": "a",
+      "example": "magyar",
+      "why": "Hungarian short a is like British 'o' in 'hot'. Learners say it as 'a' in 'cat' or 'father'."
+    },
+    {
+      "id": "initial_stress",
+      "label": "Fixed first-syllable stress",
+      "weight": 3,
+      "cue": "\\b\\w{4,}\\b",
+      "example": "Budapest",
+      "why": "English speakers stress the middle or end of long words. Hungarian always stresses the first syllable."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "No diphthongs on é and ó",
+      "weight": 3,
+      "cue": "[éó]",
+      "example": "kérem, jó",
+      "why": "English glides 'ay' and 'ow'. Hungarian é and ó are steady and pure."
+    },
+    {
+      "id": "c_and_cs",
+      "label": "c = 'ts', cs = 'ch'",
+      "weight": 3,
+      "cue": "cs|c",
+      "example": "utca, csak",
+      "why": "English reads c as k or s, which makes the word unrecognisable."
+    },
+    {
+      "id": "geminates",
+      "label": "Double consonants",
+      "weight": 3,
+      "cue": "([bdfgklmnprstvz])\\1|ssz|ggy|tty|nny|ccs",
+      "example": "itt, hallok",
+      "why": "Doubled consonants must be held longer. English speakers make them short."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped or trilled r",
+      "weight": 2,
+      "cue": "r",
+      "example": "kérek",
+      "why": "The English approximant r sounds foreign. Final r is often dropped by learners."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "Unaspirated p, t, k",
+      "weight": 2,
+      "cue": "[ptk]",
+      "example": "pénz, tea",
+      "why": "English puffs air after these stops, which sounds heavy in Hungarian."
+    },
+    {
+      "id": "long_words",
+      "label": "Long suffix chains",
+      "weight": 2,
+      "cue": "\\w{11,}",
+      "example": "megismételné",
+      "why": "Many syllables under one stress overwhelm planning, so learners drop syllables."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(nem|nincs|nincsenek|sem|se|ne)\\b",
+      "note": "'Nem' goes before the verb. 'Van' turns into 'nincs', and verb prefixes split off: 'nem megyek el'."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "\\?|\\b\\w+-e\\b",
+      "note": "Yes/no questions need no do-support. They use only a rise-fall intonation on the penultimate syllable, which English speakers get wrong."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(van|vagyok|vagy|vagyunk|vagytok|vannak|volt)\\b",
+      "note": "'Van' is dropped in the third person with nouns and adjectives ('Péter tanár') but kept for location."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\w+(tt|t)(am|em|ál|él|unk|ünk|ak|ek)?\\b",
+      "note": "The past uses a regular -t/-tt suffix, but it doubles with the definite/indefinite endings."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\b(van|vannak|nincs|nincsenek)\\b",
+      "note": "'Van' starts the sentence and 'nincs' is its suppletive negative. It also expresses 'have'."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "\\w+(ban|ben|ba|be|ból|ből|on|en|ön|ra|re|ról|ről)\\b",
+      "note": "Location uses suffixes with a three-way split for where, to and from. Vowel harmony and the lexical choice of -ban or -on add load."
+    }
+  },
+  "version": "c181609ba839",
+  "generated": {
+    "stage_key": "8f7c7973d1b1714b1b3175ea5a37829bccc33227f5bfb6ebbd99eddb69db5923",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

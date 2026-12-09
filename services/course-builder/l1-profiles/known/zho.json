@@ -1,0 +1,469 @@
+{
+  "known_lang": "zho",
+  "known_name": "Chinese",
+  "habits": [
+    {
+      "id": "ting_bu_dong",
+      "level": 0,
+      "l1_forms": [
+        "我听不懂",
+        "没听懂",
+        "我不懂",
+        "看不懂"
+      ],
+      "job": "says the input wasn't understood, with the potential complement showing whether hearing or reading failed",
+      "frequency": 5,
+      "transfer_risk": "comes out as 'I no understand' or 'I listen not understand'; the hear/understand split collapses or gets glossed word by word"
+    },
+    {
+      "id": "bu_zhidao",
+      "level": 0,
+      "l1_forms": [
+        "我不知道",
+        "不清楚",
+        "我也不太清楚",
+        "不太确定"
+      ],
+      "job": "admits not knowing, softened with 不太 or 也",
+      "frequency": 5,
+      "transfer_risk": "a bare 'I don't know' sounds curt without the 不太 softening; 'not clear' gets used to mean 'not sure'"
+    },
+    {
+      "id": "zai_shuo_yibian",
+      "level": 0,
+      "l1_forms": [
+        "再说一遍",
+        "你说什么？",
+        "啊？",
+        "什么？",
+        "能再说一次吗"
+      ],
+      "job": "asks for a repeat",
+      "frequency": 5,
+      "transfer_risk": "a bare 'Ah?' or 'What?' sounds rude in many languages; 'say again one time' word order"
+    },
+    {
+      "id": "man_yidian",
+      "level": 0,
+      "l1_forms": [
+        "慢一点",
+        "说慢点",
+        "请说慢一点儿"
+      ],
+      "job": "asks the speaker to slow down",
+      "frequency": 4,
+      "transfer_risk": "'slow a little' with no verb or 'please'; comparative 一点 rendered as 'one point'"
+    },
+    {
+      "id": "zenme_shuo",
+      "level": 0,
+      "l1_forms": [
+        "…怎么说？",
+        "这个用英语怎么说？",
+        "…叫什么？"
+      ],
+      "job": "asks for the target word for something",
+      "frequency": 5,
+      "transfer_risk": "'How say?' with no subject or object; the topic is fronted ('This English how say?')"
+    },
+    {
+      "id": "shenme_yisi",
+      "level": 0,
+      "l1_forms": [
+        "什么意思？",
+        "…是什么意思？",
+        "你的意思是…？"
+      ],
+      "job": "asks for the meaning of a word or remark",
+      "frequency": 5,
+      "transfer_risk": "'What meaning?' with no verb or article; the question word stays in place instead of fronting"
+    },
+    {
+      "id": "wo_zai_xue",
+      "level": 0,
+      "l1_forms": [
+        "我在学…",
+        "我刚开始学",
+        "我的…不太好",
+        "说得不好"
+      ],
+      "job": "signals learner status and lowers expectations",
+      "frequency": 4,
+      "transfer_risk": "heavy modest self-deprecation ('My English very bad') can sound odd; 在 progressive is overextended"
+    },
+    {
+      "id": "dui_ma_check",
+      "level": 0,
+      "l1_forms": [
+        "对吗？",
+        "对不对？",
+        "这样说对吗？",
+        "我说得对不对？"
+      ],
+      "job": "checks whether one was understood or was correct",
+      "frequency": 4,
+      "transfer_risk": "A-not-A is carried over as 'right not right?'; 对 is used where the target needs 'correct', 'OK' or 'make sense'"
+    },
+    {
+      "id": "tianci_filler",
+      "level": 0,
+      "l1_forms": [
+        "那个…",
+        "就是…",
+        "嗯…",
+        "这个…",
+        "怎么说呢"
+      ],
+      "job": "holds the floor while searching for words",
+      "frequency": 5,
+      "transfer_risk": "那个 sounds like an offensive word to English listeners; Chinese fillers leak into the target"
+    },
+    {
+      "id": "bu_hao_yisi",
+      "level": 0,
+      "l1_forms": [
+        "不好意思",
+        "对不起",
+        "麻烦你"
+      ],
+      "job": "apologizes before interrupting or asking",
+      "frequency": 5,
+      "transfer_risk": "'sorry' is overused where 'excuse me' fits; 不好意思 has no single target equivalent"
+    },
+    {
+      "id": "lianxi_cuowu",
+      "level": 0,
+      "l1_forms": [
+        "说错了",
+        "我是说…",
+        "不是，我的意思是…"
+      ],
+      "job": "self-corrects or rephrases",
+      "frequency": 3,
+      "transfer_risk": "'No, my meaning is…' is a calque; 不是 is used as a discourse restart and reads as contradiction"
+    },
+    {
+      "id": "yao_want_order",
+      "level": 1,
+      "l1_forms": [
+        "我要…",
+        "要…",
+        "来一个…",
+        "给我…"
+      ],
+      "job": "State a want or order something directly with a bare verb, no softener",
+      "frequency": 5,
+      "transfer_risk": "Carried over as 'I want…' / 'Give me…', it sounds blunt or rude where the target expects 'I'd like…', 'Could I have…' or 'please'"
+    },
+    {
+      "id": "zai_nali_where",
+      "level": 1,
+      "l1_forms": [
+        "…在哪儿?",
+        "…在哪里?",
+        "…怎么走?"
+      ],
+      "job": "Ask where something is by putting the thing first and the question word at the end",
+      "frequency": 5,
+      "transfer_risk": "Keeps the question word in place and drops the inversion or auxiliary ('Toilet is where?'), and confuses 'be at/in' with the main verb"
+    },
+    {
+      "id": "duoshao_qian_cost",
+      "level": 1,
+      "l1_forms": [
+        "多少钱?",
+        "…多少钱?",
+        "怎么卖?",
+        "一斤多少?"
+      ],
+      "job": "Ask the price with a fixed phrase tacked onto the item",
+      "frequency": 5,
+      "transfer_risk": "Produces 'How much money?' or leaves out the verb and the 'it/this' ('This how much?'), and misses countable/uncountable distinctions"
+    },
+    {
+      "id": "keyi_ma_permission",
+      "level": 1,
+      "l1_forms": [
+        "可以…吗?",
+        "能…吗?",
+        "…可以吗?",
+        "行吗?",
+        "好吗?"
+      ],
+      "job": "Ask permission or make a request by adding a yes/no particle to a statement",
+      "frequency": 5,
+      "transfer_risk": "Uses statement word order with rising intonation or a tag ('I can sit here, can?'), and mixes up can/may/could the way 可以/能/会 are split"
+    },
+    {
+      "id": "ma_ne_particle_questions",
+      "level": 1,
+      "l1_forms": [
+        "…吗?",
+        "…呢?",
+        "…吧?"
+      ],
+      "job": "Turn any statement into a question or a follow-up with a sentence-final particle",
+      "frequency": 5,
+      "transfer_risk": "Skips the inversion or do-support the target needs and adds stray particles or 'yes?' ('You have water, yes?')"
+    },
+    {
+      "id": "you_meiyou_have",
+      "level": 1,
+      "l1_forms": [
+        "有…吗?",
+        "有没有…?",
+        "没有了",
+        "有"
+      ],
+      "job": "Ask whether something is available, or say that it is or is not",
+      "frequency": 5,
+      "transfer_risk": "'Have' is used for existence ('Have toilet?' instead of 'Is there a toilet?'), with no article and no existential construction"
+    },
+    {
+      "id": "zenme_le_whats_up",
+      "level": 1,
+      "l1_forms": [
+        "怎么了?",
+        "干什么?",
+        "在干嘛?",
+        "什么事?",
+        "出什么事了?"
+      ],
+      "job": "Ask what is going on or what is wrong",
+      "frequency": 4,
+      "transfer_risk": "Gets translated word for word ('How did?', 'Do what?'), which sounds odd or aggressive, and the verb is left untensed"
+    },
+    {
+      "id": "zhege_nage_pointing",
+      "level": 1,
+      "l1_forms": [
+        "这个",
+        "那个",
+        "这个…",
+        "要这个"
+      ],
+      "job": "Point at a thing and name it with a demonstrative and classifier instead of its name",
+      "frequency": 5,
+      "transfer_risk": "Leans on 'this one' and leaves out the noun, gender or number agreement, and in other languages 那个 is used as a filler that can sound offensive"
+    },
+    {
+      "id": "bare_verb_no_tense",
+      "level": 1,
+      "l1_forms": [
+        "去…",
+        "买…",
+        "吃…",
+        "…了",
+        "要去…"
+      ],
+      "job": "Talk about needs and plans with uninflected verbs plus aspect particles",
+      "frequency": 5,
+      "transfer_risk": "Leaves out subject, tense and agreement ('Yesterday I go'), and treats 了 as a past-tense marker in every case"
+    },
+    {
+      "id": "qing_ma_fan_politeness",
+      "level": 1,
+      "l1_forms": [
+        "请…",
+        "麻烦你…",
+        "不好意思…",
+        "劳驾"
+      ],
+      "job": "Open a request or catch someone's attention politely",
+      "frequency": 4,
+      "transfer_risk": "'Trouble you' and 'Sorry' are used where 'Excuse me' fits, and 请 becomes an imperative 'Please give', which still sounds commanding"
+    },
+    {
+      "id": "xie_xie_bu_yong_close",
+      "level": 1,
+      "l1_forms": [
+        "谢谢",
+        "好的",
+        "行",
+        "可以",
+        "没事"
+      ],
+      "job": "Accept, acknowledge or close a basic exchange",
+      "frequency": 5,
+      "transfer_risk": "'Can' and 'OK' are overused as all-purpose replies, and the target's set responses to thanks or an offer are left out"
+    },
+    {
+      "id": "agree_dui_shi",
+      "level": 2,
+      "l1_forms": [
+        "对",
+        "对对对",
+        "是啊",
+        "是的",
+        "没错",
+        "就是"
+      ],
+      "job": "Signal agreement and keep the speaker going, often with rapid repetition",
+      "frequency": 5,
+      "transfer_risk": "Tripled 'yes yes yes' or a bare flat 'right' can sound impatient or dismissive in the target; learners miss varied agreement forms like 'exactly', 'I know', 'totally'"
+    },
+    {
+      "id": "sentence_final_ba_tag",
+      "level": 2,
+      "l1_forms": [
+        "吧",
+        "是吧",
+        "对吧",
+        "好吧"
+      ],
+      "job": "Soften a statement into a tentative assumption and invite confirmation",
+      "frequency": 5,
+      "transfer_risk": "Learners drop the tag and sound blunt, or overuse one tag ('right?') after everything instead of mapping to question tags, 'isn't it', or rising intonation"
+    },
+    {
+      "id": "exclamatory_reaction",
+      "level": 2,
+      "l1_forms": [
+        "哇",
+        "真的吗",
+        "真的假的",
+        "天哪",
+        "不会吧"
+      ],
+      "job": "React with surprise or interest to what someone just said",
+      "frequency": 5,
+      "transfer_risk": "'Really?' rendered literally and repeatedly can sound like doubting the speaker; the target's range ('No way!', 'Seriously?', 'Oh wow') is flattened to one form"
+    },
+    {
+      "id": "evaluative_reaction_hao",
+      "level": 2,
+      "l1_forms": [
+        "好厉害",
+        "太好了",
+        "好棒",
+        "挺好的",
+        "太惨了"
+      ],
+      "job": "Give a quick evaluative reaction (great / awful) to someone's news",
+      "frequency": 5,
+      "transfer_risk": "Degree-heavy 'too good/so strong' calques ('too good!', 'so strong!') sound odd; learners need idiomatic 'That's great!', 'Oh no!'"
+    },
+    {
+      "id": "add_thought_erqie",
+      "level": 2,
+      "l1_forms": [
+        "而且",
+        "还有",
+        "另外",
+        "我也是",
+        "我也觉得"
+      ],
+      "job": "Add one's own point or align oneself with the speaker",
+      "frequency": 4,
+      "transfer_risk": "Same-subject 'me also' word order ('I also am', 'Me too think') and overuse of 'and also' at clause starts; 'me too' vs 'me neither' polarity is lost"
+    },
+    {
+      "id": "opinion_wo_juede",
+      "level": 2,
+      "l1_forms": [
+        "我觉得",
+        "我感觉",
+        "我看"
+      ],
+      "job": "Frame a contribution as a personal view to soften it",
+      "frequency": 5,
+      "transfer_risk": "Every turn opens with 'I feel…' which sounds emotional or repetitive; 'I feel' used where 'I think' is expected"
+    },
+    {
+      "id": "particle_softeners_a_ne",
+      "level": 2,
+      "l1_forms": [
+        "啊",
+        "呀",
+        "嘛",
+        "呢",
+        "啦"
+      ],
+      "job": "Add warmth, obviousness or friendliness to a remark via sentence-final particles",
+      "frequency": 5,
+      "transfer_risk": "No direct equivalent; without them learners sound curt, or they insert 'ah/la' into the target; tone must shift to intonation or words like 'you know', 'though'"
+    },
+    {
+      "id": "invite_reply_ni_ne",
+      "level": 2,
+      "l1_forms": [
+        "你呢",
+        "你觉得呢",
+        "你说呢",
+        "怎么样"
+      ],
+      "job": "Hand the floor to someone else and invite their view",
+      "frequency": 5,
+      "transfer_risk": "Bare 'You?' or 'You think?' is too clipped; learners need full 'What about you?', 'What do you think?'"
+    },
+    {
+      "id": "filler_nage_jiushi",
+      "level": 2,
+      "l1_forms": [
+        "那个",
+        "就是",
+        "然后",
+        "嗯"
+      ],
+      "job": "Hold the floor while formulating a thought",
+      "frequency": 5,
+      "transfer_risk": "'Nage' resembles a taboo English word; 'then… then…' chains replace target fillers like 'well', 'um', 'so'"
+    },
+    {
+      "id": "backchannel_en_ou",
+      "level": 2,
+      "l1_forms": [
+        "嗯",
+        "哦",
+        "哦哦",
+        "嗯嗯",
+        "这样啊"
+      ],
+      "job": "Show you are listening and have understood",
+      "frequency": 5,
+      "transfer_risk": "Doubled 'oh oh / mm mm' reads as childish or distracted; 'like this ah' calques; needs 'I see', 'Oh right', 'Uh-huh'"
+    },
+    {
+      "id": "polite_disagree_keshi",
+      "level": 2,
+      "l1_forms": [
+        "可是",
+        "不过",
+        "但是",
+        "也不一定",
+        "那倒是"
+      ],
+      "job": "Gently qualify or disagree without confrontation",
+      "frequency": 4,
+      "transfer_risk": "'But…' launched directly sounds abrupt; 'not necessarily' overused; misses hedges like 'Yeah, but…', 'Maybe, though…', 'I guess'"
+    },
+    {
+      "id": "concede_ye_shi",
+      "level": 2,
+      "l1_forms": [
+        "也是",
+        "那倒也是",
+        "有道理",
+        "说得也是"
+      ],
+      "job": "Concede someone's point after reflecting",
+      "frequency": 4,
+      "transfer_risk": "'Also is' calque is ungrammatical; learners need 'That's true', 'Fair point', 'Good point'"
+    }
+  ],
+  "first_thoughts": [],
+  "known_side": {
+    "script": "latin",
+    "freeGlue": [],
+    "negationWords": [],
+    "npiTokens": [],
+    "glossRules": {}
+  },
+  "version": "aa3bfb5a08fb",
+  "generated": {
+    "stage_key": "6481631269f237f4539563820ba657a1efdac82be09562db30d6dc38642644f1+fa2967ff25ab0c6ff3695460d42838b70254e2b8a09bfa5089bfeaa37dc8c51a+0a7e9b11ca791154b3c3e250c7024a0d9f2bae503a1e1a267e991a4fe6b3e106",
+    "stage_version": 2,
+    "prompt_version": "k1",
+    "model": "opus"
+  }
+}

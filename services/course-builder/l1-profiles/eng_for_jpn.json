@@ -1,0 +1,563 @@
+{
+  "course_code": "eng_for_jpn",
+  "target_lang": "eng",
+  "known_lang": "jpn",
+  "known_profile_version": "6e4c08b7250c",
+  "pragmatic_map": [
+    {
+      "id": "sumimasen_opener",
+      "target_forms": [
+        "Excuse me",
+        "Sorry, excuse me"
+      ],
+      "example_known": "すみません、ちょっといいですか",
+      "example_target": "Excuse me, can I ask something?",
+      "why": "English uses 'excuse me' to get attention. 'Sorry' is for real apologies, not openers."
+    },
+    {
+      "id": "wakaranai",
+      "target_forms": [
+        "Sorry, I don't understand",
+        "Sorry?"
+      ],
+      "example_known": "すみません、わかりません",
+      "example_target": "Sorry, I don't understand.",
+      "why": "'I don't understand' is one fixed chunk, and a rising 'Sorry?' replaces え？"
+    },
+    {
+      "id": "mou_ichido",
+      "target_forms": [
+        "Sorry?",
+        "Could you say that again?",
+        "Once more, please"
+      ],
+      "example_known": "もう一度お願いします",
+      "example_target": "Could you say that again?",
+      "why": "'Could you say that again?' is a single reusable frame that sounds polite."
+    },
+    {
+      "id": "yukkuri",
+      "target_forms": [
+        "Slowly, please",
+        "Could you speak more slowly?"
+      ],
+      "example_known": "もう少しゆっくり話してもらえますか",
+      "example_target": "Could you speak more slowly?",
+      "why": "It reuses the 'Could you…?' frame. 'Slowly, please' works as a fallback."
+    },
+    {
+      "id": "benkyouchuu",
+      "target_forms": [
+        "I'm learning English",
+        "My English isn't very good"
+      ],
+      "example_known": "英語を勉強中です",
+      "example_target": "I'm learning English.",
+      "why": "English states learner status plainly. Heavy self-deprecation can sound odd."
+    },
+    {
+      "id": "nan_te_iu",
+      "target_forms": [
+        "How do you say … in English?",
+        "What's the word for …?",
+        "What's it called?"
+      ],
+      "example_known": "これは英語で何て言いますか",
+      "example_target": "How do you say this in English?",
+      "why": "One fixed frame with a slot. The learner can drop a Japanese word into the gap."
+    },
+    {
+      "id": "kakunin",
+      "target_forms": [
+        "So …?",
+        "You mean …?",
+        "…, right?"
+      ],
+      "example_known": "明日ってことですか",
+      "example_target": "You mean tomorrow?",
+      "why": "'You mean X?' or 'X, right?' restates the point without a full sentence."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "Um…",
+        "Well…",
+        "Let me see…"
+      ],
+      "example_known": "えーと…",
+      "example_target": "Um, let me see…",
+      "why": "'Um' and 'well' hold the turn. Saying えーと or あのー sounds foreign."
+    },
+    {
+      "id": "hai_listening",
+      "target_forms": [
+        "Mm-hm",
+        "Uh-huh",
+        "OK"
+      ],
+      "example_known": "はい、はい",
+      "example_target": "Mm-hm.",
+      "why": "'Yes' implies agreement in English. 'Mm-hm' only signals that you are listening."
+    },
+    {
+      "id": "chotto_trail",
+      "target_forms": [
+        "That's a bit difficult",
+        "I'm afraid I can't",
+        "Sorry, I can't"
+      ],
+      "example_known": "それはちょっと…",
+      "example_target": "Sorry, I'm afraid I can't.",
+      "why": "English listeners don't infer a refusal from trailing off. A soft but explicit 'can't' is needed."
+    },
+    {
+      "id": "noun_kudasai",
+      "target_forms": [
+        "… please",
+        "Can I have …, please?",
+        "I'll have …"
+      ],
+      "example_known": "コーヒーをください",
+      "example_target": "Can I have a coffee, please?",
+      "why": "One frame, 'Can I have X, please?', works for any noun. Saying only 'X, please' is also acceptable."
+    },
+    {
+      "id": "tai_desu_wanting",
+      "target_forms": [
+        "I'd like …",
+        "I'd like to …",
+        "I want to …"
+      ],
+      "example_known": "駅に行きたいんですが",
+      "example_target": "I'd like to go to the station.",
+      "why": "'I'd like (to)' carries the politeness of 〜たいんですが."
+    },
+    {
+      "id": "n_desu_ga_trailing",
+      "target_forms": [
+        "…, so could you …?",
+        "Could you help me? …"
+      ],
+      "example_known": "切符がないんですけど…",
+      "example_target": "I don't have a ticket. Could you help me?",
+      "why": "English listeners wait for the request, so the learner must add 'Could you help me?'"
+    },
+    {
+      "id": "doko_desu_ka",
+      "target_forms": [
+        "Where is …?",
+        "Where's the …?",
+        "Is there a … near here?"
+      ],
+      "example_known": "トイレはどこですか",
+      "example_target": "Where's the toilet?",
+      "why": "The question word comes first: 'Where's' plus a noun."
+    },
+    {
+      "id": "ikura_cost",
+      "target_forms": [
+        "How much is this?",
+        "How much is it altogether?"
+      ],
+      "example_known": "これ、いくら？",
+      "example_target": "How much is this?",
+      "why": "'How much' is a fixed chunk that maps to いくら."
+    },
+    {
+      "id": "te_mo_ii_permission",
+      "target_forms": [
+        "Can I …?",
+        "Is it OK if I …?",
+        "May I?"
+      ],
+      "example_known": "写真を撮ってもいいですか",
+      "example_target": "Can I take a photo?",
+      "why": "'Can I + verb?' covers every case of 〜てもいいですか."
+    },
+    {
+      "id": "dropped_subject",
+      "target_forms": [
+        "I …",
+        "It's …",
+        "You …"
+      ],
+      "example_known": "行きたい",
+      "example_target": "I want to go.",
+      "why": "English needs a subject, so the learner should always start with I, it or you."
+    },
+    {
+      "id": "kore_sore_are_pointing",
+      "target_forms": [
+        "this",
+        "that",
+        "this one",
+        "that one"
+      ],
+      "example_known": "あれをください",
+      "example_target": "That one, please.",
+      "why": "English has only a two-way contrast. それ and あれ both become 'that'."
+    },
+    {
+      "id": "nan_desu_ka_situation",
+      "target_forms": [
+        "What's this?",
+        "What's wrong?",
+        "What happened?"
+      ],
+      "example_known": "何かあったんですか",
+      "example_target": "What happened?",
+      "why": "These are short fixed questions with the wh-word first."
+    },
+    {
+      "id": "aizuchi_hai",
+      "target_forms": [
+        "I see",
+        "Oh, OK",
+        "Right"
+      ],
+      "example_known": "なるほど",
+      "example_target": "I see.",
+      "why": "'I see' acknowledges information without implying agreement."
+    },
+    {
+      "id": "chotto_refusal",
+      "target_forms": [
+        "No, thank you",
+        "I'm fine, thanks",
+        "Maybe not, thanks"
+      ],
+      "example_known": "大丈夫です",
+      "example_target": "No, thank you.",
+      "why": "大丈夫 translated as 'I'm OK' can be heard as a yes. A clear 'No, thank you' is polite."
+    },
+    {
+      "id": "aizuchi_backchannel",
+      "target_forms": [
+        "Mm-hm",
+        "Yeah",
+        "Really?",
+        "Wow"
+      ],
+      "example_known": "へえ、うんうん",
+      "example_target": "Oh really? Mm-hm.",
+      "why": "English backchannels less often. A few well-timed ones are enough."
+    },
+    {
+      "id": "sentence_final_ne_tag",
+      "target_forms": [
+        "…, isn't it?",
+        "…, right?",
+        "It's so …"
+      ],
+      "example_known": "暑いですね",
+      "example_target": "It's hot, isn't it?",
+      "why": "'Right?' is an invariant tag. 'Isn't it' is the safe tag for 'It's…' sentences."
+    },
+    {
+      "id": "sou_agreement",
+      "target_forms": [
+        "Yeah",
+        "That's right",
+        "Oh, really?",
+        "I know"
+      ],
+      "example_known": "そうですね",
+      "example_target": "Yeah, that's right.",
+      "why": "No single word covers そう. 'Yeah' agrees and 'Oh, really?' receives news."
+    },
+    {
+      "id": "surprise_reaction",
+      "target_forms": [
+        "Really?",
+        "No way!",
+        "Seriously?"
+      ],
+      "example_known": "マジで？",
+      "example_target": "Seriously?",
+      "why": "These are one-word reactions. Japanese ええー sounds odd in English."
+    },
+    {
+      "id": "empathic_evaluation",
+      "target_forms": [
+        "That's great!",
+        "That sounds hard",
+        "Cute!",
+        "Wow"
+      ],
+      "example_known": "大変だね",
+      "example_target": "That sounds hard.",
+      "why": "'That's / That sounds + adjective' is a single reusable frame."
+    },
+    {
+      "id": "adding_with_kedo_shi",
+      "target_forms": [
+        "but",
+        "and also",
+        "Plus,"
+      ],
+      "example_known": "高いけど、おいしい",
+      "example_target": "It's expensive, but it's good.",
+      "why": "English finishes both clauses. 'but' and 'and also' link them."
+    },
+    {
+      "id": "hedging_softeners",
+      "target_forms": [
+        "I think …",
+        "maybe",
+        "kind of",
+        "a bit"
+      ],
+      "example_known": "ちょっと高いかな",
+      "example_target": "I think it's a bit expensive.",
+      "why": "Placing 'I think' up front softens the whole statement."
+    },
+    {
+      "id": "echo_repetition",
+      "target_forms": [
+        "X?",
+        "Oh, X?",
+        "X? Really?"
+      ],
+      "example_known": "京都ですか",
+      "example_target": "Kyoto? Nice!",
+      "why": "Echoing with rising intonation works the same way in English."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "How about you?",
+        "What about you?",
+        "What do you think?"
+      ],
+      "example_known": "〇〇さんは？",
+      "example_target": "How about you?",
+      "why": "'How about you?' is a fixed turn-passer. Avoid using the listener's name plus さん."
+    },
+    {
+      "id": "onaji_shared_experience",
+      "target_forms": [
+        "Me too",
+        "Same here",
+        "I know what you mean"
+      ],
+      "example_known": "私も！",
+      "example_target": "Me too!",
+      "why": "'Me too' maps directly. Use 'Me neither' after negatives."
+    },
+    {
+      "id": "filler_hesitation",
+      "target_forms": [
+        "Well…",
+        "Um…",
+        "Like…",
+        "You know…"
+      ],
+      "example_known": "まあ、なんか…",
+      "example_target": "Well, you know…",
+      "why": "'Well' opens a turn softly, much as まあ does."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "articles",
+      "label": "a / the",
+      "weight": 4,
+      "cue": "\\b(a|an|the)\\b",
+      "example": "I'd like a coffee.",
+      "why": "Japanese has no articles, so they are dropped or misplaced."
+    },
+    {
+      "id": "svo_order",
+      "label": "verb before object",
+      "weight": 4,
+      "cue": "\\b(i|you|we|they) (want|have|like|need) \\w+",
+      "example": "I want water.",
+      "why": "Japanese puts the verb last (SOV), while English needs subject, verb, object."
+    },
+    {
+      "id": "do_support",
+      "label": "do / does / did",
+      "weight": 4,
+      "cue": "\\b(do|does|did)(n't)?\\b",
+      "example": "Do you have it?",
+      "why": "The empty auxiliary has no Japanese counterpart."
+    },
+    {
+      "id": "negative_question_answer",
+      "label": "yes/no to negative questions",
+      "weight": 4,
+      "cue": "\\b(don't|isn't|aren't|didn't) you\\b",
+      "example": "Don't you like it? — No, I don't.",
+      "why": "Japanese はい agrees with the question, so English yes/no answers come out reversed."
+    },
+    {
+      "id": "plural_s",
+      "label": "plural -s",
+      "weight": 3,
+      "cue": "\\b\\w+s\\b",
+      "example": "two tickets",
+      "why": "Japanese nouns don't mark number."
+    },
+    {
+      "id": "third_person_s",
+      "label": "he/she verb-s",
+      "weight": 3,
+      "cue": "\\b(he|she|it) \\w+s\\b",
+      "example": "She likes it.",
+      "why": "Japanese verbs don't agree with the subject."
+    },
+    {
+      "id": "dummy_subject",
+      "label": "empty it / there",
+      "weight": 3,
+      "cue": "\\b(it's|it is|there's|there is)\\b",
+      "example": "It's raining.",
+      "why": "English needs a subject even when no real one exists."
+    },
+    {
+      "id": "prepositions",
+      "label": "in / on / at",
+      "weight": 3,
+      "cue": "\\b(in|on|at)\\b",
+      "example": "at the station",
+      "why": "Japanese に and で map onto three or more English prepositions."
+    },
+    {
+      "id": "post_modifiers",
+      "label": "modifiers after noun",
+      "weight": 3,
+      "cue": "\\b(that|who|which) \\w+",
+      "example": "the man who called",
+      "why": "Japanese modifiers come before the noun."
+    },
+    {
+      "id": "present_perfect",
+      "label": "have + past participle",
+      "weight": 2,
+      "cue": "\\b(have|has) (been|\\w+ed)\\b",
+      "example": "I've been to London.",
+      "why": "Japanese た covers both the English past and the present perfect."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "r_l",
+      "label": "r vs l",
+      "weight": 5,
+      "cue": "[rl]",
+      "example": "right / light",
+      "why": "Japanese has a single flap ら that falls between r and l."
+    },
+    {
+      "id": "th",
+      "label": "th sounds",
+      "weight": 4,
+      "cue": "th",
+      "example": "thank you",
+      "why": "Japanese has no θ or ð, so speakers substitute s, z or d."
+    },
+    {
+      "id": "v_b",
+      "label": "v vs b",
+      "weight": 4,
+      "cue": "v",
+      "example": "very / berry",
+      "why": "Japanese has no v, so it becomes b."
+    },
+    {
+      "id": "cluster_epenthesis",
+      "label": "consonant clusters",
+      "weight": 5,
+      "cue": "(str|spr|spl|scr|[bcdfgkpt][lr]|s[tpkmn])",
+      "example": "street",
+      "why": "Japanese CV syllables push speakers to insert vowels (sutoriito)."
+    },
+    {
+      "id": "final_consonant",
+      "label": "word-final consonants",
+      "weight": 4,
+      "cue": "[bcdfgkpstvz]\\b",
+      "example": "bag, good",
+      "why": "Speakers add a trailing vowel (baggu)."
+    },
+    {
+      "id": "f_h",
+      "label": "f before vowels",
+      "weight": 3,
+      "cue": "f",
+      "example": "coffee",
+      "why": "Japanese ふ is bilabial, so f sounds like h or ф."
+    },
+    {
+      "id": "si_shi",
+      "label": "si / ti",
+      "weight": 3,
+      "cue": "(si|ti|tu)",
+      "example": "sit / city",
+      "why": "Japanese し, ち and つ palatalize, so sit becomes shit."
+    },
+    {
+      "id": "wu_yi",
+      "label": "w+oo, y+ee",
+      "weight": 3,
+      "cue": "\\b(wo|woo|would|ye|year|ear)",
+      "example": "would, year",
+      "why": "Japanese lacks the sequences wu and yi."
+    },
+    {
+      "id": "vowel_contrast",
+      "label": "English vowel distinctions",
+      "weight": 3,
+      "cue": "(a|u|ir|ur|er)",
+      "example": "hat / hut / heart",
+      "why": "Japanese has 5 vowels, while English has about 12."
+    },
+    {
+      "id": "stress_reduction",
+      "label": "stress-timing and schwa",
+      "weight": 4,
+      "cue": "\\b(to|of|a|the|and|can)\\b",
+      "example": "cup of tea",
+      "why": "Japanese is mora-timed, so function words come out unreduced."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(not|don't|doesn't|didn't|isn't|aren't|can't|won't)\\b",
+      "note": "Learners must choose a do-auxiliary or a be-form, where Japanese simply adds ない to the verb."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "^(do|does|did|is|are|can|could)\\b",
+      "note": "English uses inversion or do-support, where Japanese only adds か; the rising-only habit persists."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "\\b(am|is|are|was|were|i'm|it's|you're)\\b",
+      "note": "です maps roughly to be, but the forms vary by person and learners drop it before adjectives."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(\\w+ed|went|had|was|were|did|got|saw)\\b",
+      "note": "た is regular, so irregular English pasts and the -ed allomorphs are hard."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(there is|there are|there's)\\b",
+      "note": "ある/いる become 'there is' or 'have'; learners say 'Is there…?' wrongly as 'Have…?'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(in|on|at|near|next to)\\b",
+      "note": "Japanese uses a postposition after the noun, while English uses a preposition before it with a three-way in/on/at choice."
+    }
+  },
+  "version": "5e3f686114e4",
+  "generated": {
+    "stage_key": "388391491782babdb87d5cb1a73e5dc27c1323ce600d05f246d7c3edfcf4712a",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

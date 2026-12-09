@@ -1,0 +1,539 @@
+{
+  "course_code": "cym_s_for_eng",
+  "target_lang": "cym",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Sa i'n gwbod",
+        "Dim syniad",
+        "Sa i'n siŵr"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Sa i'n gwbod.",
+      "why": "One fixed southern chunk with no verb-building needed, the most frequent reply when stuck."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Sori?",
+        "Beth?",
+        "Sa i'n deall"
+      ],
+      "example_known": "Sorry, I don't understand.",
+      "example_target": "Sori, sa i'n deall.",
+      "why": "Same frame as 'sa i'n gwbod', so only the last word changes."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Gwedwch 'na 'to?",
+        "Eto?",
+        "Unwaith 'to?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Gwedwch 'na 'to, plîs?",
+      "why": "Welsh uses a plain imperative softened with 'plîs' rather than 'could you', so there is no modal to build."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Yn arafach, plîs",
+        "Bach yn arafach?"
+      ],
+      "example_known": "A bit slower, please?",
+      "example_target": "Bach yn arafach, plîs?",
+      "why": "A verbless phrase does the job, and 'bach' as 'a bit' is natural southern speech."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Wi'n dysgu",
+        "Wi'n dysgu Cymraeg",
+        "Dim ond tamed bach"
+      ],
+      "example_known": "I'm learning Welsh.",
+      "example_target": "Wi'n dysgu Cymraeg.",
+      "why": "Welsh speakers respond warmly to learners, and 'wi'n' plus a verb-noun is the core southern present."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Beth yw … yn Gymraeg?",
+        "Shwt ti'n gweud …?"
+      ],
+      "example_known": "How do you say 'dog'?",
+      "example_target": "Beth yw 'dog' yn Gymraeg?",
+      "why": "You can drop the English word straight into the slot, and it is used constantly in bilingual Wales."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Ti'n gwbod?",
+        "Ti'n deall?",
+        "Ife?"
+      ],
+      "example_known": "You know what I mean?",
+      "example_target": "Ti'n gwbod?",
+      "why": "A short 'ti'n + verb' question reuses the verbs the learner already knows."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "ym",
+        "wel",
+        "so",
+        "'te",
+        "ti'n gwbod"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Ym, wel, ti'n gwbod…",
+      "why": "Southern speech freely uses 'wel' and 'so', so the learner can keep these English-like habits."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Beth yw ystyr …?",
+        "Beth yw 'na?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Beth yw ystyr 'na?",
+      "why": "Welsh asks 'what is the meaning of that', a fixed frame built on 'Beth yw'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Ga i …?",
+        "Licen i …"
+      ],
+      "example_known": "Can I have a coffee, please?",
+      "example_target": "Ga i goffi, plîs?",
+      "why": "'Ga i' covers 'can I have' and 'I'd like' in one chunk (the noun after it mutates)."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Ble ma' …?",
+        "Oes … ffor' hyn?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Ble ma'r orsaf?",
+      "why": "One fixed opener, and 'ma'r' absorbs the article."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Faint yw e?",
+        "Faint?",
+        "Faint yw hwnna?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Faint yw e?",
+      "why": "Three short words, and 'Faint?' alone works."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Ga i …?",
+        "Ody e'n iawn os …?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Ga i ishte fan hyn?",
+      "why": "The same 'Ga i' as for requests, here followed by a verb, so one chunk does two jobs."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Beth sy'n digwydd?",
+        "Be sy'n bod?",
+        "Shwt ma'i?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Beth sy'n digwydd?",
+      "why": "'Beth sy'n' + verb is a reusable question frame, and 'Shwt ma'i' is the southern 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "plîs",
+        "diolch",
+        "diolch yn fawr",
+        "dim problem"
+      ],
+      "example_known": "Thanks very much!",
+      "example_target": "Diolch yn fawr!",
+      "why": "These are fixed tokens that map directly onto English."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Ma' rhaid i fi …",
+        "Wi angen …",
+        "Ma' isie … arna i"
+      ],
+      "example_known": "I've got to go.",
+      "example_target": "Ma' rhaid i fi fynd.",
+      "why": "Welsh says 'there's necessity to me', one frozen opener before a verb-noun."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Pryd …?",
+        "Faint o'r gloch …?",
+        "Faint o amser …?"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "Faint o'r gloch ma' fe'n dechre?",
+      "why": "'Faint' (how much) is reused for time and duration."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Ie",
+        "Yn gwmws",
+        "Siŵr",
+        "Wrth gwrs"
+      ],
+      "example_known": "Exactly!",
+      "example_target": "Yn gwmws!",
+      "why": "'Ie' and 'yn gwmws' avoid Welsh's echo-verb yes system at low levels."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Ie",
+        "Mm",
+        "Reit",
+        "Wir?",
+        "Wela i"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Wir?",
+      "why": "These are single invariable tokens, with no grammar to build."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Waw",
+        "O na!",
+        "Neis",
+        "Grêt",
+        "Ffantastig",
+        "Jiw jiw"
+      ],
+      "example_known": "Oh no!",
+      "example_target": "O na!",
+      "why": "Most of these sound almost like English, and 'jiw jiw' adds local flavour."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "on'd yfe?",
+        "ife?",
+        "on'd yw e?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Ma' hi'n oer, on'd yw hi?",
+      "why": "The South allows an invariant 'ife?/on'd yfe?' tag, so learners can avoid matching verbs."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Wi'n credu …",
+        "Wi'n meddwl …",
+        "Yn fy marn i"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Wi'n credu bod e'n dda.",
+      "why": "The same 'wi'n' frame, and 'bod' links the clause like 'that'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Fi hefyd",
+        "Fi chwaith"
+      ],
+      "example_known": "Me too.",
+      "example_target": "Fi hefyd.",
+      "why": "These map word for word onto 'me too' and 'me neither'."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "bach",
+        "tamed bach",
+        "falle",
+        "jyst",
+        "rhyw fath o"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Ma' fe bach yn ddrud.",
+      "why": "Southern 'bach' and 'falle' hedge as freely as 'a bit' and 'maybe'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "A ti?",
+        "Beth amdanat ti?",
+        "Beth ti'n feddwl?"
+      ],
+      "example_known": "And you?",
+      "example_target": "A ti?",
+      "why": "Two words hand back the turn."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Dim rili",
+        "Sa i'n siŵr…",
+        "Falle",
+        "Ie, ond…"
+      ],
+      "example_known": "Yeah, but…",
+      "example_target": "Ie, ond…",
+      "why": "These reuse chunks the learner already has for gentle dissent."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "so",
+        "ta beth",
+        "a gweud y gwir",
+        "gyda llaw",
+        "o"
+      ],
+      "example_known": "Anyway, by the way…",
+      "example_target": "Ta beth, gyda llaw…",
+      "why": "These are fixed phrases that sit at the start of a clause, as in English."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "soft_mutation",
+      "label": "Soft mutation",
+      "weight": 5,
+      "cue": "\\b(ga i|fynd|goffi|ddim|dda|fawr|feddwl|gymraeg)\\b",
+      "example": "Ga i goffi?",
+      "why": "Initial consonants change (coffi→goffi), so learners fail to recognise words they know."
+    },
+    {
+      "id": "nasal_mutation",
+      "label": "Nasal mutation",
+      "weight": 4,
+      "cue": "\\b(fy|yng?)\\s+(ng|nh|mh|m|n)",
+      "example": "yng Nghaerdydd",
+      "why": "Caerdydd→Nghaerdydd is unrecognisable to English ears."
+    },
+    {
+      "id": "aspirate_mutation",
+      "label": "Aspirate mutation",
+      "weight": 3,
+      "cue": "\\b(a|ei|ac|gyda|â)\\s+(ch|ph|th)",
+      "example": "bara a chaws",
+      "why": "caws→chaws makes word boundaries and roots hard to spot."
+    },
+    {
+      "id": "vso_order",
+      "label": "Verb-first order",
+      "weight": 4,
+      "cue": "^(ma'|mae|o'dd|roedd|es|wnes|ody|wyt)",
+      "example": "Ma' fe'n gweithio.",
+      "why": "The verb comes before the subject, the reverse of English."
+    },
+    {
+      "id": "yes_no_echo",
+      "label": "Echo-verb yes/no",
+      "weight": 5,
+      "cue": "\\b(ydw|ody|odw|oes|na'dw|nag yw|nag oes|do|naddo)\\b",
+      "example": "Wyt ti'n dod? Ydw.",
+      "why": "There is no single yes; answers echo the verb and tense."
+    },
+    {
+      "id": "noun_adjective",
+      "label": "Adjective after noun",
+      "weight": 2,
+      "cue": "\\b(tŷ|car|dyn|menyw|merch)\\s+(mawr|bach|newydd|coch)",
+      "example": "tŷ mawr",
+      "why": "The adjective follows the noun, the reverse of English order."
+    },
+    {
+      "id": "possession_da",
+      "label": "Possession with 'da",
+      "weight": 4,
+      "cue": "'da (fi|ti|fe|hi|ni|chi|nhw)",
+      "example": "Ma' car 'da fi.",
+      "why": "Welsh says 'there's a car with me' and has no verb 'have'."
+    },
+    {
+      "id": "sy_relative",
+      "label": "'sy' as who/which is",
+      "weight": 3,
+      "cue": "\\bsy'?n?\\b",
+      "example": "Pwy sy'n dod?",
+      "why": "'sy' replaces 'mae' after a fronted subject, which is invisible to English logic."
+    },
+    {
+      "id": "yw_vs_mae",
+      "label": "yw/mae focus switch",
+      "weight": 4,
+      "cue": "\\b(beth|faint|pwy) yw\\b",
+      "example": "Beth yw hwnna?",
+      "why": "'Is' takes two forms depending on what is fronted or identified."
+    },
+    {
+      "id": "bod_clause",
+      "label": "'bod' as 'that'",
+      "weight": 3,
+      "cue": "\\bbod\\b",
+      "example": "Wi'n credu bod e'n dda.",
+      "why": "Reported clauses swap the finite verb for 'bod'."
+    },
+    {
+      "id": "inflected_preps",
+      "label": "Inflected prepositions",
+      "weight": 3,
+      "cue": "\\b(arna|arno|arni|amdana|amdano|ato|iddo|iddi)",
+      "example": "Ma' isie bwyd arna i.",
+      "why": "Prepositions take person endings, so many forms share one root."
+    },
+    {
+      "id": "genitive",
+      "label": "Genitive without 'of'",
+      "weight": 2,
+      "cue": "\\b\\w+ y \\w+\\b",
+      "example": "car y dyn",
+      "why": "'The man's car' becomes 'car the man', with no article on the first noun."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "ll_lateral",
+      "label": "ll voiceless lateral",
+      "weight": 5,
+      "cue": "ll",
+      "example": "Llanelli",
+      "why": "English has no voiceless lateral fricative, so learners substitute 'cl' or 'thl'."
+    },
+    {
+      "id": "ch_velar",
+      "label": "ch velar fricative",
+      "weight": 4,
+      "cue": "ch",
+      "example": "bach",
+      "why": "English speakers say 'k' or English 'ch'."
+    },
+    {
+      "id": "rh_voiceless",
+      "label": "rh voiceless r",
+      "weight": 3,
+      "cue": "\\brh",
+      "example": "rhaid",
+      "why": "English has no voiceless r."
+    },
+    {
+      "id": "trilled_r",
+      "label": "Tapped/trilled r",
+      "weight": 3,
+      "cue": "r",
+      "example": "bore",
+      "why": "The English approximant r sounds foreign and r cannot be dropped after vowels."
+    },
+    {
+      "id": "w_vowel",
+      "label": "w as a vowel",
+      "weight": 3,
+      "cue": "w[^aeiouwy]|ŵ|w$",
+      "example": "cwm",
+      "why": "Spelling misleads: 'w' here is /u/, not a consonant."
+    },
+    {
+      "id": "y_values",
+      "label": "Two values of y",
+      "weight": 3,
+      "cue": "y",
+      "example": "mynydd",
+      "why": "y is /ə/ in non-final syllables and /ɪ/ in final ones, a split the learner has to learn."
+    },
+    {
+      "id": "dd_th",
+      "label": "dd vs th",
+      "weight": 2,
+      "cue": "dd|th",
+      "example": "dydd",
+      "why": "dd is voiced 'this' and th is unvoiced 'thin', which spelling hides from English readers."
+    },
+    {
+      "id": "f_ff",
+      "label": "f = v, ff = f",
+      "weight": 2,
+      "cue": "ff|f",
+      "example": "fan hyn",
+      "why": "English readers say 'f' for Welsh f."
+    },
+    {
+      "id": "initial_ng",
+      "label": "Initial ng/ngh",
+      "weight": 4,
+      "cue": "\\bng",
+      "example": "fy nghar i",
+      "why": "English never begins a word with /ŋ/."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Long vowels and circumflex",
+      "weight": 2,
+      "cue": "[âêîôûŵŷ]",
+      "example": "tŷ",
+      "why": "Length is meaningful, and English speakers diphthongise long vowels."
+    },
+    {
+      "id": "diphthongs",
+      "label": "Welsh diphthongs",
+      "weight": 2,
+      "cue": "wy|ae|ai|au|ei|ew|iw|yw",
+      "example": "ffenest",
+      "why": "Combinations like wy and yw have no English spelling match."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(sa|so|smo|dim|ddim|na)\\b",
+      "note": "Southern 'sa i'n/so ti'n' are learnable chunks, but 'ddim' placement and mutation trip learners up."
+    },
+    "yn_question": {
+      "weight": 4,
+      "cue": "\\b(wyt|ydy|ody|oes|o'dd|odd|ti'n)\\b.*\\?",
+      "note": "Questions are often intonation-only ('ti'n…?'), but answers require the echo-verb system."
+    },
+    "copula": {
+      "weight": 4,
+      "cue": "\\b(ma'|mae|yw|ydy|sy|sy'n)\\b",
+      "note": "One English 'is' splits into mae, yw and sy depending on word order and focus."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(es i|nes i|wnes i|o'dd|roedd)\\b|odd\\b|ais\\b",
+      "note": "The -odd/-es i preterite is regular, but it contrasts with the imperfect o'dd and mutates the next word."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(oes|ma' 'na|mae yna|ma' na)\\b",
+      "note": "'There is' is ma' 'na, but it switches to oes in questions and negatives."
+    },
+    "locative": {
+      "weight": 2,
+      "cue": "\\b(ble|yn y|yn yr|fan hyn|fan 'na|yng?)\\b",
+      "note": "'Ble ma'…?' is easy, but 'yn' plus place triggers nasal mutation."
+    }
+  },
+  "version": "0441080a7ecd",
+  "generated": {
+    "stage_key": "6b24b10bf24a98b3a6b4f578e41116a8886918439e374cd43df9049cdbd920dd",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

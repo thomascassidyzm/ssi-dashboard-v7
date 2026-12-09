@@ -278,8 +278,9 @@ async function loadCast() {
 async function masteringOptsFor(voiceId, provider = null) {
   const { voices } = await loadCast();
   const offset = voiceLoudness.loudnessOffsetDb(voices, voiceId, provider);
-  if (!offset) return {};
-  return { targetLufs: voiceLoudness.masteringTargetLufs(offset), loudnessOffsetDb: offset };
+  const tail = require('./shared/audio-tail-energy.cjs').isTom006(voiceId) ? { tailEnergyVoice: voiceId } : {};
+  if (!offset) return tail;
+  return { ...tail, targetLufs: voiceLoudness.masteringTargetLufs(offset), loudnessOffsetDb: offset };
 }
 
 function _clearCastCache() { castCache = { at: 0, roles: [], voices: [], humanRows: [], dialects: new Map() }; }
@@ -593,9 +594,25 @@ async function assertConsentOnNewAssignments(courseCode, config) {
  * @param {object} config - Voice configuration object
  * @returns {Promise<object>} Saved configuration
  */
-async function saveVoiceConfig(courseCode, config) {
+async function saveVoiceConfig(courseCode, config, opts = {}) {
   if (!supabase) {
     throw new Error('Supabase not initialized - cannot save voice config');
+  }
+
+  // ── FILL-ONLY (cs #828·AS, Aran Y 2026-12-09) ────────────────────────────
+  // A save may fill an empty role but never change or blank a cast one unless
+  // the caller names that role in opts.overwrite. #501's v1->v2 settings copy
+  // blanked cym_sv2's Dan/Eleri cast through this very function. The before->
+  // after list is logged on every save and returned; opts.dryRun writes nothing.
+  {
+    const guard = require('./shared/voice-cast-guard.cjs');
+    const before = await loadStoredVoiceConfig(courseCode);
+    const g = guard.fillOnly(before, config, opts.overwrite || []);
+    config = g.config;
+    const lines = guard.formatDiff(courseCode, g.changes, g.kept);
+    console.log(`[VoiceConfig] ${opts.dryRun ? 'DRY RUN ' : ''}${lines.join(' | ')}`);
+    if (opts.dryRun) return { dryRun: true, changes: g.changes, kept: g.kept, lines };
+    opts._diff = { changes: g.changes, kept: g.kept, lines };
   }
 
   // ── THE CONSENT BLOCK, ON THE OTHER CASTING SURFACE (Tom, 2026-08-31) ─────

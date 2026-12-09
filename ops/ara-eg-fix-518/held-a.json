@@ -1,0 +1,1605 @@
+[
+ {
+  "fam": "F1",
+  "line": 782,
+  "row": "people here → ناس هنا",
+  "fix": "delete",
+  "why": "plan lists this pair 1× but the copy has 2 rows — which one is not named",
+  "copy": [
+   "ara_eg_for_eng:S0034L02B02",
+   "ara_eg_for_eng:S0286L01B03"
+  ]
+ },
+ {
+  "fam": "F3",
+  "line": 1285,
+  "row": "quite a while → وقت طويل",
+  "fix": "delete",
+  "why": "row ara_eg_for_eng:S0618L01B02 also claimed by F2 with a different fix",
+  "copy": null
+ },
+ {
+  "fam": "F4",
+  "line": 1326,
+  "row": "how long have you been wanting to start speaking? → بقالك قد إيه عايز تبدأ تتكلم؟",
+  "fix": "delete",
+  "why": "plan lists this pair 1× but the copy has 2 rows — which one is not named",
+  "copy": [
+   "ara_eg_for_eng:S0033L01U05",
+   "ara_eg_for_eng:S0033L02U05"
+  ]
+ },
+ {
+  "fam": "F5",
+  "line": 1455,
+  "row": "thank you for helping me → شكرا علشان تساعدني",
+  "fix": "delete (علشان + subjunctive = 'so that you help me'; S0074L01U01 has the right form)",
+  "why": "not in the 7 Dec copy (already gone or text differs)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 865,
+  "row": "going → ماشي",
+  "fix": "LEGO known → \"doing\" (debut + presentation re-said)",
+  "why": "LEGO not found uniquely in the copy (2 matches)",
+  "copy": [
+   "S0072L01",
+   "S0122L06"
+  ]
+ },
+ {
+  "fam": "F2",
+  "line": 886,
+  "row": "until → لحد",
+  "fix": "re-cut LEGO → so far",
+  "why": "re-cut LEGO: target change + tile cascade, new target not spelled out",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 936,
+  "row": "that way → بيها",
+  "fix": "re-cut LEGO → the way you try to help",
+  "why": "re-cut LEGO: target change + tile cascade, new target not spelled out",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 961,
+  "row": "per → لكل",
+  "fix": "re-cut LEGO → for everyone",
+  "why": "re-cut LEGO: target change + tile cascade, new target not spelled out",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 965,
+  "row": "behind me → ورايا",
+  "fix": "re-cut LEGO → followed me",
+  "why": "re-cut LEGO: target change + tile cascade, new target not spelled out",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 975,
+  "row": "you, miss → إنتي",
+  "fix": "LEGO known → \"you (madam)\" (debut + presentation re-said)",
+  "why": "gloss carries brackets/slash; the edit door refuses NON_EXAMPLE_TEXT — Kai to pick a bracket-free gloss",
+  "copy": [
+   "S0642L01"
+  ]
+ },
+ {
+  "fam": "F2",
+  "line": 976,
+  "row": "sensing → حاسة",
+  "fix": "LEGO known → \"feel (madam)\" (debut + presentation re-said)",
+  "why": "gloss carries brackets/slash; the edit door refuses NON_EXAMPLE_TEXT — Kai to pick a bracket-free gloss",
+  "copy": [
+   "S0642L02"
+  ]
+ },
+ {
+  "fam": "F2",
+  "line": 978,
+  "row": "miss said it → قلتيه",
+  "fix": "LEGO known → \"you said it (madam)\" (debut + presentation re-said)",
+  "why": "gloss carries brackets/slash; the edit door refuses NON_EXAMPLE_TEXT — Kai to pick a bracket-free gloss",
+  "copy": [
+   "S0648L01"
+  ]
+ },
+ {
+  "fam": "F2",
+  "line": 979,
+  "row": "miss goes → تروحي",
+  "fix": "LEGO known → \"go (madam)\" (debut + presentation re-said)",
+  "why": "gloss carries brackets/slash; the edit door refuses NON_EXAMPLE_TEXT — Kai to pick a bracket-free gloss",
+  "copy": [
+   "S0650L01"
+  ]
+ },
+ {
+  "fam": "F2",
+  "line": 980,
+  "row": "perceiving → حاسين",
+  "fix": "LEGO known → \"feel (you all)\" (debut + presentation re-said)",
+  "why": "gloss carries brackets/slash; the edit door refuses NON_EXAMPLE_TEXT — Kai to pick a bracket-free gloss",
+  "copy": [
+   "S0657L02"
+  ]
+ },
+ {
+  "fam": "F2",
+  "line": 1020,
+  "row": "until → لحد",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1021,
+  "row": "until now → لحد دلوقتي",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1022,
+  "row": "happy until now → مبسوط لحد دلوقتي",
+  "fix": "CHANGE_K: happy so far",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1023,
+  "row": "I've been learning until now → أنا بتعلم لحد دلوقتي",
+  "fix": "CHANGE_K: I've been learning so far",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1024,
+  "row": "I was here until now → أنا كنت هنا لحد دلوقتي",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1025,
+  "row": "everything is fine until now → كل حاجة كويس لحد دلوقتي",
+  "fix": "CHANGE_K: everything is fine so far",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1026,
+  "row": "that way → بيها",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1027,
+  "row": "help that way → تساعد بيها",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1028,
+  "row": "I love the way you try to help that way → أنا بحب الطريقة اللي بتحاول تساعد بيها",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1029,
+  "row": "I think you're trying with it → أنا بفكر إنك بتحاول بيها",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1030,
+  "row": "because you're trying with it a lot → علشان بتحاول بيها كتير",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1031,
+  "row": "I'm not sure if you help with it → مش متأكد لو تساعد بيها",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1032,
+  "row": "but you're trying with it now → بس بتحاول بيها دلوقتي",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1033,
+  "row": "you really help with it → بجد تساعد بيها",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1034,
+  "row": "(new)",
+  "fix": "NEW_B: that's the way you try to help|دي الطريقة اللي بتحاول تساعد بيها",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1035,
+  "row": "(new)",
+  "fix": "NEW_U: I don't like the way you try to help|أنا مش بحب الطريقة اللي بتحاول تساعد بيها",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1036,
+  "row": "(new)",
+  "fix": "NEW_U: he likes the way you try to help|هو بيحب الطريقة اللي بتحاول تساعد بيها",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1037,
+  "row": "per → لكل",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1038,
+  "row": "for everyone → لكل واحد",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1039,
+  "row": "behind me → ورايا",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1040,
+  "row": "but behind me → بس ورايا",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1041,
+  "row": "honestly she's behind me → بجد هي ورايا",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1042,
+  "row": "yes, she's really behind me → آه هي ورايا فعلا",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1043,
+  "row": "maybe she's behind me now → يمكن هي ورايا دلوقتي",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1044,
+  "row": "he said she's behind me → هو قال إن هي ورايا",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1045,
+  "row": "she's behind me again → هي ورايا تاني",
+  "fix": "delete",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1046,
+  "row": "(new)",
+  "fix": "NEW_U: she followed me again|هي مشيت ورايا تاني",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F2",
+  "line": 1047,
+  "row": "(new)",
+  "fix": "NEW_U: maybe she followed me|يمكن هي مشيت ورايا",
+  "why": "depends on a re-cut LEGO (re-cuts held: new target not spelled out in the plan)",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1072,
+  "row": "—",
+  "fix": "GLOSS S0060L02",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1073,
+  "row": "—",
+  "fix": "GLOSS S0106L05",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1074,
+  "row": "—",
+  "fix": "NEWLEGO 61",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1075,
+  "row": "—",
+  "fix": "GLOSS S0232L02",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1076,
+  "row": "—",
+  "fix": "NEWLEGO 45",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1077,
+  "row": "—",
+  "fix": "GLOSS S0047L02",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1078,
+  "row": "—",
+  "fix": "GLOSS S0042L01",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1080,
+  "row": "—",
+  "fix": "GLOSS S0009L02",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1085,
+  "row": "—",
+  "fix": "NEWLEGO 71",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1089,
+  "row": "—",
+  "fix": "GLOSS S0019L01",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1091,
+  "row": "—",
+  "fix": "GLOSS S0405L02",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1092,
+  "row": "—",
+  "fix": "NEWLEGO 533",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1098,
+  "row": "—",
+  "fix": "GLOSS S0536L03",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1100,
+  "row": "—",
+  "fix": "GLOSS S0001L05",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1108,
+  "row": "—",
+  "fix": "GLOSS S0018L04",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1109,
+  "row": "—",
+  "fix": "GLOSS S0023L03",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1112,
+  "row": "—",
+  "fix": "GLOSS S0534L02",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1116,
+  "row": "—",
+  "fix": "GLOSS S0009L02",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1118,
+  "row": "—",
+  "fix": "GLOSS S0026L01",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1119,
+  "row": "—",
+  "fix": "GLOSS S0098L01",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1120,
+  "row": "—",
+  "fix": "GLOSS S0217L02",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1122,
+  "row": "—",
+  "fix": "GLOSS S0056L01",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1123,
+  "row": "—",
+  "fix": "GLOSS S0392L01",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1127,
+  "row": "—",
+  "fix": "GLOSS S0047L03",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1143,
+  "row": "—",
+  "fix": "sense note: also 'tonight'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1144,
+  "row": "—",
+  "fix": "sense note: also 'bit', 'some'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1145,
+  "row": "—",
+  "fix": "sense note: also 'moment'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1146,
+  "row": "—",
+  "fix": "sense note: also 'still'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1147,
+  "row": "—",
+  "fix": "sense note: also 'from'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1148,
+  "row": "—",
+  "fix": "sense note: also 'just'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1149,
+  "row": "—",
+  "fix": "sense note: also 'nice'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1150,
+  "row": "—",
+  "fix": "sense note: also 'big'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1151,
+  "row": "—",
+  "fix": "sense note: also 'these'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1152,
+  "row": "—",
+  "fix": "sense note: also 'several'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1153,
+  "row": "—",
+  "fix": "sense note: also 'love'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1154,
+  "row": "—",
+  "fix": "sense note: also 'supposed'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1155,
+  "row": "—",
+  "fix": "sense note: also 'reserve'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1156,
+  "row": "—",
+  "fix": "sense note: also 'close'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1157,
+  "row": "—",
+  "fix": "sense note: also 'honestly'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1158,
+  "row": "—",
+  "fix": "sense note: also 'cup'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1159,
+  "row": "—",
+  "fix": "sense note: also 'baby'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1160,
+  "row": "—",
+  "fix": "sense note: also 'ugly'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1161,
+  "row": "—",
+  "fix": "sense note: also 'outdoors'",
+  "why": "K23 sense note / GLOSS: presentation audio only, no stored text to edit",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1162,
+  "row": "—",
+  "fix": "NEW LEGO everything → كل حاجة (earliest seed with it: \"I don't need to know everything.\")",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1163,
+  "row": "—",
+  "fix": "NEW LEGO again → تاني (earliest seed with it: \"Could you say that again a little more slowly?\")",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1164,
+  "row": "—",
+  "fix": "NEW LEGO anyone → حد (earliest seed with it: \"We didn't want to let anyone hear the truth.\")",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F3",
+  "line": 1165,
+  "row": "—",
+  "fix": "NEW LEGO every → كل (earliest seed with it: \"She won't listen to every word you say.\")",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F4",
+  "line": 1424,
+  "row": "—",
+  "fix": "NEW LEGO مع at seed S0005 (was S16L3); 20 rows become legal",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F4",
+  "line": 1425,
+  "row": "—",
+  "fix": "NEW LEGO طريقة at seed S0327 (was never); 7 rows become legal",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F4",
+  "line": 1426,
+  "row": "—",
+  "fix": "NEW LEGO تلات at seed S0524 (was never); 2 rows become legal",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F4",
+  "line": 1427,
+  "row": "—",
+  "fix": "NEW LEGO شافت at seed S0589 (was never); 2 rows become legal",
+  "why": "new LEGO: structural, and the plan gives it no debut/BUILD/USE rows (would sit under the P10 floor)",
+  "copy": null
+ },
+ {
+  "fam": "F5",
+  "line": 1437,
+  "row": "your friend → صاحبتك",
+  "fix": "LEGO known → \"your friend (female)\"",
+  "why": "gloss carries brackets/slash; the edit door refuses NON_EXAMPLE_TEXT — Kai to pick a bracket-free gloss",
+  "copy": [
+   "S0267L01"
+  ]
+ },
+ {
+  "fam": "F5",
+  "line": 1438,
+  "row": "my friend → صاحبتي",
+  "fix": "LEGO known → \"my friend (female)\"",
+  "why": "gloss carries brackets/slash; the edit door refuses NON_EXAMPLE_TEXT — Kai to pick a bracket-free gloss",
+  "copy": [
+   "S0136L04"
+  ]
+ },
+ {
+  "fam": "F5",
+  "line": 1439,
+  "row": "friend → صاحبة",
+  "fix": "LEGO known → \"friend (female)\"",
+  "why": "gloss carries brackets/slash; the edit door refuses NON_EXAMPLE_TEXT — Kai to pick a bracket-free gloss",
+  "copy": [
+   "S0284L02"
+  ]
+ },
+ {
+  "fam": "F6",
+  "line": 1466,
+  "row": "a lot → كتير",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 7)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1467,
+  "row": "to answer → أرد",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1468,
+  "row": "useful → مفيد",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 8)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1469,
+  "row": "ask you → أسألك",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1470,
+  "row": "show me → توريني",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1471,
+  "row": "fun → ممتع",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 7)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1472,
+  "row": "the time → الوقت",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1473,
+  "row": "before you leave → قبل ما تمشي",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 11)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1474,
+  "row": "your car → عربيتك",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1475,
+  "row": "I can't → ما أقدرش",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1476,
+  "row": "the office → المكتب",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1477,
+  "row": "you left them → سيبتهم",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1478,
+  "row": "something different → حاجة مختلفة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 12)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1479,
+  "row": "questions → أسئلة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1480,
+  "row": "sits down → يقعد",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1481,
+  "row": "to work from home → تشتغل من البيت",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 19)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1482,
+  "row": "a story → قصة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1483,
+  "row": "the room → الأوضة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 11)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1484,
+  "row": "monday → الاتنين",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1485,
+  "row": "this time → المرة دي",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 12)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1486,
+  "row": "he buys → يشتري",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1487,
+  "row": "the same book → نفس الكتاب",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 17)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1488,
+  "row": "ten → عشر",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1489,
+  "row": "problems → مشاكل",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1490,
+  "row": "ought to → المفروض",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1491,
+  "row": "the answers → الإجابات",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1492,
+  "row": "the group → المجموعة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 11)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1493,
+  "row": "playing → اللعب",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1494,
+  "row": "badly → بشكل وحش",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 12)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1495,
+  "row": "the economy → الاقتصاد",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 15)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1496,
+  "row": "her book → كتابها",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 17)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1497,
+  "row": "he leaves me → يسيبني",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1498,
+  "row": "she runs → تجري",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1499,
+  "row": "the field → الغيط",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 13)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1500,
+  "row": "angry → زعلان",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1501,
+  "row": "a message → رسالة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1502,
+  "row": "that place → المكان ده",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 11)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1503,
+  "row": "tomatoes → طماطم",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1504,
+  "row": "the garden → الجنينة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 5, last BUILD at 16)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1505,
+  "row": "to agree → أوافق",
+  "fix": "reorder: BUILDs before the first USE (first USE at 5, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1506,
+  "row": "you work with → بتشتغل معاه",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 14)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1507,
+  "row": "that person over there → الشخص ده هناك",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 12)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1508,
+  "row": "serious → جديين",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 12)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1509,
+  "row": "the bridge → الكوبري",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 13)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1510,
+  "row": "coffee → قهوة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1511,
+  "row": "the church → الكنيسة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 15)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1512,
+  "row": "the towel → الفوطة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 13)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1513,
+  "row": "one → واحدة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1514,
+  "row": "music → موسيقى",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1515,
+  "row": "the hospital → المستشفى",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 18)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1516,
+  "row": "warmer → أدفأ",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1517,
+  "row": "wake up → تصحى",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1518,
+  "row": "the mountains → الجبال",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 13)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1519,
+  "row": "my bedroom → أوضة نومي",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 12)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1520,
+  "row": "bus → أوتوبيس",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1521,
+  "row": "the station → المحطة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 13)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1522,
+  "row": "I argued → اتخانقت",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1523,
+  "row": "all this → كل ده",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 23)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1524,
+  "row": "we have → عندنا",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 11)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1525,
+  "row": "would have been → كان حيكون",
+  "fix": "reorder: BUILDs before the first USE (first USE at 6, last BUILD at 11)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1526,
+  "row": "your family → عيلتك",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 16)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1527,
+  "row": "brave → شجاع",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 12)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1528,
+  "row": "mistake → غلطة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 13)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1529,
+  "row": "broken → مكسور",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 11)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1530,
+  "row": "broke it → كسروه",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1531,
+  "row": "tea → شاي",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1532,
+  "row": "you drink it → تشربها",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 9)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1533,
+  "row": "your coffee → قهوتك",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 12)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1534,
+  "row": "all set → جاهزة",
+  "fix": "reorder: BUILDs before the first USE (first USE at 5, last BUILD at 10)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1535,
+  "row": "sugar → سكر",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 14)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1536,
+  "row": "one of those → واحدة من دول",
+  "fix": "reorder: BUILDs before the first USE (first USE at 7, last BUILD at 16)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1537,
+  "row": "jane → جين",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 21)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1538,
+  "row": "the red one → الأحمر",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 15)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1539,
+  "row": "the chair → الكرسي",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 19)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1540,
+  "row": "madam → مدام",
+  "fix": "reorder: BUILDs before the first USE (first USE at 4, last BUILD at 23)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1541,
+  "row": "I can help you → أقدر أساعدِك",
+  "fix": "reorder: BUILDs before the first USE (first USE at 7, last BUILD at 17)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1542,
+  "row": "i'm not sure if → مش متأكد لو",
+  "fix": "reorder: BUILDs before the first USE (first USE at 8, last BUILD at 13)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1543,
+  "row": "you all go → تروحوا",
+  "fix": "reorder: BUILDs before the first USE (first USE at 5, last BUILD at 16)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F6",
+  "line": 1544,
+  "row": "you all don't have → ما عندكوش",
+  "fix": "reorder: BUILDs before the first USE (first USE at 5, last BUILD at 15)",
+  "why": "F6 reorder: positions are unique per basket, a swap needs a two-step move; not in this pass",
+  "copy": null
+ },
+ {
+  "fam": "F7",
+  "line": 1555,
+  "row": "It wasn't possible, unfortunately. → ماكانش ممكن، للأسف.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0086L01U02 \"it wasn't possible, sadly\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1572,
+  "row": "I didn't do much on Sunday. → ما عملتش حاجة كتير الأحد.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0218L01U01 \"I did not do much on Sunday\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1589,
+  "row": "I wonder if she's going to be there this afternoon. → أنا متسائل لو هي حاتكون هناك بعد الضهر.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0289L03U01 \"I wonder if she is going to be there this afternoon\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1590,
+  "row": "I have to find out where he's going to meet me. → أنا لازم أعرف فين حيتقابل معايا.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0293L02U01 \"I have to find out where he is going to meet me\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1594,
+  "row": "Yes she's a friend of my mother. → آه هي صاحبة لأمي.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0308L01U01 \"yes, she's a friend of my mom's\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1596,
+  "row": "No I don't think it's very important. → لأ أنا مش بفكر إنه مهم قوي.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0330L01U01 \"no, I don't think it's really important\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1597,
+  "row": "Yes I'm sure he's going to be okay. → آه أنا متأكد إنه حيكون كويس.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0340L01U01 \"yes, I'm sure he'll be okay\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1601,
+  "row": "Life isn't easy but it's not meant to be easy. → الحياة مش سهلة بس مش المفروض تكون سهلة.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0483L02B04 \"this life isn't simple but it's not meant to be simple\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1602,
+  "row": "Then I will never trust anyone ever again. → ساعتها أنا عمري ما حاثق في حد تاني.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0490L02B03 \"at that point I'll never trust anyone ever again\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1603,
+  "row": "I love the way you try to help. → أنا بحب الطريقة اللي بتحاول تساعد بيها.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0491L01B03 \"I love the way you try to help that way\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1604,
+  "row": "I'm not planning to lose when it really matters. → أنا مش بخطط إني أخسر لما بيكون مهم فعلًا.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0496L03B03 \"I'm not planning to lose when it actually matters\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1606,
+  "row": "I don't mind if you want to leave without the car. → ما عنديش مانع لو إنت عايز تمشي من غير العربية.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0540L01B03 \"I don't mind if you leave minus the car\""
+  ]
+ },
+ {
+  "fam": "F7",
+  "line": 1607,
+  "row": "Whenever you feel angry. → كل ما تحس إنك زعلان.",
+  "fix": "add the seed sentence as the last USE of its last new LEGO; seed clips reused",
+  "why": "P16 collision: the basket already has this Arabic under different English — which English is the course's is Kai's call",
+  "copy": [
+   "ara_eg_for_eng:S0542L01B03 \"whenever you sense that you're angry\""
+  ]
+ },
+ {
+  "fam": "F9",
+  "line": 1666,
+  "row": "very → قوي",
+  "fix": "mark as new + presentation (first time taught)",
+  "why": "F9 is_new flip: canon P25 (HARD) says a not-new LEGO is never flipped back to new — Kai to rule",
+  "copy": null
+ },
+ {
+  "fam": "F9",
+  "line": 1667,
+  "row": "I hope → متمنى",
+  "fix": "mark as new + presentation (first time taught)",
+  "why": "F9 is_new flip: canon P25 (HARD) says a not-new LEGO is never flipped back to new — Kai to rule",
+  "copy": null
+ },
+ {
+  "fam": "F9",
+  "line": 1668,
+  "row": "do it → تعمله",
+  "fix": "mark as new + presentation (first time taught)",
+  "why": "F9 is_new flip: canon P25 (HARD) says a not-new LEGO is never flipped back to new — Kai to rule",
+  "copy": null
+ },
+ {
+  "fam": "F9",
+  "line": 1669,
+  "row": "speaking → الكلام",
+  "fix": "mark as new + presentation (first time taught)",
+  "why": "F9 is_new flip: canon P25 (HARD) says a not-new LEGO is never flipped back to new — Kai to rule",
+  "copy": null
+ },
+ {
+  "fam": "F9",
+  "line": 1670,
+  "row": "blue → الزرقا",
+  "fix": "mark as new + presentation (first time taught)",
+  "why": "F9 is_new flip: canon P25 (HARD) says a not-new LEGO is never flipped back to new — Kai to rule",
+  "copy": null
+ },
+ {
+  "fam": "F9",
+  "line": 1671,
+  "row": "with → مع",
+  "fix": "mark not-new (F4 moves مع to S0005)",
+  "why": "F9 is_new flip: canon P25 (HARD) says a not-new LEGO is never flipped back to new — Kai to rule",
+  "copy": null
+ }
+]

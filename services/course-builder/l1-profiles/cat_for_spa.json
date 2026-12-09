@@ -1,0 +1,588 @@
+{
+  "course_code": "cat_for_spa",
+  "target_lang": "cat",
+  "known_lang": "spa",
+  "known_profile_version": "ddde1d61e8e9",
+  "pragmatic_map": [
+    {
+      "id": "no_se",
+      "target_forms": [
+        "no ho sé",
+        "ni idea",
+        "no en tinc ni idea"
+      ],
+      "example_known": "No lo sé, lo siento.",
+      "example_target": "No ho sé, ho sento.",
+      "why": "Same frame as Spanish; the neuter 'lo' becomes 'ho', learnt as one chunk."
+    },
+    {
+      "id": "no_entiendo",
+      "target_forms": [
+        "no ho entenc",
+        "no t'entenc",
+        "no et segueixo"
+      ],
+      "example_known": "Perdona, no te entiendo.",
+      "example_target": "Perdona, no t'entenc.",
+      "why": "Near-cognate verb; only the first-person ending -c and the clitic elision are new."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "com?",
+        "què?",
+        "perdó?",
+        "m'ho pots repetir?",
+        "una altra vegada, si us plau"
+      ],
+      "example_known": "¿Puedes repetirlo?",
+      "example_target": "M'ho pots repetir?",
+      "why": "One-word 'com?' covers ¿cómo?/¿mande?; the full request reuses 'pots' plus the 'm'ho' chunk."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "més a poc a poc, si us plau",
+        "pots parlar més a poc a poc?"
+      ],
+      "example_known": "¿Puedes hablar más despacio?",
+      "example_target": "Pots parlar més a poc a poc?",
+      "why": "Catalan says 'a poc a poc' rather than an adverb like despacio; it is one fixed block to drill."
+    },
+    {
+      "id": "learning_disclaimer",
+      "target_forms": [
+        "estic aprenent",
+        "parlo una mica de català",
+        "encara no parlo bé"
+      ],
+      "example_known": "Estoy aprendiendo, todavía no hablo bien.",
+      "example_target": "Estic aprenent, encara no parlo bé.",
+      "why": "Structure mirrors Spanish; 'una mica' replaces 'un poco' and 'encara' replaces 'todavía'."
+    },
+    {
+      "id": "how_do_you_say",
+      "target_forms": [
+        "com es diu…?",
+        "què vol dir…?",
+        "com es diu això?"
+      ],
+      "example_known": "¿Cómo se dice 'ventana' en catalán?",
+      "example_target": "Com es diu 'ventana' en català?",
+      "why": "Exact parallel to ¿cómo se dice?; 'què vol dir' maps directly onto ¿qué quiere decir?"
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "m'entens?",
+        "saps?",
+        "d'acord?",
+        "m'explico?"
+      ],
+      "example_known": "¿Me entiendes?",
+      "example_target": "M'entens?",
+      "why": "Same clitic-plus-verb frame with elision; 'd'acord?' does the job of ¿vale?"
+    },
+    {
+      "id": "hesitation_filler",
+      "target_forms": [
+        "eh…",
+        "doncs…",
+        "bé…",
+        "o sigui…",
+        "és que…"
+      ],
+      "example_known": "Pues… no sé, es que…",
+      "example_target": "Doncs… no ho sé, és que…",
+      "why": "'Doncs' is the native 'pues'; using it instead of Spanish fillers sounds instantly local."
+    },
+    {
+      "id": "self_repair",
+      "target_forms": [
+        "vull dir",
+        "o sigui",
+        "perdó, …",
+        "no, espera"
+      ],
+      "example_known": "Mañana, digo, el lunes.",
+      "example_target": "Demà, vull dir, dilluns.",
+      "why": "'Vull dir' (quiero decir) is the standard repair marker and reuses the 'vull' learners already need."
+    },
+    {
+      "id": "write_it",
+      "target_forms": [
+        "m'ho pots escriure?",
+        "com s'escriu?",
+        "m'ho escrius?"
+      ],
+      "example_known": "¿Me lo escribes?",
+      "example_target": "M'ho escrius?",
+      "why": "Spanish 'me lo' maps onto the single chunk 'm'ho'."
+    },
+    {
+      "id": "quiero_plus_noun_or_infinitive",
+      "target_forms": [
+        "vull",
+        "vull un cafè",
+        "vull anar"
+      ],
+      "example_known": "Quiero un café.",
+      "example_target": "Vull un cafè.",
+      "why": "One short irregular form, 'vull', carries every direct want, as quiero does."
+    },
+    {
+      "id": "me_da_ordering",
+      "target_forms": [
+        "em posa…?",
+        "em dona…?",
+        "em poses…?",
+        "posa'm…"
+      ],
+      "example_known": "¿Me pone un café, por favor?",
+      "example_target": "Em posa un cafè, si us plau?",
+      "why": "Same give/put verbs with the clitic first; 'me' becomes 'em'."
+    },
+    {
+      "id": "quisiera_conditional_softener",
+      "target_forms": [
+        "voldria",
+        "m'agradaria"
+      ],
+      "example_known": "Quisiera una mesa para dos.",
+      "example_target": "Voldria una taula per a dos.",
+      "why": "'Voldria' is the conditional of 'vull' and covers both quisiera and querría."
+    },
+    {
+      "id": "donde_esta_location",
+      "target_forms": [
+        "on és…?",
+        "on són…?",
+        "on hi ha…?"
+      ],
+      "example_known": "¿Dónde está el baño?",
+      "example_target": "On és el lavabo?",
+      "why": "Location of a thing normally takes 'ser' (és), not 'estar', so it is taught as the fixed frame 'on és'."
+    },
+    {
+      "id": "hay_existential",
+      "target_forms": [
+        "hi ha",
+        "hi ha…?",
+        "no hi ha"
+      ],
+      "example_known": "¿Hay pan?",
+      "example_target": "Hi ha pa?",
+      "why": "'Hi ha' is invariable like hay, but it is two words, with the locative 'hi' always present."
+    },
+    {
+      "id": "cuanto_cuesta_price",
+      "target_forms": [
+        "quant costa?",
+        "quant és?",
+        "quant val?",
+        "què li dec?"
+      ],
+      "example_known": "¿Cuánto es?",
+      "example_target": "Quant és?",
+      "why": "Direct one-to-one parallel; only the spelling and sound of 'quant' are new."
+    },
+    {
+      "id": "puedo_permission",
+      "target_forms": [
+        "puc…?",
+        "es pot…?"
+      ],
+      "example_known": "¿Se puede fumar aquí?",
+      "example_target": "Es pot fumar aquí?",
+      "why": "Same impersonal frame; 'se' becomes 'es' before the verb."
+    },
+    {
+      "id": "me_puede_service",
+      "target_forms": [
+        "em pot…?",
+        "em pots…?",
+        "em podria…?"
+      ],
+      "example_known": "¿Me puedes ayudar?",
+      "example_target": "Em pots ajudar?",
+      "why": "The beneficiary clitic stays in first position, so only the shape 'em' is new."
+    },
+    {
+      "id": "que_pasa_situation",
+      "target_forms": [
+        "què passa?",
+        "què ha passat?",
+        "què et passa?"
+      ],
+      "example_known": "¿Qué te pasa?",
+      "example_target": "Què et passa?",
+      "why": "Identical structure; 'te' becomes 'et' before the verb."
+    },
+    {
+      "id": "subjectless_verbs",
+      "target_forms": [
+        "tinc gana",
+        "necessito",
+        "busco",
+        "no ho sé"
+      ],
+      "example_known": "Tengo hambre.",
+      "example_target": "Tinc gana.",
+      "why": "Pro-drop works as in Spanish; 'gana' means hunger here, a fixed chunk."
+    },
+    {
+      "id": "intonation_only_questions",
+      "target_forms": [
+        "tens canvi?",
+        "està obert?",
+        "que tens canvi?"
+      ],
+      "example_known": "¿Tienes cambio?",
+      "example_target": "Tens canvi?",
+      "why": "Rising intonation alone works exactly as in Spanish; the optional leading 'que' is just colloquial colour."
+    },
+    {
+      "id": "por_favor_tag",
+      "target_forms": [
+        "si us plau",
+        "perdoni",
+        "escolti",
+        "disculpi"
+      ],
+      "example_known": "Perdone, la cuenta, por favor.",
+      "example_target": "Perdoni, el compte, si us plau.",
+      "why": "'Si us plau' replaces por favor; 'escolti' is the polite equivalent of oiga."
+    },
+    {
+      "id": "tag_question_no",
+      "target_forms": [
+        "oi?",
+        "no?",
+        "eh?",
+        "veritat?"
+      ],
+      "example_known": "Hace frío, ¿verdad?",
+      "example_target": "Fa fred, oi?",
+      "why": "'Oi?' is the native, effortless tag; 'no?' also works just as in Spanish."
+    },
+    {
+      "id": "strong_agreement",
+      "target_forms": [
+        "és clar",
+        "clar que sí",
+        "per descomptat",
+        "exacte",
+        "això mateix",
+        "totalment"
+      ],
+      "example_known": "¡Claro que sí!",
+      "example_target": "Clar que sí!",
+      "why": "Near-identical cognates; 'això mateix' does the job of eso es."
+    },
+    {
+      "id": "vale_acknowledgement",
+      "target_forms": [
+        "d'acord",
+        "vale",
+        "som-hi",
+        "bé",
+        "ja"
+      ],
+      "example_known": "Vale, nos vemos mañana.",
+      "example_target": "D'acord, ens veiem demà.",
+      "why": "'D'acord' is the neutral form, 'vale' is heard colloquially, and 'som-hi' covers venga."
+    },
+    {
+      "id": "reaction_surprise",
+      "target_forms": [
+        "de veritat?",
+        "no m'ho diguis!",
+        "ostres!",
+        "mare meva!"
+      ],
+      "example_known": "¡No me digas!",
+      "example_target": "No m'ho diguis!",
+      "why": "Direct parallels; 'ostres!' is the everyday reaction where Spanish would say ¡anda! or ¡qué fuerte!"
+    },
+    {
+      "id": "que_plus_adjective",
+      "target_forms": [
+        "que bé!",
+        "que guai!",
+        "quina pena!",
+        "quin rotllo!",
+        "que estrany!"
+      ],
+      "example_known": "¡Qué pena!",
+      "example_target": "Quina pena!",
+      "why": "'Que' goes before adjectives; before nouns Catalan uses quin/quina, so these are taught as whole chunks."
+    },
+    {
+      "id": "adding_a_thought",
+      "target_forms": [
+        "i a més",
+        "i també",
+        "a part d'això",
+        "és que"
+      ],
+      "example_known": "Y además es barato.",
+      "example_target": "I a més és barat.",
+      "why": "'A més' is the same as además split in two; the 'y' becomes the vowel 'i'."
+    },
+    {
+      "id": "me_too_neither",
+      "target_forms": [
+        "jo també",
+        "jo tampoc",
+        "a mi també",
+        "a mi tampoc"
+      ],
+      "example_known": "A mí tampoco.",
+      "example_target": "A mi tampoc.",
+      "why": "Identical logic, with clipped endings and no accent on 'mi'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "i tu?",
+        "tu què en penses?",
+        "què et sembla?",
+        "i vosaltres?"
+      ],
+      "example_known": "¿Qué te parece?",
+      "example_target": "Què et sembla?",
+      "why": "'Semblar' does the job of parecer in the same frame."
+    },
+    {
+      "id": "soft_disagreement",
+      "target_forms": [
+        "sí, però…",
+        "bé, depèn",
+        "home…",
+        "ja, però"
+      ],
+      "example_known": "Ya, pero depende.",
+      "example_target": "Ja, però depèn.",
+      "why": "Same hedging moves; 'home…' works exactly like hombre…"
+    },
+    {
+      "id": "backchannel_listening",
+      "target_forms": [
+        "ajà",
+        "sí, sí",
+        "mmm",
+        "ja, ja"
+      ],
+      "example_known": "Ya, ya.",
+      "example_target": "Ja, ja.",
+      "why": "Same sounds and function; 'ja' is pronounced with a zh-like sound, not Spanish j."
+    },
+    {
+      "id": "overlap_jumping_in",
+      "target_forms": [
+        "escolta",
+        "mira",
+        "doncs",
+        "doncs jo"
+      ],
+      "example_known": "Oye, ¿y si vamos mañana?",
+      "example_target": "Escolta, i si hi anem demà?",
+      "why": "'Escolta' is the native oye; 'doncs jo' replaces pues yo."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "vaig_past",
+      "label": "vaig + infinitive is past, not future",
+      "weight": 5,
+      "cue": "(^|\\s)(vaig|vas|vam|vau|van) [a-z]+(ar|er|re|ir)\\b",
+      "example": "Ahir vaig anar a Girona.",
+      "why": "It looks like Spanish 'voy a ir' (future) but means 'fui' (past)."
+    },
+    {
+      "id": "hi_en_clitics",
+      "label": "pronouns hi and en",
+      "weight": 4,
+      "cue": "\\bn'|\\bhi\\b|\\ben (tinc|vull|queda)",
+      "example": "N'hi ha dos; no en tinc.",
+      "why": "Spanish has no partitive or locative clitic, so these get dropped or misread."
+    },
+    {
+      "id": "ho_neuter",
+      "label": "neuter ho",
+      "weight": 3,
+      "cue": "\\bho\\b|'ho\\b",
+      "example": "No ho sé.",
+      "why": "Spanish 'lo' splits into el/la/ho, and learners say 'no el sé'."
+    },
+    {
+      "id": "ser_location",
+      "label": "ser for location",
+      "weight": 3,
+      "cue": "(^|\\s)(és|són|sóc) a\\b",
+      "example": "La Maria és a casa.",
+      "why": "Spanish uses estar for location; 'és a casa' sounds like a definition."
+    },
+    {
+      "id": "personal_article",
+      "label": "article before names",
+      "weight": 2,
+      "cue": "\\b(en|la|l') ?(joan|maria|pere|anna|jordi|marta|eva)\\b",
+      "example": "L'Anna i en Pere són aquí.",
+      "why": "'En' before a name is a personal article and gets confused with the preposition 'en'."
+    },
+    {
+      "id": "que_question",
+      "label": "question-opening que",
+      "weight": 2,
+      "cue": "^que [a-z]",
+      "example": "Que vens demà?",
+      "why": "Unstressed 'que' opening a yes/no question is misread as ¿qué?"
+    },
+    {
+      "id": "possessive_article",
+      "label": "article plus possessive",
+      "weight": 2,
+      "cue": "\\b(el|la|els|les) (meu|meva|teu|teva|seu|seva|nostre|nostra|vostre|vostra)s?\\b",
+      "example": "La meva germana.",
+      "why": "Spanish drops the article ('mi hermana'), so 'la meva' feels redundant and gets left out."
+    },
+    {
+      "id": "vinc_direction",
+      "label": "venir towards the listener",
+      "weight": 2,
+      "cue": "\\bvinc\\b",
+      "example": "Ara vinc!",
+      "why": "Catalan says 'vinc' where Spanish says 'ya voy', so the direction feels reversed."
+    },
+    {
+      "id": "contractions",
+      "label": "pel, al, del, cal",
+      "weight": 2,
+      "cue": "\\b(pel|pels|cal|can)\\b",
+      "example": "Passem pel centre.",
+      "why": "'Pel' = por el and 'cal/can' = casa de are opaque to Spanish speakers."
+    },
+    {
+      "id": "false_friends",
+      "label": "false friends",
+      "weight": 3,
+      "cue": "\\b(gana|prou|força|enraonar|mandra|cap)\\b",
+      "example": "No tinc cap ganes; és força car.",
+      "why": "'Gana' = hunger, 'força' = quite, 'cap' = no/any; Spanish intuitions mislead."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "neutral_vowel",
+      "label": "unstressed a/e as schwa",
+      "weight": 3,
+      "cue": "[a-z]{2,}(a|e|es)\\b",
+      "example": "casa, pare",
+      "why": "Spanish keeps every vowel full; central Catalan reduces unstressed a/e to [ə]."
+    },
+    {
+      "id": "unstressed_o_to_u",
+      "label": "unstressed o as [u]",
+      "weight": 2,
+      "cue": "o[a-z]*[àéèíóòú]",
+      "example": "bonic, comprar",
+      "why": "Spanish speakers keep [o] where Catalan says [u]."
+    },
+    {
+      "id": "open_closed_mid",
+      "label": "open è and ò",
+      "weight": 2,
+      "cue": "[èò]",
+      "example": "cafè, dona vs. dóna, porta",
+      "why": "Spanish has a single e and a single o, so the open/closed contrast is not heard or made."
+    },
+    {
+      "id": "postalveolars",
+      "label": "x, j, g+e/i sounds",
+      "weight": 4,
+      "cue": "x|j|g[ei]",
+      "example": "xocolata, joc, gent, peix",
+      "why": "Spanish lacks [ʃ] and [ʒ], so learners substitute [tʃ], [x] or [s]."
+    },
+    {
+      "id": "voiced_s",
+      "label": "voiced intervocalic s and z",
+      "weight": 3,
+      "cue": "[aeiouàèéíòóú]s[aeiouàèéíòóú]|z",
+      "example": "casa vs. caça, zero",
+      "why": "Spanish has no phonemic [z]; casa/caça would collapse into one word."
+    },
+    {
+      "id": "affricates",
+      "label": "tx, tg, tj, final ig",
+      "weight": 3,
+      "cue": "tx|tg|tj|ig\\b",
+      "example": "cotxe, platja, mig",
+      "why": "Voiced [dʒ] and word-final affricates do not exist in Spanish."
+    },
+    {
+      "id": "final_clusters",
+      "label": "final consonant clusters and devoicing",
+      "weight": 3,
+      "cue": "(nt|lt|rt|ts|ds|sc|rd)\\b",
+      "example": "molt, dimarts, verd",
+      "why": "Spanish words rarely end in clusters; learners add a vowel or misvoice the ending."
+    },
+    {
+      "id": "silent_final_r",
+      "label": "silent infinitive -r",
+      "weight": 2,
+      "cue": "(ar|er|ir)\\b",
+      "example": "parlar, menjar",
+      "why": "Spanish pronounces final -r; central Catalan drops it in most infinitives."
+    },
+    {
+      "id": "dark_and_geminate_l",
+      "label": "dark l and l·l",
+      "weight": 2,
+      "cue": "l·l|l\\b",
+      "example": "col·legi, mal",
+      "why": "Velarised [ɫ] and geminate [ll] are both foreign to Spanish."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 1,
+      "cue": "\\bno\\b",
+      "note": "Preverbal 'no' works exactly as in Spanish; the optional 'pas' only needs recognising."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "\\?$|^que ",
+      "note": "Intonation alone works, as in Spanish; only the optional leading 'que' is new."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(^|\\s)(és|sóc|són|ets|som|sou|estic|està|estan)(\\s|$|\\?)",
+      "note": "There are still two copulas, but location takes 'ser' and the ser/estar boundary with adjectives differs."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(^|\\s)(vaig|vas|vam|vau|van) [a-z]+(ar|er|re|ir)\\b",
+      "note": "The everyday past is periphrastic 'vaig + infinitive', which looks like the Spanish 'ir a' future."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bhi ha\\b|n'hi ha",
+      "note": "'Hi ha' is invariable like hay; only the obligatory 'hi' and the partitive 'n'hi ha' are new."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\bon (és|són)|\\bhi\\b",
+      "note": "'On és' uses ser, and the clitic 'hi' replaces place phrases ('hi vaig'), which Spanish lacks."
+    }
+  },
+  "version": "834f77ea9752",
+  "generated": {
+    "stage_key": "8f864c1433eb5a4acac0a2a06bfbd9ba838910e9f50635bcf8f8e0e41cbb7fe3",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

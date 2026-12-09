@@ -1,0 +1,5 @@
+{"ops":[
+ {"op":"lego.update","lego_id":"S1087L02","expect":{"known_text":"are they?","target_text":"ydyn nhw?","target1_audio_id":"acbc3d08-575f-40c9-a61a-4b6b4da18227","target2_audio_id":"231d88aa-b880-49db-ace2-fc788d4b617e"},"set":{"known_text":"they are","target_text":"ydyn nhw"}},
+ {"op":"audio.link","target":"lego","lego_id":"S1087L02","slot":"target1","audio_id":"acbc3d08-575f-40c9-a61a-4b6b4da18227","allow_text_mismatch":true},
+ {"op":"audio.link","target":"lego","lego_id":"S1087L02","slot":"target2","audio_id":"231d88aa-b880-49db-ace2-fc788d4b617e","allow_text_mismatch":true}
+]}

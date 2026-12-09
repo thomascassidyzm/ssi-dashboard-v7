@@ -1,0 +1,517 @@
+{
+  "course_code": "tur_for_eng",
+  "target_lang": "tur",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Bilmiyorum",
+        "Bilmem",
+        "Emin değilim"
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Bilmiyorum.",
+      "why": "One fixed chunk covers 'I don't know', and 'dunno' is simply the shorter 'Bilmem'."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Anlamadım",
+        "Efendim?",
+        "Pardon?"
+      ],
+      "example_known": "Sorry, I didn't understand.",
+      "example_target": "Pardon, anlamadım.",
+      "why": "Turkish uses the past 'I didn't understand' as the standard repair signal, and 'Efendim?' is the polite 'sorry?'."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Tekrar eder misiniz?",
+        "Bir daha?",
+        "Tekrar?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Tekrar eder misiniz?",
+      "why": "One polite question chunk works everywhere, and 'Bir daha?' is the casual 'one more time?'."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Daha yavaş, lütfen",
+        "Yavaş konuşur musunuz?"
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Daha yavaş, lütfen.",
+      "why": "It follows the English word order exactly, so there is nothing new to process."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Türkçe öğreniyorum",
+        "Biraz Türkçe konuşuyorum",
+        "Türkçem iyi değil"
+      ],
+      "example_known": "I'm learning Turkish.",
+      "example_target": "Türkçe öğreniyorum.",
+      "why": "The person is shown in the verb ending, so the learner can drop 'I' and say one fixed chunk."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Türkçesi ne?",
+        "Buna ne denir?",
+        "Türkçe nasıl denir?"
+      ],
+      "example_known": "What's that called?",
+      "example_target": "Buna ne denir?",
+      "why": "Pointing and saying 'Buna ne denir?' avoids attaching suffixes to a foreign word."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "Değil mi?",
+        "Anladın mı?",
+        "Doğru mu?"
+      ],
+      "example_known": "Is that right?",
+      "example_target": "Doğru mu?",
+      "why": "Each one is short and adds 'mi?' to a single word, which is the template for all yes/no questions."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "şey",
+        "yani",
+        "ee",
+        "hani",
+        "işte"
+      ],
+      "example_known": "Um, I mean…",
+      "example_target": "Şey, yani…",
+      "why": "'Şey' (literally 'thing') is the universal hesitation word and buys planning time for verb-final sentences."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Ne demek?",
+        "Bu ne demek?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Bu ne demek?",
+      "why": "It is a fixed three-word chunk and does not need a verb conjugation."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "… alabilir miyim?",
+        "… istiyorum",
+        "…, lütfen"
+      ],
+      "example_known": "Can I have a tea?",
+      "example_target": "Bir çay alabilir miyim?",
+      "why": "'X alabilir miyim?' is the polite default, and 'X, lütfen' is the zero-grammar fallback."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "… nerede?",
+        "Buralarda … var mı?"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "Tuvalet nerede?",
+      "why": "You just say the noun and then 'nerede?', with no verb and no article."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Ne kadar?",
+        "Bu ne kadar?",
+        "Kaç lira?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Bu ne kadar?",
+      "why": "One invariant chunk works for every price question."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "…-ebilir miyim?",
+        "Olur mu?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Buraya oturabilir miyim?",
+      "why": "The ending '-(y)abilir miyim?' covers can/may/is it OK, and 'Olur mu?' is a verb-free backup."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Ne oluyor?",
+        "Ne var?",
+        "Naber?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Ne oluyor?",
+      "why": "It is a two-word fixed chunk, and 'Naber?' covers the casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "lütfen",
+        "teşekkürler",
+        "sağ ol",
+        "rica ederim",
+        "önemli değil"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "Teşekkürler! — Önemli değil.",
+      "why": "These are fixed formulas, and 'sağ ol' is the casual 'cheers'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "… lazım",
+        "… gerek",
+        "…-mem lazım"
+      ],
+      "example_known": "I need water.",
+      "example_target": "Su lazım.",
+      "why": "With 'lazım' after the noun, you need no verb conjugation at all."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Ne zaman?",
+        "Saat kaçta?",
+        "Ne kadar sürer?"
+      ],
+      "example_known": "What time does it leave?",
+      "example_target": "Saat kaçta kalkıyor?",
+      "why": "The three fixed question words map one-to-one onto when / what time / how long."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Evet",
+        "Aynen",
+        "Tabii",
+        "Kesinlikle",
+        "Tamam"
+      ],
+      "example_known": "Exactly!",
+      "example_target": "Aynen!",
+      "why": "These are single words, and 'Aynen' is the everyday 'exactly/totally'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Hı hı",
+        "Evet",
+        "Öyle mi?",
+        "Anladım",
+        "Haa"
+      ],
+      "example_known": "Oh really?",
+      "example_target": "Öyle mi?",
+      "why": "'Öyle mi?' ('is it so?') is the standard interested reply."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Vay!",
+        "Vay be!",
+        "Ne güzel!",
+        "Süper!",
+        "Eyvah!",
+        "Yazık!"
+      ],
+      "example_known": "That's great!",
+      "example_target": "Ne güzel!",
+      "why": "'Ne + adjective!' is one productive template, and the rest are fixed interjections."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "değil mi?"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "Sıcak, değil mi?",
+      "why": "A single invariant tag replaces all of English's matched auxiliaries."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Bence",
+        "Sanırım",
+        "Galiba"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Bence güzel.",
+      "why": "'Bence' ('in my view') is a single word at the start, with no verb and no clause to embed."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Ben de",
+        "Ben de öyle"
+      ],
+      "example_known": "Me too.",
+      "example_target": "Ben de.",
+      "why": "'Ben de' serves for both 'me too' and 'me neither'; the context supplies the polarity."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "biraz",
+        "galiba",
+        "belki",
+        "sanki",
+        "bir"
+      ],
+      "example_known": "It's a bit expensive.",
+      "example_target": "Biraz pahalı.",
+      "why": "Hedges are single words placed before the predicate, with no grammar change."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Ya sen?",
+        "Ya siz?",
+        "Sen ne düşünüyorsun?"
+      ],
+      "example_known": "And you?",
+      "example_target": "Ya sen?",
+      "why": "'Ya' plus a pronoun is a two-word turn-passer."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Pek değil",
+        "Bilmem…",
+        "Evet ama…",
+        "Emin değilim"
+      ],
+      "example_known": "Not really.",
+      "example_target": "Pek değil.",
+      "why": "These are fixed hedged negatives built on 'değil', with no verb negation needed."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "yani",
+        "neyse",
+        "aslında",
+        "bu arada",
+        "ha"
+      ],
+      "example_known": "Actually, I'm tired.",
+      "example_target": "Aslında yorgunum.",
+      "why": "These are sentence-initial words that work like the English ones, with no grammar attached."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_final_order",
+      "label": "SOV: verb comes last",
+      "weight": 4,
+      "cue": "(iyor|ıyor|uyor|üyor)(um|sun|uz|sunuz|lar)?$",
+      "example": "Ben çay içiyorum.",
+      "why": "English speakers wait for the verb in second position and lose track of who did what."
+    },
+    {
+      "id": "person_in_suffix",
+      "label": "Dropped pronouns, person in endings",
+      "weight": 4,
+      "cue": "(yorum|yoruz|dım|dim|dum|düm|dık|dik)",
+      "example": "Geliyorum.",
+      "why": "There is no separate 'I/we', so learners miss the person marked at the end of the verb."
+    },
+    {
+      "id": "case_suffixes",
+      "label": "Case endings instead of prepositions",
+      "weight": 4,
+      "cue": "(dan|den|tan|ten|ya|ye)(\\s|$)",
+      "example": "Evden okula gidiyorum.",
+      "why": "'from/to' are glued onto the noun, so English speakers listen for separate words that never come."
+    },
+    {
+      "id": "definite_accusative",
+      "label": "Accusative marks definiteness",
+      "weight": 3,
+      "cue": "(yı|yi|yu|yü|nı|ni|nu|nü)\\s",
+      "example": "Suyu içtim.",
+      "why": "'The water' vs 'water' is shown by an object ending rather than an article."
+    },
+    {
+      "id": "genitive_possessive",
+      "label": "Possessive chains and postpositions",
+      "weight": 3,
+      "cue": "(önünde|arkasında|yanında|içinde|üstünde|altında)",
+      "example": "evin önünde",
+      "why": "'In front of the house' is literally 'house's front-its-in', the reverse of English order."
+    },
+    {
+      "id": "have_with_var",
+      "label": "'Have' = possessed + var/yok",
+      "weight": 3,
+      "cue": "(m|n|ım|im|um|üm)\\s(var|yok)",
+      "example": "Arabam var.",
+      "why": "There is no 'have' verb; English speakers hunt for one and mis-map 'var' as 'there is' only."
+    },
+    {
+      "id": "mi_particle",
+      "label": "Question particle mi",
+      "weight": 3,
+      "cue": "\\s(mi|mı|mu|mü)",
+      "example": "Çay mı istiyorsun?",
+      "why": "Questions are marked by a separate particle whose position sets the focus, not by intonation or inversion."
+    },
+    {
+      "id": "evidential_mis",
+      "label": "Reported past -miş",
+      "weight": 3,
+      "cue": "(mış|miş|muş|müş)",
+      "example": "Gelmiş.",
+      "why": "English has no grammatical 'apparently', so -miş gets read as a plain past."
+    },
+    {
+      "id": "participle_relatives",
+      "label": "Relative clauses before the noun",
+      "weight": 4,
+      "cue": "(dığ|diğ|duğ|düğ|tığ|tiğ|tuğ|tüğ)",
+      "example": "okuduğum kitap",
+      "why": "'The book that I read' becomes 'my-read book', with no 'that/who' to anchor on."
+    },
+    {
+      "id": "formal_plural_you",
+      "label": "sen vs siz",
+      "weight": 2,
+      "cue": "(siniz|sınız|sunuz|sünüz)",
+      "example": "Nasılsınız?",
+      "why": "A single English 'you' splits into an informal and a formal/plural form."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "undotted_i",
+      "label": "ı (undotted i)",
+      "weight": 4,
+      "cue": "ı",
+      "example": "kız",
+      "why": "This unrounded close back vowel has no English counterpart and is usually replaced with 'i' or schwa."
+    },
+    {
+      "id": "front_rounded",
+      "label": "ö and ü",
+      "weight": 4,
+      "cue": "[öü]",
+      "example": "gözlük",
+      "why": "English has no front rounded vowels; learners say 'o/u' or 'e/i' and change the word."
+    },
+    {
+      "id": "soft_g",
+      "label": "ğ (yumuşak g)",
+      "weight": 3,
+      "cue": "ğ",
+      "example": "dağ",
+      "why": "It is never pronounced as 'g'; it lengthens or glides the vowel, and English readers pronounce it as g."
+    },
+    {
+      "id": "spelling_c_cedilla",
+      "label": "c / ç / ş letters",
+      "weight": 3,
+      "cue": "[cçş]",
+      "example": "çocuk, cam, şey",
+      "why": "'c' is /dʒ/, not k or s, and English readers misread it until it is automatic."
+    },
+    {
+      "id": "geminates",
+      "label": "Double consonants",
+      "weight": 3,
+      "cue": "(nn|ll|kk|tt|mm|ss|rr|dd|pp)",
+      "example": "anne, dikkat",
+      "why": "English never holds consonants long, but Turkish length is contrastive."
+    },
+    {
+      "id": "vowel_harmony",
+      "label": "Vowel harmony in suffixes",
+      "weight": 3,
+      "cue": "(lar|ler)",
+      "example": "evler, kitaplar",
+      "why": "Suffix vowels must match the stem, and English speakers default to a single neutral vowel."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure, unglided e and o",
+      "weight": 2,
+      "cue": "[eo]",
+      "example": "ben, ol",
+      "why": "English diphthongizes these vowels into 'ey/ow', which sounds strongly foreign."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped r, devoiced final r",
+      "weight": 2,
+      "cue": "r",
+      "example": "bir, araba",
+      "why": "The English approximant r is wrong here, and a final r is breathy-voiceless."
+    },
+    {
+      "id": "pre_stressing_suffixes",
+      "label": "Stress before -me/-mi",
+      "weight": 3,
+      "cue": "(miyor|mıyor|muyor|müyor|madı|medi|\\smi|\\smı)",
+      "example": "GELmiyorum",
+      "why": "Stress is normally final, but negation and the question particle pull it earlier, which English speakers do not predict."
+    },
+    {
+      "id": "final_h",
+      "label": "Pronounced h everywhere",
+      "weight": 2,
+      "cue": "h(\\s|$)",
+      "example": "sabah",
+      "why": "English drops or never has a word-final h."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 4,
+      "cue": "(değil|yok|miyor|mıyor|muyor|müyor|madı|medi|maz|mez)",
+      "note": "Turkish has three negation systems: -me inside verbs, 'değil' for nominals and 'yok' for existence; the verb-internal one is the hard part."
+    },
+    "yn_question": {
+      "weight": 3,
+      "cue": "\\s(mi|mı|mu|mü)",
+      "note": "The particle is separate, takes vowel harmony and carries person endings (miyim, misin), and there is no inversion to lean on."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "(yım|yim|yum|yüm|sın|sin|sun|sün|dır|dir|dur|dür)",
+      "note": "'Be' is a suffix that is zero in the 3rd person, so 'I am a teacher' = 'Öğretmenim', with no word for 'am'."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "(dı|di|du|dü|tı|ti|tu|tü)(m|n|k|nız|niz|nuz|nüz)?",
+      "note": "-dI plus a person ending is regular, but it has 8 harmony/voicing variants and contrasts with evidential -miş."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "(var|yok)",
+      "note": "'var/yok' are invariant and easy, though they double as 'have'."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(da|de|ta|te)(\\s|$|\\?)",
+      "note": "'In/at' is a suffix that harmonizes and assimilates (-da/-de/-ta/-te), not a preposition."
+    }
+  },
+  "version": "5870d34dd0bd",
+  "generated": {
+    "stage_key": "520a3cc556c93059760df7b0147e4e1c03e5a491ecdf1d6a8aba2aed9ce7437e",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

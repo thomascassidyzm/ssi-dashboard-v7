@@ -1,0 +1,520 @@
+{
+  "course_code": "deu_at_for_eng",
+  "target_lang": "deu",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Ich weiß nicht.",
+        "Keine Ahnung.",
+        "Ich bin nicht sicher."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Ich weiß nicht.",
+      "why": "Direct one-to-one chunks. 'Keine Ahnung' covers 'no idea' and 'dunno' alike."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Wie bitte?",
+        "Ich verstehe nicht.",
+        "Was?"
+      ],
+      "example_known": "Sorry? I didn't catch that.",
+      "example_target": "Wie bitte? Ich verstehe nicht.",
+      "why": "'Wie bitte?' is the polite repair default in Austria. Bare 'Was?' sounds blunt."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Noch einmal, bitte.",
+        "Können Sie das wiederholen?"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Noch einmal, bitte?",
+      "why": "'Noch einmal, bitte' avoids verb conjugation and sounds natural."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Langsamer, bitte.",
+        "Bitte langsamer."
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Langsamer, bitte.",
+      "why": "A single comparative plus 'bitte' does the whole job."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Ich lerne Deutsch.",
+        "Mein Deutsch ist nicht so gut.",
+        "Nur ein bisschen."
+      ],
+      "example_known": "I'm learning, my German isn't very good.",
+      "example_target": "Ich lerne noch, mein Deutsch ist nicht so gut.",
+      "why": "German has no continuous tense, so 'ich lerne noch' does the work of 'I'm still learning'."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Wie sagt man …?",
+        "Wie heißt das?"
+      ],
+      "example_known": "How do you say 'fork'?",
+      "example_target": "Wie sagt man 'fork'?",
+      "why": "The impersonal 'man' is a frozen chunk and needs no person agreement."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "… gell?",
+        "… oder?",
+        "Verstehen Sie?"
+      ],
+      "example_known": "It's expensive, you know?",
+      "example_target": "Das ist teuer, gell?",
+      "why": "An Austrian tag at the end of a sentence ('gell', or 'oder') replaces every English check phrase."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "äh",
+        "also",
+        "naja",
+        "halt"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Äh, naja, also…",
+      "why": "'Also' and 'naja' hold the turn. Learners should not use 'so', because German 'so' means 'like this'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Was heißt das?",
+        "Was bedeutet …?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Was heißt das?",
+      "why": "'Was heißt das?' is shorter and more common than 'bedeuten'."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Ich hätte gern …",
+        "Ich nehme …",
+        "Einen …, bitte."
+      ],
+      "example_known": "I'd like a coffee.",
+      "example_target": "Ich hätte gern einen Kaffee.",
+      "why": "'Ich hätte gern' is the polite set chunk. 'Ich will' sounds demanding."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Wo ist …?",
+        "Gibt es hier …?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Wo ist der Bahnhof?",
+      "why": "Same structure as English, so the learner just swaps the words."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Was kostet das?",
+        "Wie viel kostet das?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Was kostet das?",
+      "why": "Austrians say 'Was kostet…'. 'What' replaces 'how much'."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Darf ich …?",
+        "Kann ich …?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Darf ich mich hier hinsetzen?",
+      "why": "'Darf ich' plus an infinitive at the end is one reusable frame."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Was ist los?",
+        "Was passiert?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Was ist los?",
+      "why": "'Was ist los?' covers both 'what's up' and 'what's wrong'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "bitte",
+        "danke",
+        "danke schön",
+        "bitte gern",
+        "passt"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "Danke! — Bitte, gern.",
+      "why": "'Bitte' also answers 'thanks'. 'Passt' means 'that's fine'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Ich brauche …",
+        "Ich muss …"
+      ],
+      "example_known": "I need a ticket, I have to go.",
+      "example_target": "Ich brauche ein Ticket, ich muss gehen.",
+      "why": "Things take 'brauchen'. Actions take 'müssen' plus an infinitive at the end."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Wann …?",
+        "Um wie viel Uhr …?",
+        "Wie lange …?"
+      ],
+      "example_known": "When does it start?",
+      "example_target": "Wann fängt es an?",
+      "why": "Only the question word changes. Watch the separable verb split ('fängt … an')."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Ja.",
+        "Genau.",
+        "Eh.",
+        "Sicher.",
+        "Passt."
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ja, genau.",
+      "why": "'Genau' is the all-purpose agreement word. Austrian 'eh' means 'sure, obviously'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Mhm.",
+        "Ja.",
+        "Aha.",
+        "Echt?",
+        "Wirklich?"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "Echt? Aha.",
+      "why": "Short interjections that don't need grammar."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Super!",
+        "Leiwand!",
+        "Oje!",
+        "Toll!",
+        "Echt?"
+      ],
+      "example_known": "Oh no! — Cool!",
+      "example_target": "Oje! — Leiwand!",
+      "why": "'Oje' is the Austrian 'oh no'. 'Leiwand' is the Austrian 'cool'."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "… gell?",
+        "… oder?",
+        "… nicht?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Es ist kalt, gell?",
+      "why": "One invariant tag replaces all of English's auxiliary-matching tags."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Ich glaube, …",
+        "Ich finde, …",
+        "Meiner Meinung nach …"
+      ],
+      "example_known": "I think it's good.",
+      "example_target": "Ich finde, das ist gut.",
+      "why": "Keeping main-clause order after the comma avoids the 'dass' verb-final rule."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Ich auch.",
+        "Ich auch nicht."
+      ],
+      "example_known": "Me too. — Me neither.",
+      "example_target": "Ich auch. — Ich auch nicht.",
+      "why": "Two fixed chunks, with no 'so do I' inversion."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "ein bisschen",
+        "eigentlich",
+        "vielleicht",
+        "halt",
+        "schon"
+      ],
+      "example_known": "It's kind of expensive.",
+      "example_target": "Das ist schon ein bisschen teuer.",
+      "why": "'Ein bisschen' and 'schon' soften a claim without restructuring the sentence."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Und du?",
+        "Und Sie?",
+        "Was meinst du?"
+      ],
+      "example_known": "And you?",
+      "example_target": "Und Sie?",
+      "why": "Direct match. The only choice is du or Sie."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Naja …",
+        "Eigentlich nicht.",
+        "Ja, aber …",
+        "Ich weiß nicht …"
+      ],
+      "example_known": "Hmm, not really.",
+      "example_target": "Naja, eigentlich nicht.",
+      "why": "'Naja' signals reluctance. 'Eigentlich nicht' is the gentle 'not really'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "also",
+        "jedenfalls",
+        "übrigens",
+        "eigentlich",
+        "ach"
+      ],
+      "example_known": "Anyway, by the way…",
+      "example_target": "Jedenfalls … übrigens …",
+      "why": "'Also' means 'so'. 'Eigentlich' means 'actually'. 'Aktuell' does NOT mean 'actually'."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "verb_second",
+      "label": "Verb-second word order",
+      "weight": 4,
+      "cue": "^(heute|morgen|dann|jetzt|hier) \\w+ (ich|du|er|sie|wir)\\b",
+      "example": "Heute gehe ich ins Kino.",
+      "why": "English keeps the subject before the verb. German puts the verb second after any fronted element."
+    },
+    {
+      "id": "verb_final",
+      "label": "Verb-final in subordinate and modal clauses",
+      "weight": 4,
+      "cue": "\\b(dass|weil|wenn|ob)\\b",
+      "example": "…, weil ich müde bin.",
+      "why": "Learners keep English order and never wait for the verb at the end."
+    },
+    {
+      "id": "separable_verbs",
+      "label": "Separable verb prefixes",
+      "weight": 4,
+      "cue": "\\b(an|auf|aus|mit|zurück|ein)[.?!]?$",
+      "example": "Ich rufe dich morgen an.",
+      "why": "The meaning-critical prefix arrives at the end of the clause and is easily missed."
+    },
+    {
+      "id": "gender_case",
+      "label": "Articles by gender and case",
+      "weight": 4,
+      "cue": "\\b(der|die|das|den|dem|des|einen|einem|einer)\\b",
+      "example": "Ich gebe dem Mann den Schlüssel.",
+      "why": "English has one 'the'. German articles signal roles that English marks with word order."
+    },
+    {
+      "id": "du_sie",
+      "label": "du vs Sie",
+      "weight": 3,
+      "cue": "\\b(sie|ihnen|du|dir|dich)\\b",
+      "example": "Können Sie mir helfen?",
+      "why": "English 'you' doesn't encode formality, and 'Sie' also means 'she' and 'they'."
+    },
+    {
+      "id": "false_friends",
+      "label": "False friends",
+      "weight": 3,
+      "cue": "\\b(bekomm|will|aktuell|eventuell|gift|chef)\\w*",
+      "example": "Ich bekomme ein Bier.",
+      "why": "'Bekommen' means 'get', not 'become'. 'Will' means 'want'."
+    },
+    {
+      "id": "austrian_particles",
+      "label": "Austrian particles eh, halt, gell, schon",
+      "weight": 3,
+      "cue": "\\b(eh|halt|gell|gö|schon|oida)\\b",
+      "example": "Das weiß ich eh.",
+      "why": "These carry attitude with no English word to map onto."
+    },
+    {
+      "id": "austrian_lexicon",
+      "label": "Austrian-specific vocabulary",
+      "weight": 2,
+      "cue": "\\b(jänner|heuer|paradeiser|erdäpfel|semmel|servus|baba|grüß gott|sackerl|leiwand)\\b",
+      "example": "Heuer im Jänner war es kalt.",
+      "why": "Textbook German words differ from what Austrians actually say."
+    },
+    {
+      "id": "dialect_reductions",
+      "label": "Spoken reductions",
+      "weight": 3,
+      "cue": "\\b(ned|nix|is|hab|a|wos|i)\\b",
+      "example": "I hab ned gwusst.",
+      "why": "Everyday speech drops endings and shifts vowels far from the written form."
+    },
+    {
+      "id": "kein_vs_nicht",
+      "label": "kein vs nicht",
+      "weight": 3,
+      "cue": "\\bkein\\w*\\b",
+      "example": "Ich habe keine Zeit.",
+      "why": "English uses one 'not', but German negates nouns with 'kein'."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "front_rounded",
+      "label": "ü and ö",
+      "weight": 4,
+      "cue": "[üö]",
+      "example": "schön, müde, Grüß Gott",
+      "why": "English has no front rounded vowels, so learners substitute u/o or i/e."
+    },
+    {
+      "id": "ch_sounds",
+      "label": "ich-Laut and ach-Laut",
+      "weight": 4,
+      "cue": "ch",
+      "example": "ich, acht, Küche",
+      "why": "English has neither fricative, so learners say 'k' or 'sh'."
+    },
+    {
+      "id": "r_sound",
+      "label": "Uvular and vocalized r",
+      "weight": 3,
+      "cue": "r",
+      "example": "Bier, rot, Uhr",
+      "why": "English approximant r sounds foreign. Syllable-final r becomes a vowel-like 'a' sound."
+    },
+    {
+      "id": "initial_st_sp",
+      "label": "st/sp as scht/schp",
+      "weight": 3,
+      "cue": "\\b(st|sp)",
+      "example": "Straße, sprechen",
+      "why": "English speakers say s-t and s-p literally."
+    },
+    {
+      "id": "z_ts",
+      "label": "z as ts",
+      "weight": 3,
+      "cue": "z",
+      "example": "Zeit, zwei, Platz",
+      "why": "English z is voiced 's'. Initial 'ts' is unfamiliar."
+    },
+    {
+      "id": "pf_cluster",
+      "label": "pf affricate",
+      "weight": 3,
+      "cue": "pf",
+      "example": "Apfel, Pfeffer",
+      "why": "No English word-initial 'pf'. Learners drop the 'p'."
+    },
+    {
+      "id": "ei_ie",
+      "label": "ei vs ie spelling",
+      "weight": 2,
+      "cue": "ei|ie",
+      "example": "Wein / Wien",
+      "why": "English-reading habits reverse the two sounds."
+    },
+    {
+      "id": "vowel_length",
+      "label": "Pure long vs short vowels",
+      "weight": 3,
+      "cue": "aa|ee|oo|ah|eh|oh|uh",
+      "example": "Staat / Stadt, Ofen",
+      "why": "English diphthongizes long vowels ('oh' becomes 'ow'), which blurs German pure vowels."
+    },
+    {
+      "id": "austrian_lenis",
+      "label": "Austrian soft stops",
+      "weight": 2,
+      "cue": "[ptk]",
+      "example": "Tag, Paket",
+      "why": "Austrian p/t/k are softer, so English listeners confuse them with b/d/g."
+    },
+    {
+      "id": "final_devoicing",
+      "label": "Final devoicing",
+      "weight": 2,
+      "cue": "[bdg]\\b",
+      "example": "Tag, und, gelb",
+      "why": "English speakers voice the final b/d/g where German devoices it."
+    },
+    {
+      "id": "w_v",
+      "label": "w as v, v as f",
+      "weight": 2,
+      "cue": "\\b[wv]",
+      "example": "Wien, Vater",
+      "why": "English spelling habits produce 'w' and 'v' wrongly."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 3,
+      "cue": "\\b(nicht|ned|kein\\w*|nie|nix)\\b",
+      "note": "No do-support, which helps. But learners must choose nicht or kein and place nicht late in the clause."
+    },
+    "yn_question": {
+      "weight": 2,
+      "cue": "^(ist|hast|haben|kann|können|darf|gibt|bist|sind)\\b",
+      "note": "Simple verb-first inversion with no 'do'. Easier than English once heard."
+    },
+    "copula": {
+      "weight": 1,
+      "cue": "\\b(bin|bist|ist|sind|seid)\\b",
+      "note": "Maps directly to 'be'. Only the conjugation needs learning."
+    },
+    "past": {
+      "weight": 3,
+      "cue": "\\b(habe|hab|hast|hat|haben|bin|bist|ist|sind)\\b.*\\bge\\w+(t|en)\\b",
+      "note": "Austrians use the Perfekt almost exclusively, often with sein (e.g. 'bin gesessen'). The participle goes at the end of the clause."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "\\bes gibt\\b|\\bgibt es\\b",
+      "note": "'Es gibt' plus the accusative replaces 'there is/are'. It is a frozen chunk."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "\\b(im|am|beim|in der|auf dem|zum|zur|nach)\\b",
+      "note": "Prepositions take case, contract with the article, and split wo vs wohin."
+    }
+  },
+  "version": "320182161359",
+  "generated": {
+    "stage_key": "c400aaad3751e84030fef5bcc108144d7759903e0346fb04581d1b78fb77e208",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

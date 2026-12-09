@@ -6,6 +6,8 @@
  *
  *   RE-RECORD one clip in its own voice (make-before-break, old object kept, next audio_revision):
  *        node tools/audio/render.cjs --course C --role R --text STORED_TEXT --replace <course_audio id> [--spoken "what to say"] --purpose P
+ *   PREVIEW BEFORE REPLACING (Tom-006, cs #214): add --prepare-replacement; the answer carries candidateId and playPath.
+ *        Listen to that candidate, then repeat the same request with --accept-replacement <candidateId> instead. No second render.
  *   --known "ENGLISH": target seats in a gendered course — the row's known text, needed when you render before writing the row
  *        (else a speaker word only the English can place, e.g. "se fossi", is refused 409 GENDER_PREP_NO_KNOWN).
  *   PAD the take a clip already serves up to the house lead-in (cs #220·AO; no new take, nothing paid, next audio_revision):
@@ -21,13 +23,16 @@
  *
  *   SHARED AUDIO (job #464): --role welcome (the course welcome; --text may be left out, the course's welcome script is said),
  *        --role encouragement | instruction [--sequence N] (shared by every course of that known language, in its presentation voice).
+ *        --role bookend_listen_intro | bookend_listen_outro --text T (one per course and role, in its known voice;
+ *        existing role is reused, --replace names a re-record). Standard English lines: "Now just listen for a while" /
+ *        "Now start talking in the gaps again". The existing per-language recording and approval guards apply.
  *
  *   node tools/audio/render.cjs --course ita_for_eng --role target1 \
  *        --text "ha detto qualcos'altro?" --purpose "kai: seed 376 fix" [--voice <id>] [--lang ita] [--dry-run]
  *
  * It sends no provider key and imports no TTS code: the server does library-first,
  * the spend guard (50k chars/day total, repeat cap, Tom-signed exemptions), ONE
- * render with no retries, and writes the clip back to course_audio and clip_index.
+ * render (one guarded retry only for a measured Tom-006 tail failure), and writes the clip back to course_audio and clip_index.
  * Exit 0 = clip exists (source: library|rendered), 2 = refused/failed (the reason
  * is printed; do NOT retry — a refusal is the answer), 1 = bad usage,
  * 3 = TRY LATER: no answer for the whole back-off — Popty down/restarting (POPTY_UNAVAILABLE) or the Command Surface down
@@ -46,6 +51,7 @@ const body = {
   // --known "English": the known text of the row this target clip is for, when the row is not written yet (cs #199·AO).
   knownText: opt('--known'),
   replaceAudioId: opt('--replace'), spokenText: opt('--spoken'), job: opt('--job'), approval: opt('--approval'), trial: argv.includes('--trial') || undefined, padLeadIn: argv.includes('--pad-lead-in') || undefined,
+  prepareReplacement: argv.includes('--prepare-replacement') || undefined, acceptReplacement: opt('--accept-replacement'),
   sequence: opt('--sequence') == null ? undefined : Number(opt('--sequence')),
   startedBy: opt('--started-by'), model: opt('--model'), speed: opt('--speed') == null ? undefined : Number(opt('--speed')),
   voiceSettings: opt('--voice-settings') == null ? undefined : JSON.parse(opt('--voice-settings')),

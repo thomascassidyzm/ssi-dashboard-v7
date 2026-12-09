@@ -1,9 +1,10 @@
 // THE RE-RECORD CARD (Aran, 2026-10-15, job #788): "give me a 're-record' card on my recording
 // page, where all the misses get dumped together."
 //
-// The server sends two reasons a line is on the card (services/voice-engine/booth-rerecord.cjs):
-// 'skipped' (unrecorded, before the furthest line he reached in a batch he started) and
-// 'text_changed' (its words were edited after he recorded it). The other
+// The server sends three reasons a line is on the card (services/voice-engine/booth-rerecord.cjs):
+// 'skipped' (unrecorded, before the furthest line he reached in a batch he started),
+// 'text_changed' (its words were edited after he recorded it) and 'no_recording' (the course has no
+// take of the line, though one of the same words exists; cs #661). The other
 // reason only this device knows: a take the server REFUSED, whose bytes never left the browser.
 // They are merged here.
 //
@@ -15,6 +16,7 @@
 export function whyWords(why, lastError = '') {
   if (why === 'skipped') return 'skipped'
   if (why === 'text_changed') return 'text changed'
+  if (why === 'no_recording') return 'no recording'
   const e = String(lastError || '')
   // The server's own sentences (services/recording-speech-gate.cjs MESSAGES), most specific first.
   if (/cut off|truncat/i.test(e)) return "didn't save: start cut off"
@@ -43,6 +45,7 @@ export function reasonWords(row = {}, lastError = '') {
     if (row.changedBy) return `text changed by ${row.changedBy}${dayWords(row.changedAt) ? `, ${dayWords(row.changedAt)}` : ''}`
     return `text changed after your take${dayWords(row.recordedAt) ? ` of ${dayWords(row.recordedAt)}` : ''}`
   }
+  if (row.why === 'no_recording') return 'no recording: the course has no take of this line'
   return `${whyWords('refused', lastError)}${day(row.refusedAt)}`
 }
 
@@ -104,8 +107,8 @@ export function oldRefusedIds({ serverItems = [], recordedAlso = [], refusedTake
 
 /** "3 didn't save · 5 skipped · 2 text changed": the counts by reason, zeroes left out. */
 export function breakdownWords(rows) {
-  const n = { refused: 0, skipped: 0, text_changed: 0 }
+  const n = { refused: 0, skipped: 0, text_changed: 0, no_recording: 0 }
   for (const r of rows || []) if (r && r.why in n) n[r.why]++
-  return [[n.refused, "didn't save"], [n.skipped, 'skipped'], [n.text_changed, 'text changed']]
+  return [[n.refused, "didn't save"], [n.skipped, 'skipped'], [n.text_changed, 'text changed'], [n.no_recording, 'no recording']]
     .filter(([c]) => c > 0).map(([c, w]) => `${c} ${w}`).join(' · ')
 }

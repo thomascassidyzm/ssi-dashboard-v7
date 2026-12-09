@@ -1,0 +1,533 @@
+{
+  "course_code": "pol_for_eng",
+  "target_lang": "pol",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Nie wiem.",
+        "Nie mam pojęcia.",
+        "Nie jestem pewien/pewna."
+      ],
+      "example_known": "I don't know.",
+      "example_target": "Nie wiem.",
+      "why": "'Nie wiem' is a fixed two-word chunk with no gender or case, so it is the lowest-load way to keep talking."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Słucham?",
+        "Przepraszam?",
+        "Nie rozumiem."
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Słucham? Nie rozumiem.",
+      "why": "'Słucham?' (lit. 'I'm listening?') is the natural polite 'pardon?'; 'nie rozumiem' needs no object."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Jeszcze raz, proszę.",
+        "Proszę powtórzyć."
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Jeszcze raz, proszę.",
+      "why": "'Once more, please' avoids choosing between ty and Pan/Pani verb forms."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Wolniej, proszę.",
+        "Proszę mówić wolniej."
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Wolniej, proszę.",
+      "why": "A bare adverb plus 'proszę' does the job without conjugating anything."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Uczę się polskiego.",
+        "Mówię trochę po polsku.",
+        "Mój polski nie jest dobry."
+      ],
+      "example_known": "I'm learning Polish, I speak a little.",
+      "example_target": "Uczę się polskiego. Mówię trochę po polsku.",
+      "why": "Fixed chunks; 'po polsku' sidesteps adjective agreement entirely."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Jak się mówi…?",
+        "Jak to się nazywa?",
+        "Jak jest po polsku…?"
+      ],
+      "example_known": "How do you say 'fork' in Polish?",
+      "example_target": "Jak się mówi 'fork' po polsku?",
+      "why": "The impersonal 'jak się mówi' frame takes the English word unchanged, with no case."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "…, tak?",
+        "…, prawda?",
+        "Rozumiesz?",
+        "Dobrze?"
+      ],
+      "example_known": "I go tomorrow, right?",
+      "example_target": "Jadę jutro, tak?",
+      "why": "One invariant tag after any sentence replaces all the English check phrases."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "yyy",
+        "no",
+        "więc",
+        "znaczy",
+        "wiesz"
+      ],
+      "example_known": "Um, well, I mean…",
+      "example_target": "Yyy, no, znaczy…",
+      "why": "Polish hesitates with 'yyy' (not 'um') and 'no'; using these sounds native and holds the turn."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Co to znaczy?",
+        "Co to jest?"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Co to znaczy?",
+      "why": "A fixed three-word chunk that needs no inflection."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Poproszę…",
+        "Chciałbym/Chciałabym…",
+        "Mogę prosić…?"
+      ],
+      "example_known": "Can I have a coffee, please?",
+      "example_target": "Poproszę kawę.",
+      "why": "'Poproszę' + noun is the everyday ordering form and avoids the gendered 'chciałbym/chciałabym'."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Gdzie jest…?",
+        "Czy jest tu…?"
+      ],
+      "example_known": "Where's the station?",
+      "example_target": "Gdzie jest dworzec?",
+      "why": "The noun stays in its dictionary form after 'gdzie jest', so there is no case to choose."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Ile kosztuje?",
+        "Ile to kosztuje?",
+        "Ile płacę?"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Ile to kosztuje?",
+      "why": "One fixed question; 'Ile płacę?' (what do I owe) works at the till."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Można…?",
+        "Czy mogę…?"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Można tu usiąść?",
+      "why": "Impersonal 'można' + infinitive is very common and needs no person ending."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Co się dzieje?",
+        "Co słychać?"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Co się dzieje?",
+      "why": "'Co się dzieje' covers a situation; 'co słychać' is the greeting 'what's up'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "proszę",
+        "dziękuję",
+        "dzięki",
+        "nie ma sprawy",
+        "proszę bardzo"
+      ],
+      "example_known": "Thanks! — No worries.",
+      "example_target": "Dzięki! — Nie ma sprawy.",
+      "why": "'Proszę' covers please, here you are and you're welcome, so one word does three English jobs."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Muszę…",
+        "Potrzebuję…"
+      ],
+      "example_known": "I have to go.",
+      "example_target": "Muszę iść.",
+      "why": "'Muszę' + infinitive is the simplest necessity frame; 'potrzebuję' adds a case on the noun."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "O której…?",
+        "Kiedy…?",
+        "Jak długo…?"
+      ],
+      "example_known": "What time does it start?",
+      "example_target": "O której się zaczyna?",
+      "why": "'O której' is a fixed chunk for clock time; it does not literally say 'what time'."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "tak",
+        "no",
+        "dokładnie",
+        "jasne",
+        "właśnie"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "No, dokładnie.",
+      "why": "Colloquial 'no' means 'yeah', and 'dokładnie' and 'właśnie' are the everyday 'exactly'."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "mhm",
+        "aha",
+        "no",
+        "rozumiem",
+        "naprawdę?"
+      ],
+      "example_known": "Uh-huh, I see.",
+      "example_target": "Aha, rozumiem.",
+      "why": "'Aha' and 'mhm' are the native listening noises and cost nothing to produce."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "super!",
+        "fajnie!",
+        "o rany!",
+        "o nie!",
+        "serio?"
+      ],
+      "example_known": "Wow, that's great!",
+      "example_target": "O rany, super!",
+      "why": "Invariant interjections that need no grammar."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, prawda?",
+        "…, nie?",
+        "…, tak?"
+      ],
+      "example_known": "It's cold, isn't it?",
+      "example_target": "Zimno, prawda?",
+      "why": "Polish tags never change with the verb, which removes the English auxiliary-matching problem."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Myślę, że…",
+        "Moim zdaniem…",
+        "Chyba…"
+      ],
+      "example_known": "I think it's too expensive.",
+      "example_target": "Myślę, że to za drogie.",
+      "why": "'Myślę, że' + plain sentence maps directly onto 'I think'; 'chyba' is the light 'I guess'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Ja też.",
+        "Ja też nie.",
+        "Też."
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Ja też. / Ja też nie.",
+      "why": "One chunk, with 'nie' added for the negative; no 'so do I' inversion is needed."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "trochę",
+        "chyba",
+        "może",
+        "raczej",
+        "tylko"
+      ],
+      "example_known": "It's kind of expensive.",
+      "example_target": "To trochę drogie.",
+      "why": "Single invariant hedge words that drop in anywhere."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "A ty?",
+        "A pan/pani?",
+        "Co myślisz?"
+      ],
+      "example_known": "And you?",
+      "example_target": "A ty?",
+      "why": "'A' + pronoun hands the turn back in two syllables."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Raczej nie.",
+        "Nie wiem…",
+        "No tak, ale…",
+        "Może…"
+      ],
+      "example_known": "Hmm, not really.",
+      "example_target": "Hmm, raczej nie.",
+      "why": "'Raczej nie' ('rather not') is the standard soft no; 'no tak, ale' matches 'yeah but'."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "no więc",
+        "w każdym razie",
+        "właściwie",
+        "a propos",
+        "a, właśnie"
+      ],
+      "example_known": "So, anyway…",
+      "example_target": "No więc, w każdym razie…",
+      "why": "Fixed chunks that link turns without needing grammar."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "noun_case_endings",
+      "label": "Nouns change their endings",
+      "weight": 5,
+      "cue": "(ę|ą)(\\s|$|[.,?!])",
+      "example": "Poproszę kawę.",
+      "why": "English speakers expect one fixed noun form, so they miss that kawa becomes kawę and fail to produce the change."
+    },
+    {
+      "id": "genitive_of_negation",
+      "label": "Negation switches the case",
+      "weight": 4,
+      "cue": "\\bnie (ma|mam|masz|mamy|macie|mają)\\b",
+      "example": "Nie mam czasu.",
+      "why": "'Mam czas' becomes 'nie mam czasu', so the object changes form under 'nie', which has no English parallel."
+    },
+    {
+      "id": "verbal_aspect",
+      "label": "Aspect pairs",
+      "weight": 4,
+      "cue": "\\b(zrobi|napisa|przeczyta|kupi|zjeś|zjad|wypi|powiedzia)",
+      "example": "Robiłem to. / Zrobiłem to.",
+      "why": "Two verbs for every English verb (ongoing vs. completed) are easily mis-mapped onto English tense."
+    },
+    {
+      "id": "speaker_gender_forms",
+      "label": "Speaker's gender in verb forms",
+      "weight": 4,
+      "cue": "(łem|łam|łbym|łabym)",
+      "example": "Byłem / Byłam",
+      "why": "In the past and conditional, the 'I' form marks whether the speaker is male or female, which English never does."
+    },
+    {
+      "id": "formal_address",
+      "label": "Pan/Pani with 3rd-person verb",
+      "weight": 3,
+      "cue": "\\b(pan|pani|państwo)\\b",
+      "example": "Czy pan wie, gdzie jest dworzec?",
+      "why": "Polite 'you' is literally 'sir/madam knows', which learners misread as talking about a third person."
+    },
+    {
+      "id": "pro_drop",
+      "label": "Missing subject pronoun",
+      "weight": 2,
+      "cue": "^(jestem|mam|idę|mówię|chcę|wiem|jadę|muszę)",
+      "example": "Idę do domu.",
+      "why": "The verb ending carries the person, so learners look for an 'I' that isn't there and over-insert 'ja'."
+    },
+    {
+      "id": "reflexive_sie",
+      "label": "Ubiquitous 'się'",
+      "weight": 3,
+      "cue": "\\bsię",
+      "example": "Nazywam się Tom.",
+      "why": "'Się' appears in verbs that are not reflexive in English, and its position moves around."
+    },
+    {
+      "id": "dative_experiencer",
+      "label": "Feelings in the dative",
+      "weight": 3,
+      "cue": "\\b(mi|ci|mu|jej|nam) (się|jest|zimno|ciepło|przykro|smutno)|podoba",
+      "example": "Podoba mi się. / Zimno mi.",
+      "why": "'I like it' and 'I'm cold' are built as 'it pleases to-me' and 'cold to-me', reversing English roles."
+    },
+    {
+      "id": "no_means_yes",
+      "label": "'No' = yeah / well",
+      "weight": 2,
+      "cue": "^no\\b|\\bno,",
+      "example": "No, dobrze.",
+      "why": "Colloquial 'no' is agreement or a filler and gets misheard as English 'no'."
+    },
+    {
+      "id": "numeral_case",
+      "label": "Numbers govern case",
+      "weight": 3,
+      "cue": "\\b(pięć|sześć|siedem|osiem|dziewięć|dziesięć|dwa|trzy|cztery) ",
+      "example": "dwa piwa / pięć piw",
+      "why": "Nouns take different forms after 2–4 and after 5+, which is unexpected after English's simple plural."
+    },
+    {
+      "id": "free_word_order",
+      "label": "Flexible word order",
+      "weight": 2,
+      "cue": "\\b(kawę|to|tego) (pije|lubię|znam|mam)",
+      "example": "Kawę piję rano.",
+      "why": "Endings, not position, mark subject and object, so English speakers misread who did what."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "alveolopalatals",
+      "label": "Soft ś ć ź dź ń",
+      "weight": 5,
+      "cue": "(ś|ć|ź|ń|si[aeouy]|ci[aeouy]|zi[aeouy]|ni[aeouy])",
+      "example": "cześć",
+      "why": "English has no palatal sibilants, so these merge with sh/ch and words become indistinct."
+    },
+    {
+      "id": "retroflex_sibilants",
+      "label": "Hard sz cz ż rz",
+      "weight": 4,
+      "cue": "(sz|cz|rz|ż|dż)",
+      "example": "trzy / żaba",
+      "why": "They must contrast with ś/ć; English sh/ch sit between the two series and blur them."
+    },
+    {
+      "id": "consonant_clusters",
+      "label": "Heavy clusters",
+      "weight": 4,
+      "cue": "(szcz|strz|wsz|chrz|prz|trz|pstr|wzgl)",
+      "example": "wszystko",
+      "why": "Initial clusters like wsz-/prz- are absent in English, so learners insert vowels or drop consonants."
+    },
+    {
+      "id": "nasal_vowels",
+      "label": "Nasal ę ą",
+      "weight": 3,
+      "cue": "[ęą]",
+      "example": "idę, są",
+      "why": "The nasals are unfamiliar, and their realisation shifts by position (final ę is often near e)."
+    },
+    {
+      "id": "y_vowel",
+      "label": "y [ɨ] vs i",
+      "weight": 3,
+      "cue": "y",
+      "example": "być / bić",
+      "why": "English lacks [ɨ], so 'y' merges with 'i' and changes meaning."
+    },
+    {
+      "id": "penultimate_stress",
+      "label": "Fixed penultimate stress",
+      "weight": 2,
+      "cue": "(ować|acja|anie|enie|ycznie)",
+      "example": "telefon (te-LE-fon)",
+      "why": "English speakers carry English stress onto cognates instead of stressing the next-to-last syllable."
+    },
+    {
+      "id": "tapped_r",
+      "label": "Tapped/trilled r",
+      "weight": 3,
+      "cue": "r(?!z)",
+      "example": "rower",
+      "why": "The English approximant r sounds foreign and disappears after vowels."
+    },
+    {
+      "id": "l_and_w_spelling",
+      "label": "ł=[w], w=[v]",
+      "weight": 2,
+      "cue": "[łw]",
+      "example": "ładna woda",
+      "why": "Spelling misleads: ł is said like English w, and w is said like v."
+    },
+    {
+      "id": "velar_fricative",
+      "label": "ch/h [x]",
+      "weight": 2,
+      "cue": "ch|h",
+      "example": "chleb",
+      "why": "English replaces [x] with h or k."
+    },
+    {
+      "id": "final_devoicing",
+      "label": "Devoicing and voicing assimilation",
+      "weight": 2,
+      "cue": "[bdgwz]\\b",
+      "example": "chleb [xlep], wódka [vutka]",
+      "why": "Final and pre-voiceless obstruents lose voicing, unlike English spelling-based pronunciation."
+    },
+    {
+      "id": "pure_vowels",
+      "label": "Pure vowels, ó=u",
+      "weight": 1,
+      "cue": "ó|[eo]\\b",
+      "example": "mówię, dobre",
+      "why": "English diphthongises final vowels, and ó looks like o but is pronounced u."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "\\bnie\\b",
+      "note": "'Nie' just goes before the verb with no do-support, but it triggers the genitive on objects."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": "^czy\\b|\\?$",
+      "note": "Use rising intonation or an initial 'czy'; there is no inversion or auxiliary."
+    },
+    "copula": {
+      "weight": 3,
+      "cue": "\\b(jestem|jesteś|jest|jesteśmy|jesteście|są)",
+      "note": "'Być' conjugates and takes instrumental nouns (jestem nauczycielem), though 'to' + noun often avoids that."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "ł(em|am|eś|aś|a|o|i|y)?(\\s|$|[.,?!])",
+      "note": "Gendered -łem/-łam endings plus an aspect choice on every verb."
+    },
+    "existential": {
+      "weight": 3,
+      "cue": "\\b(jest tu|są tu|czy tu jest|czy jest|nie ma)\\b",
+      "note": "'Jest/są' for 'there is/are', but the negative is 'nie ma' + genitive."
+    },
+    "locative": {
+      "weight": 4,
+      "cue": "\\b(w|we|na|przy|o) [a-ząćęłńóśźż]+(ie|u|ach|y|i)\\b",
+      "note": "'W/na' require locative endings with stem changes (Polska → w Polsce), and the choice between w and na is lexical."
+    }
+  },
+  "version": "eec7afe8f29a",
+  "generated": {
+    "stage_key": "af23cfb5a52712f0f2d4d3b0a07e74943ca5cc78cebcab3f5269a8481d9d43c6",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}

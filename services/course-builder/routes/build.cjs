@@ -15,9 +15,10 @@ const { findStuckRedoSeeds } = require('../lib/redo-watchdog.cjs');
 const { liveBlocker, setHold, currentHold, loadOpenEntries, overlapping, enqueueRedo, queueStatus, cancelQueuedRedo, performRedo, drainNow } = require('../lib/redo-queue.cjs');
 const { emitProgress } = require('../../shared/emit-progress.cjs');
 const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
-const { finalizeJob, isProcessAlive, ownsPid } = require('../lib/build-job-runtime.cjs');
+const { finalizeJob, isProcessAlive, ownsPid, liveBuildersByJobId, builderGone } = require('../lib/build-job-runtime.cjs');
 const { cancelScheduledResumes } = require('../lib/build-manager.cjs');
-const { alternativeAccount, bulkPace } = require('../../shared/claude-config.cjs');
+const { alternativeAccount } = require('../../shared/claude-config.cjs');
+const { currentMaxBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
 
 /**
  * Names the first seed-grid read that cannot be trusted (errored or no data
@@ -82,29 +83,12 @@ module.exports = function (ctx) {
     return null;
   }
   /**
-   * WEEKLY_PACE stop (cs #499): the v4 phrase door held the build because EVERY SSi account
-   * is ahead of its weekly pace. Never fast-switch — the pace covers claude@ and kai-gmail
-   * alike, so another account hits the same wall. Restart at the pace's resume_at + 1 min,
-   * any account. Time from the run's own log if printed; else the live gauge (bulkPace(),
-   * the same function the door asks); if the gauge says go, a minute from now; if the gauge
-   * cannot be read, retry in 6 hours rather than leave the build stopped for days (27-30 Nov
-   * slk_for_eng sat at seed 7 that way). A restart that meets the pace again is held again
-   * with a new later resume_at, so this cannot loop fast.
+   * WEEKLY_PACE stop: a run whose log still says WEEKLY_PACE (a builder briefed before #477·AR, or a
+   * row stopped before it). The door no longer pauses on pace (r-2026-11-19: pace only steers which
+   * account), so there is nothing to wait for: restart a minute from now, from where it stopped.
    */
-  const PACE_UNKNOWN_RETRY_MS = 6 * 3600e3;
   function decidePaceResume(outcome, now) {
-    let atMs = outcome.reset_at ? Date.parse(outcome.reset_at) : NaN;
-    let source = 'log';
-    if (Number.isNaN(atMs)) {
-      try {
-        const pace = (ctx.bulkPace || bulkPace)();
-        atMs = pace ? Date.parse(pace.resumeAt) : now.getTime();
-        source = pace ? 'live_pace' : 'pace_lifted';
-      } catch { atMs = NaN; }
-      if (Number.isNaN(atMs)) { atMs = now.getTime() + PACE_UNKNOWN_RETRY_MS - 60e3; source = 'default_6h'; }
-    }
-    atMs = Math.max(atMs, now.getTime());
-    return { state: 'scheduled', at: new Date(atMs + 60e3).toISOString(), switch_account: false, exclude: [], reason: 'weekly_pace', at_source: source, decided_at: now.toISOString() };
+    return { state: 'scheduled', at: new Date(now.getTime() + 60e3).toISOString(), switch_account: false, exclude: [], reason: 'weekly_pace', at_source: 'no_pace_hold', decided_at: now.toISOString() };
   }
   /**
    * MID-COURSE EXIT (cs #558). A builder that meets a HELD_FOR_REVIEW LEGO is told to skip it and
@@ -144,6 +128,7 @@ module.exports = function (ctx) {
       const exitCode = req.query.exit !== undefined && req.query.exit !== '' && Number.isFinite(Number(req.query.exit)) ? Number(req.query.exit) : null;
       const result = await finalizeJob(ctx, job, { exitCode, decideResume: decideBuildResume });
       const outcome = result.outcome || {};
+      if (job.pass === 'build-team') drainSoon(); // a lane just freed
 
       if (outcome.stop_reason && outcome.stop_reason !== 'done') {
         console.log(`[BUILD] JOB ENDED (shell wrapper): ${jobId} ${outcome.stop_reason} — ${result.message}`);
@@ -185,6 +170,7 @@ module.exports = function (ctx) {
     const result = await stopBuild(ctx, req.params.courseCode, { by });
     ctx.emitPipelineEvent(req.params.courseCode, 'build:status', { active: false });
     res.json(result);
+    if (result.ok) drainSoon(); // a lane may have freed
   });
 
   // GET /build/status/:courseCode
@@ -803,12 +789,68 @@ module.exports = function (ctx) {
    * Returns { status, body } — the route sends it, the scheduler logs it.
    */
   const teamStartLocks = new Set();
-  async function startBuildTeam(courseCode, { terminal = 'iTerm2', targetSeeds = null, dryRun = false, resumedFrom = null, resumedVia = null, excludeAccounts = [], requestedBy = 'dashboard' } = {}) {
+
+  // TWO BUILD LANES (cs #110·AR, lib/build-lanes.cjs): every start — page, route, auto-resume, queue
+  // drain — passes the lane gate inside startBuildTeam, one at a time under this process-wide lock, so
+  // two starts in the same second cannot both see a free lane.
+  let laneLock = Promise.resolve();
+  function withLaneLock(fn) {
+    const run = laneLock.then(fn, fn);
+    laneLock = run.catch(() => {});
+    return run;
+  }
+  /** Build-team rows holding a lane, and the queue (pending rows). */
+  async function readLanes() {
+    const { data, error } = await ctx.supabase
+      .from('build_jobs')
+      .select('*')
+      .eq('pass', 'build-team')
+      .in('status', ['running', 'stalled', 'pending']);
+    if (error) return { error };
+    const live = liveBuildersByJobId();
+    const held = [], queued = [];
+    for (const j of data || []) {
+      if (j.status === 'pending') queued.push(j);
+      else if (holdsLane(j, { machine: ctx.MACHINE_NAME, isAlive: isProcessAlive, liveJobIds: live })) {
+        held.push(j);
+        await recordBuilderPid(j, live);
+      }
+    }
+    return { held, queued };
+  }
+  /**
+   * cs #522·AR: a running row whose builder is found live by job id but whose metadata.pid is missing or
+   * different gets that pid written, so Stop (which kills by pid) and the liveness sweep see it too.
+   * Conditional on the row still running; never touches the process.
+   */
+  async function recordBuilderPid(job, live) {
+    const pid = live.get(job.id);
+    if (!Number.isInteger(pid) || job.metadata?.pid === pid) return;
+    if (job.machine_name && ctx.MACHINE_NAME && job.machine_name !== ctx.MACHINE_NAME) return;
+    try {
+      const { error } = await ctx.supabase.from('build_jobs')
+        .update({ metadata: { ...(job.metadata || {}), pid, pid_recorded_by: 'lane-gate' } })
+        .eq('id', job.id).in('status', ['running', 'stalled']);
+      if (error) throw error;
+      job.metadata = { ...(job.metadata || {}), pid };
+      console.log(`[BUILD] recorded builder pid ${pid} for ${job.course_code} (${job.id}), found by job id`);
+    } catch (e) { console.warn(`[BUILD] could not record builder pid for ${job.id}:`, e.message); }
+  }
+
+  async function startBuildTeam(courseCode, opts = {}) {
     if (teamStartLocks.has(courseCode)) {
       return { status: 409, body: { ok: false, code: 'BUILD_STARTING', error: `A build for ${courseCode} is already being started. Wait a moment for the page to refresh.` } };
     }
     teamStartLocks.add(courseCode);
     try {
+      return await withLaneLock(() => startBuildTeamGated(courseCode, opts));
+    } finally {
+      teamStartLocks.delete(courseCode);
+    }
+  }
+
+  async function startBuildTeamGated(courseCode, { terminal = 'iTerm2', targetSeeds = null, dryRun = false, resumedFrom = null, resumedVia = null, excludeAccounts = [], requestedBy = 'dashboard' } = {}) {
+    {
       // Guard: one running build per course.
       const { data: existing, error: existingErr } = await ctx.supabase
         .from('build_jobs')
@@ -820,8 +862,9 @@ module.exports = function (ctx) {
         return { status: 503, body: { ok: false, code: 'STATUS_UNKNOWN', error: `Could not check whether a build is already running for ${courseCode} (${existingErr.message}). Nothing was started.` } };
       }
       const live = [];
+      const builders = liveBuildersByJobId();
       for (const job of existing || []) {
-        if (ownsPid(ctx, job) && !isProcessAlive(job.metadata.pid)) {
+        if (builderGone(ctx, job, builders)) {
           await finalizeJob(ctx, job, { reasonIfSilent: 'process_gone', decideResume: decideBuildResume });
         } else live.push(job);
       }
@@ -836,6 +879,50 @@ module.exports = function (ctx) {
 
       // Starting by hand supersedes a paused build's scheduled restart.
       if (!resumedFrom) await cancelScheduledResumes(ctx, courseCode, { by: requestedBy, reason: 'superseded' });
+
+      // The lane gate. A dry run spawns nothing, so it takes no lane and joins no queue.
+      let queuedRow = null;
+      if (!dryRun) {
+        const lanes = await readLanes();
+        if (lanes.error) {
+          return { status: 503, body: { ok: false, code: 'STATUS_UNKNOWN', error: `Could not check how many builds are running (${lanes.error.message}). Nothing was started.` } };
+        }
+        const max = await currentMaxBuilds();
+        queuedRow = lanes.queued.find((j) => j.course_code === courseCode) || null;
+        const d = laneDecision({ courseCode, lanesHeld: lanes.held.length, queued: lanes.queued, max });
+        if (!d.run) {
+          const running = lanes.held.map((j) => j.course_code);
+          const message = describeQueued({ courseCode, position: d.position, lanesHeld: d.lanesHeld, max });
+          let jobId = queuedRow?.id || null;
+          if (!queuedRow) {
+            const { data: qRow, error: qErr } = await ctx.supabase
+              .from('build_jobs')
+              .insert({
+                course_code: courseCode, pass: 'build-team', status: 'pending',
+                current_seed: 0, seeds_completed: 0, total_seeds: targetSeeds ?? null,
+                requested_by: requestedBy, terminal, agent_count: 1, respawn_count: 0,
+                machine_name: ctx.MACHINE_NAME, build_mode: 'build-team',
+                metadata: { queued_at: new Date().toISOString(), queued_by: requestedBy, queued_start: { terminal, targetSeeds, resumedFrom, resumedVia, excludeAccounts, requestedBy } },
+              })
+              .select('id').single();
+            if (qErr) {
+              return { status: 503, body: { ok: false, code: 'QUEUE_FAILED', error: `All ${max} build lanes are in use and ${courseCode} could not be queued (${qErr.message}). Nothing was started.` } };
+            }
+            jobId = qRow?.id || null;
+            try {
+              await ctx.supabase.from('orchestrator_messages').insert({
+                course_code: courseCode, direction: 'agent_to_human', status: 'pending', message,
+                metadata: { action: 'build_team_queued', job_id: jobId, position: d.position, running, resumed_from: resumedFrom },
+              });
+            } catch (e) { /* non-critical */ }
+            console.log(`[BUILD] queued ${courseCode} (place ${d.position}; running: ${running.join(', ')})`);
+          }
+          return { status: 202, body: {
+            ok: true, queued: true, code: 'BUILD_QUEUED', course_code: courseCode, job_id: jobId,
+            position: d.position, lanes_in_use: d.lanesHeld, max_lanes: max, running, message,
+          } };
+        }
+      }
 
       // Resolve the build target.
       // Priority: targetSeeds (the user's selection on the page) →
@@ -879,19 +966,22 @@ module.exports = function (ctx) {
 
       let jobId;
       const baseMeta = { seeds_at_start: seedsAtStart, resumed_from: resumedFrom, resumed_via: resumedVia };
+      if (queuedRow) Object.assign(baseMeta, { queued_at: queuedRow.metadata?.queued_at || null, queued_by: queuedRow.metadata?.queued_by || null });
       // A dry run starts nothing, so it records no 'running' row (one would now block Start).
       if (!dryRun) try {
-        const { data: jobData } = await ctx.supabase
-          .from('build_jobs')
-          .insert({
-            course_code: courseCode, pass: 'build-team', status: 'running',
-            current_seed: 0, seeds_completed: 0, total_seeds: effectiveTargetSeeds,
-            started_at: new Date().toISOString(), last_heartbeat: new Date().toISOString(),
-            requested_by: requestedBy, terminal: effectiveTerminal,
-            agent_count: 1, respawn_count: 0, machine_name: ctx.MACHINE_NAME, build_mode: 'build-team',
-            metadata: baseMeta,
-          })
-          .select('id').single();
+        const row = {
+          course_code: courseCode, pass: 'build-team', status: 'running',
+          current_seed: 0, seeds_completed: 0, total_seeds: effectiveTargetSeeds,
+          started_at: new Date().toISOString(), last_heartbeat: new Date().toISOString(),
+          requested_by: requestedBy, terminal: effectiveTerminal,
+          agent_count: 1, respawn_count: 0, machine_name: ctx.MACHINE_NAME, build_mode: 'build-team',
+          metadata: baseMeta,
+        };
+        // A queued start becomes its own queue row: the unique index allows one pending-or-running
+        // build-team row per course, so inserting beside it would fail.
+        const { data: jobData } = queuedRow
+          ? await ctx.supabase.from('build_jobs').update(row).eq('id', queuedRow.id).eq('status', 'pending').select('id').single()
+          : await ctx.supabase.from('build_jobs').insert(row).select('id').single();
         jobId = jobData?.id;
       } catch (e) {
         console.warn('[BuildTeam] build_jobs insert failed:', e.message);
@@ -913,9 +1003,12 @@ module.exports = function (ctx) {
         }
         if (jobId && agent) {
           // What the stop/status/sweep code needs to supervise this run (see build-job-runtime.cjs).
-          await ctx.supabase.from('build_jobs').update({
+          // A failed write is logged, not swallowed; the lane gate still finds the builder by job id and
+          // re-records the pid on its next read (cs #522·AR).
+          const { error: pidErr } = await ctx.supabase.from('build_jobs').update({
             metadata: { ...baseMeta, pid: agent.cbPid || null, log_file: agent.cbLogFile || null, log_offset: agent.cbLogOffset ?? null, account: agent.cbAccount || null },
           }).eq('id', jobId);
+          if (pidErr) console.warn(`[BuildTeam] could not record builder pid ${agent.cbPid} for ${courseCode} (${jobId}): ${pidErr.message}`);
         }
 
         try {
@@ -938,10 +1031,49 @@ module.exports = function (ctx) {
         brief_file: tmpFile,
         dry_run: dryRun
       } };
-    } finally {
-      teamStartLocks.delete(courseCode);
     }
   }
+
+  /**
+   * Start queued builds into free lanes, oldest first (cs #110·AR). Runs on the per-minute tick and right
+   * after a build ends or is stopped. Each promotion goes through startBuildTeam — the same gate — so a
+   * lane taken meanwhile simply leaves the row queued. A queued row that cannot start (its course is
+   * building by another route, or the start itself failed) leaves the queue with the reason, so it never
+   * blocks the courses behind it.
+   */
+  async function drainBuildQueue() {
+    const lanes = await readLanes();
+    if (lanes.error) return [];
+    const results = [];
+    const max = await currentMaxBuilds();
+    for (const j of toPromote({ lanesHeld: lanes.held.length, queued: lanes.queued, max })) {
+      const s = j.metadata?.queued_start || {};
+      let r;
+      try {
+        r = await startBuildTeam(j.course_code, {
+          terminal: s.terminal || 'headless', targetSeeds: s.targetSeeds ?? j.total_seeds ?? null,
+          resumedFrom: s.resumedFrom || null, resumedVia: s.resumedVia || null,
+          excludeAccounts: s.excludeAccounts || [], requestedBy: s.requestedBy || 'build-queue',
+        });
+      } catch (e) {
+        r = { status: 500, body: { ok: false, error: e.message } };
+      }
+      if (r.status !== 200 && r.status !== 202 && r.body?.code !== 'BUILD_STARTING') {
+        const superseded = r.body?.code === 'BUILD_ALREADY_RUNNING';
+        await ctx.supabase.from('build_jobs').update({
+          status: superseded ? 'stopped' : 'failed', completed_at: new Date().toISOString(),
+          error_message: r.body?.error || null,
+          metadata: { ...(j.metadata || {}), stop_reason: superseded ? 'superseded' : 'crashed', detail: r.body?.error || null },
+        }).eq('id', j.id).eq('status', 'pending');
+      }
+      const state = r.status === 200 ? 'started' : r.status === 202 ? 'still_queued' : 'left_queue';
+      console.log(`[BUILD] queue ${j.course_code} (${j.id}): ${state}${r.status === 200 ? '' : ` — ${r.body?.message || r.body?.error || r.status}`}`);
+      results.push({ job_id: j.id, course_code: j.course_code, state });
+    }
+    return results;
+  }
+  ctx.drainBuildQueue = drainBuildQueue;
+  const drainSoon = () => { drainBuildQueue().catch((e) => console.error('[BUILD] queue drain failed:', e.message)); };
 
   // POST /build/team-start/:courseCode
   router.post('/build/team-start/:courseCode', async (req, res) => {
@@ -989,10 +1121,11 @@ module.exports = function (ctx) {
         r = { status: 500, body: { ok: false, error: e.message } };
       }
       const ok = r.status === 200;
+      // 202 = no free build lane: the restart waits in the build queue (cs #110·AR) and the drain starts it.
       // 409 = someone already restarted it by hand: that IS the resume.
-      const state = ok ? 'resumed' : (r.status === 409 ? 'superseded' : 'failed');
+      const state = ok ? 'resumed' : r.status === 202 ? 'queued' : (r.status === 409 ? 'superseded' : 'failed');
       await ctx.supabase.from('build_jobs').update({
-        metadata: { ...job.metadata, auto_resume: { ...ar, state, resumed_at: now.toISOString(), resumed_job_id: r.body?.job_id || null, error: ok ? null : (r.body?.error || null) } },
+        metadata: { ...job.metadata, auto_resume: { ...ar, state, resumed_at: now.toISOString(), resumed_job_id: r.body?.job_id || null, error: (ok || r.status === 202) ? null : (r.body?.error || null) } },
       }).eq('id', job.id);
       console.log(`[BUILD] auto-resume ${job.course_code} (${job.id}): ${state}${ok ? '' : ` — ${r.body?.error}`}`);
       results.push({ job_id: job.id, course_code: job.course_code, state });
@@ -1004,13 +1137,16 @@ module.exports = function (ctx) {
       .select('*')
       .eq('pass', 'build-team')
       .in('status', ['running', 'stalled']);
+    const builders = liveBuildersByJobId();
     for (const job of runningJobs || []) {
-      if (ownsPid(ctx, job) && !isProcessAlive(job.metadata.pid)) {
+      if (builderGone(ctx, job, builders)) {
         // Give the shell wrapper's own job-done call a moment to land first.
         if (Date.now() - Date.parse(job.started_at || 0) < 60e3) continue;
         await finalizeJob(ctx, job, { reasonIfSilent: 'process_gone', decideResume: decideBuildResume });
       }
     }
+    // Lanes freed by the settles above (or by builds that ended) go to the queue, oldest first.
+    results.push(...(await drainBuildQueue()).map((q) => ({ ...q, via: 'queue' })));
     return results;
   }
   ctx.autoResumeTick = autoResumeTick;

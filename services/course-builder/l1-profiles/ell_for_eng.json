@@ -1,0 +1,547 @@
+{
+  "course_code": "ell_for_eng",
+  "target_lang": "ell",
+  "known_lang": "eng",
+  "known_profile_version": "c20ecf0a1a7f",
+  "pragmatic_map": [
+    {
+      "id": "not_knowing",
+      "target_forms": [
+        "Δεν ξέρω.",
+        "Δεν είμαι σίγουρος/σίγουρη.",
+        "Ιδέα δεν έχω."
+      ],
+      "example_known": "I don't know, sorry.",
+      "example_target": "Δεν ξέρω, συγγνώμη.",
+      "why": "Δεν ξέρω is one fixed chunk that works everywhere and keeps the exchange moving."
+    },
+    {
+      "id": "not_understanding",
+      "target_forms": [
+        "Συγγνώμη;",
+        "Ορίστε;",
+        "Δεν καταλαβαίνω.",
+        "Τι;"
+      ],
+      "example_known": "Sorry? I don't understand.",
+      "example_target": "Συγγνώμη; Δεν καταλαβαίνω.",
+      "why": "Ορίστε; is the polite 'pardon?', and δεν καταλαβαίνω covers every comprehension breakdown."
+    },
+    {
+      "id": "repeat_request",
+      "target_forms": [
+        "Ξανά, παρακαλώ.",
+        "Μπορείτε να το πείτε ξανά;",
+        "Πάλι;"
+      ],
+      "example_known": "Could you say that again?",
+      "example_target": "Μπορείτε να το πείτε ξανά;",
+      "why": "Ξανά, παρακαλώ gets a repeat with no verb morphology at all."
+    },
+    {
+      "id": "slow_down",
+      "target_forms": [
+        "Πιο αργά, παρακαλώ.",
+        "Πιο σιγά, παρακαλώ."
+      ],
+      "example_known": "Slower, please.",
+      "example_target": "Πιο αργά, παρακαλώ.",
+      "why": "'More slowly + please' maps word for word and needs no verb."
+    },
+    {
+      "id": "learner_disclaimer",
+      "target_forms": [
+        "Μαθαίνω ελληνικά.",
+        "Τα ελληνικά μου δεν είναι πολύ καλά.",
+        "Λίγο."
+      ],
+      "example_known": "I'm still learning Greek.",
+      "example_target": "Ακόμα μαθαίνω ελληνικά.",
+      "why": "Greek has no progressive tense, so μαθαίνω alone means 'I'm learning', and Greeks warm to it instantly."
+    },
+    {
+      "id": "word_search",
+      "target_forms": [
+        "Πώς λέγεται…;",
+        "Πώς λέμε … στα ελληνικά;",
+        "Πώς το λένε αυτό;"
+      ],
+      "example_known": "What's the word for 'spoon'?",
+      "example_target": "Πώς λέμε «spoon» στα ελληνικά;",
+      "why": "One frame takes the English word in the gap, so the listener supplies the Greek one."
+    },
+    {
+      "id": "comprehension_check",
+      "target_forms": [
+        "…, σωστά;",
+        "…, καταλαβαίνεις;",
+        "…, ξέρεις;"
+      ],
+      "example_known": "It's near the station, right?",
+      "example_target": "Είναι κοντά στον σταθμό, σωστά;",
+      "why": "Σωστά; is an invariant tag that bolts onto any sentence."
+    },
+    {
+      "id": "fillers",
+      "target_forms": [
+        "Ε…",
+        "Λοιπόν…",
+        "Δηλαδή…",
+        "Να…",
+        "Ας πούμε…"
+      ],
+      "example_known": "Um… well, I mean, it's good.",
+      "example_target": "Ε… λοιπόν, δηλαδή, είναι καλό.",
+      "why": "Greek fillers hold the turn the same way and sound natural instead of English 'um'."
+    },
+    {
+      "id": "meaning_query",
+      "target_forms": [
+        "Τι σημαίνει αυτό;",
+        "Τι σημαίνει «…»;",
+        "Τι είναι αυτό;"
+      ],
+      "example_known": "What does that mean?",
+      "example_target": "Τι σημαίνει αυτό;",
+      "why": "A single fixed chunk that can take the heard word inside the quote marks."
+    },
+    {
+      "id": "want_request",
+      "target_forms": [
+        "Θα ήθελα…",
+        "Θέλω…, παρακαλώ.",
+        "Ένα/μία …, παρακαλώ."
+      ],
+      "example_known": "I'd like a coffee, please.",
+      "example_target": "Θα ήθελα έναν καφέ, παρακαλώ.",
+      "why": "Θα ήθελα is the polite 'I'd like', and a bare noun + παρακαλώ is perfectly normal in shops."
+    },
+    {
+      "id": "where_is",
+      "target_forms": [
+        "Πού είναι…;",
+        "Υπάρχει … εδώ κοντά;"
+      ],
+      "example_known": "Where's the toilet?",
+      "example_target": "Πού είναι η τουαλέτα;",
+      "why": "Πού είναι + noun is a fixed frame; the article comes along with the noun as a chunk."
+    },
+    {
+      "id": "price",
+      "target_forms": [
+        "Πόσο κάνει;",
+        "Πόσο κάνουν;",
+        "Πόσο;"
+      ],
+      "example_known": "How much is it?",
+      "example_target": "Πόσο κάνει;",
+      "why": "Greeks say 'how much does it make?' (κάνει), not 'cost', so learn it as one chunk."
+    },
+    {
+      "id": "permission",
+      "target_forms": [
+        "Μπορώ να…;",
+        "Γίνεται να…;",
+        "Επιτρέπεται;"
+      ],
+      "example_known": "Can I sit here?",
+      "example_target": "Μπορώ να καθίσω εδώ;",
+      "why": "Μπορώ να…; covers can/may/is it OK, so one frame does every permission job."
+    },
+    {
+      "id": "whats_happening",
+      "target_forms": [
+        "Τι γίνεται;",
+        "Τι συμβαίνει;",
+        "Τι έγινε;"
+      ],
+      "example_known": "What's going on?",
+      "example_target": "Τι γίνεται;",
+      "why": "Τι γίνεται; is both 'what's happening?' and a casual 'what's up?'."
+    },
+    {
+      "id": "please_thanks",
+      "target_forms": [
+        "Παρακαλώ",
+        "Ευχαριστώ",
+        "Ευχαριστώ πολύ",
+        "Τίποτα",
+        "Να 'σαι καλά"
+      ],
+      "example_known": "Thanks a lot! — No worries.",
+      "example_target": "Ευχαριστώ πολύ! — Τίποτα.",
+      "why": "Παρακαλώ also means 'you're welcome', and τίποτα / να 'σαι καλά replace 'no worries' and 'cheers'."
+    },
+    {
+      "id": "need",
+      "target_forms": [
+        "Χρειάζομαι…",
+        "Πρέπει να…"
+      ],
+      "example_known": "I need a taxi. I have to go.",
+      "example_target": "Χρειάζομαι ένα ταξί. Πρέπει να φύγω.",
+      "why": "Χρειάζομαι goes with nouns and πρέπει να with actions; πρέπει never changes form."
+    },
+    {
+      "id": "time_query",
+      "target_forms": [
+        "Τι ώρα…;",
+        "Πότε…;",
+        "Πόση ώρα…;"
+      ],
+      "example_known": "What time does it open?",
+      "example_target": "Τι ώρα ανοίγει;",
+      "why": "These three question openers map directly onto what time / when / how long."
+    },
+    {
+      "id": "agreeing",
+      "target_forms": [
+        "Ναι",
+        "Ακριβώς",
+        "Βέβαια",
+        "Σίγουρα",
+        "Ναι, έτσι"
+      ],
+      "example_known": "Yeah, exactly.",
+      "example_target": "Ναι, ακριβώς.",
+      "why": "Single-word agreement with no grammar involved."
+    },
+    {
+      "id": "backchannel",
+      "target_forms": [
+        "Ναι, ναι",
+        "Μάλιστα",
+        "Α, κατάλαβα",
+        "Αλήθεια;",
+        "Χμ"
+      ],
+      "example_known": "Oh really? I see.",
+      "example_target": "Αλήθεια; Α, κατάλαβα.",
+      "why": "Μάλιστα and κατάλαβα are the Greek 'right / I see' listening noises."
+    },
+    {
+      "id": "reactions",
+      "target_forms": [
+        "Ωραία!",
+        "Τέλεια!",
+        "Ουάου!",
+        "Κρίμα!",
+        "Ωχ!",
+        "Αλήθεια;"
+      ],
+      "example_known": "Oh no, what a shame!",
+      "example_target": "Ωχ, κρίμα!",
+      "why": "These are invariant interjections that need no agreement."
+    },
+    {
+      "id": "tag_questions",
+      "target_forms": [
+        "…, έτσι δεν είναι;",
+        "…, ε;",
+        "…, σωστά;",
+        "…, δεν είναι;"
+      ],
+      "example_known": "It's hot, isn't it?",
+      "example_target": "Κάνει ζέστη, ε;",
+      "why": "Greek tags never change with subject or tense, so ε; or έτσι δεν είναι; replaces every English tag."
+    },
+    {
+      "id": "adding_opinion",
+      "target_forms": [
+        "Νομίζω ότι…",
+        "Πιστεύω ότι…",
+        "Κατά τη γνώμη μου…"
+      ],
+      "example_known": "I think it's expensive.",
+      "example_target": "Νομίζω ότι είναι ακριβό.",
+      "why": "Νομίζω ότι + statement mirrors 'I think that…'."
+    },
+    {
+      "id": "me_too",
+      "target_forms": [
+        "Κι εγώ.",
+        "Ούτε εγώ.",
+        "Το ίδιο κι εγώ."
+      ],
+      "example_known": "Me too. / Me neither.",
+      "example_target": "Κι εγώ. / Ούτε εγώ.",
+      "why": "Two chunks cover all of so-do-I and neither-do-I, with no auxiliary to match."
+    },
+    {
+      "id": "softening",
+      "target_forms": [
+        "λίγο",
+        "κάπως",
+        "ίσως",
+        "μάλλον"
+      ],
+      "example_known": "It's a bit expensive, maybe.",
+      "example_target": "Είναι λίγο ακριβό, ίσως.",
+      "why": "Λίγο does the work of both 'a bit' and 'just', and μάλλον means 'probably / I guess'."
+    },
+    {
+      "id": "inviting_reply",
+      "target_forms": [
+        "Εσύ;",
+        "Κι εσύ;",
+        "Εσείς;",
+        "Εσύ τι λες;"
+      ],
+      "example_known": "And you? What do you think?",
+      "example_target": "Κι εσύ; Τι λες;",
+      "why": "A bare pronoun passes the turn back; εσείς is the polite form."
+    },
+    {
+      "id": "disagreeing_softly",
+      "target_forms": [
+        "Δεν νομίζω…",
+        "Όχι ακριβώς.",
+        "Ναι, αλλά…",
+        "Δεν ξέρω…"
+      ],
+      "example_known": "Yeah but… not really.",
+      "example_target": "Ναι, αλλά… όχι ακριβώς.",
+      "why": "Ναι, αλλά… and δεν νομίζω soften disagreement exactly as in English."
+    },
+    {
+      "id": "discourse_markers",
+      "target_forms": [
+        "Λοιπόν",
+        "Τέλος πάντων",
+        "Βασικά",
+        "Με την ευκαιρία",
+        "Α!"
+      ],
+      "example_known": "Anyway, by the way, I'm leaving tomorrow.",
+      "example_target": "Τέλος πάντων, με την ευκαιρία, φεύγω αύριο.",
+      "why": "These are fixed chunks: λοιπόν = so, τέλος πάντων = anyway, βασικά = actually."
+    }
+  ],
+  "understanding_hazards": [
+    {
+      "id": "nai_means_yes",
+      "label": "ναι = yes, όχι = no",
+      "weight": 4,
+      "cue": "(^|[\\s,.;!])(ναι|όχι)([\\s,.;!]|$)",
+      "example": "Ναι, θέλω.",
+      "why": "Ναι sounds like English 'nay', so learners map it to 'no'."
+    },
+    {
+      "id": "greek_question_mark",
+      "label": "; is the question mark",
+      "weight": 2,
+      "cue": ";",
+      "example": "Πού είναι;",
+      "why": "The semicolon-shaped question mark looks like punctuation, not a question."
+    },
+    {
+      "id": "preverbal_clitics",
+      "label": "object pronouns before the verb",
+      "weight": 4,
+      "cue": "(^|\\s)(το|τον|την|τα|τους|μου|σου|του|της|μας|σας) [α-ωά-ώ]+(ω|ώ|ει|εί)([\\s;.,!]|$)",
+      "example": "Το θέλω.",
+      "why": "'It I-want' reverses English order, so learners drop or misplace the pronoun."
+    },
+    {
+      "id": "aresei_inverted",
+      "label": "μου αρέσει = I like",
+      "weight": 4,
+      "cue": "αρέσ",
+      "example": "Μου αρέσει ο καφές.",
+      "why": "The liked thing is the subject and the liker is a clitic, the reverse of English."
+    },
+    {
+      "id": "pro_drop",
+      "label": "no subject pronoun",
+      "weight": 3,
+      "cue": "(ω|ώ|ουμε|ετε|ουν)([\\s;.,!]|$)",
+      "example": "Πάμε;",
+      "why": "The person lives only in the verb ending, which learners don't yet hear."
+    },
+    {
+      "id": "na_instead_of_infinitive",
+      "label": "να + verb replaces 'to'",
+      "weight": 4,
+      "cue": "(^|\\s)να ",
+      "example": "Θέλω να φάω.",
+      "why": "Greek has no infinitive, so 'to eat' becomes a conjugated verb after να."
+    },
+    {
+      "id": "tha_future",
+      "label": "θα marks future/would",
+      "weight": 3,
+      "cue": "(^|\\s)θα ",
+      "example": "Θα πάω αύριο.",
+      "why": "One particle covers both will and would, and the verb stem may also change."
+    },
+    {
+      "id": "article_gender_case",
+      "label": "articles change by gender/case",
+      "weight": 3,
+      "cue": "(^|\\s)(ο|η|οι|τον|την|του|της|των|τους) ",
+      "example": "Πού είναι ο σταθμός; Πάω στον σταθμό.",
+      "why": "English 'the' is invariant; Greek ο/τον/του look like different words."
+    },
+    {
+      "id": "negative_concord",
+      "label": "double negatives",
+      "weight": 2,
+      "cue": "τίποτα|κανέν|κανεί|ποτέ",
+      "example": "Δεν ξέρω τίποτα.",
+      "why": "Δεν must stay even with τίποτα/ποτέ, which English forbids."
+    },
+    {
+      "id": "polite_plural",
+      "label": "εσείς for polite 'you'",
+      "weight": 2,
+      "cue": "εσείς|είστε|σας|ετε([\\s;.,!]|$)",
+      "example": "Πώς είστε;",
+      "why": "The plural form is used to address one stranger, so learners misread it as 'you all'."
+    },
+    {
+      "id": "parakalo_multi",
+      "label": "παρακαλώ has many jobs",
+      "weight": 2,
+      "cue": "παρακαλώ",
+      "example": "— Ευχαριστώ! — Παρακαλώ.",
+      "why": "It means please, you're welcome, pardon? and 'how can I help?', which confuses one-to-one mapping."
+    }
+  ],
+  "pronunciation_hazards": [
+    {
+      "id": "gamma_fricative",
+      "label": "γ as [ɣ]/[j]",
+      "weight": 4,
+      "cue": "γ",
+      "example": "γάλα, γεια",
+      "why": "English has no [ɣ], and γ before ε/ι turns into a 'y' sound."
+    },
+    {
+      "id": "chi_fricative",
+      "label": "χ as [x]/[ç]",
+      "weight": 3,
+      "cue": "χ",
+      "example": "όχι, ευχαριστώ",
+      "why": "English speakers substitute k or h for this throat or palatal friction sound."
+    },
+    {
+      "id": "delta_is_th",
+      "label": "δ = 'th' in 'this'",
+      "weight": 3,
+      "cue": "δ",
+      "example": "δεν, δύο",
+      "why": "Learners read δ as d."
+    },
+    {
+      "id": "digraph_stops",
+      "label": "μπ/ντ/γκ = b/d/g",
+      "weight": 4,
+      "cue": "μπ|ντ|γκ|γγ",
+      "example": "μπύρα, ντομάτα",
+      "why": "Greek has no single letters for b/d/g, so learners say 'mp' or 'nt'."
+    },
+    {
+      "id": "marked_stress",
+      "label": "stress on the accented syllable",
+      "weight": 4,
+      "cue": "[άέήίόύώ]",
+      "example": "πόσο vs ποσό",
+      "why": "Stress is lexical and changes meaning; English speakers shift it toward familiar patterns."
+    },
+    {
+      "id": "no_vowel_reduction",
+      "label": "five full vowels, no schwa",
+      "weight": 3,
+      "cue": "[αεο][^\\s]*[αεο]",
+      "example": "παρακαλώ",
+      "why": "English reduces unstressed vowels to schwa ('pruh-kuh-LO')."
+    },
+    {
+      "id": "tapped_r",
+      "label": "tapped/trilled ρ",
+      "weight": 3,
+      "cue": "ρ",
+      "example": "ρωτάω, καιρός",
+      "why": "The English approximant r sounds foreign, and final ρ must not be dropped."
+    },
+    {
+      "id": "av_ev_diphthongs",
+      "label": "αυ/ευ = av/af, ev/ef",
+      "weight": 3,
+      "cue": "αυ|ευ|αύ|εύ",
+      "example": "αύριο, ευχαριστώ",
+      "why": "These look like vowel pairs but contain a v or f sound."
+    },
+    {
+      "id": "many_i_spellings",
+      "label": "ι/η/υ/ει/οι = [i], αι = [e]",
+      "weight": 2,
+      "cue": "ει|οι|αι|ου",
+      "example": "είναι",
+      "why": "Learners try to pronounce the spelling as diphthongs."
+    },
+    {
+      "id": "initial_clusters",
+      "label": "unusual initial clusters",
+      "weight": 3,
+      "cue": "(^|\\s)(γν|κτ|χτ|πτ|μν|φτ|τσ|τζ|ψ|ξ)",
+      "example": "χτες, ψωμί, τσάι",
+      "why": "Clusters like χτ, πτ and ψ never start English words, so learners insert a vowel."
+    },
+    {
+      "id": "unaspirated_stops",
+      "label": "unaspirated π/τ/κ",
+      "weight": 2,
+      "cue": "π|τ|κ",
+      "example": "ποτέ, καφές",
+      "why": "English aspiration makes these sound like Greek χ/θ-ish or simply foreign."
+    },
+    {
+      "id": "sigma_voicing",
+      "label": "σ → [z] before voiced consonants",
+      "weight": 1,
+      "cue": "σ[μβγδνλρ]",
+      "example": "κόσμος",
+      "why": "The same letter is voiced here, which spelling doesn't show."
+    }
+  ],
+  "cliffs": {
+    "negation": {
+      "weight": 2,
+      "cue": "(^|\\s)(δεν|δε|μην|μη|όχι)(\\s|$|[;.,!])",
+      "note": "Δεν goes before the verb (and any clitics) with no do-support; μην is used after να and in imperatives."
+    },
+    "yn_question": {
+      "weight": 1,
+      "cue": ";",
+      "note": "Word order is unchanged; only rising intonation and ; mark the question, which is easier than English."
+    },
+    "copula": {
+      "weight": 2,
+      "cue": "είμαι|είσαι|είναι|είμαστε|είστε|είσαστε",
+      "note": "Είμαι conjugates and the subject is dropped; adjectives must agree in gender."
+    },
+    "past": {
+      "weight": 4,
+      "cue": "(^|\\s)(ήταν|ήμουν|είχα|πήγα|είπα|είδα|ήρθ|ήπια|έφαγ)|(^|\\s)έ[α-ωά-ώ]+",
+      "note": "The aorist uses stem changes, a stress shift or augment ε-, and many irregulars, so it must be learnt verb by verb."
+    },
+    "existential": {
+      "weight": 2,
+      "cue": "υπάρχ|(^|\\s)έχει(\\s|$|[;.,!])",
+      "note": "'There is' is υπάρχει or έχει ('it has'), and the noun after έχει takes the accusative."
+    },
+    "locative": {
+      "weight": 3,
+      "cue": "(^|\\s)(στο|στη|στην|στον|στα|στους|σε)(\\s)",
+      "note": "σε fuses with the article (στο/στη/στον) for in/at/to alike, and the noun goes into the accusative."
+    }
+  },
+  "version": "8b14bd93e8ba",
+  "generated": {
+    "stage_key": "51c16400eb5daf124a3249078dd93557531ffd0b95d989d601282bf874dddec3",
+    "stage_version": 2,
+    "prompt_version": "p2",
+    "model": "opus"
+  }
+}
