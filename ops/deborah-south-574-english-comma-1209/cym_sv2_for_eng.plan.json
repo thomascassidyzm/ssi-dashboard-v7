@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "kind": "lego",
+   "id": "S1189L01",
+   "n": 574,
+   "known": "yes that’s",
+   "target": "ie, mae hynny’n",
+   "newKnown": "yes, that’s",
+   "newTarget": null,
+   "audio": {
+    "known": null,
+    "target1": "2f7af293-698e-487c-8889-ec2f2f1744e1",
+    "target2": "377110d6-dd95-4cbc-8ac2-82ba3922929e"
+   },
+   "presentation": null
+  }
+ ],
+ "skipped": [],
+ "holds": [],
+ "unknownClips": [],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S1189L01",
+   "set": {
+    "known_text": "yes, that’s",
+    "known_audio_id": null,
+    "target1_audio_id": "2f7af293-698e-487c-8889-ec2f2f1744e1",
+    "target2_audio_id": "377110d6-dd95-4cbc-8ac2-82ba3922929e"
+   },
+   "expect": {
+    "known_text": "yes that’s",
+    "known_audio_id": null,
+    "target1_audio_id": "2f7af293-698e-487c-8889-ec2f2f1744e1",
+    "target2_audio_id": "377110d6-dd95-4cbc-8ac2-82ba3922929e"
+   }
+  }
+ ]
+}
