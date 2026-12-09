@@ -2259,14 +2259,23 @@ module.exports = function seedCompleteRoutes(ctx) {
         const stale = (oldRows || []).filter(r => keepIdx.has(r.lego_index)
           ? !borrowed(r) && !(writtenPositions.get(r.lego_index) || new Set()).has(r.position)
           : true);
-        for (let i = 0; i < stale.length; i += 200) {
-          const { error: delErr } = await ctx.supabase.from('course_practice_phrases').delete().in('id', stale.slice(i, i + 200).map(r => r.id));
-          if (delErr) throw new Error(`Replace prune (phrases) failed: ${delErr.message}`);
-        }
         const { data: oldLegos, error: olErr } = await ctx.supabase
           .from('course_legos').select('lego_index').eq('course_code', course_code).eq('seed_number', seed_number);
         if (olErr) throw new Error(`Replace prune read failed: ${olErr.message}`);
         const goneIdx = (oldLegos || []).map(l => l.lego_index).filter(i => !keepIdx.has(i));
+        // A LEGO slot the smaller breakdown dropped stops being a debut BEFORE its phrases go (link 5d, ita S1):
+        // each call here is its own transaction, the phrase FK means the LEGO cannot be deleted first, and
+        // debut_keeps_practice (job #912) refuses a delete that leaves a debut with no practice. A LEGO on its way
+        // out is not a debut; with is_new off the guard passes the phrase delete, then the LEGO delete.
+        if (goneIdx.length) {
+          const { error: rtErr } = await ctx.supabase.from('course_legos').update({ is_new: false, last_edit_event_id: eventId })
+            .eq('course_code', course_code).eq('seed_number', seed_number).in('lego_index', goneIdx);
+          if (rtErr) throw new Error(`Replace prune (retire dropped LEGOs) failed: ${rtErr.message}`);
+        }
+        for (let i = 0; i < stale.length; i += 200) {
+          const { error: delErr } = await ctx.supabase.from('course_practice_phrases').delete().in('id', stale.slice(i, i + 200).map(r => r.id));
+          if (delErr) throw new Error(`Replace prune (phrases) failed: ${delErr.message}`);
+        }
         if (goneIdx.length) {
           const { error: dlErr } = await ctx.supabase.from('course_legos').delete()
             .eq('course_code', course_code).eq('seed_number', seed_number).in('lego_index', goneIdx);
