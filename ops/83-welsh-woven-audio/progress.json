@@ -1,0 +1,32 @@
+{
+  "job": 83,
+  "phase": "inventory-tool-awaiting-staging",
+  "scope": {
+    "courses": ["cym_nv2_for_eng", "cym_sv2_for_eng"],
+    "seeds": [1003, 1668],
+    "extra": "cym_nv2_for_eng S0314L04 known",
+    "grants": {"north": 195, "south": 196}
+  },
+  "completed": [
+    "Inspected intro-piece-lines, intro-sentence-lines, human-intro-splice and its production adapter",
+    "Confirmed production health on localhost:3470, build 4c973f11",
+    "Confirmed existing legos route returns released rows only (South 679), unsuitable as woven inventory",
+    "Added bounded all-status paginated inventory endpoint with mocked database tests; two tests passed",
+    "Production API syntax check passed"
+  ],
+  "countsThisJob": {"libraryLinked": 0, "rendered": 0, "stitched": 0, "refused": 0, "stillEmpty": null},
+  "gaps": [
+    "Live woven census and five South missing-Welsh identities not yet read; new endpoint must land before use",
+    "Existing stitch configuration is splice:false and carrier The Welsh for; repair needs scoped The Cymraeg for configuration and library English piece support",
+    "No grants tested or consumed; no audio writes performed",
+    "Production intro/debut playback not verified",
+    "Background Watson URL could not be opened by web tool"
+  ],
+  "resume": [
+    "After staging verdict, call GET /api/production/:courseCode/welsh-woven-audio-slots on the approved staged API and save both inventories here",
+    "Identify existing recorded carrier The Cymraeg for and is; reuse human-intro-splice with an explicitly scoped woven repair path, preserving linked human presentations",
+    "Land any stitch changes through merge-then-test before database use",
+    "Run bounded resumable library-first known fill through production render and fill-only link-clip, with x-agent-id, each slot's own known_text and legoId; use existing grants only",
+    "Run long work through cs-long placement; commit progress; verify live production round samples and report measured counts"
+  ]
+}
