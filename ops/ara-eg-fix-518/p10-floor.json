@@ -1,0 +1,183 @@
+{
+ "floor": "P10: is_new LEGO, >=1 BUILD and >=2 USE",
+ "from": "7 Dec copy minus A applied deletes plus B applied inserts (no DB read)",
+ "underBecauseOfHeldOps": [],
+ "underFloor": [
+  {
+   "lego": "S0001L01",
+   "seed": 1,
+   "known": "I want",
+   "target": "أنا عايز",
+   "copy": {
+    "b": 1,
+    "u": 0
+   },
+   "after": {
+    "b": 1,
+    "u": 0
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0001L02",
+   "seed": 1,
+   "known": "to speak",
+   "target": "أتكلم",
+   "copy": {
+    "b": 1,
+    "u": 1
+   },
+   "after": {
+    "b": 1,
+    "u": 1
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0001L03",
+   "seed": 1,
+   "known": "Arabic",
+   "target": "عربي",
+   "copy": {
+    "b": 1,
+    "u": 1
+   },
+   "after": {
+    "b": 1,
+    "u": 1
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0001L04",
+   "seed": 1,
+   "known": "with you",
+   "target": "معاك",
+   "copy": {
+    "b": 2,
+    "u": 1
+   },
+   "after": {
+    "b": 2,
+    "u": 1
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0001L05",
+   "seed": 1,
+   "known": "now",
+   "target": "دلوقتي",
+   "copy": {
+    "b": 2,
+    "u": 1
+   },
+   "after": {
+    "b": 2,
+    "u": 1
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0004L01",
+   "seed": 4,
+   "known": "to say",
+   "target": "أقول",
+   "copy": {
+    "b": 3,
+    "u": 0
+   },
+   "after": {
+    "b": 3,
+    "u": 0
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0018L01",
+   "seed": 18,
+   "known": "we want",
+   "target": "إحنا عايزين",
+   "copy": {
+    "b": 2,
+    "u": 0
+   },
+   "after": {
+    "b": 2,
+    "u": 0
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0026L02",
+   "seed": 26,
+   "known": "to feel",
+   "target": "أحس",
+   "copy": {
+    "b": 3,
+    "u": 2
+   },
+   "after": {
+    "b": 3,
+    "u": 1
+   },
+   "alreadyUnderInCopy": false,
+   "cause": "applied plan deletes (no held op involved)"
+  },
+  {
+   "lego": "S0027L01",
+   "seed": 27,
+   "known": "to take",
+   "target": "آخد",
+   "copy": {
+    "b": 3,
+    "u": 1
+   },
+   "after": {
+    "b": 3,
+    "u": 1
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0038L01",
+   "seed": 38,
+   "known": "I've been",
+   "target": "أنا بقالي",
+   "copy": {
+    "b": 4,
+    "u": 0
+   },
+   "after": {
+    "b": 4,
+    "u": 0
+   },
+   "alreadyUnderInCopy": true,
+   "cause": "already under in the copy"
+  },
+  {
+   "lego": "S0264L01",
+   "seed": 264,
+   "known": "elderly",
+   "target": "عجوز",
+   "copy": {
+    "b": 3,
+    "u": 4
+   },
+   "after": {
+    "b": 0,
+    "u": 4
+   },
+   "alreadyUnderInCopy": false,
+   "cause": "applied plan deletes (no held op involved)"
+  }
+ ]
+}
