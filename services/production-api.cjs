@@ -418,6 +418,21 @@ const requireSameHost = loopbackOnly(isLoopbackDirectRequest)
 
 // Read-only, precomputed estate coverage; no DB work on requests.
 app.get('/api/admin/voice-coverage', requireAdminOrLoopback, require('./api/voice-coverage.cjs').handler())
+// COURSE COMPLETENESS (cs #115·AT, Tom 2026-12-09): per round, does a cloned course hand the learner every piece its
+// source does — known/target1/target2/intro clips that resolve, BUILD/USE phrases, live pods, bookends, parity tables?
+// Read-only, information not a gate; tools/course-copy/course-complete-fill.cjs fills the gaps through Popty's routes
+// and re-checks here.  ?source=<v1 course> (required) &gaps=0 drops the per-round list.
+app.get('/api/production/:courseCode/completeness', requireAdminOrLoopback, async (req, res) => {
+  const source = String(req.query.source || '')
+  if (!/^[a-z0-9_]+$/.test(source)) return res.status(400).json({ error: 'need ?source=<the course this one was cloned from>' })
+  let pg
+  try {
+    pg = await courseEditConnect()
+    const out = await require('./shared/course-completeness.cjs').run(pg, source, req.params.courseCode)
+    if (req.query.gaps === '0') out.rounds = { ...out.rounds, gaps: undefined }
+    res.json(out)
+  } catch (e) { res.status(500).json({ error: e.message }) } finally { if (pg) pg.end().catch(() => {}) }
+})
 app.get('/api/production/:courseCode/welsh-woven-audio-slots', requireAdminOrLoopback,
   require('./api/welsh-woven-audio-slots.cjs').handler(() => supabaseClient.getClient()))
 

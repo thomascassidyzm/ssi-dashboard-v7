@@ -79,6 +79,7 @@ function validate(input) {
   if (input.text != null && String(input.text).length > 1000) throw new RenderRequestError('text longer than 1,000 characters — this is one clip, not a script')
   const out = {
     courseCode: String(input.courseCode),
+    wovenIntro: input.wovenIntro === true,
     role: String(input.role),
     text: input.text == null || String(input.text).trim() === '' ? null : String(input.text),
     purpose: String(input.purpose).slice(0, 300),
@@ -291,6 +292,9 @@ async function renderClipOnce(input, deps) {
 }
 
 async function renderClipChain(req, deps) {
+  if (req.wovenIntro && (req.role !== 'presentation' || !['cym_nv2_for_eng', 'cym_sv2_for_eng'].includes(req.courseCode))) {
+    throw new RenderRequestError('wovenIntro is only for Welsh v2 presentations', 400, 'WOVEN_SCOPE')
+  }
   return chain.run(`render:${req.requestedBy}`, async () => {
     if (req.trial) return trialRender(req, deps)
     if (req.adoptS3Key) return adoptPaid(req, deps)

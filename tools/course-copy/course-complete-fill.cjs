@@ -1,0 +1,83 @@
+#!/usr/bin/env node
+'use strict'
+// tools/course-copy/course-complete-fill.cjs — the FILL half of Popty's course-completeness stage (cs #115·AT).
+//
+// Tom 2026-12-09: "if there's no introductions for some items then Popty should build them, systematically / we
+// shouldn't ever be doing anything OUTSIDE the Popty system". Replaces the ad-hoc #66 / #87 fills. Only Popty routes:
+//   1. GET  /api/production/:course/completeness?source=<v1>      — the gap list
+//   2. known gaps: POST /api/audio/render role=known (library first, spend guard; resolveVoice answers Aran's clone),
+//      then POST /api/production/:course/link-clip (fill-only, text-checked)
+//   3. intro gaps (Welsh v2): POST /api/audio/render role=presentation wovenIntro — stitched "The Cymraeg for" + English
+//      + "is" + Welsh from existing takes (services/shared/welsh-woven-intro.cjs), linked fill-only by the route
+//   4. GET completeness again — before/after
+// A guard refusal (402 etc.) stops the run: the refusal is the answer. INTRO_WAITING is a per-LEGO answer (a piece is
+// not recorded) — listed, never retried. Target gaps are listed for the booth/clone decision, never rendered here.
+// DRY RUN unless --apply.
+//   node tools/course-copy/course-complete-fill.cjs --course cym_nv2_for_eng --source cym_n_for_eng [--apply] [--max-chars 60000] [--only known|intro]
+const { humanIntroText } = require('../../services/shared/human-intro-splice.cjs')
+const { seedPositionOfSlot } = require('../../services/shared/aran-clone-standin.cjs')
+const { COURSES: WOVEN } = require('../../services/shared/welsh-woven-intro.cjs')
+
+const BASE = process.env.POPTY_URL || 'http://localhost:3470'
+const AGENT = 'cs-115-course-complete-fill'
+const PURPOSE = 'course-completeness fill (cs #115·AT): the cloned course lacks this piece its source has; fill-only'
+
+async function api(path, body) {
+  const r = await fetch(BASE + path, { method: body ? 'POST' : 'GET', signal: AbortSignal.timeout(300000),
+    headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT }, ...(body ? { body: JSON.stringify(body) } : {}) })
+  let j = null; try { j = await r.json() } catch { j = { error: `non-JSON ${r.status}` } }
+  return { status: r.status, body: j }
+}
+
+const summary = (c) => ({ rounds: c.rounds.rounds, withGaps: c.rounds.roundsWithGaps, bySlot: c.rounds.bySlot, courseGaps: c.courseGaps })
+
+async function fill({ course, source, apply, maxChars, only, log }) {
+  const before = await api(`/api/production/${course}/completeness?source=${source}`)
+  if (before.status !== 200) throw new Error(`completeness check failed: ${JSON.stringify(before.body)}`)
+  const gaps = before.body.rounds.gaps
+  const out = { known: { rendered: 0, library: 0, linked: 0, chars: 0 }, intro: { stitched: 0, waiting: [], refused: null }, stopped: null,
+    targetGaps: gaps.filter((g) => g.missing.includes('target1') || g.missing.includes('target2')).map((g) => `${g.legoId} ${g.missing.filter((s) => s.startsWith('target')).join('+')}`) }
+
+  if (only !== 'intro') {
+    for (const g of gaps.filter((x) => x.missing.includes('known') && x.knownText)) {
+      if (out.known.chars + g.knownText.length > maxChars) { out.stopped = `--max-chars ${maxChars} reached`; break }
+      const r = await api('/api/audio/render', { courseCode: course, role: 'known', language: 'eng', text: g.knownText,
+        seedPosition: seedPositionOfSlot({ target: 'lego', legoId: g.legoId }) || undefined, purpose: PURPOSE, dryRun: !apply })
+      log({ step: 'known', legoId: g.legoId, status: r.status, body: r.body })
+      if (r.status < 200 || r.status >= 300) { out.stopped = `render refused ${g.legoId}: ${r.status} ${r.body.code || r.body.error}`; break }
+      out.known.chars += r.body.charsSpent || 0
+      if (r.body.source === 'library' || r.body.libraryHit) out.known.library++; else out.known.rendered++
+      if (!apply || !r.body.audioId) continue
+      const l = await api(`/api/production/${course}/link-clip`, { links: [{ legoId: g.legoId, role: 'known', audioId: r.body.audioId }], dryRun: false })
+      log({ step: 'link', legoId: g.legoId, status: l.status, body: l.body })
+      if (l.status >= 200 && l.status < 300) out.known.linked++
+    }
+  }
+
+  if (only !== 'known' && !out.stopped && WOVEN.includes(course)) {
+    for (const g of gaps.filter((x) => x.missing.includes('intro'))) {
+      const r = await api('/api/audio/render', { courseCode: course, role: 'presentation', legoId: g.legoId, wovenIntro: true,
+        text: humanIntroText({ fragment: 'The Cymraeg for', joiner: 'is', withTarget: true }, { known_text: g.knownText, target_text: g.targetText }),
+        purpose: PURPOSE, dryRun: !apply })
+      log({ step: 'intro', legoId: g.legoId, status: r.status, body: r.body })
+      if (r.status >= 200 && r.status < 300) { out.intro.stitched++; continue }
+      if (r.body.code === 'INTRO_WAITING') { out.intro.waiting.push(`${g.legoId}: ${(r.body.waitingOn || []).map((w) => w.kind).join('+') || r.body.error}`); continue }
+      out.intro.refused = `${g.legoId}: ${r.status} ${r.body.code || r.body.error}`; break
+    }
+  }
+
+  const after = await api(`/api/production/${course}/completeness?source=${source}&gaps=0`)
+  return { course, source, apply, before: summary(before.body), after: after.status === 200 ? summary(after.body) : after.body, ...out }
+}
+
+async function main() {
+  const a = process.argv.slice(2)
+  const opt = (k, d) => (a.includes(k) ? a[a.indexOf(k) + 1] : d)
+  const fs = require('node:fs')
+  const logPath = opt('--log', null)
+  const r = await fill({ course: opt('--course'), source: opt('--source'), apply: a.includes('--apply'), maxChars: Number(opt('--max-chars', 60000)),
+    only: opt('--only', null), log: (row) => { if (logPath) fs.appendFileSync(logPath, JSON.stringify({ at: new Date().toISOString(), ...row }) + '\n') } })
+  console.log(JSON.stringify({ ...r, intro: { ...r.intro, waitingCount: r.intro.waiting.length, waiting: r.intro.waiting.slice(0, 30) } }, null, 2))
+}
+module.exports = { fill }
+if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1) })
