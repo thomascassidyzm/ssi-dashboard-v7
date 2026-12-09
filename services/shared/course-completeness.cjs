@@ -137,4 +137,14 @@ async function run(pg, a, b) {
   return { a, b, courseLevel: { source: la, clone: lb }, courseGaps, parity, rounds }
 }
 
-module.exports = { SLOTS, missingSlots, diffRounds, legoKey, run }
+// The course each improved clone was made from (Welsh v2, r-2026-12-09). Add a line when a course is cloned.
+const SOURCE_OF = { cym_nv2_for_eng: 'cym_n_for_eng', cym_sv2_for_eng: 'cym_s_for_eng' }
+
+/** One-glance summary for the readiness point: lines a person reads before a clone goes beta/live. */
+function readinessLines(r) {
+  const R = r.rounds, out = []
+  for (const s of SLOTS) if (R.bySlot[s]) out.push(`${s} missing in ${R.bySlot[s]} of ${R.rounds} rounds (${R.newBySlot[s]} not missing in ${r.a}), first at round ${R.firstMissing[s]}`)
+  return [...out, ...r.courseGaps]
+}
+
+module.exports = { SOURCE_OF, readinessLines, SLOTS, missingSlots, diffRounds, legoKey, run }

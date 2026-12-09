@@ -1692,13 +1692,23 @@ app.patch('/api/courses/:courseCode/platform-status', async (req, res) => {
     if (error) throw error
 
     logger.info(`Updated ${platform} status for ${courseCode}: ${previousStatus} -> ${status}`)
+    // READINESS = COMPLETENESS (cs #115·AT, Tom 2026-12-09): a cloned course moved to beta/released carries its gap list
+    // against its source on the answer — information for the person deciding, never a block (Tom: "more wisdom, less gates").
+    let completeness
+    const cc = require('./shared/course-completeness.cjs')
+    if (['beta', 'released'].includes(normalizedStatus) && cc.SOURCE_OF[courseCode]) {
+      let pg
+      try { pg = await courseEditConnect(); const r = await cc.run(pg, cc.SOURCE_OF[courseCode], courseCode); completeness = { source: r.a, gaps: cc.readinessLines(r) } }
+      catch (e) { completeness = { source: cc.SOURCE_OF[courseCode], error: e.message } } finally { if (pg) pg.end().catch(() => {}) }
+    }
 
     res.json({
       success: true,
       course_code: courseCode,
       platform,
       status,
-      beta_started_at: data[betaColumn]
+      beta_started_at: data[betaColumn],
+      ...(completeness ? { completeness } : {})
     })
   } catch (err) {
     logger.error(`Failed to update platform status for ${req.params.courseCode}:`, err)
