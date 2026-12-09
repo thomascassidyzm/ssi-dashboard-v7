@@ -1,0 +1,844 @@
+{
+"ops": [
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0521L01B02",
+"expect": {
+"known_text": "afraid now",
+"target_text": "봐 지금"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0521L01B03",
+"expect": {
+"known_text": "afraid of it",
+"target_text": "봐 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0521L01U01",
+"expect": {
+"known_text": "I'm afraid of something",
+"target_text": "봐 걱정돼요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0521L01U02",
+"expect": {
+"known_text": "she told me she's afraid",
+"target_text": "봐 걱정돼요 했다고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0521L01U03",
+"expect": {
+"known_text": "I heard she's afraid",
+"target_text": "봐 걱정돼요 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0521L01U04",
+"expect": {
+"known_text": "do you know she's afraid?",
+"target_text": "봐 걱정돼요 알아요?"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0521L01U05",
+"expect": {
+"known_text": "she told me she's afraid of the road",
+"target_text": "길을 잃을 봐 걱정돼요 했다고 했어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0521L01B21",
+"seed_number": 521,
+"lego_index": 1,
+"known_text": "afraid I'll forget",
+"target_text": "잊어버릴까 봐",
+"position": 921,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0521L01B22",
+"seed_number": 521,
+"lego_index": 1,
+"known_text": "afraid she'll forget",
+"target_text": "그녀가 잊어버릴까 봐",
+"position": 922,
+"word_count": 11,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0521L01U21",
+"seed_number": 521,
+"lego_index": 1,
+"known_text": "I'm afraid that you'll forget why we needed to stay here",
+"target_text": "왜 여기 있어야 했는지 잊어버릴까 봐 걱정돼요",
+"position": 923,
+"word_count": 25,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0521L01U22",
+"seed_number": 521,
+"lego_index": 1,
+"known_text": "I'm afraid they'll forget",
+"target_text": "그들이 잊어버릴까 봐 걱정돼요",
+"position": 924,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0521L01U23",
+"seed_number": 521,
+"lego_index": 1,
+"known_text": "I'm afraid you'll forget my room number",
+"target_text": "방 번호를 잊어버릴까 봐 걱정돼요",
+"position": 925,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0521L01U24",
+"seed_number": 521,
+"lego_index": 1,
+"known_text": "I'm afraid she'll forget",
+"target_text": "그녀가 잊어버릴까 봐 걱정돼요",
+"position": 926,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0521L01U25",
+"seed_number": 521,
+"lego_index": 1,
+"known_text": "I'm afraid we'll forget",
+"target_text": "우리가 잊어버릴까 봐 걱정돼요",
+"position": 927,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0526L02B02",
+"expect": {
+"known_text": "believe here",
+"target_text": "믿기 여기"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0526L02B03",
+"expect": {
+"known_text": "believing today",
+"target_text": "믿기 오늘"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0526L02U02",
+"expect": {
+"known_text": "she told me it's hard to believe",
+"target_text": "믿기 어려워요 했다고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0526L02U03",
+"expect": {
+"known_text": "I heard it's hard to believe",
+"target_text": "믿기 어려워요 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0526L02U04",
+"expect": {
+"known_text": "do you know it's hard to believe?",
+"target_text": "믿기 어려워요 알아요?"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0526L02U05",
+"expect": {
+"known_text": "I trust it's hard to believe",
+"target_text": "믿기 어려워요 믿어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0526L02B21",
+"seed_number": 526,
+"lego_index": 2,
+"known_text": "it's not hard to believe",
+"target_text": "믿기 어렵지 않아요",
+"position": 921,
+"word_count": 10,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0526L02U21",
+"seed_number": 526,
+"lego_index": 2,
+"known_text": "I'm finding it hard to believe that you can't guess",
+"target_text": "못 맞추겠다는 게 믿기 어려워요",
+"position": 922,
+"word_count": 17,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0526L02U22",
+"seed_number": 526,
+"lego_index": 2,
+"known_text": "it's really hard to believe",
+"target_text": "정말 믿기 어려워요",
+"position": 923,
+"word_count": 10,
+"lego_count": 3,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0526L02U23",
+"seed_number": 526,
+"lego_index": 2,
+"known_text": "it's hard to believe that we don't know the facts",
+"target_text": "우리가 사실을 모른다는 게 믿기 어려워요",
+"position": 924,
+"word_count": 22,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0526L02U24",
+"seed_number": 526,
+"lego_index": 2,
+"known_text": "it's hard to believe that we can't change it",
+"target_text": "바꿀 수 없다는 게 믿기 어려워요",
+"position": 925,
+"word_count": 18,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0529L02U02",
+"expect": {
+"known_text": "she told me to raise her hands",
+"target_text": "손을 들어 달라고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0529L02U03",
+"expect": {
+"known_text": "I heard she raised her hands",
+"target_text": "손을 들었다고 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0529L02U04",
+"expect": {
+"known_text": "do you know she can raise her hands?",
+"target_text": "손을 들어 줄 수 있다는 걸 알아요?"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0529L02U05",
+"expect": {
+"known_text": "I trust she can raise her hands",
+"target_text": "손 들어 줄 수 있어요 믿어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0529L02U21",
+"seed_number": 529,
+"lego_index": 2,
+"known_text": "can you put your hand up?",
+"target_text": "손 들어 줄 수 있어요?",
+"position": 921,
+"word_count": 13,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0529L02U22",
+"seed_number": 529,
+"lego_index": 2,
+"known_text": "can you all put your hands up now?",
+"target_text": "지금 다 손 들어 줄 수 있어요?",
+"position": 922,
+"word_count": 18,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0529L02U23",
+"seed_number": 529,
+"lego_index": 2,
+"known_text": "can you all put your hands up again?",
+"target_text": "다시 다 손 들어 줄 수 있어요?",
+"position": 923,
+"word_count": 18,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0529L02U24",
+"seed_number": 529,
+"lego_index": 2,
+"known_text": "can you all put your hands up once more?",
+"target_text": "한 번 더 다 손 들어 줄 수 있어요?",
+"position": 924,
+"word_count": 21,
+"lego_count": 9,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0531L04B03",
+"expect": {
+"known_text": "anyone the game",
+"target_text": "아무나 그 게임을"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0531L04U02",
+"expect": {
+"known_text": "she told me anyone can win",
+"target_text": "아무나 이길 수 있다는 했다고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0531L04U03",
+"expect": {
+"known_text": "I heard anyone can win the game",
+"target_text": "아무나 그 게임을 이길 수 있다는 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0531L04U04",
+"expect": {
+"known_text": "do you know if anyone can win?",
+"target_text": "아무나 이길 수 있다는 알아요?"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0531L04U05",
+"expect": {
+"known_text": "she knows it's not true that anyone can win the game",
+"target_text": "아무나 그 게임을 이길 수 있다는 건 사실이 아니라는 걸 알아요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0531L04B21",
+"seed_number": 531,
+"lego_index": 4,
+"known_text": "that anyone can win the game",
+"target_text": "아무나 그 게임을 이길 수 있다는",
+"position": 921,
+"word_count": 18,
+"lego_count": 6,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0531L04U21",
+"seed_number": 531,
+"lego_index": 4,
+"known_text": "anyone can win the game",
+"target_text": "아무나 그 게임을 이길 수 있어요",
+"position": 922,
+"word_count": 18,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0531L04U22",
+"seed_number": 531,
+"lego_index": 4,
+"known_text": "anyone can do it",
+"target_text": "아무나 할 수 있어요",
+"position": 923,
+"word_count": 11,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0531L04U23",
+"seed_number": 531,
+"lego_index": 4,
+"known_text": "it isn't true that anyone can do it",
+"target_text": "아무나 할 수 있다는 건 사실이 아니에요",
+"position": 924,
+"word_count": 22,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0531L04U24",
+"seed_number": 531,
+"lego_index": 4,
+"known_text": "anyone can learn Korean",
+"target_text": "아무나 한국어를 배울 수 있어요",
+"position": 925,
+"word_count": 17,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0534L05U02",
+"expect": {
+"known_text": "she told me not to go out",
+"target_text": "나가지 말아요 했다고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0534L05U03",
+"expect": {
+"known_text": "I heard don't go outside in this weather",
+"target_text": "날씨에 밖에 나가지 말아요 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0534L05U04",
+"expect": {
+"known_text": "do you know not to go outside?",
+"target_text": "밖에 나가지 말아요 알아요?"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0534L05U05",
+"expect": {
+"known_text": "she knows not to go outside in this weather",
+"target_text": "끔찍한 날씨에 밖에 나가지 말아요 알아요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0534L05U21",
+"seed_number": 534,
+"lego_index": 5,
+"known_text": "let's not go outside today",
+"target_text": "오늘 밖에 나가지 말아요",
+"position": 921,
+"word_count": 13,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0534L05U22",
+"seed_number": 534,
+"lego_index": 5,
+"known_text": "let's not go out tonight",
+"target_text": "오늘 밤에 나가지 말아요",
+"position": 922,
+"word_count": 13,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0534L05U23",
+"seed_number": 534,
+"lego_index": 5,
+"known_text": "let's not worry",
+"target_text": "걱정하지 말아요",
+"position": 923,
+"word_count": 8,
+"lego_count": 2,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0534L05U24",
+"seed_number": 534,
+"lego_index": 5,
+"known_text": "let's not go outside in this weather",
+"target_text": "이 날씨에 밖에 나가지 말아요",
+"position": 924,
+"word_count": 16,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0536L01B02",
+"expect": {
+"known_text": "the thing here",
+"target_text": "것은 여기"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0536L01B03",
+"expect": {
+"known_text": "the thing today",
+"target_text": "것은 오늘"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0536L01U01",
+"expect": {
+"known_text": "I heard about that thing",
+"target_text": "것은 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0536L01U02",
+"expect": {
+"known_text": "she told me about that thing",
+"target_text": "것은 했다고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0536L01U03",
+"expect": {
+"known_text": "do you know that thing?",
+"target_text": "것은 알아요?"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0536L01U04",
+"expect": {
+"known_text": "I trust her about that thing",
+"target_text": "것은 믿어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0536L01U05",
+"expect": {
+"known_text": "a few years ago that thing",
+"target_text": "몇 년 전에 것은 들었어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0536L01B21",
+"seed_number": 536,
+"lego_index": 1,
+"known_text": "being crazy",
+"target_text": "미친 것은",
+"position": 921,
+"word_count": 5,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0536L01B22",
+"seed_number": 536,
+"lego_index": 1,
+"known_text": "being crazy was bad",
+"target_text": "미친 것은 나쁜 거라고",
+"position": 922,
+"word_count": 12,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0536L01U21",
+"seed_number": 536,
+"lego_index": 1,
+"known_text": "I used to think that being crazy was bad",
+"target_text": "미친 것은 나쁜 거라고 생각했었어요",
+"position": 923,
+"word_count": 19,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0536L01U22",
+"seed_number": 536,
+"lego_index": 1,
+"known_text": "the most important thing is hope",
+"target_text": "가장 중요한 것은 희망이에요",
+"position": 924,
+"word_count": 15,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0536L01U23",
+"seed_number": 536,
+"lego_index": 1,
+"known_text": "the only thing we have left is hope",
+"target_text": "우리에게 남은 것은 희망이에요",
+"position": 925,
+"word_count": 16,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0536L01U24",
+"seed_number": 536,
+"lego_index": 1,
+"known_text": "the most difficult thing is to wait",
+"target_text": "가장 어려운 것은 기다리는 거예요",
+"position": 926,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0536L01U25",
+"seed_number": 536,
+"lego_index": 1,
+"known_text": "the best thing is to wait",
+"target_text": "가장 좋은 것은 기다리는 거예요",
+"position": 927,
+"word_count": 17,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+}
+]
+}

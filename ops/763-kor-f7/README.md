@@ -1,0 +1,1 @@
+cs #763·AS f7 (K7a, plan d/eb0b9048 family 7): template baskets before seed 557. baskets.tsv = re-detected list (pattern ≥3 template USE shapes + hand read, plus S0325L02 from the plan); rows.py = per-basket deletes + hand-written rows; build.py → f7-b*.json; edit.sh dry|apply → *-dry/*-apply.json; new-ids.tsv = silent new rows for link 3 audio.

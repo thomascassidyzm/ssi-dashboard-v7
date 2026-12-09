@@ -1,0 +1,1344 @@
+{
+"ops": [
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0325L02U02",
+"expect": {
+"known_text": "I know there are most important possible solutions",
+"target_text": "가장 중요한 가능한 것을 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0325L02U04",
+"expect": {
+"known_text": "I know she needed to consider possible problems",
+"target_text": "가능한 문제를 생각해 봐야 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0325L02U05",
+"expect": {
+"known_text": "I know she doesn't need to worry about possible problems",
+"target_text": "가능한 문제를 생각해 봐야 할 필요가 없어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0325L02B21",
+"seed_number": 325,
+"lego_index": 2,
+"known_text": "ten possible problems",
+"target_text": "열 가지 가능한 문제를",
+"position": 921,
+"word_count": 12,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0325L02U21",
+"seed_number": 325,
+"lego_index": 2,
+"known_text": "I think that he needs to consider ten possible problems",
+"target_text": "그가 열 가지 가능한 문제를 생각해 봐야 하는 것 같아요",
+"position": 922,
+"word_count": 31,
+"lego_count": 10,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0325L02U22",
+"seed_number": 325,
+"lego_index": 2,
+"known_text": "he needs to consider possible problems",
+"target_text": "그는 가능한 문제를 생각해 봐야 해요",
+"position": 923,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0325L02U23",
+"seed_number": 325,
+"lego_index": 2,
+"known_text": "we need to consider ten possible problems",
+"target_text": "우리는 열 가지 가능한 문제를 생각해 봐야 해요",
+"position": 924,
+"word_count": 26,
+"lego_count": 8,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0408L01B03",
+"expect": {
+"known_text": "family today",
+"target_text": "오늘 가족을"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0408L01U01",
+"expect": {
+"known_text": "I heard about a good family",
+"target_text": "좋은 가족에 대해 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0408L01U02",
+"expect": {
+"known_text": "he knows a good family",
+"target_text": "좋은 가족을 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0408L01U04",
+"expect": {
+"known_text": "I saw a good family today",
+"target_text": "오늘 좋은 가족을 봤어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0408L01U05",
+"expect": {
+"known_text": "he talked about the family just now",
+"target_text": "방금 가족에 대해 얘기했어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0408L01B21",
+"seed_number": 408,
+"lego_index": 1,
+"known_text": "a happy family",
+"target_text": "행복한 가족을",
+"position": 921,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0408L01B22",
+"seed_number": 408,
+"lego_index": 1,
+"known_text": "making a happy family",
+"target_text": "행복한 가족을 만드는",
+"position": 922,
+"word_count": 11,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0408L01U21",
+"seed_number": 408,
+"lego_index": 1,
+"known_text": "yes, that's the best way to make a happy family",
+"target_text": "네 그게 행복한 가족을 만드는 가장 좋은 방법이에요",
+"position": 923,
+"word_count": 28,
+"lego_count": 8,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0408L01U22",
+"seed_number": 408,
+"lego_index": 1,
+"known_text": "that's the best way to make a happy family",
+"target_text": "그게 행복한 가족을 만드는 가장 좋은 방법이에요",
+"position": 924,
+"word_count": 26,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0408L01U23",
+"seed_number": 408,
+"lego_index": 1,
+"known_text": "it's the best way to make a good family",
+"target_text": "좋은 가족을 만드는 가장 좋은 방법이에요",
+"position": 925,
+"word_count": 22,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0408L01U24",
+"seed_number": 408,
+"lego_index": 1,
+"known_text": "we can make a happy family",
+"target_text": "행복한 가족을 만들 수 있어요",
+"position": 926,
+"word_count": 16,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0408L01U25",
+"seed_number": 408,
+"lego_index": 1,
+"known_text": "it's the best way to make a family",
+"target_text": "가족을 만드는 가장 좋은 방법이에요",
+"position": 927,
+"word_count": 19,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0411L02U01",
+"expect": {
+"known_text": "I heard about a table for four",
+"target_text": "네 명 자리에 대해 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0411L02U02",
+"expect": {
+"known_text": "she knows a good table",
+"target_text": "좋은 자리를 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0411L02U04",
+"expect": {
+"known_text": "I saw a good table today",
+"target_text": "오늘 좋은 자리를 봤어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0411L02U05",
+"expect": {
+"known_text": "he heard about a table for four tonight",
+"target_text": "오늘 밤에 네 명 자리에 대해 들었어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0411L02B21",
+"seed_number": 411,
+"lego_index": 2,
+"known_text": "reserve a table for four",
+"target_text": "네 명 자리를 예약하고",
+"position": 921,
+"word_count": 12,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0411L02U21",
+"seed_number": 411,
+"lego_index": 2,
+"known_text": "we would like to reserve a table for four tonight",
+"target_text": "오늘 밤에 네 명 자리를 예약하고 싶어요",
+"position": 922,
+"word_count": 22,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0411L02U22",
+"seed_number": 411,
+"lego_index": 2,
+"known_text": "I'd like to reserve a table for four",
+"target_text": "네 명 자리를 예약하고 싶어요",
+"position": 923,
+"word_count": 16,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0411L02U23",
+"seed_number": 411,
+"lego_index": 2,
+"known_text": "I'd like to reserve a good table",
+"target_text": "좋은 자리를 예약하고 싶어요",
+"position": 924,
+"word_count": 15,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0411L02U24",
+"seed_number": 411,
+"lego_index": 2,
+"known_text": "I'd like to reserve a table for four tomorrow",
+"target_text": "내일 네 명 자리를 예약하고 싶어요",
+"position": 925,
+"word_count": 19,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0411L02U25",
+"seed_number": 411,
+"lego_index": 2,
+"known_text": "I'd like to reserve a table tonight",
+"target_text": "오늘 밤에 자리를 예약하고 싶어요",
+"position": 926,
+"word_count": 18,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0414L02B02",
+"expect": {
+"known_text": "red today",
+"target_text": "오늘 레드"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0414L02B03",
+"expect": {
+"known_text": "one red bottle",
+"target_text": "레드 한 병"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0414L02U01",
+"expect": {
+"known_text": "she heard about red",
+"target_text": "레드 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0414L02U02",
+"expect": {
+"known_text": "I saw one red bottle",
+"target_text": "레드 한 병 봤어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0414L02U03",
+"expect": {
+"known_text": "he knows about red",
+"target_text": "레드 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0414L02U05",
+"expect": {
+"known_text": "I heard about one red bottle just now",
+"target_text": "방금 레드 한 병 들었어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0414L02B21",
+"seed_number": 414,
+"lego_index": 2,
+"known_text": "red wine",
+"target_text": "레드 와인",
+"position": 921,
+"word_count": 5,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0414L02B22",
+"seed_number": 414,
+"lego_index": 2,
+"known_text": "a bottle of red wine",
+"target_text": "레드 와인 한 병",
+"position": 922,
+"word_count": 9,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0414L02B23",
+"seed_number": 414,
+"lego_index": 2,
+"known_text": "two bottles of red wine",
+"target_text": "레드 와인 두 병",
+"position": 923,
+"word_count": 9,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0414L02U21",
+"seed_number": 414,
+"lego_index": 2,
+"known_text": "could we have a bottle of red wine please?",
+"target_text": "레드 와인 한 병 주실 수 있어요?",
+"position": 924,
+"word_count": 19,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0414L02U22",
+"seed_number": 414,
+"lego_index": 2,
+"known_text": "could we have red wine please?",
+"target_text": "레드 와인 주실 수 있어요?",
+"position": 925,
+"word_count": 15,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0414L02U23",
+"seed_number": 414,
+"lego_index": 2,
+"known_text": "could we have a bottle of red wine tonight?",
+"target_text": "오늘 밤에 레드 와인 한 병 주실 수 있어요?",
+"position": 926,
+"word_count": 25,
+"lego_count": 9,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0414L02U24",
+"seed_number": 414,
+"lego_index": 2,
+"known_text": "could we have two bottles of red wine please?",
+"target_text": "레드 와인 두 병 주실 수 있어요?",
+"position": 927,
+"word_count": 19,
+"lego_count": 7,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0414L02U25",
+"seed_number": 414,
+"lego_index": 2,
+"known_text": "could we have a bottle of red wine tomorrow?",
+"target_text": "내일 레드 와인 한 병 주실 수 있어요?",
+"position": 928,
+"word_count": 22,
+"lego_count": 8,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0427L02B03",
+"expect": {
+"known_text": "themselves today",
+"target_text": "오늘 자기들이"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0427L02U01",
+"expect": {
+"known_text": "she heard about themselves",
+"target_text": "자기들이 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0427L02U02",
+"expect": {
+"known_text": "he knows about themselves",
+"target_text": "자기들이 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0427L02U03",
+"expect": {
+"known_text": "they themselves don't want",
+"target_text": "그들은 자기들이 원하지 않아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0427L02U04",
+"expect": {
+"known_text": "she told me about themselves",
+"target_text": "자기들이 했다고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0427L02U05",
+"expect": {
+"known_text": "I heard about themselves today",
+"target_text": "오늘 자기들이 들었어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0427L02B21",
+"seed_number": 427,
+"lego_index": 2,
+"known_text": "that they're bored",
+"target_text": "자기들이 지루해한다고",
+"position": 921,
+"word_count": 11,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0427L02B22",
+"seed_number": 427,
+"lego_index": 2,
+"known_text": "think that they're bored",
+"target_text": "자기들이 지루해한다고 생각하기를",
+"position": 922,
+"word_count": 17,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0427L02U21",
+"seed_number": 427,
+"lego_index": 2,
+"known_text": "they wouldn't like you to think that they're bored",
+"target_text": "그들은 자기들이 지루해한다고 생각하기를 원하지 않아요",
+"position": 923,
+"word_count": 29,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0427L02U22",
+"seed_number": 427,
+"lego_index": 2,
+"known_text": "they think that they're bored",
+"target_text": "그들은 자기들이 지루해한다고 생각해요",
+"position": 924,
+"word_count": 20,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0427L02U23",
+"seed_number": 427,
+"lego_index": 2,
+"known_text": "they said that they're bored",
+"target_text": "그들은 자기들이 지루해한다고 했어요",
+"position": 925,
+"word_count": 19,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0427L02U24",
+"seed_number": 427,
+"lego_index": 2,
+"known_text": "they don't think that they're bored",
+"target_text": "그들은 자기들이 지루해한다고 생각하지 않아요",
+"position": 926,
+"word_count": 24,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0427L02U25",
+"seed_number": 427,
+"lego_index": 2,
+"known_text": "they didn't say that they're bored",
+"target_text": "그들은 자기들이 지루해한다고 하지 않았어요",
+"position": 927,
+"word_count": 23,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0432L02B02",
+"expect": {
+"known_text": "want you to ask",
+"target_text": "달라는 뜻일"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0432L02B03",
+"expect": {
+"known_text": "please do today",
+"target_text": "오늘 달라는 뜻일"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0432L02U01",
+"expect": {
+"known_text": "that could mean they want you to",
+"target_text": "달라는 뜻일 수 있어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0432L02U02",
+"expect": {
+"known_text": "she heard about wanting you to",
+"target_text": "달라는 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0432L02U03",
+"expect": {
+"known_text": "he knows they want you to",
+"target_text": "달라는 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0432L02U04",
+"expect": {
+"known_text": "I heard they want you to do it today",
+"target_text": "오늘 달라는 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0432L02U05",
+"expect": {
+"known_text": "she told me they want you to",
+"target_text": "달라는 했다고 했어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0432L02B21",
+"seed_number": 432,
+"lego_index": 2,
+"known_text": "want you to ask",
+"target_text": "물어봐 달라는",
+"position": 921,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0432L02B22",
+"seed_number": 432,
+"lego_index": 2,
+"known_text": "mean they want you to ask",
+"target_text": "물어봐 달라는 뜻일",
+"position": 922,
+"word_count": 10,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0432L02B23",
+"seed_number": 432,
+"lego_index": 2,
+"known_text": "want you to tell them",
+"target_text": "말해 달라는",
+"position": 923,
+"word_count": 6,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0432L02U21",
+"seed_number": 432,
+"lego_index": 2,
+"known_text": "they could mean that they want you to ask",
+"target_text": "그들은 물어봐 달라는 뜻일 수 있어요",
+"position": 924,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0432L02U22",
+"seed_number": 432,
+"lego_index": 2,
+"known_text": "it could mean that they want you to ask",
+"target_text": "물어봐 달라는 뜻일 수 있어요",
+"position": 925,
+"word_count": 16,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0432L02U23",
+"seed_number": 432,
+"lego_index": 2,
+"known_text": "they could mean that they want you to tell them",
+"target_text": "그들은 말해 달라는 뜻일 수 있어요",
+"position": 926,
+"word_count": 19,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0432L02U24",
+"seed_number": 432,
+"lego_index": 2,
+"known_text": "she could mean that she wants you to ask",
+"target_text": "그녀는 물어봐 달라는 뜻일 수 있어요",
+"position": 927,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0432L02U25",
+"seed_number": 432,
+"lego_index": 2,
+"known_text": "he could mean that he wants you to tell him",
+"target_text": "그는 말해 달라는 뜻일 수 있어요",
+"position": 928,
+"word_count": 18,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0450L01B01",
+"expect": {
+"known_text": "themselves",
+"target_text": "직접"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0450L01B02",
+"expect": {
+"known_text": "do it themselves",
+"target_text": "직접 해요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0450L01B03",
+"expect": {
+"known_text": "themselves today",
+"target_text": "오늘 직접"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0450L01U01",
+"expect": {
+"known_text": "I heard about doing it themselves",
+"target_text": "직접 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0450L01U02",
+"expect": {
+"known_text": "she knows they have to do it themselves",
+"target_text": "직접 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0450L01U03",
+"expect": {
+"known_text": "he told me they did it themselves",
+"target_text": "직접 했다고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0450L01U04",
+"expect": {
+"known_text": "she heard about doing it themselves today",
+"target_text": "오늘 직접 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0450L01U05",
+"expect": {
+"known_text": "I saw them doing it themselves just now",
+"target_text": "방금 직접 봤어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0450L01B21",
+"seed_number": 450,
+"lego_index": 1,
+"known_text": "have to catch the train themselves",
+"target_text": "기차를 직접 타야 해요",
+"position": 921,
+"word_count": 12,
+"lego_count": 4,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0450L01B22",
+"seed_number": 450,
+"lego_index": 1,
+"known_text": "they have to catch the train themselves",
+"target_text": "그들은 기차를 직접 타야 해요",
+"position": 922,
+"word_count": 16,
+"lego_count": 5,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0450L01U21",
+"seed_number": 450,
+"lego_index": 1,
+"known_text": "no, they have to catch the train themselves",
+"target_text": "아니요 그들은 기차를 직접 타야 해요",
+"position": 923,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0450L01U22",
+"seed_number": 450,
+"lego_index": 1,
+"known_text": "no, she has to catch the train herself",
+"target_text": "아니요 그녀는 기차를 직접 타야 해요",
+"position": 924,
+"word_count": 20,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0450L01U23",
+"seed_number": 450,
+"lego_index": 1,
+"known_text": "they have to catch the train themselves tomorrow",
+"target_text": "그들은 내일 기차를 직접 타야 해요",
+"position": 925,
+"word_count": 19,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0450L01U24",
+"seed_number": 450,
+"lego_index": 1,
+"known_text": "they have to catch the train themselves today",
+"target_text": "그들은 오늘 기차를 직접 타야 해요",
+"position": 926,
+"word_count": 19,
+"lego_count": 6,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0450L01U25",
+"seed_number": 450,
+"lego_index": 1,
+"known_text": "he has to catch the train himself",
+"target_text": "그는 기차를 직접 타야 해요",
+"position": 927,
+"word_count": 15,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0457L04B02",
+"expect": {
+"known_text": "number of areas",
+"target_text": "분야의 수예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0457L04B03",
+"expect": {
+"known_text": "various number",
+"target_text": "다양한 분야의 수예요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0457L04U01",
+"expect": {
+"known_text": "I heard it's the number",
+"target_text": "수라고 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0457L04U02",
+"expect": {
+"known_text": "she knows the number",
+"target_text": "그 수를 알아요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0457L04U03",
+"expect": {
+"known_text": "he told me the number of areas",
+"target_text": "분야의 수라고 했어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0457L04U04",
+"expect": {
+"known_text": "she heard the number of various areas",
+"target_text": "다양한 분야의 수라고 들었어요"
+}
+},
+{
+"op": "phrase.delete",
+"phrase_id": "kor_for_eng:S0457L04U05",
+"expect": {
+"known_text": "I saw the count today",
+"target_text": "오늘 분야의 수를 봤어요"
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0457L04B21",
+"seed_number": 457,
+"lego_index": 4,
+"known_text": "is the number of areas",
+"target_text": "분야의 수예요",
+"position": 921,
+"word_count": 7,
+"lego_count": 2,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0457L04B22",
+"seed_number": 457,
+"lego_index": 4,
+"known_text": "is the number of different areas",
+"target_text": "다양한 분야의 수예요",
+"position": 922,
+"word_count": 11,
+"lego_count": 3,
+"phrase_role": "build",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0457L04U21",
+"seed_number": 457,
+"lego_index": 4,
+"known_text": "part of the problem is the number of different areas",
+"target_text": "문제의 일부는 다양한 분야의 수예요",
+"position": 923,
+"word_count": 19,
+"lego_count": 5,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0457L04U22",
+"seed_number": 457,
+"lego_index": 4,
+"known_text": "part of the problem is the number of areas",
+"target_text": "문제의 일부는 분야의 수예요",
+"position": 924,
+"word_count": 15,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0457L04U23",
+"seed_number": 457,
+"lego_index": 4,
+"known_text": "part of the problem is the number of people",
+"target_text": "문제의 일부는 사람 수예요",
+"position": 925,
+"word_count": 14,
+"lego_count": 4,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0457L04U24",
+"seed_number": 457,
+"lego_index": 4,
+"known_text": "is it the number of different areas?",
+"target_text": "다양한 분야의 수예요?",
+"position": 926,
+"word_count": 12,
+"lego_count": 3,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+},
+{
+"op": "phrase.insert",
+"row": {
+"id": "kor_for_eng:S0457L04U25",
+"seed_number": 457,
+"lego_index": 4,
+"known_text": "is it the number of areas?",
+"target_text": "분야의 수예요?",
+"position": 927,
+"word_count": 8,
+"lego_count": 2,
+"phrase_role": "use",
+"metadata": {
+"job": "cs #763·AS",
+"why": "K7a template basket rebuild, plan d/eb0b9048 family 7"
+}
+}
+}
+]
+}
