@@ -226,14 +226,44 @@ export function createTakeStore(backend, { now = () => Date.now() } = {}) {
      * the server's own words attached — nothing is ever deleted without either
      * a confirmed store or an explicit, human-readable refusal.
      */
-    async markRefused(id, message) {
+    async markRefused(id, message, status = null) {
       const rec = await readOne(id)
       if (!rec) return null
       rec.status = REFUSED
       rec.lastError = message || 'The server would not take that recording.'
       rec.refusedAt = now()
+      rec.refusedStatus = Number.isInteger(status) ? status : null
       await backend.put(rec)
       return rec
+    },
+
+    /**
+     * A REFUSAL OF THE READER IS NOT A VERDICT ON THE BYTES (Dan, cym_sv2_for_eng, 2026-12-09, cs #832).
+     * A voice config wiped mid-session made the server answer 403 "nobody cast" to 1,718 of Dan's takes
+     * in a row; the booth marked every one refused and never sent them again, so restoring the cast
+     * still left a night's paid reading stuck on his device. A take refused for WHO sent it (401/403)
+     * goes back to pending ONCE per booth open: refused before `since`, so a take refused again this
+     * session waits for the next open, never loops. A take refused before its status was recorded
+     * (refusedStatus missing) gets the same single re-try; the server re-judges it and a verdict on the
+     * bytes then sticks for good. `skip(rec)` passes over lines that already hold a confirmed take.
+     */
+    async retryReaderRefusals(voiceId, { since, skip } = {}) {
+      let n = 0
+      for (const meta of await this.refused(voiceId)) {
+        const st = meta.refusedStatus
+        if (st != null && st !== 401 && st !== 403) continue
+        if (since != null && (meta.refusedAt || 0) >= since) continue
+        if (skip && skip(meta)) continue
+        const rec = await readOne(meta.id)
+        if (!rec || rec.status !== REFUSED) continue
+        rec.status = PENDING
+        rec.attempts = 0
+        rec.nextAttemptAt = 0
+        rec.retriedRefusalAt = now()
+        await backend.put(rec)
+        n += 1
+      }
+      return n
     },
 
     /** CONFIRMED STORED. The only path on which audio is deleted. */
