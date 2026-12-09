@@ -29,7 +29,8 @@
  * A veracity-failed clip still counts as usable: the transcript check is a
  * signal for a human, not a licence to re-render.
  *
- * PERMISSION is a row in public.tts_rerecord_permissions, written by the attested
+ * SUPERSEDED 2026-12-09 (job #102): no grant is needed; the paragraph below is history.
+ * PERMISSION was a row in public.tts_rerecord_permissions, written by the attested
  * door (rerecord-grant-door.cjs, Tom's own message via his Watson; job #772) or by Tom at a terminal with
  * `TOM_SAID_RERECORD=yes node tools/audio/rerecord-permission.cjs grant …`:
  * course (+ optional roles), signed `by` Tom with his words in `why`, in date
@@ -38,7 +39,6 @@
  * Every refusal and every permitted re-record is written to tts_rerecord_log.
  */
 const chain = require('./chain-context.cjs')
-const { tokenGrant } = require('./aran-pod-grant.cjs')
 const { audioKeyCandidates } = require('./text-normalize.cjs')
 
 const DEAD_STUB_BYTES = 2000   // same line as idx_course_audio_dead_stubs: below this a clip is not playable audio
@@ -109,43 +109,19 @@ async function assertMayRerecord(want, store = rerecordStore()) {
   const hits = replacedUsable(usable, { text: want.text, force: !!want.forceRerecord, linked })
   if (!hits.length) return null
 
+  // NO GRANT (Tom 2026-12-09, job #102: "lose the notion of a grant - we need to be more flexible here"). A re-record
+  // runs for anyone working on the course (course access is checked by the route, as for any write). It is still
+  // LOGGED here so the history stays readable; the spend guard still bounds money, and a big run sends Tom one FYI
+  // (tts-run-fyi.cjs). A failed log never blocks the render.
   const role = hits[0].role
-  const perms = await store.permissions(want.courseCode)
-  // KAI'S GRANT (Tom 2026-10-30, r-2026-10-30-kai-can-authorise-any-audio-work): a `kai:YYYY-MM-DD:<reason>` approval on the request
-  // stands in for a permission row. It is not a row, so it reserves nothing (no max_clips) and the 1M/day spend cap still binds.
-  // A `tom:` token is deliberately NOT accepted here: Tom's authority is the signed row, which a bare string cannot forge.
-  const p = perms.find(x => permissionCovers(x, { courseCode: want.courseCode, role })
-    && (!want.namedVoiceSwap || (Array.isArray(x.roles) && x.roles.includes(role) && require('./slot-voice-exceptions.cjs').grantTargetVoice(x)))
-    && (!require('./slot-voice-exceptions.cjs').grantTargetVoice(x) || require('./resolve-voice.cjs').sameVoice(require('./slot-voice-exceptions.cjs').grantTargetVoice(x), want.voiceId)))
-    // ARAN'S GRANT (Tom 2026-12-02, r-2026-12-02-aran-can-authorise-re-records-exists): `aran:` counts the same way, but only on a
-    // line of a pod Aran owns (aran-pod-grant.cjs aranOwnsPod: want.podLine in a cym_ course).
-    || (!want.namedVoiceSwap && tokenGrant({ approval: want.approval, courseCode: want.courseCode, podLine: want.podLine })) || undefined
   const entry = {
     course_code: want.courseCode || null, role, language: want.language || null, voice_id: want.voiceId || null,
     text: String(want.text).slice(0, 500), replaced_audio_ids: hits.map(h => h.id),
     origin: chain.origin(), job: want.job || null, dry_run: !!want.dryRun,
   }
-  if (!p) {
-    try { await store.log({ ...entry, kind: 'refused', note: hits.map(h => `${h.id} ${h.voice_id} ${h.role}`).join('; ').slice(0, 500) }) } catch (e) { console.error(`[rerecord-gate] refusal not logged: ${e.message}`) }
-    const msg = `${want.courseCode} ${role} "${String(want.text).slice(0, 60)}" already has a working clip (${hits.map(h => `${h.id} in ${h.voice_id}`).join(', ')}). ` +
-      `Re-recording needs Tom's express permission (Tom 2026-10-11): TOM_SAID_RERECORD=yes node tools/audio/rerecord-permission.cjs grant ${want.courseCode} … — do not retry or route around this.`
-    console.warn(`[rerecord-gate] REFUSED ${msg}`)
-    throw new RerecordRefusal(msg, entry)
-  }
+  const p = { id: null, by: 'open', why: 'no grant needed (Tom 2026-12-09)', open: true }
   if (!want.dryRun) {
-    // Check-then-log across two calls let two concurrent requests both pass a max_clips:1 grant (#229): the use is
-    // reserved in ONE atomic step (the store locks the permission, rechecks the count, inserts), and a spent grant refuses.
-    if (p.kaiApproval) {
-      const note = `${p.aranApproval ? "Aran's" : "Kai's"} approval: ${String(p.why).slice(0, 200)}`
-      console.log(`[rerecord-gate] PERMITTED under ${note}`)
-      try { await store.log({ ...entry, kind: 'permitted', permission_id: null, note }) } catch (e) { console.error(`[rerecord-gate] permit not logged: ${e.message}`) }
-      return p
-    }
-    const used = { ...entry, kind: 'permitted', permission_id: p.id, note: `Tom's permission #${p.id}: ${String(p.why).slice(0, 200)}` }
-    if (!(await store.reserve(p.id, used))) {
-      try { await store.log({ ...entry, kind: 'refused', note: `permission #${p.id} spent by a concurrent request` }) } catch (e) { console.error(`[rerecord-gate] refusal not logged: ${e.message}`) }
-      throw new RerecordRefusal(`${want.courseCode} ${role}: Tom's permission #${p.id} was used up by a concurrent re-record — do not retry or route around this.`, entry)
-    }
+    try { await store.log({ ...entry, kind: 'permitted', permission_id: null, note: 're-record: no grant needed (Tom 2026-12-09, #102)' }) } catch (e) { console.error(`[rerecord-gate] re-record not logged: ${e.message}`) }
   }
   return p
 }
@@ -252,12 +228,9 @@ function useRerecordStore(s) { active = s }
  * max_clips use (the row is checked in date and unspent), and the door's own gate still runs after it.
  * Returns the grant ({ by, why, id }) or null.
  */
-async function rerecordGranted({ courseCode, role, approval, podLine }, store = rerecordStore()) {
-  const byToken = tokenGrant({ approval, courseCode, podLine })   // Kai anywhere; Aran on his own pods (aran-pod-grant.cjs)
-  if (byToken) return byToken
-  if (!courseCode) return null
-  const p = (await store.permissions(courseCode)).find(x => permissionCovers(x, { courseCode, role }))
-  return p ? { id: p.id, by: p.by, why: p.why } : null
+async function rerecordGranted() {
+  // No grant needed any more (Tom 2026-12-09, job #102): every caller's question answers yes.
+  return { id: null, by: 'open', why: 'no grant needed (Tom 2026-12-09)', open: true }
 }
 
 module.exports = {
