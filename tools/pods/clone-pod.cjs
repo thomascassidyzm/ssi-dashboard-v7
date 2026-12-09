@@ -100,10 +100,15 @@ const { SERVING_POD_SLUGS, servingRefusal } = require('./serving-slug.cjs')
  */
 function serviceRefusal ({
   dstPodId, toSlug, podType, destExists, destVisibility, destRows = 0,
-  learnersOnCourse, learnersOnDestPod, serveNow = false,
+  learnersOnCourse, learnersOnDestPod, serveNow = false, courseHidden = false,
 }) {
   // Not waivable by --serve-now: this one is about destroying work, not about learners.
   if (destRows > 0) return `${dstPodId} already holds ${destRows} sentence row(s); refusing to clone over it`
+  // A course no learner can reach serves nobody: the serving-slug guard protects learners,
+  // and a hidden course with a MEASURED zero has none. This is how a parallel course (Welsh
+  // v2, cs #501·AS) gets its pod-1 before cutover through Popty's route, without the human-
+  // only --serve-now. An unreadable count (null) is never zero, so it still refuses.
+  if (courseHidden && learnersOnCourse === 0 && !destExists) return null
   return servingRefusal({
     podId: dstPodId, slug: toSlug, podType, podExists: destExists, podVisibility: destVisibility,
     rows: destRows, learnersOnCourse, learnersOnPod: learnersOnDestPod, serveNow,
@@ -232,6 +237,17 @@ async function main () {
       console.error(`WARNING: learner_pod_state count failed (${e.message}) — the destination gate will treat the count as unavailable`)
     }
 
+    // Can any learner reach the destination course at all? Draft and not_available in
+    // both apps means no — the player lists no such course. A failed read is "reachable".
+    let courseHidden = false
+    try {
+      const c = (await db.query(
+        `select status, new_app_status, legacy_app_status from courses where course_code=$1`, [TO_COURSE])).rows[0]
+      courseHidden = !!c && c.status === 'draft' && c.new_app_status === 'not_available' && c.legacy_app_status === 'not_available'
+    } catch (e) {
+      console.error(`WARNING: course status read failed (${e.message}) — treating ${TO_COURSE} as learner-reachable`)
+    }
+
     // The destination gate. Refuses in DRY RUN as well as under --apply, so the dry
     // run tells the truth about what the real thing would do.
     const refusal = serviceRefusal({
@@ -240,7 +256,7 @@ async function main () {
       // insert below copies.
       dstPodId, toSlug: TO, podType: dstExisting ? dstExisting.pod_type : src.pod_type,
       destExists: !!dstExisting, destVisibility: dstExisting && dstExisting.visibility,
-      destRows: dstRows, learnersOnCourse, learnersOnDestPod, serveNow: SERVE_NOW,
+      destRows: dstRows, learnersOnCourse, learnersOnDestPod, serveNow: SERVE_NOW, courseHidden,
     })
     if (refusal) throw new Error(refusal)
 
