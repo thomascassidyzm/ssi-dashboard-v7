@@ -34,7 +34,7 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, handleRecor
   const read = () => config.readJson(file(), null)
   const save = state => { state.updatedAt = now().toISOString(); config.writeJson(file(), state) }
   const summary = state => ({ ...counts(state), createdAt: state?.createdAt || null, updatedAt: state?.updatedAt || null,
-    paused: state?.paused || null, busy, voices: BATCH_VOICES,
+    paused: state?.paused || null, lastTopUp: state?.lastTopUp || null, busy, voices: BATCH_VOICES,
     heldReasons: (state?.items || []).filter(t => t.status === 'held').reduce((a, t) => ({ ...a, [t.reason]: (a[t.reason] || 0) + 1 }), {}) })
   // Only admins or signed, scoped local agents. Booth links cannot change processing or run a batch.
   router.use(async (req, res, next) => {
@@ -64,10 +64,12 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, handleRecor
     if (busy) return res.status(409).json({ error: 'batch busy' })
     busy = true
     try {
-      let state = read()
-      if (!state) {
-        state = { createdAt: now().toISOString(), items: [] }
-        // A fixed cohort, paged by stable row id; upload revisions never move this cursor.
+      // Every plan tops up (cs #952): a take added since last night joins once, keyed by row id.
+      // Existing items keep their status; an in-place revision keeps its id, so it never re-enters.
+      const state = read() || { createdAt: now().toISOString(), items: [] }
+      const known = new Set(state.items.map(t => t.audioId))
+      let added = 0
+      {
         for (const voiceId of BATCH_VOICES) {
           const voice = await resolveVoice(getDb(), voiceId)
           if (!voice) throw new Error(`unknown voice ${voiceId}`)
@@ -79,13 +81,17 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, handleRecor
             if (after) q = q.gt('id', after)
             const { data, error } = await q
             if (error) throw new Error(error.message)
-            for (const r of data || []) state.items.push({ audioId: r.id, courseCode: r.course_code,
-              voiceId, storedVoiceId: r.voice_id, expectedKey: r.s3_key, status: 'pending' })
+            for (const r of data || []) {
+              if (known.has(r.id)) continue
+              known.add(r.id); added++
+              state.items.push({ audioId: r.id, courseCode: r.course_code, voiceId, storedVoiceId: r.voice_id,
+                expectedKey: r.s3_key, status: 'pending', addedAt: now().toISOString() })
+            }
             if (!data || data.length < 200) break
             after = data[data.length - 1].id
           }
         }
-        save(state)
+        if (added || !state.updatedAt) { state.lastTopUp = { at: now().toISOString(), added }; save(state) }
       }
       res.json(summary(state))
     } catch (e) { res.status(503).json({ error: e.message }) }
