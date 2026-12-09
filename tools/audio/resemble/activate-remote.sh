@@ -21,7 +21,7 @@ if ! sudo -n test -f "$keys/id_ed25519"; then
 fi
 public=$(sudo -n cat "$keys/id_ed25519.pub")
 forced='command="/Users/tomcassidy/.local/share/popty/resemble-enhance/0.0.1-cpu-v1/venv/bin/python /Users/tomcassidy/.local/share/popty/resemble-enhance/0.0.1-cpu-v1/remote.py --worker",restrict'
-printf '%s %s\n' "$forced" "$public" | ssh "$host" 'umask 077; mkdir -p ~/.ssh; cat >> ~/.ssh/authorized_keys'
+printf '%s %s\n' "$forced" "$public" | ssh "$host" 'umask 077; mkdir -p ~/.ssh; line=$(cat); touch ~/.ssh/authorized_keys; grep -Fxq "$line" ~/.ssh/authorized_keys || printf "%s\n" "$line" >> ~/.ssh/authorized_keys'
 # Reuse the operator's already trusted host keys, rather than trusting a scan.
 ssh-keygen -F "$address" -f "$HOME/.ssh/known_hosts" >/dev/null
 sudo -n install -o popty -g popty -m 600 "$HOME/.ssh/known_hosts" "$keys/known_hosts"

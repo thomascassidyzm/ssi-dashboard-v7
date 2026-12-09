@@ -46,5 +46,5 @@ chmod 755 "$root/bin/resemble-enhance"
 "$root/bin/resemble-enhance" --help >/dev/null
 cp -- "$src/requirements.lock" "$root/requirements.lock"
 "$uv" pip freeze --python "$root/venv/bin/python" > "$root/installed.txt"
-shasum -a 256 "$src/requirements.lock" "$src/run.py" "$src/install.sh" > "$root/receipt.sha256"
+shasum -a 256 "$src/requirements.lock" "$src/run.py" "$src/remote.py" "$src/install.sh" > "$root/receipt.sha256"
 printf 'Managed Resemble runtime: %s\n' "$root"
