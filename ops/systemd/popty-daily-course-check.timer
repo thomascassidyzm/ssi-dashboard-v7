@@ -1,0 +1,11 @@
+[Unit]
+Description=Popty daily course check at 07:30 London
+
+[Timer]
+OnCalendar=*-*-* 07:30:00 Europe/London
+Persistent=true
+AccuracySec=1min
+Unit=popty-daily-course-check.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,19 @@
+# cs #828·AS guard 3: read-only daily course check (voice per slot, booth lines) on the nightly copy.
+# Silent when clean; one plain line to Aran's Watson room on any failure.
+# Install: cp ops/systemd/popty-daily-course-check.{service,timer} ~/.config/systemd/user/
+#          systemctl --user daemon-reload && systemctl --user enable --now popty-daily-course-check.timer
+# Room-post token (optional, never on argv): COURSE_CHECK_CONV_TOKEN=... in ~/.config/popty-course-check/env
+[Unit]
+Description=Popty daily course check (read-only, nightly copy) — posts to Aran's room only on failure
+ConditionPathExists=%h/SSi/ssi-dashboard-v7-clean-prod/tools/qa/daily-course-check.cjs
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/SSi/ssi-dashboard-v7-clean-prod
+EnvironmentFile=%h/ssi-restore/qa-copy.env
+EnvironmentFile=-%h/.config/popty-course-check/env
+ExecStart=/usr/bin/node tools/qa/daily-course-check.cjs
+TimeoutStartSec=10min
+Nice=15
+IOSchedulingClass=idle
+MemoryMax=512M
