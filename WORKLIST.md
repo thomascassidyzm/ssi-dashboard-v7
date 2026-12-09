@@ -104,3 +104,5 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 - [x] 07-03 — **Pod Lab converged on the unified ladder** — one t·k·t·t climb from finest units to a pure-2× turn (the stage number IS the fusion level until the chunk is the whole turn, then it becomes the speed ramp); supersedes the per-sentence Stage-1-8 cascade. Merged to main (`feat/pod-lab`). Follow-on: "Pod-ladder productization" (To build).
 - [x] 07-02 — **Cue-library v1.0 for `spa_for_eng` closed-loop verified** — 8 trigger families restoring ZUT 1:1, clearance 17/6/0, zero new collisions. Merged to main. Follow-on: "Cue-library rollout" (To build).
 - [x] @claude-local 06-13 **zho seed-aligned reorder authored** (sayable by ~R3, seed-completion drumbeat, value-weighted yield, rehoming keeps text+audio with zero TTS) — 226 phrases authored/gated/voiced R1–700, parked draft as a parallel lane. → `docs/course-optimization/WORKLIST.md`
+
+- [~] @codex-646 12-09 **Named-voice grants for bookends** — scoped render and link-clip permission, job #646.
