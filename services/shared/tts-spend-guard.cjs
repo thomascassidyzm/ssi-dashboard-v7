@@ -212,7 +212,22 @@ class TtsSpendGuardError extends Error {
     this.name = 'TtsSpendGuardError'
     this.code = code
     this.detail = detail
+    reportBlocked(code, message, detail)
   }
+}
+
+// cs #542·AS: every refusal also lands in the command surface's one blocked-and-why log (GET :4317/api/blocked).
+// Fire-and-forget, never throws, never delays the refusal it reports on.
+function reportBlocked(code, message, detail) {
+  try {
+    const job = (String((detail && detail.job) || process.env.PGAPPNAME || '').match(/#?\d{1,5}\b/) || [])[0]
+      || ((process.env.CS_SCRATCH || '').split('/').pop() || '').replace(/^cs-/, '') || null
+    const body = JSON.stringify({ origin: 'popty', rule: 'tts-spend-guard', kind: String(code).toLowerCase(), job,
+      what: `${job ? `[job ${job}] ` : ''}TTS render refused (${code}): ${String(message)}`.slice(0, 480) })
+    const { spawn } = require('child_process')
+    spawn('/usr/bin/curl', ['-s', '-m', '3', '-o', '/dev/null', '-X', 'POST', 'http://localhost:4317/api/blocked',
+      '-H', 'Content-Type: application/json', '-d', body], { detached: true, stdio: 'ignore' }).on('error', () => {}).unref()
+  } catch { /* best effort */ }
 }
 
 // ─── Small pure helpers ─────────────────────────────────────────────────────
