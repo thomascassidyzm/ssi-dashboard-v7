@@ -9,16 +9,20 @@
  * attempt runs under (a /render-batch), else the door's job label (a phase8 pass, a named job). An attempt with
  * neither is a lone clip and is not tallied — a single clip cannot reach £20.
  *
- * PRICE is an estimate in GBP per million characters, from the rates this repo already records (Azure S0 $4/M,
- * audio-generation-planner.cjs; xAI $15/M, phase8 POD_CHARS_TO_COST; ElevenLabs overage $0.15/1k on the growth
- * plan) converted at ~0.79 GBP/USD. Cartesia's per-character rate is NOT recorded anywhere in the repo: CARTESIA is a
- * conservative placeholder ($30/M) — set TTS_FYI_GBP_PER_M_CARTESIA when the real invoice rate is known.
+ * PRICE is an estimate in GBP per million characters, from rates this repo already records, converted at ~0.79 GBP/USD:
+ * Azure S0 $4/M (audio-generation-planner.cjs); xAI $15/M (phase8 POD_CHARS_TO_COST); ElevenLabs overage $0.15/1k
+ * (growth plan). CARTESIA is the estate's own billed figure, not a list price: job #382 (2026-09-26) paid Cartesia
+ * 7.6M characters for "300 USD in one day" (Tom's words, quoted at the door in tts-service.cjs; ops/intentions.json
+ * "burned the Cartesia Scale plan, about 300 USD") = ~$39.5/M. No per-character Cartesia rate is configured anywhere
+ * else (voicelab/lab.cjs leaves it null for that reason). A provider with no recorded rate (google) is charged at the
+ * Cartesia figure, the highest-volume billed rate we hold. Override any rate with TTS_FYI_GBP_PER_M_<PROVIDER>.
  */
 const USD_GBP = 0.79
+const CARTESIA_USD_PER_M = 300 / 7.6   // job #382's bill ÷ its characters
 const GBP_PER_MILLION = {
-  azure: 4 * USD_GBP, xai: 15 * USD_GBP, elevenlabs: 150 * USD_GBP, cartesia: 30 * USD_GBP, google: 16 * USD_GBP,
+  azure: 4 * USD_GBP, xai: 15 * USD_GBP, elevenlabs: 150 * USD_GBP, cartesia: CARTESIA_USD_PER_M * USD_GBP,
 }
-const DEFAULT_GBP_PER_MILLION = 30 * USD_GBP
+const DEFAULT_GBP_PER_MILLION = CARTESIA_USD_PER_M * USD_GBP
 const THRESHOLD_GBP = 20
 const MAX_RUNS = 500           // keep the tally bounded; the oldest runs fall out
 
