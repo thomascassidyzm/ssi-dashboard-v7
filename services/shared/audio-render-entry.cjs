@@ -28,6 +28,7 @@
  * end to end without a provider. Nothing here spends a character on its own.
  */
 const chain = require('./chain-context.cjs')
+const { isWelshV2EnglishPresentationSlot } = require('./human-voice-courses.cjs')
 const spokenWords = require('./clip-spoken-words.cjs')
 const { renderApproverOf, SHAPE: APPROVAL_SHAPE } = require('./aran-pod-grant.cjs')
 const adoptException = require('./adopt-exception.cjs')
@@ -303,7 +304,10 @@ async function renderClipChain(req, deps) {
     // HUMAN-SPLICED INTROS (Aran 2026-10-27, job #210): a course whose intros are made from a human reader's own takes
     // (voicing-policy humanSplicedIntros) is answered here, before any voice is resolved, and never falls through to a
     // render: a missing piece throws INTRO_WAITING. null = not such a course, so the normal path carries on.
-    if (req.role === 'presentation' && deps.humanIntro) {
+    // Tom cs190: ordinary v2 presentations now follow Charlotte's library/splice
+    // path. Explicit woven requests retain their separate recording workflow.
+    const charlottePresentation = !req.wovenIntro && isWelshV2EnglishPresentationSlot({ ...req, language: req.language || 'eng' })
+    if (req.role === 'presentation' && deps.humanIntro && !charlottePresentation) {
       try {
         const built = await deps.humanIntro(req)
         if (built) return { purpose: req.purpose, requestedBy: req.requestedBy, ...built }

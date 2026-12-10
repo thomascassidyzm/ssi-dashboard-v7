@@ -65,14 +65,14 @@ describe('allowed: the English known slot of the live cym_n_for_eng / cym_s_for_
 })
 
 describe('refused: everything else stays human-only', () => {
-  it('the Welsh side of the stand-in courses (target1/target2) and their intros', () => {
+  it('the Welsh side stays blocked; English presentations open for Charlotte (Tom cs190)', () => {
     for (const c of [NV2, SV2]) {
       expect(isHumanVoiceCourse(c.course_code)).toBe(true)
       for (const role of ['target1', 'target2']) {
         expect(isHumanVoiceSlotBlocked({ courseCode: c.course_code, role, language: 'cym' })).toBe(true)
         expect(() => selectProvider({ courseCode: c.course_code, role, language: 'cym', voiceId: BARE_CLONE, explicitProvider: 'cartesia' })).toThrow(/Human-voice/)
       }
-      expect(isHumanVoiceSlotBlocked({ courseCode: c.course_code, role: 'presentation', language: 'eng' })).toBe(true)
+      expect(isHumanVoiceSlotBlocked({ courseCode: c.course_code, role: 'presentation', language: 'eng' })).toBe(false)
       expect(resolveVoice({ course: c, role: 'presentation' }, null).voiceId).not.toBe(ARAN_ENGLISH_CLONE)
     }
   })
