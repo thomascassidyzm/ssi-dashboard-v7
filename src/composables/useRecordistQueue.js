@@ -54,6 +54,23 @@ export { DURABLE_TAKES_FEATURE }
  */
 const UPLOAD_TIMEOUT_MS = 90000
 
+/**
+ * ASK THE BROWSER NOT TO EVICT THE SHELF (cs #601·AT, Kai 10 Dec: "check for any other routes whole
+ * recording sessions could be lost"). Without this, IndexedDB is "best-effort" storage: Chrome may clear
+ * it under low disk, and Safari's 7-day rule can wipe a site's storage after a week without a visit —
+ * a week of unsent takes with it. persist() is silent on Chrome/Edge/Safari (granted or not, no dialog);
+ * Firefox alone shows a permission prompt, so it is skipped there to keep this invisible. Fire and forget:
+ * the answer changes nothing on screen, it only lowers the odds of the browser deleting takes.
+ */
+function requestDurableStorage() {
+  try {
+    if (typeof navigator === 'undefined' || !navigator.storage || typeof navigator.storage.persist !== 'function') return
+    if (/firefox/i.test(navigator.userAgent || '')) return
+    const ask = typeof navigator.storage.persisted === 'function' ? navigator.storage.persisted() : Promise.resolve(false)
+    ask.then(already => (already ? true : navigator.storage.persist())).catch(() => {})
+  } catch { /* storage API absent or throwing: nothing to ask */ }
+}
+
 // One tab drains at a time. Two tabs open on the same booth would otherwise
 // both post the same take off the same shelf. Deliberately the cheapest thing
 // that works: a localStorage claim with a timestamp, stale after LOCK_TTL_MS,
@@ -125,6 +142,7 @@ export function useRecordistQueue(options = {}) {
       storePromise = opening.then(s => {
         store = s
         persistent.value = s.available
+        if (s.available && !options.storeBackend) requestDurableStorage()
         if (!s.available) {
           storageNote.value =
             'This browser will not keep recordings on the device, so a take is only safe once it has uploaded. Keep this page open until everything has saved.'
