@@ -12,5 +12,6 @@ const post = async (p, b) => { try { const r = await fetch(U + p, { method: 'POS
     else rec.answer = JSON.stringify(a.b).slice(0, 300);
     log.write(JSON.stringify(rec) + '\n'); console.log(JSON.stringify(rec));
     if (a.s === 402 || ['DAILY_TOTAL_CAP'].includes(a.b.code)) { console.log('STOP: budget refusal'); process.exit(4) }
+    if (a.s === 503) { console.log('STOP: Popty restarting'); process.exit(5) }
   }
 })();
