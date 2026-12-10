@@ -11,7 +11,10 @@
  *  1. PRESENTATION INTROS in an English-known course are SPLICED: one Charlotte "The <Language> for" clip per BASE language
  *     (a regional variety reuses the base — spa_mx says "The Spanish for", never "The Mexican Spanish for") plus the reused
  *     English remainder. A render of a whole "The X for …" intro is refused (reason 'intro-not-spliced'), as is a fragment
- *     naming the wrong language or in any voice but Charlotte.
+ *     naming the wrong language or in any voice but Charlotte. EXCEPT a course listed in config.wholeIntroVoices: there
+ *     resolveVoice answers that voice (Tom-006) for presentation and the intro is rendered WHOLE in it — Tom 2026-10-24
+ *     (joins rejected → render whole) + Kai GO 2026-12-10 (#689·AT, option B: one voice per course; every English-known
+ *     course joins the list as its whole-intro re-render runs, ara_eg_for_eng first). Charlotte's splice path is unchanged.
  *  2. WHICH VOICE a slot speaks is NOT decided here: it is resolveVoice (services/shared/resolve-voice.cjs, Tom 2026-10-12
  *     16:17Z — one deterministic procedure). A render whose voice differs from resolveVoice's answer for (course, slot role,
  *     language) is refused ('disagrees-with-resolve-voice'), and a target the cast cannot answer is refused ('resolve-uncast',
