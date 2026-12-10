@@ -19,3 +19,5 @@ GAP: no audible listening check available in this session. Waveform boundaries a
 The initial cuts and integration proof needed the same working detail. The bulk fill completion check is separable and is queued as the next job under the one-item rule.
 
 2026-12-10 (#182): both fills had died at the earlier turn's teardown (logs end 00:55; North 37 ok, South 912 ok, zero failures). Relaunched unchanged as systemd units cs-long-keep-182-fill-n (intro only) and cs-long-keep-182-fill-s (known+intro); summaries to ~/ssi-evidence/cs180/fill2-{n,s}.log. Fill-only, so a rerun is idempotent.
+
+2026-12-10 01:31Z (#182): fills restarted 3 more times, each cut short by Popty deploy restarts; last units stopped externally 01:30. Emergency job 190 (hotfix 23ff66afd, its own fills) now owns Welsh v2 intros — no further runs from here. Blocked: S1087L02 (no Welsh take).
