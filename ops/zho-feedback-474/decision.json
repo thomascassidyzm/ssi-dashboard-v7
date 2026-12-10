@@ -1,0 +1,40 @@
+{
+  "job": 474,
+  "checked_at_utc": "2026-12-10T09:12:00Z",
+  "decision": "No clear text mismatch; leave unchanged under canon S15.",
+  "assumption": "The approximate learner transcription refers to S0007L02U07; the exact playback event was not supplied.",
+  "row": "zho_for_eng:S0007L02U07",
+  "seed": "S0007",
+  "before": {
+    "known": "I want to try as hard as I can today",
+    "target": "今天我想尽可能努力"
+  },
+  "after": {
+    "known": "I want to try as hard as I can today",
+    "target": "今天我想尽可能努力"
+  },
+  "reason": "努力 can itself mean make an effort / try hard; 尽可能努力 conveys trying as hard as possible. A separate 试试 is not required. Today precedes the subject, which is grammatical. This is not a literal one-word-for-one-word translation.",
+  "teaching": {
+    "S0001L01": "我想 / I want",
+    "S0002L01": "试试 / to try",
+    "S0003L03": "尽可能 / as much as possible",
+    "S0007L01": "今天 / today",
+    "S0007L02": "努力 / hard"
+  },
+  "canon": "S15: no seed rewrite without an actual defect; L26: LEGO follows its seed. No seed or LEGO changed.",
+  "siblings": "Read all 10 current S0007L02 rows and all 10 S0007L01 rows. No further clear missing-试试 mismatch. S0007L02B03 is try hard / 努力试试; U03 is I want to try as hard as possible / 我想尽可能努力试试. B04 is as hard as possible / 尽可能努力. Variation does not establish a missing word.",
+  "prior_work": [
+    "ops/zho-mismatch-233/kept.json already classifies this exact row as not-a-defect; live recheck confirms its text remains unchanged.",
+    "https://watson-1.tail4968cb.ts.net/d/b577af43 read for previous A–D review; https://watson-1.tail4968cb.ts.net/d/13dc252b read for early-course decisions. Neither substitutes for the saved live reads."
+  ],
+  "dictionary": "https://dict.youdao.com/w/努力/ — make great efforts; try hard; exert oneself",
+  "live_access": "Only existing Popty GET routes on localhost:3470; no direct database code. Bounded seed/basket/script reads; no bulk course scan.",
+  "changed_rows": 0,
+  "render_requests": 0,
+  "characters_spent": 0,
+  "gaps": [
+    "Exact learner playback and audio were not auditioned, so a recording-only fault is not excluded.",
+    "Job #467 full report unavailable through the provided workspace; tools/estate-search absent from the authorised project paths. Its commissioned status is not evidence of completed work."
+  ],
+  "deborah": "In this sentence, 努力 already means “try hard”, so the Chinese says “I want to try as hard as I can today” without needing an extra 试试."
+}
