@@ -108,4 +108,4 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 - [x] @codex-646 12-09 **Named-voice grants for bookends** — scoped render and link-clip permission, job #646.
 
 - [x] @codex-136 12-09 — Holmes Resemble worker + resumable Popty nightly coordinator deployed; live take 30.82s (~117/hour), sustained overnight rate unverified.
-- [!] @codex-302at 12-10 **Welsh v2 approved intro media** — exact #282 carriers, clone English only, Holmes Resemble mastering; Popty live import remains a separate integration gap.
+- [~] @cs-307at 12-10 **Welsh v2 approved intro media** — #282 method wired into the Popty woven route (welsh-approved-intro.cjs), bulk via course-complete-fill --only intro.

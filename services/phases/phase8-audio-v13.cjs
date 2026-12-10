@@ -6234,7 +6234,15 @@ async function humanIntroForRoute(req) {
     },
   }
   // Tom cs190 correction: v2 presentations use Aran's recorded carriers and his PRO clone, never Charlotte.
-  if (require('../shared/welsh-woven-intro.cjs').COURSES.includes(req.courseCode)) return require('../shared/welsh-woven-intro.cjs').buildWovenIntro(req, hooks)
+  // Tom-approved #282 method (cs #307·AT): pinned real Aran carriers + PRO clone English only, Resemble Enhance (background
+  // threads → Holmes through remote.json), house loudness. No Welsh appended.
+  if (require('../shared/welsh-approved-intro.cjs').COURSES.includes(req.courseCode)) {
+    const { enhanceWav } = require('../shared/post-trim-enhance.cjs')
+    return require('../shared/welsh-approved-intro.cjs').buildApprovedIntro(req, { ...hooks,
+      enhance: (input, output) => enhanceWav(input, output, { background: true }),
+      master: (input, output, lufs) => audioProcessor.masterToHouseLoudness(input, output, lufs),
+      durationMs: async (file) => Math.round((await audioProcessor.getAudioMetadata(file)).duration * 1000) })
+  }
   return humanIntro.buildHumanIntro({ courseCode: req.courseCode, legoId: req.legoId, text: req.text, dryRun: req.dryRun }, hooks)
 }
 

@@ -7,8 +7,8 @@
 //   1. GET  /api/production/:course/completeness?source=<v1>      — the gap list
 //   2. known gaps: POST /api/audio/render role=known (library first, spend guard; resolveVoice answers Aran's clone),
 //      then POST /api/production/:course/link-clip (fill-only, text-checked)
-//   3. intro gaps (Welsh v2): POST /api/audio/render role=presentation wovenIntro — stitched "The Cymraeg for" + English
-//      + "is" + Welsh from existing takes (services/shared/welsh-woven-intro.cjs), linked fill-only by the route
+//   3. intro gaps (Welsh v2): POST /api/audio/render role=presentation wovenIntro — Tom-approved #282 method: real Aran carriers + clone English
+//      + real "is", Resemble on Holmes, no Welsh (services/shared/welsh-approved-intro.cjs), linked fill-only by the route
 //   4. GET completeness again — before/after
 // A guard refusal (402 etc.) stops the run: the refusal is the answer. INTRO_WAITING is a per-LEGO answer (a piece is
 // not recorded) — listed, never retried. Target gaps are listed for the booth/clone decision, never rendered here.
@@ -16,7 +16,7 @@
 //   node tools/course-copy/course-complete-fill.cjs --course cym_nv2_for_eng --source cym_n_for_eng [--apply] [--max-chars 60000] [--only known|intro]
 const { humanIntroText } = require('../../services/shared/human-intro-splice.cjs')
 const { seedPositionOfSlot } = require('../../services/shared/aran-clone-standin.cjs')
-const { COURSES: WOVEN } = require('../../services/shared/welsh-woven-intro.cjs')
+const { COURSES: WOVEN, introText } = require('../../services/shared/welsh-approved-intro.cjs')
 
 const BASE = process.env.POPTY_URL || 'http://localhost:3470'
 const AGENT = 'cs-115-course-complete-fill'
@@ -74,9 +74,14 @@ async function fill({ course, source, apply, maxChars, only, log, concurrency = 
   if (only !== 'known' && !out.stopped && WOVEN.includes(course)) {
     await parallelEach(gaps.filter((x) => x.missing.includes('intro')), concurrency, async (g) => {
       if (out.intro.refused) return
-      const r = await api('/api/audio/render', { courseCode: course, role: 'presentation', legoId: g.legoId, wovenIntro: true,
-        text: humanIntroText({ fragment: 'The Cymraeg for', joiner: 'is', withTarget: true }, { known_text: g.knownText, target_text: g.targetText }),
-        purpose: PURPOSE, dryRun: !apply })
+      let r
+      // ENHANCER_BUSY: Holmes is mid-inference (one at a time); nothing was stored, so wait and send again.
+      for (let tries = 0; tries < 120; tries++) {
+        r = await api('/api/audio/render', { courseCode: course, role: 'presentation', legoId: g.legoId, wovenIntro: true,
+          text: introText(g.knownText), purpose: PURPOSE, dryRun: !apply })
+        if (r.body.code !== 'ENHANCER_BUSY') break
+        await pause(20000)
+      }
       log({ step: 'intro', legoId: g.legoId, status: r.status, body: r.body })
       if (r.status >= 200 && r.status < 300) { out.intro.stitched++; return }
       if (r.body.code === 'INTRO_WAITING') { out.intro.waiting.push(`${g.legoId}: ${(r.body.waitingOn || []).map((w) => w.kind).join('+') || r.body.error}`); return }
