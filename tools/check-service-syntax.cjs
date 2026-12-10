@@ -170,7 +170,7 @@ const rel = (f) => path.relative(REPO_ROOT, f) || f
 // lines, before any client exists. This runs as every unit's ExecStartPre, so an ungoverned service does
 // not start — it is refused, loudly, here.
 const REACHES_DB = /supabase|require\(['"]pg['"]\)|DATABASE_URL/
-const INSTALLS_GATE = /require\(['"][./]*(?:shared\/)?db-load-gate\.cjs['"]\)\.install\(/
+const INSTALLS_GATE = /require\(['"][./]*(?:services\/)?(?:shared\/)?db-load-gate\.cjs['"]\)\.install\(/
 const unitFiles = new Set(unitEntrypoints())
 const ungoverned = targets.filter((f) => unitFiles.has(f) && fs.existsSync(f)).filter((f) => {
   const src = fs.readFileSync(f, 'utf-8')
