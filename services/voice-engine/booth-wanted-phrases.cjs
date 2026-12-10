@@ -386,7 +386,29 @@ const PINNED_INTRO_LINES = Object.freeze([
   // 'that we need'. Both intros emptied by the text change.
   Object.freeze({ lineId: 'introsentence:46ed4a24-0b3d-46bf-8e81-1951890a1b68', voiceId: 'human_aran_eng', text: 'The Welsh for <src>yes, I had</src> is <tgt>do, ges i</tgt>.' }),
   Object.freeze({ lineId: 'introsentence:e64b7244-9c3d-4b79-a275-4eacdb15e6ab', voiceId: 'human_aran_eng', text: 'The Welsh for <src>that we need</src> is <tgt>bo’ ni angen</tgt>.' }),
+  // cs #572·AT (Aran 2026-12-10 via his Watson, ww-d199a4da msg 108; Kai YES 11:34Z): nv2 S0137L01 'chest ti ddim' is
+  // written 'you didn't get' but its intro is the OLD cym_n take c6cb22fd saying 'didn't have' — right for cym_n_for_eng,
+  // whose LEGO says 'you didn't have', so that clip is never touched. `replaces` lets this one pin take over ONLY this
+  // LEGO row's slot while it still holds that clip (expectCurrent); the old course keeps its clip.
+  Object.freeze({ lineId: 'introsentence:a7261ca9-3174-46bb-9fe6-49c748221515', voiceId: 'human_aran_eng', text: 'The Welsh for <src>you didn’t get</src> is <tgt>chest ti ddim</tgt>.',
+    replaces: 'c6cb22fd-7768-41fa-952c-880d05bdf04f', pinReason: "North v2: say 'didn't get', not 'didn't have' (your call)", pinnedAt: '2026-12-10' }),
 ])
+
+/**
+ * The held clip a pinned intro may replace, by LEGO row id (cs #572·AT): `replaces` on a PINNED_INTRO_LINES entry. Only
+ * that clip, only in that row's slot; any other held clip stays "another voice's" and is left alone.
+ */
+function introReplaceableByRow(pins = PINNED_INTRO_LINES) {
+  const m = new Map()
+  for (const p of pins) if (p.replaces) m.set(String(p.lineId).replace(/^introsentence:/, ''), String(p.replaces))
+  return m
+}
+
+/** The pin entry for this line, or null (isPinnedIntroLine, returning the entry so its pinReason can be drawn). */
+function pinnedIntroFor(line, spellings, pins = PINNED_INTRO_LINES) {
+  if (!line || line.kind !== 'introsentence') return null
+  return pins.find((p) => (spellings || []).includes(p.voiceId) && line.id === p.lineId && spokenWordsKey(line.text) === spokenWordsKey(p.text)) || null
+}
 
 /** Is this Introductions line (`{id, kind:'introsentence', text}`) pinned for this reader? */
 function isPinnedIntroLine(line, spellings, pins = PINNED_INTRO_LINES) {
@@ -459,4 +481,4 @@ function wantedPhraseLinesFor(recordist, { rowsById = new Map(), voiceOfClip = n
   return out
 }
 
-module.exports = { PINNED_PHRASE_LINES, isPinnedPhraseLine, PINNED_INTRO_LINES, isPinnedIntroLine, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }
+module.exports = { PINNED_PHRASE_LINES, isPinnedPhraseLine, PINNED_INTRO_LINES, isPinnedIntroLine, introReplaceableByRow, pinnedIntroFor, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }

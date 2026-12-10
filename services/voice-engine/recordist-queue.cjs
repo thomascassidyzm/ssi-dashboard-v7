@@ -3852,10 +3852,12 @@ async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSee
 function pinIntroLines(lines, recordist, recordedKeys) {
   const pinnedWords = new Set()
   const out = lines.map((l) => {
-    if (!wantedPhrases.isPinnedIntroLine(l, recordist.spellings)) return l
+    const pin = wantedPhrases.pinnedIntroFor(l, recordist.spellings)
+    if (!pin) return l
     if (isLineRecorded(l, { recordedKeys, spellings: recordist.spellings })) return l
     pinnedWords.add(spokenWordsKey(l.text))
-    return { ...l, kind: PINNED_KIND }
+    // A pin's own reason and date, drawn under the line (cs #633·AQ); none = the booth says nothing (cs #572·AT).
+    return { ...l, kind: PINNED_KIND, ...(pin.pinReason ? { pinReason: pin.pinReason, pinnedAt: pin.pinnedAt || null } : {}) }
   })
   if (!pinnedWords.size) return lines
   return out.filter((l) => !(l.kind === introSentences.INTRO_SENTENCE_KIND && pinnedWords.has(spokenWordsKey(l.text))))

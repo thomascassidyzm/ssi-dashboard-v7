@@ -39,6 +39,8 @@
 const humanIntro = require('../shared/human-intro-splice.cjs')
 const { beltOf } = require('../shared/aran-clone-standin.cjs')
 const { normalizeForAudio } = require('../shared/text-normalize.cjs')
+// A pinned intro may name the one held clip it replaces in its own LEGO row (cs #572·AT, booth-wanted-phrases `replaces`).
+const replaceableByRow = () => require('./booth-wanted-phrases.cjs').introReplaceableByRow()
 
 const INTRO_SENTENCE_PREFIX = 'introsentence:'
 const INTRO_SENTENCE_KIND = 'introsentence'
@@ -83,13 +85,14 @@ function introSentenceLinesFor(recordist, { legos = [], introClips = new Map(), 
   const cfgOf = new Map(courses.map((c) => [c.courseCode, c]))
   const rank = new Map(courses.map((c, i) => [c.courseCode, i]))
   const held = (id) => (id ? introClips.get(String(id)) || null : null)
+  const replaceable = replaceableByRow()
   // STRICTLY THE COURSE'S RUNNING ORDER (Aran, 2026-11-03, job #584): a LEGO of a seed the course does not serve is
   // never met by a learner, so it has no place on the card (it used to sit at the end: S0264L02, S0277L03, S0279L03).
   const served = legos.filter((l) => cfgOf.has(l.course_code) && isServed(l))
   const placeOf = coursePlaces(served, positionOf)
   const wanted = served
     .filter((l) => l.is_new)
-    .filter((l) => { if (!l.presentation_audio_id) return true; const c = held(l.presentation_audio_id); return !!c && spellings.includes(c.voice) })
+    .filter((l) => { if (!l.presentation_audio_id) return true; if (replaceable.get(String(l.id)) === String(l.presentation_audio_id)) return true; const c = held(l.presentation_audio_id); return !!c && spellings.includes(c.voice) })
     .map((l) => ({ l, at: positionOf(l) }))
     .sort((a, b) => (a.at - b.at) || (a.l.lego_index - b.l.lego_index) || (rank.get(a.l.course_code) - rank.get(b.l.course_code)))
     .map((x) => x.l)
@@ -188,6 +191,7 @@ function resolveIntroSentence(lego, recordist, table) {
  * WHERE ONE WHOLE-SENTENCE TAKE GOES: the presentation slot of every copy the line stands for. Pure.
  *   empty slot                         → fill
  *   already this clip                  → nothing
+ *   held by the clip a pin `replaces` (copy.legoRowId) → replace, same way (cs #572·AT)
  *   held by a clip of THIS voice       → replace (expectCurrent = what it holds; the old clip is left in place, never deleted)
  *   held by anybody else's clip        → left alone (reported)
  * @param {object[]} copies [{courseCode, legoId, presentationAudioId}]  as read NOW (link-clip re-checks at write time)
@@ -197,6 +201,7 @@ function resolveIntroSentence(lego, recordist, table) {
  * @returns {{links: Map<courseCode, object[]>, leftAlone: object[]}}  links in link-clip's shape
  */
 function planIntroSentenceLinks(copies, audioId, heldVoice, spellings) {
+  const replaceable = replaceableByRow()
   const links = new Map()
   const leftAlone = []
   for (const c of copies) {
@@ -205,7 +210,7 @@ function planIntroSentenceLinks(copies, audioId, heldVoice, spellings) {
     if (cur === String(audioId)) continue
     let link
     if (!cur) link = { legoId: c.legoId, role: 'presentation', audioId }
-    else if (spellings.includes(heldVoice.get(cur))) link = { legoId: c.legoId, role: 'presentation', audioId, replace: true, expectCurrent: cur }
+    else if (spellings.includes(heldVoice.get(cur)) || (c.legoRowId && replaceable.get(String(c.legoRowId)) === cur)) link = { legoId: c.legoId, role: 'presentation', audioId, replace: true, expectCurrent: cur }
     else { leftAlone.push({ ...c, heldBy: heldVoice.get(cur) || null }); continue }
     if (!links.has(c.courseCode)) links.set(c.courseCode, [])
     links.get(c.courseCode).push(link)

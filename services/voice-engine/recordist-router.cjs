@@ -2126,7 +2126,7 @@ module.exports = function createRecordistRouter({
         if (clipErr) throw new Error(`intro slot clip read failed: ${clipErr.message}`)
         for (const c of clips || []) heldVoice.set(String(c.id), c.voice_id)
       }
-      const copies = (rows || []).map((r) => ({ courseCode: r.course_code, legoId: r.lego_id, presentationAudioId: r.presentation_audio_id }))
+      const copies = (rows || []).map((r) => ({ legoRowId: r.id, courseCode: r.course_code, legoId: r.lego_id, presentationAudioId: r.presentation_audio_id }))
       const plan = introSentences.planIntroSentenceLinks(copies, audioId, heldVoice, recordist.spellings || [recordist.voiceId])
       out.leftAlone = plan.leftAlone.length
       for (const [courseCode, links] of plan.links) {
