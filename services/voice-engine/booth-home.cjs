@@ -185,6 +185,8 @@ function buildHomeTracks(lines, phrases = null, phraseBatches = null) {
       podTitle: first.podTitle || null,
       // Which side the card reads: 'known' on Aran's English LEGO cards (job #255), so the booth can name them.
       role: first.role || null,
+      // An English LEGO card of clone-held prompts (cs #622): the booth titles it "Welsh v2 LEGO prompts (clone stand-ins)".
+      ...(first.kind === 'lego' && first.role === 'known' ? { cloneStandIn: trackLines.some((l) => !!l.cloneStandIn) } : {}),
       // Pod 1 English is read by gender (job #562): 'f' names Catrin's card "Pod 1 English (female lines)".
       ...(first.kind === 'podknown' ? { speakerGender: first.speakerGender || null } : {}),
       // A sentence of a course whose phrases this booth records (the v2 relaunch sandboxes) is

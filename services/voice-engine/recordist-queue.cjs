@@ -3178,7 +3178,23 @@ async function sameWordsGaps({ db, recordist }) {
       const text = String((role === 'known' ? s.known_text : s.target_text) || '').trim()
       if (text) op(s.course_code, 'seed', role, text, { target: 'seed', seed_number: s.seed_number }, standIn)
     }
-    if (role === 'known') continue
+    if (role === 'known') {
+      // LEGO English prompts held by the clone, or empty, on the stand-in courses (cs #622): a take he already has fills them.
+      const codes = englishLegos.standInLegoCoursesFor(recordist)
+      if (codes.length) {
+        const legos = await fetchLegoKnownRows(db, codes)
+        const lv = await audioVoicesById(db, legos.map((l) => l.known_audio_id))
+        for (const l of legos) {
+          if (!l.lego_id) continue
+          const held = l.known_audio_id
+          const standIn = held && isReplaceableStandIn({ courseCode: l.course_code, role, voiceId: lv.get(held) }) ? held : null
+          if (held && !standIn) continue
+          const text = String(l.known_text || '').trim()
+          if (text) op(l.course_code, 'lego', role, text, { target: 'lego', lego_id: l.lego_id }, standIn)
+        }
+      }
+      continue
+    }
     for (const l of await fetchLegos(db, castTo(role, true))) {
       if (l[`${role}_audio_id`] || !l.lego_id) continue
       const text = String(l.target_text || '').trim()
@@ -3226,6 +3242,8 @@ async function fillSameWordsSlots({ db, recordist, role, text, audioId, logger =
     await step('seeds', () => linkSeedSlotsByWords({ db, recordist, role: r, text, audioId, fillOnly: true, logger }))
     if (r !== 'known') await step('legos', () => linkLegoSlotsByWords({ db, recordist, role: r, text, audioId, fillOnly: true, logger }))
   }
+  // A LEGO's English prompt held by the clone (or empty) on nv2/sv2 takes his take of the same words (cs #622).
+  if (role === 'known') await step('legos', () => linkLegoKnownStandIns({ db, recordist, text, audioId, logger }))
   await step('phrases', () => linkPhraseSlotsByWords({ db, recordist, role, text, audioId, logger }))
   // MAKE-BEFORE-BREAK POD SWAPS (job #551, pod-text-swaps.cjs): a pod row waiting for new words takes them and this
   // take in one statement. Before the English fill below, so a swapped row is never also "filled".
@@ -3279,7 +3297,8 @@ async function fetchRerecordWanted(db, courseCodes) {
 const ENGLISH_LEGO_TTL_MS = 5 * 60 * 1000
 const englishLegoInputCache = new Map()
 async function fetchEnglishLegoInputs(db, recordist) {
-  const courses = englishLegos.englishLegoCoursesFor(recordist)
+  // ...and the stand-in courses, whose clone-held LEGO prompts are listed with or without the splice (cs #622).
+  const courses = [...new Set([...englishLegos.englishLegoCoursesFor(recordist), ...englishLegos.standInLegoCoursesFor(recordist)])]
   if (!courses.length) return {}
   const spellings = recordist.spellings || [recordist.voiceId]
   const key = `${courses.join(',')}|${spellings.join(',')}`
@@ -3291,7 +3310,7 @@ async function fetchEnglishLegoInputs(db, recordist) {
   try {
     const [legos, seeds] = await Promise.all([
       pagedRead((from, to) => db.from('course_legos')
-        .select('id, course_code, seed_number, lego_index, lego_id, known_text, is_new, presentation_audio_id')
+        .select('id, course_code, seed_number, lego_index, lego_id, known_text, is_new, presentation_audio_id, known_audio_id')
         .in('course_code', courses).order('course_code').order('seed_number').order('lego_index').range(from, to)),
       fetchSeeds(db, courses),
     ])
@@ -3301,7 +3320,12 @@ async function fetchEnglishLegoInputs(db, recordist) {
       if (maxSeed) phrases.push(...await readCoursePhrases(db, c, maxSeed))
     }
     const introVoices = await audioVoiceTextById(db, legos.map((l) => l.presentation_audio_id))
+    // Which LEGO known slots hold the clone stand-in (cs #622): those are owed a real take.
+    const standInCourses = new Set(englishLegos.standInLegoCoursesFor(recordist))
+    const knownVoices = await audioVoicesById(db, legos.filter((l) => standInCourses.has(l.course_code)).map((l) => l.known_audio_id))
     const value = {
+      cloneHeldIds: new Set(legos.filter((l) => standInCourses.has(l.course_code) && l.known_audio_id &&
+        isReplaceableStandIn({ courseCode: l.course_code, role: 'known', voiceId: knownVoices.get(l.known_audio_id) })).map((l) => String(l.known_audio_id))),
       legos,
       otherKnownTexts: [...seeds, ...phrases].map((r) => r.known_text).filter(Boolean),
       ownIntroIds: new Set([...introVoices].filter(([, v]) => spellings.includes(v.voice)).map(([id]) => String(id))),
@@ -4069,6 +4093,8 @@ async function finishQueue(db, recordist, mine, language, { includeRecorded = fa
         // The LEGO's own id (S0181L02) on a 'lego' line, so the booth can say
         // which piece of which seed it is. Null on every other kind.
         legoId: (line.kind === 'lego' || line.kind === introSentences.INTRO_SENTENCE_KIND) ? (line.legoId || null) : null,
+        // An English LEGO prompt that still plays Aran's clone (cs #622): the booth names its card from this.
+        cloneStandIn: line.kind === 'lego' ? !!line.cloneStandIn : null,
         // On an Introductions line: the OTHER course(s) whose card carries the same sentence (one take fills both).
         sharedWith: line.kind === introSentences.INTRO_SENTENCE_KIND ? (line.sharedWith || []) : null,
         // On an Introductions line: where it sits in its course — {legoN, seedPosition, belt} (job #584).
@@ -4775,6 +4801,40 @@ async function linkLegoTake({ db, recordist, legoRowId, role, audioId, logger = 
  * (the LEGO's own take) refuses unless that course is cast to this voice; `fillOnly` (a seed or
  * phrase take reaching LEGOs) fills EMPTY slots only and never moves his own earlier LEGO take.
  */
+/** Every LEGO row's English side on these courses: id, lego_id, known text and clip (cs #622). Paged, course order. */
+async function fetchLegoKnownRows(db, codes) {
+  return pagedRead((from, to) => db.from('course_legos')
+    .select('id, course_code, seed_number, lego_index, lego_id, known_text, known_audio_id')
+    .in('course_code', codes).order('course_code').order('seed_number').order('lego_index').range(from, to))
+}
+
+/**
+ * HIS TAKE REPLACES THE CLONE IN A LEGO'S ENGLISH PROMPT (Aran, 2026-12-10, cs #622). On the stand-in courses (nv2/sv2,
+ * shared/aran-clone-standin.cjs) every LEGO whose English is these spoken words and whose known slot is EMPTY or holds the
+ * clone (isReplaceableStandIn) is pointed at the take, by a write conditional on what it held. Any other clip — his own
+ * earlier take included — is left alone. The clone clip stays in course_audio (make-before-break).
+ */
+async function linkLegoKnownStandIns({ db, recordist, text, audioId, logger = console }) {
+  const out = { linked: [] }
+  const key = spokenWordsKey(String(text || '').trim())
+  const codes = englishLegos.standInLegoCoursesFor(recordist)
+  if (!audioId || !key || !codes.length) return out
+  const same = (await fetchLegoKnownRows(db, codes)).filter((r) => r.known_audio_id !== audioId && spokenWordsKey(String(r.known_text || '').trim()) === key)
+  if (!same.length) return out
+  const heldVoice = await audioVoicesById(db, same.map((r) => r.known_audio_id))
+  for (const row of same) {
+    const held = row.known_audio_id
+    if (held && !isReplaceableStandIn({ courseCode: row.course_code, role: 'known', voiceId: heldVoice.get(held) })) continue
+    let upd = db.from('course_legos').update({ known_audio_id: audioId }).eq('id', row.id)
+    upd = held ? upd.eq('known_audio_id', held) : upd.is('known_audio_id', null)
+    const { data, error } = await upd.select('id, course_code')
+    if (error) { logger.error(`[Recordist] lego known link failed for ${row.id}: ${error.message}`); continue }
+    for (const r of data || []) out.linked.push({ legoRowId: r.id, courseCode: r.course_code })
+  }
+  if (out.linked.length) { invalidateLanguageQueueCache(recordist.language); englishLegoInputCache.clear() }
+  return out
+}
+
 async function linkLegoSlotsByWords({ db, recordist, role, text, audioId, inCourse = null, fillOnly = false, logger = console }) {
   const out = { linked: [] }
   if (!audioId || !SEED_TARGET_ROLES.includes(role)) return out

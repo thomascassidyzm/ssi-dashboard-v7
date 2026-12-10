@@ -3649,6 +3649,15 @@ function describeTrack(t) {
   }
   // THE ENGLISH OF THE NEW LEGOs (job #255): read once each; his LEGO intros are spliced from these takes.
   if (t.kind === 'lego' && t.role === 'known') {
+    // cs #622: the English prompts of nv2/sv2 LEGOs that still play his clone; his take replaces it.
+    if (t.cloneStandIn) {
+      const side = t.courseCode === 'cym_sv2_for_eng' ? 'South' : (t.courseCode === 'cym_nv2_for_eng' ? 'North' : null)
+      return {
+        short: 'LEGO prompts (clone)', cls: 'k-lego',
+        title: `Welsh v2 LEGO prompts (clone stand-ins)${side ? ` – ${side}` : ''}`,
+        what: 'The English of each LEGO that learners hear in your clone voice, in course order. Read each once at your natural pace: your take replaces the clone in the course.',
+      }
+    }
     return {
       short: 'English LEGOs', cls: 'k-lego',
       title: `${courseWordsFor(t.courseCode)}: English LEGOs`,

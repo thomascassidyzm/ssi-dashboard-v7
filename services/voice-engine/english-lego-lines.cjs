@@ -32,6 +32,7 @@
 
 const humanIntro = require('../shared/human-intro-splice.cjs')
 const { spokenWordsKey } = require('../shared/spoken-words.cjs')
+const { isCloneStandInCourse } = require('../shared/aran-clone-standin.cjs')
 
 const ENGLISH_LEGO_PREFIX = 'englego:'
 
@@ -67,9 +68,24 @@ function englishLegoCoursesFor(recordist, table, { listing = true } = {}) {
  * @param {Set<string>} [input.ownIntroIds]  presentation clip ids voiced by this reader (an intro already built from his takes)
  * @param {object} [table] humanSplicedIntros (tests)
  */
-function englishLegoLinesFor(recordist, { legos = [], otherKnownTexts = [], ownIntroIds = new Set() } = {}, table) {
-  const courses = englishLegoCoursesFor(recordist, table)
+/**
+ * THE CLONE-HELD LEGO PROMPTS (Aran, 2026-12-10, cs #622): on nv2/sv2 the English known slot of a LEGO is filled with his
+ * PRO clone (tools/audio/aran-clone-english-fill.cjs --legos) because nothing else ever filled it. Each such slot is a
+ * line on the same per-course card, `cloneStandIn: true`, listed whether or not the course splices, in course running
+ * order (seed, LEGO). His take replaces the clone in that slot (recordist-queue linkLegoKnownStandIns; the clone clip
+ * stays in course_audio). Only the courses this reader is intro voice of AND the stand-in courses.
+ */
+function standInLegoCoursesFor(recordist, table) {
+  return englishLegoCoursesFor(recordist, table, { listing: false }).filter((c) => isCloneStandInCourse(c))
+}
+
+function englishLegoLinesFor(recordist, { legos = [], otherKnownTexts = [], ownIntroIds = new Set(), cloneHeldIds = new Set() } = {}, table) {
+  const spliced = englishLegoCoursesFor(recordist, table)
+  const standIn = cloneHeldIds.size ? standInLegoCoursesFor(recordist, table) : []
+  const courses = [...new Set([...spliced, ...standIn])]
   if (!courses.length) return []
+  const splicedSet = new Set(spliced)
+  const isCloneHeld = (l) => standIn.includes(l.course_code) && !!l.known_audio_id && cloneHeldIds.has(String(l.known_audio_id))
   const rank = new Map(courses.map((c, i) => [c, i]))
   const elsewhere = new Set()
   for (const t of otherKnownTexts) { const k = spokenWordsKey(t); if (k) elsewhere.add(k) }
@@ -79,8 +95,8 @@ function englishLegoLinesFor(recordist, { legos = [], otherKnownTexts = [], ownI
     for (const t of [cfg && cfg.fragment, cfg && cfg.joiner]) { const k = spokenWordsKey(t); if (k) elsewhere.add(k) }
   }
   const wanted = legos
-    .filter((l) => rank.has(l.course_code) && l.is_new)
-    .filter((l) => !l.presentation_audio_id || ownIntroIds.has(String(l.presentation_audio_id)))
+    .filter((l) => rank.has(l.course_code))
+    .filter((l) => isCloneHeld(l) || (splicedSet.has(l.course_code) && l.is_new && (!l.presentation_audio_id || ownIntroIds.has(String(l.presentation_audio_id)))))
     .sort((a, b) => (rank.get(a.course_code) - rank.get(b.course_code)) || (a.seed_number - b.seed_number) || (a.lego_index - b.lego_index))
   const seen = new Map()
   const out = []
@@ -88,7 +104,7 @@ function englishLegoLinesFor(recordist, { legos = [], otherKnownTexts = [], ownI
     const text = String(l.known_text || '').trim()
     const key = spokenWordsKey(text)
     if (!key || elsewhere.has(key)) continue
-    if (seen.has(key)) { seen.get(key).duplicateOf.push({ legoRowId: l.id, courseCode: l.course_code, legoId: l.lego_id || null }); continue }
+    if (seen.has(key)) { const d = seen.get(key); if (isCloneHeld(l)) d.cloneStandIn = true; d.duplicateOf.push({ legoRowId: l.id, courseCode: l.course_code, legoId: l.lego_id || null }); continue }
     const line = {
       id: englishLegoLineId(l.id),
       podId: null,
@@ -108,6 +124,7 @@ function englishLegoLinesFor(recordist, { legos = [], otherKnownTexts = [], ownI
       seedNumber: l.seed_number,
       readStyle: 'natural',
       rerecordWanted: false,
+      cloneStandIn: isCloneHeld(l),
     }
     seen.set(key, line)
     out.push(line)
@@ -126,4 +143,4 @@ function resolveEnglishLego(lego, recordist, table) {
   return text ? { courseCode: lego.course_code, legoId: lego.lego_id || null, text } : null
 }
 
-module.exports = { ENGLISH_LEGO_PREFIX, englishLegoLineId, parseEnglishLegoLineId, englishLegoCoursesFor, englishLegoLinesFor, resolveEnglishLego }
+module.exports = { standInLegoCoursesFor, ENGLISH_LEGO_PREFIX, englishLegoLineId, parseEnglishLegoLineId, englishLegoCoursesFor, englishLegoLinesFor, resolveEnglishLego }
