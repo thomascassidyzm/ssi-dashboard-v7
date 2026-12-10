@@ -12,7 +12,7 @@ Prepared API-only tool: node tools/course-copy/welsh-intro-cues.cjs --apply --pa
 
 DO NOT run against the current service: it cannot recognise welshIntroCue until the fix lands and loads. It reads fresh gaps, interleaves North/South, reports counts every 15 minutes, stops issuing work after any refusal and never appends Welsh audio. Existing filled intros are preserved; the 38 earlier stitched intros still include Welsh and are outside the waiting-only fill.
 
-Validation: nine focused tests passed (cue text/scope, policy, normal-route request, existing-slot refusal); phase8 syntax check passed. Broader suites reported two failures outside the changed behaviour: an old “all other Welsh known slots blocked” assertion, and the deletion-source scanner flagging unchanged audio-store command-name strings. No all-suite-pass claim.
+Validation: nine focused tests passed (cue text/scope, policy, normal-route request, existing-slot refusal); phase8 syntax check passed. Broader suites reported two failures outside the changed behaviour: an old “all other Welsh known slots blocked” assertion, and the deletion-source scanner flagging unchanged audio-store command-name strings. The repository TTS-door scanner also fails on 18 findings in unchanged files (job-hold/job-reserve proof tools, audio-render-batch and tts-spend-guard). The no-transcription-in-splits gate passes. No all-suite-pass claim.
 
 Landing required before live fill. User explicitly specified no self-merge without a named route and no waiting on service restarts; branch prepared/pushed, no main merge or deployment performed. This is an explicit delivery gap, not a completed emergency.
 
