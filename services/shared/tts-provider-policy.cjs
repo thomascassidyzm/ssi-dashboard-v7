@@ -53,6 +53,7 @@
 const {
   isHumanVoiceCourse,
   isHumanVoiceSlotBlocked,
+  isWelshV2EnglishPresentationSlot,
   isWelshEnglishKnownSlot,
   isHumanVoiceLang,
 } = require('./human-voice-courses.cjs');
@@ -288,7 +289,9 @@ function selectProvider(input = {}, opts = {}) {
   // Welsh language outright below, whatever the role says.
   const standIn = !!courseCode && isHumanVoiceCourse(courseCode) && !isHumanVoiceSlotBlocked({ courseCode, role: input.role, language })
     && (aranCloneStandIn.isCloneStandInCourse(courseCode) ? aranCloneStandIn.isStandInVoice(voiceId) : isWelshEnglishKnownSlot({ courseCode, role: input.role, language }))
-  if ((isHumanVoiceCourse(courseCode) && !standIn) || isHumanVoiceLang(language)) {
+  const charlotteIntro = isWelshV2EnglishPresentationSlot({ courseCode, role: input.role, language })
+    && String(voiceId || '').replace(/^cartesia_/, '') === require('./voicing-policy.config.json').englishVoice.replace(/^cartesia_/, '')
+  if ((isHumanVoiceCourse(courseCode) && !standIn && !charlotteIntro) || isHumanVoiceLang(language)) {
     throw new ProviderPolicyError(
       `Human-voice content (403): ${courseCode || language} is human-recorded only — ` +
       'no TTS provider may be selected for it, ever (Tom 2026-07-25, 2026-07-27, ' +

@@ -2,6 +2,7 @@ import { describe, it, expect, vi } from 'vitest'
 import { renderClip } from './audio-render-entry.cjs'
 import { isHumanVoiceSlotBlocked } from './human-voice-courses.cjs'
 import { resolveVoice } from './resolve-voice.cjs'
+import { selectProvider } from './tts-provider-policy.cjs'
 const CHARLOTTE = 'cartesia_71a7ad14-091c-4e8e-a314-022ece01c121'
 
 describe('Tom cs190: Welsh v2 Charlotte presentation path', () => {
@@ -9,6 +10,8 @@ describe('Tom cs190: Welsh v2 Charlotte presentation path', () => {
     it(`${courseCode} reaches the normal splice and links its LEGO`, async () => {
       const course = { course_code: courseCode, known_lang: 'eng', target_lang: 'cym' }
       expect(resolveVoice({ course, role: 'presentation' }, null).voiceId).toBe(CHARLOTTE)
+      expect(selectProvider({ courseCode, role: 'presentation', language: 'eng', voiceId: CHARLOTTE, explicitProvider: 'cartesia' }).provider).toBe('cartesia')
+      expect(() => selectProvider({ courseCode, role: 'presentation', language: 'eng', voiceId: 'en-GB-AdaMultilingualNeural', explicitProvider: 'azure' })).toThrow(/Human-voice/)
       const deps = {
         humanIntro: vi.fn(() => { throw new Error('wrong Aran path') }),
         resolve: async () => ({ language: 'eng', voiceId: CHARLOTTE }),
