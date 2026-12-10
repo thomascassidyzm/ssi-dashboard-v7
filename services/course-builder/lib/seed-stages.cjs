@@ -310,11 +310,12 @@ async function buildSeed(course, seed, inventory, opts = {}) {
     // Refused now although nothing in the key changed (a gate or a state outside the key moved): rebuild properly.
   }
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
+    // --refresh re-asks EVERY attempt (link 5e: refreshing only attempt 0 replayed the same refused retries from cache).
     // Every earlier refusal rides along, not only the last: a retry told only the latest complaint fixes it and breaks
     // an earlier rule again (zho S5: comma-tag stamp → containment → a 'who' row the jury refused, 3 gates in 3 tries).
     if (errors.length) seen.push(...errors.filter((e) => e !== 'Validation failed').map((e) => `(try ${attempt}) ${e}`))
     const res = await stageCache.cachedCall(decomposeSpec(course, seed, inventory, opts, extra, [...new Set(seen)].slice(-60), attempt),
-      { chat: opts.chat, refresh: opts.refresh && attempt === 0 })
+      { chat: opts.chat, refresh: !!opts.refresh })
     keys.push(res.key); if (res.hit) hits++
     const step = { attempt, hit: !!res.hit }
     trail.push(step)

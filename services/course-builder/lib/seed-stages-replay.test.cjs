@@ -51,3 +51,14 @@ describe('buildSeed replay', () => {
     expect(e.status).toBe('built'); expect(e.replayed).toBeUndefined(); expect(e.trail[0].attempt).toBe('replay')
   })
 })
+
+describe('buildSeed refresh', () => {
+  it('re-asks every attempt, not only the first', async () => {
+    global.fetch = vi.fn(async () => ({ status: 400, text: async () => '{"errors":["always refused"]}' }))
+    const s7 = { ...seed, seed_number: 7 }
+    await S.buildSeed('eng_test_for_ita', s7, [], opts())
+    const n = calls
+    const r = await S.buildSeed('eng_test_for_ita', s7, [], { ...opts(), refresh: true })
+    expect(r.status).toBe('failed'); expect(calls - n).toBe(3); expect(r.hits).toBe(0)
+  })
+})
