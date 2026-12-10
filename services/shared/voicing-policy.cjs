@@ -100,7 +100,7 @@ function checkRender({ text, language, voiceId, course = null, intro = false, ro
   }
   if (res.status !== 'voice' || lang !== 'eng' || !isEnglishKnown(course)) return OK
   // A Tom-006 intro course records WHOLE intros (job #794); every other English-known intro is spliced from Charlotte pieces below.
-  if (presentation && wholeIntroAllowed(voiceId, course.course_code)) return OK
+  if (presentation && (wholeIntroAllowed(voiceId, course.course_code) || res.rule === 'aran-clone-standin')) return OK
   if (!presentation) return OK
   const name = introLanguageName(course)
   const fragment = introFragmentText(name)

@@ -15,8 +15,7 @@
  * NARROW BY CONSTRUCTION — this is the ONE definition, and every guard asks it rather than carving its own:
  *   - two course codes, listed here; the live cym_n_for_eng / cym_s_for_eng and every other cym_* course
  *     are NOT in it, so they stay exactly as human-only as before;
- *   - the 'known' role only: target1/target2 (Welsh) and presentation (intros, spliced from Aran's own
- *     takes — job #210) are refused as before;
+ *   - English known and (Tom 2026-12-10 emergency) English presentation cues; target1/target2 stay human;
  *   - English only: a known-role call that names any other language is refused (silence is resolved to
  *     the role's own side, English, by the caller — never treated as permission here);
  *   - one voice: STANDIN_VOICE below. Nothing else may be cast there by this rule.
@@ -48,7 +47,7 @@ const STANDIN_VOICE = ARAN_ENGLISH_PRO_CLONE // switched from the instant clone 
  */
 const RETIRED_STANDIN_VOICES = Object.freeze([ARAN_ENGLISH_CLONE])
 const ARAN_CLONE_STANDIN_COURSES = Object.freeze(['cym_nv2_for_eng', 'cym_sv2_for_eng'])
-const RULING = 'Aran 2026-10-29 14:41Z (job #557): his own clone (STANDIN_VOICE) stands in on the nv2/sv2 English known side until his real take replaces it'
+const RULING = 'Aran 2026-10-29 (#557): clone stands in on nv2/sv2 English known; Tom 2026-12-10 emergency (#180): Aran Cartesia English-only presentation cues too, Welsh plays separately'
 
 const bare = (v) => String(v || '').trim().toLowerCase().replace(/^(cartesia|xai|elevenlabs|azure)_/, '')
 const isEnglish = (lang) => ['eng', 'en'].includes(String(lang || '').trim().toLowerCase().split(/[-_]/)[0])
@@ -60,11 +59,11 @@ function isCloneStandInCourse(course) {
 }
 
 /**
- * May the clone speak this slot? Only course ∈ the two, role 'known', language English (stated).
+ * Tom 2026-12-10 emergency: the two v2 courses also use English-only presentation cues in Aran's clone. Welsh targets remain human.
  * @param {{courseCode?:string, course?:object, role:string, language:string}} slot
  */
 function isCloneStandInSlot({ courseCode, course, role, language } = {}) {
-  return isCloneStandInCourse(courseCode || course) && role === 'known' && isEnglish(language)
+  return isCloneStandInCourse(courseCode || course) && ['known', 'presentation'].includes(role) && isEnglish(language)
 }
 
 /** Is this voice id the stand-in voice (any provider-prefix spelling)? */

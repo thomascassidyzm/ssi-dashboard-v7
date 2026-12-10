@@ -6231,6 +6231,11 @@ async function humanIntroForRoute(req) {
       return { linked: !!(data && data.length) }
     },
   }
+  if (req.welshIntroCue) {
+    const lego = await hooks.loadLego(req.courseCode, req.legoId)
+    require('../shared/welsh-intro-cue.cjs').validateCue(req, lego)
+    return null // normal Cartesia path, storing and linking a presentation clip
+  }
   if (req.wovenIntro) return require('../shared/welsh-woven-intro.cjs').buildWovenIntro(req, hooks)
   return humanIntro.buildHumanIntro({ courseCode: req.courseCode, legoId: req.legoId, text: req.text, dryRun: req.dryRun }, hooks)
 }

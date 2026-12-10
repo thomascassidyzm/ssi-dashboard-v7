@@ -80,6 +80,7 @@ function validate(input) {
   const out = {
     courseCode: String(input.courseCode),
     wovenIntro: input.wovenIntro === true,
+    welshIntroCue: input.welshIntroCue === true,
     role: String(input.role),
     text: input.text == null || String(input.text).trim() === '' ? null : String(input.text),
     purpose: String(input.purpose).slice(0, 300),
@@ -292,6 +293,9 @@ async function renderClipOnce(input, deps) {
 }
 
 async function renderClipChain(req, deps) {
+  if (req.welshIntroCue && (req.wovenIntro || req.role !== 'presentation' || !['cym_nv2_for_eng', 'cym_sv2_for_eng'].includes(req.courseCode))) {
+    throw new RenderRequestError('welshIntroCue is only for English-only Welsh v2 presentations', 400, 'WELSH_CUE_SCOPE')
+  }
   if (req.wovenIntro && (req.role !== 'presentation' || !['cym_nv2_for_eng', 'cym_sv2_for_eng'].includes(req.courseCode))) {
     throw new RenderRequestError('wovenIntro is only for Welsh v2 presentations', 400, 'WOVEN_SCOPE')
   }

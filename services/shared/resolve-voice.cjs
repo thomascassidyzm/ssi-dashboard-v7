@@ -59,7 +59,7 @@ const EXPECTED_ENGLISH_TARGET = Object.freeze({ f: CHARLOTTE, m: TOM_006 })
 const POLICY = Object.freeze([
   { rule: 'welsh-no-tom-clone', when: 'ANY slot of a Welsh course (cym in the code or either language) whose answer would be a Tom clone', voice: 'REFUSE — never a Tom clone, never a guess',
     ruling: 'r-2026-10-13-hard-rule-tom-s-voice-clone ("my clone should never have been used for anything in the WELSH courses")' },
-  { rule: 'aran-clone-standin', when: `known, English, on ${aranStandIn.ARAN_CLONE_STANDIN_COURSES.join(' / ')} only`, voice: "Aran's PRO clone (STANDIN_VOICE; a stand-in his real take replaces)",
+  { rule: 'aran-clone-standin', when: `known or presentation, English, on ${aranStandIn.ARAN_CLONE_STANDIN_COURSES.join(' / ')} only`, voice: "Aran's PRO clone (STANDIN_VOICE; a stand-in his real take replaces)",
     ruling: aranStandIn.RULING },
   { rule: 'aran-pro-known', when: `known, English, on ${aranStandIn.ARAN_PRO_KNOWN_COURSES.join(' / ')} only (course slots, not pod lines)`, voice: "Aran's PRO clone (STANDIN_VOICE)",
     ruling: aranStandIn.ARAN_PRO_KNOWN_RULING },
@@ -143,6 +143,7 @@ function resolveVoiceUnguarded({ course, role, language = null, gender = null } 
   if (lang !== sideLang) return noRuling(`a ${lang} line in a ${role} slot (which speaks ${sideLang}) — no ruling covers it`)
 
   if (role === 'presentation') {
+    if (aranStandIn.isCloneStandInSlot({ course, role, language: lang })) return voice(aranStandIn.STANDIN_VOICE, 'aran-clone-standin')
     if (lang !== 'eng') return noRuling(`presentation in ${lang} — no ruling covers a non-English intro voice`)
     return TOM006_INTRO_COURSES.includes(course.course_code) ? voice(TOM_006, 'intro-tom006') : voice(CHARLOTTE, 'intro-charlotte')
   }
