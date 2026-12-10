@@ -225,27 +225,6 @@ async function upsertCourse({
 }
 
 /**
- * Update course voice configuration
- *
- * @param {string} courseCode
- * @param {Object} voiceConfig - { known: voiceId, target1: voiceId, target2: voiceId, presentation: voiceId }
- * @returns {Promise<Object>}
- */
-async function updateCourseVoices(courseCode, voiceConfig) {
-  if (!supabase) throw new Error('Supabase not initialized')
-
-  const { data, error } = await supabase
-    .from('courses')
-    .update({ voice_config: voiceConfig })
-    .eq('course_code', courseCode)
-    .select()
-    .single()
-
-  if (error) throw error
-  return data
-}
-
-/**
  * Update course status
  *
  * Updates both `status` (internal) and `new_app_status` (for learning app visibility).
@@ -2015,7 +1994,6 @@ module.exports = {
   getCourses,
   getCourseVoices,
   upsertCourse,
-  updateCourseVoices,
   updateCourseStatus,
 
   // Course audio
