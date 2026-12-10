@@ -1,0 +1,54 @@
+{
+  "job": 190,
+  "item": "Production Charlotte routing and first four live samples",
+  "samples": [
+    {
+      "course": "cym_nv2_for_eng",
+      "lego": "S1087L02",
+      "text": "The Welsh for: 'they are', is:",
+      "audioId": "0686da25-e3f3-4b56-9975-5356cf65930b",
+      "linked": true,
+      "url": "https://popty.app/evidence-audio/0686da25-e3f3-4b56-9975-5356cf65930b",
+      "http": 200,
+      "mp3Decoded": true
+    },
+    {
+      "course": "cym_nv2_for_eng",
+      "lego": "S1438L01",
+      "text": "The Welsh for: 'they didn’t want', is:",
+      "audioId": "f9104b6f-8ed9-4317-84ec-831fbc700807",
+      "linked": true,
+      "url": "https://popty.app/evidence-audio/f9104b6f-8ed9-4317-84ec-831fbc700807",
+      "http": 200,
+      "mp3Decoded": true
+    },
+    {
+      "course": "cym_sv2_for_eng",
+      "lego": "S0006L01",
+      "text": "The Welsh for: 'I can’t', is:",
+      "audioId": "54188d55-8fe2-4fa6-94e4-b1dbddd9a1ef",
+      "linked": true,
+      "url": "https://popty.app/evidence-audio/54188d55-8fe2-4fa6-94e4-b1dbddd9a1ef",
+      "http": 200,
+      "mp3Decoded": true
+    },
+    {
+      "course": "cym_sv2_for_eng",
+      "lego": "S0041L01",
+      "text": "The Welsh for: 'when', is:",
+      "audioId": "9f4936a6-9d36-45cb-a680-33ea500a1499",
+      "linked": true,
+      "url": "https://popty.app/evidence-audio/9f4936a6-9d36-45cb-a680-33ea500a1499",
+      "http": 200,
+      "mp3Decoded": true
+    }
+  ],
+  "priorWork": "Read cs180/cs182 receipts; their samples and fill used Aran, not Charlotte. No need to merge their evidence-only branches. Stopped fill2 units; fill3 and fill4 restarts were observed, so wovenIntro requests now explicitly refuse.",
+  "tests": "19 focused tests pass. Service syntax gate passes after fixing existing daily checker governor import and preflight pattern. Wider aran-clone-standin suite has an existing unrelated assertion expecting all other Welsh English known slots blocked, contrary to its current November rule.",
+  "gaps": [
+    "No listening-by-ear assessment; public HTTP 200 and MP3 decoding verified for all four.",
+    "Bulk Charlotte fill outstanding. Initial 800+1188 cannot be treated as current missing count: older jobs filled hundreds with Aran. Fresh North count before final sample was 326; South earlier 1188 before two samples.",
+    "A generated Charlotte clip 0d36b9d8-2337-4707-b1e9-e3bbee120558 could not link over an Aran human-origin splice; kept receipt. Use existing governed approval path if replacing those, never direct SQL."
+  ],
+  "continuation": "Queue bulk immediately after this job under the one-item rule. Use normal /api/audio/render, role presentation, language eng, legoId, text The Welsh for: quoted known text, is:. No wovenIntro. Update course-complete-fill tool (currently still woven) with tests and land before running, or use API requests. Parallel batches, durable unit, count every 15min; verify live links/voice and final completeness."
+}

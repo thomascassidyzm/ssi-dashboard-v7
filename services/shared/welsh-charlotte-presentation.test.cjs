@@ -24,6 +24,9 @@ describe('Tom cs190: Welsh v2 Charlotte presentation path', () => {
       expect(out).toMatchObject({ source: 'spliced', legoLinked: true })
       expect(deps.humanIntro).not.toHaveBeenCalled()
       expect(deps.speak).not.toHaveBeenCalled()
+      await expect(renderClip({ courseCode, role: 'presentation', legoId: 'S0001L01',
+        text: "The Welsh for: 'to want', is:", wovenIntro: true, purpose: 'old fill', requestedBy: 'test' }, deps))
+        .rejects.toMatchObject({ code: 'WOVEN_RETIRED' })
       for (const language of ['cym', 'cy', '', undefined]) {
         expect(isHumanVoiceSlotBlocked({ courseCode, role: 'presentation', language })).toBe(true)
       }
