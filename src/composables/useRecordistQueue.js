@@ -378,7 +378,12 @@ export function useRecordistQueue(options = {}) {
       // CONFIRMED STORED — the server answered 2xx with an audioId. This is
       // the only path on which recorded audio is deleted from the device.
       await s.confirm(rec.id)
-      if (!(await isSuperseded(s, rec))) {
+      if (result && result.parked) {
+        // STORED BUT PARKED (cs #503): the bytes are safe on Popty, unlinked, so the phone lets go of them —
+        // but the line is not done; it stays in the queue and is not counted as saved.
+        if (!(await isSuperseded(s, rec))) failed.set(rec.lineId, result.message || 'Saved on Popty, not linked to this line yet.')
+        lastError.value = null
+      } else if (!(await isSuperseded(s, rec))) {
         saved.set(rec.lineId, { audioId: result?.audioId || null, clipUrl: result?.clipUrl || null })
         // The server's comparison of this take with the speaker's own usual takes (cs #13·AO). Saved,
         // but a lot noisier than usual: said on screen at once, until the artist dismisses it.

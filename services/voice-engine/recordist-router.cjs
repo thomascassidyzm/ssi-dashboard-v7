@@ -156,6 +156,7 @@ const boothUploadConcurrency = require('./booth-upload-concurrency.cjs')
 // How a take's bytes are received (size ceiling, multipart parse, default mime) is in
 // booth-take-upload.cjs, which the sample gate's recorder hash covers (job #575).
 const { parseMultipartTake, DEFAULT_TAKE_MIME } = require('./booth-take-upload.cjs')
+const boothParkedTakes = require('./booth-parked-takes.cjs')
 
 /**
  * Run the production upload handler and capture what it would have sent,
@@ -2727,6 +2728,35 @@ module.exports = function createRecordistRouter({
       if (!lineId) return res.status(400).json({ error: 'lineId required' })
       logLine = String(lineId)
       req.boothMarks('parse')
+
+      // STORE, NEVER REFUSE (cs #503): from here on the bytes are in hand, so a lasting 4xx verdict parks the
+      // take in S3 (booth-parked-takes.cjs) and answers 200 "stored, parked" — the phone may let go of it, and
+      // nothing is linked. If parking itself fails the refusal goes out as before and the phone keeps the take.
+      {
+        const answer = res.json
+        let parking = false
+        res.json = (body) => {
+          const status = res.statusCode
+          if (parking || !boothParkedTakes.shouldPark(status)) return answer(body)
+          parking = true
+          boothParkedTakes.parkTake({ s3, voiceId: req.params.voiceId, lineId, text, audioBase64, mimeType, device, status, body })
+            .then((m) => {
+              logger.warn(`[BoothPark] voice=${req.params.voiceId} line=${lineId} status=${status} reason=${m.reason || '-'} key=${m.audioKey}`)
+              res.status(200)
+              answer({
+                ok: true, stored: true, parked: true, parkedKey: m.audioKey, parkedId: m.id,
+                parkedReason: m.reason || null, parkedStatus: status,
+                message: `Saved, but not linked to the line yet: ${(body && body.error) || 'it could not be filed'}. It is kept safe on Popty to be sorted out later.`,
+                refusal: body,
+              })
+            })
+            .catch((err) => {
+              logger.error(`[BoothPark] could NOT park voice=${req.params.voiceId} line=${lineId}: ${err.message}`)
+              answer(body)
+            })
+          return res
+        }
+      }
 
       // Same line or same words, one at a time, whoever sent them (booth-upload-concurrency.cjs).
       const lockStart = Date.now()
