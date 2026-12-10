@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-12-10T01:36:49.668289+00:00",
+  "status": "bulk running",
+  "sourceCommit": "eab6f2785",
+  "units": [
+    "cs-long-keep-190-aran-n",
+    "cs-long-keep-190-aran-s"
+  ],
+  "logs": "/home/tomcassidy/ssi-evidence/cs190/{n,s}.jsonl",
+  "voice": "Aran human recorded carriers plus Aran PRO English (cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef), existing real Welsh takes",
+  "carrier": "#180 clean recording c708a871-faf7-4598-b3af-d857a66f9c05, The Cymraeg for",
+  "Charlotte": "Four sample files preserved. Their four live links cleared through Popty edit API; three replaced by Aran, S1087L02 waiting for exact human Welsh statement take. Charlotte bulk queue cancelled.",
+  "verification": "Live v1 sample routes expose origin=human voice_id=human. Full v1 voice counts are nightly-copy data, explicitly labelled. Generic human does not independently identify narrator; Tom confirms Aran.",
+  "tests": "46 policy/route tests passed; alternate-target change passed 22 focused tests; service syntax passed.",
+  "gap": "Bulk not yet complete; S1087L02 Welsh slot text is \"ydyn nhw\", but both linked takes fail the exact human-text check (first says \"ydyn nhw?\"). No listening-by-ear validation.",
+  "n": {
+    "responses": 39,
+    "linked": 39,
+    "refusals": [],
+    "ttsCharacters": 0
+  },
+  "s": {
+    "responses": 16,
+    "linked": 16,
+    "refusals": [],
+    "ttsCharacters": 16
+  }
+}
