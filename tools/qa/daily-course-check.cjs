@@ -25,6 +25,7 @@
  *     command when this was written; wire it there so one daily check covers both.
  */
 'use strict'
+require('../../services/shared/db-load-gate.cjs').install('daily-course-check')
 
 const http = require('http')
 const agentDb = require('../../services/shared/agent-db.cjs')
