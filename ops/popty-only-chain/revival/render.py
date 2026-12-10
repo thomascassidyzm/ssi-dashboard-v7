@@ -88,7 +88,7 @@ def render(root=ROOT):
                 tags = [f"{roles.get((c, b[0], p['known'], p['target']), 'Practice')} {idx}: " if p else '' for c,b,p in zip(COURSES,pair,ps)]
                 lines += pair_rows(ps,tags)
         lines.append('')
-    page='\n\n'.join(lines[:8])+'\n\n'+'\n'.join(lines[8:])+'\n'
+    page='\n\n'.join(lines[:8])+'\n\n'+'\n'.join(lines[8:]).rstrip()+'\n'
     return page, counts, audio
 
 
