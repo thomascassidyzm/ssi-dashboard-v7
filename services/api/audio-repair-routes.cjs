@@ -119,7 +119,10 @@ function mount (app, deps) {
   })
 
   // ── GET preview — current and candidate, side by side, with the facts ─────
-  app.get('/api/audio/repair/:courseCode/:audioId/preview', async (req, res) => {
+  // Each of these two is ALSO mounted under /api/admin (cs #721·AT): a signed agent key (Kai's admin:all,
+  // tools/agent-admin/call.cjs) is only verified under /api/admin and /api/voicelab, so without the alias an
+  // agent could trim a clip through the booth but never read its history or put the old bytes back.
+  app.get(['/api/audio/repair/:courseCode/:audioId/preview', '/api/admin/audio/repair/:courseCode/:audioId/preview'], async (req, res) => {
     if (!await requireDashboardUser(req, res)) return
     const { courseCode, audioId } = req.params
     try {
@@ -153,7 +156,7 @@ function mount (app, deps) {
   // ── POST revert — put the clip back on the object it served before ───────
   // The safety net that makes accept safe to press: the superseded object was
   // never deleted, so undoing is data-only, costs nothing and renders nothing.
-  app.post('/api/audio/repair/:courseCode/:audioId/revert', async (req, res) => {
+  app.post(['/api/audio/repair/:courseCode/:audioId/revert', '/api/admin/audio/repair/:courseCode/:audioId/revert'], async (req, res) => {
     const user = await requireAdmin(req, res)
     if (!user) return
     const { courseCode, audioId } = req.params
