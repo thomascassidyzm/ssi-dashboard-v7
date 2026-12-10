@@ -7532,6 +7532,7 @@ app.get('/api/audio/reuse-run/:runId', async (req, res) => {
 // repair path at all now. Read services/audio-repair-core.cjs for the design.
 // Mounted rather than inlined: this file is large and edited concurrently.
 require('./api/audio-repair-routes.cjs').mount(app, { requireAdmin, requireDashboardUser, logger })
+require('./api/remaster-headers-routes.cjs').mount(app, { requireAdmin, logger })
 
 // =============================================================================
 // VOICELAB — /api/voicelab/*
