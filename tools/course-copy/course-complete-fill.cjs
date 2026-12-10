@@ -22,7 +22,24 @@ const BASE = process.env.POPTY_URL || 'http://localhost:3470'
 const AGENT = 'cs-115-course-complete-fill'
 const PURPOSE = 'course-completeness fill (cs #115·AT): the cloned course lacks this piece its source has; fill-only'
 
+// A deploy drain answers 503 POPTY_RESTARTING ("nothing was rendered, applied or spent: send this same
+// call again"), and while the unit restarts the socket refuses (the request never arrived). Both mean
+// the call never ran, so wait and send it again; any other failure still stops the run.
+const pause = (ms) => new Promise((r) => setTimeout(r, ms))
 async function api(path, body) {
+  for (let wait = 0; wait < 60; wait++) {
+    let res
+    try { res = await apiOnce(path, body) } catch (e) {
+      if (e?.cause?.code !== 'ECONNREFUSED') throw e
+      await pause(15000); continue
+    }
+    if (res.status === 503 && res.body?.code === 'POPTY_RESTARTING') { await pause(Math.min(120, res.body.retryAfterS || 60) * 1000); continue }
+    return res
+  }
+  throw new Error('Popty stayed restarting for too long; nothing further sent')
+}
+
+async function apiOnce(path, body) {
   const r = await fetch(BASE + path, { method: body ? 'POST' : 'GET', signal: AbortSignal.timeout(300000),
     headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT }, ...(body ? { body: JSON.stringify(body) } : {}) })
   let j = null; try { j = await r.json() } catch { j = { error: `non-JSON ${r.status}` } }
