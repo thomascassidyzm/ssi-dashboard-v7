@@ -1,0 +1,57 @@
+{
+  "request": {
+    "courseCode": "cym_sv2_for_eng",
+    "role": "presentation",
+    "language": "en",
+    "voiceId": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+    "text": "The Cymraeg for he wanted is…",
+    "trial": true,
+    "speed": 1.2,
+    "job": "#207",
+    "purpose": "Tom asked for eight Aran clone Welsh intro listening samples, four North and four South"
+  },
+  "result": {
+    "ok": true,
+    "source": "rendered",
+    "charsSpent": 29,
+    "audioId": "trial_67000DF1-BC9A-42FB-9AFC-2113687B8D77_x120",
+    "s3Key": "trial/67000DF1-BC9A-42FB-9AFC-2113687B8D77_x120.mp3",
+    "durationMs": 2804,
+    "playPath": "/api/audio/trial/trial_67000DF1-BC9A-42FB-9AFC-2113687B8D77_x120",
+    "wordTimings": {
+      "source": "cartesia",
+      "words": [
+        "The",
+        "Cymraeg",
+        "for",
+        "he",
+        "wanted",
+        "is…"
+      ],
+      "starts": [
+        0.1,
+        0.233,
+        0.833,
+        1.167,
+        1.367,
+        2.247
+      ],
+      "ends": [
+        0.233,
+        0.833,
+        1.167,
+        1.367,
+        2.033,
+        2.7
+      ]
+    },
+    "trial": true,
+    "speed": 1.2,
+    "purpose": "Tom asked for eight Aran clone Welsh intro listening samples, four North and four South",
+    "requestedBy": "cs207",
+    "job": "#207",
+    "voiceId": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+    "provider": "cartesia",
+    "language": "eng"
+  }
+}

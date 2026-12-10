@@ -1,0 +1,60 @@
+{
+  "request": {
+    "courseCode": "cym_nv2_for_eng",
+    "role": "presentation",
+    "language": "en",
+    "voiceId": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+    "text": "The Cymraeg for they didn’t say is…",
+    "trial": true,
+    "speed": 1.2,
+    "job": "#207",
+    "purpose": "Tom asked for eight Aran clone Welsh intro listening samples, four North and four South"
+  },
+  "result": {
+    "ok": true,
+    "source": "rendered",
+    "charsSpent": 35,
+    "audioId": "trial_34852646-034E-4E4E-BEFD-EE6B3A5F963F_x120",
+    "s3Key": "trial/34852646-034E-4E4E-BEFD-EE6B3A5F963F_x120.mp3",
+    "durationMs": 2594,
+    "playPath": "/api/audio/trial/trial_34852646-034E-4E4E-BEFD-EE6B3A5F963F_x120",
+    "wordTimings": {
+      "source": "cartesia",
+      "words": [
+        "The",
+        "Cymraeg",
+        "for",
+        "they",
+        "didn’t",
+        "say",
+        "is…"
+      ],
+      "starts": [
+        0.1,
+        0.233,
+        0.833,
+        1.1,
+        1.367,
+        1.633,
+        2.034
+      ],
+      "ends": [
+        0.233,
+        0.833,
+        1.1,
+        1.367,
+        1.633,
+        2.033,
+        2.5
+      ]
+    },
+    "trial": true,
+    "speed": 1.2,
+    "purpose": "Tom asked for eight Aran clone Welsh intro listening samples, four North and four South",
+    "requestedBy": "cs207",
+    "job": "#207",
+    "voiceId": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+    "provider": "cartesia",
+    "language": "eng"
+  }
+}

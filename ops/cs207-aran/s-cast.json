@@ -1,0 +1,229 @@
+{
+  "success": true,
+  "config": {
+    "version": "1.0",
+    "courseCode": "cym_sv2_for_eng",
+    "voices": {
+      "known": {
+        "name": "",
+        "voiceId": "",
+        "language": "",
+        "provider": "azure",
+        "settings": {
+          "speed": 1,
+          "stability": 0.5,
+          "similarityBoost": 0.75
+        }
+      },
+      "target1": {
+        "name": "Dan",
+        "voiceId": "human_dan_cym_s",
+        "language": "",
+        "provider": "human",
+        "settings": {
+          "speed": 1,
+          "stability": 0.5,
+          "similarityBoost": 0.75
+        }
+      },
+      "target2": {
+        "name": "Eleri",
+        "voiceId": "human_eleri_cym_s",
+        "language": "",
+        "provider": "human",
+        "settings": {
+          "speed": 1,
+          "stability": 0.5,
+          "similarityBoost": 0.75
+        }
+      },
+      "presentation": {
+        "name": "Aran PRO",
+        "voiceId": "cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef",
+        "language": "en",
+        "provider": "cartesia",
+        "settings": {
+          "speed": 1.2,
+          "stability": 0.5,
+          "similarityBoost": 0.75
+        }
+      }
+    },
+    "cadenceProfiles": {
+      "fast": {
+        "pauseMs": 0,
+        "description": "Slightly faster pace",
+        "speedMultiplier": 1.2
+      },
+      "slow": {
+        "pauseMs": 500,
+        "description": "Slower pace for learning",
+        "speedMultiplier": 0.75
+      },
+      "natural": {
+        "pauseMs": 0,
+        "description": "Normal speaking pace",
+        "speedMultiplier": 1
+      }
+    },
+    "providers": {
+      "xai": {
+        "enabled": false
+      },
+      "azure": {
+        "enabled": true,
+        "apiKeyEnvVar": "AZURE_SPEECH_KEY",
+        "regionEnvVar": "AZURE_SPEECH_REGION"
+      },
+      "elevenlabs": {
+        "enabled": true,
+        "apiKeyEnvVar": "ELEVENLABS_API_KEY"
+      }
+    },
+    "createdAt": "2026-12-09T03:27:27.260Z",
+    "updatedAt": "2026-12-10T01:56:21.860Z",
+    "podCast": {
+      "Anna": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Guest": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "James": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Local": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Siân": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Driver": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Friend": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Waiter": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Barista": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Diner 1": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Diner 2": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Learner": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Tourist": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Customer": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Narrator": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Assistant": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Bartender": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Neighbour": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Passenger": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Pharmacist": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Cafe Barista": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Receptionist": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Bar Customer 1": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Bar Customer 2": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Bar Customer 3": {
+        "name": "Eleri",
+        "gender": "f",
+        "voiceId": "human_eleri_cym_s"
+      },
+      "Cafe Customer 1": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Cafe Customer 2": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      },
+      "Cafe Customer 3": {
+        "name": "Dan",
+        "gender": "m",
+        "voiceId": "human_dan_cym_s"
+      }
+    },
+    "podCastVoices": 2
+  }
+}
