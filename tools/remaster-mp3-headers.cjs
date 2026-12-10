@@ -154,7 +154,9 @@ const MASTERED_PREFIX = 'mastered/'
 // Clients
 // ---------------------------------------------------------------------------
 
-const s3 = new S3Client({ region: REGION })
+// Wrapped (cs #746·AT): reads R2-first and writes R2+S3, like every live audio client. Unwrapped, a
+// re-master landed in S3 only while Popty kept reading the old bytes from R2.
+const s3 = require('../services/shared/audio-store.cjs').wrapAudioClient(new S3Client({ region: REGION }))
 const sb = process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_KEY
   ? createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_KEY)
   : null
