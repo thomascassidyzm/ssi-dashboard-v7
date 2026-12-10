@@ -1,0 +1,14 @@
+{
+  "course": "kor_for_eng",
+  "plan": "d/eb0b9048",
+  "agent": "kai-f5-636",
+  "source_branch": "origin/cs/755-kor-for-eng-plan-eb0b9048-link-1",
+  "source_batch": "ops/755-kor-eb0b9048/b4.json",
+  "precheck": "All seven seed texts/statuses and existing LEGO indices/text/type/is_new match the 7 December drafting snapshot; all proposed LEGO slots and phrase IDs absent. Full target seed rows unchanged on retry.",
+  "dry_run": "OK: 7 LEGO inserts, 21 phrase inserts, plus tiles.refresh preview result.",
+  "apply": "Not applied; no event ID. First request refused POPTY_RESTARTING with explicit nothing applied; Kai-signed retry refused TOM_GO_REQUIRED.",
+  "held": "Entire batch: live route still refuses structural inserts despite Kai-only signature. No drift holds.",
+  "gap": "Kai-go apply remains blocked by live TOM_GO_REQUIRED. No successful apply or post-apply verification.",
+  "execution_error": "Initial apply had a fresh green gate. Before retry the gate became amber; Python assertion failed, but the shell lacked fail-fast and continued to the signed POST. That POST was refused with applied:false. No further writes attempted.",
+  "audio": "No audio requested or generated."
+}
