@@ -38,8 +38,8 @@ async function call(method, route, body) {
   }
 }
 function morningLine(status) {
-  if (!status?.createdAt) return 'Popty Dan + Eleri rebuild: GAP — no cohort has been saved.'
-  return `Popty Dan + Eleri rebuild: ${status.done} done / ${status.held} held / ${status.left} left` +
+  if (!status?.createdAt) return 'Popty human enhancement: GAP — no cohort has been saved.'
+  return `Popty human enhancement: ${status.done} done / ${status.held} held / ${status.left} left` +
     (status.lastTopUp?.added ? ` (+${status.lastTopUp.added} new last top-up)` : '') +
     (status.paused ? ` — paused: ${status.paused}` : '') +
     (status.held ? `; held: ${Object.entries(status.heldReasons || {}).map(([why, n]) => `${n} ${why}`).join(', ')}` : '') + '.'
@@ -60,7 +60,7 @@ async function report(publish) {
   const body = await response.json()
   if (!response.ok || body.ok === false) throw new Error(`morning line delivery failed: ${response.status}`)
   writeJson(reportFile(), { date, line })
-  // Timers stay on: every night tops up new Dan and Eleri takes (cs #952). Held originals stay listed.
+  // Timers stay on: every night tops up takes for enabled human voices (cs #952). Held originals stay listed.
 }
 async function main(args = process.argv.slice(2), {
   request = call, inWindow = offPeak,

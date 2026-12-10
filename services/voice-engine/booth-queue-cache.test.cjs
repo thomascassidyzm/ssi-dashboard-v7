@@ -58,7 +58,9 @@ const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
   await new Promise((ok) => setImmediate(ok))
   cache.invalidateLanguage('cym') // another artist's take in the same language
   release()
-  assert.strictEqual((await pending).value.n, 'slow')
+  const overtaken = await pending
+  assert.strictEqual(overtaken.value.n, 'slow')
+  assert.strictEqual(overtaken.fresh, false, 'the waiting browser must also know a write overtook this build')
   assert.strictEqual(cache.peekFresh('v'), null, 'a build overtaken by a write is never fresh')
   r = await cache.get('v', async () => ({ n: 'after', recordist: { voiceId: 'v', language: 'cym' } }), { allowStale: true })
   assert.deepStrictEqual([r.value.n, r.fresh], ['slow', false], 'but it is kept for a stale-tolerant read')

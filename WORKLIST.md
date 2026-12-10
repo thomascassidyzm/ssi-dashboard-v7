@@ -69,6 +69,8 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-953 12-04 **Booth microphone choice (cs #953·AO)** — Explicit mic selection, USB-first defaults, exact-track checks and full per-take settings shipped to popty.app (073468ad2). 66 tests pass; served Chromium check reproduces the disabled input before deployment and passes afterwards (simulated microphones, mocked API). Physical NEOM hardware not available to this worker.
 
+- [!] @codex-995 12-04 **Catrin good takes stay recorded (cs #995·AO)** — #988's live redo queue verified empty, Health 217/217 saved; restart/slow-build fixes tested on cs/995-popty-stop-catrin-human-catrinll (73ce74797). Staging API disabled; runtime deployment outstanding.
+
 - [x] @codex-125ap 12-04 **Per-human-voice Resemble option and protected nightly Dan/Eleri raw rebuild** — deployed; Dan/Eleri on, 17,558-clip cohort, guarded 00:30 London batch and 07:00 counts; live smoke 1 rebuilt / 1 held.
 
 - [x] @codex-352 12-08 **Listening bookends through Popty's audio route** — known-slot voice, per-course role reuse and unchanged approval/spend guards; parent #340·AS. Tests written, not run; runtime deployment follows the drain gate.
@@ -107,5 +109,6 @@ item; if it needs detail, **link a doc** (the plans under `docs/`, e.g. `docs/co
 
 - [x] @codex-646 12-09 **Named-voice grants for bookends** — scoped render and link-clip permission, job #646.
 
+- [x] @codex-150 12-09 — Resemble Enhance phone defaults and Popty backlog controls.
 - [x] @codex-136 12-09 — Holmes Resemble worker + resumable Popty nightly coordinator deployed; live take 30.82s (~117/hour), sustained overnight rate unverified.
 - [~] @cs-307at 12-10 **Welsh v2 approved intro media** — #282 method wired into the Popty woven route (welsh-approved-intro.cjs), bulk via course-complete-fill --only intro.

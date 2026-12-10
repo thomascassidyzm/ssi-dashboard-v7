@@ -280,6 +280,9 @@ async function renderClipWithTailRetry(input, deps) {
 
 async function renderClipOnce(input, deps) {
   const req = validate(input)
+  if (req.wovenIntro && (req.role !== 'presentation' || !['cym_nv2_for_eng', 'cym_sv2_for_eng'].includes(req.courseCode))) {
+    throw new RenderRequestError('wovenIntro is only for Welsh v2 presentations', 400, 'WOVEN_SCOPE')
+  }
   // TEXT-MISMATCH WARNING (cs #484·AQ, shared/render-text-mismatch.cjs): read before anything runs, echoed on the answer
   // (dry run and real), never a refusal — the chain below is untouched by it.
   const textMismatch = await textCheck.textMismatchFor(req, input, deps)
@@ -641,7 +644,8 @@ async function rerecord(req, deps) {
  * swap (make-before-break: new object uploaded and HEADed before the row moves; old object kept) are untouched.
  */
 async function approvedCastMove(req, row, deps, refusal) {
-  if (!req.approval || !deps.verifiedApproval || deps.verifiedApproval !== req.approval) throw refusal
+  // No approval token needed any more (Tom 2026-12-09, job #102: no re-record grants); a token sent must still be the verified one.
+  if (req.approval && deps.verifiedApproval !== req.approval) throw refusal
   if (req.voiceId) throw refusal
   if (!deps.castVoice || !deps.rerecordGranted) throw refusal
   const grant = await deps.rerecordGranted({ courseCode: req.courseCode, role: req.role, approval: req.approval, podLine: !!req.podSentenceId })

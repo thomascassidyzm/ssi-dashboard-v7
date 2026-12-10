@@ -1,48 +1,185 @@
 {
   "job": 87,
-  "measuredAt": "2026-12-09T21:18:00Z",
-  "phase": "blocked-runtime-deployment",
+  "measuredAt": "2026-12-09T21:45:38.010602+00:00",
+  "phase": "listing-live-quiet-filled-stitch-staging-only",
   "scope": {
-    "courses": ["cym_nv2_for_eng", "cym_sv2_for_eng"],
-    "seeds": [1003, 1668],
+    "courses": [
+      "cym_nv2_for_eng",
+      "cym_sv2_for_eng"
+    ],
+    "seeds": [
+      1003,
+      1668
+    ],
     "extra": "cym_nv2_for_eng S0314L04 known",
-    "grants": {"north": 195, "south": 196}
+    "grants": {
+      "north": 195,
+      "south": 196
+    }
   },
   "completed": [
     "Recovered job 83 inventory endpoint and mocked tests from d5d4bd240",
     "Rebased recovered change onto deploy/staging, not main",
     "Both mocked inventory tests pass; production-api syntax check passes",
-    "Read existing human-intro-splice, intro-piece-lines and production service configuration"
+    "Read existing human-intro-splice, intro-piece-lines and production service configuration",
+    "Confirmed listing-only promotion already deployed, excluding #67",
+    "Read full live inventories: North 1536, South 1957 LEGOs",
+    "Filled old North S0314L04 quiet with existing PRO library clip after voice-checked fill-only dry-run; write returned linked=1 and contentVersion=0.0.312",
+    "Built scoped wovenIntro mode and bounded API-only stitch CLI; no DB execution of changed code",
+    "Six new unit tests, two inventory tests, fourteen existing intro tests pass; syntax and no-transcribe guard pass"
   ],
   "runtimeEvidence": {
-    "productionHealth": "GET localhost:3470/health: healthy, build 4c973f11c2bd7d5d6dccf12632346cb37938cc0f, root /home/tomcassidy/SSi/ssi-dashboard-v7-clean-prod",
+    "productionHealth": "Live /health served 42d3f6a6e1d2901e38d94c8fb93cf46df3ebc5d1 at 2026-12-09T21:40:37Z; main contains only recovered inventory and progress commits after 4c973f11, excluding grant-door #67",
     "productionUnit": "System popty-production-api.service, User=popty; uses /etc/popty/popty.env",
     "orchestrator": "User popty-orchestrator.service runs from the dev tree on port 3456, not the production API port 3470",
     "staging": "User popty-staging-api.service disabled and inactive; localhost:3490 connection refused",
-    "inventory": "GET localhost:3470/api/production/cym_nv2_for_eng/welsh-woven-audio-slots returned HTTP 404"
+    "inventory": "Both live listing requests succeeded; snapshots saved alongside this file",
+    "intro": "Live dry-run returned INTRO_TEXT_MISMATCH: expected The Welsh for, requested The Cymraeg for"
   },
   "countsThisJob": {
-    "libraryLinked": 0,
+    "libraryLinked": 1,
     "rendered": 0,
     "stitched": 0,
-    "refused": 0,
-    "stillEmpty": null,
+    "refused": 1,
+    "stillEmpty": {
+      "wovenKnownNorth": 1533,
+      "wovenKnownSouth": 1957,
+      "wovenPresentationNorth": 1536,
+      "wovenPresentationSouth": 1957
+    },
     "charactersSpent": 0
   },
   "gaps": [
-    "New endpoint requires a runtime deployment; stopped under the brief's explicit deployment stop condition. No main promotion or production restart performed",
-    "Stitch tool not built or run; existing splice is off and uses The Welsh for, whereas this job requires The Cymraeg for plus an English library piece",
-    "No live woven inventory: remaining counts and identities of the five South LEGOs missing Welsh are unknown",
-    "Old North S0314L04 quiet not filled",
-    "Grants 195/196 not tested or consumed; presentation-role refusal remains untested",
-    "Production intro/debut playback samples not verified",
-    "Watson background URL inaccessible through web tool"
+    "Stitch code is staging-only: latest authorisation promotes ONLY the read-only listing tool. Live route still rejects Cymraeg wording; no bulk fill started before the requested intro pass",
+    "Recorded Cymraeg/is carrier availability not yet verified by the new runtime",
+    "Grant raises are with Tom; no grants filed or changed and no paid renders attempted",
+    "Production round intro/debut playback not verified",
+    "Live South inventory has 13 missing target2 clips, zero missing target1; cannot truthfully identify an alleged set of five",
+    "Watson background URL remained inaccessible through web tool"
   ],
   "resume": [
-    "Serve the landed inventory endpoint through an authorised runtime deployment before attempting the census",
-    "Build and test scoped stitching using the existing human-intro-splice model, recorded The Cymraeg for and is carriers, English library clip and existing Welsh target; land before DB use",
-    "List both courses and identify missing Welsh rows; retain each slot's own known_text",
-    "Run bounded resumable library-first known filling via localhost:3470 render and fill-only link-clip, grants 195/196, course PRO voice checks; include old North quiet",
-    "Use cs-long for long work, commit per-batch progress, verify production round intro/debut audio and report measured totals"
-  ]
+    "Deploy scoped wovenIntro change through an authorised route without #67; first dry-run one LEGO per course",
+    "Run tools/audio/welsh-woven-stitch.cjs --course <course> --limit 25 [--apply] --ledger ops/87-welsh-woven-audio/stitch.jsonl; nextAfter supports --after cursor, restart without cursor after library fills",
+    "Run sustained batches as cs-long; commit ledger after each batch",
+    "After intro pass, fill missing known slots library-first using each own known_text, course PRO voice and grants once raised; re-run stitching for English-library waits",
+    "Refresh inventory and verify production intro/debut round samples"
+  ],
+  "missingWelsh": {
+    "north": [
+      {
+        "legoId": "S1151L02",
+        "targetText": "byddai’n digwydd",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1276L02",
+        "targetText": "ychydig bach yn hirach",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1510L03",
+        "targetText": "rhywle diogel",
+        "missingRoles": [
+          "target1"
+        ]
+      }
+    ],
+    "south": [
+      {
+        "legoId": "S1029L01",
+        "targetText": "dw i’n disgwyl ymlaen at",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1052L02",
+        "targetText": "sgwennu",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1143L01",
+        "targetText": "ma fe’r un peth â",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1271L02",
+        "targetText": "dod gyda ni",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1293L04",
+        "targetText": "cwrdd â fi",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1369L03",
+        "targetText": "ar yr heol",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1444L01",
+        "targetText": "o’n, o’n nhw’n meddwl",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1463L01",
+        "targetText": "rhif fy stafell",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1464L01",
+        "targetText": "ddwedes i rif fy stafell wrthi",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1510L03",
+        "targetText": "rhywle",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1528L03",
+        "targetText": "cadw’r pethau ’na",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1529L02",
+        "targetText": "rhoi eich dwylo lan",
+        "missingRoles": [
+          "target2"
+        ]
+      },
+      {
+        "legoId": "S1534L03",
+        "targetText": "yn y tywydd ofnadw ’ma",
+        "missingRoles": [
+          "target2"
+        ]
+      }
+    ]
+  }
 }

@@ -21,6 +21,15 @@ describe('human voice enhancement option and level floor', () => {
           expect(enhancerForTake({ voiceId, recordingDevice }, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeTypeOf('function')
         }
       }
+      const phone = { voiceId: 'human_phone_new', recordingDevice: 'iPhone Microphone · class:phone' }
+      expect(enhancerForTake(phone, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeTypeOf('function')
+      expect(enhancerForTake({ voiceId: 'azure_phone', recordingDevice: phone.recordingDevice }, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeNull()
+      expect(enhancerForTake({ voiceId: 'human_laptop', recordingDevice: 'capture:phone · class:plugged_in' }, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeNull()
+      options.observeDevice(phone.voiceId, phone.recordingDevice)
+      expect(options.devices()[phone.voiceId]).toBe('phone')
+      options.setOption(phone.voiceId, false)
+      options.observeDevice(phone.voiceId, phone.recordingDevice)
+      expect(enhancerForTake(phone, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeNull()
       const take = { voiceId: 'human_new_voice' }
       expect(enhancerForTake(take, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeNull()
       options.setOption(take.voiceId, true)

@@ -116,6 +116,9 @@ const REACHED_DENSITY = 0.5
 function readInPlace(batchLines, i) {
   const l = batchLines[i]
   if ((l.kind || 'pod') === 'podswap') return false
+  // The out-of-order new-words path is pod-specific. Phrase/seed batches keep
+  // their density test: recorded, missing, recorded is a real one-line gap.
+  if ((l.kind || 'pod') !== 'pod') return true
   if (i === 0) return true
   const prev = batchLines[i - 1]
   return !!prev.recorded && (prev.kind || 'pod') !== 'podswap'

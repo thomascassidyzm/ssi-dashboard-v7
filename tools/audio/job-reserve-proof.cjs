@@ -91,34 +91,15 @@ async function assertions() {
     check('(a6) Tom\'s stop refuses a hold', stopped === 'STOPPED_BY_TOM', stopped)
   }
 
-  // (b) re-record: no grant, an expired grant, a grant for another role, a spent grant — refused; a good one passes.
+  // (b) re-record batches need no grant (Tom 2026-12-09, job #102): with or without a grantId, a re-record hold is held like any other.
   {
     const store = G.memorySpendStore({ name: `b-${Date.now()}`, now })
-    const iso = (ms) => new Date(ms).toISOString()
-    store.rerecordGrants.push(
-      { id: 184, course_code: course, roles: ['target1', 'target2', 'known'], by: 'Tom', why: 'yes 22 Nov', at: iso(T0 - 86400e3), until: iso(T0 + 3 * 86400e3), max_clips: 11000, used: 400, revoked_at: null },
-      { id: 185, course_code: course, roles: null, by: 'Tom', why: 'old', at: iso(T0 - 10 * 86400e3), until: iso(T0 - 86400e3), max_clips: null, revoked_at: null },
-      { id: 186, course_code: course, roles: ['known'], by: 'Tom', why: 'known only', at: iso(T0 - 86400e3), until: iso(T0 + 86400e3), max_clips: null, revoked_at: null },
-      { id: 187, course_code: course, roles: null, by: 'Tom', why: 'spent', at: iso(T0 - 86400e3), until: iso(T0 + 86400e3), max_clips: 5, used: 5, revoked_at: null },
-      { id: 188, course_code: course, roles: null, by: 'Watson', why: 'not Tom', at: iso(T0 - 86400e3), until: iso(T0 + 86400e3), max_clips: null, revoked_at: null })
     const g = guardOn(store, { now })
     const base = { provider: 'cartesia', courseCode: course, job: '#9010', roles: ['target1'], chars: 500 }
     const none = await code(g.reserveJob({ ...base, rerecord: true }))
-    const expired = await code(g.reserveJob({ ...base, rerecord: true, grantId: 185 }))
-    const wrongRole = await code(g.reserveJob({ ...base, rerecord: true, grantId: 186 }))
-    const spent = await code(g.reserveJob({ ...base, rerecord: true, grantId: 187 }))
-    const notTom = await code(g.reserveJob({ ...base, rerecord: true, grantId: 188 }))
-    const good = await code(g.reserveJob({ ...base, rerecord: true, grantId: 184 }))
-    check('(b1) re-record batch with no grant refused', none === 'RERECORD_NOT_PERMITTED', none)
-    check('(b2) expired grant refused', expired === 'RERECORD_NOT_PERMITTED', expired)
-    check('(b3) grant not covering the batch\'s role refused', wrongRole === 'RERECORD_NOT_PERMITTED', wrongRole)
-    check('(b4) spent grant refused', spent === 'RERECORD_NOT_PERMITTED', spent)
-    check('(b5) grant not signed by Tom refused', notTom === 'RERECORD_NOT_PERMITTED', notTom)
-    check('(b6) Tom\'s in-date grant covering the roles is held', good === 'OK', good)
-    let rendered = 0
-    const batchNoGrant = await code(renderBatch({ courseCode: course, job: '#9011', purpose: 'proof', requestedBy: 'proof', items: [{ role: 'target1', text: 'hola', replaceAudioId: '00000000-0000-0000-0000-000000000000' }] },
-      { guard: g, env: ON, renderOne: async () => { rendered++; return { ok: true } }, logger: quiet }))
-    check('(b7) batch route: a replaceAudioId batch with no grant is refused before any line renders', batchNoGrant === 'RERECORD_NOT_PERMITTED' && rendered === 0, `${batchNoGrant}, lines rendered ${rendered}`)
+    check('(b1) re-record batch with no grant is held', none === 'OK', none)
+    const stale = await code(g.reserveJob({ ...base, job: '#9012', rerecord: true, grantId: 185 }))
+    check('(b2) a stale grantId is ignored, not refused', stale === 'OK', stale)
   }
 
   // (c) a clip that would overrun its job's reservation is refused.

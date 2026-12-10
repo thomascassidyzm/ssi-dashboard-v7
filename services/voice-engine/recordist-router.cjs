@@ -93,6 +93,7 @@ const boothActorQueue = require('./booth-actor-queue.cjs')
 const boothRerecord = require('./booth-rerecord.cjs')
 const { createRecentVoices } = require('./booth-recent-voices.cjs')
 const { createSavedQueues } = require('./booth-queue-saved.cjs')
+const { createTakenLines, defaultDir: takenLinesDir } = require('./booth-taken-lines.cjs')
 const takeReview = require('./take-review.cjs')
 const { sharedTakeQualityDrift } = require('./take-quality-drift.cjs')
 const { isRetryableFilingFailure, isUnknownLanguageFiling } = require('../script-take-filing.cjs')
@@ -579,34 +580,11 @@ module.exports = function createRecordistRouter({
     }
     next()
   })
-  // A SAVED TAKE IS RECORDED AT ONCE, WHATEVER BUILD IS SERVED (cs #988, Catrin 2026-12-04): a
-  // stale build is served while a new one is made (cs #409·AO), and one made at 14:46:22 was still
-  // what her Health batch was cut from at 15:03 — four "new words" lines she had saved at
-  // 14:46-14:47 came back as unrecorded and she read them again at 15:15. So every take the server
-  // saved (2xx) is remembered here, and a line taken after the build being served (with a margin
-  // for a take landing while it built) is served as recorded and is never on the re-record card.
-  const takenLines = new Map() // voiceId -> Map(lineId -> savedAtMs)
-  const TAKEN_MARGIN_MS = 60_000
-  const TAKEN_KEEP_MS = 13 * 60 * 60 * 1000 // longer than any stale build is served (booth-queue-cache STALE_MS)
-  function noteTaken(voiceId, lineId) {
-    if (!voiceId || !lineId) return
-    const t = Date.now()
-    if (!takenLines.has(voiceId)) takenLines.set(voiceId, new Map())
-    const m = takenLines.get(voiceId)
-    m.delete(lineId); m.set(lineId, t)
-    for (const [id, at] of m) { if (t - at > TAKEN_KEEP_MS || m.size > 5000) m.delete(id); else break }
-  }
-  /** Line ids taken since the build `got` was made, over every spelling of the voice. */
-  function takenSinceBuild(got, ...voiceIds) {
-    const out = new Set()
-    if (!got || !got.value) return out
-    const since = Date.now() - (got.ageMs || 0) - TAKEN_MARGIN_MS
-    const r = got.value.recordist || {}
-    for (const v of new Set([...voiceIds, r.voiceId, ...(r.spellings || [])].filter(Boolean))) {
-      for (const [id, at] of takenLines.get(v) || []) if (at >= since) out.add(id)
-    }
-    return out
-  }
+  // The receipt outlives a restart just as the cached queue does (#995).
+  // Tests use memory only; production stores receipts alongside saved queues.
+  const takenLines = createTakenLines({ dir: warmPhrasePlan ? takenLinesDir() : null, logger })
+  const noteTaken = takenLines.note
+  const takenSinceBuild = takenLines.sinceBuild
   /** {value: {recordist, queue, setupRow}, fresh, ageMs}, or null for an unknown voice. */
   async function homeQueueFor(voiceIdParam, { allowStale = false } = {}) {
     const t0 = Date.now()
@@ -622,13 +600,14 @@ module.exports = function createRecordistRouter({
     }
     const savedWaitMs = Date.now() - t0
     const got = await boothQueue.get(voiceIdParam, async () => {
+      const readStartedAt = Date.now()
       const recordist = await resolveRecordist(db(), voiceIdParam, {})
       if (!recordist) return null
       const [queue, setupRow] = await Promise.all([
         buildQueue(db(), recordist, { includeRecorded: true }),
         loadSetupRow(recordist.voiceId),
       ])
-      const value = { recordist, queue, setupRow }
+      const value = { recordist, queue, setupRow, readStartedAt }
       // THE RE-RECORD LIST IS PART OF THE BUILD (cs #409·AO): a new build only replaces the old one
       // once its re-record list is ready, so a re-record batch read while it builds is answered from
       // the old build's list at once (measured: 6.3 s when the list was computed on the reader's tap).
@@ -2675,7 +2654,7 @@ module.exports = function createRecordistRouter({
     if (typeof res.on === 'function') {
       res.on('finish', () => {
         if (res.statusCode >= 200 && res.statusCode < 300 && logLine !== '?') noteTaken(req.params.voiceId, logLine) // cs #988
-        logger.log(`[BoothTake]${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''}`)
+        logger.log(`[BoothTake] ${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''}`)
       })
     }
     try {

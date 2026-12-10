@@ -920,6 +920,8 @@ async function renderWithRetry(text, provider, config, maxRetries = 3, ticket = 
     });
     doorStats.providerCalls++;
     doorStats.providerChars += String(text).length;
+    // ~£20 FYI to Tom per run (job #102): never blocks, never throws.
+    require('./shared/tts-run-fyi.cjs').charge({ holdId: require('./shared/chain-context.cjs').jobHold()?.id ?? null, job: door.job || null, course: door.courseCode || config.courseCode || null, provider, chars: String(text).length });
     let sent = false;
     try {
       // One shared slot per provider call (job #394): the process-wide Cartesia cap of 15; a 429 is re-sent under THIS reservation.

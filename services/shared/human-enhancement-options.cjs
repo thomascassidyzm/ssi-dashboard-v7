@@ -15,12 +15,31 @@ function writeJson(file, value) {
   fs.writeFileSync(tmp, JSON.stringify(value, null, 2) + '\n', { mode: 0o660 })
   fs.renameSync(tmp, file)
 }
-function options() { return { ...DEFAULTS, ...readJson(path.join(stateDir(), 'voices.json'), {}) } }
-function isEnabled(voiceId) { return /^human_[a-z0-9_]+$/.test(voiceId || '') && options()[voiceId] === true }
+function devices() { return { human_dan_cym_s: 'phone', human_eleri_cym_s: 'phone', ...readJson(path.join(stateDir(), 'devices.json'), {}) } }
+function options() {
+  return { ...DEFAULTS, ...Object.fromEntries(Object.entries(devices()).map(([id, device]) => [id, device === 'phone'])),
+    ...readJson(path.join(stateDir(), 'voices.json'), {}) }
+}
+function setDevice(voiceId, device) {
+  if (!/^human_[a-z0-9_]+$/.test(voiceId || '') || !['phone', 'other'].includes(device)) throw new Error('a human voice and phone or other device are required')
+  writeJson(path.join(stateDir(), 'devices.json'), { ...devices(), [voiceId]: device })
+  return options()
+}
+function isEnabled(voiceId, recordingDevice) {
+  if (!/^human_[a-z0-9_]+$/.test(voiceId || '')) return false
+  const saved = options()
+  return Object.hasOwn(saved, voiceId) ? saved[voiceId] === true : require('./phone-mastering.cjs').isPhoneCapture(recordingDevice)
+}
+// Learn a phone default from the same capture evidence used by phone mastering. Never overwrite
+// a recordist's declared device or an explicit enhancement choice; capture:phone alone proves neither.
+function observeDevice(voiceId, recordingDevice) {
+  if (/^human_[a-z0-9_]+$/.test(voiceId || '') && !Object.hasOwn(devices(), voiceId)
+      && require('./phone-mastering.cjs').isPhoneCapture(recordingDevice)) setDevice(voiceId, 'phone')
+}
 function setOption(voiceId, enabled) {
   if (!/^human_[a-z0-9_]+$/.test(voiceId || '') || typeof enabled !== 'boolean') throw new Error('a human voice and boolean enabled are required')
-  const next = { ...options(), [voiceId]: enabled }
+  const next = { ...readJson(path.join(stateDir(), 'voices.json'), {}), [voiceId]: enabled }
   writeJson(path.join(stateDir(), 'voices.json'), next)
-  return next
+  return options()
 }
-module.exports = { DEFAULTS, stateDir, readJson, writeJson, options, isEnabled, setOption }
+module.exports = { DEFAULTS, stateDir, readJson, writeJson, options, isEnabled, setOption, devices, setDevice, observeDevice }

@@ -7,7 +7,7 @@ const config = require('../shared/human-enhancement-options.cjs')
 const resources = require('../shared/enhancement-headroom.cjs')
 const { resolveRecordist } = require('./recordist-queue.cjs')
 const { recleanSourceRefusal } = require('../recording-upload-helpers.cjs')
-const BATCH_VOICES = ['human_dan_cym_s', 'human_eleri_cym_s']
+const enabledVoices = () => Object.entries(config.options()).filter(([id, enabled]) => /^human_[a-z0-9_]+$/.test(id) && enabled === true).map(([id]) => id)
 const counts = state => ({ total: state?.items.length || 0,
   done: state?.items.filter(t => t.status === 'done').length || 0,
   held: state?.items.filter(t => t.status === 'held').length || 0,
@@ -34,7 +34,7 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, handleRecor
   const read = () => config.readJson(file(), null)
   const save = state => { state.updatedAt = now().toISOString(); config.writeJson(file(), state) }
   const summary = state => ({ ...counts(state), createdAt: state?.createdAt || null, updatedAt: state?.updatedAt || null,
-    paused: state?.paused || null, lastTopUp: state?.lastTopUp || null, busy, voices: BATCH_VOICES,
+    paused: state?.paused || null, lastTopUp: state?.lastTopUp || null, busy, voices: enabledVoices(),
     heldReasons: (state?.items || []).filter(t => t.status === 'held').reduce((a, t) => ({ ...a, [t.reason]: (a[t.reason] || 0) + 1 }), {}) })
   // Only admins or signed, scoped local agents. Booth links cannot change processing or run a batch.
   router.use(async (req, res, next) => {
@@ -44,16 +44,20 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, handleRecor
     } catch (e) { res.status(500).json({ error: e.message }) }
   })
   router.get('/options', (req, res) => {
-    try { res.json({ voices: config.options(), runtimeEnabled: process.env.POPTY_POST_TRIM_ENHANCE === 'on' }) }
+    try { res.json({ voices: config.options(), devices: config.devices(), runtimeEnabled: process.env.POPTY_POST_TRIM_ENHANCE === 'on' }) }
     catch (e) { res.status(503).json({ error: e.message }) }
   })
   router.put('/options', async (req, res) => {
     try {
-      const { voiceId, enabled } = req.body || {}
-      if (!/^human_[a-z0-9_]+$/.test(voiceId || '') || typeof enabled !== 'boolean') return res.status(400).json({ error: 'human voiceId and boolean enabled required' })
+      const { voiceId, enabled, recordingDevice } = req.body || {}
+      const validChoice = recordingDevice === undefined ? typeof enabled === 'boolean'
+        : ['phone', 'other'].includes(recordingDevice) && enabled === undefined
+      if (!/^human_[a-z0-9_]+$/.test(voiceId || '') || !validChoice) {
+        return res.status(400).json({ error: 'human voiceId and either boolean enabled or recordingDevice (phone/other) required' })
+      }
       const voice = await resolveVoice(getDb(), voiceId)
       if (!voice) return res.status(404).json({ error: 'unknown human voice' })
-      res.json({ voices: config.setOption(voice.voiceId, enabled), runtimeEnabled: process.env.POPTY_POST_TRIM_ENHANCE === 'on' })
+      res.json({ voices: recordingDevice === undefined ? config.setOption(voice.voiceId, enabled) : config.setDevice(voice.voiceId, recordingDevice), devices: config.devices(), runtimeEnabled: process.env.POPTY_POST_TRIM_ENHANCE === 'on' })
     } catch (e) { res.status(500).json({ error: e.message }) }
   })
   router.get('/batch', (req, res) => {
@@ -70,7 +74,7 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, handleRecor
       const known = new Set(state.items.map(t => t.audioId))
       let added = 0
       {
-        for (const voiceId of BATCH_VOICES) {
+        for (const voiceId of enabledVoices()) {
           const voice = await resolveVoice(getDb(), voiceId)
           if (!voice) throw new Error(`unknown voice ${voiceId}`)
           let after = null
@@ -167,4 +171,4 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, handleRecor
 }
 module.exports.counts = counts
 module.exports.rawInput = rawInput
-module.exports.BATCH_VOICES = BATCH_VOICES
+module.exports.enabledVoices = enabledVoices

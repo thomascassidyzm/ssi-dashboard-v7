@@ -73,7 +73,7 @@ describe('refused: everything else stays human-only', () => {
         expect(() => selectProvider({ courseCode: c.course_code, role, language: 'cym', voiceId: BARE_CLONE, explicitProvider: 'cartesia' })).toThrow(/Human-voice/)
       }
       expect(isHumanVoiceSlotBlocked({ courseCode: c.course_code, role: 'presentation', language: 'eng' })).toBe(false)
-      expect(resolveVoice({ course: c, role: 'presentation' }, null).voiceId).not.toBe(ARAN_ENGLISH_CLONE)
+      expect(resolveVoice({ course: c, role: 'presentation' }, null).voiceId).toBe(standIn.ARAN_ENGLISH_PRO_CLONE)
     }
   })
   it('a known-role call that names Welsh, or names nothing, is not the stand-in slot', () => {
