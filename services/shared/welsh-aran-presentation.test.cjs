@@ -69,3 +69,15 @@ describe('Aran woven fallback', () => {
     expect(out.pieces.map(p => p.kind)).toEqual(['fragment','x','joiner','target'])
   })
 })
+
+it('uses the second real Welsh take when the first is a different utterance', async () => {
+  const { buildWovenIntro } = await import('./welsh-woven-intro.cjs')
+  const { normalizeForAudio } = await import('./text-normalize.cjs')
+  const out = await buildWovenIntro({ courseCode: 'cym_nv2_for_eng', role: 'presentation', legoId: 'S0001L01', dryRun: true }, {
+    loadLego: async () => ({ known_text: 'they are', target_text: 'ydyn nhw', target1_audio_id: 'question', target2_audio_id: 'statement', presentation_audio_id: null }),
+    loadClip: async id => ({ id, text: id === 'question' ? 'ydyn nhw?' : 'ydyn nhw', origin: 'human', s3_key: id }),
+    findIntro: async () => null,
+    findTakes: async (voice, texts) => new Map(texts.map(text => [normalizeForAudio(text), { id: text, text, voice_id: voice, origin: 'human', s3_key: text }])),
+  })
+  expect(out.pieces.find(p => p.kind === 'target').audioId).toBe('statement')
+})

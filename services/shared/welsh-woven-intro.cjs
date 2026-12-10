@@ -14,8 +14,18 @@ async function buildWovenIntro(req, deps) {
   if (!COURSES.includes(req.courseCode) || req.role !== 'presentation' || !/^S\d{4}L\d+$/.test(req.legoId || '')) {
     throw new hi.HumanIntroError('wovenIntro is limited to Welsh v2 presentation slots', 400, 'WOVEN_SCOPE')
   }
-  const lego = await deps.loadLego(req.courseCode, req.legoId)
+  let lego = await deps.loadLego(req.courseCode, req.legoId)
   if (!lego) throw new hi.HumanIntroError('LEGO not found', 404, 'NO_LEGO')
+  // Either existing Welsh seat may supply the exact human take. Never strip a
+  // question mark to make a question recording pass for a statement.
+  if (!lego.presentation_audio_id && lego.target2_audio_id) {
+    const first = lego.target1_audio_id ? await deps.loadClip(lego.target1_audio_id) : null
+    if (hi.targetWaitReason(first, lego)) {
+      const second = await deps.loadClip(lego.target2_audio_id)
+      const alternative = { ...lego, target1_audio_id: lego.target2_audio_id }
+      if (!hi.targetWaitReason(second, alternative)) lego = alternative
+    }
+  }
   const table = { [req.courseCode]: { voiceId: HUMAN, fragment: 'The Cymraeg for', joiner: 'is', splice: true, withTarget: true } }
   const cfg = hi.humanIntroConfig(req.courseCode, table)
   let usedClone = false

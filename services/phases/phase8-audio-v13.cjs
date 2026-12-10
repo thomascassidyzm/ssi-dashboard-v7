@@ -6178,7 +6178,7 @@ async function humanIntroForRoute(req) {
     renderEnglish: (text) => renderClip({ courseCode: req.courseCode, role: 'known', language: 'eng', text,
       purpose: req.purpose, requestedBy: req.requestedBy, job: req.job }, buildRenderDeps()),
     loadLego: async (courseCode, legoId) => {
-      const { data, error } = await supabase.from('course_legos').select('lego_id, known_text, target_text, target1_audio_id, presentation_audio_id')
+      const { data, error } = await supabase.from('course_legos').select('lego_id, known_text, target_text, target1_audio_id, target2_audio_id, presentation_audio_id')
         .eq('course_code', courseCode).eq('lego_id', legoId).maybeSingle()
       if (error) throw new Error(`course_legos unreadable: ${error.message}`)
       return data
