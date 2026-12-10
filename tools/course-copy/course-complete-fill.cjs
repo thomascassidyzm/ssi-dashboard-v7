@@ -72,7 +72,13 @@ async function fill({ course, source, apply, maxChars, only, log, concurrency = 
   }
 
   if (only !== 'known' && !out.stopped && WOVEN.includes(course)) {
-    await parallelEach(gaps.filter((x) => x.missing.includes('intro')), concurrency, async (g) => {
+    // Every Welsh v2 LEGO lacking an intro (woven inventory, drafts included) plus the played-round gaps, once each.
+    const inv = await api(`/api/production/${course}/welsh-woven-audio-slots`)
+    const introGaps = new Map(gaps.filter((x) => x.missing.includes('intro')).map((g) => [g.legoId, g]))
+    for (const row of [...((inv.body && inv.body.slots) || []), ...((inv.body && inv.body.oldNorth) || [])]) {
+      if (row.missing.includes('presentation') && row.known_text && !introGaps.has(row.lego_id)) introGaps.set(row.lego_id, { legoId: row.lego_id, knownText: row.known_text })
+    }
+    await parallelEach([...introGaps.values()], concurrency, async (g) => {
       if (out.intro.refused) return
       let r
       // ENHANCER_BUSY: Holmes is mid-inference (one at a time); nothing was stored, so wait and send again.
