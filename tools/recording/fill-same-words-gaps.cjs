@@ -26,7 +26,7 @@ const path = require('path')
 const { evidencePath } = require('../lib/evidence-path.cjs')
 
 const AGENT = 'fill-same-words-gaps-198'
-const CHUNK = 500
+const CHUNK = 100 // edit-batch refuses >100 ops per request (production-api EDIT_BATCH_MAX_OPS, BULK_EDIT 413)
 
 function args(argv) {
   const out = { voice: null, courses: [], apply: false }
