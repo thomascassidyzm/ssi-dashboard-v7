@@ -32,7 +32,7 @@
 import { ref, reactive } from 'vue'
 import { recordingApiBase as apiBase, withBoothKey } from '@/services/recordingApi'
 import { openTakeStore, createTakeStore, createMemoryBackend, DURABLE_TAKES_FEATURE } from '@/services/takeStore'
-import { createUploadConcurrency, inFlightKeys, isTransientStatus, CONCURRENCY_HEADER } from '@/services/uploadConcurrency'
+import { createUploadConcurrency, inFlightKeys, CONCURRENCY_HEADER } from '@/services/uploadConcurrency'
 
 export { DURABLE_TAKES_FEATURE }
 
@@ -69,6 +69,28 @@ function requestDurableStorage() {
     const ask = typeof navigator.storage.persisted === 'function' ? navigator.storage.persisted() : Promise.resolve(false)
     ask.then(already => (already ? true : navigator.storage.persist())).catch(() => {})
   } catch { /* storage API absent or throwing: nothing to ask */ }
+}
+
+/**
+ * PRIVATE / EPHEMERAL STORAGE (cs #631): Safari Private Browsing wipes the take shelf when the tab closes, so
+ * takes not yet on Popty die with it. Safari 17+ private rejects storage.getDirectory() ("unknown transient
+ * reason"); older private modes fail IndexedDB outright; a tiny quota is the same danger elsewhere.
+ * Resolves true when the booth should warn loudly before recording.
+ */
+export async function detectEphemeralStorage() {
+  try {
+    if (typeof navigator === 'undefined') return false
+    if (typeof indexedDB === 'undefined' || !indexedDB) return true
+    const st = navigator.storage
+    if (st && typeof st.getDirectory === 'function') {
+      try { await st.getDirectory() } catch (e) { if (/transient|security|not allowed/i.test(String(e && e.message))) return true }
+    }
+    if (st && typeof st.estimate === 'function') {
+      const { quota } = await st.estimate()
+      if (typeof quota === 'number' && quota > 0 && quota < 150 * 1024 * 1024) return true
+    }
+    return false
+  } catch { return false }
 }
 
 // One tab drains at a time. Two tabs open on the same booth would otherwise
@@ -486,8 +508,9 @@ export function useRecordistQueue(options = {}) {
       const data = await res.json().catch(() => ({}))
       const err = new Error(data.error || `That take did not save (${res.status}).`)
       err.status = res.status
-      // 408/429 are the server saying "later", not a verdict on the bytes.
-      err.deterministic = !isTransientStatus(res.status)
+      // NOTHING IS A VERDICT (cs #631, Tom: "never ever refuse uploads"): the server parks every lasting 4xx
+      // and answers 200, so a non-2xx here means it could not even park the take. Keep it and resend for ever.
+      err.deterministic = false
       throw err
     }
     return res.json()

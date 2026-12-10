@@ -155,7 +155,7 @@ const boothUploadConcurrency = require('./booth-upload-concurrency.cjs')
 
 // How a take's bytes are received (size ceiling, multipart parse, default mime) is in
 // booth-take-upload.cjs, which the sample gate's recorder hash covers (job #575).
-const { parseMultipartTake, DEFAULT_TAKE_MIME } = require('./booth-take-upload.cjs')
+const { parseMultipartTake, DEFAULT_TAKE_MIME, MAX_TAKE_BYTES } = require('./booth-take-upload.cjs')
 const boothParkedTakes = require('./booth-parked-takes.cjs')
 
 /**
@@ -2679,31 +2679,15 @@ module.exports = function createRecordistRouter({
       })
     }
     try {
-      const pack = await resolveAnyPack(req.params.voiceId)
-      const recordist = pack ? null : await recordistOr404(req, res)
-      if (!pack && !recordist) return
-      // THE SETUP-CHECK LOCK (Tom, r-2026-10-07): until an admin approves the
-      // ten-phrase sample, no script take is accepted. 423, with words the
-      // booth can show as they are.
-      if (recordist) {
-        const check = await loadSetupRow(recordist.voiceId)
-        if (setupCheck.locksScript(check)) {
-          return res.status(423).json({
-            error: 'Before the full script, please record and submit your 10-phrase setup check. It opens as soon as it has been approved.',
-            reason: 'setup_check_required',
-            setupCheck: { status: check.status, packVoiceId: setupCheck.packVoiceIdFor(check.voice_id) },
-          })
-        }
-      }
-
       const isMultipart = String(req.headers['content-type'] || '').includes('multipart/form-data')
       // What recorded this take — the recordist's chosen mic and their browser.
       // It was NULL on all 154 archived takes when the clipping was diagnosed,
       // which made "which device, which browser" unanswerable and left a mime
       // string standing in for a code path. The client sends it now.
-      let lineId, text, audioBase64, mimeType, device
+      let lineId, text, audioBase64, mimeType, device, parsedTruncated = false
       if (isMultipart) {
-        const parsed = await parseMultipartTake(req)
+        const parsed = await parseMultipartTake(req, { keepTruncated: true })
+        parsedTruncated = !!parsed.truncated
         lineId = parsed.fields.lineId
         advanceFields = parsed.fields
         text = parsed.fields.text
@@ -2725,8 +2709,7 @@ module.exports = function createRecordistRouter({
         audioBase64 = req.body.audioData
         if (!audioBase64) return res.status(400).json({ error: 'audioData (base64) or a multipart audio part required' })
       }
-      if (!lineId) return res.status(400).json({ error: 'lineId required' })
-      logLine = String(lineId)
+      logLine = String(lineId || '?')
       req.boothMarks('parse')
 
       // STORE, NEVER REFUSE (cs #503): from here on the bytes are in hand, so a lasting 4xx verdict parks the
@@ -2755,6 +2738,27 @@ module.exports = function createRecordistRouter({
               answer(body)
             })
           return res
+        }
+      }
+
+      // WHO / WHETHER checks run only now, AFTER the bytes are in hand and the park wrapper is armed (cs #631):
+      // an unknown voice, a dropped cast or the setup lock parks the take instead of refusing it.
+      if (parsedTruncated) return res.status(413).json({ error: `take exceeds ${MAX_TAKE_BYTES} bytes; first part kept`, reason: 'too_large' })
+      if (!lineId) return res.status(400).json({ error: 'lineId required', reason: 'no_line_id' })
+      const pack = await resolveAnyPack(req.params.voiceId)
+      const recordist = pack ? null : await recordistOr404(req, res)
+      if (!pack && !recordist) return
+      // THE SETUP-CHECK LOCK (Tom, r-2026-10-07): until an admin approves the
+      // ten-phrase sample, no script take is accepted. 423, with words the
+      // booth can show as they are.
+      if (recordist) {
+        const check = await loadSetupRow(recordist.voiceId)
+        if (setupCheck.locksScript(check)) {
+          return res.status(423).json({
+            error: 'Before the full script, please record and submit your 10-phrase setup check. It opens as soon as it has been approved.',
+            reason: 'setup_check_required',
+            setupCheck: { status: check.status, packVoiceId: setupCheck.packVoiceIdFor(check.voice_id) },
+          })
         }
       }
 

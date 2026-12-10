@@ -7,6 +7,10 @@
          that had already been thrown away after three failed tries, and Aran
          finished a ~250-line session unable to tell. The three states below are
          genuinely different things and they must never be worded the same. -->
+    <div v-if="ephemeralStorage" class="ephemeral-warning" role="alert" data-test="ephemeral-warning">
+      <strong>Private browsing: your takes can be lost.</strong>
+      <span>This browser wipes recordings when the tab closes. Open this link in a normal (not Private) window before you record.</span>
+    </div>
     <div class="safety-banner" :class="[safetyBanner.cls, { slim: phase === 'home' && (safetyBanner.cls === 'waiting' || safetyBanner.cls === 'done'), 'live-tall': phase === 'recording' && !queue.persistent.value }]" data-test="safety-banner">
       <strong :title="safetyBanner.detail">{{ safetyBanner.head }}</strong>
       <span>{{ safetyBanner.detail }}</span>
@@ -844,7 +848,10 @@ import { againReopensFiledLine } from '@/composables/boothAgainTarget'
 import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice, rememberedMicDeviceId, rememberMicDeviceId, rememberedMicChoice, rememberMicChoice } from './recordist/booth-settings.js'
 import MicNow from './recordist/MicNow.vue'
 import { realMics, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor, nsTestProfile, realMicLabel, micProcessingWords } from './recordist/mic-guard.js'
-import { useRecordistQueue, DURABLE_TAKES_FEATURE } from '@/composables/useRecordistQueue'
+import { useRecordistQueue, DURABLE_TAKES_FEATURE, detectEphemeralStorage } from '@/composables/useRecordistQueue'
+// cs #631: Safari Private / ephemeral storage loses unsent takes on tab close — warn before recording.
+const ephemeralStorage = ref(false)
+detectEphemeralStorage().then(v => { ephemeralStorage.value = v })
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
 import RawVsProcessed from '@/components/production/autocue/RawVsProcessed.vue'
@@ -4532,6 +4539,7 @@ onDeactivated(() => {
 </script>
 
 <style scoped>
+.ephemeral-warning { background: #b00020; color: #fff; padding: 14px 16px; font-size: 1.05rem; display: flex; flex-direction: column; gap: 4px; }
 .sample-dialog { width: min(600px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); box-sizing: border-box; padding: 1rem; border: 1px solid var(--color-gold, #d4a84b); border-radius: 16px; background: var(--color-void, #0f172a); color: var(--color-paper, #f7f7f2); }
 .sample-dialog::backdrop { background: rgb(0 0 0 / .45); }
 :root[data-theme="light"] .sample-dialog { background: #fff; color: #18202b; }

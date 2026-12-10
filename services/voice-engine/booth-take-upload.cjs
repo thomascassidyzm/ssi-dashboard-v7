@@ -22,7 +22,7 @@ const DEFAULT_TAKE_MIME = 'audio/webm'
  * Kept here rather than pulling in a middleware — this is the only multipart
  * route on the service, and a request-scoped parse cannot leak into others.
  */
-function parseMultipartTake(req) {
+function parseMultipartTake(req, { keepTruncated = false } = {}) {
   return new Promise((resolve, reject) => {
     const busboy = Busboy({ headers: req.headers, limits: { files: 1, fileSize: MAX_TAKE_BYTES } })
     const fields = {}
@@ -38,8 +38,8 @@ function parseMultipartTake(req) {
     })
     busboy.on('error', reject)
     busboy.on('close', () => {
-      if (truncated) return reject(new Error(`take exceeds ${MAX_TAKE_BYTES} bytes`))
-      resolve({ fields, buffer: chunks.length ? Buffer.concat(chunks) : null, mimeType })
+      if (truncated && !keepTruncated) return reject(new Error(`take exceeds ${MAX_TAKE_BYTES} bytes`))
+      resolve({ fields, buffer: chunks.length ? Buffer.concat(chunks) : null, mimeType, truncated })
     })
     req.pipe(busboy)
   })
