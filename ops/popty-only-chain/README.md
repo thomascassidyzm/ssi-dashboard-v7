@@ -109,3 +109,12 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
   'vuol dire' (should be 'quello che') — 6 jury faults at S23, and an unorderable 'Per me un attimo' (S27).
   Jury labels Italian-side faults as side "known" on eng_v5_for_ita — side naming looks inverted for these v5 courses.
 - Evidence: ~/ssi-evidence/ssi-dashboard-v7/popty-only-chain/link5d/ (logs, refused.txt) and …/runs/.
+
+## Revival and next link (10 December 2026, #892·AT)
+
+- #379's completed shadow build and #584's look-ahead were retained. Fresh Popty reads confirm all 30 Chinese shadow seed texts still match #584.
+- Published the current Chinese-speaker course beside the rebuilt first 30, including all returned LEGOs/phrases and existing audio: https://watson-1.tail4968cb.ts.net/d/99b550b5
+- Reproducible snapshot, renderer and verification: `ops/popty-only-chain/revival/`. Current: 91 returned baskets / 877 practice rows; rebuilt: 64 returned baskets / 648 practice rows. Basket counts are not the link-5d stored-LEGO count.
+- Fresh committed `pipeline.cjs stale eng_v5_for_zho`: 28 of 30 built seeds stale under today's inputs. This includes possible legitimate stage/prompt/model changes; it is not itself a replay proof.
+- **Next link 5e, started as #895·AT:** fix replay; prove two consecutive unchanged first-30 builds of both shadow courses have identical content fingerprints and zero new model calls on the second pass, without suppressing genuine invalidation. Verified running on 10 December.
+- Still unproved: deterministic replay, blind L1-ease comparison and the whole-chain acceptance criteria. No live-course writes or promotion in this revival.
