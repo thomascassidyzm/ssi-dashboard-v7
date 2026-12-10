@@ -474,6 +474,7 @@ async function recordAuthorFlags(supabase, courseCode, flags) {
  * reader can find, and the caller degrades that to "no voice configured".
  */
 function resolvePresentationVoiceId(course) {
+  if (require('../shared/human-voice-courses.cjs').isWelshAranPresentationSlot({ courseCode: course.course_code, role: 'presentation', language: course.known_lang })) return require('../shared/aran-clone-standin.cjs').ARAN_ENGLISH_PRO_CLONE
   const cfg = course.voice_config || {}
   const voices = cfg.voices || cfg
   const pres = voices.presentation

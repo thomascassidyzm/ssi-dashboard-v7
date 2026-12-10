@@ -19,6 +19,7 @@ async function buildWovenIntro(req, deps) {
   const table = { [req.courseCode]: { voiceId: HUMAN, fragment: 'The Cymraeg for', joiner: 'is', splice: true, withTarget: true } }
   const cfg = hi.humanIntroConfig(req.courseCode, table)
   let usedClone = false
+  let charsSpent = 0
   const out = await hi.buildHumanIntro(req, {
     ...deps,
     table,
@@ -34,13 +35,21 @@ async function buildWovenIntro(req, deps) {
       const human = new Map([...await deps.findTakes(HUMAN, [text])].filter(([, c]) => c.origin === 'human' && c.voice_id === HUMAN))
       if (human.size) return human
       const clone = new Map([...await deps.findTakes(ARAN_ENGLISH_PRO_CLONE, [text])].filter(([, c]) => c.voice_id === ARAN_ENGLISH_PRO_CLONE))
-      if (clone.size) usedClone = true
+      if (clone.size) { usedClone = true; return clone }
+      // Tom cs190: fill missing English in Aran PRO through the normal chain.
+      if (!req.dryRun && deps.renderEnglish) {
+        const rendered = await deps.renderEnglish(text)
+        charsSpent += rendered.charsSpent || 0
+        const made = new Map([...await deps.findTakes(ARAN_ENGLISH_PRO_CLONE, [text])].filter(([, c]) => c.voice_id === ARAN_ENGLISH_PRO_CLONE))
+        if (made.size) usedClone = true
+        return made
+      }
       return clone
     },
     // A stitch holding clone audio must not be labelled a human recording.
     store: (args) => deps.store({ ...args, origin: usedClone ? 'tts' : 'human' }),
   })
-  return { ...out, source: out.source === 'human-spliced' ? (usedClone ? 'woven-spliced-clone' : 'woven-spliced') : out.source }
+  return { ...out, charsSpent: (out.charsSpent || 0) + charsSpent, source: out.source === 'human-spliced' ? (usedClone ? 'woven-spliced-clone' : 'woven-spliced') : out.source }
 }
 
 module.exports = { buildWovenIntro, COURSES }

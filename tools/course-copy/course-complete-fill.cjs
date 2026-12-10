@@ -48,7 +48,7 @@ async function apiOnce(path, body) {
 
 const summary = (c) => ({ rounds: c.rounds.rounds, withGaps: c.rounds.roundsWithGaps, bySlot: c.rounds.bySlot, courseGaps: c.courseGaps })
 
-async function fill({ course, source, apply, maxChars, only, log }) {
+async function fill({ course, source, apply, maxChars, only, log, concurrency = 4 }) {
   const before = await api(`/api/production/${course}/completeness?source=${source}`)
   if (before.status !== 200) throw new Error(`completeness check failed: ${JSON.stringify(before.body)}`)
   const gaps = before.body.rounds.gaps
@@ -72,19 +72,28 @@ async function fill({ course, source, apply, maxChars, only, log }) {
   }
 
   if (only !== 'known' && !out.stopped && WOVEN.includes(course)) {
-    for (const g of gaps.filter((x) => x.missing.includes('intro'))) {
+    await parallelEach(gaps.filter((x) => x.missing.includes('intro')), concurrency, async (g) => {
+      if (out.intro.refused) return
       const r = await api('/api/audio/render', { courseCode: course, role: 'presentation', legoId: g.legoId, wovenIntro: true,
         text: humanIntroText({ fragment: 'The Cymraeg for', joiner: 'is', withTarget: true }, { known_text: g.knownText, target_text: g.targetText }),
         purpose: PURPOSE, dryRun: !apply })
       log({ step: 'intro', legoId: g.legoId, status: r.status, body: r.body })
-      if (r.status >= 200 && r.status < 300) { out.intro.stitched++; continue }
-      if (r.body.code === 'INTRO_WAITING') { out.intro.waiting.push(`${g.legoId}: ${(r.body.waitingOn || []).map((w) => w.kind).join('+') || r.body.error}`); continue }
-      out.intro.refused = `${g.legoId}: ${r.status} ${r.body.code || r.body.error}`; break
-    }
+      if (r.status >= 200 && r.status < 300) { out.intro.stitched++; return }
+      if (r.body.code === 'INTRO_WAITING') { out.intro.waiting.push(`${g.legoId}: ${(r.body.waitingOn || []).map((w) => w.kind).join('+') || r.body.error}`); return }
+      out.intro.refused = `${g.legoId}: ${r.status} ${r.body.code || r.body.error}`
+    })
   }
 
   const after = await api(`/api/production/${course}/completeness?source=${source}&gaps=0`)
   return { course, source, apply, before: summary(before.body), after: after.status === 200 ? summary(after.body) : after.body, ...out }
+}
+
+async function parallelEach(items, concurrency, fn) {
+  if (!Number.isInteger(concurrency) || concurrency < 1 || concurrency > 16) throw new Error('concurrency must be 1..16')
+  let index = 0
+  await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+    while (index < items.length) await fn(items[index++])
+  }))
 }
 
 async function main() {
@@ -93,8 +102,8 @@ async function main() {
   const fs = require('node:fs')
   const logPath = opt('--log', null)
   const r = await fill({ course: opt('--course'), source: opt('--source'), apply: a.includes('--apply'), maxChars: Number(opt('--max-chars', 60000)),
-    only: opt('--only', null), log: (row) => { if (logPath) fs.appendFileSync(logPath, JSON.stringify({ at: new Date().toISOString(), ...row }) + '\n') } })
+    concurrency: Number(opt('--concurrency', 4)), only: opt('--only', null), log: (row) => { if (logPath) fs.appendFileSync(logPath, JSON.stringify({ at: new Date().toISOString(), ...row }) + '\n') } })
   console.log(JSON.stringify({ ...r, intro: { ...r.intro, waitingCount: r.intro.waiting.length, waiting: r.intro.waiting.slice(0, 30) } }, null, 2))
 }
-module.exports = { fill }
+module.exports = { fill, parallelEach }
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1) })

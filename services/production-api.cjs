@@ -3150,6 +3150,9 @@ app.get('/api/production/:courseCode/presentation/:legoId', async (req, res) => 
         : null,
       authorship,
       audio_id: data?.id || null,
+      voice_id: data?.voice_id || null,
+      origin: data?.origin || null,
+      spliced_from: data?.spliced_from || null,
       duration_ms: data?.duration_ms || null,
       hasAudio: !!data && !isPending
     })

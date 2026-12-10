@@ -77,6 +77,7 @@ const POLICY = Object.freeze([
     ruling: 'Tom 2026-10-12 16:17Z brief; r-2026-10-10-new-phrase-audio-may-render-only (draft cast is not a cast)' },
   { rule: 'intro-tom006', when: `presentation, English known, course in the Tom-006 intro list (${TOM006_INTRO_COURSES.length} courses)`, voice: 'Tom-006',
     ruling: 'r-2026-10-12-ssi-intro-tts-in-cartesia-end; r-2026-10-12-tom-006-is-the-male-english (intros); job #794 list' },
+  { rule: 'intro-aran', when: 'Welsh North/South v1 and v2 English presentation slots', voice: 'Aran PRO, with recorded carriers preferred', ruling: 'Tom cs190 2026-12-10: Aran is definitely doing the intros' },
   { rule: 'intro-charlotte', when: 'presentation, English known, any other course', voice: 'Charlotte (spliced)',
     ruling: 'r-2026-10-11-for-new-voicings-presentation-introduction-clips; r-2026-10-11-intros-are-assembled-by-dice-and' },
   { rule: 'no-ruling', when: 'known or presentation side in a language other than English; a line in a language its role does not speak', voice: 'no answer (existing gates apply)',
@@ -144,6 +145,7 @@ function resolveVoiceUnguarded({ course, role, language = null, gender = null } 
 
   if (role === 'presentation') {
     if (lang !== 'eng') return noRuling(`presentation in ${lang} — no ruling covers a non-English intro voice`)
+    if (require('./human-voice-courses.cjs').isWelshAranPresentationSlot({ courseCode: course.course_code, role, language: lang })) return voice(aranStandIn.ARAN_ENGLISH_PRO_CLONE, 'intro-aran')
     return TOM006_INTRO_COURSES.includes(course.course_code) ? voice(TOM_006, 'intro-tom006') : voice(CHARLOTTE, 'intro-charlotte')
   }
   if (role === 'known') {

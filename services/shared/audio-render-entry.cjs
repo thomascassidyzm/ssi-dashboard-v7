@@ -28,7 +28,6 @@
  * end to end without a provider. Nothing here spends a character on its own.
  */
 const chain = require('./chain-context.cjs')
-const { isWelshV2EnglishPresentationSlot } = require('./human-voice-courses.cjs')
 const spokenWords = require('./clip-spoken-words.cjs')
 const { renderApproverOf, SHAPE: APPROVAL_SHAPE } = require('./aran-pod-grant.cjs')
 const adoptException = require('./adopt-exception.cjs')
@@ -296,9 +295,6 @@ async function renderClipChain(req, deps) {
   if (req.wovenIntro && (req.role !== 'presentation' || !['cym_nv2_for_eng', 'cym_sv2_for_eng'].includes(req.courseCode))) {
     throw new RenderRequestError('wovenIntro is only for Welsh v2 presentations', 400, 'WOVEN_SCOPE')
   }
-  if (req.wovenIntro) {
-    throw new RenderRequestError('Tom cs190: Welsh v2 presentation slots now use Charlotte. Send an English presentation without wovenIntro through the normal splice path.', 409, 'WOVEN_RETIRED')
-  }
   return chain.run(`render:${req.requestedBy}`, async () => {
     if (req.trial) return trialRender(req, deps)
     if (req.adoptS3Key) return adoptPaid(req, deps)
@@ -307,10 +303,7 @@ async function renderClipChain(req, deps) {
     // HUMAN-SPLICED INTROS (Aran 2026-10-27, job #210): a course whose intros are made from a human reader's own takes
     // (voicing-policy humanSplicedIntros) is answered here, before any voice is resolved, and never falls through to a
     // render: a missing piece throws INTRO_WAITING. null = not such a course, so the normal path carries on.
-    // Tom cs190: ordinary v2 presentations now follow Charlotte's library/splice
-    // path. Old woven fill jobs are refused above rather than filling more Aran slots.
-    const charlottePresentation = !req.wovenIntro && isWelshV2EnglishPresentationSlot({ ...req, language: req.language || 'eng' })
-    if (req.role === 'presentation' && deps.humanIntro && !charlottePresentation) {
+    if (req.role === 'presentation' && deps.humanIntro) {
       try {
         const built = await deps.humanIntro(req)
         if (built) return { purpose: req.purpose, requestedBy: req.requestedBy, ...built }
