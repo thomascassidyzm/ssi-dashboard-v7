@@ -1,0 +1,10 @@
+[Unit]
+Description=Monday: dispatch Kai's weekly read-only open-loops review (cs #615·AT)
+
+[Service]
+Type=oneshot
+# Runs the merged tool from origin/main in the shared checkout's git object store, unchanged.
+# Auth: ~/.cs-cron-session (cron fleet identity) — no token on argv.
+ExecStart=/usr/bin/bash -c 'cd %h/SSi/ssi-dashboard-v7-clean && git fetch -q origin main && git show origin/main:tools/reports/kai-weekly-open-loops.cjs > %t/kai-weekly-open-loops.cjs && exec node %t/kai-weekly-open-loops.cjs'
+TimeoutStartSec=5min
+Slice=cs-workers.slice

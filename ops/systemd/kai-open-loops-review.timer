@@ -1,0 +1,11 @@
+[Unit]
+Description=Monday 07:00 UK: Kai's weekly open-loops review (cs #615·AT)
+
+[Timer]
+OnCalendar=Mon *-*-* 07:00:00 Europe/London
+Persistent=true
+AccuracySec=1min
+Unit=kai-open-loops-review.service
+
+[Install]
+WantedBy=timers.target
