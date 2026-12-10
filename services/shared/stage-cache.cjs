@@ -91,4 +91,13 @@ async function cachedCall(spec, { chat, root = ROOT, refresh = false } = {}) {
   return p
 }
 
-module.exports = { ROOT, canonical, sha, stageKey, get, put, cachedCall, resolveModel, stats, fileFor }
+/**
+ * A stage's ACCEPTED answer for a first-attempt key (link 5e): when a downstream gate refuses attempt 0 and a retry
+ * passes, the retry's key depends on the gate's error text, so a replay could not reach it. The accepted answer is
+ * stored against the attempt-0 key — whose inputs fully determine the work — and the caller re-validates it.
+ */
+const resolutionKey = (key) => sha('resolution:' + key)
+function getResolution(key, root = ROOT) { return get(resolutionKey(key), root) }
+function putResolution(key, rec, root = ROOT) { return put(resolutionKey(key), { kind: 'resolution', for: key, ...rec, at: new Date().toISOString() }, root) }
+
+module.exports = { ROOT, resolutionKey, getResolution, putResolution, canonical, sha, stageKey, get, put, cachedCall, resolveModel, stats, fileFor }
