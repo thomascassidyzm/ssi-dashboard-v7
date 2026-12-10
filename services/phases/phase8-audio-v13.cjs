@@ -6175,8 +6175,10 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
 async function humanIntroForRoute(req) {
   if (!humanIntro.humanIntroConfig(req.courseCode)) return null
   const hooks = {
+    renderEnglish: (text) => renderClip({ courseCode: req.courseCode, role: 'known', language: 'eng', text,
+      purpose: req.purpose, requestedBy: req.requestedBy, job: req.job }, buildRenderDeps()),
     loadLego: async (courseCode, legoId) => {
-      const { data, error } = await supabase.from('course_legos').select('lego_id, known_text, target_text, target1_audio_id, presentation_audio_id')
+      const { data, error } = await supabase.from('course_legos').select('lego_id, known_text, target_text, target1_audio_id, target2_audio_id, presentation_audio_id')
         .eq('course_code', courseCode).eq('lego_id', legoId).maybeSingle()
       if (error) throw new Error(`course_legos unreadable: ${error.message}`)
       return data
@@ -6231,7 +6233,8 @@ async function humanIntroForRoute(req) {
       return { linked: !!(data && data.length) }
     },
   }
-  if (req.wovenIntro) return require('../shared/welsh-woven-intro.cjs').buildWovenIntro(req, hooks)
+  // Tom cs190 correction: v2 presentations use Aran's recorded carriers and his PRO clone, never Charlotte.
+  if (require('../shared/welsh-woven-intro.cjs').COURSES.includes(req.courseCode)) return require('../shared/welsh-woven-intro.cjs').buildWovenIntro(req, hooks)
   return humanIntro.buildHumanIntro({ courseCode: req.courseCode, legoId: req.legoId, text: req.text, dryRun: req.dryRun }, hooks)
 }
 

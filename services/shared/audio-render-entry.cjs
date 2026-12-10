@@ -295,6 +295,9 @@ async function renderClipOnce(input, deps) {
 }
 
 async function renderClipChain(req, deps) {
+  if (req.wovenIntro && (req.role !== 'presentation' || !['cym_nv2_for_eng', 'cym_sv2_for_eng'].includes(req.courseCode))) {
+    throw new RenderRequestError('wovenIntro is only for Welsh v2 presentations', 400, 'WOVEN_SCOPE')
+  }
   return chain.run(`render:${req.requestedBy}`, async () => {
     if (req.trial) return trialRender(req, deps)
     if (req.adoptS3Key) return adoptPaid(req, deps)

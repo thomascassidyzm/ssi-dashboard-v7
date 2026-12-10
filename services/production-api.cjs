@@ -418,6 +418,21 @@ const requireSameHost = loopbackOnly(isLoopbackDirectRequest)
 
 // Read-only, precomputed estate coverage; no DB work on requests.
 app.get('/api/admin/voice-coverage', requireAdminOrLoopback, require('./api/voice-coverage.cjs').handler())
+// COURSE COMPLETENESS (cs #115·AT, Tom 2026-12-09): per round, does a cloned course hand the learner every piece its
+// source does — known/target1/target2/intro clips that resolve, BUILD/USE phrases, live pods, bookends, parity tables?
+// Read-only, information not a gate; tools/course-copy/course-complete-fill.cjs fills the gaps through Popty's routes
+// and re-checks here.  ?source=<v1 course> (required) &gaps=0 drops the per-round list.
+app.get('/api/production/:courseCode/completeness', requireAdminOrLoopback, async (req, res) => {
+  const source = String(req.query.source || '')
+  if (!/^[a-z0-9_]+$/.test(source)) return res.status(400).json({ error: 'need ?source=<the course this one was cloned from>' })
+  let pg
+  try {
+    pg = await courseEditConnect()
+    const out = await require('./shared/course-completeness.cjs').run(pg, source, req.params.courseCode)
+    if (req.query.gaps === '0') out.rounds = { ...out.rounds, gaps: undefined }
+    res.json(out)
+  } catch (e) { res.status(500).json({ error: e.message }) } finally { if (pg) pg.end().catch(() => {}) }
+})
 app.get('/api/production/:courseCode/welsh-woven-audio-slots', requireAdminOrLoopback,
   require('./api/welsh-woven-audio-slots.cjs').handler(() => supabaseClient.getClient()))
 
@@ -1677,13 +1692,23 @@ app.patch('/api/courses/:courseCode/platform-status', async (req, res) => {
     if (error) throw error
 
     logger.info(`Updated ${platform} status for ${courseCode}: ${previousStatus} -> ${status}`)
+    // READINESS = COMPLETENESS (cs #115·AT, Tom 2026-12-09): a cloned course moved to beta/released carries its gap list
+    // against its source on the answer — information for the person deciding, never a block (Tom: "more wisdom, less gates").
+    let completeness
+    const cc = require('./shared/course-completeness.cjs')
+    if (['beta', 'released'].includes(normalizedStatus) && cc.SOURCE_OF[courseCode]) {
+      let pg
+      try { pg = await courseEditConnect(); const r = await cc.run(pg, cc.SOURCE_OF[courseCode], courseCode); completeness = { source: r.a, gaps: cc.readinessLines(r) } }
+      catch (e) { completeness = { source: cc.SOURCE_OF[courseCode], error: e.message } } finally { if (pg) pg.end().catch(() => {}) }
+    }
 
     res.json({
       success: true,
       course_code: courseCode,
       platform,
       status,
-      beta_started_at: data[betaColumn]
+      beta_started_at: data[betaColumn],
+      ...(completeness ? { completeness } : {})
     })
   } catch (err) {
     logger.error(`Failed to update platform status for ${req.params.courseCode}:`, err)
@@ -3125,6 +3150,9 @@ app.get('/api/production/:courseCode/presentation/:legoId', async (req, res) => 
         : null,
       authorship,
       audio_id: data?.id || null,
+      voice_id: data?.voice_id || null,
+      origin: data?.origin || null,
+      spliced_from: data?.spliced_from || null,
       duration_ms: data?.duration_ms || null,
       hasAudio: !!data && !isPending
     })

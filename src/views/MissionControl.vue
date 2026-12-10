@@ -82,9 +82,17 @@ function handlePipelineAction({ course, action }) {
   // Actions are handled by the board component via router navigation
 }
 
+// cs #115·AT: a cloned course going beta/live shows what it still lacks against its source (information, not a block).
+function showCompleteness(courseCode, res) {
+  const c = res && res.completeness
+  if (!c) return
+  const lines = c.error ? [`check failed: ${c.error}`] : c.gaps.length ? c.gaps : ['nothing missing']
+  window.alert(`${courseCode} vs ${c.source}:\n` + lines.join('\n'))
+}
+
 async function handleLegacyStatusUpdate({ courseCode, status }) {
   try {
-    await api.course.updatePlatformStatus(courseCode, 'legacy_app', status)
+    showCompleteness(courseCode, await api.course.updatePlatformStatus(courseCode, 'legacy_app', status))
     await loadCourses(true)
   } catch (err) {
     console.error('Failed to update legacy app status:', err)
@@ -94,7 +102,7 @@ async function handleLegacyStatusUpdate({ courseCode, status }) {
 
 async function handleNewAppStatusUpdate({ courseCode, status }) {
   try {
-    await api.course.updatePlatformStatus(courseCode, 'new_app', status)
+    showCompleteness(courseCode, await api.course.updatePlatformStatus(courseCode, 'new_app', status))
     await loadCourses(true)
   } catch (err) {
     console.error('Failed to update new app status:', err)
@@ -104,7 +112,7 @@ async function handleNewAppStatusUpdate({ courseCode, status }) {
 
 async function handleDeployToProduction({ courseCode, platform, status }) {
   try {
-    await api.course.updatePlatformStatus(courseCode, platform, status)
+    showCompleteness(courseCode, await api.course.updatePlatformStatus(courseCode, platform, status))
     await loadCourses(true)
   } catch (err) {
     console.error('Failed to deploy to production:', err)

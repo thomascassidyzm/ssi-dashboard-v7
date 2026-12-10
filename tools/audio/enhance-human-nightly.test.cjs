@@ -4,6 +4,13 @@ const assert = require('node:assert/strict')
 const { main } = require('./enhance-human-nightly.cjs')
 
 const pending = { createdAt: 'today', done: 250, held: 306, left: 17002 }
+test('remote inference bypasses Watson foreground work but respects holds and deploy draining', () => {
+  const { placementBusy } = require('./enhance-human-nightly.cjs')
+  assert.equal(placementBusy('holmes', { busy: true, holdActive: false }, null), false)
+  assert.equal(placementBusy('camberley', { busy: true, holdActive: true }, null), true)
+  assert.equal(placementBusy('holmes', { busy: false, holdActive: false }, { since: 'now' }), true)
+  assert.equal(placementBusy(undefined, { busy: true, holdActive: false }, null), true)
+})
 test('the nightly waits through capacity deferrals then resumes without exiting as failed', async () => {
   const responses = [pending,
     { ...pending, deferred: true, paused: 'Background enhancement yielded: ram reserve below 3 GiB' },

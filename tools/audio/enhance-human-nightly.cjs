@@ -14,6 +14,17 @@ const { readJson, writeJson } = require('../../services/shared/human-enhancement
 const { readDraining, drainState } = require('../../services/shared/work-stamp.cjs')
 const CALL = path.join(__dirname, '../agent-admin/call.cjs')
 const reportFile = () => path.join(os.homedir(), '.local/state/popty-enhancement-report.json')
+function foregroundBusy() {
+  const state = drainState({ foregroundOnly: true })
+  const remote = readJson(path.join(os.homedir(), '.local/share/popty/resemble-enhance/0.0.1-cpu-v1/remote.json'), {})
+  return placementBusy(remote.host, state, readDraining())
+}
+function placementBusy(host, state, draining) {
+  if (draining) return true
+  // Remote inference does not compete with Watson's foreground model work.
+  // Explicit holds, deploy draining and the API's per-take resource checks remain.
+  return ['holmes', 'camberley'].includes(host) ? state.holdActive : state.busy
+}
 async function call(method, route, body) {
   const args = [CALL, '--key', 'kai', '--agent', 'kai-popty-125ap-nightly', method, `/api/recording/enhancement${route}`]
   if (body) args.push(JSON.stringify(body))
@@ -53,7 +64,7 @@ async function report(publish) {
 }
 async function main(args = process.argv.slice(2), {
   request = call, inWindow = offPeak,
-  foregroundBusy = () => readDraining() || drainState({ foregroundOnly: true }).busy,
+  foregroundBusy: isBusy = foregroundBusy,
   wait = ms => new Promise(resolve => setTimeout(resolve, ms)),
 } = {}) {
   if (args.includes('--report')) return report(args.includes('--publish'))
@@ -66,7 +77,7 @@ async function main(args = process.argv.slice(2), {
     // Foreground work and pending deploys take precedence, including the booth's quiet window.
     // Our own completed take must not impose a five-minute wait on the next batch take.
     let waitMs = 60_000
-    if (foregroundBusy()) {
+    if (isBusy()) {
       console.log('Yielding to foreground work or deployment')
     } else {
       const status = await request('POST', '/batch/next', interactive ? { interactive: true } : {})
@@ -78,5 +89,5 @@ async function main(args = process.argv.slice(2), {
     await wait(waitMs)
   } while (inWindow())
 }
-module.exports = { morningLine, call, main }
+module.exports = { morningLine, call, main, placementBusy }
 if (require.main === module) main().catch(e => { console.error(e.message); process.exitCode = 1 })

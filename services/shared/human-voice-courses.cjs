@@ -118,8 +118,17 @@ function isHumanVoiceCourse(courseCode) {
  */
 function isHumanVoiceSlotBlocked({ courseCode, role, language } = {}) {
   if (!isHumanVoiceCourse(courseCode)) return false
+  if (isWelshAranPresentationSlot({ courseCode, role, language })) return false
   if (isWelshEnglishKnownSlot({ courseCode, role, language })) return false
   return !require('./aran-clone-standin.cjs').isCloneStandInSlot({ courseCode, role, language })
+}
+
+// Tom 2026-12-10, cs190: v1/v2 presentation slots use Aran through the
+// ordinary English intro chain. This does not open Welsh speech or bulk TTS.
+function isWelshAranPresentationSlot({ courseCode, role, language } = {}) {
+  return ['cym_n_for_eng', 'cym_s_for_eng', 'cym_nv2_for_eng', 'cym_sv2_for_eng'].includes(courseCode)
+    && role === 'presentation'
+    && ['eng', 'en'].includes(String(language || '').trim().toLowerCase().split(/[-_]/)[0])
 }
 
 /**
@@ -208,6 +217,7 @@ module.exports = {
   HUMAN_VOICE_TARGET_LANGS,
   isHumanVoiceCourse,
   isHumanVoiceSlotBlocked,
+  isWelshAranPresentationSlot,
   isWelshEnglishKnownSlot,
   hasRenderableSlot,
   isHumanVoiceLang,

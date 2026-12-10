@@ -4,7 +4,7 @@
 // writes a NEW row carrying the same lego_id and repoints the LEGO, keeping the old row (make-before-break),
 // so a LEGO can own several presentation rows. Reading by lego_id with maybeSingle() then errored
 // ("multiple (or no) rows returned") — job #978, fin_for_eng's 687 as-in intros. Read the link first.
-const COLS = 'id, text, s3_key, duration_ms'
+const COLS = 'id, text, s3_key, duration_ms, voice_id, origin, spliced_from'
 
 async function loadPresentationClip(db, courseCode, legoId) {
   const { data: lego, error: legoErr } = await db.from('course_legos')
