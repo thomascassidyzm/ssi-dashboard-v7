@@ -185,7 +185,13 @@ function errorsOf(json) {
       for (const r of v.rejects || []) out.push(`${v.lego_id || ''} refused BUILD row "${r.target}" (${r.class}${r.detail ? ' ' + r.detail : ''}) — ${v.hint || ''}`.trim())
       for (const p of v.failing_phrases || []) out.push(`${v.lego_id || ''} phrase "${p}" does not contain the LEGO target "${v.lego_target}" — ${v.hint || ''}`.trim())
       if (v.type === 'build_template' && !(v.rejects || []).length && v.hint) out.push(`${v.lego_id}: ${v.recombining}/${v.required} BUILD rows recombine earlier LEGOs — ${v.hint}`)
+      // A phrase-level ZUT collision is not an error: the server HOLDS OUT the colliding rows and reports them under
+      // warnings — then the basket fails its floor ("BUILD: need 3+, got 0") with no word about why (link 5e, ita S4
+      // "puoi …": nine attempts refused on the floor). The retry must see which prompts collided and with what, so it
+      // can CONSOLIDATE to the existing target or DIFFERENTIATE the known prompt; the gate itself is unchanged.
+      if (v.type === 'zut_phrase') for (const c of v.collisions || []) out.push(`ZUT: known "${c.known}" already maps to "${c.existing_target}" (S${c.existing_seed}); your row gave "${c.new_target}", so it was held out and does not count toward the floor — reuse "${c.existing_target}" for that prompt or choose a different known prompt`)
       for (const k of ['errors', 'violations', 'details']) if (v[k]) walk(v[k])
+      for (const w of v.warnings || []) if (w && w.type === 'zut_phrase') walk(w)
     }
   }
   walk(json)
@@ -335,5 +341,5 @@ async function buildSeed(course, seed, inventory, opts = {}) {
   return { seed_number: seed.seed_number, status: 'failed', errors, keys, hits, trail }
 }
 
-module.exports = { STAGE_VERSION, PROMPT_VERSION, api, translateSeed, buildSeed, decomposeKey, relevantInventory, promptInventory, tokens,
+module.exports = { STAGE_VERSION, PROMPT_VERSION, api, errorsOf, translateSeed, buildSeed, decomposeKey, relevantInventory, promptInventory, tokens,
   decomposePrompt, translatePrompt, parseJson, sides, fillTarget }

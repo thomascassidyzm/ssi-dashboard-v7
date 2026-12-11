@@ -122,5 +122,5 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
 - Invalidation (read-only key check): changing S20 re-keys S20 + S27 only; changing S3 (an opening LEGO) re-keys 3-30 by design.
 - eng_v5_for_ita NOT accepted: before 91af7d80… (18 stale of 30); S1-3 rebuilt, S4 ("puoi ripeterlo") refused on 9
   fresh runs (0 BUILD rows → law_floor / DEBUT_WITHOUT_PRACTICE / recombination). Generator gap, not replay. Shadow now
-  e90d0310…: S1-3 new, S4-30 older content. No Italian snapshot was taken beyond link 5d's run records.
+  e90d0310…: S1-3 new, S4-30 older content. The pre-5e Italian content is preserved: #584 item2/content.json and audio.json hold Italian 1-30 alongside Chinese, and item2/lookahead.md was published.
 - Evidence: ~/ssi-evidence/ssi-dashboard-v7/popty-only-chain/link5e/ (per-pass logs, stale/fp files) and …/runs/.
