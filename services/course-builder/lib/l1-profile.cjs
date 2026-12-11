@@ -290,7 +290,29 @@ function profileHookText(profile) {
     ...top(profile.understanding_hazards, 8).map((h) => `- ${h.label} (weight ${h.weight}): ${h.why || ''}`),
     'Pronunciation hazards — keep early phrases short where these cluster:',
     ...top(profile.pronunciation_hazards, 6).map((h) => `- ${h.label} (weight ${h.weight})`),
+    ...spokenPromptRules(profile),
   ].join('\n')
+}
+
+/**
+ * The known-side prompt rules the profile already holds, for languages whose profile says a yes/no question keeps
+ * statement word order (link 5e, eng_v5_for_ita S3/S4: the generator never saw these rules, wrote practice row
+ * "puoi ripetere piano" → "you can repeat slowly" beside the seeds' "Puoi …?" = "Can you …?", and every later
+ * "can you …" row was held out by phrase ZUT). Prompts are SPOKEN: a '?' is not heard, so one such prompt must keep
+ * one reading course-wide. Only emitted when the profile declares that question rule, so other courses' keys hold.
+ */
+function spokenPromptRules(profile) {
+  const g = (profile.known_side && profile.known_side.glossRules) || {}
+  if (!g.questions || !/declarative word order|intonation/i.test(g.questions)) return []
+  return [
+    `Known-side prompt rules (${profile.known_lang} profile):`,
+    `- questions: ${g.questions}`,
+    ...(g.pro_drop ? [`- pro_drop: ${g.pro_drop}`] : []),
+    '- Prompts are spoken: the learner hears no question mark, so a yes/no question and the statement with the same words',
+    '  are ONE prompt with ONE target. Where the seeds use such a prompt as a question, every phrase giving that prompt',
+    '  gives the question target; never also write the statement reading of it. If a statement is genuinely needed, give it',
+    '  different spoken words (an explicit subject allowed by the rules above, or other words), never the same prompt.',
+  ]
 }
 
 /** seed-stages hooks for a course: { profile, version } from the committed profile (no-ops when absent). */
@@ -303,4 +325,4 @@ function hooksFor(course) {
 
 module.exports = { thinLevels, MIN_LEVEL_HABITS, STAGE_VERSION, KNOWN_PROMPT_VERSION, PAIR_PROMPT_VERSION, CLIFFS, LEVELS, PROFILE_DIR, KNOWN_DIR, TEACHER,
   knownPrompt, pairPrompt, generateKnownProfile, generateProfile, loadKnownProfile, loadProfile, renderContract, writeContract,
-  profileHookText, hooksFor, safeRegex, knownName }
+  profileHookText, spokenPromptRules, hooksFor, safeRegex, knownName }
