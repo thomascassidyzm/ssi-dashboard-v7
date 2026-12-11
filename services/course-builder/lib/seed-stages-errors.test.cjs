@@ -20,3 +20,17 @@ describe('errorsOf', () => {
     expect(errorsOf(body).some((l) => l.includes('noise'))).toBe(false)
   })
 })
+
+describe('reuseHints', () => {
+  const { reuseHints } = require('./seed-stages.cjs')
+  const seed = { seed_number: 4, known_text: 'Puoi ripetere, per favore?', target_text: 'Can you repeat that, please?' }
+  it('names an earlier multi-word LEGO the seed contains on both sides', () => {
+    const h = reuseHints(seed, [{ known_text: 'puoi ripetere', target_text: 'can you repeat that' }, { known_text: 'aspetta', target_text: 'wait' }])
+    expect(h).toHaveLength(1)
+    expect(h[0]).toContain('Reuse "puoi ripetere" = "can you repeat that"')
+  })
+  it('stays silent when only one side matches or the match is a word fragment', () => {
+    expect(reuseHints(seed, [{ known_text: 'puoi ripetere', target_text: 'you can repeat' }])).toEqual([])
+    expect(reuseHints(seed, [{ known_text: 'uoi ripet', target_text: 'an you repeat' }])).toEqual([])
+  })
+})

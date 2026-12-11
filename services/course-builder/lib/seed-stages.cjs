@@ -198,6 +198,26 @@ function errorsOf(json) {
   return [...new Set(out)].slice(0, 40)
 }
 
+/**
+ * Earlier LEGOs that already cover a stretch of this seed, both sides (link 5e, ita S4 "Puoi ripetere, per favore?" after
+ * S3 "Puoi ripetere?"): asked for 4 BUILD + 5 USE per LEGO, the model re-debuted the covered stretch as new LEGOs, whose
+ * phrases collided under ZUT with S3's — nine refusals. A reused LEGO is not new (the write gate skips its phrases), so the
+ * retry is told which ones to reuse. Retry feedback only: the attempt-0 prompt, and so every replay key, is unchanged.
+ */
+function reuseHints(seed, inventory) {
+  const norm = (t) => ' ' + String(t || '').toLowerCase().replace(/[^\p{L}\p{M}'\s]+/gu, ' ').replace(/\s+/g, ' ').trim() + ' '
+  const sk = norm(seed.known_text), st = norm(seed.target_text)
+  const seen = new Set(), out = []
+  for (const l of inventory) {
+    const k = norm(l.known_text), t = norm(l.target_text)
+    if (k.trim().split(' ').length < 2 && t.trim().split(' ').length < 2) continue
+    if (!sk.includes(k) || !st.includes(t) || seen.has(k + '|' + t)) continue
+    seen.add(k + '|' + t)
+    out.push(`Reuse "${l.known_text}" = "${l.target_text}": an earlier seed already teaches it and it covers part of this seed. Make it one LEGO with exactly that known and target; a reused LEGO is not new and needs no BUILD or USE phrases. Write phrases only for the LEGOs that are new in this seed.`)
+  }
+  return out
+}
+
 /** Word tokens of a sentence; Han characters count one each. */
 function tokens(text) {
   const out = new Set()
@@ -320,6 +340,7 @@ async function buildSeed(course, seed, inventory, opts = {}) {
     // Every earlier refusal rides along, not only the last: a retry told only the latest complaint fixes it and breaks
     // an earlier rule again (zho S5: comma-tag stamp → containment → a 'who' row the jury refused, 3 gates in 3 tries).
     if (errors.length) seen.push(...errors.filter((e) => e !== 'Validation failed').map((e) => `(try ${attempt}) ${e}`))
+    if (errors.length && attempt === 1) seen.push(...reuseHints(seed, inventory))
     const res = await stageCache.cachedCall(decomposeSpec(course, seed, inventory, opts, extra, [...new Set(seen)].slice(-60), attempt),
       { chat: opts.chat, refresh: !!opts.refresh })
     keys.push(res.key); if (res.hit) hits++
@@ -341,5 +362,5 @@ async function buildSeed(course, seed, inventory, opts = {}) {
   return { seed_number: seed.seed_number, status: 'failed', errors, keys, hits, trail }
 }
 
-module.exports = { STAGE_VERSION, PROMPT_VERSION, api, errorsOf, translateSeed, buildSeed, decomposeKey, relevantInventory, promptInventory, tokens,
+module.exports = { STAGE_VERSION, PROMPT_VERSION, api, errorsOf, reuseHints, translateSeed, buildSeed, decomposeKey, relevantInventory, promptInventory, tokens,
   decomposePrompt, translatePrompt, parseJson, sides, fillTarget }
