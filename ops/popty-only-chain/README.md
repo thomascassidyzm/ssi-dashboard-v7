@@ -139,3 +139,9 @@ hold-out, floors met) and failed only at write: seed-complete's replace upsert s
 row (stored as a non-debut with no practice) before its phrases are written, and the debut guard refuses it
 (DEBUT_WITHOUT_PRACTICE, 500, fatal). [4,30] still e90d0310 — no partial write. Fix needed in the route on main (upsert
 non-debut, write phrases, then set is_new) plus a Popty restart: outside this link's no-merge/no-deploy brief.
+
+Link 5e landing packet (f4887a37f + route pin): seed-complete writes a non-debut LEGO becoming a debut as LEGO (is_new
+false) → phrases → is_new true; guard untouched; other cases unchanged. Not atomic: a phrase-write failure leaves that
+LEGO non-debut with partial practice, a finalise failure leaves practice written and is_new false — both 500 with the
+LEGO named, both fixed by resubmitting replace=1. Land: merge to main, restart popty-course-builder-api via
+restart-hold. Rollback: revert f4887a37f, same restart. Then, once: ops/popty-only-chain/link5e-ita-continue.sh.
