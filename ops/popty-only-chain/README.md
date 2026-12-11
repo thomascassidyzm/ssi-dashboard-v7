@@ -109,3 +109,18 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
   'vuol dire' (should be 'quello che') — 6 jury faults at S23, and an unorderable 'Per me un attimo' (S27).
   Jury labels Italian-side faults as side "known" on eng_v5_for_ita — side naming looks inverted for these v5 courses.
 - Evidence: ~/ssi-evidence/ssi-dashboard-v7/popty-only-chain/link5d/ (logs, refused.txt) and …/runs/.
+
+## Link 5e (replay) — branch cs/895-popty-only-link-5e-prove-unchang, not merged
+- Diagnosis: link-5d "stale" was genuine (decompose template edited after build; inputs identical, prompt sha differs).
+  Defect 1: a seed built on a retry replayed attempt 0, was refused again, and missed on the retry (key carries the API's
+  error text). Fix: accepted answer stored against the attempt-0 key (stage-cache getResolution/putResolution), replayed
+  through jury + write gate, full loop on any refusal. Defect 2: --refresh re-asked only attempt 0; now every attempt.
+  Test: services/course-builder/lib/seed-stages-replay.test.cjs (4 pass).
+- eng_v5_for_zho 1-30 ACCEPTED: before 4d9499c0…; settle passes rebuilt stale seeds (refusals at S9, S12, S17, S19, S28
+  each needed fresh attempts); passA and passB both 30/30, 35 cache hits, 0 model calls (jury included), fingerprint
+  7f85cbc687a6b8ba… both; stale after 0 of 30.
+- Invalidation (read-only key check): changing S20 re-keys S20 + S27 only; changing S3 (an opening LEGO) re-keys 3-30 by design.
+- eng_v5_for_ita NOT accepted: before 91af7d80… (18 stale of 30); S1-3 rebuilt, S4 ("puoi ripeterlo") refused on 9
+  fresh runs (0 BUILD rows → law_floor / DEBUT_WITHOUT_PRACTICE / recombination). Generator gap, not replay. Shadow now
+  e90d0310…: S1-3 new, S4-30 older content. No Italian snapshot was taken beyond link 5d's run records.
+- Evidence: ~/ssi-evidence/ssi-dashboard-v7/popty-only-chain/link5e/ (per-pass logs, stale/fp files) and …/runs/.
