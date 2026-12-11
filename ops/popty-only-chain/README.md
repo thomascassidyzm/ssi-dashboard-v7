@@ -124,3 +124,9 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
   fresh runs (0 BUILD rows → law_floor / DEBUT_WITHOUT_PRACTICE / recombination). Generator gap, not replay. Shadow now
   e90d0310…: S1-3 new, S4-30 older content. The pre-5e Italian content is preserved: #584 item2/content.json and audio.json hold Italian 1-30 alongside Chinese, and item2/lookahead.md was published.
 - Evidence: ~/ssi-evidence/ssi-dashboard-v7/popty-only-chain/link5e/ (per-pass logs, stale/fp files) and …/runs/.
+
+Link 5e, ita S4 after 87281f41a: the retry feedback confirmed the cause. Every BUILD row "puoi ripetere …" collides under
+phrase-ZUT with S3's "puoi ripetere piano" → "you can repeat slowly": Italian "puoi …" is both "can you …" and "you can …",
+and known normalisation drops the "?". Informed retries then hit DEBUT_WITHOUT_PRACTICE at insert, which is fatal (no
+further retry). Fingerprint over [4,30] stayed e90d0310 throughout, so nothing was partially written. Open: a methodology
+call on how the Italian known side distinguishes question from statement. Seeds 1-3 replay: 7 hits, 0 calls, 272a978c twice.
