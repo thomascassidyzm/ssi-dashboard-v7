@@ -7,6 +7,7 @@
  */
 
 const { Router } = require('express');
+const { writeLegoWithPractice } = require('../lib/debut-write-order.cjs');
 
 // Lib imports
 const { isChinese, getGoldenSeedCount, getLanguageName, checkLegoSyllables } = require('../lib/language-config.cjs');
@@ -2023,30 +2024,37 @@ module.exports = function seedCompleteRoutes(ctx) {
       let droppedBarePhrases = 0;
       const writtenPositions = new Map(); // lego_index -> Set(position), for the replace-mode prune
 
+      // Prior debut flags, so a non-debut row becoming a debut is written phrases-first (lib/debut-write-order.cjs).
+      const priorIsNew = new Map();
+      if (replaceMode) {
+        const { data: priorLegos, error: plErr } = await ctx.supabase.from('course_legos')
+          .select('lego_index, is_new').eq('course_code', course_code).eq('seed_number', seed_number);
+        if (plErr) throw new Error(`Replace prior-LEGO read failed: ${plErr.message}`);
+        for (const l of priorLegos || []) priorIsNew.set(l.lego_index, l.is_new);
+      }
+
       for (const lego of legos) {
         const legoId = `${seedId}L${String(lego.idx).padStart(2, '0')}`;
         const isDuplicate = duplicateLegos.some(d => d.lego_id === legoId);
-
-        const { error: legoError } = await ctx.supabase
-          .from('course_legos')
-          .upsert({
-            course_code,
-            seed_number,
-            lego_index: lego.idx,
-            type: lego.type || 'A',
-            is_new: !isDuplicate,
-            known_text: lego.known,
-            target_text: lego.target,
-            target_text_roman: lego.target_roman || null,
-            components: lego.components || null,
-            status: 'draft',
-            version: 1,
-            last_edit_event_id: eventId,
-          }, { onConflict: 'course_code,seed_number,lego_index' });
-
-        if (legoError) throw new Error(`LEGO insert failed: ${legoError.message}`);
+        const legoRow = {
+          course_code,
+          seed_number,
+          lego_index: lego.idx,
+          type: lego.type || 'A',
+          known_text: lego.known,
+          target_text: lego.target,
+          target_text_roman: lego.target_roman || null,
+          components: lego.components || null,
+          status: 'draft',
+          version: 1,
+          last_edit_event_id: eventId,
+        };
+        // LEGO row, then its phrases, then (only for a non-debut row becoming a debut) the debut flag.
+        const legoWrite = (writePhrases) => writeLegoWithPractice(ctx.supabase, {
+          legoRow, isDuplicate, priorIsNew: priorIsNew.get(lego.idx), writePhrases, eventId, legoId });
 
         if (isDuplicate) {
+          await legoWrite(async () => {});
           skippedDuplicates++;
           console.log(`  ${legoId}: ${lego.known} → ${lego.target} (duplicate, no baskets)`);
           continue;
@@ -2204,7 +2212,8 @@ module.exports = function seedCompleteRoutes(ctx) {
           allPhraseRows = [...allPhraseRows, ...practicePhrases];
         }
 
-        // Insert all phrases
+        // Insert all phrases — inside legoWrite, so the LEGO row is written first and a switching-on debut flag last
+        await legoWrite(async () => {
         if (allPhraseRows.length > 0) {
           allPhraseRows.forEach(r => { r.last_edit_event_id = eventId; });
           writtenPositions.set(lego.idx, new Set(allPhraseRows.map(r => r.position)));
@@ -2239,6 +2248,7 @@ module.exports = function seedCompleteRoutes(ctx) {
           if (phraseError) throw new Error(`Phrase insert failed: ${phraseError.message}`);
           totalPhrases += allPhraseRows.length;
         }
+        });
 
         const buildupInfo = buildupCount > 0 ? ` [${buildupCount} buildup + ${lego.phrases?.length || 0} practice]` : '';
         console.log(`  ${legoId}: ${lego.known} → ${lego.target} (${allPhraseRows.length} phrases${buildupInfo})`);
