@@ -128,5 +128,8 @@ has only one of them. This goes into the L1 profile (pragmatic hazards and habit
 Link 5e, ita S4 after 87281f41a: the retry feedback confirmed the cause. Every BUILD row "puoi ripetere …" collides under
 phrase-ZUT with S3's "puoi ripetere piano" → "you can repeat slowly": Italian "puoi …" is both "can you …" and "you can …",
 and known normalisation drops the "?". Informed retries then hit DEBUT_WITHOUT_PRACTICE at insert, which is fatal (no
-further retry). Fingerprint over [4,30] stayed e90d0310 throughout, so nothing was partially written. Open: a methodology
-call on how the Italian known side distinguishes question from statement. Seeds 1-3 replay: 7 hits, 0 calls, 272a978c twice.
+further retry). Fingerprint over [4,30] stayed e90d0310 throughout, so nothing was partially written. Not a methodology gap (corrected,
+f7ac80045): the conflict is S3's GENERATED practice row, not the seed path, and the owning upstream defect is that the
+decompose prompt never carried the Italian profile's own known-side rules (questions, pro_drop). It now does, plus: prompts
+are spoken, so a question prompt keeps one target and its statement twin is not written. ZUT and floors unchanged.
+Seeds 1-3 replay: 7 hits, 0 calls, 272a978c twice.
