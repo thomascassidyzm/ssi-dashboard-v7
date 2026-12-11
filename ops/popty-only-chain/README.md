@@ -133,3 +133,9 @@ f7ac80045): the conflict is S3's GENERATED practice row, not the seed path, and 
 decompose prompt never carried the Italian profile's own known-side rules (questions, pro_drop). It now does, plus: prompts
 are spoken, so a question prompt keeps one target and its statement twin is not written. ZUT and floors unchanged.
 Seeds 1-3 replay: 7 hits, 0 calls, 272a978c twice.
+
+Link 5e replay6 (after f7ac80045): S3 rebuilt clean under the spoken-prompt rule; S4 then PASSED validation (no ZUT
+hold-out, floors met) and failed only at write: seed-complete's replace upsert switches is_new on for the old S0004L01
+row (stored as a non-debut with no practice) before its phrases are written, and the debut guard refuses it
+(DEBUT_WITHOUT_PRACTICE, 500, fatal). [4,30] still e90d0310 — no partial write. Fix needed in the route on main (upsert
+non-debut, write phrases, then set is_new) plus a Popty restart: outside this link's no-merge/no-deploy brief.
