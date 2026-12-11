@@ -15,3 +15,11 @@ EXPLICIT GAP: exact sentence/metadata and other pod-linked-table parity not esta
 Scope: pods, cast and their visibility diagnosis were kept together. The separate audit/copy of other skipped tables is the next programme item, building on #503 AS (https://watson-1.tail4968cb.ts.net/d/34fa2858). It must use current nightly evidence, preserve hidden-v2 cutover state and existing recordings, obey the add-only and approved-tools rules, and report conflicts rather than overwrite.
 
 Evidence: adjacent live JSON summaries, cast comparison, dry-run settings reports and nightly failure logs. Read routes: /api/pods/{course} and /api/courses/{course}/voice-config via committed tools/agent-admin/call.cjs. Evidence captured 11 December 2026.
+
+## Tom's correction and implementation (same job, 11 December)
+
+The recommendation above to release v2 copies is SUPERSEDED. Tom explicitly requires shared pod pointers, never duplicate pod rows or audio. Implemented the smallest lookup alias in the learner repository: commit 82df0e6fe, branch cs/67-welsh-v2-pod-pointers, https://github.com/thomascassidyzm/ssi-learning-app/commit/82df0e6fe . Both v2 courses resolve original v1 pod ids in main flow, Listening Mode and offline bundles. Visibility and role gates stay intact. Pod bookends and fine-known lookups use v1 too; learner content and progress stay v2. No DB writes. Existing copies untouched.
+
+Tests: 217 relevant tests passed across resolver, listening/cache, API visibility, stored copies and scheduler costs. Two broader failures reproduced with the respective base implementation: edge-copy query-count assertion and generator golden digest. Full details in the learner commit's ops/67-welsh-v2-pod-pointers/PROGRESS.md.
+
+EXPLICIT GAP remains: no deployed phone verification; Q-427 remains open. Learner branch pushed, not merged or deployed. Original queued copy audit cancelled and replaced with Tom's pointer-only instruction; parent/after f11c04cc-56c7-4451-8664-a1a281a7dc10.
