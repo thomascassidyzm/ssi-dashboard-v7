@@ -10900,7 +10900,10 @@ app.post('/api/production/:courseCode/publish-manifest', async (req, res) => {
       // Update export state
       if (supabaseClient.isInitialized()) {
         const supabase = supabaseClient.getClient()
-        await supabase
+        // The error used to be dropped, so a publish showed success while the export state stayed
+        // unpublished (cs #722·AU: the manifest_status CHECK allows alpha/beta/release, not the
+        // 'published' live manifests carry). Report it instead of swallowing it.
+        const { error: stateError } = await supabase
           .from('course_export_states')
           .upsert({
             course_code: courseCode,
@@ -10911,6 +10914,11 @@ app.post('/api/production/:courseCode/publish-manifest', async (req, res) => {
             publish_course_configs_path: result.courseConfigs?.filePath || null,
             publish_apidev_filename: result.apidev?.filename || null
           }, { onConflict: 'course_code' })
+        result.exportStateRecorded = !stateError
+        if (stateError) {
+          result.exportStateError = stateError.message
+          logger.warn(`[PUBLISH] ${courseCode}: export state not recorded: ${stateError.message}`)
+        }
       }
 
       logger.info(`Manifest published for ${courseCode}: v${version}`)
