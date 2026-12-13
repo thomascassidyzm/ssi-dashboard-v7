@@ -17,7 +17,7 @@
   - POS = positions used out of initial, medial, final ÷ 3. One position scores 0.33 and fails.
   - NEIGH = distinct left words + distinct right words ÷ 2n. JUNCT = distinct left-right pairs ÷ n.
 - A variety miss is a basket-level failure. The drop-one-phrase step cannot cure it.
-- Failing reasons across the 32: FRAME 14, NEIGH 12, JUNCT 11, POS 2, stapled opener 2, known-side word 2, duplicate 1, empty set 1. **27 of 32 fail on variety floors and nothing else.**
+- Failing reasons across the 32: FRAME 14, NEIGH 12, JUNCT 11, POS 2, stapled opener 2, known-side word 2, duplicate 1, empty set 1. **26 of 32 fail on variety floors and nothing else**; S385 adds a stapled opener to its variety misses.
 
 ## B: the phrases are sound and the arithmetic cannot be met — 19 sets
 
@@ -59,8 +59,8 @@ Seeds 384, 522 twice, 587, 622, 653.
 
 **After the one retry, a set that meets the counts and passes every per-phrase check is saved with its variety miss recorded, not held.** Variety stays as the rewrite instruction on attempt two and as a reported number; it stops being a door.
 
-- Unblocks **27 of 32** Swedish holds: every set except 384, 441, 493, 518, 538.
-- Of those 27, 18 are B, 4 are A, 5 are C. The nine that are not B would be saved with faults: one grammar fault in S502, three repetitive or bolted-on sets, five from a wrong cut or seed. The variety floors were not catching those faults for what they are; a reader was always going to be needed for them, and the recorded miss tells the reader where to look.
+- Unblocks **26 of 32** Swedish holds: every set except 384, 385, 441, 493, 518, 538.
+- Of those 26, 17 are B, 4 are A, 5 are C. The nine that are not B would be saved with faults: one grammar fault in S502, three repetitive or bolted-on sets, five from a wrong cut or seed. The variety floors were not catching those faults for what they are; a reader was always going to be needed for them, and the recorded miss tells the reader where to look.
 - The narrower alternative, keeping the door and fixing the sums, is to ask FRAME for 3 distinct shapes whatever n is. That unblocks 10 sets and leaves NEIGH, JUNCT and POS holding sound sets such as S530 and S348.
 
 ## Gaps
