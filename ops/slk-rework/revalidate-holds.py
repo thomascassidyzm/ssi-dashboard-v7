@@ -30,6 +30,10 @@ def post(path, body):
 
 
 def live_holds(course):
+    # The hold store is a file on the host running course-builder; from any other worker read it
+    # through GET /api/phrases/held/:course (same records, released keys already dropped).
+    if not os.path.exists(HOLDS):
+        return get(f'/phrases/held/{course}')['holds']
     m = {}
     for line in open(HOLDS, encoding='utf8'):
         if not line.strip():
@@ -82,7 +86,8 @@ def main():
     ap.add_argument('--concurrency', type=int, default=2)
     a = ap.parse_args()
     saved = {s['seed'] for s in get(f'/build/seed-grid/{a.course}')['seeds'] if s.get('legos', 0) > 0}
-    holds = [h for h in live_holds(a.course) if h['seed'] not in saved]
+    holds = [dict(h, seed=int(h['seed']), lego=int(h['lego'])) for h in live_holds(a.course)]
+    holds = [h for h in holds if h['seed'] not in saved]
     if a.seeds:
         want = {int(x) for x in a.seeds.split(',')}
         holds = [h for h in holds if h['seed'] in want]
