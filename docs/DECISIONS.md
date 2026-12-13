@@ -2148,3 +2148,8 @@ Popty; unreadable file = no reserve. A person's one-off call is still never refu
 
 **Tom, 8 Dec:** Popty building is overseen by Tom himself; nothing of Kai's works manager, the build supervisor or allowance pacing stays on main or prod. Reverted from main after #859·AR's revert: ef563e04a (supervisor policy), 1d65927a3 (supervisor in autoResumeTick), 37d9d5caa (Held stage), 033620e6d + 2226a407f (worklist), b9298bfd6 (allowance pacing, `/jobs` read route). Tree is byte-identical to e96f7c41f. Branches `cs/794-kai-works-manager`, `cs/828-794-b-harden-popty-course-build-`, `cs/845-cs-794-ar-link-b-continued-next-`, `cs/871-794-c-land-supervisor-allowance-` are KEPT for Tom and are NOT to be merged, rebased or re-landed by any job or lander; no link A/B/C follow-on is to be dispatched. Not reverted (pre-dates #859, separate from the supervisor): aab81194a cheap build status / zombie-row settle.
 - **Follow-up (cs #887·AR):** aab81194a (cheap build status / zombie-row settle) is reverted too; services/course-builder and services/shared are byte-identical to aab81194a's parent. Nothing from the #794·AR chain remains on main or prod.
+
+## 2026-12-13 — Cost and live-learner facts in CLAUDE.md (cs #186·AV, chain cost-protection-953)
+Tom: people were deciding without knowing the cost. CLAUDE.md now carries a short "Cost and live learners" section
+(builds, live DB limits + nightly copy, never wipe learner data, paid-per-use TTS/LLM, audio on Cloudflare R2 not
+S3, real sends, no tracking SDK). audio-store.cjs's stale "production still reads S3" line corrected.

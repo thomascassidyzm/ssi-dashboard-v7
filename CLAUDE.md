@@ -44,6 +44,19 @@ never a new `.md` explaining the system. Reports to Tom are published, not commi
 - **Never use `@anthropic-ai/sdk`**: LLM calls go through the Claude CLI (`services/shared/claude-cli.cjs`).
 - Preference, not rule: Cartesia over Azure where a Cartesia voice exists; voice config is the course builder's call.
 
+## Cost and live learners (Tom, 2026-12-13: nobody decides without knowing the cost)
+
+- **Builds cost money on Vercel.** We build on our own box; popty.app is built on watson-1 and uploaded prebuilt.
+  Never add a Vercel build, preview or rebuild loop (detail: command-surface `ops/VERCEL-BUILD-GATES.md`).
+- **The DB is the live learners' DB.** Every query Popty runs shares it with real lessons; a long query has crashed
+  it before. Agent logins stop at 5 s per statement and 5 s per lock wait; the owner login is the migration window
+  only (`ops/DB-ROLE-TIMEOUTS.md`). Analysis, stats and estate-wide scans run on the NIGHTLY COPY, not live.
+- **Learner data is never wiped or overwritten**; sweeps only raise or add.
+- **TTS and LLM credits cost per use**: count and price before any bulk run; the render route's spend guard is final.
+- **The learning app's audio is served from Cloudflare R2, not AWS S3** — write new clips where the render route
+  puts them; never point anything new at S3.
+- Anything that emails or messages learners is real. No ad/tracking SDK in anything learners touch.
+
 ## Where work lands
 
 Branch from `origin/main` and land on **`main`** directly (Tom, 2026-10-08; the staging tier is switched off, not

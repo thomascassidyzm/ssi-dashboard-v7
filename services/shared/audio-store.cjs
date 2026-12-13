@@ -2,8 +2,8 @@
  * THE ONE AUDIO-STORE SWITCH — where Popty's audio objects are written and read.
  *
  * Tom's ruling r-2026-11-06-ssi-audio-moves-to-cloudflare-r2 (2026-11-06 01:34Z): NEW SSi audio
- * lands in the Cloudflare R2 bucket `ssi-audio`, not S3. The production learner app still reads
- * S3 (`ssi-audio-stage`) until Tom cuts it over; the staging app already reads R2. So the switch:
+ * lands in the Cloudflare R2 bucket `ssi-audio`, not S3. Staging AND production learner apps now read
+ * R2 (production cut over 2026-11-26, confirmed /d/a66c707a); S3 (`ssi-audio-stage`) is fallback only. The switch:
  *
  *   AUDIO_STORE=dual  (the default)  writes go to R2 FIRST, then S3, and both must succeed;
  *                                    reads go R2 first, S3 on any R2 failure.
