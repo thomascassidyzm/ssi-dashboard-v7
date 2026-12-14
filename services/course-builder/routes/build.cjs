@@ -15,7 +15,8 @@ const { findStuckRedoSeeds } = require('../lib/redo-watchdog.cjs');
 const { liveBlocker, setHold, currentHold, loadOpenEntries, overlapping, enqueueRedo, queueStatus, cancelQueuedRedo, performRedo, drainNow } = require('../lib/redo-queue.cjs');
 const { emitProgress } = require('../../shared/emit-progress.cjs');
 const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
-const { finalizeJob, isProcessAlive, ownsPid, liveBuildersByJobId, builderGone } = require('../lib/build-job-runtime.cjs');
+const { finalizeJob, isProcessAlive, ownsPid, liveBuildersByJobId, builderGone, killProcessTree } = require('../lib/build-job-runtime.cjs');
+const { sessionUsage } = require('../../shared/claude-usage.cjs');
 const { cancelScheduledResumes, humanStopSince } = require('../lib/build-manager.cjs');
 const { alternativeAccount } = require('../../shared/claude-config.cjs');
 const { currentMaxBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
@@ -849,7 +850,36 @@ module.exports = function (ctx) {
     }
   }
 
-  async function startBuildTeamGated(courseCode, { terminal = 'iTerm2', targetSeeds = null, dryRun = false, resumedFrom = null, resumedVia = null, excludeAccounts = [], requestedBy = 'dashboard' } = {}) {
+  async function startBuildTeamGated(courseCode, { terminal = 'iTerm2', targetSeeds = null, dryRun = false, resumedFrom = null, resumedVia = null, excludeAccounts = [], requestedBy = 'dashboard', spendCap = null } = {}) {
+    // NO RUN WITHOUT A SPEND CAP (cs #169·AV, Kai yes 14 Dec, after the 13 Dec weekend drain). A start names a
+    // cap in tokens and/or spawns; there is deliberately NO default. Automatic restarts inherit the first start's
+    // cap and the chain's running totals (run_root, run_tokens_before, run_spawns); a chain already at its cap
+    // does not restart. tokens = input + output + cache writes + cache reads (claude-usage.cjs).
+    let chain = { run_root: null, run_tokens_before: 0, run_spawns: 1 };
+    if (resumedFrom) {
+      const { data: prev } = await ctx.supabase.from('build_jobs').select('id, metadata').eq('id', resumedFrom).maybeSingle();
+      const pm = prev?.metadata || {};
+      if (!spendCap) spendCap = pm.spend_cap || null;
+      chain = {
+        run_root: pm.run_root || resumedFrom,
+        run_tokens_before: pm.run_tokens ?? ((pm.run_tokens_before || 0) + (pm.tokens?.total || 0)),
+        run_spawns: (pm.run_spawns || 1) + 1,
+      };
+    }
+    const capTokens = parseInt(spendCap?.tokens, 10) > 0 ? parseInt(spendCap.tokens, 10) : null;
+    const capSpawns = parseInt(spendCap?.spawns, 10) > 0 ? parseInt(spendCap.spawns, 10) : null;
+    if (!capTokens && !capSpawns && !dryRun) {
+      return { status: 400, body: { ok: false, code: 'SPEND_CAP_REQUIRED', error: `Not starting ${courseCode}: a long run needs a spend cap — send spend_cap {tokens} and/or {spawns}${resumedFrom ? ' (the run being resumed has none; press Start with a cap)' : ''}. Nothing was started.` } };
+    }
+    spendCap = { tokens: capTokens, spawns: capSpawns };
+    if (resumedFrom) {
+      const overTokens = capTokens && chain.run_tokens_before == null ? 'the run\'s tokens so far could not be read'
+        : capTokens && chain.run_tokens_before >= capTokens ? `${chain.run_tokens_before} of ${capTokens} tokens used` : null;
+      const overSpawns = capSpawns && chain.run_spawns > capSpawns ? `${chain.run_spawns - 1} of ${capSpawns} spawns used` : null;
+      if (overTokens || overSpawns) {
+        return { status: 409, body: { ok: false, code: 'SPEND_CAP_REACHED', error: `Not restarting ${courseCode}: spend cap reached (${overTokens || overSpawns}). Press Start with a new cap to continue.` } };
+      }
+    }
     {
       // Guard: one running build per course.
       const { data: existing, error: existingErr } = await ctx.supabase
@@ -912,7 +942,7 @@ module.exports = function (ctx) {
                 current_seed: 0, seeds_completed: 0, total_seeds: targetSeeds ?? null,
                 requested_by: requestedBy, terminal, agent_count: 1, respawn_count: 0,
                 machine_name: ctx.MACHINE_NAME, build_mode: 'build-team',
-                metadata: { queued_at: new Date().toISOString(), queued_by: requestedBy, queued_start: { terminal, targetSeeds, resumedFrom, resumedVia, excludeAccounts, requestedBy } },
+                metadata: { queued_at: new Date().toISOString(), queued_by: requestedBy, queued_start: { terminal, targetSeeds, resumedFrom, resumedVia, excludeAccounts, requestedBy, spendCap } },
               })
               .select('id').single();
             if (qErr) {
@@ -975,7 +1005,7 @@ module.exports = function (ctx) {
       try { seedsAtStart = (await getBuildProgress(ctx, courseCode)).completed; } catch { /* unknown */ }
 
       let jobId;
-      const baseMeta = { seeds_at_start: seedsAtStart, resumed_from: resumedFrom, resumed_via: resumedVia };
+      const baseMeta = { seeds_at_start: seedsAtStart, resumed_from: resumedFrom, resumed_via: resumedVia, spend_cap: spendCap, ...chain };
       if (queuedRow) Object.assign(baseMeta, { queued_at: queuedRow.metadata?.queued_at || null, queued_by: queuedRow.metadata?.queued_by || null });
       // A dry run starts nothing, so it records no 'running' row (one would now block Start).
       if (!dryRun) try {
@@ -1063,7 +1093,7 @@ module.exports = function (ctx) {
         r = await startBuildTeam(j.course_code, {
           terminal: s.terminal || 'headless', targetSeeds: s.targetSeeds ?? j.total_seeds ?? null,
           resumedFrom: s.resumedFrom || null, resumedVia: s.resumedVia || null,
-          excludeAccounts: s.excludeAccounts || [], requestedBy: s.requestedBy || 'build-queue',
+          excludeAccounts: s.excludeAccounts || [], requestedBy: s.requestedBy || 'build-queue', spendCap: s.spendCap || null,
         });
       } catch (e) {
         r = { status: 500, body: { ok: false, error: e.message } };
@@ -1093,6 +1123,7 @@ module.exports = function (ctx) {
         targetSeeds: req.body?.targetSeeds ?? null,
         dryRun: req.body?.dryRun === true,
         requestedBy: req.get('x-dashboard-user') || req.get('x-agent-id') || 'dashboard',
+        spendCap: req.body?.spend_cap || ((req.body?.cap_tokens || req.body?.cap_spawns) ? { tokens: req.body.cap_tokens, spawns: req.body.cap_spawns } : null),
       });
       res.status(r.status).json(r.body);
     } catch (err) {
@@ -1141,7 +1172,7 @@ module.exports = function (ctx) {
       const ok = r.status === 200;
       // 202 = no free build lane: the restart waits in the build queue (cs #110·AR) and the drain starts it.
       // 409 = someone already restarted it by hand: that IS the resume.
-      const state = ok ? 'resumed' : r.status === 202 ? 'queued' : r.body?.code === 'HUMAN_STOPPED' ? 'cancelled' : (r.status === 409 ? 'superseded' : 'failed');
+      const state = ok ? 'resumed' : r.status === 202 ? 'queued' : (r.body?.code === 'HUMAN_STOPPED' || r.body?.code === 'SPEND_CAP_REACHED') ? 'cancelled' : (r.status === 409 ? 'superseded' : 'failed');
       await ctx.supabase.from('build_jobs').update({
         metadata: { ...job.metadata, auto_resume: { ...ar, state, resumed_at: now.toISOString(), resumed_job_id: r.body?.job_id || null, error: (ok || r.status === 202) ? null : (r.body?.error || null) } },
       }).eq('id', job.id);
@@ -1161,6 +1192,17 @@ module.exports = function (ctx) {
         // Give the shell wrapper's own job-done call a moment to land first.
         if (Date.now() - Date.parse(job.started_at || 0) < 60e3) continue;
         await finalizeJob(ctx, job, { reasonIfSilent: 'process_gone', decideResume: decideBuildResume });
+      } else if (job.metadata?.spend_cap?.tokens && job.metadata?.session_id) {
+        // Mid-run token cap (cs #169·AV): a live builder over its run's cap is stopped now, not at its next exit.
+        const used = sessionUsage(job.metadata.session_id);
+        const total = used ? (job.metadata.run_tokens_before || 0) + used.total : null;
+        if (total !== null && total >= job.metadata.spend_cap.tokens) {
+          const detail = `${total.toLocaleString('en-GB')} tokens used of a ${job.metadata.spend_cap.tokens.toLocaleString('en-GB')}-token cap`;
+          console.log(`[BUILD] spend cap ${job.course_code} (${job.id}): ${detail} — stopping`);
+          if (job.metadata.pid) await killProcessTree(job.metadata.pid);
+          await finalizeJob(ctx, job, { forceStop: { stop_reason: 'spend_cap', detail } });
+          results.push({ job_id: job.id, course_code: job.course_code, state: 'stopped_spend_cap' });
+        }
       }
     }
     // Lanes freed by the settles above (or by builds that ended) go to the queue, oldest first.

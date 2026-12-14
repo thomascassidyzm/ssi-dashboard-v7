@@ -31,6 +31,10 @@
  *   ended_early     the orchestrator exited cleanly but the seeds are not all built (often: it
  *                   met held LEGOs and stopped). Restarted a minute later if the run built
  *                   any seed (cs #558), as are background_kill and process_gone.
+ *   spend_cap       the run (the first start and every automatic restart after it) reached the
+ *                   spend cap it was started with (tokens or spawns, cs #169·AV); never restarted
+ *   repeated_failure the same failure (stop_reason + detail) ended two runs in a row; never
+ *                   restarted (cs #169·AV) — a third identical spawn is money for nothing
  */
 
 const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, sept: 8, oct: 9, nov: 10, dec: 11 };
@@ -252,6 +256,10 @@ function describeStop(job, { completed = null, now = new Date() } = {}) {
       return `Stopped${m.stopped_by ? ` by ${m.stopped_by}` : ' by hand'}${job.completed_at ? ` at ${whenUtc(job.completed_at, now)}` : ''}${at}.`;
     case 'process_gone':
       return restartLine(ar, at, now) || `Stopped: the builder process is no longer running${at}. Press Start to continue from where it stopped.`;
+    case 'spend_cap':
+      return `Stopped: spend cap reached${at} — ${m.detail || 'the run used its cap'}. It will not restart by itself; press Start with a new cap to continue.`;
+    case 'repeated_failure':
+      return `Stopped: the same failure twice in a row${at} — ${m.detail || 'repeated failure'}. It will not restart by itself; fix the cause, then press Start.`;
     case 'ended_early':
       return restartLine(ar, at, now) || `Stopped: the builder exited${at} without finishing. Press Start to continue from where it stopped.`;
     default:

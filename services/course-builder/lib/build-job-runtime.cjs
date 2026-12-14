@@ -162,7 +162,29 @@ function ownsPid(ctx, job) {
 // when the run itself built seeds — decideBuildResume (routes/build.cjs) holds that rule (cs #558).
 const RESUMABLE_STOPS = new Set(['usage_limit', 'weekly_pace', 'ended_early', 'background_kill', 'process_gone']);
 
-async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reasonIfSilent = null, decideResume = null } = {}) {
+// SPEND CAP (cs #169·AV, Kai yes 14 Dec). A build-team run carries metadata.spend_cap {tokens, spawns} from its
+// first start through every automatic restart (run_root = the first job; run_tokens_before / run_spawns = what
+// the chain had used before / including this spawn). tokens = input + output + cache writes + cache reads.
+// Pure: returns a reason string when the chain is at or over its cap, else null. Unreadable tokens on a token
+// cap count as over (fail closed: an unknown gauge is never 0).
+function spendCapHit(meta, tokens) {
+  const cap = meta && meta.spend_cap;
+  if (!cap) return null;
+  if (cap.tokens) {
+    if (!tokens) return `tokens for this spawn could not be read against the ${cap.tokens.toLocaleString('en-GB')}-token cap`;
+    const used = (meta.run_tokens_before || 0) + tokens.total;
+    if (used >= cap.tokens) return `${used.toLocaleString('en-GB')} tokens used of a ${cap.tokens.toLocaleString('en-GB')}-token cap`;
+  }
+  if (cap.spawns && (meta.run_spawns || 1) >= cap.spawns) return `${meta.run_spawns || 1} of ${cap.spawns} spawns used`;
+  return null;
+}
+
+// SAME FAILURE TWICE (cs #169·AV): failures a restart cannot fix by waiting. usage_limit / weekly_pace are
+// waits for a reset, not failures, and stay with the resume rules.
+const REPEATABLE_FAILURES = new Set(['crashed', 'ended_early', 'background_kill', 'process_gone']);
+function failureKey(m) { return m && REPEATABLE_FAILURES.has(m.stop_reason) ? `${m.stop_reason}|${m.detail || ''}` : null; }
+
+async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reasonIfSilent = null, decideResume = null, forceStop = null } = {}) {
   if (!job || !['running', 'stalled'].includes(job.status)) return { ok: true, already: job?.status };
   const meta = job.metadata || {};
   const logText = readLogSince(meta.log_file, meta.log_offset);
@@ -175,6 +197,7 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
 
   let outcome = classifyBuildExit({ logText, exitCode, completed, total, pass: job.pass, now });
   if (reasonIfSilent && outcome.stop_reason === 'ended_early') outcome = { ...outcome, stop_reason: reasonIfSilent };
+  if (forceStop) outcome = { status: 'stopped', reset_at: null, limit: null, ...forceStop };
 
   const newMeta = {
     ...meta,
@@ -190,6 +213,29 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
   newMeta.tokens = tokens;
   if (!tokens) newMeta.tokens_note = meta.session_id ? 'transcript not found' : 'spawned before session ids were recorded';
   logSpend({ kind: 'build', label: job.pass || 'build', course: job.course_code, job_id: job.id, account: meta.account || null, session_id: meta.session_id || null, tokens });
+  if (meta.spend_cap) newMeta.run_tokens = tokens ? (meta.run_tokens_before || 0) + tokens.total : null;
+
+  if (outcome.status !== 'complete' && newMeta.stop_reason !== 'spend_cap') {
+    // The same failure as the run this one resumed from: stop, naming it (cs #169·AV).
+    const key = failureKey(newMeta);
+    if (key && meta.resumed_from) {
+      let prev = null;
+      try { prev = (await ctx.supabase.from('build_jobs').select('metadata').eq('id', meta.resumed_from).maybeSingle()).data; } catch { /* unread → no repeat claimed */ }
+      if (prev && failureKey(prev.metadata) === key) {
+        const what = `${newMeta.stop_reason}${newMeta.detail ? ` (${newMeta.detail})` : ''}`;
+        newMeta.repeated = { stop_reason: newMeta.stop_reason, detail: newMeta.detail };
+        newMeta.stop_reason = 'repeated_failure';
+        newMeta.detail = `${what}, the same as the run before (job ${meta.resumed_from})`;
+        outcome = { ...outcome, status: 'stopped', stop_reason: 'repeated_failure', detail: newMeta.detail };
+      }
+    }
+    // Spend cap reached across the run: stop for good, whatever ended this spawn.
+    const capped = newMeta.stop_reason !== 'repeated_failure' && spendCapHit(meta, tokens);
+    if (capped) {
+      Object.assign(newMeta, { stop_reason: 'spend_cap', ended_as: outcome.stop_reason, detail: capped });
+      outcome = { ...outcome, status: 'stopped', stop_reason: 'spend_cap', detail: capped };
+    }
+  }
   if (RESUMABLE_STOPS.has(outcome.stop_reason) && typeof decideResume === 'function') {
     newMeta.auto_resume = decideResume({ ...job, metadata: newMeta }, outcome, now);
   }
@@ -206,4 +252,4 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
   return { ok: true, outcome, job: finished, message: describeStop(finished, { completed, now }) };
 }
 
-module.exports = { RESUMABLE_STOPS, isProcessAlive, killProcessTree, readLogSince, finalizeJob, ownsPid, descendants, jobIdInCmdline, buildersFromProcs, liveBuildersByJobId, builderGone };
+module.exports = { RESUMABLE_STOPS, spendCapHit, failureKey, isProcessAlive, killProcessTree, readLogSince, finalizeJob, ownsPid, descendants, jobIdInCmdline, buildersFromProcs, liveBuildersByJobId, builderGone };
