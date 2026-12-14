@@ -2174,6 +2174,7 @@ module.exports = function createRecordistRouter({
       recordistVoiceId: recordist.voiceId,
       recordistLineId: raw,
       libraryArtistVoiceId: recordist.voiceId,
+      boothMarks: req.boothMarks, // stage times on the [BoothTake] line for known/voiceover takes too (cs #936)
       body: {
         audioData: audioBase64,
         mimeType,
