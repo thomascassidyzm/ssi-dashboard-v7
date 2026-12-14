@@ -126,6 +126,18 @@ function plan() {
  * New words (no clip anywhere) render on the first call. → render.jsonl {text, audioId, source, charsSpent, existing}
  */
 const SASCHA = 'human_sasha_wanasky_deu_at'
+/** One render call; a deploy drain (503 POPTY_RESTARTING: "nothing was rendered, applied or spent: send this same call again")
+ * or a dropped socket is waited out and the SAME call re-sent, at most 15 times. Every other answer is final. */
+async function renderCall(b) {
+  for (let i = 0; ; i++) {
+    let r = null, e = null
+    try { r = await http('POST', '/api/audio/render', b) } catch (err) { e = err }
+    const draining = r && r.status === 503 && (!r.json || r.json.code === 'POPTY_RESTARTING' || !r.json.code)
+    if (!(e || draining) || i >= 15) { if (e) throw e; return r }
+    console.log(`[popty] ${e ? 'network: ' + e.message : 'restarting'} — waiting 2 min, then the same call again`)
+    await new Promise((res) => setTimeout(res, 120000))
+  }
+}
 async function render() {
   const slots = JSON.parse(fs.readFileSync(SLOTS, 'utf8'))
   const texts = [...new Set(slots.map((s) => s[2]))]
@@ -139,7 +151,7 @@ async function render() {
   for (const text of todo) {
     if (n % 50 === 0) await waitGreen()
     let r
-    try { r = await http('POST', '/api/audio/render', body(text, false)) } catch (err) { stop = `network: ${err.message}`; break }
+    try { r = await renderCall(body(text, false)) } catch (err) { stop = `network: ${err.message}`; break }
     let j = r.json || {}, existing = null
     if (!j.ok && j.code === 'EXISTS_IN_LANGUAGE' && Array.isArray(j.existing)) {
       existing = j.existing
@@ -147,7 +159,7 @@ async function render() {
       const clone = existing.find((x) => x.voiceId === CLONE)
       if (sascha || clone) { append(F.render, { text, audioId: (sascha || clone).audioId, source: sascha ? 'donor-human' : 'donor-clone', charsSpent: 0, existing }); n++; continue }
       if (spent + [...text].length > maxChars) { stop = `max-chars ${maxChars} reached (spent ${spent})`; break }
-      try { r = await http('POST', '/api/audio/render', body(text, true)) } catch (err) { stop = `network: ${err.message}`; break }
+      try { r = await renderCall(body(text, true)) } catch (err) { stop = `network: ${err.message}`; break }
       j = r.json || {}
     }
     if (r.status < 200 || r.status > 299 || !j.ok) { stop = `${r.status} ${j.code || ''} ${String(j.error || '').slice(0, 300)} on "${text}"`; append(F.render + '.refused', { text, status: r.status, code: j.code, error: j.error }); break }
