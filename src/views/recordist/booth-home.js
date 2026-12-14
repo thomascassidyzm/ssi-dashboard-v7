@@ -298,6 +298,15 @@ export function nextBatchAfter(tracks, scope, off = new Set()) {
   const at = ordered.findIndex((t) => t.key === scope.track)
   if (at === -1) return null
   const cur = ordered[at]
+  // A SECTIONED SCRIPT CARD IS READ THROUGH BEFORE ANYTHING ELSE (Aran, 2026-12-14, cs #760: "when I click on 'next
+  // batch' after one of the vocab areas for Fred's game, it takes me to a health pod. I would rather have all the vocab
+  // for Fred's game in one card"). On a voiceover card cut by section (Fred's game), Next batch is the next section
+  // with lines left, then any earlier one still owed — even ahead of a started pod — and leaves the card only when done.
+  if (cur.kind === 'voiceover' && isTicked(off, cur.key) && (cur.batches || []).some((b) => b.section)) {
+    const bs = cur.batches || []
+    const stay = bs.find((b) => b.n > scope.batch && usable(cur, b)) || bs.find((b) => b.n < scope.batch && usable(cur, b))
+    if (stay) return { track: cur, batch: stay }
+  }
   // 0. A POD HE HAS STARTED, before the next batch of anything else (Kai, 2026-10-28, job #8·AA):
   //    the end screen's "next batch" is how Dan drifted from Pod 1 into 502 new sentences.
   const pod = ordered.find((t) => t.key !== scope.track && isStartedPod(t) && isTicked(off, t.key))
