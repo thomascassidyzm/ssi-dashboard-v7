@@ -206,6 +206,14 @@ function walkUnspaced(target, legoTarget) {
  */
 const FLOORS = { frame: 0.25, pos: 0.34, neigh: 0.25, junct: 0.40, split: 1.0 };
 const VARIETY_AXES = ['frame', 'pos', 'neigh', 'junct'];
+/**
+ * FLAG BAND, THEN BLOCK (cs #344 correction, Kai 14 Dec 12:38Z: "I don't mind it blocking sometimes!").
+ * Between BLOCK_FLOORS and FLOORS a set is accepted and flagged; below BLOCK_FLOORS it is genuinely
+ * repetitive and blocks as before. With n >= 8 (the capped denominator): FRAME < 0.15 is one matrix shape
+ * stamped across the basket; NEIGH < 0.15 is two or fewer distinct words touching the LEGO on either side;
+ * JUNCT < 0.25 is one junction repeated. POS has no "far below" (one position is 0.33), so it only flags.
+ */
+const BLOCK_FLOORS = { frame: 0.15, neigh: 0.15, junct: 0.25 };
 const VARIETY_N_CAP = 8;
 
 /** POS/NEIGH/JUNCT of one side's walks. Pure. */
@@ -314,8 +322,9 @@ function score(all, { lego, legoTarget = null, legoId = null, expensiveClass = '
   const composite = Object.entries(axes).reduce((a, [k, v]) => a + v * W[k], 0) / tw;
   const floorFails = Object.entries(FLOORS)
     .filter(([k, f]) => (k !== 'split' || splits.length) && axes[k] < f).map(([k]) => k);
-  const varietyFlags = floorFails.filter(k => VARIETY_AXES.includes(k));
-  const blocking = floorFails.filter(k => !VARIETY_AXES.includes(k));
+  const tooThin = (k) => BLOCK_FLOORS[k] != null && axes[k] < BLOCK_FLOORS[k];
+  const varietyFlags = floorFails.filter(k => VARIETY_AXES.includes(k) && !tooThin(k));
+  const blocking = floorFails.filter(k => !VARIETY_AXES.includes(k) || tooThin(k));
   return {
     phrase_count: n, components_excluded: (all || []).length - n,
     frame_ceiling: frameCeiling, instantiable_frames: instantiableFrames,
@@ -398,7 +407,7 @@ const sortForId = (a, b) => (ID_ROLE[a.phrase_role] ?? 9) - (ID_ROLE[b.phrase_ro
   || ((a.position ?? 0) - (b.position ?? 0));
 
 module.exports = {
-  locate, score, scoreBaskets, prepareScoring, withIds, frameSig, walk, matrixClause, skeleton, crossesSplit, FLOORS, VARIETY_AXES, VARIETY_N_CAP, MERGED };
+  locate, score, scoreBaskets, prepareScoring, withIds, frameSig, walk, matrixClause, skeleton, crossesSplit, FLOORS, BLOCK_FLOORS, VARIETY_AXES, VARIETY_N_CAP, MERGED };
 
 if (require.main === module) {
   require('dotenv').config({ quiet: true });

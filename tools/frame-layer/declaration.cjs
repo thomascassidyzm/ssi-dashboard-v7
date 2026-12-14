@@ -55,7 +55,7 @@ const path = require('path');
 const { loadCorpus, knownSideIsEnglish } = require('./corpus.cjs');
 const { deriveJob, prepareJob, splitsForBasket } = require('./derive-seed-job.cjs');
 const { availableVocab, attestedFrames, instantiableFrameSet, expensiveClassFor } = require('./availability.cjs');
-const { score, prepareScoring, frameSig, matrixClause, FLOORS, MERGED } = require('./pattern-diversity.cjs');
+const { score, prepareScoring, frameSig, matrixClause, FLOORS, BLOCK_FLOORS, MERGED } = require('./pattern-diversity.cjs');
 
 const ROOT = path.join(__dirname, '..', '..');
 const DECLARATIONS_DIR = process.env.PHRASE_DECLARATIONS_DIR
@@ -281,10 +281,10 @@ function checkDeclaration(decl, phrases) {
 function rewriteInstructions(s, decl) {
   const out = [];
   const say = {
-    frame: `FRAME ${s.axes.frame.toFixed(2)} < ${FLOORS.frame}: your matrix clauses collapse to ${s.distinct_frames} shape(s) against a declared pool of ${decl.frame_pool.total}. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.`,
+    frame: `FRAME ${s.axes.frame.toFixed(2)} < ${BLOCK_FLOORS.frame} (blocks below this; flagged up to ${FLOORS.frame}): your matrix clauses collapse to ${s.distinct_frames} shape(s) against a declared pool of ${decl.frame_pool.total}. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.`,
     pos: `POS ${s.axes.pos.toFixed(2)} < ${FLOORS.pos}: the LEGO sits in ${s.positions.length} position(s). Put "${decl.lego.known_text}" initially, medially AND finally.`,
-    neigh: `NEIGH ${s.axes.neigh.toFixed(2)} < ${FLOORS.neigh}: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.`,
-    junct: `JUNCT ${s.axes.junct.toFixed(2)} < ${FLOORS.junct}: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together.`,
+    neigh: `NEIGH ${s.axes.neigh.toFixed(2)} < ${BLOCK_FLOORS.neigh} (blocks below this; flagged up to ${FLOORS.neigh}): too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.`,
+    junct: `JUNCT ${s.axes.junct.toFixed(2)} < ${BLOCK_FLOORS.junct} (blocks below this; flagged up to ${FLOORS.junct}): the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together.`,
     split: `SPLIT not crossed: ${(s.splits || []).filter(x => !x.crossed).map(x => `${x.id} ${x.name} — each outcome needs >= 2 distinct known-side skeletons`).join('; ')}.`,
   };
   for (const f of s.floor_failures) if (say[f]) out.push(say[f]);
