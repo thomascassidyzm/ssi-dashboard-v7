@@ -149,7 +149,7 @@ async function main() {
       for (const slot of a.slots) {
         if (linked.has(`${a.role}\u0000${slot.join(':')}`)) continue
         batch.push({ slot, role: a.role, audioId: x.audioId })
-        if (batch.length >= 100) await flush()
+        if (batch.length >= +arg('--batch', 25)) await flush()
       }
     }
     await flush()
