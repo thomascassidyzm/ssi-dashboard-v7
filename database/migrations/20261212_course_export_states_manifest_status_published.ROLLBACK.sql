@@ -1,0 +1,4 @@
+-- Rollback for 20261212_course_export_states_manifest_status_published.sql (cs #747).
+-- Rows already 'published' must be moved first or the narrower CHECK will refuse; choose the value deliberately:
+-- UPDATE public.course_export_states SET manifest_status = 'release' WHERE manifest_status = 'published';
+-- Then drop the widened CHECK and re-add it as ('alpha','beta','release') under the same name (look it up in pg_constraint).
