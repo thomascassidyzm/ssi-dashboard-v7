@@ -69,9 +69,6 @@ const SEED_BATCH_LINES = 100
  */
 const LEGO_BATCH_LINES = 100
 
-/** A sectioned voiceover card (Fred's game) packs whole sections into batches of up to this many lines (cs #792). */
-const VOICEOVER_SECTION_BATCH_LINES = 100
-
 /** The batch size of a track, or 0 for a track that is read whole (a script). */
 function batchSizeOf(key) {
   if (key.startsWith('seed.')) return SEED_BATCH_LINES
@@ -132,16 +129,17 @@ function chunkTrack(key, lines) {
       if (!bySection.has(s)) bySection.set(s, [])
       bySection.get(s).push(l)
     }
-    // WHOLE SECTIONS, PACKED UP TO VOICEOVER_SECTION_BATCH_LINES (Aran, 2026-12-14, cs #792: "too frustrating
-    // recording in batches of just 20"). Consecutive sections join one batch while it stays within the cap; a
-    // section is never split, and one bigger than the cap is a batch of its own. Only sectioned voiceover cards.
-    const out = []
-    for (const sec of bySection.values()) {
-      const last = out[out.length - 1]
-      if (last && last.length + sec.length <= VOICEOVER_SECTION_BATCH_LINES) last.push(...sec)
-      else out.push([...sec])
+    // THE WHOLE CARD IN ONE SET, TWO AT MOST (Aran, 2026-12-14, cs #792: "I asked you to put them all together in one
+    // card, so I'm expecting them to be in one bulk set. maybe two at the most."). Every section before 'Verbs' (the
+    // word areas) is one batch; 'Verbs' and every section after it (verb pairs, then the phrase sets) is the second.
+    // A card with no 'Verbs' section is one batch. Sections stay in game order and are never split.
+    const out = [[], []]
+    let pastWords = false
+    for (const [name, sec] of bySection) {
+      if (/^verbs$/i.test(name)) pastWords = true
+      out[pastWords ? 1 : 0].push(...sec)
     }
-    return out
+    return out.filter((x) => x.length)
   }
   const size = batchSizeOf(key)
   if (!size || lines.length <= size) return [lines]
