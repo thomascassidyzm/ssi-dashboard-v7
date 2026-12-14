@@ -30,6 +30,9 @@ const COURSE = 'deu_at_for_eng'
 const CLONE = 'elevenlabs_LdBQdW1Js3e0AfHdfPRf'
 const AGENT = 'kai-deu-at-t2'
 const PURPOSE = "Kai GO 2026-12-14 11:25Z (cs #477): Sascha's clone voices deu_at target2 where he has no human take"
+// The re-record grant (EXISTS_IN_LANGUAGE door): a kai: token sent from Kai's seat (x-cs-conv from CS_CONV_TOKEN, never argv).
+// Only ever on render; link-clip never carries an approval, so the human-take lock stays on.
+const APPROVAL = 'kai:2026-12-14:Kai GO 11:25Z re-voice deu_at target2 with Sascha clone, keep human takes (cs #477)'
 const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '')
 const DIR = process.env.FILL_DIR || path.join(os.homedir(), 'ssi-evidence/ssi-dashboard-v7/tools/audio/deu-at-t2-clone-fill')
 const SLOTS = process.env.SLOTS_FILE || path.join(__dirname, '../../ops/deu-at-t2-clone-fill/slots-2026-12-14.json')
@@ -43,7 +46,7 @@ const append = (f, o) => fs.appendFileSync(f, JSON.stringify({ at: new Date().to
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d }
 
 async function http(method, p, body) {
-  const r = await fetch(POPTY + p, { method, headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(600000) })
+  const r = await fetch(POPTY + p, { method, headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT, ...(body && body.approval && process.env.CS_CONV_TOKEN ? { 'x-cs-conv': process.env.CS_CONV_TOKEN } : {}) }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(600000) })
   let j; try { j = await r.json() } catch { j = null }
   return { status: r.status, json: j }
 }
@@ -123,7 +126,7 @@ async function render() {
       if (stop) return
       if (spent + [...e.text].length > maxChars) { stop = `max-chars ${maxChars} reached (spent ${spent})`; return }
       let r
-      try { r = await http('POST', '/api/audio/render', { courseCode: COURSE, role: 'target2', text: e.text, voiceId: CLONE, voiceBound: true, purpose: PURPOSE }) } catch (err) { stop = `network: ${err.message}`; return }
+      try { r = await http('POST', '/api/audio/render', { courseCode: COURSE, role: 'target2', text: e.text, voiceId: CLONE, voiceBound: true, purpose: PURPOSE, approval: APPROVAL }) } catch (err) { stop = `network: ${err.message}`; return }
       const j = r.json || {}
       if (r.status < 200 || r.status > 299 || !j.ok) { stop = `${r.status} ${j.code || ''} ${j.error || ''} on "${e.text}"`; append(F.render + '.refused', { text: e.text, status: r.status, code: j.code, error: j.error }); return }
       spent += j.charsSpent || 0; n++
