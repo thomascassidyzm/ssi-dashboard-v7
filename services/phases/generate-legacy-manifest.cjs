@@ -769,7 +769,11 @@ function validateAndCleanManifest(seeds, samples, encouragements, labels = new M
       console.error(`  CRITICAL: ${missing.length} missing samples!`)
       // List EVERY missing text with the seed/LEGO it belongs to, so the slots can be filled
       missing.forEach(m => console.error(`    - ${m.type} [${labels.get(m.seedId || m.introId) || '?'}]: "${m.text}"`))
-      throw new Error(`Legacy export broken: ${missing.length} texts have no sample entry`)
+      // The list goes in the error message too (cs #887): the dialog and any route caller see
+      // exactly which texts need a sample, without needing access to Popty's log.
+      const list = missing.slice(0, 60).map(m => `${m.type} [${labels.get(m.seedId || m.introId) || '?'}] "${m.text}"`)
+      throw new Error(`Legacy export broken: ${missing.length} texts have no sample entry — ${list.join('; ')}` +
+        (missing.length > 60 ? ` (+${missing.length - 60} more in Popty's log)` : ''))
     }
     console.error(`  ✓ No missing samples`)
 
