@@ -286,6 +286,12 @@ async function sweepRedos(ctx, { now = new Date(), deps = {} } = {}) {
       results.push({ batch, course: courseCode, seeds: pending, superseded, ...decision });
       if (decision.action === 'done') { await closeBatch(ctx, courseCode, batch, m.seeds || [], superseded); continue; }
       if (decision.action === 'wait') continue;
+      // A person's Stop on this course since the redo was spawned: no retry (cs #169·AV). Restore instead —
+      // a seed is never left empty — so a stopped course stays stopped.
+      if (decision.action === 'retry') {
+        const hs = await (deps.humanStopSince || require('./build-manager.cjs').humanStopSince)(ctx, courseCode, m.spawned_at);
+        if (hs) { decision.action = 'restore'; decision.why = `${decision.why}; not retried because the course was stopped by ${hs.stopped_by || 'a person'}`; }
+      }
       if (decision.kill && mine) await kill(m.pid);
 
       if (decision.action === 'retry') {

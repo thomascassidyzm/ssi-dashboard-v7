@@ -16,7 +16,7 @@ const { liveBlocker, setHold, currentHold, loadOpenEntries, overlapping, enqueue
 const { emitProgress } = require('../../shared/emit-progress.cjs');
 const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
 const { finalizeJob, isProcessAlive, ownsPid, liveBuildersByJobId, builderGone } = require('../lib/build-job-runtime.cjs');
-const { cancelScheduledResumes } = require('../lib/build-manager.cjs');
+const { cancelScheduledResumes, humanStopSince } = require('../lib/build-manager.cjs');
 const { alternativeAccount } = require('../../shared/claude-config.cjs');
 const { currentMaxBuilds, holdsLane, laneDecision, toPromote, describeQueued } = require('../lib/build-lanes.cjs');
 
@@ -877,6 +877,16 @@ module.exports = function (ctx) {
         } };
       }
 
+      // An AUTOMATIC restart (auto-resume tick, a queued resume) never overrides a person's Stop
+      // (cs #169·AV): if anyone pressed Stop on this course after the resumed job ended, refuse.
+      if (resumedFrom) {
+        const { data: from } = await ctx.supabase.from('build_jobs').select('completed_at, started_at').eq('id', resumedFrom).maybeSingle();
+        const hs = await humanStopSince(ctx, courseCode, from?.completed_at || from?.started_at || null);
+        if (hs) {
+          return { status: 409, body: { ok: false, code: 'HUMAN_STOPPED', error: `Not restarting ${courseCode}: it was stopped by ${hs.stopped_by || 'a person'}${hs.completed_at ? ` at ${hs.completed_at}` : ''}${hs.unreadable ? ` (stop record unreadable: ${hs.unreadable})` : ''}. Press Start to run it again.` } };
+        }
+      }
+
       // Starting by hand supersedes a paused build's scheduled restart.
       if (!resumedFrom) await cancelScheduledResumes(ctx, courseCode, { by: requestedBy, reason: 'superseded' });
 
@@ -1109,6 +1119,14 @@ module.exports = function (ctx) {
     const results = [];
     for (const job of due) {
       const ar = job.metadata.auto_resume;
+      // A person's Stop since this job ended cancels its restart for good (cs #169·AV).
+      const hs = await humanStopSince(ctx, job.course_code, job.completed_at);
+      if (hs) {
+        await ctx.supabase.from('build_jobs').update({ metadata: { ...job.metadata, auto_resume: { ...ar, state: 'cancelled', cancelled_by: hs.stopped_by || 'human stop', cancelled_at: now.toISOString() } } }).eq('id', job.id);
+        console.log(`[BUILD] auto-resume ${job.course_code} (${job.id}): cancelled — human stop ${hs.id || '(record unreadable)'}`);
+        results.push({ job_id: job.id, course_code: job.course_code, state: 'cancelled_human_stop' });
+        continue;
+      }
       await ctx.supabase.from('build_jobs').update({ metadata: { ...job.metadata, auto_resume: { ...ar, state: 'starting' } } }).eq('id', job.id);
       let r;
       try {
@@ -1123,7 +1141,7 @@ module.exports = function (ctx) {
       const ok = r.status === 200;
       // 202 = no free build lane: the restart waits in the build queue (cs #110·AR) and the drain starts it.
       // 409 = someone already restarted it by hand: that IS the resume.
-      const state = ok ? 'resumed' : r.status === 202 ? 'queued' : (r.status === 409 ? 'superseded' : 'failed');
+      const state = ok ? 'resumed' : r.status === 202 ? 'queued' : r.body?.code === 'HUMAN_STOPPED' ? 'cancelled' : (r.status === 409 ? 'superseded' : 'failed');
       await ctx.supabase.from('build_jobs').update({
         metadata: { ...job.metadata, auto_resume: { ...ar, state, resumed_at: now.toISOString(), resumed_job_id: r.body?.job_id || null, error: (ok || r.status === 202) ? null : (r.body?.error || null) } },
       }).eq('id', job.id);

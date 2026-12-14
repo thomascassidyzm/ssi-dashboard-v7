@@ -288,7 +288,35 @@ async function stopBuild(ctx, courseCode, { by = null } = {}) {
   }
 }
 
-/** Usage-limit stops for this course still waiting to restart. */
+/**
+ * A HUMAN STOP IS STOP EVERYWHERE (cs #169·AV, Kai yes 14 Dec). The weekend of 13 Dec showed Stop being
+ * undone by the machinery that restarts things (auto-resume, queued restarts, the redo watchdog's retry).
+ * The durable record is the build_jobs row stopBuild() writes (metadata.stop_reason 'human', completed_at =
+ * the moment of the Stop). EVERY respawn path asks this before it spawns: "has a person pressed Stop on this
+ * course since the thing I am about to restart began?" Returns the newest such row or null. A read error
+ * answers "stopped" (fail closed): an unreadable record never lets a respawn through.
+ */
+async function humanStopSince(ctx, courseCode, sinceIso) {
+  try {
+    let q = ctx.supabase
+      .from('build_jobs')
+      .select('id, completed_at, metadata')
+      .eq('course_code', courseCode)
+      .eq('status', 'stopped')
+      .eq('metadata->>stop_reason', 'human')
+      .order('completed_at', { ascending: false })
+      .limit(1);
+    if (sinceIso) q = q.gt('completed_at', new Date(sinceIso).toISOString());
+    const { data, error } = await q;
+    if (error) return { id: null, completed_at: null, stopped_by: null, unreadable: error.message };
+    const row = (data || [])[0];
+    return row ? { id: row.id, completed_at: row.completed_at, stopped_by: row.metadata?.stopped_by || null } : null;
+  } catch (e) {
+    return { id: null, completed_at: null, stopped_by: null, unreadable: e.message };
+  }
+}
+
+/** Automatic restarts for this course still pending ('starting' too: a Stop mid-restart cancels it, cs #169·AV). */
 async function scheduledResumes(ctx, courseCode) {
   const { data } = await ctx.supabase
     .from('build_jobs')
@@ -296,8 +324,8 @@ async function scheduledResumes(ctx, courseCode) {
     .eq('course_code', courseCode)
     .eq('status', 'stopped')
     .order('completed_at', { ascending: false })
-    .limit(10);
-  return (data || []).filter((j) => j.metadata?.auto_resume?.state === 'scheduled');
+    .limit(200);
+  return (data || []).filter((j) => ['scheduled', 'starting'].includes(j.metadata?.auto_resume?.state));
 }
 
 async function cancelScheduledResumes(ctx, courseCode, { by = null, reason = 'cancelled' } = {}) {
@@ -426,4 +454,5 @@ module.exports = {
   getBuildStatus,
   scheduledResumes,
   cancelScheduledResumes,
+  humanStopSince,
 };

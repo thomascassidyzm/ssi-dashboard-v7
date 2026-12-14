@@ -301,6 +301,15 @@ async function drainRedoQueue(ctx, { deps = {} } = {}) {
     const step = nextAction(entries, blockerOf());
     if (step.action === 'wait') { results.push({ queue_id: step.entry.queue_id, action: 'wait', why: step.why }); break; }
     const e = step.entry;
+    // A person's Stop on this course after the redo was queued cancels it (cs #169·AV): Stop means stop.
+    const hs = await (deps.humanStopSince || require('./build-manager.cjs').humanStopSince)(ctx, e.course_code, e.queued_at);
+    if (hs) {
+      await writeRow(ctx, e.course_code, `Queued redo of ${plural(e.seeds)} cancelled: the course was stopped by ${hs.stopped_by || 'a person'}. Nothing was changed.`,
+        { action: 'redo_queue_cancelled', queue_id: e.queue_id, seeds: e.seeds, by: hs.stopped_by || 'human stop', claim_id: crypto.randomUUID() });
+      results.push({ queue_id: e.queue_id, action: 'cancelled', why: 'human stop' });
+      entries = await loadOpenEntries(ctx);
+      continue;
+    }
     // CLAIM FIRST: the 'started' row closes the entry, so a crash or a second pass cannot run it twice — and
     // nothing is touched unless this row is the entry's FIRST closer (a Cancel or another drain may have won).
     const claim_id = crypto.randomUUID();
