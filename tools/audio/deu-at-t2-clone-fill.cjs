@@ -222,12 +222,13 @@ async function link() {
   const slots = JSON.parse(fs.readFileSync(SLOTS, 'utf8'))
   const linkedKeys = new Set(readJsonl(F.link).filter((r) => r.ok).map((r) => r.key))
   const { links: all, held } = linksFromFill(slots, readJsonl(F.render))
-  const links = all.filter((x) => !linkedKeys.has(slotKey(x.s)))
+  const links = all.filter((x) => !linkedKeys.has(slotKey(x.s))).slice(0, Number(arg('--limit', Infinity)))
+  const B = Number(arg('--batch', 500))
   console.log(`link: ${links.length} slots${dry ? ' (dry)' : ''}; held ${JSON.stringify(held)}`)
   const codes = {}
-  for (let i = 0; i < links.length; i += 500) {
+  for (let i = 0; i < links.length; i += B) {
     await waitGreen()
-    const b = links.slice(i, i + 500)
+    const b = links.slice(i, i + B), t0 = Date.now()
     let r
     for (let t = 0; ; t++) {
       try { r = await http('POST', `/api/production/${COURSE}/link-clip`, { dryRun: dry, links: b.map((x) => x.l) }) } catch (e) { r = { status: 0, json: null, err: e.message } }
@@ -240,7 +241,7 @@ async function link() {
       codes[c] = (codes[c] || 0) + 1
       if (!dry) append(F.link, { key: slotKey(b[k].s), slot: x.slot, before: x.before ?? b[k].s[3], after: b[k].l.audioId, ok: !!x.ok, changed: !!x.changed, code: x.code || null, error: x.error || null, eventId: r.json.eventId || null })
     })
-    console.log(`link ${i + b.length}/${links.length} event ${r.json.eventId || '-'} ${JSON.stringify(codes)}`)
+    console.log(`link ${i + b.length}/${links.length} ${Date.now() - t0}ms event ${r.json.eventId || '-'} ${JSON.stringify(codes)}`)
   }
 }
 
