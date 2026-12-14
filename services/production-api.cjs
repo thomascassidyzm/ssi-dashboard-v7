@@ -10951,7 +10951,7 @@ app.get('/api/production/:courseCode/publish-manifest/version', async (req, res)
     const courseConfigsId = buildCourseConfigsId(courseCode, course.known_lang, course.target_lang, knownCode, targetCode)
 
     const repoCheck = publishManifestService.checkCourseConfigsRepo()
-    if (repoCheck.exists) publishManifestService.pullAuthorBranch()
+    if (repoCheck.exists) await publishManifestService.pullAuthorBranch()
     const versionInfo = publishManifestService.suggestVersion(courseConfigsId)
 
     res.json({
@@ -10998,7 +10998,7 @@ app.get('/api/production/:courseCode/manifest-diff', async (req, res) => {
     if (!repoCheck.exists) {
       return res.json({ isNewCourse: true, suggestedVersion: '1.0.0', suggestedBump: 'none', major: [], minor: [], patch: [], stats: {} })
     }
-    publishManifestService.pullAuthorBranch()
+    await publishManifestService.pullAuthorBranch()
 
     const publishedPath = path.join(repoCheck.path, 'Courses', `${courseConfigsId}.json`)
     if (!fs.existsSync(publishedPath)) {
@@ -11035,7 +11035,7 @@ app.get('/api/production/course-configs/status', async (req, res) => {
 app.post('/api/production/course-configs/push', requireDashboardUserOrLoopback, async (req, res) => {
   try {
     logger.info('Pushing course-configs to remote...')
-    const result = publishManifestService.pushToRemote()
+    const result = await publishManifestService.pushToRemote()
 
     if (result.success) {
       res.json(result)

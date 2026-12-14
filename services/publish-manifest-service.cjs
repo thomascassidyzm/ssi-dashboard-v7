@@ -9,7 +9,22 @@
 
 const fs = require('fs')
 const path = require('path')
-const { execSync } = require('child_process')
+const { execSync, exec } = require('child_process')
+
+// NETWORK GIT NEVER BLOCKS THE API (cs #936, Aran 2026-12-14): pull/push to GitHub ran as execSync inside the
+// production API, so every publish-version check froze the whole process — booth takes included — for the
+// length of a GitHub round trip (71 pulls during one recording session; takes went 2-3 s -> 6-17 s).
+// They run async now, one at a time (the old sync calls were serialised for free; concurrent pulls in one
+// repo would fight over index.lock).
+let gitChain = Promise.resolve()
+function gitAsync(cmd) {
+  const run = () => new Promise((resolve, reject) => {
+    exec(cmd, { cwd: COURSE_CONFIGS_REPO, encoding: 'utf-8' }, (err, stdout) => (err ? reject(err) : resolve(stdout)))
+  })
+  const p = gitChain.then(run, run)
+  gitChain = p.catch(() => {})
+  return p
+}
 const os = require('os')
 const createLogger = require('./shared/logger.cjs')
 
@@ -401,13 +416,13 @@ function checkCourseConfigsRepo() {
  * Pull latest author branch from remote.
  * Call this before reading from the repo (diff, version check) to avoid stale data.
  */
-function pullAuthorBranch() {
+async function pullAuthorBranch() {
   const repoCheck = checkCourseConfigsRepo()
   if (!repoCheck.exists) return
 
   try {
-    execSync('git checkout author', { cwd: COURSE_CONFIGS_REPO, encoding: 'utf-8', stdio: 'pipe' })
-    execSync('git pull --rebase origin author', { cwd: COURSE_CONFIGS_REPO, encoding: 'utf-8', stdio: 'pipe' })
+    await gitAsync('git checkout author')
+    await gitAsync('git pull --rebase origin author')
     logger.info('Pulled latest author branch from remote')
   } catch {
     // No remote branch yet or network issue — not fatal, just use local state
@@ -477,7 +492,7 @@ function commitToGit(courseConfigsId, version) {
  * Push author branch to remote
  * @returns {Object} { success, message, error }
  */
-function pushToRemote() {
+async function pushToRemote() {
   try {
     // Check repo exists
     const repoCheck = checkCourseConfigsRepo()
@@ -509,13 +524,13 @@ function pushToRemote() {
 
     // Pull before pushing to avoid rejection
     try {
-      execSync('git pull --rebase origin author', { cwd: COURSE_CONFIGS_REPO, encoding: 'utf-8', stdio: 'pipe' })
+      await gitAsync('git pull --rebase origin author')
     } catch {
       // No remote branch yet or no upstream — fine, push will create it
     }
 
     // Push to origin
-    execSync('git push -u origin author', { cwd: COURSE_CONFIGS_REPO, encoding: 'utf-8', stdio: 'pipe' })
+    await gitAsync('git push -u origin author')
 
     logger.info(`Pushed author branch to remote (${commitsAhead} commit${commitsAhead !== 1 ? 's' : ''})`)
 
