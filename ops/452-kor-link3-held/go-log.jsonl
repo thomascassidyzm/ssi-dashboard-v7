@@ -29,3 +29,10 @@
 {"id":"kor_for_eng:S0411L02U23","role":"target2","text":"좋은 자리를 예약하고 싶어요","status":200,"ok":true,"source":"rendered","audioId":"e7e1a8e4-7cd0-4840-b622-6a18a1444a8c","chars":15,"linkStatus":200,"linked":1}
 {"id":"kor_for_eng:S0414L02B21","role":"target1","text":"레드 와인","status":200,"ok":true,"source":"rendered","audioId":"b0bbd7ac-8fc8-4bc8-9dae-2f525508b9bc","chars":5,"linkStatus":200,"linked":1}
 {"id":"kor_for_eng:S0414L02B21","role":"target2","text":"레드 와인","status":503,"ok":false,"chars":0,"answer":"{\"ok\":false,\"error\":\"socket hang up\"}"}
+{"id":"kor_for_eng:S0414L02B21","role":"target2","text":"레드 와인","status":200,"ok":true,"source":"library","audioId":"58573144-0460-4008-8b83-b69026c6f0e9","chars":0,"linkStatus":200,"linked":1}
+{"id":"kor_for_eng:S0414L02B22","role":"target1","text":"레드 와인 한 병","status":200,"ok":true,"source":"rendered","audioId":"db166347-77bd-4366-af00-a5108a37bf2a","chars":9,"linkStatus":200,"linked":1}
+{"id":"kor_for_eng:S0414L02B22","role":"target2","text":"레드 와인 한 병","status":200,"ok":true,"source":"rendered","audioId":"9919ed33-1c0c-40ce-83b0-351723df51b4","chars":9,"linkStatus":200,"linked":1}
+{"id":"kor_for_eng:S0414L02U22","role":"known","text":"could we have red wine please?","status":200,"ok":true,"source":"rendered","audioId":"4ce33fa3-8c07-41c2-9a67-c692db733d81","chars":30,"linkStatus":200,"linked":1}
+{"id":"kor_for_eng:S0427L02B22","role":"known","text":"think that they're bored","status":200,"ok":true,"source":"rendered","audioId":"7b013918-dcb2-4297-9480-2dfe6994bd0b","chars":24,"linkStatus":200,"linked":1}
+{"id":"kor_for_eng:S0432L02B21","role":"target1","text":"물어봐 달라는","status":200,"ok":true,"source":"rendered","audioId":"bc8df561-d282-4c82-98a7-0b75bdc72a1b","chars":7,"linkStatus":200,"linked":1}
+{"id":"kor_for_eng:S0432L02B21","role":"target2","text":"물어봐 달라는","status":503,"ok":false,"chars":0,"code":"POPTY_RESTARTING","answer":"{\"ok\":false,\"code\":\"POPTY_RESTARTING\",\"retryAfterS\":120,\"error\":\"Popty is restarting for a deploy (draining since 2026-12-14T14:07:13.235Z). Nothing was rendered, applied or spent: send this same call again in about 2 min.\"}"}

@@ -19,7 +19,7 @@ const post = async (p, b) => { try { const r = await fetch(U + p, { method: 'POS
   for (const r of rows) {
     let a, tries = 0
     for (;;) { a = await post('/api/audio/render', { courseCode: 'kor_for_eng', role: r.role, text: r.text, knownText: r.known, approval, dryRun: mode !== 'go', purpose: 'cs #452 kor_for_eng d/eb0b9048 link 3: held EXISTS_IN_LANGUAGE slots, Kai approval' })
-      if (a.b.code === 'APPROVAL_CHECK_UNAVAILABLE' && ++tries <= 3) { await new Promise(z => setTimeout(z, 65000)); continue } break }  // route says retryable: outage, not a verdict
+      if ((a.b.code === 'APPROVAL_CHECK_UNAVAILABLE' || a.s === 503) && ++tries <= 10) { await new Promise(z => setTimeout(z, 90000)); continue } break }  // route says retryable: outage, not a verdict
     const rec = { id: r.id, role: r.role, text: r.text, status: a.s, ok: !!a.b.ok, source: a.b.source, audioId: a.b.audioId, chars: a.b.charsSpent || 0, would: a.b.wouldSpendChars, code: a.b.code }
     if (mode === 'go' && a.s === 200 && a.b.ok && a.b.audioId) {
       const l = await post('/api/production/kor_for_eng/link-clip', { links: [{ phraseId: r.id, role: r.role, audioId: a.b.audioId }] })
