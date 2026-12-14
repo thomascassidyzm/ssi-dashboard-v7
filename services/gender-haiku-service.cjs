@@ -200,7 +200,7 @@ async function callHaikuBatch(items, language, role, opts = {}) {
       wasModified: false,
       failed: true,
       // WHY it failed travels to the refusal (cs #513·AW, 14 Dec): ALL_ACCOUNTS_OFF read as "expansion model failed".
-      error: String(apiError.code || '') + (apiError.code ? ': ' : '') + String(apiError.message || apiError).slice(0, 200)
+      error: String(apiError.message || apiError).slice(0, 200)
     }))
   }
 }
