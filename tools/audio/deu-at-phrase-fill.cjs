@@ -100,7 +100,13 @@ async function main() {
       if (done.has(`${a.role}\u0000${a.text}`)) continue
       if (spent[a.role] + a.text.length > cap[a.role]) { console.log(`STOP: ${a.role} would pass cap ${cap[a.role]}`); break }
       if (n++ % 15 === 0) await waitGreen()
-      const r = await http('POST', '/api/audio/render', { courseCode: COURSE, role: a.role, text: a.text, knownText: a.known, voiceId: VOICE[a.role], purpose: PURPOSE })
+      const body = { courseCode: COURSE, role: a.role, text: a.text, knownText: a.known, voiceId: VOICE[a.role], purpose: PURPOSE }
+      let r = await http('POST', '/api/audio/render', body)
+      // POPTY_RESTARTING is "try later, nothing was rendered", not a refusal: wait and send the same ask (library-first, so safe).
+      for (let w = 0; w < 10 && r.status === 503 && r.json && r.json.code === 'POPTY_RESTARTING'; w++) {
+        await new Promise((res) => setTimeout(res, ((r.json.retryAfterS || 120) + 10) * 1000)); await waitGreen()
+        r = await http('POST', '/api/audio/render', body)
+      }
       const ok = r.status >= 200 && r.status < 300 && r.json && r.json.ok
       const rec = { role: a.role, text: a.text, ok, status: r.status, source: r.json && r.json.source, audioId: r.json && r.json.audioId, voiceId: r.json && r.json.voiceId, chars: (r.json && r.json.charsSpent) || 0, answer: ok ? undefined : r.json }
       append(F.render, rec)
