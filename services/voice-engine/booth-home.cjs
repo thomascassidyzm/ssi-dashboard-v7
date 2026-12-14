@@ -69,6 +69,9 @@ const SEED_BATCH_LINES = 100
  */
 const LEGO_BATCH_LINES = 100
 
+/** A sectioned voiceover card (Fred's game) packs whole sections into batches of up to this many lines (cs #792). */
+const VOICEOVER_SECTION_BATCH_LINES = 100
+
 /** The batch size of a track, or 0 for a track that is read whole (a script). */
 function batchSizeOf(key) {
   if (key.startsWith('seed.')) return SEED_BATCH_LINES
@@ -129,7 +132,16 @@ function chunkTrack(key, lines) {
       if (!bySection.has(s)) bySection.set(s, [])
       bySection.get(s).push(l)
     }
-    return [...bySection.values()]
+    // WHOLE SECTIONS, PACKED UP TO VOICEOVER_SECTION_BATCH_LINES (Aran, 2026-12-14, cs #792: "too frustrating
+    // recording in batches of just 20"). Consecutive sections join one batch while it stays within the cap; a
+    // section is never split, and one bigger than the cap is a batch of its own. Only sectioned voiceover cards.
+    const out = []
+    for (const sec of bySection.values()) {
+      const last = out[out.length - 1]
+      if (last && last.length + sec.length <= VOICEOVER_SECTION_BATCH_LINES) last.push(...sec)
+      else out.push([...sec])
+    }
+    return out
   }
   const size = batchSizeOf(key)
   if (!size || lines.length <= size) return [lines]
@@ -190,7 +202,8 @@ function buildHomeTracks(lines, phrases = null, phraseBatches = null) {
       }
       // A sectioned voiceover card's batch is a section too (cs #375): {key, title} = the area's name.
       if (key.startsWith('voiceover.') && b[0] && b[0].voiceover && b[0].voiceover.section) {
-        out.section = { key: b[0].voiceover.section, title: b[0].voiceover.section }
+        const names = [...new Set(b.map((l) => (l.voiceover && l.voiceover.section) || '').filter(Boolean))]
+        out.section = { key: names[0], title: names.length > 1 ? `${names[0]} … ${names[names.length - 1]}` : names[0] }
         out.firstLeft = firstLeftOf(b)
       }
       return out
