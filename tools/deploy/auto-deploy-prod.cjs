@@ -261,22 +261,12 @@ function isActive(unit) {
  * explicit restart-hold request does. `failed` (a crash) is still retried.
  */
 function deliberatelyStopped(unit) {
-  if (isMasked(unit)) return 'masked';
   try { execFileSync('systemctl', [...scopeArgs(unit), 'is-active', unit], { encoding: 'utf8', stdio: 'pipe' }); return false; }
   catch (e) { return String(e.stdout || '').trim() === 'inactive' ? 'inactive' : false; }
 }
 
-/** A masked unit cannot be started at all; a start/restart would throw and sink the whole tick (cs #556). */
-function isMasked(unit) {
-  try { return /^masked/.test(execFileSync('systemctl', [...scopeArgs(unit), 'show', '-p', 'LoadState,UnitFileState', '--value', unit], { encoding: 'utf8', stdio: 'pipe' }).split('\n').map((x) => x.trim()).find((x) => x.startsWith('masked')) || ''); }
-  catch { return false; }
-}
-
 function restartUnit(unit) {
-  // Last line of defence (cs #556): never start a masked unit, and never let one systemctl error end the tick.
-  if (isMasked(unit)) { log(`SPARED ${unit}: masked (deliberate stop honoured) — not started`); return false; }
-  try { execFileSync('systemctl', [...scopeArgs(unit), 'restart', unit], { stdio: 'pipe' }); }
-  catch (e) { log(`restart ${unit} FAILED: ${String(e.stderr || e.message).split('\n')[0]}`); return false; }
+  execFileSync('systemctl', [...scopeArgs(unit), 'restart', unit], { stdio: 'pipe' });
   // Give the ExecStartPre syntax guard + startup a moment, then check it held.
   const deadline = Date.now() + 15000;
   let active = false;
@@ -350,10 +340,10 @@ async function main() {
   const stoppedBefore = Object.keys(stopKind);
   // cs #556: a blanket request ("restart Popty", no --units) never starts a deliberately stopped unit —
   // 14 Dec 14:48:56Z the hold path's down-unit retry started the stopped builder with nothing to ship.
-  // Only a request that NAMES the unit may start it, and nothing ever starts a masked one.
+  // Only a request that NAMES the unit may start it.
   const named = new Set(requests.flatMap((r) => (Array.isArray(r.units) ? r.units : [])));
   const requested = [...new Set(requests.flatMap((r) => (Array.isArray(r.units) && r.units.length ? r.units : UNITS)))]
-    .filter((u) => UNITS.includes(u) && (!stopKind[u] || (stopKind[u] === 'inactive' && named.has(u))));
+    .filter((u) => UNITS.includes(u) && (!stopKind[u] || named.has(u)));
   const honoured = stoppedBefore.filter((u) => !requested.includes(u));
   for (const u of honoured) log(`SPARED ${u}: ${stopKind[u]} before this tick (deliberate stop honoured)`);
 
