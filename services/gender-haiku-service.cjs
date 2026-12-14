@@ -198,7 +198,9 @@ async function callHaikuBatch(items, language, role, opts = {}) {
       text: item.text,
       expandedText: item.text,
       wasModified: false,
-      failed: true
+      failed: true,
+      // WHY it failed travels to the refusal (cs #513·AW, 14 Dec): ALL_ACCOUNTS_OFF read as "expansion model failed".
+      error: String(apiError.code || '') + (apiError.code ? ': ' : '') + String(apiError.message || apiError).slice(0, 200)
     }))
   }
 }
@@ -489,7 +491,7 @@ async function ensureExpansionForText(courseCode, text, supabase, opts = {}) {
     const known = [...new Set([...given, ...await knownTextsFor(courseCode, text, supabase)])].slice(0, 10)
     const map = await batchGenderExpand([{ text, language, role: 'target1', known }, { text, language, role: 'target2', known }], { overspill: true })
     const f = map.get(`${text}|${language}|target1`), m = map.get(`${text}|${language}|target2`)
-    if (f?.failed || m?.failed) return { status: 'llm-failed' }
+    if (f?.failed || m?.failed) return { status: 'llm-failed', error: (f?.failed ? f.error : m?.error) || null }
     const row = {
       course_code: courseCode, original_text: text, language, text_side: 'target',
       expanded_f: f?.wasModified ? f.expandedText : null,

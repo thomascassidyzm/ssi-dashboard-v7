@@ -80,7 +80,7 @@ async function speakerForm(req, { language }, deps) {
     throw new GenderPrepError(`gender prep for "${text.slice(0, 60)}" failed (${e.message}) — not rendered in the unprepared form; try again later`, 503, 'GENDER_PREP_MISSING')
   }
   if (ensured.status === 'llm-failed') {
-    throw new GenderPrepError(`gender prep for "${text.slice(0, 60)}" could not be made (the expansion model failed) — not rendered in the unprepared form; try again later`, 503, 'GENDER_PREP_MISSING')
+    throw new GenderPrepError(`gender prep for "${text.slice(0, 60)}" could not be made (the expansion model failed${ensured.error ? `: ${ensured.error}` : ''}) — not rendered in the unprepared form; try again later`, 503, 'GENDER_PREP_MISSING')
   }
   // HOLD, NEVER PIN THE MASCULINE (cs #199·AO; Kai 3 Dec). The text has a word only its English can place ("se fossi",
   // "estaba": I or he?) and there is NO English — no phrase/LEGO/seed row carries this text yet and the caller sent no
