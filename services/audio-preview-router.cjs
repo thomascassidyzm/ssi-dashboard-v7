@@ -17,7 +17,7 @@
  * Endpoints (every one a pure SELECT / file read — no writes, no TTS, no S3
  * mutation; adding a write endpoint here would break the contract the page is
  * built on):
- *   GET /clips        ?filter=recent|checked|unchecked|all &limit &offset &role
+ *   GET /clips        ?filter=recent|checked|unchecked|failed|all &limit &offset &role
  *                     → { clips, hasMore, total, verdictTotals, gate }
  *                       Each filter is a REAL predicate: `recent` is the last
  *                       RECENT_WINDOW_DAYS, `checked` is a stored PASS verdict,
@@ -262,7 +262,7 @@ function parseFilter (raw) {
   return FILTERS.includes(raw) ? raw : 'recent'
 }
 
-const FILTERS = ['recent', 'checked', 'unchecked', 'all']
+const FILTERS = ['recent', 'checked', 'unchecked', 'failed', 'all']
 
 /**
  * One place that turns a filter name into a PostgREST query, so /clips and
@@ -284,6 +284,12 @@ function applyFilter (query, filter, role, now = Date.now()) {
   if (filter === 'recent') query = query.gte('created_at', recentCutoff(now))
   if (filter === 'checked') query = query.is('veracity_pass', true)
   if (filter === 'unchecked') query = query.or('veracity_pass.is.null,veracity_pass.is.false')
+  // `failed` alone: veracity_pass IS FALSE rides the partial index
+  // idx_course_audio_veracity_failed (course_code, created_at DESC), so it
+  // stays inside the 5 s statement limit where `unchecked` (an OR over NULL,
+  // nearly every row) does not. Listing a course's failures used to time out
+  // (cs #888·AW, deu_ch_for_eng).
+  if (filter === 'failed') query = query.is('veracity_pass', false)
   if (role) query = query.eq('role', role)
   return query
 }
