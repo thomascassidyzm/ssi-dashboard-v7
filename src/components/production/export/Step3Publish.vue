@@ -16,7 +16,8 @@
     <!-- Not yet published -->
     <div v-if="!state.manifestPublished" class="space-y-4">
       <p class="text-ink text-sm">
-        Publish the manifest to course-configs repo and apidev server.
+        Publish commits the manifest to course-configs (author branch), then pushes it to GitHub.
+        The legacy app picks the new version up from there — no ssh, VPN or apidev step.
       </p>
 
       <!-- BLOCKER: Duration verification required -->
@@ -304,18 +305,6 @@
             <span class="text-muted text-xs ml-2">(author branch)</span>
           </div>
         </label>
-
-        <label class="flex items-center gap-3 p-3 bg-surface-2 rounded-lg cursor-pointer border border-line">
-          <input
-            v-model="scpToApidev"
-            type="checkbox"
-            class="w-4 h-4 text-emerald-500 focus:ring-emerald-500 focus:ring-offset-surface rounded"
-          />
-          <div>
-            <span class="text-ink text-sm">Upload to apidev via SCP</span>
-            <span class="text-muted text-xs ml-2">(requires VPN)</span>
-          </div>
-        </label>
       </div>
 
       <!-- Publish button -->
@@ -360,8 +349,9 @@
       <div v-if="state.publishCourseConfigsPath" class="push-remote-box p-4 bg-surface-2 rounded-lg border border-line space-y-3">
         <div class="flex items-center justify-between">
           <div>
-            <p class="text-ink text-sm font-medium">Push to Remote</p>
-            <p class="text-muted text-xs">Push course-configs commits to GitHub</p>
+            <p class="text-ink text-sm font-medium">Push to GitHub</p>
+            <p v-if="props.pushResult?.success" class="text-emerald-400 text-xs">Pushed — the legacy app will pick up this version.</p>
+            <p v-else class="text-amber-400 text-xs">Not pushed yet — the legacy app only sees this version after the push.</p>
           </div>
           <button
             @click="handlePushToRemote"
@@ -372,7 +362,7 @@
             <svg v-else class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
             </svg>
-            <span>{{ props.isPushing ? 'Pushing...' : 'Push' }}</span>
+            <span>{{ props.isPushing ? 'Pushing...' : (props.pushResult?.success ? 'Push again' : 'Push') }}</span>
           </button>
         </div>
         <div v-if="props.pushResult" class="text-sm" :class="props.pushResult.success ? 'text-emerald-400' : 'text-red-400'">
@@ -499,18 +489,6 @@
             <div>
               <span class="text-ink text-sm">Commit to course-configs</span>
               <span class="text-muted text-xs ml-2">(author branch)</span>
-            </div>
-          </label>
-
-          <label class="flex items-center gap-3 p-3 bg-surface-2 rounded-lg cursor-pointer border border-line">
-            <input
-              v-model="republishToApidev"
-              type="checkbox"
-              class="w-4 h-4 text-emerald-500 focus:ring-emerald-500 focus:ring-offset-surface rounded"
-            />
-            <div>
-              <span class="text-ink text-sm">Upload to apidev via SCP</span>
-              <span class="text-muted text-xs ml-2">(requires VPN)</span>
             </div>
           </label>
         </div>

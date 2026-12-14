@@ -117,13 +117,10 @@
                   @download-manifest="handleDownloadManifest"
                   @push-to-remote="handlePushToRemote"
                 />
-                <!-- Apidev stage deploy — appears once the manifest is committed
-                     to course-configs (push to remote is the user's responsibility
-                     before this; apidev will git pull on its own). -->
-                <StageDeployPanel
-                  v-if="workflow.state.value.manifestPublished"
-                  :workflow="workflow"
-                />
+                <!-- Step 3 is publish → push (cs #887): publishing commits the manifest
+                     to course-configs and the dialog pushes it straight away; the legacy
+                     app reads the pushed author branch. The old ssh-to-apidev stage
+                     deploy (StageDeployPanel) is no longer part of this flow. -->
               </div>
 
               <!-- Step 4: Deploy Audio -->
@@ -225,7 +222,6 @@ import Step1Generate from './export/Step1Generate.vue'
 import Step2Verify from './export/Step2Verify.vue'
 import Step3Publish from './export/Step3Publish.vue'
 import Step4Deploy from './export/Step4Deploy.vue'
-import StageDeployPanel from './export/StageDeployPanel.vue'
 
 // Props
 const props = defineProps<{
@@ -395,6 +391,11 @@ async function handleLoadVersionInfo() {
 
 async function handlePublish(options: { version: string; status: string; commitToCourseConfigs: boolean; scpToApidev: boolean }) {
   await workflow.publishManifest(options as any)
+  // Publish only commits course-configs locally; push straight away so the
+  // legacy app can see the new version (cs #887). Failure shows in the push box.
+  if (workflow.state.value.manifestPublished && workflow.state.value.publishCourseConfigsPath) {
+    await handlePushToRemote()
+  }
 }
 
 async function handleDownloadManifest() {
