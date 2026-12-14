@@ -1,0 +1,1 @@
+cs #508·AI re-plan (14 Dec), read-only. chk.py compares a saved Popty GET /api/production/gle_v2_for_eng/seeds (live.json, not committed, 14 MB) with the 'after' states in ../../gle-v2-final-pass-2026-11-17/apply-*.json. replan.md = the published doc.
