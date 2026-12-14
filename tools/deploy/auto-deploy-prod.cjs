@@ -254,6 +254,17 @@ function isActive(unit) {
   catch { return false; }
 }
 
+/**
+ * A unit that was cleanly `inactive` before the ship was stopped on purpose
+ * (13 Dec: popty-course-builder-api stopped after the weekend build burn, then
+ * started again by two ordinary ships). A ship never starts it; only an
+ * explicit restart-hold request does. `failed` (a crash) is still retried.
+ */
+function deliberatelyStopped(unit) {
+  try { execFileSync('systemctl', [...scopeArgs(unit), 'is-active', unit], { encoding: 'utf8', stdio: 'pipe' }); return false; }
+  catch (e) { return String(e.stdout || '').trim() === 'inactive'; }
+}
+
 function restartUnit(unit) {
   execFileSync('systemctl', [...scopeArgs(unit), 'restart', unit], { stdio: 'pipe' });
   // Give the ExecStartPre syntax guard + startup a moment, then check it held.
@@ -325,7 +336,9 @@ async function main() {
   const deployedSha = readMark(DEPLOYED_MARK);
   const activeBefore = Object.fromEntries(UNITS.map((u) => [u, isActive(u)]));
   const requests = readRequests();
+  const stoppedBefore = UNITS.filter((u) => !activeBefore[u] && deliberatelyStopped(u));
   const requested = [...new Set(requests.flatMap((r) => (Array.isArray(r.units) && r.units.length ? r.units : UNITS)))].filter((u) => UNITS.includes(u));
+  const honoured = stoppedBefore.filter((u) => !requested.includes(u));
 
   // THE DRAIN GATE, before the served checkout is touched. While Popty is busy
   // the cheap question is enough: would this tick restart a running unit at
@@ -354,7 +367,7 @@ async function main() {
       try { if (drain.holdActive) workStamp.clearDraining({ dir: STAMP_DIR }); else workStamp.markDraining({ dir: STAMP_DIR, sha: remote }); } catch (e) { log(`draining mark failed: ${e.message}`); }
       log(`HELD ${remote.slice(0, 7)} for drain (${heldMin} min so far; served ${before.slice(0, 7)}; ${requests.length} request(s)): would restart ${gate.cutting.join(', ')} — ${drain.reasons.join('; ')}`);
       // A DOWN unit cuts nothing: retry it now, on the code already on disk.
-      for (const u of UNITS.filter((x) => !activeBefore[x])) log(`down-unit retry during hold: ${u} → ${restartUnit(u) ? 'active' : 'STILL DOWN'}`);
+      for (const u of UNITS.filter((x) => !activeBefore[x] && !honoured.includes(x))) log(`down-unit retry during hold: ${u} → ${restartUnit(u) ? 'active' : 'STILL DOWN'}`);
       if (!held || long) {
         await notify([
           long ? `Auto-deploy: still holding a Popty restart after ${heldMin} min — the work holding it is still running.` : 'Auto-deploy: holding a Popty restart until running work finishes (drain gate, cs #285).',
@@ -401,13 +414,16 @@ async function main() {
     } catch (e) { decision = { restart: true, units: UNITS.slice(), reason: `diff failed (${e.message.split('\n')[0]}) — restarting to be safe` }; }
   }
   const fromDeploy = unitsToRestart(after, deployedSha, activeBefore, decision.restart ? decision.units : false);
-  const toRestart = UNITS.filter((u) => fromDeploy.includes(u) || requested.includes(u));
+  const toRestart = UNITS.filter((u) => (fromDeploy.includes(u) && !honoured.includes(u)) || requested.includes(u));
   if (requests.length) decision.reason += `; ${requests.length} restart request(s): ${requests.map((r) => `${r.by || '?'} — ${r.why || 'no reason'}`).join(' | ').slice(0, 300)}`;
   const downRetry = toRestart.length && !decision.restart && !requests.length;
-  const spared = decision.restart || requests.length ? UNITS.filter((u) => !toRestart.includes(u)) : [];
-  log(`DEPLOY-DECISION ${after.slice(0, 7)}: ${toRestart.length && !downRetry ? `RESTARTING ${toRestart.join(', ')}${spared.length ? ` (spared ${spared.join(', ')})` : ''}${forced ? ' — FORCED by a --now request, drain skipped' : ''}` : (downRetry ? 'RESTARTING down unit(s) only' : 'SKIPPED restart')} — ${decision.reason}${heldMark ? ` — after a ${Math.round((Date.now() - Date.parse(heldMark.since)) / 60000)} min drain hold` : ''}`);
+  const spared = decision.restart || requests.length ? UNITS.filter((u) => !toRestart.includes(u) && !honoured.includes(u)) : [];
+  const honouredNote = honoured.map((u) => ` — SPARED ${u}: inactive before ship (deliberate stop honoured)`).join('');
+  log(`DEPLOY-DECISION ${after.slice(0, 7)}: ${toRestart.length && !downRetry ? `RESTARTING ${toRestart.join(', ')}${spared.length ? ` (spared ${spared.join(', ')})` : ''}${forced ? ' — FORCED by a --now request, drain skipped' : ''}` : (downRetry ? 'RESTARTING down unit(s) only' : 'SKIPPED restart')} — ${decision.reason}${heldMark ? ` — after a ${Math.round((Date.now() - Date.parse(heldMark.since)) / 60000)} min drain hold` : ''}${honouredNote}`);
 
   const activeAfter = { ...activeBefore };
+  // A deliberately stopped unit counts as settled, so the marker advances and no "still down" notice fires.
+  for (const u of honoured) activeAfter[u] = true;
   for (const unit of toRestart) activeAfter[unit] = restartUnit(unit);
   if (heldMark) clearMark(HELD_MARK);
   try { workStamp.clearDraining({ dir: STAMP_DIR }); } catch { /* not draining */ }
