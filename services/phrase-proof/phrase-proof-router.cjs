@@ -25,6 +25,7 @@ const NOTE_MAX = 1000
 // The roles a learner hears practising a LEGO. 'component' rows are pieces of a LEGO, never played as practice.
 const PLAYED_ROLES = ['build', 'use']
 const PAGE = 1000
+const CONTENT_TTL_MS = 5 * 60 * 1000
 
 /** One page, retried once: a busy shared DB occasionally cancels a statement on timeout and a retry clears it. */
 async function page(build, a, b) {
@@ -114,25 +115,57 @@ function createPhraseProofRouter({ getDb, logger }) {
     next()
   })
 
-  router.get('/', async (req, res) => {
-    try {
-      const db = getDb()
-      const { courseCode } = req.params
-      const [order, legos, flags] = await Promise.all([
+  // Course content per course, cached (cs #975): the phrase read is ~40 chunked queries on the shared live DB and under
+  // load it ran to minutes (489 s on 14 Dec) and the page went blank. Served from memory, refreshed in the background
+  // after CONTENT_TTL_MS; one load per course in flight however many tabs reload. Flags are read fresh every request
+  // (one small query) so a tick always shows. ?fresh=1 forces a reload.
+  const content = new Map() // courseCode -> { at, value, loading }
+  function loadContent(courseCode) {
+    const c = content.get(courseCode) || {}
+    content.set(courseCode, c)
+    if (c.loading) return c.loading
+    const db = getDb()
+    c.loading = (async () => {
+      const [order, legos] = await Promise.all([
         allRows((a, b) => db.from('course_running_order').select('seed_number,position')
           .eq('course_code', courseCode).order('seed_number').range(a, b)),
         allRows((a, b) => db.from('course_legos').select('lego_id,seed_number,lego_index,is_new,target_text')
           .eq('course_code', courseCode).order('seed_number').order('lego_index').range(a, b)),
-        allRows((a, b) => db.from('phrase_proof_flags').select('phrase_id,flagged,note')
-          .eq('course_code', courseCode).order('phrase_id').range(a, b)),
       ])
       const maxSeed = order.reduce((m, o) => Math.max(m, o.seed_number), 0)
       const phrases = await phrasesBySeedChunks((lo, hi) => (a, b) => db.from('course_practice_phrases')
         .select('id,seed_number,lego_index,position,phrase_role,target_text,known_text')
         .eq('course_code', courseCode).gte('seed_number', lo).lt('seed_number', hi).in('phrase_role', PLAYED_ROLES)
         .order('seed_number').order('lego_index').order('position').range(a, b), maxSeed)
+      c.value = { order, legos, phrases }
+      c.at = Date.now()
+      return c.value
+    })().finally(() => { c.loading = null })
+    return c.loading
+  }
+  if (process.env.NODE_ENV !== 'test') {
+    setTimeout(() => PROOF_COURSES.forEach((cc) => loadContent(cc)
+      .catch((e) => log.error(`[phrase-proof] warm ${cc}: ${e.message}`))), 5000).unref()
+  }
+
+  router.get('/', async (req, res) => {
+    try {
+      const db = getDb()
+      const { courseCode } = req.params
+      const c = content.get(courseCode)
+      let value
+      if (c && c.value && req.query.fresh !== '1') {
+        value = c.value
+        if (Date.now() - c.at > CONTENT_TTL_MS) {
+          loadContent(courseCode).catch((e) => log.error(`[phrase-proof] refresh ${courseCode}: ${e.message}`))
+        }
+      } else {
+        value = await loadContent(courseCode)
+      }
+      const flags = await allRows((a, b) => db.from('phrase_proof_flags').select('phrase_id,flagged,note')
+        .eq('course_code', courseCode).order('phrase_id').range(a, b))
       res.set('Cache-Control', 'no-store')
-      res.json({ courseCode, ...buildPhraseList(courseCode, phrases, legos, order, flags) })
+      res.json({ courseCode, ...buildPhraseList(courseCode, value.phrases, value.legos, value.order, flags) })
     } catch (e) {
       log.error(`[phrase-proof] GET ${req.params.courseCode}: ${e.message}`)
       res.status(500).json({ error: e.message })
