@@ -92,7 +92,7 @@ async function census() {
   for (const s of slots) if (s[3] && !done.has(s[3]) && !one.has(s[3])) one.set(s[3], s)
   const todo = [...one.values()]
   console.log(`census: ${todo.length} clip ids to read (${done.size} done)`)
-  const par = Number(arg('--parallel', 3))   // reads only; Kai 13:59Z wanted the count short
+  const par = Number(arg('--parallel', 1))   // 3 at once stalled Popty past 300 s (14 Dec); one batch ≈ 45 s
   const one200 = async (i) => {
     const batch = todo.slice(i, i + 200)
     const r = await http('POST', `/api/production/${COURSE}/link-clip`, { dryRun: true, links: batch.map((s) => ({ ...slotField(s), role: 'target2', audioId: s[3] })) })
