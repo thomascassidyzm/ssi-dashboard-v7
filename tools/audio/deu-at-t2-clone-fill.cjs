@@ -132,7 +132,8 @@ async function renderCall(b) {
   for (let i = 0; ; i++) {
     let r = null, e = null
     try { r = await http('POST', '/api/audio/render', b) } catch (err) { e = err }
-    const draining = r && r.status === 503 && (!r.json || r.json.code === 'POPTY_RESTARTING' || !r.json.code)
+    // every 503 from this route says nothing was rendered (POPTY_RESTARTING, APPROVAL_CHECK_UNAVAILABLE …); 402/4xx stay final
+    const draining = r && r.status === 503
     if (!(e || draining) || i >= 15) { if (e) throw e; return r }
     console.log(`[popty] ${e ? 'network: ' + e.message : 'restarting'} — waiting 2 min, then the same call again`)
     await new Promise((res) => setTimeout(res, 120000))
@@ -148,26 +149,34 @@ async function render() {
   console.log(`fill: ${todo.length} texts to decide (${seen.size} done), spent so far ${spent}, cap ${maxChars}`)
   let stop = null, n = 0
   const body = (text, approval) => ({ courseCode: COURSE, role: 'target2', text, voiceId: CLONE, voiceBound: true, purpose: PURPOSE, ...(approval ? { approval: APPROVAL } : {}) })
-  for (const text of todo) {
-    if (n % 50 === 0) await waitGreen()
+  const one = async (text) => {
     let r
-    try { r = await renderCall(body(text, false)) } catch (err) { stop = `network: ${err.message}`; break }
+    try { r = await renderCall(body(text, false)) } catch (err) { stop = `network: ${err.message}`; return }
     let j = r.json || {}, existing = null
     if (!j.ok && j.code === 'EXISTS_IN_LANGUAGE' && Array.isArray(j.existing)) {
       existing = j.existing
       const sascha = existing.find((x) => x.voiceId === SASCHA)
       const clone = existing.find((x) => x.voiceId === CLONE)
-      if (sascha || clone) { append(F.render, { text, audioId: (sascha || clone).audioId, source: sascha ? 'donor-human' : 'donor-clone', charsSpent: 0, existing }); n++; continue }
-      if (spent + [...text].length > maxChars) { stop = `max-chars ${maxChars} reached (spent ${spent})`; break }
-      try { r = await renderCall(body(text, true)) } catch (err) { stop = `network: ${err.message}`; break }
+      if (sascha || clone) { append(F.render, { text, audioId: (sascha || clone).audioId, source: sascha ? 'donor-human' : 'donor-clone', charsSpent: 0, existing }); n++; return }
+      if (spent + [...text].length > maxChars) { stop = `max-chars ${maxChars} reached (spent ${spent})`; return }
+      try { r = await renderCall(body(text, true)) } catch (err) { stop = `network: ${err.message}`; return }
       j = r.json || {}
     }
-    if (r.status < 200 || r.status > 299 || !j.ok) { stop = `${r.status} ${j.code || ''} ${String(j.error || '').slice(0, 300)} on "${text}"`; append(F.render + '.refused', { text, status: r.status, code: j.code, error: j.error }); break }
+    if (r.status < 200 || r.status > 299 || !j.ok) { stop = `${r.status} ${j.code || ''} ${String(j.error || '').slice(0, 300)} on "${text}"`; append(F.render + '.refused', { text, status: r.status, code: j.code, error: j.error }); return }
     spent += j.charsSpent || 0; n++
     append(F.render, { text, audioId: j.audioId, source: j.source, charsSpent: j.charsSpent || 0, voiceId: j.voiceId, model: j.model || j.modelId || null, existing })
     if (n % 200 === 0) console.log(`fill ${n}/${todo.length}, ${spent} chars`)
     if (gap) await new Promise((res) => setTimeout(res, gap))
   }
+  const par = Number(arg('--parallel', 3))   // ElevenLabs: small; the load gate is read before every round
+  let next = 0, rounds = 0
+  const worker = async () => {
+    while (!stop && next < todo.length) {
+      if (rounds++ % 50 === 0) await waitGreen()
+      await one(todo[next++])
+    }
+  }
+  await Promise.all([...Array(par)].map(worker))
   console.log(stop ? `STOPPED: ${stop}` : 'fill finished', `| ${n} texts this run, ${spent} chars total`)
   if (stop) process.exitCode = 2
 }
