@@ -217,9 +217,25 @@ function englishSyllables(text) {
   return n;
 }
 
+// Tamil syllables counted, not estimated (cs #969, Tamil memo): each vowel letter (அ–ஔ) is one, and each consonant
+// (க–ஹ) WITHOUT a following pulli (்) is one (bare = inherent a, or carrying a vowel sign). Pulli consonants are codas.
+// The chars/3.5 estimate stripped the combining signs and counted about half, so the 8-syllable cap never fired.
+function tamilSyllables(text) {
+  const s = String(text || '');
+  let n = 0;
+  for (let i = 0; i < s.length; i++) {
+    const c = s.charCodeAt(i);
+    if (c >= 0x0B85 && c <= 0x0B94) n++;
+    else if (c >= 0x0B95 && c <= 0x0BB9 && s.charCodeAt(i + 1) !== 0x0BCD) n++;
+  }
+  return n;
+}
+
 function estimateSyllables(text, courseCode) {
   if (!text) return 0;
-  if (getTargetLang(String(courseCode || '')) === 'eng') return englishSyllables(text);
+  const lang = getTargetLang(String(courseCode || ''));
+  if (lang === 'eng') return englishSyllables(text);
+  if (lang === 'tam') return tamilSyllables(text);
   const charsPerSyl = getCharsPerSyllable(courseCode);
   const cleaned = text.trim().replace(/[^\p{L}\p{N}\s]/gu, '');
   return Math.round(cleaned.length / charsPerSyl);
@@ -263,5 +279,6 @@ module.exports = {
   MAX_LEGO_SYLLABLES,
   estimateSyllables,
   englishSyllables,
+  tamilSyllables,
   checkLegoSyllables,
 };
