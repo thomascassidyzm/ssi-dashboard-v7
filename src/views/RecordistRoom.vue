@@ -3924,7 +3924,7 @@ const batchHeader = computed(() => {
   const h = homeSummary.value
   const tongue = h ? headerLanguage(parts[0], h.language, h.languageName) : ''
   if (tongue) parts.unshift(tongue)
-  if (t.kind === 'health') parts.push(b && b.section ? b.section.title : null)
+  if (t.kind === 'health' || (t.kind === 'voiceover' && b && b.section)) parts.push(b && b.section ? b.section.title : null)
   else if (t.kind === 'phrase') parts.push(b ? `${b.courseLabel ? `${b.courseLabel} ` : ''}batch ${b.batch} of ${t.batches.length}` : null)
   else if (t.batches.length > 1) parts.push(`batch ${batchScope.value.batch} of ${t.batches.length}`)
   else if (t.kind !== 'seed' && t.kind !== 'lego') parts[parts.length - 1] = t.title.replace(`${courseWordsFor(t.courseCode)}: `, '') // a script names itself

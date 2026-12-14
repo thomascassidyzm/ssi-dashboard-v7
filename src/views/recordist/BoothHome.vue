@@ -242,7 +242,7 @@ const isUpNext = (t, b) => !!(next.value && next.value.track.key === t.key && ne
 
 function batchName(t, b) {
   // A Health card's batch is a section, named by its own title (cs #851): "Health pod", "Scene 1".
-  if (t.kind === 'health' && b.section && b.section.title) return b.section.title
+  if ((t.kind === 'health' || t.kind === 'voiceover') && b.section && b.section.title) return b.section.title
   if (t.kind === 'phrase') return `${b.courseLabel || ''} batch ${b.batch}`.trim().replace(/^./, (c) => c.toUpperCase())
   return t.batches.length > 1 ? `Batch ${b.n}` : t.title
 }

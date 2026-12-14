@@ -81,7 +81,7 @@ function voiceoverLinesFor(recordist, scripts = SCRIPTS) {
       // What the booth shows under the line: where it goes in the video and how long it may run.
       // `card` (job #412·AN): a script that names its own card is never merged into another script filed under the
       // same course; absent = the card is the course (voiceover.<fileUnder>), as before.
-      voiceover: { video: video.title, label: line.label, aimSec: line.aimSec, fitSec: line.fitSec, ...(video.card ? { card: video.card } : {}) },
+      voiceover: { video: video.title, label: line.label, aimSec: line.aimSec, fitSec: line.fitSec, ...(video.card ? { card: video.card } : {}), ...(line.section ? { section: line.section } : {}) },
     }))
   }
   return out

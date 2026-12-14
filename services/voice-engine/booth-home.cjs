@@ -119,6 +119,18 @@ function chunkTrack(key, lines) {
     }
     return [...bySection.keys()].sort((a, b) => a - b).map((n) => bySection.get(n))
   }
+  // A voiceover card whose lines name a `section` (Fred's game, cs #375: one per word area, then Verbs) is cut by
+  // section, in first-appearance order, like the Health card. A script with no sections is read whole, as before.
+  const sectionOf = (l) => (l.voiceover && l.voiceover.section) || null
+  if (key.startsWith('voiceover.') && lines.some(sectionOf)) {
+    const bySection = new Map()
+    for (const l of lines) {
+      const s = sectionOf(l) || ''
+      if (!bySection.has(s)) bySection.set(s, [])
+      bySection.get(s).push(l)
+    }
+    return [...bySection.values()]
+  }
   const size = batchSizeOf(key)
   if (!size || lines.length <= size) return [lines]
   const out = []
@@ -174,6 +186,11 @@ function buildHomeTracks(lines, phrases = null, phraseBatches = null) {
       if (key === HEALTH_TRACK) {
         const sec = healthSectionOf(b[0]) || {}
         out.section = { key: sec.key || null, title: sec.title || null }
+        out.firstLeft = firstLeftOf(b)
+      }
+      // A sectioned voiceover card's batch is a section too (cs #375): {key, title} = the area's name.
+      if (key.startsWith('voiceover.') && b[0] && b[0].voiceover && b[0].voiceover.section) {
+        out.section = { key: b[0].voiceover.section, title: b[0].voiceover.section }
         out.firstLeft = firstLeftOf(b)
       }
       return out
