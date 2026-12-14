@@ -449,6 +449,22 @@
               Execute {{ nextPhaseAction }}
             </button>
 
+            <!-- Spend cap + estimate beside Start (cs #176·AV) -->
+            <div v-if="buildMode === 'builder' && controls.start.show" class="flex flex-wrap items-center gap-2 text-xs text-ink-muted" data-testid="build-spend-cap">
+              <span>Build to seed</span>
+              <input type="number" min="1" :max="seedCount" :value="capBuildToEffective" @input="capBuildTo = Number($event.target.value) || null"
+                class="w-16 px-1 py-0.5 bg-surface-2 border border-line/50 rounded text-ink font-mono" />
+              <span>· cap</span>
+              <input type="number" min="1" step="1000000" :value="capTokensEffective" @input="capTokens = Number($event.target.value) || null"
+                class="w-28 px-1 py-0.5 bg-surface-2 border border-line/50 rounded text-ink font-mono" />
+              <span>tokens ({{ fmtTokens(capTokensEffective) }}) · spawns</span>
+              <input type="number" min="1" placeholder="any" v-model.number="capSpawns"
+                class="w-14 px-1 py-0.5 bg-surface-2 border border-line/50 rounded text-ink font-mono" />
+              <span :class="capEstimate.source.startsWith('heuristic') ? 'text-amber-400' : 'text-emerald-400'">
+                Est. {{ fmtTokens(capEstimate.estimate) }} tokens for {{ capEstimate.seeds }} seeds
+                ({{ fmtTokens(capEstimate.perSeed) }}/seed, {{ capEstimate.source }}). Tokens only — no $ price in code.
+              </span>
+            </div>
             <!-- BUILDER MODE: Start Button — disabled until the first status answer (job #482) -->
             <button
               v-if="buildMode === 'builder' && controls.start.show"
@@ -818,6 +834,7 @@ import { nextJobStatus, buildControls, statusBadgeText } from '@/services/build-
 import { useCourses } from '../composables/useCourses'
 import FilterSelect from '../components/ui/FilterSelect.vue'
 import { nextIncompletePhase } from '@/utils/pipelinePhases'
+import { estimateRun, fmtTokens, spendCapBody, capErrorMessage, DEFAULT_SEEDS_PER_RUN } from '@/services/spend-cap'
 
 const route = useRoute()
 const router = useRouter()
@@ -865,6 +882,18 @@ const stats = ref([
 const jobStatus = ref('checking') // checking, idle, running, stopping, stuck, paused
 const lastStop = ref(null)
 const startError = ref(null)
+// Spend cap for Start (cs #176·AV): the builder refuses any start without one.
+const capBuildTo = ref(null)
+const capTokens = ref(null)
+const capSpawns = ref(null)
+const capBuildToEffective = computed(() => {
+  const done = builderProgress.value.currentSeed || 0
+  return Math.min(Math.max(capBuildTo.value || (done + DEFAULT_SEEDS_PER_RUN), done), seedCount.value)
+})
+const capEstimate = computed(() => estimateRun({
+  done: builderProgress.value.currentSeed || 0, target: capBuildToEffective.value, lastStop: lastStop.value,
+}))
+const capTokensEffective = computed(() => capTokens.value || capEstimate.value.defaultCap)
 const buildQueued = ref(null) // { message, position } while this course waits for a build lane (cs #110·AR)
 const starting = ref(false)
 let buildStatusTimer = null
@@ -1759,8 +1788,9 @@ async function startCourseBuilder() {
       },
       body: JSON.stringify({
         terminal: agentEngine.value === 'cli' ? 'iTerm2' : agentEngine.value === 'terminal' ? 'Terminal' : 'iTerm2',
-        targetSeeds: seedCount.value,
-        parallel: true
+        targetSeeds: capBuildToEffective.value,
+        parallel: true,
+        ...spendCapBody(capTokensEffective.value, capSpawns.value),
       })
     })
 
@@ -1768,7 +1798,7 @@ async function startCourseBuilder() {
       const errData = await response.json().catch(() => ({}))
       // 409 = a build is already running for this course: say so, and show it (job #482).
       if (response.status === 409) await fetchBuildStatus()
-      throw new Error(errData.error || 'Failed to start course builder')
+      throw new Error(capErrorMessage(errData) || 'Failed to start course builder')
     }
 
     const result = await response.json()

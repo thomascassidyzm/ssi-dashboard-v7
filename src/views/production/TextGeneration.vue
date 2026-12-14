@@ -327,6 +327,25 @@
               </button>
             </div>
           </div>
+          <div
+            v-if="!stageLocked('build-team') && !stageComplete('build-team') && buildJob !== 'running' && buildJob !== 'checking'"
+            class="mt-2 flex flex-wrap items-center gap-2 text-xs text-ink-muted"
+            data-testid="build-spend-cap"
+          >
+            <span>Build to seed</span>
+            <input type="number" min="1" :max="seedCount" :value="capBuildToEffective" @input="capBuildTo = Number($event.target.value) || null"
+              class="w-16 px-1 py-0.5 bg-surface-2 border border-line/50 rounded text-ink font-mono" />
+            <span>· cap</span>
+            <input type="number" min="1" step="1000000" :value="capTokensEffective" @input="capTokens = Number($event.target.value) || null"
+              class="w-28 px-1 py-0.5 bg-surface-2 border border-line/50 rounded text-ink font-mono" />
+            <span>tokens ({{ fmtTokens(capTokensEffective) }}) · spawns</span>
+            <input type="number" min="1" placeholder="any" v-model.number="capSpawns"
+              class="w-14 px-1 py-0.5 bg-surface-2 border border-line/50 rounded text-ink font-mono" />
+            <span :class="capEstimate.source.startsWith('heuristic') ? 'text-amber-400' : 'text-emerald-400'">
+              Est. {{ fmtTokens(capEstimate.estimate) }} tokens for {{ capEstimate.seeds }} seeds
+              ({{ fmtTokens(capEstimate.perSeed) }}/seed, {{ capEstimate.source }}). No $ price in code — tokens only.
+            </span>
+          </div>
           <div v-if="!stageLocked('build-team')" class="mt-2 h-1 bg-surface-2/50 rounded-full overflow-hidden">
             <div class="h-full rounded-full bg-emerald-500 transition-all duration-500" :style="{ width: `${buildPercent}%` }"></div>
           </div>
@@ -706,6 +725,7 @@ import { getApiUrl, fetchJson } from '@/services/api'
 import { dirFor } from '@/utils/textDirection.js'
 import { useBuildMonitor } from '@/composables/useBuildMonitor'
 import { nextJobStatus } from '@/services/build-status-view'
+import { estimateRun, fmtTokens, spendCapBody, DEFAULT_SEEDS_PER_RUN } from '@/services/spend-cap'
 import { isConfigured as isSupabaseConfigured, getCourseProgress, getSeedGrid as sbGetSeedGrid, getSeedDetail, getGenderPairs } from '@/services/supabase'
 import GenderPairText from '@/components/production/GenderPairText.vue'
 import FilterSelect from '@/components/ui/FilterSelect.vue'
@@ -790,6 +810,19 @@ const translateStarting = ref(false)
 const translateSpawned = ref(false)
 const translateResetting = ref(false)
 const buildTeamStarting = ref(false)
+// Spend cap for Start / Restart / Resume now (cs #176·AV): the builder refuses any start without one.
+const capBuildTo = ref(null)      // build up to this seed; null = done + DEFAULT_SEEDS_PER_RUN
+const capTokens = ref(null)       // null = the default (estimate × 1.2)
+const capSpawns = ref(null)
+const capBuildToEffective = computed(() => {
+  const done = progress.value.currentSeed || 0
+  const want = capBuildTo.value || (done + DEFAULT_SEEDS_PER_RUN)
+  return Math.min(Math.max(want, done), seedCount.value)
+})
+const capEstimate = computed(() => estimateRun({
+  done: progress.value.currentSeed || 0, target: capBuildToEffective.value, lastStop: buildLastStop.value,
+}))
+const capTokensEffective = computed(() => capTokens.value || capEstimate.value.defaultCap)
 const buildTeamSpawned = ref(false)
 const buildQueued = ref(null) // cs #110·AR: { message, position } while waiting for a build lane
 // The course builder's own answer about this course's build (job #482). 'checking' until the
@@ -1475,7 +1508,7 @@ async function startBuildTeam() {
     const result = await fetchJson(`${apiBase}/api/build/team-start/${courseCode}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ targetSeeds: seedCount.value })
+      body: JSON.stringify({ targetSeeds: capBuildToEffective.value, ...spendCapBody(capTokensEffective.value, capSpawns.value) })
     })
     if (result.ok && result.queued) {
       buildQueued.value = { message: result.message, position: result.position }

@@ -418,6 +418,10 @@ async function getBuildStatus(ctx, courseCode) {
           reset_at: j.metadata?.reset_at || null,
           auto_resume: j.metadata?.auto_resume || null,
           message: describeStop(j, { completed }),
+          // Spend of the last run (cs #176·AV): the dashboard's Start derives tokens-per-seed from these to
+          // price the next run. tokens = this spawn only; seeds_at_start lets the page divide by seeds built.
+          tokens_used: j.metadata?.tokens?.total ?? null,
+          seeds_at_start: j.metadata?.seeds_at_start ?? null,
         };
       }
     } catch (e) { /* no history */ }
