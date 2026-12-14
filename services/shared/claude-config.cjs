@@ -81,10 +81,19 @@ const TOKENS_DIR = path.join(CLAUDE_CONFIG_DIR, 'tokens')
  */
 const OVERSPILL_DIR = path.join(CLAUDE_CONFIG_DIR, 'tokens-overspill')
 const DEFAULT_EMAIL = 'claude@saysomethingin.com'
-// KAI-GMAIL FIRST (Tom 2026-12-08, cs #613: "Kai needs his work to go to Kai-Gmail rather than claude@"). Popty's
-// builds and APPLY are Kai's work, so kai-gmail takes every spawn while its week is below full and it is not steered
-// avoid; claude@ is the fallback once kai-gmail is spent. A Control panel hammer still wins (Tom's live steer).
-const FIRST_EMAIL = (process.env.SSI_CLAUDE_FIRST_EMAIL || 'kai.claude@saysomethingin.com').toLowerCase()
+/*
+ * EXPIRY ORDER ACROSS ALL ACCOUNTS (cs #169·AV, Tom 2026-12-13 20:35Z, r-2026-12-13-kai-s-work-can-run-on: "Kai's
+ * work should be able to run on any account"; accounts are drawn in expiry order for everyone). This SUPERSEDES
+ * r-2026-11-04 (claude@ + kai-gmail only) and cs #613's KAI-GMAIL FIRST: the weekend of 13 Dec drained kai-gmail
+ * first and then claude@ while four other accounts sat near empty. Now, per spawn:
+ *   0. an account switched OFF on the Control panel (account-routing.json "off") is never picked — if every
+ *      account is off, the spawn is REFUSED (pickSpawnAccount throws ALL_ACCOUNTS_OFF), never defaulted;
+ *   1. a hammer steer still wins (Tom's live steer);
+ *   2. otherwise not-full, not-avoid accounts, SOONEST WEEKLY RESET FIRST (use it before it expires), ties by
+ *      most headroom. Never kai-gmail-first. FIRST_EMAIL is kept only as an export name and is no longer used.
+ * An unknown gauge is never 0: an account without a readable weekly gauge ranks behind every account with one.
+ */
+const FIRST_EMAIL = null
 const WEEK_H = 168
 // Points a bulk run may run AHEAD of an account's pro-rata share of the week before it is held. Small enough
 // that a run cannot eat a week in a day (4 Nov: 76 points in eight hours), big enough not to stutter.
@@ -141,14 +150,34 @@ function readToken(file) {
 // THE SSi PAIR WITHOUT A tokens/ DIR (cs #613, 2026-12-08): on watson-1 tokens/ had gone, so the pick saw no
 // candidates and EVERY spawn billed claude@'s default token — kai-gmail never took a Popty build. With no tokens/
 // entries the pair is read straight from the surface's own account dirs (a sibling of this config dir).
-const PAIR_DIRS = { 'claude@saysomethingin.com': 'account-3', 'kai.claude@saysomethingin.com': 'kai-gmail' }
+// cs #169·AV: no longer just the pair — EVERY sibling account dir with a token and an oauthAccount email
+// (r-2026-12-13-kai-s-work-can-run-on). The switch-off is applied in liveCandidates, not here.
+function accountDirCandidates(root = path.dirname(CLAUDE_CONFIG_DIR)) {
+  const out = []
+  let dirs = []
+  try { dirs = fs.readdirSync(root) } catch {}
+  for (const d of dirs) {
+    const file = path.join(root, d, '.cs-oauth-token')
+    let email = null
+    try { email = JSON.parse(fs.readFileSync(path.join(root, d, '.claude.json'), 'utf8')).oauthAccount?.emailAddress || null } catch {}
+    if (email && fs.existsSync(file) && !out.some((c) => c.email === email.toLowerCase())) out.push({ email: email.toLowerCase(), file })
+  }
+  return out
+}
 function candidates(dir = TOKENS_DIR) {
   let names = []
   try { names = fs.readdirSync(dir).filter((n) => n.includes('@')) } catch {}
-  if (!names.length && dir === TOKENS_DIR) {
-    return Object.entries(PAIR_DIRS).map(([email, d]) => ({ email, file: path.join(path.dirname(CLAUDE_CONFIG_DIR), d, '.cs-oauth-token') }))
-  }
+  if (!names.length && dir === TOKENS_DIR) return accountDirCandidates()
   return names.map((email) => ({ email: email.toLowerCase(), file: path.join(dir, email) }))
+}
+// The Control panel's OFF switch (account-routing.json "off", written only by Tom's switch, r-2026-11-19). 30 s cache.
+let offCache = { at: 0, set: new Set() }
+function switchedOff() {
+  if (Date.now() - offCache.at < 30e3) return offCache.set
+  let set = new Set()
+  try { set = new Set((JSON.parse(fs.readFileSync(ROUTING_FILE, 'utf8')).off || []).map((e) => String(e).toLowerCase())) } catch {}
+  offCache = { at: Date.now(), set }
+  return set
 }
 
 // The weekly percent used, or null when unreadable. weekly_all_known:false / stale:true mean UNKNOWN, never 0.
@@ -192,20 +221,20 @@ function pickAccount(cands, { usage = {}, steer = {}, now = Date.now(), full = {
   const g = (c) => usage[c.email] || usage[Object.keys(usage).find((k) => k.toLowerCase() === c.email)] || null
   const pct = (c) => weeklyPct(g(c))
   const known = cands.filter((c) => pct(c) !== null)
-  const first = cands.find((c) => c.email === FIRST_EMAIL)
-  if (!known.length) return first || cands.find((c) => c.email === DEFAULT_EMAIL) || cands[0]
+  if (!known.length) return cands.find((c) => c.email === DEFAULT_EMAIL) || cands[0]
   // HAMMER = FILL IT UNTIL IT RUNS OUT (Tom 2026-10-27 #337, restated 2026-11-04 for the weekly gauge): the
   // least-filled hammer first, so two hammers fill equally.
   const hammers = known.filter((c) => steer[c.email] === 'hammer' && pct(c) < fullPctOf(c.email, full))
   if (hammers.length) return [...hammers].sort((a, b) => pct(a) - pct(b) || (b.email === DEFAULT_EMAIL) - (a.email === DEFAULT_EMAIL))[0]
-  if (first && steer[first.email] !== 'avoid' && (pct(first) === null || pct(first) < fullPctOf(first.email, full))) return first
   const narrow = (set, pred) => { const k = set.filter(pred); return k.length ? k : set }
   let pool = narrow(known, (c) => pct(c) < fullPctOf(c.email, full))
   pool = narrow(pool, (c) => steer[c.email] !== 'avoid')
-  pool = narrow(pool, (c) => underPace(g(c), now))
+  // Soonest weekly reset first (cs #169·AV); an unknown reset ranks last; ties by most headroom.
+  const reset = (c) => { const t = Date.parse(g(c) && g(c).weekly_all_resets_at); return Number.isFinite(t) && t > now ? t : Infinity }
   const head = (c) => 100 - pct(c)
   return [...pool].sort((a, b) =>
-    head(b) - head(a)
+    (reset(a) - reset(b) || 0)
+    || head(b) - head(a)
     || (b.email === DEFAULT_EMAIL) - (a.email === DEFAULT_EMAIL))[0]
 }
 
@@ -238,7 +267,7 @@ function readUsage() {
   } catch { return {} }
 }
 
-function liveCandidates() { return candidates().filter((c) => readToken(c.file)) }
+function liveCandidates() { const off = switchedOff(); return candidates().filter((c) => !off.has(c.email) && readToken(c.file)) }
 
 /**
  * The account a spawn bills: { email, file }. `exclude` (emails) drops accounts a caller knows
@@ -259,6 +288,12 @@ function pickSpawnAccount({ exclude = [], overspill = false } = {}) {
       const c = pickAccount(spill, opts)
       if (c) return { email: c.email, file: c.file, overspill: true }
     }
+  }
+  // Every account switched off on the Control panel: refuse, never fall back to the default token (cs #169·AV).
+  if (!all.length && candidates().length && candidates().every((c) => switchedOff().has(c.email))) {
+    const e = new Error('ALL_ACCOUNTS_OFF: every Claude account is switched off on the Control panel — nothing spawned')
+    e.code = 'ALL_ACCOUNTS_OFF'
+    throw e
   }
   const c = pickAccount(kept.length ? kept : all, opts)
   return c ? { email: c.email, file: c.file } : { email: null, file: OAUTH_TOKEN_FILE }
