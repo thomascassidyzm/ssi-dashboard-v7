@@ -1016,7 +1016,7 @@ module.exports = function (ctx) {
           // A failed write is logged, not swallowed; the lane gate still finds the builder by job id and
           // re-records the pid on its next read (cs #522·AR).
           const { error: pidErr } = await ctx.supabase.from('build_jobs').update({
-            metadata: { ...baseMeta, pid: agent.cbPid || null, log_file: agent.cbLogFile || null, log_offset: agent.cbLogOffset ?? null, account: agent.cbAccount || null },
+            metadata: { ...baseMeta, pid: agent.cbPid || null, log_file: agent.cbLogFile || null, log_offset: agent.cbLogOffset ?? null, account: agent.cbAccount || null, session_id: agent.cbSessionId || null },
           }).eq('id', jobId);
           if (pidErr) console.warn(`[BuildTeam] could not record builder pid ${agent.cbPid} for ${courseCode} (${jobId}): ${pidErr.message}`);
         }

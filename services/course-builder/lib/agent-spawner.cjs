@@ -32,6 +32,10 @@ function spawnInTerminal(ctx, cmd, label, courseCode, terminal, opts = {}) {
   // string (not just env) because iTerm/Terminal write-text launches a fresh
   // login shell that does not inherit this process's env.
   const setup = claudeSpawnSetup({ exclude: opts.excludeAccounts || [] });
+  // A known session id per spawn (cs #169·AV), so its tokens can be summed from the CLI's transcript afterwards.
+  const sessionId = require('crypto').randomUUID();
+  if (/\bclaude --/.test(cmd)) cmd = cmd.replace(/\bclaude --/, `claude --session-id ${sessionId} --`);
+  console.log(`[spend] spawn ${label} ${courseCode} account=${setup.email || 'default'} session=${sessionId}`);
   cmd = `${setup.exportCmd} && ${cmd}`;
   const effectiveTerminal = ctx.SPAWN_MODE === 'headless' ? 'headless' : (terminal || ctx.SPAWN_MODE || 'iTerm2');
 
@@ -53,6 +57,7 @@ function spawnInTerminal(ctx, cmd, label, courseCode, terminal, opts = {}) {
     agent.on('exit', (code) => console.log(`[SPAWN] ${label} exited (code: ${code})`));
 
     agent.cbAccount = setup.email;
+    agent.cbSessionId = sessionId;
     agent.cbLogFile = logFile;
     agent.cbLogOffset = logOffset;
     agent.cbPid = agent.pid;

@@ -11,6 +11,7 @@
  */
 
 const { execFile } = require('child_process')
+const { logSpend, usageNumbers } = require('./claude-usage.cjs')
 const { claudeSpawnEnv } = require('./claude-config.cjs')
 
 // The CLI's own words when an account's allowance is spent (4 Nov: "You've hit your weekly limit · resets …").
@@ -70,7 +71,8 @@ function claudeChatOnce(prompt, options, exclude) {
   const { model = HAIKU_MODEL, system, timeout = 120000, thinkingTokens, agentic = false } = options
 
   return new Promise((resolve, reject) => {
-    const args = ['--print', '--model', model]
+    // JSON result so every call logs its account and tokens (cs #169·AV); the text returned is unchanged.
+    const args = ['--print', '--output-format', 'json', '--model', model]
     // LEAN BY DEFAULT (cs #749, Tom 2026-12-08: "No wonder we're spanking through so many tokens"). Every call
     // here is text in, text out, yet each one carried the whole Claude Code harness: tool definitions, the coding
     // system prompt, the prod checkout's CLAUDE.md, and a transcript written to /var (2.3 GB a day). Measured
@@ -130,7 +132,23 @@ function claudeChatOnce(prompt, options, exclude) {
         reject(err)
         return
       }
-      resolve(stdout.trim())
+      const raw = stdout.trim()
+      let j = null
+      try { j = JSON.parse(raw) } catch {}
+      if (!j || typeof j.result !== 'string') {
+        logSpend({ kind: 'cli', label: model, account: email, tokens: null, note: 'no JSON result' })
+        resolve(raw)
+        return
+      }
+      logSpend({ kind: 'cli', label: model, account: email, tokens: usageNumbers(j.usage) })
+      if (j.is_error) {
+        const err = new Error(`claude --print --model ${model} returned an error: ${j.result.slice(0, 400)}`)
+        if (SPENT_RE.test(j.result)) err.spentAccount = email
+        console.error(`[claude-cli] ${err.message}${err.spentAccount ? ` [account ${email} spent]` : ''}`)
+        reject(err)
+        return
+      }
+      resolve(j.result.trim())
     })
 
     // Send prompt via stdin

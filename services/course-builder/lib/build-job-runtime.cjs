@@ -10,12 +10,16 @@
  *   log_offset  the log's size before this run, so a finished run is judged on ITS
  *               output only — the fry log holds three runs, and run 1's background-kill
  *               line would otherwise colour every later run
- *   account     the SSi Claude account the spawn billed (claude@ or kai-gmail)
+ *   account     the SSi Claude account the spawn billed
+ *   session_id  the CLI session id the spawn was started with (cs #169·AV); at finalize its transcript is
+ *               summed into metadata.tokens {input, output, cache_creation, cache_read, total} and logged
+ *               as one "[spend]" line + logs/claude-spawns.jsonl. tokens = null means no transcript found.
  */
 
 const fs = require('fs');
 const { execFileSync } = require('child_process');
 const { classifyBuildExit, describeStop } = require('./build-stop-reason.cjs');
+const { sessionUsage, logSpend } = require('../../shared/claude-usage.cjs');
 
 function isProcessAlive(pid) {
   if (!Number.isInteger(pid) || pid <= 1) return false;
@@ -181,6 +185,11 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
     reset_at: outcome.reset_at || null,
     usage_limit: outcome.limit || null,
   };
+  // WHO PAID AND HOW MUCH (cs #169·AV): this spawn's tokens, read from its own transcript.
+  const tokens = meta.session_id ? sessionUsage(meta.session_id) : null;
+  newMeta.tokens = tokens;
+  if (!tokens) newMeta.tokens_note = meta.session_id ? 'transcript not found' : 'spawned before session ids were recorded';
+  logSpend({ kind: 'build', label: job.pass || 'build', course: job.course_code, job_id: job.id, account: meta.account || null, session_id: meta.session_id || null, tokens });
   if (RESUMABLE_STOPS.has(outcome.stop_reason) && typeof decideResume === 'function') {
     newMeta.auto_resume = decideResume({ ...job, metadata: newMeta }, outcome, now);
   }
