@@ -255,6 +255,8 @@ function checkDeclaration(decl, phrases) {
     axes: s.axes,
     floors: decl.floors,
     floor_failures: s.floor_failures,
+    // cs #344: FRAME/POS/NEIGH/JUNCT shortfalls flag the set for a person; they never fail it or drive a retry.
+    variety_flags: s.variety_flags, flagged: s.flagged, sides: s.sides,
     splits: s.splits,
     declared_pool: decl.frame_pool.total,
     distinct_frames: s.distinct_frames,

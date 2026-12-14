@@ -447,6 +447,7 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
     attempts.push({ attempt: attempt + 1, overallPass: gate.overallPass && declPass && !extraReasons.length,
                     failingGates: gate.failingGates,
                     declarationFloors: declarationCheck.checked ? declarationCheck.floor_failures : null,
+                    varietyFlags: declarationCheck.checked ? (declarationCheck.variety_flags || []) : null,
                     claimHonesty: declarationCheck.checked ? declarationCheck.claim_honesty : null,
                     reasons });
     if (gate.overallPass && declPass && !extraReasons.length) break;
@@ -510,6 +511,9 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
     declarationCheck,
     declarationPath,
     blocked,
+    // cs #344: a set that passes with thin variety is ACCEPTED and named here for a person to review —
+    // never a refusal, never a retry, never a hold.
+    varietyFlags: !blocked && declarationCheck && declarationCheck.checked ? (declarationCheck.variety_flags || []) : [],
     attempts,
     ...(extraCheck ? { extraReasons } : {}),
     // Phrases taken out of the set so the rest could pass (cs #957): never silent.

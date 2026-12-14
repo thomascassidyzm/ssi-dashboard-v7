@@ -51,6 +51,7 @@ function isGateRefusal(result) {
 
 function createHoldStore(file = defaultFile()) {
   let holds = null; // key -> hold
+  const flags = new Map(); // key -> latest variety flag on an ACCEPTED set (cs #344); never consulted by find()
 
   function load() {
     if (holds) return holds;
@@ -61,6 +62,7 @@ function createHoldStore(file = defaultFile()) {
       if (!line.trim()) continue;
       try {
         const rec = JSON.parse(line);
+        if (rec.kind === 'variety_flag') { flags.set(rec.key, rec); continue; } // accepted sets, never holds (cs #344)
         if (rec.released) holds.delete(rec.key); else holds.set(rec.key, rec);
       } catch (_) { /* a torn last line is skipped, never fatal */ }
     }
@@ -107,11 +109,38 @@ function createHoldStore(file = defaultFile()) {
     return true;
   }
 
+  /**
+   * A set that passed every blocking gate but missed a variety floor (cs #344, Kai 14 Dec: "flag it to look
+   * at it, but it doesn't need to block"). Recorded for review only: find() never sees it, so it cannot hold
+   * the LEGO, and nothing re-asks the model because of it.
+   */
+  function flag(courseCode, seed, lego, proposedLego, result, pipeline, seedLegos) {
+    load();
+    const dc = result.declarationCheck || {};
+    const rec = {
+      kind: 'variety_flag', key: holdKey(courseCode, seed, lego, proposedLego, seedLegos),
+      course_code: courseCode, seed: Number(seed), lego: Number(lego), pipeline,
+      lego_known: result.legoKnown ?? proposedLego?.known ?? null,
+      lego_target: result.legoTarget ?? proposedLego?.target ?? null,
+      flagged_at: new Date().toISOString(),
+      variety_flags: result.varietyFlags || [], axes: dc.axes || null, sides: dc.sides || null,
+      build: result.build || [], use: result.use || [],
+    };
+    flags.set(rec.key, rec);
+    append(rec);
+    return rec;
+  }
+
+  function listFlags(courseCode) {
+    load();
+    return [...flags.values()].filter((f) => !courseCode || f.course_code === courseCode);
+  }
+
   function list(courseCode) {
     return [...load().values()].filter((h) => !courseCode || h.course_code === courseCode);
   }
 
-  return { find, record, release, list, file };
+  return { find, record, release, list, flag, listFlags, file };
 }
 
 let shared = null;

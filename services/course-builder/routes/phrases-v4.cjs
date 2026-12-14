@@ -51,6 +51,12 @@ module.exports = function phrasesV4Routes(ctx) {
     res.json({ ok: true, course_code: req.params.courseCode, count: holds.length, holds, spawn_gate: phraseSpawnGate.stats() });
   });
 
+  // cs #344: accepted sets that missed a variety floor, for a person to look at. Not holds.
+  router.get('/phrases/flagged/:courseCode', (req, res) => {
+    const flags = phraseHolds().listFlags(req.params.courseCode);
+    res.json({ ok: true, course_code: req.params.courseCode, count: flags.length, flags });
+  });
+
   router.post('/phrases/v4/generate/:courseCode', async (req, res) => {
     const courseCode = req.params.courseCode;
     const body = req.body || {};
@@ -75,8 +81,10 @@ module.exports = function phrasesV4Routes(ctx) {
     try {
       const result = await generateLegoPhrasesV4(ctx.supabase, courseCode, seed, lego, { proposedLego, ...(seedLegos ? { seedLegos } : {}), signal: callerGoneSignal(res) });
       const hold = isGateRefusal(result) ? phraseHolds().record(courseCode, seed, lego, proposedLego, result, 'v4', seedLegos) : null;
+      // A thin-variety set is accepted and flagged for review — never held, never retried (cs #344).
+      if (!result.blocked && result.varietyFlags && result.varietyFlags.length) phraseHolds().flag(courseCode, seed, lego, proposedLego, result, 'v4', seedLegos);
       const dc = result.declarationCheck;
-      const declWord = !dc || !dc.checked ? '' : dc.pass ? ' declaration PASS' : ` declaration FAIL (floors: ${dc.floor_failures.join(',')})`;
+      const declWord = !dc || !dc.checked ? '' : (dc.pass ? ' declaration PASS' : ` declaration FAIL (floors: ${dc.floor_failures.join(',')})`) + (dc.flagged ? ` FLAGGED for variety (${dc.variety_flags.join(',')})` : '');
       const dropWord = result.dropped && result.dropped.length ? ` (DROPPED ${result.dropped.length}: ${result.dropped.map((d) => `${d.role} "${d.known}" — ${d.reasons.join('; ')}`).join(' | ')})` : '';
       console.log(`[phrases-v4] ${courseCode} S${seed}L${lego} — ${result.build.length} BUILD / ${result.use.length} USE on ${result.model} in ${(result.elapsedMs / 1000).toFixed(0)}s — ${result.blocked ? (hold ? 'BLOCKED, HELD for review' : 'BLOCKED') : 'gate PASS'}${dropWord}${declWord} after ${result.attempts.length} attempt(s); v4 frames ${result.v4.frames}`);
       // ok is the gate verdict, not "the HTTP call worked" (same contract as v3).

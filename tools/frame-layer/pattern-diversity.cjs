@@ -194,7 +194,30 @@ function walkUnspaced(target, legoTarget) {
            right: after.length ? `t:${after[0]}` : '$' };
 }
 
-const FLOORS = { frame: 0.34, pos: 0.34, neigh: 0.30, junct: 0.50, split: 1.0 };
+/**
+ * VARIETY FLAGS, NOT BLOCKS (cs #344, Kai 14 Dec 12:36Z: "some legos just don't allow for much variety - if
+ * that happens, we can flag it to look at it, but it doesn't need to block"). FRAME / POS / NEIGH / JUNCT
+ * shortfalls are reported as `variety_flags` and never make `pass` false; only SPLIT (the seed's teaching job)
+ * still blocks. Floors one notch lower than before (frame 0.34→0.25, neigh 0.30→0.25, junct 0.50→0.40; pos
+ * stays 0.34 because one notch lower is "any one position", i.e. no floor). POS/NEIGH/JUNCT are measured on
+ * BOTH the known prompt and the target text and the better side counts (English articles and word order
+ * fooled the English-only reading: Hindi held sets pass 42/50 on the target side). NEIGH and JUNCT divide by
+ * min(n, VARIETY_N_CAP), so the bar stops rising past 8 phrases — writing more phrases is never punished.
+ */
+const FLOORS = { frame: 0.25, pos: 0.34, neigh: 0.25, junct: 0.40, split: 1.0 };
+const VARIETY_AXES = ['frame', 'pos', 'neigh', 'junct'];
+const VARIETY_N_CAP = 8;
+
+/** POS/NEIGH/JUNCT of one side's walks. Pure. */
+function walkAxes(walks, n) {
+  const poss = new Set(), lefts = new Set(), rights = new Set(), juncts = new Set();
+  for (const w of walks) {
+    if (w.pos !== 'absent') { poss.add(w.pos); juncts.add(`${w.left}→${w.right}`); }
+    if (w.left) lefts.add(w.left); if (w.right) rights.add(w.right);
+  }
+  const d = Math.max(1, Math.min(n, VARIETY_N_CAP));
+  return { pos: poss.size / 3, neigh: Math.min(1, (lefts.size + rights.size) / (2 * d)), junct: Math.min(1, juncts.size / d), positions: [...poss] };
+}
 
 /**
  * Split crossing. `split` = { id, name, outcomes: [{form, outcome, codex}] }.
@@ -254,25 +277,33 @@ function score(all, { lego, legoTarget = null, legoId = null, expensiveClass = '
   const phrases = (all || []).filter(isPractice);
   const n = phrases.length;
   if (!n) return null;
-  const sigs = new Set(), poss = new Set(), lefts = new Set(), rights = new Set(), juncts = new Set();
+  const sigs = new Set();
   const detail = phrases.map(p => {
-    const s = frameSig(matrixClause(p.known_text), matchers);
+    let s;
+    try { s = frameSig(matrixClause(p.known_text), matchers); } catch (e) { s = null; } // untagged: frame unknown, never a block
     const w = locate(p, { lego, legoTarget, legoId });
-    sigs.add(s);
-    // "absent" is not a position — it is a containment failure, counted separately.
-    if (w.pos !== 'absent') { poss.add(w.pos); juncts.add(`${w.left}→${w.right}`); }
-    if (w.left) lefts.add(w.left); if (w.right) rights.add(w.right);
-    return { ...p, frame: s, ...w };
+    // the target side, read on its own: the LEGO's target chunk in the target text (cs #344)
+    const t = legoTarget && p.target_text ? (walk(p.target_text, legoTarget, TARGET_WORD).pos !== 'absent'
+      ? walk(p.target_text, legoTarget, TARGET_WORD) : (walkUnspaced(p.target_text, legoTarget) || { pos: 'absent', left: null, right: null }))
+      : { pos: 'absent', left: null, right: null };
+    if (s != null) sigs.add(s);
+    return { ...p, frame: s, ...w, target_walk: t };
   });
   // the ceiling this basket could actually reach: you cannot exercise more
   // distinct frames than you have phrases, or than the course has attested.
   const frameCeiling = Math.max(1, Math.min(n, instantiableFrames == null ? n : instantiableFrames));
+  const knownSide = walkAxes(detail, n);
+  const targetSide = walkAxes(detail.map(d => d.target_walk), n);
+  // A phrase the tagger has not seen is left out of FRAME, never counted against it (no model call here).
+  const tagged = detail.filter(d => d.frame != null).length;
+  const frameUnknown = tagged < n;
   const axes = {
-    frame: Math.min(1, sigs.size / frameCeiling),
-    pos: poss.size / 3,
-    neigh: (lefts.size + rights.size) / (2 * n),
-    junct: juncts.size / n,
+    frame: !tagged ? 1 : Math.min(1, sigs.size / Math.max(1, Math.min(tagged, frameCeiling))),
+    pos: Math.max(knownSide.pos, targetSide.pos),
+    neigh: Math.max(knownSide.neigh, targetSide.neigh),
+    junct: Math.max(knownSide.junct, targetSide.junct),
   };
+  const poss = new Set([...knownSide.positions]);
   const splitReport = splits.map(sp => crossesSplit(phrases, sp));
   axes.split = splits.length ? splitReport.filter(s => s.crossed).length / splits.length : 1;
   // [SPEC:worker] weight the axis the pair's expensive class lives in
@@ -283,14 +314,19 @@ function score(all, { lego, legoTarget = null, legoId = null, expensiveClass = '
   const composite = Object.entries(axes).reduce((a, [k, v]) => a + v * W[k], 0) / tw;
   const floorFails = Object.entries(FLOORS)
     .filter(([k, f]) => (k !== 'split' || splits.length) && axes[k] < f).map(([k]) => k);
+  const varietyFlags = floorFails.filter(k => VARIETY_AXES.includes(k));
+  const blocking = floorFails.filter(k => !VARIETY_AXES.includes(k));
   return {
     phrase_count: n, components_excluded: (all || []).length - n,
     frame_ceiling: frameCeiling, instantiable_frames: instantiableFrames,
     lego_absent: detail.filter(d => d.pos === 'absent').length,
     located_by: detail.reduce((a, d) => { const k = d.located_by || 'absent'; a[k] = (a[k] || 0) + 1; return a; }, {}),
     distinct_frames: sigs.size, positions: [...poss], axes, weights: W,
-    composite: +composite.toFixed(3), floors: FLOORS, floor_failures: floorFails, splits: splitReport,
-    pass: floorFails.length === 0, detail,
+    composite: +composite.toFixed(3), floors: FLOORS, floor_failures: blocking, splits: splitReport,
+    // flagged for a person to look at, never a refusal and never a retry (cs #344)
+    variety_flags: varietyFlags, flagged: varietyFlags.length > 0, frame_unknown: frameUnknown,
+    sides: { known: knownSide, target: targetSide },
+    pass: blocking.length === 0, detail,
   };
 }
 
@@ -362,7 +398,7 @@ const sortForId = (a, b) => (ID_ROLE[a.phrase_role] ?? 9) - (ID_ROLE[b.phrase_ro
   || ((a.position ?? 0) - (b.position ?? 0));
 
 module.exports = {
-  locate, score, scoreBaskets, prepareScoring, withIds, frameSig, walk, matrixClause, skeleton, crossesSplit, FLOORS, MERGED };
+  locate, score, scoreBaskets, prepareScoring, withIds, frameSig, walk, matrixClause, skeleton, crossesSplit, FLOORS, VARIETY_AXES, VARIETY_N_CAP, MERGED };
 
 if (require.main === module) {
   require('dotenv').config({ quiet: true });
