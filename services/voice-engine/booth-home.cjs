@@ -97,6 +97,10 @@ function trackKeyOf(line) {
   // An Introductions card PER COURSE, North and South separately, each in its running order (Aran, 2026-11-02;
   // was one shared card, job #587). An intro both courses share is on both cards and recorded once.
   if (kind === 'introsentence') return `introsentence.${line.courseCode || 'all'}`
+  // ONE 'Record these first' CARD PER BOOTH (Aran, 2026-12-14, cs #326: "three separate cards called 'Record these
+  // first' - surely those should be merged into one?"). Was one per course (pinned.<course>). Each line keeps its own
+  // courseCode, slot (its line id) and pin reason/date, so a take still files where it did; only the card is shared.
+  if (kind === 'pinned') return 'pinned'
   // A voiceover script that names its own card (job #412·AN, Fred's game) is that card, whatever course it files under,
   // so it never merges into another script filed under the same course (the Richard Parks pod's Welsh card).
   if (kind === 'voiceover' && line.voiceover && line.voiceover.card) return `voiceover.${line.voiceover.card}`

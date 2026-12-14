@@ -3918,7 +3918,7 @@ const batchHeader = computed(() => {
   const b = t.batches.find(x => x.n === batchScope.value.batch)
   // Pod 1 English spans North and South, so no one course's words head it (job #537).
   // Encouragements (job #104·AL) are filed under a course only for the upload seam; no course's words head them.
-  const parts = [t.kind === 'podknown' || t.kind === 'podswap' || t.kind === 'voiceover' || t.kind === 'encouragement' || t.kind === 'health' ? null : courseWordsFor(t.courseCode), t.short]
+  const parts = [t.kind === 'podknown' || t.kind === 'podswap' || t.kind === 'voiceover' || t.kind === 'encouragement' || t.kind === 'health' || t.kind === 'pinned' ? null : courseWordsFor(t.courseCode), t.short]
   // WHICH LANGUAGE, in so many words (job #392): with Welsh and English one tab apart, the header
   // says it, unless the course words already begin with it ("English for New Welsh — North").
   const h = homeSummary.value
