@@ -283,7 +283,9 @@ async function batchGenderExpand(items, opts = {}) {
     resultMap.set(r.key, {
       expandedText: r.expandedText,
       wasModified: r.wasModified,
-      ...(r.failed ? { failed: true } : {}),
+      // The reason rides with the failure (cs #551): dropping it here is why the refusal read a bare
+      // "the expansion model failed" after #513 and #530 had already made callHaikuBatch carry it.
+      ...(r.failed ? { failed: true, error: r.error || null } : {}),
       ...(r.guard ? { guard: r.guard } : {})
     })
   }
