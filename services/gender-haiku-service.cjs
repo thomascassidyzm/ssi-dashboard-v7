@@ -160,12 +160,16 @@ async function callHaikuBatch(items, language, role, opts = {}) {
     const parsed = parseResponse(content)
 
     if (!parsed?.results || !Array.isArray(parsed.results)) {
-      console.warn('[GenderHaiku] Failed to parse response, returning originals')
+      // A reply that is not the JSON asked for used to fail with NO reason, so the refusal read a bare "expansion
+      // model failed" (cs #530: still the case after the picker fix). The reply's head now travels to the refusal.
+      const head = String(content || '').replace(/\s+/g, ' ').trim().slice(0, 160)
+      console.warn(`[GenderHaiku] Failed to parse response, returning originals: ${head || '(empty reply)'}`)
       return items.map(item => ({
         text: item.text,
         expandedText: item.text,
         wasModified: false,
-        failed: true
+        failed: true,
+        error: `model reply was not the JSON asked for: ${head || '(empty reply)'}`
       }))
     }
 
