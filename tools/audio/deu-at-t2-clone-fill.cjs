@@ -151,7 +151,15 @@ async function render() {
   console.log(`fill: ${todo.length} texts to decide (${seen.size} done), spent so far ${spent}, cap ${maxChars}`)
   let stop = null, n = 0
   const body = (text, approval) => ({ courseCode: COURSE, role: 'target2', text, voiceId: CLONE, voiceBound: true, purpose: PURPOSE, ...(approval ? { approval: APPROVAL } : {}) })
-  const one = async (text) => {
+  // Per-text timing (Kai 14 Dec): gate wait, call 1 (no approval: library lookup), call 2 (approval: spend guard + provider + write-back).
+  const TIM = path.join(DIR, 'timing.jsonl')
+  const one = async (text, gateMs) => {
+    let t0 = Date.now(), c1 = null, c2 = null
+    const timed = async (b) => { const a = Date.now(); try { return await renderCall(b) } finally { const d = Date.now() - a; if (c1 === null) c1 = d; else c2 = d } }
+    const done = () => append(TIM, { text, chars: [...text].length, gateMs, call1Ms: c1, call2Ms: c2, totalMs: Date.now() - t0 + gateMs })
+    try { await oneInner(text, timed) } finally { done() }
+  }
+  const oneInner = async (text, renderCall) => {
     let r
     try { r = await renderCall(body(text, false)) } catch (err) { stop = `network: ${err.message}`; return }
     let j = r.json || {}, existing = null
@@ -175,12 +183,13 @@ async function render() {
   const [afterAt, afterPar] = (arg('--parallel-after', '') || '').split('=')
   const limitNow = () => (afterAt && Date.now() >= Date.parse(afterAt) ? Number(afterPar) : par)
   const maxPar = Math.max(par, afterAt ? Number(afterPar) : 0)
-  let next = 0, rounds = 0
+  let next = 0
   const worker = async (k) => {
     while (!stop && next < todo.length) {
       if (k >= limitNow()) { await new Promise((res) => setTimeout(res, 30000)); continue }
-      if (rounds++ % 50 === 0) await waitGreen()
-      await one(todo[next++])
+      const g = Date.now(); await waitGreen()   // the gate before EVERY send: one cheap GET /health; red holds only this slot
+      if (stop || next >= todo.length) break
+      await one(todo[next++], Date.now() - g)
     }
   }
   await Promise.all([...Array(maxPar).keys()].map(worker))
