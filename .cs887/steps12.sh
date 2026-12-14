@@ -1,6 +1,6 @@
 set -u; S="$1"; C="$2"; cd "$S"
 W(){ node ~/command-surface/tools/cs-wake-send.cjs e9bca029-5a5b-4555-9a24-a90b1fe47683 "$1"; exit 0; }
-curl -s -m 1500 -X POST localhost:3470/api/production/$C/export-legacy-with-state -H 'Content-Type: application/json' -d '{"withAudio":false,"useAsIs":false,"machineName":"hetzner-1-cs887"}' > $C.step1.json || W "WAKE: $C step1 call failed"
+curl -s -m 1500 -X POST localhost:3470/api/production/$C/export-legacy-with-state -H 'Content-Type: application/json' -d '{"withAudio":false,"useAsIs":false,"machineName":"hetzner-1-cs887"}' -w "\n%{http_code}" > $C.step1.raw; rc=$?; code=$(tail -1 $C.step1.raw); sed '$d' $C.step1.raw > $C.step1.json; [ $rc = 0 ] && [ "$code" = 200 ] || W "WAKE: $C step1 call failed rc=$rc http=$code $(head -c 200 $C.step1.json)"
 python3 -c "
 import json,sys;d=json.load(open('$C.step1.json'))
 w=d.get('warnings') or [];m=d.get('missingSamples') or []
