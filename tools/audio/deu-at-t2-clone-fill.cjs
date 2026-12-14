@@ -136,7 +136,8 @@ async function renderCall(b) {
     // cs-1 (Kai 14 Dec): 429 (provider concurrency), 502/503/504 and dropped sockets are transient — waited out, never fatal.
     // 402 and every other 4xx (spend refusals) stay final.
     const transient = r && [429, 502, 503, 504].includes(r.status)
-    if (!(e || transient) || i >= 180) { if (e) throw e; return r }
+    // cs #313 (Kai brief: no retries, no rerouting): every render answer is final unless RETRY_TRANSIENT=1 is set.
+    if (!process.env.RETRY_TRANSIENT || !(e || transient) || i >= 180) { if (e) throw e; return r }
     console.log(`[popty] ${e ? 'network: ' + e.message : r.status + ' ' + ((r.json && r.json.code) || '')} — waiting, then the same call again (${i + 1})`)
     await new Promise((res) => setTimeout(res, Math.min(120000, 15000 * (i + 1))))
   }
