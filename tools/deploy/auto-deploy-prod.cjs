@@ -261,12 +261,22 @@ function isActive(unit) {
  * explicit restart-hold request does. `failed` (a crash) is still retried.
  */
 function deliberatelyStopped(unit) {
+  if (isMasked(unit)) return 'masked';
   try { execFileSync('systemctl', [...scopeArgs(unit), 'is-active', unit], { encoding: 'utf8', stdio: 'pipe' }); return false; }
-  catch (e) { return String(e.stdout || '').trim() === 'inactive'; }
+  catch (e) { return String(e.stdout || '').trim() === 'inactive' ? 'inactive' : false; }
+}
+
+/** A masked unit cannot be started at all; a start/restart would throw and sink the whole tick (cs #556). */
+function isMasked(unit) {
+  try { return /^masked/.test(execFileSync('systemctl', [...scopeArgs(unit), 'show', '-p', 'LoadState,UnitFileState', '--value', unit], { encoding: 'utf8', stdio: 'pipe' }).split('\n').map((x) => x.trim()).find((x) => x.startsWith('masked')) || ''); }
+  catch { return false; }
 }
 
 function restartUnit(unit) {
-  execFileSync('systemctl', [...scopeArgs(unit), 'restart', unit], { stdio: 'pipe' });
+  // Last line of defence (cs #556): never start a masked unit, and never let one systemctl error end the tick.
+  if (isMasked(unit)) { log(`SPARED ${unit}: masked (deliberate stop honoured) — not started`); return false; }
+  try { execFileSync('systemctl', [...scopeArgs(unit), 'restart', unit], { stdio: 'pipe' }); }
+  catch (e) { log(`restart ${unit} FAILED: ${String(e.stderr || e.message).split('\n')[0]}`); return false; }
   // Give the ExecStartPre syntax guard + startup a moment, then check it held.
   const deadline = Date.now() + 15000;
   let active = false;
@@ -336,9 +346,16 @@ async function main() {
   const deployedSha = readMark(DEPLOYED_MARK);
   const activeBefore = Object.fromEntries(UNITS.map((u) => [u, isActive(u)]));
   const requests = readRequests();
-  const stoppedBefore = UNITS.filter((u) => !activeBefore[u] && deliberatelyStopped(u));
-  const requested = [...new Set(requests.flatMap((r) => (Array.isArray(r.units) && r.units.length ? r.units : UNITS)))].filter((u) => UNITS.includes(u));
+  const stopKind = Object.fromEntries(UNITS.filter((u) => !activeBefore[u]).map((u) => [u, deliberatelyStopped(u)]).filter(([, k]) => k));
+  const stoppedBefore = Object.keys(stopKind);
+  // cs #556: a blanket request ("restart Popty", no --units) never starts a deliberately stopped unit —
+  // 14 Dec 14:48:56Z the hold path's down-unit retry started the stopped builder with nothing to ship.
+  // Only a request that NAMES the unit may start it, and nothing ever starts a masked one.
+  const named = new Set(requests.flatMap((r) => (Array.isArray(r.units) ? r.units : [])));
+  const requested = [...new Set(requests.flatMap((r) => (Array.isArray(r.units) && r.units.length ? r.units : UNITS)))]
+    .filter((u) => UNITS.includes(u) && (!stopKind[u] || (stopKind[u] === 'inactive' && named.has(u))));
   const honoured = stoppedBefore.filter((u) => !requested.includes(u));
+  for (const u of honoured) log(`SPARED ${u}: ${stopKind[u]} before this tick (deliberate stop honoured)`);
 
   // THE DRAIN GATE, before the served checkout is touched. While Popty is busy
   // the cheap question is enough: would this tick restart a running unit at
@@ -418,7 +435,7 @@ async function main() {
   if (requests.length) decision.reason += `; ${requests.length} restart request(s): ${requests.map((r) => `${r.by || '?'} — ${r.why || 'no reason'}`).join(' | ').slice(0, 300)}`;
   const downRetry = toRestart.length && !decision.restart && !requests.length;
   const spared = decision.restart || requests.length ? UNITS.filter((u) => !toRestart.includes(u) && !honoured.includes(u)) : [];
-  const honouredNote = honoured.map((u) => ` — SPARED ${u}: inactive before ship (deliberate stop honoured)`).join('');
+  const honouredNote = honoured.map((u) => ` — SPARED ${u}: ${stopKind[u]} before ship (deliberate stop honoured)`).join('');
   log(`DEPLOY-DECISION ${after.slice(0, 7)}: ${toRestart.length && !downRetry ? `RESTARTING ${toRestart.join(', ')}${spared.length ? ` (spared ${spared.join(', ')})` : ''}${forced ? ' — FORCED by a --now request, drain skipped' : ''}` : (downRetry ? 'RESTARTING down unit(s) only' : 'SKIPPED restart')} — ${decision.reason}${heldMark ? ` — after a ${Math.round((Date.now() - Date.parse(heldMark.since)) / 60000)} min drain hold` : ''}${honouredNote}`);
 
   const activeAfter = { ...activeBefore };
