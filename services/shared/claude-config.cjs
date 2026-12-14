@@ -167,8 +167,14 @@ function accountDirCandidates(root = path.dirname(CLAUDE_CONFIG_DIR)) {
 function candidates(dir = TOKENS_DIR) {
   let names = []
   try { names = fs.readdirSync(dir).filter((n) => n.includes('@')) } catch {}
-  if (!names.length && dir === TOKENS_DIR) return accountDirCandidates()
-  return names.map((email) => ({ email: email.toLowerCase(), file: path.join(dir, email) }))
+  const listed = names.map((email) => ({ email: email.toLowerCase(), file: path.join(dir, email) }))
+  if (dir !== TOKENS_DIR) return listed
+  // cs #524: tokens/ entries no longer CAP the pool. On watson-1 tokens/ held only claude@ and kai-gmail, both
+  // switched off, so every text call threw ALL_ACCOUNTS_OFF while still-on accounts sat unused. The pool is now
+  // tokens/ plus every sibling account dir with a token (r-2026-12-13-popty-course-builds-draw-on-any); the off
+  // list and the soonest-reset order are applied downstream in liveCandidates/pickAccount.
+  for (const c of accountDirCandidates()) if (!listed.some((l) => l.email === c.email)) listed.push(c)
+  return listed
 }
 // The Control panel's OFF switch (account-routing.json "off", written only by Tom's switch, r-2026-11-19). 30 s cache.
 let offCache = { at: 0, set: new Set() }
