@@ -160,7 +160,12 @@ function accountDirCandidates(root = path.dirname(CLAUDE_CONFIG_DIR)) {
     const file = path.join(root, d, '.cs-oauth-token')
     let email = null
     try { email = JSON.parse(fs.readFileSync(path.join(root, d, '.claude.json'), 'utf8')).oauthAccount?.emailAddress || null } catch {}
-    if (email && fs.existsSync(file) && !out.some((c) => c.email === email.toLowerCase())) out.push({ email: email.toLowerCase(), file })
+    if (!email || out.some((c) => c.email === email.toLowerCase())) continue
+    if (fs.existsSync(file)) out.push({ email: email.toLowerCase(), file })
+    // cs #530: an account signed in with a claude.ai credential (.credentials.json, no setup-token) was invisible
+    // here, so on watson-1 the pool stayed the two switched-off accounts and every text call threw ALL_ACCOUNTS_OFF.
+    // Such an account spawns with ITS OWN config dir (no token injected); the off list still applies downstream.
+    else if (fs.existsSync(path.join(root, d, '.credentials.json'))) out.push({ email: email.toLowerCase(), file, configDir: path.join(root, d), cred: true })
   }
   return out
 }
@@ -273,7 +278,7 @@ function readUsage() {
   } catch { return {} }
 }
 
-function liveCandidates() { const off = switchedOff(); return candidates().filter((c) => !off.has(c.email) && readToken(c.file)) }
+function liveCandidates() { const off = switchedOff(); return candidates().filter((c) => !off.has(c.email) && (c.cred || readToken(c.file))) }
 
 /**
  * The account a spawn bills: { email, file }. `exclude` (emails) drops accounts a caller knows
@@ -302,7 +307,7 @@ function pickSpawnAccount({ exclude = [], overspill = false } = {}) {
     throw e
   }
   const c = pickAccount(kept.length ? kept : all, opts)
-  return c ? { email: c.email, file: c.file } : { email: null, file: OAUTH_TOKEN_FILE }
+  return c ? { email: c.email, file: c.file, configDir: c.cred ? c.configDir : null } : { email: null, file: OAUTH_TOKEN_FILE }
 }
 
 /** Should a BULK door hold its next call? Null = go; else { resumeAt, why }. See pacedNow. */
@@ -346,8 +351,9 @@ function claudeSpawnEnv(base = process.env, { exclude = [], overspill = false } 
   const env = { ...base, CLAUDE_CONFIG_DIR }
   delete env.ANTHROPIC_API_KEY
   delete env.CLAUDECODE
-  const { email, file } = pickSpawnAccount({ exclude, overspill })
-  const token = readToken(file)
+  const { email, file, configDir } = pickSpawnAccount({ exclude, overspill })
+  if (configDir) env.CLAUDE_CONFIG_DIR = configDir   // credential-signed account (cs #530): its own dir, no token
+  const token = configDir ? null : readToken(file)
   // No token file on this machine — keychain/stored credentials apply.
   if (token) env.CLAUDE_CODE_OAUTH_TOKEN = token
   return { env, email: email || DEFAULT_EMAIL }
@@ -366,9 +372,9 @@ function claudeSpawnEnv(base = process.env, { exclude = [], overspill = false } 
  * Stop (/build/stop) now kills the process tree, so an indefinite wait can always be ended.
  */
 function claudeSpawnSetup({ exclude = [] } = {}) {
-  const { email, file } = pickSpawnAccount({ exclude })
+  const { email, file, configDir } = pickSpawnAccount({ exclude })
   const exportCmd = [
-    `export CLAUDE_CONFIG_DIR='${CLAUDE_CONFIG_DIR}'`,
+    `export CLAUDE_CONFIG_DIR='${configDir || CLAUDE_CONFIG_DIR}'`,
     'unset ANTHROPIC_API_KEY CLAUDECODE',
     `export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=${BG_WAIT_CEILING_MS}`,
     `if [ -f '${file}' ]; then export CLAUDE_CODE_OAUTH_TOKEN="$(cat '${file}')"; fi`,
