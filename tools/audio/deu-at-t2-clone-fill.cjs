@@ -92,13 +92,17 @@ async function census() {
   for (const s of slots) if (s[3] && !done.has(s[3]) && !one.has(s[3])) one.set(s[3], s)
   const todo = [...one.values()]
   console.log(`census: ${todo.length} clip ids to read (${done.size} done)`)
-  for (let i = 0; i < todo.length; i += 200) {
-    await waitGreen()
+  const par = Number(arg('--parallel', 3))   // reads only; Kai 13:59Z wanted the count short
+  const one200 = async (i) => {
     const batch = todo.slice(i, i + 200)
     const r = await http('POST', `/api/production/${COURSE}/link-clip`, { dryRun: true, links: batch.map((s) => ({ ...slotField(s), role: 'target2', audioId: s[3] })) })
     if (!r.json || !Array.isArray(r.json.results)) throw new Error(`census batch ${i}: ${r.status} ${JSON.stringify(r.json).slice(0, 300)}`)
     r.json.results.forEach((x, k) => append(F.census, { audioId: batch[k][3], voiceId: x.voiceId || null, code: x.code || null, slot: x.slot }))
-    console.log(`census ${i + batch.length}/${todo.length}`)
+  }
+  for (let i = 0; i < todo.length; i += 200 * par) {
+    await waitGreen()
+    await Promise.all([...Array(par).keys()].map((k) => i + k * 200).filter((j) => j < todo.length).map(one200))
+    console.log(`census ${Math.min(i + 200 * par, todo.length)}/${todo.length}`)
   }
 }
 
