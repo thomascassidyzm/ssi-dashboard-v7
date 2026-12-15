@@ -1,0 +1,49 @@
+{
+  "course_code": "cym_sv2_for_eng",
+  "event_id": "749108c6-d3f1-4126-bd23-8efa754522c0",
+  "actor": "sv2-s0098l01 (cs #941)",
+  "created_at": "2026-12-15T20:28:56.230Z",
+  "how_to_undo": "POST /api/production/cym_sv2_for_eng/edit-batch {\"undo_file\":\"2026-12-15T20-28-56-230Z-749108c6-d3f1-4126-bd23-8efa754522c0.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0098L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0098L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0098L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0098L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0098L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0098L01B04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0098L01B03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0098L01B02",
+      "restore": true
+    }
+  ]
+}

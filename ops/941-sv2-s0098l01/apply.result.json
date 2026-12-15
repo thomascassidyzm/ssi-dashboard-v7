@@ -1,0 +1,656 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0098L01B02",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 98,
+    "lego_index": 1,
+    "known_text": "I’m happy to practise",
+    "target_text": "dw i’n hapus i ymarfer",
+    "position": 2,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0004L01"
+    ],
+    "metadata": {
+     "source": "cs #933 draft, Deborah approved 2026-12-15",
+     "job": "941"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "known": "I’m happy",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " ymarfer",
+      "known": "to practise",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0098L01B03",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 98,
+    "lego_index": 1,
+    "known_text": "I’m happy to speak",
+    "target_text": "dw i’n hapus i siarad",
+    "position": 3,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0001L02"
+    ],
+    "metadata": {
+     "source": "cs #933 draft, Deborah approved 2026-12-15",
+     "job": "941"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "known": "I’m happy",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0098L01B04",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 98,
+    "lego_index": 1,
+    "known_text": "I’m happy to learn",
+    "target_text": "dw i’n hapus i ddysgu",
+    "position": 4,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #933 draft, Deborah approved 2026-12-15",
+     "job": "941"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "known": "I’m happy",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddysgu",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0098L01U01",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 98,
+    "lego_index": 1,
+    "known_text": "I’m happy to speak Welsh with you",
+    "target_text": "dw i’n hapus i siarad Cymraeg gyda ti",
+    "position": 5,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0001L02",
+     "S0001L03",
+     "S0024L03"
+    ],
+    "metadata": {
+     "source": "cs #933 draft, Deborah approved 2026-12-15",
+     "job": "941"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "known": "I’m happy",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0024L03",
+      "target": " gyda ti",
+      "known": "with you",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0098L01U02",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 98,
+    "lego_index": 1,
+    "known_text": "I’m happy to practise speaking Welsh",
+    "target_text": "dw i’n hapus i ymarfer siarad Cymraeg",
+    "position": 6,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0005L01",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #933 draft, Deborah approved 2026-12-15",
+     "job": "941"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "known": "I’m happy",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0005L01",
+      "target": " ymarfer siarad",
+      "known": "to practise speaking",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0098L01U03",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 98,
+    "lego_index": 1,
+    "known_text": "I’m happy to learn more",
+    "target_text": "dw i’n hapus i ddysgu mwy",
+    "position": 7,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0021L02"
+    ],
+    "metadata": {
+     "source": "cs #933 draft, Deborah approved 2026-12-15",
+     "job": "941"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "known": "I’m happy",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddysgu",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0021L02",
+      "target": " mwy",
+      "known": "more",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0098L01U04",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 98,
+    "lego_index": 1,
+    "known_text": "I’m happy that he wants to learn Welsh",
+    "target_text": "dw i’n hapus fod e’n moyn dysgu Cymraeg",
+    "position": 8,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0002L01",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #933 draft, Deborah approved 2026-12-15",
+     "job": "941"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "known": "I’m happy",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " fod",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " e’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " moyn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0098L01U05",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 98,
+    "lego_index": 1,
+    "known_text": "I’m happy to ask you",
+    "target_text": "dw i’n hapus i ofyn i ti",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #933 draft, Deborah approved 2026-12-15",
+     "job": "941"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "known": "I’m happy",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ofyn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ti",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   }
+  }
+ ],
+ "result": {
+  "status": 200,
+  "body": {
+   "ok": true,
+   "dryRun": false,
+   "applied": true,
+   "event_id": "749108c6-d3f1-4126-bd23-8efa754522c0",
+   "results": [
+    {
+     "index": 0,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0098L01B02"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0098L01B02",
+      "seed_number": 98,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I’m happy to practise",
+      "target_text": "dw i’n hapus i ymarfer",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 1,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0098L01B03"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0098L01B03",
+      "seed_number": 98,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I’m happy to speak",
+      "target_text": "dw i’n hapus i siarad",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 2,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0098L01B04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0098L01B04",
+      "seed_number": 98,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I’m happy to learn",
+      "target_text": "dw i’n hapus i ddysgu",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 3,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0098L01U01"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0098L01U01",
+      "seed_number": 98,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I’m happy to speak Welsh with you",
+      "target_text": "dw i’n hapus i siarad Cymraeg gyda ti",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 4,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0098L01U02"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0098L01U02",
+      "seed_number": 98,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I’m happy to practise speaking Welsh",
+      "target_text": "dw i’n hapus i ymarfer siarad Cymraeg",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 5,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0098L01U03"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0098L01U03",
+      "seed_number": 98,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I’m happy to learn more",
+      "target_text": "dw i’n hapus i ddysgu mwy",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 6,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0098L01U04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0098L01U04",
+      "seed_number": 98,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I’m happy that he wants to learn Welsh",
+      "target_text": "dw i’n hapus fod e’n moyn dysgu Cymraeg",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 7,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0098L01U05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0098L01U05",
+      "seed_number": 98,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I’m happy to ask you",
+      "target_text": "dw i’n hapus i ofyn i ti",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    }
+   ],
+   "undo_ops": [
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0098L01U05",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0098L01U04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0098L01U03",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0098L01U02",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0098L01U01",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0098L01B04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0098L01B03",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0098L01B02",
+     "restore": true
+    }
+   ],
+   "undo_file": "2026-12-15T20-28-56-230Z-749108c6-d3f1-4126-bd23-8efa754522c0.json"
+  }
+ }
+}
