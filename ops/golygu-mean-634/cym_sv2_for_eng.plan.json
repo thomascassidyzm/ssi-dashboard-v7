@@ -1,0 +1,292 @@
+{
+ "plan": [
+  {
+   "kind": "seed",
+   "id": "S1008",
+   "role": "seed",
+   "known": "I'm going to try to explain what I mean",
+   "old": "dw i’n mynd i drio esbonio beth dw i’n meddwl",
+   "new": "dw i’n mynd i drio esbonio beth dw i’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "lego",
+   "id": "S1008L03",
+   "role": "lego",
+   "known": "what I mean",
+   "old": "beth dw i’n meddwl",
+   "new": "beth dw i’n ei olygu",
+   "form": "ei olygu",
+   "extra": true,
+   "components": [
+    {
+     "known": "what",
+     "target": "beth"
+    },
+    {
+     "known": "I mean",
+     "target": "dw i’n ei olygu"
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03B03",
+   "role": "build",
+   "known": "to explain what I mean slowly",
+   "old": "esbonio beth dw i’n meddwl yn araf",
+   "new": "esbonio beth dw i’n ei olygu yn araf",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03B01",
+   "role": "build",
+   "known": "what I mean in Welsh",
+   "old": "beth dw i’n meddwl yn Gymraeg",
+   "new": "beth dw i’n ei olygu yn Gymraeg",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03B04",
+   "role": "build",
+   "known": "I'm trying to explain what I mean",
+   "old": "dw i’n trio esbonio beth dw i’n meddwl",
+   "new": "dw i’n trio esbonio beth dw i’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03B02",
+   "role": "build",
+   "known": "to explain what I mean",
+   "old": "esbonio beth dw i’n meddwl",
+   "new": "esbonio beth dw i’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03C02",
+   "role": "component",
+   "known": "I mean",
+   "old": "dw i’n meddwl",
+   "new": "dw i’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03U05",
+   "role": "use",
+   "known": "it's important to explain what I mean",
+   "old": "mae’n bwysig esbonio beth dw i’n meddwl",
+   "new": "mae’n bwysig esbonio beth dw i’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03U07",
+   "role": "use",
+   "known": "I'd better explain what I mean",
+   "old": "well i fi esbonio beth dw i’n meddwl",
+   "new": "well i fi esbonio beth dw i’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03U02",
+   "role": "use",
+   "known": "I'm going to explain what I mean now",
+   "old": "dw i’n mynd i esbonio beth dw i’n meddwl nawr",
+   "new": "dw i’n mynd i esbonio beth dw i’n ei olygu nawr",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03U01",
+   "role": "use",
+   "known": "I can't explain what I mean in Welsh",
+   "old": "alla i ddim esbonio beth dw i’n meddwl yn Gymraeg",
+   "new": "alla i ddim esbonio beth dw i’n ei olygu yn Gymraeg",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03U06",
+   "role": "use",
+   "known": "could you say what I mean in Welsh?",
+   "old": "allet ti ddweud beth dw i’n meddwl yn Gymraeg?",
+   "new": "allet ti ddweud beth dw i’n ei olygu yn Gymraeg?",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03U03",
+   "role": "use",
+   "known": "I was trying to explain what I mean",
+   "old": "o’n i’n trio esbonio beth dw i’n meddwl",
+   "new": "o’n i’n trio esbonio beth dw i’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1008L03U04",
+   "role": "use",
+   "known": "I need to explain what I mean today",
+   "old": "dw i angen esbonio beth dw i’n meddwl heddiw",
+   "new": "dw i angen esbonio beth dw i’n ei olygu heddiw",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "seed",
+   "id": "S1263",
+   "role": "seed",
+   "known": "I don't know who you mean",
+   "old": "dw i ddim yn gwybod pwy ti’n meddwl",
+   "new": "dw i ddim yn gwybod pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "lego",
+   "id": "S1263L02",
+   "role": "lego",
+   "known": "who you mean",
+   "old": "pwy ti’n meddwl",
+   "new": "pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true,
+   "components": [
+    {
+     "known": "who you mean",
+     "target": "pwy ti’n ei olygu"
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02B03",
+   "role": "build",
+   "known": "I’ll ask her who you mean",
+   "old": "gofynna i iddi hi pwy ti’n meddwl",
+   "new": "gofynna i iddi hi pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02B04",
+   "role": "build",
+   "known": "who you mean but I’ll ask him",
+   "old": "pwy ti’n meddwl ond gofynna i iddo fe",
+   "new": "pwy ti’n ei olygu ond gofynna i iddo fe",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02B01",
+   "role": "build",
+   "known": "I don’t know who you mean",
+   "old": "dw i ddim yn gwybod pwy ti’n meddwl",
+   "new": "dw i ddim yn gwybod pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02B02",
+   "role": "build",
+   "known": "we don’t know who you mean",
+   "old": "so ni’n gwybod pwy ti’n meddwl",
+   "new": "so ni’n gwybod pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02U03",
+   "role": "use",
+   "known": "I don’t know who you mean so can you tell me?",
+   "old": "dw i ddim yn gwybod pwy ti’n meddwl felly alli di ddweud wrtha i?",
+   "new": "dw i ddim yn gwybod pwy ti’n ei olygu felly alli di ddweud wrtha i?",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02U07",
+   "role": "use",
+   "known": "no problem, I’ll ask her who you mean",
+   "old": "dim problem, gofynna i iddi hi pwy ti’n meddwl",
+   "new": "dim problem, gofynna i iddi hi pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02U02",
+   "role": "use",
+   "known": "I’m sorry, but I don’t know who you mean",
+   "old": "mae’n ddrwg ’da fi, ond dw i ddim yn gwybod pwy ti’n meddwl",
+   "new": "mae’n ddrwg ’da fi, ond dw i ddim yn gwybod pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02U05",
+   "role": "use",
+   "known": "I’m not sure who you mean but I’ll ask her",
+   "old": "dw i ddim yn siŵr pwy ti’n meddwl ond gofynna i iddi hi",
+   "new": "dw i ddim yn siŵr pwy ti’n ei olygu ond gofynna i iddi hi",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02U01",
+   "role": "use",
+   "known": "I’m not sure who you mean",
+   "old": "dw i ddim yn siŵr pwy ti’n meddwl",
+   "new": "dw i ddim yn siŵr pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02U06",
+   "role": "use",
+   "known": "of course, I’ll ask him who you mean",
+   "old": "wrth gwrs, gofynna i iddo fe pwy ti’n meddwl",
+   "new": "wrth gwrs, gofynna i iddo fe pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  },
+  {
+   "kind": "phrase",
+   "id": "S1263L02U04",
+   "role": "use",
+   "known": "I’d like you to tell me who you mean",
+   "old": "hoffen i i ti ddweud wrtha i pwy ti’n meddwl",
+   "new": "hoffen i i ti ddweud wrtha i pwy ti’n ei olygu",
+   "form": "ei olygu",
+   "extra": true
+  }
+ ],
+ "skipped": [],
+ "census_not_found": []
+}

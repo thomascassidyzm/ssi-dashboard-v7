@@ -1,0 +1,1327 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 1008,
+   "set": {
+    "target_text": "dw i’n mynd i drio esbonio beth dw i’n ei olygu"
+   },
+   "expect": {
+    "target_text": "dw i’n mynd i drio esbonio beth dw i’n meddwl",
+    "known_text": "I'm going to try to explain what I mean"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1008L03",
+   "set": {
+    "target_text": "beth dw i’n ei olygu",
+    "components": [
+     {
+      "known": "what",
+      "target": "beth"
+     },
+     {
+      "known": "I mean",
+      "target": "dw i’n ei olygu"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "beth dw i’n meddwl",
+    "known_text": "what I mean",
+    "components": [
+     {
+      "known": "what",
+      "target": "beth"
+     },
+     {
+      "known": "I mean",
+      "target": "dw i’n meddwl"
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03B03",
+   "set": {
+    "target_text": "esbonio beth dw i’n ei olygu yn araf",
+    "decomposition": [
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": "esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "slowly",
+      "legoId": "S0044L02",
+      "target": " yn araf",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "esbonio beth dw i’n meddwl yn araf",
+    "known_text": "to explain what I mean slowly",
+    "decomposition": [
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": "esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "slowly",
+      "legoId": "S0044L02",
+      "target": " yn araf",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03B01",
+   "set": {
+    "target_text": "beth dw i’n ei olygu yn Gymraeg",
+    "decomposition": [
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": "beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "in Welsh",
+      "legoId": "S0009L03",
+      "target": " yn Gymraeg",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "beth dw i’n meddwl yn Gymraeg",
+    "known_text": "what I mean in Welsh",
+    "decomposition": [
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": "beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "in Welsh",
+      "legoId": "S0009L03",
+      "target": " yn Gymraeg",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03B04",
+   "set": {
+    "target_text": "dw i’n trio esbonio beth dw i’n ei olygu",
+    "decomposition": [
+     {
+      "known": "I’m trying",
+      "legoId": "S0002L02",
+      "target": "dw i’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i’n trio esbonio beth dw i’n meddwl",
+    "known_text": "I'm trying to explain what I mean",
+    "decomposition": [
+     {
+      "known": "I’m trying",
+      "legoId": "S0002L02",
+      "target": "dw i’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03B02",
+   "set": {
+    "target_text": "esbonio beth dw i’n ei olygu",
+    "decomposition": [
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": "esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "esbonio beth dw i’n meddwl",
+    "known_text": "to explain what I mean",
+    "decomposition": [
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": "esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03C02",
+   "set": {
+    "target_text": "dw i’n ei olygu",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "dw i’n",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ei",
+      "isGhost": true
+     },
+     {
+      "known": "mean",
+      "legoId": "S0279L03",
+      "target": " olygu",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i’n meddwl",
+    "known_text": "I mean",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "dw i’n",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " meddwl",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03U05",
+   "set": {
+    "target_text": "mae’n bwysig esbonio beth dw i’n ei olygu",
+    "decomposition": [
+     {
+      "known": "it's important",
+      "legoId": "S0127L01",
+      "target": "mae’n bwysig",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "mae’n bwysig esbonio beth dw i’n meddwl",
+    "known_text": "it's important to explain what I mean",
+    "decomposition": [
+     {
+      "known": "it's important",
+      "legoId": "S0127L01",
+      "target": "mae’n bwysig",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03U07",
+   "set": {
+    "target_text": "well i fi esbonio beth dw i’n ei olygu",
+    "decomposition": [
+     {
+      "known": "I’d better",
+      "legoId": "S0011L03",
+      "target": "well i fi",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "well i fi esbonio beth dw i’n meddwl",
+    "known_text": "I'd better explain what I mean",
+    "decomposition": [
+     {
+      "known": "I’d better",
+      "legoId": "S0011L03",
+      "target": "well i fi",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03U02",
+   "set": {
+    "target_text": "dw i’n mynd i esbonio beth dw i’n ei olygu nawr",
+    "decomposition": [
+     {
+      "known": "I’m going to",
+      "legoId": "S0003L01",
+      "target": "dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "now",
+      "legoId": "S0011L02",
+      "target": " nawr",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i’n mynd i esbonio beth dw i’n meddwl nawr",
+    "known_text": "I'm going to explain what I mean now",
+    "decomposition": [
+     {
+      "known": "I’m going to",
+      "legoId": "S0003L01",
+      "target": "dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "now",
+      "legoId": "S0011L02",
+      "target": " nawr",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03U01",
+   "set": {
+    "target_text": "alla i ddim esbonio beth dw i’n ei olygu yn Gymraeg",
+    "decomposition": [
+     {
+      "known": "I can’t",
+      "legoId": "S0006L01",
+      "target": "alla i ddim",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "in Welsh",
+      "legoId": "S0009L03",
+      "target": " yn Gymraeg",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "alla i ddim esbonio beth dw i’n meddwl yn Gymraeg",
+    "known_text": "I can't explain what I mean in Welsh",
+    "decomposition": [
+     {
+      "known": "I can’t",
+      "legoId": "S0006L01",
+      "target": "alla i ddim",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "in Welsh",
+      "legoId": "S0009L03",
+      "target": " yn Gymraeg",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03U06",
+   "set": {
+    "target_text": "allet ti ddweud beth dw i’n ei olygu yn Gymraeg?",
+    "decomposition": [
+     {
+      "known": "could you say?",
+      "legoId": "S0044L01",
+      "target": "allet ti ddweud",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "in Welsh",
+      "legoId": "S0009L03",
+      "target": " yn Gymraeg",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "allet ti ddweud beth dw i’n meddwl yn Gymraeg?",
+    "known_text": "could you say what I mean in Welsh?",
+    "decomposition": [
+     {
+      "known": "could you say?",
+      "legoId": "S0044L01",
+      "target": "allet ti ddweud",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "in Welsh",
+      "legoId": "S0009L03",
+      "target": " yn Gymraeg",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03U03",
+   "set": {
+    "target_text": "o’n i’n trio esbonio beth dw i’n ei olygu",
+    "decomposition": [
+     {
+      "known": "I was trying",
+      "legoId": "S0019L01",
+      "target": "o’n i’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "o’n i’n trio esbonio beth dw i’n meddwl",
+    "known_text": "I was trying to explain what I mean",
+    "decomposition": [
+     {
+      "known": "I was trying",
+      "legoId": "S0019L01",
+      "target": "o’n i’n trio",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1008L03U04",
+   "set": {
+    "target_text": "dw i angen esbonio beth dw i’n ei olygu heddiw",
+    "decomposition": [
+     {
+      "known": "I need",
+      "legoId": "S0007L01",
+      "target": "dw i angen",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "today",
+      "legoId": "S0081L02",
+      "target": " heddiw",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i angen esbonio beth dw i’n meddwl heddiw",
+    "known_text": "I need to explain what I mean today",
+    "decomposition": [
+     {
+      "known": "I need",
+      "legoId": "S0007L01",
+      "target": "dw i angen",
+      "isGhost": false
+     },
+     {
+      "known": "to explain",
+      "legoId": "S0190L02",
+      "target": " esbonio",
+      "isGhost": false
+     },
+     {
+      "known": "what I mean",
+      "legoId": "S1008L03",
+      "target": " beth dw i’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "today",
+      "legoId": "S0081L02",
+      "target": " heddiw",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 1263,
+   "set": {
+    "target_text": "dw i ddim yn gwybod pwy ti’n ei olygu"
+   },
+   "expect": {
+    "target_text": "dw i ddim yn gwybod pwy ti’n meddwl",
+    "known_text": "I don't know who you mean"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1263L02",
+   "set": {
+    "target_text": "pwy ti’n ei olygu",
+    "components": [
+     {
+      "known": "who you mean",
+      "target": "pwy ti’n ei olygu"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "pwy ti’n meddwl",
+    "known_text": "who you mean",
+    "components": [
+     {
+      "known": "who you mean",
+      "target": "pwy ti’n meddwl"
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02B03",
+   "set": {
+    "target_text": "gofynna i iddi hi pwy ti’n ei olygu",
+    "decomposition": [
+     {
+      "known": "I’ll ask her",
+      "legoId": "S1177L01",
+      "target": "gofynna i iddi hi",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "gofynna i iddi hi pwy ti’n meddwl",
+    "known_text": "I’ll ask her who you mean",
+    "decomposition": [
+     {
+      "known": "I’ll ask her",
+      "legoId": "S1177L01",
+      "target": "gofynna i iddi hi",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02B04",
+   "set": {
+    "target_text": "pwy ti’n ei olygu ond gofynna i iddo fe",
+    "decomposition": [
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": "pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "I’ll ask him",
+      "legoId": "S1176L01",
+      "target": " gofynna i iddo fe",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "pwy ti’n meddwl ond gofynna i iddo fe",
+    "known_text": "who you mean but I’ll ask him",
+    "decomposition": [
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": "pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "I’ll ask him",
+      "legoId": "S1176L01",
+      "target": " gofynna i iddo fe",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02B01",
+   "set": {
+    "target_text": "dw i ddim yn gwybod pwy ti’n ei olygu",
+    "decomposition": [
+     {
+      "known": "I don’t know",
+      "legoId": "S1060L01",
+      "target": "dw i ddim yn gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i ddim yn gwybod pwy ti’n meddwl",
+    "known_text": "I don’t know who you mean",
+    "decomposition": [
+     {
+      "known": "I don’t know",
+      "legoId": "S1060L01",
+      "target": "dw i ddim yn gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02B02",
+   "set": {
+    "target_text": "so ni’n gwybod pwy ti’n ei olygu",
+    "decomposition": [
+     {
+      "known": "we don’t know",
+      "legoId": "S0182L01",
+      "target": "so ni’n gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "so ni’n gwybod pwy ti’n meddwl",
+    "known_text": "we don’t know who you mean",
+    "decomposition": [
+     {
+      "known": "we don’t know",
+      "legoId": "S0182L01",
+      "target": "so ni’n gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02U03",
+   "set": {
+    "target_text": "dw i ddim yn gwybod pwy ti’n ei olygu felly alli di ddweud wrtha i?",
+    "decomposition": [
+     {
+      "known": "I don’t know",
+      "legoId": "S1060L01",
+      "target": "dw i ddim yn gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "so",
+      "legoId": "S0164L01",
+      "target": " felly",
+      "isGhost": false
+     },
+     {
+      "known": "can you tell me?",
+      "legoId": "S1150L01",
+      "target": " alli di ddweud wrtha i?",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i ddim yn gwybod pwy ti’n meddwl felly alli di ddweud wrtha i?",
+    "known_text": "I don’t know who you mean so can you tell me?",
+    "decomposition": [
+     {
+      "known": "I don’t know",
+      "legoId": "S1060L01",
+      "target": "dw i ddim yn gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "so",
+      "legoId": "S0164L01",
+      "target": " felly",
+      "isGhost": false
+     },
+     {
+      "known": "can you tell me?",
+      "legoId": "S1150L01",
+      "target": " alli di ddweud wrtha i?",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02U07",
+   "set": {
+    "target_text": "dim problem, gofynna i iddi hi pwy ti’n ei olygu",
+    "decomposition": [
+     {
+      "known": "no problem",
+      "legoId": "S1141L01",
+      "target": "dim problem",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "I’ll ask her",
+      "legoId": "S1177L01",
+      "target": " gofynna i iddi hi",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dim problem, gofynna i iddi hi pwy ti’n meddwl",
+    "known_text": "no problem, I’ll ask her who you mean",
+    "decomposition": [
+     {
+      "known": "no problem",
+      "legoId": "S1141L01",
+      "target": "dim problem",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "I’ll ask her",
+      "legoId": "S1177L01",
+      "target": " gofynna i iddi hi",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02U02",
+   "set": {
+    "target_text": "mae’n ddrwg ’da fi, ond dw i ddim yn gwybod pwy ti’n ei olygu",
+    "decomposition": [
+     {
+      "known": "I’m sorry",
+      "legoId": "S0051L02",
+      "target": "mae’n ddrwg ’da fi",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "I don’t know",
+      "legoId": "S1060L01",
+      "target": " dw i ddim yn gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "mae’n ddrwg ’da fi, ond dw i ddim yn gwybod pwy ti’n meddwl",
+    "known_text": "I’m sorry, but I don’t know who you mean",
+    "decomposition": [
+     {
+      "known": "I’m sorry",
+      "legoId": "S0051L02",
+      "target": "mae’n ddrwg ’da fi",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "I don’t know",
+      "legoId": "S1060L01",
+      "target": " dw i ddim yn gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02U05",
+   "set": {
+    "target_text": "dw i ddim yn siŵr pwy ti’n ei olygu ond gofynna i iddi hi",
+    "decomposition": [
+     {
+      "known": "I’m not sure",
+      "legoId": "S0025L03",
+      "target": "dw i ddim yn siŵr",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "I’ll ask her",
+      "legoId": "S1177L01",
+      "target": " gofynna i iddi hi",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i ddim yn siŵr pwy ti’n meddwl ond gofynna i iddi hi",
+    "known_text": "I’m not sure who you mean but I’ll ask her",
+    "decomposition": [
+     {
+      "known": "I’m not sure",
+      "legoId": "S0025L03",
+      "target": "dw i ddim yn siŵr",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "I’ll ask her",
+      "legoId": "S1177L01",
+      "target": " gofynna i iddi hi",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02U01",
+   "set": {
+    "target_text": "dw i ddim yn siŵr pwy ti’n ei olygu",
+    "decomposition": [
+     {
+      "known": "I’m not sure",
+      "legoId": "S0025L03",
+      "target": "dw i ddim yn siŵr",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "dw i ddim yn siŵr pwy ti’n meddwl",
+    "known_text": "I’m not sure who you mean",
+    "decomposition": [
+     {
+      "known": "I’m not sure",
+      "legoId": "S0025L03",
+      "target": "dw i ddim yn siŵr",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02U06",
+   "set": {
+    "target_text": "wrth gwrs, gofynna i iddo fe pwy ti’n ei olygu",
+    "decomposition": [
+     {
+      "known": "of course",
+      "legoId": "S1136L01",
+      "target": "wrth gwrs",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "I’ll ask him",
+      "legoId": "S1176L01",
+      "target": " gofynna i iddo fe",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "wrth gwrs, gofynna i iddo fe pwy ti’n meddwl",
+    "known_text": "of course, I’ll ask him who you mean",
+    "decomposition": [
+     {
+      "known": "of course",
+      "legoId": "S1136L01",
+      "target": "wrth gwrs",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "I’ll ask him",
+      "legoId": "S1176L01",
+      "target": " gofynna i iddo fe",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1263L02U04",
+   "set": {
+    "target_text": "hoffen i i ti ddweud wrtha i pwy ti’n ei olygu",
+    "decomposition": [
+     {
+      "known": "I’d like you to tell me",
+      "legoId": "S1170L01",
+      "target": "hoffen i i ti ddweud wrtha i",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n ei olygu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "hoffen i i ti ddweud wrtha i pwy ti’n meddwl",
+    "known_text": "I’d like you to tell me who you mean",
+    "decomposition": [
+     {
+      "known": "I’d like you to tell me",
+      "legoId": "S1170L01",
+      "target": "hoffen i i ti ddweud wrtha i",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S1263L02",
+      "target": " pwy ti’n meddwl",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  }
+ ]
+}

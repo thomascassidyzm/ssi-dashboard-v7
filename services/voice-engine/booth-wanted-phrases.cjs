@@ -374,7 +374,36 @@ const SV2_624_ROWS = [
 const SV2_624_PINS = SV2_624_ROWS.flatMap(([id, cy, en]) => [
   ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy], ['known', 'human_aran_eng', en],
 ].map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS)
+/**
+ * SV2 MEAN = GOLYGU, AGAIN (Aran 2026-12-15, cs #634; confirming his 10-28 ruling, job #983): S1008L03 'what I mean' and
+ * S1263L02 'who you mean' rows had gone back to '… ’n meddwl'; edit event 4eba227f made them '… ’n ei olygu' again. The
+ * edit unlinked each slot whose old take said meddwl (the learner hears nothing rather than the old words); the slots
+ * left EMPTY go on 'Record these first' for South's cast (target1 Dan, target2 Eleri), reason "meddwl -> ei olygu,
+ * Aran 15 Dec". English is unchanged, so no known pins. Same rules as NV2_364_PINS: fill-empty only, lapses if the
+ * words change, reversible by deleting the entry. pinReason is recorded for the record; phrase pins do not draw a
+ * reason on the booth today (isPinnedPhraseLine returns a boolean).
+ */
+const SV2_634_ROWS = [
+  ['S1008L03B01', "beth dw i’n ei olygu yn Gymraeg", ["target1"]],
+  ['S1008L03U02', "dw i’n mynd i esbonio beth dw i’n ei olygu nawr", ["target1", "target2"]],
+  ['S1008L03U01', "alla i ddim esbonio beth dw i’n ei olygu yn Gymraeg", ["target1", "target2"]],
+  ['S1008L03U06', "allet ti ddweud beth dw i’n ei olygu yn Gymraeg?", ["target1", "target2"]],
+  ['S1008L03U04', "dw i angen esbonio beth dw i’n ei olygu heddiw", ["target1", "target2"]],
+  ['S1263L02B03', "gofynna i iddi hi pwy ti’n ei olygu", ["target1", "target2"]],
+  ['S1263L02B04', "pwy ti’n ei olygu ond gofynna i iddo fe", ["target1", "target2"]],
+  ['S1263L02B02', "so ni’n gwybod pwy ti’n ei olygu", ["target1", "target2"]],
+  ['S1263L02U03', "dw i ddim yn gwybod pwy ti’n ei olygu felly alli di ddweud wrtha i?", ["target1", "target2"]],
+  ['S1263L02U07', "dim problem, gofynna i iddi hi pwy ti’n ei olygu", ["target1", "target2"]],
+  ['S1263L02U02', "mae’n ddrwg ’da fi, ond dw i ddim yn gwybod pwy ti’n ei olygu", ["target1", "target2"]],
+  ['S1263L02U05', "dw i ddim yn siŵr pwy ti’n ei olygu ond gofynna i iddi hi", ["target1", "target2"]],
+  ['S1263L02U01', "dw i ddim yn siŵr pwy ti’n ei olygu", ["target1", "target2"]],
+  ['S1263L02U06', "wrth gwrs, gofynna i iddo fe pwy ti’n ei olygu", ["target1", "target2"]],
+  ['S1263L02U04', "hoffen i i ti ddweud wrtha i pwy ti’n ei olygu", ["target1", "target2"]],
+]
+const SV2_634_PINS = SV2_634_ROWS.flatMap(([id, cy, roles]) => roles.map(role => Object.freeze({
+  phraseId: `cym_sv2_for_eng:${id}`, role, voiceId: role === 'target1' ? 'human_dan_cym_s' : 'human_eleri_cym_s', text: cy,
+  pinReason: 'meddwl -> ei olygu, Aran 15 Dec', pinnedAt: '2026-12-15' })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
