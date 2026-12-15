@@ -7408,7 +7408,7 @@ app.post('/api/audio/regenerate-lego/:courseCode/:legoId', async (req, res) => {
 app.post('/api/audio/regenerate-presentations/:courseCode', async (req, res) => {
   try {
     const { courseCode } = req.params
-    const { dryRun = true, regenerateAudio = false } = req.body
+    const { dryRun = true, regenerateAudio = false, full = false } = req.body
 
     logger.log(`[Regenerate Presentations] ${dryRun ? 'Preview' : 'Execute'} for ${courseCode}`)
 
@@ -7419,7 +7419,8 @@ app.post('/api/audio/regenerate-presentations/:courseCode', async (req, res) => 
     // 4. Updates lego_introductions and course_legos.presentation_audio_id
     const response = await proxyToPhase8('POST', `/regenerate-presentations/${courseCode}`, {
       dryRun,
-      regenerateAudio
+      regenerateAudio,
+      full: dryRun === true && full === true // cs #691: every authored line in a dry run, nothing written
     })
 
     if (!dryRun && response.status === 200) {
