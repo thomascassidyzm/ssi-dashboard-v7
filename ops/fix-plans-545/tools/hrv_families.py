@@ -7,7 +7,7 @@ rows=collections.defaultdict(list)
 for p in d['phrases']: rows[(p['seed_number'],p['lego_index'])].append(p)
 L={l['lego_id']:l for l in d['legos']}
 intro={i.get('lego_id'):i for i in d.get('intros',[])}
-SYN=set('S0005L02 S0020L03 S0022L02 S0026L06 S0029L04 S0043L02 S0056L02 S0059L02 S0060L01 S0061L03 S0063L02 S0090L01 S0108L02 S0108L03 S0114L01 S0127L01 S0128L01 S0129L01 S0131L02 S0137L03 S0138L02 S0142L02 S0148L02 S0154L02 S0181L01 S0182L03 S0206L01 S0207L03 S0211L01 S0243L01 S0264L01 S0293L01 S0351L01 S0356L03 S0403L01 S0412L02 S0416L01 S0423L02 S0429L02 S0434L02 S0434L04 S0443L01 S0450L01 S0450L02 S0478L01 S0485L01 S0485L03 S0493L01 S0497L02 S0503L02 S0505L01 S0510L02 S0511L02 S0523L02 S0585L02 S0604L03'.split())
+SYN=set('S0005L02 S0020L03 S0022L02 S0026L06 S0029L04 S0043L02 S0056L02 S0059L02 S0060L01 S0061L03 S0063L02 S0090L01 S0108L02 S0108L03 S0114L01 S0127L01 S0128L01 S0129L01 S0131L02 S0137L03 S0138L02 S0142L02 S0148L02 S0154L02 S0181L01 S0182L03 S0206L01 S0207L03 S0211L01 S0243L01 S0264L01 S0293L01 S0351L01 S0356L03 S0403L01 S0412L02 S0416L01 S0423L02 S0429L02 S0434L02 S0434L04 S0443L01 S0450L01 S0450L02 S0478L01 S0485L01 S0485L03 S0493L01 S0497L02 S0503L02 S0505L01 S0510L02 S0511L02 S0523L02 S0585L02 S0604L03 S0217L02 S0226L01 S0414L01 S0474L01 S0516L01 S0542L02 S0468L01 S0458L01 S0480L02 S0506L02 S0503L03 S0061L01 S0314L03 S0094L02 S0128L02 S0087L03 S0491L02 S0147L03'.split())
 REFL=set('S0065L03 S0099L03 S0518L02'.split())
 CLIT=set('S0071L04 S0173L01 S0223L01 S0233L03 S0290L01'.split())
 C={"i'm":'i am',"it's":'it is',"that's":'that is',"he's":'he is',"she's":'she is',"you're":'you are',"we're":'we are',"they're":'they are',"i've":'i have',"i'll":'i will',"you'll":'you will',"he'll":'he will',"it'll":'it will',"don't":'do not',"didn't":'did not',"can't":'cannot',"won't":'will not',"isn't":'is not',"wasn't":'was not',"i'd":'i would',"we'd":'we would',"what's":'what is'}
@@ -42,6 +42,14 @@ for f,ls in sorted(fam.items()):
           'le300':sum(l['seed_number']<=300 for l in ls),
           'eg':[(l['lego_id'],l['known_text'],l['target_text'],S[l['seed_number']]['known_text'],S[l['seed_number']]['target_text']) for l in ls[:4]],
           'ids':[l['lego_id'] for l in ls]}
+# ZUT: cost of re-glossing the LATER lego of each colliding prompt (upper bound, any lego, new or not)
+zk=__import__('collections').defaultdict(list)
+for l in d['legos']:
+  if l['is_new']: zk[P(l['known_text'])].append(l)
+zl=[];zp=0
+for k,ls in zk.items():
+  if len({P(l['target_text']) for l in ls})>1: zp+=1; zl+=sorted(ls,key=lambda l:l['lego_id'])[1:]
+n,c,rk=cost(zl); out['ZUT']={'prompts':zp,'legos_to_regloss':len(zl),'rows_under':n,'chars_le300':c,'ids':[l['lego_id'] for l in zl]}
 # seeds not played (whole course; P25: must sit under a NEW lego's basket)
 newk={(l['seed_number'],l['lego_index']) for l in d['legos'] if l['is_new']}
 np_=[n for n in S if n in {l['seed_number'] for l in d['legos']} and not any(P(p['target_text'])==P(S[n]['target_text']) and (p['seed_number'],p['lego_index']) in newk for p in d['phrases'] if p['seed_number']==n)]

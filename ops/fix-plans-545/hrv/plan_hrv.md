@@ -7,11 +7,11 @@ Read-only. Nothing here has been applied, rendered or written anywhere. Data: to
 | # | Family | Items | Rows affected | Audio chars | Who decides |
 |---|---|---|---|---|---|
 | 1 | Seed sentence never played | 61 seeds (1–300) | 61 new rows | 0 (reuses the seed's clips) | CANON SETTLES |
-| 2 | English synonym the seed never says | 56 LEGOs (32 in 1–300) | 585 | ≤ 8,669 | CANON SETTLES |
+| 2 | English synonym the seed never says | 74 LEGOs (39 in 1–300) | 784 | ≤ 10,548 | CANON SETTLES |
 | 3 | Gloss makes no sense or is wrong ("he" = *poznaje*) | 3 LEGOs | 29 | ≤ 498 | CANON SETTLES (re-chunk) |
 | 4 | Word used before it is taught | 2 words, 48 rows | 48 | ≤ 0 known-side; rows re-cut | CANON SETTLES |
-| 5 | One English prompt, two Croatian answers (ZUT) | 14 prompts | under 29 LEGOs | not counted | PRINCIPLE CALL FOR KAI (most) |
-| 6 | Tense/person/wording differs from the seed's English | 145 LEGOs (79 in 1–300) | 1,579 | ≤ 19,841 | PRINCIPLE CALL FOR KAI (C24) |
+| 5 | One English prompt, two Croatian answers (ZUT) | 14 prompts | 15 LEGOs to re-gloss, 117 rows | ≤ 3,269 | PRINCIPLE CALL FOR KAI (most) |
+| 6 | Tense/person/wording differs from the seed's English | 127 LEGOs (72 in 1–300) | 1,380 | ≤ 17,962 | PRINCIPLE CALL FOR KAI (C24) |
 | 7 | Contraction spelled out ("I have" vs "I've got", "it is time" vs "It's time") | 10 LEGOs | 104 | ≤ 1,598 | PRINCIPLE CALL FOR KAI |
 | 8 | "to" added to an infinitive the seed says bare | 16 LEGOs (4 in 1–300) | 184 | ≤ 679 | PRINCIPLE CALL FOR KAI |
 | 9 | Same row twice under one LEGO | 2 rows (seeds 150, 173) | 2 | 0 (delete only) | CANON SETTLES |
@@ -30,7 +30,8 @@ The LEGO's English uses a word the seed's English does not — mostly a narrower
 - S0005L02 "to converse" = *razgovarati*; seed: "I'm going to practise **speaking** with someone else." / *Vježbat ću razgovarati s nekim drugim.*
 - S0056L02 "to recall" = *se sjetiti*; seed: "So I can **remember** how to say a few words." / *Da se mogu sjetiti kako reći nekoliko riječi.*
 - S0423L02 "to pose" = *postavljati*; seed: "Do they need to **ask** such an obvious question?"
-All 56: S0005L02 S0020L03 S0022L02 S0026L06 S0029L04 S0043L02 S0056L02 S0059L02 S0060L01 S0061L03 S0063L02 S0090L01 S0108L02 S0108L03 S0114L01 S0127L01 S0128L01 S0129L01 S0131L02 S0137L03 S0138L02 S0142L02 S0148L02 S0154L02 S0181L01 S0182L03 S0206L01 S0207L03 S0211L01 S0243L01 S0264L01 S0293L01 S0351L01 S0356L03 S0403L01 S0412L02 S0416L01 S0423L02 S0429L02 S0434L02 S0434L04 S0443L01 S0450L01 S0450L02 S0478L01 S0485L01 S0485L03 S0493L01 S0497L02 S0503L02 S0505L01 S0510L02 S0511L02 S0523L02 S0585L02 S0604L03.
+All 74: S0005L02 S0020L03 S0022L02 S0026L06 S0029L04 S0043L02 S0056L02 S0059L02 S0060L01 S0061L03 S0063L02 S0090L01 S0108L02 S0108L03 S0114L01 S0127L01 S0128L01 S0129L01 S0131L02 S0137L03 S0138L02 S0142L02 S0148L02 S0154L02 S0181L01 S0182L03 S0206L01 S0207L03 S0211L01 S0243L01 S0264L01 S0293L01 S0351L01 S0356L03 S0403L01 S0412L02 S0416L01 S0423L02 S0429L02 S0434L02 S0434L04 S0443L01 S0450L01 S0450L02 S0478L01 S0485L01 S0485L03 S0493L01 S0497L02 S0503L02 S0505L01 S0510L02 S0511L02 S0523L02 S0585L02 S0604L03 S0217L02 S0226L01 S0414L01 S0474L01 S0516L01 S0542L02 S0468L01 S0458L01 S0480L02 S0506L02 S0503L03 S0061L01 S0314L03 S0094L02 S0128L02 S0087L03 S0491L02 S0147L03.
+The last 18 are looser: wording drift rather than a fancier word ("both of them" for "they both", "angrily" for "angry", "can you" for "could you").
 
 ## 3. Gloss makes no sense or is wrong (L11, L25 rung 1: grow the chunk). CANON SETTLES
 - S0233L03 "he" = *poznaje* (means "knows"); seed: "I know a young woman who **knows** your sister." / *…koja poznaje tvoju sestru.* Becomes "who knows your sister" or similar.
@@ -53,7 +54,7 @@ The gloss is a fair translation of the Croatian form, but the seed's English say
 - S0019L04 "to talk" = *pričati*; seed: "But I don't want to stop **talking**."
 - S0038L01 "I am learning" = *učim*; seed: "**I've been learning** for about a week." / *Učim već oko tjedan dana.*
 - S0579L02 "we were trying" = *pokušavali smo*; seed: "**We've often tried.**"
-**The question:** copy the seed's English wording into the gloss, even though the same Croatian form is then glossed differently elsewhere? Or accept the plain gloss? This is open clash C24. All 145 ids are in `families_hrv.json` (K-FORM).
+**The question:** copy the seed's English wording into the gloss, even though the same Croatian form is then glossed differently elsewhere? Or accept the plain gloss? This is open clash C24. All 127 ids are in `families_hrv.json` (K-FORM).
 
 ## 7. Contraction spelled out. PRINCIPLE CALL FOR KAI
 - S0026L03 "as if I am" = *kao da sam*; seed: "as if **I'm** nearly ready"
@@ -72,4 +73,4 @@ Same question as glg family 6: is the "to" form the accepted infinitive gloss? I
 Delete the extra row; no audio.
 
 ## Totals and method
-Upper bound for every audio-costing family in seeds 1–300, if Kai says yes to all: ≤ 31,285 characters (families 2, 3, 6, 7, 8). If the principle calls (6, 7, 8) are "leave it": ≤ 9,167. Scan tools: `ops/fix-plans-545/tools/` (chk2.py, calibrate.py, hrv_families.py); outputs in `ops/fix-plans-545/hrv/`. Families 2 and 3 were sorted by eye; family 6 is what is left once the others are taken, so it still holds a few borderline synonyms (e.g. S0516L01 "both of them" for "they both").
+Upper bound for every audio-costing family in seeds 1–300, if Kai says yes to all: ≤ 34,554 characters (families 2, 3, 5, 6, 7, 8). If the principle calls (5 gender/case, 6, 7, 8) are "leave it": ≤ 11,046 plus the meaning-split part of family 5 (within its ≤ 3,269). ZUT cost assumes the later LEGO of each pair is re-glossed. Scan tools: `ops/fix-plans-545/tools/` (chk2.py, calibrate.py, hrv_families.py); outputs in `ops/fix-plans-545/hrv/`. Families 2 and 3 were sorted by eye, including a second pass through family 6 that moved 18 wording-drift LEGOs into family 2; family 6 is now tense, person, "-ing"/infinitive and clause-shape differences.
