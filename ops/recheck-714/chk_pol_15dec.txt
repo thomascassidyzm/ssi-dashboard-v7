@@ -1,0 +1,279 @@
+seeds 668 legos 1483 phrases 15263 max lego seed 668 intros 1483
+released? Counter({None: 668})
+seeds with legos 668 missing<=300 []
+NOROWS S0001L01 I want = chcę
+NOROWS S0332L01 he can = on może
+TAG S0002L02 True "I'm trying to" = próbuję rows 8
+TAG S0005L02 True "I'm going to" = zamierzam rows 8
+TAG S0010L01 True "I'm not sure" = nie jestem pewien rows 11
+TAG S0026L02 True "that I'm nearly ready" = że jestem prawie gotowy rows 12
+TAG S0029L03 True "I'm looking forward to" = nie mogę się doczekać rows 11
+TAG S0041L03 True "I'm starting" = zaczynam rows 8
+TAG S0050L02 True "I'm trying" = próbuję rows 7
+TAG S0114L01 True "as if I'm doing worse" = jakbym radził sobie gorzej rows 12
+TAG S0117L02 True "i'm doing better" = radzę sobie lepiej rows 11
+TAG S0139L01 True "i'm sorry" = przepraszam rows 8
+TAG S0142L03 True "I'm grateful to you" = jestem ci wdzięczny rows 11
+TAG S0159L01 True "what I'm trying to say" = co próbuję powiedzieć rows 9
+TAG S0165L01 False "I'm not sure" = nie jestem pewien rows 0
+TAG S0174L02 True "what I'm saying" = co mówię rows 10
+TAG S0183L01 True "I'm afraid" = obawiam się rows 9
+TAG S0187L02 True "I'm happy" = jestem zadowolony rows 9
+TAG S0195L01 False "I'm trying" = próbuję rows 0
+TAG S0230L02 True "I'm familiar with a young man" = znam młodego mężczyznę rows 10
+TAG S0245L01 True "I'm happy with" = cieszę się z tego rows 9
+TAG S0270L01 True "because I'm worried" = bo martwię się rows 10
+TAG S0270L02 True "i'm going to be late" = się spóźnię rows 10
+TAG S0476L01 True "I'm waiting for" = czekam na rows 12
+TAG S0496L01 True "I'm not planning to lose" = nie planuję przegrać rows 14
+TAG S0526L01 True "I'm finding it hard to believe" = trudno mi uwierzyć rows 13
+TAG S0528L02 True "I'm supposed to keep" = powinienem trzymać rows 11
+TAG S0555L01 True "I'm too tired" = jestem zbyt zmęczony rows 12
+TAG S0568L01 True "I'm expecting to see an improvement" = oczekuję poprawy rows 12
+TAG S0571L01 True "I'm not convinced" = nie jestem przekonany rows 13
+TAG S0626L01 True "I'm not thirsty" = nie jestem spragniony rows 12
+TAG S0638L01 True "I'm trying to think" = próbuję myśleć rows 13
+NOTINSEED_T S0002L01 to learn = się uczyć | seed: i'm trying to speak in Polish | próbuję mówić po polsku | rows 2
+NOTINSEED_T S0015L02 you to speak = żebyś mówił | seed: And I want you to speak Polish with me tomorrow. | I chcę, żebyś jutro mówił ze mną po polsku. | rows 11
+NOTINSEED_T S0030L02 to ask you = cię zapytać | seed: I wanted to ask you something yesterday. | Chciałem cię wczoraj o coś zapytać. | rows 11
+NOTINSEED_T S0082L01 to wait = czekać | seed: I'm not going to wait for you. Why not? | Nie będę na ciebie czekał. Dlaczego nie? | rows 8
+NOTINSEED_T S0082L03 I'll be waiting = będę czekał | seed: I'm not going to wait for you. Why not? | Nie będę na ciebie czekał. Dlaczego nie? | rows 11
+NOTINSEED_T S0093L01 it's time to go = czas iść | seed: It's time to go now. | Czas już iść. | rows 11
+NOTINSEED_T S0114L01 as if I'm doing worse = jakbym radził sobie gorzej | seed: I feel as if I'm doing worse today than yesterday. | Czuję, jakbym dziś radził sobie gorzej niż wczoraj. | rows 12
+NOTINSEED_T S0162L01 what do you think = co myślisz | seed: What do you think about that? | Co o tym myślisz? | rows 8
+NOTINSEED_T S0182L01 have you seen = czy widziałeś | seed: Have you seen my keys anywhere? | Czy gdzieś widziałeś moje klucze? | rows 9
+NOTINSEED_T S0182L02 my keys anywhere = gdzieś moje klucze | seed: Have you seen my keys anywhere? | Czy gdzieś widziałeś moje klucze? | rows 8
+NOTINSEED_T S0244L03 I've picked up = się nauczyłem | seed: I've learnt a lot already | Nauczyłem się już dużo. | rows 9
+NOTINSEED_T S0245L01 I'm happy with = cieszę się z tego | seed: I'm happy with how much I've done in a short time | Jestem zadowolony z tego, ile zrobiłem w krótkim czasie. | rows 9
+NOTINSEED_T S0250L01 else = innego | seed: Can you tell me something else before I answer? | Czy możesz mi powiedzieć coś jeszcze, zanim odpowiem? | rows 8
+NOTINSEED_T S0269L01 to wait for = poczekać na | seed: Why don't you want to wait for your father? | Dlaczego nie chcesz czekać na swojego tatę? | rows 9
+NOTINSEED_T S0276L02 for a little longer = jeszcze trochę | seed: No I can stay here for a little longer. | Nie, mogę tu zostać trochę dłużej. | rows 9
+NOTINSEED_T S0278L02 yesterday at night = wczoraj w nocy | seed: Did you have to finish everything last night? | Czy musiałeś skończyć wszystko wczoraj wieczorem? | rows 9
+NOTINSEED_T S0288L01 most people I know = większość osób które znam | seed: Most people I know like watching television. | Większość ludzi, których znam, lubi oglądać telewizję. | rows 11
+NOTINSEED_T S0291L02 I'll be able to speak better = będę mógł lepiej mówić | seed: I hope I'll be able to speak better soon. | Mam nadzieję, że niedługo będę mówić lepiej. | rows 12
+NOTINSEED_T S0291L03 before long = wkrótce | seed: I hope I'll be able to speak better soon. | Mam nadzieję, że niedługo będę mówić lepiej. | rows 8
+NOTINSEED_T S0294L01 enough time = wystarczająco czasu | seed: I don't have enough time to call you tonight. | Nie mam wystarczająco dużo czasu, żeby do ciebie zadzwonić dziś wieczorem. | rows 10
+NOTINSEED_T S0294L03 this evening = dzisiaj wieczorem | seed: I don't have enough time to call you tonight. | Nie mam wystarczająco dużo czasu, żeby do ciebie zadzwonić dziś wieczorem. | rows 10
+NOTINSEED_K S0002L01 to learn = się uczyć | seed: i'm trying to speak in Polish | próbuję mówić po polsku | rows 2
+NOTINSEED_K S0003L01 how = jak | seed: to learn as often as possible | się uczyć jak najczęściej | rows 5
+NOTINSEED_K S0008L01 to give it a go = spróbować | seed: I'm going to try to explain what I mean. | Zamierzam spróbować wyjaśnić, co mam na myśli. | rows 7
+NOTINSEED_K S0010L03 I will remember = zapamiętam | seed: I'm not sure if I can remember the whole sentence. | Nie jestem pewien, czy zapamiętam całe zdanie. | rows 8
+NOTINSEED_K S0011L03 when you finish = kiedy skończysz | seed: I'd like to be able to speak after you finish. | Chciałbym móc mówić, kiedy skończysz. | rows 11
+NOTINSEED_K S0019L03 to talk = rozmawiać | seed: But I don't want to stop talking. | Ale nie chcę przestać rozmawiać. | rows 8
+NOTINSEED_K S0020L03 to pick up = nauczyć się | seed: You want to learn his name quickly. | Chcesz szybko nauczyć się jego imienia. | rows 11
+NOTINSEED_K S0021L02 you are learning = uczysz się | seed: Why are you learning her name? | Dlaczego uczysz się jej imienia? | rows 11
+NOTINSEED_K S0023L02 I will start = zacznę | seed: I'm going to start talking more soon. | Niedługo zacznę więcej rozmawiać. | rows 8
+NOTINSEED_K S0024L01 I won't be able to = nie będę w stanie | seed: I'm not going to be able to remember easily. | Nie będę w stanie łatwo zapamiętać. | rows 12
+NOTINSEED_K S0024L03 to memorize = zapamiętać | seed: I'm not going to be able to remember easily. | Nie będę w stanie łatwo zapamiętać. | rows 8
+NOTINSEED_K S0025L01 you will help me = pomożesz mi | seed: Are you going to help me before I have to go? | Czy pomożesz mi, zanim będę musiał iść? | rows 11
+NOTINSEED_K S0025L03 I will have to = będę musiał | seed: Are you going to help me before I have to go? | Czy pomożesz mi, zanim będę musiał iść? | rows 11
+NOTINSEED_K S0026L02 that I'm nearly ready = że jestem prawie gotowy | seed: I like feeling as if I'm nearly ready to go. | Lubię czuć, że jestem prawie gotowy do wyjścia. | rows 12
+NOTINSEED_K S0026L03 to feel = czuć | seed: I like feeling as if I'm nearly ready to go. | Lubię czuć, że jestem prawie gotowy do wyjścia. | rows 8
+NOTINSEED_K S0026L04 for leaving = do wyjścia | seed: I like feeling as if I'm nearly ready to go. | Lubię czuć, że jestem prawie gotowy do wyjścia. | rows 11
+NOTINSEED_K S0028L03 as soon as possible = jak najszybciej | seed: It's useful to start talking as soon as you can. | Warto zacząć mówić jak najszybciej. | rows 11
+NOTINSEED_K S0029L02 in order to = żeby | seed: I'm looking forward to speaking better as soon as I can. | Nie mogę się doczekać, żeby mówić lepiej. | rows 8
+NOTINSEED_K S0030L04 about something = o coś | seed: I wanted to ask you something yesterday. | Chciałem cię wczoraj o coś zapytać. | rows 11
+NOTINSEED_K S0034L05 they are = są | seed: He doesn't want to be quiet when other people are here. | On nie chce być cicho, gdy inni tu są. | rows 8
+NOTINSEED_K S0035L01 in the afternoon = po południu | seed: She doesn't want to read anything this afternoon. | Ona nie chce dziś po południu nic czytać. | rows 11
+NOTINSEED_K S0038L01 I learn = uczę się | seed: I've been learning for about a week. | Uczę się od około tygodnia. | rows 9
+NOTINSEED_K S0038L02 since = od | seed: I've been learning for about a week. | Uczę się od około tygodnia. | rows 7
+NOTINSEED_K S0043L01 I was thinking = myślałem | seed: I wasn't thinking about how to answer. | Nie myślałem o tym, jak odpowiedzieć. | rows 8
+NOTINSEED_K S0043L02 to reply = odpowiedzieć | seed: I wasn't thinking about how to answer. | Nie myślałem o tym, jak odpowiedzieć. | rows 8
+NOTINSEED_K S0044L01 nor = ani | seed: Or if I need to improve. | Ani o tym, czy muszę się poprawić. | rows 8
+NOTINSEED_K S0044L02 I must = muszę | seed: Or if I need to improve. | Ani o tym, czy muszę się poprawić. | rows 8
+NOTINSEED_K S0045L01 not = nie | seed: I don't need to know everything. | Nie muszę wiedzieć wszystkiego. | rows 8
+NOTINSEED_K S0046L03 I worry about = martwię się o | seed: But I don't worry about making mistakes. | Ale nie martwię się o robienie błędów. | rows 10
+NOTINSEED_K S0047L05 it is = to | seed: Because I think that it's a good thing to make mistakes. | Bo myślę, że robienie błędów to dobra rzecz. | rows 6
+NOTINSEED_K S0048L02 I care = przejmuję się | seed: I don't care about making mistakes. | Nie przejmuję się robieniem błędów. | rows 10
+NOTINSEED_K S0048L03 by making mistakes = robieniem błędów | seed: I don't care about making mistakes. | Nie przejmuję się robieniem błędów. | rows 9
+NOTINSEED_K S0049L02 so = tak | seed: It's like this, if you know what I mean. | To tak wygląda, jeśli wiesz, co mam na myśli. | rows 7
+NOTINSEED_K S0049L03 it looks = wygląda | seed: It's like this, if you know what I mean. | To tak wygląda, jeśli wiesz, co mam na myśli. | rows 8
+NOTINSEED_K S0049L04 in case = jeśli | seed: It's like this, if you know what I mean. | To tak wygląda, jeśli wiesz, co mam na myśli. | rows 7
+NOTINSEED_K S0050L02 I'm trying = próbuję | seed: I'm not trying to finish as quickly as possible. | Nie próbuję skończyć jak najszybciej. | rows 7
+NOTINSEED_K S0051L02 to do = robić | seed: I enjoy doing interesting things with my friends. | Lubię robić interesujące rzeczy z przyjaciółmi. | rows 7
+NOTINSEED_K S0051L05 with friends = z przyjaciółmi | seed: I enjoy doing interesting things with my friends. | Lubię robić interesujące rzeczy z przyjaciółmi. | rows 10
+NOTINSEED_K S0053L03 to put in = włożyć | seed: She wanted to put his letter in her bag. | Ona chciała włożyć jego list do swojej torby. | rows 7
+NOTINSEED_K S0055L03 to get up = wstawać | seed: I don't enjoy waking up when I didn't sleep very well. | Nie lubię wstawać, kiedy nie spałem zbyt dobrze. | rows 8
+NOTINSEED_K S0055L06 I slept = spałem | seed: I don't enjoy waking up when I didn't sleep very well. | Nie lubię wstawać, kiedy nie spałem zbyt dobrze. | rows 8
+NOTINSEED_K S0055L07 too much = zbyt | seed: I don't enjoy waking up when I didn't sleep very well. | Nie lubię wstawać, kiedy nie spałem zbyt dobrze. | rows 7
+NOTINSEED_K S0056L01 therefore = więc | seed: So I can remember how to say a few words. | Więc mogę zapamiętać, jak powiedzieć kilka słów. | rows 8
+NOTINSEED_K S0057L02 I remember = pamiętam | seed: I can't remember how to say what I wanted to say. | Nie pamiętam, jak powiedzieć to, co chciałem powiedzieć. | rows 8
+NOTINSEED_K S0058L02 is = jest | seed: It's interesting when you understand enough words. | To jest interesujące, kiedy rozumiesz wystarczająco dużo słów. | rows 7
+NOTINSEED_K S0058L06 enough of = wystarczająco dużo | seed: It's interesting when you understand enough words. | To jest interesujące, kiedy rozumiesz wystarczająco dużo słów. | rows 10
+NOTINSEED_K S0059L03 to get done = zrobić | seed: I know how to do what I need to do next week. | Wiem, jak zrobić to, co muszę zrobić w przyszłym tygodniu. | rows 8
+NOTINSEED_K S0059L07 to get done = zrobić | seed: I know how to do what I need to do next week. | Wiem, jak zrobić to, co muszę zrobić w przyszłym tygodniu. | rows 8
+NOTINSEED_K S0061L02 once = raz | seed: Could you say that again a little more slowly? | Czy mógłbyś powiedzieć to jeszcze raz trochę wolniej? | rows 8
+NOTINSEED_K S0062L01 to help = pomóc | seed: I'm not sure if I can help you at the same time. | Nie jestem pewien, czy mogę ci pomóc w tym samym czasie. | rows 8
+NOTINSEED_K S0063L01 for sure = na pewno | seed: Are you sure you don't mind helping me? | Czy na pewno nie masz nic przeciwko temu, żeby mi pomóc? | rows 8
+NOTINSEED_K S0063L02 you have = masz | seed: Are you sure you don't mind helping me? | Czy na pewno nie masz nic przeciwko temu, żeby mi pomóc? | rows 7
+NOTINSEED_K S0063L03 against that = przeciwko temu | seed: Are you sure you don't mind helping me? | Czy na pewno nie masz nic przeciwko temu, żeby mi pomóc? | rows 11
+NOTINSEED_K S0065L02 to find = znaleźć | seed: It's important to take time to test yourself. | Ważne jest, żeby znaleźć czas na sprawdzanie siebie. | rows 8
+NOTINSEED_K S0065L04 testing yourself = sprawdzanie siebie | seed: It's important to take time to test yourself. | Ważne jest, żeby znaleźć czas na sprawdzanie siebie. | rows 11
+NOTINSEED_K S0071L01 to allow = pozwolić | seed: We didn't want to let anyone hear the truth. | Nie chcieliśmy pozwolić nikomu usłyszeć prawdy. | rows 8
+NOTINSEED_K S0071L02 to hear = usłyszeć | seed: We didn't want to let anyone hear the truth. | Nie chcieliśmy pozwolić nikomu usłyszeć prawdy. | rows 8
+NOTINSEED_K S0071L03 nobody = nikomu | seed: We didn't want to let anyone hear the truth. | Nie chcieliśmy pozwolić nikomu usłyszeć prawdy. | rows 7
+NOTINSEED_K S0072L01 you're doing well = radzisz sobie | seed: I think that you're doing very well. | Myślę, że radzisz sobie bardzo dobrze. | rows 11
+NOTINSEED_K S0074L02 in understanding = w zrozumieniu | seed: Thank you very much for helping me to understand. | Dziękuję bardzo za pomoc w zrozumieniu. | rows 10
+NOTINSEED_K S0076L02 with that = z tego | seed: I'm very happy with how much I've learnt already. | Jestem bardzo zadowolony z tego, ile już się nauczyłem. | rows 11
+NOTINSEED_K S0078L01 I understand = rozumiem | seed: I don't understand what you said. | Nie rozumiem, co powiedziałeś. | rows 8
+NOTINSEED_K S0079L01 you started = zacząłeś | seed: When did you start to learn? | Kiedy zacząłeś się uczyć? | rows 8
+NOTINSEED_K S0082L03 I'll be waiting = będę czekał | seed: I'm not going to wait for you. Why not? | Nie będę na ciebie czekał. Dlaczego nie? | rows 11
+NOTINSEED_K S0087L01 these are = to są | seed: They are people I don't know. | To są ludzie, których nie znam. | rows 9
+NOTINSEED_K S0087L02 people that I don't know = ludzie których nie znam | seed: They are people I don't know. | To są ludzie, których nie znam. | rows 12
+NOTINSEED_K S0088L01 with people = z ludźmi | seed: I'm not ready to talk to people I don't know yet. | Nie jestem jeszcze gotowy rozmawiać z ludźmi, których nie znam. | rows 11
+NOTINSEED_K S0088L02 that I don't know = których nie znam | seed: I'm not ready to talk to people I don't know yet. | Nie jestem jeszcze gotowy rozmawiać z ludźmi, których nie znam. | rows 12
+NOTINSEED_K S0094L02 so that it will work = żeby to zadziałało | seed: This is the only way it will work. | To jedyny sposób, żeby to zadziałało. | rows 11
+NOTINSEED_K S0095L01 you are = jesteś | seed: Are you ready to go home on the next bus? | Czy jesteś gotowy, żeby pojechać do domu następnym autobusem? | rows 7
+NOTINSEED_K S0098L02 to consider = rozważyć | seed: I should consider playing something else. | Powinienem rozważyć zagranie czegoś innego. | rows 8
+NOTINSEED_K S0100L01 to worry about = martwić się | seed: You shouldn't worry about doing something similar. | Nie powinieneś martwić się robieniem czegoś podobnego. | rows 10
+NOTINSEED_K S0113L01 I can't remember = nie mogę pamiętać | seed: Why can't I remember what you said? | Dlaczego nie mogę pamiętać, co powiedziałeś? | rows 7
+NOTINSEED_K S0115L01 as if I was ready = jakbym był gotowy | seed: I don't feel as if I'm ready to have a conversation. | Nie czuję, jakbym był gotowy do rozmowy. | rows 10
+NOTINSEED_K S0116L02 that I could make = jaki mogę zrobić | seed: This isn't the best choice I could make. | To nie jest najlepszy wybór, jaki mogę zrobić. | rows 11
+NOTINSEED_K S0117L02 i'm doing better = radzę sobie lepiej | seed: I'm definitely doing better than I was last time we talked to each other. | Zdecydowanie radzę sobie lepiej niż ostatnim razem, gdy rozmawialiśmy. | rows 11
+NOTINSEED_K S0134L02 you work with them = pracujesz razem z nimi | seed: It's not a problem when you work at something difficult with them. | To nie jest problem, kiedy pracujesz razem z nimi nad czymś trudnym. | rows 11
+NOTINSEED_K S0145L02 you're not happy any more = nie jesteś już szczęśliwy | seed: Why are you not happy any more? | Dlaczego nie jesteś już szczęśliwy? | rows 11
+NOTINSEED_K S0146L03 ever since = odkąd | seed: Nothing seems to be working since we tried to fix it. | Nic zdaje się nie działać, odkąd próbowaliśmy to naprawić. | rows 7
+NOTINSEED_K S0188L01 to keep changing = się zmieniać | seed: So I don't need to change. | Więc nie muszę się zmieniać. | rows 8
+NOTINSEED_K S0190L02 that I asked you = żebym zadał ci | seed: Do you mind if I ask you some questions? | Czy nie masz nic przeciwko temu, żebym zadał ci kilka pytań? | rows 6
+NOTINSEED_K S0195L04 which I left = które zostawiłem | seed: I'm trying to find the money I left on the table. | Próbuję znaleźć pieniądze, które zostawiłem na stole. | rows 9
+NOTINSEED_K S0196L02 about the latest idea = o najnowszym pomyśle | seed: Have you heard the latest idea? | Czy słyszałeś o najnowszym pomyśle? | rows 11
+NOTINSEED_K S0199L02 worked = pracował | seed: My friend used to work in an office. | Mój przyjaciel kiedyś pracował w biurze. | rows 7
+NOTINSEED_K S0200L03 we'll finish = skończymy | seed: They say they want to make sure that we finish everything in time. | Mówią, że chcą się upewnić, że skończymy wszystko na czas. | rows 8
+NOTINSEED_K S0200L04 finish all of it = skończymy wszystko | seed: They say they want to make sure that we finish everything in time. | Mówią, że chcą się upewnić, że skończymy wszystko na czas. | rows 10
+NOTINSEED_K S0203L03 for help = o pomoc | seed: What would you do if I asked you to help me? | Co byś zrobił, gdybym poprosił cię o pomoc? | rows 6
+NOTINSEED_K S0204L01 for her to help you = żeby ci pomogła | seed: I wanted her to help you to deal with the arrangements. | Chciałem, żeby ci pomogła z przygotowaniami. | rows 8
+NOTINSEED_K S0205L03 which I was trying to say = które próbowałem powiedzieć | seed: I've forgotten the word I was trying to say. | Zapomniałem słowa, które próbowałem powiedzieć. | rows 9
+NOTINSEED_K S0206L02 to have the chance = mieć okazję | seed: I enjoy the chance to practise speaking with you. | Lubię mieć okazję do ćwiczenia mówienia z tobą. | rows 8
+NOTINSEED_K S0208L01 to keep asking you = pytać cię | seed: I didn't want to ask you how to say it. | Nie chciałem pytać cię, jak to powiedzieć. | rows 9
+NOTINSEED_K S0211L03 to keep explaining = wyjaśniać | seed: They told us that they didn't want to explain. | Powiedzieli nam, że nie chcieli wyjaśniać. | rows 6
+NOTINSEED_K S0213L01 we know = wiemy | seed: We don't know what they're trying to achieve. | Nie wiemy, co próbują osiągnąć. | rows 7
+NOTINSEED_K S0216L01 I noticed = zobaczyłem | seed: I saw a few friends. | Zobaczyłem kilku przyjaciół. | rows 6
+NOTINSEED_K S0217L01 I drank = wypiłem | seed: I had a glass or two of water. | Wypiłem jedną lub dwie szklanki wody. | rows 8
+NOTINSEED_K S0217L02 one or two = jedną lub dwie | seed: I had a glass or two of water. | Wypiłem jedną lub dwie szklanki wody. | rows 8
+NOTINSEED_K S0217L03 glasses of water = szklanki wody | seed: I had a glass or two of water. | Wypiłem jedną lub dwie szklanki wody. | rows 8
+NOTINSEED_K S0221L01 I was watching = oglądałem | seed: I watched the football and then I watched a film. | Oglądałem piłkę nożną, a potem obejrzałem film. | rows 7
+NOTINSEED_K S0221L04 I saw the whole thing = obejrzałem | seed: I watched the football and then I watched a film. | Oglądałem piłkę nożną, a potem obejrzałem film. | rows 8
+NOTINSEED_K S0228L01 to drill speaking = ćwiczyć mówienie | seed: That man has just started to practise speaking. | Ten mężczyzna właśnie zaczął ćwiczyć mówienie. | rows 10
+NOTINSEED_K S0230L02 I'm familiar with a young man = znam młodego mężczyznę | seed: I know a young man who wants to work with you. | Znam młodego mężczyznę, który chce z tobą pracować. | rows 10
+NOTINSEED_K S0234L01 yesterday evening = wczoraj wieczorem | seed: I met someone last night who works with your brother. | Wczoraj wieczorem spotkałem kogoś, kto pracuje z twoim bratem. | rows 10
+NOTINSEED_K S0236L01 she intends = zamierza | seed: I know someone who said that she was going to try to help. | Znam kogoś, kto powiedział, że zamierza spróbować pomóc. | rows 7
+NOTINSEED_K S0236L02 to give it a try = spróbować | seed: I know someone who said that she was going to try to help. | Znam kogoś, kto powiedział, że zamierza spróbować pomóc. | rows 7
+NOTINSEED_K S0237L01 so that I would = żebym | seed: He wanted me to tell you before the weekend. | Chciał, żebym ci powiedział przed weekendem. | rows 4
+NOTINSEED_K S0238L01 so that you would = żebyś | seed: He wanted you to tell me yesterday. | Chciał, żebyś mi wczoraj powiedział. | rows 5
+NOTINSEED_K S0240L02 doesn't like to keep stopping = nie lubi przestawać | seed: My father doesn't like to stop talking. | Mój tata nie lubi przestawać rozmawiać. | rows 9
+NOTINSEED_K S0241L01 give to him = mu tego dawać | seed: I don't want to give it to him. | Nie chcę mu tego dawać. | rows 9
+NOTINSEED_K S0243L01 I intend = zamierzam | seed: I'm going to ask for the same thing to eat. | Zamierzam zamówić to samo do jedzenia. | rows 8
+NOTINSEED_K S0243L02 to order = zamówić | seed: I'm going to ask for the same thing to eat. | Zamierzam zamówić to samo do jedzenia. | rows 7
+NOTINSEED_K S0243L03 that same = to samo | seed: I'm going to ask for the same thing to eat. | Zamierzam zamówić to samo do jedzenia. | rows 9
+NOTINSEED_K S0244L03 I've picked up = się nauczyłem | seed: I've learnt a lot already | Nauczyłem się już dużo. | rows 9
+NOTINSEED_K S0248L01 this film is = ten film to | seed: I thought the film was complete rubbish and I want my money back. | Myślałem, że ten film to zupełna bzdura i chcę zwrotu pieniędzy. | rows 8
+NOTINSEED_K S0248L03 a refund = zwrotu pieniędzy | seed: I thought the film was complete rubbish and I want my money back. | Myślałem, że ten film to zupełna bzdura i chcę zwrotu pieniędzy. | rows 8
+NOTINSEED_K S0251L01 to discover = się dowiedzieć | seed: I don't want to find out until after we finish. | Nie chcę się dowiedzieć, dopóki nie skończymy. | rows 9
+NOTINSEED_K S0251L02 until we finish = dopóki nie skończymy | seed: I don't want to find out until after we finish. | Nie chcę się dowiedzieć, dopóki nie skończymy. | rows 11
+NOTINSEED_K S0254L01 since morning = od rana | seed: I've been ready since this morning. | Jestem gotowy od rana. | rows 10
+NOTINSEED_K S0264L01 an elderly man = starszy mężczyzna | seed: An old man. | Starszy mężczyzna. | rows 9
+NOTINSEED_K S0269L02 your dad = swojego tatę | seed: Why don't you want to wait for your father? | Dlaczego nie chcesz czekać na swojego tatę? | rows 9
+NOTINSEED_K S0277L02 early on = na początku | seed: Yes I've got an important meeting early next week. | Tak, mam ważne spotkanie na początku przyszłego tygodnia. | rows 9
+NOTINSEED_K S0277L03 the following week = przyszłego tygodnia | seed: Yes I've got an important meeting early next week. | Tak, mam ważne spotkanie na początku przyszłego tygodnia. | rows 10
+NOTINSEED_K S0278L02 yesterday at night = wczoraj w nocy | seed: Did you have to finish everything last night? | Czy musiałeś skończyć wszystko wczoraj wieczorem? | rows 9
+NOTINSEED_K S0281L01 do you have anything against = czy nie masz nic przeciwko | seed: Do you mind if I finish my coffee before you start? | Czy nie masz nic przeciwko temu, żebym skończył kawę, zanim zaczniesz? | rows 12
+NOTINSEED_K S0281L02 that I finish my coffee = temu żebym skończył kawę | seed: Do you mind if I finish my coffee before you start? | Czy nie masz nic przeciwko temu, żebym skończył kawę, zanim zaczniesz? | rows 10
+NOTINSEED_K S0291L03 before long = wkrótce | seed: I hope I'll be able to speak better soon. | Mam nadzieję, że niedługo będę mówić lepiej. | rows 8
+NOTINSEED_K S0293L02 will meet with me = się ze mną spotka | seed: I have to find out where he's going to meet me. | Muszę dowiedzieć się, gdzie on się ze mną spotka. | rows 9
+NOTINSEED_K S0294L03 this evening = dzisiaj wieczorem | seed: I don't have enough time to call you tonight. | Nie mam wystarczająco dużo czasu, żeby do ciebie zadzwonić dziś wieczorem. | rows 10
+NOTINSEED_K S0295L02 within a day = w ciągu dnia | seed: I didn't say that I wanted to finish in a day. | Nie powiedziałem, że chciałem skończyć w ciągu dnia. | rows 10
+NOTINSEED_K S0309L01 I haven't seen her before = jej wcześniej nie widziałem | seed: No I've never seen her before. | Nie, nigdy jej wcześniej nie widziałem. | rows 13
+NOTINSEED_K S0310L02 to write a story = napisać historię | seed: She could write a story about that man. | Ona mogłaby napisać historię o tym mężczyźnie. | rows 14
+NOTINSEED_K S0311L02 to believe in = uwierzyć w | seed: He couldn't believe the three most important facts. | On nie mógł uwierzyć w trzy najważniejsze fakty. | rows 11
+NOTINSEED_K S0312L02 to use the other room = użyć drugiego pokoju | seed: She said that she could use the other room tomorrow night. | Ona powiedziała, że mogłaby użyć drugiego pokoju jutro wieczorem. | rows 13
+NOTINSEED_K S0314L01 to put it = to położyć | seed: I think that she could put it on the table. | Myślę, że ona mogłaby to położyć na stole. | rows 17
+NOTINSEED_K S0315L01 to afford = sobie pozwolić na | seed: I think that he couldn't afford the car that he wanted. | Myślę, że on nie mógł sobie pozwolić na samochód, którego chciał. | rows 13
+NOTINSEED_K S0316L02 to bring her brother = zabrać swojego brata | seed: Do you think that she could bring her brother on Monday? | Czy myślisz, że ona mogłaby zabrać swojego brata w poniedziałek? | rows 14
+NOTINSEED_K S0320L03 TV set = telewizora | seed: He doesn't need to buy another television this year. | On nie musi kupować kolejnego telewizora w tym roku. | rows 9
+NOTINSEED_K S0331L02 to provide = udzielić | seed: She can't provide all the answers. | Ona nie może udzielić wszystkich odpowiedzi. | rows 12
+NOTINSEED_K S0334L02 to let you = pozwolić ci | seed: He said that he can let you hold the kitten | On powiedział, że może pozwolić ci trzymać kociaka. | rows 14
+NOTINSEED_K S0334L03 to hold = trzymać | seed: He said that he can let you hold the kitten | On powiedział, że może pozwolić ci trzymać kociaka. | rows 11
+NOTINSEED_K S0335L01 to add = dodać | seed: I think that he can add some valuable ideas. | Myślę, że on może dodać kilka wartościowych pomysłów. | rows 11
+NOTINSEED_K S0336L02 to open the door = otworzyć drzwi | seed: I don't think that she can open the door. | Nie myślę, że ona może otworzyć drzwi. | rows 13
+NOTINSEED_K S0337L01 to continue to play = kontynuować grę | seed: Do you think that he can continue to play? | Czy myślisz, że on może kontynuować grę? | rows 12
+NOTINSEED_K S0345L01 he's not yet = on nie jest jeszcze | seed: Who said that he's not ready to leave yet. | Kto powiedział, że on nie jest jeszcze gotowy do wyjścia. | rows 14
+NOTINSEED_K S0348L02 what was about to happen = co się miało stać | seed: She didn't want to know what was going to happen. | Ona nie chciała wiedzieć, co się miało stać. | rows 15
+NOTINSEED_K S0356L02 to be discussed = do omówienia | seed: Yes they had something important to discuss. | Tak, mieli coś ważnego do omówienia. | rows 12
+NOTINSEED_K S0357L01 she only wanted = chciała tylko | seed: No she just wanted to send her a message. | Nie, chciała tylko wysłać jej wiadomość. | rows 12
+NOTINSEED_K S0358L01 your female friend = twoja przyjaciółka | seed: Your friend said that she couldn't reach the top. | Twoja przyjaciółka powiedziała, że nie mogła dosięgnąć szczytu. | rows 13
+NOTINSEED_K S0358L03 to reach the top = dosięgnąć szczytu | seed: Your friend said that she couldn't reach the top. | Twoja przyjaciółka powiedziała, że nie mogła dosięgnąć szczytu. | rows 14
+NOTINSEED_K S0359L03 to turn left = skręcić w lewo | seed: Your friend said that he could turn left. | Twój przyjaciel powiedział, że mógł skręcić w lewo. | rows 13
+NOTINSEED_K S0363L01 to speak a lot = dużo mówić | seed: Yes he felt like talking a lot. | Tak, miał ochotę dużo mówić. | rows 13
+NOTINSEED_K S0370L02 anyone I know = nikogo kogo znam | seed: I didn't see anyone that I knew. | Nie widziałem nikogo, kogo znam. | rows 13
+NOTINSEED_K S0378L02 a lot of money = dużo pieniędzy | seed: No I didn't have enough money for holidays. | Nie, nie miałem wystarczająco dużo pieniędzy na wakacje. | rows 12
+NOTINSEED_K S0379L02 I travelled = pojechałem | seed: Yes I was lucky enough to travel to Africa. | Tak, miałem tyle szczęścia, że pojechałem do Afryki. | rows 9
+NOTINSEED_K S0382L03 to place it = to postawić | seed: Did you ask where he wanted to put it? | Czy zapytałeś, gdzie chciał to postawić? | rows 13
+NOTINSEED_K S0383L01 that he wanted = że chciał | seed: Yes he said he wanted to put it in the garden. | Tak, powiedział, że chciał to postawić w ogrodzie. | rows 13
+NOTINSEED_K S0396L04 aren't ready = nie są gotowi | seed: We don't need to stand until everybody else is ready. | Nie musimy stać, dopóki wszyscy inni nie są gotowi. | rows 13
+NOTINSEED_K S0403L02 to remain quiet = pozostawać cicho | seed: We should remain quiet for as long as possible. | Powinniśmy pozostawać cicho jak najdłużej. | rows 14
+NOTINSEED_K S0404L02 to expect = oczekiwać | seed: We shouldn't expect to finish before Thursday. | Nie powinniśmy oczekiwać, że skończymy przed czwartkiem. | rows 10
+NOTINSEED_K S0404L03 that we'll finish = że skończymy | seed: We shouldn't expect to finish before Thursday. | Nie powinniśmy oczekiwać, że skończymy przed czwartkiem. | rows 12
+NOTINSEED_K S0407L02 to attempt = próbować | seed: Shouldn't we try to set a good example? | Czy nie powinniśmy próbować dawać dobrego przykładu? | rows 10
+NOTINSEED_K S0411L03 for four people = dla czterech osób | seed: We would like to reserve a table for four tonight. | Chcielibyśmy zarezerwować stolik dla czterech osób dziś wieczorem. | rows 15
+NOTINSEED_K S0412L02 to allow them = pozwolić im | seed: We couldn't allow them to win everything. | Nie mogliśmy pozwolić im wygrać wszystko. | rows 13
+NOTINSEED_K S0413L02 if we get close = jeśli zbliżymy się | seed: We could fall if we go too close to the edge. | Możemy upaść, jeśli zbliżymy się zbyt blisko krawędzi. | rows 12
+NOTINSEED_K S0423L02 to pose = zadawać | seed: Do they need to ask such an obvious question? | Czy muszą zadawać tak oczywiste pytanie? | rows 10
+NOTINSEED_K S0425L02 that they understand = że rozumieją | seed: Yes they need to make sure they understand. | Tak, muszą się upewnić, że rozumieją. | rows 11
+NOTINSEED_K S0434L02 to cut the number = zmniejszyć liczbę | seed: Could they cut the number of students they take? | Czy mogliby zmniejszyć liczbę przyjmowanych studentów? | rows 12
+NOTINSEED_K S0436L02 that they need = której potrzebują | seed: No there's a minimum number they need. | Nie, jest minimalna liczba, której potrzebują. | rows 13
+NOTINSEED_K S0448L02 that they can help = że mogą pomóc | seed: Yes they'll be happy to help. | Tak, będą zadowoleni, że mogą pomóc. | rows 14
+NOTINSEED_K S0469L01 that we can't = że nie możemy | seed: But that doesn't mean we can't change it. | Ale to nie oznacza, że nie możemy tego zmienić. | rows 13
+NOTINSEED_K S0482L01 is such = jest taka | seed: The only real hope is that they're not serious. | Jedyna prawdziwa nadzieja jest taka, że nie mówią poważnie. | rows 13
+NOTINSEED_K S0490L01 never again = nigdy więcej | seed: Then I will never trust anyone ever again. | To nigdy więcej nikomu nie zaufam. | rows 11
+NOTINSEED_K S0490L02 I won't trust anyone = nikomu nie zaufam | seed: Then I will never trust anyone ever again. | To nigdy więcej nikomu nie zaufam. | rows 12
+NOTINSEED_K S0496L03 it matters = ma to znaczenie | seed: I'm not planning to lose when it really matters. | Nie planuję przegrać, kiedy naprawdę ma to znaczenie. | rows 13
+NOTINSEED_K S0501L03 you all will = będziecie | seed: If only I could trust you to play together without arguing. | Gdybym tylko mógł ci ufać, że będziecie bawić się razem bez kłótni. | rows 10
+NOTINSEED_K S0511L01 the news reaching = dotarcie wiadomości | seed: The news took several hours to reach everyone in the office. | Dotarcie wiadomości do wszystkich w biurze zajęło kilka godzin. | rows 12
+NOTINSEED_K S0519L01 I haven't seen yet = jeszcze nie widziałem | seed: I haven't seen their new baby yet. | Jeszcze nie widziałem ich nowego dziecka. | rows 11
+NOTINSEED_K S0528L02 I'm supposed to keep = powinienem trzymać | seed: I'm probably supposed to keep those things in another room. | Prawdopodobnie powinienem trzymać te rzeczy w innym pokoju. | rows 11
+NOTINSEED_K S0541L02 an attempt = próba | seed: It's a good idea to try and breathe slowly. | Dobrym pomysłem jest próba powolnego oddychania. | rows 10
+NOTINSEED_K S0541L03 breathing slowly = powolnego oddychania | seed: It's a good idea to try and breathe slowly. | Dobrym pomysłem jest próba powolnego oddychania. | rows 12
+NOTINSEED_K S0567L04 the children playing = bawiące się dzieci | seed: It's been lovely spending time outdoors watching the children play. | Było wspaniale spędzać czas na zewnątrz, obserwując bawiące się dzieci. | rows 13
+NOTINSEED_K S0571L02 that it would be = że to byłby | seed: I'm not convinced that would be a very good idea. | Nie jestem przekonany, że to byłby bardzo dobry pomysł. | rows 14
+NOTINSEED_K S0596L02 for a moment = na chwilę | seed: And I need to close my eyes for a while. | I muszę zamknąć oczy na chwilę. | rows 13
+NOTINSEED_K S0597L03 hundreds of stories = setki historii | seed: I suspect that he's heard a hundred stories about it. | Podejrzewam, że słyszał o tym setki historii. | rows 15
+NOTINSEED_K S0618L02 it was a long time = to był długi czas | seed: It doesn't feel like a long time. | Nie czuć, żeby to był długi czas. | rows 14
+NOTINSEED_K S0644L01 could you sir = czy mógłby pan | seed: Could you say that sir? | Czy mógłby pan to powiedzieć? | rows 12
+NOTINSEED_K S0650L01 do you want madam = czy pani chce | seed: Do you want to go madam? | Czy pani chce iść? | rows 13
+NOTINSEED_K S0655L01 you're doing well madam = pani radzi sobie | seed: I think that you're doing very well, madam. | Myślę, że pani radzi sobie bardzo dobrze. | rows 11
+DUP (68, 1) pol_for_eng:S0068L01U06 11 = 3 what are you looking for? | czego szukasz? audio True
+DUP (164, 1) pol_for_eng:S0164L01U03 11 = 5 I think it's an interesting book | myślę że to interesująca książka audio True
+DUP (198, 2) pol_for_eng:S0198L02U04 9 = 5 my daughter works for the council | moja córka pracuje dla urzędu audio True
+DUP (222, 3) pol_for_eng:S0222L03U02 9 = 5 I don't know what he wants | nie wiem czego chce audio True
+DUP (290, 1) pol_for_eng:S0290L01U04 14 = 5 I wonder if he knows the answer | zastanawiam się czy on zna odpowiedź audio True
+QMARK pol_for_eng:S0314L01U07 314 are you going to put it on the table before you go | zamierzasz to położyć na stole, zanim pójdziesz?
+QMARK pol_for_eng:S0314L01U10 314 why do you want to put it here | dlaczego chcesz to położyć tu?
+QMARK pol_for_eng:S0314L01U11 314 could you put it on the table | mógłbyś to położyć na stole?
+QMARK pol_for_eng:S0334L01U02 334 why do you think that he can sell the company | dlaczego myślisz, że może sprzedać firmę?
+QMARK pol_for_eng:S0364L03U01 364 why are you looking for that place tonight | dlaczego szukasz tego miejsca dziś wieczorem?
+QMARK pol_for_eng:S0364L03U04 364 would you like to look for that place with us | czy chciałbyś szukać tego miejsca z nami?
+SEEDNOTPLAYED 114 [4, 5, 7, 9, 14, 15, 18, 19, 22, 23, 29, 30, 31, 34, 35, 37, 39, 41, 44, 46, 47, 48, 52, 55, 56, 57, 58, 59, 60, 61, 67, 73, 75, 79, 80, 81, 82, 96, 97, 103, 106, 110, 113, 120, 121, 122, 131, 134, 142, 143, 163, 166, 168, 175, 178, 181, 183, 185, 186, 188, 189, 190, 191, 193, 194, 195, 197, 199, 200, 203, 204, 206, 208, 209, 210, 211, 212, 215, 217, 219, 220, 221, 222, 223, 226, 229, 231, 234, 235, 236, 238, 239, 242, 244, 245, 250, 262, 268, 269, 271, 272, 273, 276, 277, 278, 279, 280, 282, 288, 291, 292, 294, 297, 299]
+UNTAUGHT tokens 23 rows 39
+  UT też: rows 7, first LEGO S9999, first seed sentence None; e.g. [(225, 'he would give me the answer too if he could', 'on też dałby mi odpowiedź gdyby mógł'), (226, 'the man is also learning Polish', 'ten mężczyzna też uczy się polskiego')]
+  UT uczy: rows 3, first LEGO S9999, first seed sentence None; e.g. [(226, 'the man is also learning Polish', 'ten mężczyzna też uczy się polskiego'), (229, 'that woman is also learning Polish', 'ta kobieta też uczy się polskiego')]
+  UT przed: rows 3, first LEGO S237, first seed sentence 237; e.g. [(235, 'my dad wanted to tell you something before the weekend', 'mój tata chciał ci coś powiedzieć przed weekendem'), (236, 'she intends to finish it before the weekend', 'zamierza skończyć to przed weekendem')]
+  UT weekendem: rows 3, first LEGO S237, first seed sentence 237; e.g. [(235, 'my dad wanted to tell you something before the weekend', 'mój tata chciał ci coś powiedzieć przed weekendem'), (236, 'she intends to finish it before the weekend', 'zamierza skończyć to przed weekendem')]
+  UT skończył: rows 3, first LEGO S281, first seed sentence 281; e.g. [(237, 'they told us I should finish it before the weekend', 'powiedzieli nam żebym skończył to przed weekendem'), (237, 'I met someone who said I should finish', 'spotkałem kogoś kto powiedział żebym skończył')]
+  UT tata: rows 2, first LEGO S240, first seed sentence 240; e.g. [(227, 'my dad said he will tell me something new', 'mój tata powiedział że on powie mi coś nowego'), (235, 'my dad wanted to tell you something before the weekend', 'mój tata chciał ci coś powiedzieć przed weekendem')]
+  UT tatę: rows 2, first LEGO S269, first seed sentence 269; e.g. [(269, 'I want to wait for your dad', 'chcę poczekać na swojego tatę'), (269, 'I intend to wait for your dad', 'zamierzam poczekać na swojego tatę')]
+  UT dla: rows 1, first LEGO S198, first seed sentence 198; e.g. [(198, 'my daughter works for the council now', 'moja córka pracuje dla urzędu teraz')]
+  UT urzędu: rows 1, first LEGO S198, first seed sentence 198; e.g. [(198, 'my daughter works for the council now', 'moja córka pracuje dla urzędu teraz')]
+  UT zajęta: rows 1, first LEGO S246, first seed sentence 246; e.g. [(198, "I'm afraid my daughter is too busy", 'obawiam się że moja córka jest zbyt zajęta')]
+  UT by: rows 1, first LEGO S9999, first seed sentence None; e.g. [(203, "I don't know what would happen if I asked you", 'nie wiem co by się stało gdybym poprosił cię')]
+  UT stało: rows 1, first LEGO S572, first seed sentence 572; e.g. [(203, "I don't know what would happen if I asked you", 'nie wiem co by się stało gdybym poprosił cię')]
+  UT wiedzą: rows 1, first LEGO S421, first seed sentence 421; e.g. [(222, 'they say they know what he wants', 'mówią że wiedzą czego chce')]
+  UT chciałby: rows 1, first LEGO S581, first seed sentence 581; e.g. [(225, 'he would like to help you if he could', 'chciałby ci pomóc gdyby mógł')]
+  UT zaczęła: rows 1, first LEGO S9999, first seed sentence None; e.g. [(229, 'that woman has just started to speak Polish', 'ta kobieta właśnie zaczęła mówić po polsku')]
+  UT spotkałem: rows 1, first LEGO S234, first seed sentence 234; e.g. [(232, 'I met an old woman who can remember very well', 'spotkałem starszą kobietę która pamięta bardzo dobrze')]
+  UT zamierza: rows 1, first LEGO S236, first seed sentence 236; e.g. [(235, 'I know someone who said they intend to help', 'znam kogoś kto powiedział że zamierza pomóc')]
+  UT powiedziała: rows 1, first LEGO S302, first seed sentence 302; e.g. [(247, 'she said it was fairly good', 'ona powiedziała że była całkiem dobra')]
+  UT pracę: rows 1, first LEGO S280, first seed sentence 280; e.g. [(256, 'I intend to finish the most important job in less than an hour', 'zamierzam skończyć najważniejszą pracę za niecałą godzinę')]
+  UT najważniejszą: rows 1, first LEGO S280, first seed sentence 280; e.g. [(256, 'I intend to finish the most important job in less than an hour', 'zamierzam skończyć najważniejszą pracę za niecałą godzinę')]
+  UT niego: rows 1, first LEGO S9999, first seed sentence None; e.g. [(267, "I don't know if you've heard from him", 'nie wiem czy miałeś wiadomości od niego')]
+  UT nią: rows 1, first LEGO S385, first seed sentence 385; e.g. [(269, "I'd like to wait for her", 'chciałbym poczekać na nią')]
+  UT żadnych: rows 1, first LEGO S9999, first seed sentence None; e.g. [(279, "there wasn't any money left", 'nie zostało żadnych pieniędzy')]

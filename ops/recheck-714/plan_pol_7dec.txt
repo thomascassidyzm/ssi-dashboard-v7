@@ -1,0 +1,139 @@
+class="doc">pol_for_eng fix plan before 301-668 (cs #545)
+Ruled since this document was written — it was published 8d ago and is a frozen snapshot.
+If a gap, fork or open question below is covered by one of these, it is answered: do not put it to Tom again.
+Kai's token allowance is notional; the thing that counts is the value he brings the company, and Tom and Aran plan his work _(ruled 8d ago)_
+---
+pol_for_eng — fix plan before the 301-668 build (cs #545)
+Read-only plan. Nothing applied, rendered or written.
+Data: nightly QA copy ssi_copy_20261207t033000z, built 2026-12-07 03:40Z. Read with the committed tools/course-optimization/course-dump-readonly-2026-10-14.cjs, unchanged. Any edit made on live after that time is not seen here.
+Rows: pol has 668 seeds, but LEGOs and rows only for seeds 1-300 (748 LEGOs, 5,978 rows).
+Order: biggest learner-facing win first.
+Kai's one call: apply this plan as written, Y/N? A "Y" applies items 1-8 in order through Popty's routes, with audio queued, not rendered.Headlines:
+The scan's untaught counts (345 known + 433 target) are mostly a scanner artefact. S0001L01 "I want = chcę" has no rows (item 7), and the scan cannot see components. The real figure is 18 rows (item 6).
+The biggest real fault is 11 rows whose English is a different sentence from their Polish (item 1).
+Summary
+# | item | fixes | rows touched | Cartesia chars | 
+1 | Rows whose English says something else | 11 | 11 | 449 | 
+2 | Thesaurus and off-seed English glosses | 19 | 50 | 1,603 | 
+3 | LEGO not in its seed sentence → re-cut to the seed's form | 10 | 16 | 792 | 
+4 | A taught word taught again as a new LEGO | 3 | 17 | 98 | 
+5 | Duplicate rows | 5 | 5 | 0 | 
+6 | Rows using a word not yet taught | 18 | 18 | 0 | 
+7 | S0001L01 "I want = chcę" has no practice rows | 1 | 1 | 0 | 
+8 | Seed sentence never played as a row (114 seeds) | 114 | 114 | 0 | 
+9 | Seed 108: 13 rows with no second target voice | 0 | 0 | 0 | 
+(knock-on) | rows a re-cut or delete leaves using an untaught form: reword at apply | — | 9 | ≤ 882 | 
+ | total | 181 items | 232 (+9 knock-on) | 2,942 (≤ 3,824 with knock-on) | 
+Chars are counted for seeds 1-300 only:
+A changed known counts len(known) where a known clip exists.
+A changed target counts len(target) × the voices present.
+A changed intro counts its whole new intro text.
+Deletes, merges and moves count 0.
+pol has no LEGOs past seed 300, so every row here is costed and the "301-668: 0, build-time" rule does not arise.Counted, never rendered or dry-run.
+1. Rows whose English says something else
+The learner hears one English sentence and is marked against an unrelated Polish one ("I'm glad you have understood this" → znam młodą kobietę, która zna ten problem). Each known is rewritten to what its Polish says. The Polish is kept, since it uses only taught LEGOs.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+10 | S0010L02U03 | I'm not sure if I'll be waiting = nie jestem pewien, czy zamierzam ćwiczyć | → known I'm not sure if I'm going to practise | ZUT: the known prompt says what the target says; English said 'I'll be waiting'; Polish says zamierzam ćwiczyć | the row's own Polish (Wiktionary: zamierzam) | — | 1 | 37 | 
+10 | S0010L03B02 | I'm not sure if I will have to stop = nie jestem pewien, czy zapamiętam | → known I'm not sure if I will remember | ZUT: the known prompt says what the target says; English said 'I will have to stop' | the row's own Polish (Wiktionary: zapamiętam) | — | 1 | 31 | 
+63 | S0063L01U01 | I'm definitely going to help you = wiem na pewno że chcę się uczyć polskiego | → known I know for sure that I want to learn Polish | ZUT: the known prompt says what the target says; English said 'I'm definitely going to help you' | the row's own Polish (Wiktionary: polskiego) | — | 1 | 43 | 
+122 | S0122L04U01 | I'm excited about this work = jestem podekscytowany tym jak to idzie | → known I'm excited about how it's going | ZUT: the known prompt says what the target says; English said 'this work' | the row's own Polish (Wiktionary: podekscytowany) | — | 1 | 32 | 
+133 | S0133L02U04 | I'm excited about this work = jestem podekscytowany tym jak to idzie kiedy razem pracujecie | → known I'm excited about how it's going when you work together | ZUT: the known prompt says what the target says; English said 'this work' | the row's own Polish (Wiktionary: podekscytowany) | — | 1 | 55 | 
+176 | S0176L02U02 | I'm not sure if he was patient = nie jestem pewien czy będzie mógł pomóc | → known I'm not sure if he'll be able to help | ZUT: the known prompt says what the target says; English said 'if he was patient' | the row's own Polish (Wiktionary: jestem) | — | 1 | 37 | 
+233 | S0233L02U05 | I'm glad you have understood this = znam młodą kobietę która zna ten problem | → known I know a young woman who knows this problem | ZUT: the known prompt says what the target says; English said 'I'm glad you have understood this' | the row's own Polish (Wiktionary: kobietę) | — | 1 | 43 | 
+233 | S0233L03U01 | I'm glad you have understood this = znam młodą kobietę która zna twoją siostrę w pracy | → known I know a young woman who knows your sister at work | ZUT: the known prompt says what the target says; English said 'I'm glad you have understood this' | the row's own Polish (Wiktionary: kobietę) | — | 1 | 50 | 
+239 | S0239L01U05 | I'm glad you have understood this = znam kogoś kto powiedział że moja mama zamierza pomóc | → known I know someone who said that my mother intends to help | ZUT: the known prompt says what the target says; English said 'I'm glad you have understood this' | the row's own Polish (Wiktionary: powiedział) | — | 1 | 54 | 
+239 | S0239L02U02 | I'm going home on the next bus = znam starszego mężczyznę który lubi pracować | → known I know an old man who likes working | ZUT: the known prompt says what the target says; English said 'I'm going home on the next bus' | the row's own Polish (Wiktionary: starszego) | — | 1 | 35 | 
+240 | S0240L03U05 | I'm going home on the next bus = znam kogoś kto lubi rozmawiać | → known I know someone who likes talking | ZUT: the known prompt says what the target says; English said 'I'm going home on the next bus' | the row's own Polish (Wiktionary: rozmawiać) | — | 1 | 32 | 
+2. Thesaurus and off-seed English glosses
+"too much", "therefore", "in case", "to allow", "I noticed", "to drill", "I'm familiar with", "an elderly man", "early on / the following week": each becomes the seed's own English. Where that English already belongs to another Polish word, the pair is decided in the row: differentiate, or keep with a case-form note. Kept on purpose, as designed aspect pairs: to pick up / to learn, to memorize / to remember, to reply / to answer, to get done / to do, to give it a go / to try, to keep …ing, ever since / since.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+55 | S0055L07 | too much = zbyt | → too = zbyt | known = the seed's English; ZUT per pair; rows already say 'too well', 'too long' | Wiktionary: zbyt; seed 55 sentence | — | 2 | 29 | 
+49 | S0049L02 | so = tak | → like this = tak | known = the seed's English; ZUT per pair; seed 49 'It's like this'; frees 'so' for więc | Wiktionary: tak; seed 49 sentence | — | 2 | 93 | 
+56 | S0056L01 | therefore = więc | → so = więc | known = the seed's English; ZUT per pair; seed 56 'So I can remember' | Wiktionary: więc; seed 56 sentence | — | 2 | 36 | 
+49 | S0049L04 | in case = jeśli | → if = jeśli | known = the seed's English; ZUT per pair; jeśli = if (conditional); 'in case' is na wypadek | Wiktionary: jeśli; seed 49 sentence | — | 2 | 98 | 
+10 | S0010L02 | if = czy | → whether = czy | known = the seed's English; ZUT per pair; frees 'if' for jeśli; czy = whether (already the component gloss at S0182L01) | Wiktionary: czy; seed 10 sentence | — | 1 | 92 | 
+71 | S0071L01 | to allow = pozwolić | → to let = pozwolić | known = the seed's English; ZUT per pair; seed 71 'let anyone hear' | Wiktionary: pozwolić; seed 71 sentence | — | 1 | 29 | 
+216 | S0216L01 | I noticed = zobaczyłem | → I saw = zobaczyłem | known = the seed's English; ZUT per pair; seed 216 'I saw a few friends' | Wiktionary: zobaczyłem; seed 216 sentence | — | 2 | 75 | 
+221 | S0221L04 | I saw the whole thing = obejrzałem | → I watched = obejrzałem | known = the seed's English; ZUT per pair; seed 221 'then I watched a film'; S0221L01 keeps 'I was watching' | Wiktionary: obejrzałem; seed 221 sentence | — | 2 | 41 | 
+228 | S0228L01 | to drill speaking = ćwiczyć mówienie | → to practise speaking = ćwiczyć mówienie | known = the seed's English; ZUT per pair; seed 228 'to practise speaking'; ćwiczyć + mówienie both taught at S0005 | Wiktionary: mówienie; seed 228 sentence | — | 2 | 128 | 
+206 | S0206L03 | to practise speaking = do ćwiczenia mówienia | → for practising speaking = do ćwiczenia mówienia | known = the seed's English; ZUT per pair; do + genitive; frees 'to practise speaking' for S0228L01 (per-pair: differentiate) | Wiktionary: ćwiczenia; seed 206 sentence | — | 2 | 130 | 
+230 | S0230L02 | I'm familiar with a young man = znam młodego mężczyznę | → I know a young man = znam młodego mężczyznę | known = the seed's English; ZUT per pair; seed 230 'I know a young man' | Wiktionary: mężczyznę; seed 230 sentence | — | 2 | 70 | 
+241 | S0241L01 | give to him = mu tego dawać | → give it to him = mu tego dawać | known = the seed's English; ZUT per pair; seed 241 'give it to him' | Wiktionary: dawać; seed 241 sentence | — | 1 | 83 | 
+243 | S0243L03 | that same = to samo | → the same = to samo | known = the seed's English; ZUT per pair; seed 243 'the same thing'; S0143L01 already holds 'the same thing = ta sama rzecz' | Wiktionary: samo; seed 243 sentence | — | 2 | 84 | 
+251 | S0251L01 | to discover = się dowiedzieć | → to find out = się dowiedzieć (reuse: set is_new=false) | known = the seed's English; ZUT per pair; seed 251 'find out'; reuse of S0017L02 dowiedzieć się | Wiktionary: dowiedzieć; seed 251 sentence | — | 2 | 45 | 
+264 | S0264L01 | an elderly man = starszy mężczyzna | → an old man = starszy mężczyzna | known = the seed's English; ZUT per pair; seed 264 'An old man'; per pair with S0231L01 'an old man = starszego mężczyznę': case form of one word, keep both | Wiktionary: mężczyzna; seed 264 sentence | — | 2 | 66 | 
+264 | (rows below) | elderly; an elderly man was ready; an elderly man was there; an elderly man was ready to leave in a few minutes; my dad said an elderly man intends to help; the elderly man is learning Polish; an elderly man wants to spe… | 'elderly' → 'old' in the known of: S0264L01C01, S0264L01B02, S0264L01B03, S0264L01U02, S0264L01U03, S0264L01U04, S0264L01U05, S0271L02U05, S0278L02U05 | known = the seed's English; ZUT per pair; the two rows outside S0264 that still say 'elderly' | Wiktionary: mężczyzna | — | 9 | 280 | 
+250 | S0250L01 | else = innego | → anything else = coś jeszcze | known = the seed's English; ZUT per pair; seed 250 says coś jeszcze; S0158L02 holds 'something else = czymś innym' (per pair: differentiate) | Wiktionary: jeszcze; seed 250 sentence | — | 2 | 71 | 
+277 | S0277L02 | early on = na początku | → early next week = na początku przyszłego tygodnia | known = the seed's English; ZUT per pair; seed 277 'early next week'; one chunk replaces 'early on' + 'the following week' | Wiktionary: przyszłego; seed 277 sentence | — | 2 | 153 | 
+277 | S0277L03 | the following week = przyszłego tygodnia | merge into S0277L02: delete its debut, re-parent its rows | known = the seed's English; ZUT per pair; folded into the chunk above | seed 277 sentence; the LEGO it folds into | — | 10 | 0 | 
+3. LEGO not in its seed sentence → re-cut to the seed's form
+The LEGO uses a different word or form from its seed (poczekać vs czekać, osób vs ludzi, cieszę się vs jestem zadowolony, będę mógł vs będę mówić). It is re-cut to the seed's form, or reused where an earlier LEGO already teaches it.
+Kept with no fix: S0015L02, S0030L02, S0082L03, S0093L01, S0114L01, S0162L01, S0182L01 and S0182L02. Each has the seed's exact word forms; Polish just puts an adverb between them (e.g. żebyś jutro mówił).
+Also kept, because re-cutting would strand the only teaching of a word many later rows use:
+S0245L01 cieszę się z tego (11 rows use cieszę)
+S0269L01 poczekać na (13 rows use poczekać)
+S0082L01 czekać, which is not in seed 82 (20 rows use czekać before S0269)
+All three are dictionary-correct synonyms of the seed's words.seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+244 | S0244L03 | I've picked up = się nauczyłem | → I've learnt = nauczyłem się (reuse: set is_new=false) | LEGO follows the seed; seed 244 'Nauczyłem się'; reuse (S0076L05 taught nauczyłem) | Wiktionary: nauczyłem; seed 244 sentence | — | 2 | 136 | 
+276 | S0276L02 | for a little longer = jeszcze trochę | → for a little longer = trochę dłużej | LEGO follows the seed; seed 276 says trochę dłużej | Wiktionary: trochę; seed 276 sentence | — | 1 | 26 | 
+278 | S0278L02 | yesterday at night = wczoraj w nocy | → yesterday evening = wczoraj wieczorem (reuse: set is_new=false) | LEGO follows the seed; seed 278 says wczoraj wieczorem; reuse of S0234L01 | Wiktionary: wieczorem; seed 278 sentence | — | 2 | 144 | 
+288 | S0288L01 | most people I know = większość osób które znam | → most people I know = większość ludzi, których znam | LEGO follows the seed; seed 288 says ludzi, not osób | Wiktionary: większość; seed 288 sentence | — | 1 | 58 | 
+291 | S0291L02 | I'll be able to speak better = będę mógł lepiej mówić | → I'll speak better = będę mówić lepiej | LEGO follows the seed; seed 291 says będę mówić lepiej (no mógł) | Wiktionary: lepiej; seed 291 sentence | — | 2 | 102 | 
+291 | 291 | I hope I'll be able to speak better soon. = Mam nadzieję, że niedługo będę mówić lepiej. | → seed known I hope I'll speak better soon. | LEGO follows the seed; seed English matched to its Polish (no 'be able') | seed 291's own Polish | — | 1 | 30 | 
+291 | S0291L03 | before long = wkrótce | → soon = niedługo (reuse: set is_new=false) | LEGO follows the seed; seed 291 says niedługo; reuse of S0023L01 | Wiktionary: niedługo; seed 291 sentence | — | 2 | 126 | 
+294 | S0294L01 | enough time = wystarczająco czasu | → enough time = wystarczająco dużo czasu | LEGO follows the seed; seed 294 says wystarczająco dużo czasu | Wiktionary: wystarczająco; seed 294 sentence | — | 1 | 48 | 
+294 | S0294L03 | this evening = dzisiaj wieczorem | → tonight = dziś wieczorem (reuse: set is_new=false) | LEGO follows the seed; seed 294 says dziś wieczorem; reuse of S0156L02 | Wiktionary: wieczorem; seed 294 sentence | 9 rows use dzisiaj and nothing else teaches it: reword at apply | 2 | 122 | 
+2 | S0002L01 | to learn = się uczyć | move to seed 3 (same LEGO, same rows) | LEGO follows the seed; się uczyć is in seed 3's sentence, not seed 2's | seed 3 sentence | — | 2 | 0 | 
+4. A taught word taught again as a new LEGO
+spróbować, zrobić and zamierzam are each new twice. The second copy folds into the first, or becomes a reuse.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+236 | S0236L02 | to give it a try = spróbować | merge into S0008L01: delete its debut, re-parent its rows | one target → one new LEGO; same target spróbować, second new LEGO ('give it a try' / 'give it a go') | seed 236 sentence; the LEGO it folds into | — | 7 | 0 | 
+59 | S0059L07 | to get done = zrobić | merge into S0059L03: delete its debut, re-parent its rows | one target → one new LEGO; same LEGO twice in one seed | seed 59 sentence; the LEGO it folds into | — | 8 | 0 | 
+243 | S0243L01 | I intend = zamierzam | → I'm going to = zamierzam (reuse: set is_new=false) | one target → one new LEGO; zamierzam is S0005L02 'I'm going to'; seed 243 says 'I'm going to'; reuse | Wiktionary: zamierzam; seed 243 sentence | — | 2 | 98 | 
+5. Duplicate rows
+Rows identical in known and target to an earlier row of the same LEGO.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+68 | S0068L01U06 | what are you looking for? = czego szukasz? | delete the row | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+164 | S0164L01U03 | I think it's an interesting book = myślę że to interesująca książka | delete the row | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+198 | S0198L02U04 | my daughter works for the council = moja córka pracuje dla urzędu | delete the row | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+222 | S0222L03U02 | I don't know what he wants = nie wiem czego chce | delete the row | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+290 | S0290L01U04 | I wonder if he knows the answer = zastanawiam się czy on zna odpowiedź | delete the row | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+6. Rows using a word not yet taught
+The scan reported 345 + 433 untaught candidates. Almost all are a scanner artefact (item 6): S0001L01 "I want = chcę" exists but has no rows, and the scan cannot see components. The full QA-copy dump leaves 18 real rows. Each uses a word whose lemma is not taught by then (też, by się stało, żadnych, niego, nią, zaczęła, tata, przed weekendem, spotkałem, najważniejszą pracę, zajęta). None of these words is in a seed sentence that could take it as a LEGO earlier, so the rows go. Inflected forms of taught verbs (powiedziała, wiedzą, chciałby, uczy) are not counted.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+225 | S0225L03U04 | he would give me the answer too if he could = on też dałby mi odpowiedź gdyby mógł | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: też (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+226 | S0226L01U04 | the man is also learning Polish = ten mężczyzna też uczy się polskiego | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: też (never a LEGO), uczy (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+229 | S0229L01U04 | that woman is also learning Polish = ta kobieta też uczy się polskiego | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: też (never a LEGO), uczy (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+243 | S0243L02U04 | she wants to order something too = ona też chce zamówić coś | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: też (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+247 | S0247L02U05 | she also thinks that book is interesting = ona też myśli że ta książka jest interesująca | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: też (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+248 | S0248L03U05 | she also wants a refund = ona też chce zwrotu pieniędzy | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: też (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+257 | S0257L01U04 | she also wanted that blue thing = ona też chciała tę niebieską rzecz | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: też (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+203 | S0203L02U05 | I don't know what would happen if I asked you = nie wiem co by się stało gdybym poprosił cię | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: by (never a LEGO), stało (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+279 | S0279L01U04 | there wasn't any money left = nie zostało żadnych pieniędzy | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: żadnych (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+267 | S0267L01U05 | I don't know if you've heard from him = nie wiem czy miałeś wiadomości od niego | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: niego (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+269 | S0269L01U05 | I'd like to wait for her = chciałbym poczekać na nią | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: nią (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+229 | S0229L01U06 | that woman has just started to speak Polish = ta kobieta właśnie zaczęła mówić po polsku | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: zaczęła (never a LEGO) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+235 | S0235L02U03 | my dad wanted to tell you something before the weekend = mój tata chciał ci coś powiedzieć przed weekendem | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: tata (LEGO S0240), przed (LEGO S0237), weekendem (LEGO S0237) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+236 | S0236L01U04 | she intends to finish it before the weekend = zamierza skończyć to przed weekendem | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: przed (LEGO S0237), weekendem (LEGO S0237) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+227 | S0227L02U04 | my dad said he will tell me something new = mój tata powiedział że on powie mi coś nowego | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: tata (LEGO S0240) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+232 | S0232L02U05 | I met an old woman who can remember very well = spotkałem starszą kobietę która pamięta bardzo dobrze | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: spotkałem (LEGO S0234) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+256 | S0256L02U04 | I intend to finish the most important job in less than an hour = zamierzam skończyć najważniejszą pracę za niecałą godzinę | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: najważniejszą (LEGO S0280), pracę (LEGO S0280) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+198 | S0198L01U04 | I'm afraid my daughter is too busy = obawiam się że moja córka jest zbyt zajęta | delete the row | untaught word → LEGO at the earliest seed whose sentence has it; untaught: zajęta (LEGO S0246) | canon: untaught word → LEGO at the earliest seed whose sentence has it | — | 1 | 0 | 
+7. S0001L01 "I want = chcę" has no practice rows
+The scan's "want@S16" (most of its 345 untaught_known candidates) is a scanner artefact. S0001L01 "I want = chcę" exists: type A, new, with known and target clips and a Cartesia intro ("The Polish for: 'I want', is said like this:"). It has zero debut/build/use rows, so the scanner, which walks rows, never saw it. It is the only new LEGO with no rows. This is the same fault as hin's S0001L01.
+Fix: add one lego_debut row "I want = chcę", reusing the LEGO's clips. 1 row, 0 chars. Canon: every new LEGO debuts.
+8. Seed sentence never played as a row (114 seeds)
+In these 114 of 300 seeds, the seed sentence itself is not a row, so the learner never says the whole sentence. All have seed known + target clips.
+Fix: add it as the last use row of the seed's last LEGO, reusing the seed's clips. 0 chars. Apply after items 1-4. Kai may treat this as optional.
+Seeds: 4, 5, 7, 9, 14, 15, 18, 19, 22, 23, 29, 30, 31, 34, 35, 37, 39, 41, 44, 46, 47, 48, 52, 55, 56, 57, 58, 59, 60, 61, 67, 73, 75, 79, 80, 81, 82, 96, 97, 103, 106, 110, 113, 120, 121, 122, 131, 134, 142, 143, 163, 166, 168, 175, 178, 181, 183, 185, 186, 188, 189, 190, 191, 193, 194, 195, 197, 199, 200, 203, 204, 206, 208, 209, 210, 211, 212, 215, 217, 219, 220, 221, 222, 223, 226, 229, 231, 234, 235, 236, 238, 239, 242, 244, 245, 250, 262, 268, 269, 271, 272, 273, 276, 277, 278, 279, 280, 282, 288, 291, 292, 294, 297, 299
+9. Seed 108: 13 rows with no second target voice
+S0108L01 (10 rows), L02 (2) and L03 (1) have t1 but no t2 clip. This is audio, not text, so it is not in the totals. If an audio pass is queued for it, it is 489 chars.
+Gaps (honest)
+Copy age: the QA copy is from 03:40Z on 7 Dec. Later live edits are not reflected.
+The player: I could not read whether the player plays a LEGO that has no rows. Item 7 assumes it does not.
+Sources:
+  - The Wiktionary links are lookups built from the target word. They were not each opened.
+  - The Polish forms come from the course's own seed sentences, which is the canon's authority for a LEGO.
+Knock-on "reword at apply": counted, not drafted. That is 9 rows of dzisiaj → dziś.
+Scan coverage: the scan's open_end_* checks did not run for pol (no open-end word list). Its garble_tail "z tobą" family (34 rows) was read and is a false positive. The rows are correct.
+Untaught check: it is word-form based, with taught-verb inflections read by eye. A stricter lemma check could add a few rows.
