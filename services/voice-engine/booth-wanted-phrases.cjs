@@ -403,7 +403,18 @@ const SV2_634_ROWS = [
 const SV2_634_PINS = SV2_634_ROWS.flatMap(([id, cy, roles]) => roles.map(role => Object.freeze({
   phraseId: `cym_sv2_for_eng:${id}`, role, voiceId: role === 'target1' ? 'human_dan_cym_s' : 'human_eleri_cym_s', text: cy,
   pinReason: 'meddwl -> ei olygu, Aran 15 Dec', pinnedAt: '2026-12-15' })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS)
+/**
+ * NV2 MEAN -> THINK (Aran 2026-12-15, cs #679): two S1432L01 basket rows whose Welsh says 'meddwl' had English 'mean'
+ * (meddwl = think, golygu = mean). Edit event 4a8720c7 changed ONLY their English to 'think' (the meddwl tile, which
+ * pointed at S0262L03 'mean', is now a ghost); Welsh takes kept, the English known clip unlinked. Each goes on
+ * 'Record these first' for the English known voice. Same rules as NV2_364_PINS.
+ */
+const NV2_679_PINS = [
+  ['S1432L01B03', 'we don’t think'],
+  ['S1432L01U03', 'but we don’t think that you left them at work'],
+].map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role: 'known', voiceId: 'human_aran_eng', text,
+  pinReason: 'Changed to think · 15 Dec', pinnedAt: '2026-12-15' }))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**

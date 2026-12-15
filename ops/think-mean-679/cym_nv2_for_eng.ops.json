@@ -1,0 +1,109 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1432L01B03",
+   "set": {
+    "known_text": "we don’t think",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "dan",
+      "isGhost": true
+     },
+     {
+      "known": "us",
+      "legoId": "S0172L02",
+      "target": " ni",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ddim",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " yn",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " meddwl",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "we don’t mean",
+    "target_text": "dan ni ddim yn meddwl"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S1432L01U03",
+   "set": {
+    "known_text": "but we don’t think that you left them at work",
+    "decomposition": [
+     {
+      "known": "but",
+      "legoId": "S0307L03",
+      "target": "ond",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " dan",
+      "isGhost": true
+     },
+     {
+      "known": "us",
+      "legoId": "S0172L02",
+      "target": " ni",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ddim",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " yn",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " meddwl",
+      "isGhost": true
+     },
+     {
+      "known": "that you left them",
+      "legoId": "S1185L02",
+      "target": " bo’ ti wedi’u gadael nhw",
+      "isGhost": false
+     },
+     {
+      "known": "at work",
+      "legoId": "S1185L03",
+      "target": " yn y gwaith",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "but we don’t mean that you left them at work",
+    "target_text": "ond dan ni ddim yn meddwl bo’ ti wedi’u gadael nhw yn y gwaith"
+   }
+  }
+ ],
+ "note": "Aran 2026-12-15 cs #679: nv2 meddwl=think, English mean->think on 2 flagged rows"
+}

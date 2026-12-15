@@ -1,0 +1,1 @@
+cs #679 (Aran 2026-12-15): nv2 S1432L01B03/U03 English mean -> think. Event 4a8720c7. Undo: POST /api/production/cym_nv2_for_eng/edit-batch {"undo_file":"2026-12-15T12-10-02-484Z-4a8720c7-b730-4f95-875b-3e97e1394bad.json","apply":true}
