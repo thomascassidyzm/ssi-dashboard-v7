@@ -3609,6 +3609,14 @@ app.post('/api/production/:courseCode/cancel-legacy-audio', (req, res) => {
   res.status(404).json({ error: 'No active audio job found for this course' })
 })
 
+// The last export's combined-intro result: every intro skipped (which component clip was missing) or
+// failed, persisted by export-legacy-with-state so it is readable from any host (cs #695).
+app.get('/api/production/:courseCode/combined-intro-result', (req, res) => {
+  const f = path.join(__dirname, '../temp/course_export_states', `${req.params.courseCode}_combined_intro_result.json`)
+  if (!fs.existsSync(f)) return res.status(404).json({ error: 'No combined-intro result recorded for this course (run step 1 with audio)' })
+  res.json(fs.readJsonSync(f))
+})
+
 // Get legacy audio job status
 app.get('/api/production/:courseCode/legacy-audio-status', (req, res) => {
   const { courseCode } = req.params
@@ -10626,6 +10634,17 @@ app.post('/api/production/:courseCode/export-legacy-with-state', async (req, res
 
       // Update manifest with combined audio
       await fs.writeJson(manifestPath, finalManifest, { spaces: 2 })
+
+      // Persist the combined-intro skip/fail list so any host can read it over the API (cs #695):
+      // GET /api/production/:courseCode/combined-intro-result
+      try {
+        await fs.writeJson(path.join(path.dirname(manifestPath), `${courseCode}_combined_intro_result.json`), {
+          courseCode, audioJobId, finishedAt: new Date().toISOString(),
+          skippedCount: audioGenerationWarnings?.skippedCount || 0,
+          skipped: audioGenerationWarnings?.skippedItems || [],
+          errors: audioGenerationWarnings?.errors || []
+        }, { spaces: 2 })
+      } catch (e) { logger.error(`[AudioProgress] could not persist combined-intro result for ${courseCode}: ${e.message}`) }
       logger.info(`Updated manifest with combined presentations: ${manifestPath}`)
 
       // Emit completion event

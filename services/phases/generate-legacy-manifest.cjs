@@ -1119,7 +1119,8 @@ async function generateCombinedPresentations(courseCode, introItems, audioLookup
       if (!presRecord) missing.push('presentation')
       if (!target1Record) missing.push('target1')
       if (!target2Record) missing.push('target2')
-      skipped.push({ legoId: item.legoId, missing })
+      skipped.push({ legoId: item.legoId, knownText: item.knownText, targetText: item.targetText, missing,
+        wanted: { target1: target1Key, target2: target2Key } })
       return null
     }
 
@@ -1130,7 +1131,8 @@ async function generateCombinedPresentations(courseCode, introItems, audioLookup
       const target2Path = await downloadAudioCached(target2Record.s3_key, `target2 for ${item.legoId}`)
 
       if (!presPath || !target1Path || !target2Path) {
-        skipped.push({ legoId: item.legoId, missing: ['download failed'] })
+        skipped.push({ legoId: item.legoId, knownText: item.knownText, targetText: item.targetText, missing: ['download failed'],
+          keys: { presentation: presRecord.s3_key, target1: target1Record.s3_key, target2: target2Record.s3_key } })
         return null
       }
 
@@ -1615,11 +1617,12 @@ async function generateLegacyManifest(courseCode, options = {}) {
       console.error(`  Updated ${updatedCount} combined presentation durations in manifest`)
 
       // Warn if many presentations were skipped
-      if (combSkipped.length > 0) {
+      if (combSkipped.length > 0 || combErrors.length > 0) {
         console.error(`  ⚠️  WARNING: ${combSkipped.length} combined presentations skipped due to missing audio`)
         audioGenerationWarnings = {
           skippedCount: combSkipped.length,
-          skippedItems: combSkipped.slice(0, 10), // First 10 for debugging
+          skippedItems: combSkipped, // all of them: persisted by the export route (cs #695)
+          errors: combErrors,
           message: `${combSkipped.length} combined presentations could not be generated due to missing component audio`
         }
       }
