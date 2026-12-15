@@ -435,7 +435,18 @@ const SV2_743_PINS = SV2_743_ROWS.flatMap(([id, cy]) => [
   ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy],
 ].map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text,
   pinReason: 'Deborah rewrite · 15 Dec', pinnedAt: '2026-12-15' })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS)
+/**
+ * SV2 'mae e'n' -> 'ma fe'n' (Aran 2026-12-15, cs #759; the part B #752 held): the Welsh of LEGOs S1130L03, S1222L03,
+ * S1293L03 and of the 52 phrase rows saying 'mae e'n'/'mae e'r' became 'ma fe'n'/'ma fe'r' (edit events in
+ * ops/759-sv2-ma-fe-n/README.md). Spoken words changed, so the text-change trigger unlinked the Welsh takes; every row
+ * goes on 'Record these first' for Dan (target1) and Eleri (target2). The LEGO lines are in SV2_759_LEGO_PINS below.
+ */
+const SV2_759_REASON = "ma fe'n (Deborah/Aran 15 Dec)"
+const SV2_759_ROWS = require('./booth-pins-sv2-759.json').phrases
+const SV2_759_PINS = SV2_759_ROWS.flatMap(([id, cy]) => [['target1', 'human_dan_cym_s'], ['target2', 'human_eleri_cym_s']]
+  .map(([role, voiceId]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text: cy,
+    pinReason: SV2_759_REASON, pinnedAt: '2026-12-15' })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
@@ -556,4 +567,19 @@ function wantedPhraseLinesFor(recordist, { rowsById = new Map(), voiceOfClip = n
   return out
 }
 
-module.exports = { PINNED_PHRASE_LINES, isPinnedPhraseLine, PINNED_INTRO_LINES, isPinnedIntroLine, introReplaceableByRow, pinnedIntroFor, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }
+/**
+ * PINNED LEGO LINES (cs #759): a LEGO line (`{id:'lego:<row id>:<role>', kind:'lego', text}`) drawn on 'Record these
+ * first' while UNRECORDED, for the named voice and role only. Same id, so the take still files through recordLegoTake
+ * (fill rules unchanged). Lapses by itself if the LEGO's words change. Reversible: delete the entry.
+ */
+const PINNED_LEGO_LINES = Object.freeze(require('./booth-pins-sv2-759.json').legos.flatMap(([rowId, cy]) =>
+  [['target1', 'human_dan_cym_s'], ['target2', 'human_eleri_cym_s']].map(([role, voiceId]) => Object.freeze({
+    lineId: `lego:${rowId}:${role}`, role, voiceId, text: cy, pinReason: SV2_759_REASON, pinnedAt: '2026-12-15' }))))
+
+/** The pin entry for this LEGO line, or null. */
+function pinnedLegoFor(line, spellings, pins = PINNED_LEGO_LINES) {
+  if (!line || line.kind !== 'lego') return null
+  return pins.find((p) => (spellings || []).includes(p.voiceId) && line.id === p.lineId && spokenWordsKey(line.text) === spokenWordsKey(p.text)) || null
+}
+
+module.exports = { PINNED_LEGO_LINES, pinnedLegoFor, PINNED_PHRASE_LINES, isPinnedPhraseLine, PINNED_INTRO_LINES, isPinnedIntroLine, introReplaceableByRow, pinnedIntroFor, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }

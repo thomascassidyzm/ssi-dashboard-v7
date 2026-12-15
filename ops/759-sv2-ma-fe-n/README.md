@@ -1,0 +1,7 @@
+cs #759 (Aran 2026-12-15): sv2 "mae e’n/mae e’r" -> "ma fe’n/ma fe’r" on LEGOs S1130L03, S1222L03, S1293L03 (text + components) and 52 phrases; English untouched; Welsh takes + intro slots unlinked by the text-change trigger. Tool: tools/course-optimization/sv2-759-ma-fe-n-2026-12-15.cjs. Pins: services/voice-engine/booth-pins-sv2-759.json.
+batch1 event 9dd574bf-e91e-4e93-bf7e-d720ccec3fac undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-48-17-413Z-9dd574bf-e91e-4e93-bf7e-d720ccec3fac.json","apply":true}
+batch2 event eb3679d2-5a18-47b2-a10e-7ca72e0da1a9 undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-48-39-760Z-eb3679d2-5a18-47b2-a10e-7ca72e0da1a9.json","apply":true}
+batch3 event 78a24856-ed2c-4f9d-aeec-d21a360738ab undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-48-54-454Z-78a24856-ed2c-4f9d-aeec-d21a360738ab.json","apply":true}
+batch4 event b564d2a1-5c5f-4ea1-a033-e79d108ff667 undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-49-29-884Z-b564d2a1-5c5f-4ea1-a033-e79d108ff667.json","apply":true}
+batch5 event bbda5438-6cbb-4628-9cc6-583f8892849c undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-49-45-870Z-bbda5438-6cbb-4628-9cc6-583f8892849c.json","apply":true}
+batch6 event be3d44fd-20c3-41ec-95b7-e22be43c709c undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-50-07-019Z-be3d44fd-20c3-41ec-95b7-e22be43c709c.json","apply":true}
