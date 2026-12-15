@@ -1,0 +1,475 @@
+{
+ "copy_db": "ssi_copy_20261215t033000z",
+ "copy_built": "2026-12-15T04:11:54Z",
+ "seeds": 659,
+ "lego_not_in_seed": [
+  {
+   "seed": 8,
+   "lego": "S0008L01",
+   "lego_target": "auslege",
+   "seed_target": "Ich waer browiere auszulege was ich mehn."
+  },
+  {
+   "seed": 19,
+   "lego": "S0019L04",
+   "lego_target": "uffheere zu schwetze",
+   "seed_target": "Awwer ich will net uffheere schwetze."
+  },
+  {
+   "seed": 86,
+   "lego": "S0086L02",
+   "lego_target": "leider, bin ich",
+   "seed_target": "Es waar net meeglich, leider."
+  },
+  {
+   "seed": 86,
+   "lego": "S0086L03",
+   "lego_target": "leider, weess ich",
+   "seed_target": "Es waar net meeglich, leider."
+  },
+  {
+   "seed": 86,
+   "lego": "S0086L04",
+   "lego_target": "schtimmt ei",
+   "seed_target": "Es waar net meeglich, leider."
+  },
+  {
+   "seed": 146,
+   "lego": "S0146L03",
+   "lego_target": "mir hen browiert",
+   "seed_target": "Es guckt as wann nix am schaffe iss, seit mir browiert hen, es zu fixe."
+  },
+  {
+   "seed": 190,
+   "lego": "S0190L03",
+   "lego_target": "ich froog dir en paar Frooge",
+   "seed_target": "Iss es dir recht, wann ich dir en paar Frooge froog?"
+  },
+  {
+   "seed": 283,
+   "lego": "S0283L01",
+   "lego_target": "welles Buch",
+   "seed_target": "Welle vun deine Freind schwetze Deitsch?"
+  },
+  {
+   "seed": 283,
+   "lego": "S0283L02",
+   "lego_target": "weller Freind",
+   "seed_target": "Welle vun deine Freind schwetze Deitsch?"
+  },
+  {
+   "seed": 353,
+   "lego": "S0353L01",
+   "lego_target": "schpringe",
+   "seed_target": "Sie hot gemusst, um's Feld rumzuschpringe."
+  },
+  {
+   "seed": 527,
+   "lego": "S0527L03",
+   "lego_target": "en Schtori verzaehlt",
+   "seed_target": "Rod mol, wer mir selli gschpassich Schtori verzaehlt hot."
+  },
+  {
+   "seed": 585,
+   "lego": "S0585L02",
+   "lego_target": "aus meim Fenschder",
+   "seed_target": "Ich kann die Bariye aus meim Schlofschtubb-Fenschder sehne."
+  },
+  {
+   "seed": 640,
+   "lego": "S0640L01",
+   "lego_target": "rot",
+   "seed_target": "Es iss der Rote."
+  }
+ ],
+ "phrase_missing_lego": [
+  {
+   "seed": 110,
+   "phrase": "pdc_for_eng:S0110L02B03",
+   "lego_target": "ausruhe",
+   "phrase_target": "ich browier auszuruhe"
+  },
+  {
+   "seed": 110,
+   "phrase": "pdc_for_eng:S0110L02U04",
+   "lego_target": "ausruhe",
+   "phrase_target": "ich browier heit auszuruhe"
+  },
+  {
+   "seed": 113,
+   "phrase": "pdc_for_eng:S0113L01B02",
+   "lego_target": "kann ich mich erinnere",
+   "phrase_target": "ich denk, as ich mich erinnere kann"
+  },
+  {
+   "seed": 113,
+   "phrase": "pdc_for_eng:S0113L01B03",
+   "lego_target": "kann ich mich erinnere",
+   "phrase_target": "ich bin net sicher, as ich mich erinnere kann"
+  },
+  {
+   "seed": 113,
+   "phrase": "pdc_for_eng:S0113L01U02",
+   "lego_target": "kann ich mich erinnere",
+   "phrase_target": "ich bin net sicher, eb ich mich erinnere kann"
+  },
+  {
+   "seed": 113,
+   "phrase": "pdc_for_eng:S0113L01U03",
+   "lego_target": "kann ich mich erinnere",
+   "phrase_target": "ich denk net, as ich mich erinnere kann"
+  },
+  {
+   "seed": 113,
+   "phrase": "pdc_for_eng:S0113L01U04",
+   "lego_target": "kann ich mich erinnere",
+   "phrase_target": "ich will wisse, eb ich mich erinnere kann"
+  },
+  {
+   "seed": 113,
+   "phrase": "pdc_for_eng:S0113L01U05",
+   "lego_target": "kann ich mich erinnere",
+   "phrase_target": "ich will saage, as ich mich erinnere kann"
+  },
+  {
+   "seed": 117,
+   "phrase": "pdc_for_eng:S0117L05B01",
+   "lego_target": "gschwetzt hen",
+   "phrase_target": "mir hen gschwetzt"
+  },
+  {
+   "seed": 117,
+   "phrase": "pdc_for_eng:S0117L05B02",
+   "lego_target": "gschwetzt hen",
+   "phrase_target": "mir hen mitnanner gschwetzt"
+  },
+  {
+   "seed": 117,
+   "phrase": "pdc_for_eng:S0117L05B03",
+   "lego_target": "gschwetzt hen",
+   "phrase_target": "mir hen geschder gschwetzt"
+  },
+  {
+   "seed": 117,
+   "phrase": "pdc_for_eng:S0117L05U05",
+   "lego_target": "gschwetzt hen",
+   "phrase_target": "mir hen geschder iwwer die Waahret gschwetzt"
+  },
+  {
+   "seed": 134,
+   "phrase": "pdc_for_eng:S0134L02U02",
+   "lego_target": "es iss ken Druwwel",
+   "phrase_target": "ich denk, as es ken Druwwel iss"
+  },
+  {
+   "seed": 134,
+   "phrase": "pdc_for_eng:S0134L02U03",
+   "lego_target": "es iss ken Druwwel",
+   "phrase_target": "ich glaab, as es ken Druwwel iss"
+  },
+  {
+   "seed": 134,
+   "phrase": "pdc_for_eng:S0134L02U04",
+   "lego_target": "es iss ken Druwwel",
+   "phrase_target": "ich bin net sicher, as es ken Druwwel iss"
+  },
+  {
+   "seed": 134,
+   "phrase": "pdc_for_eng:S0134L02U05",
+   "lego_target": "es iss ken Druwwel",
+   "phrase_target": "ich weess, as es ken Druwwel iss"
+  },
+  {
+   "seed": 146,
+   "phrase": "pdc_for_eng:S0146L03B03",
+   "lego_target": "mir hen browiert",
+   "phrase_target": "ich denk, as mir browiert hen"
+  },
+  {
+   "seed": 146,
+   "phrase": "pdc_for_eng:S0146L03B04",
+   "lego_target": "mir hen browiert",
+   "phrase_target": "ich weess, as mir browiert hen"
+  },
+  {
+   "seed": 146,
+   "phrase": "pdc_for_eng:S0146L03U03",
+   "lego_target": "mir hen browiert",
+   "phrase_target": "ich bin net sicher, as mir browiert hen"
+  },
+  {
+   "seed": 146,
+   "phrase": "pdc_for_eng:S0146L03U04",
+   "lego_target": "mir hen browiert",
+   "phrase_target": "ich glaab, as mir browiert hen"
+  },
+  {
+   "seed": 146,
+   "phrase": "pdc_for_eng:S0146L03U05",
+   "lego_target": "mir hen browiert",
+   "phrase_target": "du weescht, as mir browiert hen"
+  },
+  {
+   "seed": 146,
+   "phrase": "pdc_for_eng:S0146L03U06",
+   "lego_target": "mir hen browiert",
+   "phrase_target": "es guckt as wann mir browiert hen"
+  },
+  {
+   "seed": 146,
+   "phrase": "pdc_for_eng:S0146L03U07",
+   "lego_target": "mir hen browiert",
+   "phrase_target": "ich bin froh, as mir browiert hen"
+  },
+  {
+   "seed": 146,
+   "phrase": "pdc_for_eng:S0146L03U08",
+   "lego_target": "mir hen browiert",
+   "phrase_target": "ich bin verwunnert, as mir browiert hen"
+  },
+  {
+   "seed": 172,
+   "phrase": "pdc_for_eng:S0172L01U04",
+   "lego_target": "sell waer arig behilfich",
+   "phrase_target": "ich denk, as sell arig behilfich waer"
+  },
+  {
+   "seed": 184,
+   "phrase": "pdc_for_eng:S0184L04U07",
+   "lego_target": "ich hab sie gsehne",
+   "phrase_target": "nadierlich hab ich sie in der Office gsehne"
+  },
+  {
+   "seed": 190,
+   "phrase": "pdc_for_eng:S0190L03B03",
+   "lego_target": "ich froog dir en paar Frooge",
+   "phrase_target": "iss es dir recht, wann ich dir en paar Frooge froog?"
+  },
+  {
+   "seed": 190,
+   "phrase": "pdc_for_eng:S0190L03U01",
+   "lego_target": "ich froog dir en paar Frooge",
+   "phrase_target": "nau froog ich dir en paar Frooge"
+  },
+  {
+   "seed": 190,
+   "phrase": "pdc_for_eng:S0190L03U02",
+   "lego_target": "ich froog dir en paar Frooge",
+   "phrase_target": "nadierlich froog ich dir en paar Frooge"
+  },
+  {
+   "seed": 190,
+   "phrase": "pdc_for_eng:S0190L03U05",
+   "lego_target": "ich froog dir en paar Frooge",
+   "phrase_target": "heit froog ich dir en paar Frooge iwwer dei Arewet"
+  },
+  {
+   "seed": 190,
+   "phrase": "pdc_for_eng:S0190L03U06",
+   "lego_target": "ich froog dir en paar Frooge",
+   "phrase_target": "iss es dir recht, wann ich dir denowed en paar Frooge froog?"
+  },
+  {
+   "seed": 591,
+   "phrase": "pdc_for_eng:S0591L02U02",
+   "lego_target": "sie iss mir noochgange",
+   "phrase_target": "sie hen net gsaat, as sie mir in die Schtadt noochgange iss"
+  }
+ ],
+ "settled_words": [
+  {
+   "seed": 489,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0489L03U02",
+   "before": "machscht du genunk Geld fer Vacation?",
+   "after": "machscht du genunk Geld fer Vacation?",
+   "hits": [
+    {
+     "fam": "A4 Vacation",
+     "hold": "Vacation: article-dependent, hold"
+    }
+   ]
+  },
+  {
+   "seed": 490,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0490L03U04",
+   "before": "ich will's net, weil ich net ennich epper verdraue kann",
+   "after": "ich will es net, weil ich net ennich epper verdraue kann",
+   "hits": [
+    {
+     "fam": "A4 will's>will es"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "seed",
+   "id": 499,
+   "before": "Velleicht sette mir die Dier uffmache un es Fenschder zumache.",
+   "after": "Velleicht sedde mir die Dier uffmache un es Fenschder zumache.",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "lego",
+   "id": "S0499L02",
+   "before": "velleicht sette mir",
+   "after": "velleicht sedde mir",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02C02",
+   "before": "sette",
+   "after": "sedde",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02B01",
+   "before": "velleicht sette mir browiere",
+   "after": "velleicht sedde mir browiere",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02B02",
+   "before": "velleicht sette mir schtoppe",
+   "after": "velleicht sedde mir schtoppe",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02B03",
+   "before": "velleicht sette mir waarde",
+   "after": "velleicht sedde mir waarde",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02B04",
+   "before": "velleicht sette mir froge",
+   "after": "velleicht sedde mir froge",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02U01",
+   "before": "velleicht sette mir net browiere",
+   "after": "velleicht sedde mir net browiere",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02U02",
+   "before": "velleicht sette mir ruhich bleiwe",
+   "after": "velleicht sedde mir ruhich bleiwe",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02U03",
+   "before": "velleicht sette mir froge, eb mir buche misse",
+   "after": "velleicht sedde mir froge, eb mir buche misse",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02U04",
+   "before": "velleicht sette mir en gut Beischpiel gewwe",
+   "after": "velleicht sedde mir en gut Beischpiel gewwe",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L02U05",
+   "before": "velleicht sette mir mit ebber anners schwetze iewe",
+   "after": "velleicht sedde mir mit ebber anners schwetze iewe",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 499,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0499L04U06",
+   "before": "velleicht sette mir die Dier uffmache un es Fenschder zumache",
+   "after": "velleicht sedde mir die Dier uffmache un es Fenschder zumache",
+   "hits": [
+    {
+     "fam": "A1 sette>sedde"
+    }
+   ]
+  },
+  {
+   "seed": 526,
+   "row": "phrase",
+   "id": "pdc_for_eng:S0526L01U04",
+   "before": "ich find's hatt sidder em zwette Daag vun der Vacation",
+   "after": "ich find's hatt sidder em zwette Daag vun der Vacation",
+   "hits": [
+    {
+     "fam": "A4 Vacation",
+     "hold": "Vacation: article-dependent, hold"
+    }
+   ]
+  }
+ ]
+}
