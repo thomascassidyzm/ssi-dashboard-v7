@@ -1,0 +1,24 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S0108L03B04",
+   "expect": {
+    "known_text": "I’m from China",
+    "target_text": "dw i’n dod o dseina"
+   },
+   "set": {
+    "target_text": "dw i’n dod o Dseina"
+   }
+  }
+ ],
+ "result": {
+  "status": 503,
+  "body": {
+   "ok": false,
+   "code": "POPTY_RESTARTING",
+   "retryAfterS": 120,
+   "error": "Popty is restarting for a deploy (draining since 2026-12-15T20:29:42.424Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  }
+ }
+}
