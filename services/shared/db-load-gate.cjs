@@ -155,7 +155,15 @@ function patchPg(gm, gov, writer) {
     return gov.acquire().then((release) => {
       let p
       try { p = origQuery.apply(this, args) } catch (e) { release(e); throw e }
-      return Promise.resolve(p).then((r) => { release(); return r }, (e) => { release(e); throw e })
+      return Promise.resolve(p).then(async (r) => {
+        // STAMP INSIDE THE TRANSACTION (cs #809·AX, 2026-12-15): through Supavisor the startup application_name
+        // never reaches the pooled backend, so the watchdog saw edit-batch UPDATEs unstamped at 14:57Z even with
+        // 7c21767a served. SET LOCAL lands on the backend that runs this transaction and ends with it.
+        if (this[IN_TX] && /^\s*(BEGIN|START\s+TRANSACTION)\b/i.test(sql)) {
+          try { await origQuery.call(this, "SELECT set_config('application_name', $1, true)", [gm.governedAppName(writer, this.connectionParameters && this.connectionParameters.application_name)]) } catch { /* stamping only */ }
+        }
+        release(); return r
+      }, (e) => { release(e); throw e })
     })
   }
   return Client
