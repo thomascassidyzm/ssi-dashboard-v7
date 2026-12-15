@@ -43,7 +43,10 @@ for k in sorted(d, key=int):
             L[i:i+2] = [['எண்டு ' + nx[0], nx[1], str(tsyl('எண்டு ' + nx[0]))]]
             if guarded(int(k), 'C', before, 'C-Q: எண்டு rides with ' + nx[1]): continue
         C_HELD.append(int(k)); continue
-    w = ewords(nx[1])[-1]; m = re.search(r"\b" + re.escape(w) + r"\b", s['en'], re.I)
+    w = ewords(nx[1])[-1]
+    if w not in ('think','thought','hope','sure','know','said','says'):
+        w = next((x for x in ewords(s['en']) if x in ('know','knows')), w)
+    m = None if w not in ('think','thought','hope','sure','know','knows','said','says') else re.search(r"\b" + re.escape(w) + r"\b", s['en'], re.I)
     if m:                             # declarative: the English gets its "that" (pass-2 move Q, second half)
         s['en'] = s['en'][:m.end()] + ' that' + s['en'][m.end():]
         if guarded(int(k), 'C', before, 'C-D: English gets "that" after "' + w + '"'): continue

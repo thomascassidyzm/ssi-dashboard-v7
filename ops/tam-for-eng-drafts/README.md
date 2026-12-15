@@ -20,3 +20,7 @@ sister = தங்கச்சி thangachchi (younger sister) in 233/284/332/59
 and grandfather = அப்பப்பா appappaa (462) unchanged. English stays plain; no seed implies an older sister.
 `presentations.json` holds the first-appearance notes for the builder. 519 "baby" = பிள்ளை (same as "child")
 is left as is: two known words on one target is harmless (canon K3, Kai 2026-08-06), and 519 is late so K24 does not bite.
+
+
+## Pass 4 (cs #828, dry run)
+`scan4.py` scans; `edits4.py` holds the hand edits; `apply4.py` writes `seeds-2026-12-16-pass4-proposed.json` + `changes4.json`. Nothing is applied. The Y/N plan is `plan-pass4.md`.
