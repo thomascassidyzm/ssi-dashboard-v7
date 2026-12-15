@@ -939,6 +939,7 @@ function createSpendGuard(opts = {}) {
         // while a hold was live fell by the remainder when the hold ended (a false PROVIDER_DIVERGENCE once R > ~16k),
         // and a live hold masked real outside-the-door spend. `held` is absent (0) before the job-holds migration.
         const sent = Math.max(0, (Number(t.cycle) || 0) - (Number(t.held) || 0))
+        st.calib = providerCalibratedCycleCap(b, u, t)
         if (!st.base) st.base = { used: u.usedChars, ledger: sent }
         else {
           const providerDelta = u.usedChars - st.base.used
@@ -951,6 +952,7 @@ function createSpendGuard(opts = {}) {
         }
       }
     }
+    if (!st.ok) st.calib = null
     if (!st.ok) {
       if (st.unverifiedChars + chars > cfg.divergence.unverifiedAllowanceChars) {
         refuse('USAGE_UNREADABLE', provider, `${provider}'s own usage cannot be read, and this process has already sent ${st.unverifiedChars.toLocaleString()} unverified chars (allowance ${cfg.divergence.unverifiedAllowanceChars.toLocaleString()}) — refusing a run it cannot reconcile`, { unverifiedChars: st.unverifiedChars })
@@ -1070,6 +1072,10 @@ function createSpendGuard(opts = {}) {
         dailyCap = Number.MAX_SAFE_INTEGER
       }
     }
+
+    // The pool stop is decided against the PROVIDER's own count when it was read (cs #773·AX), never the raw ledger.
+    const calib = (usage.get(provider) || {}).calib
+    if (calib && !reserveLimits.overageAllowed) reserveLimits = { ...reserveLimits, cycleCapChars: calib.cycleCapChars }
 
     let res
     try {
@@ -1358,6 +1364,22 @@ async function askWatsonForApproval(entry, surface, host) {
  * public API index lists /usage/credits under "Admin > Usage". /v1/usage/credits
  * is 404. So: the normal key CANNOT read usage; an admin key is required.
  */
+/**
+ * PROVIDER-CALIBRATED CYCLE STOP (cs #773·AX, Kai 2026-12-15). The ledger sums CHARACTERS sent since the
+ * calendar cycleStartDay, but a provider's pool is its own unit over its own billing cycle: ElevenLabs bills
+ * credits (eleven_flash_v2_5, our default, costs 0.5 credit/char) and resets on the subscription anniversary,
+ * not the 1st. On 15 Dec the ledger said 333,775 "of 351,350" and refused, while the account read 76,584 used.
+ * So when the provider's usage was read, the stop the ledger enforces is moved to: ledger cycle at the read +
+ * the provider's real remaining headroom (stop share x its limit - its used), counting each new char as a full
+ * credit (conservative). The pool size is never raised; an unread provider keeps the plain ledger stop.
+ */
+function providerCalibratedCycleCap(b, u, t) {
+  if (b.overageAllowed || !u || !Number.isFinite(u.usedChars)) return null
+  const pool = u.limitChars || b.monthlyPoolChars
+  const headroom = Math.max(0, Math.floor(b.stopAtShareOfPool * pool) - u.usedChars)
+  return { cycleCapChars: (Number(t && t.cycle) || 0) + headroom, providerUsed: u.usedChars, pool, at: Date.now() }
+}
+
 function liveUsageReaders(env = process.env, { now = () => Date.now(), cycleStartDay = () => 1 } = {}) {
   const readers = {}
   if (env.ELEVENLABS_API_KEY) {
@@ -1425,6 +1447,7 @@ module.exports = {
   repeatKey,
   repeatTextKey,
   cycleStart,
+  providerCalibratedCycleCap,
   effectiveStopShare,
   DEFAULT_BUDGETS,
   DEFAULT_REPEAT,
