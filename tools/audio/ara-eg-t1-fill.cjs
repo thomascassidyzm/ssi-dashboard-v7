@@ -177,6 +177,8 @@ async function render() {
       try { r = await renderCall(body(text, true)) } catch (err) { stop = `network: ${err.message}`; return }
       j = r.json || {}
     }
+    // cs #633: Popty's gender prep failing (its model call broke) holds only this text; it stays unrendered and a rerun picks it up.
+    if (j.code === 'GENDER_PREP_MISSING') { append(F.render + '.held', { text, status: r.status, code: j.code, error: String(j.error || '').slice(0, 300) }); return }
     if (r.status < 200 || r.status > 299 || !j.ok) { stop = `${r.status} ${j.code || ''} ${String(j.error || '').slice(0, 300)} on "${text}"`; append(F.render + '.refused', { text, status: r.status, code: j.code, error: j.error }); return }
     spent += j.charsSpent || 0; n++
     append(F.render, { text, audioId: j.audioId, source: j.source, charsSpent: j.charsSpent || 0, voiceId: j.voiceId, model: j.model || j.modelId || null, existing })
