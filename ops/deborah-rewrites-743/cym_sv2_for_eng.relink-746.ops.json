@@ -1,0 +1,14 @@
+{"note":"Aran 2026-12-15 cs #746: #743 rewrites changed only commas here; relabel then relink the existing takes (re-record rule: words unchanged keep their clip)","ops":[
+{"op":"audio.update","audio_id":"3b2cd78f-342a-463c-b2f6-1dd42af55c97","set":{"text":"it’s very kind of you, unfortunately I’m not ready"}},
+{"op":"audio.link","target":"phrase","phrase_id":"cym_sv2_for_eng:S1142L02U01","slot":"known","audio_id":"3b2cd78f-342a-463c-b2f6-1dd42af55c97"},
+{"op":"audio.update","audio_id":"70c82939-07af-404d-8a87-93d841ff247c","set":{"text":"mae’n garedig iawn ohonot ti, yn anffodus dw i ddim yn barod"}},
+{"op":"audio.link","target":"phrase","phrase_id":"cym_sv2_for_eng:S1142L02U01","slot":"target2","audio_id":"70c82939-07af-404d-8a87-93d841ff247c"},
+{"op":"audio.update","audio_id":"5f129222-4fb1-4007-ba5b-9f76abd08e9f","set":{"text":"but no, unfortunately"}},
+{"op":"audio.link","target":"phrase","phrase_id":"cym_sv2_for_eng:S1362L01B03","slot":"known","audio_id":"5f129222-4fb1-4007-ba5b-9f76abd08e9f"},
+{"op":"audio.update","audio_id":"8d2b97e7-6fb2-4e4f-b725-8bfb3fdd6d0e","set":{"text":"ond naddo, yn anffodus"}},
+{"op":"audio.link","target":"phrase","phrase_id":"cym_sv2_for_eng:S1362L01B03","slot":"target2","audio_id":"8d2b97e7-6fb2-4e4f-b725-8bfb3fdd6d0e"},
+{"op":"audio.update","audio_id":"f0205d5b-ce37-4c94-a14c-8a6838e379b0","set":{"text":"I don’t, unfortunately"}},
+{"op":"audio.link","target":"phrase","phrase_id":"cym_sv2_for_eng:S1474L01B02","slot":"known","audio_id":"f0205d5b-ce37-4c94-a14c-8a6838e379b0"},
+{"op":"audio.update","audio_id":"a90476b8-64c6-459f-a83b-e6dff6222e66","set":{"text":"she needs to sit down, but I don’t, unfortunately"}},
+{"op":"audio.link","target":"phrase","phrase_id":"cym_sv2_for_eng:S1474L01U02","slot":"known","audio_id":"a90476b8-64c6-459f-a83b-e6dff6222e66"}
+]}
