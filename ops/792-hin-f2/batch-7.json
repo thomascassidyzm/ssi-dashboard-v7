@@ -1,0 +1,329 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0159L01",
+   "set": {
+    "known_text": "to say",
+    "target_text": "कहने",
+    "target_text_roman": "kahne"
+   },
+   "expect": {
+    "known_text": "say",
+    "target_text": "कहना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0159L01U02",
+   "set": {
+    "known_text": "so I'm trying to say something",
+    "target_text": "तो मैं कुछ कहने की कोशिश कर रहा हूँ।",
+    "target_text_roman": "to main kuchh kahne ki koshish kar raha hoon."
+   },
+   "expect": {
+    "known_text": "so I want to say something else",
+    "target_text": "तो मैं कुछ और कहना चाहता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0159L01U03",
+   "set": {
+    "known_text": "or I'm trying to say this",
+    "target_text": "या मैं यह कहने की कोशिश कर रहा हूँ।",
+    "target_text_roman": "ya main yah kahne ki koshish kar raha hoon."
+   },
+   "expect": {
+    "known_text": "or I want to say this",
+    "target_text": "या मैं यह कहना चाहता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0159L01U04",
+   "set": {
+    "known_text": "that's what I'm trying to say",
+    "target_text": "यही मैं कहने की कोशिश कर रहा हूँ।",
+    "target_text_roman": "yahi main kahne ki koshish kar raha hoon."
+   },
+   "expect": {
+    "known_text": "I want to say what's important",
+    "target_text": "मैं जो ज़रूरी है वो कहना चाहता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0159L01B01",
+   "set": {
+    "known_text": "to say",
+    "target_text": "कहने",
+    "target_text_roman": "kahne"
+   },
+   "expect": {
+    "known_text": "say",
+    "target_text": "कहना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0159L01B02",
+   "set": {
+    "known_text": "trying to say",
+    "target_text": "कहने की कोशिश",
+    "target_text_roman": "kahne ki koshish"
+   },
+   "expect": {
+    "known_text": "I want to say",
+    "target_text": "कहना चाहता हूँ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0159L01B03",
+   "set": {
+    "known_text": "I'm trying to say",
+    "target_text": "मैं कहने की कोशिश कर रहा हूँ",
+    "target_text_roman": "main kahne ki koshish kar raha hoon"
+   },
+   "expect": {
+    "known_text": "want to say",
+    "target_text": "कहना चाहता"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0162L02",
+   "set": {
+    "known_text": "about that",
+    "target_text": "इस बारे में",
+    "target_text_roman": "is baare mein"
+   },
+   "expect": {
+    "known_text": "about that",
+    "target_text": "उसके बारे में"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02U01",
+   "set": {
+    "known_text": "what do you think about that?",
+    "target_text": "आप इस बारे में क्या सोचते हैं?",
+    "target_text_roman": "aap is baare mein kya sochte hain?"
+   },
+   "expect": {
+    "known_text": "what do you think about that?",
+    "target_text": "आप उसके बारे में क्या सोचते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02U02",
+   "set": {
+    "known_text": "so tell me about that",
+    "target_text": "तो इस बारे में बता सकते हैं?",
+    "target_text_roman": "to is baare mein bata sakte hain?"
+   },
+   "expect": {
+    "known_text": "so tell me about that",
+    "target_text": "तो उसके बारे में बता सकते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02U03",
+   "set": {
+    "known_text": "or think about that",
+    "target_text": "या इस बारे में सोचते हैं?",
+    "target_text_roman": "ya is baare mein sochte hain?"
+   },
+   "expect": {
+    "known_text": "or think about that",
+    "target_text": "या उसके बारे में सोचते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02U04",
+   "set": {
+    "known_text": "what do you know about that?",
+    "target_text": "इस बारे में आप क्या जानते हैं?",
+    "target_text_roman": "is baare mein aap kya jaante hain?"
+   },
+   "expect": {
+    "known_text": "what do you know about that?",
+    "target_text": "उसके बारे में आप क्या जानते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02U05",
+   "set": {
+    "known_text": "tell me about that on Sunday",
+    "target_text": "रविवार को इस बारे में बता सकते हैं?",
+    "target_text_roman": "ravivaar ko is baare mein bata sakte hain?"
+   },
+   "expect": {
+    "known_text": "tell me about that on Sunday",
+    "target_text": "रविवार को उसके बारे में बता सकते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02B01",
+   "set": {
+    "known_text": "about that",
+    "target_text": "इस बारे में",
+    "target_text_roman": "is baare mein"
+   },
+   "expect": {
+    "known_text": "about that",
+    "target_text": "उसके बारे में"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02B02",
+   "set": {
+    "known_text": "think about that",
+    "target_text": "इस बारे में सोचते हैं",
+    "target_text_roman": "is baare mein sochte hain"
+   },
+   "expect": {
+    "known_text": "think about that",
+    "target_text": "उसके बारे में सोचते हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02B03",
+   "set": {
+    "known_text": "tell about that",
+    "target_text": "इस बारे में बता सकते हैं",
+    "target_text_roman": "is baare mein bata sakte hain"
+   },
+   "expect": {
+    "known_text": "tell about that",
+    "target_text": "उसके बारे में बता सकते हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0162L02C01",
+   "set": {
+    "known_text": "this",
+    "target_text": "इस",
+    "target_text_roman": "is"
+   },
+   "expect": {
+    "known_text": "his",
+    "target_text": "उसके"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0179L01",
+   "set": {
+    "known_text": "going to do",
+    "target_text": "करने जा रहे",
+    "target_text_roman": "karne ja rahe"
+   },
+   "expect": {
+    "known_text": "going to",
+    "target_text": "वाले"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0179L01U01",
+   "set": {
+    "known_text": "what are you going to do on Sunday afternoon?",
+    "target_text": "आप रविवार दोपहर क्या करने जा रहे हैं?",
+    "target_text_roman": "aap ravivaar dopahar kya karne ja rahe hain?"
+   },
+   "expect": {
+    "known_text": "what are you going to do on Sunday afternoon?",
+    "target_text": "आप रविवार दोपहर क्या करने वाले हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0179L01U02",
+   "set": {
+    "known_text": "so what are you going to do?",
+    "target_text": "तो आप क्या करने जा रहे हैं?",
+    "target_text_roman": "to aap kya karne ja rahe hain?"
+   },
+   "expect": {
+    "known_text": "so what are you going to do?",
+    "target_text": "तो आप क्या करने वाले हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0179L01U03",
+   "set": {
+    "known_text": "or are you going to help?",
+    "target_text": "या आप मदद करने जा रहे हैं?",
+    "target_text_roman": "ya aap madad karne ja rahe hain?"
+   },
+   "expect": {
+    "known_text": "or are you going to help?",
+    "target_text": "या आप मदद करने वाले हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0179L01U05",
+   "set": {
+    "known_text": "are you going to do it?",
+    "target_text": "क्या आप यह करने जा रहे हैं?",
+    "target_text_roman": "kya aap yah karne ja rahe hain?"
+   },
+   "expect": {
+    "known_text": "he's going to understand",
+    "target_text": "वो समझने वाले हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0179L01B01",
+   "set": {
+    "known_text": "going to do",
+    "target_text": "करने जा रहे",
+    "target_text_roman": "karne ja rahe"
+   },
+   "expect": {
+    "known_text": "g2pl",
+    "target_text": "वाले"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0179L01B02",
+   "set": {
+    "known_text": "are going to do",
+    "target_text": "करने जा रहे हैं",
+    "target_text_roman": "karne ja rahe hain"
+   },
+   "expect": {
+    "known_text": "going to do",
+    "target_text": "करने वाले हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0179L01B03",
+   "set": {
+    "known_text": "what are you going to do",
+    "target_text": "क्या करने जा रहे हैं",
+    "target_text_roman": "kya karne ja rahe hain"
+   },
+   "expect": {
+    "known_text": "what are you going to do",
+    "target_text": "क्या करने वाले हैं"
+   }
+  }
+ ]
+}

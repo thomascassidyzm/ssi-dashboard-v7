@@ -1,0 +1,260 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0209L04",
+   "set": {
+    "known_text": "more",
+    "target_text": "ज़्यादा",
+    "target_text_roman": "zyaada"
+   },
+   "expect": {
+    "known_text": "more",
+    "target_text": "अधिक"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0209L04U01",
+   "set": {
+    "known_text": "they want to spend more time meeting as a group",
+    "target_text": "वे एक समूह के रूप में मिलने में ज़्यादा समय बिताना चाहते हैं।",
+    "target_text_roman": "ve ek samooh ke roop mein milne mein zyaada samay bitaana chahte hain."
+   },
+   "expect": {
+    "known_text": "they want to spend more time meeting as a group",
+    "target_text": "वे एक समूह के रूप में मिलने में अधिक समय बिताना चाहते हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0209L04U02",
+   "set": {
+    "known_text": "so more time is needed",
+    "target_text": "तो ज़्यादा समय ज़रूरी है।",
+    "target_text_roman": "to zyaada samay zaroori hai."
+   },
+   "expect": {
+    "known_text": "so more time is needed",
+    "target_text": "तो अधिक समय ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0209L04U03",
+   "set": {
+    "known_text": "or spend more time",
+    "target_text": "या ज़्यादा समय बिताना है।",
+    "target_text_roman": "ya zyaada samay bitaana hai."
+   },
+   "expect": {
+    "known_text": "or spend more time",
+    "target_text": "या अधिक समय बिताना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0209L04U04",
+   "set": {
+    "known_text": "he needs more time",
+    "target_text": "उसे ज़्यादा समय चाहिए।",
+    "target_text_roman": "use zyaada samay chahiye."
+   },
+   "expect": {
+    "known_text": "he needs more time",
+    "target_text": "उसे अधिक समय चाहिए।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0209L04U05",
+   "set": {
+    "known_text": "he needs more practice",
+    "target_text": "उसे ज़्यादा प्रैक्टिस चाहिए।",
+    "target_text_roman": "use zyaada praiktis chahiye."
+   },
+   "expect": {
+    "known_text": "he needs more practice",
+    "target_text": "उसे अधिक प्रैक्टिस चाहिए।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0209L04B01",
+   "set": {
+    "known_text": "more",
+    "target_text": "ज़्यादा",
+    "target_text_roman": "zyaada"
+   },
+   "expect": {
+    "known_text": "more",
+    "target_text": "अधिक"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0209L04B02",
+   "set": {
+    "known_text": "more time",
+    "target_text": "ज़्यादा समय",
+    "target_text_roman": "zyaada samay"
+   },
+   "expect": {
+    "known_text": "more time",
+    "target_text": "अधिक समय"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0209L04B03",
+   "set": {
+    "known_text": "spend more time",
+    "target_text": "ज़्यादा समय बिताना",
+    "target_text_roman": "zyaada samay bitaana"
+   },
+   "expect": {
+    "known_text": "spend more time",
+    "target_text": "अधिक समय बिताना"
+   }
+  },
+  {
+   "op": "lego.delete",
+   "lego_id": "S0230L01",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "such",
+    "target_text": "ऐसे"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0280L01",
+   "set": {
+    "known_text": "only",
+    "target_text": "बस",
+    "target_text_roman": "bas"
+   },
+   "expect": {
+    "known_text": "just",
+    "target_text": "केवल"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01U01",
+   "set": {
+    "known_text": "no I only had to do the most important job",
+    "target_text": "नहीं मुझे बस सबसे ज़रूरी काम करना था।",
+    "target_text_roman": "nahin mujhe bas sabse zaroori kaam karna tha."
+   },
+   "expect": {
+    "known_text": "no I only had to do the most important job",
+    "target_text": "नहीं मुझे केवल सबसे ज़रूरी काम करना था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01U02",
+   "set": {
+    "known_text": "I only know this",
+    "target_text": "मैं बस यह जानता हूँ।",
+    "target_text_roman": "main bas yah jaanta hoon."
+   },
+   "expect": {
+    "known_text": "I only know this",
+    "target_text": "मैं केवल यह जानता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01U03",
+   "set": {
+    "known_text": "she only needs this",
+    "target_text": "उसे बस यह चाहिए।",
+    "target_text_roman": "use bas yah chahiye."
+   },
+   "expect": {
+    "known_text": "she only needs this",
+    "target_text": "उसे केवल यह चाहिए।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01U04",
+   "set": {
+    "known_text": "only this is important",
+    "target_text": "बस यह ज़रूरी है।",
+    "target_text_roman": "bas yah zaroori hai."
+   },
+   "expect": {
+    "known_text": "it's only important",
+    "target_text": "यह केवल ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01U05",
+   "set": {
+    "known_text": "he can only help",
+    "target_text": "वो बस मदद कर सकता है।",
+    "target_text_roman": "vo bas madad kar sakta hai."
+   },
+   "expect": {
+    "known_text": "he can only help",
+    "target_text": "वो केवल मदद कर सकता है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01U06",
+   "set": {
+    "known_text": "I only want this",
+    "target_text": "मुझे बस यह चाहिए।",
+    "target_text_roman": "mujhe bas yah chahiye."
+   },
+   "expect": {
+    "known_text": "I only want this",
+    "target_text": "मुझे केवल यह चाहिए।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01B01",
+   "set": {
+    "known_text": "only",
+    "target_text": "बस",
+    "target_text_roman": "bas"
+   },
+   "expect": {
+    "known_text": "only",
+    "target_text": "केवल"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01B02",
+   "set": {
+    "known_text": "only this",
+    "target_text": "बस यह",
+    "target_text_roman": "bas yah"
+   },
+   "expect": {
+    "known_text": "only this",
+    "target_text": "केवल यह"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0280L01B03",
+   "set": {
+    "known_text": "so only",
+    "target_text": "तो बस",
+    "target_text_roman": "to bas"
+   },
+   "expect": {
+    "known_text": "so only",
+    "target_text": "तो केवल"
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0666L01U05",
+   "set": {
+    "target_text": "कल्पना नहीं कर सकता था इस बारे में आप सब क्या सोचते हैं"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine what you all think about that",
+    "target_text": "कल्पना नहीं कर सकता था उसके बारे में आप सब क्या सोचते हैं"
+   }
+  }
+ ]
+}

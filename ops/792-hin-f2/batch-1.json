@@ -1,0 +1,276 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0040L03",
+   "set": {
+    "known_text": "feel",
+    "target_text": "महसूस",
+    "target_text_roman": "mahsoos"
+   },
+   "expect": {
+    "known_text": "to feel",
+    "target_text": "महसूस करना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0040L03B01",
+   "set": {
+    "known_text": "feel",
+    "target_text": "महसूस",
+    "target_text_roman": "mahsoos"
+   },
+   "expect": {
+    "known_text": "to feel",
+    "target_text": "महसूस करना"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0040L03C01",
+   "expect": {
+    "known_text": "feel",
+    "target_text": "महसूस"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "hin_for_eng:S0040L03C02",
+   "expect": {
+    "known_text": "to do",
+    "target_text": "करना"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0042L02",
+   "set": {
+    "known_text": "than last night",
+    "target_text": "कल रात से",
+    "target_text_roman": "kal raat se"
+   },
+   "expect": {
+    "known_text": "last",
+    "target_text": "पिछली"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0042L02U01",
+   "set": {
+    "known_text": "he was quiet last night",
+    "target_text": "वो कल रात चुप था।",
+    "target_text_roman": "vo kal raat chup tha."
+   },
+   "expect": {
+    "known_text": "he was quiet last night",
+    "target_text": "वो पिछली रात चुप था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0042L02U02",
+   "set": {
+    "known_text": "I started thinking last night",
+    "target_text": "मैंने कल रात सोचना शुरू किया।",
+    "target_text_roman": "mainne kal raat sochna shuru kiya."
+   },
+   "expect": {
+    "known_text": "I started thinking last night",
+    "target_text": "मैंने पिछली रात सोचना शुरू किया।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0042L02U03",
+   "set": {
+    "known_text": "I felt okay last night",
+    "target_text": "मैं कल रात ठीक था।",
+    "target_text_roman": "main kal raat theek tha."
+   },
+   "expect": {
+    "known_text": "I felt okay last night",
+    "target_text": "मैं पिछली रात ठीक था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0042L02U05",
+   "set": {
+    "known_text": "last night I was quiet",
+    "target_text": "कल रात मैं चुप था।",
+    "target_text_roman": "kal raat main chup tha."
+   },
+   "expect": {
+    "known_text": "last night I was quiet",
+    "target_text": "पिछली रात मैं चुप था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0042L02B01",
+   "set": {
+    "known_text": "than last night",
+    "target_text": "कल रात से",
+    "target_text_roman": "kal raat se"
+   },
+   "expect": {
+    "known_text": "last",
+    "target_text": "पिछली"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0042L02B02",
+   "set": {
+    "known_text": "last night",
+    "target_text": "कल रात",
+    "target_text_roman": "kal raat"
+   },
+   "expect": {
+    "known_text": "last night",
+    "target_text": "पिछली रात"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0042L02B03",
+   "set": {
+    "known_text": "better than last night",
+    "target_text": "कल रात से बेहतर",
+    "target_text_roman": "kal raat se behtar"
+   },
+   "expect": {
+    "known_text": "last morning",
+    "target_text": "पिछली सुबह"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0047L01",
+   "set": {
+    "known_text": "a good thing",
+    "target_text": "अच्छी बात",
+    "target_text_roman": "achchhi baat"
+   },
+   "expect": {
+    "known_text": "a good thing",
+    "target_text": "एक अच्छी बात"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0047L01U01",
+   "set": {
+    "known_text": "making mistakes is a good thing",
+    "target_text": "ग़लतियाँ करना अच्छी बात है।",
+    "target_text_roman": "galatiyaan karna achchhi baat hai."
+   },
+   "expect": {
+    "known_text": "making mistakes is a good thing",
+    "target_text": "ग़लतियाँ करना एक अच्छी बात है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0047L01U02",
+   "set": {
+    "known_text": "this is a good thing",
+    "target_text": "यह अच्छी बात है।",
+    "target_text_roman": "yah achchhi baat hai."
+   },
+   "expect": {
+    "known_text": "this is a good thing",
+    "target_text": "यह एक अच्छी बात है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0047L01U03",
+   "set": {
+    "known_text": "it's a good thing to think carefully",
+    "target_text": "ध्यान से सोचना अच्छी बात है।",
+    "target_text_roman": "dhyaan se sochna achchhi baat hai."
+   },
+   "expect": {
+    "known_text": "it's a good thing to think carefully",
+    "target_text": "ध्यान से सोचना एक अच्छी बात है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0047L01U04",
+   "set": {
+    "known_text": "learning Hindi is a good thing",
+    "target_text": "हिंदी सीखना अच्छी बात है।",
+    "target_text_roman": "hindi seekhna achchhi baat hai."
+   },
+   "expect": {
+    "known_text": "learning Hindi is a good thing",
+    "target_text": "हिंदी सीखना एक अच्छी बात है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0047L01U05",
+   "set": {
+    "known_text": "starting carefully is a good thing",
+    "target_text": "ध्यान से शुरू करना अच्छी बात है।",
+    "target_text_roman": "dhyaan se shuru karna achchhi baat hai."
+   },
+   "expect": {
+    "known_text": "starting carefully is a good thing",
+    "target_text": "ध्यान से शुरू करना एक अच्छी बात है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0047L01B01",
+   "set": {
+    "known_text": "a good thing",
+    "target_text": "अच्छी बात",
+    "target_text_roman": "achchhi baat"
+   },
+   "expect": {
+    "known_text": "a good thing",
+    "target_text": "एक अच्छी बात"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0047L01B02",
+   "set": {
+    "known_text": "is a good thing",
+    "target_text": "अच्छी बात है।",
+    "target_text_roman": "achchhi baat hai."
+   },
+   "expect": {
+    "known_text": "a good thing is",
+    "target_text": "एक अच्छी बात है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0047L01B03",
+   "set": {
+    "known_text": "making mistakes is a good thing",
+    "target_text": "ग़लतियाँ करना अच्छी बात",
+    "target_text_roman": "galatiyaan karna achchhi baat"
+   },
+   "expect": {
+    "known_text": "making mistakes is a good thing",
+    "target_text": "ग़लतियाँ करना एक अच्छी बात"
+   }
+  },
+  {
+   "op": "lego.delete",
+   "lego_id": "S0058L03",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "it happens",
+    "target_text": "होता है।"
+   }
+  }
+ ]
+}

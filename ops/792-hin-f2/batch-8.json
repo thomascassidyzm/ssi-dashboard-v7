@@ -1,0 +1,325 @@
+{
+ "ops": [
+  {
+   "op": "lego.delete",
+   "lego_id": "S0186L02",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "thing",
+    "target_text": "चीज़"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0186L03",
+   "set": {
+    "known_text": "something different",
+    "target_text": "किसी अलग",
+    "target_text_roman": "kisi alag"
+   },
+   "expect": {
+    "known_text": "someone else",
+    "target_text": "किसी और"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0186L03U01",
+   "set": {
+    "known_text": "do you want to talk about something different next week?",
+    "target_text": "क्या आप अगले हफ़्ते किसी अलग बारे में बात करना चाहते हैं?",
+    "target_text_roman": "kya aap agle hafte kisi alag baare mein baat karna chahte hain?"
+   },
+   "expect": {
+    "known_text": "do you want to talk about something different next week?",
+    "target_text": "क्या आप अगले हफ़्ते किसी और चीज़ के बारे में बात करना चाहते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0186L03U03",
+   "set": {
+    "known_text": "he wants to talk about something different",
+    "target_text": "वो किसी अलग बारे में बात करना चाहता है।",
+    "target_text_roman": "vo kisi alag baare mein baat karna chahta hai."
+   },
+   "expect": {
+    "known_text": "he wants to talk about something else",
+    "target_text": "वो किसी और चीज़ के बारे में बात करना चाहता है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0186L03B01",
+   "set": {
+    "known_text": "something different",
+    "target_text": "किसी अलग",
+    "target_text_roman": "kisi alag"
+   },
+   "expect": {
+    "known_text": "someone else",
+    "target_text": "किसी और"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0186L03B02",
+   "set": {
+    "known_text": "about something different",
+    "target_text": "किसी अलग बारे में",
+    "target_text_roman": "kisi alag baare mein"
+   },
+   "expect": {
+    "known_text": "something different",
+    "target_text": "किसी और चीज़"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0186L03B03",
+   "set": {
+    "known_text": "talk about something different",
+    "target_text": "किसी अलग बारे में बात",
+    "target_text_roman": "kisi alag baare mein baat"
+   },
+   "expect": {
+    "known_text": "about something different",
+    "target_text": "किसी और चीज़ के बारे में"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0191L01",
+   "set": {
+    "known_text": "at all",
+    "target_text": "बिल्कुल",
+    "target_text_roman": "bilkul"
+   },
+   "expect": {
+    "known_text": "absolutely",
+    "target_text": "बिलकुल"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0191L01U01",
+   "set": {
+    "known_text": "no I don't mind at all",
+    "target_text": "नहीं, मुझे बिल्कुल आपत्ति नहीं है।",
+    "target_text_roman": "nahin, mujhe bilkul aapatti nahin hai."
+   },
+   "expect": {
+    "known_text": "no I don't mind at all",
+    "target_text": "नहीं, मुझे बिलकुल आपत्ति नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0191L01U02",
+   "set": {
+    "known_text": "it's not possible at all",
+    "target_text": "बिल्कुल संभव नहीं है।",
+    "target_text_roman": "bilkul sambhav nahin hai."
+   },
+   "expect": {
+    "known_text": "that's absolutely possible",
+    "target_text": "बिलकुल संभव है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0191L01U03",
+   "set": {
+    "known_text": "I don't mind at all",
+    "target_text": "मुझे बिल्कुल आपत्ति नहीं है।",
+    "target_text_roman": "mujhe bilkul aapatti nahin hai."
+   },
+   "expect": {
+    "known_text": "I don't mind at all",
+    "target_text": "मुझे बिलकुल आपत्ति नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0191L01U04",
+   "set": {
+    "known_text": "it's not difficult at all",
+    "target_text": "बिल्कुल मुश्किल नहीं है।",
+    "target_text_roman": "bilkul mushkil nahin hai."
+   },
+   "expect": {
+    "known_text": "it's absolutely fine",
+    "target_text": "बिलकुल ठीक है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0191L01U05",
+   "set": {
+    "known_text": "not at all",
+    "target_text": "बिल्कुल नहीं।",
+    "target_text_roman": "bilkul nahin."
+   },
+   "expect": {
+    "known_text": "absolutely not",
+    "target_text": "बिलकुल नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0191L01B01",
+   "set": {
+    "known_text": "at all",
+    "target_text": "बिल्कुल",
+    "target_text_roman": "bilkul"
+   },
+   "expect": {
+    "known_text": "at all",
+    "target_text": "बिलकुल"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0191L01B02",
+   "set": {
+    "known_text": "not at all",
+    "target_text": "बिल्कुल नहीं",
+    "target_text_roman": "bilkul nahin"
+   },
+   "expect": {
+    "known_text": "not at all",
+    "target_text": "बिलकुल नहीं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0191L01B03",
+   "set": {
+    "known_text": "not at all difficult",
+    "target_text": "बिल्कुल मुश्किल नहीं",
+    "target_text_roman": "bilkul mushkil nahin"
+   },
+   "expect": {
+    "known_text": "absolutely yes",
+    "target_text": "बिलकुल हाँ"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0194L01",
+   "set": {
+    "known_text": "looking for",
+    "target_text": "ढूँढ रहे",
+    "target_text_roman": "dhoondh rahe"
+   },
+   "expect": {
+    "known_text": "search",
+    "target_text": "ढूंढ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0194L01U01",
+   "set": {
+    "known_text": "what are you looking for?",
+    "target_text": "आप क्या ढूँढ रहे हैं?",
+    "target_text_roman": "aap kya dhoondh rahe hain?"
+   },
+   "expect": {
+    "known_text": "what are you looking for?",
+    "target_text": "आप क्या ढूंढ रहे हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0194L01U02",
+   "set": {
+    "known_text": "we're looking for something",
+    "target_text": "हम कुछ ढूँढ रहे हैं।",
+    "target_text_roman": "ham kuchh dhoondh rahe hain."
+   },
+   "expect": {
+    "known_text": "I'm looking for something",
+    "target_text": "मैं कुछ ढूंढ रहा हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0194L01U03",
+   "set": {
+    "known_text": "so what are you looking for?",
+    "target_text": "तो आप क्या ढूँढ रहे हैं?",
+    "target_text_roman": "to aap kya dhoondh rahe hain?"
+   },
+   "expect": {
+    "known_text": "so what are you looking for?",
+    "target_text": "तो आप क्या ढूंढ रहे हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0194L01U04",
+   "set": {
+    "known_text": "they're looking for something",
+    "target_text": "वे कुछ ढूँढ रहे हैं।",
+    "target_text_roman": "ve kuchh dhoondh rahe hain."
+   },
+   "expect": {
+    "known_text": "he is looking for something",
+    "target_text": "वो कुछ ढूंढ रहा है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0194L01U05",
+   "set": {
+    "known_text": "are you looking for it?",
+    "target_text": "क्या आप उसे ढूँढ रहे हैं?",
+    "target_text_roman": "kya aap use dhoondh rahe hain?"
+   },
+   "expect": {
+    "known_text": "she is looking for it",
+    "target_text": "वो उसे ढूंढ रही है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0194L01B01",
+   "set": {
+    "known_text": "looking for",
+    "target_text": "ढूँढ रहे",
+    "target_text_roman": "dhoondh rahe"
+   },
+   "expect": {
+    "known_text": "look for",
+    "target_text": "ढूंढ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0194L01B02",
+   "set": {
+    "known_text": "are looking for",
+    "target_text": "ढूँढ रहे हैं",
+    "target_text_roman": "dhoondh rahe hain"
+   },
+   "expect": {
+    "known_text": "I'm looking for",
+    "target_text": "ढूंढ रहा हूँ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0194L01B03",
+   "set": {
+    "known_text": "what are you looking for",
+    "target_text": "क्या ढूँढ रहे",
+    "target_text_roman": "kya dhoondh rahe"
+   },
+   "expect": {
+    "known_text": "what to look for",
+    "target_text": "क्या ढूंढ"
+   }
+  }
+ ]
+}

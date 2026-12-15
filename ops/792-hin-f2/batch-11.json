@@ -1,0 +1,277 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0297L01",
+   "set": {
+    "known_text": "not many",
+    "target_text": "बहुत कम",
+    "target_text_roman": "bahut kam"
+   },
+   "expect": {
+    "known_text": "such",
+    "target_text": "ऐसे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01U01",
+   "set": {
+    "known_text": "I don't know many people who speak Hindi",
+    "target_text": "मैं बहुत कम लोगों को जानता हूँ जो हिंदी बोलते हैं।",
+    "target_text_roman": "main bahut kam logon ko jaanta hoon jo hindi bolte hain."
+   },
+   "expect": {
+    "known_text": "I don't know many people who speak Hindi",
+    "target_text": "मैं बहुत कम ऐसे लोगों को जानता हूँ जो हिंदी बोलते हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01U02",
+   "set": {
+    "known_text": "not many people are here",
+    "target_text": "यहाँ बहुत कम लोग हैं।",
+    "target_text_roman": "yahaan bahut kam log hain."
+   },
+   "expect": {
+    "known_text": "such people are good",
+    "target_text": "ऐसे लोग अच्छे हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01U03",
+   "set": {
+    "known_text": "she doesn't know many people",
+    "target_text": "वो बहुत कम लोगों को जानती है।",
+    "target_text_roman": "vo bahut kam logon ko jaanti hai."
+   },
+   "expect": {
+    "known_text": "she knows such people",
+    "target_text": "वो ऐसे लोगों को जानती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01U04",
+   "set": {
+    "known_text": "not many people speak Hindi",
+    "target_text": "बहुत कम लोग हिंदी बोलते हैं।",
+    "target_text_roman": "bahut kam log hindi bolte hain."
+   },
+   "expect": {
+    "known_text": "do you know such people?",
+    "target_text": "क्या आप ऐसे लोगों को जानते हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01U05",
+   "set": {
+    "known_text": "I don't have many friends",
+    "target_text": "मेरे बहुत कम दोस्त हैं।",
+    "target_text_roman": "mere bahut kam dost hain."
+   },
+   "expect": {
+    "known_text": "such friends are important",
+    "target_text": "ऐसे दोस्त ज़रूरी हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01U06",
+   "set": {
+    "known_text": "I don't have much time",
+    "target_text": "मेरे पास बहुत कम समय है।",
+    "target_text_roman": "mere paas bahut kam samay hai."
+   },
+   "expect": {
+    "known_text": "such people are here",
+    "target_text": "ऐसे लोग यहाँ हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01B01",
+   "set": {
+    "known_text": "not many",
+    "target_text": "बहुत कम",
+    "target_text_roman": "bahut kam"
+   },
+   "expect": {
+    "known_text": "such",
+    "target_text": "ऐसे"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01B02",
+   "set": {
+    "known_text": "not many people",
+    "target_text": "बहुत कम लोग",
+    "target_text_roman": "bahut kam log"
+   },
+   "expect": {
+    "known_text": "such people",
+    "target_text": "ऐसे लोग"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0297L01B03",
+   "set": {
+    "known_text": "not many friends",
+    "target_text": "बहुत कम दोस्त",
+    "target_text_roman": "bahut kam dost"
+   },
+   "expect": {
+    "known_text": "so such",
+    "target_text": "तो ऐसे"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0232L02",
+   "set": {
+    "known_text": "who can remember the answer",
+    "target_text": "जिसे जवाब याद है।",
+    "target_text_roman": "jise javaab yaad hai."
+   },
+   "expect": {
+    "known_text": "can",
+    "target_text": "सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02U01",
+   "set": {
+    "known_text": "I know an old woman who can remember the answer",
+    "target_text": "मैं एक बुज़ुर्ग औरत को जानता हूँ जिसे जवाब याद है।",
+    "target_text_roman": "main ek buzurg aurat ko jaanta hoon jise javaab yaad hai."
+   },
+   "expect": {
+    "known_text": "I know an old woman who can remember the answer",
+    "target_text": "मैं एक बुज़ुर्ग औरत को जानता हूँ जो जवाब याद कर सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02U02",
+   "set": {
+    "known_text": "she can remember the answer",
+    "target_text": "उसे जवाब याद है।",
+    "target_text_roman": "use javaab yaad hai."
+   },
+   "expect": {
+    "known_text": "so she can help",
+    "target_text": "तो वो मदद कर सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02U03",
+   "set": {
+    "known_text": "can you remember the answer?",
+    "target_text": "क्या आपको जवाब याद है?",
+    "target_text_roman": "kya aapko javaab yaad hai?"
+   },
+   "expect": {
+    "known_text": "she can learn",
+    "target_text": "वो सीख सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02U04",
+   "set": {
+    "known_text": "I can remember the answer",
+    "target_text": "मुझे जवाब याद है।",
+    "target_text_roman": "mujhe javaab yaad hai."
+   },
+   "expect": {
+    "known_text": "she can do more",
+    "target_text": "वो ज़्यादा कर सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02U05",
+   "set": {
+    "known_text": "she can remember",
+    "target_text": "उसे याद है।",
+    "target_text_roman": "use yaad hai."
+   },
+   "expect": {
+    "known_text": "she can remember",
+    "target_text": "वो याद कर सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02U06",
+   "set": {
+    "known_text": "I can't remember the answer",
+    "target_text": "मुझे जवाब याद नहीं है।",
+    "target_text_roman": "mujhe javaab yaad nahin hai."
+   },
+   "expect": {
+    "known_text": "she can ask",
+    "target_text": "वो पूछ सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02U07",
+   "set": {
+    "known_text": "he can remember this",
+    "target_text": "उसे यह याद है।",
+    "target_text_roman": "use yah yaad hai."
+   },
+   "expect": {
+    "known_text": "she can do this",
+    "target_text": "वो यह कर सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02B01",
+   "set": {
+    "known_text": "who can remember the answer",
+    "target_text": "जिसे जवाब याद है।",
+    "target_text_roman": "jise javaab yaad hai."
+   },
+   "expect": {
+    "known_text": "can",
+    "target_text": "सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02B02",
+   "set": {
+    "known_text": "can remember the answer",
+    "target_text": "जवाब याद है।",
+    "target_text_roman": "javaab yaad hai."
+   },
+   "expect": {
+    "known_text": "she can",
+    "target_text": "वो कर सकती है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0232L02B03",
+   "set": {
+    "known_text": "who can remember",
+    "target_text": "जिसे याद है",
+    "target_text_roman": "jise yaad hai"
+   },
+   "expect": {
+    "known_text": "so she can",
+    "target_text": "तो वो कर सकती है।"
+   }
+  }
+ ]
+}

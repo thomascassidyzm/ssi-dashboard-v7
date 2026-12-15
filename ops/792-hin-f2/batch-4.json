@@ -1,0 +1,212 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0098L01",
+   "set": {
+    "known_text": "playing",
+    "target_text": "खेलने",
+    "target_text_roman": "khelne"
+   },
+   "expect": {
+    "known_text": "to play",
+    "target_text": "खेलना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0098L01U01",
+   "set": {
+    "known_text": "I'm going to play",
+    "target_text": "मैं खेलने जा रहा हूँ।",
+    "target_text_roman": "main khelne ja raha hoon."
+   },
+   "expect": {
+    "known_text": "I should play something",
+    "target_text": "मुझे कुछ खेलना चाहिए।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0098L01U02",
+   "set": {
+    "known_text": "it's time to play",
+    "target_text": "खेलने का समय है।",
+    "target_text_roman": "khelne ka samay hai."
+   },
+   "expect": {
+    "known_text": "it's possible to play",
+    "target_text": "खेलना संभव है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0098L01U03",
+   "set": {
+    "known_text": "so I want to go and play",
+    "target_text": "तो मैं खेलने जाना चाहता हूँ।",
+    "target_text_roman": "to main khelne jaana chahta hoon."
+   },
+   "expect": {
+    "known_text": "so play something",
+    "target_text": "तो कुछ खेलना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0098L01U04",
+   "set": {
+    "known_text": "or he went to play",
+    "target_text": "या वो खेलने गया।",
+    "target_text_roman": "ya vo khelne gaya."
+   },
+   "expect": {
+    "known_text": "or it's fun to play",
+    "target_text": "या खेलना मज़ेदार है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0098L01U05",
+   "set": {
+    "known_text": "I need time to play",
+    "target_text": "मुझे खेलने के लिए समय चाहिए।",
+    "target_text_roman": "mujhe khelne ke liye samay chahiye."
+   },
+   "expect": {
+    "known_text": "it's not difficult to play",
+    "target_text": "खेलना मुश्किल नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0098L01B01",
+   "set": {
+    "known_text": "playing",
+    "target_text": "खेलने",
+    "target_text_roman": "khelne"
+   },
+   "expect": {
+    "known_text": "play",
+    "target_text": "खेलना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0098L01B03",
+   "set": {
+    "known_text": "playing something",
+    "target_text": "कुछ खेलने",
+    "target_text_roman": "kuchh khelne"
+   },
+   "expect": {
+    "known_text": "playing something",
+    "target_text": "कुछ खेलना"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0104L02",
+   "set": {
+    "known_text": "what we're doing",
+    "target_text": "जो हम कर रहे हैं",
+    "target_text_roman": "jo ham kar rahe hain"
+   },
+   "expect": {
+    "known_text": "change",
+    "target_text": "बदलना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0104L02U01",
+   "set": {
+    "known_text": "what we're doing is important",
+    "target_text": "जो हम कर रहे हैं वो ज़रूरी है।",
+    "target_text_roman": "jo ham kar rahe hain vo zaroori hai."
+   },
+   "expect": {
+    "known_text": "we need to change",
+    "target_text": "हमें बदलना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0104L02U02",
+   "set": {
+    "known_text": "what we're doing is good",
+    "target_text": "जो हम कर रहे हैं वो अच्छा है।",
+    "target_text_roman": "jo ham kar rahe hain vo achchha hai."
+   },
+   "expect": {
+    "known_text": "I need to change this",
+    "target_text": "मुझे यह बदलना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0104L02U03",
+   "set": {
+    "known_text": "what we're doing is difficult",
+    "target_text": "जो हम कर रहे हैं वो मुश्किल है।",
+    "target_text_roman": "jo ham kar rahe hain vo mushkil hai."
+   },
+   "expect": {
+    "known_text": "it's possible to change",
+    "target_text": "बदलना संभव है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0104L02U04",
+   "set": {
+    "known_text": "so what we're doing is interesting",
+    "target_text": "तो जो हम कर रहे हैं वो दिलचस्प है।",
+    "target_text_roman": "to jo ham kar rahe hain vo dilchasp hai."
+   },
+   "expect": {
+    "known_text": "so change this",
+    "target_text": "तो यह बदलना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0104L02U05",
+   "set": {
+    "known_text": "or what we're doing is useful",
+    "target_text": "या जो हम कर रहे हैं वो फायदेमंद है।",
+    "target_text_roman": "ya jo ham kar rahe hain vo faaydemand hai."
+   },
+   "expect": {
+    "known_text": "or it's important to change",
+    "target_text": "या बदलना ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0104L02B01",
+   "set": {
+    "known_text": "what we're doing",
+    "target_text": "जो हम कर रहे हैं",
+    "target_text_roman": "jo ham kar rahe hain"
+   },
+   "expect": {
+    "known_text": "change",
+    "target_text": "बदलना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0104L02B02",
+   "set": {
+    "known_text": "we're doing",
+    "target_text": "हम कर रहे हैं",
+    "target_text_roman": "ham kar rahe hain"
+   },
+   "expect": {
+    "known_text": "need to change",
+    "target_text": "बदलना है।"
+   }
+  }
+ ]
+}

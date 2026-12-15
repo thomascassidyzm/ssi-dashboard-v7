@@ -1,0 +1,277 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0065L03",
+   "set": {
+    "known_text": "to test",
+    "target_text": "परखने",
+    "target_text_roman": "parakhne"
+   },
+   "expect": {
+    "known_text": "to test",
+    "target_text": "परखना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0065L03U01",
+   "set": {
+    "known_text": "he took time to test",
+    "target_text": "उसने परखने के लिए समय लिया।",
+    "target_text_roman": "usne parakhne ke liye samay liya."
+   },
+   "expect": {
+    "known_text": "he wanted to test himself",
+    "target_text": "वो ख़ुद परखना चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0065L03U02",
+   "set": {
+    "known_text": "it's time to test",
+    "target_text": "परखने का समय है।",
+    "target_text_roman": "parakhne ka samay hai."
+   },
+   "expect": {
+    "known_text": "I think testing is useful",
+    "target_text": "मुझे लगता है कि परखना फायदेमंद है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0065L03U03",
+   "set": {
+    "known_text": "or I need to test it",
+    "target_text": "या मुझे इसे परखने की ज़रूरत है।",
+    "target_text_roman": "ya mujhe ise parakhne ki zaroorat hai."
+   },
+   "expect": {
+    "known_text": "or I want to test it carefully",
+    "target_text": "या ध्यान से परखना चाहता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0065L03U04",
+   "set": {
+    "known_text": "I need time to test",
+    "target_text": "मुझे परखने के लिए समय चाहिए।",
+    "target_text_roman": "mujhe parakhne ke liye samay chahiye."
+   },
+   "expect": {
+    "known_text": "I started testing carefully",
+    "target_text": "मैंने ध्यान से परखना शुरू किया।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0065L03U05",
+   "set": {
+    "known_text": "do you need to test it?",
+    "target_text": "क्या आपको इसे परखने की ज़रूरत है?",
+    "target_text_roman": "kya aapko ise parakhne ki zaroorat hai?"
+   },
+   "expect": {
+    "known_text": "it's important to test",
+    "target_text": "परखना ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0065L03B01",
+   "set": {
+    "known_text": "to test",
+    "target_text": "परखने",
+    "target_text_roman": "parakhne"
+   },
+   "expect": {
+    "known_text": "to test",
+    "target_text": "परखना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0065L03B02",
+   "set": {
+    "known_text": "time to test",
+    "target_text": "परखने का समय",
+    "target_text_roman": "parakhne ka samay"
+   },
+   "expect": {
+    "known_text": "test yourself",
+    "target_text": "ख़ुद परखना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0065L03B03",
+   "set": {
+    "known_text": "in order to test",
+    "target_text": "परखने के लिए",
+    "target_text_roman": "parakhne ke liye"
+   },
+   "expect": {
+    "known_text": "test carefully",
+    "target_text": "ध्यान से परखना"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0074L01",
+   "set": {
+    "known_text": "to understand",
+    "target_text": "समझने",
+    "target_text_roman": "samajhne"
+   },
+   "expect": {
+    "known_text": "to grasp",
+    "target_text": "समझना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0074L01U01",
+   "set": {
+    "known_text": "he helped me to understand",
+    "target_text": "उसने मुझे समझने में मदद की।",
+    "target_text_roman": "usne mujhe samajhne mein madad ki."
+   },
+   "expect": {
+    "known_text": "he wanted to grasp it",
+    "target_text": "वो समझना चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0074L01U02",
+   "set": {
+    "known_text": "it takes time to understand",
+    "target_text": "समझने में समय लगता है।",
+    "target_text_roman": "samajhne mein samay lagta hai."
+   },
+   "expect": {
+    "known_text": "I think grasping is useful",
+    "target_text": "मुझे लगता है कि समझना फायदेमंद है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0074L01U03",
+   "set": {
+    "known_text": "or I need time to understand",
+    "target_text": "या मुझे समझने के लिए समय चाहिए।",
+    "target_text_roman": "ya mujhe samajhne ke liye samay chahiye."
+   },
+   "expect": {
+    "known_text": "or I want to understand it carefully",
+    "target_text": "या ध्यान से समझना चाहता हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0074L01U04",
+   "set": {
+    "known_text": "I started to understand",
+    "target_text": "मैं समझने लगा।",
+    "target_text_roman": "main samajhne laga."
+   },
+   "expect": {
+    "known_text": "I started grasping carefully",
+    "target_text": "मैंने ध्यान से समझना शुरू किया।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0074L01U05",
+   "set": {
+    "known_text": "you need to understand",
+    "target_text": "आपको समझने की ज़रूरत है।",
+    "target_text_roman": "aapko samajhne ki zaroorat hai."
+   },
+   "expect": {
+    "known_text": "it's important to grasp",
+    "target_text": "समझना ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0074L01B01",
+   "set": {
+    "known_text": "to understand",
+    "target_text": "समझने",
+    "target_text_roman": "samajhne"
+   },
+   "expect": {
+    "known_text": "to grasp",
+    "target_text": "समझना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0074L01B02",
+   "set": {
+    "known_text": "help me to understand",
+    "target_text": "मुझे समझने में मदद",
+    "target_text_roman": "mujhe samajhne mein madad"
+   },
+   "expect": {
+    "known_text": "grasp carefully",
+    "target_text": "ध्यान से समझना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0074L01B03",
+   "set": {
+    "known_text": "in understanding",
+    "target_text": "समझने में",
+    "target_text_roman": "samajhne mein"
+   },
+   "expect": {
+    "known_text": "grasp words",
+    "target_text": "शब्द समझना"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0083L03",
+   "set": {
+    "known_text": "said",
+    "target_text": "कहा।",
+    "target_text_roman": "kaha."
+   },
+   "expect": {
+    "known_text": "said",
+    "target_text": "कही।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L03B01",
+   "set": {
+    "known_text": "said",
+    "target_text": "कहा।",
+    "target_text_roman": "kaha."
+   },
+   "expect": {
+    "known_text": "said",
+    "target_text": "कही।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L03B03",
+   "set": {
+    "known_text": "said something",
+    "target_text": "कुछ कहा।",
+    "target_text_roman": "kuchh kaha."
+   },
+   "expect": {
+    "known_text": "something said",
+    "target_text": "कुछ कही।"
+   }
+  }
+ ]
+}

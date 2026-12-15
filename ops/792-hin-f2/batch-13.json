@@ -1,0 +1,251 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0248L02",
+   "set": {
+    "known_text": "my money",
+    "target_text": "अपने पैसे",
+    "target_text_roman": "apne paise"
+   },
+   "expect": {
+    "known_text": "money",
+    "target_text": "पैसा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02U01",
+   "set": {
+    "known_text": "I need my money",
+    "target_text": "मुझे अपने पैसे चाहिए।",
+    "target_text_roman": "mujhe apne paise chahiye."
+   },
+   "expect": {
+    "known_text": "so money is important",
+    "target_text": "तो पैसा ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02U02",
+   "set": {
+    "known_text": "I thought about my money",
+    "target_text": "मैंने अपने पैसे के बारे में सोचा।",
+    "target_text_roman": "mainne apne paise ke baare mein socha."
+   },
+   "expect": {
+    "known_text": "money is fine",
+    "target_text": "पैसा ठीक है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02U03",
+   "set": {
+    "known_text": "I'm looking for my money",
+    "target_text": "मैं अपने पैसे ढूँढ रहा हूँ।",
+    "target_text_roman": "main apne paise dhoondh raha hoon."
+   },
+   "expect": {
+    "known_text": "money is good",
+    "target_text": "पैसा अच्छा है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02U04",
+   "set": {
+    "known_text": "I want to find my money",
+    "target_text": "मैं अपने पैसे ढूँढना चाहता हूँ।",
+    "target_text_roman": "main apne paise dhoondhna chahta hoon."
+   },
+   "expect": {
+    "known_text": "is money needed?",
+    "target_text": "क्या पैसा ज़रूरी है?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02U05",
+   "set": {
+    "known_text": "I can't find my money",
+    "target_text": "मैं अपने पैसे नहीं ढूँढ पा रहा।",
+    "target_text_roman": "main apne paise nahin dhoondh pa raha."
+   },
+   "expect": {
+    "known_text": "money is possible",
+    "target_text": "पैसा संभव है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02U06",
+   "set": {
+    "known_text": "I left my money here",
+    "target_text": "मैंने अपने पैसे यहाँ छोड़े।",
+    "target_text_roman": "mainne apne paise yahaan chhode."
+   },
+   "expect": {
+    "known_text": "money is here",
+    "target_text": "पैसा यहाँ है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02B01",
+   "set": {
+    "known_text": "my money",
+    "target_text": "अपने पैसे",
+    "target_text_roman": "apne paise"
+   },
+   "expect": {
+    "known_text": "money",
+    "target_text": "पैसा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02B02",
+   "set": {
+    "known_text": "want my money",
+    "target_text": "अपने पैसे चाहता हूँ",
+    "target_text_roman": "apne paise chahta hoon"
+   },
+   "expect": {
+    "known_text": "some money",
+    "target_text": "थोड़ा पैसा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0248L02B03",
+   "set": {
+    "known_text": "I want my money",
+    "target_text": "मैं अपने पैसे चाहता हूँ।",
+    "target_text_roman": "main apne paise chahta hoon."
+   },
+   "expect": {
+    "known_text": "so money",
+    "target_text": "तो पैसा"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0253L03",
+   "set": {
+    "known_text": "ready",
+    "target_text": "तैयार",
+    "target_text_roman": "taiyaar"
+   },
+   "expect": {
+    "known_text": "I'll go",
+    "target_text": "जाऊँगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0253L03U01",
+   "set": {
+    "known_text": "are you ready?",
+    "target_text": "क्या आप तैयार हैं?",
+    "target_text_roman": "kya aap taiyaar hain?"
+   },
+   "expect": {
+    "known_text": "where will I go?",
+    "target_text": "मैं कहाँ जाऊँगा?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0253L03U02",
+   "set": {
+    "known_text": "I'm not ready",
+    "target_text": "मैं तैयार नहीं हूँ।",
+    "target_text_roman": "main taiyaar nahin hoon."
+   },
+   "expect": {
+    "known_text": "when will I go?",
+    "target_text": "मैं कब जाऊँगा?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0253L03U03",
+   "set": {
+    "known_text": "so are you ready?",
+    "target_text": "तो क्या आप तैयार हैं?",
+    "target_text_roman": "to kya aap taiyaar hain?"
+   },
+   "expect": {
+    "known_text": "so where will I go?",
+    "target_text": "तो मैं कहाँ जाऊँगा?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0253L03U04",
+   "set": {
+    "known_text": "is he ready?",
+    "target_text": "क्या वो तैयार है?",
+    "target_text_roman": "kya vo taiyaar hai?"
+   },
+   "expect": {
+    "known_text": "will I go there?",
+    "target_text": "क्या मैं वहाँ जाऊँगा?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0253L03U06",
+   "set": {
+    "known_text": "I'm ready now",
+    "target_text": "मैं अब तैयार हूँ।",
+    "target_text_roman": "main ab taiyaar hoon."
+   },
+   "expect": {
+    "known_text": "where will I go tomorrow?",
+    "target_text": "मैं कल कहाँ जाऊँगा?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0253L03B01",
+   "set": {
+    "known_text": "ready",
+    "target_text": "तैयार",
+    "target_text_roman": "taiyaar"
+   },
+   "expect": {
+    "known_text": "I'll go",
+    "target_text": "जाऊँगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0253L03B02",
+   "set": {
+    "known_text": "I'm ready",
+    "target_text": "मैं तैयार हूँ।",
+    "target_text_roman": "main taiyaar hoon."
+   },
+   "expect": {
+    "known_text": "I will go",
+    "target_text": "मैं जाऊँगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0253L03B03",
+   "set": {
+    "known_text": "so I'm ready",
+    "target_text": "तो मैं तैयार हूँ।",
+    "target_text_roman": "to main taiyaar hoon."
+   },
+   "expect": {
+    "known_text": "so I will go",
+    "target_text": "तो मैं जाऊँगा"
+   }
+  }
+ ]
+}

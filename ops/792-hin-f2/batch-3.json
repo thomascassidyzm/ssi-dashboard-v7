@@ -1,0 +1,249 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0083L04",
+   "set": {
+    "known_text": "with what",
+    "target_text": "इस बात से",
+    "target_text_roman": "is baat se"
+   },
+   "expect": {
+    "known_text": "your word",
+    "target_text": "आपकी बात"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04U01",
+   "set": {
+    "known_text": "I agree with what you said about your friend",
+    "target_text": "मैं इस बात से सहमत हूँ जो आपने अपने दोस्त के बारे में कहा।",
+    "target_text_roman": "main is baat se sahmat hoon jo aapne apne dost ke baare mein kaha."
+   },
+   "expect": {
+    "known_text": "I agree with what you said about your friend",
+    "target_text": "मैं आपकी बात से सहमत हूँ जो आपने अपने दोस्त के बारे में कही।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04U02",
+   "set": {
+    "known_text": "I agree with what you said",
+    "target_text": "मैं इस बात से सहमत हूँ जो आपने कहा।",
+    "target_text_roman": "main is baat se sahmat hoon jo aapne kaha."
+   },
+   "expect": {
+    "known_text": "I agree with your words",
+    "target_text": "मैं आपकी बात से सहमत हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04U03",
+   "set": {
+    "known_text": "he agreed with what I said",
+    "target_text": "वो इस बात से सहमत था जो मैंने कहा।",
+    "target_text_roman": "vo is baat se sahmat tha jo mainne kaha."
+   },
+   "expect": {
+    "known_text": "I think your words are useful",
+    "target_text": "मुझे लगता है कि आपकी बात फायदेमंद है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04U04",
+   "set": {
+    "known_text": "he agreed with what you said",
+    "target_text": "वो इस बात से सहमत था जो आपने कहा।",
+    "target_text_roman": "vo is baat se sahmat tha jo aapne kaha."
+   },
+   "expect": {
+    "known_text": "he agreed with your words",
+    "target_text": "वो आपकी बात से सहमत था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04U05",
+   "set": {
+    "known_text": "or I don't agree with what he said",
+    "target_text": "या मैं इस बात से सहमत नहीं हूँ जो उसने कहा।",
+    "target_text_roman": "ya main is baat se sahmat nahin hoon jo usne kaha."
+   },
+   "expect": {
+    "known_text": "or I agree with your words about this",
+    "target_text": "या मैं दोस्त के बारे में आपकी बात से सहमत हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04B01",
+   "set": {
+    "known_text": "with what",
+    "target_text": "इस बात से",
+    "target_text_roman": "is baat se"
+   },
+   "expect": {
+    "known_text": "your word",
+    "target_text": "आपकी बात"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04B02",
+   "set": {
+    "known_text": "agree with what",
+    "target_text": "इस बात से सहमत",
+    "target_text_roman": "is baat se sahmat"
+   },
+   "expect": {
+    "known_text": "agree with your words",
+    "target_text": "आपकी बात से सहमत"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04B03",
+   "set": {
+    "known_text": "I agree with what",
+    "target_text": "मैं इस बात से सहमत हूँ",
+    "target_text_roman": "main is baat se sahmat hoon"
+   },
+   "expect": {
+    "known_text": "I agree with your words",
+    "target_text": "आपकी बात से सहमत हूँ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04C01",
+   "set": {
+    "known_text": "this",
+    "target_text": "इस",
+    "target_text_roman": "is"
+   },
+   "expect": {
+    "known_text": "your",
+    "target_text": "आपकी"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0083L04C02",
+   "set": {
+    "known_text": "matter"
+   },
+   "expect": {
+    "known_text": "word",
+    "target_text": "बात"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0093L01",
+   "set": {
+    "known_text": "to go",
+    "target_text": "जाने",
+    "target_text_roman": "jaane"
+   },
+   "expect": {
+    "known_text": "to go",
+    "target_text": "जाना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0093L01U01",
+   "set": {
+    "known_text": "it's time to go",
+    "target_text": "जाने का समय है।",
+    "target_text_roman": "jaane ka samay hai."
+   },
+   "expect": {
+    "known_text": "I want to go",
+    "target_text": "मैं जाना चाहूँगा।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0093L01U02",
+   "set": {
+    "known_text": "it's not time to go",
+    "target_text": "जाने का समय नहीं है।",
+    "target_text_roman": "jaane ka samay nahin hai."
+   },
+   "expect": {
+    "known_text": "it's possible to go",
+    "target_text": "जाना संभव है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0093L01U03",
+   "set": {
+    "known_text": "I'm thinking of going",
+    "target_text": "मैं जाने की सोच रहा हूँ।",
+    "target_text_roman": "main jaane ki soch raha hoon."
+   },
+   "expect": {
+    "known_text": "it's not difficult to go",
+    "target_text": "जाना मुश्किल नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0093L01U04",
+   "set": {
+    "known_text": "is it time to go?",
+    "target_text": "क्या जाने का समय है?",
+    "target_text_roman": "kya jaane ka samay hai?"
+   },
+   "expect": {
+    "known_text": "unfortunately I can't go",
+    "target_text": "दुर्भाग्य से जाना संभव नहीं है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0093L01U05",
+   "set": {
+    "known_text": "so it's time to go",
+    "target_text": "तो जाने का समय है।",
+    "target_text_roman": "to jaane ka samay hai."
+   },
+   "expect": {
+    "known_text": "or it's important to go",
+    "target_text": "या जाना ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0093L01B01",
+   "set": {
+    "known_text": "to go",
+    "target_text": "जाने",
+    "target_text_roman": "jaane"
+   },
+   "expect": {
+    "known_text": "go",
+    "target_text": "जाना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0093L01B02",
+   "set": {
+    "known_text": "time to go",
+    "target_text": "जाने का समय",
+    "target_text_roman": "jaane ka samay"
+   },
+   "expect": {
+    "known_text": "need to go",
+    "target_text": "जाना है।"
+   }
+  }
+ ]
+}

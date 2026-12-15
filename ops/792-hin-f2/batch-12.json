@@ -1,0 +1,212 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0235L02",
+   "set": {
+    "known_text": "I met someone",
+    "target_text": "मैं किसी ऐसे से मिला",
+    "target_text_roman": "main kisi aise se mila"
+   },
+   "expect": {
+    "known_text": "happened",
+    "target_text": "हुई"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0235L02U01",
+   "set": {
+    "known_text": "I met someone who said that he wanted to tell you something",
+    "target_text": "मैं किसी ऐसे से मिला जिसने कहा कि वो आपको कुछ बताना चाहता था।",
+    "target_text_roman": "main kisi aise se mila jisne kaha ki vo aapko kuchh bataana chahta tha."
+   },
+   "expect": {
+    "known_text": "I met someone who said that he wanted to tell you something",
+    "target_text": "मेरी मुलाकात किसी ऐसे से हुई जिसने कहा कि वो आपको कुछ बताना चाहता है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0235L02U02",
+   "set": {
+    "known_text": "did you meet him?",
+    "target_text": "क्या आप उससे मिले?",
+    "target_text_roman": "kya aap usse mile?"
+   },
+   "expect": {
+    "known_text": "did a meeting happen?",
+    "target_text": "क्या मुलाकात हुई?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0235L02U05",
+   "set": {
+    "known_text": "I met him here",
+    "target_text": "मैं यहाँ उससे मिला।",
+    "target_text_roman": "main yahaan usse mila."
+   },
+   "expect": {
+    "known_text": "did this meeting happen here?",
+    "target_text": "क्या यहाँ मुलाकात हुई?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0235L02B01",
+   "set": {
+    "known_text": "I met someone",
+    "target_text": "मैं किसी ऐसे से मिला",
+    "target_text_roman": "main kisi aise se mila"
+   },
+   "expect": {
+    "known_text": "happened",
+    "target_text": "हुई"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0235L02B02",
+   "set": {
+    "known_text": "I met you",
+    "target_text": "मैं आपसे मिला",
+    "target_text_roman": "main aapse mila"
+   },
+   "expect": {
+    "known_text": "meeting happened",
+    "target_text": "मुलाकात हुई"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0235L02B03",
+   "set": {
+    "known_text": "I met someone who",
+    "target_text": "मैं किसी ऐसे से मिला जिसने",
+    "target_text_roman": "main kisi aise se mila jisne"
+   },
+   "expect": {
+    "known_text": "so meeting happened",
+    "target_text": "तो मुलाकात हुई"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0244L02",
+   "set": {
+    "known_text": "a lot",
+    "target_text": "बहुत कुछ",
+    "target_text_roman": "bahut kuchh"
+   },
+   "expect": {
+    "known_text": "just",
+    "target_text": "ही"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0244L02U01",
+   "set": {
+    "known_text": "I've already done a lot",
+    "target_text": "मैंने पहले से बहुत कुछ किया है।",
+    "target_text_roman": "mainne pahle se bahut kuchh kiya hai."
+   },
+   "expect": {
+    "known_text": "so it's already fine",
+    "target_text": "तो पहले से ही ठीक है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0244L02U02",
+   "set": {
+    "known_text": "I want to say a lot",
+    "target_text": "मैं बहुत कुछ कहना चाहता हूँ।",
+    "target_text_roman": "main bahut kuchh kahna chahta hoon."
+   },
+   "expect": {
+    "known_text": "it's already important",
+    "target_text": "पहले से ही ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0244L02U03",
+   "set": {
+    "known_text": "there's a lot here",
+    "target_text": "यहाँ बहुत कुछ है।",
+    "target_text_roman": "yahaan bahut kuchh hai."
+   },
+   "expect": {
+    "known_text": "it's already here",
+    "target_text": "पहले से ही यहाँ है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0244L02U04",
+   "set": {
+    "known_text": "I already know a lot",
+    "target_text": "मैं पहले से बहुत कुछ जानता हूँ।",
+    "target_text_roman": "main pahle se bahut kuchh jaanta hoon."
+   },
+   "expect": {
+    "known_text": "it's already good",
+    "target_text": "पहले से ही अच्छा है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0244L02U05",
+   "set": {
+    "known_text": "he did a lot",
+    "target_text": "उसने बहुत कुछ किया।",
+    "target_text_roman": "usne bahut kuchh kiya."
+   },
+   "expect": {
+    "known_text": "it's already possible",
+    "target_text": "पहले से ही संभव है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0244L02B01",
+   "set": {
+    "known_text": "a lot",
+    "target_text": "बहुत कुछ",
+    "target_text_roman": "bahut kuchh"
+   },
+   "expect": {
+    "known_text": "just",
+    "target_text": "ही"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0244L02B02",
+   "set": {
+    "known_text": "a lot already",
+    "target_text": "पहले से बहुत कुछ",
+    "target_text_roman": "pahle se bahut kuchh"
+   },
+   "expect": {
+    "known_text": "from before indeed",
+    "target_text": "पहले से ही"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0244L02B03",
+   "set": {
+    "known_text": "I know a lot",
+    "target_text": "मैं बहुत कुछ जानता हूँ।",
+    "target_text_roman": "main bahut kuchh jaanta hoon."
+   },
+   "expect": {
+    "known_text": "or indeed",
+    "target_text": "या ही"
+   }
+  }
+ ]
+}

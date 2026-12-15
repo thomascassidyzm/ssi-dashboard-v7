@@ -1,0 +1,279 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0310L01B01",
+   "set": {
+    "target_text": "इस बारे में लिख सकती है"
+   },
+   "expect": {
+    "known_text": "she could write about that",
+    "target_text": "उसके बारे में लिख सकती है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0311L03U02",
+   "set": {
+    "target_text": "किताब ख़त्म करने के बाद कहानी पर यक़ीन नहीं कर सका।"
+   },
+   "expect": {
+    "known_text": "after finishing the book he couldn't believe the story",
+    "target_text": "किताब ख़त्म होने के बाद कहानी पर यक़ीन नहीं कर सका।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0313L01U05",
+   "set": {
+    "target_text": "पाँचों ने कल रात इस बारे में क्यों सुना"
+   },
+   "expect": {
+    "known_text": "why did all five hear about that last night",
+    "target_text": "पाँचों ने कल रात उसके बारे में क्यों सुना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0323L01U06",
+   "set": {
+    "target_text": "काम ख़त्म करने के बाद उसकी बहन स्कूल जाएगी।"
+   },
+   "expect": {
+    "known_text": "after finishing work his sister will go to school",
+    "target_text": "काम ख़त्म होने के बाद उसकी बहन स्कूल जाएगी।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0327L02U02",
+   "set": {
+    "target_text": "इस बारे में विचार पेश करना नहीं चाहती।"
+   },
+   "expect": {
+    "known_text": "she doesn't want to offer an idea about that",
+    "target_text": "उसके बारे में विचार पेश करना नहीं चाहती।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0328L01B04",
+   "set": {
+    "target_text": "ख़त्म करने के बाद उसे करना चाहिए"
+   },
+   "expect": {
+    "known_text": "after finishing she ought to",
+    "target_text": "ख़त्म होने के बाद उसे करना चाहिए"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0334L01U05",
+   "set": {
+    "target_text": "आपके साथ बिल्ली ढूँढ सकूँगा।"
+   },
+   "expect": {
+    "known_text": "I'll be able to search for the cat with you",
+    "target_text": "आपके साथ बिल्ली ढूंढ सकूँगा।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0346L01B03",
+   "set": {
+    "target_text": "इस बारे में उसे पता चले"
+   },
+   "expect": {
+    "known_text": "her to know about that",
+    "target_text": "उसके बारे में उसे पता चले"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0346L01U02",
+   "set": {
+    "target_text": "नहीं चाहूँगा कि इस बारे में उसे पता चले"
+   },
+   "expect": {
+    "known_text": "i wouldn't like her to know about that",
+    "target_text": "नहीं चाहूँगा कि उसके बारे में उसे पता चले"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0367L01B02",
+   "set": {
+    "target_text": "इस बारे में किसी ने मुझे नहीं बताया"
+   },
+   "expect": {
+    "known_text": "nobody told me about that",
+    "target_text": "उसके बारे में किसी ने मुझे नहीं बताया"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0384L01B02",
+   "set": {
+    "target_text": "इस बारे में सहमत नहीं हो सका"
+   },
+   "expect": {
+    "known_text": "couldn't agree about that",
+    "target_text": "उसके बारे में सहमत नहीं हो सका"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0414L03U05",
+   "set": {
+    "target_text": "ख़त्म करने के बाद कृपया सीधे घर जाना"
+   },
+   "expect": {
+    "known_text": "after finishing please go straight home",
+    "target_text": "ख़त्म होने के बाद कृपया सीधे घर जाना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0437L02B03",
+   "set": {
+    "target_text": "इस बारे में जितना हो सके उतना जानना"
+   },
+   "expect": {
+    "known_text": "to know as much as possible about that",
+    "target_text": "उसके बारे में जितना हो सके उतना जानना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0437L02U01",
+   "set": {
+    "target_text": "मुझे लगता है कि इस बारे में जितना हो सके उतना जानना अच्छा होगा"
+   },
+   "expect": {
+    "known_text": "i think that it would be nice to know as much as possible about that",
+    "target_text": "मुझे लगता है कि उसके बारे में जितना हो सके उतना जानना अच्छा होगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0457L02U04",
+   "set": {
+    "target_text": "अलग-अलग क्षेत्रों को और ज़्यादा कुशलता से बेचने की ज़रूरत है"
+   },
+   "expect": {
+    "known_text": "different areas need to sell more efficiently",
+    "target_text": "अलग-अलग क्षेत्रों को और अधिक कुशलता से बेचने की ज़रूरत है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0489L02U05",
+   "set": {
+    "target_text": "और ज़्यादा कुशलता से नहीं बनाते"
+   },
+   "expect": {
+    "known_text": "you don't make it more efficiently",
+    "target_text": "और अधिक कुशलता से नहीं बनाते"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0496L01U05",
+   "set": {
+    "target_text": "सच में और ज़्यादा कुशलता से किया जा सकता है"
+   },
+   "expect": {
+    "known_text": "it really could be done more efficiently",
+    "target_text": "सच में और अधिक कुशलता से किया जा सकता है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0518L02U01",
+   "set": {
+    "target_text": "कल्पना नहीं कर सकता था कि और ज़्यादा कुशलता से किया जा सकता है"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine that it could be done more efficiently",
+    "target_text": "कल्पना नहीं कर सकता था कि और अधिक कुशलता से किया जा सकता है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0520L02U01",
+   "set": {
+    "target_text": "युद्ध के दौरान पूरे परिवार ने इस बारे में सुना"
+   },
+   "expect": {
+    "known_text": "during the war the whole family heard about that",
+    "target_text": "युद्ध के दौरान पूरे परिवार ने उसके बारे में सुना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0520L02U06",
+   "set": {
+    "target_text": "मुझे नहीं लगा पूरे परिवार ने इस बारे में सुना"
+   },
+   "expect": {
+    "known_text": "i didn't think the whole family heard about that",
+    "target_text": "मुझे नहीं लगा पूरे परिवार ने उसके बारे में सुना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0522L01U02",
+   "set": {
+    "target_text": "चलिए मान लेते हैं क्योंकि इस बारे में सोचने में कोई फायदा नहीं"
+   },
+   "expect": {
+    "known_text": "let's agree because there's no point in thinking about that",
+    "target_text": "चलिए मान लेते हैं क्योंकि उसके बारे में सोचने में कोई फायदा नहीं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0565L02B02",
+   "set": {
+    "target_text": "इस बारे में सोचता"
+   },
+   "expect": {
+    "known_text": "i'd have thought about that",
+    "target_text": "उसके बारे में सोचता"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0565L02U01",
+   "set": {
+    "target_text": "इस बारे में कभी नहीं सोचता"
+   },
+   "expect": {
+    "known_text": "i'd never have thought about that",
+    "target_text": "उसके बारे में कभी नहीं सोचता"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0565L02U03",
+   "set": {
+    "target_text": "इस बारे में सोचता लेकिन मुझे नहीं पता था"
+   },
+   "expect": {
+    "known_text": "i'd have thought about that but i didn't know",
+    "target_text": "उसके बारे में सोचता लेकिन मुझे नहीं पता था"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0565L02U04",
+   "set": {
+    "target_text": "बहाना देने की बजाय इस बारे में सोचता"
+   },
+   "expect": {
+    "known_text": "instead of giving an excuse i'd have thought about that",
+    "target_text": "बहाना देने की बजाय उसके बारे में सोचता"
+   }
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0127L02",
+   "set": {
+    "known_text": "that's why",
+    "target_text": "इसीलिए",
+    "target_text_roman": "isiliye"
+   },
+   "expect": {
+    "known_text": "that's why",
+    "target_text": "इसलिए"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L02U01",
+   "set": {
+    "known_text": "that isn't why I wanted to see you",
+    "target_text": "इसीलिए मैं आपसे मिलना नहीं चाहता था।",
+    "target_text_roman": "isiliye main aapse milna nahin chahta tha."
+   },
+   "expect": {
+    "known_text": "that isn't why I wanted to see you",
+    "target_text": "मैं आपको देखना इसलिए नहीं चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L02U02",
+   "set": {
+    "known_text": "that's why I wanted to see you",
+    "target_text": "इसीलिए मैं आपसे मिलना चाहता था।",
+    "target_text_roman": "isiliye main aapse milna chahta tha."
+   },
+   "expect": {
+    "known_text": "that's why I wanted to see you",
+    "target_text": "मैं आपको देखना इसलिए चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L02U03",
+   "set": {
+    "known_text": "that's why I did it",
+    "target_text": "इसीलिए मैंने किया।",
+    "target_text_roman": "isiliye mainne kiya."
+   },
+   "expect": {
+    "known_text": "that's why I did it",
+    "target_text": "मैंने इसलिए किया।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L02U05",
+   "set": {
+    "known_text": "or that's why he said it",
+    "target_text": "या इसीलिए उसने कहा।",
+    "target_text_roman": "ya isiliye usne kaha."
+   },
+   "expect": {
+    "known_text": "or that's why he said it",
+    "target_text": "या उसने इसलिए कहा।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L02B01",
+   "set": {
+    "known_text": "that's why",
+    "target_text": "इसीलिए",
+    "target_text_roman": "isiliye"
+   },
+   "expect": {
+    "known_text": "that's why",
+    "target_text": "इसलिए"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L02B02",
+   "set": {
+    "known_text": "that's why not",
+    "target_text": "इसीलिए नहीं",
+    "target_text_roman": "isiliye nahin"
+   },
+   "expect": {
+    "known_text": "not because of this",
+    "target_text": "इसलिए नहीं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L02B03",
+   "set": {
+    "known_text": "that's why I didn't want",
+    "target_text": "इसीलिए नहीं चाहता था",
+    "target_text_roman": "isiliye nahin chahta tha"
+   },
+   "expect": {
+    "known_text": "that isn't why I wanted",
+    "target_text": "इसलिए नहीं चाहता था"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0131L01",
+   "set": {
+    "known_text": "too many",
+    "target_text": "बहुत सारे",
+    "target_text_roman": "bahut saare"
+   },
+   "expect": {
+    "known_text": "too much",
+    "target_text": "ज़्यादा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0131L01U01",
+   "set": {
+    "known_text": "there are too many ideas",
+    "target_text": "बहुत सारे विचार हैं।",
+    "target_text_roman": "bahut saare vichaar hain."
+   },
+   "expect": {
+    "known_text": "there are too many ideas",
+    "target_text": "बहुत ज़्यादा विचार हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0131L01U03",
+   "set": {
+    "known_text": "so there are too many",
+    "target_text": "तो बहुत सारे हैं।",
+    "target_text_roman": "to bahut saare hain."
+   },
+   "expect": {
+    "known_text": "so there are too many",
+    "target_text": "तो बहुत ज़्यादा हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0131L01U04",
+   "set": {
+    "known_text": "or there are too many ideas",
+    "target_text": "या बहुत सारे विचार हैं।",
+    "target_text_roman": "ya bahut saare vichaar hain."
+   },
+   "expect": {
+    "known_text": "or there are too many ideas",
+    "target_text": "या बहुत ज़्यादा विचार हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0131L01U05",
+   "set": {
+    "known_text": "too many ideas are odd",
+    "target_text": "बहुत सारे विचार अजीब हैं।",
+    "target_text_roman": "bahut saare vichaar ajeeb hain."
+   },
+   "expect": {
+    "known_text": "too many ideas are odd",
+    "target_text": "बहुत ज़्यादा विचार अजीब हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0131L01B01",
+   "set": {
+    "known_text": "too many",
+    "target_text": "बहुत सारे",
+    "target_text_roman": "bahut saare"
+   },
+   "expect": {
+    "known_text": "too much",
+    "target_text": "ज़्यादा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0131L01B02",
+   "set": {
+    "known_text": "too many ideas",
+    "target_text": "बहुत सारे विचार",
+    "target_text_roman": "bahut saare vichaar"
+   },
+   "expect": {
+    "known_text": "too many ideas",
+    "target_text": "बहुत ज़्यादा विचार"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0131L01B03",
+   "set": {
+    "known_text": "too many ideas in mind",
+    "target_text": "दिमाग में बहुत सारे विचार",
+    "target_text_roman": "dimaag mein bahut saare vichaar"
+   },
+   "expect": {
+    "known_text": "too many ideas in mind",
+    "target_text": "दिमाग में बहुत ज़्यादा विचार"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0137L02",
+   "set": {
+    "known_text": "than being",
+    "target_text": "होने से",
+    "target_text_roman": "hone se"
+   },
+   "expect": {
+    "known_text": "be",
+    "target_text": "होना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0137L02U03",
+   "set": {
+    "known_text": "or more than being ready",
+    "target_text": "या तैयार होने से ज़्यादा",
+    "target_text_roman": "ya taiyaar hone se zyaada"
+   },
+   "expect": {
+    "known_text": "or being possible",
+    "target_text": "या होना संभव है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0137L02B01",
+   "set": {
+    "known_text": "than being",
+    "target_text": "होने से",
+    "target_text_roman": "hone se"
+   },
+   "expect": {
+    "known_text": "be",
+    "target_text": "होना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0137L02B02",
+   "set": {
+    "known_text": "than being important",
+    "target_text": "ज़रूरी होने से",
+    "target_text_roman": "zaroori hone se"
+   },
+   "expect": {
+    "known_text": "being important",
+    "target_text": "होना ज़रूरी है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0137L02B03",
+   "set": {
+    "known_text": "than being ready",
+    "target_text": "तैयार होने से",
+    "target_text_roman": "taiyaar hone se"
+   },
+   "expect": {
+    "known_text": "being possible",
+    "target_text": "होना संभव है"
+   }
+  }
+ ]
+}

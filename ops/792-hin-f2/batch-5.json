@@ -1,0 +1,329 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0110L02",
+   "set": {
+    "known_text": "after we finish",
+    "target_text": "ख़त्म करने के बाद",
+    "target_text_roman": "khatm karne ke baad"
+   },
+   "expect": {
+    "known_text": "after finishing",
+    "target_text": "ख़त्म होने के बाद"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02U01",
+   "set": {
+    "known_text": "we're friends, and after we finish I'd like to relax",
+    "target_text": "हम दोस्त हैं, और ख़त्म करने के बाद मैं आराम करना चाहूँगा।",
+    "target_text_roman": "ham dost hain, aur khatm karne ke baad main aaraam karna chahoonga."
+   },
+   "expect": {
+    "known_text": "we're friends, and after we finish I'd like to relax",
+    "target_text": "हम दोस्त हैं, और ख़त्म होने के बाद मैं आराम करना चाहूँगा।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02U02",
+   "set": {
+    "known_text": "after we finish I'd like to rest",
+    "target_text": "ख़त्म करने के बाद मैं आराम करना चाहूँगा।",
+    "target_text_roman": "khatm karne ke baad main aaraam karna chahoonga."
+   },
+   "expect": {
+    "known_text": "after finishing I'd like to rest",
+    "target_text": "ख़त्म होने के बाद मैं आराम करना चाहूँगा।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02U03",
+   "set": {
+    "known_text": "after we finish it's possible",
+    "target_text": "ख़त्म करने के बाद संभव है।",
+    "target_text_roman": "khatm karne ke baad sambhav hai."
+   },
+   "expect": {
+    "known_text": "after finishing it's possible",
+    "target_text": "ख़त्म होने के बाद संभव है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02U04",
+   "set": {
+    "known_text": "so after we finish we start",
+    "target_text": "तो ख़त्म करने के बाद शुरू करना है।",
+    "target_text_roman": "to khatm karne ke baad shuru karna hai."
+   },
+   "expect": {
+    "known_text": "so after finishing start",
+    "target_text": "तो ख़त्म होने के बाद शुरू करना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02U05",
+   "set": {
+    "known_text": "or after we finish we go home",
+    "target_text": "या ख़त्म करने के बाद घर जाना है।",
+    "target_text_roman": "ya khatm karne ke baad ghar jaana hai."
+   },
+   "expect": {
+    "known_text": "or after finishing go home",
+    "target_text": "या ख़त्म होने के बाद घर जाना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02B01",
+   "set": {
+    "known_text": "after we finish",
+    "target_text": "ख़त्म करने के बाद",
+    "target_text_roman": "khatm karne ke baad"
+   },
+   "expect": {
+    "known_text": "after finishing",
+    "target_text": "ख़त्म होने के बाद"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02B02",
+   "set": {
+    "known_text": "after we finish I",
+    "target_text": "ख़त्म करने के बाद मैं",
+    "target_text_roman": "khatm karne ke baad main"
+   },
+   "expect": {
+    "known_text": "after we finish",
+    "target_text": "ख़त्म होने के बाद मैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02B03",
+   "set": {
+    "known_text": "after we finish, rest",
+    "target_text": "ख़त्म करने के बाद आराम",
+    "target_text_roman": "khatm karne ke baad aaraam"
+   },
+   "expect": {
+    "known_text": "after finishing relax",
+    "target_text": "ख़त्म होने के बाद आराम"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0110L02C02",
+   "set": {
+    "known_text": "doing",
+    "target_text": "करने",
+    "target_text_roman": "karne"
+   },
+   "expect": {
+    "known_text": "happening",
+    "target_text": "होने"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0119L02",
+   "set": {
+    "known_text": "can I ask you something",
+    "target_text": "क्या मैं आपसे कुछ पूछ सकता हूँ",
+    "target_text_roman": "kya main aapse kuchh poochh sakta hoon"
+   },
+   "expect": {
+    "known_text": "your",
+    "target_text": "आपके"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0119L02U01",
+   "set": {
+    "known_text": "so can I ask you something?",
+    "target_text": "तो क्या मैं आपसे कुछ पूछ सकता हूँ?",
+    "target_text_roman": "to kya main aapse kuchh poochh sakta hoon?"
+   },
+   "expect": {
+    "known_text": "your choices are better",
+    "target_text": "आपके विकल्प बेहतर हैं।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0119L02U03",
+   "set": {
+    "known_text": "can I ask you something now?",
+    "target_text": "क्या मैं अभी आपसे कुछ पूछ सकता हूँ?",
+    "target_text_roman": "kya main abhi aapse kuchh poochh sakta hoon?"
+   },
+   "expect": {
+    "known_text": "your brain is interesting",
+    "target_text": "आपके दिमाग के बारे में सोचना दिलचस्प है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0119L02B01",
+   "set": {
+    "known_text": "can I ask you something",
+    "target_text": "क्या मैं आपसे कुछ पूछ सकता हूँ",
+    "target_text_roman": "kya main aapse kuchh poochh sakta hoon"
+   },
+   "expect": {
+    "known_text": "your",
+    "target_text": "आपके"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0119L02B02",
+   "set": {
+    "known_text": "ask you something",
+    "target_text": "आपसे कुछ पूछ",
+    "target_text_roman": "aapse kuchh poochh"
+   },
+   "expect": {
+    "known_text": "before your leaving",
+    "target_text": "आपके जाने से"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0119L02B03",
+   "set": {
+    "known_text": "can I ask you",
+    "target_text": "क्या मैं आपसे पूछ सकता हूँ",
+    "target_text_roman": "kya main aapse poochh sakta hoon"
+   },
+   "expect": {
+    "known_text": "your choice",
+    "target_text": "आपके विकल्प"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0127L01",
+   "set": {
+    "known_text": "to see you",
+    "target_text": "आपसे मिलना",
+    "target_text_roman": "aapse milna"
+   },
+   "expect": {
+    "known_text": "to see",
+    "target_text": "देखना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L01U01",
+   "set": {
+    "known_text": "I want to see you",
+    "target_text": "मैं आपसे मिलना चाहता हूँ।",
+    "target_text_roman": "main aapse milna chahta hoon."
+   },
+   "expect": {
+    "known_text": "I wanted to see this",
+    "target_text": "मुझे यह देखना था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L01U02",
+   "set": {
+    "known_text": "he wanted to see you",
+    "target_text": "वो आपसे मिलना चाहता था।",
+    "target_text_roman": "vo aapse milna chahta tha."
+   },
+   "expect": {
+    "known_text": "he wanted to see it",
+    "target_text": "उसे देखना था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L01U03",
+   "set": {
+    "known_text": "so I wanted to see you",
+    "target_text": "तो मैं आपसे मिलना चाहता था।",
+    "target_text_roman": "to main aapse milna chahta tha."
+   },
+   "expect": {
+    "known_text": "so I wanted to see you",
+    "target_text": "तो मैं आपको देखना चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L01U04",
+   "set": {
+    "known_text": "or I didn't want to see you",
+    "target_text": "या मैं आपसे मिलना नहीं चाहता था।",
+    "target_text_roman": "ya main aapse milna nahin chahta tha."
+   },
+   "expect": {
+    "known_text": "or I wanted to see something new",
+    "target_text": "या मैं कुछ नया देखना चाहता था।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L01U05",
+   "set": {
+    "known_text": "I need to see you",
+    "target_text": "मुझे आपसे मिलना है।",
+    "target_text_roman": "mujhe aapse milna hai."
+   },
+   "expect": {
+    "known_text": "I want to see this work",
+    "target_text": "मुझे यह काम देखना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L01B01",
+   "set": {
+    "known_text": "to see you",
+    "target_text": "आपसे मिलना",
+    "target_text_roman": "aapse milna"
+   },
+   "expect": {
+    "known_text": "to see",
+    "target_text": "देखना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L01B02",
+   "set": {
+    "known_text": "want to see you",
+    "target_text": "आपसे मिलना चाहता",
+    "target_text_roman": "aapse milna chahta"
+   },
+   "expect": {
+    "known_text": "want to see",
+    "target_text": "देखना चाहता"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0127L01B03",
+   "set": {
+    "known_text": "I wanted to see you",
+    "target_text": "मैं आपसे मिलना चाहता था",
+    "target_text_roman": "main aapse milna chahta tha"
+   },
+   "expect": {
+    "known_text": "I wanted to see",
+    "target_text": "देखना चाहता था"
+   }
+  }
+ ]
+}

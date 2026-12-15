@@ -1,0 +1,260 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0195L04",
+   "set": {
+    "known_text": "to find",
+    "target_text": "ढूँढने",
+    "target_text_roman": "dhoondhne"
+   },
+   "expect": {
+    "known_text": "find",
+    "target_text": "ढूंढने"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04U01",
+   "set": {
+    "known_text": "I'm trying to find the money I left on the table",
+    "target_text": "मैं वो पैसे ढूँढने की कोशिश कर रहा हूँ जो मैंने मेज़ पर छोड़े थे।",
+    "target_text_roman": "main vo paise dhoondhne ki koshish kar raha hoon jo mainne mez par chhode the."
+   },
+   "expect": {
+    "known_text": "I'm trying to find the money I left on the table",
+    "target_text": "मैं वो पैसे ढूंढने की कोशिश कर रहा हूँ जो मैंने मेज़ पर छोड़े थे।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04U02",
+   "set": {
+    "known_text": "he's trying to find the money",
+    "target_text": "वो पैसे ढूँढने की कोशिश कर रहा है।",
+    "target_text_roman": "vo paise dhoondhne ki koshish kar raha hai."
+   },
+   "expect": {
+    "known_text": "he's trying to find the money",
+    "target_text": "वो पैसे ढूंढने की कोशिश कर रहा है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04U03",
+   "set": {
+    "known_text": "so I'm trying to find it",
+    "target_text": "तो मैं उसे ढूँढने की कोशिश कर रहा हूँ।",
+    "target_text_roman": "to main use dhoondhne ki koshish kar raha hoon."
+   },
+   "expect": {
+    "known_text": "so I'm trying to find it",
+    "target_text": "तो मैं उसे ढूंढने की कोशिश कर रहा हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04U04",
+   "set": {
+    "known_text": "or she's trying to find it",
+    "target_text": "या वो उसे ढूँढने की कोशिश कर रही है।",
+    "target_text_roman": "ya vo use dhoondhne ki koshish kar rahi hai."
+   },
+   "expect": {
+    "known_text": "or she's trying to find it",
+    "target_text": "या वो उसे ढूंढने की कोशिश कर रही है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04U05",
+   "set": {
+    "known_text": "I'm trying to find a good idea",
+    "target_text": "मैं एक अच्छा विचार ढूँढने की कोशिश कर रहा हूँ।",
+    "target_text_roman": "main ek achchha vichaar dhoondhne ki koshish kar raha hoon."
+   },
+   "expect": {
+    "known_text": "I'm trying to find a good idea",
+    "target_text": "मैं एक अच्छा विचार ढूंढने की कोशिश कर रहा हूँ।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04B01",
+   "set": {
+    "known_text": "to find",
+    "target_text": "ढूँढने",
+    "target_text_roman": "dhoondhne"
+   },
+   "expect": {
+    "known_text": "find",
+    "target_text": "ढूंढने"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04B02",
+   "set": {
+    "known_text": "trying to find",
+    "target_text": "ढूँढने की कोशिश कर रहा हूँ",
+    "target_text_roman": "dhoondhne ki koshish kar raha hoon"
+   },
+   "expect": {
+    "known_text": "trying to find",
+    "target_text": "ढूंढने की कोशिश कर रहा हूँ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04B03",
+   "set": {
+    "known_text": "to find the money",
+    "target_text": "पैसे ढूँढने",
+    "target_text_roman": "paise dhoondhne"
+   },
+   "expect": {
+    "known_text": "find the money",
+    "target_text": "पैसे ढूंढने"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0195L04C01",
+   "set": {
+    "known_text": "look for",
+    "target_text": "ढूँढ",
+    "target_text_roman": "dhoondh"
+   },
+   "expect": {
+    "known_text": "for",
+    "target_text": "ढूंढ"
+   }
+  },
+  {
+   "op": "lego.delete",
+   "lego_id": "S0202L01",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "too",
+    "target_text": "भी"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0206L03",
+   "set": {
+    "known_text": "practise",
+    "target_text": "प्रैक्टिस",
+    "target_text_roman": "praiktis"
+   },
+   "expect": {
+    "known_text": "practice",
+    "target_text": "अभ्यास"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L03U01",
+   "set": {
+    "known_text": "I enjoy the chance to practise speaking with you",
+    "target_text": "मुझे आपके साथ बोलने की प्रैक्टिस करने का मौका अच्छा लगता है।",
+    "target_text_roman": "mujhe aapke saath bolne ki praiktis karne ka mauka achchha lagta hai."
+   },
+   "expect": {
+    "known_text": "I enjoy the chance to practise speaking with you",
+    "target_text": "मुझे आपके साथ बोलने का अभ्यास करने का मौका अच्छा लगता है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L03U02",
+   "set": {
+    "known_text": "practice is important",
+    "target_text": "प्रैक्टिस ज़रूरी है।",
+    "target_text_roman": "praiktis zaroori hai."
+   },
+   "expect": {
+    "known_text": "practice is important",
+    "target_text": "अभ्यास ज़रूरी है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L03U03",
+   "set": {
+    "known_text": "so practice is good",
+    "target_text": "तो प्रैक्टिस अच्छी है।",
+    "target_text_roman": "to praiktis achchhi hai."
+   },
+   "expect": {
+    "known_text": "so practice is good",
+    "target_text": "तो अभ्यास अच्छा है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L03U04",
+   "set": {
+    "known_text": "or practise speaking",
+    "target_text": "या बोलने की प्रैक्टिस करनी है।",
+    "target_text_roman": "ya bolne ki praiktis karni hai."
+   },
+   "expect": {
+    "known_text": "or practise speaking",
+    "target_text": "या बोलने का अभ्यास करना है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L03U05",
+   "set": {
+    "known_text": "he wants to practise",
+    "target_text": "वो प्रैक्टिस करना चाहता है।",
+    "target_text_roman": "vo praiktis karna chahta hai."
+   },
+   "expect": {
+    "known_text": "he wants to practise",
+    "target_text": "वो अभ्यास करना चाहता है।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L03B01",
+   "set": {
+    "known_text": "practise",
+    "target_text": "प्रैक्टिस",
+    "target_text_roman": "praiktis"
+   },
+   "expect": {
+    "known_text": "practice",
+    "target_text": "अभ्यास"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L03B02",
+   "set": {
+    "known_text": "to practise",
+    "target_text": "प्रैक्टिस करने",
+    "target_text_roman": "praiktis karne"
+   },
+   "expect": {
+    "known_text": "to practise",
+    "target_text": "अभ्यास करने"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L03B03",
+   "set": {
+    "known_text": "practise speaking",
+    "target_text": "बोलने की प्रैक्टिस करने",
+    "target_text_roman": "bolne ki praiktis karne"
+   },
+   "expect": {
+    "known_text": "practise speaking",
+    "target_text": "बोलने का अभ्यास करने"
+   }
+  }
+ ]
+}

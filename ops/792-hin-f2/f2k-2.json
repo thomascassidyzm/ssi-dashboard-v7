@@ -1,0 +1,279 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0565L02U05",
+   "set": {
+    "target_text": "इस बारे में क्यों सोचता"
+   },
+   "expect": {
+    "known_text": "why would i have thought about that",
+    "target_text": "उसके बारे में क्यों सोचता"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0581L01U06",
+   "set": {
+    "target_text": "यहाँ का जीवन कैसा है इस बारे में थोड़ा और जानना अच्छा होगा"
+   },
+   "expect": {
+    "known_text": "it would be nice to know a little more about what it's like here",
+    "target_text": "यहाँ का जीवन कैसा है उसके बारे में थोड़ा और जानना अच्छा होगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0581L02B02",
+   "set": {
+    "target_text": "इस बारे में जानना चाहेगा"
+   },
+   "expect": {
+    "known_text": "he'd like to know about that",
+    "target_text": "उसके बारे में जानना चाहेगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0581L02B03",
+   "set": {
+    "target_text": "सच में इस बारे में जानना चाहेगा"
+   },
+   "expect": {
+    "known_text": "he'd really like to know about that",
+    "target_text": "सच में उसके बारे में जानना चाहेगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0581L02U02",
+   "set": {
+    "target_text": "उन्होंने कहा कि इस बारे में जानना चाहेगा"
+   },
+   "expect": {
+    "known_text": "they said that he'd like to know about that",
+    "target_text": "उन्होंने कहा कि उसके बारे में जानना चाहेगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0581L02U06",
+   "set": {
+    "target_text": "खाने के बाद इस बारे में थोड़ा और जानना चाहेगा"
+   },
+   "expect": {
+    "known_text": "after the meal he'd like to know a little more about that",
+    "target_text": "खाने के बाद उसके बारे में थोड़ा और जानना चाहेगा"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0593L01B02",
+   "set": {
+    "target_text": "इस बारे में बहस की"
+   },
+   "expect": {
+    "known_text": "argued about that",
+    "target_text": "उसके बारे में बहस की"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0593L01U03",
+   "set": {
+    "target_text": "मैंने सुना कि आपके दोस्त ने इस बारे में बहस की"
+   },
+   "expect": {
+    "known_text": "I heard that your friend argued about that",
+    "target_text": "मैंने सुना कि आपके दोस्त ने उसके बारे में बहस की"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0593L01U04",
+   "set": {
+    "target_text": "किसने इस बारे में बहस की"
+   },
+   "expect": {
+    "known_text": "who argued about that",
+    "target_text": "किसने उसके बारे में बहस की"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0593L01U06",
+   "set": {
+    "target_text": "पिछले महीने आपके दोस्त ने इस बारे में बहस की"
+   },
+   "expect": {
+    "known_text": "last month your friend argued about that",
+    "target_text": "पिछले महीने आपके दोस्त ने उसके बारे में बहस की"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0596L01B01",
+   "set": {
+    "target_text": "बस थोड़ी देर के लिए"
+   },
+   "expect": {
+    "known_text": "just for a while",
+    "target_text": "केवल थोड़ी देर के लिए"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0597L02B01",
+   "set": {
+    "target_text": "इस बारे में सौ कहानियाँ"
+   },
+   "expect": {
+    "known_text": "a hundred stories about that",
+    "target_text": "उसके बारे में सौ कहानियाँ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0597L02B03",
+   "set": {
+    "target_text": "इस बारे में सौ कहानियाँ भेजना"
+   },
+   "expect": {
+    "known_text": "to send a hundred stories about that",
+    "target_text": "उसके बारे में सौ कहानियाँ भेजना"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0597L02U07",
+   "set": {
+    "target_text": "इस वक़्त इस बारे में सौ कहानियाँ पढ़ना मुश्किल लग रहा है"
+   },
+   "expect": {
+    "known_text": "at this moment I'm finding it hard to read a hundred stories about that",
+    "target_text": "इस वक़्त उसके बारे में सौ कहानियाँ पढ़ना मुश्किल लग रहा है"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0597L03U03",
+   "set": {
+    "target_text": "किसने इस बारे में वो चीज़ें सुनी हैं"
+   },
+   "expect": {
+    "known_text": "who has heard those things about that",
+    "target_text": "किसने उसके बारे में वो चीज़ें सुनी हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0598L01B04",
+   "set": {
+    "target_text": "इस बारे में हज़ार कहानियाँ हैं"
+   },
+   "expect": {
+    "known_text": "there are a thousand stories about that",
+    "target_text": "उसके बारे में हज़ार कहानियाँ हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0598L01U01",
+   "set": {
+    "target_text": "मैंने सुना कि इस बारे में हज़ार कहानियाँ हैं"
+   },
+   "expect": {
+    "known_text": "I heard that there are a thousand stories about that",
+    "target_text": "मैंने सुना कि उसके बारे में हज़ार कहानियाँ हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0598L01U02",
+   "set": {
+    "target_text": "यह सच नहीं है कि इस बारे में हज़ार कहानियाँ हैं"
+   },
+   "expect": {
+    "known_text": "it isn't true that there are a thousand stories about that",
+    "target_text": "यह सच नहीं है कि उसके बारे में हज़ार कहानियाँ हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0598L01U06",
+   "set": {
+    "target_text": "इस बारे में हज़ार कहानियाँ क्यों हैं?"
+   },
+   "expect": {
+    "known_text": "why are there a thousand stories about that?",
+    "target_text": "उसके बारे में हज़ार कहानियाँ क्यों हैं?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0638L01U02",
+   "set": {
+    "target_text": "इस बारे में सोचने की कोशिश करने में कोई फायदा नहीं"
+   },
+   "expect": {
+    "known_text": "there's no point in trying to think about that",
+    "target_text": "उसके बारे में सोचने की कोशिश करने में कोई फायदा नहीं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0651L01B01",
+   "set": {
+    "target_text": "इस बारे में आप क्या सोचती हैं"
+   },
+   "expect": {
+    "known_text": "what do you think about that",
+    "target_text": "उसके बारे में आप क्या सोचती हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0651L01B03",
+   "set": {
+    "target_text": "इस बार इस बारे में आप क्या सोचती हैं"
+   },
+   "expect": {
+    "known_text": "this time what do you think about that",
+    "target_text": "इस बार उसके बारे में आप क्या सोचती हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0651L01U05",
+   "set": {
+    "target_text": "वो जो भी कहे इस बारे में आप क्या सोचती हैं"
+   },
+   "expect": {
+    "known_text": "whatever he says, what do you think about that",
+    "target_text": "वो जो भी कहे उसके बारे में आप क्या सोचती हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0666L01B01",
+   "set": {
+    "target_text": "इस बारे में आप सब क्या सोचते हैं"
+   },
+   "expect": {
+    "known_text": "what do you all think about that",
+    "target_text": "उसके बारे में आप सब क्या सोचते हैं"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0666L01U04",
+   "set": {
+    "target_text": "पिछली बार मैंने पूछा इस बारे में आप सब क्या सोचते हैं"
+   },
+   "expect": {
+    "known_text": "the last time I asked what you all think about that",
+    "target_text": "पिछली बार मैंने पूछा उसके बारे में आप सब क्या सोचते हैं"
+   }
+  }
+ ]
+}
