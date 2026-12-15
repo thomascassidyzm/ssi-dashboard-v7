@@ -8800,6 +8800,8 @@ async function editBatch(req, res) {
     return res.status(413).json({ error: `${ops.length} ops in one request (max ${EDIT_BATCH_MAX_OPS}): a heavy write to the live DB. Compute on the nightly copy, write a changeset (services/shared/changeset.cjs) and apply it with tools/changeset/apply-changeset.cjs (small governed batches, quiet hours). Design: https://watson-1.tail4968cb.ts.net/d/973c9f34`, code: 'BULK_EDIT', applied: false })
   }
   const eventDetail = body.changeset && typeof body.changeset === 'object' ? { changeset: { id: String(body.changeset.id || '').slice(0, 120), batch: Number(body.changeset.batch) || null } } : {}
+  // Paced and stamped by the load governor (cs #785·AX): one admission per applied batch, stamp in the event.
+  if (body.apply === true) eventDetail.load_gate = await require('./shared/db-load-gate.cjs').admitBatch(`edit-batch:${req.params.courseCode}`, Array.isArray(ops) ? ops.length : 0)
   return runCourseEdit(req, res, ops, { apply: body.apply === true, eventDetail })
 }
 const EDIT_BATCH_MAX_OPS = 100

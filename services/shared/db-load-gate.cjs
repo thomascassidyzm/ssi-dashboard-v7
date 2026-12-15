@@ -207,9 +207,24 @@ function status() {
   return { installed: true, governed: measured, governor: `v${state.version}`, ...st, humanBypassed: bypass.count, ...(measured ? {} : { why: 'no real load reading yet (or none in 30 s): running slow until one arrives' }) }
 }
 
+/**
+ * PACE AND STAMP ONE WRITE BATCH (cs #785·AX, 2026-12-15: an unpaced edit-batch UPDATE was flagged at 14:14Z).
+ * Every statement is already governed by the patched pg/fetch; this adds one admission per batch through the same
+ * governor (so a busy DB delays the batch before its transaction opens) and returns a stamp the caller writes into
+ * its content-edit event, so the DB watchdog can see the level each batch ran at. Never throws: with no gate
+ * installed it says so in the stamp.
+ */
+async function admitBatch(label, opCount = 0) {
+  const t0 = Date.now()
+  if (!state) return { governed: false, why: 'gate not installed', label, ops: opCount }
+  await state.gov.run(async () => null)
+  const st = state.gov.status()
+  return { governed: true, writer: state.writer, governor: `v${state.version}`, level: st.level, rate: st.rate, waited_ms: Date.now() - t0, label, ops: opCount, at: new Date().toISOString() }
+}
+
 /** Throws when this process reaches for the live DB without the gate installed (call where a client is built). */
 function assertGoverned(where = 'this process') {
   if (!globalThis[MARK]) throw new Error(`db-load-gate: ${where} is about to reach the live SSi DB without the load gate — install it first (require('./shared/db-load-gate.cjs').install(...)) — cs #835, Tom's ruling r-2026-11-18-no-watson-or-worker-any-owner`)
 }
 
-module.exports = { install, status, interactiveHumans, inHumanRequest, assertGoverned, isLiveRestUrl, isLiveHost, loadGovernorModule }
+module.exports = { install, status, admitBatch, interactiveHumans, inHumanRequest, assertGoverned, isLiveRestUrl, isLiveHost, loadGovernorModule }
