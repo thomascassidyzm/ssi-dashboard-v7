@@ -458,7 +458,18 @@ const SV2_922_PINS = require('./booth-pins-sv2-922.json').phrases.flatMap(([id, 
   ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy], ['known', 'human_aran_eng', en],
 ].map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text,
   pinReason: SV2_922_REASON, pinnedAt: '2026-12-15' })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS)
+/**
+ * SV2 S0090L01U01 ffilm -> llyfr (Aran 2026-12-15, cs #1274; Deborah approved 19:52Z): 'ffilm' is feminine, so 'wnest ti
+ * joio'r llyfr 'na? do, joies i fe'. Both sides' spoken words changed, the old Welsh take was unlinked, so the Welsh goes
+ * on 'Record these first' for Dan (target1) and Eleri (target2) and the English on Aran's English card (known).
+ */
+const SV2_1274_ID = 'cym_sv2_for_eng:S0090L01U01'
+const SV2_1274_CY = "wnest ti joio'r llyfr 'na? do, joies i fe"
+const SV2_1274_EN = 'did you enjoy that book? yes, I enjoyed it'
+const SV2_1274_PINS = [['target1', 'human_dan_cym_s', SV2_1274_CY], ['target2', 'human_eleri_cym_s', SV2_1274_CY], ['known', 'human_aran_eng', SV2_1274_EN]]
+  .map(([role, voiceId, text]) => Object.freeze({ phraseId: SV2_1274_ID, role, voiceId, text,
+    pinReason: 'ffilm is feminine, now llyfr (Deborah, 15 Dec)', pinnedAt: '2026-12-15' }))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
