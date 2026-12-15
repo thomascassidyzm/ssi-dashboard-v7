@@ -4,41 +4,14 @@
     "by": "Tom (via Watson, jobs #569, #570)",
     "since": "2026-09-28",
     "combinedDailyCapChars": 1000000,
-    "message": "Tom ruled 2026-10-07 (job #147, r-2026-10-07-tts-daily-cap-is-a-runaway): the automatic daily TTS cap is 1,000,000 characters in total across all providers - a runaway guard far above the monthly average, not the average; Cartesia overage is fine. Going above it needs TOM'S EXPLICIT GO for that job - then a signed raise { dailyCapChars, by, why, until } on the provider and a raised combinedDailyCapChars here. Do not split the job to fit under the cap.",
-    "raise": {
-      "combinedDailyCapChars": 3000000,
-      "by": "Watson for Tom",
-      "why": "Tom's explicit go for jobs #813 and #836 (Tom-006 English, the 11 premium X_for_eng courses by the 23 Oct reset): r-2026-10-12-tts-spend-guards-daily-cap-repeat and r-2026-10-12-goal-by-the-23-oct-reset. Do not split the job to fit under the cap.",
-      "until": "2026-10-23T00:00:00Z"
-    }
+    "message": "Tom ruled 2026-10-07 (job #147, r-2026-10-07-tts-daily-cap-is-a-runaway): the automatic daily TTS cap is 1,000,000 characters in total across all providers - a runaway guard far above the monthly average, not the average; Cartesia overage is fine. Going above it needs TOM'S EXPLICIT GO for that job - then a signed raise { dailyCapChars, by, why, until } on the provider and a raised combinedDailyCapChars here. Do not split the job to fit under the cap."
   },
   "providers": {
     "cartesia": {
-      "monthlyPoolChars": 8000000,
-      "raise": {
-        "monthlyPoolChars": 16000000,
-        "by": "Watson for Tom (2026-10-12; rulings r-2026-10-12-tts-spend-guards-d, r-2026-10-12-goal-by-the-23-oct)",
-        "why": "Tom's explicit go for the Tom-006 English run: guards are for runaway agents, not for jobs he directs (r-2026-10-12-tts-spend-guards-d), and the goal is all 668 seeds of the 11 premium X_for_eng courses in Tom-006, prompts plus faded intros, by the 23 Oct reset (r-2026-10-12-goal-by-the-23-oct). Daily cap 3,000,000 on Cartesia with the matching combinedDailyCapChars. Also carries the cycle pool raise to 16M (Cartesia 8M credit grant, 2026-10-09).",
-        "until": "2026-10-23T00:00:00Z",
-        "dailyCapChars": 3000000
-      }
+      "monthlyPoolChars": 8000000
     },
-    "azure": {
-      "raise": {
-        "dailyCapChars": 700000,
-        "by": "kai (approved 2026-10-27 16:09Z; Tom ruling r-2026-10-27: Arabic voicing/cost is Kai's call)",
-        "why": "One-off fill of the empty ara_eg_for_eng (Salma/Shakir) and ara_lb_for_eng (Layla/Rami) target slots, ~630,000 characters in total (~$10 Azure), job #450. Not a standing loosening.",
-        "until": "2026-10-29T00:00:00Z"
-      }
-    },
-    "elevenlabs": {
-      "raise": {
-        "dailyCapChars": 350000,
-        "by": "Kai (approved 2026-10-29 10:20Z)",
-        "why": "deu_at_for_eng target1 re-voice in Tamara, ~298k chars, Tom ruling r-2026-10-28-re-record-granted-on-deu-at",
-        "until": "2026-11-05"
-      }
-    },
+    "azure": {},
+    "elevenlabs": {},
     "xai": {},
     "google": {
       "dailyCapChars": 100000,
