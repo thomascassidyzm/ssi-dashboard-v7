@@ -59,6 +59,9 @@ const ACTOR_QUEUES = {
     // cym_s_for_eng TTS clip that the cym_sv2_for_eng slot shares (recordist-queue PINNED_KIND); his take replaces
     // that clip in place. The step empties itself as he reads them (the take clears the want).
     { key: 'pinned', title: 'Record these first', courseCode: 'cym_s_for_eng', kind: 'pinned' },
+    // Kai 2026-12-15 (cs #638, T-495): a pin_top want on a cym_sv2_for_eng clip (S1037L03B01 target1, Dan's fumbled take) needs
+    // this step, as Eleri's has; without it lineInStep drops the line from his booth.
+    { key: 'pinned-sv2', title: 'Record these first', courseCode: 'cym_sv2_for_eng', kind: 'pinned' },
     { key: 'pod-1', title: 'Pod 1', courseCode: 'cym_s_for_eng', pod: 'pod-1' },
     // Pod 3 South (cs #947·AO, Aran 2026-12-04): declared cast in pod-declared-cast.cjs, so his/her lines only.
     { key: 'pod-3', title: 'Pod 3', courseCode: 'cym_s_for_eng', pod: 'pod-3' },
