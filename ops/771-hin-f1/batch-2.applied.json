@@ -1,0 +1,640 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0197L02",
+   "set": {
+    "known_text": "as",
+    "target_text": "के रूप में"
+   },
+   "expect": {
+    "known_text": "as",
+    "target_text": "के रूप में"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0198L02B01",
+   "set": {
+    "known_text": "does"
+   },
+   "expect": {
+    "known_text": "does",
+    "target_text": "करती"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0200L01B01",
+   "set": {
+    "known_text": "do say"
+   },
+   "expect": {
+    "known_text": "do say",
+    "target_text": "कहते"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0200L02B01",
+   "set": {
+    "known_text": "do want"
+   },
+   "expect": {
+    "known_text": "do want",
+    "target_text": "चाहते"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0200L05B01",
+   "set": {
+    "known_text": "do"
+   },
+   "expect": {
+    "known_text": "do",
+    "target_text": "करें।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0201L02B01",
+   "set": {
+    "known_text": "going to"
+   },
+   "expect": {
+    "known_text": "going to",
+    "target_text": "वाला"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0202L03B01",
+   "set": {
+    "known_text": "should give"
+   },
+   "expect": {
+    "known_text": "should give",
+    "target_text": "दें।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0203L01",
+   "set": {
+    "known_text": "ask for help",
+    "target_text": "मदद माँगूँ"
+   },
+   "expect": {
+    "known_text": "ask for help",
+    "target_text": "मदद माँगूँ"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0203L02B01",
+   "set": {
+    "known_text": "will you do"
+   },
+   "expect": {
+    "known_text": "will you do",
+    "target_text": "करेंगे"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0204L03",
+   "set": {
+    "known_text": "to help you",
+    "target_text": "आपकी मदद करे।"
+   },
+   "expect": {
+    "known_text": "to help you",
+    "target_text": "आपकी मदद करे।"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0205L02B01",
+   "set": {
+    "known_text": "say"
+   },
+   "expect": {
+    "known_text": "say",
+    "target_text": "कहने"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0206L02B01",
+   "set": {
+    "known_text": "speaking"
+   },
+   "expect": {
+    "known_text": "speaking",
+    "target_text": "बोलने"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0208L01B01",
+   "set": {
+    "known_text": "one says"
+   },
+   "expect": {
+    "known_text": "one says",
+    "target_text": "कहते"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0210L01B01",
+   "set": {
+    "known_text": "do think"
+   },
+   "expect": {
+    "known_text": "do think",
+    "target_text": "सोचते"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0211L01",
+   "set": {
+    "known_text": "they",
+    "target_text": "उन्होंने"
+   },
+   "expect": {
+    "known_text": "they",
+    "target_text": "उन्होंने"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0211L02",
+   "set": {
+    "known_text": "told",
+    "target_text": "बताया"
+   },
+   "expect": {
+    "known_text": "told",
+    "target_text": "बताया"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0212L01B01",
+   "set": {
+    "known_text": "ask for"
+   },
+   "expect": {
+    "known_text": "ask for",
+    "target_text": "माँगना"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0214L03",
+   "set": {
+    "known_text": "passed",
+    "target_text": "गुज़रा?"
+   },
+   "expect": {
+    "known_text": "passed",
+    "target_text": "गुज़रा?"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0215L03",
+   "set": {
+    "known_text": "went",
+    "target_text": "गया।"
+   },
+   "expect": {
+    "known_text": "went",
+    "target_text": "गया।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0217L03",
+   "set": {
+    "known_text": "one or two",
+    "target_text": "एक-दो"
+   },
+   "expect": {
+    "known_text": "one or two",
+    "target_text": "एक-दो"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0217L05",
+   "set": {
+    "known_text": "drank",
+    "target_text": "पिया।"
+   },
+   "expect": {
+    "known_text": "drank",
+    "target_text": "पिया।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0224L03",
+   "set": {
+    "known_text": "has started",
+    "target_text": "शुरू किया है।"
+   },
+   "expect": {
+    "known_text": "has started",
+    "target_text": "शुरू किया है।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0225L04",
+   "set": {
+    "known_text": "would give",
+    "target_text": "देता।"
+   },
+   "expect": {
+    "known_text": "would give",
+    "target_text": "देता।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0228L02",
+   "set": {
+    "known_text": "that man",
+    "target_text": "उस आदमी ने"
+   },
+   "expect": {
+    "known_text": "that man",
+    "target_text": "उस आदमी ने"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0229L03",
+   "set": {
+    "known_text": "would help you",
+    "target_text": "आपकी मदद करती"
+   },
+   "expect": {
+    "known_text": "would help you",
+    "target_text": "आपकी मदद करती"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0229L04",
+   "set": {
+    "known_text": "if she could",
+    "target_text": "अगर वो कर सकती।"
+   },
+   "expect": {
+    "known_text": "if she could",
+    "target_text": "अगर वो कर सकती।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0232L02",
+   "set": {
+    "known_text": "can",
+    "target_text": "सकती है।"
+   },
+   "expect": {
+    "known_text": "can",
+    "target_text": "सकती है।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0233L03",
+   "set": {
+    "known_text": "knows",
+    "target_text": "जानती है।"
+   },
+   "expect": {
+    "known_text": "knows",
+    "target_text": "जानती है।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0234L04",
+   "set": {
+    "known_text": "met",
+    "target_text": "मिला।"
+   },
+   "expect": {
+    "known_text": "met",
+    "target_text": "मिला।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0235L02",
+   "set": {
+    "known_text": "happened",
+    "target_text": "हुई"
+   },
+   "expect": {
+    "known_text": "happened",
+    "target_text": "हुई"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0244L02",
+   "set": {
+    "known_text": "just",
+    "target_text": "ही"
+   },
+   "expect": {
+    "known_text": "just",
+    "target_text": "ही"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0244L04",
+   "set": {
+    "known_text": "I've learnt",
+    "target_text": "सीख लिया है।"
+   },
+   "expect": {
+    "known_text": "I've learnt",
+    "target_text": "सीख लिया है।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0245L03",
+   "set": {
+    "known_text": "having done",
+    "target_text": "करके"
+   },
+   "expect": {
+    "known_text": "having done",
+    "target_text": "करके"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0246L03",
+   "set": {
+    "known_text": "her to help you",
+    "target_text": "वो आपकी मदद करे"
+   },
+   "expect": {
+    "known_text": "her to help you",
+    "target_text": "वो आपकी मदद करे"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0248L02",
+   "set": {
+    "known_text": "money",
+    "target_text": "पैसा"
+   },
+   "expect": {
+    "known_text": "money",
+    "target_text": "पैसा"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0251L02",
+   "set": {
+    "known_text": "until then",
+    "target_text": "तब तक"
+   },
+   "expect": {
+    "known_text": "until then",
+    "target_text": "तब तक"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0253L01",
+   "set": {
+    "known_text": "in a few minutes",
+    "target_text": "कुछ ही मिनटों में"
+   },
+   "expect": {
+    "known_text": "in a few minutes",
+    "target_text": "कुछ ही मिनटों में"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0253L03",
+   "set": {
+    "known_text": "I'll go",
+    "target_text": "जाऊँगा"
+   },
+   "expect": {
+    "known_text": "I'll go",
+    "target_text": "जाऊँगा"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0255L01",
+   "set": {
+    "known_text": "to leave",
+    "target_text": "जाने के लिए"
+   },
+   "expect": {
+    "known_text": "to leave",
+    "target_text": "जाने के लिए"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0258L01",
+   "set": {
+    "known_text": "over there",
+    "target_text": "वहाँ"
+   },
+   "expect": {
+    "known_text": "over there",
+    "target_text": "वहाँ"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0261L01",
+   "set": {
+    "known_text": "might be",
+    "target_text": "हो सकता"
+   },
+   "expect": {
+    "known_text": "might be",
+    "target_text": "हो सकता"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0262L01",
+   "set": {
+    "known_text": "the man you were talking to",
+    "target_text": "जिस आदमी से"
+   },
+   "expect": {
+    "known_text": "the man you were talking to",
+    "target_text": "जिस आदमी से"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "hin_for_eng:S0263L02B01",
+   "set": {
+    "known_text": "from whom"
+   },
+   "expect": {
+    "known_text": "from whom",
+    "target_text": "किससे"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0275L02",
+   "set": {
+    "known_text": "for longer",
+    "target_text": "और लंबे समय के लिए।"
+   },
+   "expect": {
+    "known_text": "for longer",
+    "target_text": "और लंबे समय के लिए।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0278L01",
+   "set": {
+    "known_text": "last night",
+    "target_text": "कल रात"
+   },
+   "expect": {
+    "known_text": "last night",
+    "target_text": "कल रात"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0287L01",
+   "set": {
+    "known_text": "how many",
+    "target_text": "कितने"
+   },
+   "expect": {
+    "known_text": "how many",
+    "target_text": "कितने"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0288L01",
+   "set": {
+    "known_text": "the people I know",
+    "target_text": "जिन लोगों को मैं जानता हूँ"
+   },
+   "expect": {
+    "known_text": "the people I know",
+    "target_text": "जिन लोगों को मैं जानता हूँ"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0288L02",
+   "set": {
+    "known_text": "among them",
+    "target_text": "उनमें"
+   },
+   "expect": {
+    "known_text": "among them",
+    "target_text": "उनमें"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0288L03",
+   "set": {
+    "known_text": "most of them",
+    "target_text": "उनमें से ज़्यादातर"
+   },
+   "expect": {
+    "known_text": "most of them",
+    "target_text": "उनमें से ज़्यादातर"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0291L02",
+   "set": {
+    "known_text": "I'll be able to",
+    "target_text": "पाऊँगा"
+   },
+   "expect": {
+    "known_text": "I'll be able to",
+    "target_text": "पाऊँगा"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0291L03",
+   "set": {
+    "known_text": "I'll be able to speak",
+    "target_text": "बोल पाऊँगा।"
+   },
+   "expect": {
+    "known_text": "I'll be able to speak",
+    "target_text": "बोल पाऊँगा।"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0292L02",
+   "set": {
+    "known_text": "come",
+    "target_text": "आ"
+   },
+   "expect": {
+    "known_text": "come",
+    "target_text": "आ"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0296L01",
+   "set": {
+    "known_text": "a little more",
+    "target_text": "थोड़ा और"
+   },
+   "expect": {
+    "known_text": "a little more",
+    "target_text": "थोड़ा और"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0298L02",
+   "set": {
+    "known_text": "left",
+    "target_text": "बचा।"
+   },
+   "expect": {
+    "known_text": "left",
+    "target_text": "बचा।"
+   }
+  }
+ ],
+ "apply": false
+}
