@@ -1,0 +1,18 @@
+{
+  "course_code": "cym_sv2_for_eng",
+  "event_id": "c7a20a18-e168-4446-8899-9b9f538a92a7",
+  "actor": "sv2-sunday-afternoons (cs #949)",
+  "created_at": "2026-12-15T21:04:38.211Z",
+  "how_to_undo": "POST /api/production/cym_sv2_for_eng/edit-batch {\"undo_file\":\"2026-12-15T21-04-38-210Z-c7a20a18-e168-4446-8899-9b9f538a92a7.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S0113L01U05",
+      "set": {
+        "known_text": "my mother doesn’t like to relax on Sunday afternoon",
+        "known_audio_id": "185d3fb4-bae7-40a6-a9a4-8ae52d9b78e6"
+      },
+      "restore": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+cs #949 (Aran 2026-12-15, Deborah): S0113L01U05 English "my mother doesn’t like to relax on Sunday afternoon" -> "...Sunday afternoons" (habitual). Welsh and Welsh clips unchanged; only the English known clip (185d3fb4) unlinked. Edit event c7a20a18-e168-4446-8899-9b9f538a92a7. No library clip held the new English. Pin: Aran known, reason "habitual: Sunday afternoons (Deborah, 15 Dec)" (services/voice-engine/booth-wanted-phrases.cjs, SV2_949).
+Same old English NOT changed: cym_nv2_for_eng:S0115L01U05 (North, "dydy fy mam ddim yn licio ymlacio bnawn dydd Sul").
+Undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T21-04-38-210Z-c7a20a18-e168-4446-8899-9b9f538a92a7.json","apply":true}. Tool: tools/course-optimization/sv2-949-sunday-afternoons-2026-12-15.cjs.
+Audit (tools/audit-linked-clip-text.cjs): 507 course-wide, none on S0113L01U05.
