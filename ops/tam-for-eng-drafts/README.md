@@ -5,3 +5,11 @@ The drafts' only home was the 24 published batch pages (B1–B23 + rulebook); no
 (family, LEGOs, note). `python3 apply.py` writes `seeds-2026-12-15-after.json` + `changes.json` and prints the
 audit (tags left, LEGOs over 8 syllables, ZUT clashes). Text only; no Popty, DB or audio.
 Kinship seeds 233,284,332,594,234,316,462 are refused by apply.py.
+
+## Pass 2 (cs #673, 2026-12-15): ZUT clashes cut without tags
+
+`python3 apply2.py` re-runs pass 1, applies `edits2.py` to it and writes `seeds-2026-12-15-pass2-after.json`
+and `changes2.json` (66 seeds). `clashes.py` is the detector (one English gloss → more than one Tamil form).
+It refuses kinship seeds (233, 234, 284, 316, 332, 462, 594), brackets or slashes, and anything over 8 syllables.
+ZUT clashes go from 57 to 12. The 12 left are listed in `ACCEPTED` in `edits2.py`: want-someone-to (B-pattern),
+case on a noun, works (gender), and interesting.
