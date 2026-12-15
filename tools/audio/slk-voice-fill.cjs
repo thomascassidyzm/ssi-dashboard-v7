@@ -65,7 +65,8 @@ async function cast(role) {
   if (!castCache) castCache = (await call('GET', `/api/courses/${COURSE}/voice-config/resolved`)).json.resolved.voices
   const v = castCache[role] && castCache[role].voiceId
   if (!v) throw new Error(`no cast voice for ${role}`)
-  return v
+  const prov = castCache[role].provider
+  return prov && !String(v).includes('_') && !String(v).startsWith(prov) ? `${prov}_${v}` : v
 }
 
 async function buildSlots() {
@@ -137,7 +138,41 @@ async function fill(role) {
   return 0
 }
 
+/** cs #717: presentations (one intro line per LEGO) on the course presentation voice; the render route links role
+ *  presentation + legoId itself. Text from the read-only dry run of regenerate-presentations (full:true). */
+async function presFill() {
+  const voiceId = await cast('presentation')
+  const pf = path.join(DIR, 'presentations.json')
+  if (!fs.existsSync(pf)) {
+    const r = await call('POST', `/api/audio/regenerate-presentations/${COURSE}`, { dryRun: true, full: true })
+    if (!r.json || !Array.isArray(r.json.presentations)) throw new Error(`presentations dry run: ${r.status} (full:true not live?)`)
+    fs.writeFileSync(pf, JSON.stringify(r.json.presentations.map((p) => [p.lego_id, p.presentation_text])))
+  }
+  const seen = new Set(readJsonl(F.render).filter((r) => r.role === 'presentation').map((r) => r.legoId))
+  const refusedSeen = new Set(readJsonl(F.refused).filter((r) => r.role === 'presentation' && r.final).map((r) => r.legoId))
+  const todo = JSON.parse(fs.readFileSync(pf, 'utf8')).filter(([id, t]) => t && !seen.has(id) && !refusedSeen.has(id))
+  let spentToday = spentOn(today()), stop = null, capHit = false, n = 0
+  console.log(`fill presentation (${voiceId}): ${todo.length} intros to decide, spent today ${spentToday}`)
+  for (const [legoId, text] of todo) {
+    await waitGreen()
+    spentToday = spentOn(today())
+    if (spentToday + [...text].length > DAY_CAP) { capHit = true; break }
+    const r = await call('POST', '/api/audio/render', { courseCode: COURSE, role: 'presentation', text, legoId, voiceId, voiceBound: true, purpose: PURPOSE + '; presentations on Cartesia (Kai 12:39Z)' })
+    const j = r.json || {}
+    if (r.status < 200 || r.status > 299 || !j.ok) {
+      append(F.refused, { role: 'presentation', legoId, text, status: r.status, code: j.code || null, error: String(j.error || '').slice(0, 400), final: true })
+      if (r.status === 402 || /CAP|BUDGET|SPEND/i.test(String(j.code || ''))) { stop = `${r.status} ${j.code}`; break }
+      continue
+    }
+    n++; append(F.render, { role: 'presentation', legoId, text, audioId: j.audioId, source: j.source, charsSpent: j.charsSpent || 0, voiceId: j.voiceId || voiceId, linked: j.legoLinked ?? null })
+    if (n % 100 === 0) console.log(`presentation ${n}/${todo.length}, today ${spentOn(today())}`)
+  }
+  console.log(`fill presentation: ${n} this run${capHit ? ' — DAY CAP' : ''}${stop ? ' — STOPPED: ' + stop : ''}`)
+  return stop ? 2 : capHit ? 4 : 0
+}
+
 async function link(role) {
+  if (role === 'presentation') return 0
   const slots = JSON.parse(fs.readFileSync(F.slots, 'utf8')).filter((s) => s[2] === role)
   const byText = new Map(readJsonl(F.render).filter((r) => r.role === role && r.audioId).map((r) => [r.text, r.audioId]))
   const done = new Set(readJsonl(F.link).filter((r) => r.role === role && (r.ok || r.final)).map((r) => r.key))
@@ -172,7 +207,7 @@ async function run() {
   if (!fs.existsSync(F.slots)) await buildSlots()
   for (const role of (arg('--roles', ROLES.join(','))).split(',')) {
     for (;;) {
-      const code = await fill(role)
+      const code = role === 'presentation' ? await presFill() : await fill(role)
       await link(role)
       if (code === 0) break
       if (code === 2) { status(); return 2 }
