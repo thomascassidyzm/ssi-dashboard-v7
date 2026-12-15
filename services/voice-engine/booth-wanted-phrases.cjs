@@ -414,7 +414,14 @@ const NV2_679_PINS = [
   ['S1432L01U03', 'but we don’t think that you left them at work'],
 ].map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role: 'known', voiceId: 'human_aran_eng', text,
   pinReason: 'Changed to think · 15 Dec', pinnedAt: '2026-12-15' }))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS)
+/**
+ * SV2 T-495 (Kai, 2026-12-15, cs #638): S1037L03B01 target1 'amdani’n ofalus heddiw' — Dan's take (clip 39fd9b7e) was a
+ * fumble Kai rejected by ear. The clip carries a want (edit event 4ba05a8c) with requeue_for human_dan_cym_s, which reopens
+ * the filled slot; this entry draws the reopened line on 'Record these first'. Lapses if the words change; delete to undo.
+ */
+const SV2_638_PINS = [Object.freeze({ phraseId: 'cym_sv2_for_eng:S1037L03B01', role: 'target1', voiceId: 'human_dan_cym_s',
+  text: 'amdani’n ofalus heddiw', pinReason: 'Fumbled take, Kai rejected it by ear (T-495)', pinnedAt: '2026-12-15' })]
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
