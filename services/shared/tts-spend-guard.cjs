@@ -77,7 +77,7 @@ const DEFAULT_BUDGETS = Object.freeze({
   // Cartesia (Tom 2026-10-07, r-2026-10-07-tts-daily-cap-is-a-runaway): renews on the 23rd; the 8M pool is an ALLOWANCE, not a stop —
   // overage ($38/M chars) is fine, so there is no cycle stop; passing 8M sends one notice to Watson (overageAllowed).
   cartesia:   Object.freeze({ monthlyPoolChars: 8_000_000, cycleStartDay: 23, dailyCapChars: 1_000_000, alertDailyChars: 300_000, stopAtShareOfPool: 0.5, overageAllowed: true }),
-  elevenlabs: Object.freeze({ monthlyPoolChars: 2_000_000, cycleStartDay: 1, dailyCapChars:   200_000, alertDailyChars:  50_000, stopAtShareOfPool: 0.5 }),
+  elevenlabs: Object.freeze({ monthlyPoolChars:   351_350, cycleStartDay: 1, dailyCapChars:   200_000, alertDailyChars:  50_000, stopAtShareOfPool: 0.95 }),
   xai:        Object.freeze({ monthlyPoolChars: 5_000_000, cycleStartDay: 1, dailyCapChars:   500_000, alertDailyChars: 150_000, stopAtShareOfPool: 0.5 }),
   azure:      Object.freeze({ monthlyPoolChars: 5_000_000, cycleStartDay: 1, dailyCapChars:   500_000, alertDailyChars: 150_000, stopAtShareOfPool: 0.5 }),
   google:     Object.freeze({ monthlyPoolChars: 1_000_000, cycleStartDay: 1, dailyCapChars:   100_000, alertDailyChars:  30_000, stopAtShareOfPool: 0.5 }),
