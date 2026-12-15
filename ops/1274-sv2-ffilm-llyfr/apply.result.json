@@ -1,0 +1,25 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S0090L01U01",
+   "expect": {
+    "known_text": "did you enjoy that film? yes, I enjoyed it",
+    "target_text": "wnest ti joio'r ffilm 'na? do, joies i fe"
+   },
+   "set": {
+    "known_text": "did you enjoy that book? yes, I enjoyed it",
+    "target_text": "wnest ti joio'r llyfr 'na? do, joies i fe"
+   }
+  }
+ ],
+ "result": {
+  "status": 503,
+  "body": {
+   "ok": false,
+   "code": "POPTY_RESTARTING",
+   "retryAfterS": 120,
+   "error": "Popty is restarting for a deploy (draining since 2026-12-15T19:50:56.748Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  }
+ }
+}
