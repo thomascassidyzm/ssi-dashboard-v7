@@ -1,0 +1,978 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0265L01U06",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 265,
+    "lego_index": 1,
+    "known_text": "he didn’t tell me anything else",
+    "target_text": "ddwedodd e ddim unrhyw beth arall wrtha i",
+    "position": 13,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "introduce": true,
+    "status": "draft",
+    "register": null,
+    "difficulty": null,
+    "connected_lego_ids": [],
+    "target_text_roman": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "source": "seed_sentence",
+     "source_seed": 265
+    },
+    "known_gloss_segments": null,
+    "word_count": 40,
+    "target_syllable_count": null,
+    "known_audio_id": "d0340c46-f279-4190-848f-2ab98043eba3",
+    "target1_audio_id": "8fca15d5-13dd-4cb7-8d70-8f9fcc554a41",
+    "target2_audio_id": "1b669972-80ac-4afc-8f7a-60cfe51d0bc5",
+    "target1_duration_ms": 2832,
+    "target2_duration_ms": 2832,
+    "lego_count": 6,
+    "decomposition": [
+     {
+      "legoId": "S0265L01",
+      "target": "ddwedodd",
+      "known": "he didn’t tell me",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0265L01",
+      "target": " e",
+      "known": "",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0265L01",
+      "target": " ddim",
+      "known": "",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " unrhyw",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " beth",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " arall",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0265L01",
+      "target": " wrtha",
+      "known": "",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0265L01",
+      "target": " i",
+      "known": "",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_sv2_for_eng:S0079L01U01",
+   "expect": {
+    "known_text": "he didn’t tell me anything else",
+    "target_text": "ddwedodd e ddim unrhyw beth arall wrtha i"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01B01",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he wants",
+    "target_text": "ddwedodd e fod e’n moyn",
+    "position": 5,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " moyn",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01B02",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he’s trying",
+    "target_text": "ddwedodd e fod e’n trio",
+    "position": 6,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " trio",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01B03",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he’s going to",
+    "target_text": "ddwedodd e fod e’n mynd i",
+    "position": 7,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " mynd",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01U02",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he wants to learn Welsh",
+    "target_text": "ddwedodd e fod e’n moyn dysgu Cymraeg",
+    "position": 8,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0002L01",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " moyn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01U03",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he’s trying to speak Welsh",
+    "target_text": "ddwedodd e fod e’n trio siarad Cymraeg",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " trio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01U04",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he wants to practise speaking",
+    "target_text": "ddwedodd e fod e’n moyn ymarfer siarad",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0005L01"
+    ],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " moyn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0005L01",
+      "target": " ymarfer siarad",
+      "known": "to practise speaking",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01U05",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he knows your sister",
+    "target_text": "ddwedodd e fod e’n nabod dy chwaer di",
+    "position": 11,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0073L05"
+    ],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " nabod",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0073L05",
+      "target": " dy chwaer di",
+      "known": "your sister",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01U06",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he’s going to practise more",
+    "target_text": "ddwedodd e fod e’n mynd i ymarfer mwy",
+    "position": 12,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0004L01",
+     "S0021L02"
+    ],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " mynd",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " ymarfer",
+      "known": "to practise",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0021L02",
+      "target": " mwy",
+      "known": "more",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S0079L01U07",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 79,
+    "lego_index": 1,
+    "known_text": "he said that he wants to ask you",
+    "target_text": "ddwedodd e fod e’n moyn gofyn i ti",
+    "position": 13,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "connected_lego_ids": [
+     "S0056L02"
+    ],
+    "metadata": {
+     "source": "cs #919 draft, Deborah approved 2026-12-15",
+     "job": "922"
+    },
+    "decomposition": [
+     {
+      "legoId": "S0079L01",
+      "target": "ddwedodd e fod e",
+      "known": "he said that he",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " moyn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0056L02",
+      "target": " gofyn i ti",
+      "known": "to ask you",
+      "isGhost": false
+     }
+    ]
+   }
+  }
+ ],
+ "result": {
+  "status": 200,
+  "body": {
+   "ok": true,
+   "dryRun": false,
+   "applied": true,
+   "event_id": "a7c8a994-35d5-4b47-9feb-2b17f6abc4ba",
+   "results": [
+    {
+     "index": 0,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0265L01U06"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0265L01U06",
+      "seed_number": 265,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he didn’t tell me anything else",
+      "target_text": "ddwedodd e ddim unrhyw beth arall wrtha i",
+      "known_audio_id": "d0340c46-f279-4190-848f-2ab98043eba3",
+      "target1_audio_id": "8fca15d5-13dd-4cb7-8d70-8f9fcc554a41",
+      "target2_audio_id": "1b669972-80ac-4afc-8f7a-60cfe51d0bc5",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 1,
+     "op": "phrase.delete",
+     "key": {
+      "course_code": "cym_sv2_for_eng",
+      "id": "cym_sv2_for_eng:S0079L01U01"
+     },
+     "before": {
+      "id": "cym_sv2_for_eng:S0079L01U01",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he didn’t tell me anything else",
+      "target_text": "ddwedodd e ddim unrhyw beth arall wrtha i",
+      "known_audio_id": "d0340c46-f279-4190-848f-2ab98043eba3",
+      "target1_audio_id": "8fca15d5-13dd-4cb7-8d70-8f9fcc554a41",
+      "target2_audio_id": "1b669972-80ac-4afc-8f7a-60cfe51d0bc5",
+      "presentation_audio_id": null
+     },
+     "after": null,
+     "changed": true
+    },
+    {
+     "index": 2,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01B01"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01B01",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he wants",
+      "target_text": "ddwedodd e fod e’n moyn",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 3,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01B02"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01B02",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he’s trying",
+      "target_text": "ddwedodd e fod e’n trio",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 4,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01B03"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01B03",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he’s going to",
+      "target_text": "ddwedodd e fod e’n mynd i",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 5,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01U02"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01U02",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he wants to learn Welsh",
+      "target_text": "ddwedodd e fod e’n moyn dysgu Cymraeg",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 6,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01U03"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01U03",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he’s trying to speak Welsh",
+      "target_text": "ddwedodd e fod e’n trio siarad Cymraeg",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 7,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01U04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01U04",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he wants to practise speaking",
+      "target_text": "ddwedodd e fod e’n moyn ymarfer siarad",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 8,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01U05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01U05",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he knows your sister",
+      "target_text": "ddwedodd e fod e’n nabod dy chwaer di",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 9,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01U06"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01U06",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he’s going to practise more",
+      "target_text": "ddwedodd e fod e’n mynd i ymarfer mwy",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 10,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S0079L01U07"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S0079L01U07",
+      "seed_number": 79,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "he said that he wants to ask you",
+      "target_text": "ddwedodd e fod e’n moyn gofyn i ti",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    }
+   ],
+   "undo_ops": [
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01U07",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01U06",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01U05",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01U04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01U03",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01U02",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01B03",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01B02",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0079L01B01",
+     "restore": true
+    },
+    {
+     "op": "phrase.insert",
+     "row": {
+      "id": "cym_sv2_for_eng:S0079L01U01",
+      "seed_number": 79,
+      "lego_index": 1,
+      "position": 4,
+      "known_text": "he didn’t tell me anything else",
+      "target_text": "ddwedodd e ddim unrhyw beth arall wrtha i",
+      "word_count": 40,
+      "lego_count": 6,
+      "difficulty": null,
+      "register": null,
+      "metadata": {
+       "score": 8,
+       "format": "build_use",
+       "source": "seed_sentence",
+       "source_seed": 265
+      },
+      "status": "draft",
+      "release_batch": null,
+      "created_at": "2026-10-07T15:18:44.619Z",
+      "target_syllable_count": null,
+      "phrase_role": "use",
+      "connected_lego_ids": [],
+      "lego_position": null,
+      "known_audio_id": "d0340c46-f279-4190-848f-2ab98043eba3",
+      "target1_audio_id": "8fca15d5-13dd-4cb7-8d70-8f9fcc554a41",
+      "target2_audio_id": "1b669972-80ac-4afc-8f7a-60cfe51d0bc5",
+      "qa_checked": null,
+      "target1_duration_ms": 2832,
+      "target2_duration_ms": 2832,
+      "lego_id": null,
+      "target_text_roman": null,
+      "target_phrase_id": null,
+      "presentation_audio_id": null,
+      "introduce": true,
+      "decomposition": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ddwedodd",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " e",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " ddim",
+        "isGhost": true
+       },
+       {
+        "known": "anything",
+        "legoId": "S0027L01",
+        "target": " unrhyw beth",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " arall",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " wrtha",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " i",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null,
+      "display_tiling": null,
+      "display_tiling_version": null,
+      "known_gloss_segments": null,
+      "frame_mask": null,
+      "hand_edited_by": null,
+      "hand_edited_at": null,
+      "hand_order": null,
+      "hand_edit_held": null,
+      "hand_lock_overrides": null
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S0265L01U06",
+     "restore": true
+    }
+   ],
+   "undo_file": "2026-12-15T19-49-41-164Z-a7c8a994-35d5-4b47-9feb-2b17f6abc4ba.json"
+  }
+ }
+}

@@ -446,7 +446,19 @@ const SV2_759_ROWS = require('./booth-pins-sv2-759.json').phrases
 const SV2_759_PINS = SV2_759_ROWS.flatMap(([id, cy]) => [['target1', 'human_dan_cym_s'], ['target2', 'human_eleri_cym_s']]
   .map(([role, voiceId]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text: cy,
     pinReason: SV2_759_REASON, pinnedAt: '2026-12-15' })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS)
+/**
+ * SV2 S0079L01 NEW PRACTICE (Aran 2026-12-15, cs #922): #919's 9 rows under "he said that he | ddwedodd e fod e",
+ * approved verbatim by Deborah (edit event a7c8a994, tool tools/course-optimization/sv2-922-s0079l01-2026-12-15.cjs).
+ * No library clip holds any of these words, so every Welsh line goes on 'Record these first' for Dan (target1) and
+ * Eleri (target2), and every English line on Aran's English booth card (known). Fill-empty only; lapses if the words
+ * change; delete to undo.
+ */
+const SV2_922_REASON = 'S0079L01 new practice (Deborah, 15 Dec)'
+const SV2_922_PINS = require('./booth-pins-sv2-922.json').phrases.flatMap(([id, , en, cy]) => [
+  ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy], ['known', 'human_aran_eng', en],
+].map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text,
+  pinReason: SV2_922_REASON, pinnedAt: '2026-12-15' })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**

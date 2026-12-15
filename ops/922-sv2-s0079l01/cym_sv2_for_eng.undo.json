@@ -1,0 +1,153 @@
+{
+  "course_code": "cym_sv2_for_eng",
+  "event_id": "a7c8a994-35d5-4b47-9feb-2b17f6abc4ba",
+  "actor": "sv2-s0079l01 (cs #922)",
+  "created_at": "2026-12-15T19:49:41.164Z",
+  "how_to_undo": "POST /api/production/cym_sv2_for_eng/edit-batch {\"undo_file\":\"2026-12-15T19-49-41-164Z-a7c8a994-35d5-4b47-9feb-2b17f6abc4ba.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01B03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01B02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0079L01B01",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0079L01U01",
+        "seed_number": 79,
+        "lego_index": 1,
+        "position": 4,
+        "known_text": "he didn’t tell me anything else",
+        "target_text": "ddwedodd e ddim unrhyw beth arall wrtha i",
+        "word_count": 40,
+        "lego_count": 6,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "score": 8,
+          "format": "build_use",
+          "source": "seed_sentence",
+          "source_seed": 265
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": null,
+        "known_audio_id": "d0340c46-f279-4190-848f-2ab98043eba3",
+        "target1_audio_id": "8fca15d5-13dd-4cb7-8d70-8f9fcc554a41",
+        "target2_audio_id": "1b669972-80ac-4afc-8f7a-60cfe51d0bc5",
+        "qa_checked": null,
+        "target1_duration_ms": 2832,
+        "target2_duration_ms": 2832,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "",
+            "legoId": null,
+            "target": "ddwedodd",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " e",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " ddim",
+            "isGhost": true
+          },
+          {
+            "known": "anything",
+            "legoId": "S0027L01",
+            "target": " unrhyw beth",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " arall",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " wrtha",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " i",
+            "isGhost": true
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0265L01U06",
+      "restore": true
+    }
+  ]
+}
