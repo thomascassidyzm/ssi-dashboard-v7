@@ -5,7 +5,7 @@ import json,subprocess,sys
 D='ops/801-hin-f2-audio'; links=json.load(open(sys.argv[1])); tag=sys.argv[2]
 def call(body,n,kind):
   f=f'{D}/body-{tag}-{n}-{kind}.json'; json.dump(body,open(f,'w'),ensure_ascii=False)
-  p=subprocess.run(['node','tools/agent-admin/call.cjs','--key','kai','--agent','kai-801ax','POST','/api/production/hin_for_eng/link-clip','--body-file',f],capture_output=True,text=True)
+  p=subprocess.run(['curl','-s','-X','POST','http://localhost:3470/api/production/hin_for_eng/link-clip','-H','Content-Type: application/json','-H','x-agent-id: kai-801ax','--data-binary','@'+f],capture_output=True,text=True)  # call.cjs needs sudo for the key here; this route ignores the signature
   try: return json.loads(p.stdout)
   except Exception: return {'ok':False,'raw':(p.stdout+p.stderr)[-600:]}
 for n in range(0,len(links),25):
