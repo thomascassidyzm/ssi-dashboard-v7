@@ -1,0 +1,7 @@
+cs #752 (Aran 2026-12-15, Deborah flag): sv2 'ma' -> 'mae' before a noun subject, 26 phrases, spelling only: each linked take relabelled and relinked (19 clips), no re-record pins. Audit (tools/audit-linked-clip-text.cjs) shows 0 mismatches on these rows.
+Held: S0181L02U01-U05 ('ma’n rhai ni') — their clips belong to another course, so relabelling them would change that course too. Part B ('mae e’n' -> 'ma fe’n') was not applied: 'mae e’n' is the text of LEGOs S1130L03, S1222L03 and S1293L03.
+part1 event 2c09f5e7-f01c-4d7b-a776-6ebcfb833ca9 undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-41-11-503Z-2c09f5e7-f01c-4d7b-a776-6ebcfb833ca9.json","apply":true}
+part2a event bce3ff85-a8c3-4fac-afb6-5bbde747844c undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-42-01-973Z-bce3ff85-a8c3-4fac-afb6-5bbde747844c.json","apply":true}
+part2b event 1c09b987-fbb7-4764-8f46-32fe4b421935 undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-42-32-157Z-1c09b987-fbb7-4764-8f46-32fe4b421935.json","apply":true}
+part3 event 3298b623-c126-4a3c-96a3-7252a885a8d1 undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-41-26-744Z-3298b623-c126-4a3c-96a3-7252a885a8d1.json","apply":true}
+part4 event a91f86ba-3445-4297-86cf-8dcbea709e3e undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-41-47-984Z-a91f86ba-3445-4297-86cf-8dcbea709e3e.json","apply":true}
