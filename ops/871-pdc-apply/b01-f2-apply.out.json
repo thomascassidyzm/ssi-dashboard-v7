@@ -1,0 +1,31 @@
+sudo: I'm sorry tomcassidy. I'm afraid I can't do that
+node:child_process:955
+    throw err;
+    ^
+
+Error: Command failed: sudo -n -u popty node /home/tomcassidy/watson-work/ssi-dashboard-v7/871-apply-kai-approved-pdc-for-eng-f/tools/agent-admin/sign.cjs
+sudo: I'm sorry tomcassidy. I'm afraid I can't do that
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:916:11)
+    at execFileSync (node:child_process:952:15)
+    at Object.<anonymous> (/home/tomcassidy/watson-work/ssi-dashboard-v7/871-apply-kai-approved-pdc-for-eng-f/tools/agent-admin/call.cjs:38:16)
+    at Module._compile (node:internal/modules/cjs/loader:1705:14)
+    at Object..js (node:internal/modules/cjs/loader:1838:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14) {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    '',
+    "sudo: I'm sorry tomcassidy. I'm afraid I can't do that\n"
+  ],
+  pid: 938240,
+  stdout: '',
+  stderr: "sudo: I'm sorry tomcassidy. I'm afraid I can't do that\n"
+}
+
+Node.js v22.22.1
