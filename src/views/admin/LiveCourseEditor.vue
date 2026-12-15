@@ -186,7 +186,7 @@ import { ref, reactive, computed, shallowRef, h, onBeforeUnmount, watch } from '
 import { useRoute, useRouter } from 'vue-router'
 import { getApiBaseUrl } from '../../services/api'
 
-const COURSES = [{ code: 'kor_for_eng', label: 'Korean' }]
+const COURSES = [{ code: 'kor_for_eng', label: 'Korean' }, { code: 'cym_for_kor', label: 'Welsh for Korean (Kai draft)' }]
 const PAGE = 20
 const route = useRoute()
 const router = useRouter()
