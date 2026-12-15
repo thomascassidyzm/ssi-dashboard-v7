@@ -469,7 +469,17 @@ const SV2_1274_EN = 'did you enjoy that book? yes, I enjoyed it'
 const SV2_1274_PINS = [['target1', 'human_dan_cym_s', SV2_1274_CY], ['target2', 'human_eleri_cym_s', SV2_1274_CY], ['known', 'human_aran_eng', SV2_1274_EN]]
   .map(([role, voiceId, text]) => Object.freeze({ phraseId: SV2_1274_ID, role, voiceId, text,
     pinReason: 'ffilm is feminine, now llyfr (Deborah, 15 Dec)', pinnedAt: '2026-12-15' }))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS)
+/**
+ * SV2 S0098L01 NEW PRACTICE (Aran 2026-12-15, cs #941): #933's 8 rows under "I’m happy | dw i’n hapus", approved verbatim
+ * by Deborah 20:24Z (tool tools/course-optimization/sv2-941-s0098l01-2026-12-15.cjs; event in ops/941-sv2-s0098l01/).
+ * No clip in the course holds these words, so every Welsh line goes on 'Record these first' for Dan (target1) and Eleri
+ * (target2), and every English line on Aran's English booth card (known). Fill-empty only; lapses if the words change.
+ */
+const SV2_941_PINS = require('./booth-pins-sv2-941.json').phrases.flatMap(([id, , en, cy]) => [
+  ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy], ['known', 'human_aran_eng', en],
+].map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text,
+  pinReason: 'S0098L01 new practice (Deborah, 15 Dec)', pinnedAt: '2026-12-15' })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
