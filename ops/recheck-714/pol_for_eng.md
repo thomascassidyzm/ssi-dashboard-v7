@@ -125,5 +125,5 @@ Still 13 rows. This is audio, not text: 489 characters if an audio pass is queue
 
 ## Gaps
 - **Does the player play a LEGO with no rows?** Still open, as on 7 Dec. Canon P25 says it does not, but I did not trace it through the player.
-- **Families 2 and 4 in 301-668** come from a scanner list I read by eye. The counts there (about 9 and about 12) are estimates. Its 9 "tag" hits in 301-668 were all false alarms (the "m" in "I'm").
+- **Family 2 in 301-668** comes from a scanner list I read by eye. Its counts (about 9 synonyms, about 12 where the Polish seed differs) are estimates. Its 9 "tag" hits in 301-668 were all false alarms (the "m" in "I'm").
 - **Knock-on rows** are counted, not reworded, the same as on 7 Dec.
