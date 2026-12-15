@@ -1,0 +1,2 @@
+cs #753 (Aran 2026-12-15): sv2 S1474L01B02 "dw i ddim, yn anffodus" re-homed to S1086L02B05 (build), event 2bbf7b38. Undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-38-18-394Z-2bbf7b38-dfff-4f8a-897e-adcbae45a25e.json","apply":true} (copy: cym_sv2_for_eng.undo.json). Tool: tools/course-optimization/sv2-753-rehome-s1474-2026-12-15.cjs.
+S1474L01U02 HELD: 'mae hi angen' is first taught at S1319L01 (seed 1319), after S1303L03; clean home is S1319L01 (use), awaiting Aran.

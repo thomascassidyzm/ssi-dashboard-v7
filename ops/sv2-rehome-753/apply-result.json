@@ -1,0 +1,196 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S1086L02B05",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 1086,
+    "lego_index": 2,
+    "known_text": "I don’t, unfortunately",
+    "target_text": "dw i ddim, yn anffodus",
+    "position": 13,
+    "lego_position": "end",
+    "phrase_role": "build",
+    "introduce": true,
+    "status": "draft",
+    "register": null,
+    "difficulty": null,
+    "connected_lego_ids": [],
+    "target_text_roman": null,
+    "metadata": {
+     "format": "build_use",
+     "pipeline": "v2"
+    },
+    "known_gloss_segments": null,
+    "word_count": 16,
+    "target_syllable_count": null,
+    "known_audio_id": "f0205d5b-ce37-4c94-a14c-8a6838e379b0",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "target1_duration_ms": null,
+    "target2_duration_ms": 1905,
+    "lego_count": 3,
+    "decomposition": [
+     {
+      "legoId": "S0057L01",
+      "target": "dw i ddim",
+      "known": "I don't",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": ",",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1086L02",
+      "target": " yn anffodus",
+      "known": "unfortunately",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_sv2_for_eng:S1474L01B02",
+   "expect": {
+    "known_text": "I don’t, unfortunately",
+    "target_text": "dw i ddim, yn anffodus"
+   }
+  }
+ ],
+ "result": {
+  "status": 200,
+  "body": {
+   "ok": true,
+   "dryRun": false,
+   "applied": true,
+   "event_id": "2bbf7b38-dfff-4f8a-897e-adcbae45a25e",
+   "results": [
+    {
+     "index": 0,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S1086L02B05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S1086L02B05",
+      "seed_number": 1086,
+      "lego_index": 2,
+      "lego_id": null,
+      "known_text": "I don’t, unfortunately",
+      "target_text": "dw i ddim, yn anffodus",
+      "known_audio_id": "f0205d5b-ce37-4c94-a14c-8a6838e379b0",
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 1,
+     "op": "phrase.delete",
+     "key": {
+      "course_code": "cym_sv2_for_eng",
+      "id": "cym_sv2_for_eng:S1474L01B02"
+     },
+     "before": {
+      "id": "cym_sv2_for_eng:S1474L01B02",
+      "seed_number": 1474,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I don’t, unfortunately",
+      "target_text": "dw i ddim, yn anffodus",
+      "known_audio_id": "f0205d5b-ce37-4c94-a14c-8a6838e379b0",
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "after": null,
+     "changed": true
+    }
+   ],
+   "undo_ops": [
+    {
+     "op": "phrase.insert",
+     "row": {
+      "id": "cym_sv2_for_eng:S1474L01B02",
+      "seed_number": 1474,
+      "lego_index": 1,
+      "position": 2,
+      "known_text": "I don’t, unfortunately",
+      "target_text": "dw i ddim, yn anffodus",
+      "word_count": 16,
+      "lego_count": 3,
+      "difficulty": null,
+      "register": null,
+      "metadata": {
+       "format": "build_use",
+       "pipeline": "v2"
+      },
+      "status": "draft",
+      "release_batch": null,
+      "created_at": "2026-10-09T01:41:05.841Z",
+      "target_syllable_count": null,
+      "phrase_role": "build",
+      "connected_lego_ids": [],
+      "lego_position": "start",
+      "known_audio_id": "f0205d5b-ce37-4c94-a14c-8a6838e379b0",
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "qa_checked": null,
+      "target1_duration_ms": null,
+      "target2_duration_ms": 1905,
+      "lego_id": null,
+      "target_text_roman": null,
+      "target_phrase_id": null,
+      "presentation_audio_id": null,
+      "introduce": true,
+      "decomposition": [
+       {
+        "known": "I don’t",
+        "legoId": "S0057L01",
+        "target": "dw i ddim",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "unfortunately",
+        "legoId": "S1086L02",
+        "target": " yn anffodus",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": 2633,
+      "display_tiling": null,
+      "display_tiling_version": null,
+      "known_gloss_segments": null,
+      "frame_mask": null,
+      "hand_edited_by": null,
+      "hand_edited_at": null,
+      "hand_order": null,
+      "hand_edit_held": null,
+      "hand_lock_overrides": null
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S1086L02B05",
+     "restore": true
+    }
+   ],
+   "undo_file": "2026-12-15T13-38-18-394Z-2bbf7b38-dfff-4f8a-897e-adcbae45a25e.json"
+  }
+ }
+}

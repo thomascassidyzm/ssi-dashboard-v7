@@ -428,7 +428,7 @@ const SV2_638_PINS = [Object.freeze({ phraseId: 'cym_sv2_for_eng:S1037L03B01', r
  * relinked (edit event 3940e3ff) and carry no pin (Aran's re-record rule: punctuation keeps its clip).
  */
 const SV2_743_ROWS = [
-  ['S1474L01B02', 'dw i ddim, yn anffodus'],
+  ['S1086L02B05', 'dw i ddim, yn anffodus'], // was S1474L01B02, re-homed under yn anffodus (cs #753, event 2bbf7b38)
   ['S1474L01U02', 'mae hi angen eistedd lawr, ond dw i ddim, yn anffodus'],
 ]
 const SV2_743_PINS = SV2_743_ROWS.flatMap(([id, cy]) => [
