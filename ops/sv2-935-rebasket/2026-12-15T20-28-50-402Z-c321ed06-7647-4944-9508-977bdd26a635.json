@@ -1,0 +1,195 @@
+{
+  "course_code": "cym_sv2_for_eng",
+  "event_id": "c321ed06-7647-4944-9508-977bdd26a635",
+  "actor": "sv2-rebasket-s0100-s0101 (cs #935)",
+  "created_at": "2026-12-15T20:28:50.402Z",
+  "how_to_undo": "POST /api/production/cym_sv2_for_eng/edit-batch {\"undo_file\":\"2026-12-15T20-28-50-402Z-c321ed06-7647-4944-9508-977bdd26a635.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0101L01B01",
+        "seed_number": 101,
+        "lego_index": 1,
+        "position": 1,
+        "known_text": "I feel that I’ve done very well in a short time",
+        "target_text": "dw i’n teimlo bo’ fi ’di gwneud yn dda iawn mewn amser byr",
+        "word_count": 13,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 16,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0020L01",
+          "S0030L03",
+          "S0099L02",
+          "S0100L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "1dc94428-cb27-4630-a4ec-47ec3dc375bc",
+        "target1_audio_id": "789602c8-cf85-4112-bbfa-4c1b7c89a333",
+        "target2_audio_id": "b2eb7f46-0b73-4911-80b1-a13a1161fe2a",
+        "qa_checked": null,
+        "target1_duration_ms": 6216,
+        "target2_duration_ms": 4104,
+        "lego_id": "S0101L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I feel",
+            "legoId": "S0100L01",
+            "target": "dw i’n teimlo",
+            "isGhost": false
+          },
+          {
+            "known": "that I",
+            "legoId": "S0020L01",
+            "target": " bo’ fi",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " ’di",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " gwneud",
+            "isGhost": true
+          },
+          {
+            "known": "very well",
+            "legoId": "S0030L03",
+            "target": " yn dda iawn",
+            "isGhost": false
+          },
+          {
+            "known": "in a short time",
+            "legoId": "S0099L02",
+            "target": " mewn amser byr",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0100L01B06",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0100L01U01",
+        "seed_number": 100,
+        "lego_index": 1,
+        "position": 6,
+        "known_text": "how do you feel today?",
+        "target_text": "sut wyt ti’n teimlo heddiw?",
+        "word_count": 27,
+        "lego_count": 5,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "score": 8,
+          "format": "build_use",
+          "source": "seed_sentence",
+          "source_seed": 101
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": null,
+        "known_audio_id": "3cdfb88c-d217-4efc-adac-2b402f39f222",
+        "target1_audio_id": "23710e2a-bb47-4008-9272-fba26db0d630",
+        "target2_audio_id": "fc16abfc-295b-492a-ad4a-8a8e760feb3f",
+        "qa_checked": null,
+        "target1_duration_ms": 2112,
+        "target2_duration_ms": 3024,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "how",
+            "legoId": "S0006L03",
+            "target": "sut",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " wyt",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " ti’n",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " teimlo",
+            "isGhost": true
+          },
+          {
+            "known": "today",
+            "legoId": "S0081L02",
+            "target": " heddiw",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": "?",
+            "isGhost": true
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0101L01U03",
+      "restore": true
+    }
+  ]
+}
