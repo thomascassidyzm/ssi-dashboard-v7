@@ -429,7 +429,7 @@ const SV2_638_PINS = [Object.freeze({ phraseId: 'cym_sv2_for_eng:S1037L03B01', r
  */
 const SV2_743_ROWS = [
   ['S1086L02B05', 'dw i ddim, yn anffodus'], // was S1474L01B02, re-homed under yn anffodus (cs #753, event 2bbf7b38)
-  ['S1474L01U02', 'mae hi angen eistedd lawr, ond dw i ddim, yn anffodus'],
+  ['S1319L01U08', 'mae hi angen eistedd lawr, ond dw i ddim, yn anffodus'], // was S1474L01U02, re-homed under mae hi angen (cs #759, event 4344eb3d)
 ]
 const SV2_743_PINS = SV2_743_ROWS.flatMap(([id, cy]) => [
   ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy],

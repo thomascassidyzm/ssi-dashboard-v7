@@ -1,0 +1,246 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_sv2_for_eng:S1319L01U08",
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 1319,
+    "lego_index": 1,
+    "known_text": "she needs to sit down, but I don’t, unfortunately",
+    "target_text": "mae hi angen eistedd lawr, ond dw i ddim, yn anffodus",
+    "position": 12,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "introduce": true,
+    "status": "draft",
+    "register": null,
+    "difficulty": null,
+    "connected_lego_ids": [],
+    "target_text_roman": null,
+    "metadata": {
+     "format": "build_use",
+     "pipeline": "v2",
+     "scored_at": "2026-10-09T01:41:05.803Z"
+    },
+    "known_gloss_segments": null,
+    "word_count": 46,
+    "target_syllable_count": null,
+    "known_audio_id": "a90476b8-64c6-459f-a83b-e6dff6222e66",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "target1_duration_ms": null,
+    "target2_duration_ms": 3474,
+    "lego_count": 9,
+    "decomposition": [
+     {
+      "legoId": "S1319L01",
+      "target": "mae hi angen",
+      "known": "she needs",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S1303L03",
+      "target": " eistedd lawr",
+      "known": "to sit down",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": ",",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0011L01",
+      "target": " ond",
+      "known": "but",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0057L01",
+      "target": " dw i ddim",
+      "known": "I don't",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": ",",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1086L02",
+      "target": " yn anffodus",
+      "known": "unfortunately",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_sv2_for_eng:S1474L01U02",
+   "expect": {
+    "known_text": "she needs to sit down, but I don’t, unfortunately",
+    "target_text": "mae hi angen eistedd lawr, ond dw i ddim, yn anffodus"
+   }
+  }
+ ],
+ "result": {
+  "status": 200,
+  "body": {
+   "ok": true,
+   "dryRun": false,
+   "applied": true,
+   "event_id": "4344eb3d-1c85-4518-96d2-8d5f6bf8facd",
+   "results": [
+    {
+     "index": 0,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_sv2_for_eng:S1319L01U08"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_sv2_for_eng:S1319L01U08",
+      "seed_number": 1319,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she needs to sit down, but I don’t, unfortunately",
+      "target_text": "mae hi angen eistedd lawr, ond dw i ddim, yn anffodus",
+      "known_audio_id": "a90476b8-64c6-459f-a83b-e6dff6222e66",
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 1,
+     "op": "phrase.delete",
+     "key": {
+      "course_code": "cym_sv2_for_eng",
+      "id": "cym_sv2_for_eng:S1474L01U02"
+     },
+     "before": {
+      "id": "cym_sv2_for_eng:S1474L01U02",
+      "seed_number": 1474,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she needs to sit down, but I don’t, unfortunately",
+      "target_text": "mae hi angen eistedd lawr, ond dw i ddim, yn anffodus",
+      "known_audio_id": "a90476b8-64c6-459f-a83b-e6dff6222e66",
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "after": null,
+     "changed": true
+    }
+   ],
+   "undo_ops": [
+    {
+     "op": "phrase.insert",
+     "row": {
+      "id": "cym_sv2_for_eng:S1474L01U02",
+      "seed_number": 1474,
+      "lego_index": 1,
+      "position": 6,
+      "known_text": "she needs to sit down, but I don’t, unfortunately",
+      "target_text": "mae hi angen eistedd lawr, ond dw i ddim, yn anffodus",
+      "word_count": 46,
+      "lego_count": 9,
+      "difficulty": null,
+      "register": null,
+      "metadata": {
+       "format": "build_use",
+       "pipeline": "v2",
+       "scored_at": "2026-10-09T01:41:05.803Z"
+      },
+      "status": "draft",
+      "release_batch": null,
+      "created_at": "2026-10-09T01:41:05.841Z",
+      "target_syllable_count": null,
+      "phrase_role": "use",
+      "connected_lego_ids": [],
+      "lego_position": "end",
+      "known_audio_id": "a90476b8-64c6-459f-a83b-e6dff6222e66",
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "qa_checked": null,
+      "target1_duration_ms": null,
+      "target2_duration_ms": 3474,
+      "lego_id": null,
+      "target_text_roman": null,
+      "target_phrase_id": null,
+      "presentation_audio_id": null,
+      "introduce": true,
+      "decomposition": [
+       {
+        "known": "she needs",
+        "legoId": "S1319L01",
+        "target": "mae hi angen",
+        "isGhost": false
+       },
+       {
+        "known": "to sit down",
+        "legoId": "S1303L03",
+        "target": " eistedd lawr",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "but",
+        "legoId": "S0011L01",
+        "target": " ond",
+        "isGhost": false
+       },
+       {
+        "known": "I don’t",
+        "legoId": "S0057L01",
+        "target": " dw i ddim",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "unfortunately",
+        "legoId": "S1086L02",
+        "target": " yn anffodus",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": 2633,
+      "display_tiling": null,
+      "display_tiling_version": null,
+      "known_gloss_segments": null,
+      "frame_mask": null,
+      "hand_edited_by": null,
+      "hand_edited_at": null,
+      "hand_order": null,
+      "hand_edit_held": null,
+      "hand_lock_overrides": null
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_sv2_for_eng:S1319L01U08",
+     "restore": true
+    }
+   ],
+   "undo_file": "2026-12-15T13-50-57-860Z-4344eb3d-1c85-4518-96d2-8d5f6bf8facd.json"
+  }
+ }
+}

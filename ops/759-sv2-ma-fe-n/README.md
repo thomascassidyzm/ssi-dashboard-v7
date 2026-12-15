@@ -5,3 +5,5 @@ batch3 event 78a24856-ed2c-4f9d-aeec-d21a360738ab undo: POST /api/production/cym
 batch4 event b564d2a1-5c5f-4ea1-a033-e79d108ff667 undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-49-29-884Z-b564d2a1-5c5f-4ea1-a033-e79d108ff667.json","apply":true}
 batch5 event bbda5438-6cbb-4628-9cc6-583f8892849c undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-49-45-870Z-bbda5438-6cbb-4628-9cc6-583f8892849c.json","apply":true}
 batch6 event be3d44fd-20c3-41ec-95b7-e22be43c709c undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-50-07-019Z-be3d44fd-20c3-41ec-95b7-e22be43c709c.json","apply":true}
+rehome event 4344eb3d-1c85-4518-96d2-8d5f6bf8facd: S1474L01U02 -> S1319L01U08 (use), Aran English clip a90476b8 carried; undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-50-57-860Z-4344eb3d-1c85-4518-96d2-8d5f6bf8facd.json","apply":true}. Tool: tools/course-optimization/sv2-753-rehome-s1474-2026-12-15.cjs.
+Audit (tools/audit-linked-clip-text.cjs, 15 Dec after both parts): 0 mismatches on the 55 changed rows + S1319L01U08 (301 course-wide, none ours).

@@ -22,8 +22,9 @@ const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, 
 const DARK = 'S1474L01';
 
 const MOVES = [ // [old id, new LEGO, role]
-  ['S1474L01B02', 'S1086L02', 'build'],
-  // HELD: S1474L01U02 -> S1303L03 fails — 'mae hi angen' is first taught at S1319L01 (seed 1319, after 1303); the
+  // ['S1474L01B02', 'S1086L02', 'build'],  APPLIED by #753 (event 2bbf7b38) — now S1086L02B05.
+  ['S1474L01U02', 'S1319L01', 'use'], // cs #759: Aran said Y (15 Dec 13:45Z)
+  // WAS HELD: S1474L01U02 -> S1303L03 fails — 'mae hi angen' is first taught at S1319L01 (seed 1319, after 1303); the
   // decomposer leaves 'hi angen' untiled there. It tiles cleanly under S1319L01 she needs|mae hi angen (use); that home
   // waits for Aran's yes: ['S1474L01U02', 'S1319L01', 'use'].
 ];
@@ -79,7 +80,7 @@ function plan(api, dz = require('../../services/phrase-decomposer.cjs')) {
   const left = phrases.filter((q) => q._lego === DARK && !MOVES.some((m) => m[0] === sid(q.id)));
   const stay = left.map((q) => `${sid(q.id)} ${q.phrase_role} ${q.known_text} | ${q.target_text}${STAYS[sid(q.id)] === q.phrase_role ? '' : ' — NOT PLANNED'}`);
   const nb = left.filter((q) => q.phrase_role === 'build').length, nu = left.filter((q) => q.phrase_role === 'use').length;
-  if (nb !== 3 || nu !== 5 + (MOVES.some((m) => m[0] === 'S1474L01U02') ? 0 : 1)) problems.push(`${DARK} would keep ${nb} build + ${nu} use`);
+  if (nb !== 3 || nu !== 5) problems.push(`${DARK} would keep ${nb} build + ${nu} use`);
   notes.push(`${DARK} keeps ${nb} build + ${nu} use`);
   return { ops, problems, notes, stay };
 }
