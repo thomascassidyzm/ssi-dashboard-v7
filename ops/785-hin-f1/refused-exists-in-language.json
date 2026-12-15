@@ -1,0 +1,250 @@
+[
+ {
+  "role": "target1",
+  "text": "काम करते हैं",
+  "slots": [
+   [
+    "lego",
+    "S0133L03"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0133L03B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"काम करते हैं\" is already recorded in hin — 3 clip(s): 650900f7-4f3e-4385-b52f-aedfba403a3a (voice eve, eng_for_hin known); 333e248c-8278-43d5-8a16-62637352b172 (voice xai_eve, zho_for_hin known); 9036b11a-5d75-4ccb-9a33-64c599feedad (voice xai_eve, kor_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a p"
+ },
+ {
+  "role": "target2",
+  "text": "काम करते हैं",
+  "slots": [
+   [
+    "lego",
+    "S0133L03"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0133L03B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"काम करते हैं\" is already recorded in hin — 3 clip(s): 650900f7-4f3e-4385-b52f-aedfba403a3a (voice eve, eng_for_hin known); 333e248c-8278-43d5-8a16-62637352b172 (voice xai_eve, zho_for_hin known); 9036b11a-5d75-4ccb-9a33-64c599feedad (voice xai_eve, kor_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a p"
+ },
+ {
+  "role": "target1",
+  "text": "मैं नहीं देख पा रहा",
+  "slots": [
+   [
+    "lego",
+    "S0140L03"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0140L03B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"मैं नहीं देख पा रहा\" is already recorded in hin — 1 clip(s): 269d687d-15b6-4f39-91a8-cceafb94a04a (voice eve, eng_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_5283efe8-07d1-4e3a-b615-2ae4a81c1b73 needs a re-record grant for hin_for_eng target1 (Tom's tts_rer"
+ },
+ {
+  "role": "target2",
+  "text": "मैं नहीं देख पा रहा",
+  "slots": [
+   [
+    "lego",
+    "S0140L03"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0140L03B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"मैं नहीं देख पा रहा\" is already recorded in hin — 1 clip(s): 269d687d-15b6-4f39-91a8-cceafb94a04a (voice eve, eng_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_205fc552-2cce-4307-baa1-598b9dc3dd01 needs a re-record grant for hin_for_eng target2 (Tom's tts_rer"
+ },
+ {
+  "role": "known",
+  "text": "different now",
+  "slots": [
+   [
+    "phrase",
+    "hin_for_eng:S0152L01B02"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"different now\" is already recorded in eng — 3 clip(s): cb682a09-fdc7-4ebc-acbd-e41c5d86b993 (voice azure_en-GB-SoniaNeural, ben_for_eng known); bdf65132-6031-4968-9c84-26ea72440dd8 (voice xai_bedd6226, eng_for_mar target1); 04172b1b-bc9e-410d-a468-f10584c22454 (voice xai_gfzdpspr5fdp, eng_for_mar target2). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-c"
+ },
+ {
+  "role": "known",
+  "text": "this week",
+  "slots": [
+   [
+    "phrase",
+    "hin_for_eng:S0186L01B03"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"this week\" is already recorded in eng — 8 clip(s): f6d37a01-a880-49c4-a39d-d49599a57e94 (voice azure_en-GB-RyanNeural, eng_for_pan target2); 0abf7641-87ec-4491-a3d6-6e04a8b1196f (voice azure_en-GB-SoniaNeural, swe_for_eng known); c115e790-f19d-440e-8e90-dee118a67dbb (voice bedd6226, eng_for_pan target1); 59bcfcee-4e39-4478-840b-124ee0f172b9 (voice gfzdpspr5fdp, eng_for_pan target2); 7343ded7-b2a2"
+ },
+ {
+  "role": "target1",
+  "text": "मदद माँगूँ",
+  "slots": [
+   [
+    "lego",
+    "S0203L01"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0203L01B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"मदद माँगूँ\" is already recorded in hin — 1 clip(s): 4e54ac20-1cb8-4b1f-adc7-1caddb34feb7 (voice xai_eve, kor_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_5283efe8-07d1-4e3a-b615-2ae4a81c1b73 needs a re-record grant for hin_for_eng target1 (Tom's tts_rerecord"
+ },
+ {
+  "role": "target2",
+  "text": "मदद माँगूँ",
+  "slots": [
+   [
+    "lego",
+    "S0203L01"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0203L01B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"मदद माँगूँ\" is already recorded in hin — 1 clip(s): 4e54ac20-1cb8-4b1f-adc7-1caddb34feb7 (voice xai_eve, kor_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_205fc552-2cce-4307-baa1-598b9dc3dd01 needs a re-record grant for hin_for_eng target2 (Tom's tts_rerecord"
+ },
+ {
+  "role": "target1",
+  "text": "उस आदमी ने",
+  "slots": [
+   [
+    "lego",
+    "S0228L02"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0228L02B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"उस आदमी ने\" is already recorded in hin — 1 clip(s): 015b7f56-47d0-4df5-8593-f24f0d8bc390 (voice xai_eve, eng_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_5283efe8-07d1-4e3a-b615-2ae4a81c1b73 needs a re-record grant for hin_for_eng target1 (Tom's tts_rerecord"
+ },
+ {
+  "role": "target2",
+  "text": "उस आदमी ने",
+  "slots": [
+   [
+    "lego",
+    "S0228L02"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0228L02B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"उस आदमी ने\" is already recorded in hin — 1 clip(s): 015b7f56-47d0-4df5-8593-f24f0d8bc390 (voice xai_eve, eng_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_205fc552-2cce-4307-baa1-598b9dc3dd01 needs a re-record grant for hin_for_eng target2 (Tom's tts_rerecord"
+ },
+ {
+  "role": "target1",
+  "text": "आपकी मदद करती",
+  "slots": [
+   [
+    "lego",
+    "S0229L03"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0229L03B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"आपकी मदद करती\" is already recorded in hin — 1 clip(s): 808dec66-09bf-4330-9e24-f5ff81fed93b (voice eve, eng_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_5283efe8-07d1-4e3a-b615-2ae4a81c1b73 needs a re-record grant for hin_for_eng target1 (Tom's tts_rerecord_"
+ },
+ {
+  "role": "target2",
+  "text": "आपकी मदद करती",
+  "slots": [
+   [
+    "lego",
+    "S0229L03"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0229L03B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"आपकी मदद करती\" is already recorded in hin — 1 clip(s): 808dec66-09bf-4330-9e24-f5ff81fed93b (voice eve, eng_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_205fc552-2cce-4307-baa1-598b9dc3dd01 needs a re-record grant for hin_for_eng target2 (Tom's tts_rerecord_"
+ },
+ {
+  "role": "known",
+  "text": "having done",
+  "slots": [
+   [
+    "lego",
+    "S0245L03"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0245L03B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"having done\" is already recorded in eng — 1 clip(s): 199f265d-884c-43c5-985a-17cd78211031 (voice azure_en-GB-SoniaNeural, nep_for_eng known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for hin_for_eng known (Tom"
+ },
+ {
+  "role": "target1",
+  "text": "कुछ ही मिनटों में",
+  "slots": [
+   [
+    "lego",
+    "S0253L01"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0253L01B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"कुछ ही मिनटों में\" is already recorded in hin — 1 clip(s): 8fd83bd5-977f-4bd7-b1a2-fc542a54b6ab (voice xai_eve, kor_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_5283efe8-07d1-4e3a-b615-2ae4a81c1b73 needs a re-record grant for hin_for_eng target1 (Tom's tts_r"
+ },
+ {
+  "role": "target2",
+  "text": "कुछ ही मिनटों में",
+  "slots": [
+   [
+    "lego",
+    "S0253L01"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0253L01B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"कुछ ही मिनटों में\" is already recorded in hin — 1 clip(s): 8fd83bd5-977f-4bd7-b1a2-fc542a54b6ab (voice xai_eve, kor_for_hin known). Recordings are per language: link an existing clip (POST /api/production/hin_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_205fc552-2cce-4307-baa1-598b9dc3dd01 needs a re-record grant for hin_for_eng target2 (Tom's tts_r"
+ },
+ {
+  "role": "known",
+  "text": "the people I know",
+  "slots": [
+   [
+    "lego",
+    "S0288L01"
+   ],
+   [
+    "phrase",
+    "hin_for_eng:S0288L01B01"
+   ]
+  ],
+  "code": "EXISTS_IN_LANGUAGE",
+  "error": "\"the people I know\" is already recorded in eng — 5 clip(s): ec9a8b5c-55b2-45d6-aa85-7bf1139b6e40 (voice azure_en-GB-RyanNeural, eng_for_urd target2); 018b86a4-37b6-41f7-8488-4468c9805ca3 (voice azure_en-GB-SoniaNeural, eng_for_urd target1); b68f7701-9094-46b8-99a1-6b5e8401c147 (voice bedd6226, eng_for_urd target1); 7f24e2f2-a39f-445a-acc5-dc3ad3d07b6a (voice gfzdpspr5fdp, eng_for_urd target2); 550"
+ }
+]
