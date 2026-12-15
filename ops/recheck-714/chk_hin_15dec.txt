@@ -1,0 +1,626 @@
+seeds 668 legos 1406 phrases 13571 max lego seed 668 intros 1406
+released? Counter({None: 668})
+seeds with legos 665 missing<=300 []
+NOROWS S0001L01 I = मैं
+TAG S0002L01 True "I'm trying to learn" = सीखने की कोशिश कर रहा हूँ। rows 9
+TAG S0005L02 True "I'm going to practise speaking" = बोलने की प्रैक्टिस करने जा रहा हूँ। rows 13
+TAG S0010L01 True "I'm not sure" = मुझे यक़ीन नहीं है rows 10
+TAG S0062L04 True "I'm not certain" = मुझे यक़ीन नहीं है rows 9
+TAG S0103L02 True 'ongoing-pl' = रहे। rows 8
+TAG S0114L01 True 'yest' = कल rows 7
+TAG S0117L03 True 'we-did' = हमने rows 8
+TAG S0121L05 True 'do-pl' = करते। rows 8
+TAG S0132L03 True 'f-prog' = रही rows 8
+TAG S0133L03 True 'they-do' = करते rows 8
+TAG S0133L04 True 'know-pl' = जानते rows 8
+TAG S0135L01 True 'think-pl' = सोचते rows 7
+TAG S0139L02 True 'polite-do' = करें rows 2
+TAG S0140L03 True 'm-prog' = रहा rows 8
+TAG S0151L01 True 'wh-f' = जिसकी rows 7
+TAG S0153L02 True 'u-ob' = उसी rows 8
+TAG S0162L01 True 'thk-pl' = सोचते rows 7
+TAG S0166L01 True 'i-gen-m' = मेरा rows 6
+TAG S0168L03 True 'c-and' = आकर rows 6
+TAG S0176L03 True '3-wba' = पाएगा। rows 8
+TAG S0180L01 True 'a-while' = थोड़ी देर rows 8
+TAG S0180L02 True 'my-f' = अपनी rows 5
+TAG S0180L04 True "I'd-like-m" = चाहूँगा। rows 7
+TAG S0184L02 True 'a-while-ago' = थोड़ी देर पहले rows 9
+TAG S0186L01 True 'wk-obl' = हफ़्ते rows 7
+TAG S0187L02 True 'so-far' = अब तक rows 9
+TAG S0197L02 True 'in-role-of' = के रूप में rows 3
+TAG S0203L01 True 'request-subj' = माँगूँ rows 7
+TAG S0204L03 True '3sg-subj' = करे। rows 8
+TAG S0211L01 True 'they-erg' = उन्होंने rows 8
+TAG S0211L02 True 'told-pp' = बताया rows 7
+TAG S0214L03 True 'passed-sent-final' = गुज़रा? rows 9
+TAG S0215L03 True 'went-sent-final' = गया। rows 9
+TAG S0217L03 True 'one-or-two' = एक-दो rows 9
+TAG S0217L05 True 'drank-sent-final' = पिया। rows 9
+TAG S0224L03 True 'has-started-sent-final' = शुरू किया है। rows 9
+TAG S0225L04 True 'would-give-sent-final' = देता। rows 9
+TAG S0228L02 False 'erg-postposition' = ने rows 6
+TAG S0229L03 True 'do-f-cond' = करती rows 10
+TAG S0229L04 True 'could-sent-final' = सकती। rows 8
+TAG S0232L02 True 'can-f-sent-final' = सकती है। rows 10
+TAG S0233L03 True 'knows-f-sent-final' = जानती है। rows 9
+TAG S0234L04 True 'met-sent-final' = मिला। rows 8
+TAG S0235L02 True 'occ-f' = हुई rows 6
+TAG S0244L02 True 'emph-particle' = ही rows 8
+TAG S0244L04 True 'learnt-sent-final' = सीख लिया है। rows 9
+TAG S0245L03 True 'do-ger' = करके rows 8
+TAG S0246L03 True 'do-subj' = करे rows 8
+TAG S0248L02 True 'my-cash' = पैसा rows 9
+TAG S0251L02 True 'until-then' = तब तक rows 7
+TAG S0253L01 True 'mins-obl' = मिनटों rows 8
+TAG S0253L03 True 'go-fut-1sg' = जाऊँगा rows 9
+TAG S0255L01 True 'go-ger' = जाने rows 9
+TAG S0258L01 True 'over-there' = वहाँ rows 9
+TAG S0261L01 True 'can-be' = हो सकता rows 10
+TAG S0275L02 True 'for-sf' = लिए। rows 9
+TAG S0278L01 True 'last-night' = कल रात rows 9
+TAG S0287L01 True 'how-many' = कितने rows 9
+TAG S0288L01 True 'rel-pl' = जिन rows 8
+TAG S0288L02 True 'of-them' = उनमें rows 8
+TAG S0291L03 True 'able-sf' = पाऊँगा। rows 9
+TAG S0296L01 True 'a-little-more' = थोड़ा और rows 8
+TAG S0298L02 True 'left-sf' = बचा। rows 7
+TAG S0496L03 True "I'm not planning" = योजना नहीं बना रहा rows 13
+TAG S0504L02 True "I'm going to run" = दौड़ने जा रहा हूँ rows 13
+TAG S0521L01 True "I'm afraid that" = मुझे डर है कि rows 14
+TAG S0526L01 True "I'm finding it hard" = मुश्किल लग रहा है rows 15
+TAG S0555L02 True "I'm too tired" = बहुत थका हुआ हूँ rows 13
+TAG S0568L01 True "I'm expecting" = मुझे उम्मीद है कि rows 15
+TAG S0626L01 True "I'm not thirsty" = मुझे प्यास नहीं है rows 13
+TAG S0654L01 False "I'm not sure" = मुझे यक़ीन नहीं है rows 0
+NOTINSEED_T S0036L02 to interrupt = बाधा डालना | seed: We don't want to interrupt the story. | हम कहानी में बाधा नहीं डालना चाहते। | rows 10
+NOTINSEED_T S0040L03 to feel = महसूस करना | seed: How do you feel at the moment? | आप अभी कैसा महसूस कर रहे हैं? | rows 9
+NOTINSEED_T S0042L02 last = पिछली | seed: I was starting to feel better than last night. | मैं कल रात से बेहतर महसूस करने लगा था। | rows 7
+NOTINSEED_T S0047L01 a good thing = एक अच्छी बात | seed: Because I think that it's a good thing to make mistakes. | क्योंकि मुझे लगता है कि ग़लतियाँ करना अच्छी बात है। | rows 10
+NOTINSEED_T S0055L05 I didn't take = मैंने नहीं ली हो। | seed: I don't enjoy waking up when I didn't sleep very well. | मुझे तब उठना पसंद नहीं जब मैंने अच्छी नींद नहीं ली हो। | rows 8
+NOTINSEED_T S0058L03 it happens = होता है। | seed: It's interesting when you understand enough words. | यह दिलचस्प है जब आप काफ़ी शब्द समझते हैं। | rows 8
+NOTINSEED_T S0061L03 can you say = आप कह सकते हैं? | seed: Could you say that again a little more slowly? | क्या आप यह थोड़ा धीरे दोबारा कह सकते हैं? | rows 11
+NOTINSEED_T S0067L03 do you want = आप चाहते हैं? | seed: Why do you want to stop? | आप रुकना क्यों चाहते हैं? | rows 11
+NOTINSEED_T S0072L02 you are doing = आप कर रहे हैं। | seed: I think that you're doing very well. | मुझे लगता है कि आप बहुत अच्छा कर रहे हैं। | rows 12
+NOTINSEED_T S0076L05 I've learnt = मैंने सीखा है। | seed: I'm very happy with how much I've learnt already. | मैं इससे बहुत ख़ुश हूँ कि मैंने पहले से कितना सीखा है। | rows 11
+NOTINSEED_T S0079L02 you started = आपने शुरू किया? | seed: When did you start to learn? | आपने कब सीखना शुरू किया? | rows 10
+NOTINSEED_T S0083L04 your word = आपकी बात | seed: I agree with what you said about your friend. | मैं इस बात से सहमत हूँ जो आपने अपने दोस्त के बारे में कहा। | rows 10
+NOTINSEED_T S0089L02 I have done = मैंने किया है। | seed: I think that I've done a lot in a short time. | मुझे लगता है कि मैंने कम समय में बहुत कुछ किया है। | rows 11
+NOTINSEED_T S0110L02 after finishing = ख़त्म होने के बाद | seed: We're friends, and after we finish I'd like to relax. | हम दोस्त हैं, और ख़त्म करने के बाद मैं आराम करना चाहूँगा। | rows 12
+NOTINSEED_T S0119L02 your = आपके | seed: Can I ask you something before you leave? | क्या मैं आपसे कुछ पूछ सकता हूँ जाने से पहले? | rows 5
+NOTINSEED_T S0127L01 to see = देखना | seed: That isn't why I wanted to see you. | इसीलिए मैं आपसे मिलना नहीं चाहता था। | rows 8
+NOTINSEED_T S0127L02 that's why = इसलिए | seed: That isn't why I wanted to see you. | इसीलिए मैं आपसे मिलना नहीं चाहता था। | rows 7
+NOTINSEED_T S0131L01 too much = ज़्यादा | seed: There are too many ideas going around in my head. | मेरे दिमाग में बहुत सारे विचार घूम रहे हैं। | rows 7
+NOTINSEED_T S0144L04 as much as...from that = जितना उससे | seed: I woke earlier than I wanted to this morning. | मैं आज सुबह जितना चाहता था उससे पहले उठ गया। | rows 9
+NOTINSEED_T S0162L02 about that = उसके बारे में | seed: What do you think about that? | आप इस बारे में क्या सोचते हैं? | rows 10
+NOTINSEED_T S0179L01 going to = वाले | seed: What are you going to do on Sunday afternoon? | आप रविवार दोपहर क्या करने जा रहे हैं? | rows 7
+NOTINSEED_T S0186L02 thing = चीज़ | seed: Do you want to talk about something different next week? | क्या आप अगले हफ़्ते किसी अलग बारे में बात करना चाहते हैं? | rows 8
+NOTINSEED_T S0186L03 someone else = किसी और | seed: Do you want to talk about something different next week? | क्या आप अगले हफ़्ते किसी अलग बारे में बात करना चाहते हैं? | rows 6
+NOTINSEED_T S0191L01 absolutely = बिलकुल | seed: No I don't mind at all. | नहीं मुझे बिल्कुल कोई आपत्ति नहीं है। | rows 8
+NOTINSEED_T S0202L01 too = भी | seed: Nobody was sure how to answer the question. | किसी को पक्का नहीं था कि सवाल का जवाब कैसे दें। | rows 7
+NOTINSEED_T S0206L03 practice = अभ्यास | seed: I enjoy the chance to practise speaking with you. | मुझे आपके साथ बोलने की प्रैक्टिस करने का मौका अच्छा लगता है। | rows 8
+NOTINSEED_T S0209L04 more = अधिक | seed: They want to spend more time meeting as a group. | वे एक समूह के रूप में मिलने में ज़्यादा समय बिताना चाहते हैं। | rows 8
+NOTINSEED_T S0230L01 such = ऐसे | seed: I know a young man who wants to work with you. | मैं एक नौजवान को जानता हूँ जो आपके साथ काम करना चाहता है। | rows 5
+NOTINSEED_T S0232L02 can-f-sent-final = सकती है। | seed: I know an old woman who can remember the answer. | मैं एक बुज़ुर्ग औरत को जानता हूँ जिसे जवाब याद है। | rows 10
+NOTINSEED_T S0235L02 occ-f = हुई | seed: I met someone who said that he wanted to tell you something. | मैं किसी ऐसे से मिला जिसने कहा कि वो आपको कुछ बताना चाहता था। | rows 6
+NOTINSEED_T S0245L02 this much = इतना | seed: I'm happy with how much I've done in a short time | मैं ख़ुश हूँ कि मैंने कम समय में कितना कुछ किया। | rows 8
+NOTINSEED_T S0245L03 do-ger = करके | seed: I'm happy with how much I've done in a short time | मैं ख़ुश हूँ कि मैंने कम समय में कितना कुछ किया। | rows 8
+NOTINSEED_T S0251L01 until = जब तक | seed: I don't want to find out until after we finish. | मैं ख़त्म होने के बाद तक जानना नहीं चाहता। | rows 8
+NOTINSEED_T S0251L02 until-then = तब तक | seed: I don't want to find out until after we finish. | मैं ख़त्म होने के बाद तक जानना नहीं चाहता। | rows 7
+NOTINSEED_T S0280L01 just = केवल | seed: No I only had to do the most important job. | नहीं मुझे बस सबसे ज़रूरी काम करना था। | rows 9
+NOTINSEED_T S0297L01 such = ऐसे | seed: I don't know many people who speak Hindi. | मैं बहुत कम लोगों को जानता हूँ जो हिंदी बोलते हैं। | rows 9
+NOTINSEED_T S0322L02 she needs to read = उसे पढ़नी है | seed: She said that she needs to read the same book. | उसने कहा कि उसे वही किताब पढ़नी है। | rows 13
+NOTINSEED_T S0339L01 he's hurt himself = ख़ुद को चोट लगा ली | seed: No I think he's hurt himself quite badly. | नहीं मुझे लगता है उसने ख़ुद को काफ़ी बुरी तरह से चोट लगा ली। | rows 14
+NOTINSEED_T S0351L02 to leave me on my own = मुझे अकेला छोड़ना | seed: No he didn't want to leave me on my own. | नहीं वो मुझे अकेला नहीं छोड़ना चाहता था। | rows 13
+NOTINSEED_T S0399L01 to lose hope = उम्मीद खोना | seed: We don't want to lose hope. | हम उम्मीद नहीं खोना चाहते। | rows 11
+NOTINSEED_T S0413L01 near the edge = किनारे के पास | seed: We could fall if we go too close to the edge. | अगर हम किनारे के बहुत पास जाएँ तो हम गिर सकते हैं। | rows 14
+NOTINSEED_T S0534L02 let's not go outside = चलिए बाहर नहीं जाते | seed: Let's not go outside in this dreadful weather. | चलिए इस भयानक मौसम में बाहर नहीं जाते। | rows 13
+NOTINSEED_T S0587L03 we had eggs = हम अंडे खाएँ | seed: She used to insist that we had eggs for supper. | वो हमेशा ज़ोर देती थी कि हम रात के खाने में अंडे खाएँ। | rows 13
+NOTINSEED_T S0616L01 to say you thought that = यह कहने के लिए कि आपने ऐसा सोचा | seed: You were very brave to say you thought that. | आप यह कहने के लिए बहुत साहसी थे कि आपने ऐसा सोचा। | rows 16
+NOTINSEED_K S0008L02 is = है। | seed: I'm going to try to explain what I mean. | मैं समझाने की कोशिश करने जा रहा हूँ कि मेरा मतलब क्या है। | rows 3
+NOTINSEED_K S0008L04 going... that = जा रहा हूँ कि | seed: I'm going to try to explain what I mean. | मैं समझाने की कोशिश करने जा रहा हूँ कि मेरा मतलब क्या है। | rows 11
+NOTINSEED_K S0011L01 i'd like that = चाहूँगा कि | seed: I'd like to be able to speak after you finish. | मैं चाहूँगा कि आप ख़त्म करने के बाद मैं बोल सकूँ। | rows 4
+NOTINSEED_K S0011L03 can speak = बोल सकूँ। | seed: I'd like to be able to speak after you finish. | मैं चाहूँगा कि आप ख़त्म करने के बाद मैं बोल सकूँ। | rows 10
+NOTINSEED_K S0012L01 I wouldn't like that = नहीं चाहूँगा कि | seed: I wouldn't like to guess what's going to happen tomorrow. | मैं नहीं चाहूँगा कि कल क्या होगा इसका अनुमान लगाऊँ। | rows 5
+NOTINSEED_K S0012L03 to guess this = इसका अनुमान लगाऊँ। | seed: I wouldn't like to guess what's going to happen tomorrow. | मैं नहीं चाहूँगा कि कल क्या होगा इसका अनुमान लगाऊँ। | rows 9
+NOTINSEED_K S0015L02 I want that = चाहता हूँ कि | seed: And I want you to speak Hindi with me tomorrow. | और मैं चाहता हूँ कि आप कल मेरे साथ हिंदी बोलें। | rows 5
+NOTINSEED_K S0015L04 you speak = बोलें। | seed: And I want you to speak Hindi with me tomorrow. | और मैं चाहता हूँ कि आप कल मेरे साथ हिंदी बोलें। | rows 8
+NOTINSEED_K S0017L01 to know = जानना | seed: She wants to find out what the answer is. | वो जानना चाहती है कि जवाब क्या है। | rows 7
+NOTINSEED_K S0017L02 she wants that = चाहती है कि | seed: She wants to find out what the answer is. | वो जानना चाहती है कि जवाब क्या है। | rows 6
+NOTINSEED_K S0019L02 to talk = बात करना | seed: But I don't want to stop talking. | लेकिन मैं बात करना बंद नहीं करना चाहता। | rows 9
+NOTINSEED_K S0021L02 are learning? = सीख रहे हैं? | seed: Why are you learning her name? | आप उसका नाम क्यों सीख रहे हैं? | rows 10
+NOTINSEED_K S0022L02 with those people = उन लोगों से | seed: Because I want to meet people who speak Hindi. | क्योंकि मैं उन लोगों से मिलना चाहता हूँ जो हिंदी बोलते हैं। | rows 11
+NOTINSEED_K S0024L02 will be able to = पाऊँगा। | seed: I'm not going to be able to remember easily. | मैं आसानी से याद नहीं कर पाऊँगा। | rows 8
+NOTINSEED_K S0025L02 will do = करेंगे | seed: Are you going to help me before I have to go? | क्या आप मुझे मदद करेंगे जाने से पहले? | rows 8
+NOTINSEED_K S0025L03 before going? = जाने से पहले? | seed: Are you going to help me before I have to go? | क्या आप मुझे मदद करेंगे जाने से पहले? | rows 11
+NOTINSEED_K S0026L01 I like it = मुझे अच्छा लगता है | seed: I like feeling as if I'm nearly ready to go. | मुझे अच्छा लगता है जब लगे कि मैं लगभग जाने के लिए तैयार हूँ। | rows 12
+NOTINSEED_K S0026L02 when = जब | seed: I like feeling as if I'm nearly ready to go. | मुझे अच्छा लगता है जब लगे कि मैं लगभग जाने के लिए तैयार हूँ। | rows 7
+NOTINSEED_K S0026L03 feels that = लगे कि | seed: I like feeling as if I'm nearly ready to go. | मुझे अच्छा लगता है जब लगे कि मैं लगभग जाने के लिए तैयार हूँ। | rows 7
+NOTINSEED_K S0026L05 in order to go = जाने के लिए | seed: I like feeling as if I'm nearly ready to go. | मुझे अच्छा लगता है जब लगे कि मैं लगभग जाने के लिए तैयार हूँ। | rows 9
+NOTINSEED_K S0027L01 in answering = जवाब देने में | seed: I don't like taking too much time to answer. | मुझे जवाब देने में ज़्यादा समय लगाना पसंद नहीं। | rows 8
+NOTINSEED_K S0027L04 I don't like to spend = लगाना पसंद नहीं। | seed: I don't like taking too much time to answer. | मुझे जवाब देने में ज़्यादा समय लगाना पसंद नहीं। | rows 11
+NOTINSEED_K S0030L01 from you = आपसे | seed: I wanted to ask you something yesterday. | मैं कल आपसे कुछ पूछना चाहता था। | rows 7
+NOTINSEED_K S0031L02 from me = मुझसे | seed: You wanted to speak with me tonight. | आप आज रात मुझसे बात करना चाहते थे। | rows 7
+NOTINSEED_K S0031L03 were = थे। | seed: You wanted to speak with me tonight. | आप आज रात मुझसे बात करना चाहते थे। | rows 8
+NOTINSEED_K S0032L02 wanted to = चाहते थे? | seed: Did you want to show me something? | क्या आप मुझे कुछ दिखाना चाहते थे? | rows 10
+NOTINSEED_K S0033L01 how much = कितने | seed: How long have you been learning Hindi? | आप कितने समय से हिंदी सीख रहे हैं? | rows 6
+NOTINSEED_K S0034L02 to stay = रहना | seed: He doesn't want to be quiet when other people are here. | वो चुप नहीं रहना चाहता जब और लोग यहाँ हों। | rows 8
+NOTINSEED_K S0035L02 also = भी | seed: She doesn't want to read anything this afternoon. | वो आज दोपहर कुछ भी पढ़ना नहीं चाहती। | rows 7
+NOTINSEED_K S0036L03 we do want = चाहते। | seed: We don't want to interrupt the story. | हम कहानी में बाधा नहीं डालना चाहते। | rows 8
+NOTINSEED_K S0038L01 approximately = करीब | seed: I've been learning for about a week. | मैं करीब एक हफ़्ते से सीख रहा हूँ। | rows 7
+NOTINSEED_K S0038L03 have been learning = सीख रहा हूँ। | seed: I've been learning for about a week. | मैं करीब एक हफ़्ते से सीख रहा हूँ। | rows 10
+NOTINSEED_K S0039L02 this particular = इस | seed: But I'm a little tired this morning. | लेकिन मैं इस सुबह थोड़ा थका हुआ हूँ। | rows 7
+NOTINSEED_K S0039L04 I am tired = थका हुआ हूँ। | seed: But I'm a little tired this morning. | लेकिन मैं इस सुबह थोड़ा थका हुआ हूँ। | rows 9
+NOTINSEED_K S0040L03 to feel = महसूस करना | seed: How do you feel at the moment? | आप अभी कैसा महसूस कर रहे हैं? | rows 9
+NOTINSEED_K S0040L04 are you feeling = कर रहे हैं? | seed: How do you feel at the moment? | आप अभी कैसा महसूस कर रहे हैं? | rows 10
+NOTINSEED_K S0041L02 am feeling = महसूस कर रहा हूँ। | seed: I feel okay, but I'm starting to feel tired. | मैं ठीक महसूस कर रहा हूँ, लेकिन थकान होने लगी है। | rows 10
+NOTINSEED_K S0041L03 tiredness = थकान | seed: I feel okay, but I'm starting to feel tired. | मैं ठीक महसूस कर रहा हूँ, लेकिन थकान होने लगी है। | rows 5
+NOTINSEED_K S0041L04 is starting to happen = होने लगी है। | seed: I feel okay, but I'm starting to feel tired. | मैं ठीक महसूस कर रहा हूँ, लेकिन थकान होने लगी है। | rows 11
+NOTINSEED_K S0043L01 this = यह | seed: I wasn't thinking about how to answer. | मैं यह नहीं सोच रहा था कि कैसे जवाब दूँ। | rows 8
+NOTINSEED_K S0043L03 wasn't thinking that = नहीं सोच रहा था कि | seed: I wasn't thinking about how to answer. | मैं यह नहीं सोच रहा था कि कैसे जवाब दूँ। | rows 7
+NOTINSEED_K S0043L04 I should answer = जवाब दूँ। | seed: I wasn't thinking about how to answer. | मैं यह नहीं सोच रहा था कि कैसे जवाब दूँ। | rows 10
+NOTINSEED_K S0045L02 of knowing = जानने की | seed: I don't need to know everything. | मुझे सब कुछ जानने की ज़रूरत नहीं है। | rows 9
+NOTINSEED_K S0049L01 like so = ऐसे | seed: It's like this, if you know what I mean. | यह ऐसे है, अगर आप समझते हैं मेरा मतलब। | rows 4
+NOTINSEED_K S0049L02 if you understand = अगर आप समझते हैं | seed: It's like this, if you know what I mean. | यह ऐसे है, अगर आप समझते हैं मेरा मतलब। | rows 11
+NOTINSEED_K S0049L03 my meaning = मेरा मतलब। | seed: It's like this, if you know what I mean. | यह ऐसे है, अगर आप समझते हैं मेरा मतलब। | rows 6
+NOTINSEED_K S0050L03 effort = कोशिश | seed: I'm not trying to finish as quickly as possible. | मैं जितनी जल्दी हो सके ख़त्म करने की कोशिश नहीं कर रहा। | rows 7
+NOTINSEED_K S0051L03 work = काम | seed: I enjoy doing interesting things with my friends. | मुझे अपने दोस्तों के साथ दिलचस्प काम करना अच्छा लगता है। | rows 5
+NOTINSEED_K S0051L04 my own = अपने | seed: I enjoy doing interesting things with my friends. | मुझे अपने दोस्तों के साथ दिलचस्प काम करना अच्छा लगता है। | rows 9
+NOTINSEED_K S0054L03 to you = आपको | seed: We wanted to give you a little more time. | हम आपको थोड़ा और समय देना चाहते थे। | rows 7
+NOTINSEED_K S0055L01 at that time = तब | seed: I don't enjoy waking up when I didn't sleep very well. | मुझे तब उठना पसंद नहीं जब मैंने अच्छी नींद नहीं ली हो। | rows 6
+NOTINSEED_K S0055L02 to get up = उठना | seed: I don't enjoy waking up when I didn't sleep very well. | मुझे तब उठना पसंद नहीं जब मैंने अच्छी नींद नहीं ली हो। | rows 6
+NOTINSEED_K S0055L03 to like = पसंद | seed: I don't enjoy waking up when I didn't sleep very well. | मुझे तब उठना पसंद नहीं जब मैंने अच्छी नींद नहीं ली हो। | rows 3
+NOTINSEED_K S0055L05 I didn't take = मैंने नहीं ली हो। | seed: I don't enjoy waking up when I didn't sleep very well. | मुझे तब उठना पसंद नहीं जब मैंने अच्छी नींद नहीं ली हो। | rows 8
+NOTINSEED_K S0056L04 I can do = कर सकता हूँ। | seed: So I can remember how to say a few words. | तो मैं याद कर सकता हूँ कि कुछ शब्द कैसे कहते हैं। | rows 8
+NOTINSEED_K S0057L03 I say = कहूँ। | seed: I can't remember how to say what I wanted to say. | मुझे याद नहीं है कि जो मैं कहना चाहता था वो कैसे कहूँ। | rows 5
+NOTINSEED_K S0057L04 I don't remember = मुझे याद नहीं है | seed: I can't remember how to say what I wanted to say. | मुझे याद नहीं है कि जो मैं कहना चाहता था वो कैसे कहूँ। | rows 10
+NOTINSEED_K S0058L02 to understand = समझते | seed: It's interesting when you understand enough words. | यह दिलचस्प है जब आप काफ़ी शब्द समझते हैं। | rows 3
+NOTINSEED_K S0058L03 it happens = होता है। | seed: It's interesting when you understand enough words. | यह दिलचस्प है जब आप काफ़ी शब्द समझते हैं। | rows 8
+NOTINSEED_K S0060L01 sufficient = पर्याप्त | seed: I don't know how to say enough different words yet. | मुझे अभी तक पर्याप्त अलग-अलग शब्द कहना नहीं आता। | rows 3
+NOTINSEED_K S0061L03 can you say = आप कह सकते हैं? | seed: Could you say that again a little more slowly? | क्या आप यह थोड़ा धीरे दोबारा कह सकते हैं? | rows 11
+NOTINSEED_K S0062L02 your = आपकी | seed: I'm not sure if I can help you at the same time. | मुझे यक़ीन नहीं है कि मैं एक साथ आपकी मदद कर सकता हूँ। | rows 8
+NOTINSEED_K S0062L03 together = एक साथ | seed: I'm not sure if I can help you at the same time. | मुझे यक़ीन नहीं है कि मैं एक साथ आपकी मदद कर सकता हूँ। | rows 10
+NOTINSEED_K S0062L04 I'm not certain = मुझे यक़ीन नहीं है | seed: I'm not sure if I can help you at the same time. | मुझे यक़ीन नहीं है कि मैं एक साथ आपकी मदद कर सकता हूँ। | rows 9
+NOTINSEED_K S0063L01 any = कोई | seed: Are you sure you don't mind helping me? | क्या आपको पक्का है कि आपको मेरी मदद करने में कोई आपत्ति नहीं? | rows 5
+NOTINSEED_K S0063L02 objection = आपत्ति | seed: Are you sure you don't mind helping me? | क्या आपको पक्का है कि आपको मेरी मदद करने में कोई आपत्ति नहीं? | rows 7
+NOTINSEED_K S0063L03 my = मेरी | seed: Are you sure you don't mind helping me? | क्या आपको पक्का है कि आपको मेरी मदद करने में कोई आपत्ति नहीं? | rows 7
+NOTINSEED_K S0063L04 to help me = मेरी मदद करने में | seed: Are you sure you don't mind helping me? | क्या आपको पक्का है कि आपको मेरी मदद करने में कोई आपत्ति नहीं? | rows 11
+NOTINSEED_K S0064L03 to learn Hindi = हिंदी सीखना | seed: Learning Hindi isn't easy but it is fun. | हिंदी सीखना आसान नहीं है लेकिन मज़ेदार है। | rows 10
+NOTINSEED_K S0066L03 finding the answer = जवाब ढूँढना | seed: It's not difficult to find the answer. | जवाब ढूँढना मुश्किल नहीं है। | rows 9
+NOTINSEED_K S0069L03 small = छोटे | seed: He didn't want to look after the young dog all afternoon. | वो पूरी दोपहर छोटे कुत्ते की देखभाल नहीं करना चाहता था। | rows 8
+NOTINSEED_K S0069L04 whole = पूरी | seed: He didn't want to look after the young dog all afternoon. | वो पूरी दोपहर छोटे कुत्ते की देखभाल नहीं करना चाहता था। | rows 4
+NOTINSEED_K S0069L05 not to look after = देखभाल नहीं करना | seed: He didn't want to look after the young dog all afternoon. | वो पूरी दोपहर छोटे कुत्ते की देखभाल नहीं करना चाहता था। | rows 10
+NOTINSEED_K S0070L02 to inform = बताना | seed: She didn't want to tell me where it was. | वो मुझे नहीं बताना चाहती थी कि वो कहाँ था। | rows 7
+NOTINSEED_K S0071L02 to hear = सुनने | seed: We didn't want to let anyone hear the truth. | हम किसी को भी सच सुनने नहीं देना चाहते थे। | rows 6
+NOTINSEED_K S0072L02 you are doing = आप कर रहे हैं। | seed: I think that you're doing very well. | मुझे लगता है कि आप बहुत अच्छा कर रहे हैं। | rows 12
+NOTINSEED_K S0073L01 thanks = शुक्रिया | seed: Thank you very much, but I've got more to learn. | बहुत शुक्रिया, लेकिन मुझे और सीखना है। | rows 6
+NOTINSEED_K S0073L02 I still have to learn = मुझे और सीखना है। | seed: Thank you very much, but I've got more to learn. | बहुत शुक्रिया, लेकिन मुझे और सीखना है। | rows 12
+NOTINSEED_K S0074L01 to grasp = समझना | seed: Thank you very much for helping me to understand. | मुझे समझने में मदद करने के लिए बहुत शुक्रिया। | rows 8
+NOTINSEED_K S0074L03 thanks = शुक्रिया। | seed: Thank you very much for helping me to understand. | मुझे समझने में मदद करने के लिए बहुत शुक्रिया। | rows 4
+NOTINSEED_K S0075L01 do you have more to learn? = आपको और सीखना है? | seed: Have you got more to learn? | क्या आपको और सीखना है? | rows 11
+NOTINSEED_K S0076L04 from this = इससे | seed: I'm very happy with how much I've learnt already. | मैं इससे बहुत ख़ुश हूँ कि मैंने पहले से कितना सीखा है। | rows 7
+NOTINSEED_K S0077L01 amazement = हैरानी | seed: I'm surprised at how quickly I'm starting to understand. | मुझे हैरानी है कि मैं कितनी जल्दी समझने लगा हूँ। | rows 7
+NOTINSEED_K S0077L03 how much = कितनी | seed: I'm surprised at how quickly I'm starting to understand. | मुझे हैरानी है कि मैं कितनी जल्दी समझने लगा हूँ। | rows 6
+NOTINSEED_K S0077L04 I've started to understand = समझने लगा हूँ। | seed: I'm surprised at how quickly I'm starting to understand. | मुझे हैरानी है कि मैं कितनी जल्दी समझने लगा हूँ। | rows 11
+NOTINSEED_K S0078L03 grasp = समझ | seed: I don't understand what you said. | मैं समझ नहीं पाया आपने क्या कहा। | rows 6
+NOTINSEED_K S0078L04 I couldn't = नहीं पाया | seed: I don't understand what you said. | मैं समझ नहीं पाया आपने क्या कहा। | rows 8
+NOTINSEED_K S0079L01 at what time = कब | seed: When did you start to learn? | आपने कब सीखना शुरू किया? | rows 7
+NOTINSEED_K S0079L02 you started = आपने शुरू किया? | seed: When did you start to learn? | आपने कब सीखना शुरू किया? | rows 10
+NOTINSEED_K S0080L02 I will be = होऊँगा। | seed: I'm not sure when I'll be ready. | मुझे यक़ीन नहीं है कि मैं कब तैयार होऊँगा। | rows 8
+NOTINSEED_K S0082L02 your = आपका | seed: I'm not going to wait for you. Why not? | मैं आपका इंतज़ार नहीं करूँगा। क्यों नहीं? | rows 6
+NOTINSEED_K S0082L03 I will not do = नहीं करूँगा। | seed: I'm not going to wait for you. Why not? | मैं आपका इंतज़ार नहीं करूँगा। क्यों नहीं? | rows 9
+NOTINSEED_K S0083L01 agreement = सहमत | seed: I agree with what you said about your friend. | मैं इस बात से सहमत हूँ जो आपने अपने दोस्त के बारे में कहा। | rows 7
+NOTINSEED_K S0083L02 regarding = के बारे में | seed: I agree with what you said about your friend. | मैं इस बात से सहमत हूँ जो आपने अपने दोस्त के बारे में कहा। | rows 10
+NOTINSEED_K S0083L04 your word = आपकी बात | seed: I agree with what you said about your friend. | मैं इस बात से सहमत हूँ जो आपने अपने दोस्त के बारे में कहा। | rows 10
+NOTINSEED_K S0085L02 does know = जानता। | seed: I don't know those people. | मैं उन लोगों को नहीं जानता। | rows 4
+NOTINSEED_K S0087L02 those whom = जिन्हें | seed: They are people I don't know. | वे लोग हैं जिन्हें मैं नहीं जानता। | rows 5
+NOTINSEED_K S0088L01 in order to talk = बात करने के लिए | seed: I'm not ready to talk to people I don't know yet. | मैं अभी उन लोगों से बात करने के लिए तैयार नहीं हूँ जिन्हें मैं नहीं जानता। | rows 10
+NOTINSEED_K S0089L01 less = कम | seed: I think that I've done a lot in a short time. | मुझे लगता है कि मैंने कम समय में बहुत कुछ किया है। | rows 6
+NOTINSEED_K S0089L02 I have done = मैंने किया है। | seed: I think that I've done a lot in a short time. | मुझे लगता है कि मैंने कम समय में बहुत कुछ किया है। | rows 11
+NOTINSEED_K S0090L02 talk = बोल | seed: If you can speak more slowly that would be great. | अगर आप थोड़ा धीरे बोल सकें तो बहुत अच्छा होगा। | rows 7
+NOTINSEED_K S0090L03 be able = सकें | seed: If you can speak more slowly that would be great. | अगर आप थोड़ा धीरे बोल सकें तो बहुत अच्छा होगा। | rows 8
+NOTINSEED_K S0090L04 will be = होगा। | seed: If you can speak more slowly that would be great. | अगर आप थोड़ा धीरे बोल सकें तो बहुत अच्छा होगा। | rows 9
+NOTINSEED_K S0091L02 in order to answer = जवाब देने के लिए | seed: It's difficult to think quickly enough to answer in time. | समय पर जवाब देने के लिए जल्दी सोचना मुश्किल है। | rows 10
+NOTINSEED_K S0091L03 on time = समय पर | seed: It's difficult to think quickly enough to answer in time. | समय पर जवाब देने के लिए जल्दी सोचना मुश्किल है। | rows 10
+NOTINSEED_K S0092L02 to keep doing = करते रहना | seed: I'd like to keep on doing this for a while. | मैं यह थोड़ी देर और करते रहना चाहूँगा। | rows 8
+NOTINSEED_K S0092L03 I would like = चाहूँगा। | seed: I'd like to keep on doing this for a while. | मैं यह थोड़ी देर और करते रहना चाहूँगा। | rows 8
+NOTINSEED_K S0093L02 has become = हो गया है। | seed: It's time to go now. | अब जाने का समय हो गया है। | rows 10
+NOTINSEED_K S0093L03 now time to go = अब जाने का समय | seed: It's time to go now. | अब जाने का समय हो गया है। | rows 9
+NOTINSEED_K S0094L01 this very = यही | seed: This is the only way it will work. | यही एकमात्र तरीक़ा है जिससे यह काम करेगा। | rows 5
+NOTINSEED_K S0094L03 method = तरीक़ा | seed: This is the only way it will work. | यही एकमात्र तरीक़ा है जिससे यह काम करेगा। | rows 7
+NOTINSEED_K S0094L05 by which = जिससे | seed: This is the only way it will work. | यही एकमात्र तरीक़ा है जिससे यह काम करेगा। | rows 7
+NOTINSEED_K S0096L01 is needed = चाहिए। | seed: No I'm not ready yet, I need a little more time. | नहीं मैं अभी तैयार नहीं हूँ, मुझे थोड़ा और समय चाहिए। | rows 7
+NOTINSEED_K S0097L02 whenever you want = जब भी आप चाहें। | seed: Yes I'm ready to go as soon as you want. | हाँ मैं जाने के लिए तैयार हूँ जब भी आप चाहें। | rows 15
+NOTINSEED_K S0098L01 to play = खेलना | seed: I should consider playing something else. | मुझे कुछ और खेलने पर विचार करना चाहिए। | rows 7
+NOTINSEED_K S0099L02 to ask = पूछना | seed: You should ask yourself why it's not working. | आपको ख़ुद से पूछना चाहिए कि यह क्यों काम नहीं कर रहा। | rows 8
+NOTINSEED_K S0099L03 is not working = काम नहीं कर रहा। | seed: You should ask yourself why it's not working. | आपको ख़ुद से पूछना चाहिए कि यह क्यों काम नहीं कर रहा। | rows 12
+NOTINSEED_K S0100L03 should not do = नहीं करनी चाहिए। | seed: You shouldn't worry about doing something similar. | आपको कुछ मिलते-जुलते काम करने की चिंता नहीं करनी चाहिए। | rows 11
+NOTINSEED_K S0101L02 to know = जानना | seed: I'm enjoying finding out more about this language. | मुझे इस भाषा के बारे में और जानना अच्छा लग रहा है। | rows 8
+NOTINSEED_K S0101L03 seems = लग रहा है। | seed: I'm enjoying finding out more about this language. | मुझे इस भाषा के बारे में और जानना अच्छा लग रहा है। | rows 10
+NOTINSEED_K S0102L03 effort = कोशिश | seed: We're trying to say that it's not like that. | हम यह कहने की कोशिश कर रहे हैं कि यह ऐसा नहीं है। | rows 6
+NOTINSEED_K S0103L01 hearing = सुनने | seed: We're not trying to hear many more words. | हम और ज़्यादा शब्द सुनने की कोशिश नहीं कर रहे। | rows 9
+NOTINSEED_K S0103L02 ongoing-pl = रहे। | seed: We're not trying to hear many more words. | हम और ज़्यादा शब्द सुनने की कोशिश नहीं कर रहे। | rows 8
+NOTINSEED_K S0104L01 to us = हमें | seed: We need to change what we're doing. | हमें जो हम कर रहे हैं उसे बदलने की ज़रूरत है। | rows 8
+NOTINSEED_K S0104L03 him = उसे | seed: We need to change what we're doing. | हमें जो हम कर रहे हैं उसे बदलने की ज़रूरत है। | rows 7
+NOTINSEED_K S0104L04 changing = बदलने | seed: We need to change what we're doing. | हमें जो हम कर रहे हैं उसे बदलने की ज़रूरत है। | rows 7
+NOTINSEED_K S0105L01 that's why = इसीलिए | seed: That is why he didn't know the answer. | इसीलिए उसे जवाब नहीं पता था। | rows 7
+NOTINSEED_K S0106L02 sense = महसूस | seed: We don't need to feel happy, we just need to work hard. | हमें ख़ुश महसूस करने की ज़रूरत नहीं है, बस मेहनत करनी है। | rows 8
+NOTINSEED_K S0106L03 hard work = मेहनत | seed: We don't need to feel happy, we just need to work hard. | हमें ख़ुश महसूस करने की ज़रूरत नहीं है, बस मेहनत करनी है। | rows 8
+NOTINSEED_K S0108L02 waking = जागने | seed: We didn't expect to wake up in the middle of the night. | हम रात के बीच में जागने की उम्मीद नहीं कर रहे थे। | rows 8
+NOTINSEED_K S0109L01 all the = सारे | seed: We must work hard to learn a lot of new words. | हमें बहुत सारे नए शब्द सीखने के लिए मेहनत करनी होगी। | rows 5
+NOTINSEED_K S0109L03 will have to = करनी होगी। | seed: We must work hard to learn a lot of new words. | हमें बहुत सारे नए शब्द सीखने के लिए मेहनत करनी होगी। | rows 10
+NOTINSEED_K S0110L01 rest = आराम | seed: We're friends, and after we finish I'd like to relax. | हम दोस्त हैं, और ख़त्म करने के बाद मैं आराम करना चाहूँगा। | rows 7
+NOTINSEED_K S0110L02 after finishing = ख़त्म होने के बाद | seed: We're friends, and after we finish I'd like to relax. | हम दोस्त हैं, और ख़त्म करने के बाद मैं आराम करना चाहूँगा। | rows 12
+NOTINSEED_K S0111L01 brand new = नया | seed: When we learn something new it changes our brain. | जब हम कुछ नया सीखते हैं तो यह हमारे दिमाग को बदलता है। | rows 6
+NOTINSEED_K S0113L01 recall = याद | seed: Why can't I remember what you said? | मुझे क्यों याद नहीं रहता आपने क्या कहा? | rows 8
+NOTINSEED_K S0113L03 stays = रहता | seed: Why can't I remember what you said? | मुझे क्यों याद नहीं रहता आपने क्या कहा? | rows 6
+NOTINSEED_K S0114L02 bad = बुरा | seed: I feel as if I'm doing worse today than yesterday. | मुझे लगता है जैसे मैं आज कल से बुरा कर रहा हूँ। | rows 7
+NOTINSEED_K S0116L03 pick = चुन | seed: This isn't the best choice I could make. | यह सबसे अच्छा विकल्प नहीं है जो मैं चुन सकता हूँ। | rows 8
+NOTINSEED_K S0117L02 prev = पिछली | seed: I'm definitely doing better than I was last time we talked to each other. | मैं निश्चित रूप से पिछली बार से बेहतर कर रहा हूँ जब हमने बात की थी। | rows 8
+NOTINSEED_K S0117L03 we-did = हमने | seed: I'm definitely doing better than I was last time we talked to each other. | मैं निश्चित रूप से पिछली बार से बेहतर कर रहा हूँ जब हमने बात की थी। | rows 8
+NOTINSEED_K S0118L02 that = उस | seed: I feel better than I felt when we were in the pub. | मैं उस समय से बेहतर महसूस करता हूँ जब हम पब में थे। | rows 8
+NOTINSEED_K S0118L03 does = करता | seed: I feel better than I felt when we were in the pub. | मैं उस समय से बेहतर महसूस करता हूँ जब हम पब में थे। | rows 8
+NOTINSEED_K S0119L02 your = आपके | seed: Can I ask you something before you leave? | क्या मैं आपसे कुछ पूछ सकता हूँ जाने से पहले? | rows 5
+NOTINSEED_K S0119L03 before going = जाने से पहले | seed: Can I ask you something before you leave? | क्या मैं आपसे कुछ पूछ सकता हूँ जाने से पहले? | rows 9
+NOTINSEED_K S0121L01 odd = अजीब | seed: It's unusual that you don't like to use your car. | यह अजीब है कि आप अपनी गाड़ी इस्तेमाल करना पसंद नहीं करते। | rows 7
+NOTINSEED_K S0121L02 vehicle = गाड़ी | seed: It's unusual that you don't like to use your car. | यह अजीब है कि आप अपनी गाड़ी इस्तेमाल करना पसंद नहीं करते। | rows 8
+NOTINSEED_K S0121L03 my own = अपनी | seed: It's unusual that you don't like to use your car. | यह अजीब है कि आप अपनी गाड़ी इस्तेमाल करना पसंद नहीं करते। | rows 7
+NOTINSEED_K S0121L05 do-pl = करते। | seed: It's unusual that you don't like to use your car. | यह अजीब है कि आप अपनी गाड़ी इस्तेमाल करना पसंद नहीं करते। | rows 8
+NOTINSEED_K S0122L03 happiness = ख़ुशी | seed: It's starting to feel easier and I'm excited about how it's going. | यह आसान लगने लगा है और मुझे ख़ुशी है कि यह कैसे जा रहा है। | rows 8
+NOTINSEED_K S0124L01 felt = लगा | seed: I thought that was a good idea. | मुझे लगा यह एक अच्छा विचार था। | rows 8
+NOTINSEED_K S0126L01 makeup = बनावट | seed: This work is changing the shape of my brain. | यह काम मेरे दिमाग की बनावट बदल रहा है। | rows 8
+NOTINSEED_K S0126L02 shift = बदल | seed: This work is changing the shape of my brain. | यह काम मेरे दिमाग की बनावट बदल रहा है। | rows 7
+NOTINSEED_K S0127L02 that's why = इसलिए | seed: That isn't why I wanted to see you. | इसीलिए मैं आपसे मिलना नहीं चाहता था। | rows 7
+NOTINSEED_K S0128L02 way = तरह | seed: You're like someone I used to know. | आप किसी ऐसे इंसान की तरह हैं जिसे मैं पहले जानता था। | rows 8
+NOTINSEED_K S0128L03 person = इंसान | seed: You're like someone I used to know. | आप किसी ऐसे इंसान की तरह हैं जिसे मैं पहले जानता था। | rows 8
+NOTINSEED_K S0128L04 whom = जिसे | seed: You're like someone I used to know. | आप किसी ऐसे इंसान की तरह हैं जिसे मैं पहले जानता था। | rows 7
+NOTINSEED_K S0129L01 so much = इतना | seed: I'm so happy that you're doing so well. | मैं बहुत ख़ुश हूँ कि आप इतना अच्छा कर रहे हैं। | rows 7
+NOTINSEED_K S0130L01 wonder = आश्चर्य | seed: That was a surprise, because he's my friend. | यह एक आश्चर्य था, क्योंकि वो मेरा दोस्त है। | rows 8
+NOTINSEED_K S0131L01 too much = ज़्यादा | seed: There are too many ideas going around in my head. | मेरे दिमाग में बहुत सारे विचार घूम रहे हैं। | rows 7
+NOTINSEED_K S0131L02 roam = घूम | seed: There are too many ideas going around in my head. | मेरे दिमाग में बहुत सारे विचार घूम रहे हैं। | rows 8
+NOTINSEED_K S0132L02 her = उससे | seed: That's less exciting than what she was saying. | यह उससे कम रोमांचक है जो वो कह रही थी। | rows 7
+NOTINSEED_K S0132L03 f-prog = रही | seed: That's less exciting than what she was saying. | यह उससे कम रोमांचक है जो वो कह रही थी। | rows 8
+NOTINSEED_K S0133L01 with = साथ | seed: You get to know someone very well when you work together. | जब आप साथ काम करते हैं तो किसी को बहुत अच्छे से जानते हैं। | rows 8
+NOTINSEED_K S0133L03 they-do = करते | seed: You get to know someone very well when you work together. | जब आप साथ काम करते हैं तो किसी को बहुत अच्छे से जानते हैं। | rows 8
+NOTINSEED_K S0133L04 know-pl = जानते | seed: You get to know someone very well when you work together. | जब आप साथ काम करते हैं तो किसी को बहुत अच्छे से जानते हैं। | rows 8
+NOTINSEED_K S0134L03 their = उनके | seed: It's not a problem when you work at something difficult with them. | यह कोई समस्या नहीं जब आप उनके साथ कुछ मुश्किल काम करते हैं। | rows 8
+NOTINSEED_K S0135L01 think-pl = सोचते | seed: I don't know why you think that it's so good. | मुझे नहीं पता आप क्यों सोचते हैं कि यह इतना अच्छा है। | rows 7
+NOTINSEED_K S0137L04 doing = करना। | seed: It's more important to talk often than to be perfect. | परफेक्ट होने से ज़्यादा ज़रूरी है अक्सर बात करना। | rows 8
+NOTINSEED_K S0138L02 with us = हमसे | seed: This was where my friend wanted to meet us. | यहीं पर मेरा दोस्त हमसे मिलना चाहता था। | rows 6
+NOTINSEED_K S0138L03 right here = यहीं | seed: This was where my friend wanted to meet us. | यहीं पर मेरा दोस्त हमसे मिलना चाहता था। | rows 8
+NOTINSEED_K S0139L02 polite-do = करें | seed: I'm sorry that I need to leave so early. | माफ़ करें कि मुझे इतनी जल्दी जाना है। | rows 2
+NOTINSEED_K S0139L03 so much = इतनी | seed: I'm sorry that I need to leave so early. | माफ़ करें कि मुझे इतनी जल्दी जाना है। | rows 7
+NOTINSEED_K S0139L04 fast = जल्दी | seed: I'm sorry that I need to leave so early. | माफ़ करें कि मुझे इतनी जल्दी जाना है। | rows 7
+NOTINSEED_K S0140L02 pa = पा | seed: I'm sorry that I can't see what you're trying to show me. | माफ़ करें कि मैं नहीं देख पा रहा जो आप दिखाने की कोशिश कर रहे हैं। | rows 2
+NOTINSEED_K S0140L03 m-prog = रहा | seed: I'm sorry that I can't see what you're trying to show me. | माफ़ करें कि मैं नहीं देख पा रहा जो आप दिखाने की कोशिश कर रहे हैं। | rows 8
+NOTINSEED_K S0140L04 showing = दिखाने | seed: I'm sorry that I can't see what you're trying to show me. | माफ़ करें कि मैं नहीं देख पा रहा जो आप दिखाने की कोशिश कर रहे हैं। | rows 8
+NOTINSEED_K S0141L02 all = सब | seed: No problem. Everything is okay. | कोई बात नहीं। सब ठीक है। | rows 8
+NOTINSEED_K S0142L01 kindness = दयालुता | seed: That's very kind of you and I'm grateful to you for helping. | यह आपकी बहुत दयालुता है और मैं मदद के लिए आपका शुक्रगुज़ार हूँ। | rows 8
+NOTINSEED_K S0143L03 about which = जिसके बारे में | seed: It's the same thing as we were talking about earlier. | यह वही बात है जिसके बारे में हम पहले बात कर रहे थे। | rows 8
+NOTINSEED_K S0144L02 went = गया। | seed: I woke earlier than I wanted to this morning. | मैं आज सुबह जितना चाहता था उससे पहले उठ गया। | rows 8
+NOTINSEED_K S0144L03 woke up = उठ गया। | seed: I woke earlier than I wanted to this morning. | मैं आज सुबह जितना चाहता था उससे पहले उठ गया। | rows 9
+NOTINSEED_K S0144L04 as much as...from that = जितना उससे | seed: I woke earlier than I wanted to this morning. | मैं आज सुबह जितना चाहता था उससे पहले उठ गया। | rows 9
+NOTINSEED_K S0145L02 anymore = अब | seed: Why are you not happy any more? | आप अब ख़ुश क्यों नहीं हैं? | rows 8
+NOTINSEED_K S0146L01 done = की। | seed: Nothing seems to be working since we tried to fix it. | जब से हमने इसे ठीक करने की कोशिश की, कुछ भी काम नहीं कर रहा। | rows 7
+NOTINSEED_K S0146L02 we did = हमने | seed: Nothing seems to be working since we tried to fix it. | जब से हमने इसे ठीक करने की कोशिश की, कुछ भी काम नहीं कर रहा। | rows 6
+NOTINSEED_K S0147L02 being = हुए | seed: She was very kind when she saw me feeling nervous. | जब उसने मुझे घबराते हुए देखा तो वो बहुत दयालु थी। | rows 7
+NOTINSEED_K S0148L01 give out = दे | seed: He wasn't very patient when I couldn't answer. | जब मैं जवाब नहीं दे पाया तो वो बहुत धैर्यवान नहीं था। | rows 8
+NOTINSEED_K S0148L02 managed = पाया। | seed: He wasn't very patient when I couldn't answer. | जब मैं जवाब नहीं दे पाया तो वो बहुत धैर्यवान नहीं था। | rows 4
+NOTINSEED_K S0149L01 quickly = जल्दी | seed: This isn't very difficult, so I hope you'll finish soon. | यह बहुत मुश्किल नहीं है, तो मुझे उम्मीद है आप जल्दी ख़त्म करेंगे। | rows 8
+NOTINSEED_K S0149L02 will do = करेंगे। | seed: This isn't very difficult, so I hope you'll finish soon. | यह बहुत मुश्किल नहीं है, तो मुझे उम्मीद है आप जल्दी ख़त्म करेंगे। | rows 8
+NOTINSEED_K S0151L01 wh-f = जिसकी | seed: That wasn't what I was hoping would happen. | यह वो नहीं था जिसकी मैं उम्मीद कर रहा था। | rows 7
+NOTINSEED_K S0151L02 he = वो | seed: That wasn't what I was hoping would happen. | यह वो नहीं था जिसकी मैं उम्मीद कर रहा था। | rows 8
+NOTINSEED_K S0152L02 ways = तरीक़े | seed: I would have done it differently if I had known what you wanted. | अगर मुझे पता होता आप क्या चाहते हैं तो मैं इसे अलग तरीक़े से करता। | rows 7
+NOTINSEED_K S0152L03 would be = होता। | seed: I would have done it differently if I had known what you wanted. | अगर मुझे पता होता आप क्या चाहते हैं तो मैं इसे अलग तरीक़े से करता। | rows 7
+NOTINSEED_K S0152L04 would have known = पता होता | seed: I would have done it differently if I had known what you wanted. | अगर मुझे पता होता आप क्या चाहते हैं तो मैं इसे अलग तरीक़े से करता। | rows 10
+NOTINSEED_K S0153L02 u-ob = उसी | seed: I wouldn't have said it in exactly the same way. | मैं इसे बिल्कुल उसी तरह नहीं कहता। | rows 8
+NOTINSEED_K S0153L03 would say = कहता। | seed: I wouldn't have said it in exactly the same way. | मैं इसे बिल्कुल उसी तरह नहीं कहता। | rows 8
+NOTINSEED_K S0157L04 reach = पहुँच | seed: I won't be able to be there next month. | मैं अगले महीने वहाँ नहीं पहुँच पाऊँगा। | rows 8
+NOTINSEED_K S0159L02 uttering = कह | seed: That isn't what I'm trying to say. | यह वो नहीं है जो मैं कहने की कोशिश कर रहा हूँ। | rows 7
+NOTINSEED_K S0162L01 thk-pl = सोचते | seed: What do you think about that? | आप इस बारे में क्या सोचते हैं? | rows 7
+NOTINSEED_K S0165L03 certainty = यक़ीन | seed: But I'm not sure if it's true. | लेकिन मुझे यक़ीन नहीं है कि यह सच है। | rows 8
+NOTINSEED_K S0166L01 i-gen-m = मेरा | seed: My name is not very unusual. | मेरा नाम बहुत असामान्य नहीं है। | rows 6
+NOTINSEED_K S0167L02 to you = आपको | seed: What do you need to do tomorrow afternoon? | आपको कल दोपहर क्या करना है? | rows 7
+NOTINSEED_K S0168L01 after that = फिर | seed: And then I'll be able to come and help later on. | और फिर मैं बाद में आकर मदद कर सकूँगा। | rows 8
+NOTINSEED_K S0168L03 c-and = आकर | seed: And then I'll be able to come and help later on. | और फिर मैं बाद में आकर मदद कर सकूँगा। | rows 6
+NOTINSEED_K S0168L04 I will be able = सकूँगा। | seed: And then I'll be able to come and help later on. | और फिर मैं बाद में आकर मदद कर सकूँगा। | rows 8
+NOTINSEED_K S0169L01 I do = करूँ | seed: What do you want me to do? | आप चाहते हैं कि मैं क्या करूँ? | rows 8
+NOTINSEED_K S0170L02 you tell = बताएँ | seed: I'd like you to tell me what you need. | मैं चाहूँगा कि आप मुझे बताएँ आपको क्या चाहिए। | rows 7
+NOTINSEED_K S0171L01 looking for = ढूँढने | seed: Do you want me to help you look for it? | क्या आप इसे ढूँढने में मेरी मदद करना चाहते हैं? | rows 7
+NOTINSEED_K S0172L02 will be = होगा। | seed: Yes that would be very helpful. | हाँ यह बहुत मददगार होगा। | rows 8
+NOTINSEED_K S0173L01 thanks = शुक्रिया। | seed: No thank you I can manage on my own. | नहीं शुक्रिया मैं ख़ुद संभाल सकता हूँ। | rows 8
+NOTINSEED_K S0173L02 myself = ख़ुद | seed: No thank you I can manage on my own. | नहीं शुक्रिया मैं ख़ुद संभाल सकता हूँ। | rows 8
+NOTINSEED_K S0174L01 get = समझ | seed: Can you understand what I'm saying? | क्या आप समझ सकते हैं मैं क्या कह रहा हूँ? | rows 8
+NOTINSEED_K S0176L02 I will ask = पूछूँगा | seed: I'll ask him if he'll be able to help next year. | मैं उससे पूछूँगा कि क्या वो अगले साल मदद कर पाएगा। | rows 7
+NOTINSEED_K S0176L03 3-wba = पाएगा। | seed: I'll ask him if he'll be able to help next year. | मैं उससे पूछूँगा कि क्या वो अगले साल मदद कर पाएगा। | rows 8
+NOTINSEED_K S0177L01 she does want = चाहती | seed: I'll ask her where she wants to go. | मैं उससे पूछूँगा कि वो कहाँ जाना चाहती है। | rows 8
+NOTINSEED_K S0177L02 I will ask = पूछूँगा | seed: I'll ask her where she wants to go. | मैं उससे पूछूँगा कि वो कहाँ जाना चाहती है। | rows 7
+NOTINSEED_K S0180L02 my-f = अपनी | seed: I'd like to read my book for a while. | मैं थोड़ी देर अपनी किताब पढ़ना चाहूँगा। | rows 5
+NOTINSEED_K S0180L04 I'd-like-m = चाहूँगा। | seed: I'd like to read my book for a while. | मैं थोड़ी देर अपनी किताब पढ़ना चाहूँगा। | rows 7
+NOTINSEED_K S0181L03 take to = ले जाना | seed: But I have to take my mother to the doctor. | लेकिन मुझे अपनी माँ को डॉक्टर के पास ले जाना है। | rows 9
+NOTINSEED_K S0185L01 gave = दिया। | seed: I think you left them at work. | मुझे लगता है आपने उन्हें काम पर छोड़ दिया। | rows 6
+NOTINSEED_K S0185L02 leave = छोड़ | seed: I think you left them at work. | मुझे लगता है आपने उन्हें काम पर छोड़ दिया। | rows 8
+NOTINSEED_K S0186L01 wk-obl = हफ़्ते | seed: Do you want to talk about something different next week? | क्या आप अगले हफ़्ते किसी अलग बारे में बात करना चाहते हैं? | rows 7
+NOTINSEED_K S0186L03 someone else = किसी और | seed: Do you want to talk about something different next week? | क्या आप अगले हफ़्ते किसी अलग बारे में बात करना चाहते हैं? | rows 6
+NOTINSEED_K S0188L02 necessity = ज़रूरत | seed: So I don't need to change. | तो मुझे बदलने की ज़रूरत नहीं है। | rows 8
+NOTINSEED_K S0190L02 objection = आपत्ति | seed: Do you mind if I ask you some questions? | क्या आपको कोई आपत्ति है अगर मैं आपसे कुछ सवाल पूछूँ? | rows 8
+NOTINSEED_K S0191L01 absolutely = बिलकुल | seed: No I don't mind at all. | नहीं मुझे बिल्कुल कोई आपत्ति नहीं है। | rows 8
+NOTINSEED_K S0194L01 search = ढूंढ | seed: What are you looking for? | आप क्या ढूँढ रहे हैं? | rows 8
+NOTINSEED_K S0195L03 left behind = छोड़े | seed: I'm trying to find the money I left on the table. | मैं वो पैसे ढूँढने की कोशिश कर रहा हूँ जो मैंने मेज़ पर छोड़े थे। | rows 8
+NOTINSEED_K S0197L02 in-role-of = के रूप में | seed: My son works as a teacher. | मेरा बेटा एक शिक्षक के रूप में काम करता है। | rows 3
+NOTINSEED_K S0198L02 does = करती | seed: My daughter works for the council. | मेरी बेटी नगर पालिका के लिए काम करती है। | rows 8
+NOTINSEED_K S0198L03 municipality = नगर पालिका | seed: My daughter works for the council. | मेरी बेटी नगर पालिका के लिए काम करती है। | rows 9
+NOTINSEED_K S0200L01 do say = कहते | seed: They say they want to make sure that we finish everything in time. | वे कहते हैं कि वे यह सुनिश्चित करना चाहते हैं कि हम सब कुछ समय पर ख़त्म करें। | rows 7
+NOTINSEED_K S0200L02 do want = चाहते | seed: They say they want to make sure that we finish everything in time. | वे कहते हैं कि वे यह सुनिश्चित करना चाहते हैं कि हम सब कुछ समय पर ख़त्म करें। | rows 8
+NOTINSEED_K S0200L03 ensure = सुनिश्चित | seed: They say they want to make sure that we finish everything in time. | वे कहते हैं कि वे यह सुनिश्चित करना चाहते हैं कि हम सब कुछ समय पर ख़त्म करें। | rows 7
+NOTINSEED_K S0200L05 do = करें। | seed: They say they want to make sure that we finish everything in time. | वे कहते हैं कि वे यह सुनिश्चित करना चाहते हैं कि हम सब कुछ समय पर ख़त्म करें। | rows 8
+NOTINSEED_K S0201L03 happening = होने | seed: We wanted to know what was going to happen. | हम जानना चाहते थे कि क्या होने वाला है। | rows 8
+NOTINSEED_K S0202L01 too = भी | seed: Nobody was sure how to answer the question. | किसी को पक्का नहीं था कि सवाल का जवाब कैसे दें। | rows 7
+NOTINSEED_K S0202L03 should give = दें। | seed: Nobody was sure how to answer the question. | किसी को पक्का नहीं था कि सवाल का जवाब कैसे दें। | rows 8
+NOTINSEED_K S0203L01 request-subj = माँगूँ | seed: What would you do if I asked you to help me? | अगर मैं आपसे मदद माँगूँ तो आप क्या करेंगे? | rows 7
+NOTINSEED_K S0203L02 will you do = करेंगे | seed: What would you do if I asked you to help me? | अगर मैं आपसे मदद माँगूँ तो आप क्या करेंगे? | rows 7
+NOTINSEED_K S0204L02 managing = संभालने | seed: I wanted her to help you to deal with the arrangements. | मैं चाहता था कि वो इंतज़ाम संभालने में आपकी मदद करे। | rows 8
+NOTINSEED_K S0204L03 3sg-subj = करे। | seed: I wanted her to help you to deal with the arrangements. | मैं चाहता था कि वो इंतज़ाम संभालने में आपकी मदद करे। | rows 8
+NOTINSEED_K S0205L03 forget = भूल | seed: I've forgotten the word I was trying to say. | मैं वो शब्द भूल गया जो मैं कहने की कोशिश कर रहा था। | rows 7
+NOTINSEED_K S0206L03 practice = अभ्यास | seed: I enjoy the chance to practise speaking with you. | मुझे आपके साथ बोलने की प्रैक्टिस करने का मौका अच्छा लगता है। | rows 8
+NOTINSEED_K S0208L01 one says = कहते | seed: I didn't want to ask you how to say it. | मैं आपसे यह कैसे कहते हैं यह पूछना नहीं चाहता था। | rows 8
+NOTINSEED_K S0209L02 meeting up = मिलने | seed: They want to spend more time meeting as a group. | वे एक समूह के रूप में मिलने में ज़्यादा समय बिताना चाहते हैं। | rows 5
+NOTINSEED_K S0210L01 do think = सोचते | seed: They think that we need to discuss the problem. | वे सोचते हैं कि हमें समस्या पर चर्चा करने की ज़रूरत है। | rows 8
+NOTINSEED_K S0210L03 discussion = चर्चा | seed: They think that we need to discuss the problem. | वे सोचते हैं कि हमें समस्या पर चर्चा करने की ज़रूरत है। | rows 7
+NOTINSEED_K S0211L01 they-erg = उन्होंने | seed: They told us that they didn't want to explain. | उन्होंने हमें बताया कि वे समझाना नहीं चाहते थे। | rows 8
+NOTINSEED_K S0211L02 told-pp = बताया | seed: They told us that they didn't want to explain. | उन्होंने हमें बताया कि वे समझाना नहीं चाहते थे। | rows 7
+NOTINSEED_K S0214L02 passed = गुज़रा | seed: Did you have a good time at the weekend? | क्या आपका वीकेंड अच्छा गुज़रा? | rows 10
+NOTINSEED_K S0214L03 passed-sent-final = गुज़रा? | seed: Did you have a good time at the weekend? | क्या आपका वीकेंड अच्छा गुज़रा? | rows 9
+NOTINSEED_K S0215L03 went-sent-final = गया। | seed: I went out on Saturday night. | मैं शनिवार की रात बाहर गया। | rows 9
+NOTINSEED_K S0216L02 encounter = मुलाकात | seed: I saw a few friends. | मैंने कुछ दोस्तों से मुलाकात की। | rows 9
+NOTINSEED_K S0216L03 I did = की। | seed: I saw a few friends. | मैंने कुछ दोस्तों से मुलाकात की। | rows 8
+NOTINSEED_K S0217L03 one-or-two = एक-दो | seed: I had a glass or two of water. | मैंने एक-दो गिलास पानी पिया। | rows 9
+NOTINSEED_K S0217L04 drank = पिया | seed: I had a glass or two of water. | मैंने एक-दो गिलास पानी पिया। | rows 9
+NOTINSEED_K S0217L05 drank-sent-final = पिया। | seed: I had a glass or two of water. | मैंने एक-दो गिलास पानी पिया। | rows 9
+NOTINSEED_K S0219L01 rest = आराम | seed: It was nice to relax for a while. | थोड़ी देर के लिए आराम करना अच्छा था। | rows 9
+NOTINSEED_K S0220L02 watched = देखा | seed: Did you watch a bit of television? | क्या आपने थोड़ा टेलीविजन देखा? | rows 9
+NOTINSEED_K S0223L02 asking = पूछने | seed: He's going to ask you tomorrow. | वो कल आपसे पूछने जा रहा है। | rows 9
+NOTINSEED_K S0223L03 is going = जा रहा | seed: He's going to ask you tomorrow. | वो कल आपसे पूछने जा रहा है। | rows 10
+NOTINSEED_K S0224L01 just now = अभी-अभी | seed: He's just started to learn. | उसने अभी-अभी सीखना शुरू किया है। | rows 6
+NOTINSEED_K S0224L03 has-started-sent-final = शुरू किया है। | seed: He's just started to learn. | उसने अभी-अभी सीखना शुरू किया है। | rows 9
+NOTINSEED_K S0225L04 would-give-sent-final = देता। | seed: He would give you an answer if he could. | अगर वो कर सकता तो आपको जवाब देता। | rows 9
+NOTINSEED_K S0226L02 my = मेरी | seed: The man is trying to help me. | वो आदमी मेरी मदद करने की कोशिश कर रहा है। | rows 7
+NOTINSEED_K S0227L01 brand new = नया | seed: That man is going to tell me something new. | वो आदमी मुझे कुछ नया बताने जा रहा है। | rows 8
+NOTINSEED_K S0229L02 your = आपकी | seed: That woman would help you if she could. | वो औरत आपकी मदद करती अगर वो कर सकती। | rows 7
+NOTINSEED_K S0229L03 do-f-cond = करती | seed: That woman would help you if she could. | वो औरत आपकी मदद करती अगर वो कर सकती। | rows 10
+NOTINSEED_K S0229L04 could-sent-final = सकती। | seed: That woman would help you if she could. | वो औरत आपकी मदद करती अगर वो कर सकती। | rows 8
+NOTINSEED_K S0230L01 such = ऐसे | seed: I know a young man who wants to work with you. | मैं एक नौजवान को जानता हूँ जो आपके साथ काम करना चाहता है। | rows 5
+NOTINSEED_K S0230L03 who is your = जो आपके | seed: I know a young man who wants to work with you. | मैं एक नौजवान को जानता हूँ जो आपके साथ काम करना चाहता है। | rows 10
+NOTINSEED_K S0231L01 elderly = बुज़ुर्ग | seed: I know an old man who wanted to ask for help. | मैं एक बुज़ुर्ग आदमी को जानता हूँ जो मदद माँगना चाहता था। | rows 8
+NOTINSEED_K S0232L02 can-f-sent-final = सकती है। | seed: I know an old woman who can remember the answer. | मैं एक बुज़ुर्ग औरत को जानता हूँ जिसे जवाब याद है। | rows 10
+NOTINSEED_K S0233L03 knows-f-sent-final = जानती है। | seed: I know a young woman who knows your sister. | मैं एक नौजवान औरत को जानता हूँ जो आपकी बहन को जानती है। | rows 9
+NOTINSEED_K S0234L04 met-sent-final = मिला। | seed: I met someone last night who works with your brother. | मैं कल रात किसी ऐसे से मिला जो आपके भाई के साथ काम करता है। | rows 8
+NOTINSEED_K S0235L01 the one who = जिसने | seed: I met someone who said that he wanted to tell you something. | मैं किसी ऐसे से मिला जिसने कहा कि वो आपको कुछ बताना चाहता था। | rows 7
+NOTINSEED_K S0235L02 occ-f = हुई | seed: I met someone who said that he wanted to tell you something. | मैं किसी ऐसे से मिला जिसने कहा कि वो आपको कुछ बताना चाहता था। | rows 6
+NOTINSEED_K S0236L01 will do = करेगी। | seed: I know someone who said that she was going to try to help. | मैं किसी ऐसे को जानता हूँ जिसने कहा कि वो मदद करने की कोशिश करेगी। | rows 10
+NOTINSEED_K S0237L02 I tell = बताऊँ। | seed: He wanted me to tell you before the weekend. | वो चाहता था कि मैं आपको वीकेंड से पहले बताऊँ। | rows 8
+NOTINSEED_K S0238L01 you tell = बताएँ। | seed: He wanted you to tell me yesterday. | वो चाहता था कि आप मुझे कल बताएँ। | rows 8
+NOTINSEED_K S0239L02 liked = पसंद | seed: My mother likes to read. | मेरी माँ पढ़ना पसंद करती हैं। | rows 9
+NOTINSEED_K S0240L01 dad = पिताजी | seed: My father doesn't like to stop talking. | मेरे पिताजी बात करना बंद करना पसंद नहीं करते। | rows 8
+NOTINSEED_K S0244L02 emph-particle = ही | seed: I've learnt a lot already | मैंने पहले से बहुत कुछ सीख लिया है। | rows 8
+NOTINSEED_K S0244L04 learnt-sent-final = सीख लिया है। | seed: I've learnt a lot already | मैंने पहले से बहुत कुछ सीख लिया है। | rows 9
+NOTINSEED_K S0245L02 this much = इतना | seed: I'm happy with how much I've done in a short time | मैं ख़ुश हूँ कि मैंने कम समय में कितना कुछ किया। | rows 8
+NOTINSEED_K S0245L03 do-ger = करके | seed: I'm happy with how much I've done in a short time | मैं ख़ुश हूँ कि मैंने कम समय में कितना कुछ किया। | rows 8
+NOTINSEED_K S0246L03 do-subj = करे | seed: I wanted her to help you but she was too busy. | मैं चाहता था कि वो आपकी मदद करे लेकिन वो बहुत व्यस्त थी। | rows 8
+NOTINSEED_K S0248L01 useless = बेकार | seed: I thought the film was complete rubbish and I want my money back. | मुझे लगा फ़िल्म बिल्कुल बेकार थी और मैं अपने पैसे वापस चाहता हूँ। | rows 8
+NOTINSEED_K S0248L02 my-cash = पैसा | seed: I thought the film was complete rubbish and I want my money back. | मुझे लगा फ़िल्म बिल्कुल बेकार थी और मैं अपने पैसे वापस चाहता हूँ। | rows 9
+NOTINSEED_K S0249L02 do = करें। | seed: I want you to help me before you go. | मैं चाहता हूँ कि आप जाने से पहले मेरी मदद करें। | rows 8
+NOTINSEED_K S0250L01 to answer = जवाब देने | seed: Can you tell me something else before I answer? | क्या आप जवाब देने से पहले मुझे कुछ और बता सकते हैं? | rows 9
+NOTINSEED_K S0251L02 until-then = तब तक | seed: I don't want to find out until after we finish. | मैं ख़त्म होने के बाद तक जानना नहीं चाहता। | rows 7
+NOTINSEED_K S0252L02 will be = होंगे | seed: When will you be ready to start? | आप कब शुरू करने के लिए तैयार होंगे? | rows 10
+NOTINSEED_K S0253L01 mins-obl = मिनटों | seed: I should be ready in a few minutes. | मैं कुछ ही मिनटों में तैयार हो जाऊँगा। | rows 8
+NOTINSEED_K S0253L02 become = हो | seed: I should be ready in a few minutes. | मैं कुछ ही मिनटों में तैयार हो जाऊँगा। | rows 10
+NOTINSEED_K S0253L03 go-fut-1sg = जाऊँगा | seed: I should be ready in a few minutes. | मैं कुछ ही मिनटों में तैयार हो जाऊँगा। | rows 9
+NOTINSEED_K S0253L04 I'll go = जाऊँगा। | seed: I should be ready in a few minutes. | मैं कुछ ही मिनटों में तैयार हो जाऊँगा। | rows 9
+NOTINSEED_K S0255L01 go-ger = जाने | seed: When do you think you'll be ready to leave? | आपको लगता है आप कब जाने के लिए तैयार होंगे? | rows 9
+NOTINSEED_K S0260L01 the slightest = ज़रा | seed: I don't have the faintest idea. | मुझे ज़रा भी अंदाज़ा नहीं है। | rows 9
+NOTINSEED_K S0260L02 guess = अंदाज़ा | seed: I don't have the faintest idea. | मुझे ज़रा भी अंदाज़ा नहीं है। | rows 9
+NOTINSEED_K S0261L01 can-be = हो सकता | seed: I think it might be something important. | मुझे लगता है यह कुछ ज़रूरी हो सकता है। | rows 10
+NOTINSEED_K S0262L01 rel = जिस | seed: Who was that man you were talking to yesterday? | कल आप जिस आदमी से बात कर रहे थे वो कौन था? | rows 7
+NOTINSEED_K S0263L01 meaning = मतलब | seed: I don't know who you mean. | मुझे नहीं पता आपका मतलब किससे है। | rows 9
+NOTINSEED_K S0263L02 from whom = किससे | seed: I don't know who you mean. | मुझे नहीं पता आपका मतलब किससे है। | rows 7
+NOTINSEED_K S0264L01 elderly = बुज़ुर्ग | seed: An old man. | एक बुज़ुर्ग आदमी। | rows 8
+NOTINSEED_K S0267L01 own = अपने | seed: Have you heard from your friend? | क्या आपने अपने दोस्त से कुछ सुना है? | rows 7
+NOTINSEED_K S0270L01 fear = डर | seed: Because I'm worried that I'm going to be late. | क्योंकि मुझे डर है कि मुझे देर हो जाएगी। | rows 8
+NOTINSEED_K S0270L03 will go = जाएगी। | seed: Because I'm worried that I'm going to be late. | क्योंकि मुझे डर है कि मुझे देर हो जाएगी। | rows 7
+NOTINSEED_K S0271L02 would like = चाहेंगे | seed: Would you like to come with us next month? | क्या आप अगले महीने हमारे साथ आना चाहेंगे? | rows 9
+NOTINSEED_K S0272L01 wonderful = शानदार | seed: Yes that sounds like a great idea. | हाँ यह एक शानदार विचार लगता है। | rows 8
+NOTINSEED_K S0275L02 for-sf = लिए। | seed: Longer. | और लंबे समय के लिए। | rows 9
+NOTINSEED_K S0277L01 beginning = शुरुआत | seed: Yes I've got an important meeting early next week. | हाँ मेरी अगले हफ़्ते की शुरुआत में एक ज़रूरी बैठक है। | rows 7
+NOTINSEED_K S0277L02 session = बैठक | seed: Yes I've got an important meeting early next week. | हाँ मेरी अगले हफ़्ते की शुरुआत में एक ज़रूरी बैठक है। | rows 9
+NOTINSEED_K S0280L01 just = केवल | seed: No I only had to do the most important job. | नहीं मुझे बस सबसे ज़रूरी काम करना था। | rows 9
+NOTINSEED_K S0282L01 matter = बात | seed: No that's not a problem. | नहीं कोई बात नहीं। | rows 7
+NOTINSEED_K S0288L01 rel-pl = जिन | seed: Most people I know like watching television. | जिन लोगों को मैं जानता हूँ उनमें से ज़्यादातर टेलीविजन देखना पसंद करते हैं। | rows 8
+NOTINSEED_K S0288L02 of-them = उनमें | seed: Most people I know like watching television. | जिन लोगों को मैं जानता हूँ उनमें से ज़्यादातर टेलीविजन देखना पसंद करते हैं। | rows 8
+NOTINSEED_K S0288L03 majority = ज़्यादातर | seed: Most people I know like watching television. | जिन लोगों को मैं जानता हूँ उनमें से ज़्यादातर टेलीविजन देखना पसंद करते हैं। | rows 9
+NOTINSEED_K S0289L02 will be = होगी | seed: I wonder if she's going to be there this afternoon. | मुझे पता नहीं वो आज दोपहर वहाँ होगी या नहीं। | rows 9
+NOTINSEED_K S0291L02 I will manage to = पाऊँगा | seed: I hope I'll be able to speak better soon. | मुझे उम्मीद है कि मैं जल्दी बेहतर बोल पाऊँगा। | rows 8
+NOTINSEED_K S0291L03 able-sf = पाऊँगा। | seed: I hope I'll be able to speak better soon. | मुझे उम्मीद है कि मैं जल्दी बेहतर बोल पाऊँगा। | rows 9
+NOTINSEED_K S0292L02 cs = आ | seed: I hope you'll be able to come to the party. | मुझे उम्मीद है कि आप पार्टी में आ पाएँगे। | rows 8
+NOTINSEED_K S0292L03 you will manage to = पाएँगे। | seed: I hope you'll be able to come to the party. | मुझे उम्मीद है कि आप पार्टी में आ पाएँगे। | rows 9
+NOTINSEED_K S0293L02 will meet = मिलेगा। | seed: I have to find out where he's going to meet me. | मुझे पता लगाना है कि वो मुझसे कहाँ मिलेगा। | rows 9
+NOTINSEED_K S0294L02 sufficient = पर्याप्त | seed: I don't have enough time to call you tonight. | मेरे पास आज रात आपको कॉल करने के लिए पर्याप्त समय नहीं है। | rows 9
+NOTINSEED_K S0295L01 said = कहा | seed: I didn't say that I wanted to finish in a day. | मैंने नहीं कहा कि मैं एक दिन में ख़त्म करना चाहता था। | rows 10
+NOTINSEED_K S0297L01 such = ऐसे | seed: I don't know many people who speak Hindi. | मैं बहुत कम लोगों को जानता हूँ जो हिंदी बोलते हैं। | rows 9
+NOTINSEED_K S0298L02 left-sf = बचा। | seed: I've got nothing left to say. | मेरे पास कहने के लिए कुछ भी नहीं बचा। | rows 7
+NOTINSEED_K S0307L01 is sitting = बैठा है | seed: I know that young man who's sitting over there. | मैं उस नौजवान आदमी को जानता हूँ जो वहाँ बैठा है। | rows 12
+NOTINSEED_K S0311L02 on facts = तथ्यों पर | seed: He couldn't believe the three most important facts. | वो तीन सबसे ज़रूरी तथ्यों पर यक़ीन नहीं कर सका। | rows 11
+NOTINSEED_K S0315L01 ability = क्षमता | seed: I think that he couldn't afford the car that he wanted. | मुझे लगता है वो जो गाड़ी चाहता था उसे ख़रीदने की उसकी क्षमता नहीं थी। | rows 11
+NOTINSEED_K S0315L02 of buying = ख़रीदने की | seed: I think that he couldn't afford the car that he wanted. | मुझे लगता है वो जो गाड़ी चाहता था उसे ख़रीदने की उसकी क्षमता नहीं थी। | rows 12
+NOTINSEED_K S0323L02 walking = चल कर | seed: He said that he doesn't need to walk to school. | उसने कहा कि उसे स्कूल चल कर नहीं जाना। | rows 11
+NOTINSEED_K S0324L03 hands are up = हाथ उठे हैं | seed: That student has both of her hands up. | उस छात्रा के दोनों हाथ उठे हैं। | rows 13
+NOTINSEED_K S0325L02 potential = संभावित | seed: I think that he needs to consider ten possible problems. | मुझे लगता है उसे दस संभावित समस्याओं पर विचार करना है। | rows 9
+NOTINSEED_K S0325L03 on problems = समस्याओं पर | seed: I think that he needs to consider ten possible problems. | मुझे लगता है उसे दस संभावित समस्याओं पर विचार करना है। | rows 12
+NOTINSEED_K S0326L02 need to sell = बेचने की ज़रूरत | seed: I don't think that she needs to sell the company. | मुझे नहीं लगता उसे कंपनी बेचने की ज़रूरत है। | rows 14
+NOTINSEED_K S0334L01 cat = बिल्ली | seed: He said that he can let you hold the kitten | उसने कहा कि वो आपको बिल्ली के बच्चे को पकड़ने दे सकता है। | rows 10
+NOTINSEED_K S0334L03 can let... hold = पकड़ने दे सकता है | seed: He said that he can let you hold the kitten | उसने कहा कि वो आपको बिल्ली के बच्चे को पकड़ने दे सकता है। | rows 12
+NOTINSEED_K S0343L02 is worried about = की चिंता है | seed: Who said that she's worried about the economy. | जिसने कहा कि उसे अर्थव्यवस्था की चिंता है। | rows 12
+NOTINSEED_K S0344L01 is happy to help = मदद करके ख़ुश है | seed: Who said that he's happy to help you. | जिसने कहा कि वो आपकी मदद करके ख़ुश है। | rows 13
+NOTINSEED_K S0351L01 alone = अकेला | seed: No he didn't want to leave me on my own. | नहीं वो मुझे अकेला नहीं छोड़ना चाहता था। | rows 9
+NOTINSEED_K S0355L01 needed to talk = बात करनी थी | seed: Did she need to talk to that woman you know? | क्या उसे उस औरत से बात करनी थी जिसे आप जानते हैं? | rows 13
+NOTINSEED_K S0356L01 to talk about = बात करने के लिए | seed: Yes they had something important to discuss. | हाँ उनके पास कुछ ज़रूरी बात करने के लिए थी। | rows 13
+NOTINSEED_K S0358L02 to the top = ऊपर तक | seed: Your friend said that she couldn't reach the top. | आपके दोस्त ने कहा कि वो ऊपर तक नहीं पहुँच सकती थी। | rows 13
+NOTINSEED_K S0359L02 to the left = बाईं तरफ | seed: Your friend said that he could turn left. | आपके दोस्त ने कहा कि वो बाईं तरफ मुड़ सकता था। | rows 12
+NOTINSEED_K S0369L04 saw horses = घोड़े देखे | seed: I saw several horses on the road. | मैंने सड़क पर कई घोड़े देखे। | rows 11
+NOTINSEED_K S0377L02 went anywhere = कहीं गए | seed: Did you go anywhere in the world last year? | क्या आप पिछले साल दुनिया में कहीं गए? | rows 11
+NOTINSEED_K S0388L01 with whom = जिसके साथ | seed: That person you work with. | वो इंसान जिसके साथ आप काम करते हैं। | rows 11
+NOTINSEED_K S0395L02 to the left = बाईं तरफ | seed: We need to turn left at the next corner. | हमें अगले मोड़ पर बाईं तरफ मुड़ना है। | rows 13
+NOTINSEED_K S0396L02 aren't ready = तैयार न हों | seed: We don't need to stand until everybody else is ready. | जब तक बाकी सभी तैयार न हों तब तक हमें खड़े रहने की ज़रूरत नहीं। | rows 12
+NOTINSEED_K S0403L02 to remain quiet = चुप रहना | seed: We should remain quiet for as long as possible. | हमें जितना हो सके उतनी देर चुप रहना चाहिए। | rows 13
+NOTINSEED_K S0404L02 to expect to finish = ख़त्म करने की उम्मीद | seed: We shouldn't expect to finish before Thursday. | हमें गुरुवार से पहले ख़त्म करने की उम्मीद नहीं करनी चाहिए। | rows 13
+NOTINSEED_K S0405L01 we should ask = हमें पूछना चाहिए | seed: Should we ask if we have to book? | क्या हमें पूछना चाहिए कि हमें बुकिंग करनी है? | rows 12
+NOTINSEED_K S0410L02 they fight = लड़ते हैं | seed: They still fight with each other. | वे अभी भी एक-दूसरे से लड़ते हैं। | rows 12
+NOTINSEED_K S0411L01 for four people = चार लोगों के लिए | seed: We would like to reserve a table for four tonight. | हम आज रात चार लोगों के लिए एक मेज़ बुक करना चाहेंगे। | rows 13
+NOTINSEED_K S0413L01 near the edge = किनारे के पास | seed: We could fall if we go too close to the edge. | अगर हम किनारे के बहुत पास जाएँ तो हम गिर सकते हैं। | rows 14
+NOTINSEED_K S0434L01 the students they take = जो छात्र लेते हैं | seed: Could they cut the number of students they take? | क्या वे जो छात्र लेते हैं उनकी संख्या कम कर सकते हैं? | rows 15
+NOTINSEED_K S0434L02 their number = उनकी संख्या | seed: Could they cut the number of students they take? | क्या वे जो छात्र लेते हैं उनकी संख्या कम कर सकते हैं? | rows 13
+NOTINSEED_K S0434L03 they could cut = कम कर सकते हैं | seed: Could they cut the number of students they take? | क्या वे जो छात्र लेते हैं उनकी संख्या कम कर सकते हैं? | rows 14
+NOTINSEED_K S0436L02 that they need = जो उन्हें चाहिए | seed: No there's a minimum number they need. | नहीं एक न्यूनतम संख्या है जो उन्हें चाहिए। | rows 12
+NOTINSEED_K S0447L02 will be able to drive us home = हमें घर छोड़ पाएँगे | seed: Will they be able to drive us home after the meal? | क्या वे खाने के बाद हमें घर छोड़ पाएँगे? | rows 13
+NOTINSEED_K S0461L03 I could buy = ख़रीद सकूँ | seed: A shop where I can buy some postcards. | एक दुकान जहाँ मैं कुछ पोस्टकार्ड ख़रीद सकूँ। | rows 12
+NOTINSEED_K S0464L02 my own room number = अपना कमरा नंबर | seed: I told her my room number once but she forgot it. | मैंने उसे एक बार अपना कमरा नंबर बताया लेकिन वो भूल गई। | rows 13
+NOTINSEED_K S0470L02 to climb how high = कितना ऊपर चढ़ना | seed: How high do you want to climb before we stop? | रुकने से पहले आप कितना ऊपर चढ़ना चाहते हैं? | rows 12
+NOTINSEED_K S0474L01 even for free = मुफ़्त में भी | seed: I don't even want it as a free offer. | मुझे यह मुफ़्त में भी नहीं चाहिए। | rows 13
+NOTINSEED_K S0478L01 her heart = उसका दिल | seed: She has such a kind heart. | उसका दिल बहुत दयालु है। | rows 12
+NOTINSEED_K S0478L02 very kind = बहुत दयालु | seed: She has such a kind heart. | उसका दिल बहुत दयालु है। | rows 12
+NOTINSEED_K S0481L03 that we have left = जो हमारे पास बची है | seed: It's the only real hope we have left. | यही एकमात्र असली उम्मीद है जो हमारे पास बची है। | rows 14
+NOTINSEED_K S0485L02 more happiness than = से ज़्यादा ख़ुशी | seed: Nothing would make me happier than to get away. | मुझे यहाँ से निकलने से ज़्यादा ख़ुशी कुछ और नहीं देगा। | rows 12
+NOTINSEED_K S0485L03 nothing would give = कुछ और नहीं देगा | seed: Nothing would make me happier than to get away. | मुझे यहाँ से निकलने से ज़्यादा ख़ुशी कुछ और नहीं देगा। | rows 12
+NOTINSEED_K S0490L01 to trust anyone = किसी पर भरोसा | seed: Then I will never trust anyone ever again. | तो मैं फिर कभी किसी पर भरोसा नहीं करूँगा। | rows 13
+NOTINSEED_K S0490L03 I won't = नहीं करूँगा | seed: Then I will never trust anyone ever again. | तो मैं फिर कभी किसी पर भरोसा नहीं करूँगा। | rows 11
+NOTINSEED_K S0492L02 which one = कौन सी | seed: Which of those places do you think is the most interesting? | आपको लगता है उन जगहों में से कौन सी सबसे दिलचस्प है? | rows 13
+NOTINSEED_K S0493L01 ahead = आगे | seed: What's going to come next? | आगे क्या आने वाला है? | rows 11
+NOTINSEED_K S0493L02 is going to come = आने वाला है | seed: What's going to come next? | आगे क्या आने वाला है? | rows 14
+NOTINSEED_K S0497L02 should get some sleep = नींद लेनी चाहिए | seed: That sounds as though you need to get some sleep. | ऐसा लगता है जैसे आपको कुछ नींद लेनी चाहिए। | rows 14
+NOTINSEED_K S0499L02 should close the window = खिड़की बंद करनी चाहिए | seed: Maybe we should open the door and close the window. | शायद हमें दरवाज़ा खोलकर खिड़की बंद करनी चाहिए। | rows 13
+NOTINSEED_K S0501L04 you'll play together = साथ खेलेंगे | seed: If only I could trust you to play together without arguing. | काश मैं आप पर भरोसा कर सकता कि आप बिना झगड़े साथ खेलेंगे। | rows 11
+NOTINSEED_K S0506L04 before that = इससे पहले कि | seed: I used to live around here years ago before we moved. | मैं यहाँ के आसपास रहता था सालों पहले इससे पहले कि हम यहाँ से चले गए। | rows 12
+NOTINSEED_K S0508L02 in thinking = सोचने में | seed: There's no point worrying about how you're going to pay. | यह सोचने में कोई फायदा नहीं कि आप कैसे पैसे देंगे। | rows 12
+NOTINSEED_K S0508L03 will pay = पैसे देंगे | seed: There's no point worrying about how you're going to pay. | यह सोचने में कोई फायदा नहीं कि आप कैसे पैसे देंगे। | rows 12
+NOTINSEED_K S0512L03 you can hold = रख सकते हैं | seed: Can you hold the door open while I fetch the keys? | क्या आप दरवाज़ा खुला रख सकते हैं जब मैं चाबियाँ लाऊँ? | rows 13
+NOTINSEED_K S0518L01 of myself = ख़ुद की | seed: I couldn't imagine myself having exactly the same problem. | मैं ख़ुद की कल्पना नहीं कर सकता था कि मुझे बिल्कुल वही समस्या होगी। | rows 11
+NOTINSEED_K S0525L03 or not = या नहीं | seed: To check if you've been able to finish. | यह देखने के लिए कि आप ख़त्म कर पाए या नहीं। | rows 11
+NOTINSEED_K S0527L01 take a guess = अनुमान लगाइए | seed: Guess who told me that funny story. | अनुमान लगाइए किसने मुझे वो मज़ेदार कहानी सुनाई। | rows 11
+NOTINSEED_K S0527L02 who did = किसने | seed: Guess who told me that funny story. | अनुमान लगाइए किसने मुझे वो मज़ेदार कहानी सुनाई। | rows 10
+NOTINSEED_K S0527L04 narrated = सुनाई | seed: Guess who told me that funny story. | अनुमान लगाइए किसने मुझे वो मज़ेदार कहानी सुनाई। | rows 10
+NOTINSEED_K S0536L03 a bad thing = बुरी बात | seed: I used to think that being crazy was bad. | मैं सोचता था कि पागल होना बुरी बात है। | rows 12
+NOTINSEED_K S0541L01 to try to breathe = साँस लेने की कोशिश करना | seed: It's a good idea to try and breathe slowly. | धीरे साँस लेने की कोशिश करना एक अच्छा विचार है। | rows 15
+NOTINSEED_K S0545L03 take upstairs = ऊपर ले जाएँ | seed: It's your turn to take the clean clothes upstairs. | अब आपकी बारी है कि साफ कपड़े ऊपर ले जाएँ। | rows 13
+NOTINSEED_K S0548L01 at this moment = इस वक़्त | seed: I am feeling sad at the moment. | मैं इस वक़्त उदास महसूस कर रहा हूँ। | rows 12
+NOTINSEED_K S0563L01 I couldn't keep going = चलता नहीं रह सकता था | seed: I wouldn't have been able to keep going any longer. | मैं और अधिक समय तक चलता नहीं रह सकता था। | rows 15
+NOTINSEED_K S0567L01 the children playing = बच्चों को खेलते | seed: It's been lovely spending time outdoors watching the children play. | बाहर बच्चों को खेलते देखते हुए समय बिताना बहुत अच्छा रहा। | rows 13
+NOTINSEED_K S0567L02 while watching = देखते हुए | seed: It's been lovely spending time outdoors watching the children play. | बाहर बच्चों को खेलते देखते हुए समय बिताना बहुत अच्छा रहा। | rows 11
+NOTINSEED_K S0568L02 when we meet = जब हम मिलें | seed: I'm expecting to see an improvement next time we meet. | मुझे उम्मीद है कि अगली बार जब हम मिलें तो सुधार दिखेगा। | rows 11
+NOTINSEED_K S0568L03 an improvement will show = सुधार दिखेगा | seed: I'm expecting to see an improvement next time we meet. | मुझे उम्मीद है कि अगली बार जब हम मिलें तो सुधार दिखेगा। | rows 12
+NOTINSEED_K S0573L02 makes very special = बहुत खास बनाती है | seed: It's the kind of thing that makes the holidays very special. | यह वो चीज़ है जो छुट्टियों को बहुत खास बनाती है। | rows 14
+NOTINSEED_K S0581L01 what it's like here = यहाँ का जीवन कैसा है | seed: He'd like to know a little more about what it's like. | वो यहाँ का जीवन कैसा है इसके बारे में थोड़ा और जानना चाहेगा। | rows 16
+NOTINSEED_K S0584L02 wake up and = उठकर | seed: What's it like to wake up every morning and see the mountains? | हर सुबह उठकर पहाड़ देखना कैसा लगता है? | rows 11
+NOTINSEED_K S0584L04 how does it feel = कैसा लगता है | seed: What's it like to wake up every morning and see the mountains? | हर सुबह उठकर पहाड़ देखना कैसा लगता है? | rows 13
+NOTINSEED_K S0588L02 to leave home = घर छोड़ना | seed: So I wanted to grow up and leave home. | तो मैं बड़ा होकर घर छोड़ना चाहता था। | rows 14
+NOTINSEED_K S0597L03 has heard = सुनी हैं | seed: I suspect that he's heard a hundred stories about it. | मुझे शक है कि उसने इसके बारे में सौ कहानियाँ सुनी हैं। | rows 13
+NOTINSEED_K S0599L01 had told = बताया होता | seed: I'd have been happy to drive if you'd told me. | अगर आपने मुझे बताया होता तो मैं गाड़ी चलाने को ख़ुश होता। | rows 12
+NOTINSEED_K S0604L01 to stay with her = उसके साथ रहने | seed: She offered to let us stay with her. | उसने हमें उसके साथ रहने की पेशकश की। | rows 14
+NOTINSEED_K S0614L01 near the place = उस जगह के पास | seed: It's near where your family live. | यह उस जगह के पास है जहाँ आपका परिवार रहता है। | rows 13
+NOTINSEED_K S0620L02 for a long time = लंबे समय से | seed: It's a very long time since we last saw each other. | बहुत लंबे समय से हमने एक-दूसरे को नहीं देखा। | rows 12
+NOTINSEED_K S0620L03 haven't seen = नहीं देखा | seed: It's a very long time since we last saw each other. | बहुत लंबे समय से हमने एक-दूसरे को नहीं देखा। | rows 12
+NOTINSEED_K S0621L02 to tell her this = उसे यह बताने | seed: I wouldn't have dared to tell her that it was broken. | मैं उसे यह बताने की हिम्मत नहीं करता कि यह टूट गया था। | rows 14
+DUP (13, 2) hin_for_eng:S0013L02U07 8 = 3 I'm trying to speak Hindi very well | मैं हिंदी बहुत अच्छी बोलने की कोशिश कर रहा हूँ। audio True
+DUP (26, 2) hin_for_eng:S0026L02U07 10 = 9 I like it when I speak Hindi with you | मुझे अच्छा लगता है जब आपके साथ हिंदी बोलता हूँ। audio True
+DUP (40, 2) hin_for_eng:S0040L02U05 6 = 4 how are you feeling? | आप कैसा महसूस कर रहे हैं? audio True
+DUP (44, 1) hin_for_eng:S0044L01U09 12 = 10 or I want to start now | या अभी शुरू करना चाहता हूँ। audio True
+DUP (49, 2) hin_for_eng:S0049L02U10 16 = 12 if you understand that's fine | अगर आप समझते हैं तो ठीक है। audio True
+DUP (53, 3) hin_for_eng:S0053L03B01 2 = 1 his | उसकी audio True
+DUP (90, 4) hin_for_eng:S0090L04B01 2 = 1 will be | होगा। audio True
+DUP (97, 1) hin_for_eng:S0097L01U01 4 = 2 yes I'm ready | हाँ मैं तैयार हूँ। audio True
+DUP (97, 1) hin_for_eng:S0097L01U02 5 = 3 yes it's possible | हाँ यह संभव है। audio True
+DUP (122, 3) hin_for_eng:S0122L03U02 5 = 2 I'm happy | मुझे ख़ुशी है। audio True
+DUP (129, 1) hin_for_eng:S0129L01U04 7 = 3 you're doing so well | आप इतना अच्छा कर रहे हैं। audio True
+DUP (149, 1) hin_for_eng:S0149L01U01 4 = 3 finish quickly now | अब जल्दी ख़त्म करना है। audio True
+DUP (173, 3) hin_for_eng:S0173L03U02 5 = 3 I can manage | मैं संभाल सकता हूँ। audio True
+DUP (181, 1) hin_for_eng:S0181L01U01 4 = 3 my mother is here | अपनी माँ यहाँ है। audio True
+DUP (188, 2) hin_for_eng:S0188L02U02 5 = 3 there's no need | ज़रूरत नहीं है। audio True
+DUP (201, 2) hin_for_eng:S0201L02U06 8 = 3 I'm about to go | मैं जाने वाला हूँ। audio True
+DUP (229, 1) hin_for_eng:S0229L01U06 9 = 1 Woman. | औरत। audio False
+DUP (270, 1) hin_for_eng:S0270L01U01 4 = 2 I'm afraid | मुझे डर है। audio True
+DUP (291, 1) hin_for_eng:S0291L01U01 4 = 2 I have hope | मुझे उम्मीद है। audio True
+QMARK hin_for_eng:S0008L02U02 8 what is it in Hindi? | हिंदी में क्या है।
+QMARK hin_for_eng:S0020L01U04 20 what is his answer? | उसका जवाब क्या है।
+QMARK hin_for_eng:S0021L01B02 21 why speak Hindi | क्यों हिंदी बोलते हैं?
+QMARK hin_for_eng:S0032L02B01 32 wanted to | चाहते थे?
+QMARK hin_for_eng:S0033L01B03 33 how much time learning Hindi | कितने समय से हिंदी सीख रहे हैं?
+QMARK hin_for_eng:S0040L04B01 40 are you feeling | कर रहे हैं?
+QMARK hin_for_eng:S0061L03B01 61 can you say | आप कह सकते हैं?
+QMARK hin_for_eng:S0061L03B02 61 can you say that | आप यह कह सकते हैं?
+QMARK hin_for_eng:S0061L03B03 61 could you say slowly | आप धीरे कह सकते हैं?
+QMARK hin_for_eng:S0067L03B01 67 do you want | आप चाहते हैं?
+QMARK hin_for_eng:S0067L03B02 67 you want to stop | रुकना आप चाहते हैं?
+QMARK hin_for_eng:S0067L03B03 67 why do you want | क्यों आप चाहते हैं?
+QMARK hin_for_eng:S0068L01B01 68 are you looking for | ढूँढ रहे हैं?
+QMARK hin_for_eng:S0068L01B02 68 you are looking | आप ढूँढ रहे हैं?
+QMARK hin_for_eng:S0068L01B03 68 what are you looking for | क्या ढूँढ रहे हैं?
+QMARK hin_for_eng:S0075L01B02 75 is there more you need to learn | तो क्या आपको और सीखना है?
+QMARK hin_for_eng:S0075L01B03 75 do you still have more to learn | अभी तक आपको और सीखना है?
+QMARK hin_for_eng:S0075L01U04 75 I think you have more to learn | मुझे लगता है कि आपको और सीखना है?
+QMARK hin_for_eng:S0075L01U05 75 so do you have more to learn | तो आपको और सीखना है?
+QMARK hin_for_eng:S0076L03U05 76 so how much did he want to know? | तो वो कितना जानना चाहता था।
+QMARK hin_for_eng:S0079L01B01 79 when? | कब
+QMARK hin_for_eng:S0079L01B02 79 when start? | कब शुरू
+QMARK hin_for_eng:S0079L01B03 79 when learn? | कब सीखना
+QMARK hin_for_eng:S0079L02C02 79 started | शुरू किया?
+QMARK hin_for_eng:S0079L02B01 79 you started | आपने शुरू किया?
+QMARK hin_for_eng:S0079L02B02 79 when did you start | आपने कब शुरू किया?
+QMARK hin_for_eng:S0079L02B03 79 you started to learn | आपने सीखना शुरू किया?
+QMARK hin_for_eng:S0081L01C02 81 when? | कब
+QMARK hin_for_eng:S0081L01B02 81 so when do you want to start | तो आप कब शुरू करना चाहते हैं?
+QMARK hin_for_eng:S0081L01B03 81 and when do you want to start | और आप कब शुरू करना चाहते हैं?
+QMARK hin_for_eng:S0162L02U02 162 so tell me about that | तो उसके बारे में बता सकते हैं?
+QMARK hin_for_eng:S0162L02U03 162 or think about that | या उसके बारे में सोचते हैं?
+QMARK hin_for_eng:S0162L02U05 162 tell me about that on Sunday | रविवार को उसके बारे में बता सकते हैं?
+QMARK hin_for_eng:S0164L02U05 164 give me an interesting book on Sunday | रविवार को एक दिलचस्प किताब दे सकते हैं?
+QMARK hin_for_eng:S0190L03U03 190 so may I ask | तो मैं पूछूँ?
+QMARK hin_for_eng:S0214L01B01 214 weekend | वीकेंड कैसा था?
+QMARK hin_for_eng:S0252L02U02 252 so you will be ready | तो आप तैयार होंगे?
+QMARK hin_for_eng:S0262L02B01 262 who? | कौन
+QMARK hin_for_eng:S0291L02B03 291 will I be able? | क्या मैं पाऊँगा
+QMARK hin_for_eng:S0302L01U04 302 why do you want to read about the city | आप क्यों शहर के बारे में पढ़ना चाहते हैं?
+QMARK hin_for_eng:S0303L01U03 303 why do you want to sit down | आप बैठना क्यों चाहते हैं?
+QMARK hin_for_eng:S0303L01U04 303 do you want to sit down with me | आप मेरे साथ बैठना चाहते हैं?
+QMARK hin_for_eng:S0325L03U03 325 when do you want to start the discussion on problems | समस्याओं पर चर्चा आप कब शुरू करना चाहते हैं?
+QMARK hin_for_eng:S0353L01U04 353 what was happening in the middle of the field? | मैदान के बीच में क्या हो रहा था
+QMARK hin_for_eng:S0377L01U05 377 why are people in the world worried about the economy | दुनिया में लोगों को अर्थव्यवस्था की चिंता क्यों है?
+QMARK hin_for_eng:S0483L02U05 483 why is the company meant to be ready on monday | कंपनी सोमवार को तैयार क्यों होनी चाहिए?
+QMARK hin_for_eng:S0510L02B04 510 are you looking for somewhere safe | कोई सुरक्षित जगह ढूँढ रहे हैं?
+QMARK hin_for_eng:S0510L02U02 510 are you looking for somewhere safe for four people | चार लोगों के लिए कोई सुरक्षित जगह ढूँढ रहे हैं?
+QMARK hin_for_eng:S0533L02B03 533 why won't she listen? | क्यों नहीं सुनेगी
+QMARK hin_for_eng:S0533L02U04 533 why won't she listen to you? | आपकी बात क्यों नहीं सुनेगी
+QMARK hin_for_eng:S0546L01U05 546 why is the dog sitting in front of the hotel? | कुत्ता होटल के सामने क्यों बैठा है
+QMARK hin_for_eng:S0547L02U03 547 why has the child been playing under the bridge? | बच्चा पुल के नीचे क्यों खेलता रहा है
+QMARK hin_for_eng:S0554L01U02 554 why does this towel matter? | यह तौलिया क्यों मायने रखता है
+QMARK hin_for_eng:S0569L01B04 569 have you decided when you want to start | क्या आपने तय किया है आप कब शुरू करना चाहते हैं?
+QMARK hin_for_eng:S0584L04B01 584 how does it feel being crazy? | पागल होना कैसा लगता है
+QMARK hin_for_eng:S0584L04B02 584 how does it feel at this moment? | इस वक़्त कैसा लगता है
+QMARK hin_for_eng:S0584L04B03 584 how does it feel to eat in the mud? | कीचड़ में खाना कैसा लगता है
+QMARK hin_for_eng:S0584L04B04 584 how does it feel, to remain quiet? | कैसा लगता है चुप रहना
+QMARK hin_for_eng:S0584L04U02 584 how does it feel, to love each other? | कैसा लगता है एक-दूसरे से प्यार करना
+QMARK hin_for_eng:S0584L04U03 584 how does it feel to remain quiet, at this moment? | चुप रहना कैसा लगता है इस वक़्त
+QMARK hin_for_eng:S0584L04U04 584 whenever you feel angry, how does it feel to remain quiet? | जब भी आप गुस्से में हों चुप रहना कैसा लगता है
+QMARK hin_for_eng:S0584L04U05 584 how does it feel to become more patient? | और धैर्यवान होना कैसा लगता है
+QMARK hin_for_eng:S0603L01U02 603 what was happening at the time? | उस समय क्या हो रहा था
+QMARK hin_for_eng:S0617L02U03 617 did you think she was right? | क्या आपने सोचा कि वो सही थी
+QMARK hin_for_eng:S0620L03U03 620 haven't you seen their new baby? | क्या आपने उनका नया बच्चा नहीं देखा
+QMARK hin_for_eng:S0621L02U01 621 who tried to tell her this? | किसने उसे यह बताने की कोशिश की
+QMARK hin_for_eng:S0633L02U03 633 would monday be fine for them | उनके लिए सोमवार को ठीक रहेगा?
+SEEDNOTPLAYED 78 [42, 47, 56, 58, 59, 64, 70, 79, 83, 88, 92, 96, 106, 107, 110, 119, 120, 123, 124, 127, 131, 134, 146, 150, 151, 152, 155, 158, 159, 160, 161, 162, 163, 171, 172, 174, 175, 176, 179, 181, 182, 186, 189, 191, 197, 199, 201, 205, 206, 208, 209, 210, 213, 227, 230, 232, 235, 239, 240, 241, 242, 244, 245, 247, 248, 249, 251, 254, 255, 267, 273, 274, 280, 284, 286, 290, 296, 297]
+ZUT who [('जो', 'S0022L03'), ('कौन', 'S0262L02')]
+ZUT that's why [('इसीलिए', 'S0105L01'), ('इसलिए', 'S0127L02')]
+ZUT on the first day [('पहले दिन ही', 'S0514L01'), ('पहले दिन', 'S0515L02')]
+UNTAUGHT tokens 4 rows 7
+  UT महस: rows 3, first LEGO S40, first seed sentence 40; e.g. [(40, 'how are you feeling?', 'आप कैसा महसूस कर रहे हैं?'), (40, 'how are you feeling?', 'आप कैसा महसूस कर रहे हैं?')]
+  UT पक: rows 2, first LEGO S9999, first seed sentence 63; e.g. [(63, "are you sure you don't mind helping me?", 'क्या आपको पक्का है कि आपको मेरी मदद करने में कोई आपत्ति नहीं?'), (202, 'nobody was sure how to answer the question', 'किसी को पक्का नहीं था कि सवाल का जवाब कैसे दें।')]
+  UT कल: rows 1, first LEGO S12, first seed sentence 12; e.g. [(12, "I wouldn't like to speak Hindi tomorrow", 'मैं नहीं चाहूँगा कि कल हिंदी बोलता हूँ।')]
+  UT समय: rows 1, first LEGO S27, first seed sentence 27; e.g. [(27, "I don't want to spend too much time answering", 'मैं जवाब देने में ज़्यादा समय नहीं लगाना चाहता हूँ।')]

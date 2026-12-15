@@ -1,0 +1,225 @@
+
+hin_for_eng fix plan before 301-668 (cs #545)
+←Command
+hin_for_eng fix plan before 301-668 (cs #545)
+Ruled since this document was written — it was published 8d ago and is a frozen snapshot.
+If a gap, fork or open question below is covered by one of these, it is answered: do not put it to Tom again.
+Kai's token allowance is notional; the thing that counts is the value he brings the company, and Tom and Aran plan his work _(ruled 8d ago)_
+---
+hin_for_eng — fix plan before the 301-668 build (cs #545)
+Read-only plan. Nothing applied, rendered or written.
+Data: nightly QA copy ssi_copy_20261207t033000z, built 2026-12-07 03:40Z. Read with the committed tools/course-optimization/course-dump-readonly-2026-10-14.cjs, unchanged. Any edit made on live after that time is not seen here.
+Rows: hin has 668 seeds, but LEGOs and rows only for seeds 1-300 (772 LEGOs, 5,647 rows). Seeds 301-668 are sentences only, so nothing in them needs fixing yet.
+Order: biggest learner-facing win first.
+Kai's one call: apply this plan as written, Y/N? A "Y" applies items 1-8 in order through Popty's routes, with audio queued, not rendered.The headline finding: the scan's "मैं never taught (709 rows)" does not reproduce. S0001L01 "I = मैं" exists with its clips and intro; it just has no practice rows (item 7).
+Summary
+# | item | fixes | rows touched | Cartesia chars | 
+1 | Spoken tag glosses → plain English chunks | 77 | 252 | 3,492 | 
+2 | LEGO not in the seed sentence → re-cut to the seed's form | 31 | 75 | 1,441 | 
+3 | Thesaurus glosses → the seed's English | 26 | 66 | 1,379 | 
+4 | Duplicate rows | 18 | 18 | 0 | 
+5 | Questions ending in "।", and seed 8's cut | 5 | 7 | 162 | 
+6 | Untaught words | 2 | 7 | 40 | 
+7 | S0001L01 "I = मैं" has no practice rows | 1 | 1 | 0 | 
+8 | Seed sentence never played as a row (80 seeds) | 80 | 80 | 0 | 
+(knock-on) | rows the re-cuts leave using an untaught form: reword or re-cut at apply | — | 252 | ≤ 11,130 | 
+ | total | 240 items | 506 (+252 knock-on) | 6,514 (≤ 17,644 with knock-on) | 
+Chars: for seeds 1-300, a changed known counts len(known) where a known clip exists, a changed target counts len(target) × voices present, and a changed intro counts its whole new intro text. Deletes and merges count 0. hin has no LEGOs past seed 300, so every row here is costed.
+Counted, never rendered or dry-run.
+1. Spoken tag glosses → plain English chunks
+The known side carries grammar tags ("yest", "f-prog", "went-sent-final", "3sg-subj"). The intro clips SAY them aloud ("The Hindi for: 'yest' …"). Each becomes the plain English chunk the seed says, folded into an M-LEGO where a lone particle cannot carry a known prompt; punctuation twins merge.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+103 | S0103L02 | ongoing-pl = रहे। | → not trying = कोशिश नहीं कर रहे। | known is controlled English, no tags; ZUT; fold tag "ongoing-pl" into the seed chunk | Shabdkosh: not trying; seed 103 sentence | — | 2 | 78 | 
+114 | S0114L01 | yest = कल | → yesterday = कल | known is controlled English, no tags; ZUT; plain English for tag "yest" | Shabdkosh: yesterday; seed 114 sentence | — | 2 | 71 | 
+117 | S0117L02 | prev = पिछली | → last time = पिछली बार | known is controlled English, no tags; ZUT; fold tag "prev" into seed chunk | Shabdkosh: last time; seed 117 sentence | — | 2 | 58 | 
+117 | S0117L03 | we-did = हमने | → we talked = हमने बात की | known is controlled English, no tags; ZUT; fold tag "we-did" | Shabdkosh: we talked; seed 117 sentence | — | 2 | 53 | 
+121 | S0121L05 | do-pl = करते। | → don't like = पसंद नहीं करते। | known is controlled English, no tags; ZUT; fold tag "do-pl" | Shabdkosh: don't like; seed 121 sentence | — | 2 | 72 | 
+121 | S0121L02 | vehicle = गाड़ी | → your car = अपनी गाड़ी | known is controlled English, no tags; ZUT; thesaurus "vehicle" + merge "my own" (seed says your car) | Shabdkosh: your car; seed 121 sentence | — | 2 | 50 | 
+121 | S0121L03 | my own = अपनी | merge into S0121L02: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 121 sentence (one word, two LEGOs) | — | 7 | 0 | 
+132 | S0132L03 | f-prog = रही | → she was saying = वो कह रही थी | known is controlled English, no tags; ZUT; fold tag "f-prog" | Shabdkosh: she was saying; seed 132 sentence | — | 2 | 74 | 
+133 | S0133L03 | they-do = करते | → you work = काम करते हैं | known is controlled English, no tags; ZUT; fold tag "they-do" | Shabdkosh: you work; seed 133 sentence | — | 2 | 62 | 
+133 | S0133L04 | know-pl = जानते | → you know = जानते हैं। | known is controlled English, no tags; ZUT; fold tag "know-pl" | Shabdkosh: you know; seed 133 sentence | — | 2 | 58 | 
+135 | S0135L01 | think-pl = सोचते | → you think = सोचते हैं | known is controlled English, no tags; ZUT; fold tag "think-pl" | Shabdkosh: you think; seed 135 sentence | — | 2 | 58 | 
+162 | S0162L01 | thk-pl = सोचते | → you think = सोचते हैं (set is_new=false) | known is controlled English, no tags; ZUT; tag "thk-pl" = reuse of S0135L01 (set is_new false) | Shabdkosh: you think; seed 162 sentence | — | 2 | 58 | 
+139 | S0139L01 | sorry = माफ़ | → I'm sorry = माफ़ करें | known is controlled English, no tags; ZUT; merge "sorry"+"polite-do" | Shabdkosh: I'm sorry; seed 139 sentence | — | 2 | 110 | 
+139 | S0139L02 | polite-do = करें | merge into S0139L01: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 139 sentence (one word, two LEGOs) | — | 2 | 0 | 
+140 | S0140L02 | pa = पा | → can't see = नहीं देख पा रहा | known is controlled English, no tags; ZUT; merge tags "pa"+"m-prog" | Shabdkosh: can't see; seed 140 sentence | — | 2 | 70 | 
+140 | S0140L03 | m-prog = रहा | merge into S0140L02: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 140 sentence (one word, two LEGOs) | — | 8 | 0 | 
+151 | S0151L01 | wh-f = जिसकी | → what I was hoping = जिसकी मैं उम्मीद कर रहा था। | known is controlled English, no tags; ZUT; fold tag "wh-f" | Shabdkosh: what I was hoping; seed 151 sentence | — | 2 | 110 | 
+151 | S0151L02 | he = वो | → that = वो | known is controlled English, no tags; ZUT; "he = वो" is wrong here: वो = that | Shabdkosh: that; seed 151 sentence | — | 2 | 30 | 
+152 | S0152L01 | dif = अलग | → differently = अलग तरीक़े से | known is controlled English, no tags; ZUT; merge tags "dif"+"ways" | Shabdkosh: differently; seed 152 sentence | — | 2 | 70 | 
+152 | S0152L02 | ways = तरीक़े | merge into S0152L01: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 152 sentence (one word, two LEGOs) | — | 7 | 0 | 
+153 | S0153L02 | u-ob = उसी | → the same way = उसी तरह | known is controlled English, no tags; ZUT; fold tag "u-ob" | Shabdkosh: the same way; seed 153 sentence | — | 2 | 60 | 
+166 | S0166L01 | i-gen-m = मेरा | → my name = मेरा नाम | known is controlled English, no tags; ZUT; fold tag "i-gen-m" | Shabdkosh: my name; seed 166 sentence | — | 2 | 45 | 
+168 | S0168L03 | c-and = आकर | → come and = आकर | known is controlled English, no tags; ZUT; tag "c-and" | Shabdkosh: come and; seed 168 sentence | — | 2 | 38 | 
+176 | S0176L03 | 3-wba = पाएगा। | → he'll be able to help = मदद कर पाएगा। | known is controlled English, no tags; ZUT; fold tag "3-wba" | Shabdkosh: he'll be able to help; seed 176 sentence | — | 2 | 90 | 
+180 | S0180L01 | a-while = थोड़ी देर | → for a while = थोड़ी देर | known is controlled English, no tags; ZUT; tag "a-while" | Shabdkosh: for a while; seed 180 sentence | — | 2 | 44 | 
+180 | S0180L02 | my-f = अपनी | → my book = अपनी किताब | known is controlled English, no tags; ZUT; fold tag "my-f" | Shabdkosh: my book; seed 180 sentence | — | 2 | 56 | 
+180 | S0180L04 | I'd-like-m = चाहूँगा। | → I'd like = चाहूँगा। | known is controlled English, no tags; ZUT; tag "I'd-like-m" (= चाहूँगा as taught at S170) | Shabdkosh: I'd like; seed 180 sentence | — | 2 | 40 | 
+184 | S0184L02 | a-while-ago = थोड़ी देर पहले | → a while ago = थोड़ी देर पहले | known is controlled English, no tags; ZUT; tag "a-while-ago" | Shabdkosh: a while ago; seed 184 sentence | — | 2 | 44 | 
+186 | S0186L01 | wk-obl = हफ़्ते | → next week = अगले हफ़्ते | known is controlled English, no tags; ZUT; fold tag "wk-obl" | Shabdkosh: next week; seed 186 sentence | — | 2 | 62 | 
+187 | S0187L02 | so-far = अब तक | → so far = अब तक | known is controlled English, no tags; ZUT; tag "so-far" | Shabdkosh: so far; seed 187 sentence | — | 2 | 34 | 
+197 | S0197L02 | in-role-of = के रूप में | → as = के रूप में | known is controlled English, no tags; ZUT; tag "in-role-of" | Shabdkosh: as; seed 197 sentence | — | 2 | 26 | 
+203 | S0203L01 | request-subj = माँगूँ | → ask for help = मदद माँगूँ | known is controlled English, no tags; ZUT; fold tag "request-subj" | Shabdkosh: ask for help; seed 203 sentence | — | 2 | 66 | 
+204 | S0204L03 | 3sg-subj = करे। | → to help you = आपकी मदद करे। | known is controlled English, no tags; ZUT; fold tag "3sg-subj" | Shabdkosh: to help you; seed 204 sentence | — | 2 | 70 | 
+246 | S0246L03 | do-subj = करे | → her to help you = वो आपकी मदद करे। | known is controlled English, no tags; ZUT; fold tag "do-subj" (builds on S0204L03 "to help you") | Shabdkosh: her to help you; seed 246 sentence | 7 rows use करे and nothing else teaches it: reword or re-cut those rows at apply | 2 | 84 | 
+211 | S0211L01 | they-erg = उन्होंने | → they told us = उन्होंने हमें बताया | known is controlled English, no tags; ZUT; merge tags "they-erg"+"told-pp" | Shabdkosh: they told us; seed 211 sentence | — | 2 | 84 | 
+211 | S0211L02 | told-pp = बताया | merge into S0211L01: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 211 sentence (one word, two LEGOs) | — | 7 | 0 | 
+214 | S0214L03 | passed-sent-final = गुज़रा? | merge into S0214L02: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 214 sentence (one word, two LEGOs) | — | 9 | 0 | 
+215 | S0215L03 | went-sent-final = गया। | merge into S0215L02: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 215 sentence (one word, two LEGOs) | — | 9 | 0 | 
+217 | S0217L03 | one-or-two = एक-दो | → one or two = एक-दो | known is controlled English, no tags; ZUT; tag "one-or-two" | Shabdkosh: one or two; seed 217 sentence | — | 1 | 32 | 
+217 | S0217L05 | drank-sent-final = पिया। | merge into S0217L04: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 217 sentence (one word, two LEGOs) | — | 9 | 0 | 
+224 | S0224L02 | started = शुरू किया | → has started = शुरू किया है। | known is controlled English, no tags; ZUT; twin pair started/has-started | Shabdkosh: has started; seed 224 sentence | — | 2 | 70 | 
+224 | S0224L03 | has-started-sent-final = शुरू किया है। | merge into S0224L02: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 224 sentence (one word, two LEGOs) | — | 9 | 0 | 
+225 | S0225L04 | would-give-sent-final = देता। | → would give = देता। | known is controlled English, no tags; ZUT; tag "would-give-sent-final" | Shabdkosh: would give; seed 225 sentence | — | 1 | 32 | 
+228 | S0228L02 | erg-postposition = ने | → that man = उस आदमी ने | known is controlled English, no tags; ZUT; not-new tag "erg-postposition" | Shabdkosh: that man; seed 228 sentence | — | 2 | 50 | 
+229 | S0229L03 | do-f-cond = करती | → would help you = आपकी मदद करती | known is controlled English, no tags; ZUT; fold tag "do-f-cond" | Shabdkosh: would help you; seed 229 sentence | — | 2 | 62 | 
+229 | S0229L04 | could-sent-final = सकती। | → if she could = अगर वो कर सकती। | known is controlled English, no tags; ZUT; fold tag "could-sent-final" | Shabdkosh: if she could; seed 229 sentence | — | 2 | 64 | 
+232 | S0232L02 | can-f-sent-final = सकती है। | → who remembers the answer = जिसे जवाब याद है। | known is controlled English, no tags; ZUT; tag + not in seed (सकती) | Shabdkosh: who remembers the answer; seed 232 sentence | 10 rows use सकती and nothing else teaches it: reword or re-cut those rows at apply | 2 | 80 | 
+233 | S0233L02 | knows = जानती | → knows = जानती है। | known is controlled English, no tags; ZUT; twin pair knows/knows-f-sent-final | Shabdkosh: knows; seed 233 sentence | — | 1 | 18 | 
+233 | S0233L03 | knows-f-sent-final = जानती है। | merge into S0233L02: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 233 sentence (one word, two LEGOs) | — | 9 | 0 | 
+234 | S0234L04 | met-sent-final = मिला। | merge into S0234L03: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 234 sentence (one word, two LEGOs) | — | 8 | 0 | 
+235 | S0235L02 | occ-f = हुई | delete LEGO and its rows | known is controlled English, no tags; ZUT | seed 235 sentence does not contain it | 5 rows use हुई and nothing else teaches it: reword or re-cut those rows at apply | 6 | 0 | 
+244 | S0244L02 | emph-particle = ही | delete LEGO and its rows | known is controlled English, no tags; ZUT | seed 244 sentence does not contain it | — | 8 | 0 | 
+244 | S0244L03 | learnt = सीख लिया | → I've learnt = सीख लिया है। | known is controlled English, no tags; ZUT; twin pair learnt/learnt-sent-final | Shabdkosh: I've learnt; seed 244 sentence | — | 2 | 68 | 
+244 | S0244L04 | learnt-sent-final = सीख लिया है। | merge into S0244L03: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 244 sentence (one word, two LEGOs) | — | 9 | 0 | 
+245 | S0245L02 | this much = इतना | → how much = कितना कुछ | known is controlled English, no tags; ZUT; "this much = इतना" not in seed | Shabdkosh: how much; seed 245 sentence | — | 2 | 48 | 
+245 | S0245L03 | do-ger = करके | → done = किया। | known is controlled English, no tags; ZUT; tag "do-ger" करके not in seed | Shabdkosh: done; seed 245 sentence | 7 rows use करके and nothing else teaches it: reword or re-cut those rows at apply | 2 | 40 | 
+248 | S0248L02 | my-cash = पैसा | → my money = अपने पैसे | known is controlled English, no tags; ZUT; tag "my-cash" पैसा not in seed | Shabdkosh: my money; seed 248 sentence | 11 rows use पैसा and nothing else teaches it: reword or re-cut those rows at apply | 2 | 56 | 
+251 | S0251L01 | until = जब तक | → until after we finish = ख़त्म होने के बाद तक | known is controlled English, no tags; ZUT; "until = जब तक" not in seed | Shabdkosh: until after we finish; seed 251 sentence | — | 2 | 104 | 
+251 | S0251L02 | until-then = तब तक | delete LEGO and its rows | known is controlled English, no tags; ZUT | seed 251 sentence does not contain it | — | 7 | 0 | 
+253 | S0253L01 | mins-obl = मिनटों | → in a few minutes = कुछ ही मिनटों में | known is controlled English, no tags; ZUT; fold tag "mins-obl" | Shabdkosh: in a few minutes; seed 253 sentence | — | 2 | 88 | 
+253 | S0253L03 | go-fut-1sg = जाऊँगा | merge into S0253L04: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 253 sentence (one word, two LEGOs) | — | 9 | 0 | 
+255 | S0255L01 | go-ger = जाने | → to leave = जाने के लिए | known is controlled English, no tags; ZUT; fold tag "go-ger" | Shabdkosh: to leave; seed 255 sentence | — | 2 | 60 | 
+258 | S0258L01 | over-there = वहाँ | → over there = वहाँ | known is controlled English, no tags; ZUT; tag "over-there" | Shabdkosh: over there; seed 258 sentence | — | 1 | 32 | 
+261 | S0261L01 | can-be = हो सकता | → might be = हो सकता | known is controlled English, no tags; ZUT; tag "can-be" | Shabdkosh: might be; seed 261 sentence | — | 2 | 38 | 
+262 | S0262L01 | rel = जिस | → the man you were talking to = जिस आदमी से | known is controlled English, no tags; ZUT; fold tag "rel" | Shabdkosh: the man you were talking to; seed 262 sentence | — | 2 | 98 | 
+275 | S0275L02 | for-sf = लिए। | → for longer = और लंबे समय के लिए। | known is controlled English, no tags; ZUT; fold tag "for-sf" | Shabdkosh: for longer; seed 275 sentence | — | 2 | 80 | 
+278 | S0278L01 | last-night = कल रात | → last night = कल रात (set is_new=false) | known is controlled English, no tags; ZUT; tag "last-night"; reuse of S0234 last night | Shabdkosh: last night; seed 278 sentence | — | 1 | 32 | 
+287 | S0287L01 | how-many = कितने | → how many = कितने | known is controlled English, no tags; ZUT; tag "how-many" | Shabdkosh: how many; seed 287 sentence | — | 1 | 30 | 
+288 | S0288L02 | of-them = उनमें | → most of them = उनमें से ज़्यादातर | known is controlled English, no tags; ZUT; fold tag "of-them" + thesaurus "majority" | Shabdkosh: most of them; seed 288 sentence | — | 2 | 70 | 
+288 | S0288L03 | majority = ज़्यादातर | merge into S0288L02: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 288 sentence (one word, two LEGOs) | — | 9 | 0 | 
+288 | S0288L01 | rel-pl = जिन | → the people I know = जिन लोगों को मैं जानता हूँ | known is controlled English, no tags; ZUT; fold tag "rel-pl" | Shabdkosh: the people I know; seed 288 sentence | — | 2 | 108 | 
+291 | S0291L02 | I will manage to = पाऊँगा | → I'll be able to = पाऊँगा। | known is controlled English, no tags; ZUT; twin pair | Shabdkosh: I'll be able to; seed 291 sentence | 7 rows use पाऊँगा and nothing else teaches it: reword or re-cut those rows at apply | 2 | 52 | 
+291 | S0291L03 | able-sf = पाऊँगा। | merge into S0291L02: delete its debut, re-parent its rows | known is controlled English, no tags; ZUT | seed 291 sentence (one word, two LEGOs) | — | 9 | 0 | 
+292 | S0292L02 | cs = आ | → come = आ | known is controlled English, no tags; ZUT; tag "cs" | Shabdkosh: come; seed 292 sentence | — | 2 | 30 | 
+296 | S0296L01 | a-little-more = थोड़ा और | → a little more = थोड़ा और | known is controlled English, no tags; ZUT; tag "a-little-more" | Shabdkosh: a little more; seed 296 sentence | — | 1 | 35 | 
+298 | S0298L02 | left-sf = बचा। | → left = बचा। | known is controlled English, no tags; ZUT; tag "left-sf" | Shabdkosh: left; seed 298 sentence | — | 2 | 30 | 
+131 | S0131L02 | roam = घूम | → going around = घूम रहे | known is controlled English, no tags; ZUT; tag "roam" | Shabdkosh: going around; seed 131 sentence | — | 2 | 60 | 
+2. LEGO not in the seed sentence → re-cut to the seed's form
+LEGO follows the seed: a dictionary form (बदलना, जाना) or a different word (अधिक, केवल, इसलिए) the seed never says is re-cut to the seed's own form or deleted.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+40 | S0040L03 | to feel = महसूस करना | → are you feeling = महसूस कर रहे हैं? | LEGO follows the seed; करना not in seed; avoids clash with S0122 feel=लगने | Shabdkosh: are you feeling; seed 40 sentence | — | 2 | 86 | 
+42 | S0042L02 | last = पिछली | → than last night = कल रात से | LEGO follows the seed; पिछली not in seed | Shabdkosh: than last night; seed 42 sentence | 9 rows use पिछली before S0117 teaches it: reword or re-cut those rows at apply | 2 | 70 | 
+47 | S0047L01 | a good thing = एक अच्छी बात | → a good thing = अच्छी बात | LEGO follows the seed; एक not in seed | Shabdkosh: a good thing; seed 47 sentence | — | 1 | 18 | 
+58 | S0058L03 | it happens = होता है। | delete LEGO and its rows | LEGO follows the seed | seed 58 sentence does not contain it | 7 rows use होता before S0152 teaches it: reword or re-cut those rows at apply | 8 | 0 | 
+65 | S0065L03 | to test = परखना | → to test = परखने | LEGO follows the seed; seed form | Shabdkosh: to test; seed 65 sentence | 7 rows use परखना and nothing else teaches it: reword or re-cut those rows at apply | 1 | 10 | 
+74 | S0074L01 | to grasp = समझना | → help me to understand = मुझे समझने में मदद | LEGO follows the seed; "to grasp = समझना" not in seed; context avoids clash with S0058 to understand=समझते | Shabdkosh: help me to understand; seed 74 sentence | 13 rows use समझना and nothing else teaches it: reword or re-cut those rows at apply | 2 | 100 | 
+83 | S0083L03 | said = कही। | → said = कहा। | LEGO follows the seed; seed form | Shabdkosh: said; seed 83 sentence | 5 rows use कही। and nothing else teaches it: reword or re-cut those rows at apply | 1 | 8 | 
+83 | S0083L04 | your word = आपकी बात | → with what = इस बात से | LEGO follows the seed; "your word = आपकी बात" not in seed | Shabdkosh: with what; seed 83 sentence | — | 2 | 58 | 
+93 | S0093L01 | to go = जाना | → to go = जाने | LEGO follows the seed; seed form | Shabdkosh: to go; seed 93 sentence | 37 rows use जाना before S0181 teaches it: reword or re-cut those rows at apply | 1 | 8 | 
+98 | S0098L01 | to play = खेलना | → playing = खेलने | LEGO follows the seed; seed form | Shabdkosh: playing; seed 98 sentence | 6 rows use खेलना and nothing else teaches it: reword or re-cut those rows at apply | 2 | 39 | 
+104 | S0104L02 | change = बदलना | → to change = बदलने | LEGO follows the seed; seed form | Shabdkosh: to change; seed 104 sentence | 11 rows use बदलना and nothing else teaches it: reword or re-cut those rows at apply | 2 | 50 | 
+110 | S0110L02 | after finishing = ख़त्म होने के बाद | → after we finish = ख़त्म करने के बाद | LEGO follows the seed; seed form | Shabdkosh: after we finish; seed 110 sentence | — | 2 | 86 | 
+119 | S0119L02 | your = आपके | → before you leave = जाने से पहले | LEGO follows the seed; "your = आपके" not in seed | Shabdkosh: before you leave; seed 119 sentence | — | 2 | 78 | 
+127 | S0127L01 | to see = देखना | → to see you = आपसे मिलना | LEGO follows the seed; seed verb is मिलना | Shabdkosh: to see you; seed 127 sentence | 14 rows use देखना and nothing else teaches it: reword or re-cut those rows at apply | 2 | 62 | 
+127 | S0127L02 | that's why = इसलिए | → that's why = इसीलिए | LEGO follows the seed; seed form | Shabdkosh: that's why; seed 127 sentence | 6 rows use इसलिए and nothing else teaches it: reword or re-cut those rows at apply | 1 | 12 | 
+131 | S0131L01 | too much = ज़्यादा | → too many = बहुत सारे | LEGO follows the seed; seed form | Shabdkosh: too many; seed 131 sentence | — | 2 | 56 | 
+137 | S0137L02 | be = होना | → than being perfect = परफेक्ट होने से | LEGO follows the seed; seed form | Shabdkosh: than being perfect; seed 137 sentence | 12 rows use होना and nothing else teaches it: reword or re-cut those rows at apply | 2 | 153 | 
+159 | S0159L01 | say = कहना | → to say = कहने | LEGO follows the seed; seed form | Shabdkosh: to say; seed 159 sentence | — | 2 | 42 | 
+162 | S0162L02 | about that = उसके बारे में | → about that = इस बारे में | LEGO follows the seed; seed form | Shabdkosh: about that; seed 162 sentence | 17 rows use उसके and nothing else teaches it: reword or re-cut those rows at apply | 1 | 22 | 
+179 | S0179L01 | going to = वाले | → going to do = करने जा रहे | LEGO follows the seed; "वाले" not in seed | Shabdkosh: going to do; seed 179 sentence | 6 rows use वाले and nothing else teaches it: reword or re-cut those rows at apply | 2 | 55 | 
+186 | S0186L02 | thing = चीज़ | delete LEGO and its rows | LEGO follows the seed | seed 186 sentence does not contain it | 12 rows use चीज़ before S0243 teaches it: reword or re-cut those rows at apply | 8 | 0 | 
+186 | S0186L03 | someone else = किसी और | → something different = किसी अलग | LEGO follows the seed; seed form | Shabdkosh: something different; seed 186 sentence | — | 2 | 76 | 
+191 | S0191L01 | absolutely = बिलकुल | → at all = बिल्कुल | LEGO follows the seed; seed spelling | Shabdkosh: at all; seed 191 sentence | 7 rows use बिलकुल and nothing else teaches it: reword or re-cut those rows at apply | 2 | 42 | 
+194 | S0194L01 | search = ढूंढ | → looking for = ढूँढ रहे | LEGO follows the seed; seed form + thesaurus "search" | Shabdkosh: looking for; seed 194 sentence | 7 rows use ढूंढ before S0195 teaches it: reword or re-cut those rows at apply | 2 | 49 | 
+195 | S0195L04 | find = ढूंढने | → to find = ढूँढने | LEGO follows the seed; seed spelling | Shabdkosh: to find; seed 195 sentence | 7 rows use ढूंढने and nothing else teaches it: reword or re-cut those rows at apply | 2 | 48 | 
+202 | S0202L01 | too = भी | delete LEGO and its rows | LEGO follows the seed | seed 202 sentence does not contain it | — | 7 | 0 | 
+206 | S0206L03 | practice = अभ्यास | → practise = प्रैक्टिस (set is_new=false) | LEGO follows the seed; "अभ्यास" not in seed; S0228L04 becomes its reuse | Shabdkosh: practise; seed 206 sentence | 7 rows use अभ्यास and nothing else teaches it: reword or re-cut those rows at apply | 2 | 117 | 
+209 | S0209L04 | more = अधिक | → more = ज़्यादा | LEGO follows the seed; seed form | Shabdkosh: more; seed 209 sentence | 7 rows use अधिक and nothing else teaches it: reword or re-cut those rows at apply | 1 | 14 | 
+230 | S0230L01 | such = ऐसे | delete LEGO and its rows | LEGO follows the seed | seed 230 sentence does not contain it | — | 5 | 0 | 
+280 | S0280L01 | just = केवल | → only = बस | LEGO follows the seed; seed word | Shabdkosh: only; seed 280 sentence | 8 rows use केवल and nothing else teaches it: reword or re-cut those rows at apply | 2 | 30 | 
+297 | S0297L01 | such = ऐसे | → very few = बहुत कम | LEGO follows the seed; "such = ऐसे" not in seed | Shabdkosh: very few; seed 297 sentence | — | 2 | 52 | 
+3. Thesaurus glosses → the seed's English
+"approximately", "vehicle", "amazement", "elderly", "necessity"… become the seed's own English. Where that English already belongs to another Hindi word, the fix adds context (same English, two target words: decided per pair).
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+38 | S0038L01 | approximately = करीब | → about a week = करीब एक हफ़्ते | known = the seed's English; ZUT per pair; thesaurus "approximately"; context avoids clash with "about" = के बारे में | Shabdkosh: about a week; seed 38 sentence | — | 2 | 71 | 
+60 | S0060L01 | sufficient = पर्याप्त | → enough different words = पर्याप्त अलग-अलग शब्द | known = the seed's English; ZUT per pair; thesaurus "sufficient"; context avoids clash with S0058 enough=काफ़ी | Shabdkosh: enough different words; seed 60 sentence | — | 2 | 108 | 
+294 | S0294L02 | sufficient = पर्याप्त | → enough time = पर्याप्त समय | known = the seed's English; ZUT per pair; same | Shabdkosh: enough time; seed 294 sentence | — | 2 | 68 | 
+69 | S0069L03 | small = छोटे | → young = छोटे | known = the seed's English; ZUT per pair; thesaurus "small" | Shabdkosh: young; seed 69 sentence | — | 1 | 27 | 
+70 | S0070L02 | to inform = बताना | → to tell = बताना | known = the seed's English; ZUT per pair; thesaurus "to inform" | Shabdkosh: to tell; seed 70 sentence | — | 1 | 29 | 
+77 | S0077L01 | amazement = हैरानी | → I'm surprised = मुझे हैरानी है | known = the seed's English; ZUT per pair; thesaurus "amazement" | Shabdkosh: I'm surprised; seed 77 sentence | — | 2 | 63 | 
+77 | S0077L03 | how much = कितनी | → how = कितनी | known = the seed's English; ZUT per pair; "how much" vs seed "how quickly" | Shabdkosh: how; seed 77 sentence | — | 2 | 28 | 
+78 | S0078L03 | grasp = समझ | → I don't understand = समझ नहीं पाया | known = the seed's English; ZUT per pair; thesaurus "grasp" + merge "I couldn't" | Shabdkosh: I don't understand; seed 78 sentence | — | 2 | 84 | 
+78 | S0078L04 | I couldn't = नहीं पाया | merge into S0078L03: delete its debut, re-parent its rows | known = the seed's English; ZUT per pair | seed 78 sentence (one word, two LEGOs) | — | 8 | 0 | 
+83 | S0083L01 | agreement = सहमत | → I agree = सहमत हूँ | known = the seed's English; ZUT per pair; thesaurus "agreement" | Shabdkosh: I agree; seed 83 sentence | — | 2 | 54 | 
+83 | S0083L02 | regarding = के बारे में | → about your friend = अपने दोस्त के बारे में | known = the seed's English; ZUT per pair; thesaurus "regarding" | Shabdkosh: about your friend; seed 83 sentence | — | 2 | 100 | 
+106 | S0106L02 | sense = महसूस | → to feel happy = ख़ुश महसूस करने | known = the seed's English; ZUT per pair; thesaurus "sense" | Shabdkosh: to feel happy; seed 106 sentence | — | 2 | 74 | 
+111 | S0111L01 | brand new = नया | → something new = कुछ नया | known = the seed's English; ZUT per pair; thesaurus "brand new" | Shabdkosh: something new; seed 111 sentence | — | 2 | 71 | 
+227 | S0227L01 | brand new = नया | → something new = कुछ नया (set is_new=false) | known = the seed's English; ZUT per pair; reuse of S0111L01 | Shabdkosh: something new; seed 227 sentence | — | 2 | 58 | 
+130 | S0130L01 | wonder = आश्चर्य | → a surprise = एक आश्चर्य | known = the seed's English; ZUT per pair; thesaurus "wonder" | Shabdkosh: a surprise; seed 130 sentence | — | 2 | 52 | 
+188 | S0188L02 | necessity = ज़रूरत | → need = ज़रूरत | known = the seed's English; ZUT per pair; thesaurus "necessity" | Shabdkosh: need; seed 188 sentence | — | 1 | 26 | 
+216 | S0216L02 | encounter = मुलाकात | → saw a few friends = कुछ दोस्तों से मुलाकात की। | known = the seed's English; ZUT per pair; thesaurus "encounter" + merge "I did" | Shabdkosh: saw a few friends; seed 216 sentence | — | 2 | 91 | 
+216 | S0216L03 | I did = की। | merge into S0216L02: delete its debut, re-parent its rows | known = the seed's English; ZUT per pair | seed 216 sentence (one word, two LEGOs) | — | 8 | 0 | 
+231 | S0231L01 | elderly = बुज़ुर्ग | → an old man = बुज़ुर्ग आदमी | known = the seed's English; ZUT per pair; thesaurus "elderly"; context avoids clash with S0266 old=पुराना | Shabdkosh: an old man; seed 231 sentence | — | 2 | 77 | 
+264 | S0264L01 | elderly = बुज़ुर्ग | → an old man = बुज़ुर्ग आदमी (set is_new=false) | known = the seed's English; ZUT per pair; reuse of S0231L01 | Shabdkosh: an old man; seed 264 sentence | — | 2 | 77 | 
+240 | S0240L01 | dad = पिताजी | → my father = मेरे पिताजी | known = the seed's English; ZUT per pair; thesaurus "dad"; context avoids clash with S0266 father=पिता | Shabdkosh: my father; seed 240 sentence | — | 2 | 53 | 
+248 | S0248L01 | useless = बेकार | → rubbish = बेकार | known = the seed's English; ZUT per pair; thesaurus "useless" | Shabdkosh: rubbish; seed 248 sentence | — | 1 | 29 | 
+260 | S0260L01 | the slightest = ज़रा | → the faintest idea = ज़रा भी अंदाज़ा | known = the seed's English; ZUT per pair; thesaurus "the slightest"+"guess"; idea=विचार at S0123 | Shabdkosh: the faintest idea; seed 260 sentence | — | 2 | 69 | 
+260 | S0260L02 | guess = अंदाज़ा | merge into S0260L01: delete its debut, re-parent its rows | known = the seed's English; ZUT per pair | seed 260 sentence (one word, two LEGOs) | — | 9 | 0 | 
+272 | S0272L01 | wonderful = शानदार | → great = शानदार | known = the seed's English; ZUT per pair; thesaurus "wonderful" | Shabdkosh: great; seed 272 sentence | — | 2 | 32 | 
+277 | S0277L02 | session = बैठक | → meeting = बैठक | known = the seed's English; ZUT per pair; thesaurus "session" | Shabdkosh: meeting; seed 277 sentence | — | 1 | 38 | 
+4. Duplicate rows
+Rows identical in known and target to an earlier row of the same LEGO.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+13 | S0013L02U07 | I'm trying to speak Hindi very well = मैं हिंदी बहुत अच्छी बोलने की कोशिश कर रहा हूँ। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+26 | S0026L02U07 | I like it when I speak Hindi with you = मुझे अच्छा लगता है जब आपके साथ हिंदी बोलता हूँ। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+40 | S0040L02U05 | how are you feeling? = आप कैसा महसूस कर रहे हैं? | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+44 | S0044L01U09 | or I want to start now = या अभी शुरू करना चाहता हूँ। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+49 | S0049L02U10 | if you understand that's fine = अगर आप समझते हैं तो ठीक है। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+53 | S0053L03B01 | his = उसकी | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+90 | S0090L04B01 | will be = होगा। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+97 | S0097L01U01 | yes I'm ready = हाँ मैं तैयार हूँ। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+97 | S0097L01U02 | yes it's possible = हाँ यह संभव है। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+122 | S0122L03U02 | I'm happy = मुझे ख़ुशी है। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+129 | S0129L01U04 | you're doing so well = आप इतना अच्छा कर रहे हैं। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+149 | S0149L01U01 | finish quickly now = अब जल्दी ख़त्म करना है। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+173 | S0173L03U02 | I can manage = मैं संभाल सकता हूँ। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+181 | S0181L01U01 | my mother is here = अपनी माँ यहाँ है। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+188 | S0188L02U02 | there's no need = ज़रूरत नहीं है। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+201 | S0201L02U06 | I'm about to go = मैं जाने वाला हूँ। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+270 | S0270L01U01 | I'm afraid = मुझे डर है। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+291 | S0291L01U01 | I have hope = मुझे उम्मीद है। | delete row(s) | one row per form | the twin row (identical known and target) | — | 1 | 0 | 
+5. Questions ending in "।", and seed 8's cut
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+8 | S0008L02U02 | what is it in Hindi? = हिंदी में क्या है। | → target हिंदी में क्या है? | target punctuation matches the sentence type; question ends with । | Wiktionary: क्या (yes/no and wh- question particle); Hindi uses '?' for questions | — | 1 | 36 | 
+20 | S0020L01U04 | what is his answer? = उसका जवाब क्या है। | → target उसका जवाब क्या है? | target punctuation matches the sentence type; question ends with । | Wiktionary: क्या (yes/no and wh- question particle); Hindi uses '?' for questions | — | 1 | 36 | 
+76 | S0076L03U05 | so how much did he want to know? = तो वो कितना जानना चाहता था। | → target तो वो कितना जानना चाहता था? | target punctuation matches the sentence type; question ends with । | Wiktionary: क्या (yes/no and wh- question particle); Hindi uses '?' for questions | — | 1 | 54 | 
+8 | S0008L01 | what I mean = मेरा मतलब क्या | → what I mean = मेरा मतलब क्या है। | target punctuation matches the sentence type; seed 8 cut: "is = है।" folded into the chunk | Shabdkosh: what I mean; seed 8 sentence | — | 1 | 36 | 
+8 | S0008L02 | is = है। | merge into S0008L01: delete its debut, re-parent its rows | target punctuation matches the sentence type | seed 8 sentence (one word, two LEGOs) | — | 3 | 0 | 
+6. Untaught words
+The full dump confirms only two: तो (5 rows at S0049, LEGO at S0056) and पक्का (never a LEGO, 2 rows). The scan's मैंने/के/महसूस claims do not reproduce: those words are LEGOs or components first.
+seed | LEGO / row | current known = target | proposed fix | canon check | source | knock-on | rows | chars | 
+63 | 63 |  | new LEGO sure = पक्का at S0063 | untaught → LEGO at earliest seed; पक्का first in seed 63, never a LEGO | Shabdkosh: sure; seed 63 sentence | — | 2 | 40 | 
+49 | S0049L02U05, S0049L02U06, S0049L02U07, S0049L02U08, S0049L02U10 | if you understand that's good = अगर आप समझते हैं तो अच्छा है।; if you understand that's fine = अगर आप समझते हैं तो ठीक है।; if you understand you can start = अगर आप समझते हैं तो शुरू कर सकते हैं।; if you understand it's good = अगर आप समझते हैं तो अच्छा है।; if you understand that's fine = अगर आप समझते हैं तो ठीक है। | delete row(s) | untaught → LEGO at earliest seed; तो untaught until S0056 (S0056L0x) | canon: untaught word → LEGO at earliest seed whose sentence has it (S0056) | — | 5 | 0 | 
+7. S0001L01 "I = मैं" has no practice rows
+The scan said मैं was never taught (709 rows). The full QA-copy dump shows that is a scanner artefact: S0001L01 "I = मैं" exists. It is type A, new, round 1, with known and target clips and a Cartesia intro ("The Hindi for: 'I', is said like this:"). It has zero debut/build/use rows, so the scanner, which walks rows, never saw it. 702 rows contain मैं (not 709). It is the only new LEGO with no rows.
+Fix: add one lego_debut row "I = मैं" reusing the LEGO's existing known/target clips. 1 row, 0 chars. Canon: every new LEGO debuts. Source: seed 1 sentence. Knock-on: none.
+8. Seed sentence never played as a row
+In 220 of the 300 seeds, the seed sentence itself is a use row. In these 80 it is not, so the learner never says the whole sentence. All 80 have seed known + target clips.
+Fix: add the seed sentence as the last use row of its last LEGO, reusing the seed's clips. 80 rows, 0 chars. Do this AFTER items 1-3, since several of these seeds are re-cut there.
+Seeds: 42, 47, 56, 58, 59, 64, 70, 79, 83, 88, 92, 96, 106, 107, 110, 119, 120, 123, 124, 127, 131, 134, 146, 150, 151, 152, 155, 158, 159, 160, 161, 162, 163, 171, 172, 174, 175, 176, 179, 181, 182, 186, 189, 191, 194, 195, 197, 199, 201, 205, 206, 208, 209, 210, 213, 227, 230, 232, 235, 239, 240, 241, 242, 244, 245, 247, 248, 249, 251, 254, 255, 267, 273, 274, 280, 284, 286, 290, 296, 297
+Gaps (honest)
+The player:
+  - I could not read whether the player plays a LEGO that has no rows. The cycles come from a backend endpoint I did not trace.
+  - Item 7 assumes it does not.
+Sources:
+  - Shabdkosh links are lookups built from the new English. They were not each opened.
+  - The Hindi forms are taken from the course's own seed sentences, which is the canon's authority for a LEGO.
+Intro voices:
+  - Most tag intros are Azure Sonia.
+  - Re-saying them in Cartesia (house preference) is costed in the chars above, but the voice choice is the builder's.
+Knock-on "reword at apply":
+  - Where a re-cut leaves other rows still using the off-seed word, they are counted, not drafted.
+  - Each is reworded to the new form when the plan is applied, at about len(target) × 2 chars per row. This is not in the totals.
+Item 8 (seed sentence as a row) is a proposal. Kai may consider it optional.
