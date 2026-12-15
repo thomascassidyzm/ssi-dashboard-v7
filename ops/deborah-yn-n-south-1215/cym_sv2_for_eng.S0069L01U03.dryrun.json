@@ -1,0 +1,145 @@
+{
+ "skipped": [],
+ "holds": [],
+ "batches": [
+  {
+   "batch": 1,
+   "ops": 2,
+   "ok": true,
+   "applied": false,
+   "event_id": null,
+   "undo_file": null,
+   "linksLost": [],
+   "response": {
+    "ok": true,
+    "dryRun": true,
+    "applied": false,
+    "event_id": null,
+    "results": [
+     {
+      "index": 0,
+      "op": "audio.update",
+      "key": {
+       "course_code": "cym_sv2_for_eng",
+       "id": "3c3ff9c0-e626-437c-ac85-ef769716c35a"
+      },
+      "before": {
+       "id": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+       "course_code": "cym_sv2_for_eng",
+       "text": "mae hen fenyw yn moyn dy helpu di",
+       "text_normalized": "mae hen fenyw yn moyn dy helpu di",
+       "language": "cym",
+       "role": "target1",
+       "voice_id": "human_dan_cym_s",
+       "origin": "human",
+       "s3_key": "mastered/03A6A3E8-2E49-45EC-9761-2B1A5B6CE17E.mp3",
+       "duration_ms": 2278,
+       "file_size_bytes": null,
+       "created_at": "2026-12-09T21:46:09.473Z",
+       "lego_id": null,
+       "text_stripped": "mae hen fenyw yn moyn dy helpu di",
+       "word_boundaries": null,
+       "sequence": null,
+       "veracity_checked_at": null,
+       "veracity_pass": null,
+       "veracity_reason": null,
+       "veracity_cer": null,
+       "veracity_attempts": null,
+       "veracity_checker": null,
+       "audio_revision": 1,
+       "clip_id": null,
+       "rerecord_wanted": null,
+       "word_timings": null,
+       "recorded_at": null,
+       "spliced_from": null
+      },
+      "after": {
+       "id": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+       "course_code": "cym_sv2_for_eng",
+       "text": "mae hen fenyw’n moyn dy helpu di",
+       "text_normalized": "mae hen fenyw’n moyn dy helpu di",
+       "language": "cym",
+       "role": "target1",
+       "voice_id": "human_dan_cym_s",
+       "origin": "human",
+       "s3_key": "mastered/03A6A3E8-2E49-45EC-9761-2B1A5B6CE17E.mp3",
+       "duration_ms": 2278,
+       "file_size_bytes": null,
+       "created_at": "2026-12-09T21:46:09.473Z",
+       "lego_id": null,
+       "text_stripped": "mae hen fenyw’n moyn dy helpu di",
+       "word_boundaries": null,
+       "sequence": null,
+       "veracity_checked_at": null,
+       "veracity_pass": null,
+       "veracity_reason": null,
+       "veracity_cer": null,
+       "veracity_attempts": null,
+       "veracity_checker": null,
+       "audio_revision": 1,
+       "clip_id": null,
+       "rerecord_wanted": null,
+       "word_timings": null,
+       "recorded_at": null,
+       "spliced_from": null
+      },
+      "changed": true
+     },
+     {
+      "index": 1,
+      "op": "phrase.update",
+      "key": {
+       "course_code": "cym_sv2_for_eng",
+       "id": "cym_sv2_for_eng:S0069L01U03"
+      },
+      "before": {
+       "id": "cym_sv2_for_eng:S0069L01U03",
+       "seed_number": 69,
+       "lego_index": 1,
+       "lego_id": "S0069L01",
+       "target_text": "mae hen fenyw yn moyn dy helpu di",
+       "known_audio_id": null,
+       "target1_audio_id": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+       "target2_audio_id": null,
+       "known_text": "an old woman wants to help you",
+       "presentation_audio_id": null
+      },
+      "after": {
+       "id": "cym_sv2_for_eng:S0069L01U03",
+       "seed_number": 69,
+       "lego_index": 1,
+       "lego_id": "S0069L01",
+       "target_text": "mae hen fenyw’n moyn dy helpu di",
+       "known_audio_id": null,
+       "target1_audio_id": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+       "target2_audio_id": null,
+       "known_text": "an old woman wants to help you",
+       "presentation_audio_id": null
+      },
+      "changed": true
+     }
+    ],
+    "undo_ops": [
+     {
+      "op": "phrase.update",
+      "phrase_id": "cym_sv2_for_eng:S0069L01U03",
+      "set": {
+       "target_text": "mae hen fenyw yn moyn dy helpu di"
+      },
+      "restore": true
+     },
+     {
+      "op": "audio.update",
+      "audio_id": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+      "set": {
+       "text": "mae hen fenyw yn moyn dy helpu di"
+      },
+      "restore": true
+     }
+    ],
+    "undo_file": null,
+    "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+   }
+  }
+ ]
+}

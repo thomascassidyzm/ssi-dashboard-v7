@@ -1,0 +1,51 @@
+{
+ "rows": [
+  {
+   "kind": "phrase",
+   "id": "cym_sv2_for_eng:S0069L01U03",
+   "n": 949,
+   "known": "an old woman wants to help you",
+   "target": "mae hen fenyw yn moyn dy helpu di",
+   "newKnown": null,
+   "newTarget": "mae hen fenyw’n moyn dy helpu di",
+   "audio": {
+    "known": null,
+    "target1": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+    "target2": null
+   },
+   "presentation": null,
+   "tilesBefore": []
+  }
+ ],
+ "skipped": [],
+ "holds": [],
+ "unknownClips": [],
+ "ops": [
+  {
+   "op": "audio.update",
+   "audio_id": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+   "set": {
+    "text": "mae hen fenyw’n moyn dy helpu di"
+   },
+   "expect": {
+    "text": "mae hen fenyw yn moyn dy helpu di"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S0069L01U03",
+   "set": {
+    "target_text": "mae hen fenyw’n moyn dy helpu di",
+    "known_audio_id": null,
+    "target1_audio_id": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+    "target2_audio_id": null
+   },
+   "expect": {
+    "target_text": "mae hen fenyw yn moyn dy helpu di",
+    "known_audio_id": null,
+    "target1_audio_id": "3c3ff9c0-e626-437c-ac85-ef769716c35a",
+    "target2_audio_id": null
+   }
+  }
+ ]
+}
