@@ -479,7 +479,13 @@ const SV2_941_PINS = require('./booth-pins-sv2-941.json').phrases.flatMap(([id, 
   ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy], ['known', 'human_aran_eng', en],
 ].map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text,
   pinReason: 'S0098L01 new practice (Deborah, 15 Dec)', pinnedAt: '2026-12-15' })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS)
+/**
+ * SV2 S0113L01U05 English 'Sunday afternoon' -> 'Sunday afternoons' (Aran 2026-12-15, cs #949; Deborah 15 Dec): habitual. Welsh
+ * and its clips unchanged; only the English known clip was unlinked, so the new English goes on Aran's English card (known).
+ */
+const SV2_949_PINS = [Object.freeze({ phraseId: 'cym_sv2_for_eng:S0113L01U05', role: 'known', voiceId: 'human_aran_eng',
+  text: 'my mother doesn’t like to relax on Sunday afternoons', pinReason: 'habitual: Sunday afternoons (Deborah, 15 Dec)', pinnedAt: '2026-12-15' })]
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
