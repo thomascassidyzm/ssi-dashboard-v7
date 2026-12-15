@@ -1362,7 +1362,11 @@ function liveUsageReaders(env = process.env, { now = () => Date.now(), cycleStar
   const readers = {}
   if (env.ELEVENLABS_API_KEY) {
     readers.elevenlabs = async () => {
-      const r = await fetch('https://api.elevenlabs.io/v1/user/subscription', { headers: { 'xi-api-key': env.ELEVENLABS_API_KEY }, signal: AbortSignal.timeout(10000) })
+      // One retry at a longer wait (cs #413): the only unreadable read on record (14 Dec 19:53Z) was the
+      // 10 s timeout under box load, not a refused key — and one unreadable read caps the run at 20k chars.
+      const ask = (ms) => fetch('https://api.elevenlabs.io/v1/user/subscription', { headers: { 'xi-api-key': env.ELEVENLABS_API_KEY }, signal: AbortSignal.timeout(ms) })
+      let r
+      try { r = await ask(10000) } catch (e) { if (e && (e.name === 'TimeoutError' || e.name === 'AbortError')) r = await ask(25000); else throw e }
       if (!r.ok) throw new Error(`elevenlabs subscription ${r.status}`)
       const j = await r.json()
       return { usedChars: j.character_count, limitChars: j.character_limit }
