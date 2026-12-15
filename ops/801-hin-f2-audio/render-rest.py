@@ -14,5 +14,5 @@ for x in sorted(todo,key=lambda x:len(x['text'])):
   except Exception: res={'error':(p.stdout+p.stderr)[-400:],'exit':p.returncode}
   spent+=res.get('charsSpent') or 0
   open(out,'a').write(json.dumps(dict(x,res=res),ensure_ascii=False)+'\n')
-  if p.returncode==3 or res.get('code') in ('DAILY_TOTAL_CAP','REPEAT'): print('STOP',res.get('code')); break
+  if p.returncode==3 or res.get('code') in ('DAILY_TOTAL_CAP','REPEAT','POPTY_RESTARTING'): print('STOP',res.get('code')); break
 print('spent',spent)
