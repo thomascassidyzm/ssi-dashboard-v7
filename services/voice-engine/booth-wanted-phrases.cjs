@@ -421,7 +421,23 @@ const NV2_679_PINS = [
  */
 const SV2_638_PINS = [Object.freeze({ phraseId: 'cym_sv2_for_eng:S1037L03B01', role: 'target1', voiceId: 'human_dan_cym_s',
   text: 'amdani’n ofalus heddiw', pinReason: 'Fumbled take, Kai rejected it by ear (T-495)', pinnedAt: '2026-12-15' })]
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS)
+/**
+ * SV2 DEBORAH REWRITES (Aran 2026-12-15, cs #743): four rows reworded by Deborah (edit event 0fa4f493): 'yn anffodus'
+ * moved/commaed, and in S1474L01's basket 'sa i' became 'dw i ddim' (now tiled to S0057L01). The edit unlinked every
+ * slot (Welsh words changed; English changed by punctuation only, which the link guard counts as a change), so each row
+ * goes on 'Record these first' for Dan (target1), Eleri (target2) and Aran's English (known). Same rules as above.
+ */
+const SV2_743_ROWS = [
+  ['S1142L02U01', 'mae’n garedig iawn ohonot ti, yn anffodus dw i ddim yn barod', 'it’s very kind of you, unfortunately I’m not ready'],
+  ['S1362L01B03', 'ond naddo, yn anffodus', 'but no, unfortunately'],
+  ['S1474L01B02', 'dw i ddim, yn anffodus', 'I don’t, unfortunately'],
+  ['S1474L01U02', 'mae hi angen eistedd lawr, ond dw i ddim, yn anffodus', 'she needs to sit down, but I don’t, unfortunately'],
+]
+const SV2_743_PINS = SV2_743_ROWS.flatMap(([id, cy, en]) => [
+  ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy], ['known', 'human_aran_eng', en],
+].map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text,
+  pinReason: 'Deborah rewrite · 15 Dec', pinnedAt: '2026-12-15' })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**

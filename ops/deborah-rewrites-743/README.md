@@ -1,0 +1,1 @@
+cs #743 (Aran 2026-12-15, Deborah wording): sv2 S1142L02U01, S1362L01B03, S1474L01B02, S1474L01U02 rewritten. Event 0fa4f493. Undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-15T13-28-31-665Z-0fa4f493-cdfe-477d-84e7-d7d6b5e9f5a8.json","apply":true} (or replay cym_sv2_for_eng.undo.json as ops).

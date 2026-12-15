@@ -1,0 +1,176 @@
+{
+ "note": "Aran 2026-12-15 cs #743: Deborah's 4 sv2 rewrites (yn anffodus placement / sa i -> dw i ddim)",
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1142L02U01",
+   "expect": {
+    "known_text": "it’s very kind of you unfortunately, I’m not ready",
+    "target_text": "mae’n garedig iawn ohonot ti yn anffodus, dw i ddim yn barod"
+   },
+   "set": {
+    "known_text": "it’s very kind of you, unfortunately I’m not ready",
+    "target_text": "mae’n garedig iawn ohonot ti, yn anffodus dw i ddim yn barod",
+    "decomposition": [
+     {
+      "known": "it’s",
+      "legoId": "S0028L01",
+      "target": "mae’n",
+      "isGhost": false
+     },
+     {
+      "known": "very kind of you",
+      "legoId": "S1142L02",
+      "target": " garedig iawn ohonot ti",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "unfortunately",
+      "legoId": "S1086L02",
+      "target": " yn anffodus",
+      "isGhost": false
+     },
+     {
+      "known": "I’m not ready",
+      "legoId": "S1088L01",
+      "target": " dw i ddim yn barod",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1362L01B03",
+   "expect": {
+    "known_text": "but no unfortunately",
+    "target_text": "ond naddo yn anffodus"
+   },
+   "set": {
+    "known_text": "but no, unfortunately",
+    "target_text": "ond naddo, yn anffodus",
+    "decomposition": [
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": "ond",
+      "isGhost": false
+     },
+     {
+      "known": "no",
+      "legoId": "S1362L01",
+      "target": " naddo",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "unfortunately",
+      "legoId": "S1086L02",
+      "target": " yn anffodus",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1474L01B02",
+   "expect": {
+    "known_text": "I don’t unfortunately",
+    "target_text": "sa i yn anffodus"
+   },
+   "set": {
+    "known_text": "I don’t, unfortunately",
+    "target_text": "dw i ddim, yn anffodus",
+    "decomposition": [
+     {
+      "known": "I don’t",
+      "legoId": "S0057L01",
+      "target": "dw i ddim",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "unfortunately",
+      "legoId": "S1086L02",
+      "target": " yn anffodus",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1474L01U02",
+   "expect": {
+    "known_text": "she needs to sit down but I don’t unfortunately",
+    "target_text": "mae hi angen eistedd lawr ond sa i yn anffodus"
+   },
+   "set": {
+    "known_text": "she needs to sit down, but I don’t, unfortunately",
+    "target_text": "mae hi angen eistedd lawr, ond dw i ddim, yn anffodus",
+    "decomposition": [
+     {
+      "known": "she needs",
+      "legoId": "S1319L01",
+      "target": "mae hi angen",
+      "isGhost": false
+     },
+     {
+      "known": "to sit down",
+      "legoId": "S1303L03",
+      "target": " eistedd lawr",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "I don’t",
+      "legoId": "S0057L01",
+      "target": " dw i ddim",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "unfortunately",
+      "legoId": "S1086L02",
+      "target": " yn anffodus",
+      "isGhost": false
+     }
+    ]
+   }
+  }
+ ],
+ "apply": true
+}
