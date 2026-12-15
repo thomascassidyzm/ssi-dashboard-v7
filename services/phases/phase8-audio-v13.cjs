@@ -5051,6 +5051,8 @@ app.post('/regenerate-presentations/:courseCode', async (req, res) => {
         introWarnings,
         introWarningSummary,
         sample: presentations.slice(0, 10),  // Show first 10 LEGO presentations
+        // cs #691: a fill that renders intros one by one through /api/audio/render (legoId + text) needs every authored line
+        ...(req.body.full === true ? { presentations } : {}),
         componentSample: componentPresentations.slice(0, 5)  // Show first 5 component presentations
       })
     }
