@@ -1,0 +1,1 @@
+Deborah 15 Dec 13:24Z: South 'yn'→’n after a vowel on her 121 accepted rows (review page ca16f86f). 119 applied text-only, all clips kept (events 7e6b5e47, 763d00a2, d1e95059, 42739850); S0069L01U03/U05 skipped (live 'ma'→'mae' changed under us). yn-n.cjs --verify re-checks.
