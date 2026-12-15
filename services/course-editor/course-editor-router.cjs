@@ -34,7 +34,7 @@ const { buildRounds } = require('./round-view.cjs')
 const { phraseFloor } = require('../course-builder/lib/phrase-structure.cjs')
 const { checkTiling } = require('../course-builder/lib/validation.cjs')
 
-const EDITOR_COURSES = ['kor_for_eng']
+const EDITOR_COURSES = ['kor_for_eng', 'cym_for_kor'] // cym_for_kor: Kai's Welsh-for-Korean draft, opened for Aran to read (15 Dec)
 const PLAYED_ROLES = ['build', 'use']
 const LEGO_ID = /^S\d{4,}L\d{2}$/
 const PHRASE_SHORT = /^S\d{4,}L\d{2}[A-Z]\d{2,}$/
