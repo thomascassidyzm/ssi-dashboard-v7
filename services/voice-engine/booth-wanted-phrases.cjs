@@ -360,7 +360,21 @@ const NV2_834_PINS = [
     ['S1489L02U02', 'gafon nhw banad cryf o goffi ar ôl y pryd o fwyd'],
   ]],
 ].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS)
+/**
+ * SV2 'gofyn i ti' EXTRAS (Deborah + Aran, 2026-12-15, cs #624; draft cs #980): three NEW cym_sv2_for_eng USE rows
+ * (edit event bc57b448) practising S0056L02 'gofyn i ti'. New rows have no clips, so each goes on 'Record these first'
+ * for South's cast (target1 Dan, target2 Eleri) and the shared English known voice. Same rules as NV2_364_PINS:
+ * fill-empty only, lapses if the words change, reversible by deleting the entry.
+ */
+const SV2_624_ROWS = [
+  ['S0059L01U03', 'ma fe’n moyn gofyn i ti nawr', 'he wants to ask you now'],
+  ['S0056L02U09', 'o’n i’n trio gofyn i ti', 'I was trying to ask you'],
+  ['S0070L01U06', 'oedd hi’n moyn gofyn i ti', 'she wanted to ask you'],
+]
+const SV2_624_PINS = SV2_624_ROWS.flatMap(([id, cy, en]) => [
+  ['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy], ['known', 'human_aran_eng', en],
+].map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
