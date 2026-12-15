@@ -13,3 +13,10 @@ and `changes2.json` (66 seeds). `clashes.py` is the detector (one English gloss 
 It refuses kinship seeds (233, 234, 284, 316, 332, 462, 594), brackets or slashes, and anything over 8 syllables.
 ZUT clashes go from 57 to 12. The 12 left are listed in `ACCEPTED` in `edits2.py`: want-someone-to (B-pattern),
 case on a noun, works (gender), and interesting.
+
+## Pass 3 — kinship (cs #684, Kai 15 Dec)
+`python3 apply3.py` reads the pass-2 file and writes `seeds-2026-12-15-pass3-after.json` + `changes3.json`:
+sister = தங்கச்சி thangachchi (younger sister) in 233/284/332/594 (was அக்கா); brother = அண்ணன் annan (234/316)
+and grandfather = அப்பப்பா appappaa (462) unchanged. English stays plain; no seed implies an older sister.
+`presentations.json` holds the first-appearance notes for the builder. 519 "baby" = பிள்ளை (same as "child")
+is left as is: two known words on one target is harmless (canon K3, Kai 2026-08-06), and 519 is late so K24 does not bite.
