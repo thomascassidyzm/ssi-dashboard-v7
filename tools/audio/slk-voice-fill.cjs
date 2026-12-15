@@ -150,7 +150,7 @@ async function presFill() {
   }
   const seen = new Set(readJsonl(F.render).filter((r) => r.role === 'presentation').map((r) => r.legoId))
   const refusedSeen = new Set(readJsonl(F.refused).filter((r) => r.role === 'presentation' && r.final).map((r) => r.legoId))
-  const todo = JSON.parse(fs.readFileSync(pf, 'utf8')).filter(([id, t]) => t && !seen.has(id) && !refusedSeen.has(id))
+  const todo = JSON.parse(fs.readFileSync(pf, 'utf8')).filter(([id, t]) => t && !seen.has(id) && !refusedSeen.has(id)).slice(0, Number(arg('--limit', Infinity)))
   let spentToday = spentOn(today()), stop = null, capHit = false, n = 0
   console.log(`fill presentation (${voiceId}): ${todo.length} intros to decide, spent today ${spentToday}`)
   for (const [legoId, text] of todo) {
@@ -222,7 +222,7 @@ async function run() {
 
 if (require.main === module) {
   const cmd = process.argv[2], role = arg('--role')
-  const fn = { slots: buildSlots, fill: () => fill(role), link: () => link(role), run, status }[cmd]
+  const fn = { pres: presFill, slots: buildSlots, fill: () => fill(role), link: () => link(role), run, status }[cmd]
   if (!fn) { console.error('usage: slk-voice-fill.cjs slots|fill --role R|link --role R|run [--roles a,b]|status'); process.exit(64) }
   Promise.resolve(fn()).then((c) => { if (typeof c === 'number') process.exitCode = c }).catch((e) => { console.error(e); process.exit(1) })
 }
