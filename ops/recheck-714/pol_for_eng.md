@@ -39,7 +39,7 @@ How I decided: an item is "still valid" when today's LEGO or row reads exactly w
 **Size.** 11 rows, 449 characters.
 **SETTLED BY CANON** (ZUT: the English prompt says what the Polish says). **Recommend: apply.**
 
-### 2. Thesaurus English instead of the seed's English (19 in 1-300; about 9 more in 301-668)
+### 2. Thesaurus English instead of the seed's English (19 in 1-300; 9 more in 301-668)
 **What it is.** The English of a LEGO is a synonym the seed never uses.
 **Examples.**
 - "therefore = więc" → "so = więc" (seed 56 says "So I can remember")
@@ -50,7 +50,7 @@ How I decided: an item is "still valid" when today's LEGO or row reads exactly w
 **Knock-on, updated.** The plan said 2 rows outside seed 264 still say "elderly". Now it is **6**: seeds 307 and 369 add 4. "I noticed" appears in 4 rows of 301-668. All 0 characters.
 **SETTLED BY CANON** (L11/L26: a LEGO's English is the seed's own English). **Recommend: apply.**
 
-**New in 301-668, read by eye (about 9).** Same kind:
+**New in 301-668, (9).** Same kind:
 - "TV set = telewizora"; the seed says "television"
 - "to attempt = próbować"; the seed says "try"
 - "for a moment = na chwilę"; the seed says "for a while"
@@ -58,12 +58,22 @@ How I decided: an item is "still valid" when today's LEGO or row reads exactly w
 
 Same canon, so **recommend: apply** these too, at build time, 0 characters.
 
-**Also new in 301-668: about 12 where the Polish seed says something different from the English seed.** For example:
+**Also new in 301-668: 12 where the Polish seed says something different from the English seed.** For example:
 - "hundreds of stories = setki historii"; the English seed says "a hundred stories"
 - "I travelled = pojechałem"; the English seed says "to travel"
 - "an attempt = próba"; the English seed says "try and breathe"
 
-**PRINCIPLE CALL FOR KAI.** Canon L25: when a LEGO cannot match its seed, try a bigger LEGO first; if that fails, changing the seed is yours to decide. 0 characters. I have not listed these one by one.
+**PRINCIPLE CALL FOR KAI.** Canon L25: when a LEGO cannot match its seed, try a bigger LEGO first; if that fails, changing the seed is yours to decide. 0 characters.
+
+**The full 301-668 list, item by item** (all 62 LEGOs whose English is not word-for-word in the seed's English, each read by eye):
+
+*Synonym English: fix the LEGO's English (9, settled by canon):*
+S0320L03 TV set → television · S0348L02 what was about to happen → going to · S0357L01 she only wanted → just wanted · S0358L01 your female friend → your friend · S0363L01 to speak a lot → talking a lot · S0382L03 to place it → put it · S0407L02 to attempt → try · S0423L02 to pose → ask · S0596L02 for a moment → for a while
+
+*The Polish seed says something different from the English seed (12, call for Kai, L25):*
+S0309L01 I haven't seen her before (seed: I've never seen) · S0311L02 to believe in · S0378L02 a lot of money (seed: enough money) · S0379L02 I travelled (seed: to travel) · S0411L03 for four people (seed: for four) · S0413L02 if we get close (seed: go too close) · S0501L03 you all will · S0511L01 the news reaching (seed: took … to reach) · S0541L02 an attempt (seed: try and) · S0541L03 breathing slowly (seed: breathe slowly) · S0597L03 hundreds of stories (seed: a hundred) · S0618L02 it was a long time (seed: doesn't feel like a long time)
+
+*Fine, no fix (41):* the English is in the seed but split, inflected or missing a "to"/"that" (e.g. S0310L02 to write a story, seed "could write a story"; S0496L03 it matters, seed "it really matters"; S0644L01 could you sir, seed "Could you say that sir"), plus the 9 "I'm" scanner misfires. The full scanner output is kept with the notes.
 
 ### 3. LEGO not in its seed sentence (10; none new)
 **What it is.** The Polish of the LEGO is not what the seed sentence says.
@@ -125,5 +135,6 @@ Still 13 rows. This is audio, not text: 489 characters if an audio pass is queue
 
 ## Gaps
 - **Does the player play a LEGO with no rows?** Still open, as on 7 Dec. Canon P25 says it does not, but I did not trace it through the player.
-- **Family 2 in 301-668** comes from a scanner list I read by eye. Its counts (about 9 synonyms, about 12 where the Polish seed differs) are estimates. Its 9 "tag" hits in 301-668 were all false alarms (the "m" in "I'm").
-- **Knock-on rows** are counted, not reworded, the same as on 7 Dec.
+- **Family 2 in 301-668** is a by-eye judgement on each of the 62 scanner hits (listed above). Its 9 "tag" hits in 301-668 were all false alarms (the "m" in "I'm").
+- **Knock-on rows** are counted, not reworded, the same as on 7 Dec; the rewording is drafted at apply time, once Kai says yes.
+- **The player** lives in ssi-learning-app, outside this workspace; canon P25 (Kai's ruling) is the source for 'a LEGO with no rows is never played'.
