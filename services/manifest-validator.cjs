@@ -742,7 +742,48 @@ function formatValidationReport(report) {
   return lines.join('\n');
 }
 
+
+/**
+ * Pre-push samples gate for LEGACY course-configs manifests (slices[].seeds[].introduction_items).
+ * Mirrors what SSi stage's samples check reported for en-it v6.0.0 (343 missing, 15 Dec 2026, cs #848):
+ * every seed node, intro node and practice node needs samples[known.text] role 'source' and
+ * samples[target.text] roles 'target1' AND 'target2'; every presentation needs role 'presentation'.
+ * ASSUMPTION: stage's exact rule lives outside Popty; this reproduced its 343 exactly on en-it v6.0.0.
+ * Encouragements carry their own clip id inline and are not looked up in samples.
+ */
+function findLegacyMissingSamples(manifest) {
+  const missing = []
+  const seen = new Set()
+  for (const slice of manifest.slices || []) {
+    const samples = slice.samples || {}
+    const need = (text, role, where) => {
+      if (!text) return
+      const key = `${text}|||${role}`
+      if (seen.has(key)) return
+      seen.add(key)
+      const list = samples[text]
+      if (!Array.isArray(list) || !list.some(x => x && x.role === role && x.id)) missing.push({ text, role, where })
+    }
+    const node = (n, where) => {
+      if (!n) return
+      need(n.known?.text, 'source', where)
+      need(n.target?.text, 'target1', where)
+      need(n.target?.text, 'target2', where)
+    }
+    for (const seed of slice.seeds || []) {
+      node(seed.node, `seed ${seed.id}`)
+      for (const it of seed.introduction_items || seed.introductionItems || []) {
+        node(it.node, `intro ${it.id}`)
+        for (const n of it.nodes || []) node(n, `intro ${it.id} node`)
+        if (it.presentation) need(it.presentation, 'presentation', `intro ${it.id}`)
+      }
+    }
+  }
+  return missing
+}
+
 module.exports = {
+  findLegacyMissingSamples,
   validateManifest,
   formatValidationReport,
   findEmptySeeds,

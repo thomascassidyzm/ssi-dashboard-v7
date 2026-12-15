@@ -11061,6 +11061,8 @@ app.post('/api/production/course-configs/push', requireDashboardUserOrLoopback, 
 
     if (result.success) {
       res.json(result)
+    } else if (result.refused === 'MISSING_SAMPLES') {
+      res.status(412).json(result)
     } else {
       res.status(500).json(result)
     }

@@ -492,6 +492,39 @@ function commitToGit(courseConfigsId, version) {
  * Push author branch to remote
  * @returns {Object} { success, message, error }
  */
+/**
+ * Samples gate (cs #848): before pushing course-configs, every course JSON changed in the unpushed
+ * commits must have a sample for every text+role it references. Stage refuses such a course
+ * (en-it v6.0.0, 343 missing target2); we refuse first. No override.
+ */
+function checkUnpushedSamples() {
+  const { findLegacyMissingSamples } = require('./manifest-validator.cjs')
+  let files = []
+  try {
+    files = execSync('git diff --name-only @{u}..HEAD -- Courses', { cwd: COURSE_CONFIGS_REPO, encoding: 'utf-8', stdio: 'pipe' })
+      .split('\n').map(f => f.trim()).filter(f => /^Courses\/[^/]+\.json$/.test(f))
+  } catch {
+    files = fs.readdirSync(COURSE_CONFIGS_COURSES_DIR).filter(f => f.endsWith('.json')).map(f => `Courses/${f}`)
+  }
+  const failing = []
+  for (const rel of files) {
+    const abs = path.join(COURSE_CONFIGS_REPO, rel)
+    if (!fs.existsSync(abs)) continue
+    let manifest
+    try { manifest = JSON.parse(fs.readFileSync(abs, 'utf-8')) } catch (e) {
+      failing.push({ course: path.basename(rel, '.json'), error: `unreadable JSON: ${e.message}`, missingCount: 0, missing: [] })
+      continue
+    }
+    const missing = findLegacyMissingSamples(manifest)
+    if (missing.length) {
+      const byRole = {}
+      for (const m of missing) byRole[m.role] = (byRole[m.role] || 0) + 1
+      failing.push({ course: path.basename(rel, '.json'), version: manifest.version, missingCount: missing.length, byRole, missing: missing.slice(0, 20) })
+    }
+  }
+  return { checked: files.length, failing }
+}
+
 async function pushToRemote() {
   try {
     // Check repo exists
@@ -519,6 +552,18 @@ async function pushToRemote() {
         }
       } catch {
         // No upstream set, will push with -u
+      }
+    }
+
+    const samplesGate = checkUnpushedSamples()
+    if (samplesGate.failing.length) {
+      const summary = samplesGate.failing.map(f => `${f.course}${f.version ? ' v' + f.version : ''}: ${f.error || f.missingCount + ' missing samples'}`).join('; ')
+      logger.warn(`Push refused by samples gate: ${summary}`)
+      return {
+        success: false,
+        refused: 'MISSING_SAMPLES',
+        error: `Samples gate: nothing pushed. ${summary}. Fill the audio and re-export before pushing.`,
+        failing: samplesGate.failing
       }
     }
 
@@ -768,6 +813,7 @@ async function publishManifest(manifest, options = {}) {
 }
 
 module.exports = {
+  checkUnpushedSamples,
   // Core functions
   cleanTrailingPeriods,
   populateTokensAndLemmas,
