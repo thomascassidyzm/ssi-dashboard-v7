@@ -40,6 +40,13 @@
    "known": "it’s a big world for children",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr, dw i’n gwybod",
+   "known": "it’s a big world, I know",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -91,15 +98,72 @@
    "fails": [
     "untaught: wel"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr, ond",
+   "known": "it’s a big world, but",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ hi’n fyd mawr",
+   "known": "I think that it’s a big world",
+   "fails": [
+    "does not contain the LEGO \"mae’n fyd mawr\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr allan yna",
+   "known": "it’s a big world out there",
+   "fails": [
+    "untaught: yna"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr, ond",
+   "known": "it’s a big world, but",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ hi’n fyd mawr",
+   "known": "I think that it’s a big world",
+   "fails": [
+    "does not contain the LEGO \"mae’n fyd mawr\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr allan yna",
+   "known": "it’s a big world out there",
+   "fails": [
+    "untaught: yna"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr, ond dydy hynna ddim yn golygu dim",
+   "known": "it’s a big world, but that doesn’t mean anything",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"ond mae’n fyd mawr\" = \"but it’s a big world\": duplicate Welsh; duplicate English",
-  "\"wel, mae’n fyd mawr\" = \"well, it’s a big world\": untaught: wel"
+  "\"mae’n fyd mawr, ond dydy hynna ddim yn golygu dim\" = \"it’s a big world, but that doesn’t mean anything\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

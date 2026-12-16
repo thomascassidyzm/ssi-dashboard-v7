@@ -38,6 +38,13 @@
    "known": "it sounds as though you need to eat",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel bod angen i ti fwyta rhywbeth",
+   "known": "as though you need to eat something",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -48,9 +55,51 @@
    "fails": [
     "untaught: gysgu"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n edrych fel bod angen i ti gysgu",
+   "known": "it looks as though you need to sleep",
+   "fails": [
+    "untaught: gysgu"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fel bod angen i ti ymarfer mwy",
+   "known": "as though you need to practise more",
+   "fails": [
+    "already in the course or drafts (S1497L02U04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n edrych fel bod angen i ti gysgu",
+   "known": "it looks as though you need to sleep",
+   "fails": [
+    "untaught: gysgu"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fel bod angen i ti ymarfer mwy",
+   "known": "as though you need to practise more",
+   "fails": [
+    "already in the course or drafts (S1497L02U04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n edrych fel bod angen i ti ddysgu mwy",
+   "known": "it looks as though you need to learn more",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae’n edrych fel bod angen i ti ddysgu mwy\" = \"it looks as though you need to learn more\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

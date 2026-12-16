@@ -42,6 +42,13 @@
    "known": "I want to offer something",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o isio cynnig help",
+   "known": "he wants to offer help",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -69,15 +76,57 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i gynnig",
+   "known": "I’m going to offer",
+   "fails": [
+    "does not contain the LEGO \"cynnig\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cynnig da",
+   "known": "a good offer",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o isio cynnig help",
+   "known": "he wants to offer help",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i gynnig",
+   "known": "I’m going to offer",
+   "fails": [
+    "does not contain the LEGO \"cynnig\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cynnig da",
+   "known": "a good offer",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"mae o’n gynnig da\" = \"it’s a good offer\": does not contain the LEGO \"cynnig\" as whole words",
-  "\"dw i isio cynnig rhywbeth\" = \"I want to offer something\": duplicate Welsh; duplicate English"
+  "\"mae o isio cynnig help\" = \"he wants to offer help\": duplicate Welsh; duplicate English",
+  "\"dw i’n mynd i gynnig\" = \"I’m going to offer\": does not contain the LEGO \"cynnig\" as whole words",
+  "\"cynnig da\" = \"a good offer\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

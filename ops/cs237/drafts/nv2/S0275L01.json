@@ -39,10 +39,46 @@
    "known": "I don’t know which one",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa un ydy’r gorau?",
+   "known": "which is the best?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pa un ddudest ti?",
+   "known": "which did you say?",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pa un ydy’r gorau?",
+   "known": "which is the best?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pa un ddudest ti?",
+   "known": "which did you say?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pa un ydy’r gorau?\" = \"which is the best?\": duplicate Welsh; duplicate English",
+  "\"pa un ddudest ti?\" = \"which did you say?\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

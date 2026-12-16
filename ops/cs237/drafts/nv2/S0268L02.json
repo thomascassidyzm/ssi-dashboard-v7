@@ -32,7 +32,22 @@
    "known": "I’ve got such a kind heart"
   }
  ],
- "drafts": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae gynnon ni galon mor garedig",
+   "known": "we’ve got such a kind heart",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae ganddi hi galon mor garedig",
+   "known": "she’s got such a kind heart",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
  "rejected": [
   {
    "role": "use",
@@ -65,16 +80,50 @@
    "fails": [
     "untaught: gan"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae gan ei mam galon mor garedig",
+   "known": "her mother has such a kind heart",
+   "fails": [
+    "untaught: gan"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gynnon ni galon mor garedig",
+   "known": "we’ve got such a kind heart",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae ganddi hi galon mor garedig",
+   "known": "she’s got such a kind heart",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gan ei mam galon mor garedig",
+   "known": "her mother has such a kind heart",
+   "fails": [
+    "untaught: gan"
+   ]
   }
  ],
  "lastFails": [
-  "\"mae gen ti galon mor garedig\" = \"you’ve got such a kind heart\": already in the course or drafts (S1478L02U02): reuse it as a move, or write a different phrase",
-  "\"mae ganddo fo galon mor garedig\" = \"he has such a kind heart\": untaught: ganddo",
-  "\"mae gan dy fam galon mor garedig\" = \"your mother has such a kind heart\": untaught: gan"
+  "\"mae gynnon ni galon mor garedig\" = \"we’ve got such a kind heart\": duplicate Welsh; duplicate English",
+  "\"mae ganddi hi galon mor garedig\" = \"she’s got such a kind heart\": duplicate Welsh; duplicate English",
+  "\"mae gan ei mam galon mor garedig\" = \"her mother has such a kind heart\": untaught: gan"
  ],
  "unfilled": {
   "build": 0,
-  "use": 2
+  "use": 0
  },
  "cs237_removed": [
   {

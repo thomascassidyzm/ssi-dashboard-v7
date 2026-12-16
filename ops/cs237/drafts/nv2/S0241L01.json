@@ -31,6 +31,13 @@
    "known": "that’s what you said yesterday",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "do, dyna be’ ddudest ti",
+   "known": "yes, that’s what you said",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,15 +58,40 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dyna be’ ddudest ti wrtha i",
+   "known": "that’s what you told me",
+   "fails": [
+    "untaught: wrtha"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "do, dyna be’ ddudest ti",
+   "known": "yes, that’s what you said",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dyna be’ ddudest ti wrtha i",
+   "known": "that’s what you told me",
+   "fails": [
+    "untaught: wrtha"
+   ]
   }
  ],
  "lastFails": [
-  "\"dyna be’ ddudest ti ddoe\" = \"that’s what you said yesterday\": duplicate Welsh; duplicate English",
-  "\"ond dyna be’ ddudest ti\" = \"but that’s what you said\": duplicate Welsh; duplicate English"
+  "\"do, dyna be’ ddudest ti\" = \"yes, that’s what you said\": duplicate Welsh; duplicate English",
+  "\"dyna be’ ddudest ti wrtha i\" = \"that’s what you told me\": untaught: wrtha"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

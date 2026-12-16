@@ -28,7 +28,29 @@
    "known": "he doesn’t want an interesting second day"
   }
  ],
- "drafts": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio gwneud rhywbeth diddorol",
+   "known": "I want to do something interesting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y peth mwyaf diddorol",
+   "known": "the most interesting thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio amser diddorol",
+   "known": "I want an interesting time",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
  "rejected": [
   {
    "role": "use",
@@ -45,9 +67,87 @@
    "fails": [
     "untaught: swnio"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae o’n ddiddorol iawn",
+   "known": "it’s very interesting",
+   "fails": [
+    "does not contain the LEGO \"diddorol\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhywbeth diddorol",
+   "known": "something interesting",
+   "fails": [
+    "already in the course or drafts (S0036L02B07): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o’n ddiddorol iawn",
+   "known": "it’s very interesting",
+   "fails": [
+    "does not contain the LEGO \"diddorol\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhywbeth diddorol",
+   "known": "something interesting",
+   "fails": [
+    "already in the course or drafts (S0036L02B07): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hynna’n diddorol",
+   "known": "that’s interesting",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gwneud rhywbeth diddorol",
+   "known": "I want to do something interesting",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "oedd o’n diddorol",
+   "known": "it was interesting",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o’n berson diddorol",
+   "known": "he’s an interesting person",
+   "fails": [
+    "untaught: berson"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dyna’r peth mwyaf diddorol",
+   "known": "that’s the most interesting thing",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae o’n berson diddorol\" = \"he’s an interesting person\": untaught: berson",
+  "\"dyna’r peth mwyaf diddorol\" = \"that’s the most interesting thing\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

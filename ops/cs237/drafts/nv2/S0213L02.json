@@ -38,6 +38,13 @@
    "known": "I know that you feel fairly proud of yourself",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "balch ohonot ti dy hun am helpu",
+   "known": "proud of yourself for helping",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -72,15 +79,49 @@
    "fails": [
     "does not contain the LEGO \"balch ohonot ti dy hun\" as whole words"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo’n falch iawn ohonot ti dy hun",
+   "known": "you should feel very proud of yourself",
+   "fails": [
+    "does not contain the LEGO \"balch ohonot ti dy hun\" as whole words",
+    "already in the course or drafts (S0227L02U01): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo’n falch iawn ohonot ti dy hun",
+   "known": "you should feel very proud of yourself",
+   "fails": [
+    "does not contain the LEGO \"balch ohonot ti dy hun\" as whole words",
+    "already in the course or drafts (S0227L02U01): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod bo’ ti’n balch ohonot ti dy hun",
+   "known": "I know that you’re proud of yourself",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "balch ohonot ti dy hun, wyt?",
+   "known": "proud of yourself, are you?",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"dylet ti fod yn falch ohonot ti dy hun\" = \"you should be proud of yourself\": does not contain the LEGO \"balch ohonot ti dy hun\" as whole words",
-  "\"wyt ti’n falch ohonot ti dy hun?\" = \"are you proud of yourself?\": does not contain the LEGO \"balch ohonot ti dy hun\" as whole words"
+  "\"balch ohonot ti dy hun, wyt?\" = \"proud of yourself, are you?\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

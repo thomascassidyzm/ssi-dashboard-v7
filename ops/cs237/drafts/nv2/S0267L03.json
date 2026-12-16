@@ -40,6 +40,13 @@
    "known": "I work on the second day",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yr ail ddiwrnod",
+   "known": "the second day",
+   "adapted_from_south": null,
+   "english_has_clip": true
   }
  ],
  "rejected": [
@@ -75,15 +82,40 @@
    "fails": [
     "untaught: blino"
    ]
+  },
+  {
+   "role": "use",
+   "target": "ers ail ddiwrnod y gwyliau",
+   "known": "since the second day of the holidays",
+   "fails": [
+    "already in the course or drafts (S0267L04B04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ers ail ddiwrnod y gwyliau",
+   "known": "since the second day of the holidays",
+   "fails": [
+    "already in the course or drafts (S0267L04B04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "yr ail ddiwrnod",
+   "known": "the second day",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
  "lastFails": [
-  "\"ar yr ail ddiwrnod\" = \"on the second day\": duplicate Welsh; duplicate English",
-  "\"dw i wedi blino ers ail ddiwrnod\" = \"I’ve been tired since the second day\": untaught: blino"
+  "\"ers ail ddiwrnod y gwyliau\" = \"since the second day of the holidays\": already in the course or drafts (S0267L04B04): reuse it as a move, or write a different phrase",
+  "\"yr ail ddiwrnod\" = \"the second day\": duplicate Welsh; duplicate English"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

@@ -38,6 +38,13 @@
    "known": "which one will come next, do you think?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl am be’ ddaw nesa’",
+   "known": "I’m thinking about what’s going to come next",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -64,9 +71,37 @@
    "fails": [
     "untaught: tybed"
    ]
+  },
+  {
+   "role": "use",
+   "target": "pwy ddaw nesa’?",
+   "known": "who’s going to come next?",
+   "fails": [
+    "untaught: pwy"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pwy ddaw nesa’?",
+   "known": "who’s going to come next?",
+   "fails": [
+    "untaught: pwy"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl am be’ ddaw nesa’",
+   "known": "I’m thinking about what’s going to come next",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"pwy ddaw nesa’?\" = \"who’s going to come next?\": untaught: pwy",
+  "\"dw i’n meddwl am be’ ddaw nesa’\" = \"I’m thinking about what’s going to come next\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

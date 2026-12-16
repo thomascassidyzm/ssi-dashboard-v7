@@ -42,6 +42,13 @@
    "known": "be careful next time",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio helpu tro nesa’",
+   "known": "I want to help next time",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -61,15 +68,40 @@
    "fails": [
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "tro nesa’, dw i’n mynd i ofyn",
+   "known": "next time, I’m going to ask",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio helpu tro nesa’",
+   "known": "I want to help next time",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "tro nesa’, dw i’n mynd i ofyn",
+   "known": "next time, I’m going to ask",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"bydd yn ofalus tro nesa’\" = \"be careful next time\": duplicate Welsh; duplicate English",
-  "\"wela i chdi tro nesa’\" = \"I’ll see you next time\": duplicate English"
+  "\"dw i isio helpu tro nesa’\" = \"I want to help next time\": duplicate Welsh; duplicate English",
+  "\"tro nesa’, dw i’n mynd i ofyn\" = \"next time, I’m going to ask\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

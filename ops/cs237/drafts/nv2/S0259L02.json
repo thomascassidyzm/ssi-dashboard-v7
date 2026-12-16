@@ -42,6 +42,13 @@
    "known": "I’ve been there once",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi gwneud o unwaith",
+   "known": "I’ve done it once",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -60,15 +67,40 @@
    "fails": [
     "untaught: gad"
    ]
+  },
+  {
+   "role": "use",
+   "target": "unwaith eto",
+   "known": "once again",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi gwneud o unwaith",
+   "known": "I’ve done it once",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "unwaith eto",
+   "known": "once again",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"dw i wedi bod yno unwaith\" = \"I’ve been there once\": duplicate English",
-  "\"gad i mi ddeud o unwaith\" = \"let me say it once\": untaught: gad"
+  "\"dw i wedi gwneud o unwaith\" = \"I’ve done it once\": duplicate Welsh; duplicate English",
+  "\"unwaith eto\" = \"once again\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

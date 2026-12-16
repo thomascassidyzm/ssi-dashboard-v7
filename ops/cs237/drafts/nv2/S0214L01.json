@@ -38,6 +38,13 @@
    "known": "the best thing for me",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y peth gorau ydy siarad Cymraeg",
+   "known": "the best thing is to speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -81,15 +88,40 @@
    "fails": [
     "duplicate Welsh"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl mai hynna ydy y peth gorau",
+   "known": "I think that that’s the best thing",
+   "fails": [
+    "untaught: mai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl mai hynna ydy y peth gorau",
+   "known": "I think that that’s the best thing",
+   "fails": [
+    "untaught: mai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "y peth gorau ydy siarad Cymraeg",
+   "known": "the best thing is to speak Welsh",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
  "lastFails": [
-  "\"dyna’r peth gorau\" = \"that’s the best thing\": does not contain the LEGO \"y peth gorau\" as whole words; duplicate English",
-  "\"be’ ydy y peth gorau?\" = \"what is the best thing?\": duplicate Welsh"
+  "\"dw i’n meddwl mai hynna ydy y peth gorau\" = \"I think that that’s the best thing\": untaught: mai",
+  "\"y peth gorau ydy siarad Cymraeg\" = \"the best thing is to speak Welsh\": duplicate Welsh; duplicate English"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

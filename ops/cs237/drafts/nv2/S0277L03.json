@@ -41,10 +41,46 @@
    "known": "the first part was easy",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n licio y rhan gyntaf",
+   "known": "I like the first part",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "y rhan gyntaf ydy’r gorau",
+   "known": "the first part is the best",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n licio y rhan gyntaf",
+   "known": "I like the first part",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "y rhan gyntaf ydy’r gorau",
+   "known": "the first part is the best",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n licio y rhan gyntaf\" = \"I like the first part\": duplicate Welsh; duplicate English",
+  "\"y rhan gyntaf ydy’r gorau\" = \"the first part is the best\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

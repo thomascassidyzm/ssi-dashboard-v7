@@ -49,6 +49,13 @@
    "known": "that doesn’t help",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn deg",
+   "known": "that isn’t fair",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -68,14 +75,56 @@
    "fails": [
     "untaught: wir"
    ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn golygu dim",
+   "known": "that doesn’t mean anything",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn ddiddorol",
+   "known": "that isn’t interesting",
+   "fails": [
+    "no build slot left"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn golygu dim",
+   "known": "that doesn’t mean anything",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn deg",
+   "known": "that isn’t fair",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn ddiddorol",
+   "known": "that isn’t interesting",
+   "fails": [
+    "no build slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"dydy hynna ddim yn hawdd\" = \"that isn’t easy\": untaught: hawdd; already in the course or drafts (S0270L02B03): reuse it as a move, or write a different phrase",
-  "\"dydy hynna ddim yn wir\" = \"that isn’t true\": untaught: wir"
+  "\"dydy hynna ddim yn golygu dim\" = \"that doesn’t mean anything\": duplicate English",
+  "\"dydy hynna ddim yn deg\" = \"that isn’t fair\": duplicate Welsh; duplicate English",
+  "\"dydy hynna ddim yn ddiddorol\" = \"that isn’t interesting\": no build slot left"
  ],
  "unfilled": {
-  "build": 1,
+  "build": 0,
   "use": 0
  },
  "cs237_removed": [

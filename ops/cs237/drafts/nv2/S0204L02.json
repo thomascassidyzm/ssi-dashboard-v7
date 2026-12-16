@@ -54,6 +54,13 @@
     "known": "he wants a cup of tea"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni isio panad o de",
+   "known": "we want a cup of tea",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -74,15 +81,40 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "ga i panad o de?",
+   "known": "can I have a cup of tea?",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dan ni isio panad o de",
+   "known": "we want a cup of tea",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ga i panad o de?",
+   "known": "can I have a cup of tea?",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"ga i banad o de, os gwelwch yn dda?\" = \"can I have a cup of tea, please?\": does not contain the LEGO \"panad o de\" as whole words; untaught: gwelwch",
-  "\"dw i angen panad o de\" = \"I need a cup of tea\": duplicate Welsh; duplicate English"
+  "\"dan ni isio panad o de\" = \"we want a cup of tea\": duplicate Welsh; duplicate English",
+  "\"ga i panad o de?\" = \"can I have a cup of tea?\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

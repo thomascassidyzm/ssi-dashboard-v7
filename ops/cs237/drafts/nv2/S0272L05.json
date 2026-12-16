@@ -41,6 +41,13 @@
    "known": "I see these angry eyes",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cofio y llygaid blin yma",
+   "known": "I remember these angry eyes",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -94,15 +101,40 @@
    "fails": [
     "untaught: pam"
    ]
+  },
+  {
+   "role": "use",
+   "target": "paid edrych arna i efo y llygaid blin yma",
+   "known": "don’t look at me with these angry eyes",
+   "fails": [
+    "untaught: arna"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cofio y llygaid blin yma",
+   "known": "I remember these angry eyes",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "paid edrych arna i efo y llygaid blin yma",
+   "known": "don’t look at me with these angry eyes",
+   "fails": [
+    "untaught: arna"
+   ]
   }
  ],
  "lastFails": [
-  "\"dw i ddim yn licio y llygaid blin yma\" = \"I don’t like these angry eyes\": duplicate Welsh; duplicate English",
-  "\"pam y llygaid blin yma?\" = \"why these angry eyes?\": untaught: pam"
+  "\"dw i’n cofio y llygaid blin yma\" = \"I remember these angry eyes\": duplicate Welsh; duplicate English",
+  "\"paid edrych arna i efo y llygaid blin yma\" = \"don’t look at me with these angry eyes\": untaught: arna"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {

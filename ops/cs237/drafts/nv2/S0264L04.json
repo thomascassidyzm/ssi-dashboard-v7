@@ -41,6 +41,13 @@
    "known": "what are the facts?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr am y ffeithiau",
+   "known": "I’m not sure about the facts",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -61,15 +68,40 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod y ffeithiau",
+   "known": "I know the facts",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr am y ffeithiau",
+   "known": "I’m not sure about the facts",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod y ffeithiau",
+   "known": "I know the facts",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"dw i isio gwybod y ffeithiau\" = \"I want to know the facts\": duplicate Welsh; duplicate English",
-  "\"dyna’r ffeithiau\" = \"those are the facts\": duplicate Welsh; duplicate English"
+  "\"dw i ddim yn siŵr am y ffeithiau\" = \"I’m not sure about the facts\": duplicate Welsh; duplicate English",
+  "\"dw i’n gwybod y ffeithiau\" = \"I know the facts\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  },
  "cs237_removed": [
   {
