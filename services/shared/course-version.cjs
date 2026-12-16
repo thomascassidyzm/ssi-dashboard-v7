@@ -17,6 +17,8 @@
  *     batch/row.
  */
 
+const { schedulePublish } = require('./publish-chunks.cjs');
+
 async function bumpCourseVersion(supabase, courseCode, level = 'minor') {
   try {
     const { data, error } = await supabase
@@ -60,6 +62,7 @@ async function bumpCourseVersion(supabase, courseCode, level = 'minor') {
     }
 
     console.log(`[Version] ${courseCode}: ${current} → ${newVersion} (${level})`);
+    schedulePublish(courseCode); // Cloudflare chunk republish (#642), debounced, off unless SSI_PUBLISH_* set
     return newVersion;
   } catch (err) {
     console.error(`[Version] Error bumping version for ${courseCode}:`, err.message);
@@ -107,6 +110,7 @@ async function bumpCourseRevalidation(supabase, courseCode) {
     }
 
     console.log(`[Version] ${courseCode}: integer version ${current} → ${next} (revalidation key — audio generated)`);
+    schedulePublish(courseCode);
     return next;
   } catch (err) {
     console.error(`[Version] Error bumping integer version for ${courseCode}:`, err.message);
