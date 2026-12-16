@@ -1,0 +1,370 @@
+[
+ {
+  "event": "8579c642",
+  "id": "S0001L01B01",
+  "lego": "S0001L01",
+  "target": "dw i’n moyn siarad",
+  "known": "I want to speak",
+  "duplicates": "build S0001L02B01 \"dw i’n moyn siarad\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0001L01U01",
+  "lego": "S0001L01",
+  "target": "dw i’n moyn siarad Cymraeg",
+  "known": "I want to speak Welsh",
+  "duplicates": "seed S0001 \"dw i’n moyn siarad Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0001L02B02",
+  "lego": "S0001L02",
+  "target": "siarad Cymraeg",
+  "known": "to speak Welsh",
+  "duplicates": "build S0001L03B01 \"siarad Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0001L02U01",
+  "lego": "S0001L02",
+  "target": "dw i’n moyn siarad Cymraeg",
+  "known": "I want to speak Welsh",
+  "duplicates": "seed S0001 \"dw i’n moyn siarad Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0001L03U01",
+  "lego": "S0001L03",
+  "target": "dw i’n moyn siarad Cymraeg",
+  "known": "I want to speak Welsh",
+  "duplicates": "seed S0001 \"dw i’n moyn siarad Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0002L01U01",
+  "lego": "S0002L01",
+  "target": "dw i’n trio dysgu Cymraeg",
+  "known": "I’m trying to learn Welsh",
+  "duplicates": "seed S0002 \"dw i’n trio dysgu Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0002L01U03",
+  "lego": "S0002L01",
+  "target": "dw i’n trio dysgu",
+  "known": "I’m trying to learn",
+  "duplicates": "build S0002L02B01 \"dw i’n trio dysgu\"; seed S1002 \"dw i’n trio dysgu\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0002L01U05",
+  "lego": "S0002L01",
+  "target": "dw i’n moyn trio dysgu Cymraeg",
+  "known": "I want to try to learn Welsh",
+  "duplicates": "build S0003L01B05 \"dw i’n moyn trio dysgu Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0002L02U04",
+  "lego": "S0002L02",
+  "target": "dw i’n trio dysgu Cymraeg",
+  "known": "I’m trying to learn Welsh",
+  "duplicates": "seed S0002 \"dw i’n trio dysgu Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0003L01U03",
+  "lego": "S0003L01",
+  "target": "dw i’n mynd i ddysgu Cymraeg",
+  "known": "I’m going to learn Welsh",
+  "duplicates": "seed S0003 \"dw i’n mynd i ddysgu Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0004L01U02",
+  "lego": "S0004L01",
+  "target": "dw i’n mynd i drio ymarfer",
+  "known": "I’m going to try to practise",
+  "duplicates": "seed S0004 \"dw i’n mynd i drio ymarfer\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0005L01U02",
+  "lego": "S0005L01",
+  "target": "dw i’n moyn trio ymarfer siarad Cymraeg",
+  "known": "I want to try to practise speaking Welsh",
+  "duplicates": "use S0004L01U01 \"dw i’n moyn trio ymarfer siarad Cymraeg\"; seed S0005 \"dw i’n moyn trio ymarfer siarad Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0006L01U01",
+  "lego": "S0006L01",
+  "target": "alla i ddim cofio sut i siarad Cymraeg",
+  "known": "I can’t remember how to speak Welsh",
+  "duplicates": "seed S0006 \"alla i ddim cofio sut i siarad Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0006L02U01",
+  "lego": "S0006L02",
+  "target": "alla i ddim cofio sut i siarad Cymraeg",
+  "known": "I can’t remember how to speak Welsh",
+  "duplicates": "seed S0006 \"alla i ddim cofio sut i siarad Cymraeg\""
+ },
+ {
+  "event": "8579c642",
+  "id": "S0006L02U02",
+  "lego": "S0006L02",
+  "target": "dw i’n trio cofio sut i siarad Cymraeg",
+  "known": "I’m trying to remember how to speak Welsh",
+  "duplicates": "build S0006L03B02 \"dw i’n trio cofio sut i siarad Cymraeg\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0008L01U03",
+  "lego": "S0008L01",
+  "target": "dw i dal yn moyn gwella",
+  "known": "I still want to improve",
+  "duplicates": "seed S0008 \"dw i dal yn moyn gwella\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0009L01U01",
+  "lego": "S0009L01",
+  "target": "dw i’n trio dweud rhywbeth yn Gymraeg",
+  "known": "I’m trying to say something in Welsh",
+  "duplicates": "seed S0009 \"dw i’n trio dweud rhywbeth yn Gymraeg\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0009L01U03",
+  "lego": "S0009L01",
+  "target": "dw i’n mynd i drio dweud rhywbeth yn Gymraeg",
+  "known": "I’m going to try to say something in Welsh",
+  "duplicates": "use S0024L01U06 \"dw i’n mynd i drio dweud rhywbeth yn Gymraeg\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0009L02U01",
+  "lego": "S0009L02",
+  "target": "dw i’n trio dweud rhywbeth yn Gymraeg",
+  "known": "I’m trying to say something in Welsh",
+  "duplicates": "seed S0009 \"dw i’n trio dweud rhywbeth yn Gymraeg\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0009L03U01",
+  "lego": "S0009L03",
+  "target": "dw i’n trio dweud rhywbeth yn Gymraeg",
+  "known": "I’m trying to say something in Welsh",
+  "duplicates": "seed S0009 \"dw i’n trio dweud rhywbeth yn Gymraeg\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0009L03U03",
+  "lego": "S0009L03",
+  "target": "dw i dal yn moyn dweud rhywbeth yn Gymraeg",
+  "known": "I still want to say something in Welsh",
+  "duplicates": "use S0010L01U04 \"dw i dal yn moyn dweud rhywbeth yn Gymraeg\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0009L03U04",
+  "lego": "S0009L03",
+  "target": "dw i’n mynd i drio dweud rhywbeth yn Gymraeg",
+  "known": "I’m going to try to say something in Welsh",
+  "duplicates": "use S0024L01U06 \"dw i’n mynd i drio dweud rhywbeth yn Gymraeg\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0010L01U05",
+  "lego": "S0010L01",
+  "target": "alla i ddim cofio beth dw i’n moyn dweud",
+  "known": "I can’t remember what I want to say",
+  "duplicates": "seed S0010 \"alla i ddim cofio beth dw i’n moyn dweud\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0012L02U02",
+  "lego": "S0012L02",
+  "target": "ac o’n i’n moyn dweud rhywbeth",
+  "known": "and I wanted to say something",
+  "duplicates": "seed S0012 \"ac o’n i’n moyn dweud rhywbeth\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0016L01U05",
+  "lego": "S0016L01",
+  "target": "dw i wedi anghofio sut i ddweud beth dw i’n moyn dweud",
+  "known": "I’ve forgotten how to say what I want to say",
+  "duplicates": "seed S0016 \"dw i wedi anghofio sut i ddweud beth dw i’n moyn dweud\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0017L01U02",
+  "lego": "S0017L01",
+  "target": "dw i wedi bod yn dysgu Cymraeg am fis",
+  "known": "I’ve been learning Welsh for a month",
+  "duplicates": "seed S0017 \"dw i wedi bod yn dysgu Cymraeg am fis\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0017L02U01",
+  "lego": "S0017L02",
+  "target": "dw i wedi bod yn dysgu Cymraeg am fis",
+  "known": "I’ve been learning Welsh for a month",
+  "duplicates": "seed S0017 \"dw i wedi bod yn dysgu Cymraeg am fis\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0018L01U01",
+  "lego": "S0018L01",
+  "target": "dw i wedi bod yn siarad Cymraeg am biti mis nawr",
+  "known": "I’ve been speaking Welsh for about a month now",
+  "duplicates": "seed S0018 \"dw i wedi bod yn siarad Cymraeg am biti mis nawr\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0018L01U02",
+  "lego": "S0018L01",
+  "target": "dw i wedi bod yn siarad Cymraeg am biti mis",
+  "known": "I’ve been speaking Welsh for about a month",
+  "duplicates": "use S0018L02U03 \"dw i wedi bod yn siarad Cymraeg am biti mis\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0018L01U03",
+  "lego": "S0018L01",
+  "target": "dw i wedi bod yn siarad am biti mis",
+  "known": "I’ve been speaking for about a month",
+  "duplicates": "build S0027L01B07 \"dw i wedi bod yn siarad am biti mis\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0019L01U02",
+  "lego": "S0019L01",
+  "target": "o’n i’n trio dweud rhywbeth yn Gymraeg",
+  "known": "I was trying to say something in Welsh",
+  "duplicates": "use S0012L01U11 \"o’n i’n trio dweud rhywbeth yn Gymraeg\"; seed S0019 \"o’n i’n trio dweud rhywbeth yn Gymraeg\""
+ },
+ {
+  "event": "43d7ebaf",
+  "id": "S0019L01U03",
+  "lego": "S0019L01",
+  "target": "o’n i’n trio cofio sut i ddweud rhywbeth",
+  "known": "I was trying to remember how to say something",
+  "duplicates": "use S0023L01U11 \"o’n i’n trio cofio sut i ddweud rhywbeth\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0021L01U02",
+  "lego": "S0021L01",
+  "target": "mae rhaid i fi ymarfer siarad mwy",
+  "known": "I must practise speaking more",
+  "duplicates": "build S0021L02B05 \"mae rhaid i fi ymarfer siarad mwy\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0021L01U04",
+  "lego": "S0021L01",
+  "target": "mae rhaid i fi ddysgu mwy",
+  "known": "I must learn more",
+  "duplicates": "build S0021L02B03 \"mae rhaid i fi ddysgu mwy\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0021L03U02",
+  "lego": "S0021L03",
+  "target": "mae dal rhaid i fi ymarfer siarad mwy",
+  "known": "I still must practise speaking more",
+  "duplicates": "seed S0021 \"mae dal rhaid i fi ymarfer siarad mwy\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0022L01U04",
+  "lego": "S0022L01",
+  "target": "mae dal gyda fi fwy i ymarfer",
+  "known": "I’ve still got more to practise",
+  "duplicates": "seed S0022 \"mae dal gyda fi fwy i ymarfer\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0024L02U01",
+  "lego": "S0024L02",
+  "target": "dw i’n meddwl hoffen i siarad Cymraeg gyda ti",
+  "known": "I think I’d like to speak Welsh with you",
+  "duplicates": "seed S0024 \"dw i’n meddwl hoffen i siarad Cymraeg gyda ti\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0024L02U02",
+  "lego": "S0024L02",
+  "target": "hoffen i ymarfer siarad Cymraeg gyda ti",
+  "known": "I’d like to practise speaking Welsh with you",
+  "duplicates": "build S0024L03B07 \"hoffen i ymarfer siarad Cymraeg gyda ti\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0025L02U01",
+  "lego": "S0025L02",
+  "target": "dw i ddim yn siŵr os galla i siarad Cymraeg",
+  "known": "I’m not sure if I can speak Welsh",
+  "duplicates": "seed S0025 \"dw i ddim yn siŵr os galla i siarad Cymraeg\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0025L03U02",
+  "lego": "S0025L03",
+  "target": "dw i ddim yn siŵr os galla i siarad Cymraeg",
+  "known": "I’m not sure if I can speak Welsh",
+  "duplicates": "seed S0025 \"dw i ddim yn siŵr os galla i siarad Cymraeg\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0032L01U05",
+  "lego": "S0032L01",
+  "target": "ti angen gwneud rhywbeth eto",
+  "known": "you need to do something again",
+  "duplicates": "seed S0032 \"ti angen gwneud rhywbeth eto\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0035L01U05",
+  "lego": "S0035L01",
+  "target": "ddwedest ti rywbeth diddorol",
+  "known": "you said something interesting",
+  "duplicates": "seed S0035 \"ddwedest ti rywbeth diddorol\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0036L01U03",
+  "lego": "S0036L01",
+  "target": "alla i ddim cofio be’ ddwedest ti",
+  "known": "I can’t remember what you said",
+  "duplicates": "seed S0036 \"alla i ddim cofio be’ ddwedest ti\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0038L01U03",
+  "lego": "S0038L01",
+  "target": "pa mor hir wyt ti ’di bod yn dysgu?",
+  "known": "how long have you been learning?",
+  "duplicates": "seed S0038 \"pa mor hir wyt ti ’di bod yn dysgu?\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0039L01U01",
+  "lego": "S0039L01",
+  "target": "wnest ti ddechrau wythnos yn ôl",
+  "known": "you started a week ago",
+  "duplicates": "seed S0039 \"wnest ti ddechrau wythnos yn ôl\"; use S0039L02U01 \"wnest ti ddechrau wythnos yn ôl?\"; seed S0040 \"wnest ti ddechrau wythnos yn ôl?\""
+ },
+ {
+  "event": "a69bc47d",
+  "id": "S0039L01U02",
+  "lego": "S0039L01",
+  "target": "wnest ti ddechrau dysgu Cymraeg",
+  "known": "you started to learn Welsh",
+  "duplicates": "build S0040L01B04 \"wnest ti ddechrau dysgu Cymraeg?\""
+ }
+]
