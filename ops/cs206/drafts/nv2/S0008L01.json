@@ -1,0 +1,57 @@
+{
+ "lego_id": "S0008L01",
+ "seed": 8,
+ "belt": "Yellow",
+ "target": "dw i dal isio",
+ "known": "I still want",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0008L01",
+  "target": "dw i dal yn moyn"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i dal isio gwella",
+   "known": "I still want to improve",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i dal yn moyn gwella",
+    "known": "I still want to improve"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i dal isio dysgu sut i siarad Cymraeg",
+   "known": "I still want to learn how to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i dal yn moyn dysgu sut i siarad Cymraeg",
+    "known": "I still want to learn how to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i dal isio trio siarad Cymraeg",
+   "known": "I still want to try to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i dal yn moyn trio siarad Cymraeg",
+    "known": "I still want to try to speak Welsh"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
