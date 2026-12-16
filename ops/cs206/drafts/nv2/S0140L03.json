@@ -1,0 +1,92 @@
+{
+ "lego_id": "S0140L03",
+ "seed": 140,
+ "belt": "Blue",
+ "target": "llond llaw go iawn",
+ "known": "a real handful",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0140L03",
+  "target": "llond llaw go iawn"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae o’n llond llaw go iawn",
+   "known": "he’s a real handful",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ma fe’n llond llaw go iawn",
+    "known": "he’s a real handful"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n llond llaw go iawn",
+   "known": "she’s a real handful",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae hi’n llond llaw go iawn",
+    "known": "she’s a real handful"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy mrawd yn llond llaw go iawn",
+   "known": "my brother is a real handful",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae fy mrawd i’n llond llaw go iawn",
+    "known": "my brother is a real handful"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae eich plant yn llond llaw go iawn",
+   "known": "your children are a real handful",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae eich plant chi’n llond llaw go iawn",
+    "known": "your children are a real handful"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae dy chwaer yn llond llaw go iawn",
+   "known": "your sister is a real handful",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "oedden nhw’n llond llaw go iawn",
+   "known": "they were a real handful",
+   "fails": [
+    "untaught: oedden"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r hogyn yn llond llaw go iawn",
+   "known": "the boy is a real handful",
+   "fails": [
+    "untaught: hogyn"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

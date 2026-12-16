@@ -1,0 +1,93 @@
+{
+ "lego_id": "S0139L01",
+ "seed": 139,
+ "belt": "Blue",
+ "target": "maen nhw",
+ "known": "they are",
+ "build": 1,
+ "use": 0,
+ "needB": 2,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0139L01",
+  "target": "maen nhw"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "maen nhw wedi dechrau",
+   "known": "they have started",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw wedi dechrau",
+    "known": "they have started"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "maen nhw angen",
+   "known": "they need",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw angen ymarfer",
+   "known": "they need to practise",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw angen ymarfer",
+    "known": "they need to practise"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw newydd ddechrau dysgu Cymraeg",
+   "known": "they’ve just started to learn Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw newydd ddechrau dysgu Cymraeg",
+    "known": "they’ve just started to learn Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw angen gwybod",
+   "known": "they need to know",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw angen gwybod",
+    "known": "they need to know"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw wedi mynd allan",
+   "known": "they’ve gone out",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw wedi mynd mas",
+    "known": "they’ve gone out"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw isio aros",
+   "known": "they want to wait",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

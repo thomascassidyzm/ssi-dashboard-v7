@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0102L01",
+ "seed": 102,
+ "belt": "Blue",
+ "target": "dw i’n teimlo",
+ "known": "I feel",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0100L01",
+  "target": "dw i’n teimlo"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0103L01B01",
+   "from": "S0103L01",
+   "target": "dw i’n teimlo bo’ fi ’di gwneud yn dda iawn mewn amser byr",
+   "known": "I feel that I’ve done very well in a short time"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi ’di dysgu llawer",
+   "known": "I feel that I’ve learnt a lot",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n teimlo bo’ fi ’di dysgu llawer",
+    "known": "I feel that I’ve learnt a lot"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi’n gwella",
+   "known": "I feel that I’m improving",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n teimlo bo’ fi’n gwella",
+    "known": "I feel that I’m improving"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi angen ymarfer mwy",
+   "known": "I feel that I need to practise more",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n teimlo bo’ fi angen ymarfer mwy",
+    "known": "I feel that I need to practise more"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi ’di gwneud llawer",
+   "known": "I feel that I’ve done a lot",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n teimlo bo’ fi ’di gwneud llawer",
+    "known": "I feel that I’ve done a lot"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

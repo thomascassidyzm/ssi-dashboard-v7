@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0126L01",
+ "seed": 126,
+ "belt": "Blue",
+ "target": "rhai pobl",
+ "known": "people",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn siarad Cymraeg",
+   "known": "some people speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae rhai pobl isio dysgu Cymraeg",
+   "known": "some people want to learn Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn dysgu yn eitha’ cyflym",
+   "known": "some people learn fairly quickly",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae rhai pobl isio aros",
+   "known": "some people want to wait",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn deud yr un peth",
+   "known": "some people say the same thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn gwylio gormod o deledu",
+   "known": "some people watch too much television",
+   "fails": [
+    "untaught: gormod"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "does gen i ddim amser i rai pobl",
+   "known": "I haven’t got time for some people",
+   "fails": [
+    "does not contain the LEGO \"rhai pobl\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae rhai pobl yn gwylio gormod o deledu\" = \"some people watch too much television\": untaught: gormod",
+  "\"does gen i ddim amser i rai pobl\" = \"I haven’t got time for some people\": does not contain the LEGO \"rhai pobl\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

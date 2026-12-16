@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0105L02",
+ "seed": 105,
+ "belt": "Blue",
+ "target": "ddydd Gwener",
+ "known": "Friday",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0106L01U07",
+   "from": "S0106L01",
+   "target": "wnes i ddim gwneud unrhywbeth ddydd Gwener",
+   "known": "I didn’t do anything on Friday"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd allan efo ychydig o ffrindiau ddydd Gwener",
+   "known": "I’m going out with a few friends on Friday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim gwneud llawer ddydd Gwener",
+   "known": "I didn’t do a lot on Friday",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n hapus iawn ddydd Gwener",
+   "known": "I was very happy on Friday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wela i chdi ddydd Gwener",
+   "known": "I’ll see you on Friday",
+   "fails": [
+    "untaught: wela"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wela i chdi ddydd Gwener\" = \"I’ll see you on Friday\": untaught: wela"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

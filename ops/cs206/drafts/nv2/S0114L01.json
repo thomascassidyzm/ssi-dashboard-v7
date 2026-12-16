@@ -1,0 +1,84 @@
+{
+ "lego_id": "S0114L01",
+ "seed": 114,
+ "belt": "Blue",
+ "target": "well gen i",
+ "known": "I’d rather",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0111L01",
+  "target": "byddai’n well ’da fi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "well gen i ymlacio",
+   "known": "I’d rather relax",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "byddai’n well ’da fi ymlacio",
+    "known": "I’d rather relax"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "well gen i siarad Cymraeg",
+   "known": "I’d rather speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "byddai’n well ’da fi siarad Cymraeg",
+    "known": "I’d rather speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "well gen i fynd allan",
+   "known": "I’d rather go out",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "byddai’n well ’da fi fynd mas",
+    "known": "I’d rather go out"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "well gen i wylio’r ffilm ’na",
+   "known": "I’d rather watch that film",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "byddai’n well ’da fi wylio’r ffilm ’na",
+    "known": "I’d rather watch that film"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "well gen i ddysgu yn araf",
+   "known": "I’d rather learn slowly",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "well gen i aros am dipyn",
+   "known": "I’d rather wait for a while",
+   "fails": [
+    "untaught: aros"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

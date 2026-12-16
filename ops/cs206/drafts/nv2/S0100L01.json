@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0100L01",
+ "seed": 100,
+ "belt": "Blue",
+ "target": "dw i’n hapus",
+ "known": "I’m happy",
+ "build": 8,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0098L01",
+  "target": "dw i’n hapus"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0104L01B02",
+   "from": "S0104L01",
+   "target": "dw i’n hapus iawn efo be’ dw i ’di dysgu",
+   "known": "I’m very happy with what I’ve learnt"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0104L01B01",
+   "from": "S0104L01",
+   "target": "dw i’n hapus achos dw i ’di dysgu llawer yn barod",
+   "known": "I’m happy because I’ve learnt a lot already"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0106L01B06",
+   "from": "S0106L01",
+   "target": "dw i’n hapus iawn",
+   "known": "I’m very happy"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0109L01B01",
+   "from": "S0109L01",
+   "target": "dw i’n hapus iawn achos dw i ’di dysgu llawer yn barod",
+   "known": "I’m very happy because I’ve learnt a lot already"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n hapus efo faint dw i ’di dysgu",
+   "known": "I’m happy with how much I’ve learnt",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n hapus i siarad Cymraeg efo chdi",
+   "known": "I’m happy to speak Welsh with you",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n hapus i siarad Cymraeg efo chdi\" = \"I’m happy to speak Welsh with you\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

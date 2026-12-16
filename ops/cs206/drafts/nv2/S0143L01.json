@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0143L01",
+ "seed": 143,
+ "belt": "Blue",
+ "target": "y llall",
+ "known": "the other one",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0144L01",
+  "target": "y llall"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y llall sy isio mynd",
+   "known": "it’s the other one who wants to go",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "y llall sy’n moyn mynd",
+    "known": "it’s the other one who wants to go"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y llall ydy hi",
+   "known": "she’s the other one",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "y llall yw hi",
+    "known": "she’s the other one"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "lle mae y llall?",
+   "known": "where’s the other one?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ble mae y llall?",
+    "known": "where’s the other one?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y llall sy’n siarad Cymraeg",
+   "known": "it’s the other one who speaks Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "y llall sy’n siarad Cymraeg",
+    "known": "it’s the other one who speaks Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n nabod y llall",
+   "known": "I know the other one",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

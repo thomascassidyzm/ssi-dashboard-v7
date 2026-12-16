@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0134L01",
+ "seed": 134,
+ "belt": "Blue",
+ "target": "paid ag aros",
+ "known": "don’t wait",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0134L01",
+  "target": "paid ag aros"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0137L01U19",
+   "from": "S0137L01",
+   "target": "paid ag aros i mi ddechrau heno",
+   "known": "don’t wait for me to start tonight"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid ag aros am fy nhad",
+   "known": "don’t wait for my father",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "paid ag aros am fy nhad",
+    "known": "don’t wait for my father"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ag aros rŵan",
+   "known": "don’t wait now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "paid ag aros nawr",
+    "known": "don’t wait now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ag aros am dipyn",
+   "known": "don’t wait for a while",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "paid ag aros am dipyn",
+    "known": "don’t wait for a while"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ag aros, dw i ddim yn barod",
+   "known": "don’t wait, I’m not ready",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "paid ag aros, dw i ddim yn barod",
+    "known": "don’t wait, I’m not ready"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
