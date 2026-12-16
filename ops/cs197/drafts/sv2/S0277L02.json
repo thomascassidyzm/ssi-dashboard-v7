@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0277L02",
+ "seed": 277,
+ "belt": "Purple",
+ "target": "tro nesa",
+ "known": "next time",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0260L01",
+  "target": "tro nesa’"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "byddet ti’n dweud wrtha i tro nesa",
+   "known": "you’d tell me next time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’set ti’n gallu dod tro nesa",
+   "known": "if you could come next time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tro nesa, gofynna i",
+   "known": "next time, I will ask",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i ti tro nesa",
+   "known": "I’ll see you next time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn mynd gyda ti tro nesa",
+   "known": "I want to go with you next time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bydda i’n siarad Cymraeg tro nesa",
+   "known": "I will speak Welsh next time",
+   "fails": [
+    "untaught: bydda"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gofynna i tro nesa, os hoffi di",
+   "known": "I will ask next time, if you like",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gofynna i tro nesa, os hoffi di\" = \"I will ask next time, if you like\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

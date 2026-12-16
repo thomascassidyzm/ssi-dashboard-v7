@@ -1,0 +1,116 @@
+{
+ "lego_id": "S0279L01",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "byd mawr",
+ "known": "a big world",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "byd mawr yw e",
+   "known": "it’s a big world",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mewn byd mawr",
+   "known": "in a big world",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond byd mawr yw e",
+   "known": "but it’s a big world",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byd mawr yw e, ond so hynny’n golygu unrhyw beth",
+   "known": "it’s a big world, but that doesn’t mean anything",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y byd mawr",
+   "known": "the big world",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ma fe’n fyd mawr",
+   "known": "it’s a big world",
+   "fails": [
+    "does not contain the LEGO \"byd mawr\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ond ma fe’n fyd mawr",
+   "known": "but it’s a big world",
+   "fails": [
+    "does not contain the LEGO \"byd mawr\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n fyd mawr, yn dyw e?",
+   "known": "it’s a big world, isn’t it?",
+   "fails": [
+    "does not contain the LEGO \"byd mawr\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod bod e’n fyd mawr",
+   "known": "I know that it’s a big world",
+   "fails": [
+    "does not contain the LEGO \"byd mawr\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n fyd mawr i ni",
+   "known": "it’s a big world for us",
+   "fails": [
+    "does not contain the LEGO \"byd mawr\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "byd mawr yw e i fod yn onest",
+   "known": "it’s a big world to be honest",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "byd mawr yw e fel ddwedodd hi",
+   "known": "it’s a big world as she said",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"byd mawr yw e i fod yn onest\" = \"it’s a big world to be honest\": duplicate English",
+  "\"byd mawr yw e fel ddwedodd hi\" = \"it’s a big world as she said\": duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0279L03",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "golygu",
+ "known": "mean",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0262L03",
+  "target": "golygu"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "so hynny’n golygu byddet ti’n helpu",
+   "known": "that doesn’t mean you’d help",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0262L03B03",
+    "target": "dydy hynna ddim yn golygu byddet ti’n helpu",
+    "known": "that doesn’t mean you’d help"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n fyd mawr ond so hynny’n golygu unrhyw beth",
+   "known": "it’s a big world but that doesn’t mean anything",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0262L03B05",
+    "target": "mae’n fyd mawr ond dydy hynna ddim yn golygu unrhywbeth",
+    "known": "it’s a big world but that doesn’t mean anything"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth mae hynny’n golygu?",
+   "known": "what does that mean?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod beth mae e’n golygu",
+   "known": "I know what it means",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n golygu bo’ fi’n gwybod",
+   "known": "that doesn’t mean that I know",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "beth wyt ti’n golygu?",
+   "known": "what do you mean?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"beth wyt ti’n golygu?\" = \"what do you mean?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -30,6 +30,13 @@
    "known": "you’d help, wouldn’t you?",
    "adapted_from_north": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddet ti’n dod gyda ni, yn fyddet?",
+   "known": "you’d come with us, wouldn’t you?",
+   "adapted_from_north": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -40,13 +47,21 @@
    "fails": [
     "untaught: tro nesa"
    ]
+  },
+  {
+   "role": "use",
+   "target": "byddet ti’n gwybod yr ateb, yn fyddet?",
+   "known": "you’d know the answer, wouldn’t you?",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"byddet ti’n dweud wrtha i tro nesa, yn fyddet?\" = \"you’d tell me next time, wouldn’t you?\": untaught: tro nesa"
+  "\"byddet ti’n gwybod yr ateb, yn fyddet?\" = \"you’d know the answer, wouldn’t you?\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  }
 }

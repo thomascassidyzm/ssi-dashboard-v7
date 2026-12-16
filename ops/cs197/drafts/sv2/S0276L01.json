@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0276L01",
+ "seed": 276,
+ "belt": "Purple",
+ "target": "ddwedes i rif fy ystafell wrthi",
+ "known": "I told her my room number",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0259L01",
+  "target": "ddudes i rif fy ystafell wrthi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ddwedes i rif fy ystafell wrthi cyn i fi fynd mas",
+   "known": "I told her my room number before I went out",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond ddwedes i rif fy ystafell wrthi",
+   "known": "but I told her my room number",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddwedes i rif fy ystafell wrthi achos o’n i’n moyn",
+   "known": "I told her my room number because I wanted to",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddwedes i rif fy ystafell wrthi yn y gwesty",
+   "known": "I told her my room number in the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddwedes i rif fy ystafell wrthi heno",
+   "known": "I told her my room number tonight",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ddwedes i rif fy ystafell wrthi heno",
+   "known": "I told her my room number tonight",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ddwedes i rif fy ystafell wrthi ond doedd hi ddim yn cofio",
+   "known": "I told her my room number but she didn’t remember",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

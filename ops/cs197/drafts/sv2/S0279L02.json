@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0279L02",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "so hynny’n",
+ "known": "that doesn’t",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0262L02",
+  "target": "dydy hynna ddim yn"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "so hynny’n golygu unrhyw beth i fi",
+   "known": "that doesn’t mean anything to me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n helpu",
+   "known": "that doesn’t help",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond so hynny’n golygu",
+   "known": "but that doesn’t mean",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n bwysig",
+   "known": "that’s not important",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n iawn",
+   "known": "that’s not right",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "so hynny’n newid dim byd",
+   "known": "that doesn’t change anything",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n broblem",
+   "known": "that’s not a problem",
+   "fails": [
+    "untaught: broblem"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"so hynny’n newid dim byd\" = \"that doesn’t change anything\": duplicate English",
+  "\"so hynny’n broblem\" = \"that’s not a problem\": untaught: broblem"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

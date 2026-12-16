@@ -13,7 +13,15 @@
   "target": "byddet ti’n deu’ ’tha fi"
  },
  "moves": [],
- "drafts": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "byddet ti’n dweud wrtha i nos Iau",
+   "known": "you’d tell me on Thursday night",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
  "rejected": [
   {
    "role": "use",
@@ -22,13 +30,21 @@
    "fails": [
     "untaught: tro nesa"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n siŵr y byddet ti’n dweud wrtha i",
+   "known": "I’m sure you’d tell me",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"byddet ti’n dweud wrtha i tro nesa\" = \"you’d tell me next time\": untaught: tro nesa"
+  "\"dw i’n siŵr y byddet ti’n dweud wrtha i\" = \"I’m sure you’d tell me\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  }
 }

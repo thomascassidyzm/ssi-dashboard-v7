@@ -1,0 +1,86 @@
+{
+ "lego_id": "S0276L02",
+ "seed": 276,
+ "belt": "Purple",
+ "target": "unwaith",
+ "known": "once",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0259L02",
+  "target": "unwaith"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di bod yn y gwesty ’na unwaith",
+   "known": "I’ve been in that hotel once",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond unwaith",
+   "known": "only once",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n siarad gyda hi unwaith",
+   "known": "I was speaking with her once",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di gweld y ffilm ’na unwaith",
+   "known": "I’ve seen that film once",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i drio unwaith",
+   "known": "I tried once",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bydda i’n gofyn unwaith",
+   "known": "I will ask once",
+   "fails": [
+    "untaught: bydda"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "o’n i yno unwaith",
+   "known": "I was there once",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gofynna i unwaith",
+   "known": "I will ask once",
+   "fails": [
+    "untaught: gofynna"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gofynna i unwaith\" = \"I will ask once\": untaught: gofynna"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

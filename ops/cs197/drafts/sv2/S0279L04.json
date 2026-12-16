@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0279L04",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "nag ŷn ni’n gallu",
+ "known": "that we can’t",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "nag ŷn ni’n gallu ei newid e",
+   "known": "that we can’t change it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n golygu nag ŷn ni’n gallu helpu",
+   "known": "that doesn’t mean we can’t help",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "nag ŷn ni’n gallu dod",
+   "known": "that we can’t come",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n golygu nag ŷn ni’n gallu mynd",
+   "known": "that doesn’t mean we can’t go",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n golygu nag ŷn ni’n gallu trio",
+   "known": "that doesn’t mean we can’t try",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "nag ŷn ni’n gallu siarad Cymraeg",
+   "known": "that we can’t speak Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"nag ŷn ni’n gallu siarad Cymraeg\" = \"that we can’t speak Welsh\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

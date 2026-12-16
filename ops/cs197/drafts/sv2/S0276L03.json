@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0276L03",
+ "seed": 276,
+ "belt": "Purple",
+ "target": "wnaeth hi anghofio",
+ "known": "she forgot",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0259L03",
+  "target": "wnaeth hi anghofio"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnaeth hi anghofio rhif fy ystafell",
+   "known": "she forgot my room number",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaeth hi anghofio dod",
+   "known": "she forgot to come",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaeth hi anghofio neithiwr",
+   "known": "she forgot last night",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wnaeth hi anghofio ddoe",
+   "known": "she forgot yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaeth hi anghofio dod gyda ni",
+   "known": "she forgot to come with us",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnaeth hi anghofio ffonio",
+   "known": "she forgot to phone",
+   "fails": [
+    "untaught: ffonio"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnaeth hi anghofio’r ateb",
+   "known": "she forgot the answer",
+   "fails": [
+    "does not contain the LEGO \"wnaeth hi anghofio\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

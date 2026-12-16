@@ -1,0 +1,90 @@
+{
+ "lego_id": "S0279L05",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "ei newid e",
+ "known": "change it",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0262L05",
+  "target": "ei newid"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn ei newid e",
+   "known": "I want to change it",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0262L05B02",
+    "target": "dw i isio ei newid",
+    "known": "I want to change it"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i ei newid e tro nesa",
+   "known": "I can change it next time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gofynna i iddi ei newid e",
+   "known": "I will ask her to change it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ei newid e",
+   "known": "don’t change it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so ni’n gallu ei newid e nawr",
+   "known": "we can’t change it now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn ei newid e’n araf",
+   "known": "I want to change it slowly",
+   "fails": [
+    "does not contain the LEGO \"ei newid e\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn ei newid e’n aml",
+   "known": "I want to change it often",
+   "fails": [
+    "does not contain the LEGO \"ei newid e\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n gallu ei newid e?",
+   "known": "can you change it?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wyt ti’n gallu ei newid e?\" = \"can you change it?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

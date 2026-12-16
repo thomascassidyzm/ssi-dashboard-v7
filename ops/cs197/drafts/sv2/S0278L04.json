@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0278L04",
+ "seed": 278,
+ "belt": "Purple",
+ "target": "wal",
+ "known": "wall",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0261L04",
+  "target": "wal"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "alla i ei dwlid e dros y wal tro nesa",
+   "known": "I can throw it over the wall next time",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0261L04B04",
+    "target": "medra i daflu fo dros y wal tro nesa’",
+    "known": "I can throw it over the wall next time"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ei dwlid e dros y wal",
+   "known": "throw it over the wall",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0261L04B02",
+    "target": "daflu fo dros y wal",
+    "known": "throw it over the wall"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wal fawr",
+   "known": "a big wall",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gallu gweld y wal",
+   "known": "I can see the wall",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y wal ’na",
+   "known": "that wall",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gofynna i iddi ei dwlid e dros y wal",
+   "known": "I will ask her to throw it over the wall",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gofynna i iddi ei dwlid e dros y wal\" = \"I will ask her to throw it over the wall\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

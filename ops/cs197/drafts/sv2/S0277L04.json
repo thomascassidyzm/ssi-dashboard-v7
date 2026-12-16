@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0277L04",
+ "seed": 277,
+ "belt": "Purple",
+ "target": "iddi",
+ "known": "her",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0260L02",
+  "target": "iddi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gofynna i iddi",
+   "known": "I will ask her",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gofynna i iddi siarad gyda fi",
+   "known": "I will ask her to speak with me",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0260L02B04",
+    "target": "bydda i’n gofyn iddi siarad efo fi",
+    "known": "I will ask her to speak with me"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gofynna i iddi beth mae hi’n moyn",
+   "known": "I will ask her what she wants",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddwedes i wrthot ti am ofyn iddi",
+   "known": "I told you to ask her",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gofynna i iddi heno",
+   "known": "I will ask her tonight",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnes i ofyn iddi neithiwr",
+   "known": "I asked her last night",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn gofyn iddi",
+   "known": "I want to ask her",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnes i ofyn iddi neithiwr\" = \"I asked her last night\": no use slot left",
+  "\"dw i’n moyn gofyn iddi\" = \"I want to ask her\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

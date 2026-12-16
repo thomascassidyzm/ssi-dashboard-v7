@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0278L02",
+ "seed": 278,
+ "belt": "Purple",
+ "target": "ei dwlid e",
+ "known": "throw it",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gad i fi ei dwlid e",
+   "known": "let me throw it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gofynna i iddi ei dwlid e",
+   "known": "I will ask her to throw it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ei dwlid e",
+   "known": "don’t throw it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn ei dwlid e",
+   "known": "I want to throw it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i ei dwlid e tro nesa",
+   "known": "I can throw it next time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnes i ei dwlid e",
+   "known": "I threw it",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ga i ei dwlid e?",
+   "known": "can I throw it?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnes i ei dwlid e\" = \"I threw it\": no use slot left",
+  "\"ga i ei dwlid e?\" = \"can I throw it?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

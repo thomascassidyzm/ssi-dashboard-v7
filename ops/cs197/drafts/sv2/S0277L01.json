@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0277L01",
+ "seed": 277,
+ "belt": "Purple",
+ "target": "beth yw ei enw hi",
+ "known": "what her name is",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0260L03",
+  "target": "beth ydy ei henw hi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti’n gwybod beth yw ei enw hi?",
+   "known": "do you know what her name is?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn gwybod beth yw ei enw hi",
+   "known": "I want to know what her name is",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di anghofio beth yw ei enw hi",
+   "known": "I’ve forgotten what her name is",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddwedodd e wrtha i beth yw ei enw hi",
+   "known": "he told me what her name is",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio cofio beth yw ei enw hi",
+   "known": "I’m trying to remember what her name is",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "byddet ti’n dweud wrtha i beth yw ei enw hi",
+   "known": "you’d tell me what her name is",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"byddet ti’n dweud wrtha i beth yw ei enw hi\" = \"you’d tell me what her name is\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

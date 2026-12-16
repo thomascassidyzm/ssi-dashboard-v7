@@ -31,6 +31,13 @@
    "known": "if you could change it",
    "adapted_from_north": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’set ti’n gallu dod gyda ni",
+   "known": "if you could come with us",
+   "adapted_from_north": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -41,13 +48,21 @@
    "fails": [
     "untaught: tro nesa"
    ]
+  },
+  {
+   "role": "use",
+   "target": "’set ti’n gallu helpu fi",
+   "known": "if you could help me",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"’set ti’n gallu dod tro nesa\" = \"if you could come next time\": untaught: tro nesa"
+  "\"’set ti’n gallu helpu fi\" = \"if you could help me\": no use slot left"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  }
 }

@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0278L01",
+ "seed": 278,
+ "belt": "Purple",
+ "target": "gad i fi",
+ "known": "let me",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0261L01",
+  "target": "gad i mi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gad i fi helpu",
+   "known": "let me help",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gad i fi drio",
+   "known": "let me try",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gad i fi ofyn iddi",
+   "known": "let me ask her",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gad i fi weld",
+   "known": "let me see",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gad i fi ei newid e",
+   "known": "let me change it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gad i fi siarad os galla i",
+   "known": "let me speak if I can",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gad i fi feddwl",
+   "known": "let me think",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gad i fi siarad os galla i\" = \"let me speak if I can\": no use slot left",
+  "\"gad i fi feddwl\" = \"let me think\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -20,6 +20,13 @@
    "known": "if you knew the answer, you’d tell me",
    "adapted_from_north": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’set ti’n gwybod, byddet ti’n helpu",
+   "known": "if you knew, you’d help",
+   "adapted_from_north": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -30,13 +37,21 @@
    "fails": [
     "untaught: wrthi"
    ]
+  },
+  {
+   "role": "use",
+   "target": "’set ti’n gwybod beth oedd ei enw e",
+   "known": "if you knew what his name was",
+   "fails": [
+    "untaught: enw"
+   ]
   }
  ],
  "lastFails": [
-  "\"bydden i’n dweud wrthi hi ’set ti’n gwybod\" = \"I’d tell her if you knew\": untaught: wrthi"
+  "\"’set ti’n gwybod beth oedd ei enw e\" = \"if you knew what his name was\": untaught: enw"
  ],
  "unfilled": {
   "build": 0,
-  "use": 1
+  "use": 0
  }
 }
