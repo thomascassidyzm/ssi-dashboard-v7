@@ -1,0 +1,89 @@
+{
+  "course_code": "cym_sv2_for_eng",
+  "event_id": "877810a7-cb2a-4fbf-83ff-090f1b169483",
+  "actor": "sv2-fullbuild-apply Refill245b (cs #253)",
+  "created_at": "2026-12-16T11:22:42.674Z",
+  "how_to_undo": "POST /api/production/cym_sv2_for_eng/edit-batch {\"undo_file\":\"2026-12-16T11-22-42-674Z-877810a7-cb2a-4fbf-83ff-090f1b169483.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0009L03U08",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0009L03U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0009L03U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0009L02U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0009L01U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0009L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0006L02U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0006L02U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0006L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0005L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0004L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0003L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0002L02U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0002L01U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0002L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0002L01U05",
+      "restore": true
+    }
+  ]
+}
