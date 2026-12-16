@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0300L04",
+ "seed": 300,
+ "belt": "Brown",
+ "target": "i weld",
+ "known": "to check",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1525L01",
+  "target": "i weld"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1520L02U02",
+   "from": "S1520L02",
+   "target": "dw i heb weld eu teulu cyfan hyd yn hyn",
+   "known": "I haven’t seen their whole family yet"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1525L01U07",
+   "from": "S1525L01",
+   "target": "daeth y ddau i weld ddydd Mawrth",
+   "known": "they both came to see on Tuesday"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i weld",
+   "known": "I’m going to check",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n galw i weld",
+   "known": "I’m calling to check",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio galw i weld",
+   "known": "I want to call to check",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

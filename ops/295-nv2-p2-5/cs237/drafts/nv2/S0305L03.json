@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0305L03",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "dewis",
+ "known": "choose",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0324L04",
+  "target": "dewis"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1535L03B03",
+   "from": "S1535L03",
+   "target": "maen nhw isio dewis",
+   "known": "they want to choose"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn medru dewis",
+   "known": "I can’t choose",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti sy’n dewis",
+   "known": "you choose",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa un wyt ti’n dewis?",
+   "known": "which one are you choosing?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n anodd dewis",
+   "known": "it’s hard to choose",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "chdi sy’n dewis",
+   "known": "you choose",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"chdi sy’n dewis\" = \"you choose\": duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dewis",
+   "known": "choose",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0305L03 \"dewis\"; component S1116L02/c \"dewis\"; component S1116L02C02 \"dewis\"; lego S1535L03 \"dewis\"",
+   "moved": false
+  }
+ ]
+}

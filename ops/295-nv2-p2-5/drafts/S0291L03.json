@@ -1,0 +1,120 @@
+{
+ "lego_id": "S0291L03",
+ "seed": 291,
+ "belt": "Brown",
+ "target": "drws",
+ "known": "door",
+ "build": 2,
+ "use": 0,
+ "needB": 1,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1336L03U05",
+   "from": "S1336L03",
+   "target": "o’n i isio newid y drws ond oedd hi’n rhy brysur",
+   "known": "I wanted to change the door but she was too busy"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1390L02U01",
+   "from": "S1390L02",
+   "target": "o’n i isio eistedd yn agos at y drws",
+   "known": "I wanted to sit near the door"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1499L05B01",
+   "from": "S1499L05",
+   "target": "a chau’r drws",
+   "known": "and close the door"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’r drws ar agor",
+   "known": "the door is open",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "drws y swyddfa",
+   "known": "the office door",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae rhywun wrth y drws",
+   "known": "someone’s at the door",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r drws ar agor",
+   "known": "the door is open",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "agor y drws, plîs",
+   "known": "open the door, please",
+   "fails": [
+    "untaught: plîs"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pwy sy wrth y drws?",
+   "known": "who’s at the door?",
+   "fails": [
+    "untaught: pwy"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cau’r drws",
+   "known": "close the door",
+   "fails": [
+    "untaught: cau"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"cau’r drws\" = \"close the door\": untaught: cau"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "build",
+   "target": "drws",
+   "known": "door",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0291L03 \"drws\"; component S1336L03/c \"drws\"; component S1336L03C02 \"drws\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "y drws",
+   "known": "the door",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0281L04 \"y drws\"; lego S1336L03 \"y drws\"; lego S1499L04 \"y drws\"; component S1499L04/c \"y drws\"; component S1512L02/c \"y drws\"; component S1512L02C02 \"y drws\"",
+   "moved": false
+  }
+ ]
+}

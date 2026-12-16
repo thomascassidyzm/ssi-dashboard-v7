@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0217L02",
+ "seed": 217,
+ "belt": "Purple",
+ "target": "i mewn i’r dref",
+ "known": "into town",
+ "build": 10,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0229L02",
+  "target": "i’r dref"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i mewn i’r dref",
+   "known": "I’m going into town",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i’r dref",
+    "known": "I’m going into town"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio mynd i mewn i’r dref ddydd Sadwrn",
+   "known": "I want to go into town on Saturday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cerdded i mewn i’r dref",
+   "known": "I walk into town",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "awn ni i mewn i’r dref?",
+   "known": "shall we go into town?",
+   "fails": [
+    "untaught: awn"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

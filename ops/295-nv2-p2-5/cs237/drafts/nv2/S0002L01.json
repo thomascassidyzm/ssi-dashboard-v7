@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0002L01",
+ "seed": 2,
+ "belt": "White",
+ "target": "dysgu",
+ "known": "to learn",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0002L01",
+  "target": "dysgu"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n trio dysgu siarad Cymraeg",
+   "known": "I’m trying to learn to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio dysgu siarad Cymraeg",
+    "known": "I’m trying to learn to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dysgu siarad Cymraeg",
+   "known": "to learn to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dysgu siarad Cymraeg",
+    "known": "to learn to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio dysgu siarad",
+   "known": "I’m trying to learn to speak",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio dysgu siarad",
+   "known": "I want to learn to speak",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio trio dysgu siarad",
+   "known": "I want to try to learn to speak",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i’n trio dysgu Cymraeg",
+   "known": "I’m trying to learn Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio dysgu Cymraeg",
+    "known": "I’m trying to learn Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0002 \"dw i’n trio dysgu Cymraeg\"",
+   "moved": false
+  }
+ ],
+ "exhausted": "seed 2 vocab exhausted"
+}

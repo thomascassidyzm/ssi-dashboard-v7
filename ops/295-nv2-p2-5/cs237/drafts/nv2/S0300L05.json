@@ -1,0 +1,69 @@
+{
+ "lego_id": "S0300L05",
+ "seed": 300,
+ "belt": "Brown",
+ "target": "os byddi di wedi medru",
+ "known": "if you've been able",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0301L03B05",
+   "from": "S0301L03",
+   "target": "os byddi di wedi medru deud y gwir",
+   "known": "if you'll have been able to say the truth"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1525L02B02",
+   "from": "S1525L02",
+   "target": "i weld os byddi di wedi medru",
+   "known": "to check if you’ve been able"
+  },
+  {
+   "from": "cym_nv2_for_eng:S1525L02B01",
+   "target": "os byddi di wedi medru gorffen",
+   "known": "if you’ve been able to finish",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "os byddi di wedi medru dod",
+   "known": "if you've been able to come",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "galw fi os byddi di wedi medru",
+   "known": "call me if you've been able",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "os byddi di wedi medru gorffen",
+   "known": "if you've been able to finish",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: build S0300L06B02 \"os byddi di wedi medru gorffen\"; build S1525L02B01 \"os byddi di wedi medru gorffen\"",
+   "moved": true
+  }
+ ]
+}

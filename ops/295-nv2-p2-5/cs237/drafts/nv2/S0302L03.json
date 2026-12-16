@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0302L03",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "y pethau hynny",
+ "known": "those things",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0320L04",
+  "target": "y pethau ’na"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim isio y pethau hynny",
+   "known": "I don’t want those things",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "lle mae y pethau hynny?",
+   "known": "where are those things?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cofio y pethau hynny",
+   "known": "I remember those things",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy y pethau hynny ddim yn wir",
+   "known": "those things aren’t true",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim angen y pethau hynny",
+   "known": "I don’t need those things",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "lle mae y pethau hynny?",
+   "known": "where are those things?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"lle mae y pethau hynny?\" = \"where are those things?\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "y pethau hynny",
+   "known": "those things",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0302L03 \"y pethau hynny\"; component S1528L03/c \"’r pethau hynny\"; component S1528L03C02 \"’r pethau hynny\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "lego_id": "S0305L04",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "anghywir",
+ "known": "wrong",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0324L05",
+  "target": "anghywir"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ti’n anghywir",
+   "known": "you’re wrong",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn anghywir",
+   "known": "I’m not wrong",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y ffordd anghywir",
+   "known": "the wrong way",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n anghywir",
+   "known": "I was wrong",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hynna’n anghywir",
+   "known": "that’s wrong",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n anghywir",
+   "known": "I’m wrong",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n anghywir\" = \"I’m wrong\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "anghywir",
+   "known": "wrong",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0305L04 \"anghywir\"; lego S0307L04 \"anghywir\"; lego S1535L04 \"anghywir\"; lego S1537L02 \"anghywir\"",
+   "moved": false
+  }
+ ]
+}

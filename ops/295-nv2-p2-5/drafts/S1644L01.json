@@ -1,0 +1,67 @@
+{
+ "lego_id": "S1644L01",
+ "seed": 1644,
+ "belt": "Black",
+ "target": "esgusodwch fi, fedrwch chi ddeud hynna?",
+ "known": "excuse me, could you say that?",
+ "build": 4,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S1644L01",
+  "target": "esgusodwch fi, allech chi ddweud hynny?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, fedrwch chi ddeud hynna yn araf?",
+   "known": "excuse me, could you say that slowly?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, fedrwch chi ddeud hynna yn Gymraeg?",
+   "known": "excuse me, could you say that in Welsh?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, fedrwch chi ddeud hynna eto, yn araf?",
+   "known": "excuse me, could you say that again, slowly?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, fedrwch chi ddeud hynna yn Saesneg?",
+   "known": "excuse me, could you say that in English?",
+   "fails": [
+    "untaught: saesneg"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, fedrwch chi ddeud hynna yn Saesneg?\" = \"excuse me, could you say that in English?\": untaught: saesneg"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, fedrwch chi ddeud hynna?",
+   "known": "excuse me, could you say that?",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: seed S1644 \"esgusodwch fi, fedrwch chi ddeud hynna?\"; lego S1644L01 \"esgusodwch fi, fedrwch chi ddeud hynna?\"",
+   "moved": false
+  }
+ ]
+}

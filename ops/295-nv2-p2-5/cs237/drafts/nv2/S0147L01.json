@@ -1,0 +1,80 @@
+{
+ "lego_id": "S0147L01",
+ "seed": 147,
+ "belt": "Blue",
+ "target": "oes gynnoch chi?",
+ "known": "have you got?",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0150L01",
+  "target": "oes ’da chi?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "oes gynnoch chi frawd?",
+   "known": "have you got a brother?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oes ’da chi frawd?",
+    "known": "have you got a brother?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes gynnoch chi chwaer?",
+   "known": "have you got a sister?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oes ’da chi chwaer?",
+    "known": "have you got a sister?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes gynnoch chi rywbeth i yfed?",
+   "known": "have you got something to drink?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oes ’da chi rywbeth i yfed?",
+    "known": "have you got something to drink?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes gynnoch chi ddigon?",
+   "known": "have you got enough?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oes ’da chi ddigon?",
+    "known": "have you got enough?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes gynnoch chi amser rŵan?",
+   "known": "have you got time now?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oes ’da chi amser nawr?",
+    "known": "have you got time now?"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

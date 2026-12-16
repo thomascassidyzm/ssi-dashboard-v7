@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0283L02",
+ "seed": 283,
+ "belt": "Brown",
+ "target": "ymddiried ynddoch chi",
+ "known": "trust you",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1501L02B01",
+   "from": "S1501L02",
+   "target": "ymddiried ynddoch chi eto",
+   "known": "trust you again"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1501L02U06",
+   "from": "S1501L02",
+   "target": "oedd hi isio ymddiried ynddoch chi",
+   "known": "she wanted to trust you"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n ymddiried ynddoch chi",
+   "known": "I trust you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ymddiried ynddoch chi?",
+   "known": "can I trust you?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio medru ymddiried ynddoch chi",
+   "known": "I want to be able to trust you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio ymddiried ynddoch chi",
+   "known": "I want to trust you",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

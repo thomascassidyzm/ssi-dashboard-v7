@@ -1,0 +1,135 @@
+{
+ "lego_id": "S0282L05",
+ "seed": 282,
+ "belt": "Brown",
+ "target": "y ddwy hogan",
+ "known": "the two girls",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1500L05",
+  "target": "y ddwy ferch"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0283L03B04",
+   "from": "S0283L03",
+   "target": "pam dydy hi ddim eistedd rhwng y ddwy hogan",
+   "known": "why she’s not sitting between the two girls"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0283L04B03",
+   "from": "S0283L04",
+   "target": "dwyt ti ddim i fod yn agos at y ddwy hogan",
+   "known": "you’re not meant to be near the two girls"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n nabod y ddwy hogan",
+   "known": "I know the two girls",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gweld y ddwy hogan",
+   "known": "I see the two girls",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi gweld y ddwy hogan",
+   "known": "I’ve seen the two girls",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r ddwy hogan yn chwarae",
+   "known": "the two girls are playing",
+   "fails": [
+    "does not contain the LEGO \"y ddwy hogan\" as whole words",
+    "untaught: chwarae"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhwng y ddwy hogan",
+   "known": "between the two girls",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddwy hogan yn ôl",
+   "known": "the two girls came back",
+   "fails": [
+    "untaught: daeth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r ddwy hogan yn chwarae draw acw",
+   "known": "the two girls are playing over there",
+   "fails": [
+    "does not contain the LEGO \"y ddwy hogan\" as whole words",
+    "untaught: chwarae"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r ddwy hogan yn chwarae",
+   "known": "the two girls are playing",
+   "fails": [
+    "does not contain the LEGO \"y ddwy hogan\" as whole words",
+    "untaught: chwarae"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n nabod y ddwy hogan",
+   "known": "I know the two girls",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae y ddwy hogan yn hapus",
+   "known": "the two girls are happy",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae y ddwy hogan yn hapus\" = \"the two girls are happy\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "y ddwy hogan",
+   "known": "the two girls",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0282L05 \"y ddwy hogan\"; lego S1500L04 \"y ddwy hogan\"",
+   "moved": false
+  }
+ ]
+}

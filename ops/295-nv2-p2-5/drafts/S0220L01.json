@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0220L01",
+ "seed": 220,
+ "belt": "Purple",
+ "target": "dw i wastad yn hapus",
+ "known": "I’m always happy",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0232L01",
+  "target": "dw i wastad yn hapus"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i wastad yn hapus efo chdi",
+   "known": "I’m always happy with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wastad yn hapus ar y penwythnos",
+   "known": "I’m always happy at the weekend",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i wastad yn hapus i siarad Cymraeg",
+   "known": "I’m always happy to speak Welsh",
+   "fails": [
+    "already in the course or drafts (seed 220): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wastad yn hapus i siarad Cymraeg\" = \"I’m always happy to speak Welsh\": already in the course or drafts (seed 220): reuse it as a move, or write a different phrase"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i wastad yn hapus i siarad Cymraeg",
+   "known": "I’m always happy to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wastad yn hapus i siarad Cymraeg",
+    "known": "I’m always happy to speak Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0220 \"dw i wastad yn hapus i siarad Cymraeg\"",
+   "moved": false
+  }
+ ]
+}

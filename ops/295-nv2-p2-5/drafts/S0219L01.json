@@ -1,0 +1,86 @@
+{
+ "lego_id": "S0219L01",
+ "seed": 219,
+ "belt": "Purple",
+ "target": "paid trio",
+ "known": "don’t try",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0231L01",
+  "target": "paid trio"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid trio gwneud gormod",
+   "known": "don’t try to do too much",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "paid trio gwneud gormod",
+    "known": "don’t try to do too much"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid trio siarad mor gyflym",
+   "known": "don’t try to speak so quickly",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid trio dysgu popeth",
+   "known": "don’t try to learn everything",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "paid trio dysgu popeth",
+    "known": "don’t try to learn everything"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid trio gwneud popeth",
+   "known": "don’t try to do everything",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid trio deud hynna",
+   "known": "don’t try to say that",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"paid trio deud hynna\" = \"don’t try to say that\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "paid trio",
+   "known": "don’t try",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "paid trio",
+    "known": "don’t try"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: lego S0219L01 \"paid trio\"",
+   "moved": false
+  }
+ ]
+}

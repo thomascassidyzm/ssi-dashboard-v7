@@ -1,0 +1,89 @@
+{
+ "lego_id": "S0275L03",
+ "seed": 275,
+ "belt": "Purple",
+ "target": "ydy’r un mwyaf",
+ "known": "is the most",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0293L03",
+  "target": "yw’r mwya"
+ },
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0276L01B04",
+   "target": "pa un ydy’r un mwyaf diddorol?",
+   "known": "which is the most interesting?",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pa un ydy’r un mwyaf caredig?",
+   "known": "which one is the most kind?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa westy ydy’r un mwyaf rhad?",
+   "known": "which hotel is the cheapest?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa un o’r ffeithiau ydy’r un mwyaf diddorol?",
+   "known": "which of the facts is the most interesting?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa her ydy’r un mwyaf hawdd?",
+   "known": "which challenge is the easiest?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dyma ydy’r un mwyaf diddorol",
+   "known": "this is the most interesting",
+   "fails": [
+    "untaught: dyma"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "y sioe yma ydy’r un mwyaf diddorol",
+   "known": "this show is the most interesting",
+   "fails": [
+    "untaught: sioe"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "pa un ydy’r un mwyaf diddorol?",
+   "known": "which one is the most interesting?",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: build S0276L01B04 \"pa un ydy’r un mwyaf diddorol?\"",
+   "moved": true
+  }
+ ]
+}

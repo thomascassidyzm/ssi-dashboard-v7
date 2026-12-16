@@ -1,0 +1,36 @@
+{
+ "lego_id": "S0214L02",
+ "seed": 214,
+ "belt": "Purple",
+ "target": "y peth gorau i’w wneud",
+ "known": "the best thing to do",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "south_lego": {
+  "lego_id": "S0224L02",
+  "target": "y peth gorau i’w wneud"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "be’ ydy y peth gorau i’w wneud?",
+   "known": "what’s the best thing to do?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "beth yw y peth gorau i’w wneud?",
+    "known": "what’s the best thing to do?"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

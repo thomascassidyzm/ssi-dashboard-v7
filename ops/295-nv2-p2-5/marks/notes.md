@@ -1,0 +1,1 @@
+- 16 Dec: S0212L02 'rhywben' draft use phrase that is just the bare LEGO "rhywben"/"sometime" must be DROPPED at apply time (duplicates the LEGO) and one replacement use phrase drafted. Aran asked whether rhywben is in North: yes, LEGO S0212L02 (7 build, 0 use).

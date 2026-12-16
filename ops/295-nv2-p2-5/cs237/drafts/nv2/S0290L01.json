@@ -1,0 +1,47 @@
+{
+ "lego_id": "S0290L01",
+ "seed": 290,
+ "belt": "Brown",
+ "target": "newyddion",
+ "known": "news",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0308L03",
+  "target": "newyddion"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1511L02B01",
+   "from": "S1511L02",
+   "target": "newyddion real",
+   "known": "real news"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1511L02U01",
+   "from": "S1511L02",
+   "target": "does dim newyddion hyd yn hyn",
+   "known": "there's no news yet"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di clywed y newyddion",
+   "known": "I’ve heard the news",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

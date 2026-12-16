@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0280L02",
+ "seed": 280,
+ "belt": "Brown",
+ "target": "ar ei ben ei hun",
+ "known": "on his own",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1498L02B01",
+   "from": "S1498L02",
+   "target": "mae o’n sefyll ar ei ben ei hun",
+   "known": "he’s standing alone"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1498L02U06",
+   "from": "S1498L02",
+   "target": "mae o’n mynd i ffeindio allan ar ei ben ei hun",
+   "known": "he’s going to find out alone"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae o ar ei ben ei hun",
+   "known": "he’s on his own",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o ar ei ben ei hun heno",
+   "known": "he’s on his own tonight",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim isio bod ar ei ben ei hun",
+   "known": "he doesn’t want to be on his own",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae o’n byw ar ei ben ei hun",
+   "known": "he lives on his own",
+   "fails": [
+    "untaught: byw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o’n sefyll ar ei ben ei hun",
+   "known": "he’s standing on his own",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

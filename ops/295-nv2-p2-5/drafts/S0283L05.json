@@ -1,0 +1,114 @@
+{
+ "lego_id": "S0283L05",
+ "seed": 283,
+ "belt": "Brown",
+ "target": "heb ddadlau",
+ "known": "without arguing",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0301L06",
+  "target": "heb ddadlau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fedrwn ni siarad heb ddadlau?",
+   "known": "can we talk without arguing?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio chwarae heb ddadlau",
+   "known": "I want to play without arguing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n gweithio efo’ch gilydd heb ddadlau",
+   "known": "you work together without arguing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "chwarae efo’ch gilydd heb ddadlau",
+   "known": "play together without arguing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedri di siarad heb ddadlau?",
+   "known": "can you speak without arguing?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "chwaraewch efo’ch gilydd heb ddadlau",
+   "known": "play together without arguing",
+   "fails": [
+    "untaught: chwaraewch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio siarad heb ddadlau",
+   "known": "I want to talk without arguing",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "siarad efo’ch gilydd heb ddadlau",
+   "known": "to talk together without arguing",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gadael heb ddadlau",
+   "known": "I want to leave without arguing",
+   "fails": [
+    "untaught: gadael"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i isio gadael heb ddadlau\" = \"I want to leave without arguing\": untaught: gadael"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "heb ddadlau",
+   "known": "without arguing",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0283L05 \"heb ddadlau\"; lego S1501L05 \"heb ddadlau\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "chwarae heb ddadlau",
+   "known": "to play without arguing",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: build S1501L05B01 \"chwarae heb ddadlau\"",
+   "moved": false
+  }
+ ]
+}

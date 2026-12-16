@@ -1,0 +1,105 @@
+{
+ "lego_id": "S0148L02",
+ "seed": 148,
+ "belt": "Blue",
+ "target": "un hogyn",
+ "known": "one boy",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0151L02",
+  "target": "un bachgen"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "un hogyn ac un hogan",
+   "known": "one boy and one girl",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "un bachgen ac un ferch",
+    "known": "one boy and one girl"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "weles i un hogyn",
+   "known": "I saw one boy",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "weles i un bachgen",
+    "known": "I saw one boy"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond un hogyn",
+   "known": "only one boy",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dim ond un bachgen",
+    "known": "only one boy"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae gen i un hogyn",
+   "known": "I’ve got one boy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond un hogyn sy gen i",
+   "known": "I’ve only got one boy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae gynnon ni un hogyn",
+   "known": "we’ve got one boy",
+   "fails": [
+    "untaught: gynnon"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gynnon ni un hogyn",
+   "known": "we’ve got one boy",
+   "fails": [
+    "untaught: gynnon"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae gynnon ni un hogyn\" = \"we’ve got one boy\": untaught: gynnon"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "un hogyn",
+   "known": "one boy",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "un bachgen",
+    "known": "one boy"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: lego S0148L02 \"un hogyn\"",
+   "moved": false
+  }
+ ]
+}

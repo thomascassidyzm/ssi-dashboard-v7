@@ -1,0 +1,48 @@
+{
+ "lego_id": "S1502L01",
+ "seed": 1502,
+ "belt": "Black",
+ "target": "bu bron iddi",
+ "known": "she almost",
+ "build": 3,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0302L02",
+  "target": "bu bron iddi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "bu bron iddi golli’r trên",
+   "known": "she almost missed the train",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi anghofio’r goriadau",
+   "known": "she almost forgot the keys",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bu bron iddi grio",
+   "known": "she almost cried",
+   "fails": [
+    "untaught: grio"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

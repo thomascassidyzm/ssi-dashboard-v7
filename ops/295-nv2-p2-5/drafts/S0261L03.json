@@ -1,0 +1,99 @@
+{
+ "lego_id": "S0261L03",
+ "seed": 261,
+ "belt": "Purple",
+ "target": "dros",
+ "known": "over",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0278L03",
+  "target": "dros"
+ },
+ "moves": [
+  {
+   "from": "S0261L04",
+   "target": "daflu fo dros y wal",
+   "known": "throw it over the wall",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft",
+   "id": "cym_nv2_for_eng:S0261L04B02"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dros y ffordd",
+   "known": "over the road",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dros y penwythnos",
+   "known": "over the weekend",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dros y ffordd o’r gwesty",
+   "known": "over the road from the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dros y ffordd o’r siop",
+   "known": "over the road from the shop",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dros y dre",
+   "known": "over the town",
+   "fails": [
+    "untaught: dre"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dros y bwrdd",
+   "known": "over the table",
+   "fails": [
+    "untaught: bwrdd"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dros y siop",
+   "known": "over the shop",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "daflu fo dros y wal",
+   "known": "throw it over the wall",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0261L04B02 \"daflu fo dros y wal\"",
+   "moved": true
+  }
+ ]
+}

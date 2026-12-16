@@ -1,0 +1,135 @@
+{
+ "lego_id": "S0223L02",
+ "seed": 223,
+ "belt": "Purple",
+ "target": "fyddwn i ddim yn gwneud hynna",
+ "known": "I wouldn’t do that",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0235L02",
+  "target": "fydden i ddim yn gwneud hynny"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "na, fyddwn i ddim yn gwneud hynna",
+   "known": "no, I wouldn’t do that",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna rŵan",
+   "known": "I wouldn’t do that now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna heddiw",
+   "known": "I wouldn’t do that today",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’swn i chdi, fyddwn i ddim yn gwneud hynna",
+   "known": "if I were you, I wouldn’t do that",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna eto ddydd Llun",
+   "known": "I wouldn’t do that again on Monday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna",
+   "known": "I wouldn’t do that",
+   "fails": [
+    "already in the course or drafts (LEGO S0223L02): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna heddiw",
+   "known": "I wouldn’t do that today",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i byth yn gwneud hynna",
+   "known": "I would never do that",
+   "fails": [
+    "does not contain the LEGO \"fyddwn i ddim yn gwneud hynna\" as whole words",
+    "untaught: byth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna ar y penwythnos",
+   "known": "I wouldn’t do that at the weekend",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i byth yn gwneud hynna",
+   "known": "I would never do that",
+   "fails": [
+    "does not contain the LEGO \"fyddwn i ddim yn gwneud hynna\" as whole words",
+    "untaught: byth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna eto ddydd Llun",
+   "known": "I wouldn’t do that again on Monday",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna ar y penwythnos",
+   "known": "I wouldn’t do that at the weekend",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fyddwn i byth yn gwneud hynna\" = \"I would never do that\": does not contain the LEGO \"fyddwn i ddim yn gwneud hynna\" as whole words; untaught: byth",
+  "\"fyddwn i ddim yn gwneud hynna eto ddydd Llun\" = \"I wouldn’t do that again on Monday\": duplicate Welsh; duplicate English",
+  "\"fyddwn i ddim yn gwneud hynna ar y penwythnos\" = \"I wouldn’t do that at the weekend\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna",
+   "known": "I wouldn’t do that",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0223L02 \"fyddwn i ddim yn gwneud hynna\"",
+   "moved": false
+  }
+ ]
+}

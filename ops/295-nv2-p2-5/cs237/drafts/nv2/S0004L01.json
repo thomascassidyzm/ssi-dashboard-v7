@@ -1,0 +1,86 @@
+{
+ "lego_id": "S0004L01",
+ "seed": 4,
+ "belt": "White",
+ "target": "ymarfer",
+ "known": "to practise",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0004L01",
+  "target": "ymarfer"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio ymarfer Cymraeg",
+   "known": "I want to practise Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn ymarfer Cymraeg",
+    "known": "I want to practise Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio ymarfer Cymraeg",
+   "known": "I’m going to try to practise Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i drio ymarfer Cymraeg",
+    "known": "I’m going to try to practise Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio ymarfer Cymraeg",
+   "known": "I’m trying to practise Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio ymarfer Cymraeg",
+    "known": "I’m trying to practise Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ymarfer Cymraeg",
+   "known": "I’m going to practise Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio trio ymarfer Cymraeg",
+   "known": "I want to try to practise Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio ymarfer",
+   "known": "I’m going to try to practise",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i drio ymarfer",
+    "known": "I’m going to try to practise"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0004 \"dw i’n mynd i drio ymarfer\"",
+   "moved": false
+  }
+ ]
+}

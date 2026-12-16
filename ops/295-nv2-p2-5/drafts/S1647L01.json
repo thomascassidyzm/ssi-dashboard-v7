@@ -1,0 +1,74 @@
+{
+ "lego_id": "S1647L01",
+ "seed": 1647,
+ "belt": "Black",
+ "target": "esgusodwch fi, dach chi’n siarad Cymraeg?",
+ "known": "excuse me, do you speak Welsh?",
+ "build": 3,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S1647L01",
+  "target": "esgusodwch fi, ŷch chi’n siarad Cymraeg?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi’n siarad Cymraeg? dw i’n dysgu",
+   "known": "excuse me, do you speak Welsh? I’m learning",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi’n siarad Cymraeg o gwbl?",
+   "known": "excuse me, do you speak Welsh at all?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi’n siarad Cymraeg yn fan hyn?",
+   "known": "excuse me, do you speak Welsh here?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi’n siarad Cymraeg? dw i’n trio dysgu",
+   "known": "excuse me, do you speak Welsh? I’m trying to learn",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi’n siarad Cymraeg yma?",
+   "known": "excuse me, do you speak Welsh here?",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, dach chi’n siarad Cymraeg yma?\" = \"excuse me, do you speak Welsh here?\": duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi’n siarad Cymraeg?",
+   "known": "excuse me, do you speak Welsh?",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: seed S1647 \"esgusodwch fi, dach chi’n siarad Cymraeg?\"; lego S1647L01 \"esgusodwch fi, dach chi’n siarad Cymraeg?\"",
+   "moved": false
+  }
+ ]
+}

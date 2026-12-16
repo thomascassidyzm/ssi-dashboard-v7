@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0271L01",
+ "seed": 271,
+ "belt": "Purple",
+ "target": "her",
+ "known": "a challenge",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0289L01",
+  "target": "her"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1484L02B03",
+   "from": "S1484L02",
+   "target": "yr unig her sydd ar ôl i ni",
+   "known": "the only challenge we have left"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1484L02U02",
+   "from": "S1484L02",
+   "target": "dw i ddim isio her heno",
+   "known": "I don't want a challenge tonight"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae hynna’n her",
+   "known": "that’s a challenge",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n her fawr",
+   "known": "it’s a big challenge",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hynna’n her",
+   "known": "that’s a challenge",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae hynna’n her\" = \"that’s a challenge\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "her",
+   "known": "a challenge",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0271L01 \"her\"; lego S1484L02 \"her\"; component S1178L02/c \"er\"; component S1178L02C01 \"er\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "lego_id": "S0305L01",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "addewid",
+ "known": "a promise",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0324L01",
+  "target": "addewid"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae addewid yn addewid",
+   "known": "a promise is a promise",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i addewid",
+   "known": "I made a promise",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cadw fy addewid",
+   "known": "I keep my promise",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna addewid",
+   "known": "that's a promise",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwneud addewid",
+   "known": "I’m making a promise",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "addewid ydy addewid",
+   "known": "a promise is a promise",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"addewid ydy addewid\" = \"a promise is a promise\": duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "addewid",
+   "known": "a promise",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0305L01 \"addewid\"; lego S1535L01 \"addewid\"",
+   "moved": false
+  }
+ ]
+}

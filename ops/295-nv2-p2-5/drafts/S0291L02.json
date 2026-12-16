@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0291L02",
+ "seed": 291,
+ "belt": "Brown",
+ "target": "dal",
+ "known": "hold",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0309L04",
+  "target": "dala"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1477L01U03",
+   "from": "S1477L01",
+   "target": "pam maen nhw dal yn sâl?",
+   "known": "why are they still sick?"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1482L03B02",
+   "from": "S1482L03",
+   "target": "maen nhw dal o ddifri’",
+   "known": "they’re still serious"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1488L01B03",
+   "from": "S1488L01",
+   "target": "maen nhw dal ar yr ochr arall",
+   "known": "they're still on the other side"
+  }
+ ],
+ "drafts": [],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dal",
+   "known": "hold",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "uses 'dal'",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dal y goriadau",
+   "known": "I’m holding the keys",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "uses 'dal'",
+   "moved": false
+  }
+ ]
+}

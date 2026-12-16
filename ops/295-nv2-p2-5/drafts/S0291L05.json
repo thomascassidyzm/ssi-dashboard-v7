@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0291L05",
+ "seed": 291,
+ "belt": "Brown",
+ "target": "tra",
+ "known": "while",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "tra dw i yn y swyddfa",
+   "known": "while I’m in the office",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tra mae hi’n sâl",
+   "known": "while she’s sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tra dan ni’n aros",
+   "known": "while we’re waiting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tra dach chi yn y dref",
+   "known": "while you’re in town",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tra dw i’n chwilio am y goriadau",
+   "known": "while I look for the keys",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "tra mae hi yn y swyddfa",
+   "known": "while she’s in the office",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"tra mae hi yn y swyddfa\" = \"while she’s in the office\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "tra",
+   "known": "while",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0291L05 \"tra\"; component S1440L03/c \"tra\"; component S1440L03C01 \"tra\"; lego S1512L03 \"tra\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0280L04",
+ "seed": 280,
+ "belt": "Brown",
+ "target": "o fewn",
+ "known": "inside",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0280L05B03",
+   "target": "o fewn y fynedfa",
+   "known": "inside the entrance",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "o fewn y siop",
+   "known": "inside the shop",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n aros o fewn y gwesty",
+   "known": "he’s waiting inside the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o fewn y tŷ",
+   "known": "inside the house",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n aros o fewn y siop",
+   "known": "she’s waiting inside the shop",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o fewn y gwesty",
+   "known": "inside the hotel",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "o fewn y fynedfa",
+   "known": "inside the entrance",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0280L05B03 \"o fewn y fynedfa\"; build S1498L05B02 \"o fewn y fynedfa\"",
+   "moved": true
+  }
+ ]
+}

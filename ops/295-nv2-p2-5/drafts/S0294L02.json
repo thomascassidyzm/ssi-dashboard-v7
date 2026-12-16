@@ -1,0 +1,89 @@
+{
+ "lego_id": "S0294L02",
+ "seed": 294,
+ "belt": "Brown",
+ "target": "ar eu pennau eu hunain",
+ "known": "on their own",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0312L03",
+  "target": "ar eu pennau eu hunain"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "maen nhw’n byw ar eu pennau eu hunain",
+   "known": "they live on their own",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw ar eu pennau eu hunain heno",
+   "known": "they’re on their own tonight",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydyn nhw ddim isio bod ar eu pennau eu hunain",
+   "known": "they don’t want to be on their own",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau i’r ddinas ar eu pennau eu hunain",
+   "known": "they both came to the city on their own",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n chwarae ar eu pennau eu hunain",
+   "known": "they’re playing on their own",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "daethon nhw ar eu pennau eu hunain",
+   "known": "they came on their own",
+   "fails": [
+    "untaught: daethon"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnaethon nhw adael ar eu pennau eu hunain",
+   "known": "they left on their own",
+   "fails": [
+    "already in the course or drafts (S0294L03B05): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnaethon nhw adael ar eu pennau eu hunain\" = \"they left on their own\": already in the course or drafts (S0294L03B05): reuse it as a move, or write a different phrase"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "ar eu pennau eu hunain",
+   "known": "on their own",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0294L02 \"ar eu pennau eu hunain\"; lego S1516L02 \"ar eu pennau eu hunain\"; component S1516L02/c \"ar eu pennau eu hunain\"",
+   "moved": false
+  }
+ ]
+}

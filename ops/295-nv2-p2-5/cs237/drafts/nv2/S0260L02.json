@@ -1,0 +1,77 @@
+{
+ "lego_id": "S0260L02",
+ "seed": 260,
+ "belt": "Purple",
+ "target": "iddi",
+ "known": "her",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0277L04",
+  "target": "iddi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio gofyn iddi",
+   "known": "I want to ask her",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ga i roi rhywbeth iddi?",
+   "known": "may I give her something?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ofyn iddi",
+   "known": "I’m going to ask her",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio rhoi rhywbeth iddi",
+   "known": "I want to give her something",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ofyn iddi hi heno",
+   "known": "I’m going to ask her tonight",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ddudes i wrthi",
+   "known": "I told her",
+   "fails": [
+    "does not contain the LEGO \"iddi\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rho fo iddi",
+   "known": "give it to her",
+   "fails": [
+    "untaught: rho"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

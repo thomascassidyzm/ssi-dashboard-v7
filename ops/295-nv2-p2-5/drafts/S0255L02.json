@@ -1,0 +1,55 @@
+{
+ "lego_id": "S0255L02",
+ "seed": 255,
+ "belt": "Purple",
+ "target": "’set ti’n gwybod",
+ "known": "if you knew",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0272L02",
+  "target": "’set ti’n gwybod"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "’set ti’n gwybod yr ateb, byddet ti’n deu’ ’tha fi",
+   "known": "if you knew the answer, you’d tell me",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "be’ fyddet ti’n gwneud ’set ti’n gwybod?",
+   "known": "what would you do if you knew?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’set ti’n gwybod, byddet ti’n helpu",
+   "known": "if you knew, you’d help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "’set ti’n gwybod beth ydy ei henw hi",
+   "known": "if you knew what her name is",
+   "fails": [
+    "untaught: henw"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

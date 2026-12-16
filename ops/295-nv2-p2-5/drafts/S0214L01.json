@@ -1,0 +1,137 @@
+{
+ "lego_id": "S0214L01",
+ "seed": 214,
+ "belt": "Purple",
+ "target": "y peth gorau",
+ "known": "the best thing",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna y peth gorau",
+   "known": "that’s the best thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "be’ ydy y peth gorau?",
+   "known": "what’s the best thing?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y peth gorau am heddiw",
+   "known": "the best thing about today",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y peth gorau i fi",
+   "known": "the best thing for me",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y peth gorau ydy siarad Cymraeg",
+   "known": "the best thing is to speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "y peth gorau am y dref",
+   "known": "the best thing about the town",
+   "fails": [
+    "untaught: dref"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "y peth gorau ydy bo’ ni efo’n gilydd",
+   "known": "the best thing is that we’re together",
+   "fails": [
+    "untaught: gilydd"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl mai hynna ydy y peth gorau",
+   "known": "I think that that’s the best thing",
+   "fails": [
+    "untaught: mai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dyna’r peth gorau",
+   "known": "that’s the best thing",
+   "fails": [
+    "does not contain the LEGO \"y peth gorau\" as whole words",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "be’ ydy y peth gorau?",
+   "known": "what is the best thing?",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl mai hynna ydy y peth gorau",
+   "known": "I think that that’s the best thing",
+   "fails": [
+    "untaught: mai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl mai hynna ydy y peth gorau",
+   "known": "I think that that’s the best thing",
+   "fails": [
+    "untaught: mai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "y peth gorau ydy siarad Cymraeg",
+   "known": "the best thing is to speak Welsh",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n meddwl mai hynna ydy y peth gorau\" = \"I think that that’s the best thing\": untaught: mai",
+  "\"y peth gorau ydy siarad Cymraeg\" = \"the best thing is to speak Welsh\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "y peth gorau",
+   "known": "the best thing",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0214L01 \"y peth gorau\"",
+   "moved": false
+  }
+ ]
+}

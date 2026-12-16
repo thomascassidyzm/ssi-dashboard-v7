@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0183L01",
+ "seed": 183,
+ "belt": "Purple",
+ "target": "digwydd",
+ "known": "to happen",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0189L01",
+  "target": "ddigwydd"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0184L01B05",
+   "from": "S0184L01",
+   "target": "maen nhw’n meddwl bo’ ni angen trafod be’ oedd yn digwydd",
+   "known": "they think that we need to discuss what was happening"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0184L01B03",
+   "from": "S0184L01",
+   "target": "gwybod be’ oedd yn digwydd",
+   "known": "to know what was happening"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0184L01B02",
+   "from": "S0184L01",
+   "target": "dw i isio gwybod be’ oedd yn digwydd",
+   "known": "I want to know what was happening"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0204L01U10",
+   "from": "S0204L01",
+   "target": "wnest ti wylio be’ oedd yn digwydd ar y teledu?",
+   "known": "did you watch what was happening on television?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae rhywbeth yn digwydd",
+   "known": "something is happening",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "be’ sy’n mynd i ddigwydd?",
+   "known": "what’s going to happen?",
+   "fails": [
+    "does not contain the LEGO \"digwydd\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio i hynna ddigwydd",
+   "known": "I don’t want that to happen",
+   "fails": [
+    "does not contain the LEGO \"digwydd\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

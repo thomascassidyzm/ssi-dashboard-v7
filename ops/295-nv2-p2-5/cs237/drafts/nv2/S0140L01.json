@@ -1,0 +1,100 @@
+{
+ "lego_id": "S0140L01",
+ "seed": 140,
+ "belt": "Blue",
+ "target": "maen nhw’n edrych",
+ "known": "they look",
+ "build": 2,
+ "use": 0,
+ "needB": 1,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0140L01",
+  "target": "maen nhw’n dishgwl"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "maen nhw’n edrych yn barod",
+   "known": "they look ready",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw’n dishgwl yn barod",
+    "known": "they look ready"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn dda",
+   "known": "they look good",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw’n dishgwl yn dda",
+    "known": "they look good"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ maen nhw’n edrych yn hapus",
+   "known": "I think they look happy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn hapus iawn rŵan",
+   "known": "they look very happy now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn ddiddorol iawn",
+   "known": "they look very interesting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn dda iawn",
+   "known": "they look very good",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn barod rŵan",
+   "known": "they look ready now",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"maen nhw’n edrych yn barod rŵan\" = \"they look ready now\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych fel llond llaw go iawn",
+   "known": "they look like a real handful",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw’n dishgwl fel llond llaw go iawn",
+    "known": "they look like a real handful"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0140 \"maen nhw’n edrych fel llond llaw go iawn\"",
+   "moved": false
+  }
+ ]
+}

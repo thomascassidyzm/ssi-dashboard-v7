@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0301L05",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "dyfalu",
+ "known": "guess",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0319L03",
+  "target": "dyfalu"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0302L02B06",
+   "from": "S0302L02",
+   "target": "mae'n anodd i weld yn hytrach na dyfalu",
+   "known": "it is hard to check instead of guessing"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1012L02B02",
+   "from": "S1012L02",
+   "target": "dw i’n trio dyfalu",
+   "known": "I’m trying to guess"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1012L02U05",
+   "from": "S1012L02",
+   "target": "fyddwn i ddim yn dyfalu os dw i ddim yn siŵr",
+   "known": "I wouldn’t guess if I’m not sure"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1012L02U07",
+   "from": "S1012L02",
+   "target": "dydy hi ddim yn licio dyfalu",
+   "known": "she doesn’t like to guess"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn licio dyfalu",
+   "known": "I don’t like guessing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

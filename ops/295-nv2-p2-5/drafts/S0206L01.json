@@ -1,0 +1,107 @@
+{
+ "lego_id": "S0206L01",
+ "seed": 206,
+ "belt": "Purple",
+ "target": "neu goffi",
+ "known": "or coffee",
+ "build": 8,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0214L01",
+  "target": "neu goffi"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0210L01B02",
+   "from": "S0210L01",
+   "target": "ddudest ti bo’ ti isio panad o de neu goffi?",
+   "known": "did you say that you wanted a cup of tea or coffee?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti isio te neu goffi?",
+   "known": "do you want tea or coffee?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti’n moyn te neu goffi?",
+    "known": "do you want tea or coffee?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "te neu goffi?",
+   "known": "tea or coffee?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "te neu goffi?",
+    "known": "tea or coffee?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio te neu goffi",
+   "known": "I want tea or coffee",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn te neu goffi",
+    "known": "I want tea or coffee"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i isio te neu goffi",
+   "known": "I wanted tea or coffee",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "panad o de neu goffi?",
+   "known": "a cup of tea or coffee?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mi fyddwn i’n licio te neu goffi",
+   "known": "I’d like tea or coffee",
+   "fails": [
+    "untaught: fyddwn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi isio te neu goffi?",
+   "known": "do you want tea or coffee?",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "panad o de neu goffi, plîs",
+   "known": "a cup of tea or coffee, please",
+   "fails": [
+    "untaught: plîs"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

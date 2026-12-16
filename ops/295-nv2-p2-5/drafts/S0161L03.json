@@ -1,0 +1,97 @@
+{
+ "lego_id": "S0161L03",
+ "seed": 161,
+ "belt": "Purple",
+ "target": "tydyn nhw?",
+ "known": "don’t they?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "maen nhw’n fywiog, tydyn nhw?",
+   "known": "they’re lively, aren’t they?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n llond llaw go iawn, tydyn nhw?",
+   "known": "they’re a real handful, aren’t they?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n siarad Cymraeg, tydyn nhw?",
+   "known": "they speak Welsh, don’t they?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n dysgu’n eitha’ cyflym, tydyn nhw?",
+   "known": "they learn fairly quickly, don’t they?",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "yn_rule_from": "maen nhw’n dysgu yn eitha’ cyflym, tydyn nhw?"
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn hapus iawn, tydyn nhw?",
+   "known": "they look very happy, don’t they?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn hapus, tydyn nhw?",
+   "known": "they look happy, don’t they?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn fywiog, tydyn nhw?",
+   "known": "they look lively, don’t they?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn dda, tydyn nhw?",
+   "known": "they look good, don’t they?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"maen nhw’n edrych yn dda, tydyn nhw?\" = \"they look good, don’t they?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "maen nhw’n tyfu i fyny mor gyflym, tydyn nhw?",
+   "known": "they grow up so quickly, don’t they?",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: seed S0161 \"maen nhw’n tyfu i fyny mor gyflym, tydyn nhw?\"",
+   "moved": false
+  }
+ ]
+}

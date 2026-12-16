@@ -1,0 +1,117 @@
+{
+ "lego_id": "S0264L04",
+ "seed": 264,
+ "belt": "Purple",
+ "target": "ffeithiau",
+ "known": "facts",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0281L04",
+  "target": "ffeithiau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna’r ffeithiau",
+   "known": "those are the facts",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gwybod y ffeithiau",
+   "known": "I want to know the facts",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy’r ffeithiau ddim yn newid",
+   "known": "the facts don’t change",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "be’ ydy’r ffeithiau?",
+   "known": "what are the facts?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr am y ffeithiau",
+   "known": "I’m not sure about the facts",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio gwybod y ffeithiau",
+   "known": "I want to know the facts",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dyna’r ffeithiau",
+   "known": "those are the facts",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod y ffeithiau",
+   "known": "I know the facts",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr am y ffeithiau",
+   "known": "I’m not sure about the facts",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod y ffeithiau",
+   "known": "I know the facts",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i ddim yn siŵr am y ffeithiau\" = \"I’m not sure about the facts\": duplicate Welsh; duplicate English",
+  "\"dw i’n gwybod y ffeithiau\" = \"I know the facts\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "ffeithiau",
+   "known": "facts",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0264L04 \"ffeithiau\"; lego S1472L04 \"ffeithiau\"",
+   "moved": false
+  }
+ ]
+}

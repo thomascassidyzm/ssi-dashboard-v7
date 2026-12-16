@@ -1,0 +1,47 @@
+{
+ "lego_id": "S0163L01",
+ "seed": 163,
+ "belt": "Purple",
+ "target": "hedfan",
+ "known": "to fly",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0168L01",
+  "target": "hedfan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae amser yn hedfan",
+   "known": "time flies",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae amser yn hedfan",
+    "known": "time flies"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n hedfan",
+   "known": "it flies",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae’n hedfan",
+    "known": "it flies"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

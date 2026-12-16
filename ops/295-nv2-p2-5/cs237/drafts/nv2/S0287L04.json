@@ -1,0 +1,92 @@
+{
+ "lego_id": "S0287L04",
+ "seed": 287,
+ "belt": "Brown",
+ "target": "blynyddoedd",
+ "known": "years",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0305L04",
+  "target": "blynyddoedd"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0290L03B07",
+   "from": "S0290L03",
+   "target": "rhai blynyddoedd",
+   "known": "several years"
+  },
+  {
+   "from": "cym_nv2_for_eng:S0287L05B01",
+   "target": "blynyddoedd yn ôl",
+   "known": "years ago",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di byw yma ers blynyddoedd",
+   "known": "I’ve lived here for years",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dros y blynyddoedd",
+   "known": "over the years",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o wedi byw yma ers blynyddoedd",
+   "known": "he’s lived here for years",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i wedi gweithio yno ers blynyddoedd",
+   "known": "I’ve worked there for years",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wedi gweithio yno ers blynyddoedd\" = \"I’ve worked there for years\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "blynyddoedd",
+   "known": "years",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0287L04 \"blynyddoedd\"; lego S1506L04 \"blynyddoedd\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "blynyddoedd yn ôl",
+   "known": "years ago",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0287L05B01 \"blynyddoedd yn ôl\"",
+   "moved": true
+  }
+ ]
+}

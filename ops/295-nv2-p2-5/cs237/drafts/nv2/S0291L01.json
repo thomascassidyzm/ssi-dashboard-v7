@@ -1,0 +1,97 @@
+{
+ "lego_id": "S0291L01",
+ "seed": 291,
+ "belt": "Brown",
+ "target": "fedri di?",
+ "known": "can you?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1150L01B02",
+   "from": "S1150L01",
+   "target": "ond fedri di ddeud wrtha i?",
+   "known": "but can you tell me?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fedri di helpu fi?",
+   "known": "can you help me?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedri di siarad Cymraeg?",
+   "known": "can you speak Welsh?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedri di ddod efo fi?",
+   "known": "can you come with me?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedri di helpu?",
+   "known": "can you help?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedri di agor y drws?",
+   "known": "can you open the door?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedri di nol y goriadau?",
+   "known": "can you fetch the keys?",
+   "fails": [
+    "already in the course or drafts (draft under S0291L06): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedri di ddod efo fi?",
+   "known": "can you come with me?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedri di ddod efo fi?\" = \"can you come with me?\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fedri di?",
+   "known": "can you?",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0291L01 \"fedri di?\"; component S1150L01/c \"fedri di?\"; component S1150L01C01 \"fedri di?\"; lego S1161L01 \"fedri di?\"; lego S1174L01 \"fedri di?\"; component S1174L01/c \"fedri di?\"; lego S1250L01 \"fedri di?\"; component S1250L01/c \"fedri di?\"; lego S1512L01 \"fedri di?\"; component S1512L01/c \"fedri di?\"",
+   "moved": false
+  }
+ ]
+}

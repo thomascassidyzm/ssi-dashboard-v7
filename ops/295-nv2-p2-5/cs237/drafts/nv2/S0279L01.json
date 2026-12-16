@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0279L01",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "mae hynna’n swnio",
+ "known": "that sounds",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1272L01",
+  "target": "mae hynny’n swno"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1272L02U06",
+   "from": "S1272L02",
+   "target": "mae hynna’n swnio fel ’na yn y Gymraeg",
+   "known": "that sounds like that in Welsh"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae hynna’n swnio yn dda",
+   "known": "that sounds good",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hynna’n swnio yn hawdd",
+   "known": "that sounds easy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hynna’n swnio fel her",
+   "known": "that sounds like a challenge",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hynna’n swnio fel problem",
+   "known": "that sounds like a problem",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

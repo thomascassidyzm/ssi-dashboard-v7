@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0301L06",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "dwedodd wrtha i",
+ "known": "told me",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dwedodd hi wrtha i",
+   "known": "she told me",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dwedodd o wrtha i ddoe",
+   "known": "he told me yesterday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dwedodd hi wrtha i am y babi newydd",
+   "known": "she told me about the new baby",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dwedodd o wrtha i fod o’n sâl",
+   "known": "he told me that he was sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dwedodd wrtha i ddoe",
+   "known": "told me yesterday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "hi ddwedodd wrtha i",
+   "known": "it was she who told me",
+   "fails": [
+    "does not contain the LEGO \"dwedodd wrtha i\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"hi ddwedodd wrtha i\" = \"it was she who told me\": does not contain the LEGO \"dwedodd wrtha i\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dwedodd wrtha i",
+   "known": "told me",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0301L06 \"dwedodd wrtha i\"",
+   "moved": false
+  }
+ ]
+}

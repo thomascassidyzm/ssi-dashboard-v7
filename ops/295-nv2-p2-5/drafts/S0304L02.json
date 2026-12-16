@@ -1,0 +1,101 @@
+{
+ "lego_id": "S0304L02",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "unrhyw un",
+ "known": "anyone",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0322L04",
+  "target": "unrhywun"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1531L02B01",
+   "from": "S1531L02",
+   "target": "unrhyw un sy’n sefyll",
+   "known": "anyone who is standing"
+  },
+  {
+   "from": "S1531L02",
+   "target": "dw i heb weld unrhyw un",
+   "known": "I haven’t seen anyone",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft",
+   "id": "cym_nv2_for_eng:S1531L02B04"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti’n nabod unrhyw un yn yr ardal hon?",
+   "known": "do you know anyone in this area?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ydy unrhyw un yn medru helpu?",
+   "known": "can anyone help?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes unrhyw un yma?",
+   "known": "is anyone here?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedr unrhyw un helpu?",
+   "known": "can anyone help?",
+   "fails": [
+    "untaught: fedr"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn nabod unrhyw un",
+   "known": "I don’t know anyone",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i ddim yn nabod unrhyw un\" = \"I don’t know anyone\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "unrhyw un",
+   "known": "anyone",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0304L02 \"unrhyw un\"; lego S1531L02 \"unrhyw un\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "dw i heb weld unrhyw un",
+   "known": "I haven’t seen anyone",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S1531L02B04 \"dw i heb weld unrhyw un\"",
+   "moved": true
+  }
+ ]
+}

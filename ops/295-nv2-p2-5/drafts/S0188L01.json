@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0188L01",
+ "seed": 188,
+ "belt": "Purple",
+ "target": "doeddan ni ddim yn gwybod",
+ "known": "we didn’t know",
+ "build": 9,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0194L01",
+  "target": "do’n ni ddim yn gwybod"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "doeddan ni ddim yn gwybod bo’ chi’n siarad Cymraeg",
+   "known": "we didn’t know that you spoke Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "do’n ni ddim yn gwybod bo’ chi’n siarad Cymraeg",
+    "known": "we didn’t know that you spoke Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "doeddan ni ddim yn gwybod be’ i ddeud",
+   "known": "we didn’t know what to say",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "doeddan ni ddim yn gwybod bo’ chi’n dod",
+   "known": "we didn’t know that you were coming",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "doeddan ni ddim yn gwybod be’ i ddeud",
+   "known": "we didn’t know what to say",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"doeddan ni ddim yn gwybod be’ i ddeud\" = \"we didn’t know what to say\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "doeddan ni ddim yn gwybod",
+   "known": "we didn’t know",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "do’n ni ddim yn gwybod",
+    "known": "we didn’t know"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: lego S0188L01 \"doeddan ni ddim yn gwybod\"",
+   "moved": false
+  }
+ ]
+}

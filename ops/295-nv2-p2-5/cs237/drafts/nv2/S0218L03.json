@@ -1,0 +1,86 @@
+{
+ "lego_id": "S0218L03",
+ "seed": 218,
+ "belt": "Purple",
+ "target": "bydd yn ofalus",
+ "known": "be careful",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0230L03",
+  "target": "bydd yn ofalus"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0219L02B01",
+   "from": "S0219L02",
+   "target": "bydd yn ofalus pan ti’n cerdded i mewn i’r dref heno",
+   "known": "be careful when you walk into town tonight"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0219L02B02",
+   "from": "S0219L02",
+   "target": "bydd yn ofalus pan ti’n cerdded i’r ysgol yfory",
+   "known": "be careful when you walk to school tomorrow"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "bydd yn ofalus rŵan",
+   "known": "be careful now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bydd yn ofalus efo’r plant",
+   "known": "be careful with the children",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bydd yn ofalus yfory",
+   "known": "be careful tomorrow",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bydd yn ofalus, os gwelwch yn dda",
+   "known": "be careful, please",
+   "fails": [
+    "untaught: gwelwch"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"bydd yn ofalus, os gwelwch yn dda\" = \"be careful, please\": untaught: gwelwch"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "bydd yn ofalus",
+   "known": "be careful",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "bydd yn ofalus",
+    "known": "be careful"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: lego S0218L03 \"bydd yn ofalus\"",
+   "moved": false
+  }
+ ]
+}

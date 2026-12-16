@@ -1,0 +1,89 @@
+{
+ "lego_id": "S0268L03",
+ "seed": 268,
+ "belt": "Purple",
+ "target": "dyna’r lleiaf",
+ "known": "it’s the least",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1479L01",
+  "target": "dyna’r lleiaf"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf fedra i wneud",
+   "known": "it’s the least I can do",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf fedrwn ni wneud",
+   "known": "it’s the least we can do",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf o’n i’n medru gwneud",
+   "known": "it’s the least I could do",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf dylen ni wneud",
+   "known": "it’s the least we should do",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf dw i angen",
+   "known": "it’s the least I need",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wel, dyna’r lleiaf",
+   "known": "well, it’s the least",
+   "fails": [
+    "untaught: wel"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf medra i wneud",
+   "known": "it’s the least I can do",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dyna’r lleiaf medra i wneud\" = \"it’s the least I can do\": duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf",
+   "known": "it’s the least",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0268L03 \"dyna’r lleiaf\"",
+   "moved": false
+  }
+ ]
+}

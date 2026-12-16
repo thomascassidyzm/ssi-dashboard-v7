@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0267L02",
+ "seed": 267,
+ "belt": "Purple",
+ "target": "ers",
+ "known": "since",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0284L02",
+  "target": "ers"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1146L02B04",
+   "from": "S1146L02",
+   "target": "ti ’di bod yn dysgu ers penwythnos diwetha’",
+   "known": "you've been learning since last weekend"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1477L01B01",
+   "from": "S1477L01",
+   "target": "yn sâl ers neithiwr",
+   "known": "sick since last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ers ddoe",
+   "known": "since yesterday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di bod yn sâl ers ddoe",
+   "known": "I’ve been sick since yesterday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ers y penwythnos",
+   "known": "since the weekend",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

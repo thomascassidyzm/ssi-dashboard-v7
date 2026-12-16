@@ -1,0 +1,60 @@
+{
+ "lego_id": "S1478L02",
+ "seed": 1478,
+ "belt": "Black",
+ "target": "calon mor garedig",
+ "known": "such a kind heart",
+ "build": 3,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i erioed ’di cyfarfod rhywun efo calon mor garedig",
+   "known": "I’ve never met someone with such a kind heart",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hi ddim yn hawdd ffeindio calon mor garedig",
+   "known": "it isn’t easy to find such a kind heart",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "calon mor garedig, a hi mor ifanc",
+   "known": "such a kind heart, and her so young",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae gynni hi calon mor garedig",
+   "known": "she has such a kind heart",
+   "fails": [
+    "untaught: gynni"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae calon mor garedig yn brin",
+   "known": "such a kind heart is rare",
+   "fails": [
+    "untaught: brin"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

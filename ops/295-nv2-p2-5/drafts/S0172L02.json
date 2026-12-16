@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0172L02",
+ "seed": 172,
+ "belt": "Purple",
+ "target": "ni",
+ "known": "us",
+ "build": 8,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0178L02",
+  "target": "ni"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0177L02B05",
+   "from": "S0177L02",
+   "target": "dan ni isio bod yn barod yfory",
+   "known": "we want to be ready tomorrow"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0186L01B03",
+   "from": "S0186L01",
+   "target": "bo’ nhw isio helpu ni",
+   "known": "that they wanted to help us"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0257L02U12",
+   "from": "S0257L02",
+   "target": "dach chi ’di clywed beth dan ni isio gwneud?",
+   "known": "have you heard what we want to do?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti isio dod efo ni?",
+   "known": "do you want to come with us?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw isio helpu ni",
+   "known": "they want to help us",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

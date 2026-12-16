@@ -1,0 +1,133 @@
+{
+ "lego_id": "S0280L03",
+ "seed": 280,
+ "belt": "Brown",
+ "target": "draw acw",
+ "known": "over there",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0298L04",
+  "target": "draw fanco"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1258L01B01",
+   "from": "S1258L01",
+   "target": "rhywun draw acw",
+   "known": "someone over there"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1258L01U01",
+   "from": "S1258L01",
+   "target": "wnes i gyfarfod rhywun draw acw neithiwr",
+   "known": "I met someone over there last night"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1460L03B03",
+   "from": "S1460L03",
+   "target": "siop draw acw",
+   "known": "a shop over there"
+  },
+  {
+   "from": "cym_nv2_for_eng:S1498L01B01",
+   "target": "mae o’n sefyll draw acw",
+   "known": "he’s standing over there",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’r siop draw acw",
+   "known": "the shop is over there",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r swyddfa draw acw",
+   "known": "the office is over there",
+   "fails": [
+    "untaught: swyddfa"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r drws draw acw",
+   "known": "the door is over there",
+   "fails": [
+    "untaught: drws"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n byw draw acw",
+   "known": "she lives over there",
+   "fails": [
+    "untaught: byw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n byw draw acw",
+   "known": "I live over there",
+   "fails": [
+    "untaught: byw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae fy nhŷ i draw acw",
+   "known": "my house is over there",
+   "fails": [
+    "untaught: nhŷ"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "edrych draw acw",
+   "known": "look over there",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae fy nhŷ i draw acw\" = \"my house is over there\": untaught: nhŷ",
+  "\"edrych draw acw\" = \"look over there\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "draw acw",
+   "known": "over there",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0280L03 \"draw acw\"; lego S1258L01 \"draw acw\"; lego S1307L02 \"draw acw\"; component S1307L02/c \"draw acw\"; lego S1389L02 \"draw acw\"; component S1389L02/c \"draw acw\"; lego S1498L03 \"draw acw\"; component S1498L03/c \"draw acw\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n sefyll draw acw",
+   "known": "he’s standing over there",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S1498L01B01 \"mae o’n sefyll draw acw\"",
+   "moved": true
+  }
+ ]
+}

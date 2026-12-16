@@ -1,0 +1,142 @@
+{
+ "lego_id": "S0265L03",
+ "seed": 265,
+ "belt": "Purple",
+ "target": "cynnig",
+ "known": "offer",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0282L04",
+  "target": "cynnig"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1327L02B02",
+   "from": "S1327L02",
+   "target": "dw i isio cynnig",
+   "known": "I want to offer"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1327L02U02",
+   "from": "S1327L02",
+   "target": "dw i ddim isio cynnig popeth",
+   "known": "I don’t want to offer everything"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1474L04U01",
+   "from": "S1474L04",
+   "target": "dw i ddim isio cynnig rhad ac am ddim",
+   "known": "I don’t want a free offer"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio cynnig rhywbeth",
+   "known": "I want to offer something",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o isio cynnig help",
+   "known": "he wants to offer help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hynna’n gynnig da",
+   "known": "that’s a good offer",
+   "fails": [
+    "does not contain the LEGO \"cynnig\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o’n gynnig da",
+   "known": "it’s a good offer",
+   "fails": [
+    "does not contain the LEGO \"cynnig\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio cynnig rhywbeth",
+   "known": "I want to offer something",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i gynnig",
+   "known": "I’m going to offer",
+   "fails": [
+    "does not contain the LEGO \"cynnig\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cynnig da",
+   "known": "a good offer",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o isio cynnig help",
+   "known": "he wants to offer help",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i gynnig",
+   "known": "I’m going to offer",
+   "fails": [
+    "does not contain the LEGO \"cynnig\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cynnig da",
+   "known": "a good offer",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae o isio cynnig help\" = \"he wants to offer help\": duplicate Welsh; duplicate English",
+  "\"dw i’n mynd i gynnig\" = \"I’m going to offer\": does not contain the LEGO \"cynnig\" as whole words",
+  "\"cynnig da\" = \"a good offer\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "cynnig",
+   "known": "offer",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0265L03 \"cynnig\"; lego S1327L02 \"cynnig\"; lego S1474L03 \"cynnig\"; component S1604L01/c \"gynnig\"; component S1604L01C02 \"gynnig\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "lego_id": "S0285L01",
+ "seed": 285,
+ "belt": "Brown",
+ "target": "dw i’n casau",
+ "known": "I hate",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0303L03",
+  "target": "mae’n gas ’da fi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n casau aros",
+   "known": "I hate waiting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau mynd ar goll",
+   "known": "I hate getting lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau dadlau",
+   "known": "I hate arguing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau bod yn sâl",
+   "known": "I hate being sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau colli",
+   "known": "I hate losing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n casau mynd ar goll",
+   "known": "I hate getting lost",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau’r ddinas",
+   "known": "I hate the city",
+   "fails": [
+    "does not contain the LEGO \"dw i’n casau\" as whole words",
+    "untaught: ddinas"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau dadlau",
+   "known": "I hate arguing",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau aros",
+   "known": "I hate waiting",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau’r tywydd",
+   "known": "I hate the weather",
+   "fails": [
+    "does not contain the LEGO \"dw i’n casau\" as whole words",
+    "untaught: tywydd"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n casau’r tywydd\" = \"I hate the weather\": does not contain the LEGO \"dw i’n casau\" as whole words; untaught: tywydd"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i’n casau",
+   "known": "I hate",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0285L01 \"dw i’n casau\"",
+   "moved": false
+  }
+ ]
+}

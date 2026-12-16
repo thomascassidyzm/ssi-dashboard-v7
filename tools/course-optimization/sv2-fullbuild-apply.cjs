@@ -72,7 +72,7 @@ function clipIndex(apis) {
   return ix;
 }
 
-function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../services/phrase-decomposer.cjs')) {
+function plan({ recs, marks, sv2, nv2, job = '209', ownAnyway = false }, dz = require('../../services/phrase-decomposer.cjs')) {
   const legos = legosOf(sv2), L = new Map(legos.map((l) => [l.lego_id, l]));
   const phrases = []; for (const l of legos) for (const p of l.basket_phrases || []) phrases.push({ ...p, _lego: l.lego_id });
   const P = new Map(phrases.map((p) => [p.id, p]));
@@ -133,11 +133,13 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
     const own = choice === 'own' || choice === 'option' ? parseOwn(mk.text) : null;
     if ((choice === 'own' || choice === 'option') && !own) { problems.push(`${it.id}: own wording "${mk.text}" is not "Welsh / English"`); continue; }
     const target = own ? own.target : it.draft.target, known = own ? own.known : it.draft.known, role = it.draft.role;
-    if (!contains(target, to.target_text)) { problems.push(`${it.id}: "${target}" does not contain ${to.lego_id} (${to.target_text})`); continue; }
+    // cs #295 (Aran 16 Dec): his own Welsh is applied exactly as written even when it no longer holds the LEGO's words
+    // (e.g. "dw i’n caru chdi" under 'yn caru'); with ownAnyway that is reported, not refused.
+    if (!contains(target, to.target_text)) { if (own && ownAnyway) notes.push(`${it.id} OWN-LACKS-LEGO "${target}" does not contain ${to.lego_id} (${to.target_text}) — applied as Aran wrote it`); else { problems.push(`${it.id}: "${target}" does not contain ${to.lego_id} (${to.target_text})`); continue; } }
     if (!contains(known, to.known_text)) notes.push(`${it.id} WARN English "${known}" does not contain "${to.known_text}" (Welsh does; reviewer accepted)`);
     if (basketKnown.get(to.lego_id).has(norm(known)) || basketTarget.get(to.lego_id).has(norm(target))) { problems.push(`${it.id}: already in ${to.lego_id}'s basket`); continue; }
     const dec = dz.decomposeAnchored(target, vocab, anchor, COURSE);
-    if (!(dec && dec.kind !== 'error' && dec.blocks)) { problems.push(`${it.id}: decomposer could not tile "${target}" from LEGOs taught by seed ${to.seed_number} (${dec && dec.kind})`); continue; }
+    if (!(dec && dec.kind !== 'error' && dec.blocks) && !(own && ownAnyway && dec && dec.blocks)) { problems.push(`${it.id}: decomposer could not tile "${target}" from LEGOs taught by seed ${to.seed_number} (${dec && dec.kind})`); continue; }
     const { newId, pos } = take(to.lego_id, role === 'build' ? 'B' : 'U');
     const row = { id: `${COURSE}:${newId}`, course_code: COURSE, seed_number: to.seed_number, lego_index: to.lego_index, known_text: known, target_text: target,
       position: pos, lego_position: legoPosition(known, to.known_text), phrase_role: role, status: 'released', introduce: true, version: 1,
@@ -187,7 +189,7 @@ async function main() {
   if (a._[0] === 'floor') { for (const r of floor(rd(a.sv2), a.belt)) console.log(`${r.lego} ${r.meets_3_5 ? 'MEETS' : 'SHORT'} ${r.build}b+${r.use}u  gate:${r.gate}  "${r.target}"`); return; }
   for (const k of ['belt', 'drafts', 'marks', 'sv2', 'nv2', 'out']) if (!a[k]) throw new Error(`missing --${k}`);
   const job = a.job || '209';
-  const p = plan({ recs: loadDrafts(a.drafts, a.belt), marks: rd(a.marks), sv2: rd(a.sv2), nv2: rd(a.nv2), job });
+  const p = plan({ recs: loadDrafts(a.drafts, a.belt), marks: rd(a.marks), sv2: rd(a.sv2), nv2: rd(a.nv2), job, ownAnyway: a['own-anyway'] === '1' });
   console.log(`${a.belt}: ${p.items} items, ${p.applied.length} to apply, ${p.skipped.length} skipped, ${p.pins.length} pins, ${p.ops.length} ops`);
   for (const n of p.notes) console.log('  ', n);
   for (const s of p.skipped) console.log('   skip', s);

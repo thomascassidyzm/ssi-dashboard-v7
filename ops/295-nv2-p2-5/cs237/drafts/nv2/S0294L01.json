@@ -1,0 +1,98 @@
+{
+ "lego_id": "S0294L01",
+ "seed": 294,
+ "belt": "Brown",
+ "target": "daeth y ddau",
+ "known": "they both came",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0295L01B01",
+   "target": "daeth y ddau efo’i gilydd",
+   "known": "they both came with each other",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "daeth y ddau i’r gwesty",
+   "known": "they both came to the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau i’r ddinas",
+   "known": "they both came to the city",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau i’r swyddfa heddiw",
+   "known": "they both came to the office today",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau i’r tŷ",
+   "known": "they both came to the house",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "daeth y ddau yn ôl",
+   "known": "they both came back",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau efo’i gilydd",
+   "known": "they both came together",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"daeth y ddau efo’i gilydd\" = \"they both came together\": duplicate Welsh"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "daeth y ddau",
+   "known": "they both came",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0294L01 \"daeth y ddau\"; lego S1516L01 \"daeth y ddau\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau efo’i gilydd",
+   "known": "they both came together",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: build S0295L01B01 \"daeth y ddau efo’i gilydd\"",
+   "moved": true
+  }
+ ]
+}

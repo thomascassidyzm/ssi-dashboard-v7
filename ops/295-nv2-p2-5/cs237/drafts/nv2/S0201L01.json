@@ -1,0 +1,94 @@
+{
+ "lego_id": "S0201L01",
+ "seed": 201,
+ "belt": "Purple",
+ "target": "aros amdanyn nhw",
+ "known": "to wait for them",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0207L03B05",
+   "from": "S0207L03",
+   "target": "dach chi ’di clywed bo’ ni isio aros amdanyn nhw?",
+   "known": "have you heard that we want to wait for them?"
+  },
+  {
+   "from": "cym_nv2_for_eng:S0202L01B01",
+   "target": "dylen ni aros amdanyn nhw",
+   "known": "we should wait for them",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dylwn i aros amdanyn nhw",
+   "known": "I should wait for them",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n aros amdanyn nhw",
+   "known": "I was waiting for them",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n hapus i aros amdanyn nhw",
+   "known": "we’re happy to wait for them",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i ddim isio aros amdanyn nhw",
+   "known": "I don’t want to wait for them",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pam dach chi’n aros amdanyn nhw?",
+   "known": "why are you waiting for them?",
+   "fails": [
+    "untaught: pam"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "awn ni ddim heb aros amdanyn nhw",
+   "known": "we won’t go without waiting for them",
+   "fails": [
+    "untaught: awn heb"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dylen ni aros amdanyn nhw",
+   "known": "we should wait for them",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0202L01B01 \"dylen ni aros amdanyn nhw\"",
+   "moved": true
+  }
+ ]
+}

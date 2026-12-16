@@ -1,0 +1,93 @@
+{
+ "lego_id": "S0066L03",
+ "seed": 66,
+ "belt": "Green",
+ "target": "sydd isio",
+ "known": "who wants",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0065L02",
+  "target": "sydd yn moyn"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y dyn sydd isio siarad efo chdi",
+   "known": "the man who wants to speak with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyn ifanc sydd isio dysgu sut i siarad Cymraeg",
+   "known": "a young man who wants to learn how to speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y dyn sydd isio dysgu Cymraeg",
+   "known": "the man who wants to learn Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyn ifanc sydd isio ymarfer",
+   "known": "a young man who wants to practise",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y dyn ifanc sydd isio siarad Cymraeg efo chdi",
+   "known": "the young man who wants to speak Welsh with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n nabod dyn sydd isio dysgu Cymraeg",
+   "known": "I know a man who wants to learn Welsh",
+   "fails": [
+    "untaught: nabod"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhywun sydd isio siarad Cymraeg",
+   "known": "someone who wants to speak Welsh",
+   "fails": [
+    "untaught: rhywun"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gen i frawd sydd isio dysgu",
+   "known": "I’ve got a brother who wants to learn",
+   "fails": [
+    "untaught: frawd"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhywun sydd isio helpu",
+   "known": "someone who wants to help",
+   "fails": [
+    "untaught: rhywun"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

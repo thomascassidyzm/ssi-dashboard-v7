@@ -1,0 +1,101 @@
+{
+ "lego_id": "S0108L01",
+ "seed": 108,
+ "belt": "Blue",
+ "target": "y pêl-droed",
+ "known": "the football",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0105L02",
+  "target": "y pêl-droed"
+ },
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0109L02B06",
+   "target": "wnest ti wylio’r pêl-droed?",
+   "known": "did you watch the football?",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio siarad am y pêl-droed",
+   "known": "I want to talk about the football",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn siarad am y pêl-droed",
+    "known": "I want to talk about the football"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n meddwl am y pêl-droed",
+   "known": "I was thinking about the football",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "o’n i’n meddwl am y pêl-droed",
+    "known": "I was thinking about the football"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hapus efo y pêl-droed",
+   "known": "I’m happy with the football",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gwylio y pêl-droed efo chdi",
+   "known": "I want to watch the football with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyt ti’n cofio’r pêl-droed?",
+   "known": "do you remember the football?",
+   "fails": [
+    "does not contain the LEGO \"y pêl-droed\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "does gen i ddim amser i’r pêl-droed",
+   "known": "I haven’t got time for the football",
+   "fails": [
+    "does not contain the LEGO \"y pêl-droed\" as whole words",
+    "untaught: does"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wyt ti’n cofio’r pêl-droed?\" = \"do you remember the football?\": does not contain the LEGO \"y pêl-droed\" as whole words",
+  "\"does gen i ddim amser i’r pêl-droed\" = \"I haven’t got time for the football\": does not contain the LEGO \"y pêl-droed\" as whole words; untaught: does"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "wnest ti wylio y pêl-droed?",
+   "known": "did you watch the football?",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0109L02B06 \"wnest ti wylio’r pêl-droed?\"",
+   "moved": true
+  }
+ ]
+}

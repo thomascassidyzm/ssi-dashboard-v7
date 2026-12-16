@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0227L01",
+ "seed": 227,
+ "belt": "Purple",
+ "target": "dod â",
+ "known": "to bring",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0239L01",
+  "target": "dod â"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0228L01B01",
+   "from": "S0228L01",
+   "target": "dach chi ’di clywed beth oeddan nhw isio dod â fo?",
+   "known": "have you heard what they wanted to bring?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dod â panad o de",
+   "known": "to bring a cup of tea",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dod â llyfr efo chdi",
+   "known": "to bring a book with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dod â fy chwaer i",
+   "known": "to bring my sister",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dod â fy chwaer i",
+    "known": "to bring my sister"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

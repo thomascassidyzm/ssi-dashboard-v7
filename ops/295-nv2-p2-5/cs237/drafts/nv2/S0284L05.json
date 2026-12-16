@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0284L05",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "yn hytrach nag",
+ "known": "instead of",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0302L05",
+  "target": "yn lle"
+ },
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0284L06B06",
+   "target": "yn hytrach nag i’r dde",
+   "known": "instead of to the right",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "yn hytrach nag aros",
+   "known": "instead of waiting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach nag eistedd",
+   "known": "instead of sitting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach nag ymddiried ynddoch chi",
+   "known": "instead of trusting you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach nag edrych",
+   "known": "instead of looking",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "yn hytrach nag i’r dde",
+   "known": "instead of to the right",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0284L06B06 \"yn hytrach nag i’r dde\"",
+   "moved": true
+  }
+ ]
+}

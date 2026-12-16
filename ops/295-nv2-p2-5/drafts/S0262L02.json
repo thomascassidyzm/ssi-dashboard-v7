@@ -1,0 +1,141 @@
+{
+ "lego_id": "S0262L02",
+ "seed": 262,
+ "belt": "Purple",
+ "target": "dydy hynna ddim yn",
+ "known": "that doesn’t",
+ "build": 2,
+ "use": 0,
+ "needB": 1,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0279L02",
+  "target": "so hynny’n"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1282L01B03",
+   "from": "S1282L01",
+   "target": "ond dydy hynna ddim yn well",
+   "known": "but that’s not better"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1469L02B03",
+   "from": "S1469L02",
+   "target": "dydy hynna ddim yn newid",
+   "known": "that doesn’t change"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dydy hynna ddim yn gweithio",
+   "known": "that doesn’t work",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hynna ddim yn golygu dim byd",
+   "known": "that doesn’t mean anything",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dydy hynna ddim yn helpu",
+   "known": "that doesn’t help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn deg",
+   "known": "that isn’t fair",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn hawdd",
+   "known": "that isn’t easy",
+   "fails": [
+    "untaught: hawdd",
+    "already in the course or drafts (S0270L02B03): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn wir",
+   "known": "that isn’t true",
+   "fails": [
+    "untaught: wir"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn golygu dim",
+   "known": "that doesn’t mean anything",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn ddiddorol",
+   "known": "that isn’t interesting",
+   "fails": [
+    "no build slot left"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn golygu dim",
+   "known": "that doesn’t mean anything",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn deg",
+   "known": "that isn’t fair",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn ddiddorol",
+   "known": "that isn’t interesting",
+   "fails": [
+    "no build slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dydy hynna ddim yn golygu dim\" = \"that doesn’t mean anything\": duplicate English",
+  "\"dydy hynna ddim yn deg\" = \"that isn’t fair\": duplicate Welsh; duplicate English",
+  "\"dydy hynna ddim yn ddiddorol\" = \"that isn’t interesting\": no build slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn",
+   "known": "that doesn’t",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0262L02 \"dydy hynna ddim yn\"; lego S1469L02 \"dydy hynna ddim yn\"",
+   "moved": false
+  }
+ ]
+}

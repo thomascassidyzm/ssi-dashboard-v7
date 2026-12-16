@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0014L01",
+ "seed": 14,
+ "belt": "Yellow",
+ "target": "dw i wedi dechrau",
+ "known": "I’ve started",
+ "build": 10,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0014L01",
+  "target": "dw i wedi dechrau"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0019L02U03",
+   "from": "S0019L02",
+   "target": "dw i wedi dechrau siarad Cymraeg",
+   "known": "I’ve started to speak Welsh"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0023L01B07",
+   "from": "S0023L01",
+   "target": "dw i wedi dechrau trio siarad Cymraeg",
+   "known": "I’ve started to try to speak Welsh"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0024L02B04",
+   "from": "S0024L02",
+   "target": "dw i wedi dechrau dysgu",
+   "known": "I’ve started learning"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0038L01B07",
+   "from": "S0038L01",
+   "target": "dw i wedi dechrau dysgu",
+   "known": "I’ve started to learn"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i wedi dechrau deud rhywbeth yn y Gymraeg",
+   "known": "I’ve started to say something in Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wedi dechrau dweud rhywbeth yn Gymraeg",
+    "known": "I’ve started to say something in Welsh"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

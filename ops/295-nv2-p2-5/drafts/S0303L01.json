@@ -1,0 +1,99 @@
+{
+ "lego_id": "S0303L01",
+ "seed": 303,
+ "belt": "Brown",
+ "target": "fedrwch chi gyd?",
+ "known": "can you all?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1529L01",
+  "target": "allwch chi i gyd?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd weld?",
+   "known": "can you all see?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd glywed?",
+   "known": "can you all hear?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd ddod fory?",
+   "known": "can you all come tomorrow?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd aros munud?",
+   "known": "can you all wait a minute?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd helpu?",
+   "known": "can you all help?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd weld?",
+   "known": "can you all see?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd glywed?",
+   "known": "can you all hear?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd aros?",
+   "known": "can you all wait?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedrwch chi gyd aros?\" = \"can you all wait?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fedrwch chi gyd?",
+   "known": "can you all?",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0303L01 \"fedrwch chi gyd?\"; lego S1529L01 \"fedrwch chi gyd?\"; lego S1659L01 \"fedrwch chi gyd?\"; component S1659L01/c \"fedrwch chi gyd?\"",
+   "moved": false
+  }
+ ]
+}

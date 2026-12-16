@@ -1,0 +1,38 @@
+{
+ "lego_id": "S1497L02",
+ "seed": 1497,
+ "belt": "Black",
+ "target": "fel bod angen i ti",
+ "known": "as though you need",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n swnio fel bod angen i ti gysgu",
+   "known": "it sounds as though you need to sleep",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n swnio fel bod angen i ti orffwys",
+   "known": "it sounds as though you need to rest",
+   "fails": [
+    "untaught: orffwys"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

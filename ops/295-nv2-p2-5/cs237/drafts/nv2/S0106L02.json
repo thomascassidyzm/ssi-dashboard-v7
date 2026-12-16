@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0106L02",
+ "seed": 106,
+ "belt": "Blue",
+ "target": "am dipyn",
+ "known": "a bit",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio ymlacio am dipyn",
+   "known": "I want to relax for a while",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n siarad efo ychydig o ffrindiau am dipyn",
+   "known": "I was speaking with a few friends for a while",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di bod yn dysgu Cymraeg am dipyn",
+   "known": "I’ve been learning Welsh for a while",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ymlacio am dipyn ddydd Gwener",
+   "known": "I relaxed for a while on Friday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedri di aros am dipyn?",
+   "known": "could you wait for a while?",
+   "fails": [
+    "untaught: aros"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedri di aros am dipyn?\" = \"could you wait for a while?\": untaught: aros"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}
