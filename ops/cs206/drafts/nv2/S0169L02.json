@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0169L02",
+ "seed": 169,
+ "belt": "Purple",
+ "target": "gweithio adre",
+ "known": "working at home",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0175L02",
+  "target": "gweithio gytre"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n licio gweithio adre",
+   "known": "I like working at home",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n hoffi gweithio gytre",
+    "known": "I like working at home"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy mam yn gweithio adre",
+   "known": "my mother works at home",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae fy mam i’n gweithio gytre",
+    "known": "my mother works at home"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gweithio adre heddiw",
+   "known": "I’m working at home today",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n gweithio gytre heddiw",
+    "known": "I’m working at home today"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n gweithio adre y dyddiau hyn",
+   "known": "he’s working at home these days",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ma fe’n gweithio gytre y dyddiau ’ma",
+    "known": "he’s working at home these days"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

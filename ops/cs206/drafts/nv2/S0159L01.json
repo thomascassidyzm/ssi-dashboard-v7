@@ -1,0 +1,81 @@
+{
+ "lego_id": "S0159L01",
+ "seed": 159,
+ "belt": "Purple",
+ "target": "fel athrawes",
+ "known": "as a teacher",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0163L01",
+  "target": "fel athrawes"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae fy mam yn gweithio fel athrawes",
+   "known": "my mother works as a teacher",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae fy mam i’n gweithio fel athrawes",
+    "known": "my mother works as a teacher"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy chwaer yn gweithio fel athrawes",
+   "known": "my sister works as a teacher",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae fy chwaer i’n gweithio fel athrawes",
+    "known": "my sister works as a teacher"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gweithio fel athrawes",
+   "known": "I want to work as a teacher",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn gweithio fel athrawes",
+    "known": "I want to work as a teacher"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi ’di bod yn gweithio fel athrawes am dipyn",
+   "known": "she’s been working as a teacher for a while",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "liciwn i weithio fel athrawes",
+   "known": "I’d like to work as a teacher",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hi’n gweithio fel athrawes",
+   "known": "she works as a teacher",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0154L01",
+ "seed": 154,
+ "belt": "Purple",
+ "target": "ein plant ni",
+ "known": "our children",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0158L01",
+  "target": "ein plant ni"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0154L02B03",
+   "from": "S0154L02",
+   "target": "mae ein plant ni yn barod",
+   "known": "our children are ready"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "weles i ein plant ni ddoe",
+   "known": "I saw our children yesterday",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "weles i ein plant ni ddoe",
+    "known": "I saw our children yesterday"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "lle mae ein plant ni?",
+   "known": "where are our children?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ble mae ein plant ni?",
+    "known": "where are our children?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n aros am ein plant ni",
+   "known": "I’m waiting for our children",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n aros am ein plant ni",
+    "known": "I’m waiting for our children"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n nabod ein plant ni",
+   "known": "they know our children",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "maen nhw’n nabod ein plant ni",
+    "known": "they know our children"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

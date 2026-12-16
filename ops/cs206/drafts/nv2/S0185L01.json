@@ -1,0 +1,57 @@
+{
+ "lego_id": "S0185L01",
+ "seed": 185,
+ "belt": "Purple",
+ "target": "ddudon nhw wrthon ni",
+ "known": "they told us",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1211L02",
+  "target": "ddwedon nhw wrthon ni"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0186L01B07",
+   "from": "S0186L01",
+   "target": "ddudon nhw wrthon ni bo’ nhw isio helpu",
+   "known": "they told us that they wanted to help"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1211L02B02",
+   "from": "S1211L02",
+   "target": "ond ddudon nhw wrthon ni",
+   "known": "but they told us"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1211L02U02",
+   "from": "S1211L02",
+   "target": "ddudon nhw wrthon ni be’ ddudodd o",
+   "known": "they told us what he said"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ddudon nhw wrthon ni bo’ nhw’n barod",
+   "known": "they told us that they were ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddudon nhw wrthon ni be’ oedd yn mynd i ddigwydd",
+   "known": "they told us what was going to happen",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

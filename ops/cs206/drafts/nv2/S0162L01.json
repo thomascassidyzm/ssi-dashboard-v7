@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0162L01",
+ "seed": 162,
+ "belt": "Purple",
+ "target": "mae’n mynd heibio",
+ "known": "it goes past",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0167L01",
+  "target": "mae’n mynd heibio"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n mynd heibio mor araf",
+   "known": "it goes past so slowly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae’n mynd heibio mor araf",
+    "known": "it goes past so slowly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd heibio yn eitha’ cyflym",
+   "known": "it goes past fairly quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae’n mynd heibio yn eitha’ clou",
+    "known": "it goes past fairly quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod, mae’n mynd heibio mor gyflym",
+   "known": "I know, it goes past so quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n gwybod, mae’n mynd heibio mor glou",
+    "known": "I know, it goes past so quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd heibio, tydy?",
+   "known": "it goes past, doesn’t it?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae’n mynd heibio, on’d yw e?",
+    "known": "it goes past, doesn’t it?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "weithiau mae’n mynd heibio yn araf",
+   "known": "sometimes it goes past slowly",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
