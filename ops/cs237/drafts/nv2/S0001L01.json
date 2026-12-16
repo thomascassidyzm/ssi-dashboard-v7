@@ -1,0 +1,51 @@
+{
+ "lego_id": "S0001L01",
+ "seed": 1,
+ "belt": "White",
+ "target": "dw i isio",
+ "known": "I want",
+ "build": 0,
+ "use": 0,
+ "needB": 3,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0001L01",
+  "target": "dw i’n moyn"
+ },
+ "moves": [],
+ "drafts": [],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 2,
+  "use": 4
+ },
+ "cs237_removed": [
+  {
+   "role": "build",
+   "target": "dw i isio siarad",
+   "known": "I want to speak",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn siarad",
+    "known": "I want to speak"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: build S0001L02B01 \"dw i isio siarad\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio siarad Cymraeg",
+   "known": "I want to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn siarad Cymraeg",
+    "known": "I want to speak Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0001 \"dw i isio siarad Cymraeg\"",
+   "moved": false
+  }
+ ]
+}

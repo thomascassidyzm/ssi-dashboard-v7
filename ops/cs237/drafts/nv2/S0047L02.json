@@ -1,0 +1,93 @@
+{
+ "lego_id": "S0047L02",
+ "seed": 47,
+ "belt": "Green",
+ "target": "yn araf",
+ "known": "slowly",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0044L02",
+  "target": "yn araf"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fedri di siarad yn araf?",
+   "known": "could you speak slowly?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "allet ti siarad yn araf?",
+    "known": "could you speak slowly?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dysgu yn araf",
+   "known": "I’m learning slowly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n dysgu yn araf",
+    "known": "I’m learning slowly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ymarfer yn araf",
+   "known": "to practise slowly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ymarfer yn araf",
+    "known": "to practise slowly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio siarad yn araf",
+   "known": "I’m trying to speak slowly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio siarad yn araf",
+    "known": "I’m trying to speak slowly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti isio i mi siarad yn araf?",
+   "known": "do you want me to speak slowly?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti’n moyn i fi siarad yn araf?",
+    "known": "do you want me to speak slowly?"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedri di ddeud o eto yn araf?",
+   "known": "could you say it again slowly?",
+   "fails": [
+    "untaught: o",
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedri di ddeud o eto yn araf?\" = \"could you say it again slowly?\": untaught: o; duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

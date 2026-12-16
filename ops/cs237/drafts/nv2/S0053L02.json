@@ -1,0 +1,62 @@
+{
+ "lego_id": "S0053L02",
+ "seed": 53,
+ "belt": "Green",
+ "target": "dallt",
+ "known": "to understand",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0135L01B01",
+   "from": "S0135L01",
+   "target": "a dw i isio trio dallt be’ ddudest ti",
+   "known": "and I want to try to understand what you said"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os dw i’n dallt",
+   "known": "I’m not sure if I understand",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim dallt be’ ddudest ti",
+   "known": "I can’t understand what you said",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dallt rŵan",
+   "known": "I understand now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnes i ddim dallt",
+   "known": "I didn’t understand",
+   "fails": [
+    "untaught: wnes"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnes i ddim dallt\" = \"I didn’t understand\": untaught: wnes"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

@@ -1,0 +1,88 @@
+{
+ "lego_id": "S0286L05",
+ "seed": 286,
+ "belt": "Brown",
+ "target": "cael fy ngadael",
+ "known": "get left",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1505L02B01",
+   "from": "S1505L02",
+   "target": "cael fy ngadael draw acw",
+   "known": "get left over there"
+  },
+  {
+   "from": "cym_nv2_for_eng:S1505L02B02",
+   "target": "dw i ddim isio cael fy ngadael",
+   "known": "I don’t want to get left",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n casau cael fy ngadael",
+   "known": "I hate getting left",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel na fydda i’n cael fy ngadael yn y gwesty",
+   "known": "so that I don’t get left in the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o’n i’n arfer cael fy ngadael",
+   "known": "I used to get left",
+   "fails": [
+    "untaught: arfer"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fel na fydda i’n cael fy ngadael yn y gwesty",
+   "known": "so that I don’t get left in the hotel",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "cael fy ngadael",
+   "known": "get left",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0286L05 \"cael fy ngadael\"; lego S1505L02 \"cael fy ngadael\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio cael fy ngadael",
+   "known": "I don’t want to get left",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S1505L02B02 \"dw i ddim isio cael fy ngadael\"",
+   "moved": true
+  }
+ ]
+}

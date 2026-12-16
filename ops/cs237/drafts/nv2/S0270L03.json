@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0270L03",
+ "seed": 270,
+ "belt": "Purple",
+ "target": "dydy hi ddim",
+ "known": "it’s not",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0286L04",
+  "target": "dyw e ddim"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1066L01B01",
+   "from": "S1066L01",
+   "target": "dydy hi ddim fel hyn",
+   "known": "it’s not like this"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1066L01U06",
+   "from": "S1066L01",
+   "target": "dydy hi ddim fel hyn yn y Gymraeg",
+   "known": "it’s not like this in Welsh"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dydy hi ddim yn sâl",
+   "known": "she’s not sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hi ddim yn hawdd",
+   "known": "it’s not easy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hi ddim yn hapus",
+   "known": "she’s not happy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dydy hi ddim yma",
+   "known": "she’s not here",
+   "fails": [
+    "untaught: yma"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dydy hi ddim yn barod",
+   "known": "she’s not ready",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

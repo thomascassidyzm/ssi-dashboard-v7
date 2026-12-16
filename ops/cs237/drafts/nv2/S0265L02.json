@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0265L02",
+ "seed": 265,
+ "belt": "Purple",
+ "target": "rhad ac am ddim",
+ "known": "free",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0282L03",
+  "target": "am ddim"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1474L04B01",
+   "from": "S1474L04",
+   "target": "rhad ac am ddim heno",
+   "known": "free tonight"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae o’n rhad ac am ddim",
+   "known": "it’s free",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim yn rhad ac am ddim",
+   "known": "it isn’t free",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ydy o’n rhad ac am ddim?",
+   "known": "is it free?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "rhad ac am ddim",
+   "known": "free",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0265L02 \"rhad ac am ddim\"; lego S1474L04 \"rhad ac am ddim\"",
+   "moved": false
+  }
+ ]
+}

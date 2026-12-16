@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0304L01",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "yn wir",
+ "known": "true",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S1165L04B01",
+   "target": "os ydy o’n wir",
+   "known": "if it’s true",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae o yn wir",
+   "known": "it’s true",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn meddwl fod o yn wir",
+   "known": "I don’t think it’s true",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "yn wir",
+   "known": "true",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0304L01 \"yn wir\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "ydy o yn wir?",
+   "known": "is it true?",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: lego S1165L04 \"ydy o’n wir\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "os ydy o yn wir",
+   "known": "if it’s true",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S1165L04B01 \"os ydy o’n wir\"",
+   "moved": true
+  }
+ ]
+}

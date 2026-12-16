@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0284L04",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "i’r chwith",
+ "known": "to the left",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0302L04",
+  "target": "i’r chwith"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1502L03B01",
+   "from": "S1502L03",
+   "target": "achos iddi droi i’r chwith",
+   "known": "because she turned to the left"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "tro i’r chwith",
+   "known": "turn left",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i’r chwith",
+   "known": "I’m going to the left",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "i’r chwith o’r fynedfa",
+   "known": "to the left of the entrance",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "i’r chwith",
+   "known": "to the left",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0284L04 \"i’r chwith\"; component S1359L02/c \"i’r chwith\"; component S1359L02C02 \"i’r chwith\"",
+   "moved": false
+  }
+ ]
+}

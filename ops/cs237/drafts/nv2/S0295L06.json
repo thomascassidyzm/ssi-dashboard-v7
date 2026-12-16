@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0295L06",
+ "seed": 295,
+ "belt": "Brown",
+ "target": "yr un",
+ "known": "the same",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0313L04",
+  "target": "yr un"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dan ni’n byw yn yr un ardal",
+   "known": "we live in the same area",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yr un gwesty",
+   "known": "the same hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n gweithio yn yr un swyddfa",
+   "known": "we work in the same office",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yr un llyfr",
+   "known": "the same book",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "yr un amser",
+   "known": "the same time",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "yr un peth",
+   "known": "the same thing",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: lego S0117L03 \"yr un peth\"; lego S1243L02 \"yr un peth\"; component S1243L02/c \"yr un peth\"; component S1143L01/c \"’r un peth\"; component S1143L01C02 \"’r un peth\"",
+   "moved": false
+  }
+ ]
+}

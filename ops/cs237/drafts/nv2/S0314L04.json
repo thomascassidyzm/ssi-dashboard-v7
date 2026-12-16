@@ -1,0 +1,98 @@
+{
+ "lego_id": "S0314L04",
+ "seed": 314,
+ "belt": "Brown",
+ "target": "yn dawel",
+ "known": "quiet",
+ "build": 0,
+ "use": 0,
+ "needB": 3,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "bod yn dawel",
+   "known": "to be quiet",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae’r swyddfa yn dawel heddiw",
+   "known": "the office is quiet today",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw yn dawel iawn",
+   "known": "they’re very quiet",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r ddinas yn dawel yn y bore",
+   "known": "the city is quiet in the morning",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "yn dawel bach",
+   "known": "quietly",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi wastad yn dawel",
+   "known": "she’s always quiet",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ydy hi yn dawel yn fan hyn?",
+   "known": "is it quiet here?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "build",
+   "target": "mae’n dawel",
+   "known": "it’s quiet",
+   "fails": [
+    "does not contain the LEGO \"yn dawel\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pam wyt ti mor dawel?",
+   "known": "why are you so quiet?",
+   "fails": [
+    "does not contain the LEGO \"yn dawel\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "build",
+   "target": "yn dawel",
+   "known": "quiet",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0314L04 \"yn dawel\"",
+   "moved": false
+  }
+ ]
+}

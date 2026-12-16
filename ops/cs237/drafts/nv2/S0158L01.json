@@ -1,0 +1,66 @@
+{
+ "lego_id": "S0158L01",
+ "seed": 158,
+ "belt": "Purple",
+ "target": "mab",
+ "known": "a son",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ein mab ni",
+   "known": "our son",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae ein mab ni yn bymtheg",
+   "known": "our son is fifteen",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "lle mae ein mab ni?",
+   "known": "where’s our son?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni ddim yn gweld ein mab ni yn aml",
+   "known": "we don’t see our son often",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ein mab ni ydy’r hynaf",
+   "known": "our son is the oldest",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae ein mab ni’n byw yng Nghaerdydd",
+   "known": "our son lives in Cardiff",
+   "fails": [
+    "untaught: byw yng nghaerdydd"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

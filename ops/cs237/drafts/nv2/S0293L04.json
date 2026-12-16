@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0293L04",
+ "seed": 293,
+ "belt": "Brown",
+ "target": "y flwyddyn newydd",
+ "known": "the new year",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1515L02",
+  "target": "y flwyddyn newydd"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1515L01B02",
+   "from": "S1515L01",
+   "target": "tan y flwyddyn newydd",
+   "known": "until the new year"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1515L01U05",
+   "from": "S1515L01",
+   "target": "dw i ddim isio symud tan y flwyddyn newydd",
+   "known": "I don’t want to move until the new year"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ar ôl y flwyddyn newydd",
+   "known": "after the new year",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i’r ddinas ar ôl y flwyddyn newydd",
+   "known": "I’m going to the city after the new year",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "y flwyddyn newydd",
+   "known": "the new year",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0293L04 \"y flwyddyn newydd\"; lego S1515L01 \"y flwyddyn newydd\"",
+   "moved": false
+  }
+ ]
+}

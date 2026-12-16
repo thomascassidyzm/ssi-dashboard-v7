@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0280L05",
+ "seed": 280,
+ "belt": "Brown",
+ "target": "y fynedfa",
+ "known": "the entrance",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0281L01B04",
+   "from": "S0281L01",
+   "target": "ar ei ben ei hun yn agos at y fynedfa",
+   "known": "on his own near the entrance"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1498L05B01",
+   "from": "S1498L05",
+   "target": "y fynedfa draw acw",
+   "known": "the entrance over there"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1498L05U05",
+   "from": "S1498L05",
+   "target": "wnes i gyfarfod rhywun o fewn y fynedfa neithiwr",
+   "known": "I met someone inside the entrance last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae o’n sefyll wrth y fynedfa",
+   "known": "he’s standing by the entrance",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "y fynedfa",
+   "known": "the entrance",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0280L05 \"y fynedfa\"; lego S1498L05 \"y fynedfa\"",
+   "moved": false
+  }
+ ]
+}

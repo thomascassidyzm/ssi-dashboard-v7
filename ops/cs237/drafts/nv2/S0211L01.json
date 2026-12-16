@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0211L01",
+ "seed": 211,
+ "belt": "Purple",
+ "target": "gofyn i ti",
+ "known": "to ask you",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0056L02",
+  "target": "gofyn i ti"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0256L02U12",
+   "from": "S0256L02",
+   "target": "ddudodd hi bo’ hi angen gofyn rhywbeth i ti heddiw",
+   "known": "she said that she needed to ask you something today"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "o’n i isio gofyn i ti",
+   "known": "I wanted to ask you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen gofyn i ti",
+   "known": "I need to ask you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ofyn i ti",
+   "known": "I’m going to ask you",
+   "fails": [
+    "does not contain the LEGO \"gofyn i ti\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "gofyn i ti",
+   "known": "to ask you",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "gofyn i ti",
+    "known": "to ask you"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: lego S0059L02 \"gofyn i ti\"; lego S0211L01 \"gofyn i ti\"; lego S1208L02 \"gofyn i ti\"; component S1208L02/c \"gofyn i ti\"; lego S1223L02 \"ofyn i ti\"; component S1223L02/c \"ofyn i ti\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gofyn i ti",
+   "known": "I want to ask you",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: build S0059L02B01 \"dw i isio gofyn i ti\"",
+   "moved": false
+  }
+ ]
+}

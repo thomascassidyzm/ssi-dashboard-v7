@@ -1,0 +1,94 @@
+{
+ "lego_id": "S0006L02",
+ "seed": 6,
+ "belt": "White",
+ "target": "cofio",
+ "known": "to remember",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0006L02",
+  "target": "cofio"
+ },
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0006L03B02",
+   "target": "dw i’n trio cofio sut i siarad Cymraeg",
+   "known": "I’m trying to remember how to speak Welsh",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio cofio sut i siarad Cymraeg",
+   "known": "I want to remember how to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn cofio sut i siarad Cymraeg",
+    "known": "I want to remember how to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio cofio sut i ymarfer siarad",
+   "known": "I’m trying to remember how to practise speaking",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio cofio sut i ymarfer siarad",
+    "known": "I’m trying to remember how to practise speaking"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio cofio sut i siarad Cymraeg",
+   "known": "I’m going to try to remember how to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i drio cofio sut i siarad Cymraeg",
+    "known": "I’m going to try to remember how to speak Welsh"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i siarad Cymraeg",
+   "known": "I can’t remember how to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio sut i siarad Cymraeg",
+    "known": "I can’t remember how to speak Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0006 \"fedra i ddim cofio sut i siarad Cymraeg\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio cofio sut i siarad Cymraeg",
+   "known": "I’m trying to remember how to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio cofio sut i siarad Cymraeg",
+    "known": "I’m trying to remember how to speak Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: build S0006L03B02 \"dw i’n trio cofio sut i siarad Cymraeg\"",
+   "moved": true
+  }
+ ]
+}

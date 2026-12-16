@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0157L02",
+ "seed": 157,
+ "belt": "Purple",
+ "target": "y dyddiau hyn",
+ "known": "day",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n darllen mwy y dyddiau hyn",
+   "known": "I read more these days",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n gweithio adre y dyddiau hyn",
+   "known": "I’m working at home these days",
+   "fails": [
+    "untaught: adre"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n brysur iawn y dyddiau hyn",
+   "known": "I’m very busy these days",
+   "fails": [
+    "untaught: brysur"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dan ni ddim yn gweld nhw yn aml y dyddiau hyn",
+   "known": "we don’t see them often these days",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: seed S0157 \"dan ni ddim yn gweld nhw’n aml y dyddiau hyn\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "lego_id": "S0005L01",
+ "seed": 5,
+ "belt": "White",
+ "target": "ymarfer siarad",
+ "known": "to practise speaking",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0005L01",
+  "target": "ymarfer siarad"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0012L01B04",
+   "from": "S0012L01",
+   "target": "dw i’n mynd i ymarfer siarad Cymraeg",
+   "known": "I’m going to practise speaking Welsh"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n trio ymarfer siarad Cymraeg",
+   "known": "I’m trying to practise speaking Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio ymarfer siarad Cymraeg",
+    "known": "I’m trying to practise speaking Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio ymarfer siarad Cymraeg",
+   "known": "I’m going to try to practise speaking Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i drio ymarfer siarad Cymraeg",
+    "known": "I’m going to try to practise speaking Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio ymarfer siarad Cymraeg",
+   "known": "I want to practise speaking Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn ymarfer siarad Cymraeg",
+    "known": "I want to practise speaking Welsh"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i isio trio ymarfer siarad Cymraeg",
+   "known": "I want to try to practise speaking Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn trio ymarfer siarad Cymraeg",
+    "known": "I want to try to practise speaking Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0005 \"dw i isio trio ymarfer siarad Cymraeg\"",
+   "moved": false
+  }
+ ]
+}

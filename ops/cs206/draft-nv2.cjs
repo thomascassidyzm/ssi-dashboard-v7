@@ -21,7 +21,12 @@ const { checkVocabViolations } = require('../../services/course-builder/lib/vali
 const MIN = { build: 3, use: 5 };
 const BELTS = [['White',1,7],['Yellow',8,19],['Orange',20,39],['Green',40,79],['Blue',80,149],['Purple',150,279],['Brown',280,399],['Black',400,1e9]];
 const band = (n) => BELTS.find(([, a, b]) => n >= a && n <= b)[0];
-const OUT = path.join(__dirname, 'drafts', 'nv2');
+const OUT = process.env.NV2_OUT || path.join(__dirname, 'drafts', 'nv2');
+// cs #237 fix: the gate was blind to every row outside the LEGO's own basket, so drafts repeated seed sentences,
+// other LEGOs and other baskets (White: 13 of 40). Now every Welsh row in the course (seeds, LEGOs, components,
+// baskets) and every other kept draft is checked, exact and near (mutation/contraction-insensitive, norm.cjs),
+// and 'dal' is banned (Aran 16 Dec).
+const NORM = require('../cs237/norm.cjs');
 fs.mkdirSync(OUT, { recursive: true });
 const [sPath, nPath, rPath, ...onlyBelts] = process.argv.slice(2);
 const load = (p) => { const d = JSON.parse(fs.readFileSync(p, 'utf8')); const ls = []; for (const s of d.seeds) for (const l of s.legos || []) ls.push({ ...l, seed_number: l.seed_number ?? s.seed_number }); return { d, ls }; };
@@ -43,6 +48,12 @@ const northByKnown = new Map(); for (const l of NV.ls) if (l.is_new) { const k =
 // every recorded sv2 phrase, for register examples
 const allPhrases = []; for (const l of sorted) if (l.is_new) for (const p of l.basket_phrases) if (p.phrase_role !== 'component') allPhrases.push({ k: key(l), p });
 
+const courseEx = new Map(), courseNr = new Map();
+const addC = (t, id) => { if (!t) return; if (!courseEx.has(NORM.exact(t))) courseEx.set(NORM.exact(t), id); if (!courseNr.has(NORM.near(t))) courseNr.set(NORM.near(t), id); };
+for (const s of S.d.seeds) { addC(s.target_text, `seed ${s.seed_number}`); for (const l of s.legos || []) { addC(l.target_text, `LEGO ${l.lego_id}`);
+  for (const c of l.components || []) addC(c.target, `component of ${l.lego_id}`); for (const p of l.basket_phrases || []) addC(p.target_text, p.id.split(':')[1]); } }
+function draftsElsewhere(exceptId) { const m = new Map(); for (const f of fs.readdirSync(OUT)) { if (!f.endsWith('.json') || f === `${exceptId}.json`) continue;
+  const r = JSON.parse(fs.readFileSync(path.join(OUT, f), 'utf8')); for (const d of r.drafts || []) m.set(NORM.near(d.target), `draft under ${r.lego_id}`); } return m; }
 const vocabCache = new Map();
 function vocabFor(seedN) {
   if (vocabCache.has(seedN)) return vocabCache.get(seedN);
@@ -61,6 +72,9 @@ function gate(x, cand, seenT, seenK) {
   const v = checkVocabViolations([{ target: cand.target }], vocabFor(x.seed_number), 'cym_nv2_for_eng', { seedNumber: x.seed_number });
   if (v.length) fails.push(`untaught: ${v.map((e) => e.unknown).join(', ')}`);
   if (seenT.has(N(cand.target))) fails.push('duplicate Welsh');
+  else { const hit = courseEx.get(NORM.exact(cand.target)) || courseNr.get(NORM.near(cand.target)) || (seenT.others && seenT.others.get(NORM.near(cand.target)));
+    if (hit) fails.push(`already in the course or drafts (${hit}): reuse it as a move, or write a different phrase`); }
+  if (NORM.tokens(cand.target).some((w) => w === 'dal' || w === 'ddal')) fails.push("uses 'dal' (removed, Aran 16 Dec)");
   if (seenK.has(N(cand.known))) fails.push('duplicate English');
   if (!['build', 'use'].includes(cand.role)) fails.push('role must be build or use');
   return fails;
@@ -71,9 +85,9 @@ const rowsAll = reuse.rows.slice().sort((a, b) => a.seed - b.seed || key(byId.ge
 const fileOf = (id) => path.join(OUT, `${id}.json`);
 const readRec = (id) => fs.existsSync(fileOf(id)) ? JSON.parse(fs.readFileSync(fileOf(id), 'utf8')) : null;
 const needOf = (row, rec) => {
-  const kept = rec ? rec.drafts : [];
-  return { b: Math.max(0, row.needB - kept.filter((d) => d.role === 'build').length),
-    u: Math.max(0, row.needU - row.reused.length - kept.filter((d) => d.role === 'use').length) };
+  const kept = rec ? rec.drafts : [], mv = rec ? rec.moves : row.reused;
+  return { b: Math.max(0, row.needB - mv.filter((m) => m.role === 'build').length - kept.filter((d) => d.role === 'build').length),
+    u: Math.max(0, row.needU - mv.filter((m) => m.role !== 'build').length - kept.filter((d) => d.role === 'use').length) };
 };
 // SHEET: the context the author (the agent) needs for the next n pending LEGOs of a belt.
 function sheet(belt, n) {
@@ -83,7 +97,7 @@ function sheet(belt, n) {
     const kn = N(x.known_text);
     console.log(`\n## ${x.lego_id} s${x.seed_number} "${x.target_text}" = "${x.known_text}"  NEED build ${q.b} use ${q.u}`);
     for (const p of x.basket_phrases) if (p.phrase_role !== 'component') console.log(`  [${p.phrase_role[0]}] ${p.target_text} = ${p.known_text}`);
-    for (const m of r.reused) console.log(`  [move-u] ${m.target} = ${m.known}`);
+    for (const m of (rec ? rec.moves : r.reused)) console.log(`  [move-${(m.role || "use")[0]}] ${m.target} = ${m.known}`);
     for (const d of (rec ? rec.drafts : [])) console.log(`  [draft-${d.role[0]}] ${d.target} = ${d.known}`);
     if (rec && rec.lastFails) for (const f of rec.lastFails) console.log(`  REJECTED ${f}`);
     if (north) for (const p of north.basket_phrases) if (p.phrase_role !== 'component') console.log(`  S:${p.id.split(':')[1]} ${p.target_text} = ${p.known_text}`);
@@ -103,9 +117,9 @@ function apply(file) {
     const rec = readRec(id) || { lego_id: id, seed: x.seed_number, belt: band(x.seed_number), target: x.target_text, known: x.known_text,
       build: row.build, use: row.use, needB: row.needB, needU: row.needU, south_lego: north ? { lego_id: north.lego_id, target: north.target_text } : null,
       moves: row.reused, drafts: [], rejected: [] };
-    const seenT = new Set(), seenK = new Set();
+    const seenT = new Set(), seenK = new Set(); seenT.others = draftsElsewhere(id);
     for (const p of x.basket_phrases) { seenT.add(N(p.target_text)); seenK.add(N(p.known_text)); }
-    for (const m of row.reused) { seenT.add(N(m.target)); seenK.add(N(m.known)); }
+    for (const m of rec.moves) { seenT.add(N(m.target)); seenK.add(N(m.known)); }
     for (const d of rec.drafts) { seenT.add(N(d.target)); seenK.add(N(d.known)); }
     rec.lastFails = [];
     for (const [r0, t, k, nId] of list) {
@@ -130,9 +144,9 @@ function apply(file) {
 }
 // STATUS per belt
 function status() {
-  for (const [b] of BELTS) { const rs = rowsAll.filter((r) => band(r.seed) === b); let need = 0, done = 0, pend = 0;
-    for (const r of rs) { const rec = readRec(r.lego_id), q = needOf(r, rec); need += r.needB + Math.max(0, r.needU - r.reused.length); done += rec ? rec.drafts.length : 0; if (q.b + q.u && !(rec && rec.exhausted)) pend++; }
-    console.log(`${b}: legos ${rs.length} newNeeded ${need} drafted ${done} pendingLegos ${pend}`); }
+  for (const [b] of BELTS) { const rs = rowsAll.filter((r) => band(r.seed) === b); let need = 0, done = 0, pend = 0, open = 0;
+    for (const r of rs) { const rec = readRec(r.lego_id), q = needOf(r, rec); need += r.needB + Math.max(0, r.needU - r.reused.length); done += rec ? rec.drafts.length : 0; if (q.b + q.u && !(rec && rec.exhausted)) pend++; open += q.b + q.u; }
+    console.log(`${b}: legos ${rs.length} newNeeded ${need} drafted ${done} pendingLegos ${pend} openSlots ${open}`); }
 }
 // usage: node draft-sv2.cjs <sv2> <nv2> <reuse> sheet <Belt> [n] | apply <drafts.json> | status
 const [mode, a1, a2] = onlyBelts;

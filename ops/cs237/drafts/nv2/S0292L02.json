@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0292L02",
+ "seed": 292,
+ "belt": "Brown",
+ "target": "fy mhen",
+ "known": "my head",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0310L02",
+  "target": "fy mhen"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1131L03B01",
+   "from": "S1131L03",
+   "target": "fy mhen heddiw",
+   "known": "my head today"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae fy mhen yn brifo",
+   "known": "my head hurts",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n symud fy mhen",
+   "known": "I move my head",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n brifo fy mhen",
+   "known": "it hurts my head",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fy mhen",
+   "known": "my head",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0292L02 \"fy mhen\"; lego S1131L03 \"fy mhen\"; lego S1513L04 \"fy mhen\"; component S1513L04/c \"fy mhen\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dal fy mhen",
+   "known": "I’m holding my head",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "uses 'dal'",
+   "moved": false
+  }
+ ]
+}

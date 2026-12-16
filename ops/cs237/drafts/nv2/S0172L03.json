@@ -1,0 +1,55 @@
+{
+ "lego_id": "S0172L03",
+ "seed": 172,
+ "belt": "Purple",
+ "target": "maen nhw isio i ni dreulio llai o amser",
+ "known": "they want us to spend less time",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni dreulio llai o amser yn siarad",
+   "known": "they want us to spend less time talking",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni dreulio llai o amser yn gwylio teledu",
+   "known": "they want us to spend less time watching television",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ maen nhw isio i ni dreulio llai o amser yma",
+   "known": "I think they want us to spend less time here",
+   "fails": [
+    "untaught: yma"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni dreulio llai o amser yn gweithio adre",
+   "known": "they want us to spend less time working at home",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: seed S0172 \"maen nhw isio i ni dreulio llai o amser yn gweithio adre\"",
+   "moved": false
+  }
+ ]
+}

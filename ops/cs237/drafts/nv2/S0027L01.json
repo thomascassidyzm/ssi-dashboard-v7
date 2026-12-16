@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0027L01",
+ "seed": 27,
+ "belt": "Orange",
+ "target": "os",
+ "known": "if",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0025L02",
+  "target": "os"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "os medra i siarad Cymraeg efo chdi",
+   "known": "if I can speak Welsh with you",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "os galla i siarad Cymraeg gyda ti",
+    "known": "if I can speak Welsh with you"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os medra i ddeud rhywbeth yn y Gymraeg",
+   "known": "if I can say something in Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "os galla i ddweud rhywbeth yn Gymraeg",
+    "known": "if I can say something in Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os dw i isio dysgu mwy",
+   "known": "if I want to learn more",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "os dw i’n moyn dysgu mwy",
+    "known": "if I want to learn more"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio, os medra i",
+   "known": "I’m going to try, if I can",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i drio, os galla i",
+    "known": "I’m going to try, if I can"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os medra i siarad Cymraeg",
+   "known": "I’m not sure if I can speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn siŵr os galla i siarad Cymraeg",
+    "known": "I’m not sure if I can speak Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0027 \"dw i ddim yn siŵr os medra i siarad Cymraeg\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0298L01",
+ "seed": 298,
+ "belt": "Brown",
+ "target": "mae arna i ofn",
+ "known": "I’m afraid",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1183L01",
+  "target": "dw i’n ofni"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1183L01B01",
+   "from": "S1183L01",
+   "target": "mae arna i ofn bo’ fi",
+   "known": "I’m afraid that I"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1183L01U02",
+   "from": "S1183L01",
+   "target": "dw i ddim yn siŵr pam mae arna i ofn",
+   "known": "I’m not sure why I’m afraid"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1212L02U02",
+   "from": "S1212L02",
+   "target": "mae arna i ofn gofyn am help",
+   "known": "I’m afraid to ask for help"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae arna i ofn bo’ fi’n sâl",
+   "known": "I’m afraid that I’m sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "mae arna i ofn",
+   "known": "I’m afraid",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0298L01 \"mae arna i ofn\"; lego S1183L01 \"mae arna i ofn\"; lego S1521L01 \"mae arna i ofn\"; component S1521L01/c \"mae arna i ofn\"",
+   "moved": false
+  }
+ ]
+}

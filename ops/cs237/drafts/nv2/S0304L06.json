@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0304L06",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "lwcus",
+ "known": "lucky",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0322L06",
+  "target": "lwcus"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dan ni’n lwcus",
+   "known": "we’re lucky",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti mor lwcus",
+   "known": "you’re so lucky",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n lwcus",
+   "known": "I was lucky",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo yn lwcus",
+   "known": "I feel lucky",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "lwcus",
+   "known": "lucky",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0304L06 \"lwcus\"; lego S1532L02 \"lwcus\"",
+   "moved": false
+  }
+ ]
+}

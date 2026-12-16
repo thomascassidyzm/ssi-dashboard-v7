@@ -1,0 +1,46 @@
+{
+ "lego_id": "S0301L01",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "dwi'n cael hi'n",
+ "known": "I find it",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dwi'n cael hi'n ddiddorol",
+   "known": "I find it interesting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dwi'n cael hi'n hawdd siarad Cymraeg",
+   "known": "I find it easy to speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dwi'n cael hi'n anodd",
+   "known": "I find it hard",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: build S0301L02B03 \"dwi'n cael hi'n anodd\"; lego S1526L01 \"dw i’n cael hi’n anodd\"",
+   "moved": false
+  }
+ ]
+}

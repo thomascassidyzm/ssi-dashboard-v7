@@ -1,0 +1,93 @@
+{
+ "lego_id": "S0146L02",
+ "seed": 146,
+ "belt": "Blue",
+ "target": "pymtheg",
+ "known": "fifteen",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0149L01",
+  "target": "pymtheg"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pymtheg o blant",
+   "known": "fifteen children",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "pymtheg o blant",
+    "known": "fifteen children"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pymtheg o ffrindiau",
+   "known": "fifteen friends",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "pymtheg o ffrindiau",
+    "known": "fifteen friends"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pymtheg o bobl",
+   "known": "fifteen people",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond pymtheg o blant",
+   "known": "only fifteen children",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pymtheg o blant ac un hogan",
+   "known": "fifteen children and one girl",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae gen i bymtheg o ffrindiau",
+   "known": "I’ve got fifteen friends",
+   "fails": [
+    "does not contain the LEGO \"pymtheg\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r hynaf yn bymtheg",
+   "known": "the oldest is fifteen",
+   "fails": [
+    "does not contain the LEGO \"pymtheg\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r hogan yn bymtheg rŵan",
+   "known": "the girl is fifteen now",
+   "fails": [
+    "does not contain the LEGO \"pymtheg\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

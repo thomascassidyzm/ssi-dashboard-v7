@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0292L03",
+ "seed": 292,
+ "belt": "Brown",
+ "target": "i fyny",
+ "known": "up",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0310L03",
+  "target": "lan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sefyll i fyny",
+   "known": "stand up",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i fyny",
+   "known": "I’m going up",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "edrych i fyny",
+   "known": "look up",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n edrych i fyny",
+   "known": "I’m looking up",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "i fyny’r ffordd",
+   "known": "up the road",
+   "fails": [
+    "does not contain the LEGO \"i fyny\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "i fyny",
+   "known": "up",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0292L03 \"i fyny\"; component S1324L02/c \"i fyny\"; component S1324L02C02 \"i fyny\"; lego S1513L05 \"i fyny\"; component S1513L05/c \"i fyny\"; lego S1529L03 \"i fyny\"; component S1529L03/c \"i fyny\"; component S1582L01/c \"i fyny\"; component S1582L01C02 \"i fyny\"",
+   "moved": false
+  }
+ ]
+}

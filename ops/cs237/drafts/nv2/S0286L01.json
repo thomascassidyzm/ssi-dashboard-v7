@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0286L01",
+ "seed": 286,
+ "belt": "Brown",
+ "target": "redeg",
+ "known": "run",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0304L01",
+  "target": "rhedeg"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0287L07B04",
+   "from": "S0287L07",
+   "target": "dw i’n mynd i redeg i’r dde",
+   "known": "I’m going to run to the right"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fedra i redeg",
+   "known": "I can run",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ga i redeg?",
+   "known": "may I run?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n well gen i redeg",
+   "known": "I prefer to run",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio mynd i redeg",
+   "known": "I want to go running",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o’n i’n arfer redeg",
+   "known": "I used to run",
+   "fails": [
+    "untaught: arfer"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

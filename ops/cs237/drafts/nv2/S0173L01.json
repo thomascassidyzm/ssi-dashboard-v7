@@ -1,0 +1,66 @@
+{
+ "lego_id": "S0173L01",
+ "seed": 173,
+ "belt": "Purple",
+ "target": "maen nhw isio i ni wneud yn siŵr",
+ "known": "they want us to make sure",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni wneud yn siŵr bo’ ni’n barod",
+   "known": "they want us to make sure that we’re ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni wneud yn siŵr bo’ pawb yn hapus",
+   "known": "they want us to make sure that everyone is happy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni wneud yn siŵr bo’ ni’n dallt",
+   "known": "they want us to make sure that we understand",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni wneud yn siŵr bo’ ni’n gwybod be’ i wneud",
+   "known": "they want us to make sure that we know what to do",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni wneud yn siŵr bo’ ni’n gorffen heddiw",
+   "known": "they want us to make sure that we finish today",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni wneud yn siŵr bo’ ni ddim yn hwyr",
+   "known": "they want us to make sure that we’re not late",
+   "fails": [
+    "untaught: hwyr"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

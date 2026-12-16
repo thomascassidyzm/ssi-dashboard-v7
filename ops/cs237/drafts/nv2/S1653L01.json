@@ -1,0 +1,77 @@
+{
+ "lego_id": "S1653L01",
+ "seed": 1653,
+ "belt": "Black",
+ "target": "esgusodwch fi, oes ots gynnoch chi?",
+ "known": "excuse me, do you mind?",
+ "build": 1,
+ "use": 0,
+ "needB": 2,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1653L01",
+  "target": "esgusodwch fi, oes ots ’da chi?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "esgusodwch fi, oes ots gynnoch chi os dw i’n eistedd yn fan hyn?",
+   "known": "excuse me, do you mind if I sit here?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, oes ots gynnoch chi os dw i’n agor y ffenest?",
+   "known": "excuse me, do you mind if I open the window?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, oes ots gynnoch chi aros munud?",
+   "known": "excuse me, do you mind waiting a minute?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, oes ots gynnoch chi symud?",
+   "known": "excuse me, do you mind moving?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, oes ots gynnoch chi os dw i’n gofyn rhywbeth?",
+   "known": "excuse me, do you mind if I ask something?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, oes ots gynnoch chi siarad Cymraeg efo fi?",
+   "known": "excuse me, do you mind speaking Welsh with me?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "build",
+   "target": "esgusodwch fi, oes ots gynnoch chi?",
+   "known": "excuse me, do you mind?",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: seed S1653 \"esgusodwch fi, oes ots gynnoch chi?\"; lego S1653L01 \"esgusodwch fi, oes ots gynnoch chi?\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0100L02",
+ "seed": 100,
+ "belt": "Blue",
+ "target": "faint",
+ "known": "how much",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0098L02",
+  "target": "faint"
+ },
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0101L01B03",
+   "target": "dw i’n hapus efo faint dw i ’di gwneud",
+   "known": "I’m happy with how much I’ve done",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr faint dw i ’di dysgu",
+   "known": "I’m not sure how much I’ve learnt",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "faint wyt ti ’di dysgu?",
+   "known": "how much have you learnt?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "faint wyt ti isio?",
+   "known": "how much do you want?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn gwybod faint mae o isio",
+   "known": "I don’t know how much he wants",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "faint wyt ti angen?",
+   "known": "how much do you need?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"faint wyt ti angen?\" = \"how much do you need?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i’n hapus efo faint dw i ’di gwneud",
+   "known": "I’m happy with how much I’ve done",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0101L01B03 \"dw i’n hapus efo faint dw i ’di gwneud\"",
+   "moved": true
+  }
+ ]
+}

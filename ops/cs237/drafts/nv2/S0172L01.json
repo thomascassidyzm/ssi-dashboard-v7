@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0172L01",
+ "seed": 172,
+ "belt": "Purple",
+ "target": "llai o amser",
+ "known": "less time",
+ "build": 8,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0178L01",
+  "target": "llai o amser"
+ },
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0179L01B03",
+   "target": "dw i isio treulio llai o amser yn gweithio",
+   "known": "I want to spend less time working",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ges i llai o amser ddoe",
+   "known": "I had less time yesterday",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ges i llai o amser ddoe",
+    "known": "I had less time yesterday"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni angen llai o amser",
+   "known": "we need less time",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "llai o amser i ymlacio",
+   "known": "less time to relax",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae gen i lai o amser y dyddiau hyn",
+   "known": "I’ve got less time these days",
+   "fails": [
+    "does not contain the LEGO \"llai o amser\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i isio treulio llai o amser yn gweithio",
+   "known": "I want to spend less time working",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn hala llai o amser yn gweithio",
+    "known": "I want to spend less time working"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: build S0179L01B03 \"dw i isio treulio llai o amser yn gweithio\"",
+   "moved": true
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "lego_id": "S0280L01",
+ "seed": 280,
+ "belt": "Brown",
+ "target": "mae o’n sefyll",
+ "known": "he’s standing",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1498L01B03",
+   "from": "S1498L01",
+   "target": "achos mae o’n sefyll",
+   "known": "because he’s standing"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae o’n sefyll yn y fynedfa",
+   "known": "he’s standing in the entrance",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n sefyll yn agos at y wal",
+   "known": "he’s standing near the wall",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n sefyll yno",
+   "known": "he’s standing there",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0284L01",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "bu bron iddi",
+ "known": "she almost",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0302L02",
+  "target": "bu bron iddi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "bu bron iddi anghofio",
+   "known": "she almost forgot",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi golli",
+   "known": "she almost lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi ddeud rhywbeth",
+   "known": "she almost said something",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi fynd",
+   "known": "she almost went",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bu bron iddi ddisgyn",
+   "known": "she almost fell",
+   "fails": [
+    "untaught: ddisgyn"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "bu bron iddi",
+   "known": "she almost",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0284L01 \"bu bron iddi\"; lego S1502L01 \"bu bron iddi\"",
+   "moved": false
+  }
+ ]
+}

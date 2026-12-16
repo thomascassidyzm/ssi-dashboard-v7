@@ -1,0 +1,77 @@
+{
+ "lego_id": "S0264L01",
+ "seed": 264,
+ "belt": "Purple",
+ "target": "rhan o’r",
+ "known": "part of the",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0281L01",
+  "target": "rhan o’r"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0268L02B04",
+   "from": "S0268L02",
+   "target": "mae hi isio rhan o’r gwesty",
+   "known": "she wants part of the hotel"
+  }
+ ],
+ "drafts": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhan o’r gwaith",
+   "known": "part of the work",
+   "fails": [
+    "untaught: gwaith"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhan o’r dre",
+   "known": "part of the town",
+   "fails": [
+    "untaught: dre"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhan o’r siop",
+   "known": "part of the shop",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "rhan o’r broblem",
+   "known": "part of the problem",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0264L02B06 \"rhan o’r broblem\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "rhan o’r ffeithiau",
+   "known": "part of the facts",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: build S1472L04B04 \"rhan o’r ffeithiau\"",
+   "moved": false
+  }
+ ]
+}

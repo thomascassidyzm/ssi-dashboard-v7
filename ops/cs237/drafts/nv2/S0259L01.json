@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0259L01",
+ "seed": 259,
+ "belt": "Purple",
+ "target": "ddudes i rif fy ystafell wrthi",
+ "known": "I told her my room number",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0276L01",
+  "target": "ddwedes i rif fy ystafell wrthi"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0260L03B03",
+   "from": "S0260L03",
+   "target": "ddudes i rif fy ystafell wrthi yn agos at y gwesty",
+   "known": "I told her my room number near the hotel"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0262L05B01",
+   "from": "S0262L05",
+   "target": "ddudes i rif fy ystafell wrthi yn agos at y siop",
+   "known": "I told her my room number near the shop"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ddudes i rif fy ystafell wrthi yn y gwesty",
+   "known": "I told her my room number in the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond ddudes i rif fy ystafell wrthi",
+   "known": "but I told her my room number",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "ddudes i rif fy ystafell wrthi",
+   "known": "I told her my room number",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0259L01 \"ddudes i rif fy ystafell wrthi\"",
+   "moved": false
+  }
+ ]
+}

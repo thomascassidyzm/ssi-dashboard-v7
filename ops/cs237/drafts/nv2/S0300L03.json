@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0300L03",
+ "seed": 300,
+ "belt": "Brown",
+ "target": "munud",
+ "known": "a minute",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "aros munud",
+   "known": "wait a minute",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond munud",
+   "known": "only a minute",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "munud bach",
+   "known": "just a minute",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "un munud",
+   "known": "one minute",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mewn munud",
+   "known": "in a minute",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "aros munud",
+   "known": "wait a minute",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "munud",
+   "known": "a minute",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0300L03 \"munud\"; component S1524L02/c \"munud\"; component S1524L02C03 \"munud\"; component S1384L02/c \"funud\"; component S1384L02C01 \"funud\"",
+   "moved": false
+  }
+ ]
+}

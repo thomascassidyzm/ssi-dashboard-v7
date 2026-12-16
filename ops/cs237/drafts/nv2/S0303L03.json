@@ -1,0 +1,69 @@
+{
+ "lego_id": "S0303L03",
+ "seed": 303,
+ "belt": "Brown",
+ "target": "fel bydd modd i mi",
+ "known": "so I can",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi helpu",
+   "known": "so I can help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi weld",
+   "known": "so I can see",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi gael saib",
+   "known": "so I can get a rest",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi fynd adre",
+   "known": "so I can go home",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "siarad yn araf fel bydd modd i mi ddeall",
+   "known": "speak slowly so I can understand",
+   "fails": [
+    "untaught: ddeall"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi",
+   "known": "so I can",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0303L03 \"fel bydd modd i mi\"",
+   "moved": false
+  }
+ ]
+}

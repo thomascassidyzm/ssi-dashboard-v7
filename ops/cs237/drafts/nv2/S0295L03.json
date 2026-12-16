@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0295L03",
+ "seed": 295,
+ "belt": "Brown",
+ "target": "fy hun",
+ "known": "myself",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0313L02",
+  "target": "fy hunan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnes i brifo fy hun",
+   "known": "I hurt myself",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gweld fy hun yn y ddinas",
+   "known": "I see myself in the city",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwneud o fy hun",
+   "known": "I’m doing it myself",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gofyn i fy hun",
+   "known": "I ask myself",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fy hun",
+   "known": "myself",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0295L03 \"fy hun\"; lego S1518L03 \"fy hun\"",
+   "moved": false
+  }
+ ]
+}

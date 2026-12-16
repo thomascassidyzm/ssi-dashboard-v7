@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0283L03",
+ "seed": 283,
+ "belt": "Brown",
+ "target": "chwarae",
+ "known": "to play",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0301L03",
+  "target": "chwarae"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio chwarae",
+   "known": "I want to play",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r plant yn chwarae",
+   "known": "the children are playing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti isio chwarae?",
+   "known": "do you want to play?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n chwarae efo’n gilydd",
+   "known": "we play together",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "chwarae",
+   "known": "to play",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0283L03 \"chwarae\"; component S1098L02/c \"chwarae\"; component S1098L02C02 \"chwarae\"; lego S1501L03 \"chwarae\"; component S1557L02/c \"chwarae\"; component S1557L02C03 \"chwarae\"",
+   "moved": false
+  }
+ ]
+}

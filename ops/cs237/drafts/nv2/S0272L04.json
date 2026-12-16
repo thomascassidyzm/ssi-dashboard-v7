@@ -1,0 +1,88 @@
+{
+ "lego_id": "S0272L04",
+ "seed": 272,
+ "belt": "Purple",
+ "target": "dianc rhag",
+ "known": "to escape from",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0290L06",
+  "target": "dianc rhag"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fedrwn ni ddim dianc rhag y ffeithiau",
+   "known": "we can’t escape from the facts",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio dianc rhag popeth",
+   "known": "I want to escape from everything",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dianc rhag y ffeithiau",
+   "known": "to escape from the facts",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dianc rhag y gwesty",
+   "known": "to escape from the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio dianc rhag y gwaith",
+   "known": "I want to escape from work",
+   "fails": [
+    "untaught: gwaith"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dianc rhag y sioe",
+   "known": "to escape from the show",
+   "fails": [
+    "untaught: sioe"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi isio dianc rhag y dre",
+   "known": "she wants to escape from the town",
+   "fails": [
+    "untaught: dre"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dianc rhag",
+   "known": "to escape from",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0272L04 \"dianc rhag\"",
+   "moved": false
+  }
+ ]
+}

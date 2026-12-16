@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0223L02",
+ "seed": 223,
+ "belt": "Purple",
+ "target": "fyddwn i ddim yn gwneud hynna",
+ "known": "I wouldn’t do that",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0235L02",
+  "target": "fydden i ddim yn gwneud hynny"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "na, fyddwn i ddim yn gwneud hynna",
+   "known": "no, I wouldn’t do that",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna rŵan",
+   "known": "I wouldn’t do that now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna heddiw",
+   "known": "I wouldn’t do that today",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’swn i chdi, fyddwn i ddim yn gwneud hynna",
+   "known": "if I were you, I wouldn’t do that",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna",
+   "known": "I wouldn’t do that",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0223L02 \"fyddwn i ddim yn gwneud hynna\"",
+   "moved": false
+  }
+ ]
+}

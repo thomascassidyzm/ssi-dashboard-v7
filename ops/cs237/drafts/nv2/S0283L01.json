@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0283L01",
+ "seed": 283,
+ "belt": "Brown",
+ "target": "taswn i ond yn medru",
+ "known": "if only I could",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1501L01B03",
+   "from": "S1501L01",
+   "target": "taswn i ond yn medru stopio am saib",
+   "known": "if only I could stop for a rest"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1501L01U06",
+   "from": "S1501L01",
+   "target": "taswn i ond yn medru ffeindio siop yn agos at y gwesty",
+   "known": "if only I could find a shop near the hotel"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru siarad Cymraeg",
+   "known": "if only I could speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru helpu",
+   "known": "if only I could help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru",
+   "known": "if only I could",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0283L01 \"taswn i ond yn medru\"; lego S1501L01 \"taswn i ond yn medru\"",
+   "moved": false
+  }
+ ]
+}

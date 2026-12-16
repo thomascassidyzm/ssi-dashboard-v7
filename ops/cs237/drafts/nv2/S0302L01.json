@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0302L01",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "mwy na thebyg",
+ "known": "probably",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0320L01",
+  "target": "mwy na thebyg"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1528L01B01",
+   "from": "S1528L01",
+   "target": "mwy na thebyg heno",
+   "known": "probably tonight"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1528L01U02",
+   "from": "S1528L01",
+   "target": "mwy na thebyg wnaethon nhw adael neithiwr",
+   "known": "they probably left last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mwy na thebyg, mae hi’n sâl",
+   "known": "she’s probably sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o yn y swyddfa, mwy na thebyg",
+   "known": "he’s in the office, probably",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "mwy na thebyg",
+   "known": "probably",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0302L01 \"mwy na thebyg\"; lego S1528L01 \"mwy na thebyg\"; component S1528L01/c \"mwy na thebyg\"; lego S1613L01 \"mwy na thebyg\"; component S1613L01/c \"mwy na thebyg\"",
+   "moved": false
+  }
+ ]
+}

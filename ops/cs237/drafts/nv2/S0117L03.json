@@ -1,0 +1,84 @@
+{
+ "lego_id": "S0117L03",
+ "seed": 117,
+ "belt": "Blue",
+ "target": "yr un peth",
+ "known": "thing",
+ "build": 2,
+ "use": 0,
+ "needB": 1,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl yr un peth",
+   "known": "I think the same thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddeud yr un peth",
+   "known": "I said the same thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i isio gwneud yr un peth",
+   "known": "I wanted to do the same thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo yr un peth",
+   "known": "I feel the same thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gwneud yr un peth ddydd Gwener",
+   "known": "I want to do the same thing on Friday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae fy nhad isio’r un peth",
+   "known": "my father wants the same thing",
+   "fails": [
+    "does not contain the LEGO \"yr un peth\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn deud yr un peth",
+   "known": "some people say the same thing",
+   "fails": [
+    "untaught: rhai pobl"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "build",
+   "target": "yr un peth",
+   "known": "the same thing",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: lego S0117L03 \"yr un peth\"; lego S1243L02 \"yr un peth\"; component S1243L02/c \"yr un peth\"; component S1143L01/c \"’r un peth\"; component S1143L01C02 \"’r un peth\"",
+   "moved": false
+  }
+ ]
+}

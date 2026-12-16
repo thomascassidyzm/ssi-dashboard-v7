@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0304L05",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "onibai",
+ "known": "unless",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0322L02",
+  "target": "heblaw"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "onibai bod hi’n sâl",
+   "known": "unless she’s sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "onibai bod ti isio dod",
+   "known": "unless you want to come",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "onibai bod ni’n lwcus",
+   "known": "unless we’re lucky",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "onibai bod o’n anodd",
+   "known": "unless it’s hard",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd onibai bod hi’n bwrw",
+   "known": "I’m going unless it rains",
+   "fails": [
+    "untaught: bwrw"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "onibai",
+   "known": "unless",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0304L05 \"onibai\"",
+   "moved": false
+  }
+ ]
+}

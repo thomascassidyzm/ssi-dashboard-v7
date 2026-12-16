@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0296L03",
+ "seed": 296,
+ "belt": "Brown",
+ "target": "babi newydd",
+ "known": "new baby",
+ "build": 3,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0297L01B07",
+   "from": "S0297L01",
+   "target": "dw i heb weld yr un babi newydd",
+   "known": "I haven’t seen a single new baby"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0298L02B01",
+   "from": "S0298L02",
+   "target": "daeth y ddau i ystyried y babi newydd",
+   "known": "they both came to consider the new baby"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "maen nhw yn cael babi newydd",
+   "known": "they’re having a new baby",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gweld y babi newydd",
+   "known": "I want to see the new baby",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "babi newydd",
+   "known": "a new baby",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: lego S0296L03 \"babi newydd\"; lego S1519L03 \"babi newydd\"",
+   "moved": false
+  }
+ ]
+}

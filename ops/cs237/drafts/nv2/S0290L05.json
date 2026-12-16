@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0290L05",
+ "seed": 290,
+ "belt": "Brown",
+ "target": "swyddfa",
+ "known": "office",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0308L02",
+  "target": "swyddfa"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0291L01B07",
+   "from": "S0291L01",
+   "target": "swyddfa diogel",
+   "known": "a safe office"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1184L02B01",
+   "from": "S1184L02",
+   "target": "ti angen swyddfa",
+   "known": "you need an office"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1184L02U02",
+   "from": "S1184L02",
+   "target": "dw i ddim isio newid fy swyddfa",
+   "known": "I don’t want to change my office"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i yn y swyddfa",
+   "known": "I’m in the office",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "swyddfa",
+   "known": "office",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0290L05 \"swyddfa\"; lego S1184L02 \"swyddfa\"; lego S1199L01 \"swyddfa\"; lego S1511L06 \"swyddfa\"",
+   "moved": false
+  }
+ ]
+}

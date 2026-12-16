@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0259L02",
+ "seed": 259,
+ "belt": "Purple",
+ "target": "unwaith",
+ "known": "once",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0276L02",
+  "target": "unwaith"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1464L03B01",
+   "from": "S1464L03",
+   "target": "unwaith neithiwr",
+   "known": "once last night"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1464L03U01",
+   "from": "S1464L03",
+   "target": "wnes i gyfarfod rhywun unwaith sy’n nabod dy chwaer",
+   "known": "I met someone once who knows your sister"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dim ond unwaith",
+   "known": "only once",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di bod yno unwaith",
+   "known": "I’ve been there once",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "unwaith",
+   "known": "once",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0259L02 \"unwaith\"; lego S1464L03 \"unwaith\"",
+   "moved": false
+  }
+ ]
+}

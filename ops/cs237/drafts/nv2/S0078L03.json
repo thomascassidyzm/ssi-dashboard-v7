@@ -1,0 +1,71 @@
+{
+ "lego_id": "S0078L03",
+ "seed": 78,
+ "belt": "Green",
+ "target": "wnaeth fy mrawd gyfarfod",
+ "known": "my brother met",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0077L03",
+  "target": "wnaeth fy mrawd i gwrdd â"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnaeth fy mrawd gyfarfod rhywun sy’n siarad Cymraeg",
+   "known": "my brother met someone who speaks Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaeth fy mrawd gyfarfod dyn ifanc neithiwr",
+   "known": "my brother met a young man last night",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaeth fy mrawd gyfarfod rhywun wythnos yn ôl",
+   "known": "my brother met someone a week ago",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaeth fy mrawd gyfarfod y dyn ifanc",
+   "known": "my brother met the young man",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaeth fy mrawd gyfarfod rhywun sydd isio dysgu Cymraeg",
+   "known": "my brother met someone who wants to learn Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ wnaeth fy mrawd gyfarfod rhywun",
+   "known": "I think my brother met someone",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n meddwl bo’ wnaeth fy mrawd gyfarfod rhywun\" = \"I think my brother met someone\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

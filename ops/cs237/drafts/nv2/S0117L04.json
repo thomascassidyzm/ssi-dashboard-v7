@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0117L04",
+ "seed": 117,
+ "belt": "Blue",
+ "target": "yr un peth â",
+ "known": "the same thing as",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0117L02",
+  "target": "yr un peth â"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0120L01U01",
+   "from": "S0120L01",
+   "target": "weithiau dw i isio gwneud yr un peth â fy nhad",
+   "known": "sometimes I want to do the same thing as my father"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl yr un peth â chdi",
+   "known": "I think the same thing as you",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n meddwl yr un peth â ti",
+    "known": "I think the same thing as you"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yr un peth â fy nhad",
+   "known": "the same thing as my father",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "yr un peth â fy nhad",
+    "known": "the same thing as my father"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o isio gwneud yr un peth â chdi",
+   "known": "he wants to do the same thing as you",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ma fe’n moyn gwneud yr un peth â ti",
+    "known": "he wants to do the same thing as you"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gwneud yr un peth â fy nhad",
+   "known": "I want to do the same thing as my father",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

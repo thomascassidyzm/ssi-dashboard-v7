@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0116L01",
+ "seed": 116,
+ "belt": "Blue",
+ "target": "weithiau",
+ "known": "sometimes",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0114L02",
+  "target": "weithiau"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0118L01B02",
+   "from": "S0118L01",
+   "target": "dw i angen stopio siarad weithiau",
+   "known": "I need to stop speaking sometimes"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0120L01U02",
+   "from": "S0120L01",
+   "target": "weithiau liciwn i ymlacio am dipyn",
+   "known": "sometimes I’d like to relax for a while"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0137L01U20",
+   "from": "S0137L01",
+   "target": "weithiau dw i angen ymlacio",
+   "known": "sometimes I need to relax"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "weithiau mae’n mynd yn araf",
+   "known": "sometimes it goes slowly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "weithiau mae’n mynd yn araf",
+    "known": "sometimes it goes slowly"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

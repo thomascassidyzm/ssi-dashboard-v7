@@ -1,0 +1,90 @@
+{
+ "lego_id": "S0025L01",
+ "seed": 25,
+ "belt": "Orange",
+ "target": "liciwn i",
+ "known": "I’d like",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0024L02",
+  "target": "hoffen i"
+ },
+ "moves": [
+  {
+   "from": "cym_nv2_for_eng:S0025L02B06",
+   "target": "liciwn i siarad Cymraeg efo chdi",
+   "known": "I’d like to speak Welsh with you",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "liciwn i ddysgu sut i ddeud rhywbeth yn y Gymraeg",
+   "known": "I’d like to learn how to say something in Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "hoffen i ddysgu sut i ddweud rhywbeth yn Gymraeg",
+    "known": "I’d like to learn how to say something in Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "liciwn i drio deud rhywbeth",
+   "known": "I’d like to try to say something",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "hoffen i drio dweud rhywbeth",
+    "known": "I’d like to try to say something"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond liciwn i ddysgu mwy",
+   "known": "but I’d like to learn more",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ond hoffen i ddysgu mwy",
+    "known": "but I’d like to learn more"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "liciwn i ymarfer siarad Cymraeg efo chdi",
+   "known": "I’d like to practise speaking Welsh with you",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "hoffen i ymarfer siarad Cymraeg gyda ti",
+    "known": "I’d like to practise speaking Welsh with you"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: use S0025L02U01 \"liciwn i ymarfer siarad Cymraeg efo chdi\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "liciwn i siarad Cymraeg efo chdi",
+   "known": "I’d like to speak Welsh with you",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0025L02B06 \"liciwn i siarad Cymraeg efo chdi\"",
+   "moved": true
+  }
+ ]
+}

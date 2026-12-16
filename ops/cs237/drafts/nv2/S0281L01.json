@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0281L01",
+ "seed": 281,
+ "belt": "Brown",
+ "target": "a deud y gwir",
+ "known": "actually",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0299L01",
+  "target": "a dweud y gwir"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "a deud y gwir, dw i ddim yn gwybod",
+   "known": "actually, I don’t know",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "a deud y gwir, dw i’n sâl",
+   "known": "actually, I’m sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "a deud y gwir, mae o’n hawdd",
+   "known": "actually, it’s easy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "a deud y gwir, dyna be’ ddudes i",
+   "known": "actually, that’s what I said",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "a deud y gwir",
+   "known": "actually",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0281L01 \"a deud y gwir\"",
+   "moved": false
+  }
+ ]
+}
