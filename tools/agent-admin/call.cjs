@@ -35,10 +35,21 @@ if (!method || !urlPath || !urlPath.startsWith('/')) { console.error('usage: cal
 const body = bodyStr ? JSON.parse(bodyStr) : undefined;
 const base = process.env.POPTY_URL || 'http://localhost:3470';
 
-const header = execFileSync('sudo', ['-n', '-u', 'popty', 'node', path.join(__dirname, 'sign.cjs')], {
-  input: JSON.stringify({ agentId, method, path: urlPath, body, key: keyName }),
-  encoding: 'utf8',
-}).trim();
+const signInput = { agentId, method, path: urlPath, body, key: keyName };
+let header;
+try {
+  header = execFileSync('sudo', ['-n', '-u', 'popty', 'node', path.join(__dirname, 'sign.cjs')], {
+    input: JSON.stringify(signInput), encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'],
+  }).trim();
+} catch (sudoErr) {
+  // No sudo (hetzner-1 workers run no-new-privileges, job #268·AY): sign in-process with the
+  // key granted to this user under ~/.config/cs-grant/popty/ — same key, same identity, same audit.
+  const { signRequest, GRANT_BASE } = require('./sign-request.cjs');
+  try { header = signRequest(signInput, process.env.POPTY_AGENT_ADMIN_GRANT_FILE || GRANT_BASE); } catch (e) {
+    console.error(`sign refused: sudo failed (${String(sudoErr.stderr || sudoErr.message).trim()}) and the granted key failed (${e.message})`);
+    process.exit(2);
+  }
+}
 
 (async () => {
   const res = await fetch(base + urlPath, {
