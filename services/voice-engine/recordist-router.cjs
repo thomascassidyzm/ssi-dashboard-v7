@@ -157,6 +157,7 @@ const boothUploadConcurrency = require('./booth-upload-concurrency.cjs')
 // How a take's bytes are received (size ceiling, multipart parse, default mime) is in
 // booth-take-upload.cjs, which the sample gate's recorder hash covers (job #575).
 const { parseMultipartTake, DEFAULT_TAKE_MIME, MAX_TAKE_BYTES } = require('./booth-take-upload.cjs')
+const rawTakeIntake = require('./raw-take-intake.cjs')
 const boothParkedTakes = require('./booth-parked-takes.cjs')
 
 /**
@@ -2660,7 +2661,10 @@ module.exports = function createRecordistRouter({
     const sendJson = res.json.bind(res)
     let failureWords = null // cs #436: the error words a failed take answered with, for Kai's alert
     let alertCourse = typeof req.query.course === 'string' ? req.query.course : null
+    let intake = null // cs #448: the raw copy written before any check, and its sidecar
+    let lastBody = null
     res.json = (body) => {
+      lastBody = body
       if (body && body.error && res.statusCode >= 400) failureWords = String(body.error)
       const flag = body && !body.qualityDrop && body.rawKey && !(res.statusCode >= 400) ? takeQualityDrift.flagFor(body.rawKey) : null
       return sendJson(flag ? { ...body, qualityDrop: flag } : body)
@@ -2681,6 +2685,7 @@ module.exports = function createRecordistRouter({
     if (typeof res.on === 'function') {
       res.on('finish', () => {
         if (res.statusCode >= 200 && res.statusCode < 300 && logLine !== '?') noteTaken(req.params.voiceId, logLine) // cs #988
+        if (intake) rawTakeIntake.recordOutcome({ s3, intake, status: res.statusCode, body: lastBody, logger }).catch(() => {})
         try { takeFailureAlert.onTakeFinished({ voiceId: req.params.voiceId, status: res.statusCode, course: alertCourse, message: failureWords }) } catch { /* never the take's problem */ }
         logger.log(`[BoothTake]${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''}`)
       })
@@ -2718,6 +2723,22 @@ module.exports = function createRecordistRouter({
       }
       logLine = String(lineId || '?')
       req.boothMarks('parse')
+
+      // RAW COPY FIRST (cs #448, raw-take-intake.cjs): the key gate has admitted the caller; before ANY other
+      // check the untouched bytes and a sidecar go to storage. If that fails, 503: the phone keeps the take.
+      try {
+        intake = await rawTakeIntake.retainIntake({
+          s3, voiceId: req.params.voiceId, lineId, text, mimeType, device,
+          buffer: Buffer.from(String(audioBase64), 'base64'),
+          course: alertCourse, clientTakeId: (advanceFields && (advanceFields.clientTakeId || advanceFields.takeId)) || null,
+          meta: { access: req.boothAccess || null, truncated: parsedTruncated || undefined, ua: String(req.headers['user-agent'] || '').slice(0, 200) },
+          logger,
+        })
+      } catch (rawErr) {
+        logger.error(`[RawIntake] RAW WRITE FAILED voice=${req.params.voiceId} line=${lineId}: ${rawErr.message} — 503, the booth keeps the take`)
+        return res.status(503).json({ error: 'The server could not save a copy of this take just now, so it is still on your device and will be sent again.', reason: 'raw_write_failed', retryable: true })
+      }
+      req.boothMarks('raw')
 
       // STORE, NEVER REFUSE (cs #503): from here on the bytes are in hand, so a lasting 4xx verdict parks the
       // take in S3 (booth-parked-takes.cjs) and answers 200 "stored, parked" — the phone may let go of it, and
