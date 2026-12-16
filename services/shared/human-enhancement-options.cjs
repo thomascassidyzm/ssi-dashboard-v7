@@ -6,8 +6,18 @@ const os = require('os')
 const path = require('path')
 const DEFAULTS = Object.freeze({ human_dan_cym_s: true, human_eleri_cym_s: true })
 const stateDir = () => process.env.POPTY_ENHANCEMENT_STATE_DIR || path.join(os.homedir(), '.local/state/popty-enhancement')
+// An enhancement setting must never block a take (incident 15 Dec: EACCES on voices.json
+// 500'd every recorder upload). ANY read or parse error falls back; warn once per path+code.
+const warned = new Set()
 function readJson(file, fallback) {
-  try { return JSON.parse(fs.readFileSync(file, 'utf8')) } catch (e) { if (e.code === 'ENOENT') return fallback; throw e }
+  try { return JSON.parse(fs.readFileSync(file, 'utf8')) } catch (e) {
+    const code = e.code || e.name || 'ERROR'
+    if (code !== 'ENOENT' && !warned.has(file + code)) {
+      warned.add(file + code)
+      console.warn(`[human-enhancement-options] cannot read ${file} (${code}); using defaults`)
+    }
+    return fallback
+  }
 }
 function writeJson(file, value) {
   fs.mkdirSync(path.dirname(file), { recursive: true, mode: 0o2770 })
