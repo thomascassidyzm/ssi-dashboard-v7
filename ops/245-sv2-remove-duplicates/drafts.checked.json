@@ -1,0 +1,612 @@
+{
+ "legos": [
+  {
+   "lego_id": "S0001L01",
+   "target": "dw i’n moyn",
+   "known": "I want",
+   "seed": 1,
+   "need": {
+    "lego": "S0001L01",
+    "build": 1,
+    "use": 1
+   },
+   "drafts": []
+  },
+  {
+   "lego_id": "S0001L02",
+   "target": "siarad",
+   "known": "to speak",
+   "seed": 1,
+   "need": {
+    "lego": "S0001L02",
+    "build": 1,
+    "use": 1
+   },
+   "drafts": []
+  },
+  {
+   "lego_id": "S0001L03",
+   "target": "Cymraeg",
+   "known": "Welsh",
+   "seed": 1,
+   "need": {
+    "lego": "S0001L03",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": []
+  },
+  {
+   "lego_id": "S0002L01",
+   "target": "dysgu",
+   "known": "to learn",
+   "seed": 2,
+   "need": {
+    "lego": "S0002L01",
+    "build": 0,
+    "use": 3
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i’n moyn dysgu siarad",
+     "known": "I want to learn to speak"
+    },
+    {
+     "role": "use",
+     "target": "dw i’n moyn trio dysgu",
+     "known": "I want to try to learn"
+    },
+    {
+     "role": "use",
+     "target": "dysgu siarad",
+     "known": "to learn to speak"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0002L02",
+   "target": "dw i’n trio",
+   "known": "I’m trying",
+   "seed": 2,
+   "need": {
+    "lego": "S0002L02",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i’n trio dysgu siarad",
+     "known": "I’m trying to learn to speak"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0003L01",
+   "target": "dw i’n mynd i",
+   "known": "I’m going to",
+   "seed": 3,
+   "need": {
+    "lego": "S0003L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i’n mynd i ddysgu siarad",
+     "known": "I’m going to learn to speak"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0004L01",
+   "target": "ymarfer",
+   "known": "to practise",
+   "seed": 4,
+   "need": {
+    "lego": "S0004L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i’n moyn trio ymarfer Cymraeg",
+     "known": "I want to try to practise Welsh"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0005L01",
+   "target": "ymarfer siarad",
+   "known": "to practise speaking",
+   "seed": 5,
+   "need": {
+    "lego": "S0005L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i’n mynd i drio ymarfer siarad",
+     "known": "I’m going to try to practise speaking"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0006L01",
+   "target": "alla i ddim",
+   "known": "I can’t",
+   "seed": 6,
+   "need": {
+    "lego": "S0006L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "alla i ddim dysgu siarad",
+     "known": "I can’t learn to speak"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0006L02",
+   "target": "cofio",
+   "known": "to remember",
+   "seed": 6,
+   "need": {
+    "lego": "S0006L02",
+    "build": 0,
+    "use": 2
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i’n trio cofio sut i siarad",
+     "known": "I’m trying to remember how to speak"
+    },
+    {
+     "role": "use",
+     "target": "dw i’n moyn cofio sut i ymarfer",
+     "known": "I want to remember how to practise"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0008L01",
+   "target": "dw i dal yn moyn",
+   "known": "I still want",
+   "seed": 8,
+   "need": {
+    "lego": "S0008L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": []
+  },
+  {
+   "lego_id": "S0009L01",
+   "target": "dweud",
+   "known": "to say",
+   "seed": 9,
+   "need": {
+    "lego": "S0009L01",
+    "build": 0,
+    "use": 2
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "alla i ddim dweud rhywbeth",
+     "known": "I can’t say something"
+    },
+    {
+     "role": "use",
+     "target": "dw i’n trio dweud rhywbeth",
+     "known": "I’m trying to say something"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0009L02",
+   "target": "rhywbeth",
+   "known": "something",
+   "seed": 9,
+   "need": {
+    "lego": "S0009L02",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i angen cofio rhywbeth",
+     "known": "I need to remember something"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0009L03",
+   "target": "yn Gymraeg",
+   "known": "in Welsh",
+   "seed": 9,
+   "need": {
+    "lego": "S0009L03",
+    "build": 0,
+    "use": 3
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i’n trio cofio sut i ddweud rhywbeth yn Gymraeg",
+     "known": "I’m trying to remember how to say something in Welsh"
+    },
+    {
+     "role": "use",
+     "target": "dw i’n moyn dysgu sut i ddweud rhywbeth yn Gymraeg",
+     "known": "I want to learn how to say something in Welsh"
+    },
+    {
+     "role": "use",
+     "target": "dw i angen cofio sut i ddweud rhywbeth yn Gymraeg",
+     "known": "I need to remember how to say something in Welsh"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0010L01",
+   "target": "beth",
+   "known": "what",
+   "seed": 10,
+   "need": {
+    "lego": "S0010L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "alla i ddim cofio beth dw i’n trio dysgu",
+     "known": "I can’t remember what I’m trying to learn"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0012L02",
+   "target": "ac",
+   "known": "and",
+   "seed": 12,
+   "need": {
+    "lego": "S0012L02",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "ac o’n i’n moyn dweud rhywbeth yn Gymraeg",
+     "known": "and I wanted to say something in Welsh"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0016L01",
+   "target": "dw i wedi anghofio",
+   "known": "I’ve forgotten",
+   "seed": 16,
+   "need": {
+    "lego": "S0016L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i wedi anghofio sut i ddweud rhywbeth yn Gymraeg",
+     "known": "I’ve forgotten how to say something in Welsh"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0017L01",
+   "target": "dw i wedi bod yn dysgu",
+   "known": "I’ve been learning",
+   "seed": 17,
+   "need": {
+    "lego": "S0017L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "ond dw i wedi bod yn dysgu am fis",
+     "known": "but I’ve been learning for a month"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0017L02",
+   "target": "am fis",
+   "known": "for a month",
+   "seed": 17,
+   "need": {
+    "lego": "S0017L02",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "ond well i fi ymarfer am fis",
+     "known": "but I’d better practise for a month"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0018L01",
+   "target": "dw i wedi bod yn siarad",
+   "known": "I’ve been speaking",
+   "seed": 18,
+   "need": {
+    "lego": "S0018L01",
+    "build": 0,
+    "use": 3
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i wedi bod yn siarad am biti mis nawr",
+     "known": "I’ve been speaking for about a month now"
+    },
+    {
+     "role": "use",
+     "target": "dw i wedi bod yn siarad yn Gymraeg am fis",
+     "known": "I’ve been speaking in Welsh for a month"
+    },
+    {
+     "role": "use",
+     "target": "ond dw i wedi bod yn siarad am fis",
+     "known": "but I’ve been speaking for a month"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0019L01",
+   "target": "o’n i’n trio",
+   "known": "I was trying",
+   "seed": 19,
+   "need": {
+    "lego": "S0019L01",
+    "build": 0,
+    "use": 2
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "o’n i’n trio dysgu Cymraeg",
+     "known": "I was trying to learn Welsh"
+    },
+    {
+     "role": "use",
+     "target": "o’n i’n trio cofio sut i ddweud",
+     "known": "I was trying to remember how to say"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0021L01",
+   "target": "mae rhaid i fi",
+   "known": "I must",
+   "seed": 21,
+   "need": {
+    "lego": "S0021L01",
+    "build": 0,
+    "use": 2
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "mae rhaid i fi gofio sut i siarad Cymraeg",
+     "known": "I must remember how to speak Welsh"
+    },
+    {
+     "role": "use",
+     "target": "mae rhaid i fi ddysgu sut i ddweud rhywbeth",
+     "known": "I must learn how to say something"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0021L03",
+   "target": "mae dal rhaid i fi",
+   "known": "I still must",
+   "seed": 21,
+   "need": {
+    "lego": "S0021L03",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": []
+  },
+  {
+   "lego_id": "S0022L01",
+   "target": "mae gyda fi",
+   "known": "I’ve got",
+   "seed": 22,
+   "need": {
+    "lego": "S0022L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "mae gyda fi fwy i wella",
+     "known": "I’ve got more to improve"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0024L02",
+   "target": "hoffen i",
+   "known": "I’d like",
+   "seed": 24,
+   "need": {
+    "lego": "S0024L02",
+    "build": 0,
+    "use": 2
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "hoffen i ymarfer mwy",
+     "known": "I’d like to practise more"
+    },
+    {
+     "role": "use",
+     "target": "dw i’n meddwl hoffen i ddysgu mwy",
+     "known": "I think I’d like to learn more"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0025L02",
+   "target": "os",
+   "known": "if",
+   "seed": 25,
+   "need": {
+    "lego": "S0025L02",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "os galla i gofio",
+     "known": "if I can remember"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0025L03",
+   "target": "dw i ddim yn siŵr",
+   "known": "I’m not sure",
+   "seed": 25,
+   "need": {
+    "lego": "S0025L03",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i ddim yn siŵr os galla i ddysgu Cymraeg",
+     "known": "I’m not sure if I can learn Welsh"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0032L01",
+   "target": "ti angen",
+   "known": "you need",
+   "seed": 32,
+   "need": {
+    "lego": "S0032L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "ti angen dweud rhywbeth eto",
+     "known": "you need to say something again"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0035L01",
+   "target": "ddwedest ti",
+   "known": "you said",
+   "seed": 35,
+   "need": {
+    "lego": "S0035L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "ddwedest ti bo’ ti’n siarad hi’n dda iawn",
+     "known": "you said that you speak it very well"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0036L01",
+   "target": "be’ ddwedest ti",
+   "known": "what you said",
+   "seed": 36,
+   "need": {
+    "lego": "S0036L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "dw i’n meddwl bo’ fi’n cofio be’ ddwedest ti",
+     "known": "I think I remember what you said"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0038L01",
+   "target": "wyt ti ’di bod yn dysgu?",
+   "known": "have you been learning?",
+   "seed": 38,
+   "need": {
+    "lego": "S0038L01",
+    "build": 0,
+    "use": 1
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "wyt ti ’di bod yn dysgu sut i ddweud rhywbeth?",
+     "known": "have you been learning how to say something?"
+    }
+   ]
+  },
+  {
+   "lego_id": "S0039L01",
+   "target": "wnest ti ddechrau",
+   "known": "you started",
+   "seed": 39,
+   "need": {
+    "lego": "S0039L01",
+    "build": 0,
+    "use": 2
+   },
+   "drafts": [
+    {
+     "role": "use",
+     "target": "wnest ti ddechrau dysgu wythnos yn ôl",
+     "known": "you started learning a week ago"
+    },
+    {
+     "role": "use",
+     "target": "wnest ti ddechrau ymarfer siarad Cymraeg",
+     "known": "you started to practise speaking Welsh"
+    }
+   ]
+  }
+ ],
+ "fails": 0,
+ "dal": 0
+}
