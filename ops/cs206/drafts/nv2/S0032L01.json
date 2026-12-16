@@ -1,0 +1,88 @@
+{
+ "lego_id": "S0032L01",
+ "seed": 32,
+ "belt": "Orange",
+ "target": "ti’n siarad",
+ "known": "you speak",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0030L01",
+  "target": "ti’n siarad"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os ti’n siarad Cymraeg",
+   "known": "I’m not sure if you speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn siŵr os ti’n siarad Cymraeg",
+    "known": "I’m not sure if you speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n siarad mwy rŵan",
+   "known": "you’re speaking more now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ti’n siarad mwy nawr",
+    "known": "you’re speaking more now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio os ti’n siarad Cymraeg",
+   "known": "I can’t remember if you speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio os ti’n siarad Cymraeg",
+    "known": "I can’t remember if you speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os ti’n siarad Cymraeg, liciwn i ymarfer efo chdi",
+   "known": "if you speak Welsh, I’d like to practise with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "achos ti’n siarad Cymraeg",
+   "known": "because you speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "liciwn i siarad Cymraeg efo chdi achos ti’n siarad yn dda iawn",
+   "known": "I’d like to speak Welsh with you because you speak very well",
+   "fails": [
+    "untaught: dda iawn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ond ti’n siarad yn dda iawn",
+   "known": "but you speak very well",
+   "fails": [
+    "untaught: dda iawn"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

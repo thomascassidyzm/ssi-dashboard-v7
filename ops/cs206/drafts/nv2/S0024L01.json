@@ -1,0 +1,94 @@
+{
+ "lego_id": "S0024L01",
+ "seed": 24,
+ "belt": "Orange",
+ "target": "y cyfle",
+ "known": "the chance",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0023L02",
+  "target": "y cyfle"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i angen y cyfle i ymarfer siarad Cymraeg",
+   "known": "I need the chance to practise speaking Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i angen y cyfle i ymarfer siarad Cymraeg",
+    "known": "I need the chance to practise speaking Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen y cyfle i ddeud rhywbeth",
+   "known": "I need the chance to say something",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen y cyfle i siarad",
+   "known": "I need the chance to speak",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen y cyfle i ymarfer siarad",
+   "known": "I need the chance to practise speaking",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio’r cyfle i ddeud rhywbeth",
+   "known": "I want the chance to say something",
+   "fails": [
+    "does not contain the LEGO \"y cyfle\" as whole words",
+    "untaught: 'r"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "o’n i isio’r cyfle i siarad",
+   "known": "I wanted the chance to speak",
+   "fails": [
+    "does not contain the LEGO \"y cyfle\" as whole words",
+    "untaught: 'r"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio’r cyfle i ymarfer siarad",
+   "known": "I want the chance to practise speaking",
+   "fails": [
+    "does not contain the LEGO \"y cyfle\" as whole words",
+    "untaught: 'r"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhaid i mi gael y cyfle i siarad Cymraeg",
+   "known": "I must get the chance to speak Welsh",
+   "fails": [
+    "untaught: gael"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"rhaid i mi gael y cyfle i siarad Cymraeg\" = \"I must get the chance to speak Welsh\": untaught: gael"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

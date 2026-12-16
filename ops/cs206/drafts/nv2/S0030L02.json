@@ -1,0 +1,106 @@
+{
+ "lego_id": "S0030L02",
+ "seed": 30,
+ "belt": "Orange",
+ "target": "diddorol",
+ "known": "interesting",
+ "build": 0,
+ "use": 0,
+ "needB": 3,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0293L04",
+  "target": "diddorol"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0036L02B07",
+   "from": "S0036L02",
+   "target": "rhywbeth diddorol",
+   "known": "something interesting"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio deud rhywbeth diddorol",
+   "known": "I want to say something interesting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae gen i rywbeth diddorol i ddeud",
+   "known": "I’ve got something interesting to say",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi dysgu rhywbeth diddorol",
+   "known": "I’ve learnt something interesting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n trio deud rhywbeth diddorol",
+   "known": "I was trying to say something interesting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "rhywbeth diddorol i ddeud",
+   "known": "something interesting to say",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "rhywbeth diddorol i ddysgu",
+   "known": "something interesting to learn",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "rhywbeth diddorol yn y Gymraeg",
+   "known": "something interesting in Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "build",
+   "target": "mae’n ddiddorol",
+   "known": "it’s interesting",
+   "fails": [
+    "does not contain the LEGO \"diddorol\" as whole words"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "ddiddorol iawn",
+   "known": "very interesting",
+   "fails": [
+    "does not contain the LEGO \"diddorol\" as whole words",
+    "untaught: iawn"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "rhywbeth diddorol iawn",
+   "known": "something very interesting",
+   "fails": [
+    "untaught: iawn"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
