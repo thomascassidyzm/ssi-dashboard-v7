@@ -1,0 +1,114 @@
+{
+ "lego_id": "S0043L01",
+ "seed": 43,
+ "belt": "Green",
+ "target": "gallet ti",
+ "known": "you could",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0046L01",
+  "target": "mi fedri di"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gallet ti ymarfer",
+   "known": "you could practise",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gallet ti siarad Cymraeg",
+   "known": "you could speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gallet ti drio eto",
+   "known": "you could try again",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gallet ti ddysgu Cymraeg",
+   "known": "you could learn Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gallet ti ddweud rhywbeth arall",
+   "known": "you could say something else",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gallet ti ddweud",
+   "known": "you could say",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gallet ti ddweud e",
+   "known": "you could say it",
+   "fails": [
+    "untaught: e",
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gallet ti ddweud rhywbeth",
+   "known": "you could say something",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gallet ti ddweud e nawr",
+   "known": "you could say it now",
+   "fails": [
+    "untaught: e",
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gallet ti siarad yn araf",
+   "known": "you could speak slowly",
+   "fails": [
+    "untaught: araf"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gallet ti ddweud e eto",
+   "known": "you could say it again",
+   "fails": [
+    "untaught: e"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

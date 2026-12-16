@@ -1,0 +1,97 @@
+{
+ "lego_id": "S0044L02",
+ "seed": 44,
+ "belt": "Green",
+ "target": "yn araf",
+ "known": "slowly",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0047L02",
+  "target": "yn araf"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "allet ti siarad yn araf?",
+   "known": "could you speak slowly?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dysgu yn araf",
+   "known": "I’m learning slowly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ymarfer yn araf",
+   "known": "to practise slowly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn i fi siarad yn araf?",
+   "known": "do you want me to speak slowly?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio siarad yn araf",
+   "known": "I’m trying to speak slowly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn siarad yn araf",
+   "known": "I want to speak slowly",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dysgu’n araf",
+   "known": "to learn slowly",
+   "fails": [
+    "does not contain the LEGO \"yn araf\" as whole words",
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "siarad yn araf",
+   "known": "to speak slowly",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ti’n siarad yn araf",
+   "known": "you speak slowly",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

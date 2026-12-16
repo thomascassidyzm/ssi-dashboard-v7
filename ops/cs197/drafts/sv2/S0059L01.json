@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0059L01",
+ "seed": 59,
+ "belt": "Green",
+ "target": "ma fe’n moyn",
+ "known": "he wants",
+ "build": 0,
+ "use": 3,
+ "needB": 3,
+ "needU": 2,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0198L01B03",
+   "from": "S0198L01",
+   "target": "ma fe’n moyn gwybod os ti angen unrhyw beth arall",
+   "known": "he wants to know if you need anything else"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "ma fe’n moyn",
+   "known": "he wants",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "build",
+   "target": "ma fe’n moyn siarad",
+   "known": "he wants to speak",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "ma fe’n moyn siarad gyda ti",
+   "known": "he wants to speak with you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n moyn ymarfer mwy",
+   "known": "he wants to practise more",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

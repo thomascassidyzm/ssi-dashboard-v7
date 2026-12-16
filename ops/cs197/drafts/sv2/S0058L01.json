@@ -1,0 +1,111 @@
+{
+ "lego_id": "S0058L01",
+ "seed": 58,
+ "belt": "Green",
+ "target": "ma fe",
+ "known": "he is",
+ "build": 0,
+ "use": 1,
+ "needB": 3,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "ma fe",
+   "known": "he is",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi dysgu Cymraeg",
+   "known": "he’s learnt Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "ma fe wedi",
+   "known": "he has",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "ma fe wedi dechrau",
+   "known": "he’s started",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi dechrau dysgu Cymraeg",
+   "known": "he’s started to learn Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi trio siarad Cymraeg",
+   "known": "he’s tried to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi ymarfer gyda fi",
+   "known": "he’s practised with me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "build",
+   "target": "ma fe’n dysgu",
+   "known": "he’s learning",
+   "fails": [
+    "does not contain the LEGO \"ma fe\" as whole words"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "ma fe’n dysgu Cymraeg",
+   "known": "he’s learning Welsh",
+   "fails": [
+    "does not contain the LEGO \"ma fe\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n siarad Cymraeg nawr",
+   "known": "he’s speaking Welsh now",
+   "fails": [
+    "does not contain the LEGO \"ma fe\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n trio cofio",
+   "known": "he’s trying to remember",
+   "fails": [
+    "does not contain the LEGO \"ma fe\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n ymarfer gyda fi",
+   "known": "he’s practising with me",
+   "fails": [
+    "does not contain the LEGO \"ma fe\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

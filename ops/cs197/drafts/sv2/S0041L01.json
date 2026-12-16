@@ -1,0 +1,104 @@
+{
+ "lego_id": "S0041L01",
+ "seed": 41,
+ "belt": "Green",
+ "target": "pan",
+ "known": "when",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0044L01",
+  "target": "pan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pan wnest ti ddechrau gwella",
+   "known": "when you started to improve",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan o’n i’n dysgu Cymraeg",
+   "known": "when I was learning Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan ti’n siarad Cymraeg",
+   "known": "when you speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan ti’n ymarfer",
+   "known": "when you practise",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan o’n i’n trio siarad",
+   "known": "when I was trying to speak",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pan ddwedest ti",
+   "known": "when you said",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan ddwedest ti fe",
+   "known": "when you said it",
+   "fails": [
+    "untaught: fe",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan o’n i’n trio cofio",
+   "known": "when I was trying to remember",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan wnest ti ddechrau dysgu",
+   "known": "when you started to learn",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan wnes i ddechrau siarad Cymraeg",
+   "known": "when I started to speak Welsh",
+   "fails": [
+    "untaught: wnes"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

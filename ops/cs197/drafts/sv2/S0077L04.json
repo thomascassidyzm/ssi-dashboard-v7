@@ -1,0 +1,35 @@
+{
+ "lego_id": "S0077L04",
+ "seed": 77,
+ "belt": "Green",
+ "target": "yn y tŷ bwyta",
+ "known": "in the restaurant",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S0079L02",
+  "target": "yn y tŷ bwyta"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "siarad Cymraeg yn y tŷ bwyta",
+   "known": "to speak Welsh in the restaurant",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0079L02U07",
+    "target": "siarad Cymraeg yn y tŷ bwyta",
+    "known": "to speak Welsh in the restaurant"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

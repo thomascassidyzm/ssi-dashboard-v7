@@ -1,0 +1,87 @@
+{
+ "lego_id": "S0051L01",
+ "seed": 51,
+ "belt": "Green",
+ "target": "wnes i ddim",
+ "known": "I didn’t",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0054L01",
+  "target": "wnes i ddim"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0051L02U11",
+   "from": "S0051L02",
+   "target": "ond wnes i ddim deall",
+   "known": "but I didn’t understand"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnes i ddim dechrau",
+   "known": "I didn’t start",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim cofio",
+   "known": "I didn’t remember",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim ymarfer",
+   "known": "I didn’t practise",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim dweud e",
+   "known": "I didn’t say it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnes i ddim deall",
+   "known": "I didn’t understand",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim deall be’ ddwedest ti",
+   "known": "I didn’t understand what you said",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim deall e",
+   "known": "I didn’t understand it",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

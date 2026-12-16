@@ -1,0 +1,95 @@
+{
+ "lego_id": "S0040L01",
+ "seed": 40,
+ "belt": "Green",
+ "target": "wnest ti ddechrau?",
+ "known": "did you start?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0043L01",
+  "target": "wnest ti ddechrau?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau siarad Cymraeg?",
+   "known": "did you start to speak Welsh?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau cofio?",
+   "known": "did you start to remember?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau trio?",
+   "known": "did you start to try?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau wythnos yn ôl?",
+   "known": "did you start a week ago?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau gwella?",
+   "known": "did you start to improve?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau ymarfer?",
+   "known": "did you start to practise?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau dweud rhywbeth?",
+   "known": "did you start to say something?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau dysgu Cymraeg?",
+   "known": "did you start to learn Welsh?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau deall?",
+   "known": "did you start to understand?",
+   "fails": [
+    "untaught: deall"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

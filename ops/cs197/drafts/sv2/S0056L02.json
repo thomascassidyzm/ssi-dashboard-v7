@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0056L02",
+ "seed": 56,
+ "belt": "Green",
+ "target": "gofyn i ti",
+ "known": "to ask you",
+ "build": 0,
+ "use": 3,
+ "needB": 3,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0211L01",
+  "target": "gofyn i ti"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0073L04B02",
+   "from": "S0073L04",
+   "target": "dw i ddim yn moyn gofyn i ti nawr",
+   "known": "I don’t want to ask you now"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0108L03B03",
+   "from": "S0108L03",
+   "target": "do’n i ddim yn moyn gofyn unrhyw beth i ti",
+   "known": "I didn’t want to ask you anything"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "gofyn i ti",
+   "known": "to ask you",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "build",
+   "target": "moyn gofyn i ti",
+   "known": "to want to ask you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "dw i’n moyn gofyn i ti",
+   "known": "I want to ask you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
