@@ -1,0 +1,29 @@
+NEXT LINK of cs #871 (apply Kai-approved pdc_for_eng fix plan), Popty repo. Continue on branch cs/871-apply-kai-approved-pdc-for-eng-f (fetch it and build on it). FIRST read ops/871-pdc-apply/HANDOFF.md on that branch: it holds the read routes, the op shape, and the fact that timer units cannot sign (send from the job itself).
+
+LANDED: milestone 1 (governor proof) and F2 batch 1 (25 of 48 rows, seeds 5-6), event 3ab1e239-d0ce-4851-90bf-f95a3612d3b0. START at milestone 2: finish F2 (the remaining 23 rows in caps.json "kn" after S0006L02U01, incl. LEGO S0005L01; KEEP APPROVED).
+
+AUTHORITY + TERMS (Tom's Watson via Kai's Watson, 15 Dec): Kai's yes is the whole authority (#632·AT); never ask Tom. Write ONLY via node tools/agent-admin/call.cjs --key kai --agent kai-871 POST /api/admin/course-edit/pdc_for_eng/edit-batch --body-file <file>, sent directly from the job (never a timer unit). Batches of <=25 rows, >=2 s apart, Popty /health dbLoadGate.level green before each, per-row live text check (dry run with expect) and audit check (audit-events by primary_key: any edit since 15 Dec 04:11Z by someone else = HOLD that seed) before each send. Stop and report if the watchdog flags a statement. FREEZE: no writes Wed 16 Dec 20:45-21:15Z. Skip seed 668. No hand-written DB code, no audio, no tests. Keep bodies/outputs in ops/871-pdc-apply/, commit + push as you go. One line per pass: "KAI GO: pdc_for_eng <family> event <id>". Mark milestones done via POST /api/job-journal {"done":{"n":..,"note":..,"sha":<event id>}} and /api/job-progress (steps_total 14). Read course-methodology-canon.md before writing any phrase; new phrases use only words taught at or before their seed.
+
+PLAN DATA: branch origin/cs/826-pdc-scan-fix-plan-then-tamil, ops/pdc-build/scan-plan-826/ (PLAN.md, caps.json, p26.json). Plan family numbers 5/6/7 == F5/F6/F7 below. Family 6 row ids: published review d/2b098a4a (#852·AX / #860·AX). Italian precedent #869·AX: Italian never resolved smettere/fermarsi.
+
+DECISIONS (Kai, 15 Dec; do not re-open):
+- F1 YES: add each seed sentence as a practice phrase: 277 rows (263 under the seed's own last new LEGO, 14 mapped per PLAN.md). No unapprove. Seed 19's row goes in after case 11.
+- F2 YES: i'm->I'm, pennsylvania->Pennsylvania (48 rows, seeds 5,6,7,9,10,66,136). KEEP APPROVED.
+- F3 YES: capitalise Leit/Dreck/Geld/Arewet/Deitsch (16 rows, seeds 5,22,66,76,248,279,286). KEEP APPROVED.
+- F4 YES: re-cut the LEGOs of seeds 86/283/527/585/640 to their current sentences AND rebuild their phrases valid. Unapprove those 5.
+- F5 NO (S0637L01U04 stays; stop flagging).
+- F7 YES: S0237L03 "er hot gewollt" -> not-new; delete its 13 phrases.
+- F6.1: grow S0065L04 to "it's important to take time = es iss wichdich, fer Zeit nemme". Fer-LEGO phrases use varied frames (it's okay/useful/nice/important to...); seed 27 bare basket gets valid NO-fer frames (I want/like/have to...). Kai: "if we're asking for fer, it always has a cue in the phrase ... they contrast but not within the basket". Course-wide: check the 21 other "to...=fer" LEGOs and 23 "it's...to" rows without fer; fix clear ones, LIST the rest.
+- F6.2: S0076L03 = "how much I've learned = wie viel ich gelannt hab" (no schunn); put schunn/already into some phrases; drop S0076L03B01; if schunn=already is not a LEGO at/before seed 76, add it as its own LEGO in seed 76.
+- F6.3: S0226L01B02/U02/U03/U06 sell Mann -> seller Mann. Unapprove 226.
+- F6.4: grow S0266L02 to "of my dad = vun meim Daadi".
+- F6.5: grow S0267L01 to "from your friend = vun deim Freind"; drop S0267L01B03; DELETE S0025L03U03, S0083L05U02, S0083L05U03, S0084L01U02, S0088L01U04, S0090L01U05, S0110L01U05, S0115L01B02, S0142L01B03, S0142L01U04, S0583L01U03 after verifying each is the non-dative row. Seeds only losing rows stay approved; unapprove 267.
+- F6.6: S0176L03B03 -> letschtes Yaahr. Unapprove 176.
+- F6.7: grep ops/194-ita-not-able-to, ops/455-ita-for-eng-p9 and the ita presentations for smettere/fermarsi; mirror if found, else write presentation text at the schtoppe LEGO intro (seed 402) explaining the contrast with uffheere, with an example. stop-doing=uffheere, halt=schtoppe; fix cross-overs; grow S0471L01 to "do you want to stop for a rest = witt du schtoppe fer en Ruh"; cue-less schtoppe prompts stay.
+- F6.8: ihr everywhere (11 rows in seed 242 incl. the seed sentence); S0635L02U05 fer ihre -> ihr. Unapprove 242.
+- F6.9: the 8 stand-alone "deet sell..." rows S0090L02B03,U01,U02,U03,U05 and S0090L03B02,U02,U05: give each an if-clause from words taught by seed 90, else delete. Unapprove 90 only if any row is rewritten.
+- F6.10: delete S0183L03B02; in the 12 build rows across 11 seeds with heit after a participle, move heit before the participle where natural, else delete.
+- F6.11: uffheere zu schwetze everywhere (seed sentences 19 and 240 + 9 phrases). Unapprove 19 and 240.
+Unapprove via POST /api/admin/unapprove-seeds {courseCode, seeds, apply:true} (Kai key). Any mismatch with the plan's "before" = HELD, never forced; where the plan leaves a gap, hold and list.
+
+MILESTONES (journal already declared; n = these numbers): 2 F2, 3 F3, 4 F7, 5 F6 cases 3/4/6/8, 6 F6.5, 7 F6.10, 8 F6.11, 9 F6.9, 10 F6.2, 11 F6.1 + fer check, 12 F6.7, 13 F4, 14 F1, then publish ONE plain-English result page (/api/publish-doc): changes per family, held rows with reasons, unresolved fer list, seeds now back with Doug. Kai's deadline: Thu 17 Dec midday. If context passes ~300k tokens, update the journal and dispatch the next link the same way. Report: one paragraph, a KAI GO line per pass, landing line (branch; not merged; not deployed; content writes live via Popty).
