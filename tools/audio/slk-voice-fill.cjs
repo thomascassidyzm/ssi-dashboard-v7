@@ -130,7 +130,7 @@ async function fill(role) {
   }
   const par = Number(arg('--parallel', process.env.FILL_PARALLEL || 4))
   let next = 0
-  const worker = async () => { while (!stop && !capHit && next < todo.length) { await waitGreen(); if (stop || capHit) break; const t = todo[next++]; try { await one(t) } catch (e) { stop = `error: ${e.message}` } } }
+  const worker = async () => { while (!stop && !capHit && next < todo.length) { await waitGreen(); if (stop || capHit) break; if (next >= todo.length) break; const t = todo[next++]; try { await one(t) } catch (e) { stop = `error: ${e.message}` } } }
   await Promise.all([...Array(par).keys()].map(worker))
   console.log(`fill ${role}: ${n} texts this run; today ${spentToday}${capHit ? ' — DAY CAP' : ''}${stop ? ' — STOPPED: ' + stop : ''}`)
   if (stop) return 2
