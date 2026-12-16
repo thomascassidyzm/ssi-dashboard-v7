@@ -1,0 +1,89 @@
+{
+ "lego_id": "S0262L01",
+ "seed": 262,
+ "belt": "Purple",
+ "target": "mae’n fyd mawr",
+ "known": "it’s a big world",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr",
+   "known": "it’s a big world",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ond mae’n fyd mawr",
+   "known": "but it’s a big world",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod, mae’n fyd mawr",
+   "known": "I know, it’s a big world",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr, ti’n gwybod",
+   "known": "it’s a big world, you know",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr i blant",
+   "known": "it’s a big world for children",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr, tydi?",
+   "known": "it’s a big world, isn’t it?",
+   "fails": [
+    "untaught: tydi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wel, mae’n fyd mawr",
+   "known": "well, it’s a big world",
+   "fails": [
+    "untaught: wel"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ond wedyn, mae’n fyd mawr",
+   "known": "but then, it’s a big world",
+   "fails": [
+    "untaught: wedyn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n fyd mawr allan yna",
+   "known": "it’s a big world out there",
+   "fails": [
+    "untaught: yna"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0261L01",
+ "seed": 261,
+ "belt": "Purple",
+ "target": "gad i mi",
+ "known": "let me",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0278L01",
+  "target": "gad i fi"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1466L01B02",
+   "from": "S1466L01",
+   "target": "gad i mi stopio",
+   "known": "let me stop"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1466L01U01",
+   "from": "S1466L01",
+   "target": "mae’n ddrwg gen i, ond gad i mi esbonio",
+   "known": "I’m sorry, but let me explain"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gad i mi",
+   "known": "let me",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "gad i mi helpu",
+   "known": "let me help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gad i mi feddwl",
+   "known": "let me think",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "lego_id": "S0261L02",
+ "seed": 261,
+ "belt": "Purple",
+ "target": "daflu",
+ "known": "throw",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0272L05B02",
+   "from": "S0272L05",
+   "target": "dw i angen gofyn i ti daflu fo",
+   "known": "I need to ask you to throw it"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1466L02U02",
+   "from": "S1466L02",
+   "target": "tro nesa’ gad i mi daflu",
+   "known": "next time let me throw"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid daflu fo",
+   "known": "don’t throw it",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio daflu fo",
+   "known": "I want to throw it",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ga i daflu fo?",
+   "known": "can I throw it?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
