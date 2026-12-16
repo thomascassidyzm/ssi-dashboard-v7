@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0178L01",
+ "seed": 178,
+ "belt": "Purple",
+ "target": "llai o amser",
+ "known": "less time",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0172L01",
+  "target": "llai o amser"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn hala llai o amser yn gweithio",
+   "known": "I want to spend less time working",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae llai o amser gyda fi y dyddiau ’ma",
+   "known": "I’ve got less time these days",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ges i llai o amser ddoe",
+   "known": "I had less time yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "llai o amser",
+   "known": "less time",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i angen llai o amser",
+   "known": "I need less time",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i angen llai o amser\" = \"I need less time\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

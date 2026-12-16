@@ -1,0 +1,122 @@
+{
+ "lego_id": "S0044L01",
+ "seed": 44,
+ "belt": "Green",
+ "target": "allet ti ddweud?",
+ "known": "could you say?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0047L01",
+  "target": "fedri di ddeud?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "allet ti ddweud rhywbeth?",
+   "known": "could you say something?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud be’ ti’n moyn?",
+   "known": "could you say what you want?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud rhywbeth yn Gymraeg?",
+   "known": "could you say something in Welsh?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud sut i ymarfer?",
+   "known": "could you say how to practise?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud pryd?",
+   "known": "could you say when?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "allet ti ddweud e eto?",
+   "known": "could you say it again?",
+   "fails": [
+    "untaught: e",
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud rhywbeth arall?",
+   "known": "could you say something else?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud be’ ddwedest ti eto?",
+   "known": "could you say what you said again?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud e yn araf?",
+   "known": "could you say it slowly?",
+   "fails": [
+    "untaught: e"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud e nawr?",
+   "known": "could you say it now?",
+   "fails": [
+    "untaught: e"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud e’n arafach?",
+   "known": "could you say it more slowly?",
+   "fails": [
+    "untaught: e arafach"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddweud e’n araf?",
+   "known": "could you say it slowly?",
+   "fails": [
+    "untaught: e"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"allet ti ddweud e’n araf?\" = \"could you say it slowly?\": untaught: e"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

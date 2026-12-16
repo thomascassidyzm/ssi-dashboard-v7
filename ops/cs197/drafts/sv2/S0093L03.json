@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0093L03",
+ "seed": 93,
+ "belt": "Blue",
+ "target": "ychydig o ffrindiau",
+ "known": "a few friends",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0095L03",
+  "target": "ychydig o ffrindiau"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0097L03B05",
+   "from": "S0097L03",
+   "target": "do, es i mas gyda ychydig o ffrindiau nos Sadwrn",
+   "known": "yes, I went out with a few friends on Saturday night"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0109L02U17",
+   "from": "S0109L02",
+   "target": "wyt ti’n moyn mynd mas gyda ychydig o ffrindiau?",
+   "known": "do you want to go out with a few friends?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n nabod ychydig o ffrindiau sy’n siarad Cymraeg",
+   "known": "I know a few friends who speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ymarfer gyda ychydig o ffrindiau",
+   "known": "to practise with a few friends",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae ychydig o ffrindiau gyda fi",
+   "known": "I’ve got a few friends",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

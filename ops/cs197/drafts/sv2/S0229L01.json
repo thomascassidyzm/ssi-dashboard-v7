@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0229L01",
+ "seed": 229,
+ "belt": "Purple",
+ "target": "ti’n cerdded",
+ "known": "you walk",
+ "build": 6,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0217L01",
+  "target": "ti’n cerdded"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ti’n cerdded gyda fi",
+   "known": "you walk with me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n cerdded mor glou",
+   "known": "you walk so quickly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n cerdded yn aml",
+   "known": "you walk often",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n cerdded i’r ysgol",
+   "known": "you walk to school",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ti’n cerdded i’r gwaith",
+   "known": "you walk to work",
+   "fails": [
+    "untaught: gwaith"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

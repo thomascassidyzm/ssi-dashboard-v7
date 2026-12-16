@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0002L02",
+ "seed": 2,
+ "belt": "White",
+ "target": "dw i’n trio",
+ "known": "I’m trying",
+ "build": 3,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0002L02",
+  "target": "dw i’n trio"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n trio dysgu Cymraeg",
+   "known": "I’m trying to learn Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio dysgu Cymraeg",
+    "known": "I’m trying to learn Welsh"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio dysgu siarad Cymraeg",
+   "known": "I’m trying to learn to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio dysgu siarad Cymraeg",
+    "known": "I’m trying to learn to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio dysgu siarad",
+   "known": "I’m trying to learn to speak",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio trio dysgu Cymraeg",
+   "known": "I want to try to learn Welsh",
+   "fails": [
+    "does not contain the LEGO \"dw i’n trio\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i isio trio dysgu Cymraeg\" = \"I want to try to learn Welsh\": does not contain the LEGO \"dw i’n trio\" as whole words"
+ ],
+ "exhausted": "seed 2 teaches only dw i isio / siarad / Cymraeg / dysgu / dw i’n trio: no further distinct phrase exists",
+ "unfilled": {
+  "build": 0,
+  "use": 2
+ }
+}

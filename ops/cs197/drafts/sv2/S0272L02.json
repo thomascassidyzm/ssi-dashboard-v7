@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0272L02",
+ "seed": 272,
+ "belt": "Purple",
+ "target": "’set ti’n gwybod",
+ "known": "if you knew",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0255L02",
+  "target": "’set ti’n gwybod"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "’set ti’n gwybod yr ateb, byddet ti’n dweud wrtha i",
+   "known": "if you knew the answer, you’d tell me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bydden i’n dweud wrthi hi ’set ti’n gwybod",
+   "known": "I’d tell her if you knew",
+   "fails": [
+    "untaught: wrthi"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"bydden i’n dweud wrthi hi ’set ti’n gwybod\" = \"I’d tell her if you knew\": untaught: wrthi"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 1
+ }
+}

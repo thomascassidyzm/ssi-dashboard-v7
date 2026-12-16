@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0161L02",
+ "seed": 161,
+ "belt": "Purple",
+ "target": "mor gyflym",
+ "known": "so quickly",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0165L02",
+  "target": "mor glou"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n mynd mor gyflym",
+   "known": "it goes so quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae’n mynd mor glou",
+    "known": "it goes so quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid â siarad mor gyflym",
+   "known": "don’t speak so quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "paid â siarad mor glou",
+    "known": "don’t speak so quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n dysgu mor gyflym",
+   "known": "he’s learning so quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ma fe’n dysgu mor glou",
+    "known": "he’s learning so quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n siarad mor gyflym",
+   "known": "she speaks so quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae hi’n siarad mor glou",
+    "known": "she speaks so quickly"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

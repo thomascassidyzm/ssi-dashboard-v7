@@ -1,0 +1,77 @@
+{
+ "lego_id": "S0213L02",
+ "seed": 213,
+ "belt": "Purple",
+ "target": "balch ohonot ti dy hun",
+ "known": "proud of yourself",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0223L01",
+  "target": "balch ohonot ti dy hunan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "balch ohonot ti dy hun",
+   "known": "proud of yourself",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "balch ohonot ti dy hunan",
+    "known": "proud of yourself"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ ti’n eitha’ balch ohonot ti dy hun",
+   "known": "I think that you’re fairly proud of yourself",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n meddwl bo’ ti’n eitha’ balch ohonot ti dy hunan",
+    "known": "I think that you’re fairly proud of yourself"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "balch ohonot ti dy hun? mi ddylet ti fod!",
+   "known": "proud of yourself? you should be!",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod bo’ chdi’n teimlo yn eitha’ balch ohonot ti dy hun",
+   "known": "I know that you feel fairly proud of yourself",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dylet ti fod mor falch ohonot ti dy hun",
+   "known": "you should be so proud of yourself",
+   "fails": [
+    "does not contain the LEGO \"balch ohonot ti dy hun\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n teimlo yn falch ohonot ti dy hun?",
+   "known": "do you feel proud of yourself?",
+   "fails": [
+    "does not contain the LEGO \"balch ohonot ti dy hun\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0050L01",
+ "seed": 50,
+ "belt": "Green",
+ "target": "deall",
+ "known": "understand",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0081L02U11",
+   "from": "S0081L02",
+   "target": "dw i’n moyn deall be’ ddwedest ti",
+   "known": "I want to understand what you said"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn deall",
+   "known": "I don’t understand",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n deall be’ dw i’n moyn?",
+   "known": "do you understand what I want?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n deall nawr",
+   "known": "I understand now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n trio deall",
+   "known": "I’m trying to understand",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti angen deall rhywbeth?",
+   "known": "do you need to understand something?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddeall?",
+   "known": "did you understand?",
+   "fails": [
+    "does not contain the LEGO \"deall\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnest ti ddeall?\" = \"did you understand?\": does not contain the LEGO \"deall\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

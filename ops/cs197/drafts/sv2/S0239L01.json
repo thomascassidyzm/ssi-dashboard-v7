@@ -1,0 +1,62 @@
+{
+ "lego_id": "S0239L01",
+ "seed": 239,
+ "belt": "Purple",
+ "target": "dod â",
+ "known": "to bring",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0227L01",
+  "target": "dod â"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dod â dishgled o de",
+   "known": "to bring a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dod â llyfr gyda ti",
+   "known": "to bring a book with you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dod â fy chwaer i",
+   "known": "to bring my sister",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ddod â’r plant",
+   "known": "I’m going to bring the children",
+   "fails": [
+    "does not contain the LEGO \"dod â\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "allet ti ddod â rhywbeth i yfed?",
+   "known": "could you bring something to drink?",
+   "fails": [
+    "does not contain the LEGO \"dod â\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

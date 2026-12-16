@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0153L01",
+ "seed": 153,
+ "belt": "Purple",
+ "target": "bywiog",
+ "known": "lively",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0150L01",
+  "target": "bywiog"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "eitha’ bywiog",
+   "known": "fairly lively",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "plant bywiog",
+   "known": "lively children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bachgen bywiog",
+   "known": "a lively boy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r plant yn eitha’ bywiog",
+   "known": "the children are fairly lively",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dau fachgen bywiog",
+   "known": "two lively boys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r ferch yn eitha’ bywiog heddiw",
+   "known": "the girl is fairly lively today",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r ferch yn eitha’ bywiog heddiw\" = \"the girl is fairly lively today\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

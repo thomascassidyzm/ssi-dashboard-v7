@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0126L02",
+ "seed": 126,
+ "belt": "Blue",
+ "target": "aros am",
+ "known": "to wait for",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0126L02",
+  "target": "aros am"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0137L01U09",
+   "from": "S0137L01",
+   "target": "dw i’n mynd i aros am fy mrawd i",
+   "known": "I’m going to wait for my brother"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "aros am fy mam i",
+   "known": "to wait for my mother",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn moyn aros am fy mrawd i",
+   "known": "I don’t want to wait for my brother",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn aros am dy chwaer di?",
+   "known": "do you want to wait for your sister?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n aros am ffrind",
+   "known": "I’m waiting for a friend",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n aros am ffrind\" = \"I’m waiting for a friend\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

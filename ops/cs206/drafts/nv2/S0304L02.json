@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0304L02",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "unrhyw un",
+ "known": "anyone",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0322L04",
+  "target": "unrhywun"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1531L02B01",
+   "from": "S1531L02",
+   "target": "unrhyw un sy’n sefyll",
+   "known": "anyone who is standing"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "unrhyw un",
+   "known": "anyone",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n nabod unrhyw un yn yr ardal hon?",
+   "known": "do you know anyone in this area?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i heb weld unrhyw un",
+   "known": "I haven’t seen anyone",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ydy unrhyw un yn medru helpu?",
+   "known": "can anyone help?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedr unrhyw un helpu?",
+   "known": "can anyone help?",
+   "fails": [
+    "untaught: fedr"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0143L01",
+ "seed": 143,
+ "belt": "Blue",
+ "target": "deg",
+ "known": "ten",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S1325L02",
+  "target": "deg"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "deg",
+   "known": "ten",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "deg o blant",
+   "known": "ten children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "deg o ffrindiau",
+   "known": "ten friends",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae deg o ffrindiau gyda fi",
+   "known": "I’ve got ten friends",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "deg gwydred o ddŵr",
+   "known": "ten glasses of water",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "deg o lyfrau",
+   "known": "ten books",
+   "fails": [
+    "untaught: lyfrau"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"deg o lyfrau\" = \"ten books\": untaught: lyfrau"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

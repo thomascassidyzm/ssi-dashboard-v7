@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0073L03",
+ "seed": 73,
+ "belt": "Green",
+ "target": "neithiwr",
+ "known": "last night",
+ "build": 0,
+ "use": 1,
+ "needB": 3,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0073L03",
+  "target": "neithiwr"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0073L04B01",
+   "from": "S0073L04",
+   "target": "do’n i ddim yn moyn gofyn i ti neithiwr",
+   "known": "I didn’t want to ask you last night"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0073L04B06",
+   "from": "S0073L04",
+   "target": "oedd hi’n moyn siarad Cymraeg neithiwr",
+   "known": "she wanted to speak Welsh last night"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0073L04B05",
+   "from": "S0073L04",
+   "target": "oedd hi’n moyn gofyn rhywbeth i ti neithiwr",
+   "known": "she wanted to ask you something last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "neithiwr",
+   "known": "last night",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "build",
+   "target": "wnes i ymarfer neithiwr",
+   "known": "I practised last night",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0073L03B02",
+    "target": "wnes i ymarfer neithiwr",
+    "known": "I practised last night"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "wnes i gwrdd â rhywun neithiwr",
+   "known": "I met someone last night",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0073L03B01",
+    "target": "wnes i gyfarfod rhywun neithiwr",
+    "known": "I met someone last night"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i gwrdd â ffrind neithiwr",
+   "known": "I met a friend last night",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0073L03U01",
+    "target": "wnes i gyfarfod ffrind neithiwr",
+    "known": "I met a friend last night"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

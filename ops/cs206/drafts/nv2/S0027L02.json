@@ -1,0 +1,84 @@
+{
+ "lego_id": "S0027L02",
+ "seed": 27,
+ "belt": "Orange",
+ "target": "dw i ddim yn siŵr",
+ "known": "I’m not sure",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0025L03",
+  "target": "dw i ddim yn siŵr"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os medra i siarad Cymraeg",
+   "known": "I’m not sure if I can speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn siŵr os galla i siarad Cymraeg",
+    "known": "I’m not sure if I can speak Welsh"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr beth dw i isio deud",
+   "known": "I’m not sure what I want to say",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn siŵr beth dw i’n moyn dweud",
+    "known": "I’m not sure what I want to say"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr sut i ddeud rhywbeth yn y Gymraeg",
+   "known": "I’m not sure how to say something in Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn siŵr sut i ddweud rhywbeth yn Gymraeg",
+    "known": "I’m not sure how to say something in Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os medra i ddeud rhywbeth",
+   "known": "I’m not sure if I can say something",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn siŵr os galla i ddweud rhywbeth",
+    "known": "I’m not sure if I can say something"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr beth dw i’n meddwl",
+   "known": "I’m not sure what I think",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr be’ dw i’n meddwl",
+   "known": "I’m not sure what I think",
+   "fails": [
+    "untaught: be'"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

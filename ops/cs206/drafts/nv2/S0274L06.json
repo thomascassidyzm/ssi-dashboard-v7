@@ -1,0 +1,101 @@
+{
+ "lego_id": "S0274L06",
+ "seed": 274,
+ "belt": "Purple",
+ "target": "yn caru",
+ "known": "love",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0292L04",
+  "target": "caru"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i yn caru chdi",
+   "known": "I love you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw yn caru y gwyliau",
+   "known": "they love the holidays",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni yn caru siarad Cymraeg",
+   "known": "we love speaking Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi yn caru ei chwaer",
+   "known": "she loves her sister",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti yn caru fo?",
+   "known": "do you love him?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n caru chdi",
+   "known": "I love you",
+   "fails": [
+    "does not contain the LEGO \"yn caru\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n caru y gwyliau",
+   "known": "they love the holidays",
+   "fails": [
+    "does not contain the LEGO \"yn caru\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n caru siarad Cymraeg",
+   "known": "we love speaking Welsh",
+   "fails": [
+    "does not contain the LEGO \"yn caru\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n caru ei phlant",
+   "known": "she loves her children",
+   "fails": [
+    "does not contain the LEGO \"yn caru\" as whole words",
+    "untaught: phlant"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n caru fo?",
+   "known": "do you love him?",
+   "fails": [
+    "does not contain the LEGO \"yn caru\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

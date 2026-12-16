@@ -1,0 +1,94 @@
+{
+ "lego_id": "S0052L01",
+ "seed": 52,
+ "belt": "Green",
+ "target": "gyda fi",
+ "known": "with me",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0055L01",
+  "target": "efo fi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gyda fi nawr",
+   "known": "with me now",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0055L01B01",
+    "target": "efo fi rŵan",
+    "known": "with me now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allet ti ymarfer gyda fi?",
+   "known": "could you practise with me?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0055L01U02",
+    "target": "fedri di ymarfer efo fi?",
+    "known": "could you practise with me?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti angen ymarfer gyda fi nawr?",
+   "known": "do you need to practise with me now?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0055L01U04",
+    "target": "wyt ti angen ymarfer efo fi rŵan?",
+    "known": "do you need to practise with me now?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dysgu Cymraeg gyda fi",
+   "known": "to learn Welsh with me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn trio eto gyda fi?",
+   "known": "do you want to try again with me?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0055L01U05",
+    "target": "wyt ti isio trio eto efo fi?",
+    "known": "do you want to try again with me?"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "siarad gyda fi",
+   "known": "to speak with me",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn siarad Cymraeg gyda fi?",
+   "known": "do you want to speak Welsh with me?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

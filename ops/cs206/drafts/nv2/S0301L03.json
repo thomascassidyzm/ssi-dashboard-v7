@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0301L03",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "i gredu",
+ "known": "to believe",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1526L02B04",
+   "from": "S1526L02",
+   "target": "i gredu nad ydyn nhw ddim o ddifri’",
+   "known": "to believe that they’re not serious"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "anodd i gredu",
+   "known": "hard to believe",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae'n anodd i gredu",
+   "known": "it's hard to believe",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n anodd i gredu",
+   "known": "it’s hard to believe",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim yn hawdd i gredu",
+   "known": "it isn’t easy to believe",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dwi'n cael hi'n anodd i gredu",
+   "known": "I find it hard to believe",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "yn anodd i gredu",
+   "known": "hard to believe",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cael hi’n hawdd i gredu",
+   "known": "I find it easy to believe",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

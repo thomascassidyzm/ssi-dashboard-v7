@@ -1,0 +1,85 @@
+{
+ "lego_id": "S0299L06",
+ "seed": 299,
+ "belt": "Brown",
+ "target": "yn hytrach na",
+ "known": "instead of",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0302L05",
+  "target": "yn lle"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "yn hytrach na mynd",
+   "known": "instead of going",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach na siarad",
+   "known": "instead of talking",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach na rhoi esgus",
+   "known": "instead of giving an excuse",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach na mynd ar goll",
+   "known": "instead of getting lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach na rhedeg",
+   "known": "instead of running",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "yn hytrach na galw",
+   "known": "instead of calling",
+   "fails": [
+    "untaught: galw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach na symud",
+   "known": "instead of moving",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "yn hytrach na siarad Saesneg",
+   "known": "instead of speaking English",
+   "fails": [
+    "untaught: saesneg"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

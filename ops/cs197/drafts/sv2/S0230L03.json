@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0230L03",
+ "seed": 230,
+ "belt": "Purple",
+ "target": "bydd yn ofalus",
+ "known": "be careful",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0218L03",
+  "target": "bydd yn ofalus"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0231L02B01",
+   "from": "S0231L02",
+   "target": "bydd yn ofalus pan ti’n cerdded i’r dref heno",
+   "known": "be careful when you walk into town tonight"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "bydd yn ofalus",
+   "known": "be careful",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "bydd yn ofalus nawr",
+   "known": "be careful now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bydd yn ofalus gyda’r plant",
+   "known": "be careful with the children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bydd yn ofalus yn y dref",
+   "known": "be careful in town",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

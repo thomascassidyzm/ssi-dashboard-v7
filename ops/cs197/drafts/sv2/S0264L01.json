@@ -1,0 +1,62 @@
+{
+ "lego_id": "S0264L01",
+ "seed": 264,
+ "belt": "Purple",
+ "target": "nes",
+ "known": "until",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S1251L03",
+  "target": "tan"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0266L01U15",
+   "from": "S0266L01",
+   "target": "well ’da fi beidio dweud unrhyw beth nes i ni gwpla",
+   "known": "I’d rather not say anything until we finish"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0273L02U20",
+   "from": "S0273L02",
+   "target": "dyw e ddim yn moyn mynd nes i ni gwpla",
+   "known": "he doesn’t want to go until we finish"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "nes ’fory",
+   "known": "until tomorrow",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "nes i ti gwpla",
+   "known": "until you finish",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "arhosa nes i fi ddod",
+   "known": "wait until I come",
+   "fails": [
+    "untaught: arhosa"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"arhosa nes i fi ddod\" = \"wait until I come\": untaught: arhosa"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

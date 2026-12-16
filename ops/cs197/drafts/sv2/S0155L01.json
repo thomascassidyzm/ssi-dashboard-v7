@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0155L01",
+ "seed": 155,
+ "belt": "Purple",
+ "target": "yn wahanol o gwbl",
+ "known": "any different",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0151L03",
+  "target": "yn wahanol o gwbl"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn moyn ti’n wahanol o gwbl",
+   "known": "I don’t want you any different",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn e’n wahanol o gwbl",
+   "known": "we wouldn’t want it any different",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn y plant yn wahanol o gwbl",
+   "known": "we wouldn’t want the children any different",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn moyn y llyfr yn wahanol o gwbl",
+   "known": "I don’t want the book any different",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn moyn fy chwaer i’n wahanol o gwbl",
+   "known": "I don’t want my sister any different",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn ein plant ni yn wahanol o gwbl",
+   "known": "we wouldn’t want our children any different at all",
+   "fails": [
+    "untaught: ein"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fydden ni ddim yn moyn ein plant ni yn wahanol o gwbl\" = \"we wouldn’t want our children any different at all\": untaught: ein"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0279L06",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "cwsg",
+ "known": "sleep",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "cwsg",
+   "known": "sleep",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i angen cwsg",
+   "known": "I need sleep",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae cwsg yn bwysig",
+   "known": "sleep is important",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio cwsg",
+   "known": "I want sleep",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cwsg da ydy’r peth gorau",
+   "known": "good sleep is the best thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dim digon o gwsg",
+   "known": "not enough sleep",
+   "fails": [
+    "does not contain the LEGO \"cwsg\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

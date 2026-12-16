@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0128L01",
+ "seed": 128,
+ "belt": "Blue",
+ "target": "gormod",
+ "known": "too much",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0128L01",
+  "target": "gormod"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0129L02B02",
+   "from": "S0129L02",
+   "target": "dw i ddim isio deud gormod",
+   "known": "I don’t want to say too much"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0215L02U05",
+   "from": "S0215L02",
+   "target": "ti ’di gwneud gormod yn barod",
+   "known": "you’ve done too much already"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di yfed gormod",
+   "known": "I’ve drunk too much",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ’di yfed gormod",
+    "known": "I’ve drunk too much"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio yfed gormod",
+   "known": "I don’t want to drink too much",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn moyn yfed gormod",
+    "known": "I don’t want to drink too much"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n gwneud gormod",
+   "known": "I’m doing too much",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n gwneud gormod\" = \"I’m doing too much\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0209L01",
+ "seed": 209,
+ "belt": "Purple",
+ "target": "aros amdanyn nhw",
+ "known": "wait for them",
+ "build": 6,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i aros amdanyn nhw",
+   "known": "I’m going to wait for them",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ag aros amdanyn nhw",
+   "known": "don’t wait for them",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n ni’n aros amdanyn nhw",
+   "known": "we were waiting for them",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylen ni aros amdanyn nhw",
+   "known": "we should wait for them",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "maen nhw’n moyn i ni aros amdanyn nhw",
+   "known": "they want us to wait for them",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"maen nhw’n moyn i ni aros amdanyn nhw\" = \"they want us to wait for them\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "lego_id": "S0108L02",
+ "seed": 108,
+ "belt": "Blue",
+ "target": "mae’n mynd",
+ "known": "it goes",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0111L02",
+  "target": "mae’n mynd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n mynd yn dda",
+   "known": "it goes well",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn glou",
+   "known": "it goes quickly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn eitha’ da",
+   "known": "it goes fairly well",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn dda nawr",
+   "known": "it’s going well now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bod e’n mynd yn dda",
+   "known": "I think that it’s going well",
+   "fails": [
+    "does not contain the LEGO \"mae’n mynd\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn eitha’ da",
+   "known": "it goes fairly well",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn araf nawr",
+   "known": "it’s going slowly now",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’n mynd yn araf nawr\" = \"it’s going slowly now\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0283L04",
+ "seed": 283,
+ "belt": "Brown",
+ "target": "efo’ch gilydd",
+ "known": "together",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0301L05",
+  "target": "gyda’ch gilydd"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0284L03B07",
+   "from": "S0284L03",
+   "target": "dach chi isio agor y drws efo’ch gilydd?",
+   "known": "do you want to open the door together?"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0284L06B01",
+   "from": "S0284L06",
+   "target": "dach chi isio agor y ffenest efo’ch gilydd?",
+   "known": "do you want to open the window together?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "efo’ch gilydd",
+   "known": "together",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n chwarae efo’ch gilydd",
+   "known": "you play together",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n gweithio efo’ch gilydd?",
+   "known": "do you work together?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dach chi’n byw efo’ch gilydd?",
+   "known": "do you live together?",
+   "fails": [
+    "untaught: byw"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

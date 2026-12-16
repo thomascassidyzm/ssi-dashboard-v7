@@ -1,0 +1,52 @@
+{
+ "lego_id": "S0270L01",
+ "seed": 270,
+ "belt": "Purple",
+ "target": "dydy bywyd ddim",
+ "known": "life isn’t",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0288L01",
+  "target": "so bywyd"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1483L01B01",
+   "from": "S1483L01",
+   "target": "dydy bywyd ddim mor garedig",
+   "known": "life isn’t so kind"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dydy bywyd ddim yn hawdd",
+   "known": "life isn’t easy",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dydy bywyd ddim yn deg",
+   "known": "life isn’t fair",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy bywyd ddim mor ddrwg",
+   "known": "life isn’t so bad",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

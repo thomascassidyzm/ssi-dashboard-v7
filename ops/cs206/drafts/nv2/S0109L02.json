@@ -1,0 +1,45 @@
+{
+ "lego_id": "S0109L02",
+ "seed": 109,
+ "belt": "Blue",
+ "target": "wnest ti wylio?",
+ "known": "did you watch?",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0106L02",
+  "target": "wyliest ti?"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0197L01U08",
+   "from": "S0197L01",
+   "target": "wnest ti wylio rhywbeth diddorol ar y penwythnos?",
+   "known": "did you watch something interesting at the weekend?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti wylio hi neithiwr?",
+   "known": "did you watch it last night?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti wylio hi efo ychydig o ffrindiau?",
+   "known": "did you watch it with a few friends?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

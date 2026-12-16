@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0213L01",
+ "seed": 213,
+ "belt": "Purple",
+ "target": "ga i nôl rhywbeth i chi?",
+ "known": "can I get you something?",
+ "build": 6,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0205L01",
+  "target": "ga i nôl rhywbeth i chi?"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0274L02U28",
+   "from": "S0274L02",
+   "target": "ga i nôl rhywbeth i chi yfed?",
+   "known": "can I get you something to drink?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ga i nôl rhywbeth i chi?",
+   "known": "can I get you something?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i nôl rhywbeth i chi fwyta?",
+   "known": "can I get you something to eat?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ga i nôl rhywbeth i chi fwyta?\" = \"can I get you something to eat?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

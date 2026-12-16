@@ -1,0 +1,52 @@
+{
+ "lego_id": "S0172L01",
+ "seed": 172,
+ "belt": "Purple",
+ "target": "gweithio i’r cyngor",
+ "known": "to work for the council",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0173L01B03",
+   "from": "S0173L01",
+   "target": "dw i ddim yn moyn gweithio i’r cyngor",
+   "known": "I don’t want to work for the council"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0173L02B04",
+   "from": "S0173L02",
+   "target": "dw i’n cofio pan o’n nhw newydd ddechrau gweithio i’r cyngor fel ’se hi’n ddoe",
+   "known": "I remember when they’d just started to work for the council as though it was yesterday"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae fy nhad yn gweithio i’r cyngor",
+   "known": "my father works for the council",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hi’n gweithio i’r cyngor",
+   "known": "she works for the council",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae hi’n gweithio i’r cyngor\" = \"she works for the council\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

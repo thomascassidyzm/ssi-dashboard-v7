@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0009L01",
+ "seed": 9,
+ "belt": "Yellow",
+ "target": "dweud",
+ "known": "to say",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0009L01",
+  "target": "deud"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n trio dweud rhywbeth yn Gymraeg",
+   "known": "I’m trying to say something in Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn dweud rhywbeth",
+   "known": "I want to say something",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio dweud rhywbeth yn Gymraeg",
+   "known": "I’m going to try to say something in Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "alla i ddim dweud rhywbeth yn Gymraeg",
+   "known": "I can’t say something in Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i dal angen dweud rhywbeth",
+   "known": "I still need to say something",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "alla i ddim cofio sut i ddweud rhywbeth",
+   "known": "I can’t remember how to say something",
+   "fails": [
+    "does not contain the LEGO \"dweud\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i dal angen dysgu sut i ddweud rhywbeth",
+   "known": "I still need to learn how to say something",
+   "fails": [
+    "does not contain the LEGO \"dweud\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

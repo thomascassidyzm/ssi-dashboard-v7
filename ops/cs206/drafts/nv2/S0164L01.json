@@ -1,0 +1,109 @@
+{
+ "lego_id": "S0164L01",
+ "seed": 164,
+ "belt": "Purple",
+ "target": "pan oeddan nhw",
+ "known": "when",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0041L01",
+  "target": "pan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pan oeddan nhw isio mynd allan",
+   "known": "when they wanted to go out",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan oeddan nhw ddim yn barod",
+   "known": "when they weren’t ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan oeddan nhw efo ni",
+   "known": "when they were with us",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cofio pan oeddan nhw isio aros",
+   "known": "I remember when they wanted to wait",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan oeddan nhw angen siarad efo ni",
+   "known": "when they needed to speak with us",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pan oeddan nhw’n fywiog",
+   "known": "when they were lively",
+   "fails": [
+    "does not contain the LEGO \"pan oeddan nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan oeddan nhw’n blant",
+   "known": "when they were children",
+   "fails": [
+    "does not contain the LEGO \"pan oeddan nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cofio pan oeddan nhw’n ifanc",
+   "known": "I remember when they were young",
+   "fails": [
+    "does not contain the LEGO \"pan oeddan nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan oeddan nhw’n byw yma",
+   "known": "when they lived here",
+   "fails": [
+    "does not contain the LEGO \"pan oeddan nhw\" as whole words",
+    "untaught: byw yma"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan oeddan nhw’n dysgu Cymraeg",
+   "known": "when they were learning Welsh",
+   "fails": [
+    "does not contain the LEGO \"pan oeddan nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan oeddan nhw angen help",
+   "known": "when they needed help",
+   "fails": [
+    "untaught: help"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

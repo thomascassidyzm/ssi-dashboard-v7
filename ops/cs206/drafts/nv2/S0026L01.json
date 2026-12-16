@@ -1,0 +1,71 @@
+{
+ "lego_id": "S0026L01",
+ "seed": 26,
+ "belt": "Orange",
+ "target": "mi fedra i",
+ "known": "I can",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0025L01",
+  "target": "alla i"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mi fedra i siarad Cymraeg efo chdi",
+   "known": "I can speak Welsh with you",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i siarad Cymraeg gyda ti",
+    "known": "I can speak Welsh with you"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mi fedra i ddeud rhywbeth yn y Gymraeg",
+   "known": "I can say something in Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddweud rhywbeth yn Gymraeg",
+    "known": "I can say something in Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mi fedra i drio siarad Cymraeg rŵan",
+   "known": "I can try to speak Welsh now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i drio siarad Cymraeg nawr",
+    "known": "I can try to speak Welsh now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mi fedra i ddysgu mwy",
+   "known": "I can learn more",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mi fedra i ymarfer siarad efo chdi",
+   "known": "I can practise speaking with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

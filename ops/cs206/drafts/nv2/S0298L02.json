@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0298L02",
+ "seed": 298,
+ "belt": "Brown",
+ "target": "y byddi di’n",
+ "known": "that you will",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n gwybod y byddi di’n hapus",
+   "known": "I know that you will be happy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl y byddi di’n licio fo",
+   "known": "I think that you will like it",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n siŵr y byddi di’n mwynhau",
+   "known": "I’m sure that you will enjoy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae arna i ofn y byddi di’n mynd ar goll",
+   "known": "I’m afraid that you will get lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n siŵr y byddi di’n iawn",
+   "known": "I’m sure that you will be fine",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gobeithio y byddi di’n barod",
+   "known": "hopefully you will be ready",
+   "fails": [
+    "untaught: gobeithio"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gobeithio y byddi di’n dod",
+   "known": "I hope that you will come",
+   "fails": [
+    "untaught: gobeithio"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

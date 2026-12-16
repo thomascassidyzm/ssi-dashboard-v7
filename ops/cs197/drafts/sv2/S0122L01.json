@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0122L01",
+ "seed": 122,
+ "belt": "Blue",
+ "target": "wela i di",
+ "known": "I’ll see you",
+ "build": 4,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wela i di ’fory",
+   "known": "I’ll see you tomorrow",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i di nes ymlaen",
+   "known": "I’ll see you later",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wela i di ddydd Gwener",
+   "known": "I’ll see you on Friday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i di bore ’fory",
+   "known": "I’ll see you tomorrow morning",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wela i di yn y tŷ bwyta",
+   "known": "I’ll see you in the restaurant",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wela i di yn y tŷ bwyta\" = \"I’ll see you in the restaurant\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

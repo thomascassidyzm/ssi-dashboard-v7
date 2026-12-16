@@ -1,0 +1,46 @@
+{
+ "lego_id": "S0129L01",
+ "seed": 129,
+ "belt": "Blue",
+ "target": "clywes i",
+ "known": "I heard",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0129L01",
+  "target": "clywes i"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "clywes i bo’ ti’n barod",
+   "known": "I heard that you’re ready",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "clywes i bo’ ti’n barod",
+    "known": "I heard that you’re ready"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "clywes i bo’ ti’n licio darllen",
+   "known": "I heard that you like reading",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "clywes i bo’ ti’n hoffi darllen",
+    "known": "I heard that you like reading"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

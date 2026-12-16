@@ -1,0 +1,57 @@
+{
+ "lego_id": "S0284L06",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "i’r dde",
+ "known": "to the right",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0302L06",
+  "target": "i’r dde"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1502L06B03",
+   "from": "S1502L06",
+   "target": "mae o’n sefyll i’r dde",
+   "known": "he’s standing to the right"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1502L06U04",
+   "from": "S1502L06",
+   "target": "mae o’n sefyll i’r dde draw acw",
+   "known": "he’s standing to the right over there"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1502L06U03",
+   "from": "S1502L06",
+   "target": "i’r dde wyt ti’n meddwl?",
+   "known": "to the right do you think?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "i’r dde",
+   "known": "to the right",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "tro i’r dde",
+   "known": "turn right",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0042L01",
+ "seed": 42,
+ "belt": "Green",
+ "target": "wnest ti ddechrau",
+ "known": "you started",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0039L01",
+  "target": "wnest ti ddechrau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau wythnos yn ôl",
+   "known": "you started a week ago",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau wythnos yn ôl",
+    "known": "you started a week ago"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau dysgu Cymraeg",
+   "known": "you started to learn Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau dysgu Cymraeg",
+    "known": "you started to learn Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau siarad Cymraeg yn dda iawn",
+   "known": "you started to speak Welsh very well",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau siarad Cymraeg yn dda iawn",
+    "known": "you started to speak Welsh very well"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond wnest ti ddechrau ymarfer mwy",
+   "known": "but you started to practise more",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ond wnest ti ddechrau ymarfer mwy",
+    "known": "but you started to practise more"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau deud rhywbeth diddorol",
+   "known": "you started to say something interesting",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau dweud rhywbeth diddorol",
+    "known": "you started to say something interesting"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0040L01",
+ "seed": 40,
+ "belt": "Green",
+ "target": "ti ’di bod yn dysgu",
+ "known": "you’ve been learning",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0037L01",
+  "target": "ti ’di bod yn dysgu"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0041L02B04",
+   "from": "S0041L02",
+   "target": "ddudest ti bo’ ti ’di bod yn dysgu",
+   "known": "you said that you’ve been learning"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0041L02B06",
+   "from": "S0041L02",
+   "target": "ddudest ti bo’ ti ’di bod yn dysgu am tua mis",
+   "known": "you said you’ve been learning for about a month"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0045L01B02",
+   "from": "S0045L01",
+   "target": "ddudest ti bo’ ti ’di bod yn dysgu Cymraeg",
+   "known": "you said you’ve been learning Welsh"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ ti ’di bod yn dysgu Cymraeg",
+   "known": "I think you’ve been learning Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti ’di bod yn dysgu Cymraeg am fis",
+   "known": "you’ve been learning Welsh for a month",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ti ’di bod yn dysgu yn dda iawn",
+   "known": "you’ve been learning very well",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ti ’di bod yn dysgu yn dda iawn\" = \"you’ve been learning very well\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

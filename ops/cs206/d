@@ -1,0 +1,3 @@
+#!/bin/bash
+# shorthand: ops/cs206/d sheet White 15 | apply file.json | status   (North: main=nv2, other=sv2, reuse=nv2-reuse)
+R=~/.tmpbig/cs197; node "$(dirname "$0")/draft-nv2.cjs" $R/cym_nv2_for_eng.json $R/cym_sv2_for_eng.json $R/nv2-reuse.json "$@" 2>&1 | grep -v '^\[language-code'

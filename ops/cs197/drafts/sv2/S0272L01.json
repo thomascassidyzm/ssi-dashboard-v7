@@ -1,0 +1,34 @@
+{
+ "lego_id": "S0272L01",
+ "seed": 272,
+ "belt": "Purple",
+ "target": "byddet ti’n dweud wrtha i",
+ "known": "you’d tell me",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S0255L01",
+  "target": "byddet ti’n deu’ ’tha fi"
+ },
+ "moves": [],
+ "drafts": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "byddet ti’n dweud wrtha i tro nesa",
+   "known": "you’d tell me next time",
+   "fails": [
+    "untaught: tro nesa"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"byddet ti’n dweud wrtha i tro nesa\" = \"you’d tell me next time\": untaught: tro nesa"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 1
+ }
+}

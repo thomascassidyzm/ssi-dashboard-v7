@@ -1,0 +1,53 @@
+{
+ "lego_id": "S0241L01",
+ "seed": 241,
+ "belt": "Purple",
+ "target": "dyna be’ ddudest ti",
+ "known": "that’s what you said",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0255L01",
+  "target": "dyna be’ ddwedest ti"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna be’ ddudest ti",
+   "known": "that’s what you said",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dyna be’ ddwedest ti",
+    "known": "that’s what you said"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ond dyna be’ ddudest ti",
+   "known": "but that’s what you said",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ond dyna be’ ddwedest ti",
+    "known": "but that’s what you said"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna be’ ddudest ti ddoe",
+   "known": "that’s what you said yesterday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

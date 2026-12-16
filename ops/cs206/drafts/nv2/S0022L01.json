@@ -1,0 +1,77 @@
+{
+ "lego_id": "S0022L01",
+ "seed": 22,
+ "belt": "Orange",
+ "target": "mae gen i",
+ "known": "I’ve got",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0022L01",
+  "target": "mae gyda fi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ond mae gen i fwy i ddysgu",
+   "known": "but I’ve got more to learn",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ond mae gyda fi fwy i ddysgu",
+    "known": "but I’ve got more to learn"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae gen i rywbeth i ddeud yn y Gymraeg",
+   "known": "I’ve got something to say in Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond mae gen i fwy i ddeud",
+   "known": "but I’ve got more to say",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae dal gen i fwy i ymarfer",
+   "known": "I’ve still got more to practise",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gen i rywbeth i ddeud",
+   "known": "I’ve got something to say",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gen i fwy i ymarfer",
+   "known": "I’ve got more to practise",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

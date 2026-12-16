@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0111L01",
+ "seed": 111,
+ "belt": "Blue",
+ "target": "byddai’n well ’da fi",
+ "known": "I’d rather",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0114L01",
+  "target": "well gen i"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "byddai’n well ’da fi ddarllen y llyfr ’na",
+   "known": "I’d rather read that book",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0114L01B01",
+    "target": "well gen i ddarllen y llyfr ’na",
+    "known": "I’d rather read that book"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "byddai’n well ’da fi ymlacio",
+   "known": "I’d rather relax",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddai’n well ’da fi siarad Cymraeg",
+   "known": "I’d rather speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddai’n well ’da fi fynd mas",
+   "known": "I’d rather go out",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddai’n well ’da fi wylio’r ffilm ’na",
+   "known": "I’d rather watch that film",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "byddai’n well ’da fi aros yn y tŷ",
+   "known": "I’d rather stay in the house",
+   "fails": [
+    "untaught: aros"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

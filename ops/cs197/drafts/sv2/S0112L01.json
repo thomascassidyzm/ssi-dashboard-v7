@@ -1,0 +1,99 @@
+{
+ "lego_id": "S0112L01",
+ "seed": 112,
+ "belt": "Blue",
+ "target": "bore",
+ "known": "morning",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0114L02",
+  "target": "bore"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "bore ’fory",
+   "known": "tomorrow morning",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ymarfer bore ’fory",
+   "known": "I’m going to practise tomorrow morning",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n moyn ymlacio am dipyn bore ’fory",
+   "known": "she wants to relax for a while tomorrow morning",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0114L02U01",
+    "target": "mae hi isio ymlacio am dipyn bore ’fory",
+    "known": "she wants to relax for a while tomorrow morning"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wylies i’r pêl-droed bore dydd Sadwrn",
+   "known": "I watched the football on Saturday morning",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wylies i’r pêl-droed fore dydd Sadwrn",
+   "known": "I watched the football on Saturday morning",
+   "fails": [
+    "does not contain the LEGO \"bore\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ymarfer fore dydd Sul",
+   "known": "I’m going to practise on Sunday morning",
+   "fails": [
+    "does not contain the LEGO \"bore\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ges i amser da fore dydd Gwener",
+   "known": "I had a good time on Friday morning",
+   "fails": [
+    "does not contain the LEGO \"bore\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn ymlacio fore dydd Sul",
+   "known": "I want to relax on Sunday morning",
+   "fails": [
+    "does not contain the LEGO \"bore\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ges i amser da bore dydd Gwener",
+   "known": "I had a good time on Friday morning",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ges i amser da bore dydd Gwener\" = \"I had a good time on Friday morning\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

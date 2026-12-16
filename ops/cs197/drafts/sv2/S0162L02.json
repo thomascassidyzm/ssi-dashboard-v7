@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0162L02",
+ "seed": 162,
+ "belt": "Purple",
+ "target": "yn ei dridegau",
+ "known": "in his thirties",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0158L02",
+  "target": "yn ei dridegau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ma fe yn ei dridegau",
+   "known": "he’s in his thirties",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy mrawd i yn ei dridegau",
+   "known": "my brother is in his thirties",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae fy nhad yn ei dridegau",
+   "known": "my father is in his thirties",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae fy nhad yn ei dridegau\" = \"my father is in his thirties\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

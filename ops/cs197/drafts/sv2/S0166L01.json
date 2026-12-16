@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0166L01",
+ "seed": 166,
+ "belt": "Purple",
+ "target": "on’d ŷn nhw?",
+ "known": "don't they?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "maen nhw’n tyfu lan mor glou, on’d ŷn nhw?",
+   "known": "they grow up so quickly, don’t they?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n llond llaw go iawn, on’d ŷn nhw?",
+   "known": "they’re a real handful, don’t they?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n siarad Cymraeg, on’d ŷn nhw?",
+   "known": "they speak Welsh, don’t they?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n hapus, on’d ŷn nhw?",
+   "known": "they’re happy, aren’t they?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n barod, on’d ŷn nhw?",
+   "known": "they’re ready, aren’t they?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "maen nhw’n fywiog, on’d ŷn nhw?",
+   "known": "they’re lively, aren’t they?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"maen nhw’n fywiog, on’d ŷn nhw?\" = \"they’re lively, aren’t they?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

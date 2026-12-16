@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0275L04",
+ "seed": 275,
+ "belt": "Purple",
+ "target": "diddorol",
+ "known": "interesting",
+ "build": 3,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0293L04",
+  "target": "diddorol"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0276L01B04",
+   "from": "S0276L01",
+   "target": "pa un ydy’r un mwyaf diddorol?",
+   "known": "which is the most interesting?"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0276L01B01",
+   "from": "S0276L01",
+   "target": "dydy o ddim isio ail ddiwrnod diddorol",
+   "known": "he doesn’t want an interesting second day"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "diddorol",
+   "known": "interesting",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "rhywbeth diddorol",
+   "known": "something interesting",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "llyfr diddorol",
+   "known": "an interesting book",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sioe diddorol",
+   "known": "an interesting show",
+   "fails": [
+    "untaught: sioe"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o’n swnio fel rhywbeth diddorol",
+   "known": "it sounds like something interesting",
+   "fails": [
+    "untaught: swnio"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

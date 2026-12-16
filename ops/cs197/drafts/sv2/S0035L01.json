@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0035L01",
+ "seed": 35,
+ "belt": "Orange",
+ "target": "ddwedest ti",
+ "known": "you said",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0039L01",
+  "target": "ddudest ti"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0036L01B01",
+   "from": "S0036L01",
+   "target": "ddwedest ti bo’ ti angen gwneud rhywbeth",
+   "known": "you said that you need to do something"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0038L02B03",
+   "from": "S0038L02",
+   "target": "ddwedest ti bo’ ti angen ymarfer",
+   "known": "you said that you need to practise"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0042L01B01",
+   "from": "S0042L01",
+   "target": "ddwedest ti bo’ ti wedi dechrau",
+   "known": "you said that you’ve started"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0046L01U05",
+   "from": "S0046L01",
+   "target": "ddwedest ti beth o’n i’n moyn dweud",
+   "known": "you said what I wanted to say"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ddwedest ti rywbeth diddorol",
+   "known": "you said something interesting",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

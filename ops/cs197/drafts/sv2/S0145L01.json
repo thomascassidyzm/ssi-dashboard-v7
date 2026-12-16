@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0145L01",
+ "seed": 145,
+ "belt": "Blue",
+ "target": "y ferch",
+ "known": "the girl",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0144L01",
+  "target": "yr hogan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y ferch",
+   "known": "the girl",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "y ferch sy’n siarad Cymraeg",
+   "known": "the girl who speaks Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "weles i y ferch ddoe",
+   "known": "I saw the girl yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y ferch sy’n moyn bwyta rhywbeth",
+   "known": "the girl who wants to eat something",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y ferch sy’n moyn aros",
+   "known": "the girl who wants to wait",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "y ferch yna",
+   "known": "that girl",
+   "fails": [
+    "untaught: yna"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n nabod y ferch yna",
+   "known": "I know that girl",
+   "fails": [
+    "untaught: yna"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

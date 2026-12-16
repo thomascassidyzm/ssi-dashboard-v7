@@ -1,0 +1,84 @@
+{
+ "lego_id": "S0267L01",
+ "seed": 267,
+ "belt": "Purple",
+ "target": "yn sâl",
+ "known": "sick",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0284L01",
+  "target": "yn dost"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di bod yn sâl",
+   "known": "I’ve been sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo yn sâl",
+   "known": "I feel sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn sâl",
+   "known": "I’m not sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n edrych yn sâl",
+   "known": "he looks sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd hi yn sâl ddoe",
+   "known": "she was sick yesterday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hi’n sâl",
+   "known": "she’s sick",
+   "fails": [
+    "does not contain the LEGO \"yn sâl\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n sâl ddoe",
+   "known": "I was sick yesterday",
+   "fails": [
+    "does not contain the LEGO \"yn sâl\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n sâl?",
+   "known": "are you sick?",
+   "fails": [
+    "does not contain the LEGO \"yn sâl\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

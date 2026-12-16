@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0111L02",
+ "seed": 111,
+ "belt": "Blue",
+ "target": "mae’n mynd",
+ "known": "it goes",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0108L02",
+  "target": "mae’n mynd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n mynd yn dda",
+   "known": "it goes well",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae’n mynd yn dda",
+    "known": "it goes well"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn eitha’ da",
+   "known": "it goes fairly well",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae’n mynd yn eitha’ da",
+    "known": "it goes fairly well"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn dda rŵan",
+   "known": "it’s going well now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae’n mynd yn dda nawr",
+    "known": "it’s going well now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn eitha’ da rŵan",
+   "known": "it’s going fairly well now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n mynd yn eitha’ cyflym",
+   "known": "it goes fairly quickly",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n mynd yn eitha’ araf",
+   "known": "it goes fairly slowly",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

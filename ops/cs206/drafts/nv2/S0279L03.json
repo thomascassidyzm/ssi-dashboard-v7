@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0279L03",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "fel bod angen i ti",
+ "known": "as though you need",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fel bod angen i ti",
+   "known": "as though you need",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae’n swnio fel bod angen i ti gael saib",
+   "known": "it sounds as though you need to get a rest",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel bod angen i ti fynd adre",
+   "known": "as though you need to go home",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel bod angen i ti siarad efo hi",
+   "known": "as though you need to talk to her",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n swnio fel bod angen i ti fwyta",
+   "known": "it sounds as though you need to eat",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fel bod angen i ti gysgu",
+   "known": "as though you need to sleep",
+   "fails": [
+    "untaught: gysgu"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0235L03",
+ "seed": 235,
+ "belt": "Purple",
+ "target": "’sen i’n ti",
+ "known": "if I were you",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0223L03",
+  "target": "’swn i chdi"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0238L02B01",
+   "from": "S0238L02",
+   "target": "fydden i ddim yn gwneud hynny ’sen i’n ti",
+   "known": "I wouldn’t do that if I were you"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fydden i ddim yn aros ’sen i’n ti",
+   "known": "I wouldn’t wait if I were you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bydden i’n mynd nawr ’sen i’n ti",
+   "known": "I’d go now if I were you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "trien i ymarfer mwy ’sen i’n ti",
+   "known": "I’d try to practise more if I were you",
+   "fails": [
+    "untaught: trien"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"trien i ymarfer mwy ’sen i’n ti\" = \"I’d try to practise more if I were you\": untaught: trien"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

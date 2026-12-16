@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0154L01",
+ "seed": 154,
+ "belt": "Purple",
+ "target": "fydden ni ddim yn moyn",
+ "known": "we wouldn't want",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn aros",
+   "known": "we wouldn’t want to wait",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn mynd mas heno",
+   "known": "we wouldn’t want to go out tonight",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn bwyta gormod",
+   "known": "we wouldn’t want to eat too much",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn gwylio’r ffilm ’na",
+   "known": "we wouldn’t want to watch that film",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn yfed gormod",
+   "known": "we wouldn’t want to drink too much",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fydden ni ddim yn moyn",
+   "known": "we wouldn’t want",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fydden ni ddim yn moyn\" = \"we wouldn’t want\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

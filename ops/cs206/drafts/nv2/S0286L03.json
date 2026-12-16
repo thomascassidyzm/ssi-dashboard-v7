@@ -1,0 +1,57 @@
+{
+ "lego_id": "S0286L03",
+ "seed": 286,
+ "belt": "Brown",
+ "target": "gwellt",
+ "known": "grass",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0304L05",
+  "target": "glaswellt"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0286L04B01",
+   "from": "S0286L04",
+   "target": "dan ni ddim yn gwybod am y gwellt",
+   "known": "we don’t know about the grass"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1504L04B03",
+   "from": "S1504L04",
+   "target": "yn agos at y gwellt draw acw",
+   "known": "near the grass over there"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1504L04U02",
+   "from": "S1504L04",
+   "target": "dw i’n mynd i eistedd yn agos at y gwellt",
+   "known": "I’m going to sit near the grass"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gwellt",
+   "known": "grass",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "paid eistedd ar y gwellt",
+   "known": "don’t sit on the grass",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

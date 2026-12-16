@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0297L01",
+ "seed": 297,
+ "belt": "Brown",
+ "target": "allai fod wedi",
+ "known": "might have",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "allai fod wedi",
+   "known": "might have",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "allai fod wedi digwydd",
+   "known": "might have happened",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allai fod wedi mynd ar goll",
+   "known": "might have got lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allai fod wedi gorffen",
+   "known": "might have finished",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "allai fod wedi bod yn waeth",
+   "known": "might have been worse",
+   "fails": [
+    "untaught: waeth"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

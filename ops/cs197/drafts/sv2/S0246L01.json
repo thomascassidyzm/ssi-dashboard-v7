@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0246L01",
+ "seed": 246,
+ "belt": "Purple",
+ "target": "’sen i’n gofyn i ti ʼn helpu fi",
+ "known": "if I asked you to help me",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0234L01",
+  "target": "’swn i’n gofyn i ti helpu fi"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0255L01B01",
+   "from": "S0255L01",
+   "target": "be’ fyddet ti’n dweud ’sen i’n gofyn i ti ʼn helpu fi ddydd Mawrth?",
+   "known": "what would you say if I asked you to help me on Tuesday?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "’sen i’n gofyn i ti ʼn helpu fi nawr",
+   "known": "if I asked you to help me now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’sen i’n gofyn i ti ʼn helpu fi yfory",
+   "known": "if I asked you to help me tomorrow",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth fyddet ti’n gwneud ’sen i’n gofyn i ti ʼn helpu fi heno?",
+   "known": "what would you do if I asked you to help me tonight?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "’sen i’n gofyn i ti ʼn helpu fi, fyddet ti’n dweud ie?",
+   "known": "if I asked you to help me, would you say yes?",
+   "fails": [
+    "untaught: ie"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

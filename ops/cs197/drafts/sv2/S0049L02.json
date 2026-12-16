@@ -1,0 +1,86 @@
+{
+ "lego_id": "S0049L02",
+ "seed": 49,
+ "belt": "Green",
+ "target": "wyt ti angen?",
+ "known": "do you need?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0053L01",
+  "target": "wyt ti angen?"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0051L02U15",
+   "from": "S0051L02",
+   "target": "wyt ti angen gwybod rhywbeth?",
+   "known": "do you need to know something?"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0135L01U26",
+   "from": "S0135L01",
+   "target": "wyt ti angen ymarfer?",
+   "known": "do you need to practise?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti angen trio eto?",
+   "known": "do you need to try again?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti angen mynd nawr?",
+   "known": "do you need to go now?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti angen cofio rhywbeth?",
+   "known": "do you need to remember something?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyt ti angen dweud rhywbeth arall?",
+   "known": "do you need to say something else?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti angen siarad Cymraeg?",
+   "known": "do you need to speak Welsh?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti angen ymarfer unrhyw beth arall?",
+   "known": "do you need to practise anything else?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0116L02",
+ "seed": 116,
+ "belt": "Blue",
+ "target": "fy nhad",
+ "known": "my father",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae fy nhad yn siarad Cymraeg",
+   "known": "my father speaks Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wylies i’r pêl-droed gyda fy nhad",
+   "known": "I watched the football with my father",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ofyn i fy nhad",
+   "known": "I’m going to ask my father",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy nhad yn hoffi darllen",
+   "known": "my father likes reading",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd fy nhad yn moyn siarad gyda ti",
+   "known": "my father wanted to speak with you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae fy nhad newydd ddechrau dysgu Cymraeg",
+   "known": "my father has just started to learn Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae fy nhad newydd ddechrau dysgu Cymraeg\" = \"my father has just started to learn Welsh\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

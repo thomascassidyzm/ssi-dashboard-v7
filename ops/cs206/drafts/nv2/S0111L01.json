@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0111L01",
+ "seed": 111,
+ "belt": "Blue",
+ "target": "yn eitha’ cyflym",
+ "known": "fairly quickly",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0108L01",
+  "target": "eitha’ clou"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ti ’di dysgu llawer yn eitha’ cyflym",
+   "known": "you’ve learnt a lot fairly quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ti ’di dysgu llawer yn eitha’ clou",
+    "known": "you’ve learnt a lot fairly quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dysgu yn eitha’ cyflym",
+   "known": "I’m learning fairly quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n dysgu’n eitha’ clou",
+    "known": "I’m learning fairly quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n dysgu yn eitha’ cyflym",
+   "known": "he’s learning fairly quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ma fe’n dysgu’n eitha’ clou",
+    "known": "he’s learning fairly quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gwneud o yn eitha’ cyflym",
+   "known": "I want to do it fairly quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn gwneud e’n eitha’ clou",
+    "known": "I want to do it fairly quickly"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

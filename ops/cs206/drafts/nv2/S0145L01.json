@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0145L01",
+ "seed": 145,
+ "belt": "Blue",
+ "target": "pump",
+ "known": "five",
+ "build": 6,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0146L01",
+  "target": "pump"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pump o blant",
+   "known": "five children",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "pump o blant",
+    "known": "five children"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pump o ffrindiau",
+   "known": "five friends",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "pump o ffrindiau",
+    "known": "five friends"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond pump o blant",
+   "known": "only five children",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae gen i bump o blant",
+   "known": "I’ve got five children",
+   "fails": [
+    "does not contain the LEGO \"pump\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pump o bobl",
+   "known": "five people",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pump o bobl\" = \"five people\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

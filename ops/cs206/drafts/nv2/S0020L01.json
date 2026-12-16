@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0020L01",
+ "seed": 20,
+ "belt": "Orange",
+ "target": "rhaid i mi",
+ "known": "I must",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0021L01",
+  "target": "mae rhaid i fi"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0037L01U12",
+   "from": "S0037L01",
+   "target": "rhaid i mi ymarfer siarad Cymraeg",
+   "known": "I must practise speaking Welsh"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "rhaid i mi ymarfer siarad mwy",
+   "known": "I must practise speaking more",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae rhaid i fi ymarfer siarad mwy",
+    "known": "I must practise speaking more"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "rhaid i mi ddeud bo’ fi angen ymarfer",
+   "known": "I must say that I need to practise",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae rhaid i fi ddweud bo’ fi angen ymarfer",
+    "known": "I must say that I need to practise"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhaid i mi ddysgu mwy",
+   "known": "I must learn more",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae rhaid i fi ddysgu mwy",
+    "known": "I must learn more"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "rhaid i mi drio cofio beth o’n i isio deud",
+   "known": "I must try to remember what I wanted to say",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae rhaid i fi drio cofio beth o’n i’n moyn dweud",
+    "known": "I must try to remember what I wanted to say"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

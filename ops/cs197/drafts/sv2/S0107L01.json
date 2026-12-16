@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0107L01",
+ "seed": 107,
+ "belt": "Blue",
+ "target": "ar y teledu",
+ "known": "on the television",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0110L01",
+  "target": "ar y teledu"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0109L02U03",
+   "from": "S0109L02",
+   "target": "do, wylies i hi ar y teledu",
+   "known": "yes, I watched it on the television"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyliest ti’r ffilm ’na ar y teledu neithiwr?",
+   "known": "did you watch that film on the television last night?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0110L01U01",
+    "target": "wnest ti wylio’r ffilm ’na ar y teledu neithiwr?",
+    "known": "did you watch that film on the television last night?"
+   },
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

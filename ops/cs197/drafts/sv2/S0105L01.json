@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0105L01",
+ "seed": 105,
+ "belt": "Blue",
+ "target": "wylies i",
+ "known": "I watched",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0107L01",
+  "target": "wnes i wylio"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0137L01U06",
+   "from": "S0137L01",
+   "target": "do, wylies i hi neithiwr",
+   "known": "yes, I watched it last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wylies i hi ddydd Gwener",
+   "known": "I watched it on Friday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wylies i hi gyda ychydig o ffrindiau",
+   "known": "I watched it with a few friends",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wylies i hi ar y penwythnos",
+   "known": "I watched it at the weekend",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wylies i hi gyda fy chwaer i",
+   "known": "I watched it with my sister",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wylies i’r ffilm ’na",
+   "known": "I watched that film",
+   "fails": [
+    "does not contain the LEGO \"wylies i\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wylies i hi ar y teledu",
+   "known": "I watched it on the television",
+   "fails": [
+    "untaught: teledu"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

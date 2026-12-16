@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0146L01",
+ "seed": 146,
+ "belt": "Blue",
+ "target": "pump",
+ "known": "five",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0145L01",
+  "target": "pump"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pump",
+   "known": "five",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "pump o blant",
+   "known": "five children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pump o ffrindiau",
+   "known": "five friends",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae pump o blant gyda fi",
+   "known": "I’ve got five children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pump gwydred o ddŵr",
+   "known": "five glasses of water",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pump o lyfrau",
+   "known": "five books",
+   "fails": [
+    "untaught: lyfrau"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pump o lyfrau\" = \"five books\": untaught: lyfrau"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0282L03",
+ "seed": 282,
+ "belt": "Brown",
+ "target": "eistedd",
+ "known": "to sit",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0300L03",
+  "target": "eistedd"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1390L02B04",
+   "from": "S1390L02",
+   "target": "eistedd yn agos at y teledu",
+   "known": "to sit near the television"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1390L02U02",
+   "from": "S1390L02",
+   "target": "dw i ddim isio eistedd yn agos at y teledu",
+   "known": "I don’t want to sit near the television"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1413L03B03",
+   "from": "S1413L03",
+   "target": "eistedd yn rhy agos",
+   "known": "to sit too close"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1413L03U02",
+   "from": "S1413L03",
+   "target": "mae o’n trio eistedd yn rhy agos",
+   "known": "he’s trying to sit too close"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio eistedd",
+   "known": "I want to sit",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

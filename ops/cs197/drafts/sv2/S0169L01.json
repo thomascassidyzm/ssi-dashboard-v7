@@ -1,0 +1,115 @@
+{
+ "lego_id": "S0169L01",
+ "seed": 169,
+ "belt": "Purple",
+ "target": "pan o’n nhw",
+ "known": "when they were",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pan o’n nhw yn y tŷ bwyta",
+   "known": "when they were in the restaurant",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw gyda fi",
+   "known": "when they were with me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw wedi tyfu lan",
+   "known": "when they were grown up",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw ar y teledu",
+   "known": "when they were on the television",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw mas",
+   "known": "when they were out",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pan o’n nhw’n fywiog",
+   "known": "when they were lively",
+   "fails": [
+    "does not contain the LEGO \"pan o’n nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw’n dysgu Cymraeg",
+   "known": "when they were learning Welsh",
+   "fails": [
+    "does not contain the LEGO \"pan o’n nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cofio pan o’n nhw’n ddeg",
+   "known": "I remember when they were ten",
+   "fails": [
+    "does not contain the LEGO \"pan o’n nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw’n tyfu lan",
+   "known": "when they were growing up",
+   "fails": [
+    "does not contain the LEGO \"pan o’n nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw’n bump",
+   "known": "when they were five",
+   "fails": [
+    "does not contain the LEGO \"pan o’n nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw yn eu hugeiniau",
+   "known": "when they were in their twenties",
+   "fails": [
+    "untaught: eu"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pan o’n nhw yn y tŷ",
+   "known": "when they were in the house",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pan o’n nhw yn y tŷ\" = \"when they were in the house\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

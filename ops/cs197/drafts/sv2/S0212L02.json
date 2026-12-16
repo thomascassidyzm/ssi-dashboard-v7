@@ -1,0 +1,84 @@
+{
+ "lego_id": "S0212L02",
+ "seed": 212,
+ "belt": "Purple",
+ "target": "dishgled o de",
+ "known": "a cup of tea",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0204L02",
+  "target": "panad o de"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dishgled o de",
+   "known": "a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn dishgled o de?",
+   "known": "do you want a cup of tea?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dylen ni gael dishgled o de",
+   "known": "we should have a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen dishgled o de",
+   "known": "I need a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n moyn dishgled o de",
+   "known": "he wants a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i ddishgled o de?",
+   "known": "can I have a cup of tea?",
+   "fails": [
+    "does not contain the LEGO \"dishgled o de\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ges i ddishgled o de",
+   "known": "I had a cup of tea",
+   "fails": [
+    "does not contain the LEGO \"dishgled o de\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n amser am ddishgled o de",
+   "known": "it’s time for a cup of tea",
+   "fails": [
+    "does not contain the LEGO \"dishgled o de\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

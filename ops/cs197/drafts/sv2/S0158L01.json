@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0158L01",
+ "seed": 158,
+ "belt": "Purple",
+ "target": "ein plant ni",
+ "known": "our children",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0154L01",
+  "target": "ein plant ni"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ein plant ni",
+   "known": "our children",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "weles i ein plant ni ddoe",
+   "known": "I saw our children yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ble mae ein plant ni?",
+   "known": "where are our children?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n aros am ein plant ni",
+   "known": "I’m waiting for our children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n nabod ein plant ni",
+   "known": "they know our children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "so ni’n gweld ein plant ni nawr",
+   "known": "we don’t see our children now",
+   "fails": [
+    "untaught: so gweld"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"so ni’n gweld ein plant ni nawr\" = \"we don’t see our children now\": untaught: so gweld"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

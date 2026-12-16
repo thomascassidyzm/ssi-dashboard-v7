@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0162L01",
+ "seed": 162,
+ "belt": "Purple",
+ "target": "mab",
+ "known": "son",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ein mab ni",
+   "known": "our son",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "weles i ein mab ni ddoe",
+   "known": "I saw our son yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n aros am ein mab ni",
+   "known": "I’m waiting for our son",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mab arall",
+   "known": "another son",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "oes ’da chi fab?",
+   "known": "have you got a son?",
+   "fails": [
+    "does not contain the LEGO \"mab\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"oes ’da chi fab?\" = \"have you got a son?\": does not contain the LEGO \"mab\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

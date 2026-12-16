@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0021L03",
+ "seed": 21,
+ "belt": "Orange",
+ "target": "mae dal rhaid i fi",
+ "known": "I still must",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0021L01",
+  "target": "mae dal rhaid i mi"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0135L01U05",
+   "from": "S0135L01",
+   "target": "mae dal rhaid i fi ymarfer siarad",
+   "known": "I still must practise speaking"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae dal rhaid i fi ymarfer siarad mwy",
+   "known": "I still must practise speaking more",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae dal rhaid i fi ddysgu sut i siarad Cymraeg",
+   "known": "I still must learn how to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond mae dal rhaid i fi ymarfer",
+   "known": "but I still must practise",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae dal rhaid i fi gofio beth dw i’n moyn dweud",
+   "known": "I still must remember what I want to say",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

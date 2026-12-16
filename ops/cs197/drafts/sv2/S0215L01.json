@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0215L01",
+ "seed": 215,
+ "belt": "Purple",
+ "target": "o’ch chi’n moyn",
+ "known": "you wanted",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0206L02",
+  "target": "oeddach chi isio"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "o’ch chi’n moyn mynd mas",
+   "known": "you wanted to go out",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’ch chi’n moyn siarad Cymraeg",
+   "known": "you wanted to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’ch chi’n moyn aros amdanyn nhw",
+   "known": "you wanted to wait for them",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’ch chi’n moyn gwybod",
+   "known": "you wanted to know",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth o’ch chi’n moyn?",
+   "known": "what did you want?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o’ch chi’n moyn gwylio’r pêl-droed",
+   "known": "you wanted to watch the football",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"o’ch chi’n moyn gwylio’r pêl-droed\" = \"you wanted to watch the football\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

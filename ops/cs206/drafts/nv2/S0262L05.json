@@ -1,0 +1,85 @@
+{
+ "lego_id": "S0262L05",
+ "seed": 262,
+ "belt": "Purple",
+ "target": "ei newid",
+ "known": "change it",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0279L05",
+  "target": "ei newid e"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1469L05U02",
+   "from": "S1469L05",
+   "target": "dw i ddim isio ei newid",
+   "known": "I don’t want to change it"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1469L05U03",
+   "from": "S1469L05",
+   "target": "doeddan nhw ddim isio ei newid",
+   "known": "they didn’t want to change it"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ga i ei newid?",
+   "known": "can I change it?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylen ni ei newid",
+   "known": "we should change it",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ei newid",
+   "known": "I’m going to change it",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i ddim isio ei newid",
+   "known": "I don’t want to change it",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio ei newid",
+   "known": "I want to change it",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedra i ei newid?",
+   "known": "can I change it?",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

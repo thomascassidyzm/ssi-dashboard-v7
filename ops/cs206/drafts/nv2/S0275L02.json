@@ -1,0 +1,57 @@
+{
+ "lego_id": "S0275L02",
+ "seed": 275,
+ "belt": "Purple",
+ "target": "o’r llefydd yna",
+ "known": "of those places",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0293L02",
+  "target": "o’r llefydd yna"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0275L03B02",
+   "from": "S0275L03",
+   "target": "mae o isio dianc o’r llefydd yna",
+   "known": "he wants to escape from those places"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1492L02B02",
+   "from": "S1492L02",
+   "target": "llawer o’r llefydd yna",
+   "known": "a lot of those places"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1492L02U02",
+   "from": "S1492L02",
+   "target": "doeddan nhw ddim isio ffeindio un o’r llefydd yna",
+   "known": "they didn’t want to find one of those places"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di bod i un o’r llefydd yna",
+   "known": "I’ve been to one of those places",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa un o’r llefydd yna ydy’r un mwyaf diddorol?",
+   "known": "which of those places is the most interesting?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

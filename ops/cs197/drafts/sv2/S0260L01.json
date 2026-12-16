@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0260L01",
+ "seed": 260,
+ "belt": "Purple",
+ "target": "cwpla hyn",
+ "known": "to finish this",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0245L01",
+  "target": "gorffen hyn"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i angen cwpla hyn",
+   "known": "I need to finish this",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio cwpla hyn",
+   "known": "I’m trying to finish this",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n amser cwpla hyn",
+   "known": "it’s time to finish this",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’n amser cwpla hyn\" = \"it’s time to finish this\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

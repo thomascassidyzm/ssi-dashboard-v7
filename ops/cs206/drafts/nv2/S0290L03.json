@@ -1,0 +1,52 @@
+{
+ "lego_id": "S0290L03",
+ "seed": 290,
+ "belt": "Brown",
+ "target": "rhai oriau",
+ "known": "several hours",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0308L05",
+  "target": "sawl awr"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1511L03B04",
+   "from": "S1511L03",
+   "target": "rhai oriau cyn i ni stopio",
+   "known": "several hours before we stop"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "rhai oriau",
+   "known": "several hours",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di bod yma ers rhai oriau",
+   "known": "I’ve been here for several hours",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o wedi aros rhai oriau",
+   "known": "he has waited several hours",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

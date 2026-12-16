@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0151L03",
+ "seed": 151,
+ "belt": "Purple",
+ "target": "yn wahanol o gwbl",
+ "known": "any different",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0155L01",
+  "target": "yn wahanol o gwbl"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0153L01B03",
+   "from": "S0153L01",
+   "target": "fyddan ni ddim isio nhw yn wahanol o gwbl",
+   "known": "we wouldn’t want them any different"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim isio chdi yn wahanol o gwbl",
+   "known": "I don’t want you any different",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn moyn ti’n wahanol o gwbl",
+    "known": "I don’t want you any different"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fyddan ni ddim isio fo yn wahanol o gwbl",
+   "known": "we wouldn’t want it any different",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "fydden ni ddim yn moyn e’n wahanol o gwbl",
+    "known": "we wouldn’t want it any different"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fyddan ni ddim isio’r plant yn wahanol o gwbl",
+   "known": "we wouldn’t want the children any different",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "fydden ni ddim yn moyn y plant yn wahanol o gwbl",
+    "known": "we wouldn’t want the children any different"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio fy chwaer yn wahanol o gwbl",
+   "known": "I don’t want my sister any different",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn moyn fy chwaer i’n wahanol o gwbl",
+    "known": "I don’t want my sister any different"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

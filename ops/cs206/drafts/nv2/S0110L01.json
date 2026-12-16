@@ -1,0 +1,38 @@
+{
+ "lego_id": "S0110L01",
+ "seed": 110,
+ "belt": "Blue",
+ "target": "ar y teledu",
+ "known": "on the television",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0107L01",
+  "target": "ar y teledu"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0112L02U01",
+   "from": "S0112L02",
+   "target": "do, wnes i wylio fo ar y teledu",
+   "known": "yes, I watched it on the television"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti wylio’r pêl-droed ar y teledu neithiwr?",
+   "known": "did you watch the football on the television last night?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

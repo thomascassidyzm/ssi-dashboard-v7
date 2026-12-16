@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0169L02",
+ "seed": 169,
+ "belt": "Purple",
+ "target": "dw i’n cofio",
+ "known": "I remember",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0164L02",
+  "target": "dw i’n cofio"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0170L01B07",
+   "from": "S0170L01",
+   "target": "dw i’n cofio pan oedd ein plant ni newydd ddechrau",
+   "known": "I remember when our children had just started"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n cofio pan o’n nhw’n fywiog",
+   "known": "I remember when they were lively",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n cofio hi fel ’se hi’n ddoe",
+   "known": "I remember it as though it was yesterday",
+   "fails": [
+    "untaught: se"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n cofio hi fel ’se hi’n ddoe\" = \"I remember it as though it was yesterday\": untaught: se"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

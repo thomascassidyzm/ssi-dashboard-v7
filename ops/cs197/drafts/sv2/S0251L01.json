@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0251L01",
+ "seed": 251,
+ "belt": "Purple",
+ "target": "cyn gynted â phosib",
+ "known": "as soon as possible",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0237L01",
+  "target": "mor fuan â phosib"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "cyn gynted â phosib",
+   "known": "as soon as possible",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn gwybod cyn gynted â phosib",
+   "known": "I want to know as soon as possible",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen mynd cyn gynted â phosib",
+   "known": "I need to go as soon as possible",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ffonia fi cyn gynted â phosib",
+   "known": "phone me as soon as possible",
+   "fails": [
+    "untaught: ffonia"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ffonia fi cyn gynted â phosib\" = \"phone me as soon as possible\": untaught: ffonia"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0019L01",
+ "seed": 19,
+ "belt": "Yellow",
+ "target": "o’n i’n trio",
+ "known": "I was trying",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0019L01",
+  "target": "o’n i’n trio"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0020L01U06",
+   "from": "S0020L01",
+   "target": "o’n i’n trio cofio beth dw i’n moyn dweud",
+   "known": "I was trying to remember what I want to say"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "o’n i’n trio dweud rhywbeth yn Gymraeg",
+   "known": "I was trying to say something in Welsh",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0019L01B06",
+    "target": "o’n i’n trio deud rhywbeth yn y Gymraeg",
+    "known": "I was trying to say something in Welsh"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n trio cofio sut i ddweud rhywbeth",
+   "known": "I was trying to remember how to say something",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n trio siarad Cymraeg",
+   "known": "I was trying to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n trio cofio beth o’n i’n moyn dweud",
+   "known": "I was trying to remember what I wanted to say",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

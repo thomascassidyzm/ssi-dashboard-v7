@@ -1,0 +1,48 @@
+{
+ "lego_id": "S0255L03",
+ "seed": 255,
+ "belt": "Purple",
+ "target": "fysat ti?",
+ "known": "wouldn’t you?",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0256L02B02",
+   "from": "S0256L02",
+   "target": "byddet ti’n deu’ ’tha fi ’set ti isio mynd, fysat ti?",
+   "known": "you’d tell me if you wanted to go, wouldn’t you?"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0256L02B03",
+   "from": "S0256L02",
+   "target": "byddet ti’n deu’ ’tha fi ’swn i angen gwella, fysat ti?",
+   "known": "you’d tell me if I needed to improve, wouldn’t you?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "byddet ti’n helpu fi, fysat ti?",
+   "known": "you’d help me, wouldn’t you?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddet ti’n dod efo fi, fysat ti?",
+   "known": "you’d come with me, wouldn’t you?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0138L01",
+ "seed": 138,
+ "belt": "Blue",
+ "target": "eich plant chi",
+ "known": "your children",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0138L01",
+  "target": "eich plant"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0147L01U10",
+   "from": "S0147L01",
+   "target": "pa mor hen yw eich plant chi?",
+   "known": "how old are your children?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n nabod eich plant chi",
+   "known": "I know your children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i eich plant chi ’fory",
+   "known": "I’ll see your children tomorrow",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ble mae eich plant chi?",
+   "known": "where are your children?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hoffi eich plant chi",
+   "known": "I like your children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae eich plant chi’n siarad Cymraeg",
+   "known": "your children speak Welsh",
+   "fails": [
+    "does not contain the LEGO \"eich plant chi\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae eich plant chi’n siarad Cymraeg\" = \"your children speak Welsh\": does not contain the LEGO \"eich plant chi\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0290L02",
+ "seed": 290,
+ "belt": "Brown",
+ "target": "cymerodd",
+ "known": "took",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0308L04",
+  "target": "cymrodd"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1511L01B01",
+   "from": "S1511L01",
+   "target": "cymerodd fy mam",
+   "known": "my mother took"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "cymerodd o flynyddoedd",
+   "known": "it took years",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cymerodd hi wythnos",
+   "known": "it took a week",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cymerodd o flynyddoedd i ddysgu",
+   "known": "it took years to learn",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cymerodd hi rhai oriau",
+   "known": "it took several hours",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "cymerodd y daith rhai oriau",
+   "known": "the journey took several hours",
+   "fails": [
+    "untaught: daith"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

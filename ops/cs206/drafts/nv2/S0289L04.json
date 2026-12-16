@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0289L04",
+ "seed": 289,
+ "belt": "Brown",
+ "target": "parcio’r car",
+ "known": "park the car",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0307L05",
+  "target": "parco’r car"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio parcio’r car",
+   "known": "I want to park the car",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi wedi parcio’r car",
+   "known": "she has parked the car",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen parcio’r car",
+   "known": "I need to park the car",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylwn i parcio’r car",
+   "known": "I should park the car",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ga i parcio’r car yma?",
+   "known": "can I park the car here?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

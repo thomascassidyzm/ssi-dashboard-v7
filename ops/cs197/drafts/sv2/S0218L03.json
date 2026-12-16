@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0218L03",
+ "seed": 218,
+ "belt": "Purple",
+ "target": "yn gynnar yn y bore",
+ "known": "early in the morning",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0210L01",
+  "target": "yn gynnar yn y bore"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n gweithio yn gynnar yn y bore",
+   "known": "I work early in the morning",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hoffi darllen yn gynnar yn y bore",
+   "known": "I like reading early in the morning",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n mynd mas yn gynnar yn y bore",
+   "known": "he goes out early in the morning",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn gynnar yn y bore",
+   "known": "early in the morning",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n ymarfer yn gynnar yn y bore",
+   "known": "I practise early in the morning",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n ymarfer yn gynnar yn y bore\" = \"I practise early in the morning\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

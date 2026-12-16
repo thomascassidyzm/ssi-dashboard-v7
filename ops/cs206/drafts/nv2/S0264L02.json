@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0264L02",
+ "seed": 264,
+ "belt": "Purple",
+ "target": "problem",
+ "known": "problem",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0281L02",
+  "target": "broblem"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "problem",
+   "known": "problem",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dim problem",
+   "known": "no problem",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "problem i ni",
+   "known": "a problem for us",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim problem o gwbl",
+   "known": "no problem at all",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "problem efo’r gwesty",
+   "known": "a problem with the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae gen i broblem",
+   "known": "I have a problem",
+   "fails": [
+    "does not contain the LEGO \"problem\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

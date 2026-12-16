@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0215L02",
+ "seed": 215,
+ "belt": "Purple",
+ "target": "llaeth gyda’ch coffi",
+ "known": "milk with your coffee",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0274L02U43",
+   "from": "S0274L02",
+   "target": "ŷn ni’n moyn iddyn nhw wneud yn siŵr os o’ch chi’n moyn llaeth gyda’ch coffi",
+   "known": "we want them to make sure if you wanted milk with your coffee"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "llaeth gyda’ch coffi",
+   "known": "milk with your coffee",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod bo’ chi’n hoffi llaeth gyda’ch coffi",
+   "known": "I know that you like milk with your coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’ch chi’n moyn llaeth gyda’ch coffi",
+   "known": "you wanted milk with your coffee",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ŷn ni’n gwybod bo’ chi’n moyn llaeth gyda’ch coffi",
+   "known": "we know that you want milk with your coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ddwedoch chi bo’ chi’n moyn llaeth gyda’ch coffi",
+   "known": "you said that you wanted milk with your coffee",
+   "fails": [
+    "untaught: ddwedoch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "oes ’da chi laeth gyda’ch coffi?",
+   "known": "have you got milk with your coffee?",
+   "fails": [
+    "does not contain the LEGO \"llaeth gyda’ch coffi\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

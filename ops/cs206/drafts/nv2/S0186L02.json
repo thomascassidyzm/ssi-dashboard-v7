@@ -1,0 +1,81 @@
+{
+ "lego_id": "S0186L02",
+ "seed": 186,
+ "belt": "Purple",
+ "target": "gofyn am help",
+ "known": "to ask for help",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1212L02",
+  "target": "gofyn am help"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0221L01B02",
+   "from": "S0221L01",
+   "target": "ti’n gwybod bo’ fi ddim isio gofyn am help",
+   "known": "you know that I don’t want to ask for help"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1212L02B01",
+   "from": "S1212L02",
+   "target": "gofyn am help heddiw",
+   "known": "to ask for help today"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1212L02B04",
+   "from": "S1212L02",
+   "target": "oeddan ni isio gofyn am help fel grŵp",
+   "known": "we wanted to ask for help as a group"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1212L02U08",
+   "from": "S1212L02",
+   "target": "mae hi isio gofyn am help heno",
+   "known": "she wants to ask for help tonight"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn licio gofyn am help",
+   "known": "I don’t like asking for help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid bod ofn gofyn am help",
+   "known": "don’t be afraid to ask for help",
+   "fails": [
+    "untaught: ofn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dylet ti gofyn am help",
+   "known": "you should ask for help",
+   "fails": [
+    "untaught: dylet"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n anodd gofyn am help",
+   "known": "it’s hard to ask for help",
+   "fails": [
+    "untaught: anodd"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

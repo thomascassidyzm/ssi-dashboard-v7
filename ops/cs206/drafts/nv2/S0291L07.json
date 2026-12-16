@@ -1,0 +1,66 @@
+{
+ "lego_id": "S0291L07",
+ "seed": 291,
+ "belt": "Brown",
+ "target": "goriadau",
+ "known": "keys",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0309L03",
+  "target": "allweddi"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0292L01B01",
+   "from": "S0292L01",
+   "target": "cymerodd nol y goriadau rhai blynyddoedd",
+   "known": "took several years to fetch the keys"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0292L01B02",
+   "from": "S0292L01",
+   "target": "fedri di chwilio am y goriadau?",
+   "known": "can you look for the keys?"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0292L02B06",
+   "from": "S0292L02",
+   "target": "rhai oriau tra dw i’n chwilio am y goriadau",
+   "known": "several hours while I look for the keys"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "goriadau",
+   "known": "keys",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "lle mae’r goriadau?",
+   "known": "where are the keys?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am goriadau’r car",
+   "known": "I’m looking for the car keys",
+   "fails": [
+    "does not contain the LEGO \"goriadau\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

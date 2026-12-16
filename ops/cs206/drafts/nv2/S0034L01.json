@@ -1,0 +1,66 @@
+{
+ "lego_id": "S0034L01",
+ "seed": 34,
+ "belt": "Orange",
+ "target": "yn dda iawn",
+ "known": "very well",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0030L03",
+  "target": "yn dda iawn"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0037L01U13",
+   "from": "S0037L01",
+   "target": "siarad Cymraeg yn dda iawn",
+   "known": "to speak Welsh very well"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0041L02U23",
+   "from": "S0041L02",
+   "target": "ti’n siarad yn dda iawn",
+   "known": "you speak very well"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio siarad Cymraeg yn dda iawn",
+   "known": "I want to speak Welsh very well",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn siarad Cymraeg yn dda iawn",
+    "known": "I want to speak Welsh very well"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "liciwn i ddysgu siarad Cymraeg yn dda iawn",
+   "known": "I’d like to learn to speak Welsh very well",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "hoffen i ddysgu siarad Cymraeg yn dda iawn",
+    "known": "I’d like to learn to speak Welsh very well"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ chdi’n siarad Cymraeg yn dda iawn",
+   "known": "I think you speak Welsh very well",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

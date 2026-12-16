@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0289L03",
+ "seed": 289,
+ "belt": "Brown",
+ "target": "rhywle diogel",
+ "known": "somewhere safe",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "rhywle diogel",
+   "known": "somewhere safe",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "rhywle diogel i barcio’r car",
+   "known": "somewhere safe to park the car",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen rhywle diogel",
+   "known": "I need somewhere safe",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes rhywle diogel yn yr ardal hon?",
+   "known": "is there somewhere safe in this area?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio rhywle diogel",
+   "known": "I want somewhere safe",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hwnna’n rhywle diogel",
+   "known": "that’s somewhere safe",
+   "fails": [
+    "untaught: hwnna"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

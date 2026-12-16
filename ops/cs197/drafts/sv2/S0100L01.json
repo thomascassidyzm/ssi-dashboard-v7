@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0100L01",
+ "seed": 100,
+ "belt": "Blue",
+ "target": "dw i’n teimlo",
+ "known": "I feel",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0102L01",
+  "target": "dw i’n teimlo"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bod dal rhaid i fi ddysgu mwy",
+   "known": "I feel that I still must learn more",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0102L01B01",
+    "target": "dw i’n teimlo bod dal rhaid i mi ddysgu mwy",
+    "known": "I feel that I still must learn more"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi ’di dysgu llawer",
+   "known": "I feel that I’ve learnt a lot",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi’n gwella",
+   "known": "I feel that I’m improving",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi angen ymarfer mwy",
+   "known": "I feel that I need to practise more",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi ’di gwneud llawer",
+   "known": "I feel that I’ve done a lot",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

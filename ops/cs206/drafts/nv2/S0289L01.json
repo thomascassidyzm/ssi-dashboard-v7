@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0289L01",
+ "seed": 289,
+ "belt": "Brown",
+ "target": "mae hi wedi",
+ "known": "she has",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0285L04",
+  "target": "ma gyda hi"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0290L01B01",
+   "from": "S0290L01",
+   "target": "mae hi wedi mynd i’r ddinas",
+   "known": "she’s gone to the city"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae hi wedi anghofio",
+   "known": "she has forgotten",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi wedi bod yn sâl",
+   "known": "she has been sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi wedi gorffen",
+   "known": "she has finished",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi wedi mynd ar goll",
+   "known": "she has got lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

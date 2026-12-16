@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0294L03",
+ "seed": 294,
+ "belt": "Brown",
+ "target": "wnaethon nhw adael",
+ "known": "they left",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0312L04",
+  "target": "gadewon nhw"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1517L02B02",
+   "from": "S1517L02",
+   "target": "wnaethon nhw adael neithiwr",
+   "known": "they left last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnaethon nhw adael",
+   "known": "they left",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wnaethon nhw adael yn gynnar",
+   "known": "they left early",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaethon nhw adael heb ddeud dim byd",
+   "known": "they left without saying anything",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pryd wnaethon nhw adael?",
+   "known": "when did they leave?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

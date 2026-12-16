@@ -1,0 +1,50 @@
+{
+ "lego_id": "S0219L02",
+ "seed": 219,
+ "belt": "Purple",
+ "target": "ar dy ben dy hun",
+ "known": "on your own",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0231L02",
+  "target": "ar dy ben dy hunan"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0221L02B07",
+   "from": "S0221L02",
+   "target": "paid trio gwneud o ar dy ben dy hun yfory",
+   "known": "don’t try to do it on your own tomorrow"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0227L01B06",
+   "from": "S0227L01",
+   "target": "paid trio dod ag unrhywbeth arall ar dy ben dy hun",
+   "known": "don’t try to bring anything else on your own"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0257L02U35",
+   "from": "S0257L02",
+   "target": "paid trio gweithio ar dy ben dy hun",
+   "known": "don’t try to work on your own"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n licio cerdded ar dy ben dy hun",
+   "known": "I like walking on your own",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

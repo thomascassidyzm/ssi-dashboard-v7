@@ -1,0 +1,69 @@
+{
+ "lego_id": "S0214L01",
+ "seed": 214,
+ "belt": "Purple",
+ "target": "neu goffi",
+ "known": "or coffee",
+ "build": 6,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0206L01",
+  "target": "neu goffi"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0218L03B03",
+   "from": "S0218L03",
+   "target": "ddwedest ti bo’ ti’n moyn dishgled o de neu goffi?",
+   "known": "did you say that you wanted a cup of tea or coffee?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn te neu goffi?",
+   "known": "do you want tea or coffee?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "te neu goffi?",
+   "known": "tea or coffee?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn te neu goffi",
+   "known": "I want tea or coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dishgled o laeth neu goffi",
+   "known": "a cup of milk or coffee",
+   "fails": [
+    "untaught: laeth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n moyn te neu goffi?",
+   "known": "do you want tea or coffee?",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

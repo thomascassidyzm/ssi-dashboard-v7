@@ -1,0 +1,50 @@
+{
+ "lego_id": "S0259L03",
+ "seed": 259,
+ "belt": "Purple",
+ "target": "wnaeth hi anghofio",
+ "known": "she forgot",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0276L03",
+  "target": "wnaeth hi anghofio"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0261L03B07",
+   "from": "S0261L03",
+   "target": "wnaeth hi anghofio brynu ychydig o gardiau post",
+   "known": "she forgot to buy some postcards"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1464L05B02",
+   "from": "S1464L05",
+   "target": "wnaeth hi anghofio ein ffrindiau ni",
+   "known": "she forgot our friends"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1464L05U01",
+   "from": "S1464L05",
+   "target": "wnaeth hi anghofio ein ffrindiau ni neithiwr",
+   "known": "she forgot our friends last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnaeth hi anghofio rhif fy ystafell",
+   "known": "she forgot my room number",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

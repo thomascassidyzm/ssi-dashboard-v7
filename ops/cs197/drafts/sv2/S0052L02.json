@@ -1,0 +1,74 @@
+{
+ "lego_id": "S0052L02",
+ "seed": 52,
+ "belt": "Green",
+ "target": "dw i’n moyn i ti siarad",
+ "known": "I want you to speak",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0055L02",
+  "target": "dw i isio i ti siarad"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0135L01U08",
+   "from": "S0135L01",
+   "target": "ond dw i’n moyn i ti siarad Cymraeg gyda fi",
+   "known": "but I want you to speak Welsh with me"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn i ti siarad Cymraeg",
+   "known": "I want you to speak Welsh",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0055L02B01",
+    "target": "dw i isio i ti siarad Cymraeg",
+    "known": "I want you to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn i ti siarad gyda fi",
+   "known": "I want you to speak with me",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0055L02B02",
+    "target": "dw i isio i ti siarad efo fi",
+    "known": "I want you to speak with me"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn i ti siarad Cymraeg eto",
+   "known": "I want you to speak Welsh again",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0055L02U05",
+    "target": "dw i isio i ti siarad Cymraeg eto",
+    "known": "I want you to speak Welsh again"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn i ti siarad Cymraeg gyda fi nawr",
+   "known": "I want you to speak Welsh with me now",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

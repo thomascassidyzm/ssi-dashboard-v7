@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0142L01",
+ "seed": 142,
+ "belt": "Blue",
+ "target": "yr hynaf",
+ "known": "the oldest",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0142L01",
+  "target": "yr hynaf"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "yr hynaf",
+   "known": "the oldest",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "yr hynaf yw hi",
+   "known": "she’s the oldest",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yr hynaf sy’n moyn mynd",
+   "known": "it’s the oldest who wants to go",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ifê yr hynaf yw e?",
+   "known": "is he the oldest?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yr hynaf sy’n siarad Cymraeg",
+   "known": "it’s the oldest who speaks Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fi yw yr hynaf",
+   "known": "I’m the oldest",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fi yw yr hynaf\" = \"I’m the oldest\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

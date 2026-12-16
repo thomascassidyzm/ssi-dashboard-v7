@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0255L01",
+ "seed": 255,
+ "belt": "Purple",
+ "target": "dyna be’ ddwedest ti",
+ "known": "that’s what you said",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0241L01",
+  "target": "dyna be’ ddudest ti"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna be’ ddwedest ti",
+   "known": "that’s what you said",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dyna be’ ddwedest ti wrtha i",
+   "known": "that’s what you told me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond dyna be’ ddwedest ti",
+   "known": "but that’s what you said",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ie, dyna be’ ddwedest ti ddoe",
+   "known": "yes, that’s what you said yesterday",
+   "fails": [
+    "untaught: ie"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ie, dyna be’ ddwedest ti ddoe\" = \"yes, that’s what you said yesterday\": untaught: ie"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

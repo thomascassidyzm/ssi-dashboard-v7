@@ -1,0 +1,53 @@
+{
+ "lego_id": "S0153L02",
+ "seed": 153,
+ "belt": "Purple",
+ "target": "dyna blant i chi",
+ "known": "that's children for you",
+ "build": 6,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n gwybod, dyna blant i chi",
+   "known": "I know, that’s children for you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n llond llaw go iawn, ond dyna blant i chi",
+   "known": "they’re a real handful, but that’s children for you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna blant i chi",
+   "known": "that’s children for you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wel, dyna blant i chi",
+   "known": "well, that’s children for you",
+   "fails": [
+    "untaught: wel"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wel, dyna blant i chi\" = \"well, that’s children for you\": untaught: wel"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

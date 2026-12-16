@@ -1,0 +1,92 @@
+{
+ "lego_id": "S0302L02",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "i gadw",
+ "known": "to keep",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0320L02",
+  "target": "cadw"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "i gadw",
+   "known": "to keep",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i isio rhywle i gadw y goriadau",
+   "known": "I want somewhere to keep the keys",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhywle diogel i gadw y car",
+   "known": "somewhere safe to keep the car",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen rhywle i gadw y car",
+   "known": "I need somewhere to keep the car",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio rhywbeth i gadw",
+   "known": "I want something to keep",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n trio i gadw yn dawel",
+   "known": "I'm trying to keep quiet",
+   "fails": [
+    "untaught: dawel"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n anodd i gadw addewid",
+   "known": "it’s hard to keep a promise",
+   "fails": [
+    "untaught: addewid"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i angen rhywle i gadw fy llyfrau",
+   "known": "I need somewhere to keep my books",
+   "fails": [
+    "untaught: llyfrau"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi isio i gadw y swydd",
+   "known": "she wants to keep the job",
+   "fails": [
+    "untaught: swydd"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "lego_id": "S0105L02",
+ "seed": 105,
+ "belt": "Blue",
+ "target": "y pêl-droed",
+ "known": "the football",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0108L01",
+  "target": "y pêl-droed"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0106L01B03",
+   "from": "S0106L01",
+   "target": "sut wyt ti’n teimlo am y pêl-droed?",
+   "known": "how do you feel about the football?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn siarad am y pêl-droed",
+   "known": "I want to talk about the football",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n cofio am y pêl-droed?",
+   "known": "do you remember about the football?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hoffi y pêl-droed",
+   "known": "I like the football",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n meddwl am y pêl-droed",
+   "known": "I was thinking about the football",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wylies i’r pêl-droed nos Sadwrn",
+   "known": "I watched the football on Saturday night",
+   "fails": [
+    "does not contain the LEGO \"y pêl-droed\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wylies i’r pêl-droed neithiwr",
+   "known": "I watched the football last night",
+   "fails": [
+    "does not contain the LEGO \"y pêl-droed\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "joies i’r pêl-droed",
+   "known": "I enjoyed the football",
+   "fails": [
+    "does not contain the LEGO \"y pêl-droed\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn gwylio’r pêl-droed",
+   "known": "I want to watch the football",
+   "fails": [
+    "does not contain the LEGO \"y pêl-droed\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "sut wyt ti’n teimlo am y pêl-droed nawr?",
+   "known": "how do you feel about the football now?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"sut wyt ti’n teimlo am y pêl-droed nawr?\" = \"how do you feel about the football now?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
