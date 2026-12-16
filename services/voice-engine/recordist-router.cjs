@@ -95,6 +95,7 @@ const { createRecentVoices } = require('./booth-recent-voices.cjs')
 const { createSavedQueues } = require('./booth-queue-saved.cjs')
 const takeReview = require('./take-review.cjs')
 const { sharedTakeQualityDrift } = require('./take-quality-drift.cjs')
+const { sharedTakeFailureAlert } = require('./take-failure-alert.cjs')
 const { isRetryableFilingFailure, isUnknownLanguageFiling } = require('../script-take-filing.cjs')
 const { createLastGoodCache, rowOrThrow } = require('../shared/last-good-cache.cjs')
 
@@ -231,6 +232,7 @@ module.exports = function createRecordistRouter({
   const router = express.Router()
   router.use('/enhancement', require('./human-enhancement-router.cjs')({ getDb, requireAdminOrAgent, handleRecordingUpload, s3 }))
   const takeQualityDrift = takeQuality || sharedTakeQualityDrift({ s3, logger })
+  const takeFailureAlert = sharedTakeFailureAlert({ logger })
   const uploadSetting = boothUpload || boothUploadConcurrency.createConcurrencySetting()
   const lineLock = takeLineLock || boothUploadConcurrency.createKeyedLock({
     onTimeout: (key) => logger.warn(`[BoothTake] line lock wait passed ${boothUploadConcurrency.WAIT_CAP_MS} ms for ${key} — proceeding unserialised`),
@@ -2656,7 +2658,10 @@ module.exports = function createRecordistRouter({
     // A take saved but far below this speaker's usual (cs #13·AO, take-quality-drift.cjs) carries the
     // flag on its answer, whichever kind of line it was: every kind answers with the take's rawKey.
     const sendJson = res.json.bind(res)
+    let failureWords = null // cs #436: the error words a failed take answered with, for Kai's alert
+    let alertCourse = typeof req.query.course === 'string' ? req.query.course : null
     res.json = (body) => {
+      if (body && body.error && res.statusCode >= 400) failureWords = String(body.error)
       const flag = body && !body.qualityDrop && body.rawKey && !(res.statusCode >= 400) ? takeQualityDrift.flagFor(body.rawKey) : null
       return sendJson(flag ? { ...body, qualityDrop: flag } : body)
     }
@@ -2676,6 +2681,7 @@ module.exports = function createRecordistRouter({
     if (typeof res.on === 'function') {
       res.on('finish', () => {
         if (res.statusCode >= 200 && res.statusCode < 300 && logLine !== '?') noteTaken(req.params.voiceId, logLine) // cs #988
+        try { takeFailureAlert.onTakeFinished({ voiceId: req.params.voiceId, status: res.statusCode, course: alertCourse, message: failureWords }) } catch { /* never the take's problem */ }
         logger.log(`[BoothTake]${new Date().toISOString()} voice=${req.params.voiceId} line=${logLine} status=${res.statusCode} ms=${Date.now() - tookStart} lockWaitMs=${lockWaitMs} inFlight=${inFlightAtStart}${boothAdvanceLogFields(advanceFields)}${stageMarks.length ? ` stages=${stageMarks.join(',')}` : ''}`)
       })
     }
@@ -2749,6 +2755,7 @@ module.exports = function createRecordistRouter({
       const pack = await resolveAnyPack(req.params.voiceId)
       const recordist = pack ? null : await recordistOr404(req, res)
       if (!pack && !recordist) return
+      if (!alertCourse && recordist) alertCourse = [].concat(recordist.courses || recordist.castCourses || []).join(',') || null
       // THE SETUP-CHECK LOCK (Tom, r-2026-10-07): until an admin approves the
       // ten-phrase sample, no script take is accepted. 423, with words the
       // booth can show as they are.

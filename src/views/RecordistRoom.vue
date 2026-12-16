@@ -7,6 +7,12 @@
          that had already been thrown away after three failed tries, and Aran
          finished a ~250-line session unable to tell. The three states below are
          genuinely different things and they must never be worded the same. -->
+    <!-- cs #436 (Kai): safe ONLY once stored on our server. Red from the first failed upload until every take has a stored reply. -->
+    <div v-if="unsavedNow" class="unsaved-banner" :class="unsavedNow.kind" role="alert" aria-live="assertive" data-test="unsaved-banner">
+      <strong>{{ unsavedNow.head }}</strong>
+      <span v-if="unsavedNow.detail">{{ unsavedNow.detail }}</span>
+    </div>
+    <div v-if="storageWarn && !ephemeralStorage" class="storage-warning" role="status" data-test="storage-warning">{{ STORAGE_WARNING }}</div>
     <div v-if="ephemeralStorage" class="ephemeral-warning" role="alert" data-test="ephemeral-warning">
       <strong>Private browsing: your takes can be lost.</strong>
       <span>This browser wipes recordings when the tab closes. Open this link in a normal (not Private) window before you record.</span>
@@ -849,9 +855,11 @@ import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeN
 import MicNow from './recordist/MicNow.vue'
 import { realMics, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor, nsTestProfile, realMicLabel, micProcessingWords } from './recordist/mic-guard.js'
 import { useRecordistQueue, DURABLE_TAKES_FEATURE, detectEphemeralStorage } from '@/composables/useRecordistQueue'
+import { nextUnsavedState, unsavedBanner, storageMayNotKeep, STORAGE_WARNING } from './recordist/unsaved-banner.js'
 // cs #631: Safari Private / ephemeral storage loses unsent takes on tab close — warn before recording.
 const ephemeralStorage = ref(false)
 detectEphemeralStorage().then(v => { ephemeralStorage.value = v })
+const storageWarn = ref(false)
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
 import RawVsProcessed from '@/components/production/autocue/RawVsProcessed.vue'
@@ -2303,6 +2311,23 @@ function hasFailed(lineId) { return queue.failed.has(lineId) }
 const unsentCount = computed(() => queue.pendingCount.value)
 function takesWord(n) { return n === 1 ? 'take' : 'takes' }
 
+// cs #436: the red "NOT saved to the server" banner (unsaved-banner.js). The clock ticks only while it is green.
+const unsavedState = ref(null)
+const unsavedClock = ref(Date.now())
+let unsavedTick = null
+watch(() => [queue.uploadFailed.value, queue.carriedOverCount.value, queue.pendingCount.value], ([failed, carriedOver, pendingCount]) => {
+  unsavedState.value = nextUnsavedState(unsavedState.value, { failed, carriedOver, pendingCount, now: Date.now() })
+  if (!unsavedState.value.trouble) queue.uploadFailed.value = false
+  unsavedClock.value = Date.now()
+  if (unsavedTick) clearTimeout(unsavedTick)
+  if (unsavedState.value.greenUntil > Date.now()) unsavedTick = setTimeout(() => { unsavedClock.value = Date.now() }, unsavedState.value.greenUntil - Date.now() + 50)
+}, { immediate: true })
+const unsavedNow = computed(() => unsavedBanner(unsavedState.value, { pendingCount: queue.pendingCount.value, now: unsavedClock.value }))
+onBeforeUnmount(() => { if (unsavedTick) clearTimeout(unsavedTick) })
+watch([ephemeralStorage, () => queue.persistent.value], ([ephemeral, persistent]) => {
+  storageMayNotKeep({ ephemeral, persistent }).then(v => { storageWarn.value = v })
+}, { immediate: true })
+
 const safetyBanner = computed(() => {
   if (!queue.persistent.value && unsentCount.value > 0) {
     return {
@@ -2319,8 +2344,8 @@ const safetyBanner = computed(() => {
       cls: 'waiting',
       head: `${unsentCount.value} ${takesWord(unsentCount.value)} still to upload`,
       detail: carried > 0
-        ? `Saved on this device — including ${carried} from an earlier session — and uploading now. Nothing is lost if you close this page.`
-        : 'Saved on this device and uploading now. Nothing is lost if you close this page.',
+        ? `Saved on this device — including ${carried} from an earlier session — and uploading now. Kept on this device until the server has it.`
+        : 'Saved on this device and uploading now. Kept on this device until the server has it.',
     }
   }
   // Never null (Aran, job #340): the line is always on screen, so uploads catching up changes its
@@ -4539,6 +4564,10 @@ onDeactivated(() => {
 </script>
 
 <style scoped>
+.unsaved-banner { position: sticky; top: 0; z-index: 50; padding: 14px 16px; font-size: 1.05rem; line-height: 1.35; display: flex; flex-direction: column; gap: 4px; color: #fff; }
+.unsaved-banner.red { background: #b00020; }
+.unsaved-banner.green { background: #1b7f3b; }
+.storage-warning { background: #fff3cd; color: #5c4400; padding: 10px 16px; font-size: 0.95rem; }
 .ephemeral-warning { background: #b00020; color: #fff; padding: 14px 16px; font-size: 1.05rem; display: flex; flex-direction: column; gap: 4px; }
 .sample-dialog { width: min(600px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); box-sizing: border-box; padding: 1rem; border: 1px solid var(--color-gold, #d4a84b); border-radius: 16px; background: var(--color-void, #0f172a); color: var(--color-paper, #f7f7f2); }
 .sample-dialog::backdrop { background: rgb(0 0 0 / .45); }

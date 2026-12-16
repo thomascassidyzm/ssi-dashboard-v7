@@ -141,6 +141,8 @@ export function useRecordistQueue(options = {}) {
   const storageNote = ref(null)
   const uploadingLine = ref(null)
   const lastError = ref(null)
+  // cs #436: true once any take failed to store this session (non-2xx, network error, abort). Read by the red banner only.
+  const uploadFailed = ref(false)
   // The latest take the server flagged as far below this speaker's usual quality (cs #13·AO), or null.
   const qualityDrop = ref(null)
 
@@ -445,6 +447,7 @@ export function useRecordistQueue(options = {}) {
         // Transient. Back to one at a time, count it, back off, KEEP IT. No
         // give-up point. The other slot's take, if any, runs to its own end.
         pace.trouble()
+        uploadFailed.value = true
         await s.recordFailure(rec.id, (err && err.message) || 'Could not save that take.')
         lastError.value = (err && err.message) || 'Could not save that take.'
       }
@@ -618,7 +621,7 @@ export function useRecordistQueue(options = {}) {
     attach, queueTake, markFailed, discardRefused, refusedBlob, reset, teardown, drain, reconcile,
     isUnsent, unsentBlob, qualityDrop, dismissQualityDrop,
     pendingCount, savedCount, carriedOverCount, refusedCount, refusedTakes, staleCount,
-    persistent, storageNote, uploadingLine, lastError,
+    persistent, storageNote, uploadingLine, lastError, uploadFailed,
     saved, failed, unsentLines,
   }
 }
