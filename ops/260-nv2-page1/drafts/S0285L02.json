@@ -1,0 +1,80 @@
+{
+ "lego_id": "S0285L02",
+ "seed": 285,
+ "belt": "Brown",
+ "target": "codi twrw",
+ "known": "making trouble",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid codi twrw",
+   "known": "don’t make trouble",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o wastad yn codi twrw",
+   "known": "he’s always making trouble",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio codi twrw",
+   "known": "I don’t want to make trouble",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pam wyt ti’n codi twrw?",
+   "known": "why are you making trouble?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hi ddim isio codi twrw",
+   "known": "she doesn’t want to make trouble",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid â chodi twrw",
+   "known": "don’t make trouble",
+   "fails": [
+    "does not contain the LEGO \"codi twrw\" as whole words",
+    "untaught: chodi",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"paid â chodi twrw\" = \"don’t make trouble\": does not contain the LEGO \"codi twrw\" as whole words; untaught: chodi; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "codi twrw",
+   "known": "making trouble",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0285L02 \"codi twrw\"; component S1503L01/c \"codi twrw\"; component S1503L01C02 \"codi twrw\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0296L01",
+ "seed": 296,
+ "belt": "Brown",
+ "target": "dw i heb weld",
+ "known": "I haven’t seen",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1519L01",
+  "target": "sa i wedi gweld"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1519L01B03",
+   "from": "S1519L01",
+   "target": "dw i heb weld fy chwaer hyd yn hyn",
+   "known": "I haven’t seen my sister yet"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1519L01U07",
+   "from": "S1519L01",
+   "target": "dw i heb weld y goriadau ers neithiwr",
+   "known": "I haven’t seen the keys since last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i heb weld hi",
+   "known": "I haven’t seen her",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i heb weld y newyddion",
+   "known": "I haven’t seen the news",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i heb weld y babi newydd",
+   "known": "I haven’t seen the new baby",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

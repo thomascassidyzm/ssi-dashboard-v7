@@ -1,0 +1,131 @@
+{
+ "lego_id": "S0289L02",
+ "seed": 289,
+ "belt": "Brown",
+ "target": "chwilio am",
+ "known": "look for",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0307L01",
+  "target": "chwilio"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1510L02B03",
+   "from": "S1510L02",
+   "target": "maen nhw isio chwilio am fy mam",
+   "known": "they want to look for my mother"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dan ni’n chwilio am y fynedfa",
+   "known": "we’re looking for the entrance",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n chwilio am rywle diogel",
+   "known": "she’s looking for somewhere safe",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am y fynedfa",
+   "known": "I’m looking for the entrance",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am fy mrawd",
+   "known": "I’m looking for my brother",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am y goriadau",
+   "known": "I’m looking for the keys",
+   "fails": [
+    "untaught: goriadau"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am y swyddfa",
+   "known": "I’m looking for the office",
+   "fails": [
+    "untaught: swyddfa"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am y goriadau",
+   "known": "I’m looking for the keys",
+   "fails": [
+    "untaught: goriadau"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am swydd",
+   "known": "I’m looking for a job",
+   "fails": [
+    "untaught: swydd",
+    "already in the course or drafts (draft under S0305L05): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am fy ffôn",
+   "known": "I’m looking for my phone",
+   "fails": [
+    "untaught: ffôn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "be dach chi’n chwilio am?",
+   "known": "what are you looking for?",
+   "fails": [
+    "untaught: be"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "chwilio am rywbeth",
+   "known": "look for something",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"chwilio am rywbeth\" = \"look for something\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "chwilio am",
+   "known": "look for",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0289L02 \"chwilio am\"; lego S1510L02 \"chwilio am\"; lego S1610L02 \"chwilio am\"; component S1610L02/c \"chwilio am\"",
+   "moved": false
+  }
+ ]
+}

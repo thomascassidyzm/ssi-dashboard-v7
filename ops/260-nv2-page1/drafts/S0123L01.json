@@ -1,0 +1,69 @@
+{
+ "lego_id": "S0123L01",
+ "seed": 123,
+ "belt": "Blue",
+ "target": "wela i chdi",
+ "known": "I’ll see",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wela i chdi ddydd Gwener",
+   "known": "I’ll see you on Friday",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i chdi nos Wener",
+   "known": "I’ll see you on Friday night",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i chdi heno",
+   "known": "I’ll see you tonight",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i chdi wythnos nesa’",
+   "known": "I’ll see you next week",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i chdi yn y bore",
+   "known": "I’ll see you in the morning",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wela i chdi bore ’fory",
+   "known": "I’ll see you tomorrow morning",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wela i chdi bore ’fory\" = \"I’ll see you tomorrow morning\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

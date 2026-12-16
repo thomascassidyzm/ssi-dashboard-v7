@@ -1,0 +1,51 @@
+{
+ "lego_id": "S0122L01",
+ "seed": 122,
+ "belt": "Blue",
+ "target": "bwyta",
+ "known": "to eat",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0121L01",
+  "target": "bwyta"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0136L01U09",
+   "from": "S0136L01",
+   "target": "o’n i’n siarad efo rhywun yn y tŷ bwyta ddoe sy’n gweithio efo fy mrawd",
+   "known": "I was speaking with someone in the restaurant yesterday who works with my brother"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio bwyta rŵan",
+   "known": "I want to eat now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyt ti isio rhywbeth i fwyta?",
+   "known": "do you want something to eat?",
+   "fails": [
+    "does not contain the LEGO \"bwyta\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wyt ti isio rhywbeth i fwyta?\" = \"do you want something to eat?\": does not contain the LEGO \"bwyta\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

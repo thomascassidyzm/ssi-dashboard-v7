@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0299L03",
+ "seed": 299,
+ "belt": "Brown",
+ "target": "fod o wedi bod",
+ "known": "that it was",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1522L02B03",
+   "from": "S1522L02",
+   "target": "fod o wedi bod draw acw",
+   "known": "that it was over there"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl fod o wedi bod yn hawdd",
+   "known": "I think that it was easy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n deud fod o wedi bod yn sioe dda",
+   "known": "she says that it was a good show",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cytuno fod o wedi bod yn ddiwrnod da",
+   "known": "I agree that it was a good day",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod fod o wedi bod yn her",
+   "known": "I know that it was a challenge",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n siŵr fod o wedi bod yn anodd",
+   "known": "I’m sure that it was hard",
+   "fails": [
+    "untaught: anodd"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

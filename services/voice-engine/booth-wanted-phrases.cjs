@@ -504,13 +504,21 @@ const SV2_175_PINS = [
 const SV2_FULLBUILD_PINS = Object.values(require('./booth-pins-sv2-fullbuild.json').belts).flatMap((b) => b.pins.map(([id, role, voiceId, text]) =>
   Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text, pinReason: b.reason, pinnedAt: b.pinnedAt })))
 /**
+ * NV2 NORTH FULL BUILD (Aran 2026-12-16, cs #260 onward): sv2-fullbuild-apply.cjs --course cym_nv2_for_eng writes its
+ * belt sections to booth-pins-nv2-fullbuild.json. New phrases only: Welsh for Catrin (target1) / Aran (target2) unless
+ * the words already have a clip in that slot; English for human_aran_eng only when no North/South clip says it.
+ * Fill-empty only; lapses if the words change; delete a belt's section to undo.
+ */
+const NV2_FULLBUILD_PINS = Object.values(require('./booth-pins-nv2-fullbuild.json').belts).flatMap((b) => b.pins.map(([id, role, voiceId, text]) =>
+  Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text, pinReason: b.reason, pinnedAt: b.pinnedAt })))
+/**
  * SV2 S0116L02B01 (Aran 2026-12-16, cs #235; Deborah): "fy nhad i dy helpu di" -> "fy nhad dy helpu di" (second 'i' heard as 'to').
  * Welsh only; the English keeps its clip. Edit event baa44876.
  */
 const SV2_235_PINS = [['target1', 'human_dan_cym_s'], ['target2', 'human_eleri_cym_s']].map(([role, voiceId]) => Object.freeze({
   phraseId: 'cym_sv2_for_eng:S0116L02B01', role, voiceId, text: 'does neb yn moyn gofyn i fy nhad dy helpu di',
   pinReason: 'Record these first', pinnedAt: '2026-12-16' }))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS)
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_235_PINS, ...SV2_FULLBUILD_PINS, ...NV2_FULLBUILD_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**

@@ -1,0 +1,124 @@
+{
+ "lego_id": "S0284L02",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "mynd ar goll",
+ "known": "to get lost",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0302L01",
+  "target": "mynd ar goll"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim isio mynd ar goll",
+   "known": "I don’t want to get lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid mynd ar goll",
+   "known": "don’t get lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n hawdd mynd ar goll",
+   "known": "it’s easy to get lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hi ddim isio mynd ar goll",
+   "known": "she doesn’t want to get lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi wastad yn mynd ar goll",
+   "known": "she always gets lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o’n i’n arfer mynd ar goll",
+   "known": "I used to get lost",
+   "fails": [
+    "untaught: arfer"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio mynd ar goll",
+   "known": "I don’t want to get lost",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n hawdd mynd ar goll yn y ddinas",
+   "known": "it’s easy to get lost in the city",
+   "fails": [
+    "untaught: ddinas"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n hawdd mynd ar goll",
+   "known": "it’s easy to get lost",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "paid â mynd ar goll",
+   "known": "don’t get lost",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n poeni am fynd ar goll",
+   "known": "I worry about getting lost",
+   "fails": [
+    "does not contain the LEGO \"mynd ar goll\" as whole words",
+    "untaught: poeni"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n poeni am fynd ar goll\" = \"I worry about getting lost\": does not contain the LEGO \"mynd ar goll\" as whole words; untaught: poeni"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "mynd ar goll",
+   "known": "to get lost",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0284L02 \"mynd ar goll\"; lego S1502L02 \"mynd ar goll\"",
+   "moved": false
+  }
+ ]
+}

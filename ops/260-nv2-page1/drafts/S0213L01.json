@@ -1,0 +1,131 @@
+{
+ "lego_id": "S0213L01",
+ "seed": 213,
+ "belt": "Purple",
+ "target": "dylet ti deimlo",
+ "known": "you should feel",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0222L01",
+  "target": "dylet ti deimlo"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dylet ti deimlo bo’ ti ’di gwneud yn dda",
+   "known": "you should feel that you’ve done well",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dylet ti deimlo bo’ ti ’di gwneud yn dda",
+    "known": "you should feel that you’ve done well"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo bo’ ti’n barod",
+   "known": "you should feel that you’re ready",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dylet ti deimlo bo’ ti’n barod",
+    "known": "you should feel that you’re ready"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo bo’ ti ’di dysgu llawer",
+   "known": "you should feel that you’ve learnt a lot",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dylet ti deimlo bo’ ti ’di dysgu llawer",
+    "known": "you should feel that you’ve learnt a lot"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo yn hapus efo hynna",
+   "known": "you should feel happy with that",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo bo’ ti ’di gwneud llawer",
+   "known": "you should feel that you’ve done a lot",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dylet ti deimlo’n hapus iawn",
+   "known": "you should feel very happy",
+   "fails": [
+    "does not contain the LEGO \"dylet ti deimlo\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl y dylet ti deimlo’n barod",
+   "known": "I think that you should feel ready",
+   "fails": [
+    "does not contain the LEGO \"dylet ti deimlo\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl dylet ti deimlo bo’ ti’n barod",
+   "known": "I think you should feel that you’re ready",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo bo’ ti ’di gwneud llawer",
+   "known": "you should feel that you’ve done a lot",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl dylet ti deimlo bo’ ti’n barod",
+   "known": "I think you should feel that you’re ready",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dylet ti deimlo bo’ ti ’di gwneud llawer\" = \"you should feel that you’ve done a lot\": duplicate Welsh; duplicate English",
+  "\"dw i’n meddwl dylet ti deimlo bo’ ti’n barod\" = \"I think you should feel that you’re ready\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dylet ti deimlo",
+   "known": "you should feel",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dylet ti deimlo",
+    "known": "you should feel"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: lego S0213L01 \"dylet ti deimlo\"",
+   "moved": false
+  }
+ ]
+}

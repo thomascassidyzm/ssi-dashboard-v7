@@ -1,0 +1,81 @@
+{
+ "lego_id": "S0304L03",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "ennill",
+ "known": "win",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0322L05",
+  "target": "ennill"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio ennill",
+   "known": "I want to win",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n mynd i ennill",
+   "known": "we’re going to win",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pwy sy’n mynd i ennill?",
+   "known": "who’s going to win?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hi byth yn ennill",
+   "known": "she never wins",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni isio ennill",
+   "known": "we want to win",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnaethon nhw ennill",
+   "known": "they won",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnaethon nhw ennill\" = \"they won\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "ennill",
+   "known": "win",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0304L03 \"ennill\"; component S1412L02/c \"ennill\"; component S1412L02C03 \"ennill\"; lego S1531L03 \"ennill\"",
+   "moved": false
+  }
+ ]
+}

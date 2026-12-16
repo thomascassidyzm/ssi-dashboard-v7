@@ -1,0 +1,148 @@
+{
+ "lego_id": "S0268L02",
+ "seed": 268,
+ "belt": "Purple",
+ "target": "galon mor garedig",
+ "known": "such a kind heart",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0268L03B06",
+   "from": "S0268L03",
+   "target": "ond mae ganddi galon mor garedig",
+   "known": "but she has such a kind heart"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0268L03B05",
+   "from": "S0268L03",
+   "target": "na fedrwn ni brynu galon mor garedig",
+   "known": "that we can’t buy such a kind heart"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0268L04B03",
+   "from": "S0268L04",
+   "target": "mae gen i galon mor garedig",
+   "known": "I’ve got such a kind heart"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae gynnon ni galon mor garedig",
+   "known": "we’ve got such a kind heart",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae ganddi hi galon mor garedig",
+   "known": "she’s got such a kind heart",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae gynno fo galon mor garedig",
+   "known": "he has such a kind heart",
+   "fails": [
+    "untaught: gynno"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gen ti galon mor garedig",
+   "known": "you’ve got such a kind heart",
+   "fails": [
+    "already in the course or drafts (S1478L02U02): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae ganddo fo galon mor garedig",
+   "known": "he has such a kind heart",
+   "fails": [
+    "untaught: ganddo"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gan dy fam galon mor garedig",
+   "known": "your mother has such a kind heart",
+   "fails": [
+    "untaught: gan"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gan ei mam galon mor garedig",
+   "known": "her mother has such a kind heart",
+   "fails": [
+    "untaught: gan"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gynnon ni galon mor garedig",
+   "known": "we’ve got such a kind heart",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae ganddi hi galon mor garedig",
+   "known": "she’s got such a kind heart",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gan ei mam galon mor garedig",
+   "known": "her mother has such a kind heart",
+   "fails": [
+    "untaught: gan"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae gynnon ni galon mor garedig\" = \"we’ve got such a kind heart\": duplicate Welsh; duplicate English",
+  "\"mae ganddi hi galon mor garedig\" = \"she’s got such a kind heart\": duplicate Welsh; duplicate English",
+  "\"mae gan ei mam galon mor garedig\" = \"her mother has such a kind heart\": untaught: gan"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "galon mor garedig",
+   "known": "such a kind heart",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0268L02 \"galon mor garedig\"; lego S1478L02 \"calon mor garedig\"; build S1478L02B01 \"calon mor garedig\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "mae gen ti galon mor garedig",
+   "known": "you have such a kind heart",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: use S1478L02U02 \"mae gen ti galon mor garedig\"",
+   "moved": false
+  }
+ ]
+}

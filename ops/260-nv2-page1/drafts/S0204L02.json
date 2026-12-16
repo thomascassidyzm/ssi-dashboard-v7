@@ -1,0 +1,134 @@
+{
+ "lego_id": "S0204L02",
+ "seed": 204,
+ "belt": "Purple",
+ "target": "panad o de",
+ "known": "a cup of tea",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0212L02",
+  "target": "dishgled o de"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0205L01B01",
+   "from": "S0205L01",
+   "target": "dach chi ’di clywed bo’ nhw isio panad o de?",
+   "known": "have you heard that they want a cup of tea?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti isio panad o de?",
+   "known": "do you want a cup of tea?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti’n moyn dishgled o de?",
+    "known": "do you want a cup of tea?"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i angen panad o de",
+   "known": "I need a cup of tea",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i angen dishgled o de",
+    "known": "I need a cup of tea"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o isio panad o de",
+   "known": "he wants a cup of tea",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ma fe’n moyn dishgled o de",
+    "known": "he wants a cup of tea"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni isio panad o de",
+   "known": "we want a cup of tea",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i banad o de, os gwelwch yn dda?",
+   "known": "can I have a cup of tea, please?",
+   "fails": [
+    "does not contain the LEGO \"panad o de\" as whole words",
+    "untaught: gwelwch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i angen panad o de",
+   "known": "I need a cup of tea",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ga i panad o de?",
+   "known": "can I have a cup of tea?",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dan ni isio panad o de",
+   "known": "we want a cup of tea",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ga i panad o de?",
+   "known": "can I have a cup of tea?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dan ni isio panad o de\" = \"we want a cup of tea\": duplicate Welsh; duplicate English",
+  "\"ga i panad o de?\" = \"can I have a cup of tea?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "panad o de",
+   "known": "a cup of tea",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dishgled o de",
+    "known": "a cup of tea"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: lego S0204L02 \"panad o de\"",
+   "moved": false
+  }
+ ]
+}

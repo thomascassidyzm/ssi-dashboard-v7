@@ -1,0 +1,97 @@
+{
+ "lego_id": "S0041L01",
+ "seed": 41,
+ "belt": "Green",
+ "target": "wyt ti ’di bod yn dysgu?",
+ "known": "have you been learning?",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0038L01",
+  "target": "wyt ti ’di bod yn dysgu?"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0041L02U18",
+   "from": "S0041L02",
+   "target": "sut wyt ti ’di bod yn dysgu?",
+   "known": "how have you been learning?"
+  },
+  {
+   "from": "S0041L02",
+   "target": "pa mor hir wyt ti ’di bod yn dysgu?",
+   "known": "how long have you been learning?",
+   "role": "use",
+   "from_role": "use",
+   "cs237": "was a duplicate draft",
+   "id": "cym_nv2_for_eng:S0041L02U14"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti ’di bod yn dysgu Cymraeg am fis?",
+   "known": "have you been learning Welsh for a month?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti ’di bod yn dysgu Cymraeg am fis?",
+    "known": "have you been learning Welsh for a month?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti ’di bod yn dysgu mwy?",
+   "known": "have you been learning more?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti ’di bod yn dysgu mwy?",
+    "known": "have you been learning more?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti ’di bod yn dysgu sut i ddeud rhywbeth?",
+   "known": "have you been learning how to say something?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyt ti ’di bod yn dysgu Cymraeg?",
+   "known": "have you been learning Welsh?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wyt ti ’di bod yn dysgu Cymraeg?\" = \"have you been learning Welsh?\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "pa mor hir wyt ti ’di bod yn dysgu?",
+   "known": "how long have you been learning?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "pa mor hir wyt ti ’di bod yn dysgu?",
+    "known": "how long have you been learning?"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: use S0041L02U14 \"pa mor hir wyt ti ’di bod yn dysgu?\"",
+   "moved": true
+  }
+ ]
+}

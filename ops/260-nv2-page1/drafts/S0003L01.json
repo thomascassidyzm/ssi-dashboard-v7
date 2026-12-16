@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0003L01",
+ "seed": 3,
+ "belt": "White",
+ "target": "dw i’n mynd i",
+ "known": "I’m going to",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0003L01",
+  "target": "dw i’n mynd i"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ddysgu siarad Cymraeg",
+   "known": "I’m going to learn to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i ddysgu siarad Cymraeg",
+    "known": "I’m going to learn to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio siarad Cymraeg",
+   "known": "I’m going to try to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i drio siarad Cymraeg",
+    "known": "I’m going to try to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio dysgu siarad Cymraeg",
+   "known": "I’m going to try to learn to speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ddysgu Cymraeg",
+   "known": "I’m going to learn Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i ddysgu Cymraeg",
+    "known": "I’m going to learn Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0003 \"dw i’n mynd i ddysgu Cymraeg\"",
+   "moved": false
+  }
+ ]
+}

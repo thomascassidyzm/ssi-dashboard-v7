@@ -1,0 +1,47 @@
+{
+ "lego_id": "S0234L01",
+ "seed": 234,
+ "belt": "Purple",
+ "target": "’swn i’n gofyn i ti helpu fi",
+ "known": "if I asked you to help me",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0246L01",
+  "target": "’sen i’n gofyn i ti ʼn helpu fi"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0241L01B01",
+   "from": "S0241L01",
+   "target": "be’ fyddet ti’n deud ’swn i’n gofyn i ti helpu fi ddydd Mawrth?",
+   "known": "what would you say if I asked you to help me on Tuesday?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "’swn i’n gofyn i ti helpu fi rŵan",
+   "known": "if I asked you to help me now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’swn i’n gofyn i ti helpu fi fory",
+   "known": "if I asked you to help me tomorrow",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

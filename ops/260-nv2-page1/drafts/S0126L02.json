@@ -1,0 +1,69 @@
+{
+ "lego_id": "S0126L02",
+ "seed": 126,
+ "belt": "Blue",
+ "target": "aros am",
+ "known": "to wait for",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0126L02",
+  "target": "aros am"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0129L02U03",
+   "from": "S0129L02",
+   "target": "mae rhai pobl isio aros am fy chwaer",
+   "known": "some people want to wait for my sister"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0137L01U10",
+   "from": "S0137L01",
+   "target": "dw i’n mynd i aros am fy mrawd",
+   "known": "I’m going to wait for my brother"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim isio aros am fy mrawd",
+   "known": "I don’t want to wait for my brother",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn moyn aros am fy mrawd i",
+    "known": "I don’t want to wait for my brother"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti isio aros am fy nhad?",
+   "known": "do you want to wait for my father?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n aros am ychydig o ffrindiau",
+   "known": "I’m waiting for a few friends",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n aros am ychydig o ffrindiau\" = \"I’m waiting for a few friends\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

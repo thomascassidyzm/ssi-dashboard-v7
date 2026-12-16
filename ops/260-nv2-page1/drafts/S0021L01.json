@@ -1,0 +1,92 @@
+{
+ "lego_id": "S0021L01",
+ "seed": 21,
+ "belt": "Orange",
+ "target": "mae dal rhaid i mi",
+ "known": "I still must",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0021L03",
+  "target": "mae dal rhaid i fi"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0135L01U05",
+   "from": "S0135L01",
+   "target": "mae dal rhaid i mi ymarfer siarad",
+   "known": "I still must practise speaking"
+  }
+ ],
+ "drafts": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae dal rhaid i mi ymarfer siarad mwy",
+   "known": "I still must practise speaking more",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 4
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "mae dal rhaid i mi ddysgu sut i siarad Cymraeg",
+   "known": "I still must learn how to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae dal rhaid i fi ddysgu sut i siarad Cymraeg",
+    "known": "I still must learn how to speak Welsh"
+   },
+   "english_has_clip": false,
+   "why": "uses 'dal'",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "ond mae dal rhaid i mi ymarfer",
+   "known": "but I still must practise",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ond mae dal rhaid i fi ymarfer",
+    "known": "but I still must practise"
+   },
+   "english_has_clip": false,
+   "why": "uses 'dal'",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "mae dal rhaid i mi gofio beth dw i isio deud",
+   "known": "I still must remember what I want to say",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "mae dal rhaid i fi gofio beth dw i’n moyn dweud",
+    "known": "I still must remember what I want to say"
+   },
+   "english_has_clip": false,
+   "why": "uses 'dal'",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "mae dal rhaid i mi ddeud rhywbeth",
+   "known": "I still must say something",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "uses 'dal'",
+   "moved": false
+  }
+ ],
+ "exhausted": "the LEGO itself is 'mae dal rhaid i mi' (seed 21 still has 'dal'): no 'dal'-free phrase can contain it; needs Aran's ruling on the seed"
+}

@@ -1,0 +1,99 @@
+{
+ "lego_id": "S0299L04",
+ "seed": 299,
+ "belt": "Brown",
+ "target": "yn ddwl",
+ "known": "stupid",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0317L03",
+  "target": "twp"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1522L03U06",
+   "from": "S1522L03",
+   "target": "mae arna i ofn fod o wedi bod yn ddwl",
+   "known": "I’m afraid that it was stupid"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid bod yn ddwl",
+   "known": "don’t be stupid",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo yn ddwl",
+   "known": "I feel stupid",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n edrych yn ddwl",
+   "known": "it looks stupid",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim yn ddwl",
+   "known": "he isn’t stupid",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n teimlo’n ddwl",
+   "known": "I feel stupid",
+   "fails": [
+    "does not contain the LEGO \"yn ddwl\" as whole words",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "paid â bod yn ddwl",
+   "known": "don’t be stupid",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn ddwl",
+   "known": "I’ve been stupid",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wedi bod yn ddwl\" = \"I’ve been stupid\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "yn ddwl",
+   "known": "stupid",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0299L04 \"yn ddwl\"; lego S1522L03 \"yn ddwl\"",
+   "moved": false
+  }
+ ]
+}

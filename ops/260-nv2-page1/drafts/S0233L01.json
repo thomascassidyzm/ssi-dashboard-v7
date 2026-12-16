@@ -1,0 +1,80 @@
+{
+ "lego_id": "S0233L01",
+ "seed": 233,
+ "belt": "Purple",
+ "target": "awn ni?",
+ "known": "shall we go?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0245L01",
+  "target": "awn ni?"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0235L01B01",
+   "from": "S0235L01",
+   "target": "awn ni i mewn i’r dref rŵan?",
+   "known": "shall we go into town now?"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0236L01B01",
+   "from": "S0236L01",
+   "target": "awn ni allan ddydd Mawrth?",
+   "known": "shall we go out on Tuesday?"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0240L01B01",
+   "from": "S0240L01",
+   "target": "awn ni adre rŵan?",
+   "known": "shall we go home now?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "awn ni allan heno?",
+   "known": "shall we go out tonight?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "awn ni heno?",
+   "known": "shall we go tonight?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "awn ni adre?",
+   "known": "shall we go home?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "awn ni rŵan?",
+   "known": "shall we go now?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

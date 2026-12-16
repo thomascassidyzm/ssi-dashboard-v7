@@ -1,0 +1,62 @@
+{
+ "lego_id": "S0128L02",
+ "seed": 128,
+ "belt": "Blue",
+ "target": "penwythnos diwetha’",
+ "known": "last weekend",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0128L02",
+  "target": "penwythnos diwetha’"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0129L02U05",
+   "from": "S0129L02",
+   "target": "wnest ti ddechrau gwneud rhywbeth diddorol penwythnos diwetha’?",
+   "known": "did you start to do something interesting last weekend?"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0132L01B07",
+   "from": "S0132L01",
+   "target": "do’n i ddim isio bwyta gormod penwythnos diwetha’",
+   "known": "I didn’t want to eat too much last weekend"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnes i wylio’r pêl-droed penwythnos diwetha’",
+   "known": "I watched the football last weekend",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wylies i’r pêl-droed penwythnos diwetha’",
+    "known": "I watched the football last weekend"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "es i allan efo ychydig o ffrindiau penwythnos diwetha’",
+   "known": "I went out with a few friends last weekend",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "es i mas gyda ychydig o ffrindiau penwythnos diwetha’",
+    "known": "I went out with a few friends last weekend"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

@@ -1,0 +1,91 @@
+{
+ "lego_id": "S0290L03",
+ "seed": 290,
+ "belt": "Brown",
+ "target": "rhai oriau",
+ "known": "several hours",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0308L05",
+  "target": "sawl awr"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1511L03B04",
+   "from": "S1511L03",
+   "target": "rhai oriau cyn i ni stopio",
+   "known": "several hours before we stop"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di bod yma ers rhai oriau",
+   "known": "I’ve been here for several hours",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o wedi aros rhai oriau",
+   "known": "he has waited several hours",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o wedi cymryd rhai oriau",
+   "known": "it’s taken several hours",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i wedi chwarae am rai oriau",
+   "known": "I’ve played for several hours",
+   "fails": [
+    "does not contain the LEGO \"rhai oriau\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnes i aros am rai oriau",
+   "known": "I waited for several hours",
+   "fails": [
+    "does not contain the LEGO \"rhai oriau\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yma ers rhai oriau",
+   "known": "I’ve been here for several hours",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wedi bod yma ers rhai oriau\" = \"I’ve been here for several hours\": duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "rhai oriau",
+   "known": "several hours",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0290L03 \"rhai oriau\"; lego S1511L03 \"rhai oriau\"",
+   "moved": false
+  }
+ ]
+}

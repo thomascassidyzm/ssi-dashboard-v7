@@ -1,0 +1,77 @@
+{
+ "lego_id": "S0107L01",
+ "seed": 107,
+ "belt": "Blue",
+ "target": "wnes i wylio",
+ "known": "I watched",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0105L01",
+  "target": "wylies i"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnes i wylio hi ddydd Gwener",
+   "known": "I watched it on Friday",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wylies i hi ddydd Gwener",
+    "known": "I watched it on Friday"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i wylio hi efo ychydig o ffrindiau",
+   "known": "I watched it with a few friends",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wylies i hi gyda ychydig o ffrindiau",
+    "known": "I watched it with a few friends"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i wylio hi am dipyn",
+   "known": "I watched it for a while",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i wylio rhywbeth diddorol nos Wener",
+   "known": "I watched something interesting on Friday night",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i wylio hi efo fy mrawd",
+   "known": "I watched it with my brother",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnes i wylio hi neithiwr",
+   "known": "I watched it last night",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

@@ -1,0 +1,133 @@
+{
+ "lego_id": "S0283L04",
+ "seed": 283,
+ "belt": "Brown",
+ "target": "efo’ch gilydd",
+ "known": "together",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0301L05",
+  "target": "gyda’ch gilydd"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0284L03B07",
+   "from": "S0284L03",
+   "target": "dach chi isio agor y drws efo’ch gilydd?",
+   "known": "do you want to open the door together?"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0284L06B01",
+   "from": "S0284L06",
+   "target": "dach chi isio agor y ffenest efo’ch gilydd?",
+   "known": "do you want to open the window together?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dach chi’n chwarae efo’ch gilydd",
+   "known": "you play together",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dach chi wedi gweithio efo’ch gilydd",
+   "known": "you’ve worked together",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dach chi’n byw efo’ch gilydd?",
+   "known": "do you live together?",
+   "fails": [
+    "untaught: byw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedrwch chi chwarae efo’ch gilydd?",
+   "known": "can you play together?",
+   "fails": [
+    "untaught: fedrwch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n mynd i’r ddinas efo’ch gilydd",
+   "known": "you’re going to the city together",
+   "fails": [
+    "untaught: ddinas"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n chwarae efo’ch gilydd",
+   "known": "you’re playing together",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n byw efo’ch gilydd",
+   "known": "you live together",
+   "fails": [
+    "untaught: byw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n gweithio efo’ch gilydd",
+   "known": "you work together",
+   "fails": [
+    "already in the course or drafts (LEGO S1133L04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ewch efo’ch gilydd",
+   "known": "go together",
+   "fails": [
+    "untaught: ewch"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dach chi’n gweithio efo’ch gilydd\" = \"you work together\": already in the course or drafts (LEGO S1133L04): reuse it as a move, or write a different phrase",
+  "\"ewch efo’ch gilydd\" = \"go together\": untaught: ewch"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 1
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "efo’ch gilydd",
+   "known": "together",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0283L04 \"efo’ch gilydd\"; component S1133L04/c \"efo’ch gilydd\"; component S1133L04C02 \"efo’ch gilydd\"; lego S1501L04 \"efo’ch gilydd\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n gweithio efo’ch gilydd?",
+   "known": "do you work together?",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: lego S1133L04 \"dach chi’n gweithio efo’ch gilydd\"",
+   "moved": false
+  }
+ ]
+}

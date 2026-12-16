@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0301L07",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "y stori ddoniol honno",
+ "known": "that funny story",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1527L03",
+  "target": "y stori ddoniol ’na"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0303L01B05",
+   "from": "S0303L01",
+   "target": "os nad wyt ti'n medru deud y stori ddoniol honno",
+   "known": "if you can't tell that funny story"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1527L02B04",
+   "from": "S1527L02",
+   "target": "tan ddiwedd y stori ddoniol honno",
+   "known": "until the end of that funny story"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1527L02U04",
+   "from": "S1527L02",
+   "target": "ddudodd neb y stori ddoniol honno neithiwr",
+   "known": "nobody told that funny story last night"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n cofio y stori ddoniol honno",
+   "known": "I remember that funny story",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "deud y stori ddoniol honno eto",
+   "known": "tell that funny story again",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n cofio y stori ddoniol honno",
+   "known": "I remember that funny story",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n cofio y stori ddoniol honno\" = \"I remember that funny story\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "y stori ddoniol honno",
+   "known": "that funny story",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0301L07 \"y stori ddoniol honno\"; lego S1527L02 \"y stori ddoniol honno\"",
+   "moved": false
+  }
+ ]
+}

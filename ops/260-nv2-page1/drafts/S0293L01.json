@@ -1,0 +1,125 @@
+{
+ "lego_id": "S0293L01",
+ "seed": 293,
+ "belt": "Brown",
+ "target": "tŷ perffaith",
+ "known": "perfect house",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0311L01",
+  "target": "tŷ perffaith"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1514L01B01",
+   "from": "S1514L01",
+   "target": "tŷ perffaith yn agos at y gwesty",
+   "known": "a perfect house near the hotel"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1514L01U02",
+   "from": "S1514L01",
+   "target": "dw i ddim isio tŷ perffaith",
+   "known": "I don’t want a perfect house"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio tŷ perffaith",
+   "known": "I want a perfect house",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di ffeindio tŷ perffaith",
+   "known": "I’ve found a perfect house",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "does dim ffasiwn beth â tŷ perffaith",
+   "known": "there’s no such thing as a perfect house",
+   "fails": [
+    "untaught: ffasiwn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hwn yn dŷ perffaith",
+   "known": "this is a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am dŷ perffaith",
+   "known": "I’m looking for a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae ganddyn nhw dŷ perffaith",
+   "known": "they have a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words",
+    "untaught: ganddyn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "does dim tŷ perffaith",
+   "known": "there’s no perfect house",
+   "fails": [
+    "already in the course or drafts (S1514L01B03): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim yn dŷ perffaith",
+   "known": "it isn’t a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "tŷ perffaith i deulu",
+   "known": "a perfect house for a family",
+   "fails": [
+    "untaught: deulu"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dydy o ddim yn dŷ perffaith\" = \"it isn’t a perfect house\": does not contain the LEGO \"tŷ perffaith\" as whole words",
+  "\"tŷ perffaith i deulu\" = \"a perfect house for a family\": untaught: deulu"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 1
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "tŷ perffaith",
+   "known": "a perfect house",
+   "adapted_from_south": null,
+   "english_has_clip": false,
+   "why": "already in the course: lego S0293L01 \"tŷ perffaith\"; lego S1514L01 \"tŷ perffaith\"",
+   "moved": false
+  }
+ ]
+}

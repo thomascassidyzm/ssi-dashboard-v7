@@ -1,0 +1,116 @@
+{
+ "lego_id": "S0138L02",
+ "seed": 138,
+ "belt": "Blue",
+ "target": "ydy rheina?",
+ "known": "are those?",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "eich plant ydy rheina?",
+   "known": "are those your children?",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ffrindiau chdi ydy rheina?",
+   "known": "are those your friends?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dy frawd a dy chwaer ydy rheina?",
+   "known": "are those your brother and sister?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y plant ydy rheina?",
+   "known": "are those the children?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dy blant di ydy rheina?",
+   "known": "are those your kids?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ai eich plant ydy rheina?",
+   "known": "are those your children?",
+   "fails": [
+    "untaught: ai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ai ffrindiau chdi ydy rheina?",
+   "known": "are those your friends?",
+   "fails": [
+    "untaught: ai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ai eich plant chi ydy rheina yno?",
+   "known": "are those your children there?",
+   "fails": [
+    "untaught: ai chi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ai pobl o’r gwaith ydy rheina?",
+   "known": "are those people from work?",
+   "fails": [
+    "untaught: ai gwaith"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ai dy frawd a dy chwaer ydy rheina?",
+   "known": "are those your brother and sister?",
+   "fails": [
+    "untaught: ai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ai rhai pobl ydy rheina?",
+   "known": "are those some people?",
+   "fails": [
+    "untaught: ai"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "plant dy chwaer ydy rheina?",
+   "known": "are those your sister’s children?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"plant dy chwaer ydy rheina?\" = \"are those your sister’s children?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

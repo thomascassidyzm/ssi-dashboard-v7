@@ -1,0 +1,4044 @@
+{
+ "belt": "Yellow",
+ "applied": [
+  {
+   "item": "S0009L01M1",
+   "kind": "move",
+   "from": "S0024L02U08",
+   "id": "S0009L01U01",
+   "role": "use",
+   "known": "I’m going to try to say something in Welsh",
+   "target": "dw i’n mynd i drio deud rhywbeth yn y Gymraeg"
+  },
+  {
+   "item": "S0009L01U1",
+   "kind": "new",
+   "id": "S0009L01U02",
+   "role": "use",
+   "known": "I want to say something",
+   "target": "dw i isio deud rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L01U2",
+   "kind": "new",
+   "id": "S0009L01U03",
+   "role": "use",
+   "known": "I can’t say something in Welsh",
+   "target": "fedra i ddim deud rhywbeth yn y Gymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L01U3",
+   "kind": "new",
+   "id": "S0009L01U04",
+   "role": "use",
+   "known": "I want to try to say something",
+   "target": "dw i isio trio deud rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L01U4",
+   "kind": "new",
+   "id": "S0009L01U05",
+   "role": "use",
+   "known": "I can’t say something",
+   "target": "fedra i ddim deud rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L02U1",
+   "kind": "new",
+   "id": "S0009L02U01",
+   "role": "use",
+   "known": "I want to learn something",
+   "target": "dw i isio dysgu rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L02U2",
+   "kind": "new",
+   "id": "S0009L02U02",
+   "role": "use",
+   "known": "I’m going to say something",
+   "target": "dw i’n mynd i ddeud rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L02U3",
+   "kind": "new",
+   "id": "S0009L02U03",
+   "role": "use",
+   "known": "I’m trying to remember something",
+   "target": "dw i’n trio cofio rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L02U4",
+   "kind": "new",
+   "id": "S0009L02U04",
+   "role": "use",
+   "known": "I want to practise saying something",
+   "target": "dw i isio ymarfer deud rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L02U5",
+   "kind": "new",
+   "id": "S0009L02U05",
+   "role": "use",
+   "known": "I can’t remember something",
+   "target": "fedra i ddim cofio rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L03U1",
+   "kind": "new",
+   "id": "S0009L03U01",
+   "role": "use",
+   "known": "I can’t remember how to say something in Welsh",
+   "target": "fedra i ddim cofio sut i ddeud rhywbeth yn y Gymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L03U2",
+   "kind": "new",
+   "id": "S0009L03U02",
+   "role": "use",
+   "known": "I want to practise saying something in Welsh",
+   "target": "dw i isio ymarfer deud rhywbeth yn y Gymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L03U3",
+   "kind": "new",
+   "id": "S0009L03U03",
+   "role": "use",
+   "known": "I’m trying to remember how to say something in Welsh",
+   "target": "dw i’n trio cofio sut i ddeud rhywbeth yn y Gymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L03U4",
+   "kind": "new",
+   "id": "S0009L03U04",
+   "role": "use",
+   "known": "I need to remember how to say something in Welsh",
+   "target": "dw i angen cofio sut i ddeud rhywbeth yn y Gymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0009L03U5",
+   "kind": "new",
+   "id": "S0009L03U05",
+   "role": "use",
+   "known": "I’m going to practise saying something in Welsh",
+   "target": "dw i’n mynd i ymarfer deud rhywbeth yn y Gymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0010L01U1",
+   "kind": "new",
+   "id": "S0010L01U05",
+   "role": "use",
+   "known": "I’m trying to remember what I want to say",
+   "target": "dw i’n trio cofio beth dw i isio deud",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0011L03U1",
+   "kind": "new",
+   "id": "S0011L03U03",
+   "role": "use",
+   "known": "I’d better practise speaking Welsh now",
+   "target": "well i mi ymarfer siarad Cymraeg rŵan",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0011L03U2",
+   "kind": "new",
+   "id": "S0011L03U04",
+   "role": "use",
+   "known": "I’d better learn how to say something",
+   "target": "well i mi ddysgu sut i ddeud rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0011L03U3",
+   "kind": "new",
+   "id": "S0011L03U05",
+   "role": "use",
+   "known": "I’d better practise now",
+   "target": "well i mi ymarfer rŵan",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0012L02M1",
+   "kind": "move",
+   "from": "S0018L02B01",
+   "id": "S0012L02U02",
+   "role": "use",
+   "known": "and I still want to improve",
+   "target": "a dw i dal isio gwella"
+  },
+  {
+   "item": "S0012L02U1",
+   "kind": "new",
+   "id": "S0012L02U03",
+   "role": "use",
+   "known": "and I want to say something",
+   "target": "a dw i isio deud rhywbeth",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0012L02U2",
+   "kind": "new",
+   "id": "S0012L02U04",
+   "role": "use",
+   "known": "and I can’t remember what I want to say",
+   "target": "a fedra i ddim cofio beth dw i isio deud",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0012L02U3",
+   "kind": "new",
+   "id": "S0012L02U05",
+   "role": "use",
+   "known": "and I want to learn Welsh",
+   "target": "a dw i isio dysgu Cymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0014L01M1",
+   "kind": "move",
+   "from": "S0019L02U03",
+   "id": "S0014L01U01",
+   "role": "use",
+   "known": "I’ve started to speak Welsh",
+   "target": "dw i wedi dechrau siarad Cymraeg"
+  },
+  {
+   "item": "S0014L01M2",
+   "kind": "move",
+   "from": "S0023L01B07",
+   "id": "S0014L01U02",
+   "role": "use",
+   "known": "I’ve started to try to speak Welsh",
+   "target": "dw i wedi dechrau trio siarad Cymraeg"
+  },
+  {
+   "item": "S0014L01M3",
+   "kind": "move",
+   "from": "S0024L02B04",
+   "id": "S0014L01U03",
+   "role": "use",
+   "known": "I’ve started learning",
+   "target": "dw i wedi dechrau dysgu"
+  },
+  {
+   "item": "S0014L01U1",
+   "kind": "new",
+   "id": "S0014L01U04",
+   "role": "use",
+   "known": "I’ve started to say something in Welsh",
+   "target": "dw i wedi dechrau deud rhywbeth yn y Gymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L01M1",
+   "kind": "move",
+   "from": "S0019L02U04",
+   "id": "S0017L01U01",
+   "role": "use",
+   "known": "I’ve forgotten what I’ve been learning",
+   "target": "dw i wedi anghofio beth dw i wedi bod yn dysgu"
+  },
+  {
+   "item": "S0017L01U1",
+   "kind": "new",
+   "id": "S0017L01U02",
+   "role": "use",
+   "known": "but I’ve been learning Welsh",
+   "target": "ond dw i wedi bod yn dysgu Cymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L01U2",
+   "kind": "new",
+   "id": "S0017L01U03",
+   "role": "use",
+   "known": "I’ve been learning how to speak Welsh",
+   "target": "dw i wedi bod yn dysgu sut i siarad Cymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L01U3",
+   "kind": "new",
+   "id": "S0017L01U04",
+   "role": "use",
+   "known": "I’ve been learning what to say",
+   "target": "dw i wedi bod yn dysgu beth i ddeud",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L01U4",
+   "kind": "new",
+   "id": "S0017L01U05",
+   "role": "use",
+   "known": "I’ve been learning how to practise speaking",
+   "target": "dw i wedi bod yn dysgu sut i ymarfer siarad",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L02U1",
+   "kind": "new",
+   "id": "S0017L02U01",
+   "role": "use",
+   "known": "I’m going to practise speaking Welsh for a month",
+   "target": "dw i’n mynd i ymarfer siarad Cymraeg am fis",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L02U2",
+   "kind": "new",
+   "id": "S0017L02U02",
+   "role": "use",
+   "known": "I wanted to speak Welsh for a month",
+   "target": "o’n i isio siarad Cymraeg am fis",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L02U3",
+   "kind": "new",
+   "id": "S0017L02U03",
+   "role": "use",
+   "known": "I’ve been learning to speak Welsh for a month",
+   "target": "dw i wedi bod yn dysgu siarad Cymraeg am fis",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L02U4",
+   "kind": "new",
+   "id": "S0017L02U04",
+   "role": "use",
+   "known": "I want to try to speak Welsh for a month",
+   "target": "dw i isio trio siarad Cymraeg am fis",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0017L02U5",
+   "kind": "new",
+   "id": "S0017L02U05",
+   "role": "use",
+   "known": "I’ve been practising for a month",
+   "target": "dw i wedi bod yn ymarfer am fis",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0018L01M1",
+   "kind": "move",
+   "from": "S0018L02B07",
+   "id": "S0018L01U01",
+   "role": "use",
+   "known": "I’ve been speaking Welsh for about a month",
+   "target": "dw i wedi bod yn siarad Cymraeg am tua mis"
+  },
+  {
+   "item": "S0018L01M2",
+   "kind": "move",
+   "from": "S0029L01B05",
+   "id": "S0018L01U02",
+   "role": "use",
+   "known": "I’ve been speaking for about a month",
+   "target": "dw i wedi bod yn siarad am tua mis"
+  },
+  {
+   "item": "S0018L01U1",
+   "kind": "new",
+   "id": "S0018L01U03",
+   "role": "use",
+   "known": "I’ve been speaking Welsh for a month now",
+   "target": "dw i wedi bod yn siarad Cymraeg am fis rŵan",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0018L01U2",
+   "kind": "new",
+   "id": "S0018L01U04",
+   "role": "use",
+   "known": "but I’ve been speaking Welsh for about a month now",
+   "target": "ond dw i wedi bod yn siarad Cymraeg am tua mis rŵan",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0018L01U3",
+   "kind": "new",
+   "id": "S0018L01U05",
+   "role": "use",
+   "known": "I’ve been speaking for a month now",
+   "target": "dw i wedi bod yn siarad am fis rŵan",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0019L01M1",
+   "kind": "move",
+   "from": "S0019L02U07",
+   "id": "S0019L01U01",
+   "role": "use",
+   "known": "I was trying to remember what I want to say",
+   "target": "o’n i’n trio cofio beth dw i isio deud"
+  },
+  {
+   "item": "S0019L01M2",
+   "kind": "move",
+   "from": "S0023L01U10",
+   "id": "S0019L01U02",
+   "role": "use",
+   "known": "I was trying to remember how to say something",
+   "target": "o’n i’n trio cofio sut i ddeud rhywbeth"
+  },
+  {
+   "item": "S0019L01U1",
+   "kind": "new",
+   "id": "S0019L01U03",
+   "role": "use",
+   "known": "I was trying to speak Welsh",
+   "target": "o’n i’n trio siarad Cymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0019L01U2",
+   "kind": "new",
+   "id": "S0019L01U04",
+   "role": "use",
+   "known": "I was trying to remember what I wanted to say",
+   "target": "o’n i’n trio cofio beth o’n i isio deud",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0019L01U3",
+   "kind": "new",
+   "id": "S0019L01U05",
+   "role": "use",
+   "known": "I was trying to learn Welsh",
+   "target": "o’n i’n trio dysgu Cymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  }
+ ],
+ "skipped": [],
+ "duplicates": [
+  "S0014L01M4: Welsh \"dw i wedi dechrau dysgu\" (S0038L01B07) already in S0014L01's basket — not moved"
+ ],
+ "refused": [],
+ "pins": [
+  [
+   "S0009L01U02",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio deud rhywbeth"
+  ],
+  [
+   "S0009L01U02",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio deud rhywbeth"
+  ],
+  [
+   "S0009L01U02",
+   "known",
+   "human_aran_eng",
+   "I want to say something"
+  ],
+  [
+   "S0009L01U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "fedra i ddim deud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L01U03",
+   "target2",
+   "human_aran_cym_n",
+   "fedra i ddim deud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L01U03",
+   "known",
+   "human_aran_eng",
+   "I can’t say something in Welsh"
+  ],
+  [
+   "S0009L01U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio trio deud rhywbeth"
+  ],
+  [
+   "S0009L01U04",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio trio deud rhywbeth"
+  ],
+  [
+   "S0009L01U04",
+   "known",
+   "human_aran_eng",
+   "I want to try to say something"
+  ],
+  [
+   "S0009L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "fedra i ddim deud rhywbeth"
+  ],
+  [
+   "S0009L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "fedra i ddim deud rhywbeth"
+  ],
+  [
+   "S0009L01U05",
+   "known",
+   "human_aran_eng",
+   "I can’t say something"
+  ],
+  [
+   "S0009L02U01",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio dysgu rhywbeth"
+  ],
+  [
+   "S0009L02U01",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio dysgu rhywbeth"
+  ],
+  [
+   "S0009L02U01",
+   "known",
+   "human_aran_eng",
+   "I want to learn something"
+  ],
+  [
+   "S0009L02U02",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i’n mynd i ddeud rhywbeth"
+  ],
+  [
+   "S0009L02U02",
+   "target2",
+   "human_aran_cym_n",
+   "dw i’n mynd i ddeud rhywbeth"
+  ],
+  [
+   "S0009L02U02",
+   "known",
+   "human_aran_eng",
+   "I’m going to say something"
+  ],
+  [
+   "S0009L02U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i’n trio cofio rhywbeth"
+  ],
+  [
+   "S0009L02U03",
+   "target2",
+   "human_aran_cym_n",
+   "dw i’n trio cofio rhywbeth"
+  ],
+  [
+   "S0009L02U03",
+   "known",
+   "human_aran_eng",
+   "I’m trying to remember something"
+  ],
+  [
+   "S0009L02U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio ymarfer deud rhywbeth"
+  ],
+  [
+   "S0009L02U04",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio ymarfer deud rhywbeth"
+  ],
+  [
+   "S0009L02U04",
+   "known",
+   "human_aran_eng",
+   "I want to practise saying something"
+  ],
+  [
+   "S0009L02U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "fedra i ddim cofio rhywbeth"
+  ],
+  [
+   "S0009L02U05",
+   "target2",
+   "human_aran_cym_n",
+   "fedra i ddim cofio rhywbeth"
+  ],
+  [
+   "S0009L02U05",
+   "known",
+   "human_aran_eng",
+   "I can’t remember something"
+  ],
+  [
+   "S0009L03U01",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "fedra i ddim cofio sut i ddeud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U01",
+   "target2",
+   "human_aran_cym_n",
+   "fedra i ddim cofio sut i ddeud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U01",
+   "known",
+   "human_aran_eng",
+   "I can’t remember how to say something in Welsh"
+  ],
+  [
+   "S0009L03U02",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio ymarfer deud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U02",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio ymarfer deud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U02",
+   "known",
+   "human_aran_eng",
+   "I want to practise saying something in Welsh"
+  ],
+  [
+   "S0009L03U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i’n trio cofio sut i ddeud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U03",
+   "target2",
+   "human_aran_cym_n",
+   "dw i’n trio cofio sut i ddeud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U03",
+   "known",
+   "human_aran_eng",
+   "I’m trying to remember how to say something in Welsh"
+  ],
+  [
+   "S0009L03U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i angen cofio sut i ddeud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U04",
+   "target2",
+   "human_aran_cym_n",
+   "dw i angen cofio sut i ddeud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U04",
+   "known",
+   "human_aran_eng",
+   "I need to remember how to say something in Welsh"
+  ],
+  [
+   "S0009L03U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i’n mynd i ymarfer deud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U05",
+   "target2",
+   "human_aran_cym_n",
+   "dw i’n mynd i ymarfer deud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0009L03U05",
+   "known",
+   "human_aran_eng",
+   "I’m going to practise saying something in Welsh"
+  ],
+  [
+   "S0010L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i’n trio cofio beth dw i isio deud"
+  ],
+  [
+   "S0010L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "dw i’n trio cofio beth dw i isio deud"
+  ],
+  [
+   "S0010L01U05",
+   "known",
+   "human_aran_eng",
+   "I’m trying to remember what I want to say"
+  ],
+  [
+   "S0011L03U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "well i mi ymarfer siarad Cymraeg rŵan"
+  ],
+  [
+   "S0011L03U03",
+   "target2",
+   "human_aran_cym_n",
+   "well i mi ymarfer siarad Cymraeg rŵan"
+  ],
+  [
+   "S0011L03U03",
+   "known",
+   "human_aran_eng",
+   "I’d better practise speaking Welsh now"
+  ],
+  [
+   "S0011L03U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "well i mi ddysgu sut i ddeud rhywbeth"
+  ],
+  [
+   "S0011L03U04",
+   "target2",
+   "human_aran_cym_n",
+   "well i mi ddysgu sut i ddeud rhywbeth"
+  ],
+  [
+   "S0011L03U04",
+   "known",
+   "human_aran_eng",
+   "I’d better learn how to say something"
+  ],
+  [
+   "S0011L03U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "well i mi ymarfer rŵan"
+  ],
+  [
+   "S0011L03U05",
+   "target2",
+   "human_aran_cym_n",
+   "well i mi ymarfer rŵan"
+  ],
+  [
+   "S0011L03U05",
+   "known",
+   "human_aran_eng",
+   "I’d better practise now"
+  ],
+  [
+   "S0012L02U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "a dw i isio deud rhywbeth"
+  ],
+  [
+   "S0012L02U03",
+   "target2",
+   "human_aran_cym_n",
+   "a dw i isio deud rhywbeth"
+  ],
+  [
+   "S0012L02U03",
+   "known",
+   "human_aran_eng",
+   "and I want to say something"
+  ],
+  [
+   "S0012L02U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "a fedra i ddim cofio beth dw i isio deud"
+  ],
+  [
+   "S0012L02U04",
+   "target2",
+   "human_aran_cym_n",
+   "a fedra i ddim cofio beth dw i isio deud"
+  ],
+  [
+   "S0012L02U04",
+   "known",
+   "human_aran_eng",
+   "and I can’t remember what I want to say"
+  ],
+  [
+   "S0012L02U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "a dw i isio dysgu Cymraeg"
+  ],
+  [
+   "S0012L02U05",
+   "target2",
+   "human_aran_cym_n",
+   "a dw i isio dysgu Cymraeg"
+  ],
+  [
+   "S0012L02U05",
+   "known",
+   "human_aran_eng",
+   "and I want to learn Welsh"
+  ],
+  [
+   "S0014L01U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i wedi dechrau deud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0014L01U04",
+   "target2",
+   "human_aran_cym_n",
+   "dw i wedi dechrau deud rhywbeth yn y Gymraeg"
+  ],
+  [
+   "S0014L01U04",
+   "known",
+   "human_aran_eng",
+   "I’ve started to say something in Welsh"
+  ],
+  [
+   "S0017L01U02",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "ond dw i wedi bod yn dysgu Cymraeg"
+  ],
+  [
+   "S0017L01U02",
+   "target2",
+   "human_aran_cym_n",
+   "ond dw i wedi bod yn dysgu Cymraeg"
+  ],
+  [
+   "S0017L01U02",
+   "known",
+   "human_aran_eng",
+   "but I’ve been learning Welsh"
+  ],
+  [
+   "S0017L01U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i wedi bod yn dysgu sut i siarad Cymraeg"
+  ],
+  [
+   "S0017L01U03",
+   "target2",
+   "human_aran_cym_n",
+   "dw i wedi bod yn dysgu sut i siarad Cymraeg"
+  ],
+  [
+   "S0017L01U03",
+   "known",
+   "human_aran_eng",
+   "I’ve been learning how to speak Welsh"
+  ],
+  [
+   "S0017L01U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i wedi bod yn dysgu beth i ddeud"
+  ],
+  [
+   "S0017L01U04",
+   "target2",
+   "human_aran_cym_n",
+   "dw i wedi bod yn dysgu beth i ddeud"
+  ],
+  [
+   "S0017L01U04",
+   "known",
+   "human_aran_eng",
+   "I’ve been learning what to say"
+  ],
+  [
+   "S0017L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i wedi bod yn dysgu sut i ymarfer siarad"
+  ],
+  [
+   "S0017L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "dw i wedi bod yn dysgu sut i ymarfer siarad"
+  ],
+  [
+   "S0017L01U05",
+   "known",
+   "human_aran_eng",
+   "I’ve been learning how to practise speaking"
+  ],
+  [
+   "S0017L02U01",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i’n mynd i ymarfer siarad Cymraeg am fis"
+  ],
+  [
+   "S0017L02U01",
+   "target2",
+   "human_aran_cym_n",
+   "dw i’n mynd i ymarfer siarad Cymraeg am fis"
+  ],
+  [
+   "S0017L02U01",
+   "known",
+   "human_aran_eng",
+   "I’m going to practise speaking Welsh for a month"
+  ],
+  [
+   "S0017L02U02",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "o’n i isio siarad Cymraeg am fis"
+  ],
+  [
+   "S0017L02U02",
+   "target2",
+   "human_aran_cym_n",
+   "o’n i isio siarad Cymraeg am fis"
+  ],
+  [
+   "S0017L02U02",
+   "known",
+   "human_aran_eng",
+   "I wanted to speak Welsh for a month"
+  ],
+  [
+   "S0017L02U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i wedi bod yn dysgu siarad Cymraeg am fis"
+  ],
+  [
+   "S0017L02U03",
+   "target2",
+   "human_aran_cym_n",
+   "dw i wedi bod yn dysgu siarad Cymraeg am fis"
+  ],
+  [
+   "S0017L02U03",
+   "known",
+   "human_aran_eng",
+   "I’ve been learning to speak Welsh for a month"
+  ],
+  [
+   "S0017L02U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio trio siarad Cymraeg am fis"
+  ],
+  [
+   "S0017L02U04",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio trio siarad Cymraeg am fis"
+  ],
+  [
+   "S0017L02U04",
+   "known",
+   "human_aran_eng",
+   "I want to try to speak Welsh for a month"
+  ],
+  [
+   "S0017L02U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i wedi bod yn ymarfer am fis"
+  ],
+  [
+   "S0017L02U05",
+   "target2",
+   "human_aran_cym_n",
+   "dw i wedi bod yn ymarfer am fis"
+  ],
+  [
+   "S0017L02U05",
+   "known",
+   "human_aran_eng",
+   "I’ve been practising for a month"
+  ],
+  [
+   "S0018L01U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i wedi bod yn siarad Cymraeg am fis rŵan"
+  ],
+  [
+   "S0018L01U03",
+   "target2",
+   "human_aran_cym_n",
+   "dw i wedi bod yn siarad Cymraeg am fis rŵan"
+  ],
+  [
+   "S0018L01U03",
+   "known",
+   "human_aran_eng",
+   "I’ve been speaking Welsh for a month now"
+  ],
+  [
+   "S0018L01U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "ond dw i wedi bod yn siarad Cymraeg am tua mis rŵan"
+  ],
+  [
+   "S0018L01U04",
+   "target2",
+   "human_aran_cym_n",
+   "ond dw i wedi bod yn siarad Cymraeg am tua mis rŵan"
+  ],
+  [
+   "S0018L01U04",
+   "known",
+   "human_aran_eng",
+   "but I’ve been speaking Welsh for about a month now"
+  ],
+  [
+   "S0018L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i wedi bod yn siarad am fis rŵan"
+  ],
+  [
+   "S0018L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "dw i wedi bod yn siarad am fis rŵan"
+  ],
+  [
+   "S0018L01U05",
+   "known",
+   "human_aran_eng",
+   "I’ve been speaking for a month now"
+  ],
+  [
+   "S0019L01U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "o’n i’n trio siarad Cymraeg"
+  ],
+  [
+   "S0019L01U03",
+   "target2",
+   "human_aran_cym_n",
+   "o’n i’n trio siarad Cymraeg"
+  ],
+  [
+   "S0019L01U03",
+   "known",
+   "human_aran_eng",
+   "I was trying to speak Welsh"
+  ],
+  [
+   "S0019L01U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "o’n i’n trio cofio beth o’n i isio deud"
+  ],
+  [
+   "S0019L01U04",
+   "target2",
+   "human_aran_cym_n",
+   "o’n i’n trio cofio beth o’n i isio deud"
+  ],
+  [
+   "S0019L01U04",
+   "known",
+   "human_aran_eng",
+   "I was trying to remember what I wanted to say"
+  ],
+  [
+   "S0019L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "o’n i’n trio dysgu Cymraeg"
+  ],
+  [
+   "S0019L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "o’n i’n trio dysgu Cymraeg"
+  ],
+  [
+   "S0019L01U05",
+   "known",
+   "human_aran_eng",
+   "I was trying to learn Welsh"
+  ]
+ ],
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 1,
+    "known_text": "I’m going to try to say something in Welsh",
+    "target_text": "dw i’n mynd i drio deud rhywbeth yn y Gymraeg",
+    "position": 7,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0003L01",
+     "S0009L02",
+     "S0009L03"
+    ],
+    "metadata": {
+     "moved_from": "S0024L02U08",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 10,
+    "target_syllable_count": 13,
+    "known_audio_id": "16b25fed-19e2-4768-8542-ff69131399ab",
+    "target1_audio_id": "975691a4-cd9a-423f-aa27-911c8aaa0e23",
+    "target2_audio_id": "c08f1e4f-d724-4277-86a9-4b100c6270f0",
+    "target1_duration_ms": 5280,
+    "target2_duration_ms": 6864,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0003L01",
+      "target": "dw i’n mynd i",
+      "known": "I’m going to",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " drio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L03",
+      "target": " yn y Gymraeg",
+      "known": "in Welsh",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0024L02U08",
+   "expect": {
+    "known_text": "I’m going to try to say something in Welsh",
+    "target_text": "dw i’n mynd i drio deud rhywbeth yn y Gymraeg"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L01U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 1,
+    "known_text": "I want to say something",
+    "target_text": "dw i isio deud rhywbeth",
+    "position": 8,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L01U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L01U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 1,
+    "known_text": "I can’t say something in Welsh",
+    "target_text": "fedra i ddim deud rhywbeth yn y Gymraeg",
+    "position": 9,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0006L01",
+      "target": "fedra i ddim",
+      "known": "I can’t",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L03",
+      "target": " yn y Gymraeg",
+      "known": "in Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L01",
+     "S0009L02",
+     "S0009L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L01U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 1,
+    "known_text": "I want to try to say something",
+    "target_text": "dw i isio trio deud rhywbeth",
+    "position": 10,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " trio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L01U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 1,
+    "known_text": "I can’t say something",
+    "target_text": "fedra i ddim deud rhywbeth",
+    "position": 11,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0006L01",
+      "target": "fedra i ddim",
+      "known": "I can’t",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L01",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L01U4",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L02U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 2,
+    "known_text": "I want to learn something",
+    "target_text": "dw i isio dysgu rhywbeth",
+    "position": 8,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0002L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L02U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L02U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 2,
+    "known_text": "I’m going to say something",
+    "target_text": "dw i’n mynd i ddeud rhywbeth",
+    "position": 9,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0003L01",
+      "target": "dw i’n mynd i",
+      "known": "I’m going to",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " ddeud",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0003L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L02U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L02U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 2,
+    "known_text": "I’m trying to remember something",
+    "target_text": "dw i’n trio cofio rhywbeth",
+    "position": 10,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0002L02",
+      "target": "dw i’n trio",
+      "known": "I’m trying",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0002L02",
+     "S0006L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L02U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L02U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 2,
+    "known_text": "I want to practise saying something",
+    "target_text": "dw i isio ymarfer deud rhywbeth",
+    "position": 11,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " ymarfer",
+      "known": "to practise",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0004L01",
+     "S0009L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L02U4",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L02U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 2,
+    "known_text": "I can’t remember something",
+    "target_text": "fedra i ddim cofio rhywbeth",
+    "position": 12,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0006L01",
+      "target": "fedra i ddim",
+      "known": "I can’t",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L01",
+     "S0006L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L02U5",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L03U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 3,
+    "known_text": "I can’t remember how to say something in Welsh",
+    "target_text": "fedra i ddim cofio sut i ddeud rhywbeth yn y Gymraeg",
+    "position": 8,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 11,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0006L01",
+      "target": "fedra i ddim",
+      "known": "I can’t",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddeud",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L03",
+      "target": " yn y Gymraeg",
+      "known": "in Welsh",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L01",
+     "S0006L02",
+     "S0006L03",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L03U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L03U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 3,
+    "known_text": "I want to practise saying something in Welsh",
+    "target_text": "dw i isio ymarfer deud rhywbeth yn y Gymraeg",
+    "position": 9,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " ymarfer",
+      "known": "to practise",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L03",
+      "target": " yn y Gymraeg",
+      "known": "in Welsh",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0004L01",
+     "S0009L01",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L03U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L03U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 3,
+    "known_text": "I’m trying to remember how to say something in Welsh",
+    "target_text": "dw i’n trio cofio sut i ddeud rhywbeth yn y Gymraeg",
+    "position": 10,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 11,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0002L02",
+      "target": "dw i’n trio",
+      "known": "I’m trying",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddeud",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L03",
+      "target": " yn y Gymraeg",
+      "known": "in Welsh",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0002L02",
+     "S0006L02",
+     "S0006L03",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L03U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L03U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 3,
+    "known_text": "I need to remember how to say something in Welsh",
+    "target_text": "dw i angen cofio sut i ddeud rhywbeth yn y Gymraeg",
+    "position": 11,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 11,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0007L01",
+      "target": "dw i angen",
+      "known": "I need",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddeud",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L03",
+      "target": " yn y Gymraeg",
+      "known": "in Welsh",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0007L01",
+     "S0006L02",
+     "S0006L03",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L03U4",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0009L03U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 9,
+    "lego_index": 3,
+    "known_text": "I’m going to practise saying something in Welsh",
+    "target_text": "dw i’n mynd i ymarfer deud rhywbeth yn y Gymraeg",
+    "position": 12,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0003L01",
+      "target": "dw i’n mynd i",
+      "known": "I’m going to",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " ymarfer",
+      "known": "to practise",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L03",
+      "target": " yn y Gymraeg",
+      "known": "in Welsh",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0003L01",
+     "S0004L01",
+     "S0009L01",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0009L03U5",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0010L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 10,
+    "lego_index": 1,
+    "known_text": "I’m trying to remember what I want to say",
+    "target_text": "dw i’n trio cofio beth dw i isio deud",
+    "position": 13,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0002L02",
+      "target": "dw i’n trio",
+      "known": "I’m trying",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0010L01",
+      "target": " beth",
+      "known": "what",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L01",
+      "target": " dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0002L02",
+     "S0006L02",
+     "S0001L01",
+     "S0009L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0010L01U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0011L03U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 11,
+    "lego_index": 3,
+    "known_text": "I’d better practise speaking Welsh now",
+    "target_text": "well i mi ymarfer siarad Cymraeg rŵan",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0011L03",
+      "target": "well i mi",
+      "known": "I’d better",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0005L01",
+      "target": " ymarfer siarad",
+      "known": "to practise speaking",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0011L02",
+      "target": " rŵan",
+      "known": "now",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0005L01",
+     "S0001L03",
+     "S0011L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0011L03U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0011L03U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 11,
+    "lego_index": 3,
+    "known_text": "I’d better learn how to say something",
+    "target_text": "well i mi ddysgu sut i ddeud rhywbeth",
+    "position": 11,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0011L03",
+      "target": "well i mi",
+      "known": "I’d better",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " ddysgu",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddeud",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L03",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0011L03U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0011L03U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 11,
+    "lego_index": 3,
+    "known_text": "I’d better practise now",
+    "target_text": "well i mi ymarfer rŵan",
+    "position": 12,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0011L03",
+      "target": "well i mi",
+      "known": "I’d better",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " ymarfer",
+      "known": "to practise",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0011L02",
+      "target": " rŵan",
+      "known": "now",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0004L01",
+     "S0011L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0011L03U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0012L02U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 12,
+    "lego_index": 2,
+    "known_text": "and I still want to improve",
+    "target_text": "a dw i dal isio gwella",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0008L01",
+     "S0008L02"
+    ],
+    "metadata": {
+     "moved_from": "S0018L02B01",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 6,
+    "target_syllable_count": 9,
+    "known_audio_id": "d5b72644-b706-48f1-aec8-5b4533e7599b",
+    "target1_audio_id": "f75b19d1-569a-4985-99fc-14ed4c32bf9d",
+    "target2_audio_id": "278a8c2b-5cef-4f87-8926-ba1d34c538f2",
+    "target1_duration_ms": 4080,
+    "target2_duration_ms": 4320,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0012L02",
+      "target": "a",
+      "known": "and",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0008L01",
+      "target": " dw i dal isio",
+      "known": "I still want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0008L02",
+      "target": " gwella",
+      "known": "to improve",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0018L02B01",
+   "expect": {
+    "known_text": "and I still want to improve",
+    "target_text": "a dw i dal isio gwella"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0012L02U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 12,
+    "lego_index": 2,
+    "known_text": "and I want to say something",
+    "target_text": "a dw i isio deud rhywbeth",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0012L02",
+      "target": "a",
+      "known": "and",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L01",
+      "target": " dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0009L01",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0012L02U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0012L02U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 12,
+    "lego_index": 2,
+    "known_text": "and I can’t remember what I want to say",
+    "target_text": "a fedra i ddim cofio beth dw i isio deud",
+    "position": 11,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0012L02",
+      "target": "a",
+      "known": "and",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0006L01",
+      "target": " fedra i ddim",
+      "known": "I can’t",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0010L01",
+      "target": " beth",
+      "known": "what",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L01",
+      "target": " dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L01",
+     "S0006L02",
+     "S0010L01",
+     "S0001L01",
+     "S0009L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0012L02U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0012L02U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 12,
+    "lego_index": 2,
+    "known_text": "and I want to learn Welsh",
+    "target_text": "a dw i isio dysgu Cymraeg",
+    "position": 12,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0012L02",
+      "target": "a",
+      "known": "and",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L01",
+      "target": " dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0002L01",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0012L02U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0014L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 14,
+    "lego_index": 1,
+    "known_text": "I’ve started to speak Welsh",
+    "target_text": "dw i wedi dechrau siarad Cymraeg",
+    "position": 11,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "moved_from": "S0019L02U03",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 6,
+    "target_syllable_count": 10,
+    "known_audio_id": "3f2cdd0a-b6fb-4c02-bcd2-377f56a840e0",
+    "target1_audio_id": "652d6376-acb6-4359-ac61-b83c024a8686",
+    "target2_audio_id": "471907bd-de54-49d6-aff3-56ae8fcd5868",
+    "target1_duration_ms": 4058,
+    "target2_duration_ms": 3293,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0014L01",
+      "target": "dw i wedi dechrau",
+      "known": "I’ve started",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0019L02U03",
+   "expect": {
+    "known_text": "I’ve started to speak Welsh",
+    "target_text": "dw i wedi dechrau siarad Cymraeg"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0014L01U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 14,
+    "lego_index": 1,
+    "known_text": "I’ve started to try to speak Welsh",
+    "target_text": "dw i wedi dechrau trio siarad Cymraeg",
+    "position": 12,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "moved_from": "S0023L01B07",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 7,
+    "target_syllable_count": 12,
+    "known_audio_id": "6470be2d-ce1a-4b19-b6a5-dae904b1d02b",
+    "target1_audio_id": "9e9830dd-cc4e-4798-92f4-0e34a9cea7f9",
+    "target2_audio_id": "18cb8dea-837a-476d-9f1b-08e4088bc045",
+    "target1_duration_ms": 3627,
+    "target2_duration_ms": 4068,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0014L01",
+      "target": "dw i wedi dechrau",
+      "known": "I’ve started",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " trio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0023L01B07",
+   "expect": {
+    "known_text": "I’ve started to try to speak Welsh",
+    "target_text": "dw i wedi dechrau trio siarad Cymraeg"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0014L01U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 14,
+    "lego_index": 1,
+    "known_text": "I’ve started learning",
+    "target_text": "dw i wedi dechrau dysgu",
+    "position": 13,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0002L01"
+    ],
+    "metadata": {
+     "moved_from": "S0024L02B04",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 5,
+    "target_syllable_count": 8,
+    "known_audio_id": "2639361c-7d47-41e5-9a12-352dd699e227",
+    "target1_audio_id": "983e9807-b080-4472-a187-d20c7f785ee1",
+    "target2_audio_id": "e438c55f-4a50-4057-906d-d8c8443f1c69",
+    "target1_duration_ms": 2818,
+    "target2_duration_ms": 2557,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0014L01",
+      "target": "dw i wedi dechrau",
+      "known": "I’ve started",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0024L02B04",
+   "expect": {
+    "known_text": "I’ve started learning",
+    "target_text": "dw i wedi dechrau dysgu"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0014L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 14,
+    "lego_index": 1,
+    "known_text": "I’ve started to say something in Welsh",
+    "target_text": "dw i wedi dechrau deud rhywbeth yn y Gymraeg",
+    "position": 14,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0014L01",
+      "target": "dw i wedi dechrau",
+      "known": "I’ve started",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L03",
+      "target": " yn y Gymraeg",
+      "known": "in Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0009L01",
+     "S0009L02",
+     "S0009L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0014L01U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 1,
+    "known_text": "I’ve forgotten what I’ve been learning",
+    "target_text": "dw i wedi anghofio beth dw i wedi bod yn dysgu",
+    "position": 7,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0016L01",
+     "S0010L01"
+    ],
+    "metadata": {
+     "moved_from": "S0019L02U04",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 11,
+    "target_syllable_count": 17,
+    "known_audio_id": "2b9ade91-402c-4c6b-ab04-f5b52e230a29",
+    "target1_audio_id": "4dc3d573-8a6d-4478-8b8b-8ba92116e196",
+    "target2_audio_id": "caddbe49-bb4d-4242-9da4-5c0875481e13",
+    "target1_duration_ms": 5664,
+    "target2_duration_ms": 7488,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0016L01",
+      "target": "dw i wedi anghofio",
+      "known": "I’ve forgotten",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0010L01",
+      "target": " beth",
+      "known": "what",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0017L01",
+      "target": " dw i wedi bod yn dysgu",
+      "known": "I’ve been learning",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0019L02U04",
+   "expect": {
+    "known_text": "I’ve forgotten what I’ve been learning",
+    "target_text": "dw i wedi anghofio beth dw i wedi bod yn dysgu"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L01U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 1,
+    "known_text": "but I’ve been learning Welsh",
+    "target_text": "ond dw i wedi bod yn dysgu Cymraeg",
+    "position": 8,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0011L01",
+      "target": "ond",
+      "known": "but",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0017L01",
+      "target": " dw i wedi bod yn dysgu",
+      "known": "I’ve been learning",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0011L01",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L01U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L01U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 1,
+    "known_text": "I’ve been learning how to speak Welsh",
+    "target_text": "dw i wedi bod yn dysgu sut i siarad Cymraeg",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0017L01",
+      "target": "dw i wedi bod yn dysgu",
+      "known": "I’ve been learning",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L03",
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L01U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 1,
+    "known_text": "I’ve been learning what to say",
+    "target_text": "dw i wedi bod yn dysgu beth i ddeud",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0017L01",
+      "target": "dw i wedi bod yn dysgu",
+      "known": "I’ve been learning",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0010L01",
+      "target": " beth",
+      "known": "what",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddeud",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0010L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L01U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 1,
+    "known_text": "I’ve been learning how to practise speaking",
+    "target_text": "dw i wedi bod yn dysgu sut i ymarfer siarad",
+    "position": 11,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0017L01",
+      "target": "dw i wedi bod yn dysgu",
+      "known": "I’ve been learning",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0005L01",
+      "target": " ymarfer siarad",
+      "known": "to practise speaking",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L03",
+     "S0005L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L01U4",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L02U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 2,
+    "known_text": "I’m going to practise speaking Welsh for a month",
+    "target_text": "dw i’n mynd i ymarfer siarad Cymraeg am fis",
+    "position": 6,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0003L01",
+      "target": "dw i’n mynd i",
+      "known": "I’m going to",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0005L01",
+      "target": " ymarfer siarad",
+      "known": "to practise speaking",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0017L02",
+      "target": " am fis",
+      "known": "for a month",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0003L01",
+     "S0005L01",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L02U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L02U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 2,
+    "known_text": "I wanted to speak Welsh for a month",
+    "target_text": "o’n i isio siarad Cymraeg am fis",
+    "position": 7,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0012L01",
+      "target": "o’n i isio",
+      "known": "I wanted",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0017L02",
+      "target": " am fis",
+      "known": "for a month",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0012L01",
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L02U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L02U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 2,
+    "known_text": "I’ve been learning to speak Welsh for a month",
+    "target_text": "dw i wedi bod yn dysgu siarad Cymraeg am fis",
+    "position": 8,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0017L01",
+      "target": "dw i wedi bod yn dysgu",
+      "known": "I’ve been learning",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0017L02",
+      "target": " am fis",
+      "known": "for a month",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0017L01",
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L02U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L02U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 2,
+    "known_text": "I want to try to speak Welsh for a month",
+    "target_text": "dw i isio trio siarad Cymraeg am fis",
+    "position": 9,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " trio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0017L02",
+      "target": " am fis",
+      "known": "for a month",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L02U4",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0017L02U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 17,
+    "lego_index": 2,
+    "known_text": "I’ve been practising for a month",
+    "target_text": "dw i wedi bod yn ymarfer am fis",
+    "position": 10,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "dw",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " wedi",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " bod",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " yn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " ymarfer",
+      "known": "to practise",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0017L02",
+      "target": " am fis",
+      "known": "for a month",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0004L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0017L02U5",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0018L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 18,
+    "lego_index": 1,
+    "known_text": "I’ve been speaking Welsh for about a month",
+    "target_text": "dw i wedi bod yn siarad Cymraeg am tua mis",
+    "position": 5,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0001L03",
+     "S0018L02"
+    ],
+    "metadata": {
+     "moved_from": "S0018L02B07",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 10,
+    "target_syllable_count": 14,
+    "known_audio_id": "7d76153c-4d38-4f53-9b01-8889f1b951a7",
+    "target1_audio_id": "8872c858-6177-43d7-a3d8-69c074547a17",
+    "target2_audio_id": "9655b171-25ae-4241-b48f-43da32e30fb2",
+    "target1_duration_ms": 7368,
+    "target2_duration_ms": 7464,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0018L01",
+      "target": "dw i wedi bod yn siarad",
+      "known": "I’ve been speaking",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0018L02",
+      "target": " am tua mis",
+      "known": "for about a month",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0018L02B07",
+   "expect": {
+    "known_text": "I’ve been speaking Welsh for about a month",
+    "target_text": "dw i wedi bod yn siarad Cymraeg am tua mis"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0018L01U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 18,
+    "lego_index": 1,
+    "known_text": "I’ve been speaking for about a month",
+    "target_text": "dw i wedi bod yn siarad am tua mis",
+    "position": 6,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0018L02"
+    ],
+    "metadata": {
+     "moved_from": "S0029L01B05",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 9,
+    "target_syllable_count": 12,
+    "known_audio_id": "9c891583-5b46-4aeb-ba34-b46fa0fb7aa6",
+    "target1_audio_id": "b25a30f3-4b45-4312-81c9-95681f06e693",
+    "target2_audio_id": "ce6c5420-4d7b-404c-9af3-7488a579217a",
+    "target1_duration_ms": 5664,
+    "target2_duration_ms": 6048,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0018L01",
+      "target": "dw i wedi bod yn siarad",
+      "known": "I’ve been speaking",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0018L02",
+      "target": " am tua mis",
+      "known": "for about a month",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0029L01B05",
+   "expect": {
+    "known_text": "I’ve been speaking for about a month",
+    "target_text": "dw i wedi bod yn siarad am tua mis"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0018L01U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 18,
+    "lego_index": 1,
+    "known_text": "I’ve been speaking Welsh for a month now",
+    "target_text": "dw i wedi bod yn siarad Cymraeg am fis rŵan",
+    "position": 7,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0018L01",
+      "target": "dw i wedi bod yn siarad",
+      "known": "I’ve been speaking",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0017L02",
+      "target": " am fis",
+      "known": "for a month",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0011L02",
+      "target": " rŵan",
+      "known": "now",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L03",
+     "S0017L02",
+     "S0011L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0018L01U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0018L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 18,
+    "lego_index": 1,
+    "known_text": "but I’ve been speaking Welsh for about a month now",
+    "target_text": "ond dw i wedi bod yn siarad Cymraeg am tua mis rŵan",
+    "position": 8,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 12,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0011L01",
+      "target": "ond",
+      "known": "but",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0018L01",
+      "target": " dw i wedi bod yn siarad",
+      "known": "I’ve been speaking",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0018L02",
+      "target": " am tua mis",
+      "known": "for about a month",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0011L02",
+      "target": " rŵan",
+      "known": "now",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0011L01",
+     "S0001L03",
+     "S0018L02",
+     "S0011L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0018L01U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0018L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 18,
+    "lego_index": 1,
+    "known_text": "I’ve been speaking for a month now",
+    "target_text": "dw i wedi bod yn siarad am fis rŵan",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0018L01",
+      "target": "dw i wedi bod yn siarad",
+      "known": "I’ve been speaking",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0017L02",
+      "target": " am fis",
+      "known": "for a month",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0011L02",
+      "target": " rŵan",
+      "known": "now",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0017L02",
+     "S0011L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0018L01U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0019L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 19,
+    "lego_index": 1,
+    "known_text": "I was trying to remember what I want to say",
+    "target_text": "o’n i’n trio cofio beth dw i isio deud",
+    "position": 7,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0006L02",
+     "S0010L01",
+     "S0001L01",
+     "S0009L01"
+    ],
+    "metadata": {
+     "moved_from": "S0019L02U07",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 9,
+    "target_syllable_count": 14,
+    "known_audio_id": "0796a219-d0a4-4007-b42a-41be29af0a36",
+    "target1_audio_id": "2074c00d-668c-4946-a349-9275dc070756",
+    "target2_audio_id": "0d6401a9-7560-40ad-bbc5-e8c0b08dee79",
+    "target1_duration_ms": 4752,
+    "target2_duration_ms": 5976,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0019L01",
+      "target": "o’n i’n trio",
+      "known": "I was trying",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0010L01",
+      "target": " beth",
+      "known": "what",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L01",
+      "target": " dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0019L02U07",
+   "expect": {
+    "known_text": "I was trying to remember what I want to say",
+    "target_text": "o’n i’n trio cofio beth dw i isio deud"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0019L01U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 19,
+    "lego_index": 1,
+    "known_text": "I was trying to remember how to say something",
+    "target_text": "o’n i’n trio cofio sut i ddeud rhywbeth",
+    "position": 8,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "connected_lego_ids": [
+     "S0006L02",
+     "S0006L03",
+     "S0009L02"
+    ],
+    "metadata": {
+     "moved_from": "S0023L01U10",
+     "source": "cs #237 move, reviewed (cs #260)",
+     "job": "260"
+    },
+    "introduce": true,
+    "status": "released",
+    "word_count": 8,
+    "target_syllable_count": 12,
+    "known_audio_id": "96c84ddb-2a96-4809-83ff-35a65cbfacbc",
+    "target1_audio_id": "7a064bef-c554-415c-80a6-759f5dc887a4",
+    "target2_audio_id": "510f31c7-3d88-45f2-abfb-18fa7161daa4",
+    "target1_duration_ms": 4800,
+    "target2_duration_ms": 7368,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0019L01",
+      "target": "o’n i’n trio",
+      "known": "I was trying",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddeud",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "cym_nv2_for_eng:S0023L01U10",
+   "expect": {
+    "known_text": "I was trying to remember how to say something",
+    "target_text": "o’n i’n trio cofio sut i ddeud rhywbeth"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0019L01U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 19,
+    "lego_index": 1,
+    "known_text": "I was trying to speak Welsh",
+    "target_text": "o’n i’n trio siarad Cymraeg",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0019L01",
+      "target": "o’n i’n trio",
+      "known": "I was trying",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0019L01U1",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0019L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 19,
+    "lego_index": 1,
+    "known_text": "I was trying to remember what I wanted to say",
+    "target_text": "o’n i’n trio cofio beth o’n i isio deud",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0019L01",
+      "target": "o’n i’n trio",
+      "known": "I was trying",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0010L01",
+      "target": " beth",
+      "known": "what",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0012L01",
+      "target": " o’n i isio",
+      "known": "I wanted",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0009L01",
+      "target": " deud",
+      "known": "to say",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L02",
+     "S0010L01",
+     "S0012L01",
+     "S0009L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0019L01U2",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0019L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 19,
+    "lego_index": 1,
+    "known_text": "I was trying to learn Welsh",
+    "target_text": "o’n i’n trio dysgu Cymraeg",
+    "position": 11,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0019L01",
+      "target": "o’n i’n trio",
+      "known": "I was trying",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0002L01",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0019L01U3",
+     "job": "260"
+    }
+   }
+  }
+ ]
+}

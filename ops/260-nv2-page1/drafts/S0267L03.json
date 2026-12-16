@@ -1,0 +1,141 @@
+{
+ "lego_id": "S0267L03",
+ "seed": 267,
+ "belt": "Purple",
+ "target": "ail ddiwrnod",
+ "known": "the second day",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "from": "S0267L04",
+   "target": "ail ddiwrnod y gwyliau",
+   "known": "the second day of the holidays",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft",
+   "id": "cym_nv2_for_eng:S0267L04B01"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ar yr ail ddiwrnod",
+   "known": "on the second day",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n sâl ar yr ail ddiwrnod",
+   "known": "I was sick on the second day",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gweithio ar yr ail ddiwrnod",
+   "known": "I work on the second day",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yr ail ddiwrnod",
+   "known": "the second day",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ail ddiwrnod y sioe",
+   "known": "the second day of the show",
+   "fails": [
+    "untaught: sioe"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dyma’r ail ddiwrnod",
+   "known": "this is the second day",
+   "fails": [
+    "untaught: dyma"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ar yr ail ddiwrnod",
+   "known": "on the second day",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi blino ers ail ddiwrnod",
+   "known": "I’ve been tired since the second day",
+   "fails": [
+    "untaught: blino"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ers ail ddiwrnod y gwyliau",
+   "known": "since the second day of the holidays",
+   "fails": [
+    "already in the course or drafts (S0267L04B04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ers ail ddiwrnod y gwyliau",
+   "known": "since the second day of the holidays",
+   "fails": [
+    "already in the course or drafts (S0267L04B04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "yr ail ddiwrnod",
+   "known": "the second day",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ers ail ddiwrnod y gwyliau\" = \"since the second day of the holidays\": already in the course or drafts (S0267L04B04): reuse it as a move, or write a different phrase",
+  "\"yr ail ddiwrnod\" = \"the second day\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "ail ddiwrnod",
+   "known": "the second day",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0267L03 \"ail ddiwrnod\"; lego S1477L03 \"ail ddiwrnod\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "ail ddiwrnod y gwyliau",
+   "known": "the second day of the holidays",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0267L04B01 \"ail ddiwrnod y gwyliau\"; build S1477L04B01 \"ail ddiwrnod y gwyliau\"",
+   "moved": true
+  }
+ ]
+}

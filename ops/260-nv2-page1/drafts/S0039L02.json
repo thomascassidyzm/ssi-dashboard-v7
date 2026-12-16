@@ -1,0 +1,94 @@
+{
+ "lego_id": "S0039L02",
+ "seed": 39,
+ "belt": "Orange",
+ "target": "be’ ddudest ti",
+ "known": "what you said",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0036L01",
+  "target": "be’ ddwedest ti"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0041L02U03",
+   "from": "S0041L02",
+   "target": "dw i isio cofio be’ ddudest ti",
+   "known": "I want to remember what you said"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0049L02B03",
+   "from": "S0049L02",
+   "target": "ddudest ti be’ dw i isio deud",
+   "known": "you said what I want to say"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr be’ ddudest ti",
+   "known": "I’m not sure what you said",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn siŵr be’ ddwedest ti",
+    "known": "I’m not sure what you said"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi dechrau cofio be’ ddudest ti",
+   "known": "I’ve started to remember what you said",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wedi dechrau cofio be’ ddwedest ti",
+    "known": "I’ve started to remember what you said"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os dw i’n cofio be’ ddudest ti",
+   "known": "I’m not sure if I remember what you said",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio be’ ddudest ti",
+   "known": "I can’t remember what you said",
+   "fails": [
+    "already in the course or drafts (seed 39): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedra i ddim cofio be’ ddudest ti\" = \"I can’t remember what you said\": already in the course or drafts (seed 39): reuse it as a move, or write a different phrase"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio be’ ddudest ti",
+   "known": "I can’t remember what you said",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio be’ ddwedest ti",
+    "known": "I can’t remember what you said"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0039 \"fedra i ddim cofio be’ ddudest ti\"",
+   "moved": false
+  }
+ ]
+}

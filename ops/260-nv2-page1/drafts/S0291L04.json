@@ -1,0 +1,81 @@
+{
+ "lego_id": "S0291L04",
+ "seed": 291,
+ "belt": "Brown",
+ "target": "ar agor",
+ "known": "open",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0309L05",
+  "target": "ar agor"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ydy’r siop ar agor?",
+   "known": "is the shop open?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r swyddfa ar agor",
+   "known": "the office is open",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy’r gwesty ddim ar agor",
+   "known": "the hotel isn’t open",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o ar agor heddiw",
+   "known": "it’s open today",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r siop ar agor",
+   "known": "the shop is open",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dydy’r swyddfa ddim ar agor",
+   "known": "the office isn’t open",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dydy’r swyddfa ddim ar agor\" = \"the office isn’t open\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "ar agor",
+   "known": "open",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0291L04 \"ar agor\"; component S1512L02/c \"ar agor\"; component S1512L02C03 \"ar agor\"",
+   "moved": false
+  }
+ ]
+}

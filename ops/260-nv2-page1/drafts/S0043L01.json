@@ -1,0 +1,133 @@
+{
+ "lego_id": "S0043L01",
+ "seed": 43,
+ "belt": "Green",
+ "target": "wnest ti ddechrau?",
+ "known": "did you start?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0040L01",
+  "target": "wnest ti ddechrau?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau siarad Cymraeg?",
+   "known": "did you start to speak Welsh?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau siarad Cymraeg?",
+    "known": "did you start to speak Welsh?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau ymarfer siarad?",
+   "known": "did you start to practise speaking?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau siarad Cymraeg wythnos yn ôl?",
+   "known": "did you start to speak Welsh a week ago?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau ymarfer siarad Cymraeg?",
+   "known": "did you start to practise speaking Welsh?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau deud rhywbeth yn y Gymraeg?",
+   "known": "did you start to say something in Welsh?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau wythnos yn ôl?",
+   "known": "did you start a week ago?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau dysgu Cymraeg?",
+   "known": "did you start to learn Welsh?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau dysgu Cymraeg mis yn ôl?",
+   "known": "did you start to learn Welsh a month ago?",
+   "fails": [
+    "already in the course or drafts (seed 43): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnest ti ddechrau dysgu Cymraeg mis yn ôl?\" = \"did you start to learn Welsh a month ago?\": already in the course or drafts (seed 43): reuse it as a move, or write a different phrase"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau cofio?",
+   "known": "did you start to remember?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau cofio?",
+    "known": "did you start to remember?"
+   },
+   "english_has_clip": false,
+   "why": "already in the course: build S0042L01B01 \"wnest ti ddechrau cofio\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau trio?",
+   "known": "did you start to try?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau trio?",
+    "known": "did you start to try?"
+   },
+   "english_has_clip": false,
+   "why": "already in the course: build S0042L01B05 \"wnest ti ddechrau trio\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau gwella?",
+   "known": "did you start to improve?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau gwella?",
+    "known": "did you start to improve?"
+   },
+   "english_has_clip": false,
+   "why": "already in the course: build S0042L01B02 \"wnest ti ddechrau gwella\"",
+   "moved": false
+  }
+ ]
+}

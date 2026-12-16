@@ -1,0 +1,117 @@
+{
+ "lego_id": "S0260L01",
+ "seed": 260,
+ "belt": "Purple",
+ "target": "tro nesa’",
+ "known": "next time",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0277L02",
+  "target": "tro nesa"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1465L01B04",
+   "from": "S1465L01",
+   "target": "ond tro nesa’ dylen ni",
+   "known": "but next time we should"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1465L01U05",
+   "from": "S1465L01",
+   "target": "ond tro nesa’ dw i isio ffeindio siop yn agos at y gwesty",
+   "known": "but next time I want to find a shop near the hotel"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wela i di tro nesa’",
+   "known": "I’ll see you next time",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bydd yn ofalus tro nesa’",
+   "known": "be careful next time",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio helpu tro nesa’",
+   "known": "I want to help next time",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bydd yn ofalus tro nesa’",
+   "known": "be careful next time",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wela i chdi tro nesa’",
+   "known": "I’ll see you next time",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "tro nesa’, dw i’n mynd i ofyn",
+   "known": "next time, I’m going to ask",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio helpu tro nesa’",
+   "known": "I want to help next time",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "tro nesa’, dw i’n mynd i ofyn",
+   "known": "next time, I’m going to ask",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i isio helpu tro nesa’\" = \"I want to help next time\": duplicate Welsh; duplicate English",
+  "\"tro nesa’, dw i’n mynd i ofyn\" = \"next time, I’m going to ask\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "tro nesa’",
+   "known": "next time",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0260L01 \"tro nesa’\"; lego S1465L01 \"tro nesa’\"; lego S1568L02 \"tro nesa’\"; component S1568L02/c \"tro nesa’\"",
+   "moved": false
+  }
+ ]
+}

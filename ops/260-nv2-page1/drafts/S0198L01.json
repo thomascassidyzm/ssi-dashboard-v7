@@ -1,0 +1,57 @@
+{
+ "lego_id": "S0198L01",
+ "seed": 198,
+ "belt": "Purple",
+ "target": "be’ ti’n mynd i wneud?",
+ "known": "what are you going to do?",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0109L02",
+  "target": "be’ ti’n mynd i wneud?"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0199L01B04",
+   "from": "S0199L01",
+   "target": "be’ ti’n mynd i wneud i’r cyngor?",
+   "known": "what are you going to do for the council?"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0204L01B05",
+   "from": "S0204L01",
+   "target": "be’ ti’n mynd i wneud ddydd Gwener?",
+   "known": "what are you going to do on Friday?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "be’ ti’n mynd i wneud fory?",
+   "known": "what are you going to do tomorrow?",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "be’ ti’n mynd i wneud heno?",
+   "known": "what are you going to do tonight?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

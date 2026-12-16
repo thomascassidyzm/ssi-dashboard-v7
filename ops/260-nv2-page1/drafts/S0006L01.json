@@ -1,0 +1,99 @@
+{
+ "lego_id": "S0006L01",
+ "seed": 6,
+ "belt": "White",
+ "target": "fedra i ddim",
+ "known": "I can’t",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0006L01",
+  "target": "alla i ddim"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fedra i ddim dysgu siarad Cymraeg",
+   "known": "I can’t learn to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim dysgu siarad Cymraeg",
+    "known": "I can’t learn to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i ddysgu Cymraeg",
+   "known": "I can’t remember how to learn Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio sut i ddysgu Cymraeg",
+    "known": "I can’t remember how to learn Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i ymarfer siarad Cymraeg",
+   "known": "I can’t remember how to practise speaking Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio sut i ymarfer siarad Cymraeg",
+    "known": "I can’t remember how to practise speaking Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i siarad",
+   "known": "I can’t remember how to speak",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio sut i siarad",
+    "known": "I can’t remember how to speak"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i ddysgu siarad",
+   "known": "I can’t remember how to learn to speak",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i ymarfer",
+   "known": "I can’t remember how to practise",
+   "fails": [
+    "already in the course or drafts (S0007L01U02): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i siarad Cymraeg",
+   "known": "I can’t remember how to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio sut i siarad Cymraeg",
+    "known": "I can’t remember how to speak Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0006 \"fedra i ddim cofio sut i siarad Cymraeg\"",
+   "moved": false
+  }
+ ]
+}

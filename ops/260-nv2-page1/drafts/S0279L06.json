@@ -1,0 +1,121 @@
+{
+ "lego_id": "S0279L06",
+ "seed": 279,
+ "belt": "Purple",
+ "target": "cwsg",
+ "known": "sleep",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i angen cwsg",
+   "known": "I need sleep",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae cwsg yn bwysig",
+   "known": "sleep is important",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio cwsg",
+   "known": "I want sleep",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cwsg da ydy’r peth gorau",
+   "known": "good sleep is the best thing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ges i ddim cwsg neithiwr",
+   "known": "I didn’t get any sleep last night",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dim digon o gwsg",
+   "known": "not enough sleep",
+   "fails": [
+    "does not contain the LEGO \"cwsg\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i angen mwy o gwsg",
+   "known": "I need more sleep",
+   "fails": [
+    "does not contain the LEGO \"cwsg\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn cael digon o cwsg",
+   "known": "I don’t get enough sleep",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ges i ddim cwsg neithiwr",
+   "known": "I didn’t get any sleep last night",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i angen mwy o gwsg",
+   "known": "I need more sleep",
+   "fails": [
+    "does not contain the LEGO \"cwsg\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn cael digon o cwsg",
+   "known": "I don’t get enough sleep",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ges i ddim cwsg neithiwr\" = \"I didn’t get any sleep last night\": duplicate Welsh; duplicate English",
+  "\"dw i angen mwy o gwsg\" = \"I need more sleep\": does not contain the LEGO \"cwsg\" as whole words",
+  "\"dw i ddim yn cael digon o cwsg\" = \"I don’t get enough sleep\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "cwsg",
+   "known": "sleep",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0279L06 \"cwsg\"; lego S1497L05 \"cwsg\"",
+   "moved": false
+  }
+ ]
+}

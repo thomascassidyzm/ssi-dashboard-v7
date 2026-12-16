@@ -1,0 +1,77 @@
+{
+ "lego_id": "S0054L01",
+ "seed": 54,
+ "belt": "Green",
+ "target": "wnes i ddim",
+ "known": "I didn’t",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0051L01",
+  "target": "wnes i ddim"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0054L02U11",
+   "from": "S0054L02",
+   "target": "ond wnes i ddim dallt",
+   "known": "but I didn’t understand"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnes i ddim dechrau",
+   "known": "I didn’t start",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnes i ddim dechrau",
+    "known": "I didn’t start"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim cofio",
+   "known": "I didn’t remember",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnes i ddim cofio",
+    "known": "I didn’t remember"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim ymarfer",
+   "known": "I didn’t practise",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnes i ddim ymarfer",
+    "known": "I didn’t practise"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i ddim deud o",
+   "known": "I didn’t say it",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnes i ddim dweud e",
+    "known": "I didn’t say it"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

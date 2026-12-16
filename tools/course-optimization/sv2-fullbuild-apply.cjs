@@ -24,14 +24,18 @@
 //   node sv2-fullbuild-apply.cjs floor --belt White --sv2 sv2.json   # per-LEGO build/use counts vs 3 + 5 (+ checkBuildUsePhrases)
 const fs = require('fs');
 const path = require('path');
-const COURSE = 'cym_sv2_for_eng';
+// --course cym_nv2_for_eng (cs #260, Aran 2026-12-16): same flow for North; --sv2 is then North's export and --nv2 South's
+// (the other course, read only for 'does this English already have a clip'). Cast and pins file follow the course.
+let COURSE = 'cym_sv2_for_eng';
+const CASTS = {
+  cym_sv2_for_eng: { voices: { target1: 'human_dan_cym_s', target2: 'human_eleri_cym_s', known: 'human_aran_eng' }, pins: 'booth-pins-sv2-fullbuild.json', label: 'South' },
+  cym_nv2_for_eng: { voices: { target1: 'human_catrinlliar_cym_n', target2: 'human_aran_cym_n', known: 'human_aran_eng' }, pins: 'booth-pins-nv2-fullbuild.json', label: 'North' },
+};
 const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '');
 const BELTS = [['White', 1, 7], ['Yellow', 8, 19], ['Orange', 20, 39], ['Green', 40, 79], ['Blue', 80, 149], ['Purple', 150, 279], ['Brown', 280, 399], ['Black', 400, 1e9]];
 const band = (n) => BELTS.find(([, a, b]) => n >= a && n <= b)[0];
-const PINS_FILE = path.join(__dirname, '../../services/voice-engine/booth-pins-sv2-fullbuild.json');
 const COPY = ['introduce', 'status', 'register', 'difficulty', 'target_text_roman', 'known_gloss_segments', 'word_count', 'target_syllable_count',
   'known_audio_id', 'target1_audio_id', 'target2_audio_id', 'target1_duration_ms', 'target2_duration_ms', 'lego_count'];
-const VOICES = { target1: 'human_dan_cym_s', target2: 'human_eleri_cym_s', known: 'human_aran_eng' };
 
 const sid = (id) => String(id).split(':').pop();
 const norm = (s) => String(s || '').toLowerCase().replace(/[’‘]/g, "'").replace(/[.,!?;:"«»]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -104,7 +108,7 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
       if (!p) { problems.push(`${it.id}: ${it.move.id} no longer exists`); continue; }
       if (p._lego !== it.move.from || norm(p.target_text) !== norm(it.move.target) || norm(p.known_text) !== norm(it.move.known)) { problems.push(`${it.id}: ${sid(p.id)} changed since the draft (now under ${p._lego}: ${p.known_text} | ${p.target_text})`); continue; }
       // The live gate is the Welsh side (checkWordContainment); English not containing the LEGO's English is reported, not refused (the reviewer saw it).
-      if (!contains(p.target_text, to.target_text)) { problems.push(`${it.id}: ${sid(p.id)} does not contain ${to.lego_id}`); continue; }
+      if (!contains(p.target_text, to.target_text)) { refused.push(`${it.id}: ${sid(p.id)} "${p.target_text}" does not contain ${to.lego_id} (${to.target_text}) — not moved`); continue; } // reported, the rest of the belt applies (cs #260 S0108L01M1)
       if (!contains(p.known_text, to.known_text)) notes.push(`${it.id} WARN English "${p.known_text}" does not contain "${to.known_text}" (Welsh does; reviewer accepted)`);
       // Apply a move once: the same source row, or a second row with the same Welsh, is reported and skipped, never inserted twice.
       if (movedSrc.has(p.id)) { duplicates.push(`${it.id}: ${sid(p.id)} already moved by ${movedSrc.get(p.id)}`); continue; }
@@ -114,7 +118,7 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
       const dec = dz.decomposeAnchored(p.target_text, vocab, anchor, COURSE);
       const row = { id: `${COURSE}:${newId}`, course_code: COURSE, seed_number: to.seed_number, lego_index: to.lego_index, known_text: p.known_text, target_text: p.target_text,
         position: pos, lego_position: legoPosition(p.known_text, to.known_text), phrase_role: 'use', connected_lego_ids: [],
-        metadata: { ...(p.metadata || {}), moved_from: sid(p.id), source: `cs #197 move, reviewed (cs #${job})`, job } };
+        metadata: { ...(p.metadata || {}), moved_from: sid(p.id), source: `${COURSE === "cym_nv2_for_eng" ? "cs #237" : "cs #197"} move, reviewed (cs #${job})`, job } };
       for (const c of COPY) if (p[c] !== undefined && p[c] !== null) row[c] = p[c];
       if (dec && dec.kind !== 'error' && dec.blocks) { row.decomposition = dec.blocks; row.connected_lego_ids = [...new Set(dec.blocks.map((b) => b.legoId).filter((x) => x && x !== to.lego_id))]; }
       else { refused.push(`${it.id}: ${sid(p.id)} "${p.target_text}" does not tile under ${to.lego_id} (the LEGO is not in it as a unit; ${dec && dec.kind}) — not moved`); continue; } // a move draft whose phrase lacks the LEGO is refused, the rest of the belt still applies (#209 Orange S0036L01M2)
@@ -139,14 +143,14 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
       position: pos, lego_position: legoPosition(known, to.known_text), phrase_role: role, status: 'released', introduce: true, version: 1,
       word_count: target.split(/\s+/).length, lego_count: 1, decomposition: dec.blocks,
       connected_lego_ids: [...new Set(dec.blocks.map((b) => b.legoId).filter((x) => x && x !== to.lego_id))],
-      metadata: { source: `cs #197 draft${own ? ' (reviewer wording)' : ''}, reviewed (cs #${job})`, review_item: it.id, job } };
+      metadata: { source: `${COURSE === "cym_nv2_for_eng" ? "cs #237" : "cs #197"} draft${own ? ' (reviewer wording)' : ''}, reviewed (cs #${job})`, review_item: it.id, job } };
     ops.push({ op: 'phrase.insert', row });
     basketKnown.get(to.lego_id).add(norm(known)); basketTarget.get(to.lego_id).add(norm(target)); bump(to.lego_id, role, 1);
     const pinned = [];
     for (const slot of ['target1', 'target2', 'known']) {
       const text = slot === 'known' ? known : target;
       if (clips[slot].has(norm(text))) continue;
-      pins.push([newId, slot, VOICES[slot], text]); pinned.push(slot);
+      pins.push([newId, slot, CASTS[COURSE].voices[slot], text]); pinned.push(slot);
       if (slot === 'known') clips.known.add(norm(text)); // one English pin per text, even within this batch
     }
     applied.push({ item: it.id, kind: own ? 'own' : 'new', id: newId, role, known, target, pinned });
@@ -177,6 +181,8 @@ function args(argv) { const o = { _: [] }; for (let i = 0; i < argv.length; i++)
 
 async function main() {
   const a = args(process.argv.slice(2));
+  if (a.course) { if (!CASTS[a.course]) throw new Error(`no cast for ${a.course}`); COURSE = a.course; }
+  const PINS_FILE = path.join(__dirname, '../../services/voice-engine', CASTS[COURSE].pins);
   const rd = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
   if (a._[0] === 'floor') { for (const r of floor(rd(a.sv2), a.belt)) console.log(`${r.lego} ${r.meets_3_5 ? 'MEETS' : 'SHORT'} ${r.build}b+${r.use}u  gate:${r.gate}  "${r.target}"`); return; }
   for (const k of ['belt', 'drafts', 'marks', 'sv2', 'nv2', 'out']) if (!a[k]) throw new Error(`missing --${k}`);
@@ -190,7 +196,7 @@ async function main() {
   if (p.problems.length) { console.log('STOP:', p.problems); process.exitCode = 1; return; }
   fs.mkdirSync(a.out, { recursive: true });
   fs.writeFileSync(path.join(a.out, 'plan.json'), JSON.stringify({ belt: a.belt, applied: p.applied, skipped: p.skipped, duplicates: p.duplicates, refused: p.refused, pins: p.pins, ops: p.ops }, null, 1));
-  const AGENT = `sv2-fullbuild-apply ${a.belt} (cs #${job})`;
+  const AGENT = `sv2-fullbuild-apply ${COURSE} ${a.belt} (cs #${job})`;
   const post = async (body) => {
     for (let i = 0; ; i++) {
       const r = await fetch(`${POPTY}/api/production/${COURSE}/edit-batch`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT }, body: JSON.stringify(body) });
@@ -198,20 +204,35 @@ async function main() {
       return { status: r.status, body: await r.json().catch(() => ({})) };
     }
   };
-  const dry = await post({ ops: p.ops });
-  console.log(`dry run ${dry.status} ${dry.body.error || ''} (${p.ops.length} ops)`);
-  if (dry.status !== 200) { console.log(JSON.stringify(dry.body).slice(0, 3000)); process.exitCode = 1; return; }
+  // The door takes at most 100 ops a request (cs #260 Blue: 217): split into chunks, never parting a move's insert from its delete.
+  const chunks = []; let cur = [];
+  for (let k = 0; k < p.ops.length; k++) {
+    const pair = p.ops[k].op === 'phrase.insert' && p.ops[k + 1] && p.ops[k + 1].op === 'phrase.delete' ? [p.ops[k], p.ops[++k]] : [p.ops[k]];
+    if (cur.length + pair.length > 100) { chunks.push(cur); cur = []; }
+    cur.push(...pair);
+  }
+  if (cur.length) chunks.push(cur);
+  for (const [n, c] of chunks.entries()) {
+    const dry = await post({ ops: c });
+    console.log(`dry run ${n + 1}/${chunks.length} ${dry.status} ${dry.body.error || ''} (${c.length} ops)`);
+    if (dry.status !== 200) { console.log(JSON.stringify(dry.body).slice(0, 3000)); process.exitCode = 1; return; }
+  }
   if (process.env.APPLY_CONFIRM !== '1') return;
-  const ap = await post({ ops: p.ops, apply: true });
-  fs.writeFileSync(path.join(a.out, 'apply.result.json'), JSON.stringify({ ops: p.ops, result: ap }, null, 1));
-  console.log(`APPLIED ${ap.status} event ${ap.body.event_id} undo ${ap.body.undo_file} ${ap.body.error || ''}`);
-  if (ap.status !== 200 || !ap.body.event_id) { process.exitCode = 1; return; }
-  const cand = [ap.body.undo_file, path.join(process.env.HOME, 'ssi-evidence/ssi-dashboard-v7/ops/course-edit-undo', COURSE, path.basename(ap.body.undo_file || ''))];
-  const found = cand.find((c) => c && fs.existsSync(c));
-  if (found) fs.copyFileSync(found, path.join(a.out, `${COURSE}.undo.json`)); else console.log('UNDO FILE NOT FOUND LOCALLY — copy it by hand:', ap.body.undo_file);
+  const events = [], results = [];
+  for (const [n, c] of chunks.entries()) {
+    const ap = await post({ ops: c, apply: true }); results.push({ ops: c, result: ap });
+    fs.writeFileSync(path.join(a.out, 'apply.result.json'), JSON.stringify(chunks.length > 1 ? results : results[0], null, 1));
+    console.log(`APPLIED ${n + 1}/${chunks.length} ${ap.status} event ${ap.body.event_id} undo ${ap.body.undo_file} ${ap.body.error || ''}`);
+    if (ap.status !== 200 || !ap.body.event_id) { process.exitCode = 1; return; }
+    events.push(ap.body.event_id);
+    const cand = [ap.body.undo_file, path.join(process.env.HOME, 'ssi-evidence/ssi-dashboard-v7/ops/course-edit-undo', COURSE, path.basename(ap.body.undo_file || ''))];
+    const found = cand.find((x) => x && fs.existsSync(x)), dest = path.join(a.out, `${COURSE}.undo${chunks.length > 1 ? '.' + (n + 1) : ''}.json`);
+    if (found) fs.copyFileSync(found, dest); else console.log('UNDO FILE NOT FOUND LOCALLY — copy it to', dest, 'from', ap.body.undo_file);
+  }
+  const ap = { body: { event_id: events.join(',') } };
   // Pins: this belt's section of the shared pins file (replaced whole, so a re-run never doubles).
   const all = fs.existsSync(PINS_FILE) ? rd(PINS_FILE) : { belts: {} };
-  all.belts[a.belt] = { job, event_id: ap.body.event_id, pinnedAt: new Date().toISOString().slice(0, 10), reason: `South ${a.belt} new practice (Deborah, reviewed)`, pins: p.pins };
+  all.belts[a.belt] = { job, event_id: ap.body.event_id, pinnedAt: new Date().toISOString().slice(0, 10), reason: a.reason || `South ${a.belt} new practice (Deborah, reviewed)`, pins: p.pins };
   fs.writeFileSync(PINS_FILE, JSON.stringify(all, null, 1) + '\n');
   console.log(`pins: ${p.pins.length} written to ${path.relative(process.cwd(), PINS_FILE)} (belt ${a.belt})`);
 }

@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0295L05",
+ "seed": 295,
+ "belt": "Brown",
+ "target": "yn union",
+ "known": "exactly",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0313L05",
+  "target": "gwmws"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1153L02B01",
+   "from": "S1153L02",
+   "target": "yn union be’ ddudest ti",
+   "known": "exactly what you said"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna be’ o’n i’n meddwl yn union",
+   "known": "that’s exactly what I thought",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "be’ yn union wyt ti isio?",
+   "known": "what exactly do you want?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn union fel ddudes i",
+   "known": "exactly as I said",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna fo yn union",
+   "known": "that’s exactly it",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n gwybod yn union",
+   "known": "I know exactly",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n gwybod yn union\" = \"I know exactly\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "yn union",
+   "known": "exactly",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0295L05 \"yn union\"; lego S1153L02 \"yn union\"; lego S1518L05 \"yn union\"; component S1518L05/c \"yn union\"",
+   "moved": false
+  }
+ ]
+}
