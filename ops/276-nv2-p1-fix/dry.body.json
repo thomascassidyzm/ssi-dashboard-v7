@@ -1,0 +1,44 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0108L01U03",
+   "expect": {
+    "target_text": "dw i’n hapus efo y pêl-droed"
+   },
+   "set": {
+    "target_text": "dw i’n hapus efo’r pêl-droed"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0108L01U04",
+   "expect": {
+    "target_text": "dw i isio gwylio y pêl-droed efo chdi"
+   },
+   "set": {
+    "target_text": "dw i isio gwylio’r pêl-droed efo chdi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0142L01U02",
+   "expect": {
+    "target_text": "ai yr hynaf ydy o?"
+   },
+   "set": {
+    "target_text": "ai’r hynaf ydy o?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_nv2_for_eng:S0140L01U02",
+   "expect": {
+    "target_text": "dw i’n meddwl bo’ maen nhw’n edrych yn hapus"
+   },
+   "set": {
+    "target_text": "dw i’n meddwl bo’ nhw’n edrych yn hapus"
+   }
+  }
+ ]
+}
