@@ -1,0 +1,53 @@
+{
+ "lego_id": "S0161L02",
+ "seed": 161,
+ "belt": "Purple",
+ "target": "y dyddiau ’ma",
+ "known": "these days",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n darllen llawer y dyddiau ’ma",
+   "known": "I read a lot these days",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so ni’n gweld ein plant ni y dyddiau ’ma",
+   "known": "we don’t see our children these days",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n dishgwl yn hapus y dyddiau ’ma",
+   "known": "they look happy these days",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n brysur y dyddiau ’ma",
+   "known": "I’m busy these days",
+   "fails": [
+    "untaught: brysur"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n brysur y dyddiau ’ma\" = \"I’m busy these days\": untaught: brysur"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

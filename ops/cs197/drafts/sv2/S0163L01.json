@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0163L01",
+ "seed": 163,
+ "belt": "Purple",
+ "target": "fel athrawes",
+ "known": "as a teacher",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0159L01",
+  "target": "fel athrawes"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fel athrawes",
+   "known": "as a teacher",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae fy mam i’n gweithio fel athrawes",
+   "known": "my mother works as a teacher",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy chwaer i’n gweithio fel athrawes",
+   "known": "my sister works as a teacher",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n gweithio fel athrawes",
+   "known": "she works as a teacher",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn gweithio fel athrawes",
+   "known": "I want to work as a teacher",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o’n i’n gweithio fel athrawes",
+   "known": "I was working as a teacher",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"o’n i’n gweithio fel athrawes\" = \"I was working as a teacher\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

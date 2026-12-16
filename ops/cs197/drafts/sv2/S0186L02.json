@@ -1,0 +1,86 @@
+{
+ "lego_id": "S0186L02",
+ "seed": 186,
+ "belt": "Purple",
+ "target": "oedd hi’n mynd",
+ "known": "it was going",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0180L01",
+  "target": "oedd yn mynd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "oedd hi’n mynd yn dda",
+   "known": "it was going well",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd hi’n mynd yn araf",
+   "known": "it was going slowly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd hi’n mynd yn eitha’ clou",
+   "known": "it was going fairly quickly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd hi’n mynd heibio mor glou",
+   "known": "it was going past so quickly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd hi’n mynd i fod yn dda",
+   "known": "it was going to be good",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "oedd hi’n mynd i fod yn hwyl",
+   "known": "it was going to be fun",
+   "fails": [
+    "untaught: hwyl"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "oedd hi’n mynd i ddigwydd",
+   "known": "it was going to happen",
+   "fails": [
+    "untaught: ddigwydd"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "oedd hi’n mynd i fod yn anodd",
+   "known": "it was going to be difficult",
+   "fails": [
+    "untaught: anodd"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"oedd hi’n mynd i fod yn anodd\" = \"it was going to be difficult\": untaught: anodd"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

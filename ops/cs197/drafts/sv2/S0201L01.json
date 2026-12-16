@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0201L01",
+ "seed": 201,
+ "belt": "Purple",
+ "target": "gest ti amser?",
+ "known": "did you get time?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0203L01B01",
+   "from": "S0203L01",
+   "target": "gest ti amser i wneud yn siŵr?",
+   "known": "did you get time to make sure?"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0206L01B05",
+   "from": "S0206L01",
+   "target": "gest ti amser da gyda dy ffrindiau?",
+   "known": "did you have a good time with your friends?"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0208L01B03",
+   "from": "S0208L01",
+   "target": "gest ti amser i helpu nhw?",
+   "known": "did you get time to help them?"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0216L02B04",
+   "from": "S0216L02",
+   "target": "gest ti amser i helpu nhw neithiwr?",
+   "known": "did you get time to help them last night?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gest ti amser i ddarllen y llyfr ’na?",
+   "known": "did you get time to read that book?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gest ti amser i fwyta?",
+   "known": "did you get time to eat?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gest ti amser i fwyta?\" = \"did you get time to eat?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

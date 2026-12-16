@@ -1,0 +1,55 @@
+{
+ "lego_id": "S0202L01",
+ "seed": 202,
+ "belt": "Purple",
+ "target": "wnest ti wylio?",
+ "known": "did you watch?",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0109L02",
+  "target": "wnest ti wylio?"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0212L01B07",
+   "from": "S0212L01",
+   "target": "wnest ti wylio be’ oedd yn digwydd ar y teledu?",
+   "known": "did you watch what was happening on television?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti wylio teledu neithiwr?",
+   "known": "did you watch television last night?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnest ti wylio’r ffilm ’na?",
+   "known": "did you watch that film?",
+   "fails": [
+    "does not contain the LEGO \"wnest ti wylio?\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti wylio’r pêl-droed?",
+   "known": "did you watch the football?",
+   "fails": [
+    "does not contain the LEGO \"wnest ti wylio?\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

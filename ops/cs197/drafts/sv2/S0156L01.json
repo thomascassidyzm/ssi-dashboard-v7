@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0156L01",
+ "seed": 156,
+ "belt": "Purple",
+ "target": "dwy ferch",
+ "known": "two girls",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S0152L01",
+  "target": "dwy hogan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae dwy ferch gyda fi",
+   "known": "I’ve got two girls",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "oes ’da chi ddwy ferch?",
+   "known": "have you got two girls?",
+   "fails": [
+    "does not contain the LEGO \"dwy ferch\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"oes ’da chi ddwy ferch?\" = \"have you got two girls?\": does not contain the LEGO \"dwy ferch\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

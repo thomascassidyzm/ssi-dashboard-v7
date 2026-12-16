@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0194L01",
+ "seed": 194,
+ "belt": "Purple",
+ "target": "do’n ni ddim yn gwybod",
+ "known": "we didn’t know",
+ "build": 9,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0188L01",
+  "target": "doeddan ni ddim yn gwybod"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "do’n ni ddim yn gwybod",
+   "known": "we didn’t know",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "do’n ni ddim yn gwybod bo’ chi’n siarad Cymraeg",
+   "known": "we didn’t know that you spoke Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "do’n ni ddim yn gwybod beth i ddweud",
+   "known": "we didn’t know what to say",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "do’n ni ddim yn gwybod ble o’n nhw",
+   "known": "we didn’t know where they were",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"do’n ni ddim yn gwybod ble o’n nhw\" = \"we didn’t know where they were\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

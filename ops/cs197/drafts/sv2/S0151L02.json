@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0151L02",
+ "seed": 151,
+ "belt": "Purple",
+ "target": "un bachgen",
+ "known": "one boy",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0148L02",
+  "target": "un hogyn"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "un bachgen",
+   "known": "one boy",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae gyda ni un bachgen",
+   "known": "we’ve got one boy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "un bachgen ac un ferch",
+   "known": "one boy and one girl",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "weles i un bachgen",
+   "known": "I saw one boy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond un bachgen",
+   "known": "only one boy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae un bachgen yn bymtheg ac mae’r llall yn ddeg",
+   "known": "one boy is fifteen and the other one is ten",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae un bachgen yn bymtheg ac mae’r llall yn ddeg\" = \"one boy is fifteen and the other one is ten\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "lego_id": "S0150L02",
+ "seed": 150,
+ "belt": "Purple",
+ "target": "eich hunain",
+ "known": "yourselves",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "oes ’da chi blant eich hunain?",
+   "known": "have you got children yourselves?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ŷch chi’n gwybod eich hunain",
+   "known": "you know yourselves",
+   "fails": [
+    "untaught: ŷch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnaethoch chi fe eich hunain?",
+   "known": "did you do it yourselves?",
+   "fails": [
+    "untaught: wnaethoch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "oes ’da chi ddigon eich hunain?",
+   "known": "have you got enough yourselves?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"oes ’da chi ddigon eich hunain?\" = \"have you got enough yourselves?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

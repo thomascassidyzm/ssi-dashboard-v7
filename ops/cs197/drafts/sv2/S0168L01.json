@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0168L01",
+ "seed": 168,
+ "belt": "Purple",
+ "target": "hedfan",
+ "known": "to fly",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0163L01",
+  "target": "hedfan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae amser yn hedfan",
+   "known": "time flies",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n hedfan",
+   "known": "it flies",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r penwythnos yn hedfan heibio",
+   "known": "the weekend flies past",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r penwythnos yn hedfan heibio\" = \"the weekend flies past\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0170L02",
+ "seed": 170,
+ "belt": "Purple",
+ "target": "yn yr ysgol",
+ "known": "at school",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S0165L02",
+  "target": "yn yr ysgol"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’r plant yn yr ysgol nawr",
+   "known": "the children are at school now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "maen nhw yn yr ysgol",
+   "known": "they’re at school",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"maen nhw yn yr ysgol\" = \"they’re at school\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

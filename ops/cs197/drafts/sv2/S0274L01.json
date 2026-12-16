@@ -1,0 +1,53 @@
+{
+ "lego_id": "S0274L01",
+ "seed": 274,
+ "belt": "Purple",
+ "target": "’set ti’n gallu",
+ "known": "if you could",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "’set ti’n gallu siarad Cymraeg",
+   "known": "if you could speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’set ti’n gallu ffeindio mas",
+   "known": "if you could find out",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’set ti’n gallu ei newid e",
+   "known": "if you could change it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "’set ti’n gallu dod tro nesa",
+   "known": "if you could come next time",
+   "fails": [
+    "untaught: tro nesa"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"’set ti’n gallu dod tro nesa\" = \"if you could come next time\": untaught: tro nesa"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 1
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0175L02",
+ "seed": 175,
+ "belt": "Purple",
+ "target": "gweithio gytre",
+ "known": "working at home",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0169L02",
+  "target": "gweithio adre"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n hoffi gweithio gytre",
+   "known": "I like working at home",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy mam i’n gweithio gytre",
+   "known": "my mother works at home",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gweithio gytre heddiw",
+   "known": "I’m working at home today",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n gweithio gytre y dyddiau ’ma",
+   "known": "he’s working at home these days",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyt ti’n gweithio gytre?",
+   "known": "are you working at home?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wyt ti’n gweithio gytre?\" = \"are you working at home?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

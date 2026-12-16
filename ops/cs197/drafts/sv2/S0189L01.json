@@ -1,0 +1,62 @@
+{
+ "lego_id": "S0189L01",
+ "seed": 189,
+ "belt": "Purple",
+ "target": "ddigwydd",
+ "known": "to happen",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0183L01",
+  "target": "digwydd"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0240L01U04",
+   "from": "S0240L01",
+   "target": "o’n ni’n moyn gwybod beth oedd yn mynd i ddigwydd",
+   "known": "we wanted to know what was going to happen"
+  },
+  {
+   "id": "cym_sv2_for_eng:S1012L03B04",
+   "from": "S1012L03",
+   "target": "dw i ddim yn siŵr beth sy’n mynd i ddigwydd",
+   "known": "I’m not sure what’s going to happen"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn moyn i hynny ddigwydd",
+   "known": "I don’t want that to happen",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth sy’n mynd i ddigwydd?",
+   "known": "what’s going to happen?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "beth oedd yn mynd i ddigwydd nesa’?",
+   "known": "what was going to happen next?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"beth oedd yn mynd i ddigwydd nesa’?\" = \"what was going to happen next?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

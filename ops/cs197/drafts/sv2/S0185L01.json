@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0185L01",
+ "seed": 185,
+ "belt": "Purple",
+ "target": "dylen nhw",
+ "known": "they should",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S0178L01",
+  "target": "dylen nhw"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dylen nhw fod yn barod",
+   "known": "they should be ready",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dylen nhw aros amdanon ni",
+   "known": "they should wait for us",
+   "fails": [
+    "untaught: amdanon"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dylen nhw aros amdanon ni\" = \"they should wait for us\": untaught: amdanon"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

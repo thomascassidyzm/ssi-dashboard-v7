@@ -1,0 +1,38 @@
+{
+ "lego_id": "S0242L02",
+ "seed": 242,
+ "belt": "Purple",
+ "target": "be’ fyddet ti’n dweud?",
+ "known": "what would you say?",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0230L02",
+  "target": "be’ fyddet ti’n deud?"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0246L01B01",
+   "from": "S0246L01",
+   "target": "be’ fyddet ti’n dweud ’sen i’n gofyn i ti fynd i’r dref ddydd Llun?",
+   "known": "what would you say if I asked you to go into town on Monday?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "be’ fyddet ti’n dweud?",
+   "known": "what would you say?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

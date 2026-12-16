@@ -1,0 +1,52 @@
+{
+ "lego_id": "S0235L02",
+ "seed": 235,
+ "belt": "Purple",
+ "target": "fydden i ddim yn gwneud hynny",
+ "known": "I wouldn’t do that",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0223L02",
+  "target": "fyddwn i ddim yn gwneud hynna"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fydden i ddim yn gwneud hynny",
+   "known": "I wouldn’t do that",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "na, fydden i ddim yn gwneud hynny",
+   "known": "no, I wouldn’t do that",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydden i ddim yn gwneud hynny nawr",
+   "known": "I wouldn’t do that now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydden i ddim yn gwneud hynny heddiw",
+   "known": "I wouldn’t do that today",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

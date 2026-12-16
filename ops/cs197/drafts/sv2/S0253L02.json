@@ -1,0 +1,41 @@
+{
+ "lego_id": "S0253L02",
+ "seed": 253,
+ "belt": "Purple",
+ "target": "fy arian i nôl",
+ "known": "my money back",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S1248L05",
+  "target": "fy mhres yn ôl"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i angen fy arian i nôl",
+   "known": "I need my money back",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i fy arian i nôl?",
+   "known": "can I have my money back?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

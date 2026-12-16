@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0233L01",
+ "seed": 233,
+ "belt": "Purple",
+ "target": "ti’n gwybod bod",
+ "known": "you know that",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0221L01",
+  "target": "ti’n gwybod bod"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ti’n gwybod bod hi’n gweithio fel athrawes",
+   "known": "you know that she works as a teacher",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n gwybod bod amser yn hedfan",
+   "known": "you know that time flies",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n gwybod bod ni’n barod",
+   "known": "you know that we’re ready",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ti’n gwybod bod e’n wir",
+   "known": "you know that it’s true",
+   "fails": [
+    "untaught: wir"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ti’n gwybod bod nhw’n aros amdanon ni",
+   "known": "you know that they’re waiting for us",
+   "fails": [
+    "untaught: amdanon"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ti’n gwybod bod hi’n bwrw glaw",
+   "known": "you know that it’s raining",
+   "fails": [
+    "untaught: bwrw glaw"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ti’n gwybod bod hi’n bwrw glaw\" = \"you know that it’s raining\": untaught: bwrw glaw"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

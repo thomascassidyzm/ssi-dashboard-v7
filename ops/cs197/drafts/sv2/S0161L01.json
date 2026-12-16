@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0161L01",
+ "seed": 161,
+ "belt": "Purple",
+ "target": "so ni’n gweld",
+ "known": "we don’t see",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0157L01",
+  "target": "dan ni ddim yn gweld"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "so ni’n gweld nhw ar y penwythnos",
+   "known": "we don’t see them at the weekend",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so ni’n gweld dy chwaer di",
+   "known": "we don’t see your sister",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "so ni’n gweld ein mab ni",
+   "known": "we don’t see our son",
+   "fails": [
+    "untaught: mab"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"so ni’n gweld ein mab ni\" = \"we don’t see our son\": untaught: mab"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

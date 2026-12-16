@@ -1,0 +1,69 @@
+{
+ "lego_id": "S0174L02",
+ "seed": 174,
+ "belt": "Purple",
+ "target": "beth maen nhw’n moyn?",
+ "known": "what do they want?",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0168L02",
+  "target": "be’ maen nhw isio?"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0175L02B01",
+   "from": "S0175L02",
+   "target": "beth maen nhw’n moyn gwneud heno?",
+   "known": "what do they want to do tonight?"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0178L02B01",
+   "from": "S0178L02",
+   "target": "beth maen nhw’n moyn gwneud heddiw?",
+   "known": "what do they want to do today?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "beth maen nhw’n moyn yfed?",
+   "known": "what do they want to drink?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth maen nhw’n moyn bwyta?",
+   "known": "what do they want to eat?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth maen nhw’n moyn darllen?",
+   "known": "what do they want to read?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "beth maen nhw’n moyn gwylio?",
+   "known": "what do they want to watch?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"beth maen nhw’n moyn gwylio?\" = \"what do they want to watch?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

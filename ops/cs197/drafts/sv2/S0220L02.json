@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0220L02",
+ "seed": 220,
+ "belt": "Purple",
+ "target": "rhywbryd",
+ "known": "sometime",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0212L02",
+  "target": "rhywben"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dylen ni gwrdd rhywbryd",
+   "known": "we should meet sometime",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i di rhywbryd",
+   "known": "I’ll see you sometime",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn darllen y llyfr ’na rhywbryd",
+   "known": "I want to read that book sometime",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhywbryd",
+   "known": "sometime",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dewch draw rhywbryd",
+   "known": "come over sometime",
+   "fails": [
+    "untaught: dewch draw"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dewch draw rhywbryd\" = \"come over sometime\": untaught: dewch draw"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0224L01",
+ "seed": 224,
+ "belt": "Purple",
+ "target": "y peth",
+ "known": "the thing",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y peth arall",
+   "known": "the other thing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn deall y peth",
+   "known": "I don’t understand the thing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y peth yw, dw i ddim yn barod",
+   "known": "the thing is, I’m not ready",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna y peth",
+   "known": "that’s the thing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y peth diddorol",
+   "known": "the interesting thing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n cofio y peth",
+   "known": "I remember the thing",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n cofio y peth\" = \"I remember the thing\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

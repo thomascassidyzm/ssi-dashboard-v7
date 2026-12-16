@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0159L01",
+ "seed": 159,
+ "belt": "Purple",
+ "target": "merch",
+ "known": "a daughter",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S0155L01",
+  "target": "merch"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "merch",
+   "known": "a daughter",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae merch gyda fi",
+   "known": "I’ve got a daughter",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae merch gyda fi\" = \"I’ve got a daughter\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

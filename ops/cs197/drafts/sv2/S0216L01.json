@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0216L01",
+ "seed": 216,
+ "belt": "Purple",
+ "target": "ddwedoch chi?",
+ "known": "did you say?",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0207L02",
+  "target": "ddudoch chi?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "beth ddwedoch chi?",
+   "known": "what did you say?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddwedoch chi rywbeth?",
+   "known": "did you say something?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ddwedoch chi bo’ chi’n barod?",
+   "known": "did you say that you were ready?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ddwedoch chi bo’ chi’n barod?\" = \"did you say that you were ready?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

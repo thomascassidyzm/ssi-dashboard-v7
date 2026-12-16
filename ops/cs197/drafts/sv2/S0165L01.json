@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0165L01",
+ "seed": 165,
+ "belt": "Purple",
+ "target": "maen nhw’n tyfu lan",
+ "known": "they grow up",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0161L01",
+  "target": "maen nhw’n tyfu i fyny"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "maen nhw’n tyfu lan nawr",
+   "known": "they’re growing up now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n tyfu lan yn eitha’ clou",
+   "known": "they grow up fairly quickly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "maen nhw’n tyfu lan y dyddiau ’ma",
+   "known": "they’re growing up these days",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"maen nhw’n tyfu lan y dyddiau ’ma\" = \"they’re growing up these days\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0229L02",
+ "seed": 229,
+ "belt": "Purple",
+ "target": "i’r dref",
+ "known": "into town",
+ "build": 11,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0217L02",
+  "target": "i mewn i’r dref"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i’r dref",
+   "known": "I’m going into town",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn mynd i’r dref ddydd Sadwrn",
+   "known": "I want to go into town on Saturday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "es i i’r dref ddoe",
+   "known": "I went into town yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "awn ni i’r dref",
+   "known": "let’s go into town",
+   "fails": [
+    "untaught: awn"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"awn ni i’r dref\" = \"let’s go into town\": untaught: awn"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

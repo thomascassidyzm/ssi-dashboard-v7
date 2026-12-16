@@ -1,0 +1,39 @@
+{
+ "lego_id": "S0151L01",
+ "seed": 151,
+ "belt": "Purple",
+ "target": "na, sdim ’da ni",
+ "known": "no, we don't have",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "na, sdim ’da ni deledu",
+   "known": "no, we don’t have a television",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "na, sdim ’da ni fab",
+   "known": "no, we don’t have a son",
+   "fails": [
+    "untaught: fab"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"na, sdim ’da ni fab\" = \"no, we don’t have a son\": untaught: fab"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

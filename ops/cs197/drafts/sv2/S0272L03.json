@@ -1,0 +1,52 @@
+{
+ "lego_id": "S0272L03",
+ "seed": 272,
+ "belt": "Purple",
+ "target": "yn fyddet?",
+ "known": "wouldn't you?",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0273L02U09",
+   "from": "S0273L02",
+   "target": "byddet ti’n dweud wrtha i ’set ti’n moyn mynd, yn fyddet?",
+   "known": "you’d tell me if you wanted to go, wouldn’t you?"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0273L02U04",
+   "from": "S0273L02",
+   "target": "byddet ti’n dweud wrtha i ’sen i angen gwella, yn fyddet?",
+   "known": "you’d tell me if I needed to improve, wouldn’t you?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "byddet ti’n helpu, yn fyddet?",
+   "known": "you’d help, wouldn’t you?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "byddet ti’n dweud wrtha i tro nesa, yn fyddet?",
+   "known": "you’d tell me next time, wouldn’t you?",
+   "fails": [
+    "untaught: tro nesa"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"byddet ti’n dweud wrtha i tro nesa, yn fyddet?\" = \"you’d tell me next time, wouldn’t you?\": untaught: tro nesa"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 1
+ }
+}

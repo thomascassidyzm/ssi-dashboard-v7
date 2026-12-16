@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0222L01",
+ "seed": 222,
+ "belt": "Purple",
+ "target": "dylet ti deimlo",
+ "known": "you should feel",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0213L01",
+  "target": "dylet ti deimlo"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dylet ti deimlo bo’ ti ’di gwneud yn dda",
+   "known": "you should feel that you’ve done well",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo bo’ ti’n barod",
+   "known": "you should feel that you’re ready",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo fel ’se ti’n barod",
+   "known": "you should feel as though you’re ready",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo bo’ ti ’di dysgu llawer",
+   "known": "you should feel that you’ve learnt a lot",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylet ti deimlo",
+   "known": "you should feel",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dylet ti deimlo’n well nawr",
+   "known": "you should feel better now",
+   "fails": [
+    "does not contain the LEGO \"dylet ti deimlo\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dylet ti deimlo’n well nawr\" = \"you should feel better now\": does not contain the LEGO \"dylet ti deimlo\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
