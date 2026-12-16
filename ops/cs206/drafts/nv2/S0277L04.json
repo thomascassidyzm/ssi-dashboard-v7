@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0277L04",
+ "seed": 277,
+ "belt": "Purple",
+ "target": "y sioe",
+ "known": "of the show",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1494L04B02",
+   "from": "S1494L04",
+   "target": "tan ddiwedd y sioe",
+   "known": "until the end of the show"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ail ddiwrnod y sioe oedd y gorau",
+   "known": "the second day of the show was the best",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "diwedd y sioe",
+   "known": "the end of the show",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dechrau y sioe",
+   "known": "the start of the show",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ail ddiwrnod y sioe",
+   "known": "the second day of the show",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhan gyntaf y sioe",
+   "known": "the first part of the show",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0267L04",
+ "seed": 267,
+ "belt": "Purple",
+ "target": "y gwyliau",
+ "known": "of the holidays",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0268L02B05",
+   "from": "S0268L02",
+   "target": "mae na lawer o resymau iddi ymarfer ers y gwyliau",
+   "known": "there are many reasons for her to practise since the holidays"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0268L03B04",
+   "from": "S0268L03",
+   "target": "i ystyried problem ers ail ddiwrnod y gwyliau",
+   "known": "to consider a problem since the second day of the holidays"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1477L04B02",
+   "from": "S1477L04",
+   "target": "tan ddiwedd y gwyliau",
+   "known": "until the end of the holidays"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di bod yn sâl ers dechrau y gwyliau",
+   "known": "I’ve been sick since the start of the holidays",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n licio y gwyliau",
+   "known": "I like the holidays",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhan gyntaf y gwyliau",
+   "known": "the first part of the holidays",
+   "fails": [
+    "untaught: gyntaf"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "diwedd y gwyliau",
+   "known": "the end of the holidays",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n caru y gwyliau",
+   "known": "I love the holidays",
+   "fails": [
+    "untaught: caru"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "lego_id": "S0272L05",
+ "seed": 272,
+ "belt": "Purple",
+ "target": "y llygaid blin yma",
+ "known": "these angry eyes",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0290L03",
+  "target": "y llygaid crac yma"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y llygaid blin yma",
+   "known": "these angry eyes",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn licio y llygaid blin yma",
+   "known": "I don’t like these angry eyes",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio gweld y llygaid blin yma",
+   "known": "I don’t want to see these angry eyes",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "be’ ydy y llygaid blin yma?",
+   "known": "what are these angry eyes?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gweld y llygaid blin yma",
+   "known": "I see these angry eyes",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid edrych arna i efo’r llygaid blin yma",
+   "known": "don’t look at me with these angry eyes",
+   "fails": [
+    "does not contain the LEGO \"y llygaid blin yma\" as whole words",
+    "untaught: arna"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pam y llygaid blin yma?",
+   "known": "why these angry eyes?",
+   "fails": [
+    "untaught: pam"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dianc rhag y llygaid blin yma",
+   "known": "to escape from these angry eyes",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n edrych arna fi efo y llygaid blin yma",
+   "known": "she’s looking at me with these angry eyes",
+   "fails": [
+    "untaught: arna"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

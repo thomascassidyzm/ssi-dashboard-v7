@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0270L02",
+ "seed": 270,
+ "belt": "Purple",
+ "target": "hawdd",
+ "known": "easy",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0288L02",
+  "target": "yn hawdd"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0270L04B07",
+   "from": "S0270L04",
+   "target": "o ddifri’ mae na lawer o resymau hawdd",
+   "known": "seriously there are many easy reasons"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "hawdd",
+   "known": "easy",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim yn hawdd",
+   "known": "it isn’t easy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae Cymraeg yn hawdd",
+   "known": "Welsh is easy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ydy o’n hawdd?",
+   "known": "is it easy?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

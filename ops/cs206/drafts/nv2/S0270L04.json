@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0270L04",
+ "seed": 270,
+ "belt": "Purple",
+ "target": "i fod",
+ "known": "meant to be",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0288L04",
+  "target": "i fod yn"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "i fod",
+   "known": "meant to be",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i i fod yn gweithio",
+   "known": "I’m meant to be working",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni i fod yn y gwesty",
+   "known": "we’re meant to be in the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oeddat ti i fod yn helpu",
+   "known": "you were meant to be helping",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i i fod yn y dref",
+   "known": "I’m meant to be in town",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyt ti i fod yma?",
+   "known": "are you meant to be here?",
+   "fails": [
+    "untaught: yma"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

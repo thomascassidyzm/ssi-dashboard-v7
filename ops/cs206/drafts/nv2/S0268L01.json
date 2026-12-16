@@ -1,0 +1,45 @@
+{
+ "lego_id": "S0268L01",
+ "seed": 268,
+ "belt": "Purple",
+ "target": "mae ganddi",
+ "known": "she has",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0285L04",
+  "target": "ma gyda hi"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1478L01B03",
+   "from": "S1478L01",
+   "target": "mae ganddi siop yn agos at y gwesty",
+   "known": "she has a shop near the hotel"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae ganddi broblem",
+   "known": "she has a problem",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae ganddi gynnig i ni",
+   "known": "she has an offer for us",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
