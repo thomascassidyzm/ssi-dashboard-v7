@@ -1,0 +1,39 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "2f44c7d4-c0b1-428e-bce5-ec367ab3e544",
+  "actor": "sv2-fullbuild-apply cym_nv2_for_eng White (cs #260)",
+  "created_at": "2026-12-16T11:35:11.056Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-16T11-35-11-056Z-2f44c7d4-c0b1-428e-bce5-ec367ab3e544.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0006L02U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0006L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0005L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0004L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0003L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0002L01U01",
+      "restore": true
+    }
+  ]
+}
