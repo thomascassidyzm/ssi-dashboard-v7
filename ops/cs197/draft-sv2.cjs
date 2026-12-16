@@ -64,6 +64,9 @@ function gate(x, cand, seenT, seenK) {
 }
 
 
+// #205: a move whose Welsh repeats an earlier move for the same LEGO counts once (#179 moved
+// "dw i wedi dechrau dysgu" into S0014L01 twice, from S0024L01 and S0034L01).
+for (const r of reuse.rows) { const seen = new Set(); r.reused = r.reused.filter((m) => { const k = N(m.target); if (seen.has(k)) return false; seen.add(k); return true; }); }
 const rowsAll = reuse.rows.slice().sort((a, b) => a.seed - b.seed || key(byId.get(a.lego_id)) - key(byId.get(b.lego_id)));
 const fileOf = (id) => path.join(OUT, `${id}.json`);
 const readRec = (id) => fs.existsSync(fileOf(id)) ? JSON.parse(fs.readFileSync(fileOf(id), 'utf8')) : null;

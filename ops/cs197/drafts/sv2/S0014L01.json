@@ -30,12 +30,6 @@
    "from": "S0024L01",
    "target": "dw i wedi dechrau dysgu",
    "known": "I’ve started learning"
-  },
-  {
-   "id": "cym_sv2_for_eng:S0034L01B04",
-   "from": "S0034L01",
-   "target": "dw i wedi dechrau dysgu",
-   "known": "I’ve started to learn"
   }
  ],
  "drafts": [
@@ -45,10 +39,28 @@
    "known": "I’ve started to say something in Welsh",
    "adapted_from_north": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi dechrau siarad Cymraeg nawr",
+   "known": "I’ve started to speak Welsh now",
+   "adapted_from_north": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i wedi dechrau gwella",
+   "known": "I’ve started to improve",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wedi dechrau gwella\" = \"I’ve started to improve\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0
