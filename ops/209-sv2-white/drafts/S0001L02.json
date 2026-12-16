@@ -1,0 +1,39 @@
+{
+ "lego_id": "S0001L02",
+ "seed": 1,
+ "belt": "White",
+ "target": "siarad",
+ "known": "to speak",
+ "build": 1,
+ "use": 0,
+ "needB": 2,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0001L02",
+  "target": "siarad"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "siarad Cymraeg",
+   "known": "to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn siarad Cymraeg",
+   "known": "I want to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 1,
+  "use": 4
+ },
+ "exhausted": "seed 1 teaches only dw i’n moyn / siarad / Cymraeg: no further distinct phrase exists"
+}

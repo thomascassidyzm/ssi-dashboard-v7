@@ -495,7 +495,15 @@ const SV2_175_PINS = [
   ['S0115L01B06', null, 'ddwedodd pawb wrtha i byddai fe’n hoffi siarad Cymraeg weithiau', 'dropped the "y" (Deborah, 16 Dec)'],
 ].flatMap(([id, en, cy, pinReason]) => [['target1', 'human_dan_cym_s', cy], ['target2', 'human_eleri_cym_s', cy], ['known', 'human_aran_eng', en]]
   .filter(([, , text]) => text).map(([role, voiceId, text]) => Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text, pinReason, pinnedAt: '2026-12-16' })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS)
+/**
+ * SV2 SOUTH FULL BUILD (Aran 2026-12-16, cs #209 onward): every belt applied by tools/course-optimization/sv2-fullbuild-apply.cjs
+ * writes its section of booth-pins-sv2-fullbuild.json ([phraseId suffix, role, voiceId, text] per pin). New phrases only:
+ * Welsh for Dan/Eleri unless the words already have a clip in that slot; English for Aran only when no North/South clip says it.
+ * Fill-empty only; lapses if the words change; delete a belt's section to undo.
+ */
+const SV2_FULLBUILD_PINS = Object.values(require('./booth-pins-sv2-fullbuild.json').belts).flatMap((b) => b.pins.map(([id, role, voiceId, text]) =>
+  Object.freeze({ phraseId: `cym_sv2_for_eng:${id}`, role, voiceId, text, pinReason: b.reason, pinnedAt: b.pinnedAt })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS, ...NV2_658_PINS, ...NV2_834_PINS, ...SV2_624_PINS, ...SV2_634_PINS, ...NV2_679_PINS, ...SV2_638_PINS, ...SV2_743_PINS, ...SV2_759_PINS, ...SV2_922_PINS, ...SV2_1274_PINS, ...SV2_941_PINS, ...SV2_949_PINS, ...SV2_175_PINS, ...SV2_FULLBUILD_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**

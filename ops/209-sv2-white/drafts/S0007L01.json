@@ -1,0 +1,38 @@
+{
+ "lego_id": "S0007L01",
+ "seed": 7,
+ "belt": "White",
+ "target": "dw i angen",
+ "known": "I need",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0007L01",
+  "target": "dw i angen"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0008L02B03",
+   "from": "S0008L02",
+   "target": "dw i angen ymarfer siarad",
+   "known": "I need to practise speaking"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i angen ymarfer siarad Cymraeg",
+   "known": "I need to practise speaking Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
