@@ -1,0 +1,2522 @@
+{
+ "applied": {
+  "per": {
+   "white": {
+    "event": "8579c642",
+    "inserted": 48,
+    "moved": 12,
+    "new": 36,
+    "exact": 15,
+    "near": 0,
+    "dal": 1
+   },
+   "yellow": {
+    "event": "43d7ebaf",
+    "inserted": 53,
+    "moved": 7,
+    "new": 46,
+    "exact": 17,
+    "near": 0,
+    "dal": 5
+   },
+   "orange": {
+    "event": "a69bc47d",
+    "inserted": 78,
+    "moved": 17,
+    "new": 61,
+    "exact": 14,
+    "near": 0,
+    "dal": 5
+   }
+  },
+  "rows": [
+   {
+    "event": "8579c642",
+    "id": "S0001L01B01",
+    "role": "build",
+    "target": "dw i’n moyn siarad",
+    "known": "I want to speak",
+    "exact": [
+     "build S0001L02B01 \"dw i’n moyn siarad\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0001L01U01",
+    "role": "use",
+    "target": "dw i’n moyn siarad Cymraeg",
+    "known": "I want to speak Welsh",
+    "exact": [
+     "seed S0001 \"dw i’n moyn siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0001L02B02",
+    "role": "build",
+    "target": "siarad Cymraeg",
+    "known": "to speak Welsh",
+    "exact": [
+     "build S0001L03B01 \"siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0001L02U01",
+    "role": "use",
+    "target": "dw i’n moyn siarad Cymraeg",
+    "known": "I want to speak Welsh",
+    "exact": [
+     "seed S0001 \"dw i’n moyn siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0001L03U01",
+    "role": "use",
+    "target": "dw i’n moyn siarad Cymraeg",
+    "known": "I want to speak Welsh",
+    "exact": [
+     "seed S0001 \"dw i’n moyn siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0002L01U01",
+    "role": "use",
+    "target": "dw i’n trio dysgu Cymraeg",
+    "known": "I’m trying to learn Welsh",
+    "exact": [
+     "seed S0002 \"dw i’n trio dysgu Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0002L01U03",
+    "role": "use",
+    "target": "dw i’n trio dysgu",
+    "known": "I’m trying to learn",
+    "exact": [
+     "build S0002L02B01 \"dw i’n trio dysgu\"",
+     "seed S1002 \"dw i’n trio dysgu\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0002L01U05",
+    "role": "use",
+    "target": "dw i’n moyn trio dysgu Cymraeg",
+    "known": "I want to try to learn Welsh",
+    "exact": [
+     "build S0003L01B05 \"dw i’n moyn trio dysgu Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0002L02U04",
+    "role": "use",
+    "target": "dw i’n trio dysgu Cymraeg",
+    "known": "I’m trying to learn Welsh",
+    "exact": [
+     "seed S0002 \"dw i’n trio dysgu Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0003L01U03",
+    "role": "use",
+    "target": "dw i’n mynd i ddysgu Cymraeg",
+    "known": "I’m going to learn Welsh",
+    "exact": [
+     "seed S0003 \"dw i’n mynd i ddysgu Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0004L01U02",
+    "role": "use",
+    "target": "dw i’n mynd i drio ymarfer",
+    "known": "I’m going to try to practise",
+    "exact": [
+     "seed S0004 \"dw i’n mynd i drio ymarfer\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0005L01U02",
+    "role": "use",
+    "target": "dw i’n moyn trio ymarfer siarad Cymraeg",
+    "known": "I want to try to practise speaking Welsh",
+    "exact": [
+     "use S0004L01U01 \"dw i’n moyn trio ymarfer siarad Cymraeg\"",
+     "seed S0005 \"dw i’n moyn trio ymarfer siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0006L01U01",
+    "role": "use",
+    "target": "alla i ddim cofio sut i siarad Cymraeg",
+    "known": "I can’t remember how to speak Welsh",
+    "exact": [
+     "seed S0006 \"alla i ddim cofio sut i siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0006L02U01",
+    "role": "use",
+    "target": "alla i ddim cofio sut i siarad Cymraeg",
+    "known": "I can’t remember how to speak Welsh",
+    "exact": [
+     "seed S0006 \"alla i ddim cofio sut i siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0006L02U02",
+    "role": "use",
+    "target": "dw i’n trio cofio sut i siarad Cymraeg",
+    "known": "I’m trying to remember how to speak Welsh",
+    "exact": [
+     "build S0006L03B02 \"dw i’n trio cofio sut i siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "8579c642",
+    "id": "S0007L02U05",
+    "role": "use",
+    "target": "dw i dal angen dysgu sut i siarad Cymraeg",
+    "known": "I still need to learn how to speak Welsh",
+    "exact": [],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0008L01U03",
+    "role": "use",
+    "target": "dw i dal yn moyn gwella",
+    "known": "I still want to improve",
+    "exact": [
+     "seed S0008 \"dw i dal yn moyn gwella\""
+    ],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0008L01U04",
+    "role": "use",
+    "target": "dw i dal yn moyn dysgu sut i siarad Cymraeg",
+    "known": "I still want to learn how to speak Welsh",
+    "exact": [],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0008L01U05",
+    "role": "use",
+    "target": "dw i dal yn moyn trio siarad Cymraeg",
+    "known": "I still want to try to speak Welsh",
+    "exact": [],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0009L01U01",
+    "role": "use",
+    "target": "dw i’n trio dweud rhywbeth yn Gymraeg",
+    "known": "I’m trying to say something in Welsh",
+    "exact": [
+     "seed S0009 \"dw i’n trio dweud rhywbeth yn Gymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0009L01U03",
+    "role": "use",
+    "target": "dw i’n mynd i drio dweud rhywbeth yn Gymraeg",
+    "known": "I’m going to try to say something in Welsh",
+    "exact": [
+     "use S0024L01U06 \"dw i’n mynd i drio dweud rhywbeth yn Gymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0009L01U05",
+    "role": "use",
+    "target": "dw i dal angen dweud rhywbeth",
+    "known": "I still need to say something",
+    "exact": [],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0009L02U01",
+    "role": "use",
+    "target": "dw i’n trio dweud rhywbeth yn Gymraeg",
+    "known": "I’m trying to say something in Welsh",
+    "exact": [
+     "seed S0009 \"dw i’n trio dweud rhywbeth yn Gymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0009L03U01",
+    "role": "use",
+    "target": "dw i’n trio dweud rhywbeth yn Gymraeg",
+    "known": "I’m trying to say something in Welsh",
+    "exact": [
+     "seed S0009 \"dw i’n trio dweud rhywbeth yn Gymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0009L03U03",
+    "role": "use",
+    "target": "dw i dal yn moyn dweud rhywbeth yn Gymraeg",
+    "known": "I still want to say something in Welsh",
+    "exact": [
+     "use S0010L01U04 \"dw i dal yn moyn dweud rhywbeth yn Gymraeg\""
+    ],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0009L03U04",
+    "role": "use",
+    "target": "dw i’n mynd i drio dweud rhywbeth yn Gymraeg",
+    "known": "I’m going to try to say something in Welsh",
+    "exact": [
+     "use S0024L01U06 \"dw i’n mynd i drio dweud rhywbeth yn Gymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0010L01U05",
+    "role": "use",
+    "target": "alla i ddim cofio beth dw i’n moyn dweud",
+    "known": "I can’t remember what I want to say",
+    "exact": [
+     "seed S0010 \"alla i ddim cofio beth dw i’n moyn dweud\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0012L02U02",
+    "role": "use",
+    "target": "ac o’n i’n moyn dweud rhywbeth",
+    "known": "and I wanted to say something",
+    "exact": [
+     "seed S0012 \"ac o’n i’n moyn dweud rhywbeth\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0016L01U05",
+    "role": "use",
+    "target": "dw i wedi anghofio sut i ddweud beth dw i’n moyn dweud",
+    "known": "I’ve forgotten how to say what I want to say",
+    "exact": [
+     "seed S0016 \"dw i wedi anghofio sut i ddweud beth dw i’n moyn dweud\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0017L01U02",
+    "role": "use",
+    "target": "dw i wedi bod yn dysgu Cymraeg am fis",
+    "known": "I’ve been learning Welsh for a month",
+    "exact": [
+     "seed S0017 \"dw i wedi bod yn dysgu Cymraeg am fis\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0017L02U01",
+    "role": "use",
+    "target": "dw i wedi bod yn dysgu Cymraeg am fis",
+    "known": "I’ve been learning Welsh for a month",
+    "exact": [
+     "seed S0017 \"dw i wedi bod yn dysgu Cymraeg am fis\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0018L01U01",
+    "role": "use",
+    "target": "dw i wedi bod yn siarad Cymraeg am biti mis nawr",
+    "known": "I’ve been speaking Welsh for about a month now",
+    "exact": [
+     "seed S0018 \"dw i wedi bod yn siarad Cymraeg am biti mis nawr\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0018L01U02",
+    "role": "use",
+    "target": "dw i wedi bod yn siarad Cymraeg am biti mis",
+    "known": "I’ve been speaking Welsh for about a month",
+    "exact": [
+     "use S0018L02U03 \"dw i wedi bod yn siarad Cymraeg am biti mis\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0018L01U03",
+    "role": "use",
+    "target": "dw i wedi bod yn siarad am biti mis",
+    "known": "I’ve been speaking for about a month",
+    "exact": [
+     "build S0027L01B07 \"dw i wedi bod yn siarad am biti mis\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0019L01U02",
+    "role": "use",
+    "target": "o’n i’n trio dweud rhywbeth yn Gymraeg",
+    "known": "I was trying to say something in Welsh",
+    "exact": [
+     "use S0012L01U11 \"o’n i’n trio dweud rhywbeth yn Gymraeg\"",
+     "seed S0019 \"o’n i’n trio dweud rhywbeth yn Gymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "43d7ebaf",
+    "id": "S0019L01U03",
+    "role": "use",
+    "target": "o’n i’n trio cofio sut i ddweud rhywbeth",
+    "known": "I was trying to remember how to say something",
+    "exact": [
+     "use S0023L01U11 \"o’n i’n trio cofio sut i ddweud rhywbeth\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0021L01U02",
+    "role": "use",
+    "target": "mae rhaid i fi ymarfer siarad mwy",
+    "known": "I must practise speaking more",
+    "exact": [
+     "build S0021L02B05 \"mae rhaid i fi ymarfer siarad mwy\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0021L01U04",
+    "role": "use",
+    "target": "mae rhaid i fi ddysgu mwy",
+    "known": "I must learn more",
+    "exact": [
+     "build S0021L02B03 \"mae rhaid i fi ddysgu mwy\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0021L03U02",
+    "role": "use",
+    "target": "mae dal rhaid i fi ymarfer siarad mwy",
+    "known": "I still must practise speaking more",
+    "exact": [
+     "seed S0021 \"mae dal rhaid i fi ymarfer siarad mwy\""
+    ],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0021L03U03",
+    "role": "use",
+    "target": "mae dal rhaid i fi ddysgu sut i siarad Cymraeg",
+    "known": "I still must learn how to speak Welsh",
+    "exact": [],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0021L03U04",
+    "role": "use",
+    "target": "ond mae dal rhaid i fi ymarfer",
+    "known": "but I still must practise",
+    "exact": [],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0021L03U05",
+    "role": "use",
+    "target": "mae dal rhaid i fi gofio beth dw i’n moyn dweud",
+    "known": "I still must remember what I want to say",
+    "exact": [],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0022L01U04",
+    "role": "use",
+    "target": "mae dal gyda fi fwy i ymarfer",
+    "known": "I’ve still got more to practise",
+    "exact": [
+     "seed S0022 \"mae dal gyda fi fwy i ymarfer\""
+    ],
+    "near": [],
+    "dal": true
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0024L02U01",
+    "role": "use",
+    "target": "dw i’n meddwl hoffen i siarad Cymraeg gyda ti",
+    "known": "I think I’d like to speak Welsh with you",
+    "exact": [
+     "seed S0024 \"dw i’n meddwl hoffen i siarad Cymraeg gyda ti\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0024L02U02",
+    "role": "use",
+    "target": "hoffen i ymarfer siarad Cymraeg gyda ti",
+    "known": "I’d like to practise speaking Welsh with you",
+    "exact": [
+     "build S0024L03B07 \"hoffen i ymarfer siarad Cymraeg gyda ti\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0025L02U01",
+    "role": "use",
+    "target": "dw i ddim yn siŵr os galla i siarad Cymraeg",
+    "known": "I’m not sure if I can speak Welsh",
+    "exact": [
+     "seed S0025 \"dw i ddim yn siŵr os galla i siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0025L03U02",
+    "role": "use",
+    "target": "dw i ddim yn siŵr os galla i siarad Cymraeg",
+    "known": "I’m not sure if I can speak Welsh",
+    "exact": [
+     "seed S0025 \"dw i ddim yn siŵr os galla i siarad Cymraeg\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0032L01U05",
+    "role": "use",
+    "target": "ti angen gwneud rhywbeth eto",
+    "known": "you need to do something again",
+    "exact": [
+     "seed S0032 \"ti angen gwneud rhywbeth eto\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0035L01U05",
+    "role": "use",
+    "target": "ddwedest ti rywbeth diddorol",
+    "known": "you said something interesting",
+    "exact": [
+     "seed S0035 \"ddwedest ti rywbeth diddorol\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0036L01U03",
+    "role": "use",
+    "target": "alla i ddim cofio be’ ddwedest ti",
+    "known": "I can’t remember what you said",
+    "exact": [
+     "seed S0036 \"alla i ddim cofio be’ ddwedest ti\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0038L01U03",
+    "role": "use",
+    "target": "pa mor hir wyt ti ’di bod yn dysgu?",
+    "known": "how long have you been learning?",
+    "exact": [
+     "seed S0038 \"pa mor hir wyt ti ’di bod yn dysgu?\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0039L01U01",
+    "role": "use",
+    "target": "wnest ti ddechrau wythnos yn ôl",
+    "known": "you started a week ago",
+    "exact": [
+     "seed S0039 \"wnest ti ddechrau wythnos yn ôl\"",
+     "use S0039L02U01 \"wnest ti ddechrau wythnos yn ôl?\"",
+     "seed S0040 \"wnest ti ddechrau wythnos yn ôl?\""
+    ],
+    "near": [],
+    "dal": false
+   },
+   {
+    "event": "a69bc47d",
+    "id": "S0039L01U02",
+    "role": "use",
+    "target": "wnest ti ddechrau dysgu Cymraeg",
+    "known": "you started to learn Welsh",
+    "exact": [
+     "build S0040L01B04 \"wnest ti ddechrau dysgu Cymraeg?\""
+    ],
+    "near": [],
+    "dal": false
+   }
+  ]
+ },
+ "pending": {
+  "per": {
+   "Green": {
+    "drafts": 65,
+    "exact": 10,
+    "near": 3,
+    "internal": 0,
+    "dal": 0
+   },
+   "Blue": {
+    "drafts": 194,
+    "exact": 26,
+    "near": 0,
+    "internal": 0,
+    "dal": 2
+   },
+   "Purple": {
+    "drafts": 292,
+    "exact": 38,
+    "near": 1,
+    "internal": 0,
+    "dal": 0
+   },
+   "Brown": {
+    "drafts": 822,
+    "exact": 56,
+    "near": 0,
+    "internal": 7,
+    "dal": 0
+   },
+   "Black": {
+    "drafts": 40,
+    "exact": 3,
+    "near": 0,
+    "internal": 1,
+    "dal": 0
+   }
+  },
+  "rows": [
+   {
+    "belt": "Green",
+    "id": "S0040L01U2",
+    "target": "wnest ti ddechrau cofio?",
+    "known": "did you start to remember?",
+    "exact": [
+     "build S0039L01B01 \"wnest ti ddechrau cofio\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0040L01U3",
+    "target": "wnest ti ddechrau trio?",
+    "known": "did you start to try?",
+    "exact": [
+     "build S0039L01B05 \"wnest ti ddechrau trio\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0040L01U4",
+    "target": "wnest ti ddechrau wythnos yn ôl?",
+    "known": "did you start a week ago?",
+    "exact": [
+     "seed S0039 \"wnest ti ddechrau wythnos yn ôl\"",
+     "use S0039L02U01 \"wnest ti ddechrau wythnos yn ôl?\"",
+     "seed S0040 \"wnest ti ddechrau wythnos yn ôl?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0040L01U5",
+    "target": "wnest ti ddechrau gwella?",
+    "known": "did you start to improve?",
+    "exact": [
+     "build S0039L01B02 \"wnest ti ddechrau gwella\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0043L01U5",
+    "target": "gallet ti ddweud rhywbeth arall",
+    "known": "you could say something else",
+    "exact": [],
+    "near": [
+     "build S0044L01B05 \"allet ti ddweud rhywbeth arall?\""
+    ],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0044L01U1",
+    "target": "allet ti ddweud rhywbeth?",
+    "known": "could you say something?",
+    "exact": [],
+    "near": [
+     "build S0043L01B06 \"gallet ti ddweud rhywbeth\""
+    ],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0044L01U3",
+    "target": "allet ti ddweud rhywbeth yn Gymraeg?",
+    "known": "could you say something in Welsh?",
+    "exact": [],
+    "near": [
+     "seed S0043 \"gallet ti ddweud rhywbeth yn Gymraeg\""
+    ],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0050L01U1",
+    "target": "dw i ddim yn deall",
+    "known": "I don’t understand",
+    "exact": [
+     "build S0057L01B03 \"dw i ddim yn deall\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0052L02U2",
+    "target": "dw i’n moyn i ti siarad gyda fi",
+    "known": "I want you to speak with me",
+    "exact": [
+     "seed S0052 \"dw i’n moyn i ti siarad gyda fi\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0056L02B1",
+    "target": "gofyn i ti",
+    "known": "to ask you",
+    "exact": [
+     "lego S0056L02 \"gofyn i ti\"",
+     "lego S0219L01 \"gofyn i ti\"",
+     "lego S1208L02 \"gofyn i ti\"",
+     "component S1208L02/c \"gofyn i ti\""
+    ],
+    "near": [
+     "lego S1223L02 \"ofyn i ti\"",
+     "component S1223L02/c \"ofyn i ti\""
+    ],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0058L01B1",
+    "target": "ma fe",
+    "known": "he is",
+    "exact": [
+     "seed S0058 \"ma fe\"",
+     "lego S0058L01 \"ma fe\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0059L01B1",
+    "target": "ma fe’n moyn",
+    "known": "he wants",
+    "exact": [
+     "lego S0059L01 \"ma fe’n moyn\"",
+     "lego S1016L01 \"ma fe’n moyn\"",
+     "component S1016L01/c \"ma fe’n moyn\"",
+     "lego S1299L01 \"ma fe’n moyn\"",
+     "component S1299L01/c \"ma fe’n moyn\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Green",
+    "id": "S0073L03B1",
+    "target": "neithiwr",
+    "known": "last night",
+    "exact": [
+     "lego S0073L03 \"neithiwr\"",
+     "lego S1042L04 \"neithiwr\"",
+     "lego S1234L03 \"neithiwr\"",
+     "lego S1278L04 \"neithiwr\"",
+     "lego S1453L03 \"neithiwr\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0090L02B1",
+    "target": "yn fawr iawn",
+    "known": "very much",
+    "exact": [
+     "lego S0090L02 \"yn fawr iawn\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0100L01U1",
+    "target": "dw i’n teimlo bod dal rhaid i fi ddysgu mwy",
+    "known": "I feel that I still must learn more",
+    "exact": [],
+    "near": [],
+    "internal": null,
+    "dal": true
+   },
+   {
+    "belt": "Blue",
+    "id": "S0100L01U2",
+    "target": "dw i’n teimlo bo’ fi ’di dysgu llawer",
+    "known": "I feel that I’ve learnt a lot",
+    "exact": [
+     "seed S0100 \"dw i’n teimlo bo’ fi ’di dysgu llawer\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0107L01U1",
+    "target": "wyliest ti’r ffilm ’na ar y teledu neithiwr?",
+    "known": "did you watch that film on the television last night?",
+    "exact": [
+     "seed S0107 \"wyliest ti’r ffilm ’na ar y teledu neithiwr?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0111L01U1",
+    "target": "byddai’n well ’da fi ddarllen y llyfr ’na",
+    "known": "I’d rather read that book",
+    "exact": [
+     "seed S0111 \"byddai’n well ’da fi ddarllen y llyfr ’na\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0112L01U1",
+    "target": "bore ’fory",
+    "known": "tomorrow morning",
+    "exact": [
+     "lego S1155L04 \"bore ’fory\"",
+     "component S1155L04/c \"bore ’fory\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0116L01U1",
+    "target": "neb",
+    "known": "nobody",
+    "exact": [
+     "lego S0116L01 \"neb\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0116L01U2",
+    "target": "weles i neb",
+    "known": "I saw nobody",
+    "exact": [
+     "lego S1370L01 \"weles i neb\"",
+     "component S1370L01/c \"weles i neb\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0117L01B1",
+    "target": "yr un peth",
+    "known": "the same thing",
+    "exact": [
+     "lego S0117L01 \"yr un peth\"",
+     "lego S1243L03 \"yr un peth\"",
+     "component S1243L03/c \"yr un peth\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0119L01U1",
+    "target": "digon",
+    "known": "enough",
+    "exact": [
+     "lego S0119L01 \"digon\"",
+     "component S1058L04/c \"digon\"",
+     "component S1058L04C01 \"digon\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0119L02U1",
+    "target": "wyt ti’n moyn rhywbeth i yfed?",
+    "known": "do you want something to drink?",
+    "exact": [
+     "seed S1625 \"wyt ti’n moyn rhywbeth i yfed?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0122L01U2",
+    "target": "wela i di nes ymlaen",
+    "known": "I’ll see you later",
+    "exact": [
+     "use S0122L03U03 \"wela i di nes ymlaen\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0124L01U2",
+    "target": "wyt ti’n barod i fynd?",
+    "known": "are you ready to go?",
+    "exact": [
+     "build S0125L01B07 \"wyt ti’n barod i fynd?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0126L01U1",
+    "target": "mae rhai pobl yn moyn aros",
+    "known": "some people want to wait",
+    "exact": [
+     "build S0126L02B05 \"mae rhai pobl yn moyn aros\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0131L01U1",
+    "target": "mae’n bosib",
+    "known": "it’s possible",
+    "exact": [
+     "lego S0131L01 \"mae’n bosib\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0139L01B1",
+    "target": "maen nhw",
+    "known": "they are",
+    "exact": [
+     "lego S0139L01 \"maen nhw\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0139L01U5",
+    "target": "maen nhw dal yn y tŷ bwyta",
+    "known": "they’re still in the restaurant",
+    "exact": [],
+    "near": [],
+    "internal": null,
+    "dal": true
+   },
+   {
+    "belt": "Blue",
+    "id": "S0140L01B1",
+    "target": "maen nhw’n dishgwl",
+    "known": "they look",
+    "exact": [
+     "lego S0140L01 \"maen nhw’n dishgwl\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0140L01U3",
+    "target": "maen nhw’n dishgwl fel llond llaw go iawn",
+    "known": "they look like a real handful",
+    "exact": [
+     "seed S0140 \"maen nhw’n dishgwl fel llond llaw go iawn\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0140L03U4",
+    "target": "mae eich plant chi’n llond llaw go iawn",
+    "known": "your children are a real handful",
+    "exact": [
+     "build S0147L01B02 \"mae eich plant chi’n llond llaw go iawn\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0141L02U2",
+    "target": "pa mor hen yw e?",
+    "known": "how old is he?",
+    "exact": [
+     "lego S1420L03 \"pa mor hen yw e\"",
+     "component S1420L03/c \"pa mor hen yw e\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0142L01U1",
+    "target": "yr hynaf",
+    "known": "the oldest",
+    "exact": [
+     "seed S0142 \"yr hynaf\"",
+     "lego S0142L01 \"yr hynaf\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0143L01U1",
+    "target": "deg",
+    "known": "ten",
+    "exact": [
+     "seed S0143 \"deg\"",
+     "lego S0143L01 \"deg\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0144L01U1",
+    "target": "y llall",
+    "known": "the other one",
+    "exact": [
+     "seed S0144 \"y llall\"",
+     "lego S0144L01 \"y llall\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0145L01U1",
+    "target": "y ferch",
+    "known": "the girl",
+    "exact": [
+     "seed S0145 \"y ferch\"",
+     "lego S0145L01 \"y ferch\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0146L01U1",
+    "target": "pump",
+    "known": "five",
+    "exact": [
+     "seed S0146 \"pump\"",
+     "lego S0146L01 \"pump\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0148L01U1",
+    "target": "y bachgen ifanc",
+    "known": "the young boy",
+    "exact": [
+     "seed S0148 \"y bachgen ifanc\"",
+     "lego S0148L01 \"y bachgen ifanc\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Blue",
+    "id": "S0149L01U1",
+    "target": "pymtheg",
+    "known": "fifteen",
+    "exact": [
+     "seed S0149 \"pymtheg\"",
+     "lego S0149L01 \"pymtheg\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0150L02U1",
+    "target": "oes ’da chi blant eich hunain?",
+    "known": "have you got children yourselves?",
+    "exact": [
+     "seed S0150 \"oes ’da chi blant eich hunain?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0151L02U1",
+    "target": "un bachgen",
+    "known": "one boy",
+    "exact": [
+     "lego S0151L02 \"un bachgen\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0153L02U3",
+    "target": "dyna blant i chi",
+    "known": "that’s children for you",
+    "exact": [
+     "lego S0153L02 \"dyna blant i chi\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0158L01U1",
+    "target": "ein plant ni",
+    "known": "our children",
+    "exact": [
+     "lego S0158L01 \"ein plant ni\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0159L01U1",
+    "target": "merch",
+    "known": "a daughter",
+    "exact": [
+     "lego S0159L01 \"merch\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0163L01U1",
+    "target": "fel athrawes",
+    "known": "as a teacher",
+    "exact": [
+     "lego S0163L01 \"fel athrawes\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0163L01U4",
+    "target": "mae hi’n gweithio fel athrawes",
+    "known": "she works as a teacher",
+    "exact": [
+     "seed S0163 \"mae hi’n gweithio fel athrawes\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0166L01U1",
+    "target": "maen nhw’n tyfu lan mor glou, on’d ŷn nhw?",
+    "known": "they grow up so quickly, don’t they?",
+    "exact": [
+     "use S0165L02U01 \"maen nhw’n tyfu lan mor glou, on’d ŷn nhw?\"",
+     "seed S0166 \"maen nhw’n tyfu lan mor glou, on’d ŷn nhw?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0167L01U1",
+    "target": "mae’n mynd heibio",
+    "known": "it goes past",
+    "exact": [
+     "lego S0167L01 \"mae’n mynd heibio\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0178L01U1",
+    "target": "dw i’n moyn hala llai o amser yn gweithio",
+    "known": "I want to spend less time working",
+    "exact": [
+     "build S0186L01B03 \"dw i’n moyn hala llai o amser yn gweithio\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0178L01U4",
+    "target": "llai o amser",
+    "known": "less time",
+    "exact": [
+     "lego S0178L01 \"llai o amser\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0189L01U2",
+    "target": "beth sy’n mynd i ddigwydd?",
+    "known": "what’s going to happen?",
+    "exact": [
+     "lego S1012L03 \"beth sy’n mynd i ddigwydd\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0194L01U1",
+    "target": "do’n ni ddim yn gwybod",
+    "known": "we didn’t know",
+    "exact": [
+     "lego S0194L01 \"do’n ni ddim yn gwybod\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0209L01U4",
+    "target": "dylen ni aros amdanyn nhw",
+    "known": "we should wait for them",
+    "exact": [
+     "build S0210L01B01 \"dylen ni aros amdanyn nhw\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0212L02U1",
+    "target": "dishgled o de",
+    "known": "a cup of tea",
+    "exact": [
+     "lego S0212L02 \"dishgled o de\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0213L01U1",
+    "target": "ga i nôl rhywbeth i chi?",
+    "known": "can I get you something?",
+    "exact": [
+     "lego S0213L01 \"ga i nôl rhywbeth i chi?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0215L02U1",
+    "target": "llaeth gyda’ch coffi",
+    "known": "milk with your coffee",
+    "exact": [
+     "lego S0215L02 \"llaeth gyda’ch coffi\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0215L02U3",
+    "target": "o’ch chi’n moyn llaeth gyda’ch coffi",
+    "known": "you wanted milk with your coffee",
+    "exact": [
+     "seed S0215 \"o’ch chi’n moyn llaeth gyda’ch coffi\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0218L03U4",
+    "target": "yn gynnar yn y bore",
+    "known": "early in the morning",
+    "exact": [
+     "lego S0218L03 \"yn gynnar yn y bore\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0220L02U4",
+    "target": "rhywbryd",
+    "known": "sometime",
+    "exact": [
+     "lego S0220L02 \"rhywbryd\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0222L01U5",
+    "target": "dylet ti deimlo",
+    "known": "you should feel",
+    "exact": [
+     "lego S0222L01 \"dylet ti deimlo\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0223L01U4",
+    "target": "balch ohonot ti dy hunan",
+    "known": "proud of yourself",
+    "exact": [
+     "lego S0223L01 \"balch ohonot ti dy hunan\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0224L02U1",
+    "target": "dyna y peth gorau i’w wneud",
+    "known": "that’s the best thing to do",
+    "exact": [],
+    "near": [
+     "build S0225L01B07 \"dyna’r peth gorau i’w wneud\"",
+     "build S0227L02B05 \"dyna’r peth gorau i’w wneud\""
+    ],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0229L01U4",
+    "target": "ti’n cerdded i’r ysgol",
+    "known": "you walk to school",
+    "exact": [
+     "build S0230L01B04 \"ti’n cerdded i’r ysgol\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0230L03U1",
+    "target": "bydd yn ofalus",
+    "known": "be careful",
+    "exact": [
+     "lego S0230L03 \"bydd yn ofalus\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0231L01U1",
+    "target": "paid trio",
+    "known": "don’t try",
+    "exact": [
+     "lego S0231L01 \"paid trio\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0232L01U1",
+    "target": "dw i wastad yn hapus i siarad Cymraeg",
+    "known": "I’m always happy to speak Welsh",
+    "exact": [
+     "seed S0232 \"dw i wastad yn hapus i siarad Cymraeg\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0235L02U1",
+    "target": "fydden i ddim yn gwneud hynny",
+    "known": "I wouldn’t do that",
+    "exact": [
+     "lego S0235L02 \"fydden i ddim yn gwneud hynny\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0242L02U1",
+    "target": "be’ fyddet ti’n dweud?",
+    "known": "what would you say?",
+    "exact": [
+     "lego S0242L02 \"be’ fyddet ti’n dweud?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0245L01U1",
+    "target": "awn ni gytre?",
+    "known": "shall we go home?",
+    "exact": [
+     "seed S0245 \"awn ni gytre?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0251L01U1",
+    "target": "cyn gynted â phosib",
+    "known": "as soon as possible",
+    "exact": [
+     "lego S0251L01 \"cyn gynted â phosib\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0255L01U1",
+    "target": "dyna be’ ddwedest ti",
+    "known": "that’s what you said",
+    "exact": [
+     "use S0153L02U02 \"dyna be’ ddwedest ti\"",
+     "seed S0255 \"dyna be’ ddwedest ti\"",
+     "lego S0255L01 \"dyna be’ ddwedest ti\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0258L01U1",
+    "target": "cyn i chi fynd",
+    "known": "before you go",
+    "exact": [
+     "lego S0258L01 \"cyn i chi fynd\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0276L03U1",
+    "target": "wnaeth hi anghofio rhif fy ystafell",
+    "known": "she forgot my room number",
+    "exact": [
+     "build S1464L04B01 \"wnaeth hi anghofio rhif fy ystafell\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0276L03U3",
+    "target": "wnaeth hi anghofio neithiwr",
+    "known": "she forgot last night",
+    "exact": [
+     "build S1464L04B03 \"wnaeth hi anghofio neithiwr\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0277L03U1",
+    "target": "gofynna i iddi hi",
+    "known": "I will ask her",
+    "exact": [
+     "lego S1177L01 \"gofynna i iddi hi\"",
+     "component S1177L01/c \"gofynna i iddi hi\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0278L02U1",
+    "target": "gad i fi ei dwlid e",
+    "known": "let me throw it",
+    "exact": [
+     "build S1466L02B01 \"gad i fi ei dwlid e\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0278L02U4",
+    "target": "dw i’n moyn ei dwlid e",
+    "known": "I want to throw it",
+    "exact": [
+     "build S1466L02B03 \"dw i’n moyn ei dwlid e\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Purple",
+    "id": "S0279L04U3",
+    "target": "nag ŷn ni’n gallu dod",
+    "known": "that we can’t come",
+    "exact": [
+     "build S1469L04B01 \"nag ŷn ni’n gallu dod\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0284L01U5",
+    "target": "dyw e ddim yn dost",
+    "known": "he’s not ill",
+    "exact": [
+     "build S0286L04B03 \"dyw e ddim yn dost\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0284L02U3",
+    "target": "ers ail ddiwrnod y gwyliau",
+    "known": "since the second day of the holidays",
+    "exact": [
+     "build S0284L05B04 \"ers ail ddiwrnod y gwyliau\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0284L03U1",
+    "target": "ma fe wedi bod yn dost",
+    "known": "he’s been ill",
+    "exact": [
+     "build S0284L01B04 \"ma fe wedi bod yn dost\"",
+     "build S1477L02B01 \"ma fe wedi bod yn dost\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0285L02U2",
+    "target": "dyna oedd y lleiaf",
+    "known": "that was the least",
+    "exact": [
+     "build S0285L03B04 \"dyna oedd y lleiaf\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0285L03U1",
+    "target": "dyna’r lleiaf",
+    "known": "that’s the least",
+    "exact": [
+     "lego S1479L01 \"dyna’r lleiaf\"",
+     "component S1479L01/c \"dyna’r lleiaf\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0285L03U2",
+    "target": "dyna’r lleiaf dw i’n moyn",
+    "known": "that’s the least I want",
+    "exact": [
+     "build S1479L01B03 \"dyna’r lleiaf dw i’n moyn\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0286L03U1",
+    "target": "ta beth, dyw e ddim yn bell",
+    "known": "anyway, it’s not far",
+    "exact": [
+     "build S0286L01B04 \"ta beth, dyw e ddim yn bell\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0286L04U3",
+    "target": "dyw e ddim yn bell",
+    "known": "it’s not far",
+    "exact": [
+     "build S0286L01B02 \"dyw e ddim yn bell\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0289L01U1",
+    "target": "dw i’n moyn her",
+    "known": "I want a challenge",
+    "exact": [
+     "use S1484L02U05 \"dw i’n moyn her\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0290L07U1",
+    "target": "llygaid crac",
+    "known": "angry eyes",
+    "exact": [
+     "lego S0290L07 \"llygaid crac\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0292L03U1",
+    "target": "dishgled o de",
+    "known": "a cup of tea",
+    "exact": [
+     "lego S0212L02 \"dishgled o de\""
+    ],
+    "near": [],
+    "internal": "S0212L02U1 \"dishgled o de\"",
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0292L03U2",
+    "target": "dishgled o goffi",
+    "known": "a cup of coffee",
+    "exact": [
+     "build S0292L06B03 \"dishgled o goffi\"",
+     "lego S1623L01 \"dishgled o goffi\"",
+     "component S1623L01/c \"dishgled o goffi\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0292L03U3",
+    "target": "dw i’n moyn dishgled o de",
+    "known": "I want a cup of tea",
+    "exact": [
+     "build S0212L02B04 \"dw i’n moyn dishgled o de\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0293L01U3",
+    "target": "pa un fydd i fi?",
+    "known": "which one will be for me?",
+    "exact": [
+     "build S0294L01B02 \"pa un fydd i fi?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0293L04U1",
+    "target": "rhywbeth diddorol",
+    "known": "something interesting",
+    "exact": [
+     "build S0032L02B07 \"rhywbeth diddorol\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0295L01U5",
+    "target": "beth sy’n dod gyntaf?",
+    "known": "what comes first?",
+    "exact": [
+     "build S0295L02B01 \"beth sy’n dod gyntaf?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0295L02U4",
+    "target": "y diwrnod cyntaf",
+    "known": "the first day",
+    "exact": [
+     "component S1514L03/c \"y diwrnod cyntaf\"",
+     "component S1514L03C02 \"y diwrnod cyntaf\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0296L03U3",
+    "target": "achos mae wir ots",
+    "known": "because it really matters",
+    "exact": [
+     "build S1496L04B03 \"achos mae wir ots\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0298L02U2",
+    "target": "ar ei ben ei hunan draw fanco",
+    "known": "alone over there",
+    "exact": [
+     "build S1498L02B02 \"ar ei ben ei hunan draw fanco\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0298L05U1",
+    "target": "tu fewn i’r siop",
+    "known": "inside the shop",
+    "exact": [
+     "build S1498L04B01 \"tu fewn i’r siop\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0302L03U1",
+    "target": "troi i’r chwith",
+    "known": "to turn left",
+    "exact": [
+     "build S0302L04B01 \"troi i’r chwith\"",
+     "lego S1359L03 \"troi i’r chwith\"",
+     "component S1359L03/c \"troi i’r chwith\"",
+     "lego S1395L02 \"troi i’r chwith\"",
+     "component S1395L02/c \"troi i’r chwith\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0303L02U1",
+    "target": "ond fy un i yw hwnna",
+    "known": "but that one’s mine",
+    "exact": [
+     "build S1503L05B03 \"ond fy un i yw hwnna\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0303L03U1",
+    "target": "mae’n gas ’da fi drafferth",
+    "known": "I hate trouble",
+    "exact": [
+     "build S0303L04B03 \"mae’n gas ’da fi drafferth\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0304L01U1",
+    "target": "dw i’n moyn rhedeg",
+    "known": "I want to run",
+    "exact": [
+     "build S1353L02B02 \"dw i’n moyn rhedeg\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0305L03U2",
+    "target": "ŷch chi’n byw ffor’ hyn?",
+    "known": "do you live around here?",
+    "exact": [],
+    "near": [],
+    "internal": "S0305L02U5 \"ŷch chi’n byw ffor’ hyn?\"",
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0305L05U3",
+    "target": "symud i’r ddinas",
+    "known": "to move to the city",
+    "exact": [
+     "build S0305L06B02 \"symud i’r ddinas\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0307L02U2",
+    "target": "rhywle ffor’ hyn",
+    "known": "somewhere around here",
+    "exact": [
+     "build S1510L03B01 \"rhywle ffor’ hyn\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0307L02U5",
+    "target": "rhywle diogel",
+    "known": "somewhere safe",
+    "exact": [
+     "build S0307L03B02 \"rhywle diogel\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0307L04U1",
+    "target": "mae hi ’di mynd",
+    "known": "she has gone",
+    "exact": [
+     "lego S1510L01 \"mae hi ’di mynd\"",
+     "component S1510L01/c \"mae hi ’di mynd\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0309L05U1",
+    "target": "ar agor",
+    "known": "open",
+    "exact": [
+     "lego S0309L05 \"ar agor\"",
+     "component S1512L02/c \"ar agor\"",
+     "component S1512L02C03 \"ar agor\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0310L04U3",
+    "target": "lan a lawr",
+    "known": "up and down",
+    "exact": [],
+    "near": [],
+    "internal": "S0310L03U5 \"lan a lawr\"",
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0311L02U3",
+    "target": "ar y diwrnod cyntaf",
+    "known": "on the first day",
+    "exact": [
+     "lego S1514L03 \"ar y diwrnod cyntaf\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0311L03U3",
+    "target": "ffeindies i’r siop",
+    "known": "I found the shop",
+    "exact": [
+     "build S1514L01B01 \"ffeindies i’r siop\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0312L01U1",
+    "target": "y ddau ohonyn nhw",
+    "known": "both of them",
+    "exact": [
+     "lego S0312L01 \"y ddau ohonyn nhw\"",
+     "lego S1516L01 \"y ddau ohonyn nhw\"",
+     "component S1516L01/c \"y ddau ohonyn nhw\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0312L02U5",
+    "target": "daeth y ddau ohonyn nhw",
+    "known": "they both came",
+    "exact": [],
+    "near": [],
+    "internal": "S0312L01U2 \"daeth y ddau ohonyn nhw\"",
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0312L03U2",
+    "target": "byw ar eu pennau eu hunain",
+    "known": "to live on their own",
+    "exact": [
+     "build S1516L03B02 \"byw ar eu pennau eu hunain\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0312L04U4",
+    "target": "gadewon nhw gyda’i gilydd",
+    "known": "they left together",
+    "exact": [
+     "build S0312L05B02 \"gadewon nhw gyda’i gilydd\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0313L02U2",
+    "target": "fy hunan",
+    "known": "myself",
+    "exact": [
+     "lego S0313L02 \"fy hunan\"",
+     "lego S1518L03 \"fy hunan\"",
+     "component S1518L03/c \"fy hunan\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0313L04U1",
+    "target": "yr un peth",
+    "known": "the same thing",
+    "exact": [
+     "lego S0117L01 \"yr un peth\"",
+     "lego S1243L03 \"yr un peth\"",
+     "component S1243L03/c \"yr un peth\""
+    ],
+    "near": [],
+    "internal": "S0117L01B1 \"yr un peth\"",
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0316L01U1",
+    "target": "dw i’n ofni",
+    "known": "I’m afraid",
+    "exact": [
+     "lego S1183L01 \"dw i’n ofni\"",
+     "component S1183L01/c \"dw i’n ofni\"",
+     "lego S1521L01 \"dw i’n ofni\"",
+     "component S1521L01/c \"dw i’n ofni\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0317L04U1",
+    "target": "dweud y gwir",
+    "known": "to tell the truth",
+    "exact": [
+     "lego S1522L04 \"dweud y gwir\"",
+     "component S1522L04/c \"dweud y gwir\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0317L05U5",
+    "target": "esgus twp",
+    "known": "a stupid excuse",
+    "exact": [],
+    "near": [],
+    "internal": "S0317L03U3 \"esgus twp\"",
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0318L02U5",
+    "target": "na i dy alw di heno",
+    "known": "I’ll call you tonight",
+    "exact": [
+     "build S1524L02B03 \"na i dy alw di heno\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0318L03U1",
+    "target": "pedair munud",
+    "known": "four minutes",
+    "exact": [
+     "lego S0318L03 \"pedair munud\"",
+     "lego S1524L06 \"pedair munud\"",
+     "component S1524L06/c \"pedair munud\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0318L04U4",
+    "target": "mhen tair munud",
+    "known": "in three minutes",
+    "exact": [
+     "build S0318L05B03 \"mhen tair munud\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0319L01U4",
+    "target": "dw i’n cael hi’n ddiddorol",
+    "known": "I find it interesting",
+    "exact": [
+     "build S1526L01B02 \"dw i’n cael hi’n ddiddorol\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0319L02U2",
+    "target": "anodd credu",
+    "known": "hard to believe",
+    "exact": [
+     "lego S0319L02 \"anodd credu\"",
+     "lego S1526L02 \"anodd credu\"",
+     "component S1526L02/c \"anodd credu\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0319L03U1",
+    "target": "dyfalu",
+    "known": "to guess",
+    "exact": [
+     "lego S0319L03 \"dyfalu\"",
+     "lego S1012L02 \"dyfalu\"",
+     "lego S1526L04 \"dyfalu\"",
+     "lego S1527L01 \"dyfalu\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0319L06U1",
+    "target": "stori doniol",
+    "known": "a funny story",
+    "exact": [],
+    "near": [],
+    "internal": "S0319L04U3 \"stori ddoniol\"",
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0320L01U1",
+    "target": "mwy na thebyg",
+    "known": "probably",
+    "exact": [
+     "lego S0320L01 \"mwy na thebyg\"",
+     "lego S1528L01 \"mwy na thebyg\"",
+     "component S1528L01/c \"mwy na thebyg\"",
+     "lego S1613L01 \"mwy na thebyg\"",
+     "component S1613L01/c \"mwy na thebyg\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0322L05U1",
+    "target": "ennill y gêm",
+    "known": "to win the game",
+    "exact": [
+     "build S0322L01B01 \"ennill y gêm\"",
+     "build S1531L04B01 \"ennill y gêm\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0323L01U1",
+    "target": "pob gair",
+    "known": "every word",
+    "exact": [
+     "lego S0323L01 \"pob gair\""
+    ],
+    "near": [
+     "lego S1533L03 \"bob gair\"",
+     "component S1533L03/c \"bob gair\""
+    ],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0323L03U3",
+    "target": "gwrando ar bob gair",
+    "known": "to listen to every word",
+    "exact": [
+     "build S0323L01B02 \"gwrando ar bob gair\"",
+     "build S1533L03B01 \"gwrando ar bob gair\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0324L01U1",
+    "target": "addewid",
+    "known": "a promise",
+    "exact": [
+     "lego S0324L01 \"addewid\"",
+     "lego S1535L02 \"addewid\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0324L05U2",
+    "target": "y swydd anghywir",
+    "known": "the wrong job",
+    "exact": [
+     "build S0324L02B02 \"y swydd anghywir\"",
+     "lego S1535L05 \"y swydd anghywir\"",
+     "component S1535L05/c \"y swydd anghywir\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0327L01U1",
+    "target": "sdim ots ’da fi",
+    "known": "I don’t mind",
+    "exact": [
+     "lego S0327L01 \"sdim ots ’da fi\"",
+     "lego S1048L01 \"sdim ots ’da fi\"",
+     "component S1048L01/c \"sdim ots ’da fi\"",
+     "lego S1155L01 \"sdim ots ’da fi\"",
+     "component S1155L01/c \"sdim ots ’da fi\"",
+     "lego S1191L01 \"sdim ots ’da fi\"",
+     "component S1191L01/c \"sdim ots ’da fi\"",
+     "lego S1540L01 \"sdim ots ’da fi\"",
+     "component S1540L01/c \"sdim ots ’da fi\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0330L01U1",
+    "target": "dy dro di",
+    "known": "your turn",
+    "exact": [
+     "lego S0330L01 \"dy dro di\"",
+     "lego S1545L01 \"dy dro di\"",
+     "component S1545L01/c \"dy dro di\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0330L01U2",
+    "target": "dy dro di nawr",
+    "known": "your turn now",
+    "exact": [
+     "build S1545L01B01 \"dy dro di nawr\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0330L03U1",
+    "target": "dillad glân",
+    "known": "clean clothes",
+    "exact": [
+     "lego S0330L03 \"dillad glân\"",
+     "lego S1545L03 \"dillad glân\"",
+     "component S1545L03/c \"dillad glân\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0330L04U1",
+    "target": "lan stâr",
+    "known": "upstairs",
+    "exact": [
+     "lego S0330L04 \"lan stâr\"",
+     "lego S1545L04 \"lan stâr\"",
+     "component S1545L04/c \"lan stâr\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Brown",
+    "id": "S0333L03U1",
+    "target": "eglwys fach",
+    "known": "a small church",
+    "exact": [
+     "lego S0333L03 \"eglwys fach\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Black",
+    "id": "S1489L02U2",
+    "target": "dishgled gryf o goffi os gwelwch yn dda",
+    "known": "a strong cup of coffee please",
+    "exact": [
+     "build S1489L03B01 \"dishgled gryf o goffi os gwelwch yn dda\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Black",
+    "id": "S1650L01U1",
+    "target": "esgusodwch fi, ŷch chi’n moyn mynd nawr?",
+    "known": "excuse me, do you want to go now?",
+    "exact": [],
+    "near": [],
+    "internal": "S1643L01U1 \"esgusodwch fi, ŷch chi’n moyn mynd nawr?\"",
+    "dal": false
+   },
+   {
+    "belt": "Black",
+    "id": "S1651L01U1",
+    "target": "esgusodwch fi, be’ ŷch chi’n meddwl?",
+    "known": "excuse me, what do you think?",
+    "exact": [
+     "seed S1651 \"esgusodwch fi, be’ ŷch chi’n meddwl?\"",
+     "lego S1651L01 \"esgusodwch fi, be’ ŷch chi’n meddwl?\"",
+     "component S1651L01/c \"esgusodwch fi, be’ ŷch chi’n meddwl?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   },
+   {
+    "belt": "Black",
+    "id": "S1652L01U1",
+    "target": "esgusodwch fi, be’ ŷch chi angen?",
+    "known": "excuse me, what do you need?",
+    "exact": [
+     "seed S1652 \"esgusodwch fi, be’ ŷch chi angen?\"",
+     "lego S1652L01 \"esgusodwch fi, be’ ŷch chi angen?\"",
+     "component S1652L01/c \"esgusodwch fi, be’ ŷch chi angen?\""
+    ],
+    "near": [],
+    "internal": null,
+    "dal": false
+   }
+  ]
+ }
+}
