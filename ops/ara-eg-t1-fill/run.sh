@@ -3,6 +3,7 @@
 # cumulative); EL Turbo bills <=1 credit/char, so this can never pass 150,000 credits. Any refusal (402 or other) STOPS — no
 # retry, no wait-for-tomorrow. 500-text first slice, then the rest, then the link pass, then wake the job.
 cd "$(dirname "$0")/../.."
+export RETRY_TRANSIENT=1   # 429/502/503/504 say nothing was rendered: wait and re-send; 402 and every other 4xx stay final
 T=tools/audio/ara-eg-t1-fill.cjs; CAP=176119
 if node $T fill --parallel 3 --gap-ms 0 --limit 500 --max-chars $CAP && node $T fill --parallel 3 --gap-ms 0 --max-chars $CAP; then R="fill finished"; else R="fill STOPPED: $(tail -1 ~/ssi-evidence/ssi-dashboard-v7/tools/audio/ara-eg-t1-fill/render.jsonl.refused | cut -c1-250)"; fi
 node $T link --batch 500 && L="linked" || L="link FAILED"
