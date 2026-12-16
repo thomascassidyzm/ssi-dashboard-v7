@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0305L05",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "swydd",
+ "known": "job",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0324L02",
+  "target": "swydd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "swydd",
+   "known": "job",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "swydd newydd",
+   "known": "a new job",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio swydd yn y ddinas",
+   "known": "I want a job in the city",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae gen i swydd newydd",
+   "known": "I’ve got a new job",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am swydd",
+   "known": "I’m looking for a job",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

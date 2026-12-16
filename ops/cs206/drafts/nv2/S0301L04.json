@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0301L04",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "nad wyt ti'n medru",
+ "known": "that you can't",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n gwybod nad wyt ti'n medru dod",
+   "known": "I know that you can't come",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n siŵr nad wyt ti'n medru gweld",
+   "known": "I'm sure that you can't see",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n deud nad wyt ti'n medru chwarae",
+   "known": "she says that you can't play",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os nad wyt ti'n medru dod, galw fi",
+   "known": "if you can't come, call me",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gweld nad wyt ti'n medru aros",
+   "known": "I see that you can't stay",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n biti nad wyt ti'n medru aros",
+   "known": "it's a pity that you can't stay",
+   "fails": [
+    "untaught: biti"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n deall nad wyt ti'n medru helpu",
+   "known": "I understand that you can't help",
+   "fails": [
+    "untaught: deall"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

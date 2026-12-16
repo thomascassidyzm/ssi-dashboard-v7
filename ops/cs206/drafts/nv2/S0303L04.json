@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0303L04",
+ "seed": 303,
+ "belt": "Brown",
+ "target": "eu cyfrif nhw",
+ "known": "count them",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1530L02",
+  "target": "cyfri nhw"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0304L01B05",
+   "from": "S0304L01",
+   "target": "os byddi di wedi medru eu cyfrif nhw",
+   "known": "if you'll have been able to count them"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "eu cyfrif nhw",
+   "known": "count them",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "fedri di eu cyfrif nhw?",
+   "known": "can you count them?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di eu cyfrif nhw",
+   "known": "I’ve counted them",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gadewch i mi eu cyfrif nhw",
+   "known": "let me count them",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio eu cyfrif nhw",
+   "known": "I want to count them",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

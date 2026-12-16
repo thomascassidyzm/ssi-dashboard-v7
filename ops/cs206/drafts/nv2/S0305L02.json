@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0305L02",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "na fyddai fo'n",
+ "known": "that he wouldn't",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dwedodd o na fyddai fo'n dod",
+   "known": "he said that he wouldn't come",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n gwybod na fyddai fo'n aros",
+   "known": "I knew that he wouldn't wait",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaeth o addewid na fyddai fo'n mynd",
+   "known": "he made a promise that he wouldn't go",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n meddwl na fyddai fo'n ennill",
+   "known": "I thought that he wouldn't win",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n siŵr na fyddai fo'n anghofio",
+   "known": "I was sure that he wouldn't forget",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dwedodd o wrtha i na fyddai fo'n hwyr",
+   "known": "he told me that he wouldn't be late",
+   "fails": [
+    "untaught: hwyr"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
