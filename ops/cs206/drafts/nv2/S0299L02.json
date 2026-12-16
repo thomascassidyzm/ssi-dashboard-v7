@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0299L02",
+ "seed": 299,
+ "belt": "Brown",
+ "target": "cytuno",
+ "known": "agree",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0317L02",
+  "target": "cytuno"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "cytuno",
+   "known": "agree",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cytuno",
+   "known": "I agree",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn cytuno",
+   "known": "I don’t agree",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n cytuno?",
+   "known": "do you agree?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n cytuno efo chdi",
+   "known": "we agree with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0299L05",
+ "seed": 299,
+ "belt": "Brown",
+ "target": "gwir",
+ "known": "truth",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0317L04",
+  "target": "gwir"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1071L03B01",
+   "from": "S1071L03",
+   "target": "y gwir rŵan",
+   "known": "the truth now"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1071L03U01",
+   "from": "S1071L03",
+   "target": "y gwir? dw i ddim yn siŵr",
+   "known": "the truth? I’m not sure"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna’r gwir",
+   "known": "that’s the truth",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gwybod y gwir",
+   "known": "I want to know the truth",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio deud y gwir",
+   "known": "I want to tell the truth",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

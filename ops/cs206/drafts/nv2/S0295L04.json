@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0295L04",
+ "seed": 295,
+ "belt": "Brown",
+ "target": "yn cael",
+ "known": "having",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0313L03",
+  "target": "yn cael"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1518L04B04",
+   "from": "S1518L04",
+   "target": "yn cael tŷ perffaith",
+   "known": "having a perfect house"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1518L04U05",
+   "from": "S1518L04",
+   "target": "pam maen nhw dal yn cael saib?",
+   "known": "why are they still having a rest?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dan ni yn cael panad",
+   "known": "we’re having a cuppa",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni yn cael amser da",
+   "known": "we’re having a good time",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i yn cael problem",
+   "known": "I’m having a problem",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n cael amser da",
+   "known": "I’m having a good time",
+   "fails": [
+    "does not contain the LEGO \"yn cael\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw yn cael babi",
+   "known": "they’re having a baby",
+   "fails": [
+    "untaught: babi"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

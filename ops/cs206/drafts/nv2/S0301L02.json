@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0301L02",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "anodd",
+ "known": "hard",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1066L02B04",
+   "from": "S1066L02",
+   "target": "anodd cofio",
+   "known": "difficult to remember"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1066L02U03",
+   "from": "S1066L02",
+   "target": "mae’n ddrwg gen i, ond dw i ddim yn anodd",
+   "known": "I’m sorry, but I’m not difficult"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "anodd",
+   "known": "hard",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ydy o'n anodd?",
+   "known": "is it hard?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae Cymraeg yn anodd",
+   "known": "Welsh is hard",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae'n anodd",
+   "known": "it's hard",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

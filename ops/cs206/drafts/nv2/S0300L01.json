@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0300L01",
+ "seed": 300,
+ "belt": "Brown",
+ "target": "galw",
+ "known": "call",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0301L02B06",
+   "from": "S0301L02",
+   "target": "oeddan ni angen galw rhywun",
+   "known": "we needed to call someone"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "galw",
+   "known": "call",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i angen galw fy mam",
+   "known": "I need to call my mother",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio galw",
+   "known": "I want to call",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di galw",
+   "known": "I’ve called",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
