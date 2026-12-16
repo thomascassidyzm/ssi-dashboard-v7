@@ -1,0 +1,140 @@
+{
+ "lego_id": "S0139L01",
+ "seed": 139,
+ "belt": "Blue",
+ "target": "maen nhw",
+ "known": "they are",
+ "build": 1,
+ "use": 0,
+ "needB": 2,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0139L01",
+  "target": "maen nhw"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "maen nhw",
+   "known": "they are",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "build",
+   "target": "maen nhw wedi dechrau",
+   "known": "they have started",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw angen ymarfer",
+   "known": "they need to practise",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw newydd ddechrau dysgu Cymraeg",
+   "known": "they’ve just started to learn Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw angen gwybod",
+   "known": "they need to know",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw wedi mynd mas",
+   "known": "they’ve gone out",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw dal yn y tŷ bwyta",
+   "known": "they’re still in the restaurant",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "build",
+   "target": "maen nhw’n hapus",
+   "known": "they are happy",
+   "fails": [
+    "does not contain the LEGO \"maen nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n siarad Cymraeg",
+   "known": "they speak Welsh",
+   "fails": [
+    "does not contain the LEGO \"maen nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n moyn mynd",
+   "known": "they want to go",
+   "fails": [
+    "does not contain the LEGO \"maen nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n barod",
+   "known": "they are ready",
+   "fails": [
+    "does not contain the LEGO \"maen nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n dysgu Cymraeg",
+   "known": "they are learning Welsh",
+   "fails": [
+    "does not contain the LEGO \"maen nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n aros am fy nhad",
+   "known": "they are waiting for my father",
+   "fails": [
+    "does not contain the LEGO \"maen nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n gwylio’r pêl-droed",
+   "known": "they are watching the football",
+   "fails": [
+    "does not contain the LEGO \"maen nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw wedi dysgu llawer",
+   "known": "they’ve learnt a lot",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"maen nhw wedi dysgu llawer\" = \"they’ve learnt a lot\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

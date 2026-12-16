@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0138L02",
+ "seed": 138,
+ "belt": "Blue",
+ "target": "ifê eich plant chi yw rheina?",
+ "known": "are those your children?",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ifê eich plant chi yw rheina gyda fy nhad?",
+   "known": "are those your children with my father?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ifê eich plant chi yw rheina gyda dy chwaer di?",
+   "known": "are those your children with your sister?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ifê eich plant chi yw rheina nawr?",
+   "known": "are those your children now?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ifê eich plant chi yw rheina yn y tŷ?",
+   "known": "are those your children in the house?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ifê eich plant chi yw rheina ar y penwythnos?",
+   "known": "are those your children at the weekend?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, ifê eich plant chi yw rheina?",
+   "known": "excuse me, are those your children?",
+   "fails": [
+    "untaught: esgusodwch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ifê eich plant chi yw rheina mas fan’na?",
+   "known": "are those your children out there?",
+   "fails": [
+    "untaught: fan"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

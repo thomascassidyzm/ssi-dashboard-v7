@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0119L02",
+ "seed": 119,
+ "belt": "Blue",
+ "target": "yfed",
+ "known": "to drink",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0119L02",
+  "target": "yfed"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0120L01B07",
+   "from": "S0120L01",
+   "target": "dw i’n moyn digon i yfed",
+   "known": "I want enough to drink"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0120L01B06",
+   "from": "S0120L01",
+   "target": "dw i ddim yn moyn yfed hynny",
+   "known": "I don’t want to drink that"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0137L01U21",
+   "from": "S0137L01",
+   "target": "weles i beth oedd e’n moyn yfed",
+   "known": "I saw what he wanted to drink"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn rhywbeth i yfed?",
+   "known": "do you want something to drink?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i angen yfed gwydred o ddŵr",
+   "known": "I need to drink a glass of water",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn yfed rhywbeth",
+   "known": "I want to drink something",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n moyn yfed rhywbeth\" = \"I want to drink something\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

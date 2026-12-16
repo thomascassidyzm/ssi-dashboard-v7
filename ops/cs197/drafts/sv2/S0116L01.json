@@ -1,0 +1,88 @@
+{
+ "lego_id": "S0116L01",
+ "seed": 116,
+ "belt": "Blue",
+ "target": "neb",
+ "known": "nobody",
+ "build": 5,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0117L01",
+  "target": "neb"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "neb",
+   "known": "nobody",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "weles i neb",
+   "known": "I saw nobody",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "neb arall",
+   "known": "nobody else",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "does neb yn moyn aros",
+   "known": "nobody wants to wait",
+   "fails": [
+    "untaught: does aros"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "does neb yn gwybod",
+   "known": "nobody knows",
+   "fails": [
+    "untaught: does"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "does neb yn siarad Cymraeg gyda fi",
+   "known": "nobody speaks Welsh with me",
+   "fails": [
+    "untaught: does"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "does neb yn moyn gwylio’r pêl-droed",
+   "known": "nobody wants to watch the football",
+   "fails": [
+    "untaught: does"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn nabod neb",
+   "known": "I don’t know anybody",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i ddim yn nabod neb\" = \"I don’t know anybody\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

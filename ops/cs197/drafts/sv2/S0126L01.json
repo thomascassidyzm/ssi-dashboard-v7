@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0126L01",
+ "seed": 126,
+ "belt": "Blue",
+ "target": "rhai pobl",
+ "known": "some people",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn moyn aros",
+   "known": "some people want to wait",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn siarad Cymraeg",
+   "known": "some people speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn hoffi’r pêl-droed",
+   "known": "some people like the football",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn dysgu’n eitha’ clou",
+   "known": "some people learn fairly quickly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n nabod rhai pobl sy’n siarad Cymraeg",
+   "known": "I know some people who speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae rhai pobl yn gwneud gormod",
+   "known": "some people do too much",
+   "fails": [
+    "untaught: gormod"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae rhai pobl yn gwneud gormod\" = \"some people do too much\": untaught: gormod"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

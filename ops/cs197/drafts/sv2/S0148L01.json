@@ -1,0 +1,66 @@
+{
+ "lego_id": "S0148L01",
+ "seed": 148,
+ "belt": "Blue",
+ "target": "y bachgen ifanc",
+ "known": "the young boy",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y bachgen ifanc",
+   "known": "the young boy",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "y bachgen ifanc sy’n siarad Cymraeg",
+   "known": "the young boy who speaks Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "weles i y bachgen ifanc ddoe",
+   "known": "I saw the young boy yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y bachgen ifanc sy’n moyn mynd",
+   "known": "the young boy who wants to go",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "y bachgen ifanc yna",
+   "known": "that young boy",
+   "fails": [
+    "untaught: yna"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n nabod y bachgen ifanc yna",
+   "known": "I know that young boy",
+   "fails": [
+    "untaught: yna"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

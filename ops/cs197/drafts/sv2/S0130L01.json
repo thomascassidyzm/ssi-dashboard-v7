@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0130L01",
+ "seed": 130,
+ "belt": "Blue",
+ "target": "clywes i bo’ ti’n mynd i",
+ "known": "I heard that you were going to",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0130L01",
+  "target": "clywes i bo’ ti’n mynd i"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "clywes i bo’ ti’n mynd i ddarllen y llyfr ’ma",
+   "known": "I heard that you were going to read this book",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "clywes i bo’ ti’n mynd i wylio’r pêl-droed",
+   "known": "I heard that you were going to watch the football",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "clywes i bo’ ti’n mynd i aros am fy nhad",
+   "known": "I heard that you were going to wait for my father",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"clywes i bo’ ti’n mynd i aros am fy nhad\" = \"I heard that you were going to wait for my father\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

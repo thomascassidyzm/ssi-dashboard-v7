@@ -1,0 +1,65 @@
+{
+ "lego_id": "S0089L01",
+ "seed": 89,
+ "belt": "Blue",
+ "target": "wnest ti joio?",
+ "known": "did you enjoy?",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0091L01",
+  "target": "wnest ti fwynhau?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti joio ymarfer gyda fi?",
+   "known": "did you enjoy practising with me?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0091L01U03",
+    "target": "wnest ti fwynhau ymarfer efo fi?",
+    "known": "did you enjoy practising with me?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti joio siarad Cymraeg?",
+   "known": "did you enjoy speaking Welsh?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti joio dysgu Cymraeg?",
+   "known": "did you enjoy learning Welsh?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti joio darllen?",
+   "known": "did you enjoy reading?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnest ti joio’r ffilm ’na?",
+   "known": "did you enjoy that film?",
+   "fails": [
+    "does not contain the LEGO \"wnest ti joio?\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

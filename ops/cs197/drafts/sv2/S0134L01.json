@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0134L01",
+ "seed": 134,
+ "belt": "Blue",
+ "target": "paid ag aros",
+ "known": "don’t wait",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0134L01",
+  "target": "paid ag aros"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0137L01U19",
+   "from": "S0137L01",
+   "target": "paid ag aros i fi ddechrau heno",
+   "known": "don’t wait for me to start tonight"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid ag aros am fy nhad",
+   "known": "don’t wait for my father",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ag aros nawr",
+   "known": "don’t wait now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ag aros am dipyn",
+   "known": "don’t wait for a while",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid ag aros, dw i ddim yn barod",
+   "known": "don’t wait, I’m not ready",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid ag aros am y penwythnos",
+   "known": "don’t wait for the weekend",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"paid ag aros am y penwythnos\" = \"don’t wait for the weekend\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

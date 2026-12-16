@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0114L02",
+ "seed": 114,
+ "belt": "Blue",
+ "target": "weithiau",
+ "known": "sometimes",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0116L01",
+  "target": "weithiau"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0118L01B02",
+   "from": "S0118L01",
+   "target": "dw i angen stopo siarad weithiau",
+   "known": "I need to stop speaking sometimes"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0119L03U01",
+   "from": "S0119L03",
+   "target": "weithiau hoffen i ymlacio am dipyn",
+   "known": "sometimes I’d like to relax for a while"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0137L01U20",
+   "from": "S0137L01",
+   "target": "weithiau dw i angen ymlacio",
+   "known": "sometimes I need to relax"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "weithiau mae’n mynd yn araf",
+   "known": "sometimes it goes slowly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "weithiau dw i’n anghofio",
+   "known": "sometimes I forget",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n darllen yn Gymraeg weithiau",
+   "known": "I read in Welsh sometimes",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n darllen yn Gymraeg weithiau\" = \"I read in Welsh sometimes\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

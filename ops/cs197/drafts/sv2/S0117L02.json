@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0117L02",
+ "seed": 117,
+ "belt": "Blue",
+ "target": "yr un peth â",
+ "known": "the same thing as",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0117L04",
+  "target": "yr un peth â"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0119L03B07",
+   "from": "S0119L03",
+   "target": "weithiau dw i’n moyn gwneud yr un peth â fy nhad",
+   "known": "sometimes I want to do the same thing as my father"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl yr un peth â ti",
+   "known": "I think the same thing as you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yr un peth â fy nhad",
+   "known": "the same thing as my father",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn gwneud yr un peth â fy chwaer i",
+   "known": "I want to do the same thing as my sister",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n moyn gwneud yr un peth â ti",
+   "known": "he wants to do the same thing as you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnes i’r un peth â ti",
+   "known": "I did the same thing as you",
+   "fails": [
+    "does not contain the LEGO \"yr un peth â\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnes i’r un peth â ti\" = \"I did the same thing as you\": does not contain the LEGO \"yr un peth â\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
