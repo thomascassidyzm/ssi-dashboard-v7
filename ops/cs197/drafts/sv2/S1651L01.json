@@ -1,0 +1,53 @@
+{
+ "lego_id": "S1651L01",
+ "seed": 1651,
+ "belt": "Black",
+ "target": "esgusodwch fi, be’ ŷch chi’n meddwl?",
+ "known": "excuse me, what do you think?",
+ "build": 3,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ŷch chi’n meddwl?",
+   "known": "excuse me, what do you think?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ŷch chi’n meddwl nawr?",
+   "known": "excuse me, what do you think now?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond esgusodwch fi, be’ ŷch chi’n meddwl?",
+   "known": "but excuse me, what do you think?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ŷch chi’n meddwl ar hyn o bryd?",
+   "known": "excuse me, what do you think at the moment?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, be’ ŷch chi’n meddwl ar hyn o bryd?\" = \"excuse me, what do you think at the moment?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "lego_id": "S1502L01",
+ "seed": 1502,
+ "belt": "Black",
+ "target": "bu bron iddi",
+ "known": "she almost",
+ "build": 3,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0284L01",
+  "target": "bu bron iddi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "bu bron iddi siarad Cymraeg",
+   "known": "she almost spoke Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi anghofio",
+   "known": "she almost forgot",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bu bron iddi gwympo",
+   "known": "she almost fell",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"bu bron iddi gwympo\" = \"she almost fell\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

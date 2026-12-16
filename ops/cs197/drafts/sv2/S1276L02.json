@@ -1,0 +1,39 @@
+{
+ "lego_id": "S1276L02",
+ "seed": 1276,
+ "belt": "Black",
+ "target": "aros",
+ "known": "to stay",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i aros yma",
+   "known": "I’m going to stay here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ti’n moyn aros?",
+   "known": "do you want to stay?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ti’n moyn aros?\" = \"do you want to stay?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

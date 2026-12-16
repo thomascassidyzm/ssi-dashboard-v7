@@ -1,0 +1,42 @@
+{
+ "lego_id": "S1512L04",
+ "seed": 1512,
+ "belt": "Black",
+ "target": "nôl",
+ "known": "fetch",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S0291L06",
+  "target": "nol"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "alla i nôl rhywbeth i ti?",
+   "known": "can I fetch something for you?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i nôl coffi",
+   "known": "I’m going to fetch coffee",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n mynd i nôl coffi\" = \"I’m going to fetch coffee\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

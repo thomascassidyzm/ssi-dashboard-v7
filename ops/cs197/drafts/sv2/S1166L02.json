@@ -1,0 +1,53 @@
+{
+ "lego_id": "S1166L02",
+ "seed": 1166,
+ "belt": "Black",
+ "target": "ddim yn anarferol iawn",
+ "known": "isn’t very unusual",
+ "build": 2,
+ "use": 3,
+ "needB": 1,
+ "needU": 2,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "so fe ddim yn anarferol iawn",
+   "known": "he isn’t very unusual",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyw’r stori ddim yn anarferol iawn",
+   "known": "the story isn’t very unusual",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyw hi ddim yn anarferol iawn i fi",
+   "known": "it isn’t very unusual for me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dyw’r tywydd ddim yn anarferol iawn",
+   "known": "the weather isn’t very unusual",
+   "fails": [
+    "untaught: tywydd"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dyw’r tywydd ddim yn anarferol iawn\" = \"the weather isn’t very unusual\": untaught: tywydd"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "lego_id": "S1650L01",
+ "seed": 1650,
+ "belt": "Black",
+ "target": "esgusodwch fi, ŷch chi’n moyn mynd?",
+ "known": "excuse me, do you want to go?",
+ "build": 3,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, ŷch chi’n moyn mynd nawr?",
+   "known": "excuse me, do you want to go now?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, ŷch chi’n moyn mynd? diolch",
+   "known": "excuse me, do you want to go? thank you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, ŷch chi’n moyn mynd adre?",
+   "known": "excuse me, do you want to go home?",
+   "fails": [
+    "untaught: adre"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, ŷch chi’n moyn mynd adre?\" = \"excuse me, do you want to go home?\": untaught: adre"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

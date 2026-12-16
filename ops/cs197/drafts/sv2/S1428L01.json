@@ -1,0 +1,39 @@
+{
+ "lego_id": "S1428L01",
+ "seed": 1428,
+ "belt": "Black",
+ "target": "fydden nhw’n hoffi?",
+ "known": "would they like?",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fydden nhw’n hoffi dishgled?",
+   "known": "would they like a cuppa?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fydden nhw’n hoffi dod gyda ni?",
+   "known": "would they like to come with us?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fydden nhw’n hoffi dod gyda ni?\" = \"would they like to come with us?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

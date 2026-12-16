@@ -1,0 +1,39 @@
+{
+ "lego_id": "S1208L04",
+ "seed": 1208,
+ "belt": "Black",
+ "target": "dweud e",
+ "known": "to say it",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn gallu dweud e",
+   "known": "I can’t say it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ti’n gallu dweud e eto?",
+   "known": "can you say it again?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ti’n gallu dweud e eto?\" = \"can you say it again?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

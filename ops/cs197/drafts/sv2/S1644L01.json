@@ -1,0 +1,57 @@
+{
+ "lego_id": "S1644L01",
+ "seed": 1644,
+ "belt": "Black",
+ "target": "esgusodwch fi, allech chi ddweud hynny?",
+ "known": "excuse me, could you say that?",
+ "build": 3,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S1644L01",
+  "target": "esgusodwch fi, fedrwch chi ddeud hynna?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, allech chi ddweud hynny eto nawr?",
+   "known": "excuse me, could you say that again now?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S1644L01B02",
+    "target": "esgusodwch fi, fedrwch chi ddeud hynna eto rŵan?",
+    "known": "excuse me, could you say that again now?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, allech chi ddweud hynny eto? dw i angen gwneud yn siŵr",
+   "known": "excuse me, could you say that again? I need to make sure",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S1644L01U03",
+    "target": "esgusodwch fi, fedrwch chi ddeud hynna eto? dw i angen gwneud yn siŵr",
+    "known": "excuse me, could you say that again? I need to make sure"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, allech chi ddweud hynny’n araf?",
+   "known": "excuse me, could you say that slowly?",
+   "fails": [
+    "does not contain the LEGO \"esgusodwch fi, allech chi ddweud hynny?\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, allech chi ddweud hynny’n araf?\" = \"excuse me, could you say that slowly?\": does not contain the LEGO \"esgusodwch fi, allech chi ddweud hynny?\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

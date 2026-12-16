@@ -1,0 +1,91 @@
+{
+ "lego_id": "S1489L02",
+ "seed": 1489,
+ "belt": "Black",
+ "target": "dishgled gryf o",
+ "known": "a strong cup of",
+ "build": 1,
+ "use": 1,
+ "needB": 2,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "dishgled gryf o goffi",
+   "known": "a strong cup of coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "dishgled gryf o de",
+   "known": "a strong cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen dishgled gryf o de",
+   "known": "I need a strong cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dishgled gryf o goffi os gwelwch yn dda",
+   "known": "a strong cup of coffee please",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dishgled gryf o goffi i fi",
+   "known": "a strong cup of coffee for me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dishgled gryf o de, diolch",
+   "known": "a strong cup of tea, thank you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i ddishgled gryf o goffi?",
+   "known": "can I have a strong cup of coffee?",
+   "fails": [
+    "does not contain the LEGO \"dishgled gryf o\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "hoffen i ddishgled gryf o de",
+   "known": "I’d like a strong cup of tea",
+   "fails": [
+    "does not contain the LEGO \"dishgled gryf o\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae angen dishgled gryf o de arna i",
+   "known": "I need a strong cup of tea",
+   "fails": [
+    "untaught: arna",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae angen dishgled gryf o de arna i\" = \"I need a strong cup of tea\": untaught: arna; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

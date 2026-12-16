@@ -1,0 +1,60 @@
+{
+ "lego_id": "S1652L01",
+ "seed": 1652,
+ "belt": "Black",
+ "target": "esgusodwch fi, be’ ŷch chi angen?",
+ "known": "excuse me, what do you need?",
+ "build": 3,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ŷch chi angen?",
+   "known": "excuse me, what do you need?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ŷch chi angen nawr?",
+   "known": "excuse me, what do you need now?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond esgusodwch fi, be’ ŷch chi angen?",
+   "known": "but excuse me, what do you need?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ŷch chi angen? dishgled?",
+   "known": "excuse me, what do you need? a cuppa?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ŷch chi angen ar hyn o bryd?",
+   "known": "excuse me, what do you need at the moment?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, be’ ŷch chi angen ar hyn o bryd?\" = \"excuse me, what do you need at the moment?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

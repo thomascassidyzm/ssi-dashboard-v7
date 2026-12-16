@@ -1,0 +1,46 @@
+{
+ "lego_id": "S1648L01",
+ "seed": 1648,
+ "belt": "Black",
+ "target": "esgusodwch fi, be’ ddwedoch chi?",
+ "known": "excuse me, what did you say?",
+ "build": 4,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S1648L01",
+  "target": "esgusodwch fi, be’ ddudoch chi?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ddwedoch chi? dw i wedi blino",
+   "known": "excuse me, what did you say? I’m tired",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S1648L01U01",
+    "target": "esgusodwch fi, be’ ddudoch chi? dw i wedi blino",
+    "known": "excuse me, what did you say? I’m tired"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ddwedoch chi? dw i’n cael hi’n anodd credu",
+   "known": "excuse me, what did you say? I’m finding it hard to believe",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, be’ ddwedoch chi? dw i’n cael hi’n anodd credu\" = \"excuse me, what did you say? I’m finding it hard to believe\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "lego_id": "S1551L02",
+ "seed": 1551,
+ "belt": "Black",
+ "target": "yn salw",
+ "known": "is ugly",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’r car yn salw",
+   "known": "the car is ugly",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dyw hynny ddim yn salw",
+   "known": "that isn’t ugly",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dyw hynny ddim yn salw\" = \"that isn’t ugly\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

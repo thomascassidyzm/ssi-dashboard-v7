@@ -1,0 +1,39 @@
+{
+ "lego_id": "S1286L02",
+ "seed": 1286,
+ "belt": "Black",
+ "target": "sy’n hoffi",
+ "known": "who like",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n nabod pobl sy’n hoffi siarad Cymraeg",
+   "known": "I know people who like speaking Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhywun sy’n hoffi coffi",
+   "known": "someone who likes coffee",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"rhywun sy’n hoffi coffi\" = \"someone who likes coffee\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

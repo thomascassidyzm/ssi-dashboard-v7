@@ -1,0 +1,39 @@
+{
+ "lego_id": "S1447L01",
+ "seed": 1447,
+ "belt": "Black",
+ "target": "fyddan nhw’n gallu?",
+ "known": "will they be able to?",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fyddan nhw’n gallu dod?",
+   "known": "will they be able to come?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fyddan nhw’n gallu aros?",
+   "known": "will they be able to stay?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fyddan nhw’n gallu aros?\" = \"will they be able to stay?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

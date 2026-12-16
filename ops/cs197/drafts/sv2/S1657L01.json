@@ -1,0 +1,46 @@
+{
+ "lego_id": "S1657L01",
+ "seed": 1657,
+ "belt": "Black",
+ "target": "sut ŷch chi i gyd yn teimlo?",
+ "known": "how do you all feel?",
+ "build": 4,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sut ŷch chi i gyd yn teimlo heddiw?",
+   "known": "how do you all feel today?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond sut ŷch chi i gyd yn teimlo?",
+   "known": "but how do you all feel?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sut ŷch chi i gyd yn teimlo? dw i wedi blino",
+   "known": "how do you all feel? I’m tired",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"sut ŷch chi i gyd yn teimlo? dw i wedi blino\" = \"how do you all feel? I’m tired\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
