@@ -1,0 +1,114 @@
+{
+ "lego_id": "S0282L01",
+ "seed": 282,
+ "belt": "Brown",
+ "target": "sa i",
+ "known": "I don’t",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0060L01",
+  "target": "dw i ddim"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sa i’n gwybod sut i ddweud e",
+   "known": "I don’t know how to say it",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0060L01U02",
+    "target": "dw i ddim yn gwybod sut i ddeud o",
+    "known": "I don't know how to say it"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i wedi cwpla",
+   "known": "I haven’t finished",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i wedi gweld e",
+   "known": "I haven’t seen it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i wedi anghofio",
+   "known": "I haven’t forgotten",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i wedi clywed",
+   "known": "I haven’t heard",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sa i’n gwybod",
+   "known": "I don’t know",
+   "fails": [
+    "does not contain the LEGO \"sa i\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn stopo",
+   "known": "I don’t want to stop",
+   "fails": [
+    "does not contain the LEGO \"sa i\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn anghofio",
+   "known": "I don’t want to forget",
+   "fails": [
+    "does not contain the LEGO \"sa i\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "sa i’n deall",
+   "known": "I don’t understand",
+   "fails": [
+    "does not contain the LEGO \"sa i\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "sa i’n siŵr",
+   "known": "I’m not sure",
+   "fails": [
+    "does not contain the LEGO \"sa i\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "sa i hyd yn oed yn moyn e",
+   "known": "I don’t even want it",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"sa i hyd yn oed yn moyn e\" = \"I don’t even want it\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

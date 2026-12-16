@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0300L04",
+ "seed": 300,
+ "belt": "Brown",
+ "target": "rhwng",
+ "known": "between",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0282L04",
+  "target": "rhwng"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ma fe’n sefyll rhwng",
+   "known": "he’s standing between",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0282L04B03",
+    "target": "mae o’n sefyll rhwng",
+    "known": "he’s standing between"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eistedd rhwng",
+   "known": "to sit between",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0282L04B02",
+    "target": "eistedd rhwng",
+    "known": "to sit between"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhwng agor y drws a chau’r ffenest",
+   "known": "between opening the door and closing the window",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0282L04B05",
+    "target": "rhwng agor y drws a chau’r ffenest",
+    "known": "between opening the door and closing the window"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhwng y gwesty a’r siop",
+   "known": "between the hotel and the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhwng y wal a’r drws",
+   "known": "between the wall and the door",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhwng nawr a’r penwythnos",
+   "known": "between now and the weekend",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"rhwng nawr a’r penwythnos\" = \"between now and the weekend\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

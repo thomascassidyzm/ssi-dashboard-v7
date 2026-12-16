@@ -1,0 +1,79 @@
+{
+ "lego_id": "S0290L03",
+ "seed": 290,
+ "belt": "Brown",
+ "target": "y llygaid crac yma",
+ "known": "these angry eyes",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0272L05",
+  "target": "y llygaid blin yma"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dianc rhag y llygaid crac yma",
+   "known": "to escape from these angry eyes",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0272L05B01",
+    "target": "dianc rhag y llygaid blin yma",
+    "known": "to escape from these angry eyes"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhag y llygaid crac yma",
+   "known": "from these angry eyes",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0272L05B06",
+    "target": "rhag y llygaid blin yma",
+    "known": "from these angry eyes"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn meddwl am y llygaid crac yma",
+   "known": "I don’t want to think about these angry eyes",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0272L05B03",
+    "target": "dydy hi ddim isio meddwl am y llygaid blin yma",
+    "known": "she doesn’t want to think about these angry eyes"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n dweud rhywbeth am y llygaid crac yma",
+   "known": "he says something about these angry eyes",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0272L05B05",
+    "target": "mae o’n deud rhywbeth am y llygaid blin yma",
+    "known": "he says something about these angry eyes"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "i ystyried y llygaid crac yma",
+   "known": "to consider these angry eyes",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0272L05B04",
+    "target": "i ystyried y llygaid blin yma",
+    "known": "to consider these angry eyes"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

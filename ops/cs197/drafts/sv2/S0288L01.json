@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0288L01",
+ "seed": 288,
+ "belt": "Brown",
+ "target": "so bywyd",
+ "known": "life isn’t",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0270L01",
+  "target": "dydy bywyd ddim"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "so bywyd yn hawdd",
+   "known": "life isn’t easy",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0270L01B03",
+    "target": "dydy bywyd ddim o ddifri’",
+    "known": "life isn’t serious"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so bywyd am ddim",
+   "known": "life isn’t free",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0270L01B06",
+    "target": "dydy bywyd ddim yn rhad ac am ddim",
+    "known": "life isn’t free"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so bywyd yn aros",
+   "known": "life doesn’t wait",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ta beth, so bywyd yn hawdd",
+   "known": "anyway, life isn’t easy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

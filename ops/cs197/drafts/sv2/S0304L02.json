@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0304L02",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "cael",
+ "known": "get",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn cael coffi",
+   "known": "I want to get a coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cael trafferth",
+   "known": "to get trouble",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn cael te?",
+   "known": "do you want to get tea?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cael dishgled gyda’ch gilydd",
+   "known": "to get a cuppa together",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn cael dishgled",
+   "known": "I want to get a cuppa",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i gael dishgled?",
+   "known": "can I get a cuppa?",
+   "fails": [
+    "does not contain the LEGO \"cael\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gobeithio cael amser",
+   "known": "I hope to get time",
+   "fails": [
+    "untaught: gobeithio"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

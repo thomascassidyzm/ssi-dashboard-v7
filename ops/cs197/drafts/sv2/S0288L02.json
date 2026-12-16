@@ -1,0 +1,51 @@
+{
+ "lego_id": "S0288L02",
+ "seed": 288,
+ "belt": "Brown",
+ "target": "yn hawdd",
+ "known": "easy",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0270L02",
+  "target": "hawdd"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0290L07B03",
+   "from": "S0290L07",
+   "target": "so bywyd go iawn yn hawdd",
+   "known": "real life isn’t easy"
+  },
+  {
+   "id": "cym_sv2_for_eng:S1064L04B01",
+   "from": "S1064L04",
+   "target": "yn hawdd ar hyn o bryd",
+   "known": "easy at the moment"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ond so bywyd yn hawdd o gwbl",
+   "known": "but life isn’t easy at all",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyw hynny ddim yn hawdd",
+   "known": "that isn’t easy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

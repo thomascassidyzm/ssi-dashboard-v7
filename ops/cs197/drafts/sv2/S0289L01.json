@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0289L01",
+ "seed": 289,
+ "belt": "Brown",
+ "target": "her",
+ "known": "a challenge",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0271L01",
+  "target": "her"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S1484L02B04",
+   "from": "S1484L02",
+   "target": "so fe i fod yn her",
+   "known": "it isn't meant to be a challenge"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn her",
+   "known": "I want a challenge",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0271L01B01",
+    "target": "dw i isio her",
+    "known": "I want a challenge"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyw e ddim yn moyn her hawdd",
+   "known": "he doesn’t want an easy challenge",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0271L01B04",
+    "target": "dydy o ddim isio her hawdd",
+    "known": "he doesn’t want an easy challenge"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn her?",
+   "known": "do you want a challenge?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0271L01U01",
+    "target": "wyt ti isio her?",
+    "known": "do you want a challenge?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i ffeindio her",
+   "known": "I can find a challenge",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0271L01B07",
+    "target": "medra i ffeindio her",
+    "known": "I can find a challenge"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0300L05",
+ "seed": 300,
+ "belt": "Brown",
+ "target": "dwy ferch",
+ "known": "two girls",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0152L01",
+  "target": "dwy hogan"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0301L03B07",
+   "from": "S0301L03",
+   "target": "mae dwy ferch nag wyt ti’n nabod o’n blaenau ni",
+   "known": "there are two girls you don’t know in front of us"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae dwy ferch gyda ni",
+   "known": "we’ve got two girls",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0152L01B04",
+    "target": "mae gynnon ni ddwy hogan",
+    "known": "we’ve got two girls"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dwy ferch a dau fachgen",
+   "known": "two girls and two boys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "weles i dwy ferch draw fanco",
+   "known": "I saw two girls over there",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"weles i dwy ferch draw fanco\" = \"I saw two girls over there\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

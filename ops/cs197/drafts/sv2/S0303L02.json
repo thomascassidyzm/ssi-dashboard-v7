@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0303L02",
+ "seed": 303,
+ "belt": "Brown",
+ "target": "fy un i",
+ "known": "mine",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0285L04",
+  "target": "un fi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ond fy un i yw hwnna",
+   "known": "but that one’s mine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fy un i yw hwnna i’r dde",
+   "known": "that one to the right is mine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fy un i yw hwnna nawr",
+   "known": "that one’s mine now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ble mae fy un i?",
+   "known": "where’s mine?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn fy un i",
+   "known": "I want mine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fy un i yw’r coffi",
+   "known": "the coffee is mine",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fy un i yw’r coffi\" = \"the coffee is mine\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

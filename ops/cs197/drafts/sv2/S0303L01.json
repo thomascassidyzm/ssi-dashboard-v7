@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0303L01",
+ "seed": 303,
+ "belt": "Brown",
+ "target": "yw hwnna",
+ "known": "that one’s",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S1503L04",
+  "target": "ydy hwnnw"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fy chwaer i yw hwnna",
+   "known": "that one’s my sister",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "syniad da yw hwnna",
+   "known": "that one’s a good idea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y dyn sy’n sefyll draw fanco yw hwnna",
+   "known": "that one’s the man who is standing over there",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y gwesty yw hwnna",
+   "known": "that one’s the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "y bont yw hwnna",
+   "known": "that one’s the bridge",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"y bont yw hwnna\" = \"that one’s the bridge\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

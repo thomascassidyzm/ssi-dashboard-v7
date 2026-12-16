@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0305L02",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "byw",
+ "known": "to live",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ble wyt ti’n byw?",
+   "known": "where do you live?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n byw yn y ddinas",
+   "known": "I live in the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n byw ar bwys y siop",
+   "known": "I live near the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n byw draw fanco",
+   "known": "he lives over there",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n byw ffor’ hyn?",
+   "known": "do you live around here?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ble ŷch chi’n byw?",
+   "known": "where do you live?",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn byw yng Nghymru",
+   "known": "I want to live in Wales",
+   "fails": [
+    "untaught: yng nghymru"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n byw gyda fy chwaer",
+   "known": "I live with my sister",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n byw gyda fy chwaer\" = \"I live with my sister\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

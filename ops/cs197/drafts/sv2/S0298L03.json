@@ -1,0 +1,118 @@
+{
+ "lego_id": "S0298L03",
+ "seed": 298,
+ "belt": "Brown",
+ "target": "mynedfa",
+ "known": "entrance",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S1390L03",
+  "target": "mynedfa"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae mynedfa draw fanco",
+   "known": "there’s an entrance over there",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mynedfa arall",
+   "known": "another entrance",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes mynedfa arall?",
+   "known": "is there another entrance?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae mynedfa ar bwys y siop",
+   "known": "there’s an entrance near the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mynedfa fach",
+   "known": "a small entrance",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ar bwys y fynedfa",
+   "known": "near the entrance",
+   "fails": [
+    "does not contain the LEGO \"mynedfa\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "y fynedfa draw fanco",
+   "known": "the entrance over there",
+   "fails": [
+    "does not contain the LEGO \"mynedfa\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mynedfa’r gwesty",
+   "known": "the hotel entrance",
+   "fails": [
+    "does not contain the LEGO \"mynedfa\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ble mae’r fynedfa?",
+   "known": "where is the entrance?",
+   "fails": [
+    "does not contain the LEGO \"mynedfa\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n aros ar bwys y fynedfa",
+   "known": "I’m waiting near the entrance",
+   "fails": [
+    "does not contain the LEGO \"mynedfa\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "y fynedfa fwya",
+   "known": "the biggest entrance",
+   "fails": [
+    "does not contain the LEGO \"mynedfa\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae mynedfa tu fewn i’r gwesty",
+   "known": "there’s an entrance inside the hotel",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae mynedfa tu fewn i’r gwesty\" = \"there’s an entrance inside the hotel\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

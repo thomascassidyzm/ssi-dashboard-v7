@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0293L02",
+ "seed": 293,
+ "belt": "Brown",
+ "target": "o’r llefydd yna",
+ "known": "of those places",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0275L02",
+  "target": "o’r llefydd yna"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "rhywbeth o’r llefydd yna",
+   "known": "something from those places",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0275L02B05",
+    "target": "rhywbeth o’r llefydd yna",
+    "known": "something from those places"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa un o’r llefydd yna wyt ti’n moyn?",
+   "known": "which of those places do you want?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0275L02B03",
+    "target": "pa un o’r llefydd yna wyt ti isio?",
+    "known": "which of those places do you want?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa un o’r llefydd yna wyt ti’n ei olygu?",
+   "known": "which of those places do you mean?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0275L02B04",
+    "target": "pa un o’r llefydd yna wyt ti’n ei olygu?",
+    "known": "which of those places do you mean?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n moyn dianc o’r llefydd yna",
+   "known": "he wants to escape from those places",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n caru un o’r llefydd yna",
+   "known": "I love one of those places",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n caru un o’r llefydd yna\" = \"I love one of those places\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

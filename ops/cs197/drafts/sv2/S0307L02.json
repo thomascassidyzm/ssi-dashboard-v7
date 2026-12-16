@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0307L02",
+ "seed": 307,
+ "belt": "Brown",
+ "target": "rhywle",
+ "known": "somewhere",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn mynd rhywle",
+   "known": "I want to go somewhere",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhywle ffor’ hyn",
+   "known": "somewhere around here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhywle yn y ddinas",
+   "known": "somewhere in the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fe rhywle",
+   "known": "it’s somewhere",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhywle diogel",
+   "known": "somewhere safe",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhywle ar draws y bont",
+   "known": "somewhere across the bridge",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"rhywle ar draws y bont\" = \"somewhere across the bridge\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

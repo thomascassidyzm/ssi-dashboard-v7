@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0308L05",
+ "seed": 308,
+ "belt": "Brown",
+ "target": "sawl awr",
+ "known": "several hours",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0290L03",
+  "target": "rhai oriau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "am sawl awr",
+   "known": "for several hours",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yma sawl awr",
+   "known": "I’ve been here several hours",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sawl awr yn y swyddfa",
+   "known": "several hours in the office",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n cymryd sawl awr",
+   "known": "it takes several hours",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sawl awr yn ôl",
+   "known": "several hours ago",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"sawl awr yn ôl\" = \"several hours ago\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

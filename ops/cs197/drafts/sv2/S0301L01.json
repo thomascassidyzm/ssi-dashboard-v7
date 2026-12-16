@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0301L01",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "ymddiried",
+ "known": "trust",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "alla i ymddiried yn y dyn?",
+   "known": "can I trust the man?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n ymddiried yn y bont",
+   "known": "I don’t trust the bridge",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n ymddiried yn dy chwaer",
+   "known": "I trust your sister",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ymddiried yn y ffeithiau",
+   "known": "to trust the facts",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n ymddiried yn y ddwy ferch",
+   "known": "I trust the two girls",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n ymddiried ynddi hi",
+   "known": "I trust her",
+   "fails": [
+    "untaught: ynddi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n anodd ymddiried",
+   "known": "it’s difficult to trust",
+   "fails": [
+    "untaught: anodd"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

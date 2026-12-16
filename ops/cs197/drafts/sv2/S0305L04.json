@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0305L04",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "blynyddoedd",
+ "known": "years",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0287L04",
+  "target": "blynyddoedd"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0305L05B07",
+   "from": "S0305L05",
+   "target": "dw i’n rhedeg i fi beidio cymryd blynyddoedd",
+   "known": "I’m running so that I don’t take years"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "am flynyddoedd a blynyddoedd",
+   "known": "for years and years",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "blynyddoedd yn ôl",
+   "known": "years ago",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yma blynyddoedd",
+   "known": "I’ve been here for years",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae blynyddoedd gyda ni",
+   "known": "we have years",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "blynyddoedd diwetha’",
+   "known": "the last years",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"blynyddoedd diwetha’\" = \"the last years\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

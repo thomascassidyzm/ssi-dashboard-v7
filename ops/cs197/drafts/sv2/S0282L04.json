@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0282L04",
+ "seed": 282,
+ "belt": "Brown",
+ "target": "cynnig",
+ "known": "offer",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0265L03",
+  "target": "cynnig"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fel cynnig am ddim",
+   "known": "as a free offer",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0265L03B04",
+    "target": "fel cynnig rhad ac am ddim",
+    "known": "like a free offer"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gad i fi ffeindio cynnig",
+   "known": "let me find an offer",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0265L03B05",
+    "target": "gad i mi ffeindio cynnig",
+    "known": "let me find an offer"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cynnig da",
+   "known": "a good offer",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cynnig arall",
+   "known": "another offer",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn y cynnig",
+   "known": "I don’t want the offer",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dyna gynnig da",
+   "known": "that’s a good offer",
+   "fails": [
+    "does not contain the LEGO \"cynnig\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dyna gynnig da\" = \"that’s a good offer\": does not contain the LEGO \"cynnig\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

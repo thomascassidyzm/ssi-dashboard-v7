@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0284L03",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "ma fe wedi bod",
+ "known": "he's been",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yn dost",
+   "known": "he’s been ill",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi bod ar ei wyliau",
+   "known": "he’s been on his holidays",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yn brysur",
+   "known": "he’s been busy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yn dysgu Cymraeg",
+   "known": "he’s been learning Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yn aros",
+   "known": "he’s been waiting",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yma ers neithiwr",
+   "known": "he’s been here since last night",
+   "fails": [
+    "untaught: yma"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ma fe wedi bod yma ers neithiwr\" = \"he’s been here since last night\": untaught: yma"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

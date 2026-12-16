@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0303L04",
+ "seed": 303,
+ "belt": "Brown",
+ "target": "trafferth",
+ "known": "trouble",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sa i’n moyn trafferth",
+   "known": "I don’t want trouble",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim trafferth",
+   "known": "no trouble",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae trafferth draw fanco",
+   "known": "there’s trouble over there",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "trafferth yw hwnna",
+   "known": "that one’s trouble",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n moyn trafferth",
+   "known": "he wants trouble",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "heb drafferth",
+   "known": "without trouble",
+   "fails": [
+    "does not contain the LEGO \"trafferth\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"heb drafferth\" = \"without trouble\": does not contain the LEGO \"trafferth\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

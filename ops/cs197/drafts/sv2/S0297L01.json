@@ -1,0 +1,53 @@
+{
+ "lego_id": "S0297L01",
+ "seed": 297,
+ "belt": "Brown",
+ "target": "mae hynny’n",
+ "known": "that's",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S1132L01B04",
+   "from": "S1132L01",
+   "target": "achos mae hynny’n beth da",
+   "known": "because that's a good thing"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae hynny’n bwysig",
+   "known": "that’s important",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hynny’n ddiddorol",
+   "known": "that’s interesting",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hynny’n garedig",
+   "known": "that’s kind",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae hynny’n garedig\" = \"that’s kind\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

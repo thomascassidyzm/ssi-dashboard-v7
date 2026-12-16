@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0308L01",
+ "seed": 308,
+ "belt": "Brown",
+ "target": "cyrraedd",
+ "known": "to reach",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0290L04",
+  "target": "i gyrraedd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn cyrraedd y ddinas",
+   "known": "I want to reach the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi ’di cyrraedd",
+   "known": "she has arrived",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cyrraedd y gwesty",
+   "known": "to reach the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷn ni’n cyrraedd nawr",
+   "known": "we’re arriving now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pryd ŷch chi’n cyrraedd?",
+   "known": "when are you arriving?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "cyrraedd y bont",
+   "known": "to reach the bridge",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"cyrraedd y bont\" = \"to reach the bridge\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

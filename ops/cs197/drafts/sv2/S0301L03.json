@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0301L03",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "chwarae",
+ "known": "to play",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0283L03",
+  "target": "chwarae"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S1098L03B04",
+   "from": "S1098L03",
+   "target": "hoffen i chwarae am dipyn",
+   "known": "I'd like to play for a while"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sa i’n bwriadu ymddiried ynoch chi i chwarae",
+   "known": "I’m not intending to trust you to play",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L03B01",
+    "target": "dw i ddim yn bwriadu ymddiried ynddoch chi i chwarae",
+    "known": "I’m not intending to trust you to play"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n sefyll draw fanco i chwarae",
+   "known": "he’s standing over there to play",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L03B02",
+    "target": "mae o’n sefyll draw acw i chwarae",
+    "known": "he’s standing over there to play"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ymddiried ynoch chi i chwarae",
+   "known": "trust you to play",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L03B06",
+    "target": "ymddiried ynddoch chi i chwarae",
+    "known": "trust you to play"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn chwarae",
+   "known": "I want to play",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pam nag wyt ti’n chwarae?",
+   "known": "why don’t you play?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pam nag wyt ti’n chwarae?\" = \"why don’t you play?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

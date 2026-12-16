@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0304L03",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "fy ngadael",
+ "known": "left",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0305L01B06",
+   "from": "S0305L01",
+   "target": "bu bron iddi fy ngadael heb goffi",
+   "known": "she almost left me without coffee"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid fy ngadael ar ôl",
+   "known": "don’t leave me behind",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi fy ngadael ar ôl",
+   "known": "she almost left me behind",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn cael fy ngadael",
+   "known": "I don’t want to get left",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fy ngadael yn y siop",
+   "known": "leave me in the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fy ngadael ar y bont",
+   "known": "leave me on the bridge",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fy ngadael ar y bont\" = \"leave me on the bridge\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0302L02",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "bu bron iddi",
+ "known": "she almost",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0284L01",
+  "target": "bu bron iddi"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0302L03B07",
+   "from": "S0302L03",
+   "target": "bu bron iddi eistedd ar ôl iddi fynd ar goll",
+   "known": "she almost sat after she got lost"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "a dweud y gwir bu bron iddi siarad gyda ti",
+   "known": "actually she almost spoke with you",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0284L01B01",
+    "target": "a deud y gwir bu bron iddi siarad efo chdi",
+    "known": "actually she almost spoke with you"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi siarad heb ddadlau",
+   "known": "she almost spoke without arguing",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0284L01B05",
+    "target": "bu bron iddi siarad heb ddadlau",
+    "known": "she almost spoke without arguing"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bu bron iddi siarad",
+   "known": "she almost spoke",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"bu bron iddi siarad\" = \"she almost spoke\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

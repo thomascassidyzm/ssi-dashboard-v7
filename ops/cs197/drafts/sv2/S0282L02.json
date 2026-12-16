@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0282L02",
+ "seed": 282,
+ "belt": "Brown",
+ "target": "hyd yn oed",
+ "known": "even",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0265L01",
+  "target": "hyd yn oed"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "cyn i fi ateb hyd yn oed",
+   "known": "even before I answer",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0265L01B03",
+    "target": "cyn i mi ateb hyd yn oed",
+    "known": "even before I answer"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i hyd yn oed yn gwybod",
+   "known": "I don’t even know",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "hyd yn oed nawr",
+   "known": "even now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i hyd yn oed yn cofio",
+   "known": "I don’t even remember",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "hyd yn oed tro nesa",
+   "known": "even next time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "hyd yn oed ’set ti’n gwybod y ffeithiau nawr",
+   "known": "even if you knew the facts now",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"hyd yn oed ’set ti’n gwybod y ffeithiau nawr\" = \"even if you knew the facts now\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

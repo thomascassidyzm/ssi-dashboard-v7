@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0285L02",
+ "seed": 285,
+ "belt": "Brown",
+ "target": "dyna oedd",
+ "known": "that was",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S1112L01",
+  "target": "oedd hynna’n"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna oedd y broblem",
+   "known": "that was the problem",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna oedd y lleiaf",
+   "known": "that was the least",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna oedd y ffeithiau",
+   "known": "those were the facts",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna oedd ail ddiwrnod y gwyliau",
+   "known": "that was the second day of the holidays",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna oedd yr ateb",
+   "known": "that was the answer",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dyna oedd ei enw e",
+   "known": "that was his name",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dyna oedd ei enw e\" = \"that was his name\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "lego_id": "S0302L01",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "mynd ar goll",
+ "known": "to get lost",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0284L02",
+  "target": "mynd ar goll"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i fynd ar goll",
+   "known": "I’m going to get lost",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0284L02B04",
+    "target": "dw i’n mynd i fynd ar goll",
+    "known": "I’m going to get lost"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid mynd ar goll",
+   "known": "don’t get lost",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n hawdd mynd ar goll",
+   "known": "it’s easy to get lost",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn moyn mynd ar goll",
+   "known": "I don’t want to get lost",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn mynd ar goll heddiw",
+   "known": "I don’t want to get lost today",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bu bron iddi fynd ar goll penwythnos diwetha’",
+   "known": "she almost got lost last weekend",
+   "fails": [
+    "does not contain the LEGO \"mynd ar goll\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn iddi fynd ar goll",
+   "known": "I don’t want her to get lost",
+   "fails": [
+    "does not contain the LEGO \"mynd ar goll\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "falle bu bron iddi fynd ar goll",
+   "known": "maybe she almost got lost",
+   "fails": [
+    "does not contain the LEGO \"mynd ar goll\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

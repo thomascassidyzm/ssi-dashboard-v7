@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0307L04",
+ "seed": 307,
+ "belt": "Brown",
+ "target": "mae hi ’di",
+ "known": "she has",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0268L01",
+  "target": "mae ganddi"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0308L05B04",
+   "from": "S0308L05",
+   "target": "mae hi ’di meddwl am sawl pwynt",
+   "known": "she has thought about several points"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae hi ’di mynd",
+   "known": "she has gone",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi ’di parco’r car",
+   "known": "she has parked the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi ’di symud i’r ddinas",
+   "known": "she has moved to the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi ’di mynd ar goll",
+   "known": "she has got lost",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hi ’di cyrraedd",
+   "known": "she has arrived",
+   "fails": [
+    "untaught: cyrraedd"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae hi ’di cyrraedd\" = \"she has arrived\": untaught: cyrraedd"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

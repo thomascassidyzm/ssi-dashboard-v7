@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0283L04",
+ "seed": 283,
+ "belt": "Brown",
+ "target": "ar gyfer",
+ "known": "for",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "rhywbeth ar gyfer dy chwaer",
+   "known": "something for your sister",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ar gyfer tro nesa",
+   "known": "for next time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cynnig ar gyfer y penwythnos",
+   "known": "an offer for the weekend",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n ymarfer ar gyfer yr ail hanner",
+   "known": "I’m practising for the second half",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n aros ar gyfer y cynnig",
+   "known": "she’s waiting for the offer",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ar gyfer y gwyliau",
+   "known": "for the holidays",
+   "fails": [
+    "untaught: gwyliau"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ar gyfer y gwyliau\" = \"for the holidays\": untaught: gwyliau"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

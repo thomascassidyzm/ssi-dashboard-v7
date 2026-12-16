@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0302L03",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "troi",
+ "known": "turn",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "troi i’r chwith",
+   "known": "to turn left",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "paid troi",
+   "known": "don’t turn",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "troi ar bwys y gwesty",
+   "known": "to turn near the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn troi",
+   "known": "I want to turn",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "troi rhwng y siop a’r gwesty",
+   "known": "to turn between the shop and the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhaid i ti droi draw fanco",
+   "known": "you must turn over there",
+   "fails": [
+    "does not contain the LEGO \"troi\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "troi o’n blaenau ni",
+   "known": "to turn in front of us",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"rhaid i ti droi draw fanco\" = \"you must turn over there\": does not contain the LEGO \"troi\" as whole words",
+  "\"troi o’n blaenau ni\" = \"to turn in front of us\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

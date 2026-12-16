@@ -1,0 +1,107 @@
+{
+ "lego_id": "S0284L01",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "yn dost",
+ "known": "sick",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0267L01",
+  "target": "yn sâl"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yn dost am dipyn",
+   "known": "he’s been ill for a while",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0267L01B03",
+    "target": "mae o wedi bod yn sâl am dipyn",
+    "known": "he’s been sick for a while"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yn dost unwaith",
+   "known": "he’s been ill once",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0267L01B05",
+    "target": "mae o wedi bod yn sâl unwaith",
+    "known": "he’s been sick once"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yn dost ar bwys y gwesty",
+   "known": "he’s been ill near the hotel",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0267L01B06",
+    "target": "mae o wedi bod yn sâl yn agos at y gwesty",
+    "known": "he’s been sick near the hotel"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi yn dost ers ddoe",
+   "known": "she’s been ill since yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyw e ddim yn dost",
+   "known": "he’s not ill",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o’n i’n dost neithiwr",
+   "known": "I was ill last night",
+   "fails": [
+    "does not contain the LEGO \"yn dost\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n dost heddi",
+   "known": "she’s ill today",
+   "fails": [
+    "does not contain the LEGO \"yn dost\" as whole words",
+    "untaught: heddi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n dost ar hyn o bryd",
+   "known": "he’s ill at the moment",
+   "fails": [
+    "does not contain the LEGO \"yn dost\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "o’n i yn dost dros y penwythnos",
+   "known": "I was ill over the weekend",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"o’n i yn dost dros y penwythnos\" = \"I was ill over the weekend\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

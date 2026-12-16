@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0284L04",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "ail ddiwrnod",
+ "known": "second day",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0285L01B06",
+   "from": "S0285L01",
+   "target": "mae ail ddiwrnod am ddim ar gyfer dy chwaer",
+   "known": "there is a second day for free for your sister"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "yr ail ddiwrnod",
+   "known": "the second day",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ar yr ail ddiwrnod",
+   "known": "on the second day",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna’r ail ddiwrnod",
+   "known": "that’s the second day",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ail ddiwrnod y penwythnos",
+   "known": "the second day of the weekend",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ma fe wedi bod yn dost ers yr ail ddiwrnod",
+   "known": "he’s been ill since the second day",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ma fe wedi bod yn dost ers yr ail ddiwrnod\" = \"he’s been ill since the second day\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

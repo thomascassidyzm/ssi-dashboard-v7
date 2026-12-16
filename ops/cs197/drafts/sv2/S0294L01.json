@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0294L01",
+ "seed": 294,
+ "belt": "Brown",
+ "target": "fydd",
+ "known": "will",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0295L01B02",
+   "from": "S0295L01",
+   "target": "y mwya fydd nesa",
+   "known": "the biggest will be next"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pa un fydd y mwya diddorol?",
+   "known": "which one will be the most interesting?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth fydd y broblem?",
+   "known": "what will the problem be?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydd hi’n dost?",
+   "known": "will she be ill?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pryd fydd e’n cwpla?",
+   "known": "when will it finish?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pryd fydd e’n cwpla?\" = \"when will it finish?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

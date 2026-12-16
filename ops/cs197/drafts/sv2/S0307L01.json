@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0307L01",
+ "seed": 307,
+ "belt": "Brown",
+ "target": "chwilio",
+ "known": "look for",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0289L02",
+  "target": "chwilio am"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am y siop",
+   "known": "I’m looking for the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "chwilio am goffi",
+   "known": "to look for coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am fy un i",
+   "known": "I’m looking for mine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n chwilio am rywle?",
+   "known": "are you looking for somewhere?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "chwilio am y gwesty",
+   "known": "to look for the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid chwilio",
+   "known": "don’t look",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"paid chwilio\" = \"don’t look\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

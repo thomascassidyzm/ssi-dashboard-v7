@@ -1,0 +1,92 @@
+{
+ "lego_id": "S0301L05",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "gyda’ch gilydd",
+ "known": "together",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0283L04",
+  "target": "efo’ch gilydd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "siarad gyda’ch gilydd",
+   "known": "to speak together",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L04B06",
+    "target": "siarad efo’ch gilydd",
+    "known": "to speak together"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eistedd gyda’ch gilydd",
+   "known": "to sit together",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L04B04",
+    "target": "eistedd efo’ch gilydd",
+    "known": "to sit together"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cyn i chi fynd i chwarae gyda’ch gilydd",
+   "known": "before you go to play together",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L04B01",
+    "target": "cyn i chi fynd i chwarae efo’ch gilydd",
+    "known": "before you go to play together"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n moyn siarad gyda’ch gilydd?",
+   "known": "do you want to speak together?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L04B02",
+    "target": "dach chi isio siarad efo’ch gilydd?",
+    "known": "do you want to speak together?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n moyn sefyll gyda’ch gilydd?",
+   "known": "do you want to stand together?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dewch gyda’ch gilydd",
+   "known": "come together",
+   "fails": [
+    "untaught: dewch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ewch gyda’ch gilydd",
+   "known": "go together",
+   "fails": [
+    "untaught: ewch"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0307L05",
+ "seed": 307,
+ "belt": "Brown",
+ "target": "parco’r car",
+ "known": "park the car",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0289L04",
+  "target": "parcio’r car"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn parco’r car",
+   "known": "I want to park the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ble alla i parco’r car?",
+   "known": "where can I park the car?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhaid i fi parco’r car",
+   "known": "I have to park the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "parco’r car ar bwys y siop",
+   "known": "to park the car near the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "parco’r car ffor’ hyn",
+   "known": "to park the car around here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid parco’r car fan hyn",
+   "known": "don’t park the car here",
+   "fails": [
+    "untaught: fan"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"paid parco’r car fan hyn\" = \"don’t park the car here\": untaught: fan"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

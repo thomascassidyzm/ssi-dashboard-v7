@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0288L03",
+ "seed": 288,
+ "belt": "Brown",
+ "target": "so fe",
+ "known": "it isn't",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "so fe am ddim",
+   "known": "it’s not free",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so fe yn bell",
+   "known": "it’s not far",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "so fe ar bwys y gwesty",
+   "known": "it’s not near the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "so fe’n bell",
+   "known": "it’s not far",
+   "fails": [
+    "does not contain the LEGO \"so fe\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "so fe’n broblem",
+   "known": "it’s not a problem",
+   "fails": [
+    "does not contain the LEGO \"so fe\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "so fe yma",
+   "known": "he’s not here",
+   "fails": [
+    "untaught: yma"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "so fe o’n blaenau ni",
+   "known": "it’s not ahead of us",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"so fe yma\" = \"he’s not here\": untaught: yma",
+  "\"so fe o’n blaenau ni\" = \"it’s not ahead of us\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

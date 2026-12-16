@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0296L01",
+ "seed": 296,
+ "belt": "Brown",
+ "target": "bwriadu",
+ "known": "intending",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n bwriadu dod",
+   "known": "I’m intending to come",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth wyt ti’n bwriadu gwneud?",
+   "known": "what are you intending to do?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n bwriadu aros",
+   "known": "I’m not intending to stay",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n bwriadu dianc",
+   "known": "he’s intending to escape",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷn ni’n bwriadu gweld y bont",
+   "known": "we’re intending to see the bridge",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n bwriadu siarad Cymraeg",
+   "known": "I’m intending to speak Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n bwriadu siarad Cymraeg\" = \"I’m intending to speak Welsh\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

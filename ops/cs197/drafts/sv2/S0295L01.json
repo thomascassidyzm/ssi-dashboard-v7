@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0295L01",
+ "seed": 295,
+ "belt": "Brown",
+ "target": "beth sy’n?",
+ "known": "what is?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "beth sy’n digwydd?",
+   "known": "what is happening?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth sy’n bwysig?",
+   "known": "what is important?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth sy’n bod?",
+   "known": "what’s the matter?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth sy’n hawdd?",
+   "known": "what is easy?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth sy’n dod gyntaf?",
+   "known": "what comes first?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "beth sy’n bell?",
+   "known": "what is far?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"beth sy’n bell?\" = \"what is far?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

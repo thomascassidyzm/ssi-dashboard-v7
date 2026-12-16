@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0299L01",
+ "seed": 299,
+ "belt": "Brown",
+ "target": "a dweud y gwir",
+ "known": "actually",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0281L01",
+  "target": "a deud y gwir"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "a dweud y gwir, dw i angen bach o gwsg",
+   "known": "actually, I need some sleep",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0281L01B01",
+    "target": "a deud y gwir dw i angen ychydig o gwsg",
+    "known": "actually I need some sleep"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe ar bwys y fynedfa, a dweud y gwir",
+   "known": "it’s near the entrance, actually",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0281L01B06",
+    "target": "mae o’n agos at y fynedfa a deud y gwir",
+    "known": "it’s near the entrance actually"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n bwriadu dod, a dweud y gwir",
+   "known": "I’m not intending to come, actually",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "a dweud y gwir, mae hynny’n swno fel her",
+   "known": "actually, that sounds like a challenge",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0281L01B03",
+    "target": "a deud y gwir mae hynna’n swnio",
+    "known": "actually that sounds"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "a dweud y gwir, sa i’n gwybod",
+   "known": "to tell the truth, I don’t know",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"a dweud y gwir, sa i’n gwybod\" = \"to tell the truth, I don’t know\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

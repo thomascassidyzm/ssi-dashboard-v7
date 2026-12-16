@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0304L01",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "rhedeg",
+ "known": "run",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0286L01",
+  "target": "redeg"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn rhedeg",
+   "known": "I want to run",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "paid rhedeg",
+   "known": "don’t run",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhedeg i’r siop",
+   "known": "to run to the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhedeg gyda’ch gilydd",
+   "known": "to run together",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhedeg i’r dde",
+   "known": "to run to the right",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n rhedeg bob dydd",
+   "known": "I run every day",
+   "fails": [
+    "untaught: bob"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n rhedeg bob dydd\" = \"I run every day\": untaught: bob"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

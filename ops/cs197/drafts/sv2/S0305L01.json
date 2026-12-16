@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0305L01",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "o’n i’n arfer",
+ "known": "I used to",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0287L01",
+  "target": "o’n i’n arfer"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S1128L03B01",
+   "from": "S1128L03",
+   "target": "o’n i’n arfer ymlacio",
+   "known": "I used to relax"
+  },
+  {
+   "id": "cym_sv2_for_eng:S1128L03U01",
+   "from": "S1128L03",
+   "target": "o’n i’n arfer gwylio bach o deledu bnawn dydd Sul",
+   "known": "I used to watch a bit of television on Sunday afternoon"
+  },
+  {
+   "id": "cym_sv2_for_eng:S1213L03B03",
+   "from": "S1213L03",
+   "target": "o’n i’n arfer cyflawni llawer",
+   "known": "I used to achieve a lot"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "o’n i’n arfer chwarae ar y glaswellt",
+   "known": "I used to play on the grass",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n arfer siarad Cymraeg",
+   "known": "I used to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o’n i’n arfer mynd ar goll",
+   "known": "I used to get lost",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"o’n i’n arfer mynd ar goll\" = \"I used to get lost\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

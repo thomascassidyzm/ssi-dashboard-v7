@@ -1,0 +1,97 @@
+{
+ "lego_id": "S0297L02",
+ "seed": 297,
+ "belt": "Brown",
+ "target": "swno",
+ "known": "sounds",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sut mae e’n swno?",
+   "known": "how does it sound?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n swno fel her",
+   "known": "it sounds like a challenge",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n swno fel dy chwaer",
+   "known": "she sounds like your sister",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n swno fel problem",
+   "known": "that doesn’t sound like a problem",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n swno fel bo’ ti’n dost",
+   "known": "it sounds like you’re ill",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hynny’n swno’n dda",
+   "known": "that sounds good",
+   "fails": [
+    "does not contain the LEGO \"swno\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hynny’n swno’n ddiddorol",
+   "known": "that sounds interesting",
+   "fails": [
+    "does not contain the LEGO \"swno\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "so hynny’n swno’n hawdd",
+   "known": "that doesn’t sound easy",
+   "fails": [
+    "does not contain the LEGO \"swno\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n swno’n hapus",
+   "known": "she sounds happy",
+   "fails": [
+    "does not contain the LEGO \"swno\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n swno’n dost",
+   "known": "he sounds ill",
+   "fails": [
+    "does not contain the LEGO \"swno\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

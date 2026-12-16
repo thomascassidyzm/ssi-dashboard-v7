@@ -1,0 +1,81 @@
+{
+ "lego_id": "S0295L02",
+ "seed": 295,
+ "belt": "Brown",
+ "target": "cyntaf",
+ "known": "first",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y tro cyntaf",
+   "known": "the first time",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y peth cyntaf",
+   "known": "the first thing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y cyntaf",
+   "known": "the first",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y diwrnod cyntaf",
+   "known": "the first day",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fe oedd y cyntaf",
+   "known": "he was the first",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "y sioe gyntaf",
+   "known": "the first show",
+   "fails": [
+    "does not contain the LEGO \"cyntaf\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "yr ail ddiwrnod, nid y cyntaf",
+   "known": "the second day, not the first",
+   "fails": [
+    "untaught: nid"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pwy fydd y cyntaf?",
+   "known": "who will be the first?",
+   "fails": [
+    "untaught: pwy"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0302L06",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "i’r dde",
+ "known": "to the right",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0284L06",
+  "target": "i’r dde"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "draw fanco i’r dde",
+   "known": "over there to the right",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "i’r dde falle",
+   "known": "to the right maybe",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "troi i’r dde",
+   "known": "to turn right",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cyn i chi droi i’r dde",
+   "known": "before you turn right",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid mynd i’r dde",
+   "known": "don’t go right",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "i’r dde ar bwys y gwesty",
+   "known": "to the right near the hotel",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"i’r dde ar bwys y gwesty\" = \"to the right near the hotel\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

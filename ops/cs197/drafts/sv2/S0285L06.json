@@ -1,0 +1,80 @@
+{
+ "lego_id": "S0285L06",
+ "seed": 285,
+ "belt": "Brown",
+ "target": "allen i",
+ "known": "I could",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0268L04",
+  "target": "o’n i’n medru"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "allen i ddweud",
+   "known": "I could say",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0268L04B06",
+    "target": "o’n i’n medru deud",
+    "known": "I could say"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allen i gofio",
+   "known": "I could remember",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0268L04B05",
+    "target": "o’n i’n medru cofio",
+    "known": "I could remember"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf allen i ddweud",
+   "known": "that’s the least I could say",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0268L04B01",
+    "target": "dyna’r lleiaf o’n i’n medru deud",
+    "known": "that’s the least I could say"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allen i helpu",
+   "known": "I could help",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allen i drio",
+   "known": "I could try",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "allen i aros tan y gwyliau",
+   "known": "I could wait until the holidays",
+   "fails": [
+    "untaught: tan"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

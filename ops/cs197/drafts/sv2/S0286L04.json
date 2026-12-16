@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0286L04",
+ "seed": 286,
+ "belt": "Brown",
+ "target": "dyw e ddim",
+ "known": "it’s not",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0270L03",
+  "target": "dydy hi ddim"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyw e ddim yn barod",
+   "known": "he’s not ready",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0270L03B03",
+    "target": "dydy hi ddim yn barod",
+    "known": "she’s not ready"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyw e ddim yn gwybod beth mae hi’n dweud",
+   "known": "he doesn’t know what she’s saying",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0270L03B04",
+    "target": "dydy hi ddim yn gwybod beth mae o’n deud",
+    "known": "she doesn’t know what he’s saying"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyw e ddim yn bell",
+   "known": "it’s not far",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dyw e ddim yn broblem",
+   "known": "it’s not a problem",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dyw e ddim am ddim",
+   "known": "it’s not free",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "lego_id": "S0304L05",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "glaswellt",
+ "known": "grass",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0286L03",
+  "target": "gwellt"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0304L06B06",
+   "from": "S0304L06",
+   "target": "mae’n amser da i chwarae ar y glaswellt",
+   "known": "it is a good time to play on the grass"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0305L04B03",
+   "from": "S0305L04",
+   "target": "glaswellt yw hwnna i’r chwith",
+   "known": "that is grass to the left"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid eistedd ar y glaswellt",
+   "known": "don’t sit on the grass",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n caru’r glaswellt",
+   "known": "I love the grass",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eistedd ar y glaswellt",
+   "known": "to sit on the grass",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r glaswellt yn wlyb",
+   "known": "the grass is wet",
+   "fails": [
+    "untaught: wlyb"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r glaswellt yn wlyb\" = \"the grass is wet\": untaught: wlyb"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

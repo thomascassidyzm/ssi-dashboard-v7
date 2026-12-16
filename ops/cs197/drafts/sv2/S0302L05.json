@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0302L05",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "yn lle",
+ "known": "instead of",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0284L05",
+  "target": "yn hytrach nag"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "te yn lle coffi",
+   "known": "tea instead of coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "chwarae yn lle gweithio",
+   "known": "playing instead of working",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "i’r dde yn lle i’r chwith",
+   "known": "to the right instead of to the left",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn eistedd yn lle sefyll",
+   "known": "I want to sit instead of standing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "troi yn lle mynd yn syth",
+   "known": "to turn instead of going straight",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "siarad Cymraeg yn lle Saesneg",
+   "known": "to speak Welsh instead of English",
+   "fails": [
+    "untaught: saesneg"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dishgled yn lle coffi",
+   "known": "a cuppa instead of coffee",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dishgled yn lle coffi\" = \"a cuppa instead of coffee\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

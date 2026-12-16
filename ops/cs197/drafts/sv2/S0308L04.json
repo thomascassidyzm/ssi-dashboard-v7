@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0308L04",
+ "seed": 308,
+ "belt": "Brown",
+ "target": "cymrodd",
+ "known": "took",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0290L02",
+  "target": "cymerodd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "cymrodd sawl awr",
+   "known": "it took several hours",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cymrodd y car flynyddoedd",
+   "known": "the car took years",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cymrodd hi’r coffi",
+   "known": "she took the coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cymrodd fe fy un i",
+   "known": "he took mine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cymrodd y ferch y car",
+   "known": "the girl took the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "cymrodd wythnos",
+   "known": "it took a week",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"cymrodd wythnos\" = \"it took a week\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

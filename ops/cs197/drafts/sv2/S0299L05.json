@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0299L05",
+ "seed": 299,
+ "belt": "Brown",
+ "target": "cau",
+ "known": "close",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid cau drws y fynedfa",
+   "known": "don’t close the entrance door",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn cau drws",
+   "known": "I want to close a door",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pryd mae’r siop yn cau?",
+   "known": "when does the shop close?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r gwesty yn cau heno",
+   "known": "the hotel is closing tonight",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n bwriadu cau drws",
+   "known": "I’m not intending to close a door",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ma fe’n cau drws y siop",
+   "known": "he’s closing the shop door",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ma fe’n cau drws y siop\" = \"he’s closing the shop door\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

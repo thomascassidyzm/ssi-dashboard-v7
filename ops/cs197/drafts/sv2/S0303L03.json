@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0303L03",
+ "seed": 303,
+ "belt": "Brown",
+ "target": "mae’n gas ’da fi",
+ "known": "I hate",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0285L01",
+  "target": "dw i’n casau"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0303L04B07",
+   "from": "S0303L04",
+   "target": "mae’n gas ’da fi eistedd pan ti’n sefyll",
+   "known": "I hate sitting when you are standing"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n gas ’da fi drafferth",
+   "known": "I hate trouble",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae’n gas ’da fi fynd ar goll",
+   "known": "I hate getting lost",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n gas ’da fi ddadlau",
+   "known": "I hate arguing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n gas ’da fi aros",
+   "known": "I hate waiting",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n gas ’da fi de",
+   "known": "I hate tea",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’n gas ’da fi de\" = \"I hate tea\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

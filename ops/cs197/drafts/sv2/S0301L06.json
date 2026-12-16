@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0301L06",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "heb ddadlau",
+ "known": "without arguing",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0283L05",
+  "target": "heb ddadlau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae hi’n moyn siarad gyda ti heb ddadlau",
+   "known": "she wants to speak with you without arguing",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L05B04",
+    "target": "mae hi isio siarad efo chdi heb ddadlau",
+    "known": "she wants to speak with you without arguing"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eistedd gyda’ch gilydd heb ddadlau",
+   "known": "to sit together without arguing",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L05B03",
+    "target": "eistedd efo’ch gilydd heb ddadlau",
+    "known": "to sit together without arguing"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn siarad heb ddadlau",
+   "known": "I want to speak without arguing",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0283L05B02",
+    "target": "dw i isio siarad heb ddadlau",
+    "known": "I want to speak without arguing"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "siarad gyda’ch gilydd heb ddadlau",
+   "known": "to speak together without arguing",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"siarad gyda’ch gilydd heb ddadlau\" = \"to speak together without arguing\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

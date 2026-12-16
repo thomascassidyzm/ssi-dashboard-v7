@@ -1,0 +1,74 @@
+{
+ "lego_id": "S0286L01",
+ "seed": 286,
+ "belt": "Brown",
+ "target": "yn bell",
+ "known": "far",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyw’r gwesty ddim yn bell",
+   "known": "the hotel isn’t far",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n mynd yn bell",
+   "known": "he’s going far",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "yn bell o’r gwesty",
+   "known": "far from the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyw’r siop ddim yn bell",
+   "known": "the shop isn’t far",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r gwyliau yn bell",
+   "known": "the holidays are far off",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "so hynny’n bell",
+   "known": "that’s not far",
+   "fails": [
+    "does not contain the LEGO \"yn bell\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ydy e’n bell?",
+   "known": "is it far?",
+   "fails": [
+    "does not contain the LEGO \"yn bell\" as whole words",
+    "untaught: ydy"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

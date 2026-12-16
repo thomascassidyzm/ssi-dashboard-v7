@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0301L02",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "ynoch chi",
+ "known": "in you",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n ymddiried ynoch chi",
+   "known": "I trust you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n ymddiried ynoch chi",
+   "known": "I don’t trust you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i ymddiried ynoch chi?",
+   "known": "can I trust you?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae her ynoch chi",
+   "known": "there’s a challenge in you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n ymddiried ynoch chi nawr",
+   "known": "I trust you now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n credu ynoch chi",
+   "known": "I believe in you",
+   "fails": [
+    "untaught: credu"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "bu bron i fi ymddiried ynoch chi",
+   "known": "I almost trusted you",
+   "fails": [
+    "untaught: bu bron"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0304L04",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "ar draws",
+ "known": "across",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0286L02",
+  "target": "ar draws"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "cerdded ar draws y glaswellt",
+   "known": "to walk across the grass",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ar draws y ffordd",
+   "known": "across the road",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mynd ar draws y bont",
+   "known": "to go across the bridge",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid rhedeg ar draws y ffordd",
+   "known": "don’t run across the road",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd ar draws nawr",
+   "known": "I’m going across now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ar draws y dre",
+   "known": "across the town",
+   "fails": [
+    "untaught: dre"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ar draws y dre\" = \"across the town\": untaught: dre"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

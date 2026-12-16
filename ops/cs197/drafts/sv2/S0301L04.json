@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0301L04",
+ "seed": 301,
+ "belt": "Brown",
+ "target": "tasen i ond",
+ "known": "if only I",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "tasen i ond yn gwybod",
+   "known": "if only I knew",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tasen i ond yn gallu helpu",
+   "known": "if only I could help",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tasen i ond yn gallu siarad Cymraeg",
+   "known": "if only I could speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tasen i ond yn gallu ymddiried ynoch chi",
+   "known": "if only I could trust you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tasen i ond yn gallu dod",
+   "known": "if only I could come",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "tasen i ond yn cofio",
+   "known": "if only I remembered",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"tasen i ond yn cofio\" = \"if only I remembered\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

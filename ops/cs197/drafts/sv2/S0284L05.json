@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0284L05",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "gwyliau",
+ "known": "holidays",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0286L03B06",
+   "from": "S0286L03",
+   "target": "ma fe wedi bod yn moyn gwyliau",
+   "known": "he’s been wanting holidays"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ar ôl y gwyliau",
+   "known": "after the holidays",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn i’r gwyliau gwpla",
+   "known": "I don’t want the holidays to finish",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn gwyliau",
+   "known": "I want holidays",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cyn y gwyliau",
+   "known": "before the holidays",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gwyliau am ddim",
+   "known": "free holidays",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gwyliau am ddim\" = \"free holidays\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

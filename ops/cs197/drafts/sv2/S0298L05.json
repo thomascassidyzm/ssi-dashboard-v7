@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0298L05",
+ "seed": 298,
+ "belt": "Brown",
+ "target": "tu fewn i’r",
+ "known": "inside the",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "tu fewn i’r siop",
+   "known": "inside the shop",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ma fe tu fewn i’r gwesty",
+   "known": "he’s inside the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n aros tu fewn i’r fynedfa",
+   "known": "I’m waiting inside the entrance",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi tu fewn i’r tŷ",
+   "known": "she’s inside the house",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tu fewn i’r wal",
+   "known": "inside the wall",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sa i’n moyn mynd tu fewn i’r gwesty",
+   "known": "I don’t want to go inside the hotel",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"sa i’n moyn mynd tu fewn i’r gwesty\" = \"I don’t want to go inside the hotel\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

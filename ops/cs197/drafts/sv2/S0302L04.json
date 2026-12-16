@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0302L04",
+ "seed": 302,
+ "belt": "Brown",
+ "target": "i’r chwith",
+ "known": "to the left",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0284L04",
+  "target": "i’r chwith"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "cyn i chi droi i’r chwith",
+   "known": "before you turn left",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn mynd i’r chwith",
+   "known": "I want to go left",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "troi i’r chwith ar bwys y siop",
+   "known": "to turn left near the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "i’r chwith draw fanco",
+   "known": "to the left over there",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid troi i’r chwith",
+   "known": "don’t turn left",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ewch i’r chwith",
+   "known": "go left",
+   "fails": [
+    "untaught: ewch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r siop i’r chwith",
+   "known": "the shop is to the left",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r siop i’r chwith\" = \"the shop is to the left\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

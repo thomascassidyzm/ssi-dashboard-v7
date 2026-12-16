@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0290L07",
+ "seed": 290,
+ "belt": "Brown",
+ "target": "llygaid crac",
+ "known": "angry eyes",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "llygaid crac",
+   "known": "angry eyes",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ma gyda fe llygaid crac",
+   "known": "he has angry eyes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n hoffi’r llygaid crac",
+   "known": "I don’t like the angry eyes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna oedd y llygaid crac",
+   "known": "those were the angry eyes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ta beth, dyna’r llygaid crac",
+   "known": "anyway, those are the angry eyes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ma gyda hi lygaid crac",
+   "known": "she has angry eyes",
+   "fails": [
+    "does not contain the LEGO \"llygaid crac\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pam y llygaid crac?",
+   "known": "why the angry eyes?",
+   "fails": [
+    "untaught: pam"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ma gyda hi lygaid crac\" = \"she has angry eyes\": does not contain the LEGO \"llygaid crac\" as whole words",
+  "\"pam y llygaid crac?\" = \"why the angry eyes?\": untaught: pam"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

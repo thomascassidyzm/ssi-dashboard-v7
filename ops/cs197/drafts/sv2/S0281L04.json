@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0281L04",
+ "seed": 281,
+ "belt": "Brown",
+ "target": "ffeithiau",
+ "known": "facts",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0264L04",
+  "target": "ffeithiau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "alla i esbonio’r ffeithiau",
+   "known": "I can explain the facts",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0264L04B03",
+    "target": "medra i esbonio y ffeithiau",
+    "known": "I can explain the facts"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "do’n i ddim yn gwybod y ffeithiau cyn i ni siarad",
+   "known": "I didn’t know the facts before we spoke",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0264L04B01",
+    "target": "do’n i ddim yn gwybod y ffeithiau cyn i ni siarad",
+    "known": "I didn’t know the facts before we spoke"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn gwybod y ffeithiau",
+   "known": "I want to know the facts",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth yw’r ffeithiau?",
+   "known": "what are the facts?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y ffeithiau yw",
+   "known": "the facts are",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ffeithiau pwysig",
+   "known": "important facts",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ffeithiau pwysig\" = \"important facts\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

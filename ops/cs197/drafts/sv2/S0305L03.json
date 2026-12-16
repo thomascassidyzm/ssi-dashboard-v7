@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0305L03",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "ffor’ hyn",
+ "known": "around here",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S1506L03",
+  "target": "yn yr ardal hon"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n byw ffor’ hyn",
+   "known": "I live around here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n byw ffor’ hyn?",
+   "known": "do you live around here?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae siop ffor’ hyn",
+   "known": "there’s a shop around here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n byw ffor’ hyn",
+   "known": "I don’t live around here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dewch ffor’ hyn",
+   "known": "come this way",
+   "fails": [
+    "untaught: dewch"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dewch ffor’ hyn\" = \"come this way\": untaught: dewch"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

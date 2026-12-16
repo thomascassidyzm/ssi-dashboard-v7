@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0296L02",
+ "seed": 296,
+ "belt": "Brown",
+ "target": "colli",
+ "known": "to lose",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sa i’n moyn colli",
+   "known": "I don’t want to lose",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n colli",
+   "known": "I’m losing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydda i byth yn colli",
+   "known": "I will never lose",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so fe’n bwriadu colli",
+   "known": "he’s not intending to lose",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n colli?",
+   "known": "are you losing?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "colli’r sioe",
+   "known": "to miss the show",
+   "fails": [
+    "does not contain the LEGO \"colli\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"colli’r sioe\" = \"to miss the show\": does not contain the LEGO \"colli\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

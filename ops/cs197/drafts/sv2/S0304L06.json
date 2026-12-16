@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0304L06",
+ "seed": 304,
+ "belt": "Brown",
+ "target": "i fi beidio",
+ "known": "so that I don’t",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0286L04",
+  "target": "fel na fydda i’n"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "i fi beidio mynd ar goll",
+   "known": "so that I don’t get lost",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "i fi beidio cael fy ngadael",
+   "known": "so that I don’t get left",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "i fi beidio colli",
+   "known": "so that I don’t lose",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "i fi beidio anghofio",
+   "known": "so that I don’t forget",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "i fi beidio dadlau",
+   "known": "so that I don’t argue",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"i fi beidio dadlau\" = \"so that I don’t argue\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

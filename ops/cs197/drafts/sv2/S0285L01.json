@@ -1,0 +1,81 @@
+{
+ "lego_id": "S0285L01",
+ "seed": 285,
+ "belt": "Brown",
+ "target": "calon",
+ "known": "heart",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "calon fawr",
+   "known": "a big heart",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "calon dy chwaer",
+   "known": "your sister’s heart",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae calon gyda hi",
+   "known": "she has a heart",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "calon fach",
+   "known": "a little heart",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae calon fawr gyda fe",
+   "known": "he has a big heart",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ma gyda hi galon garedig",
+   "known": "she has a kind heart",
+   "fails": [
+    "does not contain the LEGO \"calon\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "diolch o’r galon",
+   "known": "thanks from the heart",
+   "fails": [
+    "does not contain the LEGO \"calon\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma gyda fe galon fawr",
+   "known": "he has a big heart",
+   "fails": [
+    "does not contain the LEGO \"calon\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

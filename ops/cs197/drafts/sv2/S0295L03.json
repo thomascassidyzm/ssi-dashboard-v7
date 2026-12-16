@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0295L03",
+ "seed": 295,
+ "belt": "Brown",
+ "target": "sioe",
+ "known": "show",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0297L04B05",
+   "from": "S0297L04",
+   "target": "dw i angen gwneud bach o sioe",
+   "known": "I need to make a bit of a a show"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0297L04B02",
+   "from": "S0297L04",
+   "target": "bach o sioe",
+   "known": "a bit of a show"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sioe ddiddorol",
+   "known": "an interesting show",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y sioe fwya",
+   "known": "the biggest show",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n bwriadu gweld y sioe",
+   "known": "I’m intending to see the show",
+   "fails": [
+    "untaught: bwriadu"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n bwriadu gweld y sioe\" = \"I’m intending to see the show\": untaught: bwriadu"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

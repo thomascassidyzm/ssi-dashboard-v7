@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0307L03",
+ "seed": 307,
+ "belt": "Brown",
+ "target": "diogel",
+ "known": "safe",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ma fe’n diogel",
+   "known": "it’s safe",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dinas diogel",
+   "known": "a safe city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo’n diogel",
+   "known": "I feel safe",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "diogel ar y bont",
+   "known": "safe on the bridge",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r siop yn diogel",
+   "known": "the shop is safe",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n ddiogel ffor’ hyn",
+   "known": "it’s safe around here",
+   "fails": [
+    "does not contain the LEGO \"diogel\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’n ddiogel ffor’ hyn\" = \"it’s safe around here\": does not contain the LEGO \"diogel\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

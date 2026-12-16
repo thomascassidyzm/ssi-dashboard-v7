@@ -1,0 +1,87 @@
+{
+ "lego_id": "S0281L01",
+ "seed": 281,
+ "belt": "Brown",
+ "target": "rhan o’r",
+ "known": "part of the",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0264L01",
+  "target": "rhan o’r"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "rhan o’r siop",
+   "known": "part of the shop",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0264L01U01",
+    "target": "rhan o’r siop",
+    "known": "part of the shop"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gofynna i iddi brynu rhan o’r siop",
+   "known": "I will ask her to buy part of the shop",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0264L01B01",
+    "target": "bydda i’n gofyn iddi brynu rhan o’r siop",
+    "known": "I will ask her to buy part of the shop"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhan o’r wal",
+   "known": "part of the wall",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn bod yn rhan o’r grŵp",
+   "known": "I want to be part of the group",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhan o’r ffilm",
+   "known": "part of the film",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n cofio rhan o’r ffilm",
+   "known": "I remember part of the film",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhan o’r dringo",
+   "known": "part of the climb",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n cofio rhan o’r ffilm\" = \"I remember part of the film\": no use slot left",
+  "\"rhan o’r dringo\" = \"part of the climb\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

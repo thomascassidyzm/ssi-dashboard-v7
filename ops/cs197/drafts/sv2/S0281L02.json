@@ -1,0 +1,84 @@
+{
+ "lego_id": "S0281L02",
+ "seed": 281,
+ "belt": "Brown",
+ "target": "broblem",
+ "known": "problem",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0264L02",
+  "target": "problem"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "so hynny’n broblem",
+   "known": "that’s not a problem",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna’r broblem",
+   "known": "that’s the problem",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth yw’r broblem?",
+   "known": "what’s the problem?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y broblem yw nag ŷn ni’n gwybod",
+   "known": "the problem is that we don’t know",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y broblem yw",
+   "known": "the problem is",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sa i’n moyn problem",
+   "known": "I don’t want a problem",
+   "fails": [
+    "does not contain the LEGO \"broblem\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dim problem",
+   "known": "no problem",
+   "fails": [
+    "does not contain the LEGO \"broblem\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae problem",
+   "known": "there’s a problem",
+   "fails": [
+    "does not contain the LEGO \"broblem\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

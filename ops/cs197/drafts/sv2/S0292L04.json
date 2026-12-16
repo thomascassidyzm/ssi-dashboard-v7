@@ -1,0 +1,88 @@
+{
+ "lego_id": "S0292L04",
+ "seed": 292,
+ "belt": "Brown",
+ "target": "caru",
+ "known": "love",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0274L06",
+  "target": "yn caru"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ma fe’n caru aros tan y diwedd",
+   "known": "he loves waiting until the end",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0274L06B06",
+    "target": "maen nhw’n caru aros tan y diwedd",
+    "known": "they love waiting until the end"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fydda i byth yn caru unrhyw beth hawdd",
+   "known": "I will never love anything easy",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0274L06B02",
+    "target": "fydda i byth yn caru unrhywbeth hawdd",
+    "known": "I will never love anything easy"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n caru dishgled o de",
+   "known": "I love a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n caru siarad Cymraeg",
+   "known": "I love speaking Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n caru",
+   "known": "he loves",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0274L06B04",
+    "target": "mae o’n caru",
+    "known": "he loves"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hi’n caru’r gwyliau",
+   "known": "she loves the holidays",
+   "fails": [
+    "does not contain the LEGO \"caru\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ŷn ni’n caru’r gwesty",
+   "known": "we love the hotel",
+   "fails": [
+    "does not contain the LEGO \"caru\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

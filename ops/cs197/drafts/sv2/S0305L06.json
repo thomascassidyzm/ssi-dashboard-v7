@@ -1,0 +1,91 @@
+{
+ "lego_id": "S0305L06",
+ "seed": 305,
+ "belt": "Brown",
+ "target": "dinas",
+ "known": "city",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dinas fawr",
+   "known": "a big city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dinas ddiddorol",
+   "known": "an interesting city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dinas ar draws y bont",
+   "known": "a city across the bridge",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dinas fach",
+   "known": "a small city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dinas newydd",
+   "known": "a new city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n caru’r ddinas",
+   "known": "I love the city",
+   "fails": [
+    "does not contain the LEGO \"dinas\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "yn y ddinas",
+   "known": "in the city",
+   "fails": [
+    "does not contain the LEGO \"dinas\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dinas diogel",
+   "known": "a safe city",
+   "fails": [
+    "untaught: diogel"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r dinas yn fawr",
+   "known": "the city is big",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r dinas yn fawr\" = \"the city is big\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

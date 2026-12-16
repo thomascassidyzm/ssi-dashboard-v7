@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0292L03",
+ "seed": 292,
+ "belt": "Brown",
+ "target": "dishgled o",
+ "known": "a cup of",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dishgled o de",
+   "known": "a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dishgled o goffi",
+   "known": "a cup of coffee",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn dishgled o de",
+   "known": "I want a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "gad i fi wneud dishgled o de",
+   "known": "let me make a cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dishgled o de am ddim",
+   "known": "a free cup of tea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i ddishgled o goffi?",
+   "known": "can I have a cup of coffee?",
+   "fails": [
+    "does not contain the LEGO \"dishgled o\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ga i ddishgled o goffi?\" = \"can I have a cup of coffee?\": does not contain the LEGO \"dishgled o\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

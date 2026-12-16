@@ -1,0 +1,86 @@
+{
+ "lego_id": "S0285L04",
+ "seed": 285,
+ "belt": "Brown",
+ "target": "ma gyda hi",
+ "known": "she has",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0268L01",
+  "target": "mae ganddi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ma gyda hi siop",
+   "known": "she has a shop",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0268L01B07",
+    "target": "mae ganddi siop",
+    "known": "she has a shop"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma gyda hi ffeithiau",
+   "known": "she has facts",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0268L01B04",
+    "target": "mae ganddi ffeithiau",
+    "known": "she has facts"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma gyda hi ail ddiwrnod y gwyliau",
+   "known": "she has the second day of the holidays",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0268L01B03",
+    "target": "mae ganddi ail ddiwrnod y gwyliau",
+    "known": "she has the second day of the holidays"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma gyda hi gwpl o gardiau post",
+   "known": "she has some postcards",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0268L01U01",
+    "target": "mae ganddi ychydig o gardiau post",
+    "known": "she has some postcards"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma gyda hi galon garedig",
+   "known": "she has a kind heart",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ma gyda hi broblem",
+   "known": "she has a problem",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ma gyda hi broblem\" = \"she has a problem\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
