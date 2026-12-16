@@ -1,0 +1,124 @@
+{
+  "course_code": "cym_sv2_for_eng",
+  "event_id": "5b033315-613b-4793-a52e-58e89e1b8f40",
+  "actor": "sv2-fullbuild-apply Refill245 (cs #253)",
+  "created_at": "2026-12-16T11:14:48.992Z",
+  "how_to_undo": "POST /api/production/cym_sv2_for_eng/edit-batch {\"undo_file\":\"2026-12-16T11-14-48-991Z-5b033315-613b-4793-a52e-58e89e1b8f40.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L01U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0038L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0036L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0035L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0032L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L03U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L02U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0024L02U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0024L02U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0022L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L01U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0019L01U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0019L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0018L01U08",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0018L01U07",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0018L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0017L02U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0017L01U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0016L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0012L02U06",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0010L01U05",
+      "restore": true
+    }
+  ]
+}
