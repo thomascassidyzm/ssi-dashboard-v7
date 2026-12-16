@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0318L05",
+ "seed": 318,
+ "belt": "Brown",
+ "target": "tair",
+ "known": "three",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "tair merch",
+   "known": "three girls",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tair munud",
+   "known": "three minutes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tair dinas",
+   "known": "three cities",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tair siop",
+   "known": "three shops",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tair wythnos",
+   "known": "three weeks",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "tair gwaith",
+   "known": "three times",
+   "fails": [
+    "untaught: gwaith"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"tair gwaith\" = \"three times\": untaught: gwaith"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

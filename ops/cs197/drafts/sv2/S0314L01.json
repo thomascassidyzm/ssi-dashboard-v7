@@ -1,0 +1,74 @@
+{
+ "lego_id": "S0314L01",
+ "seed": 314,
+ "belt": "Brown",
+ "target": "babi",
+ "known": "baby",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "babi newydd",
+   "known": "a new baby",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "babi bach",
+   "known": "a little baby",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dala’r babi",
+   "known": "I’m holding the baby",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ble mae’r babi?",
+   "known": "where’s the baby?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r babi gyda fi",
+   "known": "I have the baby",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r babi’n cysgu",
+   "known": "the baby is sleeping",
+   "fails": [
+    "does not contain the LEGO \"babi\" as whole words",
+    "untaught: cysgu"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "eu babi nhw",
+   "known": "their baby",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "lego_id": "S0320L02",
+ "seed": 320,
+ "belt": "Brown",
+ "target": "cadw",
+ "known": "to keep",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0302L02",
+  "target": "i gadw"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn cadw hwn",
+   "known": "I want to keep this",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cadw fy un i",
+   "known": "to keep mine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn cadw fy allweddi",
+   "known": "I want to keep my keys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "cadw dy un di",
+   "known": "keep yours",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cadw fy un i yn y car",
+   "known": "I keep mine in the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "alla i cadw’r allweddi?",
+   "known": "can I keep the keys?",
+   "fails": [
+    "does not contain the LEGO \"cadw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cadw’n ddiogel",
+   "known": "to keep safe",
+   "fails": [
+    "does not contain the LEGO \"cadw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "paid cadw’r car",
+   "known": "don’t keep the car",
+   "fails": [
+    "does not contain the LEGO \"cadw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cadw’r tŷ",
+   "known": "to keep the house",
+   "fails": [
+    "does not contain the LEGO \"cadw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnewch chi cadw hwn i fi?",
+   "known": "will you keep this for me?",
+   "fails": [
+    "untaught: wnewch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cadw’r allweddi yn y car",
+   "known": "I keep the keys in the car",
+   "fails": [
+    "does not contain the LEGO \"cadw\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

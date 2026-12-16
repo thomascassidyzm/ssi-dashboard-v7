@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0312L02",
+ "seed": 312,
+ "belt": "Brown",
+ "target": "daeth",
+ "known": "came",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "daeth hi ddoe",
+   "known": "she came yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y newyddion",
+   "known": "the news came",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth fe i’r swyddfa",
+   "known": "he came to the office",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y car",
+   "known": "the car came",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau ohonyn nhw",
+   "known": "they both came",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "daeth hi lan",
+   "known": "she came up",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"daeth hi lan\" = \"she came up\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

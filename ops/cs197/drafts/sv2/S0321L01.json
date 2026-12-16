@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0321L01",
+ "seed": 321,
+ "belt": "Brown",
+ "target": "wnewch chi?",
+ "known": "will you?",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnewch chi helpu?",
+   "known": "will you help?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnewch chi ddod?",
+   "known": "will you come?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnewch chi aros?",
+   "known": "will you wait?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnewch chi siarad Cymraeg?",
+   "known": "will you speak Welsh?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnewch chi ddala’r drws?",
+   "known": "will you hold the door?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnewch chi ddod gyda fi?",
+   "known": "will you come with me?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnewch chi ddod gyda fi?\" = \"will you come with me?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0322L04",
+ "seed": 322,
+ "belt": "Brown",
+ "target": "unrhywun",
+ "known": "anyone",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0304L02",
+  "target": "unrhyw un"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "oes unrhywun yma?",
+   "known": "is anyone here?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so unrhywun yn gwybod",
+   "known": "nobody knows",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "unrhywun arall?",
+   "known": "anyone else?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "weles i ddim unrhywun",
+   "known": "I didn’t see anyone",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "unrhywun yn y swyddfa?",
+   "known": "anyone in the office?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid dweud wrth unrhywun",
+   "known": "don’t tell anyone",
+   "fails": [
+    "untaught: wrth"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"paid dweud wrth unrhywun\" = \"don’t tell anyone\": untaught: wrth"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

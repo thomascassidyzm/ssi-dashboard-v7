@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0316L02",
+ "seed": 316,
+ "belt": "Brown",
+ "target": "byddi di’n",
+ "known": "you’ll",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "byddi di’n iawn",
+   "known": "you’ll be fine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddi di’n gweld",
+   "known": "you’ll see",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddi di’n caru’r ddinas",
+   "known": "you’ll love the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddi di’n mynd ar goll",
+   "known": "you’ll get lost",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddi di’n cyrraedd nes ymlaen",
+   "known": "you’ll arrive later",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "byddi di’n hapus",
+   "known": "you’ll be happy",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"byddi di’n hapus\" = \"you’ll be happy\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0334L05",
+ "seed": 334,
+ "belt": "Brown",
+ "target": "sych",
+ "known": "dry",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S1554L02",
+  "target": "yn sych"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dillad sych",
+   "known": "dry clothes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r dillad yn sych",
+   "known": "the clothes are dry",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tywel sych",
+   "known": "a dry towel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "aros yn sych",
+   "known": "to stay dry",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n sych nawr",
+   "known": "I’m dry now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "diwrnod sych",
+   "known": "a dry day",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"diwrnod sych\" = \"a dry day\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0309L03",
+ "seed": 309,
+ "belt": "Brown",
+ "target": "allweddi",
+ "known": "keys",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0291L07",
+  "target": "goriadau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ble mae’r allweddi?",
+   "known": "where are the keys?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi colli’r allweddi",
+   "known": "I’ve lost the keys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am yr allweddi",
+   "known": "I’m looking for the keys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r allweddi gyda fi",
+   "known": "I have the keys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r allweddi yn y car",
+   "known": "the keys are in the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "allweddi’r car",
+   "known": "the car keys",
+   "fails": [
+    "does not contain the LEGO \"allweddi\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "allweddi’r swyddfa",
+   "known": "the office keys",
+   "fails": [
+    "does not contain the LEGO \"allweddi\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

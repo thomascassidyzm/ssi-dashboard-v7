@@ -1,0 +1,69 @@
+{
+ "lego_id": "S0309L05",
+ "seed": 309,
+ "belt": "Brown",
+ "target": "ar agor",
+ "known": "open",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0291L04",
+  "target": "ar agor"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ar agor",
+   "known": "open",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae’r drws ar agor",
+   "known": "the door is open",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r gwesty ar agor",
+   "known": "the hotel is open",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r siop ar agor heddiw",
+   "known": "the shop is open today",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ydy’r siop ar agor?",
+   "known": "is the shop open?",
+   "fails": [
+    "untaught: ydy"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ydy’r swyddfa ar agor heddiw?",
+   "known": "is the office open today?",
+   "fails": [
+    "untaught: ydy"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

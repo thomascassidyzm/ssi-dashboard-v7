@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0319L01",
+ "seed": 319,
+ "belt": "Brown",
+ "target": "cael hi’n",
+ "known": "finding it",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n cael hi’n anodd",
+   "known": "I find it difficult",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n cael hi’n hawdd?",
+   "known": "do you find it easy?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n cael hi’n anodd",
+   "known": "he finds it difficult",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cael hi’n ddiddorol",
+   "known": "I find it interesting",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so fi’n cael hi’n hawdd",
+   "known": "I don’t find it easy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyt ti’n cael hi’n anodd?",
+   "known": "do you find it hard?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wyt ti’n cael hi’n anodd?\" = \"do you find it hard?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

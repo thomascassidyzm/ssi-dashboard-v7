@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0321L04",
+ "seed": 321,
+ "belt": "Brown",
+ "target": "cyfri",
+ "known": "count",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n cyfri",
+   "known": "I’m counting",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i cyfri nhw?",
+   "known": "can I count them?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid cyfri",
+   "known": "don’t count",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gallu cyfri yn Gymraeg",
+   "known": "I can count in Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n gallu cyfri?",
+   "known": "can you count?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "cyfri i dri",
+   "known": "to count to three",
+   "fails": [
+    "untaught: dri"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cyfri’r arian",
+   "known": "to count the money",
+   "fails": [
+    "does not contain the LEGO \"cyfri\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cyfri’r munudau",
+   "known": "I’m counting the minutes",
+   "fails": [
+    "does not contain the LEGO \"cyfri\" as whole words",
+    "untaught: munudau"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0311L03",
+ "seed": 311,
+ "belt": "Brown",
+ "target": "ffeindies i’r",
+ "known": "I found the",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0313L04B02",
+   "from": "S0313L04",
+   "target": "ffeindies i’r un broblem",
+   "known": "I found the same problem"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ffeindies i’r allweddi",
+   "known": "I found the keys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ffeindies i’r tŷ perffaith yn y ddinas",
+   "known": "I found the perfect house in the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ffeindies i’r siop",
+   "known": "I found the shop",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ffeindies i’r gwesty",
+   "known": "I found the hotel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ffeindies i’r swyddfa",
+   "known": "I found the office",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ffeindies i’r swyddfa\" = \"I found the office\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

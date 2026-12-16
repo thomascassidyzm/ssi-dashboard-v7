@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0310L02",
+ "seed": 310,
+ "belt": "Brown",
+ "target": "fy mhen",
+ "known": "my head",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0292L02",
+  "target": "fy mhen"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0312L02B06",
+   "from": "S0312L02",
+   "target": "ti’n siarad tra bo’ fi’n colli fy mhen",
+   "known": "you speak while I lose my head"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae fy mhen yn brifo",
+   "known": "my head hurts",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fy mhen i",
+   "known": "my head",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dala fy mhen",
+   "known": "I’m holding my head",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy mhen yn brifo mwyaf",
+   "known": "my head hurts most",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fy mhen yn y bore",
+   "known": "my head in the morning",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fy mhen yn y bore\" = \"my head in the morning\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

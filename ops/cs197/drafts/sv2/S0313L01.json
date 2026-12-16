@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0313L01",
+ "seed": 313,
+ "belt": "Brown",
+ "target": "dychmygu",
+ "known": "imagine",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0295L02",
+  "target": "dychmygu"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dychmygu tŷ perffaith",
+   "known": "to imagine a perfect house",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i ddim dychmygu",
+   "known": "I can’t imagine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dychmygu",
+   "known": "I imagine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dychmygu fy hunan yn y ddinas",
+   "known": "I imagine myself in the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n gallu dychmygu?",
+   "known": "can you imagine?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dychmygu’r ddinas",
+   "known": "to imagine the city",
+   "fails": [
+    "does not contain the LEGO \"dychmygu\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dychmygu’r ddinas\" = \"to imagine the city\": does not contain the LEGO \"dychmygu\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

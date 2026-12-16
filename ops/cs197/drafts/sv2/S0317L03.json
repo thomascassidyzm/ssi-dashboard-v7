@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0317L03",
+ "seed": 317,
+ "belt": "Brown",
+ "target": "twp",
+ "known": "stupid",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0299L04",
+  "target": "yn ddwl"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "syniad twp",
+   "known": "a stupid idea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyn twp",
+   "known": "a stupid man",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgus twp",
+   "known": "a stupid excuse",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "car twp",
+   "known": "a stupid car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so hwnna’n syniad twp",
+   "known": "that isn’t a stupid idea",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid bod yn dwp",
+   "known": "don’t be stupid",
+   "fails": [
+    "does not contain the LEGO \"twp\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "so fe’n dwp",
+   "known": "he isn’t stupid",
+   "fails": [
+    "does not contain the LEGO \"twp\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

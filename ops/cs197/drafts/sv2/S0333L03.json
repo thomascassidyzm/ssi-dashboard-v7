@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0333L03",
+ "seed": 333,
+ "belt": "Brown",
+ "target": "eglwys fach",
+ "known": "small church",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "eglwys fach",
+   "known": "a small church",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eglwys fach y pentref",
+   "known": "the village’s small church",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae eglwys fach ffor’ hyn",
+   "known": "there’s a small church around here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eglwys fach dawel",
+   "known": "a quiet little church",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eglwys fach ar bwys y siop",
+   "known": "a small church near the shop",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n caru’r eglwys fach",
+   "known": "I love the little church",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n caru’r eglwys fach\" = \"I love the little church\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0326L01",
+ "seed": 326,
+ "belt": "Brown",
+ "target": "sa i’n",
+ "known": "I don’t",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0060L01",
+  "target": "dw i ddim"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "sa i’n gwybod",
+   "known": "I don’t know",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "sa i’n moyn mynd",
+   "known": "I don’t want to go",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n deall",
+   "known": "I don’t understand",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n cytuno",
+   "known": "I don’t agree",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "sa i’n becso",
+   "known": "I don’t care",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sa i’n cofio",
+   "known": "I don’t remember",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"sa i’n cofio\" = \"I don’t remember\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

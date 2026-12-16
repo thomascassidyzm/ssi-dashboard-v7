@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0330L03",
+ "seed": 330,
+ "belt": "Brown",
+ "target": "dillad glân",
+ "known": "clean clothes",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dillad glân",
+   "known": "clean clothes",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ble mae’r dillad glân?",
+   "known": "where are the clean clothes?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen dillad glân",
+   "known": "I need clean clothes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae dillad glân lan stâr",
+   "known": "there are clean clothes upstairs",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dillad glân i’r babi",
+   "known": "clean clothes for the baby",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "so’r dillad glân yn sych",
+   "known": "the clean clothes aren’t dry",
+   "fails": [
+    "untaught: sych"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"so’r dillad glân yn sych\" = \"the clean clothes aren’t dry\": untaught: sych"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0318L03",
+ "seed": 318,
+ "belt": "Brown",
+ "target": "pedair munud",
+ "known": "four minutes",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pedair munud",
+   "known": "four minutes",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mewn pedair munud",
+   "known": "in four minutes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "aros pedair munud",
+   "known": "to wait four minutes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pedair munud yn ôl",
+   "known": "four minutes ago",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae pedair munud gyda ni",
+   "known": "we have four minutes",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pedair munud i fynd",
+   "known": "four minutes to go",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pedair munud i fynd\" = \"four minutes to go\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

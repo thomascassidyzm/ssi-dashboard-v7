@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0333L02",
+ "seed": 333,
+ "belt": "Brown",
+ "target": "pentref",
+ "known": "village",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pentref bach",
+   "known": "a small village",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n byw mewn pentref",
+   "known": "I live in a village",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pentref tawel",
+   "known": "a quiet village",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pentref ar bwys y ddinas",
+   "known": "a village near the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pentref Cymraeg",
+   "known": "a Welsh village",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r pentref yn bert",
+   "known": "the village is pretty",
+   "fails": [
+    "untaught: bert"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r pentref yn bert\" = \"the village is pretty\": untaught: bert"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0326L03",
+ "seed": 326,
+ "belt": "Brown",
+ "target": "hwyr",
+ "known": "late",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n hwyr",
+   "known": "I’m late",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid bod yn hwyr",
+   "known": "don’t be late",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n hwyr",
+   "known": "it’s late",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhy hwyr",
+   "known": "too late",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so fi’n hwyr",
+   "known": "I’m not late",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ŷch chi’n hwyr",
+   "known": "you’re late",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ŷch chi’n hwyr\" = \"you’re late\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

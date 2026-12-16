@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0330L04",
+ "seed": 330,
+ "belt": "Brown",
+ "target": "lan stâr",
+ "known": "upstairs",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S1545L03",
+  "target": "fyny grisiau"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "lan stâr",
+   "known": "upstairs",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae’r babi lan stâr",
+   "known": "the baby is upstairs",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe lan stâr",
+   "known": "he’s upstairs",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "stafell lan stâr",
+   "known": "a room upstairs",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pwy sy lan stâr?",
+   "known": "who’s upstairs?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dewch lan stâr",
+   "known": "come upstairs",
+   "fails": [
+    "untaught: dewch"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dewch lan stâr\" = \"come upstairs\": untaught: dewch"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

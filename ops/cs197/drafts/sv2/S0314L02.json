@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0314L02",
+ "seed": 314,
+ "belt": "Brown",
+ "target": "eu",
+ "known": "their",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0296L02",
+  "target": "eu"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S1183L02U02",
+   "from": "S1183L02",
+   "target": "mae’n ddrwg ’da fi bo’ fi heb eu gweld nhw am dipyn",
+   "known": "I’m sorry I haven’t seen them for a while"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "eu tŷ nhw",
+   "known": "their house",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eu car nhw",
+   "known": "their car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eu swyddfa nhw",
+   "known": "their office",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "eu teulu",
+   "known": "their family",
+   "fails": [
+    "untaught: teulu"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"eu teulu\" = \"their family\": untaught: teulu"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0315L01",
+ "seed": 315,
+ "belt": "Brown",
+ "target": "allai fod",
+ "known": "could",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "allai fod yn wir",
+   "known": "could be true",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allai fod yn broblem",
+   "known": "could be a problem",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allai fod yn ddiddorol",
+   "known": "could be interesting",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth allai fod?",
+   "known": "what could it be?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allai fod draw fanco",
+   "known": "could be over there",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "allai fod yn y car",
+   "known": "could be in the car",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"allai fod yn y car\" = \"could be in the car\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0330L01",
+ "seed": 330,
+ "belt": "Brown",
+ "target": "dy dro di",
+ "known": "your turn",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dy dro di",
+   "known": "your turn",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dy dro di nawr",
+   "known": "your turn now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dy dro di i ddewis",
+   "known": "your turn to choose",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dy dro di i dalu",
+   "known": "your turn to pay",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dy dro di yfory",
+   "known": "your turn tomorrow",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dy dro di yw hi",
+   "known": "it’s your turn",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dy dro di i yrru",
+   "known": "your turn to drive",
+   "fails": [
+    "untaught: yrru"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

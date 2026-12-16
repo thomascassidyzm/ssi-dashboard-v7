@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0323L03",
+ "seed": 323,
+ "belt": "Brown",
+ "target": "gwrando ar",
+ "known": "listen to",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n gwrando ar y newyddion",
+   "known": "I’m listening to the news",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid gwrando ar y dyn",
+   "known": "don’t listen to the man",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gwrando ar bob gair",
+   "known": "to listen to every word",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hoffi gwrando ar Gymraeg",
+   "known": "I like listening to Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n gwrando ar fi?",
+   "known": "are you listening to me?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gwrando ar y radio",
+   "known": "to listen to the radio",
+   "fails": [
+    "untaught: radio"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gwrando ar y radio\" = \"to listen to the radio\": untaught: radio"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

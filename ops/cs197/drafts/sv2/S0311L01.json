@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0311L01",
+ "seed": 311,
+ "belt": "Brown",
+ "target": "tŷ perffaith",
+ "known": "perfect house",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0293L01",
+  "target": "tŷ perffaith"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "tŷ perffaith yn y ddinas",
+   "known": "a perfect house in the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi ffeindio tŷ perffaith",
+   "known": "I’ve found a perfect house",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tŷ perffaith ffor’ hyn",
+   "known": "a perfect house around here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tŷ perffaith i ni",
+   "known": "a perfect house for us",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n byw mewn tŷ perffaith",
+   "known": "he lives in a perfect house",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n dŷ perffaith",
+   "known": "it’s a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "chwilio am dŷ perffaith",
+   "known": "to look for a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

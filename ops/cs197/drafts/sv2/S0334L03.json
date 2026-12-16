@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0334L03",
+ "seed": 334,
+ "belt": "Brown",
+ "target": "tywel",
+ "known": "towel",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "tywel glân",
+   "known": "a clean towel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ble mae’r tywel?",
+   "known": "where’s the towel?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen tywel",
+   "known": "I need a towel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tywel mawr",
+   "known": "a big towel",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tywel i’r babi",
+   "known": "a towel for the baby",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "un tywel",
+   "known": "one towel",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"un tywel\" = \"one towel\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

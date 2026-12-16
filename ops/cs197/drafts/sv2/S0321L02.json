@@ -1,0 +1,101 @@
+{
+ "lego_id": "S0321L02",
+ "seed": 321,
+ "belt": "Brown",
+ "target": "dwylo",
+ "known": "hands",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0303L02",
+  "target": "dwylo"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dwylo bach",
+   "known": "small hands",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae dwylo mawr gyda fe",
+   "known": "he has big hands",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "eich dwylo",
+   "known": "your hands",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dwylo mawr",
+   "known": "big hands",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae dwylo bach gyda’r babi",
+   "known": "the baby has small hands",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fy nwylo",
+   "known": "my hands",
+   "fails": [
+    "does not contain the LEGO \"dwylo\" as whole words",
+    "untaught: nwylo"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "golchi dwylo",
+   "known": "to wash hands",
+   "fails": [
+    "untaught: golchi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dwylo oer",
+   "known": "cold hands",
+   "fails": [
+    "untaught: oer"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dwylo’r ferch",
+   "known": "the girl’s hands",
+   "fails": [
+    "does not contain the LEGO \"dwylo\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhowch eich dwylo lan",
+   "known": "put your hands up",
+   "fails": [
+    "untaught: rhowch"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

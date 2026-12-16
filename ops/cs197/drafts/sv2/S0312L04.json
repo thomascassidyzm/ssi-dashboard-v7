@@ -1,0 +1,84 @@
+{
+ "lego_id": "S0312L04",
+ "seed": 312,
+ "belt": "Brown",
+ "target": "gadewon nhw",
+ "known": "they left",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0294L03",
+  "target": "wnaethon nhw adael"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0313L01B02",
+   "from": "S0313L01",
+   "target": "gadewon nhw fy mhen ar agor",
+   "known": "they left my head open"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gadewon nhw ddoe",
+   "known": "they left yesterday",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gadewon nhw heb goffi",
+   "known": "they left without coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gadewon nhw nawr",
+   "known": "they left now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gadewon nhw gyda’i gilydd",
+   "known": "they left together",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gadewon nhw’n gynnar",
+   "known": "they left early",
+   "fails": [
+    "does not contain the LEGO \"gadewon nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gadewon nhw’r allweddi",
+   "known": "they left the keys",
+   "fails": [
+    "does not contain the LEGO \"gadewon nhw\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gadewon nhw’r car lawr fanco",
+   "known": "they left the car down there",
+   "fails": [
+    "does not contain the LEGO \"gadewon nhw\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

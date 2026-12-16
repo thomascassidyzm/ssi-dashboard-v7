@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0310L01",
+ "seed": 310,
+ "belt": "Brown",
+ "target": "brifo mwyaf",
+ "known": "hurts most",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "north_lego": {
+  "lego_id": "S0292L01",
+  "target": "brifo mwyaf"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’r newyddion yn brifo mwyaf",
+   "known": "the news hurts most",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "beth sy’n brifo mwyaf nawr?",
+   "known": "what hurts most now?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"beth sy’n brifo mwyaf nawr?\" = \"what hurts most now?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

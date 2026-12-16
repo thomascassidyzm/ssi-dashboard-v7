@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0324L02",
+ "seed": 324,
+ "belt": "Brown",
+ "target": "swydd",
+ "known": "job",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0305L05",
+  "target": "swydd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "swydd newydd",
+   "known": "a new job",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn swydd",
+   "known": "I want a job",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "swydd dda",
+   "known": "a good job",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae swydd gyda fi",
+   "known": "I have a job",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "swydd yn y ddinas",
+   "known": "a job in the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am swydd",
+   "known": "I’m looking for a job",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n chwilio am swydd\" = \"I’m looking for a job\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

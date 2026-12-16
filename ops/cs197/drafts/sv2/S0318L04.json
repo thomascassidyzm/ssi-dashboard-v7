@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0318L04",
+ "seed": 318,
+ "belt": "Brown",
+ "target": "mhen",
+ "known": "in",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mhen munud",
+   "known": "in a minute",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mhen wythnos",
+   "known": "in a week",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "na i ddod mhen munud",
+   "known": "I’ll come in a minute",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mhen tair munud",
+   "known": "in three minutes",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mhen sawl awr",
+   "known": "in several hours",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mhen blynyddoedd",
+   "known": "in years",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mhen blynyddoedd\" = \"in years\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

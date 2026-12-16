@@ -1,0 +1,66 @@
+{
+ "lego_id": "S0316L03",
+ "seed": 316,
+ "belt": "Brown",
+ "target": "o’n ni angen",
+ "known": "we needed to",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0317L01B04",
+   "from": "S0317L01",
+   "target": "daeth yr awr pan o’n ni angen rhedeg",
+   "known": "the hour came when we needed to run"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0317L04B07",
+   "from": "S0317L04",
+   "target": "o’n ni angen gweld y teulu cyfan gyda’i gilydd",
+   "known": "we needed to see the whole family together"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "o’n ni angen coffi",
+   "known": "we needed coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n ni angen mynd",
+   "known": "we needed to go",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n ni angen parco’r car",
+   "known": "we needed to park the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "o’n ni angen help",
+   "known": "we needed help",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"o’n ni angen help\" = \"we needed help\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

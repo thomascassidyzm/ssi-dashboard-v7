@@ -1,0 +1,111 @@
+{
+ "lego_id": "S0309L04",
+ "seed": 309,
+ "belt": "Brown",
+ "target": "dala",
+ "known": "hold",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0291L02",
+  "target": "dal"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "alla i dala hwn?",
+   "known": "can I hold this?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dala fy un i",
+   "known": "hold mine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dala fy allweddi",
+   "known": "hold my keys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i dala fy un i?",
+   "known": "can I hold mine?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dala hwn i fi",
+   "known": "hold this for me",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dala’r drws",
+   "known": "to hold the door",
+   "fails": [
+    "does not contain the LEGO \"dala\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dala’r coffi",
+   "known": "hold the coffee",
+   "fails": [
+    "does not contain the LEGO \"dala\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dala’r allweddi",
+   "known": "hold the keys",
+   "fails": [
+    "does not contain the LEGO \"dala\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dala’r drws",
+   "known": "I’m holding the door",
+   "fails": [
+    "does not contain the LEGO \"dala\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "alla i dala fy mhen?",
+   "known": "can I hold my head?",
+   "fails": [
+    "untaught: mhen"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "alla i dala’r babi?",
+   "known": "can I hold the baby?",
+   "fails": [
+    "does not contain the LEGO \"dala\" as whole words",
+    "untaught: babi"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"alla i dala’r babi?\" = \"can I hold the baby?\": does not contain the LEGO \"dala\" as whole words; untaught: babi"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

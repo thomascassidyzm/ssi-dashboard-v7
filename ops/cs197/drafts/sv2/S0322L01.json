@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0322L01",
+ "seed": 322,
+ "belt": "Brown",
+ "target": "gêm",
+ "known": "game",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0304L04",
+  "target": "gêm"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gêm dda",
+   "known": "a good game",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n caru’r gêm",
+   "known": "I love the game",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gêm newydd",
+   "known": "a new game",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n moyn chwarae gêm?",
+   "known": "do you want to play a game?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gêm ddoniol",
+   "known": "a funny game",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "y gêm gyntaf",
+   "known": "the first game",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"y gêm gyntaf\" = \"the first game\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0318L02",
+ "seed": 318,
+ "belt": "Brown",
+ "target": "dy alw di",
+ "known": "call you",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "na i dy alw di yfory",
+   "known": "I’ll call you tomorrow",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "na i dy alw di nes ymlaen",
+   "known": "I’ll call you later",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i dy alw di?",
+   "known": "can I call you?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn dy alw di",
+   "known": "I want to call you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "na i dy alw di heno",
+   "known": "I’ll call you tonight",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dy alw di nawr",
+   "known": "call you now",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dy alw di nawr\" = \"call you now\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

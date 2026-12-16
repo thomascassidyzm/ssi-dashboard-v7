@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0310L03",
+ "seed": 310,
+ "belt": "Brown",
+ "target": "lan",
+ "known": "up",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0292L03",
+  "target": "i fyny"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "lan fanco",
+   "known": "up there",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mynd lan",
+   "known": "to go up",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "lan y bont",
+   "known": "up the bridge",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd lan nawr",
+   "known": "I’m going up now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "lan a lawr",
+   "known": "up and down",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dewch lan",
+   "known": "come up",
+   "fails": [
+    "untaught: dewch"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dewch lan\" = \"come up\": untaught: dewch"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

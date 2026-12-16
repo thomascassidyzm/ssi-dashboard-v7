@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0313L02",
+ "seed": 313,
+ "belt": "Brown",
+ "target": "fy hunan",
+ "known": "myself",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0295L03",
+  "target": "fy hun"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0313L03B05",
+   "from": "S0313L03",
+   "target": "dw i’n cael y ddau ohonyn nhw lawr fy hunan",
+   "known": "I’m getting the two of them down myself"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n gwneud e fy hunan",
+   "known": "I’m doing it myself",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fy hunan",
+   "known": "myself",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n byw fy hunan",
+   "known": "I live by myself",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "parco’r car fy hunan",
+   "known": "to park the car myself",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd fy hunan",
+   "known": "I’m going myself",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n mynd fy hunan\" = \"I’m going myself\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

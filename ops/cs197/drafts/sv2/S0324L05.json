@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0324L05",
+ "seed": 324,
+ "belt": "Brown",
+ "target": "anghywir",
+ "known": "wrong",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0305L04",
+  "target": "anghywir"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n anghywir",
+   "known": "I’m wrong",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y swydd anghywir",
+   "known": "the wrong job",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "y ffordd anghywir",
+   "known": "the wrong way",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so fe’n anghywir",
+   "known": "he isn’t wrong",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y car anghywir",
+   "known": "the wrong car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "y gair anghywir",
+   "known": "the wrong word",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"y gair anghywir\" = \"the wrong word\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

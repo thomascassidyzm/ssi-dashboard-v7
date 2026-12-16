@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0326L02",
+ "seed": 326,
+ "belt": "Brown",
+ "target": "ymddangos",
+ "known": "to seem",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n ymddangos yn hawdd",
+   "known": "it seems easy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n ymddangos yn anodd",
+   "known": "it seems difficult",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n ymddangos yn hapus",
+   "known": "she seems happy",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n ymddangos yn iawn",
+   "known": "he seems fine",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n ymddangos yn dwp",
+   "known": "it seems stupid",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n ymddangos fel syniad da",
+   "known": "it seems like a good idea",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’n ymddangos fel syniad da\" = \"it seems like a good idea\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

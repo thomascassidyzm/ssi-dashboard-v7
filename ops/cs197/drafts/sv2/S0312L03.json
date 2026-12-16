@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0312L03",
+ "seed": 312,
+ "belt": "Brown",
+ "target": "ar eu pennau eu hunain",
+ "known": "on their own",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0294L02",
+  "target": "ar eu pennau eu hunain"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "maen nhw ar eu pennau eu hunain",
+   "known": "they’re on their own",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byw ar eu pennau eu hunain",
+   "known": "to live on their own",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "chwarae ar eu pennau eu hunain",
+   "known": "to play on their own",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ar eu pennau eu hunain yn y tŷ",
+   "known": "on their own in the house",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mynd ar eu pennau eu hunain",
+   "known": "to go on their own",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "daethon nhw ar eu pennau eu hunain",
+   "known": "they came on their own",
+   "fails": [
+    "untaught: daethon"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"daethon nhw ar eu pennau eu hunain\" = \"they came on their own\": untaught: daethon"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

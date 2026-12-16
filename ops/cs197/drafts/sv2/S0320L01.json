@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0320L01",
+ "seed": 320,
+ "belt": "Brown",
+ "target": "mwy na thebyg",
+ "known": "probably",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0302L01",
+  "target": "mwy na thebyg"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0320L02B06",
+   "from": "S0320L02",
+   "target": "pwy fydd mwy na thebyg yn cytuno i dy alw di?",
+   "known": "who will probably agree to call you?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mwy na thebyg",
+   "known": "probably",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "na i ddod mwy na thebyg",
+   "known": "I’ll come probably",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mwy na thebyg yfory",
+   "known": "probably tomorrow",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi yn y swyddfa mwy na thebyg",
+   "known": "she’s in the office probably",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

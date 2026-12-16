@@ -1,0 +1,74 @@
+{
+ "lego_id": "S0311L02",
+ "seed": 311,
+ "belt": "Brown",
+ "target": "diwrnod cyntaf",
+ "known": "first day",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y diwrnod cyntaf yn y swyddfa",
+   "known": "the first day in the office",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "diwrnod cyntaf da",
+   "known": "a good first day",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ar y diwrnod cyntaf",
+   "known": "on the first day",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "diwrnod cyntaf yn y ddinas",
+   "known": "first day in the city",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y diwrnod cyntaf yn y tŷ perffaith",
+   "known": "the first day in the perfect house",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fy niwrnod cyntaf",
+   "known": "my first day",
+   "fails": [
+    "does not contain the LEGO \"diwrnod cyntaf\" as whole words",
+    "untaught: niwrnod"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n ddiwrnod cyntaf i fi",
+   "known": "it’s a first day for me",
+   "fails": [
+    "does not contain the LEGO \"diwrnod cyntaf\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

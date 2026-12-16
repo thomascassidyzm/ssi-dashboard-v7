@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0319L05",
+ "seed": 319,
+ "belt": "Brown",
+ "target": "pwy",
+ "known": "who",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pwy yw hwnna?",
+   "known": "who’s that?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pwy sy’n dod?",
+   "known": "who’s coming?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pwy ŷch chi?",
+   "known": "who are you?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pwy sy yn y swyddfa?",
+   "known": "who’s in the office?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pwy wnaeth hynny?",
+   "known": "who did that?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pwy sy’n byw ffor’ hyn?",
+   "known": "who lives around here?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pwy sy’n byw ffor’ hyn?\" = \"who lives around here?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

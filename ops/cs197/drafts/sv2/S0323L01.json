@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0323L01",
+ "seed": 323,
+ "belt": "Brown",
+ "target": "pob gair",
+ "known": "every word",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pob gair",
+   "known": "every word",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n deall pob gair",
+   "known": "I understand every word",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cofio pob gair",
+   "known": "I remember every word",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pob gair yn Gymraeg",
+   "known": "every word in Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dysgu pob gair",
+   "known": "to learn every word",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pob gair o’r stori",
+   "known": "every word of the story",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pob gair o’r stori\" = \"every word of the story\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

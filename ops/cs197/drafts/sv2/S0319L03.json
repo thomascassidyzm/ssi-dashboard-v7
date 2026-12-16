@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0319L03",
+ "seed": 319,
+ "belt": "Brown",
+ "target": "dyfalu",
+ "known": "guess",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0301L05",
+  "target": "dyfalu"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyfalu",
+   "known": "to guess",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid dyfalu",
+   "known": "don’t guess",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dyfalu",
+   "known": "I’m guessing",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n gallu dyfalu?",
+   "known": "can you guess?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "alli di ddyfalu?",
+   "known": "can you guess?",
+   "fails": [
+    "does not contain the LEGO \"dyfalu\" as whole words",
+    "untaught: alli"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"alli di ddyfalu?\" = \"can you guess?\": does not contain the LEGO \"dyfalu\" as whole words; untaught: alli"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

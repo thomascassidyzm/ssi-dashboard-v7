@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0321L03",
+ "seed": 321,
+ "belt": "Brown",
+ "target": "er mwyn",
+ "known": "so that",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "er mwyn helpu",
+   "known": "in order to help",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "er mwyn dysgu Cymraeg",
+   "known": "in order to learn Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "er mwyn i ni gyrraedd",
+   "known": "so that we arrive",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "er mwyn i ti ddeall",
+   "known": "so that you understand",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "er mwyn parco’r car",
+   "known": "in order to park the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "er mwyn ennill",
+   "known": "in order to win",
+   "fails": [
+    "untaught: ennill"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"er mwyn ennill\" = \"in order to win\": untaught: ennill"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

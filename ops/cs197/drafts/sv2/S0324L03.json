@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0324L03",
+ "seed": 324,
+ "belt": "Brown",
+ "target": "na fyddai fe’n",
+ "known": "that he wouldn’t",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ddwedodd e na fyddai fe’n dod",
+   "known": "he said that he wouldn’t come",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddwedodd hi na fyddai fe’n aros",
+   "known": "she said that he wouldn’t wait",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n gwybod na fyddai fe’n dod",
+   "known": "I knew that he wouldn’t come",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n siŵr na fyddai fe’n cytuno",
+   "known": "I’m sure that he wouldn’t agree",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ddwedodd e na fyddai fe’n hwyr",
+   "known": "he said that he wouldn’t be late",
+   "fails": [
+    "untaught: hwyr"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

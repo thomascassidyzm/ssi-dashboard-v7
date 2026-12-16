@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0329L04",
+ "seed": 329,
+ "belt": "Brown",
+ "target": "cywir",
+ "known": "right",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S1543L01",
+  "target": "iawn"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "yr ateb cywir",
+   "known": "the right answer",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y gair cywir",
+   "known": "the right word",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y ffordd cywir",
+   "known": "the right way",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y dewis cywir",
+   "known": "the right choice",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y swydd cywir",
+   "known": "the right job",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "so hwnna’n cywir",
+   "known": "that isn’t right",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"so hwnna’n cywir\" = \"that isn’t right\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

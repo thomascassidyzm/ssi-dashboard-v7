@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0324L04",
+ "seed": 324,
+ "belt": "Brown",
+ "target": "dewis",
+ "known": "choose",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0305L03",
+  "target": "dewis"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dewis un",
+   "known": "to choose one",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i dewis?",
+   "known": "can I choose?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n dewis hwn",
+   "known": "I choose this",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dewis y swydd",
+   "known": "to choose the job",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti sy’n dewis",
+   "known": "you choose",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dewis da",
+   "known": "a good choice",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dewis da\" = \"a good choice\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0317L05",
+ "seed": 317,
+ "belt": "Brown",
+ "target": "esgus",
+ "known": "an excuse",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S1523L02",
+  "target": "esgus"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgus da",
+   "known": "a good excuse",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim esgus",
+   "known": "no excuse",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae esgus gyda fi",
+   "known": "I have an excuse",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth yw dy esgus?",
+   "known": "what’s your excuse?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgus twp",
+   "known": "a stupid excuse",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sa i’n moyn esgus",
+   "known": "I don’t want an excuse",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"sa i’n moyn esgus\" = \"I don’t want an excuse\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

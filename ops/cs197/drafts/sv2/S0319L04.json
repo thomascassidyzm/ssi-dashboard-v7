@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0319L04",
+ "seed": 319,
+ "belt": "Brown",
+ "target": "stori",
+ "known": "story",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "stori dda",
+   "known": "a good story",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n caru’r stori",
+   "known": "I love the story",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "stori ddoniol",
+   "known": "a funny story",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "beth yw’r stori?",
+   "known": "what’s the story?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dweud stori",
+   "known": "to tell a story",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "stori’r teulu",
+   "known": "the family’s story",
+   "fails": [
+    "does not contain the LEGO \"stori\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"stori’r teulu\" = \"the family’s story\": does not contain the LEGO \"stori\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

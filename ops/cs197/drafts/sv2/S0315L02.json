@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0315L02",
+ "seed": 315,
+ "belt": "Brown",
+ "target": "teulu cyfan",
+ "known": "whole family",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S1520L02",
+  "target": "teulu cyfan"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "daeth y teulu cyfan",
+   "known": "the whole family came",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y teulu cyfan",
+   "known": "the whole family",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gyda’r teulu cyfan",
+   "known": "with the whole family",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r teulu cyfan yn byw ffor’ hyn",
+   "known": "the whole family lives around here",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n caru’r teulu cyfan",
+   "known": "I love the whole family",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "teulu cyfan yn y tŷ",
+   "known": "a whole family in the house",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"teulu cyfan yn y tŷ\" = \"a whole family in the house\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

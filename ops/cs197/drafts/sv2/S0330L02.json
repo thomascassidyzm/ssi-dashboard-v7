@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0330L02",
+ "seed": 330,
+ "belt": "Brown",
+ "target": "mynd â’r",
+ "known": "take the",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mynd â’r car",
+   "known": "to take the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd â’r babi",
+   "known": "I’m taking the baby",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mynd â’r allweddi",
+   "known": "to take the keys",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid mynd â’r car",
+   "known": "don’t take the car",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mynd â’r dillad lan stâr",
+   "known": "to take the clothes upstairs",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mynd â’r ci mas",
+   "known": "to take the dog out",
+   "fails": [
+    "untaught: ci"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mynd â’r ci mas\" = \"to take the dog out\": untaught: ci"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

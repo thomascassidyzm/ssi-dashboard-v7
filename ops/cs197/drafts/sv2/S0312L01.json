@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0312L01",
+ "seed": 312,
+ "belt": "Brown",
+ "target": "y ddau ohonyn nhw",
+ "known": "they both",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "y ddau ohonyn nhw",
+   "known": "both of them",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau ohonyn nhw",
+   "known": "they both came",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae y ddau ohonyn nhw yn y swyddfa",
+   "known": "they’re both in the office",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "y ddau ohonyn nhw ar eu pennau eu hunain",
+   "known": "both of them on their own",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n caru y ddau ohonyn nhw",
+   "known": "I love them both",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae y ddau ohonyn nhw’n byw ffor’ hyn",
+   "known": "they both live around here",
+   "fails": [
+    "does not contain the LEGO \"y ddau ohonyn nhw\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae y ddau ohonyn nhw’n byw ffor’ hyn\" = \"they both live around here\": does not contain the LEGO \"y ddau ohonyn nhw\" as whole words"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

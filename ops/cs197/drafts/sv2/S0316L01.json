@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0316L01",
+ "seed": 316,
+ "belt": "Brown",
+ "target": "ofni",
+ "known": "afraid",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S1183L01U03",
+   "from": "S1183L01",
+   "target": "dw i ddim yn siŵr pam dw i’n ofni nawr",
+   "known": "I’m not sure why I’m afraid now"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n ofni",
+   "known": "I’m afraid",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "paid ofni",
+   "known": "don’t be afraid",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so fi’n ofni",
+   "known": "I’m not afraid",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ŷch chi’n ofni?",
+   "known": "are you afraid?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n ofni mynd ar goll",
+   "known": "I’m afraid of getting lost",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n ofni mynd ar goll\" = \"I’m afraid of getting lost\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

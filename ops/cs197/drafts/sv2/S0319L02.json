@@ -1,0 +1,73 @@
+{
+ "lego_id": "S0319L02",
+ "seed": 319,
+ "belt": "Brown",
+ "target": "anodd credu",
+ "known": "hard to believe",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0319L03B05",
+   "from": "S0319L03",
+   "target": "o’n i’n arfer credu ond mae’n anodd",
+   "known": "I used to believe but it is hard"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n anodd credu",
+   "known": "it’s hard to believe",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "anodd credu",
+   "known": "hard to believe",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cael hi’n anodd credu",
+   "known": "I find it hard to believe",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n anodd credu ond mae’n wir",
+   "known": "it’s hard to believe but it’s true",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’n anodd credu’r stori",
+   "known": "it’s hard to believe the story",
+   "fails": [
+    "does not contain the LEGO \"anodd credu\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n anodd credu’r newyddion",
+   "known": "it’s hard to believe the news",
+   "fails": [
+    "does not contain the LEGO \"anodd credu\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

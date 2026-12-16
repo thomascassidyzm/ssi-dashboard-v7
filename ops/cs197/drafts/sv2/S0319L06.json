@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0319L06",
+ "seed": 319,
+ "belt": "Brown",
+ "target": "doniol",
+ "known": "funny",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "stori doniol",
+   "known": "a funny story",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyn doniol",
+   "known": "a funny man",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n doniol",
+   "known": "she’s funny",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "doniol iawn",
+   "known": "very funny",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "so fe’n doniol",
+   "known": "it isn’t funny",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "syniad doniol",
+   "known": "a funny idea",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"syniad doniol\" = \"a funny idea\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

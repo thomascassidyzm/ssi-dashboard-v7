@@ -1,0 +1,109 @@
+{
+ "lego_id": "S0313L03",
+ "seed": 313,
+ "belt": "Brown",
+ "target": "yn cael",
+ "known": "having",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0295L04",
+  "target": "yn cael"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i yn cael coffi nawr",
+   "known": "I am having a coffee now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi yn cael diwrnod da",
+   "known": "she is having a good day",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r ferch yn cael trafferth",
+   "known": "the girl is having trouble",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r dyn yn cael coffi",
+   "known": "the man is having a coffee",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n cael coffi",
+   "known": "I’m having a coffee",
+   "fails": [
+    "does not contain the LEGO \"yn cael\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ŷn ni’n cael amser da",
+   "known": "we’re having a good time",
+   "fails": [
+    "does not contain the LEGO \"yn cael\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n cael dishgled",
+   "known": "he’s having a cuppa",
+   "fails": [
+    "does not contain the LEGO \"yn cael\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n cael diwrnod cyntaf da",
+   "known": "she’s having a good first day",
+   "fails": [
+    "does not contain the LEGO \"yn cael\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n cael trafferth",
+   "known": "I’m having trouble",
+   "fails": [
+    "does not contain the LEGO \"yn cael\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r teulu yn cael amser da",
+   "known": "the family is having a good time",
+   "fails": [
+    "untaught: teulu"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r babi yn cael bwyd",
+   "known": "the baby is having food",
+   "fails": [
+    "untaught: babi bwyd"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

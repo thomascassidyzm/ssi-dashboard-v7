@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0309L01",
+ "seed": 309,
+ "belt": "Brown",
+ "target": "wnei di?",
+ "known": "will you?",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnei di helpu?",
+   "known": "will you help?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnei di ddod?",
+   "known": "will you come?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnei di parco’r car?",
+   "known": "will you park the car?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnei di aros?",
+   "known": "will you wait?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnei di siarad Cymraeg?",
+   "known": "will you speak Welsh?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnei di ffonio fi?",
+   "known": "will you phone me?",
+   "fails": [
+    "untaught: ffonio"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnei di ffonio fi?\" = \"will you phone me?\": untaught: ffonio"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
