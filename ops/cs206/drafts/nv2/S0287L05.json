@@ -1,0 +1,115 @@
+{
+ "lego_id": "S0287L05",
+ "seed": 287,
+ "belt": "Brown",
+ "target": "yn ôl",
+ "known": "ago",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1248L05B02",
+   "from": "S1248L05",
+   "target": "dw i isio fy mhres yn ôl",
+   "known": "I want my money back"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1364L02U02",
+   "from": "S1364L02",
+   "target": "oedd hi’n rhy brysur efo’r lle ’na wythnos yn ôl",
+   "known": "she was too busy with that place a week ago"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wythnos yn ôl",
+   "known": "a week ago",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mis yn ôl",
+   "known": "a month ago",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ychydig o amser yn ôl",
+   "known": "a little while ago",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dwy flynedd yn ôl",
+   "known": "two years ago",
+   "fails": [
+    "untaught: flynedd"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhai oriau yn ôl",
+   "known": "several hours ago",
+   "fails": [
+    "untaught: oriau"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "flynyddoedd yn ôl",
+   "known": "years ago",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wythnos diwetha’? na, pythefnos yn ôl",
+   "known": "last week? no, a fortnight ago",
+   "fails": [
+    "untaught: pythefnos"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "y flwyddyn newydd, blynyddoedd yn ôl",
+   "known": "the new year, years ago",
+   "fails": [
+    "untaught: flwyddyn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dau ddiwrnod yn ôl",
+   "known": "two days ago",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "deg munud yn ôl",
+   "known": "ten minutes ago",
+   "fails": [
+    "untaught: munud"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dau ddiwrnod yn ôl\" = \"two days ago\": no use slot left",
+  "\"deg munud yn ôl\" = \"ten minutes ago\": untaught: munud"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

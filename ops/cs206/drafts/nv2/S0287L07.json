@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0287L07",
+ "seed": 287,
+ "belt": "Brown",
+ "target": "i’r ddinas",
+ "known": "to the city",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S1507L02",
+  "target": "i’r ddinas"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1507L01B03",
+   "from": "S1507L01",
+   "target": "cyn i ni symud i’r ddinas",
+   "known": "before we move to the city"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1507L01U04",
+   "from": "S1507L01",
+   "target": "es i i’r ddinas ddydd Mercher",
+   "known": "I went to the city on Wednesday"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "i’r ddinas",
+   "known": "to the city",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i’r ddinas fory",
+   "known": "I’m going to the city tomorrow",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "awn ni i’r ddinas?",
+   "known": "shall we go to the city?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

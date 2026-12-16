@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0287L04",
+ "seed": 287,
+ "belt": "Brown",
+ "target": "blynyddoedd",
+ "known": "years",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0305L04",
+  "target": "blynyddoedd"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0290L03B07",
+   "from": "S0290L03",
+   "target": "rhai blynyddoedd",
+   "known": "several years"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "blynyddoedd",
+   "known": "years",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di byw yma ers blynyddoedd",
+   "known": "I’ve lived here for years",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dros y blynyddoedd",
+   "known": "over the years",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "blynyddoedd yn ôl",
+   "known": "years ago",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
