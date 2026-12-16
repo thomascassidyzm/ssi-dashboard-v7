@@ -1,0 +1,94 @@
+{
+ "lego_id": "S0043L01",
+ "seed": 43,
+ "belt": "Green",
+ "target": "wnest ti ddechrau?",
+ "known": "did you start?",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0040L01",
+  "target": "wnest ti ddechrau?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau siarad Cymraeg?",
+   "known": "did you start to speak Welsh?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau siarad Cymraeg?",
+    "known": "did you start to speak Welsh?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau cofio?",
+   "known": "did you start to remember?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau cofio?",
+    "known": "did you start to remember?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau trio?",
+   "known": "did you start to try?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau trio?",
+    "known": "did you start to try?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau gwella?",
+   "known": "did you start to improve?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wnest ti ddechrau gwella?",
+    "known": "did you start to improve?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau ymarfer siarad?",
+   "known": "did you start to practise speaking?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau wythnos yn ôl?",
+   "known": "did you start a week ago?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau dysgu Cymraeg?",
+   "known": "did you start to learn Welsh?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

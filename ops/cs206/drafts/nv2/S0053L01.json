@@ -1,0 +1,64 @@
+{
+ "lego_id": "S0053L01",
+ "seed": 53,
+ "belt": "Green",
+ "target": "wyt ti angen?",
+ "known": "do you need?",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0049L02",
+  "target": "wyt ti angen?"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0135L01U27",
+   "from": "S0135L01",
+   "target": "wyt ti angen ymarfer?",
+   "known": "do you need to practise?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti angen trio eto?",
+   "known": "do you need to try again?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti angen trio eto?",
+    "known": "do you need to try again?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti angen mynd rŵan?",
+   "known": "do you need to go now?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti angen mynd nawr?",
+    "known": "do you need to go now?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti angen cofio rhywbeth?",
+   "known": "do you need to remember something?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti angen cofio rhywbeth?",
+    "known": "do you need to remember something?"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

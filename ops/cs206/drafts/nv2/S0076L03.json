@@ -1,0 +1,55 @@
+{
+ "lego_id": "S0076L03",
+ "seed": 76,
+ "belt": "Green",
+ "target": "oedd o isio i mi ddeud wrthot ti",
+ "known": "he wanted me to tell you",
+ "build": 4,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0075L03",
+  "target": "oedd e’n moyn i fi ddweud wrthot ti"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "oedd o isio i mi ddeud wrthot ti wythnos yn ôl",
+   "known": "he wanted me to tell you a week ago",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd o isio i mi ddeud wrthot ti yn y Gymraeg",
+   "known": "he wanted me to tell you in Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "oedd o isio i mi ddeud wrthot ti bo’ fo’n sori",
+   "known": "he wanted me to tell you that he’s sorry",
+   "fails": [
+    "untaught: sori"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "oedd o isio i mi ddeud wrthot ti be’ ddigwyddodd",
+   "known": "he wanted me to tell you what happened",
+   "fails": [
+    "untaught: ddigwyddodd"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
