@@ -1,0 +1,1616 @@
+{
+  "course_code": "cym_sv2_for_eng",
+  "event_id": "a69bc47d-ff29-43bb-a4e9-f0623e5827ce",
+  "actor": "sv2-fullbuild-apply Orange (cs #209)",
+  "created_at": "2026-12-16T09:54:00.766Z",
+  "how_to_undo": "POST /api/production/cym_sv2_for_eng/edit-batch {\"undo_file\":\"2026-12-16T09-54-00-766Z-a69bc47d-ff29-43bb-a4e9-f0623e5827ce.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0039L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0038L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0038L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0038L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0038L02U18",
+        "seed_number": 38,
+        "lego_index": 2,
+        "position": 25,
+        "known_text": "how have you been learning?",
+        "target_text": "sut wyt ti ’di bod yn dysgu?",
+        "word_count": 7,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 8,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0002L01",
+          "S0006L03",
+          "S0037L01",
+          "S0038L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "65450375-0858-40b0-911e-0da99931248c",
+        "target1_audio_id": "aaf12826-f779-4ec1-a8c8-741a3fc5d414",
+        "target2_audio_id": "71b63dca-9a5d-4607-97ca-297e316ebda5",
+        "qa_checked": null,
+        "target1_duration_ms": 3168,
+        "target2_duration_ms": 3456,
+        "lego_id": "S0038L02",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "how",
+            "legoId": "S0006L03",
+            "target": "sut",
+            "isGhost": false
+          },
+          {
+            "known": "have you been learning?",
+            "legoId": "S0038L01",
+            "target": " wyt ti ’di bod yn dysgu?",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0038L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0036L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0036L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0036L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0038L02U07",
+        "seed_number": 38,
+        "lego_index": 2,
+        "position": 14,
+        "known_text": "I want to remember what you said",
+        "target_text": "dw i’n moyn cofio be’ ddwedest ti",
+        "word_count": 7,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 10,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0001L01",
+          "S0006L02",
+          "S0035L01",
+          "S0036L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "dbfdfbb4-20f6-4452-ad95-7cef1270147b",
+        "target1_audio_id": "fd858451-e37e-4c35-b8f7-2e390cac1b8c",
+        "target2_audio_id": "e41dd21a-8cd5-4458-a123-0a85bc0d6585",
+        "qa_checked": null,
+        "target1_duration_ms": 4872,
+        "target2_duration_ms": 2880,
+        "lego_id": "S0038L02",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I want",
+            "legoId": "S0001L01",
+            "target": "dw i’n moyn",
+            "isGhost": false
+          },
+          {
+            "known": "to remember",
+            "legoId": "S0006L02",
+            "target": " cofio",
+            "isGhost": false
+          },
+          {
+            "known": "what you said",
+            "legoId": "S0036L01",
+            "target": " be’ ddwedest ti",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0036L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0035L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0046L01U05",
+        "seed_number": 46,
+        "lego_index": 1,
+        "position": 12,
+        "known_text": "you said what I wanted to say",
+        "target_text": "ddwedest ti beth o’n i’n moyn dweud",
+        "word_count": 7,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 8,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0009L01",
+          "S0010L01",
+          "S0012L01",
+          "S0035L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "b17df7fe-1dbc-462f-90fa-477bf7a03d83",
+        "target1_audio_id": "18b2cdff-74e4-4d40-b2ba-3b33f975ed9e",
+        "target2_audio_id": "52eec1d6-f595-4ba4-b296-67f5037b82ab",
+        "qa_checked": null,
+        "target1_duration_ms": 3456,
+        "target2_duration_ms": 3144,
+        "lego_id": "S0046L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "you said",
+            "legoId": "S0035L01",
+            "target": "ddwedest ti",
+            "isGhost": false
+          },
+          {
+            "known": "what",
+            "legoId": "S0010L01",
+            "target": " beth",
+            "isGhost": false
+          },
+          {
+            "known": "I wanted",
+            "legoId": "S0012L01",
+            "target": " o’n i’n moyn",
+            "isGhost": false
+          },
+          {
+            "known": "to say",
+            "legoId": "S0009L01",
+            "target": " dweud",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0035L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0042L01B01",
+        "seed_number": 42,
+        "lego_index": 1,
+        "position": 1,
+        "known_text": "you said that you’ve started",
+        "target_text": "ddwedest ti bo’ ti wedi dechrau",
+        "word_count": 6,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 9,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0035L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "70433548-28d7-4b10-a0ca-86f83587c9b6",
+        "target1_audio_id": "e0e621b8-20fb-4534-9826-b3dac447d266",
+        "target2_audio_id": "14b7fe53-a0e8-4172-92a6-fb5ef8138848",
+        "qa_checked": null,
+        "target1_duration_ms": 2421,
+        "target2_duration_ms": 3035,
+        "lego_id": "S0042L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": null,
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0035L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0038L02B03",
+        "seed_number": 38,
+        "lego_index": 2,
+        "position": 3,
+        "known_text": "you said that you need to practise",
+        "target_text": "ddwedest ti bo’ ti angen ymarfer",
+        "word_count": 6,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 10,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0004L01",
+          "S0032L01",
+          "S0035L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "7a17a30f-cdf5-4e78-abc4-25fcda6947d7",
+        "target1_audio_id": "fca9b10a-301c-43dd-a10d-5e6fdd24ad40",
+        "target2_audio_id": "89081a9e-881a-428c-a9f9-7294adfddd97",
+        "qa_checked": null,
+        "target1_duration_ms": 4416,
+        "target2_duration_ms": 3024,
+        "lego_id": "S0038L02",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "you said",
+            "legoId": "S0035L01",
+            "target": "ddwedest ti",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " bo’",
+            "isGhost": true
+          },
+          {
+            "known": "you need",
+            "legoId": "S0032L01",
+            "target": " ti angen",
+            "isGhost": false
+          },
+          {
+            "known": "to practice",
+            "legoId": "S0004L01",
+            "target": " ymarfer",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0035L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0036L01B01",
+        "seed_number": 36,
+        "lego_index": 1,
+        "position": 1,
+        "known_text": "you said that you need to do something",
+        "target_text": "ddwedest ti bo’ ti angen gwneud rhywbeth",
+        "word_count": 7,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 10,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0009L02",
+          "S0010L01",
+          "S0032L01",
+          "S0035L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "72121bdc-eff6-40f8-befe-da2d6e026ff2",
+        "target1_audio_id": "69a841c6-c864-4ede-acef-83c77efee301",
+        "target2_audio_id": "b1918545-1d43-4b78-be7d-4bb637fbf0e1",
+        "qa_checked": null,
+        "target1_duration_ms": 5544,
+        "target2_duration_ms": 4416,
+        "lego_id": "S0036L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "you said",
+            "legoId": "S0035L01",
+            "target": "ddwedest ti",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " bo’",
+            "isGhost": true
+          },
+          {
+            "known": "you need",
+            "legoId": "S0032L01",
+            "target": " ti angen",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " gwneud",
+            "isGhost": true
+          },
+          {
+            "known": "something",
+            "legoId": "S0009L02",
+            "target": " rhywbeth",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0035L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0032L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0109L02U12",
+        "seed_number": 109,
+        "lego_index": 2,
+        "position": 19,
+        "known_text": "you need to practise speaking more",
+        "target_text": "ti angen ymarfer siarad mwy",
+        "word_count": 5,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 9,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0001L02",
+          "S0004L01",
+          "S0005L01",
+          "S0021L02",
+          "S0032L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "88b42116-3fb0-4ac2-b9cf-8c47aba692d1",
+        "target1_audio_id": "dac72777-4f34-491b-8c3e-6d25a26f337b",
+        "target2_audio_id": "4f29ee1d-e74d-45f2-879a-0d32ab84b72f",
+        "qa_checked": null,
+        "target1_duration_ms": 3696,
+        "target2_duration_ms": 2808,
+        "lego_id": "S0109L02",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "you need",
+            "legoId": "S0032L01",
+            "target": "ti angen",
+            "isGhost": false
+          },
+          {
+            "known": "to practice speaking",
+            "legoId": "S0005L01",
+            "target": " ymarfer siarad",
+            "isGhost": false
+          },
+          {
+            "known": "more",
+            "legoId": "S0021L02",
+            "target": " mwy",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0032L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0034L01U16",
+        "seed_number": 34,
+        "lego_index": 1,
+        "position": 23,
+        "known_text": "you need to practise more",
+        "target_text": "ti angen ymarfer mwy",
+        "word_count": 4,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 7,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0004L01",
+          "S0021L02",
+          "S0032L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "99bb7d88-de1e-4a93-848f-061800b371bb",
+        "target1_audio_id": "4ba4e2c6-2707-4270-9fc0-b3eed6fd4890",
+        "target2_audio_id": "de2c579d-64d4-42f9-b6b7-fdd1de47c5fa",
+        "qa_checked": null,
+        "target1_duration_ms": 2520,
+        "target2_duration_ms": 3624,
+        "lego_id": "S0034L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "you need",
+            "legoId": "S0032L01",
+            "target": "ti angen",
+            "isGhost": false
+          },
+          {
+            "known": "to practice",
+            "legoId": "S0004L01",
+            "target": " ymarfer",
+            "isGhost": false
+          },
+          {
+            "known": "more",
+            "legoId": "S0021L02",
+            "target": " mwy",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0032L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0033L01U14",
+        "seed_number": 33,
+        "lego_index": 1,
+        "position": 21,
+        "known_text": "you need to speak Welsh",
+        "target_text": "ti angen siarad Cymraeg",
+        "word_count": 4,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 7,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0001L02",
+          "S0001L03",
+          "S0032L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "bac231a9-31d9-4700-941d-2f08c47b8f0a",
+        "target1_audio_id": "49ff2bc0-2e8c-4af8-9818-97c474c1b947",
+        "target2_audio_id": "57a2cf26-b220-401b-aa28-00f59d4422e7",
+        "qa_checked": null,
+        "target1_duration_ms": 3648,
+        "target2_duration_ms": 4080,
+        "lego_id": "S0033L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "you need",
+            "legoId": "S0032L01",
+            "target": "ti angen",
+            "isGhost": false
+          },
+          {
+            "known": "to speak",
+            "legoId": "S0001L02",
+            "target": " siarad",
+            "isGhost": false
+          },
+          {
+            "known": "Welsh",
+            "legoId": "S0001L03",
+            "target": " Cymraeg",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0032L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0033L01B07",
+        "seed_number": 33,
+        "lego_index": 1,
+        "position": 7,
+        "known_text": "I don’t want to stop talking, but you need to go",
+        "target_text": "dw i ddim yn moyn stopo siarad, ond ti angen mynd",
+        "word_count": 11,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 14,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0001L02",
+          "S0011L01",
+          "S0028L03",
+          "S0028L04",
+          "S0032L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "6bdbea45-d02e-4efb-900a-6b2e55a43e77",
+        "target1_audio_id": "aa6801a3-a825-4cdc-a2a9-8c630690becf",
+        "target2_audio_id": "f0f73903-5e3b-41bb-bb23-d4ab08d63b58",
+        "qa_checked": null,
+        "target1_duration_ms": 6312,
+        "target2_duration_ms": 5880,
+        "lego_id": "S0033L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I don’t want",
+            "legoId": "S0028L04",
+            "target": "dw i ddim yn moyn",
+            "isGhost": false
+          },
+          {
+            "known": "to stop",
+            "legoId": "S0028L03",
+            "target": " stopo",
+            "isGhost": false
+          },
+          {
+            "known": "to speak",
+            "legoId": "S0001L02",
+            "target": " siarad",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": ",",
+            "isGhost": true
+          },
+          {
+            "known": "but",
+            "legoId": "S0011L01",
+            "target": " ond",
+            "isGhost": false
+          },
+          {
+            "known": "you need",
+            "legoId": "S0032L01",
+            "target": " ti angen",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " mynd",
+            "isGhost": true
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0032L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L03U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L03U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0038L02U23",
+        "seed_number": 38,
+        "lego_index": 2,
+        "position": 30,
+        "known_text": "you speak very well",
+        "target_text": "ti’n siarad yn dda iawn",
+        "word_count": 5,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 7,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0001L02",
+          "S0030L01",
+          "S0030L03"
+        ],
+        "lego_position": null,
+        "known_audio_id": "795a26a0-11f2-4e28-b931-6285362dff52",
+        "target1_audio_id": "e2737229-b0f2-4b0b-9748-bacfbd415062",
+        "target2_audio_id": "117d83bc-58ec-4c22-a305-f846b41170e1",
+        "qa_checked": null,
+        "target1_duration_ms": 2448,
+        "target2_duration_ms": 2568,
+        "lego_id": "S0038L02",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "you speak",
+            "legoId": "S0030L01",
+            "target": "ti’n siarad",
+            "isGhost": false
+          },
+          {
+            "known": "very well",
+            "legoId": "S0030L03",
+            "target": " yn dda iawn",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L03U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0033L01U12",
+        "seed_number": 33,
+        "lego_index": 1,
+        "position": 19,
+        "known_text": "to speak Welsh very well",
+        "target_text": "siarad Cymraeg yn dda iawn",
+        "word_count": 5,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 8,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0001L02",
+          "S0001L03",
+          "S0030L03"
+        ],
+        "lego_position": null,
+        "known_audio_id": "29ee9b76-9fd6-4abb-8f75-18fd7758a84e",
+        "target1_audio_id": "c116d342-ec19-4638-a6c5-ce9d55794496",
+        "target2_audio_id": "6252d1ef-07a1-4708-9926-d315579efe2f",
+        "qa_checked": null,
+        "target1_duration_ms": 4056,
+        "target2_duration_ms": 3432,
+        "lego_id": "S0033L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "to speak",
+            "legoId": "S0001L02",
+            "target": "siarad",
+            "isGhost": false
+          },
+          {
+            "known": "Welsh",
+            "legoId": "S0001L03",
+            "target": " Cymraeg",
+            "isGhost": false
+          },
+          {
+            "known": "very well",
+            "legoId": "S0030L03",
+            "target": " yn dda iawn",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L03U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L02U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0030L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L03U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L03U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L03U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L03U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S1170L02U01",
+        "seed_number": 1170,
+        "lego_index": 2,
+        "position": 5,
+        "known_text": "I’m not sure what you need",
+        "target_text": "dw i ddim yn siŵr beth ti angen",
+        "word_count": 31,
+        "lego_count": 6,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2",
+          "scored_at": "2026-10-09T00:19:15.126Z"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-09T00:19:15.171Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": "end",
+        "known_audio_id": "c8c65189-58c3-4052-95ff-9bcb478d151d",
+        "target1_audio_id": "5cef6905-a959-49d2-9229-5b842abac29e",
+        "target2_audio_id": "4ddb4c00-98af-49c5-b71d-9b9cc032558d",
+        "qa_checked": null,
+        "target1_duration_ms": 2155,
+        "target2_duration_ms": 2490,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": null,
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L03U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L02U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0034L01B01",
+        "seed_number": 34,
+        "lego_index": 1,
+        "position": 1,
+        "known_text": "I can’t remember what I want to say yet",
+        "target_text": "alla i ddim cofio beth dw i’n moyn dweud eto",
+        "word_count": 10,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 14,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0001L01",
+          "S0006L01",
+          "S0006L02",
+          "S0009L01",
+          "S0010L01",
+          "S0013L01",
+          "S0025L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "6a712911-d4e1-4006-a812-7e3e3d01d63a",
+        "target1_audio_id": "c6cb3e6e-5e7d-448f-a82f-5cc10842f18a",
+        "target2_audio_id": "051f476b-aad2-476b-932e-8f49fbde8639",
+        "qa_checked": null,
+        "target1_duration_ms": 6096,
+        "target2_duration_ms": 4920,
+        "lego_id": "S0034L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I can’t",
+            "legoId": "S0006L01",
+            "target": "alla i ddim",
+            "isGhost": false
+          },
+          {
+            "known": "to remember",
+            "legoId": "S0006L02",
+            "target": " cofio",
+            "isGhost": false
+          },
+          {
+            "known": "what",
+            "legoId": "S0010L01",
+            "target": " beth",
+            "isGhost": false
+          },
+          {
+            "known": "I want",
+            "legoId": "S0001L01",
+            "target": " dw i’n moyn",
+            "isGhost": false
+          },
+          {
+            "known": "to say",
+            "legoId": "S0009L01",
+            "target": " dweud",
+            "isGhost": false
+          },
+          {
+            "known": "yet",
+            "legoId": "S0013L01",
+            "target": " eto",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0027L01B02",
+        "seed_number": 27,
+        "lego_index": 1,
+        "position": 2,
+        "known_text": "I can’t say what I want to say yet",
+        "target_text": "alla i ddim dweud beth dw i’n moyn dweud eto",
+        "word_count": 10,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 12,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0001L01",
+          "S0006L01",
+          "S0009L01",
+          "S0010L01",
+          "S0013L01",
+          "S0025L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "d62089c0-1d99-4024-8394-5befaa75e4e4",
+        "target1_audio_id": "1210d49e-876e-409f-a62c-3f6ff412c015",
+        "target2_audio_id": "966cdf26-1bff-409e-ab34-cd6b2a679011",
+        "qa_checked": null,
+        "target1_duration_ms": 5064,
+        "target2_duration_ms": 4536,
+        "lego_id": "S0027L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I can’t",
+            "legoId": "S0006L01",
+            "target": "alla i ddim",
+            "isGhost": false
+          },
+          {
+            "known": "to say",
+            "legoId": "S0009L01",
+            "target": " dweud",
+            "isGhost": false
+          },
+          {
+            "known": "what",
+            "legoId": "S0010L01",
+            "target": " beth",
+            "isGhost": false
+          },
+          {
+            "known": "I want",
+            "legoId": "S0001L01",
+            "target": " dw i’n moyn",
+            "isGhost": false
+          },
+          {
+            "known": "to say",
+            "legoId": "S0009L01",
+            "target": " dweud",
+            "isGhost": false
+          },
+          {
+            "known": "yet",
+            "legoId": "S0013L01",
+            "target": " eto",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0025L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0024L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0024L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0024L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0024L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0024L02U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0023L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0023L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0023L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0023L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0023L02U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0022L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0022L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L03U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L03U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L03U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L03U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0135L01U05",
+        "seed_number": 135,
+        "lego_index": 1,
+        "position": 12,
+        "known_text": "I still must practise speaking",
+        "target_text": "mae dal rhaid i fi ymarfer siarad",
+        "word_count": 7,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 10,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0001L02",
+          "S0004L01",
+          "S0005L01",
+          "S0021L03"
+        ],
+        "lego_position": null,
+        "known_audio_id": "f5ce70e9-6c28-456f-8241-6279fe6793c6",
+        "target1_audio_id": "94fb21fe-eb90-4be7-a951-c864121eee6a",
+        "target2_audio_id": "c62851fc-5405-41af-ae4b-db2b11986295",
+        "qa_checked": null,
+        "target1_duration_ms": 2832,
+        "target2_duration_ms": 4320,
+        "lego_id": "S0135L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I still must",
+            "legoId": "S0021L03",
+            "target": "mae dal rhaid i fi",
+            "isGhost": false
+          },
+          {
+            "known": "to practice speaking",
+            "legoId": "S0005L01",
+            "target": " ymarfer siarad",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L03U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_sv2_for_eng:S0033L01U09",
+        "seed_number": 33,
+        "lego_index": 1,
+        "position": 16,
+        "known_text": "I must practise speaking Welsh",
+        "target_text": "mae rhaid i fi ymarfer siarad Cymraeg",
+        "word_count": 7,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T15:18:44.619Z",
+        "target_syllable_count": 11,
+        "phrase_role": "use",
+        "connected_lego_ids": [
+          "S0001L02",
+          "S0001L03",
+          "S0004L01",
+          "S0005L01",
+          "S0021L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "da344a52-b3bc-4b83-bb1b-291aa3f6cd30",
+        "target1_audio_id": "f86c18ca-d5f1-4f0e-98d9-8efb55b9ad7a",
+        "target2_audio_id": "ab7de34f-253f-472e-92be-faff655a9864",
+        "qa_checked": null,
+        "target1_duration_ms": 6336,
+        "target2_duration_ms": 4728,
+        "lego_id": "S0033L01",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I must",
+            "legoId": "S0021L01",
+            "target": "mae rhaid i fi",
+            "isGhost": false
+          },
+          {
+            "known": "to practice speaking",
+            "legoId": "S0005L01",
+            "target": " ymarfer siarad",
+            "isGhost": false
+          },
+          {
+            "known": "Welsh",
+            "legoId": "S0001L03",
+            "target": " Cymraeg",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_sv2_for_eng:S0021L01U01",
+      "restore": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "lego_id": "S0038L01",
+ "seed": 38,
+ "belt": "Orange",
+ "target": "wyt ti ’di bod yn dysgu?",
+ "known": "have you been learning?",
+ "build": 6,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0041L01",
+  "target": "wyt ti ’di bod yn dysgu?"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0038L02U18",
+   "from": "S0038L02",
+   "target": "sut wyt ti ’di bod yn dysgu?",
+   "known": "how have you been learning?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pa mor hir wyt ti ’di bod yn dysgu?",
+   "known": "how long have you been learning?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wyt ti ’di bod yn dysgu Cymraeg am fis?",
+   "known": "have you been learning Welsh for a month?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti ’di bod yn dysgu mwy?",
+   "known": "have you been learning more?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

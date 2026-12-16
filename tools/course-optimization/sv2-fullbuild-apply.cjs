@@ -75,7 +75,7 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
   const clips = clipIndex([sv2, nv2].filter(Boolean));
   const M = new Map(marks.map((m) => [m.id, m]));
   const items = itemsOf(recs);
-  const ops = [], problems = [], notes = [], pins = [], skipped = [], applied = [], duplicates = [];
+  const ops = [], problems = [], notes = [], pins = [], skipped = [], applied = [], duplicates = [], refused = [];
   const movedSrc = new Map(); // source phrase id -> item that moved it (cs #179/#197 bug: one Welsh phrase moved twice into S0014L01)
   const nextPos = new Map(), nextN = new Map(), basketKnown = new Map(), basketTarget = new Map(), deltas = new Map();
   const basket = (id) => phrases.filter((q) => q._lego === id);
@@ -117,7 +117,7 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
         metadata: { ...(p.metadata || {}), moved_from: sid(p.id), source: `cs #197 move, reviewed (cs #${job})`, job } };
       for (const c of COPY) if (p[c] !== undefined && p[c] !== null) row[c] = p[c];
       if (dec && dec.kind !== 'error' && dec.blocks) { row.decomposition = dec.blocks; row.connected_lego_ids = [...new Set(dec.blocks.map((b) => b.legoId).filter((x) => x && x !== to.lego_id))]; }
-      else { problems.push(`${it.id}: decomposer could not tile ${sid(p.id)} under ${to.lego_id} (${dec && dec.kind})`); continue; }
+      else { refused.push(`${it.id}: ${sid(p.id)} "${p.target_text}" does not tile under ${to.lego_id} (the LEGO is not in it as a unit; ${dec && dec.kind}) — not moved`); continue; } // a move draft whose phrase lacks the LEGO is refused, the rest of the belt still applies (#209 Orange S0036L01M2)
       ops.push({ op: 'phrase.insert', row });
       ops.push({ op: 'phrase.delete', phrase_id: p.id, expect: { known_text: p.known_text, target_text: p.target_text } });
       movedSrc.set(p.id, it.id); basketTarget.get(to.lego_id).add(norm(p.target_text));
@@ -156,7 +156,7 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
     const b = basket(id), cnt = (r) => b.filter((q) => q.phrase_role === r).length;
     notes.push(`${id}: build ${cnt('build')} -> ${cnt('build') + d.build}, use ${cnt('use')} -> ${cnt('use') + d.use}`);
   }
-  return { ops, problems, notes, pins, skipped, applied, duplicates, items: items.length };
+  return { ops, problems, notes, pins, skipped, applied, duplicates, refused, items: items.length };
 }
 
 /** Per-LEGO counts for a belt's NEW LEGOs, strict 3 build + 5 use, plus the course builder's checkBuildUsePhrases verdict. */
@@ -186,9 +186,10 @@ async function main() {
   for (const n of p.notes) console.log('  ', n);
   for (const s of p.skipped) console.log('   skip', s);
   for (const d of p.duplicates) console.log('   DUPLICATE (not applied)', d);
+  for (const d of p.refused) console.log('   REFUSED (not applied)', d);
   if (p.problems.length) { console.log('STOP:', p.problems); process.exitCode = 1; return; }
   fs.mkdirSync(a.out, { recursive: true });
-  fs.writeFileSync(path.join(a.out, 'plan.json'), JSON.stringify({ belt: a.belt, applied: p.applied, skipped: p.skipped, duplicates: p.duplicates, pins: p.pins, ops: p.ops }, null, 1));
+  fs.writeFileSync(path.join(a.out, 'plan.json'), JSON.stringify({ belt: a.belt, applied: p.applied, skipped: p.skipped, duplicates: p.duplicates, refused: p.refused, pins: p.pins, ops: p.ops }, null, 1));
   const AGENT = `sv2-fullbuild-apply ${a.belt} (cs #${job})`;
   const post = async (body) => {
     for (let i = 0; ; i++) {

@@ -1,0 +1,78 @@
+{
+ "lego_id": "S0023L02",
+ "seed": 23,
+ "belt": "Orange",
+ "target": "y cyfle",
+ "known": "the chance",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0024L01",
+  "target": "y cyfle"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i angen y cyfle i ymarfer siarad Cymraeg",
+   "known": "I need the chance to practise speaking Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn y cyfle i ddweud rhywbeth",
+   "known": "I want the chance to say something",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n moyn y cyfle i siarad",
+   "known": "I wanted the chance to speak",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n moyn y cyfle i ymarfer siarad",
+   "known": "I want the chance to practise speaking",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen y cyfle i siarad Cymraeg",
+   "known": "I need the chance to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n joio’r cyfle i ymarfer",
+   "known": "I enjoy the chance to practise",
+   "fails": [
+    "does not contain the LEGO \"y cyfle\" as whole words",
+    "untaught: 'r"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n joio’r cyfle i siarad Cymraeg",
+   "known": "I enjoy the chance to speak Welsh",
+   "fails": [
+    "does not contain the LEGO \"y cyfle\" as whole words",
+    "untaught: 'r"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
