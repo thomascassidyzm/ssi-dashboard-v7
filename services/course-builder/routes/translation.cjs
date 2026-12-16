@@ -13,7 +13,7 @@
 const { Router } = require('express');
 const { getLanguageName } = require('../lib/language-config.cjs');
 const { emitProgress, emitProgressThrottled } = require('../../shared/emit-progress.cjs');
-const { fetchCanonicalSeeds, poolNumberResolver } = require('../lib/canonical-source.cjs');
+const { fetchCanonicalSeeds, poolNumberResolver, withoutRetiredSlots } = require('../lib/canonical-source.cjs');
 
 module.exports = function (ctx) {
   const router = Router();
@@ -48,7 +48,9 @@ module.exports = function (ctx) {
     }
 
     // Get canonical seeds (English) — the course's own list if one is assigned
-    const { data: canonical, error: canonicalError, listId: canonicalListId } = await fetchCanonicalSeeds(supabase, courseCode);
+    const { data: canonicalRead, error: canonicalError, listId: canonicalListId } = await fetchCanonicalSeeds(supabase, courseCode);
+    // New build: retired canonical slots (C0194) stay empty, never renumbered.
+    const canonical = withoutRetiredSlots(canonicalRead, canonicalListId);
     // Translations are stored per canonical_seeds number; a re-sequenced list renumbers, so key by the pool seed.
     const poolNumber = await poolNumberResolver(supabase, canonicalListId);
 

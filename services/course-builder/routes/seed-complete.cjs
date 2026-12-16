@@ -96,7 +96,7 @@ async function buildKnownSideSeedCtx(supabase, courseCode, currentSeed, currentL
   return { ...compileKnownContract(contract), stemFirstPos, consPos, unitPos, atSeed };
 }
 const { isMarkdownSubmission, extractMarkdown, parseMarkdownSeed } = require('../lib/markdown-parser.cjs');
-const { fetchCanonicalSeeds, poolNumberResolver } = require('../lib/canonical-source.cjs');
+const { fetchCanonicalSeeds, poolNumberResolver, withoutRetiredSlots } = require('../lib/canonical-source.cjs');
 const { bumpCourseVersion } = require('../../shared/course-version.cjs');
 const { decoratePhrasesWithDecomposition } = require('../../phrase-decomposition-writer.cjs');
 const {
@@ -313,7 +313,9 @@ async function initializeCourseSeeds(ctx, courseCode, req = null) {
     return { initialized: false, count: existingCount };
   }
 
-  const { data: canonical, error: canonicalError, listId: canonicalListId } = await fetchCanonicalSeeds(ctx.supabase, courseCode);
+  const { data: canonicalRead, error: canonicalError, listId: canonicalListId } = await fetchCanonicalSeeds(ctx.supabase, courseCode);
+  // New build: retired canonical slots (C0194) stay empty, never renumbered.
+  const canonical = withoutRetiredSlots(canonicalRead, canonicalListId);
   // Translations are stored per canonical_seeds number; a re-sequenced list renumbers, so key by the pool seed.
   const poolNumber = await poolNumberResolver(ctx.supabase, canonicalListId);
 

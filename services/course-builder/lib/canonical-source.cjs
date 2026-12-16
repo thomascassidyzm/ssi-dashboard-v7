@@ -42,7 +42,7 @@ async function fetchCanonicalSeeds(supabase, courseCode, seedNumbers) {
 
   let q = listId
     ? supabase.from('canonical_list_seeds').select('seed_number, source_text').eq('list_id', listId)
-    : supabase.from('canonical_seeds').select('seed_number, source_text');
+    : supabase.from('canonical_seeds').select('seed_number, source_text, seed_id, canonical_id');
   q = seedNumbers ? q.in('seed_number', seedNumbers) : q.order('seed_number');
 
   const { data, error } = await q;
@@ -65,4 +65,24 @@ async function poolNumberResolver(supabase, listId) {
   return (row) => byText.get(String(row.source_text || '').trim()) ?? null;
 }
 
-module.exports = { fetchCanonicalSeeds, assignedListId, poolNumberResolver };
+/**
+ * Canonical seeds retired for NEW course builds only. Keyed on the canonical id, never the position: a course on its
+ * own list (Welsh North/South, whose 194 is a different sentence) never matches, because list rows carry no id.
+ * The slot stays EMPTY — later seeds keep their numbers; nothing is renumbered. Courses already built keep their
+ * seed (the initialisers that call this run only on a course with zero seeds).
+ */
+const RETIRED_CANONICAL = {
+  C0194: 'duplicate of C0068; Aran 16 Dec',
+};
+
+/** Drops retired canonical rows from a shared-table read (listId null). A list read is returned unchanged. */
+function withoutRetiredSlots(canonical, listId) {
+  if (listId || !Array.isArray(canonical)) return canonical;
+  return canonical.filter((c) => {
+    const id = [c.seed_id, c.canonical_id].find((v) => v && RETIRED_CANONICAL[v]);
+    if (id) console.log(`[canonical-source] seed ${c.seed_number} (${id}) retired for new builds: ${RETIRED_CANONICAL[id]} — slot left empty`);
+    return !id;
+  });
+}
+
+module.exports = { fetchCanonicalSeeds, assignedListId, poolNumberResolver, withoutRetiredSlots, RETIRED_CANONICAL };
