@@ -26,7 +26,10 @@ async function post(path, body, extra = {}) {
   let j; try { j = await r.json() } catch { j = { ok: false, code: 'NON_JSON' } }
   return { status: r.status, j }
 }
+const { execFileSync } = require('child_process')
+function draining() { try { return /DRAINING/.test(execFileSync('node', ['tools/deploy/restart-hold.cjs', 'status'], { encoding: 'utf8', timeout: 30000 })) } catch (e) { return /DRAINING/.test(String(e.stdout || '')) } }
 async function gate() {
+  for (let i = 0; i < 120 && draining(); i++) await sleep(30000)
   for (let i = 0; i < 60; i++) {
     try { const h = await (await fetch(POPTY + '/health')).json(); const lv = h.dbLoadGate && h.dbLoadGate.level; if (lv && lv !== 'red') return lv } catch {}
     await sleep(30000)
@@ -48,6 +51,7 @@ const approvalHdr = () => ({ 'x-cs-conv': process.env.CS_CONV_TOKEN })
     const body = { courseCode: COURSE, role: s.role, text: s.text, purpose: `kai #330·AY ${s.call} ${s.slot}`, ...(s.role === 'presentation' ? { legoId: s.legoId } : {}) }
     await paceDry()
     let d = await post('/api/audio/render', { ...body, dryRun: true })
+    if (d.status === 503 || d.j.code === 'POPTY_RESTARTING') { log({ key, final: false, stage: 'dry-try-later' }); await sleep(60000); await gate(); d = await post('/api/audio/render', { ...body, dryRun: true }) }
     let approval = null
     if (d.j.code === 'EXISTS_IN_LANGUAGE') {
       await paceDry()
@@ -59,7 +63,12 @@ const approvalHdr = () => ({ 'x-cs-conv': process.env.CS_CONV_TOKEN })
     if (chars + est > CHAR_CAP) { log({ key, final: false, stage: 'cap', est }); console.log('char cap'); process.exit(5) }
     if (rendered + 1 > dryCount) { console.log('loop guard'); process.exit(6) }
     await gate()
-    const r = await post('/api/audio/render', { ...body, ...(approval ? { approval } : {}) }, approval ? approvalHdr() : {})
+    let r
+    for (let t = 0; t < 30; t++) { // TRY-LATER is not a refusal (render.cjs): a drain/restart answers nothing; wait and ask again
+      r = await post('/api/audio/render', { ...body, ...(approval ? { approval } : {}) }, approval ? approvalHdr() : {})
+      if (!(r.status === 503 || r.status === 502 || r.status === 504 || r.j.code === 'POPTY_RESTARTING')) break
+      await sleep(60000); await gate()
+    }
     if (!r.j.ok) { log({ key, final: true, stage: 'render', status: r.status, code: r.j.code, error: r.j.error, approval: !!approval }); if (r.j.code === 'DAILY_TOTAL_CAP') process.exit(4); continue }
     rendered++; chars += r.j.charsSpent || 0
     const audioId = r.j.audioId
