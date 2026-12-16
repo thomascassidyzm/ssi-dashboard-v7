@@ -13,6 +13,8 @@ for(let i=0;i<todo.length;i+=25){const b=todo.slice(i,i+25);let ack=false;
   const r=spawnSync('node',['tools/agent-admin/call.cjs','--key','kai','--agent','kai-418-fry','POST','/api/admin/course-edit/fry_for_eng/edit-batch','--body-file',f],{encoding:'utf8',maxBuffer:1<<28});
   let j;try{j=JSON.parse(r.stdout)}catch(e){console.log('unparsable',r.stdout.slice(0,200),r.stderr.slice(0,200));process.exit(1)}
   if(j.ok&&j.applied){fs.appendFileSync(led,JSON.stringify({event:j.event_id,undo:j.undo_file,batch_ops:b.map(key),n:b.length,changed:j.results.filter(x=>x.changed).length})+'\n');console.log('ok',i,j.event_id);break}
+  if(j.code==='TEXT_MISMATCH'&&Number.isInteger(j.index)){const x=b.splice(j.index,1)[0];fs.appendFileSync(path.join(dir,'skipped.jsonl'),JSON.stringify({op:x,why:j.error})+'\n');console.log('skip',key(x));t--;if(!b.length)break;continue}
+  if(j.code==='POPTY_RESTARTING'){console.log('restarting, wait');sleep(120000);t--;continue}
   console.log('refused',JSON.stringify(j).slice(0,300));
   if(j.code==='LOAD_GATE'||/gate|423|warn/i.test(JSON.stringify(j))){ack=true;sleep(5000);continue}
   if(t>=2)process.exit(1);sleep(10000)}
