@@ -43,6 +43,13 @@
    "known": "can anyone help?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes unrhyw un yma?",
+   "known": "is anyone here?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -53,9 +60,19 @@
    "fails": [
     "untaught: fedr"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn nabod unrhyw un",
+   "known": "I don’t know anyone",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i ddim yn nabod unrhyw un\" = \"I don’t know anyone\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

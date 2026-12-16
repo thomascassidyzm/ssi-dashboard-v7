@@ -52,12 +52,64 @@
    "fails": [
     "untaught: ffasiwn"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae hwn yn dŷ perffaith",
+   "known": "this is a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am dŷ perffaith",
+   "known": "I’m looking for a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae ganddyn nhw dŷ perffaith",
+   "known": "they have a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words",
+    "untaught: ganddyn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "does dim tŷ perffaith",
+   "known": "there’s no perfect house",
+   "fails": [
+    "already in the course or drafts (S1514L01B03): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim yn dŷ perffaith",
+   "known": "it isn’t a perfect house",
+   "fails": [
+    "does not contain the LEGO \"tŷ perffaith\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "tŷ perffaith i deulu",
+   "known": "a perfect house for a family",
+   "fails": [
+    "untaught: deulu"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dydy o ddim yn dŷ perffaith\" = \"it isn’t a perfect house\": does not contain the LEGO \"tŷ perffaith\" as whole words",
+  "\"tŷ perffaith i deulu\" = \"a perfect house for a family\": untaught: deulu"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

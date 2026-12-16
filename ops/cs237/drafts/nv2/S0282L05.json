@@ -42,6 +42,13 @@
    "known": "I see the two girls",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi gweld y ddwy hogan",
+   "known": "I’ve seen the two girls",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -62,9 +69,54 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddwy hogan yn ôl",
+   "known": "the two girls came back",
+   "fails": [
+    "untaught: daeth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r ddwy hogan yn chwarae draw acw",
+   "known": "the two girls are playing over there",
+   "fails": [
+    "does not contain the LEGO \"y ddwy hogan\" as whole words",
+    "untaught: chwarae"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r ddwy hogan yn chwarae",
+   "known": "the two girls are playing",
+   "fails": [
+    "does not contain the LEGO \"y ddwy hogan\" as whole words",
+    "untaught: chwarae"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n nabod y ddwy hogan",
+   "known": "I know the two girls",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae y ddwy hogan yn hapus",
+   "known": "the two girls are happy",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae y ddwy hogan yn hapus\" = \"the two girls are happy\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

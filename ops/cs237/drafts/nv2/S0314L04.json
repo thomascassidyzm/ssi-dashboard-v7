@@ -59,6 +59,13 @@
    "known": "is it quiet here?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "yn dawel iawn",
+   "known": "very quiet",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -77,9 +84,19 @@
    "fails": [
     "does not contain the LEGO \"yn dawel\" as whole words"
    ]
+  },
+  {
+   "role": "build",
+   "target": "siarad yn dawel",
+   "known": "speak quietly",
+   "fails": [
+    "no build slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"siarad yn dawel\" = \"speak quietly\": no build slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

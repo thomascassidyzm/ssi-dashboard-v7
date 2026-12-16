@@ -42,10 +42,28 @@
    "known": "exactly as I said",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna fo yn union",
+   "known": "that’s exactly it",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n gwybod yn union",
+   "known": "I know exactly",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n gwybod yn union\" = \"I know exactly\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

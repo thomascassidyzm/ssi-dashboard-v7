@@ -38,10 +38,28 @@
    "known": "the children are running up and down",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o’n mynd i fyny ac i lawr",
+   "known": "he’s going up and down",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhedeg i fyny ac i lawr",
+   "known": "run up and down",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"rhedeg i fyny ac i lawr\" = \"run up and down\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -39,6 +39,13 @@
    "known": "a little while ago",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i symud i’r ddinas blynyddoedd yn ôl",
+   "known": "I moved to the city years ago",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -97,11 +104,18 @@
    "fails": [
     "untaught: munud"
    ]
+  },
+  {
+   "role": "use",
+   "target": "daeth hi yma blynyddoedd yn ôl",
+   "known": "she came here years ago",
+   "fails": [
+    "untaught: daeth"
+   ]
   }
  ],
  "lastFails": [
-  "\"dau ddiwrnod yn ôl\" = \"two days ago\": no use slot left",
-  "\"deg munud yn ôl\" = \"ten minutes ago\": untaught: munud"
+  "\"daeth hi yma blynyddoedd yn ôl\" = \"she came here years ago\": untaught: daeth"
  ],
  "unfilled": {
   "build": 0,

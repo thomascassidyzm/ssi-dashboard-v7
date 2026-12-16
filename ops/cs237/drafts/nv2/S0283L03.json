@@ -41,10 +41,28 @@
    "known": "we play together",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio chwarae efo chdi",
+   "known": "I want to play with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r ddwy hogan isio chwarae",
+   "known": "the two girls want to play",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r ddwy hogan isio chwarae\" = \"the two girls want to play\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

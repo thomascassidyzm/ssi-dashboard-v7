@@ -42,10 +42,28 @@
    "known": "don’t sit on the grass",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r ddwy hogan yn chwarae ar y gwellt",
+   "known": "the two girls are playing on the grass",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "eistedd ar y gwellt",
+   "known": "to sit on the grass",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"eistedd ar y gwellt\" = \"to sit on the grass\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

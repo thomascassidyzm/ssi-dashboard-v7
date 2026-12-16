@@ -42,10 +42,29 @@
    "known": "when did they leave?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnaethon nhw adael heb ddadlau",
+   "known": "they left without arguing",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnaethon nhw adael yn gynnar",
+   "known": "they left early",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wnaethon nhw adael yn gynnar\" = \"they left early\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -42,10 +42,28 @@
    "known": "he’s in the office, probably",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mwy na thebyg, mae hi’n iawn",
+   "known": "probably, she’s right",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bydd o’n hwyr mwy na thebyg",
+   "known": "he’ll be late probably",
+   "fails": [
+    "untaught: hwyr"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"bydd o’n hwyr mwy na thebyg\" = \"he’ll be late probably\": untaught: hwyr"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

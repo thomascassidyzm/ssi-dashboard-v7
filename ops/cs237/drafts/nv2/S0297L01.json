@@ -31,6 +31,13 @@
    "known": "might have finished",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "allai hi fod wedi gadael",
+   "known": "she might have left",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -41,9 +48,19 @@
    "fails": [
     "untaught: waeth"
    ]
+  },
+  {
+   "role": "use",
+   "target": "allai fod wedi bod yn waeth",
+   "known": "it might have been worse",
+   "fails": [
+    "untaught: waeth"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"allai fod wedi bod yn waeth\" = \"it might have been worse\": untaught: waeth"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

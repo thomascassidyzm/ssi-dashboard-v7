@@ -38,10 +38,30 @@
    "known": "why are you making trouble?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hi ddim isio codi twrw",
+   "known": "she doesn’t want to make trouble",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid â chodi twrw",
+   "known": "don’t make trouble",
+   "fails": [
+    "does not contain the LEGO \"codi twrw\" as whole words",
+    "untaught: chodi",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"paid â chodi twrw\" = \"don’t make trouble\": does not contain the LEGO \"codi twrw\" as whole words; untaught: chodi; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -38,6 +38,13 @@
    "known": "so I can go home",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi gofio",
+   "known": "so I can remember",
+   "adapted_from_south": null,
+   "english_has_clip": true
   }
  ],
  "rejected": [
@@ -48,9 +55,37 @@
    "fails": [
     "untaught: ddeall"
    ]
+  },
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi helpu",
+   "known": "so I can help",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi weld",
+   "known": "so I can see",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fel bydd modd i mi orffen",
+   "known": "so I can finish",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"fel bydd modd i mi orffen\" = \"so I can finish\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

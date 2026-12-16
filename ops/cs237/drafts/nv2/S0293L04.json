@@ -42,10 +42,28 @@
    "known": "I’m going to the city after the new year",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n symud i’r ddinas yn y flwyddyn newydd",
+   "known": "I’m moving to the city in the new year",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "blwyddyn newydd dda",
+   "known": "happy new year",
+   "fails": [
+    "does not contain the LEGO \"y flwyddyn newydd\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"blwyddyn newydd dda\" = \"happy new year\": does not contain the LEGO \"y flwyddyn newydd\" as whole words"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

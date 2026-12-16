@@ -35,6 +35,20 @@
    "known": "I move my head",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n codi fy mhen",
+   "known": "I lift my head",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy mhen i’n brifo heddiw",
+   "known": "my head hurts today",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -46,9 +60,20 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae fy mhen yn brifo",
+   "known": "my head hurts",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae fy mhen yn brifo\" = \"my head hurts\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

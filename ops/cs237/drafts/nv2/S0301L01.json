@@ -24,10 +24,29 @@
    "known": "I find it easy to speak Welsh",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dwi'n cael hi'n anodd cofio",
+   "known": "I find it hard to remember",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dwi'n cael hi'n ddiddorol",
+   "known": "I find it interesting",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dwi'n cael hi'n ddiddorol\" = \"I find it interesting\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

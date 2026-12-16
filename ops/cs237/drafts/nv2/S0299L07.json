@@ -38,10 +38,45 @@
    "known": "why are you giving an excuse?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n rhoi esgus eto",
+   "known": "she’s giving an excuse again",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid â rhoi esgus",
+   "known": "don’t give an excuse",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o wastad yn rhoi esgus",
+   "known": "he always gives an excuse",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio rhoi esgus",
+   "known": "I don’t want to give an excuse",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i ddim isio rhoi esgus\" = \"I don’t want to give an excuse\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

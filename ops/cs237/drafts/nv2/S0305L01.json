@@ -41,10 +41,28 @@
    "known": "that's a promise",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwneud addewid",
+   "known": "I’m making a promise",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "addewid ydy addewid",
+   "known": "a promise is a promise",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"addewid ydy addewid\" = \"a promise is a promise\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -39,10 +39,28 @@
    "known": "let's speak Welsh",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gadewch i ni aros yn fan hyn",
+   "known": "let’s stay here",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gadewch i ni fynd",
+   "known": "let’s go",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gadewch i ni fynd\" = \"let’s go\": duplicate Welsh"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

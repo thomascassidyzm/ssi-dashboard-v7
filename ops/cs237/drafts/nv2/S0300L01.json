@@ -39,10 +39,28 @@
    "known": "I’ve called",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnei di galw fi?",
+   "known": "will you call me?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wna i galw chdi heno",
+   "known": "I’ll call you tonight",
+   "fails": [
+    "untaught: wna"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wna i galw chdi heno\" = \"I’ll call you tonight\": untaught: wna"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

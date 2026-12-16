@@ -43,9 +43,69 @@
    "cs237": "was a duplicate draft"
   }
  ],
- "drafts": [],
- "rejected": [],
- "lastFails": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’r siop draw acw",
+   "known": "the shop is over there",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r swyddfa draw acw",
+   "known": "the office is over there",
+   "fails": [
+    "untaught: swyddfa"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r drws draw acw",
+   "known": "the door is over there",
+   "fails": [
+    "untaught: drws"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n byw draw acw",
+   "known": "she lives over there",
+   "fails": [
+    "untaught: byw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n byw draw acw",
+   "known": "I live over there",
+   "fails": [
+    "untaught: byw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae fy nhŷ i draw acw",
+   "known": "my house is over there",
+   "fails": [
+    "untaught: nhŷ"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "edrych draw acw",
+   "known": "look over there",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae fy nhŷ i draw acw\" = \"my house is over there\": untaught: nhŷ",
+  "\"edrych draw acw\" = \"look over there\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

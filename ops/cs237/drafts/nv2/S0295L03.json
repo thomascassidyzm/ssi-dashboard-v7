@@ -41,10 +41,28 @@
    "known": "I ask myself",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnes i fo fy hun",
+   "known": "I did it myself",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n gweld fy hun yn fan hyn",
+   "known": "I see myself here",
+   "fails": [
+    "untaught: fan"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n gweld fy hun yn fan hyn\" = \"I see myself here\": untaught: fan"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -38,10 +38,46 @@
    "known": "what are you doing here?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hapus yn fan hyn",
+   "known": "I’m happy here",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n byw yn fan hyn",
+   "known": "I live here",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "eistedd yn fan hyn",
+   "known": "sit here",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n gweithio yn fan hyn",
+   "known": "she works here",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae hi’n gweithio yn fan hyn\" = \"she works here\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

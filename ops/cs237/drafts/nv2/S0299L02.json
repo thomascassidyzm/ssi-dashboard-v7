@@ -34,10 +34,36 @@
    "known": "we agree with you",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n cytuno",
+   "known": "we agree",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n cytuno efo fi?",
+   "known": "do you agree with me?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn cytuno",
+   "known": "I don’t agree",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i ddim yn cytuno\" = \"I don’t agree\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

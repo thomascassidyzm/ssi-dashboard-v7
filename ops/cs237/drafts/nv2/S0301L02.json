@@ -39,6 +39,13 @@
    "known": "Welsh is hard",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim yn anodd",
+   "known": "it isn’t hard",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -49,9 +56,20 @@
    "fails": [
     "duplicate Welsh"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae Cymraeg yn anodd",
+   "known": "Welsh is hard",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae Cymraeg yn anodd\" = \"Welsh is hard\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

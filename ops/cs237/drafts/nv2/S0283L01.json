@@ -39,10 +39,62 @@
    "known": "if only I could help",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru aros",
+   "known": "if only I could stay",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru ffeindio’r goriadau",
+   "known": "if only I could find the keys",
+   "fails": [
+    "untaught: goriadau"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru symud i’r ddinas",
+   "known": "if only I could move to the city",
+   "fails": [
+    "untaught: symud ddinas"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru siarad Cymraeg",
+   "known": "if only I could speak Welsh",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru helpu",
+   "known": "if only I could help",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "taswn i ond yn medru cysgu",
+   "known": "if only I could sleep",
+   "fails": [
+    "untaught: cysgu"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"taswn i ond yn medru cysgu\" = \"if only I could sleep\": untaught: cysgu"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

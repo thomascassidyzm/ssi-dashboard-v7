@@ -41,6 +41,13 @@
    "known": "unless it’s hard",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "onibai bod chdi’n brysur",
+   "known": "unless you’re busy",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,9 +58,19 @@
    "fails": [
     "untaught: bwrw"
    ]
+  },
+  {
+   "role": "use",
+   "target": "onibai bod hi’n bwrw glaw",
+   "known": "unless it’s raining",
+   "fails": [
+    "untaught: bwrw glaw"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"onibai bod hi’n bwrw glaw\" = \"unless it’s raining\": untaught: bwrw glaw"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

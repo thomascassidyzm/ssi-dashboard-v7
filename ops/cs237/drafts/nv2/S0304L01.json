@@ -33,13 +33,58 @@
    "known": "I don’t think it’s true",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r stori yn wir",
+   "known": "the story is true",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae hynna’n wir",
+   "known": "that’s true",
+   "fails": [
+    "does not contain the LEGO \"yn wir\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ydy o’n wir?",
+   "known": "is it true?",
+   "fails": [
+    "does not contain the LEGO \"yn wir\" as whole words",
+    "already in the course or drafts (LEGO S1165L04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r stori yn wir",
+   "known": "the story is true",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gobeithio bod o ddim yn wir",
+   "known": "I hope it isn’t true",
+   "fails": [
+    "untaught: gobeithio"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r stori yn wir\" = \"the story is true\": duplicate Welsh; duplicate English",
+  "\"dw i’n gobeithio bod o ddim yn wir\" = \"I hope it isn’t true\": untaught: gobeithio"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

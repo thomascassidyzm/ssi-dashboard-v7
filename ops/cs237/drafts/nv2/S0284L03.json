@@ -33,6 +33,13 @@
    "known": "she’s lost because she turned",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi yma achos iddi droi",
+   "known": "she’s here because she turned",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,9 +58,51 @@
    "fails": [
     "untaught: ddisgyn"
    ]
+  },
+  {
+   "role": "use",
+   "target": "daeth hi’n ôl achos iddi droi",
+   "known": "she came back because she turned",
+   "fails": [
+    "untaught: daeth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "welodd hi’r swyddfa achos iddi droi",
+   "known": "she saw the office because she turned",
+   "fails": [
+    "untaught: welodd swyddfa"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "welodd hi ddim achos iddi droi",
+   "known": "she didn’t see because she turned",
+   "fails": [
+    "untaught: welodd"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mi aeth hi ar goll achos iddi droi",
+   "known": "she got lost because she turned",
+   "fails": [
+    "untaught: aeth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "daeth hi yma achos iddi droi",
+   "known": "she came here because she turned",
+   "fails": [
+    "untaught: daeth"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"daeth hi yma achos iddi droi\" = \"she came here because she turned\": untaught: daeth"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

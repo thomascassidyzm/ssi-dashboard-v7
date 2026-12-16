@@ -39,10 +39,46 @@
    "known": "can you come with me?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedri di helpu?",
+   "known": "can you help?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedri di agor y drws?",
+   "known": "can you open the door?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedri di nol y goriadau?",
+   "known": "can you fetch the keys?",
+   "fails": [
+    "already in the course or drafts (draft under S0291L06): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedri di ddod efo fi?",
+   "known": "can you come with me?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedri di ddod efo fi?\" = \"can you come with me?\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

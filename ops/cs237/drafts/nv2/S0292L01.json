@@ -41,10 +41,29 @@
    "known": "it hurts most when I walk",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae fy mhen yn brifo mwyaf",
+   "known": "my head hurts most",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "be sy’n brifo mwyaf?",
+   "known": "what hurts most?",
+   "fails": [
+    "untaught: be",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"be sy’n brifo mwyaf?\" = \"what hurts most?\": untaught: be; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

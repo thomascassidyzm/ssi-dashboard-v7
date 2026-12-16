@@ -41,6 +41,13 @@
    "known": "I’m looking up",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "codi i fyny",
+   "known": "get up",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,9 +58,55 @@
    "fails": [
     "does not contain the LEGO \"i fyny\" as whole words"
    ]
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau i fyny",
+   "known": "they both came up",
+   "fails": [
+    "untaught: daeth",
+    "already in the course or drafts (S0294L01B02): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i fyny",
+   "known": "I’m going up",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dewch i fyny",
+   "known": "come up",
+   "fails": [
+    "untaught: dewch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o i fyny’r grisiau",
+   "known": "he’s upstairs",
+   "fails": [
+    "does not contain the LEGO \"i fyny\" as whole words",
+    "untaught: grisiau"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "edrych i fyny",
+   "known": "look up",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"edrych i fyny\" = \"look up\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

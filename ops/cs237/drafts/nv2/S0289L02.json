@@ -42,6 +42,13 @@
    "known": "I’m looking for the entrance",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am fy mrawd",
+   "known": "I’m looking for my brother",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -60,9 +67,52 @@
    "fails": [
     "untaught: swyddfa"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am y goriadau",
+   "known": "I’m looking for the keys",
+   "fails": [
+    "untaught: goriadau"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am swydd",
+   "known": "I’m looking for a job",
+   "fails": [
+    "untaught: swydd",
+    "already in the course or drafts (draft under S0305L05): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am fy ffôn",
+   "known": "I’m looking for my phone",
+   "fails": [
+    "untaught: ffôn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "be dach chi’n chwilio am?",
+   "known": "what are you looking for?",
+   "fails": [
+    "untaught: be"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "chwilio am rywbeth",
+   "known": "look for something",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"chwilio am rywbeth\" = \"look for something\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

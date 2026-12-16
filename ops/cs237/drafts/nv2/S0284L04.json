@@ -42,10 +42,44 @@
    "known": "to the left of the entrance",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r drws i’r chwith",
+   "known": "the door is to the left",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r swyddfa i’r chwith",
+   "known": "the office is to the left",
+   "fails": [
+    "untaught: swyddfa"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "troi i’r chwith",
+   "known": "turn to the left",
+   "fails": [
+    "already in the course or drafts (LEGO S1359L02): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’r fynedfa i’r chwith",
+   "known": "the entrance is to the left",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r fynedfa i’r chwith\" = \"the entrance is to the left\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

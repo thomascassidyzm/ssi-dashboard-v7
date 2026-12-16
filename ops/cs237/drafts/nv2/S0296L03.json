@@ -39,10 +39,29 @@
    "known": "I want to see the new baby",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti wedi gweld y babi newydd?",
+   "known": "have you seen the new baby?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae ganddyn nhw fabi newydd",
+   "known": "they have a new baby",
+   "fails": [
+    "does not contain the LEGO \"babi newydd\" as whole words",
+    "untaught: ganddyn"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae ganddyn nhw fabi newydd\" = \"they have a new baby\": does not contain the LEGO \"babi newydd\" as whole words; untaught: ganddyn"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

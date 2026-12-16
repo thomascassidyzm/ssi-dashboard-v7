@@ -42,6 +42,13 @@
    "known": "you’ve got big hands",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "codi eich dwylo",
+   "known": "raise your hands",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -87,9 +94,36 @@
    "fails": [
     "untaught: oer"
    ]
+  },
+  {
+   "role": "use",
+   "target": "golchi eich dwylo",
+   "known": "wash your hands",
+   "fails": [
+    "untaught: golchi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae fy nwylo i’n oer",
+   "known": "my hands are cold",
+   "fails": [
+    "does not contain the LEGO \"dwylo\" as whole words",
+    "untaught: nwylo oer"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae eich dwylo yn oer",
+   "known": "your hands are cold",
+   "fails": [
+    "untaught: oer"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae eich dwylo yn oer\" = \"your hands are cold\": untaught: oer"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

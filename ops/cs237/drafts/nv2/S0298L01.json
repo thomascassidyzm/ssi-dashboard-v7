@@ -42,10 +42,28 @@
    "known": "I’m afraid that I’m sick",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae arna i ofn ei fod o’n wir",
+   "known": "I’m afraid it’s true",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae arna i ofn dw i ddim yn gwybod",
+   "known": "I’m afraid I don’t know",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae arna i ofn dw i ddim yn gwybod\" = \"I’m afraid I don’t know\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -40,6 +40,13 @@
    "known": "they both came to the office today",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau i’r tŷ",
+   "known": "they both came to the house",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,9 +58,19 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "daeth y ddau efo’i gilydd",
+   "known": "they both came together",
+   "fails": [
+    "duplicate Welsh"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"daeth y ddau efo’i gilydd\" = \"they both came together\": duplicate Welsh"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

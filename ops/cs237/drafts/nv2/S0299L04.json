@@ -42,10 +42,45 @@
    "known": "it looks stupid",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy o ddim yn ddwl",
+   "known": "he isn’t stupid",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n teimlo’n ddwl",
+   "known": "I feel stupid",
+   "fails": [
+    "does not contain the LEGO \"yn ddwl\" as whole words",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "paid â bod yn ddwl",
+   "known": "don’t be stupid",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn ddwl",
+   "known": "I’ve been stupid",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wedi bod yn ddwl\" = \"I’ve been stupid\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

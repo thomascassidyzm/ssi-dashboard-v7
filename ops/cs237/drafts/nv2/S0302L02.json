@@ -41,6 +41,13 @@
    "known": "I want something to keep",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio i gadw hwn",
+   "known": "I want to keep this",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -75,9 +82,20 @@
    "fails": [
     "untaught: swydd"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n anodd i gadw’r tŷ yn daclus",
+   "known": "it’s hard to keep the house tidy",
+   "fails": [
+    "does not contain the LEGO \"i gadw\" as whole words",
+    "untaught: daclus"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae’n anodd i gadw’r tŷ yn daclus\" = \"it’s hard to keep the house tidy\": does not contain the LEGO \"i gadw\" as whole words; untaught: daclus"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

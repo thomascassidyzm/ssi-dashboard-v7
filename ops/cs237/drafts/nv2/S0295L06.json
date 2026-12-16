@@ -41,6 +41,13 @@
    "known": "the same book",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n gweithio yn yr un lle",
+   "known": "we work in the same place",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,9 +58,36 @@
    "fails": [
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dan ni’n byw yn yr un ardal",
+   "known": "we live in the same area",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o’r un peth",
+   "known": "it’s the same thing",
+   "fails": [
+    "does not contain the LEGO \"yr un\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "yr un amser",
+   "known": "the same time",
+   "fails": [
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"yr un amser\" = \"the same time\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

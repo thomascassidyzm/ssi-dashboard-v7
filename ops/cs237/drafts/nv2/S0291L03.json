@@ -39,10 +39,60 @@
    "known": "the door is open",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "drws y swyddfa",
+   "known": "the office door",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae rhywun wrth y drws",
+   "known": "someone’s at the door",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r drws ar agor",
+   "known": "the door is open",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "agor y drws, plîs",
+   "known": "open the door, please",
+   "fails": [
+    "untaught: plîs"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pwy sy wrth y drws?",
+   "known": "who’s at the door?",
+   "fails": [
+    "untaught: pwy"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "cau’r drws",
+   "known": "close the door",
+   "fails": [
+    "untaught: cau"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"cau’r drws\" = \"close the door\": untaught: cau"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -58,12 +58,66 @@
    "fails": [
     "no use slot left"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim isio cael fy ngadael",
+   "known": "I don’t want to get left",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau cael fy ngadael",
+   "known": "I hate getting left",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ofn cael fy ngadael",
+   "known": "I’m scared of getting left",
+   "fails": [
+    "untaught: ofn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n poeni am gael fy ngadael",
+   "known": "I worry about getting left",
+   "fails": [
+    "does not contain the LEGO \"cael fy ngadael\" as whole words",
+    "untaught: poeni"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn hoffi cael fy ngadael",
+   "known": "I don’t like getting left",
+   "fails": [
+    "untaught: hoffi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi blino cael fy ngadael",
+   "known": "I’m tired of getting left",
+   "fails": [
+    "untaught: blino"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i ddim yn hoffi cael fy ngadael\" = \"I don’t like getting left\": untaught: hoffi",
+  "\"dw i wedi blino cael fy ngadael\" = \"I’m tired of getting left\": untaught: blino"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

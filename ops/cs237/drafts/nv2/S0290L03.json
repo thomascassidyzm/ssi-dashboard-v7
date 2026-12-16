@@ -35,10 +35,44 @@
    "known": "he has waited several hours",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae o wedi cymryd rhai oriau",
+   "known": "it’s taken several hours",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i wedi chwarae am rai oriau",
+   "known": "I’ve played for several hours",
+   "fails": [
+    "does not contain the LEGO \"rhai oriau\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wnes i aros am rai oriau",
+   "known": "I waited for several hours",
+   "fails": [
+    "does not contain the LEGO \"rhai oriau\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yma ers rhai oriau",
+   "known": "I’ve been here for several hours",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wedi bod yma ers rhai oriau\" = \"I’ve been here for several hours\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

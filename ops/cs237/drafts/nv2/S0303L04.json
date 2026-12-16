@@ -42,6 +42,13 @@
    "known": "let me count them",
    "adapted_from_south": null,
    "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "wnes i eu cyfrif nhw ddoe",
+   "known": "I counted them yesterday",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -52,9 +59,19 @@
    "fails": [
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi eu cyfrif nhw",
+   "known": "I’ve counted them",
+   "fails": [
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i wedi eu cyfrif nhw\" = \"I’ve counted them\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -41,10 +41,65 @@
    "known": "I hate being sick",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau colli",
+   "known": "I hate losing",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n casau mynd ar goll",
+   "known": "I hate getting lost",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau’r ddinas",
+   "known": "I hate the city",
+   "fails": [
+    "does not contain the LEGO \"dw i’n casau\" as whole words",
+    "untaught: ddinas"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau dadlau",
+   "known": "I hate arguing",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau aros",
+   "known": "I hate waiting",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n casau’r tywydd",
+   "known": "I hate the weather",
+   "fails": [
+    "does not contain the LEGO \"dw i’n casau\" as whole words",
+    "untaught: tywydd"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n casau’r tywydd\" = \"I hate the weather\": does not contain the LEGO \"dw i’n casau\" as whole words; untaught: tywydd"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

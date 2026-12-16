@@ -42,6 +42,13 @@
    "known": "where are the keys?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi colli’r goriadau",
+   "known": "I’ve lost the keys",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -52,9 +59,20 @@
    "fails": [
     "does not contain the LEGO \"goriadau\" as whole words"
    ]
+  },
+  {
+   "role": "use",
+   "target": "lle mae’r goriadau?",
+   "known": "where are the keys?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"lle mae’r goriadau?\" = \"where are the keys?\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

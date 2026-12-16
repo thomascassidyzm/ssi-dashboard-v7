@@ -43,11 +43,49 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae gen i swydd newydd",
+   "known": "I have a new job",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am swydd",
+   "known": "I’m looking for a job",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "swydd newydd",
+   "known": "a new job",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hoffi fy swydd",
+   "known": "I like my job",
+   "fails": [
+    "untaught: hoffi"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"swydd newydd\" = \"a new job\": duplicate Welsh; duplicate English",
+  "\"dw i’n hoffi fy swydd\" = \"I like my job\": untaught: hoffi"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

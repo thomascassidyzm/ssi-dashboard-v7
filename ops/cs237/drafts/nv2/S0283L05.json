@@ -34,6 +34,20 @@
    "known": "you work together without arguing",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "chwarae efo’ch gilydd heb ddadlau",
+   "known": "play together without arguing",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedri di siarad heb ddadlau?",
+   "known": "can you speak without arguing?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -60,9 +74,19 @@
    "fails": [
     "duplicate Welsh"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gadael heb ddadlau",
+   "known": "I want to leave without arguing",
+   "fails": [
+    "untaught: gadael"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i isio gadael heb ddadlau\" = \"I want to leave without arguing\": untaught: gadael"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

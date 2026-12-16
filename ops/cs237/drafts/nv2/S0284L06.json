@@ -42,10 +42,28 @@
    "known": "turn right",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’r fynedfa i’r dde",
+   "known": "the entrance is to the right",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "troi i’r dde",
+   "known": "turn to the right",
+   "fails": [
+    "already in the course or drafts (S1502L06B01): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"troi i’r dde\" = \"turn to the right\": already in the course or drafts (S1502L06B01): reuse it as a move, or write a different phrase"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -38,10 +38,28 @@
    "known": "while you’re in town",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "tra dw i’n chwilio am y goriadau",
+   "known": "while I look for the keys",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "tra mae hi yn y swyddfa",
+   "known": "while she’s in the office",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"tra mae hi yn y swyddfa\" = \"while she’s in the office\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

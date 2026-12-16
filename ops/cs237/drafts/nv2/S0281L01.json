@@ -41,10 +41,28 @@
    "known": "actually, that’s what I said",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "a deud y gwir, mae’r siop ar agor",
+   "known": "actually, the shop is open",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "a deud y gwir, dw i’n casau codi twrw",
+   "known": "actually, I hate making trouble",
+   "fails": [
+    "untaught: casau twrw"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"a deud y gwir, dw i’n casau codi twrw\" = \"actually, I hate making trouble\": untaught: casau twrw"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

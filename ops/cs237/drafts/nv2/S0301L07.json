@@ -42,10 +42,29 @@
    "known": "I remember that funny story",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "deud y stori ddoniol honno eto",
+   "known": "tell that funny story again",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n cofio y stori ddoniol honno",
+   "known": "I remember that funny story",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n cofio y stori ddoniol honno\" = \"I remember that funny story\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -35,6 +35,13 @@
    "known": "you play together",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dach chi wedi gweithio efo’ch gilydd",
+   "known": "you’ve worked together",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -45,12 +52,63 @@
    "fails": [
     "untaught: byw"
    ]
+  },
+  {
+   "role": "use",
+   "target": "fedrwch chi chwarae efo’ch gilydd?",
+   "known": "can you play together?",
+   "fails": [
+    "untaught: fedrwch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n mynd i’r ddinas efo’ch gilydd",
+   "known": "you’re going to the city together",
+   "fails": [
+    "untaught: ddinas"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n chwarae efo’ch gilydd",
+   "known": "you’re playing together",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n byw efo’ch gilydd",
+   "known": "you live together",
+   "fails": [
+    "untaught: byw"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dach chi’n gweithio efo’ch gilydd",
+   "known": "you work together",
+   "fails": [
+    "already in the course or drafts (LEGO S1133L04): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ewch efo’ch gilydd",
+   "known": "go together",
+   "fails": [
+    "untaught: ewch"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dach chi’n gweithio efo’ch gilydd\" = \"you work together\": already in the course or drafts (LEGO S1133L04): reuse it as a move, or write a different phrase",
+  "\"ewch efo’ch gilydd\" = \"go together\": untaught: ewch"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

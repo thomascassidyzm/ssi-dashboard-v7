@@ -42,10 +42,28 @@
    "known": "I’m in the office",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i’r swyddfa",
+   "known": "I’m going to the office",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "mae’r swyddfa ar agor",
+   "known": "the office is open",
+   "fails": [
+    "already in the course or drafts (draft under S0291L04): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae’r swyddfa ar agor\" = \"the office is open\": already in the course or drafts (draft under S0291L04): reuse it as a move, or write a different phrase"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

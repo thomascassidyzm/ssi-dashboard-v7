@@ -51,12 +51,64 @@
    "fails": [
     "untaught: ddisgyn"
    ]
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi golli’r goriadau",
+   "known": "she almost lost the keys",
+   "fails": [
+    "untaught: goriadau"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi symud i’r ddinas",
+   "known": "she almost moved to the city",
+   "fails": [
+    "untaught: symud ddinas"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi chwerthin",
+   "known": "she almost laughed",
+   "fails": [
+    "untaught: chwerthin"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi adael",
+   "known": "she almost left",
+   "fails": [
+    "untaught: adael"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi syrthio",
+   "known": "she almost fell",
+   "fails": [
+    "untaught: syrthio"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi anghofio",
+   "known": "she almost forgot",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"bu bron iddi syrthio\" = \"she almost fell\": untaught: syrthio",
+  "\"bu bron iddi anghofio\" = \"she almost forgot\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

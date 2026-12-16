@@ -39,10 +39,29 @@
    "known": "he’s standing by the entrance",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n sefyll yn y fynedfa",
+   "known": "she’s standing in the entrance",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n chwilio am y fynedfa",
+   "known": "I’m looking for the entrance",
+   "fails": [
+    "untaught: chwilio",
+    "already in the course or drafts (draft under S0289L02): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n chwilio am y fynedfa\" = \"I’m looking for the entrance\": untaught: chwilio; already in the course or drafts (draft under S0289L02): reuse it as a move, or write a different phrase"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

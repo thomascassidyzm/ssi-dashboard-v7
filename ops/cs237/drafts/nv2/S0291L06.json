@@ -41,10 +41,29 @@
    "known": "she has gone to fetch a cuppa",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i nol y plant",
+   "known": "I’m going to fetch the children",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedri di nol y goriadau?",
+   "known": "can you fetch the keys?",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedri di nol y goriadau?\" = \"can you fetch the keys?\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -38,6 +38,13 @@
    "known": "I want somewhere safe",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hyn yn rhywle diogel",
+   "known": "this is somewhere safe",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -48,9 +55,19 @@
    "fails": [
     "untaught: hwnna"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi ffeindio rhywle diogel",
+   "known": "I’ve found somewhere safe",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i wedi ffeindio rhywle diogel\" = \"I’ve found somewhere safe\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

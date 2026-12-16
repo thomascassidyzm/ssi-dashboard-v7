@@ -41,10 +41,28 @@
    "known": "I feel lucky",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n lwcus",
+   "known": "you’re lucky",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "oedden ni’n lwcus",
+   "known": "we were lucky",
+   "fails": [
+    "untaught: oedden"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"oedden ni’n lwcus\" = \"we were lucky\": untaught: oedden"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

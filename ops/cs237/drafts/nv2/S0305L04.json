@@ -41,10 +41,28 @@
    "known": "I was wrong",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hynna’n anghywir",
+   "known": "that’s wrong",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n anghywir",
+   "known": "I’m wrong",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n anghywir\" = \"I’m wrong\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0
