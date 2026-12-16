@@ -1,0 +1,1592 @@
+{
+ "changes": [
+  {
+   "kind": "lego",
+   "id": "S0642L01",
+   "before": "how is it?",
+   "after": "how is it, madam?",
+   "target": "いかがですか",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0643L01",
+   "before": "what would you like?",
+   "after": "what would you like, madam?",
+   "target": "なさいますか",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0644L02",
+   "before": "could you please",
+   "after": "could you please, sir",
+   "target": "いただけますか",
+   "honor": "sir"
+  },
+  {
+   "kind": "lego",
+   "id": "S0645L02",
+   "before": "can do",
+   "after": "can do, madam",
+   "target": "できます",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0646L01",
+   "before": "is being done",
+   "after": "is being done, madam",
+   "target": "されていますね",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0647L02",
+   "before": "can do, isn't it",
+   "after": "can do, isn't it, madam",
+   "target": "できますね",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0649L01",
+   "before": "is that alright?",
+   "after": "is that alright, madam?",
+   "target": "よろしいですか",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0650L01",
+   "before": "go out?",
+   "after": "go out, madam?",
+   "target": "出かけますか",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0651L01",
+   "before": "do you think?",
+   "after": "do you think, madam?",
+   "target": "思われますか",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0652L01",
+   "before": "is it necessary?",
+   "after": "is it necessary, sir?",
+   "target": "必要ですか",
+   "honor": "sir"
+  },
+  {
+   "kind": "lego",
+   "id": "S0653L01",
+   "before": "would you mind?",
+   "after": "would you mind, madam?",
+   "target": "お気になりませんか",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0654L02",
+   "before": "don't know if",
+   "after": "don't know if, madam",
+   "target": "か分かりません",
+   "honor": "madam"
+  },
+  {
+   "kind": "lego",
+   "id": "S0655L03",
+   "before": "are doing",
+   "after": "are doing, madam",
+   "target": "おられます",
+   "honor": "madam"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0642L01B03",
+   "lego": "S0642L01",
+   "before": "how is that one over there?",
+   "after": "how is that one over there, madam?",
+   "target": "あれはいかがですか",
+   "honor": "madam",
+   "known_audio_id": "abd16cb3-cf39-494c-a1d9-2a7f763c34c1",
+   "target1_audio_id": "dd67edfa-0527-4446-9ff5-2abfddc1806f"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0642L01B04",
+   "lego": "S0642L01",
+   "before": "how is it with milk?",
+   "after": "how is it with milk, madam?",
+   "target": "ミルク入りでいかがですか",
+   "honor": "madam",
+   "known_audio_id": "17834184-da8b-4e88-9db1-67c61489c02e",
+   "target1_audio_id": "daea75f1-120c-472e-9db0-504a04d089ad"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0642L01B06",
+   "lego": "S0642L01",
+   "before": "how is waiting?",
+   "after": "how is waiting, madam?",
+   "target": "待つのはいかがですか",
+   "honor": "madam",
+   "known_audio_id": "afd652c1-cbd0-490d-8d24-8ac288c61b65",
+   "target1_audio_id": "27424ee2-8eba-497c-8e7f-f04fa5f6a03f"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0642L01U07",
+   "lego": "S0642L01",
+   "before": "how is seeing the mountains every morning?",
+   "after": "how is seeing the mountains every morning, madam?",
+   "target": "毎朝山を見るのはいかがですか",
+   "honor": "madam",
+   "known_audio_id": "ace992ae-6d8d-4f29-a0a9-1987be672682",
+   "target1_audio_id": "0d2c6d32-9254-4a21-bb8d-e65151288da6"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0642L01U08",
+   "lego": "S0642L01",
+   "before": "next time we meet how is it?",
+   "after": "next time we meet how is it, madam?",
+   "target": "次に会うときいかがですか",
+   "honor": "madam",
+   "known_audio_id": "cf2c7d5b-7541-409b-98e2-638b1107fd3e",
+   "target1_audio_id": "0644f28d-2036-44d5-8f7d-5c9b29387316"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0642L01U10",
+   "lego": "S0642L01",
+   "before": "how is watching outdoors?",
+   "after": "how is watching outdoors, madam?",
+   "target": "外で見るのはいかがですか",
+   "honor": "madam",
+   "known_audio_id": "b91ae573-6566-4abe-a45b-14bc8dc01eb8",
+   "target1_audio_id": "ef239264-4557-4d7f-bd48-97e38f8a1b4e"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0642L03U02",
+   "lego": "S0642L03",
+   "before": "how is your mood?",
+   "after": "how is your mood, madam?",
+   "target": "ご気分はいかがですか？",
+   "honor": "madam",
+   "known_audio_id": "ae2f89b6-2aa4-4343-97e2-fa4f4f239b8c",
+   "target1_audio_id": "273bc6f9-00c5-4879-a383-8d53183c5ab5"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0642L03U05",
+   "lego": "S0642L03",
+   "before": "how are you feeling today?",
+   "after": "how are you feeling today, madam?",
+   "target": "今日のご気分はいかがですか？",
+   "honor": "madam",
+   "known_audio_id": "463e3628-459b-43e1-8bf1-56a6a160e66b",
+   "target1_audio_id": "b2f92e0a-c051-4a97-a9ce-6a01f626cf51"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0643L01B05",
+   "lego": "S0643L01",
+   "before": "coffee and tea, what would you like",
+   "after": "coffee and tea, what would you like, madam",
+   "target": "コーヒーとお茶、なさいますか",
+   "honor": "madam",
+   "known_audio_id": "0c11dd01-2e5c-4d59-80b2-04dcf0dc54d3",
+   "target1_audio_id": "8b51cafb-72b5-4fc5-a9fa-5faa228389e3"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0643L01B06",
+   "lego": "S0643L01",
+   "before": "next time, what would you like",
+   "after": "next time, what would you like, madam",
+   "target": "次に、なさいますか",
+   "honor": "madam",
+   "known_audio_id": "96331970-6547-4cdf-a09f-ec4b8a5fccd3",
+   "target1_audio_id": "2a1e248a-c860-4bd8-bd3e-177f1bd79d15"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0643L01B07",
+   "lego": "S0643L01",
+   "before": "with milk, what would you like",
+   "after": "with milk, what would you like, madam",
+   "target": "ミルク入りで、なさいますか",
+   "honor": "madam",
+   "known_audio_id": "f5a16cc6-5ddb-495b-ae6c-4097771ae0e7",
+   "target1_audio_id": "2eb95ecb-beeb-4bdc-909d-60ba736b5378"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0644L02B04",
+   "lego": "S0644L02",
+   "before": "could you please let me check",
+   "after": "could you please let me check, sir",
+   "target": "確認させていただけますか",
+   "honor": "sir",
+   "known_audio_id": "a9a88aca-ec3f-49fb-ab69-5d80a2d45604",
+   "target1_audio_id": "b4d1e8a1-f83e-440a-a30b-0e6a3fcbb857"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0644L02B05",
+   "lego": "S0644L02",
+   "before": "could you please go along the main road",
+   "after": "could you please go along the main road, sir",
+   "target": "大通りを通っていただけますか",
+   "honor": "sir",
+   "known_audio_id": "810b1ecc-5eb7-4cd4-9988-7b995d4894b2",
+   "target1_audio_id": "348df798-7b3a-46b0-b28e-3fad2c4e473e"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0644L02B06",
+   "lego": "S0644L02",
+   "before": "could you please let me throw",
+   "after": "could you please let me throw, sir",
+   "target": "投げさせていただけますか",
+   "honor": "sir",
+   "known_audio_id": "7522a050-7083-4582-b821-1c302c4660c4",
+   "target1_audio_id": "abce95fe-9a88-44ae-9bf8-9866b19482c3"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0644L02B07",
+   "lego": "S0644L02",
+   "before": "could you please put us up",
+   "after": "could you please put us up, sir",
+   "target": "泊めていただけますか",
+   "honor": "sir",
+   "known_audio_id": "9f28d37b-e4bf-4224-acbc-d6dbc0ae6130",
+   "target1_audio_id": "c72a0185-0605-4d04-b9f8-09d0eebc2148"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0644L02U09",
+   "lego": "S0644L02",
+   "before": "could you please let me check one more time, teacher",
+   "after": "could you please let me check one more time, sir",
+   "target": "もう一度確認させていただけますか、先生",
+   "honor": "sir",
+   "known_audio_id": "5c838916-4cf7-4a18-ae65-ebd1afe46210",
+   "target1_audio_id": "404453f8-6ed6-403f-9a17-42698262eb16"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0644L02U13",
+   "lego": "S0644L02",
+   "before": "could you please put us up there, teacher",
+   "after": "could you please put us up there, sir",
+   "target": "そこに泊めていただけますか、先生",
+   "honor": "sir",
+   "known_audio_id": "993634af-cab3-4100-bbab-4c39ef4f8987",
+   "target1_audio_id": "2f6a4f6f-269f-414a-b105-1e8c1e7080d2"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0644L02U14",
+   "lego": "S0644L02",
+   "before": "could you please go along the main road, teacher",
+   "after": "could you please go along the main road, sir",
+   "target": "大通りを通っていただけますか、先生",
+   "honor": "sir",
+   "known_audio_id": "daaeeb08-5c60-4266-8c76-60a90f9f0546",
+   "target1_audio_id": "a8c873e3-e935-41ca-907b-bc3c0fc1822f"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0645L02B05",
+   "lego": "S0645L02",
+   "before": "I can make a reservation",
+   "after": "I can make a reservation, madam",
+   "target": "予約できます",
+   "honor": "madam",
+   "known_audio_id": "f60e1e45-1b24-4bd2-92fd-5eb7f7c0b3f7",
+   "target1_audio_id": "eb4af7d9-07a6-4167-9921-21a036d3928c"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0645L02B06",
+   "lego": "S0645L02",
+   "before": "I can check it, teacher",
+   "after": "I can check it, sir",
+   "target": "確認できます、先生",
+   "honor": "sir",
+   "known_audio_id": "e292a2d7-004f-4d23-96b2-f467641cf80f",
+   "target1_audio_id": "e9fa5dbc-ba06-4a1c-a60f-eef95a3a1b6d"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0645L02B07",
+   "lego": "S0645L02",
+   "before": "I can drive at night",
+   "after": "I can drive at night, madam",
+   "target": "夜運転できます",
+   "honor": "madam",
+   "known_audio_id": "93f615f8-be98-4097-912c-677005e9c1cf",
+   "target1_audio_id": "b9b162c2-b01f-424c-8b24-a19302ddb3ab"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0645L02U09",
+   "lego": "S0645L02",
+   "before": "I can check it one more time",
+   "after": "I can check it one more time, madam",
+   "target": "もう一度確認できます",
+   "honor": "madam",
+   "known_audio_id": "eed760ca-d3e8-422b-a5b2-cba0f537a233",
+   "target1_audio_id": "03e894a0-cef2-4e51-8da5-e47591370746"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0645L02U10",
+   "lego": "S0645L02",
+   "before": "I can help as much as possible, teacher",
+   "after": "I can help as much as possible, sir",
+   "target": "できるだけお手伝いできます、先生",
+   "honor": "sir",
+   "known_audio_id": "c9c7baff-dac8-40c1-8449-6aca0842232d",
+   "target1_audio_id": "a436132a-e9b5-482f-a1ce-4704bbd09f65"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0645L02U12",
+   "lego": "S0645L02",
+   "before": "I can drive late at night, teacher",
+   "after": "I can drive late at night, sir",
+   "target": "夜遅く運転できます、先生",
+   "honor": "sir",
+   "known_audio_id": "6651e00c-e02a-465f-a084-4659b0c25072",
+   "target1_audio_id": "81bc20c4-d960-4fd5-a3ff-da76f424bc42"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0646L01B05",
+   "lego": "S0646L01",
+   "before": "worry is being done",
+   "after": "worry is being done, madam",
+   "target": "心配されていますね",
+   "honor": "madam",
+   "known_audio_id": "701aeff3-2d18-46b2-a18c-e169d71eb6ef",
+   "target1_audio_id": "48edcbda-44be-43ac-9536-10b1946da01c"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0646L01B06",
+   "lego": "S0646L01",
+   "before": "since we last met, driving is being done",
+   "after": "since we last met, driving is being done, madam",
+   "target": "最後に会ってから運転されていますね",
+   "honor": "madam",
+   "known_audio_id": "5d1471ec-def9-4d8e-ae27-72fa02079545",
+   "target1_audio_id": "ec9b2c56-226a-4540-b9c8-51f4c0f0b4b5"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0646L01U06",
+   "lego": "S0646L01",
+   "before": "because a reservation was necessary, the reservation is being done",
+   "after": "because a reservation was necessary, the reservation is being done, madam",
+   "target": "予約が必要だったから予約されていますね",
+   "honor": "madam",
+   "known_audio_id": "d1f7a51d-6e2e-493e-ae3b-189875d6958f",
+   "target1_audio_id": "3c98f23f-3eaa-43f0-b68d-e8e2ff60fd80"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0646L01U07",
+   "lego": "S0646L01",
+   "before": "as much as possible, donation is being done",
+   "after": "as much as possible, donation is being done, madam",
+   "target": "できるだけ寄付されていますね",
+   "honor": "madam",
+   "known_audio_id": "2208088c-f563-4ea0-b01a-01734214d146",
+   "target1_audio_id": "d86783b6-c017-442a-8dd6-5dc8638c2d93"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0646L01U08",
+   "lego": "S0646L01",
+   "before": "late at night, driving is being done",
+   "after": "late at night, driving is being done, madam",
+   "target": "夜遅く運転されていますね",
+   "honor": "madam",
+   "known_audio_id": "68c7b70e-93cb-4f19-bde9-bb304deb1e59",
+   "target1_audio_id": "67f7377e-e06c-484e-a4dc-01df9debee88"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0646L01U09",
+   "lego": "S0646L01",
+   "before": "while still young, travel is being done on one's own",
+   "after": "while still young, travel is being done on one's own, madam",
+   "target": "若いうちに一人で旅されていますね",
+   "honor": "madam",
+   "known_audio_id": "7eff059a-650f-4baa-9190-6c083232df30",
+   "target1_audio_id": "bf7b0506-768a-47e4-b291-5b0c101eacc9"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0647L01U08",
+   "lego": "S0647L01",
+   "before": "could you please give a speech one more time",
+   "after": "could you please give a speech one more time, madam",
+   "target": "もう一度お話しいただけますか",
+   "honor": "madam",
+   "known_audio_id": "93fe4965-90d5-45dd-bb16-891e2e2ef6b6",
+   "target1_audio_id": "a619f093-31f4-40cd-bc07-4d3003ab0915"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0647L02B04",
+   "lego": "S0647L02",
+   "before": "you can speak, can't you",
+   "after": "you can speak, can't you, madam",
+   "target": "お話しできますね",
+   "honor": "madam",
+   "known_audio_id": "b8d4ad76-dccf-469d-b6ad-367e66e53375",
+   "target1_audio_id": "f8ffa514-9950-4d5a-b81d-155ee2e59c54"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0647L02B07",
+   "lego": "S0647L02",
+   "before": "both of them can do it, can't they",
+   "after": "both of them can do it, can't they, madam",
+   "target": "二人ともできますね",
+   "honor": "madam",
+   "known_audio_id": "cb61e2bd-8f6c-48fb-ba0b-e535be0db718",
+   "target1_audio_id": "5ec21f37-aa8f-4292-ae19-8533caeff52d"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0647L02U06",
+   "lego": "S0647L02",
+   "before": "while you're still young you can do it, can't you",
+   "after": "while you're still young you can do it, can't you, madam",
+   "target": "若いうちにできますね",
+   "honor": "madam",
+   "known_audio_id": "70ae2449-9333-4724-aba7-f9fef0b7677c",
+   "target1_audio_id": "2bf4747c-5c60-4ed0-bc06-c3c6df706fd2"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0647L02U07",
+   "lego": "S0647L02",
+   "before": "even if you go home you can do it, can't you",
+   "after": "even if you go home you can do it, can't you, madam",
+   "target": "帰ってもできますね",
+   "honor": "madam",
+   "known_audio_id": "6359ca2a-1a84-4465-8919-1bfbef180206",
+   "target1_audio_id": "8e5b53bb-c484-4e6f-940d-5fd29a1eb7b7"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0647L02U08",
+   "lego": "S0647L02",
+   "before": "you can do it next time, can't you",
+   "after": "you can do it next time, can't you, madam",
+   "target": "次にできますね",
+   "honor": "madam",
+   "known_audio_id": "f1305dc7-9280-4cd0-bd23-e92c8a3ad577",
+   "target1_audio_id": "a5f17ab0-e54b-47db-9967-2f59b08da3fd"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0647L02U09",
+   "lego": "S0647L02",
+   "before": "even a car can do it, can't it",
+   "after": "even a car can do it, can't it, madam",
+   "target": "車でもできますね",
+   "honor": "madam",
+   "known_audio_id": "a6bfe9cd-fe42-474d-9a90-7f73372d0147",
+   "target1_audio_id": "fd8aaa07-4f11-4b74-aac5-87598748760c"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0647L02U12",
+   "lego": "S0647L02",
+   "before": "you can do it on your own, can't you",
+   "after": "you can do it on your own, can't you, madam",
+   "target": "一人でできますね",
+   "honor": "madam",
+   "known_audio_id": "9ee0d5ef-1211-4144-9d2c-5886e00f8a4d",
+   "target1_audio_id": "366885f6-4b57-4977-9b75-c3ebca5e6825"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L01B03",
+   "lego": "S0649L01",
+   "before": "is it alright with milk?",
+   "after": "is it alright with milk, madam?",
+   "target": "ミルク入りでよろしいですか",
+   "honor": "madam",
+   "known_audio_id": "048d1888-9f7d-467a-92c8-8bc923d76135",
+   "target1_audio_id": "4868e761-7a91-4564-950d-99cb436def72"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L01B05",
+   "lego": "S0649L01",
+   "before": "is it alright on your own?",
+   "after": "is it alright on your own, madam?",
+   "target": "一人でよろしいですか",
+   "honor": "madam",
+   "known_audio_id": "f4fce131-d875-43d3-947b-19b307936adb",
+   "target1_audio_id": "5cdd79bd-116d-45c0-a061-13192eb0a081"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L01U06",
+   "lego": "S0649L01",
+   "before": "I want to take a break, is that alright?",
+   "after": "I want to take a break, is that alright, madam?",
+   "target": "休憩したい、よろしいですか",
+   "honor": "madam",
+   "known_audio_id": "031cb851-9707-4163-a0a9-deee2f129b19",
+   "target1_audio_id": "1bc18082-1761-4110-bcd1-19ac87ef85da"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L01U07",
+   "lego": "S0649L01",
+   "before": "I have to go home, is that alright?",
+   "after": "I have to go home, is that alright, madam?",
+   "target": "帰らなきゃ、よろしいですか",
+   "honor": "madam",
+   "known_audio_id": "777ced43-c22b-4629-8387-308f08661f5d",
+   "target1_audio_id": "c6e30fcf-fbc9-47ca-8158-08cf1a0757c1"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L01U08",
+   "lego": "S0649L01",
+   "before": "I don't want to sit, is that alright?",
+   "after": "I don't want to sit, is that alright, madam?",
+   "target": "座りたくない、よろしいですか",
+   "honor": "madam",
+   "known_audio_id": "a1b8b9a6-e929-4982-a7fc-d3a18de3411a",
+   "target1_audio_id": "1bcc23c2-38fc-43fe-906f-7bb6eb3dc7cf"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L01U09",
+   "lego": "S0649L01",
+   "before": "I'll accompany you, is that alright?",
+   "after": "I'll accompany you, is that alright, madam?",
+   "target": "ご一緒します、よろしいですか",
+   "honor": "madam",
+   "known_audio_id": "f90b0837-182f-46c1-942d-354daa2b5721",
+   "target1_audio_id": "2d9efc9f-9365-4426-9f4e-146547c9fad6"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L01U11",
+   "lego": "S0649L01",
+   "before": "is it alright without the car?",
+   "after": "is it alright without the car, madam?",
+   "target": "車なしでよろしいですか",
+   "honor": "madam",
+   "known_audio_id": "bdfc4d05-670c-46fd-951c-1f2ab86017dd",
+   "target1_audio_id": "a54a5ca8-8f26-4ead-8466-3866acb460da"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L01U12",
+   "lego": "S0649L01",
+   "before": "is it alright in four minutes?",
+   "after": "is it alright in four minutes, madam?",
+   "target": "四分でよろしいですか",
+   "honor": "madam",
+   "known_audio_id": "0354fab2-88ce-4f64-962e-274499bc119a",
+   "target1_audio_id": "618ce646-0ac7-410e-b2b1-f240032a0b41"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0649L02B04",
+   "lego": "S0649L02",
+   "before": "as for your preparation, is that alright?",
+   "after": "as for your preparation, is that alright, sir?",
+   "target": "ご準備はよろしいですか",
+   "honor": "sir",
+   "known_audio_id": "7bd3e23b-f832-49d7-aca8-5014e007d4ea",
+   "target1_audio_id": "24a243c7-d685-4014-be45-7440ff8e9ba1"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0650L01B01",
+   "lego": "S0650L01",
+   "before": "go out?",
+   "after": "go out, madam?",
+   "target": "出かけますか",
+   "honor": "madam",
+   "known_audio_id": "0d304bb2-6b95-4fe0-9191-edabb0335bf2",
+   "target1_audio_id": "a8d155c8-cc35-44d7-94a9-0a794d76c9cb"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0650L01B02",
+   "lego": "S0650L01",
+   "before": "are you going out now?",
+   "after": "are you going out now, madam?",
+   "target": "今出かけますか",
+   "honor": "madam",
+   "known_audio_id": "1d0acb0f-82d3-4bc1-90f2-2aa711fb53de",
+   "target1_audio_id": "a44c9b6a-51d9-462e-9cb4-bdf8c7d02aee"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0650L01U02",
+   "lego": "S0650L01",
+   "before": "are you going out today?",
+   "after": "are you going out today, madam?",
+   "target": "今日出かけますか？",
+   "honor": "madam",
+   "known_audio_id": "1d6125b4-f6e0-466b-8a03-40a676a9a64b",
+   "target1_audio_id": "130db039-47e3-42da-b511-1a35f722c9b6"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0651L01B01",
+   "lego": "S0651L01",
+   "before": "do you think?",
+   "after": "do you think, madam?",
+   "target": "思われますか",
+   "honor": "madam",
+   "known_audio_id": "01cc9ebf-1e5a-45be-9a1f-974a0b51bdde",
+   "target1_audio_id": "78da1cb4-422a-4648-bac3-e517be0ceeb8"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0651L01U03",
+   "lego": "S0651L01",
+   "before": "what do you think about that?",
+   "after": "what do you think about that, madam?",
+   "target": "それについてどう思われますか？",
+   "honor": "madam",
+   "known_audio_id": "cc17f925-73bd-49c9-b36c-7b2c902a5341",
+   "target1_audio_id": "bcd3833a-8462-479f-ad43-d919810b2a88"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0652L01B01",
+   "lego": "S0652L01",
+   "before": "is it necessary?",
+   "after": "is it necessary, sir?",
+   "target": "必要ですか",
+   "honor": "sir",
+   "known_audio_id": "2053a613-0795-445e-b69c-99c62ab071d6",
+   "target1_audio_id": "b32b978c-bed0-4ebc-80cd-c8f19f965f31"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0652L01U04",
+   "lego": "S0652L01",
+   "before": "what do you need?",
+   "after": "what do you need, sir?",
+   "target": "何が必要ですか？",
+   "honor": "sir",
+   "known_audio_id": "fa0d84d8-a152-40e3-a281-047301aa08ec",
+   "target1_audio_id": "1012f6cf-33bd-4bfa-b572-ad2c9d48ce83"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0653L01B05",
+   "lego": "S0653L01",
+   "before": "would you mind waiting?",
+   "after": "would you mind waiting, madam?",
+   "target": "待つのはお気になりませんか",
+   "honor": "madam",
+   "known_audio_id": "18d669b8-b5c8-4b06-ad53-e20fb7445034",
+   "target1_audio_id": "00d13dc3-f09c-4c63-8373-7e6d4fb872b8"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0653L01B06",
+   "lego": "S0653L01",
+   "before": "would you mind if I go home?",
+   "after": "would you mind if I go home, madam?",
+   "target": "帰ってもお気になりませんか",
+   "honor": "madam",
+   "known_audio_id": "c7c55eb6-c2cf-4d79-a208-721f9abcb7ae",
+   "target1_audio_id": "9a095402-cfb6-47c6-a375-284d5a2f55de"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0653L01B07",
+   "lego": "S0653L01",
+   "before": "would you mind waiting, teacher?",
+   "after": "would you mind waiting, sir?",
+   "target": "待つのはお気になりませんか、先生",
+   "honor": "sir",
+   "known_audio_id": "beea75b5-0069-4025-8a13-f3fb0c7faa90",
+   "target1_audio_id": "2de1a3f7-5e91-46dc-b7d6-53793ad7c3a8"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0653L01U06",
+   "lego": "S0653L01",
+   "before": "would you mind waiting until everybody is ready?",
+   "after": "would you mind waiting until everybody is ready, madam?",
+   "target": "みんなが準備できるまで待つのはお気になりませんか",
+   "honor": "madam",
+   "known_audio_id": "2f09fcfc-2b33-4813-91e8-4e89ed2ad6ed",
+   "target1_audio_id": "adeefdaa-128d-41a2-afe3-a4ff6da6c768"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0653L01U07",
+   "lego": "S0653L01",
+   "before": "would you mind if I went home without the car?",
+   "after": "would you mind if I went home without the car, madam?",
+   "target": "車なしで帰ってもお気になりませんか",
+   "honor": "madam",
+   "known_audio_id": "4fbf66bf-d1bc-4575-a04f-e6fdb515bbd4",
+   "target1_audio_id": "390d15c9-a373-4a61-b927-14a39a211106"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0653L01U08",
+   "lego": "S0653L01",
+   "before": "would you mind seeing the mountains every morning?",
+   "after": "would you mind seeing the mountains every morning, madam?",
+   "target": "毎朝山を見るのはお気になりませんか",
+   "honor": "madam",
+   "known_audio_id": "99078ed1-31ef-4045-8772-7955b9a20c2b",
+   "target1_audio_id": "397858f1-6448-43ea-a8ca-233576d828d9"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0653L01U09",
+   "lego": "S0653L01",
+   "before": "would you mind watching children play outdoors?",
+   "after": "would you mind watching children play outdoors, madam?",
+   "target": "子どもが遊ぶのを外で見るのはお気になりませんか",
+   "honor": "madam",
+   "known_audio_id": "2f0cd426-2e1d-4dca-9cd9-cc24573e6e41",
+   "target1_audio_id": "3d349b6f-bc31-4bc8-bbd5-14d5e663a745"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0654L02B04",
+   "lego": "S0654L02",
+   "before": "don't know if it's broken",
+   "after": "don't know if it's broken, madam",
+   "target": "壊れてるか分かりません",
+   "honor": "madam",
+   "known_audio_id": "23ad74bb-7f48-461d-ae31-d6e175c4937e",
+   "target1_audio_id": "a6060a2b-02ff-4600-8067-98d828bd49a7"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0654L02B05",
+   "lego": "S0654L02",
+   "before": "both of them don't know if it's broken",
+   "after": "both of them don't know if it's broken, madam",
+   "target": "二人とも壊れてるか分かりません",
+   "honor": "madam",
+   "known_audio_id": "bb11a7e7-0e30-444e-8133-cddbcd8055b3",
+   "target1_audio_id": "9b3932ac-cb2b-459d-b492-57c1fb65ea18"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0654L02B07",
+   "lego": "S0654L02",
+   "before": "don't know how much I can pay",
+   "after": "don't know how much I can pay, madam",
+   "target": "いくら払えるか分かりません",
+   "honor": "madam",
+   "known_audio_id": "25580018-89ec-48b8-8936-b32488a29703",
+   "target1_audio_id": "4990ba2f-1e8c-4811-ab4a-9cee56296d4a"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0654L02U09",
+   "lego": "S0654L02",
+   "before": "without the car I don't know if I can carry it",
+   "after": "without the car I don't know if I can carry it, madam",
+   "target": "車なしで運べるか分かりません",
+   "honor": "madam",
+   "known_audio_id": "363afc55-fbc2-43a5-92ee-8968b6bdae05",
+   "target1_audio_id": "b40ae001-2550-465b-aa91-3273e15892a3"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0654L02U10",
+   "lego": "S0654L02",
+   "before": "both of them don't know if they can win next time",
+   "after": "both of them don't know if they can win next time, madam",
+   "target": "二人とも次に勝てるか分かりません",
+   "honor": "madam",
+   "known_audio_id": "a04d975b-dc73-46bd-8d09-487b6dbb2964",
+   "target1_audio_id": "ba7a28ef-f7ab-4a51-b0b9-b0f56d559b0d"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0654L02U11",
+   "lego": "S0654L02",
+   "before": "until everybody is ready I don't know if we can win",
+   "after": "until everybody is ready I don't know if we can win, madam",
+   "target": "みんなが準備できるまで勝てるか分かりません",
+   "honor": "madam",
+   "known_audio_id": "ff1aa51e-4835-4e68-a806-183b3aca081a",
+   "target1_audio_id": "0cacb3ec-e5c2-4e2f-b70d-d7bf9f3ab156"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0655L03B05",
+   "lego": "S0655L03",
+   "before": "you're getting weak",
+   "after": "you're getting weak, madam",
+   "target": "弱っておられます",
+   "honor": "madam",
+   "known_audio_id": "8e322c15-4f68-4a94-9a5a-a8028602bfe4",
+   "target1_audio_id": "9f2f32f7-9618-4d12-b8b5-d043fb5d3643"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0655L03B07",
+   "lego": "S0655L03",
+   "before": "you're doing well on your own",
+   "after": "you're doing well on your own, madam",
+   "target": "一人でよくやっておられます",
+   "honor": "madam",
+   "known_audio_id": "b48dccb7-d6ca-4190-b9bb-6d0d50b12ea1",
+   "target1_audio_id": "b159f551-550f-4fc7-bb83-782acb905afc"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0655L03B08",
+   "lego": "S0655L03",
+   "before": "you're doing well every morning",
+   "after": "you're doing well every morning, madam",
+   "target": "毎朝よくやっておられます",
+   "honor": "madam",
+   "known_audio_id": "4867cab2-f259-4735-8156-92cd92bab050",
+   "target1_audio_id": "1c85e9e6-9da8-47e5-aece-42bd4631c683"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0655L03U06",
+   "lego": "S0655L03",
+   "before": "both of them are doing well, teacher",
+   "after": "both of them are doing well, sir",
+   "target": "二人ともよくやっておられます、先生",
+   "honor": "sir",
+   "known_audio_id": "8797339c-d5aa-42e3-9fbc-ed176d03e1e5",
+   "target1_audio_id": "51538a3e-658f-47de-b050-a2e07307f3d0"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0655L03U08",
+   "lego": "S0655L03",
+   "before": "since we last met you've been doing well, teacher",
+   "after": "since we last met you've been doing well, sir",
+   "target": "最後に会ってから、よくやっておられます、先生",
+   "honor": "sir",
+   "known_audio_id": "72cb921d-3c04-42ce-8a4a-c0b2fa6ec3eb",
+   "target1_audio_id": "7289f9a1-e39a-4d34-b93a-39fc05a294c2"
+  },
+  {
+   "kind": "phrase",
+   "id": "jpn_for_eng:S0655L03U11",
+   "lego": "S0655L03",
+   "before": "you're making it on your own, teacher",
+   "after": "you're making it on your own, sir",
+   "target": "一人で作っておられます、先生",
+   "honor": "sir",
+   "known_audio_id": "7460c1ff-4731-405a-a75a-0765716aad9d",
+   "target1_audio_id": "865917f9-52e5-4aff-abee-420b6d3414a0"
+  }
+ ],
+ "held": [
+  {
+   "id": "jpn_for_eng:S0642L01B05",
+   "lego": "S0642L01",
+   "known": "was told how is it",
+   "target": "いかがですかって言われてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L01U06",
+   "lego": "S0642L01",
+   "known": "I couldn't say how is it",
+   "target": "いかがですかって言えなかった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L01U09",
+   "lego": "S0642L01",
+   "known": "I was told how is it with milk",
+   "target": "ミルク入りでいかがですかって言われてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L01U11",
+   "lego": "S0642L01",
+   "known": "I couldn't say how is that one over there",
+   "target": "あれはいかがですかって言えなかった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02B04",
+   "lego": "S0642L02",
+   "known": "do you want to drink tea madam?",
+   "target": "お茶飲みたい、奥様",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02B05",
+   "lego": "S0642L02",
+   "known": "you're not thirsty madam?",
+   "target": "喉乾いてない、奥様",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02B06",
+   "lego": "S0642L02",
+   "known": "coffee and tea madam, which will you have?",
+   "target": "コーヒーとお茶、奥様、どっちにする",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02U06",
+   "lego": "S0642L02",
+   "known": "I'd have driven if you'd told me madam",
+   "target": "言ってくれてたら運転したのに、奥様",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02U07",
+   "lego": "S0642L02",
+   "known": "I think that one over there is jane's bag madam",
+   "target": "あれはジェーンのバッグだと思う、奥様",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02U08",
+   "lego": "S0642L02",
+   "known": "since we last met, madam, it's been very long",
+   "target": "最後に会ってから、奥様、すごく長い",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02U09",
+   "lego": "S0642L02",
+   "known": "I was told it was eggs madam",
+   "target": "卵って言われてた、奥様",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02U10",
+   "lego": "S0642L02",
+   "known": "we have to be quiet madam",
+   "target": "静かにしなきゃいけない、奥様",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02U11",
+   "lego": "S0642L02",
+   "known": "can I get water madam?",
+   "target": "水もらえる、奥様",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L02U12",
+   "lego": "S0642L02",
+   "known": "tea, do you like it madam?",
+   "target": "お茶、好き、奥様",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L03B01",
+   "lego": "S0642L03",
+   "known": "as for your feeling",
+   "target": "ご気分は",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L03U03",
+   "lego": "S0642L03",
+   "known": "she asked how madam was feeling",
+   "target": "奥様のご気分はいかがですかと聞いてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0642L03U04",
+   "lego": "S0642L03",
+   "known": "she asked the teacher how she was feeling",
+   "target": "先生のご気分はいかがですかと言ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01B05",
+   "lego": "S0644L01",
+   "known": "check one more time",
+   "target": "もう一度確認する",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01B06",
+   "lego": "S0644L01",
+   "known": "every morning one more time",
+   "target": "毎朝もう一度",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01B07",
+   "lego": "S0644L01",
+   "known": "I have tried one more time",
+   "target": "もう一度試した",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01B08",
+   "lego": "S0644L01",
+   "known": "want to climb one more time next year",
+   "target": "来年もう一度登りたい",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01U08",
+   "lego": "S0644L01",
+   "known": "last year I was able to go one more time",
+   "target": "去年もう一度行けた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01U09",
+   "lego": "S0644L01",
+   "known": "I check it one more time every morning",
+   "target": "毎朝もう一度確認する",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01U10",
+   "lego": "S0644L01",
+   "known": "you need to consider it one more time",
+   "target": "もう一度考えるべき",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01U11",
+   "lego": "S0644L01",
+   "known": "I want you to ask one more time",
+   "target": "もう一度聞いてほしい",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01U12",
+   "lego": "S0644L01",
+   "known": "if you'd told me one more time I would have driven",
+   "target": "もう一度言ってくれてたら運転したのに",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L01U13",
+   "lego": "S0644L01",
+   "known": "I don't want to show it one more time",
+   "target": "もう一度見せたくない",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L02U10",
+   "lego": "S0644L02",
+   "known": "I couldn't say could you please put us up",
+   "target": "泊めていただけますかって言えなかった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0644L02U11",
+   "lego": "S0644L02",
+   "known": "I was told could you please go along the main road",
+   "target": "大通りを通っていただけますかって言われてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0645L01U02",
+   "lego": "S0645L01",
+   "known": "she offered to help",
+   "target": "お手伝いしますと言ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0645L01U03",
+   "lego": "S0645L01",
+   "known": "he asked if she needed help",
+   "target": "お手伝いが必要かと聞いてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0645L01U04",
+   "lego": "S0645L01",
+   "known": "she said she can help",
+   "target": "お手伝いできると言ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0645L01U05",
+   "lego": "S0645L01",
+   "known": "I think madam was waiting for help",
+   "target": "奥様がお手伝いを待ってたと思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0645L01B03",
+   "lego": "S0645L01",
+   "known": "help is needed",
+   "target": "お手伝いが必要",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0645L01U06",
+   "lego": "S0645L01",
+   "known": "I think she can help",
+   "target": "お手伝いできると思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0645L02U08",
+   "lego": "S0645L02",
+   "known": "I was told I can drive",
+   "target": "運転できますって言われてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01B03",
+   "lego": "S0647L01",
+   "known": "jane's speech",
+   "target": "ジェーンのお話し",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01B04",
+   "lego": "S0647L01",
+   "known": "the speech is very long",
+   "target": "お話しすごく長い",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01B05",
+   "lego": "S0647L01",
+   "known": "the speech was necessary",
+   "target": "お話しが必要だった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01B06",
+   "lego": "S0647L01",
+   "known": "I heard the speech last night",
+   "target": "昨夜お話し聞いた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01U06",
+   "lego": "S0647L01",
+   "known": "I think it's jane's speech",
+   "target": "ジェーンのお話しだと思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01U07",
+   "lego": "S0647L01",
+   "known": "I couldn't hear jane's speech",
+   "target": "ジェーンのお話し聞こえなかった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01U09",
+   "lego": "S0647L01",
+   "known": "I was told it was jane's speech",
+   "target": "ジェーンのお話しって言われてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01U10",
+   "lego": "S0647L01",
+   "known": "I heard it was jane's speech",
+   "target": "ジェーンのお話しって聞いた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L01U11",
+   "lego": "S0647L01",
+   "known": "he's heard jane's speech a thousand times",
+   "target": "ジェーンのお話し千回は聞いた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0647L02U11",
+   "lego": "S0647L02",
+   "known": "you can drive safely, can't you, jane",
+   "target": "安全に運転できますね、ジェーン",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01B04",
+   "lego": "S0648L01",
+   "known": "I think it's what you said",
+   "target": "おっしゃったことだと思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01B05",
+   "lego": "S0648L01",
+   "known": "what you said last night",
+   "target": "昨夜おっしゃったこと",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01B06",
+   "lego": "S0648L01",
+   "known": "if it had been what you said",
+   "target": "おっしゃったことだったら",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01B07",
+   "lego": "S0648L01",
+   "known": "because what you said was necessary",
+   "target": "おっしゃったことが必要だったから",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01U06",
+   "lego": "S0648L01",
+   "known": "I think it's what you said that time",
+   "target": "その時おっしゃったことだと思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01U07",
+   "lego": "S0648L01",
+   "known": "if it had been what you said last year I would have thought more",
+   "target": "去年おっしゃったことだったらもっと考えた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01U08",
+   "lego": "S0648L01",
+   "known": "what you said last night was necessary",
+   "target": "昨夜おっしゃったことが必要だった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01U09",
+   "lego": "S0648L01",
+   "known": "if it were what you said I think it would be okay",
+   "target": "おっしゃったことだったら大丈夫だと思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0648L01U10",
+   "lego": "S0648L01",
+   "known": "I think it's what you said a few days ago",
+   "target": "数日前おっしゃったことだと思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0649L02B05",
+   "lego": "S0649L02",
+   "known": "as for your preparation, it is done",
+   "target": "ご準備はできたよ",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0649L02B06",
+   "lego": "S0649L02",
+   "known": "last night, as for your preparation, it was done",
+   "target": "昨夜ご準備はできてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0649L02B07",
+   "lego": "S0649L02",
+   "known": "it's not easy, as for your preparation",
+   "target": "ご準備は簡単じゃない",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0649L02U07",
+   "lego": "S0649L02",
+   "known": "next time we meet, as for your preparation, it should be better",
+   "target": "次に会うときご準備は良くなってるはず",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0649L02U08",
+   "lego": "S0649L02",
+   "known": "as for your preparation, I think it's okay",
+   "target": "ご準備は大丈夫だと思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0649L02U09",
+   "lego": "S0649L02",
+   "known": "it won't be a problem, as for your preparation",
+   "target": "ご準備は問題にならない",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0649L02U10",
+   "lego": "S0649L02",
+   "known": "as for your preparation, I thought it was a mistake",
+   "target": "ご準備は間違いだと思ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0649L02U11",
+   "lego": "S0649L02",
+   "known": "that time, as for your preparation, it was done",
+   "target": "その時ご準備はできてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0650L01U03",
+   "lego": "S0650L01",
+   "known": "she asked if madam was going out",
+   "target": "奥様が出かけますかと聞いてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0650L01U04",
+   "lego": "S0650L01",
+   "known": "she asked if the teacher was leaving",
+   "target": "先生が出かけますかと言ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0650L01U05",
+   "lego": "S0650L01",
+   "known": "she asked if he was going out",
+   "target": "出かけますかと聞いてたと思う",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0651L01U02",
+   "lego": "S0651L01",
+   "known": "what does the teacher think?",
+   "target": "先生はどう思われますか？",
+   "why": "先生/奥様 inside the sentence (third person): a closing sir/madam would name a second person"
+  },
+  {
+   "id": "jpn_for_eng:S0651L01U04",
+   "lego": "S0651L01",
+   "known": "what does madam think?",
+   "target": "奥様はどう思われますか？",
+   "why": "先生/奥様 inside the sentence (third person): a closing sir/madam would name a second person"
+  },
+  {
+   "id": "jpn_for_eng:S0651L01U05",
+   "lego": "S0651L01",
+   "known": "what do you think about it?",
+   "target": "どう思われますかと聞いてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0652L01U02",
+   "lego": "S0652L01",
+   "known": "what does madam need?",
+   "target": "奥様は何が必要ですか？",
+   "why": "先生/奥様 inside the sentence (third person): a closing sir/madam would name a second person"
+  },
+  {
+   "id": "jpn_for_eng:S0652L01U03",
+   "lego": "S0652L01",
+   "known": "is it necessary for the teacher?",
+   "target": "先生に何が必要ですか？",
+   "why": "先生/奥様 inside the sentence (third person): a closing sir/madam would name a second person"
+  },
+  {
+   "id": "jpn_for_eng:S0652L01U05",
+   "lego": "S0652L01",
+   "known": "the teacher asked what was needed",
+   "target": "先生が何が必要ですかと言ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01B04",
+   "lego": "S0654L01",
+   "known": "I can help one more time",
+   "target": "もう一度お手伝いできる",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01B05",
+   "lego": "S0654L01",
+   "known": "so that I can help",
+   "target": "お手伝いできるように",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01B06",
+   "lego": "S0654L01",
+   "known": "I can help later",
+   "target": "あとでお手伝いできる",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01B07",
+   "lego": "S0654L01",
+   "known": "so that I can help properly",
+   "target": "ちゃんとお手伝いできるように",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01U06",
+   "lego": "S0654L01",
+   "known": "next time we meet I can help",
+   "target": "次に会うときお手伝いできる",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01U07",
+   "lego": "S0654L01",
+   "known": "I didn't think I could help",
+   "target": "お手伝いできるとは思わなかった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01U08",
+   "lego": "S0654L01",
+   "known": "they said they could help us",
+   "target": "お手伝いできると言ってくれた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01U09",
+   "lego": "S0654L01",
+   "known": "let's make sure we can help next time",
+   "target": "次にお手伝いできるようにしよう",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01U10",
+   "lego": "S0654L01",
+   "known": "I'll get ready so that I can help on the first day",
+   "target": "初日にお手伝いできるように準備する",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01U11",
+   "lego": "S0654L01",
+   "known": "I want to be able to help",
+   "target": "お手伝いできるようになりたい",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L01U12",
+   "lego": "S0654L01",
+   "known": "I can help every morning",
+   "target": "毎朝お手伝いできる",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L02B06",
+   "lego": "S0654L02",
+   "known": "couldn't say that I don't know if it's broken",
+   "target": "壊れてるか分かりませんって言えなかった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L02U06",
+   "lego": "S0654L02",
+   "known": "I couldn't say that I don't know if I can pay",
+   "target": "払えるか分かりませんって言えなかった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L02U07",
+   "lego": "S0654L02",
+   "known": "I was told they don't know if she had the courage",
+   "target": "勇気があったか分かりませんって言われてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0654L02U08",
+   "lego": "S0654L02",
+   "known": "I knew that they don't know if the family is living there",
+   "target": "そこに家族が住んでるか分かりませんって知ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02B05",
+   "lego": "S0655L02",
+   "known": "doing well on your own",
+   "target": "一人でよくやって",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02B06",
+   "lego": "S0655L02",
+   "known": "you've been doing well",
+   "target": "よくやってきてる",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02B07",
+   "lego": "S0655L02",
+   "known": "doing well for everyone",
+   "target": "みんなにとってよくやって",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02B08",
+   "lego": "S0655L02",
+   "known": "doing well since we last met",
+   "target": "最後に会ってからよくやって",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02U06",
+   "lego": "S0655L02",
+   "known": "you've been doing well since we last met",
+   "target": "最後に会ってからよくやってきてる",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02U07",
+   "lego": "S0655L02",
+   "known": "I knew that you'd been doing well on your own",
+   "target": "一人でよくやってきてるって知ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02U08",
+   "lego": "S0655L02",
+   "known": "I couldn't say that you'd been doing well",
+   "target": "よくやってきてるって言えなかった",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02U09",
+   "lego": "S0655L02",
+   "known": "I was told that you'd been doing well for everyone",
+   "target": "みんなにとってよくやってきてるって言われてた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02U10",
+   "lego": "S0655L02",
+   "known": "I used to think you'd been doing well",
+   "target": "よくやってきてると思ってた",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  },
+  {
+   "id": "jpn_for_eng:S0655L02U11",
+   "lego": "S0655L02",
+   "known": "you've been doing well without the car",
+   "target": "車なしでよくやってきてる",
+   "why": "plain Japanese ending: not marked formal (Japanese frozen by call F)"
+  }
+ ]
+}

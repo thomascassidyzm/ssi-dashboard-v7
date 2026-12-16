@@ -1,0 +1,864 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0642L01",
+   "set": {
+    "known_text": "how is it, madam?"
+   },
+   "expect": {
+    "known_text": "how is it?"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0643L01",
+   "set": {
+    "known_text": "what would you like, madam?"
+   },
+   "expect": {
+    "known_text": "what would you like?"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0644L02",
+   "set": {
+    "known_text": "could you please, sir"
+   },
+   "expect": {
+    "known_text": "could you please"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0645L02",
+   "set": {
+    "known_text": "can do, madam"
+   },
+   "expect": {
+    "known_text": "can do"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0646L01",
+   "set": {
+    "known_text": "is being done, madam"
+   },
+   "expect": {
+    "known_text": "is being done"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0647L02",
+   "set": {
+    "known_text": "can do, isn't it, madam"
+   },
+   "expect": {
+    "known_text": "can do, isn't it"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0649L01",
+   "set": {
+    "known_text": "is that alright, madam?"
+   },
+   "expect": {
+    "known_text": "is that alright?"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0650L01",
+   "set": {
+    "known_text": "go out, madam?"
+   },
+   "expect": {
+    "known_text": "go out?"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0651L01",
+   "set": {
+    "known_text": "do you think, madam?"
+   },
+   "expect": {
+    "known_text": "do you think?"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0652L01",
+   "set": {
+    "known_text": "is it necessary, sir?"
+   },
+   "expect": {
+    "known_text": "is it necessary?"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0653L01",
+   "set": {
+    "known_text": "would you mind, madam?"
+   },
+   "expect": {
+    "known_text": "would you mind?"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0654L02",
+   "set": {
+    "known_text": "don't know if, madam"
+   },
+   "expect": {
+    "known_text": "don't know if"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0655L03",
+   "set": {
+    "known_text": "are doing, madam"
+   },
+   "expect": {
+    "known_text": "are doing"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0642L01B03",
+   "set": {
+    "known_text": "how is that one over there, madam?"
+   },
+   "expect": {
+    "known_text": "how is that one over there?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0642L01B04",
+   "set": {
+    "known_text": "how is it with milk, madam?"
+   },
+   "expect": {
+    "known_text": "how is it with milk?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0642L01B06",
+   "set": {
+    "known_text": "how is waiting, madam?"
+   },
+   "expect": {
+    "known_text": "how is waiting?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0642L01U07",
+   "set": {
+    "known_text": "how is seeing the mountains every morning, madam?"
+   },
+   "expect": {
+    "known_text": "how is seeing the mountains every morning?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0642L01U08",
+   "set": {
+    "known_text": "next time we meet how is it, madam?"
+   },
+   "expect": {
+    "known_text": "next time we meet how is it?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0642L01U10",
+   "set": {
+    "known_text": "how is watching outdoors, madam?"
+   },
+   "expect": {
+    "known_text": "how is watching outdoors?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0642L03U02",
+   "set": {
+    "known_text": "how is your mood, madam?"
+   },
+   "expect": {
+    "known_text": "how is your mood?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0642L03U05",
+   "set": {
+    "known_text": "how are you feeling today, madam?"
+   },
+   "expect": {
+    "known_text": "how are you feeling today?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0643L01B05",
+   "set": {
+    "known_text": "coffee and tea, what would you like, madam"
+   },
+   "expect": {
+    "known_text": "coffee and tea, what would you like"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0643L01B06",
+   "set": {
+    "known_text": "next time, what would you like, madam"
+   },
+   "expect": {
+    "known_text": "next time, what would you like"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0643L01B07",
+   "set": {
+    "known_text": "with milk, what would you like, madam"
+   },
+   "expect": {
+    "known_text": "with milk, what would you like"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0644L02B04",
+   "set": {
+    "known_text": "could you please let me check, sir"
+   },
+   "expect": {
+    "known_text": "could you please let me check"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0644L02B05",
+   "set": {
+    "known_text": "could you please go along the main road, sir"
+   },
+   "expect": {
+    "known_text": "could you please go along the main road"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0644L02B06",
+   "set": {
+    "known_text": "could you please let me throw, sir"
+   },
+   "expect": {
+    "known_text": "could you please let me throw"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0644L02B07",
+   "set": {
+    "known_text": "could you please put us up, sir"
+   },
+   "expect": {
+    "known_text": "could you please put us up"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0644L02U09",
+   "set": {
+    "known_text": "could you please let me check one more time, sir"
+   },
+   "expect": {
+    "known_text": "could you please let me check one more time, teacher"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0644L02U13",
+   "set": {
+    "known_text": "could you please put us up there, sir"
+   },
+   "expect": {
+    "known_text": "could you please put us up there, teacher"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0644L02U14",
+   "set": {
+    "known_text": "could you please go along the main road, sir"
+   },
+   "expect": {
+    "known_text": "could you please go along the main road, teacher"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0645L02B05",
+   "set": {
+    "known_text": "I can make a reservation, madam"
+   },
+   "expect": {
+    "known_text": "I can make a reservation"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0645L02B06",
+   "set": {
+    "known_text": "I can check it, sir"
+   },
+   "expect": {
+    "known_text": "I can check it, teacher"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0645L02B07",
+   "set": {
+    "known_text": "I can drive at night, madam"
+   },
+   "expect": {
+    "known_text": "I can drive at night"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0645L02U09",
+   "set": {
+    "known_text": "I can check it one more time, madam"
+   },
+   "expect": {
+    "known_text": "I can check it one more time"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0645L02U10",
+   "set": {
+    "known_text": "I can help as much as possible, sir"
+   },
+   "expect": {
+    "known_text": "I can help as much as possible, teacher"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0645L02U12",
+   "set": {
+    "known_text": "I can drive late at night, sir"
+   },
+   "expect": {
+    "known_text": "I can drive late at night, teacher"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0646L01B05",
+   "set": {
+    "known_text": "worry is being done, madam"
+   },
+   "expect": {
+    "known_text": "worry is being done"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0646L01B06",
+   "set": {
+    "known_text": "since we last met, driving is being done, madam"
+   },
+   "expect": {
+    "known_text": "since we last met, driving is being done"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0646L01U06",
+   "set": {
+    "known_text": "because a reservation was necessary, the reservation is being done, madam"
+   },
+   "expect": {
+    "known_text": "because a reservation was necessary, the reservation is being done"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0646L01U07",
+   "set": {
+    "known_text": "as much as possible, donation is being done, madam"
+   },
+   "expect": {
+    "known_text": "as much as possible, donation is being done"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0646L01U08",
+   "set": {
+    "known_text": "late at night, driving is being done, madam"
+   },
+   "expect": {
+    "known_text": "late at night, driving is being done"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0646L01U09",
+   "set": {
+    "known_text": "while still young, travel is being done on one's own, madam"
+   },
+   "expect": {
+    "known_text": "while still young, travel is being done on one's own"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0647L01U08",
+   "set": {
+    "known_text": "could you please give a speech one more time, madam"
+   },
+   "expect": {
+    "known_text": "could you please give a speech one more time"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0647L02B04",
+   "set": {
+    "known_text": "you can speak, can't you, madam"
+   },
+   "expect": {
+    "known_text": "you can speak, can't you"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0647L02B07",
+   "set": {
+    "known_text": "both of them can do it, can't they, madam"
+   },
+   "expect": {
+    "known_text": "both of them can do it, can't they"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0647L02U06",
+   "set": {
+    "known_text": "while you're still young you can do it, can't you, madam"
+   },
+   "expect": {
+    "known_text": "while you're still young you can do it, can't you"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0647L02U07",
+   "set": {
+    "known_text": "even if you go home you can do it, can't you, madam"
+   },
+   "expect": {
+    "known_text": "even if you go home you can do it, can't you"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0647L02U08",
+   "set": {
+    "known_text": "you can do it next time, can't you, madam"
+   },
+   "expect": {
+    "known_text": "you can do it next time, can't you"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0647L02U09",
+   "set": {
+    "known_text": "even a car can do it, can't it, madam"
+   },
+   "expect": {
+    "known_text": "even a car can do it, can't it"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0647L02U12",
+   "set": {
+    "known_text": "you can do it on your own, can't you, madam"
+   },
+   "expect": {
+    "known_text": "you can do it on your own, can't you"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L01B03",
+   "set": {
+    "known_text": "is it alright with milk, madam?"
+   },
+   "expect": {
+    "known_text": "is it alright with milk?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L01B05",
+   "set": {
+    "known_text": "is it alright on your own, madam?"
+   },
+   "expect": {
+    "known_text": "is it alright on your own?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L01U06",
+   "set": {
+    "known_text": "I want to take a break, is that alright, madam?"
+   },
+   "expect": {
+    "known_text": "I want to take a break, is that alright?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L01U07",
+   "set": {
+    "known_text": "I have to go home, is that alright, madam?"
+   },
+   "expect": {
+    "known_text": "I have to go home, is that alright?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L01U08",
+   "set": {
+    "known_text": "I don't want to sit, is that alright, madam?"
+   },
+   "expect": {
+    "known_text": "I don't want to sit, is that alright?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L01U09",
+   "set": {
+    "known_text": "I'll accompany you, is that alright, madam?"
+   },
+   "expect": {
+    "known_text": "I'll accompany you, is that alright?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L01U11",
+   "set": {
+    "known_text": "is it alright without the car, madam?"
+   },
+   "expect": {
+    "known_text": "is it alright without the car?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L01U12",
+   "set": {
+    "known_text": "is it alright in four minutes, madam?"
+   },
+   "expect": {
+    "known_text": "is it alright in four minutes?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0649L02B04",
+   "set": {
+    "known_text": "as for your preparation, is that alright, sir?"
+   },
+   "expect": {
+    "known_text": "as for your preparation, is that alright?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0650L01B01",
+   "set": {
+    "known_text": "go out, madam?"
+   },
+   "expect": {
+    "known_text": "go out?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0650L01B02",
+   "set": {
+    "known_text": "are you going out now, madam?"
+   },
+   "expect": {
+    "known_text": "are you going out now?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0650L01U02",
+   "set": {
+    "known_text": "are you going out today, madam?"
+   },
+   "expect": {
+    "known_text": "are you going out today?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0651L01B01",
+   "set": {
+    "known_text": "do you think, madam?"
+   },
+   "expect": {
+    "known_text": "do you think?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0651L01U03",
+   "set": {
+    "known_text": "what do you think about that, madam?"
+   },
+   "expect": {
+    "known_text": "what do you think about that?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0652L01B01",
+   "set": {
+    "known_text": "is it necessary, sir?"
+   },
+   "expect": {
+    "known_text": "is it necessary?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0652L01U04",
+   "set": {
+    "known_text": "what do you need, sir?"
+   },
+   "expect": {
+    "known_text": "what do you need?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0653L01B05",
+   "set": {
+    "known_text": "would you mind waiting, madam?"
+   },
+   "expect": {
+    "known_text": "would you mind waiting?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0653L01B06",
+   "set": {
+    "known_text": "would you mind if I go home, madam?"
+   },
+   "expect": {
+    "known_text": "would you mind if I go home?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0653L01B07",
+   "set": {
+    "known_text": "would you mind waiting, sir?"
+   },
+   "expect": {
+    "known_text": "would you mind waiting, teacher?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0653L01U06",
+   "set": {
+    "known_text": "would you mind waiting until everybody is ready, madam?"
+   },
+   "expect": {
+    "known_text": "would you mind waiting until everybody is ready?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0653L01U07",
+   "set": {
+    "known_text": "would you mind if I went home without the car, madam?"
+   },
+   "expect": {
+    "known_text": "would you mind if I went home without the car?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0653L01U08",
+   "set": {
+    "known_text": "would you mind seeing the mountains every morning, madam?"
+   },
+   "expect": {
+    "known_text": "would you mind seeing the mountains every morning?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0653L01U09",
+   "set": {
+    "known_text": "would you mind watching children play outdoors, madam?"
+   },
+   "expect": {
+    "known_text": "would you mind watching children play outdoors?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0654L02B04",
+   "set": {
+    "known_text": "don't know if it's broken, madam"
+   },
+   "expect": {
+    "known_text": "don't know if it's broken"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0654L02B05",
+   "set": {
+    "known_text": "both of them don't know if it's broken, madam"
+   },
+   "expect": {
+    "known_text": "both of them don't know if it's broken"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0654L02B07",
+   "set": {
+    "known_text": "don't know how much I can pay, madam"
+   },
+   "expect": {
+    "known_text": "don't know how much I can pay"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0654L02U09",
+   "set": {
+    "known_text": "without the car I don't know if I can carry it, madam"
+   },
+   "expect": {
+    "known_text": "without the car I don't know if I can carry it"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0654L02U10",
+   "set": {
+    "known_text": "both of them don't know if they can win next time, madam"
+   },
+   "expect": {
+    "known_text": "both of them don't know if they can win next time"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0654L02U11",
+   "set": {
+    "known_text": "until everybody is ready I don't know if we can win, madam"
+   },
+   "expect": {
+    "known_text": "until everybody is ready I don't know if we can win"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0655L03B05",
+   "set": {
+    "known_text": "you're getting weak, madam"
+   },
+   "expect": {
+    "known_text": "you're getting weak"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0655L03B07",
+   "set": {
+    "known_text": "you're doing well on your own, madam"
+   },
+   "expect": {
+    "known_text": "you're doing well on your own"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0655L03B08",
+   "set": {
+    "known_text": "you're doing well every morning, madam"
+   },
+   "expect": {
+    "known_text": "you're doing well every morning"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0655L03U06",
+   "set": {
+    "known_text": "both of them are doing well, sir"
+   },
+   "expect": {
+    "known_text": "both of them are doing well, teacher"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0655L03U08",
+   "set": {
+    "known_text": "since we last met you've been doing well, sir"
+   },
+   "expect": {
+    "known_text": "since we last met you've been doing well, teacher"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0655L03U11",
+   "set": {
+    "known_text": "you're making it on your own, sir"
+   },
+   "expect": {
+    "known_text": "you're making it on your own, teacher"
+   }
+  }
+ ]
+}
