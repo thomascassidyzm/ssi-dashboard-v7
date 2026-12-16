@@ -55,10 +55,28 @@
     "known": "but I’d like to learn more"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "liciwn i fynd efo chdi",
+   "known": "I’d like to go with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "liciwn i ymarfer siarad Cymraeg efo chdi",
+   "known": "I’d like to practise speaking Welsh with you",
+   "fails": [
+    "already in the course or drafts (S0025L02U01): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"liciwn i ymarfer siarad Cymraeg efo chdi\" = \"I’d like to practise speaking Welsh with you\": already in the course or drafts (S0025L02U01): reuse it as a move, or write a different phrase"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

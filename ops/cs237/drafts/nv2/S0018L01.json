@@ -52,10 +52,37 @@
     "known": "but I’ve been speaking Welsh for about a month now"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad am fis rŵan",
+   "known": "I’ve been speaking for a month now",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ond dw i wedi bod yn siarad Cymraeg",
+   "known": "but I’ve been speaking Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad yn y Gymraeg",
+   "known": "I’ve been speaking in Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ond dw i wedi bod yn siarad Cymraeg\" = \"but I’ve been speaking Welsh\": no use slot left",
+  "\"dw i wedi bod yn siarad yn y Gymraeg\" = \"I’ve been speaking in Welsh\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

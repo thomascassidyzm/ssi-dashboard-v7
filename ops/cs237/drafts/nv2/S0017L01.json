@@ -54,10 +54,37 @@
     "known": "I’ve been learning what to say"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn dysgu sut i ymarfer siarad",
+   "known": "I’ve been learning how to practise speaking",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn dysgu Cymraeg am fis",
+   "known": "I’ve been learning Welsh for a month",
+   "fails": [
+    "already in the course or drafts (seed 17): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn dysgu deud rhywbeth yn y Gymraeg",
+   "known": "I’ve been learning to say something in Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wedi bod yn dysgu Cymraeg am fis\" = \"I’ve been learning Welsh for a month\": already in the course or drafts (seed 17): reuse it as a move, or write a different phrase",
+  "\"dw i wedi bod yn dysgu deud rhywbeth yn y Gymraeg\" = \"I’ve been learning to say something in Welsh\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -57,9 +57,25 @@
     "known": "I can’t remember how to speak"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i ddysgu siarad",
+   "known": "I can’t remember how to learn to speak",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i ymarfer",
+   "known": "I can’t remember how to practise",
+   "fails": [
+    "already in the course or drafts (S0007L01U02): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
  "lastFails": [],
  "unfilled": {
   "build": 0,

@@ -57,10 +57,37 @@
     "known": "I’m going to try, if I can"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os medra i ymarfer efo chdi",
+   "known": "if I can practise with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "os dw i’n medru cofio",
+   "known": "if I can remember",
+   "fails": [
+    "untaught: medru"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "os medra i gofio be’ o’n i isio deud",
+   "known": "if I can remember what I wanted to say",
+   "fails": [
+    "untaught: be'"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"os dw i’n medru cofio\" = \"if I can remember\": untaught: medru",
+  "\"os medra i gofio be’ o’n i isio deud\" = \"if I can remember what I wanted to say\": untaught: be'"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

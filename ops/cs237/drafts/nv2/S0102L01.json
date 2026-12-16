@@ -54,10 +54,44 @@
     "known": "I feel that I’ve done a lot"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi’n barod",
+   "known": "I feel that I’m ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n teimlo’n hapus iawn",
+   "known": "I feel very happy",
+   "fails": [
+    "does not contain the LEGO \"dw i’n teimlo\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi ’di dysgu llawer",
+   "known": "I feel that I’ve learnt a lot",
+   "fails": [
+    "already in the course or drafts (seed 102): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo bo’ fi’n dysgu llawer",
+   "known": "I feel that I’m learning a lot",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n teimlo bo’ fi’n dysgu llawer\" = \"I feel that I’m learning a lot\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

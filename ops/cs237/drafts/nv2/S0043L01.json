@@ -31,6 +31,27 @@
    "known": "did you start to practise speaking?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau siarad Cymraeg wythnos yn ôl?",
+   "known": "did you start to speak Welsh a week ago?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau ymarfer siarad Cymraeg?",
+   "known": "did you start to practise speaking Welsh?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau deud rhywbeth yn y Gymraeg?",
+   "known": "did you start to say something in Welsh?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,9 +72,19 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau dysgu Cymraeg mis yn ôl?",
+   "known": "did you start to learn Welsh a month ago?",
+   "fails": [
+    "already in the course or drafts (seed 43): reuse it as a move, or write a different phrase"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"wnest ti ddechrau dysgu Cymraeg mis yn ôl?\" = \"did you start to learn Welsh a month ago?\": already in the course or drafts (seed 43): reuse it as a move, or write a different phrase"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

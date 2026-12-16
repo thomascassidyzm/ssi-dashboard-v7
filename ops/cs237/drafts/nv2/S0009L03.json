@@ -24,10 +24,73 @@
     "known": "I can’t remember how to say something in Welsh"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio ymarfer deud rhywbeth yn y Gymraeg",
+   "known": "I want to practise saying something in Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio cofio sut i ddeud rhywbeth yn y Gymraeg",
+   "known": "I’m trying to remember how to say something in Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen cofio sut i ddeud rhywbeth yn y Gymraeg",
+   "known": "I need to remember how to say something in Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ymarfer deud rhywbeth yn y Gymraeg",
+   "known": "I’m going to practise saying something in Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n trio deud rhywbeth yn y Gymraeg",
+   "known": "I’m trying to say something in Welsh",
+   "fails": [
+    "already in the course or drafts (seed 9): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim deud rhywbeth yn y Gymraeg",
+   "known": "I can’t say something in Welsh",
+   "fails": [
+    "already in the course or drafts (draft under S0009L01): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio deud rhywbeth yn y Gymraeg",
+   "known": "I’m going to try to say something in Welsh",
+   "fails": [
+    "already in the course or drafts (S0024L02U08): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio ymarfer deud rhywbeth yn y Gymraeg",
+   "known": "I’m trying to practise saying something in Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n trio ymarfer deud rhywbeth yn y Gymraeg\" = \"I’m trying to practise saying something in Welsh\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

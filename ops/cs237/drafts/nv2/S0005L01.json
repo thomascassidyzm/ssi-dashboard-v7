@@ -54,9 +54,25 @@
     "known": "I want to practise speaking Welsh"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio ymarfer siarad",
+   "known": "I’m going to try to practise speaking",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio trio ymarfer siarad Cymraeg",
+   "known": "I want to try to practise speaking Welsh",
+   "fails": [
+    "already in the course or drafts (seed 5): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
  "lastFails": [],
  "unfilled": {
   "build": 0,

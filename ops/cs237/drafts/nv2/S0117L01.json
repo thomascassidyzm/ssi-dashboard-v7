@@ -31,6 +31,13 @@
    "known": "I saw nobody else",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn nabod neb",
+   "known": "I don’t know anybody",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -57,10 +64,18 @@
    "fails": [
     "no use slot left"
    ]
+  },
+  {
+   "role": "use",
+   "target": "does neb yn gwybod",
+   "known": "nobody knows",
+   "fails": [
+    "untaught: does"
+   ]
   }
  ],
  "lastFails": [
-  "\"dw i ddim yn nabod neb\" = \"I don’t know anybody\": no use slot left"
+  "\"does neb yn gwybod\" = \"nobody knows\": untaught: does"
  ],
  "unfilled": {
   "build": 0,

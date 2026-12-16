@@ -42,9 +42,28 @@
    "known": "I saw what he wanted to drink"
   }
  ],
- "drafts": [],
- "rejected": [],
- "lastFails": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio rhywbeth i yfed",
+   "known": "I want something to drink",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "be’ dach chi isio yfed?",
+   "known": "what do you want to drink?",
+   "fails": [
+    "untaught: dach chi"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"be’ dach chi isio yfed?\" = \"what do you want to drink?\": untaught: dach chi"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

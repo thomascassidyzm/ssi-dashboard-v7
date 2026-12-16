@@ -32,6 +32,13 @@
    "known": "I was very happy on Friday",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ges i amser da ddydd Gwener",
+   "known": "I had a good time on Friday",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -42,10 +49,18 @@
    "fails": [
     "untaught: wela"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio mynd allan ddydd Gwener",
+   "known": "I want to go out on Friday",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"wela i chdi ddydd Gwener\" = \"I’ll see you on Friday\": untaught: wela"
+  "\"dw i isio mynd allan ddydd Gwener\" = \"I want to go out on Friday\": no use slot left"
  ],
  "unfilled": {
   "build": 0,

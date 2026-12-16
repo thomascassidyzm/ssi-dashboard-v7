@@ -55,10 +55,28 @@
    "known": "excuse me, do you mind speaking Welsh with me?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "esgusodwch fi, oes ots gynnoch chi os dw i’n aros?",
+   "known": "excuse me, do you mind if I wait?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "build",
+   "target": "esgusodwch fi, oes ots gynnoch chi os dw i’n gofyn?",
+   "known": "excuse me, do you mind if I ask?",
+   "fails": [
+    "no build slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, oes ots gynnoch chi os dw i’n gofyn?\" = \"excuse me, do you mind if I ask?\": no build slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

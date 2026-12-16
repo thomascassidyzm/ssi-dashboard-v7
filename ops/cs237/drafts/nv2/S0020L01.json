@@ -51,10 +51,28 @@
     "known": "I must try to remember what I wanted to say"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhaid i mi gofio sut i ddeud rhywbeth yn y Gymraeg",
+   "known": "I must remember how to say something in Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "rhaid i mi drio siarad Cymraeg rŵan",
+   "known": "I must try to speak Welsh now",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"rhaid i mi drio siarad Cymraeg rŵan\" = \"I must try to speak Welsh now\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

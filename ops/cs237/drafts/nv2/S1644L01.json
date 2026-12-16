@@ -27,10 +27,28 @@
    "known": "excuse me, could you say that in Welsh?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, fedrwch chi ddeud hynna eto, yn araf?",
+   "known": "excuse me, could you say that again, slowly?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, fedrwch chi ddeud hynna yn Saesneg?",
+   "known": "excuse me, could you say that in English?",
+   "fails": [
+    "untaught: saesneg"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, fedrwch chi ddeud hynna yn Saesneg?\" = \"excuse me, could you say that in English?\": untaught: saesneg"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

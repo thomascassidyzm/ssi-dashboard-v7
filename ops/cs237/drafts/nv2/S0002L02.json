@@ -22,14 +22,22 @@
    "fails": [
     "does not contain the LEGO \"dw i’n trio\" as whole words"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio dysgu Cymraeg",
+   "known": "I’m trying to learn Welsh",
+   "fails": [
+    "already in the course or drafts (seed 2): reuse it as a move, or write a different phrase"
+   ]
   }
  ],
  "lastFails": [
-  "\"dw i isio trio dysgu Cymraeg\" = \"I want to try to learn Welsh\": does not contain the LEGO \"dw i’n trio\" as whole words"
+  "\"dw i’n trio dysgu Cymraeg\" = \"I’m trying to learn Welsh\": already in the course or drafts (seed 2): reuse it as a move, or write a different phrase"
  ],
  "unfilled": {
   "build": 0,
-  "use": 2
+  "use": 5
  },
  "cs237_removed": [
   {
@@ -67,5 +75,6 @@
    "why": "repeats another draft",
    "moved": false
   }
- ]
+ ],
+ "exhausted": "seed 2 teaches only dw i isio / siarad / Cymraeg / dysgu / dw i’n trio: every other phrase is already in the course"
 }

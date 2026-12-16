@@ -42,7 +42,15 @@
    "known": "I’m very happy because I’ve learnt a lot already"
   }
  ],
- "drafts": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n hapus i siarad Cymraeg efo chdi",
+   "known": "I’m happy to speak Welsh with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
  "rejected": [
   {
    "role": "use",
@@ -51,10 +59,18 @@
    "fails": [
     "no use slot left"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hapus i helpu",
+   "known": "I’m happy to help",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
  "lastFails": [
-  "\"dw i’n hapus i siarad Cymraeg efo chdi\" = \"I’m happy to speak Welsh with you\": no use slot left"
+  "\"dw i’n hapus i helpu\" = \"I’m happy to help\": no use slot left"
  ],
  "unfilled": {
   "build": 0,

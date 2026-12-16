@@ -57,10 +57,37 @@
     "known": "I want to try to speak Welsh for a month"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn ymarfer am fis",
+   "known": "I’ve been practising for a month",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio ymarfer siarad Cymraeg am fis",
+   "known": "I want to practise speaking Welsh for a month",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ddysgu Cymraeg am fis",
+   "known": "I’m going to learn Welsh for a month",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i isio ymarfer siarad Cymraeg am fis\" = \"I want to practise speaking Welsh for a month\": no use slot left",
+  "\"dw i’n mynd i ddysgu Cymraeg am fis\" = \"I’m going to learn Welsh for a month\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

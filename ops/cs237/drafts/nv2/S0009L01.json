@@ -44,10 +44,67 @@
     "known": "I can’t say something in Welsh"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio trio deud rhywbeth",
+   "known": "I want to try to say something",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim deud rhywbeth",
+   "known": "I can’t say something",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i angen deud rhywbeth yn y Gymraeg rŵan",
+   "known": "I need to say something in Welsh now",
+   "fails": [
+    "untaught: rŵan"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio deud beth dw i isio deud",
+   "known": "I’m trying to say what I want to say",
+   "fails": [
+    "untaught: beth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio sut i ddeud rhywbeth",
+   "known": "I can’t remember how to say something",
+   "fails": [
+    "does not contain the LEGO \"deud\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio dysgu sut i ddeud rhywbeth",
+   "known": "I want to learn how to say something",
+   "fails": [
+    "does not contain the LEGO \"deud\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio deud rhywbeth",
+   "known": "I’m trying to say something",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n trio deud rhywbeth\" = \"I’m trying to say something\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

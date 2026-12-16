@@ -34,10 +34,28 @@
    "known": "excuse me, do you speak Welsh here?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi’n siarad Cymraeg? dw i’n trio dysgu",
+   "known": "excuse me, do you speak Welsh? I’m trying to learn",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi’n siarad Cymraeg yma?",
+   "known": "excuse me, do you speak Welsh here?",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"esgusodwch fi, dach chi’n siarad Cymraeg yma?\" = \"excuse me, do you speak Welsh here?\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

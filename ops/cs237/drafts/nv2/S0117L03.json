@@ -45,6 +45,13 @@
    "known": "I want to do the same thing on Friday",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "yr un peth eto",
+   "known": "the same thing again",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -63,9 +70,19 @@
    "fails": [
     "untaught: rhai pobl"
    ]
+  },
+  {
+   "role": "build",
+   "target": "yr un peth",
+   "known": "the same thing",
+   "fails": [
+    "already in the course or drafts (LEGO S0117L03): reuse it as a move, or write a different phrase"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"yr un peth\" = \"the same thing\": already in the course or drafts (LEGO S0117L03): reuse it as a move, or write a different phrase"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

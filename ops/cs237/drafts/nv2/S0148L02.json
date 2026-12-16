@@ -53,6 +53,13 @@
    "known": "I’ve got one boy",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond un hogyn sy gen i",
+   "known": "I’ve only got one boy",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -63,9 +70,19 @@
    "fails": [
     "untaught: gynnon"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae gynnon ni un hogyn",
+   "known": "we’ve got one boy",
+   "fails": [
+    "untaught: gynnon"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae gynnon ni un hogyn\" = \"we’ve got one boy\": untaught: gynnon"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

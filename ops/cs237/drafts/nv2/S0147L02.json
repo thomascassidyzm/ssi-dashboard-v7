@@ -17,10 +17,28 @@
    "known": "have you got a brother yourself?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes gynnoch chi chwaer eich hunain?",
+   "known": "have you got a sister yourself?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "oes gynnoch chi hogyn neu hogan eich hunain?",
+   "known": "have you got a son or a daughter yourself?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"oes gynnoch chi hogyn neu hogan eich hunain?\" = \"have you got a son or a daughter yourself?\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

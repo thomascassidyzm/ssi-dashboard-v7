@@ -13,9 +13,37 @@
   "target": "beth"
  },
  "moves": [],
- "drafts": [],
- "rejected": [],
- "lastFails": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n trio cofio beth dw i isio deud",
+   "known": "I’m trying to remember what I want to say",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedra i ddim deud beth dw i isio deud",
+   "known": "I can’t say what I want to say",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i angen dysgu beth i ddeud",
+   "known": "I need to learn what to say",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedra i ddim deud beth dw i isio deud\" = \"I can’t say what I want to say\": no use slot left",
+  "\"dw i angen dysgu beth i ddeud\" = \"I need to learn what to say\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

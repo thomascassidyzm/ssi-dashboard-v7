@@ -53,6 +53,13 @@
    "known": "I’m not sure what I think",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr sut i ddeud",
+   "known": "I’m not sure how to say",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -63,9 +70,19 @@
    "fails": [
     "untaught: be'"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os dw i isio mynd",
+   "known": "I’m not sure if I want to go",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i ddim yn siŵr os dw i isio mynd\" = \"I’m not sure if I want to go\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0
