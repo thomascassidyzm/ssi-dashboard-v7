@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0007L02",
+ "seed": 7,
+ "belt": "White",
+ "target": "dw i dal angen",
+ "known": "I still need",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0007L02",
+  "target": "dw i dal angen"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0008L01B02",
+   "from": "S0008L01",
+   "target": "dw i dal angen cofio sut i siarad",
+   "known": "I still need to remember how to speak"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0008L01B03",
+   "from": "S0008L01",
+   "target": "dw i dal angen cofio sut i ymarfer",
+   "known": "I still need to remember how to practise"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0008L02B04",
+   "from": "S0008L02",
+   "target": "dw i dal angen ymarfer siarad",
+   "known": "I still need to practise speaking"
+  },
+  {
+   "id": "cym_nv2_for_eng:S0054L02B02",
+   "from": "S0054L02",
+   "target": "dw i dal angen trio ymarfer",
+   "known": "I still need to try to practise"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i dal angen dysgu sut i siarad Cymraeg",
+   "known": "I still need to learn how to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i dal angen dysgu sut i siarad Cymraeg",
+    "known": "I still need to learn how to speak Welsh"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
