@@ -1,0 +1,66 @@
+{
+ "lego_id": "S0284L03",
+ "seed": 284,
+ "belt": "Brown",
+ "target": "achos iddi droi",
+ "known": "because she turned",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "achos iddi droi",
+   "known": "because she turned",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "achos iddi droi i’r dde",
+   "known": "because she turned right",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi ar goll achos iddi droi",
+   "known": "she’s lost because she turned",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi fynd ar goll achos iddi droi i’r chwith",
+   "known": "she almost got lost because she turned left",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "aeth hi ar goll achos iddi droi",
+   "known": "she got lost because she turned",
+   "fails": [
+    "untaught: aeth"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "bu bron iddi ddisgyn achos iddi droi",
+   "known": "she almost fell because she turned",
+   "fails": [
+    "untaught: ddisgyn"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "lego_id": "S0280L03",
+ "seed": 280,
+ "belt": "Brown",
+ "target": "draw acw",
+ "known": "over there",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0298L04",
+  "target": "draw fanco"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1258L01B01",
+   "from": "S1258L01",
+   "target": "rhywun draw acw",
+   "known": "someone over there"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1258L01U01",
+   "from": "S1258L01",
+   "target": "wnes i gyfarfod rhywun draw acw neithiwr",
+   "known": "I met someone over there last night"
+  },
+  {
+   "id": "cym_nv2_for_eng:S1460L03B03",
+   "from": "S1460L03",
+   "target": "siop draw acw",
+   "known": "a shop over there"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "draw acw",
+   "known": "over there",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "mae o’n sefyll draw acw",
+   "known": "he’s standing over there",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
