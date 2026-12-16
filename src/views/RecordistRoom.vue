@@ -17,7 +17,7 @@
       <strong>Private browsing: your takes can be lost.</strong>
       <span>This browser wipes recordings when the tab closes. Open this link in a normal (not Private) window before you record.</span>
     </div>
-    <div class="safety-banner" :class="[safetyBanner.cls, { slim: phase === 'home' && (safetyBanner.cls === 'waiting' || safetyBanner.cls === 'done'), 'live-tall': phase === 'recording' && !queue.persistent.value }]" data-test="safety-banner">
+    <div v-if="!unsavedNow || unsavedNow.kind !== 'red'" class="safety-banner" :class="[safetyBanner.cls, { slim: phase === 'home' && (safetyBanner.cls === 'waiting' || safetyBanner.cls === 'done'), 'live-tall': phase === 'recording' && !queue.persistent.value }]" data-test="safety-banner">
       <strong :title="safetyBanner.detail">{{ safetyBanner.head }}</strong>
       <span>{{ safetyBanner.detail }}</span>
     </div>
