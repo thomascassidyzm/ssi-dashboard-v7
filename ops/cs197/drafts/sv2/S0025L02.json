@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0025L02",
+ "seed": 25,
+ "belt": "Orange",
+ "target": "os",
+ "known": "if",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0027L01",
+  "target": "os"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os galla i siarad Cymraeg",
+   "known": "I’m not sure if I can speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "os galla i siarad Cymraeg gyda ti",
+   "known": "if I can speak Welsh with you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os galla i ddweud rhywbeth yn Gymraeg",
+   "known": "if I can say something in Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os dw i’n moyn dysgu mwy",
+   "known": "if I want to learn more",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i drio, os galla i",
+   "known": "I’m going to try, if I can",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

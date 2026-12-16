@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0025L01",
+ "seed": 25,
+ "belt": "Orange",
+ "target": "alla i",
+ "known": "I can",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0026L01",
+  "target": "mi fedra i"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0027L01B02",
+   "from": "S0027L01",
+   "target": "alla i ddim dweud beth dw i’n moyn dweud eto",
+   "known": "I can’t say what I want to say yet"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0034L01B01",
+   "from": "S0034L01",
+   "target": "alla i ddim cofio beth dw i’n moyn dweud eto",
+   "known": "I can’t remember what I want to say yet"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "alla i siarad Cymraeg gyda ti",
+   "known": "I can speak Welsh with you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i ddweud rhywbeth yn Gymraeg",
+   "known": "I can say something in Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i drio siarad Cymraeg nawr",
+   "known": "I can try to speak Welsh now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

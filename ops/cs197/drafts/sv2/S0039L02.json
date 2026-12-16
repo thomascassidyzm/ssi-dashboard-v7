@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0039L02",
+ "seed": 39,
+ "belt": "Orange",
+ "target": "wythnos yn ôl",
+ "known": "a week ago",
+ "build": 6,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0042L02",
+  "target": "wythnos yn ôl"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau dysgu Cymraeg wythnos yn ôl",
+   "known": "you started to learn Welsh a week ago",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi anghofio be’ ddwedest ti wythnos yn ôl",
+   "known": "I’ve forgotten what you said a week ago",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n trio dweud rhywbeth wythnos yn ôl",
+   "known": "I was trying to say something a week ago",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau ymarfer siarad wythnos yn ôl",
+   "known": "you started to practise speaking a week ago",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnest ti ddechrau wythnos yn ôl",
+   "known": "you started a week ago",
+   "fails": [
+    "duplicate Welsh"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "lego_id": "S0006L03",
+ "seed": 6,
+ "belt": "White",
+ "target": "sut",
+ "known": "how",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0006L03",
+  "target": "sut"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0007L01B02",
+   "from": "S0007L01",
+   "target": "alla i ddim cofio sut i ymarfer",
+   "known": "I can’t remember how to practise"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0007L01B03",
+   "from": "S0007L01",
+   "target": "alla i ddim cofio sut i ymarfer siarad",
+   "known": "I can’t remember how to practise speaking"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0038L02U10",
+   "from": "S0038L02",
+   "target": "dw i’n trio dysgu sut i siarad Cymraeg",
+   "known": "I’m trying to learn how to speak Welsh"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn dysgu sut i siarad Cymraeg",
+   "known": "I want to learn how to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

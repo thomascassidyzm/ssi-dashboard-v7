@@ -1,0 +1,48 @@
+{
+ "lego_id": "S0016L01",
+ "seed": 16,
+ "belt": "Yellow",
+ "target": "dw i wedi anghofio",
+ "known": "I’ve forgotten",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0016L01",
+  "target": "dw i wedi anghofio"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0018L02U06",
+   "from": "S0018L02",
+   "target": "ond dw i wedi anghofio",
+   "known": "but I’ve forgotten"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0020L01U04",
+   "from": "S0020L01",
+   "target": "dw i wedi anghofio sut i ymarfer siarad",
+   "known": "I’ve forgotten how to practise speaking"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i wedi anghofio sut i ddweud beth dw i’n moyn dweud",
+   "known": "I’ve forgotten how to say what I want to say",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0016L01B05",
+    "target": "dw i wedi anghofio sut i ddeud beth dw i isio deud",
+    "known": "I’ve forgotten how to say what I want to say"
+   },
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

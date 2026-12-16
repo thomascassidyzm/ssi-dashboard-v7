@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0032L01",
+ "seed": 32,
+ "belt": "Orange",
+ "target": "ti angen",
+ "known": "you need",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0036L01",
+  "target": "ti angen"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0033L01B07",
+   "from": "S0033L01",
+   "target": "dw i ddim yn moyn stopo siarad, ond ti angen mynd",
+   "known": "I don’t want to stop talking, but you need to go"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0033L01U14",
+   "from": "S0033L01",
+   "target": "ti angen siarad Cymraeg",
+   "known": "you need to speak Welsh"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0034L01U16",
+   "from": "S0034L01",
+   "target": "ti angen ymarfer mwy",
+   "known": "you need to practise more"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0109L02U12",
+   "from": "S0109L02",
+   "target": "ti angen ymarfer siarad mwy",
+   "known": "you need to practise speaking more"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ti angen gwneud rhywbeth eto",
+   "known": "you need to do something again",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

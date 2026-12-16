@@ -1,0 +1,84 @@
+{
+ "lego_id": "S0030L02",
+ "seed": 30,
+ "belt": "Orange",
+ "target": "ti’n siarad hi",
+ "known": "you speak it",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0033L01",
+  "target": "ti’n siarad hi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os ti’n siarad hi",
+   "known": "I’m not sure if you speak it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "achos ti’n siarad hi nawr",
+   "known": "because you’re speaking it now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond ti’n siarad hi mwy nawr",
+   "known": "but you’re speaking it more now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "alla i ddim cofio os ti’n siarad hi",
+   "known": "I can’t remember if you speak it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os ti’n siarad hi, hoffen i siarad Cymraeg gyda ti",
+   "known": "if you speak it, I’d like to speak Welsh with you",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ti’n siarad hi’n dda iawn",
+   "known": "you speak it very well",
+   "fails": [
+    "does not contain the LEGO \"ti’n siarad hi\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ti’n siarad hi’n dda iawn nawr",
+   "known": "you speak it very well now",
+   "fails": [
+    "does not contain the LEGO \"ti’n siarad hi\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ond ti’n siarad hi’n dda",
+   "known": "but you speak it well",
+   "fails": [
+    "does not contain the LEGO \"ti’n siarad hi\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

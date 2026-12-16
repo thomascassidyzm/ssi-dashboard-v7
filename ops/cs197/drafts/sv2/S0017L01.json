@@ -1,0 +1,59 @@
+{
+ "lego_id": "S0017L01",
+ "seed": 17,
+ "belt": "Yellow",
+ "target": "dw i wedi bod yn dysgu",
+ "known": "I’ve been learning",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0017L01",
+  "target": "dw i wedi bod yn dysgu"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0020L01U03",
+   "from": "S0020L01",
+   "target": "dw i wedi anghofio beth dw i wedi bod yn dysgu",
+   "known": "I’ve forgotten what I’ve been learning"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn dysgu Cymraeg am fis",
+   "known": "I’ve been learning Welsh for a month",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "ond dw i wedi bod yn dysgu Cymraeg",
+   "known": "but I’ve been learning Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn dysgu sut i siarad Cymraeg",
+   "known": "I’ve been learning how to speak Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn dysgu beth i ddweud",
+   "known": "I’ve been learning what to say",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
