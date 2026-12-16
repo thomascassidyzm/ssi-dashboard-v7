@@ -44,11 +44,32 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bydd yn ofalus tro nesa’",
+   "known": "be careful next time",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wela i chdi tro nesa’",
+   "known": "I’ll see you next time",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"bydd yn ofalus tro nesa’\" = \"be careful next time\": duplicate Welsh; duplicate English",
+  "\"wela i chdi tro nesa’\" = \"I’ll see you next time\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

@@ -55,11 +55,31 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dylet ti deimlo’n hapus iawn",
+   "known": "you should feel very happy",
+   "fails": [
+    "does not contain the LEGO \"dylet ti deimlo\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl y dylet ti deimlo’n barod",
+   "known": "I think that you should feel ready",
+   "fails": [
+    "does not contain the LEGO \"dylet ti deimlo\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dylet ti deimlo’n hapus iawn\" = \"you should feel very happy\": does not contain the LEGO \"dylet ti deimlo\" as whole words",
+  "\"dw i’n meddwl y dylet ti deimlo’n barod\" = \"I think that you should feel ready\": does not contain the LEGO \"dylet ti deimlo\" as whole words"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

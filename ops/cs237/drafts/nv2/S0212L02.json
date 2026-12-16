@@ -41,6 +41,13 @@
    "known": "we should speak Welsh sometime",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dylen ni gael panad o de rhywben",
+   "known": "we should have a cup of tea sometime",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -67,9 +74,19 @@
    "fails": [
     "untaught: cerdded"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio mynd yno rhywben",
+   "known": "I want to go there sometime",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i isio mynd yno rhywben\" = \"I want to go there sometime\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

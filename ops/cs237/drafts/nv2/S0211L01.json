@@ -35,6 +35,20 @@
    "known": "I need to ask you",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i isio gofyn i ti am help",
+   "known": "I wanted to ask you for help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i angen gofyn i ti rywbeth",
+   "known": "I need to ask you something",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -45,9 +59,28 @@
    "fails": [
     "does not contain the LEGO \"gofyn i ti\" as whole words"
    ]
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n mynd i ofyn i ti",
+   "known": "I was going to ask you",
+   "fails": [
+    "does not contain the LEGO \"gofyn i ti\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae o isio gofyn i ti",
+   "known": "he wants to ask you",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"o’n i’n mynd i ofyn i ti\" = \"I was going to ask you\": does not contain the LEGO \"gofyn i ti\" as whole words",
+  "\"mae o isio gofyn i ti\" = \"he wants to ask you\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

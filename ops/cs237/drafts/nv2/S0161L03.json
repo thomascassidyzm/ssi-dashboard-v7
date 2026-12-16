@@ -38,6 +38,13 @@
    "known": "they learn fairly quickly, don’t they?",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn hapus iawn, tydyn nhw?",
+   "known": "they look very happy, don’t they?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -58,9 +65,19 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n edrych yn dda, tydyn nhw?",
+   "known": "they look good, don’t they?",
+   "fails": [
+    "no use slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"maen nhw’n edrych yn dda, tydyn nhw?\" = \"they look good, don’t they?\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

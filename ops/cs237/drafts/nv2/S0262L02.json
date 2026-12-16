@@ -51,10 +51,31 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn hawdd",
+   "known": "that isn’t easy",
+   "fails": [
+    "untaught: hawdd",
+    "already in the course or drafts (S0270L02B03): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "dydy hynna ddim yn wir",
+   "known": "that isn’t true",
+   "fails": [
+    "untaught: wir"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dydy hynna ddim yn hawdd\" = \"that isn’t easy\": untaught: hawdd; already in the course or drafts (S0270L02B03): reuse it as a move, or write a different phrase",
+  "\"dydy hynna ddim yn wir\" = \"that isn’t true\": untaught: wir"
+ ],
  "unfilled": {
-  "build": 0,
+  "build": 1,
   "use": 0
  },
  "cs237_removed": [

@@ -58,12 +58,32 @@
    "fails": [
     "untaught: dyma"
    ]
+  },
+  {
+   "role": "use",
+   "target": "ar yr ail ddiwrnod",
+   "known": "on the second day",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi blino ers ail ddiwrnod",
+   "known": "I’ve been tired since the second day",
+   "fails": [
+    "untaught: blino"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"ar yr ail ddiwrnod\" = \"on the second day\": duplicate Welsh; duplicate English",
+  "\"dw i wedi blino ers ail ddiwrnod\" = \"I’ve been tired since the second day\": untaught: blino"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

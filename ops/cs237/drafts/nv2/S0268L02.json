@@ -41,12 +41,40 @@
    "fails": [
     "untaught: gynno"
    ]
+  },
+  {
+   "role": "use",
+   "target": "mae gen ti galon mor garedig",
+   "known": "you’ve got such a kind heart",
+   "fails": [
+    "already in the course or drafts (S1478L02U02): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae ganddo fo galon mor garedig",
+   "known": "he has such a kind heart",
+   "fails": [
+    "untaught: ganddo"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gan dy fam galon mor garedig",
+   "known": "your mother has such a kind heart",
+   "fails": [
+    "untaught: gan"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"mae gen ti galon mor garedig\" = \"you’ve got such a kind heart\": already in the course or drafts (S1478L02U02): reuse it as a move, or write a different phrase",
+  "\"mae ganddo fo galon mor garedig\" = \"he has such a kind heart\": untaught: ganddo",
+  "\"mae gan dy fam galon mor garedig\" = \"your mother has such a kind heart\": untaught: gan"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 2
  },
  "cs237_removed": [
   {

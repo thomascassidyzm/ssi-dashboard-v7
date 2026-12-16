@@ -21,9 +21,28 @@
    "known": "can I get you something to drink?"
   }
  ],
- "drafts": [],
- "rejected": [],
- "lastFails": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ga i nôl rhywbeth i chi i fwyta?",
+   "known": "can I get you something to eat?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i nôl rhywbeth i chi i yfed?",
+   "known": "can I get you something to drink?",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ga i nôl rhywbeth i chi i yfed?\" = \"can I get you something to drink?\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

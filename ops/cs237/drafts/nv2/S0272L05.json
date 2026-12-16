@@ -77,12 +77,32 @@
    "fails": [
     "untaught: arna"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn licio y llygaid blin yma",
+   "known": "I don’t like these angry eyes",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pam y llygaid blin yma?",
+   "known": "why these angry eyes?",
+   "fails": [
+    "untaught: pam"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i ddim yn licio y llygaid blin yma\" = \"I don’t like these angry eyes\": duplicate Welsh; duplicate English",
+  "\"pam y llygaid blin yma?\" = \"why these angry eyes?\": untaught: pam"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

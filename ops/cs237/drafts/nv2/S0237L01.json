@@ -27,10 +27,28 @@
    "known": "I need to go as soon as possible",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gorffen mor fuan â phosib",
+   "known": "I want to finish as soon as possible",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ffonia fi mor fuan â phosib",
+   "known": "phone me as soon as possible",
+   "fails": [
+    "untaught: ffonia"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ffonia fi mor fuan â phosib\" = \"phone me as soon as possible\": untaught: ffonia"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

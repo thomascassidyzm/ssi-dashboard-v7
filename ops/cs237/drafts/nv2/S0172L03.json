@@ -24,6 +24,13 @@
    "known": "they want us to spend less time watching television",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ maen nhw isio i ni dreulio llai o amser",
+   "known": "I think that they want us to spend less time",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -34,9 +41,20 @@
    "fails": [
     "untaught: yma"
    ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw isio i ni dreulio llai o amser yn siarad",
+   "known": "they want us to spend less time talking",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"maen nhw isio i ni dreulio llai o amser yn siarad\" = \"they want us to spend less time talking\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

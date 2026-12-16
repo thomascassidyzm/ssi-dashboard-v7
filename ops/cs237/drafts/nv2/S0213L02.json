@@ -56,12 +56,31 @@
    "fails": [
     "does not contain the LEGO \"balch ohonot ti dy hun\" as whole words"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dylet ti fod yn falch ohonot ti dy hun",
+   "known": "you should be proud of yourself",
+   "fails": [
+    "does not contain the LEGO \"balch ohonot ti dy hun\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n falch ohonot ti dy hun?",
+   "known": "are you proud of yourself?",
+   "fails": [
+    "does not contain the LEGO \"balch ohonot ti dy hun\" as whole words"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dylet ti fod yn falch ohonot ti dy hun\" = \"you should be proud of yourself\": does not contain the LEGO \"balch ohonot ti dy hun\" as whole words",
+  "\"wyt ti’n falch ohonot ti dy hun?\" = \"are you proud of yourself?\": does not contain the LEGO \"balch ohonot ti dy hun\" as whole words"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

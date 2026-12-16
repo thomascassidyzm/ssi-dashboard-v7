@@ -38,10 +38,28 @@
    "known": "he goes out early in the morning",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n licio yfed panad o de yn gynnar yn y bore",
+   "known": "I like to drink a cup of tea early in the morning",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n codi yn gynnar yn y bore",
+   "known": "I get up early in the morning",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n codi yn gynnar yn y bore\" = \"I get up early in the morning\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

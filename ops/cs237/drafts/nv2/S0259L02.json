@@ -44,11 +44,31 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i wedi bod yno unwaith",
+   "known": "I’ve been there once",
+   "fails": [
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "gad i mi ddeud o unwaith",
+   "known": "let me say it once",
+   "fails": [
+    "untaught: gad"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wedi bod yno unwaith\" = \"I’ve been there once\": duplicate English",
+  "\"gad i mi ddeud o unwaith\" = \"let me say it once\": untaught: gad"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

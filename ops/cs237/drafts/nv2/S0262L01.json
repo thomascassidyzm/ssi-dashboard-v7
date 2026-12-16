@@ -74,12 +74,32 @@
    "fails": [
     "untaught: yna"
    ]
+  },
+  {
+   "role": "use",
+   "target": "ond mae’n fyd mawr",
+   "known": "but it’s a big world",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "wel, mae’n fyd mawr",
+   "known": "well, it’s a big world",
+   "fails": [
+    "untaught: wel"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"ond mae’n fyd mawr\" = \"but it’s a big world\": duplicate Welsh; duplicate English",
+  "\"wel, mae’n fyd mawr\" = \"well, it’s a big world\": untaught: wel"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

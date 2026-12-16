@@ -17,6 +17,13 @@
    "known": "I read more these days",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni ddim yn mynd allan yn aml y dyddiau hyn",
+   "known": "we don’t go out often these days",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -35,9 +42,19 @@
    "fails": [
     "untaught: brysur"
    ]
+  },
+  {
+   "role": "use",
+   "target": "be’ wyt ti’n gwneud y dyddiau hyn?",
+   "known": "what are you doing these days?",
+   "fails": [
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"be’ wyt ti’n gwneud y dyddiau hyn?\" = \"what are you doing these days?\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -39,10 +39,28 @@
    "known": "if I knew, I’d tell you",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "byddwn i’n deu’ ’tho ti os o’n i’n gwybod",
+   "known": "I’d tell you if I knew",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "byddwn i’n deu’ ’tho ti yfory",
+   "known": "I’d tell you tomorrow",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"byddwn i’n deu’ ’tho ti yfory\" = \"I’d tell you tomorrow\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

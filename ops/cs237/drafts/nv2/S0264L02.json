@@ -34,6 +34,20 @@
    "known": "a problem with the hotel",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "does dim problem",
+   "known": "there’s no problem",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn gweld problem",
+   "known": "I don’t see a problem",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -44,9 +58,28 @@
    "fails": [
     "does not contain the LEGO \"problem\" as whole words"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dim problem",
+   "known": "no problem",
+   "fails": [
+    "already in the course or drafts (LEGO S1141L01): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gynnon ni broblem",
+   "known": "we’ve got a problem",
+   "fails": [
+    "does not contain the LEGO \"problem\" as whole words"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dim problem\" = \"no problem\": already in the course or drafts (LEGO S1141L01): reuse it as a move, or write a different phrase",
+  "\"mae gynnon ni broblem\" = \"we’ve got a problem\": does not contain the LEGO \"problem\" as whole words"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

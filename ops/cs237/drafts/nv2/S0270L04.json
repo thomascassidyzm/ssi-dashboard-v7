@@ -41,6 +41,13 @@
    "known": "I’m meant to be in town",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dan ni i fod yn barod",
+   "known": "we’re meant to be ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,9 +58,19 @@
    "fails": [
     "untaught: yma"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dw i i fod yn y gwaith",
+   "known": "I’m meant to be at work",
+   "fails": [
+    "untaught: gwaith"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dw i i fod yn y gwaith\" = \"I’m meant to be at work\": untaught: gwaith"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

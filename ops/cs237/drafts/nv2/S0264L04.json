@@ -43,11 +43,33 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio gwybod y ffeithiau",
+   "known": "I want to know the facts",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dyna’r ffeithiau",
+   "known": "those are the facts",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i isio gwybod y ffeithiau\" = \"I want to know the facts\": duplicate Welsh; duplicate English",
+  "\"dyna’r ffeithiau\" = \"those are the facts\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

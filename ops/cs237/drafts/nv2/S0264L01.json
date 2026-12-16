@@ -21,7 +21,22 @@
    "known": "she wants part of the hotel"
   }
  ],
- "drafts": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio prynu rhan o’r siop",
+   "known": "I want to buy part of the shop",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dim ond rhan o’r gwesty",
+   "known": "only part of the hotel",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
  "rejected": [
   {
    "role": "use",
@@ -47,9 +62,28 @@
     "duplicate Welsh",
     "duplicate English"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dyna ran o’r broblem",
+   "known": "that’s part of the problem",
+   "fails": [
+    "does not contain the LEGO \"rhan o’r\" as whole words"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "rhan o’r ffeithiau",
+   "known": "part of the facts",
+   "fails": [
+    "already in the course or drafts (S1472L04B04): reuse it as a move, or write a different phrase"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dyna ran o’r broblem\" = \"that’s part of the problem\": does not contain the LEGO \"rhan o’r\" as whole words",
+  "\"rhan o’r ffeithiau\" = \"part of the facts\": already in the course or drafts (S1472L04B04): reuse it as a move, or write a different phrase"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

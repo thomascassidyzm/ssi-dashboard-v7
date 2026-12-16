@@ -41,10 +41,29 @@
    "known": "that’s what I meant",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "be’ mae hynna’n golygu i ni?",
+   "known": "what does that mean for us?",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn gwybod be’ mae o’n golygu",
+   "known": "I don’t know what it means",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i ddim yn gwybod be’ mae o’n golygu\" = \"I don’t know what it means\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

@@ -42,10 +42,28 @@
    "known": "be careful with the children",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "bydd yn ofalus yfory",
+   "known": "be careful tomorrow",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "bydd yn ofalus, os gwelwch yn dda",
+   "known": "be careful, please",
+   "fails": [
+    "untaught: gwelwch"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"bydd yn ofalus, os gwelwch yn dda\" = \"be careful, please\": untaught: gwelwch"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

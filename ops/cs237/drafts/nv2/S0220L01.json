@@ -20,10 +20,28 @@
    "known": "I’m always happy with you",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wastad yn hapus ar y penwythnos",
+   "known": "I’m always happy at the weekend",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i wastad yn hapus i siarad Cymraeg",
+   "known": "I’m always happy to speak Welsh",
+   "fails": [
+    "already in the course or drafts (seed 220): reuse it as a move, or write a different phrase"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i wastad yn hapus i siarad Cymraeg\" = \"I’m always happy to speak Welsh\": already in the course or drafts (seed 220): reuse it as a move, or write a different phrase"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

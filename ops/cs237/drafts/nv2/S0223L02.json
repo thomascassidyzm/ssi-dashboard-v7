@@ -43,11 +43,32 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna",
+   "known": "I wouldn’t do that",
+   "fails": [
+    "already in the course or drafts (LEGO S0223L02): reuse it as a move, or write a different phrase"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn gwneud hynna heddiw",
+   "known": "I wouldn’t do that today",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fyddwn i ddim yn gwneud hynna\" = \"I wouldn’t do that\": already in the course or drafts (LEGO S0223L02): reuse it as a move, or write a different phrase",
+  "\"fyddwn i ddim yn gwneud hynna heddiw\" = \"I wouldn’t do that today\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

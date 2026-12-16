@@ -31,10 +31,29 @@
    "known": "we didn’t know what to say",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "doeddan ni ddim yn gwybod bo’ chi’n dod",
+   "known": "we didn’t know that you were coming",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "doeddan ni ddim yn gwybod be’ i ddeud",
+   "known": "we didn’t know what to say",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"doeddan ni ddim yn gwybod be’ i ddeud\" = \"we didn’t know what to say\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

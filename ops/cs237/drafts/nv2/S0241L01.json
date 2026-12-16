@@ -33,11 +33,33 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dyna be’ ddudest ti ddoe",
+   "known": "that’s what you said yesterday",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ond dyna be’ ddudest ti",
+   "known": "but that’s what you said",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dyna be’ ddudest ti ddoe\" = \"that’s what you said yesterday\": duplicate Welsh; duplicate English",
+  "\"ond dyna be’ ddudest ti\" = \"but that’s what you said\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {

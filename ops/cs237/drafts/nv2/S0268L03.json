@@ -41,6 +41,13 @@
    "known": "it’s the least we should do",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf dw i angen",
+   "known": "it’s the least I need",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -51,9 +58,19 @@
    "fails": [
     "untaught: wel"
    ]
+  },
+  {
+   "role": "use",
+   "target": "dyna’r lleiaf medra i wneud",
+   "known": "it’s the least I can do",
+   "fails": [
+    "duplicate English"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"dyna’r lleiaf medra i wneud\" = \"it’s the least I can do\": duplicate English"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

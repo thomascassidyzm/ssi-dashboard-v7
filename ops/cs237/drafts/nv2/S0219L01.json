@@ -42,10 +42,28 @@
     "known": "don’t try to learn everything"
    },
    "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "paid trio gwneud popeth",
+   "known": "don’t try to do everything",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "paid trio deud hynna",
+   "known": "don’t try to say that",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"paid trio deud hynna\" = \"don’t try to say that\": no use slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

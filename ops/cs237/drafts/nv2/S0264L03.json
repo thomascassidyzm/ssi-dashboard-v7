@@ -52,6 +52,13 @@
    "known": "I think that we aren’t ready",
    "adapted_from_south": null,
    "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "nad ydan ni ddim yn barod",
+   "known": "that we aren’t ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
   }
  ],
  "rejected": [
@@ -62,9 +69,19 @@
    "fails": [
     "untaught: deall"
    ]
+  },
+  {
+   "role": "build",
+   "target": "nad ydan ni ddim isio",
+   "known": "that we don’t want",
+   "fails": [
+    "no build slot left"
+   ]
   }
  ],
- "lastFails": [],
+ "lastFails": [
+  "\"nad ydan ni ddim isio\" = \"that we don’t want\": no build slot left"
+ ],
  "unfilled": {
   "build": 0,
   "use": 0

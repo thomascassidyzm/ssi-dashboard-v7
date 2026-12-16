@@ -56,11 +56,33 @@
    "english_has_clip": false
   }
  ],
- "rejected": [],
- "lastFails": [],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ga i banad o de, os gwelwch yn dda?",
+   "known": "can I have a cup of tea, please?",
+   "fails": [
+    "does not contain the LEGO \"panad o de\" as whole words",
+    "untaught: gwelwch"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i angen panad o de",
+   "known": "I need a cup of tea",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ga i banad o de, os gwelwch yn dda?\" = \"can I have a cup of tea, please?\": does not contain the LEGO \"panad o de\" as whole words; untaught: gwelwch",
+  "\"dw i angen panad o de\" = \"I need a cup of tea\": duplicate Welsh; duplicate English"
+ ],
  "unfilled": {
   "build": 0,
-  "use": 0
+  "use": 1
  },
  "cs237_removed": [
   {
