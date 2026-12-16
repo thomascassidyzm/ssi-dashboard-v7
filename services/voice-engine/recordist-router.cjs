@@ -2656,7 +2656,6 @@ module.exports = function createRecordistRouter({
   router.post('/voice/:voiceId/take', async (req, res) => {
     // Said on every answer, refusals included, so a booth hears "1" on its very next reply.
     uploadSetting.advertise(res)
-    if (typeof res.set === 'function') res.set('X-Raw-First', '1') // cs #448: this server writes the raw copy before any check
     // A take saved but far below this speaker's usual (cs #13·AO, take-quality-drift.cjs) carries the
     // flag on its answer, whichever kind of line it was: every kind answers with the take's rawKey.
     const sendJson = res.json.bind(res)
@@ -2739,7 +2738,6 @@ module.exports = function createRecordistRouter({
         logger.error(`[RawIntake] RAW WRITE FAILED voice=${req.params.voiceId} line=${lineId}: ${rawErr.message} — 503, the booth keeps the take`)
         return res.status(503).json({ error: 'The server could not save a copy of this take just now, so it is still on your device and will be sent again.', reason: 'raw_write_failed', retryable: true })
       }
-      if (typeof res.set === 'function') res.set('X-Raw-Intake', intake.rawKey)
       req.boothMarks('raw')
 
       // STORE, NEVER REFUSE (cs #503): from here on the bytes are in hand, so a lasting 4xx verdict parks the
