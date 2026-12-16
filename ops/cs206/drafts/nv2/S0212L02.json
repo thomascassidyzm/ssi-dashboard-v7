@@ -1,0 +1,88 @@
+{
+ "lego_id": "S0212L02",
+ "seed": 212,
+ "belt": "Purple",
+ "target": "rhywben",
+ "known": "sometime",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0220L02",
+  "target": "rhywbryd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dylen ni gyfarfod rhywben",
+   "known": "we should meet sometime",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i di rhywben",
+   "known": "I’ll see you sometime",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio darllen y llyfr ’na rhywben",
+   "known": "I want to read that book sometime",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "rhywben",
+   "known": "sometime",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "rhywbryd",
+    "known": "sometime"
+   },
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dylen ni siarad Cymraeg rhywben",
+   "known": "we should speak Welsh sometime",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "awn ni i’r dref rhywben?",
+   "known": "shall we go into town sometime?",
+   "fails": [
+    "untaught: awn dref"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio mynd i mewn i’r dref rhywben",
+   "known": "I want to go into town sometime",
+   "fails": [
+    "untaught: dref"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i isio cerdded efo chdi rhywben",
+   "known": "I want to walk with you sometime",
+   "fails": [
+    "untaught: cerdded"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

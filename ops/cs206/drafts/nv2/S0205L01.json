@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0205L01",
+ "seed": 205,
+ "belt": "Purple",
+ "target": "ga i nôl rhywbeth i chi?",
+ "known": "can I get you something?",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0213L01",
+  "target": "ga i nôl rhywbeth i chi?"
+ },
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S0257L02U27",
+   "from": "S0257L02",
+   "target": "ga i nôl rhywbeth i chi yfed?",
+   "known": "can I get you something to drink?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ga i nôl rhywbeth i chi?",
+   "known": "can I get you something?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ga i nôl rhywbeth i chi?",
+    "known": "can I get you something?"
+   },
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "lego_id": "S0215L01",
+ "seed": 215,
+ "belt": "Purple",
+ "target": "cymryd gormod",
+ "known": "to take too much",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": null,
+ "moves": [
+  {
+   "id": "cym_nv2_for_eng:S1027L02B01",
+   "from": "S1027L02",
+   "target": "cymryd gormod",
+   "known": "to take too much"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid cymryd gormod",
+   "known": "don’t take too much",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dylet ti ddim cymryd gormod",
+   "known": "you shouldn’t take too much",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i ddim isio cymryd gormod",
+   "known": "I don’t want to take too much",
+   "fails": [
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

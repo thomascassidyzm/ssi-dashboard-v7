@@ -1,0 +1,60 @@
+{
+ "lego_id": "S0217L01",
+ "seed": 217,
+ "belt": "Purple",
+ "target": "ti’n cerdded",
+ "known": "you walk",
+ "build": 6,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0229L01",
+  "target": "ti’n cerdded"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "ti’n cerdded efo fi",
+   "known": "you walk with me",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n cerdded mor gyflym",
+   "known": "you walk so quickly",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n cerdded yn aml",
+   "known": "you walk often",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ti’n cerdded yn aml",
+    "known": "you walk often"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n cerdded i’r ysgol",
+   "known": "you walk to school",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ti’n cerdded i’r ysgol",
+    "known": "you walk to school"
+   },
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
