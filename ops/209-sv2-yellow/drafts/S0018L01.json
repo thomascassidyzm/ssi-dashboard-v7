@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0018L01",
+ "seed": 18,
+ "belt": "Yellow",
+ "target": "dw i wedi bod yn siarad",
+ "known": "I’ve been speaking",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0018L01",
+  "target": "dw i wedi bod yn siarad"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad Cymraeg am biti mis nawr",
+   "known": "I’ve been speaking Welsh for about a month now",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad Cymraeg am biti mis",
+   "known": "I’ve been speaking Welsh for about a month",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad am biti mis",
+   "known": "I’ve been speaking for about a month",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad Cymraeg am fis nawr",
+   "known": "I’ve been speaking Welsh for a month now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond dw i wedi bod yn siarad Cymraeg am biti mis nawr",
+   "known": "but I’ve been speaking Welsh for about a month now",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "a dw i wedi bod yn siarad Cymraeg am fis",
+   "known": "and I’ve been speaking Welsh for a month",
+   "fails": [
+    "untaught: a"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

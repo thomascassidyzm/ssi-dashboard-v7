@@ -1,0 +1,4 @@
+cs #209 (Aran 2026-12-16; Deborah accepted all 54 at 09:29Z): South Yellow full build, ONE edit event 43d7ebaf-e3f0-47f0-8ab3-5e901f96a0ae (60 ops): 53 applied, 1 refused as a duplicate.
+S0014L01M4 NOT applied: S0034L01B04 "dw i wedi dechrau dysgu" has the same Welsh as S0014L01M3 (S0024L01B02, applied) — the #179/#197 double-move bug, still in cs/197's S0014L01.json (unchanged since 712d0e187). The tool now refuses a second move of the same source or the same Welsh.
+So S0014L01 is 9 build + 4 use (one use short). Pins (booth-pins-sv2-fullbuild.json belt Yellow): Dan 29, Eleri 29, Aran 27.
+Undo: POST /api/production/cym_sv2_for_eng/edit-batch {"undo_file":"2026-12-16T09-41-50-379Z-43d7ebaf-e3f0-47f0-8ab3-5e901f96a0ae.json","apply":true} (copy: cym_sv2_for_eng.undo.json); then delete belts.Yellow from the pins file.

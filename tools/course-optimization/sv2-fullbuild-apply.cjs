@@ -75,7 +75,8 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
   const clips = clipIndex([sv2, nv2].filter(Boolean));
   const M = new Map(marks.map((m) => [m.id, m]));
   const items = itemsOf(recs);
-  const ops = [], problems = [], notes = [], pins = [], skipped = [], applied = [];
+  const ops = [], problems = [], notes = [], pins = [], skipped = [], applied = [], duplicates = [];
+  const movedSrc = new Map(); // source phrase id -> item that moved it (cs #179/#197 bug: one Welsh phrase moved twice into S0014L01)
   const nextPos = new Map(), nextN = new Map(), basketKnown = new Map(), basketTarget = new Map(), deltas = new Map();
   const basket = (id) => phrases.filter((q) => q._lego === id);
   const seed = (id) => {
@@ -105,6 +106,9 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
       // The live gate is the Welsh side (checkWordContainment); English not containing the LEGO's English is reported, not refused (the reviewer saw it).
       if (!contains(p.target_text, to.target_text)) { problems.push(`${it.id}: ${sid(p.id)} does not contain ${to.lego_id}`); continue; }
       if (!contains(p.known_text, to.known_text)) notes.push(`${it.id} WARN English "${p.known_text}" does not contain "${to.known_text}" (Welsh does; reviewer accepted)`);
+      // Apply a move once: the same source row, or a second row with the same Welsh, is reported and skipped, never inserted twice.
+      if (movedSrc.has(p.id)) { duplicates.push(`${it.id}: ${sid(p.id)} already moved by ${movedSrc.get(p.id)}`); continue; }
+      if (basketTarget.get(to.lego_id).has(norm(p.target_text))) { duplicates.push(`${it.id}: Welsh "${p.target_text}" (${sid(p.id)}) already in ${to.lego_id}'s basket — not moved`); continue; }
       if (basketKnown.get(to.lego_id).has(norm(p.known_text))) { problems.push(`${it.id}: English already in ${to.lego_id}'s basket`); continue; }
       const { newId, pos } = take(to.lego_id, 'U');
       const dec = dz.decomposeAnchored(p.target_text, vocab, anchor, COURSE);
@@ -116,6 +120,7 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
       else { problems.push(`${it.id}: decomposer could not tile ${sid(p.id)} under ${to.lego_id} (${dec && dec.kind})`); continue; }
       ops.push({ op: 'phrase.insert', row });
       ops.push({ op: 'phrase.delete', phrase_id: p.id, expect: { known_text: p.known_text, target_text: p.target_text } });
+      movedSrc.set(p.id, it.id); basketTarget.get(to.lego_id).add(norm(p.target_text));
       basketKnown.get(to.lego_id).add(norm(p.known_text)); bump(to.lego_id, 'use', 1); bump(p._lego, p.phrase_role, -1);
       applied.push({ item: it.id, kind: 'move', from: sid(p.id), id: newId, role: 'use', known: p.known_text, target: p.target_text });
       notes.push(`${it.id} MOVE ${sid(p.id)} (${p.phrase_role}) -> ${newId} use: ${p.known_text} | ${p.target_text}`);
@@ -151,7 +156,7 @@ function plan({ recs, marks, sv2, nv2, job = '209' }, dz = require('../../servic
     const b = basket(id), cnt = (r) => b.filter((q) => q.phrase_role === r).length;
     notes.push(`${id}: build ${cnt('build')} -> ${cnt('build') + d.build}, use ${cnt('use')} -> ${cnt('use') + d.use}`);
   }
-  return { ops, problems, notes, pins, skipped, applied, items: items.length };
+  return { ops, problems, notes, pins, skipped, applied, duplicates, items: items.length };
 }
 
 /** Per-LEGO counts for a belt's NEW LEGOs, strict 3 build + 5 use, plus the course builder's checkBuildUsePhrases verdict. */
@@ -180,9 +185,10 @@ async function main() {
   console.log(`${a.belt}: ${p.items} items, ${p.applied.length} to apply, ${p.skipped.length} skipped, ${p.pins.length} pins, ${p.ops.length} ops`);
   for (const n of p.notes) console.log('  ', n);
   for (const s of p.skipped) console.log('   skip', s);
+  for (const d of p.duplicates) console.log('   DUPLICATE (not applied)', d);
   if (p.problems.length) { console.log('STOP:', p.problems); process.exitCode = 1; return; }
   fs.mkdirSync(a.out, { recursive: true });
-  fs.writeFileSync(path.join(a.out, 'plan.json'), JSON.stringify({ belt: a.belt, applied: p.applied, skipped: p.skipped, pins: p.pins, ops: p.ops }, null, 1));
+  fs.writeFileSync(path.join(a.out, 'plan.json'), JSON.stringify({ belt: a.belt, applied: p.applied, skipped: p.skipped, duplicates: p.duplicates, pins: p.pins, ops: p.ops }, null, 1));
   const AGENT = `sv2-fullbuild-apply ${a.belt} (cs #${job})`;
   const post = async (body) => {
     for (let i = 0; ; i++) {
