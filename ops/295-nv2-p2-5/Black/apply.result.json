@@ -1,0 +1,2262 @@
+{
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1478L02U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1478,
+    "lego_index": 2,
+    "known_text": "I’ve never met someone with such a kind heart",
+    "target_text": "dw i erioed ’di cyfarfod rhywun efo calon mor garedig",
+    "position": 8,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "dw",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " erioed",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ’di",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1018L02",
+      "target": " cyfarfod",
+      "known": "to meet",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0073L02",
+      "target": " rhywun",
+      "known": "someone",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " efo",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1478L02",
+      "target": " calon mor garedig",
+      "known": "such a kind heart",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S1018L02",
+     "S0073L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1478L02U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1478L02U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1478,
+    "lego_index": 2,
+    "known_text": "it isn’t easy to find such a kind heart",
+    "target_text": "dydy hi ddim yn hawdd ffeindio calon mor garedig",
+    "position": 9,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0270L03",
+      "target": "dydy hi ddim",
+      "known": "it’s not",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " yn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0270L02",
+      "target": " hawdd",
+      "known": "easy",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0190L02",
+      "target": " ffeindio",
+      "known": "to find",
+      "isGhost": false
+     },
+     {
+      "legoId": "S1478L02",
+      "target": " calon mor garedig",
+      "known": "such a kind heart",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0270L03",
+     "S0270L02",
+     "S0190L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1478L02U2",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1496L04U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1496,
+    "lego_index": 4,
+    "known_text": "it doesn’t matter",
+    "target_text": "dydy o ddim yn cyfri’",
+    "position": 8,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "dydy",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " o",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddim",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1496L04",
+      "target": " yn cyfri’",
+      "known": "matters",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1496L04U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1496L04U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1496,
+    "lego_index": 4,
+    "known_text": "everything matters",
+    "target_text": "mae pob dim yn cyfri’",
+    "position": 9,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "mae",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " pob",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " dim",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1496L04",
+      "target": " yn cyfri’",
+      "known": "matters",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1496L04U2",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1497L02U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1497,
+    "lego_index": 2,
+    "known_text": "it sounds as though you need to sleep",
+    "target_text": "mae’n swnio fel bod angen i ti gysgu",
+    "position": 10,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0030L01",
+      "target": "mae’n",
+      "known": "it is",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " swnio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1497L02",
+      "target": " fel bod angen i ti",
+      "known": "as though you need",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " gysgu",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0030L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1497L02U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1502L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1502,
+    "lego_index": 1,
+    "known_text": "she almost missed the train",
+    "target_text": "bu bron iddi golli’r trên",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1502L01",
+      "target": "bu bron iddi",
+      "known": "she almost",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " golli’r",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " trên",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1502L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1502L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1502,
+    "lego_index": 1,
+    "known_text": "she almost forgot the keys",
+    "target_text": "bu bron iddi anghofio’r goriadau",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1502L01",
+      "target": "bu bron iddi",
+      "known": "she almost",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " anghofio’r",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0291L07",
+      "target": " goriadau",
+      "known": "keys",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0291L07"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1502L01U2",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1640L01U06",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1640,
+    "lego_index": 1,
+    "known_text": "no, it’s the red one",
+    "target_text": "na, yr un coch ydy o",
+    "position": 12,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0272L03",
+      "target": "na",
+      "known": "than",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": ",",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1640L01",
+      "target": " yr un coch ydy o",
+      "known": "it’s the red one",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0272L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1640L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1643L01B04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1643,
+    "lego_index": 1,
+    "known_text": "excuse me, do you want a cuppa?",
+    "target_text": "esgusodwch fi, dach chi isio panad?",
+    "position": 12,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1643L01",
+      "target": "esgusodwch fi, dach chi isio",
+      "known": "excuse me, do you want?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " panad?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1643L01B1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1643L01U06",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1643,
+    "lego_index": 1,
+    "known_text": "excuse me, do you want to sit?",
+    "target_text": "esgusodwch fi, dach chi isio eistedd?",
+    "position": 13,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1643L01",
+      "target": "esgusodwch fi, dach chi isio",
+      "known": "excuse me, do you want?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0282L03",
+      "target": " eistedd",
+      "known": "to sit",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0282L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1643L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1643L01U07",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1643,
+    "lego_index": 1,
+    "known_text": "excuse me, do you want help?",
+    "target_text": "esgusodwch fi, dach chi isio help?",
+    "position": 14,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1643L01",
+      "target": "esgusodwch fi, dach chi isio",
+      "known": "excuse me, do you want?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " help?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1643L01U2",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1644L01U07",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1644,
+    "lego_index": 1,
+    "known_text": "excuse me, could you say that slowly?",
+    "target_text": "esgusodwch fi, fedrwch chi ddeud hynna yn araf?",
+    "position": 14,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1644L01",
+      "target": "esgusodwch fi, fedrwch chi ddeud hynna",
+      "known": "excuse me, could you say that?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0047L02",
+      "target": " yn araf",
+      "known": "slowly",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0047L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1644L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1644L01U08",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1644,
+    "lego_index": 1,
+    "known_text": "excuse me, could you say that in Welsh?",
+    "target_text": "esgusodwch fi, fedrwch chi ddeud hynna yn Gymraeg?",
+    "position": 15,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1644L01",
+      "target": "esgusodwch fi, fedrwch chi ddeud hynna",
+      "known": "excuse me, could you say that?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " yn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " Gymraeg?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1644L01U2",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1644L01U09",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1644,
+    "lego_index": 1,
+    "known_text": "excuse me, could you say that again, slowly?",
+    "target_text": "esgusodwch fi, fedrwch chi ddeud hynna eto, yn araf?",
+    "position": 16,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1644L01",
+      "target": "esgusodwch fi, fedrwch chi ddeud hynna",
+      "known": "excuse me, could you say that?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " eto,",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0047L02",
+      "target": " yn araf",
+      "known": "slowly",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0047L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1644L01U3",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1646L01U07",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1646,
+    "lego_index": 1,
+    "known_text": "excuse me, are you doing something tonight?",
+    "target_text": "esgusodwch fi, dach chi’n gwneud rhywbeth heno?",
+    "position": 14,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1646L01",
+      "target": "esgusodwch fi, dach chi’n gwneud rhywbeth",
+      "known": "excuse me, are you doing something?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0089L02",
+      "target": " heno",
+      "known": "tonight",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0089L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1646L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1647L01U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1647,
+    "lego_index": 1,
+    "known_text": "excuse me, do you speak Welsh? I’m learning",
+    "target_text": "esgusodwch fi, dach chi’n siarad Cymraeg? dw i’n dysgu",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1647L01",
+      "target": "esgusodwch fi, dach chi’n siarad Cymraeg?",
+      "known": "excuse me, do you speak Welsh?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " dw",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0002L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1647L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1647L01U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1647,
+    "lego_index": 1,
+    "known_text": "excuse me, do you speak Welsh at all?",
+    "target_text": "esgusodwch fi, dach chi’n siarad Cymraeg o gwbl?",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1647L01",
+      "target": "esgusodwch fi, dach chi’n siarad Cymraeg",
+      "known": "excuse me, do you speak Welsh?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S1191L01",
+      "target": " o gwbl",
+      "known": "at all",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S1191L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1647L01U2",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1647L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1647,
+    "lego_index": 1,
+    "known_text": "excuse me, do you speak Welsh here?",
+    "target_text": "esgusodwch fi, dach chi’n siarad Cymraeg yn fan hyn?",
+    "position": 11,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 9,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1647L01",
+      "target": "esgusodwch fi, dach chi’n siarad Cymraeg",
+      "known": "excuse me, do you speak Welsh?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0298L04",
+      "target": " yn fan hyn",
+      "known": "here",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0298L04"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1647L01U3",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1647L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1647,
+    "lego_index": 1,
+    "known_text": "excuse me, do you speak Welsh? I’m trying to learn",
+    "target_text": "esgusodwch fi, dach chi’n siarad Cymraeg? dw i’n trio dysgu",
+    "position": 12,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1647L01",
+      "target": "esgusodwch fi, dach chi’n siarad Cymraeg?",
+      "known": "excuse me, do you speak Welsh?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0002L02",
+      "target": " dw i’n trio",
+      "known": "I’m trying",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0002L02",
+     "S0002L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1647L01U4",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1648L01U06",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1648,
+    "lego_index": 1,
+    "known_text": "excuse me, what did you say? I didn’t hear",
+    "target_text": "esgusodwch fi, be’ ddudoch chi? do’n i ddim yn clywed",
+    "position": 13,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1648L01",
+      "target": "esgusodwch fi, be’ ddudoch chi?",
+      "known": "excuse me, what did you say?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0057L02",
+      "target": " do’n i ddim",
+      "known": "I didn’t",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " yn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S1103L01",
+      "target": " clywed",
+      "known": "to hear",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0057L02",
+     "S1103L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1648L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1649L01U07",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1649,
+    "lego_index": 1,
+    "known_text": "excuse me, are you ready to go?",
+    "target_text": "esgusodwch fi, dach chi’n barod i fynd?",
+    "position": 13,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1649L01",
+      "target": "esgusodwch fi, dach chi’n barod",
+      "known": "excuse me, are you ready?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " fynd?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1649L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1653L01B04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1653,
+    "lego_index": 1,
+    "known_text": "excuse me, do you mind if I sit here?",
+    "target_text": "esgusodwch fi, oes ots gynnoch chi os dw i’n eistedd yn fan hyn?",
+    "position": 6,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 13,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1653L01",
+      "target": "esgusodwch fi, oes ots gynnoch chi",
+      "known": "excuse me, do you mind?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0027L01",
+      "target": " os",
+      "known": "if",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " dw",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0282L03",
+      "target": " eistedd",
+      "known": "to sit",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0298L04",
+      "target": " yn fan hyn",
+      "known": "here",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0027L01",
+     "S0282L03",
+     "S0298L04"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1653L01B1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1653L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1653,
+    "lego_index": 1,
+    "known_text": "excuse me, do you mind if I open the window?",
+    "target_text": "esgusodwch fi, oes ots gynnoch chi os dw i’n agor y ffenest?",
+    "position": 7,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 12,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1653L01",
+      "target": "esgusodwch fi, oes ots gynnoch chi",
+      "known": "excuse me, do you mind?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0027L01",
+      "target": " os",
+      "known": "if",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " dw",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0281L03",
+      "target": " agor",
+      "known": "open",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " y",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0281L06",
+      "target": " ffenest",
+      "known": "window",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0027L01",
+     "S0281L03",
+     "S0281L06"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1653L01U1",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1653L01U02",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1653,
+    "lego_index": 1,
+    "known_text": "excuse me, do you mind waiting a minute?",
+    "target_text": "esgusodwch fi, oes ots gynnoch chi aros munud?",
+    "position": 8,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1653L01",
+      "target": "esgusodwch fi, oes ots gynnoch chi",
+      "known": "excuse me, do you mind?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " aros",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0300L03",
+      "target": " munud",
+      "known": "a minute",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0300L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1653L01U2",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1653L01U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1653,
+    "lego_index": 1,
+    "known_text": "excuse me, do you mind moving?",
+    "target_text": "esgusodwch fi, oes ots gynnoch chi symud?",
+    "position": 9,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1653L01",
+      "target": "esgusodwch fi, oes ots gynnoch chi",
+      "known": "excuse me, do you mind?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0287L06",
+      "target": " symud",
+      "known": "move",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0287L06"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1653L01U3",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1653L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1653,
+    "lego_index": 1,
+    "known_text": "excuse me, do you mind if I ask something?",
+    "target_text": "esgusodwch fi, oes ots gynnoch chi os dw i’n gofyn rhywbeth?",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 11,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1653L01",
+      "target": "esgusodwch fi, oes ots gynnoch chi",
+      "known": "excuse me, do you mind?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0027L01",
+      "target": " os",
+      "known": "if",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " dw",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " gofyn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0009L02",
+      "target": " rhywbeth",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0027L01",
+     "S0009L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1653L01U4",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1653L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1653,
+    "lego_index": 1,
+    "known_text": "excuse me, do you mind speaking Welsh with me?",
+    "target_text": "esgusodwch fi, oes ots gynnoch chi siarad Cymraeg efo fi?",
+    "position": 11,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1653L01",
+      "target": "esgusodwch fi, oes ots gynnoch chi",
+      "known": "excuse me, do you mind?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0055L01",
+      "target": " efo fi",
+      "known": "with me",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L02",
+     "S0001L03",
+     "S0055L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1653L01U5",
+     "job": "295"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S1653L01B05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 1653,
+    "lego_index": 1,
+    "known_text": "excuse me, do you mind if I wait?",
+    "target_text": "esgusodwch fi, oes ots gynnoch chi os dw i’n aros?",
+    "position": 12,
+    "lego_position": "start",
+    "phrase_role": "build",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 10,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S1653L01",
+      "target": "esgusodwch fi, oes ots gynnoch chi",
+      "known": "excuse me, do you mind?",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0027L01",
+      "target": " os",
+      "known": "if",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " dw",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " i’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " aros?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0027L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #295)",
+     "review_item": "S1653L01B2",
+     "job": "295"
+    }
+   }
+  }
+ ],
+ "result": {
+  "status": 200,
+  "body": {
+   "ok": true,
+   "dryRun": false,
+   "applied": true,
+   "event_id": "ba4c62e2-43f4-40c7-a147-966150fd2f0b",
+   "results": [
+    {
+     "index": 0,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1478L02U03"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1478L02U03",
+      "seed_number": 1478,
+      "lego_index": 2,
+      "lego_id": null,
+      "known_text": "I’ve never met someone with such a kind heart",
+      "target_text": "dw i erioed ’di cyfarfod rhywun efo calon mor garedig",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 1,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1478L02U04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1478L02U04",
+      "seed_number": 1478,
+      "lego_index": 2,
+      "lego_id": null,
+      "known_text": "it isn’t easy to find such a kind heart",
+      "target_text": "dydy hi ddim yn hawdd ffeindio calon mor garedig",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 2,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1496L04U04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1496L04U04",
+      "seed_number": 1496,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "it doesn’t matter",
+      "target_text": "dydy o ddim yn cyfri’",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 3,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1496L04U05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1496L04U05",
+      "seed_number": 1496,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "everything matters",
+      "target_text": "mae pob dim yn cyfri’",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 4,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1497L02U05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1497L02U05",
+      "seed_number": 1497,
+      "lego_index": 2,
+      "lego_id": null,
+      "known_text": "it sounds as though you need to sleep",
+      "target_text": "mae’n swnio fel bod angen i ti gysgu",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 5,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1502L01U04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1502L01U04",
+      "seed_number": 1502,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she almost missed the train",
+      "target_text": "bu bron iddi golli’r trên",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 6,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1502L01U05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1502L01U05",
+      "seed_number": 1502,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she almost forgot the keys",
+      "target_text": "bu bron iddi anghofio’r goriadau",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 7,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1640L01U06"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1640L01U06",
+      "seed_number": 1640,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "no, it’s the red one",
+      "target_text": "na, yr un coch ydy o",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 8,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1643L01B04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1643L01B04",
+      "seed_number": 1643,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you want a cuppa?",
+      "target_text": "esgusodwch fi, dach chi isio panad?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 9,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1643L01U06"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1643L01U06",
+      "seed_number": 1643,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you want to sit?",
+      "target_text": "esgusodwch fi, dach chi isio eistedd?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 10,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1643L01U07"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1643L01U07",
+      "seed_number": 1643,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you want help?",
+      "target_text": "esgusodwch fi, dach chi isio help?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 11,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1644L01U07"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1644L01U07",
+      "seed_number": 1644,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, could you say that slowly?",
+      "target_text": "esgusodwch fi, fedrwch chi ddeud hynna yn araf?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 12,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1644L01U08"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1644L01U08",
+      "seed_number": 1644,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, could you say that in Welsh?",
+      "target_text": "esgusodwch fi, fedrwch chi ddeud hynna yn Gymraeg?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 13,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1644L01U09"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1644L01U09",
+      "seed_number": 1644,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, could you say that again, slowly?",
+      "target_text": "esgusodwch fi, fedrwch chi ddeud hynna eto, yn araf?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 14,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1646L01U07"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1646L01U07",
+      "seed_number": 1646,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, are you doing something tonight?",
+      "target_text": "esgusodwch fi, dach chi’n gwneud rhywbeth heno?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 15,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1647L01U02"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1647L01U02",
+      "seed_number": 1647,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you speak Welsh? I’m learning",
+      "target_text": "esgusodwch fi, dach chi’n siarad Cymraeg? dw i’n dysgu",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 16,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1647L01U03"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1647L01U03",
+      "seed_number": 1647,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you speak Welsh at all?",
+      "target_text": "esgusodwch fi, dach chi’n siarad Cymraeg o gwbl?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 17,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1647L01U04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1647L01U04",
+      "seed_number": 1647,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you speak Welsh here?",
+      "target_text": "esgusodwch fi, dach chi’n siarad Cymraeg yn fan hyn?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 18,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1647L01U05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1647L01U05",
+      "seed_number": 1647,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you speak Welsh? I’m trying to learn",
+      "target_text": "esgusodwch fi, dach chi’n siarad Cymraeg? dw i’n trio dysgu",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 19,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1648L01U06"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1648L01U06",
+      "seed_number": 1648,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, what did you say? I didn’t hear",
+      "target_text": "esgusodwch fi, be’ ddudoch chi? do’n i ddim yn clywed",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 20,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1649L01U07"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1649L01U07",
+      "seed_number": 1649,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, are you ready to go?",
+      "target_text": "esgusodwch fi, dach chi’n barod i fynd?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 21,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1653L01B04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1653L01B04",
+      "seed_number": 1653,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you mind if I sit here?",
+      "target_text": "esgusodwch fi, oes ots gynnoch chi os dw i’n eistedd yn fan hyn?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 22,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1653L01U01"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1653L01U01",
+      "seed_number": 1653,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you mind if I open the window?",
+      "target_text": "esgusodwch fi, oes ots gynnoch chi os dw i’n agor y ffenest?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 23,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1653L01U02"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1653L01U02",
+      "seed_number": 1653,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you mind waiting a minute?",
+      "target_text": "esgusodwch fi, oes ots gynnoch chi aros munud?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 24,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1653L01U03"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1653L01U03",
+      "seed_number": 1653,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you mind moving?",
+      "target_text": "esgusodwch fi, oes ots gynnoch chi symud?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 25,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1653L01U04"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1653L01U04",
+      "seed_number": 1653,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you mind if I ask something?",
+      "target_text": "esgusodwch fi, oes ots gynnoch chi os dw i’n gofyn rhywbeth?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 26,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1653L01U05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1653L01U05",
+      "seed_number": 1653,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you mind speaking Welsh with me?",
+      "target_text": "esgusodwch fi, oes ots gynnoch chi siarad Cymraeg efo fi?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 27,
+     "op": "phrase.insert",
+     "key": {
+      "id": "cym_nv2_for_eng:S1653L01B05"
+     },
+     "before": null,
+     "after": {
+      "id": "cym_nv2_for_eng:S1653L01B05",
+      "seed_number": 1653,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "excuse me, do you mind if I wait?",
+      "target_text": "esgusodwch fi, oes ots gynnoch chi os dw i’n aros?",
+      "known_audio_id": null,
+      "target1_audio_id": null,
+      "target2_audio_id": null,
+      "presentation_audio_id": null
+     },
+     "changed": true
+    }
+   ],
+   "undo_ops": [
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1653L01B05",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1653L01U05",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1653L01U04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1653L01U03",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1653L01U02",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1653L01U01",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1653L01B04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1649L01U07",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1648L01U06",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1647L01U05",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1647L01U04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1647L01U03",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1647L01U02",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1646L01U07",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1644L01U09",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1644L01U08",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1644L01U07",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1643L01U07",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1643L01U06",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1643L01B04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1640L01U06",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1502L01U05",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1502L01U04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1497L02U05",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1496L04U05",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1496L04U04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1478L02U04",
+     "restore": true
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "cym_nv2_for_eng:S1478L02U03",
+     "restore": true
+    }
+   ],
+   "undo_file": "2026-12-16T12-35-13-431Z-ba4c62e2-43f4-40c7-a147-966150fd2f0b.json"
+  }
+ }
+}
