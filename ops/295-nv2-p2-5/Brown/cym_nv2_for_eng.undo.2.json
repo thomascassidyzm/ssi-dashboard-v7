@@ -1,0 +1,1845 @@
+{
+  "course_code": "cym_nv2_for_eng",
+  "event_id": "5976f856-7e20-4b22-bb0c-8288fb06caa0",
+  "actor": "sv2-fullbuild-apply cym_nv2_for_eng Brown (cs #295)",
+  "created_at": "2026-12-16T12:42:09.557Z",
+  "how_to_undo": "POST /api/production/cym_nv2_for_eng/edit-batch {\"undo_file\":\"2026-12-16T12-42-09-556Z-5976f856-7e20-4b22-bb0c-8288fb06caa0.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L04U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S0287L05B01",
+        "seed_number": 287,
+        "lego_index": 5,
+        "position": 1,
+        "known_text": "years ago",
+        "target_text": "blynyddoedd yn ôl",
+        "word_count": 3,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T11:39:51.994Z",
+        "target_syllable_count": 5,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0078L01",
+          "S0287L04"
+        ],
+        "lego_position": "end",
+        "known_audio_id": "42799420-17e3-43e2-9d44-c8446329a548",
+        "target1_audio_id": "fe78ebf1-430b-4585-b68a-3265387d0895",
+        "target2_audio_id": "761252d1-c91c-42a0-b63d-b1917e339b4f",
+        "qa_checked": null,
+        "target1_duration_ms": 1464,
+        "target2_duration_ms": 1872,
+        "lego_id": "S0287L05",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "years",
+            "legoId": "S0287L04",
+            "target": "blynyddoedd",
+            "isGhost": false
+          },
+          {
+            "known": "ago",
+            "legoId": "S0287L05",
+            "target": " yn ôl",
+            "isGhost": false,
+            "isSalient": true
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L04U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S0290L03B07",
+        "seed_number": 290,
+        "lego_index": 3,
+        "position": 7,
+        "known_text": "several years",
+        "target_text": "rhai blynyddoedd",
+        "word_count": 2,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T11:39:51.994Z",
+        "target_syllable_count": 4,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0078L01",
+          "S0287L04"
+        ],
+        "lego_position": null,
+        "known_audio_id": "90fce154-3549-48bc-a9be-237483d35cca",
+        "target1_audio_id": "ac8513be-6faa-4035-b054-a1407f323025",
+        "target2_audio_id": "388aa58c-a5e5-4eb8-83e0-a4c6c0bb54d6",
+        "qa_checked": null,
+        "target1_duration_ms": 1392,
+        "target2_duration_ms": 1848,
+        "lego_id": "S0290L03",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "",
+            "legoId": null,
+            "target": "rhai",
+            "isGhost": true
+          },
+          {
+            "known": "years",
+            "legoId": "S0287L04",
+            "target": " blynyddoedd",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L04U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L03U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L03U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L03U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L03U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1302L02U02",
+        "seed_number": 1302,
+        "lego_index": 2,
+        "position": 6,
+        "known_text": "he doesn’t want to live like that",
+        "target_text": "dydy o ddim isio byw fel ’na",
+        "word_count": 28,
+        "lego_count": 7,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2",
+          "scored_at": "2026-10-08T13:04:56.514Z"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T13:04:56.551Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "known_audio_id": "013cd934-8287-4736-bf42-afa86d363df9",
+        "target1_audio_id": "e861d816-72b9-48a8-b39c-4504a52372e5",
+        "target2_audio_id": "91babb0a-d113-4c2d-b54b-626fb3dcc3a8",
+        "qa_checked": null,
+        "target1_duration_ms": 2592,
+        "target2_duration_ms": 2704,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "he doesn’t want",
+            "legoId": "S0248L02",
+            "target": "dydy o ddim isio",
+            "isGhost": false
+          },
+          {
+            "known": "live",
+            "legoId": "S0287L02",
+            "target": " byw",
+            "isGhost": false
+          },
+          {
+            "known": "like",
+            "legoId": "S0140L02",
+            "target": " fel",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " ’na",
+            "isGhost": true
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1302L02B02",
+        "seed_number": 1302,
+        "lego_index": 2,
+        "position": 2,
+        "known_text": "I used to live over there",
+        "target_text": "o’n i’n arfer byw draw acw",
+        "word_count": 26,
+        "lego_count": 6,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T13:04:56.551Z",
+        "target_syllable_count": null,
+        "phrase_role": "build",
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "known_audio_id": "794f5e62-bc36-4721-826f-831ecfbec0b3",
+        "target1_audio_id": "1c119c22-3108-424f-a783-8d42a43358fe",
+        "target2_audio_id": "9f55b4fe-f310-4c89-9edf-4e5e3b9eb9d8",
+        "qa_checked": null,
+        "target1_duration_ms": 2908,
+        "target2_duration_ms": 2693,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I used to",
+            "legoId": "S0287L01",
+            "target": "o’n i’n arfer",
+            "isGhost": false
+          },
+          {
+            "known": "live",
+            "legoId": "S0287L02",
+            "target": " byw",
+            "isGhost": false
+          },
+          {
+            "known": "over there",
+            "legoId": "S0280L03",
+            "target": " draw acw",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L02U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1128L03U03",
+        "seed_number": 1128,
+        "lego_index": 3,
+        "position": 9,
+        "known_text": "I’m going to relax tonight like I used to",
+        "target_text": "dw i’n mynd i ymlacio heno fel o’n i’n arfer",
+        "word_count": 44,
+        "lego_count": 9,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2",
+          "scored_at": "2026-10-08T12:32:46.600Z"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T12:32:46.640Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": "end",
+        "known_audio_id": "7f9f3ab7-130f-4c9c-8961-32bf26da9bcf",
+        "target1_audio_id": "903c93e8-51ea-406f-881a-3d7e9f3cd7e2",
+        "target2_audio_id": "818d3823-b51b-49d1-bf8a-665c125cb850",
+        "qa_checked": null,
+        "target1_duration_ms": 3760,
+        "target2_duration_ms": 3590,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I’m going to",
+            "legoId": "S0003L01",
+            "target": "dw i’n mynd i",
+            "isGhost": false
+          },
+          {
+            "known": "to relax",
+            "legoId": "S0106L01",
+            "target": " ymlacio",
+            "isGhost": false
+          },
+          {
+            "known": "tonight",
+            "legoId": "S0089L02",
+            "target": " heno",
+            "isGhost": false
+          },
+          {
+            "known": "like",
+            "legoId": "S0140L02",
+            "target": " fel",
+            "isGhost": false
+          },
+          {
+            "known": "I used to",
+            "legoId": "S0287L01",
+            "target": " o’n i’n arfer",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1128L03U06",
+        "seed_number": 1128,
+        "lego_index": 3,
+        "position": 12,
+        "known_text": "I used to watch a bit of television on Saturday night",
+        "target_text": "o’n i’n arfer gwylio bach o deledu nos Sadwrn",
+        "word_count": 45,
+        "lego_count": 11,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2",
+          "scored_at": "2026-10-08T12:32:46.600Z"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T12:32:46.640Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": "start",
+        "known_audio_id": "b954b8eb-a532-41ad-9330-bbf2aa360290",
+        "target1_audio_id": "aa2820f3-9856-40d8-a210-63086ada1efc",
+        "target2_audio_id": "413a6949-85e8-4a13-9afb-d25d9eedfae6",
+        "qa_checked": null,
+        "target1_duration_ms": 3785,
+        "target2_duration_ms": 3038,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I used to",
+            "legoId": "S0287L01",
+            "target": "o’n i’n arfer",
+            "isGhost": false
+          },
+          {
+            "known": "to watch",
+            "legoId": "S0089L01",
+            "target": " gwylio",
+            "isGhost": false
+          },
+          {
+            "known": "a bit of television",
+            "legoId": "S0109L01",
+            "target": " bach o deledu",
+            "isGhost": false
+          },
+          {
+            "known": "on Saturday night",
+            "legoId": "S0095L01",
+            "target": " nos Sadwrn",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1128L03B03",
+        "seed_number": 1128,
+        "lego_index": 3,
+        "position": 5,
+        "known_text": "like I used to",
+        "target_text": "fel o’n i’n arfer",
+        "word_count": 17,
+        "lego_count": 4,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T12:32:46.640Z",
+        "target_syllable_count": null,
+        "phrase_role": "build",
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "known_audio_id": "a2ec48f1-b203-403b-95d7-e9ce207e2dbe",
+        "target1_audio_id": "0fe7aefa-e0e6-40b0-96f5-616b958b23db",
+        "target2_audio_id": "9cb63f12-24a3-44c2-9547-bd417bd492d9",
+        "qa_checked": null,
+        "target1_duration_ms": 2780,
+        "target2_duration_ms": 2307,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "like",
+            "legoId": "S0140L02",
+            "target": "fel",
+            "isGhost": false
+          },
+          {
+            "known": "I used to",
+            "legoId": "S0287L01",
+            "target": " o’n i’n arfer",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0287L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L05U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L05U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1505L02B02",
+        "seed_number": 1505,
+        "lego_index": 2,
+        "position": 4,
+        "known_text": "I don’t want to get left",
+        "target_text": "dw i ddim isio cael fy ngadael",
+        "word_count": 30,
+        "lego_count": 6,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T15:00:37.137Z",
+        "target_syllable_count": null,
+        "phrase_role": "build",
+        "connected_lego_ids": [],
+        "lego_position": "end",
+        "known_audio_id": "09ab2d05-35dc-479e-925e-ab249d646113",
+        "target1_audio_id": "8b0aeaff-586f-4197-9abc-a112cde07bbc",
+        "target2_audio_id": "e0aaaeab-3c81-4dba-bc85-dde528cb8b6e",
+        "qa_checked": null,
+        "target1_duration_ms": 2545,
+        "target2_duration_ms": 2526,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I don’t want",
+            "legoId": "S0031L03",
+            "target": "dw i ddim isio",
+            "isGhost": false
+          },
+          {
+            "known": "get left",
+            "legoId": "S0286L05",
+            "target": " cael fy ngadael",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L05U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1505L02B01",
+        "seed_number": 1505,
+        "lego_index": 2,
+        "position": 3,
+        "known_text": "get left over there",
+        "target_text": "cael fy ngadael draw acw",
+        "word_count": 24,
+        "lego_count": 4,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T15:00:37.137Z",
+        "target_syllable_count": null,
+        "phrase_role": "build",
+        "connected_lego_ids": [],
+        "lego_position": "start",
+        "known_audio_id": "3d558fa9-5cb1-4671-844c-7cdedcbfe753",
+        "target1_audio_id": "33a8c5d7-a5d0-49e6-9e17-5ca0db6b2a5b",
+        "target2_audio_id": "56d5bf2f-4daf-4442-b553-fd3bd7bbd990",
+        "qa_checked": null,
+        "target1_duration_ms": 2452,
+        "target2_duration_ms": 2220,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "get left",
+            "legoId": "S0286L05",
+            "target": "cael fy ngadael",
+            "isGhost": false
+          },
+          {
+            "known": "over there",
+            "legoId": "S0280L03",
+            "target": " draw acw",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L05U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L04U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L04U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L04U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L04U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S0286L05B02",
+        "seed_number": 286,
+        "lego_index": 5,
+        "position": 2,
+        "known_text": "so that I don’t get left",
+        "target_text": "fel na fydda i’n cael fy ngadael",
+        "word_count": 7,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T11:39:51.994Z",
+        "target_syllable_count": 9,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0140L02",
+          "S0272L03",
+          "S0286L04"
+        ],
+        "lego_position": "end",
+        "known_audio_id": "7268850e-c025-4e75-9722-0ed381ad354b",
+        "target1_audio_id": "6f4ab3a8-8c02-462c-b13f-cca5838548cb",
+        "target2_audio_id": "3ec987cd-4aee-4ba3-96ba-34870e25358f",
+        "qa_checked": null,
+        "target1_duration_ms": 2016,
+        "target2_duration_ms": 2640,
+        "lego_id": "S0286L05",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "so that I don’t",
+            "legoId": "S0286L04",
+            "target": "fel na fydda i’n",
+            "isGhost": false
+          },
+          {
+            "known": "get left",
+            "legoId": "S0286L05",
+            "target": " cael fy ngadael",
+            "isGhost": false,
+            "isSalient": true
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L04U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L03U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L03U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1504L04U02",
+        "seed_number": 1504,
+        "lego_index": 4,
+        "position": 6,
+        "known_text": "I’m going to sit near the grass",
+        "target_text": "dw i’n mynd i eistedd yn agos at y gwellt",
+        "word_count": 41,
+        "lego_count": 7,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2",
+          "scored_at": "2026-10-08T14:59:05.615Z"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T14:59:05.658Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": "end",
+        "known_audio_id": "f56d1594-3476-4770-b59f-a439dcb3605c",
+        "target1_audio_id": "324a65dc-8ad7-449e-8f40-7dbbfb773a56",
+        "target2_audio_id": "c3bb509f-4a15-4b6a-ad83-0717879659ca",
+        "qa_checked": null,
+        "target1_duration_ms": 3696,
+        "target2_duration_ms": 2876,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I’m going to",
+            "legoId": "S0003L01",
+            "target": "dw i’n mynd i",
+            "isGhost": false
+          },
+          {
+            "known": "to sit",
+            "legoId": "S0282L03",
+            "target": " eistedd",
+            "isGhost": false
+          },
+          {
+            "known": "near the",
+            "legoId": "S0258L02",
+            "target": " yn agos at y",
+            "isGhost": false
+          },
+          {
+            "known": "grass",
+            "legoId": "S0286L03",
+            "target": " gwellt",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L03U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1504L04B03",
+        "seed_number": 1504,
+        "lego_index": 4,
+        "position": 3,
+        "known_text": "near the grass over there",
+        "target_text": "yn agos at y gwellt draw acw",
+        "word_count": 28,
+        "lego_count": 5,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T14:59:05.658Z",
+        "target_syllable_count": null,
+        "phrase_role": "build",
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "known_audio_id": "b2249484-4b73-4cd4-b63c-6e81cd34a033",
+        "target1_audio_id": "8b4ffe3f-ff18-4788-a70a-c8a7fd79d7b9",
+        "target2_audio_id": "6bd7b8aa-fc3e-45c5-a574-0121873c2fd0",
+        "qa_checked": null,
+        "target1_duration_ms": 3023,
+        "target2_duration_ms": 2560,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "near the",
+            "legoId": "S0258L02",
+            "target": "yn agos at y",
+            "isGhost": false
+          },
+          {
+            "known": "grass",
+            "legoId": "S0286L03",
+            "target": " gwellt",
+            "isGhost": false
+          },
+          {
+            "known": "over there",
+            "legoId": "S0280L03",
+            "target": " draw acw",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L03U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S0286L04B01",
+        "seed_number": 286,
+        "lego_index": 4,
+        "position": 1,
+        "known_text": "we don’t know about the grass",
+        "target_text": "dan ni ddim yn gwybod am y gwellt",
+        "word_count": 8,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T11:39:51.994Z",
+        "target_syllable_count": 9,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0052L01",
+          "S0172L02",
+          "S0176L01",
+          "S0286L03"
+        ],
+        "lego_position": null,
+        "known_audio_id": "b30a715a-332e-43de-8ce5-b4f32fac3cc6",
+        "target1_audio_id": "d070cd39-41d8-4900-8f04-c40d35e1931b",
+        "target2_audio_id": "4c7b9ae5-1a67-4fec-ad24-8701eee6a200",
+        "qa_checked": null,
+        "target1_duration_ms": 2208,
+        "target2_duration_ms": 2400,
+        "lego_id": "S0286L04",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "we don’t know",
+            "legoId": "S0176L01",
+            "target": "dan ni ddim yn gwybod",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " am",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " y",
+            "isGhost": true
+          },
+          {
+            "known": "grass",
+            "legoId": "S0286L03",
+            "target": " gwellt",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L03U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L02U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S0287L07B04",
+        "seed_number": 287,
+        "lego_index": 7,
+        "position": 4,
+        "known_text": "I’m going to run to the right",
+        "target_text": "dw i’n mynd i redeg i’r dde",
+        "word_count": 7,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T11:39:51.994Z",
+        "target_syllable_count": 8,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0003L01",
+          "S0142L02",
+          "S0284L06",
+          "S0286L01"
+        ],
+        "lego_position": null,
+        "known_audio_id": "13f75e24-4f6a-4f99-858e-c37bf99261f9",
+        "target1_audio_id": "e8819256-97c4-4b76-afa8-97c8bf2e8809",
+        "target2_audio_id": "ce527969-9859-4e04-9a8a-931f91c23b97",
+        "qa_checked": null,
+        "target1_duration_ms": 1752,
+        "target2_duration_ms": 2160,
+        "lego_id": "S0287L07",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "I’m going to",
+            "legoId": "S0003L01",
+            "target": "dw i’n mynd i",
+            "isGhost": false
+          },
+          {
+            "known": "run",
+            "legoId": "S0286L01",
+            "target": " redeg",
+            "isGhost": false
+          },
+          {
+            "known": "to the right",
+            "legoId": "S0284L06",
+            "target": " i’r dde",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0286L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L03U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L03U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L03U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1503L04U04",
+        "seed_number": 1503,
+        "lego_index": 4,
+        "position": 10,
+        "known_text": "that one’s the only real hope now",
+        "target_text": "yr unig obaith real ydy hwnnw rŵan",
+        "word_count": 34,
+        "lego_count": 7,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2",
+          "scored_at": "2026-10-08T14:58:22.838Z"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T14:58:22.880Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": "end",
+        "known_audio_id": "a4605a9f-80db-4745-a8c6-9e80b18c5c9e",
+        "target1_audio_id": "baa3a7a5-2e53-4a1e-9ebd-99fdac3e8f44",
+        "target2_audio_id": "9ddefccc-9bb1-4ff5-8436-6ddc68220d8f",
+        "qa_checked": null,
+        "target1_duration_ms": 3323,
+        "target2_duration_ms": 3330,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "the only real hope",
+            "legoId": "S0269L01",
+            "target": "yr unig obaith real",
+            "isGhost": false
+          },
+          {
+            "known": "is that",
+            "legoId": "S0285L03",
+            "target": " ydy hwnnw",
+            "isGhost": false
+          },
+          {
+            "known": "now",
+            "legoId": "S0011L02",
+            "target": " rŵan",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L03U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1503L04B02",
+        "seed_number": 1503,
+        "lego_index": 4,
+        "position": 4,
+        "known_text": "that one’s complete rubbish",
+        "target_text": "sothach llwyr ydy hwnnw",
+        "word_count": 23,
+        "lego_count": 4,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T14:58:22.880Z",
+        "target_syllable_count": null,
+        "phrase_role": "build",
+        "connected_lego_ids": [],
+        "lego_position": "end",
+        "known_audio_id": "611387bc-b9ad-4315-a8bb-11a98c2eee48",
+        "target1_audio_id": "43dee47c-2614-4f6c-8c2b-48be19f7e65d",
+        "target2_audio_id": "4ccb495b-a3ce-4561-9789-e728d6dacf06",
+        "qa_checked": null,
+        "target1_duration_ms": 2645,
+        "target2_duration_ms": 2307,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "complete rubbish",
+            "legoId": "S0239L01",
+            "target": "sothach llwyr",
+            "isGhost": false
+          },
+          {
+            "known": "is that",
+            "legoId": "S0285L03",
+            "target": " ydy hwnnw",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L03U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L02U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L01U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L01U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L01U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L01U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0285L01U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L06U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L06U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1502L06U03",
+        "seed_number": 1502,
+        "lego_index": 6,
+        "position": 9,
+        "known_text": "to the right do you think?",
+        "target_text": "i’r dde wyt ti’n meddwl?",
+        "word_count": 24,
+        "lego_count": 6,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2",
+          "scored_at": "2026-10-08T14:57:45.434Z"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T14:57:45.473Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": "start",
+        "known_audio_id": "38ad7ef3-1929-4409-a366-212b2ec29309",
+        "target1_audio_id": "4147418a-e6d9-4e1b-9eeb-2a3a4f608f22",
+        "target2_audio_id": "c01b934b-1271-4f60-9970-65abe1c1cbdb",
+        "qa_checked": null,
+        "target1_duration_ms": 2218,
+        "target2_duration_ms": 2009,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "to the right",
+            "legoId": "S0284L06",
+            "target": "i’r dde",
+            "isGhost": false
+          },
+          {
+            "known": "do you think?",
+            "legoId": "S0202L02",
+            "target": " wyt ti’n meddwl?",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L06U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1502L06U04",
+        "seed_number": 1502,
+        "lego_index": 6,
+        "position": 10,
+        "known_text": "he’s standing to the right over there",
+        "target_text": "mae o’n sefyll i’r dde draw acw",
+        "word_count": 31,
+        "lego_count": 7,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2",
+          "scored_at": "2026-10-08T14:57:45.434Z"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T14:57:45.473Z",
+        "target_syllable_count": null,
+        "phrase_role": "use",
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "known_audio_id": "24d5ed21-a751-490e-ab46-afe39b96d4de",
+        "target1_audio_id": "abc0e081-2b5b-4896-bad9-67c9c686e359",
+        "target2_audio_id": "ad07e85a-d127-4e77-91f5-33655ca4b31c",
+        "qa_checked": null,
+        "target1_duration_ms": 2823,
+        "target2_duration_ms": 2657,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "he’s standing",
+            "legoId": "S0280L01",
+            "target": "mae o’n sefyll",
+            "isGhost": false
+          },
+          {
+            "known": "to the right",
+            "legoId": "S0284L06",
+            "target": " i’r dde",
+            "isGhost": false
+          },
+          {
+            "known": "over there",
+            "legoId": "S0280L03",
+            "target": " draw acw",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L06U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S1502L06B03",
+        "seed_number": 1502,
+        "lego_index": 6,
+        "position": 5,
+        "known_text": "he’s standing to the right",
+        "target_text": "mae o’n sefyll i’r dde",
+        "word_count": 22,
+        "lego_count": 5,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use",
+          "pipeline": "v2"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-10-08T14:57:45.473Z",
+        "target_syllable_count": null,
+        "phrase_role": "build",
+        "connected_lego_ids": [],
+        "lego_position": "end",
+        "known_audio_id": "6e822ddb-0a01-433e-a10e-29c7777d104c",
+        "target1_audio_id": "29924438-af83-45eb-8523-994f12e4aa65",
+        "target2_audio_id": "6f7d53db-ffee-4439-b66f-3322a431aeee",
+        "qa_checked": null,
+        "target1_duration_ms": 2366,
+        "target2_duration_ms": 2123,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "he’s standing",
+            "legoId": "S0280L01",
+            "target": "mae o’n sefyll",
+            "isGhost": false
+          },
+          {
+            "known": "to the right",
+            "legoId": "S0284L06",
+            "target": " i’r dde",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2186,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L06U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L05U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L05U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L05U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L05U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S0284L06B06",
+        "seed_number": 284,
+        "lego_index": 6,
+        "position": 6,
+        "known_text": "instead of to the right",
+        "target_text": "yn hytrach nag i’r dde",
+        "word_count": 5,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T11:39:51.994Z",
+        "target_syllable_count": 6,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0272L03",
+          "S0284L05"
+        ],
+        "lego_position": "end",
+        "known_audio_id": "7c51baf9-d9e0-46d5-b19e-104ddc1b6e96",
+        "target1_audio_id": "128f94ea-beac-4c96-8509-85b2fb654717",
+        "target2_audio_id": "7c148980-60d3-457f-8dd0-99015496a83b",
+        "qa_checked": null,
+        "target1_duration_ms": 1608,
+        "target2_duration_ms": 2232,
+        "lego_id": "S0284L06",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "instead of",
+            "legoId": "S0284L05",
+            "target": "yn hytrach nag",
+            "isGhost": false
+          },
+          {
+            "known": "to the right",
+            "legoId": "S0284L06",
+            "target": " i’r dde",
+            "isGhost": false,
+            "isSalient": true
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L05U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L04U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L04U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L04U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L04U01",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L03U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L03U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L03U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "cym_nv2_for_eng:S0284L04B03",
+        "seed_number": 284,
+        "lego_index": 4,
+        "position": 3,
+        "known_text": "she almost got lost because she turned left",
+        "target_text": "bu bron iddi fynd ar goll achos iddi droi i’r chwith",
+        "word_count": 11,
+        "lego_count": 1,
+        "difficulty": null,
+        "register": null,
+        "metadata": {},
+        "status": "released",
+        "release_batch": null,
+        "created_at": "2026-10-07T11:39:51.994Z",
+        "target_syllable_count": 14,
+        "phrase_role": "build",
+        "connected_lego_ids": [
+          "S0027L01",
+          "S0031L01",
+          "S0260L02",
+          "S0284L01",
+          "S0284L03"
+        ],
+        "lego_position": "end",
+        "known_audio_id": "ad258a73-d035-4dc2-b999-c2ebf3a9a96b",
+        "target1_audio_id": "8e3aa55e-2eb3-4093-8ba8-1104b5be2ecc",
+        "target2_audio_id": "0289e997-43ab-4c73-8c0c-1c7009f2001b",
+        "qa_checked": null,
+        "target1_duration_ms": 3048,
+        "target2_duration_ms": 3384,
+        "lego_id": "S0284L04",
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "she almost",
+            "legoId": "S0284L01",
+            "target": "bu bron iddi",
+            "isGhost": false
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " fynd",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " ar",
+            "isGhost": true
+          },
+          {
+            "known": "",
+            "legoId": null,
+            "target": " goll",
+            "isGhost": true
+          },
+          {
+            "known": "because she turned",
+            "legoId": "S0284L03",
+            "target": " achos iddi droi",
+            "isGhost": false
+          },
+          {
+            "known": "to the left",
+            "legoId": "S0284L04",
+            "target": " i’r chwith",
+            "isGhost": false,
+            "isSalient": true
+          }
+        ],
+        "decomposition_course_version": null,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": null,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      },
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L03U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L02U05",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L02U04",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L02U03",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L02U02",
+      "restore": true
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0284L02U01",
+      "restore": true
+    }
+  ]
+}
