@@ -1,0 +1,639 @@
+{
+ "belt": "Blue",
+ "applied": [
+  {
+   "item": "S0128L01U1",
+   "kind": "own",
+   "id": "S0128L01U05",
+   "role": "use",
+   "known": "he works too much",
+   "target": "mae o’n gweithio gormod",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0142L01U1",
+   "kind": "own",
+   "id": "S0142L01U05",
+   "role": "use",
+   "known": "do you know the oldest?",
+   "target": "wyt ti’n nabod yr hynaf?",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0143L01U2",
+   "kind": "own",
+   "id": "S0143L01U04",
+   "role": "use",
+   "known": "do you know the other one?",
+   "target": "wyt ti’n nabod y llall?",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0143L01U3",
+   "kind": "own",
+   "id": "S0143L01U05",
+   "role": "use",
+   "known": "I don’t know the other one",
+   "target": "dw i ddim yn nabod y llall",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0144L01U2",
+   "kind": "own",
+   "id": "S0144L01U05",
+   "role": "use",
+   "known": "do you know the girl?",
+   "target": "wyt ti’n nabod yr hogan?",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  }
+ ],
+ "skipped": [
+  "S0095L03M1 unanswered",
+  "S0095L03M2 unanswered",
+  "S0095L03M3 unanswered",
+  "S0095L03U1 unanswered",
+  "S0095L03U2 unanswered",
+  "S0100L01M1 unanswered",
+  "S0100L01M2 unanswered",
+  "S0100L01M3 unanswered",
+  "S0100L01M4 unanswered",
+  "S0100L01U1 unanswered",
+  "S0100L02M1 unanswered",
+  "S0100L02U1 unanswered",
+  "S0100L02U2 unanswered",
+  "S0100L02U3 unanswered",
+  "S0100L02U4 unanswered",
+  "S0102L01M1 unanswered",
+  "S0102L01U1 unanswered",
+  "S0102L01U2 unanswered",
+  "S0102L01U3 unanswered",
+  "S0102L01U4 unanswered",
+  "S0105L02M1 unanswered",
+  "S0105L02U1 unanswered",
+  "S0105L02U2 unanswered",
+  "S0105L02U3 unanswered",
+  "S0106L02U1 unanswered",
+  "S0106L02U2 unanswered",
+  "S0106L02U3 unanswered",
+  "S0106L02U4 unanswered",
+  "S0107L01U1 unanswered",
+  "S0107L01U2 unanswered",
+  "S0107L01U3 unanswered",
+  "S0107L01U4 unanswered",
+  "S0107L01U5 unanswered",
+  "S0108L01M1 unanswered",
+  "S0108L01U1 unanswered",
+  "S0108L01U2 unanswered",
+  "S0108L01U3 unanswered",
+  "S0108L01U4 unanswered",
+  "S0109L02M1 unanswered",
+  "S0109L02U1 unanswered",
+  "S0109L02U2 unanswered",
+  "S0110L01M1 unanswered",
+  "S0110L01U1 unanswered",
+  "S0111L01U1 unanswered",
+  "S0111L01U2 unanswered",
+  "S0111L01U3 unanswered",
+  "S0111L01U4 unanswered",
+  "S0111L02U1 unanswered",
+  "S0111L02U2 unanswered",
+  "S0111L02U3 unanswered",
+  "S0111L02U4 unanswered",
+  "S0114L01U1 unanswered",
+  "S0114L01U2 unanswered",
+  "S0114L01U3 unanswered",
+  "S0114L01U4 unanswered",
+  "S0114L01U5 unanswered",
+  "S0116L01M1 unanswered",
+  "S0116L01M2 unanswered",
+  "S0116L01M3 unanswered",
+  "S0116L01U1 unanswered",
+  "S0117L01U1 unanswered",
+  "S0117L01U2 unanswered",
+  "S0117L01U3 unanswered",
+  "S0117L02U1 unanswered",
+  "S0117L02U2 unanswered",
+  "S0117L02U3 unanswered",
+  "S0117L02U4 unanswered",
+  "S0117L02U5 unanswered",
+  "S0117L03U1 unanswered",
+  "S0117L03U2 unanswered",
+  "S0117L03U3 unanswered",
+  "S0117L03U4 unanswered",
+  "S0117L03U5 unanswered",
+  "S0117L03B1 unanswered",
+  "S0117L04M1 unanswered",
+  "S0117L04U1 unanswered",
+  "S0117L04U2 unanswered",
+  "S0117L04U3 unanswered",
+  "S0117L04U4 unanswered",
+  "S0119L01U1 unanswered",
+  "S0119L01U2 unanswered",
+  "S0119L02M1 unanswered",
+  "S0119L02M2 unanswered",
+  "S0119L02M3 unanswered",
+  "S0119L02M4 unanswered",
+  "S0119L02U1 unanswered",
+  "S0122L01M1 unanswered",
+  "S0122L01U1 unanswered",
+  "S0123L01U1 unanswered",
+  "S0123L01U2 unanswered",
+  "S0123L01U3 unanswered",
+  "S0123L01U4 unanswered",
+  "S0123L01U5 unanswered",
+  "S0126L01M1 unanswered",
+  "S0126L01U1 unanswered",
+  "S0126L01U2 unanswered",
+  "S0126L01U3 unanswered",
+  "S0126L01U4 unanswered",
+  "S0126L02M1 unanswered",
+  "S0126L02M2 unanswered",
+  "S0126L02U1 unanswered",
+  "S0126L02U2 unanswered",
+  "S0128L01M1 unanswered",
+  "S0128L01M2 unanswered",
+  "S0128L01U2 unanswered",
+  "S0128L02M1 unanswered",
+  "S0128L02M2 unanswered",
+  "S0128L02U1 unanswered",
+  "S0128L02U2 unanswered",
+  "S0129L01U1 unanswered",
+  "S0129L01U2 unanswered",
+  "S0131L01U1 unanswered",
+  "S0131L01U2 unanswered",
+  "S0131L01U3 unanswered",
+  "S0131L01U4 unanswered",
+  "S0131L01U5 unanswered",
+  "S0133L01U1 unanswered",
+  "S0133L01U2 unanswered",
+  "S0133L01U3 unanswered",
+  "S0133L01U4 unanswered",
+  "S0133L01U5 unanswered",
+  "S0134L01M1 unanswered",
+  "S0134L01U1 unanswered",
+  "S0134L01U2 unanswered",
+  "S0134L01U3 unanswered",
+  "S0134L01U4 unanswered",
+  "S0138L01U1 unanswered",
+  "S0138L01U2 unanswered",
+  "S0138L01U3 unanswered",
+  "S0138L01U4 unanswered",
+  "S0138L01U5 unanswered",
+  "S0138L02U1 unanswered",
+  "S0138L02U2 unanswered",
+  "S0138L02U3 unanswered",
+  "S0138L02U4 unanswered",
+  "S0138L02U5 unanswered",
+  "S0139L01B1 unanswered",
+  "S0139L01B2 unanswered",
+  "S0139L01U1 unanswered",
+  "S0139L01U2 unanswered",
+  "S0139L01U3 unanswered",
+  "S0139L01U4 unanswered",
+  "S0139L01U5 unanswered",
+  "S0140L01B1 unanswered",
+  "S0140L01U1 unanswered",
+  "S0140L01U2 unanswered",
+  "S0140L01U3 unanswered",
+  "S0140L01U4 unanswered",
+  "S0140L01U5 unanswered",
+  "S0140L03U1 unanswered",
+  "S0140L03U2 unanswered",
+  "S0140L03U3 unanswered",
+  "S0140L03U4 unanswered",
+  "S0140L03U5 unanswered",
+  "S0142L01U2 unanswered",
+  "S0142L01U3 unanswered",
+  "S0142L01U4 unanswered",
+  "S0142L01U5 unanswered",
+  "S0143L01U1 unanswered",
+  "S0143L01U4 unanswered",
+  "S0143L01U5 unanswered",
+  "S0144L01U1 unanswered",
+  "S0144L01U3 unanswered",
+  "S0144L01U4 unanswered",
+  "S0144L01U5 unanswered",
+  "S0145L01U1 unanswered",
+  "S0145L01U2 unanswered",
+  "S0145L01U3 unanswered",
+  "S0146L01U1 unanswered",
+  "S0146L01U2 unanswered",
+  "S0146L01U3 unanswered",
+  "S0146L01U4 unanswered",
+  "S0146L02U1 unanswered",
+  "S0146L02U2 unanswered",
+  "S0146L02U3 unanswered",
+  "S0146L02U4 unanswered",
+  "S0146L02U5 unanswered",
+  "S0147L01U1 unanswered",
+  "S0147L01U2 unanswered",
+  "S0147L01U3 unanswered",
+  "S0147L01U4 unanswered",
+  "S0147L01U5 unanswered",
+  "S0147L02U1 unanswered",
+  "S0147L02U2 unanswered",
+  "S0148L02U1 unanswered",
+  "S0148L02U2 unanswered",
+  "S0148L02U3 unanswered",
+  "S0148L02U4 unanswered",
+  "S0148L02U5 unanswered"
+ ],
+ "duplicates": [],
+ "refused": [],
+ "pins": [
+  [
+   "S0128L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "mae o’n gweithio gormod"
+  ],
+  [
+   "S0128L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "mae o’n gweithio gormod"
+  ],
+  [
+   "S0128L01U05",
+   "known",
+   "human_aran_eng",
+   "he works too much"
+  ],
+  [
+   "S0142L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "wyt ti’n nabod yr hynaf?"
+  ],
+  [
+   "S0142L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "wyt ti’n nabod yr hynaf?"
+  ],
+  [
+   "S0142L01U05",
+   "known",
+   "human_aran_eng",
+   "do you know the oldest?"
+  ],
+  [
+   "S0143L01U04",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "wyt ti’n nabod y llall?"
+  ],
+  [
+   "S0143L01U04",
+   "target2",
+   "human_aran_cym_n",
+   "wyt ti’n nabod y llall?"
+  ],
+  [
+   "S0143L01U04",
+   "known",
+   "human_aran_eng",
+   "do you know the other one?"
+  ],
+  [
+   "S0143L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i ddim yn nabod y llall"
+  ],
+  [
+   "S0143L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "dw i ddim yn nabod y llall"
+  ],
+  [
+   "S0143L01U05",
+   "known",
+   "human_aran_eng",
+   "I don’t know the other one"
+  ],
+  [
+   "S0144L01U05",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "wyt ti’n nabod yr hogan?"
+  ],
+  [
+   "S0144L01U05",
+   "target2",
+   "human_aran_cym_n",
+   "wyt ti’n nabod yr hogan?"
+  ],
+  [
+   "S0144L01U05",
+   "known",
+   "human_aran_eng",
+   "do you know the girl?"
+  ]
+ ],
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0128L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 128,
+    "lego_index": 1,
+    "known_text": "he works too much",
+    "target_text": "mae o’n gweithio gormod",
+    "position": 12,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 4,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0061L01",
+      "target": "mae o",
+      "known": "he",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " gweithio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0128L01",
+      "target": " gormod",
+      "known": "too much",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0061L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft (reviewer wording), reviewed (cs #276)",
+     "review_item": "S0128L01U1",
+     "job": "276"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0142L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 142,
+    "lego_index": 1,
+    "known_text": "do you know the oldest?",
+    "target_text": "wyt ti’n nabod yr hynaf?",
+    "position": 11,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "wyt",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ti’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " nabod",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0142L01",
+      "target": " yr hynaf",
+      "known": "the oldest",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft (reviewer wording), reviewed (cs #276)",
+     "review_item": "S0142L01U1",
+     "job": "276"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0143L01U04",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 143,
+    "lego_index": 1,
+    "known_text": "do you know the other one?",
+    "target_text": "wyt ti’n nabod y llall?",
+    "position": 10,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "wyt",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ti’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " nabod",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0143L01",
+      "target": " y llall",
+      "known": "the other one",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft (reviewer wording), reviewed (cs #276)",
+     "review_item": "S0143L01U2",
+     "job": "276"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0143L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 143,
+    "lego_index": 1,
+    "known_text": "I don’t know the other one",
+    "target_text": "dw i ddim yn nabod y llall",
+    "position": 11,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0060L01",
+      "target": "dw i ddim",
+      "known": "I don’t",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " yn",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " nabod",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0143L01",
+      "target": " y llall",
+      "known": "the other one",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0060L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft (reviewer wording), reviewed (cs #276)",
+     "review_item": "S0143L01U3",
+     "job": "276"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0144L01U05",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 144,
+    "lego_index": 1,
+    "known_text": "do you know the girl?",
+    "target_text": "wyt ti’n nabod yr hogan?",
+    "position": 11,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 5,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "wyt",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ti’n",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " nabod",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0144L01",
+      "target": " yr hogan",
+      "known": "the girl",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ],
+    "connected_lego_ids": [],
+    "metadata": {
+     "source": "cs #237 draft (reviewer wording), reviewed (cs #276)",
+     "review_item": "S0144L01U2",
+     "job": "276"
+    }
+   }
+  }
+ ]
+}
