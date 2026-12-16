@@ -1,0 +1,80 @@
+{
+ "lego_id": "S0033L01",
+ "seed": 33,
+ "belt": "Orange",
+ "target": "ti’n siarad hi",
+ "known": "you speak it",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0030L02",
+  "target": "ti’n siarad hi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ddim yn siŵr os ti’n siarad hi",
+   "known": "I’m not sure if you speak it",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ddim yn siŵr os ti’n siarad hi",
+    "known": "I’m not sure if you speak it"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "achos ti’n siarad hi rŵan",
+   "known": "because you’re speaking it now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "achos ti’n siarad hi nawr",
+    "known": "because you’re speaking it now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond ti’n siarad hi mwy rŵan",
+   "known": "but you’re speaking it more now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ond ti’n siarad hi mwy nawr",
+    "known": "but you’re speaking it more now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio os ti’n siarad hi",
+   "known": "I can’t remember if you speak it",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio os ti’n siarad hi",
+    "known": "I can’t remember if you speak it"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "os ti’n siarad hi, liciwn i siarad Cymraeg efo chdi",
+   "known": "if you speak it, I’d like to speak Welsh with you",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "os ti’n siarad hi, hoffen i siarad Cymraeg gyda ti",
+    "known": "if you speak it, I’d like to speak Welsh with you"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0150L02",
+ "seed": 150,
+ "belt": "Purple",
+ "target": "dyna blant i chi",
+ "known": "that’s children for you",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dyna blant i chi, maen nhw isio bwyta rŵan",
+   "known": "that’s children for you, they want to eat now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n llond llaw go iawn, ond dyna blant i chi",
+   "known": "they’re a real handful, but that’s children for you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna blant i chi, maen nhw isio mynd allan",
+   "known": "that’s children for you, they want to go out",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n gwylio gormod o deledu, ond dyna blant i chi",
+   "known": "they watch too much television, but that’s children for you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dyna blant i chi, maen nhw’n bwyta gormod",
+   "known": "that’s children for you, they eat too much",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "maen nhw’n fywiog, ond dyna blant i chi",
+   "known": "they’re lively, but that’s children for you",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "maen nhw’n tyfu i fyny mor gyflym, ond dyna blant i chi",
+   "known": "they grow up so quickly, but that’s children for you",
+   "fails": [
+    "untaught: tyfu fyny"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dyna blant i chi, tydyn nhw ddim isio aros",
+   "known": "that’s children for you, they don’t want to wait",
+   "fails": [
+    "untaught: tydyn"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

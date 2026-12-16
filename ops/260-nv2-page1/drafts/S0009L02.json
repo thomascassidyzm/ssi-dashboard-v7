@@ -1,0 +1,110 @@
+{
+ "lego_id": "S0009L02",
+ "seed": 9,
+ "belt": "Yellow",
+ "target": "rhywbeth",
+ "known": "something",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0009L02",
+  "target": "rhywbeth"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio dysgu rhywbeth",
+   "known": "I want to learn something",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn dysgu rhywbeth",
+    "known": "I want to learn something"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ddeud rhywbeth",
+   "known": "I’m going to say something",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i ddweud rhywbeth",
+    "known": "I’m going to say something"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio cofio rhywbeth",
+   "known": "I’m trying to remember something",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio cofio rhywbeth",
+    "known": "I’m trying to remember something"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio ymarfer deud rhywbeth",
+   "known": "I want to practise saying something",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio rhywbeth",
+   "known": "I can’t remember something",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ddysgu rhywbeth",
+   "known": "I’m going to learn something",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n mynd i ddysgu rhywbeth\" = \"I’m going to learn something\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i’n trio deud rhywbeth yn y Gymraeg",
+   "known": "I’m trying to say something in Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n trio dweud rhywbeth yn Gymraeg",
+    "known": "I’m trying to say something in Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0009 \"dw i’n trio deud rhywbeth yn y Gymraeg\"",
+   "moved": false
+  },
+  {
+   "role": "use",
+   "target": "fedra i ddim deud rhywbeth yn y Gymraeg",
+   "known": "I can’t say something in Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim dweud rhywbeth yn Gymraeg",
+    "known": "I can’t say something in Welsh"
+   },
+   "english_has_clip": false,
+   "why": "repeats another draft",
+   "moved": false
+  }
+ ]
+}

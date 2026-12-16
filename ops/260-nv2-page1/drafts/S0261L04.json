@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0261L04",
+ "seed": 261,
+ "belt": "Purple",
+ "target": "wal",
+ "known": "wall",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0278L04",
+  "target": "wal"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0262L01B07",
+   "from": "S0262L01",
+   "target": "y wal yn agos at y gwesty",
+   "known": "the wall near the hotel"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0262L04B03",
+   "from": "S0262L04",
+   "target": "gad i mi daflu fo dros y wal tro nesa’",
+   "known": "let me throw it over the wall next time"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0265L01B04",
+   "from": "S0265L01",
+   "target": "gad i mi brynu wal",
+   "known": "let me buy a wall"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1466L04B01",
+   "from": "S1466L04",
+   "target": "hen wal",
+   "known": "an old wall"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "paid daflu fo dros y wal",
+   "known": "don’t throw it over the wall",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

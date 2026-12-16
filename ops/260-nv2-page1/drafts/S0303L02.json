@@ -1,0 +1,142 @@
+{
+ "lego_id": "S0303L02",
+ "seed": 303,
+ "belt": "Brown",
+ "target": "dwylo",
+ "known": "hands",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0321L02",
+  "target": "dwylo"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0303L03B06",
+   "from": "S0303L03",
+   "target": "i gadw eich dwylo yn fan hyn",
+   "known": "to keep your hands here"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dwylo i fyny!",
+   "known": "hands up!",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae dwylo y babi mor fach",
+   "known": "the baby’s hands are so small",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae gen ti dwylo mawr",
+   "known": "you’ve got big hands",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "codi eich dwylo",
+   "known": "raise your hands",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fy nwylo",
+   "known": "my hands",
+   "fails": [
+    "does not contain the LEGO \"dwylo\" as whole words",
+    "untaught: nwylo"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "eich dwylo",
+   "known": "your hands",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae fy nwylo yn brifo",
+   "known": "my hands hurt",
+   "fails": [
+    "does not contain the LEGO \"dwylo\" as whole words",
+    "untaught: nwylo"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "golchi dwylo",
+   "known": "wash hands",
+   "fails": [
+    "untaught: golchi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae gen ti dwylo oer",
+   "known": "you’ve got cold hands",
+   "fails": [
+    "untaught: oer"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "golchi eich dwylo",
+   "known": "wash your hands",
+   "fails": [
+    "untaught: golchi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae fy nwylo i’n oer",
+   "known": "my hands are cold",
+   "fails": [
+    "does not contain the LEGO \"dwylo\" as whole words",
+    "untaught: nwylo oer"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae eich dwylo yn oer",
+   "known": "your hands are cold",
+   "fails": [
+    "untaught: oer"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"mae eich dwylo yn oer\" = \"your hands are cold\": untaught: oer"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dwylo",
+   "known": "hands",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0303L02 \"dwylo\"; component S1529L02/c \"dwylo\"; component S1529L02C02 \"dwylo\"",
+   "moved": false
+  }
+ ]
+}

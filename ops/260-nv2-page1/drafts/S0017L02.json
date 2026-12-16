@@ -1,0 +1,110 @@
+{
+ "lego_id": "S0017L02",
+ "seed": 17,
+ "belt": "Yellow",
+ "target": "am fis",
+ "known": "for a month",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0017L02",
+  "target": "am fis"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ymarfer siarad Cymraeg am fis",
+   "known": "I’m going to practise speaking Welsh for a month",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n mynd i ymarfer siarad Cymraeg am fis",
+    "known": "I’m going to practise speaking Welsh for a month"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i isio siarad Cymraeg am fis",
+   "known": "I wanted to speak Welsh for a month",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "o’n i’n moyn siarad Cymraeg am fis",
+    "known": "I wanted to speak Welsh for a month"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn dysgu siarad Cymraeg am fis",
+   "known": "I’ve been learning to speak Welsh for a month",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wedi bod yn dysgu siarad Cymraeg am fis",
+    "known": "I’ve been learning to speak Welsh for a month"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio trio siarad Cymraeg am fis",
+   "known": "I want to try to speak Welsh for a month",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn trio siarad Cymraeg am fis",
+    "known": "I want to try to speak Welsh for a month"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn ymarfer am fis",
+   "known": "I’ve been practising for a month",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio ymarfer siarad Cymraeg am fis",
+   "known": "I want to practise speaking Welsh for a month",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ddysgu Cymraeg am fis",
+   "known": "I’m going to learn Welsh for a month",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i isio ymarfer siarad Cymraeg am fis\" = \"I want to practise speaking Welsh for a month\": no use slot left",
+  "\"dw i’n mynd i ddysgu Cymraeg am fis\" = \"I’m going to learn Welsh for a month\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn dysgu Cymraeg am fis",
+   "known": "I’ve been learning Welsh for a month",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wedi bod yn dysgu Cymraeg am fis",
+    "known": "I’ve been learning Welsh for a month"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0017 \"dw i wedi bod yn dysgu Cymraeg am fis\"",
+   "moved": false
+  }
+ ]
+}

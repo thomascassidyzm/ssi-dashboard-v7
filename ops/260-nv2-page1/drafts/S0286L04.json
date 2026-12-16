@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0286L04",
+ "seed": 286,
+ "belt": "Brown",
+ "target": "fel na fydda i’n",
+ "known": "so that I don’t",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0304L06",
+  "target": "i fi beidio"
+ },
+ "moves": [
+  {
+   "from": "S0286L05",
+   "target": "fel na fydda i’n cael fy ngadael",
+   "known": "so that I don’t get left",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft",
+   "id": "cym_nv2_for_eng:S0286L05B02"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fel na fydda i’n mynd ar goll",
+   "known": "so that I don’t get lost",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel na fydda i’n anghofio",
+   "known": "so that I don’t forget",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "fel na fydda i’n sâl",
+   "known": "so that I’m not sick",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n redeg fel na fydda i’n colli",
+   "known": "I run so that I don’t lose",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fel na fydda i’n hwyr",
+   "known": "so that I’m not late",
+   "fails": [
+    "untaught: hwyr"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fel na fydda i’n cael fy ngadael",
+   "known": "so that I don’t get left",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: build S0286L05B02 \"fel na fydda i’n cael fy ngadael\"",
+   "moved": true
+  }
+ ]
+}

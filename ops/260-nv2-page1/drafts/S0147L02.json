@@ -1,0 +1,57 @@
+{
+ "lego_id": "S0147L02",
+ "seed": 147,
+ "belt": "Blue",
+ "target": "eich hunain",
+ "known": "yourself",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "oes gynnoch chi frawd eich hunain?",
+   "known": "have you got a brother yourself?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oes gynnoch chi chwaer eich hunain?",
+   "known": "have you got a sister yourself?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "oes gynnoch chi hogyn neu hogan eich hunain?",
+   "known": "have you got a son or a daughter yourself?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"oes gynnoch chi hogyn neu hogan eich hunain?\" = \"have you got a son or a daughter yourself?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "oes gynnoch chi blant eich hunain?",
+   "known": "have you got children yourself?",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: seed S0147 \"oes gynnoch chi blant eich hunain?\"",
+   "moved": false
+  }
+ ]
+}

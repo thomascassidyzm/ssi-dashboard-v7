@@ -1,0 +1,85 @@
+{
+ "lego_id": "S0019L01",
+ "seed": 19,
+ "belt": "Yellow",
+ "target": "o’n i’n trio",
+ "known": "I was trying",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0019L01",
+  "target": "o’n i’n trio"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0019L02U07",
+   "from": "S0019L02",
+   "target": "o’n i’n trio cofio beth dw i isio deud",
+   "known": "I was trying to remember what I want to say"
+  },
+  {
+   "from": "S0023L01",
+   "target": "o’n i’n trio cofio sut i ddeud rhywbeth",
+   "known": "I was trying to remember how to say something",
+   "role": "use",
+   "from_role": "use",
+   "cs237": "was a duplicate draft",
+   "id": "cym_nv2_for_eng:S0023L01U10"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "o’n i’n trio siarad Cymraeg",
+   "known": "I was trying to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "o’n i’n trio siarad Cymraeg",
+    "known": "I was trying to speak Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n trio cofio beth o’n i isio deud",
+   "known": "I was trying to remember what I wanted to say",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "o’n i’n trio cofio beth o’n i’n moyn dweud",
+    "known": "I was trying to remember what I wanted to say"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "o’n i’n trio dysgu Cymraeg",
+   "known": "I was trying to learn Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "o’n i’n trio cofio sut i ddeud rhywbeth",
+   "known": "I was trying to remember how to say something",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "o’n i’n trio cofio sut i ddweud rhywbeth",
+    "known": "I was trying to remember how to say something"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: use S0023L01U10 \"o’n i’n trio cofio sut i ddeud rhywbeth\"",
+   "moved": true
+  }
+ ]
+}

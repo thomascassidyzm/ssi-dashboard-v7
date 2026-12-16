@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0223L03",
+ "seed": 223,
+ "belt": "Purple",
+ "target": "’swn i chdi",
+ "known": "if I were you",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0235L03",
+  "target": "’sen i’n ti"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0226L01B01",
+   "from": "S0226L01",
+   "target": "fyddwn i ddim yn gwneud hynna ’swn i chdi",
+   "known": "I wouldn’t do that if I were you"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn aros ’swn i chdi",
+   "known": "I wouldn’t wait if I were you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mi fyddwn i’n mynd rŵan ’swn i chdi",
+   "known": "I’d go now if I were you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’swn i chdi, mi fyddwn i’n gofyn am help",
+   "known": "if I were you, I’d ask for help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "’swn i chdi, mi fyddwn i’n aros",
+   "known": "if I were you, I’d wait",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

@@ -1,0 +1,41 @@
+{
+ "lego_id": "S1648L01",
+ "seed": 1648,
+ "belt": "Black",
+ "target": "esgusodwch fi, be’ ddudoch chi?",
+ "known": "excuse me, what did you say?",
+ "build": 3,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "south_lego": {
+  "lego_id": "S1648L01",
+  "target": "esgusodwch fi, be’ ddwedoch chi?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "esgusodwch fi, be’ ddudoch chi? do’n i ddim yn clywed",
+   "known": "excuse me, what did you say? I didn’t hear",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "sori, esgusodwch fi, be’ ddudoch chi?",
+   "known": "sorry, excuse me, what did you say?",
+   "fails": [
+    "untaught: sori"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

@@ -1,0 +1,83 @@
+{
+ "lego_id": "S0261L01",
+ "seed": 261,
+ "belt": "Purple",
+ "target": "gad i mi",
+ "known": "let me",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0278L01",
+  "target": "gad i fi"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1466L01B02",
+   "from": "S1466L01",
+   "target": "gad i mi stopio",
+   "known": "let me stop"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1466L01U01",
+   "from": "S1466L01",
+   "target": "mae’n ddrwg gen i, ond gad i mi esbonio",
+   "known": "I’m sorry, but let me explain"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "gad i mi helpu",
+   "known": "let me help",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gad i mi feddwl",
+   "known": "let me think",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "gad i mi drio",
+   "known": "let me try",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "gad i mi helpu",
+   "known": "let me help",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"gad i mi helpu\" = \"let me help\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "gad i mi",
+   "known": "let me",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0261L01 \"gad i mi\"; lego S1466L01 \"gad i mi\"",
+   "moved": false
+  }
+ ]
+}

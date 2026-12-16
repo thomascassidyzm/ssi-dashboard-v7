@@ -1,0 +1,76 @@
+{
+ "lego_id": "S0138L01",
+ "seed": 138,
+ "belt": "Blue",
+ "target": "eich plant",
+ "known": "your children",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0138L01",
+  "target": "eich plant chi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n nabod eich plant",
+   "known": "I know your children",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n nabod eich plant chi",
+    "known": "I know your children"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wela i eich plant ’fory",
+   "known": "I’ll see your children tomorrow",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wela i eich plant chi ’fory",
+    "known": "I’ll see your children tomorrow"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "lle mae eich plant?",
+   "known": "where are your children?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ble mae eich plant chi?",
+    "known": "where are your children?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n licio eich plant",
+   "known": "I like your children",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n hoffi eich plant chi",
+    "known": "I like your children"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae eich plant yn siarad Cymraeg yn dda iawn",
+   "known": "your children speak Welsh very well",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

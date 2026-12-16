@@ -1,0 +1,39 @@
+{
+ "lego_id": "S0001L03",
+ "seed": 1,
+ "belt": "White",
+ "target": "Cymraeg",
+ "known": "Welsh",
+ "build": 1,
+ "use": 0,
+ "needB": 2,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0001L03",
+  "target": "Cymraeg"
+ },
+ "moves": [],
+ "drafts": [],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 2,
+  "use": 5
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i isio siarad Cymraeg",
+   "known": "I want to speak Welsh",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i’n moyn siarad Cymraeg",
+    "known": "I want to speak Welsh"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0001 \"dw i isio siarad Cymraeg\"",
+   "moved": false
+  }
+ ],
+ "exhausted": "seed 1 teaches only dw i isio / siarad / Cymraeg: every phrase they make is already in the course"
+}

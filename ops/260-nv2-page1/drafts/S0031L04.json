@@ -1,0 +1,42 @@
+{
+ "lego_id": "S0031L04",
+ "seed": 31,
+ "belt": "Orange",
+ "target": "dw i’n meddwl bo’ hi’n ddiddorol",
+ "known": "I think it’s interesting",
+ "build": 7,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "south_lego": {
+  "lego_id": "S0029L01",
+  "target": "dw i’n meddwl bod hi’n ddiddorol"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n trio dysgu mwy achos dw i’n meddwl bo’ hi’n ddiddorol",
+   "known": "I’m trying to learn more because I think it’s interesting",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i isio ymarfer mwy achos dw i’n meddwl bo’ hi’n ddiddorol",
+   "known": "I want to practise more because I think it’s interesting",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

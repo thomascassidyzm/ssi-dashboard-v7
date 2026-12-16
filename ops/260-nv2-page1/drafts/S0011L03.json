@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0011L03",
+ "seed": 11,
+ "belt": "Yellow",
+ "target": "well i mi",
+ "known": "I’d better",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "south_lego": {
+  "lego_id": "S0011L03",
+  "target": "well i fi"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "well i mi ymarfer siarad Cymraeg rŵan",
+   "known": "I’d better practise speaking Welsh now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "well i fi ymarfer siarad Cymraeg nawr",
+    "known": "I’d better practise speaking Welsh now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "well i mi ddysgu sut i ddeud rhywbeth",
+   "known": "I’d better learn how to say something",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "well i fi ddysgu sut i ddweud rhywbeth",
+    "known": "I’d better learn how to say something"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "well i mi ymarfer rŵan",
+   "known": "I’d better practise now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "well i fi ymarfer nawr",
+    "known": "I’d better practise now"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

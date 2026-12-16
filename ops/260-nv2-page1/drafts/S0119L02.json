@@ -1,0 +1,86 @@
+{
+ "lego_id": "S0119L02",
+ "seed": 119,
+ "belt": "Blue",
+ "target": "yfed",
+ "known": "to drink",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0119L02",
+  "target": "yfed"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0121L01B07",
+   "from": "S0121L01",
+   "target": "dw i ddim isio yfed hynna",
+   "known": "I don’t want to drink that"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0121L01U01",
+   "from": "S0121L01",
+   "target": "dw i isio digon i yfed",
+   "known": "I want enough to drink"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0123L03U02",
+   "from": "S0123L03",
+   "target": "weithiau dw i angen rhywbeth i yfed",
+   "known": "sometimes I need something to drink"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0137L01U21",
+   "from": "S0137L01",
+   "target": "weles i beth oedd o isio yfed",
+   "known": "I saw what he wanted to drink"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i isio rhywbeth i yfed",
+   "known": "I want something to drink",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "be’ dach chi isio yfed?",
+   "known": "what do you want to drink?",
+   "fails": [
+    "untaught: dach chi"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"be’ dach chi isio yfed?\" = \"what do you want to drink?\": untaught: dach chi"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "wyt ti isio rhywbeth i yfed?",
+   "known": "do you want something to drink?",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "wyt ti’n moyn rhywbeth i yfed?",
+    "known": "do you want something to drink?"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S1625 \"wyt ti isio rhywbeth i yfed?\"",
+   "moved": false
+  }
+ ]
+}

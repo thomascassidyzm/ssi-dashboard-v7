@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0287L03",
+ "seed": 287,
+ "belt": "Brown",
+ "target": "yn yr ardal hon",
+ "known": "in this area",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1506L03B01",
+   "from": "S1506L03",
+   "target": "byw yn yr ardal hon",
+   "known": "live around here"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n byw yn yr ardal hon",
+   "known": "I live in this area",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n byw yn yr ardal hon?",
+   "known": "do you live in this area?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn nabod neb yn yr ardal hon",
+   "known": "I don’t know anyone in this area",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n gweithio yn yr ardal hon",
+   "known": "she works in this area",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

@@ -1,0 +1,66 @@
+{
+ "lego_id": "S0010L01",
+ "seed": 10,
+ "belt": "Yellow",
+ "target": "beth",
+ "known": "what",
+ "build": 8,
+ "use": 4,
+ "needB": 0,
+ "needU": 1,
+ "south_lego": {
+  "lego_id": "S0010L01",
+  "target": "beth"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n trio cofio beth dw i isio deud",
+   "known": "I’m trying to remember what I want to say",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fedra i ddim deud beth dw i isio deud",
+   "known": "I can’t say what I want to say",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i angen dysgu beth i ddeud",
+   "known": "I need to learn what to say",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"fedra i ddim deud beth dw i isio deud\" = \"I can’t say what I want to say\": no use slot left",
+  "\"dw i angen dysgu beth i ddeud\" = \"I need to learn what to say\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "fedra i ddim cofio beth dw i isio deud",
+   "known": "I can’t remember what I want to say",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "alla i ddim cofio beth dw i’n moyn dweud",
+    "known": "I can’t remember what I want to say"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0010 \"fedra i ddim cofio beth dw i isio deud\"",
+   "moved": false
+  }
+ ]
+}

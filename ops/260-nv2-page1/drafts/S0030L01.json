@@ -1,0 +1,82 @@
+{
+ "lego_id": "S0030L01",
+ "seed": 30,
+ "belt": "Orange",
+ "target": "mae’n",
+ "known": "it is",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "mae’n ddiddorol siarad Cymraeg",
+   "known": "it’s interesting to speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n ddiddorol dysgu Cymraeg",
+   "known": "it’s interesting to learn Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n ddiddorol siarad efo chdi",
+   "known": "it’s interesting to speak with you",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n ddiddorol ymarfer",
+   "known": "it’s interesting to practise",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae’n ddiddorol dysgu sut i siarad Cymraeg",
+   "known": "it’s interesting to learn how to speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl bo’ hi’n ddiddorol, ac mae’n ddiddorol",
+   "known": "I think it’s interesting, and it is interesting",
+   "fails": [
+    "untaught: hi"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae’n ddiddorol iawn",
+   "known": "it’s very interesting",
+   "fails": [
+    "untaught: iawn"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "ond mae’n ddiddorol iawn rŵan",
+   "known": "but it’s very interesting now",
+   "fails": [
+    "untaught: iawn"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

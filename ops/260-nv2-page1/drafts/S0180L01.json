@@ -1,0 +1,80 @@
+{
+ "lego_id": "S0180L01",
+ "seed": 180,
+ "belt": "Purple",
+ "target": "oedd yn mynd",
+ "known": "it was going",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0186L02",
+  "target": "oedd hi’n mynd"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "oedd yn mynd yn dda",
+   "known": "it was going well",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oedd hi’n mynd yn dda",
+    "known": "it was going well"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd yn mynd yn araf",
+   "known": "it was going slowly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oedd hi’n mynd yn araf",
+    "known": "it was going slowly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd yn mynd yn eitha’ cyflym",
+   "known": "it was going fairly quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oedd hi’n mynd yn eitha’ clou",
+    "known": "it was going fairly quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd yn mynd heibio mor gyflym",
+   "known": "it was going past so quickly",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oedd hi’n mynd heibio mor glou",
+    "known": "it was going past so quickly"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd yn mynd i fod yn dda",
+   "known": "it was going to be good",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "oedd hi’n mynd i fod yn dda",
+    "known": "it was going to be good"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

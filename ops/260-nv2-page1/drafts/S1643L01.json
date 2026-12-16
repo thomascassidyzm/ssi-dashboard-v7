@@ -1,0 +1,46 @@
+{
+ "lego_id": "S1643L01",
+ "seed": 1643,
+ "belt": "Black",
+ "target": "esgusodwch fi, dach chi isio?",
+ "known": "excuse me, do you want?",
+ "build": 2,
+ "use": 3,
+ "needB": 1,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S1643L01",
+  "target": "esgusodwch fi, ŷch chi’n moyn?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "esgusodwch fi, dach chi isio panad?",
+   "known": "excuse me, do you want a cuppa?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi isio eistedd?",
+   "known": "excuse me, do you want to sit?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "esgusodwch fi, dach chi isio help?",
+   "known": "excuse me, do you want help?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

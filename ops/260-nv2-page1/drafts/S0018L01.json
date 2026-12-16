@@ -1,0 +1,133 @@
+{
+ "lego_id": "S0018L01",
+ "seed": 18,
+ "belt": "Yellow",
+ "target": "dw i wedi bod yn siarad",
+ "known": "I’ve been speaking",
+ "build": 4,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": {
+  "lego_id": "S0018L01",
+  "target": "dw i wedi bod yn siarad"
+ },
+ "moves": [
+  {
+   "from": "S0018L02",
+   "target": "dw i wedi bod yn siarad Cymraeg am tua mis",
+   "known": "I’ve been speaking Welsh for about a month",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft",
+   "id": "cym_nv2_for_eng:S0018L02B07"
+  },
+  {
+   "from": "S0029L01",
+   "target": "dw i wedi bod yn siarad am tua mis",
+   "known": "I’ve been speaking for about a month",
+   "role": "use",
+   "from_role": "build",
+   "cs237": "was a duplicate draft",
+   "id": "cym_nv2_for_eng:S0029L01B05"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad Cymraeg am fis rŵan",
+   "known": "I’ve been speaking Welsh for a month now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wedi bod yn siarad Cymraeg am fis nawr",
+    "known": "I’ve been speaking Welsh for a month now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ond dw i wedi bod yn siarad Cymraeg am tua mis rŵan",
+   "known": "but I’ve been speaking Welsh for about a month now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ond dw i wedi bod yn siarad Cymraeg am biti mis nawr",
+    "known": "but I’ve been speaking Welsh for about a month now"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad am fis rŵan",
+   "known": "I’ve been speaking for a month now",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ond dw i wedi bod yn siarad Cymraeg",
+   "known": "but I’ve been speaking Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad yn y Gymraeg",
+   "known": "I’ve been speaking in Welsh",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ond dw i wedi bod yn siarad Cymraeg\" = \"but I’ve been speaking Welsh\": no use slot left",
+  "\"dw i wedi bod yn siarad yn y Gymraeg\" = \"I’ve been speaking in Welsh\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad Cymraeg am tua mis",
+   "known": "I’ve been speaking Welsh for about a month",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wedi bod yn siarad Cymraeg am biti mis",
+    "known": "I’ve been speaking Welsh for about a month"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: build S0018L02B07 \"dw i wedi bod yn siarad Cymraeg am tua mis\"",
+   "moved": true
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad am tua mis",
+   "known": "I’ve been speaking for about a month",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wedi bod yn siarad am biti mis",
+    "known": "I’ve been speaking for about a month"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: build S0029L01B05 \"dw i wedi bod yn siarad am tua mis\"",
+   "moved": true
+  },
+  {
+   "role": "use",
+   "target": "dw i wedi bod yn siarad Cymraeg am tua mis rŵan",
+   "known": "I’ve been speaking Welsh for about a month now",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i wedi bod yn siarad Cymraeg am biti mis nawr",
+    "known": "I’ve been speaking Welsh for about a month now"
+   },
+   "english_has_clip": true,
+   "why": "already in the course: seed S0018 \"dw i wedi bod yn siarad Cymraeg am tua mis rŵan\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "lego_id": "S0295L01",
+ "seed": 295,
+ "belt": "Brown",
+ "target": "fyddwn i ddim yn",
+ "known": "I wouldn’t",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": null,
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1012L01B02",
+   "from": "S1012L01",
+   "target": "fyddwn i ddim yn yfed gormod",
+   "known": "I wouldn’t drink too much"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1012L01U03",
+   "from": "S1012L01",
+   "target": "fyddwn i ddim yn esbonio be’ ddudest ti",
+   "known": "I wouldn’t explain what you said"
+  },
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S1012L01U04",
+   "from": "S1012L01",
+   "target": "dw i’n meddwl fyddwn i ddim yn aros am fy nhad",
+   "known": "I think I wouldn’t wait for my father"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn aros",
+   "known": "I wouldn’t wait",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "fyddwn i ddim yn poeni",
+   "known": "I wouldn’t worry",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

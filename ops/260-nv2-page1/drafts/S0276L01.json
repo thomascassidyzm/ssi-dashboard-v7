@@ -1,0 +1,120 @@
+{
+ "lego_id": "S0276L01",
+ "seed": 276,
+ "belt": "Purple",
+ "target": "ddaw nesa’",
+ "known": "going to come next",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "be’ ddaw nesa’?",
+   "known": "what’s going to come next?",
+   "adapted_from_south": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim yn gwybod be’ ddaw nesa’",
+   "known": "I don’t know what’s going to come next",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i isio gwybod be’ ddaw nesa’",
+   "known": "I want to know what’s going to come next",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pa un ddaw nesa’, ti’n meddwl?",
+   "known": "which one will come next, do you think?",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl am be’ ddaw nesa’",
+   "known": "I’m thinking about what’s going to come next",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pwy ddaw nesa’?",
+   "known": "who’s going to come next?",
+   "fails": [
+    "untaught: pwy"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "beth ddaw nesa’, tybed?",
+   "known": "what’s going to come next, I wonder?",
+   "fails": [
+    "untaught: tybed"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pa un ddaw nesa’, tybed",
+   "known": "which one will come next",
+   "fails": [
+    "untaught: tybed"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pwy ddaw nesa’?",
+   "known": "who’s going to come next?",
+   "fails": [
+    "untaught: pwy"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "pwy ddaw nesa’?",
+   "known": "who’s going to come next?",
+   "fails": [
+    "untaught: pwy"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl am be’ ddaw nesa’",
+   "known": "I’m thinking about what’s going to come next",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pwy ddaw nesa’?\" = \"who’s going to come next?\": untaught: pwy",
+  "\"dw i’n meddwl am be’ ddaw nesa’\" = \"I’m thinking about what’s going to come next\": duplicate Welsh; duplicate English"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "use",
+   "target": "ddaw nesa’",
+   "known": "going to come next",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0276L01 \"ddaw nesa’\"; lego S1493L01 \"ddaw nesa’\"",
+   "moved": false
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "lego_id": "S0264L03",
+ "seed": 264,
+ "belt": "Purple",
+ "target": "nad ydan ni ddim",
+ "known": "that we don’t",
+ "build": 1,
+ "use": 0,
+ "needB": 2,
+ "needU": 5,
+ "south_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "build",
+   "target": "nad ydan ni ddim yn gwybod",
+   "known": "that we don’t know",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae hi’n gwybod nad ydan ni ddim yn barod",
+   "known": "she knows that we aren’t ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dydy hynna ddim yn golygu nad ydan ni ddim yn hapus",
+   "known": "that doesn’t mean that we aren’t happy",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ddudes i nad ydan ni ddim isio mynd",
+   "known": "I said that we don’t want to go",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti’n gwybod nad ydan ni ddim yn siarad Cymraeg",
+   "known": "you know that we don’t speak Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl nad ydan ni ddim yn barod",
+   "known": "I think that we aren’t ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "build",
+   "target": "nad ydan ni ddim yn barod",
+   "known": "that we aren’t ready",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n meddwl nad ydan ni ddim yn deall",
+   "known": "I think that we don’t understand",
+   "fails": [
+    "untaught: deall"
+   ]
+  },
+  {
+   "role": "build",
+   "target": "nad ydan ni ddim isio",
+   "known": "that we don’t want",
+   "fails": [
+    "no build slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"nad ydan ni ddim isio\" = \"that we don’t want\": no build slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": [
+  {
+   "role": "build",
+   "target": "nad ydan ni ddim",
+   "known": "that we don’t",
+   "adapted_from_south": null,
+   "english_has_clip": true,
+   "why": "already in the course: lego S0264L03 \"nad ydan ni ddim\"; lego S1472L02 \"nad ydan ni ddim\"",
+   "moved": false
+  }
+ ]
+}

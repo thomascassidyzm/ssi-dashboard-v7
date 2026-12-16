@@ -1,0 +1,581 @@
+{
+ "belt": "White",
+ "applied": [
+  {
+   "item": "S0002L01U5",
+   "kind": "new",
+   "id": "S0002L01U01",
+   "role": "use",
+   "known": "I want to try to learn to speak",
+   "target": "dw i isio trio dysgu siarad",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0003L01U3",
+   "kind": "new",
+   "id": "S0003L01U03",
+   "role": "use",
+   "known": "I’m going to try to learn to speak Welsh",
+   "target": "dw i’n mynd i drio dysgu siarad Cymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0004L01U5",
+   "kind": "new",
+   "id": "S0004L01U01",
+   "role": "use",
+   "known": "I want to try to practise Welsh",
+   "target": "dw i isio trio ymarfer Cymraeg",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0005L01U4",
+   "kind": "new",
+   "id": "S0005L01U01",
+   "role": "use",
+   "known": "I’m going to try to practise speaking",
+   "target": "dw i’n mynd i drio ymarfer siarad",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0006L01U5",
+   "kind": "new",
+   "id": "S0006L01U01",
+   "role": "use",
+   "known": "I can’t remember how to learn to speak",
+   "target": "fedra i ddim cofio sut i ddysgu siarad",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "item": "S0006L02U4",
+   "kind": "new",
+   "id": "S0006L02U01",
+   "role": "use",
+   "known": "I want to remember how to practise speaking",
+   "target": "dw i isio cofio sut i ymarfer siarad",
+   "pinned": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  }
+ ],
+ "skipped": [
+  "S0002L01U1 unanswered",
+  "S0002L01U2 unanswered",
+  "S0002L01U3 unanswered",
+  "S0002L01U4 unanswered",
+  "S0003L01U1 unanswered",
+  "S0003L01U2 unanswered",
+  "S0004L01U1 unanswered",
+  "S0004L01U2 unanswered",
+  "S0004L01U3 unanswered",
+  "S0004L01U4 unanswered",
+  "S0005L01M1 unanswered",
+  "S0005L01U1 unanswered",
+  "S0005L01U2 unanswered",
+  "S0005L01U3 unanswered",
+  "S0006L01U1 unanswered",
+  "S0006L01U2 unanswered",
+  "S0006L01U3 unanswered",
+  "S0006L01U4 unanswered",
+  "S0006L02M1 unanswered",
+  "S0006L02U1 unanswered",
+  "S0006L02U2 unanswered",
+  "S0006L02U3 unanswered",
+  "S0006L03M1 unanswered",
+  "S0006L03U1 unanswered",
+  "S0006L03U2 unanswered",
+  "S0006L03U3 unanswered",
+  "S0007L01M1 unanswered",
+  "S0007L01U1 unanswered",
+  "S0007L02M1 unanswered",
+  "S0007L02M2 unanswered",
+  "S0007L02M3 unanswered",
+  "S0007L02M4 unanswered"
+ ],
+ "duplicates": [],
+ "refused": [],
+ "pins": [
+  [
+   "S0002L01U01",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio trio dysgu siarad"
+  ],
+  [
+   "S0002L01U01",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio trio dysgu siarad"
+  ],
+  [
+   "S0002L01U01",
+   "known",
+   "human_aran_eng",
+   "I want to try to learn to speak"
+  ],
+  [
+   "S0003L01U03",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i’n mynd i drio dysgu siarad Cymraeg"
+  ],
+  [
+   "S0003L01U03",
+   "target2",
+   "human_aran_cym_n",
+   "dw i’n mynd i drio dysgu siarad Cymraeg"
+  ],
+  [
+   "S0003L01U03",
+   "known",
+   "human_aran_eng",
+   "I’m going to try to learn to speak Welsh"
+  ],
+  [
+   "S0004L01U01",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio trio ymarfer Cymraeg"
+  ],
+  [
+   "S0004L01U01",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio trio ymarfer Cymraeg"
+  ],
+  [
+   "S0004L01U01",
+   "known",
+   "human_aran_eng",
+   "I want to try to practise Welsh"
+  ],
+  [
+   "S0005L01U01",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i’n mynd i drio ymarfer siarad"
+  ],
+  [
+   "S0005L01U01",
+   "target2",
+   "human_aran_cym_n",
+   "dw i’n mynd i drio ymarfer siarad"
+  ],
+  [
+   "S0005L01U01",
+   "known",
+   "human_aran_eng",
+   "I’m going to try to practise speaking"
+  ],
+  [
+   "S0006L01U01",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "fedra i ddim cofio sut i ddysgu siarad"
+  ],
+  [
+   "S0006L01U01",
+   "target2",
+   "human_aran_cym_n",
+   "fedra i ddim cofio sut i ddysgu siarad"
+  ],
+  [
+   "S0006L01U01",
+   "known",
+   "human_aran_eng",
+   "I can’t remember how to learn to speak"
+  ],
+  [
+   "S0006L02U01",
+   "target1",
+   "human_catrinlliar_cym_n",
+   "dw i isio cofio sut i ymarfer siarad"
+  ],
+  [
+   "S0006L02U01",
+   "target2",
+   "human_aran_cym_n",
+   "dw i isio cofio sut i ymarfer siarad"
+  ],
+  [
+   "S0006L02U01",
+   "known",
+   "human_aran_eng",
+   "I want to remember how to practise speaking"
+  ]
+ ],
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0002L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 2,
+    "lego_index": 1,
+    "known_text": "I want to try to learn to speak",
+    "target_text": "dw i isio trio dysgu siarad",
+    "position": 5,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " trio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0001L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0002L01U5",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0003L01U03",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 3,
+    "lego_index": 1,
+    "known_text": "I’m going to try to learn to speak Welsh",
+    "target_text": "dw i’n mynd i drio dysgu siarad Cymraeg",
+    "position": 10,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0003L01",
+      "target": "dw i’n mynd i",
+      "known": "I’m going to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " drio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " dysgu",
+      "known": "to learn",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0002L01",
+     "S0001L02",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0003L01U3",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0004L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 4,
+    "lego_index": 1,
+    "known_text": "I want to try to practise Welsh",
+    "target_text": "dw i isio trio ymarfer Cymraeg",
+    "position": 6,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 6,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " trio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " ymarfer",
+      "known": "to practise",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0001L03",
+      "target": " Cymraeg",
+      "known": "Welsh",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0001L03"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0004L01U5",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0005L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 5,
+    "lego_index": 1,
+    "known_text": "I’m going to try to practise speaking",
+    "target_text": "dw i’n mynd i drio ymarfer siarad",
+    "position": 6,
+    "lego_position": "end",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 7,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0003L01",
+      "target": "dw i’n mynd i",
+      "known": "I’m going to",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " drio",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0005L01",
+      "target": " ymarfer siarad",
+      "known": "to practise speaking",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "connected_lego_ids": [
+     "S0003L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0005L01U4",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0006L01U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 6,
+    "lego_index": 1,
+    "known_text": "I can’t remember how to learn to speak",
+    "target_text": "fedra i ddim cofio sut i ddysgu siarad",
+    "position": 8,
+    "lego_position": "start",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0006L01",
+      "target": "fedra i ddim",
+      "known": "I can’t",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ddysgu",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " siarad",
+      "known": "to speak",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0006L02",
+     "S0006L03",
+     "S0001L02"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0006L01U5",
+     "job": "260"
+    }
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "cym_nv2_for_eng:S0006L02U01",
+    "course_code": "cym_nv2_for_eng",
+    "seed_number": 6,
+    "lego_index": 2,
+    "known_text": "I want to remember how to practise speaking",
+    "target_text": "dw i isio cofio sut i ymarfer siarad",
+    "position": 7,
+    "lego_position": "middle",
+    "phrase_role": "use",
+    "status": "released",
+    "introduce": true,
+    "version": 1,
+    "word_count": 8,
+    "lego_count": 1,
+    "decomposition": [
+     {
+      "legoId": "S0001L01",
+      "target": "dw i isio",
+      "known": "I want",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0006L02",
+      "target": " cofio",
+      "known": "to remember",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0006L03",
+      "target": " sut",
+      "known": "how",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " i",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0005L01",
+      "target": " ymarfer siarad",
+      "known": "to practise speaking",
+      "isGhost": false
+     }
+    ],
+    "connected_lego_ids": [
+     "S0001L01",
+     "S0006L03",
+     "S0005L01"
+    ],
+    "metadata": {
+     "source": "cs #237 draft, reviewed (cs #260)",
+     "review_item": "S0006L02U4",
+     "job": "260"
+    }
+   }
+  }
+ ]
+}

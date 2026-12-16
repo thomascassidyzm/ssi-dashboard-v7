@@ -1,0 +1,58 @@
+{
+ "lego_id": "S0012L02",
+ "seed": 12,
+ "belt": "Yellow",
+ "target": "a",
+ "known": "and",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "south_lego": {
+  "lego_id": "S0012L02",
+  "target": "ac"
+ },
+ "moves": [
+  {
+   "role": "use",
+   "id": "cym_nv2_for_eng:S0018L02B01",
+   "from": "S0018L02",
+   "target": "a dw i dal isio gwella",
+   "known": "and I still want to improve"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "a dw i isio deud rhywbeth",
+   "known": "and I want to say something",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "a fedra i ddim cofio beth dw i isio deud",
+   "known": "and I can’t remember what I want to say",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "ac alla i ddim cofio beth dw i’n moyn dweud",
+    "known": "and I can’t remember what I want to say"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "a dw i isio dysgu Cymraeg",
+   "known": "and I want to learn Welsh",
+   "adapted_from_south": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}

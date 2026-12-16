@@ -1,0 +1,47 @@
+{
+ "lego_id": "S0119L01",
+ "seed": 119,
+ "belt": "Blue",
+ "target": "digon",
+ "known": "enough",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "south_lego": {
+  "lego_id": "S0119L01",
+  "target": "digon"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i ’di gwneud digon",
+   "known": "I’ve done enough",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ’di gwneud digon",
+    "known": "I’ve done enough"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di ymarfer digon",
+   "known": "I’ve practised enough",
+   "adapted_from_south": {
+    "id": "cs197-south-draft",
+    "target": "dw i ’di ymarfer digon",
+    "known": "I’ve practised enough"
+   },
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ },
+ "cs237_removed": []
+}
