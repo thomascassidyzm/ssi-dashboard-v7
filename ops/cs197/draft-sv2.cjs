@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 // cs #197 (Aran, 2026-12-16): DRAFTS ONLY for cym_sv2_for_eng's under-minimum LEGOs. No DB, no course writes, no TTS.
+// Style (Aran, 2026-12-16): where spoken Welsh has more than one natural form (fy nhad / fy nhad i), vary it across
+// drafts as a speaker would; never flatten to one form. The gate still rules: the LEGO literal must appear exactly.
 // Inputs (read-only, from Popty's GET /api/production/<course>/seeds):
 //   node draft-sv2.cjs <sv2-seeds.json> <nv2-seeds.json> <sv2-reuse.json (output of sv2-under-minimum-reuse)> [belt...]
 // Per short LEGO: the reuse moves from #179's rule, then NEW phrases up to >=3 build + >=5 use, written by the
