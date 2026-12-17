@@ -1,2 +1,5 @@
 - 17 Dec 11:40Z link 1 (#880): a=cap/stopped, b=call B pending, c=done, d=batch 2 ready, e=none
 - 17 Dec link 2 (#883): KAI GO: pdc_for_eng F2 batch 2 (23 rows, lego op fixed to lego.update) event d879cf39-3cf3-41b3-b9c9-9ede2c494774 — F2 complete 48/48
+- 17 Dec link 2 (#883): KAI GO: pdc_for_eng F3 noun capitals (15 rows, keep approved) event ded35617-161c-45f0-b18b-5704433b6bcd. S0076L03U04 held into F6.2 (its full text is not in the plan, and F6.2 rewrites that LEGO anyway).
+- GAP (jpn_for_eng call B, held for January): Kai's yes (16 Dec 12:04Z) covers the text, but the apply order renders ~80 clips first (1,284 Cartesia chars). 13 need a voice decision (EXISTS_IN_LANGUAGE) and 18 were never priced (BULK_DRY_RUN_ON_LIVE). Holiday go = no new spend, and a text-only apply would leave the old audio on the new text. Not applied.
+- NEXT (pdc_for_eng, milestones per origin/cs/204-…-link-2 ops/871-pdc-apply/NEXT-LINK-BRIEF.txt): F7, then F6 cases 3/4/6/8, F6.5, F6.10, F6.11, F6.9, F6.2 (+S0076L03U04 capital), F6.1, F6.7, F4, F1. Bodies + outputs go in ops/kai-holiday/pdc/. Note: the edit-batch LEGO op is lego.update with lego_id (b02 had it wrong).
