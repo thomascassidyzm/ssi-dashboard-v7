@@ -1,1 +1,2 @@
 - 17 Dec 11:40Z link 1 (#880): a=cap/stopped, b=call B pending, c=done, d=batch 2 ready, e=none
+- 17 Dec 10:45Z link 2 (#892) stream e: jpn_for_eng lego-check plan on copy ssi_copy_20261217t033000z (Heard 1 · One thing 11 · Parts 159, mostly inflection false positives); nothing applied. plan-url: https://watson.saysomethingin.app/k/P8VQZcv-2aCNt-y9fU3-ev/d/d872db68 (planned so far: cym_anthem_for_jpn, jpn_for_eng)
