@@ -1,1 +1,2 @@
 - 17 Dec 11:40Z link 1 (#880): a=cap/stopped, b=call B pending, c=done, d=batch 2 ready, e=none
+- 17 Dec link 2 (#882): e = read-only plan cym_anthem_for_jpn (no target1/2 voice, no running-order lines; nightly copy 20261217t0330z). plan-url: https://watson.saysomethingin.app/k/0OJNMCwOIkmprTnqXQajqk/d/a3a3b879
