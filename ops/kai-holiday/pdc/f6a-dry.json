@@ -1,0 +1,185 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0226L01B02",
+   "expect": {
+    "target_text": "sell Mann"
+   },
+   "set": {
+    "target_text": "seller Mann"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0226L01U02",
+   "expect": {
+    "target_text": "ich will sell Mann sehne"
+   },
+   "set": {
+    "target_text": "ich will seller Mann sehne"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0226L01U03",
+   "expect": {
+    "target_text": "kannscht du sell Mann frooge?"
+   },
+   "set": {
+    "target_text": "kannscht du seller Mann frooge?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0226L01U06",
+   "expect": {
+    "target_text": "ich hab sell Mann gheert"
+   },
+   "set": {
+    "target_text": "ich hab seller Mann gheert"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0176L03B03",
+   "expect": {
+    "target_text": "letscht Yaahr"
+   },
+   "set": {
+    "target_text": "letschtes Yaahr"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 242,
+   "expect": {
+    "target_text": "Ich will sie meh Zeit gewwe."
+   },
+   "set": {
+    "target_text": "Ich will ihr meh Zeit gewwe."
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0242L01",
+   "expect": {
+    "target_text": "sie"
+   },
+   "set": {
+    "target_text": "ihr"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01B01",
+   "expect": {
+    "target_text": "sie gewwe"
+   },
+   "set": {
+    "target_text": "ihr gewwe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01B02",
+   "expect": {
+    "target_text": "sie saage"
+   },
+   "set": {
+    "target_text": "ihr saage"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01B03",
+   "expect": {
+    "target_text": "sie weise"
+   },
+   "set": {
+    "target_text": "ihr weise"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01B04",
+   "expect": {
+    "target_text": "sie meh Zeit gewwe"
+   },
+   "set": {
+    "target_text": "ihr meh Zeit gewwe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01U01",
+   "expect": {
+    "target_text": "ich will sie en Buch gewwe"
+   },
+   "set": {
+    "target_text": "ich will ihr en Buch gewwe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01U02",
+   "expect": {
+    "target_text": "nadierlich kannscht du sie saage"
+   },
+   "set": {
+    "target_text": "nadierlich kannscht du ihr saage"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01U03",
+   "expect": {
+    "target_text": "ich waer sie es Buch weise"
+   },
+   "set": {
+    "target_text": "ich waer ihr es Buch weise"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01U04",
+   "expect": {
+    "target_text": "mir wolle sie saage, was mir wolle"
+   },
+   "set": {
+    "target_text": "mir wolle ihr saage, was mir wolle"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01U05",
+   "expect": {
+    "target_text": "ich hoff, du waerrscht sie alles saage"
+   },
+   "set": {
+    "target_text": "ich hoff, du waerrscht ihr alles saage"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0242L01U06",
+   "expect": {
+    "target_text": "ich will sie en bissel meh Zeit gewwe"
+   },
+   "set": {
+    "target_text": "ich will ihr en bissel meh Zeit gewwe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0635L02U05",
+   "expect": {
+    "target_text": "ich hett mich net gedraut fer ihre saage sell iss der Jane ihr Sack"
+   },
+   "set": {
+    "target_text": "ich hett mich net gedraut fer ihr saage sell iss der Jane ihr Sack"
+   }
+  }
+ ],
+ "previewTiles": true
+}
