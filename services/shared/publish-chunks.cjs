@@ -79,6 +79,15 @@ function schedulePublish(courseCode) {
   try {
     const cfg = publishConfig()
     if (!courseCode || !isPublishable(courseCode, cfg)) return false
+    // Serverless (popty.app runs on Vercel): a function is frozen once it answers, so a
+    // debounce timer never fires. Publish now and keep the function alive with the
+    // platform's waitUntil (the hook @vercel/functions wraps). cs #19·AZ
+    const ctx = globalThis[Symbol.for('@vercel/request-context')]
+    const waitUntil = ctx && ctx.get && ctx.get() && ctx.get().waitUntil
+    if (process.env.VERCEL && typeof waitUntil === 'function') {
+      waitUntil(publishCourse(courseCode).catch(() => {}))
+      return true
+    }
     clearTimeout(timers.get(courseCode))
     const t = setTimeout(() => {
       timers.delete(courseCode)
