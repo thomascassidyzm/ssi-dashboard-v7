@@ -6,21 +6,19 @@
 {"file":"ops/jpn-call-e-960/batches/del-06.json","event":"e94b6543-dafa-4150-8bd9-e8d951bdf1f0"}
 {"file":"ops/jpn-call-e-960/batches/del-07.json","event":"c6de7dfc-fe51-4e52-b881-8279842c3b8b"}
 {"file":"ops/jpn-call-e-960/batches/del-08.json","event":"fff76a5e-e25b-4d2b-9c97-341b6fc192f1"}
-{"file":"ops/jpn-call-e-960/batches/del-09.json","event":"Traceback (most recent call last):
-  File "<string>", line 1, in <module>
-    import json,sys;d=json.load(sys.stdin);print(d.get('event_id') if d.get('ok') and d.get('applied') else 'FAIL '+json.dumps(d)[:400])
-                      ~~~~~~~~~^^^^^^^^^^^
-  File "/usr/lib/python3.14/json/__init__.py", line 298, in load
-    return loads(fp.read(),
-        cls=cls, object_hook=object_hook,
-        parse_float=parse_float, parse_int=parse_int,
-        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
-  File "/usr/lib/python3.14/json/__init__.py", line 352, in loads
-    return _default_decoder.decode(s)
-           ~~~~~~~~~~~~~~~~~~~~~~~^^^
-  File "/usr/lib/python3.14/json/decoder.py", line 345, in decode
-    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
-               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/json/decoder.py", line 363, in raw_decode
-    raise JSONDecodeError("Expecting value", s, err.value) from None
-json.decoder.JSONDecodeError: Expecting value: line 2 column 1 (char 1)"}
+{"file":"ops/jpn-call-e-960/batches/del-09.json","event":"0caf01a4-c111-44f5-b2a8-fdc235d36aed"}
+{"file":"ops/jpn-call-e-960/batches/del-10.json","event":"e1f0ba84-95ba-4614-961a-fa8c78a4cb27"}
+{"file":"ops/jpn-call-e-960/batches/del-11.json","event":"c1c12585-da01-4f96-8839-879d2fa27b5c"}
+{"file":"ops/jpn-call-e-960/batches/del-12.json","event":"d9f55312-5220-4a46-93aa-f3a142f8701d"}
+{"file":"ops/jpn-call-e-960/batches/del-13.json","event":"9e630a37-a9e4-4c54-8e49-a90a46e47af0"}
+{"file":"ops/jpn-call-e-960/batches/del-14.json","event":"268377b7-caee-4f27-82f0-a66aa8961d1e"}
+{"file":"ops/jpn-call-e-960/batches/del-15.json","event":"f50aba8f-9a2d-4683-b302-b9e00f73d7c6"}
+{"file":"ops/jpn-call-e-960/batches/del-16.json","event":"249f126b-6586-4139-888d-83fc5009fea5"}
+{"file":"ops/jpn-call-e-960/batches/del-17.json","event":"5480bc7d-945a-4808-b0b9-1b6f16e8b9c6"}
+{"file":"ops/jpn-call-e-960/batches/del-18.json","event":"cd756c7e-78ba-4417-bc3c-a58e6f163729"}
+{"file":"ops/jpn-call-e-960/batches/del-19.json","event":"03f07127-d6ef-4471-8284-d59ec4f39869"}
+{"file":"ops/jpn-call-e-960/batches/del-20.json","event":"11fbc120-db4f-46e3-a65c-39e64aade888"}
+{"file":"ops/jpn-call-e-960/batches/del-21.json","event":"27ef4091-e34e-4a13-9c9a-2d4b5e92f672"}
+{"file":"ops/jpn-call-e-960/batches/del-22.json","event":"9cfad9da-2f99-42d8-8be6-95c1da10055a"}
+{"file":"ops/jpn-call-e-960/batches/del-23.json","event":"7c089a46-e656-4ed1-a8cf-9bcf36192ee1"}
+{"file":"ops/jpn-call-e-960/batches/del-24.json","event":"6917a459-d342-4999-9a5b-b51d84146d00"}

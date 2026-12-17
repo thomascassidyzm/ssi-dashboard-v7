@@ -3,7 +3,7 @@
 set -u; P=$1; LOG=ops/jpn-call-e-960/applied-$P.jsonl
 for f in ops/jpn-call-e-960/batches/$P-*.json; do
   grep -q "\"$f\"" "$LOG" 2>/dev/null && continue
-  lvl=$(curl -s -m 10 http://localhost:3470/health | python3 -c "import json,sys;print(json.load(sys.stdin)['dbLoadGate']['level'])")
+  for t in $(seq 1 20); do lvl=$(curl -s -m 10 http://localhost:3470/health | python3 -c "import json,sys;print(json.load(sys.stdin)['dbLoadGate']['level'])" 2>/dev/null); [ "$lvl" = green ] && break; echo "gate $lvl, wait 15s"; sleep 15; done
   [ "$lvl" = green ] || { echo "GATE $lvl: stop before $f"; exit 3; }
   n=$(python3 -c "import json;print(len(json.load(open('$f'))['ops']))")
   echo "CAP: $f $n ops, 1 DB writer (this job), gate $lvl; COST: 0 audio chars (text edits)"
