@@ -1,0 +1,258 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0006L02U03",
+   "expect": {
+    "known_text": "i'm trying to learn a word",
+    "target_text": "ich browier en Watt zu lanne"
+   },
+   "set": {
+    "known_text": "I'm trying to learn a word"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0006L02U05",
+   "expect": {
+    "known_text": "i'm going to practice a word with you now",
+    "target_text": "ich waer nau mit dir en Watt iewe"
+   },
+   "set": {
+    "known_text": "I'm going to practice a word with you now"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0006L02U06",
+   "expect": {
+    "known_text": "i'm going to learn a word with someone else",
+    "target_text": "ich waer mit ebber anners en Watt lanne"
+   },
+   "set": {
+    "known_text": "I'm going to learn a word with someone else"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L01B03",
+   "expect": {
+    "known_text": "i'm going to learn something today",
+    "target_text": "ich waer heit ebbes lanne"
+   },
+   "set": {
+    "known_text": "I'm going to learn something today"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L01U02",
+   "expect": {
+    "known_text": "i'm going to practice speaking with someone else today",
+    "target_text": "ich waer heit mit ebber anners schwetze iewe"
+   },
+   "set": {
+    "known_text": "I'm going to practice speaking with someone else today"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L01U03",
+   "expect": {
+    "known_text": "i'm trying to learn a word in Pennsylvania Dutch today",
+    "target_text": "ich browier heit en Watt uff Deitsch zu lanne"
+   },
+   "set": {
+    "known_text": "I'm trying to learn a word in Pennsylvania Dutch today"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L01U05",
+   "expect": {
+    "known_text": "i'm going to remember a word today",
+    "target_text": "ich waer mich heit uff en Watt erinnere"
+   },
+   "set": {
+    "known_text": "I'm going to remember a word today"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L03U04",
+   "expect": {
+    "known_text": "i'm going to try to learn something in Pennsylvania Dutch",
+    "target_text": "ich waer browiere, ebbes uff Deitsch zu lanne"
+   },
+   "set": {
+    "known_text": "I'm going to try to learn something in Pennsylvania Dutch"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L03U06",
+   "expect": {
+    "known_text": "i'm going to try to practice Pennsylvania Dutch today",
+    "target_text": "ich waer heit browiere, Deitsch zu iewe"
+   },
+   "set": {
+    "known_text": "I'm going to try to practice Pennsylvania Dutch today"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L04B03",
+   "expect": {
+    "known_text": "i'm going to try as hard as I can",
+    "target_text": "ich waer so hatt browiere as ich kann"
+   },
+   "set": {
+    "known_text": "I'm going to try as hard as I can"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L04U02",
+   "expect": {
+    "known_text": "i'm going to practice as hard as I can today",
+    "target_text": "ich waer heit so hatt iewe as ich kann"
+   },
+   "set": {
+    "known_text": "I'm going to practice as hard as I can today"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L04U04",
+   "expect": {
+    "known_text": "i'm going to try as hard as I can with someone else",
+    "target_text": "ich waer so hatt mit ebber anners browiere as ich kann"
+   },
+   "set": {
+    "known_text": "I'm going to try as hard as I can with someone else"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0007L04U06",
+   "expect": {
+    "known_text": "i'm trying to speak Pennsylvania Dutch as hard as I can",
+    "target_text": "ich browier so hatt Deitsch zu schwetze as ich kann"
+   },
+   "set": {
+    "known_text": "I'm trying to speak Pennsylvania Dutch as hard as I can"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0009L02U05",
+   "expect": {
+    "known_text": "i'm going to practice a little Pennsylvania Dutch with someone else",
+    "target_text": "ich waer mit ebber anners en bissel Deitsch iewe"
+   },
+   "set": {
+    "known_text": "I'm going to practice a little Pennsylvania Dutch with someone else"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0009L02U06",
+   "expect": {
+    "known_text": "i'm trying to speak a little Pennsylvania Dutch as often as possible",
+    "target_text": "ich browier so oft as meeglich en bissel Deitsch zu schwetze"
+   },
+   "set": {
+    "known_text": "I'm trying to speak a little Pennsylvania Dutch as often as possible"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0010L02U03",
+   "expect": {
+    "known_text": "i'm going to practice the whole sentence with you",
+    "target_text": "ich waer mit dir die ganze Sentence iewe"
+   },
+   "set": {
+    "known_text": "I'm going to practice the whole sentence with you"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0066L01B02",
+   "expect": {
+    "known_text": "pennsylvania Dutch is difficult",
+    "target_text": "deitsch iss hatt"
+   },
+   "set": {
+    "known_text": "Pennsylvania Dutch is difficult"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0066L01U02",
+   "expect": {
+    "known_text": "pennsylvania Dutch isn't difficult",
+    "target_text": "deitsch iss net hatt"
+   },
+   "set": {
+    "known_text": "Pennsylvania Dutch isn't difficult"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0066L02U04",
+   "expect": {
+    "known_text": "i'm going to find something",
+    "target_text": "ich waer ebbes finne"
+   },
+   "set": {
+    "known_text": "I'm going to find something"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0066L03U04",
+   "expect": {
+    "known_text": "i'm going to find the answer",
+    "target_text": "ich waer die Antwatt finne"
+   },
+   "set": {
+    "known_text": "I'm going to find the answer"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0136L02U03",
+   "expect": {
+    "known_text": "i'm going to ask her",
+    "target_text": "ich waer sie frooge"
+   },
+   "set": {
+    "known_text": "I'm going to ask her"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0136L03U02",
+   "expect": {
+    "known_text": "i'm going to ask her because she's my friend",
+    "target_text": "ich waer sie frooge, weil sie mei Freindin iss"
+   },
+   "set": {
+    "known_text": "I'm going to ask her because she's my friend"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0005L01",
+   "expect": {
+    "known_text": "i'm going to",
+    "target_text": "ich waer"
+   },
+   "set": {
+    "known_text": "I'm going to"
+   }
+  }
+ ],
+ "apply": true
+}

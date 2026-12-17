@@ -1,0 +1,154 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0022L03B01",
+   "expect": {
+    "target_text": "leit, as Deitsch schwetze"
+   },
+   "set": {
+    "target_text": "Leit, as Deitsch schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0022L03B03",
+   "expect": {
+    "target_text": "leit, as lanne wolle"
+   },
+   "set": {
+    "target_text": "Leit, as lanne wolle"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0248L02B03",
+   "expect": {
+    "target_text": "dreck heit"
+   },
+   "set": {
+    "target_text": "Dreck heit"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0279L01B01",
+   "expect": {
+    "target_text": "geld iwwerich"
+   },
+   "set": {
+    "target_text": "Geld iwwerich"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0279L01B03",
+   "expect": {
+    "target_text": "arewet iwwerich"
+   },
+   "set": {
+    "target_text": "Arewet iwwerich"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0286L01U01",
+   "expect": {
+    "target_text": "leit, die gleiche zu lese"
+   },
+   "set": {
+    "target_text": "Leit, die gleiche zu lese"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0286L01U02",
+   "expect": {
+    "target_text": "leit, die gleiche zu schaffe"
+   },
+   "set": {
+    "target_text": "Leit, die gleiche zu schaffe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0286L01U03",
+   "expect": {
+    "target_text": "leit, die gleiche Deitsch zu schwetze"
+   },
+   "set": {
+    "target_text": "Leit, die gleiche Deitsch zu schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0286L01U04",
+   "expect": {
+    "target_text": "leit, die gleiche zu helfe"
+   },
+   "set": {
+    "target_text": "Leit, die gleiche zu helfe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0286L01U05",
+   "expect": {
+    "target_text": "leit, die gleiche zu lanne"
+   },
+   "set": {
+    "target_text": "Leit, die gleiche zu lanne"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0286L01U06",
+   "expect": {
+    "target_text": "leit, die gleiche zu browiere"
+   },
+   "set": {
+    "target_text": "Leit, die gleiche zu browiere"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0005L02B01",
+   "expect": {
+    "target_text": "deitsch iewe"
+   },
+   "set": {
+    "target_text": "Deitsch iewe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0005L03B03",
+   "expect": {
+    "target_text": "deitsch schwetze iewe"
+   },
+   "set": {
+    "target_text": "Deitsch schwetze iewe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0066L01B02",
+   "expect": {
+    "target_text": "deitsch iss hatt"
+   },
+   "set": {
+    "target_text": "Deitsch iss hatt"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0066L01U02",
+   "expect": {
+    "target_text": "deitsch iss net hatt"
+   },
+   "set": {
+    "target_text": "Deitsch iss net hatt"
+   }
+  }
+ ]
+}
