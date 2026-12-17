@@ -1,0 +1,1 @@
+- 17 Dec 11:40Z link 1 (#880): a=cap/stopped, b=call B pending, c=done, d=batch 2 ready, e=none
