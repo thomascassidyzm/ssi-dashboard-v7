@@ -67,8 +67,8 @@ async function publishCourse(courseCode, { env = process.env, retryDelayMs = RET
     await new Promise(r => setTimeout(r, retryDelayMs))
   }
   const counts = result.body && typeof result.body === 'object' ? JSON.stringify(result.body).slice(0, 400) : ''
-  const line = `[PublishChunks] ${courseCode} → ${cfg.origin} status=${result.status} ${result.ok ? 'ok' : 'FAILED'} ${counts}`
-  ;(result.ok ? log.log : log.warn).call(log, line)
+  const line = `[PublishChunks] ${courseCode} → ${cfg.origin} status=${result.status} ${result.ok ? 'ok' : 'PUBLISH FAILED'} ${counts}`
+  ;(result.ok ? log.log : log.error).call(log, line)
   return result
 }
 
