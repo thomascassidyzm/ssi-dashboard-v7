@@ -1,0 +1,95 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0152L01B01",
+   "expect": {
+    "target_text": "hett's annerscht geduh heit"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0183L03B02",
+   "expect": {
+    "target_text": "ich hab sie net gsehne heit"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0211L01B01",
+   "expect": {
+    "target_text": "sie hen uns gsaat heit"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0185L02B01",
+   "expect": {
+    "target_text": "gelosst heit"
+   },
+   "set": {
+    "target_text": "heit gelosst"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0199L01B01",
+   "expect": {
+    "target_text": "gschafft heit"
+   },
+   "set": {
+    "target_text": "heit gschafft"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0220L02B01",
+   "expect": {
+    "target_text": "geguckt heit"
+   },
+   "set": {
+    "target_text": "heit geguckt"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0234L01B01",
+   "expect": {
+    "target_text": "gedroffe heit"
+   },
+   "set": {
+    "target_text": "heit gedroffe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0244L01B01",
+   "expect": {
+    "target_text": "gelannt heit"
+   },
+   "set": {
+    "target_text": "heit gelannt"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0268L02B01",
+   "expect": {
+    "target_text": "gschickt heit"
+   },
+   "set": {
+    "target_text": "heit gschickt"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0296L01B01",
+   "expect": {
+    "target_text": "gebraucht heit"
+   },
+   "set": {
+    "target_text": "heit gebraucht"
+   }
+  }
+ ]
+}
