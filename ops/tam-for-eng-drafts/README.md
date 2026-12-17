@@ -20,3 +20,9 @@ sister = தங்கச்சி thangachchi (younger sister) in 233/284/332/59
 and grandfather = அப்பப்பா appappaa (462) unchanged. English stays plain; no seed implies an older sister.
 `presentations.json` holds the first-appearance notes for the builder. 519 "baby" = பிள்ளை (same as "child")
 is left as is: two known words on one target is harmless (canon K3, Kai 2026-08-06), and 519 is late so K24 does not bite.
+
+## Pass 5 — pass-4 plan applied, text only (cs #927, Kai GO 17 Dec 11:13Z)
+`python3 apply3.py && python3 apply4.py && python3 apply5.py` writes `seeds-2026-12-17-pass5-after.json` (the
+current drafts) and `changes5.json` (80 applied with a citation each, 4 held with a reason). Pre-check: apply4
+re-run on today's pass-3 file reproduced the plan's 84 changes exactly. Held: 510, 517 (D dialect, no source),
+620, 34 (fix drops "very"/"other"). G stays N. No Popty course exists for tam_for_eng, so nothing was written there.

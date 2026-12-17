@@ -1,0 +1,1 @@
+- KAI GO: tam_for_eng pass-4 fix plan applied to the text drafts (80 applied, 4 held) event none — no Popty write; no tam_for_eng course exists (cs #927, 2026-12-17)
