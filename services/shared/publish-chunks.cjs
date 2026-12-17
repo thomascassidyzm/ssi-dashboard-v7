@@ -22,7 +22,9 @@ const RETRY_DELAY_MS = 30 * 1000
 
 function publishConfig(env = process.env) {
   const origin = String(env.SSI_PUBLISH_ORIGIN || '').trim().replace(/\/+$/, '')
-  const bearer = String(env.SSI_PUBLISH_BEARER || '').trim()
+  // The route checks the SSi service-role key, which Popty already holds as SUPABASE_SERVICE_KEY:
+  // reuse it rather than copy the secret into a second setting (cs #19·AZ).
+  const bearer = String(env.SSI_PUBLISH_BEARER || env.SUPABASE_SERVICE_KEY || '').trim()
   const courses = new Set(String(env.SSI_PUBLISH_COURSES || '').split(',').map(s => s.trim()).filter(Boolean))
   const d = Number(env.SSI_PUBLISH_DEBOUNCE_MS)
   const debounceMs = Number.isFinite(d) && d >= 0 ? d : DEFAULT_DEBOUNCE_MS
