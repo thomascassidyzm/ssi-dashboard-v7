@@ -1,0 +1,25 @@
+{
+ "ops": [
+  {
+   "op": "lego.delete",
+   "lego_id": "S0283L01",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "which book",
+    "target_text": "welles Buch"
+   }
+  },
+  {
+   "op": "lego.delete",
+   "lego_id": "S0283L02",
+   "cascade_phrases": true,
+   "expect": {
+    "known_text": "which friend",
+    "target_text": "weller Freind"
+   }
+  }
+ ],
+ "editor": "kai-921",
+ "reason": "F4 (Kai 15 Dec YES): seed 283 re-cut to its current sentence 'Welle vun deine Freind schwetze Deitsch?' — drop the two LEGOs it no longer contains",
+ "apply": true
+}
