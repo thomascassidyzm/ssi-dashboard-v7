@@ -1,1 +1,2 @@
 - 17 Dec 11:40Z link 1 (#880): a=cap/stopped, b=call B pending, c=done, d=batch 2 ready, e=none
+- 17 Dec link 2 (#883): KAI GO: pdc_for_eng F2 batch 2 (23 rows, lego op fixed to lego.update) event d879cf39-3cf3-41b3-b9c9-9ede2c494774 — F2 complete 48/48
