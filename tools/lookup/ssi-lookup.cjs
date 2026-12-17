@@ -13,6 +13,7 @@
 //
 //   node tools/lookup/ssi-lookup.cjs invite <code>                      one code by its normalised text
 //   node tools/lookup/ssi-lookup.cjs invite --school <uuid>             codes granting one school (≤50)
+//   node tools/lookup/ssi-lookup.cjs school --name <text>               schools by name, their classes, course_code and tagged-user counts
 //   node tools/lookup/ssi-lookup.cjs events --learner|--user|--session <uuid> [--since ISO] [--until ISO] [--type T] [--limit N]
 //        default window: the 24 h before --until (or now); window ≤ 31 days; limit ≤ 500 (default 200)
 //   node tools/lookup/ssi-lookup.cjs support --thread|--school|--group <uuid> | --learner <id> [--limit N]
@@ -55,6 +56,16 @@ function buildQueries(cmd, argv, now = new Date()) {
     const code = String(pos[0] || '').trim();
     if (!code || code.length > 64) usage('invite <code> or invite --school <uuid>');
     return { kind: 'invite', steps: [{ name: 'codes', text: `SELECT ${cols} FROM invite_codes WHERE code_normalized = upper(regexp_replace($1::text, '[^A-Za-z0-9]', '', 'g')) LIMIT 5`, values: [code] }] };
+  }
+  if (cmd === 'school') {
+    // job #930: find a school by name; its classes with the course each is tied to, and how many
+    // un-removed class tags (learners/teachers) each class holds. Schools/classes are small tables.
+    const name = String(flags.name || pos[0] || '').trim();
+    if (name.length < 3 || name.length > 80) usage('school --name <3-80 chars of the school name>');
+    return { kind: 'school', steps: [
+      { name: 'schools', text: "SELECT id, school_name, created_at FROM schools WHERE school_name ILIKE '%' || $1::text || '%' ORDER BY school_name LIMIT 10", values: [name] },
+      { name: 'classes', text: "SELECT c.id, c.school_id, c.class_name, c.course_code, (SELECT count(*)::int FROM user_tags t WHERE t.tag_type = 'class' AND t.removed_at IS NULL AND t.tag_value LIKE '%' || c.id::text) AS tagged_users FROM classes c WHERE c.school_id IN (SELECT id FROM schools WHERE school_name ILIKE '%' || $1::text || '%' LIMIT 10) ORDER BY c.class_name LIMIT 100", values: [name] },
+    ] };
   }
   if (cmd === 'events') {
     const keyCol = flags.learner ? 'learner_id' : flags.user ? 'user_id' : flags.session ? 'session_id' : null;
