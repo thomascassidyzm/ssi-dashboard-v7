@@ -1,0 +1,81 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0025L03U03",
+   "expect": {
+    "target_text": "ich muss dir denowed mit sei Naame helfe"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0083L05U02",
+   "expect": {
+    "target_text": "ich will mit dei Freind schwetze"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0083L05U03",
+   "expect": {
+    "target_text": "ich schtimm mit dei Freind ei"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0084L01U02",
+   "expect": {
+    "target_text": "ich will mit mei Freind schwetze"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0088L01U04",
+   "expect": {
+    "target_text": "ich bin noch net reddi, fer mit mei Freind schwetze"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0090L01U05",
+   "expect": {
+    "target_text": "du kannscht mit mei Freind schwetze"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0110L01U05",
+   "expect": {
+    "target_text": "noochdem ich faddich bin, waer ich mit mei Freind schwetze"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0115L01B02",
+   "expect": {
+    "target_text": "en Gschwetz mit mei Freind"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0142L01B03",
+   "expect": {
+    "target_text": "arig nett vun mei Freind"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0142L01U04",
+   "expect": {
+    "target_text": "sell iss arig nett vun mei Freind"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0583L01U03",
+   "expect": {
+    "target_text": "ich hab als in dem Deel do mit mei Grossdaadi gewuhnt"
+   }
+  }
+ ]
+}
