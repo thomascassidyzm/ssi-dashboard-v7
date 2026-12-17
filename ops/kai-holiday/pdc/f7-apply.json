@@ -1,0 +1,107 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0237L03",
+   "expect": {
+    "is_new": true,
+    "target_text": "er hot gewollt"
+   },
+   "set": {
+    "is_new": false
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03B01",
+   "expect": {
+    "target_text": "er hot gewollt heit"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03B02",
+   "expect": {
+    "target_text": "er hot gewollt nau"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03B03",
+   "expect": {
+    "target_text": "er hot gewollt schunn"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U01",
+   "expect": {
+    "target_text": "er hot gewollt, as ich dir helf"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U02",
+   "expect": {
+    "target_text": "er hot gewollt, as ich schwetz"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U03",
+   "expect": {
+    "target_text": "er hot gewollt, as ich reddi bin"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U04",
+   "expect": {
+    "target_text": "er hot gewollt, as es faddich iss"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U05",
+   "expect": {
+    "target_text": "er hot gewollt, as mir zamme schwetze"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U06",
+   "expect": {
+    "target_text": "er hot gewollt, as ich dir vor em Wochend helf"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U07",
+   "expect": {
+    "target_text": "er hot gewollt lese"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U08",
+   "expect": {
+    "target_text": "er hot gewollt, mit meine Freind Deitsch schwetze"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U09",
+   "expect": {
+    "target_text": "er hot gewollt, mich geschder ebbes frooge"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0237L03U10",
+   "expect": {
+    "target_text": "er hot gewollt, heit Nummidaag uffheere schwetze"
+   }
+  }
+ ],
+ "apply": true
+}
