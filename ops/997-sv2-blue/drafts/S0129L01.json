@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0129L01",
+ "seed": 129,
+ "belt": "Blue",
+ "target": "clywes i",
+ "known": "I heard",
+ "build": 7,
+ "use": 3,
+ "needB": 0,
+ "needU": 2,
+ "north_lego": {
+  "lego_id": "S0129L01",
+  "target": "clywes i"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "clywes i bo’ ti’n barod",
+   "known": "I heard that you’re ready",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "clywes i bo’ ti’n hoffi darllen",
+   "known": "I heard that you like reading",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "clywes i fod e’n ddiddorol",
+   "known": "I heard that it’s interesting",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"clywes i fod e’n ddiddorol\" = \"I heard that it’s interesting\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

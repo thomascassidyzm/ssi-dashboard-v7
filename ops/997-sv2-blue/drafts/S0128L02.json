@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0128L02",
+ "seed": 128,
+ "belt": "Blue",
+ "target": "penwythnos diwetha’",
+ "known": "last weekend",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0128L02",
+  "target": "penwythnos diwetha’"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0132L01B07",
+   "from": "S0132L01",
+   "target": "do’n i ddim yn moyn bwyta gormod penwythnos diwetha’",
+   "known": "I didn’t want to eat too much last weekend"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wylies i’r pêl-droed penwythnos diwetha’",
+   "known": "I watched the football last weekend",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "es i mas gyda ychydig o ffrindiau penwythnos diwetha’",
+   "known": "I went out with a few friends last weekend",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wnest ti joio penwythnos diwetha’?",
+   "known": "did you enjoy last weekend?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ges i amser da penwythnos diwetha’",
+   "known": "I had a good time last weekend",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"ges i amser da penwythnos diwetha’\" = \"I had a good time last weekend\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

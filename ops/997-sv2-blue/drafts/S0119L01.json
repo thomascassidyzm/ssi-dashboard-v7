@@ -1,0 +1,71 @@
+{
+ "lego_id": "S0119L01",
+ "seed": 119,
+ "belt": "Blue",
+ "target": "digon",
+ "known": "enough",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0119L01",
+  "target": "digon"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "digon",
+   "known": "enough",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di gwneud digon",
+   "known": "I’ve done enough",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ’di ymarfer digon",
+   "known": "I’ve practised enough",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ti ’di dysgu digon",
+   "known": "you’ve learnt enough",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i ddim ’di cael digon",
+   "known": "I haven’t had enough",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dyna ddigon nawr",
+   "known": "that’s enough now",
+   "fails": [
+    "does not contain the LEGO \"digon\" as whole words",
+    "untaught: dyna"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dyna ddigon nawr\" = \"that’s enough now\": does not contain the LEGO \"digon\" as whole words; untaught: dyna"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

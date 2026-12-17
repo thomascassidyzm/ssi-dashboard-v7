@@ -1,0 +1,75 @@
+{
+ "lego_id": "S0112L02",
+ "seed": 112,
+ "belt": "Blue",
+ "target": "fy mam i",
+ "known": "my mother",
+ "build": 5,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0114L03",
+  "target": "fy mam"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0114L01B06",
+   "from": "S0114L01",
+   "target": "ddwedodd fy mam wrtha i",
+   "known": "my mother told me"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0114L01B07",
+   "from": "S0114L01",
+   "target": "ddwedodd fy mam wrtha i bod hi’n gweithio gyda dy chwaer di",
+   "known": "my mother told me that she works with your sister"
+  },
+  {
+   "id": "cym_sv2_for_eng:S0114L01U02",
+   "from": "S0114L01",
+   "target": "ddwedodd fy mam wrtha i fod e newydd ddechrau",
+   "known": "my mother told me that he’s just started"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n mynd i siarad gyda fy mam i",
+   "known": "I’m going to speak with my mother",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n mynd i ofyn i fy mam i",
+   "known": "I’m going to ask my mother",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wnes i gwrdd â rhywun neithiwr sy’n nabod fy mam i",
+   "known": "I met someone last night who knows my mother",
+   "fails": [
+    "duplicate Welsh",
+    "duplicate English"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "mae fy mam i’n siarad Cymraeg",
+   "known": "my mother speaks Welsh",
+   "fails": [
+    "does not contain the LEGO \"fy mam i\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

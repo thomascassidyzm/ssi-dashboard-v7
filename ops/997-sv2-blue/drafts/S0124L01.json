@@ -1,0 +1,56 @@
+{
+ "lego_id": "S0124L01",
+ "seed": 124,
+ "belt": "Blue",
+ "target": "wyt ti’n barod?",
+ "known": "are you ready?",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0124L01",
+  "target": "wyt ti’n barod?"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0127L01U06",
+   "from": "S0127L01",
+   "target": "wyt ti’n barod i siarad bach o Gymraeg?",
+   "known": "are you ready to speak a bit of Welsh?"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyt ti’n barod i ddarllen?",
+   "known": "are you ready to read?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n barod i fynd?",
+   "known": "are you ready to go?",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyt ti’n barod i ddechrau?",
+   "known": "are you ready to start?",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"wyt ti’n barod i ddechrau?\" = \"are you ready to start?\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

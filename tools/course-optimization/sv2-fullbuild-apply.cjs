@@ -33,6 +33,8 @@ const CASTS = {
 };
 const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '');
 const BELTS = [['White', 1, 7], ['Yellow', 8, 19], ['Orange', 20, 39], ['Green', 40, 79], ['Blue', 80, 149], ['Purple', 150, 279], ['Brown', 280, 399], ['Black', 400, 1e9]];
+// cs #997: 'taught before' follows PLAY order — S0001-0137, then the S1000+ Hadau Creiddiol block, then S0138+.
+const playOrder = (n) => (n <= 137 ? n : n >= 1000 ? 10000 + n : 100000 + n);
 const band = (n) => BELTS.find(([, a, b]) => n >= a && n <= b)[0];
 const COPY = ['introduce', 'status', 'register', 'difficulty', 'target_text_roman', 'known_gloss_segments', 'word_count', 'target_syllable_count',
   'known_audio_id', 'target1_audio_id', 'target2_audio_id', 'target1_duration_ms', 'target2_duration_ms', 'lego_count'];
@@ -100,7 +102,7 @@ function plan({ recs, marks, sv2, nv2, job = '209', ownAnyway = false }, dz = re
     const to = L.get(it.rec.lego_id);
     if (!to || !to.is_new) { problems.push(`${it.id}: ${it.rec.lego_id} is not a new LEGO`); continue; }
     seed(to.lego_id);
-    const vocab = legos.filter((l) => l.seed_number <= to.seed_number).map((l) => ({ lego_id: l.lego_id, target_text: l.target_text, known_text: l.known_text, seed_number: l.seed_number }));
+    const vocab = legos.filter((l) => playOrder(l.seed_number) <= playOrder(to.seed_number)).map((l) => ({ lego_id: l.lego_id, target_text: l.target_text, known_text: l.known_text, seed_number: l.seed_number }));
     const anchor = { lego_id: to.lego_id, target_text: to.target_text, known_text: to.known_text };
     if (it.kind === 'move') {
       if (choice === 'own' || choice === 'option') { problems.push(`${it.id}: own wording on a recorded move (its clips say the old words) — apply as a separate edit`); continue; }

@@ -1,0 +1,63 @@
+{
+ "lego_id": "S0133L01",
+ "seed": 133,
+ "belt": "Blue",
+ "target": "aml",
+ "known": "often",
+ "build": 7,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": {
+  "lego_id": "S0133L01",
+  "target": "yn aml"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n aml yn darllen yn Gymraeg",
+   "known": "I often read in Welsh",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n aml yn anghofio",
+   "known": "I often forget",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n aml yn gwylio’r pêl-droed",
+   "known": "I often watch the football",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "ma fe’n aml yn aros am fy nhad",
+   "known": "he often waits for my father",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "dw i’n aml yn siarad Cymraeg gyda fy mam i",
+   "known": "I often speak Welsh with my mother",
+   "fails": [
+    "no use slot left"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n aml yn siarad Cymraeg gyda fy mam i\" = \"I often speak Welsh with my mother\": no use slot left"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

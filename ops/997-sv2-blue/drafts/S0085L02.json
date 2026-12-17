@@ -1,0 +1,67 @@
+{
+ "lego_id": "S0085L02",
+ "seed": 85,
+ "belt": "Blue",
+ "target": "darllen",
+ "known": "read",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0087L02",
+  "target": "darllen"
+ },
+ "moves": [
+  {
+   "id": "cym_sv2_for_eng:S0136L01U05",
+   "from": "S0136L01",
+   "target": "mae ffrind gyda fi sydd yn moyn darllen y llyfr ’ma",
+   "known": "I’ve got a friend who wants to read this book"
+  }
+ ],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn darllen y llyfr ’ma",
+   "known": "I want to read this book",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0087L02U01",
+    "target": "dw i isio darllen y llyfr hwn",
+    "known": "I want to read the book"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n trio darllen yn Gymraeg",
+   "known": "I’m trying to read in Welsh",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0087L02U02",
+    "target": "dw i'n trio darllen yn y Gymraeg",
+    "known": "I'm trying to read in Welsh"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn darllen y llyfr ’ma?",
+   "known": "do you want to read this book?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n hoffi darllen",
+   "known": "I like reading",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

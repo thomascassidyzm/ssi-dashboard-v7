@@ -1,0 +1,72 @@
+{
+ "lego_id": "S0106L02",
+ "seed": 106,
+ "belt": "Blue",
+ "target": "wyliest ti?",
+ "known": "did you watch?",
+ "build": 6,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0109L02",
+  "target": "wnest ti wylio?"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "wyliest ti hi neithiwr?",
+   "known": "did you watch it last night?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyliest ti bach o deledu ddydd Gwener?",
+   "known": "did you watch a bit of television on Friday?",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0109L02B01",
+    "target": "wnest ti wylio bach o deledu ddydd Gwener?",
+    "known": "did you watch a bit of television on Friday?"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyliest ti hi ar y penwythnos?",
+   "known": "did you watch it at the weekend?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyliest ti unrhyw beth neithiwr?",
+   "known": "did you watch anything last night?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyliest ti bach o deledu ar y penwythnos?",
+   "known": "did you watch a bit of television at the weekend?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "wyliest ti’r pêl-droed neithiwr?",
+   "known": "did you watch the football last night?",
+   "fails": [
+    "does not contain the LEGO \"wyliest ti?\" as whole words"
+   ]
+  }
+ ],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

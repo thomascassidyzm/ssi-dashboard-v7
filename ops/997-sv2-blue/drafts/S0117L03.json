@@ -1,0 +1,68 @@
+{
+ "lego_id": "S0117L03",
+ "seed": 117,
+ "belt": "Blue",
+ "target": "na ddylen i",
+ "known": "that I shouldn’t",
+ "build": 8,
+ "use": 1,
+ "needB": 0,
+ "needU": 4,
+ "north_lego": null,
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n gwybod na ddylen i ofyn",
+   "known": "I know that I shouldn’t ask",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n meddwl na ddylen i fynd mas heno",
+   "known": "I think that I shouldn’t go out tonight",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n teimlo na ddylen i ddweud unrhyw beth",
+   "known": "I feel that I shouldn’t say anything",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod na ddylen i ddweud e",
+   "known": "I know that I shouldn’t say it",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "ddwedodd fy nhad wrtha i na ddylen i aros",
+   "known": "my father told me that I shouldn’t wait",
+   "fails": [
+    "untaught: aros"
+   ]
+  },
+  {
+   "role": "use",
+   "target": "dw i’n gwybod na ddylen i fwyta gormod",
+   "known": "I know that I shouldn’t eat too much",
+   "fails": [
+    "untaught: gormod"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"dw i’n gwybod na ddylen i fwyta gormod\" = \"I know that I shouldn’t eat too much\": untaught: gormod"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

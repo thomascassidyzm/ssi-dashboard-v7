@@ -1,0 +1,49 @@
+{
+ "lego_id": "S0096L02",
+ "seed": 96,
+ "belt": "Blue",
+ "target": "o ddŵr",
+ "known": "of water",
+ "build": 7,
+ "use": 2,
+ "needB": 0,
+ "needU": 3,
+ "north_lego": {
+  "lego_id": "S0098L02",
+  "target": "o ddŵr"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "dw i’n moyn gwydred o ddŵr",
+   "known": "I want a glass of water",
+   "adapted_from_north": {
+    "id": "cym_nv2_for_eng:S0098L02U03",
+    "target": "dw i isio gwydrad o ddŵr",
+    "known": "I want a glass of water"
+   },
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "wyt ti’n moyn gwydred o ddŵr?",
+   "known": "do you want a glass of water?",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "oedd hi’n moyn gwydred o ddŵr",
+   "known": "she wanted a glass of water",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [],
+ "lastFails": [],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}

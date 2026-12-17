@@ -1,0 +1,70 @@
+{
+ "lego_id": "S0149L01",
+ "seed": 149,
+ "belt": "Blue",
+ "target": "pymtheg",
+ "known": "fifteen",
+ "build": 7,
+ "use": 0,
+ "needB": 0,
+ "needU": 5,
+ "north_lego": {
+  "lego_id": "S0146L02",
+  "target": "pymtheg"
+ },
+ "moves": [],
+ "drafts": [
+  {
+   "role": "use",
+   "target": "pymtheg",
+   "known": "fifteen",
+   "adapted_from_north": null,
+   "english_has_clip": true
+  },
+  {
+   "role": "use",
+   "target": "pymtheg o blant",
+   "known": "fifteen children",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pymtheg o ffrindiau",
+   "known": "fifteen friends",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "mae pymtheg o ffrindiau gyda fi",
+   "known": "I’ve got fifteen friends",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  },
+  {
+   "role": "use",
+   "target": "pymtheg gwydred o ddŵr",
+   "known": "fifteen glasses of water",
+   "adapted_from_north": null,
+   "english_has_clip": false
+  }
+ ],
+ "rejected": [
+  {
+   "role": "use",
+   "target": "pymtheg o lyfrau",
+   "known": "fifteen books",
+   "fails": [
+    "untaught: lyfrau"
+   ]
+  }
+ ],
+ "lastFails": [
+  "\"pymtheg o lyfrau\" = \"fifteen books\": untaught: lyfrau"
+ ],
+ "unfilled": {
+  "build": 0,
+  "use": 0
+ }
+}
