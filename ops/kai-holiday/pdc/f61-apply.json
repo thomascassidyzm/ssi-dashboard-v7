@@ -1,0 +1,77 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0065L04",
+   "expect": {
+    "known_text": "to take time",
+    "target_text": "fer Zeit nemme"
+   },
+   "set": {
+    "known_text": "it's important to take time",
+    "target_text": "es iss wichdich, fer Zeit nemme"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0065L04B02",
+   "expect": {
+    "target_text": "fer Zeit nemme, fer dich selwert teste",
+    "known_text": "to take time to test yourself"
+   },
+   "set": {
+    "known_text": "it's important to take time, but it isn't easy",
+    "target_text": "es iss wichdich, fer Zeit nemme, awwer es iss net leicht"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0065L04B03",
+   "expect": {
+    "target_text": "fer Zeit nemme iss wichdich",
+    "known_text": "to take time is important"
+   },
+   "set": {
+    "known_text": "it's important to take time to remember",
+    "target_text": "es iss wichdich, fer Zeit nemme, fer mich erinnere"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0065L04U02",
+   "expect": {
+    "target_text": "fer Zeit nemme iss wichdich, awwer es iss net leicht",
+    "known_text": "to take time is important, but it isn't easy"
+   },
+   "set": {
+    "known_text": "it's important to take time to speak Pennsylvania Dutch",
+    "target_text": "es iss wichdich, fer Zeit nemme, fer Deitsch schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0065L04U04",
+   "expect": {
+    "target_text": "fer Zeit nemme, fer dich selwert teste iss en gut Ding",
+    "known_text": "to take time to test yourself is a good thing"
+   },
+   "set": {
+    "known_text": "it's important to take time to help yourself",
+    "target_text": "es iss wichdich, fer Zeit nemme, fer dich selwert helfe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0065L04U05",
+   "expect": {
+    "target_text": "es iss net leicht, fer Zeit nemme",
+    "known_text": "it isn't easy to take time"
+   },
+   "set": {
+    "known_text": "it's important to take time to finish",
+    "target_text": "es iss wichdich, fer Zeit nemme, fer vollende"
+   }
+  }
+ ],
+ "apply": true
+}
