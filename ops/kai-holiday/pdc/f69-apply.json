@@ -1,0 +1,91 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0090L02B03",
+   "expect": {
+    "target_text": "deet sell helfe",
+    "known_text": "that would help"
+   },
+   "set": {
+    "known_text": "if you can try, that would help",
+    "target_text": "wann du browiere kannscht, deet sell helfe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0090L02U01",
+   "expect": {
+    "target_text": "deet sell gut sei",
+    "known_text": "that would be good"
+   },
+   "set": {
+    "known_text": "if you can understand, that would be good",
+    "target_text": "wann du verschteh kannscht, deet sell gut sei"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0090L02U02",
+   "expect": {
+    "target_text": "deet sell mir helfe",
+    "known_text": "that would help me"
+   },
+   "set": {
+    "known_text": "if you can speak more slowly, that would help me",
+    "target_text": "wann du langsamer schwetze kannscht, deet sell mir helfe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0090L02U03",
+   "expect": {
+    "target_text": "deet sell arig gut sei",
+    "known_text": "that would be very good"
+   },
+   "set": {
+    "known_text": "if you can try again, that would be very good",
+    "target_text": "wann du noch emol browiere kannscht, deet sell arig gut sei"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0090L02U05",
+   "expect": {
+    "target_text": "deet sell leicht sei"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0090L03B02",
+   "expect": {
+    "target_text": "deet sell arig wunnerbaar sei",
+    "known_text": "that would be very great"
+   },
+   "set": {
+    "known_text": "if you can try again, that would be very great",
+    "target_text": "wann du noch emol browiere kannscht, deet sell arig wunnerbaar sei"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "pdc_for_eng:S0090L03U02",
+   "expect": {
+    "target_text": "deet sell wunnerbaar sei"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0090L03U05",
+   "expect": {
+    "target_text": "deet sell heit wunnerbaar sei",
+    "known_text": "that would be great today"
+   },
+   "set": {
+    "known_text": "if you can learn much today, that would be great",
+    "target_text": "wann du heit viel lanne kannscht, deet sell wunnerbaar sei"
+   }
+  }
+ ],
+ "apply": true
+}
