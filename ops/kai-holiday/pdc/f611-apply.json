@@ -1,0 +1,105 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 19,
+   "expect": {
+    "target_text": "Awwer ich will net uffheere schwetze."
+   },
+   "set": {
+    "target_text": "Awwer ich will net uffheere zu schwetze."
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 240,
+   "expect": {
+    "target_text": "Mei Vadder gleicht net uffheere schwetze."
+   },
+   "set": {
+    "target_text": "Mei Vadder gleicht net uffheere zu schwetze."
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0020L01B03",
+   "expect": {
+    "target_text": "du witt uffheere schwetze"
+   },
+   "set": {
+    "target_text": "du witt uffheere zu schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0022L01U02",
+   "expect": {
+    "target_text": "ich will iewe, weil ich net uffheere schwetze will"
+   },
+   "set": {
+    "target_text": "ich will iewe, weil ich net uffheere zu schwetze will"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0023L01U06",
+   "expect": {
+    "target_text": "awwer ich will ball net uffheere schwetze"
+   },
+   "set": {
+    "target_text": "awwer ich will ball net uffheere zu schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0025L03U06",
+   "expect": {
+    "target_text": "awwer ich muss ball uffheere schwetze"
+   },
+   "set": {
+    "target_text": "awwer ich muss ball uffheere zu schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0030L02U06",
+   "expect": {
+    "target_text": "ich hab gewollt, uffheere schwetze"
+   },
+   "set": {
+    "target_text": "ich hab gewollt, uffheere zu schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0030L03U06",
+   "expect": {
+    "target_text": "ich hab net gewollt, geschder uffheere schwetze"
+   },
+   "set": {
+    "target_text": "ich hab net gewollt, geschder uffheere zu schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0042L01U06",
+   "expect": {
+    "target_text": "ich waar okay, awwer ich hab gewollt, uffheere schwetze"
+   },
+   "set": {
+    "target_text": "ich waar okay, awwer ich hab gewollt, uffheere zu schwetze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "pdc_for_eng:S0240L02U01",
+   "expect": {
+    "target_text": "mei Vadder gleicht net uffheere schwetze"
+   },
+   "set": {
+    "target_text": "mei Vadder gleicht net uffheere zu schwetze"
+   }
+  }
+ ],
+ "apply": true
+}
