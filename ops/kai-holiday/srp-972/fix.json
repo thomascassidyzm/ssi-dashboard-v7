@@ -1,0 +1,2548 @@
+[
+ {
+  "pid": "srp_for_eng:S0115L01U03",
+  "lego": "S0115L01",
+  "known": "it's interesting to have a conversation",
+  "before": "je zanimljivo da imam razgovor",
+  "after": "zanimljivo je da imam razgovor",
+  "dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "zanimljivo",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "I have",
+    "legoId": "S0073L02",
+    "target": " imam",
+    "isGhost": false
+   },
+   {
+    "known": "conversation",
+    "legoId": "S0115L01",
+    "target": " razgovor",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " zanimljivo",
+    "isGhost": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "I have",
+    "legoId": "S0073L02",
+    "target": " imam",
+    "isGhost": false
+   },
+   {
+    "known": "conversation",
+    "legoId": "S0115L01",
+    "target": " razgovor",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "12a2f42e-58da-4c4b-bcf6-0a7323e63322",
+  "t2": "73ae1dd2-735b-4e4a-83aa-31cd03f224c0",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0116L02U03",
+  "lego": "S0116L02",
+  "known": "it's the only choice",
+  "before": "je jedini izbor",
+  "after": "jedini je izbor",
+  "dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "jedini",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "choice",
+    "legoId": "S0116L02",
+    "target": " izbor",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " jedini",
+    "isGhost": true
+   },
+   {
+    "known": "choice",
+    "legoId": "S0116L02",
+    "target": " izbor",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "ceccb2ae-55fe-4032-ad07-1eea65e302f4",
+  "t2": "330b5b38-3d53-4bc4-9c5f-5de2672f7191",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0117L05U02",
+  "lego": "S0117L05",
+  "known": "i'm doing better than last time",
+  "before": "sam bolji nego prošli put",
+  "after": "bolji sam nego prošli put",
+  "dec": [
+   {
+    "known": "better (adj)",
+    "legoId": "S0117L02",
+    "target": "bolji",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "than",
+    "legoId": "S0042L02",
+    "target": " nego",
+    "isGhost": false
+   },
+   {
+    "known": "last time",
+    "legoId": "S0117L05",
+    "target": " prošli put",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "better (adj)",
+    "legoId": "S0117L02",
+    "target": " bolji",
+    "isGhost": false
+   },
+   {
+    "known": "than",
+    "legoId": "S0042L02",
+    "target": " nego",
+    "isGhost": false
+   },
+   {
+    "known": "last time",
+    "legoId": "S0117L05",
+    "target": " prošli put",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "d94f2125-ada1-48b1-9260-5fdb015e61e3",
+  "t2": "5fe1a96a-4d3c-4581-9da5-559f448abae1",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0117L03U01",
+  "lego": "S0117L03",
+  "known": "I was here yesterday",
+  "before": "sam bio ovde juče",
+  "after": "bio sam ovde juče",
+  "dec": [
+   {
+    "known": "was",
+    "legoId": "S0117L03",
+    "target": "bio",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "here",
+    "legoId": "S0034L01",
+    "target": " ovde",
+    "isGhost": false
+   },
+   {
+    "known": "yesterday",
+    "legoId": "S0030L03",
+    "target": " juče",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "was",
+    "legoId": "S0117L03",
+    "target": " bio",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "here",
+    "legoId": "S0034L01",
+    "target": " ovde",
+    "isGhost": false
+   },
+   {
+    "known": "yesterday",
+    "legoId": "S0030L03",
+    "target": " juče",
+    "isGhost": false
+   }
+  ],
+  "t1": "36818592-2ab0-44d5-8f31-252ae65cdddb",
+  "t2": "682591ee-67e9-40d9-afbe-9b536e92c110",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0117L03U02",
+  "lego": "S0117L03",
+  "known": "I was tired last night",
+  "before": "sam bio umoran sinoć",
+  "after": "bio sam umoran sinoć",
+  "dec": [
+   {
+    "known": "was",
+    "legoId": "S0117L03",
+    "target": "bio",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "tired",
+    "legoId": "S0039L01",
+    "target": " umoran",
+    "isGhost": false
+   },
+   {
+    "known": "last night",
+    "legoId": "S0042L01",
+    "target": " sinoć",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "was",
+    "legoId": "S0117L03",
+    "target": " bio",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "tired",
+    "legoId": "S0039L01",
+    "target": " umoran",
+    "isGhost": false
+   },
+   {
+    "known": "last night",
+    "legoId": "S0042L01",
+    "target": " sinoć",
+    "isGhost": false
+   }
+  ],
+  "t1": "73f6ae1c-19ad-4977-a8a4-4d365a5d0585",
+  "t2": "9379f139-d75a-4be9-86db-90cc2d66df5e",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0118L02U01",
+  "lego": "S0118L02",
+  "known": "I felt better yesterday",
+  "before": "sam se osećao bolje juče",
+  "after": "osećao sam se bolje juče",
+  "dec": [
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": "osećao",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "better",
+    "legoId": "S0118L01",
+    "target": " bolje",
+    "isGhost": false
+   },
+   {
+    "known": "yesterday",
+    "legoId": "S0030L03",
+    "target": " juče",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": " osećao",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "better",
+    "legoId": "S0118L01",
+    "target": " bolje",
+    "isGhost": false
+   },
+   {
+    "known": "yesterday",
+    "legoId": "S0030L03",
+    "target": " juče",
+    "isGhost": false
+   }
+  ],
+  "t1": "bbbb004c-2c83-4b7f-974c-2b4b68d21334",
+  "t2": "095d1563-1914-4212-b540-0925954cd962",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0118L02U02",
+  "lego": "S0118L02",
+  "known": "I felt okay last night",
+  "before": "sam se osećao okej sinoć",
+  "after": "osećao sam se okej sinoć",
+  "dec": [
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": "osećao",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "okay",
+    "legoId": "S0041L01",
+    "target": " okej",
+    "isGhost": false
+   },
+   {
+    "known": "last night",
+    "legoId": "S0042L01",
+    "target": " sinoć",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": " osećao",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "okay",
+    "legoId": "S0041L01",
+    "target": " okej",
+    "isGhost": false
+   },
+   {
+    "known": "last night",
+    "legoId": "S0042L01",
+    "target": " sinoć",
+    "isGhost": false
+   }
+  ],
+  "t1": "65c15259-2f0f-4e8b-876e-efcd2564649a",
+  "t2": "59dd43b9-5fd0-47bd-a113-6b7ab6da101d",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0118L02U03",
+  "lego": "S0118L02",
+  "known": "I felt tired yesterday",
+  "before": "sam se osećao umorno juče",
+  "after": "osećao sam se umorno juče",
+  "dec": [
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": "osećao",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "tired (adv)",
+    "legoId": "S0041L02",
+    "target": " umorno",
+    "isGhost": false
+   },
+   {
+    "known": "yesterday",
+    "legoId": "S0030L03",
+    "target": " juče",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": " osećao",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "tired (adv)",
+    "legoId": "S0041L02",
+    "target": " umorno",
+    "isGhost": false
+   },
+   {
+    "known": "yesterday",
+    "legoId": "S0030L03",
+    "target": " juče",
+    "isGhost": false
+   }
+  ],
+  "t1": "1db1b01c-2267-473e-af09-fe9c90c92216",
+  "t2": "34e48651-cb73-45fd-aa7f-a68bbe009de4",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0118L02U04",
+  "lego": "S0118L02",
+  "known": "I felt ready",
+  "before": "sam se osećao spreman",
+  "after": "osećao sam se spreman",
+  "dec": [
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": "osećao",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "ready",
+    "legoId": "S0080L01",
+    "target": " spreman",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": " osećao",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "ready",
+    "legoId": "S0080L01",
+    "target": " spreman",
+    "isGhost": false
+   }
+  ],
+  "t1": "c925b6e9-66c0-4d65-a926-1cb055f2b0b8",
+  "t2": "e081b627-5d37-4959-a126-3857e4af6963",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0123L02U04",
+  "lego": "S0123L02",
+  "known": "it's a good idea to work hard",
+  "before": "je dobra ideja da radimo vredno",
+  "after": "dobra je ideja da radimo vredno",
+  "dec": [
+   {
+    "known": "good",
+    "legoId": "S0123L01",
+    "target": "dobra",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "idea",
+    "legoId": "S0123L02",
+    "target": " ideja",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "we do",
+    "legoId": "S0104L01",
+    "target": " radimo",
+    "isGhost": false
+   },
+   {
+    "known": "hard",
+    "legoId": "S0106L05",
+    "target": " vredno",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "good",
+    "legoId": "S0123L01",
+    "target": " dobra",
+    "isGhost": false
+   },
+   {
+    "known": "idea",
+    "legoId": "S0123L02",
+    "target": " ideja",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "we do",
+    "legoId": "S0104L01",
+    "target": " radimo",
+    "isGhost": false
+   },
+   {
+    "known": "hard",
+    "legoId": "S0106L05",
+    "target": " vredno",
+    "isGhost": false
+   }
+  ],
+  "t1": "ece6e85c-df97-4793-86fe-f414a1f1a195",
+  "t2": "52528157-0c28-4585-a899-6b51298013bd",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0123L02U02",
+  "lego": "S0123L02",
+  "known": "that's a good idea",
+  "before": "je to dobra ideja",
+  "after": "to je dobra ideja",
+  "dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "to",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "good",
+    "legoId": "S0123L01",
+    "target": " dobra",
+    "isGhost": false
+   },
+   {
+    "known": "idea",
+    "legoId": "S0123L02",
+    "target": " ideja",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " to",
+    "isGhost": true
+   },
+   {
+    "known": "good",
+    "legoId": "S0123L01",
+    "target": " dobra",
+    "isGhost": false
+   },
+   {
+    "known": "idea",
+    "legoId": "S0123L02",
+    "target": " ideja",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "a781aac4-a503-4f91-8f97-363426993e58",
+  "t2": "9d735c74-0a8e-48c3-a221-0432492691d3",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0128L01U04",
+  "lego": "S0128L01",
+  "known": "I felt better earlier",
+  "before": "sam se osećao bolje ranije",
+  "after": "osećao sam se bolje ranije",
+  "dec": [
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": "osećao",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "better",
+    "legoId": "S0118L01",
+    "target": " bolje",
+    "isGhost": false
+   },
+   {
+    "known": "earlier",
+    "legoId": "S0128L01",
+    "target": " ranije",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " se",
+    "isGhost": true
+   },
+   {
+    "known": "felt",
+    "legoId": "S0118L02",
+    "target": " osećao",
+    "isGhost": false
+   },
+   {
+    "known": "better",
+    "legoId": "S0118L01",
+    "target": " bolje",
+    "isGhost": false
+   },
+   {
+    "known": "earlier",
+    "legoId": "S0128L01",
+    "target": " ranije",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "0b2e0a5d-241b-4064-bb06-e139f8d69eec",
+  "t2": "98b3e12b-72b6-470e-92c7-b80445c69ba1",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0130L02U01",
+  "lego": "S0130L02",
+  "known": "he's my friend",
+  "before": "je on moj prijatelj",
+  "after": "on je moj prijatelj",
+  "dec": [
+   {
+    "known": "he",
+    "legoId": "S0016L02",
+    "target": "on",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "my friend (masc)",
+    "legoId": "S0130L02",
+    "target": " moj prijatelj",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "he",
+    "legoId": "S0016L02",
+    "target": " on",
+    "isGhost": false
+   },
+   {
+    "known": "my friend (masc)",
+    "legoId": "S0130L02",
+    "target": " moj prijatelj",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "1fb06cd3-08bb-4252-b52e-35f8998fe6ef",
+  "t2": "e83fcd6a-d236-443c-9a12-26b7796b63eb",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0132L01U02",
+  "lego": "S0132L01",
+  "known": "that's less important",
+  "before": "je manje važno",
+  "after": "manje je važno",
+  "dec": [
+   {
+    "known": "less",
+    "legoId": "S0132L01",
+    "target": "manje",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " važno",
+    "isGhost": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "less",
+    "legoId": "S0132L01",
+    "target": " manje",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " važno",
+    "isGhost": true
+   }
+  ],
+  "t1": "39a78f96-ab92-4dec-a7df-31ea53b9ed2a",
+  "t2": "9d33402c-9fdd-434e-8d96-3a7280a69296",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0132L01U04",
+  "lego": "S0132L01",
+  "known": "it's less useful",
+  "before": "je manje korisno",
+  "after": "manje je korisno",
+  "dec": [
+   {
+    "known": "less",
+    "legoId": "S0132L01",
+    "target": "manje",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " korisno",
+    "isGhost": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "less",
+    "legoId": "S0132L01",
+    "target": " manje",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " korisno",
+    "isGhost": true
+   }
+  ],
+  "t1": "9275b1f5-5e8d-42e5-b979-d85bff9c9920",
+  "t2": "00a4502c-d4c7-4bb9-b2cc-6d016caaa1d0",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0132L01U01",
+  "lego": "S0132L01",
+  "known": "that's less interesting",
+  "before": "je manje zanimljivo",
+  "after": "manje je zanimljivo",
+  "dec": [
+   {
+    "known": "less",
+    "legoId": "S0132L01",
+    "target": "manje",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " zanimljivo",
+    "isGhost": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "less",
+    "legoId": "S0132L01",
+    "target": " manje",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " zanimljivo",
+    "isGhost": true
+   }
+  ],
+  "t1": "be08086e-414c-44ee-a414-b3c4264cf70e",
+  "t2": "072e7b65-4b66-4a8d-97b8-ed772c7c1c78",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0132L02U05",
+  "lego": "S0132L02",
+  "known": "it's so exciting",
+  "before": "je tako uzbudljivo",
+  "after": "tako je uzbudljivo",
+  "dec": [
+   {
+    "known": "in that way",
+    "legoId": "S0129L01",
+    "target": "tako",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "exciting",
+    "legoId": "S0132L02",
+    "target": " uzbudljivo",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "in that way",
+    "legoId": "S0129L01",
+    "target": " tako",
+    "isGhost": false
+   },
+   {
+    "known": "exciting",
+    "legoId": "S0132L02",
+    "target": " uzbudljivo",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "b83a6585-de5e-4e18-b585-74adc3a0e309",
+  "t2": "94b8bcd6-34cb-4f35-af82-cb9a190bd7c5",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0132L02U01",
+  "lego": "S0132L02",
+  "known": "that's less exciting than before",
+  "before": "je manje uzbudljivo nego juče",
+  "after": "manje je uzbudljivo nego juče",
+  "dec": [
+   {
+    "known": "less",
+    "legoId": "S0132L01",
+    "target": "manje",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "exciting",
+    "legoId": "S0132L02",
+    "target": " uzbudljivo",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "than",
+    "legoId": "S0042L02",
+    "target": " nego",
+    "isGhost": false
+   },
+   {
+    "known": "yesterday",
+    "legoId": "S0030L03",
+    "target": " juče",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "less",
+    "legoId": "S0132L01",
+    "target": " manje",
+    "isGhost": false
+   },
+   {
+    "known": "exciting",
+    "legoId": "S0132L02",
+    "target": " uzbudljivo",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "than",
+    "legoId": "S0042L02",
+    "target": " nego",
+    "isGhost": false
+   },
+   {
+    "known": "yesterday",
+    "legoId": "S0030L03",
+    "target": " juče",
+    "isGhost": false
+   }
+  ],
+  "t1": "a1f20d4a-c23c-4c96-8c07-736a232f3904",
+  "t2": "b99a0221-2c3d-4f9e-8025-5437bd2a8695",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0132L02U04",
+  "lego": "S0132L02",
+  "known": "it's exciting to learn Serbian",
+  "before": "je uzbudljivo da učim srpski",
+  "after": "uzbudljivo je da učim srpski",
+  "dec": [
+   {
+    "known": "exciting",
+    "legoId": "S0132L02",
+    "target": "uzbudljivo",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "to learn",
+    "legoId": "S0002L02",
+    "target": " učim",
+    "isGhost": false
+   },
+   {
+    "known": "serbian",
+    "legoId": "S0001L03",
+    "target": " srpski",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "exciting",
+    "legoId": "S0132L02",
+    "target": " uzbudljivo",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "to learn",
+    "legoId": "S0002L02",
+    "target": " učim",
+    "isGhost": false
+   },
+   {
+    "known": "serbian",
+    "legoId": "S0001L03",
+    "target": " srpski",
+    "isGhost": false
+   }
+  ],
+  "t1": "e95803e6-f2ba-4404-a677-b900cc8c5bf3",
+  "t2": "ddc5ead6-3505-4619-bafc-f13ebeba4b2b",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0132L02U02",
+  "lego": "S0132L02",
+  "known": "it's very exciting to speak Serbian",
+  "before": "je veoma uzbudljivo da govorim srpski",
+  "after": "veoma je uzbudljivo da govorim srpski",
+  "dec": [
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": "veoma",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "exciting",
+    "legoId": "S0132L02",
+    "target": " uzbudljivo",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "to speak",
+    "legoId": "S0001L02",
+    "target": " govorim",
+    "isGhost": false
+   },
+   {
+    "known": "serbian",
+    "legoId": "S0001L03",
+    "target": " srpski",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": " veoma",
+    "isGhost": false
+   },
+   {
+    "known": "exciting",
+    "legoId": "S0132L02",
+    "target": " uzbudljivo",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "to speak",
+    "legoId": "S0001L02",
+    "target": " govorim",
+    "isGhost": false
+   },
+   {
+    "known": "serbian",
+    "legoId": "S0001L03",
+    "target": " srpski",
+    "isGhost": false
+   }
+  ],
+  "t1": "28937808-a547-4ab8-97b5-049779ac9f40",
+  "t2": "5da801c2-3f02-47ac-af3b-4b9e085bf175",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0136L03U02",
+  "lego": "S0136L03",
+  "known": "she's my friend",
+  "before": "je ona moja prijateljica",
+  "after": "ona je moja prijateljica",
+  "dec": [
+   {
+    "known": "she",
+    "legoId": "S0017L01",
+    "target": "ona",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "my female friend",
+    "legoId": "S0136L03",
+    "target": " moja prijateljica",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "she",
+    "legoId": "S0017L01",
+    "target": " ona",
+    "isGhost": false
+   },
+   {
+    "known": "my female friend",
+    "legoId": "S0136L03",
+    "target": " moja prijateljica",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "13abcb54-fb6c-4d37-9419-df3cae7431a4",
+  "t2": "51fb0e82-5389-494e-be6a-590a1305e268",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0137L02U03",
+  "lego": "S0137L02",
+  "known": "it's fun to talk",
+  "before": "je zabavno pričati",
+  "after": "zabavno je pričati",
+  "dec": [
+   {
+    "known": "fun",
+    "legoId": "S0064L01",
+    "target": "zabavno",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "to talk",
+    "legoId": "S0137L02",
+    "target": " pričati",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "fun",
+    "legoId": "S0064L01",
+    "target": " zabavno",
+    "isGhost": false
+   },
+   {
+    "known": "to talk",
+    "legoId": "S0137L02",
+    "target": " pričati",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "f0a1fbb9-3c39-4a2c-aedf-55fa01bdccff",
+  "t2": "67b35109-2a1d-4b5b-94aa-4bd591743b0b",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0142L03U05",
+  "lego": "S0142L03",
+  "known": "it's very kind",
+  "before": "je veoma ljubazno",
+  "after": "veoma je ljubazno",
+  "dec": [
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": "veoma",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "kind",
+    "legoId": "S0142L03",
+    "target": " ljubazno",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": " veoma",
+    "isGhost": false
+   },
+   {
+    "known": "kind",
+    "legoId": "S0142L03",
+    "target": " ljubazno",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "857afa12-43d3-4546-a1a2-0a139fa7a620",
+  "t2": "3e38c522-3c32-4516-8925-87ad15bd9c54",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0142L03U04",
+  "lego": "S0142L03",
+  "known": "it's kind to speak Serbian with me",
+  "before": "je ljubazno da govoriš srpski sa mnom",
+  "after": "ljubazno je da govoriš srpski sa mnom",
+  "dec": [
+   {
+    "known": "kind",
+    "legoId": "S0142L03",
+    "target": "ljubazno",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "you speak",
+    "legoId": "S0013L02",
+    "target": " govoriš",
+    "isGhost": false
+   },
+   {
+    "known": "serbian",
+    "legoId": "S0001L03",
+    "target": " srpski",
+    "isGhost": false
+   },
+   {
+    "known": "with me",
+    "legoId": "S0015L01",
+    "target": " sa mnom",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "kind",
+    "legoId": "S0142L03",
+    "target": " ljubazno",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "you speak",
+    "legoId": "S0013L02",
+    "target": " govoriš",
+    "isGhost": false
+   },
+   {
+    "known": "serbian",
+    "legoId": "S0001L03",
+    "target": " srpski",
+    "isGhost": false
+   },
+   {
+    "known": "with me",
+    "legoId": "S0015L01",
+    "target": " sa mnom",
+    "isGhost": false
+   }
+  ],
+  "t1": "77a78e93-9d9c-461f-aee5-02eed8c56d04",
+  "t2": "54bf73d0-0a1c-4579-9df1-607ed881f428",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0142L04U05",
+  "lego": "S0142L04",
+  "known": "that's very kind of you",
+  "before": "je veoma ljubazno od tebe",
+  "after": "veoma je ljubazno od tebe",
+  "dec": [
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": "veoma",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "kind",
+    "legoId": "S0142L03",
+    "target": " ljubazno",
+    "isGhost": false
+   },
+   {
+    "known": "from you",
+    "legoId": "S0142L04",
+    "target": " od tebe",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": " veoma",
+    "isGhost": false
+   },
+   {
+    "known": "kind",
+    "legoId": "S0142L03",
+    "target": " ljubazno",
+    "isGhost": false
+   },
+   {
+    "known": "from you",
+    "legoId": "S0142L04",
+    "target": " od tebe",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "e8f386bc-0d83-4103-a6d0-45cdeb82202a",
+  "t2": "1bca3221-e0af-4bfc-8cf1-07fed6cc0204",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0142L04U04",
+  "lego": "S0142L04",
+  "known": "it's very kind of you to speak Serbian",
+  "before": "je veoma ljubazno od tebe da govoriš srpski",
+  "after": "veoma je ljubazno od tebe da govoriš srpski",
+  "dec": [
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": "veoma",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "kind",
+    "legoId": "S0142L03",
+    "target": " ljubazno",
+    "isGhost": false
+   },
+   {
+    "known": "from you",
+    "legoId": "S0142L04",
+    "target": " od tebe",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "you speak",
+    "legoId": "S0013L02",
+    "target": " govoriš",
+    "isGhost": false
+   },
+   {
+    "known": "serbian",
+    "legoId": "S0001L03",
+    "target": " srpski",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": " veoma",
+    "isGhost": false
+   },
+   {
+    "known": "kind",
+    "legoId": "S0142L03",
+    "target": " ljubazno",
+    "isGhost": false
+   },
+   {
+    "known": "from you",
+    "legoId": "S0142L04",
+    "target": " od tebe",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "you speak",
+    "legoId": "S0013L02",
+    "target": " govoriš",
+    "isGhost": false
+   },
+   {
+    "known": "serbian",
+    "legoId": "S0001L03",
+    "target": " srpski",
+    "isGhost": false
+   }
+  ],
+  "t1": "e2192a7f-d1aa-4c64-9d51-11418e00ef82",
+  "t2": "1ebc5a2a-b8d3-4f45-8e23-ec4c2ae7431e",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0143L02U01",
+  "lego": "S0143L02",
+  "known": "it's the same thing",
+  "before": "je ista stvar",
+  "after": "ista je stvar",
+  "dec": [
+   {
+    "known": "same",
+    "legoId": "S0143L02",
+    "target": "ista",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "thing",
+    "legoId": "S0143L01",
+    "target": " stvar",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "same",
+    "legoId": "S0143L02",
+    "target": " ista",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "thing",
+    "legoId": "S0143L01",
+    "target": " stvar",
+    "isGhost": false
+   }
+  ],
+  "t1": "22a3a7e8-eae5-4507-9200-90c92c09b8f4",
+  "t2": "e2a2c1c8-35c1-4c32-8e2f-a95318d10e57",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0147L02U01",
+  "lego": "S0147L02",
+  "known": "she was very kind",
+  "before": "je bila veoma ljubazna",
+  "after": "bila je veoma ljubazna",
+  "dec": [
+   {
+    "known": "was (fem)",
+    "legoId": "S0125L03",
+    "target": "bila",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": " veoma",
+    "isGhost": false
+   },
+   {
+    "known": "kind (fem)",
+    "legoId": "S0147L02",
+    "target": " ljubazna",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "was (fem)",
+    "legoId": "S0125L03",
+    "target": " bila",
+    "isGhost": false
+   },
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": " veoma",
+    "isGhost": false
+   },
+   {
+    "known": "kind (fem)",
+    "legoId": "S0147L02",
+    "target": " ljubazna",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "c2aa7389-c131-407a-ade7-faf7ef5d49a3",
+  "t2": "8f24e575-b226-421a-b3c1-1afdc89eab4c",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0147L03U04",
+  "lego": "S0147L03",
+  "known": "i'm glad she saw me",
+  "before": "sam srećan da me je videla",
+  "after": "srećan sam da me je videla",
+  "dec": [
+   {
+    "known": "happy",
+    "legoId": "S0076L04",
+    "target": "srećan",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " sam",
+    "isGhost": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "she saw me",
+    "legoId": "S0147L03",
+    "target": " me je videla",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "sam",
+    "isGhost": true
+   },
+   {
+    "known": "happy",
+    "legoId": "S0076L04",
+    "target": " srećan",
+    "isGhost": false
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "she saw me",
+    "legoId": "S0147L03",
+    "target": " me je videla",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "1450b4fa-e29a-46b1-8baa-224a84a23a37",
+  "t2": "532dfd31-8e1b-4b1c-9c4c-bf6ccfa39d16",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0153L03U03",
+  "lego": "S0153L03",
+  "known": "that's completely different",
+  "before": "je potpuno drugačije",
+  "after": "potpuno je drugačije",
+  "dec": [
+   {
+    "known": "completely",
+    "legoId": "S0153L03",
+    "target": "potpuno",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "differently",
+    "legoId": "S0152L01",
+    "target": " drugačije",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "completely",
+    "legoId": "S0153L03",
+    "target": " potpuno",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "differently",
+    "legoId": "S0152L01",
+    "target": " drugačije",
+    "isGhost": false
+   }
+  ],
+  "t1": "f491d329-8dd5-45c7-9fc5-b493ba06a5f4",
+  "t2": "7b6bbbdc-7e40-4013-ae1d-c3c86cee0f93",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0153L03U01",
+  "lego": "S0153L03",
+  "known": "it's exactly the same way",
+  "before": "je potpuno isti način",
+  "after": "potpuno je isti način",
+  "dec": [
+   {
+    "known": "completely",
+    "legoId": "S0153L03",
+    "target": "potpuno",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "same (masc)",
+    "legoId": "S0153L02",
+    "target": " isti",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " način",
+    "isGhost": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "completely",
+    "legoId": "S0153L03",
+    "target": " potpuno",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "same (masc)",
+    "legoId": "S0153L02",
+    "target": " isti",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " način",
+    "isGhost": true
+   }
+  ],
+  "t1": "c5f0269f-ea3f-4512-88b0-ff1f1dea9c64",
+  "t2": "29d053eb-f839-47d1-b850-b081135a6b09",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0153L02U01",
+  "lego": "S0153L02",
+  "known": "that's the same way",
+  "before": "je isti način",
+  "after": "isti je način",
+  "dec": [
+   {
+    "known": "same (masc)",
+    "legoId": "S0153L02",
+    "target": "isti",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " način",
+    "isGhost": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "same (masc)",
+    "legoId": "S0153L02",
+    "target": " isti",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " način",
+    "isGhost": true
+   }
+  ],
+  "t1": "73f45889-2bc1-41fb-96e6-8d7ce54e84eb",
+  "t2": "71e1778d-60a3-4a10-8ee6-987d7c701b74",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0155L03U03",
+  "lego": "S0155L03",
+  "known": "i'll see you tomorrow morning",
+  "before": "te vidim sutra ujutru",
+  "after": "vidim te sutra ujutru",
+  "dec": [
+   {
+    "known": "I see",
+    "legoId": "S0127L01",
+    "target": "vidim",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " te",
+    "isGhost": true
+   },
+   {
+    "known": "tomorrow morning",
+    "legoId": "S0155L03",
+    "target": " sutra ujutru",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "te",
+    "isGhost": true
+   },
+   {
+    "known": "I see",
+    "legoId": "S0127L01",
+    "target": " vidim",
+    "isGhost": false
+   },
+   {
+    "known": "tomorrow morning",
+    "legoId": "S0155L03",
+    "target": " sutra ujutru",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "2934f027-c187-45fa-86e6-5feb17e4ecd0",
+  "t2": "03baf0d7-ce29-4405-9307-6958ebd047a1",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0163L01U03",
+  "lego": "S0163L01",
+  "known": "it's so interesting",
+  "before": "je tako zanimljivo",
+  "after": "tako je zanimljivo",
+  "dec": [
+   {
+    "known": "in that way",
+    "legoId": "S0129L01",
+    "target": "tako",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "interesting",
+    "legoId": "S0163L01",
+    "target": " zanimljivo",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "in that way",
+    "legoId": "S0129L01",
+    "target": " tako",
+    "isGhost": false
+   },
+   {
+    "known": "interesting",
+    "legoId": "S0163L01",
+    "target": " zanimljivo",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "cb60bac6-f81f-442b-9077-486455275f55",
+  "t2": "afe134df-1139-421d-8c8a-bc393ec3363d",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0163L01U02",
+  "lego": "S0163L01",
+  "known": "it's very interesting",
+  "before": "je veoma zanimljivo",
+  "after": "veoma je zanimljivo",
+  "dec": [
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": "veoma",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "interesting",
+    "legoId": "S0163L01",
+    "target": " zanimljivo",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "je",
+    "isGhost": true
+   },
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": " veoma",
+    "isGhost": false
+   },
+   {
+    "known": "interesting",
+    "legoId": "S0163L01",
+    "target": " zanimljivo",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "2460fa89-b3c4-4ccf-a88a-d0086f139ae1",
+  "t2": "58d9205e-47c1-4b86-b5dd-ecaa03e9daf5",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0219L01U07",
+  "lego": "S0219L01",
+  "known": "it is very nice",
+  "before": "je veoma lepo",
+  "after": "veoma je lepo",
+  "dec": [
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": "veoma",
+    "isGhost": false
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " je",
+    "isGhost": true
+   },
+   {
+    "known": "nice",
+    "legoId": "S0219L01",
+    "target": " lepo",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "her (clitic acc)",
+    "legoId": "S0177L01",
+    "target": "je",
+    "isGhost": false
+   },
+   {
+    "known": "very",
+    "legoId": "S0076L05",
+    "target": " veoma",
+    "isGhost": false
+   },
+   {
+    "known": "nice",
+    "legoId": "S0219L01",
+    "target": " lepo",
+    "isGhost": false,
+    "isSalient": true
+   }
+  ],
+  "t1": "d97cbf3d-9e23-49a6-a427-f4e666b59a72",
+  "t2": "903d0c52-1518-408a-ae70-0da9fcc8499e",
+  "kind": "cop"
+ },
+ {
+  "pid": "srp_for_eng:S0229L04U02",
+  "lego": "S0229L04",
+  "known": "she would help you if she could",
+  "before": "bi ti pomogla da je mogla",
+  "after": "pomogla bi ti da je mogla",
+  "dec": [
+   {
+    "known": "she helped / would help (past fem)",
+    "legoId": "S0229L04",
+    "target": "pomogla",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " bi",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " ti",
+    "isGhost": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "her (clitic acc)",
+    "legoId": "S0177L01",
+    "target": " je",
+    "isGhost": false
+   },
+   {
+    "known": "she could (past fem)",
+    "legoId": "S0229L03",
+    "target": " mogla",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "bi",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " ti",
+    "isGhost": true
+   },
+   {
+    "known": "she helped / would help (past fem)",
+    "legoId": "S0229L04",
+    "target": " pomogla",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "her (clitic acc)",
+    "legoId": "S0177L01",
+    "target": " je",
+    "isGhost": false
+   },
+   {
+    "known": "she could (past fem)",
+    "legoId": "S0229L03",
+    "target": " mogla",
+    "isGhost": false
+   }
+  ],
+  "t1": "4df9bdb8-827f-4ba7-b082-8496246c6593",
+  "t2": "2e6b1f0d-b292-4485-bb07-e4f74a6c3307",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0229L04U05",
+  "lego": "S0229L04",
+  "known": "she would help if she could",
+  "before": "bi pomogla da je mogla",
+  "after": "pomogla bi da je mogla",
+  "dec": [
+   {
+    "known": "she helped / would help (past fem)",
+    "legoId": "S0229L04",
+    "target": "pomogla",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " bi",
+    "isGhost": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "her (clitic acc)",
+    "legoId": "S0177L01",
+    "target": " je",
+    "isGhost": false
+   },
+   {
+    "known": "she could (past fem)",
+    "legoId": "S0229L03",
+    "target": " mogla",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "bi",
+    "isGhost": true
+   },
+   {
+    "known": "she helped / would help (past fem)",
+    "legoId": "S0229L04",
+    "target": " pomogla",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "yes",
+    "legoId": "S0097L01",
+    "target": " da",
+    "isGhost": false
+   },
+   {
+    "known": "her (clitic acc)",
+    "legoId": "S0177L01",
+    "target": " je",
+    "isGhost": false
+   },
+   {
+    "known": "she could (past fem)",
+    "legoId": "S0229L03",
+    "target": " mogla",
+    "isGhost": false
+   }
+  ],
+  "t1": "26376409-316a-4c74-a85c-9642fdbd3f7a",
+  "t2": "302f1a19-2a8e-403d-a295-82e2dadf70b3",
+  "kind": "aux/pron"
+ },
+ {
+  "pid": "srp_for_eng:S0293L01U01",
+  "lego": "S0293L01",
+  "known": "he will meet me",
+  "before": "će se on naći sa mnom",
+  "after": "on će se naći sa mnom",
+  "dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "on",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " će",
+    "isGhost": true
+   },
+   {
+    "known": "to meet up",
+    "legoId": "S0293L01",
+    "target": " se",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": "S0293L01",
+    "target": " naći",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "with me",
+    "legoId": "S0015L01",
+    "target": " sa mnom",
+    "isGhost": false
+   }
+  ],
+  "old_dec": [
+   {
+    "known": "",
+    "legoId": null,
+    "target": "će",
+    "isGhost": true
+   },
+   {
+    "known": "to meet up",
+    "legoId": "S0293L01",
+    "target": " se",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "",
+    "legoId": null,
+    "target": " on",
+    "isGhost": true
+   },
+   {
+    "known": "",
+    "legoId": "S0293L01",
+    "target": " naći",
+    "isGhost": false,
+    "isSalient": true
+   },
+   {
+    "known": "with me",
+    "legoId": "S0015L01",
+    "target": " sa mnom",
+    "isGhost": false
+   }
+  ],
+  "t1": "f39ef1fa-f276-4798-b4bd-e88b5e6f1e01",
+  "t2": "6242fd03-3e15-4f71-b93d-6ef72aa1bf46",
+  "kind": "subject-fronting"
+ }
+]

@@ -1,0 +1,989 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0248L03B01",
+   "expect": {
+    "target_text": "hoću nazad"
+   },
+   "set": {
+    "target_text": "želim nazad",
+    "decomposition": [
+     {
+      "known": "I want back",
+      "legoId": "S0248L03",
+      "target": "želim nazad",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0248L03B03",
+   "expect": {
+    "target_text": "hoću ono što sam dao nazad"
+   },
+   "set": {
+    "target_text": "želim ono što sam dao nazad",
+    "decomposition": [
+     {
+      "known": "I want back",
+      "legoId": "S0248L03",
+      "target": "želim",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " što",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sam",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " dao",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": "S0248L03",
+      "target": " nazad",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0248L03B02",
+   "expect": {
+    "target_text": "hoću novac nazad"
+   },
+   "set": {
+    "target_text": "želim novac nazad",
+    "decomposition": [
+     {
+      "known": "I want back",
+      "legoId": "S0248L03",
+      "target": "želim",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " novac",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": "S0248L03",
+      "target": " nazad",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0248L03C01",
+   "expect": {
+    "target_text": "\"hoću\""
+   },
+   "set": {
+    "target_text": "\"želim\"",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "\"želim\"",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0248L03U06",
+   "expect": {
+    "target_text": "hoću novac što sam dao njemu nazad"
+   },
+   "set": {
+    "target_text": "želim novac što sam dao njemu nazad",
+    "decomposition": [
+     {
+      "known": "I want back",
+      "legoId": "S0248L03",
+      "target": "želim",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " novac",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " što",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sam",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " dao",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " njemu",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": "S0248L03",
+      "target": " nazad",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0248L03U03",
+   "expect": {
+    "target_text": "hoću to što sam dao njemu nazad"
+   },
+   "set": {
+    "target_text": "želim to što sam dao njemu nazad",
+    "decomposition": [
+     {
+      "known": "I want back",
+      "legoId": "S0248L03",
+      "target": "želim",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " to",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " što",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sam",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " dao",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " njemu",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": "S0248L03",
+      "target": " nazad",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0248L03U01",
+   "expect": {
+    "target_text": "mislio sam da je film potpuno smeće i hoću svoj novac nazad"
+   },
+   "set": {
+    "target_text": "mislio sam da je film potpuno smeće i želim svoj novac nazad",
+    "decomposition": [
+     {
+      "known": "I thought",
+      "legoId": "S0124L01",
+      "target": "mislio sam",
+      "isGhost": false
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "her (clitic acc)",
+      "legoId": "S0177L01",
+      "target": " je",
+      "isGhost": false
+     },
+     {
+      "known": "a film",
+      "legoId": "S0221L04",
+      "target": " film",
+      "isGhost": false
+     },
+     {
+      "known": "completely",
+      "legoId": "S0153L03",
+      "target": " potpuno",
+      "isGhost": false
+     },
+     {
+      "known": "rubbish",
+      "legoId": "S0248L01",
+      "target": " smeće",
+      "isGhost": false
+     },
+     {
+      "known": "and",
+      "legoId": "S0015L02",
+      "target": " i",
+      "isGhost": false
+     },
+     {
+      "known": "I want back",
+      "legoId": "S0248L03",
+      "target": " želim",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " svoj",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " novac",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": "S0248L03",
+      "target": " nazad",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0248L03U05",
+   "expect": {
+    "target_text": "hoću sve što sam dao nazad"
+   },
+   "set": {
+    "target_text": "želim sve što sam dao nazad",
+    "decomposition": [
+     {
+      "known": "I want back",
+      "legoId": "S0248L03",
+      "target": "želim",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sve",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " što",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sam",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " dao",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": "S0248L03",
+      "target": " nazad",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0249L01B02",
+   "expect": {
+    "target_text": "hoću to pre nego što odeš"
+   },
+   "set": {
+    "target_text": "želim to pre nego što odeš",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " to",
+      "isGhost": true
+     },
+     {
+      "known": "before you go",
+      "legoId": "S0249L01",
+      "target": " pre nego što odeš",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0250L01B03",
+   "expect": {
+    "target_text": "hoću nešto drugo"
+   },
+   "set": {
+    "target_text": "želim nešto drugo",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "something else (acc)",
+      "legoId": "S0250L01",
+      "target": " nešto drugo",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0250L01U03",
+   "expect": {
+    "target_text": "hoću da te pitam nešto drugo"
+   },
+   "set": {
+    "target_text": "želim da te pitam nešto drugo",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "to ask you",
+      "legoId": "S0030L02",
+      "target": " da te pitam",
+      "isGhost": false
+     },
+     {
+      "known": "something else (acc)",
+      "legoId": "S0250L01",
+      "target": " nešto drugo",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0250L02B02",
+   "expect": {
+    "target_text": "hoću da znam pre nego što odgovorim"
+   },
+   "set": {
+    "target_text": "želim da znam pre nego što odgovorim",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "I know",
+      "legoId": "S0045L02",
+      "target": " znam",
+      "isGhost": false
+     },
+     {
+      "known": "before I answer",
+      "legoId": "S0250L02",
+      "target": " pre nego što odgovorim",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0251L01B02",
+   "expect": {
+    "target_text": "hoću da znam dok ne završimo"
+   },
+   "set": {
+    "target_text": "želim da znam dok ne završimo",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "I know",
+      "legoId": "S0045L02",
+      "target": " znam",
+      "isGhost": false
+     },
+     {
+      "known": "until after we finish",
+      "legoId": "S0251L01",
+      "target": " dok ne završimo",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0251L01U04",
+   "expect": {
+    "target_text": "hoću da govorim s tobom dok ne završimo"
+   },
+   "set": {
+    "target_text": "želim da govorim s tobom dok ne završimo",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "to speak",
+      "legoId": "S0001L02",
+      "target": " govorim",
+      "isGhost": false
+     },
+     {
+      "known": "with you",
+      "legoId": "S0001L04",
+      "target": " s tobom",
+      "isGhost": false
+     },
+     {
+      "known": "until after we finish",
+      "legoId": "S0251L01",
+      "target": " dok ne završimo",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0252L02U02",
+   "expect": {
+    "target_text": "hoću da znam kada ćeš biti spreman da počneš"
+   },
+   "set": {
+    "target_text": "želim da znam kada ćeš biti spreman da počneš",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "I know",
+      "legoId": "S0045L02",
+      "target": " znam",
+      "isGhost": false
+     },
+     {
+      "known": "when",
+      "legoId": "S0252L01",
+      "target": " kada",
+      "isGhost": false
+     },
+     {
+      "known": "you will be ready to start",
+      "legoId": "S0252L02",
+      "target": " ćeš biti spreman da počneš",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0258L02B02",
+   "expect": {
+    "target_text": "hoću da znam šta je ona plava stvar"
+   },
+   "set": {
+    "target_text": "želim da znam šta je ona plava stvar",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "I know",
+      "legoId": "S0045L02",
+      "target": " znam",
+      "isGhost": false
+     },
+     {
+      "known": "what is that blue thing",
+      "legoId": "S0258L02",
+      "target": " šta je ona plava stvar",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0263L01B03",
+   "expect": {
+    "target_text": "hoću da znam na koga misliš"
+   },
+   "set": {
+    "target_text": "želim da znam na koga misliš",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "I know",
+      "legoId": "S0045L02",
+      "target": " znam",
+      "isGhost": false
+     },
+     {
+      "known": "who you mean",
+      "legoId": "S0263L01",
+      "target": " na koga misliš",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0267L02U03",
+   "expect": {
+    "target_text": "hoću da znam da li si se čuo"
+   },
+   "set": {
+    "target_text": "želim da znam da li si se čuo",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "I know",
+      "legoId": "S0045L02",
+      "target": " znam",
+      "isGhost": false
+     },
+     {
+      "known": "you heard from",
+      "legoId": "S0267L02",
+      "target": " da li si se čuo",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0267L01U05",
+   "expect": {
+    "target_text": "hoću da govorim s prijateljicom"
+   },
+   "set": {
+    "target_text": "želim da govorim s prijateljicom",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "to speak",
+      "legoId": "S0001L02",
+      "target": " govorim",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " s",
+      "isGhost": true
+     },
+     {
+      "known": "female friend",
+      "legoId": "S0267L01",
+      "target": " prijateljicom",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0267L01U06",
+   "expect": {
+    "target_text": "hoću da se nađem s prijateljicom"
+   },
+   "set": {
+    "target_text": "želim da se nađem s prijateljicom",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " se",
+      "isGhost": true
+     },
+     {
+      "known": "I find",
+      "legoId": "S0195L01",
+      "target": " nađem",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " s",
+      "isGhost": true
+     },
+     {
+      "known": "female friend",
+      "legoId": "S0267L01",
+      "target": " prijateljicom",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0269L02B03",
+   "expect": {
+    "target_text": "hoću da sačekaš"
+   },
+   "set": {
+    "target_text": "želim da sačekaš",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "to wait for",
+      "legoId": "S0269L02",
+      "target": " da sačekaš",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0271L02B03",
+   "expect": {
+    "target_text": "hoću da pođeš s nama"
+   },
+   "set": {
+    "target_text": "želim da pođeš s nama",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S0271L02",
+      "target": " da pođeš s nama",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0272L01B03",
+   "expect": {
+    "target_text": "to zvuči kao ono što hoću"
+   },
+   "set": {
+    "target_text": "to zvuči kao ono što želim",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "to",
+      "isGhost": true
+     },
+     {
+      "known": "it sounds like",
+      "legoId": "S0272L01",
+      "target": " zvuči kao",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " što",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " želim",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0272L01U05",
+   "expect": {
+    "target_text": "to zvuči kao nešto što hoću da uradim"
+   },
+   "set": {
+    "target_text": "to zvuči kao nešto što želim da uradim",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "to",
+      "isGhost": true
+     },
+     {
+      "known": "it sounds like",
+      "legoId": "S0272L01",
+      "target": " zvuči kao",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "something",
+      "legoId": "S0004L01",
+      "target": " nešto",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " što",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " želim",
+      "isGhost": true
+     },
+     {
+      "known": "yes",
+      "legoId": "S0097L01",
+      "target": " da",
+      "isGhost": false
+     },
+     {
+      "known": "to do",
+      "legoId": "S0059L01",
+      "target": " uradim",
+      "isGhost": false
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "srp_for_eng:S0281L01U01",
+   "expect": {
+    "target_text": "hoću kafu"
+   },
+   "set": {
+    "target_text": "želim kafu",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "želim",
+      "isGhost": true
+     },
+     {
+      "known": "coffee",
+      "legoId": "S0281L01",
+      "target": " kafu",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  }
+ ],
+ "apply": false
+}

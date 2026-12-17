@@ -1,0 +1,39 @@
+[
+ {
+  "role": "target1",
+  "text": "bio sam ovde juče",
+  "status": 200,
+  "ans": {
+   "ok": true,
+   "source": "rendered",
+   "charsSpent": 17,
+   "audioId": "67ebf462-5b64-4b32-8e97-f5ef24e166b9",
+   "durationMs": 1403
+  }
+ },
+ {
+  "role": "target1",
+  "text": "zanimljivo je da imam razgovor",
+  "status": 200,
+  "ans": {
+   "ok": true,
+   "source": "rendered",
+   "charsSpent": 30,
+   "audioId": "ed58e29d-7926-46de-8235-06569a72cba0",
+   "s3Key": "mastered/A2A4732A-3E6F-4E97-BAD4-EB1CE1D473E5.mp3",
+   "durationMs": 1964,
+   "revision": null,
+   "renderText": "zanimljivo je da imam razgovor",
+   "genderPrep": "as-written",
+   "purpose": "kai-srp cs #972 clitic/zelim fix (Kai yes 17 Dec 12:13Z)",
+   "requestedBy": "kai-srp",
+   "textMismatch": {
+    "kind": "no_row",
+    "stored": null,
+    "requested": "zanimljivo je da imam razgovor",
+    "warning": "no row of this course holds these words on this side — check the text before spending"
+   },
+   "editEventId": "5951d534-67e6-4bc5-89dd-c9fb6f1b3bb6"
+  }
+ }
+]
