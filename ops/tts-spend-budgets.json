@@ -33,10 +33,11 @@
     },
     "elevenlabs": {
       "raise": {
-        "dailyCapChars": 350000,
-        "by": "Kai (approved 2026-10-29 10:20Z)",
-        "why": "deu_at_for_eng target1 re-voice in Tamara, ~298k chars, Tom ruling r-2026-10-28-re-record-granted-on-deu-at",
-        "until": "2026-11-05"
+        "monthlyPoolChars": 2000000,
+        "dailyCapChars": 400000,
+        "by": "Kai (approved 17 Dec 2026, relayed by Kai's Watson 18 Dec, cs #799)",
+        "why": "ara_eg_for_eng target1 ElevenLabs fill: guard counts ~4.4-5.5x real credits; ElevenLabs never overdraws (Kai: \"they just stop when the credits run out. So you can run it with a high cap\"). Real floor 220,000 enforced by the runner.",
+        "until": "2026-12-26T00:00:00Z"
       }
     },
     "xai": {},
