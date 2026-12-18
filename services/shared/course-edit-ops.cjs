@@ -59,6 +59,9 @@ const UPDATABLE = {
     'status', 'register', 'difficulty', 'lego_id', 'connected_lego_ids', 'lego_position',
     'target_text_roman', 'metadata', 'known_gloss_segments', 'word_count', 'lego_count',
     'target_syllable_count', 'target_phrase_id', 'decomposition', 'decomposition_course_version', 'frame_mask',
+    // display_tiling: the learner app's script tiles + romaji labels (n/r). Hand-correctable so a wrong label (T-544,
+    // jpn S0051L01U03 'wa / muzukashii' on 'suru no ga suki?') is fixed through this door, with an undo (cs #730).
+    'display_tiling',
     'known_audio_id', 'target1_audio_id', 'target2_audio_id', 'presentation_audio_id',
     'hand_edited_by', 'hand_edited_at', 'hand_order', 'hand_edit_held'],   // hand-edit lock, as on course_legos
   // s3_key, clip_id, id and course_code are not metadata: moving them moves the
