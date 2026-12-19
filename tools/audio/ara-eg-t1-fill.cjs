@@ -93,7 +93,9 @@ async function census() {
   const slots = JSON.parse(fs.readFileSync(SLOTS, 'utf8'))
   const done = new Set(readJsonl(F.census).map((r) => r.audioId))
   const one = new Map()
-  for (const s of slots) if (s[3] && !done.has(s[3]) && !one.has(s[3])) one.set(s[3], s)
+  // --held (cs #799): read only the clips the link pass holds as current-clip-voice-unknown.
+  const heldOnly = process.argv.includes('--held') ? new Set(linksFromFill(slots, readJsonl(F.render)).unknown) : null
+  for (const s of slots) if (s[3] && !done.has(s[3]) && !one.has(s[3]) && (!heldOnly || heldOnly.has(s[3]))) one.set(s[3], s)
   const todo = [...one.values()]
   console.log(`census: ${todo.length} clip ids to read (${done.size} done)`)
   const par = Number(arg('--parallel', 1))   // 3 at once stalled Popty past 300 s (14 Dec); one batch ≈ 45 s
@@ -208,20 +210,21 @@ async function render() {
  * text's `existing` list. A slot whose clip is human, or unnamed (no `existing` read for it), is held and counted. */
 function linksFromFill(slots, fillRows) {
   const byText = new Map(fillRows.filter((r) => r.audioId).map((r) => [r.text, r]))
-  const links = [], held = {}
+  const links = [], held = {}, unknown = []
+  const cen = new Map(readJsonl(F.census).filter((r) => r.voiceId).map((r) => [r.audioId, r]))   // cs #799: census names clips `existing` missed
   const hold = (why) => { held[why] = (held[why] || 0) + 1 }
   for (const s of slots) {
     const f = byText.get(s[2])
     if (!f) { hold('text-not-filled-yet'); continue }
     if (s[3] === f.audioId) continue
     if (!s[3]) { links.push({ s, l: { ...slotField(s), role: ROLE, audioId: f.audioId } }); continue }
-    const cur = (f.existing || []).find((x) => x.audioId === s[3])
-    if (!cur) { hold('current-clip-voice-unknown'); continue }
+    const cur = (f.existing || []).find((x) => x.audioId === s[3]) || cen.get(s[3])
+    if (!cur) { hold('current-clip-voice-unknown'); unknown.push(s[3]); continue }
     if (isHuman(cur.voiceId)) { hold('human'); continue }
     if (cur.voiceId === CLONE) { hold('already-clone'); continue }
     links.push({ s, l: { ...slotField(s), role: ROLE, audioId: f.audioId, replace: true, expectCurrent: s[3] } })
   }
-  return { links, held }
+  return { links, held, unknown }
 }
 
 async function link() {
