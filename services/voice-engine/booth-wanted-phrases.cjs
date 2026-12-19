@@ -650,7 +650,10 @@ const PINNED_LEGO_LINES = Object.freeze(require('./booth-pins-sv2-759.json').leg
   // cs #786 (Kai's lane; Tom 18 Dec: Welsh target audio is human-recorded only): sv2 LEGO Welsh slots with no clip, per
   // GET /api/production/cym_sv2_for_eng/welsh-woven-audio-slots. One pin per [row id, role, voice, words]; delete to undo.
   require('./booth-pins-sv2-786.json').legos.map(([rowId, role, voiceId, cy]) => Object.freeze({
-    lineId: `lego:${rowId}:${role}`, role, voiceId, text: cy, pinReason: 'No Welsh clip yet (18 Dec)', pinnedAt: '2026-12-18' }))))
+    lineId: `lego:${rowId}:${role}`, role, voiceId, text: cy, pinReason: 'No Welsh clip yet (18 Dec)', pinnedAt: '2026-12-18' }))).concat(
+  // cs #108 (Aran 19 Dec): the five nv2 LEGO Welsh slots with no clip, on Aran's / Catrin's 'Record these first'.
+  require('./booth-pins-nv2-108.json').legos.map(([rowId, role, voiceId, cy]) => Object.freeze({
+    lineId: `lego:${rowId}:${role}`, role, voiceId, text: cy, pinReason: 'No recording yet: live course line', pinnedAt: '2026-12-19' }))))
 
 /** The pin entry for this LEGO line, or null. */
 function pinnedLegoFor(line, spellings, pins = PINNED_LEGO_LINES) {
