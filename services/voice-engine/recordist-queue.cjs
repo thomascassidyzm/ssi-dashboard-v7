@@ -3884,7 +3884,8 @@ function pinIntroLines(lines, recordist, recordedKeys) {
     // A pin's own reason and date, drawn under the line (cs #633·AQ); none = the booth says nothing (cs #572·AT).
     return { ...l, kind: PINNED_KIND, ...(pin.pinReason ? { pinReason: pin.pinReason, pinnedAt: pin.pinnedAt || null } : {}) }
   })
-  if (!pinnedWords.size) return lines
+  // Return `out`, never `lines`: LEGO pins add no words here, so returning the input dropped them (cs #147).
+  if (!pinnedWords.size) return out
   return out.filter((l) => !(l.kind === introSentences.INTRO_SENTENCE_KIND && pinnedWords.has(spokenWordsKey(l.text))))
 }
 
