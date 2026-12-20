@@ -8,7 +8,7 @@ for f in ops/jpn-call-e-960/batches/$P-*.json; do
   n=$(python3 -c "import json;print(len(json.load(open('$f'))['ops']))")
   echo "CAP: $f $n ops, 1 DB writer (this job), gate $lvl; COST: 0 audio chars (text edits)"
   out=$(node tools/agent-admin/call.cjs --key kai --agent kai-jpn-e POST /api/admin/course-edit/jpn_for_eng/edit-batch --body-file "$f")
-  ev=$(echo "$out" | python3 -c "import json,sys;d=json.load(sys.stdin);print(d.get('event_id') if d.get('ok') and d.get('applied') else 'FAIL '+json.dumps(d)[:400])" 2>&1)
+  ev=$(echo "$out" | python3 -c "import json,sys;d=json.JSONDecoder().raw_decode(sys.stdin.read().lstrip())[0];print(d.get('event_id') if d.get('ok') and d.get('applied') else 'FAIL '+json.dumps(d)[:400])" 2>&1)
   echo "{\"file\":\"$f\",\"event\":\"$ev\"}" >> "$LOG"; echo "  -> $ev"
   case "$ev" in FAIL*|*Error*) exit 4;; esac
   sleep 3
