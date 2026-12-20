@@ -1,0 +1,9 @@
+{"file": "ops/jpn-call-e-960/batches/ins-01.json", "event": "91c20b35-9cd6-4c9b-8e38-223232179d7b"}
+{"file":"ops/jpn-call-e-960/batches/ins-02.json","event":"Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;d=json.JSONDecoder().raw_decode(sys.stdin.read().lstrip())[0];print(d.get('event_id') if d.get('ok') and d.get('applied') else 'FAIL '+json.dumps(d)[:400])
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Invalid control character at: line 1 column 62183 (char 62182)"}

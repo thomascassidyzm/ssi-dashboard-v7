@@ -26,3 +26,5 @@
 - KAI GO: jpn_for_eng call E delete batch 23 event 7c089a46-e656-4ed1-a8cf-9bcf36192ee1
 - KAI GO: jpn_for_eng call E delete batch 24 event 6917a459-d342-4999-9a5b-b51d84146d00
 - Audio: 11 clips rendered (Cartesia, course cast) for adds, NOT linked; inserts (426 rows) NOT applied. Resume: run render.cjs, then build ins-*.json.
+- KAI GO: jpn_for_eng call E insert batch 01 event 91c20b35-9cd6-4c9b-8e38-223232179d7b
+- KAI GO: jpn_for_eng call E insert batch 02 event 8ce0c239-cfba-4aa9-8c66-1f3cd0511515
