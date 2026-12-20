@@ -682,3 +682,597 @@
 {"key":"S0472L02#227:known","lego":"S0472L02","role":"known","text":"part of the facts is important","exit":0,"ok":true,"source":"library","audio_id":"d839545e-7582-4f0b-81e3-e85a0ea7fd34","chars":0}
 {"key":"S0472L02#227:target1","lego":"S0472L02","role":"target1","text":"事実の一部は大事","exit":0,"ok":true,"source":"library","audio_id":"04c8ba38-b615-46b4-97b2-b88b011b7466","chars":0}
 {"key":"S0472L02#227:target2","lego":"S0472L02","role":"target2","text":"事実の一部は大事","exit":0,"ok":true,"source":"library","audio_id":"1186c4ae-e900-405b-aa75-6651b70c0b35","chars":0}
+{"key":"S0472L03#228:known","lego":"S0472L03","role":"known","text":"they're not aware of the reason","exit":0,"ok":true,"source":"library","audio_id":"a4f69651-e0cc-43bb-bf3d-732ff2d121a1","chars":0}
+{"key":"S0472L03#228:target1","lego":"S0472L03","role":"target1","text":"彼らは理由を知らない","exit":0,"ok":true,"source":"library","audio_id":"0e400a85-060a-4ac6-92af-40a6090d5fe0","chars":0}
+{"key":"S0472L03#228:target2","lego":"S0472L03","role":"target2","text":"彼らは理由を知らない","exit":0,"ok":true,"source":"library","audio_id":"8530cbb5-e16f-467c-9425-4a33b30394f9","chars":0}
+{"key":"S0473L01#229:known","lego":"S0473L01","role":"known","text":"don't need it tomorrow","exit":0,"ok":true,"source":"library","audio_id":"918d7dd7-44af-4d31-b38d-c08b238e3444","chars":0}
+{"key":"S0473L01#229:target1","lego":"S0473L01","role":"target1","text":"明日いらない","exit":0,"ok":true,"source":"library","audio_id":"f5602514-7770-425a-9d92-1d09618a2050","chars":0}
+{"key":"S0473L01#229:target2","lego":"S0473L01","role":"target2","text":"明日いらない","exit":0,"ok":true,"source":"library","audio_id":"262aa5b7-74dc-41b3-b9a3-f2a19a983183","chars":0}
+{"key":"S0473L01#230:known","lego":"S0473L01","role":"known","text":"I don't need the train","exit":0,"ok":true,"source":"library","audio_id":"c470d508-3322-415c-b084-8ac1503ee709","chars":0}
+{"key":"S0473L01#230:target1","lego":"S0473L01","role":"target1","text":"電車はいらない","exit":0,"ok":true,"source":"library","audio_id":"a013ac2f-1994-450f-a7fe-ed08fb7a864f","chars":0}
+{"key":"S0473L01#230:target2","lego":"S0473L01","role":"target2","text":"電車はいらない","exit":0,"ok":true,"source":"library","audio_id":"71e47471-e25b-4294-af13-5e11f0de6df0","chars":0}
+{"key":"S0473L01#231:known","lego":"S0473L01","role":"known","text":"they don't want it","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"they don't want it\" is already recorded in eng — 1 clip(s): 3e2c3196-61f2-427b-8b49-8a3a8b22d984 (voice azure_en-GB-SoniaNeural, fas_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second perf"}
+{"key":"S0473L01#231:target1","lego":"S0473L01","role":"target1","text":"彼らはいらない","exit":0,"ok":true,"source":"library","audio_id":"58a4ebfe-265c-4954-a09b-68b802732504","chars":0}
+{"key":"S0473L01#231:target2","lego":"S0473L01","role":"target2","text":"彼らはいらない","exit":0,"ok":true,"source":"library","audio_id":"70b1c159-7d14-4533-956c-3963da46fc30","chars":0}
+{"key":"S0473L01#232:known","lego":"S0473L01","role":"known","text":"I don't need a reason","exit":0,"ok":true,"source":"library","audio_id":"4a44f577-ba4f-4687-b02c-57829d91287f","chars":0}
+{"key":"S0473L01#232:target1","lego":"S0473L01","role":"target1","text":"理由はいらない","exit":0,"ok":true,"source":"library","audio_id":"0ca30a9a-c33a-431b-88f7-fb92ff17b491","chars":0}
+{"key":"S0473L01#232:target2","lego":"S0473L01","role":"target2","text":"理由はいらない","exit":0,"ok":true,"source":"library","audio_id":"39556253-467c-481a-a2b3-c9781a7bc35c","chars":0}
+{"key":"S0473L01#233:known","lego":"S0473L01","role":"known","text":"I don't need it because it's not pretty","exit":0,"ok":true,"source":"library","audio_id":"bbb10c84-f9bd-49df-9815-20c60d218282","chars":0}
+{"key":"S0473L01#233:target1","lego":"S0473L01","role":"target1","text":"きれいじゃないからいらない","exit":0,"ok":true,"source":"library","audio_id":"fa1bb9da-1687-4438-b876-643efce5eb4b","chars":0}
+{"key":"S0473L01#233:target2","lego":"S0473L01","role":"target2","text":"きれいじゃないからいらない","exit":0,"ok":true,"source":"library","audio_id":"e3f83cb8-fbac-449c-aeb1-8a3c0be3a7c4","chars":0}
+{"key":"S0474L01#234:known","lego":"S0474L01","role":"known","text":"the train is free tomorrow","exit":0,"ok":true,"source":"library","audio_id":"000158d5-e9a7-4be2-aa08-2847f3b57a80","chars":0}
+{"key":"S0474L01#234:target1","lego":"S0474L01","role":"target1","text":"明日電車は無料","exit":0,"ok":true,"source":"library","audio_id":"4a7a109f-4fd1-4e95-8589-cc6e433664bf","chars":0}
+{"key":"S0474L01#234:target2","lego":"S0474L01","role":"target2","text":"明日電車は無料","exit":0,"ok":true,"source":"library","audio_id":"7bcfb17d-389c-4990-8e98-3e065f340462","chars":0}
+{"key":"S0475L01#235:known","lego":"S0475L01","role":"known","text":"they intend to wait until six o'clock","exit":0,"ok":true,"source":"library","audio_id":"f2aa6995-8a1d-4dd2-bd5a-dbcb572ddaef","chars":0}
+{"key":"S0475L01#235:target1","lego":"S0475L01","role":"target1","text":"彼らは六時まで待つつもり","exit":0,"ok":true,"source":"library","audio_id":"1c5ca189-238f-4ad2-8c7c-773a7beeb52b","chars":0}
+{"key":"S0475L01#235:target2","lego":"S0475L01","role":"target2","text":"彼らは六時まで待つつもり","exit":0,"ok":true,"source":"library","audio_id":"83c0fc82-cfc7-49c7-aaa2-dd85d8c33d62","chars":0}
+{"key":"S0475L02#236:known","lego":"S0475L02","role":"known","text":"a good reason","exit":0,"ok":true,"source":"library","audio_id":"0492d79f-6e57-4d05-82d7-86bf940736d9","chars":0}
+{"key":"S0475L02#236:target1","lego":"S0475L02","role":"target1","text":"いい理由","exit":0,"ok":true,"source":"library","audio_id":"304f869a-9b46-4328-a2cc-8a9dc690fc0c","chars":0}
+{"key":"S0475L02#236:target2","lego":"S0475L02","role":"target2","text":"いい理由","exit":0,"ok":true,"source":"library","audio_id":"25665cf5-7ed6-4edd-af19-b0918a384cf5","chars":0}
+{"key":"S0475L02#237:known","lego":"S0475L02","role":"known","text":"the same reason","exit":0,"ok":true,"source":"library","audio_id":"cac3700c-74ec-4b64-9664-8f90c0ecc238","chars":0}
+{"key":"S0475L02#237:target1","lego":"S0475L02","role":"target1","text":"同じ理由","exit":0,"ok":true,"source":"library","audio_id":"e7f7dd37-4b04-4d28-ae98-ad2cbd8d2b68","chars":0}
+{"key":"S0475L02#237:target2","lego":"S0475L02","role":"target2","text":"同じ理由","exit":0,"ok":true,"source":"library","audio_id":"223c95f9-d6f0-497b-9c29-f949334d021a","chars":0}
+{"key":"S0475L02#238:known","lego":"S0475L02","role":"known","text":"they didn't say the reason","exit":0,"ok":true,"source":"library","audio_id":"712adcab-85d1-405c-bff9-32dd86ca64cd","chars":0}
+{"key":"S0475L02#238:target1","lego":"S0475L02","role":"target1","text":"彼らは理由を言わなかった","exit":0,"ok":true,"source":"library","audio_id":"3f14489e-fad0-49be-8ac2-48c3a02fc7e1","chars":0}
+{"key":"S0475L02#238:target2","lego":"S0475L02","role":"target2","text":"彼らは理由を言わなかった","exit":0,"ok":true,"source":"library","audio_id":"1bcfe347-e7ab-4e18-a606-12f5a9296954","chars":0}
+{"key":"S0475L02#239:known","lego":"S0475L02","role":"known","text":"there are many reasons","exit":0,"ok":true,"source":"library","audio_id":"b32263d5-fa34-4204-8bfe-44235e30a7af","chars":0}
+{"key":"S0475L02#239:target1","lego":"S0475L02","role":"target1","text":"理由はたくさんある","exit":0,"ok":true,"source":"library","audio_id":"7c71036e-ac0b-4d93-97cf-9a129e226b31","chars":0}
+{"key":"S0475L02#239:target2","lego":"S0475L02","role":"target2","text":"理由はたくさんある","exit":0,"ok":true,"source":"library","audio_id":"0cbda6f9-2f82-47a6-b2c3-d2c5d0c7c1c5","chars":0}
+{"key":"S0475L02#240:known","lego":"S0475L02","role":"known","text":"I don't understand the reason","exit":0,"ok":true,"source":"library","audio_id":"011c5078-f313-4cbc-84b0-97d6468bfbbf","chars":0}
+{"key":"S0475L02#240:target1","lego":"S0475L02","role":"target1","text":"理由が分からない","exit":0,"ok":true,"source":"library","audio_id":"3f291cf5-dfc8-4628-9a31-f7d3f91c6ce5","chars":0}
+{"key":"S0475L02#240:target2","lego":"S0475L02","role":"target2","text":"理由が分からない","exit":0,"ok":true,"source":"library","audio_id":"8445aa51-e5c9-4ec2-9ded-c0e45850b434","chars":0}
+{"key":"S0477L01#241:known","lego":"S0477L01","role":"known","text":"since the holiday","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"since the holiday\" is already recorded in eng — 1 clip(s): e578908e-8819-4513-a1e5-2317dd184c00 (voice azure_en-GB-SoniaNeural, deu_at_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second pe"}
+{"key":"S0477L01#241:target1","lego":"S0477L01","role":"target1","text":"休みから","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"休みから\" is already recorded in jpn — 1 clip(s): c58aa6fd-b8b5-4211-93d6-6bac076a76c8 (voice azure_ja-JP-MayuNeural, jpn_for_eng target1). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in ca"}
+{"key":"S0477L01#241:target2","lego":"S0477L01","role":"target2","text":"休みから","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"休みから\" is already recorded in jpn — 1 clip(s): 9c7f5906-a254-471e-a02c-e19ab0ddde00 (voice azure_ja-JP-NaokiNeural, jpn_for_eng target2). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in c"}
+{"key":"S0477L01#242:known","lego":"S0477L01","role":"known","text":"I like holidays","exit":0,"ok":true,"source":"library","audio_id":"b2ce13b6-6159-4ab3-9aed-e0eb96e3b88f","chars":0}
+{"key":"S0477L01#242:target1","lego":"S0477L01","role":"target1","text":"休みが好き","exit":0,"ok":true,"source":"library","audio_id":"65a7e45e-a5ba-40b1-a960-207859e09d71","chars":0}
+{"key":"S0477L01#242:target2","lego":"S0477L01","role":"target2","text":"休みが好き","exit":0,"ok":true,"source":"library","audio_id":"8fc47b1d-fc81-4388-bf9b-e20855fb7dc0","chars":0}
+{"key":"S0477L01#243:known","lego":"S0477L01","role":"known","text":"next holiday I want to go","exit":0,"ok":true,"source":"library","audio_id":"273a0bf7-772d-46f9-8be2-ba273f5e198c","chars":0}
+{"key":"S0477L01#243:target1","lego":"S0477L01","role":"target1","text":"次の休みに行きたい","exit":0,"ok":true,"source":"library","audio_id":"b7fa7dea-1d21-4bb0-8313-f7e78d763198","chars":0}
+{"key":"S0477L01#243:target2","lego":"S0477L01","role":"target2","text":"次の休みに行きたい","exit":0,"ok":true,"source":"library","audio_id":"d0303622-3f3a-4683-9653-7c325604801a","chars":0}
+{"key":"S0477L01#244:known","lego":"S0477L01","role":"known","text":"when is the holiday","exit":0,"ok":true,"source":"library","audio_id":"f3b7eacc-842d-4aff-a4c2-a21a23df7b73","chars":0}
+{"key":"S0477L01#244:target1","lego":"S0477L01","role":"target1","text":"休みはいつ？","exit":0,"ok":true,"source":"library","audio_id":"f14f55a0-b825-40c6-ab58-db7fd8f2f8e5","chars":0}
+{"key":"S0477L01#244:target2","lego":"S0477L01","role":"target2","text":"休みはいつ？","exit":0,"ok":true,"source":"library","audio_id":"8990ed79-c519-4f16-bfd7-9ab15171ef07","chars":0}
+{"key":"S0477L01#245:known","lego":"S0477L01","role":"known","text":"I was tired on holiday","exit":0,"ok":true,"source":"library","audio_id":"52bae823-b764-4745-b630-1660a9f97e02","chars":0}
+{"key":"S0477L01#245:target1","lego":"S0477L01","role":"target1","text":"休みに疲れてた","exit":0,"ok":true,"source":"library","audio_id":"b502cbfd-92f6-4cf5-9f45-9412b919b192","chars":0}
+{"key":"S0477L01#245:target2","lego":"S0477L01","role":"target2","text":"休みに疲れてた","exit":0,"ok":true,"source":"library","audio_id":"62da1751-f27e-4196-9776-6e47aa83210a","chars":0}
+{"key":"S0477L03#246:known","lego":"S0477L03","role":"known","text":"since the second day","exit":0,"ok":true,"source":"library","audio_id":"a59b6b5b-cc32-441f-8863-93e8163caa1b","chars":0}
+{"key":"S0477L03#246:target1","lego":"S0477L03","role":"target1","text":"二日目から","exit":0,"ok":true,"source":"library","audio_id":"09ad28fb-ef8d-4e82-97df-5efcc3733e70","chars":0}
+{"key":"S0477L03#246:target2","lego":"S0477L03","role":"target2","text":"二日目から","exit":0,"ok":true,"source":"library","audio_id":"b622f8e9-3c97-4c42-8e12-90c61c38b112","chars":0}
+{"key":"S0477L03#247:known","lego":"S0477L03","role":"known","text":"the second day was terrible","exit":0,"ok":true,"source":"library","audio_id":"65bf67c8-1046-4c53-b335-482570cf995d","chars":0}
+{"key":"S0477L03#247:target1","lego":"S0477L03","role":"target1","text":"二日目はひどかった","exit":0,"ok":true,"source":"library","audio_id":"75bb8ec0-8633-4060-b47c-0f787a4dc180","chars":0}
+{"key":"S0477L03#247:target2","lego":"S0477L03","role":"target2","text":"二日目はひどかった","exit":0,"ok":true,"source":"library","audio_id":"46df5a56-5835-4070-9a6f-b5fa429df619","chars":0}
+{"key":"S0477L03#248:known","lego":"S0477L03","role":"known","text":"they came on the second day","exit":0,"ok":true,"source":"library","audio_id":"39c08261-f7c2-4deb-be51-e384b4911dd9","chars":0}
+{"key":"S0477L03#248:target1","lego":"S0477L03","role":"target1","text":"彼らは二日目に来た","exit":0,"ok":true,"source":"library","audio_id":"8bad2b94-564b-4657-b0a6-c07d733d96e1","chars":0}
+{"key":"S0477L03#248:target2","lego":"S0477L03","role":"target2","text":"彼らは二日目に来た","exit":0,"ok":true,"source":"library","audio_id":"6c0054a7-043d-41b9-b6f6-bdb03b4231ea","chars":0}
+{"key":"S0477L03#249:known","lego":"S0477L03","role":"known","text":"when is the second day","exit":0,"ok":true,"source":"library","audio_id":"7e2e3fee-18aa-4006-ab30-4c1a1f745c0b","chars":0}
+{"key":"S0477L03#249:target1","lego":"S0477L03","role":"target1","text":"二日目はいつ？","exit":0,"ok":true,"source":"library","audio_id":"1c58e3db-591d-4171-bc82-96439e6e4482","chars":0}
+{"key":"S0477L03#249:target2","lego":"S0477L03","role":"target2","text":"二日目はいつ？","exit":0,"ok":true,"source":"library","audio_id":"a25e4543-3e2a-4697-9d83-dc5e82465f5f","chars":0}
+{"key":"S0479L03#250:known","lego":"S0479L03","role":"known","text":"couldn't do it last night","exit":0,"ok":true,"source":"library","audio_id":"e5dece0c-4f5e-47c7-8a78-ffc2b00ade86","chars":0}
+{"key":"S0479L03#250:target1","lego":"S0479L03","role":"target1","text":"昨夜できなかった","exit":0,"ok":true,"source":"library","audio_id":"d1004ac1-82b1-420e-b79d-ec78aba1e918","chars":0}
+{"key":"S0479L03#250:target2","lego":"S0479L03","role":"target2","text":"昨夜できなかった","exit":0,"ok":true,"source":"library","audio_id":"92cd3bea-ce2a-4b74-bf76-ae21bf203268","chars":0}
+{"key":"S0479L03#251:known","lego":"S0479L03","role":"known","text":"they couldn't do it","exit":0,"ok":true,"source":"library","audio_id":"88918fb0-39cb-4bb8-80bd-dca4bfac485d","chars":0}
+{"key":"S0479L03#251:target1","lego":"S0479L03","role":"target1","text":"彼らはできなかった","exit":0,"ok":true,"source":"library","audio_id":"0bb355f3-18c5-443a-bd53-8c594cfb9604","chars":0}
+{"key":"S0479L03#251:target2","lego":"S0479L03","role":"target2","text":"彼らはできなかった","exit":0,"ok":true,"source":"library","audio_id":"9965dc93-fd47-4d97-8dca-532441763f4a","chars":0}
+{"key":"S0479L03#252:known","lego":"S0479L03","role":"known","text":"I couldn't do it because I was tired","exit":0,"ok":true,"source":"library","audio_id":"b034fd96-5d7d-4fd3-ad1a-de0f717c5f53","chars":0}
+{"key":"S0479L03#252:target1","lego":"S0479L03","role":"target1","text":"疲れてたからできなかった","exit":0,"ok":true,"source":"library","audio_id":"eaf23b68-62ed-469d-a3a7-e6ab8b5a9112","chars":0}
+{"key":"S0479L03#252:target2","lego":"S0479L03","role":"target2","text":"疲れてたからできなかった","exit":0,"ok":true,"source":"library","audio_id":"b77c17bb-0f0f-4631-b748-ccd4c34d2413","chars":0}
+{"key":"S0485L01#253:known","lego":"S0485L01","role":"known","text":"they're glad","exit":0,"ok":true,"source":"library","audio_id":"b6bcc211-e3bb-46d8-b2a1-966f85db07d1","chars":0}
+{"key":"S0485L01#253:target1","lego":"S0485L01","role":"target1","text":"彼らは嬉しい","exit":0,"ok":true,"source":"library","audio_id":"b2c373bf-8318-441d-a5e3-3b687ae55c39","chars":0}
+{"key":"S0485L01#253:target2","lego":"S0485L01","role":"target2","text":"彼らは嬉しい","exit":0,"ok":true,"source":"library","audio_id":"f167f63d-a147-4ff1-89eb-f5485ecafc13","chars":0}
+{"key":"S0486L01#254:known","lego":"S0486L01","role":"known","text":"I want to talk with you","exit":0,"ok":true,"source":"library","audio_id":"36d86d0a-159a-4c07-be14-c439ed20e608","chars":0}
+{"key":"S0486L01#254:target1","lego":"S0486L01","role":"target1","text":"君と話したい","exit":0,"ok":true,"source":"library","audio_id":"f47f0168-826d-4d0c-8cd7-e9115c669618","chars":0}
+{"key":"S0486L01#254:target2","lego":"S0486L01","role":"target2","text":"君と話したい","exit":0,"ok":true,"source":"library","audio_id":"85ca2c1d-bd41-4098-b88e-2e547b712f05","chars":0}
+{"key":"S0486L02#255:known","lego":"S0486L02","role":"known","text":"your eyes are pretty","exit":0,"ok":true,"source":"library","audio_id":"31749e29-b0c7-4c26-9252-6f30a2dd1c08","chars":0}
+{"key":"S0486L02#255:target1","lego":"S0486L02","role":"target1","text":"君の目はきれい","exit":0,"ok":true,"source":"library","audio_id":"e3685a18-d26c-4d9f-9cc0-84f89c2e1d4e","chars":0}
+{"key":"S0486L02#255:target2","lego":"S0486L02","role":"target2","text":"君の目はきれい","exit":0,"ok":true,"source":"library","audio_id":"6c516aa8-3018-4856-984a-c012779dceb6","chars":0}
+{"key":"S0486L02#256:known","lego":"S0486L02","role":"known","text":"my eyes were tired","exit":0,"ok":true,"source":"library","audio_id":"38e47cf2-5ae7-4d90-88c2-9ae5fee1318b","chars":0}
+{"key":"S0486L02#256:target1","lego":"S0486L02","role":"target1","text":"目が疲れてた","exit":0,"ok":true,"source":"library","audio_id":"02c914c2-27bb-4d60-a848-834d69c0cd8a","chars":0}
+{"key":"S0486L02#256:target2","lego":"S0486L02","role":"target2","text":"目が疲れてた","exit":0,"ok":true,"source":"library","audio_id":"9f3f93d7-955a-4c95-8acc-02539a9bf9bf","chars":0}
+{"key":"S0486L03#257:known","lego":"S0486L03","role":"known","text":"the girl is pretty","exit":0,"ok":true,"source":"library","audio_id":"2c1bb4d4-5d3f-499d-a527-ac36a8669261","chars":0}
+{"key":"S0486L03#257:target1","lego":"S0486L03","role":"target1","text":"女の子はきれいだ","exit":0,"ok":true,"source":"library","audio_id":"77194cbc-8a5c-40d5-9ca7-2d0a65a901e4","chars":0}
+{"key":"S0486L03#257:target2","lego":"S0486L03","role":"target2","text":"女の子はきれいだ","exit":0,"ok":true,"source":"library","audio_id":"8c803f02-f5eb-4b2b-ab10-d567d004a23a","chars":0}
+{"key":"S0486L03#258:known","lego":"S0486L03","role":"known","text":"the entrance was pretty","exit":0,"ok":true,"source":"library","audio_id":"84d90047-cd59-4a67-bb95-5d2f408b6662","chars":0}
+{"key":"S0486L03#258:target1","lego":"S0486L03","role":"target1","text":"入り口はきれいだった","exit":0,"ok":true,"source":"library","audio_id":"099835d2-d0f4-4c0f-a07c-beef95129466","chars":0}
+{"key":"S0486L03#258:target2","lego":"S0486L03","role":"target2","text":"入り口はきれいだった","exit":0,"ok":true,"source":"library","audio_id":"17427262-58ec-4e45-bf63-5af2439b7239","chars":0}
+{"key":"S0486L03#259:known","lego":"S0486L03","role":"known","text":"it's truly pretty","exit":0,"ok":true,"source":"library","audio_id":"2ce1542a-53aa-424b-b2a2-70a6ae627e28","chars":0}
+{"key":"S0486L03#259:target1","lego":"S0486L03","role":"target1","text":"本当にきれいだ","exit":0,"ok":true,"source":"library","audio_id":"161c53a5-ffda-4da6-8edb-1dff96129693","chars":0}
+{"key":"S0486L03#259:target2","lego":"S0486L03","role":"target2","text":"本当にきれいだ","exit":0,"ok":true,"source":"library","audio_id":"b8808cad-fbf8-49a3-ae6c-cceefdaf18cf","chars":0}
+{"key":"S0486L03#260:known","lego":"S0486L03","role":"known","text":"the hotel is pretty","exit":0,"ok":true,"source":"library","audio_id":"1bd2b542-592b-401a-a0ab-810e5d3cbf71","chars":0}
+{"key":"S0486L03#260:target1","lego":"S0486L03","role":"target1","text":"ホテルはきれいだ","exit":0,"ok":true,"source":"library","audio_id":"1519da93-81b6-4f4a-9301-0990037bb24f","chars":0}
+{"key":"S0486L03#260:target2","lego":"S0486L03","role":"target2","text":"ホテルはきれいだ","exit":0,"ok":true,"source":"library","audio_id":"7e3fdd22-375b-4445-9d18-cb4e21e1a76b","chars":0}
+{"key":"S0486L04#261:known","lego":"S0486L04","role":"known","text":"I think it's the best","exit":0,"ok":true,"source":"library","audio_id":"34a62fbc-02cd-4b7f-977a-a34ce9d216fd","chars":0}
+{"key":"S0486L04#261:target1","lego":"S0486L04","role":"target1","text":"一番いいと思う","exit":0,"ok":true,"source":"library","audio_id":"62fc576a-cd7f-46b1-b83f-c47596bf1d7f","chars":0}
+{"key":"S0486L04#261:target2","lego":"S0486L04","role":"target2","text":"一番いいと思う","exit":0,"ok":true,"source":"library","audio_id":"a689e0ea-7ec0-46f1-bd22-c197d0a49748","chars":0}
+{"key":"S0486L04#262:known","lego":"S0486L04","role":"known","text":"where do you think is best","exit":0,"ok":true,"source":"library","audio_id":"2d3e9646-9b21-482c-9671-35a0c81aee98","chars":0}
+{"key":"S0486L04#262:target1","lego":"S0486L04","role":"target1","text":"どこが一番いいと思う？","exit":0,"ok":true,"source":"library","audio_id":"3b76b48d-7c5f-4cad-8b4e-e6087b21242c","chars":0}
+{"key":"S0486L04#262:target2","lego":"S0486L04","role":"target2","text":"どこが一番いいと思う？","exit":0,"ok":true,"source":"library","audio_id":"458742d2-da92-486a-901b-01f9731a6aa2","chars":0}
+{"key":"S0486L04#263:known","lego":"S0486L04","role":"known","text":"I think it's easy","exit":0,"ok":true,"source":"library","audio_id":"55485d43-94e8-4a37-b046-6df3959c0311","chars":0}
+{"key":"S0486L04#263:target1","lego":"S0486L04","role":"target1","text":"簡単だと思う","exit":0,"ok":true,"source":"library","audio_id":"17b80c7e-2fa6-4fa3-96d2-d51f85258460","chars":0}
+{"key":"S0486L04#263:target2","lego":"S0486L04","role":"target2","text":"簡単だと思う","exit":0,"ok":true,"source":"library","audio_id":"78df623f-50ed-4c0e-b572-b2f33b5e6f27","chars":0}
+{"key":"S0486L04#264:known","lego":"S0486L04","role":"known","text":"I think they'll come","exit":0,"ok":true,"source":"library","audio_id":"db363280-0e67-4c70-afb1-918cb6d10d7f","chars":0}
+{"key":"S0486L04#264:target1","lego":"S0486L04","role":"target1","text":"彼らは来ると思う","exit":0,"ok":true,"source":"library","audio_id":"8b929f7a-408e-4fb8-b215-a179cb351adf","chars":0}
+{"key":"S0486L04#264:target2","lego":"S0486L04","role":"target2","text":"彼らは来ると思う","exit":0,"ok":true,"source":"library","audio_id":"a3a871b7-80cb-4c44-8e82-dcc7fc8dfaef","chars":0}
+{"key":"S0492L03#265:known","lego":"S0492L03","role":"known","text":"which reason is the most important","exit":0,"ok":true,"source":"library","audio_id":"4b4c7b76-90e2-4bbb-9c60-6978bc82247f","chars":0}
+{"key":"S0492L03#265:target1","lego":"S0492L03","role":"target1","text":"どの理由が一番大事？","exit":0,"ok":true,"source":"library","audio_id":"2eee4f1d-c31e-49ea-b401-7508f2908d21","chars":0}
+{"key":"S0492L03#265:target2","lego":"S0492L03","role":"target2","text":"どの理由が一番大事？","exit":0,"ok":true,"source":"library","audio_id":"ffdf610c-bca1-4a24-bb07-ca2a7530ab20","chars":0}
+{"key":"S0492L03#266:known","lego":"S0492L03","role":"known","text":"where is the best","exit":0,"ok":true,"source":"library","audio_id":"a35e8b92-4014-4083-bf66-297d00cdb78b","chars":0}
+{"key":"S0492L03#266:target1","lego":"S0492L03","role":"target1","text":"どこが一番いい？","exit":0,"ok":true,"source":"library","audio_id":"1759fe60-bf1b-4678-8668-ce58b69e972d","chars":0}
+{"key":"S0492L03#266:target2","lego":"S0492L03","role":"target2","text":"どこが一番いい？","exit":0,"ok":true,"source":"library","audio_id":"a5a03ca4-8a2d-4c97-8c72-77315bff0b03","chars":0}
+{"key":"S0492L04#267:known","lego":"S0492L04","role":"known","text":"very interesting","exit":0,"ok":true,"source":"library","audio_id":"573c9833-5f92-421e-976e-4dff5243710c","chars":0}
+{"key":"S0492L04#267:target1","lego":"S0492L04","role":"target1","text":"とても面白い","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"とても面白い\" is already recorded in jpn — 4 clip(s): 33946c25-62aa-4091-8e43-9e70d22d4f25 (voice azure_ja-JP-ShioriNeural, deu_for_jpn known); 4b53e16e-d8e0-4f27-acdf-60258a01a14b (voice azure_ja-JP-ShioriNeural, zho_for_jpn known); 4f1b6b82-19fe-40b6-91ba-eb08ca4e8912 (voice azure_ja-JP-ShioriNeural, f"}
+{"key":"S0492L04#267:target2","lego":"S0492L04","role":"target2","text":"とても面白い","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"とても面白い\" is already recorded in jpn — 4 clip(s): 33946c25-62aa-4091-8e43-9e70d22d4f25 (voice azure_ja-JP-ShioriNeural, deu_for_jpn known); 4b53e16e-d8e0-4f27-acdf-60258a01a14b (voice azure_ja-JP-ShioriNeural, zho_for_jpn known); 4f1b6b82-19fe-40b6-91ba-eb08ca4e8912 (voice azure_ja-JP-ShioriNeural, f"}
+{"key":"S0492L04#268:known","lego":"S0492L04","role":"known","text":"that field is interesting","exit":0,"ok":true,"source":"library","audio_id":"c2e00a14-263b-42a6-9f39-1ba40d274607","chars":0}
+{"key":"S0492L04#268:target1","lego":"S0492L04","role":"target1","text":"その分野は面白い","exit":0,"ok":true,"source":"library","audio_id":"b72b0c91-816a-457e-a9a0-4869933d5099","chars":0}
+{"key":"S0492L04#268:target2","lego":"S0492L04","role":"target2","text":"その分野は面白い","exit":0,"ok":true,"source":"library","audio_id":"2eda8f0e-9afa-4837-b328-d9e05da5835f","chars":0}
+{"key":"S0492L04#269:known","lego":"S0492L04","role":"known","text":"truly interesting","exit":0,"ok":true,"source":"library","audio_id":"da6c0125-5961-437b-a1bf-607f0e2339c0","chars":0}
+{"key":"S0492L04#269:target1","lego":"S0492L04","role":"target1","text":"本当に面白い","exit":0,"ok":true,"source":"library","audio_id":"45d16741-2f4c-4d8a-918c-dcb760fadf70","chars":0}
+{"key":"S0492L04#269:target2","lego":"S0492L04","role":"target2","text":"本当に面白い","exit":0,"ok":true,"source":"library","audio_id":"b87d96fb-9b5e-4f7a-9fa3-f46ec4d8e3f4","chars":0}
+{"key":"S0492L04#270:known","lego":"S0492L04","role":"known","text":"that person is interesting","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"that person is interesting\" is already recorded in eng — 2 clip(s): 22030431-b882-4427-a236-97d8154f58a8 (voice azure_en-GB-SoniaNeural, hin_for_eng known); 934ffe7a-e276-47f1-8c89-47b4cc4a9309 (voice azure_en-GB-SoniaNeural, hun_for_eng known). Recordings are per language: link an existing clip (P"}
+{"key":"S0492L04#270:target1","lego":"S0492L04","role":"target1","text":"あの人は面白い","exit":0,"ok":true,"source":"library","audio_id":"57337fae-05c5-4be8-a917-675d73acde7d","chars":0}
+{"key":"S0492L04#270:target2","lego":"S0492L04","role":"target2","text":"あの人は面白い","exit":0,"ok":true,"source":"library","audio_id":"6f25b2e2-6704-43d8-902d-ec31fc514cc5","chars":0}
+{"key":"S0492L04#271:known","lego":"S0492L04","role":"known","text":"that shop is interesting","exit":0,"ok":true,"source":"library","audio_id":"d5ce9d37-4540-4b1a-bc33-9545d8066bc0","chars":0}
+{"key":"S0492L04#271:target1","lego":"S0492L04","role":"target1","text":"その店は面白い","exit":0,"ok":true,"source":"library","audio_id":"3d0b7964-4719-4060-a1c1-12b992dedf6b","chars":0}
+{"key":"S0492L04#271:target2","lego":"S0492L04","role":"target2","text":"その店は面白い","exit":0,"ok":true,"source":"library","audio_id":"ccf9e97b-f323-49eb-89ce-d976ad77d185","chars":0}
+{"key":"S0493L01#272:known","lego":"S0493L01","role":"known","text":"the train is going to come at six o'clock","exit":0,"ok":true,"source":"library","audio_id":"259ec018-49e6-401f-a52a-5f8e05dde142","chars":0}
+{"key":"S0493L01#272:target1","lego":"S0493L01","role":"target1","text":"電車は六時に来る","exit":0,"ok":true,"source":"library","audio_id":"0ec1737b-acdb-4c34-8c31-acc8dd1616cb","chars":0}
+{"key":"S0493L01#272:target2","lego":"S0493L01","role":"target2","text":"電車は六時に来る","exit":0,"ok":true,"source":"library","audio_id":"e0456851-fd0c-45bc-a454-db8e9ffcaeab","chars":0}
+{"key":"S0493L01#273:known","lego":"S0493L01","role":"known","text":"when are you coming","exit":0,"ok":true,"source":"library","audio_id":"13effefd-665a-473a-8a0e-17c5e554f4a9","chars":0}
+{"key":"S0493L01#273:target1","lego":"S0493L01","role":"target1","text":"いつ来る？","exit":0,"ok":true,"source":"library","audio_id":"85cf9781-a92a-4a7a-a7ac-c42c1296d9fa","chars":0}
+{"key":"S0493L01#273:target2","lego":"S0493L01","role":"target2","text":"いつ来る？","exit":0,"ok":true,"source":"library","audio_id":"ad78d454-2178-40f3-9479-cb1849891553","chars":0}
+{"key":"S0494L02#274:known","lego":"S0494L02","role":"known","text":"I couldn't hear the beginning properly","exit":0,"ok":true,"source":"library","audio_id":"0c4d0f06-7ebb-4029-9beb-fc4a76b1a4f1","chars":0}
+{"key":"S0494L02#274:target1","lego":"S0494L02","role":"target1","text":"最初ちゃんと聞こえなかった","exit":0,"ok":true,"source":"library","audio_id":"c172f957-b490-452b-b9b9-f4fb6d18b938","chars":0}
+{"key":"S0494L02#274:target2","lego":"S0494L02","role":"target2","text":"最初ちゃんと聞こえなかった","exit":0,"ok":true,"source":"library","audio_id":"6c5b9259-1384-4d45-91cd-db94cd8656a3","chars":0}
+{"key":"S0494L03#275:known","lego":"S0494L03","role":"known","text":"what happens","exit":0,"ok":true,"source":"library","audio_id":"aebb6ba7-9430-45c7-b246-bbfe502ea6fe","chars":0}
+{"key":"S0494L03#275:target1","lego":"S0494L03","role":"target1","text":"何が起きる","exit":0,"ok":true,"source":"library","audio_id":"35c2ed38-859c-4787-a182-d13fc9077506","chars":0}
+{"key":"S0494L03#275:target2","lego":"S0494L03","role":"target2","text":"何が起きる","exit":0,"ok":true,"source":"library","audio_id":"9dfe0f72-3c9a-4ef4-add6-b3e32ab06b39","chars":0}
+{"key":"S0494L03#276:known","lego":"S0494L03","role":"known","text":"the same thing happens","exit":0,"ok":true,"source":"library","audio_id":"49d3529f-885a-4c05-b5da-2615ecaa573e","chars":0}
+{"key":"S0494L03#276:target1","lego":"S0494L03","role":"target1","text":"同じことが起きる","exit":0,"ok":true,"source":"library","audio_id":"9b941954-d75c-4d32-a4b8-96bee905951b","chars":0}
+{"key":"S0494L03#276:target2","lego":"S0494L03","role":"target2","text":"同じことが起きる","exit":0,"ok":true,"source":"library","audio_id":"4086c71e-c897-4dbd-a809-af8afbd9d424","chars":0}
+{"key":"S0494L03#277:known","lego":"S0494L03","role":"known","text":"I don't know what happens","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"I don't know what happens\" is already recorded in eng — 8 clip(s): 17929044-160c-4602-aa12-d4f6f4f40560 (voice cartesia_71a7ad14-091c-4e8e-a314-022ece01c121, eng_for_hin target1); 915d407b-17e7-4d01-9ffe-b877decdf732 (voice cartesia_8fef4d59-0a7e-4ad2-a261-6a3bb50734d2, eng_for_hin target2); 993015"}
+{"key":"S0494L03#277:target1","lego":"S0494L03","role":"target1","text":"何が起きるか知らない","exit":0,"ok":true,"source":"library","audio_id":"f1bd1c9f-88e6-47fd-bb8b-f6fec086bea6","chars":0}
+{"key":"S0494L03#277:target2","lego":"S0494L03","role":"target2","text":"何が起きるか知らない","exit":0,"ok":true,"source":"library","audio_id":"618f63b2-cbc4-4d17-99d3-76c84ae7dc26","chars":0}
+{"key":"S0494L03#278:known","lego":"S0494L03","role":"known","text":"a problem happens","exit":0,"ok":true,"source":"library","audio_id":"18444d8c-bca2-4cdc-8118-22ebd48c7c40","chars":0}
+{"key":"S0494L03#278:target1","lego":"S0494L03","role":"target1","text":"問題が起きる","exit":0,"ok":true,"source":"library","audio_id":"7e50110e-da4d-4267-bf94-1c1cab89f182","chars":0}
+{"key":"S0494L03#278:target2","lego":"S0494L03","role":"target2","text":"問題が起きる","exit":0,"ok":true,"source":"library","audio_id":"ac4d6fc5-6930-4c98-92df-33045389a011","chars":0}
+{"key":"S0496L01#279:known","lego":"S0496L01","role":"known","text":"I have no intention of losing","exit":0,"ok":true,"source":"library","audio_id":"ee94ef85-a28e-43bd-b380-f070f9e3b1e2","chars":0}
+{"key":"S0496L01#279:target1","lego":"S0496L01","role":"target1","text":"負けるつもりはない","exit":0,"ok":true,"source":"library","audio_id":"5ce9ec59-2c32-4b2c-ab27-deb6b480ccc6","chars":0}
+{"key":"S0496L01#279:target2","lego":"S0496L01","role":"target2","text":"負けるつもりはない","exit":0,"ok":true,"source":"library","audio_id":"dbdc233b-3445-4bb6-8080-562f67f2d7a2","chars":0}
+{"key":"S0496L01#280:known","lego":"S0496L01","role":"known","text":"who's going to lose","exit":0,"ok":true,"source":"library","audio_id":"cb90bc7d-c48c-4347-b50d-f7b1250a4265","chars":0}
+{"key":"S0496L01#280:target1","lego":"S0496L01","role":"target1","text":"誰が負ける？","exit":0,"ok":true,"source":"library","audio_id":"fb9cb5dc-b95a-47e7-a382-b5c1486902a7","chars":0}
+{"key":"S0496L01#280:target2","lego":"S0496L01","role":"target2","text":"誰が負ける？","exit":0,"ok":true,"source":"library","audio_id":"017d3b00-9c80-4405-824e-e50d0df46d50","chars":0}
+{"key":"S0498L01#281:known","lego":"S0498L01","role":"known","text":"the entrance is over there","exit":0,"ok":true,"source":"library","audio_id":"1a689ed7-5053-4360-8bd4-df80f986fd61","chars":0}
+{"key":"S0498L01#281:target1","lego":"S0498L01","role":"target1","text":"入り口は向こう","exit":0,"ok":true,"source":"library","audio_id":"19567007-d859-4327-abd7-54120ad8181e","chars":0}
+{"key":"S0498L01#281:target2","lego":"S0498L01","role":"target2","text":"入り口は向こう","exit":0,"ok":true,"source":"library","audio_id":"04e63cc1-2e66-492f-89f1-ddffcbd2dbef","chars":0}
+{"key":"S0498L02#282:known","lego":"S0498L02","role":"known","text":"they're standing over there","exit":0,"ok":true,"source":"library","audio_id":"0e78fadc-2798-4f5c-8e47-be4589c46501","chars":0}
+{"key":"S0498L02#282:target1","lego":"S0498L02","role":"target1","text":"彼らは向こうに立ってる","exit":0,"ok":true,"source":"library","audio_id":"b0cdd61b-a956-4eb0-811c-4c59f0189f9a","chars":0}
+{"key":"S0498L02#282:target2","lego":"S0498L02","role":"target2","text":"彼らは向こうに立ってる","exit":0,"ok":true,"source":"library","audio_id":"2c32cfc7-0a2c-4eee-bbcf-8708718fda25","chars":0}
+{"key":"S0500L01#283:known","lego":"S0500L01","role":"known","text":"the girl is glad","exit":0,"ok":true,"source":"library","audio_id":"86e90ac9-983b-4a3c-ae1a-5e5a72989d91","chars":0}
+{"key":"S0500L01#283:target1","lego":"S0500L01","role":"target1","text":"女の子は嬉しい","exit":0,"ok":true,"source":"library","audio_id":"40698a0e-2d19-4ab8-bf67-8c49cd255547","chars":0}
+{"key":"S0500L01#283:target2","lego":"S0500L01","role":"target2","text":"女の子は嬉しい","exit":0,"ok":true,"source":"library","audio_id":"43623aca-6c46-4930-9363-d2a8d0b37f97","chars":0}
+{"key":"S0500L01#284:known","lego":"S0500L01","role":"known","text":"I don't know the girl","exit":0,"ok":true,"source":"library","audio_id":"e0c7cec3-48ef-4b4a-a3cc-12ddca24ce5c","chars":0}
+{"key":"S0500L01#284:target1","lego":"S0500L01","role":"target1","text":"女の子を知らない","exit":0,"ok":true,"source":"library","audio_id":"6b7f56e9-bf80-4323-ac06-925bea83a259","chars":0}
+{"key":"S0500L01#284:target2","lego":"S0500L01","role":"target2","text":"女の子を知らない","exit":0,"ok":true,"source":"library","audio_id":"da5aed05-2c1b-4033-9bfe-2dc803d17b45","chars":0}
+{"key":"S0500L01#285:known","lego":"S0500L01","role":"known","text":"the girl is standing over there","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"the girl is standing over there\" is already recorded in eng — 1 clip(s): a83c1e25-1909-45f0-8735-8cd872c409f0 (voice azure_en-GB-SoniaNeural, deu_at_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a perso"}
+{"key":"S0500L01#285:target1","lego":"S0500L01","role":"target1","text":"女の子は向こうに立ってる","exit":0,"ok":true,"source":"library","audio_id":"84095ec4-95f4-4e4d-ae92-2b83f932e3f5","chars":0}
+{"key":"S0500L01#285:target2","lego":"S0500L01","role":"target2","text":"女の子は向こうに立ってる","exit":0,"ok":true,"source":"library","audio_id":"3e93f495-1655-4c51-9b59-aeb61994f780","chars":0}
+{"key":"S0503L02#286:known","lego":"S0503L02","role":"known","text":"I really hate it","exit":0,"ok":true,"source":"library","audio_id":"41bb2519-6c9d-4ce1-84fb-147def9201f2","chars":0}
+{"key":"S0503L02#286:target1","lego":"S0503L02","role":"target1","text":"本当に嫌","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"本当に嫌\" is already recorded in jpn — 1 clip(s): 4869af85-5b4c-48b1-9e26-c8b70d26bdef (voice azure_ja-JP-MayuNeural, jpn_for_eng target1). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in ca"}
+{"key":"S0503L02#286:target2","lego":"S0503L02","role":"target2","text":"本当に嫌","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"本当に嫌\" is already recorded in jpn — 1 clip(s): 878434cc-5a1d-4412-9b48-d6e84077c187 (voice azure_ja-JP-NaokiNeural, jpn_for_eng target2). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in c"}
+{"key":"S0503L02#287:known","lego":"S0503L02","role":"known","text":"I hate getting up early in the morning","exit":0,"ok":true,"source":"library","audio_id":"f197b348-1fb2-414b-a3a7-9121f632778e","chars":0}
+{"key":"S0503L02#287:target1","lego":"S0503L02","role":"target1","text":"朝早く起きるのは嫌","exit":0,"ok":true,"source":"library","audio_id":"4bee4ced-0e1f-4744-a331-e459d3470d65","chars":0}
+{"key":"S0503L02#287:target2","lego":"S0503L02","role":"target2","text":"朝早く起きるのは嫌","exit":0,"ok":true,"source":"library","audio_id":"4a7c2c6e-6fad-4e5a-94c0-a3772032f9d8","chars":0}
+{"key":"S0503L02#288:known","lego":"S0503L02","role":"known","text":"I hate waiting on my own","exit":0,"ok":true,"source":"library","audio_id":"8052b274-3bbd-4baa-9477-34ee897cc0bd","chars":0}
+{"key":"S0503L02#288:target1","lego":"S0503L02","role":"target1","text":"一人で待つのは嫌","exit":0,"ok":true,"source":"library","audio_id":"513b12bc-4a84-45fd-8b38-fc65e77ff9e4","chars":0}
+{"key":"S0503L02#288:target2","lego":"S0503L02","role":"target2","text":"一人で待つのは嫌","exit":0,"ok":true,"source":"library","audio_id":"478fda3d-a4e8-4295-8172-b617d82b256d","chars":0}
+{"key":"S0503L03#289:known","lego":"S0503L03","role":"known","text":"there was trouble in the car park","exit":0,"ok":true,"source":"library","audio_id":"7bd33e7e-3130-40c0-a176-ecfd7331f7a4","chars":0}
+{"key":"S0503L03#289:target1","lego":"S0503L03","role":"target1","text":"駐車場でトラブルがあった","exit":0,"ok":true,"source":"library","audio_id":"c60fe935-8184-492b-be38-88ac1ad55ea7","chars":0}
+{"key":"S0503L03#289:target2","lego":"S0503L03","role":"target2","text":"駐車場でトラブルがあった","exit":0,"ok":true,"source":"library","audio_id":"4b89fc94-827e-434c-b225-9808c84434c2","chars":0}
+{"key":"S0504L02#290:known","lego":"S0504L02","role":"known","text":"on the table","exit":0,"ok":true,"source":"library","audio_id":"b5f2b2aa-3b62-4336-8312-bed85a279f94","chars":0}
+{"key":"S0504L02#290:target1","lego":"S0504L02","role":"target1","text":"テーブルの上","exit":0,"ok":true,"source":"library","audio_id":"800d1634-9bd9-4281-ade1-9db71fffe609","chars":0}
+{"key":"S0504L02#290:target2","lego":"S0504L02","role":"target2","text":"テーブルの上","exit":0,"ok":true,"source":"library","audio_id":"ee8f50b0-c90d-4ba4-974d-1df41c5cbc07","chars":0}
+{"key":"S0504L02#291:known","lego":"S0504L02","role":"known","text":"above the shop","exit":0,"ok":true,"source":"library","audio_id":"12df7a6d-6752-4b12-bf3c-2b716dcec563","chars":0}
+{"key":"S0504L02#291:target1","lego":"S0504L02","role":"target1","text":"店の上","exit":0,"ok":true,"source":"library","audio_id":"89c96a9a-f27e-4683-9b31-1e9d7db5270d","chars":0}
+{"key":"S0504L02#291:target2","lego":"S0504L02","role":"target2","text":"店の上","exit":0,"ok":true,"source":"library","audio_id":"df02cf1b-a58c-4f00-a6c6-70a9b19031d1","chars":0}
+{"key":"S0504L02#292:known","lego":"S0504L02","role":"known","text":"the keys are on the table","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"the keys are on the table\" is already recorded in eng — 3 clip(s): 8806d9cb-c6d7-49cb-a31d-55d10bcdfdd7 (voice azure_en-GB-MiaNeural, ron_for_eng known); 77cfe50e-cb7e-488b-b4b9-c058d374d3d9 (voice azure_en-GB-SoniaNeural, ara_eg_for_eng known); bfa2a246-7c48-4bf3-9d5a-76331a0f121a (voice azure_en-"}
+{"key":"S0504L02#292:target1","lego":"S0504L02","role":"target1","text":"鍵はテーブルの上にある","exit":0,"ok":true,"source":"library","audio_id":"ff4b15c3-1996-49fc-9686-5281780a65c6","chars":0}
+{"key":"S0504L02#292:target2","lego":"S0504L02","role":"target2","text":"鍵はテーブルの上にある","exit":0,"ok":true,"source":"library","audio_id":"3173f7a0-8fc5-4dca-bb15-1d3da650e24a","chars":0}
+{"key":"S0504L02#293:known","lego":"S0504L02","role":"known","text":"I'm sitting on the grass","exit":0,"ok":true,"source":"library","audio_id":"e5c0ec74-d0ba-48b6-92d2-5e53ba2b8ab3","chars":0}
+{"key":"S0504L02#293:target1","lego":"S0504L02","role":"target1","text":"草の上に座ってる","exit":0,"ok":true,"source":"library","audio_id":"d1f82016-4072-44d6-8831-ec22eb00114d","chars":0}
+{"key":"S0504L02#293:target2","lego":"S0504L02","role":"target2","text":"草の上に座ってる","exit":0,"ok":true,"source":"library","audio_id":"6fcaa31d-6b70-4339-83e0-64dab8f303b2","chars":0}
+{"key":"S0504L02#294:known","lego":"S0504L02","role":"known","text":"I put the keys on top of the book","exit":0,"ok":true,"source":"library","audio_id":"956a02a4-d10a-4005-b99a-4c299ffd860b","chars":0}
+{"key":"S0504L02#294:target1","lego":"S0504L02","role":"target1","text":"鍵は本の上に置いた","exit":0,"ok":true,"source":"library","audio_id":"788a7440-b327-475b-838e-28b0bd3509d1","chars":0}
+{"key":"S0504L02#294:target2","lego":"S0504L02","role":"target2","text":"鍵は本の上に置いた","exit":0,"ok":true,"source":"library","audio_id":"52314ebe-0c93-4c13-96e5-3f8ec6064263","chars":0}
+{"key":"S0506L01#295:known","lego":"S0506L01","role":"known","text":"an old friend from long ago","exit":0,"ok":true,"source":"library","audio_id":"bc684b07-f83e-490c-a3bc-27b568378fb2","chars":0}
+{"key":"S0506L01#295:target1","lego":"S0506L01","role":"target1","text":"昔の友だち","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"昔の友だち\" is already recorded in jpn — 1 clip(s): 49186898-8185-4045-a278-722918079b60 (voice azure_ja-JP-MayuNeural, jpn_for_eng target1). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in c"}
+{"key":"S0506L01#295:target2","lego":"S0506L01","role":"target2","text":"昔の友だち","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"昔の友だち\" is already recorded in jpn — 1 clip(s): 416677d1-d1d0-49d5-a3f2-9910b6a6c4d0 (voice azure_ja-JP-NaokiNeural, jpn_for_eng target2). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in "}
+{"key":"S0506L01#296:known","lego":"S0506L01","role":"known","text":"since long ago","exit":0,"ok":true,"source":"library","audio_id":"f6d90f44-0fdb-4bbe-9422-a954da8847fc","chars":0}
+{"key":"S0506L01#296:target1","lego":"S0506L01","role":"target1","text":"昔から","exit":0,"ok":true,"source":"library","audio_id":"c7614f4d-2c02-4ddf-8798-86b9848f92d0","chars":0}
+{"key":"S0506L01#296:target2","lego":"S0506L01","role":"target2","text":"昔から","exit":0,"ok":true,"source":"library","audio_id":"76f773f2-368f-424c-9118-de4fd8e1128c","chars":0}
+{"key":"S0506L01#297:known","lego":"S0506L01","role":"known","text":"an old story","exit":0,"ok":true,"source":"library","audio_id":"a93e09a8-6d10-4ca5-a4c6-a0dc7764cbed","chars":0}
+{"key":"S0506L01#297:target1","lego":"S0506L01","role":"target1","text":"昔の話","exit":0,"ok":true,"source":"library","audio_id":"0869d104-3a76-46ec-867a-957745dd0dbf","chars":0}
+{"key":"S0506L01#297:target2","lego":"S0506L01","role":"target2","text":"昔の話","exit":0,"ok":true,"source":"library","audio_id":"bd2fb9ce-aa09-4c3c-90f8-bbb4e81d1ab6","chars":0}
+{"key":"S0506L01#298:known","lego":"S0506L01","role":"known","text":"long ago I liked this shop","exit":0,"ok":true,"source":"library","audio_id":"3f24e452-6d35-4c93-ae87-96f2d566c1cc","chars":0}
+{"key":"S0506L01#298:target1","lego":"S0506L01","role":"target1","text":"昔はこの店が好きだった","exit":0,"ok":true,"source":"library","audio_id":"b51a27c9-f9b6-4950-af3e-658f8f0e8126","chars":0}
+{"key":"S0506L01#298:target2","lego":"S0506L01","role":"target2","text":"昔はこの店が好きだった","exit":0,"ok":true,"source":"library","audio_id":"49965479-fefa-4d21-9e6d-728bed985f5f","chars":0}
+{"key":"S0506L01#299:known","lego":"S0506L01","role":"known","text":"long ago I worked together with her","exit":0,"ok":true,"source":"library","audio_id":"180b98d5-d19d-481c-aca2-aa82cd1a8110","chars":0}
+{"key":"S0506L01#299:target1","lego":"S0506L01","role":"target1","text":"昔、彼女と一緒に働いてた","exit":0,"ok":true,"source":"library","audio_id":"9621a013-1d86-42ad-9719-792f5bd6d98a","chars":0}
+{"key":"S0506L01#299:target2","lego":"S0506L01","role":"target2","text":"昔、彼女と一緒に働いてた","exit":0,"ok":true,"source":"library","audio_id":"b0ad50ee-1105-4bf8-9abe-cbd57a835f9c","chars":0}
+{"key":"S0506L01#300:known","lego":"S0506L01","role":"known","text":"long ago it was fun","exit":0,"ok":true,"source":"library","audio_id":"9d5cab4a-d310-4c93-b8cd-e6af5c1cc765","chars":0}
+{"key":"S0506L01#300:target1","lego":"S0506L01","role":"target1","text":"昔は楽しかった","exit":0,"ok":true,"source":"library","audio_id":"76267b14-8715-4a62-bf42-cf9377db72c5","chars":0}
+{"key":"S0506L01#300:target2","lego":"S0506L01","role":"target2","text":"昔は楽しかった","exit":0,"ok":true,"source":"library","audio_id":"1360d1a5-0cb1-48de-b288-142384630467","chars":0}
+{"key":"S0506L02#301:known","lego":"S0506L02","role":"known","text":"the shops around here","exit":0,"ok":true,"source":"library","audio_id":"8ec9879b-e020-4ffe-b80f-7cb24e7b47f1","chars":0}
+{"key":"S0506L02#301:target1","lego":"S0506L02","role":"target1","text":"この辺の店","exit":0,"ok":true,"source":"library","audio_id":"7f357596-2e06-4950-91bb-f6c7c5b09a89","chars":0}
+{"key":"S0506L02#301:target2","lego":"S0506L02","role":"target2","text":"この辺の店","exit":0,"ok":true,"source":"library","audio_id":"c5f3ad73-f789-43f5-950a-24c7df697aa0","chars":0}
+{"key":"S0506L02#302:known","lego":"S0506L02","role":"known","text":"is there a good shop around here?","exit":0,"ok":true,"source":"library","audio_id":"42426043-3847-4c25-9d11-bab4a3664ab0","chars":0}
+{"key":"S0506L02#302:target1","lego":"S0506L02","role":"target1","text":"この辺にいい店ある？","exit":0,"ok":true,"source":"library","audio_id":"d1156cd7-a7a7-4c28-8609-0b46098ba6b9","chars":0}
+{"key":"S0506L02#302:target2","lego":"S0506L02","role":"target2","text":"この辺にいい店ある？","exit":0,"ok":true,"source":"library","audio_id":"a30e9d11-4497-48d7-8f0c-249e387f0e5f","chars":0}
+{"key":"S0507L02#303:known","lego":"S0507L02","role":"known","text":"they moved last month","exit":0,"ok":true,"source":"library","audio_id":"40d30a65-6b0a-420a-983b-94b603396062","chars":0}
+{"key":"S0507L02#303:target1","lego":"S0507L02","role":"target1","text":"彼らは先月引っ越した","exit":0,"ok":true,"source":"library","audio_id":"ef4bc225-90d9-47c2-92a4-96e5b13c1f13","chars":0}
+{"key":"S0507L02#303:target2","lego":"S0507L02","role":"target2","text":"彼らは先月引っ越した","exit":0,"ok":true,"source":"library","audio_id":"11be90fd-5ad8-4399-b560-31633995e51e","chars":0}
+{"key":"S0508L02#304:known","lego":"S0508L02","role":"known","text":"a bit worried","exit":0,"ok":true,"source":"library","audio_id":"6eb62011-de4a-4f28-9964-2596e4657846","chars":0}
+{"key":"S0508L02#304:target1","lego":"S0508L02","role":"target1","text":"少し心配","exit":0,"ok":true,"source":"library","audio_id":"2aabbc50-b708-4525-8fe9-e20bd673c518","chars":0}
+{"key":"S0508L02#304:target2","lego":"S0508L02","role":"target2","text":"少し心配","exit":0,"ok":true,"source":"library","audio_id":"9f553680-36e8-4368-a372-989343cad3a6","chars":0}
+{"key":"S0508L02#305:known","lego":"S0508L02","role":"known","text":"mum's worry","exit":0,"ok":true,"source":"library","audio_id":"be980030-1182-4cfc-8e52-d501bc1b116d","chars":0}
+{"key":"S0508L02#305:target1","lego":"S0508L02","role":"target1","text":"母の心配","exit":0,"ok":true,"source":"library","audio_id":"a10fe15f-dd59-4822-abbf-e5f7df692d4a","chars":0}
+{"key":"S0508L02#305:target2","lego":"S0508L02","role":"target2","text":"母の心配","exit":0,"ok":true,"source":"library","audio_id":"cbfe396a-5822-4fc0-8b71-a885095c6b24","chars":0}
+{"key":"S0508L02#306:known","lego":"S0508L02","role":"known","text":"I'm worried about the children","exit":0,"ok":true,"source":"library","audio_id":"7ef6eafd-532d-430c-9b54-effa495086a8","chars":0}
+{"key":"S0508L02#306:target1","lego":"S0508L02","role":"target1","text":"子どものことが心配","exit":0,"ok":true,"source":"library","audio_id":"1f866ce0-3f47-40ad-aa89-825f1dde251c","chars":0}
+{"key":"S0508L02#306:target2","lego":"S0508L02","role":"target2","text":"子どものことが心配","exit":0,"ok":true,"source":"library","audio_id":"c32c8405-b631-4e9a-9c40-3df16a90d32b","chars":0}
+{"key":"S0508L02#307:known","lego":"S0508L02","role":"known","text":"I'm worried about tomorrow's match","exit":0,"ok":true,"source":"library","audio_id":"6fbdba41-a215-4002-8460-386e8369b028","chars":0}
+{"key":"S0508L02#307:target1","lego":"S0508L02","role":"target1","text":"明日の試合が心配","exit":0,"ok":true,"source":"library","audio_id":"31672bf3-34ca-4ed2-85f7-4d2d62220823","chars":0}
+{"key":"S0508L02#307:target2","lego":"S0508L02","role":"target2","text":"明日の試合が心配","exit":0,"ok":true,"source":"library","audio_id":"2bde6aa4-808e-4a54-a168-919d81ee124f","chars":0}
+{"key":"S0508L02#308:known","lego":"S0508L02","role":"known","text":"she's worried about the payment","exit":0,"ok":true,"source":"library","audio_id":"e4f3a3e7-1e8b-448f-8300-9812bd6709d1","chars":0}
+{"key":"S0508L02#308:target1","lego":"S0508L02","role":"target1","text":"彼女は支払いを心配してる","exit":0,"ok":true,"source":"library","audio_id":"ca4cbea8-0bcc-4617-821a-6f04ae08f160","chars":0}
+{"key":"S0508L02#308:target2","lego":"S0508L02","role":"target2","text":"彼女は支払いを心配してる","exit":0,"ok":true,"source":"library","audio_id":"8f12d24f-9dce-4f09-9232-812ad795afe1","chars":0}
+{"key":"S0508L02#309:known","lego":"S0508L02","role":"known","text":"I'll call because I'm worried","exit":0,"ok":true,"source":"library","audio_id":"6e80239a-f3ba-4adb-b236-3658ec49103c","chars":0}
+{"key":"S0508L02#309:target1","lego":"S0508L02","role":"target1","text":"心配だから電話する","exit":0,"ok":true,"source":"library","audio_id":"9d5fc30a-084d-43ec-9a5e-24824fe4877c","chars":0}
+{"key":"S0508L02#309:target2","lego":"S0508L02","role":"target2","text":"心配だから電話する","exit":0,"ok":true,"source":"library","audio_id":"3f874803-e6cd-4e94-9212-53ae7a4e3f88","chars":0}
+{"key":"S0508L02#310:known","lego":"S0508L02","role":"known","text":"there's nothing to worry about","exit":0,"ok":true,"source":"library","audio_id":"4c836d73-a65a-40b9-a28f-1fd8682bd1d5","chars":0}
+{"key":"S0508L02#310:target1","lego":"S0508L02","role":"target1","text":"心配はいらない","exit":0,"ok":true,"source":"library","audio_id":"6d3a51c4-597f-4a4a-bcb7-8f0324368a97","chars":0}
+{"key":"S0508L02#310:target2","lego":"S0508L02","role":"target2","text":"心配はいらない","exit":0,"ok":true,"source":"library","audio_id":"827c27f2-aa0e-4d92-9b3f-e48dff2dca60","chars":0}
+{"key":"S0508L03#311:known","lego":"S0508L03","role":"known","text":"there's no point thinking about it on my own","exit":0,"ok":true,"source":"library","audio_id":"4d455cf2-cccb-4caf-b2a0-19e860d974ad","chars":0}
+{"key":"S0508L03#311:target1","lego":"S0508L03","role":"target1","text":"一人で考えても意味がない","exit":0,"ok":true,"source":"library","audio_id":"74fb912a-ab15-46b6-840e-b7ff277dd21c","chars":0}
+{"key":"S0508L03#311:target2","lego":"S0508L03","role":"target2","text":"一人で考えても意味がない","exit":0,"ok":true,"source":"library","audio_id":"f0d9886e-69e4-4dca-8bc7-fe0825c0a6ae","chars":0}
+{"key":"S0508L03#312:known","lego":"S0508L03","role":"known","text":"there's no point talking now","exit":0,"ok":true,"source":"library","audio_id":"3bbc849b-2705-4ed4-9195-95cf93e186d9","chars":0}
+{"key":"S0508L03#312:target1","lego":"S0508L03","role":"target1","text":"今話しても意味がない","exit":0,"ok":true,"source":"library","audio_id":"feaae2bb-773f-405d-a22a-e96b255a1047","chars":0}
+{"key":"S0508L03#312:target2","lego":"S0508L03","role":"target2","text":"今話しても意味がない","exit":0,"ok":true,"source":"library","audio_id":"6e639e15-0c0d-430e-907e-652994ceb689","chars":0}
+{"key":"S0508L03#313:known","lego":"S0508L03","role":"known","text":"there's no point practising on my own","exit":0,"ok":true,"source":"library","audio_id":"cc2357ad-036c-461b-9ac4-704c5389390e","chars":0}
+{"key":"S0508L03#313:target1","lego":"S0508L03","role":"target1","text":"一人で練習しても意味がない","exit":0,"ok":true,"source":"library","audio_id":"d0109976-cdb0-48a2-a067-5c623461f1c6","chars":0}
+{"key":"S0508L03#313:target2","lego":"S0508L03","role":"target2","text":"一人で練習しても意味がない","exit":0,"ok":true,"source":"library","audio_id":"5b46feb2-c856-4e12-82b8-7d51126da8d0","chars":0}
+{"key":"S0510L03#314:known","lego":"S0510L03","role":"known","text":"went to look for the keys","exit":0,"ok":true,"source":"library","audio_id":"4d81cb8e-a768-4e4e-a013-d08fcda50ce5","chars":0}
+{"key":"S0510L03#314:target1","lego":"S0510L03","role":"target1","text":"鍵を探しに行った","exit":0,"ok":true,"source":"library","audio_id":"efbbffae-d2d0-4202-bdb2-f2968923cac6","chars":0}
+{"key":"S0510L03#314:target2","lego":"S0510L03","role":"target2","text":"鍵を探しに行った","exit":0,"ok":true,"source":"library","audio_id":"569d4c1f-3942-4c37-82ab-8b4df12e9750","chars":0}
+{"key":"S0512L02#315:known","lego":"S0512L02","role":"known","text":"fetch the keys","exit":0,"ok":true,"source":"library","audio_id":"b42f9a36-75aa-4b33-b1aa-d390bbe0c3a3","chars":0}
+{"key":"S0512L02#315:target1","lego":"S0512L02","role":"target1","text":"鍵を取る","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"鍵を取る\" is already recorded in jpn — 1 clip(s): 779c41bb-bb18-491e-a47a-180b310fdec9 (voice azure_ja-JP-MayuNeural, jpn_for_eng target1). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in ca"}
+{"key":"S0512L02#315:target2","lego":"S0512L02","role":"target2","text":"鍵を取る","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"鍵を取る\" is already recorded in jpn — 1 clip(s): c575eedb-9950-4ad5-a3db-6111e932a3c6 (voice azure_ja-JP-NaokiNeural, jpn_for_eng target2). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in c"}
+{"key":"S0512L02#316:known","lego":"S0512L02","role":"known","text":"I'll fetch the keys later","exit":0,"ok":true,"source":"library","audio_id":"034e7031-b246-4c6c-9697-beb562e8669c","chars":0}
+{"key":"S0512L02#316:target1","lego":"S0512L02","role":"target1","text":"あとで鍵を取る","exit":0,"ok":true,"source":"library","audio_id":"2ec546d1-b1d8-41f4-aabb-38d6c9fb9ee0","chars":0}
+{"key":"S0512L02#316:target2","lego":"S0512L02","role":"target2","text":"あとで鍵を取る","exit":0,"ok":true,"source":"library","audio_id":"83faa3ea-8cda-4dd2-ae6d-8379a26b54ea","chars":0}
+{"key":"S0512L05#317:known","lego":"S0512L05","role":"known","text":"will you hold the entrance door open for me?","exit":0,"ok":true,"source":"library","audio_id":"b56d5b74-ef4a-40d1-9360-6220f5c0154a","chars":0}
+{"key":"S0512L05#317:target1","lego":"S0512L05","role":"target1","text":"入り口のドア押さえてくれる？","exit":0,"ok":true,"source":"library","audio_id":"fc622462-b7af-484c-a126-adc2df381c60","chars":0}
+{"key":"S0512L05#317:target2","lego":"S0512L05","role":"target2","text":"入り口のドア押さえてくれる？","exit":0,"ok":true,"source":"library","audio_id":"1426ae20-acb4-41b5-b466-828652de79f0","chars":0}
+{"key":"S0519L02#318:known","lego":"S0519L02","role":"known","text":"haven't seen the film","exit":0,"ok":true,"source":"library","audio_id":"63c84dd8-61b4-46ed-8a0e-1411f765bd86","chars":0}
+{"key":"S0519L02#318:target1","lego":"S0519L02","role":"target1","text":"映画を見てない","exit":0,"ok":true,"source":"library","audio_id":"194461ae-2b48-4a10-8a55-a134ee8fe08d","chars":0}
+{"key":"S0519L02#318:target2","lego":"S0519L02","role":"target2","text":"映画を見てない","exit":0,"ok":true,"source":"library","audio_id":"bdd2eaa0-cdef-4b21-8e61-b133c4c2168f","chars":0}
+{"key":"S0519L02#319:known","lego":"S0519L02","role":"known","text":"haven't seen it this morning","exit":0,"ok":true,"source":"library","audio_id":"4742b890-67ba-4a85-a489-abbc10efbbd6","chars":0}
+{"key":"S0519L02#319:target1","lego":"S0519L02","role":"target1","text":"今朝は見てない","exit":0,"ok":true,"source":"library","audio_id":"647d19e0-b70a-4210-8159-93d9ef9060e7","chars":0}
+{"key":"S0519L02#319:target2","lego":"S0519L02","role":"target2","text":"今朝は見てない","exit":0,"ok":true,"source":"library","audio_id":"807d9793-bf42-4011-9d5b-aae1108a0071","chars":0}
+{"key":"S0519L02#320:known","lego":"S0519L02","role":"known","text":"I haven't seen her new house yet","exit":0,"ok":true,"source":"library","audio_id":"93262425-e01c-4819-a4ab-53b3b73d5595","chars":0}
+{"key":"S0519L02#320:target1","lego":"S0519L02","role":"target1","text":"彼女の新しい家をまだ見てない","exit":0,"ok":true,"source":"library","audio_id":"2e94b6a3-84cf-437a-9668-02df368656fa","chars":0}
+{"key":"S0519L02#320:target2","lego":"S0519L02","role":"target2","text":"彼女の新しい家をまだ見てない","exit":0,"ok":true,"source":"library","audio_id":"dc3fb759-87a8-4bb6-bff9-45b982f35af7","chars":0}
+{"key":"S0519L02#321:known","lego":"S0519L02","role":"known","text":"I haven't seen her since yesterday","exit":0,"ok":true,"source":"library","audio_id":"7abbb3e9-81b5-482b-85de-951cc16d5963","chars":0}
+{"key":"S0519L02#321:target1","lego":"S0519L02","role":"target1","text":"昨日から彼女を見てない","exit":0,"ok":true,"source":"library","audio_id":"483aa160-fdf5-4e87-ab15-6ed5f0b483b0","chars":0}
+{"key":"S0519L02#321:target2","lego":"S0519L02","role":"target2","text":"昨日から彼女を見てない","exit":0,"ok":true,"source":"library","audio_id":"20fd1e80-1805-446e-9f56-d4b02d10101b","chars":0}
+{"key":"S0519L02#322:known","lego":"S0519L02","role":"known","text":"nobody has seen it","exit":0,"ok":true,"source":"library","audio_id":"de7c829c-a00b-4170-8451-149dead9112a","chars":0}
+{"key":"S0519L02#322:target1","lego":"S0519L02","role":"target1","text":"誰も見てない","exit":0,"ok":true,"source":"library","audio_id":"28398ef7-fc97-436b-954f-1c2ce8c0849e","chars":0}
+{"key":"S0519L02#322:target2","lego":"S0519L02","role":"target2","text":"誰も見てない","exit":0,"ok":true,"source":"library","audio_id":"ac4ab4b8-1455-4390-9ec8-7a8f5eaa8611","chars":0}
+{"key":"S0520L02#323:known","lego":"S0520L02","role":"known","text":"trouble happened at the meeting","exit":0,"ok":true,"source":"library","audio_id":"db206d7e-e97b-40ee-8a1d-c5321fdfac0b","chars":0}
+{"key":"S0520L02#323:target1","lego":"S0520L02","role":"target1","text":"会議でトラブルが起きた","exit":0,"ok":true,"source":"library","audio_id":"7d80975c-e6d5-4bc5-9676-ac9f0db49bfa","chars":0}
+{"key":"S0520L02#323:target2","lego":"S0520L02","role":"target2","text":"会議でトラブルが起きた","exit":0,"ok":true,"source":"library","audio_id":"8fe29146-4e8f-4955-bd7b-3241e0bc00ec","chars":0}
+{"key":"S0522L01#324:known","lego":"S0522L01","role":"known","text":"I was really stupid","exit":0,"ok":true,"source":"library","audio_id":"ba32f46c-ff8e-450a-903d-814f3d77fe86","chars":0}
+{"key":"S0522L01#324:target1","lego":"S0522L01","role":"target1","text":"本当にバカだった","exit":0,"ok":true,"source":"library","audio_id":"bd732614-f50f-4d3c-84b0-bc7544807e9c","chars":0}
+{"key":"S0522L01#324:target2","lego":"S0522L01","role":"target2","text":"本当にバカだった","exit":0,"ok":true,"source":"library","audio_id":"ca01f7f4-3402-47d7-bada-cd2ac86f2921","chars":0}
+{"key":"S0522L01#325:known","lego":"S0522L01","role":"known","text":"I was really stupid last night","exit":0,"ok":true,"source":"library","audio_id":"b6925493-55aa-4839-a5ce-575282e4706b","chars":0}
+{"key":"S0522L01#325:target1","lego":"S0522L01","role":"target1","text":"昨夜は本当にバカだった","exit":0,"ok":true,"source":"library","audio_id":"1a7da761-6918-49cf-a6c3-0c4247cffce8","chars":0}
+{"key":"S0522L01#325:target2","lego":"S0522L01","role":"target2","text":"昨夜は本当にバカだった","exit":0,"ok":true,"source":"library","audio_id":"34ed210d-5e30-4062-be6f-c24d670e0ca8","chars":0}
+{"key":"S0522L01#326:known","lego":"S0522L01","role":"known","text":"it was stupid to go on my own","exit":0,"ok":true,"source":"library","audio_id":"4a727ec2-78e2-4a55-89d7-3c2bd0b1118d","chars":0}
+{"key":"S0522L01#326:target1","lego":"S0522L01","role":"target1","text":"一人で行ったのはバカだった","exit":0,"ok":true,"source":"library","audio_id":"c02ad172-f637-432a-af3c-74fe5eb8e1f6","chars":0}
+{"key":"S0522L01#326:target2","lego":"S0522L01","role":"target2","text":"一人で行ったのはバカだった","exit":0,"ok":true,"source":"library","audio_id":"bc15fd07-bf40-437d-b215-96bdcf1a1b0b","chars":0}
+{"key":"S0524L01#327:known","lego":"S0524L01","role":"known","text":"I want three","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"I want three\" is already recorded in eng — 1 clip(s): 786e64be-b746-4d5a-b10c-da1fced1d786 (voice azure_en-GB-SoniaNeural, deu_at_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second perform"}
+{"key":"S0524L01#327:target1","lego":"S0524L01","role":"target1","text":"三つほしい","exit":0,"ok":true,"source":"library","audio_id":"21a8a3af-63d8-4916-8ad7-70766553f0a6","chars":0}
+{"key":"S0524L01#327:target2","lego":"S0524L01","role":"target2","text":"三つほしい","exit":0,"ok":true,"source":"library","audio_id":"d6ddbadf-df22-40cc-b322-f397514cec57","chars":0}
+{"key":"S0526L02#328:known","lego":"S0526L02","role":"known","text":"I really can't believe it","exit":0,"ok":true,"source":"library","audio_id":"aeaa47a6-22eb-4863-83fe-e10b883aecba","chars":0}
+{"key":"S0526L02#328:target1","lego":"S0526L02","role":"target1","text":"本当に信じられない","exit":0,"ok":true,"source":"library","audio_id":"1bfb25bf-40fa-490b-a81e-229ca7aec952","chars":0}
+{"key":"S0526L02#328:target2","lego":"S0526L02","role":"target2","text":"本当に信じられない","exit":0,"ok":true,"source":"library","audio_id":"008a1047-0a23-450a-b448-8a8b48dcae08","chars":0}
+{"key":"S0526L02#329:known","lego":"S0526L02","role":"known","text":"I can't believe that story","exit":0,"ok":true,"source":"library","audio_id":"2c595382-faf5-48f9-91c6-3a7206255be6","chars":0}
+{"key":"S0526L02#329:target1","lego":"S0526L02","role":"target1","text":"その話は信じられない","exit":0,"ok":true,"source":"library","audio_id":"bd79011e-4a70-4b97-86d7-37142d9cedb6","chars":0}
+{"key":"S0526L02#329:target2","lego":"S0526L02","role":"target2","text":"その話は信じられない","exit":0,"ok":true,"source":"library","audio_id":"ca06e2ee-1c07-4070-9b1b-b0fae6f2ebf5","chars":0}
+{"key":"S0528L03#330:known","lego":"S0528L03","role":"known","text":"put it on the table","exit":0,"ok":true,"source":"library","audio_id":"1c9376e1-ae62-489f-abb6-af048ad7a4e6","chars":0}
+{"key":"S0528L03#330:target1","lego":"S0528L03","role":"target1","text":"テーブルに置く","exit":0,"ok":true,"source":"library","audio_id":"ca088c47-0c8a-4004-ba78-fdac014dad65","chars":0}
+{"key":"S0528L03#330:target2","lego":"S0528L03","role":"target2","text":"テーブルに置く","exit":0,"ok":true,"source":"library","audio_id":"40ad5da1-a97b-4b8f-9091-b8ceca4c10ef","chars":0}
+{"key":"S0528L03#331:known","lego":"S0528L03","role":"known","text":"put the keys here","exit":0,"ok":true,"source":"library","audio_id":"31502756-0dac-4286-be41-bd6a9ff560f8","chars":0}
+{"key":"S0528L03#331:target1","lego":"S0528L03","role":"target1","text":"鍵をここに置く","exit":0,"ok":true,"source":"library","audio_id":"578fa087-65d3-4baf-8186-c9681283f539","chars":0}
+{"key":"S0528L03#331:target2","lego":"S0528L03","role":"target2","text":"鍵をここに置く","exit":0,"ok":true,"source":"library","audio_id":"520fa111-1734-4cd1-8ca5-91c43824bd9d","chars":0}
+{"key":"S0528L03#332:known","lego":"S0528L03","role":"known","text":"where shall I put the keys?","exit":0,"ok":true,"source":"library","audio_id":"22edf245-55fe-469f-89a4-a733a7acbd8e","chars":0}
+{"key":"S0528L03#332:target1","lego":"S0528L03","role":"target1","text":"鍵はどこに置く？","exit":0,"ok":true,"source":"library","audio_id":"52aa9c20-dec0-4939-b760-fe811dbf663f","chars":0}
+{"key":"S0528L03#332:target2","lego":"S0528L03","role":"target2","text":"鍵はどこに置く？","exit":0,"ok":true,"source":"library","audio_id":"3d0e809b-5ffc-4cc6-9ee7-ba10442fe32f","chars":0}
+{"key":"S0528L03#333:known","lego":"S0528L03","role":"known","text":"I'll put the clothes on the bed","exit":0,"ok":true,"source":"library","audio_id":"d2166420-46e2-48e2-a2c9-d0136674627d","chars":0}
+{"key":"S0528L03#333:target1","lego":"S0528L03","role":"target1","text":"服はベッドに置く","exit":0,"ok":true,"source":"library","audio_id":"4dbabf0a-a3bb-4596-9010-40ea34fe9056","chars":0}
+{"key":"S0528L03#333:target2","lego":"S0528L03","role":"target2","text":"服はベッドに置く","exit":0,"ok":true,"source":"library","audio_id":"33fec1fe-da10-400b-922f-60cb940cda7d","chars":0}
+{"key":"S0530L01#334:known","lego":"S0530L01","role":"known","text":"count the money","exit":0,"ok":true,"source":"library","audio_id":"b2840e69-ba3f-41ae-ae11-2114931de380","chars":0}
+{"key":"S0530L01#334:target1","lego":"S0530L01","role":"target1","text":"お金を数える","exit":0,"ok":true,"source":"library","audio_id":"02244c68-b73a-4809-b4ac-f104e41d6356","chars":0}
+{"key":"S0530L01#334:target2","lego":"S0530L01","role":"target2","text":"お金を数える","exit":0,"ok":true,"source":"library","audio_id":"eecb65c5-d2f4-4a37-b8c8-1923f1b897dd","chars":0}
+{"key":"S0530L01#335:known","lego":"S0530L01","role":"known","text":"count again","exit":0,"ok":true,"source":"library","audio_id":"d67c985e-1bc1-4ed2-be4e-a9cf7d79f771","chars":0}
+{"key":"S0530L01#335:target1","lego":"S0530L01","role":"target1","text":"もう一度数える","exit":0,"ok":true,"source":"library","audio_id":"ea0dbe59-a6e6-4552-a5ac-6157b4891692","chars":0}
+{"key":"S0530L01#335:target2","lego":"S0530L01","role":"target2","text":"もう一度数える","exit":0,"ok":true,"source":"library","audio_id":"807678af-3021-4d9d-81f4-71ebea1d0f77","chars":0}
+{"key":"S0530L01#336:known","lego":"S0530L01","role":"known","text":"I'll count all of them on my own","exit":0,"ok":true,"source":"library","audio_id":"2557fcc8-1f34-4526-841f-e7c9eee49e48","chars":0}
+{"key":"S0530L01#336:target1","lego":"S0530L01","role":"target1","text":"一人で全部数える","exit":0,"ok":true,"source":"library","audio_id":"1daecf5a-9089-4a4d-bea5-ff0c7278bc77","chars":0}
+{"key":"S0530L01#336:target2","lego":"S0530L01","role":"target2","text":"一人で全部数える","exit":0,"ok":true,"source":"library","audio_id":"65bc6388-f608-4f53-b921-f4a57ad88b0c","chars":0}
+{"key":"S0530L01#337:known","lego":"S0530L01","role":"known","text":"counting isn't easy","exit":0,"ok":true,"source":"library","audio_id":"92ad3292-4e60-4022-b19e-e9371b478649","chars":0}
+{"key":"S0530L01#337:target1","lego":"S0530L01","role":"target1","text":"数えるのは簡単じゃない","exit":0,"ok":true,"source":"library","audio_id":"00f1a83b-99d7-4f3e-a69e-ff4416336415","chars":0}
+{"key":"S0530L01#337:target2","lego":"S0530L01","role":"target2","text":"数えるのは簡単じゃない","exit":0,"ok":true,"source":"library","audio_id":"2f717de4-9128-46aa-9b4a-41a2446a6ad0","chars":0}
+{"key":"S0530L01#338:known","lego":"S0530L01","role":"known","text":"she always counts the money","exit":0,"ok":true,"source":"library","audio_id":"a91cac63-e920-447d-b45f-b6ed860af2a4","chars":0}
+{"key":"S0530L01#338:target1","lego":"S0530L01","role":"target1","text":"彼女はいつもお金を数える","exit":0,"ok":true,"source":"library","audio_id":"4fc7ca79-5896-4011-b701-dbae3c034393","chars":0}
+{"key":"S0530L01#338:target2","lego":"S0530L01","role":"target2","text":"彼女はいつもお金を数える","exit":0,"ok":true,"source":"library","audio_id":"1da22f03-5e52-4af6-b831-5e1aee299f65","chars":0}
+{"key":"S0531L01#339:known","lego":"S0531L01","role":"known","text":"we can win today","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"we can win today\" is already recorded in eng — 2 clip(s): 957cb1d8-fe7d-4423-b25c-b5e4cae5bb5e (voice xai_bedd6226, eng_for_hin target1); 3ed4ac47-a54e-45a9-8640-37eff070d8a2 (voice xai_gfzdpspr5fdp, eng_for_hin target2). Recordings are per language: link an existing clip (POST /api/production/jpn_"}
+{"key":"S0531L01#339:target1","lego":"S0531L01","role":"target1","text":"今日は勝てる","exit":0,"ok":true,"source":"library","audio_id":"21ac893b-6dba-4c06-ab70-b058689e82b8","chars":0}
+{"key":"S0531L01#339:target2","lego":"S0531L01","role":"target2","text":"今日は勝てる","exit":0,"ok":true,"source":"library","audio_id":"0da4b8dc-3026-4171-a7fe-0e2396366cb6","chars":0}
+{"key":"S0531L02#340:known","lego":"S0531L02","role":"known","text":"it's not that I'm scared","exit":0,"ok":true,"source":"library","audio_id":"9f9947f4-82fc-4e54-93c9-b4da82580d40","chars":0}
+{"key":"S0531L02#340:target1","lego":"S0531L02","role":"target1","text":"怖いわけじゃない","exit":0,"ok":true,"source":"library","audio_id":"8eaf262e-bf4e-4263-ba2c-599812918527","chars":0}
+{"key":"S0531L02#340:target2","lego":"S0531L02","role":"target2","text":"怖いわけじゃない","exit":0,"ok":true,"source":"library","audio_id":"326d4184-49f9-4975-91e6-db5475fae8e7","chars":0}
+{"key":"S0531L02#341:known","lego":"S0531L02","role":"known","text":"it's not that I'm angry","exit":0,"ok":true,"source":"library","audio_id":"1df51e5b-047b-4536-a897-ccdd4456e263","chars":0}
+{"key":"S0531L02#341:target1","lego":"S0531L02","role":"target1","text":"怒ってるわけじゃない","exit":0,"ok":true,"source":"library","audio_id":"f44962ff-20b3-41ce-98b6-5912d9fe7fc8","chars":0}
+{"key":"S0531L02#341:target2","lego":"S0531L02","role":"target2","text":"怒ってるわけじゃない","exit":0,"ok":true,"source":"library","audio_id":"622270ad-6b1b-4f3a-af77-a907b2629c07","chars":0}
+{"key":"S0531L02#342:known","lego":"S0531L02","role":"known","text":"it's not that I'm tired","exit":0,"ok":true,"source":"library","audio_id":"d568047d-1539-4866-a250-8e457c586759","chars":0}
+{"key":"S0531L02#342:target1","lego":"S0531L02","role":"target1","text":"疲れてるわけじゃない","exit":0,"ok":true,"source":"library","audio_id":"d2d7b95d-626e-48c1-82ee-b137a119e57e","chars":0}
+{"key":"S0531L02#342:target2","lego":"S0531L02","role":"target2","text":"疲れてるわけじゃない","exit":0,"ok":true,"source":"library","audio_id":"f97587da-b428-43f1-871b-3f38c142bd63","chars":0}
+{"key":"S0531L02#343:known","lego":"S0531L02","role":"known","text":"it's not that I understand all of it","exit":0,"ok":true,"source":"library","audio_id":"13ba709f-ea27-4213-8f92-43f11b5a6ae9","chars":0}
+{"key":"S0531L02#343:target1","lego":"S0531L02","role":"target1","text":"全部分かるわけじゃない","exit":0,"ok":true,"source":"library","audio_id":"086d2e88-a43a-4b64-833d-c42bc7903c84","chars":0}
+{"key":"S0531L02#343:target2","lego":"S0531L02","role":"target2","text":"全部分かるわけじゃない","exit":0,"ok":true,"source":"library","audio_id":"63519042-27f8-4634-9719-178920c3ba55","chars":0}
+{"key":"S0532L01#344:known","lego":"S0532L01","role":"known","text":"lucky","exit":0,"ok":true,"source":"library","audio_id":"a6abc1e5-5531-4f4b-b3e0-17b05a24a989","chars":0}
+{"key":"S0532L01#344:target1","lego":"S0532L01","role":"target1","text":"運がいい","exit":0,"ok":true,"source":"library","audio_id":"123c0eae-1e40-421e-acb9-9a251d948b78","chars":0}
+{"key":"S0532L01#344:target2","lego":"S0532L01","role":"target2","text":"運がいい","exit":0,"ok":true,"source":"library","audio_id":"4b055b0d-dc35-4d73-b737-81ce2fb253bf","chars":0}
+{"key":"S0532L01#345:known","lego":"S0532L01","role":"known","text":"I'm lucky today","exit":0,"ok":true,"source":"library","audio_id":"e69a2dfa-24fa-47ad-9c86-0b71e819f8ee","chars":0}
+{"key":"S0532L01#345:target1","lego":"S0532L01","role":"target1","text":"今日は運がいい","exit":0,"ok":true,"source":"library","audio_id":"d6304c2a-e729-4a91-be9c-a87904b8a128","chars":0}
+{"key":"S0532L01#345:target2","lego":"S0532L01","role":"target2","text":"今日は運がいい","exit":0,"ok":true,"source":"library","audio_id":"a1474f85-f32a-458d-8dd7-e7060d99590c","chars":0}
+{"key":"S0532L01#346:known","lego":"S0532L01","role":"known","text":"she's always lucky","exit":0,"ok":true,"source":"library","audio_id":"9e4f468e-a960-44fd-adcf-d09526104a77","chars":0}
+{"key":"S0532L01#346:target1","lego":"S0532L01","role":"target1","text":"彼女はいつも運がいい","exit":0,"ok":true,"source":"library","audio_id":"ee84f2ba-dd01-4078-b76e-6f2d39d64bf9","chars":0}
+{"key":"S0532L01#346:target2","lego":"S0532L01","role":"target2","text":"彼女はいつも運がいい","exit":0,"ok":true,"source":"library","audio_id":"b5c331af-7399-4bd7-afda-315d8736a97a","chars":0}
+{"key":"S0533L02#347:known","lego":"S0533L02","role":"known","text":"nobody listens","exit":0,"ok":true,"source":"library","audio_id":"d9a75db5-26ff-4deb-b0e5-3f6650635479","chars":0}
+{"key":"S0533L02#347:target1","lego":"S0533L02","role":"target1","text":"誰も聞かない","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"誰も聞かない\" is already recorded in jpn — 1 clip(s): f3725f98-d554-4e45-b54b-53cf4ea59f1f (voice azure_ja-JP-ShioriNeural, ita_for_jpn known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in "}
+{"key":"S0533L02#347:target2","lego":"S0533L02","role":"target2","text":"誰も聞かない","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"誰も聞かない\" is already recorded in jpn — 1 clip(s): f3725f98-d554-4e45-b54b-53cf4ea59f1f (voice azure_ja-JP-ShioriNeural, ita_for_jpn known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in "}
+{"key":"S0533L02#348:known","lego":"S0533L02","role":"known","text":"the children don't listen to anything","exit":0,"ok":true,"source":"library","audio_id":"d4cbe576-eb2d-4a1f-97b8-0fcc09ace29a","chars":0}
+{"key":"S0533L02#348:target1","lego":"S0533L02","role":"target1","text":"子どもは何も聞かない","exit":0,"ok":true,"source":"library","audio_id":"5a9e0669-3142-4389-b383-0d92ad8ce06f","chars":0}
+{"key":"S0533L02#348:target2","lego":"S0533L02","role":"target2","text":"子どもは何も聞かない","exit":0,"ok":true,"source":"library","audio_id":"1a34a65b-4687-480f-9fa7-0ae1cc92e80e","chars":0}
+{"key":"S0534L01#349:known","lego":"S0534L01","role":"known","text":"a terrible day","exit":0,"ok":true,"source":"library","audio_id":"05b16d40-4224-41b5-8c4b-0a3f1ed4baf9","chars":0}
+{"key":"S0534L01#349:target1","lego":"S0534L01","role":"target1","text":"ひどい一日","exit":0,"ok":true,"source":"library","audio_id":"2b08ed1e-5e12-4beb-9d0f-660df91d2e93","chars":0}
+{"key":"S0534L01#349:target2","lego":"S0534L01","role":"target2","text":"ひどい一日","exit":0,"ok":true,"source":"library","audio_id":"98b8360c-950b-4611-93b6-7144e693fda7","chars":0}
+{"key":"S0534L01#350:known","lego":"S0534L01","role":"known","text":"yesterday was a terrible day","exit":0,"ok":true,"source":"library","audio_id":"43f74cac-ca88-4a4a-9333-3482109c7834","chars":0}
+{"key":"S0534L01#350:target1","lego":"S0534L01","role":"target1","text":"昨日はひどい一日だった","exit":0,"ok":true,"source":"library","audio_id":"5b8d5612-10d7-4506-be17-b36f09b13e5b","chars":0}
+{"key":"S0534L01#350:target2","lego":"S0534L01","role":"target2","text":"昨日はひどい一日だった","exit":0,"ok":true,"source":"library","audio_id":"8d36a029-3147-4c09-96c6-c5c8fc531060","chars":0}
+{"key":"S0534L01#351:known","lego":"S0534L01","role":"known","text":"it was a terrible film","exit":0,"ok":true,"source":"library","audio_id":"c8807cfb-cb6c-4384-9c6a-79d236fa68a6","chars":0}
+{"key":"S0534L01#351:target1","lego":"S0534L01","role":"target1","text":"ひどい映画だった","exit":0,"ok":true,"source":"library","audio_id":"9e805e69-e7dd-405a-b881-5d05e3fa7699","chars":0}
+{"key":"S0534L01#351:target2","lego":"S0534L01","role":"target2","text":"ひどい映画だった","exit":0,"ok":true,"source":"library","audio_id":"978e8def-9f34-4e12-ad3c-0ba48d82f210","chars":0}
+{"key":"S0534L04#352:known","lego":"S0534L04","role":"known","text":"I'll leave the house around six o'clock","exit":0,"ok":true,"source":"library","audio_id":"3273b130-8d07-4db9-b99d-2951a359b37b","chars":0}
+{"key":"S0534L04#352:target1","lego":"S0534L04","role":"target1","text":"六時ごろ家を出る","exit":0,"ok":true,"source":"library","audio_id":"2207ef76-3bd0-4f98-a9eb-82b1f48d9b36","chars":0}
+{"key":"S0534L04#352:target2","lego":"S0534L04","role":"target2","text":"六時ごろ家を出る","exit":0,"ok":true,"source":"library","audio_id":"26f6ba9e-6813-4b54-9817-8156fb1db18b","chars":0}
+{"key":"S0535L02#353:known","lego":"S0535L02","role":"known","text":"won't choose the same road","exit":0,"ok":true,"source":"library","audio_id":"7adb01ab-a67c-49e8-8630-56ac8ed5907a","chars":0}
+{"key":"S0535L02#353:target1","lego":"S0535L02","role":"target1","text":"同じ道は選ばない","exit":0,"ok":true,"source":"library","audio_id":"360bbc4b-79b8-48e2-b8e2-87aa7c3bde15","chars":0}
+{"key":"S0535L02#353:target2","lego":"S0535L02","role":"target2","text":"同じ道は選ばない","exit":0,"ok":true,"source":"library","audio_id":"1e3c1511-4c5d-4ca6-b84f-36ccc1cba502","chars":0}
+{"key":"S0535L02#354:known","lego":"S0535L02","role":"known","text":"she won't choose an old hotel","exit":0,"ok":true,"source":"library","audio_id":"78858d84-e02b-4df1-a751-0c1c48825eb2","chars":0}
+{"key":"S0535L02#354:target1","lego":"S0535L02","role":"target1","text":"彼女は古いホテルを選ばない","exit":0,"ok":true,"source":"library","audio_id":"0a2bccc2-f822-43f7-ad29-2f6066f5d3ec","chars":0}
+{"key":"S0535L02#354:target2","lego":"S0535L02","role":"target2","text":"彼女は古いホテルを選ばない","exit":0,"ok":true,"source":"library","audio_id":"0610163f-2847-463e-95b6-f4a5839c04ad","chars":0}
+{"key":"S0537L01#355:known","lego":"S0537L01","role":"known","text":"the answer was wrong","exit":0,"ok":true,"source":"library","audio_id":"4ac715a3-f6da-4fab-a497-08a309d13543","chars":0}
+{"key":"S0537L01#355:target1","lego":"S0537L01","role":"target1","text":"答えが間違ってた","exit":0,"ok":true,"source":"library","audio_id":"034d4894-dd28-4cfd-9f9c-c8b9e7abe29b","chars":0}
+{"key":"S0537L01#355:target2","lego":"S0537L01","role":"target2","text":"答えが間違ってた","exit":0,"ok":true,"source":"library","audio_id":"e8ce5148-6178-4d97-80e9-89d61d86b068","chars":0}
+{"key":"S0539L01#356:known","lego":"S0539L01","role":"known","text":"it's already too late to call","exit":0,"ok":true,"source":"library","audio_id":"2b24092e-6349-4cfc-8493-a4fbce08055e","chars":0}
+{"key":"S0539L01#356:target1","lego":"S0539L01","role":"target1","text":"電話するにはもう遅い","exit":0,"ok":true,"source":"library","audio_id":"aafdbc16-6891-4712-81ec-26d7d1d34a6f","chars":0}
+{"key":"S0539L01#356:target2","lego":"S0539L01","role":"target2","text":"電話するにはもう遅い","exit":0,"ok":true,"source":"library","audio_id":"927afeda-ce1d-4772-bc85-74028463b362","chars":0}
+{"key":"S0539L01#357:known","lego":"S0539L01","role":"known","text":"the bus is late","exit":0,"ok":true,"source":"library","audio_id":"7cce8580-c137-42b1-b055-efb4a8032325","chars":0}
+{"key":"S0539L01#357:target1","lego":"S0539L01","role":"target1","text":"バスが遅い","exit":0,"ok":true,"source":"library","audio_id":"323cb910-cb0f-4651-8f89-be2a6397b21f","chars":0}
+{"key":"S0539L01#357:target2","lego":"S0539L01","role":"target2","text":"バスが遅い","exit":0,"ok":true,"source":"library","audio_id":"a3bc502a-858d-4760-93a2-5f131151afe6","chars":0}
+{"key":"S0539L01#358:known","lego":"S0539L01","role":"known","text":"dad is always late","exit":0,"ok":true,"source":"library","audio_id":"e3654cee-b5d3-4773-913e-10e5fc4247c3","chars":0}
+{"key":"S0539L01#358:target1","lego":"S0539L01","role":"target1","text":"父はいつも遅い","exit":0,"ok":true,"source":"library","audio_id":"117e06cb-24d4-4f81-a2d5-2d5e2b580fe3","chars":0}
+{"key":"S0539L01#358:target2","lego":"S0539L01","role":"target2","text":"父はいつも遅い","exit":0,"ok":true,"source":"library","audio_id":"d6fab88f-819c-4d86-9dcd-e5b437303dc5","chars":0}
+{"key":"S0540L01#359:known","lego":"S0540L01","role":"known","text":"came without the car","exit":0,"ok":true,"source":"library","audio_id":"0041a493-cab9-46d2-bef4-cb04f80755ce","chars":0}
+{"key":"S0540L01#359:target1","lego":"S0540L01","role":"target1","text":"車なしで来た","exit":0,"ok":true,"source":"library","audio_id":"26fb2802-eaad-4811-8f0b-a05f64242f8d","chars":0}
+{"key":"S0540L01#359:target2","lego":"S0540L01","role":"target2","text":"車なしで来た","exit":0,"ok":true,"source":"library","audio_id":"ad2f74b7-37c8-4750-a68f-901dfc5a252a","chars":0}
+{"key":"S0540L01#360:known","lego":"S0540L01","role":"known","text":"I can't go without the car","exit":0,"ok":true,"source":"library","audio_id":"3124517f-b03c-4f7c-b003-1b0ffcab3dfd","chars":0}
+{"key":"S0540L01#360:target1","lego":"S0540L01","role":"target1","text":"車なしで行けない","exit":0,"ok":true,"source":"library","audio_id":"b686a55c-2ae5-4427-af18-796ac522a0b4","chars":0}
+{"key":"S0540L01#360:target2","lego":"S0540L01","role":"target2","text":"車なしで行けない","exit":0,"ok":true,"source":"library","audio_id":"74d6a157-407c-4942-b11f-a409fc0d216f","chars":0}
+{"key":"S0540L01#361:known","lego":"S0540L01","role":"known","text":"today I'll work without the car","exit":0,"ok":true,"source":"library","audio_id":"68aa49e9-38b5-4f00-87df-a9455b6755ea","chars":0}
+{"key":"S0540L01#361:target1","lego":"S0540L01","role":"target1","text":"今日は車なしで働く","exit":0,"ok":true,"source":"library","audio_id":"91711119-c0f9-446f-8a40-f97cf5554793","chars":0}
+{"key":"S0540L01#361:target2","lego":"S0540L01","role":"target2","text":"今日は車なしで働く","exit":0,"ok":true,"source":"library","audio_id":"9df52ce7-eb2a-4fcc-887f-1266992441cc","chars":0}
+{"key":"S0540L02#362:known","lego":"S0540L02","role":"known","text":"even if I go home now","exit":0,"ok":true,"source":"library","audio_id":"d90b8975-8686-4a82-9c6a-e7f406a99bc7","chars":0}
+{"key":"S0540L02#362:target1","lego":"S0540L02","role":"target1","text":"今帰っても","exit":0,"ok":true,"source":"library","audio_id":"4a0e5991-62a7-453d-a976-608f2eac0b6a","chars":0}
+{"key":"S0540L02#362:target2","lego":"S0540L02","role":"target2","text":"今帰っても","exit":0,"ok":true,"source":"library","audio_id":"c8f1e37c-40b9-4281-9bc2-3005156b9792","chars":0}
+{"key":"S0540L02#363:known","lego":"S0540L02","role":"known","text":"it's fine to go home","exit":0,"ok":true,"source":"library","audio_id":"0761797c-5097-4189-bd5a-781fd4f47101","chars":0}
+{"key":"S0540L02#363:target1","lego":"S0540L02","role":"target1","text":"帰っても大丈夫","exit":0,"ok":true,"source":"library","audio_id":"8cb0b2f4-f4ec-467a-9198-00469123a3b3","chars":0}
+{"key":"S0540L02#363:target2","lego":"S0540L02","role":"target2","text":"帰っても大丈夫","exit":0,"ok":true,"source":"library","audio_id":"c4f1c17e-1ec7-4dfd-b246-949554492b58","chars":0}
+{"key":"S0540L02#364:known","lego":"S0540L02","role":"known","text":"it's okay to go home early","exit":0,"ok":true,"source":"library","audio_id":"0f14a221-f847-4a91-a196-ba2f918ca195","chars":0}
+{"key":"S0540L02#364:target1","lego":"S0540L02","role":"target1","text":"早く帰ってもいい","exit":0,"ok":true,"source":"library","audio_id":"a8a41536-202f-4fb4-a832-22cf7cc300e3","chars":0}
+{"key":"S0540L02#364:target2","lego":"S0540L02","role":"target2","text":"早く帰ってもいい","exit":0,"ok":true,"source":"library","audio_id":"9f650bde-8650-49ec-b8af-8766ffe7dd2f","chars":0}
+{"key":"S0540L02#365:known","lego":"S0540L02","role":"known","text":"even if I go home, I have work","exit":0,"ok":true,"source":"library","audio_id":"7aedbcdd-d3b4-43ee-858d-6ec0bbf943ca","chars":0}
+{"key":"S0540L02#365:target1","lego":"S0540L02","role":"target1","text":"帰っても仕事がある","exit":0,"ok":true,"source":"library","audio_id":"dca3f299-c645-470a-b9e4-6989a055cc8a","chars":0}
+{"key":"S0540L02#365:target2","lego":"S0540L02","role":"target2","text":"帰っても仕事がある","exit":0,"ok":true,"source":"library","audio_id":"8cb21232-0abc-4597-8061-5d892e09c8fd","chars":0}
+{"key":"S0540L03#366:known","lego":"S0540L03","role":"known","text":"mum doesn't mind","exit":0,"ok":true,"source":"library","audio_id":"dd08f1e0-2a62-4c8d-806c-19c729c1b7e8","chars":0}
+{"key":"S0540L03#366:target1","lego":"S0540L03","role":"target1","text":"母は気にしない","exit":0,"ok":true,"source":"library","audio_id":"64775b23-93a7-442a-b734-d3f3b4060d5e","chars":0}
+{"key":"S0540L03#366:target2","lego":"S0540L03","role":"target2","text":"母は気にしない","exit":0,"ok":true,"source":"library","audio_id":"5ae54fff-f0a4-4531-9f4f-26670a053919","chars":0}
+{"key":"S0540L03#367:known","lego":"S0540L03","role":"known","text":"whatever they say, I don't mind","exit":0,"ok":true,"source":"library","audio_id":"011a2eee-3d66-44e2-9fe2-dd8eb103e38e","chars":0}
+{"key":"S0540L03#367:target1","lego":"S0540L03","role":"target1","text":"何を言っても気にしない","exit":0,"ok":true,"source":"library","audio_id":"1cbcb5c2-8c3a-4979-8d17-d6ce0cbef8ea","chars":0}
+{"key":"S0540L03#367:target2","lego":"S0540L03","role":"target2","text":"何を言っても気にしない","exit":0,"ok":true,"source":"library","audio_id":"248b55d3-351d-4785-8bb1-25978b03dc0c","chars":0}
+{"key":"S0540L03#368:known","lego":"S0540L03","role":"known","text":"I don't mind at all","exit":0,"ok":true,"source":"library","audio_id":"d979aa30-77ef-4b10-b057-e6af1cd2e448","chars":0}
+{"key":"S0540L03#368:target1","lego":"S0540L03","role":"target1","text":"全然気にしない","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"全然気にしない\" is already recorded in jpn — 1 clip(s): 5e7c1fe2-0990-4d2f-8d21-5b5671bd7fba (voice azure_ja-JP-ShioriNeural, fra_for_jpn known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in"}
+{"key":"S0540L03#368:target2","lego":"S0540L03","role":"target2","text":"全然気にしない","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"全然気にしない\" is already recorded in jpn — 1 clip(s): 5e7c1fe2-0990-4d2f-8d21-5b5671bd7fba (voice azure_ja-JP-ShioriNeural, fra_for_jpn known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice question to a person. A second performance in"}
+{"key":"S0542L01#369:known","lego":"S0542L01","role":"known","text":"got really angry","exit":0,"ok":true,"source":"library","audio_id":"0658cdd0-9e2c-4254-ba7a-e3557823db43","chars":0}
+{"key":"S0542L01#369:target1","lego":"S0542L01","role":"target1","text":"すごく怒った","exit":0,"ok":true,"source":"library","audio_id":"4a628637-26c0-4b02-8df1-6d456ea9d322","chars":0}
+{"key":"S0542L01#369:target2","lego":"S0542L01","role":"target2","text":"すごく怒った","exit":0,"ok":true,"source":"library","audio_id":"823f7bef-b3bb-4cb6-a73b-d6d4c67edc50","chars":0}
+{"key":"S0542L01#370:known","lego":"S0542L01","role":"known","text":"dad got really angry","exit":0,"ok":true,"source":"library","audio_id":"b9bec4a1-d156-4077-ae0d-024aa19f6cfc","chars":0}
+{"key":"S0542L01#370:target1","lego":"S0542L01","role":"target1","text":"父が本当に怒った","exit":0,"ok":true,"source":"library","audio_id":"af752c35-cd61-4e02-9d2f-d30894db3728","chars":0}
+{"key":"S0542L01#370:target2","lego":"S0542L01","role":"target2","text":"父が本当に怒った","exit":0,"ok":true,"source":"library","audio_id":"14b7b8ea-5198-44a4-978d-b88fee06da04","chars":0}
+{"key":"S0543L01#371:known","lego":"S0543L01","role":"known","text":"mum's opinion was right","exit":0,"ok":true,"source":"library","audio_id":"6cff756a-0ecd-4a0c-b623-42177d3e24a7","chars":0}
+{"key":"S0543L01#371:target1","lego":"S0543L01","role":"target1","text":"母の意見が正しかった","exit":0,"ok":true,"source":"library","audio_id":"4aa6d946-87ed-4bff-87d0-fc67a1ca7b6a","chars":0}
+{"key":"S0543L01#371:target2","lego":"S0543L01","role":"target2","text":"母の意見が正しかった","exit":0,"ok":true,"source":"library","audio_id":"992e2b98-85fa-498d-b638-289dc375d801","chars":0}
+{"key":"S0545L03#372:known","lego":"S0545L03","role":"known","text":"next it's your turn","exit":0,"ok":true,"source":"library","audio_id":"8be442ee-98cf-428b-80ab-acc4cb8d8265","chars":0}
+{"key":"S0545L03#372:target1","lego":"S0545L03","role":"target1","text":"次は君の番","exit":0,"ok":true,"source":"library","audio_id":"2cb6090f-0486-4be1-b4a5-dc1f85c9158f","chars":0}
+{"key":"S0545L03#372:target2","lego":"S0545L03","role":"target2","text":"次は君の番","exit":0,"ok":true,"source":"library","audio_id":"3becd04f-6e63-49b6-8a12-5a1ed0ed57bd","chars":0}
+{"key":"S0545L03#373:known","lego":"S0545L03","role":"known","text":"today it's your turn","exit":0,"ok":true,"source":"library","audio_id":"c4269b27-9b89-446b-b680-b4c60396372c","chars":0}
+{"key":"S0545L03#373:target1","lego":"S0545L03","role":"target1","text":"今日は君の番","exit":0,"ok":true,"source":"library","audio_id":"e4251267-0fbb-4e16-ac72-263522dbd98d","chars":0}
+{"key":"S0545L03#373:target2","lego":"S0545L03","role":"target2","text":"今日は君の番","exit":0,"ok":true,"source":"library","audio_id":"0e807e15-4c9a-4ebf-baa4-6e122ae455b9","chars":0}
+{"key":"S0545L03#374:known","lego":"S0545L03","role":"known","text":"tomorrow it's mum's turn","exit":0,"ok":true,"source":"library","audio_id":"24bee068-1f97-428a-bd66-ced197bb8af5","chars":0}
+{"key":"S0545L03#374:target1","lego":"S0545L03","role":"target1","text":"明日は母の番","exit":0,"ok":true,"source":"library","audio_id":"a6292b2a-6882-4aa4-815d-79bf88ad73d3","chars":0}
+{"key":"S0545L03#374:target2","lego":"S0545L03","role":"target2","text":"明日は母の番","exit":0,"ok":true,"source":"library","audio_id":"599f27da-448c-4dac-b1e7-61a799b87e45","chars":0}
+{"key":"S0546L03#375:known","lego":"S0546L03","role":"known","text":"the clothes are still wet","exit":0,"ok":true,"source":"library","audio_id":"798f9be6-9976-4144-883e-d943fc1ec342","chars":0}
+{"key":"S0546L03#375:target1","lego":"S0546L03","role":"target1","text":"服がまだ濡れてる","exit":0,"ok":true,"source":"library","audio_id":"b0083fda-0752-4795-b3a4-f1bb4f0585a9","chars":0}
+{"key":"S0546L03#375:target2","lego":"S0546L03","role":"target2","text":"服がまだ濡れてる","exit":0,"ok":true,"source":"library","audio_id":"acfd30de-e349-416b-bb3f-fbfc8e6486be","chars":0}
+{"key":"S0548L01#376:known","lego":"S0548L01","role":"known","text":"a bit sad","exit":0,"ok":true,"source":"library","audio_id":"aac1b311-f364-48d6-9eaf-0d93db322d74","chars":0}
+{"key":"S0548L01#376:target1","lego":"S0548L01","role":"target1","text":"少し悲しい","exit":0,"ok":true,"source":"library","audio_id":"1363c953-e0c1-41bc-a4c2-31703c055150","chars":0}
+{"key":"S0548L01#376:target2","lego":"S0548L01","role":"target2","text":"少し悲しい","exit":0,"ok":true,"source":"library","audio_id":"a0fb399f-ba9e-467a-abf0-601b2eff3ce5","chars":0}
+{"key":"S0548L01#377:known","lego":"S0548L01","role":"known","text":"a sad story","exit":0,"ok":true,"source":"library","audio_id":"795d313f-8512-4487-9d64-c0110585913e","chars":0}
+{"key":"S0548L01#377:target1","lego":"S0548L01","role":"target1","text":"悲しい話","exit":0,"ok":true,"source":"library","audio_id":"19a11056-a5d7-4bb6-a065-a91f324dcc1f","chars":0}
+{"key":"S0548L01#377:target2","lego":"S0548L01","role":"target2","text":"悲しい話","exit":0,"ok":true,"source":"library","audio_id":"d2364d47-4844-41b6-8741-2f45be0e363c","chars":0}
+{"key":"S0548L01#378:known","lego":"S0548L01","role":"known","text":"it's sad but it's true","exit":0,"ok":true,"source":"library","audio_id":"48def609-16fc-4ea7-b8f0-9f36d3d33833","chars":0}
+{"key":"S0548L01#378:target1","lego":"S0548L01","role":"target1","text":"悲しいけど本当","exit":0,"ok":true,"source":"library","audio_id":"096b0d4e-212a-4d5b-9b3d-6cd611b309c8","chars":0}
+{"key":"S0548L01#378:target2","lego":"S0548L01","role":"target2","text":"悲しいけど本当","exit":0,"ok":true,"source":"library","audio_id":"bf86b86d-02a4-40b5-9b8e-25b9553013df","chars":0}
+{"key":"S0554L02#379:known","lego":"S0554L02","role":"known","text":"the clothes aren't dry","exit":0,"ok":true,"source":"library","audio_id":"da69eafe-f144-4d16-a8e2-483cd787ae8d","chars":0}
+{"key":"S0554L02#379:target1","lego":"S0554L02","role":"target1","text":"服が乾いてない","exit":0,"ok":true,"source":"library","audio_id":"78b18e2a-e8ba-4ed3-8177-3d8fe0cc26d9","chars":0}
+{"key":"S0554L02#379:target2","lego":"S0554L02","role":"target2","text":"服が乾いてない","exit":0,"ok":true,"source":"library","audio_id":"90481b37-75aa-414f-92ec-6fb9bab398f3","chars":0}
+{"key":"S0554L02#380:known","lego":"S0554L02","role":"known","text":"the shirt still isn't dry","exit":0,"ok":true,"source":"library","audio_id":"f59ce6d4-faed-4066-be42-58c64438ce79","chars":0}
+{"key":"S0554L02#380:target1","lego":"S0554L02","role":"target1","text":"シャツがまだ乾いてない","exit":0,"ok":true,"source":"library","audio_id":"0e24a84b-b226-41c2-9706-ac394c009b58","chars":0}
+{"key":"S0554L02#380:target2","lego":"S0554L02","role":"target2","text":"シャツがまだ乾いてない","exit":0,"ok":true,"source":"library","audio_id":"e8eb2e4e-5fca-4637-9165-5c4b50e91900","chars":0}
+{"key":"S0557L04#381:known","lego":"S0557L04","role":"known","text":"I wish you'd help me","exit":0,"ok":true,"source":"library","audio_id":"baa0f823-4ac2-42c3-8a6e-5d5a1092690c","chars":0}
+{"key":"S0557L04#381:target1","lego":"S0557L04","role":"target1","text":"手伝ってくれたらいいのに","exit":0,"ok":true,"source":"library","audio_id":"81b48da0-6851-4eaa-9c86-38198eee777a","chars":0}
+{"key":"S0557L04#381:target2","lego":"S0557L04","role":"target2","text":"手伝ってくれたらいいのに","exit":0,"ok":true,"source":"library","audio_id":"a92048ae-1d01-4811-a5f2-c92f755709ac","chars":0}
+{"key":"S0557L04#382:known","lego":"S0557L04","role":"known","text":"I wish I could speak Japanese","exit":0,"ok":true,"source":"library","audio_id":"7ceceece-51f3-4559-a80d-be27bcaca48b","chars":0}
+{"key":"S0557L04#382:target1","lego":"S0557L04","role":"target1","text":"日本語が話せたらいいのに","exit":0,"ok":true,"source":"library","audio_id":"38c7b8f7-9dfb-40a2-af16-d4a2b57fa0c7","chars":0}
+{"key":"S0557L04#382:target2","lego":"S0557L04","role":"target2","text":"日本語が話せたらいいのに","exit":0,"ok":true,"source":"library","audio_id":"23ed66fb-ad8c-4fc0-9f16-7965ad93408e","chars":0}
+{"key":"S0557L04#383:known","lego":"S0557L04","role":"known","text":"I wish you'd tell me","exit":0,"ok":true,"source":"library","audio_id":"10df1e00-a554-46e0-81a9-cd6e976a4d0a","chars":0}
+{"key":"S0557L04#383:target1","lego":"S0557L04","role":"target1","text":"教えてくれたらいいのに","exit":0,"ok":true,"source":"library","audio_id":"65b1010c-69b0-4828-9160-71d633c49c41","chars":0}
+{"key":"S0557L04#383:target2","lego":"S0557L04","role":"target2","text":"教えてくれたらいいのに","exit":0,"ok":true,"source":"library","audio_id":"37266403-55da-4fa6-9770-006eab14b363","chars":0}
+{"key":"S0557L04#384:known","lego":"S0557L04","role":"known","text":"I wish it were quiet","exit":0,"ok":true,"source":"library","audio_id":"ec25f9ff-a083-4e5a-ab95-5033fbc6690a","chars":0}
+{"key":"S0557L04#384:target1","lego":"S0557L04","role":"target1","text":"静かならいいのに","exit":0,"ok":true,"source":"library","audio_id":"5987d812-458a-48f9-ae94-7e59ce7ed2ef","chars":0}
+{"key":"S0557L04#384:target2","lego":"S0557L04","role":"target2","text":"静かならいいのに","exit":0,"ok":true,"source":"library","audio_id":"0e8d4b83-d674-458e-b966-5a88afe8beb9","chars":0}
+{"key":"S0559L02#385:known","lego":"S0559L02","role":"known","text":"go over the bridge","exit":0,"ok":true,"source":"library","audio_id":"233a55a5-7555-4b22-8116-1a1706ea08b7","chars":0}
+{"key":"S0559L02#385:target1","lego":"S0559L02","role":"target1","text":"橋を通る","exit":0,"ok":true,"source":"library","audio_id":"94083147-8545-448a-8333-851c4098395b","chars":0}
+{"key":"S0559L02#385:target2","lego":"S0559L02","role":"target2","text":"橋を通る","exit":0,"ok":true,"source":"library","audio_id":"b7d54be7-0764-4384-a03f-12b489dda1c2","chars":0}
+{"key":"S0559L02#386:known","lego":"S0559L02","role":"known","text":"I go over the bridge on the way home","exit":0,"ok":true,"source":"library","audio_id":"c331b0c0-1308-4f46-b89e-ed4b2bb7f132","chars":0}
+{"key":"S0559L02#386:target1","lego":"S0559L02","role":"target1","text":"帰るとき橋を通る","exit":0,"ok":true,"source":"library","audio_id":"e8bbaa39-8a4f-49d3-b1f7-596c15a68784","chars":0}
+{"key":"S0559L02#386:target2","lego":"S0559L02","role":"target2","text":"帰るとき橋を通る","exit":0,"ok":true,"source":"library","audio_id":"c54c9b5d-1c5e-4cae-a867-c004d481c428","chars":0}
+{"key":"S0559L02#387:known","lego":"S0559L02","role":"known","text":"I always take this road","exit":0,"ok":true,"source":"library","audio_id":"7c2aef3e-33a3-4a01-9ab1-d12aef7b8dbd","chars":0}
+{"key":"S0559L02#387:target1","lego":"S0559L02","role":"target1","text":"いつもこの道を通る","exit":0,"ok":true,"source":"library","audio_id":"2bf94583-e5d9-455d-a934-49e4d0b46621","chars":0}
+{"key":"S0559L02#387:target2","lego":"S0559L02","role":"target2","text":"いつもこの道を通る","exit":0,"ok":true,"source":"library","audio_id":"787764e5-35f2-41c6-95fb-f9b233ec50b0","chars":0}
+{"key":"S0559L02#388:known","lego":"S0559L02","role":"known","text":"going through the forest is scary","exit":0,"ok":true,"source":"library","audio_id":"0671ebfc-cd47-4fed-b51e-610365424232","chars":0}
+{"key":"S0559L02#388:target1","lego":"S0559L02","role":"target1","text":"森を通るのは怖い","exit":0,"ok":true,"source":"library","audio_id":"39cd68de-e788-45d1-9f55-830258a4aa1f","chars":0}
+{"key":"S0559L02#388:target2","lego":"S0559L02","role":"target2","text":"森を通るのは怖い","exit":0,"ok":true,"source":"library","audio_id":"299c4e94-7584-4466-b26a-b35b80c1b66c","chars":0}
+{"key":"S0559L02#389:known","lego":"S0559L02","role":"known","text":"I go through the forest on the way to school","exit":0,"ok":true,"source":"library","audio_id":"8dcce443-92d7-41ff-854b-fad8eea36f53","chars":0}
+{"key":"S0559L02#389:target1","lego":"S0559L02","role":"target1","text":"学校に行くとき森を通る","exit":0,"ok":true,"source":"library","audio_id":"0d72c727-caea-419c-ab98-81bcb3ad0309","chars":0}
+{"key":"S0559L02#389:target2","lego":"S0559L02","role":"target2","text":"学校に行くとき森を通る","exit":0,"ok":true,"source":"library","audio_id":"518bf39f-a45e-48fa-a51c-9aa986ab3300","chars":0}
+{"key":"S0569L01#390:known","lego":"S0569L01","role":"known","text":"how much altogether?","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"how much altogether?\" is already recorded in eng — 2 clip(s): 30cb3cd6-d417-4f25-9190-46233c77af48 (voice bedd6226, hrv_for_eng known); c6325ca5-16b4-46f6-a0c6-a903dc1ef3da (voice eve, deu_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip"}
+{"key":"S0569L01#390:target1","lego":"S0569L01","role":"target1","text":"全部でいくら？","exit":0,"ok":true,"source":"library","audio_id":"1acbc8e9-a810-424b-b07a-84516c6ae769","chars":0}
+{"key":"S0569L01#390:target2","lego":"S0569L01","role":"target2","text":"全部でいくら？","exit":0,"ok":true,"source":"library","audio_id":"82648244-4f1f-4d6e-b7c2-89dfcabea8dd","chars":0}
+{"key":"S0569L01#391:known","lego":"S0569L01","role":"known","text":"how much is this shirt?","exit":0,"ok":true,"source":"library","audio_id":"6ec7cb6e-573f-4f0f-b094-e00ccd558d22","chars":0}
+{"key":"S0569L01#391:target1","lego":"S0569L01","role":"target1","text":"このシャツはいくら？","exit":0,"ok":true,"source":"library","audio_id":"047d9e1e-3a8b-494d-ba8b-9d9598764852","chars":0}
+{"key":"S0569L01#391:target2","lego":"S0569L01","role":"target2","text":"このシャツはいくら？","exit":0,"ok":true,"source":"library","audio_id":"99f1f974-c835-41e6-a8c8-4d36bcf6951d","chars":0}
+{"key":"S0573L02#392:known","lego":"S0573L02","role":"known","text":"it was special","exit":0,"ok":true,"source":"library","audio_id":"0d773d3b-fdb1-472d-adfc-864b513b880e","chars":0}
+{"key":"S0573L02#392:target1","lego":"S0573L02","role":"target1","text":"特別だった","exit":0,"ok":true,"source":"library","audio_id":"a4291a1d-73ac-4c3e-98dc-4793d38accd2","chars":0}
+{"key":"S0573L02#392:target2","lego":"S0573L02","role":"target2","text":"特別だった","exit":0,"ok":true,"source":"library","audio_id":"b84f2902-b2ef-44c0-aba9-d46f26292564","chars":0}
+{"key":"S0573L02#393:known","lego":"S0573L02","role":"known","text":"this shop is special","exit":0,"ok":true,"source":"library","audio_id":"611e9ff7-55c8-4022-a62d-542c02cf2992","chars":0}
+{"key":"S0573L02#393:target1","lego":"S0573L02","role":"target1","text":"この店は特別","exit":0,"ok":true,"source":"library","audio_id":"2b7cc34a-a609-4558-8bd8-5e20e12707de","chars":0}
+{"key":"S0573L02#393:target2","lego":"S0573L02","role":"target2","text":"この店は特別","exit":0,"ok":true,"source":"library","audio_id":"0eaad1a5-be04-4db7-88df-6984fed898b7","chars":0}
+{"key":"S0575L01#394:known","lego":"S0575L01","role":"known","text":"it was really hard","exit":0,"ok":true,"source":"library","audio_id":"b2a779fb-c8ee-451d-9b6d-626757ea7185","chars":0}
+{"key":"S0575L01#394:target1","lego":"S0575L01","role":"target1","text":"本当につらかった","exit":0,"ok":true,"source":"library","audio_id":"29144633-e108-449c-923d-01d16d1f55a3","chars":0}
+{"key":"S0575L01#394:target2","lego":"S0575L01","role":"target2","text":"本当につらかった","exit":0,"ok":true,"source":"library","audio_id":"d6bf4ae3-e0ba-4c20-874a-0f18118e6bc9","chars":0}
+{"key":"S0575L01#395:known","lego":"S0575L01","role":"known","text":"living on my own was hard","exit":0,"ok":true,"source":"library","audio_id":"b610f4ed-3623-4a85-90d2-ba52a13632f4","chars":0}
+{"key":"S0575L01#395:target1","lego":"S0575L01","role":"target1","text":"一人で住むのはつらかった","exit":0,"ok":true,"source":"library","audio_id":"014c8b8c-d035-4f83-84c5-09553c25db15","chars":0}
+{"key":"S0575L01#395:target2","lego":"S0575L01","role":"target2","text":"一人で住むのはつらかった","exit":0,"ok":true,"source":"library","audio_id":"86ecaae5-649f-42dd-8685-6f183e79f40b","chars":0}
+{"key":"S0575L01#396:known","lego":"S0575L01","role":"known","text":"getting up early in the morning was hard","exit":0,"ok":true,"source":"library","audio_id":"28c2b75a-f906-4b7a-ad07-d347163660e3","chars":0}
+{"key":"S0575L01#396:target1","lego":"S0575L01","role":"target1","text":"朝早く起きるのはつらかった","exit":0,"ok":true,"source":"library","audio_id":"fe9717e0-70ad-4955-9679-78f503c317a1","chars":0}
+{"key":"S0575L01#396:target2","lego":"S0575L01","role":"target2","text":"朝早く起きるのはつらかった","exit":0,"ok":true,"source":"library","audio_id":"3824aad4-d90d-4b21-a520-c8c1969f9289","chars":0}
+{"key":"S0582L01#397:known","lego":"S0582L01","role":"known","text":"children grow up fast","exit":0,"ok":true,"source":"library","audio_id":"813f580a-374c-4e19-8073-ac85c7e82648","chars":0}
+{"key":"S0582L01#397:target1","lego":"S0582L01","role":"target1","text":"子どもはすぐ育つ","exit":0,"ok":true,"source":"library","audio_id":"a10b05d9-f658-4b7f-a47c-147c6f6e9ac1","chars":0}
+{"key":"S0582L01#397:target2","lego":"S0582L01","role":"target2","text":"子どもはすぐ育つ","exit":0,"ok":true,"source":"library","audio_id":"956e2d22-06c0-4576-b608-f0c6ac4442ad","chars":0}
+{"key":"S0582L01#398:known","lego":"S0582L01","role":"known","text":"tomatoes grow well here","exit":0,"ok":true,"source":"library","audio_id":"54674d65-94a2-457c-9def-d1747d82039c","chars":0}
+{"key":"S0582L01#398:target1","lego":"S0582L01","role":"target1","text":"ここはトマトがよく育つ","exit":0,"ok":true,"source":"library","audio_id":"e16dc6cf-8ade-43cf-aa91-ec665e253fe8","chars":0}
+{"key":"S0582L01#398:target2","lego":"S0582L01","role":"target2","text":"ここはトマトがよく育つ","exit":0,"ok":true,"source":"library","audio_id":"c5921a4b-a79d-4b74-b89c-2cf57ccb8497","chars":0}
+{"key":"S0585L01#399:known","lego":"S0585L01","role":"known","text":"the bedroom door","exit":0,"ok":true,"source":"library","audio_id":"766feef5-83ed-42b6-be70-5191071e77d8","chars":0}
+{"key":"S0585L01#399:target1","lego":"S0585L01","role":"target1","text":"寝室のドア","exit":0,"ok":true,"source":"library","audio_id":"d6f9f8b8-94d3-4d03-96ed-9759b80f5cf2","chars":0}
+{"key":"S0585L01#399:target2","lego":"S0585L01","role":"target2","text":"寝室のドア","exit":0,"ok":true,"source":"library","audio_id":"6a107fc2-4638-496c-88c8-a43862c98d2d","chars":0}
+{"key":"S0585L01#400:known","lego":"S0585L01","role":"known","text":"I left the keys in the bedroom","exit":0,"ok":true,"source":"library","audio_id":"c0cb8d76-415e-483c-bae2-8f0fb75b2edc","chars":0}
+{"key":"S0585L01#400:target1","lego":"S0585L01","role":"target1","text":"寝室に鍵を置いた","exit":0,"ok":true,"source":"library","audio_id":"9bf58558-6822-4db3-8fdf-a8704724b670","chars":0}
+{"key":"S0585L01#400:target2","lego":"S0585L01","role":"target2","text":"寝室に鍵を置いた","exit":0,"ok":true,"source":"library","audio_id":"511d4d2f-6b02-4053-8d2b-092e8a12eb63","chars":0}
+{"key":"S0585L01#401:known","lego":"S0585L01","role":"known","text":"I want to rest in the bedroom","exit":0,"ok":true,"source":"library","audio_id":"8761d133-4837-413b-835f-7e1f52b95446","chars":0}
+{"key":"S0585L01#401:target1","lego":"S0585L01","role":"target1","text":"寝室で休みたい","exit":0,"ok":true,"source":"library","audio_id":"697e469b-d351-460e-83dc-1dbde01fb753","chars":0}
+{"key":"S0585L01#401:target2","lego":"S0585L01","role":"target2","text":"寝室で休みたい","exit":0,"ok":true,"source":"library","audio_id":"0c1c4aef-d0a9-426e-a491-4cc1eb0a828a","chars":0}
+{"key":"S0586L03#402:known","lego":"S0586L03","role":"known","text":"I want twenty boiled eggs tomorrow","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"I want twenty boiled eggs tomorrow\" is already recorded in eng — 2 clip(s): f4bf41b1-0d41-4730-9719-bcfd594466f9 (voice xai_bedd6226, eng_for_pan target1); 3d8e81cf-f943-4c18-ba34-e34cc9eb1ee8 (voice xai_gfzdpspr5fdp, eng_for_pan target2). Recordings are per language: link an existing clip (POST /a"}
+{"key":"S0586L03#402:target1","lego":"S0586L03","role":"target1","text":"明日ゆで卵を二十個ほしい","exit":0,"ok":true,"source":"library","audio_id":"e96e2ae7-3e10-4e25-b7ec-ef2dbe4fc564","chars":0}
+{"key":"S0586L03#402:target2","lego":"S0586L03","role":"target2","text":"明日ゆで卵を二十個ほしい","exit":0,"ok":true,"source":"library","audio_id":"65b3ae1a-75bd-4a22-8f77-7b56b21db090","chars":0}
+{"key":"S0586L03#403:known","lego":"S0586L03","role":"known","text":"I want twenty boiled eggs for the party","exit":0,"ok":true,"source":"library","audio_id":"621c0a92-e819-4140-a6f4-c90190addea0","chars":0}
+{"key":"S0586L03#403:target1","lego":"S0586L03","role":"target1","text":"パーティーのためにゆで卵を二十個ほしい","exit":0,"ok":true,"source":"library","audio_id":"de808b2c-3222-4702-8b40-5745f27cf702","chars":0}
+{"key":"S0586L03#403:target2","lego":"S0586L03","role":"target2","text":"パーティーのためにゆで卵を二十個ほしい","exit":0,"ok":true,"source":"library","audio_id":"56db244a-1f39-4932-bc2f-d4668813875a","chars":0}
+{"key":"S0586L03#404:known","lego":"S0586L03","role":"known","text":"do you really want twenty boiled eggs?","exit":0,"ok":true,"source":"library","audio_id":"926189ef-1b36-4080-9c26-a3dd7ecaeba2","chars":0}
+{"key":"S0586L03#404:target1","lego":"S0586L03","role":"target1","text":"本当にゆで卵を二十個ほしい？","exit":0,"ok":true,"source":"library","audio_id":"b08fb42b-a3fa-46c2-b377-00ba378f0e42","chars":0}
+{"key":"S0586L03#404:target2","lego":"S0586L03","role":"target2","text":"本当にゆで卵を二十個ほしい？","exit":0,"ok":true,"source":"library","audio_id":"37e99ed2-259f-4b5d-9b29-64b8619fc3f4","chars":0}
+{"key":"S0586L03#405:known","lego":"S0586L03","role":"known","text":"I want twenty boiled eggs by morning","exit":0,"ok":true,"source":"library","audio_id":"acf373c4-eed6-4e0b-a6cd-b8ddb730ea06","chars":0}
+{"key":"S0586L03#405:target1","lego":"S0586L03","role":"target1","text":"朝までにゆで卵を二十個ほしい","exit":0,"ok":true,"source":"library","audio_id":"6a5d2462-f8ae-42b7-8f52-c3ab4d02bede","chars":0}
+{"key":"S0586L03#405:target2","lego":"S0586L03","role":"target2","text":"朝までにゆで卵を二十個ほしい","exit":0,"ok":true,"source":"library","audio_id":"73b29202-f83f-4119-bf29-04a4735c7480","chars":0}
+{"key":"S0593L02#406:known","lego":"S0593L02","role":"known","text":"even if I argued with mum","exit":0,"ok":true,"source":"library","audio_id":"7af181ed-cd9a-4e5d-b84e-980d91832191","chars":0}
+{"key":"S0593L02#406:target1","lego":"S0593L02","role":"target1","text":"母と言い争っても","exit":0,"ok":true,"source":"library","audio_id":"d11af65d-444e-4bd0-bc59-46ea1db415d2","chars":0}
+{"key":"S0593L02#406:target2","lego":"S0593L02","role":"target2","text":"母と言い争っても","exit":0,"ok":true,"source":"library","audio_id":"e860792a-65bc-4c95-acce-5e1b59ceaf5c","chars":0}
+{"key":"S0594L03#407:known","lego":"S0594L03","role":"known","text":"I often shared toys with my sister","exit":0,"ok":true,"source":"library","audio_id":"ed50113f-b5d2-46eb-8d97-31c18aa89344","chars":0}
+{"key":"S0594L03#407:target1","lego":"S0594L03","role":"target1","text":"よく妹とおもちゃを分けた","exit":0,"ok":true,"source":"library","audio_id":"dd0eca0e-1b42-45a1-b50a-967e6ccd12ef","chars":0}
+{"key":"S0594L03#407:target2","lego":"S0594L03","role":"target2","text":"よく妹とおもちゃを分けた","exit":0,"ok":true,"source":"library","audio_id":"61245073-ac63-492b-a277-f1f6f9d75b6e","chars":0}
+{"key":"S0594L03#408:known","lego":"S0594L03","role":"known","text":"long ago I shared toys with my sister","exit":0,"ok":true,"source":"library","audio_id":"1aa8c968-0928-4607-8ba5-f9c954cd3e60","chars":0}
+{"key":"S0594L03#408:target1","lego":"S0594L03","role":"target1","text":"昔、妹とおもちゃを分けた","exit":0,"ok":true,"source":"library","audio_id":"ce207a46-e32d-4851-ac0b-fd38a93654a6","chars":0}
+{"key":"S0594L03#408:target2","lego":"S0594L03","role":"target2","text":"昔、妹とおもちゃを分けた","exit":0,"ok":true,"source":"library","audio_id":"a840deaa-df6c-4705-996f-875cc3e8153d","chars":0}
+{"key":"S0594L03#409:known","lego":"S0594L03","role":"known","text":"yesterday I shared toys with my sister","exit":0,"ok":true,"source":"library","audio_id":"663919fb-fe87-4d88-bb5d-afa9ff9d4633","chars":0}
+{"key":"S0594L03#409:target1","lego":"S0594L03","role":"target1","text":"昨日妹とおもちゃを分けた","exit":0,"ok":true,"source":"library","audio_id":"6672019a-47a6-4587-99f4-e05a8b2f0ef6","chars":0}
+{"key":"S0594L03#409:target2","lego":"S0594L03","role":"target2","text":"昨日妹とおもちゃを分けた","exit":0,"ok":true,"source":"library","audio_id":"14fdcba3-71b4-46b7-b58f-617bcc985435","chars":0}
+{"key":"S0596L01#410:known","lego":"S0596L01","role":"known","text":"mum's eyes","exit":0,"ok":true,"source":"library","audio_id":"fba04986-b87f-48a4-a04f-5966b43b943b","chars":0}
+{"key":"S0596L01#410:target1","lego":"S0596L01","role":"target1","text":"母の目","exit":0,"ok":true,"source":"library","audio_id":"68ca92e9-db8f-45ee-ac31-71552c19f406","chars":0}
+{"key":"S0596L01#410:target2","lego":"S0596L01","role":"target2","text":"母の目","exit":0,"ok":true,"source":"library","audio_id":"e38e113b-0d50-4d6c-b119-5ce0e3d0b267","chars":0}
+{"key":"S0596L01#411:known","lego":"S0596L01","role":"known","text":"my eyes hurt","exit":0,"ok":true,"source":"library","audio_id":"68c3672c-de26-47d7-8303-394328a4a84f","chars":0}
+{"key":"S0596L01#411:target1","lego":"S0596L01","role":"target1","text":"目が痛い","exit":0,"ok":true,"source":"library","audio_id":"d87bdd85-e0a9-42a1-8020-c7863eb25ec6","chars":0}
+{"key":"S0596L01#411:target2","lego":"S0596L01","role":"target2","text":"目が痛い","exit":0,"ok":true,"source":"library","audio_id":"6ac05fbe-dd7a-4489-b068-db0d97be4f11","chars":0}
+{"key":"S0598L02#412:known","lego":"S0598L02","role":"known","text":"I've already heard it a thousand times","exit":0,"ok":true,"source":"library","audio_id":"6fa21872-0d47-4f01-bc24-cc97abdf5a13","chars":0}
+{"key":"S0598L02#412:target1","lego":"S0598L02","role":"target1","text":"もう千回は聞いた","exit":0,"ok":true,"source":"library","audio_id":"bf3d3de4-660b-4dcc-acbb-77c5cf552e59","chars":0}
+{"key":"S0598L02#412:target2","lego":"S0598L02","role":"target2","text":"もう千回は聞いた","exit":0,"ok":true,"source":"library","audio_id":"8d63e481-b511-4d31-81ec-df237ba9913d","chars":0}
+{"key":"S0603L01#413:known","lego":"S0603L01","role":"known","text":"from that time","exit":0,"ok":true,"source":"library","audio_id":"c5a8233d-9016-43c5-bac7-f24069c8d4d4","chars":0}
+{"key":"S0603L01#413:target1","lego":"S0603L01","role":"target1","text":"その時から","exit":0,"ok":true,"source":"library","audio_id":"cdf1935e-132b-41e5-8327-4eb2aa4d3453","chars":0}
+{"key":"S0603L01#413:target2","lego":"S0603L01","role":"target2","text":"その時から","exit":0,"ok":true,"source":"library","audio_id":"49559588-268a-40f4-9877-3a83feeca358","chars":0}
+{"key":"S0603L01#414:known","lego":"S0603L01","role":"known","text":"I was a student at that time","exit":0,"ok":true,"source":"library","audio_id":"27ddc2d8-4242-4581-b66d-25581b17171a","chars":0}
+{"key":"S0603L01#414:target1","lego":"S0603L01","role":"target1","text":"その時は学生だった","exit":0,"ok":true,"source":"library","audio_id":"32d34082-29c2-4961-b9f0-d659f7088314","chars":0}
+{"key":"S0603L01#414:target2","lego":"S0603L01","role":"target2","text":"その時は学生だった","exit":0,"ok":true,"source":"library","audio_id":"75171a80-363b-4c26-a7cc-1956786f1f46","chars":0}
+{"key":"S0603L01#415:known","lego":"S0603L01","role":"known","text":"I didn't have money at that time","exit":0,"ok":true,"source":"library","audio_id":"fc4e2de5-69a2-41cd-bad1-c7bb2d560d76","chars":0}
+{"key":"S0603L01#415:target1","lego":"S0603L01","role":"target1","text":"その時お金がなかった","exit":0,"ok":true,"source":"library","audio_id":"f06cb012-309e-4f5c-bcc9-5c6c842b1957","chars":0}
+{"key":"S0603L01#415:target2","lego":"S0603L01","role":"target2","text":"その時お金がなかった","exit":0,"ok":true,"source":"library","audio_id":"ac5e6b0d-bd1b-4ec9-9442-ea85ea5d7370","chars":0}
+{"key":"S0603L01#416:known","lego":"S0603L01","role":"known","text":"I was happy at that time","exit":0,"ok":true,"source":"library","audio_id":"12ac9e0b-3e81-4206-a237-c6a16af554aa","chars":0}
+{"key":"S0603L01#416:target1","lego":"S0603L01","role":"target1","text":"その時は幸せだった","exit":0,"ok":true,"source":"library","audio_id":"4a5b156f-1eac-470f-91ea-14b8680a9e47","chars":0}
+{"key":"S0603L01#416:target2","lego":"S0603L01","role":"target2","text":"その時は幸せだった","exit":0,"ok":true,"source":"library","audio_id":"148f5f3e-ebed-4f62-8f6e-e87f6ce8660a","chars":0}
+{"key":"S0603L01#417:known","lego":"S0603L01","role":"known","text":"I was alone at that time","exit":0,"ok":true,"source":"library","audio_id":"2a6ccc15-7f25-448b-a1d6-6a13a2ba9e9d","chars":0}
+{"key":"S0603L01#417:target1","lego":"S0603L01","role":"target1","text":"その時は一人だった","exit":0,"ok":true,"source":"library","audio_id":"c7be499a-5ae3-4b24-a9cc-a1afdadd5c98","chars":0}
+{"key":"S0603L01#417:target2","lego":"S0603L01","role":"target2","text":"その時は一人だった","exit":0,"ok":true,"source":"library","audio_id":"197feae7-2d13-4624-9d38-a1e0b5b3ba04","chars":0}
+{"key":"S0616L01#418:known","lego":"S0616L01","role":"known","text":"that was a mistake","exit":0,"ok":true,"source":"library","audio_id":"6e97305e-234a-4fee-b52f-8c45fb77818c","chars":0}
+{"key":"S0616L01#418:target1","lego":"S0616L01","role":"target1","text":"それは間違いだった","exit":0,"ok":true,"source":"library","audio_id":"157060d6-5d31-4f0c-b5fc-70e8abcdd14a","chars":0}
+{"key":"S0616L01#418:target2","lego":"S0616L01","role":"target2","text":"それは間違いだった","exit":0,"ok":true,"source":"library","audio_id":"5071967f-29a3-4ba4-a344-737a5a858d33","chars":0}
+{"key":"S0618L02#419:known","lego":"S0618L02","role":"known","text":"it doesn't feel difficult","exit":2,"ok":false,"chars":0,"code":"EXISTS_IN_LANGUAGE","error":"\"it doesn't feel difficult\" is already recorded in eng — 2 clip(s): 824544f3-965d-45f0-97f1-76aa07cce96e (voice xai_bedd6226, eng_for_tel target1); a042e994-fb4e-4c26-8eb0-0930d4843cd0 (voice xai_gfzdpspr5fdp, eng_for_tel target2). Recordings are per language: link an existing clip (POST /api/produc"}
+{"key":"S0618L02#419:target1","lego":"S0618L02","role":"target1","text":"難しく感じない","exit":0,"ok":true,"source":"library","audio_id":"82c765e2-049a-4b1a-b6c9-170001b72970","chars":0}
+{"key":"S0618L02#419:target2","lego":"S0618L02","role":"target2","text":"難しく感じない","exit":0,"ok":true,"source":"library","audio_id":"507b36d4-3fa7-4884-ad85-a768fd799aed","chars":0}
+{"key":"S0618L02#420:known","lego":"S0618L02","role":"known","text":"I don't feel anything","exit":0,"ok":true,"source":"library","audio_id":"a8db4fd1-a2dd-4ed8-af04-aec5cf8b183c","chars":0}
+{"key":"S0618L02#420:target1","lego":"S0618L02","role":"target1","text":"何も感じない","exit":0,"ok":true,"source":"library","audio_id":"6c7a4fe8-c6d9-4c30-a8d3-b6fbf44299d6","chars":0}
+{"key":"S0618L02#420:target2","lego":"S0618L02","role":"target2","text":"何も感じない","exit":0,"ok":true,"source":"library","audio_id":"066b6ffe-ebd8-4bf4-b41b-0d6b0db3dcc2","chars":0}
+{"key":"S0622L02#421:known","lego":"S0622L02","role":"known","text":"I knew that she was busy","exit":0,"ok":true,"source":"library","audio_id":"0df5508e-a47b-456d-9619-b582264abfb0","chars":0}
+{"key":"S0622L02#421:target1","lego":"S0622L02","role":"target1","text":"彼女が忙しいって知ってた","exit":0,"ok":true,"source":"library","audio_id":"69f1f843-39c8-45e2-a83f-ac73b489dc5c","chars":0}
+{"key":"S0622L02#421:target2","lego":"S0622L02","role":"target2","text":"彼女が忙しいって知ってた","exit":0,"ok":true,"source":"library","audio_id":"b78cb1a0-da4b-4b63-82fa-72913faad5cf","chars":0}
+{"key":"S0622L02#422:known","lego":"S0622L02","role":"known","text":"I knew that she was injured","exit":0,"ok":true,"source":"library","audio_id":"0357a701-4101-4d25-9cd7-caf5b17fd757","chars":0}
+{"key":"S0622L02#422:target1","lego":"S0622L02","role":"target1","text":"彼女がケガしてるって知ってた","exit":0,"ok":true,"source":"library","audio_id":"91bdd894-b7f3-401c-9126-185556f635c7","chars":0}
+{"key":"S0622L02#422:target2","lego":"S0622L02","role":"target2","text":"彼女がケガしてるって知ってた","exit":0,"ok":true,"source":"library","audio_id":"90941340-3b18-4945-94ec-dd37dd643b27","chars":0}
+{"key":"S0626L01#423:known","lego":"S0626L01","role":"known","text":"the child isn't thirsty","exit":0,"ok":true,"source":"library","audio_id":"a4201b40-2b0e-4f87-bed6-d5cf0209a896","chars":0}
+{"key":"S0626L01#423:target1","lego":"S0626L01","role":"target1","text":"子どもは喉乾いてない","exit":0,"ok":true,"source":"library","audio_id":"a16d3ac0-431d-4486-bdda-01c9e45677c4","chars":0}
+{"key":"S0626L01#423:target2","lego":"S0626L01","role":"target2","text":"子どもは喉乾いてない","exit":0,"ok":true,"source":"library","audio_id":"8ff0a463-910e-4452-a379-cb4de7848da9","chars":0}
+{"key":"S0626L01#424:known","lego":"S0626L01","role":"known","text":"I'm really not thirsty","exit":0,"ok":true,"source":"library","audio_id":"31254e21-a7c4-4e81-bb2e-bee098f2e24b","chars":0}
+{"key":"S0626L01#424:target1","lego":"S0626L01","role":"target1","text":"本当に喉乾いてない","exit":0,"ok":true,"source":"library","audio_id":"b4dd6aa6-240a-4084-85ce-024606c76bd3","chars":0}
+{"key":"S0626L01#424:target2","lego":"S0626L01","role":"target2","text":"本当に喉乾いてない","exit":0,"ok":true,"source":"library","audio_id":"7c629073-53e5-4aba-9553-05906cc47aae","chars":0}
+{"key":"S0660L01#425:known","lego":"S0660L01","role":"known","text":"I can help tomorrow","exit":0,"ok":true,"source":"library","audio_id":"c7dc9a3e-bc9d-4d01-974b-a9ec2ee13340","chars":0}
+{"key":"S0660L01#425:target1","lego":"S0660L01","role":"target1","text":"明日お手伝いできます","exit":0,"ok":true,"source":"library","audio_id":"2b72be38-46ae-4420-b809-9ab1e4811f58","chars":0}
+{"key":"S0660L01#425:target2","lego":"S0660L01","role":"target2","text":"明日お手伝いできます","exit":0,"ok":true,"source":"library","audio_id":"6171ac8f-5968-4ab9-803d-120b50412f3d","chars":0}

@@ -43,7 +43,7 @@ for i, x in enumerate(plan):
         [{'op': 'audio.link', 'target': 'phrase', 'phrase_id': pid, 'slot': s, 'audio_id': aid} for s, aid in zip(('known', 'target1', 'target2'), a)])
 B = os.path.join(D, 'batches')
 for j in range(0, len(ops), 25):
-    json.dump({'ops': [o for row in ops[j:j + 25] for o in row]}, open(os.path.join(B, f'ins-{j // 25 + 1:02d}.json'), 'w'), ensure_ascii=False)
+    json.dump({'apply': True, 'reason': 'cs #327 jpn call E refill inserts (Kai yes 16 Dec 12:11Z)', 'ops': [o for row in ops[j:j + 25] for o in row]}, open(os.path.join(B, f'ins-{j // 25 + 1:02d}.json'), 'w'), ensure_ascii=False)
 with open(os.path.join(D, 'ins-held.tsv'), 'w') as f:
     for h in held: f.write('\t'.join(h) + '\n')
 print(f'rows {len(ops)} in {(len(ops) + 24) // 25} batches; held {len(held)}', collections.Counter(h[3] for h in held))
