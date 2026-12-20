@@ -28,3 +28,18 @@
 - Audio: 11 clips rendered (Cartesia, course cast) for adds, NOT linked; inserts (426 rows) NOT applied. Resume: run render.cjs, then build ins-*.json.
 - KAI GO: jpn_for_eng call E insert batch 01 event 91c20b35-9cd6-4c9b-8e38-223232179d7b
 - KAI GO: jpn_for_eng call E insert batch 02 event 8ce0c239-cfba-4aa9-8c66-1f3cd0511515
+- KAI GO: jpn_for_eng call E insert batch 03 event 8c0b4a47-60fd-4b6d-b62f-6b9ded51bcdb
+- KAI GO: jpn_for_eng call E insert batch 04 event ac69167d-8be1-42c7-b070-96be3526ffce
+- KAI GO: jpn_for_eng call E insert batch 05 event ee792e9e-a6e0-405b-9a67-3b73449c72a8
+- KAI GO: jpn_for_eng call E insert batch 06 event 27e277be-7584-4d09-91df-41dea5457feb
+- KAI GO: jpn_for_eng call E insert batch 07 event f1fc8ef9-cc63-4a7e-9a05-279c4dec8892
+- KAI GO: jpn_for_eng call E insert batch 08 event f4427644-9839-4b71-979a-2c6111f6569a
+- KAI GO: jpn_for_eng call E insert batch 09 event bfb2ac79-2ef8-4d85-b8d6-78a2cd7ad273
+- KAI GO: jpn_for_eng call E insert batch 10 event c1caef99-fa98-46ea-a0c1-72fd32823f4e
+- KAI GO: jpn_for_eng call E insert batch 11 event e6bd93d6-7fa3-46e2-9919-db25fc9fec4d
+- KAI GO: jpn_for_eng call E insert batch 12 event d3a7b99c-2eb1-4f8d-a802-024f560a0ff6
+- KAI GO: jpn_for_eng call E insert batch 13 event 7b218c00-f666-4285-a7f8-e1f35c23bc3f
+- KAI GO: jpn_for_eng call E insert batch 14 event 42e66c16-d867-4fe2-ba03-855bb895ebb9
+- KAI GO: jpn_for_eng call E insert batch 15 event d39e9b93-4324-4703-965f-d4885601308e
+- KAI GO: jpn_for_eng call E insert batch 16 event 2b9581a6-c385-438a-8559-f69cc7f0df24
+- Call E DONE (cs #327, 20 Dec): 387 rows inserted fully voiced (16 batches); 39 rows held for Kai (61 clips EXISTS_IN_LANGUAGE → ops/jpn-call-e-960/ins-held.tsv) + 34 plan holds.
