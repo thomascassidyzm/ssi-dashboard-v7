@@ -50,6 +50,13 @@ async function main() {
     for (const s of ss) { const w = (weeks[weekOf(s.first)] ||= { hours: 0, sessions: 0, takes: 0 }); w.hours += s.ms; w.sessions++; w.takes += s.takes; }
     for (const w of Object.values(weeks)) w.hours = h(w.hours);
     out.byGap[g] = { hours: h(ss.reduce((a, s) => a + s.ms, 0)), sessions: ss.length, weeks };
+    // --sessions: each session's start, length, takes, and how many of its gaps exceed 1 / 3 min (idle inside a session)
+    if (argv.includes('--sessions')) out.byGap[g].list = ss.map((s) => {
+      const ts = takes.filter((k) => k.t >= s.first && k.t <= s.last.t); let idle1 = 0, idle3 = 0, idleMs = 0;
+      for (let i = 1; i < ts.length; i++) { const d = ts[i].t - ts[i - 1].t; if (d > 60000) { idle1++; idleMs += d; } if (d > 180000) idle3++; }
+      return { start: new Date(s.first).toISOString(), hours: h(s.ms), takes: s.takes, gapsOver1min: idle1, gapsOver3min: idle3, idleHoursInGapsOver1min: h(idleMs),
+        sameSecondTakes: ts.length - new Set(ts.map((k) => Math.floor(k.t / 1000))).size };
+    });
   }
   console.log(JSON.stringify(out, null, 1));
 }
