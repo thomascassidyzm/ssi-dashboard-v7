@@ -310,7 +310,14 @@ const POD_TEXT_SWAPS = Object.freeze([
   { sentenceId: 'cym_n_for_eng:pod-1:SC05-S001', side: 'target', voiceId: ARAN_CYM, from: 'Noswaith dda, Sarah. Gest ti ddiwrnod hir?', to: 'Noswaith dda, Siân. Gest ti ddiwrnod hir?' },
   { sentenceId: 'cym_s_for_eng:pod-1:SC05-S001', side: 'target', voiceId: DAN_CYM_S, from: 'Noswaith dda, Sarah. Gest ti ddiwrnod hir?', to: 'Noswaith dda, Siân. Gest ti ddiwrnod hir?' },
   { sentenceId: 'cym_n_for_eng:pod-1:SC05-S001', side: 'known', voiceId: ARAN_ENG, from: 'Good evening, Sarah. … Did you have a long day?', to: 'Good evening, Siân. … Did you have a long day?' },
-].map((s) => Object.freeze({ ...s, ruling: SIAN_RULING })).concat(CYM_S_LOCAL_FORMS(), HEALTH_RECAST_WORDING()))
+].map((s) => Object.freeze({ ...s, ruling: SIAN_RULING })).concat(CYM_S_LOCAL_FORMS(), HEALTH_RECAST_WORDING(), [
+  // Aran 2026-12-21 (cs #130): a question, so the dropped interrogative 'a' still soft-mutates — Gallen → Allen.
+  // Cafe Customer 2 is Dan's in South Pod 1 (as SC07-S009). Applies on his take; English unchanged.
+  Object.freeze({ sentenceId: 'cym_s_for_eng:pod-1:SC07-S007', side: 'target', voiceId: DAN_CYM_S,
+    from: 'Gallen i gael dau goffi gwyn… a dau goffi du… ac un o rheina… os gwelwch yn dda?',
+    to: 'Allen i gael dau goffi gwyn… a dau goffi du… ac un o rheina… os gwelwch yn dda?',
+    ruling: 'Aran 2026-12-21 (cs #130): question needs soft mutation Gallen→Allen' }),
+]))
 
 const courseOfSentence = (sentenceId) => String(sentenceId).split(':')[0]
 const podOfSentence = (sentenceId) => String(sentenceId).split(':').slice(0, 2).join(':')
