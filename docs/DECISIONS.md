@@ -19,6 +19,9 @@ The Welsh courses have neither listening cue. Two trial takes in Aran's English 
 - Tom, on hearing them: "Catrin's cues are perfect, can we have them go live". Her takes at natural speed are filed on all four Welsh
   courses. `resolveVoice` now answers Catrin for these two cues there (rule `welsh-listening-cues`): one rule in the one place voices are
   decided, so a later re-render stays in her voice; the alternative, a per-request exception, would not have held.
+- The learning app plays the ORIGINAL course's cue rows on v2 (`shared/podSourceCourse.ts`: sv2 -> cym_s, nv2 -> cym_n), so the v2 rows are
+  not what a v2 learner hears. Where courses are read from Cloudflare files, both South courses' seed-listening laps take the cues from
+  cym_s's file: it must be republished after the filing, and before South goes to files on production, or those laps lose them.
 - To undo: all eight slots were empty before 2026-12-22 11:21:03Z, so undoing is removing exactly these `course_audio` rows (intro, outro).
   No route removes a filed cue yet; an undo needs a small tool. Before/after evidence and the 1.1x takes: `~/ssi-evidence/ssi-dashboard-v7/docs/audio/welsh-listening-cues-869/`.
   cym_nv2 `04d41359-81d6-45db-9fb0-c4b289a5f2f3`, `9855449f-2205-4722-88a6-b0dd8484cf3d`;
