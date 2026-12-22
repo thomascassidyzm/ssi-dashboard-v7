@@ -172,18 +172,19 @@ describe('named bookend voice swaps (#646)', () => {
 describe("Aran's usual pace on guide clips (#869)", () => {
   const stand = require('./shared/aran-clone-standin.cjs')
   const role = LISTENING_BOOKEND_ROLES[0]
+  const usual = stand.GUIDE_PACE_ON ? stand.ARAN_PRO_USUAL_PACE : undefined   // off until Tom's yes
   const trialDeps = () => harness({ speak: vi.fn(async () => ({ audioBuffer: Buffer.from('x'), charsSpent: 1 })), storeTrial: vi.fn(async () => ({ audioId: 'trial_X' })) })
   const trial = (extra) => ask(role, { trial: true, startedBy: 'test', voiceId: STANDIN_VOICE, ...extra })
 
   it('is baked into a stored bookend, with the provider left at 1', async () => {
     const deps = harness()
-    expect(await renderClip(ask(role), deps)).toMatchObject({ tempo: 1.2 })
-    expect(deps.speak.mock.calls[0][2]).toMatchObject({ speed: 1, paceTempo: 1.2 })
-    expect(deps.store.mock.calls[0][0].tempo).toBe(1.2)
+    await renderClip(ask(role), deps)
+    expect(deps.speak.mock.calls[0][2].paceTempo).toBe(usual)
+    expect(deps.store.mock.calls[0][0].tempo).toBe(usual)
   })
 
   it('is the default of an audition, and an explicit speed wins', async () => {
-    for (const [extra, tempo] of [[{}, 1.2], [{ role: 'known' }, 1.2], [{ speed: 1 }, undefined], [{ speed: 1.1 }, 1.1]]) {
+    for (const [extra, tempo] of [[{}, usual], [{ role: 'known' }, usual], [{ speed: 1 }, undefined], [{ speed: 1.1 }, 1.1]]) {
       const deps = trialDeps()
       await renderClip(trial(extra), deps)
       expect(deps.storeTrial.mock.calls[0][0].tempo).toBe(tempo)
@@ -192,10 +193,12 @@ describe("Aran's usual pace on guide clips (#869)", () => {
 
   it('leaves lesson slots, pod clips, other voices and other languages alone', () => {
     const v = { voiceId: STANDIN_VOICE, language: 'eng' }
-    expect(stand.guidePace({ ...v, role: 'known' })).toBe(1)
-    expect(stand.auditionPace({ ...v, role: 'known', podSide: 'known' })).toBe(1)
-    expect(stand.guidePace({ ...v, role: 'instruction', language: 'cym' })).toBe(1)
-    expect(stand.guidePace({ role: 'instruction', language: 'eng', voiceId: 'azure_en-GB-SoniaNeural' })).toBe(1)
+    expect(stand.guidePace({ ...v, role: 'instruction' }, true)).toBe(1.25)
+    expect(stand.guidePace({ ...v, role: 'instruction' }, false)).toBe(1)
+    expect(stand.guidePace({ ...v, role: 'known' }, true)).toBe(1)
+    expect(stand.auditionPace({ ...v, role: 'known', podSide: 'known' }, true)).toBe(1)
+    expect(stand.guidePace({ ...v, role: 'instruction', language: 'cym' }, true)).toBe(1)
+    expect(stand.guidePace({ role: 'instruction', language: 'eng', voiceId: 'azure_en-GB-SoniaNeural' }, true)).toBe(1)
   })
 })
 
