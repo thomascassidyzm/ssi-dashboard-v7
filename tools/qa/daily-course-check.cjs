@@ -27,6 +27,9 @@
  *     target1 and target2, and the course must have running-order seeds — the lines that booth reads.
  *     ("Has lines" is read as: cast entry present + seeds in running order. The booth's per-voice line
  *     count lives behind GET routes that log an artist arrival, so it is deliberately not called.)
+ *   - NO RUNNING-ORDER SEEDS is a problem unless every line in all three roles already has its clip, by the same
+ *     count (cs #123·BC: nothing is left to record). Then it is the NOTE "no booth lines; no recordings missing".
+ *     Any clip missing, a role with no lines, or a count that cannot be read: still a problem.
  *   - PRACTICE-PHRASE CENSUS HOOK: censusHook() below. #822·AS's paid-course census had not landed as a
  *     command when this was written; wire it there so one daily check covers both.
  */
@@ -99,15 +102,36 @@ async function recordingsByRole(pg, courseCode) {
   }
 }
 
+/** recordingsByRole, or null when it cannot be read: callers then report the problem, never the note. */
+async function readRecordings(pg, courseCode) {
+  try { return await recordingsByRole(pg, courseCode) } catch (e) {
+    console.error(`${courseCode}: recordings could not be counted: ${e.message}`)
+    return null
+  }
+}
+
+/** What one role's count says when it is not complete; null when every line has its clip. Pure. */
+function roleGap(role, counts) {
+  if (!counts) return `${role}: recordings could not be counted`
+  const { total, missing } = counts[role]
+  if (!total) return `${role}: the course has no lines yet`
+  return missing === 0 ? null : `${role}: ${missing} of ${total} recordings missing`
+}
+
+/** A human-voiced course with no running-order seeds: { fail } or { note }. Pure. */
+function noBoothLines(courseCode, counts) {
+  const gaps = SLOTS.map((r) => roleGap(r, counts)).filter(Boolean)
+  return gaps.length
+    ? { fail: `${courseCode}: booths have no lines (no running-order seeds; ${counts ? gaps.join('; ') : 'recordings could not be counted'})` }
+    : { note: `${courseCode}: no booth lines; no recordings missing` }
+}
+
 /** Unnamed roles against their recordings: a problem string (or null) and a note string (or null). Pure. */
 function unnamedVoiceLines(courseCode, roles, counts) {
-  const gaps = roles.filter((r) => !counts[r].total || counts[r].missing)
+  const gaps = roles.filter((r) => roleGap(r, counts))
   const filled = roles.filter((r) => !gaps.includes(r))
-  const say = (r) => (counts[r].total
-    ? `${r}: ${counts[r].missing} of ${counts[r].total} recordings missing`
-    : `${r}: the course has no lines yet`)
   return {
-    fail: gaps.length ? `${courseCode}: no voice named for ${gaps.join(', ')} (${gaps.map(say).join('; ')})` : null,
+    fail: gaps.length ? `${courseCode}: no voice named for ${gaps.join(', ')} (${gaps.map((r) => roleGap(r, counts)).join('; ')})` : null,
     note: filled.length ? `${courseCode}: ${filled.join(', ')} voice not named; no recordings missing` : null,
   }
 }
@@ -138,14 +162,18 @@ async function main() {
       const stored = (c.voice_config && c.voice_config.voices) || {}
       const missing = SLOTS.filter((r) => !String((stored[r] || {}).voiceId || '').trim() && !booth[r])
       if (missing.length) {
-        const { fail, note } = unnamedVoiceLines(c.course_code, missing, await recordingsByRole(pg, c.course_code))
+        const { fail, note } = unnamedVoiceLines(c.course_code, missing, await readRecordings(pg, c.course_code))
         if (fail) fails.push(fail)
         if (note) notes.push(note)
       }
       if (HUMAN_VOICE_TARGET_LANGS.has(tl)) {
         const noBooth = ['target1', 'target2'].filter((r) => !booth[r] && !missing.includes(r))
         if (noBooth.length) fails.push(`${c.course_code}: no booth voice for ${noBooth.join(', ')}`)
-        if (!seedsIn.get(c.course_code)) fails.push(`${c.course_code}: booths have no lines (no running-order seeds)`)
+        if (!seedsIn.get(c.course_code)) {
+          const { fail, note } = noBoothLines(c.course_code, await readRecordings(pg, c.course_code))
+          if (fail) fails.push(fail)
+          if (note) notes.push(note)
+        }
       }
     }
     fails.push(...(await censusHook(pg, courses)))
