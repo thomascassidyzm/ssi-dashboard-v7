@@ -101,7 +101,7 @@ describe('welcome through the one route', () => {
     await expect(renderClip(req({ courseCode: 'zho_for_gle' }), d)).rejects.toMatchObject({ code: 'NO_WELCOME_SCRIPT', status: 404 })
     expect(calls.resolve).toHaveLength(0)
   })
-  it('a welcome takes no legoId or trial; every other role still needs text', async () => {
+  it('a welcome takes no legoId; every other role still needs text', async () => {
     const { deps: d } = deps()
     await expect(renderClip(req({ legoId: 'S0001L01' }), d)).rejects.toMatchObject({ code: 'SHARED_ROLE_ALONE' })
     await expect(renderClip(req({ role: 'target1' }), d)).rejects.toThrow(/missing required field\(s\): text/)

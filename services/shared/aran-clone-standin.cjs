@@ -182,6 +182,33 @@ function isAranProKnownSlot({ courseCode, course, role, language } = {}) {
 const ARAN_PRO_KNOWN_PACE = 1.1
 
 /**
+ * THIS VOICE'S USUAL MULTIPLIER, BAKED IN WHERE THE PLAYER CANNOT ADD IT (cs #869).
+ *
+ * RULING, Tom 2026-12-22, on two listening cues rendered at 1.0: "Aran's Pro voice has a speed multiplier on it usually, these
+ * are too slow for known language instructions". The usual multiplier is 1.2 (Tom 2026-11-24) and it lives in the learning app
+ * (packages/core/src/script/voicePace.ts VOICE_RATES), which applies it per clip by the clip's voice. The app reads bookends,
+ * welcomes, instructions and encouragements WITHOUT their voice and plays them at 1.0, so those files must carry the 1.2 themselves.
+ * Lesson slots and pod lines do not: the app adds their pace, and a baked 1.2 would stack. If the app ever starts pacing guide
+ * clips by voice, this has to move with it.
+ */
+const ARAN_PRO_USUAL_PACE = 1.2
+const GUIDE_ROLES = Object.freeze(['welcome', 'encouragement', 'instruction', ...require('./listening-bookend-roles.cjs').LISTENING_BOOKEND_ROLES])
+
+/** The tempo to bake into a stored guide clip: the usual pace for this voice speaking English, else 1. */
+function guidePace({ role, voiceId, language } = {}) {
+  return GUIDE_ROLES.includes(role) && isStandInVoice(voiceId) && isEnglish(language) ? ARAN_PRO_USUAL_PACE : 1
+}
+
+/**
+ * The tempo of an AUDITION that names none: a trial is heard outside the app, so an English guide or known line in this voice is
+ * played as a learner would hear it. A pod clip (podSide) is not an audition; it keeps STANDIN_POD_PACE.
+ */
+function auditionPace({ role, voiceId, language, podSide } = {}) {
+  if (podSide) return 1
+  return role === 'known' && isStandInVoice(voiceId) && isEnglish(language) ? ARAN_PRO_USUAL_PACE : guidePace({ role, voiceId, language })
+}
+
+/**
  * THE HEALTH POD'S ENGLISH, IN TWO CLONES, UNTIL THE BOOTH TAKES REPLACE THEM (job #334·AN).
  *
  * RULING, Aran (Welsh methodology lead) 2026-12-01 ~16:10Z, "Y" to: "Fill the health English with the clones now (Catrin's for
@@ -268,6 +295,9 @@ module.exports = {
   ARAN_PRO_KNOWN_COURSES,
   ARAN_PRO_KNOWN_RULING,
   ARAN_PRO_KNOWN_PACE,
+  ARAN_PRO_USUAL_PACE,
+  guidePace,
+  auditionPace,
   isAranProKnownSlot,
   RULING,
   isCloneStandInCourse,

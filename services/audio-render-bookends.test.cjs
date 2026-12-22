@@ -110,10 +110,10 @@ describe.each(LISTENING_BOOKEND_ROLES)('%s through the one audio route', (role) 
     expect(deps.store).not.toHaveBeenCalled()
   })
 
-  it('requires words and refuses LEGO, trial or pod-speaker variants', async () => {
+  it('requires words and refuses LEGO, pod-piece or pod-speaker variants', async () => {
     const deps = harness()
     await expect(renderClip(ask(role, { text: '' }), deps)).rejects.toThrow(/text/)
-    for (const extra of [{ legoId: 'S0001L01' }, { trial: true }, { podSentenceId: 'P1' }]) {
+    for (const extra of [{ legoId: 'S0001L01' }, { trial: true, startedBy: 'test', podSide: 'known' }, { podSentenceId: 'P1' }]) {
       await expect(renderClip(ask(role, extra), deps)).rejects.toMatchObject({ code: 'SHARED_ROLE_ALONE' })
     }
     expect(deps.resolve).not.toHaveBeenCalled()
@@ -166,5 +166,77 @@ describe('named bookend voice swaps (#646)', () => {
       expect(deps.speak.mock.calls[0][2].door).toMatchObject({ individual: false, namedVoiceSwap: true, slotRole: role })
       expect(deps.replace).not.toHaveBeenCalled()
     } finally { grants.useRerecordStore(null) }
+  })
+})
+
+describe("Aran's usual pace on guide clips (#869)", () => {
+  const stand = require('./shared/aran-clone-standin.cjs')
+  const role = LISTENING_BOOKEND_ROLES[0]
+  const trialDeps = () => harness({ speak: vi.fn(async () => ({ audioBuffer: Buffer.from('x'), charsSpent: 1 })), storeTrial: vi.fn(async () => ({ audioId: 'trial_X' })) })
+  const trial = (extra) => ask(role, { trial: true, startedBy: 'test', voiceId: STANDIN_VOICE, ...extra })
+
+  it('is baked into a stored bookend, with the provider left at 1', async () => {
+    const deps = harness()
+    expect(await renderClip(ask(role), deps)).toMatchObject({ tempo: 1.2 })
+    expect(deps.speak.mock.calls[0][2]).toMatchObject({ speed: 1, paceTempo: 1.2 })
+    expect(deps.store.mock.calls[0][0].tempo).toBe(1.2)
+  })
+
+  it('is the default of an audition, and an explicit speed wins', async () => {
+    for (const [extra, tempo] of [[{}, 1.2], [{ role: 'known' }, 1.2], [{ speed: 1 }, undefined], [{ speed: 1.1 }, 1.1]]) {
+      const deps = trialDeps()
+      await renderClip(trial(extra), deps)
+      expect(deps.storeTrial.mock.calls[0][0].tempo).toBe(tempo)
+    }
+  })
+
+  it('leaves lesson slots, pod clips, other voices and other languages alone', () => {
+    const v = { voiceId: STANDIN_VOICE, language: 'eng' }
+    expect(stand.guidePace({ ...v, role: 'known' })).toBe(1)
+    expect(stand.auditionPace({ ...v, role: 'known', podSide: 'known' })).toBe(1)
+    expect(stand.guidePace({ ...v, role: 'instruction', language: 'cym' })).toBe(1)
+    expect(stand.guidePace({ role: 'instruction', language: 'eng', voiceId: 'azure_en-GB-SoniaNeural' })).toBe(1)
+  })
+})
+
+describe('filing the takes Tom heard on the Welsh courses (#869)', () => {
+  const entry = require('./shared/adopt-exception-welsh-listening-cues-869.json')
+  const adoptReq = (clip, courseCode, extra = {}) => ({ courseCode, role: clip.role, text: clip.text, adoptS3Key: clip.key, purpose: '#869', requestedBy: 'test', ...extra })
+  const adopting = (over = {}) => harness({ adopt: vi.fn(async (x) => x.dryRun ? { s3Key: null } : { audioId: 'NEW', s3Key: 'mastered/NEW.mp3' }), ...over })
+
+  it('names one take per role, for the four Welsh courses in the Aran voice', () => {
+    expect(entry.clips.map(c => c.role)).toEqual([...LISTENING_BOOKEND_ROLES])
+    expect(entry.courseCodes).toEqual(codes)
+    expect(entry.voiceId).toBe(STANDIN_VOICE)
+  })
+
+  it.each(codes)('dry-runs both takes on %s without speaking', async (courseCode) => {
+    for (const clip of entry.clips) {
+      const deps = adopting()
+      expect(await renderClip(adoptReq(clip, courseCode, { dryRun: true }), deps)).toMatchObject({ source: 'would-adopt', charsSpent: 0 })
+      expect(deps.speak).not.toHaveBeenCalled()
+    }
+  })
+
+  it('files nothing until approved, then files, and never a second cue on a course that has one', async () => {
+    const [clip] = entry.clips
+    const was = entry.approved
+    try {
+      entry.approved = null
+      const waiting = adopting()
+      await expect(renderClip(adoptReq(clip, codes[0]), waiting)).rejects.toMatchObject({ code: 'ADOPT_EXCEPTION_MISMATCH' })
+      expect(waiting.adopt).not.toHaveBeenCalled()
+      entry.approved = 'test'
+      expect(await renderClip(adoptReq(clip, codes[0]), adopting())).toMatchObject({ source: 'adopted', audioId: 'NEW' })
+      const held = adopting({ courseBookend: vi.fn(async () => ({ audioId: 'OLD' })) })
+      expect(await renderClip(adoptReq(clip, codes[0]), held)).toMatchObject({ existing: true, audioId: 'OLD' })
+      expect(held.adopt).not.toHaveBeenCalled()
+    } finally { entry.approved = was }
+  })
+
+  it('refuses another course or the other role', async () => {
+    const [clip] = entry.clips
+    await expect(renderClip(adoptReq(clip, 'fra_for_eng', { dryRun: true }), adopting())).rejects.toMatchObject({ code: 'ADOPT_EXCEPTION_MISMATCH' })
+    await expect(renderClip(adoptReq(clip, codes[0], { dryRun: true, role: LISTENING_BOOKEND_ROLES[1] }), adopting())).rejects.toMatchObject({ code: 'ADOPT_EXCEPTION_MISMATCH' })
   })
 })

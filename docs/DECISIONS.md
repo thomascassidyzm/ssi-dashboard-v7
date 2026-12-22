@@ -4,6 +4,17 @@ loss is no reason to hold a clip. Bulk linking is on, dialogues included: one wh
 fixed spans inside those clips. Undo: every linked item in `queue.json` has `fromKey` (old) and `resultKey` (new), and
 `POST /api/audio/repair/<course>/<clip>/revert` puts the old file back.
 
+## 2026-12-22 — Welsh listening cues in Aran's voice: file the takes Tom hears, only after his yes (cs #869)
+The Welsh courses have neither listening cue. Two trial takes in Aran's English clone use the other courses' established lines.
+- On a yes, those same takes are filed (`adopt-exception-welsh-listening-cues-869.json`); a fresh render would be a different
+  performance. `approved: null` there refuses a real filing until someone records Tom's yes; dry runs answer.
+- A course that already has a cue keeps it. `tools/audio/file-welsh-listening-cues.cjs` files all eight, dry by default.
+- The first takes were too slow (Tom: "Aran's Pro voice has a speed multiplier on it usually"). The usual 1.2 is added by the learning
+  app per clip voice, and the app reads guide clips (cues, welcomes, instructions, encouragements) without their voice. Popty now
+  bakes 1.2 into those (`guidePace`); lesson and pod clips stay as they were, or the pace would stack. Auditions with no speed play at
+  1.2 too, and a re-record is paced like a first render. Cartesia ignores native speed on this clone, so it is a pitch-kept tempo.
+- course_audio is shared by staging and production, so filing reaches learners on the released courses.
+
 ## 2026-12-22 — Resemble: one queue inside Popty, on hetzner-1, day and night (cs #621)
 Tom approved every Dan and Eleri recording for Resemble; the watson-1 nightly client had finished 2 takes since 11 Dec because
 Popty moved to a machine without the enhancer. Now `human-enhancement-runner.cjs` (in Popty's own process) is the only queue,

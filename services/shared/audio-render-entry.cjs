@@ -155,7 +155,7 @@ function validate(input) {
   if (out.approval && !renderApproverOf(out.approval)) throw new RenderRequestError(APPROVAL_SHAPE, 400, 'BAD_APPROVAL')
   if (out.sequence != null && (out.role !== 'instruction' || !Number.isInteger(out.sequence) || out.sequence < 0)) throw new RenderRequestError('sequence is a non-negative integer, for an instruction only', 400, 'BAD_SEQUENCE')
   if (out.text == null && (out.trial || out.adoptS3Key || out.replaceAudioId)) throw new RenderRequestError('trial, adoptS3Key and replaceAudioId name the words — send text', 400, 'TEXT_REQUIRED')
-  if (isSharedRole(out.role) && (out.trial || out.legoId)) throw new RenderRequestError(`a ${out.role} is no LEGO's and no trial's — legoId and trial do not apply`, 400, 'SHARED_ROLE_ALONE')
+  if (isSharedRole(out.role) && (out.legoId || out.podSide)) throw new RenderRequestError(`a ${out.role} is no LEGO's and no pod's — legoId and podSide do not apply`, 400, 'SHARED_ROLE_ALONE')
   if (isListeningBookend(out.role) && out.podSentenceId) throw new RenderRequestError('a listening bookend uses the course known voice, not a pod speaker — podSentenceId does not apply', 400, 'SHARED_ROLE_ALONE')
   if (LANGUAGE_SHARED_ROLES.includes(out.role) && (out.replaceAudioId || out.adoptS3Key)) throw new RenderRequestError(`a ${out.role} lives in shared_audio — replaceAudioId and adoptS3Key file course_audio rows`, 400, 'SHARED_ROLE_ALONE')
   if (out.adoptS3Key) {
@@ -240,6 +240,9 @@ async function bindPresentation(req, result, deps) {
  */
 function standInPace(req, r) {
   if (r.provider !== 'cartesia' || !standIn.isStandInVoice(r.voiceId)) return {}
+  // Bookends, welcomes, instructions, encouragements: the app plays them at 1.0, so the usual pace is baked in (Tom 2026-12-22, cs #869).
+  const guide = standIn.guidePace({ role: req.role, voiceId: r.voiceId, language: r.language })
+  if (guide !== 1) return { speed: 1, paceTempo: guide }
   // A Welsh pod line's English in the stand-in voice: the one pod pace (aran-clone-standin.cjs STANDIN_POD_PACE, Tom 2026-11-08).
   if (req.podSentenceId && req.role === 'known') {
     const podPace = standIn.standInPodPace({ courseCode: req.courseCode, voiceId: r.voiceId })
@@ -425,7 +428,8 @@ async function renderShared(req, deps) {
   }
 
   // 2 + 3. the door → guard → one provider attempt. slotRole is the shared role itself: the voicing policy governs slots only.
-  const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: req.voiceBound, slotRole: req.role, job: req.job, approval: req.approval } }
+  const cfg = { ...r.providerConfig, ...standInPace(req, r), door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: req.voiceBound, slotRole: req.role, job: req.job, approval: req.approval } }
+  const tempo = cfg.paceTempo ? { tempo: cfg.paceTempo } : {}
   const out = await deps.speak(req.text, r.provider, cfg, 1)
   if (req.dryRun) return { ok: true, source: out.existingClip ? 'library' : 'would-render', dryRun: true, wouldSpendChars: out.wouldSpendChars || 0, charsSpent: 0, voiceId: r.voiceId, language: r.language, ...echo(), ...said }
   if (out.existingClip && !shared) {
@@ -434,9 +438,9 @@ async function renderShared(req, deps) {
   }
   // 4. write back. A guide line the door found in the clip library is filed on that clip's own object: nothing re-uploaded.
   const stored = shared
-    ? await deps.storeShared({ ...ident, sequence: req.sequence, ...(out.existingClip && out.existingClip.s3_key ? { s3Key: out.existingClip.s3_key, durationMs: out.existingClip.duration_ms || null } : { audioBuffer: out.audioBuffer }) })
-    : await deps.store({ ...ident, audioBuffer: out.audioBuffer, wordBoundaries: out.wordBoundaries, wordTimings: out.wordTimings || null })
-  return { ok: true, source: out.existingClip ? 'library' : 'rendered', charsSpent: out.charsSpent, voiceId: r.voiceId, ...stored, ...echo(), ...said }
+    ? await deps.storeShared({ ...ident, sequence: req.sequence, ...(out.existingClip && out.existingClip.s3_key ? { s3Key: out.existingClip.s3_key, durationMs: out.existingClip.duration_ms || null } : { audioBuffer: out.audioBuffer, ...tempo }) })
+    : await deps.store({ ...ident, audioBuffer: out.audioBuffer, wordBoundaries: out.wordBoundaries, wordTimings: out.wordTimings || null, ...tempo })
+  return { ok: true, source: out.existingClip ? 'library' : 'rendered', charsSpent: out.charsSpent, voiceId: r.voiceId, ...stored, ...(out.existingClip ? {} : tempo), ...echo(), ...said }
 }
 
 /**
@@ -455,6 +459,12 @@ async function adoptPaid(req, deps) {
   if (ex) {
     const why = adoptException.mismatch(ex, { ...req, voiceId: r.voiceId })
     if (why) throw new RenderRequestError(`${req.adoptS3Key} is adoptable only under ${ex.ruling}: ${why}`, 400, 'ADOPT_EXCEPTION_MISMATCH')
+    // One listening bookend per course and role: a course that already has one keeps it (so a repeated run files nothing twice).
+    if (isListeningBookend(req.role)) {
+      if (!deps.courseBookend) throw new RenderRequestError('this service cannot look up course listening bookends', 501, 'NO_BOOKEND_LOOKUP')
+      const has = await deps.courseBookend(req.courseCode, req.role)
+      if (has) return { ok: true, source: 'library', existing: true, ...(req.dryRun ? { dryRun: true } : {}), ...has, ...echo }
+    }
     const adopted = await deps.adopt({ ...ident, s3Key: req.adoptS3Key, dryRun: req.dryRun, exception: ex })
     if (req.dryRun) return { ok: true, source: 'would-adopt', dryRun: true, exception: ex.ruling, ...adopted, ...echo }
     return bindPresentation(req, { ok: true, source: 'adopted', exception: ex.ruling, ...adopted, ...echo }, deps)
@@ -472,13 +482,18 @@ async function adoptPaid(req, deps) {
  */
 async function trialRender(req, deps) {
   trialMode.assertTrialOpen(deps.now ? deps.now() : new Date())
-  const r = await deps.resolve(req)
+  const r = await deps.resolve({ ...req, role: voiceSlotFor(req.role) })
   // A WELSH POD ENGLISH PIECE in the stand-in voice (podSide 'known', no speed asked) is played at the pod pace — Tom
   // 2026-11-08, "which needs speeding up" (aran-clone-standin.cjs STANDIN_POD_PACE). It rides the explicit-speed path below,
   // so the library (keyed on text + voice, not tempo) does not answer it with an unpaced clip.
   if (req.podSide === 'known' && req.speed == null && !req.paces) {
     const podPace = standIn.standInPodPace({ courseCode: req.courseCode, voiceId: r.voiceId })
     if (podPace !== 1) req = { ...req, speed: podPace }
+  }
+  // An audition in this voice that names no speed is played at the pace a learner hears it (Tom 2026-12-22, cs #869).
+  if (req.speed == null && !req.paces && r.provider === 'cartesia') {
+    const pace = standIn.auditionPace({ role: req.role, voiceId: r.voiceId, language: r.language, podSide: req.podSide })
+    if (pace !== 1) req = { ...req, speed: pace }
   }
   const ident = { ...req, language: r.language, voiceId: r.voiceId }
   // An EXPLICIT speed (1 included: the voice's own settings.speed may be 0.8) is a different recording of the same words, so the
@@ -607,7 +622,8 @@ async function rerecord(req, deps) {
   // recorded as the cast voice, and later passes never treat it as the old one.
   // voiceBound + replacing: the door can only answer with a same-voice clip other than the one being replaced.
   // forceRerecord: this IS a re-record whatever words are spoken (spokenText) — one named clip is an INDIVIDUAL re-record, always allowed (Tom 2026-10-16); the permission gate is for batch runs.
-  const cfg = { ...r.providerConfig, door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: true, replacing: [row.id, row.s3_key], forceRerecord: true, individual: !voiceGrant, namedVoiceSwap: !!voiceGrant, slotRole: req.role, job: req.job, podLine: !!req.podSentenceId } }
+  // A re-record is paced like the first render of its slot, so it never comes back slower than the clip it replaces.
+  const cfg = { ...r.providerConfig, ...standInPace(req, r), door: { ...(r.providerConfig.door || {}), courseCode: req.courseCode, language: r.language, dryRun: req.dryRun, voiceBound: true, replacing: [row.id, row.s3_key], forceRerecord: true, individual: !voiceGrant, namedVoiceSwap: !!voiceGrant, slotRole: req.role, job: req.job, podLine: !!req.podSentenceId } }
   if (req.prepareReplacement) cfg.door.skipLibrary = true
   // podLine (job #776): a re-record of a POD line is voiced by the pod's cast for its speaker (deps.resolve checked it against the
   // line, podSentenceId), exactly as a fresh pod render is (podLine above) — never by the course-slot english-known rule. Without
@@ -619,7 +635,7 @@ async function rerecord(req, deps) {
   if (req.dryRun) return { ok: true, source: out.existingClip ? 'library' : 'would-render', dryRun: true, wouldSpendChars: out.wouldSpendChars || 0, charsSpent: 0, ...echo }
   const swapped = out.existingClip
     ? await deps.replace({ ...ident, replaceAudioId: row.id, spokenVerdict, s3Key: out.existingClip.s3_key, wordBoundaries: out.wordBoundaries || null, wordTimings: out.wordTimings || null })   // the row now points at the library clip's bytes, so it takes that clip's timings with it
-    : await deps.replace({ ...ident, replaceAudioId: row.id, expectedS3Key: row.s3_key, spokenVerdict, audioBuffer: out.audioBuffer, wordBoundaries: out.wordBoundaries, wordTimings: out.wordTimings || null })
+    : await deps.replace({ ...ident, replaceAudioId: row.id, expectedS3Key: row.s3_key, spokenVerdict, audioBuffer: out.audioBuffer, wordBoundaries: out.wordBoundaries, wordTimings: out.wordTimings || null, ...(cfg.paceTempo ? { tempo: cfg.paceTempo } : {}) })
   return { ok: true, source: out.existingClip ? 'library' : 'rendered', charsSpent: out.charsSpent, ...swapped, ...echo }
 }
 

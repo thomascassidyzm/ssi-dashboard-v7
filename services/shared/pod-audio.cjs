@@ -26,6 +26,7 @@
  */
 const { normalizeForAudio } = require('./text-normalize.cjs')
 const { canonicalLanguage, canonicalVoiceId } = require('./clip-identity.cjs')
+const standIn = require('./aran-clone-standin.cjs')
 
 /** The course_audio roles that hold pod-only clips. Never linked into a seed, LEGO or practice-phrase slot. */
 const POD_ONLY_ROLES = Object.freeze(['pod_atom', 'pod_fine_known'])
@@ -60,6 +61,10 @@ function validateClip(c, course) {
   if (missing.length) throw new PodAudioRefusal('MISSING', `missing ${missing.join(', ')} — a pod clip names its trial id, words, voice and side`)
   const role = POD_ROLE_FOR_SIDE[c.side]
   if (!role) throw new PodAudioRefusal('BAD_SIDE', `side must be target or known, not ${c.side}`)
+  // An audition of Aran's English clone has its usual pace baked in; the app adds that pace to pod clips itself (cs #869).
+  if (c.side === 'known' && standIn.isStandInVoice(c.voiceId) && new RegExp(`_x${Math.round(standIn.ARAN_PRO_USUAL_PACE * 100)}$`).test(c.trialId)) {
+    throw new PodAudioRefusal('PACED_AUDITION', `${c.trialId} is a paced audition — the app would speed it up twice; render the pod clip with podSide`)
+  }
   let language, voiceId
   try {
     language = canonicalLanguage(c.side === 'known' ? course.known_lang : course.target_lang)

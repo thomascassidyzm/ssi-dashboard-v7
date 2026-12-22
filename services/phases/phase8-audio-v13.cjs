@@ -5735,9 +5735,10 @@ function sharedAudioDeps() {
       const row = (data || [])[0]
       return row ? { audioId: row.id, s3Key: row.s3_key, voiceId: row.voice_id, durationMs: row.duration_ms, sequence: row.sequence } : null
     },
-    storeShared: async ({ text, language, role, voiceId, audioBuffer, s3Key: existingKey, durationMs: existingMs, sequence }) => {
+    storeShared: async ({ text, language, role, voiceId, audioBuffer, s3Key: existingKey, durationMs: existingMs, sequence, tempo }) => {
       let s3Key = existingKey, durationMs = existingMs || null
       if (!s3Key) {
+        ;({ audioBuffer } = await applyPaceTempo(audioBuffer, null, tempo))
         const m = await masterAudio(audioBuffer, text, await voiceConfigService.masteringOptsFor(voiceId))
         durationMs = m.durationMs
         s3Key = `mastered/${uuidv4().toUpperCase()}.mp3`
@@ -5996,11 +5997,12 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         return data
       },
       // Make before break: new object uploaded and HEADed alive BEFORE the row points at it; the old object is retained.
-      replace: async ({ replaceAudioId, courseCode, role, text, spokenText, language, voiceId, s3Key, audioBuffer, wordBoundaries, wordTimings, requestedBy, purpose, spokenVerdict, prepareReplacement, expectedS3Key }) => {
+      replace: async ({ replaceAudioId, courseCode, role, text, spokenText, language, voiceId, s3Key, audioBuffer, wordBoundaries, wordTimings, requestedBy, purpose, spokenVerdict, prepareReplacement, expectedS3Key, tempo }) => {
         trialMode.assertNotTrial(replaceAudioId, s3Key)
         let newKey = s3Key, durationMs = null, mastered = null
         const said = spokenText || text
         if (!newKey) {
+          ;({ audioBuffer, wordTimings } = await applyPaceTempo(audioBuffer, wordTimings, tempo))
           // A re-record starts like its neighbours (cs #220·AO): padded up to the house lead-in, its timings moved with it.
           const m = await masterAudio(audioBuffer, said, { ...(await voiceConfigService.masteringOptsFor(voiceId)), leadInMs: audioProcessor.RERECORD_LEAD_IN_MS })
           mastered = m
