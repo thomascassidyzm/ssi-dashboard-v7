@@ -288,7 +288,7 @@ function selectProvider(input = {}, opts = {}) {
   // course, in any voice — except nv2/sv2, which keep Aran's one-voice stand-in rule. isHumanVoiceLang still refuses a
   // Welsh language outright below, whatever the role says.
   const standIn = !!courseCode && isHumanVoiceCourse(courseCode) && !isHumanVoiceSlotBlocked({ courseCode, role: input.role, language })
-    && (aranCloneStandIn.isCloneStandInCourse(courseCode) ? aranCloneStandIn.isStandInVoice(voiceId) : isWelshEnglishKnownSlot({ courseCode, role: input.role, language }))
+    && (aranCloneStandIn.isCloneStandInCourse(courseCode) ? (aranCloneStandIn.isStandInVoice(voiceId) || aranCloneStandIn.isCatrinCueSlot({ courseCode, role: input.role, language, voiceId })) : isWelshEnglishKnownSlot({ courseCode, role: input.role, language }))
   const aranIntro = isWelshAranPresentationSlot({ courseCode, role: input.role, language })
     && String(voiceId || '').replace(/^cartesia_/, '') === aranCloneStandIn.ARAN_ENGLISH_PRO_CLONE.replace(/^cartesia_/, '')
   if ((isHumanVoiceCourse(courseCode) && !standIn && !aranIntro) || isHumanVoiceLang(language)) {

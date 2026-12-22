@@ -14,6 +14,8 @@ The Welsh courses have neither listening cue. Two trial takes in Aran's English 
   plays without a voice rate: `GUIDE_PACE_ON` in `aran-clone-standin.cjs`, off until then. Lesson and pod clips are excluded, because the
   app paces those itself. A re-record now takes the pace of a first render of its slot.
 - course_audio is shared by staging and production, so filing reaches learners on the released courses.
+- Later the same day Tom dropped Aran's takes ("too deliberate and too 'Welsh'") and asked to try Catrin's voice. Her English clone may now
+  speak these two cues on nv2/sv2 (`isCatrinCueSlot`); lesson slots keep one voice. Nothing is filed, and the 1.25 default stays off.
 
 ## 2026-12-22 — Resemble: one queue inside Popty, on hetzner-1, day and night (cs #621)
 Tom approved every Dan and Eleri recording for Resemble; the watson-1 nightly client had finished 2 takes since 11 Dec because

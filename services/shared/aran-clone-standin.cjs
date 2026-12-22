@@ -244,6 +244,18 @@ const POD_STANDIN_PODS = Object.freeze(['cym_n_for_eng:health', 'cym_n_for_eng:p
 const POD_STANDIN_RULING = 'Aran 2026-12-01 Y ("Fill the health English with the clones now (Catrin\'s for Siân, yours for the rest)"), job #334·AN; pair = Aran PRO + Catrin clone (Tom, human-voice-courses.cjs)'
 const POD_STANDIN_VOICE = Object.freeze({ m: STANDIN_VOICE, f: CATRIN_ENGLISH_CLONE })
 
+/**
+ * CATRIN'S CLONE ON THE TWO LISTENING CUES OF nv2/sv2 (cs #869). Tom 2026-12-22, having dropped Aran's takes: "can we try Catrin's
+ * voice for the listening - Aran's Pro voice sounds too deliberate and too 'Welsh'". The 2026-11-08 ruling already opens the English
+ * side of every cym_* course to clones; nv2/sv2 alone were held to Aran's one voice by the provider ladder, and that is all this
+ * widens: these two courses, the two bookend roles, stated English, this one voice. Lesson slots keep the one-voice rule. It lets a
+ * take be MADE for his ear; it files nothing (resolveVoice still answers for a filed cue).
+ */
+function isCatrinCueSlot({ courseCode, role, language, voiceId } = {}) {
+  return isCloneStandInCourse(courseCode) && require('./listening-bookend-roles.cjs').isListeningBookend(role)
+    && isEnglish(language) && !!voiceId && bare(voiceId) === bare(CATRIN_ENGLISH_CLONE)
+}
+
 /** Is this pod one whose English known side the two clones stand in on? */
 function isPodStandInPod(podId) { return POD_STANDIN_PODS.includes(String(podId || '')) }
 
@@ -309,6 +321,7 @@ module.exports = {
   STANDIN_VOICE,
   isReplaceableStandIn,
   CATRIN_ENGLISH_CLONE,
+  isCatrinCueSlot,
   POD_STANDIN_PODS,
   POD_STANDIN_RULING,
   POD_STANDIN_VOICE,
