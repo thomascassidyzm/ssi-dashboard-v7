@@ -455,6 +455,12 @@ async function adoptPaid(req, deps) {
   if (ex) {
     const why = adoptException.mismatch(ex, { ...req, voiceId: r.voiceId })
     if (why) throw new RenderRequestError(`${req.adoptS3Key} is adoptable only under ${ex.ruling}: ${why}`, 400, 'ADOPT_EXCEPTION_MISMATCH')
+    // One listening bookend per course and role: a course that already has one keeps it (so a repeated run files nothing twice).
+    if (isListeningBookend(req.role)) {
+      if (!deps.courseBookend) throw new RenderRequestError('this service cannot look up course listening bookends', 501, 'NO_BOOKEND_LOOKUP')
+      const has = await deps.courseBookend(req.courseCode, req.role)
+      if (has) return { ok: true, source: 'library', existing: true, ...(req.dryRun ? { dryRun: true } : {}), ...has, ...echo }
+    }
     const adopted = await deps.adopt({ ...ident, s3Key: req.adoptS3Key, dryRun: req.dryRun, exception: ex })
     if (req.dryRun) return { ok: true, source: 'would-adopt', dryRun: true, exception: ex.ruling, ...adopted, ...echo }
     return bindPresentation(req, { ok: true, source: 'adopted', exception: ex.ruling, ...adopted, ...echo }, deps)

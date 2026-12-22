@@ -168,3 +168,45 @@ describe('named bookend voice swaps (#646)', () => {
     } finally { grants.useRerecordStore(null) }
   })
 })
+
+describe('filing the takes Tom heard on the Welsh courses (#869)', () => {
+  const entry = require('./shared/adopt-exception-welsh-listening-cues-869.json')
+  const adoptReq = (clip, courseCode, extra = {}) => ({ courseCode, role: clip.role, text: clip.text, adoptS3Key: clip.key, purpose: '#869', requestedBy: 'test', ...extra })
+  const adopting = (over = {}) => harness({ adopt: vi.fn(async (x) => x.dryRun ? { s3Key: null } : { audioId: 'NEW', s3Key: 'mastered/NEW.mp3' }), ...over })
+
+  it('names one take per role, for the four Welsh courses in the Aran voice', () => {
+    expect(entry.clips.map(c => c.role)).toEqual([...LISTENING_BOOKEND_ROLES])
+    expect(entry.courseCodes).toEqual(codes)
+    expect(entry.voiceId).toBe(STANDIN_VOICE)
+  })
+
+  it.each(codes)('dry-runs both takes on %s without speaking', async (courseCode) => {
+    for (const clip of entry.clips) {
+      const deps = adopting()
+      expect(await renderClip(adoptReq(clip, courseCode, { dryRun: true }), deps)).toMatchObject({ source: 'would-adopt', charsSpent: 0 })
+      expect(deps.speak).not.toHaveBeenCalled()
+    }
+  })
+
+  it('files nothing until approved, then files, and never a second cue on a course that has one', async () => {
+    const [clip] = entry.clips
+    const was = entry.approved
+    try {
+      entry.approved = null
+      const waiting = adopting()
+      await expect(renderClip(adoptReq(clip, codes[0]), waiting)).rejects.toMatchObject({ code: 'ADOPT_EXCEPTION_MISMATCH' })
+      expect(waiting.adopt).not.toHaveBeenCalled()
+      entry.approved = 'test'
+      expect(await renderClip(adoptReq(clip, codes[0]), adopting())).toMatchObject({ source: 'adopted', audioId: 'NEW' })
+      const held = adopting({ courseBookend: vi.fn(async () => ({ audioId: 'OLD' })) })
+      expect(await renderClip(adoptReq(clip, codes[0]), held)).toMatchObject({ existing: true, audioId: 'OLD' })
+      expect(held.adopt).not.toHaveBeenCalled()
+    } finally { entry.approved = was }
+  })
+
+  it('refuses another course or the other role', async () => {
+    const [clip] = entry.clips
+    await expect(renderClip(adoptReq(clip, 'fra_for_eng', { dryRun: true }), adopting())).rejects.toMatchObject({ code: 'ADOPT_EXCEPTION_MISMATCH' })
+    await expect(renderClip(adoptReq(clip, codes[0], { dryRun: true, role: LISTENING_BOOKEND_ROLES[1] }), adopting())).rejects.toMatchObject({ code: 'ADOPT_EXCEPTION_MISMATCH' })
+  })
+})
