@@ -6,13 +6,11 @@
 // The order is tools/audio/resemble/order.json; a new take joins at the front. The runner only works where an
 // operator has put a control file: <state>/control.json {paused, linking: true|false|[clip ids], linkDialogues}.
 const fs = require('fs')
-const os = require('os')
 const path = require('path')
 const config = require('../shared/human-enhancement-options.cjs')
 const { recleanSourceRefusal, resolveRawFormat } = require('../recording-upload-helpers.cjs')
 
 const ORDER = path.join(__dirname, '../../tools/audio/resemble/order.json')
-const BUSY_LOAD_PER_CORE = 1.5 // above this, one lane only: it never stops, it only gives way
 const MIN = 60 * 1000
 const MAX_ATTEMPTS = 3
 const CLOSED = ['done', 'held', 'failed']
@@ -208,10 +206,9 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
       try {
         const c = control()
         const due = t => !t.retryAt || Date.parse(t.retryAt) <= Date.now()
-        const crowded = index > 0 && os.loadavg()[0] > os.cpus().length * BUSY_LOAD_PER_CORE
         if (c && !c.paused && process.env.POPTY_POST_TRIM_ENHANCE === 'on') {
           const ready = !linkBusy && !require('../shared/work-stamp.cjs').readDraining() && state.items.find(t => mayLink(t, c) && due(t))
-          const next = !ready && !crowded && state.items.find(t => t.status === 'pending' && due(t) && config.isEnabled(t.voiceId))
+          const next = !ready && state.items.find(t => t.status === 'pending' && due(t) && config.isEnabled(t.voiceId))
           if (ready) {
             linkBusy = true; worked = true
             // On disk it stays 'ready': a restart mid-way re-reads the live clip and settles it.
