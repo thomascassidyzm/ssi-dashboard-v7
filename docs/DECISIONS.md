@@ -2163,3 +2163,7 @@ Popty; unreadable file = no reserve. A person's one-off call is still never refu
 Tom: people were deciding without knowing the cost. CLAUDE.md now carries a short "Cost and live learners" section
 (builds, live DB limits + nightly copy, never wipe learner data, paid-per-use TTS/LLM, audio on Cloudflare R2 not
 S3, real sends, no tracking SDK). audio-store.cjs's stale "production still reads S3" line corrected.
+
+## 2026-12-22 — Resemble: raw results are kept after a clip goes live (cs #769)
+Linking a clip used to delete its raw enhancer result. It is now kept (about 0.4 MB a clip, 2 GB for the whole list), so a
+different finish is made from it without running the enhancer again. A different enhancer setting still needs a new run.

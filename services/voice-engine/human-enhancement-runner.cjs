@@ -178,7 +178,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
     if (body.skipped || !body.success || !body.audioProcessing?.enhance?.applied) {
       throw new Error(body.audioProcessing?.enhance?.error || body.reason || 'upload did not confirm enhancement')
     }
-    enhance.dropCached(item.cacheFile)
+    // The raw enhancer result stays in cache/ (item.cacheFile), so a different finish never needs a second run (cs #769).
     return close('done', 'linked', { resultKey: body.s3Key })
   }
 

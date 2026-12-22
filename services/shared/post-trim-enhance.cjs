@@ -100,12 +100,13 @@ async function serviceHealth() {
   try { const r = await callService('GET', '/health', null, 5000); return r.status === 200 ? JSON.parse(r.body) : null; } catch { return null; }
 }
 
+// Named by input only: a change of ENHANCE_SETTINGS needs a new cache folder, or old results are reused (cs #769).
 const cacheFile = input => path.join(stateDir(), 'cache', `${crypto.createHash('sha256').update(input).digest('hex')}.wav`);
 
 /**
  * Enhance one WAV (the trimmed phrase) to outputPath (44.1 kHz WAV, as the model writes it).
  * Returns { wallMs, settings }. Throws if the enhancer is missing or fails — the caller decides whether a
- * failed enhance falls back to the plain chain. Background results are kept until dropCached(), so the
+ * failed enhance falls back to the plain chain. Background results are kept for good, so the
  * version that was checked is byte-for-byte the version that is linked.
  */
 async function enhanceWav(inputPath, outputPath, { env = process.env, background = false } = {}) {
@@ -155,8 +156,4 @@ async function enhanceWav(inputPath, outputPath, { env = process.env, background
   }
 }
 
-function dropCached(name) {
-  if (/^[0-9a-f]{64}\.wav$/.test(name || '')) fs.rmSync(path.join(stateDir(), 'cache', name), { force: true });
-}
-
-module.exports = { ENHANCE_SETTINGS, enhancerBin, shouldEnhance, enhancerForTake, selectEnhancedMaster, enhanceArgs, enhanceWav, serviceHealth, dropCached };
+module.exports = { ENHANCE_SETTINGS, enhancerBin, shouldEnhance, enhancerForTake, selectEnhancedMaster, enhanceArgs, enhanceWav, serviceHealth };
