@@ -13,6 +13,8 @@ const { recleanSourceRefusal, resolveRawFormat } = require('../recording-upload-
 const ORDER = path.join(__dirname, '../../tools/audio/resemble/order.json')
 const MIN = 60 * 1000
 const MAX_ATTEMPTS = 3
+// The Drill plays fixed time spans inside dialogue clips, so a remade one must not move. All of the first 979 clips were within this.
+const DIALOGUE_LAG_MS = 30
 const CLOSED = ['done', 'held', 'failed']
 const BATCH_VOICES = Object.keys(config.DEFAULTS)
 const sleep = ms => new Promise(r => setTimeout(r, ms).unref())
@@ -43,10 +45,10 @@ function summary(state, now = Date.now()) {
   const belts = {}
   for (const t of items) {
     if (!t.belt) continue
-    const b = belts[t.belt] ||= { done: 0, left: 0, held: 0, finish: null }
-    if (t.status === 'done') b.done++
-    else if (CLOSED.includes(t.status)) b.held++
-    else b.left++
+    const b = belts[t.belt] ||= { done: 0, left: 0, held: 0, finish: null, byVoice: {} }
+    const who = b.byVoice[/dan/.test(t.voiceId) ? 'Dan' : 'Eleri'] ||= { done: 0, left: 0, held: 0 }
+    const as = t.status === 'done' ? 'done' : CLOSED.includes(t.status) ? 'held' : 'left'
+    b[as]++; who[as]++
   }
   toMake.forEach((t, i) => { if (t.belt) belts[t.belt].finish = eta(i + 1) })
   const count = s => items.filter(t => t.status === s).length
@@ -59,7 +61,8 @@ function summary(state, now = Date.now()) {
 const day = iso => iso ? new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/London' }).format(new Date(iso)) : 'no date yet'
 function morningLine(s, control) {
   const slow = s.left && s.madeLastDay < 100 ? `ALARM: only ${s.madeLastDay} recordings made in the last day. ` : ''
-  const belts = Object.entries(s.belts).filter(([, b]) => b.finish).map(([name, b]) => `${name} ${day(b.finish)}`).join(', ')
+  const belts = Object.entries(s.belts).filter(([, b]) => b.finish).map(([name, b]) =>
+    `${name} ${day(b.finish)} (${Object.entries(b.byVoice).filter(([, w]) => w.left).map(([who, w]) => `${who} ${w.left} left`).join(', ')})`).join(', ')
   return `${slow}Dan and Eleri through Resemble: ${s.doneLastDay} put live in the last day, ${s.done} in all; ${s.left} left at ${Math.round(s.perHour)} an hour, finishing ${s.left ? day(s.finish) : 'now'}.` +
     (belts ? ` By belt: ${belts}.` : '') +
     (s.waitingToLink ? ` ${s.waitingToLink} made and waiting to go live${control.linking === true ? '' : ' (going live is paused)'}.` : '') +
@@ -151,6 +154,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
       enhanceTrimmed: async (input, output) => (made = await enhance.enhanceWav(input, output, { background: true })) })
     if (!metadata.enhance?.applied) throw new Error(metadata.enhance?.error || metadata.enhance?.reason || metadata.reason || 'no enhanced result')
     const result = await check.compare(before, buffer)
+    if (item.kind === 'dialogue' && Math.abs(result.lagMs) > DIALOGUE_LAG_MS) result.bad.push('dialogue-timing-moved')
     fs.mkdirSync(path.dirname(preparedFile(item)), { recursive: true })
     fs.writeFileSync(preparedFile(item), buffer)
     const facts = { fromKey: clip.row.s3_key, cut, cacheFile: made?.cacheFile, limitedDb: metadata.enhance.limitedDb, check: result, preparedAt: new Date().toISOString() }

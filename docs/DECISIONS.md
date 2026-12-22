@@ -1,3 +1,9 @@
+## 2026-12-22 — Full Resemble goes live for all of Dan and Eleri (cs #864)
+Tom: "previous Resemble - as live now - is correct". The setting stays as in the first 50 (`tau` 0.5); the gentler version is dropped, and Dan's 4 to 8 kHz
+loss is no reason to hold a clip. Bulk linking is on, dialogues included: one whose timing moves more than 30 ms is set aside, because the Drill plays
+fixed spans inside those clips. Undo: every linked item in `queue.json` has `fromKey` (old) and `resultKey` (new), and
+`POST /api/audio/repair/<course>/<clip>/revert` puts the old file back.
+
 ## 2026-12-22 — Resemble: one queue inside Popty, on hetzner-1, day and night (cs #621)
 Tom approved every Dan and Eleri recording for Resemble; the watson-1 nightly client had finished 2 takes since 11 Dec because
 Popty moved to a machine without the enhancer. Now `human-enhancement-runner.cjs` (in Popty's own process) is the only queue,
