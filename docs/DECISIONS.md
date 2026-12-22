@@ -5,6 +5,8 @@ nothing they heard until someone published the course again. cym_s_for_eng's fil
   that course is through. The ordinary hook waits for 3 quiet minutes, which a running queue never gives. A failure alarms and is retried.
 - `SSI_PUBLISH_COURSES` now also lists cym_s_for_eng, so ordinary edits to it publish as well.
 - The queue follows the enhancer's worker count while running (1.5 lanes a worker). The enhancer has its own slice with 4 workers.
+- A changed speech length only sets a clip aside when the disputed start or end differs by 6 dB or more and is not faint in both
+  versions. Of 21 set aside on length alone, 14 were only a quiet edge on the measuring line. All are checked again.
 - S1030 (Eleri and Dan) joins the queue: no live round uses it, which is the only reason it was left out.
 
 ## 2026-12-22 — Full Resemble goes live for all of Dan and Eleri (cs #864)

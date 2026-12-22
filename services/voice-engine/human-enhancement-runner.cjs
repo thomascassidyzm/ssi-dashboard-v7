@@ -105,6 +105,8 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
     }
     // A restart cut these off part-way; nothing was filed.
     for (const t of state.items) if (t.status === 'running') t.status = 'pending'
+    // Set aside on speech length before the check compared the edges themselves (cs #864): check again.
+    for (const t of state.items) if (t.status === 'held' && t.reason === 'speech-length-changed' && t.check?.edgeDb === undefined) Object.assign(t, { status: 'pending', reason: null, finishedAt: null })
     save()
   }
 

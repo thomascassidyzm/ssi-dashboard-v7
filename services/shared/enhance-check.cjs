@@ -6,7 +6,7 @@
 const { spawn } = require('child_process')
 const loudness = require('../audio-intelligence/tiers/loudness.cjs')
 const RATE = 16000, HOP = 80 // 5 ms
-const LIMITS = Object.freeze({ cutMatch: 0.95, lengthMs: 80, speechMs: 150, shape: 0.9, lostDb: 15, lostMs: 120, truePeakDbtp: -0.5, quieterLu: 1.5 })
+const LIMITS = Object.freeze({ cutMatch: 0.95, lengthMs: 80, speechMs: 150, edgeFaintDb: -20, edgeDb: 6, shape: 0.9, lostDb: 15, lostMs: 120, truePeakDbtp: -0.5, quieterLu: 1.5 })
 
 /** Any container -> mono 16 kHz samples. */
 function decode(input) {
@@ -71,11 +71,24 @@ function speechLevel(env) {
   return db.map(x => x - top)
 }
 
-/** First to last moment within 25 dB of the voice's own level. */
-function spanMs(level) {
+/** First and last moment within 25 dB of the voice's own level. */
+function span(level) {
   let first = -1, last = -1
   level.forEach((x, i) => { if (x > -25) { if (first < 0) first = i; last = i } })
-  return first < 0 ? null : (last - first + 1) * 5
+  return first < 0 ? null : [first, last]
+}
+const spanMs = s => s && (s[1] - s[0] + 1) * 5
+
+/** Biggest level difference, in dB, over a start or end that only one version counts as speech; 0 where both are faint
+ *  there. A quiet breath sitting on the 25 dB line moves the length by 200 ms without changing anything (cs #864). */
+function edgeDb(before, after, lag) {
+  const a = span(before), b = span(after).map(i => i - lag)
+  const peak = (level, from, to) => { let top = -99; for (let i = Math.max(0, from); i <= Math.min(level.length - 1, to); i++) top = Math.max(top, level[i]); return top }
+  return Math.max(...[0, 1].map(e => {
+    const from = Math.min(a[e], b[e]), to = Math.max(a[e], b[e])
+    const x = peak(before, from, to), y = peak(after, from + lag, to + lag)
+    return Math.max(x, y) > LIMITS.edgeFaintDb ? +Math.abs(x - y).toFixed(1) : 0
+  }))
 }
 
 /** Longest stretch where the served clip is speaking and the enhanced one has dropped away. */
@@ -100,13 +113,16 @@ async function compare(servedBuffer, enhancedBuffer) {
     if (c > shape) { shape = c; lag = l }
   }
   const va = speechLevel(ea), vb = speechLevel(eb)
-  const m = { lengthMs: [a, b].map(x => Math.round(x.length / RATE * 1000)), speechMs: [spanMs(va), spanMs(vb)],
+  const m = { lengthMs: [a, b].map(x => Math.round(x.length / RATE * 1000)), speechMs: [spanMs(span(va)), spanMs(span(vb))],
     lufs: [la.lufs, lb.lufs], truePeakDbtp: lb.truePeakDbtp,
     shape: +shape.toFixed(4), lagMs: lag * 5, lostMs: lostSpeechMs(va, vb, lag) }
   const bad = []
   if (Math.abs(m.lengthMs[0] - m.lengthMs[1]) > LIMITS.lengthMs) bad.push('length-changed')
   if (!m.speechMs[0] || !m.speechMs[1]) bad.push('speech-not-measured')
-  else if (Math.abs(m.speechMs[0] - m.speechMs[1]) > Math.max(LIMITS.speechMs, m.speechMs[0] * 0.05)) bad.push('speech-length-changed')
+  else if (Math.abs(m.speechMs[0] - m.speechMs[1]) > Math.max(LIMITS.speechMs, m.speechMs[0] * 0.05)) {
+    m.edgeDb = edgeDb(va, vb, lag)
+    if (m.edgeDb >= LIMITS.edgeDb) bad.push('speech-length-changed')
+  }
   if (shape < LIMITS.shape) bad.push('words-may-differ')
   if (m.lostMs > LIMITS.lostMs) bad.push('speech-lost')
   if (!Number.isFinite(lb.truePeakDbtp) || lb.truePeakDbtp > LIMITS.truePeakDbtp) bad.push('clipping')
