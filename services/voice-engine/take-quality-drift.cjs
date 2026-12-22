@@ -284,7 +284,7 @@ async function defaultNotify({ toPerson, text, relay }) {
   if (process.env.VITEST || process.env.TAKE_QUALITY_ALERTS === '0') return
   const surface = process.env.CS_SURFACE || 'http://localhost:4317'
   let headers = { 'Content-Type': 'application/json' }
-  try { headers = { ...headers, ...require('/home/tomcassidy/command-surface/ops/cs-cron-identity.js').identityHeaders(surface) } } catch { /* fail-soft */ }
+  headers = { ...headers, ...require('../shared/surface-identity.cjs').identityHeaders(surface) }
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 5000)
   try { await fetch(`${surface}/api/surface-notice`, { method: 'POST', headers, body: JSON.stringify({ toPerson, text, relay }), signal: ctl.signal }) } finally { clearTimeout(t) }
 }

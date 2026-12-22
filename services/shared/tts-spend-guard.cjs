@@ -1321,7 +1321,7 @@ async function defaultNotify(entry) {
  */
 async function tellWatson(surface, text) {
   let headers = { 'Content-Type': 'application/json' }
-  try { headers = { ...headers, ...require('/home/tomcassidy/command-surface/ops/cs-cron-identity.js').identityHeaders(surface) } } catch { /* fail-soft */ }
+  headers = { ...headers, ...require('./surface-identity.cjs').identityHeaders(surface) }
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 5000)
   try {
     const rooms = await (await fetch(`${surface}/api/rooms`, { headers, signal: ctl.signal })).json()
@@ -1334,7 +1334,7 @@ async function tellWatson(surface, text) {
 /** A notice into one person's own Watson room (surface toPerson), with the cron fleet's identity. Fail-soft (job #525). */
 async function tellPerson(surface, { toPerson, relay, text }) {
   let headers = { 'Content-Type': 'application/json' }
-  try { headers = { ...headers, ...require('/home/tomcassidy/command-surface/ops/cs-cron-identity.js').identityHeaders(surface) } } catch { /* fail-soft */ }
+  headers = { ...headers, ...require('./surface-identity.cjs').identityHeaders(surface) }
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 5000)
   try { await fetch(`${surface}/api/surface-notice`, { method: 'POST', headers, body: JSON.stringify({ toPerson, text, relay }), signal: ctl.signal }) } finally { clearTimeout(t) }
 }
