@@ -1,0 +1,21 @@
+[Unit]
+Description=Resemble Enhance kept loaded for Popty (Dan and Eleri's recordings), lowest priority day and night (cs #621)
+StartLimitIntervalSec=0
+
+[Service]
+# hetzner-1 user unit. Popty's queue (services/voice-engine/human-enhancement-runner.cjs) is its only regular caller.
+Slice=cs.slice
+Environment=RESEMBLE_WORKERS=4 RESEMBLE_THREADS=2 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 RESEMBLE_PORT=3491
+Environment=RESEMBLE_MODEL=/home/tomcassidy/.local/share/popty/resemble-enhance/0.0.1-cpu-h1/model
+ExecStart=/home/tomcassidy/.local/share/popty/resemble-enhance/0.0.1-cpu-h1/venv/bin/python -I /home/tomcassidy/SSi/ssi-dashboard-v7-clean-prod/tools/audio/resemble/serve.py
+Restart=always
+RestartSec=20
+Nice=19
+CPUWeight=1
+IOWeight=1
+IOSchedulingClass=idle
+MemoryHigh=12G
+MemoryMax=14G
+
+[Install]
+WantedBy=default.target

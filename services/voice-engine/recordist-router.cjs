@@ -228,9 +228,11 @@ module.exports = function createRecordistRouter({
   sampleGateStore = null,
   // THE PER-SPEAKER TAKE CHECK (cs #13·AO). The process's one checker unless a test hands one in.
   takeQuality = null,
+  // The Resemble queue (cs #621), read by /enhancement/batch.
+  enhancementRunner = null,
 }) {
   const router = express.Router()
-  router.use('/enhancement', require('./human-enhancement-router.cjs')({ getDb, requireAdminOrAgent, handleRecordingUpload, s3 }))
+  router.use('/enhancement', require('./human-enhancement-router.cjs')({ getDb, requireAdminOrAgent, runner: enhancementRunner }))
   const takeQualityDrift = takeQuality || sharedTakeQualityDrift({ s3, logger })
   const takeFailureAlert = sharedTakeFailureAlert({ logger })
   const uploadSetting = boothUpload || boothUploadConcurrency.createConcurrencySetting()

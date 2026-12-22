@@ -1,3 +1,13 @@
+## 2026-12-22 — Resemble: one queue inside Popty, on hetzner-1, day and night (cs #621)
+Tom approved every Dan and Eleri recording for Resemble; the watson-1 nightly client had finished 2 takes since 11 Dec because
+Popty moved to a machine without the enhancer. Now `human-enhancement-runner.cjs` (in Popty's own process) is the only queue,
+and `popty-resemble.service` keeps the model loaded at the lowest priority.
+- A quieter Resemble result is kept: plain gain and the true-peak limiter bring it back to the level the clip is served at.
+  Only real damage holds a clip (`enhance-check.cjs`: words, length, level, clipping).
+- Each clip is remade from its original with the cut now being served, so repairs survive; a newer take is never replaced.
+- Uploads save at once as the plain master, marked queued, and go to the front. Failures and silence alarm to Tom's room.
+- Processing and linking are separate switches in `<state>/control.json`; dialogues stay unlinked until their split slices are handled.
+
 ## 2026-12-08 — Ease jury carries the grammar bar; no human gates; repair upstream only (popty-only chain link 4, plan d/45f826b6 steps 5–6)
 
 `services/course-builder/lib/ease-jury.cjs` fills both registry jury slots (jury_grammar, jury_understood) and is

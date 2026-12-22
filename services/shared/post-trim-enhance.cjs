@@ -14,7 +14,9 @@
 //
 // Local CPU only: pinned managed install in tools/audio/resemble. No provider, not TTS.
 
+const crypto = require('crypto');
 const fs = require('fs');
+const http = require('http');
 const os = require('os');
 const path = require('path');
 const { execFile } = require('child_process');
@@ -37,8 +39,7 @@ const ENHANCE_SETTINGS = Object.freeze({
   seed: 0,
 });
 
-const { isEnabled } = require('./human-enhancement-options.cjs');
-const { YIELD_PREFIX } = require('./enhancement-headroom.cjs');
+const { isEnabled, stateDir } = require('./human-enhancement-options.cjs');
 
 const DEFAULT_BIN = path.join(os.homedir(), '.local', 'share', 'popty', 'resemble-enhance', '0.0.1-cpu-v1', 'bin', 'resemble-enhance');
 
@@ -56,21 +57,18 @@ function enhancerForTake({ voiceId, recordingDevice, readStyle = 'natural' }, en
   return shouldEnhance(voiceId, env) && readStyle === 'natural' ? enhanceWav : null;
 }
 
-/** Preserve the original master if reconstruction cannot match its level under the human peak cap. */
+/** A quieter result is levelled, not refused (Tom, cs #621): processRecordingBuffer already raised the candidate
+ *  to the plain master's level under the true-peak limit. Damage is judged on the audio itself (enhance-check.cjs). */
 function selectEnhancedMaster(plain, candidate, existingMasterLufs = null) {
   const plainLufs = plain.metadata.loudnessOutLufs;
-  const referenceLufs = Number.isFinite(existingMasterLufs) && Number.isFinite(plainLufs)
-    ? Math.max(existingMasterLufs, plainLufs) : plainLufs;
   const candidateLufs = candidate.metadata.loudnessOutLufs;
   const applied = candidate.metadata.processed && candidate.metadata.enhance?.applied === true;
-  const measured = Number.isFinite(referenceLufs) && Number.isFinite(candidateLufs);
-  const accepted = applied && measured && candidateLufs >= referenceLufs - 0.5;
+  const accepted = applied && Number.isFinite(candidateLufs);
   const chosen = accepted ? candidate : plain;
   return { ...chosen, metadata: { ...chosen.metadata, enhance: {
     ...candidate.metadata.enhance, applied: !!accepted,
-    referenceLufs, plainLufs, candidateLufs,
-    reason: accepted ? 'level-preserved' : !applied ? 'enhancer-unavailable-or-no-read' :
-      !measured ? 'unmeasured-level' : 'quieter-at-safe-peak-cap',
+    referenceLufs: Number.isFinite(existingMasterLufs) ? existingMasterLufs : plainLufs, plainLufs, candidateLufs,
+    reason: accepted ? 'levelled' : !applied ? 'enhancer-unavailable-or-no-read' : 'unmeasured-level',
   } } };
 }
 
@@ -80,55 +78,85 @@ function enhanceArgs(inDir, outDir, s = ENHANCE_SETTINGS) {
     '--solver', s.solver, '--nfe', String(s.nfe)];
 }
 
+// The kept-loaded model on this machine (ops/systemd/popty-resemble.service). Same settings, same output.
+const SERVICE = { host: '127.0.0.1', port: Number(process.env.RESEMBLE_PORT) || 3491 };
+
+function callService(method, route, body = null, timeoutMs = 45 * 60 * 1000) {
+  // http, not fetch: fetch gives up after 300 s without headers, and a busy machine may hold a take longer.
+  return new Promise((resolve, reject) => {
+    const req = http.request({ ...SERVICE, method, path: route, headers: body ? { 'content-length': body.length } : {} }, res => {
+      const out = [];
+      res.on('data', d => out.push(d)); res.on('error', reject);
+      res.on('end', () => resolve({ status: res.statusCode, headers: res.headers, body: Buffer.concat(out) }));
+    });
+    req.setTimeout(timeoutMs, () => req.destroy(new Error('resemble service timed out')));
+    req.on('error', reject);
+    req.end(body || undefined);
+  });
+}
+
+/** { workers, threads, … } when the service is up with its model loaded, else null. */
+async function serviceHealth() {
+  try { const r = await callService('GET', '/health', null, 5000); return r.status === 200 ? JSON.parse(r.body) : null; } catch { return null; }
+}
+
+const cacheFile = input => path.join(stateDir(), 'cache', `${crypto.createHash('sha256').update(input).digest('hex')}.wav`);
+
 /**
  * Enhance one WAV (the trimmed phrase) to outputPath (44.1 kHz WAV, as the model writes it).
  * Returns { wallMs, settings }. Throws if the enhancer is missing or fails — the caller decides whether a
- * failed enhance falls back to the plain chain.
+ * failed enhance falls back to the plain chain. Background results are kept until dropCached(), so the
+ * version that was checked is byte-for-byte the version that is linked.
  */
 async function enhanceWav(inputPath, outputPath, { env = process.env, background = false } = {}) {
+  const input = fs.readFileSync(inputPath);
+  const kept = background ? cacheFile(input) : null;
+  const t0 = Date.now();
+  if (kept && fs.existsSync(kept)) {
+    fs.copyFileSync(kept, outputPath);
+    return { wallMs: 0, settings: { ...ENHANCE_SETTINGS }, background, cacheFile: path.basename(kept) };
+  }
+  let reply = null;
+  try { reply = await callService('POST', '/enhance', input); } catch (e) {
+    if (e.code !== 'ECONNREFUSED') throw e;
+  }
+  if (reply) {
+    if (reply.status !== 200) throw new Error(`resemble service ${reply.status}: ${reply.body.toString().slice(0, 300)}`);
+    fs.writeFileSync(outputPath, reply.body);
+    if (kept) {
+      fs.mkdirSync(path.dirname(kept), { recursive: true });
+      fs.writeFileSync(`${kept}.tmp`, reply.body); fs.renameSync(`${kept}.tmp`, kept);
+    }
+    return { wallMs: Date.now() - t0, settings: { ...ENHANCE_SETTINGS }, background, ...(kept ? { cacheFile: path.basename(kept) } : {}) };
+  }
   const bin = enhancerBin(env);
-  if (!fs.existsSync(bin)) throw new Error(`resemble-enhance not installed at ${bin} (set RESEMBLE_ENHANCE_BIN)`);
+  if (!fs.existsSync(bin)) throw new Error(`resemble service not running and resemble-enhance not installed at ${bin}`);
   const work = fs.mkdtempSync(path.join(os.tmpdir(), 'post-trim-enhance-'));
-  let monitor;
   try {
     const inDir = path.join(work, 'in');
     const outDir = path.join(work, 'out');
     fs.mkdirSync(inDir);
     fs.copyFileSync(inputPath, path.join(inDir, 'take.wav'));
     const threads = String(background ? 2 : ENHANCE_SETTINGS.threads);
-    const t0 = Date.now();
-    // The expensive inference inherits these priorities even when requested through the API.
     const command = background ? '/usr/bin/nice' : bin;
     const args = background ? ['-n', '19', '/usr/bin/ionice', '-c', '3', bin, ...enhanceArgs(inDir, outDir)] : enhanceArgs(inDir, outDir);
-    const controller = new AbortController();
-    let pressureStrikes = 0, abortReason = null;
-    if (background) monitor = setInterval(() => {
-      try {
-        const { snapshot, runningPressure } = require('./enhancement-headroom.cjs');
-        const state = runningPressure(snapshot(), pressureStrikes);
-        pressureStrikes = state.strikes;
-        if (state.reason) { abortReason = state.reason; controller.abort(); }
-      } catch { abortReason = 'headroom measurement unavailable'; controller.abort(); }
-    }, 5000);
     await run(command, args, {
-      signal: controller.signal,
       env: { ...env, MPLCONFIGDIR: path.join(work, 'matplotlib'),
         OMP_NUM_THREADS: threads, MKL_NUM_THREADS: threads, TORCH_NUM_THREADS: threads },
       maxBuffer: 1 << 24,
       timeout: 15 * 60 * 1000,
-    }).catch(error => {
-      if (abortReason) throw new Error(`${YIELD_PREFIX}${abortReason}`);
-      throw error;
     });
-    const wallMs = Date.now() - t0;
     const produced = path.join(outDir, 'take.wav');
     if (!fs.existsSync(produced)) throw new Error('resemble-enhance produced no output');
     fs.copyFileSync(produced, outputPath);
-    return { wallMs, settings: { ...ENHANCE_SETTINGS, threads: Number(threads) }, background };
+    return { wallMs: Date.now() - t0, settings: { ...ENHANCE_SETTINGS, threads: Number(threads) }, background };
   } finally {
-    clearInterval(monitor);
     fs.rmSync(work, { recursive: true, force: true });
   }
 }
 
-module.exports = { ENHANCE_SETTINGS, enhancerBin, shouldEnhance, enhancerForTake, selectEnhancedMaster, enhanceArgs, enhanceWav };
+function dropCached(name) {
+  if (/^[0-9a-f]{64}\.wav$/.test(name || '')) fs.rmSync(path.join(stateDir(), 'cache', name), { force: true });
+}
+
+module.exports = { ENHANCE_SETTINGS, enhancerBin, shouldEnhance, enhancerForTake, selectEnhancedMaster, enhanceArgs, enhanceWav, serviceHealth, dropCached };

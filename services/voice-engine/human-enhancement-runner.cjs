@@ -1,0 +1,262 @@
+'use strict'
+// THE Resemble queue (cs #621): every Dan and Eleri take, one queue, one runner, inside Popty's own process.
+//   prepare: today's clip + its original → the same cut → Resemble → levelled → checked against today's clip.
+//   link:    re-read the clip, and only if it is still the one checked, file it through the ordinary upload path
+//            (new revision, new address; the old file and the original are kept).
+// The order is tools/audio/resemble/order.json; a new take joins at the front. The runner only works where an
+// operator has put a control file: <state>/control.json {paused, linking: true|false|[clip ids], linkDialogues}.
+const fs = require('fs')
+const os = require('os')
+const path = require('path')
+const config = require('../shared/human-enhancement-options.cjs')
+const { recleanSourceRefusal, resolveRawFormat } = require('../recording-upload-helpers.cjs')
+
+const ORDER = path.join(__dirname, '../../tools/audio/resemble/order.json')
+const BUSY_LOAD_PER_CORE = 1.5 // above this, one lane only: it never stops, it only gives way
+const MIN = 60 * 1000
+const MAX_ATTEMPTS = 3
+const CLOSED = ['done', 'held', 'failed']
+const BATCH_VOICES = Object.keys(config.DEFAULTS)
+const sleep = ms => new Promise(r => setTimeout(r, ms).unref())
+
+function context(row) {
+  try { return typeof row?.quality_notes === 'string' ? JSON.parse(row.quality_notes) : row?.quality_notes || null } catch { return null }
+}
+function rawInput(row, provenance) {
+  const ctx = context(provenance)
+  const denied = recleanSourceRefusal({ sourceCtx: ctx, clipS3Key: row.s3_key })
+  if (denied) return { held: denied.reason }
+  if (ctx.enhance?.applied) return { done: true }
+  if (ctx.cadence === 'gapped') return { held: 'gapped-read-kept' }
+  // S3's raw pointer on a revision may name a prior CLEANED upload. Only the original provenance
+  // pointer is authoritative. Never substitute mastered audio or guess a raw key.
+  if (!/^raw\/[a-zA-Z0-9-]+\.[a-z0-9]+$/.test(ctx.raw_s3_key || '')) return { held: 'original-raw-missing' }
+  return { rawKey: ctx.raw_s3_key, ctx }
+}
+
+/** Done, left and finishing dates. Work left in list order at the speed of the last day (or since it started). */
+function summary(state, now = Date.now()) {
+  const items = state?.items || []
+  const worked = items.filter(t => t.preparedAt && now - Date.parse(t.preparedAt) < 24 * 60 * MIN)
+  const first = worked.reduce((a, t) => Math.min(a, Date.parse(t.preparedAt)), now)
+  const perHour = worked.length > 1 ? worked.length / Math.max(1 / 6, (now - first) / (60 * MIN)) : 0
+  const toMake = items.filter(t => t.status === 'pending' || t.status === 'running')
+  const eta = n => perHour ? new Date(now + n / perHour * 60 * MIN).toISOString() : null
+  const belts = {}
+  for (const t of items) {
+    if (!t.belt) continue
+    const b = belts[t.belt] ||= { done: 0, left: 0, held: 0, finish: null }
+    if (t.status === 'done') b.done++
+    else if (CLOSED.includes(t.status)) b.held++
+    else b.left++
+  }
+  toMake.forEach((t, i) => { if (t.belt) belts[t.belt].finish = eta(i + 1) })
+  const count = s => items.filter(t => t.status === s).length
+  return { total: items.length, done: count('done'), held: count('held'), failed: count('failed'), waitingToLink: count('ready'),
+    left: toMake.length, doneLastDay: items.filter(t => t.status === 'done' && now - Date.parse(t.finishedAt) < 24 * 60 * MIN).length,
+    madeLastDay: worked.length, perHour: +perHour.toFixed(1), finish: eta(toMake.length), belts,
+    heldReasons: items.filter(t => t.status === 'held').reduce((a, t) => ({ ...a, [t.reason]: (a[t.reason] || 0) + 1 }), {}) }
+}
+
+const day = iso => iso ? new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/London' }).format(new Date(iso)) : 'no date yet'
+function morningLine(s, control) {
+  const slow = s.left && s.madeLastDay < 100 ? `ALARM: only ${s.madeLastDay} recordings made in the last day. ` : ''
+  const belts = Object.entries(s.belts).filter(([, b]) => b.finish).map(([name, b]) => `${name} ${day(b.finish)}`).join(', ')
+  return `${slow}Dan and Eleri through Resemble: ${s.doneLastDay} put live in the last day, ${s.done} in all; ${s.left} left at ${Math.round(s.perHour)} an hour, finishing ${s.left ? day(s.finish) : 'now'}.` +
+    (belts ? ` By belt: ${belts}.` : '') +
+    (s.waitingToLink ? ` ${s.waitingToLink} made and waiting to go live${control.linking === true ? '' : ' (going live is paused)'}.` : '') +
+    (s.held + s.failed ? ` ${s.held + s.failed} set aside.` : '')
+}
+
+function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
+  notify = require('./take-failure-alert.cjs').defaultNotify }) {
+  const enhance = require('../shared/post-trim-enhance.cjs')
+  const check = require('../shared/enhance-check.cjs')
+  const audioProcessor = require('../audio-processor.cjs')
+  const loudness = require('../audio-intelligence/tiers/loudness.cjs')
+  const file = name => path.join(config.stateDir(), name)
+  const control = () => config.readJson(file('control.json'), null)
+  const preparedFile = item => file(`prepared/${item.audioId}.mp3`)
+  let state = null, active = false, linkBusy = false, healthyAt = Date.now(), progressAt = Date.now()
+  const alarmed = {}
+
+  const save = () => { state.updatedAt = new Date().toISOString(); config.writeJson(file('queue.json'), state) }
+  const set = (item, fields) => { Object.assign(item, fields); save() }
+  const close = (status, reason, extra = {}) => ({ status, reason, finishedAt: new Date().toISOString(), ...extra })
+  function alarm(kind, text) {
+    logger.error(`[Resemble] ${text}`)
+    if (Date.now() - (alarmed[kind] || 0) < 3 * 60 * MIN) return
+    alarmed[kind] = Date.now()
+    Promise.resolve().then(() => notify({ toPerson: 'Tom', text: `ALARM, Dan and Eleri through Resemble: ${text}`, relay: 'popty-human-enhancement' }))
+      .catch(e => { alarmed[kind] = 0; logger.error(`[Resemble] alarm not sent: ${e.message}`) })
+  }
+
+  function load() {
+    state = config.readJson(file('queue.json'), null) || { createdAt: new Date().toISOString(), items: [] }
+    const known = new Set(state.items.map(t => t.audioId))
+    for (const o of config.readJson(ORDER, { items: [] }).items) {
+      if (known.has(o.id)) continue
+      state.items.push({ audioId: o.id, courseCode: o.course, voiceId: o.voice, belt: o.belt || null, kind: o.kind,
+        ...(o.hold ? { status: 'held', reason: o.hold } : { status: 'pending' }) })
+    }
+    // A restart cut these off part-way; nothing was filed.
+    for (const t of state.items) if (t.status === 'running') t.status = 'pending'
+    save()
+  }
+
+  /** A new or revised take: next in line, and unfinished until it has been through. */
+  function enqueue({ audioId, courseCode, voiceId }) {
+    try {
+      if (!state) load()
+      const at = state.items.findIndex(t => t.audioId === audioId)
+      const old = at >= 0 ? state.items.splice(at, 1)[0] : null
+      state.items.unshift({ audioId, courseCode, voiceId, belt: old?.belt || null, kind: 'new', status: 'pending', addedAt: new Date().toISOString() })
+      save()
+      if (!active) alarm('inactive', 'a new take was saved but the runner is not running, so the take is not finished.')
+    } catch (e) { alarm('enqueue', `a new take (${audioId}) could not join the queue: ${e.message}`) }
+  }
+
+  async function readClip(item) {
+    const { data: row, error } = await getDb().from('course_audio').select('id, course_code, voice_id, s3_key, text, role')
+      .eq('id', item.audioId).eq('course_code', item.courseCode).maybeSingle()
+    if (error) throw new Error(error.message)
+    if (!row) return { held: 'clip-missing' }
+    const uuid = /^mastered\/([0-9a-f-]{36})\.mp3$/i.exec(row.s3_key || '')?.[1]
+    if (!uuid) return { held: 'not-a-mastered-take' }
+    const { data: provs, error: provError } = await getDb().from('recording_provenance').select('audio_uuid, quality_notes, recording_device')
+      .in('audio_uuid', [...new Set([uuid, uuid.toLowerCase(), uuid.toUpperCase()])])
+    if (provError) throw new Error(provError.message)
+    return { row, prov: provs?.[0], ...rawInput(row, provs?.[0]) }
+  }
+  async function served(key) {
+    const r = await fetch(await s3.getAudioSignedUrl(null, 3600, { s3Key: key }), { signal: AbortSignal.timeout(2 * MIN) })
+    if (!r.ok) throw new Error(`today's clip could not be read (${r.status})`)
+    return Buffer.from(await r.arrayBuffer())
+  }
+
+  async function prepare(item) {
+    const clip = await readClip(item)
+    if (clip.done) return close('done', 'already-enhanced', { resultKey: clip.row.s3_key })
+    if (clip.held) return close('held', clip.held)
+    const [raw, before] = await Promise.all([s3.getRawTakeBuffer(clip.rawKey), served(clip.row.s3_key)])
+    if (!raw) return close('held', 'original-raw-not-found')
+    const [rawSamples, beforeSamples] = await Promise.all([check.decode(raw.buffer), check.decode(before)])
+    const cut = check.locateCut(rawSamples, beforeSamples)
+    if (!cut || cut.refused) return close('held', 'todays-cut-not-found-in-original', { cut })
+    const level = await loudness.measure(before)
+    if (!level.measured) return close('held', 'todays-level-not-measured')
+    let made = null
+    // The options retainAndProcessTake gives the linking pass, so what is checked is what goes live.
+    const { buffer, metadata } = await audioProcessor.processRecordingBuffer(raw.buffer, {
+      inputFormat: resolveRawFormat(raw.mimeType).inputFormat, trimSilence: true, normalize: true, targetLUFS: -16,
+      readStyle: 'natural', recordingDevice: clip.prov.recording_device || null, cutSec: cut, enhanceReferenceLufs: level.lufs,
+      enhanceTrimmed: async (input, output) => (made = await enhance.enhanceWav(input, output, { background: true })) })
+    if (!metadata.enhance?.applied) throw new Error(metadata.enhance?.error || metadata.enhance?.reason || metadata.reason || 'no enhanced result')
+    const result = await check.compare(before, buffer)
+    fs.mkdirSync(path.dirname(preparedFile(item)), { recursive: true })
+    fs.writeFileSync(preparedFile(item), buffer)
+    const facts = { fromKey: clip.row.s3_key, cut, cacheFile: made?.cacheFile, limitedDb: metadata.enhance.limitedDb, check: result, preparedAt: new Date().toISOString() }
+    return result.bad.length ? close('held', result.bad.join('+'), facts) : { status: 'ready', reason: null, ...facts }
+  }
+
+  async function link(item) {
+    const clip = await readClip(item)
+    if (clip.done) return close('done', 'already-enhanced', { resultKey: clip.row.s3_key })
+    if (clip.held) return close('held', clip.held)
+    // A newer take or trim went live since this was made: make it again from that one.
+    if (clip.row.s3_key !== item.fromKey) return { status: 'pending', reason: 'newer-clip-went-live' }
+    const raw = await s3.getRawTakeBuffer(clip.rawKey)
+    if (!raw) return close('held', 'original-raw-not-found')
+    const { row, prov, ctx } = clip
+    let status = 200, body
+    const capture = { status(code) { status = code; return capture }, json(b) { body = b; return capture }, send(b) { body = b; return capture } }
+    await handleRecordingUpload({ headers: {}, params: { courseCode: row.course_code }, enhanceBackground: true, enhanceCutSec: item.cut,
+      body: { uuid: row.id, audioData: raw.buffer.toString('base64'), mimeType: raw.mimeType,
+        metadata: { text: row.text, role: row.role, voiceId: item.voiceId, cadence: ctx.cadence || 'natural' },
+        provenance: { reclean_of: prov.audio_uuid, enhance_rebuild: true, mode: 'reclean',
+          recorded_by: 'popty-nightly-enhancement', recording_device: prov.recording_device } } }, capture)
+    if (status >= 500 || !body) throw new Error(body?.error || `upload ${status}`)
+    if (status >= 400) return close('held', body.reason || body.error || `upload-${status}`)
+    if (body.skipped || !body.success || !body.audioProcessing?.enhance?.applied) {
+      throw new Error(body.audioProcessing?.enhance?.error || body.reason || 'upload did not confirm enhancement')
+    }
+    enhance.dropCached(item.cacheFile)
+    return close('done', 'linked', { resultKey: body.s3Key })
+  }
+
+  const mayLink = (item, c) => item.status === 'ready' && (item.kind === 'new' ||
+    ((c.linking === true || (Array.isArray(c.linking) && c.linking.includes(item.audioId))) && (item.kind !== 'dialogue' || c.linkDialogues === true)))
+
+  async function run(item, step, during) {
+    set(item, { status: during, startedAt: new Date().toISOString() })
+    let fields
+    try { fields = { ...(await step(item)), attempts: 0, retryAt: null }; progressAt = Date.now() } catch (e) {
+      const attempts = (item.attempts || 0) + 1
+      const failed = attempts >= MAX_ATTEMPTS
+      fields = { status: failed ? 'failed' : step === link ? 'ready' : 'pending', attempts, reason: e.message.slice(0, 300),
+        retryAt: new Date(Date.now() + attempts * 5 * MIN).toISOString(), ...(failed ? { finishedAt: new Date().toISOString() } : {}) }
+      logger.error(`[Resemble] ${item.audioId}: ${e.message}`)
+      if (failed) alarm('failed', `a recording failed ${attempts} times and is marked not finished (${item.audioId}): ${e.message.slice(0, 200)}`)
+    }
+    // Re-recorded while this ran: the queue holds a fresh entry, and this result is about the old take.
+    if (state.items.includes(item)) set(item, fields)
+  }
+
+  async function lane(index) {
+    for (;;) {
+      let worked = false
+      try {
+        const c = control()
+        const due = t => !t.retryAt || Date.parse(t.retryAt) <= Date.now()
+        const crowded = index > 0 && os.loadavg()[0] > os.cpus().length * BUSY_LOAD_PER_CORE
+        if (c && !c.paused && process.env.POPTY_POST_TRIM_ENHANCE === 'on') {
+          const ready = !linkBusy && !require('../shared/work-stamp.cjs').readDraining() && state.items.find(t => mayLink(t, c) && due(t))
+          const next = !ready && !crowded && state.items.find(t => t.status === 'pending' && due(t) && config.isEnabled(t.voiceId))
+          if (ready) {
+            linkBusy = true; worked = true
+            // On disk it stays 'ready': a restart mid-way re-reads the live clip and settles it.
+            try { await run(ready, link, 'ready') } finally { linkBusy = false }
+          } else if (next) {
+            next.status = 'running'
+            if (await enhance.serviceHealth()) { healthyAt = Date.now(); worked = true; await run(next, prepare, 'running') } else next.status = 'pending'
+          }
+        }
+      } catch (e) { logger.error(`[Resemble] lane ${index}: ${e.message}`) }
+      await sleep(worked ? 50 : 15000)
+    }
+  }
+
+  async function watch() {
+    for (;;) {
+      try {
+        const c = control() || {}
+        const s = summary(state)
+        if (await enhance.serviceHealth()) healthyAt = Date.now()
+        if (c.paused || !s.left) progressAt = Date.now()
+        else if (Date.now() - healthyAt > 10 * MIN) alarm('service', `the enhancer has not answered for ${Math.round((Date.now() - healthyAt) / MIN)} minutes; ${s.left} recordings are waiting.`)
+        else if (Date.now() - progressAt > 60 * MIN) alarm('stalled', `nothing has finished for ${Math.round((Date.now() - progressAt) / MIN)} minutes; ${s.left} recordings are waiting.`)
+        const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date())
+        const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/London' }).format(new Date()))
+        if (hour >= 7 && state.morningLineFor !== today && (s.left || s.waitingToLink)) {
+          await notify({ toPerson: 'Tom', text: morningLine(s, c), relay: 'popty-human-enhancement' })
+          state.morningLineFor = today; save()
+        }
+      } catch (e) { logger.error(`[Resemble] watch: ${e.message}`) }
+      await sleep(5 * MIN)
+    }
+  }
+
+  async function start() {
+    if (active || !control() || process.env.POPTY_POST_TRIM_ENHANCE !== 'on') return
+    load()
+    active = true
+    watch()
+    let health
+    while (!(health = await enhance.serviceHealth())) await sleep(30000)
+    logger.log(`[Resemble] ${summary(state).left} recordings to make, ${health.workers} at a time`)
+    for (let i = 0; i < health.workers; i++) lane(i)
+  }
+  return { start, enqueue, status: () => ({ active, control: control(), ...summary(state || config.readJson(file('queue.json'), null)),
+    createdAt: state?.createdAt || null, updatedAt: state?.updatedAt || null, voices: BATCH_VOICES }) }
+}
+module.exports = { createRunner, rawInput, summary, morningLine, BATCH_VOICES }

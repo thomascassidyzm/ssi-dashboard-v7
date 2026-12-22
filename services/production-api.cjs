@@ -745,8 +745,14 @@ app.use('/api/recording/admin',
     boothKeyGate,
   }))
 
+// Every Dan and Eleri take goes through Resemble: one queue, one runner, in this process (cs #621).
+const enhancementRunner = require('./voice-engine/human-enhancement-runner.cjs').createRunner({
+  getDb: () => (supabaseClient.isInitialized() ? supabaseClient.getClient() : null),
+  s3: require('./s3-production-service.cjs'), handleRecordingUpload, logger })
+
 app.use('/api/recording',
   require('./voice-engine/recordist-router.cjs')({
+    enhancementRunner,
     getDb: () => (supabaseClient.isInitialized() ? supabaseClient.getClient() : null),
     logger,
     requireAdmin,
@@ -6069,15 +6075,21 @@ async function handleRecordingUpload(req, res) {
       recordingDevice: provenance.recording_device || provenance.recordingDevice || null,
       voiceId: req.recordistVoiceId || podContext?.voiceId || existingRow?.voice_id || null,
       enhanceBackground: req.enhanceBackground === true,
-      processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, { ...options, enhanceReferenceLufs })
+      // A take saves at once as its plain master; Resemble follows from the queue (cs #621).
+      processRecording: (buffer, options) => audioProcessor.processRecordingBuffer(buffer, { ...options, enhanceReferenceLufs,
+        cutSec: req.enhanceCutSec || null, ...(req.enhanceBackground ? {} : { enhanceTrimmed: null }) })
     })
 
     const rawKey = take.rawKey
     const { audioMeta } = take
+    const enhanceVoice = req.recordistVoiceId || podContext?.voiceId || existingRow?.voice_id || null
+    const enhanceQueued = !req.enhanceBackground && !!audioMeta.processed && require('./shared/post-trim-enhance.cjs').shouldEnhance(enhanceVoice) &&
+      readStyleForTake(metadata) === 'natural'
+    if (enhanceQueued) audioMeta.enhance = { applied: false, state: 'queued' } // not finished until the queue says so
 
     // A rebuild that cannot improve this take leaves its existing revision in place.
     // A fresh recording still saves normally through the plain-master fallback.
-    if (recleanSource && audioMeta.enhance && !audioMeta.enhance.applied) {
+    if (req.enhanceBackground && recleanSource && audioMeta.enhance && !audioMeta.enhance.applied) {
       return res.json({ success: true, skipped: true, reason: audioMeta.enhance.reason,
         audioId, audioProcessing: audioMeta, s3Key: existingRow.s3_key })
     }
@@ -6480,6 +6492,10 @@ async function handleRecordingUpload(req, res) {
     const responseUuid = (isPodMode && podResult)
       ? podResult.audioRow.id
       : (isScriptMode && scriptFiling?.courseAudioId) ? scriptFiling.courseAudioId : audioId
+
+    if (enhanceQueued && s3Key && (!isScriptMode || scriptFiling?.courseAudioId)) {
+      enhancementRunner.enqueue({ audioId: responseUuid, courseCode, voiceId: enhanceVoice })
+    }
 
     // Emit recording_completed event
     io.to(`course:${courseCode}`).emit('recording_completed', {
@@ -14331,6 +14347,7 @@ httpServer.listen(PORT, HOST, () => {
   logger.log(`Production API server running on ${HOST}:${PORT}`)
   logger.log(`WebSocket path: /api/production/websocket`)
   scheduleNightlyArchive()
+  enhancementRunner.start().catch(err => logger.error('Resemble queue did not start:', err.message))
   estateMapCache.get().catch(err => logger.error('estate map warm-up failed:', err.message))
   // Export Step 2 needs sox (with MP3) + ffprobe. Say so at boot; every Step 2 run re-checks and
   // fails closed without them (job #994) — the API itself still starts, it serves far more than export.

@@ -39,26 +39,13 @@ describe('human voice enhancement option and level floor', () => {
       fs.rmSync(dir, { recursive: true, force: true })
     }
   })
-  it('keeps the original bytes for the measured #9 regression, failure and unknown levels', () => {
+  it('a quieter enhanced result is kept: only a missing one falls back to the plain master', () => {
     const plain = master(-18.5)
-    for (const candidate of [master(-21.3, true), master(null, true), master(-16)]) {
-      const chosen = selectEnhancedMaster(plain, candidate)
-      expect(chosen.buffer).toBe(plain.buffer)
-      expect(chosen.metadata.enhance.applied).toBe(false)
-    }
-    expect(selectEnhancedMaster(plain, master(-21.3, true)).metadata.enhance.reason).toBe('quieter-at-safe-peak-cap')
+    for (const candidate of [master(-21.3, true), master(-16, true)]) expect(selectEnhancedMaster(plain, candidate).buffer).toBe(candidate.buffer)
+    const none = selectEnhancedMaster(plain, master(-16))
+    expect(none.buffer).toBe(plain.buffer); expect(none.metadata.enhance.applied).toBe(false)
   })
-  it('accepts a measured improvement and the half-dB tolerance boundary', () => {
-    for (const lufs of [-16, -18.5, -19]) {
-      const candidate = master(lufs, true)
-      expect(selectEnhancedMaster(master(-18.5), candidate).buffer).toBe(candidate.buffer)
-    }
-    expect(selectEnhancedMaster(master(-18.5), master(-19.1, true)).metadata.enhance.applied).toBe(false)
-    // Older masters may predate the capped chain and be louder than today's plain rebuild.
-    expect(selectEnhancedMaster(master(-18.5), master(-18, true), -16).metadata.enhance.applied).toBe(false)
-    expect(selectEnhancedMaster(master(-18.5), master(-16.4, true), -16).metadata.enhance.applied).toBe(true)
-  })
-  it('falls back byte-for-byte when a real rendered enhancement grows a tall peak', async () => {
+  it('falls back byte-for-byte when the enhancer fails', async () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'enhance-test-'))
     try {
       const src = path.join(dir, 'raw.wav')
@@ -69,12 +56,6 @@ describe('human voice enhancement option and level floor', () => {
       const plain = await processRecordingBuffer(raw, options)
       const same = await processRecordingBuffer(raw, { ...options, enhanceTrimmed: async (i, o) => fs.copyFileSync(i, o) })
       expect(same.metadata.enhance.applied).toBe(true)
-      const peaky = await processRecordingBuffer(raw, { ...options, enhanceTrimmed: async (i, o) => {
-        execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', i, '-af',
-          "aeval='val(0)+0.8*exp(-pow((t-1)/0.003,2))*sin(2*PI*1000*t)'", '-c:a', 'pcm_f32le', o])
-      } })
-      expect(peaky.metadata.enhance.reason).toBe('quieter-at-safe-peak-cap')
-      expect(peaky.buffer.equals(plain.buffer)).toBe(true)
       const failed = await processRecordingBuffer(raw, { ...options, enhanceTrimmed: async () => { throw new Error('test unavailable') } })
       expect(failed.buffer.equals(plain.buffer)).toBe(true)
       expect(failed.metadata.enhance.error).toBe('test unavailable')

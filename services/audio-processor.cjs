@@ -1636,11 +1636,12 @@ async function detectReadBounds(inputPath, { minSpeechSec = TRIM_MIN_SPEECH_SEC 
 
 async function processRecordingBuffer(inputBuffer, options = {}) {
   if (typeof options.enhanceTrimmed !== 'function') return processRecordingPass(inputBuffer, options);
-  // Both masters start from the same raw bytes. The cap remains intact; an enhancement
-  // that loses volume is never substituted for the original master (cs #14·AP).
+  // Both masters start from the same raw bytes and the same cut. The enhanced one is brought up to the level of
+  // the clip it replaces with plain gain under the true-peak limit, and kept (Tom, cs #621).
   const plain = await processRecordingPass(inputBuffer, { ...options, enhanceTrimmed: null });
   if (!plain.metadata.processed) return plain;
-  const candidate = await processRecordingPass(inputBuffer, options);
+  const levels = [options.enhanceReferenceLufs, plain.metadata.loudnessOutLufs].filter(Number.isFinite);
+  const candidate = await processRecordingPass(inputBuffer, { ...options, levelFloorLufs: levels.length ? Math.max(...levels) : null });
   return require('./shared/post-trim-enhance.cjs').selectEnhancedMaster(plain, candidate, options.enhanceReferenceLufs);
 }
 
@@ -1656,7 +1657,12 @@ async function processRecordingPass(inputBuffer, options = {}) {
     // cs #9·AP: async (trimmedWav, enhancedWav) => meta. When given AND the read was found, the trimmed
     // phrase alone is enhanced and the rest of the chain masters the enhanced audio. Callers gate it with
     // shared/post-trim-enhance.cjs shouldEnhance; absent (every live path today) the chain is unchanged.
-    enhanceTrimmed = null
+    enhanceTrimmed = null,
+    // cs #621: { from, to, durationSec } of the clip served today, measured inside this raw take
+    // (shared/enhance-check.cjs locateCut). Given, it IS the cut: a repaired or hand-set trim is never redone.
+    cutSec = null,
+    // cs #621: an enhanced take may be raised to this level even past humanTakeMaxGainDb. Never above target.
+    levelFloorLufs = null
   } = options;
   const { PHONE_EQ, isPhoneCapture } = require('./shared/phone-mastering.cjs');
   const phoneEq = isPhoneCapture(recordingDevice) ? PHONE_EQ : null;
@@ -1792,7 +1798,9 @@ async function processRecordingPass(inputBuffer, options = {}) {
     let achievedTailSec = null;
     if (trimSilence) {
       try {
-        trimBounds = await detectReadBounds(inputPath, gapped ? { minSpeechSec: GAPPED_MIN_SPEECH_SEC } : {});
+        trimBounds = cutSec
+          ? { startSec: cutSec.from + TRIM_MARGIN_SEC, endSec: cutSec.to - TRIM_MARGIN_SEC, durationSec: cutSec.durationSec }
+          : await detectReadBounds(inputPath, gapped ? { minSpeechSec: GAPPED_MIN_SPEECH_SEC } : {});
       } catch (err) {
         console.warn(`[AudioProcessor] read detection failed (${err.message}) — take kept whole`);
       }
@@ -1890,9 +1898,28 @@ async function processRecordingPass(inputBuffer, options = {}) {
       );
       shapedTruePeak = await measureTruePeak(shapedPath);
       humanMaxGainDb = humanTakeMaxGainDb(shapedTruePeak);
+      if (enhance?.applied && Number.isFinite(levelFloorLufs) && Number.isFinite(humanMaxGainDb)) {
+        const shaped = await require('./audio-intelligence/tiers/loudness.cjs').measure(shapedPath);
+        const needed = shaped.measured ? Math.min(levelFloorLufs, targetLUFS) - shaped.lufs : -Infinity;
+        // How far past the ordinary ceiling this take was pushed: the limiter's work, kept on the record.
+        enhance.limitedDb = +Math.max(0, needed - humanMaxGainDb).toFixed(2);
+        humanMaxGainDb = Math.max(humanMaxGainDb, +needed.toFixed(2));
+      }
       loudness = await masterToHouseLoudness(shapedPath, outputPath, targetLUFS, {
         bitrate: 128, sampleRate: 44100, channels: 1
       }, humanMaxGainDb);
+      // The limiter takes some of that lift back: one correction, by what is measured missing.
+      if (enhance?.applied && Number.isFinite(levelFloorLufs)) {
+        const landed = await require('./audio-intelligence/tiers/loudness.cjs').measure(outputPath);
+        const short = landed.measured ? Math.min(levelFloorLufs, targetLUFS) - landed.lufs : 0;
+        if (short > 0.3) {
+          humanMaxGainDb = +(humanMaxGainDb + short).toFixed(2);
+          enhance.limitedDb = +(enhance.limitedDb + short).toFixed(2);
+          loudness = await masterToHouseLoudness(shapedPath, outputPath, targetLUFS + short, {
+            bitrate: 128, sampleRate: 44100, channels: 1
+          }, humanMaxGainDb);
+        }
+      }
       if (!loudness.converged && Number.isFinite(humanMaxGainDb) && loudness.gainDb >= humanMaxGainDb) {
         console.log(`[AudioProcessor] peaky take held at +${loudness.gainDb} dB (true peak ${shapedTruePeak} dBTP) — lands ${loudness.outputLUFS} LUFS rather than be squashed to ${targetLUFS} (cs #967)`);
       } else if (!loudness.converged) {
@@ -1960,6 +1987,7 @@ async function processRecordingPass(inputBuffer, options = {}) {
           // row rather than re-measured from the audio.
           trimReadStartSec: trimBounds ? trimBounds.startSec : null,
           trimReadEndSec: trimBounds ? trimBounds.endSec : null,
+          trimSource: cutSec ? 'served-clip' : 'detected',
           trimMarginSec: trimSilence ? TRIM_MARGIN_SEC : null,
           // What was actually left outside the read, which is what the margin
           // above asked for only when the raw capture had that much to give.
