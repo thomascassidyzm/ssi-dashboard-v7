@@ -1,0 +1,4 @@
+const [,,wt,d]=process.argv,fs=require('fs'),T=process.env.CS_SCRATCH+'/trace/'+d+'/';const c=require(wt+'/services/shared/enhance-check.cjs'),p=require(wt+'/services/audio-processor.cjs'),en=require(wt+'/services/shared/post-trim-enhance.cjs'),l=require(wt+'/services/audio-intelligence/tiers/loudness.cjs');
+(async()=>{const raw=fs.readFileSync(T+'raw.webm'),s=fs.readFileSync(T+'served.mp3'),cut=c.locateCut(await c.decode(raw),await c.decode(s));
+const r=await p.processRecordingBuffer(raw,{inputFormat:'webm',trimSilence:true,normalize:true,targetLUFS:-16,readStyle:'natural',cutSec:cut,enhanceReferenceLufs:(await l.measure(s)).lufs,enhanceTrimmed:(i,o)=>en.enhanceWav(i,o,{background:true})});
+fs.writeFileSync(T+'levelled.mp3',r.buffer);console.log(d,JSON.stringify(cut),JSON.stringify(r.metadata.enhance),r.metadata.trimSource,JSON.stringify(await c.compare(s,r.buffer)))})().catch(e=>{console.log(d,'ERR',e.stack)})
