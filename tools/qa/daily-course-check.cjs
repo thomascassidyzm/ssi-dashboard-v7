@@ -12,11 +12,17 @@
  * (~/ssi-restore/qa-copy.env). SELECTs only, through services/shared/agent-db.cjs. Writes nothing.
  *   set -a; . ~/ssi-restore/qa-copy.env; set +a; node tools/qa/daily-course-check.cjs [--print]
  * --print: print the line(s) instead of posting.
+ * --course <code[,code]>: check just these courses, reachable or not. Always prints, never posts.
  *
  * WHAT COUNTS:
  *   - REACHABLE: new_app_status beta/live, or legacy_app_status beta/released, plus ABOUT_TO_LAUNCH.
  *   - A SLOT IS NAMED when the course's stored voice_config.voices[role].voiceId is set, or the language
  *     recording policy casts a voice on it (recordist-queue seedCastEntry — the booth's own cast).
+ *   - A SLOT WITH NO NAMED VOICE is a problem only when recordings are missing, and the line then says how many
+ *     (cs #119·BC: "no voice" on cym_anthem_for_jpn read as missing recordings when all of them were there). Every
+ *     line in the role having a clip gives the NOTE "voice not named; no recordings missing": always printed,
+ *     never the reason for a post, never counted as a problem. Lines counted: phrases, LEGOs, and seeds that have
+ *     LEGOs (as tools/qa/audio-gap); a link to a clip that no longer exists counts as missing.
  *   - A HUMAN-VOICED TARGET (services/shared/human-voice-courses.cjs) must be cast by the booth policy on
  *     target1 and target2, and the course must have running-order seeds — the lines that booth reads.
  *     ("Has lines" is read as: cast entry present + seeds in running order. The booth's per-voice line
@@ -37,7 +43,9 @@ const { HUMAN_VOICE_TARGET_LANGS } = require('../../services/shared/human-voice-
 const ROOM = process.env.COURSE_CHECK_ROOM || '417b395c-c99b-467d-add4-585bbfb6ac97' // Aran's Watson room
 const ABOUT_TO_LAUNCH = ['cym_nv2_for_eng', 'cym_sv2_for_eng']
 const SLOTS = ['known', 'target1', 'target2']
-const PRINT = process.argv.includes('--print')
+const argAt = process.argv.indexOf('--course')
+const ONLY = argAt < 0 ? null : String(process.argv[argAt + 1] || '').split(',').map((x) => x.trim()).filter(Boolean)
+const PRINT = !!ONLY || process.argv.includes('--print')
 
 function assertCopy() {
   const db = process.env.QA_COPY_DB
@@ -62,15 +70,60 @@ function post(text) {
   })
 }
 
+/** One course: { role: { total, missing } }: authored lines, and those with no clip (no link, or the clip row is gone). */
+async function recordingsByRole(pg, courseCode) {
+  const row = (await pg.query(
+    `WITH lines AS (
+       SELECT known_text, target_text, known_audio_id AS k, target1_audio_id AS t1, target2_audio_id AS t2
+         FROM course_practice_phrases WHERE course_code = $1
+       UNION ALL
+       SELECT known_text, target_text, known_audio_id, target1_audio_id, target2_audio_id FROM course_legos WHERE course_code = $1
+       UNION ALL
+       SELECT s.known_text, s.target_text, s.known_audio_id, s.target1_audio_id, s.target2_audio_id FROM course_seeds s
+        WHERE s.course_code = $1
+          AND EXISTS (SELECT 1 FROM course_legos l WHERE l.course_code = $1 AND l.seed_number = s.seed_number)
+     )
+     SELECT count(*) FILTER (WHERE btrim(known_text) <> '')::int AS known_total,
+            count(*) FILTER (WHERE btrim(known_text) <> '' AND ak.id IS NULL)::int AS known_missing,
+            count(*) FILTER (WHERE btrim(target_text) <> '')::int AS target_total,
+            count(*) FILTER (WHERE btrim(target_text) <> '' AND a1.id IS NULL)::int AS target1_missing,
+            count(*) FILTER (WHERE btrim(target_text) <> '' AND a2.id IS NULL)::int AS target2_missing
+       FROM lines
+       LEFT JOIN course_audio ak ON ak.id = lines.k
+       LEFT JOIN course_audio a1 ON a1.id = lines.t1
+       LEFT JOIN course_audio a2 ON a2.id = lines.t2`, [courseCode])).rows[0]
+  return {
+    known: { total: row.known_total, missing: row.known_missing },
+    target1: { total: row.target_total, missing: row.target1_missing },
+    target2: { total: row.target_total, missing: row.target2_missing },
+  }
+}
+
+/** Unnamed roles against their recordings: a problem string (or null) and a note string (or null). Pure. */
+function unnamedVoiceLines(courseCode, roles, counts) {
+  const gaps = roles.filter((r) => !counts[r].total || counts[r].missing)
+  const filled = roles.filter((r) => !gaps.includes(r))
+  const say = (r) => (counts[r].total
+    ? `${r}: ${counts[r].missing} of ${counts[r].total} recordings missing`
+    : `${r}: the course has no lines yet`)
+  return {
+    fail: gaps.length ? `${courseCode}: no voice named for ${gaps.join(', ')} (${gaps.map(say).join('; ')})` : null,
+    note: filled.length ? `${courseCode}: ${filled.join(', ')} voice not named; no recordings missing` : null,
+  }
+}
+
 async function main() {
   assertCopy()
+  if (ONLY && !ONLY.length) { console.error('--course needs a course code'); process.exit(64) }
   const pg = await agentDb.connect({ url: process.env.DATABASE_URL, app: 'agent:daily-course-check' })
-  const fails = []
+  const fails = [], notes = []
   try {
     const courses = (await pg.query(
       `SELECT course_code, voice_config, target_lang, known_lang, dialect FROM courses
-        WHERE new_app_status IN ('beta','live') OR legacy_app_status IN ('beta','released') OR course_code = ANY($1::text[])
-        ORDER BY course_code`, [ABOUT_TO_LAUNCH])).rows
+        WHERE ($2::text[] IS NULL AND (new_app_status IN ('beta','live') OR legacy_app_status IN ('beta','released') OR course_code = ANY($1::text[])))
+           OR course_code = ANY($2::text[])
+        ORDER BY course_code`, [ABOUT_TO_LAUNCH, ONLY])).rows
+    for (const code of ONLY || []) if (!courses.some((c) => c.course_code === code)) fails.push(`${code}: no such course`)
     const policies = (await pg.query('SELECT language, voices FROM language_recording_policy')).rows
       .map((r) => (r && r.voices ? { ...r, voices: withoutRetired(r.voices) } : r))
     const voicesFor = (lang) => q.policyVoiceList(policies.find((r) => { try { return canonicalLanguage(r.language) === lang } catch { return false } }))
@@ -84,7 +137,11 @@ async function main() {
       const booth = { ...q.seedCastEntry(c, voicesFor(kl)), ...pick(q.seedCastEntry(c, voicesFor(tl)), ['target1', 'target2']) }
       const stored = (c.voice_config && c.voice_config.voices) || {}
       const missing = SLOTS.filter((r) => !String((stored[r] || {}).voiceId || '').trim() && !booth[r])
-      if (missing.length) fails.push(`${c.course_code}: no voice for ${missing.join(', ')}`)
+      if (missing.length) {
+        const { fail, note } = unnamedVoiceLines(c.course_code, missing, await recordingsByRole(pg, c.course_code))
+        if (fail) fails.push(fail)
+        if (note) notes.push(note)
+      }
       if (HUMAN_VOICE_TARGET_LANGS.has(tl)) {
         const noBooth = ['target1', 'target2'].filter((r) => !booth[r] && !missing.includes(r))
         if (noBooth.length) fails.push(`${c.course_code}: no booth voice for ${noBooth.join(', ')}`)
@@ -94,8 +151,10 @@ async function main() {
     fails.push(...(await censusHook(pg, courses)))
   } finally { await pg.end() }
 
+  for (const n of notes) console.log(`note (not a problem): ${n}`)
   if (!fails.length) { console.log(`clean ${new Date().toISOString()}`); return }
   const line = `Daily course check: ${fails.length} problem${fails.length > 1 ? 's' : ''} — ${fails.join('; ')}`
+    + (notes.length ? `. Not a problem: ${notes.join('; ')}` : '')
   console.log(line)
   if (PRINT) return
   const code = await post(line)
@@ -104,4 +163,5 @@ async function main() {
 
 function pick(o, keys) { const out = {}; for (const k of keys) if (o[k]) out[k] = o[k]; return out }
 
-main().catch((e) => { console.error(e.stack || e.message); process.exit(1) })
+// Exit when done: the db-load gate's probe otherwise keeps the process alive until systemd's 10-minute stop.
+main().then(() => process.exit(0)).catch((e) => { console.error(e.stack || e.message); process.exit(1) })
