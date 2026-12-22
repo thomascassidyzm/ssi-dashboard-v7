@@ -19,6 +19,12 @@ The Welsh courses have neither listening cue. Two trial takes in Aran's English 
 - Tom, on hearing them: "Catrin's cues are perfect, can we have them go live". Her takes at natural speed are filed on all four Welsh
   courses. `resolveVoice` now answers Catrin for these two cues there (rule `welsh-listening-cues`): one rule in the one place voices are
   decided, so a later re-render stays in her voice; the alternative, a per-request exception, would not have held.
+- To undo: all eight slots were empty before 2026-12-22 11:21:03Z, so undoing is removing exactly these `course_audio` rows (intro, outro).
+  No route removes a filed cue yet; an undo needs a small tool. Before/after evidence and the 1.1x takes: `~/ssi-evidence/ssi-dashboard-v7/docs/audio/welsh-listening-cues-869/`.
+  cym_nv2 `04d41359-81d6-45db-9fb0-c4b289a5f2f3`, `9855449f-2205-4722-88a6-b0dd8484cf3d`;
+  cym_sv2 `3c9be618-fea3-4229-8a0c-7b49471ea87d`, `8ad8cb09-e5ff-44a1-9606-abb4488b3518`;
+  cym_n `f07eb2da-88f0-465c-95b9-2ab6ddcd9bfa`, `1c9d6c43-f9b4-4cb4-a55b-6201a4f71dd3`;
+  cym_s `7cb65a9a-d317-43b9-8514-30b7ebd9846b`, `d284e5db-621c-4065-83ab-16fdfee6425f`.
 
 ## 2026-12-22 — Resemble: one queue inside Popty, on hetzner-1, day and night (cs #621)
 Tom approved every Dan and Eleri recording for Resemble; the watson-1 nightly client had finished 2 takes since 11 Dec because
