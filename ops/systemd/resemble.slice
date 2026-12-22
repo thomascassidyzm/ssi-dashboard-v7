@@ -1,0 +1,8 @@
+# hetzner-1 user slice for popty-resemble.service (cs #864): spare processor time only.
+[Unit]
+Description=Resemble Enhance for Popty, spare processor time only
+
+[Slice]
+CPUWeight=1
+IOWeight=1
+CPUQuota=400%

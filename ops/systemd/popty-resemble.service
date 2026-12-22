@@ -4,12 +4,11 @@ StartLimitIntervalSec=0
 
 [Service]
 # hetzner-1 user unit. Popty's queue (services/voice-engine/human-enhancement-runner.cjs) is its only regular caller.
-# app.slice, not cs.slice: this is a box service, and cs.slice (agents, 11 cores) is spent nearly all the time, which left
-# this about half a core while the machine had cores idle (measured 22 Dec 2026, cs #671). CPUQuota keeps it to 2 of
-# app.slice's 4 cores, so it cannot spend the quota Popty's neighbours there live on.
-Slice=app.slice
-CPUQuota=200%
-Environment=RESEMBLE_WORKERS=2 RESEMBLE_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 RESEMBLE_PORT=3491
+# Its own slice (resemble.slice), not cs.slice, whose quota agents spend nearly all the time (measured 22 Dec 2026, cs #671),
+# nor app.slice, whose 4 cores Popty's neighbours live on. Lowest weight: it only gets what nobody else wants. A worker
+# uses about 0.65 of a core and 2.4 GB. 4 workers for the Dan and Eleri run (cs #864); 2 are plenty after it.
+Slice=resemble.slice
+Environment=RESEMBLE_WORKERS=4 RESEMBLE_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 RESEMBLE_PORT=3491
 Environment=RESEMBLE_MODEL=/home/tomcassidy/.local/share/popty/resemble-enhance/0.0.1-cpu-h1/model
 ExecStart=/home/tomcassidy/.local/share/popty/resemble-enhance/0.0.1-cpu-h1/venv/bin/python -I /home/tomcassidy/SSi/ssi-dashboard-v7-clean-prod/tools/audio/resemble/serve.py
 Restart=always
@@ -18,8 +17,8 @@ Nice=19
 CPUWeight=1
 IOWeight=1
 IOSchedulingClass=idle
-MemoryHigh=7G
-MemoryMax=8G
+MemoryHigh=13G
+MemoryMax=14G
 
 [Install]
 WantedBy=default.target

@@ -15,6 +15,9 @@ const MIN = 60 * 1000
 const MAX_ATTEMPTS = 3
 // The Drill plays fixed time spans inside dialogue clips, so a remade one must not move. All of the first 979 clips were within this.
 const DIALOGUE_LAG_MS = 30
+// Learners' apps play both South Welsh courses from published files that name each clip's address, so a linked clip is
+// only heard once its course is published again. At most this often while the queue runs, and once when a course is through.
+const PUBLISH_EVERY = 3 * 60 * MIN
 const CLOSED = ['done', 'held', 'failed']
 const BATCH_VOICES = Object.keys(config.DEFAULTS)
 const sleep = ms => new Promise(r => setTimeout(r, ms).unref())
@@ -70,7 +73,7 @@ function morningLine(s, control) {
 }
 
 function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
-  notify = require('./take-failure-alert.cjs').defaultNotify }) {
+  notify = require('./take-failure-alert.cjs').defaultNotify, publishCourse = require('../shared/publish-chunks.cjs').publishCourse }) {
   const enhance = require('../shared/post-trim-enhance.cjs')
   const check = require('../shared/enhance-check.cjs')
   const audioProcessor = require('../audio-processor.cjs')
@@ -78,7 +81,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
   const file = name => path.join(config.stateDir(), name)
   const control = () => config.readJson(file('control.json'), null)
   const preparedFile = item => file(`prepared/${item.audioId}.mp3`)
-  let state = null, active = false, linkBusy = false, healthyAt = Date.now(), progressAt = Date.now()
+  let state = null, active = false, linkBusy = false, lanes = 0, wanted = 0, healthyAt = Date.now(), progressAt = Date.now()
   const alarmed = {}
 
   const save = () => { state.updatedAt = new Date().toISOString(); config.writeJson(file('queue.json'), state) }
@@ -210,7 +213,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
       try {
         const c = control()
         const due = t => !t.retryAt || Date.parse(t.retryAt) <= Date.now()
-        if (c && !c.paused && process.env.POPTY_POST_TRIM_ENHANCE === 'on') {
+        if (index < wanted && c && !c.paused && process.env.POPTY_POST_TRIM_ENHANCE === 'on') {
           const ready = !linkBusy && !require('../shared/work-stamp.cjs').readDraining() && state.items.find(t => mayLink(t, c) && due(t))
           const next = !ready && state.items.find(t => t.status === 'pending' && due(t) && config.isEnabled(t.voiceId))
           if (ready) {
@@ -227,12 +230,38 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
     }
   }
 
+  /** More lanes than workers: a lane also cuts, checks and links, and a worker should not wait for that. */
+  function staff(health) {
+    wanted = Math.ceil(health.workers * 1.5)
+    while (lanes < wanted) lane(lanes++)
+  }
+
+  async function publishLinked() {
+    const published = state.published ||= {}
+    for (const course of new Set(state.items.map(t => t.courseCode))) {
+      const mine = state.items.filter(t => t.courseCode === course)
+      const last = published[course] || { at: state.createdAt, tried: null, ok: true }
+      if (!mine.some(t => t.reason === 'linked' && t.finishedAt > last.at)) continue
+      const through = !mine.some(t => ['pending', 'running', 'ready'].includes(t.status))
+      if (last.tried && Date.now() - Date.parse(last.tried) < (last.ok && !through ? PUBLISH_EVERY : 10 * MIN)) continue
+      const from = new Date().toISOString()
+      let r = null
+      // Long courses answer 202 until every file is written.
+      for (let i = 0; i < 20; i++) { r = await publishCourse(course, { log: logger }); if (!r.ok || r.body?.done !== false) break }
+      const ok = r.ok && r.body?.done === true
+      published[course] = { at: ok ? from : last.at, tried: from, ok }
+      save()
+      if (!ok) alarm('publish', `the course files for ${course} could not be published, so learners do not get its new clips yet: ${r.skipped || r.body?.error || r.status}`)
+    }
+  }
+
   async function watch() {
     for (;;) {
       try {
         const c = control() || {}
         const s = summary(state)
-        if (await enhance.serviceHealth()) healthyAt = Date.now()
+        const health = await enhance.serviceHealth()
+        if (health) { healthyAt = Date.now(); staff(health) }
         if (c.paused || !s.left) progressAt = Date.now()
         else if (Date.now() - healthyAt > 10 * MIN) alarm('service', `the enhancer has not answered for ${Math.round((Date.now() - healthyAt) / MIN)} minutes; ${s.left} recordings are waiting.`)
         else if (Date.now() - progressAt > 60 * MIN) alarm('stalled', `nothing has finished for ${Math.round((Date.now() - progressAt) / MIN)} minutes; ${s.left} recordings are waiting.`)
@@ -242,6 +271,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
           await notify({ toPerson: 'Tom', text: morningLine(s, c), relay: 'popty-human-enhancement' })
           state.morningLineFor = today; save()
         }
+        await publishLinked()
       } catch (e) { logger.error(`[Resemble] watch: ${e.message}`) }
       await sleep(5 * MIN)
     }
@@ -255,7 +285,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
     let health
     while (!(health = await enhance.serviceHealth())) await sleep(30000)
     logger.log(`[Resemble] ${summary(state).left} recordings to make, ${health.workers} at a time`)
-    for (let i = 0; i < health.workers; i++) lane(i)
+    staff(health)
   }
   return { start, enqueue, status: () => ({ active, control: control(), ...summary(state || config.readJson(file('queue.json'), null)),
     createdAt: state?.createdAt || null, updatedAt: state?.updatedAt || null, voices: BATCH_VOICES }) }

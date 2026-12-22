@@ -1,3 +1,12 @@
+## 2026-12-23 — The Resemble queue publishes the course files itself (cs #864)
+Learners' apps play both South Welsh courses from published files that name each clip's address, so linking a clip changed
+nothing they heard until someone published the course again. cym_s_for_eng's files were from 17 December and held none of its new clips.
+- `human-enhancement-runner.cjs` publishes a course with newly linked clips at most every 3 hours while the queue runs, and once when
+  that course is through. The ordinary hook waits for 3 quiet minutes, which a running queue never gives. A failure alarms and is retried.
+- `SSI_PUBLISH_COURSES` now also lists cym_s_for_eng, so ordinary edits to it publish as well.
+- The queue follows the enhancer's worker count while running (1.5 lanes a worker). The enhancer has its own slice with 4 workers.
+- S1030 (Eleri and Dan) joins the queue: no live round uses it, which is the only reason it was left out.
+
 ## 2026-12-22 — Full Resemble goes live for all of Dan and Eleri (cs #864)
 Tom: "previous Resemble - as live now - is correct". The setting stays as in the first 50 (`tau` 0.5); the gentler version is dropped, and Dan's 4 to 8 kHz
 loss is no reason to hold a clip. Bulk linking is on, dialogues included: one whose timing moves more than 30 ms is set aside, because the Drill plays
