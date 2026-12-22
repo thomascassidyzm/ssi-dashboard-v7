@@ -77,6 +77,8 @@ const POLICY = Object.freeze([
     ruling: 'Tom 2026-10-12 16:17Z brief; r-2026-10-10-new-phrase-audio-may-render-only (draft cast is not a cast)' },
   { rule: 'intro-tom006', when: `presentation, English known, course in the Tom-006 intro list (${TOM006_INTRO_COURSES.length} courses)`, voice: 'Tom-006',
     ruling: 'r-2026-10-12-ssi-intro-tts-in-cartesia-end; r-2026-10-12-tom-006-is-the-male-english (intros); job #794 list' },
+  { rule: 'welsh-listening-cues', when: `the two listening cues (bookend_listen_intro / _outro), English, on ${aranStandIn.CATRIN_CUE_COURSES.join(' / ')} only`, voice: "Catrin's English clone (CATRIN_ENGLISH_CLONE)",
+    ruling: 'Tom 2026-12-22 (cs #869): "Catrin\'s cues are perfect, can we have them go live"' },
   { rule: 'intro-aran', when: 'Welsh North/South v1 and v2 English presentation slots', voice: 'Aran PRO, with recorded carriers preferred', ruling: 'Tom cs190 2026-12-10: Aran is definitely doing the intros' },
   { rule: 'intro-charlotte', when: 'presentation, English known, any other course', voice: 'Charlotte (spliced)',
     ruling: 'r-2026-10-11-for-new-voicings-presentation-introduction-clips; r-2026-10-11-intros-are-assembled-by-dice-and' },
@@ -124,6 +126,9 @@ function pickCast(cast, key, gender) {
  * @param {{roles:object[], voices?:object[]}|null} cast  voice_language_roles (+ voices) rows; null = cast not loaded
  */
 function resolveVoice(slot = {}, cast = null) {
+  // The Welsh courses' two listening cues are Catrin's, not the known slot's Aran (Tom 2026-12-22, cs #869) — asked before the
+  // cue is read as a known slot, because after that nothing tells it from a lesson prompt.
+  if (aranStandIn.isWelshListeningCue({ course: slot.course, role: slot.role, language: slot.language || (slot.course && slot.course.known_lang) })) return voice(aranStandIn.CATRIN_ENGLISH_CLONE, 'welsh-listening-cues')
   // The render door checks the stored bookend role as well as the route's known-slot resolution.
   slot = { ...slot, role: require('./listening-bookend-roles.cjs').knownSlotForBookend(slot.role) }
   const res = resolveVoiceUnguarded(slot, cast)

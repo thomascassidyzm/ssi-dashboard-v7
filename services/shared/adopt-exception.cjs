@@ -15,7 +15,7 @@
  * itself never files the trial object: phase8 copies it, stores the result as a fresh mastered/<UUID>.mp3, and files
  * THAT — so no course_audio row ever points under trial/, and assertNotTrial keeps guarding every other path.
  *
- * SECOND ENTRY — the two Welsh listening cues in Aran's voice (cs #869). One take goes to several courses (courseCodes), each
+ * SECOND ENTRY — the two Welsh listening cues in Catrin's voice (cs #869). One take goes to several courses (courseCodes), each
  * clip carries its own role, and `approved: null` means Tom has not said yes yet: a dry run answers, a real adopt is refused.
  * An entry with no `approved` field at all (Tamara) was approved before it was written.
  */

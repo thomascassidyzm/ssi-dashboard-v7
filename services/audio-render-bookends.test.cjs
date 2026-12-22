@@ -7,7 +7,7 @@ const { resolveVoice } = require('./shared/resolve-voice.cjs')
 const { checkRender } = require('./shared/voicing-policy.cjs')
 const { selectProvider } = require('./shared/tts-provider-policy.cjs')
 const { isHumanVoiceSlotBlocked } = require('./shared/human-voice-courses.cjs')
-const { STANDIN_VOICE } = require('./shared/aran-clone-standin.cjs')
+const { STANDIN_VOICE, CATRIN_ENGLISH_CLONE } = require('./shared/aran-clone-standin.cjs')
 
 const lines = ['Now just listen for a while', 'Now start talking in the gaps again']
 const codes = ['cym_nv2_for_eng', 'cym_sv2_for_eng', 'cym_n_for_eng', 'cym_s_for_eng']
@@ -29,7 +29,7 @@ function harness(over = {}) {
     rerecordGranted: vi.fn(async () => null),
     speak: vi.fn(async (text, provider, cfg, maxRetries) => {
       expect(maxRetries).toBe(1)
-      expect(checkRender({ text, language: cfg.door.language, voiceId: STANDIN_VOICE, course: course(cfg.door.courseCode), role: cfg.door.slotRole }).allowed).toBe(true)
+      expect(checkRender({ text, language: cfg.door.language, voiceId: CATRIN_ENGLISH_CLONE, course: course(cfg.door.courseCode), role: cfg.door.slotRole }).allowed).toBe(true)
       return cfg.door.dryRun ? { wouldSpendChars: text.length } : { audioBuffer: Buffer.from('fake'), charsSpent: text.length }
     }),
     store: vi.fn(async () => ({ audioId: 'NEW', s3Key: 'mastered/NEW.mp3', durationMs: 1200 })),
@@ -48,10 +48,10 @@ describe.each(LISTENING_BOOKEND_ROLES)('%s through the one audio route', (role) 
     expect(roleNativeLanguage(role, course(courseCode))).toBe('eng')
     expect(deps.courseBookend).toHaveBeenCalledWith(courseCode, role)
     expect(deps.resolve.mock.calls[0][0].role).toBe(role)
-    expect(deps.store.mock.calls[0][0]).toMatchObject({ courseCode, role, voiceId: STANDIN_VOICE, language: 'eng', text: ask(role).text })
+    expect(deps.store.mock.calls[0][0]).toMatchObject({ courseCode, role, voiceId: CATRIN_ENGLISH_CLONE, language: 'eng', text: ask(role).text })
     expect(deps.storeShared).not.toHaveBeenCalled()
     expect(deps.speak.mock.calls[0][2].door).toMatchObject({ courseCode, slotRole: role, voiceBound: true, dryRun: false })
-    expect(result).toMatchObject({ source: 'rendered', audioId: 'NEW', role, voiceId: STANDIN_VOICE })
+    expect(result).toMatchObject({ source: 'rendered', audioId: 'NEW', role, voiceId: CATRIN_ENGLISH_CLONE })
   })
 
   it('answers with the existing role even when the requested words differ', async () => {
@@ -65,9 +65,9 @@ describe.each(LISTENING_BOOKEND_ROLES)('%s through the one audio route', (role) 
   })
 
   it('links the known voice from the library before checking other voices or spending', async () => {
-    const deps = harness({ link: vi.fn(async () => ({ audioId: 'LIB', voiceId: STANDIN_VOICE })) })
+    const deps = harness({ link: vi.fn(async () => ({ audioId: 'LIB', voiceId: CATRIN_ENGLISH_CLONE })) })
     expect(await renderClip(ask(role), deps)).toMatchObject({ source: 'library', audioId: 'LIB', charsSpent: 0 })
-    expect(deps.link.mock.calls[0][0]).toMatchObject({ role, voiceId: STANDIN_VOICE, voiceBound: true })
+    expect(deps.link.mock.calls[0][0]).toMatchObject({ role, voiceId: CATRIN_ENGLISH_CLONE, voiceBound: true })
     expect(deps.clipsInLanguage).not.toHaveBeenCalled()
     expect(deps.speak).not.toHaveBeenCalled()
   })
@@ -87,7 +87,7 @@ describe.each(LISTENING_BOOKEND_ROLES)('%s through the one audio route', (role) 
       rerecordGranted: vi.fn(async (r) => r.approval === approval ? { by: 'kai' } : null),
     })
     const result = await renderClip(ask(role, { approval, dryRun: true }), deps)
-    expect(result).toMatchObject({ source: 'would-render', dryRun: true, charsSpent: 0, wouldSpendChars: ask(role).text.length, voiceId: STANDIN_VOICE })
+    expect(result).toMatchObject({ source: 'would-render', dryRun: true, charsSpent: 0, wouldSpendChars: ask(role).text.length, voiceId: CATRIN_ENGLISH_CLONE })
     expect(deps.rerecordGranted).toHaveBeenCalledWith({ courseCode: codes[0], role, approval, podLine: false })
     expect(deps.speak.mock.calls[0][2].door).toMatchObject({ approval, slotRole: role, dryRun: true })
     expect(deps.store).not.toHaveBeenCalled()
@@ -102,9 +102,9 @@ describe.each(LISTENING_BOOKEND_ROLES)('%s through the one audio route', (role) 
   })
 
   it('replaceAudioId replaces the named row through the existing re-record path', async () => {
-    const deps = harness({ loadClip: vi.fn(async () => ({ id: 'OLD', course_code: codes[0], role, language: 'eng', voice_id: STANDIN_VOICE, origin: 'tts', text: ask(role).text, s3_key: 'mastered/OLD.mp3' })) })
+    const deps = harness({ loadClip: vi.fn(async () => ({ id: 'OLD', course_code: codes[0], role, language: 'eng', voice_id: CATRIN_ENGLISH_CLONE, origin: 'tts', text: ask(role).text, s3_key: 'mastered/OLD.mp3' })) })
     expect(await renderClip(ask(role, { replaceAudioId: 'OLD' }), deps)).toMatchObject({ audioId: 'OLD', revision: 2 })
-    expect(deps.resolve.mock.calls[0][0]).toMatchObject({ role, voiceId: STANDIN_VOICE })
+    expect(deps.resolve.mock.calls[0][0]).toMatchObject({ role, voiceId: CATRIN_ENGLISH_CLONE })
     expect(deps.replace.mock.calls[0][0]).toMatchObject({ role, replaceAudioId: 'OLD' })
     expect(deps.courseBookend).not.toHaveBeenCalled()
     expect(deps.store).not.toHaveBeenCalled()
@@ -121,12 +121,12 @@ describe.each(LISTENING_BOOKEND_ROLES)('%s through the one audio route', (role) 
 })
 
 describe('bookends widen only the English known-side Welsh slot', () => {
-  it.each(codes)('resolves and permits Aran PRO for both roles on %s', (courseCode) => {
+  it.each(codes)('resolves and permits Catrin\'s clone for both roles on %s', (courseCode) => {
     for (const role of LISTENING_BOOKEND_ROLES) {
       for (const language of ['eng', 'en-GB']) {
         expect(isHumanVoiceSlotBlocked({ courseCode, role, language })).toBe(false)
-        expect(resolveVoice({ course: course(courseCode), role, language })).toMatchObject({ status: 'voice', voiceId: STANDIN_VOICE })
-        expect(selectProvider({ courseCode, role, language, voiceId: STANDIN_VOICE, explicitProvider: 'cartesia' }).provider).toBe('cartesia')
+        expect(resolveVoice({ course: course(courseCode), role, language })).toMatchObject({ status: 'voice', voiceId: CATRIN_ENGLISH_CLONE })
+        expect(selectProvider({ courseCode, role, language, voiceId: CATRIN_ENGLISH_CLONE, explicitProvider: 'cartesia' }).provider).toBe('cartesia')
       }
       for (const language of ['cym', 'cy', 'fra', null]) expect(isHumanVoiceSlotBlocked({ courseCode, role, language })).toBe(true)
     }
@@ -135,7 +135,7 @@ describe('bookends widen only the English known-side Welsh slot', () => {
     }
   })
 
-  it('keeps Breton and pdc shut and the nv2/sv2 provider rule bound to Aran', () => {
+  it('keeps Breton and pdc shut and the nv2/sv2 provider rule bound to the two clones', () => {
     for (const role of LISTENING_BOOKEND_ROLES) {
       for (const courseCode of ['bre_for_eng', 'pdc_for_eng']) expect(isHumanVoiceSlotBlocked({ courseCode, role, language: 'eng' })).toBe(true)
       for (const courseCode of codes.slice(0, 2)) {
@@ -173,14 +173,14 @@ describe("Aran's usual pace on guide clips (#869)", () => {
   const stand = require('./shared/aran-clone-standin.cjs')
   const role = LISTENING_BOOKEND_ROLES[0]
   const usual = stand.GUIDE_PACE_ON ? stand.ARAN_PRO_USUAL_PACE : undefined   // off until Tom's yes
-  const trialDeps = () => harness({ speak: vi.fn(async () => ({ audioBuffer: Buffer.from('x'), charsSpent: 1 })), storeTrial: vi.fn(async () => ({ audioId: 'trial_X' })) })
+  const trialDeps = () => harness({ resolve: vi.fn(async (r) => ({ language: 'eng', voiceId: r.voiceId, provider: 'cartesia', providerConfig: {} })), speak: vi.fn(async () => ({ audioBuffer: Buffer.from('x'), charsSpent: 1 })), storeTrial: vi.fn(async () => ({ audioId: 'trial_X' })) })
   const trial = (extra) => ask(role, { trial: true, startedBy: 'test', voiceId: STANDIN_VOICE, ...extra })
 
-  it('is baked into a stored bookend, with the provider left at 1', async () => {
+  it('never touches a Welsh listening cue, which is Catrin at her own speed', async () => {
     const deps = harness()
     await renderClip(ask(role), deps)
-    expect(deps.speak.mock.calls[0][2].paceTempo).toBe(usual)
-    expect(deps.store.mock.calls[0][0].tempo).toBe(usual)
+    expect(deps.speak.mock.calls[0][2].paceTempo).toBeUndefined()
+    expect(deps.store.mock.calls[0][0].tempo).toBeUndefined()
   })
 
   it('is the default of an audition, and an explicit speed wins', async () => {
@@ -207,10 +207,11 @@ describe('filing the takes Tom heard on the Welsh courses (#869)', () => {
   const adoptReq = (clip, courseCode, extra = {}) => ({ courseCode, role: clip.role, text: clip.text, adoptS3Key: clip.key, purpose: '#869', requestedBy: 'test', ...extra })
   const adopting = (over = {}) => harness({ adopt: vi.fn(async (x) => x.dryRun ? { s3Key: null } : { audioId: 'NEW', s3Key: 'mastered/NEW.mp3' }), ...over })
 
-  it('names one take per role, for the four Welsh courses in the Aran voice', () => {
+  it('names one take per role, for the four Welsh courses in Catrin\'s voice at natural speed', () => {
     expect(entry.clips.map(c => c.role)).toEqual([...LISTENING_BOOKEND_ROLES])
     expect(entry.courseCodes).toEqual(codes)
-    expect(entry.voiceId).toBe(STANDIN_VOICE)
+    expect(entry.voiceId).toBe(CATRIN_ENGLISH_CLONE)
+    expect(entry.speed).toBe(1)
   })
 
   it.each(codes)('dry-runs both takes on %s without speaking', async (courseCode) => {

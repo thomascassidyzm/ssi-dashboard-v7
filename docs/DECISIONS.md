@@ -16,6 +16,9 @@ The Welsh courses have neither listening cue. Two trial takes in Aran's English 
 - course_audio is shared by staging and production, so filing reaches learners on the released courses.
 - Later the same day Tom dropped Aran's takes ("too deliberate and too 'Welsh'") and asked to try Catrin's voice. Her English clone may now
   speak these two cues on nv2/sv2 (`isCatrinCueSlot`); lesson slots keep one voice. Nothing is filed, and the 1.25 default stays off.
+- Tom, on hearing them: "Catrin's cues are perfect, can we have them go live". Her takes at natural speed are filed on all four Welsh
+  courses. `resolveVoice` now answers Catrin for these two cues there (rule `welsh-listening-cues`): one rule in the one place voices are
+  decided, so a later re-render stays in her voice; the alternative, a per-request exception, would not have held.
 
 ## 2026-12-22 — Resemble: one queue inside Popty, on hetzner-1, day and night (cs #621)
 Tom approved every Dan and Eleri recording for Resemble; the watson-1 nightly client had finished 2 takes since 11 Dec because

@@ -256,6 +256,15 @@ function isCatrinCueSlot({ courseCode, role, language, voiceId } = {}) {
     && isEnglish(language) && !!voiceId && bare(voiceId) === bare(CATRIN_ENGLISH_CLONE)
 }
 
+/** The courses whose two listening cues are Catrin's takes (Tom 2026-12-22, cs #869: "Catrin's cues are perfect, can we have them go live"). */
+const CATRIN_CUE_COURSES = Object.freeze(['cym_nv2_for_eng', 'cym_sv2_for_eng', 'cym_n_for_eng', 'cym_s_for_eng'])
+
+/** Is this one of those courses' two English listening cues? resolveVoice answers Catrin for it (rule welsh-listening-cues). */
+function isWelshListeningCue({ courseCode, course, role, language } = {}) {
+  return CATRIN_CUE_COURSES.includes(String(codeOf(courseCode || course) || ''))
+    && require('./listening-bookend-roles.cjs').isListeningBookend(role) && isEnglish(language)
+}
+
 /** Is this pod one whose English known side the two clones stand in on? */
 function isPodStandInPod(podId) { return POD_STANDIN_PODS.includes(String(podId || '')) }
 
@@ -322,6 +331,8 @@ module.exports = {
   isReplaceableStandIn,
   CATRIN_ENGLISH_CLONE,
   isCatrinCueSlot,
+  CATRIN_CUE_COURSES,
+  isWelshListeningCue,
   POD_STANDIN_PODS,
   POD_STANDIN_RULING,
   POD_STANDIN_VOICE,
