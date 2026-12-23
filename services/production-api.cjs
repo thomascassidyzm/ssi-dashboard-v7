@@ -14350,6 +14350,8 @@ httpServer.listen(PORT, HOST, () => {
   enhancementRunner.start().catch(err => logger.error('Resemble queue did not start:', err.message))
   // An edit or a linked take that never reached the learners' published files is published again, or alarms (cs #527).
   require('./shared/publish-watch.cjs').createPublishWatch({ logger }).start()
+  // A Welsh v2 practice phrase added or reworded without its English gets the clip that already exists (cs #639).
+  require('./shared/phrase-prompt-cover.cjs').createPhrasePromptCover({ db: () => supabaseClient.getClient(), base: `http://localhost:${PORT}`, logger }).start()
   estateMapCache.get().catch(err => logger.error('estate map warm-up failed:', err.message))
   // Export Step 2 needs sox (with MP3) + ffprobe. Say so at boot; every Step 2 run re-checks and
   // fails closed without them (job #994) — the API itself still starts, it serves far more than export.

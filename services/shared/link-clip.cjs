@@ -17,7 +17,7 @@
  *   - One courses.content_version patch bump per request that moved a pointer — a repoint is invisible
  *     to a phone holding the cached bundle otherwise.
  */
-const { normalizeForDb, sameRecordedWords } = require('./text-normalize.cjs')
+const { normalizeForDb, foldTypography, sameRecordedWords } = require('./text-normalize.cjs')
 const { bumpCourseVersion } = require('./course-version.cjs')
 const { podSentencesOf, wordsOnly } = require('./pod-sentence-split.cjs')
 const { triggerApprovalFor, approverOf } = require('./human-take-guard.cjs')
@@ -125,7 +125,10 @@ async function linkOne(db, courseCode, link, { dryRun, checkVoice = defaultCheck
     // recording of "A. B.", so moving a line onto the one shared take of its words is never a TEXT_MISMATCH.
     const sameWords = slot.kind === 'pod_sentence'
       ? sameRecordedWords(clip.text || '', want || '')
-      : normalizeForDb(String(clip.text || '')) === normalizeForDb(String(want || ''))
+      // An English prompt's curly and straight apostrophes are one spelling (cs #639: 26 true matches were refused). Known side only.
+      : link.role === 'known'
+        ? normalizeForDb(foldTypography(String(clip.text || ''))) === normalizeForDb(foldTypography(String(want || '')))
+        : normalizeForDb(String(clip.text || '')) === normalizeForDb(String(want || ''))
     if (!sameWords) {
       // A pod line's clip is often rendered from a paced form of its words ("Boa tarde. … O que vai ser?" for "Boa tarde. O que
       // vai ser?", por_for_eng Pod 1, job #864). Re-voicing that clip is legal when the new clip says exactly what the clip it
