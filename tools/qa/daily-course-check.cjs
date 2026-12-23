@@ -30,8 +30,8 @@
  *   - NO RUNNING-ORDER SEEDS is a problem unless every line in all three roles already has its clip, by the same
  *     count (cs #123·BC: nothing is left to record). Then it is the NOTE "no booth lines; no recordings missing".
  *     Any clip missing, a role with no lines, or a count that cannot be read: still a problem.
- *   - PRACTICE-PHRASE CENSUS HOOK: censusHook() below. #822·AS's paid-course census had not landed as a
- *     command when this was written; wire it there so one daily check covers both.
+ *   - PRACTICE PHRASES (cs #639): the player silently drops a phrase short of any of its three clips, so censusHook()
+ *     counts them per course, by missing clip. A link to a clip that no longer exists counts as missing.
  */
 'use strict'
 require('../../services/shared/db-load-gate.cjs').install('daily-course-check')
@@ -41,6 +41,7 @@ const agentDb = require('../../services/shared/agent-db.cjs')
 const q = require('../../services/voice-engine/recordist-queue.cjs')
 const { withoutRetired } = require('../../services/shared/policy-voice-patch.cjs')
 const { canonicalLanguage } = require('../../services/shared/clip-identity.cjs')
+const { phraseGapLine } = require('../../services/shared/course-completeness.cjs')
 const { HUMAN_VOICE_TARGET_LANGS } = require('../../services/shared/human-voice-courses.cjs')
 
 const ROOM = process.env.COURSE_CHECK_ROOM || '417b395c-c99b-467d-add4-585bbfb6ac97' // Aran's Watson room
@@ -59,8 +60,22 @@ function assertCopy() {
   }
 }
 
-/** HOOK for #822·AS's practice-phrase census: return failure strings, [] when clean. */
-async function censusHook(/* pg, courses */) { return [] }
+/** Practice phrases that cannot play, one problem string per course; [] when clean. Reads the nightly copy only. */
+async function censusHook(pg, courses) {
+  const { rows } = await pg.query(
+    `SELECT p.course_code, count(*)::int AS total,
+            count(*) FILTER (WHERE k.id IS NULL)::int AS known,
+            count(*) FILTER (WHERE t1.id IS NULL)::int AS target1,
+            count(*) FILTER (WHERE t2.id IS NULL)::int AS target2,
+            count(*) FILTER (WHERE k.id IS NULL OR t1.id IS NULL OR t2.id IS NULL)::int AS silent
+       FROM course_practice_phrases p
+       LEFT JOIN course_audio k ON k.id = p.known_audio_id
+       LEFT JOIN course_audio t1 ON t1.id = p.target1_audio_id
+       LEFT JOIN course_audio t2 ON t2.id = p.target2_audio_id
+      WHERE p.course_code = ANY($1::text[]) AND p.phrase_role IN ('build','practice','use','eternal_eligible')
+      GROUP BY p.course_code ORDER BY p.course_code`, [courses.map((c) => c.course_code)])
+  return rows.map((r) => [r.course_code, phraseGapLine(r)]).filter(([, line]) => line).map(([c, line]) => `${c}: ${line}`)
+}
 
 function post(text) {
   const body = JSON.stringify({ to: ROOM, text, automated: true })

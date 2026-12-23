@@ -96,8 +96,16 @@ async function readCourse(pg, code) {
   const caSet = new Set(caPres.map((r) => r.lego_id))
   const legacySet = new Set(legacy.filter((x) => ok(x.id)).map((x) => x.lego_id))
   const ph = new Map()
+  // The player silently drops a phrase short of any clip (cs #639), so it is counted here, not only skipped.
+  const phraseGaps = { total: phrases.length, silent: 0, known: 0, target1: 0, target2: 0 }
   for (const p of phrases) {
-    if (!(ok(p.k) && ok(p.t1) && ok(p.t2))) continue
+    if (!(ok(p.k) && ok(p.t1) && ok(p.t2))) {
+      phraseGaps.silent++
+      if (!ok(p.k)) phraseGaps.known++
+      if (!ok(p.t1)) phraseGaps.target1++
+      if (!ok(p.t2)) phraseGaps.target2++
+      continue
+    }
     const key = legoKey(p.seed_number, p.lego_index)
     const e = ph.get(key) || { build: 0, use: 0 }
     if (p.phrase_role === 'build' || p.phrase_role === 'practice') e.build++; else e.use++
@@ -113,7 +121,7 @@ async function readCourse(pg, code) {
   }
   const roundFacts = rounds.map((r, i) => ({ round: r.round_index, firstRound: i === 0, ...(facts.get(r.lego_id) || { legoId: r.lego_id, knownText: null, targetText: null }) }))
   const aByTarget = new Map(); for (const f of facts.values()) if (!aByTarget.has(f.targetText)) aByTarget.set(f.targetText, f)
-  return { roundFacts, facts, byTarget: aByTarget }
+  return { roundFacts, facts, byTarget: aByTarget, phraseGaps }
 }
 
 async function courseLevel(pg, code) {
@@ -134,17 +142,27 @@ async function run(pg, a, b) {
   const parity = []
   if (compareTable) for (const spec of PARITY_TABLES) { try { parity.push(await compareTable(pg, spec, a, b)) } catch (e) { parity.push({ table: spec.table, status: 'error', error: e.message }) } }
   for (const p of parity) if (!p.contentDerived && !['same', 'same-count'].includes(p.status)) courseGaps.push(`${p.table}: ${p.status}`)
-  return { a, b, courseLevel: { source: la, clone: lb }, courseGaps, parity, rounds }
+  return { a, b, courseLevel: { source: la, clone: lb }, courseGaps, parity, rounds, phraseGaps: B.phraseGaps }
 }
 
 // The course each improved clone was made from (Welsh v2, r-2026-12-09). Add a line when a course is cloned.
 const SOURCE_OF = { cym_nv2_for_eng: 'cym_n_for_eng', cym_sv2_for_eng: 'cym_s_for_eng' }
 
+/** Pure: the practice phrases a learner never hears because a clip is missing, or null when there are none. */
+function phraseGapLine(g) {
+  if (!g || !g.silent) return null
+  const names = { known: 'known language', target1: 'target voice 1', target2: 'target voice 2' }
+  const by = Object.keys(names).filter((k) => g[k]).map((k) => `${names[k]} missing on ${g[k]}`)
+  return `${g.silent} of ${g.total} practice phrases cannot play (${by.join(', ')})`
+}
+
 /** One-glance summary for the readiness point: lines a person reads before a clone goes beta/live. */
 function readinessLines(r) {
   const R = r.rounds, out = []
   for (const s of SLOTS) if (R.bySlot[s]) out.push(`${s} missing in ${R.bySlot[s]} of ${R.rounds} rounds (${R.newBySlot[s]} not missing in ${r.a}), first at round ${R.firstMissing[s]}`)
+  const line = phraseGapLine(r.phraseGaps)
+  if (line) out.push(line)
   return [...out, ...r.courseGaps]
 }
 
-module.exports = { SOURCE_OF, readinessLines, SLOTS, missingSlots, diffRounds, legoKey, run }
+module.exports = { SOURCE_OF, readinessLines, SLOTS, missingSlots, diffRounds, legoKey, run, phraseGapLine }
