@@ -14348,6 +14348,8 @@ httpServer.listen(PORT, HOST, () => {
   logger.log(`WebSocket path: /api/production/websocket`)
   scheduleNightlyArchive()
   enhancementRunner.start().catch(err => logger.error('Resemble queue did not start:', err.message))
+  // An edit or a linked take that never reached the learners' published files is published again, or alarms (cs #527).
+  require('./shared/publish-watch.cjs').createPublishWatch({ logger }).start()
   estateMapCache.get().catch(err => logger.error('estate map warm-up failed:', err.message))
   // Export Step 2 needs sox (with MP3) + ffprobe. Say so at boot; every Step 2 run re-checks and
   // fails closed without them (job #994) — the API itself still starts, it serves far more than export.

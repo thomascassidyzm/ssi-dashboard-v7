@@ -1,3 +1,12 @@
+## 2026-12-23 — No edit stays missing from the published course files (cs #527)
+Spanish, then North Welsh v2, are due to join the South Welsh courses on Cloudflare files on live. Most booth takes link a clip without a version
+bump (pod lines, take G, LEGO and phrase slots), so the publish hook never ran for them; a restart also dropped a waiting publish. Nothing said so.
+- `services/shared/publish-watch.cjs` compares each listed course's version with its published `head.json` every 5 minutes. The database
+  moves that version on every LEGO, phrase, clip and pod-line change, so one check covers every route, instead of a bump in each linker.
+- Behind and still for 10 minutes: published again, at most once an hour a course, because each publish reads the whole course.
+- A failed publish, or 3 hours behind, tells Kai's Watson. It says so again when the files are back in step.
+- `SSI_PUBLISH_COURSES` now also lists spa_for_eng. The three Welsh entries stay.
+
 ## 2026-12-23 — Resemble works at night only (cs #864)
 Tom: "that's supposed to run overnight I think". By day its models held 8 GB of the box's memory.
 - The queue makes clips between 23:00 and 07:00 UK only and carries on where it stopped. Finished clips still go live at any hour.
