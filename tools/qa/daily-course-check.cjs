@@ -37,7 +37,10 @@
 'use strict'
 require('../../services/shared/db-load-gate.cjs').install('daily-course-check')
 
+const fs = require('fs')
 const http = require('http')
+const os = require('os')
+const path = require('path')
 const agentDb = require('../../services/shared/agent-db.cjs')
 const q = require('../../services/voice-engine/recordist-queue.cjs')
 const { withoutRetired } = require('../../services/shared/policy-voice-patch.cjs')
@@ -45,7 +48,7 @@ const { canonicalLanguage } = require('../../services/shared/clip-identity.cjs')
 const { missingClipCensus } = require('./missing-clip-census.cjs')
 const { HUMAN_VOICE_TARGET_LANGS } = require('../../services/shared/human-voice-courses.cjs')
 
-const ROOM = process.env.COURSE_CHECK_ROOM || '417b395c-c99b-467d-add4-585bbfb6ac97' // Aran's Watson room
+const PERSON = process.env.COURSE_CHECK_PERSON || 'aran' // the surface finds their current Watson room
 const ABOUT_TO_LAUNCH = ['cym_nv2_for_eng', 'cym_sv2_for_eng']
 const SLOTS = ['known', 'target1', 'target2']
 const argAt = process.argv.indexOf('--course')
@@ -61,14 +64,31 @@ function assertCopy() {
   }
 }
 
+/** The machinery identity the other timers use (command-surface ops/cs-cron-identity.js), unless a token is given. */
+function identity() {
+  if (process.env.COURSE_CHECK_CONV_TOKEN) return { 'x-cs-conv': process.env.COURSE_CHECK_CONV_TOKEN }
+  try {
+    const c = fs.readFileSync(process.env.CS_SESSION_FILE || path.join(os.homedir(), '.cs-cron-session'), 'utf8').trim()
+    return c.startsWith('v2.') ? { Cookie: `cs_user=${c}`, Origin: 'http://localhost:4317' } : {}
+  } catch { return {} }
+}
+
+/** Told by PERSON, not by room id: a room's id changes when it is cleared, and the old fixed id answered 404 (cs #669).
+ *  Resolves to '' when the message arrived, otherwise the reason it did not. */
 function post(text) {
-  const body = JSON.stringify({ to: ROOM, text, automated: true })
-  const headers = { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) }
-  if (process.env.COURSE_CHECK_CONV_TOKEN) headers['x-cs-conv'] = process.env.COURSE_CHECK_CONV_TOKEN
+  const body = JSON.stringify({ toPerson: PERSON, text, relay: 'popty-daily-course-check' })
+  const headers = { 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body), ...identity() }
   return new Promise((resolve) => {
-    const r = http.request({ host: 'localhost', port: 4317, path: '/api/reply', method: 'POST', headers },
-      (res) => { res.resume(); res.on('end', () => resolve(res.statusCode)) })
-    r.on('error', () => resolve(0)); r.setTimeout(10000, () => r.destroy()); r.end(body)
+    const r = http.request({ host: 'localhost', port: 4317, path: '/api/surface-notice', method: 'POST', headers }, (res) => {
+      let t = ''
+      res.on('data', (d) => { t += d })
+      res.on('end', () => {
+        let j = {}
+        try { j = JSON.parse(t) } catch { /* reported below */ }
+        resolve(res.statusCode === 200 && (j.delivered || j.queued || j.duplicate) ? '' : `HTTP ${res.statusCode} ${t.slice(0, 200)}`)
+      })
+    })
+    r.on('error', (e) => resolve(e.message)); r.setTimeout(10000, () => r.destroy(new Error('no answer in 10 s'))); r.end(body)
   })
 }
 
@@ -189,8 +209,8 @@ async function main() {
     + (notes.length ? `. Not a problem: ${notes.join('; ')}` : '')
   console.log(line)
   if (PRINT) return
-  const code = await post(line)
-  if (code < 200 || code >= 300) { console.error(`post to room failed: HTTP ${code}`); process.exit(1) }
+  const failed = await post(line)
+  if (failed) { console.error(`not delivered to ${PERSON}: ${failed}`); process.exit(1) }
   census.save() // only once told: a failed post says it again tomorrow
 }
 
