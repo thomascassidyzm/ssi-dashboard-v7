@@ -30,8 +30,9 @@
  *   - NO RUNNING-ORDER SEEDS is a problem unless every line in all three roles already has its clip, by the same
  *     count (cs #123·BC: nothing is left to record). Then it is the NOTE "no booth lines; no recordings missing".
  *     Any clip missing, a role with no lines, or a count that cannot be read: still a problem.
- *   - PRACTICE-PHRASE CENSUS HOOK: censusHook() below. #822·AS's paid-course census had not landed as a
- *     command when this was written; wire it there so one daily check covers both.
+ *   - LINES LEFT OUT OF PRACTICE (cs #669): the app never plays a phrase or LEGO that lacks any of its three clips,
+ *     and says nothing. missing-clip-census.cjs counts them for every course and names one when it has a NEW one
+ *     (first run: the standing total). --print and --course show the count and leave the record alone.
  */
 'use strict'
 require('../../services/shared/db-load-gate.cjs').install('daily-course-check')
@@ -41,6 +42,7 @@ const agentDb = require('../../services/shared/agent-db.cjs')
 const q = require('../../services/voice-engine/recordist-queue.cjs')
 const { withoutRetired } = require('../../services/shared/policy-voice-patch.cjs')
 const { canonicalLanguage } = require('../../services/shared/clip-identity.cjs')
+const { missingClipCensus } = require('./missing-clip-census.cjs')
 const { HUMAN_VOICE_TARGET_LANGS } = require('../../services/shared/human-voice-courses.cjs')
 
 const ROOM = process.env.COURSE_CHECK_ROOM || '417b395c-c99b-467d-add4-585bbfb6ac97' // Aran's Watson room
@@ -58,9 +60,6 @@ function assertCopy() {
     process.exit(2)
   }
 }
-
-/** HOOK for #822·AS's practice-phrase census: return failure strings, [] when clean. */
-async function censusHook(/* pg, courses */) { return [] }
 
 function post(text) {
   const body = JSON.stringify({ to: ROOM, text, automated: true })
@@ -141,6 +140,7 @@ async function main() {
   if (ONLY && !ONLY.length) { console.error('--course needs a course code'); process.exit(64) }
   const pg = await agentDb.connect({ url: process.env.DATABASE_URL, app: 'agent:daily-course-check' })
   const fails = [], notes = []
+  let census
   try {
     const courses = (await pg.query(
       `SELECT course_code, voice_config, target_lang, known_lang, dialect FROM courses
@@ -176,17 +176,22 @@ async function main() {
         }
       }
     }
-    fails.push(...(await censusHook(pg, courses)))
+    const reachable = courses.map((c) => c.course_code)
+    census = await missingClipCensus(pg, reachable, ONLY ? reachable
+      : (await pg.query('SELECT course_code FROM courses ORDER BY course_code')).rows.map((r) => r.course_code))
+    fails.push(...census.fails)
+    for (const l of census.log) console.log(l)
   } finally { await pg.end() }
 
   for (const n of notes) console.log(`note (not a problem): ${n}`)
-  if (!fails.length) { console.log(`clean ${new Date().toISOString()}`); return }
+  if (!fails.length) { if (!PRINT) census.save(); console.log(`clean ${new Date().toISOString()}`); return }
   const line = `Daily course check: ${fails.length} problem${fails.length > 1 ? 's' : ''} — ${fails.join('; ')}`
     + (notes.length ? `. Not a problem: ${notes.join('; ')}` : '')
   console.log(line)
   if (PRINT) return
   const code = await post(line)
   if (code < 200 || code >= 300) { console.error(`post to room failed: HTTP ${code}`); process.exit(1) }
+  census.save() // only once told: a failed post says it again tomorrow
 }
 
 function pick(o, keys) { const out = {}; for (const k of keys) if (o[k]) out[k] = o[k]; return out }
