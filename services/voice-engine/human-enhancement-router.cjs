@@ -20,6 +20,7 @@ module.exports = function createRouter({ getDb, requireAdminOrAgent, runner, res
     try {
       const { voiceId, enabled } = req.body || {}
       if (!/^human_[a-z0-9_]+$/.test(voiceId || '') || typeof enabled !== 'boolean') return res.status(400).json({ error: 'human voiceId and boolean enabled required' })
+      if (!config.inScope(voiceId)) return res.status(400).json({ error: 'Resemble is for Dan and Eleri only (Tom, 2026-12-23)' })
       const voice = await resolveVoice(getDb(), voiceId)
       if (!voice) return res.status(404).json({ error: 'unknown human voice' })
       res.json({ voices: config.setOption(voice.voiceId, enabled), runtimeEnabled: process.env.POPTY_POST_TRIM_ENHANCE === 'on' })

@@ -1,6 +1,6 @@
 'use strict'
-// A voice option, not an eligibility list. Any registered human voice can opt in.
-// Defaults are Tom's approved voices; a saved false always wins over a default.
+// Dan and Eleri only (Tom, 2026-12-23): "they used phones to record. All other voices sound decent already".
+// DEFAULTS is the whole scope: voices.json can switch one of these off, never another voice on.
 const fs = require('fs')
 const os = require('os')
 const path = require('path')
@@ -25,12 +25,16 @@ function writeJson(file, value) {
   fs.writeFileSync(tmp, JSON.stringify(value, null, 2) + '\n', { mode: 0o660 })
   fs.renameSync(tmp, file)
 }
-function options() { return { ...DEFAULTS, ...readJson(path.join(stateDir(), 'voices.json'), {}) } }
-function isEnabled(voiceId) { return /^human_[a-z0-9_]+$/.test(voiceId || '') && options()[voiceId] === true }
+const inScope = voiceId => Object.hasOwn(DEFAULTS, voiceId || '')
+function options() {
+  const saved = readJson(path.join(stateDir(), 'voices.json'), {})
+  return Object.fromEntries(Object.entries({ ...DEFAULTS, ...saved }).filter(([voiceId]) => inScope(voiceId)))
+}
+function isEnabled(voiceId) { return inScope(voiceId) && options()[voiceId] === true }
 function setOption(voiceId, enabled) {
-  if (!/^human_[a-z0-9_]+$/.test(voiceId || '') || typeof enabled !== 'boolean') throw new Error('a human voice and boolean enabled are required')
+  if (!inScope(voiceId) || typeof enabled !== 'boolean') throw new Error('Resemble is for Dan and Eleri only: one of their voices and boolean enabled are required')
   const next = { ...options(), [voiceId]: enabled }
   writeJson(path.join(stateDir(), 'voices.json'), next)
   return next
 }
-module.exports = { DEFAULTS, stateDir, readJson, writeJson, options, isEnabled, setOption }
+module.exports = { DEFAULTS, stateDir, readJson, writeJson, options, inScope, isEnabled, setOption }

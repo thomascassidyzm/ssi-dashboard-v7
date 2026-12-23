@@ -10,7 +10,7 @@ const master = (lufs, enhanced = false) => ({ buffer: Buffer.from(enhanced ? 'en
   metadata: { processed: true, loudnessOutLufs: lufs, enhance: enhanced ? { applied: true } : null } })
 
 describe('human voice enhancement option and level floor', () => {
-  it('requires the runtime and a saved human voice option, for any microphone', () => {
+  it('requires the runtime and is for Dan and Eleri only, for any microphone', () => {
     const options = require('./human-enhancement-options.cjs')
     const before = process.env.POPTY_ENHANCEMENT_STATE_DIR
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'enhance-options-'))
@@ -21,10 +21,10 @@ describe('human voice enhancement option and level floor', () => {
           expect(enhancerForTake({ voiceId, recordingDevice }, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeTypeOf('function')
         }
       }
-      const take = { voiceId: 'human_new_voice' }
-      expect(enhancerForTake(take, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeNull()
-      options.setOption(take.voiceId, true)
-      expect(enhancerForTake(take, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeTypeOf('function')
+      fs.writeFileSync(path.join(dir, 'voices.json'), '{"human_new_voice": true}')
+      expect(enhancerForTake({ voiceId: 'human_new_voice' }, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeNull()
+      expect(() => options.setOption('human_new_voice', true)).toThrow()
+      const take = { voiceId: 'human_eleri_cym_s' }
       expect(enhancerForTake({ ...take, readStyle: 'gapped' }, { POPTY_POST_TRIM_ENHANCE: 'on' })).toBeNull()
       expect(enhancerForTake(take, {})).toBeNull()
       expect(enhancerForTake(take, { POPTY_POST_TRIM_ENHANCE: 'off' })).toBeNull()

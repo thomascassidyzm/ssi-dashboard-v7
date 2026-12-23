@@ -1,3 +1,10 @@
+## 2026-12-23 — Resemble is for Dan and Eleri only, in code (cs #864)
+Tom: "It's only Dan and Eleri's recordings right? Because they used phones to record. All other voices sound decent already".
+- `DEFAULTS` in `human-enhancement-options.cjs` is now the whole scope. The saved settings can switch either off, but no other voice on.
+- The queue refuses any other voice, and sets a clip aside if its live row is not the voice the queue names.
+- The queue never held another voice. The Frisian voice `human_info_fry` was switched on in the saved settings, so 178 of its new
+  takes (7 and 8 December) were enhanced on upload. They stay as they are; its next takes are mastered plain.
+
 ## 2026-12-23 — The Resemble queue publishes the course files itself (cs #864)
 Learners' apps play both South Welsh courses from published files that name each clip's address, so linking a clip changed
 nothing they heard until someone published the course again. cym_s_for_eng's files were from 17 December and held none of its new clips.

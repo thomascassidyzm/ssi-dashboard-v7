@@ -99,7 +99,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
     state = config.readJson(file('queue.json'), null) || { createdAt: new Date().toISOString(), items: [] }
     const known = new Set(state.items.map(t => t.audioId))
     for (const o of config.readJson(ORDER, { items: [] }).items) {
-      if (known.has(o.id)) continue
+      if (known.has(o.id) || !config.inScope(o.voice)) continue
       state.items.push({ audioId: o.id, courseCode: o.course, voiceId: o.voice, belt: o.belt || null, kind: o.kind,
         ...(o.hold ? { status: 'held', reason: o.hold } : { status: 'pending' }) })
     }
@@ -112,6 +112,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
 
   /** A new or revised take: next in line, and unfinished until it has been through. */
   function enqueue({ audioId, courseCode, voiceId }) {
+    if (!config.inScope(voiceId)) return
     try {
       if (!state) load()
       const at = state.items.findIndex(t => t.audioId === audioId)
@@ -127,6 +128,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
       .eq('id', item.audioId).eq('course_code', item.courseCode).maybeSingle()
     if (error) throw new Error(error.message)
     if (!row) return { held: 'clip-missing' }
+    if (!config.inScope(row.voice_id) || row.voice_id !== item.voiceId) return { held: 'not-dan-or-eleri' }
     const uuid = /^mastered\/([0-9a-f-]{36})\.mp3$/i.exec(row.s3_key || '')?.[1]
     if (!uuid) return { held: 'not-a-mastered-take' }
     const { data: provs, error: provError } = await getDb().from('recording_provenance').select('audio_uuid, quality_notes, recording_device')
