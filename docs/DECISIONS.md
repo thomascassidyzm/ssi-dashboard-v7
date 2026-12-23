@@ -1,3 +1,11 @@
+## 2026-12-23 — Resemble works at night only (cs #864)
+Tom: "that's supposed to run overnight I think". By day its models held 8 GB of the box's memory.
+- The queue makes clips between 23:00 and 07:00 UK only and carries on where it stopped. Finished clips still go live at any hour.
+- At night it starts only with 14 GB available, and takes no new clip below 4 GB. Neither wait counts as a stall, nor does the day.
+- The enhancer loads its models on the first take and drops them after 2 idle minutes, so nothing has to stop the service.
+- A take Dan or Eleri records by day is live at once as recorded, and gets Resemble that night.
+- Finishing dates count night hours, and the daily line goes out only between 07:00 and 08:00.
+
 ## 2026-12-23 — Resemble is for Dan and Eleri only, in code (cs #864)
 Tom: "It's only Dan and Eleri's recordings right? Because they used phones to record. All other voices sound decent already".
 - `DEFAULTS` in `human-enhancement-options.cjs` is now the whole scope. The saved settings can switch either off, but no other voice on.

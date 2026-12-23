@@ -18,6 +18,16 @@ const DIALOGUE_LAG_MS = 30
 // Learners' apps play both South Welsh courses from published files that name each clip's address, so a linked clip is
 // only heard once its course is published again. At most this often while the queue runs, and once when a course is through.
 const PUBLISH_EVERY = 3 * 60 * MIN
+// Resemble works at night only, 23:00 to 07:00 UK (Tom, 2026-12-23), and stands aside when the box is short of memory. Its
+// models take about 8 GB, so it wants more free to load them than to carry on. Linking finished clips is light and goes on by day.
+const NIGHT = { from: 23, to: 7 }
+const GB = 1024 ** 3
+const ROOM = { toLoad: 14 * GB, toCarryOn: 4 * GB }
+const londonHour = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/London' })
+const isNight = (at = Date.now()) => { const h = Number(londonHour.format(at)); return h >= NIGHT.from || h < NIGHT.to }
+function availableMemory() {
+  return Number(/^MemAvailable:\s+(\d+)/m.exec(fs.readFileSync('/proc/meminfo', 'utf8'))[1]) * 1024
+}
 const CLOSED = ['done', 'held', 'failed']
 const BATCH_VOICES = Object.keys(config.DEFAULTS)
 const sleep = ms => new Promise(r => setTimeout(r, ms).unref())
@@ -37,14 +47,24 @@ function rawInput(row, provenance) {
   return { rawKey: ctx.raw_s3_key, ctx }
 }
 
-/** Done, left and finishing dates. Work left in list order at the speed of the last day (or since it started). */
+/** Done, left and finishing dates. Work left in list order at the last day's speed, counting night hours only. */
 function summary(state, now = Date.now()) {
   const items = state?.items || []
   const worked = items.filter(t => t.preparedAt && now - Date.parse(t.preparedAt) < 24 * 60 * MIN)
   const first = worked.reduce((a, t) => Math.min(a, Date.parse(t.preparedAt)), now)
-  const perHour = worked.length > 1 ? worked.length / Math.max(1 / 6, (now - first) / (60 * MIN)) : 0
+  const STEP = 10 * MIN
+  let nightSteps = 0
+  for (let at = first; at < now; at += STEP) if (isNight(at)) nightSteps++
+  const atNight = worked.filter(t => isNight(Date.parse(t.preparedAt))).length
+  const perHour = atNight > 1 ? atNight * 6 / Math.max(1, nightSteps) : 0
   const toMake = items.filter(t => t.status === 'pending' || t.status === 'running')
-  const eta = n => perHour ? new Date(now + n / perHour * 60 * MIN).toISOString() : null
+  let at = now, steps = 0
+  // Asked in rising order of n, so one walk through the coming nights serves every clip.
+  const eta = n => {
+    if (perHour < 0.1) return null
+    while (steps * perHour < n * 6) { if (isNight(at)) steps++; at += STEP }
+    return new Date(at).toISOString()
+  }
   const belts = {}
   for (const t of items) {
     if (!t.belt) continue
@@ -81,7 +101,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
   const file = name => path.join(config.stateDir(), name)
   const control = () => config.readJson(file('control.json'), null)
   const preparedFile = item => file(`prepared/${item.audioId}.mp3`)
-  let state = null, active = false, linkBusy = false, lanes = 0, wanted = 0, healthyAt = Date.now(), progressAt = Date.now()
+  let state = null, active = false, linkBusy = false, yielding = false, lanes = 0, wanted = 0, healthyAt = Date.now(), progressAt = Date.now()
   const alarmed = {}
 
   const save = () => { state.updatedAt = new Date().toISOString(); config.writeJson(file('queue.json'), state) }
@@ -211,6 +231,15 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
     if (state.items.includes(item)) set(item, fields)
   }
 
+  /** Short of memory: no new clip starts, and the idle enhancer drops its models by itself (tools/audio/resemble/serve.py). */
+  function hasRoom(health) {
+    const free = availableMemory()
+    const ok = free >= (health.loaded === false ? ROOM.toLoad : ROOM.toCarryOn)
+    if (!ok) progressAt = Date.now()
+    if (ok === yielding) { yielding = !ok; logger.log(`[Resemble] ${ok ? 'memory is free again, carrying on' : 'standing aside, short of memory'}: ${(free / GB).toFixed(1)} GB available`) }
+    return ok
+  }
+
   async function lane(index) {
     for (;;) {
       let worked = false
@@ -219,14 +248,16 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
         const due = t => !t.retryAt || Date.parse(t.retryAt) <= Date.now()
         if (index < wanted && c && !c.paused && process.env.POPTY_POST_TRIM_ENHANCE === 'on') {
           const ready = !linkBusy && !require('../shared/work-stamp.cjs').readDraining() && state.items.find(t => mayLink(t, c) && due(t))
-          const next = !ready && state.items.find(t => t.status === 'pending' && due(t) && config.isEnabled(t.voiceId))
+          const next = !ready && isNight() && state.items.find(t => t.status === 'pending' && due(t) && config.isEnabled(t.voiceId))
           if (ready) {
             linkBusy = true; worked = true
             // On disk it stays 'ready': a restart mid-way re-reads the live clip and settles it.
             try { await run(ready, link, 'ready') } finally { linkBusy = false }
           } else if (next) {
             next.status = 'running'
-            if (await enhance.serviceHealth()) { healthyAt = Date.now(); worked = true; await run(next, prepare, 'running') } else next.status = 'pending'
+            const health = await enhance.serviceHealth()
+            if (health) healthyAt = Date.now()
+            if (health && hasRoom(health)) { worked = true; await run(next, prepare, 'running') } else next.status = 'pending'
           }
         }
       } catch (e) { logger.error(`[Resemble] lane ${index}: ${e.message}`) }
@@ -266,12 +297,12 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
         const s = summary(state)
         const health = await enhance.serviceHealth()
         if (health) { healthyAt = Date.now(); staff(health) }
-        if (c.paused || !s.left) progressAt = Date.now()
+        if (c.paused || !s.left || !isNight()) progressAt = healthyAt = Date.now()
         else if (Date.now() - healthyAt > 10 * MIN) alarm('service', `the enhancer has not answered for ${Math.round((Date.now() - healthyAt) / MIN)} minutes; ${s.left} recordings are waiting.`)
         else if (Date.now() - progressAt > 60 * MIN) alarm('stalled', `nothing has finished for ${Math.round((Date.now() - progressAt) / MIN)} minutes; ${s.left} recordings are waiting.`)
         const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date())
-        const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/London' }).format(new Date()))
-        if (hour >= 7 && state.morningLineFor !== today && (s.left || s.waitingToLink)) {
+        // Only just after the night: a take recorded later in the day is waiting for tonight, not late.
+        if (Number(londonHour.format(new Date())) === NIGHT.to && state.morningLineFor !== today && (s.left || s.waitingToLink)) {
           await notify({ toPerson: 'Tom', text: morningLine(s, c), relay: 'popty-human-enhancement' })
           state.morningLineFor = today; save()
         }
@@ -291,7 +322,7 @@ function createRunner({ getDb, s3, handleRecordingUpload, logger = console,
     logger.log(`[Resemble] ${summary(state).left} recordings to make, ${health.workers} at a time`)
     staff(health)
   }
-  return { start, enqueue, status: () => ({ active, control: control(), ...summary(state || config.readJson(file('queue.json'), null)),
+  return { start, enqueue, status: () => ({ active, night: isNight(), yielding, control: control(), ...summary(state || config.readJson(file('queue.json'), null)),
     createdAt: state?.createdAt || null, updatedAt: state?.updatedAt || null, voices: BATCH_VOICES }) }
 }
-module.exports = { createRunner, rawInput, summary, morningLine, BATCH_VOICES }
+module.exports = { createRunner, rawInput, summary, morningLine, isNight, BATCH_VOICES }

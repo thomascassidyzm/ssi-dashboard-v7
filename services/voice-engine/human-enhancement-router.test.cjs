@@ -122,13 +122,13 @@ test('a take without its own original, or read gapped, is never enhanced; an enh
   assert.equal(rawInput(row, ctx({ cadence: 'gapped' })).held, 'gapped-read-kept')
   assert.ok(rawInput(row, ctx({ raw_s3_key: null })).held)
 })
-test('finishing dates follow list order at the measured speed; a quiet day raises an alarm', () => {
+test('finishing dates follow list order at the measured speed, night hours only; a quiet day raises an alarm', () => {
   const { summary, morningLine: line } = require('./human-enhancement-runner.cjs')
-  const now = Date.parse('2026-12-22T12:00:00Z')
+  const now = Date.parse('2026-12-23T01:00:00Z')
   const items = Array.from({ length: 30 }, (_, i) => ({ audioId: uuid(i), belt: i < 20 ? 'White' : 'Yellow',
-    ...(i < 10 ? { status: 'ready', preparedAt: '2026-12-22T11:00:00Z' } : { status: 'pending' }) }))
+    ...(i < 10 ? { status: 'ready', preparedAt: '2026-12-23T00:00:00Z' } : { status: 'pending' }) }))
   const s = summary({ items }, now)
   assert.equal(s.perHour, 10); assert.equal(s.left, 20); assert.equal(s.waitingToLink, 10)
-  assert.equal(s.belts.White.finish, '2026-12-22T13:00:00.000Z'); assert.equal(s.finish, '2026-12-22T14:00:00.000Z')
+  assert.equal(s.belts.White.finish, '2026-12-23T02:00:00.000Z'); assert.equal(s.finish, '2026-12-23T03:00:00.000Z')
   assert.match(line(s, { linking: false }), /^ALARM: only 10/)
 })

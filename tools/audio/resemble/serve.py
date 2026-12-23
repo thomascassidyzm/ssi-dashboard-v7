@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Keep the pinned Resemble model loaded and enhance one trimmed take per request (cs #621).
+"""Keep the pinned Resemble model loaded while there is work, and enhance one trimmed take per request (cs #621).
 
 POST /enhance  body: WAV  ->  200 WAV (44.1 kHz), header x-enhance-ms. GET /health -> JSON.
 Same package, checkpoint and settings as run.py. The random state is rewound before every take to where a
 fresh run.py process has it, so a take sounds the same whether it is the first or the thousandth.
-Listens on localhost only. RESEMBLE_WORKERS processes, RESEMBLE_THREADS threads each.
+Listens on localhost only. RESEMBLE_WORKERS processes, RESEMBLE_THREADS threads each. They load on the first take and
+leave after RESEMBLE_IDLE_SECONDS without one, which gives back their 8 GB; /health says whether they are loaded (cs #864).
 """
 import io
 import json
+import multiprocessing
 import os
 import random
 import sys
+import threading
 import time
 from concurrent.futures import ProcessPoolExecutor
 from concurrent.futures.process import BrokenProcessPool
@@ -22,6 +25,7 @@ WORKERS = int(os.environ.get('RESEMBLE_WORKERS', '4'))
 THREADS = int(os.environ.get('RESEMBLE_THREADS', '2'))
 PORT = int(os.environ.get('RESEMBLE_PORT', '3491'))
 MODEL = Path(os.environ.get('RESEMBLE_MODEL') or Path(sys.prefix).parent / 'model')
+IDLE_SECONDS = int(os.environ.get('RESEMBLE_IDLE_SECONDS', '120'))
 MAX_BYTES = 64 << 20
 _state = None
 
@@ -56,8 +60,32 @@ def _enhance(body):
     return buf.getvalue(), round((time.perf_counter() - started) * 1000)
 
 
-def _ready():
-    return os.getpid()
+class Workers:
+    """The model processes: started by the first take, stopped when none has come for a while."""
+
+    def __init__(self):
+        self.lock, self.pool, self.busy, self.used = threading.Lock(), None, 0, 0.0
+
+    def run(self, body):
+        with self.lock:
+            if self.pool is None:
+                self.pool = ProcessPoolExecutor(WORKERS, mp_context=multiprocessing.get_context('spawn'), initializer=_load)
+            pool = self.pool
+            self.busy += 1
+        try:
+            return pool.submit(_enhance, body).result()
+        finally:
+            with self.lock:
+                self.busy -= 1
+                self.used = time.monotonic()
+
+    def release_when_idle(self):
+        while True:
+            time.sleep(10)
+            with self.lock:
+                if self.pool and not self.busy and time.monotonic() - self.used > IDLE_SECONDS:
+                    self.pool.shutdown()
+                    self.pool = None
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -71,7 +99,7 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
-        self._send(200, json.dumps({'ok': True, 'workers': WORKERS, 'threads': THREADS, **SETTINGS}).encode())
+        self._send(200, json.dumps({'ok': True, 'loaded': self.server.workers.pool is not None, 'workers': WORKERS, 'threads': THREADS, **SETTINGS}).encode())
 
     def do_POST(self):
         size = int(self.headers.get('content-length') or 0)
@@ -79,7 +107,7 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(400, b'{"error":"POST /enhance with one WAV"}')
         body = self.rfile.read(size)
         try:
-            wav, ms = self.server.pool.submit(_enhance, body).result()
+            wav, ms = self.server.workers.run(body)
         except BrokenProcessPool:
             self._send(500, b'{"error":"enhancer process died"}')
             os._exit(1)  # systemd starts a fresh pool
@@ -92,10 +120,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == '__main__':
-    import multiprocessing
-    pool = ProcessPoolExecutor(WORKERS, mp_context=multiprocessing.get_context('spawn'), initializer=_load)
-    for done in [pool.submit(_ready) for _ in range(WORKERS)]:
-        done.result()  # a model that cannot load is a failed start, never a healthy service
     server = ThreadingHTTPServer(('127.0.0.1', PORT), Handler)
-    server.pool = pool
+    server.workers = Workers()
+    threading.Thread(target=server.workers.release_when_idle, daemon=True).start()
     server.serve_forever()
