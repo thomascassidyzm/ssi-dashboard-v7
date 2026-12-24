@@ -1,3 +1,11 @@
+## 2026-12-24 — Popty no longer asks for a grant before a re-record (cs #814)
+Tom, 9 Dec: "lose the notion of a grant - we need to be more flexible here". The surface dropped its half that day; Popty's half never landed.
+- `services/shared/rerecord-gate.cjs` logs and lets through. The door that issued grants answers 410, so no line is refused for want of one.
+- Unchanged: daily voice limit and spend accounting, Welsh voice rules, cast gate, and old clips kept so a re-record can be undone.
+- A human take is recognised by its voice as well as its origin on every re-record path, because about 130 human rows are labelled `tts`.
+- A run tells Tom's Watson about every £20 it spends (`tts-run-fyi.cjs`). The notice never blocks.
+- Tom's 11 October rule still stands, as an instruction: no batch re-recording of existing course audio unless Tom asked for it.
+
 ## 2026-12-24 — 18,553 South Welsh phrases the Resemble list missed join the queue (cs #864)
 The end check compared the run with the live script. The 22 December list held no phrases for most LEGOs between rounds 300 and 1399:
 the reading behind it was cut short, though every one of those LEGOs was in it with its round. They were recorded by 18 December and are playable.
