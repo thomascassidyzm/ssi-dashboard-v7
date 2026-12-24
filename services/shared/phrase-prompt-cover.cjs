@@ -1,7 +1,7 @@
 /**
  * PHRASE PROMPT COVER (cs #639, 2026-12-24): a practice phrase never sits without its English prompt.
  *
- * The app plays a phrase only when its English, target1 and target2 clips are all attached, and drops it silently
+ * The app plays a phrase only with its English and its Welsh attached (either Welsh voice will do), and drops it silently
  * otherwise. Adding a phrase attached nothing, and rewording one clears its clip (the DB trigger), so on 23 Dec 2,712
  * Welsh v2 phrases were being skipped: their English waited for Aran's booth and nothing covered the wait. (The audio
  * pass refuses human-voice courses, so it never helped.)

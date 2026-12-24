@@ -25,6 +25,10 @@ const STATE = process.env.COURSE_CHECK_CLIP_STATE || path.join(os.homedir(), '.l
 const FINISHED = 0.9
 const MAX_COURSES = 12 // named in one message; the rest are counted, and the log has them all
 
+// Welsh v2 plays a line with either Welsh voice, so only a line with neither is a gap there.
+const { ONE_VOICE_COURSES } = require('../../services/shared/one-voice-courses.cjs')
+const ONE_VOICE = `($1 IN (${[...ONE_VOICE_COURSES].map((c) => `'${c}'`).join(', ')}))`
+
 const SQL = `
   WITH lines AS (
     SELECT id::text AS id, seed_number, known_audio_id AS k, target1_audio_id AS t1, target2_audio_id AS t2
@@ -35,7 +39,8 @@ const SQL = `
       FROM course_legos
      WHERE course_code = $1 AND btrim(known_text) <> '' AND btrim(target_text) <> ''
   ), checked AS (
-    SELECT l.id, l.seed_number, ak.id IS NULL AS k, a1.id IS NULL AS t1, a2.id IS NULL AS t2
+    SELECT l.id, l.seed_number, ak.id IS NULL AS k, a1.id IS NULL AND (a2.id IS NULL OR NOT ${ONE_VOICE}) AS t1,
+           a2.id IS NULL AND (a1.id IS NULL OR NOT ${ONE_VOICE}) AS t2
       FROM lines l
       LEFT JOIN course_audio ak ON ak.id = l.k
       LEFT JOIN course_audio a1 ON a1.id = l.t1

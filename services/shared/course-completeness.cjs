@@ -29,6 +29,7 @@
 
 const { TABLES: PARITY_TABLES } = require('../../tools/course-copy/course-parity.cjs')
 
+const { ONE_VOICE_COURSES } = require('./one-voice-courses.cjs')
 const SLOTS = ['known', 'target1', 'target2', 'intro', 'build', 'use']
 
 function legoKey(seed, idx) { return `S${String(seed).padStart(4, '0')}L${String(idx).padStart(2, '0')}` }
@@ -98,12 +99,14 @@ async function readCourse(pg, code) {
   const ph = new Map()
   // The player silently drops a phrase short of any clip (cs #639), so it is counted here, not only skipped.
   const phraseGaps = { total: phrases.length, silent: 0, known: 0, target1: 0, target2: 0 }
+  const oneVoice = ONE_VOICE_COURSES.has(code)
   for (const p of phrases) {
-    if (!(ok(p.k) && ok(p.t1) && ok(p.t2))) {
+    const t1 = ok(p.t1) || (oneVoice && ok(p.t2)), t2 = ok(p.t2) || (oneVoice && ok(p.t1))
+    if (!(ok(p.k) && t1 && t2)) {
       phraseGaps.silent++
       if (!ok(p.k)) phraseGaps.known++
-      if (!ok(p.t1)) phraseGaps.target1++
-      if (!ok(p.t2)) phraseGaps.target2++
+      if (!t1) phraseGaps.target1++
+      if (!t2) phraseGaps.target2++
       continue
     }
     const key = legoKey(p.seed_number, p.lego_index)
