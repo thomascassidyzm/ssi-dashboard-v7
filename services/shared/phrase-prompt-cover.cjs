@@ -18,17 +18,20 @@
  * Asked-already memory is in process: a restart only asks again.
  */
 const { ARAN_CLONE_STANDIN_COURSES, STANDIN_VOICE, isStandInVoice } = require('./aran-clone-standin.cjs')
+const { dbFreeMemory, FLOOR_MB } = require('./db-memory-floor.cjs')
 const { foldTypography, normalizeForDb } = require('./text-normalize.cjs')
 
 /**
- * THE SWITCH. OFF: existing clips are attached, nothing is recorded. Tom is being asked (24 Dec 2026) whether Aran's
- * clone may record new and reworded phrases. When he says yes, set CLONE_RECORDS_NEW_PHRASES to true, nothing else.
+ * THE SWITCH. OFF: existing clips are attached, nothing is recorded. Tom said yes on 24 Dec 2026: Aran's clone records
+ * new and reworded phrases from here on, lines another voice already has included. It turns on once the backlog batch
+ * (tools/audio/aran-clone-english-fill.cjs --phrases) has had its first 20 lines checked and has run.
+ * Lines another voice has are still refused by the render door (EXISTS_IN_LANGUAGE) unless a permission covers them.
  */
 const CLONE_RECORDS_NEW_PHRASES = false
 
 const MIN = 60 * 1000
-const TICK_MS = 10 * MIN
-const FIRST_TICK_MS = 2 * MIN
+const TICK_MS = 2 * MIN
+const FIRST_TICK_MS = MIN
 const ASK_AGAIN_MS = 24 * 60 * MIN
 const BATCH = 100 // phrases looked up per course per tick
 const PAGE = 1000 // empty slots read at a time; the scan stops at the first full batch
@@ -76,7 +79,7 @@ function poptyPost(base) {
 function createPhrasePromptCover({
   db = null, base = `http://localhost:${process.env.PORT || 3470}`, courses = ARAN_CLONE_STANDIN_COURSES,
   recording = CLONE_RECORDS_NEW_PHRASES, now = () => Date.now(), logger = console,
-  readPage = (course, from) => readEmptyPage(typeof db === 'function' ? db() : db, course, from), find = defaultFind, post = poptyPost(base),
+  readPage = (course, from) => readEmptyPage(typeof db === 'function' ? db() : db, course, from), find = defaultFind, post = poptyPost(base), memory = dbFreeMemory,
 } = {}) {
   const asked = new Map() // `${phraseId}|${text}` -> when it was last found to have no clip, or was refused
   let running = false
@@ -119,7 +122,7 @@ function createPhrasePromptCover({
       const r = await post(`/api/production/${encodeURIComponent(course)}/link-clip`, { links: links.map((x) => x.link) })
       const results = r.body.results || []
       links.forEach((x, i) => {
-        if (results[i] && results[i].ok) { out.attached++; return }
+        if (results[i] && results[i].ok) { out.attached++; logger.log(`[PhraseCover] linked ${course} ${x.p.id} known ${x.link.audioId}`); return } // the undo list
         asked.set(keyOf(x.p), now()); out.waiting++
         logger.log(`[PhraseCover] ${course} ${x.p.id} not attached: ${(results[i] && results[i].code) || r.body.error || r.status}`)
       })
@@ -130,6 +133,8 @@ function createPhrasePromptCover({
 
   async function tick() {
     if (running) return null
+    const mem = memory()
+    if (mem.low) { logger.log(`[PhraseCover] paused: database free memory ${mem.freeMB} MB, floor ${FLOOR_MB}`); return null }
     running = true
     const out = {}
     try {

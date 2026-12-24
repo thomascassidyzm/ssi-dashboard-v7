@@ -50,8 +50,8 @@
  * the English lands. Own files (phrase-*.json/jsonl).
  * plan --phrases --course-files <dir>: <dir>/<course>.json, the files ssi-learning-app's tools/course-publish/publish-from-copy.mjs --serve
  * answers; leaves out LEGOs held out of the published course, whose phrases nobody hears. --granted then asks for the lines another voice already holds, and
- * passes only under a Tom-signed re-record permission. render --phrases REFUSES until Tom's yes: the switch is
- * CLONE_RECORDS_NEW_PHRASES in services/shared/phrase-prompt-cover.cjs.
+ * passes only under a Tom-signed re-record permission. Tom said yes on 24 Dec 2026. Every
+ * render and every link batch waits while the database's free memory is under the floor (services/shared/db-memory-floor.cjs).
  * Files: ~/ssi-evidence/ssi-dashboard-v7/tools/audio/aran-clone-english-fill/{plan.json,render.jsonl,link.jsonl} (--legos: lego-*.json/jsonl)
  */
 const fs = require('fs')
@@ -73,7 +73,9 @@ const PLAN_DEFAULT = path.join(DIR, 'plan.json'), RENDER_LOG_DEFAULT = path.join
 // --legos: its own plan and logs (job #386·AO).
 const LEGO_FILES = { PLAN: path.join(DIR, 'lego-plan.json'), RENDER_LOG: path.join(DIR, 'lego-render.jsonl'), LINK_LOG: path.join(DIR, 'lego-link.jsonl'), CENSUS_LOG: path.join(DIR, 'lego-census.jsonl') }
 const LEGO_PURPOSE = "Aran 2026-12-03 (job #386·AO): his PRO clone fills the empty English known slots of nv2/sv2 LEGOs (no booth take ever fills these) before the 9 Dec launch"
+const { dbFreeMemory, FLOOR_MB } = require('../../services/shared/db-memory-floor.cjs')
 const LEGO_LINK_BATCH = 100
+const PHRASE_LINK_BATCH = 25 // small writes: the live database ran low on memory on 24 Dec 2026
 const PHRASE_FILES = { PLAN: path.join(DIR, 'phrase-plan.json'), RENDER_LOG: path.join(DIR, 'phrase-render.jsonl'), LINK_LOG: path.join(DIR, 'phrase-link.jsonl'), CENSUS_LOG: path.join(DIR, 'phrase-census.jsonl'), GRANTED_RENDER_LOG: path.join(DIR, 'phrase-granted.jsonl'), GRANTED_LINK_LOG: path.join(DIR, 'phrase-granted-link.jsonl') }
 const PHRASE_PURPOSE = "cs #639: Aran's PRO clone fills the empty English slots of nv2/sv2 practice phrases until his own takes replace it"
 const GRANTED_RENDER_LOG = path.join(DIR, 'granted-740.jsonl'), GRANTED_LINK_LOG = path.join(DIR, 'granted-740-link.jsonl')
@@ -340,6 +342,17 @@ function summary(entries) {
   return s
 }
 
+/** Hold until the database has free memory above the floor; stop when the log cannot say. */
+async function waitForMemory() {
+  for (let told = false; ; told = true) {
+    const m = dbFreeMemory()
+    if (m.freeMB == null) throw new Error('STOP: the database memory log is missing or stale, so this cannot tell whether it is safe to write')
+    if (!m.low) return
+    if (!told) console.log(`paused ${new Date().toISOString()}: database free memory ${m.freeMB} MB, floor ${FLOOR_MB}`)
+    await new Promise((r) => setTimeout(r, 60000))
+  }
+}
+
 async function main() {
   const mode = process.argv[2]
   fs.mkdirSync(DIR, { recursive: true })
@@ -398,7 +411,6 @@ async function main() {
   }
   if (mode === 'render') {
     const dry = process.argv.includes('--dry')
-    if (phrases && !dry && !require('../../services/shared/phrase-prompt-cover.cjs').CLONE_RECORDS_NEW_PHRASES) throw new Error('OFF: Tom has not yet said the clone may record these (CLONE_RECORDS_NEW_PHRASES, services/shared/phrase-prompt-cover.cjs)')
     const limit = Number(arg('--limit', '0')) || Infinity
     const maxChars = Number(arg('--max-chars', '0')) || Infinity
     // --only <file>: a JSON list of entryKey()s (job #592's spread probe, tools/audio/aran-clone-fill-probe.cjs pick) —
@@ -413,6 +425,7 @@ async function main() {
       .filter((e) => !only || only.has(entryKey(e.courseCode, e.text))).slice(0, limit)
     let spent = 0, asked = 0, existsInLanguage = 0
     for (const e of todo) {
+      if (phrases) await waitForMemory()
       if (spent + e.chars > maxChars) { console.log(`STOP: --max-chars ${maxChars} reached (${spent} spent)`); break }
       let status = 0, body = {}
       try {
@@ -434,9 +447,10 @@ async function main() {
     const granted = process.argv.includes('--granted')
     const LINK = granted ? GRANTED_LINKS : LINK_LOG
     const linkedAlready = new Set(readJsonl(LINK).filter((l) => !l.dry).flatMap((l) => l.okKeys || []))
-    for (const req of linkRequests(plan.entries, readJsonl(granted ? GRANTED_RENDERS : RENDER_LOG), legos ? LEGO_LINK_BATCH : 500)) {
+    for (const req of linkRequests(plan.entries, readJsonl(granted ? GRANTED_RENDERS : RENDER_LOG), legos ? LEGO_LINK_BATCH : phrases ? PHRASE_LINK_BATCH : 500)) {
       const links = req.links.filter((l) => !linkedAlready.has(`${req.courseCode}|${l.seedNumber ?? l.legoId ?? l.phraseId}`))
       if (!links.length) continue
+      if (phrases) await waitForMemory()
       const r = await fetch(`${POPTY}/api/production/${req.courseCode}/link-clip`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT },
         body: JSON.stringify({ links, dryRun: dry }), signal: AbortSignal.timeout(300000) })
       const out = await r.json().catch(() => ({}))
