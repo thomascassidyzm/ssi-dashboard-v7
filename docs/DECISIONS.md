@@ -1,3 +1,9 @@
+## 2026-12-24 — 18,553 South Welsh phrases the Resemble list missed join the queue (cs #864)
+The end check compared the run with the live script. The 22 December list held no phrases for most LEGOs between rounds 300 and 1399:
+the reading behind it was cut short, though every one of those LEGOs was in it with its round. They were recorded by 18 December and are playable.
+- Dan 8,229, Eleri 10,324, added to `tools/audio/resemble/order.json` in course order by `ops/621-resemble/code/missed.py`.
+- Same setting, checks and undo as the first 5,350. A list for a whole-course run is now checked against the live script, not only its own count.
+
 ## 2026-12-23 — No edit stays missing from the published course files (cs #527)
 Spanish, then North Welsh v2, are due to join the South Welsh courses on Cloudflare files on live. Most booth takes link a clip without a version
 bump (pod lines, take G, LEGO and phrase slots), so the publish hook never ran for them; a restart also dropped a waiting publish. Nothing said so.
