@@ -76,7 +76,34 @@ function slotOf(link) {
   return { error: 'name the slot with exactly one of seedNumber, legoId, phraseId or podSentenceId' }
 }
 
-async function linkOne(db, courseCode, link, { dryRun, checkVoice = defaultCheckVoice }) {
+const CLIP_COLUMNS = 'id, text, voice_id, language, origin, role, audio_revision'
+
+/**
+ * A batch's phrase rows, clips and spoken-words verdicts in three reads a hundred links, not three a link (cs #639: each read
+ * queues for seconds behind the load governor, so 50 links took minutes). An id not found here is read singly by linkOne, as
+ * before, and a failed preload means no preload. Reading early is safe: the write carries the empty slot and its words as conditions.
+ */
+async function preloadPhrases(db, courseCode, links) {
+  const plain = links.filter((l) => l && l.phraseId && !l.podSentenceId && ['known', 'target1', 'target2'].includes(l.role) && UUID.test(String(l.audioId || '')))
+  if (plain.length < 2) return null
+  const pre = { rows: new Map(), clips: new Map(), verdicts: new Map() }
+  try {
+    for (let i = 0; i < plain.length; i += 100) {
+      const some = plain.slice(i, i + 100)
+      const p = await db.from(TABLE.phrase).select('id, known_text, target_text, known_audio_id, target1_audio_id, target2_audio_id')
+        .eq('course_code', courseCode).in('id', [...new Set(some.map((l) => String(l.phraseId)))])
+      const ids = [...new Set(some.map((l) => String(l.audioId)))]
+      const c = await db.from('course_audio').select(CLIP_COLUMNS).in('id', ids)
+      if (p.error || c.error) return null
+      for (const r of p.data || []) pre.rows.set(String(r.id), r)
+      for (const r of c.data || []) pre.clips.set(String(r.id), r)
+      for (const [k, v] of await spokenWords.readVerdicts(db, ids)) pre.verdicts.set(k, v)
+    }
+  } catch { return null }
+  return pre
+}
+
+async function linkOne(db, courseCode, link, { dryRun, checkVoice = defaultCheckVoice, pre = null }) {
   const slot = slotOf(link)
   const base = { slot: slot.label, role: link.role, audioId: link.audioId }
   if (slot.error) return { ...base, ok: false, code: 'BAD_SLOT', error: slot.error }
@@ -93,7 +120,8 @@ async function linkOne(db, courseCode, link, { dryRun, checkVoice = defaultCheck
   else if (slot.kind === 'phrase') q = q.eq('id', slot.label)
   else if (slot.kind === 'lego') q = q.eq('seed_number', slot.seedNumber).eq('lego_index', slot.legoIndex)
   else q = q.eq('seed_number', slot.seedNumber)
-  const { data: row, error: rowErr } = await q.maybeSingle()
+  const preRow = pre && slot.kind === 'phrase' && link.role !== 'presentation' ? pre.rows.get(slot.label) : null
+  const { data: row, error: rowErr } = preRow ? { data: preRow } : await q.maybeSingle()
   if (rowErr) return { ...base, ok: false, code: 'READ_FAILED', error: rowErr.message }
   if (!row) return { ...base, ok: false, code: 'NO_SLOT', error: `${courseCode} has no ${slot.kind} ${slot.label}` }
   if (slot.kind === 'pod_sentence') {
@@ -105,7 +133,8 @@ async function linkOne(db, courseCode, link, { dryRun, checkVoice = defaultCheck
     }
   }
 
-  const { data: clip, error: clipErr } = await db.from('course_audio').select('id, text, voice_id, language, origin, role, audio_revision').eq('id', link.audioId).maybeSingle()
+  const preClip = pre ? pre.clips.get(String(link.audioId)) : null
+  const { data: clip, error: clipErr } = preClip ? { data: preClip } : await db.from('course_audio').select(CLIP_COLUMNS).eq('id', link.audioId).maybeSingle()
   if (clipErr) return { ...base, ok: false, code: 'READ_FAILED', error: clipErr.message }
   if (!clip) return { ...base, ok: false, code: 'NO_CLIP', error: `no course_audio row ${link.audioId}` }
   // POD-ONLY (job #628, shared/pod-audio.cjs): a Pod Drill piece or Talk Bollocks line is never a seed, LEGO or phrase slot's clip.
@@ -116,7 +145,7 @@ async function linkOne(db, courseCode, link, { dryRun, checkVoice = defaultCheck
     // The words the clip SAYS, not only its label (cs #160·AI): an in-place female-form re-record is filed under the male
     // text, so its stored text passes the check below while the learner would hear "sicura" for "sicuro". Refused.
     let verdicts
-    try { verdicts = await spokenWords.readVerdicts(db, [clip.id]) } catch (e) { return { ...base, ok: false, code: 'READ_FAILED', error: e.message } }
+    try { verdicts = preClip ? pre.verdicts : await spokenWords.readVerdicts(db, [clip.id]) } catch (e) { return { ...base, ok: false, code: 'READ_FAILED', error: e.message } }
     const said = spokenWords.attachVerdicts([clip], verdicts)[0]
     if (spokenWords.saysOtherWords(said, want)) {
       return { ...base, ok: false, code: 'SPOKEN_WORDS_MISMATCH', error: `clip ${clip.id} is filed as "${clip.text}" but says "${said.spoken_text}" (clip_spoken_text); slot says "${want}"` }
@@ -229,7 +258,8 @@ async function linkClips({ db, courseCode, links, dryRun = false, recordEdit = n
   if (!Array.isArray(links) || !links.length) return { ok: false, code: 'NO_LINKS', error: 'links must be a non-empty array' }
   if (links.length > 500) return { ok: false, code: 'TOO_MANY', error: 'at most 500 links per request' }
   const results = []
-  for (const link of links) results.push(await linkOne(db, courseCode, link || {}, { dryRun, checkVoice }))
+  const pre = await preloadPhrases(db, courseCode, links)
+  for (const link of links) results.push(await linkOne(db, courseCode, link || {}, { dryRun, checkVoice, pre }))
   const toWrite = results.filter((r) => r.ok && r.changed && !r.dryRun)
   if (!toWrite.length) return { ok: results.every((r) => r.ok), dryRun, results: results.map(strip), linked: 0 }
 

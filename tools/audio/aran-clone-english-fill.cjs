@@ -454,7 +454,8 @@ async function main() {
     const from = phrases ? arg('--from', '') : ''
     const size = legos ? LEGO_LINK_BATCH : phrases ? PHRASE_LINK_BATCH : 500
     const requests = from
-      ? COURSES.map((c) => ({ courseCode: c, links: JSON.parse(fs.readFileSync(from, 'utf8')).filter((l) => l.courseCode === c).map((l) => ({ phraseId: l.phraseId, role: 'known', audioId: l.audioId })) })).filter((q) => q.links.length)
+      ? COURSES.map((c) => ({ courseCode: c, links: JSON.parse(fs.readFileSync(from, 'utf8')).filter((l) => l.courseCode === c).map((l) => ({ phraseId: l.phraseId, role: 'known', audioId: l.audioId })) }))
+        .flatMap((q) => Array.from({ length: Math.ceil(q.links.length / size) }, (_, i) => ({ courseCode: q.courseCode, links: q.links.slice(i * size, (i + 1) * size) })))
       : linkRequests(plan.entries, readJsonl(granted ? GRANTED_RENDERS : RENDER_LOG), size)
     let left = phrases ? Number(arg('--limit', '0')) || Infinity : Infinity, sent = 0
     for (const req of requests) {
