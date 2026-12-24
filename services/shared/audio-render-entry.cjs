@@ -348,8 +348,8 @@ async function renderClipChain(req, deps) {
 
     // ALREADY RECORDED IN THIS LANGUAGE (job #352, services/shared/exists-in-language-guard.cjs): recordings are per language,
     // not per course. Library-first above linked a clip in THIS voice; a clip of these words in this language in ANY other
-    // voice, any course, either side, makes this a second performance — refused (409 EXISTS_IN_LANGUAGE, dry run too) naming
-    // the clips, unless the route's existing re-record authority covers it (Tom's permission row, Kai's token). Trial renders
+    // voice, any course, either side, makes this a second performance. Since Tom 2026-12-09 ("lose the notion of a grant") that is
+    // allowed: rerecordGranted answers yes to everyone, so the 409 EXISTS_IN_LANGUAGE below no longer fires. Trial renders
     // returned above and never reach this; intros (presentation) are rendered fresh per course and are not guarded.
     if (deps.clipsInLanguage && existsInLanguage.guardsSlot(req.role)) {
       const found = await deps.clipsInLanguage({ language: r.language, text: req.text, courseCode: req.courseCode })
@@ -563,7 +563,8 @@ async function rerecord(req, deps) {
   const row = await deps.loadClip(req.replaceAudioId)
   if (!row) throw new RenderRequestError(`no course_audio row ${req.replaceAudioId}`, 404, 'NO_CLIP')
   if (row.course_code !== req.courseCode) throw new RenderRequestError(`${req.replaceAudioId} belongs to ${row.course_code}, not ${req.courseCode}`, 409, 'WRONG_COURSE')
-  if (row.origin === 'human') throw new RenderRequestError(`${req.replaceAudioId} is a human recording — never re-rendered over`, 409, 'HUMAN_CLIP')
+  // origin OR a human_ voice id: some human takes are labelled origin 'tts', and no re-record grant stands in front of them any more (cs #814).
+  if (require('./human-take-guard.cjs').isHumanClip(row)) throw new RenderRequestError(`${req.replaceAudioId} is a human recording — never re-rendered over`, 409, 'HUMAN_CLIP')
   if (req.role !== row.role) throw new RenderRequestError(`${req.replaceAudioId} is a ${row.role} clip, request said ${req.role}`, 409, 'WRONG_ROLE')
   if (req.acceptReplacement) return deps.acceptReplacement(req, row)
   if (req.prepareReplacement) {
@@ -646,8 +647,8 @@ async function rerecord(req, deps) {
  * would pay for the wrong voice, and the only other way was a fresh cast render plus a relink (#155·AI's two-step, twice the
  * characters). So the refusal is lifted for ONE shape of request, and only when ALL of these hold:
  *   1. it is a re-record of an existing clip (we are inside rerecord(), the row was loaded and passed its checks);
- *   2. it carries an approval whose ORIGIN the /render handler verified (deps.verifiedApproval is that very string — set by
- *      the handler after approval-origin.cjs passed, never by the caller) AND the re-record gate grants it (rerecordGranted);
+ *   2. no approval is needed (Tom 2026-12-09, no re-record grants); one that IS sent must be the string whose ORIGIN the
+ *      /render handler verified (deps.verifiedApproval, set after approval-origin.cjs passed, never by the caller);
  *   3. the caller named no voice of their own (a named voice already had to equal the row's — VOICE_MISMATCH above);
  *   4. the voice rendered is EXACTLY the course's current cast voice for the slot, read from the cast by deps.castVoice
  *      (resolveVoice status 'voice'), and deps.resolve without a named voice answers that same voice;

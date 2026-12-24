@@ -1066,11 +1066,10 @@ async function speak(text, provider, config = {}, maxRetries = 3) {
   } else {
   await assertRenderAllowed({ text, language, voiceId, courseCode: door.courseCode || config.courseCode || null, intro: !!door.intro, role: door.slotRole || null, legoId: door.legoId || null, audition: !!door.audition, podLine: !!door.podLine });
   await assertCastVoice(language, voiceId, { audition: !!door.audition, courseCode: door.courseCode || config.courseCode || null, intro: !!door.intro });
-  // AFTER the cast gate on purpose (lane review #232): assertMayRerecord RESERVES a use of a max_clips grant, so a render the cast gate
-  // is about to refuse must never spend one. No re-recording without Tom's permission (Tom 2026-10-11): a miss that would REPLACE a working clip of
-  // these words (door.replacing / door.slotRole / door.forceRerecord) is refused here, dry run or not.
+  // AFTER the cast gate on purpose: assertMayRerecord LOGS a render that replaces a working clip of these words (door.replacing /
+  // door.slotRole / door.forceRerecord), and one the cast gate refuses must not be logged as done. It needs no grant (Tom 2026-12-09).
   // INDIVIDUAL re-records pass (Tom 2026-10-16): one named clip re-recorded from the Popty booth/review UI by anyone with Popty access is always
-  // allowed — door.individual. The permission gate applies to BATCH runs only (regenerate-role/-presentations, re-voice, bulk scripts).
+  // allowed — door.individual, not logged here (the row's own revision history records it).
   if (!door.individual) await assertMayRerecord({
     text, language, voiceId,
     courseCode: door.courseCode || config.courseCode || null,

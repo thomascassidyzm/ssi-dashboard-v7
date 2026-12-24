@@ -1,6 +1,8 @@
 /**
- * A LINE THAT IS ALREADY RECORDED IN ITS LANGUAGE IS NEVER RENDERED AGAIN — the per-language stop on the one
- * render route (job #352, 2026-11-02).
+ * A LINE THAT IS ALREADY RECORDED IN ITS LANGUAGE — the per-language check on the one render route (job #352, 2026-11-02).
+ *
+ * SINCE TOM 2026-12-09 ("lose the notion of a grant") THIS NO LONGER STOPS A RENDER: the way past it was a re-record
+ * grant, and rerecord-gate.cjs rerecordGranted now answers yes to everyone. The rest of this header is how it worked.
  *
  * Recordings are per LANGUAGE, not per course (Tom 2026-09-13; 2026-11-02: "pods are done by language, not by
  * course — once we have Japanese, we have it as both target and known languages"). The route is library-first,
@@ -19,7 +21,7 @@
  *     shared-role or trial render, which never reaches this guard (trials are stored apart from every course and
  *     link nothing: audio-trial-mode.cjs).
  *
- * THE ONE WAY PAST IT is the route's existing re-record authority, nothing new: a Tom-signed
+ * THE ONE WAY PAST IT was the route's existing re-record authority, nothing new: a Tom-signed
  * tts_rerecord_permissions row covering this course + role (rerecord-gate.cjs permissionCovers — e.g. #343's
  * scene-21 grants), or Kai's `kai:YYYY-MM-DD:<reason>` approval token on the request
  * (r-2026-10-30-kai-can-authorise-any-audio-work). Anything else is refused, dry run included, so a costing pass

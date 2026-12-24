@@ -400,8 +400,17 @@ async function main() {
     }
     if (LIBRARY_ONLY && gapKey.has(key)) continue
     const body = LIBRARY_ONLY
-      ? { courseCode: ask.course, role: ask.role, text: ask.text, voiceId: ask.voiceId, language: ask.language, purpose: PURPOSE } // no approval: cannot pass EXISTS_IN_LANGUAGE
+      ? { courseCode: ask.course, role: ask.role, text: ask.text, voiceId: ask.voiceId, language: ask.language, purpose: PURPOSE }
       : { courseCode: ask.course, role: ask.role, text: ask.text, voiceId: ask.voiceId, language: ask.language, purpose: PURPOSE, approval: APPROVAL }
+    // --library-only used to lean on EXISTS_IN_LANGUAGE refusing a render without a grant. No grant is needed since Tom 2026-12-09, so ask
+    // dry first (cs #814): 'would-render' is the gap, and nothing is paid.
+    if (LIBRARY_ONLY) {
+      const dry = await post(`${BASE}/api/audio/render`, { ...body, dryRun: true }, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
+      if (dry.json && dry.json.source === 'would-render') {
+        append({ kind: 'gap', idx, key, day: DAY, at: new Date().toISOString(), course: ask.course, role: ask.role, chars: ask.chars, slots: ask.slots.length, http: dry.http, code: 'WOULD_RENDER' })
+        timeouts = 0; continue
+      }
+    }
     let r = await post(`${BASE}/api/audio/render`, body, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
     // SURFACE-DOWN ONE-RETRY (Kai, 19 Nov, after the 16:30:57Z surface restart refused ask 35): an APPROVAL_UNVERIFIED while the
     // Command Surface is DOWN (Popty could not reach it, or it does not answer now) waits 2 min and sends THAT ask once more.

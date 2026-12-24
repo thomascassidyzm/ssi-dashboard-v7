@@ -1,4 +1,7 @@
 /**
+ * SINCE TOM 2026-12-09 NO GRANT IS NEEDED to re-record (rerecord-gate.cjs). This file still says whose word an approval
+ * token carries, when one is sent; the rest of this header is history.
+ *
  * ARAN'S RE-RECORD GRANT FOR HIS OWN PODS (Tom 2026-12-02 12:41Z, r-2026-12-02-aran-can-authorise-re-records-exists:
  * "Let Aran approve re-records of his own pods within the daily voice budget? Y").
  *

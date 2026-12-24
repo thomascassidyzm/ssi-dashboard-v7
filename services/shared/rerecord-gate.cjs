@@ -1,6 +1,12 @@
 /**
- * THE RE-RECORD GATE — no clip that already works is ever rendered again
- * without Tom's express permission.
+ * THE RE-RECORD LOG — spots a render that replaces a clip that already works,
+ * and logs it. It asks nobody's permission.
+ *
+ * Tom, 2026-12-09: "lose the notion of a grant - we need to be more flexible
+ * here" (jobs #102, #814). The rule below still stands as an INSTRUCTION to
+ * whoever starts a batch: no batch re-recording of existing course audio unless
+ * Tom has asked for it. The code no longer enforces it. What still binds in code: the human-take guard,
+ * the cast and voicing gates, the daily spend guard, make-before-break.
  *
  * Tom, 2026-10-11 (r-2026-10-11): "there shouldn't be any re-recording done
  * without express permission by me." Asked after the ara_lb_for_eng resume
@@ -88,8 +94,9 @@ function sameLanguage(stored, wanted) {
 }
 
 /**
- * The door's question. Returns null when this is not a re-record, or the
- * permission that allows it; throws RerecordRefusal otherwise.
+ * The door's question. Returns null when this is not a re-record; otherwise logs it
+ * (never on a dry run) and lets it through. Throws RerecordRefusal only when a render
+ * that replaces a clip names no course.
  *
  * @param {object} want { text, language, voiceId, courseCode, replacing?, slotRole?, voiceBound?, forceRerecord?, dryRun?, job? }
  * @param {object} store { replacedRows(ids, keys), stillLinked(ids), sameWordsOtherVoice(want), permissions(courseCode), log(entry) }
@@ -223,10 +230,8 @@ function useRerecordStore(s) { active = s }
 
 /**
  * Does the route's existing re-record authority cover a second performance of a line already recorded in its
- * language (exists-in-language-guard.cjs, job #352)? The same two keys assertMayRerecord accepts, nothing new:
- * a Tom-signed permission row covering this course + role, Kai's approval token, or Aran's on a pod he owns. Read-only: it reserves no
- * max_clips use (the row is checked in date and unspent), and the door's own gate still runs after it.
- * Returns the grant ({ by, why, id }) or null.
+ * language (exists-in-language-guard.cjs, job #352)? Always yes since Tom 2026-12-09: no grant is needed.
+ * Kept as a function because the route and approvedCastMove ask it.
  */
 async function rerecordGranted() {
   // No grant needed any more (Tom 2026-12-09, job #102): every caller's question answers yes.
