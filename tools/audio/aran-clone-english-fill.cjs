@@ -48,6 +48,7 @@
  * --phrases (cs #639, 2026-12-24): every practice phrase of the two courses whose English slot is empty, booth line or not
  * (the default scope reads only the booth's phrase plan). Phrases with both Welsh clips come first: they play as soon as
  * the English lands. Own files (phrase-*.json/jsonl).
+ * plan --phrases --from-copy: reads the nightly copy, not live; clips that already exist go to phrase-existing.json (link --from), never into the plan.
  * plan --phrases --course-files <dir>: <dir>/<course>.json, the files ssi-learning-app's tools/course-publish/publish-from-copy.mjs --serve
  * answers; leaves out LEGOs held out of the published course, whose phrases nobody hears. --granted then asks for the lines another voice already holds, and
  * passes only under a Tom-signed re-record permission. Tom said yes on 24 Dec 2026. Every
@@ -79,7 +80,7 @@ const { waitForRoom } = require('../../services/shared/db-memory-floor.cjs')
 const LEGO_LINK_BATCH = 100
 const PHRASE_LINK_BATCH = 50 // small writes, a minute apart: the live database ran low on memory on 24 Dec 2026
 const PHRASE_LINK_GAP_MS = 60 * 1000
-const PHRASE_FILES = { PLAN: path.join(DIR, 'phrase-plan.json'), RENDER_LOG: path.join(DIR, 'phrase-render.jsonl'), LINK_LOG: path.join(DIR, 'phrase-link.jsonl'), CENSUS_LOG: path.join(DIR, 'phrase-census.jsonl'), GRANTED_RENDER_LOG: path.join(DIR, 'phrase-granted.jsonl'), GRANTED_LINK_LOG: path.join(DIR, 'phrase-granted-link.jsonl') }
+const PHRASE_FILES = { EXISTING: path.join(DIR, 'phrase-existing.json'), PLAN: path.join(DIR, 'phrase-plan.json'), RENDER_LOG: path.join(DIR, 'phrase-render.jsonl'), LINK_LOG: path.join(DIR, 'phrase-link.jsonl'), CENSUS_LOG: path.join(DIR, 'phrase-census.jsonl'), GRANTED_RENDER_LOG: path.join(DIR, 'phrase-granted.jsonl'), GRANTED_LINK_LOG: path.join(DIR, 'phrase-granted-link.jsonl') }
 const PHRASE_PURPOSE = "cs #639: Aran's PRO clone fills the empty English slots of nv2/sv2 practice phrases until his own takes replace it"
 const GRANTED_RENDER_LOG = path.join(DIR, 'granted-740.jsonl'), GRANTED_LINK_LOG = path.join(DIR, 'granted-740-link.jsonl')
 const GRANTED_PURPOSE = "Tom 2026-11-03 17:08Z re-record grant (job #740): Aran's PRO clone fills the nv2/sv2 English known slots #592 left empty because the words exist only in other voices; fill-only"
@@ -309,10 +310,18 @@ async function buildLegoPlan() {
   return { builtAt: new Date().toISOString(), scope: 'legos', ...legoPlanEntries({ legoRows }) }
 }
 
-async function buildPhrasePlan(courseFiles) {
+async function buildPhrasePlan(courseFiles, fromCopy) {
   const phraseRows = []
   const appLegos = {}
   if (courseFiles) for (const c of COURSES) appLegos[c] = new Set(JSON.parse(fs.readFileSync(path.join(courseFiles, `${c}.json`), 'utf8')).phrases.map((p) => p.legoId))
+  if (fromCopy) {
+    const got = await require('./phrase-rows-from-copy.cjs').phraseRowsFromCopy(COURSES)
+    const existing = got.existing.filter((e) => !appLegos[e.courseCode] || appLegos[e.courseCode].has(e.legoId))
+    fs.writeFileSync(PHRASE_FILES.EXISTING, JSON.stringify(existing, null, 1)) // for link --phrases --from
+    const have = new Set(got.existing.map((e) => e.phraseId))
+    return { builtAt: new Date().toISOString(), scope: 'phrases', copy: process.env.QA_COPY_DB, existing: existing.length, existingPlaysNow: existing.filter((e) => e.playsNow).length,
+      ...phrasePlanEntries({ phraseRows: got.phraseRows.filter((p) => !have.has(p.id)), appLegos }) }
+  }
   for (const c of COURSES) {
     const r = await fetch(`${POPTY}/api/production/${c}/seeds?status=all`, { signal: AbortSignal.timeout(600000) })
     if (!r.ok) throw new Error(`GET seeds ${c}: ${r.status}`)
@@ -357,9 +366,9 @@ async function main() {
   const GRANTED_RENDERS = phrases ? PHRASE_FILES.GRANTED_RENDER_LOG : GRANTED_RENDER_LOG, GRANTED_LINKS = phrases ? PHRASE_FILES.GRANTED_LINK_LOG : GRANTED_LINK_LOG
   const PURPOSE = legos ? LEGO_PURPOSE : phrases ? PHRASE_PURPOSE : PURPOSE_DEFAULT, AGENT = legos ? 'aran-clone-english-fill --legos (job #386·AO)' : phrases ? 'aran-clone-english-fill --phrases (cs #639)' : AGENT_DEFAULT
   if (mode === 'plan') {
-    const p = legos ? await buildLegoPlan() : phrases ? await buildPhrasePlan(arg('--course-files', '')) : await buildPlan()
+    const p = legos ? await buildLegoPlan() : phrases ? await buildPhrasePlan(arg('--course-files', ''), process.argv.includes('--from-copy')) : await buildPlan()
     fs.writeFileSync(PLAN, JSON.stringify(p))
-    console.log(JSON.stringify({ plan: PLAN, entries: p.entries.length, skipped: p.skipped, byCourse: phrases ? phraseSummary(p.entries) : summary(p.entries), ...(legos ? { introsEmpty: p.introsEmpty } : {}) }, null, 1))
+    console.log(JSON.stringify({ plan: PLAN, entries: p.entries.length, existing: p.existing, existingPlaysNow: p.existingPlaysNow, skipped: p.skipped, byCourse: phrases ? phraseSummary(p.entries) : summary(p.entries), ...(legos ? { introsEmpty: p.introsEmpty } : {}) }, null, 1))
     return
   }
   const plan = fs.existsSync(PLAN) ? JSON.parse(fs.readFileSync(PLAN, 'utf8')) : null
