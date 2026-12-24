@@ -9,7 +9,7 @@
  * Every TICK, for the two courses Aran's clone may stand in on, this reads a small batch of phrases whose English slot
  * is empty and:
  *   1. ATTACHES a clip that already exists: Aran's own take first, then his PRO clone. No other voice.
- *   2. otherwise, ONLY WHEN CLONE_RECORDS_NEW_PHRASES IS ON, asks Popty's one render route for his PRO clone and
+ *   2. otherwise, asks Popty's one render route for his PRO clone and
  *      attaches the answer. A refusal is the answer for that line: logged, not asked again for a day.
  * It watches the table rather than hooking each editor, so it covers every writer (edit routes, builders, clones).
  *
@@ -22,12 +22,11 @@ const { dbFreeMemory, FLOOR_MB } = require('./db-memory-floor.cjs')
 const { foldTypography, normalizeForDb } = require('./text-normalize.cjs')
 
 /**
- * THE SWITCH. OFF: the cover does not run at all. Tom said yes on 24 Dec 2026: Aran's clone records
- * new and reworded phrases from here on, lines another voice already has included. It turns on once the backlog batch
- * (tools/audio/aran-clone-english-fill.cjs --phrases) has had its first 20 lines checked and has run.
- * Lines another voice has are still refused by the render door (EXISTS_IN_LANGUAGE) unless a permission covers them.
+ * THE SWITCH. ON since 24 Dec 2026: Tom said yes that day to Aran's clone recording new and reworded phrases from here
+ * on, lines another voice already has included (his clip sits beside theirs; nothing of theirs is replaced). The backlog
+ * batch (tools/audio/aran-clone-english-fill.cjs --phrases) finished that afternoon. OFF: the cover does not run at all.
  */
-const CLONE_RECORDS_NEW_PHRASES = false
+const CLONE_RECORDS_NEW_PHRASES = true
 
 const MIN = 60 * 1000
 const TICK_MS = 2 * MIN
@@ -111,7 +110,7 @@ function createPhrasePromptCover({
         if (r.status >= 200 && r.status < 300 && r.body.audioId) { audioId = r.body.audioId; out.recorded++ }
         else {
           logger.log(`[PhraseCover] ${course} ${p.id} not recorded: ${r.status} ${r.body.code || r.body.error || ''}`)
-          // Words another voice already holds are refused for that line only; any other refusal (a cap, the audio stop) ends this tick's recording.
+          // An EXISTS_IN_LANGUAGE answer is about that line only; any other refusal (a cap, the audio stop) ends this tick's recording.
           if (r.body.code !== 'EXISTS_IN_LANGUAGE') { mayRender = false; out.waiting++; continue }
         }
       }

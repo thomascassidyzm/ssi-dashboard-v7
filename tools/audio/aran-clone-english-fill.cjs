@@ -50,8 +50,8 @@
  * the English lands. Own files (phrase-*.json/jsonl).
  * plan --phrases --from-copy: reads the nightly copy, not live; clips that already exist go to phrase-existing.json (link --from), never into the plan.
  * plan --phrases --course-files <dir>: <dir>/<course>.json, the files ssi-learning-app's tools/course-publish/publish-from-copy.mjs --serve
- * answers; leaves out LEGOs held out of the published course, whose phrases nobody hears. --granted then asks for the lines another voice already holds, and
- * passes only under a Tom-signed re-record permission. Tom said yes on 24 Dec 2026. Every
+ * answers; leaves out LEGOs held out of the published course, whose phrases nobody hears.
+ * --granted is no longer needed: since 24 Dec 2026 (771af0f85) a plain render records a line another voice already holds, and pays for it. Tom said yes on 24 Dec 2026. Every
  * render and every link batch waits while the database's free memory is under the floor (services/shared/db-memory-floor.cjs).
  * link --phrases [--from <list.json>] [--limit N]: 50 links a request, a minute apart; --from attaches existing clips. Each line of the
  * link log carries `undo` (phraseId + audioId): clear known_audio_id where it still equals audioId.
