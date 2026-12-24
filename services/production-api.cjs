@@ -1986,6 +1986,7 @@ async function proxyOrchestrator(req, res) {
 // =============================================================================
 
 // Health check - production-api's own health
+let phraseCover = null // set when the server starts listening (cs #639)
 app.get('/health', (req, res) => {
   res.json({
     status: 'ok',
@@ -1995,6 +1996,8 @@ app.get('/health', (req, res) => {
     supabase: supabaseClient.isInitialized() ? 'connected' : 'not initialized',
     // The live DB load gate (cs #835): governed?, the level it reads (green/amber/red), its current rate.
     dbLoadGate: require('./shared/db-load-gate.cjs').status(),
+    // Welsh v2 phrases given their missing English since this process started: last pass, last ten clips (cs #639).
+    phraseCover: phraseCover ? phraseCover.status() : null,
     // Which commit is THIS PROCESS running? Frozen at start, never re-read —
     // see services/shared/build-identity.cjs. This is what the staleness
     // watchdog compares against origin/main.
@@ -14343,7 +14346,8 @@ httpServer.listen(PORT, HOST, () => {
   // An edit or a linked take that never reached the learners' published files is published again, or alarms (cs #527).
   require('./shared/publish-watch.cjs').createPublishWatch({ logger }).start()
   // A Welsh v2 practice phrase added or reworded without its English gets the clip that already exists (cs #639).
-  require('./shared/phrase-prompt-cover.cjs').createPhrasePromptCover({ db: () => supabaseClient.getClient(), base: `http://localhost:${PORT}`, logger }).start()
+  phraseCover = require('./shared/phrase-prompt-cover.cjs').createPhrasePromptCover({ db: () => supabaseClient.getClient(), base: `http://localhost:${PORT}`, logger })
+  phraseCover.start()
   estateMapCache.get().catch(err => logger.error('estate map warm-up failed:', err.message))
   // Export Step 2 needs sox (with MP3) + ffprobe. Say so at boot; every Step 2 run re-checks and
   // fails closed without them (job #994) — the API itself still starts, it serves far more than export.

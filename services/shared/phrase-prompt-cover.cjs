@@ -81,6 +81,8 @@ function createPhrasePromptCover({
   readPage = (course, from) => readEmptyPage(typeof db === 'function' ? db() : db, course, from), find = defaultFind, post = poptyPost(base), memory = dbFreeMemory,
 } = {}) {
   const asked = new Map() // `${phraseId}|${text}` -> when it was last found to have no clip, or was refused
+  // What /health shows (phraseCover): a phrase's id and clip, never its words. Counted since this process started.
+  const seen = { on: recording, lastTickAt: null, lastTick: null, attached: 0, recorded: 0, recent: [] }
   let running = false
   let timer = null
   const keyOf = (p) => `${p.id}|${p.known_text}`
@@ -98,6 +100,7 @@ function createPhrasePromptCover({
   async function coverCourse(course) {
     const out = { looked: 0, attached: 0, recorded: 0, waiting: 0 }
     const links = []
+    const fresh = new Set() // clips recorded in this pass
     let mayRender = recording
     for (const p of await due(course)) {
       out.looked++
@@ -107,7 +110,7 @@ function createPhrasePromptCover({
       if (!audioId && recording) {
         if (!mayRender || out.recorded >= MAX_RENDERS) { out.waiting++; continue } // next tick, not tomorrow
         const r = await post('/api/audio/render', { courseCode: course, role: 'known', language: 'eng', text, seedPosition: p.seed_number || undefined, purpose: PURPOSE })
-        if (r.status >= 200 && r.status < 300 && r.body.audioId) { audioId = r.body.audioId; out.recorded++ }
+        if (r.status >= 200 && r.status < 300 && r.body.audioId) { audioId = r.body.audioId; out.recorded++; seen.recorded++; fresh.add(audioId) }
         else {
           logger.log(`[PhraseCover] ${course} ${p.id} not recorded: ${r.status} ${r.body.code || r.body.error || ''}`)
           // An EXISTS_IN_LANGUAGE answer is about that line only; any other refusal (a cap, the audio stop) ends this tick's recording.
@@ -121,7 +124,14 @@ function createPhrasePromptCover({
       const r = await post(`/api/production/${encodeURIComponent(course)}/link-clip`, { links: links.map((x) => x.link) })
       const results = r.body.results || []
       links.forEach((x, i) => {
-        if (results[i] && results[i].ok) { out.attached++; logger.log(`[PhraseCover] linked ${course} ${x.p.id} known ${x.link.audioId}`); return } // the undo list
+        if (results[i] && results[i].ok) {
+          out.attached++
+          seen.attached++
+          seen.recent.unshift({ at: new Date(now()).toISOString(), course, phraseId: x.p.id, audioId: x.link.audioId, recorded: fresh.has(x.link.audioId) })
+          seen.recent.length = Math.min(seen.recent.length, 10)
+          logger.log(`[PhraseCover] linked ${course} ${x.p.id} known ${x.link.audioId}`) // the undo list
+          return
+        }
         asked.set(keyOf(x.p), now()); out.waiting++
         logger.log(`[PhraseCover] ${course} ${x.p.id} not attached: ${(results[i] && results[i].code) || r.body.error || r.status}`)
       })
@@ -133,7 +143,8 @@ function createPhrasePromptCover({
   async function tick() {
     if (running) return null
     const mem = memory()
-    if (mem.low) { logger.log(`[PhraseCover] paused: database free memory ${mem.freeMB} MB, floor ${FLOOR_MB}`); return null }
+    seen.lastTickAt = new Date(now()).toISOString()
+    if (mem.low) { seen.lastTick = 'paused: database memory low'; logger.log(`[PhraseCover] paused: database free memory ${mem.freeMB} MB, floor ${FLOOR_MB}`); return null }
     running = true
     const out = {}
     try {
@@ -141,6 +152,7 @@ function createPhrasePromptCover({
       for (const c of courses) {
         try { out[c] = await coverCourse(c) } catch (e) { out[c] = 'error'; logger.error(`[PhraseCover] ${c}: ${e.message}`) }
       }
+      seen.lastTick = out
       return out
     } finally { running = false }
   }
@@ -154,7 +166,7 @@ function createPhrasePromptCover({
     return true
   }
 
-  return { tick, start, state: asked }
+  return { tick, start, state: asked, status: () => seen }
 }
 
 module.exports = { createPhrasePromptCover, chooseClip, CLONE_RECORDS_NEW_PHRASES, BATCH, MAX_RENDERS, ASK_AGAIN_MS }
