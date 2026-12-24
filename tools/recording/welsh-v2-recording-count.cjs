@@ -11,7 +11,9 @@
  * COPY ONLY, BY CONSTRUCTION. It refuses to run unless QA_COPY_DB is set and DATABASE_URL names that
  * database — i.e. ~/ssi-restore/qa-copy.env (or qa-copy-fresh.env) is loaded:
  *   set -a; . ~/ssi-restore/qa-copy.env; set +a
- *   node tools/recording/welsh-v2-recording-count.cjs [--json] [--seeds-only]
+ *   node tools/recording/welsh-v2-recording-count.cjs [--json] [--seeds-only] [--silent-phrases]
+ * --silent-phrases (cs #639) adds, per course, every practice phrase with NO Welsh clip on either side (the app skips
+ * it), and for each cast voice where the booth has it: pass, batch and held, or why the booth does not list it.
  * It issues SELECTs only, calls no Popty route (no booth GET, so no artist is logged as arriving), and writes
  * one evidence file under ~/ssi-evidence (tools/lib/evidence-path.cjs).
  *
@@ -125,6 +127,20 @@ function collapse(rows, textOf) {
   return [...lines.values()]
 }
 
+/** Pure: phrases of served seeds with no Welsh clip at all, each with its place on every cast Welsh voice's booth list. */
+function silentPhrases({ phrases, legos, positions, plan, cast }) {
+  const roles = WELSH_ROLES.filter((r) => cast[r])
+  const boothOf = Object.fromEntries(roles.map((r) => [r, new Map(plan.linesByRole[r].flatMap((l) => l.copies.map((cp) => [cp.phraseId, { line: l.id, pass: l.pass, batch: l.batch, held: !!cp.flagged }])))]))
+  const newLegos = new Set(legos.filter((l) => l.is_new).map((l) => `${l.seed_number}:${l.lego_index}`))
+  return phrases.filter((p) => positions.has(p.seed_number) && !p.target1_audio_id && !p.target2_audio_id)
+    .map((p) => ({
+      id: p.id, position: positions.get(p.seed_number), seed: p.seed_number, role: p.phrase_role, welsh: p.target_text, english: p.known_text,
+      booth: Object.fromEntries(roles.map((r) => [cast[r].voiceId, boothOf[r].get(p.id)
+        || { notListed: newLegos.has(`${p.seed_number}:${p.lego_index}`) ? 'repeats another phrase of its LEGO' : 'its LEGO is not new in this seed' }])),
+    }))
+    .sort((a, b) => (a.position - b.position) || a.id.localeCompare(b.id))
+}
+
 async function readCourse(pg, code) {
   const one = async (sql, params) => (await pg.query(sql, params)).rows
   const [course] = await one('SELECT course_code, voice_config, target_lang, known_lang, dialect FROM courses WHERE course_code = $1', [code])
@@ -217,6 +233,7 @@ async function main() {
       const plan = phraseQueue.planCourse({ courseCode: code, positions, legos, phrases, roles: planRoles,
         flagged: new Set(flags.filter((f) => f.flagged).map((f) => f.phrase_id)) })
       const byId = new Map(phrases.map((p) => [p.id, p]))
+      if (args.has('--silent-phrases')) c.silentPhrases = silentPhrases({ phrases, legos, positions, plan, cast })
       c.phraseBatches = plan.batches
       c.phraseStats = plan.stats
 
@@ -341,6 +358,10 @@ async function main() {
       console.log(`    legos   ${JSON.stringify(v.legos)}`)
       console.log(`    seeds+LEGOs human up to position ${v.seedsAndLegosHumanUpToPosition}`)
       if (v.phrases) console.log(`    phrases ${JSON.stringify(v.phrases)}  batches fully human: pass1 ${JSON.stringify(v.phraseBatchesFullyHuman[1])} pass2 ${JSON.stringify(v.phraseBatchesFullyHuman[2])}`)
+    }
+    if (c.silentPhrases) {
+      console.log(`  phrases with no Welsh clip: ${c.silentPhrases.length}`)
+      for (const [role, voice] of Object.entries(c.cast)) if (role !== 'known') console.log(`    ${voice}: ${JSON.stringify(tally(c.silentPhrases.map((p) => { const b = p.booth[voice]; return b.notListed ? `not listed: ${b.notListed}` : b.held ? 'listed, held' : `listed, pass ${b.pass}` })))}`)
     }
     if (c.phraseSlots) for (const [role, s] of Object.entries(c.phraseSlots)) console.log(`  phrase slots ${role}: ${JSON.stringify(s)}`)
     if (c.pass1BatchesReadyToPublish) console.log(`  pass-1 batches ready to publish: ${c.pass1BatchesReadyToPublish.ready} (cast voices only: ${c.pass1BatchesReadyToPublish.readyCastOnly}; one voice: ${c.pass1BatchesReadyToPublish.readyOneVoice}) of ${c.pass1BatchesReadyToPublish.of}  (phrase stats ${JSON.stringify(c.phraseStats)})`)
