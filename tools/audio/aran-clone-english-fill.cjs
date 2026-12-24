@@ -43,7 +43,7 @@
  *   node tools/audio/aran-clone-english-fill.cjs render --granted [--dry] [--max-chars N]   # job #740, see GRANTED below
  *   node tools/audio/aran-clone-english-fill.cjs link --granted [--dry]
  *   node tools/audio/aran-clone-english-fill.cjs plan --legos | census --legos | render --legos [...] | link --legos [--dry] | status --legos   # job #386·AO
- *   node tools/audio/aran-clone-english-fill.cjs plan --phrases | census --phrases | render --phrases [--granted] [...] | link --phrases [--granted] [--dry] | status --phrases   # cs #639
+ *   node tools/audio/aran-clone-english-fill.cjs plan --phrases | census --phrases | render --phrases [--granted] [...] | link --phrases [--granted | --from <list.json>] [--limit N] [--dry] | status --phrases   # cs #639
  *
  * --phrases (cs #639, 2026-12-24): every practice phrase of the two courses whose English slot is empty, booth line or not
  * (the default scope reads only the booth's phrase plan). Phrases with both Welsh clips come first: they play as soon as
@@ -52,6 +52,8 @@
  * answers; leaves out LEGOs held out of the published course, whose phrases nobody hears. --granted then asks for the lines another voice already holds, and
  * passes only under a Tom-signed re-record permission. Tom said yes on 24 Dec 2026. Every
  * render and every link batch waits while the database's free memory is under the floor (services/shared/db-memory-floor.cjs).
+ * link --phrases [--from <list.json>] [--limit N]: 50 links a request, a minute apart; --from attaches existing clips. Each line of the
+ * link log carries `undo` (phraseId + audioId): clear known_audio_id where it still equals audioId.
  * Files: ~/ssi-evidence/ssi-dashboard-v7/tools/audio/aran-clone-english-fill/{plan.json,render.jsonl,link.jsonl} (--legos: lego-*.json/jsonl)
  */
 const fs = require('fs')
@@ -73,9 +75,10 @@ const PLAN_DEFAULT = path.join(DIR, 'plan.json'), RENDER_LOG_DEFAULT = path.join
 // --legos: its own plan and logs (job #386·AO).
 const LEGO_FILES = { PLAN: path.join(DIR, 'lego-plan.json'), RENDER_LOG: path.join(DIR, 'lego-render.jsonl'), LINK_LOG: path.join(DIR, 'lego-link.jsonl'), CENSUS_LOG: path.join(DIR, 'lego-census.jsonl') }
 const LEGO_PURPOSE = "Aran 2026-12-03 (job #386·AO): his PRO clone fills the empty English known slots of nv2/sv2 LEGOs (no booth take ever fills these) before the 9 Dec launch"
-const { dbFreeMemory, FLOOR_MB } = require('../../services/shared/db-memory-floor.cjs')
+const { waitForRoom } = require('../../services/shared/db-memory-floor.cjs')
 const LEGO_LINK_BATCH = 100
-const PHRASE_LINK_BATCH = 25 // small writes: the live database ran low on memory on 24 Dec 2026
+const PHRASE_LINK_BATCH = 50 // small writes, a minute apart: the live database ran low on memory on 24 Dec 2026
+const PHRASE_LINK_GAP_MS = 60 * 1000
 const PHRASE_FILES = { PLAN: path.join(DIR, 'phrase-plan.json'), RENDER_LOG: path.join(DIR, 'phrase-render.jsonl'), LINK_LOG: path.join(DIR, 'phrase-link.jsonl'), CENSUS_LOG: path.join(DIR, 'phrase-census.jsonl'), GRANTED_RENDER_LOG: path.join(DIR, 'phrase-granted.jsonl'), GRANTED_LINK_LOG: path.join(DIR, 'phrase-granted-link.jsonl') }
 const PHRASE_PURPOSE = "cs #639: Aran's PRO clone fills the empty English slots of nv2/sv2 practice phrases until his own takes replace it"
 const GRANTED_RENDER_LOG = path.join(DIR, 'granted-740.jsonl'), GRANTED_LINK_LOG = path.join(DIR, 'granted-740-link.jsonl')
@@ -342,17 +345,6 @@ function summary(entries) {
   return s
 }
 
-/** Hold until the database has free memory above the floor; stop when the log cannot say. */
-async function waitForMemory() {
-  for (let told = false; ; told = true) {
-    const m = dbFreeMemory()
-    if (m.freeMB == null) throw new Error('STOP: the database memory log is missing or stale, so this cannot tell whether it is safe to write')
-    if (!m.low) return
-    if (!told) console.log(`paused ${new Date().toISOString()}: database free memory ${m.freeMB} MB, floor ${FLOOR_MB}`)
-    await new Promise((r) => setTimeout(r, 60000))
-  }
-}
-
 async function main() {
   const mode = process.argv[2]
   fs.mkdirSync(DIR, { recursive: true })
@@ -425,7 +417,7 @@ async function main() {
       .filter((e) => !only || only.has(entryKey(e.courseCode, e.text))).slice(0, limit)
     let spent = 0, asked = 0, existsInLanguage = 0
     for (const e of todo) {
-      if (phrases) await waitForMemory()
+      if (phrases) await waitForRoom()
       if (spent + e.chars > maxChars) { console.log(`STOP: --max-chars ${maxChars} reached (${spent} spent)`); break }
       let status = 0, body = {}
       try {
@@ -447,17 +439,30 @@ async function main() {
     const granted = process.argv.includes('--granted')
     const LINK = granted ? GRANTED_LINKS : LINK_LOG
     const linkedAlready = new Set(readJsonl(LINK).filter((l) => !l.dry).flatMap((l) => l.okKeys || []))
-    for (const req of linkRequests(plan.entries, readJsonl(granted ? GRANTED_RENDERS : RENDER_LOG), legos ? LEGO_LINK_BATCH : phrases ? PHRASE_LINK_BATCH : 500)) {
+    // --from <file> (--phrases): attach clips that already exist, a JSON list of {courseCode, phraseId, audioId}; nothing is recorded.
+    // --limit N: only the first N links of the run (a first small batch to look at).
+    const from = phrases ? arg('--from', '') : ''
+    const size = legos ? LEGO_LINK_BATCH : phrases ? PHRASE_LINK_BATCH : 500
+    const requests = from
+      ? COURSES.map((c) => ({ courseCode: c, links: JSON.parse(fs.readFileSync(from, 'utf8')).filter((l) => l.courseCode === c).map((l) => ({ phraseId: l.phraseId, role: 'known', audioId: l.audioId })) })).filter((q) => q.links.length)
+      : linkRequests(plan.entries, readJsonl(granted ? GRANTED_RENDERS : RENDER_LOG), size)
+    let left = phrases ? Number(arg('--limit', '0')) || Infinity : Infinity, sent = 0
+    for (const req of requests) {
       const links = req.links.filter((l) => !linkedAlready.has(`${req.courseCode}|${l.seedNumber ?? l.legoId ?? l.phraseId}`))
+      if (links.length > left) links.length = Math.max(0, left)
       if (!links.length) continue
-      if (phrases) await waitForMemory()
+      if (phrases) {
+        if (sent++ && !dry) await new Promise((r) => setTimeout(r, PHRASE_LINK_GAP_MS))
+        await waitForRoom()
+        left -= links.length
+      }
       const r = await fetch(`${POPTY}/api/production/${req.courseCode}/link-clip`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT },
         body: JSON.stringify({ links, dryRun: dry }), signal: AbortSignal.timeout(300000) })
       const out = await r.json().catch(() => ({}))
       const results = out.results || []
       const okKeys = results.map((x, i) => (x.ok ? `${req.courseCode}|${links[i].seedNumber ?? links[i].legoId ?? links[i].phraseId}` : null)).filter(Boolean)
       const refused = results.filter((x) => !x.ok)
-      fs.appendFileSync(LINK, JSON.stringify({ at: new Date().toISOString(), courseCode: req.courseCode, dry, status: r.status, asked: links.length, linked: dry ? 0 : okKeys.length, okKeys: dry ? [] : okKeys, refused: refused.slice(0, 20) }) + '\n')
+      fs.appendFileSync(LINK, JSON.stringify({ at: new Date().toISOString(), courseCode: req.courseCode, dry, status: r.status, asked: links.length, linked: dry ? 0 : okKeys.length, okKeys: dry ? [] : okKeys, ...(phrases && !dry ? { undo: links.filter((_, i) => results[i] && results[i].ok) } : {}), refused: refused.slice(0, 20) }) + '\n')
       console.log(req.courseCode, r.status, 'asked', links.length, 'ok', okKeys.length, 'refused', refused.length, refused.length ? JSON.stringify(refused.slice(0, 3)) : '')
       if (!r.ok) break
     }

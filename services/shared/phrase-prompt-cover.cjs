@@ -22,7 +22,7 @@ const { dbFreeMemory, FLOOR_MB } = require('./db-memory-floor.cjs')
 const { foldTypography, normalizeForDb } = require('./text-normalize.cjs')
 
 /**
- * THE SWITCH. OFF: existing clips are attached, nothing is recorded. Tom said yes on 24 Dec 2026: Aran's clone records
+ * THE SWITCH. OFF: the cover does not run at all. Tom said yes on 24 Dec 2026: Aran's clone records
  * new and reworded phrases from here on, lines another voice already has included. It turns on once the backlog batch
  * (tools/audio/aran-clone-english-fill.cjs --phrases) has had its first 20 lines checked and has run.
  * Lines another voice has are still refused by the render door (EXISTS_IN_LANGUAGE) unless a permission covers them.
@@ -33,7 +33,7 @@ const MIN = 60 * 1000
 const TICK_MS = 2 * MIN
 const FIRST_TICK_MS = MIN
 const ASK_AGAIN_MS = 24 * 60 * MIN
-const BATCH = 100 // phrases looked up per course per tick
+const BATCH = 25 // phrases looked up per course per tick
 const PAGE = 1000 // empty slots read at a time; the scan stops at the first full batch
 const MAX_RENDERS = 20 // clone lines per course per tick, so a bulk load is recorded steadily and never in one burst
 const AGENT = 'phrase-prompt-cover (cs #639)'
@@ -147,11 +147,11 @@ function createPhrasePromptCover({
   }
 
   function start() {
-    if (timer) return false
+    if (timer || !recording) return false // off while the backlog batch links: one writer at a time
     setTimeout(() => { tick().catch(() => {}) }, FIRST_TICK_MS).unref?.()
     timer = setInterval(() => { tick().catch(() => {}) }, TICK_MS)
     timer.unref?.()
-    logger.log(`[PhraseCover] watching ${courses.join(', ')}; clone recording ${recording ? 'ON' : 'OFF'} (${STANDIN_VOICE})`)
+    logger.log(`[PhraseCover] watching ${courses.join(', ')}; the clone records what is missing (${STANDIN_VOICE})`)
     return true
   }
 
