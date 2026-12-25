@@ -11,8 +11,13 @@
  * Both are public: no database access and no key here.
  *
  *   behind and still for SETTLE_MS   -> publish it (at most once per course per REPUBLISH_MS: each is a whole-course read)
- *   behind for ALARM_MS, or the publish failed, or it cannot be read -> tell Kai's Watson, once per REALARM_MS
- *   back in step after an alarm      -> say so
+ *   behind for ALARM_MS with the files not moving, or the publish failed, or it cannot be read
+ *                                    -> tell Kai's Watson, once per REALARM_MS
+ *   files moved on or back in step after an alarm -> say so
+ *
+ * Steady edits (the nightly Resemble run) mean the versions may not match for hours while the files are republished
+ * about hourly. That is not a fault, so the clock starts again whenever the published files move forward; it runs out
+ * only when they stop moving. Files put back to an older edit are not a move forward.
  *
  * One course at a time. A course whose stamp never settles (a long render) is published anyway once REPUBLISH_MS has
  * passed since it fell behind. State is in memory: a restart only starts the clocks again.
@@ -31,9 +36,9 @@ const MAX_PAGES = 20 // a publish that answers done:false is called again, as th
 async function readVersion(url, fetchImpl = fetch) {
   const res = await fetchImpl(url, { cache: 'no-store', signal: AbortSignal.timeout(20 * 1000) })
   if (!res.ok) throw new Error(`${url} answered ${res.status}`)
-  const v = (await res.json()).contentVersion
-  if (!v) throw new Error(`${url} names no version`)
-  return String(v)
+  const { contentVersion, contentStamp, publishedAt } = await res.json()
+  if (!contentVersion) throw new Error(`${url} names no version`)
+  return { version: String(contentVersion), stamp: Date.parse(contentStamp) || null, publishedAt: Date.parse(publishedAt) || null }
 }
 
 function createPublishWatch({
@@ -41,7 +46,7 @@ function createPublishWatch({
   notify = (n) => require('../voice-engine/take-failure-alert.cjs').defaultNotify(n),
   read = readVersion,
 } = {}) {
-  const seen = new Map() // course -> { behindSince, wanted, wantedSince, triedAt, error, alarmedAt }
+  const seen = new Map() // course -> { behindSince, unreadableSince, files, wanted, wantedSince, triedAt, error, alarmedAt }
   let running = false
   let timer = null
 
@@ -52,9 +57,12 @@ function createPublishWatch({
 
   async function alarm(course, s, why) {
     if (s.alarmedAt && now() - s.alarmedAt < REALARM_MS) return
-    const mins = Math.round((now() - s.behindSince) / MIN)
-    logger.error(`[PublishWatch] ${course} BEHIND ${mins} min: ${why}`)
-    if (await tell(`Popty: ${course}'s published files have been behind its edits for ${mins} minutes, so learners still get the old version. ${why}`)) s.alarmedAt = now()
+    const at = s.files?.publishedAt
+    const age = at
+      ? `were last updated ${Math.round((now() - at) / MIN)} minutes ago (${new Date(at).toISOString().slice(0, 16).replace('T', ' ')} UTC)`
+      : 'have no readable time of last update'
+    logger.error(`[PublishWatch] ${course} ALARM: files ${age}: ${why}`)
+    if (await tell(`Popty: ${course}'s published files ${age}. Learners do not get edits made since then. ${why}`)) s.alarmedAt = now()
   }
 
   async function checkCourse(course, cfg) {
@@ -66,31 +74,39 @@ function createPublishWatch({
         read(`${FILES_ORIGIN}/c/${encodeURIComponent(course)}/head.json`),
       ])
     } catch (e) {
-      s.behindSince ||= now()
+      s.unreadableSince ||= now()
       seen.set(course, s)
-      if (now() - s.behindSince >= REPUBLISH_MS) await alarm(course, s, `The check itself cannot read the versions: ${e.message}`)
+      if (now() - s.unreadableSince >= REPUBLISH_MS) await alarm(course, s, `The check itself cannot read the versions: ${e.message}`)
       return 'unreadable'
     }
-    if (live === files) {
+    s.unreadableSince = null
+    if (live.version === files.version) {
       if (s.alarmedAt) await tell(`Popty: ${course}'s published files are up to date again.`)
       seen.delete(course)
       return 'in step'
     }
+    const was = s.files
+    if (was && was.version !== files.version && !(files.stamp < was.stamp)) {
+      s.behindSince = now()
+      s.error = null
+      if (s.alarmedAt && await tell(`Popty: ${course}'s published files are being updated again; newer edits are still to follow.`)) s.alarmedAt = null
+    }
+    s.files = files
     s.behindSince ||= now()
-    if (s.wanted !== live) { s.wanted = live; s.wantedSince = now() }
+    if (s.wanted !== live.version) { s.wanted = live.version; s.wantedSince = now() }
     seen.set(course, s)
 
     const settled = now() - s.wantedSince >= SETTLE_MS || now() - s.behindSince >= REPUBLISH_MS
     if (settled && (!s.triedAt || now() - s.triedAt >= REPUBLISH_MS)) {
       s.triedAt = now()
-      logger.log(`[PublishWatch] ${course} files ${files}, course ${live}: publishing`)
+      logger.log(`[PublishWatch] ${course} files ${files.version}, course ${live.version}: publishing`)
       let r
       for (let i = 0; i < MAX_PAGES; i++) { r = await publish(course, { env, log: logger }); if (!r.ok || r.body?.done !== false) break }
       s.error = r.ok && r.body?.done !== false ? null : String(r.skipped || r.body?.error || (r.ok ? 'it never finished' : `status ${r.status}`))
       if (s.error) await alarm(course, s, `Publishing it again failed: ${s.error}`)
       return s.error ? 'publish failed' : 'published'
     }
-    if (now() - s.behindSince >= ALARM_MS) await alarm(course, s, s.error ? `The last publish failed: ${s.error}` : 'It has been published again and is still behind.')
+    if (now() - s.behindSince >= ALARM_MS) await alarm(course, s, s.error ? `The last publish failed: ${s.error}` : `Edits are waiting and the files have not moved for ${Math.round((now() - s.behindSince) / MIN)} minutes.`)
     return 'behind'
   }
 

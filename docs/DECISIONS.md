@@ -1,3 +1,11 @@
+## 2026-12-25 — The publish watch alarms only when a course's files stop moving (cs #527)
+Kai's Watson reported it and the log agrees: on two nights cym_sv2_for_eng alarmed at 180 and 185 minutes although its files had moved about hourly.
+Steady edits meant the two versions never matched, and only an exact match cleared the clock.
+- `publish-watch.cjs` starts the 3-hour clock again whenever the published files move to a newer edit. Files put back to an older edit do not count.
+- The message gives the files' real age from `publishedAt` in their public `head.json`, not the time since the versions last matched.
+- "Cannot read" has its own hour. Before, one failed read could raise it once a course had been behind for an hour.
+- Unchanged: a failed publish alarms at once, and files that stay still for 3 hours with edits waiting alarm.
+
 ## 2026-12-24 — Popty no longer asks for a grant before a re-record (cs #814)
 Tom, 9 Dec: "lose the notion of a grant - we need to be more flexible here". The surface dropped its half that day; Popty's half never landed.
 - `services/shared/rerecord-gate.cjs` logs and lets through. The door that issued grants answers 410, so no line is refused for want of one.
