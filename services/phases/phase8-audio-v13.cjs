@@ -43,6 +43,7 @@ const introSplice = require('../shared/intro-splice.cjs')
 const humanIntro = require('../shared/human-intro-splice.cjs')
 const { voiceSpellings } = require('../shared/clip-identity-lookup.cjs')
 const auditWriteLog = require('../shared/audio-write-log.cjs') // an edit-log entry for every course write the render route and the bulk filler make
+const { attachRendered } = require('../shared/attach-rendered-clip.cjs')
 const { renderClip, rerecordPatch, roleNativeLanguage, RenderRequestError } = require('../shared/audio-render-entry.cjs')
 const drillCutGuard = require('../shared/drill-cut-guard.cjs')
 const { phraseRenderDoor, PHRASE_REUSE_LOOKUP } = require('../shared/phrase-render-door.cjs')
@@ -6344,6 +6345,12 @@ app.get('/render-candidate/:id', async (req, res) => {
 const phase8RenderRateCap = require('../shared/agent-rate-cap.cjs').createAgentRateCap()
 const approvalOrigin = require('../shared/approval-origin.cjs')
 const { opsEvent: phase8OpsEvent } = require('../shared/ops-event.cjs')
+// The route's render, then its clip into the course's empty slots of the same words (cs #184·BD): the audio_autolink trigger
+// alone left 361 recorded ita_for_eng phrases silent. Rule and wiring: services/shared/attach-rendered-clip.cjs.
+async function renderClipAndAttach(input, deps) {
+  return attachRendered({ db: supabase, req: input || {}, out: await renderClip(input, deps), logger })
+}
+
 app.post('/render', async (req, res) => {
   try {
     const who = String(req.get('x-agent-id') || req.get('x-service-name') || (req.body && req.body.requestedBy) || 'anonymous').trim().slice(0, 120)
@@ -6365,7 +6372,7 @@ app.post('/render', async (req, res) => {
       logger.info(`[approval-origin] ${v.approver}: approval verified (seat ${v.seat}) who=${who}`)
       verifiedApproval = String(req.body.approval)
     }
-    const out = await auditWriteLog.renderWithEditLog({ renderFn: renderClip, input: req.body || {}, deps: buildRenderDeps({ verifiedApproval }), supabase, logger })
+    const out = await auditWriteLog.renderWithEditLog({ renderFn: renderClipAndAttach, input: req.body || {}, deps: buildRenderDeps({ verifiedApproval }), supabase, logger })
     res.json(out)
   } catch (error) {
     const tm = error && error.textMismatch ? { textMismatch: error.textMismatch } : {}   // cs #484·AQ: every refusal carries the warning it noticed
@@ -6401,7 +6408,7 @@ app.post('/render-batch', async (req, res) => {
     const deps = buildRenderDeps({ verifiedApproval })
     const out = await audioRenderBatch.renderBatch({ ...(req.body || {}), requestedBy: who }, {
       guard: require('../shared/tts-spend-guard.cjs').spendGuard(),
-      renderOne: (input) => auditWriteLog.renderWithEditLog({ renderFn: renderClip, input, deps, supabase, logger }),
+      renderOne: (input) => auditWriteLog.renderWithEditLog({ renderFn: renderClipAndAttach, input, deps, supabase, logger }),
       admit: async () => {
         const cap = phase8RenderRateCap.admit(who, { dryRun: false })
         if (!cap.ok) { phase8OpsEvent('agent-rate-cap', 'refuse', `phase8 /render-batch ${cap.code} who=${who}`); return cap }

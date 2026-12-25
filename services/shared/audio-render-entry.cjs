@@ -11,7 +11,7 @@
  * route runs `renderClip` inside the phase8 service, and that is the whole chain:
  *
  *   1. LIBRARY FIRST  the clip library is asked for these words (any voice,
- *                     every course); a hit is linked into the course row and
+ *                     every course); a hit becomes this course's clip row and
  *                     costs nothing — the route is idempotent, asking twice
  *                     never pays twice.
  *   2. SPEND GUARD    only on a miss, and only inside this chain marker
@@ -205,7 +205,7 @@ function validate(input) {
  * @param {object} input  { courseCode, role, text, purpose, requestedBy, language?, voiceId?, legoId?, dryRun? }
  * @param {object} deps
  *   resolve({courseCode, role, language, voiceId}) → { language, voiceId, provider, providerConfig }   (the course's cast voice unless voiceId is named)
- *   link({...req, language, voiceId})   → { audioId, s3Key, voiceId } | null   library hit linked into the course row
+ *   link({...req, language, voiceId})   → { audioId, s3Key, voiceId } | null   library hit filed as this course's clip row (slots are filled after the render: attach-rendered-clip.cjs)
  *   speak(text, provider, config, maxRetries) → { audioBuffer, wordBoundaries, existingClip, charsSpent }   the ONE door
  *   store({...req, language, voiceId, audioBuffer, wordBoundaries}) → { audioId, s3Key, durationMs }   master + S3 + course_audio row + clip_index
  *   linkLego({courseCode, legoId, audioId}) → { linked, previous }   optional; presentation role + legoId only, never in a dry run
