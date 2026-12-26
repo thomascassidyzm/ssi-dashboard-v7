@@ -10,6 +10,7 @@
  *   fill   [--parallel 5] [--limit N] [--idle-min M]   one render call per text; M = wait for a late lane before finishing
  *   census <lane>            who speaks each current clip (dry-run link-clip; no write) — link holds anything unread
  *   link   <lane> [--dry]    replace + expectCurrent, never an approval; human clips held; link.jsonl = the rollback file
+ *   ready  [--minutes 75]    wait until the render door accepts the lanes' voices (dry runs only)
  *   status
  */
 const fs = require('fs')
@@ -109,8 +110,12 @@ async function fill() {
     queue = next.sort((a, b) => len(b.text) - len(a.text))
   }
   // The billing cycle turning over (usage falling) ends the run: the credits this run is for are gone, the new month's are not ours.
+  // Its clock is known (resetAt), so the run stops 20 s short of it rather than up to a minute after.
+  let resetTimer = null
   const checkUsage = async () => {
     const u = await usage(); if (!u) return
+    const left = u.resetAt ? Date.parse(u.resetAt) - Date.now() - 20000 : null
+    if (left !== null && left < 3600000 * 24 && !resetTimer) resetTimer = setTimeout(() => { stop = `RENEWAL DUE ${u.resetAt}`; code = 3 }, Math.max(0, left))
     append(path.join(conf().evidence, 'usage.jsonl'), { used: u.usedChars, limit: u.limitChars, runChars: chars, runTexts: n })
     console.log(new Date().toISOString(), `used ${u.usedChars}/${u.limitChars} | run ${n} texts ${chars} chars | queue ${queue.length}`)
     if (lastUsed !== null && u.usedChars < lastUsed - 1000) { stop = `RENEWED: usage fell ${lastUsed} -> ${u.usedChars}`; code = 3 }
@@ -157,10 +162,25 @@ async function fill() {
   refresh(); await checkUsage()
   const tick = setInterval(() => { try { refresh() } catch (e) { console.log('lanes:', e.message) } checkUsage() }, 60000)
   await Promise.all(Array.from({ length: par }, worker))
-  clearInterval(tick); await checkUsage()
+  clearInterval(tick); await checkUsage(); clearTimeout(resetTimer)
   console.log(stop ? `STOPPED: ${stop}` : 'fill finished', `| ${n} texts, ${chars} chars this run`)
   fs.writeFileSync(path.join(conf().evidence, 'last-stop.txt'), stop || 'fill finished')
   if (stop) process.exitCode = code
+}
+
+/** Waits (free dry runs, every 20 s) until every active lane's voice is the one the render door resolves. */
+async function ready() {
+  for (const until = Date.now() + Number(arg('--minutes', 75)) * 60000; Date.now() < until; await sleep(20000)) {
+    const bad = []
+    for (const lane of conf().lanes.filter((l) => l.voiceId && !l.hold)) {
+      const text = textsOf(lane)[0]
+      const r = await http('POST', '/api/audio/render', { courseCode: lane.course, role: lane.role, text, voiceId: lane.voiceId, voiceBound: true, purpose: lane.purpose, knownText: knownOf(lane, text), dryRun: true }).catch((e) => ({ status: 0, json: { error: e.message } }))
+      if (r.status !== 200) bad.push(`${lane.name} ${r.status} ${(r.json && (r.json.code || r.json.error)) || ''}`)
+    }
+    if (!bad.length) { console.log(new Date().toISOString(), 'cast ready'); return }
+    console.log(new Date().toISOString(), 'waiting for the cast:', bad.join('; ').slice(0, 200))
+  }
+  console.log('cast never became ready'); process.exitCode = 5
 }
 
 async function census(lane) {
@@ -227,7 +247,7 @@ async function status() {
 }
 module.exports = { linksFor }
 if (require.main === module) {
-  const cmd = process.argv[2], perLane = { slots, plan, census, link }[cmd], fn = perLane ? async () => perLane(laneOf(process.argv[3])) : { fill, status }[cmd]
+  const cmd = process.argv[2], perLane = { slots, plan, census, link }[cmd], fn = perLane ? async () => perLane(laneOf(process.argv[3])) : { ready, fill, status }[cmd]
   if (!fn) { console.error('usage: arabic-el-fill.cjs slots|plan|census|link <lane> | fill | status'); process.exit(64) }
   Promise.resolve().then(fn).catch((e) => { console.error(e); process.exit(1) })
 }
